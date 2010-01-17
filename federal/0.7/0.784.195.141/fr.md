@@ -4,8 +4,8 @@ sr: "0.784.195.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/137"
 title: "Accord du 4 mars 1999 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la coopération sur les aspects de la régulation dans le domaine des télécommunications (avec prot.)"
 lang: "fr"
-version: "1999-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/19990401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-137-19990401-fr-pdf-a.pdf"
+version: "2010-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/20100118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-137-20100118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ dans le domaine des télécommunications
 Conclu le 4 mars 1999
 Entré en vigueur le 1er avril 1999
 
-(Etat le 8 avril 2003)
+(Etat le 18
+
+janvier 2010)
 
 Le Conseil fédéral suisse
 et
@@ -40,16 +42,14 @@ sont convenus de conclure à cet effet un accord et ont désigné leurs plénipo
 lesquels, après s’être fait connaître leurs pleins pouvoirs reconnus en bonne et due
 forme,
 ont convenu de ce qui suit:
-
 Art. 1
 
 Objectif
 
 Le présent Accord règle, tout en maintenant les droits de souveraineté des deux Parties, la coopération entre la Confédération suisse et la Principauté de Liechtenstein
-sur les aspects de la régulation dans le domaine des télécommunications après
 RO 2003 687
 1
-Le texte original est publié, sous le même chiffre, dans l'édition allemande du présent
+Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
 recueil.
 2
 [RO 1979 25, 1995 3843, 1998 2533]
@@ -60,6 +60,7 @@ recueil.
 
 Télécommunications
 
+sur les aspects de la régulation dans le domaine des télécommunications après
 l’extinction de la Convention sur la poste et les télécommunications, et après la transition vers un marché libéralisé en vue d’une concurrence efficace.
 Art. 2
 
@@ -119,7 +120,9 @@ Art. 5
 
 Forme et étendue de la coopération
 
-1. Les autorités d’exécution s’informent et se consultent mutuellement dans les domaines indiqués à l’art. 4. Ces informations et cette consultation n’obéissent à aucune forme d’échange particulière.
+1. Les autorités d’exécution s’informent et se consultent mutuellement dans les
+domaines indiqués à l’art. 4. Ces informations et cette consultation n’obéissent à
+aucune forme d’échange particulière.
 2. Outre les informations et la consultation prévues dans l’al. 1, les autorités
 d’exécution se rencontrent deux fois par an. Ces rencontres visent à l’examen de
 
@@ -145,7 +148,8 @@ la préparation de mesures de réglementation;
 
 b)
 
-l’échange d’informations sur l’évolution réglementaire et technique aux niveaux national et international;
+l’échange d’informations sur l’évolution réglementaire et technique aux
+niveaux national et international;
 
 c)
 
@@ -179,7 +183,8 @@ Protection des données
 
 1. Les données nécessaires à l’exécution du présent Accord et transmises par les
 autorités d’exécution doivent être traitées et mises en sécurité conformément aux
-dispositions sur la protection des données en vigueur en Suisse et dans la Principauté de Liechtenstein. Il s’ensuit que:
+dispositions sur la protection des données en vigueur en Suisse et dans la Principauté
+de Liechtenstein. Il s’ensuit que:
 a)
 
 l’autorité d’exécution requérante ne peut utiliser ces données que dans le but
@@ -215,7 +220,8 @@ Art. 8
 Frais
 
 1. Les dépenses occasionnées à la Confédération suisse par le présent Accord sont
-prises en charge par la Principauté de Liechtenstein. Le calcul est basé sur les dépenses déterminées par l’OFCOM selon le principe de la comptabilité analytique.
+prises en charge par la Principauté de Liechtenstein. Le calcul est basé sur les
+dépenses déterminées par l’OFCOM selon le principe de la comptabilité analytique.
 2. Les détails sont réglés par les autorités d’exécution dans un arrangement administratif.
 Art. 9
 
@@ -289,136 +295,137 @@ Prince Wolfgang von Liechtenstein
 
 Télécommunications
 
-Protocole I
-sur la coopération dans le domaine de la numérotation
+Protocole I3
+sur la coopération dans le domaine de la numérotation,
+de l’adressage et des noms
 1
 
 Objectif de la coopération
 
-L’objectif de la coopération au sens du présent Protocole est d’assurer une bonne
-transition lors de la mise en œuvre du plan de numérotation du Liechtenstein, et de
-poursuivre la coopération sous la forme de conseils et de soutien fournis par
-OFCOM aux autorités compétentes du Liechtenstein en matière d’administration et
-de procédure.
+Après le retrait réussi du Liechtenstein de l’espace de numérotation suisse et
+l’introduction d’un indicatif national 423 pour ce pays ainsi que d’un plan de numérotation conformément à la recommandation UIT-T E.164 du 5 avril 1999, l’objectif
+de la coopération définie dans le présent Protocole est de maintenir, pour le confort
+des usagers, la consultation sur l’évolution des plans de numérotation dans les deux
+pays et de poursuivre la coopération sous la forme de conseils et – dans les cas
+convenus – de soutien de l’OFCOM à l’Office de la Communication (AK) en matière d’administration et de procédure.
 
 2
-2.1
 
-Forme et contenu de la coopération
-Ressources de numérotation tombant dans le champ
-d’application des plans de numérotation au sens
-de la recommandation E.164 de l’UIT-T
+Conseil fourni par l’OFCOM à l’AK
 
-La coopération dans le champ d’application des plans de numérotation au sens de la
-recommandation E.164 de l’Union internationale des télécommunications (UIT-T)
-s’étend à l’élaboration et à la gestion, par les autorités compétentes du Liechtenstein,
-du plan de numérotation de la Principauté, de même qu’au soutien en matière de
-traitement des demandes d’attribution de ressources de numérotation selon ce plan.
-La coopération concerne également le soutien en matière de traitement des demandes d’attribution de ressources de numérotation en vertu du plan suisse, tant que le
-plan du Liechtenstein n’est pas entré en vigueur.
+Sur demande spécifique, l’OFCOM met à disposition de l’AK son expertise réglementaire et technique dans les domaines de la numérotation, de l’adressage et des
+noms, et lui fournit des conseils.
+En matière de conseil, les spécialistes de l’OFCOM et de l’AK en charge des
+domaines de la numérotation, de l’adressage et des noms entrent directement en
+contact. Dans certains cas déterminés, le soutien continu en matière d’administration
+et de procédure est réglementé sur la base de conventions séparées. Ces conventions
+ne sont soumises à aucune forme spécifique.
 
-2.1.1
-
-Elaboration et gestion d’un plan de numérotation
-pour le Liechtenstein
-
-Le 5 avril 1999, la Principauté du Liechtenstein introduira le numéro 423 comme
-indicatif national, conformément à la recommandation E.164 de l’UIT-T. A partir de
-cette date, le Liechtenstein quittera l’espace de numérotation suisse pour tous les
-services relevant de la recommandation E.164. La Principauté sera dès lors ellemême responsable de son espace de numérotation, selon un plan de numérotation
-national qui sera élaboré et géré dans le cadre de la législation et de la politique du
-Liechtenstein en matière de télécommunications. Après un délai de transition adéquat, l’espace de numérotation suisse utilisée jusque là reviendra à l’OFCOM, dans
-la mesure où les parties au présent Accord n’en ont pas décidé autrement.
-Les autorités de régulation du Liechtenstein élaborent le plan national de numérotation du Liechtenstein et sont responsables de sa gestion, qui est prise en charge par
-l’administrateur des ressources de numérotation du Liechtenstein. Cette tâche comprend en particulier l’enregistrement, le contrôle ainsi que la prise de décision en
-matière de demandes d’attribution de ressources selon le plan de numérotation du
-Liechtenstein. Dans le cadre de la mise en œuvre du présent Protocole, les conven-
+3
 
 6
+
+Nouvelle teneur selon la mod. du 9 déc. 2009, en vigueur depuis le 18 janv. 2010
+(RO 2010 4077).
 
 Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
 
 0.784.195.141
 
-tions de numérotation y relatives font également partie du dit «plan de numérotation
-du Liechtenstein».
-En vertu du présent Protocole, l’OFCOM conseillera et soutiendra les autorités
-compétentes du Liechtenstein lors de l’élaboration et de la gestion du plan de numérotation de la Principauté. La procédure et les autres modalités concernant les activités de conseil et de soutien de l’OFCOM seront fixées dans le plan de gestion,
-conformément à l’art. 2.3.
+Protocole II4
+sur la coopération dans le domaine de la gestion des fréquences
+1
 
-2.1.2
+Principe de la coopération
 
-Soutien fourni avant l’entrée en vigueur
-du plan de numérotation du Liechtenstein selon
-la recommandation E.164 de l’UIT-T
+Le Liechtenstein gère de manière souveraine l’utilisation du spectre des fréquences
+ainsi que les droits d’utilisation et les positions orbitales des satellites, conformément aux lois, aux ordonnances de la Principauté et aux conventions internationales.
+Aux termes du présent Protocole, l’OFCOM offre un soutien administratif et technique à l’Office de la Communication (AK), et lui donne des conseils dans l’exécution
+de la gestion des fréquences au Liechtenstein.
 
-Jusqu’au 5 avril 1999, le Liechtenstein continuera de faire partie de l’espace de numérotation suisse. Jusqu’à cette date, et aussi longtemps que le plan de numérotation
-du Liechtenstein ne sera pas entré en vigueur, les demandeurs ou les titulaires d’une
-concession liechtensteinoise qui requièrent l’attribution de droits d’utilisation des
-ressources de numérotation de l’espace de numérotation de la Principauté, peuvent
-déposer une demande auprès de l’administrateur des ressources de numérotation du
-Liechtenstein. La procédure et les compétences au sens de l’art. 2.1.1 du présent
-Protocole sont applicables par analogie.
-Les demandeurs ou les titulaires d’une concession liechtensteinoise qui requièrent
-l’attribution de droits d’utilisation sur les ressources de numérotation de l’espace de
-numérotation suisse, peuvent déposer une demande auprès de l’administrateur des
-ressources de numérotation du Liechtenstein. Celui-ci enregistre la demande, entre
-en contact avec l’OFCOM afin de s’assurer que la capacité demandée est attribuée
-au demandeur, dans la mesure où elle est disponible et où les conditions d’attribution sont remplies, et établit la décision à l’attention du demandeur. L’administrateur
-des ressources de numérotation du Liechtenstein prend en considération la nature de
-la demande, l’introduction prévue du plan de numérotation, de même que les modifications envisagées du plan de numérotation suisse. Quant à l’OFCOM, il garantit
-de réserver le même traitement aux demandes émanant de la Principauté qu’à celles
-déposées en Suisse. En outre, il justifie le rejet total ou partiel d’une demande de la
-même façon que si elle avait été déposée en Suisse.
-Les émoluments à payer pour l’attribution de ressources de numérotation de l’espace
-de numérotation suisse par l’administrateur des ressources de numérotation du
-Liechtenstein sont déterminés selon les prescriptions en vigueur dans la Principauté.
-Les frais engendrés par les activités de conseil et de soutien de l’OFCOM sont réglés
-par le Liechtenstein en vertu de l’art. 8 du présent Accord.
+2
+2.1
+
+Gestion des fréquences
+Plan d’attribution des fréquences
+(Frequency Allocations Plan)
+
+Sur la base du plan national suisse d’attribution des fréquences (PNAF), l’OFCOM
+met à disposition de l’AK une version du plan d’attribution des fréquences (PAF)
+spécifique au Liechtenstein, y compris les annexes y relatives et en particulier les
+prescriptions d’interfaces.
+Sur instructions de l’AK et en consultation avec lui, l’OFCOM actualise périodiquement dans le PAF les dérogations spécifiques au Liechtenstein.
+Au besoin, les deux administrations réglementent les détails de la coopération décrite au premier paragraphe dans une convention administrative séparée. Cette dernière
+précise notamment la nature et l’étendue du soutien de l’OFCOM ainsi que les
+processus relatifs à la gestion du PAF par l’OFCOM.
+
+2.2
+
+Registre des fréquences – Assignation et allotissement
+des fréquences (Frequency Assignment resp. Allotment)
+
+L’assignation individuelle et l’allotissement des fréquences sont effectués par l’AK,
+au besoin après examen préalable des demandes par l’OFCOM. Ils sont réalisés
+conformément au plan d’attribution des fréquences, aux lois et aux ordonnances de
+la Principauté ainsi qu’aux conventions internationales.
+L’AK établit avec le soutien de l’OFCOM un registre liechtensteinois des fréquences, lequel contient toutes les données spécifiques concernant l’assignation individuelle des fréquences ainsi qu’une ou plusieurs bandes de fréquences au Liechtenstein.
+
+4
+
+Nouvelle teneur selon la mod. du 9 déc. 2009, en vigueur depuis le 18 janv. 2010
+(RO 2010 4077).
 
 7
 
 0.784.195.141
 
-2.2
+2.3
 
 Télécommunications
 
-Ressources de numérotation et d’adressage
-hors des zones de numérotation selon la recommandation
-E.164 de l’ITU-T
+Procédure de coordination des fréquences et
+de notification
 
-En vertu de l’art. 41 de la loi sur les télécommunications du 20 juin 1996, LGBl.
-(Liechtensteinisches Landesgesetzblatt) 1996 No 132, les services de télécommunication qui sollicitent des ressources de numérotation ou d’adressage hors du domaine d’application de la recommandation E.164 de l’ITU-T sont inclus dans
-l’espace de numérotation du Liechtenstein ou exclus de son champ d’application.
-Lorsque des ressources de numérotation ou d’adressage sont exclues du champ
-d’application du plan de numérotation liechtensteinois, elles continuent à faire partie
-du plan suisse jusqu’à ce qu’elles soient inclues dans le plan de la Principauté.
-Quand un espace suisse de numérotation est remplacé par un espace liechtensteinois,
-il revient à l’OFCOM après un délai de transition adéquat, dans la mesure où les
-parties au présent Accord n’en ont pas décidé autrement.
-Les ressources de numérotation ou d’adressage qui font ainsi partie de l’espace de
-numérotation suisse sont définies comme étant liechtensteinoises lors de leur attribution à un demandeur de la Principauté. Dans le plan de numérotation suisse, une
-telle attribution a lieu selon la procédure et les modalités du plan de gestion tel que
-définies dans le chap. 2.3 du présent Protocole. Certaines ressources de l’espace
-suisse peuvent être réservées pour une utilisation exclusive par le Liechtenstein.
-Sont réservées les ressources qui sont attribuées à la Principauté par des organisations internationales et qui sont gérées par l’OFCOM par ordre et au nom du Liechtenstein. L’OFCOM reste responsable de la planification, de l’évolution et de la
-gestion interne de toutes les catégories précitées de ressources de numérotation et
-d’adressage.
-Une liste des services qui sont exclus du plan de numérotation du Liechtenstein au
-moment de l’entrée en vigueur du présent Accord fera partie intégrante du plan de
-gestion. En vertu du chap. 2.3 du présent Protocole, l’annexe est un élément du plan
-de gestion. L’administrateur des ressources de numérotation du Liechtenstein transmet la liste actualisée à l’OFCOM au plus tard six mois avant l’entrée en application
-des ajustements. Dans un tel cas, l’OFCOM et l’administrateur des ressources de
-numérotation du Liechtenstein se consultent quant aux mesures à prendre pour faciliter le changement et décident des adaptations à apporter au plan de gestion décrit
-au chap. 2.3.
-Lorsque les ressources de numérotation et d’adressage sont inclues dans le plan
-liechtensteinois selon le paragraphe précédent, la procédure définie au chap. 2.1 du
-présent Protocole est utilisée par analogie pour l’attribution des dites ressources.
-Dans les cas où ces ressources sont exclues du champ d’application du plan de numérotation du Liechtenstein, notamment lorsqu’il s’agit de services télex et de données, les demandeurs ou les titulaires d’une concession liechtensteinoise qui requièrent l’attribution de ressources peuvent déposer une demande auprès de
-l’administrateur des ressources de numérotation du Liechtenstein. Dans ce contexte,
-les deux parties au présent Accord prennent note du fait que la gestion du plan
-suisse de numérotation télex a été transférée de l’OFCOM à Swisscom SA, en vertu
+Lors de procédure de coordination et de notification, l’AK peut charger l’OFCOM,
+d’entente et sur instructions préalables (définition de la nature et de l’étendue des
+compétences), de représenter les intérêts du Liechtenstein. Un rapport doit être établi
+une fois les procédures achevées.
+En cas de conflits d’intérêts entre la Principauté de Liechtenstein et la Suisse ou
+d’utilisation particulièrement élevée de ressources, une consultation a lieu à temps
+entre l’OFCOM et l’AK, afin de parvenir à une solution qui soit le fruit d’une entente mutuelle.
+
+2.4
+
+Registre des installations existantes
+
+L’AK tient un registre des installations de radiocommunication situées au Liechtenstein, notamment dans les domaines des services de téléphonie mobile
+(GSM/UMTS) et de la radiodiffusion (OUC, DAB, TV, DVB). Le registre est publié
+conformément aux dispositions légales de la Principauté.
+
+2.5
+
+Radio Monitoring
+
+Sur mandat de l’AK, l’OFCOM effectue des mesures de fréquences au Liechtenstein
+à des fins de planification et de surveillance de l’utilisation sans perturbation des
+fréquences (analyses qualitatives et localisation des perturbations).
+Les parties peuvent élaborer une convention pour définir notamment l’ampleur et le
+calendrier des mesures, ainsi que les modalités du rapport. Cette convention n’est
+soumise à aucune forme spécifique.
+Lorsque des mesures s’avèrent nécessaires sur le territoire de la Principauté de
+Liechtenstein, les collaborateurs de l’OFCOM sont accompagnés de représentants
+des autorités de la Principauté, d’entente avec l’AK.
+
+2.6
+
+Représentation dans les instances internationales
+de radiocommunication
+
+D’entente avec l’AK, l’OFCOM représente et défend les intérêts de la Principauté de
+Liechtenstein dans les instances internationales de planification des fréquences
+(art. 6 de l’Accord). Il s’agit en particulier des groupes de l’UIT (secteur des Radiocommunications), des sous-comités spécifiques s’occupant des fréquences de la
+CEPT (Electronic Communications Committee – ECC) et du bureau indépendant de
+la CEPT à Copenhague (ECO).
 
 8
 
@@ -426,43 +433,11 @@ Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
 
 0.784.195.141
 
-de l’art. 28, al. 2, de la loi du 30 avril 1997 sur les télécommunications3 (LTC) et
-des art. 13, 14 et 15 de l’ordonnance du 6 octobre 1997 sur les ressources
-d’adressage dans le domaine des télécommunications4 (ORAT).
-L’administrateur des ressources de numérotation du Liechtenstein enregistre la demande, puis contacte l’OFCOM afin de s’assurer que la capacité requise – pour autant qu’elle soit disponible et que les conditions d’attribution sont remplies – sera
-attribuée au demandeur, et enfin prépare la décision à l’intention de ce dernier. Le
-cas échéant, il tient compte de l’intégration prévue du service en question dans le
-plan de numérotation du Liechtenstein, ainsi que des modifications planifiées du
-plan suisse. Quant à l’OFCOM, il garantit de réserver le même traitement aux demandes émanant de la Principauté qu’à celles déposées en Suisse. En outre, il justifie le rejet total ou partiel d’une demande de la même façon que si elle avait été déposée en Suisse.
-Les émoluments à payer pour l’attribution de ressources de numérotation de l’espace
-de numérotation suisse par l’administrateur des ressources de numérotation du
-Liechtenstein, et qui sont restées partie intégrante de l’espace suisse de numérotation
-suite à leur exclusion du plan de la Principauté, sont déterminés selon les prescriptions en vigueur au Liechtenstein. Les frais engendrés par les activités de conseil et
-de soutien de l’OFCOM sont réglés par le Liechtenstein en vertu de l’art. 8 du présent Accord.
-S’il constate que la prise en considération de demandes émanant de titulaires de
-concessions liechtensteinois engendre une raréfaction importante des ressources de
-numérotation pour les utilisateurs suisses, l’OFCOM consulte l’administrateur des
-ressources de numérotation du Liechtenstein quant aux mesures à prendre. Celles-ci
-peuvent notamment se présenter sous la forme d’une requête des autorités compétentes du Liechtenstein portant sur l’attribution de nouvelles ressources d’adressage
-par une organisation internationale, pour autant qu’elles soient attribuées de cette
-façon. Elles sont gérées par l’OFCOM, en accord avec les dispositions du présent
-paragraphe et avec d’autres procédures convenues à cet effet et prévues dans le plan
-de gestion.
-
-2.3
-
-Organisation de la coopération
-
-Ce sont les personnes responsables de la numérotation à l’OFCOM qui traitent les
-affaires relevant du champ d’application du présent Protocole. Quant à l’administrateur des ressources de numérotation du Liechtenstein, il s’occupe des affaires
-concernant la Principauté. Les dispositions divergeantes du plan de gestion établi en
-commun sont réservées.
-L’OFCOM et l’administrateur des ressources de numérotation du Liechtenstein établissent ensemble un plan de gestion qui réglemente la procédure et d’autres modalités dont il faut tenir compte pour la mise en œuvre du présent Protocole. La première version du plan de gestion contient les dispositions détaillées régissant le
-3
-4
-
-RS 784.10
-RS 784.104
+Les deux administrations réglementent les détails de la coopération telle que décrite
+au premier paragraphe dans une convention séparée qui n’est soumise à aucune
+forme spécifique. Elle contient notamment une liste des instances dans lesquelles
+l’OFCOM représente la Principauté de Liechtenstein de manière permanente.
+Si nécessaire, l’AK établit et délivre les procurations nécessaires.
 
 9
 
@@ -470,57 +445,67 @@ RS 784.104
 
 Télécommunications
 
-transfert des responsabilités de l’OFCOM à l’administrateur des ressources de numérotation du Liechtenstein, y compris la mise en place de données concernant le
-Liechtenstein et provenant de la banque de données d’adressage de l’OFCOM, et
-qui forme la base de la banque de données de numérotation liechtensteinoise.
-Les procédures réglementées par le plan de gestion donnent notamment des informations relatives aux étapes procédurales de la coopération de chaque côté, ensemble ou en parallèle, lors de l’examen des demandes se rapportant à l’utilisation des
-ressources de numérotation et d’adressage au Liechtenstein, au traitement, à l’actualisation et à l’accès aux données et aux enregistrements concernant le plan de numérotation de la Principauté, ainsi que, conformément aux dispositions de l’OFCOM
-sur la protection des données et la sécurité, à la mise en place de données émanant
-de la banque de données d’adressage de l’OFCOM, en application du chap. 2.2 du
-présent Protocole. Les procédures doivent être accompagnées de délais pour la conclusion des différentes étapes concernées.
-L’OFCOM et les autorités compétentes du Liechtenstein s’assurent mutuellement
-l’accès et le traitement de celles de leurs données respectives qui sont indispensables
-à l’application du présent Protocole, conformément aux dispositions sur la protection des données et la sécurité.
+Protocole III5
+sur la coopération dans le domaine de droits d’utilisation
+déterminés de fréquences pour des installations
+de radiocommunication
+1
 
-2.4
+Principe
 
-Soutien lors d’affaires litigieuses
+Dans le cadre des lois et ordonnances en vigueur au Liechtenstein, la Principauté
+règlemente en toute indépendance l’octroi et la gestion des droits d’utilisation de
+fréquences pour les installations de radiocommunication mentionnés au point 2 du
+présent Protocole. Les lois et ordonnances en vigueur en Suisse peuvent être prises
+en compte pour la réglementation au Liechtenstein de ces droits d’utilisation.
 
-L’OFCOM fournit aux autorités compétentes du Liechtenstein conseils et soutien
-dans les cas où une demande d’attribution de ressources de numérotation déposée
-par un demandeur ou un titulaire d’une concession liechtensteinoise a été rejetée
-totalement ou partiellement. Ce soutien peut notamment concerner:
+2
+
+Champ d’application du présent Protocole
+
+La coopération porte sur les droits d’utilisation de fréquences pour installations de
+radiocommunication qui ne servent pas à fournir des services de communication
+électronique à des tiers (droits d’utilisation de fréquences pour les installations de
+radiocommunication excluant la fourniture de services de communication électronique). Lors de son entrée en vigueur, le présent Protocole s’applique aux droits
+d’utilisation de fréquences pour les installations de radiocommunication qui exigent
+une assignation de fréquences individuelle.
 
 3
+
+Contenu et forme de la coopération
+
+L’application du présent Protocole impose une coopération entre l’Office de la
+Communication (AK) et l’OFCOM, en particulier pour l’utilisation des infrastructures d’exploitation mises en place à l’OFCOM pour traiter les demandes d’assignation de fréquences.
+L’OFCOM se charge du traitement technique et administratif des demandes liechtensteinoises d’octroi de droits d’utilisation de fréquences pour des installations de
+radiocommunication, dans le cadre des dispositions énoncées au point 1 du présent
+Protocole, selon la même procédure que celle appliquée aux demandes suisses en la
+matière. Les éventuelles exigences des autorités compétentes du Liechtenstein sont
+prises en considération par consentement mutuel.
+L’octroi et la gestion dans le cadre du présent Protocole des droits d’utilisation de
+fréquences pour des installations de radiocommunication ainsi que la perception
+d’émoluments sont du ressort de l’AK, conformément aux lois et ordonnances
+liechtensteinoises en vigueur.
+
+5
+
 10
 
-–
-
-L’examen d’informations supplémentaires fournies par le demandeur;
-
-–
-
-Le traitement de demandes concernant la transmission d’informations supplémentaires;
-
-–
-
-Cas de recours contre une décision ou une disposition des autorités compétentes du Liechtenstein;
-
-–
-
-Procédures de conciliation selon la loi sur les télécommunications du 20 juin
-1996, LGBl. 1996 No 132.
-
-Coordination des plans de numérotation
+Nouvelle teneur selon la mod. du 9 déc. 2009, en vigueur depuis le 18 janv. 2010
+(RO 2010 4077).
 
 Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
 
+4
+
 0.784.195.141
 
-L’OFCOM et les autorités compétentes du Liechtenstein doivent s’efforcer de chercher, avec honnêteté et en considération de leurs compétences du moment, des possibilités de faciliter les relations transfrontières entre les deux Etats et dans les deux
-sens.
-Les deux parties s’assurent l’une l’autre d’élaborer conjointement des mesures coordonnées pour faciliter les choix que doivent opérer les utilisateurs des télécommunications et rendre plus aisé aux fournisseurs de services de télécommunication l’accès
-aux ressources de numérotation.
+Contrôle de l’exercice des droits d’utilisation
+de fréquences pour les installations
+de radiocommunication (surveillance du marché)
+
+Les conditions et la procédure régissant le contrôle de l’exercice des droits
+d’utilisation de fréquences pour les installations de radiocommunication soumis à ce
+protocole sont définies dans le protocole V sur la surveillance du marché.
 
 11
 
@@ -528,226 +513,69 @@ aux ressources de numérotation.
 
 Télécommunications
 
-Protocole II
-sur la coopération dans le domaine de la gestion des fréquences
+Protocole IV6
+sur la coopération dans le domaine des installations
+de communication
 1
 
-Principe de la coopération
+Principes de la coopération
 
-Le Liechtenstein gère l’utilisation du spectre des fréquences en toute indépendance
-(y compris la radio et la télévision, ainsi que les droits d’utilisation et les positions
-orbitales des satellites), conformément aux lois et aux ordonnances de la Principauté, de même qu’aux conventions internationales. Selon le présent Protocole,
-l’OFCOM offre un soutien administratif et technique et donne des conseils pour
-l’élaboration et l’application de l’infrastructure de gestion des fréquences au Liechtenstein.
-
-2
-
-Unité d’organisation «Frequenzmanagement
-Liechtenstein» («Gestion des fréquences Liechtenstein»)
-
-Le gouvernement du Liechtenstein va créer une unité d’organisation nommée «Frequenzmanagement Liechtenstein» (FML), qui sera chargée de l’application du présent Protocole et de la coopération entre les autorités compétentes du Liechtenstein
-et l’OFCOM. La FML exercera ses activités à l’OFCOM, conformément aux dispositions du présent Protocole, et sera intégrée dans la division Gestion des fréquences
-de l’office.
-La FML dépend de l’autorité exclusive des autorités compétentes du Liechtenstein.
-Elle est seule responsable devant le gouvernement de la Principauté, qui répond seul
-de la FML devant l’OFCOM. L’office attire l’attention de la FML et des autorités
-précitées sur les conséquences de l’application de leurs directives.
-Outre ses tâches principales de gestion des fréquences, la FML sert d’organe de liaison entre les autorités compétentes du Liechtenstein et les entités responsables à
-l’OFCOM dans les domaines d’activité décrits dans le présent Protocole.
-Le gouvernement de la Principauté et l’OFCOM conviennent de la nature et des
-modalités d’engagement de la FML, modalités qui portent principalement sur le
-genre et l’étendue des conseils et du soutien apportés par l’OFCOM en vue du recrutement. Après consultation de l’OFCOM, l’incorporation et les activités de la
-FML seront régies par le gouvernement du Liechtenstein dans un cahier des tâches
-relatif à l’unité d’organisation «Frequenzmanagement Liechtenstein».
-
-12
-
-Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
-
-3
-3.1
-
-0.784.195.141
-
-Gestion des fréquences
-Plan d’attribution des fréquences (Frequency
-Allocations Plan)
-
-Avec le soutien de l’OFCOM, et en conformité avec les dispositions des art. 38 à 40
-de la TelG (Telekommunikationsgesetz = Loi sur les télécommunications) et les conditions dictées par les autorités compétentes du Liechtenstein, la FML établit un
-plan d’attribution des fréquences qui reflète les contraintes politiques des dites autorités et qui tient compte des spécificités de la Principauté.
-
-3.2
-
-Registre des fréquences
-
-Avec le concours de l’OFCOM, la FML établit un registre liechtensteinois des fréquences, qui tient compte de toutes les spécificités du Liechtenstein en matière
-d’assignation discrète de fréquences, d’une seule ou de plusieurs bandes de fréquences.
-
-3.3
-
-Assignation individuelle de fréquences
-(Frequency Assignment)
-
-Les fréquences sont assignées par les autorités compétentes du Liechtenstein, après
-un éventuel examen de la demande par la FML, avec le soutien de l’OFCOM et
-conformément au plan d’attribution des fréquences et aux contraintes politiques des
-autorités précitées.
-
-3.4
-
-Procédure de coordination des fréquences
-et de notification
-
-La FML représente les intérêts du Liechtenstein en matière de coordination des fréquences.
-Lors de la procédure de coordination et de notification, la FML peut charger
-l’OFCOM, au terme d’accords et d’instructions préalables (définition et délimitations des compétences), de représenter les intérêts du Liechtenstein. Un rapport doit
-être établi une fois les procédures achevées.
-En cas de conflits d’intérêts ou d’investissements extraordinaires en temps ou en
-argent, une consultation réciproque a lieu entre l’OFCOM et les autorités compétentes du Liechtenstein, afin de parvenir à une solution qui soit le fruit d’une entente
-mutuelle.
-
-3.5
-
-Monitoring des fréquences
-
-13
-
-0.784.195.141
-
-Télécommunications
-
-A la demande des autorités compétentes du Liechtenstein, l’OFCOM supervise et
-contrôle le spectre des fréquences à des fins de planification et dans le cadre de la
-surveillance de l’utilisation des fréquences par rapport aux concessions octroyées,
-aux défauts de qualité et aux perturbations.
-Les parties élaborent un accord pour définir notamment l’ampleur et le calendrier
-des contrôles, ainsi que les modalités du rapport.
-
-14
-
-Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
-
-0.784.195.141
-
-Protocole III
-sur la coopération dans le domaine de certaines concessions de
-radiocommunication
-1
-
-Principe
-
-Dans le cadre des lois et ordonnances en vigueur au Liechtenstein, la Principauté
-règle en toute indépendance l’octroi et la gestion des concessions de radiocommunication mentionnées au point 2 ci-dessous du présent Protocole. Le réglementation
-relative à ces concessions tient toutefois compte des lois et ordonnances en vigueur
-en Suisse.
-
-2
-
-Champ d’application du présent Protocole
-
-La coopération se rapporte à certaines concessions de radiocommunication qui ne
-servent pas à fournir des services de télécommunication à des tiers (concessions excluant la fourniture de services de télécommunication). Au moment de son entrée en
-vigueur, le présent Protocole concerne tout particulièrement les concessions de radiocommunication à usage professionnel, les concessions de radioamateur, les concessions d’essai de radiocommunication, les concessions pour des présentations et
-les concessions à usage général.
-
-3
-
-Contenu et forme de la coopération
-
-L’application du présent Protocole exige une coopération entre les autorités compétentes du Liechtenstein et l’OFCOM, notamment en ce qui concerne l’utilisation des
-structures mises en place à l’OFCOM pour traiter les demandes d’octroi de concessions.
-L’OFCOM se charge du traitement technique et administratif des demandes liechtensteinoises d’octroi de concessions dans le cadre des dispositions du point 1 du
-présent Protocole, de la même manière qu’il s’occupe des demandes suisses. Les
-éventuelles exigences des autorités compétentes du Liechtenstein sont prises en considération par consentement mutuel. Le traitement des demandes comprend la participation à la procédure d’octroi de concession sous la forme d’une préparation des
-dispositions relatives aux concessions concernées, par ordre et au nom des autorités
-susmentionnées.
-L’octroi et la gestion des concessions aux termes du présent Protocole, ainsi que la
-perception de frais et d’émoluments, sont du ressort des autorités compétentes du
-Liechtenstein, conformément aux lois et ordonnances liechtensteinoises en vigueur.
-
-15
-
-0.784.195.141
-
-4
-
-Télécommunications
-
-Contrôle ultérieur de l’exploitation des concessions
-de radiocommunication (surveillance du marché)
-
-Les conditions et la procédure régissant le contrôle ultérieur de l’exploitation des
-concessions de radiocommunication mentionnées au point 2 du présent Protocole
-sont définies dans le protocole V sur la surveillance du marché.
-
-16
-
-Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
-
-0.784.195.141
-
-Protocole IV
-sur la coopération dans le domaine des installations de
-télécommunication
-1
-
-Principe de la coopération
-
-Le présent Protocole régit la coopération entre la Principauté du Liechtenstein et la
-Suisse en ce qui concerne la mise sur le marché, la mise en place et l’utilisation
-d’installations de télécommunication dans la Principauté.
-La coopération dans ce domaine tient compte du fait que le Liechtenstein fait à la
-fois partie du territoire douanier suisse et de l’Espace économique européen (EEE)
-et que le droit de l’accord douanier5 ainsi que le droit de l’EEE s’appliquent tous les
-deux (commercialisation parallèle des marchandises).
+Le présent Protocole régit la coopération entre la Principauté de Liechtenstein et la
+Suisse en ce qui concerne la mise sur le marché, la mise en place et l’exploitation
+d’installations de communication au Liechtenstein.
+La coopération dans ce domaine tient compte du fait que la Principauté de Liechtenstein fait à la fois partie du territoire douanier suisse et de l’Espace économique
+européen (EEE) et que le droit de l’accord douanier ainsi que le droit de l’EEE
+s’appliquent tous les deux («aptitude parallèle des marchandises à circuler»).
 Lorsque les deux droits divergent l’un de l’autre, la règle de conflit mentionnée à
-l’art. 3 de la convention du 2 novembre 1994 sur l’accord douanier6 s’applique. En
-pareil cas, les autorités d’exécution optent pour les procédures les plus simples possible.
-La coopération se rapporte aux installations de télécommunication au sens de
-l’art. 5, al. 1, let. f, de la TelG (Telekommunikationsgesetz = Loi sur les télécommunications) du 20 juin 1996, LGBl. 1996 No 132.
+l’art. 3 de la convention du 2 novembre 1994 sur l’accord douanier7 s’applique. En
+pareil cas, les autorités d’exécution optent pour les procédures les plus simples possibles.
+La coopération porte sur les installations de communication au sens de l’art. 3, al. 1,
+ch. 35, de la loi sur les communications (KomG) du 17 mars 2006, LGBl. 2006
+no 91.
 
 2
 2.1
 
 Contenu et domaines de la coopération
-Mise sur le marché d’installations de télécommunication
+Mise sur le marché d’installations de communication
 
 Les parties constatent qu’au moment de l’entrée en vigueur du présent Accord, le
-droit de l’accord douanier relatif à la mise sur le marché d’installations de télécommunication s’accorde pour l’essentiel avec le droit de l’EEE, plus particulièrement
-avec la directive 98/13/CE.
-En conformité avec le droit de l’EEE, la TelG et le droit de l’accord douanier, le
-gouvernement du Liechtenstein est compétent pour réglementer la mise sur le marché d’installations de télécommunication dans la Principauté. Dans le cadre de cette
-compétence, le gouvernement du Liechtenstein souhaite mettre sur pied un système
-administratif pour l’évaluation de la conformité des installations de télécommunication. Pour se conformer aux droits et obligations résultant du droit communautaire,
-le Liechtenstein mettra en vigueur une réglementation selon laquelle seront commercialisables toutes les installations de télécommunication mises en circulation
-dans un autre Etat de l’EEE ou dans un Etat tiers conformément au droit communautaire – notamment sur la base d’un Mutual Recognition Agreement (MRA). En
-outre, seront commercialisables au Liechtenstein toutes les installations de télécommunication qui ont été mises en circulation selon le droit de l’accord douanier.
-5
-6
+droit de l’accord douanier relatif à la mise sur le marché d’installations de communication correspond pour l’essentiel avec le droit de l’EEE, plus particulièrement
+avec la directive 99/5/CE.
+En conformité avec le droit de l’EEE, la loi sur les communications (KomG) et le
+droit de l’accord douanier, le gouvernement du Liechtenstein est compétent pour
+réglementer la mise sur le marché d’installations de communication dans la Principauté. Pour se conformer aux droits et obligations résultant du droit de l’EEE, le
+Liechtenstein a mis en vigueur une réglementation autorisant la circulation de toutes
+les installations de communication mises sur le marché dans un autre Etat de l’EEE
+ou dans un Etat tiers conformément au droit de l’EEE, notamment sur la base d’un
+Mutual Recognition Agreement (MRA). En outre, peuvent circuler au Liechtenstein
+toutes les installations de communication qui ont été mises sur le marché conformément au droit de l’accord douanier.
 
-RS 0.631.112.514
+6
+7
+
+12
+
+Nouvelle teneur selon la mod. du 9 déc. 2009, en vigueur depuis le 18 janv. 2010
+(RO 2010 4077).
 RS 0.631.112.514.6
 
-17
+Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
 
 0.784.195.141
 
-Télécommunications
-
 Pour appliquer le présent Protocole, l’OFCOM conseille et soutient les autorités
-compétentes du Liechtenstein lors de la mise sur pied d’un système pour l’évaluation de la conformité des installations de télécommunication, ainsi que pour des
-questions touchant à la mise sur le marché d’installations dans la Principauté. Ces
-activités de conseil et de soutien comprennent le traitement de demandes en tous
-genres, notamment en ce qui concerne:
+compétentes du Liechtenstein lors de la mise sur pied d’un système pour l’évaluation de la conformité des installations de communication, ainsi que pour les questions touchant à la mise sur le marché d’installations de communication dans la
+Principauté. Ces activités de conseil et de soutien comprennent le traitement de
+demandes en tous genres, notamment en ce qui concerne:
 a)
 
-la conformité des installations de télécommunication;
+la conformité des installations de communication;
 
 b)
 
-les conditions préalables et la procédure relatives à l’évaluation et à
-l’attestation de la conformité;
+les conditions et la procédure dans le cadre de l’évaluation et de l’attestation
+de la conformité;
 
 c)
 
@@ -759,88 +587,153 @@ les normes et prescriptions techniques;
 
 e)
 
-la reconnaissance d’organismes spécialisés étrangers comme organismes notifiés.
+la reconnaissance d’organismes spécialisés étrangers comme organismes
+notifiés.
 
 L’OFCOM fournit ses conseils et son soutien sur la base de normes européennes
-harmonisées – si elles existent, – ou alors sur les prescriptions ou les normes techniques suisses.
+harmonisées – si elles existent – et dans les autres cas, sur la base des prescriptions
+et le cas échéant des normes techniques suisses.
 
 2.2
 
-Mise en place et exploitation d’installations
-de télécommunication
+Mise sur le marché d’installations de communication
+dans les bandes de fréquences non harmonisées –
+Notification selon l’art. 6, al. 4, de la directive R&TTE
 
-En vertu du présent Protocole, la coopération vise la fourniture par l’OFCOM de
-conseils et d’un soutien aux autorités compétentes du Liechtenstein en matière de
-mise en place et d’utilisation d’installations de télécommunication dans la Principauté.
+La directive 99/5/EG sur les équipements hertziens et les équipements terminaux de
+télécommunications et la reconnaissance mutuelle de leur conformité (R&TTE),
+partie intégrante de l’Acquis Communautaire en vigueur dans la Principauté de
+Liechtenstein, a également été reprise matériellement en Suisse. Les ordonnances
+suisses correspondantes font partie du droit de l’accord douanier et sont en force au
+Liechtenstein sur la base de l’art. 4 de l’accord douanier.
+Afin de garantir une utilisation efficace du spectre des fréquences et d’éviter des
+perturbations, il convient conformément à l’art. 6, al. 4, de la directive R&TTE de
+notifier, avant la mise sur le marché, aux autorités responsables de la gestion des
+fréquences, les installations de radiocommunication respectant les exigences essentielles mais étant exploitées dans des bandes de fréquences non harmonisées.
+Nonobstant les dispositions du paragraphe 2.1 du présent Protocole, l’OFCOM
+reçoit également les notifications prévues à l’art. 6, al. 4, de la directive R&TTE
+pour le Liechtenstein, et examine si elles correspondent aux exigences suisses, qui
+s’appliquent également au Liechtenstein en vertu l’accord douanier. Dans ces cas,
+l’OFCOM indique explicitement dans sa réponse que la notification est également
+valable pour le territoire de la Principauté de Liechtenstein.
+L’AK communique les règles précitées aux personnes qui souhaitent mettre sur le
+marché liechtensteinois une installation conformément aux dispositions de la directive R&TTE, et publie les informations y relatives. Pour garantir la cohérence et
+simplifier les processus administratifs, l’AK peut, sur la base des dispositions de
+
+13
+
+0.784.195.141
+
+Télécommunications
+
+l’accord douanier, renvoyer directement aux exigences suisses applicables, notamment aux bases légales et aux spécifications d’interfaces.
+Si une personne souhaite mettre sur le marché une installation de radiocommunication uniquement dans la Principauté de Liechtenstein mais pas en Suisse, l’AK reçoit
+les notifications écrites y relatives. Dans ces cas, l’OFCOM examine la notification
+sur mandat de l’AK et prépare la réponse. L’OFCOM est chargé de traiter les notifications transmises via le portail européen OSN (One Stop Notification).
+L’OFCOM apporte son soutien à l’AK pour la notification selon l’art. 4 de la directive R&TTE des spécifications d’interfaces aux autorités de surveillance de l’AELE.
+L’AK examine les possibilités de satisfaire à cette obligation en renvoyant directement aux spécifications suisses applicables. L’OFCOM informe l’AK de toute
+modification des spécifications d’interfaces.
 
 2.3
 
-Contrôle ultérieur des installations de télécommunication
+Mise en place et exploitation d’installations
+de communication
+
+En vertu du présent Protocole, la coopération vise la fourniture par l’OFCOM de
+conseils et d’un soutien aux autorités compétentes du Liechtenstein en matière de
+mise en place et d’exploitation d’installations de communication dans la Principauté.
+
+2.4
+
+Contrôle ultérieur des installations de communication
 (surveillance du marché)
 
-Les conditions et la procédure régissant le contrôle ultérieur des installations mises
-sur le marché, mises en place et utilisées au Liechtenstein sont définies dans le protocole V sur la surveillance du marché.
+Les conditions et la procédure relatives au contrôle ultérieur des installations de
+communication mises sur le marché, mises en place et exploitées au Liechtenstein
+sont définies dans le protocole V sur la surveillance du marché.
 
-18
+2.5
+
+Représentation dans les instances internationales
+de radiocommunication
+
+Conformément à l’art. 6 de l’Accord, l’OFCOM représente la Principauté de Liechtenstein dans les instances internationales s’occupant des installations de communication et soumet régulièrement un rapport à l’AK. Cette disposition concerne notamment le TCAM.
+Les deux administrations réglementent les détails de la coopération telle que décrite
+au premier paragraphe dans une convention séparée qui n’est soumise à aucune
+forme spécifique. Elle contient notamment une liste des instances dans lesquelles
+l’OFCOM représente la Principauté de Liechtenstein de manière permanente. Si des
+procurations sont nécessaires, l’AK les établit et les délivre.
+
+14
 
 Coopération sur les aspects de la régulation - Ac. avec le Liechtenstein
 
 0.784.195.141
 
-Protocole V
+Protocole V8
 sur la coopération dans le domaine de la surveillance du marché
 1
 
 Principe de la coopération
 
 Dans les domaines réglementés par les protocoles II (gestion des fréquences), III
-(certaines concessions de radiocommunication) et IV (installations de télécommunication), une coopération en matière de surveillance du marché est indispensable au
-Liechtenstein. La coopération dans les domaines relevant des protocoles III et IV est
-régie par le présent Protocole. Pour les détails de la coopération en matière de gestion des fréquences, le protocole II fait foi.
-Par «surveillance du marché», le présent Protocole entend les mesures relevant de la
-souveraineté étatique ou non et visant à déterminer si la réglementation du Liechtenstein est respectée dans les domaines des protocoles II, III et IV. Les autorités compétentes du Liechtenstein sont chargées de la poursuite et du jugement des infractions. Les mesures de surveillance du marché dans la Principauté reposent sur les
-dispositions des lois et des ordonnances du Liechtenstein, et, le cas échéant, sur les
-dispositions des concessions particulières ou générales octroyées dans la Principauté.
-Dans le cadre de la coopération aux termes du présent Protocole, les autorités
-d’exécution s’informent mutuellement des infractions et des autres faits qui pourraient avoir des répercussions dans le domaine de souveraineté de l’autre partie dans
-les domaines réglementés par les protocoles II, III et IV.
+(droits d’utilisation de fréquences déterminés pour des installations de radiocommunication) et IV (installations de communication), une coopération en matière de
+surveillance du marché au Liechtenstein est nécessaire. La coopération dans les
+domaines relevant des protocoles III et IV est régie par le présent Protocole. Pour les
+détails de la coopération en matière de gestion des fréquences, le protocole II fait
+foi.
+Par «surveillance du marché», le présent Protocole entend toutes les mesures, relevant de la puissance publique ou non, prises pour déterminer si la réglementation du
+Liechtenstein est respectée dans les domaines des protocoles II, III et IV. Les autorités compétentes du Liechtenstein sont chargées de la poursuite et du jugement des
+infractions. Les mesures prises dans le cadre de la surveillance du marché dans la
+Principauté reposent sur les dispositions des lois et des ordonnances du Liechtenstein.
+Dans le cadre de la coopération prévue aux termes du présent Protocole, les autorités
+d’exécution s’informent mutuellement des infractions et des autres faits qui pourraient avoir des répercussions sur le territoire de l’autre partie dans les domaines
+réglementés par les protocoles II, III et IV.
 
 2
 
 Contenu et domaines de la coopération
 
 La coopération au sens du présent Protocole porte sur une participation de
-l’OFCOM aux mesures prises hors de la souveraineté étatique par les autorités compétentes du Liechtenstein en matière de surveillance du marché. Elle a lieu par consentement mutuel, ainsi qu’à la demande des autorités compétentes du Liechtenstein,
-et consiste en la fourniture de conseils et d’un soutien aux autorités liechtensteinoises dans un cas particulier, ou sur place si nécessaire.
+l’OFCOM aux mesures prises sans la puissance publique par les autorités compétentes du Liechtenstein en matière de surveillance du marché. Elle a lieu par
+consentement mutuel et sur la demande des autorités compétentes du Liechtenstein,
+et consiste en la fourniture de conseils et d’un soutien aux autorités liechtensteinoises dans un cas particulier, sur place le cas échéant.
 
 2.1
 
-Certaines concessions de radiocommunication
+Droits d’utilisation de fréquences déterminés
+pour les installations de radiocommunication
 
-Les autorités compétentes du Liechtenstein sont chargées du contrôle ultérieur de
-l’exploitation des concessions de radiocommunication prévues dans le protocole III.
-Lors de perturbations ou en cas d’exploitation non réglementaire, ces autorités prennent les mesures de surveillance du marché qui s’imposent. Sur demande, l’OFCOM
-leur fournit conseils et soutien, tout particulièrement lors du contrôle des rapports
-d’essai, des certificats de conformité et d’autres pièces justificatives, ainsi que lors
-de la réalisation et de l’évaluation de mesures. Si rien d’autre n’a été convenu,
-l’OFCOM établit un rapport approprié à l’intention des autorités compétentes du
-Liechtenstein.
-19
+Les autorités compétentes du Liechtenstein sont chargées du contrôle de l’exercice
+des droits d’utilisation de fréquences pour les installations de communication prévus
+dans le protocole III. Lors de perturbations ou en cas d’exercice non conforme de
+
+8
+
+Nouvelle teneur selon la mod. du 9 déc. 2009, en vigueur depuis le 18 janv. 2010
+(RO 2010 4077).
+
+15
 
 0.784.195.141
 
-2.2
-
 Télécommunications
 
-Installations de télécommunication
+ces droits d’utilisation, les autorités compétentes du Liechtenstein prennent les
+mesures de surveillance du marché nécessaires. Sur mandat, l’OFCOM leur fournit
+conseils et soutien.
+
+2.2
+
+Installations de communication
 
 Les autorités compétentes du Liechtenstein sont chargées du contrôle ultérieur des
-installations de télécommunication mises sur le marché, mises en place et exploitées
-dans la Principauté. Elles prennent les mesures de surveillance du marché qui
-s’imposent. Sur demande, l’OFCOM leur fournit conseils et soutien, tout particulièrement lors du contrôle des rapports d’essai, des certificats de conformité et
-d’autres pièces justificatives, ainsi que lorsque des mesures doivent être effectuées et
-analysées. Si rien d’autre n’a été convenu, l’OFCOM établit un rapport approprié à
-l’intention des autorités compétentes du Liechtenstein.
+installations de communication mises sur le marché, mises en place et exploitées
+dans la Principauté. Elles prennent les mesures de surveillance du marché nécessaires. Sur mandat, l’OFCOM leur fournit conseils et soutien, en particulier lors du
+contrôle de rapports d’essai, de certificats de conformité et d’autres pièces justificatives, ainsi que lors de l’exécution et l’analyse de mesures. L’OFCOM apporte
+également son soutien aux autorités du Liechtenstein en lui transmettant des informations relatives à la surveillance du marché recueillies sur la base de déclarations
+de douane ou d’autres sources. Une indemnisation forfaitaire est versée à l’OFCOM
+pour le surcroît de travail occasionné par l’acquisition et la transmission de données
+et la formation correspondante des collaborateurs.
 
-20
+16
