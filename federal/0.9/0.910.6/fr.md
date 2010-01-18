@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Traité international du 3 novembre 2001 sur les ressources phytogénétiques pour l'alimentation et l'agriculture (avec appendices)"
 lang: "fr"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-fr-pdf-a.pdf"
+version: "2010-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 18 juin 20041
 Instrument de ratification déposé par la Suisse le 22 novembre 2004
 Entré en vigueur pour la Suisse le 20 février 2005
 
-(Etat le 5 novembre 2007)
+(Etat le 19
+
+janvier 2010)
 
 Préambule
 Les Parties contractantes,
@@ -249,7 +251,8 @@ d)
 
 e)
 
-promouvoir, selon qu’il convient, une utilisation accrue des plantes cultivées, des variétés et des espèces sous-utilisées, locales ou adaptées aux conditions locales;
+promouvoir, selon qu’il convient, une utilisation accrue des plantes cultivées, des variétés et des espèces sous-utilisées, locales ou adaptées aux
+conditions locales;
 
 f)
 
@@ -292,8 +295,8 @@ ressources phytogénétiques pour l’alimentation et l’agriculture;
 b)
 
 de renforcer les activités internationales visant à promouvoir la conservation,
-l’évaluation, la documentation, l’amélioration génétique, la sélection végétale, la multiplication des semences ainsi que, conformément à la Partie IV,
-le partage, l’accès à et l’échange de ressources phytogénétiques pour l’alimentation et l’agriculture et des informations et technologies appropriées;
+l’évaluation, la documentation, l’amélioration génétique, la sélection végétale, la multiplication des semences ainsi que, conformément à la Partie IV, le
+partage, l’accès à et l’échange de ressources phytogénétiques pour l’alimentation et l’agriculture et des informations et technologies appropriées;
 
 c)
 
@@ -822,8 +825,7 @@ c)
 
 Les Parties contractantes qui sont des pays développés fournissent aussi, et
 les Parties contractantes qui sont des pays en développement et les Parties
-contractantes en transition bénéficient des ressources financières pour la
-mise en œuvre du présent Traité par des voies bilatérales, régionales et multilatérales. Ces voies comprennent le mécanisme visé à l’art. 19.3 f).
+contractantes en transition bénéficient des ressources financières pour la mise en œuvre du présent Traité par des voies bilatérales, régionales et multilatérales. Ces voies comprennent le mécanisme visé à l’art. 19.3 f).
 
 d)
 
@@ -1396,8 +1398,8 @@ alpina, annua, pratensis
 laxum
 
 Autres fourrages
-Atriplex
 halimus, nummularia
+Atriplex
 Salsola
 vermiculata
 
@@ -1559,7 +1561,7 @@ celle-ci décide si elle est ou non compétente.
 
 Agriculture
 
-Champ d’application le 5 novembre 20078
+Champ d’application le 19 janvier 20108
 Etats parties
 
 Ratification
@@ -1574,6 +1576,7 @@ Arménie
 Australie
 Autriche*
 Bangladesh
+Belgique*
 Bénin
 Bhoutan
 Brésil
@@ -1584,13 +1587,13 @@ Cambodge
 Cameroun
 Canada
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
 Costa Rica
 Côte d’Ivoire
+Croatie
 Cuba
 Danemark*
 Djibouti
@@ -1602,9 +1605,8 @@ Erythrée
 Espagne*
 Estonie
 Ethiopie
+Fidji
 Finlande*
-France
-Gabon
 
 9 novembre
 13 décembre
@@ -1615,6 +1617,7 @@ Gabon
 12 décembre
 4 novembre
 14 novembre
+2 octobre
 24 février
 2 septembre
 22 juin
@@ -1625,73 +1628,13 @@ Gabon
 19 décembre
 10 juin
 15 septembre
-
-2006 A
-2002 A
-2004
-2006
-2005 A
-2007 A
-2005
-2005
-2003
-2006 A
-2003
-2006
-2004 A
-2006
-2006
-2002
-2005
-2002
-2003
-
-7 février
-29 juin
-29 juin
-12 juin
-15 janvier
-18 juin
-14 mars
-2 février
-29 juin
-25 mai
-29 juin
-20 septembre
-29 mars
-5 mars
-26 juillet
-29 juin
-19 mars
-29 juin
-29 juin
-
-2007
-2004
-2004
-2006
-2006
-2007
-2006
-2006
-2004
-2006
-2004
-2006
-2005
-2006
-2006
-2004
-2006
-2004
-2004
-
-31 mars
 14 septembre
 5 juin
 16 juillet
+20 janvier
 14 novembre
 25 juin
+6 août
 16 septembre
 31 mars
 8 mai
@@ -1703,16 +1646,42 @@ Gabon
 31 mars
 31 mars
 18 juin
+9 juillet
 31 mars
-11 juillet
-13 novembre
 
+8
+
+30
+
+Entrée en vigueur
+
+2006 A
+2002 A
 2004
+2006
+2005 A
+2007 A
+2005
+2005
+2003
+2007
+2006 A
+2003
+2006
+2004 A
+2006
+2006
+2002
+2005
+2002
+2003
 2004 A
 2003 A
 2003 A
+2009 A
 2006
 2003
+2009 A
 2004
 2004
 2006 A
@@ -1724,16 +1693,36 @@ Gabon
 2004
 2004 A
 2003
+2008 A
 2004
-2005
-2006
 
+7 février
+29 juin
+29 juin
+12 juin
+15 janvier
+18 juin
+14 mars
+2 février
+29 juin
+30 janvier
+25 mai
+29 juin
+20 septembre
+29 mars
+5 mars
+26 juillet
+29 juin
+19 mars
+29 juin
 29 juin
 13 décembre
 29 juin
 29 juin
+19 avril
 12 février
 29 juin
+3 novembre
 15 décembre
 29 juin
 6 août
@@ -1745,16 +1734,36 @@ Gabon
 29 juin
 29 juin
 29 juin
+6 octobre
 29 juin
-9 octobre
-11 février
 
-2004
-2004
-2004
-2004
 2007
 2004
+2004
+2006
+2006
+2007
+2006
+2006
+2004
+2008
+2006
+2004
+2006
+2005
+2006
+2006
+2004
+2006
+2004
+2004
+2004
+2004
+2004
+2009
+2007
+2004
+2009
 2004
 2004
 2006
@@ -1766,18 +1775,11 @@ Gabon
 2004
 2004
 2004
+2008
 2004
-2005
-2007
-
-8
-
-30
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.910.6
 
@@ -1788,6 +1790,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+France
+Gabon
 Ghana
 Grèce*
 Guatemala
@@ -1805,6 +1809,7 @@ Italie*
 Jamaïque
 Jordanie
 Kenya
+Kirghizistan
 Kiribati
 Koweït
 Laos
@@ -1825,15 +1830,14 @@ Maurice
 Mauritanie
 Myanmar*
 Namibie
+Népal
 Nicaragua
 Niger
 Norvège
 Oman
-Ouganda
-Pakistan
-Panama
-Paraguay
 
+11 juillet
+13 novembre
 28 octobre
 31 mars
 1er février
@@ -1851,6 +1855,7 @@ Paraguay
 14 mars
 30 mai
 27 mai
+30 août
 13 décembre
 2 septembre
 14 mars
@@ -1871,17 +1876,16 @@ Paraguay
 11 février
 4 décembre
 7 octobre
+10 janvier
 22 novembre
 27 octobre
 3 août
 14 juillet
-25 mars
-2 septembre
-13 mars
-3 janvier
 
 Entrée en vigueur
 
+2005
+2006
 2002
 2004
 2006
@@ -1899,6 +1903,7 @@ Entrée en vigueur
 2006 A
 2002
 2003 A
+2009 A
 2005 A
 2003 A
 2006 A
@@ -1919,15 +1924,14 @@ Entrée en vigueur
 2003 A
 2002 A
 2004
+2010 A
 2002 A
 2004
 2004
 2004 A
-2003 A
-2003 A
-2006 A
-2003
 
+9 octobre
+11 février
 29 juin
 29 juin
 1er mai
@@ -1945,6 +1949,7 @@ Entrée en vigueur
 12 juin
 29 juin
 29 juin
+27 novembre
 13 mars
 29 juin
 12 juin
@@ -1965,15 +1970,14 @@ Entrée en vigueur
 29 juin
 29 juin
 29 juin
+9 avril
 29 juin
 29 juin
 1er novembre
 12 octobre
-29 juin
-29 juin
-11 juin
-29 juin
 
+2005
+2007
 2004
 2004
 2006
@@ -1991,6 +1995,7 @@ Entrée en vigueur
 2006
 2004
 2004
+2009
 2006
 2004
 2006
@@ -2011,13 +2016,10 @@ Entrée en vigueur
 2004
 2004
 2004
+2010
 2004
 2004
 2004
-2004
-2004
-2004
-2006
 2004
 31
 
@@ -2030,11 +2032,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ouganda
+Pakistan
+Palaos
+Panama
+Paraguay
 Pays-Bas
 Pérou
 Philippines
 Pologne*
 Portugal
+Qatar
 République centrafricaine
 République tchèque
 Roumanie
@@ -2055,17 +2063,24 @@ Tchad
 Trinité-et-Tobago
 Tunisie
 Turquie
+Union européenne*
 Uruguay
 Venezuela
 Yémen
 Zambie
 Zimbabwe
 
+25 mars
+2 septembre
+5 août
+13 mars
+3 janvier
 18 novembre
 5 juin
 28 septembre
 7 février
 7 novembre
+1er juillet
 4 août
 31 mars
 31 mai
@@ -2086,6 +2101,7 @@ Zimbabwe
 27 octobre
 8 juin
 7 juin
+31 mars
 1er mars
 17 mai
 1er mars
@@ -2098,11 +2114,17 @@ Zimbabwe
 
 Entrée en vigueur
 
+2003 A
+2003 A
+2008 A
+2006 A
+2003
 2005
 2003
 2006 A
 2005 A
 2006
+2008 A
 2003
 2004 A
 2005 A
@@ -2123,17 +2145,24 @@ Entrée en vigueur
 2004 A
 2004
 2007
+2004
 2006
 2005
 2006 A
 2006
 2005
 
+29 juin
+29 juin
+2 novembre
+11 juin
+29 juin
 16 février
 29 juin
 27 décembre
 8 mai
 5 février
+28 septembre
 29 juin
 29 juin
 29 août
@@ -2154,17 +2183,24 @@ Entrée en vigueur
 25 janvier
 29 juin
 5 septembre
+29 juin
 30 mai
 15 août
 30 mai
 11 juin
 3 octobre
 
+2004
+2004
+2008
+2006
+2004
 2006
 2004
 2006
 2005
 2007
+2008
 2004
 2004
 2005
@@ -2185,15 +2221,16 @@ Entrée en vigueur
 2005
 2004
 2007
+2004
 2006
 2005
 2006
 2006
 2005
 
-Déclarations
-Les déclarations ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de
-l’Organisation des Nations Unies pour l’Alimentation et l’Agriculture:
-http://www.fao.org/Legal/treaties/treaty-e.htm, ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Déclarations.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’Alimentation et l’Agriculture: http://www.fao.org/Legal/treaties/list1-f.htm, ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
