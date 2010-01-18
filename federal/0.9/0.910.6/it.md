@@ -4,14 +4,12 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Trattato internazionale del 3 novembre 2001 sulle risorse fitogenetiche per l'alimentazione e l'agricoltura (con allegati)"
 lang: "it"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-it-pdf-a.pdf"
+version: "2010-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
-
-0.910.6
 
 Trattato internazionale
 sulle risorse fitogenetiche per l’alimentazione e l’agricoltura
@@ -20,7 +18,7 @@ Approvato dall’Assemblea federale il 18 giugno 20042
 Ratificato con strumenti depositati dalla Svizzera il 22 novembre 2004
 Entrato in vigore per la Svizzera il 20 febbraio 2005
 
-(Stato 5 novembre 2007)
+(Stato 19 gennaio 2010)
 
 Preambolo
 Le Parti contraenti,
@@ -833,17 +831,19 @@ l’agricoltura.
 c)
 
 Le Parti contraenti che sono paesi in via di sviluppo e paesi in transizione
-beneficiano, inoltre, delle risorse finanziarie fornite, per l’attuazione del presente Trattato, dalle Parti contraenti che sono paesi sviluppati attraverso
+beneficiano, inoltre, delle risorse finanziarie fornite, per l’attuazione del
+presente Trattato, dalle Parti contraenti che sono paesi sviluppati attraverso
 canali bilaterali, regionali e multilaterali, tra cui il meccanismo finanziario di
 cui all’articolo 19.3 f).
 
 d)
 
-Ogni Parte contraente si impegna a promuovere attività nazionali per la conservazione e l’uso sostenibile delle risorse fitogenetiche per l’alimentazione e
-l’agricoltura e a stanziare risorse finanziarie per tali attività secondo le proprie
-capacità e i propri mezzi finanziari. Le risorse finanziarie stanziate non potranno essere utilizzate per fini non conformi alle disposizioni del presente
-Trattato e, in particolare, nei settori legati al commercio internazionale dei
-prodotti;
+Ogni Parte contraente si impegna a promuovere attività nazionali per la
+conservazione e l’uso sostenibile delle risorse fitogenetiche per
+l’alimentazione e l’agricoltura e a stanziare risorse finanziarie per tali attività
+secondo le proprie capacità e i propri mezzi finanziari. Le risorse finanziarie
+stanziate non potranno essere utilizzate per fini non conformi alle disposizioni
+del presente Trattato e, in particolare, nei settori legati al commercio internazionale dei prodotti;
 
 e)
 
@@ -1293,8 +1293,8 @@ Riso
 Oryza
 Miglio perlato
 Pennisetum
-Fagiolo
 Phaseolus
+Fagiolo
 Pisello
 Pisum
 Segale
@@ -1525,12 +1525,6 @@ Qualsiasi controversia tra le parti in causa riguardante l’interpretazione o l
 della decisione può essere sottoposta da una delle parti al tribunale arbitrale che ha
 pronunciato la decisione.
 
-27
-
-0.910.6
-
-Agricoltura
-
 Parte 2: Conciliazione
 Art. 1
 La commissione di conciliazione viene costituita su richiesta di una delle parti in
@@ -1546,6 +1540,12 @@ abbiano o meno lo stesso interesse, esse nominano i propri membri separatamente.
 Art. 3
 Qualora alcune parti in causa non abbiano nominato i propri membri entro due mesi
 dalla domanda di costituzione della commissione di conciliazione, su richiesta della
+27
+
+0.910.6
+
+Agricoltura
+
 parte in causa che ha presentato detta domanda, il direttore generale della FAO
 procede alle nomine necessarie entro un nuovo termine di due mesi.
 Art. 4
@@ -1567,7 +1567,7 @@ commissione a decidere se è competente o meno.
 
 Risorse fitogenetiche per l’alimentazione e l’agricoltura
 
-Campo d'applicazione il 5 novembre 20079
+Campo di applicazione il 19 gennaio 20109
 Stati partecipanti
 
 Ratifica
@@ -1581,6 +1581,7 @@ Armenia
 Australia
 Austria*
 Bangladesh
+Belgio*
 Benin
 Bhutan
 Brasile
@@ -1593,12 +1594,13 @@ Canada
 Ceca, Repubblica
 Ciad
 Cipro
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
+Corea (Sud)
 Costa Rica
 Côte d'Ivoire
+Croazia
 Cuba
 Danimarca*
 Ecuador
@@ -1608,11 +1610,9 @@ Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Figi
 Filippine
 Finlandia*
-Francia
-Gabon
-Germania*
 
 9 novembre
 13 dicembre
@@ -1622,6 +1622,7 @@ Germania*
 12 dicembre
 4 novembre
 14 novembre
+2 ottobre
 24 febbraio
 2 settembre
 22 giugno
@@ -1634,12 +1635,13 @@ Germania*
 31 marzo
 14 marzo
 15 settembre
-31 marzo
 14 settembre
 5 giugno
 16 luglio
+20 gennaio
 14 novembre
 25 giugno
+6 agosto
 16 settembre
 31 marzo
 7 maggio
@@ -1649,10 +1651,8 @@ Germania*
 10 giugno
 31 marzo
 18 giugno
+9 luglio
 28 settembre
-31 marzo
-11 luglio
-13 novembre
 31 marzo
 
 9
@@ -1667,6 +1667,7 @@ Entrata in vigore
 2005
 2005
 2003
+2007
 2006 A
 2003
 2006
@@ -1679,12 +1680,13 @@ Entrata in vigore
 2004 A
 2006
 2003
-2004
 2004 A
 2003 A
 2003 A
+2009 A
 2006
 2003
+2009 A
 2004
 2004
 2004 A
@@ -1694,10 +1696,8 @@ Entrata in vigore
 2002
 2004 A
 2003
+2008 A
 2006 A
-2004
-2005
-2006
 2004
 
 7 febbraio
@@ -1708,6 +1708,7 @@ Entrata in vigore
 14 marzo
 2 febbraio
 29 giugno
+30 gennaio
 25 maggio
 29 giugno
 20 settembre
@@ -1720,12 +1721,13 @@ Entrata in vigore
 29 giugno
 12 giugno
 29 giugno
-29 giugno
 13 dicembre
 29 giugno
 29 giugno
+19 aprile
 12 febbraio
 29 giugno
+3 novembre
 15 dicembre
 29 giugno
 29 giugno
@@ -1735,11 +1737,9 @@ Entrata in vigore
 29 giugno
 29 giugno
 29 giugno
+6 ottobre
 27 dicembre
 29 giugno
-9 ottobre
-11 febbraio
-29 giugno
 
 2007
 2004
@@ -1749,6 +1749,7 @@ Entrata in vigore
 2006
 2006
 2004
+2008
 2006
 2004
 2006
@@ -1764,9 +1765,10 @@ Entrata in vigore
 2004
 2004
 2004
-2004
+2009
 2007
 2004
+2009
 2004
 2004
 2004
@@ -1776,14 +1778,12 @@ Entrata in vigore
 2004
 2004
 2004
+2008
 2006
 2004
-2005
-2007
-2004
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 29
 
@@ -1796,6 +1796,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Francia
+Gabon
+Germania*
 Ghana
 Giamaica
 Gibuti
@@ -1810,9 +1813,9 @@ Indonesia
 Iran
 Irlanda*
 Islanda
-Isole Cook
 Italia*
 Kenya
+Kirghizistan
 Kiribati
 Kuwait
 Laos
@@ -1833,15 +1836,15 @@ Mauritania
 Maurizio
 Myanmar*
 Namibia
+Nepal
 Nicaragua
 Niger
 Norvegia
-Oman
-Paesi Bassi
-Pakistan
-Panama
-Paraguay
+Isole Cook
 
+11 luglio
+13 novembre
+31 marzo
 28 ottobre
 14 marzo
 8 maggio
@@ -1856,9 +1859,9 @@ Paraguay
 28 aprile
 31 marzo
 7 agosto
-2 dicembre
 18 maggio
 27 maggio
+30 agosto
 13 dicembre
 2 settembre
 14 marzo
@@ -1879,19 +1882,19 @@ Paraguay
 27 marzo
 4 dicembre
 7 ottobre
+10 gennaio
 22 novembre
 27 ottobre
 3 agosto
-14 luglio
-18 novembre
-2 settembre
-13 marzo
-3 gennaio
+2 dicembre
 
 30
 
 Entrata in vigore
 
+2005
+2006
+2004
 2002
 2006 A
 2006 A
@@ -1906,9 +1909,9 @@ Entrata in vigore
 2006
 2004
 2007 A
-2004 A
 2004
 2003 A
+2009 A
 2005 A
 2003 A
 2006 A
@@ -1929,15 +1932,18 @@ Entrata in vigore
 2003 A
 2002 A
 2004
+2010 A
 2002 A
 2004
 2004
 2004 A
-2005
-2003 A
-2006 A
-2003
 
+9 ottobre
+2005
+11 febbraio
+2007
+29 giugno
+2004
 29 giugno
 2004
 12 giugno
@@ -1965,12 +1971,11 @@ Entrata in vigore
 29 giugno
 2004
 5 novembre 2007
-2 marzo
-2005
 29 giugno
 2004
 29 giugno
 2004
+27 novembre 2009
 13 marzo
 2006
 29 giugno
@@ -2010,21 +2015,15 @@ Entrata in vigore
 2004
 29 giugno
 2004
+9 aprile
+2010
 29 giugno
 2004
 29 giugno
 2004
 1° novembre 2004
-12 ottobre
-2004
-16 febbraio
-2006
-29 giugno
-2004
-11 giugno
-2006
-29 giugno
-2004
+2 marzo
+2005
 
 0.910.6
 
@@ -2035,9 +2034,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Oman
+Paesi Bassi
+Pakistan
+Palau
+Panama
+Paraguay
 Perù
 Polonia*
 Portogallo
+Qatar
 Regno Unito*
 Rep. Centrafricana
 Romania
@@ -2059,15 +2065,23 @@ Tunisia
 Turchia
 Uganda
 Ungheria
+Unione europea*
 Uruguay
 Venezuela
 Yemen
 Zambia
 Zimbabwe
 
+14 luglio
+18 novembre
+2 settembre
+5 agosto
+13 marzo
+3 gennaio
 5 giugno
 7 febbraio
 7 novembre
+1° luglio
 31 marzo
 4 agosto
 31 maggio
@@ -2089,6 +2103,7 @@ Zimbabwe
 7 giugno
 25 marzo
 4 marzo
+31 marzo
 1° marzo
 17 maggio
 1° marzo
@@ -2099,9 +2114,16 @@ Zimbabwe
 
 Entrata in vigore
 
+2004 A
+2005
+2003 A
+2008 A
+2006 A
+2003
 2003
 2005 A
 2006
+2008 A
 2004
 2003
 2005 A
@@ -2123,15 +2145,23 @@ Entrata in vigore
 2007
 2003 A
 2004 A
+2004
 2006
 2005
 2006 A
 2006
 2005
 
+12 ottobre
+16 febbraio
+29 giugno
+2 novembre
+11 giugno
+29 giugno
 29 giugno
 8 maggio
 5 febbraio
+28 settembre
 29 giugno
 29 giugno
 29 agosto
@@ -2153,6 +2183,7 @@ Entrata in vigore
 5 settembre
 29 giugno
 29 giugno
+29 giugno
 30 maggio
 15 agosto
 30 maggio
@@ -2160,27 +2191,35 @@ Entrata in vigore
 3 ottobre
 
 2004
+2006
+2004
+2008
+2006
+2004
+2004
 2005
+2007
+2008
+2004
+2004
+2005
+2004
+2006
+2006
+2006
+2006
+2004
+2004
+2006
+2004
+2004
+2004
+2005
+2004
+2005
+2004
 2007
 2004
-2004
-2005
-2004
-2006
-2006
-2006
-2006
-2004
-2004
-2006
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2007
 2004
 2004
 2006
@@ -2189,7 +2228,7 @@ Entrata in vigore
 2006
 2005
 
-Dichiarazioni
+Dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
 consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’alimentazione e
 l’agricoltura: http://www.fao.org/Legal/treaties/list1-f.htm oppure ottenuto presso la

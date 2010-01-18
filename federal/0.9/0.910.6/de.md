@@ -4,8 +4,8 @@ sr: "0.910.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/298"
 title: "Internationaler Vertrag vom 3. November 2001 über pflanzengenetische Ressourcen für Ernährung und Landwirtschaft (mit Anlagen)"
 lang: "de"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20070927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20070927-de-pdf-a.pdf"
+version: "2010-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/298/20100119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-298-20100119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 22. November 2004
 In Kraft getreten für die Schweiz am 20. Februar 2005
 
-(Stand am 5. November 2007)
+(Stand am 19. Januar 2010)
 
 Präambel
 Die Vertragsparteien,
@@ -43,12 +43,11 @@ ferner in Anerkennung dessen, dass pflanzengenetische Ressourcen für Ernährung
 und Landwirtschaft unentbehrliche Rohstoffe für eine genetische Verbesserung der
 Nutzpflanzen darstellen – ob durch Auswahl der Bauern, klassische Pflanzenzüchtung oder moderne Biotechnologien – und für die Anpassung an unvorhersehbare
 Umweltveränderungen und künftige menschliche Bedürfnisse wesentlich sind;
-in Bekräftigung dessen, dass die früheren, heutigen und künftigen Beiträge der
-Bauern aller Regionen der Welt, insbesondere in den Ursprungs- und Diversitäts-
 
 AS 2005 1789; BBl 2003 7295
 1
-Übersetzung des französischen Originaltextes (RO 2005 1789).
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 AS 2005 1787
 
@@ -58,7 +57,8 @@ AS 2005 1787
 
 Landwirtschaft
 
-zentren, zur Erhaltung, Verbesserung und Bereitstellung dieser Ressourcen die
+in Bekräftigung dessen, dass die früheren, heutigen und künftigen Beiträge der
+Bauern aller Regionen der Welt, insbesondere in den Ursprungs- und Diversitätszentren, zur Erhaltung, Verbesserung und Bereitstellung dieser Ressourcen die
 Grundlage für die Rechte der Bauern darstellen;
 sowie in Bekräftigung dessen, dass die in diesem Vertrag anerkannten Rechte zur
 Zurückbehaltung und Nutzung sowie zum Austausch und Verkauf von auf dem
@@ -116,8 +116,7 @@ Art. 2
 Begriffsbestimmungen
 
 Im Sinne dieses Vertrags gelten für die nachstehenden Begriffe die folgenden Begriffsbestimmungen. Diese Begriffsbestimmungen sollen sich nicht auf den Warenhandel erstrecken.
-«In-situ-Erhaltung» bedeutet die Erhaltung von Ökosystemen und natürlichen
-Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
+«In-situ-Erhaltung» bedeutet die Erhaltung von Ökosystemen und natürlichen Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
 gezüchteter Pflanzenarten – in der Umgebung, in der sie ihre besonderen Eigenschaften entwickelt haben.
 «Ex-situ-Erhaltung» bedeutet die Erhaltung pflanzengenetischer Ressourcen für
 Ernährung und Landwirtschaft ausserhalb ihres natürlichen Lebensraums.
@@ -129,9 +128,6 @@ Taxons der untersten bekannten Rangstufe, die durch die reproduzierbare Auspräg
 werden kann.
 «Ex-situ-Sammlung» bedeutet eine Sammlung pflanzengenetischer Ressourcen für
 Ernährung und Landwirtschaft, die ausserhalb ihres natürlichen Lebensraums aufbewahrt werden.
-«Ursprungszentrum» bedeutet ein geographisches Gebiet, in dem eine Pflanzenart,
-ob domestiziert oder in Wildform, zuerst ihre besonderen Eigenschaften entwickelt
-hat.
 
 4
 
@@ -143,6 +139,9 @@ SR 0.451.43
 
 Landwirtschaft
 
+«Ursprungszentrum» bedeutet ein geographisches Gebiet, in dem eine Pflanzenart,
+ob domestiziert oder in Wildform, zuerst ihre besonderen Eigenschaften entwickelt
+hat.
 «Zentrum der Nutzpflanzenvielfalt» bedeutet ein geographisches Gebiet mit einem
 hohen Mass an genetischer Vielfalt für Pflanzenarten unter In-situ-Bedingungen.
 Art. 3
@@ -175,9 +174,9 @@ sofern angebracht,
 a)
 
 pflanzengenetische Ressourcen für Ernährung und Landwirtschaft erfassen
-und inventarisieren, wobei Art und Ausmass der genetischen Variation
-bestehender Populationen – einschliesslich solcher mit potentiellem Nutzen
-– zu berücksichtigen sind und, soweit möglich, alle sie bedrohenden Gefahren bewerten;
+und inventarisieren, wobei Art und Ausmass der genetischen Variation bestehender Populationen – einschliesslich solcher mit potentiellem Nutzen –
+zu berücksichtigen sind und, soweit möglich, alle sie bedrohenden Gefahren
+bewerten;
 
 b)
 
@@ -187,8 +186,7 @@ oder potentiell nutzbare pflanzengenetische Ressourcen fördern;
 c)
 
 die Bemühungen von Bauern und ortsansässigen Gemeinschaften um
-On-farm-Bewirtschaftung und -Erhaltung ihrer pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft gegebenenfalls fördern oder
-unterstützen;
+On-farm-Bewirtschaftung und -Erhaltung ihrer pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft gegebenenfalls fördern oder unterstützen;
 
 d)
 
@@ -196,19 +194,18 @@ die In-situ-Erhaltung von verwandten Wildarten der Nutzpflanzen und von
 Wildpflanzen für die Nahrungsmittelerzeugung – auch in Schutzgebieten –
 fördern und zwar durch Unterstützung unter anderem der Bemühungen eingeborener und ortsansässiger Gemeinschaften;
 
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
 e)
 
 zusammenarbeiten, um die Entwicklung eines effizienten und nachhaltigen
 Systems der Ex-situ-Erhaltung zu fördern, wobei sie die Notwendigkeit einer
 geeigneten Dokumentation, Charakterisierung, Regeneration und Evaluierung gebührend berücksichtigen sowie zu diesem Zweck die Entwicklung
-und Weitergabe geeigneter Technologien fördern, um die nachhaltige Nut-
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
-zung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft zu
+und Weitergabe geeigneter Technologien fördern, um die nachhaltige Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft zu
 verbessern;
+
 f)
 
 die Erhaltung der Keimfähigkeit, des Umfangs der genetischen Variation
@@ -241,8 +238,7 @@ und Schädlingen anwenden;
 c)
 
 gegebenenfalls die Förderung von pflanzenzüchterischen Bemühungen,
-durch die unter Beteiligung der Bauern insbesondere in Entwicklungsländern die Kapazitäten zur Entwicklung von Sorten ausgebaut werden, die
-besonders an soziale, ökonomische und ökologische Bedingungen, auch an
+durch die unter Beteiligung der Bauern insbesondere in Entwicklungsländern die Kapazitäten zur Entwicklung von Sorten ausgebaut werden, die besonders an soziale, ökonomische und ökologische Bedingungen, auch an
 marginalen Standorten, angepasst sind;
 
 d)
@@ -252,8 +248,13 @@ steht;
 
 e)
 
-gegebenenfalls die Förderung der erweiterten Nutzung lokaler und lokal
-angepasster Nutzpflanzen, Sorten und unzureichend genutzter Arten;
+gegebenenfalls die Förderung der erweiterten Nutzung lokaler und lokal angepasster Nutzpflanzen, Sorten und unzureichend genutzter Arten;
+
+5
+
+0.910.6
+
+Landwirtschaft
 
 f)
 
@@ -261,12 +262,6 @@ gegebenenfalls die Unterstützung der breiteren Nutzung der Vielfalt an Sorten u
 Nutzung von Nutzpflanzen und die Schaffung enger Verbindungen mit der
 Pflanzenzüchtung und der landwirtschaftlichen Entwicklung, um die Anfälligkeit der Nutzpflanzen und die Generosion zu verringern und eine höhere
 Weltnahrungsmittelproduktion zu fördern, die mit einer nachhaltigen Entwicklung im Einklang steht;
-
-5
-
-0.910.6
-
-Landwirtschaft
 
 g)
 
@@ -316,6 +311,12 @@ für Vertragsparteien – insbesondere für die Vertragsparteien, die Entwicklun
 zweiseitig oder durch die zuständigen internationalen Organisationen zu fördern, um
 die Durchführung dieses Vertrags zu erleichtern.
 
+6
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
 Teil III: Rechte der Bauern
 Art. 9
 
@@ -325,13 +326,6 @@ Rechte der Bauern
 ortsansässigen und eingeborenen Gemeinschaften und Bauern aller Regionen der
 Welt, insbesondere in den Ursprungszentren und Zentren der Nutzpflanzenvielfalt,
 zur Erhaltung und Entwicklung pflanzengenetischer Ressourcen, welche die Grundlage der Nahrungsmittel- und Agrarproduktion in der ganzen Welt darstellen, geleistet haben und weiterhin leisten.
-
-6
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
 9.2 Die Vertragsparteien vereinbaren, dass die nationalen Regierungen für die Verwirklichung der Rechte der Bauern im Zusammenhang mit pflanzengenetischen
 Ressourcen für Ernährung und Landwirtschaft verantwortlich sind. Entsprechend
 ihren Bedürfnissen und Prioritäten soll jede Vertragspartei, sofern angebracht und
@@ -364,9 +358,15 @@ der Vorteile
 
 10.1 In ihren Beziehungen zu anderen Staaten erkennen die Vertragsparteien die
 souveränen Rechte der Staaten an ihren eigenen pflanzengenetischen Ressourcen für
-Ernährung und Landwirtschaft an; hierzu gehört auch, dass die Befugnis, den
-Zugang zu diesen Ressourcen zu bestimmen, bei den nationalen Regierungen liegt
-und den innerstaatlichen Rechtsvorschriften unterliegt.
+Ernährung und Landwirtschaft an; hierzu gehört auch, dass die Befugnis, den Zugang zu diesen Ressourcen zu bestimmen, bei den nationalen Regierungen liegt und
+den innerstaatlichen Rechtsvorschriften unterliegt.
+
+7
+
+0.910.6
+
+Landwirtschaft
+
 10.2 Bei der Ausübung ihrer souveränen Rechte vereinbaren die Vertragsparteien
 die Einrichtung eines effizienten, wirkungsvollen und transparenten multilateralen
 Systems, um sowohl den Zugang zu pflanzengenetischen Ressourcen für Ernährung
@@ -383,12 +383,6 @@ Vorteile erstreckt sich das multilaterale System auf die in Anlage I aufgeführt
 pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft, die nach den
 Kriterien der Ernährungssicherheit und der gegenseitigen Abhängigkeit festgelegt
 wurden.
-7
-
-0.910.6
-
-Landwirtschaft
-
 11.2 Das multilaterale System im Sinne des Absatzes 1 umfasst alle in Anlage I
 aufgeführten pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft,
 die unter der Verwaltung und Kontrolle der Vertragsparteien stehen und öffentlich
@@ -408,7 +402,14 @@ wird, oder es ergreift andere von ihm für geeignet erachtete Massnahmen.
 Internationale Agrarforschung (CGIAR) aufbewahrt werden, wie in Artikel 15
 Absatz 1 Buchstabe a vorgesehen, und nach Artikel 15 Absatz 5 diejenigen, die bei
 anderen internationalen Institutionen aufbewahrt werden.
+
+8
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
 Art. 12
+
+0.910.6
 
 Erleichterter Zugang zu pflanzengenetischen Ressourcen
 für Ernährung und Landwirtschaft im Rahmen des multilateralen
@@ -423,19 +424,12 @@ im Hoheitsbereich einer Vertragspartei gewährt.
 12.3 Dieser Zugang wird zu folgenden Bedingungen gewährt:
 a)
 
-8
-
-Der Zugang wird nur zum Zweck der Nutzung und Erhaltung in der Forschung, Züchtung und Ausbildung für Ernährung und Landwirtschaft
-gewährt, vorausgesetzt, dass dieser Zweck keine chemische, pharmazeutische und/oder sonstige Verwendung in der Nichtnahrungs-/Nichtfuttermit-
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
-telwirtschaft einschliesst. Bei Mehrzweck-Nutzpflanzen (Nahrungs- und
+Der Zugang wird nur zum Zweck der Nutzung und Erhaltung in der Forschung, Züchtung und Ausbildung für Ernährung und Landwirtschaft gewährt, vorausgesetzt, dass dieser Zweck keine chemische, pharmazeutische
+und/oder sonstige Verwendung in der Nichtnahrungs-/Nichtfuttermittelwirtschaft einschliesst. Bei Mehrzweck-Nutzpflanzen (Nahrungs- und
 Nichtnahrungspflanzen) soll ihre Bedeutung für die Ernährungssicherheit
 entscheidend sein für ihre Einbringung in das multilaterale System und ihre
 Verfügbarkeit im Rahmen des erleichterten Zugangs;
+
 b)
 
 der Zugang wird zügig gewährt, ohne dass jeder einzelne Zugriff verfolgt
@@ -463,6 +457,12 @@ f)
 
 der Zugang zu pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft, die durch Rechte des geistigen Eigentums und sonstige Eigentumsrechte geschützt sind, erfolgt im Einklang mit einschlägigen völkerrechtlichen Übereinkünften und einschlägigen innerstaatlichen Gesetzen;
 
+9
+
+0.910.6
+
+Landwirtschaft
+
 g)
 
 pflanzengenetische Ressourcen für Ernährung und Landwirtschaft, auf die
@@ -483,12 +483,6 @@ Buchstaben a, d und g, die Bestimmungen über die Aufteilung von Vorteilen in
 Artikel 13 Absatz 2 Buchstabe d Ziffer ii sowie sonstige einschlägige Bestimmungen dieses Vertrags enthält; ferner sieht diese Vereinbarung vor, dass der Empfänger
 der pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft zu verlangen
 hat, dass die Bedingungen der MTA auf die Weitergabe von pflanzengenetischen
-9
-
-0.910.6
-
-Landwirtschaft
-
 Ressourcen für Ernährung und Landwirtschaft an eine andere Person oder einen
 anderen Rechtsträger sowie auf alle nachfolgenden Weitergaben dieser pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft Anwendung finden.
 12.5 In Anerkennung der Tatsache, dass die sich aus diesen MTAs ergebenden
@@ -511,7 +505,13 @@ gerecht im Einklang mit diesem Artikel aufgeteilt werden.
 einschliesslich der kommerziellen Nutzung – pflanzengenetischer Ressourcen für
 Ernährung und Landwirtschaft im Rahmen des multilateralen Systems ergeben, mit
 Hilfe der folgenden Mechanismen ausgewogen und gerecht aufgeteilt werden:
-Informationsaustausch, Zugang zu und Weitergabe von Technologie, Kapazitätsaufbau und Aufteilung der Vorteile aus der Vermarktung, und zwar unter Berücksichtigung der Schwerpunktbereiche im fortzuschreibenden Globalen Aktionsplan und
+Informationsaustausch, Zugang zu und Weitergabe von Technologie, Kapazitätsaufbau und Aufteilung der Vorteile aus der Vermarktung, und zwar unter Berücksichti10
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
+gung der Schwerpunktbereiche im fortzuschreibenden Globalen Aktionsplan und
 unter Anleitung des Lenkungsorgans:
 a)
 
@@ -520,42 +520,34 @@ Die Vertragsparteien vereinbaren, Informationen über die pflanzengenetischen Re
 unter anderem Kataloge und Verzeichnisse, Informationen über Technologien, Ergebnisse technischer, wissenschaftlicher und sozioökonomischer
 Forschung, einschliesslich der Charakterisierung, Evaluierung und Nutzung.
 Sofern diese Informationen nicht vertraulicher Natur sind, werden sie nach
-dem geltenden Recht und im Rahmen der innerstaatlichen Möglichkeiten
-bereitgestellt. Diese Informationen werden allen Vertragsparteien dieses
-Vertrags mit Hilfe des in Artikel 17 vorgesehenen Informationssystems zur
-Verfügung gestellt.
+dem geltenden Recht und im Rahmen der innerstaatlichen Möglichkeiten bereitgestellt. Diese Informationen werden allen Vertragsparteien dieses Vertrags mit Hilfe des in Artikel 17 vorgesehenen Informationssystems zur Verfügung gestellt.
 
 b)
-
-10
 
 Zugang zu und Weitergabe von Technologie
 i) Die Vertragsparteien verpflichten sich, den Zugang zu Technologien
 für die Erhaltung, Charakterisierung, Evaluierung und Nutzung der in
-das multilaterale System eingebrachten pflanzengenetischen Ressour-
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
-cen für Ernährung und Landwirtschaft zu gewähren und/oder zu
-erleichtern. Angesichts der Tatsache, dass einige Technologien nur
-durch genetisches Material weitergegeben werden können, gewähren
+das multilaterale System eingebrachten pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft zu gewähren und/oder zu erleichtern. Angesichts der Tatsache, dass einige Technologien nur durch
+genetisches Material weitergegeben werden können, gewähren
 und/oder erleichtern die Vertragsparteien nach Artikel 12 den Zugang
 zu diesen Technologien und zu dem in das multilaterale System eingebrachten genetischen Material sowie zu verbesserten Sorten und genetischem Material, das durch die Nutzung pflanzengenetischer Ressourcen
 für Ernährung und Landwirtschaft im Rahmen des multilateralen Systems entwickelt wurde. Der Zugang zu diesen Technologien, verbesserten Sorten und zu diesem genetischen Material wird gewährt und/oder
 erleichtert unter Beachtung geltender Eigentumsrechte und Vorschriften
 über den Zugang und im Rahmen der innerstaatlichen Möglichkeiten.
 ii) Der Zugang zu und die Weitergabe von Technologien an Länder, insbesondere an Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen, erfolgt durch eine Reihe von Massnahmen,
-wie zum Beispiel die Einrichtung und Erhaltung von nutzpflanzenspezifischen Themengruppen über die Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft sowie die Teilnahme an
-ihnen, alle Arten der Partnerschaft in Forschung und Entwicklung und
-in wirtschaftlich ausgerichteten Gemeinschaftsunternehmen in Bezug
-auf das erhaltene Material, die Entwicklung des Arbeitskräftepotentials
-und den wirksamen Zugang zu Forschungseinrichtungen.
+wie zum Beispiel die Einrichtung und Erhaltung von nutzpflanzenspezifischen Themengruppen über die Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft sowie die Teilnahme an ihnen, alle Arten der Partnerschaft in Forschung und Entwicklung und in
+wirtschaftlich ausgerichteten Gemeinschaftsunternehmen in Bezug auf
+das erhaltene Material, die Entwicklung des Arbeitskräftepotentials und
+den wirksamen Zugang zu Forschungseinrichtungen.
 iii) Der Zugang zu und die Weitergabe von Technologie nach den Ziffern i)
-und ii) – wozu auch die durch Rechte des geistigen Eigentums
-geschützte Technologie zählt – werden in Bezug auf Entwicklungsländer, die Vertragsparteien sind, insbesondere am wenigsten entwickelte
-Länder, und in Bezug auf Länder mit im Übergang befindlichen Wirtschaftssystemen unter ausgewogenen und möglichst günstigen Bedingungen, darunter im beiderseitigen Einvernehmen auch zu Konzessions- oder Vorzugsbedingungen, gewährt und/oder erleichtert und
+und ii) – wozu auch die durch Rechte des geistigen Eigentums geschützte Technologie zählt – werden in Bezug auf Entwicklungsländer,
+die Vertragsparteien sind, insbesondere am wenigsten entwickelte Länder, und in Bezug auf Länder mit im Übergang befindlichen Wirtschaftssystemen unter ausgewogenen und möglichst günstigen Bedin11
+
+0.910.6
+
+Landwirtschaft
+
+gungen, darunter im beiderseitigen Einvernehmen auch zu Konzessions- oder Vorzugsbedingungen, gewährt und/oder erleichtert und
 zwar unter anderem durch Partnerschaften in Forschung und Entwicklung im Rahmen des multilateralen Systems; dies gilt insbesondere für
 Technologien, die bei der Erhaltung eingesetzt werden, sowie für Technologien zugunsten der Bauern in Entwicklungsländern, vor allem in
 den am wenigsten entwickelten Ländern, und Ländern mit im Übergang
@@ -570,12 +562,6 @@ Priorität widerspiegeln, die diese Länder dem Kapazitätsaufbau im Bereich
 der pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft in
 ihren Plänen und Programmen, wenn vorhanden, beimessen – im Hinblick
 auf die pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft,
-11
-
-0.910.6
-
-Landwirtschaft
-
 die in das multilaterale System eingebracht sind, vereinbaren die Vertragsparteien, den folgenden Aspekten Vorrang einzuräumen:
 i) der Schaffung und/oder dem Ausbau von Programmen für wissenschaftliche und technische Schulung und Ausbildung zur Erhaltung und
 nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung
@@ -584,10 +570,10 @@ ii) der Entwicklung und dem Ausbau von Einrichtungen zur Erhaltung und
 nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung
 und Landwirtschaft, insbesondere in Entwicklungsländern und Ländern
 mit im Übergang befindlichen Wirtschaftssystemen, sowie
-iii) der Durchführung wissenschaftlicher Forschung vorzugsweise und
-soweit möglich in Entwicklungsländern und Ländern mit im Übergang
+iii) der Durchführung wissenschaftlicher Forschung vorzugsweise und soweit möglich in Entwicklungsländern und Ländern mit im Übergang
 befindlichen Wirtschaftssystemen in Zusammenarbeit mit den Institutionen dieser Länder sowie der Entwicklung von Kapazitäten für diese
 Forschung in Bereichen, in denen sie erforderlich sind.
+
 d)
 
 12
@@ -597,13 +583,20 @@ i) Im Rahmen des multilateralen Systems vereinbaren die Vertragsparteien, Massna
 und staatlichen Sektors an den in diesem Artikel genannten Tätigkeiten,
 durch Partnerschaften und Zusammenarbeit bei der Forschung und
 Entwicklung von Technologien, auch mit dem privaten Sektor in Entwicklungsländern und Ländern mit im Übergang befindlichen Wirtschaftssystemen, eine Aufteilung der kommerziellen Vorteile zu erreichen.
-ii) Die Vertragsparteien vereinbaren, dass die in Artikel 12 Absatz 4
-genannte standardisierte Materialübertragungsvereinbarung eine Auflage enthält, nach der ein Empfänger, der ein Erzeugnis vermarktet, das
-eine pflanzengenetische Ressource für Ernährung und Landwirtschaft
-darstellt und vom multilateralen System erhaltenes Material enthält,
-einen gerechten Teil der sich aus der Vermarktung dieses Erzeugnisses
-ergebenden Vorteile an den in Artikel 19 Absatz 3 Buchstabe f genannten Mechanismus zahlt; dies gilt nicht, wenn Dritte einschränkungslos
-über dieses Erzeugnis für die weitere Forschung und Züchtung verfügen können; in diesem Fall wird der vermarktende Empfänger ermutigt,
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+ii)
+
+0.910.6
+
+Die Vertragsparteien vereinbaren, dass die in Artikel 12 Absatz 4 genannte standardisierte Materialübertragungsvereinbarung eine Auflage
+enthält, nach der ein Empfänger, der ein Erzeugnis vermarktet, das eine
+pflanzengenetische Ressource für Ernährung und Landwirtschaft darstellt und vom multilateralen System erhaltenes Material enthält, einen
+gerechten Teil der sich aus der Vermarktung dieses Erzeugnisses ergebenden Vorteile an den in Artikel 19 Absatz 3 Buchstabe f genannten
+Mechanismus zahlt; dies gilt nicht, wenn Dritte einschränkungslos über
+dieses Erzeugnis für die weitere Forschung und Züchtung verfügen
+können; in diesem Fall wird der vermarktende Empfänger ermutigt,
 diese Zahlung zu leisten.
 Das Lenkungsorgan legt auf seiner ersten Tagung die Höhe, die Form
 und die Modalitäten der Zahlung in Übereinstimmung mit der üblichen
@@ -613,12 +606,8 @@ Zahlungen zu befreien. Das Lenkungsorgan kann von Zeit zu Zeit die
 Höhe der Zahlungen überprüfen, um eine ausgewogene und gerechte
 Aufteilung der Vorteile zu erreichen; ferner kann es innerhalb von fünf
 Jahren nach Inkrafttreten dieses Vertrags eine Bewertung vornehmen,
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
 ob das in der MTA vorgesehene Erfordernis einer obligatorischen Zahlung auch dann Anwendung findet, wenn Dritte über diese vermarkteten Erzeugnisse für die weitere Forschung und Züchtung einschränkungslos verfügen können.
+
 13.3 Die Vertragsparteien vereinbaren, dass Vorteile, die sich aus der Nutzung
 pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft ergeben und im
 Rahmen des multilateralen Systems aufgeteilt werden, in erster Linie – unmittelbar
@@ -634,6 +623,13 @@ im multilateralen System leisten und/oder besondere Bedürfnisse haben.
 Länder mit im Übergang befindlichen Wirtschaftssystemen, weitgehend von der
 wirksamen Durchführung dieses Artikels sowie der in Artikel 18 vorgesehenen
 Finanzierungsstrategie abhängt.
+
+13
+
+0.910.6
+
+Landwirtschaft
+
 13.6 Die Vertragsparteien prüfen Modalitäten einer Strategie freiwilliger Beiträge
 zur Aufteilung der Vorteile, nach der Nahrungsmittelverarbeitungsbetriebe, die
 einen Nutzen aus pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft ziehen, einen Beitrag zum multilateralen System leisten.
@@ -650,13 +646,6 @@ Massnahmen und gegebenenfalls durch internationale Zusammenarbeit, um einen
 einheitlichen Rahmen unter anderem für den Kapazitätsaufbau, die Weitergabe von
 Technologie und den Informationsaustausch nach Massgabe des Artikels 13 zu
 schaffen.
-
-13
-
-0.910.6
-
-Landwirtschaft
-
 Art. 15
 
 Ex-situ-Sammlungen pflanzengenetischer Ressourcen für Ernährung
@@ -686,7 +675,14 @@ zu den folgenden Bedingungen:
 i) Die IARCs unterrichten das Lenkungsorgan regelmässig nach einem
 vom Lenkungsorgan festzulegenden Zeitplan über die geschlossenen
 MTAs;
-ii) die Vertragsparteien, in deren Hoheitsgebiet pflanzengenetische Ressourcen für Ernährung und Landwirtschaft unter In-situ-Bedingungen
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
+ii)
+
+die Vertragsparteien, in deren Hoheitsgebiet pflanzengenetische Ressourcen für Ernährung und Landwirtschaft unter In-situ-Bedingungen
 gesammelt wurden, erhalten auf Ersuchen und ohne MTA Proben dieser pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft;
 iii) die sich aus der genannten MTA ergebenden Vorteile, die dem in Artikel 19 Absatz 3 Buchstabe f genannten Mechanismus zufliessen, dienen
 insbesondere der Erhaltung und nachhaltigen Nutzung der betreffenden
@@ -699,17 +695,13 @@ c)
 
 Die IARCs erkennen die Befugnis des Lenkungsorgans an, allgemeine Leitlinien für die von ihnen aufbewahrten und unter diesen Vertrag fallenden Exsitu-Sammlungen zu geben.
 
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
 d)
 
 Die wissenschaftlichen und technischen Einrichtungen, in denen diese
 Ex-situ-Sammlungen aufbewahrt werden, unterstehen weiterhin den IARCs,
-die sich verpflichten, diese Ex-situ-Sammlungen in Übereinstimmung mit
-international anerkannten Normen zu bewirtschaften und zu verwalten; hierzu zählen insbesondere die von der Kommission für genetische Ressourcen
-für Ernährung und Landwirtschaft der FAO gebilligten Normen für Genbanken.
+die sich verpflichten, diese Ex-situ-Sammlungen in Übereinstimmung mit international anerkannten Normen zu bewirtschaften und zu verwalten; hierzu
+zählen insbesondere die von der Kommission für genetische Ressourcen für
+Ernährung und Landwirtschaft der FAO gebilligten Normen für Genbanken.
 
 e)
 
@@ -720,8 +712,7 @@ f)
 
 Der Sekretär hat jederzeit ein Recht auf Zugang zu den Einrichtungen sowie
 das Recht, alle dortigen Tätigkeiten, die in unmittelbarem Zusammenhang
-mit der Erhaltung und dem Austausch des unter diesen Artikel fallenden
-Materials stehen, zu überprüfen.
+mit der Erhaltung und dem Austausch des unter diesen Artikel fallenden Materials stehen, zu überprüfen.
 
 g)
 
@@ -734,6 +725,13 @@ Weitergabe.
 erleichterten Zugang zu den in Anlage I aufgeführten pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft zu gewähren. Diese IARCs werden in ein
 vom Sekretariat geführtes Verzeichnis aufgenommen, das den Vertragsparteien auf
 Ersuchen zur Verfügung gestellt wird.
+
+15
+
+0.910.6
+
+Landwirtschaft
+
 15.3 Nicht in Anlage I aufgeführtes Material, das die IARCs nach Inkrafttreten
 dieses Vertrags erhalten und aufbewahren, ist unter Bedingungen zugänglich, die
 denjenigen entsprechen, die zwischen den das Material erhaltenden IARCs und dem
@@ -742,19 +740,8 @@ mit dem Übereinkommen über die biologische Vielfalt5 oder nach anderem geltend
 15.4 Die Vertragsparteien werden ermutigt, den IARCs, die Vereinbarungen mit
 dem Lenkungsorgan unterzeichnet haben, zu einvernehmlich festgelegten Bedingungen Zugang zu nicht in Anlage I aufgeführten pflanzengenetischen Ressourcen
 für Ernährung und Landwirtschaft zu gewähren, die für die Programme und Tätigkeiten der IARCs von Bedeutung sind.
-15.5 Das Lenkungsorgan wird ferner bestrebt sein, für die in diesem Artikel
-genannten Zwecke Vereinbarungen mit anderen einschlägigen internationalen Institutionen zu schliessen.
-
-5
-
-SR 0.451.43
-
-15
-
-0.910.6
+15.5 Das Lenkungsorgan wird ferner bestrebt sein, für die in diesem Artikel genannten Zwecke Vereinbarungen mit anderen einschlägigen internationalen Institutionen zu schliessen.
 Art. 16
-
-Landwirtschaft
 
 Internationale Netzwerke für pflanzengenetische Ressourcen
 
@@ -776,6 +763,18 @@ entwickeln und auszubauen; dies geschieht in der Erwartung, dass dieser Informat
 Ressourcen für Ernährung und Landwirtschaft für alle Vertragsparteien zur Aufteilung der Vorteile beitragen wird. Bei der Entwicklung des globalen Informationssystems wird eine Zusammenarbeit mit dem Vermittlungsmechanismus des Übereinkommens über die biologische Vielfalt6 angestrebt.
 17.2 Durch Mitteilung der Vertragsparteien soll frühzeitig vor Gefahren, welche die
 effiziente Erhaltung der pflanzengenetischen Ressourcen für Ernährung und Landwirtschaft bedrohen, gewarnt werden, um das Material zu schützen.
+5
+6
+
+16
+
+SR 0.451.43
+SR 0.451.43
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
 17.3 Die Vertragsparteien arbeiten mit der Kommission für genetische Ressourcen
 für Ernährung und Landwirtschaft der FAO bei ihrer regelmässigen Neubewertung
 des weltweiten Zustands pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft zusammen, um eine Aktualisierung des in Artikel 14 genannten fortzuschreibenden Globalen Aktionsplans zu erleichtern.
@@ -790,16 +789,6 @@ Durchführung dieses Vertrags nach diesem Artikel anzuwenden.
 18.2 Ziele der Finanzierungsstrategie sind die Verbesserung der Verfügbarkeit,
 Transparenz, Effizienz und Wirksamkeit der Bereitstellung finanzieller Mittel zur
 Durchführung von Massnahmen im Rahmen dieses Vertrags.
-6
-
-16
-
-SR 0.451.43
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
 18.3 Um finanzielle Mittel für vorrangige Massnahmen, Pläne und Programme
 insbesondere in Entwicklungsländern und Ländern mit im Übergang befindlichen
 Wirtschaftssystemen verfügbar zu machen und unter Berücksichtigung des Globalen
@@ -819,10 +808,8 @@ b)
 
 wird das Ausmass, in dem die Vertragsparteien, die Entwicklungsländer und
 Länder mit im Übergang befindlichen Wirtschaftssystemen sind, ihre Pflichten im Rahmen dieses Vertrags wirksam erfüllen werden, von der wirksamen Zuweisung der in diesem Artikel genannten finanziellen Mittel, insbesondere durch entwickelte Länder, die Vertragsparteien sind, abhängen.
-Vertragsparteien, die Entwicklungsländer und Länder mit im Übergang
-befindlichen Wirtschaftssystemen sind, werden dem Kapazitätsaufbau im
-Bereich pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft
-in ihren eigenen Plänen und Programmen gebührenden Vorrang einräumen;
+Vertragsparteien, die Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen sind, werden dem Kapazitätsaufbau im Bereich pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft in
+ihren eigenen Plänen und Programmen gebührenden Vorrang einräumen;
 
 c)
 
@@ -831,18 +818,21 @@ Mittel zur Durchführung dieses Vertrags auf bilateralem, regionalem oder
 multilateralem Weg zur Verfügung, welche die Vertragsparteien, die Entwicklungsländer sind, und die Vertragsparteien mit im Übergang befindlichen Wirtschaftssystemen in Anspruch nehmen. Diese Wege schliessen
 den in Artikel 19 Absatz 3 Buchstabe f genannten Mechanismus ein;
 
+17
+
+0.910.6
+
+Landwirtschaft
+
 d)
 
 erklärt sich jede Vertragspartei bereit, im Rahmen ihrer innerstaatlichen
-Möglichkeiten und finanziellen Mittel innerstaatliche Tätigkeiten zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft durchzuführen und für diese finanzielle Mittel
-bereitzustellen. Die bereitgestellten finanziellen Mittel werden nicht für
+Möglichkeiten und finanziellen Mittel innerstaatliche Tätigkeiten zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen für Ernährung und Landwirtschaft durchzuführen und für diese finanzielle Mittel bereitzustellen. Die bereitgestellten finanziellen Mittel werden nicht für
 Zwecke verwendet, die mit diesem Vertrag nicht zu vereinbaren sind, insbesondere für Bereiche, die den internationalen Warenhandel betreffen;
 
 e)
 
-sind sich die Vertragsparteien darüber einig, dass die sich aus Artikel 13
-Absatz 2 Buchstabe d ergebenden finanziellen Vorteile ein Bestandteil der
-Finanzierungsstrategie sind;
+sind sich die Vertragsparteien darüber einig, dass die sich aus Artikel 13 Absatz 2 Buchstabe d ergebenden finanziellen Vorteile ein Bestandteil der Finanzierungsstrategie sind;
 
 f)
 
@@ -851,13 +841,7 @@ nach Massgabe des Artikels 13, nichtstaatlichen Organisationen und anderen
 Quellen geleistet werden. Die Vertragsparteien vereinbaren, dass das Lenkungsorgan Modalitäten einer Strategie zur Förderung dieser Beiträge prüft.
 
 18.5 Die Vertragsparteien sind sich darüber einig, dass der Durchführung der vereinbarten Pläne und Programme für Bauern in Entwicklungsländern, insbesondere in
-den am wenigsten entwickelten Ländern, und Ländern mit im Übergang befind17
-
-0.910.6
-
-Landwirtschaft
-
-lichen Wirtschaftssystemen, die pflanzengenetische Ressourcen für Ernährung und
+den am wenigsten entwickelten Ländern, und Ländern mit im Übergang befindlichen Wirtschaftssystemen, die pflanzengenetische Ressourcen für Ernährung und
 Landwirtschaft erhalten und nachhaltig nutzen, Vorrang gebührt.
 
 Teil VII: Institutionelle Bestimmungen
@@ -873,8 +857,6 @@ bestimmte Massnahmen vereinbart wird; hiervon ausgenommen sind die Artikel 23
 und 24, bei denen stets eine Entscheidung durch Konsens erforderlich ist.
 19.3 Die Aufgaben des Lenkungsorgans bestehen darin, die vollständige Durchführung dieses Vertrags unter Berücksichtigung seiner Ziele zu fördern und insbesondere
 
-7
-
 18
 
 a)
@@ -889,12 +871,15 @@ Pläne und Programme für die Durchführung dieses Vertrags zu beschliessen;
 c)
 
 auf seiner ersten Tagung die Finanzierungsstrategie für die Durchführung
-dieses Vertrags nach Artikel 18 zu beschliessen und in regelmässigen
-Abständen zu prüfen;
+dieses Vertrags nach Artikel 18 zu beschliessen und in regelmässigen Abständen zu prüfen;
 
 d)
 
 den Haushaltsplan für diesen Vertrag zu verabschieden;
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
 
 e)
 
@@ -910,8 +895,7 @@ finanzieller Mittel zur Durchführung dieses Vertrags einzurichten;
 g)
 
 mit anderen einschlägigen internationalen Organisationen und Vertragsorganen, insbesondere der Konferenz der Vertragsparteien des Übereinkommens
-über die biologische Vielfalt7, in Angelegenheiten im Rahmen dieses Vertrags zusammenzuarbeiten; dies schliesst auch deren Mitwirkung an der
-Finanzierungsstrategie ein;
+über die biologische Vielfalt7, in Angelegenheiten im Rahmen dieses Vertrags zusammenzuarbeiten; dies schliesst auch deren Mitwirkung an der Finanzierungsstrategie ein;
 
 h)
 
@@ -920,14 +904,7 @@ zu beschliessen;
 
 i)
 
-nach Artikel 24 Änderungen der Anlagen dieses Vertrags zu prüfen und
-gegebenenfalls zu beschliessen;
-
-SR 0.451.43
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
+nach Artikel 24 Änderungen der Anlagen dieses Vertrags zu prüfen und gegebenenfalls zu beschliessen;
 
 j)
 
@@ -958,27 +935,29 @@ Beratungen des Lenkungsorgans teilnehmen, aber nicht abstimmen, es sei denn, sie
 sind ordnungsgemäss bevollmächtigt, den Delegierten zu vertreten.
 19.5 Die Vereinten Nationen, ihre Sonderorganisationen und die Internationale
 Atomenergie-Organisation sowie jeder Staat, der nicht Vertragspartei dieses Vertrags ist, können als Beobachter auf den Tagungen des Lenkungsorgans vertreten
-sein. Jede andere Stelle, ob staatlich oder nichtstaatlich, die auf Gebieten im
-Zusammenhang mit der Erhaltung und nachhaltigen Nutzung pflanzengenetischer
-Ressourcen für Ernährung und Landwirtschaft fachlich befähigt ist und dem Sekretär ihren Wunsch mitgeteilt hat, auf einer Tagung des Lenkungsorgans als Beobachter vertreten zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der
-anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
-Beobachtern unterliegen der vom Lenkungsorgan beschlossenen Geschäftsordnung.
-19.6 Die Ausübung der an die Mitgliedschaft geknüpften Rechte und die Erfüllung
-der an die Mitgliedschaft geknüpften Pflichten durch eine Mitgliedsorganisation der
-FAO, die eine Vertragspartei ist, sowie durch die Mitgliedstaaten dieser Mitgliedsorganisation, die Vertragsparteien sind, erfolgen entsprechend der Satzung und
-Geschäftsordnung der FAO.
-19.7 Das Lenkungsorgan beschliesst und ändert gegebenenfalls seine eigene
-Geschäftsordnung und seine Finanzordnung, die nicht im Widerspruch zu diesem
-Vertrag stehen dürfen.
-19.8 Für die Feststellung der Beschlussfähigkeit auf einer Tagung des Lenkungsorgans ist es erforderlich, dass Delegierte anwesend sind, die eine Mehrheit der Vertragsparteien vertreten.
-19.9 Das Lenkungsorgan beruft mindestens alle zwei Jahre eine ordentliche Tagung
-ein. Diese Tagungen sollen nach Möglichkeit unmittelbar im Anschluss an die
+sein. Jede andere Stelle, ob staatlich oder nichtstaatlich, die auf Gebieten im Zusammenhang mit der Erhaltung und nachhaltigen Nutzung pflanzengenetischer
+Ressourcen für Ernährung und Landwirtschaft fachlich befähigt ist und dem Sekre7
+
+SR 0.451.43
+
 19
 
 0.910.6
 
 Landwirtschaft
 
+tär ihren Wunsch mitgeteilt hat, auf einer Tagung des Lenkungsorgans als Beobachter vertreten zu sein, kann zugelassen werden, sofern nicht mindestens ein Drittel der
+anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von
+Beobachtern unterliegen der vom Lenkungsorgan beschlossenen Geschäftsordnung.
+19.6 Die Ausübung der an die Mitgliedschaft geknüpften Rechte und die Erfüllung
+der an die Mitgliedschaft geknüpften Pflichten durch eine Mitgliedsorganisation der
+FAO, die eine Vertragspartei ist, sowie durch die Mitgliedstaaten dieser Mitgliedsorganisation, die Vertragsparteien sind, erfolgen entsprechend der Satzung und
+Geschäftsordnung der FAO.
+19.7 Das Lenkungsorgan beschliesst und ändert gegebenenfalls seine eigene Geschäftsordnung und seine Finanzordnung, die nicht im Widerspruch zu diesem
+Vertrag stehen dürfen.
+19.8 Für die Feststellung der Beschlussfähigkeit auf einer Tagung des Lenkungsorgans ist es erforderlich, dass Delegierte anwesend sind, die eine Mehrheit der Vertragsparteien vertreten.
+19.9 Das Lenkungsorgan beruft mindestens alle zwei Jahre eine ordentliche Tagung
+ein. Diese Tagungen sollen nach Möglichkeit unmittelbar im Anschluss an die
 ordentlichen Tagungen der Kommission für genetische Ressourcen für Ernährung
 und Landwirtschaft stattfinden.
 19.10 Ausserordentliche Tagungen des Lenkungsorgans finden statt, wenn es das
@@ -1011,10 +990,16 @@ er berichtet dem Lenkungsorgan über seine Tätigkeiten.
 20.3 Der Sekretär übermittelt allen Vertragsparteien und dem Generaldirektor
 a)
 
+20
+
 Beschlüsse des Lenkungsorgans innerhalb von sechzig Tagen nach ihrer
 Annahme;
 
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
 b)
+
+0.910.6
 
 von den Vertragsparteien erhaltene Informationen in Übereinstimmung mit
 diesem Vertrag.
@@ -1033,17 +1018,7 @@ dieses Vertrags zu fördern und Fragen der Nichteinhaltung zu behandeln. Zu dies
 Verfahren und Mechanismen gehören auch die Überwachung und das Anbieten von
 Rat und Hilfe, bei Bedarf auch Rechtsberatung und Rechtshilfe, insbesondere für
 Entwicklungsländer und Länder mit im Übergang befindlichen Wirtschaftssystemen.
-8
-
-20
-
-SR 0.451.43
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
 Art. 22
-
-0.910.6
 
 Beilegung von Streitigkeiten
 
@@ -1075,7 +1050,17 @@ Art. 23
 23.1 Änderungen dieses Vertrags können von jeder Vertragspartei vorgeschlagen
 werden.
 23.2 Änderungen dieses Vertrags werden auf einer Tagung des Lenkungsorgans
-beschlossen. Der Wortlaut einer vorgeschlagenen Änderung wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretär übermittelt.
+beschlossen. Der Wortlaut einer vorgeschlagenen Änderung wird den Vertragspar8
+
+SR 0.451.43
+
+21
+
+0.910.6
+
+Landwirtschaft
+
+teien mindestens sechs Monate vor der Tagung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretär übermittelt.
 23.3 Alle Änderungen dieses Vertrags werden nur durch Konsens unter den auf der
 Tagung des Lenkungsorgans anwesenden Vertragsparteien vorgenommen.
 23.4 Jede vom Lenkungsorgan beschlossene Änderung tritt zwischen den Vertragsparteien, die sie ratifiziert, angenommen oder genehmigt haben, am neunzigsten Tag
@@ -1091,12 +1076,6 @@ Art. 24
 Anlagen
 
 24.1 Die Anlagen dieses Vertrags sind Bestandteil dieses Vertrags; eine Bezugnahme auf den Vertrag stellt gleichzeitig eine Bezugnahme auf die Anlagen dar.
-21
-
-0.910.6
-
-Landwirtschaft
-
 24.2 Artikel 23 über Änderungen des Vertrags findet auch auf die Änderungen der
 Anlagen Anwendung.
 Art. 25
@@ -1127,14 +1106,19 @@ Inkrafttreten
 
 28.1 Vorbehaltlich des Artikels 29 Absatz 2 tritt dieser Vertrag am neunzigsten Tag
 nach dem Zeitpunkt der Hinterlegung der vierzigsten Ratifikations-, Annahme-,
+22
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+
+0.910.6
+
 Genehmigungs- oder Beitrittsurkunde in Kraft, sofern mindestens zwanzig Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden von Mitgliedern der FAO
 hinterlegt wurden.
 28.2 Für jedes Mitglied der FAO und für jeden Staat, der nicht Mitglied der FAO,
 aber Mitglied der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der
-Internationalen Atomenergie-Organisation ist, das/der nach der nach Absatz 1
-erfolgten Hinterlegung der vierzigsten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde diesen Vertrag ratifiziert, annimmt oder genehmigt oder ihm
-beitritt, tritt der Vertrag am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung
-der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+Internationalen Atomenergie-Organisation ist, das/der nach der nach Absatz 1 erfolgten Hinterlegung der vierzigsten Ratifikations-, Annahme-, Genehmigungs- oder
+Beitrittsurkunde diesen Vertrag ratifiziert, annimmt oder genehmigt oder ihm beitritt, tritt der Vertrag am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der
+Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 Art. 29
 
 Mitgliedsorganisationen der FAO
@@ -1144,12 +1128,6 @@ Genehmigungs- oder Beitrittsurkunde zu diesem Vertrag, so notifiziert sie nach
 Artikel II Absatz 7 der FAO-Satzung jede Änderung im Hinblick auf ihre Zuständigkeitsverteilung zu ihrer nach Artikel II Absatz 5 der FAO-Satzung vorgelegten
 Zuständigkeitserklärung, wenn dies im Hinblick auf ihre Annahme dieses Vertrags
 notwendig ist. Jede Vertragspartei dieses Vertrags kann jederzeit eine Mitgliedsorganisation der FAO, die Vertragspartei dieses Vertrags ist, um Auskunft darüber
-22
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
-
-0.910.6
-
 ersuchen, wer von der Mitgliedsorganisation und ihren Mitgliedstaaten für die
 Durchführung einer bestimmten Angelegenheit im Rahmen dieses Vertrags zuständig ist. Die Mitgliedsorganisation erteilt diese Auskunft innerhalb eines angemessenen Zeitraums.
 29.2 Von einer Mitgliedsorganisation der FAO hinterlegte Ratifikations-, Annahme-, Genehmigungs-, Beitritts- oder Rücktrittsurkunden zählen nicht als zusätzliche
@@ -1175,7 +1153,13 @@ Rücktritt von dem Vertrag schriftlich notifizieren. Der Verwahrer unterrichtet 
 Vertragsparteien unverzüglich über diesen Rücktritt.
 32.2 Der Rücktritt wird nach Ablauf eines Jahres nach Eingang der Notifikation
 wirksam.
+
+23
+
+0.910.6
 Art. 33
+
+Landwirtschaft
 
 Erlöschen
 
@@ -1198,12 +1182,11 @@ Die Wortlaute dieses Vertrags in arabischer, chinesischer, englischer, französi
 russischer und spanischer Sprache sind gleichermassen verbindlich.
 (Es folgen die Unterschriften)
 
-23
+24
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
 0.910.6
-
-Landwirtschaft
-
 Anlage I
 
 Liste der Nutzpflanzen im Rahmen des multilateralen Systems
@@ -1295,8 +1278,6 @@ Vicia
 Vigna
 Zea
 
-24
-
 schliesst folgende Gattungen ein:
 Brassica, Armoracia, Barbarea, Camelina, Crambe,
 Diplotaxis, Eruca, Isatis, Lepidium, Raphanobrassica, Raphanus, Rorippa und Sinapis. Dies umfasst
@@ -1318,9 +1299,11 @@ einschliesslich Agropyron, Elymus und Secale
 ausser Zea perennis, Zea diploperennis und Zea
 luxurians
 
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+25
 
 0.910.6
+
+Landwirtschaft
 
 Futterpflanzen
 Gattungen
@@ -1334,8 +1317,8 @@ Canavalia
 ensiformis
 Coronilla
 varia
-Hedysarum
 coronarium
+Hedysarum
 Lathyrus
 cicera, ciliolatus, hirsutus, ochrus, odoratus, sativus
 Lespedeza
@@ -1348,12 +1331,12 @@ Medicago
 arborea, falcata, sativa, scutellata, rigidula, truncatula
 Melilotus
 albus, officinalis
-Onobrychis
 viciifolia
+Onobrychis
 Ornithopus
 sativus
-Prosopis
 affinis, alba, chilensis, nigra, pallida
+Prosopis
 Pueraria
 phaseoloides
 Trifolium
@@ -1388,17 +1371,16 @@ alpina, annua, pratensis
 laxum
 
 Sonstige Futterpflanzen
-Atriplex
 halimus, nummularia
+Atriplex
 Salsola
 vermiculata
 
-25
+26
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
 0.910.6
-
-Landwirtschaft
-
 Anlage II
 
 Teil 1: Schiedsverfahren
@@ -1429,11 +1411,11 @@ Frist von zwei Monaten vornimmt.
 Art. 4
 Das Schiedsgericht fällt seine Entscheidungen in Übereinstimmung mit diesem Vertrag und dem Völkerrecht.
 
-26
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+27
 
 0.910.6
+
+Landwirtschaft
 
 Art. 5
 Sofern die Streitparteien nichts anderes vereinbaren, gibt sich das Schiedsgericht
@@ -1449,8 +1431,7 @@ und Auskünfte erteilen und
 
 b)
 
-ihm die Möglichkeit geben, soweit nötig Zeugen und Sachverständige zu
-laden und ihre Aussagen einzuholen.
+ihm die Möglichkeit geben, soweit nötig Zeugen und Sachverständige zu laden und ihre Aussagen einzuholen.
 
 Art. 8
 Die Streitparteien und die Schiedsrichter sind verpflichtet, die Vertraulichkeit aller
@@ -1470,11 +1451,11 @@ Zusammenhang stehen, verhandeln und entscheiden.
 Art. 12
 Das Schiedsgericht entscheidet sowohl in verfahrensrechtlichen als auch in materiellen Fragen mit der Mehrheit seiner Mitglieder.
 
-27
+28
+
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
 0.910.6
-
-Landwirtschaft
 
 Art. 13
 Erscheint eine der Streitparteien nicht vor dem Schiedsgericht oder unterlässt sie es,
@@ -1500,11 +1481,11 @@ Meinungsverschiedenheiten zwischen den Streitparteien über die Auslegung oder
 Durchführung der endgültigen Entscheidung können von jeder Streitpartei dem
 Schiedsgericht, das die Entscheidung gefällt hat, zur Entscheidung vorgelegt werden.
 
-28
-
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+29
 
 0.910.6
+
+Landwirtschaft
 
 Teil 2: Vergleich
 Art. 1
@@ -1534,13 +1515,13 @@ Art. 6
 Bei Uneinigkeit darüber, ob die Vergleichskommission zuständig ist, entscheidet die
 Kommission.
 
-29
+30
 
 0.910.6
 
-Landwirtschaft
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
-Geltungsbereich am 5. November 20079
+Geltungsbereich am 19. Januar 20109
 Vertragsstaaten
 
 Ratifikation
@@ -1556,6 +1537,7 @@ Armenien
 Äthiopien
 Australien
 Bangladesch
+Belgien*
 Benin
 Bhutan
 Brasilien
@@ -1572,8 +1554,8 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
+Fidschi
 Finnland*
 Frankreich
 Gabun
@@ -1586,8 +1568,6 @@ Honduras
 Indien
 Indonesien
 Iran
-Irland*
-Island
 
 9. November 2006 B
 31. März
@@ -1601,6 +1581,8 @@ Island
 2003
 12. Dezember 2005
 14. November 2003
+2. Oktober
+2007
 24. Februar
 2006 B
 2. September 2003
@@ -1610,7 +1592,7 @@ Island
 5. Dezember 2006
 28. April
 2006
-2. Dezember 2004
+2. Dezember 2004 B
 14. November 2006
 25. Juni
 2003
@@ -1628,6 +1610,33 @@ Island
 2002
 31. März
 2004 B
+31. März
+2004
+9. Juli
+2008 B
+31. März
+2004
+11. Juli
+2005
+13. November 2006
+28. Oktober
+2002
+31. März
+2004
+1. Februar
+2006
+11. Juni
+2002
+1. Februar
+2006 B
+14. Januar
+2004 B
+10. Juni
+2002
+10. März
+2006 B
+28. April
+2006
 
 7. Februar
 2007
@@ -1645,6 +1654,8 @@ Island
 2006
 29. Juni
 2004
+30. Januar
+2008
 25. Mai
 2006
 29. Juni
@@ -1676,39 +1687,10 @@ Island
 2004
 29. Juni
 2004
-
-31. März
-2004
-31. März
-2004
-11. Juli
-2005
-13. November 2006
-28. Oktober
-2002
-31. März
-2004
-1. Februar
-2006
-11. Juni
-2002
-1. Februar
-2006 B
-14. Januar
-2004 B
-10. Juni
-2002
-10. März
-2006 B
-28. April
-2006
-31. März
-2004
-7. August
-2007 B
-
 29. Juni
 2004
+6. Oktober
+2008
 29. Juni
 2004
 9. Oktober
@@ -1733,20 +1715,17 @@ Island
 2006
 27. Juli
 2006
-29. Juni
-2004
-5. November 2007
 
 9
 
-30
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+31
 
 0.910.6
 
-Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
+Landwirtschaft
 
 Vertragsstaaten
 
@@ -1755,6 +1734,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Irland*
+Island
 Italien*
 Jamaika
 Jemen
@@ -1762,11 +1743,15 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Katar
 Kenia
+Kirgisistan
 Kiribati
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
+Korea (Süd-)
+Kroatien
 Kuba
 Kuwait
 Laos
@@ -1787,20 +1772,18 @@ Mauretanien
 Mauritius
 Myanmar*
 Namibia
+Nepal
 Nicaragua
 Niederlande
 Niger
 Norwegen
 Oman
 Österreich*
-Pakistan
-Panama
-Paraguay
-Peru
-Philippinen
-Polen*
-Portugal
 
+31. März
+2004
+7. August
+2007 B
 18. Mai
 2004
 14. März
@@ -1814,14 +1797,22 @@ Portugal
 19. Dezember 2005
 10. Juni
 2002
+1. Juli
+2008 B
 27. Mai
 2003 B
+30. August
+2009 B
 13. Dezember 2005 B
 14. September 2004 B
 5. Juni
 2003 B
 16. Juli
 2003 B
+20. Januar
+2009 B
+6. August
+2009 B
 16. September 2004
 2. September 2003 B
 14. März
@@ -1857,6 +1848,8 @@ Portugal
 4. Dezember 2002 B
 7. Oktober
 2004
+10. Januar
+2010 B
 22. November 2002 B
 18. November 2005
 27. Oktober
@@ -1866,18 +1859,10 @@ Portugal
 14. Juli
 2004 B
 4. November 2005
-2. September 2003 B
-13. März
-2006 B
-3. Januar
-2003
-5. Juni
-2003
-28. September 2006 B
-7. Februar
-2005 B
-7. November 2006
 
+29. Juni
+2004
+5. November 2007
 29. Juni
 2004
 12. Juni
@@ -1892,8 +1877,10 @@ Portugal
 2006
 29. Juni
 2004
+28. September 2008
 29. Juni
 2004
+27. November 2009
 13. März
 2006
 13. Dezember 2004
@@ -1901,6 +1888,9 @@ Portugal
 2004
 29. Juni
 2004
+19. April
+2009
+3. November 2009
 15. Dezember 2004
 29. Juni
 2004
@@ -1939,6 +1929,8 @@ Portugal
 2004
 29. Juni
 2004
+9. April
+2010
 29. Juni
 2004
 16. Februar
@@ -1950,24 +1942,12 @@ Portugal
 2004
 2. Februar
 2006
-29. Juni
-2004
-11. Juni
-2006
-29. Juni
-2004
-29. Juni
-2004
-27. Dezember 2006
-8. Mai
-2005
-5. Februar
-2007
-31
+
+32
 
 0.910.6
 
-Landwirtschaft
+Pflanzengenetische Ressourcen für Ernährung und Landwirtschaft
 
 Vertragsstaaten
 
@@ -1976,6 +1956,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Philippinen
+Polen*
+Portugal
 Rumänien
 Sambia
 Samoa
@@ -2007,6 +1995,19 @@ Vereinigtes Königreich*
 Zentralafrikanische Republik
 Zypern
 
+2. September 2003 B
+5. August
+2008 B
+13. März
+2006 B
+3. Januar
+2003
+5. Juni
+2003
+28. September 2006 B
+7. Februar
+2005 B
+7. November 2006
 31. Mai
 2005 B
 13. März
@@ -2065,6 +2066,20 @@ Zypern
 2003
 15. September 2003
 
+29. Juni
+2004
+2. November 2008
+11. Juni
+2006
+29. Juni
+2004
+29. Juni
+2004
+27. Dezember 2006
+8. Mai
+2005
+5. Februar
+2007
 29. August
 2005
 11. Juni
@@ -2127,10 +2142,15 @@ Zypern
 
 *
 
-32
-
 Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internet-Seite der UNO-Organisation für Ernährung und
-Landwirtschaft http://www.fao.org/Legal/treaties/treaty-e.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
+Texte können auf der Internet-Seite der UNO Organisation für Ernährung und Landwirtschaft http://www.fao.org/Legal/treaties/list1-f.htm eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge 3003 Bern, bezogen werden.
+
+33
+
+0.910.6
+
+34
+
+Landwirtschaft
