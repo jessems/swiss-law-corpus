@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178464/fr"
+version: "2010-01-19"
+source: "https://www.lexfind.ch/tolv/178465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -64,16 +64,13 @@ Art. 6 Emploi judicieux et économique des moyens
 1 Les dépenses doivent être nécessaires et supportables.
 2 Toute autorité qui élabore un projet de loi doit en apprécier l’incidence et la portée financières selon un ordre de priorité.
 Art. 7 (17) Equilibre budgétaire
-1 Le budget de fonctionnement de l'Etat de Genève doit être équilibré.
-2 Toutefois, le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges à concurrence maximale de la somme des amortissements du patrimoine
-administratif et de la variation nette des provisions.
-3 Lorsque le budget de fonctionnement de l'Etat de Genève prévoit un excédent de charges, dans la limite prévue à l'alinéa 2, le Conseil d'Etat doit soumettre au Grand Conseil les
-mesures assurant le retour à l'équilibre pour l'exercice suivant.
-4 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général.
+1 Le budget de fonctionnement de l'Etat de Genève peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible. Il doit être équilibré à
+terme.(21)
+2 Si le compte de fonctionnement de l'Etat de Genève n'est pas équilibré deux années consécutives, des modifications de rang législatif sont soumises au vote du Conseil général.
 Pour chacune de ces mesures réduisant les charges, le vote oppose la modification législative proposée à une augmentation d'impôts d'effet équivalent. Le Conseil général doit faire un
-choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.
-5 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 4, s'il
-apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.
+choix. Il ne peut opposer une double acceptation ou un double refus à l'alternative proposée.(21)
+3 Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité absolue des membres le composant, déroger à la mise en œuvre du mécanisme, prévu à l'alinéa 2, s'il
+apparaît très probable que l'exercice qui suit les deux exercices déficitaires présentera un compte de fonctionnement équilibré.(21)
 Art. 8 Non-affectation des impôts
 Les impôts ne peuvent pas en règle générale être attribués à la couverture d’un type particulier de tâches.
 Art. 9 Paiement par l’utilisateur
@@ -88,9 +85,9 @@ Chapitre II La gestion comptable
 Art. 11(13) Principes et définitions
 1 La planification financière, le budget et les comptes sont établis dans le respect des principes prévus par les normes IPSAS ou IFRS.
 2 La planification financière, le budget et les comptes doivent donner une image fidèle du patrimoine, de la situation financière et des résultats, en conformité avec les normes IPSAS ou
-
 IFRS.
 3 Le respect des normes IPSAS ou IFRS doit garantir la transparence à travers une information immédiatement compréhensible et complète et fournir une présentation fidèle de la
+
 situation financière, afin de faciliter la prise de décision.
 4 Les caractéristiques qualitatives de la planification financière, du budget et des comptes, tenus conformément aux normes IPSAS ou IFRS, sont notamment l’intelligibilité, la
 pertinence, la comparabilité et la fiabilité qui se basent sur les principes de l’image fidèle, de la prééminence de la substance sur la forme, de la neutralité, de la prudence et de
@@ -166,8 +163,8 @@ réservées les dispositions du droit cantonal ou fédéral, ainsi que des cas s
 les normes IPSAS ou IFRS.(13)
 3 Les comptes annuels présentent, en annexe, une liste des principaux types d’actifs avec le taux d’amortissement pratiqué. Cette liste est auditée chaque année par les organes de
 contrôle.
-
 Art. 33(13)
+
 Art. 34 Remboursement des dettes
 1 Dans la mesure où la situation financière et la conjoncture le permettent, des réserves doivent être constituées.
 2 La trésorerie qu’elles dégagent doit être utilisée au remboursement de la dette.
@@ -241,9 +238,9 @@ Art. 49 Crédit supplémentaire
 4 Le solde des crédits non dépensés ne peut pas être reporté par le Conseil d’Etat sur d’autres postes du budget.
 5 Aucun dépassement de recette n’autorise un dépassement de dépense, sauf dans les cas où les recettes font l’objet d’une affectation légale.
 6 Les dispositions des alinéas 1 à 5 ne sont pas applicables :
-
 a) aux lois votées pour les investissements;
 b) aux dépenses générales, pour autant que la nature à deux positions 31 ne présente pas de dépassement au niveau d’un programme; (20)
+
 c) aux amortissements;
 d) aux dépréciations d'actifs;
 e) aux dotations à provisions;
@@ -327,9 +324,9 @@ f) un tableau de flux de trésorerie;
 g) les notes annexes.
 2 Les annexes aux comptes de l'Etat de Genève comprennent :
 a) la liste et la justification des crédits supplémentaires;
-
 b) les engagements conditionnels;
 c) la liste des crédits d’investissement utilisés et encore disponibles;
+
 d) la liste des prêts et participations permanentes;
 e) la classification fonctionnelle;
 f) le mouvement des fonds spéciaux;
@@ -415,7 +412,6 @@ des comptes;
 c) la rédaction d’avis au Conseil d’Etat sur les affaires ayant une incidence financière;
 d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale;
 e) l’instauration d’un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d’édicter des normes et des procédures de contrôle
-
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la
 gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
 
@@ -505,6 +501,10 @@ Entrée en vigueur
 01.01.2010
 14.07.2009
 
+06.11.2009
+
+19.01.2010
+
 Modifications :
 1. n.t. : dénomination du département (44/1-2, 71 note, 71 phr. 1)
 2. a. : 72
@@ -536,3 +536,4 @@ a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5
 19. n. : 2A; 72/1 (sous-note), 72/6
 20. n. : 42A, 72/5;
 n.t. : section 4 du chap. II du titre III, 49/1, 49/6b
+21. n.t. : 7/1; a. : 7/2-3 (d. : 7/4-5 >> 7/2-3)
