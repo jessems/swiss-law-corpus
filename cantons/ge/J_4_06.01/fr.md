@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178934/fr"
+version: "2010-01-21"
+source: "https://www.lexfind.ch/tolv/178935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -50,9 +50,9 @@ b) 1,09 pour les prestations tarifaires.
 Art. 5 Période de référence pour le calcul du revenu déterminant pour les prestations de comblement
 1 Pour les prestations de comblement définies à l'article 12, lettre b, de la loi, le revenu déterminant est établi sur la base du revenu actuel.
 2 Lorsqu'un bénéficiaire de prestations de comblement demande des prestations tarifaires, il peut demander que son droit à ces prestations soit établi sur la base de son revenu actuel.
-Art. 6 Déductions admises à titre de frais médicaux
-Les frais médicaux à charge au sens de l'article 5, lettre g, de la loi, considérés comme exceptionnellement et/ou particulièrement élevés, sont ceux admis au sens de l'article 4, alinéa
-2, de la loi sur l'imposition des personnes physiques (LIPP-V), du 22 septembre 2000.
+Art. 6 (4) Déductions admises à titre de frais médicaux
+Les frais médicaux à charge au sens de l'article 5, lettre g, de la loi, considérés comme exceptionnellement et/ou particulièrement élevés, sont ceux admis au sens de l'article 32, lettres
+b et c, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.
 
 Chapitre II Dispositions finales et transitoires
 Art. 7 Entrée en vigueur
@@ -94,5 +94,11 @@ Entrée en vigueur
 28.10.2009
 
 01.01.2010
+
+4. n.t. : 6
+
+13.01.2010
+
+21.01.2010
 
 Modifications :
