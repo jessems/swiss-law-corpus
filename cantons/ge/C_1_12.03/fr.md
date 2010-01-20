@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.03"
 title: "Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/179132/fr"
+version: "2010-01-21"
+source: "https://www.lexfind.ch/tolv/179133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31770"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ b) de mettre en application l'article 197, chiffre 2, de la constitution fédér
 Art. 2 Conditions d'octroi
 1 Les conditions d'octroi des prestations sont liées aux critères définis par les articles 5, 7, 9 et 12 du présent règlement.
 2 Par ailleurs, pour avoir droit à des mesures de formation scolaire spéciale, le mineur doit être domicilié sur le canton de Genève et le père ou la mère du mineur doit être assujetti à la
-loi sur l'imposition des personnes physiques, du 22 septembre 2000.
+loi sur l'imposition des personnes physiques, du 27 septembre 2009. (1)
 Art. 3 Définition
 1 On entend par formation scolaire spéciale la scolarisation proprement dite, ainsi que, pour les mineurs souffrant d'un handicap affectant leur faculté d'assimiler les disciplines scolaires
 élémentaires, des mesures destinées à développer soit leur habileté manuelle, soit leur aptitude à accomplir les actes ordinaires de la vie ou à établir des contacts avec leur entourage.
@@ -97,8 +97,8 @@ a) 56 F par jour, par nuitée en internat;
 b) 7 F par repas de midi en externat.
 Art. 7 Indemnités pour des mesures de nature pédago-thérapeutique
 1 Le secrétariat à la formation scolaire spéciale prend à sa charge les frais d'exécution des mesures de nature pédago-thérapeutique qui sont nécessaires pour compléter
-l'enseignement spécialisé.
 
+l'enseignement spécialisé.
 2 Ces mesures comprennent :
 a) la logopédie pour les mineurs atteints de graves difficultés d'élocution;
 b) l'entraînement auditif et l'enseignement de la lecture labiale pour les mineurs sourds et les mineurs malentendants avec une perte d'ouïe moyenne de la meilleure oreille d'au
@@ -154,8 +154,8 @@ Chapitre IV Organisation et procédure
 Art. 14 Demande
 1 Toute demande de mesures de formation scolaire spéciale doit être adressée sur la formule officielle mise gratuitement à disposition par le secrétariat à la formation scolaire spéciale.
 2 Les rapports des services spécialisés doivent y être joints.
-3 Une attestation de l'administration fiscale cantonale sur l'assujettissement à la loi sur l'imposition des personnes physiques, du 22 septembre 2000, doit être fournie par le père ou la
-mère du mineur lors du dépôt de la demande.
+3 Une attestation de l'administration fiscale cantonale sur l'assujettissement à la loi sur l'imposition des personnes physiques, du 27 septembre 2009, doit être fournie par le père ou la
+mère du mineur lors du dépôt de la demande.(1)
 Art. 15 Qualité pour agir
 L'exercice du droit aux prestations appartient au représentant légal du mineur, ainsi qu'aux personnes qui l'assistent régulièrement ou prennent soin de lui de manière permanente.
 Art. 16 Compétences
@@ -184,9 +184,8 @@ Art. 21 Ecoles spéciales
 fixées par des directives.
 2 De même, l'office de la jeunesse alloue des subventions pour la construction, l'agrandissement et la rénovation d'écoles spéciales qui appliquent des mesures de formation scolaire
 spéciale dans une proportion importante.
-3 Ces subventions sont déterminées de manière à couvrir au minimum le montant des prestations prises en charge jusqu'ici en vertu de la législation sur la loi fédérale sur l'assurance-
 
-invalidité, du 19 juin 1959.
+3 Ces subventions sont déterminées de manière à couvrir au minimum le montant des prestations prises en charge jusqu'ici en vertu de la législation sur la loi fédérale sur l'assuranceinvalidité, du 19 juin 1959.
 4 Les subventions d'exploitation sont octroyées conformément aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 22 Mesures pédago-thérapeutiques ambulatoires
 Les tarifs applicables aux prestations allouées aux mesures pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions tarifaires négociées entre les associations
@@ -209,10 +208,17 @@ C 1 12.03
 
 R relatif à la reprise des mesures de formation scolaire spéciale de l’assurance-invalidité
 
-Modification : néant
+Modifications :
+1. n.t. : 2/2, 14/3
 
 Date d'adoption
-10.12.2007
 
 Entrée en vigueur
+
+10.12.2007
+
 01.01.2008
+
+13.01.2010
+
+21.01.2010
