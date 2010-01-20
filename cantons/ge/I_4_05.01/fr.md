@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176411/fr"
+version: "2010-01-21"
+source: "https://www.lexfind.ch/tolv/176412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -84,8 +84,8 @@ Surface nette totale minimum (m2)
 25
 
 Pour les logements de plus de 6 pièces, la surface minimum de 68 m2 est augmentée de 10 m2 par pièce
-
 supplémentaire et l’espace communautaire séjour-cuisine doit totaliser au moins 30 m2.
+
 7 La surface libre au sol des pièces doit être dans un rapport maximum largeur-longueur de 1 à 2,2, à l’exception de
 l’espace communautaire séjour-cuisine, dont la largeur en façade doit être d’au moins 3,5 mètres.
 8 Des dérogations ne peuvent être accordées que pour des immeubles existants transformés ou rénovés.
@@ -395,10 +395,9 @@ capacité financière réelle.
 Art. 9A(15) Prise en compte de la fortune
 Définition
 
-1 Par fortune, il faut entendre l'ensemble de la fortune imposable au sens des articles 1 et suivants de la loi sur
-
-l'imposition des personnes physiques (LIPP III) – impôt sur la fortune –, du 22 septembre 2000, à laquelle s'ajoutent
-les éléments de fortune situés hors du canton de Genève (fortune déterminante pour le taux d'imposition fiscal).
+1 Par fortune, il faut entendre l'ensemble de la fortune imposable au sens des articles 46 et suivants de la loi sur
+l'imposition des personnes physiques, du 27 septembre 2009, y compris les éléments de fortune situés hors du
+canton de Genève (fortune déterminante pour le taux d'imposition fiscal).(22)
 Période de prise en compte
 
 2 Il est exclusivement tenu compte de la fortune déterminée par l'administration fiscale cantonale lors de la taxation
@@ -3185,3 +3184,9 @@ Modifications :
 01.12.2008
 
 01.01.2009
+
+22. n.t. : 9A/1
+
+13.01.2010
+
+21.01.2010
