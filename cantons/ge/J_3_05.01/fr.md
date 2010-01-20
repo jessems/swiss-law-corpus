@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/176759/fr"
+version: "2010-01-21"
+source: "https://www.lexfind.ch/tolv/176760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -60,11 +60,12 @@ Chapitre III Subsides
 Art. 10(16) Assurés présumés ne pas être de condition économique modeste
 Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 
-1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi, la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP-III), du 22 septembre 2000. L'abattement de la valeur fiscale d'immeubles de 4% par année d’occupation
-continue par le même propriétaire ou usufruitier – jusqu’à concurrence de 40% – au sens de l'article 7, lettre e, LIPP-III, n'est pas pris en compte.
-2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi, le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000.
+1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
+de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
+propriétaire ou usufruitier ​ jusqu'à concurrence de 40% ​ au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
+compte. (18)
+2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
+de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.(18)
 3 Les personnes visées par l'article 20, alinéa 2, de la loi peuvent, en application de l'article 23, alinéa 5, de la loi, obtenir un subside lorsque leur revenu brut fiscal, réalisé 2 ans avant
 l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15 e de la fortune brute, ne dépasse pas les montants figurant à l'article 10B. Pour le calcul de la
 fortune brute, l'abattement mentionné à l'alinéa 1 n'est pas pris en compte.
@@ -94,8 +95,8 @@ c) lorsque les parents de l’assuré précité sont domiciliés à l’étrange
 8 Pour l'application de l'alinéa 7, est déterminant l'âge de l'assuré le 1 er janvier de l'année d'ouverture du droit aux subsides.
 9 Lorsque le revenu calculé selon l'alinéa 7 est inférieur à la limite fixée par les alinéas 4 et 5, le subside est calculé en application de l'alinéa 6.
 Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
-Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 
+Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 matière sur des demandes présentées hors délai.
 Art. 10B(16) Limites de revenu
 1 En application de l'article 21, alinéa 1, de la loi, le revenu annuel déterminant ne doit pas dépasser les montants suivants :
@@ -330,6 +331,10 @@ Entrée en vigueur
 
 01.01.2010
 
+13.01.2010
+
+21.01.2010
+
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
@@ -355,3 +360,4 @@ n.t. : 10, 10B, 11, 11A/1, 12/2, 13/2
 17. n. : 8A, (d.: 10B/4 >> 10B/6) 10B/4-5,
 (d.: 11A >> 11B) 11A;
 n.t. : 10B/3, 11
+18. n.t. : 10/1, 10/2
