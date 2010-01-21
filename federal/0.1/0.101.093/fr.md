@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-fr-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 19 février 2007)
+(Etat le 22
+
+janvier 2010)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -64,7 +66,7 @@ RS 0.101.06
 0.101.093
 Art. 4
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Application territoriale
 
@@ -76,8 +78,9 @@ Secrétaire général du Conseil de l’Europe, étendre l’application du pré
 l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de
 trois mois après la date de réception de la déclaration par le Secrétaire général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée ou modifiée, en ce qui concerne tout territoire désigné dans cette déclaration, par
-notification adressée au Secrétaire général. Le retrait ou la modification prendra effet le premier jour du mois qui suit l’expiration d’une période de trois mois après la
-date de réception de la notification par le Secrétaire général.
+notification adressée au Secrétaire général. Le retrait ou la modification prendra
+effet le premier jour du mois qui suit l’expiration d’une période de trois mois après
+la date de réception de la notification par le Secrétaire général.
 Art. 5
 
 Relations avec la Convention
@@ -110,7 +113,7 @@ ratification, d’acceptation ou d’approbation.
 
 2
 
-Abolition de la peine de mort en toutes circonstances - prot. no 13
+Abolition de la peine de mort en toutes circonstances – prot. no 13
 
 Art. 8
 
@@ -142,12 +145,16 @@ Fait à Vilnius, le 3 mai 2002, en français et en anglais, les deux textes fais
 l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-Champ d'application le 19 février 20073
+3
+
+0.101.093
+
+Droits de l’homme et libertés fondamentales
+
+Champ d’application le 22 janvier 20103
 Etats parties
 
 Ratification
-
-Entrée en vigueur
 
 Albanie
 Allemagne
@@ -161,121 +168,221 @@ Croatie
 Danemark
 Groenland
 Iles Féroé
+Espagne*
 Estonie
+Finlande
+France
+Géorgie*
+Grèce
+Hongrie
+Irlande
+Islande
+Italie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malte
+Moldova*
+Monaco
+Monténégro
+Norvège
+Pays-Basa
+Antilles néerlandaises
+Aruba
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
 
 6 février
-2007
 11 octobre
-2004
 26 mars
-2003
 12 janvier
-2004
 23 juin
-2003
 29 juillet
-2003
 13 février
-2003
 12 mars
-2003
 3 février
-2003
-28 novembre 2002
+28 novembre
 1er mai
-2004
-1er novembre 2003
+1er novembre
+16 décembre
 25 février
-2004
-
-1er juin
-2007
+29 novembre
+10 octobre
+22 mai
 1er février
-2005
-1er juillet
-2003
-1er mai
-2004
-1er octobre
-2003
-1er novembre 2003
-1er juillet
-2003
-1er juillet
-2003
-1er juillet
-2003
-2003
-1er juillet
-1er mai
-2004
-1er novembre 2003
-1er juin
-2004
+16 juillet
+3 mai
+10 novembre
+3 mars
+5 décembre
+29 janvier
+21 mars
+13 juillet
+3 mai
+18 octobre
+30 novembre
+6 juin
+16 août
+10 février
+10 février
+10 février
+3 octobre
+2 juillet
+7 avril
+10 octobre
+1er avril
+30 janvier
+30 janvier
 
 3
+
+4
+
+Entrée en vigueur
+
+2007
+2004
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2002
+2004
+2003
+2009
+2004
+2004
+2007
+2003
+2005
+2003
+2002
+2004
+2009
+2002
+2004
+2006
+2004
+2002
+2006
+2005
+2006 S
+2005
+2006
+2006
+2006
+2003
+2004
+2003
+2003
+2004
+2007
+2007
+
+1er juin
+1er février
+1er juillet
+1er mai
+1er octobre
+1er novembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er mai
+1er novembre
+1er avril
+1er juin
+1er mars
+1er février
+1er septembre
+1er juin
+1er novembre
+1er juillet
+1er mars
+1er juillet
+1er juillet
+1er mai
+1er juillet
+1er novembre
+1er juillet
+1er février
+1er mars
+6 juin
+1er décembre
+1er juin
+1er juin
+1er juin
+1er février
+1er novembre
+1er août
+1er février
+1er août
+1er mai
+1er mai
+
+2007
+2005
+2003
+2004
+2003
+2003
+2003
+2003
+2003
+2003
+2004
+2003
+2010
+2004
+2005
+2008
+2003
+2005
+2003
+2003
+2005
+2009
+2003
+2004
+2006
+2004
+2003
+2007
+2006
+2006
+2005
+2006
+2006
+2006
+2004
+2004
+2003
+2004
+2004
+2007
+2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-3
+(http://www.dfae.admin.ch/traites).
 
 0.101.093
 
-Etats parties
+Abolition de la peine de mort en toutes circonstances – prot. no 13
 
-Droits de l'homme et libertés fondamentales
+Etats parties
 
 Ratification
 
-Finlande
-29 novembre
-Géorgie*
-22 mai
-Grèce
-1er février
-Hongrie
-16 juillet
-Irlande
-3 mai
-Islande
-10 novembre
-Liechtenstein
-5 décembre
-Lituanie
-29 janvier
-Luxembourg
-21 mars
-Macédoine
-13 juillet
-Malte
-3 mai
-Moldova
-18 octobre
-Monaco
-30 novembre
-Norvège
-16 août
-Pays-Bas
-10 février
-Antilles néerlandaises
-10 février
-Aruba
-10 février
-Portugal
-3 octobre
-République tchèque
-2 juillet
-Roumanie
-7 avril
-Royaume-Uni
-10 octobre
-Akrotiri et Dhekelia
-1er avril
-Anguilla
-30 janvier
-Bermudes
-30 janvier
 Géorgie du Sud et Iles Sandwich
 du Sud
 30 janvier
@@ -307,163 +414,81 @@ Slovénie
 4 décembre
 Suède
 22 avril
-
-4
-
-Entrée en vigueur
-
-2004
-2003
-2005
-2003
-2002
-2004
-2002
-2004
-2006
-2004
-2002
-2006
-2005
-2005
-2006
-2006
-2006
-2003
-2004
-2003
-2003
-2004
-2007
-2007
-
-1er mars
-2005
-1er septembre 2003
-1er juin
-2005
-1er novembre 2003
-1er juillet
-2003
-1er mars
-2005
-2003
-1er juillet
-1er mai
-2004
-1er juillet
-2006
-1er novembre 2004
-1er juillet
-2003
-1er février
-2007
-2006
-1er mars
-1er décembre 2005
-1er juin
-2006
-2006
-1er juin
-1er juin
-2006
-1er février
-2004
-1er novembre 2004
-1er août
-2003
-1er février
-2004
-1er août
-2004
-1er mai
-2007
-1er mai
-2007
-
-2007
-2007
-2004
-2004
-2007
-2007
-2004
-2007
-
-1er mai
-1er mai
-1er août
-1er août
-1er mai
-1er mai
-1er août
-1er mai
-
-2007
-2003
-2004
-2005
-2003
-2003
-
-1er mai
-2007
-1er août
-2003
-1er juillet
-2004
-1er décembre 2005
-1er avril
-2004
-1er août
-2003
-
-2007
-2007
-2004
-2004
-2007
-2007
-2004
-2007
-
-0.101.093
-
-Abolition de la peine de mort en toutes circonstances - prot. no 13
-
-Etats parties
-
-Ratification
-
 Suisse
-Turquie
-Ukraine
-
 3 mai
+Turquie
 20 février
+Ukraine
 11 mars
-
 *
 
+a
+
 Entrée en vigueur
 
+2007
+2007
+2004
+2004
+2007
+2007
+2004
+2007
+
+1er mai
+1er mai
+1er août
+1er août
+1er mai
+1er mai
+1er août
+1er mai
+
+2007
+2007
+2004
+2004
+2007
+2007
+2004
+2007
+
+2007
+2003
+2004
+2005
+2003
+2003
 2002
 2006
 2003
 
+1er mai
+1er août
+1er juillet
+1er décembre
+1er avril
+1er août
 1er juillet
 1er juin
 1er juillet
 
+2007
+2003
+2004
+2005
+2004
+2003
 2003
 2006
 2003
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe
 
 5
 
@@ -471,4 +496,4 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 6
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
