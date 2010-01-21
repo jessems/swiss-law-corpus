@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "2007-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20070412/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20070412-de-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 5. November 2007)
+(Stand am 22. Januar 2010)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Änderungen des Erdklimas und ihre nachteiligen Auswirkungen die ganze Menschheit mit Sorge erfüllen,
@@ -29,8 +29,8 @@ Konzentrationen von Treibhausgasen in der Atmosphäre geführt haben, dass diese
 Erhöhung den natürlichen Treibhauseffekt verstärkt und dass dies im Durchschnitt
 zu einer zusätzlichen Erwärmung der Erdoberfläche und der Atmosphäre führen
 wird und sich auf die natürlichen Ökosysteme und die Menschen nachteilig auswirken kann,
-in Anbetracht dessen, dass der grösste Teil der früheren und gegenwärtigen weltweiten Emissionen von Treibhausgasen aus den entwickelten Ländern stammt, dass die
-Pro-Kopf-Emissionen in den Entwicklungsländern noch verhältnismässig gering
+in Anbetracht dessen, dass der grösste Teil der früheren und gegenwärtigen weltweiten Emissionen von Treibhausgasen aus den entwickelten Ländern stammt, dass
+die Pro-Kopf-Emissionen in den Entwicklungsländern noch verhältnismässig gering
 sind und dass der Anteil der aus den Entwicklungsländern stammenden weltweiten
 Emissionen zunehmen wird, damit sie ihre sozialen und Entwicklungsbedürfnisse
 befriedigen können,
@@ -154,8 +154,7 @@ bedeutet «nachteilige Auswirkungen der Klimaänderungen» die sich aus den
 Klimaänderungen ergebenden Veränderungen der belebten oder unbelebten
 Umwelt, die erhebliche schädliche Wirkungen auf die Zusammensetzung,
 Widerstandsfähigkeit oder Produktivität naturbelassener und vom Menschen
-beeinflusster Ökosysteme oder auf die Funktionsweise des sozioökonomischen Systems oder die Gesundheit und das Wohlergehen des Menschen
-haben;
+beeinflusster Ökosysteme oder auf die Funktionsweise des sozioökonomischen Systems oder die Gesundheit und das Wohlergehen des Menschen haben;
 
 2.
 
@@ -179,8 +178,7 @@ bedeutet «Treibhausgase» sowohl die natürlichen als auch die anthropogenen ga
 6.
 
 bedeutet «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, die für die
-durch dieses Übereinkommen oder seine Protokolle erfassten Angelegenheiten zuständig und im Einklang mit ihren internen Verfahren ordnungsgemäss
-ermächtigt ist, die betreffenden Übereinkünfte zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihnen beizutreten;
+durch dieses Übereinkommen oder seine Protokolle erfassten Angelegenheiten zuständig und im Einklang mit ihren internen Verfahren ordnungsgemäss ermächtigt ist, die betreffenden Übereinkünfte zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihnen beizutreten;
 
 7.
 
@@ -372,8 +370,8 @@ beschlossenen Politiken und Massnahmen ein.
 Schutz des ökologischen Gleichgewichts
 
 unterschiedlichen Ausgangspositionen und Ansätze sowie die unterschiedlichen Wirtschaftsstrukturen und Ressourcen dieser Vertragsparteien und tragen der Notwendigkeit, ein starkes und nachhaltiges Wirtschaftswachstum
-aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien
-zu dem weltweiten Bemühen um die Verwirklichung des Zieles gerechte und
+aufrechtzuerhalten, den verfügbaren Technologien und anderen Einzelumständen sowie der Tatsache Rechnung, dass jede dieser Vertragsparteien zu
+dem weltweiten Bemühen um die Verwirklichung des Zieles gerechte und
 angemessene Beiträge leisten muss. Diese Vertragsparteien können solche
 Politiken und Massnahmen gemeinsam mit anderen Vertragsparteien durchführen und können andere Vertragsparteien dabei unterstützen, zur Verwirklichung des Zieles des Übereinkommens und insbesondere dieses Buchstabens beizutragen;
 
@@ -381,13 +379,15 @@ Politiken und Massnahmen gemeinsam mit anderen Vertragsparteien durchführen und
 
 b)
 
-um Fortschritte in dieser Richtung zu fördern, übermittelt jede dieser Vertragsparteien innerhalb von sechs Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei und danach in regelmässigen Abständen
-gemäss Artikel 12 ausführliche Angaben über ihre unter Buchstabe a vorgesehenen Politiken und Massnahmen sowie über ihre sich daraus ergebenden
-voraussichtlichen anthropogenen Emissionen von nicht durch das Montrealer Protokoll geregelten Treibhausgasen aus Quellen und den Abbau solcher
-Gase durch Senken für den unter Buchstabe a genannten Zeitraum mit dem
-Ziel, einzeln oder gemeinsam die anthropogenen Emissionen von Kohlendioxid und anderen nicht durch das Montrealer Protokoll geregelten Treibhausgasen auf das Niveau von 1990 zurückzuführen. Diese Angaben werden
-von der Konferenz der Vertragsparteien auf ihrer ersten Tagung und danach
-in regelmässigen Abständen gemäss Artikel 7 überprüft werden;
+um Fortschritte in dieser Richtung zu fördern, übermittelt jede dieser Vertragsparteien innerhalb von sechs Monaten nach Inkrafttreten des Übereinkommens für diese Vertragspartei und danach in regelmässigen Abständen gemäss Artikel 12 ausführliche Angaben über ihre unter Buchstabe a
+vorgesehenen Politiken und Massnahmen sowie über ihre sich daraus ergebenden voraussichtlichen anthropogenen Emissionen von nicht durch das
+Montrealer Protokoll geregelten Treibhausgasen aus Quellen und den Abbau
+solcher Gase durch Senken für den unter Buchstabe a genannten Zeitraum
+mit dem Ziel, einzeln oder gemeinsam die anthropogenen Emissionen von
+Kohlendioxid und anderen nicht durch das Montrealer Protokoll geregelten
+Treibhausgasen auf das Niveau von 1990 zurückzuführen. Diese Angaben
+werden von der Konferenz der Vertragsparteien auf ihrer ersten Tagung und
+danach in regelmässigen Abständen gemäss Artikel 7 überprüft werden;
 
 c)
 
@@ -421,7 +421,9 @@ e)
 jede dieser Vertragsparteien
 i) koordiniert, soweit dies angebracht ist, mit den anderen oben genannten
 Vertragsparteien einschlägige Wirtschafts- und Verwaltungsinstrumente, die im Hinblick auf die Verwirklichung des Zieles des Übereinkommens entwickelt wurden;
-ii) bestimmt und überprüft in regelmässigen Abständen ihre eigenen Politiken und Praktiken, die zu Tätigkeiten ermutigen, die zu einem höheren Niveau der anthropogenen Emissionen von nicht durch das Montrealer Protokoll geregelten Treibhausgasen führen, als sonst entstünde;
+ii) bestimmt und überprüft in regelmässigen Abständen ihre eigenen Politiken und Praktiken, die zu Tätigkeiten ermutigen, die zu einem höheren
+Niveau der anthropogenen Emissionen von nicht durch das Montrealer
+Protokoll geregelten Treibhausgasen führen, als sonst entstünde;
 
 f)
 
@@ -608,8 +610,8 @@ tätig:
 
 a)
 
-Sie prüft anhand des Zieles des Übereinkommens, der bei seiner Durchführung gewonnenen Erfahrungen und der Weiterentwicklung der wissenschaftlichen und technologischen Kenntnisse in regelmässigen Abständen die Verpflichtungen der Vertragsparteien und die institutionellen Regelungen
-aufgrund des Übereinkommens;
+Sie prüft anhand des Zieles des Übereinkommens, der bei seiner Durchführung gewonnenen Erfahrungen und der Weiterentwicklung der wissenschaftlichen und technologischen Kenntnisse in regelmässigen Abständen
+die Verpflichtungen der Vertragsparteien und die institutionellen Regelungen aufgrund des Übereinkommens;
 
 b)
 
@@ -703,8 +705,8 @@ Beobachter vertreten sein. Jede Stelle, national oder international, staatlich o
 nichtstaatlich, die in vom Übereinkommen erfassten Angelegenheiten fachlich
 befähigt ist und dem Sekretariat ihren Wunsch mitgeteilt hat, auf einer Tagung der
 Konferenz der Vertragsparteien als Beobachter vertreten zu sein, kann als solcher
-zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen der
-von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
+zugelassen werden, sofern nicht mindestens ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teilnahme von Beobachtern unterliegen
+der von der Konferenz der Vertragsparteien beschlossenen Geschäftsordnung.
 Art. 8
 
 Sekretariat
@@ -732,8 +734,7 @@ Vertragsparteien vor;
 
 e)
 
-es sorgt für die notwendige Koordinierung mit den Sekretariaten anderer
-einschlägiger internationaler Stellen;
+es sorgt für die notwendige Koordinierung mit den Sekretariaten anderer einschlägiger internationaler Stellen;
 
 f)
 
@@ -833,8 +834,7 @@ Finanzierungsmechanismus
 1. Hiermit wird ein Mechanismus zur Bereitstellung finanzieller Mittel in Form
 unentgeltlicher Zuschüsse oder zu Vorzugsbedingungen, auch für die Weitergabe
 von Technologie, festgelegt. Er arbeitet unter Aufsicht der Konferenz der Vertragsparteien und ist dieser gegenüber verantwortlich; die Konferenz der Vertragsparteien
-entscheidet über seine Politiken, seine Programmprioritäten und seine Zuteilungskriterien im Zusammenhang mit dem Übereinkommen. Die Erfüllung seiner Aufgaben
-wird einer oder mehreren bestehenden internationalen Einrichtungen anvertraut.
+entscheidet über seine Politiken, seine Programmprioritäten und seine Zuteilungskriterien im Zusammenhang mit dem Übereinkommen. Die Erfüllung seiner Aufgaben wird einer oder mehreren bestehenden internationalen Einrichtungen anvertraut.
 2. Der Finanzierungsmechanismus wird auf der Grundlage einer gerechten und
 ausgewogenen Vertretung aller Vertragsparteien mit einer transparenten Leitungsstruktur errichtet.
 3. Die Konferenz der Vertragsparteien und die Einrichtung oder Einrichtungen,
@@ -1038,9 +1038,9 @@ Schutz des ökologischen Gleichgewichts
 1. Jede Vertragspartei kann Änderungen des Übereinkommens vorschlagen.
 2. Änderungen des Übereinkommens werden auf einer ordentlichen Tagung der
 Konferenz der Vertragsparteien beschlossen. Der Wortlaut einer vorgeschlagenen
-Änderung des Übereinkommens wird den Vertragsparteien mindestens sechs Monate vor der Sitzung, auf der die Änderung zur Beschlussfassung vorgeschlagen wird,
-vom Sekretariat übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen
-auch den Unterzeichnern des Übereinkommens und zur Kenntnisnahme dem Depositar.
+Änderung des Übereinkommens wird den Vertragsparteien mindestens sechs Monate vor der Sitzung, auf der die Änderung zur Beschlussfassung vorgeschlagen
+wird, vom Sekretariat übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des Übereinkommens und zur Kenntnisnahme dem
+Depositar.
 3. Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung des Übereinkommens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so wird als letztes
 Mittel die Änderung mit Dreiviertelmehrheit der auf der Sitzung anwesenden und
 abstimmenden Vertragsparteien beschlossen. Die beschlossene Änderung wird vom
@@ -1154,8 +1154,8 @@ oder des Beitritts durch die Staaten und durch die Organisationen der regionalen
 Wirtschaftsintegration. Es steht von dem Tag an, an dem es nicht mehr zur Unterzeichnung aufliegt, zum Beitritt offen. Die Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden werden beim Depositar hinterlegt.
 2. Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei des
 Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, ist
-durch alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder
-mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem
+durch alle Verpflichtungen aus dem Übereinkommen gebunden. Sind ein oder mehrere Mitgliedstaaten einer solchen Organisation Vertragspartei des Übereinkommens, so entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweiligen
+Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus dem
 Übereinkommen. In diesen Fällen sind die Organisation und die Mitgliedstaaten
 nicht berechtigt, die Rechte aufgrund des Übereinkommens gleichzeitig auszuüben.
 3. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die Organisationen der regionalen Wirtschaftsintegration den Umfang ihrer
@@ -1308,7 +1308,7 @@ Grossbritannien und Nordirland
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 5. November 200712
+Geltungsbereich am 22. Januar 201012
 Vertragsstaaten
 
 Ratifikation
@@ -1354,8 +1354,6 @@ Macaua
 Cook-Inseln
 Costa Rica
 Côte d'Ivoire
-Dänemark
-Deutschland
 
 19. September 2002
 5. Dezember 1994
@@ -1420,8 +1418,6 @@ Deutschland
 26. August
 1994
 29. November 1994
-21. Dezember 1993
-9. Dezember 1993
 
 18. Dezember 2002
 5. März
@@ -1487,17 +1483,13 @@ Deutschland
 24. November 1994
 27. Februar
 1995
-21. März
-1994
-21. März
-1994
 
 12
 
 26
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.814.01
 
@@ -1512,6 +1504,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dänemark
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -1519,8 +1513,7 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -1538,6 +1531,7 @@ Haiti
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1551,12 +1545,9 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Kasachstan*
-Katar
-Kenia
-Kirgisistan
-Kiribati
 
+21. Dezember 1993
+9. Dezember 1993
 21. Juni
 1993 B
 7. Oktober
@@ -1570,21 +1561,6 @@ Kiribati
 1995 B
 27. Juli
 1994
-
-21. März
-1994
-5. Januar
-1999
-25. November 1995
-21. März
-1994
-3. März
-1996
-23. Juli
-1995
-25. Oktober
-1994
-
 21. Dezember 1993
 25. Februar
 1993
@@ -1616,6 +1592,8 @@ Kiribati
 1. November 1993
 23. August
 1994
+28. Juli
+2009 B
 18. Juli
 1996
 20. April
@@ -1639,17 +1617,24 @@ Kiribati
 4. Dezember 1992
 29. März
 1995
-17. Mai
-1995
-18. April
-1996 B
-30. August
-1994
-25. Mai
-2000 B
-7. Februar
-1995
 
+21. März
+1994
+21. März
+1994
+21. März
+1994
+5. Januar
+1999
+25. November 1995
+21. März
+1994
+3. März
+1996
+23. Juli
+1995
+25. Oktober
+1994
 21. März
 1994
 21. März
@@ -1679,6 +1664,8 @@ Kiribati
 21. März
 1994
 21. November 1994
+26. Oktober
+2009
 16. Oktober
 1996
 19. Juli
@@ -1704,15 +1691,7 @@ Kiribati
 1994
 27. Juni
 1995
-15. August
-1995
-17. Juli
-1996
-28. November 1994
-23. August
-2000
-8. Mai
-1995
+
 27
 
 0.814.01
@@ -1728,6 +1707,11 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kasachstan*
+Katar
+Kenia
+Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1765,14 +1749,17 @@ Mongolei
 Montenegro
 Mosambik
 Myanmar
-Namibia
-Nauru
-Nepal
-Neuseeland
-Nicaragua
-Niederlandeb*
-Niger
 
+17. Mai
+1995
+18. April
+1996 B
+30. August
+1994
+25. Mai
+2000 B
+7. Februar
+1995
 22. März
 1995
 31. Oktober
@@ -1834,18 +1821,16 @@ Niger
 25. August
 1995
 25. November 1994
-16. Mai
-1995
-11. November 1993
-2. Mai
-1994
-16. September 1993
-31. Oktober
-1995
-20. Dezember 1993
-25. Juli
-1995
 
+15. August
+1995
+17. Juli
+1996
+28. November 1994
+23. August
+2000
+8. Mai
+1995
 20. Juni
 1995
 29. Januar
@@ -1916,20 +1901,6 @@ Niger
 23. November 1995
 23. Februar
 1995
-14. August
-1995
-21. März
-1994
-31. Juli
-1994
-21. März
-1994
-29. Januar
-1996
-21. März
-1994
-23. Oktober
-1995
 
 28
 
@@ -1946,6 +1917,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Namibia
+Nauru
+Nepal
+Neuseeland
+Nicaragua
+Niederlandeb*
+Niger
 Nigeria
 Niue
 Norwegen
@@ -1979,18 +1957,20 @@ Simbabwe
 Singapur
 Slowakei*
 Slowenien*
+Somalia
 Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
 
+16. Mai
+1995
+11. November 1993
+2. Mai
+1994
+16. September 1993
+31. Oktober
+1995
+20. Dezember 1993
+25. Juli
+1995
 29. August
 1994
 28. Februar
@@ -2046,25 +2026,23 @@ Tadschikistan
 25. August
 1994
 1. Dezember 1995
+11. September 2009 B
 21. Dezember 1993
-23. November 1993
-7. Januar
-1993
-14. Juni
-1993
-2. Dezember 1996 B
-29. August
-1997
-19. November 1993
-14. Oktober
-1997
-7. Oktober
-1996
-4. Januar
-1996 B
-7. Januar
-1998 B
 
+14. August
+1995
+21. März
+1994
+31. Juli
+1994
+21. März
+1994
+29. Januar
+1996
+21. März
+1994
+23. Oktober
+1995
 27. November 1994
 28. Mai
 1996
@@ -2125,27 +2103,10 @@ Tadschikistan
 23. November 1994
 29. Februar
 1996
+10. Dezember 2009
 21. März
 1994
-21. März
-1994
-21. März
-1994
-21. März
-1994
-2. März
-1997
-27. November 1997
-21. März
-1994
-12. Januar
-1998
-5. Januar
-1997
-3. April
-1996
-7. April
-1998
+
 29
 
 0.814.01
@@ -2161,6 +2122,16 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
 Tansania
 Thailand
 Timor-Leste
@@ -2191,9 +2162,24 @@ Insel Man
 Jersey
 Kaimaninseln
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+23. November 1993
+7. Januar
+1993
+14. Juni
+1993
+2. Dezember 1996 B
+29. August
+1997
+19. November 1993
+14. Oktober
+1997
+7. Oktober
+1996
+4. Januar
+1996 B
+7. Januar
+1998 B
 17. April
 1996
 28. Dezember 1994
@@ -2246,11 +2232,26 @@ Zypern
 7. März
 2007
 16. November 1994
-10. März
-1995
-15. Oktober
-1997
 
+21. März
+1994
+21. März
+1994
+21. März
+1994
+2. März
+1997
+27. November 1997
+21. März
+1994
+12. Januar
+1998
+5. Januar
+1997
+3. April
+1996
+7. April
+1998
 16. Juli
 1996
 28. März
@@ -2307,10 +2308,25 @@ Zypern
 2007
 14. Februar
 1995
-8. Juni
-1995
-13. Januar
-1998
+
+30
+
+0.814.01
+
+Klimaänderungen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Zentralafrikanische Republik
+Zypern
+
+10. März
+15. Oktober
 
 *
 
@@ -2318,16 +2334,30 @@ a
 
 b
 
-30
+Inkrafttreten
+
+1995
+1997
+
+8. Juni
+13. Januar
+
+1995
+1998
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
-auch in der SAR Macau anwendbar.
+Staatsverträge, 3003 Bern bezogen werden.
+Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in
+der SAR Macau anwendbar.
 Für das Königreich in Europa.
+
+31
+
+0.814.01
+
+32
+
+Schutz des ökologischen Gleichgewichts

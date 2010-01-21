@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2007-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20070412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20070412-fr-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 23 septembre 19931
 Instrument de ratification déposé par la Suisse le 10 décembre 1993
 Entrée en vigueur pour la Suisse le 21 mars 1994
 
-(Etat le 5 novembre 2007)
+(Etat le 22
+
+janvier 2010)
 
 Les Parties à la présente Convention,
 Conscientes que les changements du climat de la planète et leurs effets néfastes sont
@@ -45,7 +47,7 @@ leurs capacités respectives et leur situation sociale et économique,
 Rappelant les dispositions pertinentes de la Déclaration de la Conférence des
 Nations Unies sur l’environnement adoptée à Stockholm le 16 juin 1972,
 
-RO 1994 1052; FF 1993 II 125
+RO 1994 1052
 1
 RO 1994 1051
 
@@ -367,9 +369,7 @@ mesures démontreront que les pays développés prennent l’initiative de modif
 l’objectif de la Convention, reconnaissant que le retour, d’ici à la fin de la
 présente décennie, aux niveaux antérieurs d’émissions anthropiques de
 dioxyde de carbone et d’autres gaz à effet de serre non réglementés par le
-Protocole de Montréal contribuerait à une telle modification et, tenant
-compte des différences entre ces Parties quant à leur point de départ et à leur
-approche, à leur structure économique et à leur base de ressources, de la nécessité de maintenir une croissance économique forte et durable, des technologies disponibles et des autres circonstances propres à chaque cas, ainsi
+Protocole de Montréal contribuerait à une telle modification et, tenant compte des différences entre ces Parties quant à leur point de départ et à leur approche, à leur structure économique et à leur base de ressources, de la nécessité de maintenir une croissance économique forte et durable, des technologies disponibles et des autres circonstances propres à chaque cas, ainsi
 que de la nécessité pour chacune de ces Parties de contribuer de façon
 appropriée et équitable à l’effort entrepris à l’échelle mondiale pour atteindre
 cet objectif. Ces Parties peuvent appliquer de telles politiques et mesures en
@@ -585,8 +585,7 @@ et selon leurs capacités respectives:
 i) L’élaboration et l’application de programmes d’éducation et de sensibilisation du public sur les changements climatiques et leurs effets;
 ii) L’accès public aux informations concernant les changements climatiques et leurs effets;
 iii) La participation publique à l’examen des changements climatiques et de
-leurs effets et à la mise au point de mesures appropriées pour y faire
-face; et
+leurs effets et à la mise au point de mesures appropriées pour y faire face; et
 iv) La formation de personnel scientifique, technique et de gestion;
 
 b)
@@ -655,7 +654,8 @@ l’objectif de la Convention;
 
 f)
 
-Elle examine et adopte des rapports périodiques sur l’application de la Convention et en assure la publication;
+Elle examine et adopte des rapports périodiques sur l’application de la
+Convention et en assure la publication;
 
 g)
 
@@ -669,7 +669,8 @@ l’art. 4, par. 3, 4 et 5, et à l’art. 11;
 
 i)
 
-Elle crée les organes subsidiaires jugés nécessaires à l’application de la Convention;
+Elle crée les organes subsidiaires jugés nécessaires à l’application de la
+Convention;
 
 j)
 
@@ -921,8 +922,9 @@ l’art. 4, par. 3 à 5.
 4. Les pays en développement Parties pourront, sur une base volontaire, proposer
 des projets à financer, incluant les technologies, les matériaux, l’équipement, les
 techniques ou les pratiques spécifiques qu’il faudrait pour les exécuter et en donnant
-si possible une estimation de tous les coûts supplémentaires de ces projets, des progrès escomptés dans la réduction des émissions et dans l’augmentation de l’absorption des gaz à effet de serre ainsi qu’une estimation des avantages que l’on peut en
-attendre.
+si possible une estimation de tous les coûts supplémentaires de ces projets, des progrès escomptés dans la réduction des émissions et dans l’augmentation de
+l’absorption des gaz à effet de serre ainsi qu’une estimation des avantages que l’on
+peut en attendre.
 5. Chacun des pays développés Parties et chacune des autres Parties inscrites à
 l’annexe 1 présentera sa communication initiale dans les six mois qui suivront
 l’entrée en vigueur de la Convention à son égard. Chacune des Parties qui ne figurent pas sur cette liste présentera sa communication initiale dans les trois ans de
@@ -1015,7 +1017,8 @@ chaque partie concernée et d’un président choisi conjointement par les membr
 désignés par les parties. La Commission émet une recommandation, que les parties
 examinent de bonne foi.
 7. La Conférence des Parties adoptera, dès que possible, une procédure complémentaire de conciliation dans une annexe consacrée à la conciliation.
-8. Les dispositions du présent article s’appliquent à tout instrument juridique connexe que la Conférence des Parties pourra adopter, à moins que l’instrument n’en
+8. Les dispositions du présent article s’appliquent à tout instrument juridique
+connexe que la Conférence des Parties pourra adopter, à moins que l’instrument n’en
 dispose autrement.
 Art. 15
 
@@ -1105,10 +1108,12 @@ Art. 20
 
 Signature
 
-La présente Convention est ouverte à la signature des Etats Membres de l’Organisation des Nations Unies ou membres d’une institution spécialisée des Nations Unies
-ou parties au Statut de la Cour internationale de Justice9, ainsi que des organisations
-d’intégration économique régionale, à Rio de Janeiro, pendant la Conférence des
-Nations Unies sur l’environnement et le développement, puis au Siège de l’Organisation des Nations Unies, à New York, du 20 juin 1992 au 19 juin 1993.
+La présente Convention est ouverte à la signature des Etats Membres de
+l’Organisation des Nations Unies ou membres d’une institution spécialisée des Nations Unies ou parties au Statut de la Cour internationale de Justice9, ainsi que des
+organisations d’intégration économique régionale, à Rio de Janeiro, pendant la
+Conférence des Nations Unies sur l’environnement et le développement, puis au
+Siège de l’Organisation des Nations Unies, à New York, du 20 juin 1992 au 19 juin
+1993.
 Art. 21
 
 Dispositions transitoires
@@ -1122,7 +1127,7 @@ techniques objectifs. D’autres organes scientifiques compétents pourront auss
 consultés.
 3. Le Fonds pour l’environnement mondial du Programme des Nations Unies pour
 le développement, du Programme des Nations Unies pour l’environnement et de la
-Banque internationale pour la reconstruction et le développement sera l’entité internationale chargée d’assurer à titre provisoire le fonctionnement du mécanisme finan9
+Banque internationale pour la reconstruction et le développement sera l’entité inter9
 
 20
 
@@ -1132,7 +1137,7 @@ Changements climatiques
 
 0.814.01
 
-cier visé à l’art. 11. Il conviendra, à cet égard, que le Fonds soit réaménagé de la
+nationale chargée d’assurer à titre provisoire le fonctionnement du mécanisme financier visé à l’art. 11. Il conviendra, à cet égard, que le Fonds soit réaménagé de la
 manière voulue et que la composition de ses membres devienne universelle, pour
 qu’il puisse répondre aux exigences de l’art. 11.
 Art. 22
@@ -1302,7 +1307,7 @@ Turquie
 
 Changements climatiques
 
-Champ d'application le 5 novembre 200711
+Champ d'application le 22 janvier 201011
 Etats parties
 
 Ratification
@@ -1510,7 +1515,7 @@ Entrée en vigueur
 1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 25
 
@@ -1525,10 +1530,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1569,104 +1574,87 @@ Honduras
 Hongrie*
 Iles Cook
 Iles Marshall
+Iles Salomon*
+Inde
 
 15 octobre
-22 mars
-
 1997
+22 mars
 1995
+31 octobre
+1994
+14 octobre
+1996
+9 janvier
+1995
+5 décembre 1994
+14 décembre 1993
+26 août
+1994
+29 novembre 1994
+8 avril
+1996
+5 janvier
+1994
+21 décembre 1993
+27 août
+1995
+21 juin
+1993 A
+5 décembre 1994
+4 décembre 1995
+29 décembre 1995 A
+23 février
+1993
+24 avril
+1995 A
+21 décembre 1993
+27 juillet
+1994
+15 octobre
+1992
+5 avril
+1994
+25 février
+1993
+3 mai
+1994
+25 mars
+1994
+21 janvier
+1998
+10 juin
+1994
+29 juillet
+1994 A
+6 septembre 1995
+4 août
+1994
+11 août
+1994
+15 décembre 1995
+7 mai
+1993
+16 août
+2000 A
+27 octobre
+1995
+29 août
+1994
+25 septembre 1996
+19 octobre
+1995
+24 février
+1994
+20 avril
+1993
+8 octobre
+1992
+28 décembre 1994
+1er novembre 1993
 
 13 janvier
 20 juin
-
-1998
-1995
-
-21 décembre
-31 octobre
-14 octobre
-9 janvier
-5 décembre
-14 décembre
-26 août
-29 novembre
-8 avril
-5 janvier
-21 décembre
-27 août
-21 juin
-5 décembre
-4 décembre
-29 décembre
-23 février
-24 avril
-21 décembre
-27 juillet
-15 octobre
-5 avril
-25 février
-3 mai
-25 mars
-21 janvier
-10 juin
-29 juillet
-6 septembre
-4 août
-11 août
-15 décembre
-7 mai
-16 août
-27 octobre
-29 août
-25 septembre
-19 octobre
-24 février
-20 avril
-8 octobre
-
-1993
-1994
-1996
-1995
-1994
-1993
-1994
-1994
-1996
-1994
-1993
-1995
-1993 A
-1994
-1995
-1995 A
-1993
-1995 A
-1993
-1994
-1992
-1994
-1993
-1994
-1994
-1998
-1994
-1994 A
-1995
-1994
-1994
-1995
-1993
-2000 A
-1995
-1994
-1996
-1995
-1994
-1993
-1992
-
-21 mars
 29 janvier
 12 janvier
 9 avril
@@ -1707,8 +1695,13 @@ Iles Marshall
 25 mai
 21 mars
 21 mars
+28 mars
+21 mars
 
-1994
+26
+
+1998
+1995
 1995
 1997
 1995
@@ -1749,10 +1742,8 @@ Iles Marshall
 1994
 1994
 1994
-
-26
-
-Entrée en vigueur
+1995
+1994
 
 0.814.01
 
@@ -1765,11 +1756,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Inde
 Indonésie
 Iran
+Iraq
 Irlande
 Islande
 Israël
@@ -1812,84 +1801,101 @@ Myanmar
 Namibie
 Nauru
 
-1er novembre 1993
 23 août
-1994
 18 juillet
-1996
+28 juillet
 20 avril
-1994
 16 juin
-1993
 4 juin
-1996
 15 avril
-1994
 6 janvier
-1995
 28 mai
-1993
-12 novembre 1993
+12 novembre
 17 mai
-1995
 30 août
-1994
 25 mai
-2000 A
 7 février
-1995
-28 décembre 1994 A
+28 décembre
 4 janvier
-1995 A
 7 février
-1995
 23 mars
-1995
-15 décembre 1994
-5 novembre 2002
+15 décembre
+5 novembre
 14 juin
-1999
 22 juin
-1994
 24 mars
-1995
 9 mai
-1994
 28 janvier
-1998 A
 2 juin
-1999
 13 juillet
-1994
 21 avril
-1994
-9 novembre 1992
-28 décembre 1994
+9 novembre
+28 décembre
 17 mars
-1994
-28 décembre 1995
-4 septembre 1992
+28 décembre
+4 septembre
 20 janvier
-1994
 11 mars
-1993
-18 novembre 1993
+18 novembre
 9 juin
-1995
-20 novembre 1992
-30 septembre 1993
+20 novembre
+30 septembre
 23 octobre
-2006 S
 25 août
-1995
-25 novembre 1994
+25 novembre
 16 mai
-1995
-11 novembre 1993
+11 novembre
 
-21 mars
+Entrée en vigueur
+
+1994
+1996
+2009 A
+1994
+1993
+1996
+1994
+1995
+1993
+1993
+1995
+1994
+2000 A
+1995
+1994 A
+1995 A
+1995
+1995
+1994
+2002
+1999
+1994
+1995
+1994
+1998 A
+1999
+1994
+1994
+1992
+1994
+1994
+1995
+1992
+1994
+1993
+1993
+1995
+1992
+1993
+2006 S
+1995
+1994
+1995
+1993
+
 21 novembre
 16 octobre
+26 octobre
 19 juillet
 21 mars
 2 septembre
@@ -1933,8 +1939,8 @@ Nauru
 21 mars
 
 1994
-1994
 1996
+2009
 1994
 1994
 1996
@@ -2028,11 +2034,11 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
-Salomon, Iles*
 Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
+Seychelles
 
 2 mai
 31 octobre
@@ -2073,11 +2079,11 @@ Serbie
 7 janvier
 28 octobre
 2 décembre
-28 décembre
 29 novembre
 29 septembre
 17 octobre
 12 mars
+22 septembre
 
 28
 
@@ -2123,10 +2129,10 @@ Entrée en vigueur
 1994
 1996 A
 1994
-1994
 1999
 1994
 2001 A
+1992
 
 31 juillet
 29 janvier
@@ -2167,11 +2173,11 @@ Entrée en vigueur
 21 mars
 26 janvier
 2 mars
-28 mars
 27 février
 28 décembre
 15 janvier
 12 mars
+21 mars
 
 1994
 1996
@@ -2213,10 +2219,10 @@ Entrée en vigueur
 1995
 1997
 1995
-1995
 1999
 1995
 2001
+1994
 
 0.814.01
 
@@ -2231,11 +2237,11 @@ succession (S)
 
 Entrée en vigueur
 
-Seychelles
 Sierra Leone
 Singapour
 Slovaquie*
 Slovénie*
+Somalie
 Soudan
 Sri Lanka
 Suède
@@ -2256,6 +2262,7 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne*
 Uruguay
 Vanuatu
 Venezuela
@@ -2264,7 +2271,6 @@ Yémen
 Zambie
 Zimbabwe
 
-22 septembre 1992
 22 juin
 1995
 29 mai
@@ -2272,6 +2278,7 @@ Zimbabwe
 25 août
 1994
 1er décembre 1995
+11 septembre 2009 A
 19 novembre 1993
 23 novembre 1993
 23 juin
@@ -2308,6 +2315,7 @@ Zimbabwe
 1993
 13 mai
 1997
+21 décembre 1993
 18 août
 1994
 25 mars
@@ -2320,11 +2328,11 @@ Zimbabwe
 1993
 3 novembre 1992
 
-21 mars
 20 septembre
 27 août
 23 novembre
 29 février
+10 décembre
 21 mars
 21 mars
 21 mars
@@ -2345,6 +2353,7 @@ Zimbabwe
 24 mai
 21 mars
 11 août
+21 mars
 16 novembre
 21 mars
 28 mars
@@ -2359,11 +2368,11 @@ a
 
 b
 
-1994
 1995
 1997
 1994
 1996
+2009
 1994
 1994
 1994
@@ -2384,6 +2393,7 @@ b
 2004
 1994
 1997
+1994
 1994
 1994
 1995

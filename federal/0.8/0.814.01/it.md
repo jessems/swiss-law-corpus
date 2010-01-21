@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "2007-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20070412/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20070412-it-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20100122/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20100122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 settembre 19932
 Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
 Entrata in vigore per la Svizzera il 21 marzo 1994
 
-(Stato 5 novembre 2007)
+(Stato 22 gennaio 2010)
 
 Le Parti alla Convenzione,
 consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano,
@@ -41,8 +41,6 @@ Nazioni Unite sull’ambiente umano adottata a Stoccolma il 16 giugno 1972,
 ricordando anche che in conformità alla Carta delle Nazioni Unite3 e ai principi del
 diritto internazionale gli Stati hanno il diritto sovrano di sfruttare le loro risorse in
 rapporto alle loro politiche nel campo dell’ambiente e dello sviluppo, e che hanno la
-responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giuri-
-
 RU 1994 1052; FF 1993 II 109
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -58,7 +56,7 @@ RS 0.120
 
 Protezione dell’equilibrio ecologico
 
-sdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
+responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giurisdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
 al di fuori della loro giurisdizione nazionale,
 confermando il principio della sovranità degli Stati nella cooperazione internazionale per far fronte ai cambiamenti climatici,
 riconoscendo che gli Stati devono adottare un’efficace normativa ambientale e che le
@@ -90,8 +88,7 @@ costantemente riesaminate alla luce dei nuovi risultati raggiunti in questi camp
 riconoscendo che le varie azioni necessarie per fronteggiare i cambiamenti climatici
 possono essere di per sé giustificate sul piano economico e che possono inoltre
 essere utili per risolvere altri problemi ambientali,
-riconoscendo anche che è necessario che i Paesi sviluppati agiscano immediatamente
-in modo flessibile e sulla base di priorità chiaramente definite, come primo passo
+
 4
 5
 6
@@ -106,6 +103,8 @@ Cambiamenti climatici
 
 0.814.01
 
+riconoscendo anche che è necessario che i Paesi sviluppati agiscano immediatamente
+in modo flessibile e sulla base di priorità chiaramente definite, come primo passo
 verso strategie generali di intervento sul piano mondiale, nazionale ed eventualmente regionale, che tengano conto di tutti i gas ad effetto serra e prendano nella debita
 considerazione il loro relativo contributo all’aggravamento dell’effetto serra,
 riconoscendo inoltre che i Paesi situati a basso livello ed i Paesi che sono piccole
@@ -144,7 +143,6 @@ sanità e il benessere del genere umano;
 o indirettamente ad attività umane, il quale altera la composizione dell’atmosfera
 mondiale e si aggiunge alla variabilità naturale del clima osservata in periodi di
 tempo comparabili;
-
 7
 
 I titoli degli art. sono indicati soltanto per facilitare la lettura.
@@ -1247,7 +1245,7 @@ Turchia
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 5 novembre 200713
+Campo d'applicazione il 22 gennaio 201013
 Stati partecipanti
 
 Ratifica
@@ -1280,7 +1278,7 @@ Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei
-Bulgaria
+Bulgaria*
 Burkina Faso
 Burundi
 Cambogia
@@ -1293,7 +1291,6 @@ Cile
 Cina
 Hong Kong
 Macaoa
-Cipro
 
 19 settembre
 3 ottobre
@@ -1333,7 +1330,6 @@ Cipro
 5 gennaio
 8 aprile
 15 dicembre
-15 ottobre
 
 13
 
@@ -1379,7 +1375,6 @@ Entrata in vigore
 1993
 2003
 1999
-1997
 
 18 dicembre
 1° gennaio
@@ -1419,10 +1414,9 @@ Entrata in vigore
 21 marzo
 8 aprile
 20 dicembre
-13 gennaio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 2002
 1995
@@ -1462,7 +1456,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1994
 2003
 1999
-1998
 
 0.814.01
 
@@ -1477,9 +1470,9 @@ successione (S)
 
 Entrata in vigore
 
+Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1522,11 +1515,12 @@ Haiti
 Honduras
 India
 
+15 ottobre
+1997
 22 marzo
 1995
 31 ottobre
 1994
-21 dicembre 1993
 14 ottobre
 1996
 9 gennaio
@@ -1597,9 +1591,9 @@ India
 1995
 1° novembre 1993
 
+13 gennaio
 20 giugno
 29 gennaio
-21 marzo
 12 gennaio
 9 aprile
 5 marzo
@@ -1642,9 +1636,9 @@ India
 17 gennaio
 21 marzo
 
+1998
 1995
 1995
-1994
 1997
 1995
 1995
@@ -1701,6 +1695,7 @@ successione (S)
 
 Indonesia
 Iran
+Iraq
 Irlanda
 Islanda
 Isole Cook
@@ -1742,10 +1737,10 @@ Myanmar
 Namibia
 Nauru
 Nepal
-Nicaragua
 
 23 agosto
 18 luglio
+28 luglio
 20 aprile
 16 giugno
 20 aprile
@@ -1787,7 +1782,6 @@ Nicaragua
 16 maggio
 11 novembre
 2 maggio
-31 ottobre
 
 26
 
@@ -1795,6 +1789,7 @@ Entrata in vigore
 
 1994
 1996
+2009 A
 1994
 1993
 1993
@@ -1836,10 +1831,10 @@ Entrata in vigore
 1995
 1993
 1994
-1995
 
 21 novembre
 16 ottobre
+26 ottobre
 19 luglio
 21 marzo
 21 marzo
@@ -1881,10 +1876,10 @@ Entrata in vigore
 14 agosto
 21 marzo
 31 luglio
-29 gennaio
 
 1994
 1996
+2009
 1994
 1994
 1994
@@ -1926,7 +1921,6 @@ Entrata in vigore
 1995
 1994
 1994
-1996
 
 0.814.01
 
@@ -1939,6 +1933,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nicaragua
 Niger
 Nigeria
 Niue
@@ -1982,8 +1977,8 @@ Singapore
 Siria
 Slovacchia*
 Slovenia*
-Spagna
 
+31 ottobre
 25 luglio
 29 agosto
 28 febbraio
@@ -2027,10 +2022,10 @@ Spagna
 4 gennaio
 25 agosto
 1° dicembre
-21 dicembre
 
 Entrata in vigore
 
+1995
 1995
 1994
 1996 A
@@ -2074,8 +2069,8 @@ Entrata in vigore
 1996 A
 1994
 1995
-1993
 
+29 gennaio
 23 ottobre
 27 novembre
 28 maggio
@@ -2119,8 +2114,8 @@ Entrata in vigore
 3 aprile
 23 novembre
 29 febbraio
-21 marzo
 
+1996
 1995
 1994
 1996
@@ -2164,7 +2159,6 @@ Entrata in vigore
 1996
 1994
 1996
-1994
 27
 
 0.814.01
@@ -2178,13 +2172,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Somalia
+Spagna
 Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
 Suriname
 Svezia
-Svizzera
+Svizzera*
 Swaziland
 Tagikistan
 Tanzania
@@ -2200,6 +2196,7 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria*
+Unione europea*
 Uruguay
 Uzbekistan
 Vanuatu
@@ -2209,6 +2206,8 @@ Yemen
 Zambia
 Zimbabwe
 
+11 settembre
+21 dicembre
 23 novembre
 15 ottobre
 29 agosto
@@ -2231,6 +2230,7 @@ Zimbabwe
 13 maggio
 8 settembre
 24 febbraio
+21 dicembre
 18 agosto
 20 giugno
 25 marzo
@@ -2250,6 +2250,8 @@ b
 
 Entrata in vigore
 
+2009 A
+1993
 1993
 1992
 1997
@@ -2272,6 +2274,7 @@ Entrata in vigore
 1997
 1993
 1994
+1993
 1994
 1993 A
 1993
@@ -2281,6 +2284,8 @@ Entrata in vigore
 1993
 1992
 
+10 dicembre
+21 marzo
 21 marzo
 21 marzo
 27 novembre
@@ -2303,6 +2308,7 @@ Entrata in vigore
 11 agosto
 21 marzo
 25 maggio
+21 marzo
 16 novembre
 21 marzo
 21 marzo
@@ -2312,6 +2318,8 @@ Entrata in vigore
 21 marzo
 21 marzo
 
+2009
+1994
 1994
 1994
 1997
@@ -2337,6 +2345,7 @@ Entrata in vigore
 1994
 1994
 1994
+1994
 1995
 1995
 1996
@@ -2353,4 +2362,4 @@ dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao 
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
 della dichiarazione cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche
 alla RAS Macao.
-La conv. si applica al Regno in Europa.
+La Conv. si applica al Regno in Europa.
