@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-it-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 19 febbraio 2007)
+(Stato 22 gennaio 2010)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -44,8 +44,7 @@ Art. 2
 
 Divieto di deroghe
 
-Nessuna deroga è autorizzata alle norme del presente Protocollo ai sensi dell’articolo
-15 della Convenzione.
+Nessuna deroga è autorizzata alle norme del presente Protocollo ai sensi dell’articolo 15 della Convenzione.
 
 RU 2003 2577
 1
@@ -61,7 +60,7 @@ RS 0.101.06
 0.101.093
 Art. 3
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Divieto di riserve
 
@@ -80,8 +79,9 @@ mese successivo alla scadenza di un periodo di tre mesi dopo la data di ricezion
 della dichiarazione da parte del Segretario Generale.
 3. Ogni dichiarazione fatta in forza dei due paragrafi precedenti potrà essere ritirata
 o modificata, per quanto riguarda ogni territorio specificato in tale dichiarazione,
-mediante una notifica indirizzata al Segretario Generale. Il ritiro o la modifica avranno effetto il primo giorno del mese successivo alla scadenza di un periodo di tre
-mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
+mediante una notifica indirizzata al Segretario Generale. Il ritiro o la modifica
+avranno effetto il primo giorno del mese successivo alla scadenza di un periodo di
+tre mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 Art. 5
 
 Relazioni con la Convenzione
@@ -111,8 +111,8 @@ mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposit
 dello strumento di ratifica, di accettazione o di approvazione.
 2
 
-Abolizione della pena di morte in qualsiasi circostanza –
-Protocollo n. 13
+Abolizione della pena di morte in qualsiasi circostanza.
+Prot. n. 13
 
 Art. 8
 
@@ -139,8 +139,7 @@ d)
 
 ogni altro atto, notifica o comunicazione, relativa al presente Protocollo.
 
-In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il
-presente Protocollo .
+In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Protocollo .
 Fatto a Vilnius, il 3 maggio 2002, in francese ed in inglese, entrambi i testi facenti
 ugualmente fede, in un unico esemplare che sarà depositato nell’archivio del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà copia
 certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
@@ -150,12 +149,16 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 0.101.093
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 19 febbraio 20074
+Campo d'applicazione il 22 gennaio 20104
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 Albania
 Andorra
@@ -171,20 +174,23 @@ Groenlandia
 Isole Faeröer
 Estonia
 Finlandia
+Francia
 Georgia*
 Germania
 Grecia
 Irlanda
 Islanda
+Italia
 Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
 Malta
-Moldova
+Moldova*
 Monaco
+Montenegro
 Norvegia
-Paesi Bassi
+Paesi Bassia
 Antille olandesi
 Aruba
 Portogallo
@@ -192,83 +198,75 @@ Regno Unito
 Akrotiri e Dhekelia
 Anguilla
 Bermuda
-Georgia del Sud e Isole
-Sandwich del Sud
-Gibilterra
-Guernesey
-Isola di Man
-Isole Falkland
 
 6 febbraio
+2007
 26 marzo
+2003
 12 gennaio
+2004
 23 giugno
+2003
 29 luglio
+2003
 13 febbraio
+2003
 2 luglio
+2004
 12 marzo
+2003
 3 febbraio
-28 novembre
+2003
+28 novembre 2002
 1° maggio
-1° novembre
+2004
+1° novembre 2003
 25 febbraio
-29 novembre
-22 maggio
-11 ottobre
-1° febbraio
-3 maggio
-10 novembre
-5 dicembre
-29 gennaio
-21 marzo
-13 luglio
-3 maggio
-18 ottobre
-30 novembre
-16 agosto
-10 febbraio
-10 febbraio
-10 febbraio
-3 ottobre
+2004
+29 novembre 2004
 10 ottobre
+2007
+22 maggio
+2003
+11 ottobre
+2004
+1° febbraio 2005
+3 maggio
+2002
+10 novembre 2004
+3 marzo
+2009
+5 dicembre 2002
+29 gennaio
+2004
+21 marzo
+2006
+13 luglio
+2004
+3 maggio
+2002
+18 ottobre
+2006
+30 novembre 2005
+6 giugno
+2006 S
+16 agosto
+2005
+10 febbraio
+2006
+10 febbraio
+2006
+10 febbraio
+2006
+3 ottobre
+2003
+10 ottobre
+2003
 1° aprile
+2004
 30 gennaio
+2007
 30 gennaio
-
-2007
-2003
-2004
-2003
-2003
-2003
-2004
-2003
-2003
-2002
-2004
-2003
-2004
-2004
-2003
-2004
-2005
-2002
-2004
-2002
-2004
-2006
-2004
-2002
-2006
-2005
-2005
-2006
-2006
-2006
-2003
-2003
-2004
-2007
 2007
 
 1° giugno
@@ -296,6 +294,7 @@ Isole Falkland
 2004
 1° marzo
 2005
+1° febbraio 2008
 1° settembre 2003
 1° febbraio 2005
 1° giugno
@@ -304,6 +303,8 @@ Isole Falkland
 2003
 1° marzo
 2005
+1° luglio
+2009
 1° luglio
 2003
 1° maggio
@@ -315,6 +316,8 @@ Isole Falkland
 2003
 1° febbraio 2007
 1° marzo
+2006
+6 giugno
 2006
 1° dicembre 2005
 1° giugno
@@ -332,88 +335,97 @@ Isole Falkland
 1° maggio
 2007
 
-30 gennaio
-30 gennaio
-16 aprile
-16 aprile
-30 gennaio
-
-2007
-2007
-2004
-2004
-2007
-
-1° maggio
-1° maggio
-1° agosto
-1° agosto
-1° maggio
-
 4
 
 4
 
-Entrata in vigore
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-2007
-2007
-2004
-2004
-2007
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.101.093
 
-Abolizione della pena di morte in qualsiasi circostanza –
-Protocollo n. 13
+Abolizione della pena di morte in qualsiasi circostanza.
+Prot. n. 13
 
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
-Isole Turche e Caicos
-Jersey
-Montserrat
-Sant’Elena e dipendenze
-(Ascension e Tristan
-da Cunha)
-Romania
-San Marino
-Serbia
-Slovacchia
-Slovenia
-Svezia
-Svizzera
-Turchia
-Ucraina
-Ungheria
-
+Georgia del Sud e Isole Sandwich
+del Sud
 30 gennaio
+Gibilterra
+30 gennaio
+Guernesey
 16 aprile
+Isola di Man
+16 aprile
+Isole Falkland
 30 gennaio
+Isole Turche e Caicos
+30 gennaio
+Jersey
+16 aprile
+Montserrat
+30 gennaio
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+30 gennaio
+Romania
+7 aprile
+San Marino
+25 aprile
+Serbia
+3 marzo
+Slovacchia
+18 agosto
+Slovenia
+4 dicembre
+Spagna*
+16 dicembre
+Svezia
+22 aprile
+Svizzera
+3 maggio
+Turchia
+20 febbraio
+Ucraina
+11 marzo
+Ungheria
+16 luglio
+*
 
+a
+
+Entrata in vigore
+
+2007
+2007
+2004
+2004
+2007
 2007
 2004
 2007
 
 1° maggio
+1° maggio
+1° agosto
+1° agosto
+1° maggio
+1° maggio
 1° agosto
 1° maggio
 
-30 gennaio
-7 aprile
-25 aprile
-3 marzo
-18 agosto
-4 dicembre
-22 aprile
-3 maggio
-20 febbraio
-11 marzo
-16 luglio
+2007
+2007
+2004
+2004
+2007
+2007
+2004
+2007
 
 2007
 2003
@@ -421,6 +433,7 @@ Ungheria
 2004
 2005
 2003
+2009
 2003
 2002
 2006
@@ -438,6 +451,8 @@ Ungheria
 1° dicembre 2005
 1° aprile
 2004
+1° aprile
+2010
 1° agosto
 2003
 1° luglio
@@ -448,19 +463,12 @@ Ungheria
 2003
 1° novembre 2003
 
-*
-
-Entrata in vigore
-
-2007
-2004
-2007
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere alla Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Dichiarazioni.
+Le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Al Regno in Europa.
 
 5
 
@@ -468,4 +476,4 @@ internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 6
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
