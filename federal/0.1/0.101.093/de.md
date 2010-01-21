@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2007-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20070219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20070219-de-pdf-a.pdf"
+version: "2010-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20100122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20100122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 19. Februar 2007)
+(Stand am 22. Januar 2010)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
@@ -75,9 +75,8 @@ Räumlicher Geltungsbereich
 1. Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete
 bezeichnen, auf die dieses Protokoll Anwendung findet.
 2. Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
-Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
-Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
-drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
+Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei
+Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 3. Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen oder geändert werden. Die Rücknahme oder Änderung
 wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
@@ -148,10 +147,11 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 19. Februar 20074
+Geltungsbereich am 22. Januar 20104
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -166,19 +166,22 @@ Grönland
 Deutschland
 Estland
 Finnland
+Frankreich
 Georgien*
 Griechenland
 Irland
 Island
+Italien
 Kroatien
 Liechtenstein
 Litauen
 Luxemburg
 Malta
 Mazedonien
-Moldau
+Moldau*
 Monaco
-Niederlande
+Montenegro
+Niederlandea
 Aruba
 Niederländische Antillen
 Norwegen
@@ -190,11 +193,6 @@ Schweden
 Schweiz
 Serbien
 Slowakei
-Slowenien
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
 
 6. Februar
 2007
@@ -215,6 +213,8 @@ Ungarn
 25. Februar
 2004
 29. November 2004
+10. Oktober
+2007
 22. Mai
 2003
 1. Februar
@@ -222,6 +222,8 @@ Ungarn
 3. Mai
 2002
 10. November 2004
+3. März
+2009
 3. Februar
 2003
 5. Dezember 2002
@@ -236,6 +238,8 @@ Ungarn
 18. Oktober
 2006
 30. November 2005
+6. Juni
+2006 N
 10. Februar
 2006
 10. Februar
@@ -260,103 +264,109 @@ Ungarn
 2004
 18. August
 2005
-4. Dezember 2003
-2. Juli
-2004
-20. Februar
-2006
-11. März
-2003
-16. Juli
-2003
 
 1. Juni
-2007
 1. Juli
-2003
-1. Oktober 2003
-1. November 2003
+1. Oktober
+1. November
 1. Juli
-2003
 1. Juli
-2003
-1. November 2003
+1. November
 1. Mai
-2004
 1. Februar
-2005
 1. Juni
-2004
 1. März
-2005
-1. September 2003
+1. Februar
+1. September
 1. Juni
-2005
 1. Juli
-2003
 1. März
-2005
 1. Juli
-2003
 1. Juli
-2003
+1. Juli
 1. Mai
-2004
 1. Juli
-2006
 1. Juli
-2003
-1. November 2004
+1. November
 1. Februar
-2007
 1. März
-2006
+6. Juni
 1. Juni
-2006
 1. Juni
-2006
 1. Juni
-2006
-1. Dezember 2005
+1. Dezember
 1. Mai
-2004
 1. Februar
-2004
 1. August
-2003
 1. August
-2003
 1. August
-2003
 1. Juli
-2003
 1. Juli
-2004
-1. Dezember 2005
-1. April
-2004
-1. November 2004
-1. Juni
-2006
-1. Juli
-2003
-1. November 2003
+1. Dezember
 
 4
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
+
+2007
+2003
+2003
+2003
+2003
+2003
+2003
+2004
+2005
+2004
+2005
+2008
+2003
+2005
+2003
+2005
+2009
+2003
+2003
+2004
+2006
+2003
+2004
+2007
+2006
+2006
+2006
+2006
+2006
+2005
+2004
+2004
+2003
+2003
+2003
+2003
+2004
+2005
 
 0.101.093
 
 Vollständige Abschaffung der Todesstrafe – Protokoll Nr. 13
 
+Inkrafttreten
+
 Vertragsstaaten
 
 Ratifikation
+Nachfolgeerklärung (N)
 
+Slowenien
+Spanien*
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
 Vereinigtes Königreich
 Akrotiri und Dhekelia
 Anguilla
@@ -375,6 +385,12 @@ Sandwichinseln
 Turks- und Caicosinseln
 Zypern
 
+4. Dezember
+16. Dezember
+2. Juli
+20. Februar
+11. März
+16. Juli
 10. Oktober
 1. April
 30. Januar
@@ -387,6 +403,12 @@ Zypern
 30. Januar
 
 2003
+2009
+2004
+2006
+2003
+2003
+2003
 2004
 2007
 2007
@@ -397,6 +419,12 @@ Zypern
 2004
 2007
 
+1. April
+1. April
+1. November
+1. Juni
+1. Juli
+1. November
 1. Februar
 1. August
 1. Mai
@@ -408,6 +436,12 @@ Zypern
 1. August
 1. Mai
 
+2004
+2010
+2004
+2006
+2003
+2003
 2004
 2004
 2007
@@ -445,13 +479,14 @@ Zypern
 
 *
 
-Inkrafttreten
+a
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
+Für das Königreich in Europa.
 
 5
 
