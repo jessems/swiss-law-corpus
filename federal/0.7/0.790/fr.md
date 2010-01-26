@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Traité du 27 janvier 1967 sur les principes régissant les activités des États en matière d'exploration et d'utilisation de l'espace extra-atmosphérique, y compris la lune et les autres corps célestes"
 lang: "fr"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20050316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20050316-fr-pdf-a.pdf"
+version: "2010-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,9 @@ Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 18 décembre 1969
 Entré en vigueur pour la Suisse le 18 décembre 1969
 
-(Etat le 12 avril 2005)
+(Etat le 27
+
+janvier 2010)
 
 Les Etats parties au présent Traité,
 S’inspirant des vastes perspectives qui s’offrent à l’humanité du fait de la découverte
@@ -63,8 +65,7 @@ Droit spatial
 
 Convaincus que le Traité sur les principes régissant les activités des Etats en matière
 d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la lune et
-les autres corps célestes, contribuera à la réalisation des buts et principes de la
-Charte des Nations Unies2,
+les autres corps célestes, contribuera à la réalisation des buts et principes de la Charte des Nations Unies2,
 Sont convenus de ce qui suit:
 Art. I
 L’exploration et l’utilisation de l’espace extra-atmosphérique, y compris la lune et
@@ -89,8 +90,8 @@ Unies, en vue de maintenir la paix et la sécurité internationales et de favori
 coopération et la compréhension internationales.
 Art. IV
 Les Etats parties au Traité s’engagent à ne mettre sur orbite autour de la terre aucun
-objet porteur d’armes nucléaires ou de tout autre type d’armes de destruction massive, à ne pas installer de telles armes sur des corps célestes et à ne pas placer de
-telles armes, de toute autre manière, dans l’espace extra-atmosphérique.
+objet porteur d’armes nucléaires ou de tout autre type d’armes de destruction massive, à ne pas installer de telles armes sur des corps célestes et à ne pas placer de telles
+armes, de toute autre manière, dans l’espace extra-atmosphérique.
 Tous les Etats parties au Traité utiliseront la lune et les autres corps célestes exclusivement à des fins pacifiques. Sont interdits sur les corps célestes l’aménagement de
 bases et installations militaires et de fortifications, les essais d’armes de tous types et
 l’exécution de manœuvres militaires. N’est pas interdite l’utilisation de personnel
@@ -131,7 +132,7 @@ non gouvernementales, et de veiller à ce que les activités nationales soient p
 des entités non gouvernementales dans l’espace extra-atmosphérique, y compris la
 lune et les autres corps célestes, doivent faire l’objet d’une autorisation et d’une
 surveillance continue de la part de l’Etat approprié partie au Traité. En cas
-d’activités poursuivies par une organisation internationale dans l’espace extra-atmosphérique, y compris la lune et les autres corps célestes, la responsabilité du
+d’activités poursuivies par une organisation internationale dans l’espace extraatmosphérique, y compris la lune et les autres corps célestes, la responsabilité du
 respect des dispositions du présent Traité incombera à cette organisation internationale et aux Etats parties au Traité qui font partie de ladite organisation.
 Art. VII
 Tout Etat partie au Traité qui procède ou fait procéder au lancement d’un objet dans
@@ -227,8 +228,8 @@ d’utilisation de l’espace extra-atmosphérique, y compris la lune et les aut
 célestes, seront réglées par les Etats parties au Traité soit avec l’organisation internationale compétente, soit avec un ou plusieurs des Etats membres de ladite organisation qui sont parties au Traité.
 Art. XIV
 1. Le présent Traité est ouvert à la signature de tous les Etats. Tout Etat qui n’aura
-pas signé le présent Traité avant son entrée en vigueur conformément au paragraphe
-3 du présent article pourra y adhérer à tout moment.
+pas signé le présent Traité avant son entrée en vigueur conformément au par. 3 du
+présent article pourra y adhérer à tout moment.
 
 5
 
@@ -250,7 +251,7 @@ signé le présent Traité ou y auront adhéré de la date de chaque signature, 
 du dépôt de chaque instrument de ratification du présent Traité ou d’adhésion au
 présent Traité, de la date d’entrée en vigueur du Traité ainsi que de toute autre
 communication.
-6. Le présent Traité sera enregistré par les gouvernements dépositaires conformément à l’article 102 de la Charte des Nations Unies.
+6. Le présent Traité sera enregistré par les gouvernements dépositaires conformément à l’art. 102 de la Charte des Nations Unies.
 Art. XV
 Tout Etat partie au présent Traité peut proposer des amendements au Traité. Les
 amendements prendront effet à l’égard de chaque Etat partie au Traité acceptant les
@@ -271,26 +272,33 @@ adhéré.
 
 6
 
-0.790
-
 Principes régissant les activités des Etats en matière d’exploration
 et d’utilisation de l’espace extra-atmosphérique
+
+0.790
 
 En foi de quoi, les soussignés, dûment habilités à cet effet, ont signé le présent
 Traité.
 Fait en trois exemplaires à Washington, Londres et Moscou, le vingt-sept janvier mil
 neuf cent soixante-sept.
 
-Champ d’application le 16 mars 2005
+7
+
+0.790
+
+Droit spatial
+
+Champ d’application le 27 janvier 20103
 Etats parties
 
-Ratification3
+Ratification4
 Adhésion (A)
 Déclaration de
 succession (S)
 
 Afghanistan
 Afrique du Sud
+Agence spatiale européenne (ESA)
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -310,13 +318,19 @@ Canada
 Chili
 Chine
 Hong Konga
+Macaob
 Chypre
+Corée (Nord)
 Corée (Sud)
 Danemark
 Egypte
+El Salvador
+Emirats arabes unis
+Equateur
 
 17 mars
 30 septembre
+25 juin
 10 février
 26 décembre
 17 décembre
@@ -336,17 +350,26 @@ Egypte
 8 octobre
 30 décembre
 3 juin
+20 décembre
 5 juillet
+5 mars
 13 octobre
 10 octobre
 10 octobre
+15 janvier
+4 octobre
+7 mars
 
 3
+4
+
+8
 
 Entrée en vigueur
 
 1988
 1968
+1975
 1971
 1988 S
 1976 A
@@ -366,13 +389,19 @@ Entrée en vigueur
 1981
 1983 A
 1997
+1999
 1972
+2009 A
 1967
 1967
 1967
+1969
+2000 A
+1969
 
 17 mars
 30 septembre
+25 juin
 10 février
 1er novembre
 17 décembre
@@ -392,13 +421,19 @@ Entrée en vigueur
 8 octobre
 30 décembre
 1er juillet
+20 décembre
 5 juillet
+5 mars
 13 octobre
 10 octobre
 10 octobre
+15 janvier
+4 octobre
+7 mars
 
 1988
 1968
+1975
 1971
 1981
 1976
@@ -418,11 +453,18 @@ Entrée en vigueur
 1981
 1983
 1997
+1999
 1972
+2009
 1967
 1967
 1967
+1969
+2000
+1969
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 Les instruments de ratification ou d’adhésion ou les déclarations de succession sont
 déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération
 de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou
@@ -430,23 +472,21 @@ de plusieurs des Gouvernements précités. Les dates figurant dans la présente 
 celles qui sont relatives à la première ratification, adhésion ou déclaration de succession
 intervenue.
 
-7
-
 0.790
 
-Droit spatial
+Principes régissant les activités des Etats en matière d’exploration
+et d’utilisation de l’espace extra-atmosphérique
 
 Etats parties
 
-Ratification3
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-El Salvador
-Equateur
 Espagne
 Etats-Unis
+EUMETSAT
 Fidji
 Finlande
 France
@@ -455,6 +495,8 @@ Grèce
 Guinée équatoriale
 Hongrie
 Inde
+Indonésie
+Iran
 Iraq
 Irlande
 Islande
@@ -468,6 +510,7 @@ Koweït
 Laos
 Liban
 Libye
+Luxembourg
 Madagascar*
 Mali
 Maroc
@@ -483,15 +526,10 @@ Nouvelle-Zélande
 Ouganda
 Pakistan
 Papouasie-Nouvelle-Guinée
-Pays-Bas
-Antilles néerlandaises
-Arubab
-Pérou
 
-15 janvier
-7 mars
 27 novembre
 10 octobre
+19 décembre
 18 juillet
 12 juillet
 5 août
@@ -500,6 +538,8 @@ Pérou
 16 janvier
 26 juin
 18 janvier
+27 juin
+22 avril
 4 décembre
 17 juillet
 5 février
@@ -513,6 +553,7 @@ Pérou
 27 novembre
 31 mars
 3 juillet
+17 janvier
 22 août
 11 juin
 21 décembre
@@ -528,19 +569,12 @@ Pérou
 24 avril
 8 avril
 27 octobre
-10 octobre
-10 octobre
-20 décembre
-28 février
-
-8
 
 Entrée en vigueur
 
-1969
-1969
 1968 A
 1967
+2005
 1972 S
 1967
 1970
@@ -549,6 +583,8 @@ Entrée en vigueur
 1989 A
 1967
 1982
+1999
+1968
 1968
 1968
 1968
@@ -562,6 +598,7 @@ Entrée en vigueur
 1972
 1969
 1968 A
+2006
 1968 A
 1968 A
 1967 A
@@ -577,15 +614,10 @@ Entrée en vigueur
 1968 A
 1968
 1980 S
-1969
-1969
-1985
-1979
 
-15 janvier
-7 mars
 27 novembre
 10 octobre
+19 décembre
 10 octobre
 10 octobre
 5 août
@@ -594,6 +626,8 @@ Entrée en vigueur
 16 janvier
 10 octobre
 18 janvier
+27 juin
+21 décembre
 4 décembre
 17 juillet
 5 février
@@ -607,6 +641,7 @@ Entrée en vigueur
 27 novembre
 31 mars
 3 juillet
+17 janvier
 22 août
 11 juin
 21 décembre
@@ -622,15 +657,10 @@ Entrée en vigueur
 24 avril
 8 avril
 16 septembre
-10 octobre
-10 octobre
-1er janvier
-28 février
 
-1969
-1969
 1968
 1967
+2005
 1970
 1967
 1970
@@ -639,6 +669,8 @@ Entrée en vigueur
 1989
 1967
 1982
+1999
+1970
 1968
 1968
 1968
@@ -652,6 +684,7 @@ Entrée en vigueur
 1972
 1969
 1968
+2006
 1968
 1968
 1967
@@ -667,84 +700,71 @@ Entrée en vigueur
 1968
 1968
 1975
-1969
-1969
-1986
-1979
+
+9
 
 0.790
 
-Principes régissant les activités des Etats en matière d’exploration
-et d’utilisation de l’espace extra-atmosphérique
+Droit spatial
 
 Etats parties
 
-Ratification3
+Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
 Pologne
-30 janvier
 Portugal
-29 mai
 République dominicaine
-21 novembre
 République tchèque
-15 septembre
 Roumanie
-9 avril
 Royaume-Uni
-10 octobre
 Anguilla
-10 octobre
 Territoires sous souveraineté
-10 octobre
 territoriale
 Russie
-10 octobre
 Saint-Marin
-29 octobre
-Saint-Vincent-et-les Grenadines13 mai
+Saint-Vincent-et-les Grenadines
 Seychelles
-5 janvier
 Sierra Leone
-13 juillet
 Singapour
-10 septembre
 Slovaquie
-17 mai
+Slovénie
 Sri Lanka
-18 novembre
 Suède
-11 octobre
 Suisse
-18 décembre
+Swaziland
 Syrie
-19 novembre
 Thaïlande
-5 septembre
 Tonga
-22 juin
 Tunisie
-28 mars
 Turquie
-27 mars
 Ukraine
-31 octobre
 Uruguay
-31 août
 Venezuela
-3 mars
 Vietnam
-20 juin
-Yémen
-1er juin
-Zambie
-20 août
 
-Entrée en vigueur
+10 octobre
+10 octobre
+20 décembre
+28 février
+30 janvier
+29 mai
+21 novembre
+15 septembre
+9 avril
+10 octobre
+10 octobre
 
+1969
+1969
+1985
+1979
 1968
 1996 A
 1968
@@ -753,6 +773,10 @@ Entrée en vigueur
 1967
 1967
 
+10 octobre
+10 octobre
+1er janvier
+28 février
 30 janvier
 29 mai
 21 novembre
@@ -761,6 +785,10 @@ Entrée en vigueur
 10 octobre
 10 octobre
 
+1969
+1969
+1986
+1979
 1968
 1996
 1968
@@ -768,6 +796,29 @@ Entrée en vigueur
 1968
 1967
 1967
+
+10 octobre
+10 octobre
+29 octobre
+13 mai
+5 janvier
+13 juillet
+10 septembre
+17 mai
+27 mai
+18 novembre
+11 octobre
+18 décembre
+10 juin
+19 novembre
+5 septembre
+22 juin
+28 mars
+27 mars
+31 octobre
+31 août
+3 mars
+20 juin
 
 1967
 1967
@@ -777,9 +828,11 @@ Entrée en vigueur
 1967
 1976 A
 1993 S
+1992 S
 1986
 1967
 1969
+1969 A
 1968 A
 1968
 1971 S
@@ -789,8 +842,6 @@ Entrée en vigueur
 1970
 1970
 1980 A
-1979 A
-1973 A
 
 10 octobre
 10 octobre
@@ -800,9 +851,11 @@ Entrée en vigueur
 10 octobre
 10 septembre
 1er janvier
+27 mai
 18 novembre
 11 octobre
 18 décembre
+10 juin
 19 novembre
 5 septembre
 4 juin
@@ -812,8 +865,6 @@ Entrée en vigueur
 31 août
 3 mars
 20 juin
-1er juin
-20 août
 
 1967
 1967
@@ -823,8 +874,10 @@ Entrée en vigueur
 1967
 1976
 1993
+1992
 1986
 1967
+1969
 1969
 1968
 1968
@@ -835,37 +888,71 @@ Entrée en vigueur
 1970
 1970
 1980
-1979
-1973
 
-* Réserves et déclarations, voir ci-après.
-Du 30 déc. 1983 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
-Chine. En vertu de la déclaration chinoise du 3 juin 1997, la conv. est également applicable
-à la RAS Hong Kong à partir du 1er juillet 1997.
-b Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
+10
 
-a
-
-9
+Entrée en vigueur
 
 0.790
 
-Droit spatial
+Principes régissant les activités des Etats en matière d’exploration
+et d’utilisation de l’espace extra-atmosphérique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Yémen
+Zambie
+
+1er juin
+20 août
+
+*
+a
+
+b
+
+Entrée en vigueur
+
+1979 A
+1973 A
+
+1er juin
+20 août
+
+1979
+1973
+
+Réserves et déclarations, voir ci-après.
+Du 10 oct. 1967 au 30 juin 1997, le traité était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, le traité est
+également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+En vertu d’une déclaration de la République populaire de Chine du 9 déc. 1999,
+le traité est applicable à la Région administrative spéciale (RAS) de Macao à partir du
+20 déc. 1999.
 
 Réserves et déclarations
 Brésil
-Le Gouvernement brésilien interprète l’article 10 du Traité comme une constatation
+Le Gouvernement brésilien interprète l’art. 10 du Traité comme une constatation
 expresse que la concession de «facilités d’observation» par les parties au Traité fera
 l’objet d’un accord entre les Etats concernés.
 Madagascar
 Le Gouvernement de la République malgache comprend que les dispositions de
-l’article 10 ne peuvent, de quelque manière que ce soit, porter atteinte au principe de
-la souveraineté nationale de l’Etat, qui demeure libre de sa décision quant à
+l’art. 10 ne peuvent, de quelque manière que ce soit, porter atteinte au principe de la
+souveraineté nationale de l’Etat, qui demeure libre de sa décision quant à
 l’installation éventuelle de bases d’observations étrangères sur son sol, et conserve le
 droit de fixer, cas par cas, les conditions de telles installations.
 
-10
+11
+
+0.790
+
+12
+
+Droit spatial

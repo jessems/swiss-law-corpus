@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Vertrag vom 27. Januar 1967 über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper"
 lang: "de"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20050316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20050316-de-pdf-a.pdf"
+version: "2010-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 2. Oktober 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969
 In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 12. April 2005)
+(Stand am 27. Januar 2010)
 
 Die Vertragsstaaten,
 Angespornt durch die grossartigen Aussichten, die der Vorstoss des Menschen in
@@ -48,7 +48,8 @@ der Vereinten Nationen vom 3. November 1947, mit der jede Propaganda verurteilt
 wird, die dazu bestimmt oder geeignet ist, eine Bedrohung oder einen Bruch des
 AS 1970 87; BBl 1969 I 857
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1970 85
 
@@ -87,7 +88,8 @@ Die Vertragsstaaten verpflichten sich, keine Gegenstände, die Kernwaffen oder
 andere Massenvernichtungswaffen tragen, in eine Erdumlaufbahn zu bringen und
 weder Himmelskörper mit derartigen Waffen zu bestücken noch solche Waffen im
 Weltraum zu stationieren.
-Der Mond und die anderen Himmelskörper werden von allen Vertragsstaaten ausschliesslich zu friedlichen Zwecken benutzt. Die Errichtung militärischer Stützpunk3
+
+3
 
 2
 
@@ -98,7 +100,7 @@ Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
 
 0.790
 
-te, Anlagen und Befestigungen, das Erproben von Waffen jeglicher Art und die
+Der Mond und die anderen Himmelskörper werden von allen Vertragsstaaten ausschliesslich zu friedlichen Zwecken benutzt. Die Errichtung militärischer Stützpunkte, Anlagen und Befestigungen, das Erproben von Waffen jeglicher Art und die
 Durchführung militärischer Übungen auf Himmelskörpern sind verboten. Die Verwendung von Militärpersonal für die wissenschaftliche Forschung oder andere
 friedliche Zwecke ist nicht untersagt. Ebenso wenig ist die Benutzung jeglicher für
 die friedliche Erforschung des Mondes und anderer Himmelskörper notwendiger
@@ -130,7 +132,6 @@ haftet völkerrechtlich für jeden Schaden, den ein solcher Gegenstand oder dess
 Bestandteile einem anderen Vertragsstaat oder dessen natürlichen oder juristischen
 Personen auf der Erde, im Luftraum oder im Weltraum einschliesslich des Mondes
 oder anderer Himmelskörper zufügen.
-
 3
 
 0.790
@@ -141,8 +142,8 @@ Art. VIII
 Ein Vertragsstaat, in dem ein in den Weltraum gestarteter Gegenstand registriert ist,
 behält die Hoheitsgewalt und Kontrolle über diesen Gegenstand und dessen gesamte
 Besatzung, während sie sich im Weltraum oder auf einem Himmelskörper befinden.
-Das Eigentum an Gegenständen, die in den Weltraum gestartet werden, einschliesslich der auf einem Himmelskörper gelandeten oder zusammengebauten Gegenstände, und an ihren Bestandteilen wird durch ihren Aufenthalt im Weltraum oder auf
-einem Himmelskörper oder durch ihre Rückkehr zur Erde nicht berührt. Werden
+Das Eigentum an Gegenständen, die in den Weltraum gestartet werden, einschliesslich der auf einem Himmelskörper gelandeten oder zusammengebauten Gegenstände, und an ihren Bestandteilen wird durch ihren Aufenthalt im Weltraum oder
+auf einem Himmelskörper oder durch ihre Rückkehr zur Erde nicht berührt. Werden
 solche Gegenstände oder Bestandteile davon ausserhalb der Grenzen des Vertragsstaates aufgefunden, in dem sie registriert sind, so werden sie dem betreffenden Staat
 zurückgegeben; dieser teilt auf Ersuchen vor ihrer Rückgabe Erkennungsmerkmale
 mit.
@@ -260,199 +261,177 @@ Geschehen zu London, Moskau und Washington am 27. Januar 1967 in drei Urschrifte
 
 Weltraumrecht
 
-Geltungsbereich am 16. März 2005
+Geltungsbereich am 27. Januar 20104
 Vertragsstaaten
 
-Ratifikation4
+Ratifikation5
 Beitritt (B)
 Nachfolgeerklärung (N)
 
 Afghanistan
+17. März
+1988
 Ägypten
+10. Oktober
+1967
 Antigua und Barbuda
+26. Dezember 1988 N
 Äquatorialguinea
+16. Januar
+1989 B
 Argentinien
+26. März
+1969
 Australien
+10. Oktober
+1967
 Bahamas
+11. August
+1976 N
 Bangladesch
+14. Januar
+1986 B
 Barbados
+12. September 1968 B
 Belarus
+31. Oktober
+1967
 Belgien
+30. März
+1973
 Benin
+19. Juni
+1986 B
 Brasilien*
+5. März
+1969
 Bulgarien
+28. März
+1967
 Burkina Faso
+18. Juni
+1968
 Chile
+8. Oktober
+1981
 China
 Hongkonga
-Dänemark
-Deutschland
-Dominikanische Republik
-Ecuador
-El Salvador
-Fidschi
-Finnland
-Frankreich
-Gambia
-Griechenland
-Indien
-Irak
-Irland
-Island
-Israel
-Italien
-Jamaika
-
-17. März
-10. Oktober
-26. Dezember
-16. Januar
-26. März
-10. Oktober
-11. August
-14. Januar
-12. September
-31. Oktober
-30. März
-19. Juni
-5. März
-28. März
-18. Juni
-8. Oktober
-30. Dezember
 3. Juni
+1997
+20. Dezember 1999
+Macaub
+Dänemark
 10. Oktober
+1967
+Deutschland
 10. Februar
-21. November
+1971
+Dominikanische Republik
+21. November 1968
+Ecuador
 7. März
+1969
+El Salvador
 15. Januar
+1969
+EUMETSAT
+19. Dezember 2005
+Europäische Weltraumorganisation
+(ESA)
+25. Juni
+1975
+Fidschi
 18. Juli
+1972 N
+Finnland
 12. Juli
+1967
+Frankreich
 5. August
+1970
+Gambia
 2. Juni
+1968
+Griechenland
 19. Januar
+1971
+Indien
 18. Januar
-4. Dezember
-17. Juli
-5. Februar
-18. Februar
-4. Mai
-6. August
+1982
+Indonesien
+27. Juni
+1999
 
 4
+5
 
 8
 
-In-Kraft-Treten
-
-1988
-1967
-1988 N
-1989 B
-1969
-1967
-1976 N
-1986 B
-1968 B
-1967
-1973
-1986 B
-1969
-1967
-1968
-1981
-1983 B
-1997
-1967
-1971
-1968
-1969
-1969
-1972 N
-1967
-1970
-1968
-1971
-1982
-1968
-1968
-1968
-1977
-1972
-1970
+Inkrafttreten
 
 17. März
+1988
 10. Oktober
-1. November
+1967
+1. November 1981
 16. Januar
+1989
 26. März
+1969
 10. Oktober
+1967
 10. Juli
+1973
 14. Januar
-12. September
+1986
+12. September 1968
 31. Oktober
+1967
 30. März
+1973
 19. Juni
+1986
 5. März
+1969
 10. Oktober
+1967
 18. Juni
+1968
 8. Oktober
-30. Dezember
+1981
 1. Juli
+1997
+20. Dezember 1999
 10. Oktober
+1967
 10. Februar
-21. November
+1971
+21. November 1968
 7. März
+1969
 15. Januar
+1969
+19. Dezember 2005
+25. Juni
 10. Oktober
 10. Oktober
 5. August
 2. Juni
 19. Januar
 18. Januar
-4. Dezember
-17. Juli
-5. Februar
-18. Februar
-4. Mai
-6. August
+27. Juni
 
-1988
-1967
-1981
-1989
-1969
-1967
-1973
-1986
-1968
-1967
-1973
-1986
-1969
-1967
-1968
-1981
-1983
-1997
-1967
-1971
-1968
-1969
-1969
+1975
 1970
 1967
 1970
 1968
 1971
 1982
-1968
-1968
-1968
-1977
-1972
-1970
+1999
 
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 Die Ratifikations- oder Beitrittsurkunden oder die Nachfolgeerklärungen werden bei den
 Regierungen der Vereinigten Staaten, des Vereinigten Königreichs und der Russischen
 Föderation, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder nur bei einer oder
@@ -462,22 +441,35 @@ zuerst stattgefundene Hinterlegung.
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
 Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
 
+0.790
+
 Vertragsstaaten
 
-Ratifikation
+Ratifikation5
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Irak
+Iran
+Irland
+Island
+Israel
+Italien
+Jamaika
 Japan
 Jemen
 Kanada
 Kasachstan
 Kenia
+Korea (Nord-)
 Korea (Süd-)
 Kuwait
 Laos
 Libanon
 Libyen
+Luxemburg
 Madagaskar*
 Mali
 Marokko
@@ -488,7 +480,7 @@ Myanmar
 Nepal
 Neuseeland
 Niederlande
-Arubab
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -502,6 +494,183 @@ Portugal
 Rumänien
 Russland
 Sambia
+
+4. Dezember 1968
+22. April
+1968
+17. Juli
+1968
+5. Februar
+1968
+18. Februar
+1977
+4. Mai
+1972
+6. August
+1970
+10. Oktober
+1967
+1. Juni
+1979 B
+10. Oktober
+1967
+11. Juli
+1998 B
+19. Januar
+1984 B
+5. März
+2009 B
+13. Oktober
+1967
+7. Juni
+1972 B
+27. November 1972
+31. März
+1969
+3. Juli
+1968 B
+17. Januar
+2006
+22. August
+1968 B
+11. Juni
+1968 B
+21. Dezember 1967 B
+7. April
+1969 N
+31. Januar
+1968
+10. Oktober
+1967
+18. März
+1970
+10. Oktober
+1967
+31. Mai
+1968
+10. Oktober
+1969
+20. Dezember 1985
+10. Oktober
+1969
+17. April
+1967
+14. November 1967 B
+1. Juli
+1969
+26. Februar
+1968
+8. April
+1968
+27. Oktober
+1980 N
+28. Februar
+1979
+30. Januar
+1968
+29. Mai
+1996 B
+9. April
+1968
+10. Oktober
+1967
+20. August
+1973 B
+
+4. Dezember 1968
+21. Dezember 1970
+17. Juli
+1968
+5. Februar
+1968
+18. Februar
+1977
+4. Mai
+1972
+6. August
+1970
+10. Oktober
+1967
+1. Juni
+1979
+10. Oktober
+1967
+11. Juli
+1998
+19. Januar
+1984
+5. März
+2009
+13. Oktober
+1967
+7. Juni
+1972
+27. November 1972
+31. März
+1969
+3. Juli
+1968
+17. Januar
+2006
+22. August
+1968
+11. Juni
+1968
+21. Dezember 1967
+12. März
+1968
+31. Januar
+1968
+10. Oktober
+1967
+18. März
+1970
+10. Oktober
+1967
+31. Mai
+1968
+10. Oktober
+1969
+1. Januar
+1986
+10. Oktober
+1969
+10. Oktober
+1967
+14. November 1967
+1. Juli
+1969
+26. Februar
+1968
+8. April
+1968
+16. September 1975
+28. Februar
+1979
+30. Januar
+1968
+29. Mai
+1996
+9. April
+1968
+10. Oktober
+1967
+20. August
+1973
+9
+
+0.790
+
+Weltraumrecht
+
+Vertragsstaaten
+
+Ratifikation5
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 San Marino
 Saudi-Arabien
 Schweden
@@ -510,296 +679,142 @@ Seychellen
 Sierra Leone
 Singapur
 Slowakei
+Slowenien
 Spanien
-
-10. Oktober
-1. Juni
-10. Oktober
-11. Juli
-19. Januar
-13. Oktober
-7. Juni
-27. November
-31. März
-3. Juli
-22. August
-11. Juni
-21. Dezember
-7. April
-31. Januar
-10. Oktober
-18. März
-10. Oktober
-31. Mai
-10. Oktober
-20. Dezember
-10. Oktober
-17. April
-14. November
-1. Juli
-26. Februar
-8. April
-27. Oktober
-28. Februar
-30. Januar
-29. Mai
-9. April
-10. Oktober
-20. August
-29. Oktober
-17. Dezember
-11. Oktober
-18. Dezember
-5. Januar
-13. Juli
-10. September
-17. Mai
-27. November
-
-0.790
-
-In-Kraft-Treten
-
-1967
-1979 B
-1967
-1998 B
-1984 B
-1967
-1972 B
-1972
-1969
-1968 B
-1968 B
-1968 B
-1967 B
-1969 N
-1968
-1967
-1970
-1967
-1968
-1969
-1985
-1969
-1967
-1967 B
-1969
-1968
-1968
-1980 N
-1979
-1968
-1996 B
-1968
-1967
-1973 B
-1968
-1976 B
-1967
-1969
-1978 B
-1967
-1976 B
-1993 N
-1968 B
-
-10. Oktober
-1. Juni
-10. Oktober
-11. Juli
-19. Januar
-13. Oktober
-7. Juni
-27. November
-31. März
-3. Juli
-22. August
-11. Juni
-21. Dezember
-12. März
-31. Januar
-10. Oktober
-18. März
-10. Oktober
-31. Mai
-10. Oktober
-1. Januar
-10. Oktober
-10. Oktober
-14. November
-1. Juli
-26. Februar
-8. April
-16. September
-28. Februar
-30. Januar
-29. Mai
-9. April
-10. Oktober
-20. August
-29. Oktober
-17. Dezember
-11. Oktober
-18. Dezember
-5. Januar
-10. Oktober
-10. September
-1. Januar
-27. November
-
-1967
-1979
-1967
-1998
-1984
-1967
-1972
-1972
-1969
-1968
-1968
-1968
-1967
-1968
-1968
-1967
-1970
-1967
-1968
-1969
-1986
-1969
-1967
-1967
-1969
-1968
-1968
-1975
-1979
-1968
-1996
-1968
-1967
-1973
-1968
-1976
-1967
-1969
-1978
-1967
-1976
-1993
-1968
-9
-
-0.790
-
-Vertragsstaaten
-
-Weltraumrecht
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-In-Kraft-Treten
-
 Sri Lanka
-18. November
-1986
-18. November
-1986
-St. Vincent und die Grenadinen 13. Mai
-1999 N
-10. Oktober
-1967
+St. Vincent und die Grenadinen
 Südafrika
-30. September 1968
-30. September 1968
+Swasiland
 Syrien
-19. November
-1968 B
-19. November
-1968
 Thailand
-5. September 1968
-5. September 1968
 Tonga
+Tschechische Republik
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Anguilla
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+Vietnam
+Zypern
+
+29. Oktober
+1968
+17. Dezember 1976 B
+11. Oktober
+1967
+18. Dezember 1969
+5. Januar
+1978 B
+13. Juli
+1967
+10. September 1976 B
+17. Mai
+1993 N
+27. Mai
+1992 N
+27. November 1968 B
+18. November 1986
+13. Mai
+1999 N
+30. September 1968
+10. Juni
+1969 B
+19. November 1968 B
+5. September 1968
 22. Juni
 1971 N
-4. Juni
-1970
-Tschechische Republik
 15. September 1993 N
-1. Januar
-1993
-Tunesien
 28. März
-1968
-28. März
-1968
-Türkei
-27. März
 1968
 27. März
 1968
-Uganda
 24. April
 1968 B
-24. April
-1968
-Ukraine
 31. Oktober
 1967
-31. Oktober
-1967
-Ungarn
 26. Juni
 1967
-10. Oktober
-1967
-Uruguay
 31. August
-1970
-31. August
-1970
-Venezuela
-3. März
 1970
 3. März
 1970
-Vereinigte Staaten
+4. Oktober
+2000 B
 10. Oktober
 1967
 10. Oktober
 1967
-Vereinigtes Königreich
+10. Oktober
+1967
+
+29. Oktober
+1968
+17. Dezember 1976
+11. Oktober
+1967
+18. Dezember 1969
+5. Januar
+1978
+10. Oktober
+1967
+10. September 1976
+1. Januar
+1993
+27. Mai
+1992
+27. November 1968
+18. November 1986
+10. Oktober
+1967
+30. September 1968
+10. Juni
+1969
+19. November 1968
+5. September 1968
+4. Juni
+1970
+1. Januar
+1993
+28. März
+1968
+27. März
+1968
+24. April
+1968
+31. Oktober
+1967
+10. Oktober
+1967
+31. August
+1970
+3. März
+1970
+4. Oktober
+2000
 10. Oktober
 1967
 10. Oktober
 1967
-Anguilla
 10. Oktober
 1967
+
 10. Oktober
-1967
-Gebiete unter territorialer
-Souveränität
-10. Oktober
-1967
-10. Oktober
-1967
-Vietnam
 20. Juni
-1980 B
+5. Juli
+
+10. Oktober
 20. Juni
-1980
-Zypern
 5. Juli
-1972
-5. Juli
-1972
+
 *
 a
 
@@ -807,16 +822,21 @@ b
 
 10
 
+1967
+1980 B
+1972
+
+1967
+1980
+1972
+
 Vorbehalte und Erklärungen siehe hiernach.
-Vom 30. Dez. 1983 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
-Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
-nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.
+Vom 10. Okt. 1967 bis zum 30. Juni 1997 war der Vertrag auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
+bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
+Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist der Vertrag seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Auf Grund einer Erklärung der Volksrepublik China vom 9. Dez. 1999 ist der Vertrag seit
+dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
 Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und
 Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper
