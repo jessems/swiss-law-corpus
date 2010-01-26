@@ -4,8 +4,8 @@ sr: "0.790"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/87_90_90"
 title: "Trattato del 27 gennaio 1967 sulle norme per l'esplorazione e l'utilizzazione, da parte degli Stati, dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti"
 lang: "it"
-version: "2005-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20050316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20050316-it-pdf-a.pdf"
+version: "2010-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/87_90_90/20100127/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-87_90_90-20100127-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 2 ottobre 19692
 Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969
 Entrato in vigore per la Svizzera il 18 dicembre 1969
 
-(Stato 12 aprile 2005)
+(Stato 27 gennaio 2010)
 
 Gli Stati partecipanti del presente Trattato,
 ispirati dalle vaste aspettative che si offrono al genere umano, grazie all’esplorazione
@@ -141,8 +141,7 @@ Diritto spaziale
 
 Art. VII
 Lo Stato contraente che effettua o fa effettuare il lancio di un oggetto nello spazio
-extra-atmosferico, compresi la luna e gli altri corpi celesti, come pure lo Stato
-contraente dal cui territorio un oggetto viene lanciato o le cui installazioni servono al
+extra-atmosferico, compresi la luna e gli altri corpi celesti, come pure lo Stato contraente dal cui territorio un oggetto viene lanciato o le cui installazioni servono al
 lancio, sono responsabili internazionalmente per i danni arrecati, ad altri Stati partecipi del Trattato o a persone fisiche o giuridiche rilevanti da quest’ultimi, da parte
 dell’oggetto suddetto o delle sue parti componenti, sulla terra, nell’atmosfera o nello
 spazio extra-atmosferico, compresi la luna e gli altri corpi celesti.
@@ -195,9 +194,8 @@ gli Stati nel campo dell’esplorazione e dell’utilizzazione a scopi pacifici 
 extra-atmosferico, di informare, nella misura del possibile e del realizzabile, il
 Segretario generale dell’Organizzazione delle Nazioni Unite, come pure il pubblico
 e la comunità scientifica internazionale, circa la natura e la condotta di tali attività, i
-luoghi dove sono effettuate e i risultati ottenuti. Il Segretario generale
-dell’Organizzazione delle Nazioni Unite provvede immediatamente alla diffusione
-delle informazioni ricevute.
+luoghi dove sono effettuate e i risultati ottenuti. Il Segretario generale dell’Organizzazione delle Nazioni Unite provvede immediatamente alla diffusione delle
+informazioni ricevute.
 Art. XII
 Le stazioni, le installazioni, il materiale e i veicoli spaziali, collocati sulla luna o su
 altri corpi celesti, sono, con obbligo di reciprocità, accessibili ai rappresentanti degli
@@ -228,13 +226,15 @@ dell’Unione Sovietica, designati nel presente Trattato quali Governi depositar
 3. Il presente Trattato entra in vigore non appena cinque Governi, compresi quelli
 depositari designati nel presente Trattato, abbiano depositato i rispettivi strumenti di
 ratificazione.
-4. Il presente Trattato entra successivamente in vigore, per gli Stati che hanno depositato i rispettivi strumenti di ratificazione o di adesione dopo la sua entrata in vigore, il giorno del deposito del rispettivo strumento di ratificazione o di adesione.
+4. Il presente Trattato entra successivamente in vigore, per gli Stati che hanno
+depositato i rispettivi strumenti di ratificazione o di adesione dopo la sua entrata in
+vigore, il giorno del deposito del rispettivo strumento di ratificazione o di adesione.
 5. I Governi depositari comunicano immediatamente la data del deposito di ogni
 strumento di ratificazione del presente Trattato o di adesione allo stesso, come pure
 il giorno dell’entrata in vigore del Trattato o qualsiasi altra informazione, a tutti gli
 Stati in nome dei quali il Trattato è stato firmato o l’adesione notificata.
-6. I Governi depositari registrano il presente Trattato giusta l’articolo 102 della Carta
-delle Nazioni Unite.
+6. I Governi depositari registrano il presente Trattato giusta l’articolo 102 della
+Carta delle Nazioni Unite.
 Art. XV
 Ogni Stato partecipe del presente Trattato può proporre emendamenti al Trattato. Gli
 emendamenti entrano in vigore il giorno della loro accettazione da parte della maggioranza degli Stati contraenti, per ogni Stato contraente che li accetta e, successivamente, per ciascun altro Stato contraente, il giorno della sua accettazione.
@@ -265,15 +265,16 @@ Fatto a Londra, Mosca e Washington, il 27 gennaio 1967, in triplo esemplare.
 
 Diritto spaziale
 
-Campo d'applicazione il 16 marzo 2005
+Campo di applicazione il 27 gennaio 20104
 Stati partecipanti
 
-Ratifica4
+Ratifica5
 Adesione (A)
 Dichiarazione di
 successione (S)
 
 Afghanistan
+Agenzia spaziale europea (ESA)
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -289,28 +290,26 @@ Brasile*
 Bulgaria
 Burkina Faso
 Canada
+Ceca, Repubblica
 Cile
 Cina
 Hong Konga
+Macaob
 Cipro
+Corea (Nord)
 Corea (Sud)
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
+Emirati Arabi Uniti
+EUMETSAT
 Figi
 Finlandia
-Francia
-Gambia
-Germania*
-Giamaica
-Giappone
-Grecia
-Guinea equatoriale
-India
-Iraq
 
 17 marzo
+25 giugno
 26 dicembre
 17 dicembre
 26 marzo
@@ -326,34 +325,11 @@ Iraq
 28 marzo
 18 giugno
 10 ottobre
+15 settembre
 8 ottobre
-30 dicembre
-3 giugno
-5 luglio
-13 ottobre
-10 ottobre
-7 marzo
-10 ottobre
-15 gennaio
-18 luglio
-12 luglio
-5 agosto
-2 giugno
-10 febbraio
-6 agosto
-10 ottobre
-19 gennaio
-16 gennaio
-18 gennaio
-4 dicembre
-
-4
-
-8
-
-Entrata in vigore
 
 1988
+1975
 1988 S
 1976 A
 1969
@@ -369,29 +345,13 @@ Entrata in vigore
 1967
 1968
 1967
+1993 S
 1981
-1983 A
-1997
-1972
-1967
-1967
-1969
-1967
-1969
-1972 S
-1967
-1970
-1968
-1971
-1970
-1967
-1971
-1989 A
-1982
-1968
 
 17 marzo
 1988
+25 giugno
+1975
 1° novembre 1981
 17 dicembre 1976
 26 marzo
@@ -419,47 +379,82 @@ Entrata in vigore
 1968
 10 ottobre
 1967
+1° gennaio 1993
 8 ottobre
 1981
-30 dicembre 1983
-1° luglio
-1997
-5 luglio
-1972
-13 ottobre
-1967
-10 ottobre
-1967
-7 marzo
-1969
-10 ottobre
-1967
-15 gennaio
-1969
-10 ottobre
-1970
-10 ottobre
-1967
-5 agosto
-1970
-2 giugno
-1968
-10 febbraio
-1971
-6 agosto
-1970
-10 ottobre
-1967
-19 gennaio
-1971
-16 gennaio
-1989
-18 gennaio
-1982
-4 dicembre 1968
 
-Gli strumenti di ratifica o di adesione o le dichiarazioni di successione, sono stati depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa, sia
-simultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
+3 giugno
+20 dicembre
+5 luglio
+5 marzo
+13 ottobre
+10 ottobre
+21 novembre
+7 marzo
+10 ottobre
+15 gennaio
+4 ottobre
+19 dicembre
+18 luglio
+12 luglio
+
+1997
+1999
+1972
+2009 A
+1967
+1967
+1968
+1969
+1967
+1969
+2000 A
+2005
+1972 S
+1967
+
+1° luglio
+20 dicembre
+5 luglio
+5 marzo
+13 ottobre
+10 ottobre
+21 novembre
+7 marzo
+10 ottobre
+15 gennaio
+4 ottobre
+19 dicembre
+10 ottobre
+10 ottobre
+
+4
+5
+
+8
+
+Entrata in vigore
+
+1997
+1999
+1972
+2009
+1967
+1967
+1968
+1969
+1967
+1969
+2000
+2005
+1970
+1967
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
+Gli strumenti di ratifica o di adesione o le dichiarazioni di successione sono stati
+depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa,
+sia smultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
 
 0.790
 
@@ -468,94 +463,108 @@ dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
 
 Stati partecipanti
 
-Ratifica
+Ratifica5
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Francia
+Gambia
+Germania
+Giamaica
+Giappone
+Grecia
+Guinea equatoriale
+India
+Indonesia
+Iran
+Iraq
 Irlanda
-17 luglio
 Islanda
-5 febbraio
 Israele
-18 febbraio
 Italia
-4 maggio
 Kazakstan
-11 luglio
 Kenya
-19 gennaio
 Kuwait
-7 giugno
 Laos
-27 novembre
 Libano
-31 marzo
 Libia
-3 luglio
+Lussemburgo
 Madagascar*
-22 agosto
 Mali
-11 giugno
 Marocco
-21 dicembre
 Maurizio
-7 aprile
 Messico
-31 gennaio
 Mongolia
-10 ottobre
 Myanmar
-18 marzo
 Nepal
-10 ottobre
 Niger
-17 aprile
 Nigeria
-14 novembre
 Norvegia
-1° luglio
 Nuova Zelanda
-31 maggio
 Paesi Bassi
-10 ottobre
 Antille olandesi
-10 ottobre
-Suriname
-10 ottobre
+Aruba
 Pakistan
-8 aprile
 Papua Nuova Guinea
-27 ottobre
 Perù
-28 febbraio
 Polonia
+
+5 agosto
+2 giugno
+10 febbraio
+6 agosto
+10 ottobre
+19 gennaio
+16 gennaio
+18 gennaio
+27 giugno
+22 aprile
+4 dicembre
+17 luglio
+5 febbraio
+18 febbraio
+4 maggio
+11 luglio
+19 gennaio
+7 giugno
+27 novembre
+31 marzo
+3 luglio
+17 gennaio
+22 agosto
+11 giugno
+21 dicembre
+7 aprile
+31 gennaio
+10 ottobre
+18 marzo
+10 ottobre
+17 aprile
+14 novembre
+1° luglio
+31 maggio
+10 ottobre
+10 ottobre
+20 dicembre
+8 aprile
+27 ottobre
+28 febbraio
 30 gennaio
-Portogallo
-29 maggio
-Regno Unito
-10 ottobre
-Brunei
-10 ottobre
-Isole Salomone britanniche
-10 ottobre
-Stati associati (Antigua, Dominica, Grenada, San Cristoforo e
-Nevis, Anguilla, Santa Lucia e
-S. Vincenzo)
-10 ottobre
-Swaziland
-10 ottobre
-Repubblica Ceca
-15 settembre
-Repubblica Dominicana
-21 novembre
-Romania
-9 aprile
-Russia
-10 ottobre
 
 Entrata in vigore
 
+1970
+1968
+1971
+1970
+1967
+1971
+1989 A
+1982
+1999
+1968
+1968
 1968
 1968
 1977
@@ -566,6 +575,7 @@ Entrata in vigore
 1972
 1969
 1968 A
+2006
 1968 A
 1968 A
 1967 A
@@ -580,16 +590,23 @@ Entrata in vigore
 1968
 1969
 1969
-1969
+1985
 1968
 1980 S
 1979
 1968
-1996 A
-1967
-1967
-1967
 
+5 agosto
+2 giugno
+10 febbraio
+6 agosto
+10 ottobre
+19 gennaio
+16 gennaio
+18 gennaio
+27 giugno
+21 dicembre
+4 dicembre
 17 luglio
 5 febbraio
 18 febbraio
@@ -600,6 +617,7 @@ Entrata in vigore
 27 novembre
 31 marzo
 3 luglio
+17 gennaio
 22 agosto
 11 giugno
 21 dicembre
@@ -614,16 +632,23 @@ Entrata in vigore
 31 maggio
 10 ottobre
 10 ottobre
-10 ottobre
+1° gennaio
 8 aprile
 16 settembre
 28 febbraio
 30 gennaio
-29 maggio
-10 ottobre
-10 ottobre
-10 ottobre
 
+1970
+1968
+1971
+1970
+1967
+1971
+1989
+1982
+1999
+1970
+1968
 1968
 1968
 1977
@@ -634,6 +659,7 @@ Entrata in vigore
 1972
 1969
 1968
+2006
 1968
 1968
 1967
@@ -648,36 +674,12 @@ Entrata in vigore
 1968
 1969
 1969
-1969
+1986
 1968
 1975
 1979
 1968
-1996
-1967
-1967
-1967
 
-1967
-1967
-1993 S
-1968
-1968
-1967
-
-10 ottobre
-10 ottobre
-1° gennaio
-21 novembre
-9 aprile
-10 ottobre
-
-1967
-1967
-1993
-1968
-1968
-1967
 9
 
 0.790
@@ -686,11 +688,18 @@ Diritto spaziale
 
 Stati partecipanti
 
-Ratifica
+Ratifica5
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Portogallo
+Regno Unito
+Anguilla
+Territori sotto la sovranità
+territoriale del Regno Unito
+Romania
+Russia
 Saint Vincent e Grenadine
 San Marino
 Seicelle
@@ -698,12 +707,14 @@ Sierra Leone
 Singapore
 Siria
 Slovacchia
+Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
 Sudafrica
 Svezia
 Svizzera
+Swaziland
 Thailandia
 Tonga
 Tunisia
@@ -717,6 +728,25 @@ Vietnam
 Yemen
 Zambia
 
+29 maggio
+10 ottobre
+10 ottobre
+
+1996 A
+1967
+1967
+
+29 maggio
+10 ottobre
+10 ottobre
+
+1996
+1967
+1967
+
+10 ottobre
+9 aprile
+10 ottobre
 13 maggio
 29 ottobre
 5 gennaio
@@ -724,12 +754,14 @@ Zambia
 10 settembre
 19 novembre
 17 maggio
+27 maggio
 27 novembre
 18 novembre
 10 ottobre
 30 settembre
 11 ottobre
 18 dicembre
+10 giugno
 5 settembre
 22 giugno
 28 marzo
@@ -743,8 +775,9 @@ Zambia
 1° giugno
 20 agosto
 
-Entrata in vigore
-
+1967
+1968
+1967
 1999 S
 1968
 1978 A
@@ -752,12 +785,14 @@ Entrata in vigore
 1976 A
 1968 A
 1993 S
+1992 S
 1968 A
 1986
 1967
 1968
 1967
 1969
+1969 A
 1968
 1971 S
 1968
@@ -772,18 +807,23 @@ Entrata in vigore
 1973 A
 
 10 ottobre
+9 aprile
+10 ottobre
+10 ottobre
 29 ottobre
 5 gennaio
 10 ottobre
 10 settembre
 19 novembre
 1° gennaio
+27 maggio
 27 novembre
 18 novembre
 10 ottobre
 30 settembre
 11 ottobre
 18 dicembre
+10 giugno
 5 settembre
 4 giugno
 28 marzo
@@ -799,16 +839,21 @@ Entrata in vigore
 
 1967
 1968
+1967
+1967
+1968
 1978
 1967
 1976
 1968
 1993
+1992
 1968
 1986
 1967
 1968
 1967
+1969
 1969
 1968
 1970
@@ -823,14 +868,24 @@ Entrata in vigore
 1979
 1973
 
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 30 dic. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 3 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
-1° lug. 1997.
+Entrata in vigore
 
-*
-a
+* Riserve e dichiarazioni, vedi qui appresso.
+a Dal 10 ott. 1967 al 30 giu. 1997, il trattato era applicabile a Hong Kong in base a una dichia-
+
+razione d’estensione territoriale del Regno Unito. Il 1° lug. 1997, Hong Kong è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 3 giu. 1997, il trattato è applicabile dal 1° lug. 1997 anche alla RAS
+Hong Kong.
+b In vitrù di una dichiarazione della Repubblica Popolare Cinese del 9 dic. 1999, il trattato
+è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+
+10
+
+Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
+dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
+
+0.790
 
 Riserve e dichiarazioni
 Brasile
@@ -839,13 +894,6 @@ del Trattato costituirà oggetto d’un accordo tra gli Stati interessati.
 Madagascar
 Il Governo della Repubblica malgascia interpreta le disposizioni dell’articolo X che
 non possono, in qualsiasi modo, infirmare il principio della sovranità nazionale dello
-10
-
-Norme per l’esplorazione e l’utilizzazione, da parte degli Stati,
-dello spazio extra-atmosferico, compresi la luna e gli altri corpi celesti
-
-0.790
-
 Stato, il quale ha piena libertà di decidere quanto all’impianto di eventuali basi
 d’osservazione straniere sul proprio territorio e conserva il diritto di stabilire, caso
 per caso, i presupposti a tali impianti.
