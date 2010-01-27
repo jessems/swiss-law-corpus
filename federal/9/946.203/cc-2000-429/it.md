@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2009-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20091105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20091105-it-pdf-a.pdf"
+version: "2010-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 5 novembre 2009)
+del 2 ottobre 2000 (Stato 28 gennaio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -290,11 +290,13 @@ http://www.un.org/sc/committees/1267/removed.shtml
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 27 lug. 2009 (RU 2009 3755). Vedi anche le
-mod. del 21 ago. 2009 (RU 2009 4271), del 29 set. 2009 (RU 2009 5039) e del
-2 nov. 2009, in vigore dal 5 nov. 2009 (RU 2009 5439).
+mod. del 21 ago. 2009 (RU 2009 4271), del 29 set. 2009 (RU 2009 5039), del
+2 nov. 2009 (RU 2009 5439) e del 27 gen. 2010, in vigore dal 28 gen. 2010 (RU 2010
+555).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
-essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare
+essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni,
+Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare
 anche all’indirizzo Internet:
 http://www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=it
 
