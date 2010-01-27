@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2009-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20091105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20091105-de-pdf-a.pdf"
+version: "2010-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 5. November 2009)
+vom 2. Oktober 2000 (Stand am 28. Januar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -284,14 +284,14 @@ Auflistung an.
 Die originalsprachliche Schreibung gewisser Namen ist unter folgender Internetadresse abrufbar: http://www.un.org/sc/committees/1267/consolist.shtml
 Die Namen der natürlichen Personen und Organisationen, die von der Liste gestrichen wurden, können unter folgender Internetadresse abgerufen werden:
 http://www.un.org/sc/committees/1267/removed.shtml
-
 28
 
 6
 
 Fassung gemäss Ziff. I der V des EVD vom 27. Juli 2009 (AS 2009 3755). Siehe auch
-die Änd. vom 21. Aug. 2009 (AS 2009 4271), vom 29. Sept. 2009 (AS 2009 5039) und
-vom 2. Nov. 2009, in Kraft seit 5. Nov. 2009 (AS 2009 5439).
+die Änd. vom 21. Aug. 2009 (AS 2009 4271), vom 29. Sept. 2009 (AS 2009 5039),
+vom 2. Nov. 2009 (AS 2009 5439) und vom 27. Jan. 2010, in Kraft seit 28. Jan. 2010
+(AS 2010 555).
 Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende
 Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Task Force Sanktionen,
 Effingerstrasse 27, 3003 Bern erhältlich. Anhang 2 und seine Änderungen sind auch
