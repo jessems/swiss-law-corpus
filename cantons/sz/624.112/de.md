@@ -1,29 +1,30 @@
 ---
 jurisdiction: "SZ"
 number: "624.112"
-title: "Weisungen über die Notengebung und die Promotion an den Maturitätsschulen"
+title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/82416/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/82417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf"
 ---
 
 624.112
-Weisungen über die Notengebung und die Promotion an den Maturitätsschulen 1
+Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen 1 2
 (Vom 24. September 1997)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf § 30 der Verordnung über die Mittelschulen vom 9. Mai 1973,2
+gestützt auf die §§ 13 und 16 der Verordnung über die Mittelschulen vom
+20. Mai 2009,3
 
 beschliesst:
 Vorbemerkung
 Die Weisungen verzichten auf die Verwendung der weiblichen Begriffsbezeichnungen. Selbstverständlich beziehen sie sich gleicherweise auf beide Geschlechter.
-§1
+§14
 
 Geltungsbereich
 
-Diese Weisungen gelten sowohl für die staatlichen als auch die privaten Maturitätsschulen im Kanton Schwyz, soweit sie vom Kanton anerkannt sind.
+Das Reglement gilt sowohl für die kantonalen wie auch für die privaten gymnasialen Maturitätsschulen, soweit sie vom Kanton anerkannt sind.
 §2
 
 Notenskala für Schulleistungen
@@ -48,7 +49,7 @@ gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen, gestüt
 1
 2
 
-§43
+§45
 
 Massgebliche Fächer
 
@@ -56,14 +57,14 @@ Massgebliche Fächer
 Massgeblich sind an den Maturitätsschulen folgende Fächer, sofern sie in der
 betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
 
-a) Grundlagenfächer:
-- Deutsch
-- zweite Landessprache (Französisch / Italienisch)
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 1
 
 624.112
+a) Grundlagenfächer:
+- Deutsch
+- zweite Landessprache (Französisch / Italienisch)
 - Englisch / Latein
 - Mathematik
 - Biologie
@@ -71,7 +72,6 @@ SRSZ 1.2.2009
 - Physik
 - Geschichte
 - Geographie
-- Wirtschaft und Recht
 - Bildnerisches Gestalten und / oder Musik
 b) Ein Schwerpunktfach aus folgendem Fächerkatalog:
 - Latein / Griechisch
@@ -105,16 +105,16 @@ Das Ergänzungsfach darf nicht mit dem Schwerpunktfach identisch sein.
 d) Obligatorische Zusatzfächer:
 - Wirtschaft und Recht
 - Philosophie
-Dazu kommt das obligatorische Fach Sport. Es wird benotet.
-Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und
-bewertet werden.
 2
-3
-
+Dazu kommt das obligatorische Fach Sport. Es wird benotet.
 2
 
 624.112
-§54
+Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und
+bewertet werden.
+3
+
+§56
 
 Definitive Promotion
 
@@ -124,7 +124,7 @@ gewertet.
 b) Die doppelte Summe aller Notenabweichungen von 4 nach unten darf nicht
 grösser sein als die Summe aller Notenabweichungen von 4 nach oben.
 c) Es dürfen nicht mehr als drei Noten unter 4 vorhanden sein.
-§6
+§67
 
 Provisorische Promotion
 
@@ -141,8 +141,9 @@ Die Versetzung ins Provisorium (das provisorische Verbleiben bzw. Weiterfahren
 ohne Rückversetzung für eine Zeugnisperiode) darf höchstens zweimal erfolgen.
 Wer ein weiteres Mal die definitive Promotion nicht erreicht, wird unter Vorbehalt von § 7 Abs. 1 in die nächst untere Klasse versetzt.
 4
-Müsste ein Schüler am Ende der ersten Klasse zum zweitenmal ins Provisorium versetzt werden, wird er von der Schule weggewiesen. Die erste Klasse der
-Maturitätsschule kann nicht repetiert werden.
+Müsste ein Schüler am Ende der ersten Klasse zum zweiten Mal ins Provisorium versetzt werden und/oder ist die Summe aller Notenabweichungen von 4
+nach unten grösser als 4, wird er von der Schule weggewiesen. Die erste Klasse
+der Maturitätsschule kann nicht repetiert werden.
 5
 In die Maturaklasse eintreten und nach dem ersten Halbjahreszeugnis in ihr
 verbleiben dürfen nur definitiv promovierte Schüler. Wer zu diesen Zeitpunkten
@@ -162,6 +163,11 @@ Wer am Ende des ersten Semesters nach einer Rückversetzung gemäss § 6
 Abs. 1 lit. b nicht definitiv promoviert werden kann, wird von der Schule weggewiesen.
 1
 
+SRSZ 1.2.2010
+
+3
+
+624.112
 §8
 
 Zwischenzeugnisse
@@ -169,21 +175,16 @@ Zwischenzeugnisse
 Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer
 angemessenen Zeit Orientierungszeugnisse auszustellen, die jedoch nicht ins
 Provisorium versetzen können.
-SRSZ 1.2.2009
-
-3
-
-624.112
-§95
+§98
 
 Befugnisse der Lehrpersonenkonferenz
 
-1
-Die Konferenz der Lehrpersonen des betreffenden Schülers kann in besonderen Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieser
-Weisungen abweichen. Solche Gründe sind u. a. Gesundheitszustand und Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
+Die Konferenz der Lehrpersonen des betreffenden Schülers kann in besonderen
+Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieses Reglements abweichen. Solche Gründe sind u. a. Gesundheitszustand und AnschlussSchwierigkeiten beim Übertritt aus fremden Schulen.
 2
 Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen
 nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
+1
 
 § 10
 
@@ -196,64 +197,76 @@ Solche Massnahmen müssen schriftlich begründet werden. Sie können im
 Zeugnis vermerkt werden.
 1
 
-§ 11
+§ 11 9
 
 Verfahren / Rechtsmittel
 
 Verfügungen werden von der Schulleitung erlassen und den Betroffenen
 schriftlich mitgeteilt.
 2
-Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der
-Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
+Sie können nach den Bestimmungen über die Verwaltungsrechtspflege beim
+Regierungsrat angefochten werden (§ 39 der Verordnung über die Mittelschulen).
 1
 
-§ 12 6
+§ 12 10
 
 Übergangsbestimmungen
 
+1
 Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für
 sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar
 2008.
 2
 Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6
 Abs. 1, Bst. b, Abs. 2, 3 und 5) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
-1
 
 § 13
 
 Inkraftsetzung
 
-Diese Weisungen treten auf den 1. August 1998 in Kraft.7
+Diese Weisungen treten auf den 1. August 1998 in Kraft.11
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
-3
-Die Weisungen über die Notengebung und Promotion an den Mittelschulen im
-Kanton Schwyz vom 13. Februar 19808 werden auf Ende Schuljahr 2000/01
-aufgehoben.
 1
 2
 
 4
 
 624.112
-1
-GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164) und vom 14. Februar 2008 (GS 22-12).
-2
-SRSZ 623.110.
+Die Weisungen über die Notengebung und Promotion an den Mittelschulen im
+Kanton Schwyz vom 13. Februar 198012 werden auf Ende Schuljahr 2000/01
+aufgehoben.
 3
-Abs. 1 Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c und d in der Fassung vom und
-Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+
+1
+GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164), vom 14. Februar 2008 (GS 22-12) und vom 26. November 2009 (GS 22-83).
+2
+Titel in der Fassung vom 26. November 2009.
+3
+SRSZ 623.110.
 4
-Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
+Fassung vom 26. November 2009.
 5
-Fassung vom 14. Februar 2008.
+Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai
+2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die
+bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
 6
-Fassung vom 14. Februar 2008 (Abs. 2 neu).
+Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
 7
-Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836)
-sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) in Kraft getreten.
+Abs. 4 in der Fassung vom 26. November 2009.
 8
+Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar
+2008.
+9
+Abs. 2 in der Fassung vom 26. November 2009.
+10
+Fassung vom 14. Februar 2008 (Abs. 2 neu).
+11
+Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836)
+sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) und vom 26. November
+2009 am 1. Februar 2010 (Abl 2869) in Kraft getreten.
+12
 GS 17-211.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2010
 
 5
