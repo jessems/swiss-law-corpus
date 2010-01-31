@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'aide sociale individuelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178961/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/178962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -527,11 +527,18 @@ demandée aux parents bénéficiaires du dessaisissement pour autant que leur re
 2 Dès que la contribution des parents atteint le montant du dessaisissement dont ils ont bénéficié, leur contribution est calculée en application de l'article 38.
 3 L'article 39 s'applique par analogie.
 
-Chapitre VIII Dispositions finales et transitoires
-Art. 40 Clause abrogatoire
+Chapitre VIII(5) Locaux dans les communes
+Art. 40(5) Locaux mis à disposition par les communes
+1 Conformément à l'article 4, alinéa 4, de la loi, les communes peuvent obtenir une subvention pour la construction, l'acquisition, la location, la rénovation et la transformation des
+locaux destinés à l'aide sociale.
+2 L'Hospice général finance le mobilier et l'intendance courante des locaux.
+3 Les communes assument quant à elles les frais de consommation d'électricité, d'eau et de chauffage, ainsi que les frais de nettoyage.
+
+Chapitre IX(5) Dispositions finales et transitoires
+Art. 41(5) Clause abrogatoire
 Le règlement sur les prestations d'aide d'urgence accordées aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière passée en force, du 24 janvier
 2007, est abrogé.
-Art. 41 Entrée en vigueur
+Art. 42(5) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er août 2007.
 
 RSG
@@ -557,6 +564,7 @@ n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
 3. n. : (d. : 7 >> 7A) 7, 13/5, 14/6, 19/2g, 19/3, 19/4, 36/2, 39A;
 n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 4. n. : 4/4; n.t. : 4/3
+5. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 40-41 >> 41-42) 40
 
 10.12.2007
 
@@ -571,7 +579,9 @@ n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 01.07.2009
 
 28.10.2009
+16.12.2009
 
 01.01.2010
+01.02.2010
 
 Modifications :
