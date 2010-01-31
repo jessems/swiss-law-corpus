@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://zh.odat.ch/cc/414.20-062.html"
+version: "2010-02-01"
+source: "https://zh.odat.ch/cc/414.20-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -43,9 +43,17 @@ Für das Aufnahmeverfahren in die Bachelor- und Masterstudiengänge werden folge
 
 Die Studiengebühr für das Bachelor- und Masterstudium beträgt Fr. 680 pro Semester. Darin enthalten ist eine pauschale Prüfungsgebühr.
 
+###### § 4a[^3] Akademischer Sportverband
+
+<sup>1</sup> Die Hochschulen sind Mitglied des Akademischen Sportverbandes Zürich (ASVZ).
+
+<sup>2</sup> Die Studierenden der Hochschulen sind berechtigt, das Angebot des ASVZ zu nutzen.
+
+<sup>3</sup> Der Beitrag der Studierenden beträgt Fr. 25. Er wird mit der Semestergebühr erhoben.
+
 ###### § 5 Zusätzliche Semestergebühren – a. Ausserkantonale Studierende
 
-Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003[^3] an den Kosten der Hochschulen beteiligt. Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang dieser Vereinbarung[^4].
+Studierende mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003[^4] an den Kosten der Hochschulen beteiligt. Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang dieser Vereinbarung[^5].
 
 ###### § 6 b. Ausländische Studierende
 
@@ -71,5 +79,6 @@ Diese Verordnung tritt am 1. August 2008 in Kraft. Sie gilt für alle ab diesem 
 
 [^1]: OS 63, 425; Begründung siehe ABl 2008, 1333.
 [^2]: LS 414.10.
-[^3]: LS 414.12.
-[^4]: Einsichtnahme in den Anhang unter www.edk.ch.
+[^3]: Eingefügt durch RRB vom 13. Januar 2010 (OS 65, 89; ABl 2010, 115). In Kraft seit 1. Februar 2010.
+[^4]: LS 414.12.
+[^5]: Einsichtnahme in den Anhang unter www.edk.ch.
