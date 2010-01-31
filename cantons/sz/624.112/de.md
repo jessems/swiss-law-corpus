@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "624.112"
-title: "Weisungen über die Notengebung und die Promotion an den Maturitätsschulen"
+title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/82416/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/82417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf-layout"
 ---
 
-# Weisungen über die Notengebung und die Promotion an den Maturitätsschulen[^1]
+# Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen[^1][^2]
 
 (Vom 24. September 1997)
 
 Der Erziehungsrat des Kantons Schwyz,
 
-gestützt auf § 30 der Verordnung über die Mittelschulen vom 9. Mai 1973,[^2]
+gestützt auf die §§ 13 und 16 der Verordnung über die Mittelschulen vom 20. Mai 2009,[^3]
 
 beschliesst:
 
@@ -23,9 +23,9 @@ Vorbemerkung
 
 Die Weisungen verzichten auf die Verwendung der weiblichen Begriffsbezeichnungen. Selbstverständlich beziehen sie sich gleicherweise auf beide Geschlechter.
 
-###### § 1 Geltungsbereich
+###### § 1[^4] Geltungsbereich
 
-Diese Weisungen gelten sowohl für die staatlichen als auch die privaten Maturitätsschulen im Kanton Schwyz, soweit sie vom Kanton anerkannt sind.
+Das Reglement gilt sowohl für die kantonalen wie auch für die privaten gymnasialen Maturitätsschulen, soweit sie vom Kanton anerkannt sind.
 
 ###### § 2 Notenskala für Schulleistungen
 
@@ -43,7 +43,7 @@ Diese Weisungen gelten sowohl für die staatlichen als auch die privaten Maturit
 
 <sup>3</sup> Für die Errechnung der Maturitäts-Jahresnoten im Abschlussjahr eines Faches gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen, gestützt auf das Maturitätsanerkennungsreglement (MAR).
 
-###### § 4[^3] Massgebliche Fächer
+###### § 4[^5] Massgebliche Fächer
 
 <sup>1</sup> Massgeblich sind an den Maturitätsschulen folgende Fächer, sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
 
@@ -57,7 +57,6 @@ Diese Weisungen gelten sowohl für die staatlichen als auch die privaten Maturit
   - - Physik
   - - Geschichte
   - - Geographie
-  - - Wirtschaft und Recht
   - - Bildnerisches Gestalten und / oder Musik
 - b) Ein Schwerpunktfach aus folgendem Fächerkatalog:
   - - Latein / Griechisch
@@ -98,7 +97,7 @@ Das Ergänzungsfach darf nicht mit dem Schwerpunktfach identisch sein.
 
 <sup>3</sup> Weitere von den Schulen verpflichtend eingeführte Fächer können benotet und bewertet werden.
 
-###### § 5[^4] Definitive Promotion
+###### § 5[^6] Definitive Promotion
 
 Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 
@@ -106,7 +105,7 @@ Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 - b) Die doppelte Summe aller Notenabweichungen von 4 nach unten darf nicht grösser sein als die Summe aller Notenabweichungen von 4 nach oben.
 - c) Es dürfen nicht mehr als drei Noten unter 4 vorhanden sein.
 
-###### § 6 Provisorische Promotion
+###### § 6[^7] Provisorische Promotion
 
 <sup>1</sup> Werden die Bedingungen gemäss § 5 nicht erfüllt, wird der Schüler
 
@@ -117,7 +116,7 @@ Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 
 <sup>3</sup> Die Versetzung ins Provisorium (das provisorische Verbleiben bzw. Weiterfahren ohne Rückversetzung für eine Zeugnisperiode) darf höchstens zweimal erfolgen. Wer ein weiteres Mal die definitive Promotion nicht erreicht, wird unter Vorbehalt von § 7 Abs. 1 in die nächst untere Klasse versetzt.
 
-<sup>4</sup> Müsste ein Schüler am Ende der ersten Klasse zum zweitenmal ins Provisorium versetzt werden, wird er von der Schule weggewiesen. Die erste Klasse der Maturitätsschule kann nicht repetiert werden.
+<sup>4</sup> Müsste ein Schüler am Ende der ersten Klasse zum zweiten Mal ins Provisorium versetzt werden und/oder ist die Summe aller Notenabweichungen von 4 nach unten grösser als 4, wird er von der Schule weggewiesen. Die erste Klasse der Maturitätsschule kann nicht repetiert werden.
 
 <sup>5</sup> In die Maturaklasse eintreten und nach dem ersten Halbjahreszeugnis in ihr verbleiben dürfen nur definitiv promovierte Schüler. Wer zu diesen Zeitpunkten ein bestehendes Provisorium nicht aufgeholt hat oder ins Provisorium versetzt werden müsste, wird unter Vorbehalt von § 7 Abs. 1 um eine Klasse zurückversetzt. Diese Einschränkungen gelten nicht für Matura-Repetenten.
 
@@ -133,9 +132,9 @@ Für die definitive Promotion müssen folgende Bedingungen erfüllt sein:
 
 Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer angemessenen Zeit Orientierungszeugnisse auszustellen, die jedoch nicht ins Provisorium versetzen können.
 
-###### § 9[^5] Befugnisse der Lehrpersonenkonferenz
+###### § 9[^8] Befugnisse der Lehrpersonenkonferenz
 
-<sup>1</sup> Die Konferenz der Lehrpersonen des betreffenden Schülers kann in besonderen Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieser Weisungen abweichen. Solche Gründe sind u. a. Gesundheitszustand und Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
+<sup>1</sup> Die Konferenz der Lehrpersonen des betreffenden Schülers kann in besonderen Fällen zu dessen Gunsten von den Bestimmungen der §§ 6 und 7 dieses Reglements abweichen. Solche Gründe sind u. a. Gesundheitszustand und Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
 
 <sup>2</sup> Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
 
@@ -145,13 +144,13 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Solche Massnahmen müssen schriftlich begründet werden. Sie können im Zeugnis vermerkt werden.
 
-###### § 11 Verfahren / Rechtsmittel
+###### § 11[^9] Verfahren / Rechtsmittel
 
 <sup>1</sup> Verfügungen werden von der Schulleitung erlassen und den Betroffenen schriftlich mitgeteilt.
 
-<sup>2</sup> Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
+<sup>2</sup> Sie können nach den Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 der Verordnung über die Mittelschulen).
 
-###### § 12[^6] Übergangsbestimmungen
+###### § 12[^10] Übergangsbestimmungen
 
 <sup>1</sup> Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar 2008.
 
@@ -159,17 +158,21 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 ###### § 13 Inkraftsetzung
 
-<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^7]
+<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^11]
 
 <sup>2</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^8] werden auf Ende Schuljahr 2000/01 aufgehoben.
+<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^12] werden auf Ende Schuljahr 2000/01 aufgehoben.
 
-[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164) und vom 14. Februar 2008 (GS 22-12).
-[^2]: SRSZ 623.110.
-[^3]: Abs. 1 Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
-[^4]: Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
-[^5]: Fassung vom 14. Februar 2008.
-[^6]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
-[^7]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) in Kraft getreten.
-[^8]: GS 17-211.
+[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164), vom 14. Februar 2008 (GS 22-12) und vom 26. November 2009 (GS 22-83).
+[^2]: Titel in der Fassung vom 26. November 2009.
+[^3]: SRSZ 623.110.
+[^4]: Fassung vom 26. November 2009.
+[^5]: Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai 2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^6]: Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
+[^7]: Abs. 4 in der Fassung vom 26. November 2009.
+[^8]: Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar 2008.
+[^9]: Abs. 2 in der Fassung vom 26. November 2009.
+[^10]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
+[^11]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) und vom 26. November 2009 am 1. Februar 2010 (Abl 2869) in Kraft getreten.
+[^12]: GS 17-211.
