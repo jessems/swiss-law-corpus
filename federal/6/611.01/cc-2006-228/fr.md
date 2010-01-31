@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20090101-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les finances de la Confédération
 611.01
 
 (OFC)
-du 5 avril 2006 (Etat le 1er janvier 2009)
+du 5 avril 2006 (Etat le 1er février 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 7 octobre 2005 sur les finances de la Confédération (LFC)1,
@@ -74,7 +74,7 @@ RS 611.0
 2
 RS 171.10
 3
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 1
@@ -150,32 +150,31 @@ Contenu et structure des plans financiers
 1 Les plans financiers indiquent en particulier les conséquences financières présu-
 
 mées:
+a.
 
 4
 5
 
 2
 
-a.
-
 des actes, des arrêtés financiers et des engagements ayant force exécutoire;
+
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6455).
+
+Finances de la Confédération - O
 
 b.
 
 des projets adoptés par le premier conseil;
 
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
-
-Finances de la Confédération - O
-
 c.
 
-611.01
-
 des messages du Conseil fédéral à l’Assemblée fédérale.
+
+611.01
 
 2 Les projets du Conseil fédéral soumis à consultation ne sont pris en compte dans la
 
@@ -246,12 +245,11 @@ grandes lignes de la politique gouvernementale et du plan financier de la légis
 
 financiers pluriannuels et périodiques de grande portée au plus tard six mois après le
 message sur le programme de la législature.7
-
 6
 7
 
 RS 171.10
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 3
@@ -335,10 +333,10 @@ a.
 
 lorsque dans le cas d’espèce les coûts totaux sont inférieurs à dix millions de
 francs:
-1. pour la location d’immeubles de longue durée;
+1. pour la location d’immeubles de longue durée,
 2. pour l’acquisition de biens d’équipement excepté dans la branche de la
-construction et de l’immobilier;
-3. pour l’acquisition de prestations de service.
+construction et de l’immobilier,
+3. pour l’acquisition de prestations de service;
 
 b.
 
@@ -530,7 +528,7 @@ budget global.
 
 9
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 7
@@ -599,22 +597,23 @@ b.
 elles doivent justifier la nécessité et l’étendue du crédit demandé ainsi que
 les éventuels écarts par rapport à l’exercice précédent ou au plan financier;
 
-c.
-
-elles doivent indiquer les bases de calcul et les causes d’incertitude;
-
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
 
+611.01
+
+c.
+
+elles doivent indiquer les bases de calcul et les causes d’incertitude;
+
 d.
+
+elles doivent consigner l’ensemble des charges et des dépenses d’investissement attendues lorsque des projets s’étendent au-delà de l’exercice budgétaire.
 
 Art. 22
 
-611.01
-
-elles doivent consigner l’ensemble des charges et des dépenses d’investissement attendues lorsque des projets s’étendent au-delà de l’exercice budgétaire.
 Examen des demandes budgétaires
 (art. 32 et 58 LFC)
 
@@ -806,13 +805,7 @@ Conservation des pièces justificatives
 Les unités administratives conservent les pièces justificatives avec la comptabilité
 pendant dix ans. Les unités administratives dont les prestations sont assujetties à la
 taxe sur la valeur ajoutée conservent tous les documents relatifs aux objets immobiliers pendant vingt ans.
-
-11
-
-611.01
 Art. 32
-
-Gestion financière
 
 Tenue des comptes des unités administratives
 (art. 38 LFC)
@@ -820,6 +813,13 @@ Tenue des comptes des unités administratives
 1 Les unités administratives sont responsables de la tenue régulière des comptes dans
 
 leur domaine de compétence.
+
+11
+
+611.01
+
+Gestion financière
+
 2 L’Administration des finances publie des directives relatives à l’aménagement
 
 matériel, organisationnel et technique de la gestion financière et de la comptabilité
@@ -869,11 +869,12 @@ Immeubles
 L’inventaire matériel et l’inventaire comptable des biens immobiliers indiquent tous
 les immeubles, constructions et installations (y compris les droits distincts et permanents sur des immeubles, les mines, les parts de copropriété d’un immeuble, les
 constructions mobilières et les installations militaires).
+
 11
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
@@ -945,7 +946,7 @@ leur exactitude.
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 13
@@ -1012,9 +1013,9 @@ finances.
 
 14
 
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
@@ -1080,17 +1081,18 @@ a.
 
 représentent des montants importants;
 
+15
+
+611.01
+
+Gestion financière
+
 b.
 
 peuvent être attribuées à un bénéficiaire de prestations et être influencées par
 ce dernier;
 
-15
-
-611.01
 c.
-
-Gestion financière
 
 ont un caractère commercial.
 
@@ -1146,17 +1148,17 @@ Constitution de réserves
 1 Pour la constitution de réserves, les départements soumettent au Conseil fédéral, en
 
 accord avec l’Administration des finances, une demande à l’intention de l’Assemblée fédérale.
-2 La constitution et l’utilisation des réserves générales ou affectées doivent être pré-
-
-sentées et justifiées dans le compte d’Etat.
 
 16
 
 Finances de la Confédération - O
 
-Art. 46
-
 611.01
+
+2 La constitution et l’utilisation des réserves générales ou affectées doivent être pré-
+
+sentées et justifiées dans le compte d’Etat.
+Art. 46
 
 Annulation des réserves affectées
 (art. 46, al. 1, let. a, LFC)
@@ -1203,7 +1205,10 @@ c.
 
 de garanties bancaires;
 
-d.15 de cédules hypothécaires et d’hypothèques;
+d.15
+
+de cédules hypothécaires et d’hypothèques;
+
 e.
 
 de polices d’assurance sur la vie ayant une valeur de rachat;
@@ -1215,17 +1220,9 @@ d’obligations cotées, libellées en francs, de débiteurs suisses, ou d’obl
 3 L’Administration des finances peut autoriser d’autres formes de sûretés.
 4 La demande de sûretés émane de l’unité administrative dont relève l’opération.
 
-Art. 50
-
-Gestion des risques
-(art. 39 LFC)
-
-1 Les départements et la Chancellerie fédérale gèrent les risques dans leur domaine
-
-de compétence selon les directives du Conseil fédéral.
 15
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 17
@@ -1234,6 +1231,14 @@ Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er 
 
 Gestion financière
 
+Art. 50
+
+Gestion des risques
+(art. 39 LFC)
+
+1 Les départements et la Chancellerie fédérale gèrent les risques dans leur domaine
+
+de compétence selon les directives du Conseil fédéral.
 2 En principe, la Confédération assume le risque pour les dommages causés à son
 
 patrimoine et supporte les conséquences de son activité.
@@ -1263,12 +1268,14 @@ Art. 51
 Grandes manifestations
 (art. 39 LFC)
 
-1 Lors de la préparation et de l’organisation de grandes manifestations dont la Con-
+1 Lors
 
-fédération est responsable ou qu’elle finance en partie par des contributions, l’unité
-administrative compétente veille à disposer d’estimations fiables des coûts et des
-recettes, à avoir une vue d’ensemble du projet et à assurer un contrôle de gestion
+de la préparation et de l’organisation de grandes manifestations dont la
+Confédération est responsable ou qu’elle finance en partie par des contributions,
+l’unité administrative compétente veille à disposer d’estimations fiables des coûts et
+des recettes, à avoir une vue d’ensemble du projet et à assurer un contrôle de gestion
 efficace.
+
 2 Le Département des finances règle les détails dans des directives.
 
 Art. 52
@@ -1297,7 +1304,7 @@ des partenaires privés.
 
 18
 
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
@@ -1447,13 +1454,13 @@ de mise en équivalence) s’élève à 100 millions de francs au moins.
 
 20
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
@@ -1523,7 +1530,7 @@ manœuvre quant aux modalités et au moment de leur utilisation.
 
 21
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 21
@@ -1603,7 +1610,7 @@ consolidée des comptes.
 
 22
 
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 Finances de la Confédération - O
@@ -1768,7 +1775,7 @@ doivent être effectués en une monnaie étrangère, l’Administration des fina
 assure les risques de change si:
 a.
 
-la somme totale des paiements excède l’équivalent de 50 millions de francs,
+la somme totale des paiements excède l’équivalent de 50 millions de francs;
 
 b.
 
@@ -1806,7 +1813,7 @@ dix ans, qui suivent l’échéance.
 
 24
 
-Introduit par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 
 25
@@ -1891,7 +1898,9 @@ Finances de la Confédération - O
 
 611.01
 
-f.25 sur les marges de tolérance et les exigences techniques relatives à l’approbation par voie électronique et à l’autorisation d’exécuter des ordres de paiement (art. 37, al. 3, et 37b);
+f.25 sur les marges de tolérance et les exigences techniques relatives à
+l’approbation par voie électronique et à l’autorisation d’exécuter des ordres
+de paiement (art. 37, al. 3, et 37b);
 g.
 
 sur les paiements entre les unités administratives (art. 41);
@@ -1952,13 +1961,13 @@ Abrogé
 29
 30
 
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Nouvelle teneur selon le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
-Introduite par le ch. I de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6455).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
@@ -1972,7 +1981,7 @@ ordonnance.
 Gestion financière
 
 Art. 33
-...
+…
 Art. 78
 
 Disposition transitoire
@@ -2021,9 +2030,22 @@ Actif
 Capitaux de tiers
 
 Passif
+30
+
+3
+
+Amortissements
+
+Charges de biens
+et services et
+charges
+d’exploitation
+Charges liées à
+l’armement
+
 Charges de personnel
 
-30
+Charges
 
 43
 
@@ -2053,21 +2075,9 @@ Revenus fiscaux
 
 Revenus
 
-Nouvelle teneur selon le ch. II, al. 1 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-
-Amortissements
-
-Charges de biens
-et services et
-charges
-d’exploitation
-Charges liées à
-l’armement
-
-Charges
-
 Compte de résultats
-3
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
 
 200 Engagements courants
 201 Engagements finan- 31
@@ -2080,10 +2090,10 @@ tion
 terme
 Placements financiers 206 Engagements finanà long terme
 ciers à long terme
-Créances sur des
 208 Provisions à long
-fonds affectés enreterme
-gistrés sous les
+Créances sur des
+terme
+fonds affectés enregistrés sous les
 capitaux de tiers
 209 Engagements envers 33
 des fonds affectés
@@ -2175,8 +2185,8 @@ Passif
 290 Fonds affectés
 enregistrés sous le
 capital propre
-35
 291 Fonds spéciaux
+35
 292 Réserves provenant
 d’enveloppes budgétaires
 295 Réserves destinées à 36
@@ -2235,15 +2245,7 @@ Revenus
 
 Compte de résultats
 
-68
-
-69
-
 Report au bilan
-
-66
-
-6
 
 Dépenses
 d’investissement
@@ -2254,6 +2256,14 @@ des investissements
 
 Dépenses
 d’investissement
+
+69
+
+68
+
+66
+
+6
 
 Report au bilan
 
@@ -2313,7 +2323,8 @@ accounting).
 
 2
 
-Le compte de financement englobe la trésorerie et les équivalents de trésorerie.
+Le compte de financement englobe la trésorerie et les équivalents
+de trésorerie.
 
 2.1
 
@@ -2360,8 +2371,8 @@ l’actif.
 
 33
 
-Nouvelle teneur selon le ch. II, al. 1 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv.
-2009 (RO 2008 6455).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 5 déc. 2008 (RO 2008 6455). Mise à jour
+selon le ch. I de l'O du 20 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 445).
 
 31
 
@@ -2414,14 +2425,19 @@ caisse; cash accounting).
 
 25
 
-Prestations en faveur des employés.
+Prestations en faveur des
+employés.
 
 25
 
 Les engagements au titre de la
-prévoyance figurent en annexe
-sous les engagements conditionnels (renonciation à l’inscription
-au bilan).
+prévoyance et d’autres prestations
+de longue durée versées aux
+employés figurent dans l’annexe
+aux comptes annuels sous les
+engagements conditionnels
+(renonciation à l’inscription au
+bilan).
 
 Compte de la Confédération: normes complémentaires
 Objet
@@ -2432,23 +2448,19 @@ Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques sur les
+fédérale des banques34 sur les
 dispositions des art. 23 à 27
 de l’ordonnance sur les banques régissant l’établissement
 des comptes (DEC-CFB) du
 14 décembre 1994
 
-Postes stratégiques dans
-le domaine des instruments
-financiers dérivés
-
-Ch. 23b DEC-CFB
+34
 
 32
 
 Etat
 
-31 décembre 1996
+Actuellement: l’Autorité fédérale de surveillance des marchés financiers.
 
 611.01
 
@@ -2459,6 +2471,14 @@ Objet
 Norme
 
 Etat
+
+Postes stratégiques dans
+le domaine des instruments
+financiers dérivés
+
+Ch. 23b DEC-CFB
+
+31 décembre 1996
 
 Evaluation des immobilisations incorporelles
 
@@ -2472,7 +2492,7 @@ incorporelles
 
 Gestion financière
 
-Annexe 334
+Annexe 335
 (art. 64c, al. 2)
 
 Compte consolidé de la Confédération:
@@ -2480,10 +2500,6 @@ différences par rapport aux normes IPSAS
 N°
 
 IPSAS
-
-N°
-
-Différence
 
 1
 
@@ -2507,14 +2523,57 @@ retenue d’impôt UE est comptabilisée au moment où elle est versée
 comptabilité de caisse; cash
 accounting).
 
+3
+
+35
+
+34
+
+N°
+
+Méthodes comptables et méthodes 3
+d’évaluation
+
+Différence
+
+Les valeurs (part au capital propre)
+des participations importantes se
+fondent sur les bouclements de
+comptes individuels selon les
+normes comptables applicables.
+Lors de la consolidation selon la
+méthode de mise en équivalence,
+aucune réévaluation n’est effectuée, conformément aux principes
+comptables applicables pour le
+compte consolidé de la Confédération.
+
+Introduite par le ch. II al. 2 de l’O du 5 déc. 2008 (RO 2008 6455). Mise à jour selon le
+ch. I de l'O du 20 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 445).
+
+611.01
+
+Finances de la Confédération - O
+
+N°
+
+IPSAS
+
+N°
+
+Différence
+
 6
 
-Le critère du contrôle définit la
-consolidation.
+Le critère du contrôle définit
+la consolidation.
 
 6
 
-La consolidation obéit aux principes définis à l’art. 55 LFC.
+La définition des unités considérées selon la méthode de l’intégration globale obéit aux principes
+définis à l’art. 55 LFC. Les participations importantes dans lesquelles la Confédération possède
+la majorité du capital sont intégrées dans la consolidation selon
+la méthode de mise en équivalence
+(part au capital propre).
 
 15
 
@@ -2549,25 +2608,6 @@ engagements proportionnels sont
 sont pas présentées.
 présentés par secteur.
 
-34
-
-Introduite par le ch. II, al. 2 de l'O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6455).
-
-34
-
-611.01
-
-Finances de la Confédération - O
-
-N°
-
-IPSAS
-
-N°
-
-Différence
-
 23
 
 Revenus de transactions sans
@@ -2587,29 +2627,47 @@ Confédération par les cantons
 (principe de la comptabilité de
 caisse; cash accounting).
 
+35
+
+611.01
+
+Gestion financière
+
+N°
+
+IPSAS
+
+N°
+
+Différence
+
 25
 
-Prestations en faveur des employés.
+Prestations en faveur des
+employés.
 
 25
 
-Les engagements au titre de la
-prévoyance figurent en annexe
-sous les engagements conditionnels (renonciation à l’inscription
-au bilan).
+Les engagements des unités consolidées selon la méthode de
+l’intégration globale au titre de la
+prévoyance et d’autres prestations
+de longue durée versées aux
+employés figurent dans l’annexe
+aux comptes annuels sous les
+engagements conditionnels
+(renonciation à l’inscription au
+bilan).
 
 Compte consolidé de la Confédération: normes complémentaires
 Objet
 
 Norme
 
-Etat
-
 Evaluation des instruments
 financiers en général
 
 Directives de la Commission 25 mars 2004
-fédérale des banques sur les
+fédérale des banques36 sur les
 dispositions des art. 23 à 27
 de l’ordonnance sur les banques régissant l’établissement
 des comptes (DEC-CFB) du
@@ -2634,13 +2692,13 @@ Norme comptable internatio- 31 mars 2004
 nale IAS 38, Immobilisations
 incorporelles
 
-31 décembre 1996
-1er janvier 2005
-
-35
-
-611.01
+36
 
 36
 
-Gestion financière
+Etat
+
+31 décembre 1996
+1er janvier 2005
+
+Actuellement: l’Autorité fédérale de surveillance des marchés financiers.
