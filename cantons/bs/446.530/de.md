@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.530"
 title: "Ordnung der Philosophisch-Historischen Fakultät der Universität Basel für das Masterstudium"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/19938/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/19940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4601"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Vom 16. Februar 2006
 Vom Universitätsrat genehmigt am 30. März / 28. September 2006
 Die Philosophisch-Historische Fakultät der Universität Basel erlässt,
 unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt
-auf § 16 lit. d des Universitätsstatuts vom 12. Dezember 20071), folgende
-Ordnung.2)
+auf § 16 lit. d des Statuts der Universität Basel vom 12. Dezember
+20071), folgende Ordnung.2)
 
 i. allgemeines
 Zweck und Geltungsbereich
@@ -47,17 +47,16 @@ Arts (MA). Dem verliehenen Grad folgen die Bezeichnungen der Studienfächer (im 
 
 1)
 
-Dieses Statut ist aufgehoben. Massgebend ist jetzt das Universitätsstatut vom
-12. 12. 2007 (SG 440.110).
-Ingress in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam seit
-1. 8. 2008).
+SG 440.110.
+Ingress in der Fassung des Fakultätsbeschlusses vom 15. 10. 2009 (wirksam seit
+1. 2. 2010, publiziert am 13. 2. 2010).
 3)
 Die Anhänge 1–35 werden hier nicht abgedruckt. Sie können auf der Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»,
 «Rechtserlasse» eingesehen werden.
 2)
 
 1
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -148,8 +147,6 @@ q) Kunstgeschichte – Art History
 r) Latinistik – Latin Philology
 s) Medienwissenschaft – Media Studies
 t) Musikwissenschaft – Musicology
-u) Neuere Deutsche Literaturwissenschaft –
-Modern German Literature
 
 6)
 
@@ -158,16 +155,19 @@ Philologie nicht mit dem Studienfach Neuere Deutsche Literaturwissenschaft
 kombiniert werden. Gleiches gilt für die Studienfächer Geschichte und Osteuropäische Geschichte.
 7)
 § 6: Abs. 1 lit. cc beigefügt durch Fakultätsbeschluss vom 24. 4. 2008 (wirksam
-seit 1. 8. 2008); Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006
-(wirksam seit 1. 8. 2007).
+seit 1. 8. 2008); Abs. 1. lit. dd beigefügt durch Fakultätsbeschluss vom 15. 10.
+2010 (wirksam seit 1. 2. 2010, publiziert am 13. 2. 2010); Abs. 2 lit. b aufgehoben
+durch den vorgenannten Fakultätsbeschluss vom 15. 10. 2010; Abs. 2 lit. e beigefügt durch Fakultätsbeschluss vom 14. 12. 2006 (wirksam seit 1. 8. 2007).
 
 3
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
 Fakultäten
 
+u) Neuere Deutsche Literaturwissenschaft –
+Modern German Literature
 v) Nordische Philologie – Nordic Philology
 w) Osteuropäische Geschichte – East European History
 x) Philosophie – Philosophy
@@ -178,23 +178,24 @@ European Archaeology
 bb) Vorderorientalische Altertumswissenschaft –
 Ancient Near Eastern Studies
 cc) Pädagogik – Educational Sciences
+dd) Religionswissenschaft – Science of Religion
 2
 Die Fakultät bietet folgende spezialisierte Studiengänge an:
 a) African Studies
-b) Etudes françaises et francophones
+b)
 c) Sprache und Kommunikation – Language and Communication
 d) Altertumswissenschaften (Trinationaler Master)
 e) Trinationaler Masterstudiengang Mehrsprachigkeit
 Ausserfakultäre Studienfächer an der Universität Basel
-§ 7. Im Masterstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden.
+§ 7.8) Im Masterstudium mit zwei Studienfächern kann eines der beiden Studienfächer durch ein ausserfakultäres Studienfach ersetzt werden.
 2
-Ausserfakultäre Studienfächer sind8):
+Ausserfakultäre Studienfächer sind9):
 a) Geographie
-b) 9)
+b)
 c) Rechtswissenschaft
 d) Theologie
 e) Informatik
-f) Religionswissenschaft
+f)
 g) Naturwissenschaftliche Archäologie
 h) Mathematik
 i) Physik
@@ -208,11 +209,12 @@ werden.
 
 8)
 
-§ 7 Abs. 2: lit. c, d, f und g sind in Vorbereitung und vom Universitätsrat noch
-nicht genehmigt.
+§ 7: Abs. 2: lit. b aufgehoben durch Fakultätsbeschluss vom 28. 6. 2007 (wirksam
+seit 8. 11. 2007); Abs. 2 lit. f aufgehoben durch Fakultätsbeschluss vom 15. 10.
+2010 (wirksam seit 1. 2. 2010, publiziert am 13. 2. 2010).
 9)
-§ 7 Abs. 2 lit. b aufgehoben durch Fakultätsbeschluss vom 28. 6. 2007 (wirksam
-seit 8. 11. 2007).
+§ 7 Abs. 2: lit. c, d und g sind in Vorbereitung und vom Universitätsrat noch
+nicht genehmigt.
 
 4
 
@@ -231,7 +233,8 @@ die zu erwerbenden Kreditpunkte, die damit verbundenen Leistungsüberprüfungen 
 3
 Die Bewilligung erfolgt durch die Fakultät unter Vorbehalt der Zustimmung der anderen Universität.
 Studienbeginn
-§ 9. Der Studienbeginn ist im Winter- wie im Sommersemester möglich.
+§ 9.10) Der Studienbeginn ist im Herbst- wie im Frühjahrsemester
+möglich.
 
 iii. studium
 Umfang und Aufbau
@@ -249,8 +252,13 @@ Die Berechnung der Kreditpunkte richtet sich nach dem European
 Credit Transfer and Accumulation System (ECTS). Ein Kreditpunkt
 (KP) entspricht einem Lernaufwand von 30 Stunden.
 
+10)
+
+§ 9 in der Fassung des Fakultätsbeschlusses vom 15. 10. 2010 (wirksam seit 1. 2.
+2010, publiziert am 13. 2. 2010).
+
 5
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -260,7 +268,7 @@ Gliederung
 § 11. Das Masterstudium mit Studienfächern gliedert sich in:
 a) zwei Studienfächer im Umfang von 35 KP,
 b) die Masterarbeit im Umfang von 30 KP und
-c) 10) einen komplementären Bereich im Umfang von in der Regel
+c) 11) einen komplementären Bereich im Umfang von in der Regel
 20 KP.
 2
 Das Studium eines Studiengangs gliedert sich in:
@@ -300,12 +308,12 @@ erfolgt auf Grundlage eines von der jeweiligen Unterrichtskommission
 genehmigten Learning Contracts zwischen Studierenden und Dozierenden.
 7
 Für tutorielle Tätigkeit sowie Tätigkeit in der studentischen Selbstverwaltung kann die Prüfungskommission auf Basis eines Learning
-Contracts bis zu 6 KP anrechnen11).
+Contracts bis zu 6 KP anrechnen12).
 
-10)
+11)
 
 § 11 Abs. 1 lit. c in der Fassung des Fakultätsbeschlusses vom 24. 4. 2008 (wirksam seit 1. 8. 2008).
-11)
+12)
 Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max. 6 KP für
 das Bachelor- und Masterstudium zusammen angerechnet werden können.
 
@@ -346,14 +354,14 @@ Leistungsüberprüfung in den jeweiligen Lehrveranstaltungen und
 Modulen zur Anwendung kommen.
 3
 Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen
-Erwerb von Kreditpunkten ist im Anhang 112) aufgeführt.
+Erwerb von Kreditpunkten ist im Anhang 113) aufgeführt.
 
-12)
+13)
 
 Anhang 1: Siehe Fussnote 3.
 
 7
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -441,7 +449,7 @@ Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozieren
 (pass / fail).
 
 9
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -532,7 +540,7 @@ Korreferentin bzw. dem Korreferenten direkt einzureichen und hat den
 in den einzelnen Studienfächern und Studiengängen geforderten Darstellungsformen zu genügen. Der eigentliche Text soll (ohne Abbildungen, Apparat usw.) in der Regel 80 Seiten nicht übersteigen.
 
 11
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -557,7 +565,7 @@ von einer Inhaberin bzw. einem Inhaber einer Professur der Philosophisch-Histori
 Der Entscheid über die Annahme der Masterarbeit muss innerhalb
 von drei Wochen nach dem letztmöglichen Abgabetermin der Arbeit
 erfolgen. Ohne Gegenbericht gilt die Arbeit nach Ablauf dieser Frist
-als angenommen.13)
+als angenommen.14)
 Benotung der Masterarbeit
 § 25. Die Arbeit wird mit dem Durchschnitt der Noten der Referentin bzw. des Referenten und der Korreferentin bzw. des Korreferenten
 bewertet.
@@ -569,7 +577,7 @@ Gutachtenden zu einem Gespräch auf. Gegebenenfalls kann ein zusätzliches Gutac
 Die Masterarbeit ist angenommen, wenn keine der beiden Noten
 unter 4,0 liegt.
 
-13)
+14)
 
 12
 
@@ -590,7 +598,7 @@ Der Entscheid, dass eine Arbeit abgelehnt ist, wird der Kandidatin
 bzw. dem Kandidaten von der Studiendekanin bzw. vom Studiendekan
 mit einer Begründung und gestützt auf die Gutachten der Referentinnen oder Referenten schriftlich mitgeteilt, mit Kopie an die Prüfungskommission.
 Masterprüfungen
-§ 27.14) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
+§ 27.15) In jedem der beiden Studienfächer gemäss § 6 Abs. 1 findet
 eine mündliche Masterprüfung bzw. im Studiengang gemäss § 6 Abs. 2
 finden zwei mündliche Masterprüfungen statt. Zur Anmeldung ist dem
 Prüfungssekretariat ein Formular mit der Angabe der Studienfächer
@@ -618,13 +626,13 @@ Prüfungsinhalte und Anzahl der zur Auswahl stehenden Themen
 sind in den Studienplänen bzw. Studienordnungen der Studienfächer
 bzw. Studiengänge geregelt.
 
-14)
+15)
 
 § 27 Abs. 1 und 4 in der Fassung des Fakultätsbeschlusses vom 28. 6. 2007
 (wirksam seit 8. 11. 2007).
 
 13
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -700,7 +708,7 @@ Masterarbeit bzw. Masterprüfung als nicht bestanden (fail) bzw. wird
 mit der Note 1,0 bewertet.
 
 15
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -765,7 +773,7 @@ Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission dele
 Zur Erfüllung ihrer Aufgaben haben die Mitglieder der Prüfungskommission das Recht auf Einsicht in die Prüfungsunterlagen.
 
 17
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.530
 
@@ -784,15 +792,15 @@ Fakultät die Zulassung, den Ausschluss, die Anrechnung von Studienund Prüfungs
 2
 Die Gremien und Zuständigkeiten für die fakultären Studienfächer
 und Studiengänge sowie für die ausserfakultären Studienfächer sind in
-der Tabelle im Anhang 215) aufgeführt.
+der Tabelle im Anhang 216) aufgeführt.
 
 vii. rechtsmittel
 Verfügungen und Rekurse
-§ 40.16) Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten
+§ 40.17) Verfügungen gemäss dieser Ordnung bzw. den jeweiligen Studienplänen und Studienordnungen sind den Betroffenen von der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung versehen mitzuteilen. Sie können gemäss dem Vertrag zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten
 Rekurskommission angefochten werden.
 
-15)
 16)
+17)
 
 18
 
@@ -813,4 +821,4 @@ Wirksamkeit
 1. Oktober 2006 wirksam.
 
 19
-1. 10. 2008 80
+1. 5. 2010 84
