@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordonnance du 7 septembre 1994 sur la protection des bas-marais d'importance nationale (Ordonnance sur les bas-marais)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20080101-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’importance nationale
 451.33
 
 (Ordonnance sur les bas-marais)
-du 7 septembre 1994 (Etat le 1er janvier 2008)
+du 7 septembre 1994 (Etat le 1er février 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 19661
@@ -240,11 +240,38 @@ Prestations de la Confédération
 1 La Confédération conseille et soutient les cantons dans l’accomplissement des
 
 tâches prévues par la présente ordonnance.
-2Les indemnités de la Confédération pour les mesures prévues aux art. 3, 5 et 8 de la
+2 Les indemnités versées par la Confédération pour les mesures prévues aux art. 3, 5
 
-présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du 16 janvier
-1991 sur la protection de la nature et du paysage10.11
-Art. 1212
+et 8 de la présente ordonnance sont régies par les art. 18 et 19 de l’ordonnance du
+16 janvier 1991 sur la protection de la nature et du paysage (OPN)10.11
+3 Lorsque des objets de la présente ordonnance comprennent des surfaces donnant
+
+droit à des contributions selon l’art. 4 de l’ordonnance du 7 décembre 1998 sur les
+paiements directs12, les contributions pour ces surfaces sont allouées en application
+de l’art. 3, al. 3, de l’ordonnance du 4 avril 2001 sur la qualité écologique13 et non
+pas des art. 18 et 19 OPN.14
+
+10
+11
+12
+13
+14
+
+4
+
+RS 451.1
+Nouvelle teneur selon l'art. 18 ch. 1 de l'O du 13 janv. 2010 sur les prairies sèches,
+en vigueur depuis le 1er fév. 2010 (RS 451.37).
+RS 910.13
+RS 910.14
+Introduit par l'art. 18 ch. 1 de l'O du 13 janv. 2010 sur les prairies sèches, en vigueur
+depuis le 1er fév. 2010 (RS 451.37).
+
+Ordonnance sur les bas-marais
+
+451.33
+
+Art. 1215
 Art. 13
 
 Entrée en vigueur
@@ -254,29 +281,23 @@ Entrée en vigueur
 l’art. 5, al. 2, let. f.
 2 L’art. 5, al. 2, let. f, entrera en vigueur au moment de l’entrée en vigueur de la
 
-modification de la LPN13 (selon message du 26 juin 199114).
-10
-11
+modification de la LPN16 (selon message du 26 juin 199117).
 
-12
-13
-14
+15
+16
+17
 
-4
-
-RS 451.1
-Nouvelle teneur selon le ch. I 7 de l’O du 7 nov. 2007 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur
-depuis le 1er janv. 2008 (RO 2007 5823).
 Abrogé par le ch. I de l’O du 25 fév. 2004, avec effet au 1er mai 2004 (RO 2004 1799).
 En vigueur depuis le 1er fév. 1996.
 FF 1991 III 1137
 
+5
+
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
-Annexe 115
+Annexe 118
 (art. 1)
 
 Liste des bas-marais d’importance nationale
@@ -324,7 +345,9 @@ Canton de Zurich
 Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
-15
+18
+
+6
 
 Langnau am Albis
 Ottenbach
@@ -398,6 +421,9 @@ Stäfa
 1994
 1994
 
+Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2585).
+
 1996
 
 1996
@@ -410,12 +436,9 @@ Stäfa
 2004
 2007
 
-Nouvelle teneur selon le ch. I al. 1 de l’O du 16 mai 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2585).
-
-5
-
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -462,11 +485,7 @@ N° Localité
 862 Langenmoos
 865 Schachen
 868 Moos Schönenhof
-16
-
-6
-
-Protection de la nature et du paysage
+19
 
 Communes
 
@@ -489,7 +508,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal16
+Turbenthal19
 Gossau
 Bäretswil
 Bäretswil
@@ -514,8 +533,6 @@ Boppelsen
 Weiningen
 Dietikon
 Wallisellen
-
-L’objet est situé dans les communes de Turbenthal ZH/Bichelsee TG.
 
 Inscription
 
@@ -570,9 +587,11 @@ Révisions
 1996
 1996
 
-451.33
+L’objet est situé dans les communes de Turbenthal ZH/Bichelsee TG.
 
-Ordonnance sur les bas-marais
+7
+
+451.33
 
 N° Localité
 
@@ -617,8 +636,12 @@ N° Localité
 2207 Hüttenriet
 2209 Näppenacher
 2210 Hofhalden
-17
-18
+20
+21
+
+8
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -631,13 +654,13 @@ Schönenberg, Wädenswil
 Schönenberg
 Schönenberg
 Schönenberg
-Hütten17
+Hütten20
 Höri, Neerach, Niederglatt
 Kleinandelfingen
 Ossingen
 Ossingen
 Truttikon
-Waltalingen18
+Waltalingen21
 Hettlingen
 Hettlingen
 Dägerlen, Dinhard
@@ -710,6 +733,9 @@ Inscription
 1994
 1994
 
+L’objet est situé dans les communes de Hütten ZH/Wollerau SZ.
+L’objet est situé dans les communes de Waltalingen ZH/Oberneunforn TG.
+
 Révisions
 
 1996
@@ -723,14 +749,9 @@ Révisions
 
 1996
 
-L’objet est situé dans les communes de Hütten ZH/Wollerau SZ.
-L’objet est situé dans les communes de Waltalingen ZH/Oberneunforn TG.
-
-7
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -741,11 +762,11 @@ Seegräben, Pfäffikon
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil19
+Richterswil22
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden20
+Maschwanden23
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
@@ -832,10 +853,8 @@ Gsteig
 Gsteig
 1620 Tschärzis
 Gsteig
-19
-20
-
-8
+22
+23
 
 2004
 1996
@@ -879,19 +898,20 @@ Gsteig
 1996
 1996
 1996
+1996
+
+1996
 
 L’objet est situé dans les communes de Richterswil ZH/Wollerau SZ.
 L’objet est situé dans les communes de Maschwanden ZH/Cham, Hünenberg ZG.
 
-1996
-
-1996
+9
 
 451.33
 
-Ordonnance sur les bas-marais
-
 N° Localité
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -937,14 +957,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Anet21
+Gampelen, Anet24
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach22
+2486 Wilermoos/Fräschelsweiher Kallnach25
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -973,8 +993,10 @@ Zweisimmen
 3040 Fäng/Hinder der Egg/Göüch Saanen
 3046 Lerchmatt/Schmittmoos
 Thierachern
-21
-22
+24
+25
+
+10
 
 Inscription
 
@@ -1021,6 +1043,9 @@ Inscription
 1998
 1994
 
+L’objet est situé dans les communes de Gampelen, Anet BE/Marin-Epagnier NE.
+L’objet est situé dans les communes de Kallnach BE/Fräschels FR.
+
 Révisions
 
 1996
@@ -1045,12 +1070,9 @@ Révisions
 1996
 1996
 
-L’objet est situé dans les communes de Gampelen, Anet BE/Marin-Epagnier NE.
-L’objet est situé dans les communes de Kallnach BE/Fräschels FR.
-
-9
-
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -1077,8 +1099,6 @@ N° Localité
 3115 Moor westl. Wissenbach/
 Gurnigel
 3118 Stierenberg/Alp Brändli
-
-Protection de la nature et du paysage
 
 Communes
 
@@ -1144,7 +1164,7 @@ Guggisberg
 3135 Stierenmoos/Im lätzen Hengst Rüschegg
 3360 Schönisei/Harzisboden
 Habkern, Oberried am
-Brienzersee23
+Brienzersee26
 3457 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1165,10 +1185,7 @@ Habkern
 3474 Hintere und Vordere Nollen Habkern
 3476 Moor zwischen Lombachalp Habkern
 und Teufen
-
-23
-
-10
+26
 
 1996
 1996
@@ -1195,11 +1212,13 @@ und Teufen
 
 L’objet est situé dans les communes de Habkern, Oberried am Brienzersee BE/Flühli LU.
 
+11
+
 451.33
 
-Ordonnance sur les bas-marais
-
 N° Localité
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -1285,6 +1304,7 @@ Grindelwald
 Grindelwald
 3599 nordöstlich Oberläger
 Grindelwald
+12
 
 Inscription
 
@@ -1327,11 +1347,6 @@ Révisions
 1996
 1996
 1994
-
-1996
-
-1996
-
 1996
 1996
 1998
@@ -1339,11 +1354,14 @@ Révisions
 1996
 1996
 1996
-11
+
+1996
+
+1996
 
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -1462,7 +1480,6 @@ Canton de Lucerne
 2401 Uffikoner Moos
 2402 Wauwilermoos
 2403 Hagimoos
-12
 
 Adligenswil, Meggen
 Adligenswil, Udligenswil
@@ -1496,16 +1513,16 @@ Kottwil
 1994
 1996
 1994
-1994
-1994
 
 1996
 
 1996
+
+1994
+1994
+13
 
 451.33
-
-Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -1548,13 +1565,17 @@ Sattelpass
 3328 Wasserfallenegg/Grön
 3352 Müseren
 3353 Südlich Ober Saffertberg
-24
-25
-26
 27
 28
 29
 30
+31
+32
+33
+
+14
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -1567,13 +1588,13 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg24
+Kriens, Schwarzenberg27
 Schwarzenberg
 Schwarzenberg
 Kriens
 Horw
-Entlebuch25
-Udligenswil26
+Entlebuch28
+Udligenswil29
 Escholzmatt, Flühli
 Flühli
 Flühli
@@ -1581,8 +1602,8 @@ Flühli
 Flühli
 Flühli
 Flühli
-Entlebuch27
-Entlebuch28
+Entlebuch30
+Entlebuch31
 Flühli
 Flühli
 Flühli
@@ -1591,9 +1612,9 @@ Flühli
 Flühli
 Flühli
 Flühli
-Flühli29
+Flühli32
 Flühli
-Flühli30
+Flühli33
 
 1994
 1994
@@ -1642,13 +1663,6 @@ Flühli
 
 Révisions
 
-1996
-
-1996
-
-1996
-2007
-
 L’objet est situé dans les communes de Kriens, Schwarzenberg LU/Hergiswil NW.
 L’objet est situé dans les communes de Entlebuch LU/Alpnach OW.
 L’objet est situé dans les communes de Udligenswil LU/Küssnacht am Rigi SZ.
@@ -1657,9 +1671,16 @@ L’objet est situé dans les communes de Entlebuch LU/Sarnen OW.
 L’objet est situé dans les communes de Flühli LU/Giswil OW.
 L’objet est situé dans les communes de Flühli LU/Giswil OW.
 
-13
+1996
+
+1996
+
+1996
+2007
 
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -1704,12 +1725,8 @@ Stächtenmösli
 3729 Oberer Fischerenboden
 3802 Hinter Rohren
 
-31
-32
-
-14
-
-Protection de la nature et du paysage
+34
+35
 
 Communes
 
@@ -1718,7 +1735,7 @@ Inscription
 Flühli
 Flühli
 Flühli
-Flühli31
+Flühli34
 Marbach
 Entlebuch
 
@@ -1759,7 +1776,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch32
+Entlebuch35
 Marbach
 Marbach
 Marbach
@@ -1804,9 +1821,11 @@ Révisions
 L’objet est situé dans les communes de Flühli LU/Habkern, Oberried am Brienzersee BE.
 L’objet est situé dans les communes de Entlebuch LU/Alpnach OW.
 
+15
+
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -1833,7 +1852,7 @@ Canton d’Uri
 2744 Seedorfer Ried
 2760 Fulensee
 
-Andermatt33
+Andermatt36
 Spiringen
 Spiringen
 Göschenen
@@ -1873,13 +1892,13 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau34
+Wollerau37
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
-Schübelbach, Reichenburg35
+Schübelbach, Reichenburg38
 Schübelbach
 Innerthal
 
@@ -1934,9 +1953,15 @@ Hinter Gwürz
 1719 nördlich Eggstofel
 1720 Salzläcki
 1731 Pragel
-33
-34
-35
+36
+37
+38
+
+16
+
+L’objet est situé dans les communes de Andermatt UR/Tujetsch GR.
+L’objet est situé dans les communes de Wollerau SZ/Hütten ZH
+L’objet est situé dans les communes de Schübelbach, Reichenburg SZ/Bilten GL.
 
 2007
 
@@ -1944,13 +1969,9 @@ Hinter Gwürz
 
 2007
 
-L’objet est situé dans les communes de Andermatt UR/Tujetsch GR.
-L’objet est situé dans les communes de Wollerau SZ/Hütten ZH
-L’objet est situé dans les communes de Schübelbach, Reichenburg SZ/Bilten GL.
-
-15
-
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -1980,16 +2001,14 @@ N° Localité
 2709 Glattalp
 2896 Schlänggli-Biberbrugg
 
-Protection de la nature et du paysage
-
 Communes
 
 Tuggen
-Innerthal36
+Innerthal39
 Wangen
-Rothenthurm37
+Rothenthurm40
 Feusisberg
-Wollerau38
+Wollerau41
 Feusisberg, Wollerau
 Einsiedeln
 Einsiedeln
@@ -2027,7 +2046,7 @@ Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
 3002 Weiherried
-Küssnacht am Rigi39
+Küssnacht am Rigi42
 3017 Langerli/Riedhütte/Rohrboden Lauerz
 3020 Schornen
 Schwyz
@@ -2039,12 +2058,10 @@ Steinen
 Arth, Lauerz, Steinen
 3140 Vord. Mäderen
 Sattel
-36
-37
-38
 39
-
-16
+40
+41
+42
 
 Inscription
 
@@ -2073,6 +2090,12 @@ Inscription
 1994
 1998
 1996
+
+Révisions
+
+1998/
+2007
+
 1994
 1994
 1998
@@ -2094,14 +2117,9 @@ L’objet est situé dans les communes de Rothenthurm SZ/Oberägeri ZG.
 L’objet est situé dans les communes de Wollerau SZ/Hütten ZH.
 L’objet est situé dans les communes de Küssnacht am Rigi SZ/Udligenswil LU.
 
-Révisions
-
-1998/
-2007
+17
 
 451.33
-
-Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -2149,6 +2167,10 @@ Heikentobel
 3244 Strit
 3246 Chaisten
 3248 Seebli/Fuederegg
+
+18
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -2248,11 +2270,9 @@ Révisions
 
 1996
 
-17
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -2303,11 +2323,9 @@ Canton d’Obwald
 3274 Glaubenberg/Hinter Rotbach
 3275 Chli Trogen
 3276 Münchenboden/Ochsenalp
-40
-41
-42
-
-18
+43
+44
+45
 
 Kerns
 Kerns
@@ -2322,7 +2340,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach40
+Alpnach43
 Alpnach
 Alpnach
 Alpnach
@@ -2345,61 +2363,63 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
-Sarnen41
-Sarnen42
+Sarnen44
+Sarnen45
 Giswil, Sarnen
 Giswil, Sarnen
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+1996
 
 L’objet est situé dans les communes de Alpnach OW/Entlebuch LU.
 L’objet est situé dans les communes de Sarnen OW/Entlebuch LU.
 L’objet est situé dans les communes de Sarnen OW/Entlebuch LU.
 
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996
+19
 
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -2429,10 +2449,10 @@ Communes
 Inscription
 
 Giswil
-Giswil43
+Giswil46
 Giswil
 Giswil
-Giswil44
+Giswil47
 
 1996
 1996
@@ -2453,7 +2473,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach45
+Alpnach48
 
 1996
 1996
@@ -2480,7 +2500,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil46
+Hergiswil49
 Hergiswil
 Stansstad
 Dallenwil
@@ -2506,10 +2526,6 @@ Dallenwil
 
 Révisions
 
-1996
-
-1996
-
 Canton de Nidwald
 1957 Grossriet/Gnappiriet
 2583 Eggen Rieter
@@ -2528,21 +2544,25 @@ Canton de Nidwald
 2987 Eggwaldried
 2991 Vorderegg
 
-43
-44
-45
 46
+47
+48
+49
+
+20
 
 L’objet est situé dans les communes de Giswil OW/Flühli LU.
 L’objet est situé dans les communes de Giswil OW/Flühli LU.
 L’objet est situé dans les communes de Alpnach OW/Entlebuch LU.
 L’objet est situé dans les communes de Hergiswil NW/Kriens, Schwarzenberg LU.
 
-19
+1996
+
+1996
 
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -2574,8 +2594,8 @@ Canton de Glaris
 
 Mollis
 Bilten
-Bilten47
-Oberurnen48
+Bilten50
+Oberurnen51
 Oberurnen
 Näfels, Oberurnen
 Näfels
@@ -2616,8 +2636,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri49
-Cham, Hünenberg50
+Oberägeri52
+Cham, Hünenberg53
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -2650,6 +2670,10 @@ Zoug
 1994
 1994
 
+1996
+
+1996
+
 Canton de Zoug
 1223 Heumoos
 1224 Chnoden
@@ -2670,25 +2694,21 @@ Canton de Zoug
 2820 Schindellegi
 2830 Zigermoos
 2839 Golperen/Girenmoos
-47
-48
-49
 50
-
-20
+51
+52
+53
 
 L’objet est situé dans les communes de Bilten GL/Schübelbach, Reichenbrug SZ.
 L’objet est situé dans les communes de Oberurnen GL/Innerthal SZ.
 L’objet est situé dans les communes de Oberägeri ZG/Rothenthurm SZ.
 L’objet est situé dans les communes de Cham, Hünenberg ZG/Maschwanden ZH.
 
-1996
-
-1996
+21
 
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -2774,8 +2794,8 @@ Oberägeri
 645 Grèves du lac
 647 Grèves du lac
 
-Delley51
-Gletterens, Portalban52
+Delley54
+Gletterens, Portalban55
 
 1994
 1994
@@ -2794,7 +2814,7 @@ Gletterens, Portalban52
 1118 Düdingermoos
 
 Autavaux
-Forel53
+Forel56
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -2802,7 +2822,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres54
+Cheyres57
 Corjolens, Noréaz
 Guin
 
@@ -2823,10 +2843,12 @@ Révisions
 
 Canton de Fribourg
 
-51
-52
-53
 54
+55
+56
+57
+
+22
 
 2001
 2001/
@@ -2842,11 +2864,9 @@ L’objet est situé dans les communes de Gletterens, Portalban FR/Chevroux VD.
 L’objet est situé dans les communes de Forel FR/Chevroux VD
 L’objet est situé dans les communes de Cheyres FR/YvonandVD.
 
-21
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -2890,15 +2910,15 @@ Bellegarde
 Charmey
 Echarlens
 Châtel-Saint-Denis
-Saint-Martin55
+Saint-Martin58
 Semsales
 Enney
 Charmey
-Charmey56
+Charmey59
 Gruyères
 Cerniat
 Planfayon
-Fräschels57
+Fräschels60
 Galmiz
 Châtel-Saint-Denis
 Semsales
@@ -2930,6 +2950,12 @@ Ramsen
 1994
 1994
 
+Révisions
+
+1996
+
+1996
+
 Canton de Soleure
 Aucun objet
 Canton de Bâle-Ville
@@ -2941,25 +2967,19 @@ Canton de Schaffhouse
 397 Alteweier
 408 Ramser Moos
 
-55
-56
-57
-
-22
+58
+59
+60
 
 L’objet est situé dans les communes de Saint-Martin FR/La Rogivue VD
 L’objet est situé dans les communes de Charmey FR/Rougemont VD.
 L’objet est situé dans les communes de Fräschels FR/Kallnach BE.
 
-Révisions
-
-1996
-
-1996
+23
 
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -2969,12 +2989,12 @@ Inscription
 
 Révisions
 
-Gais58
+Gais61
 Gais
 Gais
 Gais
 Urnäsch
-Hundwil59
+Hundwil62
 Urnäsch
 Urnäsch
 
@@ -3004,7 +3024,7 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch60
+Hundwil, Urnäsch63
 Hundwil, Urnäsch
 
 1994
@@ -3053,13 +3073,15 @@ Canton d’Appenzell Rhodes-Intérieures
 531 Potersalp
 532 Potersalp
 
-58
-59
-60
 61
 62
+63
+64
+65
 
-Appenzell, Rüte61
+24
+
+Appenzell, Rüte64
 Gonten
 Gonten
 Gonten
@@ -3070,7 +3092,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende62
+Schwende65
 Schwende
 
 1996
@@ -3085,10 +3107,6 @@ Schwende
 1996
 1996
 1996
-1996
-
-1996
-
 1996
 
 L’objet est situé dans les communes de Gais AR/Appenzell, Rüte AI.
@@ -3097,11 +3115,13 @@ L’objet est situé dans les communes de Hundwil, Urnäsch AR/Krummenau SG.
 L’objet est situé dans les communes de Appenzell, Rüte AI/Gais AR.
 L’objet est situé dans les communes de Schwende AI/Hundwil AR.
 
-23
+1996
+
+1996
 
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -3152,9 +3172,7 @@ Kaltbrunner Riet
 394 Schlossweier
 426 Turpenriet/Torf-Riet
 427 Nördli Riet
-63
-
-24
+66
 
 Jona, Rapperswil
 Goldingen
@@ -3196,7 +3214,7 @@ Benken, Kaltbrunn, Uznach
 1996
 
 Gommiswald
-Bronschhofen63
+Bronschhofen66
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3225,38 +3243,38 @@ Kirchberg
 1996
 1996
 
+1994
+1994
+1994
+1996
+1994
+1994
+1996
+1994
+1994
+1996
+1994
+1996
+1994
+1994
+
+1996
+1996
+
+1996
+
+1996
+
+1996
+
+1996
+1996
+
 L’objet est situé dans les communes de Bronschhofen SG/Wuppenau TG.
 
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1994
-1994
-1996
-1994
-1996
-1994
-1994
-
-1996
-1996
-
-1996
-
-1996
-
-1996
-
-1996
-1996
+25
 
 451.33
-
-Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -3305,6 +3323,9 @@ N° Localité
 Schartegg
 906 Unterloch/Grundlosen
 908 Ruchweid
+26
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -3399,6 +3420,11 @@ Ebnat-Kappel
 1994
 1996
 
+1996
+1996
+1996
+1994
+
 Révisions
 
 1996
@@ -3414,16 +3440,9 @@ Révisions
 1996
 1996
 
-1996
-1996
-1996
-1994
-
-25
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -3470,7 +3489,7 @@ Krummenau
 1996
 1994
 
-Krummenau64
+Krummenau67
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -3550,21 +3569,6 @@ Jenins
 1994
 1994
 
-Canton des Grisons
-438 Sältenüeb
-453 Cani
-456 Palus
-461 Hintersäss
-462 Vorder Cavell
-463 Hinter Cavell
-467 Chrüzböden (Alp Ortasee)
-470 Obersäss (Alp Ortasee)
-64
-
-26
-
-L’objet est situé dans les communes de Krummenau SG/Hundwil, Urnäsch AR.
-
 Révisions
 
 1996
@@ -3575,9 +3579,22 @@ Révisions
 
 1996
 
-451.33
+Canton des Grisons
+438 Sältenüeb
+453 Cani
+456 Palus
+461 Hintersäss
+462 Vorder Cavell
+463 Hinter Cavell
+467 Chrüzböden (Alp Ortasee)
+470 Obersäss (Alp Ortasee)
+67
 
-Ordonnance sur les bas-marais
+L’objet est situé dans les communes de Krummenau SG/Hundwil, Urnäsch AR.
+
+27
+
+451.33
 
 N° Localité
 
@@ -3626,6 +3643,9 @@ N° Localité
 949 Riet (Fadära)
 955 Stelsersee
 958 Fulried am Stelserberg
+28
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -3698,9 +3718,6 @@ Schiers
 1994
 1994
 1994
-
-Révisions
-
 1994
 1994
 1994
@@ -3726,9 +3743,12 @@ Révisions
 1994
 1994
 1994
-27
+
+Révisions
 
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -3776,11 +3796,7 @@ Plustorna
 1626 Lagh Doss
 1640 Bosch de San Remo
 1643 Oberalppass
-65
-
-28
-
-Protection de la nature et du paysage
+68
 
 Communes
 
@@ -3835,7 +3851,7 @@ Castrisch
 Sagogn, Schluein
 Mesocco
 Mesocco
-Tujetsch65
+Tujetsch68
 
 1994
 1994
@@ -3875,14 +3891,14 @@ Tujetsch65
 1994
 1998
 1996
-
-L’objet est situé dans les communes de Tujetsch GR/Andermatt UR.
 
 Révisions
 
-451.33
+L’objet est situé dans les communes de Tujetsch GR/Andermatt UR.
 
-Ordonnance sur les bas-marais
+29
+
+451.33
 
 N° Localité
 
@@ -3930,7 +3946,11 @@ N° Localité
 2151 Tgavretga
 2156 Passo del Maloja/
 Aira da la Palza
-66
+69
+
+30
+
+Protection de la nature et du paysage
 
 Communes
 
@@ -3947,7 +3967,7 @@ Trun
 Trun
 Obersaxen
 Medel (Lucmagn)
-Vrin66
+Vrin69
 Innerferrera
 Avers
 Avers
@@ -3978,61 +3998,59 @@ Bivio
 Bivio
 Stampa
 
+L’objet est situé dans les communes de Vrin GR/Aquila TI.
+
 Inscription
+
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1998
+1998
+1994
+1994
+1994
+1998
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1996
+1994
 
 Révisions
 
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-1998
-1994
-1994
-1994
-1998
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1996
-1994
-
-L’objet est situé dans les communes de Vrin GR/Aquila TI.
-
-29
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -4134,12 +4152,6 @@ Böttstein
 1994
 1994
 1994
-1994
-1994
-1994
-1994
-1994
-1994
 
 Leuggern
 Arni
@@ -4152,6 +4164,8 @@ Fischbach-Göslikon
 1994
 1994
 1994
+
+Révisions
 
 Canton d’Argovie
 5 Rüssmatten
@@ -4173,13 +4187,19 @@ Stausee
 2767 Tote Reuss
 2768 Rütermoos
 2769 Fischbacher Moos
-30
 
-Révisions
+1994
+1994
+1994
+1994
+1994
+1994
+
+31
 
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -4211,9 +4231,9 @@ Boniswil, Seengen
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau67
+Wuppenau70
 Aadorf
-Bichelsee68
+Bichelsee71
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -4242,7 +4262,7 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn69
+Oberneunforn72
 Egnach, Salmsach
 
 1994
@@ -4313,19 +4333,21 @@ Canton du Tessin
 351 Bolle di Cassina di Lago
 356 Bolle di Piana Selva
 357 Vél (Gribbio)
-67
-68
-69
+70
+71
+72
 
-1996
+32
 
 L’objet est situé dans les communes de Wuppenau TG/Bronschhofen SG.
 L’objet est situé dans les communes de Bichelsee TG/Turbenthal ZH.
 L’objet est situé dans les communes de Oberneunforn TG/Waltalingen ZH.
 
-31
+1996
 
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -4373,16 +4395,12 @@ N° Localité
 2555 Alpe di Quarnéi
 2654 Passo dell’Uomo
 2659 Cadagno di dentro
-70
-
-32
-
-Protection de la nature et du paysage
+73
 
 Communes
 
 Fusio
-Aquila70
+Aquila73
 Locarno
 Gudo
 Sementina
@@ -4425,8 +4443,6 @@ Calonico
 Malvaglia
 Quinto
 Quinto
-
-L’objet est situé dans les communes de Aquila TI/Vrin GR.
 
 Inscription
 
@@ -4482,9 +4498,13 @@ Révisions
 1996
 1996
 
+L’objet est situé dans les communes de Aquila TI/Vrin GR.
+
+33
+
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -4554,15 +4574,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin71
-Chevroux72
-Chevroux73
+Cudrefin74
+Chevroux75
+Chevroux76
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand74
+Yvonand77
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -4589,7 +4609,7 @@ Noville
 Noville
 Noville
 Noville
-La Rogivue75
+La Rogivue78
 
 1994
 1998
@@ -4616,11 +4636,13 @@ la Côte, sud-est
 1101 Pré Bernard
 1110 Grèves du lac
 
-71
-72
-73
 74
 75
+76
+77
+78
+
+34
 
 1998
 1994
@@ -4647,9 +4669,9 @@ L’objet est situé dans les communes de Chevroux VD/Forel FR.
 L’objet est situé dans les communes de Yvonand VD/Cheyres FR.
 L’objet est situé dans les communes de La Rogivue VD/Saint-Martin FR.
 
-33
-
 451.33
+
+Ordonnance sur les bas-marais
 
 N° Localité
 
@@ -4693,17 +4715,15 @@ Les Tésailles
 3690 Mouille de la Vraconnaz
 3691 Mouille des Creux
 
-76
-
-34
-
-Protection de la nature et du paysage
+79
 
 Communes
 
+Inscription
+
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont76
+Rougemont79
 Rougemont
 Rougemont
 Château-d’Oex, Rougemont
@@ -4721,32 +4741,7 @@ Ormont-Dessous,
 Château-d’Oex
 Château-d’Oex
 
-Inscription
-
 1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1998
-
-1996
-2001
-
-1994
-
-1998
 
 Château-d’Oex,
 Ormont-Dessous
@@ -4764,6 +4759,7 @@ Ormont-Dessus
 Château-d’Oex
 Château-d’Oex
 
+1998
 1998
 1994
 1994
@@ -4788,26 +4784,51 @@ Sainte-Croix
 1994
 1994
 
-L’objet est situé dans les communes de Rougemont VD/Charmey FR.
-
 Révisions
+
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1998
+
+1996
+2001
+
+1994
+
+1998
 
 2007
 
 1996
 
 1998
-1998
 
 1998
 1998
 
 1998
 1998
+
+L’objet est situé dans les communes de Rougemont VD/Charmey FR.
+
+35
 
 451.33
 
-Ordonnance sur les bas-marais
+Protection de la nature et du paysage
 
 N° Localité
 
@@ -4900,7 +4921,7 @@ La Chaux-de-Fonds
 La Brévine
 Les Verrières
 Les Ponts-de-Martel
-Marin-Epagnier77
+Marin-Epagnier80
 
 2007
 2007
@@ -4924,30 +4945,31 @@ Canton de Neuchâtel
 1471 La Sagnette/Les Tourbières
 1828 Le Bied des Ponts-de-Martel
 2294 Le Fanel
+Canton de Genève
+1470 Prés de Villette
+
+80
+
+36
+
+L’objet est situé dans les communes de Marin-Epagnier NE/Gampelen, Anet BE.
 
 2007
 
 1996/
 2007
 
-Canton de Genève
-1470 Prés de Villette
-
-77
-
-L’objet est situé dans les communes de Marin-Epagnier NE/Gampelen, Anet BE.
-
-35
-
 451.33
 
-Protection de la nature et du paysage
+Ordonnance sur les bas-marais
 
 N° Localité
 
 Communes
 
 Inscription
+
+Révisions
 
 Canton du Jura
 488 Tourbières de Chanteraine
@@ -4962,8 +4984,6 @@ Canton du Jura
 1309 Gros Bois Derrière
 1310 Le Droit
 3901 En Pratchie
-
-36
 
 Le Noirmont
 Damphreux
@@ -4991,34 +5011,40 @@ Damphreux
 1994
 2007
 
-Révisions
-
-Ordonnance sur les bas-marais
-
-451.33
-Annexe 278
-(art. 2)
-
-Description des bas-marais d’importance nationale
-
-78
-
-Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
-présent recueil (voir RO 1997 311, 1998 922, 2001 1891, 2004 1799, 2007 2585).
-Conformément à l’art. 2, al. 2, il peut être consulté à l’Office fédéral de l’environnement
-et auprès des cantons.
-
 37
 
 451.33
 
 Protection de la nature et du paysage
 
-Annexe 379
+Annexe 281
+(art. 2)
 
-79
+Description des bas-marais d’importance nationale
+
+81
 
 38
 
+Non publié au RO, le texte de cette annexe et de ses modifications ne figure pas dans le
+présent recueil (voir RO 1997 311, 1998 922, 2001 1891, 2004 1799, 2007 2585).
+Conformément à l’art. 2, al. 2, il peut être consulté à l’Office fédéral de l’environnement
+et auprès des cantons.
+
+Ordonnance sur les bas-marais
+
+451.33
+Annexe 382
+
+82
+
 Abrogée par le ch. II al. 3 de l’O du 25 fév. 2004, avec effet au 1er mai 2004
 (RO 2004 1799).
+
+39
+
+451.33
+
+40
+
+Protection de la nature et du paysage
