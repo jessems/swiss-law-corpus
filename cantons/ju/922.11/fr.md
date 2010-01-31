@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "922.11"
 title: "Loi sur la chasse et la protection de la faune sauvage"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48928/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/48930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9237"
 format: "pdf"
 ---
@@ -643,13 +643,18 @@ Art. 49 Le Gouvernement fixe les périodes, les jours et les heures de
 chasse. Il contingente le nombre d'animaux qu'il est permis de tirer.
 CHAPITRE IV : Surveillance de la chasse et de la faune sauvage
 
-Surveillance :
-compétence
+Organes de
+10)
+surveillance
 
 Art. 50 1 La surveillance de la chasse et de la faune sauvage est exercée
 par :
-a) les gardes;
-b) les gardes auxiliaires.
+a)
+les gardes;
+b)
+les gardes auxiliaires;
+c)10) le personnel administratif de l'Office de l'environnement
+responsables de la gestion de la chasse et de la faune sauvage.
 2
 
 La formation, l'assermentation, le perfectionnement des gardes et des
@@ -659,6 +664,11 @@ l'organisation de la surveillance, sont réglés par le Département.
 
 Les gardes auxiliaires travaillent à titre bénévole. Une indemnité leur est
 versée pour l'exécution de tâches spéciales ou pour couvrir leurs frais.
+
+11
+
+922.11
+
 4
 
 Les agents de la gendarmerie cantonale et des polices municipales, ainsi
@@ -666,10 +676,6 @@ que les gardes forestiers sont tenus sont tenus de prêter leur concours et
 de signaler toute infraction; ils sont informés et formés à cet effet. La
 participation des gardes-frontières à la surveillance est régie par la
 législation fédérale.
-11
-
-922.11
-
 Exercice de la
 surveillance
 
@@ -689,9 +695,10 @@ naturel.
 Poursuite des
 infractions
 
-Art. 52 1 Les gardes et les gardes auxiliaires ont qualité d'agents de la
-police judiciaire lorsqu'ils agissent dans le cadre de la législation sur la
-chasse.
+Art. 52 1 Les organes chargés de la surveillance, à l'exclusion des gardes
+auxiliaires, ont qualité d'agents de police judiciaire au sens des
+dispositions de procédure pénale lorsqu'ils agissent dans le cadre de la
+législation sur la chasse et la protection de la faune sauvage.10)
 2
 
 Pour la poursuite des infractions, ils appliquent les dispositions du Code
@@ -714,6 +721,11 @@ c) intercepter et fouiller les véhicules;
 d) en cas de flagrant délit, saisir le produit de l'infraction, les armes,
 véhicules et autres moyens de preuve, à charge pour eux d'en informer
 immédiatement l'autorité judiciaire.
+
+12
+
+922.11
+
 Légitimation
 
 Art. 53 Les gardes et les gardes auxiliaires doivent justifier leur qualité
@@ -725,10 +737,6 @@ distinctif
 
 Art. 54 Les gardes portent l'uniforme et les gardes auxiliaires un signe
 distinctif.
-
-12
-
-922.11
 
 Règlement de
 service
@@ -759,9 +767,10 @@ fonctionnaires et employés de la République et Canton du Jura6).
 Assistance
 judiciaire
 
-Art. 58 Lorsqu'un garde ou un garde auxiliaire est impliqué dans une
+Art. 5810) Lorsqu'il le juge opportun, le Gouvernement peut octroyer une
+assistance judiciaire à un garde ou à un garde auxiliaire impliqué dans une
 procédure pénale en raison d'un acte survenu dans l'exercice de ses
-fonctions, l'Etat lui garantit, en principe, l'assistance d'un avocat.
+fonctions.
 CHAPITRE V : Protection de la faune sauvage
 SECTION 1 : Protection des espèces
 
@@ -770,6 +779,15 @@ Sauvegarde et
 espèces
 
 Art. 59 La sauvegarde et l'équilibre des espèces sont assurés :
+a) par la protection des espèces rares et des biotopes qui leur sont
+favorables;
+b) par le maintien de prédateurs en proportion convenable;
+c) par un plan de tir établi en fonction de la capacité des espaces vitaux et
+exécuté au moyen d'une chasse appropriée.
+
+13
+
+922.11
 
 Diversité des
 espèces
@@ -777,21 +795,9 @@ espèces
 Art. 60 1 L'Etat prend les mesures nécessaires au développement
 harmonieux des diverses espèces, en tenant compte des conditions
 locales; il peut en particulier :
-
-a) par la protection des espèces rares et des biotopes qui leur sont
-favorables;
-b) par le maintien de prédateurs en proportion convenable;
-c) par un plan de tir établi en fonction de la capacité des espaces vitaux et
-exécuté au moyen d'une chasse appropriée.
-
 a) lutter contre les maladies de la faune sauvage;
 b) aménager des biotopes favorables;
 c) délimiter des refuges.
-
-13
-
-922.11
-
 2
 
 Lorsque les conditions naturelles n'assurent pas la conservation d'une
@@ -836,6 +842,11 @@ responsables des perturbations et d'autres tiers concernés.
 Les gardes, les gardes auxiliaires et les agents de la gendarmerie
 cantonale ou des polices municipales peuvent abattre un chien errant à la
 recherche ou à la poursuite du gibier s'il n'est pas possible de le capturer.
+
+14
+
+922.11
+
 SECTION 2 : Biotopes
 Biotopes
 
@@ -843,11 +854,6 @@ Art. 63 1 L'Etat prend des mesures pour le maintien de biotopes existants;
 il encourage la reconstitution ou la création de biotopes favorables aux
 diverses espèces concernées par la présente loi; à cet effet, il peut
 acquérir ou louer des biens-fonds.
-
-14
-
-922.11
-
 2
 
 Il s'assure que des mesures idoines soient prises dans le but de
@@ -892,9 +898,14 @@ Les mesures de prévention sont notamment :
 
 a) la pose de clôtures ou d'autres moyens reconnus;
 b) la pose de protection individuelle aux arbres et arbustes;
-c) l'utilisation, sous réserve d'autorisation, de produits
+15
+
+922.11
+c) l'utilisation, sous réserve d'autorisation, de
 compatibles avec l'environnement;
 d) l'acquisition d'animaux de garde (âne, chien, etc.).
+
+produits
 
 répulsifs
 
@@ -903,11 +914,6 @@ répulsifs
 L'Etat verse des contributions financières pour l'acquisition de tout ou
 partie du matériel de protection; le Gouvernement règle les conditions
 d'octroi.
-
-15
-
-922.11
-
 Indemnisation
 des dommages
 
@@ -954,6 +960,10 @@ gestion des animaux sauvages, leurs besoins et les mesures de protection
 nécessaires. Une attention particulière est portée à l'information des
 jeunes.
 
+16
+
+922.11
+
 Recherche
 
 Art. 69 1 Le Gouvernement encourage les études portant sur la gestion du
@@ -967,10 +977,6 @@ a) les études dont le coût est partiellement financé par la Confédération;
 b) les recherches ayant pour objectif de reconstituer des biotopes, de les
 aménager et de les repeupler avec des espèces indigènes en voie de
 disparition ou ayant disparu;
-
-16
-
-922.11
 c) les recherches entreprises aux fins de prévenir les dommages causés
 par la faune sauvage.
 Fonds de
@@ -1008,6 +1014,10 @@ auxiliaire, l'a menacé ou a porté atteinte à son intégrité corporelle;
 e) a contrevenu aux prescriptions des articles 35 à 47 et 61;
 f) a traqué, ébloui ou recherché du gibier au moyen de phares ou de
 projecteurs;
+
+17
+
+922.11
 g) a pris une part active à la chasse en qualité de traqueur ou de rabatteur
 sans être titulaire du permis de chasse ou d'une autorisation
 particulière ;
@@ -1020,10 +1030,6 @@ La tentative et la complicité sont punissables.
 3
 
 Les articles 17 et 18 de la loi fédérale1) sur la chasse sont réservés.
-
-17
-
-922.11
 
 Confiscation,
 dévolution à
@@ -1064,33 +1070,37 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Vincent Theurillat
 Le vice-chancelier : Jean-Claude Montavon
 
-Les articles 4, lettre a, 5, 6, alinéa 1, et 62 ont été approuvés par le Département
-fédéral de l'environnement, des transports, de l'énergie et de la communication le
-13 juin 2003
-
 18
 
 922.11
 
+Les articles 4, lettre a, 5, 6, alinéa 1, et 62 ont été approuvés par le Département
+fédéral de l'environnement, des transports, de l'énergie et de la communication le
+13 juin 2003
+
 1)
-2)
-3)
-4)
-5)
-6
-7)
-8)
-9)
 
 RS 922.0
 RS 922.01
+3)
 RSJU 101
+4)
 RSJU 175.1
+5)
 RSJU 321.1
+6
 RSJU 173.11
+7)
 RS 311.0
+8)
 1er mars 2003
+9)
 Nouvelle teneur selon le ch. XXVlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+10)
+Nouvelle teneur selon l'article 60, alinéa 1, de la loi du 28 octobre 2009 sur la pêche,
+en vigueur depuis le 1er février 2010 (RSJU 923.11)
+
+2)
 
 19
