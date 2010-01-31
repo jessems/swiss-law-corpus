@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/128253/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/128268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -173,14 +173,16 @@ geführt.
 3 Das Einreichen einer schriftlichen Stellungnahme bleibt auch im Falle einer konferenziellen Anhörung
 
 möglich.
-Art. 11
+Art. 11 [Fassung vom 2. 12. 2009]
 Auswertung
 1 Die zuständige Direktion oder die Staatskanzlei wertet die Stellungnahmen aus, erstellt einen
 
-Auswertungsbericht und bereinigt die Vorlage.
-2 Der Vortrag an den Regierungsrat enthält in geeigneter Form das Ergebnis des
+Auswertungsbericht und bereinigt die Vorlage. Die Stellungnahmen der Direktionen und der Staatskanzlei
+werden separat ausgewertet.
+2 Der Vortrag enthält in geeigneter Form das Ergebnis des Vernehmlassungsverfahrens und zeigt die
 
-Vernehmlassungsverfahrens und zeigt die Hauptpunkte auf, die bestritten werden.
+Hauptpunkte auf, die bestritten werden. Die Stellungnahmen der Direktionen und der Staatskanzlei werden
+nicht erwähnt.
 2.1.3 Information der Öffentlichkeit
 Art. 12
 Veröffentlichung
@@ -223,17 +225,17 @@ Unterlagen elektronisch zur Verfügung. [Fassung vom 17. 5. 2006]
 
 Art. 15
 Öffentlichkeitsprinzip
+
 1 Die Vernehmlassungsunterlagen, die Stellungnahmen, die Protokolle konferenzieller Anhörungen sowie
 
 der Auswertungsbericht sind öffentlich zugänglich. [Fassung vom 17. 5. 2006]
-
 2 Die Veröffentlichung der Vernehmlassungsunterlagen unmittelbar nach dem Beschluss des
 
 Regierungsrates über die Einleitung obliegt der Staatskanzlei. [Fassung vom 17. 5. 2006]
 3 Die Direktionen oder die Staatskanzlei entscheiden über eine allfällige Veröffentlichung der
 
-Stellungnahmen, der Protokolle konferenzieller Anhörungen sowie des Auswertungsberichts. [Eingefügt am
-17. 5. 2006]
+Stellungnahmen, der Protokolle konferenzieller Anhörungen sowie des Auswertungsberichts. Die
+Stellungnahmen der Direktionen und der Staatskanzlei sind vertraulich. [Fassung vom 2. 12. 2009]
 4 Bei wichtigen Vorlagen informiert das Amt für Kommunikation [Fassung vom 2. 7. 2008] über das
 
 Ergebnis des Vernehmlassungsverfahrens. [Eingefügt am 17. 5. 2006; entspricht dem bisherigen Absatz 2]
@@ -319,9 +321,9 @@ auf Aufnahme in diese Listen.
 Art. 17a [Eingefügt am 17. 5. 2006]
 Übrige Teilnehmer
 Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel 16 gehören, können
+
 ebenfalls eine schriftliche Stellungnahme einreichen.
 Art. 17b [Eingefügt am 17. 5. 2006]
-
 Behandlung der Stellungnahmen
 1 Die Stellungnahmen werden zur Kenntnis genommen, gewichtet und ausgewertet.
 2 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf Antwort oder zusätzliche
@@ -385,6 +387,7 @@ in besonderen Fällen vor dem Beschluss über die Einleitung eines Vernehmlassun
 der Staatskanzlei an den Regierungsrat, unabhängig von einer Konsultation im Vorverfahren.
 Art. 23 [Fassung vom 17. 5. 2006]
 Form
+
 1 Das Mitberichtsverfahren wird grundsätzlich schriftlich durchgeführt.
 2 Für Erlasse kann das Mitberichtsverfahren in Papierform oder in elektronischer Form durchgeführt
 
@@ -404,10 +407,15 @@ b
 
 wenn im Vorverfahren die Direktionen und die Staatskanzlei bereits begrüsst worden sind.
 
-Art. 25
+Art. 25 [Fassung vom 2. 12. 2009]
 Ergebnis
-Der Vortrag an den Regierungsrat enthält das Ergebnis des Mitberichtsverfahrens. Er zeigt Änderungen
-der Vorlage aufgrund des Mitberichtsverfahrens und abweichende Meinungen auf.
+Der Regierungsrat ist in einem Begleitschreiben zur Traktandierung der Vorlage über das Ergebnis des
+Mitberichtsverfahrens zu unterrichten. Es sind ihm die Änderungen der Vorlage aufgrund des
+Mitberichtsverfahrens sowie abweichende Meinungen aufzuzeigen.
+Art. 25a [Eingefügt am 2. 12. 2009]
+Vertraulichkeit
+Stellungnahmen der einzelnen Mitglieder des Regierungsrates, der Direktionen und der Staatskanzlei im
+Mitberichtsverfahren sowie Informationen über das Ergebnis des Mitberichtsverfahrens sind vertraulich.
 4. Vorlagen des Bundes
 Art. 26
 1 Unter Vorbehalt [Fassung vom 17. 5. 2006] der Mitwirkungsrechte der Bevölkerung und des Grossen
@@ -423,8 +431,8 @@ Dritten zu. [Fassung vom 17. 5. 2006]
 4a. Archivierung [Eingefügt am 17. 5. 2006]
 Art. 26a [Eingefügt am 17. 5. 2006]
 Die im Zusammenhang mit einem Vernehmlassungs- oder Mitberichtsverfahren anfallenden Unterlagen
-sind nach den Bestimmungen der Verordnung vom 24. Juni 1992 [BSG 421.21] über das Staatsarchiv des
-Kantons Bern in Papierform zu archivieren.
+sind nach den Bestimmungen der Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern
+[Aufgehoben durch V vom 4. 11. 2009 über die Archivierung, BSG 108.111] in Papierform zu archivieren.
 5. Schlussbestimmungen
 Art. 27
 Änderung eines Erlasses
@@ -436,6 +444,7 @@ Die Verordnung vom 24. Februar 1993 über das Vernehmlassungsverfahren (VvV) wir
 Art. 29
 Inkrafttreten
 Diese Verordnung tritt am 1. August 1996 in Kraft.
+
 Bern, 26. Juni 1996
 Im Namen des Regierungsrates,
 Der Präsident: Lauri
@@ -444,7 +453,6 @@ Anhang zur Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren [A
 17. 5. 2006]
 
 Anhang
-
 26.6.1996 V
 BAG 96–49, in Kraft am 1. 8. 1996
 Änderungen
@@ -456,3 +464,5 @@ BAG 06–63, in Kraft am 1. 8. 2006
 Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 25.2.2009 V
 BAG 09–29, in Kraft am 1. 5. 2009
+2.12.2009 V
+BAG 10–1, in Kraft am 1. 2. 2010
