@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.41"
 title: "Arrêté relatif à la lutte contre la fièvre catarrhale ovine (FCO)"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63628/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/63630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12140"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Arrêté
 relatif à la lutte contre la fièvre catarrhale ovine (FCO)
+
+Etat au
+er
+1 février 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les épizooties (LFE), du 1er juillet 19661);
@@ -50,8 +54,8 @@ vaccinations.
 
 Rétribution
 
-Art. 4 1En dérogation à l'arrêté fixant le tarif des indemnités versées aux
-vétérinaires requis pour la lutte contre les épizooties, du 15 décembre 20084),
+Art. 4 4)1En dérogation à l'arrêté fixant le tarif des indemnités versées aux
+vétérinaires requis pour la lutte contre les épizooties, du 15 décembre 20085),
 les vétérinaires effectuant les vaccinations sont rémunérés comme suit:
 
 2
@@ -59,13 +63,17 @@ les vétérinaires effectuant les vaccinations sont rémunérés comme suit:
 Les vétérinaires peuvent déléguer cette tâche à des tiers aux conditions fixées
 par le vétérinaire cantonal.
 
-– indemnité de base par exploitation ..................................................
-– indemnité pour le travail administratif, par exploitation ....................
-– indemnité de vaccination, selon le temps consacré:
-indemnité horaire .............................................................................
+– indemnité de base par exploitation .................................................
 
 32.–
-30.–
+
+– indemnité pour le travail administratif, par exploitation ....................
+
+50.–
+
+– indemnité de vaccination, selon le temps consacré:
+indemnité horaire ............................................................................
+
 155.–
 
 2
@@ -74,11 +82,11 @@ Les tarifs fixés à l’alinéa 1 s’entendent toutes taxes comprises.
 
 Financement
 
-Art. 5 1Les frais des campagnes de vaccination obligatoire sont couverts
+Art. 5 6)1Les frais des campagnes de vaccination obligatoire sont couverts
 comme suit:
-– l’Etat prend à sa charge les indemnités de base par exploitation et les
-indemnités pour le travail administratif;
-FO 2009 No 2
+o
+
+FO 2009 N 2
 1)
 RS 916.40
 2)
@@ -86,16 +94,24 @@ RS 916.401
 3)
 RSN 916.421
 4)
+er
+Teneur selon A du 3 février 2010 (FO 2010 N° 5) avec effet rétroactif au 1 février 2010
+5)
 RSN 916.421.32
+6)
+er
+Teneur selon A du 3 février 2010 (FO 2010 N° 5) avec effet rétroactif au 1 février 2010
 
 1
 
 916.421.41
-– l’Etat facture les frais de vaccination aux détenteurs d’animaux vaccinés,
-dont font partie les responsables d'estivage, en fonction du temps consacré
-à la vaccination par le vétérinaire. Pour les détenteurs bénéficiant de
-paiements directs agricoles, l’encaissement est effectué en déduction du
-montant des paiements directs qui leur est versé.
+– l’Etat prend à sa charge les indemnités de base par exploitation et la moitié
+des indemnités pour le travail administratif;
+– les frais de vaccination mis à la charge des détenteurs d'animaux en
+fonction du temps consacré à la vaccination par le vétérinaire et la moitié
+des indemnités pour le travail administratif des vétérinaires sont intégrés
+aux frais externes de la prophylaxie et de la lutte contre les épizooties et
+encaissés conformément aux dispositions du règlement précité.
 2
 
 L’ensemble des coûts de vaccination, à l’exception des doses vaccinales, est
@@ -104,7 +120,7 @@ au sens du droit fédéral.
 Abrogation
 
 Art. 6 L'arrêté relatif à la lutte contre la fièvre catarrhale ovine (FCO), du 26
-mai 20085), est abrogé.
+mai 20087), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -120,8 +136,10 @@ Le présent arrêté entre en vigueur le 1er février 2009.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+7)
 
 2
 
-FO 2008 No 28
+o
+
+FO 2008 N 28
