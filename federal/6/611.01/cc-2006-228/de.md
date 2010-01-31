@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Finanzhaushaltverordnung vom 5. April 2006 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20090101-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 5. April 2006 (Stand am 1. Januar 2009)
+vom 5. April 2006 (Stand am 1. Februar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 7. Oktober 20051 über den eidgenössischen
@@ -38,7 +38,7 @@ Gesetz und Verordnung nichts anderes bestimmen.
 2 Die Sonderstellung der Bundesversammlung, der eidgenössischen Gerichte und der
 
 Eidgenössischen Finanzkontrolle (Finanzkontrolle) nach Artikel 142 Absätze 2 und 3
-des Parlamentsgesetzes (ParlG) vom 13. Dezember 20022 bleibt vorbehalten.
+des Parlamentsgesetzes vom 13. Dezember 20022 (ParlG) bleibt vorbehalten.
 Art. 2
 
 Sonderrechnungen
@@ -142,14 +142,11 @@ Inhalt und Gliederung der Finanzpläne
 1 Die Finanzpläne umfassen insbesondere die voraussichtlichen finanziellen Aus-
 
 wirkungen:
-a.
 
 4
 5
 
 2
-
-der rechtskräftigen Erlasse, Finanzbeschlüsse und Zusicherungen;
 
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
@@ -159,6 +156,10 @@ Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 611.01
 
 Verordnung
+
+a.
+
+der rechtskräftigen Erlasse, Finanzbeschlüsse und Zusicherungen;
 
 b.
 
@@ -328,8 +329,8 @@ a.
 
 wenn die Gesamtkosten im Einzelfall weniger als 10 Millionen Franken
 betragen:
-1. für die längerfristige Miete von Liegenschaften;
-2. für die Beschaffung von Sachgütern ausserhalb des Bau- und Liegenschaftsbereichs;
+1. für die längerfristige Miete von Liegenschaften,
+2. für die Beschaffung von Sachgütern ausserhalb des Bau- und Liegenschaftsbereichs,
 3. für die Beschaffung von Dienstleistungen;
 
 b.
@@ -349,8 +350,7 @@ Sie enthalten eine sorgfältige Schätzung des Verpflichtungsbedarfs.
 
 b.
 
-Sie legen bei erheblichen ausgewiesenen Unsicherheitsfaktoren dar, mit
-welchen Korrektur- und Steuerungsmassnahmen sich abzeichnendem Mehrbedarf zu begegnen wäre.
+Sie legen bei erheblichen ausgewiesenen Unsicherheitsfaktoren dar, mit welchen Korrektur- und Steuerungsmassnahmen sich abzeichnendem Mehrbedarf zu begegnen wäre.
 
 c.
 
@@ -437,9 +437,9 @@ Zusatzkredite
 
 beantragen, soweit sie nicht durch die Teuerung oder Wechselkursschwankungen
 bedingt sind.
-2 Sie werden in der Regel nach dem gleichen Verfahren wie der ursprüngliche
+2 Sie werden in der Regel nach dem gleichen Verfahren wie der ursprüngliche Ver-
 
-Verpflichtungskredit bewilligt.
+pflichtungskredit bewilligt.
 Art. 17
 
 Dringlichkeit
@@ -621,7 +621,7 @@ die in Kraft stehen, wenn der Bundesrat den Entwurf zum Voranschlag verabschiede
 2 Kredite für Aufwände oder Investitionsausgaben, denen bei der Aufstellung des
 
 Voranschlags die Rechtsgrundlage fehlt, sind in der Botschaft zum Voranschlag in
-einer besondern Aufstellung als gesperrt auszuweisen.
+einer besonderen Aufstellung als gesperrt auszuweisen.
 Art. 24
 
 Nachtragskredite
@@ -632,7 +632,8 @@ Nachtragskredite
 in der Sommersession (Nachtrag I) oder in der Wintersession (Nachtrag II).
 2 Dringliche Aufwände und Investitionsausgaben werden vom Bundesrat mit Zu-
 
-stimmung der Finanzdelegation bewilligt (gewöhnlicher Vorschuss). Ausnahmsweise und bei besonderer Dringlichkeit kann der Bundesrat allein entscheiden (dringlicher Vorschuss).
+stimmung der Finanzdelegation bewilligt (gewöhnlicher Vorschuss). Ausnahmsweise und bei besonderer Dringlichkeit kann der Bundesrat allein entscheiden
+(dringlicher Vorschuss).
 Art. 25
 
 Dringlichkeit
@@ -684,7 +685,7 @@ reichender Voranschlagskredit zur Verfügung, so beantragt die Verwaltungseinhei
 unverzüglich einen Nachtragskredit, eine Kreditübertragung oder eine Kreditüberschreitung.
 2 Im Begehren sind der Kreditbedarf eingehend zu begründen und die wichtigsten
 
-Berechnungsgrundlagen (Preis, Menge, Wechselkurs usw.) darzulegen. Es ist nachzuweisen, warum
+Berechnungsgrundlagen (Preis, Menge, Wechselkurs usw.) darzulegen. Es ist nachzuweisen, warum:
 a.
 
 der Aufwand oder die Investitionsausgabe nicht rechtzeitig vorausgesehen
@@ -731,13 +732,13 @@ c.
 Rechtzeitigkeit: Die Buchhaltung ist aktuell zu halten und der Geldverkehr
 tagesaktuell zu erfassen. Die Vorgänge sind chronologisch festzuhalten.
 
-d.
-
-Nachprüfbarkeit: Die Vorgänge sind klar und verständlich zu erfassen. Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
-
 611.01
 
 Verordnung
+
+d.
+
+Nachprüfbarkeit: Die Vorgänge sind klar und verständlich zu erfassen. Korrekturen sind zu kennzeichnen und Buchungen durch Belege nachzuweisen.
 
 2 Die Grundsätze für die Rechnungslegung (Art. 54) gelten sinngemäss.
 
@@ -978,7 +979,8 @@ und Bilanz und stellen ihn der Finanzverwaltung und der Finanzkontrolle zu.
 
 Vorsteher oder die Vorsteherin des Eidgenössischen Finanzdepartementes
 (Finanzdepartement) und der Direktor oder die Direktorin der Finanzverwaltung
-bestätigen der Finanzkontrolle, dass die Jahresrechnung des Bundes nach den gesetzlichen Vorschriften erstellt und abgeschlossen wurde und dass sie die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend darstellt.
+bestätigen der Finanzkontrolle, dass die Jahresrechnung des Bundes nach den gesetzlichen Vorschriften erstellt und abgeschlossen wurde und dass sie die Vermögens-, die Finanz- und die Ertragslage den tatsächlichen Verhältnissen entsprechend
+darstellt.
 
 4. Abschnitt: Kostentransparenz
 Art. 40
@@ -1183,8 +1185,7 @@ die vertragliche Übernahme der Haftung für Schäden Dritter;
 
 c.
 
-die freiwillige Ersatzleistung für Sachschäden, die Bundesbedienstete im
-Zusammenhang mit ihrer dienstlichen Tätigkeit erleiden;
+die freiwillige Ersatzleistung für Sachschäden, die Bundesbedienstete im Zusammenhang mit ihrer dienstlichen Tätigkeit erleiden;
 
 d.
 
@@ -1921,11 +1922,15 @@ Passiven
 
 2
 
-Sach- und Betriebsaufwand
+33
+
+32
 
 31
 
-33
+30
+
+3
 
 41
 
@@ -1939,15 +1944,11 @@ Abschreibungen
 
 Rüstungsaufwand 42
 
+Sach- und Betriebsaufwand
+
 Personalaufwand
 
-30
-
-32
-
 Aufwand
-
-3
 
 Verschiedener
 Ertrag
@@ -1966,14 +1967,14 @@ Erfolgsrechnung
 Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
 
 201 Kurzfristige Finanzverbindlichkeiten
-Kurzfristige Finanz- 204 Passive Rechnungsanlagen
-abgrenzung
+Kurzfristige Finanz- 204 Passive Rechnungsabgrenzung
+anlagen
 Aktive Rechnungs- 205 Kurzfristige Rückabgrenzung
 stellungen
 Langfristige Finanz- 206 Langfristige Finanzanlagen
 verbindlichkeiten
-Forderungen gegen- 208 Langfristige Rücküber zweckgebundestellungen
-nen Fonds im Fremdkapital
+Forderungen gegen- 208 Langfristige Rückstellungen
+über zweckgebundenen Fonds im Fremdkapital
 209 Verbindlichkeiten
 gegenüber zweckgebundenen Fonds
 im Fremdkapital
@@ -2011,8 +2012,6 @@ Anlagen
 Sachanlagen und
 Vorräte
 
-Investitionsausgaben
-
 65
 
 64
@@ -2021,7 +2020,8 @@ Investitionsausgaben
 
 60
 
-6
+Investitionsausga- 6
+ben
 
 Veräusserung von
 Beteiligungen
@@ -2045,18 +2045,12 @@ Anhang 127
 
 611.01
 
-29
-
-2
-
-Bilanz
-
 Eigenkapital
 
 Passiven
-Finanzaufwand
-
 34
+
+3
 
 29
 
@@ -2068,12 +2062,39 @@ Finanzaufwand
 299 Bilanzüberschuss/
 38
 -fehlbetrag
+
+290 Zweckgebundene
+Fonds im Eigenkapital
+141 Vorräte
+291 Spezialfonds
+35
+142 Immaterielle Anlagen 292 Reserven aus Globalbudget
+
+140 Sachanlagen
+
+Verwaltungsvermö- 29
+gen
+
+14
+
+2
+
+Aktiven
+
+Bilanz
+
+1
+
+Verordnung
+
 Ausserordentlicher Aufwand
 
 Einlagen in
 zweckgebundene
 Fonds im Fremdkapital
 Transferaufwand
+
+Finanzaufwand
 
 Aufwand
 
@@ -2101,30 +2122,8 @@ Finanzertrag
 Ertrag
 
 Erfolgsrechnung
-3
-
-290 Zweckgebundene
-Fonds im Eigenkapital
-141 Vorräte
-291 Spezialfonds
-35
-142 Immaterielle Anlagen 292 Reserven aus Globalbudget
-
-Verwaltungsvermögen
-
-14
-
-140 Sachanlagen
-
-Aktiven
-
-1
-
-Verordnung
 
 66
-
-6
 
 Übertrag an
 Bilanz
@@ -2136,7 +2135,8 @@ Investitionsausgaben
 
 Investitionsbeiträge
 
-Investitionsausgaben
+Investitionsausga- 6
+ben
 
 Übertrag an
 Bilanz
@@ -2236,8 +2236,7 @@ nach dem Grundsatz der Periodengerechtigkeit (Accrual Accounting).
 
 30
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455, 2009 855).
+Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 445).
 
 611.01
 
@@ -2278,9 +2277,13 @@ Leistungen zugunsten der Arbeitnehmenden.
 
 25
 
-Die Vorsorgeverpflichtungen
-werden im Anhang unter den
-Eventualverbindlichkeiten ausgewiesen (Verzicht auf eine Bilanzierung).
+Die Verpflichtungen für Vorsorgeleistungen sowie für andere
+langfristig fällige Leistungen für
+Arbeitnehmende werden im
+Anhang der Jahresrechnung unter
+den Eventualverbindlichkeiten
+ausgewiesen (Verzicht auf eine
+Bilanzierung).
 
 Ergänzende Standards Bundesrechnung
 Gegenstand
@@ -2289,8 +2292,8 @@ Standard
 
 Bewertung der Finanzinstrumente im Allgemeinen
 
-Richtlinien der Eidgenös25. März 2004
-sischen Bankenkommission29
+25. März 2004
+Richtlinien der Eidgenössischen Bankenkommission29
 zu den Rechnungslegungsvorschriften der Art. 23–27
 BankV vom 14. Dezember
 1994 (RRV-EBK)
@@ -2348,7 +2351,19 @@ Accounting).
 1.2
 
 Das Entgelt des Bundes für die
-Erhebung des EU-Steuerrückbehalts wird nach dem CashPrinzip verbucht.
+Erhebung des EU-Steuerrückbehalts wird nach dem Cash-Prinzip
+verbucht.
+
+3
+
+Bilanzierungs- und Bewertungsmethoden
+
+3
+
+Die Equity-Werte (anteiliges Eigenkapital) der namhaften Beteiligungen basieren auf den Einzelabschlüssen gemäss den jeweiligen
+Rechnungslegungsstandards. Bei
+der Konsolidierung nach der
+Equity-Methode findet keine Umbewertung gemäss den Recnungslegungsgrundsätzen der Konsolidierten Rechnung Bund statt.
 
 6
 
@@ -2356,18 +2371,42 @@ Der Konsolidierungskreis ist nach 6
 dem Beherrschungskriterium zu
 definieren.
 
-Der Konsolidierungskreis richtet
-sich nach Artikel 55 FHG.
+Die Definition der nach der
+Methode der Vollkonsolidierung
+berücksichtigten Einheiten richtet
+sich nach Artikel 55 FHG. Namhafte Beteiligungen, an denen der
+Bund eine Kapitalmehrheit hält,
+werden nach der Equity-Methode
+(anteiliges Eigenkapital) in die
+Konsolidierung einbezogen.
 
 15
 
 Finanzinstrumente: Offenlegung
 und Darstellung.
 
-15
-
 Nettodarstellung: Agio und Disagio werden bei der Fremdfinanzierung miteinander verrechnet und
 als Aufwand oder Aufwandminderung verbucht.
+
+30
+
+32
+
+15
+
+Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 445).
+
+611.01
+
+Verordnung
+
+Nr.
+
+IPSAS
+
+Nr.
+
+Abweichung
 
 17
 
@@ -2391,25 +2430,6 @@ Verpflichtungen ausgewiesen.
 Verzicht des Ausweises der
 Bilanzwerte.
 
-30
-
-32
-
-Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455, 2009 855).
-
-611.01
-
-Verordnung
-
-Nr.
-
-IPSAS
-
-Nr.
-
-Abweichung
-
 23
 
 Erträge aus Transaktionen ohne
@@ -2428,9 +2448,19 @@ Leistungen zugunsten der Arbeitnehmenden.
 
 25
 
-Die Vorsorgeverpflichtungen
-werden im Anhang unter den
-Eventualverbindlichkeiten ausgewiesen (Verzicht auf eine Bilanzierung).
+Die Verpflichtungen der vollkonsolidierten Einheiten für Vorsorgeleistungen sowie für andere
+langfristig fällige Leistungen für
+Arbeitnehmende werden im
+Anhang der Jahresrechnung unter
+den Eventualverbindlichkeiten
+ausgewiesen (Verzicht auf eine
+Bilanzierung).
+
+33
+
+611.01
+
+Finanzhaushalt
 
 Ergänzende Standards Konsolidierte Rechnung Bund
 Gegenstand
@@ -2470,14 +2500,8 @@ Standards (IAS) 38, Immaterielle Vermögenswerte
 
 31
 
-Stand
+34
 
 Heute: Eidgenössische Finanzmarktaufsicht.
 
-33
-
-611.01
-
-34
-
-Finanzhaushalt
+Stand
