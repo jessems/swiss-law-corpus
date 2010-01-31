@@ -3,19 +3,18 @@ jurisdiction: "SZ"
 number: "781.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "1988-09-01"
-source: "https://www.lexfind.ch/tolv/85525/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/85527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17391"
 format: "pdf"
 ---
 
 781.100
 Gesetz über die Förderung des öffentlichen Verkehrs
-(Vom 26. November 1987)
 
 1
 
-2
+(Vom 26. November 1987) 2
 
 Der Kantonsrat des Kantons Schwyz,
 nach Einsicht einer Vorlage des Regierungsrates,
@@ -26,12 +25,10 @@ I. Grundsätze
 
 Zweck
 
-1
-
 Dieses Gesetz regelt die Förderung des regionalen öffentlichen Verkehrs.
 Es soll ein auf die Bedürfnisse der Bevölkerung ausgerichtetes Grundangebot
 des öffentlichen Verkehrs gestaltet werden.
-
+1
 2
 
 §2
@@ -39,17 +36,16 @@ des öffentlichen Verkehrs gestaltet werden.
 Grundangebot
 
 Das Grundangebot des öffentlichen Verkehrs gewährleistet eine auf die Verteilung und Dichte der Wohn-, Arbeits- und Ausbildungsplätze ausgerichtete Erschliessung und Bedienung aller Gemeinden.
-§3
+§33
 
 Kostentragung
 
 1
-
 Kanton, Bezirke und Gemeinden tragen gemeinsam die Kosten der Förderungsmassnahmen für das Grundangebot des öffentlichen Verkehrs.
 2
-Die Gemeinden können zusätzlich zum Grundangebot den öffentlichen Verkehr
-fördern und dafür die Kosten übernehmen. Sie tragen namentlich die Kosten der
-Förderungsmassnahmen für den lokalen öffentlichen Verkehr.
+Die Bezirke und Gemeinden können zusätzlich zum Grundangebot den öffentlichen Verkehr fördern und dafür die Kosten übernehmen. Sie tragen namentlich
+die Kosten der Förderungsmassnahmen für den lokalen öffentlichen Verkehr.
+
 §4
 
 Förderungsmassnahmen
@@ -57,42 +53,44 @@ Förderungsmassnahmen
 Kanton, Bezirke und Gemeinden können sich an Transportunternehmungen des
 öffentlichen Verkehrs beteiligen und ihnen Investitions- und Betriebsbeiträge
 ausrichten.
-
 II. Investitionen
-§5
+§54
 
-Beiträge gemäss Eisenbahngesetz
+Beiträge mit Bundeshilfe
 
 Der Kanton übernimmt den auf ihn entfallenden Anteil an der Investitionshilfe
 des Bundes an öffentliche Transportunternehmungen nach den Bestimmungen
-des eidgenössischen Eisenbahngesetzes.
-SRSZ 31.1.2000
+des eidgenössischen Eisenbahngesetzes5 und des Behindertengleichstellungsgesetzes.6
+SRSZ 1.2.2010
 
 1
 
 781.100
-§6
+§67
 
-Beiträge an Erweiterungsmassnahmen
+Beiträge ohne Bundeshilfe
 
-1
-
-Der Kanton kann an Bauten, Anlagen, Verkehrseinrichtungen und die Beschaffung von Fahrzeugen von Transportunternehmungen des regionalen öffentlichen
-Verkehrs Investitionsbeiträge ausrichten, sofern damit eine erhebliche Erweiterung des Verkehrssystems oder der Verkehrsbedienung bewirkt wird.
+Der Kanton kann einer Transportunternehmung des regionalen öffentlichen
+Verkehrs auch ohne Bundeshilfe gemäss Eisenbahngesetz Investitionsbeiträge
+leisten oder Investitionsdarlehen gewähren, wenn die vorgesehene Investition der
+Transportunternehmung für den Kanton oder die Region von erheblicher Bedeutung ist. Er kann Beiträge von Leistungen der direkt interessierten Gemeinden
+und Bezirke abhängig machen.
 2
 Im übrigen sind Investitionen für den öffentlichen Verkehr grundsätzlich Aufgabe der Transportunternehmungen. Sie werden über die Betriebsrechnung
 amortisiert.
+1
+
 §7
 
 Flankierende Massnahmen
 
 1
-
-Die Gemeinden sorgen für die gute Erreichbarkeit der Bahnhöfe und Haltestellen. Sie können sich an der Erschliessung von Gewerbe- und Industriezonen
-mit Anschlussgeleisen und an Parkierungsanlagen für Benützer der öffentlichen
+Die Gemeinden sorgen für die gute Erreichbarkeit der Bahnhöfe und Haltestellen. Sie können sich an der Erschliessung von Gewerbe- und Industriezonen mit
+Anschlussgeleisen und an Parkierungsanlagen für Benützer der öffentlichen
 Verkehrsmittel beteiligen.
 2
 Der Bau von Bushaltestellen geht zulasten der Strasseneigentümer.
+
 III. Betrieb
 §8
 
@@ -107,13 +105,13 @@ b) die anrechenbaren Kosten von Verkehrs- und Tarifverbünden.
 Beteiligung der Bezirke und Gemeinden
 
 1
-
 Die Gemeinden beteiligen sich zur Hälfte an den Betriebsbeiträgen des Kantons nach § 8 Buchstabe a. Die Beiträge nach § 8 Buchstabe b werden zur
 Hälfte den an den Massnahmen direkt interessierten Gemeinden überbunden.
 2
 Die Bezirke übernehmen die auf ihre Gemeinden entfallenden Beitragstreffnisse zur Hälfte.
+
 IV. Verfahren
-§ 10
+§ 10 8
 
 Kantonsrat
 
@@ -121,13 +119,15 @@ Der Kantonsrat ist zuständig für:
 a) die Genehmigung des Grundangebotes des regionalen öffentlichen Verkehrs
 nach § 2; das Grundangebot ist regelmässig auf seine Eigenwirtschaftlichkeit
 zu überprüfen.
-b) die abschliessende Gewährung der Investitionshilfe nach § 5;
-c) die Gewährung von Investitionsbeiträgen nach § 6 unter Vorbehalt des Finanzreferendums;
-d) die Einräumung der Voranschlagskredite für die Betriebsbeiträge nach § 8.
 2
 
 781.100
-§ 11
+b) die abschliessende Gewährung der Investitionshilfe nach § 5;
+c) die abschliessende Gewährung von Investitionsbeiträgen oder -darlehen nach
+§ 6 bis zwei Millionen Franken; Investitionsbeiträge von über zwei Millionen
+Franken unterstehen dem fakultativen Referendum;
+d) die Einräumung der Voranschlagskredite für die Betriebsbeiträge nach § 8.
+§ 11 9
 
 Regierungsrat
 
@@ -136,8 +136,9 @@ a) die Vorlage des Grundangebotes des regionalen öffentlichen Verkehrs nach
 § 2 nach Anhören der Bezirke und Gemeinden;
 b) den Abschluss von Vereinbarungen über die Investitionshilfe nach § 5 und
 über Investitionsbeiträge nach § 6;
-c) die Zusicherung von Betriebsbeiträgen nach § 8 und die Regelung der erforderlichen Bedingungen und Auflagen;
-d) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die zu 20
+c) den Entscheid über die Kostenbeteiligung des Kantons nach § 6 Abs. 1;
+d) die Zusicherung von Betriebsbeiträgen nach § 8 und die Regelung der erforderlichen Bedingungen und Auflagen;
+e) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die zu 20
 Prozent nach dem Steuerertrag pro Kopf und Einheit und zu 80 Prozent
 nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke
 mit ihrem Anteil der Gemeindetreffnisse.
@@ -153,32 +154,50 @@ V. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des
-3
-öffentlichen Verkehrs vom 1. Juli 1976 aufgehoben.
+öffentlichen Verkehrs vom 1. Juli 1976 10 aufgehoben.
 § 14
 
 Vollzug
 
-1
-
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeit4
-punkt des Inkrafttretens.
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens. 11
+1
 2
 
 1
 
-GS 17-742.
+GS 17-742 mit Änderung vom 24. Juni 2009 (GS 22-76)
 Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein
 (Abl 1988 429).
-3
-GS 16-774.
-4
-Am 1. September 1988 in Kraft getreten (Abl 1988 746).
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2010
 
 3
+
+781.100
+Die Änderung vom 24. Juni 2009 wurde in der Volksabstimmung vom 29. November 2009 mit
+33 607 Ja gegen 10 535 Nein angenommen (Abl 2009 2727).
+3
+Abs. 2 in der Fassung vom 24. Juni 2009.
+4
+Fassung vom 24. Juni 2009.
+5
+SR 742.101.
+6
+SR 151.3.
+7
+Überschrift und Abs. 1 in der Fassung vom 24. Juni 2009.
+8
+Bst. c in der Fassung vom 24. Juni 2009.
+9
+Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e.
+10
+GS 16-774.
+11
+Am 1. September 1988 in Kraft getreten (Abl 1988 746). Änderung vom 24. Juni 2009 ist
+am 1. Februar 2010 (Abl 2010 194) in Kraft getreten.
+
+4
