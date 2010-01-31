@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.111"
 title: "Universitätsordnung der Universität Zürich"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/415.111-059.html"
+version: "2010-02-01"
+source: "https://zh.odat.ch/cc/415.111-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21925"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -497,19 +497,23 @@ Um zu Fragen von gesamtuniversitärer Bedeutung Stellung nehmen zu können, kann
 
 <sup>3</sup> Gewählte Nachfolgerinnen und Nachfolger von Mitgliedern der Universitätsleitung nehmen mit beratender Stimme an den Sitzungen teil.
 
-###### § 54 Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren
+###### § 54[^11] Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren
 
-<sup>1</sup> Der Senat stellt zuhanden des Universitätsrats Antrag auf Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren.
+<sup>1</sup> Der Universitätsrat leitet das Wahlverfahren. Er setzt die Findungskommission ein.
 
-<sup>2</sup> Die Amtsdauer der Rektorin oder des Rektors beträgt vier Jahre, diejenige der Prorektorinnen und Prorektoren zwei Jahre. Wiederwahl ist zulässig.
+<sup>2</sup> Der Universitätsrat legt die Anzahl der Mitglieder der Findungskommission fest und bestimmt maximal die Hälfte ihrer Mitglieder, darunter mindestens ein Mitglied des Universitätsrats sowie mindestens eine externe Persönlichkeit. Die übrigen Mitglieder werden von der Erweiterten Universitätsleitung bestimmt. Die Findungskommission wird von einem Mitglied des Universitätsrats präsidiert.
 
-<sup>3</sup> Bei der Wahl ist auf eine angemessene Verteilung der Sitze auf verschiedene Fakultäten Rücksicht zu nehmen.
+<sup>3</sup> Der Universitätsrat kann auf die Einsetzung einer Findungskommission verzichten, wenn sich die Rektorin oder der Rektor bzw. eine Prorektorin oder ein Prorektor für eine Wiederwahl zur Verfügung stellt. Er holt dazu die Stellungnahme der Erweiterten Universitätsleitung ein.
 
-<sup>4</sup> Spätestens vier Wochen vor der Beschlussfassung durch den Senat schlägt die Erweiterte Universitätsleitung Kandidatinnen und Kandidaten zur Wahl als Rektorin oder Rektor und als Prorektorin oder Prorektor vor. Daneben ist jedes stimmberechtigte Mitglied des Senats vorschlagsberechtigt.
+<sup>4</sup> Die Findungskommission erarbeitet eine Nominationsliste mit in der Regel mindestens zwei Kandidierenden. Die Nominationsliste wird nach Genehmigung durch den Universitätsrat an den Senat weitergeleitet.
 
-<sup>5</sup> Im Fall des Rücktritts oder der Entlassung vor Ablauf der Amtszeit und im Fall der dauernden Verhinderung eines Mitglieds der Universitätsleitung an der Amtsführung erfolgt für den Rest der Amtsdauer eine Ersatzwahl.
+<sup>5</sup> Der Senat stellt auf der Grundlage der Nominationsliste und der persönlichen Vorstellung der Kandidierenden bei Fakultäten und Ständen zuhanden des Universitätsrats Antrag auf Wahl der Rektorin oder des Rektors sowie der Prorektorinnen und Prorektoren. Er kann weitere Persönlichkeiten zur Wahl beantragen.
 
-<sup>6</sup> Erfolgt der Rücktritt oder die Entlassung der Rektorin oder des Rektors im Verlaufe des letzten Jahres der Amtsdauer, kann der Universitätsrat auf Antrag der Erweiterten Universitätsleitung die bereits gewählte Nachfolgerin oder den bereits gewählten Nachfolger oder eine Prorektorin oder einen Prorektor mit der interimistischen Geschäftsführung betrauen.
+<sup>6</sup> Die Amtsdauer der Rektorin oder des Rektors beträgt vier Jahre, diejenige der Prorektorinnen und Prorektoren zwei Jahre. Wiederwahl ist zulässig.
+
+<sup>7</sup> Im Fall des Rücktritts oder der Entlassung vor Ablauf der Amtszeit und im Fall der dauernden Verhinderung eines Mitglieds der Universitätsleitung an der Amtsführung erfolgt für den Rest der Amtsdauer eine Ersatzwahl.
+
+<sup>8</sup> Erfolgt der Rücktritt oder die Entlassung der Rektorin oder des Rektors im Verlaufe des letzten Jahres der Amtsdauer, kann der Universitätsrat die bereits gewählte Nachfolgerin oder den bereits gewählten Nachfolger oder eine Prorektorin oder einen Prorektor mit der interimistischen Geschäftsführung betrauen.
 
 ###### § 55 Freistellung
 
@@ -599,7 +603,7 @@ Die Aufgaben des Universitätsanwalts richten sich nach der Disziplinarordnung.
 
 ###### § 63 Rekurskommission
 
-Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Universität Zürich[^11].
+Zusammensetzung, Organisation und Aufgaben der Rekurskommission richten sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Universität Zürich[^12].
 
 ###### § 64 Evaluationsstelle
 
@@ -761,7 +765,7 @@ Während ihrer Amtsdauer werden die Dekanin oder der Dekan und allenfalls weiter
 - 3. die Vorbereitung des Vorlesungsverzeichnisses für ihren Bereich,
 - 4. die Information nach innen und aussen über die Arbeit und Entwicklung in der Fakultät.
 
-###### § 80a[^12] Berufungs- und Beförderungskommissionen
+###### § 80a[^13] Berufungs- und Beförderungskommissionen
 
 Die Berufungs- und Beförderungskommissionen der Fakultäten stellen zuhanden der Universitätsleitung Antrag auf Berufung und Beförderung von Professorinnen und Professoren.
 
@@ -813,7 +817,8 @@ Der Universitätsrat entscheidet auf Antrag der Fakultäten innerhalb von drei J
 [^6]: Eingefügt durch URB vom 7. Juli 2003 (OS 58, 187). In Kraft seit 1. September 2003.
 [^7]: Eingefügt durch URB vom 30. Oktober 2000 (OS 56, 369). In Kraft seit 1. Januar 2001.
 [^8]: Eingefügt durch URB vom 17. September 2007 (OS 62, 541). In Kraft seit 1. Januar 2008.
-[^9]: LS 415.31; heute Reglement über die Zulassung zum Studium an der Universität Zürich.
+[^9]: LS 415.31; heute: Reglement über die Zulassung zum Studium an der Universität Zürich.
 [^10]: LS 415.111.1.
-[^11]: LS 415.111.7.
-[^12]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
+[^11]: Fassung gemäss URB vom 14. Dezember 2009 (OS 65, 39). In Kraft seit 1. Februar 2010.
+[^12]: LS 415.111.7.
+[^13]: Eingefügt durch URB vom 27. Juni 2005 (OS 60, 448). In Kraft seit 1. Januar 2006.
