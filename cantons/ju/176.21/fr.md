@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/46955/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/46957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -2423,119 +2423,12 @@ Octroi d'un permis de danse
 5.
 6.
 7.
+8.
 
 Délivrance d'un permis d'achat d'armes
 Permis d'achat d'un appareil à tuer les lapins
-Permis de chasse, y compris les émoluments
-destinés à couvrir les dommages causés par
-le gibier, ainsi que les frais de documentation
-et des marques à gibier, et à financer
-l'application de mesures de protection en
-faveur du gibier :
-permis de base
-permis spéciaux
-(fixés annuellement par l'ordonnance sur la
-chasse)
-7.1. Les coûts des permis sont majorés :
-pour les citoyens suisses non
-domiciliés dans le Jura, de
-pour les étrangers, de
-7.2. Duplicata du permis de chasse
-7.3. Inscription tardive
-7.4. Formule de statistique envoyée en
-retard
-7.5. Les émoluments de tir (finance de tir,
-tir par erreur, tir avec limite de poids,
-etc.) sont fixés, le cas échéant,
-annuellement, par l'ordonnance sur la
-chasse dans les limites suivantes :
-a) par animal
-b) par kg en sus du poids limité
-7.6. Contrôle des armes de chasse
-
-15.- à
-
-Fr.
-30.10.-
-
-650.- à
-100.- à
-
-750.500.-
-
-100 %
-200 %
-30.70.30.-
-
-20.- à
-5.- à
-10.- à
-
-50.50.20.-
-
-27
-
-176.21
-8.
-
-Permis de pêche
-Durée de validité du permis
-1 année
-30 j.
-7 j.
-1 j.
-civile
-Pour les personnes établies
-dans le canton du Jura
-Pour les personnes établies
-dans d'autres cantons
-Pour les personnes établies
-à l'étranger
-Pour les adolescents âgés
-de 10 ans révolus jusqu'à
-l'âge de 16 ans révolus ainsi
-que pour les apprentis et
-étudiants jusqu'à 25 ans
-
-100.-
-
-70.-
-
-40.-
-
-15.-
-
-310.-
-
-160.-
-
-80.-
-
-20.-
-
-520.-
-
-160.-
-
-80.-
-
-20.-
-
-35.-
-
-20.-
-
-15.-
-
-10.-
-
-Les personnes établies dans les
-districts de Moutier, Courtelary, La
-Neuveville et Laufon bénéficient
-d'une réduction de 50 francs sur le
-montant du permis annuel.
-Fr.
-9.
+…39)
+…39)
 
 Loteries :
 9.1. petites loteries et tombolas dont le
@@ -2559,6 +2452,21 @@ d'émoluments).
 répudiation d'une succession.
 11.3. prolongation du délai de répudiation de
 succession
+11.4. autorisation et ordre d'une liquidation
+officielle
+11.5. désignation d'un représentant de la
+communauté héréditaire
+11.6. autorisation d'un appel aux créanciers
+en dehors d'un inventaire officiel
+11.7. ordre de procéder à un inventaire fiscal
+lorsque la fortune brute est :
+
+Fr.
+30.10.-
+
+15.- à
+
+9.
 
 70.-
 
@@ -2589,19 +2497,6 @@ succession
 à
 
 80.-
-
-28
-
-176.21
-Fr.
-11.4. autorisation et ordre d'une liquidation
-officielle
-11.5. désignation d'un représentant de la
-communauté héréditaire
-11.6. autorisation d'un appel aux créanciers
-en dehors d'un inventaire officiel
-11.7. ordre de procéder à un inventaire fiscal
-lorsque la fortune brute est :
 
 40.-
 
@@ -2646,6 +2541,15 @@ lorsque la fortune brute est :
 500 000 francs à 1 000 000 francs
 - de 1 000 000 de francs et plus
 
+30.40.50.70.90.110.135.170.200.-
+
+27
+
+176.21
+
+Fr.
+-
+
 travaux préparatoires en cas
 d'ordonnance d'un inventaire
 successoral
@@ -2653,10 +2557,6 @@ successoral
 officiel, réception et contrôle des
 productions, transmission du dossier
 au notaire, lorsque la fortune brute est
-
-30.40.50.70.90.110.135.170.200.-
-
--
 
 15.- à
 
@@ -2698,25 +2598,10 @@ Police cantonale
 Art. 25 La police cantonale perçoit les émoluments suivants :
 Fr.
 1.
+2.
 
 Taxe forfaitaire pour déplacement sur le lieu
 d'un accident ou d'intervention
-
-30.-
-
-29
-
-176.21
-Fr.
-2.
-
-3.
-4.
-
-5.
-
-6.
-
 Constats établis par l'identité judiciaire et par
 la brigade routière :
 2.1. taxe de base :
@@ -2736,11 +2621,8 @@ par paire supplémentaire
 - prises au flash (13/18)
 2.6. pièges à voleur, taxe de base (plus
 frais effectifs)
-2.7. enquêtes préliminaires
-2.8. expertises
-Tests d'haleine
-Constat et attestation officielle pour gibier tué
-ou blessé accidentellement sur la route
+
+30.-
 
 50.dès
 
@@ -2748,12 +2630,45 @@ ou blessé accidentellement sur la route
 
 100.- à
 
-40.10.300.10.15.15.20.-
+40.10.300.10.15.15.20.30.-
+
+28
+
+176.21
+
+3.
+4.
+
+5.
+
+6.
+
+7.
+8.
+9.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14.
+15.
+
+2.7. enquêtes préliminaires
+2.8. expertises
+Tests d'haleine
+Constat et attestation officielle pour gibier tué
+ou blessé accidentellement sur la route
 
 dès
 dès
 
-30.50.200.20.30.-
+Fr.
+50.200.20.30.-
 
 Copie de rapport d'accident :
 5.1. taxe de base
@@ -2768,33 +2683,18 @@ de police lors de manifestations privées :
 
 40.150.-
 
-7.
-
 Utilisation ou mise à disposition de matériel
 technique : par heure
-8. Restitution de cycles et de cyclomoteurs
+Restitution de cycles et de cyclomoteurs
 volés, par véhicule
-9. Attestations à l'intention des compagnies
+Attestations à l'intention des compagnies
 d'assurance, attestations diverses a l'intention
 du lésé
-10. Installations d'alarme en cas d'agression et
+Installations d'alarme en cas d'agression et
 d'effraction :
 - taxe unique de branchement
 - taxe annuelle
-
-20.- à
-
-200.10.-
-
-10.-
-
-500.300.-
-
-30
-
-176.21
-Fr.
-intervention pour fausse alarme dès la 3e
+- intervention pour fausse alarme dès la 3e
 en une année civile
 Intervention provoquée par une fausse alerte
 en rapport avec une alarme sonore ou tout
@@ -2814,7 +2714,27 @@ privés pour les besoins du service22)).
 Tarif kilométrique pour véhicules à moteur.
 Véhicules de service et privés, par km
 Autorisation de transport de cadavre
-Désincarcération avec matériel de secours
+
+20.- à
+
+200.10.-
+
+10.-
+
+500.300.150.-
+
+150.-
+
+2.- à
+10.Frais effectifs
+
+1.20.-
+
+29
+
+176.21
+Fr.
+16. Désincarcération avec matériel de secours
 routier :
 16.1. taxe de base par véhicule
 16.2. par heure de travail sur place, y
@@ -2824,27 +2744,8 @@ pompe hydraulique et autre matériel
 16.4. rémunération du personnel engagé,
 par homme et par heure
 16.5. matériel détérioré, selon coût effectif.
-11.
-
-12.
-
-13.
-
-14.
-15.
-16.
-
 Service des
 affaires militaires
-
-150.-
-
-2.- à
-10.Frais effectifs
-
-1.20.-
-
-100.-
 
 100.2.40.-
 
@@ -2857,7 +2758,7 @@ suivants :
 Office des
 véhicules
 
-150.-
+100.-
 
 Duplicata de livret de service
 Duplicata de livret de tir .
@@ -2868,48 +2769,37 @@ Expertise des places de tir sportif
 60.20.300.-
 
 Art. 27 L'Office des véhicules perçoit les émoluments suivants :
-Fr.
 1.
 
 Dispositions concernant les véhicules
 Cyclomoteurs
 1.1. 23)
-
-31
-
-176.21
-Fr.
 1.2.
-
 Remise d'une plaque pour cyclomoteur
 avec assurance collective
 avec assurance privée ou d'une
 association, y compris établissement du
 permis de circulation
+1.3.
 Echange d'une plaque pour cyclomoteur
 en cas de perte, vol, détérioration (avec
 inscription dans le permis de circulation)
+1.4.
 Restitution après dépôt d'une plaque
 pour cyclomoteur, changement de
 détenteur, de véhicule, établissement
 d'un permis sur la base d'un rapport
 d'expertise et remplacement d'un permis
 endommagé
+1.5.
 Délivrance d'un permis de circulation ou
 d'un duplicata à l'importateur ou au
 fabricant
+1.6.
 Remplacement en cas de perte
+1.7.
 Délivrance d'une plaque collective pour
 cyclomoteurs
-
-1.3.
-
-1.4.
-
-1.5.
-
-1.6.
-1.7.
 
 40.-
 
@@ -2921,6 +2811,11 @@ cyclomoteurs
 
 3.7.70.-
 
+30
+
+176.21
+
+Fr.
 Autres véhicules
 1.9.
 1.10.
@@ -2934,6 +2829,14 @@ Autres véhicules
 
 1.14.34)
 1.15.
+1.16.
+
+1.16a.38)
+1.16b.38)
+
+1.17.34)
+
+1.18.
 
 Permis pour véhicule de remplacement,
 valable jusqu'à 30 jours
@@ -2956,40 +2859,6 @@ véhicule ultérieures
 Changement de raison sociale sur le
 permis
 Prolongation d'un permis limité
-
-40.-
-
-10.-
-
-300.30.-
-
-70.40.30.-
-
-32
-
-176.21
-Fr.
-1.16.
-
-1.16a.38)
-1.16b.
-
-1.17.
-
-1.18.
-
-1.19.
-
-1.20
-
-1.21.
-
-1.22.
-
-38)
-
-34)
-
 Remise ou échange de plaques
 blanches, vertes, bleues, brunes,
 temporaires, CD, de plaques
@@ -3009,6 +2878,40 @@ compris inscription dans le permis
 de circulation ou remise d'une
 annexe à ce document;
 changement de véhicule tracteur
+
+40.-
+
+10.-
+
+300.30.-
+
+70.40.30.-
+
+40.30.200.-
+
+200.-
+
+28.49.-
+
+60.-
+
+31
+
+176.21
+
+Fr.
+1.19.
+
+1.20
+
+1.21.
+
+1.22.
+
+1.23.
+
+1.24.
+
 Etude de plans de construction ou
 de transformation de véhicules ou
 d'accessoires, essais spéciaux sur
@@ -3030,14 +2933,14 @@ Mesure de bruit, de l'opacité des
 fumées Diesel et contrôle des gaz
 d'échappement, par objet et selon
 temps consacré
-
-40.30.200.-
-
-200.-
-
-28.49.-
-
-60.-
+Essais divers de freinage,
+d'accélération, de démarrage, etc.,
+effectués sur route ou sur banc
+d'essai, selon catégorie du véhicule
+et temps consacré
+Etalonnage du tachymètre, selon
+catégorie, temps consacré et
+appareillage utilisé
 
 50.- à
 
@@ -3053,22 +2956,6 @@ temps consacré
 
 500.-
 
-33
-
-176.21
-1.23.
-
-1.24.
-
-Essais divers de freinage,
-d'accélération, de démarrage, etc.,
-effectués sur route ou sur banc
-d'essai, selon catégorie du véhicule
-et temps consacré
-Etalonnage du tachymètre, selon
-catégorie, temps consacré et
-appareillage utilisé
-
 30.- à
 
 500.-
@@ -3077,7 +2964,7 @@ appareillage utilisé
 
 50.-
 
-34
+32
 
 176.21
 
@@ -3251,7 +3138,7 @@ par type)
 
 27.-
 
-35
+33
 
 176.21
 Fr.
@@ -3338,7 +3225,7 @@ conducteurs de camions
 
 60.-
 
-36
+34
 
 176.21
 Fr.
@@ -3418,7 +3305,7 @@ B, B1
 
 463.-
 
-37
+35
 
 176.21
 Fr.
@@ -3488,7 +3375,7 @@ B, B1, C1, D, D1
 
 658.-
 
-38
+36
 
 176.21
 Fr.
@@ -3553,7 +3440,7 @@ transport professionnel de personnes
 
 295.268.279.-
 
-39
+37
 
 176.21
 Fr.
@@ -3616,7 +3503,7 @@ s'acquitteront des émoluments selon chiffre
 
 101.152.202.-
 
-40
+38
 
 176.21
 Fr.
@@ -3672,7 +3559,7 @@ utilisées
 
 500.-
 
-41
+39
 
 176.21
 
@@ -3771,7 +3658,7 @@ a) bateaux à moteur et
 
 100.-
 
-42
+40
 
 176.21
 
@@ -3850,7 +3737,7 @@ d'acceptation de la demande.
 
 100.50.-
 
-43
+41
 
 176.21
 Fr.
@@ -3912,7 +3799,7 @@ au-dessus de 1 000 cm2
 
 500.70.100.70.100.-
 
-44
+42
 
 176.21
 Fr.
@@ -3973,7 +3860,7 @@ l'émolument est augmenté de Fr. 20.par intervention supplémentaire.
 
 300.- à 10 000.-
 
-45
+43
 
 176.21
 Fr.
@@ -4030,7 +3917,7 @@ OCR, par véhicule ou train routier
 
 120.-
 
-46
+44
 
 176.21
 Fr.
@@ -4101,7 +3988,7 @@ rejet)
 
 500.-
 
-47
+45
 
 176.21
 Fr.
@@ -4147,7 +4034,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le premier vice-président : Jean-François Roth
 Le secrétaire : Jean-Claude Montavon
 
-48
+46
 
 176.21
 1)
@@ -4241,7 +4128,7 @@ service, l'utilisation et le renouvellement de certains équipements médicaux
 33)
 RSJU 810.06
 
-49
+47
 
 176.21
 34)
@@ -4261,5 +4148,8 @@ de la loi fédérale sur le partenariat enregistré entre personnes du même sex
 38)
 Introduit par le ch. l du décret du 19 décembre 2008, en vigueur depuis le 1er avril
 2009
+39)
+Abrogé par l'article 60, alinéa 2, de la loi du 28 octobre 2009 sur la pêche, en vigueur
+depuis le 1er février 2010 (RSJU 923.11)
 
-50
+48
