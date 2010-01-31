@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "781.100"
 title: "Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "1988-09-01"
-source: "https://www.lexfind.ch/tolv/85525/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/85527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17391"
 format: "pdf-layout"
 ---
@@ -31,11 +31,11 @@ beschliesst:
 
 Das Grundangebot des öffentlichen Verkehrs gewährleistet eine auf die Verteilung und Dichte der Wohn-, Arbeits- und Ausbildungsplätze ausgerichtete Erschliessung und Bedienung aller Gemeinden.
 
-###### § 3 Kostentragung
+###### § 3[^3] Kostentragung
 
 <sup>1</sup> Kanton, Bezirke und Gemeinden tragen gemeinsam die Kosten der Förderungsmassnahmen für das Grundangebot des öffentlichen Verkehrs.
 
-<sup>2</sup> Die Gemeinden können zusätzlich zum Grundangebot den öffentlichen Verkehr fördern und dafür die Kosten übernehmen. Sie tragen namentlich die Kosten der Förderungsmassnahmen für den lokalen öffentlichen Verkehr.
+<sup>2</sup> Die Bezirke und Gemeinden können zusätzlich zum Grundangebot den öffentlichen Verkehr fördern und dafür die Kosten übernehmen. Sie tragen namentlich die Kosten der Förderungsmassnahmen für den lokalen öffentlichen Verkehr.
 
 ###### § 4 Förderungsmassnahmen
 
@@ -43,13 +43,13 @@ Kanton, Bezirke und Gemeinden können sich an Transportunternehmungen des öffen
 
 # II. Investitionen
 
-###### § 5 Beiträge gemäss Eisenbahngesetz
+###### § 5[^4] Beiträge mit Bundeshilfe
 
-Der Kanton übernimmt den auf ihn entfallenden Anteil an der Investitionshilfe des Bundes an öffentliche Transportunternehmungen nach den Bestimmungen des eidgenössischen Eisenbahngesetzes.
+Der Kanton übernimmt den auf ihn entfallenden Anteil an der Investitionshilfe des Bundes an öffentliche Transportunternehmungen nach den Bestimmungen des eidgenössischen Eisenbahngesetzes[^5] und des Behindertengleichstellungsgesetzes.[^6]
 
-###### § 6 Beiträge an Erweiterungsmassnahmen
+###### § 6[^7] Beiträge ohne Bundeshilfe
 
-<sup>1</sup> Der Kanton kann an Bauten, Anlagen, Verkehrseinrichtungen und die Beschaffung von Fahrzeugen von Transportunternehmungen des regionalen öffentlichen Verkehrs Investitionsbeiträge ausrichten, sofern damit eine erhebliche Erweiterung des Verkehrssystems oder der Verkehrsbedienung bewirkt wird.
+<sup>1</sup> Der Kanton kann einer Transportunternehmung des regionalen öffentlichen Verkehrs auch ohne Bundeshilfe gemäss Eisenbahngesetz Investitionsbeiträge leisten oder Investitionsdarlehen gewähren, wenn die vorgesehene Investition der Transportunternehmung für den Kanton oder die Region von erheblicher Bedeutung ist. Er kann Beiträge von Leistungen der direkt interessierten Gemeinden und Bezirke abhängig machen.
 
 <sup>2</sup> Im übrigen sind Investitionen für den öffentlichen Verkehr grundsätzlich Aufgabe der Transportunternehmungen. Sie werden über die Betriebsrechnung amortisiert.
 
@@ -76,23 +76,24 @@ Der Kanton richtet Beiträge aus an:
 
 # IV. Verfahren
 
-###### § 10 Kantonsrat
+###### § 10[^8] Kantonsrat
 
 Der Kantonsrat ist zuständig für:
 
 - a) die Genehmigung des Grundangebotes des regionalen öffentlichen Verkehrs nach § 2; das Grundangebot ist regelmässig auf seine Eigenwirtschaftlichkeit zu überprüfen.
 - b) die abschliessende Gewährung der Investitionshilfe nach § 5;
-- c) die Gewährung von Investitionsbeiträgen nach § 6 unter Vorbehalt des Finanzreferendums;
+- c) die abschliessende Gewährung von Investitionsbeiträgen oder -darlehen nach § 6 bis zwei Millionen Franken; Investitionsbeiträge von über zwei Millionen Franken unterstehen dem fakultativen Referendum;
 - d) die Einräumung der Voranschlagskredite für die Betriebsbeiträge nach § 8.
 
-###### § 11 Regierungsrat
+###### § 11[^9] Regierungsrat
 
 Der Regierungsrat ist zuständig für:
 
 - a) die Vorlage des Grundangebotes des regionalen öffentlichen Verkehrs nach § 2 nach Anhören der Bezirke und Gemeinden;
 - b) den Abschluss von Vereinbarungen über die Investitionshilfe nach § 5 und über Investitionsbeiträge nach § 6;
-- c) die Zusicherung von Betriebsbeiträgen nach § 8 und die Regelung der erforderlichen Bedingungen und Auflagen;
-- d) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die zu 20 Prozent nach dem Steuerertrag pro Kopf und Einheit und zu 80 Prozent nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke mit ihrem Anteil der Gemeindetreffnisse.
+- c) den Entscheid über die Kostenbeteiligung des Kantons nach § 6 Abs. 1;
+- d) die Zusicherung von Betriebsbeiträgen nach § 8 und die Regelung der erforderlichen Bedingungen und Auflagen;
+- e) die Verteilung der Beitragstreffnisse auf die Gemeinden nach § 9, die zu 20 Prozent nach dem Steuerertrag pro Kopf und Einheit und zu 80 Prozent nach dem Verkehrsangebot zu erfolgen hat und für die Belastung der Bezirke mit ihrem Anteil der Gemeindetreffnisse.
 
 ###### § 12 Departement
 
@@ -102,7 +103,7 @@ Das zuständige Departement bereitet die Vorlagen, Vereinbarungen und Beschlüss
 
 ###### § 13 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des öffentlichen Verkehrs vom 1. Juli 1976[^3] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des öffentlichen Verkehrs vom 1. Juli 1976[^10] aufgehoben.
 
 ###### § 14 Vollzug
 
@@ -110,9 +111,16 @@ Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Förderung des �
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens.[^4]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bezeichnet den Zeitpunkt des Inkrafttretens.[^11]
 
-[^1]: GS 17-742.
-[^2]: Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein (Abl 1988 429).
-[^3]: GS 16-774.
-[^4]: Am 1. September 1988 in Kraft getreten (Abl 1988 746).
+[^1]: GS 17-742 mit Änderung vom 24. Juni 2009 (GS 22-76)
+[^2]: Angenommen in der Volksabstimmung vom 24. April 1988 mit 17 939 Ja gegen 10 173 Nein (Abl 1988 429). Die Änderung vom 24. Juni 2009 wurde in der Volksabstimmung vom 29. November 2009 mit 33 607 Ja gegen 10 535 Nein angenommen (Abl 2009 2727).
+[^3]: Abs. 2 in der Fassung vom 24. Juni 2009.
+[^4]: Fassung vom 24. Juni 2009.
+[^5]: SR 742.101.
+[^6]: SR 151.3.
+[^7]: Überschrift und Abs. 1 in der Fassung vom 24. Juni 2009.
+[^8]: Bst. c in der Fassung vom 24. Juni 2009.
+[^9]: Bst. c neu eingefügt am 24. Juni 2009; bisherige Bst. c und d werden zu d und e.
+[^10]: GS 16-774.
+[^11]: Am 1. September 1988 in Kraft getreten (Abl 1988 746). Änderung vom 24. Juni 2009 ist am 1. Februar 2010 (Abl 2010 194) in Kraft getreten.
