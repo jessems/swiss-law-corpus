@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV)"
 short: "AlgV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20080101-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-328-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.34
 
 (Amphibienlaichgebiete-Verordnung; AlgV)
-vom 15. Juni 2001 (Stand am 1. Januar 2008)
+vom 15. Juni 2001 (Stand am 1. Februar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -249,7 +249,13 @@ nach dieser Verordnung.
 2 Die Abgeltungen des Bundes für die Massnahmen nach den Artikeln 5, 8, 11 und
 
 16 dieser Verordnung richten sich nach den Artikeln 18 und 19 der Verordnung vom
-16. Januar 19917 über den Natur- und Heimatschutz.8
+16. Januar 19917 über den Natur- und Heimatschutz (NHV).8
+3 Umfassen Objekte nach dieser Verordnung Flächen, die nach Artikel 4 der Direkt-
+
+zahlungsverordnung vom 7. Dezember 19989 beitragsberechtigt sind, so werden für
+diese Flächen anstelle der Unterhaltsbeiträge nach den Artikeln 18 und 19 NHV
+Beiträge nach Artikel 3 Absatz 3 der Öko-Qualitätsverordnung vom 4. April 200110
+gewährt.11
 Art. 15
 
 Empfehlungen des Bundesamtes
@@ -263,8 +269,31 @@ Art. 16
 1 Der Schutz der im Anhang 4 aufgezählten Objekte richtet sich bis zum Entscheid
 
 über ihre Aufnahme in den Anhang 1 oder 2 nach Artikel 29 Absatz 1 Buchstabe a
-NHV9 und nach Artikel 10 dieser Verordnung.
-2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 199410 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
+NHV12 und nach Artikel 10 dieser Verordnung.
+
+7
+8
+9
+10
+11
+12
+
+4
+
+SR 451.1
+Fassung gemäss Art. 18 Ziff. 2 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
+seit 1. Febr. 2010 (SR 451.37).
+SR 910.13
+SR 910.14
+Eingefügt durch Art. 18 Ziff. 2 der Trockenwiesenverordnung vom 13. Jan. 2010, in Kraft
+seit 1. Febr. 2010 (SR 451.37).
+SR 451.1
+
+Amphibienlaichgebiete
+
+451.34
+
+2 Diese Objekte sind in den Vernehmlassungsunterlagen vom 21. Juni 199413 umschrieben. Sie können bei den in Artikel 4 Absatz 2 bezeichneten Stellen eingesehen
 werden.
 
 Art. 17
@@ -273,25 +302,17 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2001 in Kraft.
 
-7
-8
+13
 
-9
-10
-
-4
-
-SR 451.1
-Fassung gemäss Ziff. I 8 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-SR 451.1
 In der AS nicht veröffentlicht.
+
+5
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
-Anhang 111
+Anhang 114
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -300,11 +321,9 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)12
+Gemeinde(n)15
 
 Aufnahme
-
-Revision
 
 Kanton Zürich
 ZH
@@ -330,8 +349,10 @@ ZH
 ZH
 ZH
 
-11
-12
+14
+15
+
+6
 
 1 Eselacherried
 2 Ried beim Scheibenstand
@@ -419,11 +440,11 @@ Aufnahme 2003: Amtliches Gemeindeverzeichnis der Schweiz, Mutation Nr. 58,
 Februar 2002.
 Aufnahme 2007: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 2006.
 
-5
+Revision
 
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -506,8 +527,6 @@ ZH
 682
 694
 714
-
-6
 
 Lokalität
 
@@ -612,19 +631,19 @@ Revision
 2001
 2001
 2001
-2001
-2001
-2001
-2007
-2007
-2001
-2001
 
 2007
+
+2001
+2001
+2001
+2007
+2007
+2001
+2001
+7
 
 451.34
-
-Amphibienlaichgebiete
 
 Nr.
 
@@ -642,6 +661,8 @@ ZH
 ZH
 ZH
 ZH
+
+Natur- und Heimatschutz
 
 Lokalität
 
@@ -728,7 +749,7 @@ Uster
 Uster
 2001
 Uster, Volketswil
-200113
+200116
 Dübendorf, Schwerzen2007
 bach, Volketswil
 Illnau-Effretikon,
@@ -781,26 +802,26 @@ Allmend III
 ZH 1213 Tüfi-Weiher
 Adliswil, Zürich
 ZH 1252 Alte Oelerdeponie/Munimatt Wettswil a.A.
-13
+16
+
+8
+
+Dieses Objekt wurde 2001 in Anhang 2 aufgenommen.
+
+2001
+2007
 
 Revision
 
 2007
 
-2001
-2007
-
-Dieses Objekt wurde 2001 in Anhang 2 aufgenommen.
-
-7
-
 451.34
+
+Amphibienlaichgebiete
 
 Nr.
 
 AG
-
-Natur- und Heimatschutz
 
 Lokalität
 
@@ -808,13 +829,13 @@ Gemeinde(n)
 
 Aufnahme
 
-Dietikon14
+Dietikon17
 
 2001
 
-Altikon15
-Turbenthal16
-Kappel a.A., Knonau17
+Altikon18
+Turbenthal19
+Kappel a.A., Knonau20
 
 2001
 2007
@@ -900,12 +921,10 @@ BE
 BE
 BE
 
-14
-15
-16
 17
-
-8
+18
+19
+20
 
 2001
 2003
@@ -955,89 +974,17 @@ Das Objekt befindet sich in den Gemeinden Turbenthal ZH/Bichelsee-Balterswil TG
 Das Objekt befindet sich in den Gemeinden Kappel a.A., Knonau ZH/Baar,
 Steinhausen ZG.
 
+9
+
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
 Lokalität
 
 Gemeinde(n)
-
-Bäriswil, Mattstetten,
-Urtenen
-Bärmatten
-Hindelbank
-Sessenais
-La Heutte,
-Sonceboz-Sombeval
-Le Bain, Oversat
-Romont
-Tourbière de la Chaux d’Abel Saint-Imier, Sonvilier
-La Marnière
-Tramelan
-Etang de Sagne
-Plagne, Vauffelin
-Lätti Gals
-Gals
-Nordteil Fanel
-Gampelen
-Leuschelzmoos
-Ins
-Inser-Weiher
-Ins
-Hahnenmoosbergli
-Adelboden, Lenk
-Sumpf unterh. Station
-Aeschi bei Spiez
-Heustrich
-Stirple
-Frutigen
-Spittelmatte
-Kandersteg
-Kanderauen bei Mülenen
-Reichenbach im
-Kandertal
-Chratzera
-Grindelwald
-Tümpel östl. Underläger
-Grindelwald
-Grosse Scheidegg
-Grindelwald
-Wyssensee
-Hofstetten b. Brienz
-Wengernalp Weiher
-Lauterbrunnen
-Weissenau
-Unterseen
-Neuenzälgau
-Kiesen
-Märchligenau-Flühli
-Allmendingen, Rubigen
-Kleinhöchstettenau
-Rubigen
-Feuerweiher Houti
-Worb
-Rüfenachtmoos
-Worb
-Oltigenmatt
-Golaten, Wileroltigen
-Röselisee
-Kriechenwil
-Mont Girod 1
-Champoz
-Lac Vert
-Court
-Mont Girod 2
-Court
-La Noz, tourbière de La Sagne Saicourt
-Les Chaufours
-Sorvilier
-Le Châtelet
-Tavannes
-
-Aufnahme
 
 BE
 
@@ -1124,6 +1071,82 @@ BE
 678
 684
 
+10
+
+Bäriswil, Mattstetten,
+Urtenen
+Bärmatten
+Hindelbank
+Sessenais
+La Heutte,
+Sonceboz-Sombeval
+Le Bain, Oversat
+Romont
+Tourbière de la Chaux d’Abel Saint-Imier, Sonvilier
+La Marnière
+Tramelan
+Etang de Sagne
+Plagne, Vauffelin
+Lätti Gals
+Gals
+Nordteil Fanel
+Gampelen
+Leuschelzmoos
+Ins
+Inser-Weiher
+Ins
+Hahnenmoosbergli
+Adelboden, Lenk
+Sumpf unterh. Station
+Aeschi bei Spiez
+Heustrich
+Stirple
+Frutigen
+Spittelmatte
+Kandersteg
+Kanderauen bei Mülenen
+Reichenbach im
+Kandertal
+Chratzera
+Grindelwald
+Tümpel östl. Underläger
+Grindelwald
+Grosse Scheidegg
+Grindelwald
+Wyssensee
+Hofstetten b. Brienz
+Wengernalp Weiher
+Lauterbrunnen
+Weissenau
+Unterseen
+Neuenzälgau
+Kiesen
+Märchligenau-Flühli
+Allmendingen, Rubigen
+Kleinhöchstettenau
+Rubigen
+Feuerweiher Houti
+Worb
+Rüfenachtmoos
+Worb
+Oltigenmatt
+Golaten, Wileroltigen
+Röselisee
+Kriechenwil
+Mont Girod 1
+Champoz
+Lac Vert
+Court
+Mont Girod 2
+Court
+La Noz, tourbière de La Sagne Saicourt
+Les Chaufours
+Sorvilier
+Le Châtelet
+Tavannes
+
+Aufnahme
+
 Revision
 
 2003
@@ -1161,11 +1184,9 @@ Revision
 
 2003
 
-9
-
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -1252,7 +1273,7 @@ Erlach, Twann
 Müntschemier
 Sorvilier
 Court, Sorvilier
-La Ferrière18
+La Ferrière21
 
 2003
 2001
@@ -1362,17 +1383,17 @@ BE
 1136
 1139
 
-18
+21
 
 Das Objekt liegt in den Gemeinden La Ferrière BE/La Chaux-de-Fonds NE/Les Bois JU.
 
-10
-
 2007
+
+11
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -1381,8 +1402,6 @@ Lokalität
 Gemeinde(n)
 
 Aufnahme
-
-Revision
 
 Kanton Luzern
 LU
@@ -1396,12 +1415,6 @@ LU
 10
 13
 33
-
-Stadelmoosweiher
-Schlossweiher Altishofen
-Hasliweiher
-Gütschweiher
-Uffikonermoos
 
 LU
 LU
@@ -1464,6 +1477,14 @@ LU
 425
 434
 454
+
+12
+
+Stadelmoosweiher
+Schlossweiher Altishofen
+Hasliweiher
+Gütschweiher
+Uffikonermoos
 
 Risch, Rotseeried
 Ottigenbüel
@@ -1566,11 +1587,11 @@ Kottwil, Schötz, Wauwil
 2001
 2001
 
-11
+Revision
 
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -1627,6 +1648,8 @@ LU
 669 Lättloch
 
 Aufnahme
+
+Revision
 
 2001
 2001
@@ -1740,7 +1763,6 @@ Kanton Obwalden
 OW
 OW
 OW
-12
 
 1 Schlierenrüti, Reservat Sarna Alpnach
 35 Glaubenbielen Ribihütte
@@ -1751,12 +1773,11 @@ Giswil
 2001
 2007
 2001
-
-Revision
+13
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -1844,7 +1865,7 @@ Glarus
 
 Cham, Hünenberg
 Risch
-Baar, Steinhausen19
+Baar, Steinhausen22
 
 2001
 2001
@@ -1858,8 +1879,6 @@ Grandvillard
 Gruyères
 
 2001
-
-Revision
 
 Kanton Nidwalden
 NW
@@ -1917,7 +1936,9 @@ FR
 FR
 FR
 FR
-19
+22
+
+14
 
 5 Les Grèves, GletterensPortalban
 35 Poutes Paluds
@@ -1933,11 +1954,11 @@ FR
 Das Objekt befindet sich in den Gemeinden Baar, Steinhausen ZG/Kappel a.A.,
 Knonau ZH.
 
-13
+Revision
 
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -2059,6 +2080,8 @@ Ecublens, Rue
 
 Aufnahme
 
+Revision
+
 2001
 2001
 2001
@@ -2093,7 +2116,6 @@ SO
 SO
 SO
 SO
-14
 
 11
 44
@@ -2122,12 +2144,11 @@ Feldbrunnen-St.Niklaus
 2001
 2001
 2001
-
-Revision
+15
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -2196,9 +2217,6 @@ Liesberg
 2001
 2001
 2001
-
-2007
-
 2001
 2001
 2001
@@ -2278,29 +2296,33 @@ Hallau
 Kanton Appenzell
 Ausserrhoden
 AR
-20
+23
+
+16
 
 118 Wissenbachschlucht
 
-Herisau20
-
-2001
+Herisau23
 
 Das Objekt liegt in den Gemeinden Herisau AR/Flawil SG.
 
-15
+2001
+
+2007
 
 451.34
 
-Nr.
+Amphibienlaichgebiete
 
-Natur- und Heimatschutz
+Nr.
 
 Lokalität
 
 Gemeinde(n)
 
 Aufnahme
+
+Revision
 
 Kanton Appenzell
 Innerrhoden
@@ -2408,8 +2430,6 @@ Joner Allmeind
 Allmeind
 Zuckenmattweiher
 
-16
-
 St. Gallen
 St. Gallen
 Gaiserwald, St. Gallen
@@ -2476,12 +2496,9 @@ Bütschwil
 2001
 2001
 2001
-
-Revision
+17
 
 451.34
-
-Amphibienlaichgebiete
 
 Nr.
 
@@ -2516,6 +2533,8 @@ TG
 614
 118
 40
+
+Natur- und Heimatschutz
 
 Lokalität
 
@@ -2552,8 +2571,8 @@ Gossau
 Gossau
 Gossau, St. Gallen
 Waldkirch
-Flawil21
-Muolen22
+Flawil24
+Muolen25
 
 2001
 2001
@@ -2600,8 +2619,6 @@ Waltensburg/Vuorz
 2003
 2001
 2001
-
-Revision
 
 Kanton Graubünden
 GR
@@ -2661,8 +2678,10 @@ Pian di Alne
 Ils Lags Alp Ramosa
 Ogna da Pardiala
 
-21
-22
+24
+25
+
+18
 
 2001
 2001
@@ -2675,13 +2694,13 @@ Ogna da Pardiala
 Das Objekt befindet sich in den Gemeinden Flawil SG/Herisau AR.
 Das Objekt befindet sich in den Gemeinden Muolen SG/Amriswil, ZihlschlachtSitterdorf TG.
 
-17
+Revision
 
 451.34
 
-Nr.
+Amphibienlaichgebiete
 
-Natur- und Heimatschutz
+Nr.
 
 Lokalität
 
@@ -2708,7 +2727,7 @@ Rhäzüns
 Fläsch
 Soglio
 Maienfeld
-San Vittore23
+San Vittore26
 
 2003
 2001
@@ -2843,20 +2862,9 @@ AG
 149
 159
 
-Zurlindeninsel
-Halbmond
-Seematten
-Moos
-Feldenmoos
-Niedermoos
-Fischergrien
-Hegnau
-Schwand
-Haldengutweiher
-Auschachen
-Lostorf
-
 Aufnahme
+
+Revision
 
 2001
 2001
@@ -2871,17 +2879,28 @@ Aufnahme
 
 Kanton Aargau
 
-23
+26
 
-18
+Zurlindeninsel
+Halbmond
+Seematten
+Moos
+Feldenmoos
+Niedermoos
+Fischergrien
+Hegnau
+Schwand
+Haldengutweiher
+Auschachen
+Lostorf
 
 Das Objekt befindet sich in den Gemeinden San Vittore GR/Lumino TI.
 
-Revision
+19
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -3033,49 +3052,50 @@ Gippinger Grien
 Sagenmülitäli
 Talweiher
 
+20
+
 Aufnahme
+
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
 
 Revision
 
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-19
-
 451.34
 
-Nr.
+Amphibienlaichgebiete
 
-Natur- und Heimatschutz
+Nr.
 
 Lokalität
 
@@ -3233,50 +3253,50 @@ Stille Reuss
 Langenmoos
 Töniweiher
 
-20
-
 Aufnahme
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2007
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2007
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
 
 Revision
 
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+
+21
+
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -3377,13 +3397,15 @@ Forenmoos
 AG 2725 Maiholz
 AG 2795 Feret
 AG 2933 Weihermatthau
-24
+27
+
+22
 
 Gemeinde(n)
 
 Aufnahme
 
-Spreitenbach24
+Spreitenbach27
 
 2001
 
@@ -3430,40 +3452,38 @@ Tägerig
 2001
 2001
 
-Revision
-
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2001
-2007
-2001
-2001
-2001
-2007
-2001
-
 Das Objekt liegt in den Gemeinden Spreitenbach AG/Dietikon ZH.
 
-21
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
+2001
+2007
+2001
+
+Revision
 
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -3527,10 +3547,8 @@ TG
 TG
 TG
 TG
-25
-26
-
-22
+28
+29
 
 7 Kiesgrube Atzenholz
 34 Biessenhofer Weiher
@@ -3538,7 +3556,7 @@ TG
 
 Egnach
 Amriswil, Erlen
-Amriswil, ZihlschlachtSitterdorf25
+Amriswil, ZihlschlachtSitterdorf28
 49 Hauptwiler Weiher
 Hauptwil-Gottshaus
 62 Kiesgrube Freudenberg
@@ -3576,7 +3594,7 @@ Stettfurt
 Hüttlingen, Thundorf
 Wolfsbüel
 197 Kiesweiher Weidacker
-Uesslingen-Buch26
+Uesslingen-Buch29
 200 Googlete
 Uesslingen-Buch
 213 Bommer Weiher
@@ -3615,15 +3633,17 @@ Kreuzlingen
 2001
 2001
 
+2007
+
 Das Objekt befindet sich in den Gemeinden Amriswil, Zihlschlacht-Sitterdorf TG/
 Muolen SG.
 Das Objekt befindet sich in den Gemeinden Uesslingen-Buch TG/Altikon ZH.
 
-2007
+23
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -3697,7 +3717,7 @@ Seerhein Chuehorn – Paradies Tägerwilen
 Kiesgrube Wolfsbüel
 Wäldi
 Bichelsee
-Bichelsee-Balterswil27
+Bichelsee-Balterswil30
 Lommiser Riet
 Lommis
 Ägelsee
@@ -3797,7 +3817,9 @@ TI
 8 Vigna lunga – Trebbione
 10 Stagno di Progero
 
-27
+30
+
+24
 
 Arbedo-Castione
 Cadenazzo, Cugnasco,
@@ -3812,11 +3834,9 @@ Gudo
 
 Das Objekt befindet sich in den Gemeinden Bichelsee-Balterswil TG/Turbenthal ZH.
 
-23
-
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -3896,13 +3916,9 @@ TI
 241
 243
 
-28
-
-24
+31
 
 Gemeinde(n)
-
-Aufnahme
 
 Malcantone
 Isola Sgraver
@@ -3915,7 +3931,7 @@ Pescicoltura Golino
 Bolle di Magadino
 
 Gudo
-Lumino28
+Lumino31
 Medeglia
 Gudo, Sant’Antonino
 Biasca, Malvaglia
@@ -3974,7 +3990,7 @@ Meride
 Pra Coltello
 Novazzano
 
-Das Objekt befindet sich in den Gemeinden Lumino TI/San Vittore GR.
+Aufnahme
 
 Revision
 
@@ -3995,6 +4011,9 @@ Revision
 2001
 2001
 2001
+
+2007
+
 2001
 2001
 2001
@@ -4013,11 +4032,13 @@ Revision
 2001
 2001
 
-2007
+Das Objekt befindet sich in den Gemeinden Lumino TI/San Vittore GR.
+
+25
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -4119,8 +4140,6 @@ VD
 
 Gemeinde(n)
 
-Aufnahme
-
 Genestrerio, Ligornetto,
 Stabio
 Stabio
@@ -4148,6 +4167,17 @@ Besazio, Ligornetto
 Novazzano
 Castel S.Pietro
 
+Aufnahme
+
+2001
+2001
+2001
+2001
+2001
+2001
+2007
+2001
+2001
 2007
 2001
 2001
@@ -4184,19 +4214,10 @@ Penthéréaz
 2001
 2003
 
-Revision
-
-2001
-2001
-2001
-2001
-2001
-2001
-2007
-2001
-2001
-
 Kanton Waadt
+
+26
+
 Grand Marais
 Les Mossières
 Borire, Corjon
@@ -4205,9 +4226,12 @@ Lac Coffy, Bois Ramel
 2001
 2001
 2001
-25
+
+Revision
 
 451.34
+
+Amphibienlaichgebiete
 
 Nr.
 
@@ -4230,8 +4254,6 @@ VD
 VD
 VD
 VD
-
-Natur- und Heimatschutz
 
 Lokalität
 
@@ -4320,7 +4342,6 @@ VS
 VS
 VS
 VS
-26
 
 26
 28
@@ -4373,9 +4394,11 @@ Fiesch
 2007
 2003
 
+27
+
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -4411,7 +4434,7 @@ La Chaux-de-Fonds
 Les Brenets
 Cortaillod
 Bevaix, Cortaillod
-La Chaux-de-Fonds29
+La Chaux-de-Fonds32
 
 2001
 2003
@@ -4565,7 +4588,9 @@ Douves
 Rappes
 Château de Choulex
 
-29
+32
+
+28
 
 2007
 2007
@@ -4576,11 +4601,9 @@ Château de Choulex
 
 Das Objekt liegt in den Gemeinden La Chaux-de-Fonds NE/La Ferrière BE/Les Bois JU.
 
-27
-
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -4599,11 +4622,6 @@ GE
 50
 59
 68
-
-Bistoquette et Paradis
-Combes Chappuis
-Dolliets
-Miolan
 
 JU
 JU
@@ -4633,20 +4651,6 @@ JU
 4200
 4300
 
-Les Esserts
-Sous Bâme
-En Cortio
-Le Colliard
-Bois de Chaux
-Combe Tabeillon
-Combe du Bez
-Foradrai
-Les Charbonnières
-Moulin de Bavelier
-La Réselle
-Le Refrain – La Bouège
-Les Saignes
-
 JU
 JU
 JU
@@ -4663,9 +4667,12 @@ JU
 5413
 5600
 
-Gemeinde(n)
+Bistoquette et Paradis
+Combes Chappuis
+Dolliets
+Miolan
 
-Aufnahme
+Gemeinde(n)
 
 Cartigny, Bernex,
 Aire-la-Ville
@@ -4674,7 +4681,63 @@ Versoix
 Jussy, Presinge
 Meinier, Choulex
 
+Aufnahme
+
+Revision
+
 2007
+2007
+2007
+2007
+2007
+
+Kanton Jura
+Les Esserts
+Sous Bâme
+En Cortio
+Le Colliard
+Bois de Chaux
+Combe Tabeillon
+Combe du Bez
+Foradrai
+Les Charbonnières
+Moulin de Bavelier
+La Réselle
+Le Refrain – La Bouège
+Les Saignes
+
+JU
+JU
+
+La Sagne à Droz
+La Vauchotte – Bois Banal
+Dos le Cras
+Plain de Saigne
+La Goule – Le Theusseret
+La Bouège – La Goule
+Bois Banal – Moulin
+Jeannotat
+5606 Les Pommerats
+5701 La Gruère
+
+JU
+
+5702 Les Royes
+
+JU
+JU
+JU
+JU
+
+5800
+6400
+6600
+6604
+
+Côte d’Oye
+Etangs de Vendlincourt
+Lorette
+Bellefontaine
 
 Boécourt
 Courfaivre
@@ -4725,50 +4788,8 @@ Saint-Ursanne
 2001
 2001
 
-Revision
-
-2007
-2007
-2007
 2007
 
-Kanton Jura
-
-JU
-JU
-
-La Sagne à Droz
-La Vauchotte – Bois Banal
-Dos le Cras
-Plain de Saigne
-La Goule – Le Theusseret
-La Bouège – La Goule
-Bois Banal – Moulin
-Jeannotat
-5606 Les Pommerats
-5701 La Gruère
-
-JU
-
-5702 Les Royes
-
-JU
-JU
-JU
-JU
-
-5800
-6400
-6600
-6604
-
-28
-
-Côte d’Oye
-Etangs de Vendlincourt
-Lorette
-Bellefontaine
-
 2001
 2001
 2001
@@ -4782,14 +4803,13 @@ Bellefontaine
 2001
 2001
 2001
-
-2007
+29
 
 451.34
 
-Amphibienlaichgebiete
-
 Nr.
+
+Natur- und Heimatschutz
 
 Lokalität
 
@@ -4811,7 +4831,7 @@ Bonfol
 Coeuve
 Courgenay
 Damphreux
-Les Bois30
+Les Bois33
 
 Aufnahme
 
@@ -4835,6 +4855,12 @@ BE
 8700
 1139
 
+33
+
+Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
+
+30
+
 2003
 2001
 2001
@@ -4844,17 +4870,11 @@ BE
 2003
 2001
 
-30
-
-Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
-
-29
-
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
-Anhang 231
+Anhang 234
 (Art. 1 Abs. 2)
 
 Liste der Amphibienlaichgebiete von nationaler Bedeutung –
@@ -4863,9 +4883,11 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)32
+Gemeinde(n)35
 
 Aufnahme
+
+Revision
 
 Kanton Zürich
 ZH
@@ -4889,7 +4911,7 @@ ZH
 (Tobelacker)
 542 Lehmgrube Häuli
 591 Kiesgrube Riedt
-636 Laichgebiet TambrigOberholz
+636 Laichgebiet Tambrig-Oberholz
 704 Lehmgrube Tonwarenfabrik
 712 Ziegelei Rafz
 883 Kiesgrubenbiotope Zimiker
@@ -4954,10 +4976,8 @@ BE
 BE
 BE
 
-31
-32
-
-30
+34
+35
 
 19 Kies- und Betonwerk
 Bangerter
@@ -4975,11 +4995,11 @@ Aufnahme 2003: Amtliches Gemeindeverzeichnis der Schweiz, Mutation Nr. 58,
 Februar 2002.
 Aufnahme 2007: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 2006.
 
-Revision
+31
 
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
 Nr.
 
@@ -5062,8 +5082,6 @@ Villarepos, Wallenried
 2001
 2001
 
-Revision
-
 Kanton Luzern
 LU
 LU
@@ -5131,17 +5149,20 @@ FR
 142
 
 Kanton Freiburg
+
+32
+
 Le Villaret
 La Delèse
 Côte à Bourgeois
 Vurzy
 Les Baumes
 
-31
+Revision
 
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -5227,6 +5248,8 @@ Wettingen
 2001
 2001
 
+Revision
+
 Kanton Solothurn
 SO
 SO
@@ -5300,23 +5323,19 @@ AG 758 Kiesgrube Honert
 AG 830 Steinbruch Gabenchopf
 AG 2013 Lugibach
 
-32
-
-Revision
+33
 
 451.34
 
-Amphibienlaichgebiete
-
 Nr.
+
+Natur- und Heimatschutz
 
 Lokalität
 
 Gemeinde(n)
 
 Aufnahme
-
-Revision
 
 Kanton Thurgau
 TG
@@ -5391,31 +5410,32 @@ Kanton Genf
 
 Kanton Jura
 
-33
+34
+
+Revision
+
+Amphibienlaichgebiete
 
 451.34
-
-Natur- und Heimatschutz
-
 Anhang 3
 (Art. 4 Abs. 1)
 
 Umschreibung der Amphibienlaichgebiete
-von nationaler Bedeutung33
+von nationaler Bedeutung36
 
-33
-
-34
+36
 
 Der Text dieses Anhangs und seiner Änd. wird in der AS nicht veröffentlicht (siehe
 AS 2003 4147, 2007 2619). Nach Art. 4 Abs. 2 kann er jederzeit beim Bundesamt für
 Umwelt und bei den Kantonen eingesehen werden.
 
+35
+
 451.34
 
-Amphibienlaichgebiete
+Natur- und Heimatschutz
 
-Anhang 434
+Anhang 437
 (Art. 16 Abs. 1)
 
 Liste der nicht definitiv bereinigten Amphibienlaichgebiete
@@ -5516,18 +5536,18 @@ Ennetmoos
 
 Kanton Zug
 
-34
+37
+
+36
 
 Menzingen
 
 Fassung gemäss Ziff. I Abs. 1 der V vom 16. Mai 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2619).
 
-35
-
 451.34
 
-Natur- und Heimatschutz
+Amphibienlaichgebiete
 
 Nr.
 
@@ -5651,9 +5671,6 @@ Eichholz
 Bremgarten, FischbachGöslikon
 
 Kanton Tessin
-
-36
-
 Lanca Sant’Antonino
 Lanche Al Pizzante
 Palazzetta – Sta. Margherita –
@@ -5663,11 +5680,13 @@ Sementina
 Cugnasco, Locarno
 Stabio
 
+37
+
 451.34
 
-Amphibienlaichgebiete
-
 Nr.
+
+Natur- und Heimatschutz
 
 Lokalität
 
@@ -5804,6 +5823,9 @@ Yvonand
 Yvonand
 
 Kanton Wallis
+
+38
+
 Port-Valais
 Fully
 Troistorrents
@@ -5814,13 +5836,11 @@ Nendaz
 Chermignon
 Collombey-Muraz
 
-37
-
 451.34
 
-Nr.
+Amphibienlaichgebiete
 
-Natur- und Heimatschutz
+Nr.
 
 Lokalität
 
@@ -5842,10 +5862,16 @@ La Chaux-de-Fonds
 Kanton Jura
 JU
 
-38
-
 7801
 
 Place d’armes, le Nalé
 
 Bure
+
+39
+
+451.34
+
+40
+
+Natur- und Heimatschutz
