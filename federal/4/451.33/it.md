@@ -4,8 +4,8 @@ sr: "451.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092"
 title: "Ordinanza del 7 settembre 1994 sulla protezione delle paludi d'importanza nazionale (Ordinanza sulle paludi)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20080101-it-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2092_2092_2092/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2092_2092_2092-20100201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla protezione delle paludi d’importanza nazionale
 451.33
 
 (Ordinanza sulle paludi)
-del 7 settembre 1994 (Stato 1° gennaio 2008)
+del 7 settembre 1994 (Stato 1° febbraio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
@@ -50,7 +50,9 @@ netto sufficienti dal punto di vista ecologico. Sentono dapprima i proprietari f
 e i gestori, quali agricoltori e selvicoltori, nonché i titolari di concessioni e autorizzazioni per costruzioni ed impianti.
 2 Nell’ambito di concezioni e piani settoriali della Confederazione che si riferiscono
 a costruzioni ed impianti, i Cantoni sentono anche i servizi federali competenti.
+3 Se non sono stati ancora definiti i tracciati di confine, l’autorità cantonale com-
 
+petente adotta, su richiesta, provvedimenti per l’accertamento dell’appartenenza di
 RU 1994 2092
 1
 RS 451
@@ -71,9 +73,6 @@ all’art. 18a LPN (RU 2003 249).
 
 Protezione della natura e del paesaggio
 
-3 Se non sono stati ancora definiti i tracciati di confine, l’autorità cantonale com-
-
-petente adotta, su richiesta, provvedimenti per l’accertamento dell’appartenenza di
 un fondo a un oggetto. Il richiedente deve poter dimostrare che tale accertamento ha
 un interesse degno di protezione.
 Art. 4
@@ -127,6 +126,8 @@ e.
 
 provvedimenti direttamente legati all’ubicazione presi per far fronte a
 catastrofi naturali vengano eseguiti nel pieno rispetto della natura ed esclusivamente per proteggere gli esseri umani; sono vietati i provvedimenti per
+proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone
+delimitate quali pericolose o in regioni notoriamente pericolose;
 
 Nuovo testo giusta il n. II 3 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
 ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
@@ -138,8 +139,6 @@ RS 813.12
 
 O sulle paludi
 
-proteggere costruzioni ed impianti attuati dopo il 1° giugno 1983 in zone
-delimitate quali pericolose o in regioni notoriamente pericolose;
 f.
 
 siano demoliti le costruzioni e gli impianti attuati dopo il 1° giugno 1983 e
@@ -196,6 +195,7 @@ Protezione cautelare
 Le costruzioni, gli impianti e le modificazioni del terreno come anche modificazioni
 notevoli dell’utilizzazione del suolo sono vietati fintanto che i Cantoni non avranno
 adottato provvedimenti di protezione e di manutenzione. I Cantoni possono autorizzare deroghe se compatibili con l’articolo 5.
+
 8
 9
 
@@ -241,8 +241,14 @@ Prestazioni della Confederazione
 previsti dalla presente ordinanza.
 2 Le indennità della Confederazione per i provvedimenti previsti agli articoli 3, 5 e 8
 
-della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 199110 sulla protezione della natura e del paesaggio.11
-Art. 1212
+della presente ordinanza sono rette dagli articoli 18 e 19 dell’ordinanza del 16 gennaio 199110 sulla protezione della natura e del paesaggio (OPN).11
+3 Se oggetti di cui alla presente ordinanza comprendono superfici che danno diritto a
+
+pagamenti diretti secondo l’articolo 4 dell’ordinanza del 7 dicembre 199812 sui
+pagamenti diretti, per tali superfici non sono versate indennità per la manutenzione
+secondo gli articoli 18 e 19 OPN ma contributi secondo l’articolo 3 capoverso 3
+dell’ordinanza del 4 aprile 200113 sulla qualità ecologica.14
+Art. 1215
 Art. 13
 
 Entrata in vigore
@@ -250,32 +256,44 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° ottobre 1994, eccettuato l’articolo 5
 
 capoverso 2 lettera f.
-2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modifica-
-
-zione della LPN13, proposta con messaggio del 26 giugno 199114.
 
 10
 11
-
 12
 13
 14
+15
 
 4
 
 RS 451.1
-Nuovo testo giusta il n. I 7 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta l'art. 18 n. 1 dell'O del 13 gen. 2010 sui prati secchi, in vigore
+dal 1° feb. 2010 (RS 451.37).
+RS 910.13
+RS 910.14
+Introdotto dall'art. 18 n. 1 dell'O del 13 gen. 2010 sui prati secchi, in vigore
+dal 1° feb. 2010 (RS 451.37).
 Abrogato dal n. I dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004 (RU 2004 1799).
-In vigore dal 1° feb. 1996.
-FF 1991 III 897
-
-451.33
 
 O sulle paludi
 
-Allegato 115
+451.33
+
+2 L’articolo 5 capoverso 2 lettera f entra in vigore simultaneamente alla modificazione della LPN16, proposta con messaggio del 26 giugno 199117.
+
+16
+17
+
+In vigore dal 1° feb. 1996.
+FF 1991 III 897
+
+5
+
+451.33
+
+Protezione della natura e del paesaggio
+
+Allegato 118
 (art. 1)
 
 Elenco delle paludi di importanza nazionale
@@ -323,7 +341,9 @@ Cantone di Zurigo
 Riet/Schwändi/Hiwiler Riet
 65 Freecht
 68 Auen
-15
+18
+
+6
 
 Langnau am Albis
 Ottenbach
@@ -397,6 +417,9 @@ Stäfa
 1994
 1994
 
+Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
+(RU 2007 2585).
+
 1996
 
 1996
@@ -409,12 +432,9 @@ Stäfa
 2004
 2007
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2585).
-
-5
-
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -461,11 +481,7 @@ N. Località
 862 Langenmoos
 865 Schachen
 868 Moos Schönenhof
-16
-
-6
-
-Protezione della natura e del paesaggio
+19
 
 Comune(i)
 
@@ -488,7 +504,7 @@ Hombrechtikon
 Fischenthal
 Rüti
 Rüti, Wald
-Turbenthal16
+Turbenthal19
 Gossau
 Bäretswil
 Bäretswil
@@ -513,8 +529,6 @@ Boppelsen
 Weiningen
 Dietikon
 Wallisellen
-
-La palude è situata nei Comuni di Turbenthal ZH/Bichelsee TG.
 
 Iscrizione
 
@@ -569,9 +583,11 @@ Revisioni
 1996
 1996
 
-451.33
+La palude è situata nei Comuni di Turbenthal ZH/Bichelsee TG.
 
-O sulle paludi
+7
+
+451.33
 
 N. Località
 
@@ -616,8 +632,12 @@ N. Località
 2207 Hüttenriet
 2209 Näppenacher
 2210 Hofhalden
-17
-18
+20
+21
+
+8
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -630,13 +650,13 @@ Schönenberg, Wädenswil
 Schönenberg
 Schönenberg
 Schönenberg
-Hütten17
+Hütten20
 Höri, Neerach, Niederglatt
 Kleinandelfingen
 Ossingen
 Ossingen
 Truttikon
-Waltalingen18
+Waltalingen21
 Hettlingen
 Hettlingen
 Dägerlen, Dinhard
@@ -664,6 +684,9 @@ Bäretswil
 Bäretswil
 Bäretswil
 Hittnau
+
+La palude è situata nei Comuni di Hütten ZH/Wollerau SZ.
+La palude è situata nei Comuni di Waltalingen ZH/Oberneunforn TG.
 
 Iscrizione
 
@@ -722,14 +745,9 @@ Revisioni
 
 1996
 
-La palude è situata nei Comuni di Hütten ZH/Wollerau SZ.
-La palude è situata nei Comuni di Waltalingen ZH/Oberneunforn TG.
-
-7
-
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -740,11 +758,11 @@ Seegräben, Pfäffikon
 2212 Robenhauserriet/Pfäffikersee Seegräben, Wetzikon,
 Pfäffikon
 2334 Weberzopf
-Richterswil19
+Richterswil22
 2616 Gubelried
 Schönenberg
 2779 Rüss-Spitz/Wannhüseren
-Maschwanden20
+Maschwanden23
 3848 Hagenholz
 Kappel am Albis
 3849 Chrutzelen
@@ -831,10 +849,8 @@ Gsteig
 Gsteig
 1620 Tschärzis
 Gsteig
-19
-20
-
-8
+22
+23
 
 2004
 1996
@@ -878,19 +894,20 @@ Gsteig
 1996
 1996
 1996
+1996
+
+1996
 
 La palude è situata nei Comuni di Richterswil ZH/Wollerau SZ.
 La palude è situata nei Comuni di Maschwanden ZH/Cham, Hünenberg ZG.
 
-1996
-
-1996
+9
 
 451.33
 
-O sulle paludi
-
 N. Località
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -938,14 +955,14 @@ Lenk
 1778 Lauenensee
 Lauenen
 2294 Le Fanel
-Gampelen, Ins21
+Gampelen, Ins24
 2376 Am See
 Mörigen, Täuffelen
 2377 Täuffeler Riet
 Täuffelen
 2383 Heidenweg
 Erlach, Twann
-2486 Wilermoos/Fräschelsweiher Kallnach22
+2486 Wilermoos/Fräschelsweiher Kallnach25
 2489 Wengi Moos
 Wengi
 2620 Chänelegg
@@ -974,8 +991,13 @@ Zweisimmen
 3040 Fäng/Hinder der Egg/Göüch Saanen
 3046 Lerchmatt/Schmittmoos
 Thierachern
-21
-22
+24
+25
+
+10
+
+La palude è situata nei Comuni di Gampelen, Ins BE/Marin-Epagnier NE.
+La palude è situata nei Comuni di Kallnach BE/Fräschels FR.
 
 1996
 1996
@@ -1044,12 +1066,9 @@ Revisioni
 1996
 1996
 
-La palude è situata nei Comuni di Gampelen, Ins BE/Marin-Epagnier NE.
-La palude è situata nei Comuni di Kallnach BE/Fräschels FR.
-
-9
-
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -1076,8 +1095,6 @@ N. Località
 3115 Moor westl. Wissenbach/
 Grunigel
 3118 Stierenberg/Alp Brändli
-
-Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -1143,7 +1160,7 @@ Guggisberg
 3135 Stierenmoos/Im lätzen Hengst Rüschegg
 3360 Schönisei/Harzisboden
 Habkern, Oberried am
-Brienzersee23
+Brienzersee26
 3457 Schöriz
 Horrenbach-Buchen,
 Sigriswil
@@ -1165,9 +1182,13 @@ Habkern
 3476 Moor zwischen Lombachalp Habkern
 und Teufen
 
-23
+26
 
-10
+1996
+1996
+1996
+
+1998
 
 1996
 1996
@@ -1188,17 +1209,13 @@ und Teufen
 
 La palude è situata nei Comuni di Habkern, Oberried am Brienzersee BE/Flühli LU.
 
-1996
-1996
-1996
-
-1998
+11
 
 451.33
 
-O sulle paludi
-
 N. Località
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -1285,6 +1302,7 @@ Grindelwald
 Grindelwald
 3599 nordöstlich Oberläger
 Grindelwald
+12
 
 Iscrizione
 
@@ -1327,11 +1345,6 @@ Revisioni
 1996
 1996
 1994
-
-1996
-
-1996
-
 1996
 1996
 1998
@@ -1339,11 +1352,14 @@ Revisioni
 1996
 1996
 1996
-11
+
+1996
+
+1996
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -1463,8 +1479,6 @@ Cantone di Lucerna
 2402 Wauwilermoos
 2403 Hagimoos
 
-12
-
 Adligenswil, Meggen
 Adligenswil, Udligenswil
 Ebikon
@@ -1497,16 +1511,17 @@ Kottwil
 1994
 1996
 1994
-1994
-1994
 
 1996
 
 1996
+
+1994
+1994
+
+13
 
 451.33
-
-O sulle paludi
 
 N. Località
 
@@ -1549,13 +1564,17 @@ Sattelpass
 3328 Wasserfallenegg/Grön
 3352 Müseren
 3353 Südlich Ober Saffertberg
-24
-25
-26
 27
 28
 29
 30
+31
+32
+33
+
+14
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -1568,13 +1587,13 @@ Nottwil
 Menznau
 Aesch, Mosen
 Schwarzenberg
-Kriens, Schwarzenberg24
+Kriens, Schwarzenberg27
 Schwarzenberg
 Schwarzenberg
 Kriens
 Horw
-Entlebuch25
-Udligenswil26
+Entlebuch28
+Udligenswil29
 Escholzmatt, Flühli
 Flühli
 Flühli
@@ -1582,8 +1601,8 @@ Flühli
 Flühli
 Flühli
 Flühli
-Entlebuch27
-Entlebuch28
+Entlebuch30
+Entlebuch31
 Flühli
 Flühli
 Flühli
@@ -1592,9 +1611,9 @@ Flühli
 Flühli
 Flühli
 Flühli
-Flühli29
+Flühli32
 Flühli
-Flühli30
+Flühli33
 
 1994
 1994
@@ -1641,6 +1660,14 @@ Flühli
 1994
 1996
 
+La palude è situata nei Comuni di Kriens, Schwarzenberg LU/Hergiswil NW.
+La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
+La palude è situata nei Comuni di Udligenswil LU/Küssnacht am Rigi SZ.
+La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
+La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
+La palude è situata nei Comuni di Flühli LU/Giswil OW.
+La palude è situata nei Comuni di Flühli LU/Giswil OW.
+
 Revisioni
 
 1996
@@ -1650,17 +1677,9 @@ Revisioni
 1996
 2007
 
-La palude è situata nei Comuni di Kriens, Schwarzenberg LU/Hergiswil NW.
-La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
-La palude è situata nei Comuni di Udligenswil LU/Küssnacht am Rigi SZ.
-La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
-La palude è situata nei Comuni di Entlebuch LU/Sarnen OW.
-La palude è situata nei Comuni di Flühli LU/Giswil OW.
-La palude è situata nei Comuni di Flühli LU/Giswil OW.
-
-13
-
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -1705,12 +1724,8 @@ Stächtenmösli
 3729 Oberer Fischerenboden
 3802 Hinter Rohren
 
-31
-32
-
-14
-
-Protezione della natura e del paesaggio
+34
+35
 
 Comune(i)
 
@@ -1719,7 +1734,7 @@ Iscrizione
 Flühli
 Flühli
 Flühli
-Flühli31
+Flühli34
 Marbach
 Entlebuch
 
@@ -1760,7 +1775,7 @@ Entlebuch
 Entlebuch
 Entlebuch
 Hasle
-Entlebuch32
+Entlebuch35
 Marbach
 Marbach
 Marbach
@@ -1800,14 +1815,16 @@ Schwarzenberg
 
 Revisioni
 
+1996
+
 La palude è situata nei Comuni di Flühli LU/Habkern, Oberried am Brienzersee BE.
 La palude è situata nei Comuni di Entlebuch LU/Alpnach OW.
 
-1996
+15
 
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -1834,7 +1851,7 @@ Cantone di Uri
 2744 Seedorfer Ried
 2760 Fulensee
 
-Andermatt33
+Andermatt36
 Spiringen
 Spiringen
 Göschenen
@@ -1874,13 +1891,13 @@ Einsiedeln
 Einsiedeln
 Einsiedeln
 Einsiedeln
-Wollerau34
+Wollerau37
 Arth
 Gersau
 Vorderthal
 Vorderthal
 Vorderthal
-Schübelbach, Reichenburg35
+Schübelbach, Reichenburg38
 Schübelbach
 Innerthal
 
@@ -1938,9 +1955,15 @@ Hinter Gwürz
 1720 Salzläcki
 1731 Pragel
 1832 Rüschenzopf
-33
-34
-35
+36
+37
+38
+
+16
+
+La palude è situata nei Comuni di Andermatt UR/Tujetsch GR.
+La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
+La palude è situata nei Comuni di Schübelbach, Reichenburg/SZ Bilten GL.
 
 2007
 
@@ -1948,13 +1971,9 @@ Hinter Gwürz
 
 2007
 
-La palude è situata nei Comuni di Andermatt UR/Tujetsch GR.
-La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
-La palude è situata nei Comuni di Schübelbach, Reichenburg/SZ Bilten GL.
-
-15
-
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -1983,15 +2002,13 @@ N. Località
 2709 Glattalp
 2896 Schlänggli-Biberbrugg
 
-Protezione della natura e del paesaggio
-
 Comune(i)
 
-Innerthal36
+Innerthal39
 Wangen
-Rothenthurm37
+Rothenthurm40
 Feusisberg
-Wollerau38
+Wollerau41
 Feusisberg, Wollerau
 Einsiedeln
 Einsiedeln
@@ -2029,7 +2046,7 @@ Ingenbohl
 3001 Schlittenried
 Küssnacht am Rigi
 3002 Weiherried
-Küssnacht am Rigi39
+Küssnacht am Rigi42
 3017 Langerli/Riedhütte/Rohrboden Lauerz
 3020 Schornen
 Schwyz
@@ -2043,12 +2060,10 @@ Arth, Lauerz, Steinen
 Sattel
 3153 Eigenrieter
 Einsiedeln
-36
-37
-38
 39
-
-16
+40
+41
+42
 
 Iscrizione
 
@@ -2076,6 +2091,12 @@ Iscrizione
 1994
 1998
 1996
+
+Revisioni
+
+1998/
+2007
+
 1994
 1994
 1998
@@ -2098,14 +2119,9 @@ La palude è situata nei Comuni di Rothenthurm SZ/Oberägeri ZG.
 La palude è situata nei Comuni di Wollerau SZ/Hütten ZH.
 La palude è situata nei Comuni di Küssnacht am Rigi SZ/Udligenswil LU.
 
-Revisioni
-
-1998/
-2007
+17
 
 451.33
-
-O sulle paludi
 
 N. Località
 
@@ -2152,6 +2168,10 @@ Unter Heikentobel
 3244 Strit
 3246 Chaisten
 3248 Seebli, Fuederegg
+
+18
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -2249,11 +2269,9 @@ Revisioni
 
 1996
 
-17
-
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -2304,11 +2322,9 @@ Cantone di Obvaldo
 3274 Glaubenberg/Hinter Rotbach
 3275 Chli Trogen
 3276 Münchenboden/Ochsenalp
-40
-41
-42
-
-18
+43
+44
+45
 
 Kerns
 Kerns
@@ -2323,7 +2339,7 @@ Sachseln
 Engelberg
 Alpnach
 Alpnach
-Alpnach40
+Alpnach43
 Alpnach
 Alpnach
 Alpnach
@@ -2346,61 +2362,63 @@ Giswil
 Sarnen
 Sarnen
 Sarnen
-Sarnen41
-Sarnen42
+Sarnen44
+Sarnen45
 Giswil, Sarnen
 Giswil, Sarnen
+
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+1996
+
+1996
 
 La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
 La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
 La palude è situata nei Comuni di Sarnen OW/Entlebuch LU.
 
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-1996
-
-1996
+19
 
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -2430,10 +2448,10 @@ Comune(i)
 Iscrizione
 
 Giswil
-Giswil43
+Giswil46
 Giswil
 Giswil
-Giswil44
+Giswil47
 
 1996
 1996
@@ -2454,7 +2472,7 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
-Alpnach45
+Alpnach48
 
 1996
 1996
@@ -2481,7 +2499,7 @@ Emmetten
 Emmetten
 Wolfenschiessen
 Wolfenschiessen
-Hergiswil46
+Hergiswil49
 Hergiswil
 Stansstad
 Dallenwil
@@ -2505,12 +2523,6 @@ Dallenwil
 1994
 1994
 
-Revisioni
-
-1996
-
-1996
-
 Cantone di Nidvaldo
 1957 Grossriet/Gnappiriet
 2583 Eggen Rieter
@@ -2529,21 +2541,27 @@ Cantone di Nidvaldo
 2987 Eggwaldried
 2991 Vorderegg
 
-43
-44
-45
 46
+47
+48
+49
+
+20
 
 La palude è situata nei Comuni di Giswil OW/Flühli LU.
 La palude è situata nei Comuni di Giswil OW/Flühli LU.
 La palude è situata nei Comuni di Alpnach OW/Entlebuch LU.
 La palude è situata nei Comuni di Hergiswil NW/Kriens, Schwarzenberg LU.
 
-19
+Revisioni
+
+1996
+
+1996
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -2574,9 +2592,9 @@ Cantone di Glarona
 3697 Blossen
 
 Mollis
-Bilten47
+Bilten50
 Bilten
-Oberurnen48
+Oberurnen51
 Oberurnen
 Näfels, Oberurnen
 Näfels
@@ -2617,8 +2635,8 @@ Walchwil
 Unterägeri
 Unterägeri
 Oberägeri
-Oberägeri49
-Cham, Hünenberg50
+Oberägeri52
+Cham, Hünenberg53
 Baar
 Baar, Steinhausen
 Menzingen, Neuheim
@@ -2651,6 +2669,10 @@ Zug
 1994
 1994
 
+1996
+
+1996
+
 Cantone di Zugo
 1223 Heumoos
 1224 Chnoden
@@ -2671,25 +2693,21 @@ Cantone di Zugo
 2820 Schindellegi
 2830 Zigermoos
 2839 Golperen/Girenmoos
-47
-48
-49
 50
-
-20
+51
+52
+53
 
 La palude è situata nei Comuni di Bilten GL/Schübelbach, Reichenburg SZ.
 La palude è situata nei Comuni di Oberurnen GL/Innerthal SZ.
 La palude è situata nei Comuni di Oberägeri ZG/Rothenthurm SZ.
 La palude è situata nei Comuni di Cham, Hünenberg ZG/Maschwanden ZH.
 
-1996
-
-1996
+21
 
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -2774,7 +2792,7 @@ Oberägeri
 
 645 Grèves du lac
 
-Delley51
+Delley54
 
 1994
 
@@ -2792,9 +2810,9 @@ Delley51
 1114 Lac de Seedorf
 1118 Düdingermoos
 
-Gletterens, Portalban52
+Gletterens, Portalban55
 Autavaux
-Forel53
+Forel56
 Châbles, Cheyres, Font
 Estavayer-le-Lac
 Galmiz, Muntelier
@@ -2802,7 +2820,7 @@ Maules
 Villaraboud
 Le Crêt
 Fiaugères, Porsel
-Cheyres54
+Cheyres57
 Corjolens, Noréaz
 Düdingen
 
@@ -2824,10 +2842,17 @@ Revisioni
 
 Cantone di Friburgo
 
-51
-52
-53
 54
+55
+56
+57
+
+22
+
+La palude è situata nei Comuni di Delley FR/Chabrey, Champmartin, Cudrefin VD.
+La palude è situata nei Comuni di Gletterens, Portalban FR/Chevroux VD.
+La palude è situata nei Comuni di Forel FR/Chevroux VD.
+La palude è situata nei Comuni di Cheyres FR/Yvonand VD.
 
 2001/
 2007
@@ -2838,16 +2863,9 @@ Cantone di Friburgo
 1996
 1996
 
-La palude è situata nei Comuni di Delley FR/Chabrey, Champmartin, Cudrefin VD.
-La palude è situata nei Comuni di Gletterens, Portalban FR/Chevroux VD.
-La palude è situata nei Comuni di Forel FR/Chevroux VD.
-La palude è situata nei Comuni di Cheyres FR/Yvonand VD.
-
-21
-
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -2891,15 +2909,15 @@ Jaun
 Charmey
 Echarlens
 Châtel-Saint-Denis
-Saint-Martin55
+Saint-Martin58
 Semsales
 Enney
 Charmey
-Charmey56
+Charmey59
 Gruyères
 Cerniat
 Plaffeien
-Fräschels57
+Fräschels60
 Galmiz
 Châtel-Saint-Denis
 Semsales
@@ -2931,7 +2949,7 @@ Ramsen
 1994
 1994
 
-Gais58
+Gais61
 Gais
 
 1994
@@ -2956,23 +2974,23 @@ Cantone di Sciaffusa
 Cantone di Appenzello Esterno
 108 Höch Hirschberg
 111 Gross Moos/Rietlerwald
-55
-56
-57
 58
+59
+60
+61
 
-22
+1996
 
 La palude è situata nei Comuni di Saint-Martin FR/La Rogivue VD.
 La palude è situata nei Comuni di Charmey FR/Rougemont VD.
 La palude è situata nei Comuni di Fräschels FR/Kallnach BE.
 La palude è situata nei Comuni di Gais AR/Appenzell, Rüte AI.
 
-1996
+23
 
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -3003,7 +3021,7 @@ Revisioni
 Gais
 Gais
 Urnäsch
-Hundwil59
+Hundwil62
 Urnäsch
 Urnäsch
 
@@ -3031,14 +3049,14 @@ Urnäsch
 1996
 
 Urnäsch
-Hundwil, Urnäsch60
+Hundwil, Urnäsch63
 Hundwil, Urnäsch
 
 1994
 1994
 1994
 
-Appenzell, Rüte61
+Appenzell, Rüte64
 Gonten
 Gonten
 Gonten
@@ -3049,7 +3067,7 @@ Schwende
 Gonten
 Gonten
 Schwende
-Schwende62
+Schwende65
 Schwende
 
 1996
@@ -3114,22 +3132,24 @@ Cantone di San Gallo
 163 Moore auf dem Rickenpass
 164 Bodenwis
 166 südöstlich Niderlaad
-59
-60
-61
 62
+63
+64
+65
 
-1996
-1996
+24
 
 La palude è situata nei Comuni di Hundwil AR/Schwende AI.
 La palude è situata nei Comuni di Hundwil, Urnäsch AR/Krummenau SG.
 La palude è situata nei Comuni di Appenzell, Rüte AI/Gais AR.
 La palude è situata nei Comuni di Schwende AI/Hundwil AR.
 
-23
+1996
+1996
 
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -3175,11 +3195,7 @@ N. Località
 546 Oberhag/Müselen/Langriet
 550 Schwendiseen
 551 Munzenriet
-63
-
-24
-
-Protezione della natura e del paesaggio
+66
 
 Comune(i)
 
@@ -3205,6 +3221,10 @@ Eschenbach
 Schmerikon
 Benken, Kaltbrunn, Uznach
 
+1996
+1996
+1994
+1996
 1994
 1994
 1994
@@ -3221,7 +3241,7 @@ Benken, Kaltbrunn, Uznach
 1994
 
 Gommiswald
-Bronschhofen63
+Bronschhofen66
 Muolen
 Niederhelfenschwil
 Zuzwil
@@ -3270,13 +3290,6 @@ Wildhaus
 1994
 1994
 
-La palude è situata nei Comuni di Bronschhofen SG/Wuppenau TG.
-
-1996
-1996
-1994
-1996
-
 Revisioni
 
 1996
@@ -3291,9 +3304,11 @@ Revisioni
 1996
 1996
 
-451.33
+La palude è situata nei Comuni di Bronschhofen SG/Wuppenau TG.
 
-O sulle paludi
+25
+
+451.33
 
 N. Località
 
@@ -3339,7 +3354,11 @@ und Schartegg
 922 nordöstlich Chüeboden
 926 Feldmoos
 930 Schneit
-64
+67
+
+26
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -3418,7 +3437,7 @@ Krummenau
 1996
 1994
 
-Krummenau64
+Krummenau67
 Ebnat-Kappel
 Ebnat-Kappel
 Nesslau
@@ -3447,15 +3466,13 @@ Revisioni
 1996
 1994
 
-1996
-
 La palude è situata nei Comuni di Krummenau SG/Hundwil, Urnäsch AR.
 
-25
+1996
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -3583,6 +3600,10 @@ Sent
 1994
 1994
 
+1996
+
+1996
+
 Cantone dei Grigioni
 438 Sältenüeb
 453 Cani
@@ -3603,15 +3624,9 @@ Cantone dei Grigioni
 685 Buffalora
 691 Palü Marscha
 
-26
-
-1996
-
-1996
+27
 
 451.33
-
-O sulle paludi
 
 N. Località
 
@@ -3660,6 +3675,9 @@ Plustorna
 976 Tanail
 991 Alp Trida
 992 Alp Bella
+28
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -3717,6 +3735,36 @@ Luzein
 1994
 1994
 1994
+1994
+1994
+1994
+1998
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1994
+1998
+1998
+1994
+1994
 
 Luzein
 Fideris
@@ -3730,44 +3778,11 @@ Samnaun
 
 Revisioni
 
-1994
-1994
-1994
-1998
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1994
-1998
-1998
-1994
-1994
-
-27
-
 451.33
 
-N. Località
+O sulle paludi
 
-Protezione della natura e del paesaggio
+N. Località
 
 Comune(i)
 
@@ -3837,7 +3852,7 @@ Mesocco
 1640 Bosch de San Remo
 Mesocco
 1643 Oberalppass
-Tujetsch65
+Tujetsch68
 1644 Tgatlems
 Tujetsch
 1645 Plaun Pardatsch/Crest Darvun Tujetsch
@@ -3856,64 +3871,62 @@ Tujetsch
 Vals
 1694 Tgiern Grond
 Trun
-65
-
-28
-
-La palude è situata nei Comuni di Tujetsch GR/Andermatt UR.
+68
 
 Iscrizione
 
-1994
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1996
-1998
-1998
-1994
-1994
-1998
-1994
-1998
-1998
-1994
-1994
-1994
-1996
-1994
-1994
-1994
-1994
-1996
-1994
-1994
-1996
-1994
-1994
-1998
-1996
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-
 Revisioni
 
-451.33
+1994
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1996
+1998
+1998
+1994
+1994
+1998
+1994
+1998
+1998
+1994
+1994
+1994
+1996
+1994
+1994
+1994
+1994
+1996
+1994
+1994
+1996
+1994
+1994
+1998
+1996
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
 
-O sulle paludi
+La palude è situata nei Comuni di Tujetsch GR/Andermatt UR.
+
+29
+
+451.33
 
 N. Località
 
@@ -3961,7 +3974,11 @@ la Palza
 2242 Muotta da Güvè/
 Chantunatsch
 2243 Chalcheras
-66
+69
+
+30
+
+Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -3970,7 +3987,7 @@ Iscrizione
 Trun
 Obersaxen
 Medel (Lucmagn)
-Vrin66
+Vrin69
 Innerferrera
 Avers
 Avers
@@ -4057,15 +4074,13 @@ Sils i. E./Segl
 
 1994
 
-Revisioni
-
 La palude è situata nei Comuni di Vrin GR/Aquila TI.
 
-29
+Revisioni
 
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
@@ -4138,6 +4153,32 @@ Böttstein
 1994
 1994
 
+Leuggern
+Arni
+Fischbach-Göslikon
+Niederwil
+Fischbach-Göslikon
+Bergdietikon
+Merenschwand
+Mühlau
+Merenschwand
+Oberlunkhofen,
+Rottenschwil
+Boniswil, Seengen
+
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+1994
+
+Revisioni
+
 Cantone di Argovia
 5 Rüssmatten
 306 Sibeneichen
@@ -4165,32 +4206,6 @@ Stausee
 2786 Schachen Oberlunkhofen
 2787 Boniswiler-Seenger Ried
 
-30
-
-Leuggern
-Arni
-Fischbach-Göslikon
-Niederwil
-Fischbach-Göslikon
-Bergdietikon
-Merenschwand
-Mühlau
-Merenschwand
-Oberlunkhofen,
-Rottenschwil
-Boniswil, Seengen
-
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
-1994
 1994
 1994
 1994
@@ -4198,11 +4213,13 @@ Boniswil, Seengen
 1994
 1994
 
-Revisioni
+1994
+
+31
 
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -4240,9 +4257,9 @@ Märwiler Riet
 Alterswilen
 Kreuzlingen
 Sulgen, Hessenreuti
-Wuppenau67
+Wuppenau70
 Aadorf
-Bichelsee68
+Bichelsee71
 Fischingen
 Fischingen, Wiezikon
 Wilen bei Wil, Busswil
@@ -4271,17 +4288,12 @@ Friltschen
 Eschenz
 Tägerwilen
 Ermatingen, Gottlieben
-Oberneunforn69
+Oberneunforn72
 Egnach, Salmsach
 
 1994
 1994
 1996
-1994
-1996
-1996
-1996
-1994
 1994
 
 Olivone
@@ -4293,7 +4305,7 @@ Quinto
 Dalpe
 Chironico
 Fusio
-Aquila70
+Aquila73
 Locarno
 Gudo
 Sementina
@@ -4315,6 +4327,12 @@ Cugnasco, Locarno
 1994
 
 1996
+1996
+1996
+1994
+1994
+
+1996
 
 Cantone Ticino
 335 Alpe Gana
@@ -4331,21 +4349,23 @@ Cantone Ticino
 2301 Malcantone
 2302 Lanca Sant’Antonio
 2303 Isoletta
-67
-68
-69
 70
+71
+72
+73
 
-1996
+32
 
 La palude è situata nei Comuni di Wuppenau TG/Bronschhofen SG.
 La palude è situata nei Comuni di Bichelsee TG/Turbenthal ZH.
 La palude è situata nei Comuni di Oberneunforn TG/Waltalingen ZH.
 La palude è situata nei Comuni di Aquila TI/Vrin GR.
 
-31
+1996
 
 451.33
+
+O sulle paludi
 
 N. Località
 
@@ -4391,10 +4411,6 @@ N. Località
 2666 Pinett (Ritom)
 3704 Verengo
 3727 Piano di Arbigo 5
-
-32
-
-Protezione della natura e del paesaggio
 
 Comune(i)
 
@@ -4493,9 +4509,11 @@ Revisioni
 1996
 1996
 
+33
+
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
@@ -4530,15 +4548,15 @@ Le Chenit
 Le Chenit
 Ballens, Yens
 Chabrey, Champmartin,
-Cudrefin71
-Chevroux72
-Chevroux73
+Cudrefin74
+Chevroux75
+Chevroux76
 Cudrefin
 Chavornay
 Cheseaux-Noréaz,
 Yverdon-les-Bains
 Yvonand
-Yvonand74
+Yvonand77
 Bettens, Bournens
 Ormont-Dessous
 Ormont-Dessus
@@ -4591,20 +4609,21 @@ la Côte, sud-est
 1400 Les Mosses de la Rogivue
 1421 Les Tenasses
 1424 Les Chapelles
-1425 Fessu Derrière
-71
-72
-73
+
 74
 75
+76
+77
+78
+
+34
 
 Noville
 Noville
 Noville
-La Rogivue75
+La Rogivue78
 Blonay, Saint-LégierLa Chiésaz
 Rougemont
-Rougemont76
 
 1998
 1994
@@ -4625,6 +4644,13 @@ Rougemont76
 1994
 1994
 1994
+1994
+
+La palude è situata nei Comuni di Chabrey, Champmartin, Cudrefin VD/Delley FR.
+La palude è situata nei Comuni di Chevroux VD/Gletterens, Portalban FR.
+La palude è situata nei Comuni di Chevroux VD/Forel FR.
+La palude è situata nei Comuni di Yvonand VD/Cheyres FR.
+La palude è situata nei Comuni di La Rogivue VD/Saint-Martin FR.
 
 2001
 2001
@@ -4639,23 +4665,13 @@ Rougemont76
 1996
 1996
 
-1994
-1994
-
-La palude è situata nei Comuni di Chabrey, Champmartin, Cudrefin VD/Delley FR.
-La palude è situata nei Comuni di Chevroux VD/Gletterens, Portalban FR.
-La palude è situata nei Comuni di Chevroux VD/Forel FR.
-La palude è situata nei Comuni di Yvonand VD/Cheyres FR.
-La palude è situata nei Comuni di La Rogivue VD/Saint-Martin FR.
-
-33
-
 451.33
 
-Protezione della natura e del paesaggio
+O sulle paludi
 
 N. Località
 
+1425 Fessu Derrière
 1429 Les Roseys
 1442 La Manche
 1444 Ciernes Picat
@@ -4697,6 +4713,9 @@ Comune(i)
 
 Iscrizione
 
+Revisioni
+
+Rougemont79
 Rougemont
 Rougemont
 Château-d’Oex, Rougemont
@@ -4714,6 +4733,7 @@ Ormont-Dessous,
 Château-d’Oex
 Château-d’Oex
 
+1994
 1994
 1994
 1994
@@ -4783,23 +4803,6 @@ Ardon, Chamoson
 1994
 1994
 
-Nax
-
-1998
-
-Cantone del Vallese
-1363 Poutafontana
-1364 Marais d’Ardon
-et de Chamoson
-1453 Ar du Tsan
-76
-
-34
-
-Revisioni
-
-La palude è situata nei Comuni di Rougemont VD/Charmey FR.
-
 2007
 
 1996
@@ -4812,12 +4815,23 @@ La palude è situata nei Comuni di Rougemont VD/Charmey FR.
 1998
 1998
 
+Cantone del Vallese
+1363 Poutafontana
+1364 Marais d’Ardon
+et de Chamoson
+79
+
+La palude è situata nei Comuni di Rougemont VD/Charmey FR.
+
+35
+
 451.33
 
-O sulle paludi
+Protezione della natura e del paesaggio
 
 N. Località
 
+1453 Ar du Tsan
 1783 Triest
 1786 Zwisched Bäch
 1787 Blasestafel
@@ -4843,6 +4857,7 @@ Comune(i)
 
 Iscrizione
 
+Nax
 Oberwald
 Obergesteln
 Oberwald, Ulrichen
@@ -4864,6 +4879,7 @@ Oberwald
 Bagnes
 Champéry
 
+1998
 1994
 1998
 1994
@@ -4892,7 +4908,7 @@ La Chaux-de-Fonds
 La Brévine
 Les Verrières
 Les Ponts-de-Martel
-Marin-Epagnier77
+Marin-Epagnier80
 
 2007
 2007
@@ -4913,11 +4929,9 @@ Bonfol
 Les Enfers
 Montfaucon
 Les Genevez
-Lajoux
 
 1994
 2007
-1994
 1994
 1994
 1994
@@ -4934,12 +4948,6 @@ Cantone di Neuchâtel
 1471 La Sagnette/Les Tourbières
 1828 Le Bied des Ponts-de-Martel
 2294 Le Fanel
-
-2007
-
-1996/
-2007
-
 Cantone di Ginevra
 1470 Prés de Villette
 Cantone del Giura
@@ -4949,29 +4957,33 @@ Cantone del Giura
 1298 La Tourbière des Enfers
 1300 Plain de Saigne
 1302 Les Embreux
-1303 Dos le Cras
-77
+80
+
+36
 
 La palude è situata nei Comuni di Marin-Epagnier NE/Gampelen, Ins BE.
 
-35
+2007
+
+1996/
+2007
 
 451.33
 
+O sulle paludi
+
 N. Località
 
+1303 Dos le Cras
 1306 Saignes des Fondrais
 1307 Les Royes
 1309 Gros Bois Derrière
 1310 Le Droit
 3901 En Pratchie
 
-36
-
-Protezione della natura e del paesaggio
-
 Comune(i)
 
+Lajoux
 Saignelégier
 Le Bémont, Saignelégier
 Le Bémont
@@ -4980,28 +4992,14 @@ Damphreux
 
 Iscrizione
 
+Revisioni
+
+1994
 1994
 1994
 1994
 1994
 2007
-
-Revisioni
-
-O sulle paludi
-
-451.33
-Allegato 278
-(art. 2)
-
-Elenco delle paludi d’importanza nazionale
-
-78
-
-Il testo del presente all., e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
-(vedi RU 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Conformemente
-all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’ambiente (UFAM),
-3003 Berna e presso i Cantoni.
 
 37
 
@@ -5009,11 +5007,35 @@ all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’a
 
 Protezione della natura e del paesaggio
 
-Allegato 379
+Allegato 281
+(art. 2)
 
-79
+Elenco delle paludi d’importanza nazionale
+
+81
 
 38
 
+Il testo del presente all., e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
+(vedi RU 1997 311, 1998 922, 2001 1861, 2004 1799, 2007 2585). Conformemente
+all’art. 2 cpv. 2, può essere consultato presso l’Ufficio federale dell’ambiente (UFAM),
+3003 Berna e presso i Cantoni.
+
+451.33
+
+O sulle paludi
+
+Allegato 382
+
+82
+
 Abrogato dal n. II cpv. 3 dell’O del 25 feb. 2004, con effetto dal 1° mag. 2004
 (RU 2004 1799).
+
+39
+
+451.33
+
+40
+
+Protezione della natura e del paesaggio
