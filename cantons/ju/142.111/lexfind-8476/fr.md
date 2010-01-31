@@ -1,0 +1,450 @@
+---
+jurisdiction: "JU"
+number: "142.111"
+title: "Ordonnance concernant le contrôle des habitants"
+lang: "fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/45473/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/8476"
+format: "pdf"
+---
+
+142.111
+
+Ordonnance
+concernant le contrôle des habitants
+du 19 janvier 2010
+
+Le Gouvernement de la République et Canton du Jura,
+vu les articles 25, alinéa 2, 28 et 32 de la loi du 18 février 2009 concernant le
+contrôle des habitants1),
+arrête :
+
+CHAPITRE PREMIER : Dispositions générales
+But
+
+Article premier La présente ordonnance a pour but de régler la mise en
+œuvre de la loi concernant le contrôle des habitants (dénommée ci-après : "la
+loi").
+
+Terminologie
+
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
+CHAPITRE II : Etablissement et séjour des citoyens suisses
+
+Obligation
+d'annoncer
+l'arrivée
+
+Personne
+chargée de
+l'annonce
+
+Art. 3 1 L'obligation d'annoncer l'arrivée (art. 6 de la loi) incombe également à
+une personne vivant dans un ménage collectif (art. 2, lettre abis, et 9 de
+l'ordonnance fédérale sur l'harmonisation de registres2)).
+2
+
+L'annonce doit être faite dans les 14 jours qui suivent l'arrivée.
+
+3
+
+A la demande de l'intéressé, le préposé communal peut prolonger ce délai.
+
+1
+Art. 4
+Les personnes majeures sont tenues de se présenter
+personnellement pour annoncer leur arrivée, à moins d'en avoir été
+dispensées pour de justes motifs par le préposé communal.
+2
+
+La déclaration du conjoint, du partenaire enregistré et du titulaire de l'autorité
+parentale vaut pour l'autre conjoint ou partenaire enregistré et pour les
+enfants mineurs, aussi longtemps que ces personnes font ménage commun
+avec lui.
+1
+
+142.111
+
+Attestation
+
+Art. 5 Après avoir procédé à l'inscription des données visées à l'article 21 de
+la loi dans le registre communal des habitants, le préposé communal délivre
+une attestation d'établissement, spécifiant notamment qu'un document a été
+déposé conformément à l'article 9, alinéa 1, de la loi, ou une attestation de
+séjour.
+
+Fin de
+l'établissement
+ou du séjour
+
+Art. 6 1 Au moment où l'établissement ou le séjour prend fin, l'intéressé est
+tenu d'annoncer son départ le jour de celui-ci au plus tard et d'indiquer sa
+destination.
+2
+
+Le document déposé conformément à l'article 9 de la loi est restitué à
+l'intéressé.
+Echange de
+données en cas
+de déménagement
+
+Art. 7 1 En cas de déménagement d'une personne dans une commune d'un
+autre canton, la commune de départ annonce d'office le changement à la
+commune d'arrivée. L'ensemble des données prévues à l'article 21, lettre a,
+de la loi concernant l'intéressé est transmis à l'organe compétent de la
+commune d'arrivée.
+2
+
+En cas de déménagement dans une autre commune du Canton, la
+transmission porte sur l'ensemble des données mentionnées à l'article 21 de
+la loi; la transmission se fait par le biais de la plate-forme cantonale d'échange
+de données personnelles.
+
+CHAPITRE III : Etablissement et séjour des personnes étrangères
+Tâches des
+communes
+
+Art. 8 1 Les communes veillent à ce que les personnes étrangères présentent
+à temps les demandes de prolongation d'autorisations.
+2
+
+Renvoi
+
+L'article 15 de la loi est réservé pour le surplus.
+
+Art. 9 Les dispositions relatives à l'établissement et au séjour des citoyens
+suisses s'appliquent pour le surplus.
+
+2
+
+142.111
+
+CHAPITRE IV : Plate-forme
+cantonale
+d'échange
+de
+données
+personnelles et registre cantonal des habitants
+Accès à des
+données
+particulières
+
+Art. 10 L'annexe à la présente ordonnance règle :
+
+Solutions
+informatiques
+utilisées par les
+communes
+
+Art. 11 1 Les communes se dotent d'une solution informatique permettant la
+gestion électronique des données relatives aux habitants.
+
+a) l'accès aux données usuelles en faveur des personnes ou organes publics
+ou privés extérieurs à l'administration cantonale, au sens de l'article 25,
+alinéa 2, de la loi;
+b) l'accès à des données particulières au sens de l'article 28 de la loi.
+
+2
+
+La solution informatique doit répondre aux exigences techniques actuelles et
+futures de l'Office fédéral de la statistique, ainsi qu'aux standards techniques
+édictés par le département auquel est rattaché le Service de l'informatique;
+elle doit permettre la saisie et l'échange des données prévues à l'article 21 de
+la loi.
+3
+
+Les communes qui, en raison de leur taille ou pour un autre motif justifié,
+souhaitent renoncer à se doter d'une solution informatique propre, peuvent,
+avec l'accord du Service de l'informatique, gérer les données relatives à leurs
+habitants par le biais d'une connexion sécurisée à la plate-forme cantonale
+d'échange de données personnelles.
+Transfert des
+données
+
+Art. 12 1 Le transfert des données des communes relatives à leurs habitants
+(art. 23 de la loi) se fait uniquement par le biais de la plate-forme SEDEX.
+2
+
+Celui-ci intervient au moins une fois par jour ouvré.
+
+3
+
+Le Service de la population peut ordonner des simulations de transfert de
+données ou la répétition du transfert définitif des données.
+CHAPITRE V : Dispositions finales et transitoires
+Conservation
+des données
+
+Art. 13 Les communes assurent la conservation des données relatives à
+leurs habitants qu'elles détiennent au moment de l'entrée en vigueur de la
+présente ordonnance.
+
+3
+
+142.111
+
+Abrogation
+
+Art. 14 Sont abrogées :
+a) l'ordonnance du 6 décembre 1978 concernant le séjour et l'établissement
+des étrangers;
+b) l'ordonnance du 6 décembre 1978 concernant la déclaration du départ des
+étrangers;
+c) l'ordonnance du 6 décembre 1978 concernant la garantie exigée des
+étrangers;
+d) l'ordonnance du 9 juillet 1985 fixant les compétences et la procédure en
+matière d'asile.
+
+Entrée en
+vigueur
+
+Art. 15 La présente ordonnance entre en vigueur le 1er février 2010.
+Delémont, le 19 janvier 2010
+
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Charles Juillard
+Le chancelier : Sigismond Jacquod
+
+4
+
+142.111
+
+Annexe
+
+L'accès des services aux données du registre cantonal des habitants au sens de
+l'article 10 de l'ordonnance est réglé comme suit :
+
+1. Organes de l'administration
+cantonale jurassienne
+
+Données au sens de l'art.
+6 LHR auxquelles l'art. 25,
+al. 1, de la loi concernant
+le contrôle des habitants
+ne confère pas un accès
+usuel
+
+Attributs cantonaux au sens
+de l'art. 21, lettre b, de la loi
+concernant le contrôle des
+habitants
+
+1.
+
+Service des arts et métiers et du travail
+
+n, q, r, s
+
+2.
+
+Contrôle des finances
+
+q, r, s
+
+3.
+
+Services des communes
+
+t
+
+4.
+
+Service des contributions
+
+b, n, q, r, s
+
+5.
+
+Office de l'environnement
+
+6.
+
+Service juridique
+
+n, q, r
+
+7.
+
+Office de la culture
+
+c
+
+8.
+
+Office des véhicules
+
+n, q, r, s
+
+5
+
+9.
+
+Offices des poursuites et faillites
+Porrentruy, Saignelégier, Delémont
+
+r
+
+2, 5
+
+b, c, d, n, q, r, s
+
+1, 2, 3, 4, 5
+
+n, q, r
+
+1, 2, 3, 5
+
+b, c, d, n, q, r, s
+
+1, 2, 3, 4, 5
+
+10. Police cantonale
+11. Service du registre foncier et du
+commerce
+12. Service de l'action sociale
+
+1, 2, 3, 4
+
+1, 2, 3, 4, 5
+1, 2, 3, 4
+
+13. Service de l'aménagement du territoire
+
+c, d
+
+14. Secrétariat de la Chancellerie d'Etat
+
+t
+
+1, 5
+
+15. Service de l'enseignement de la
+préscolarité et de la scolarité obligatoire
+
+b, n, q, r, s
+
+1, 2, 3, 4
+
+16. Service de la formation des niveaux
+secondaire II et tertiaire
+
+b, c, d, n, q, r
+
+1, 2, 3, 4
+
+b, c, d, n, q, r, s, t
+
+1, 2, 3, 4, 5
+
+17. Service de la population
+
+5
+
+142.111
+
+2. Autres organes de l'administration
+cantonale jurassienne
+
+Données au sens de l'art.
+6 LHR auxquelles l'art. 25,
+al. 1, de la loi concernant
+le contrôle des habitants
+ne confère pas un accès
+usuel
+
+Attributs cantonaux au
+sens de l'art. 21, lettre b,
+de la loi concernant le
+contrôle des habitants
+
+1.
+
+Tribunal cantonal
+
+n, q, r, s, t
+
+1, 2, 3, 4, 5
+
+2.
+
+Tribunal de première instance
+
+n, q, r, s, t
+
+1, 2, 3, 4, 5
+
+3.
+
+Ministère public
+
+n, r, s
+
+1, 2, 3, 4, 5
+
+3. Entités hors de l'administration
+cantonale jurassienne
+
+Données au sens de l'art.
+6 LHR auxquelles l'art. 25,
+al. 1, de la loi concernant
+le contrôle des habitants
+ne confère pas un accès
+usuel
+
+1.
+
+Caisse de compensation de la RCJU
+
+b, c, d, n, q, r, s
+
+2.
+
+Etablissement cantonal d'assurance
+immobilière et de prévention
+
+c, q, r, s
+
+Attributs cantonaux au
+sens de l'art. 21, lettre b,
+de la loi concernant le
+contrôle des habitants
+1, 2, 3, 4, 5
+
+Ces deux entités ont également accès aux données usuelles au sens de l'art. 25, al. 1, de la loi concernant le
+contrôle des habitants
+
+Légende
+1. Selon l'article 6 de la loi fédérale sur l'harmonisation des registres :
+b. numéro attribué par l’office à la commune et nom officiel de la commune;
+c. identificateur de bâtiment selon le registre fédéral des bâtiments et des logements (RegBL) de l’office;
+d. identificateur de logement selon le RegBL, ménage dont la personne est membre et type de ménage;
+n. type d’autorisation, si la personne est de nationalité étrangère;
+q. en cas d’arrivée : date, commune ou Etat de provenance;
+r. en cas de départ : date, commune ou Etat de destination;
+s. en cas de déménagement dans la commune : date;
+t. droit de vote et éligibilité aux niveaux fédéral, cantonal et communal.
+2. Selon l'article 21, lettre b, de la loi cantonale concernant le contrôle des habitants :
+1. nom et prénom du père et de la mère, le cas échéant nom de jeune fille de celle-ci;
+2. nom et prénom de l'époux ou du partenaire enregistré;
+3. date du mariage ou de l'enregistrement du partenariat, respectivement date de la fin de ceux-ci;
+4. nom et prénom des enfants;
+5. mesures tutélaires ayant fait l'objet d'une publication officielle.
+
+6
+
+142.111
+
+1)
+2)
+
+RSJU 142.11
+RS 431.021
+
+7
+
+142.111
+
+8
