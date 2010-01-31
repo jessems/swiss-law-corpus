@@ -1,0 +1,371 @@
+---
+jurisdiction: "GE"
+number: "K 1 06.01"
+title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
+lang: "fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/179677/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
+format: "pdf"
+---
+
+Règlement d'application de la loi sur le réseau de
+soins et le maintien à domicile
+(RSDom)
+
+K 1 06.01
+
+Tableau historique
+du 16 décembre 2009
+(Entrée en vigueur : 1 er février 2010)
+
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (ci‑après : la loi),
+arrête :
+
+Titre I Réseau de soins
+Chapitre I Dispositions générales
+Art. 1 Partenaires
+1 Le réseau de soins repose sur l'engagement des partenaires publics et privés du dispositif sanitaire cantonal.
+2 Désignés par le département chargé de la santé (ci-après : département), il s'agit notamment :
+a) des médecins traitants;
+b) de la Fondation des services d'aide et de soins à domicile (FSASD);
+c) de la Coopérative de soins infirmiers (CSI) et des autres organisations d'aide et de soins à domicile;
+d) des Hôpitaux universitaires de Genève (HUG);
+e) des cliniques de Joli-Mont et de Montana;
+f) des établissements médico-sociaux (EMS);
+g) des structures intermédiaires;
+h) des cliniques privées;
+i) des associations représentant les proches aidants.
+3 Les partenaires formalisent leur engagement dans le réseau de soins en adoptant des règles communes de fonctionnement élaborées au sein de la commission de coordination
+visée à l'article 6 du présent règlement ainsi que des conventions de collaboration.
+4 Des collaborations peuvent être mises en place avec d'autres organismes œuvrant dans le domaine du maintien à domicile, en particulier avec les communes, l'Hospice général et les
+associations actives dans le domaine de la santé.
+Art. 2 Prestations du réseau de soins
+Les prestations des partenaires publics et privés du réseau de soins sont déterminées conformément au plan cantonal d'accès aux soins et au plan cantonal de promotion de la santé et
+de prévention.
+Art. 3 Financement
+Le financement des activités et programmes développés dans le cadre du réseau de soins est régi par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+Art. 4 Harmonisation de la formation continue
+1 Les collaborateurs des partenaires publics ou subventionnés du réseau de soins suivent les formations qui leur sont nécessaires au centre de formation des Hôpitaux universitaires de
+Genève, moyennant participation financière.
+2 Les collaborateurs des partenaires privés non subventionnés du réseau de soins ont accès aux formations organisées par le centre de formation des Hôpitaux universitaires de
+Genève, moyennant participation financière.
+3 Des conventions de collaboration sont conclues entre les partenaires du réseau de soins et les Hôpitaux universitaires de Genève, lesquelles visent notamment à assurer des
+formations adéquates et de qualité.
+4 Les Hôpitaux universitaires de Genève fournissent annuellement à la commission de coordination des statistiques sur le nombre et la provenance des professionnels de la santé
+ayant suivi ces formations.
+
+Chapitre II Organes compétents
+Art. 5 Autorité
+1 Le département est chargé de l'exécution de la loi et ses missions sont définies à l'article 9 de celle-ci.
+2 Dans le cadre des processus d'évaluation et d'orientation, le département est en outre compétent pour :
+a) approuver les conventions de collaboration conclues entre les partenaires du réseau de soins dans le cadre du programme d'accès aux soins (PASS);
+b) valider les principes de répartition des profils d'autonomie fonctionnelle entre les institutions du réseau de soins;
+c) approuver l'information commune destinée au public relative aux prestations existantes au sein du réseau de soins.
+3 Le département se coordonne avec le département chargé de l'action sociale s'agissant notamment de :
+a) la participation des EMS au réseau de soins et la validation de la répartition des profils d'autonomie fonctionnelle les concernant;
+b) la planification des locaux mis à disposition par les communes pour l'aide à domicile et l'aide sociale.
+Art. 6 Commission de coordination
+1 Le département est assisté par la commission de coordination, conformément à l'article 10 de la loi.
+2 Cette commission a notamment les tâches suivantes :
+a) participer à l'élaboration de la planification sanitaire cantonale;
+b) préaviser le plan stratégique du réseau de soins établi par le département, lequel sert de cadre de référence aux plans stratégiques des partenaires du réseau de soins;
+c) proposer au département des objectifs annuels et des indicateurs de performance du réseau de soins;
+d) proposer au département des indicateurs communs de performance liés aux activités du réseau de soins, lesquels sont intégrés aux contrats de prestations des partenaires;
+e) définir les règles communes de fonctionnement des partenaires;
+f) fixer des axes prioritaires de formation communs aux collaborateurs du réseau de soins;
+g) définir des indicateurs statistiques propres au réseau de soins, qui seront fournis par les partenaires et les analyser;
+h) formuler toute proposition utile en matière d'organisation et de planification des soins.
+3 La commission de coordination exerce ses tâches dans le respect des compétences propres à chaque partenaire.
+4 Elle désigne un groupe de travail, composé de professionnels représentant les différents partenaires et présidé par le département, pour procéder à l'analyse des processus et des
+procédures du programme d'accès aux soins.
+5 Ce groupe est chargé notamment de prendre connaissance des dysfonctionnements, d'analyser leur nature et de formuler toute proposition utile à la commission de coordination en
+matière d'organisation, de pratiques et de planification des soins.
+Art. 7 Fonctionnement
+1 La commission de coordination est convoquée par son président au minimum 6 fois par an ou à la demande écrite de 6 de ses membres.
+2 Elle élit, parmi ses membres, un vice-président qui remplace le président en son absence.
+3 La présence de la majorité des membres est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. La commission de coordination peut alors
+délibérer valablement quel que soit le nombre de membres présents.
+4 Les décisions sont prises à la majorité des membres. En cas d'égalité, la voix du président est prépondérante.
+Art. 8 Groupe d'experts
+Mission
+
+1 Conformément à l'article 10, alinéa 3, lettre f, de la loi, la commission de coordination désigne un groupe d'experts composé de représentants des différents partenaires du réseau de
+soins.
+2 Ce groupe d'experts, saisi par le département, a pour tâche de concilier les partenaires et les bénéficiaires d'une orientation en cas de désaccords relatifs à celle-ci.
+3 Pour faciliter la rapidité des interventions, le groupe d'experts constitue en son sein des délégations formées de 3 membres.
+Procédure
+
+4 A réception du dossier, la délégation désignée auditionne le bénéficiaire et/ou ses proches, l'institution concernée et les professionnels du programme d'accès aux soins et procède
+aux investigations complémentaires nécessaires.
+
+5 A l'issue de ces démarches, la délégation propose au bénéficiaire la solution d'orientation la plus adéquate compte tenu de ses besoins.
+6 Les demandes sont traitées avec toute la célérité requise dans un délai maximum défini par la commission de coordination.
+7 Le groupe d'experts s'assure de l'harmonisation des pratiques des différentes délégations.
+
+Chapitre III Accès aux soins
+Section 1 Organisation
+Art. 9 Programme d'accès aux soins
+1 L'évaluation des besoins et du degré de dépendance des personnes en âge AVS, leur orientation ainsi que leur suivi au sein du réseau de soins se fait par le biais du programme
+d'accès aux soins.
+2 Le programme d'accès aux soins est géré par la Fondation des services d’aide et de soins à domicile; il est clairement distinct des autres activités de l'institution et au service de tous
+les partenaires du réseau.
+3 Le programme d'accès aux soins est mis en œuvre par le biais d'équipes composées d'infirmiers et d'assistants sociaux de liaison formés à l'évaluation des besoins et à l'orientation
+des bénéficiaires.
+4 L'équipe d'infirmiers et d'assistants sociaux de liaison chargée de l'évaluation est répartie dans les centres de maintien à domicile (CMD) de la Fondation des services d’aide et de
+soins à domicile, les Hôpitaux universitaires de Genève et les cliniques de Joli-Mont et de Montana. Elle se déplace à la demande des professionnels des autres institutions d'aide et de
+soins à domicile, des structures intermédiaires, des cliniques privées et des EMS.
+5 Les rôles et responsabilités des partenaires du réseau relativement au programme d'accès aux soins sont précisés dans le cadre de conventions de collaboration conclues avec la
+Fondation des services d’aide et de soins à domicile.
+Art. 10 Communication
+1 Les partenaires du réseau de soins sont tenus de fournir aux professionnels du programme d'accès aux soins toutes les informations nécessaires au fonctionnement du programme,
+en particulier celles relatives aux places disponibles auprès des différentes institutions.
+2 Un outil informatique commun de gestion de ces données est mis en place.
+
+Section 2 Evaluation
+Art. 11 Evaluation des risques pour la personne
+1 Les médecins traitants effectuent une analyse synthétique de l'autonomie fonctionnelle de leurs patients en âge AVS, destinée à les évaluer sur le plan bio-psycho-social.
+2 Les personnes en âge AVS entrant pour la première fois dans le réseau de soins par le biais des organisations d'aide et de soins à domicile, des établissements publics médicaux et
+des cliniques privées font l'objet d'une information aux professionnels du programme d'accès aux soins qui effectuent l'analyse synthétique de l'autonomie fonctionnelle.
+3 Les évaluations précédentes, effectuées lors d'un séjour hospitalier de la personne ou lors d'une prise en charge à domicile par les organisations d'aide et de soins à domicile, peuvent
+être requises en vue de procéder à l'analyse.
+Art. 12 Mesure de l'autonomie fonctionnelle
+1 Lorsque plusieurs risques sont identifiés, une évaluation détaillée de l'autonomie fonctionnelle et de la situation sociale et financière de la personne est faite par les professionnels du
+programme d'accès aux soins, en concertation avec le médecin traitant ou le médecin hospitalier répondant, et les équipes soignantes concernées, à l'aide d'un outil informatique
+commun.
+2 Les professionnels du programme d'accès aux soins transmettent systématiquement le rapport d'évaluation de la mesure de l'autonomie fonctionnelle au médecin traitant du patient.
+Art. 13 Démarches administratives
+Si des démarches administratives s'avèrent nécessaires, concernant notamment une demande de prestations complémentaires ou une demande de mise sous curatelle ou tutelle, elles
+sont entreprises, lorsqu'elles n'ont pas encore été initiées, par les assistants sociaux du programme d'accès aux soins en même temps que l'évaluation.
+Art. 14 Profils d'autonomie fonctionnelle
+1 Les besoins en prestations des bénéficiaires sont catégorisés en profils d'autonomie fonctionnelle.
+2 Ces profils servent de référence lors de l'orientation des bénéficiaires auprès des institutions du réseau de soins, eu égard aux missions de celles-ci, à leurs prestations et à leurs
+critères d'admission.
+3 Les institutions concernées définissent les principes de répartition de ces profils, qui sont validés par le département.
+
+Section 3 Orientation
+Art. 15 Procédure d'orientation
+1 Suite au résultat de la mesure de l'autonomie fonctionnelle, une équipe d'infirmiers et d'assistants sociaux de liaison du programme d'accès aux soins, sur préavis du médecin traitant
+ou du médecin hospitalier répondant, propose :
+a) le type de structure dans laquelle le bénéficiaire doit être orienté;
+b) et, le cas échéant, les institutions les plus à même de répondre à ses besoins, en tenant compte notamment de leur secteur géographique et des fonctionnalités du bâtiment.
+2 Cette orientation est présentée au bénéficiaire et/ou à ses proches, lequel peut formuler au maximum 3 choix préférentiels d'institutions par type de structure. Le bénéficiaire est alors
+renseigné sur l'étendue de la prise en charge des prestations par l'assurance-maladie obligatoire, les autres assurances sociales et les prestations complémentaires.
+3 Les dossiers, dûment complétés selon les exigences administratives et financières des institutions sélectionnées, sont remis à ces dernières pour détermination.
+4 La décision finale du choix de l'institution est prise d'un commun accord entre le bénéficiaire et l'institution concernée.
+5 En cas de désaccord du bénéficiaire relatif au type de structure proposé ou en cas de refus de l'institution ou des institutions choisies et si une alternative ne peut être trouvée, le
+dossier est adressé au département qui saisit le groupe d'experts visé à l'article 8 du présent règlement.
+
+Section 4 Suivi
+Art. 16 Procédure de suivi
+1 Les professionnels du programme d'accès aux soins sont chargés du suivi du bénéficiaire au sein du réseau, notamment en cas de transfert d'une institution à une autre ou d'un type
+de structure à un autre.
+2 Les partenaires du réseau de soins leur transmettent toute information nécessaire à un suivi adéquat et personnalisé du bénéficiaire dans sa trajectoire de soins au sein du réseau.
+3 Ils requièrent auprès des professionnels du programme d'accès aux soins des réévaluations de l'autonomie fonctionnelle du bénéficiaire en cas de modification de son état ou de sa
+situation.
+4 Les professionnels du programme d'accès aux soins fournissent à la commission de coordination, 2 fois par année, des statistiques relatives à la trajectoire des bénéficiaires dans le
+réseau de soins.
+
+Titre II Maintien à domicile
+Chapitre I Dispositions générales
+Art. 17 Acteurs
+Les médecins traitants, les organisations d'aide et de soins à domicile, les structures intermédiaires, les proches aidants, les communes et les milieux associatifs agissent en
+complémentarité pour assurer le maintien à domicile.
+Art. 18 Reconnaissance d'utilité publique des partenaires
+1 Le Conseil Etat reconnaît d'utilité publique les partenaires répondant aux conditions de l'article 22 de la loi.
+2 Une requête écrite doit être adressée au département accompagnée des documents nécessaires à cette fin.
+Art. 19 Planification des locaux et subventions aux communes
+1 Conformément à l'article 4 de la loi, il est procédé chaque année à une planification des locaux mis à disposition de l'aide à domicile par les communes.
+2 Celles-ci peuvent obtenir une subvention pour :
+a) la construction, l'acquisition, la location, la rénovation et la transformation des locaux destinés à l'aide et aux soins à domicile fournis par la Fondation des services d’aide et de
+soins à domicile;
+b) la location de locaux pour les foyers de jour existants et la location de surfaces pour de nouveaux foyers de jour et/ou une antenne d'un centre de maintien à domicile dans les
+immeubles avec encadrement pour personnes âgées (IEPA).
+
+3 Les institutions qui occupent les locaux financent le mobilier et l'intendance courante des locaux.
+4 Les communes assument quant à elles les frais de consommation d'électricité et d'eau, de chauffage et les frais de nettoyage de ces locaux.
+Art. 20 Actions des communes
+1 Les communes et les centres de maintien à domicile s'entendent sur les actions annuelles que celles-ci mènent en matière de maintien à domicile. Ces actions visent notamment à
+favoriser la mobilité des bénéficiaires et à assurer une continuité de leur réseau social.
+2 Dans la mesure de leurs possibilités, les communes soutiennent financièrement les programmes d'aide aux proches et participent aux programmes de prévention et de promotion de
+la santé.
+3 Les communes collaborent également avec les milieux associatifs pour mener à bien les actions de maintien à domicile.
+
+Chapitre II Prestations des organisations d'aide et de soins à domicile
+Art. 21 Prestations de soins à domicile
+Les prestations de soins à domicile sont définies aux articles 6 et 7 de l'ordonnance du DFI sur les prestations dans l'assurance obligatoire des soins en cas de maladie, du 29
+septembre 1995.
+Art. 22 Prestations d’aide, de repas et de sécurité à domicile
+Les prestations d'aide, de repas et de sécurité à domicile sont :
+a) l'aide pratique et les grands nettoyages;
+b) l'aide aux familles et la suppléance parentale;
+c) les repas à domicile;
+d) la sécurité à domicile;
+e) la garde d'enfants malades de jour et de nuit;
+f) la garde de nuit d'adultes malades.
+Art. 23 Prestations d’accompagnement social
+Les prestations d'accompagnement social consistent en une aide pour la gestion administrative courante et en un accompagnement dans le cadre de démarches administratives.
+Art. 24 Prestations d'urgence sociale
+1 Les prestations d'urgence sociale permettent la prise en charge de personnes sur le plan de la santé et sur le plan social dans des situations de crise liées, en autres, à la précarité, à
+l'exclusion, aux violences domestiques ou aux troubles du comportement.
+2 Elles sont fournies après la fermeture des services, la nuit, le week-end et les jours fériés.
+Art. 25 Admission des bénéficiaires
+1 Les organisations d'aide et de soins à domicile se coordonnent avec le programme d'accès aux soins pour assurer la prise en charge du bénéficiaire dans le délai prescrit par sa
+situation.
+2 Les bénéficiaires sont admis sur la base d'un contrat de prestations d'aide ou de soins signé entre le bénéficiaire ou son représentant légal et l'organisation d'aide et de soins à
+domicile, qui définit notamment les prestations, leur fréquence et leur durée.
+
+Chapitre III Structures intermédiaires
+Section 1 Catalogue des structures intermédiaires
+Art. 26 Catalogue
+Les structures intermédiaires sont notamment les suivantes :
+a) les foyers de jour et de jour/nuit;
+b) les unités d'accueil temporaire de répit (UATR);
+c) les immeubles avec encadrement pour personnes âgées (IEPA).
+
+Section 2 Foyers de jour et de jour-nuit
+Art. 27 Prestations
+1 Les foyers de jour et de jour-nuit contribuent à une vie autonome à domicile en favorisant le mieux-être des bénéficiaires, en soutenant et en déchargeant leur famille et leur
+entourage, et en favorisant leur intégration dans un réseau social.
+2 Les prestations des foyers de jour sont :
+a) de nature socio-hôtelière;
+b) de l'animation et des loisirs;
+c) de l'aide et de la stimulation à l'accomplissement des activités de la vie quotidienne (AVQ);
+d) de l'aide à l'alimentation, à la mobilité et à la prise de médicaments;
+e) de la surveillance de l'évolution de l'état de dépendance de la personne;
+f) du transport;
+g) du soutien aux proches aidants sous forme de conseils, d'écoute et d'échanges.
+3 Les foyers de jour/nuit offrent également les prestations suivantes :
+a) l'hébergement et la surveillance pendant la nuit;
+b) le repas du soir;
+c) le traitement du linge;
+d) l'aide à la toilette.
+4 Une journée par semaine doit être consacrée aux prestations fournies aux personnes atteintes de la maladie d'Alzheimer ou d'une maladie associée.
+Art. 28 Critères d'admission
+1 Les critères d'admission des personnes en âge AVS en foyer de jour ou de jour/nuit sont entre autres :
+a) la résidence dans le canton;
+b) les difficultés liées au vieillissement, assorties ou non de problèmes de santé ou de problèmes liés à l'isolement;
+c) la nécessité d'une mesure de répit pour le proche aidant.
+2 Les admissions sont coordonnées entre les foyers de jour et de jour-nuit et le programme d'accès aux soins.
+3 Les bénéficiaires sont admis sur la base d'un contrat d'accueil signé entre le bénéficiaire ou son représentant légal et la direction du foyer de jour ou de jour-nuit, lequel définit
+notamment les prestations, leur fréquence et la durée du séjour.
+
+Section 3 Unités d'accueil temporaire de répit (UATR)
+Art. 29 Prestations
+1 Les unités d’accueil temporaire de répit accueillent et prennent en charge, pour les actes de la vie quotidienne et pour des soins de base, des personnes en âge AVS atteintes de
+troubles physiques, psychiques et/ou cognitifs en vue de leur retour à domicile.
+2 Les prestations sont :
+a) de nature socio-hôtelière;
+b) de l'encadrement psychosocial et relationnel;
+c) des soins infirmiers et des soins de base.
+3 Le médecin traitant du bénéficiaire demeure le responsable médical durant le séjour en unité d’accueil temporaire de répit.
+Art. 30 Critères d'admission
+1 Les critères d'admission des personnes en âge AVS sont entre autres :
+a) la résidence dans le canton;
+b) la prescription médicale;
+c) l'absence momentanée de proches aidants;
+d) l'hospitalisation d'un proche aidant;
+e) une mesure de répit pour les proches aidants ou pour la personne elle-même;
+f) les travaux d'aménagement d'un appartement ou d'un immeuble avec encadrement pour les personnes nécessitant des prestations d'aide et de soins à domicile.
+2 Les admissions peuvent se faire soit depuis le domicile du bénéficiaire, soit depuis le service des urgences des Hôpitaux universitaires de Genève ou, exceptionnellement, depuis un
+autre service des Hôpitaux universitaires de Genève. Elles sont planifiées en coordination avec le programme d'accès aux soins.
+
+3 La durée de séjour est au minimum de 5 jours et au maximum de 45 jours par année. Des dérogations peuvent être accordées d'entente entre l'unité d’accueil temporaire de répit, le
+bénéficiaire, le programme d'accès aux soins et le médecin traitant.
+4 Les bénéficiaires sont admis sur la base d'un contrat d'accueil signé entre le bénéficiaire ou son représentant légal et la direction de l'établissement, lequel définit notamment les
+prestations.
+
+Section 4 Immeubles avec encadrement pour personnes âgées (IEPA)
+Art. 31 Prestations
+1 Les immeubles avec encadrement pour personnes âgées proposent des logements adaptés aux ressources financières et aux besoins d'encadrement et de sécurité des personnes
+en âge AVS.
+2 Les prestations sont réparties en 3 catégories :
+a) prestations communes à tous les immeubles :
+1° logement adapté avec un système de sécurité intégré,
+2° repas de midi en salle à manger commune à tous les locataires,
+3° actions sociales communautaires de proximité pour maintenir et favoriser les liens sociaux avec les habitants du quartier,
+4° actions de prévention;
+b) prestations à la demande des locataires :
+1° aide pour la gestion administrative courante et accompagnement dans le cadre de démarches administratives,
+2° accompagnement en cas de problèmes de santé auprès des professionnels de la santé,
+3° demande de mise sous curatelle de gestion ou de tutelle,
+4° surveillance lors d'une absence non annoncée du locataire supérieure à 24 heures;
+c) prestations sur prescription médicale du médecin traitant ou sur indications des professionnels d'un centre de maintien à domicile.
+Art. 32 Critères d'admission
+1 Peuvent être admises en immeuble avec encadrement pour personnes âgées les personnes en âge AVS dont les limites de revenus permettent l'accès aux logements d'utilité
+publique au sens de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, et ayant un besoin de sécurité et/ou de contacts sociaux.
+2 Sont déterminants entres autres :
+a) la résidence dans le canton;
+b) le besoin de sécurité à domicile;
+c) le besoin de contacts sociaux;
+d) les besoins d'aide pour les activités de la vie quotidienne (AVQ) et pour les activités instrumentales de la vie quotidienne (AIVQ);
+e) les difficultés de la personne à gérer ses affaires administratives courantes et l'absence d'un proche aidant pouvant suppléer à ces difficultés.
+3 Des dérogations peuvent être accordées par la fondation propriétaire sur préavis des professionnels du programme d'accès aux soins.
+4 Les admissions se font sur la base d'un dossier complet remis par les professionnels du programme d'accès aux soins à la fondation propriétaire de l'immeuble.
+5 Un contrat d'accueil signé entre le bénéficiaire et le gérant de l'immeuble définit notamment les prestations qui lui sont fournies et ses obligations.
+
+Titre III Aide aux proches
+Art. 33 But
+1 L'aide aux proches a pour but de reconnaître l'importance du rôle des proches aidants et le soutien qu'ils procurent aux personnes de leur entourage.
+2 A ce titre le réseau de soins assure des mesures de conseil, d'assistance, d'accompagnement et de répit aux proches aidants.
+3 Les partenaires du réseau de soins ainsi que les communes et les milieux associatifs informent le public des mesures d'aide aux proches qu'ils proposent.
+Art. 34 Définitions
+1 Sont réputées proches les personnes qui sont définies à l'article 11 du règlement sur les institutions de santé, du 22 août 2006.
+2 Sont réputées proches aidants les personnes qui viennent en aide à un proche malade et/ou en âge AVS, à titre non professionnel.
+3 L'aide concerne les activités essentielles de la vie quotidienne et/ou les activités instrumentales de la vie quotidienne; elle est fournie de manière régulière (plusieurs heures par
+semaine) ou permanente (24 h/24).
+Art. 35 Identification du besoin de soutien des proches aidants
+1 Afin d'assister les proches aidants dans leur activité, un éventuel besoin d'aide à leur égard doit être identifié systématiquement par :
+a) les professionnels du programme d'accès aux soins;
+b) les professionnels de l'aide à domicile;
+c) les professionnels de l'aide sociale;
+d) les milieux associatifs concernés.
+2 Une fois ce besoin d'aide avéré, il est communiqué au professionnel référent de la personne aidée et, cas échéant, aux professionnels du programme d'accès aux soins pour la mise
+en place des mesures nécessaires.
+Art. 36 Mesures d'aide aux proches aidants
+Information et accompagnement
+
+1 Un guide d'information à l'attention du public est élaboré par le département en collaboration avec les institutions du réseau de soins, les communes et les milieux associatifs. Il
+renseigne notamment sur les mesures existantes au bénéfice des proches aidants.
+2 Les professionnels de la santé, en collaboration avec les milieux associatifs et/ou les communes, organisent également des groupes de parole qui offrent un espace privilégié
+d'information, d'écoute, de partage et d'accompagnement relationnel et émotionnel.
+Formation
+
+3 Les milieux associatifs concernés mettent sur pied une formation visant à prévenir et à remédier à l'épuisement physique et psychologique du proche aidant.
+Répit
+
+4 Dans le cadre des processus d'orientation, les professionnels du réseau de soins offrent :
+a) un accueil de la personne aidée, jusqu'à 24 heures maximum, dans un foyer de jour ou de jour-nuit;
+b) l'hébergement de celle-ci dans une unité d’accueil temporaire de répit pour une durée de 5 à 45 jours par année.
+5 Les milieux associatifs proposent la présence à domicile quelques heures par jour d'un accompagnant formé par les professionnels du réseau de soins. A cette fin, l'appel aux emplois
+de solidarité doit être favorisé.
+Mise en œuvre
+
+6 Ces mesures peuvent être combinées.
+7 D'autres mesures peuvent être proposées par le réseau de soins, les communes et les milieux associatifs.
+
+Titre IV Dispositions finales et transitoires
+Art. 37 Mise en œuvre du programme d'accès aux soins
+1 A l'entrée en vigueur de la présente loi, le programme d'accès aux soins s'applique prioritairement aux personnes en âge AVS.
+2 Il peut être étendu à d'autres catégories de personnes ultérieurement.
+Art. 38 Clause abrogatoire
+Le règlement d'application de la loi sur les centres d'action sociale et de santé, du 31 octobre 2001, est abrogé.
+Art. 39 Entrée en vigueur
+Le présent règlement entre en vigueur simultanément à la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008, soit le 1 er février 2010.
+
+RSG
+
+Intitulé
+
+K 1 06.01
+
+R d'application de la loi sur le réseau de soins et le maintien à domicile
+
+Modification : néant
+
+Date d'adoption
+16.12.2009
+
+Entrée en vigueur
+01.02.2010
