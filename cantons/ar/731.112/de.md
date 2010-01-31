@@ -1,90 +1,81 @@
 ---
 jurisdiction: "AR"
 number: "731.112"
-title: "Gebührentarif zum Gesetz vom 30. April 1972 über die Staatsstrassen"
+title: "Gebührentarif zum Strassengesetz"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/7261/de"
+version: "2010-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.112/versions/492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2011"
-format: "pdf"
+format: "lexwork"
 ---
 
-630
-
-Ausserrhodische Gesetzessammlung
-
 731.112
 
-Gebührentarif
-zum Gesetz vom 30. April 1972
-über die Staatsstrassen1)
-vom 13. Januar 1997
+Gebührentarif<br>zum Strassengesetz
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 129 des Gesetzes vom 30. April 1972 über die Staatsstrassen1),
-verordnet:
+vom 19.01.2010 (Stand 01.02.2010)
 
-Art. 1
-In Bewilligungsverfahren aufgrund des Staatsstrassengesetzes1) werden folgende Gebühren erhoben:
-1. Oberirdische Leitungen (Art. 70)
-2. Unterirdische Leitungen (Art. 71)
-3. Ausnahmebewilligung zur Überschreitung
-der Baulinie (Art. 77 und 79)
-4. Garagen, gewerbliche Bauten, störende
-Anlagen (Art. 80, 81 und 82)
-5. Ausfahrten (Art. 88)
-6. Bodenveränderungen (Art. 100)
-7. Einleitung in Strassenentwässerungsanlagen (Art. 103)
-a) Behandlungsgebühr
-b) Benützungsgebühr
-je 50 m2 entwässerte Fläche bzw. je
-entwässerte Garage pro Laufmeter
-benützter Leitung
-8. Reklamen (Art. 105)
-1)
+Der Regierungsrat von Appenzell Ausserrhoden,
 
-bGS 731.11
+gestützt auf Art. 87 des Strassengesetzes vom 26. Oktober 2009[^1],
 
-Fr. 55.– bis Fr. 350.–
-Fr. 55.– bis Fr. 550.–
-Fr. 55.– bis Fr. 1600.–
-Fr. 110.– bis Fr. 1600.–
-Fr. 110.– bis Fr. 700.–
-Fr. 55.– bis Fr. 900.–
+beschliesst:
 
-Fr. 55.– bis Fr. 550.–
+###### Art. 1 Gegenstand
 
-Fr. 2.–
-mindestens aber Fr. 170.–
-Fr. 55.– bis Fr. 900.–
+<sup>1</sup> Dieser Tarif regelt die Erhebung von Gebühren durch das Departement Bau und Umwelt sowie das Tiefbauamt beim Vollzug der Strassengesetzgebung.
 
-731.112
+###### Art. 2 Bewilligungsgebühren
 
-Gebührentarif Strassengesetz
+<sup>1</sup> Für die Behandlung von Gesuchen um Bewilligung von Bauten, Anlagen und anderen Vorkehren auf, in oder entlang von Kantonsstrassen werden folgende Gebühren erhoben:
 
-630
+- a) Ausnahmen von Strassenabständen und Baulinien (Art. 61 und 64 StrG): Fr. 200.– bis 2 000.–
+- b) Zufahrten, Zugänge und Strasseneinmündungen (Art. 67 StrG): Fr. 200.– bis 1 000.–
+- c) Entwässerung in die Strassenentwässerungsanlagen (Art. 70 StrG): Fr. 200.– bis 750.–
+- d) Strassenreklamen, besondere Wegweiser und Verkehrsspiegel (Art. 72 StrG): Fr. 100.– bis 2 000.–
+- e) übrige Bauten und Anlagen: Fr. 50.– bis 10 000.–
 
-Art. 2
-Die den Gemeingebrauch übersteigende Benützung von Staatsstrassen
-(Art. 68), wie etwa der Verkauf auf Staatsstrassen oder die Ausführung privater Bauvorhaben unter erheblicher Einschränkung des Verkehrs, ist wie folgt
-gebührenpflichtig:
-a) einmalige Bewilligung
-b) Dauerbewilligung
-aa) Monatsbewilligung
-bb) Jahresbewilligung
+<sup>2</sup> Lässt sich das Gesuch rasch bearbeiten und erfordert es einen ungewöhnlich geringen Aufwand, kann die Gebühr angemessen reduziert werden. Bei ausserordentlichem Mehraufwand ist die Gebühr entsprechend zu erhöhen.
 
-Fr. 55.– bis Fr. 2200.–
-Fr. 110.– bis Fr. 350.–
-bis Fr. 2200.–
+###### Art. 3 Benutzungsgebühren
 
-Art. 3
-Für die Behandlung von Einsprachen und im Wiedererwägungsverfahren werden Gebühren gemäss dem Gesetz über die Verwaltungsgebühren1) erhoben.
-Art. 4
-Dieser Tarif tritt auf den 1. Januar 1997 in Kraft. Der Tarif vom 17. Dezember
-19912) wird aufgehoben.
+<sup>1</sup> Für die vorübergehende Benützung der Kantonsstrassen (Art. 17 StrG) werden folgende Gebühren erhoben:
 
-1)
-2)
+- a) Ablagerungen, Bauplatzinstallationen, Gerüste, Mulden, Container u. dgl.: Fr. 50.- bis 2 500.-
+- b) Informations- und Reklametafeln oder -ständer u. dgl.: Fr. 100.– bis 1 000.–
+- c) Markt- und Verkaufsstände, Baracken, Strassencafés u. dgl.: Fr. 100.– bis 5 000.–
+- d) Veranstaltungen, Kundgebungen u. dgl.: Fr. 100.- bis 2 000.-
+- e) alle übrigen Benutzungen von Kantonsstrassen: Fr. 50.– bis 2 500.–
 
-bGS 233.2
-bGS 731.112 (lf. Nr. 385)
+<sup>2</sup> Für die dauernde Benützung der Kantonsstrassen (Art. 18 und 19 StrG) werden folgende Gebühren erhoben:
+
+- a) Unter- und oberirdische Leitungen: Fr. 300.– bis 7 500.–
+- b) Unter- und Überführungen, Werkleitungsstollen, Überbauten, Tiefgaragen u.dgl.: Fr. 1 000.– bis 50 000.–
+- c) alle übrigen ober- und unterirdischen Bauten und Anlagen (z.B. Schaukästen, Plakatsäulen, Automaten): Fr. 500.– bis 10 000.–
+- d) Mitbenützung kantonseigener Leitungen pro Meter und Jahr: Fr. 1.50 bis 4.–
+
+###### Art. 4 Auslagen
+
+<sup>1</sup> Kleinere Auslagen sind in den Gebühren inbegriffen.
+
+<sup>2</sup> Erhebliche Auslagen wie Kosten für Gutachten, Amtsberichte, Messungen usw. werden gesondert und nach Zeitaufwand in Rechnung gestellt.
+
+###### Art. 5 Inkrafttreten
+
+<sup>1</sup> Dieser Gebührentarif tritt am 1. Februar 2010 in Kraft.
+
+Lf. Nr. / Abl. 1149
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | 1149 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | 1149 |
+
+[^1]: StrG (bGS 731.11)
