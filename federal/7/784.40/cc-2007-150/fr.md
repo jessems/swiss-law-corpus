@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Loi fédérale du 24 mars 2006 sur la radio et la télévision (LRTV)"
 short: "LRTV"
 lang: "fr"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20070401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20070401-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radio et la télévision∗
 784.40
 
 (LRTV)
-du 24 mars 2006 (Etat le 1er avril 2007)
+du 24 mars 2006 (Etat le 1er février 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71, 92 et 93 de la Constitution (Cst.)1,
@@ -100,8 +100,7 @@ programmes destinés au public en général;
 
 h.
 
-service de télécommunication: la transmission d’informations pour le
-compte de tiers au moyen de techniques de télécommunication (art. 3, let. b,
+service de télécommunication: la transmission d’informations pour le compte de tiers au moyen de techniques de télécommunication (art. 3, let. b,
 LTC);
 
 i.
@@ -315,19 +314,15 @@ a.
 
 les produits du tabac;
 
-b.
+b.7
 
 les boissons alcoolisées régies par la loi fédérale du 21 juin 1932 sur
-l’alcool7; la publicité pour les autres boissons alcoolisées, qu’elle soit faite
-par le texte, l’image ou le son, ne doit contenir que des indications ou des
-représentations ayant directement trait au produit et à ses propriétés; le
-Conseil fédéral édicte d’autres dispositions visant à protéger la santé et la
-jeunesse;
+l’alcool8; le Conseil fédéral édicte d’autres dispositions visant à protéger la
+santé et la jeunesse;
 
 c.
 
-toutes les boissons alcoolisées dans les programmes de télévision des diffuseurs nationaux et étrangers, dans la mesure où ces programmes sont diffusés en Suisse à l’échelon national ou régional-linguistique et s’adressent
-spécifiquement au public suisse;
+…9
 
 d.
 
@@ -343,18 +338,29 @@ représentent.
 a.
 
 la publicité pour les médicaments, conformément à la loi fédérale du
-15 décembre 2000 sur les produits thérapeutiques8;
+15 décembre 2000 sur les produits thérapeutiques10;
 
 b.
 
 les offres de vente pour tous les produits et traitements médicaux.
 
 3 La publicité clandestine et la publicité subliminale sont interdites.
+4 Est interdite toute publicité qui:
+
+a.
 
 7
 8
+9
+10
 
+attente à des convictions religieuses ou politiques;
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er fév. 2010 (RO 2010 371 372; FF 2008 8165).
 RS 680
+Abrogée par le ch. I de la LF du 25 sept. 2009, avec effet au 1er fév. 2010
+(RO 2010 371 372; FF 2008 8165).
 RS 812.21
 
 5
@@ -362,12 +368,6 @@ RS 812.21
 784.40
 
 Télécommunications
-
-4 Est interdite toute publicité qui:
-
-a.
-
-attente à des convictions religieuses ou politiques;
 
 b.
 
@@ -440,6 +440,7 @@ effet publicitaire n’en résulte pour de tels produits.
 
 de même que des émissions ou séries d’émissions consacrées à l’exercice des droits
 politiques aux niveaux fédéral, cantonal et communal est interdit.
+
 6
 
 Radio et télévision – LF
@@ -467,9 +468,7 @@ Dispositions particulières applicables à la SSR
 1 La publicité est interdite dans les programmes de radio de la SSR. Le Conseil
 
 fédéral peut prévoir des exceptions pour l’autopromotion.
-2 La publicité pour les boissons alcoolisées est interdite dans les programmes de la
-
-SSR. Les entreprises actives dans ce domaine ne peuvent pas parrainer d’émissions.
+2 … 11
 3 Le Conseil fédéral peut limiter ou interdire la publicité et le parrainage dans les
 
 programmes de radio et de télévision de la SSR ainsi que dans les autres services
@@ -501,6 +500,10 @@ Obligation de renseigner
 veillance et produisent tous les documents nécessaires à l’accomplissement de leurs
 tâches de surveillance et à l’exécution des mesures contre la concentration des
 médias (art. 75).
+11
+
+Abrogé par le ch. I de la LF du 25 sept. 2009, avec effet au 1er fév. 2010
+(RO 2010 371 372; FF 2008 8165).
 
 7
 
@@ -534,7 +537,7 @@ position dominante sur un ou plusieurs marchés liés aux médias.
 
 3 Le droit de refuser de fournir des renseignements ou de produire des documents est
 
-régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)9.
+régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)12.
 Art. 18
 
 Rapport et comptes annuels
@@ -570,7 +573,7 @@ tions nécessaires à l’office.
 
 la collecte des données, les relevés, l’utilisation des données collectées et la publication des produits statistiques.
 
-9
+12
 
 8
 
@@ -710,7 +713,7 @@ Radio et télévision – LF
 5 Dans les émissions d’information importantes susceptibles d’intéresser un public
 
 au-delà de la région linguistique et hors des frontières nationales, la langue standard
-est en règle générale utilisée.10
+est en règle générale utilisée.13
 Art. 25
 
 Concession
@@ -773,7 +776,7 @@ Limitation de l’offre régionale
 régionaux d’une durée limitée dans ses programmes de radio. Le parrainage de ces
 programmes est interdit.
 
-10
+13
 
 RO 2007 4379
 
@@ -939,7 +942,7 @@ réserves à hauteur du montant concerné; ces réserves seront prises en consid
 lors du réajustement de la redevance.
 4 Le Conseil fédéral veille à ce que l’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur
 
-le personnel de la Confédération11 soit appliqué par analogie aux membres des
+le personnel de la Confédération14 soit appliqué par analogie aux membres des
 organes dirigeants de la SSR et des entreprises qu’elle contrôle, à leurs cadres directeurs et aux membres du personnel qui sont rémunérés de manière comparable.
 Art. 36
 
@@ -972,7 +975,7 @@ la manière dont ils ont assumé leurs responsabilités.
 
 entreprises qu’elle contrôle:
 
-11
+14
 
 14
 
@@ -994,7 +997,7 @@ Radio et télévision – LF
 6 Le département peut charger le Contrôle fédéral des finances ou d’autres experts
 
 de contrôler les finances de la SSR, dans les conditions prévues à l’al. 5. La loi du
-28 juin 1967 sur le Contrôle des finances12 n’est pas applicable.
+28 juin 1967 sur le Contrôle des finances15 n’est pas applicable.
 7 Les contrôles de pure opportunité ne sont pas autorisés.
 
 Art. 37
@@ -1035,7 +1038,7 @@ qu’à une quote-part de la redevance de réception.
 
 par zone de desserte.
 
-12
+15
 
 RS 614.0
 
@@ -1116,7 +1119,7 @@ Radio et télévision – LF
 
 concessionnaire pour une période déterminée. Il tient compte de la taille et du potentiel économique de la zone de desserte ainsi que des frais que le concessionnaire doit
 engager pour exécuter son mandat de prestations, y compris les frais de diffusion.
-3 La loi du 5 octobre 1990 sur les subventions13 est applicable.
+3 La loi du 5 octobre 1990 sur les subventions16 est applicable.
 
 Art. 41
 
@@ -1152,7 +1155,7 @@ des personnes soumises à l’obligation de renseigner selon l’art. 17, al. 2,
 effectuer des contrôles financiers sur place.
 3 Les contrôles de pure opportunité ne sont pas autorisés.
 
-13
+16
 
 RS 616.1
 
@@ -1172,8 +1175,7 @@ de programmes si ceux-ci:
 a.
 
 tiennent compte des particularités locales ou régionales d’une zone donnée
-en fournissant une large information portant notamment sur les réalités politiques, économiques et sociales, et contribuant à la vie culturelle dans la
-zone de desserte;
+en fournissant une large information portant notamment sur les réalités politiques, économiques et sociales, et contribuant à la vie culturelle dans la zone de desserte;
 
 b.
 
@@ -1256,7 +1258,7 @@ contribue le plus à la diversité de l’offre et des opinions.
 4 En règle générale, les concessions pour la diffusion de programmes par voie hert-
 
 zienne terrestre sont octroyées avant que les concessions de radiocommunication
-correspondantes fassent l’objet d’un appel d’offres public selon l’art. 24 LTC14.
+correspondantes fassent l’objet d’un appel d’offres public selon l’art. 24 LTC17.
 Art. 46
 
 Durée et extinction de la concession
@@ -1300,7 +1302,7 @@ Modification de la concession
 
 validité si les conditions de fait ou de droit ont changé et si la modification est
 nécessaire pour préserver des intérêts publics importants.
-14
+17
 
 RS 784.10
 
@@ -1380,7 +1382,7 @@ Radio et télévision – LF
 
 784.40
 
-3 L’art. 47 LTC15 s’applique aux diffuseurs qui diffusent eux-mêmes leurs programmes.
+3 L’art. 47 LTC18 s’applique aux diffuseurs qui diffusent eux-mêmes leurs programmes.
 
 Art. 52
 
@@ -1440,10 +1442,10 @@ que les programmes puissent être diffusés par voie hertzienne terrestre dans l
 de desserte prévue.
 2 Elle détermine, pour les fréquences ou les blocs de fréquences attribués à la diffu-
 
-sion de programmes de radio ou de télévision selon le plan national (art. 25 LTC16):
+sion de programmes de radio ou de télévision selon le plan national (art. 25 LTC19):
 
-15
-16
+18
+19
 
 a.
 
@@ -1481,7 +1483,7 @@ programme et la concession de radiocommunication relevant du droit des télécom
 
 diffuseur verse au titulaire d’une concession de radiocommunication un
 dédommagement aligné sur les coûts de la diffusion des programmes à accès garanti.
-Le Conseil fédéral précise les coûts imputables. Si la concession de radiocommunication est octroyée au plus offrant, le prix d’adjudication selon l’art. 39, al. 4, LTC17
+Le Conseil fédéral précise les coûts imputables. Si la concession de radiocommunication est octroyée au plus offrant, le prix d’adjudication selon l’art. 39, al. 4, LTC20
 n’est pas imputable.
 
 3 Le Conseil fédéral peut étendre l’obligation de diffuser aux services associés aux
@@ -1500,9 +1502,9 @@ parties ne font valoir aucun moyen de preuve qui justifie qu’on s’en écarte
 3 Il peut ordonner provisoirement la diffusion et fixer des conditions financières pour
 
 la période allant du dépôt de la demande à l’entrée en force de la décision.
-4 Les art. 11, 11a et 11b LTC18 sur la garantie de l’accès par les fournisseurs
+4 Les art. 11, 11a et 11b LTC21 sur la garantie de l’accès par les fournisseurs
 
-occupant une position dominante s’appliquent par analogie.19
+occupant une position dominante s’appliquent par analogie.22
 Art. 57
 
 Soutien à la diffusion de programmes de radio
@@ -1514,9 +1516,9 @@ part de la redevance selon l’art. 38, al. 1, let. a, lorsque la diffusion par 
 
 l’office accorde les contributions.
 
-17
-18
-19
+20
+21
+22
 
 22
 
@@ -1754,7 +1756,7 @@ conditions auxquelles les appareils multifonctionnels fondent une obligation de
 payer la redevance et d’annoncer les récepteurs.
 2 Il n’est perçu qu’une seule redevance de réception par ménage ou entreprise, quel
 
-que soit le nombre d’appareils.20
+que soit le nombre d’appareils.23
 3 Quiconque met en place ou exploite un récepteur doit préalablement l’annoncer à
 
 l’organe de perception de la redevance. La modification d’éléments déterminant
@@ -1776,15 +1778,15 @@ Organe de perception
 1 Le Conseil fédéral peut déléguer la perception de la redevance de réception et les
 
 tâches qui en découlent à un organe indépendant (organe de perception). Celui-ci est
-assimilé à une autorité au sens de l’art. 1, al. 2, let. e, PA21 et de l’art. 79 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite22, et est habilité à
+assimilé à une autorité au sens de l’art. 1, al. 2, let. e, PA24 et de l’art. 79 de la loi
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite25, et est habilité à
 prendre des décisions. Il peut traiter des données sensibles afin de vérifier
 l’obligation de payer la redevance et d’annoncer les récepteurs. S’il soupçonne une
 violation de l’obligation d’annoncer, il la dénonce à l’office.
 
-20
-21
-22
+23
+24
+25
 
 26
 
@@ -1907,9 +1909,9 @@ Libre accès aux événements d’importance majeure pour la société
 nationaux d’importance majeure pour la société.
 3 Les listes établies par les Etats parties à la Convention européenne du 5 mai 1989
 
-sur la télévision transfrontière23 sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’Etat concerné.
+sur la télévision transfrontière26 sont contraignantes pour les diffuseurs de programmes de télévision suisses dans l’Etat concerné.
 
-23
+26
 
 28
 
@@ -1941,7 +1943,7 @@ aux médias.
 
 2 Pour juger si un diffuseur ou une entreprise occupe une position dominante au sens
 
-de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels24, le département consulte
+de l’art. 4, al. 2, de la loi du 6 octobre 1995 sur les cartels27, le département consulte
 la Commission de la concurrence. Celle-ci peut publier son avis.
 Art. 75
 
@@ -1977,7 +1979,7 @@ La Confédération peut encourager la formation et la formation continue des pro
 des contributions à des institutions de formation et de formation continue. L’office
 règle les critères d’attribution des contributions et décide de leur versement.
 
-24
+27
 
 RS 251
 
@@ -2059,7 +2061,7 @@ pour développer et acquérir des méthodes et des systèmes de collecte de donn
 2 Le Conseil fédéral fixe le montant à affecter lorsqu’il détermine le montant de la
 
 redevance de réception.
-3 La loi du 5 octobre 1990 sur les subventions25 est applicable. Les activités au sens
+3 La loi du 5 octobre 1990 sur les subventions28 est applicable. Les activités au sens
 des art. 78 et 79 doivent faire l’objet d’une comptabilité distincte au sein de la fondation et d’éventuelles filiales.
 
 Titre 6
@@ -2113,7 +2115,7 @@ d’instituer et de surveiller les organes de médiation (art. 91).
 
 2 Elle présente chaque année un rapport au Conseil fédéral.
 
-25
+28
 
 RS 616.1
 
@@ -2135,7 +2137,7 @@ Organisation
 
 1 Si le Conseil fédéral n’en dispose pas autrement, l’ordonnance du 3 juin 1996 sur
 
-les commissions26 est applicable.
+les commissions29 est applicable.
 2 L’autorité de plainte s’organise elle-même. Elle édicte un règlement concernant
 
 son organisation et sa gestion. Ce règlement est soumis à l’approbation du Conseil
@@ -2163,23 +2165,26 @@ concession et des accords internationaux applicables. L’autorité de plainte e
 2 Aucune surveillance ne peut être exercée sur la production et la préparation des
 
 programmes; les contrôles de pure opportunité ne sont pas autorisés.
-3 Les dispositions de la PA27 s’appliquent à la surveillance si la présente loi n’en
+3 Les dispositions de la PA30 s’appliquent à la surveillance si la présente loi n’en
 
 dispose pas autrement.
-4 Aucune mesure provisionnelle ne peut être ordonnée dans le cadre de la surveil-
+4 Aucune mesure provisionnelle ne peut être ordonnée dans le cadre de la surveillan-
 
-lance des émissions à caractère rédactionnel (art. 91 à 98).
+ce des émissions à caractère rédactionnel (art. 91 à 98).
 5 L’autorité de plainte ne statue que sur les plaintes déposées contre des émissions de
 
 radio et de télévision qui ont été diffusées par des diffuseurs suisses. Elle n’agit pas
 d’office.
 
-26
-27
+29
+
+30
 
 32
 
-RS 172.31
+[RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]. Voir actuellement
+les art. 8a ss de l'O du 25 nov. 1998 sur l’organisation du gouvernement et de
+l’administration (RS 172.010.1).
 RS 172.021
 
 Radio et télévision – LF
@@ -2205,7 +2210,7 @@ Protection des données
 saire à l’accomplissement des tâches qui lui incombent en vertu de la présente loi.
 2 Le traitement des données et sa surveillance sont réglés par les dispositions de la
 
-loi fédérale du 19 juin 1992 sur la protection des données28 applicables aux organes
+loi fédérale du 19 juin 1992 sur la protection des données31 applicables aux organes
 fédéraux.
 
 Section 2
@@ -2244,7 +2249,7 @@ Sanctions administratives
 jusqu’à 10 % du chiffre d’affaires annuel moyen réalisé en Suisse au cours des trois
 derniers exercices de quiconque:
 
-28
+31
 
 a.
 
@@ -2555,9 +2560,9 @@ Frais
 1 La procédure de plainte devant l’autorité de plainte est gratuite.
 2 Si la plainte est téméraire, les frais de procédure peuvent être mis à la charge du
 
-plaignant. Les dispositions de la PA29 sont applicables.
+plaignant. Les dispositions de la PA32 sont applicables.
 
-29
+32
 
 RS 172.021
 
@@ -2619,10 +2624,9 @@ un récepteur (art. 68, al. 1) sans l’avoir annoncé préalablement à l’aut
 
 nellement à une décision exécutoire de l’autorité de surveillance compétente ou des
 instances de recours.
-3 Est puni d’une amende de 100 000 francs au plus celui qui influence à son avan-
+3 Est puni d’une amende de 100 000 francs au plus celui qui influence à son avanta-
 
-tage une procédure relative à l’octroi ou à la modification d’une concession en
-fournissant de fausses indications.
+ge une procédure relative à l’octroi ou à la modification d’une concession en fournissant de fausses indications.
 4 Dans les cas de peu de gravité, l’autorité peut renoncer à toute peine.
 
 38
@@ -2637,7 +2641,7 @@ Compétence et procédure
 
 1 La poursuite et le jugement des infractions incombent à l’office. La loi fédérale du
 
-22 mars 1974 sur le droit pénal administratif30 est applicable.
+22 mars 1974 sur le droit pénal administratif33 est applicable.
 2 L’organe de perception de la redevance rend accessibles en ligne à l’office les
 
 données personnelles nécessaires à la poursuite pénale selon l’art. 101, al. 1. Le
@@ -2676,7 +2680,7 @@ Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-30
+33
 
 RS 313.0
 
@@ -2687,27 +2691,27 @@ Art. 106
 
 Télécommunications
 
-Coordination avec la modification du 24 mars 200631
+Coordination avec la modification du 24 mars 200634
 de la loi fédérale du 30 avril 1997 sur les télécommunications
 et avec la modification du 24 mars 2006 de la loi du 17 juin 2005
 sur le Tribunal fédéral
 
 1. Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification
-du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications32
+du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications35
 (LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur
-entrée en vigueur simultanée, l’art. 56, al. 4, LRTV33, a la teneur suivante:
+entrée en vigueur simultanée, l’art. 56, al. 4, LRTV36, a la teneur suivante:
 Art. 56, al. 4
-...
+…
 2. Quel que soit l’ordre dans lequel la présente loi (LRTV) et la modification
 du 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications
 (LTC) entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur
-entrée en vigueur simultanée, les art. 6, 11 et 40, LTC34, ont la teneur suivante:
+entrée en vigueur simultanée, les art. 6, 11 et 40, LTC37, ont la teneur suivante:
 Art. 6
-...
+…
 Art. 11
-...
+…
 Art. 40
-...
+…
 4 Le département peut fixer des prix plafonds, notamment si le niveau des prix sur
 
 un marché déterminé laisse supposer qu’il y a des abus.
@@ -2715,15 +2719,15 @@ un marché déterminé laisse supposer qu’il y a des abus.
 24 mars 2006 de la loi fédérale du 30 avril 1997 sur les télécommunications (LTC)
 entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée
 en vigueur simultanée, l’art. 83, let. p, de la loi fédérale du 17 juin 2005 sur le
-Tribunal fédéral35 a la teneur suivante:
+Tribunal fédéral38 a la teneur suivante:
 Art. 83, let. p
-...
+…
 
-31
-32
-33
 34
 35
+36
+37
+38
 
 40
 
@@ -2747,7 +2751,7 @@ Concessions de radio et de télévision
 
 1 Les concessions concernant les programmes de radio et de télévision fondées sur la
 
-loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)36 sont valables
+loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV 1991)39 sont valables
 jusqu’à l’expiration de leur durée de validité, sous réserve de l’al. 2, si les diffuseurs
 n’y renoncent pas expressément.
 2 Après l’entrée en vigueur de la présente loi, le Conseil fédéral peut résilier les
@@ -2776,7 +2780,7 @@ Art. 108
 Plans des réseaux des émetteurs
 
 Le Conseil fédéral peut prolonger les directives concernant les plans des réseaux des
-émetteurs selon l’art. 8, al. 1, LRTV 199137 pour une durée de cinq ans au plus après
+émetteurs selon l’art. 8, al. 1, LRTV 199140 pour une durée de cinq ans au plus après
 l’entrée en vigueur de la présente loi, ou les modifier après consultation de la Commission de la communication.
 Art. 109
 
@@ -2784,13 +2788,13 @@ Quotes-parts de la redevance de réception
 
 1 Les diffuseurs qui, au moment de l’entrée en vigueur de la présente loi, touchent
 
-une quote-part de la redevance de réception selon l’art. 17, al. 2, LRTV 199138,
+une quote-part de la redevance de réception selon l’art. 17, al. 2, LRTV 199141,
 peuvent faire valoir leur droit jusqu’à l’expiration de la durée de validité de leur
-36
+39
 
-37
+40
 
-38
+41
 
 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
@@ -2810,7 +2814,7 @@ Télécommunications
 
 concession selon l’art. 107. Le droit à la quote-part et le calcul du montant sont régis
 par l’art. 17, al. 2, LRTV 1991 et l’art. 10 de l’ordonnance du 6 octobre 1997 sur la
-radio et la télévision39.
+radio et la télévision42.
 2 L’office peut attribuer une quote-part de la redevance aux diffuseurs titulaires
 d’une concession octroyée en vertu de la LRTV 1991 et qui ont commencé à diffuser leur programme après l’entrée en vigueur de la présente loi, aux conditions
 prévues à l’al. 1.
@@ -2828,9 +2832,9 @@ Concessions de lignes
 
 1 Les concessions concernant la rediffusion de programmes de radio et de télévision
 
-selon l’art. 39 LRTV 199140 (concessions de lignes) sont valables jusqu’à ce que
+selon l’art. 39 LRTV 199143 (concessions de lignes) sont valables jusqu’à ce que
 leurs titulaires reçoivent une concession de services de télécommunication selon les
-art. 4 ss LTC41, mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
+art. 4 ss LTC44, mais pendant deux ans au plus après l’entrée en vigueur de la présente loi.
 2 Les titulaires d’une concession de lignes restent soumis à:
 
 a.
@@ -2853,16 +2857,16 @@ Art. 111
 Concessions de rediffusion par voie hertzienne
 
 Les concessions concernant la rediffusion par voie hertzienne de programmes de
-radio et de télévision selon l’art. 43 LRTV 199142 (concessions de rediffusion)
-restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC43, mais
+radio et de télévision selon l’art. 43 LRTV 199145 (concessions de rediffusion)
+restent valables jusqu’à ce que leur titulaire reçoive une concession de radiocommunication et de services de télécommunication selon les art. 4 ss ou 22 ss LTC46, mais
 pendant deux ans au plus après l’entrée en vigueur de la présente loi.
-39
-40
-
-41
 42
-
 43
+
+44
+45
+
+46
 
 42
 
@@ -2890,14 +2894,14 @@ Art. 113
 
 Procédures de surveillance pendantes
 
-1 Les procédures selon les art. 56 ss et 70 ss LRTV 199144 qui sont en cours au
+1 Les procédures selon les art. 56 ss et 70 ss LRTV 199147 qui sont en cours au
 
 moment de l’entrée en vigueur de la présente loi sont jugées par l’autorité compétente selon le nouveau droit. Les nouvelles règles de procédure sont applicables.
 2 Si un état de fait en matière de surveillance survient avant l’entrée en vigueur de la
 
 présente loi et qu’une procédure est pendante, la LRTV 1991 est applicable. Si un
-état de fait se poursuit après l’entrée en vigueur de la présente loi et qu’une procédure est pendante, les infractions commises avant l’entrée en vigueur de la présente
-loi sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal45 est réservé.
+état de fait se poursuit après l’entrée en vigueur de la présente loi et qu’une procédure est pendante, les infractions commises avant l’entrée en vigueur de la présente loi
+sont jugées selon la LRTV 1991. L’art. 2, al. 2, du code pénal48 est réservé.
 Art. 114
 
 Référendum et entrée en vigueur
@@ -2905,12 +2909,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 200746
+Date de l’entrée en vigueur: 1er avril 200749
 
-44
+47
 
-45
-46
+48
+49
 
 [RO 1992 601, 1993 3354, 1997 2187 annexe ch. 4, 2000 1891 ch. VIII 2, 2001 2790
 annexe ch. 2, 2002 1904 art. 36 ch. 2, 2004 297 ch. I 3 1633 ch. I 9 4929 art. 21 ch. 3,
@@ -2929,30 +2933,30 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)47 est abrogée.
+La loi fédérale du 21 juin 1991 sur la radio et la télévision (LRTV)50 est abrogée.
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 20 décembre 1968 sur la procédure administrative48
+1. Loi fédérale du 20 décembre 1968 sur la procédure administrative51
 Art. 3, let. ebis
 Abrogée
 
-2. Loi du 30 avril 1997 sur les télécommunications49
+2. Loi du 30 avril 1997 sur les télécommunications52
 Art. 2
-...
+…
 Art. 3, let. h
-...
-Art. 650, al. 1, let. b
-...
-Art. 1151, al. 6
-...
+…
+Art. 653, al. 1, let. b
+…
+Art. 1154, al. 6
+…
 
-47
-
-48
-49
 50
+
 51
+52
+53
+54
 
 44
 
@@ -2969,25 +2973,25 @@ Radio et télévision – LF
 784.40
 
 Art. 23, al. 1, let. b
-...
+…
 Art. 24, al. 1bis
-...
+…
 Art. 25, al. 2
-...
+…
 Art. 35a
-...
+…
 Art. 39
-...
-Art. 4052, al. 1bis
-...
+…
+Art. 4055, al. 1bis
+…
 
-3. Loi du 17 juin 2005 sur le Tribunal fédéral53
-Art. 8354, let. p
-...
+3. Loi du 17 juin 2005 sur le Tribunal fédéral56
+Art. 8357, let. p
+…
 
-52
-53
-54
+55
+56
+57
 
 voir art. 106 ch. 2 LRTV, ci-devant.
 RS 173.110

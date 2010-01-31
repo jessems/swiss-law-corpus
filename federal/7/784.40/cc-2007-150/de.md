@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Bundesgesetz vom 24. März 2006 über Radio und Fernsehen (RTVG)"
 short: "RTVG"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20070401-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-150-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 784.40
 
 (RTVG)
-vom 24. März 2006 (Stand am 1. April 2007)
+vom 24. März 2006 (Stand am 1. Februar 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 71, 92 und 93 der Bundesverfassung (BV)1,
@@ -42,8 +42,7 @@ Begriffe
 In diesem Gesetz bedeuten:
 a.
 
-Programm: Folge von Sendungen, die kontinuierlich angeboten, zeitlich
-angesetzt und fernmeldetechnisch übertragen werden sowie für die Allgemeinheit bestimmt sind;
+Programm: Folge von Sendungen, die kontinuierlich angeboten, zeitlich angesetzt und fernmeldetechnisch übertragen werden sowie für die Allgemeinheit bestimmt sind;
 
 b.
 
@@ -113,8 +112,7 @@ oder als Eigenwerbung verbreitet wird;
 
 l.
 
-Verkaufsangebot: Werbung, welche das Publikum zum unmittelbaren
-Abschluss eines Rechtsgeschäftes über die vorgestellten Waren oder Dienstleistungen auffordert;
+Verkaufsangebot: Werbung, welche das Publikum zum unmittelbaren Abschluss eines Rechtsgeschäftes über die vorgestellten Waren oder Dienstleistungen auffordert;
 
 m. Verkaufssendung: Sendung, die ausschliesslich Verkaufsangebote enthält und
 mindestens 15 Minuten dauert;
@@ -131,13 +129,12 @@ Verkaufsprogramm: Programm, welches ausschliesslich aus Verkaufsangeboten und so
 o.
 
 Sponsoring: Beteiligung einer natürlichen oder juristischen Person an der
-direkten oder indirekten Finanzierung einer Sendung, mit dem Ziel, den
-eigenen Namen, die eigene Marke oder das eigene Erscheinungsbild zu fördern.
+direkten oder indirekten Finanzierung einer Sendung, mit dem Ziel, den eigenen Namen, die eigene Marke oder das eigene Erscheinungsbild zu fördern.
 
 SR 0.784.405
 SR 784.10
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -183,8 +180,7 @@ Art. 5
 Jugendgefährdende Sendungen
 
 Programmveranstalter haben durch die Wahl der Sendezeit oder sonstige Massnahmen dafür zu sorgen, dass Minderjährige nicht mit Sendungen konfrontiert werden,
-welche ihre körperliche, geistig-seelische, sittliche oder soziale Entwicklung
-gefährden.
+welche ihre körperliche, geistig-seelische, sittliche oder soziale Entwicklung gefährden.
 Art. 6
 
 Unabhängigkeit und Autonomie
@@ -267,7 +263,7 @@ auf Fernmeldedienstanbieterinnen aus, die Programme verbreiten.
 
 SR 170.512
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -299,17 +295,14 @@ a.
 
 Tabakwaren;
 
-b.
+b.7
 
-alkoholische Getränke, die dem Alkoholgesetz vom 21. Juni 1932 7 unterstehen; die Werbung für andere alkoholische Getränke darf in Wort, Bild und
-Ton nur Angaben und Darstellungen enthalten, die sich unmittelbar auf das
-Produkt und seine Eigenschaften beziehen; der Bundesrat erlässt zum Schutz
-der Gesundheit und der Jugend weitere Einschränkungen;
+alkoholische Getränke, die dem Alkoholgesetz vom 21. Juni 19328 unterstehen; der Bundesrat erlässt zum Schutz der Gesundheit und der Jugend
+weitere Einschränkungen;
 
 c.
 
-sämtliche alkoholischen Getränke in Fernsehprogrammen in- und ausländischer Veranstalter, sofern diese Programme in der Schweiz national oder
-sprachregional verbreitet werden und sich eigens an das schweizerische Publikum richten;
+…9
 
 d.
 
@@ -325,8 +318,7 @@ religiöse Bekenntnisse und die sie vertretenden Institutionen und Personen.
 
 a.
 
-Werbung für Heilmittel nach Massgabe des Heilmittelgesetzes vom
-15. Dezember 20008;
+Werbung für Heilmittel nach Massgabe des Heilmittelgesetzes vom 15. Dezember 200010;
 
 b.
 
@@ -336,8 +328,14 @@ Verkaufsangebote für sämtliche Heilmittel und medizinischen Behandlungen.
 
 7
 8
+9
+10
 
+Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Febr. 2010
+(AS 2010 371 372; BBl 2008 9105).
 SR 680
+Aufgehoben durch Ziff. I des BG vom 25. Sept. 2009, mit Wirkung seit 1. Febr. 2010
+(AS 2010 371 372; BBl 2008 9105).
 SR 812.21
 
 5
@@ -424,7 +422,7 @@ Werbung nach Artikel 10 verboten ist. Im Heilmittelbereich tätige Unternehmen
 dürfen Sendungen sponsern, sofern dabei keine unter Werbeverbot stehenden Produkte genannt oder gezeigt werden und auch nicht auf eine andere Weise eine Werbewirkung für diese Produkte entsteht.
 6
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -452,9 +450,7 @@ Besondere Bestimmungen für die SRG
 1 In den Radioprogrammen der SRG ist Werbung verboten. Der Bundesrat kann
 
 Ausnahmen für die Eigenwerbung vorsehen.
-2 In den Programmen der SRG ist Werbung für alkoholische Getränke unzulässig.
-
-Untersagt ist auch Sponsoring durch in diesem Bereich tätige Unternehmen.
+2 …11
 3 Der Bundesrat kann die Werbung und das Sponsoring in den Radio- und Fernseh-
 
 programmen der SRG und im übrigen publizistischen Angebot, das zur Erfüllung
@@ -475,6 +471,11 @@ Meldung von Beteiligungen
 Veranstalter schweizerischer Programme müssen dem Bundesamt Änderungen des
 Kapitals und der Stimmrechtsverhältnisse sowie namhafte Beteiligungen an anderen
 Unternehmen melden.
+
+11
+
+Aufgehoben durch Ziff. I des BG vom 25. Sept. 2009, mit Wirkung seit 1. Febr. 2010
+(AS 2010 371 372; BBl 2008 9105).
 
 7
 
@@ -514,7 +515,7 @@ welche im Radio- und Fernsehmarkt tätig sind und eine beherrschende Stellung in
 
 3 Das Recht zur Verweigerung der Auskunft oder der Aktenherausgabe richtet sich
 
-nach Artikel 16 des Bundesgesetzes vom 20. Dezember 1968 9 über das Verwaltungsverfahren (VwVG).
+nach Artikel 16 des Bundesgesetzes vom 20. Dezember 1968 12 über das Verwaltungsverfahren (VwVG).
 Art. 18
 
 Jahresbericht und Jahresrechnung
@@ -548,13 +549,13 @@ um eine Übersicht über den Markt zu gewinnen.
 
 erforderlichen Angaben einzureichen.
 
-9
+12
 
 8
 
 SR 172.021
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -645,8 +646,7 @@ versorgt sie die gesamte Bevölkerung inhaltlich umfassend mit gleichwertigen Ra
 b.
 
 fördert sie das Verständnis, den Zusammenhalt und den Austausch unter den
-Landesteilen, Sprachgemeinschaften, Kulturen und gesellschaftlichen Gruppierungen und berücksichtigt sie die Eigenheiten des Landes und die
-Bedürfnisse der Kantone;
+Landesteilen, Sprachgemeinschaften, Kulturen und gesellschaftlichen Gruppierungen und berücksichtigt sie die Eigenheiten des Landes und die Bedürfnisse der Kantone;
 
 c.
 
@@ -680,7 +680,7 @@ kulturellen Entfaltung und zur Stärkung der kulturellen Werte des Landes
 sowie zur Förderung der schweizerischen Kultur unter besonderer Berücksichtigung der Schweizer Literatur sowie des Schweizer Musik- und Filmschaffens, namentlich durch die Ausstrahlung von Schweizer Produktionen
 und eigenproduzierten Sendungen;
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -808,7 +808,7 @@ Verbreitungsart.
 
 12
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -826,7 +826,8 @@ sind;
 
 b.
 
-sie wirtschaftlich geführt wird und die Empfangsgebühren ihrem Zweck entsprechend verwendet werden;
+sie wirtschaftlich geführt wird und die Empfangsgebühren ihrem Zweck
+entsprechend verwendet werden;
 
 c.
 
@@ -902,11 +903,10 @@ Deckung des Aufwandes, der sich aus der Veranstaltung der Radio- und Fernsehprog
 erheblich ins Gewicht gefallen ist, so kann das Departement die SRG verpflichten, in
 der Höhe des entsprechenden Betrages Reserven zu bilden, die bei der nächsten
 Gebührenanpassung zu berücksichtigen sind.
-4 Der Bundesrat sorgt dafür, dass in der SRG und in den von ihr beherrschten
+4 Der Bundesrat sorgt dafür, dass in der SRG und in den von ihr beherrschten Un-
 
-Unternehmen für die Mitglieder der leitenden Organe, für die Angehörigen des
-geschäftsleitenden Kaders sowie für weiteres Personal, das in vergleichbarer Weise
-entlöhnt wird, die Bestimmungen von Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 200010 sinngemäss angewendet werden.
+ternehmen für die Mitglieder der leitenden Organe, für die Angehörigen des geschäftsleitenden Kaders sowie für weiteres Personal, das in vergleichbarer Weise
+entlöhnt wird, die Bestimmungen von Artikel 6a Absätze 1–5 des Bundespersonalgesetzes vom 24. März 200013 sinngemäss angewendet werden.
 Art. 36
 
 Finanzaufsicht
@@ -938,7 +938,7 @@ sie ihre Verantwortung wahrgenommen haben.
 Ort Nachprüfungen vornehmen, sofern:
 a.
 
-10
+13
 
 14
 
@@ -948,7 +948,7 @@ liefert; oder
 
 SR 172.220.1
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 b.
 
@@ -960,7 +960,7 @@ Unternehmen die Pflichten nach Artikel 35 Absatz 1 nicht erfüllt hat.
 6 Das Departement kann unter den Voraussetzungen von Absatz 5 die Eidgenössische
 
 Finanzkontrolle oder andere Sachverständige mit der Finanzprüfung beauftragen. Das
-Finanzkontrollgesetz vom 28. Juni 196711 ist nicht anwendbar.
+Finanzkontrollgesetz vom 28. Juni 196714 ist nicht anwendbar.
 7 Reine Zweckmässigkeitskontrollen sind nicht zulässig.
 
 Art. 37
@@ -975,11 +975,9 @@ Art. 38
 
 Grundsatz
 
-1 Konzessionen
+1 Konzessionen mit Leistungsauftrag und Gebührenanteil (Konzessionen mit Ge-
 
-mit Leistungsauftrag und Gebührenanteil (Konzessionen mit
-Gebührenanteil) können erteilt werden an Veranstalter lokal-regionaler Programme,
-die:
+bührenanteil) können erteilt werden an Veranstalter lokal-regionaler Programme, die:
 a.
 
 ein Gebiet ohne ausreichende Finanzierungsmöglichkeiten mit Radio- und
@@ -998,7 +996,7 @@ Anteil am Ertrag der Empfangsgebühren.
 3 Je Versorgungsgebiet wird eine Konzession mit Gebührenanteil erteilt.
 4 Die Konzession legt mindestens fest:
 
-11
+14
 
 a.
 
@@ -1006,8 +1004,7 @@ das Versorgungsgebiet sowie die Art der Verbreitung;
 
 b.
 
-die geforderten programmlichen Leistungen und die dafür notwendigen
-betrieblichen und organisatorischen Anforderungen;
+die geforderten programmlichen Leistungen und die dafür notwendigen betrieblichen und organisatorischen Anforderungen;
 
 c.
 
@@ -1076,15 +1073,15 @@ des einzelnen Veranstalters höchstens ausmachen darf.
 gebühren für einen bestimmten Zeitraum fest. Es berücksichtigt die Grösse und das
 Wirtschaftspotenzial des Versorgungsgebiets sowie den Aufwand, den der Konzessionär zur Erfüllung des Leistungsauftrages inklusive Verbreitungskosten erbringen
 muss.
-3 Die Bestimmungen des Subventionsgesetzes vom 5. Oktober 199012 sind anwendbar.
+3 Die Bestimmungen des Subventionsgesetzes vom 5. Oktober 199015 sind anwendbar.
 
-12
+15
 
 16
 
 SR 616.1
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 Art. 41
 
@@ -1100,9 +1097,8 @@ insbesondere zur Erstellung eines Leitbildes und eines Redaktionsstatuts verpfli
 2 Programmveranstalter mit einer Konzession mit Gebührenanteil müssen die finan-
 
 ziellen Mittel wirtschaftlich und bestimmungsgemäss verwenden. Gewinnausschüttungen sind nicht zulässig. Die Veranstaltung des gebührenunterstützten Programms ist in der Buchhaltung von allfälligen anderen wirtschaftlichen Tätigkeiten
-des Konzessionärs zu trennen. Erbringt ein vom Konzessionär wirtschaftlich
-beherrschtes Unternehmen Tätigkeiten im Zusammenhang mit dem Programm, so
-sorgt der Konzessionär dafür, dass diese Tätigkeiten buchhalterisch von den übrigen
+des Konzessionärs zu trennen. Erbringt ein vom Konzessionär wirtschaftlich beherrschtes Unternehmen Tätigkeiten im Zusammenhang mit dem Programm, so sorgt
+der Konzessionär dafür, dass diese Tätigkeiten buchhalterisch von den übrigen
 Tätigkeiten getrennt sind.
 3 Die Zusammenarbeit mit anderen Veranstaltern darf die Erfüllung des Leistungs-
 
@@ -1129,9 +1125,8 @@ drahtlos-terrestrische Verbreitung eines Programms erteilen, wenn dieses Program
 a.
 
 in einem Gebiet die lokalen oder regionalen Eigenheiten durch umfassende
-Information insbesondere über politische, wirtschaftliche und soziale
-Zusammenhänge berücksichtigt sowie zur Entfaltung des kulturellen Lebens
-im Versorgungsgebiet beiträgt;
+Information insbesondere über politische, wirtschaftliche und soziale Zusammenhänge berücksichtigt sowie zur Entfaltung des kulturellen Lebens im
+Versorgungsgebiet beiträgt;
 
 b.
 
@@ -1215,13 +1210,13 @@ erfüllen. Sind mehrere Bewerbungen unter diesem Gesichtspunkt weitgehend
 gleichwertig, so wird jener Bewerber bevorzugt, der die Meinungs- und Angebotsvielfalt am meisten bereichert.
 18
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
 4 Konzessionen für drahtlos-terrestrisch verbreitete Programme werden in der Regel
 
-vor der Ausschreibung der entsprechenden Funkkonzessionen nach Artikel 24 FMG13
+vor der Ausschreibung der entsprechenden Funkkonzessionen nach Artikel 24 FMG16
 erteilt.
 Art. 46
 
@@ -1257,7 +1252,8 @@ melden und muss von diesem genehmigt werden.
 tragung erfüllt sind. Es kann die Genehmigung innert drei Monaten ab Eingang der
 Meldung verweigern; in besonderen Fällen kann die Frist verlängert werden.
 3 Als Übertragung gilt auch der wirtschaftliche Übergang der Konzession. Ein solcher
-liegt vor, wenn mehr als 20 Prozent des Aktien-, Stamm- oder Genossenschaftskapitals oder gegebenenfalls des Partizipationsscheinkapitals oder der Stimmrechte übergehen.
+liegt vor, wenn mehr als 20 Prozent des Aktien-, Stamm- oder Genossenschaftskapitals oder gegebenenfalls des Partizipationsscheinkapitals oder der Stimmrechte
+übergehen.
 
 Art. 49
 
@@ -1276,7 +1272,7 @@ internationaler Verpflichtungen beruht.
 
 mungen ändern, falls die beantragte Änderung den Voraussetzungen für die Erteilung
 der Konzession entspricht.
-13
+16
 
 SR 784.10
 
@@ -1343,7 +1339,7 @@ des Fernmelderechts selber verbreiten oder eine Fernmeldedienstanbieterin beauft
 2 Die Verbreitungsdienstleistungen werden chancengleich, angemessen und nicht
 
 diskriminierend angeboten.
-3 Artikel 47 FMG 14 über die Kommunikation in ausserordentlichen Lagen ist auf
+3 Artikel 47 FMG 17 über die Kommunikation in ausserordentlichen Lagen ist auf
 
 Veranstalter anwendbar, welche ihre Programme selbst verbreiten.
 Art. 52
@@ -1354,13 +1350,13 @@ Einschränkungen
 Bundesamt kann die fernmeldetechnische Übertragung eines Programms
 einschränken oder untersagen, wenn das Programm:
 
-14
+17
 
 20
 
 SR 784.10
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -1391,8 +1387,7 @@ Art. 53
 
 Zugangsberechtigte Programme
 
-Für die drahtlos-terrestrische Verbreitung sind im Rahmen der Konzession
-zugangsberechtigt:
+Für die drahtlos-terrestrische Verbreitung sind im Rahmen der Konzession zugangsberechtigt:
 a.
 
 die Programme der SRG;
@@ -1413,7 +1408,7 @@ von Radio und Fernsehen (Art. 93 Abs. 2 BV) zur Verfügung stehen. Insbesondere
 sorgt sie dafür, dass zugangsberechtigte Programme im vorgesehenen Versorgungsgebiet drahtlos-terrestrisch verbreitet werden können.
 2 Sie bestimmt für Frequenzen oder Frequenzblöcke, die nach dem nationalen Fre-
 
-quenzzuweisungsplan (Art. 25 FMG15) für die Verbreitung von Radio- und Fernsehprogrammen eingesetzt werden:
+quenzzuweisungsplan (Art. 25 FMG18) für die Verbreitung von Radio- und Fernsehprogrammen eingesetzt werden:
 a.
 
 das Verbreitungsgebiet;
@@ -1430,7 +1425,7 @@ eine ausreichende Verbreitung von Programmen sichergestellt werden kann.
 4 Der Bundesrat legt die Grundsätze fest, die für die Erfüllung der Aufgaben nach den
 
 Absätzen 1–3 massgebend sind.
-15
+18
 
 SR 784.10
 
@@ -1452,12 +1447,11 @@ Qualität und nach Massgabe der programmrechtlichen Konzession sowie der fernmel
 entrichten der Inhaberin einer Funkkonzession für die
 Verbreitung zugangsberechtigter Programme eine kostenorientierte Entschädigung.
 Der Bundesrat regelt die anrechenbaren Kosten. Wird die Funkkonzession im Versteigerungsverfahren vergeben, so zählt der Zuschlagspreis nach Artikel 39 Absatz 4
-FMG16 nicht zu den anrechenbaren Kosten.
+FMG19 nicht zu den anrechenbaren Kosten.
 
-3 Der
+3 Der Bundesrat kann die Verbreitungspflicht auf Dienste ausdehnen, die mit zu-
 
-Bundesrat kann die Verbreitungspflicht auf Dienste ausdehnen, die mit
-zugangsberechtigten Programmen gekoppelt sind.
+gangsberechtigten Programmen gekoppelt sind.
 Art. 56
 
 Einigungs- und Entscheidverfahren
@@ -1471,10 +1465,10 @@ soweit die Parteien keine Beweismittel vorbringen, die ein Abweichen davon recht
 3 Für den Zeitraum von der Gesuchseinreichung bis zum rechtskräftigen Entscheid
 
 kann es vorläufig die Verbreitung verfügen und die finanziellen Bedingungen festlegen.
-4 Das
+4 Das Verfahren und die Auskunftspflicht richten sich sinngemäss nach den Be-
 
-Verfahren und die Auskunftspflicht richten sich sinngemäss nach den
-Bestimmungen des FMG über die Gewährung des Zugangs durch marktbeherrschende Anbieterinnen (Art. 11, 11a und 11b FMG17).18
+stimmungen des FMG über die Gewährung des Zugangs durch marktbeherrschende
+Anbieterinnen (Art. 11, 11a und 11b FMG20).21
 Art. 57
 
 Unterstützung der Verbreitung von Radioprogrammen
@@ -1495,9 +1489,9 @@ Investitionsbeiträge für neue Technologien
 Kosten ausrichten, die im Rahmen der Einführung neuer Technologien für die
 Errichtung von Sendernetzen entstehen; vorausgesetzt ist, dass im entsprechenden
 Versorgungsgebiet keine ausreichenden Finanzierungsmöglichkeiten vorhanden sind.
-16
-17
-18
+19
+20
+21
 
 22
 
@@ -1505,7 +1499,7 @@ SR 784.10
 SR 784.10
 Siehe Art. 106 Ziff. 1 hiernach.
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -1634,7 +1628,7 @@ und Unterlagen vorzulegen, die erforderlich sind für die Überprüfung, ob die
 Verpflichtungen nach den Bestimmungen über die Aufbereitung eingehalten
 werden.
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -1692,8 +1686,7 @@ Stätten oder von Natur- und Kunstdenkmälern notwendig ist; und
 
 b.
 
-der Empfang der in der Region üblichen Programme unter zumutbaren
-Bedingungen gewährleistet bleibt.
+der Empfang der in der Region üblichen Programme unter zumutbaren Bedingungen gewährleistet bleibt.
 
 2 Das Errichten einer Aussenantenne, mit der weitere Programme empfangen werden
 
@@ -1723,19 +1716,16 @@ Meldepflicht unterstehen.
 2 Die Empfangsgebühr ist pro Haushalt oder Geschäftsstelle unabhängig von der Zahl
 
 der Empfangsgeräte nur einmal geschuldet.
-3 Wer
+3 Wer ein Empfangsgerät zum Betrieb bereithält oder betreibt, muss dies der Ge-
 
-ein Empfangsgerät zum Betrieb bereithält oder betreibt, muss dies der
-Gebührenerhebungsstelle vorgängig melden. Ebenso zu melden sind Änderungen der
+bührenerhebungsstelle vorgängig melden. Ebenso zu melden sind Änderungen der
 meldepflichtigen Sachverhalte.
-
 4 Die Gebührenpflicht beginnt am ersten Tag des Monats, der dem Beginn des
 
 Bereithaltens oder des Betriebs des Empfangsgeräts folgt.
 5 Sie endet mit Ablauf des Monats, in dem das Bereithalten und der Betrieb aller
 
-Empfangsgeräte enden, jedoch nicht vor Ablauf des Monats, in dem dies der
-Gebührenerhebungsstelle gemeldet worden ist.
+Empfangsgeräte enden, jedoch nicht vor Ablauf des Monats, in dem dies der Gebührenerhebungsstelle gemeldet worden ist.
 6 Der Bundesrat regelt die Einzelheiten. Er kann bestimmte Kategorien von Personen
 
 von der Gebühren- und Meldepflicht befreien.
@@ -1745,8 +1735,8 @@ Gebührenerhebungsstelle
 
 1 Der Bundesrat kann die Erhebung der Empfangsgebühren und die damit verbun-
 
-denen Aufgaben einer unabhängigen Organisation übertragen (Gebührenerhebungsstelle). Sie gilt als Behörde im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG19
-und von Artikel 79 des Bundesgesetzes vom 11. April 188920 über Schuldbetreibung
+denen Aufgaben einer unabhängigen Organisation übertragen (Gebührenerhebungsstelle). Sie gilt als Behörde im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG22
+und von Artikel 79 des Bundesgesetzes vom 11. April 188923 über Schuldbetreibung
 und Konkurs und kann Verfügungen erlassen. Zur Abklärung der Gebühren- und
 Meldepflicht kann sie besonders schützenswerte Personendaten bearbeiten. Bei
 Verdacht auf Verletzung der Meldepflicht erstattet sie Anzeige an das Bundesamt.
@@ -1762,22 +1752,21 @@ Dritte weitergeben; der Bundesrat kann Ausnahmen vorsehen.
 4 Die Gebührenerhebungsstelle trifft die organisatorischen und technischen Mass-
 
 nahmen, damit die Daten gegen unbefugte Bearbeitung gesichert sind.
-19
-20
+22
+23
 
 26
 
 SR 172.021
 SR 281.1
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
-5 Das
+5 Das Bundesamt übt die Aufsicht über die Gebührenerhebungsstelle aus und be-
 
-Bundesamt übt die Aufsicht über die Gebührenerhebungsstelle aus und
-behandelt Beschwerden gegen deren Verfügungen.
+handelt Beschwerden gegen deren Verfügungen.
 Art. 70
 
 Höhe der Empfangsgebühr
@@ -1834,10 +1823,9 @@ Art. 72
 
 Kurzberichterstattungsrecht bei öffentlichen Ereignissen
 
-1 Ist
+1 Ist die Berichterstattung über ein öffentliches Ereignis in der Schweiz durch Ex-
 
-die Berichterstattung über ein öffentliches Ereignis in der Schweiz durch
-Exklusivabreden eingeschränkt, so hat jeder interessierte Programmveranstalter das
+klusivabreden eingeschränkt, so hat jeder interessierte Programmveranstalter das
 Recht auf aktuelle mediengerechte Kurzberichterstattung über dieses Ereignis.
 
 27
@@ -1880,7 +1868,7 @@ ist einem wesentlichen Teil der Allgemeinheit frei zugänglich zu machen.
 erheblicher gesellschaftlicher Bedeutung und aktualisiert sie regelmässig.
 3 Für Veranstalter schweizerischer Fernsehprogramme sind die von den Vertrags-
 
-staaten des Europäischen Übereinkommens vom 5. Mai 198921 über das grenzüberschreitende Fernsehen geführten Listen hinsichtlich des freien Zugangs im betreffenden Staat verbindlich.
+staaten des Europäischen Übereinkommens vom 5. Mai 198924 über das grenzüberschreitende Fernsehen geführten Listen hinsichtlich des freien Zugangs im betreffenden Staat verbindlich.
 
 2. Kapitel: Massnahmen gegen die Medienkonzentration
 Art. 74
@@ -1896,25 +1884,24 @@ missbraucht;
 
 b.
 
-ein Programmveranstalter oder eine andere im Radio- und Fernsehmarkt
-tätige Unternehmung ihre beherrschende Stellung in einem oder mehreren
+ein Programmveranstalter oder eine andere im Radio- und Fernsehmarkt tätige Unternehmung ihre beherrschende Stellung in einem oder mehreren
 medienrelevanten Märkten missbraucht.
 
 2 Das
 
 Departement konsultiert die Wettbewerbskommission zur Beurteilung der
 marktbeherrschenden Stellung im Sinne von Artikel 4 Absatz 2 des Kartellgesetzes
-vom 6. Oktober 199522. Diese kann ihre Stellungnahme veröffentlichen.
+vom 6. Oktober 199525. Diese kann ihre Stellungnahme veröffentlichen.
 
-21
-22
+24
+25
 
 28
 
 SR 0.784.405
 SR 251
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 Art. 75
 
@@ -1980,8 +1967,9 @@ Fernmeldeverkehr
 gige Sachverständige beiziehen. Die Stiftung untersteht der Aufsicht des Departements.
 2 Die Stiftung sorgt dafür, dass die schweizerischen Programmveranstalter und die
 
-wissenschaftliche Forschung über hinreichende Daten zur Radio- und Fernsehnutzung verfügen. Konzessionierten Veranstaltern in Berg- und Randregionen müssen
-die Daten in vergleichbarer Qualität zur Verfügung stehen wie den übrigen Veranstaltern.
+wissenschaftliche Forschung über hinreichende Daten zur Radio- und Fernsehnutzung verfügen. Konzessionierten Veranstaltern in Berg- und Randregionen
+müssen die Daten in vergleichbarer Qualität zur Verfügung stehen wie den übrigen
+Veranstaltern.
 Art. 79
 
 Berichterstattung und Abgabe von Daten
@@ -2016,7 +2004,7 @@ die Entwicklung und Beschaffung von Erhebungsmethoden und -systemen.
 2 Der Bundesrat legt den Betrag anlässlich der Festlegung der Höhe der Empfangs-
 
 gebühren fest.
-3 Das Subventionsgesetz vom 5. Oktober 199023 ist anwendbar. Tätigkeiten nach den
+3 Das Subventionsgesetz vom 5. Oktober 199026 ist anwendbar. Tätigkeiten nach den
 
 Artikeln 78 und 79 sind von allfälligen anderen Tätigkeiten in der Buchhaltung der
 Stiftung und allfälliger Tochtergesellschaften zu trennen.
@@ -2029,13 +2017,13 @@ Zusammensetzung
 1 Die unabhängige Beschwerdeinstanz für Radio und Fernsehen (Beschwerdeinstanz)
 
 besteht aus neun nebenamtlichen Mitgliedern.
-23
+26
 
 30
 
 SR 616.1
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -2090,7 +2078,7 @@ Organisation
 
 1 Soweit
 
-der Bundesrat keine abweichenden Regeln vorsieht, ist die Kommissionenverordnung vom 3. Juni 199624 anwendbar.
+der Bundesrat keine abweichenden Regeln vorsieht, ist die Kommissionenverordnung vom 3. Juni 199627 anwendbar.
 
 2 Die Beschwerdeinstanz organisiert sich selbst. Sie erlässt ein Reglement über ihre
 
@@ -2100,9 +2088,11 @@ Bundesrat.
 
 Aufgaben im Reglement nach Absatz 2. Das Dienstverhältnis des Sekretariatspersonals richtet sich nach der Personalgesetzgebung des Bundes.
 
-24
+27
 
-SR 172.31
+[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute:
+die Art. 8a ff. der Regierungs- und Verwaltungsorganisationsverordnung vom
+25. November 1998 (SR 172.010.1).
 
 31
 
@@ -2126,7 +2116,7 @@ eingehalten werden. Für die Behandlung von Beschwerden über den Inhalt redakti
 beziehen, sowie reine Zweckmässigkeitskontrollen sind nicht zulässig.
 3 Auf
 
-das Aufsichtsverfahren sind die Bestimmungen des VwVG 25 anwendbar,
+das Aufsichtsverfahren sind die Bestimmungen des VwVG 28 anwendbar,
 sofern das vorliegende Gesetz nicht davon abweicht.
 
 4 Im Verfahren der Aufsicht über redaktionelle Sendungen (Art. 91–98) sind keine
@@ -2156,17 +2146,17 @@ dies für die Erfüllung der durch dieses Gesetz auferlegten Aufgaben notwendig 
 2 Die Datenbearbeitung der Aufsichtsbehörden und die Aufsicht darüber richten sich
 
 nach den für Bundesorgane geltenden Bestimmungen des Bundesgesetzes vom
-19. Juni 199226 über den Datenschutz.
+19. Juni 199229 über den Datenschutz.
 
-25
-26
+28
+29
 
 32
 
 SR 172.021
 SR 235.1
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -2338,7 +2328,7 @@ instanz.
 
 34
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 Art. 92
 
@@ -2346,9 +2336,9 @@ Art. 92
 
 Beanstandung
 
-1 Innert 20 Tagen nach der Ausstrahlung oder nach der Ablehnung des Begehrens um
+1 Innert 20 Tagen nach der Ausstrahlung oder nach der Ablehnung des Begehrens
 
-Zugang zum Programm kann jede Person eine Sendung bei der zuständigen
+um Zugang zum Programm kann jede Person eine Sendung bei der zuständigen
 Ombudsstelle beanstanden. Bezieht sich die Beanstandung auf mehrere Sendungen,
 so beginnt die Frist mit der Ausstrahlung der letzten beanstandeten Sendung. Die erste
 der beanstandeten Sendungen darf jedoch nicht länger als drei Monate vor der letzten
@@ -2425,12 +2415,10 @@ eine enge Beziehung zum Gegenstand der beanstandeten Sendungen nachweist oder de
 
 Sendung nachweisen, können auch Beschwerde führen, wenn sie mindestens
 20 Unterschriften beibringen.
-3 Natürliche
+3 Natürliche Personen, die Beschwerde führen oder eine Beschwerde gemäss Ab-
 
-Personen, die Beschwerde führen oder eine Beschwerde gemäss
-Absatz 2 unterzeichnen, müssen mindestens 18 Jahre alt sein und über das Schweizer
+satz 2 unterzeichnen, müssen mindestens 18 Jahre alt sein und über das Schweizer
 Bürgerrecht oder eine Niederlassungs- oder Aufenthaltsbewilligung verfügen.
-
 4 Beschwerde führen kann auch das Departement; in diesem Falle gelten die Vor-
 
 aussetzungen nach Absatz 1 nicht.
@@ -2438,9 +2426,9 @@ Art. 95
 
 Frist und Form der Beschwerde
 
-1 Innert 30 Tagen nach Eintreffen des Berichts nach Artikel 93 Absatz 3 kann bei der
+1 Innert 30 Tagen nach Eintreffen des Berichts nach Artikel 93 Absatz 3 kann bei
 
-Beschwerdeinstanz schriftlich Beschwerde erhoben werden. Der Bericht der
+der Beschwerdeinstanz schriftlich Beschwerde erhoben werden. Der Bericht der
 Ombudsstelle ist beizulegen.
 2 Das Departement reicht seine Beschwerde innert 30 Tagen nach der Ausstrahlung
 
@@ -2482,7 +2470,7 @@ Privatinteressen stehen entgegen.
 
 36
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -2515,7 +2503,7 @@ Kosten
 1 Das Beschwerdeverfahren vor der Beschwerdeinstanz ist kostenlos.
 2 Für mutwillige Beschwerden können der Beschwerde führenden Person Verfah-
 
-renskosten auferlegt werden. Das VwVG27 ist anwendbar.
+renskosten auferlegt werden. Das VwVG30 ist anwendbar.
 
 3. Kapitel: Rechtsschutz
 Art. 99
@@ -2526,7 +2514,7 @@ beim Bundesgericht geführt werden.
 Art. 100
 1 Die zuständige Behörde erhebt Verwaltungsgebühren insbesondere für:
 
-27
+30
 
 a.
 
@@ -2586,7 +2574,7 @@ Zuständigkeit und Verfahren
 
 1 Für die Verfolgung und Beurteilung strafbarer Handlungen ist das Bundesamt
 
-zuständig. Das Bundesgesetz vom 22. März 197428 über das Verwaltungsstrafrecht
+zuständig. Das Bundesgesetz vom 22. März 197431 über das Verwaltungsstrafrecht
 ist anwendbar.
 2 Die
 
@@ -2594,13 +2582,13 @@ Gebührenerhebungsstelle macht dem Bundesamt diejenigen Personendaten
 durch ein elektronisches Abrufverfahren zugänglich, die für die Strafverfolgung nach
 Artikel 101 Absatz 1 notwendig sind. Der Bundesrat kann Ausführungsbestimmungen über den Umfang dieser Daten, den Zugriff auf die Daten, die Bearbeitungsberechtigung, die Aufbewahrung und die Datensicherheit erlassen.
 
-28
+31
 
 38
 
 SR 313.0
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -2618,11 +2606,9 @@ Art. 104
 Internationale Vereinbarungen und Vertretung bei internationalen
 Gremien
 
-1 Der
+1 Der Bundesrat kann völkerrechtliche Verträge von beschränkter Tragweite ab-
 
-Bundesrat kann völkerrechtliche Verträge von beschränkter Tragweite
-abschliessen, die in den Anwendungsbereich dieses Gesetzes fallen.
-
+schliessen, die in den Anwendungsbereich dieses Gesetzes fallen.
 2 Er kann den Abschluss von Verträgen technischen oder administrativen Inhalts
 
 sowie die Vertretung des Bundes bei internationalen Gremien dem zuständigen
@@ -2636,25 +2622,25 @@ Aufhebung und Änderung bisherigen Rechts
 Die Aufhebung und Änderung bisherigen Rechts ist im Anhang geregelt.
 Art. 106
 
-Koordination mit der Änderung vom 24. März 200629 des
+Koordination mit der Änderung vom 24. März 200632 des
 Fernmeldegesetzes vom 30. April 1997 und mit der Änderung
 vom 24. März 2006 des Bundesgerichtsgesetzes vom 17. Juni 2005
 
 1. Unabhängig davon, ob das vorliegende Gesetz (RTVG) oder die Änderung vom
-24. März 2006 des Fernmeldegesetzes vom 30. April 1997 30 zuerst in Kraft tritt,
+24. März 2006 des Fernmeldegesetzes vom 30. April 1997 33 zuerst in Kraft tritt,
 lautet mit Inkrafttreten des später in Kraft tretenden Gesetzes oder bei gleichzeitigem
-Inkrafttreten Artikel 56 Absatz 4 RTVG31 wie folgt:
+Inkrafttreten Artikel 56 Absatz 4 RTVG34 wie folgt:
 Art. 56 Abs. 4
-...
+…
 2. Unabhängig davon, ob das vorliegende Gesetz (RTVG) oder die Änderung vom
 24. März 2006 des Fernmeldegesetzes vom 30. April 1997 zuerst in Kraft tritt, lauten
 mit Inkrafttreten des später in Kraft tretenden Gesetzes oder bei gleichzeitigem
-Inkrafttreten die Artikel 6, 11 und 40 des Fernmeldegesetzes32 wie folgt:
+Inkrafttreten die Artikel 6, 11 und 40 des Fernmeldegesetzes35 wie folgt:
 
-29
-30
-31
 32
+33
+34
+35
 
 BBl 2006 3565
 SR 784.10
@@ -2668,18 +2654,18 @@ Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Fernmeldeverkehr
 
 Art. 6
-...
+…
 Art. 11
-...
+…
 Art. 40
-...
+…
 3. Unabhängig davon, ob das vorliegende Gesetz (RTVG) oder die Änderung vom
 24. März 2006 des Fernmeldegesetzes vom 30. April 1997 zuerst in Kraft tritt, lautet
 mit Inkrafttreten des später in Kraft tretenden Gesetzes oder bei gleichzeitigem
-Inkrafttreten Artikel 83 Buchstabe p des Bundesgerichtsgesetzes vom 17. Juni 200533
+Inkrafttreten Artikel 83 Buchstabe p des Bundesgerichtsgesetzes vom 17. Juni 200536
 wie folgt:
 Art. 83 Bst. p
-...
+…
 
 2. Kapitel: Übergangsbestimmungen
 Art. 107
@@ -2688,7 +2674,7 @@ Radio- und Fernsehkonzessionen
 
 1 Konzessionen für Radio- und Fernsehprogramme, die auf Grund des Bundesgeset-
 
-zes vom 21. Juni 199134 über Radio und Fernsehen (RTVG 1991) erteilt worden sind,
+zes vom 21. Juni 199137 über Radio und Fernsehen (RTVG 1991) erteilt worden sind,
 gelten unter Vorbehalt von Absatz 2 bis zu ihrem Ablauf weiter, sofern die Veranstalter nicht ausdrücklich darauf verzichten.
 2 Nach dem Inkrafttreten dieses Gesetzes kann der Bundesrat die Konzessionen der
 
@@ -2707,8 +2693,8 @@ Konzessionen kann ein Kündigungsrecht vorgesehen werden.
 
 verlängert, so sind die Artikel 22 sowie 25 Absätze 5 und 6 sinngemäss anwendbar.
 
-33
-34
+36
+37
 
 40
 
@@ -2717,7 +2703,7 @@ SR 173.110. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21
 Ziff. 3, 2006 1039 Art. 2]
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
@@ -2729,8 +2715,7 @@ Art. 108
 
 Sendernetzplan
 
-Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8
-Absatz 1 RTVG 199135 bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes
+Der Bundesrat kann die Weisungen für die Sendernetzplanung nach Artikel 8 Absatz 1 RTVG 1991 38 bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes
 verlängern oder nach Anhörung der Kommunikationskommission ändern.
 Art. 109
 
@@ -2738,11 +2723,11 @@ Beiträge aus den Empfangsgebühren
 
 1 Veranstalter von Radio- und Fernsehprogrammen, die zum Zeitpunkt des Inkraft-
 
-tretens dieses Gesetzes einen Anteil am Ertrag der Empfangsgebühren nach Artikel 17 Absatz 2 RTVG 199136 erhalten, können bis zum Ablauf ihrer Konzession
+tretens dieses Gesetzes einen Anteil am Ertrag der Empfangsgebühren nach Artikel 17 Absatz 2 RTVG 199139 erhalten, können bis zum Ablauf ihrer Konzession
 nach Artikel 107 weiterhin einen Anspruch auf einen Gebührenanteil geltend machen.
 Die Berechtigung für einen Gebührenanteil und die Bemessung des Anteils richten
 sich nach Artikel 17 Absatz 2 des RTVG 1991 sowie Artikel 10 der Radio- und
-Fernsehverordnung vom 6. Oktober 199737.
+Fernsehverordnung vom 6. Oktober 199740.
 2 Im Rahmen der Voraussetzungen nach Absatz 1 kann das Bundesamt Gebühren-
 
 anteile an Veranstalter ausrichten, welche eine Konzession nach RTVG 1991 haben
@@ -2761,19 +2746,19 @@ Leitungskonzessionen
 
 1 Bestehende
 
-Konzessionen für die Weiterverbreitung von Radio- und Fernsehprogrammen über Leitungen nach Artikel 39 RTVG 199138 (Leitungskonzessionen)
+Konzessionen für die Weiterverbreitung von Radio- und Fernsehprogrammen über Leitungen nach Artikel 39 RTVG 199141 (Leitungskonzessionen)
 behalten ihre Gültigkeit bis deren Inhaber eine Fernmeldedienstekonzession nach den
-Artikeln 4 ff. FMG39 erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten dieses
+Artikeln 4 ff. FMG42 erhält, längstens jedoch bis zwei Jahre nach Inkrafttreten dieses
 Gesetzes.
 
-35
-
-36
-
-37
 38
 
 39
+
+40
+41
+
+42
 
 [AS 1992 601, 1993 3354, 1997 2187 Anhang Ziff. 4, 2000 1891 Ziff. VIII 2, 2001 2790
 Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 4929 Art. 21
@@ -2813,9 +2798,9 @@ Art. 111
 
 Umsetzerkonzessionen
 
-Bestehende Konzessionen für die drahtlose Weiterverbreitung von Radio- und Fernsehprogrammen nach Artikel 43 RTVG 1991 40 (Umsetzerkonzessionen) behalten
+Bestehende Konzessionen für die drahtlose Weiterverbreitung von Radio- und Fernsehprogrammen nach Artikel 43 RTVG 1991 43 (Umsetzerkonzessionen) behalten
 ihre Gültigkeit bis deren Inhaber eine Funk- und Fernmeldedienstekonzession nach
-den Artikeln 4 ff. beziehungsweise nach den Artikeln 22 ff. FMG41 erhält, längstens
+den Artikeln 4 ff. beziehungsweise nach den Artikeln 22 ff. FMG44 erhält, längstens
 jedoch bis zwei Jahre nach Inkrafttreten des Gesetzes.
 Art. 112
 
@@ -2829,7 +2814,7 @@ Hängige Aufsichtsverfahren
 
 1 Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige Verfahren nach den Arti-
 
-keln 56 ff. und 70 ff. des RTVG 199142 werden durch die nach neuem Recht zuständige Behörde beurteilt. Das neue Verfahrensrecht ist anzuwenden.
+keln 56 ff. und 70 ff. des RTVG 199145 werden durch die nach neuem Recht zuständige Behörde beurteilt. Das neue Verfahrensrecht ist anzuwenden.
 2 Hat
 
 sich ein aufsichtsrechtlicher Sachverhalt vor Inkrafttreten dieses Gesetzes
@@ -2837,14 +2822,14 @@ ereignet und ist ein Verfahren hängig, so ist das RTVG 1991 anwendbar. Dauert e
 Sachverhalt nach Inkrafttreten dieses Gesetzes an und ist ein Verfahren hängig, so
 beurteilen sich diejenigen Verstösse, die sich vor dem Inkrafttreten dieses Gesetzes
 ereignet haben, nach RTVG 1991. Vorbehalten bleibt die Anwendung von Artikel 2
-Absatz 2 des Strafgesetzbuchs43.
-
-40
-
-41
-42
+Absatz 2 des Strafgesetzbuchs46.
 
 43
+
+44
+45
+
+46
 
 42
 
@@ -2857,7 +2842,7 @@ Anhang Ziff. 2, 2002 1904 Art. 36 Ziff. 2, 2004 297 Ziff. I 3 1633 Ziff. I 9 492
 Ziff. 3, 2006 1039 Art. 2]
 SR 311.0
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 Art. 114
 
@@ -2868,9 +2853,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 200744
+Datum des Inkrafttretens: 1. April 200747
 
-44
+47
 
 BRB vom 9. März 2007 (AS 2007 781)
 
@@ -2885,31 +2870,31 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Das Bundesgesetz vom 21. Juni 1991 45 über Radio und Fernsehen (RTVG) wird
+Das Bundesgesetz vom 21. Juni 1991 48 über Radio und Fernsehen (RTVG) wird
 aufgehoben.
 II
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 20. Dezember 196846 über
+1. Bundesgesetz vom 20. Dezember 196849 über
 das Verwaltungsverfahren
 Art. 3 Bst. ebis
 Aufgehoben
 
-2. Fernmeldegesetz vom 30. April 199747
+2. Fernmeldegesetz vom 30. April 199750
 Art. 2
-...
+…
 Art. 3 Bst. h
-...
-Art. 648 Abs. 1 Bst. b
-...
-Art. 1149 Abs. 6
-...
-45
-
-46
-47
+…
+Art. 651 Abs. 1 Bst. b
+…
+Art. 1152 Abs. 6
+…
 48
+
 49
+50
+51
+52
 
 44
 
@@ -2921,30 +2906,30 @@ SR 784.10. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Siehe auch Art. 106 Ziff. 2 hiervor.
 Siehe auch Art. 106 Ziff. 2 hiervor.
 
-Radio und Fernsehen – BG
+Radio und Fernsehen. BG
 
 784.40
 
 Art. 23 Abs. 1 Bst. b
-...
+…
 Art. 24 Abs. 1bis
-...
+…
 Art. 25 Abs. 2
-...
+…
 Art. 35a
-...
+…
 Art. 39
-...
-Art. 4050 Abs. 1bis
-...
+…
+Art. 4053 Abs. 1bis
+…
 
-3. Bundesgesetz über das Bundesgericht vom 17. Juni 200551
-Art. 8352 Bst. p
-...
+3. Bundesgesetz über das Bundesgericht vom 17. Juni 200554
+Art. 8355 Bst. p
+…
 
-50
-51
-52
+53
+54
+55
 
 Siehe auch Art. 106 Ziff. 2 hiervor.
 SR 173.110
