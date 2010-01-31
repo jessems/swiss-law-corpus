@@ -3,16 +3,22 @@ jurisdiction: "TI"
 number: "222.100"
 title: "Legge di applicazione delle norme federali in materia di locazione di locali d’abitazione e commerciali e di affitto"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/114027/it"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/114034/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21018"
 format: "pdf"
 ---
 
+3.3.2.1.4: L di applicazione delle norme federali in materia di locazione di locali d'abitazione e commerciali e
+di affitto - 9 novembre 1992
+
 3.3.2.1.4
 Legge
 di applicazione delle norme federali in materia
-di locazione di locali d’abitazione e commerciali e di affitto1)
+di locazione di locali d’abitazione e commerciali e di affitto
+
+[1]
+
 (del 9 novembre 1992)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -39,19 +45,25 @@ Art. 3
 La procedura davanti alle autorità giudiziarie è retta dagli articoli 404-415 del Codice di
 procedura civile (CPC) indipendentemente dal valore.
 Competenza
-1
 Art. 4
+
+1
+
 Il Consiglio di Stato designa il Dipartimento competente all’esecuzione delle disposizioni
-concernenti l’attività e il funzionamento degli Uffici.2)
+[2]
+concernenti l’attività e il funzionamento degli Uffici.
 2Il Dipartimento, in collaborazione con le associazioni di categoria, organizza l’istruzione e la formazione
 permanente delle persone che compongono l’Ufficio.
 3
 Il Consiglio di Stato conferisce l’obbligatorietà generale ai contratti-quadro di locazione qualora il loro
 campo d’applicazione sia limitato al territorio del Cantone o a una parte dello stesso conformemente alle
 disposizioni federali vigenti in materia; contro la decisione del Consiglio di Stato è dato ricorso al Tribunale
-cantonale amministrativo.3)
+[3]
+cantonale amministrativo.
+
 Uffici di conciliazione
-Art. 54)
+[4]
+Art. 5
 Sono istituiti i seguenti Uffici:
 a) Uﬃcio n. 1 con sede a Chiasso e con giurisdizione nei comuni di Chiasso, Balerna, Coldrerio e Morbio
 Inferiore e nel circolo di Caneggio;
@@ -66,16 +78,16 @@ Uﬃcio n. 6 con sede a Massagno e con giurisdizione nei comuni di Massagno, Bed
 Cadempino, Camignolo, Canobbio, Comano, Cureglia, Gravesano, Lamone, Mezzovico-Vira, Porza,
 Rivera, Savosa, Sigirino, Torricella-Taverne, Vezia e circoli di Sonvico e di Capriasca;
 g) Uﬃcio n. 7 con sede a Locamo e con giurisdizione nei comuni di Locarno, Brissago, Losone e Ronco
-s/Ascona e nei circoli di Onsernone e della Melezza;
-h) Uﬃcio n. 8 con sede a Minusio e con giurisdizione nei comuni di Muralto, Ascona e Orselina, nei circoli
 
+s/Ascona e nei circoli di Onsernone e della Melezza;
+Uﬃcio n. 8 con sede a Minusio e con giurisdizione nei comuni di Muralto, Ascona e Orselina, nei circoli
 del Gambarogno, della Navegna e della Verzasca e nel distretto di Vallemaggia;
-Ufficio n. 9 con sede a Bellinzona e con giurisdizione nel comune di Bellinzona;
+i) Ufficio n. 9 con sede a Bellinzona e con giurisdizione nel comune di Bellinzona;
+l)
 Uﬃcio n. 10 con sede a Giubiasco e con giurisdizione nei comuni di Arbedo-Castione e Lumino e nei
 circoli del Ticino e di Giubiasco;
 m) Ufficio n. 11 con sede a Biasca e con giurisdizione nei distretti di Riviera, Blenio e Leventina.
-i)
-l)
+h)
 
 Ufficio
 a) compiti
@@ -101,8 +113,9 @@ c) nomina
 Art. 8
 tenuto conto, per i rappresentanti dei locatori e conduttori, delle proposte delle associazioni o organizzazioni
 che tutelano i rispettivi interessi.
+[5]
 2
-….5)
+….
 3Il periodo di nomina è di quattro anni e scade il 30 giugno. La composizione di ogni Uﬃcio è pubblicata,
 con l’indicazione della sua giurisdizione, una volta all’anno sul Foglio ufficiale cantonale.
 d) segreteria
@@ -132,13 +145,12 @@ b) rappresentanti o impiegati di associazioni professionali o di categoria;
 c) fiduciari con l’autorizzazione cantonale;
 d) amministratori di immobili oggetto della lite;
 e) persone che detengono una rappresentanza legale.
-Gratuità della procedura
 
+Gratuità della procedura
 1La procedura di conciliazione è gratuita e non possono essere previste indennità alle parti.
 Art. 13
 2In caso di manifesta temerarietà possono essere addossate in tutto od in parte le spese procedurali, e fatto
 obbligo di versare un’indennità alla controparte.
-
 Spese di funzionamento
 1Le spese per il funzionamento degli Uffici sono a carico del Cantone.
 Art. 14
@@ -194,17 +206,21 @@ Art. 18
 I compiti di consulenza possono essere delegati da ciascun Uﬃcio, in via generale o di volta in
 volta, al presidente, al membro rappresentante di categoria o al segretario.
 TITOLO III
-Procedura di conciliazione davanti all’ufficio
 
+Procedura di conciliazione davanti all’ufficio
 Principio generale
 Art. 19
 Tutte le controversie in materia di locazione di locali d’abitazione e commerciali e di aﬃtto, ad
 eccezione della procedura di sfratto, devono essere preventivamente e obbligatoriamente sottoposte al
 tentativo di conciliazione dell’Ufficio.
-Forma e contenuto della domanda 6)
+Forma e contenuto della domanda
+
+[6]
+
+[7]
 1
 Art. 20
-La domanda di conciliazione va inoltrata in forma scritta all’Ufficio competente. 7)
+La domanda di conciliazione va inoltrata in forma scritta all’Ufficio competente.
 2La domanda deve contenere:
 a) l’indicazione delle parti e del loro domicilio;
 b) l’oggetto e i motivi della domanda succintamente enunciati;
@@ -224,7 +240,8 @@ risposta scritta.
 Mancata comparizione
 1L’assenza ingiustiﬁcata di una o di entrambe le parti comporta la presunzione di mancanza
 Art. 22
-d’intesa.8)
+[8]
+d’intesa.
 2È riservata la restituzione in intero (art. 137 e segg. CPC per analogia) che l’Ufficio decide in via definitiva.
 Proposta conciliativa
 1Sentite le parti ed esaminati gli atti, l’Uﬃcio, ove una transazione diretta non sia possibile,
@@ -251,18 +268,18 @@ Art. 25
 giorni.
 TITOLO IV
 Procedura davanti all’ufficio quale autorità decisionale
-Forma e contenuto dell’istanza9)
-Art. 2610) L’istanza riguardante le controversie di cui all’art. 6 lett. d) va presentata all’Uﬃcio competente
+Forma e contenuto dell’istanza
+
+[9]
+
+[10]
+Art. 26
+L’istanza riguardante le controversie di cui all’art. 6 lett. d) va presentata all’Uﬃcio competente
 mediante allegato che deve contenere:
 a) l’indicazione delle parti e del loro domicilio;
 b) l’oggetto e i motivi dell’istanza succintamente enunciati;
-
-c)
-d)
-
-tutti i documenti (contratto di locazione, moduli ufficiali, ecc.) che interessano l’oggetto dell’istanza;
-la data e la firma della parte o del suo patrocinatore.
-
+c) tutti i documenti (contratto di locazione, moduli ufficiali, ecc.) che interessano l’oggetto dell’istanza;
+d) la data e la firma della parte o del suo patrocinatore.
 Effetto sospensivo
 Art. 27
 La contestazione della disdetta e la richiesta di protrazione del rapporto di locazione e del
@@ -271,14 +288,17 @@ Citazione
 1Il presidente dell’Uﬃcio cita senza dilazione le parti all’udienza per la discussione, che deve
 Art. 28
 tenersi al più tardi entro 30 giorni dal ricevimento dell’istanza; la citazione deve contenere le conseguenze
-della mancata comparizione ai sensi dell’art. 29.11)
+[11]
+della mancata comparizione ai sensi dell’art. 29.
 2Alla citazione deve essere allegata copia dell’istanza.
 3L’Uﬃcio può invitare la parte istante a precisare, rettiﬁcare, sempliﬁcare o completare le sue allegazioni, e
 può richiedere alla parte convenuta delle precisazioni prima dell’udienza.
 4La parte convenuta, tra il momento della citazione e l’udienza, ha la possibilità di presentare una succinta
 risposta scritta.
 Mancata comparizione
-Art. 2912) Se una o entrambe le parti non compaiono all’udienza senza giustiﬁcazione, l’Uﬃcio procede
+[12]
+Art. 29
+Se una o entrambe le parti non compaiono all’udienza senza giustiﬁcazione, l’Uﬃcio procede
 nella lite, giudicando in base all’istanza e alle prove addotte.
 Udienza
 1L’Ufficio propone preliminarmente alle parti il raggiungimento di un’intesa.
@@ -314,12 +334,12 @@ h) le modalità di far ricorso al giudice.
 4La mancanza del presupposto di cui alla let. h) comporta la nullità della decisione. La mancanza di uno o
 più degli altri presupposti comporta l’annullabilità della decisione.
 Esecutività
+
 Art. 34
 Se la parte soccombente non fa ricorso al giudice entro 30 giorni dall’intimazione la decisione
 acquista forza di cosa giudicata.
 TITOLO V
 Deposito di garanzia
-
 Deposito obbligatorio delle garanzie
 1Il locatore che riceve, a seguito del contratto di locazione, denaro contante a titolo di garanzia,
 Art. 35
@@ -367,13 +387,16 @@ hanno agito o che avrebbero dovuto agire in suo nome.
 pagamento della multa e delle spese.
 TITOLO VI
 Perito degli immobili
-Perito comunale degli immobili locativi 13)
+[13]
+Perito comunale degli immobili locativi
+[14]
 1
-Art. 4114)
+Art. 41
 Ogni Comune designa un perito degli immobili e un supplente per prestare consulenza e
 eﬀettuare constatazioni nell’ambito dei rapporti locativi; il Consiglio di Stato può autorizzare i Comuni a
 designare più periti e più supplenti; il supplente sostituisce il perito nei casi di esclusione, ricusazione,
 assenza o altro impedimento; in caso di necessità o urgenza essi possono intervenire anche fuori del
+
 comprensorio di nomina.
 2
 Quando il perito non può essere sostituito dal supplente, il Municipio può incaricare un perito straordinario.
@@ -384,13 +407,13 @@ Prima di assumere la carica, il perito e il supplente rilasciano la dichiarazion
 alle leggi firmando l’attestato consegnato loro dal Municipio.
 5
 L’incarico scade sei mesi dopo le elezioni comunali; la riconferma è presunta se entro quattro mesi dalle
-
 elezioni il Municipio non comunica la mancata conferma. Fatto salvo un diverso termine stabilito nel
 regolamento comunale, il perito e il supplente possono recedere dall’incarico con un preavviso scritto di
 almeno tre mesi.
 6
-Il perito e il supplente devono essere indipendenti dagli organi e dall’amministrazione comunali del
-comprensorio di nomina e non possono svolgere altri mandati su incarico del Comune.
+Il perito e il supplente devono essere indipendenti dal Municipio e dall’amministrazione comunale del
+[15]
+comprensorio di nomina.
 7
 Il perito e il supplente devono possedere suﬃcienti conoscenze tecniche e pratiche nel settore edile ed
 immobiliare; non è necessaria una formazione specifica.
@@ -398,8 +421,9 @@ immobiliare; non è necessaria una formazione specifica.
 Il Dipartimento cura l’aggiornamento periodico dei periti e pubblica ogni anno nel Foglio uﬃciale la lista dei
 periti.
 Procedura
-1
-Art. 41a15) Il perito interviene su richiesta di locatori, di conduttori e degli Uffici di conciliazione.
+[16] 1
+Art. 41a
+Il perito interviene su richiesta di locatori, di conduttori e degli Uffici di conciliazione.
 2
 Il codice di procedura civile si applica per analogia e il perito è vincolato dal segreto d’uﬃcio; nei casi di
 esclusione e ricusazione si applica per analogia l’articolo 10 della presente legge.
@@ -424,108 +448,77 @@ a) LOG
 Art. 44
 
 La legge organica giudiziaria civile e penale del 24 novembre 1910 è modificata come segue:
-Art. 5 cpv. 116)
+[17]
+Art. 5 cpv. 1
 Art. 45
 La legge di applicazione e complemento del Codice civile svizzero del 18 aprile 1911 è
 modificata come segue:
-Art. 10 bis17)
+[18]
+Art. 10 bis
 Art. 46
 La legge sulla tariffa giudiziaria del 14 dicembre 1965 è modificata come segue:
-Art. 19 bis18)
+[19]
+Art. 19 bis
 Art. 47
 Il Codice di procedura civile del 17 febbraio 1971 è modificato come segue:
-Art. 64 bis lett. b) 19)
-Art. 404; 405; 406; 407; 408; 409; 410; 411; 412; 413; 414; 415; 507 cpv. 4 20)
+[20]
+Art. 64 bis lett. b)
+[21]
+Art. 404; 405; 406; 407; 408; 409; 410; 411; 412; 413; 414; 415; 507 cpv. 4
 
 Pubblicazione e entrata in vigore
 1
 Art. 48
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
 Bollettino ufficiale delle leggi e degli atti esecutivi.
+[22]
 2
-Il Consiglio di Stato ne stabilisce la data di entrata in vigore. 21)
+Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 1993, 25.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
+[6]
+[7]
+[8]
+[9]
+[10]
+[11]
+[12]
+[13]
+[14]
+[15]
+[16]
+[17]
+[18]
+[19]
+[20]
+[21]
+[22]
 
 Titolo modificato dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
-
-2)
-
 Cpv. modificato dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
-
-3)
-Cpv. modiﬁcato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 25; precedente modiﬁca:
-BU 1998, 84.
-
-4)
-Art. modiﬁcato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modiﬁca:
-BU 2004, 169.
-5)
-Cpv. abrogato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modiﬁca:
-BU 2003, 399.
-6)
-
+Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 25; precedente modifica: BU 1998, 84.
+Art. modificato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modifica: BU 2004, 169.
+Cpv. abrogato dalla L 21.3.2005; in vigore dal 1.7.2005 - BU 2005, 158; precedente modifica: BU 2003, 399.
 Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
-
-7)
-
 Cpv. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
-
-8)
-
 Cpv. modificato dalla L 8.6.1998; in vigore dal 7.8.1998 - BU 1998, 257.
-
-9)
-
 Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
-
-10)
-
 Art. modificato dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80.
-
-11)
-
 Cpv. modificato dalla L 8.6.1998; in vigore dal 7.8.1998 - BU 1998, 257.
-
-12)
-
 Art. modificato dalla L 8.6.1998; in vigore dal 7.8.1998 - BU 1998, 257.
-
-13)
-
 Nota marginale modificata dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
-
-14)
-
 Art. modificato dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
-
-15)
-
+Cpv. modificato dalla L 1.12.2009; in vigore dal 1.2.2010 - BU 2010, 29.
 Art. introdotto dalla L 22.2.2005; in vigore dal 1.7.2005 - BU 2005, 166.
-
-16)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-17)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-18)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-19)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-20)
-
 Le modifiche qui appresse sono inserite nella L menzionata.
-
-21)
-
 Entrata in vigore: 1° luglio 1993 - BU 1993, 25.
