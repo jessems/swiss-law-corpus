@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/72183/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/72184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -19,20 +19,17 @@ beschliesst als Gesetz:
 
 I. Grundsätzliche Bestimmungen
 Art. 1
-Das Schulgesetz regelt das Bildungswesen in den öffentlichen Geltungsbereic
-Schulen sowie die Aufsicht über private Schulen und privaten Un- h
-terricht.
+Das Schulgesetz regelt das Bildungswesen in den öffentlichen Geltungsbereich
+Schulen sowie die Aufsicht über private Schulen und privaten Unterricht.
 Art. 2
 Die Schulen dienen der Verwirklichung der Bildungsziele und der Aufgabe der
 Schulen
 Erfüllung der Schulpflicht.
 Art. 3
-1
-Gute und glückliche Menschen heranzubilden ist das Ziel unserer Bildungsziele
+1 Gute und glückliche Menschen heranzubilden ist das Ziel unserer Bildungsziele
 Erziehung. Die Schule fördert deshalb zusammen mit dem Elternhaus die sittlich-religiösen, verstandesmässigen und körperlichen
 Anlagen der Kinder.
-2
-In der sittlich-religiösen Erziehung weckt sie die Ehrfurcht vor der
+2 In der sittlich-religiösen Erziehung weckt sie die Ehrfurcht vor der
 Schöpfung, die Verantwortung gegenüber der Natur, die Liebe zu
 den Mitmenschen, den Sinn für die Gemeinschaft und die Freude
 am Schönen.
@@ -41,8 +38,7 @@ In der geistig-theoretischen Erziehung bildet die Schule den
 Verstand und das kritische Urteilsvermögen aus. Ferner vermittelt
 sie Grundlagen für die spätere Berufsausbildung und das Leben in
 der Familie.
-4
-In der praktisch-körperlichen Erziehung fördert sie die Gewandtheit und Gesundheit sowie die handwerklichen Anlagen der Schüler.
+4 In der praktisch-körperlichen Erziehung fördert sie die Gewandtheit und Gesundheit sowie die handwerklichen Anlagen der Schüler.
 Amtsblatt 1981, S. 829; Rechtsbuch 1964, Nr. 53.
 Schaffhauser Rechtsbuch 1997
 
@@ -67,40 +63,41 @@ Schulkreise
 2
 
 Art. 4
-1
-Als öffentliche Schulen im Sinne des Schulgesetzes gelten:
+1 Als öffentliche Schulen im Sinne des Schulgesetzes gelten:
 a) der Kindergarten
 b) die Primarschule (inkl. Sonderklassen)
 c) die Orientierungsschule (inkl. Sonderklassen)
 d) die Kantonsschule
-e) die Sonderschulen im Sinne von Art. 52a dieses Gesetzes 44)
-f) die Pädagogische Hochschule. 38)
-2
-Das Berufsschulwesen wird aufgrund des Bundesgesetzes über
-die Berufsbildung 2) durch besondere gesetzliche Erlasse 3) geregelt.
+44)
+e) die Sonderschulen im Sinne von Art. 52a dieses Gesetzes
+38)
+f) die Pädagogische Hochschule.
+2 Das Berufsschulwesen wird aufgrund des Bundesgesetzes über
+2)
+3)
+die Berufsbildung durch besondere gesetzliche Erlasse geregelt.
 Art. 5
-Als Schulträger gilt das Gemeinwesen, das für die Einrichtung und
-die Führung der Schulen nach den gesetzlichen Bestimmungen
-verantwortlich ist.
-2
-Schulträger des Kindergartens und der Primarschule sind die
+Als Schulträger gilt das Gemeinwesen, das für die Einrichtung
+und die Führung der Schulen nach den gesetzlichen Bestimmungen verantwortlich ist.
+2 Schulträger des Kindergartens und der Primarschule sind die
 Gemeinden.
 3
 Schulträger der Orientierungsschule und der Sonderklassen sind
-die Schulortsgemeinden. Das Einzugsgebiet der Schulortsgemeinde ist der Schulkreis. Die Gemeinden des Schulkreises können sich
-zur Einrichtung und Führung einer gemeinsamen Schule zusammenschliessen.
+die Schulortsgemeinden. Das Einzugsgebiet der Schulortsgemeinde ist der Schulkreis. Die Gemeinden des Schulkreises können
+sich zur Einrichtung und Führung einer gemeinsamen Schule zusammenschliessen.
 4
 Schulträger der Kantonsschule ist der Kanton.
-5
-Schulträger der Sonderschulen im Sinne von Art. 52a dieses Gesetzes ist der Kanton. 44)
-6
-Schulträger der Pädagogischen Hochschule, welche in Zusammenarbeit mit der Pädagogischen Hochschule Zürich geführt wird,
-ist der Kanton. 38)
+5 Schulträger der Sonderschulen im Sinne von Art. 52a dieses Ge44)
+setzes ist der Kanton.
+6 Schulträger der Pädagogischen Hochschule, welche in Zusammenarbeit mit der Pädagogischen Hochschule Zürich geführt wird,
+38)
+ist der Kanton.
 1
 
 Art. 6
 Die Schulkreise werden auf Antrag des Erziehungsrates durch
-den Regierungsrat festgelegt 4). Die Gemeinden sind anzuhören.
+4)
+den Regierungsrat festgelegt . Die Gemeinden sind anzuhören.
 2
 Der Regierungsrat regelt die Verhältnisse zwischen den Gemeinden eines Schulkreises durch Verordnung.
 1
@@ -112,8 +109,7 @@ Schaffhauser Rechtsbuch 1997
 Schulgesetz
 
 Art. 7
-1
-Gemeinden können ihre Schulen in einer gemeinsamen Schule Gemeinsame
+1 Gemeinden können ihre Schulen in einer gemeinsamen Schule Gemeinsame
 zusammenfassen oder an die Schule einer anderen Gemeinde an- Schulen
 schliessen.
 2
@@ -121,37 +117,37 @@ Der Zusammenschluss von einzelnen Gemeinden zur Einrichtung
 und Führung einer gemeinsamen Primarschule oder der Anschluss
 an die Primarschule einer anderen Gemeinde sind zulässig, wenn
 die Bildung der Schüler nicht beeinträchtigt wird.
-3
-Der Zusammenschluss einzelner Gemeinden zur Einrichtung und
-Führung gemeinsamer Schulen kann in Zweckverbände 53) erfolgen. Solche Vereinbarungen der Gemeinden bedürfen der Zustimmung des Regierungsrates.
+3 Der Zusammenschluss einzelner Gemeinden zur Einrichtung und
+53)
+Führung gemeinsamer Schulen kann in Zweckverbände
+erfolgen. Solche Vereinbarungen der Gemeinden bedürfen der Zustimmung des Regierungsrates.
 Art. 8
-1
-Primar- und Orientierungsschulen oder deren Klassen können auf Aufhebung von
+1 Primar- und Orientierungsschulen oder deren Klassen können auf Aufhebung von
 oder
-Antrag des Erziehungsrates und nach Rücksprache mit dem Schul- Schulen
+Antrag des Erziehungsrates und nach Rücksprache mit dem Schulen
 Klassen von
-träger durch Beschluss des Regierungsrates aufgehoben werden, Schulen
-wenn der Bestand von 12 Schülern in einzelnen Klassen, von 10
-Schülern in zusammengelegten Klassen oder von 8 Schülern in
-ganzen Schulen auf die Dauer nicht gesichert ist. Der Regierungsrat befindet über die Zuweisung der Schüler an eine Nachbargemeinde.
-2
-Sonderklassen können auf Antrag des Erziehungsrates nach
+Schulträger durch Beschluss des Regierungsrates aufgehoben Schulen
+werden, wenn der Bestand von 12 Schülern in einzelnen Klassen,
+von 10 Schülern in zusammengelegten Klassen oder von 8 Schülern in ganzen Schulen auf die Dauer nicht gesichert ist. Der Regierungsrat befindet über die Zuweisung der Schüler an eine
+Nachbargemeinde.
+2 Sonderklassen können auf Antrag des Erziehungsrates nach
 Rücksprache mit dem Schulträger durch Beschluss des Regierungsrates aufgehoben werden.
 Art. 9
-1
-Das Schuljahr beginnt vorbehältlich von Abs. 4 zwischen Mitte Beginn und
+1 Das Schuljahr beginnt vorbehältlich von Abs. 4 zwischen Mitte Beginn und
+39)
 Dauer des
-August und Mitte September. 39)
+August und Mitte September.
 Schuljahres,
 2
-Die Dauer der Schulferien beträgt vorbehältlich von Abs. 4 jährlich Ferien
-zwölf Wochen. Die Schulbehörden sind berechtigt, zur Durchführung von Schullagern und Sporttagen die Feriendauer auf 13 Wochen auszudehnen. 39)
-3
-Das Erziehungsdepartement 6) regelt in Verbindung mit den
+Die Dauer der Schulferien beträgt vorbehältlich von Abs. 4 jähr- Ferien
+lich zwölf Wochen. Die Schulbehörden sind berechtigt, zur Durchführung von Schullagern und Sporttagen die Feriendauer auf 13
+39)
+Wochen auszudehnen.
+3 Das Erziehungsdepartement 6) regelt in Verbindung mit den
 Schulbehörden den Zeitpunkt des Schuljahresbeginns und die Verteilung der Ferien.
-4
-Das Schuljahr und die Ferien der Pädagogischen Hochschule
-entsprechen der Regelung der Pädagogischen Hochschule Zürich. 38)
+4 Das Schuljahr und die Ferien der Pädagogischen Hochschule
+entsprechen der Regelung der Pädagogischen Hochschule Zü38)
+rich.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -176,45 +172,51 @@ Berufsberatung
 
 Schulgesetz
 Art. 10
-1
 Der Unterricht an den öffentlichen Schulen ist vorbehältlich von
 Abs. 4 unentgeltlich:
 a) während der Dauer der Schulpflicht für Schüler mit tatsächlichem Aufenthalt im Kanton,
 b) ausserhalb der Dauer der Schulpflicht für Schüler, deren Eltern
-oder Erziehungsberechtigte im Kanton wohnhaft sind. 39)
-2
-Für die übrigen Schüler wird grundsätzlich ein Schulgeld erhoben,
-dessen Höhe vom Schulträger festgesetzt wird.
-3
-Das Schulgeld darf die durchschnittlichen Schülerkosten der
+39)
+oder Erziehungsberechtigte im Kanton wohnhaft sind.
+2 Für die übrigen Schüler wird grundsätzlich ein Schulgeld erhoben, dessen Höhe vom Schulträger festgesetzt wird.
+3 Das Schulgeld darf die durchschnittlichen Schülerkosten der
 betreffenden Schulstufe nicht übersteigen.
-4
-Für den Besuch der Pädagogischen Hochschule werden Studiengebühren erhoben. Sie richten sich nach denjenigen der Pädagogischen Hochschule Zürich. 38)
-Art. 11
-Der Kanton richtet für alle Schulen einen schulärztlichen Dienst
-und eine Schulzahnklinik 55) ein.
-2
-....56) Die Aufgaben der Schulzahnklinik können im Einvernehmen
-mit den betroffenen Gemeinden Privatzahnärzten übertragen werden. Der Anspruch auf Behandlung in der Schulzahnklinik besteht
-während der Dauer des Kindergartens und der Schulpflicht.
-3
-Die Aufgaben, die Einrichtung und die Stellung des schulärztlichen Dienstes werden durch Verordnung des Regierungsrates geregelt. 8)
+4 Für den Besuch der Pädagogischen Hochschule werden Studiengebühren erhoben. Sie richten sich nach denjenigen der Pä38)
+dagogischen Hochschule Zürich.
 1
 
-Art. 12
+Art. 11
 1
-Der Kanton richtet einen Dienst für Schul- und Erziehungsberatung ein. Der Abteilung 55) werden Aufgaben des sozialen und jugendpsychologischen Dienstes übertragen.
+Der Kanton richtet für alle Schulen einen schulärztlichen Dienst
+55)
+und eine Schulzahnklinik ein.
+2 ....56) Die Aufgaben der Schulzahnklinik können im Einvernehmen
+mit den betroffenen Gemeinden Privatzahnärzten übertragen werden. Der Anspruch auf Behandlung in der Schulzahnklinik besteht
+während der Dauer des Kindergartens und der Schulpflicht.
+3 Die Aufgaben, die Einrichtung und die Stellung des schulärztlichen Dienstes werden durch Verordnung des Regierungsrates ge8)
+regelt.
+Art. 12
+Der Kanton richtet einen Dienst für Schul- und Erziehungsbera55)
+tung ein. Der Abteilung
+werden Aufgaben des sozialen und jugendpsychologischen Dienstes übertragen.
 2
 Der Dienst für Schul- und Erziehungsberatung steht der Schule,
 den Eltern und den Jugendlichen zur Verfügung.
 3
 Die Aufgaben, die Organisation und die Stellung der Dienststelle
-werden auf Antrag des Erziehungsrates durch Verordnung des Regierungsrates geregelt.
+werden auf Antrag des Erziehungsrates durch Verordnung des
+Regierungsrates geregelt.
+1
+
 Art. 13
 Die allgemeine Berufsberatung wird aufgrund des Bundesgesetzes
-über die Berufsbildung 2) durch besondere gesetzliche Erlasse 9)
+2)
+9)
+über die Berufsbildung
+durch besondere gesetzliche Erlasse
 geregelt. Die Führung der Berufsberatung für Mittelschüler wird
 durch Verordnung des Regierungsrates geregelt.
+
 Schaffhauser Rechtsbuch 1997
 
 410.100
@@ -225,28 +227,30 @@ Art. 14
 Die Schulträger versichern die Schüler der öffentlichen Schulen Schülergegen die Folgen von Unfällen auf dem Schulweg, während des versicherung
 Unterrichts und bei Schulveranstaltungen.
 Art. 15
-Private Schulen und privater Unterricht bedürfen der Bewilligung Private
-des Erziehungsrates. Während der Dauer der Schulpflicht müssen Schulen,
-privater
-sie grundsätzlich den Bildungszielen der öffentlichen Schulen ge- Unterricht
-nügen; sie stehen unter staatlicher Aufsicht.
-Art. 15a 44) 49)
-1
-Der Erziehungsrat kann einer bewilligten privaten Sonderschule Private
+Private Schulen und privater Unterricht bedürfen der Bewilligung Private Schulen,
+des Erziehungsrates. Während der Dauer der Schulpflicht müssen privater
+Unterricht
+sie grundsätzlich den Bildungszielen der öffentlichen Schulen genügen; sie stehen unter staatlicher Aufsicht.
+44) 49)
+
+Art. 15a
+1 Der Erziehungsrat kann einer bewilligten privaten Sonderschule Private
 über die Bewilligung hinaus die Berechtigung zuerkennen, Gelder Sonderschulen
 der öffentlichen Hand zu beanspruchen, wenn:
 a) ihr Angebot einem ausgewiesenen öffentlichen Bedürfnis entspricht und nicht einen unverhältnismässig hohen Aufwand erfordert;
 b) sie grundsätzlich allen Bevölkerungskreisen offen steht.
 2
 Voraussetzungen und Umfang der Unterstützung richten sich
-sinngemäss nach den für die öffentlichen Sonderschulen geltenden
-Regelungen. Die Einzelheiten werden in einer Leistungsvereinbarung zwischen der Schule und dem Erziehungsdepartement geregelt, die der Genehmigung durch den Regierungsrat bedarf.
+sinngemäss nach den für die öffentlichen Sonderschulen geltenden Regelungen. Die Einzelheiten werden in einer Leistungsvereinbarung zwischen der Schule und dem Erziehungsdepartement
+geregelt, die der Genehmigung durch den Regierungsrat bedarf.
 
 II.
 
-Recht auf Schulbildung sowie Kindergartenund Schulpflicht 43)
+Recht auf Schulbildung sowie Kindergarten43)
+und Schulpflicht
+43)
 
-Art. 16 43)
+Art. 16
 Rechte und Pflichten der Schüler und Eltern bzw. Erziehungsbe- Rechte und
 Pflichten
 rechtigten gegenüber den öffentlichen Schulen ergeben sich:
@@ -256,7 +260,9 @@ a) aus den Bildungszielen,
 Schulen
 b) aus der Kindergarten- und Schulpflicht,
 c) aus dem Recht auf Schulbildung.
-Art. 17 43)
+43)
+
+Art. 17
 1
 Alle Kinder mit tatsächlichem Aufenthalt im Kanton unterstehen Kindergartenund Schulpflicht
 der Kindergarten- und Schulpflicht.
@@ -276,35 +282,33 @@ alle Kinder obligatorisch. Vorbehalten bleibt der vorzeitige Schuleintritt in di
 Die Schulpflicht nach dem Kindergarten dauert 9 Jahre. Die Entlassung aus der Schulpflicht ist in der Regel erst nach Abschluss
 der Orientierungsschule möglich. Der Austritt aus der dreijährigen
 Orientierungsschule kann nur mit Bewilligung der Schulbehörde erfolgen, in der Regel auf Ende des Schulhalbjahres.
-4
-Der Erziehungsrat entscheidet über die vorzeitige Entlassung aus
+4 Der Erziehungsrat entscheidet über die vorzeitige Entlassung aus
 der Schulpflicht auf Antrag der zuständigen Schulbehörde. Der
 Klassenlehrer und die Eltern bzw. Erziehungsberechtigten sind anzuhören.
 2
+
+43)
 
 Erfüllung der
 Kindergartenbzw.
 Schulpflicht
 
 Gleiche
-Bildungsmöglich
-keiten beider
+Bildungsmöglichkeiten beider
 Geschlechter,
 Recht auf
-Schulbildung
-und Stipendien
+Schulbildung und
+Stipendien
 
 6
 
-Art. 18 43)
-1
-Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht durch den
+Art. 18
+1 Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht durch den
 Besuch der öffentlichen Schulen. Verantwortlich für die Erfüllung
 sind die Eltern bzw. Erziehungsberechtigten. Sind diese um die Erfüllung der Kindergarten- bzw. Schulpflicht durch die Kinder nicht
 genügend besorgt, werden sie von den zuständigen Behörden zur
 Verantwortung gezogen.
-2
-Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht an der
+2 Die Kinder erfüllen ihre Kindergarten- bzw. Schulpflicht an der
 Schule ihres Wohnortes bzw. des Schulkreises, zu dem ihr Wohnort gehört. Besondere Fälle und die entsprechenden Entschädigungsansprüche werden durch Dekret des Kantonsrates geregelt.
 3
 Kinder, die in ihrer Bildungsfähigkeit erheblich benachteiligt oder
@@ -313,19 +317,18 @@ in ihrer Entwicklung wesentlich gefährdet sind, erfüllen ihre Kindergarten- un
 Die Kindergarten- bzw. Schulpflicht kann auch durch Besuch bewilligter privater Schulen oder bewilligten privaten Unterrichts erfüllt
 werden.
 Art. 19
-1
-Die beiden Geschlechter haben Anspruch auf gleiche Bildungsmöglichkeiten.
-2
-Die Schüler mit tatsächlichem Aufenthalt im Kanton haben Anspruch darauf, dass sie, im Rahmen der gesetzlichen Bestimmungen und Vorschriften, an den öffentlichen Schulen unterrichtet werden.
+1 Die beiden Geschlechter haben Anspruch auf gleiche Bildungsmöglichkeiten.
+2 Die Schüler mit tatsächlichem Aufenthalt im Kanton haben Anspruch darauf, dass sie, im Rahmen der gesetzlichen Bestimmungen und Vorschriften, an den öffentlichen Schulen unterrichtet werden.
 3
-Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf Ausbildungsbeiträge im Rahmen des Stipendiendekretes 12) , sofern die
-
+Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf Ausbil12)
+dungsbeiträge im Rahmen des Stipendiendekretes
+, sofern die
+wirtschaftlichen Verhältnisse und die persönliche Eignung die Gewährung solcher Beiträge rechtfertigen.
 Schaffhauser Rechtsbuch 1997
 
 410.100
 
 Schulgesetz
-wirtschaftlichen Verhältnisse und die persönliche Eignung die Gewährung solcher Beiträge rechtfertigen.
 
 III. Die Schulen
 A.
@@ -333,42 +336,41 @@ A.
 Allgemeine Bestimmungen
 
 Art. 20
-1
-Die Schulen erfüllen ihren Erziehungs- und Bildungsauftrag ge- Zusammenarbeit mit den
+1 Die Schulen erfüllen ihren Erziehungs- und Bildungsauftrag ge- Zusammenarbeit mit den
 meinsam mit den Eltern.
 Eltern
-2
-Die Zusammenarbeit zwischen Eltern, Schule und Schülern wird
-durch Dekret des Kantonsrates 11) 48) sowie durch Verordnung des
+2 Die Zusammenarbeit zwischen Eltern, Schule und Schülern wird
+11) 48)
+durch Dekret des Kantonsrates
+sowie durch Verordnung des
 Erziehungsrates geregelt.
 Art. 21
-1
-Die Schulen fördern durch besondere Massnahmen Schüler, die Besondere
+1 Die Schulen fördern durch besondere Massnahmen Schüler, die Besondere
 Förderung
 in ihrer Lernfähigkeit benachteiligt sind.
-2
-Für Schüler der Primar- und Orientierungsschule, die dem Unterricht in der Klasse auf die Dauer nicht zu folgen vermögen, werden
+2 Für Schüler der Primar- und Orientierungsschule, die dem Unterricht in der Klasse auf die Dauer nicht zu folgen vermögen, werden
 Sonderklassen eingerichtet.
-3
-Schüler, die in ihrer Lernfähigkeit benachteiligt sind (Sprachgebrechen, Fremdsprachigkeit u.a.m.), werden durch besonderen
+3 Schüler, die in ihrer Lernfähigkeit benachteiligt sind (Sprachgebrechen, Fremdsprachigkeit u.a.m.), werden durch besonderen
 Unterricht gefördert.
-4
-Die Einrichtung von Sonderklassen und besonderem Unterricht
-sowie das Zuweisungsverfahren werden durch Verordnung des Erziehungsrates geregelt. 13)
+4 Die Einrichtung von Sonderklassen und besonderem Unterricht
+sowie das Zuweisungsverfahren werden durch Verordnung des Er13)
+ziehungsrates geregelt.
 Art. 22
-1
 Lehrfächer, Lehrpläne, Lehrmittel und Stundentafeln werden Lehrfächer und
+14)
 Lehrpläne
-durch Verordnung des Erziehungsrates bestimmt. 14)
-2
-Die Lehrpläne sind so zu gestalten, dass:
+durch Verordnung des Erziehungsrates bestimmt.
+2 Die Lehrpläne sind so zu gestalten, dass:
 a) Bildungswerte und Ausbildungsziele eine Ganzheit bilden,
 b) sie dem Entwicklungsstand der Schüler gerecht werden,
-c) die Lehrstoffe grundlegend und exemplarisch sind und der Welt,
-in der die Schüler leben, entsprechen,
+c) die Lehrstoffe grundlegend und exemplarisch sind und der
+Welt, in der die Schüler leben, entsprechen,
 d) ein ausgewogenes Verhältnis zwischen geistiger, seelischer
 und körperlicher Förderung besteht,
 e) Bildungsgänge möglichst lange offen bleiben,
+f) sie innerhalb der einzelnen Schulstufen und bis zu den verschiedenen Schulabschlüssen auch der weiterführenden Schulen eine Einheit bilden.
+3 Für Knaben und Mädchen ist die gleiche Ausbildung anzubieten. 15)
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -378,12 +380,6 @@ Schaffhauser Rechtsbuch 1997
 
 410.100
 
-Schulgesetz
-f) sie innerhalb der einzelnen Schulstufen und bis zu den verschiedenen Schulabschlüssen auch der weiterführenden Schulen eine Einheit bilden.
-15)
-3
-Für Knaben und Mädchen ist die gleiche Ausbildung anzubieten.
-
 Lehrverfahren
 
 Unterrichts- und
@@ -392,62 +388,61 @@ Lehrmittel
 Ordnungsbefugnis der
 Schule
 
+Schulleitung
+
 8
 
+Schulgesetz
 Art. 23
-1
 Die Lehrverfahren müssen darauf ausgerichtet sein, dass
 a) die Schüler zu selbständigem Lernen angeleitet werden,
 b) sinnvolle Beweggründe zum Lernen entstehen,
 c) die Förderung verschiedenartiger Lernfähigkeit möglich ist.
-2
-Der Unterricht kann erteilt werden:
+2 Der Unterricht kann erteilt werden:
 a) als Unterricht in der ganzen Klasse,
 b) in Abteilungen einer Klasse,
 c) als Gruppenunterricht,
 d) als abteilungsübergreifender Unterricht,
 e) als klassenübergreifender Unterricht,
 f) als fächerübergreifender Unterricht.
-3
-Ausser dem Unterricht in den Pflichtfächern kann Unterricht in
+3 Ausser dem Unterricht in den Pflichtfächern kann Unterricht in
 Wahlfächern und in fakultativen Fächern erteilt werden.
+1
+
 Art. 24
 1
-Die Schulträger sind verpflichtet, den Schulen die allgemeinen Unterrichts- und Lehrmittel zur Verfügung zu stellen. Sie beschaffen
-die persönlichen Lehrmittel und Schulmaterialien der Primar-, der
-Orientierungs- und der Sonderschulen.
+Die Schulträger sind verpflichtet, den Schulen die allgemeinen
+Unterrichts- und Lehrmittel zur Verfügung zu stellen. Sie beschaffen die persönlichen Lehrmittel und Schulmaterialien der Primar-,
+der Orientierungs- und der Sonderschulen.
 2
 Der Kanton führt zur Beschaffung von Lehrmitteln und Lehrmaterial einen Lehrmittelverlag.
 Art. 25
-1
-Die Schüler unterstehen während der Zeit des Unterrichts, während Schulveranstaltungen, auf dem Schulareal und auf dem
+1 Die Schüler unterstehen während der Zeit des Unterrichts, während Schulveranstaltungen, auf dem Schulareal und auf dem
 Schulweg der Ordnungsbefugnis der Schule.
-2
-Für die öffentlichen Schulen erlässt der Erziehungsrat Schulordnungen 16). Diese haben den Persönlichkeitsrechten der Schüler
+2 Für die öffentlichen Schulen erlässt der Erziehungsrat Schulord16)
+nungen
+. Diese haben den Persönlichkeitsrechten der Schüler
 innerhalb der Schule Rechnung zu tragen. Notwendige Strafen und
 disziplinarische Massnahmen sind erzieherisch sinnvoll zu gestalten.
-3
-Die Schulordnungen regeln u.a. das Absenzenwesen und die Höhe der durch die Schulbehörden bzw. Aufsichtskommissionen auszufällenden Bussen für unentschuldigte Versäumnisse. Schwere
-Fälle werden auf Antrag der Schulbehörde durch das Erziehungs-
-
-Schaffhauser Rechtsbuch 1997
-
-Schulgesetz
+3 Die Schulordnungen regeln u.a. das Absenzenwesen und die
+Höhe der durch die Schulbehörden bzw. Aufsichtskommissionen
+auszufällenden Bussen für unentschuldigte Versäumnisse. Schwere Fälle werden auf Antrag der Schulbehörde durch das Erzie6)
+hungsdepartement der zuständigen kantonalen Behörde zur Be52)
+strafung mit Busse
+überwiesen.
+Art. 26
+1
+Jeder Schule steht ein Schulleiter vor.
+2 Der Schulleiter (Schulvorsteher, Rektor) vertreten die Schule gegenüber den Eltern und den Schulbehörden; sie sind dafür beSchaffhauser Rechtsbuch 1997
 
 410.100
 
-departement der zuständigen kantonalen Behörde 6) zur Bestrafung
-mit Busse 52) überwiesen.
-Art. 26
-Schulleitung
-Jeder Schule steht ein Schulleiter vor.
-2
-Der Schulleiter (Schulvorsteher, Rektor) vertreten die Schule gegenüber den Eltern und den Schulbehörden; sie sind dafür besorgt,
-dass der Unterricht den organisatorischen Bestimmungen entspricht, welche das Gesetz und dessen Ausführungsbestimmungen
-vorschreiben.
+Schulgesetz
+sorgt, dass der Unterricht den organisatorischen Bestimmungen
+entspricht, welche das Gesetz und dessen Ausführungsbestimmungen vorschreiben.
+50)
 3
-...50)
-1
+...
 
 Art. 27
 Der Erziehungsrat kann nach Anhörung der Schulbehörde, Lehrer Schulversuche,
@@ -463,92 +458,85 @@ Der Kindergarten unterstützt die Eltern in der Erfüllung der Erzie- Aufgabe
 hungsaufgaben: er fördert die seelische, körperliche und geistige
 Entwicklung der Kinder und bereitet sie auf das Zusammenleben in
 der Schulgemeinschaft vor.
-Art. 29 41)
+41)
+
+Art. 29
 Die Zahl der Kinder in einer Klasse darf in der Regel 22 nicht über- Schülerzahl
 steigen.
 Art. 30
+1
 Die Gemeinden sind dafür besorgt, dass alle Kinder die Möglich- Aufgabe der
 keit haben, während der zwei Jahre vor Beginn der Schulpflicht ei- Gemeinden
 nen Kindergarten zu besuchen.
-2
-Die Gemeinden sind verpflichtet, Kindergärten einzurichten, wenn
+2 Die Gemeinden sind verpflichtet, Kindergärten einzurichten, wenn
 ein Bestand von mindestens 16 Kindern gesichert ist. Sie können
-bei geringerer Schülerzahl mit Bewilligung des Erziehungsdepartementes 6) die Führung eines Kindergartens beschliessen.
-1
+bei geringerer Schülerzahl mit Bewilligung des Erziehungsdepar6)
+tementes die Führung eines Kindergartens beschliessen.
+Art. 31
+1 Die Gemeinden können die Einrichtung und die Führung eines Private
+Kindergartens an Vereine oder an Private übertragen. Solche Kin- Kindergärten
+dergärten sind den gleichen Bedingungen und der gleichen Aufsicht unterstellt wie die Kindergärten der Gemeinden.
 
 Schaffhauser Rechtsbuch 1997
+
+1/2007
 
 9
 
 410.100
 
-Private
-Kindergärten
-
-10
-
 Schulgesetz
-Art. 31
-1
-Die Gemeinden können die Einrichtung und die Führung eines
-Kindergartens an Vereine oder an Private übertragen. Solche Kindergärten sind den gleichen Bedingungen und der gleichen Aufsicht
-unterstellt wie die Kindergärten der Gemeinden.
-
-Schaffhauser Rechtsbuch 1997
-1/2007
-
-Schulgesetz
-
-410.100
-
+2
 Kindergärten, die nicht von der Gemeinde geführt werden, haben
 Anspruch auf die Leistungen der Gemeinden und des Kantons,
 wenn sie im Auftrag der Gemeinde geführt werden und wenn Einrichtung und Führung den gesetzlichen Bestimmungen genügen.
 
-2
-
 C.
 
-Die Primarschule
-
-Art. 32
-Die Primarschule ist die Grundschule; sie vermittelt, im Sinne der Aufgabe
-Bildungsziele, den Schülern die Grundelemente der Bildung.
-Art. 33
-Die Primarschule umfasst sechs Schuljahre.
+Aufgabe
 
 Dauer
 
+Schüler
+
+Schülerzahl
+
+Klassenunterricht
+
+Art. 32
+Die Primarschule ist die Grundschule; sie vermittelt, im Sinne der
+Bildungsziele, den Schülern die Grundelemente der Bildung.
+Art. 33
+Die Primarschule umfasst sechs Schuljahre.
 Art. 34
-1
-Die Primarschule umfasst alle Schüler, die nicht in Sonderschulen Schüler
-unterrichtet werden.
-2
-Der Unterricht für die Schüler der Sonderklassen berücksichtigt
+1 Die Primarschule umfasst alle Schüler, die nicht in Sonderschulen unterrichtet werden.
+2 Der Unterricht für die Schüler der Sonderklassen berücksichtigt
 die besonderen Möglichkeiten dieser Schüler.
 Art. 35
-1
-Die Zahl der Schüler in einer Klasse darf in der Regel in der ers- Schülerzahl
-ten bis sechsten Klasse 25 nicht übersteigen. 41)
+1 Die Zahl der Schüler in einer Klasse darf in der Regel in der ers41)
+ten bis sechsten Klasse 25 nicht übersteigen.
 2
-Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantonsrates 11) 48) geregelt.
+Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantons11) 48)
+rates
+geregelt.
 Art. 36
-Der gesamte Unterricht wird in der Regel vom gleichen Lehrer er- Klassenunterricht
-teilt.
+Der gesamte Unterricht wird in der Regel vom gleichen Lehrer erteilt.
 
 D.
+
+Aufgabe
+
+10
+
+Die Primarschule
 
 Die Orientierungsschule
 
 Art. 37
-1
-Die Orientierungsschule erweitert, aufbauend auf den Grund- Aufgabe
-kenntnissen und den Grundfertigkeiten, den Bildungsbereich der
+1 Die Orientierungsschule erweitert, aufbauend auf den Grundkenntnissen und den Grundfertigkeiten, den Bildungsbereich der
 Schüler.
 
 Schaffhauser Rechtsbuch 1997
-
-11
 
 410.100
 
@@ -560,165 +548,148 @@ zu treffen.
 Sie ermöglicht es den Schülern, ihre Fähigkeiten zu erfahren und
 zu entwickeln, um Bildungs- und Berufsentscheidungen vorzubereiten.
 
-Dauer
-
-Schüler
-
-Schülerzahl
-
-Innere
-Gliederung
-
-Sekundarschule
-
-12
-
 Art. 38
-1
-Der Unterricht an der Orientierungsschule umfasst drei Schuljahre. Er kann mit Genehmigung des Erziehungsdepartementes 6) um
+Der Unterricht an der Orientierungsschule umfasst drei Schuljah- Dauer
+6)
+re. Er kann mit Genehmigung des Erziehungsdepartementes um
 ein Schuljahr erweitert werden, wenn das Bedürfnis nachgewiesen
 und ein Klassenbestand von mindestens zwölf Schülern gesichert
 ist.
-2
-Die vierte Klasse ist ein Teil der öffentlichen Schule.
-Art. 39
+2 Die vierte Klasse ist ein Teil der öffentlichen Schule.
 1
-Die Orientierungsschule umfasst alle Schüler, die nicht in Sonderschulen unterrichtet werden.
+
+Art. 39
+1 Die Orientierungsschule umfasst alle Schüler, die nicht in Son- Schüler
+derschulen unterrichtet werden.
 2
 Die Schüler der Orientierungsschule werden nach Möglichkeit in
 der gleichen Schulanlage unterrichtet.
 Art. 40
-Die Zahl der Schüler in einer Klasse darf in Realschulklassen in
-der Regel 20 und in Sekundarschulklassen nach Ablauf der Probezeit in der Regel 24 nicht übersteigen. 41)
-2
-Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantonsrates 11) 48) geregelt.
 1
-
+Die Zahl der Schüler in einer Klasse darf in Realschulklassen in Schülerzahl
+der Regel 20 und in Sekundarschulklassen nach Ablauf der Pro41)
+bezeit in der Regel 24 nicht übersteigen.
+2 Die Höchstzahl der Schüler in zusammengelegten Klassen, Sonderklassen und im Fachunterricht wird durch Dekret des Kantons11) 48)
+rates
+geregelt.
 Art. 41
-1
-Die Orientierungsschule wird in den zwei Abteilungen Sekundarschule und Realschule geführt. In der gleichen Schulanlage sollen
+1 Die Orientierungsschule wird in den zwei Abteilungen Sekundar- Innere
+schule und Realschule geführt. In der gleichen Schulanlage sollen Gliederung
 sie in der Regel einer einheitlichen Leitung unterstehen.
-2
-Durch abteilungsübergreifenden Unterricht und gemeinsame Veranstaltungen ist der Kontakt unter den Schülern zu fördern.
+2 Durch
+abteilungsübergreifenden Unterricht und gemeinsame
+Veranstaltungen ist der Kontakt unter den Schülern zu fördern.
 Art. 42
-1
-Die Sekundarschule bereitet auf Berufe und Berufsschulen vor,
+1 Die Sekundarschule bereitet auf Berufe und Berufsschulen vor, Sekundarschule
 die eine anspruchsvollere Schulbildung voraussetzen.
 
 Schaffhauser Rechtsbuch 1997
+
 1/2008
 
-Schulgesetz
+11
 
 410.100
 
+Schulgesetz
 2
-Zur Gewährleistung der Vorbereitung auf die weiterführenden Mittelschulen und auf Bildungsgänge mit erhöhten Anforderungen wird
-besonderer Vorbereitungsunterricht erteilt.
+Zur Gewährleistung der Vorbereitung auf die weiterführenden Mittelschulen und auf Bildungsgänge mit erhöhten Anforderungen
+wird besonderer Vorbereitungsunterricht erteilt.
 3
 Die Organisation des besonderen Vorbereitungsunterrichtes wird
 durch Verordnung des Erziehungsrates geregelt.
-4
-Der Unterricht wird in der Regel von Lehrern mit besonderer Ausbildung in bestimmten Fächergruppen erteilt.
+4 Der Unterricht wird in der Regel von Lehrern mit besonderer Ausbildung in bestimmten Fächergruppen erteilt.
+
+Realschule
+
+Lehrpläne
 
 Art. 43
-1
-Die Realschule vermittelt den Schülern eine abschliessende Realschule
+1 Die Realschule vermittelt den Schülern eine abschliessende
 Schulbildung, die den Zugang zu allen Berufslehren ohne besondere Anforderungen an den Schulabschluss möglich macht.
-2
-Der Unterricht für die Schüler der Sonderklassen berücksichtigt
+2 Der Unterricht für die Schüler der Sonderklassen berücksichtigt
 die besonderen Möglichkeiten dieser Schüler.
-3
-Der Unterricht wird in der Regel vom Klassenlehrer erteilt.
+3 Der Unterricht wird in der Regel vom Klassenlehrer erteilt.
 Art. 44
-Die Lehrpläne der beiden Abteilungen müssen den Leistungsmög- Lehrpläne
-lichkeiten der Schüler angemessen sein und den besonderen Begabungen gerecht werden.
+Die Lehrpläne der beiden Abteilungen müssen den Leistungsmöglichkeiten der Schüler angemessen sein und den besonderen Begabungen gerecht werden.
 
 E.
+
+Aufgabe
+
+Schultypen
+
+12
 
 Die Kantonsschule
 
 Art. 45
-Die Kantonsschule vermittelt den Schülern die Bildung, die Voraus- Aufgabe
-setzung ist:
+Die Kantonsschule vermittelt den Schülern die Bildung, die Voraussetzung ist:
 a) für die Zulassung an die Hochschulen,
-b) ... 40)
+40)
+b) ...
 c) für die Zulassung zu Ausbildungsgängen, die eine erweiterte
 Schulbildung erfordern.
 Art. 46
-Schultypen
-Die Abteilungen der Kantonsschule Schaffhausen sind: 54)
+54)
+Die Abteilungen der Kantonsschule Schaffhausen sind:
 a) die Maturitätsschule,
 b) die Fachmittelschule.
-2
-Durch Dekret des Kantonsrates 48) können an der Kantonsschule
-weitere Abteilungen eingerichtet oder bestehende ganz oder vorübergehend aufgehoben werden. 39)
+2 Durch Dekret des Kantonsrates 48) können an der Kantonsschule
+weitere Abteilungen eingerichtet oder bestehende ganz oder vorü39)
+bergehend aufgehoben werden.
+3 Der Kantonsrat 48) regelt durch Dekret 11) die Organisation, die
+Dauer und die Aufnahmebedingungen an der Kantonsschule. Einzelheiten regelt der Regierungsrat durch Verordnung.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-13
-
 410.100
 
 Schulgesetz
-Der Kantonsrat 48) regelt durch Dekret 11) die Organisation, die
-Dauer und die Aufnahmebedingungen an der Kantonsschule. Einzelheiten regelt der Regierungsrat durch Verordnung.
 
-3
+Art. 47
+Die Höchstzahl der Schüler in einer Klasse darf nach Ablauf der Schülerzahl
+Probezeit in der Regel 25 nicht übersteigen.
+39)
 
-Schülerzahl
+Art. 48
+Der Unterricht an der Kantonsschule ist Fachunterricht.
 
 Fachunterricht
 
-Schülerorganisation
-
-Schulgeld für
-auswärtige
-Schulen
-
-Art. 47
-Die Höchstzahl der Schüler in einer Klasse darf nach Ablauf der
-Probezeit in der Regel 25 nicht übersteigen.
-Art. 48 39)
-Der Unterricht an der Kantonsschule ist Fachunterricht.
 Art. 49
-Die Schüler der Kantonsschule sind berechtigt, sich in einer Schülerorganisation zusammenzuschliessen. Die Stellung, die Rechte
+Die Schüler der Kantonsschule sind berechtigt, sich in einer Schü- Schülerlerorganisation zusammenzuschliessen. Die Stellung, die Rechte organisation
 und die Pflichten der Schülerorganisation werden durch Verordnung der Aufsichtskommission der Kantonsschule festgelegt.
 Art. 50
-Der Kanton übernimmt auf Antrag für Schüler mit Wohnsitz im
+1 Der Kanton übernimmt auf Antrag für Schüler mit Wohnsitz im Schulgeld für
+auswärtige
 Kanton das Schulgeld für den Besuch:
+Schulen
 a) auswärtiger, öffentlicher Mittelschulen, die Maturitätstypen oder
 andere Ausbildungsgänge führen, welche durch die Schaffhauser Kantonsschule nicht angeboten werden,
 b) von Seminaren für Handarbeits- und Hauswirtschaftslehrerinnen,
-c) von Ausbildungsgängen, die durch Beschluss des Kantonsrates 48) an der Schaffhauser Kantonsschule aufgehoben werden.
+c) von Ausbildungsgängen, die durch Beschluss des Kantonsra48)
+tes
+an der Schaffhauser Kantonsschule aufgehoben werden.
 2
 Der Regierungsrat entscheidet, für welche Schulen das Schulgeld
-übernommen wird. 17)
-1
+17)
+übernommen wird.
 
 F.
-
-Zweiter
-Bildungsweg
-
-14
 
 Mittelschule für Berufstätige
 
 Art. 51
-Der Kantonsrat 48) kann durch Dekret Einrichtungen beschliessen
-oder Vereinbarungen mit bestehenden Organisationen treffen, die
-der Mittelschulbildung für Berufstätige dienen. 18)
-
-Schaffhauser Rechtsbuch 1997
-1/2005
-
-Schulgesetz
+48)
+Der Kantonsrat
+kann durch Dekret Einrichtungen beschliessen Zweiter
+oder Vereinbarungen mit bestehenden Organisationen treffen, die Bildungsweg
+18)
+der Mittelschulbildung für Berufstätige dienen.
 
 G.
-
-410.100
 
 Die Sonderschulen
 
@@ -726,154 +697,154 @@ Art. 52
 1
 Die Sonderschulen dienen der Erziehung und Bildung von Kin- Aufgabe
 dern, die in ihrer Bildungsfähigkeit erheblich benachteiligt oder in
-ihrer Entwicklung erheblich gefährdet sind. Die Sonderschulung soll
-die Kinder befähigen, nach dem Mass ihrer Möglichkeiten an der
-Gemeinschaft und an der Gesellschaft teilzuhaben.
+ihrer Entwicklung erheblich gefährdet sind. Die Sonderschulung
+Schaffhauser Rechtsbuch 1997
+
+1/2005
+
+13
+
+410.100
+
+Schulgesetz
+soll die Kinder befähigen, nach dem Mass ihrer Möglichkeiten an
+der Gemeinschaft und an der Gesellschaft teilzuhaben.
 2
 Sonderschulung wird – in der Regel auf Antrag der Eltern, der
 Klassenlehrerin oder des Klassenlehrers oder des schulpsychologischen Dienstes – durch die Schulbehörde angeordnet. Die Eltern
 sind in jedem Fall zur Mitsprache berechtigt. Die Anordnung von
-Sonderschulung ist dem Erziehungsdepartement zur Genehmigung
-zu unterbreiten. 1)
-3
-Der Erziehungsrat erlässt in Anlehnung an sein Sonderschulkonzept eine Verordnung über die Organisation des Sonderschulwesens. 1), 19)
-Art. 52a 45)
-1
-Die öffentlichen Sonderschuleinrichtungen im Kanton werden un- Öffentliche
-ter dem Namen „Schaffhauser Sonderschulen“ als eine selbststän- Sonderschulen
-dige öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit und Sitz in Schaffhausen geführt.
-2
-Die Schaffhauser Sonderschulen stellen im Rahmen eines Leistungsauftrages ein breit gefächertes Schulungs-, Therapie-, Förderungs- und Betreuungsangebot zur Verfügung, das die Bedürfnisse
+Sonderschulung ist dem Erziehungsdepartement zur Genehmi1)
+gung zu unterbreiten.
+3 Der Erziehungsrat erlässt in Anlehnung an sein Sonderschulkonzept eine Verordnung über die Organisation des Sonderschulwe1) 19)
+sens. ,
+45)
+
+Öffentliche
+Sonderschulen
+
+Art. 52a
+1 Die öffentlichen Sonderschuleinrichtungen im Kanton werden unter dem Namen „Schaffhauser Sonderschulen“ als eine selbstständige öffentlich-rechtliche Anstalt des Kantons mit eigener
+Rechtspersönlichkeit und Sitz in Schaffhausen geführt.
+2 Die Schaffhauser Sonderschulen stellen im Rahmen eines Leistungsauftrages ein breit gefächertes Schulungs-, Therapie-, Förderungs- und Betreuungsangebot zur Verfügung, das die Bedürfnisse
 aller nach diesem Gesetz berechtigten Kinder im schul- sowie vorund nachschulpflichtigen Alter bis zum vollendeten 20. Lebensjahr
 so weit wie möglich berücksichtigt. Das Angebot ist im Sinne von
 Art. 10 dieses Gesetzes grundsätzlich unentgeltlich und steht allen
 Kindern offen, die im Kanton üblicherweise schulpflichtig sind.
-3
-Der Kanton stellt die Erfüllung von Bedürfnissen, welche die
+3 Der Kanton stellt die Erfüllung von Bedürfnissen, welche die
 Schaffhauser Sonderschulen nicht abdecken, durch den Abschluss
 von Vereinbarungen mit anderen Schulträgern nach Art. 15a oder
 durch die Übernahme der Kosten auswärtiger Institutionen sicher.
 
 H.
 
+Fortbildungsunterricht
+
+14
+
 Fortbildungsunterricht, Erwachsenenbildung und
 Elternschulung
 
 Art. 53
-48)
+1 Der Kantonsrat 48) kann durch Dekret die Einrichtung von Fortbil11)
+dungsunterricht beschliessen.
+2
+Fortbildungsunterricht dient:
+a) der ergänzenden Bildung von Jugendlichen, die nach der Beendigung der Schulpflicht nicht in eine Berufslehre eintreten
+oder keine weiterführenden Schulen besuchen,
+b) der hauswirtschaftlichen Ausbildung, soweit sie nicht im Rahmen der neunjährigen Schulpflicht abgeschlossen wurde,
+c) der freiwilligen hauswirtschaftlichen Weiterbildung.
+Schaffhauser Rechtsbuch 1997
+
+410.100
+
+Schulgesetz
+
+Art. 54
+1 Der Kanton und die Gemeinden fördern die Erwachsenenbildung Erwachsenenbildung und
+und die Elternschulung.
+Elternschulung
+2
+Zur Erwachsenenbildung im Sinne des Schulgesetzes gehören
+Einrichtungen von Gemeinden oder Vereinigungen, deren Ziel es
+ist, die allgemeine Bildung von Erwachsenen zu vertiefen oder zu
+erweitern und die Lernbereitschaft zu fördern.
+3 Einrichtungen der Erwachsenenbildung müssen allen Erwachsenen zugänglich sein.
+4 Durch die Elternschulung wird die Fähigkeit der Eltern gefördert,
+die Kinder in ihrer Entwicklung und in ihrem Bildungsgang zu unterstützen.
+
+I.
+
+Pädagogische Hochschule
+38)
+
+Art. 54a
+Die Pädagogische Hochschule vermittelt den Studierenden die Bil- Aufgabe
+dung, die Voraussetzung ist für die Ausübung ihres späteren Bildungsauftrages und zum Umgang mit neuen Anforderungen. Zu
+diesem Zweck vermittelt sie fachliche, pädagogische, didaktische
+sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im Team
+und die Entwicklung der Persönlichkeit.
+38)
+
+Art. 54b
 1
-Der Kantonsrat
-kann durch Dekret die Einrichtung von Fortbil- Fortbildungsunterricht
-dungsunterricht beschliessen. 11)
+Die Ausbildung setzt sich aus einem Basisstudium und einem Gestaltung des
+Studiums
+Diplomstudium zusammen.
+2 Das Studium umfasst eine schulpraktische Ausbildung und gewährleistet die Eignungsbeurteilung. Es gliedert sich in Ausbildungsblöcke mit Zwischenabschlüssen.
+3 Das Basisstudium dient insbesondere der Eignungsabklärung
+sowie der Stufenorientierung und schliesst mit einer Prüfung ab.
+4 Das Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
+5
+Der Kantonsrat regelt durch Dekret die Organisation und die Dau51)
+er der Pädagogischen Hochschule.
+38)
+
+Art. 54c
+Die Studierenden der Pädagogischen Hochschule sind berechtigt, Organisation
+sich in einer Studierendenorganisation zusammenzuschliessen. der
+Studierenden
+Die Stellung, die Rechte und die Pflichten der Studierendenorganisation werden durch Verordnung der Aufsichtskommission der Pädagogischen Hochschule festgelegt.
 
 Schaffhauser Rechtsbuch 1997
+
+1/2007
 
 15
 
 410.100
 
 Schulgesetz
-2
-Fortbildungsunterricht dient:
-a) der ergänzenden Bildung von Jugendlichen, die nach der Beendigung der Schulpflicht nicht in eine Berufslehre eintreten oder keine weiterführenden Schulen besuchen,
-b) der hauswirtschaftlichen Ausbildung, soweit sie nicht im Rahmen der neunjährigen Schulpflicht abgeschlossen wurde,
-c) der freiwilligen hauswirtschaftlichen Weiterbildung.
-
-Erwachsenenbildung und
-Elternschulung
-
-Art. 54
-1
-Der Kanton und die Gemeinden fördern die Erwachsenenbildung
-und die Elternschulung.
-2
-Zur Erwachsenenbildung im Sinne des Schulgesetzes gehören
-Einrichtungen von Gemeinden oder Vereinigungen, deren Ziel es
-ist, die allgemeine Bildung von Erwachsenen zu vertiefen oder zu
-erweitern und die Lernbereitschaft zu fördern.
-3
-Einrichtungen der Erwachsenenbildung müssen allen Erwachsenen zugänglich sein.
-4
-Durch die Elternschulung wird die Fähigkeit der Eltern gefördert,
-die Kinder in ihrer Entwicklung und in ihrem Bildungsgang zu unterstützen.
-
-I.
-
-Aufgabe
-
-Gestaltung des
-Studiums
-
-16
-
-Pädagogische Hochschule
-
-Art. 54a 38)
-Die Pädagogische Hochschule vermittelt den Studierenden die Bildung, die Voraussetzung ist für die Ausübung ihres späteren Bildungsauftrages und zum Umgang mit neuen Anforderungen. Zu
-diesem Zweck vermittelt sie fachliche, pädagogische, didaktische
-sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im Team
-und die Entwicklung der Persönlichkeit.
-Art. 54b 38)
-1
-Die Ausbildung setzt sich aus einem Basisstudium und einem Diplomstudium zusammen.
-2
-Das Studium umfasst eine schulpraktische Ausbildung und gewährleistet die Eignungsbeurteilung. Es gliedert sich in Ausbildungsblöcke mit Zwischenabschlüssen.
-3
-Das Basisstudium dient insbesondere der Eignungsabklärung sowie der Stufenorientierung und schliesst mit einer Prüfung ab.
-4
-Das Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
-
-Schaffhauser Rechtsbuch 1997
-
-410.100
-
-Schulgesetz
-5
-Der Kantonsrat regelt durch Dekret die Organisation und die Dauer der Pädagogischen Hochschule. 51)
-
-38)
-
-Art. 54c
-Die Studierenden der Pädagogischen Hochschule sind berechtigt, Organisation
-sich in einer Studierendenorganisation zusammenzuschliessen. Die der
-Studierenden
-Stellung, die Rechte und die Pflichten der Studierendenorganisation werden durch Verordnung der Aufsichtskommission der Pädagogischen Hochschule festgelegt.
 
 IV. Die Lehrer
+Arbeitgeber
+
 Art. 55
 1
-Die Lehrer der öffentlichen Schulen sind Arbeitnehmer des Kan- Arbeitgeber
-tons.
-2
-Die Bestimmungen des Personalgesetzes 20) gelten sinngemäss
+Die Lehrer der öffentlichen Schulen sind Arbeitnehmer des Kantons.
+2 Die Bestimmungen des Personalgesetzes 20) gelten sinngemäss
 für alle Lehrer, soweit das Schulgesetz keine besonderen Vorschriften aufstellt.
-Art. 56-57 46)
-Art. 58 47)
-Voraussetzungen, Zuständigkeiten und Verfahren der Stellenbe- Besetzung der
-setzung werden durch Verordnung des Regierungsrates geregelt, Lehrstellen
+Art. 56-57
+
+46)
+
+47)
+
+Besetzung der
+Lehrstellen
+
+Art. 58
+Voraussetzungen, Zuständigkeiten und Verfahren der Stellenbesetzung werden durch Verordnung des Regierungsrates geregelt,
 soweit sie nicht durch Dekret geregelt sind.
-Art. 59 46)
-Art. 60
-Die Unterrichtsverpflichtung der Lehrer wird durch Dekret des Kan- Unterrichtsverpflichtung
-tonsrates 11) 48) bestimmt.
+Art. 59
+
+Unterrichtsverpflichtung
 der Lehrer
-Art. 61
-Die Lehrfreiheit ist im Rahmen des Schulgesetzes, der Dekrete, der Lehrfreiheit
-Verordnungen und der Lehrpläne gewährleistet.
-Art. 62
-Die Lehrer sind verpflichtet, in Schul-, Erziehungs- und Berufswahl- Verbindung mit
-und
-fragen mit den Eltern, den Schulbehörden und den Erziehungs- und Eltern
+
+Lehrfreiheit
+
+Verbindung mit
+Eltern und
 Schulbehörden
-Berufsberatungsstellen zusammenzuarbeiten.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2007
-
-17
-
-410.100
 
 Konferenzen
 
@@ -881,252 +852,360 @@ Förderung der
 Fortbildung und
 Weiterbildung
 
-Fortbildung
+16
 
-Weiterbildung
+46)
 
-Urlaubsgewährung
-
-Schulgesetz
+Art. 60
+Die Unterrichtsverpflichtung der Lehrer wird durch Dekret des Kan11) 48)
+tonsrates
+bestimmt.
+Art. 61
+Die Lehrfreiheit ist im Rahmen des Schulgesetzes, der Dekrete,
+der Verordnungen und der Lehrpläne gewährleistet.
+Art. 62
+Die Lehrer sind verpflichtet, in Schul-, Erziehungs- und Berufswahlfragen mit den Eltern, den Schulbehörden und den Erziehungsund Berufsberatungsstellen zusammenzuarbeiten.
 Art. 63
 1
 Die Lehrerschaft ist berechtigt und verpflichtet, in Konferenzen zu
 Schulangelegenheiten und Erziehungsfragen Stellung zu nehmen.
-2
-Die Einrichtung, die Stellung und die Befugnisse der einzelnen
-Konferenzen werden durch Dekret des Kantonsrates 11) 48) geregelt.
+2 Die Einrichtung, die Stellung und die Befugnisse der einzelnen
+11) 48)
+Konferenzen werden durch Dekret des Kantonsrates
+geregelt.
 Art. 64
-Die Erziehungs- und die Schulbehörden fördern die Fortbildung und
-die Weiterbildung der Lehrer.
-Art. 65
-Fortbildung ist dazu bestimmt:
-a) Berufs- und Fachkenntnisse zu erneuern und zu erweitern,
-b) Einblicke in andere praktische und geistige Bereiche zu gewinnen.
-2
-Der Erziehungsrat kann Lehrer verpflichten, Fortbildungskurse zu
-besuchen.
-1
-
-Art. 66
-Weiterbildung ist dazu bestimmt, dem Lehrer durch ergänzende
-oder zusätzliche Studien die Befähigung zu verschaffen, an Schulen, Schulabteilungen, Klassen oder in Fächern zu unterrichten, die
-erweiterte, besondere oder zusätzliche Kenntnisse und Fähigkeiten
-voraussetzen.
-Art. 67
-Das Erziehungsdepartement 6) kann im Einverständnis mit dem
-Schulträger Lehrer von ihrer Unterrichtsverpflichtung entlasten oder
-beurlauben.
-Art. 68 46)
-
-V. Erziehungs- und Schulbehörden
-Erziehungsdepartement 6),
-Regierungsrat
-
-18
-
-Art. 69
-1
-Das Erziehungs- und Schulwesen ist dem Erziehungsdepartement 6) unterstellt.
-2
-Der Regierungsrat ordnet Schulangelegenheiten, deren Regelung
-ihm durch dieses Gesetz oder durch die Dekrete des Kantonsrates48) ausdrücklich zugewiesen ist.
-
+Die Erziehungs- und die Schulbehörden fördern die Fortbildung
+und die Weiterbildung der Lehrer.
 Schaffhauser Rechtsbuch 1997
-1/2005
-
-Schulgesetz
 
 410.100
 
-3
-Der Regierungsrat genehmigt Verordnungen und Beschlüsse des
+Schulgesetz
+
+Art. 65
+1 Fortbildung ist dazu bestimmt:
+Fortbildung
+a) Berufs- und Fachkenntnisse zu erneuern und zu erweitern,
+b) Einblicke in andere praktische und geistige Bereiche zu gewinnen.
+2 Der Erziehungsrat kann Lehrer verpflichten, Fortbildungskurse zu
+besuchen.
+Art. 66
+Weiterbildung ist dazu bestimmt, dem Lehrer durch ergänzende Weiterbildung
+oder zusätzliche Studien die Befähigung zu verschaffen, an Schulen, Schulabteilungen, Klassen oder in Fächern zu unterrichten,
+die erweiterte, besondere oder zusätzliche Kenntnisse und Fähigkeiten voraussetzen.
+Art. 67
+6)
+Das Erziehungsdepartement
+kann im Einverständnis mit dem UrlaubsSchulträger Lehrer von ihrer Unterrichtsverpflichtung entlasten o- gewährung
+der beurlauben.
+Art. 68
+
+46)
+
+V. Erziehungs- und Schulbehörden
+Art. 69
+1
+Das Erziehungs- und Schulwesen ist dem Erziehungsdeparte- Erziehungs- 6)
+departement ,
+6)
+ment unterstellt.
+Regierungsrat
+2
+Der Regierungsrat ordnet Schulangelegenheiten, deren Regelung
+ihm durch dieses Gesetz oder durch die Dekrete des Kantonsra48)
+tes ausdrücklich zugewiesen ist.
+3 Der Regierungsrat genehmigt Verordnungen und Beschlüsse des
 Erziehungsrates, aus denen sich eine finanzielle Mehrbelastung
 ergibt.
-4
-Der Regierungsrat bewilligt auf Antrag der Schulträger und des
+4 Der Regierungsrat bewilligt auf Antrag der Schulträger und des
 Erziehungsrates die Einrichtung neuer Lehrstellen.
-
 Art. 70
 1
 Die Aufsicht über das gesamte Schulwesen übt der Erziehungsrat Erziehungsrat
 aus. Er stellt zuhanden des Regierungsrates Anträge über die Genehmigung von Regelungen in Schulangelegenheiten, aus denen
-sich finanzielle Mehrbelastungen ergeben. Im übrigen ist der Erziehungsrat abschliessend zuständig für den Erlass sämtlicher Ausführungsbestimmungen zum Schulgesetz, die nicht ausdrücklich
-durch dieses und durch die Dekrete des Kantonsrates 48) einer anderen Instanz zugewiesen sind.
+sich finanzielle Mehrbelastungen ergeben. Im übrigen ist der Erziehungsrat abschliessend zuständig für den Erlass sämtlicher
+Ausführungsbestimmungen zum Schulgesetz, die nicht ausdrückSchaffhauser Rechtsbuch 1997
+
+1/2005
+
+17
+
+410.100
+
+Schulgesetz
+48)
+
+lich durch dieses und durch die Dekrete des Kantonsrates
+einer
+anderen Instanz zugewiesen sind.
 2
-Der Erziehungsrat besteht aus dem Vorsteher des Erziehungsdepartementes und zehn weiteren vom Kantonsrat 48) gewählten Mitgliedern. Vorsitzender ist der Erziehungsdirektor. Vier Mitglieder
+Der Erziehungsrat besteht aus dem Vorsteher des Erziehungs48)
+departementes und zehn weiteren vom Kantonsrat
+gewählten
+Mitgliedern. Vorsitzender ist der Erziehungsdirektor. Vier Mitglieder
 müssen Lehrer der vier Schulstufen (Primarschule, Orientierungsschule, Mittelschule, Pädagogische Hochschule) sein. Der Lehrerschaft der verschiedenen Schulstufen steht ein Vorschlagsrecht
-zu. 39)
-Art. 71 44)
-1
-Die unmittelbare Aufsicht über den Kindergarten, die Primarschule Schulbehörden
-und die Orientierungsschule übt die Schulbehörde der Gemeinde
-bzw. des Schulkreises aus. Sie sorgt für die Einrichtung und Führung der Schulen nach den einschlägigen Vorschriften.
-2
-Die unmittelbare Aufsicht über die Schaffhauser Sonderschulen
-als selbstständige öffentlich-rechtliche Anstalt übt der Sonderschulrat aus. In ihm sind unter anderem Gemeinden, Personal und Eltern angemessen vertreten. Wahlbehörde ist der Regierungsrat.
+39)
+zu.
+44)
+
+Schulbehörden
+
+Wahl der
+Schulbehörde
+
+Zusammensetzung
+und Wahl der
+Schulbehörden von
+gemeinsamen
+Schulen und von
+Kreisschulen
+
+18
+
+Art. 71
+1 Die unmittelbare Aufsicht über den Kindergarten, die Primarschule und die Orientierungsschule übt die Schulbehörde der Gemeinde bzw. des Schulkreises aus. Sie sorgt für die Einrichtung und
+Führung der Schulen nach den einschlägigen Vorschriften.
+2 Die unmittelbare Aufsicht über die Schaffhauser Sonderschulen
+als selbstständige öffentlich-rechtliche Anstalt übt der Sonderschulrat aus. In ihm sind unter anderem Gemeinden, Personal und
+Eltern angemessen vertreten. Wahlbehörde ist der Regierungsrat.
 Art. 72
-Die Schulbehörde und deren Präsident werden gemäss den Be- Wahl der
-stimmungen des Wahlgesetzes 23) durch die Gemeinde gewählt. Schulbehörde
+Die Schulbehörde und deren Präsident werden gemäss den Be23)
+stimmungen des Wahlgesetzes
+durch die Gemeinde gewählt.
 Sie besteht aus mindestens fünf Mitgliedern. Ein Mitglied des Gemeinderates ist als Schulreferent von Amtes wegen Mitglied der
 Schulbehörde.
+Art. 73
+In Schulkreisen haben die Gemeinden, die nicht Schulort sind,
+zusammen Anspruch auf mindestens einen Vertreter in der Schulbehörde der Schulträgergemeinde. Die Vertreter der Gemeinden,
+die nicht Schulort sind, haben in der Schulbehörde der Schulträgergemeinde lediglich in Belangen des Schulkreises Stimmrecht.
+2
+Der Regierungsrat bestimmt in jedem Schulkreis für die Schulbehörde der Schulträgergemeinde die Sitzzahl der Schulträgergemeinde und der Vertreter der Gemeinden, die nicht Schulort sind.
+Er ordnet das Wahlverfahren für die Vertreter der Gemeinden, die
+nicht Schulort sind.
+3 Die Zusammensetzung der Schulbehörde einer gemeinsamen
+Schule und deren Wahl sind in der Vereinbarung des Verbandes
+zu regeln.
+1
 
 Schaffhauser Rechtsbuch 1997
+
+410.100
+
+Schulgesetz
+
+Art. 74
+Für die Kantonsschule besteht eine Aufsichtskommission; sie be- Aufsichts6)
+der
+steht aus dem Vorsteher des Erziehungsdepartementes , dem kommission
+Kantonsschule
+Rektor der Kantonsschule sowie aus mindestens sieben Mitgliedern und wird auf Vorschlag des Erziehungsrates durch den Regierungsrat gewählt.
+38)
+
+Art. 74a
+Für die Pädagogische Hochschule besteht eine Aufsichtskommis- Aufsichtskomder
+sion; sie besteht aus dem Vorsteher des Erziehungsdepartemen- mission
+Pädagogischen
+tes, dem Rektor der Pädagogischen Hochschule sowie aus min- Hochschule
+destens drei weiteren Mitgliedern und wird auf Vorschlag des Erziehungsrates durch den Regierungsrat gewählt.
+Art. 75
+1 Der Lehrerschaft ist in der Schulbehörde bzw. in der Aufsichts- Vertretung der
+Lehrerschaft
+kommission eine Vertretung einzuräumen.
+2 Zahl, Wahlart und Stellung der Vertreter der Lehrerschaft werden
+durch den Schulträger geregelt.
+Art. 76
+Im Auftrag des Erziehungsrates beaufsichtigen Inspektoren die Inspektorat
+Schulen der Gemeinden, die Sonderschulen, den Unterricht an Privatschulen und den privaten Unterricht.
+2
+Die Pädagogische Hochschule und die Kantonsschule werden
+39)
+von ihren Aufsichtskommissionen beaufsichtigt.
+3
+Aufgaben und Stellung der Inspektoren und der Aufsichtskom48)
+39)
+missionen werden durch Dekret des Kantonsrates
+geregelt.
+1
+
+Art. 77
+Erziehungs- und Schulbehörden sind verpflichtet, Eltern und Leh- Informationsrer über wichtige Vorgänge im Schulwesen zu unterrichten und ih- pflicht
+nen die Möglichkeit zur Mitsprache zu geben.
+
+VI. Die Schullasten
+Art. 78
+1 Die Erstellung und der Unterhalt der Schulgebäude und der Turn- Schulanlagen
+anlagen mit allen erforderlichen Einrichtungen sind Sache des
+Schulträgers.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2008
 
 19
 
 410.100
 
 Schulgesetz
-
-Art. 73
-Zusammensetzung 1 In Schulkreisen haben die Gemeinden, die nicht Schulort sind, zuund Wahl der
-sammen Anspruch auf mindestens einen Vertreter in der SchulbeSchulbehörden von
-hörde der Schulträgergemeinde. Die Vertreter der Gemeinden, die
-gemeinsamen
-Schulen und von
-nicht Schulort sind, haben in der Schulbehörde der SchulträgerKreisschulen
-gemeinde lediglich in Belangen des Schulkreises Stimmrecht.
 2
-Der Regierungsrat bestimmt in jedem Schulkreis für die Schulbehörde der Schulträgergemeinde die Sitzzahl der Schulträgergemeinde und der Vertreter der Gemeinden, die nicht Schulort sind.
-Er ordnet das Wahlverfahren für die Vertreter der Gemeinden, die
-nicht Schulort sind.
-3
-Die Zusammensetzung der Schulbehörde einer gemeinsamen
-Schule und deren Wahl sind in der Vereinbarung des Verbandes zu
-regeln.
+Die Beiträge des Kantons an die Gemeinden und die Zweckver53)
+24)
+bände werden durch Gesetz
+geregelt.
 
-Aufsichtskommission der
-Kantonsschule
+Besoldungen
 
-Aufsichtskommission der
-Pädagogischen
-Hochschule
+Art. 79
+47)
+1
+Die Besoldungen der Lehrer werden vom Kanton festgesetzt.
+2 Die Besoldungen und die Aufwendungen für die Sozialversicherungen der Lehrer an Schulen, deren Schulträger der Kanton ist,
+bezahlt der Kanton.
+3 Die Besoldungen und die Aufwendungen für die Sozialversicherungen der Lehrer an Schulen, deren Schulträger die Gemeinden
+53)
+oder Zweckverbände sind, werden von den Gemeinden bezahlt.
+4 Die Gemeinden können Zulagen auf den kantonalen Ansätzen 47)
+gewähren. Über 5 Prozent hinausgehende Zulagen werden beim
+Kantonsbeitrag in Abzug gebracht. Vergünstigungen der Gemein26)
+den gelten als Zulagen.
+5 Zusätzlich können die Gemeinden einzelne Lehrkräfte für Leistungs- und andere Administrativtätigkeiten separat entschädigen.
+27)
 
-Vertretung der
-Lehrerschaft
+Lehrmittel,
+Schulbedürfnisse
 
-Inspektorat
+Art. 80
+Die Kosten für die allgemeinen Lehr- und Unterrichtsmittel, für die
+laufenden Schulbedürfnisse sowie für die persönlichen Lehrmittel
+und die Schulmaterialien an Schulen, deren Träger die Gemeinden
+sind, werden von den Gemeinden getragen.
+2 Die Kosten für die allgemeinen Lehrmittel und andere Hilfsmittel
+des Unterrichts sowie für die laufenden Schulbedürfnisse an der
+Kantonsschule und der Pädagogischen Hochschule trägt der Kanton. Die Kosten für die persönlichen Lehrmittel werden von den
+39)
+Schülern getragen.
+1
+
+44)
+
+Sonderschulung
 
 20
 
-Art. 74
-Für die Kantonsschule besteht eine Aufsichtskommission; sie besteht aus dem Vorsteher des Erziehungsdepartementes 6), dem
-Rektor der Kantonsschule sowie aus mindestens sieben Mitgliedern
-und wird auf Vorschlag des Erziehungsrates durch den Regierungsrat gewählt.
-Art. 74a 38)
-Für die Pädagogische Hochschule besteht eine Aufsichtskommission; sie besteht aus dem Vorsteher des Erziehungsdepartementes, dem Rektor der Pädagogischen Hochschule sowie aus mindestens drei weiteren Mitgliedern und wird auf Vorschlag des Erziehungsrates durch den Regierungsrat gewählt.
-Art. 75
-1
-Der Lehrerschaft ist in der Schulbehörde bzw. in der Aufsichtskommission eine Vertretung einzuräumen.
-2
-Zahl, Wahlart und Stellung der Vertreter der Lehrerschaft werden
-durch den Schulträger geregelt.
-Art. 76
-1
-Im Auftrag des Erziehungsrates beaufsichtigen Inspektoren die
-Schulen der Gemeinden, die Sonderschulen, den Unterricht an Privatschulen und den privaten Unterricht.
-2
-Die Pädagogische Hochschule und die Kantonsschule werden
-von ihren Aufsichtskommissionen beaufsichtigt. 39)
+Art. 81
+1 Die Kosten für die von der zuständigen Behörde angeordnete
+Sonderschulung sowie für weitere Angebote der Sonderschulinstitutionen gemäss Leistungsvereinbarung werden vom Kanton getragen, soweit sie nicht durch anderweitige Beiträge gedeckt sind.
+Der Regierungsrat erlässt auf dem Verordnungsweg die notwendigen ergänzenden Bestimmungen.
+2 Das Erziehungsdepartement schliesst mit den Schaffhauser Sonderschulen eine Leistungsvereinbarung ab, in der die zu erbringenden Leistungen und deren Abgeltung durch den Kanton geregelt werden. Sie bedarf der Genehmigung durch den Regierungsrat.
 
 Schaffhauser Rechtsbuch 1997
-1/2008
-
-Schulgesetz
 
 410.100
 
+Schulgesetz
 3
-Aufgaben und Stellung der Inspektoren und der Aufsichtskommissionen werden durch Dekret des Kantonsrates 48) geregelt. 39)
-
-Art. 77
-Erziehungs- und Schulbehörden sind verpflichtet, Eltern und Lehrer Informationsüber wichtige Vorgänge im Schulwesen zu unterrichten und ihnen pflicht
-die Möglichkeit zur Mitsprache zu geben.
-
-VI. Die Schullasten
-Art. 78
-1
-Die Erstellung und der Unterhalt der Schulgebäude und der Turn- Schulanlagen
-anlagen mit allen erforderlichen Einrichtungen sind Sache des
-Schulträgers.
-2
-Die Beiträge des Kantons an die Gemeinden und die Zweckverbände 53) werden durch Gesetz 24) geregelt.
-Art. 79
-1
-Besoldungen
-Die Besoldungen der Lehrer werden vom Kanton festgesetzt. 47)
-2
-Die Besoldungen und die Aufwendungen für die Sozialversicherungen der Lehrer an Schulen, deren Schulträger der Kanton ist,
-bezahlt der Kanton.
-3
-Die Besoldungen und die Aufwendungen für die Sozialversicherungen der Lehrer an Schulen, deren Schulträger die Gemeinden
-oder Zweckverbände 53) sind, werden von den Gemeinden bezahlt.
+Der Kanton haftet subsidiär für die Verbindlichkeiten der Schaffhauser Sonderschulen.
 4
-Die Gemeinden können Zulagen auf den kantonalen Ansätzen 47)
-gewähren. Über 5 Prozent hinausgehende Zulagen werden beim
-Kantonsbeitrag in Abzug gebracht. Vergünstigungen der Gemeinden gelten als Zulagen. 26)
-5
-Zusätzlich können die Gemeinden einzelne Lehrkräfte für Leistungs- und andere Administrativtätigkeiten separat entschädigen.
-27)
+Die Gemeinde, in der das Kind üblicherweise die Schulpflicht erfüllen würde, beteiligt sich an den Sonderschulkosten in der Höhe
+eines Schulgeldes nach Art. 91 dieses Gesetzes. Das Erziehungsdepartement setzt diesen Beitrag fest.
+5 Die Eltern leisten einen angemessenen Beitrag an die Kosten für
+Unterkunft und Verpflegung gemäss Ansätzen des Erziehungsdepartementes. Für freiwillig beanspruchte Leistungen können weitere Beiträge verlangt werden. Das Erziehungsdepartement legt die
+Rahmenbedingungen fest.
+6 Entscheiden sich die Eltern bei der Platzierung ihres Kindes für
+eine teurere Sonderschulung innerhalb oder ausserhalb des Kantons, obwohl ein Platz in einer vom Kanton unterstützten Sonderschule vorhanden wäre, so erbringt der Kanton höchstens die Leistungen, die er bei der Platzierung des Kindes in der letztgenannten
+Schule erbringen müsste.
 
-Art. 80
+28)
+
+Art. 81a
+Der Regierungsrat kann im Geltungsbereich dieses Gesetzes so- Beitragsvereinwie im nachobligatorischen Schulbereich mit anderen Kantonen barungen
+oder Schulträgern über den Besuch von Schulen und über die
+Leistungen an die Betriebskosten Vereinbarungen abschliessen.
+Art. 82
+Die Fahrtkosten, die sich durch die Bildung von Schulkreisen für Fahrtkosten
+die Schüler der Primarschule und der Orientierungsschule ergeben, werden von der Wohngemeinde übernommen.
+Art. 83
+Die Kosten für den Fortbildungsunterricht werden, soweit sie nicht Fortbildungsdurch die Beiträge des Bundes gedeckt sind, von den Gemeinden unterricht
+getragen.
+2 Die Beiträge des Kantons und der Kursteilnehmer werden durch
+11)
+Dekret
+geregelt.
 1
-Die Kosten für die allgemeinen Lehr- und Unterrichtsmittel, für die Lehrmittel,
-laufenden Schulbedürfnisse sowie für die persönlichen Lehrmittel Schulbedürfnisse
-und die Schulmaterialien an Schulen, deren Träger die Gemeinden
-sind, werden von den Gemeinden getragen.
-2
-Die Kosten für die allgemeinen Lehrmittel und andere Hilfsmittel
-des Unterrichts sowie für die laufenden Schulbedürfnisse an der
+
+Art. 84
+1 Die Kosten für die Versicherung der Schüler und der Lehrer wer- Versicherung
+den durch den Schulträger getragen.
+2 Die Beitragspflicht der Eltern der Schüler sowie der Lehrer wird
+durch den Schulträger geregelt.
 
 Schaffhauser Rechtsbuch 1997
+
+1/2010
 
 21
 
 410.100
 
 Schulgesetz
-Kantonsschule und der Pädagogischen Hochschule trägt der Kanton. Die Kosten für die persönlichen Lehrmittel werden von den
-Schülern getragen. 39)
-44)
+29)
 
-Art. 81
-Sonderschulung 1 Die Kosten für die von der zuständigen Behörde angeordnete
-Sonderschulung sowie für weitere Angebote der Sonderschulinstitutionen gemäss Leistungsvereinbarung werden vom Kanton getragen, soweit sie nicht durch anderweitige Beiträge gedeckt sind. Der
-Regierungsrat erlässt auf dem Verordnungsweg die notwendigen
-ergänzenden Bestimmungen.
-2
-Das Erziehungsdepartement schliesst mit den Schaffhauser Sonderschulen eine Leistungsvereinbarung ab, in der die zu erbringenden Leistungen und deren Abgeltung durch den Kanton geregelt
-werden. Sie bedarf der Genehmigung durch den Regierungsrat.
-3
-Der Kanton haftet subsidiär für die Verbindlichkeiten der Schaffhauser Sonderschulen.
-4
-Die Gemeinde, in der das Kind üblicherweise die Schulpflicht erfüllen würde, beteiligt sich an den Sonderschulkosten in der Höhe
-eines Schulgeldes nach Art. 91 dieses Gesetzes. Das Erziehungsdepartement setzt diesen Beitrag fest.
-5
-Die Eltern leisten einen angemessenen Beitrag an die Kosten für
-Unterkunft und Verpflegung gemäss Ansätzen des Erziehungsdepartementes. Für freiwillig beanspruchte Leistungen können weitere
-Beiträge verlangt werden. Das Erziehungsdepartement legt die
-Rahmenbedingungen fest.
-6
-Entscheiden sich die Eltern bei der Platzierung ihres Kindes für
-eine teurere Sonderschulung innerhalb oder ausserhalb des Kantons, obwohl ein Platz in einer vom Kanton unterstützten Sonderschule vorhanden wäre, so erbringt der Kanton höchstens die Leistungen, die er bei der Platzierung des Kindes in der letztgenannten
-Schule erbringen müsste.
+Unentgeltliche
+kantonale
+Dienste
 
-Beitragsvereinbarungen
+Art. 85
+Die Kosten für den schulärztlichen Dienst, für den sozialen und jugendpsychologischen Dienst und für den pädagogisch-therapeu57)
+tischen Dienst werden vom Kanton getragen.
+29)
 
-Fahrtkosten
+Kostenregelung
+Schulzahnklinik
+
+Gemeindeeigene Dienste
+
+Elternschulung
+und
+Erwachsenenbildung
+
+Fortbildung der
+Lehrer
 
 22
 
-Art. 81a 28)
-Der Regierungsrat kann im Geltungsbereich dieses Gesetzes sowie
-im nachobligatorischen Schulbereich mit anderen Kantonen oder
-Schulträgern über den Besuch von Schulen und über die Leistungen an die Betriebskosten Vereinbarungen abschliessen.
-Art. 82
-Die Fahrtkosten, die sich durch die Bildung von Schulkreisen für die
-Schüler der Primarschule und der Orientierungsschule ergeben,
-werden von der Wohngemeinde übernommen.
+Art. 85a
+1 Die Kosten für die Zahnprophylaxe und die Zahnuntersuchung
+werden vom Kanton getragen.
+2 An die Behandlungskosten werden Beiträge des Kantons ausgerichtet. Die sozialen Verhältnisse der Eltern sind insbesondere bei
+kieferorthopädischen Behandlungen zu berücksichtigen.
+3 Die Beiträge des Kantons an die Behandlungskosten werden
+48)
+30)
+durch Dekret des Kantonsrates
+geregelt.
+4 Die Erneuerung und der Unterhalt der Kliniken ist Sache des
+42)
+Kantons.
+5 Der Regierungsrat kann die Aufhebung bestehender Gemeindekliniken und die Bildung von Regionalkliniken in Absprache mit den
+betroffenen Gemeinden anordnen. Er regelt nötigenfalls die Aufteilung der Kosten zwischen den Gemeinden.
+Art. 86
+Die Kosten gemeindeeigener Dienste werden von den Gemeinden
+getragen. Diese können Elternbeiträge erheben.
+Art. 87
+1 Die Kosten für die Elternschulung werden vom Kanton, diejenigen
+für die Erwachsenenbildung vom Kanton und den Kursteilnehmern
+getragen.
+2 Über die Beitragsberechtigung der Kurse für die Erwachsenenbildung befindet der Regierungsrat im Rahmen der im Voranschlag
+bewilligten Mittel.
+3 Die Kostenbeteiligung der Kursteilnehmer wird durch Verordnung
+des Regierungsrates geregelt.
+Art. 88
+1
+Der Kanton trägt die Kosten für die obligatorische Fortbildung der
+Lehrer.
+2
+Die Beiträge des Kantons an die Kosten der freiwilligen Fortbil31)
+dung werden durch Verordnung des Regierungsrates
+geregelt.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1134,52 +1213,54 @@ Schaffhauser Rechtsbuch 1997
 
 Schulgesetz
 
-Art. 83
-Die Kosten für den Fortbildungsunterricht werden, soweit sie nicht Fortbildungsdurch die Beiträge des Bundes gedeckt sind, von den Gemeinden unterricht
-getragen.
-2
-Die Beiträge des Kantons und der Kursteilnehmer werden durch
-Dekret 11) geregelt.
-1
+Art. 89
+Der Kanton kann durch Stipendien, soweit notwendig, Beiträge an Stipendien
+die Ausbildungskosten leisten. Das Stipendienwesen wird durch
+12) 48)
+Dekret des Kantonsrates
+geregelt.
+Art. 90
+48)
+Der Kantonsrat
+kann Beiträge an private Schulen bewilligen, Private Schulen
+wenn sie Bildungsaufgaben erfüllen, die durch öffentliche Schulen
+nicht übernommen werden.
+32)
 
-Art. 84
-Die Kosten für die Versicherung der Schüler und der Lehrer wer- Versicherung
-den durch den Schulträger getragen.
+Art. 91
+1 Die Schullasten gemeinsamer Schulen oder von Kreisschulen Verteilung der
+bei
+können auf die Gemeinden verteilte werden. Das Schulgeld darf Schullasten
+gemeinsamen
+die durchschnittlichen Nettokosten pro Schüler der einzelnen Schulen und
+Schulstufen der Schulträgergemeinde nicht übersteigen. Das glei- Kreisschulen
+che gilt für Schüler, die in separaten Klassen besonders gefördert
+werden. Grundsätzlich gelten als Schullasten nur Ausgaben für
+den Betrieb der Schule, unter Ausschluss der Aufwendungen für
+Schulbauten und deren Verzinsung und Abschreibung.
+2 Die betroffenen Gemeinden können abweichende Vereinbarungen abschliessen.
+3 Ausnahmsweise kann der Regierungsrat auf Antrag einer Gemeinde, unter Berücksichtigung der konkreten örtlichen, insbesondere der finanziellen Verhältnisse, das Schulgeld gemäss Absatz 1
+um höchstens 20 Prozent reduzieren oder erhöhen.
+Art. 92
+1
+Der Anteil des Kantons an den Ausgaben für die Kindergärten, Beitragsleistung
+die Primar- und die Orientierungsschulen, deren Träger die Ge- des Kantons
+meinden sind, beträgt 40-60 Prozent der Aufwendungen für die
+47)
+Lehrerbesoldungen gemäss kantonalen Ansätzen , eingeschlos26)
+sen die Arbeitgeberbeiträge für Sozialversicherungen.
 2
-Die Beitragspflicht der Eltern der Schüler sowie der Lehrer wird
-durch den Schulträger geregelt.
-1
-
-Art. 85 29)
-Die Kosten für den schulärztlichen Dienst, für den sozialen und ju- Unentgeltliche
-gendpsychologischen Dienst und für den Sprachheildienst werden kantonale
-Dienste
-vom Kanton getragen.
-Art. 85a 29)
-1
-Die Kosten für die Zahnprophylaxe und die Zahnuntersuchung Kostenregelung
-Schulzahnklinik
-werden vom Kanton getragen.
-2
-An die Behandlungskosten werden Beiträge des Kantons ausgerichtet. Die sozialen Verhältnisse der Eltern sind insbesondere bei
-kieferorthopädischen Behandlungen zu berücksichtigen.
-3
-Die Beiträge des Kantons an die Behandlungskosten werden
-durch Dekret des Kantonsrates 48) geregelt. 30)
-4
-Die Erneuerung und der Unterhalt der Kliniken ist Sache des Kantons. 42)
-5
-Der Regierungsrat kann die Aufhebung bestehender Gemeindekliniken und die Bildung von Regionalkliniken in Absprache mit den
-betroffenen Gemeinden anordnen. Er regelt nötigenfalls die Aufteilung der Kosten zwischen den Gemeinden.
-Art. 86
-Die Kosten gemeindeeigener Dienste werden von den Gemeinden Gemeindeeigene Dienste
-getragen. Diese können Elternbeiträge erheben.
-Art. 87
-1
-Die Kosten für die Elternschulung werden vom Kanton, diejenigen Elternschulung
-für die Erwachsenenbildung vom Kanton und den Kursteilnehmern und
-Erwachsenengetragen.
-bildung
+Die Verteilung der Schullasten zwischen Gemeinden und Kanton
+wird durch Dekret geregelt. Der Ansatz wird durch den Regierungsrat periodisch überprüft und falls erforderlich gestützt darauf vom
+48)
+26)
+Kantonsrat
+neu festgelegt.
+3 In Härtefällen kann der Regierungsrat auf Gesuch hin ausnahmsweise und vorübergehend den Kantonsbeitrag für einzelne
+Gemeinden erhöhen.
+4 Die
+Beiträge an gemeindeeigene Schulzahnkliniken werden
+durch Verordnung des Regierungsrates geregelt. Sie dürfen die
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1190,112 +1271,35 @@ Schaffhauser Rechtsbuch 1997
 410.100
 
 Schulgesetz
-Über die Beitragsberechtigung der Kurse für die Erwachsenenbildung befindet der Regierungsrat im Rahmen der im Voranschlag
-bewilligten Mittel.
-3
-Die Kostenbeteiligung der Kursteilnehmer wird durch Verordnung
-des Regierungsrates geregelt.
-2
-
-Fortbildung der
-Lehrer
-
-Stipendien
-
-Private Schulen
-
-Verteilung der
-Schullasten bei
-gemeinsamen
-Schulen und
-Kreisschulen
-
-Beitragsleistung
-des Kantons
-
-24
-
-Art. 88
-1
-Der Kanton trägt die Kosten für die obligatorische Fortbildung der
-Lehrer.
-2
-Die Beiträge des Kantons an die Kosten der freiwilligen Fortbildung werden durch Verordnung des Regierungsrates 31) geregelt.
-Art. 89
-Der Kanton kann durch Stipendien, soweit notwendig, Beiträge an
-die Ausbildungskosten leisten. Das Stipendienwesen wird durch
-Dekret des Kantonsrates 12) 48) geregelt.
-Art. 90
-Der Kantonsrat 48) kann Beiträge an private Schulen bewilligen,
-wenn sie Bildungsaufgaben erfüllen, die durch öffentliche Schulen
-nicht übernommen werden.
-Art. 91 32)
-1
-Die Schullasten gemeinsamer Schulen oder von Kreisschulen
-können auf die Gemeinden verteilte werden. Das Schulgeld darf die
-durchschnittlichen Nettokosten pro Schüler der einzelnen Schulstufen der Schulträgergemeinde nicht übersteigen. Das gleiche gilt für
-Schüler, die in separaten Klassen besonders gefördert werden.
-Grundsätzlich gelten als Schullasten nur Ausgaben für den Betrieb
-der Schule, unter Ausschluss der Aufwendungen für Schulbauten
-und deren Verzinsung und Abschreibung.
-2
-Die betroffenen Gemeinden können abweichende Vereinbarungen
-abschliessen.
-3
-Ausnahmsweise kann der Regierungsrat auf Antrag einer Gemeinde, unter Berücksichtigung der konkreten örtlichen, insbesondere der finanziellen Verhältnisse, das Schulgeld gemäss Absatz 1
-um höchstens 20 Prozent reduzieren oder erhöhen.
-Art. 92
-1
-Der Anteil des Kantons an den Ausgaben für die Kindergärten, die
-Primar- und die Orientierungsschulen, deren Träger die Gemeinden
-Schaffhauser Rechtsbuch 1997
-1/2005
-
-Schulgesetz
-
-410.100
-
-sind, beträgt 40-60 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen 47), eingeschlossen die Arbeitgeberbeiträge für Sozialversicherungen. 26)
-2
-Die Verteilung der Schullasten zwischen Gemeinden und Kanton
-wird durch Dekret geregelt. Der Ansatz wird durch den Regierungsrat periodisch überprüft und falls erforderlich gestützt darauf vom
-Kantonsrat 48) neu festgelegt. 26)
-3
-In Härtefällen kann der Regierungsrat auf Gesuch hin ausnahmsweise und vorübergehend den Kantonsbeitrag für einzelne Gemeinden erhöhen.
-4
-Die Beiträge an gemeindeeigene Schulzahnkliniken werden durch
-Verordnung des Regierungsrates geregelt. Sie dürfen die durchschnittlichen Kosten der kantonalen Schulzahnklinik nicht übersteigen.
+durchschnittlichen Kosten der kantonalen Schulzahnklinik nicht
+übersteigen.
 
 VII. Beschwerde- und Rekurswesen
+
+Beschwerdeund Rekursinstanzen
+
 Art. 93
-1
-Der Erziehungsrat entscheidet alle Rekurse und Beschwerden in BeschwerdeRekursSchulangelegenheiten, die bereits von einer untergeordneten Be- und
-instanzen
-hörde beurteilt worden sind, in letzter Instanz. Vorbehalten bleibt
+1 Der Erziehungsrat entscheidet alle Rekurse und Beschwerden in
+Schulangelegenheiten, die bereits von einer untergeordneten Behörde beurteilt worden sind, in letzter Instanz. Vorbehalten bleibt
 die Möglichkeit des Weiterzugs durch Verwaltungsgerichtsbeschwerde an das Obergericht.
-2
-Fälle, die der Erziehungsrat in erster Instanz behandelt, können in
-zweiter Instanz an den Regierungsrat gebracht werden.
-3
-Die Frist für sämtliche Rekurse und Beschwerden beträgt 20 Tage.
+2 Fälle, die der Erziehungsrat in erster Instanz behandelt, können
+in zweiter Instanz an den Regierungsrat gebracht werden.
+3 Die Frist für sämtliche Rekurse und Beschwerden beträgt 20 Tage.
 
 VIII. Schulkoordination
-Art. 94
-Im Interesse der Schulkoordination ist der Kantonsrat 48) zuständig, Kompetenzen
+
+Kompetenzen
 des
-folgende Sachgebiete durch Dekret zu ordnen:
-Kantonsrates 48)
+48)
+Kantonsrates
+
+Art. 94
+48)
+Im Interesse der Schulkoordination ist der Kantonsrat
+zuständig, folgende Sachgebiete durch Dekret zu ordnen:
 a) Beginn des Schuljahres,
 b) Beginn der Schulpflicht,
 c) Umbenennung der Schulstufen.
-
-Schaffhauser Rechtsbuch 1997
-
-25
-
-410.100
-
-Schulgesetz
 
 IX. Ausführungs- und Schlussbestimmungen
 
@@ -1304,32 +1308,45 @@ Ersatzmassnahmen
 
 Ausführungsbestimmungen
 
-Aufhebung
-bisherigen
-Rechts
+24
 
 Art. 95
-In Gemeinden, deren Schulwesen nicht den gesetzlichen Vorschriften entspricht, ordnet der Erziehungsrat auf Kosten der Schulträger
-die nötigen Massnahmen an.
+In Gemeinden, deren Schulwesen nicht den gesetzlichen Vorschriften entspricht, ordnet der Erziehungsrat auf Kosten der
+Schulträger die nötigen Massnahmen an.
 Art. 96
-Der Kantonsrat regelt in Dekreten Einzelheiten des Schulwesens. 44)
-Art. 97
-Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, insbesondere das
-Schulgesetz vom 5. Oktober 1925 sowie Art. 23 lit. a Ziffer 6 des
-Gemeindegesetzes 33).
-Art. 98 34)
+Der Kantonsrat regelt in Dekreten Einzelheiten des Schulwe44)
+sens.
 
-Inkrafttreten
+Schaffhauser Rechtsbuch 1997
+
+410.100
+
+Schulgesetz
+
+Art. 97
+Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Wi- Aufhebung
+derspruch stehenden Erlasse aufgehoben, insbesondere das bisherigen
+Rechts
+Schulgesetz vom 5. Oktober 1925 sowie Art. 23 lit. a Ziffer 6 des
+33)
+Gemeindegesetzes .
+Art. 98
+
+34)
 
 Art. 99
-1
-Dieses Gesetz wird nach der Annahme durch das Volk durch den
-Regierungsrat stufenweise in Kraft gesetzt 35). Es ist im Amtsblatt
-zu veröffentlichen 36) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-Sofern das gleichzeitig mit diesem Gesetz der Volksabstimmung
+Dieses Gesetz wird nach der Annahme durch das Volk durch den Inkrafttreten
+35)
+Regierungsrat stufenweise in Kraft gesetzt . Es ist im Amtsblatt
+36)
+zu veröffentlichen
+und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sofern das gleichzeitig mit diesem Gesetz der Volksabstimmung
 unterbreitete Verfassungsgesetz vom 23. Februar 1981 über die
-Änderung der Art. 47 und 48 der Verfassung des Kantons Schaffhausen 37) verworfen wird, fällt dieses Gesetz dahin.
+Änderung der Art. 47 und 48 der Verfassung des Kantons Schaff37)
+hausen
+verworfen wird, fällt dieses Gesetz dahin.
+1
 
 Fussnoten:
 1) Fassung gemäss G vom 5. November 1990, in Kraft getreten am 1.
@@ -1340,23 +1357,26 @@ Januar 1991 (Amtsblatt 1991, S. 117).
 5) Fassung gemäss D vom 24. März 1986, in Kraft getreten am 1. Januar 1989 (Amtsblatt 1986, S. 303).
 6) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
 Januar 1987 (Amtsblatt 1986, S. 1043).
-7) Fassung gemäss G vom 20. September 1993, in Kraft getreten am 1.
-
-26
+7) Fassung gemäss G vom 20. September 1993, in Kraft getreten am
+1. Mai 1994 (Amtsblatt 1994, S. 275).
+8) SHR 410.611.
+9) SHR 412.100, 412.101.
+11) SHR 410.110.
+12) SHR 416.010.
+13) SHR 411.121.
+14) Lehrpläne und Stundentafeln werden nicht mehr im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung und ins Rechtsbuch aufgenommen. Sie können beim Erziehungssekretariat eingesehen werden (Amtsblatt 1985, S. 104).
+15) Fassung gemäss G vom 19. Dezember 1988, in Kraft getreten am 1.
+Januar 1990 (Amtsblatt 1988, S. 1373; 1989, S. 806).
 
 Schaffhauser Rechtsbuch 1997
+
 1/2005
 
+25
+
+410.100
+
 Schulgesetz
-
-8)
-9)
-11)
-12)
-13)
-14)
-
-15)
 16)
 17)
 18)
@@ -1381,17 +1401,13 @@ Schulgesetz
 38)
 39)
 
-410.100
+40)
 
-Mai 1994 (Amtsblatt 1994, S. 275).
-SHR 410.611.
-SHR 412.100, 412.101.
-SHR 410.110.
-SHR 416.010.
-SHR 411.121.
-Lehrpläne und Stundentafeln werden nicht mehr im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung und ins Rechtsbuch aufgenommen. Sie können beim Erziehungssekretariat eingesehen werden (Amtsblatt 1985, S. 104).
-Fassung gemäss G vom 19. Dezember 1988, in Kraft getreten am 1.
-Januar 1990 (Amtsblatt 1988, S. 1373; 1989, S. 806).
+41)
+42)
+
+26
+
 SHR 411.101, 413.101.
 SHR 413.521.
 SHR 413.510.
@@ -1405,8 +1421,8 @@ Januar 1999 (Amtsblatt 1998, S. 1804).
 Eingefügt durch GRB vom 18. Mai 1998, in Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1804).
 Fassung gemäss G vom 20. Februar 1995, in Kraft getreten am 1.
 August 1995 (Amtsblatt 1995, S. 901).
-Fassung gemäss G vom 27. September 1993, in Kraft getreten am 1.
-Mai 1994 (Amtsblatt 1994, S. 275).
+Fassung gemäss G vom 27. September 1993, in Kraft getreten am
+1. Mai 1994 (Amtsblatt 1994, S. 275).
 SHR 410.620.
 SHR 410.113.
 Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 Amtsblatt 1995, S. 903).
@@ -1420,23 +1436,20 @@ SHR 101.000.
 Eingefügt durch GRB vom 17. Juni 2002, in Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1917).
 Fassung gemäss GRB vom 17. Juni 2002, in Kraft getreten am 1.
 Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und geänderten Bestimmungen bezüglich des Oberseminars und des Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung der
+beiden Seminare weiterhin anwendbar.
+Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am 1.
+Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und geänderten Bestimmungen bezüglich des Oberseminars und des Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung der
+beiden Seminare weiterhin anwendbar.
+Fassung gemäss G vom 17. Februar 2003, in Kraft getreten am 1.
+August 2003 (Amtsblatt 2003, S. 265, S. 992).
+Fassung gemäss G vom 22. September 2003, in Kraft getreten am
+1. Januar 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
 
 Schaffhauser Rechtsbuch 1997
-
-27
 
 410.100
 
 Schulgesetz
-beiden Seminare weiterhin anwendbar.
-40) Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und geänderten Bestimmungen bezüglich des Oberseminars und des Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung der
-beiden Seminare weiterhin anwendbar.
-41) Fassung gemäss G vom 17. Februar 2003, in Kraft getreten am 1.
-August 2003 (Amtsblatt 2003, S. 265, S. 992).
-42) Fassung gemäss G vom 22. September 2003, in Kraft getreten am 1.
-Januar 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
-
 43) Fassung gemäss G vom 1. März 2004, in Kraft getreten am 1. August 2004 (Amtsblatt 2004, S. 303, S. 882).
 44) Fassung gemäss G vom 19. Januar 2004, in Kraft getreten am 1.
 Januar 2005 (Amtsblatt 2004, S. 1317, S. 1320).
@@ -1454,24 +1467,26 @@ Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 
 2007 (Amtsblatt 2006, S. 611, S. 1160).
 52) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 913, S. 1545).
-53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli
-2007 (Amtsblatt 2007, S. 115, S. 900).
+53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
+Juli 2007 (Amtsblatt 2007, S. 115, S. 900).
 54) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. August
 2007 (Amtsblatt 2006, S. 611, S. 1160).
-55) Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar
-2008 (Amtsblatt 2007, S. 1025).
+55) Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
 56) Satz 1 aufgehoben durch V vom 10. Juli 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1025).
-
-28
+57) Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten
+am 1. Februar 2010 (Amtsblatt 2009, S. 1922).
 
 Schaffhauser Rechtsbuch 1997
-1/2008
+
+1/2010
+
+27
+
+410.100
+
+28
 
 Schulgesetz
 
 Schaffhauser Rechtsbuch 1997
-
-410.100
-
-29
