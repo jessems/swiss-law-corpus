@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100101-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er janvier 2010)
+du 7 décembre 1998 (Etat le 1er février 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -66,7 +66,7 @@ RS 632.10
 Nouvelle teneur selon le ch. 49 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RS 631.01; RO 2007 4631).
 6
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5871).
 
 1
@@ -193,7 +193,7 @@ sont fixées dans l’annexe 3.
 
 15
 
-Nouvelle expression selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le
+Nouvelle expression selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 5871). Il a été tenu compte de cette modification dans tout le
 présent texte.
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur du 1er oct. 2008 au 30 juin 2013
@@ -333,7 +333,7 @@ port sur les mesures tarifaires douanières.
 
 17
 
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5871).
 
 5
@@ -543,7 +543,7 @@ d’une part de contingent tarifaire déterminés, les ayants droit à des parts
 
 8
 
-Abrogé par le ch. I de l'O du 18 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5871).
+Abrogé par le ch. I de l’O du 18 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 5871).
 Introduite par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5397).
 Introduit par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er oct. 2004
@@ -744,7 +744,7 @@ trimestre civil concerné.
 34
 
 RS 531
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5871).
 Valable jusqu’au 30 juin 2008 selon le ch. IV al. 2 de l’O du 14 nov. 2007, en vigueur
 depuis le 1er janv. 2008 (RO 2007 6225).
@@ -812,7 +812,7 @@ le règlement du 22 décembre 1933 concernant les importations en Suisse des pro
 
 Introduite par le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 3559).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5871).
 
 Importations agricoles
@@ -1280,24 +1280,20 @@ imprimés en caractères italiques gras.
 55
 
 Nouvelle teneur selon le ch. II de l’O du 17 nov. 1999 (RO 1999 3628). Mise à jour selon
-le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II, al. 1 de l’O du 1er nov. 2000
-(RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I des
-O du 8 mars 2002 (RO 2002 1482), du 26 juin 2002 (RO 2002 2506), le ch. I de l’O de
-l’OFAG du 23 sept. 2002 (RO 2002 3122), le ch. II de l’O du 16 oct. 2002
-(RO 2002 3486), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. II al. 1
-des O du 26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004 3055), le ch. I 1 de
-l’O du 10 nov. 2004 (RO 2004 5473), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la
-modification du tarif des douanes annexé à la loi sur le tarif des douanes ainsi que
-d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE
-sur les produits agricoles transformés (RO 2005 503), le ch. II al. 1 de l’O du
-23 nov. 2005 (RO 2005 5539), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. II
-al. 1 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du
-28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
-le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
+le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II al. 1 de l’O du 1er nov. 2000
+(RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de
+l’O du 26 juin 2002 (RO 2002 2506), le ch. 6 de l’annexe à l’O du 26 fév. 2003 (RO 2003
+529), le ch. II al. 1 des O du 26 nov. 2003 (RO 2003 5397), du 23 juin 2004 (RO 2004
+3055), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes
+annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec
+l’accord du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles transformés
+(RO 2005 503), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. II al. 1 de l’O du
+9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006 (RO 2006
+2995), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559),
-le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I de l'O du DFE du 18 juin 2009
-(RO 2009 3141), le ch. I de l'O du DFE du 16 déc. 2009 (RO 2009 7093) et le ch. I de l'O
-de l'OFAG du 21 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2010 9).
+le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du 18 juin 2009
+(RO 2009 3141), du 21 janv. 2010 (RO 2010 379) et le ch. I de l'O de l'OFAG du
+22 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 467).
 
 19
 
@@ -2607,17 +2603,17 @@ du tarif
 
 6.00 0508.0091
 5.00 0708.9010
-8.00 * 0713.1012
+6.00 * 0713.1012
 4.85 0713.2011
-8.00 * 0713.2092
+6.00 * 0713.2092
 0.35 0713.3191
-0.70 * 0713.3213
-7.00 * 0713.3312
+0.50 * 0713.3213
+5.00 * 0713.3312
 4.85 0713.3911
-7.00 * 0713.3992
+5.00 * 0713.3992
 0.35 0713.4091
-0.70 * 0713.5014
-8.00 * 0713.9012
+0.50 * 0713.5014
+6.00 * 0713.9012
 4.85 0714.1010
 0.00 0802.2120
 0.00 0802.3120
@@ -2632,53 +2628,87 @@ du tarif
 1.00 1005.1000
 45.90 1005.9030
 0.00 1006.2010
-3.00 * 1006.4010
+3.00 1006.4010
 13.00 1007.0040
 0.15 1008.2010
 0.95 1008.3030
 28.35 1008.9033
-14.00 * 1008.9071
+14.00 1008.9071
 
 Droit de
 douane
 [1]
 
+6.00
+5.00 *
+0.60 *
+6.00 *
+4.85
+5.00 *
+1.25
+0.50 *
+5.00 *
+4.85
+5.00 *
+0.35
+0.60 *
+17.00
+0.00
+0.00
+0.00
+5.00
+14.00
+14.00
+12.00 *
+7.50
+15.00
+0.70
+43.00
+16.00
+0.95
+3.35
+0.40
+0.95
+8.00
+17.00
+0.40
+
 Numéro
 du tarif
 
-6.00 0511.9110
-7.00 * 0709.9091
-0.80 * 0713.1013
-8.00 * 0713.2012
-4.85 0713.3111
-7.00 * 0713.3192
-1.25 0713.3291
-0.70 * 0713.3313
-7.00 * 0713.3912
-4.85 0713.4011
-7.00 * 0713.4092
-0.35 0713.5091
-0.80 * 0713.9013
-17.00 0714.2010
-0.00 0802.2210
-0.00 0802.3210
-0.00 0813.5012
-5.00 0901.9011
-14.00 * 1001.1070
-14.00 * 1001.9070
-13.00 * 1002.0070
-7.50 * 1003.0040
-15.00 * 1003.0080
-0.70 1004.0039
-43.00 1005.9010
-16.00 1005.9040
-0.95 1006.2020
-3.35 1006.4020
-0.40 1008.1010
-0.95 1008.2030
-8.00 1008.3040
-17.00 1008.9034
-0.40 * 1101.0051
+0511.9110
+0709.9091
+0713.1013
+0713.2012
+0713.3111
+0713.3192
+0713.3291
+0713.3313
+0713.3912
+0713.4011
+0713.4092
+0713.5091
+0713.9013
+0714.2010
+0802.2210
+0802.3210
+0813.5012
+0901.9011
+1001.1070
+1001.9070
+1002.0070
+1003.0040
+1003.0080
+1004.0039
+1005.9010
+1005.9040
+1006.2020
+1006.4020
+1008.1010
+1008.2030
+1008.3040
+1008.9034
+1101.0051
 
 Droit de
 douane
@@ -2687,36 +2717,36 @@ douane
 0.00
 16.00
 1.25
-0.80 *
-7.00 *
+0.60 *
+5.00 *
 4.85
-7.00 *
+5.00 *
 1.25
-0.70 *
-7.00 *
+0.50 *
+5.00 *
 4.85
-7.00 *
+5.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-1.40 *
-1.40 *
-1.30 *
-0.45 *
-2.25 *
+1.40
+1.40
+1.20 *
+0.45
+2.25
 45.90
 0.85
 1.60
 0.00
-2.00 *
+0.00 *
 0.95
 0.00
 0.25
 1.70
-19.00 *
+19.00
 
 Numéro
 du tarif
@@ -2761,17 +2791,17 @@ douane
 
 5.00
 16.00
-8.00 *
+6.00 *
 0.35
-0.70 *
-7.00 *
+0.50 *
+5.00 *
 4.85
-7.00 *
+5.00 *
 1.25
-0.70 *
-7.00 *
+0.50 *
+5.00 *
 4.85
-8.00 *
+6.00 *
 0.00
 0.00
 0.00
@@ -2780,7 +2810,7 @@ douane
 40.00
 55.00
 51.50
-3.45 *
+3.45
 42.00
 4.00
 4.00
@@ -2791,7 +2821,7 @@ douane
 0.00
 57.00
 0.95
-16.00 *
+16.00
 
 916.01
 
@@ -2860,121 +2890,128 @@ Droit de
 douane
 [1]
 
+Numéro
+du tarif
+
+17.00 * 1102.1059
+3.00 * 1102.9062
+38.00 1103.1192
+38.00 1103.1912
+4.85 1103.1932
+37.00 1103.2012
+10.35 1103.2092
+37.00 1104.1912
+10.35 1104.1993
+10.35 1104.2320
+10.35 1104.2923
+10.35 1104.2993
+10.35 1104.3093
+9.00 * 1106.2010
+3.00 1107.1091
+5.00 1107.2091
+0.00 1108.1210
+0.00 1108.1410
+5.00 1108.1991
+6.00 1201.0010
+18.65 1201.0026
+7.00 1202.1021
+0.10 1202.1027
+61.80 1202.2024
+8.00 1203.0021
+0.10 1203.0027
+50.05 1204.0024
+0.00 1205.1021
+0.10 1205.1027
+60.00 1205.1054
+0.00 1205.9021
+0.10 1205.9027
+60.00 1205.9054
+0.00 1206.0021
+0.10 1206.0027
+65.60 1206.0054
+5.00 1207.2021
+0.10 1207.2027
+71.40 1207.4024
+3.00 1207.5021
+0.10 1207.5027
+57.15 1207.9115
+6.00 1207.9922
+0.10 1207.9926
+60.35 1207.9934
+10.00 1207.9942
+0.10 1207.9946
+35.75 1207.9954
+12.00 1207.9993
+0.10 1207.9997
+4.00 1209.2911
+1.50 1209.9991
+11.00 1212.9922
+1.00 1214.1010
+0.00 1501.0012
+
+Droit de
+douane
+[1]
+
+15.00 *
+19.00
+19.00
 18.00 *
-5.00 *
-38.00
-38.00
-4.85
-37.00
-10.35
-37.00
-10.35
-10.35
-10.35
-10.35
-10.35
-11.00 *
-3.00
-5.00
+4.00 *
+19.00
+21.00
+19.00
+25.00
+21.00
+2.00
+24.00
+2.00 *
+20.00
 0.00
 0.00
-5.00
-6.00
-18.65
-7.00
+10.35
+10.35
+10.35
+0.00
 0.10
-61.80
-8.00
+0.10
+0.10
+56.80
+0.10
+0.10
+42.90
+0.10
+0.10
+52.90
+0.10
+0.10
+52.90
+0.10
+0.10
+58.30
+0.10
+0.10
+64.30
+0.10
 0.10
 50.05
-0.00
 0.10
-60.00
-0.00
 0.10
-60.00
-0.00
+53.20
 0.10
-65.60
+0.10
+28.65
+0.10
+0.10
+8.00
+16.00
+0.00
 5.00
-0.10
-71.40
-3.00
-0.10
-57.15
-6.00
-0.10
-60.35
-10.00
-0.10
-35.75
-12.00
-0.10
-4.00
-1.50
-11.00
-1.00
 0.00
 
 Numéro
 du tarif
 
-1102.1059
-1102.9062
-1103.1192
-1103.1912
-1103.1932
-1103.2012
-1103.2092
-1104.1912
-1104.1993
-1104.2320
-1104.2923
-1104.2993
-1104.3093
-1106.2010
-1107.1091
-1107.2091
-1108.1210
-1108.1410
-1108.1991
-1201.0010
-1201.0026
-1202.1021
-1202.1027
-1202.2024
-1203.0021
-1203.0027
-1204.0024
-1205.1021
-1205.1027
-1205.1054
-1205.9021
-1205.9027
-1205.9054
-1206.0021
-1206.0027
-1206.0054
-1207.2021
-1207.2027
-1207.4024
-1207.5021
-1207.5027
-1207.9115
-1207.9922
-1207.9926
-1207.9934
-1207.9942
-1207.9946
-1207.9954
-1207.9993
-1207.9997
-1209.2911
-1209.9991
-1212.9922
-1214.1010
-1501.0012
-
 Droit de
 douane
 [1]
@@ -2982,68 +3019,61 @@ douane
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-16.00 * 1102.2020
-19.00 * 1103.1111
-19.00 * 1103.1310
-19.00 * 1103.1921
-6.00 * 1103.1991
-19.00 * 1103.2021
-21.00 * 1104.1210
-19.00 * 1104.1921
-25.00 * 1104.2210
-21.00 1104.2911
-2.00 1104.2931
-24.00 * 1104.3070
-6.00 1105.1021
-20.00 1106.3010
-0.00 1107.1094
-0.00 1107.2094
-10.35 1108.1220
-10.35 1108.1420
-10.35 1108.1992
-0.00 1201.0021
-0.10 1201.0027
-0.10 1202.1023
-0.10 1202.2010
-56.80 1202.2026
-0.10 1203.0023
-0.10 1204.0010
-42.90 1204.0026
-0.10 1205.1023
-0.10 1205.1040
-52.90 1205.1056
-0.10 1205.9023
-0.10 1205.9040
-52.90 1205.9056
-0.10 1206.0023
-0.10 1206.0040
-58.30 1206.0056
-0.10 1207.2023
-0.10 1207.4010
-64.30 1207.4026
-0.10 1207.5023
-0.10 1207.9111
-50.05 1207.9116
-0.10 1207.9923
-0.10 1207.9931
-53.20 1207.9935
-0.10 1207.9943
-0.10 1207.9951
-28.65 1207.9955
-0.10 1207.9994
-0.10 1208.1010
-8.00 1209.2912
-16.00 1212.2010
-0.00 1212.9991
-5.00 1214.9011
-0.00 1501.0013
+1102.2020
+1103.1111
+1103.1310
+1103.1921
+1103.1991
+1103.2021
+1104.1210
+1104.1921
+1104.2210
+1104.2911
+1104.2931
+1104.3070
+1105.1021
+1106.3010
+1107.1094
+1107.2094
+1108.1220
+1108.1420
+1108.1992
+1201.0021
+1201.0027
+1202.1023
+1202.2010
+1202.2026
+1203.0023
+1204.0010
+1204.0026
+1205.1023
+1205.1040
+1205.1056
+1205.9023
+1205.9040
+1205.9056
+1206.0023
+1206.0040
+1206.0056
+1207.2023
+1207.4010
+1207.4026
+1207.5023
+1207.9111
+1207.9116
+1207.9923
+1207.9931
+1207.9935
+1207.9943
+1207.9951
+1207.9955
+1207.9994
+1208.1010
+1209.2912
+1212.2010
+1212.9991
+1214.9011
+1501.0013
 
 18.00
 4.85
@@ -3162,16 +3192,16 @@ douane
 [1]
 
 20.00
-19.00 *
+19.00
 21.00
 17.00
-21.00 *
-19.00 *
-20.00
-23.00 *
-20.00
+21.00
 18.00 *
-23.00 *
+20.00
+23.00
+20.00
+18.00
+23.00
 6.00
 12.00
 0.00
@@ -3214,7 +3244,7 @@ douane
 15.00
 7.00
 0.00
-4.00
+3.00 *
 0.00
 
 31
@@ -3278,13 +3308,13 @@ du tarif
 0.00 1517.1010
 0.00 1518.0093
 0.00 1702.6022
-3.00 1905.9021
+2.00 * 1905.9021
 0.00 2103.3011
 0.00 2302.1010
 7.00 2302.5010
 0.00 2303.2010
 2.00 2306.1010
-1.00 * 2306.4910
+0.00 * 2306.4910
 13.00 2306.9021
 10.00 2308.0050
 0.00 2309.9081
@@ -3295,6 +3325,35 @@ Droit de
 douane
 [1]
 
+2.00
+0.00
+12.00
+0.00
+35.00
+0.00
+0.00
+12.00
+0.00
+16.00
+31.00
+0.00
+31.00
+5.00
+0.00
+0.00
+0.00
+10.00
+7.00
+7.00
+11.00 *
+1.00
+0.00 *
+2.00
+6.00
+165.40 *
+13.00
+0.00
+
 Numéro
 du tarif
 
@@ -3302,34 +3361,33 @@ Droit de
 douane
 [1]
 
-2.00 1502.0012
-0.00 1504.2010
-12.00 1506.0011
-0.00 1507.9011
-35.00 1508.9091
-0.00 1511.1010
-0.00 1512.1911
-12.00 1513.1110
-0.00 1513.2911
-16.00 1514.9110
-31.00 1515.2110
-0.00 1515.5020
-31.00 1515.9091
-5.00 1517.9010
-0.00 1702.3021
-0.00 1702.9011
-0.00 2102.1091
-10.00 2301.1011
-7.00 2302.3020
-7.00 2303.1011
-13.00 2303.3010
-1.00 2306.2010
-1.00 * 2306.5010
-2.00 2308.0020
-6.00 * 2308.0060
-165.45 * 2309.9082
-13.00 3809.1010
-0.00
+1502.0012
+1504.2010
+1506.0011
+1507.9011
+1508.9091
+1511.1010
+1512.1911
+1513.1110
+1513.2911
+1514.9110
+1515.2110
+1515.5020
+1515.9091
+1517.9010
+1702.3021
+1702.9011
+2102.1091
+2301.1011
+2302.3020
+2303.1011
+2303.3010
+2306.2010
+2306.5010
+2308.0020
+2308.0060
+2309.9082
+3809.1010
 
 0.00
 0.00
@@ -3356,7 +3414,7 @@ douane
 0.00
 4.00
 4.00
-11.20 *
+11.00 *
 19.00
 
 Numéro
@@ -3413,13 +3471,13 @@ douane
 0.00
 19.00
 11.00
-11.00 *
+11.00
 0.00
 0.00
 9.00
 0.00
-11.20 *
-11.20 *
+11.00 *
+11.00 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -4162,12 +4220,23 @@ Agriculture
 17. Organisation de marché: sucre
 Numéro du tarif
 
-1701. 1100
+1701.
+
+1702.
+
+[1]
+
+Droit de douane
+par 100 kg brut
+[1]
+(Fr.)
+
+1100
 1200
 9110
 9991
 9999
-1702. 3029
+3029
 3032
 3038
 3042
@@ -4184,35 +4253,31 @@ Numéro du tarif
 9033
 9034
 9038
-[1]
-
-Droit de douane Texte complémentaire
-par 100 kg brut
-[1]
-(Fr.)
 
 0.00
 0.00
 18.70
 18.70
 0.00
-3.40
+2.10
 61.00
-4.60
-9.60
-6.20
+2.80
+5.80
+5.70
 61.00
-9.60
+5.80
 0.00
 0.00
 0.00
-4.60
+2.80
 18.70
 18.70
 0.00
 0.00
 10.00
 10.00
+
+Texte complémentaire
 
 Pas de PGI exigé
 Pas de PGI exigé
@@ -5439,6 +5504,8 @@ Huile de coton raffinée
 76.00
 60.00
 76.00
+60.00
+86.00
 
 9110
 9910
@@ -5538,8 +5605,6 @@ Désignation de la marchandise
 1110
 1910
 
-60.00
-86.00
 76.00
 60.00
 86.00
@@ -5895,7 +5960,7 @@ al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O du 16 mai
 (RO 2007 2327), le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de
 l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007
 6225), le ch. I de l’O du DFE du 28 mai 2009 (RO 2009 2583), le ch. IV al. 1 de l’O du
-25 juin 2008, en vigueur depuis le 1er janv. 2010 (RO 2008 3559) et le ch. II al. 1 de l'O
+25 juin 2008, en vigueur depuis le 1er janv. 2010 (RO 2008 3559) et le ch. II al. 1 de l’O
 du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5871).
 
 916.01
@@ -7593,7 +7658,7 @@ morts des chapitres 1 ou 3, impropres à l’alimentation humaine:
 aquatiques; animaux morts du chapitre 3:
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6225). Mise à jour selon le ch. II al. 1 de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5871).
+(RO 2007 6225). Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5871).
 
 67
 
@@ -9509,7 +9574,7 @@ Période réservée à l'importation au taux du contingent
 77
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007 (RO 2007 6225). Nouvelle teneur
-selon le ch. II al. 2 de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+selon le ch. II al. 2 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5871).
 
 87
