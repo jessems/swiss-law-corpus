@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Verordnung vom 24. Mai 1978 über die politischen Rechte (VPR)"
 short: "VPR"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090901-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 161.11
 
-vom 24. Mai 1978 (Stand am 1. September 2009)
+vom 24. Mai 1978 (Stand am 1. Februar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 91 Absatz 1 des Bundesgesetzes über die politischen Rechte
@@ -631,17 +631,34 @@ Aufgehoben durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761).
 9
 
 161.11
-Art. 2542
 
 Politische Rechte
+
+Art. 2542
 
 Rückzug
 
 1 Bevor der Bundesrat die Volksabstimmung festsetzt, stellt die Bundeskanzlei dem
 
-Initiativkomitee den Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.
-Sie räumt ihm mit der Einladung zum Entscheid über einen Rückzug eine Frist von
-zehn Tagen zur Beschaffung aller nötigen Unterschriften von Mitgliedern des Initiativkomitees ein. Die Rückzugserklärung muss dem Muster im Anhang 4 dieser Verordnung entsprechen.
+Initiativkomitee ein Formular mit dem Entwurf einer Rückzugserklärung samt Unterschriftentalon zu.43
+1bis Das Formular entspricht:
+
+a.
+
+Anhang 4a für den unbedingten Rückzug, wenn zur Volksinitiative kein
+indirekter Gegenvorschlag verabschiedet wurde;
+
+b.
+
+Anhang 4b für den bedingten oder den unbedingten Rückzug, wenn zur
+Volksinitiative ein indirekter Gegenvorschlag verabschiedet wurde.44
+
+1ter Die Bundeskanzlei räumt dem Initiativkomitee mit der Einladung zum Entscheid
+
+über einen Rückzug eine Frist von zehn Tagen zur Einreichung aller nötigen Unterschriften seiner Mitglieder ein.45
+1quater Werden in einer einzelnen Rückzugserklärung andere Bedingungen als der
+Rückzug zugunsten des indirekten Gegenvorschlags geltend gemacht, so ist die
+betreffende Rückzugserklärung ungültig.46
 2 Die Rückzugserklärung und die Unterschriften sind fristgerecht der Bundeskanzlei
 
 zuzustellen.
@@ -653,10 +670,36 @@ Ergänzende Bestimmungen
 
 Der 4. Abschnitt dieser Verordnung gilt für die Volksinitiative sinngemäss.
 
-6. Abschnitt:43 …
+6. Abschnitt:47 …
 Art. 27
 
-Abschnitt 6a:44 Versuche45 mit elektronischer Stimmabgabe
+42
+43
+44
+45
+46
+47
+
+10
+
+Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
+(AS 1997 761).
+Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 275).
+Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 275).
+Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 275).
+Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 275).
+Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung
+des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+161.11
+
+Verordnung
+
+Abschnitt 6a:48 Versuche49 mit elektronischer Stimmabgabe
 Art. 27a
 
 Versuche mit elektronischer Stimmabgabe
@@ -672,34 +715,10 @@ Abstimmungsdatums ermöglicht wird.
 3 Kantone, die solche Versuche durchführen, können soweit dafür nötig von den
 
 Bestimmungen abweichen, die das Gesetz für die briefliche Stimmabgabe oder den
-Urnengang vorsieht.46
+Urnengang vorsieht.50
 4 Stimmabgabe durch Stellvertretung ist untersagt.
-42
-43
-44
-45
 
-46
-
-10
-
-Fassung gemäss Ziff. I der V vom 26. Febr. 1997, in Kraft seit 1. April 1997
-(AS 1997 761).
-Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3200).
-Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im ganzen
-Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-161.11
-
-Verordnung
-
-Art. 27b47
+Art. 27b51
 
 Gesuch
 
@@ -727,6 +746,13 @@ Inhalt der Genehmigung
 1 Mit der Genehmigung bewilligt der Bundesrat die Abweichungen von den Vor-
 
 schriften des Gesetzes und legt fest:
+
+48
+49
+
+50
+51
+
 a.
 
 für welche Wahlen oder für welche Abstimmungsvorlagen des Bundes die
@@ -741,35 +767,14 @@ c.
 
 für welche Gemeinden die aus dem Versuch hervorgehenden Wahl- oder
 Abstimmungsergebnisse rechtlich bindende Wirkungen zeitigen.
-
-2 Der Bundesrat achtet darauf, dass kein Versuch mehr als 10 Prozent der eidgenös-
-
-sischen Stimmberechtigten betrifft. Bei obligatorischen Referenden, bei denen auch
-das Ständemehr entscheidend ist, werden überdies nicht mehr als 20 Prozent der
-jeweils betroffenen kantonalen Elektorate zur elektronischen Stimmabgabe zugelassen; bei der Berechnung des Anteils werden die stimmberechtigten Auslandschweizer nicht mitgezählt.48
-3 Nach mindestens fünf aufeinanderfolgenden pannenfreien Einzelversuchen eines
-
-Kantons bei eidgenössischen Volksabstimmungen kann der Bundesrat diesem Kanton gestatten, die elektronische Stimmabgabe zeitlich, sachlich und örtlich begrenzt
-für eine gewisse Höchstdauer bei eidgenössischen Volksabstimmungen einzusetzen,
-falls das System in technischer oder organisatorischer Hinsicht nicht massgeblich
-verändert wird.49
-Art. 27d
-
-Voraussetzungen der Genehmigung
-
-1 Der Bundesrat erteilt die Genehmigung nur, soweit die Anforderungen nach den
-
-Artikeln 27d–27p erfüllt sind. Insbesondere muss sichergestellt sein, dass:
-
-47
-48
-49
-
+Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3200).
+Ausdruck gemäss Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477). Die Anpassung wurde im
+ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Fassung gemäss Ziff. I
-der V vom 17. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3169).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4639).
 
 11
@@ -778,6 +783,24 @@ Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 
 Politische Rechte
 
+2 Der Bundesrat achtet darauf, dass kein Versuch mehr als 10 Prozent der eidgenös-
+
+sischen Stimmberechtigten betrifft. Bei obligatorischen Referenden, bei denen auch
+das Ständemehr entscheidend ist, werden überdies nicht mehr als 20 Prozent der
+jeweils betroffenen kantonalen Elektorate zur elektronischen Stimmabgabe zugelassen; bei der Berechnung des Anteils werden die stimmberechtigten Auslandschweizer nicht mitgezählt.52
+3 Nach mindestens fünf aufeinanderfolgenden pannenfreien Einzelversuchen eines
+
+Kantons bei eidgenössischen Volksabstimmungen kann der Bundesrat diesem Kanton gestatten, die elektronische Stimmabgabe zeitlich, sachlich und örtlich begrenzt
+für eine gewisse Höchstdauer bei eidgenössischen Volksabstimmungen einzusetzen,
+falls das System in technischer oder organisatorischer Hinsicht nicht massgeblich
+verändert wird.53
+Art. 27d
+
+Voraussetzungen der Genehmigung
+
+1 Der Bundesrat erteilt die Genehmigung nur, soweit die Anforderungen nach den
+
+Artikeln 27d–27p erfüllt sind. Insbesondere muss sichergestellt sein, dass:
 a.
 
 nur stimmberechtigte Personen am Urnengang teilnehmen können (Kontrolle
@@ -810,6 +833,12 @@ jeglicher systematische Missbrauch ausgeschlossen werden kann (Regelkonformität
 2 Für Versuche mit Zutrittscode, Zugriffsberechtigung oder elektronischer Unter-
 
 schrift erteilt der Bundesrat die Genehmigung nur, soweit sichergestellt ist, dass:
+
+52
+53
+
+12
+
 a.
 
 Dritte Zutrittscode, Zugriffsberechtigung oder elektronische Unterschrift
@@ -824,6 +853,15 @@ c.
 
 das Konzept der Sicherheitsmassnahmen jede Gefahr gezielten und systematischen Missbrauchs ausschliesst.
 
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007 (AS 2007 4639). Fassung gemäss Ziff. I
+der V vom 17. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3169).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+
+161.11
+
+Verordnung
+
 3 Ausserdem erteilt der Bundesrat die Genehmigung nur, wenn der Kanton nach-
 
 weist, dass er über ein umsetzbares Konzept technischer, finanzieller und organisatorischer Massnahmen zur Durchführung der Versuche verfügt und dass er die Stimmberechtigten allgemein verständlich über Organisation, Technik und Verfahren der
@@ -831,7 +869,7 @@ elektronischen Stimmabgabe informiert.
 Art. 27e
 
 Schutz der Meinungsbildung und der Stimmabgabe
-vor Manipulation50
+vor Manipulation54
 
 1 Die
 
@@ -850,17 +888,6 @@ dieser Meldung Kenntnis nehmen konnte.
 4 Manipulative Einblendungen systematischer Art auf dem zur Stimmabgabe ver-
 
 wendeten Gerät während des Stimmvorgangs müssen ausgeschlossen werden können.
-50
-
-12
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-161.11
-
-Verordnung
-
 5 Die Stimmberechtigten müssen bis zum Absenden ihrer Stimme die Möglichkeit
 
 haben, ihre Eingabe zu korrigieren oder die Stimmabgabe abzubrechen.
@@ -872,8 +899,8 @@ wendeten Gerät erkennbar sein.
 gar nicht zum Abstimmungsvorgang zugelassen werden.
 8 Die Stimmberechtigten erhalten die nötigen Angaben, um die Authentizität der zur
 
-Stimmabgabe benutzten Internetseite und des Servers zu kontrollieren.51
-Art. 27ebis 52
+Stimmabgabe benutzten Internetseite und des Servers zu kontrollieren.55
+Art. 27ebis 56
 
 Behinderte
 
@@ -888,6 +915,23 @@ Verschlüsselung
 
 elektronische Stimmen bei den zuständigen Behörden anonymisiert zur Auszählung
 eintreffen und nicht zurückverfolgt werden können.
+54
+55
+56
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+
+13
+
+161.11
+
+Politische Rechte
+
 2 Die Übertragungswege, die Überprüfung der Stimmberechtigung, die Registrierung
 
 der Stimmabgabe im Stimmregister und die Stimmabgabe in die elektronische Urne
@@ -903,28 +947,11 @@ können.
 
 auf die stimmende oder wählende Person zulassen. Sie müssen so beschaffen sein,
 dass die zuständige Behörde die Kontrolle darüber gewährleisten kann, dass eine
-Person nur eine einzige Stimme abgibt.53
+Person nur eine einzige Stimme abgibt.57
 5 Abgegebene Stimmen dürfen erst bei der Auszählung entschlüsselt werden; bis
 
 dahin werden sie in der elektronischen Urne verschlüsselt aufbewahrt.
-
-51
-52
-53
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-13
-
-161.11
 Art. 27g
-
-Politische Rechte
 
 Stimmgeheimnis
 
@@ -959,6 +986,18 @@ Reihenfolge des Stimmeneingangs ermöglichen.
 3 Die Bedienungsanleitung muss darüber informieren, wie die Stimme in dem zur
 
 Stimmeingabe verwendeten Gerät auf allen Speichern gelöscht werden kann.
+
+57
+
+14
+
+Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+
+161.11
+
+Verordnung
+
 4 Auf dem zur Stimmabgabe verwendeten Gerät muss die Stimme nach der Über-
 
 mittlung durch den Stimmberechtigten unverzüglich ausgeblendet werden. Die
@@ -982,12 +1021,45 @@ Sicherung abgegebener Stimmen
 Technische Massnahmen müssen gewährleisten, dass bei Systemstörung oder
 -ausfall keine Stimme unwiederbringlich verloren gehen kann. Die Abläufe müssen
 überprüfbar und die Zählung der Stimmrechtsausweise und der abgegebenen Stimmen möglich bleiben.
-14
+Art. 27kbis 58
+
+Besonderheiten für stimmberechtigte Auslandschweizer
+
+1 Ein Versuchskanton kann stimmberechtigten Auslandschweizern, deren Stimmge-
+
+meinde in einem andern Kanton liegt, der nicht an den Versuchen zur elektronischen
+Stimmabgabe teilnimmt (Drittkanton), ermöglichen, auf seinem System zur elektronischen Stimmabgabe abzustimmen oder zu wählen.
+2 Die zuständige Stelle des Drittkantons übermittelt der zuständigen Stelle des Ver-
+
+suchskantons die Angaben zu den Stimmberechtigten mit einer elektronischen Signatur versehen und verschlüsselt.
+3 Die elektronische Signatur muss die Anforderungen einer fortgeschrittenen elekt-
+
+ronischen Signatur nach dem Bundesgesetz vom 19. Dezember 200359 über Zertifizierungsdienste im Bereich der elektronischen Signatur (ZertES) erfüllen. Die Verifikation der Signatur erfolgt mittels eines Zertifikats, das von einem nach ZertES
+anerkannten Anbieter von Zertifizierungsdiensten ausgestellt worden ist.
+4 Die zuständige Stelle des Versuchskantons übermittelt die Stimmergebnisse dem
+Drittkanton in verschlüsselter Form, bevor dieser die Urnen schliesst. Die empfangende Stelle hat sich zu vergewissern, wer die Ergebnisse gesandt hat und ob sie
+unverändert eingetroffen sind.
+5 Die Einzelheiten, namentlich Verantwortlichkeiten, Zeitpläne und Kostenauftei-
+
+lung, werden zwischen den beteiligten Kantonen unter Mitwirkung der Bundeskanzlei vertraglich geregelt.
+58
+59
+
+Eingefügt durch Ziff. I der V vom 13. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 275).
+SR 943.03
+
+15
 
 161.11
 
-Verordnung
+Politische Rechte
 
+6 Die beteiligten Kantone legen der Bundeskanzlei die Massnahmen dar, mit denen
+
+sie vermeiden, dass Fehler ausserhalb des Systems zur elektronischen Stimmabgabe,
+namentlich der Verlust oder die Offenlegung der Daten für die Stimmrechtsausweise
+oder Mängel bei der Herstellung der Stimmrechtsausweise, die Abstimmungsoperationen der anderen Körperschaften behindern.
 Art. 27l
 
 Technischer Stand
@@ -1038,26 +1110,26 @@ hinzuzählen.
 4 Über die Auszählung der elektronischen Stimmen ist ein Journal zu führen.
 5 Die Resultate dürfen nicht in einem solchen Detaillierungsgrad wiedergegeben
 
-werden, dass auf den Inhalt der Stimme geschlossen werden kann.54
+werden, dass auf den Inhalt der Stimme geschlossen werden kann.60
+
+60
+
+16
+
+Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 4639).
+
+161.11
+
+Verordnung
+
 Art. 27n
 
 Behebung von Pannen
 
 Treten Unregelmässigkeiten auf, so muss die Anzahl fehlerhafter elektronischer
 Stimmabgaben erhoben werden können, und eine Nachzählung zur Behebung fehlerhafter Auszählungsergebnisse muss möglich sein.
-
-54
-
-Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 4639).
-
-15
-
-161.11
-
-Politische Rechte
-
-Art. 27nbis 55
+Art. 27nbis 61
 
 Plausibilisierung elektronischer Ergebnisse
 
@@ -1075,7 +1147,7 @@ c.
 
 Abgleich der ausgezählten elektronischen Stimmen mit den ProtokollDateien (Log-Dateien) des Abstimmungs- oder Wahlservers.
 
-Art. 27o56
+Art. 27o62
 
 Wissenschaftliche Begleitung
 
@@ -1097,13 +1169,11 @@ Kohärenz der Überprüfungen.
 Kanton übermittelt der Bundeskanzlei nach jeder Abstimmung statistische
 Angaben darüber, an welchen Tagen wie viele Stimmen elektronisch abgegeben
 worden sind.
-Art. 27p57
+Art. 27p63
 
-55
-56
-57
-
-16
+61
+62
+63
 
 Eingefügt durch Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 4639).
@@ -1112,9 +1182,11 @@ Fassung gemäss Ziff. I der V vom 21. Sept. 2007, in Kraft seit 1. Jan. 2008
 Aufgehoben durch Ziff. I der V vom 21. Sept. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 4639).
 
+17
+
 161.11
 
-Verordnung
+Politische Rechte
 
 Art. 27q
 
@@ -1130,7 +1202,7 @@ Missbrauchs ausgeschlossen werden können.
 2 Die Artikel 27a–27p gelten sinngemäss.
 
 7. Abschnitt: Schlussbestimmungen
-Art. 2858
+Art. 2864
 
 Genehmigung kantonaler Ausführungsbestimmungen
 
@@ -1142,11 +1214,11 @@ Behörde.
 
 2 In nichtstreitigen Fällen werden sie von der Bundeskanzlei genehmigt.
 
-Art. 28a59
+Art. 28a65
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 25. August 197660 über die politischen Rechte der Auslandschweizer wird wie folgt geändert:
+Die Verordnung vom 25. August 197666 über die politischen Rechte der Auslandschweizer wird wie folgt geändert:
 Art. 4 Abs. 2
 …
 Art. 29
@@ -1155,19 +1227,21 @@ Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-58
-59
-60
-61
-62
+64
+65
+66
+67
+68
+
+18
 
 1.
 
-die Verordnung vom 2. Mai 187961 betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
+die Verordnung vom 2. Mai 187967 betreffend Begehren um Volksabstimmung über Bundesgesetze und Bundesbeschlüsse und um Revision der Bundesverfassung;
 
 2.
 
-die Vollziehungsverordnung vom 8. Juli 191962 betreffend die Wahl des
+die Vollziehungsverordnung vom 8. Juli 191968 betreffend die Wahl des
 Nationalrates;
 
 Eingefügt durch Ziff. I der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. III
@@ -1177,31 +1251,30 @@ Ursprünglich Art. 28.
 [BS 1 177]
 [BS 1 188; AS 1971 912, 1975 901]
 
-17
-
 161.11
+
+Verordnung
+
 3.
 
 Art. 30
 
-Politische Rechte
-
-der Bundesratsbeschluss vom 10. Dezember 194563 betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen
+der Bundesratsbeschluss vom 10. Dezember 194569 betreffend die Beteiligung der Wehrmänner an eidgenössischen, kantonalen und kommunalen
 Wahlen und Abstimmungen.
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1978 in Kraft
 
-Schlussbestimmungen der Änderung vom 26. Februar 199764
+Schlussbestimmungen der Änderung vom 26. Februar 199770
 
-63
-64
-
-18
+69
+70
 
 [BS 1 165; AS 1976 1809 Art. 16]
 AS 1997 761. Aufgehoben durch Ziff. IV 3 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+19
 
 Kanton
 Canton
@@ -1214,7 +1287,7 @@ Data ______________ 20 _______
 
 1
 
-19
+20
 
 9
 
@@ -1325,9 +1398,9 @@ Data __________________________
 
 9
 
-20
+21
 
-65
+71
 
 B
 
@@ -1526,7 +1599,7 @@ Domanda sussidiaria risolutiva
 
 4
 
-Anhang 1b65
+Anhang 1b71
 (Art. 4 Abs. 1)
 
 161.11
@@ -1539,13 +1612,13 @@ Gemeinde
 Commune
 Comune ______________________________
 
-Politische Rechte
+Verordnung
 
 1
 
-21
+22
 
-66
+72
 
 Total der
 eingegangenen Wahlzettel
@@ -1587,7 +1660,7 @@ Stimmenzähler
 Nom des scrutateurs
 Nomi degli scrutatori
 
-Anhang 266
+Anhang 272
 
 161.11
 
@@ -1609,9 +1682,9 @@ Formular
 Formule
 Modulo
 
-Verordnung
+Politische Rechte
 
-22
+23
 
 1
 
@@ -1621,7 +1694,7 @@ Veränderte Wahlzettel/Bulletins modifiés/Schede variate
 
 Bulletins valables/Schede valide
 
-Politische Rechte
+Verordnung
 
 …
 
@@ -1657,10 +1730,10 @@ Einlagebogen
 Commune
 Canton
 Feuille intercalaire
-Comune ____________ Cantone ___________ Foglio intercalare
+Comune _____________ Cantone ___________ Foglio intercalare
 Wahltag
 Jour du scrutin
-Giorno dell’elezione __________________________
+Giorno dell’elezione _________________________
 
 2
 
@@ -1783,11 +1856,11 @@ Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzte
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
-23
+24
 
 161.11
 
-Politische Rechte
+Verordnung
 
 Formular 2 Rückseite / Formule 2 verso / Modulo 2 retro
 Kandidaten – Candidats – Candidati
@@ -1830,6 +1903,9 @@ Totale
 30 31-32
 
 Übertrag – Report – Riporto
+
+*
+
 18
 19
 20
@@ -1892,17 +1968,15 @@ Suffragi in bianco*
 
 94
 
-*
-
-24
-
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
 Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
+25
+
 3
 
-25
+26
 
 …
 
@@ -2000,7 +2074,7 @@ Formular
 Formule
 Modulo
 
-Verordnung
+Politische Rechte
 
 Total/Totale
 
@@ -2016,7 +2090,7 @@ Total/Totale
 
 6
 
-26
+27
 
 7
 
@@ -2054,7 +2128,7 @@ Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Politische Rechte
+Verordnung
 
 39
 
@@ -2135,7 +2209,7 @@ Formular 3 Rückseite / Formule 3 verso / Modulo 3 retro
 ⎟⎟⎟
 Übertrag/à reporter/da riportare ⎟ ⎟ ⎟
 
-27
+28
 
 …
 
@@ -2654,7 +2728,7 @@ Formular
 Formule
 Modulo
 
-Verordnung
+Politische Rechte
 
 ⎟⎟⎟
 ⎟⎟⎟
@@ -2800,7 +2874,7 @@ Total/Totale ⎟ ⎟ ⎟
 
 5
 
-28
+29
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -2965,7 +3039,7 @@ Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Politische Rechte
+Verordnung
 
 ⎟⎟⎟
 ⎟⎟⎟
@@ -3333,7 +3407,7 @@ Formular 3a Rückseite / Formule 3a verso / Modulo 3a retro
 ⎟⎟⎟⎟
 Übertrag/à reporter/da riportare ⎟ ⎟ ⎟ ⎟
 
-29
+30
 
 …
 
@@ -3711,7 +3785,7 @@ Formular
 Formule
 Modulo
 
-Verordnung
+Politische Rechte
 
 ⎟⎟⎟⎟
 ⎟⎟⎟⎟
@@ -3842,7 +3916,7 @@ IV
 
 V
 
-30
+31
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -4184,15 +4258,14 @@ Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Politische Rechte
-
-161.11
-
 Verordnung
 
+161.11
 Formular
 Formule
 Modulo
+
+Politische Rechte
 
 4
 
@@ -4221,11 +4294,11 @@ Processo verbale
 Mitgliedern des Nationalrates
 de l’élection pour le renouvellement de
 membres du Conseil national
-___________ membri del Consiglio nazionale
+____________ membri del Consiglio nazionale
 dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
-Giorno dell’elezione _________________________________________________________
+Giorno dell’elezione __________________________________________________________
 Zahl der Stimmberechtigten:
 Nombre des électeurs:
 Numero degli elettori:
@@ -4234,7 +4307,7 @@ Total
 Männer
 Hommes
 Femmes
-Uomini _____________ Donne ______________ Totale _____________ (81)
+Uomini ____________ Donne _______________ Totale _____________ (81)
 davon Auslandschweizer
 dont Suisses de l’étranger
 di cui residenti all’estero
@@ -4268,11 +4341,11 @@ Nombre des bulletins de vote sans dénomination de parti
 Numero delle schede senza intestazione
 _____________ (88)
 
-31
+32
 
 161.11
 
-Politische Rechte
+Verordnung
 
 Formular 4 Seite 2 / Formule 4 page 2 / Modulo 4 pagina 2
 
@@ -4391,11 +4464,11 @@ Avvertenza: Il totale dei suffragi personali, dei suffragi di complemento e dei 
 in bianco diviso per il numero dei deputati da eleggere nel circondario, dev’essere uguale al
 numero delle schede valide.
 
-32
+33
 
 161.11
 
-Verordnung
+Politische Rechte
 
 Formular 4 Seite 3 / Formule 4 page 3 / Modulo 4 pagina 3
 
@@ -4410,11 +4483,11 @@ Der Vorstand des Gemeindewahlbüros:
 Pour le bureau électoral communal:
 Per l’ufficio elettorale comunale:
 
-33
+34
 
 161.11
 
-Politische Rechte
+Verordnung
 
 Formular
 Formule
@@ -4428,7 +4501,7 @@ Foglio principale
 
 Wahlkreis, Kanton
 Arrondissement électoral, canton
-Circondario elettorale, cantone ...................................................................................................
+Circondario elettorale, cantone ..................................................................................................
 
 Protokoll
 Procès-verbal
@@ -4437,7 +4510,7 @@ Mitgliedern des Nationalrates
 über die Erneuerungswahl von
 membres du Conseil national
 de l’élection pour le renouvellement de
-......................... membri del Consiglio nazionale
+........................ membri del Consiglio nazionale
 dell’elezione per il rinnovo dei
 Wahltag
 Jour du scrutin
@@ -4448,11 +4521,11 @@ Numero degli elettori:
 Männer
 Hommes
 Uomini
-.........................................
+..........................................
 Frauen
 Femmes
 Donne
-.........................................
+..........................................
 Zahl der Stimmenden
 Nombre des votants
 Numero dei votanti
@@ -4466,14 +4539,14 @@ Zahl der gültigen Wahlzettel
 Nombre des bulletins valables
 Numero delle schede valide
 
-34
-
 Total/Totale .........................................
 
 ...............................................................................................
 ...............................................................................................
 ...............................................................................................
 ...............................................................................................
+
+35
 
 ............................................
 ............................................
@@ -4554,7 +4627,7 @@ Formular 5 Seite 2 / Formule 5 page 2 / Modulo 5 pagina 2
 
 161.11
 
-35
+36
 
 XXVI: ............................ ............................................ .............................................. .............................................. .............................................
 XXVII: ............................ ............................................ .............................................. .............................................. .............................................
@@ -4603,12 +4676,12 @@ Bezeichnung der Listen
 
 A. Gesamtstimmenzahlen/Totaux des suffrages/Totali dei suffragi
 
-Verordnung
+Politische Rechte
 
 161.11
 Formular 5 Seite 3 / Formule 5 page 3 / Modulo 5 pagina 3
 
-36
+37
 
 Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
@@ -4653,7 +4726,7 @@ Numero totale dei suffragi : Numero dei mandati +1=Risultato numero intero imme
 
 Bestimmung der Verteilungszahl/Détermination de quotient provisoire/Determinazione del quoziente provvisorio
 
-Politische Rechte
+Verordnung
 
 5a
 
@@ -4683,7 +4756,7 @@ Politische Rechte
 ...............................
 ...............................
 
-37
+38
 
 Stimmenzahl
 Nombre des suffrages
@@ -4724,7 +4797,7 @@ Formular
 Formule
 Modulo
 
-Verordnung
+Politische Rechte
 
 .........................
 .........................
@@ -4813,7 +4886,7 @@ I
 ...............................
 ...............................
 
-38
+39
 
 161.11
 
@@ -4913,7 +4986,7 @@ Lista o gruppo di liste
 
 Zweite Verteilung/Deuxième répartition/Seconda ripartizione
 
-Politische Rechte
+Verordnung
 
 ...............................
 ...............................
@@ -4982,7 +5055,7 @@ Politische Rechte
 :
 :
 
-39
+40
 
 161.11
 
@@ -5081,7 +5154,7 @@ Lista o gruppo di liste
 
 Dritte Verteilung/Troisième répartition/Terza ripartizione
 
-Verordnung
+Politische Rechte
 
 ...............................
 ...............................
@@ -5150,7 +5223,7 @@ Verordnung
 :
 :
 
-40
+41
 
 161.11
 
@@ -5249,11 +5322,11 @@ Lista o gruppo di liste
 
 Vierte Verteilung/Quatrième répartition/Quarta ripartizione
 
-Politische Rechte
+Verordnung
 
 161.11
 
-41
+42
 
 Verteilungszahl/Quotient provisoire/Quoziente provvisorio
 Anmerkung: Die Gesamtstimmenzahl der Listengruppe wird durch die um 1 vermehrte Zahl der von der Listengruppe erworbenen Sitze geteilt. Die nächsthöhere
@@ -5288,7 +5361,7 @@ Verteilung der Sitze innerhalb der verbundenen Listen
 Répartition des sièges entre les listes conjointes
 Ripartizione dei seggi tra le liste congiunte
 
-Verordnung
+Politische Rechte
 
 ...............................
 ...............................
@@ -5314,7 +5387,7 @@ Verordnung
 ...............................
 ...............................
 
-42
+43
 
 161.11
 
@@ -5432,15 +5505,14 @@ Lista
 
 Erste Verteilung/Première répartition/Prima ripartizione
 
-Politische Rechte
-
-161.11
-
 Verordnung
 
+161.11
 Formular
 Formule
 Modulo
+
+Politische Rechte
 
 5b
 
@@ -5453,136 +5525,6 @@ Lista N.
 Einlagebogen
 Feuille intercalaire
 Foglio intercalare
-
-II
-
-Bezeichnung
-Dénomination
-Denominazione .............................................................
-
-Parteistimmenzahl
-Nombre des suffrages de parti
-Numero dei voti di partito
-...........................
-
-Sitze
-Sièges
-Seggi .................................
-
-Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
-Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
-Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. .................................................................................... mit ...........................
-2. .................................................................................... avec ...........................
-3. .................................................................................... con ...........................
-4. .................................................................................... »
-...........................
-5. .................................................................................... »
-...........................
-6. .................................................................................... »
-...........................
-7. .................................................................................... »
-...........................
-8. .................................................................................... »
-...........................
-9. .................................................................................... »
-...........................
-10. .................................................................................... »
-...........................
-…
-16. .................................................................................... »
-...........................
-Nicht gewählt sind die Kandidaten:
-Ne sont pas élus les candidats suivants:
-Non sono eletti i seguenti candidati:
-1. ....................................................................................
-2. ....................................................................................
-3. ....................................................................................
-4. ....................................................................................
-5. ....................................................................................
-6. ....................................................................................
-7. ....................................................................................
-8. ....................................................................................
-9. ....................................................................................
-10. ....................................................................................
-11. ....................................................................................
-12. ....................................................................................
-…
-19. ....................................................................................
-Summe der Kandidatenstimmen
-Total des suffrages nominatifs
-Totale dei suffragi personali .............................................
-Zahl der Zusatzstimmen
-Nombre des suffrages complémentaires
-Numero dei suffragi di complemento ...............................
-Zusammen gleich der Parteistimmenzahl
-Total égal au nombre des suffrages de parti
-Totale uguale al numero dei voti di partito .......................
-
-mit ...........................
-avec ...........................
-con ...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-...........................
-»
-
-Stimmen
-suffrages
-suffragi
-»
-»
-»
-»
-»
-»
-»
-»
-
-Stimmen
-suffrages
-suffragi
-»
-»
-»
-»
-»
-»
-»
-»
-»
-
-........................... »
-
-...........................
-...........................
-...........................
-
-43
-
-161.11
-
-Politische Rechte
-
-Formular 5b Seite 2 / Formule 5b page 2 / Modulo 5b pagina 2
-Liste Nr./No
-Lista N.
-...........................
 
 Bezeichnung
 Dénomination
@@ -5649,6 +5591,8 @@ Totale uguale al numero dei voti di partito ......................
 
 44
 
+II
+
 mit ............................
 avec ............................
 con ............................
@@ -5707,7 +5651,7 @@ suffragi
 
 Verordnung
 
-Formular 5b Seite 3 / Formule 5b page 3 / Modulo 5b pagina 3
+Formular 5b Seite 2 / Formule 5b page 2 / Modulo 5b pagina 2
 Liste Nr./No
 Lista N.
 ...........................
@@ -5760,7 +5704,7 @@ Non sono eletti i seguenti candidati:
 7. ....................................................................................
 8. ....................................................................................
 9. ....................................................................................
-10. ..................................................................................
+10. ....................................................................................
 11. ....................................................................................
 12. ....................................................................................
 …
@@ -5835,13 +5779,15 @@ suffragi
 
 Politische Rechte
 
-Formular 5b Seite 4 / Formule 5b page 4 / Modulo 5b pagina 4
-Bezeichnung
+Formular 5b Seite 3 / Formule 5b page 3 / Modulo 5b pagina 3
 Liste Nr./No
-Dénomination
 Lista N.
 ...........................
+
+Bezeichnung
+Dénomination
 Denominazione .............................................................
+
 Parteistimmenzahl
 Nombre des suffrages de parti
 Numero dei voti di partito
@@ -5886,8 +5832,9 @@ Non sono eletti i seguenti candidati:
 7. ....................................................................................
 8. ....................................................................................
 9. ....................................................................................
-10. ....................................................................................
+10. ..................................................................................
 11. ....................................................................................
+12. ....................................................................................
 …
 19. ....................................................................................
 Summe der Kandidatenstimmen
@@ -5899,6 +5846,8 @@ Numero dei suffragi di complemento ...............................
 Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
+
+46
 
 mit ............................
 avec ............................
@@ -5920,22 +5869,25 @@ con ............................
 »
 ............................
 »
-
-Stimmen
-suffrages
-suffragi
-»
-»
-»
-»
-»
-»
-»
+............................
 »
 
 Stimmen
 suffrages
 suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+Stimmen
+suffrages
+suffragi
+»
 »
 »
 »
@@ -5951,23 +5903,143 @@ suffragi
 ............................
 ............................
 
+161.11
+
+Verordnung
+
+Formular 5b Seite 4 / Formule 5b page 4 / Modulo 5b pagina 4
+Bezeichnung
+Liste Nr./No
+Dénomination
+Lista N.
+...........................
+Denominazione .............................................................
+Parteistimmenzahl
+Nombre des suffrages de parti
+Numero dei voti di partito
+...........................
+
+Sitze
+Sièges
+Seggi .................................
+
+Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
+Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
+Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
+1. .................................................................................... mit ...........................
+2. .................................................................................... avec ...........................
+3. .................................................................................... con ...........................
+4. .................................................................................... »
+...........................
+5. .................................................................................... »
+...........................
+6. .................................................................................... »
+...........................
+7. .................................................................................... »
+...........................
+8. .................................................................................... »
+...........................
+9. .................................................................................... »
+...........................
+10. .................................................................................... »
+...........................
+…
+16. .................................................................................... »
+...........................
+Nicht gewählt sind die Kandidaten:
+Ne sont pas élus les candidats suivants:
+Non sono eletti i seguenti candidati:
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
+…
+19. ....................................................................................
+Summe der Kandidatenstimmen
+Total des suffrages nominatifs
+Totale dei suffragi personali .............................................
+Zahl der Zusatzstimmen
+Nombre des suffrages complémentaires
+Numero dei suffragi di complemento ...............................
+Zusammen gleich der Parteistimmenzahl
+Total égal au nombre des suffrages de parti
+Totale uguale al numero dei voti di partito .......................
+
+mit ...........................
+avec ...........................
+con ...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+........................... »
+
+...........................
+...........................
+...........................
+
 Bemerkungen/Remarques/Osservazioni: ......................................................................................
 Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
 Certificano l’esattezza del presente processo verbale
 
-46
-
 Der Vorstand des kantonalen Wahlbüros:
 Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale: ..................................
+
+47
 
 Anzahl Nationalratssitze/Nombre de sièges au Conseil national/Numero dei seggi
 
 GeGeburtsdatum
 schlecht (Tag/Monat/Jahr)
-Sexe
 Date de naissance
+Sexe
 (jour/mois/année)
 Sesso
 Data di nascita
@@ -6016,9 +6088,9 @@ Contrôle
 Controllo
 (lasciare in bianco)
 
-47
+48
 
-67
+73
 
 Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423). Bereinigt durch Ziff. II der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3200, 2003 234).
@@ -6069,16 +6141,15 @@ B
 A
 
 161.11
-
-Anhang 3a67
+Anhang 3a73
 
 Gesamterneuerungswahl des Nationalrates vom/Renouvellement intégral du Conseil national du/Rinnovo integrale del Consiglio nazionale del
 
 Kanton/Canton/Cantone
 
-Verordnung
+Politische Rechte
 
-48
+49
 
 *
 
@@ -6169,7 +6240,7 @@ Vorname
 
 C
 
-Politische Rechte
+Verordnung
 
 161.11
 
@@ -6183,7 +6254,7 @@ Anzahl Nationalratssitze
 Nombre de sièges au Conseil national
 Numero dei seggi
 
-Anhang 3b68
+Anhang 3b74
 
 Gesamterneuerungswahl des Nationalrates vom
 Renouvellement intégral du Conseil national du
@@ -6242,67 +6313,215 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-68
+74
 
 Eingefügt durch Ziff. I der V vom 19. Okt. 1994 (AS 1994 2423).
 
-49
+50
 
-(Art. 25 Abs. 1)
-Muster
-
-Anhang 469
+Anhang 4a75
+(Art. 25 Abs. 1bis Bst. a)
 
 161.11
 
-Name/Nom/Cognome
+51
 
-Vorname/Prénom(s)/Nome
+75
 
-Strasse/Rue/Via
+1
+2
+…
+27
 
-Nr./No/N.
+Nr./
+No /
+N.
 
-PLZ/NPA/NPA
+Vorname/
+Prénom(s)/
+Nome
 
-Wohnort/Localité/Domicilio
+Strasse/
+Rue/
+Via
+
+Nr./
+No /
+N.
+
+PLZ/
+NPA/
+NPA
+
+Wohnort/
+Localité/
+Domicilio
+
+Unterschrift/
+Signature/
+Firma
+
+Datum/
+Date/
+Data
+
+Ursprünglich Anhang 4. Eingefügt durch Ziff. II der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit
+1. Febr. 2010 (AS 2010 275).
+
+Name/
+Nom/
+Cognome
+
+Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel 68 Absatz 1 Buchstaben c und e sowie 73 und 74 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR 161.1), dass sie die eidgenössische Volksinitiative «…» hiermit rechtsgültig, unwiderruflich und vorbehaltlos zurückziehen:
+Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils constituent
+la majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. c et e, 73 et 74 de la loi
+fédérale du 17 décembre 1976 sur les droits politiques (RS 161.1), retirer de manière irrévocable, comme le droit les y autorise et sans condition aucune l’initiative
+populaire fédérale «…»:
+I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …). Costituiscono la maggioranza assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera c ed e nonché 73 e 74 della legge federale sui
+diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza riserve l’iniziativa popolare federale «…»:
+
+Erklärung des unbedingten Rückzugs/Déclaration de retrait inconditionnel/Dichiarazione di ritiro incondizionato
+
+Formular/Formule/Modulo
+Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…»
+
+Verordnung
+
+52
+
+Mit den Originalunterschriften versehen bis spätestens am ………… zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
+A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
+Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
+
+Politische Rechte
+
+161.11
+
+Anhang 4b76
+(Art. 25 Abs. 1bis Bst. b)
+
+161.11
+
+53
+
+76
+
+Ursprünglich Anhang 4. Eingefügt durch Ziff. II der V vom 26. Febr. 1997 (AS 1997 761). Fassung gemäss Ziff. I der V vom 13. Jan. 2010, in Kraft seit
+1. Febr. 2010 (AS 2010 275).
+
+Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und haben davon Kenntnis genommen, dass die eidgenössischen Räte als indirekten Gegenvorschlag zur genannten Volksinitiative das
+Bundesgesetz vom … über … verabschiedet haben (vgl. BBl …). Sie erklären gestützt auf die Artikel 68 Absatz 1 Buchstaben c und e sowie 73 und 73a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR 161.1) mit ihrer Unterschrift, dass sie die eidgenössische Volksinitiative «…» rechtsgültig,
+unwiderruflich und ohne jeden weiteren Vorbehalt wie folgt zurückziehen:
+Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils ont pris acte
+du fait que l’Assemblée fédérale a adopté la loi fédérale du … sur … (cf. FF …) au titre de contre-projet indirect à ladite initiative. Par leur signature, ils déclarent,
+en application des art. 68, al. 1, let. c et e, 73 et 73a de la loi fédérale du 17 décembre 1976 sur les droits politiques (RS 161.1), retirer de manière irrévocable,
+comme le droit les y autorise et sans autre condition l’initiative populaire fédérale «…», comme indiqué ci-après:
+I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …) e hanno preso atto del fatto
+che le Camere federali hanno adottato, quale controprogetto indiretto all’iniziativa, la legge federale del … … (cfr. FF …). In virtù degli articoli 68 capoverso 1
+lettera c ed e nonché 73 e 73a della legge federale sui diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza ulteriori riserve
+l’iniziativa popolare federale «…», come indicato qui di seguito:
+
+Erklärung/Déclaration/Dichiarazione
+a. des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du
+contre-projet indirect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge
+federale del … …; oder/ou/o
+b. des unbedingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato
+
+Formular/Formule/Modulo
+Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…».
+
+Verordnung
+
+Vorname/
+Prénom(s)/
+Nome
+
+Strasse/
+Rue/
+Via
+
+Nr./
+No /
+N.
+
+PLZ/
+NPA/
+NPA
+
+Wohnort/
+Localité/
+Domicilio
+
+Datum/
+Date/
+Data
+Für unbedingten
+Rückzug*
+En faveur du
+retrait inconditionnel*
+Favorevole al
+ritiro incondizionato*
+
+den unbedingten
+Rückzug/
+au retrait inconditionnel
+il ritiro incondizionato
+
+den bedingten Rückzug
+zugunsten des indirekten
+Gegenvorschlags
+au retrait conditionnel en faveur
+du contre-projet indirect
+il ritiro condizionato a favore
+del controprogetto indiretto
+
+Für Rückzug,
+Falls sowohl die Erklärung des bedingten als auch die
+sofern der indirekte Erklärung des unbedingten Rückzugs die Mehrheit des
+Gegenvorschlag in Initiativkomitees finden, ziehe ich vor (Zutreffendes
+Kraft tritt*
+ankreuzen):
+En faveur du retrait, Si tant la déclaration de retrait conditionnel que la
+à la condition que déclaration de retrait inconditionnel sont soutenues
+le contre-projet
+par la majorité des membres du comité d’initiative,
+indirect entre en
+je donne la préférence (cocher ce qui convient):
+vigueur*
+Qualora la maggioranza del comitato d’iniziativa
+Favorevole al ritiro, dovesse esprimersi a favore di entrambe le forme di
+a condizione che
+ritiro, opto per (apporre una crocetta nella casella
+entri in vigore
+corrispondente):
+il controprogetto
+ACHTUNG: NUR 1 FELD ANKREUZEN!
+indiretto*
+ATTENTION: NE COCHER QU’UNE SEULE
+CASE!
+ATTENZIONE: QUI POTETE APPORRE UNA
+SOLA CROCETTA!
 
 Unterschrift/Signature/Firma
 
-Datum/Date/Data
+161.11
 
-50
+54
 
-69
-
-Eingefügt durch Ziff. II der V vom 26. Febr. 1997, in Kraft seit 1. April 1997 (AS 1997 761).
-
-Mit den Originalunterschriften versehen bis spätestens am ………….. (Datum des Poststempels) zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
-A renvoyer, muni des signatures, d’ici au ………… (le timbre postal faisant foi) à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
-Da rispedire con le firme originali, al più tardi entro il ………… (data del timbro postale), a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
-
-27
-
-…
-
-3
-
-2
+Mit den Originalunterschriften versehen bis spätestens am ………… zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
+A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
+Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
+* Es ist zulässig, an dieser Stelle sowohl für den unbedingten Rückzug als auch für den bedingten Rückzug zu optieren./Il est possible d’opter à la fois pour l’une et
+pour l’autre de ces colonnes./Qui è possibile optare per entrambe le forme di ritiro.
 
 1
+2
+…
+27
 
-Nr./No/N.
-
-Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel 68 Absatz
-1 Buchstabe e und 73 des Bundesgesetzes über die politischen Rechte (SR 161.1), dass sie die eidgenössische Volksinitiative «…» hiermit rechtsgültig und unwiderruflich zurückziehen:
-Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils constituent
-la majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. e, et 73 de la loi fédérale
-sur les droits politiques (RS 161.1), retirer de manière irrévocable et comme le droit les y autorise l’initiative populaire fédérale «…»:
-I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …). Costituiscono la maggioranza assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera e nonché 73 della legge federale sui diritti politici
-(RS 161.1), dichiarano di ritirare validamente e definitivamente l’iniziativa popolare federale «…»:
-
-Eidgenössische Volksinitiative/Initiative populaire fédérale/Iniziativa popolare federale
-«…»
-Rückzugserklärung/Déclaration de retrait/Dichiarazione di ritiro
+Nr./ Name/
+No/ Nom/
+N.
+Cognome
 
 Politische Rechte

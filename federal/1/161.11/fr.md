@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordonnance du 24 mai 1978 sur les droits politiques (ODP)"
 short: "ODP"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20090901-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les droits politiques
 
 161.11
 
-du 24 mai 1978 (Etat le 1er septembre 2009)
+du 24 mai 1978 (Etat le 1er février 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 91, al. 1, de la loi fédérale du 17 décembre 1976 sur les droits politiques
@@ -204,7 +204,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 juin 1986 (RO 1986 1059).
 Abrogé par le ch. I de l’O du 9 juin 1986 (RO 1986 1059).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
-Introduit par le ch. 1 de l'annexe à l'O du 19 déc. 2008 sur le recensement, en vigueur
+Introduit par le ch. 1 de l’annexe à l’O du 19 déc. 2008 sur le recensement, en vigueur
 depuis le 1er fév. 2009 (RS 431.112.1).
 RS 431.112.1
 
@@ -643,11 +643,23 @@ Droits politiques
 Art. 2442
 Art. 2543
 1 Avant que le Conseil fédéral ne fixe la date de la votation populaire, la Chancellerie
+fédérale envoie au comité d’initiative une formule de déclaration de retrait
+accompagnée d’une liste à faire signer.44
+1bis La formule est conforme au modèle figurant:
 
-fédérale envoie au comité d’initiative une déclaration de retrait accompagnée d’une
-liste à faire signer. Elle lui accorde un délai de dix jours pour remplir la déclaration
-de retrait et pour la faire signer par le nombre requis de membres du comité. La
-déclaration de retrait doit correspondre au modèle qui figure à l’annexe 4 de la présente ordonnance.
+a.
+
+à l’annexe 4a (déclaration de retrait inconditionnel), si l’Assemblée fédérale
+n’a pas adopté de contre-projet indirect à l’initiative;
+
+b.
+
+à l’annexe 4b (déclaration de retrait conditionnel ou inconditionnel), si
+l’Assemblée fédérale a adopté un contre-projet indirect à l’initiative.45
+
+1ter La Chancellerie fédérale accorde au comité d’initiative un délai de dix jours pour
+remplir la déclaration de retrait et déposer la liste munie du nombre requis de signatures de membres du comité. 46
+1quater Si un des signataires pose d’autres conditions qu’un retrait en faveur du contreprojet indirect, sa déclaration de retrait est nulle. 47
 2 Le comité d’initiative doit envoyer à la Chancellerie fédérale la déclaration de
 
 retrait et la liste de signatures dans le délai imparti.
@@ -659,10 +671,38 @@ Dispositions complémentaires
 
 Les dispositions de la section 4 s’appliquent par analogie aux initiatives populaires.
 
-Section 644 …
+Section 648 …
 Art. 27
 
-Section 6a45 Essais46 de vote électronique
+42
+43
+44
+45
+46
+47
+48
+
+10
+
+Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 13 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 275).
+Introduit par le ch. I de l’O du 13 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 275).
+Introduit par le ch. I de l’O du 13 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 275).
+Introduit par le ch. I de l’O du 13 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 275).
+Abrogée par le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
+fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+161.11
+
+Ordonnance
+
+Section 6a49 Essais50 de vote électronique
 Art. 27a
 
 Essais de vote électronique dans le cadre de votations
@@ -674,30 +714,6 @@ d’élections sont subordonnés à l’autorisation du Conseil fédéral.
 2 Ils doivent porter sur toutes les votations et toutes les élections ayant lieu le même
 
 jour sur le territoire des communes désignées.
-
-42
-43
-44
-45
-46
-
-10
-
-Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
-Abrogée par le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Introduite par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3200).
-Nouvelle expression selon le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477). Il a été tenu
-compte de cette modification dans tout le présent texte.
-
-161.11
-
-Ordonnance
-
 3 Les cantons qui mènent des essais de vote électronique peuvent déroger, pour
 
 autant qu’il le faille, aux dispositions de la loi relatives au vote par correspondance et
@@ -721,7 +737,7 @@ contenir les dispositions que le canton aura édictées à cet effet.
 2 La demande d’autorisation de plusieurs essais consécutifs doit contenir en plus une
 
 attestation selon laquelle le canton a mené au moins cinq essais consécutifs, autorisés
-au cas par cas, sans connaître de panne lors de votations populaires fédérales.47
+au cas par cas, sans connaître de panne lors de votations populaires fédérales.51
 Art. 27c
 
 Contenu de l’autorisation
@@ -745,22 +761,18 @@ des effets juridiques liant les autorités.
 
 2 Le Conseil fédéral veille à ce qu’aucun essai ne concerne plus de 10 % des électeurs au niveau fédéral. Dans le cas des référendums obligatoires où la majorité des
 cantons est aussi requise, il veille par ailleurs à ce qu’il n’y ait pas plus de 20 % des
-électeurs de chaque canton concerné qui soient autorisés à voter par voie électronique; les électeurs suisses de l’étranger ne sont pas pris en compte lors du calcul de
-ce pourcentage.48
-3 Le Conseil fédéral peut autoriser un canton qui a mené au moins cinq essais consé-
+électeurs de chaque canton concerné qui soient autorisés à voter par voie électro-
 
-cutifs sans connaître de panne lors de votations populaires fédérales à recourir au
-vote électronique pendant une durée maximale déterminée, lors de votations populaires fédérales, en limitant ce recours à une partie du territoire, à certaines dates et à
-certains objets à condition que le système ne subisse pas de modification substantielle de nature technique ou organisationnelle.49
-
-47
-48
 49
+50
 
-Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-Introduit par le ch. I de l’O du 21 sept. 2007 (RO 2007 4639). Nouvelle teneur selon le
-ch. I de l'O du 17 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3169).
+51
+
+Introduite par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3200).
+Nouvelle expression selon le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477). Il a été tenu
+compte de cette modification dans tout le présent texte.
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
 
@@ -770,6 +782,13 @@ Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv.
 
 Droits politiques
 
+nique; les électeurs suisses de l’étranger ne sont pas pris en compte lors du calcul de
+ce pourcentage.52
+3 Le Conseil fédéral peut autoriser un canton qui a mené au moins cinq essais consé-
+
+cutifs sans connaître de panne lors de votations populaires fédérales à recourir au
+vote électronique pendant une durée maximale déterminée, lors de votations populaires fédérales, en limitant ce recours à une partie du territoire, à certaines dates et à
+certains objets à condition que le système ne subisse pas de modification substantielle de nature technique ou organisationnelle.53
 Art. 27d
 
 Conditions de l’octroi de l’autorisation
@@ -810,6 +829,12 @@ règles).
 2 Il ne lui accorde l’autorisation de procéder aux essais comprenant un code d’accès,
 
 un droit d’accès ou une signature électronique qu’à condition qu’il ait l’assurance:
+
+52
+53
+
+12
+
 a.
 
 qu’il est impossible à des tiers de capter, de modifier ou de détourner systématiquement des codes d’accès, des droits d’accès ou des signatures électroniques;
@@ -825,6 +850,15 @@ c.
 que les mesures de sécurité prévues excluent tout danger de fraude ciblée et
 systématique.
 
+Introduit par le ch. I de l’O du 21 sept. 2007 (RO 2007 4639). Nouvelle teneur selon le
+ch. I de l’O du 17 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3169).
+Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+
+161.11
+
+Ordonnance
+
 3 Pour obtenir une autorisation du Conseil fédéral, le canton doit en outre démontrer
 
 qu’il dispose de l’infrastructure technique, du personnel et des moyens financiers qui
@@ -833,21 +867,10 @@ lui permettent de mener les essais en question et qu’il a informé ou informer
 Art. 27e
 
 Protection de la formation de l’opinion et du vote contre
-les manipulations 50
+les manipulations 54
 
 1 La manière dont les personnes utilisant le vote électronique sont guidées dans la
 procédure ne doit pas les inciter à voter dans la précipitation ni de manière irréfléchie.
-50
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-
-161.11
-
-Ordonnance
-
 2 Les électeurs doivent, avant de voter, être expressément rendus attentifs au fait
 
 qu’en envoyant leur suffrage par voie électronique ils prennent part valablement à un
@@ -871,14 +894,31 @@ tabilisation d’un document électronique de vote qui aurait été modifié.
 8 Les
 
 électeurs doivent recevoir les indications qui leur permettent de contrôler
-l’authenticité du site Internet et du serveur qu’ils utiliseront pour voter.51
-Art. 27ebis52
+l’authenticité du site Internet et du serveur qu’ils utiliseront pour voter.55
+Art. 27ebis56
 
 Personnes handicapées
 
 La mise en œuvre sur le plan technique doit tenir compte des besoins des électeurs
 handicapés, notamment de la vue, pour autant que cela ne porte atteinte ni à la sécurité ni au secret du vote.
+
+54
+55
+56
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+
+13
+
+161.11
 Art. 27f
+
+Droits politiques
 
 Codage
 
@@ -896,25 +936,10 @@ qu’il ne soit possible à aucun moment d’identifier le vote d’un électeur
 dans l’appareil que l’électeur utilise pour voter. Ils doivent être transmis codés. La
 procédure de transmission doit rendre impossible tout espionnage ou décryptage,
 ciblé ou systématique, des documents électroniques de vote.
-
-51
-52
-
-Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-
-13
-
-161.11
-
-Droits politiques
-
 4 Les données servant au contrôle de la qualité d’électeur ne doivent pas permettre
 
 d’établir l’identité du votant. Elles doivent être de nature à permettre à l’autorité
-compétente de contrôler qu’une personne ne vote qu’une seule fois.53
+compétente de contrôler qu’une personne ne vote qu’une seule fois.57
 5 Les suffrages exprimés ne doivent être décodés qu’au moment du dépouillement;
 
 dans l’intervalle, ils sont stockés sous forme codée dans l’urne électronique.
@@ -946,11 +971,25 @@ en cours ne peut être effectuée sur le serveur des votations et élections ni 
 l’urne électronique.
 2 Les suffrages exprimés doivent être stockés dans l’urne électronique sous forme
 
-anonyme.54 L’ordre dans lequel ils le sont ne doit pas permettre de reconstituer
+anonyme.58 L’ordre dans lequel ils le sont ne doit pas permettre de reconstituer
 l’ordre dans lequel ils sont arrivés.
+57
+58
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+
+161.11
+
+Ordonnance
+
 3 Les instructions fournies doivent indiquer comment le suffrage peut être effacé de
 
-toutes les mémoires de l’appareil utilisé pour voter.55
+toutes les mémoires de l’appareil utilisé pour voter.59
 4 Le suffrage doit disparaître de l’écran de l’appareil que l’électeur a utilisé pour
 
 voter aussitôt qu’il a envoyé son suffrage. Le progiciel utilisé ne doit pas permettre
@@ -961,24 +1000,6 @@ Contrôle de la qualité d’électeur
 
 Le votant doit prouver à l’autorité compétente, avant de voter par voie électronique,
 qu’il a la qualité d’électeur.
-
-53
-54
-55
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 4639).
-
-161.11
-
-Ordonnance
-
 Art. 27j
 
 Un citoyen, un vote
@@ -990,6 +1011,57 @@ Sauvegarde des suffrages électroniques
 
 Des mesures d’ordre technique doivent garantir qu’aucun suffrage ne sera définitivement perdu en cas de panne ou de dérangement du système. Le contrôle du déroulement de la procédure et le décompte des cartes de légitimation et des suffrages ne
 doivent pas être compromis.
+Art. 27kbis60
+
+Dispositions particulières pour les Suisses de l’étranger ayant
+la qualité d’électeur
+
+1 Un
+
+canton pilote peut accorder aux Suisses de l’étranger qui ont la qualité
+d’électeur et dont la commune de vote se trouve dans un canton qui ne participe pas
+aux essais de vote électronique (canton tiers) la possibilité de participer à des votations ou des élections sur son système de vote électronique.
+
+2 Le service compétent du canton tiers transmet au service compétent du canton
+
+pilote les données relatives aux personnes ayant la qualité d’électeur; il transmet les
+données sous forme codée et en les pourvoyant d’une signature électronique.
+3 La signature électronique doit satisfaire aux exigences fixées pour la signature
+
+électronique avancée dans la loi du 19 décembre 2003 sur la signature électronique
+(SCSE)61. La vérification de la signature s’effectue au moyen d’un certificat délivré
+par un fournisseur de services de certification reconnu en vertu de la SCSE.
+4 Le service compétent du canton pilote transmet les résultats du scrutin, sous forme
+
+codée, au canton tiers avant que celui-ci ne ferme les urnes. Le service qui reçoit les
+résultats contrôle l’identité de l’expéditeur et vérifie que les résultats lui sont parvenus sans avoir été modifiés.
+
+59
+60
+61
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 4639).
+Introduit par le ch. I de l’O du 13 janv. 2010, en vigueur depuis le 1er fév. 2010
+(RO 2010 275).
+RS 943.03
+
+15
+
+161.11
+
+Droits politiques
+
+5 Les cantons concernés concluent, avec le concours de la Chancellerie fédérale, une
+
+convention dans laquelle ils règlent notamment les responsabilités, le calendrier et la
+répartition des frais.
+6 Les cantons concernés présentent à la Chancellerie fédérale les mesures prises pour
+
+éviter que des erreurs se produisent en dehors du système de vote électronique, telles
+que la perte ou la publication de données relatives aux cartes de légitimation ou
+encore des erreurs dans la fabrication des cartes de légitimation qui entravent
+l’intervention des autres organismes impliqués dans la procédure de vote.
 Art. 27l
 
 Etat de la technique
@@ -1040,17 +1112,17 @@ sous d’autres formes.
 4 Un registre doit être tenu sur le décompte des suffrages électroniques.
 5 Les résultats ne doivent pas être détaillés à un point tel qu’il soit possible de déter-
 
-miner le contenu du suffrage.56
-56
+miner le contenu du suffrage.62
+62
+
+16
 
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
 
-15
-
 161.11
 
-Droits politiques
+Ordonnance
 
 Art. 27n
 
@@ -1058,7 +1130,7 @@ Recomptage en cas d’irrégularité
 
 En cas d’irrégularité, les votes électroniques fautifs doivent pouvoir être dénombrés
 et le recomptage des suffrages doit être possible.
-Art. 27nbis 57
+Art. 27nbis 63
 
 Plausibilité des résultats électroniques
 
@@ -1080,7 +1152,7 @@ c.
 comparer les suffrages électroniques décomptés avec les fichiers journaux du
 serveur des votations et élections.
 
-Art. 27o58
+Art. 27o64
 
 Suivi scientifique
 
@@ -1102,13 +1174,11 @@ vote, fasse l’objet d’une évaluation et elle assure la cohérence de cette 
 
 données statistiques indiquant le nombre de suffrages électroniques exprimés un jour
 donné.
-Art. 27p59
+Art. 27p65
 
-57
-58
-59
-
-16
+63
+64
+65
 
 Introduit par le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 4639).
@@ -1116,16 +1186,18 @@ Nouvelle teneur selon le ch. I de l’O du 21 sept. 2007, en vigueur depuis le 1
 (RO 2007 4639).
 Abrogé par le ch. I de l’O du 21 sept. 2007, avec effet au 1er janv. 2008 (RO 2007 4639).
 
+17
+
 161.11
 
-Ordonnance
+Droits politiques
 
 Art. 27q
 
 Signature de demandes de référendum ou d’initiatives populaires
 fédérales par voie électronique
 
-1 Le Conseil fédéral autorise les essais60 de signature de demandes de référendum ou
+1 Le Conseil fédéral autorise les essais66 de signature de demandes de référendum ou
 d’initiatives populaires fédérales par voie électronique si le contrôle de la qualité
 d’électeur, le secret du vote et la possibilité d’établir de façon infaillible la volonté
 du signataire sont garantis, et si tout risque de fraude ciblée et systématique est
@@ -1136,7 +1208,7 @@ Section 7
 
 Dispositions finales
 
-Art. 2861
+Art. 2867
 
 Approbation des dispositions d’exécution cantonales
 
@@ -1148,11 +1220,11 @@ l’expiration du délai référendaire ou si la demande de référendum n’a p
 celles qui sont soustraites au référendum doivent lui être remises après leur acceptation par l’autorité cantonale compétente.
 2 Dans les cas non litigieux, elles sont approuvées par la Chancellerie fédérale.
 
-Art. 28a62
+Art. 28a68
 
 Modification du droit en vigueur
 
-L’ordonnance du 25 août 1976 sur les droits politiques des Suisses de l’étranger63 est
+L’ordonnance du 25 août 1976 sur les droits politiques des Suisses de l’étranger69 est
 modifiée comme il suit:
 Art. 4, al. 2
 …
@@ -1162,22 +1234,24 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
-60
-61
-62
-63
-64
-65
+66
+67
+68
+69
+70
+71
+
+18
 
 1.
 
 le règlement du 2 mai 1879 concernant les demandes de votation populaire
-sur les lois et arrêtés fédéraux et de revision de la constitution fédérale64;
+sur les lois et arrêtés fédéraux et de revision de la constitution fédérale70;
 
 2.
 
 l’ordonnance du 8 juillet 1919 pour l’exécution de la loi fédérale concernant
-l’élection du Conseil national65;
+l’élection du Conseil national71;
 
 Nouvelle expression selon le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
@@ -1188,31 +1262,30 @@ Anciennement art. 28.
 [RS 1 165]
 [RS 1 175; RO 1971 912, 1975 901 1297]
 
-17
-
 161.11
+
+Ordonnance
+
 3.
 
 Art. 30
 
-Droits politiques
-
 l’arrêté du Conseil fédéral du 10 décembre 1945 concernant la participation
-des militaires aux votations et élections fédérales, cantonales et communales66.
+des militaires aux votations et élections fédérales, cantonales et communales72.
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1978.
 
-Dispositions finales de la modification du 26 février 199767
+Dispositions finales de la modification du 26 février 199773
 
-66
-67
-
-18
+72
+73
 
 [RS 1 154; RO 1976 1809 art. 16]
 RO 1997 761. Abrogées par le ch. IV 3 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+
+19
 
 Kanton
 Canton
@@ -1225,7 +1298,7 @@ Data ______________ 20 _______
 
 1
 
-19
+21
 
 9
 
@@ -1337,9 +1410,9 @@ Data __________________________
 
 9
 
-20
+22
 
-68
+74
 
 B
 
@@ -1541,7 +1614,7 @@ Domanda sussidiaria risolutiva
 
 (art. 4, al. 1)
 
-Annexe 1b68
+Annexe 1b74
 
 161.11
 
@@ -1557,9 +1630,9 @@ Droits politiques
 
 1
 
-21
+23
 
-69
+75
 
 Total der
 eingegangenen Wahlzettel
@@ -1601,7 +1674,7 @@ Stimmenzähler
 Nom des scrutateurs
 Nomi degli scrutatori
 
-Annexe 269
+Annexe 275
 
 161.11
 
@@ -1625,7 +1698,7 @@ Modulo
 
 Ordonnance
 
-22
+24
 
 1
 
@@ -1793,7 +1866,7 @@ Suffragi in bianco*
 
 *
 
-23
+25
 
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
@@ -1910,7 +1983,7 @@ Suffragi in bianco*
 
 *
 
-24
+26
 
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
@@ -1918,7 +1991,7 @@ Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo 
 
 3
 
-25
+27
 
 …
 
@@ -2032,7 +2105,7 @@ Total/Totale
 
 6
 
-26
+28
 
 7
 
@@ -2151,7 +2224,7 @@ Formular 3 Rückseite / Formule 3 verso / Modulo 3 retro
 ⎟⎟⎟
 Übertrag/à reporter/da riportare ⎟ ⎟ ⎟
 
-27
+29
 
 …
 
@@ -2816,7 +2889,7 @@ Total/Totale ⎟ ⎟ ⎟
 
 5
 
-28
+30
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -3349,7 +3422,7 @@ Formular 3a Rückseite / Formule 3a verso / Modulo 3a retro
 ⎟⎟⎟⎟
 Überrtrag/à reporter/da riportare ⎟ ⎟ ⎟ ⎟
 
-29
+31
 
 …
 
@@ -3858,7 +3931,7 @@ IV
 
 V
 
-30
+32
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
@@ -4284,7 +4357,7 @@ Nombre des bulletins de vote sans dénomination de parti
 Numero delle schede senza intestazione
 _____________ (88)
 
-31
+33
 
 Droits politiques
 
@@ -4405,7 +4478,7 @@ Avvertenza: Il totale dei suffragi personali, dei suffragi di complemento e dei 
 in bianco diviso per il numero dei deputati da eleggere nel circondario, dev’essere uguale al
 numero delle schede valide.
 
-32
+34
 
 161.11
 
@@ -4424,7 +4497,7 @@ Der Vorstand des Gemeindewahlbüros:
 Pour le bureau électoral communal:
 Per l’ufficio elettorale comunale:
 
-33
+35
 
 161.11
 
@@ -4480,7 +4553,7 @@ Zahl der gültigen Wahlzettel
 Nombre des bulletins valables
 Numero delle schede valide
 
-34
+36
 
 Total/Totale .........................................
 
@@ -4566,7 +4639,7 @@ Formular 5 Seite 2 / Formule 5 page 2 / Modulo 5 pagina 2
 
 161.11
 
-35
+37
 
 XXVI: ............................ ............................................ .............................................. .............................................. .............................................
 XXVII: ............................ ............................................ .............................................. .............................................. .............................................
@@ -4620,7 +4693,7 @@ Ordonnance
 161.11
 Formular 5 Seite 3 / Formule 5 page 3 / Modulo 5 pagina 3
 
-36
+38
 
 Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
@@ -4695,7 +4768,7 @@ Droits politiques
 ...............................
 ...............................
 
-37
+39
 
 Stimmenzahl
 Nombre des suffrages
@@ -4825,7 +4898,7 @@ I
 ...............................
 ...............................
 
-38
+40
 
 161.11
 
@@ -4994,7 +5067,7 @@ Droits politiques
 :
 :
 
-39
+41
 
 161.11
 
@@ -5162,7 +5235,7 @@ Ordonnance
 :
 :
 
-40
+42
 
 161.11
 
@@ -5265,7 +5338,7 @@ Droits politiques
 
 161.11
 
-41
+43
 
 Verteilungszahl/Quotient provisoire/Quoziente provvisorio
 Anmerkung: Die Gesamtstimmenzahl der Listengruppe wird durch die um 1 vermehrte Zahl der von der Listengruppe erworbenen Sitze geteilt. Die nächsthöhere
@@ -5326,7 +5399,7 @@ Ordonnance
 ...............................
 ...............................
 
-42
+44
 
 161.11
 
@@ -5585,7 +5658,7 @@ suffragi
 ...........................
 ...........................
 
-43
+45
 
 161.11
 
@@ -5659,7 +5732,7 @@ Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
 
-44
+46
 
 mit ............................
 avec ............................
@@ -5841,7 +5914,7 @@ suffragi
 ...........................
 ...........................
 
-45
+47
 
 161.11
 
@@ -5968,7 +6041,7 @@ Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
 Certificano l’esattezza del presente processo verbale
 
-46
+48
 
 Der Vorstand des kantonalesn Wahlbüros:
 Pour le bureau électoral cantonal:
@@ -6027,13 +6100,13 @@ Contrôle
 Controllo
 (lasciare in bianco)
 
-Annexe 3a70
+Annexe 3a76
 
 161.11
 
-47
+49
 
-70
+76
 
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423). Mise à jour selon le II de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200, 2003 234).
@@ -6089,7 +6162,7 @@ Kanton/Canton/Cantone
 
 Ordonnance
 
-48
+50
 
 *
 
@@ -6194,7 +6267,7 @@ Anzahl Nationalratssitze
 Nombre de sièges au Conseil national
 Numero dei seggi
 
-Annexe 3b71
+Annexe 3b77
 
 Gesamterneuerungswahl des Nationalrates vom
 Renouvellement intégral du Conseil national du
@@ -6253,68 +6326,211 @@ lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazi
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
 
-71
+77
 
 Introduite par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
-49
+51
 
-(art. 25 al. 1)
-Modèle
-
-Annexe 472
+Annexe 4a78
+(art. 25, al. 1bis, let. a)
 
 161.11
 
-Name/Nom/Cognome
+Name/
+Nom/
+Cognome
 
-Vorname/Prénom(s)/Nome
+Vorname/
+Prénom(s)/
+Nome
 
-Strasse/Rue/Via
+Strasse/
+Rue/
+Via
 
-Nr./No/N.
+Nr./
+No /
+N.
 
-PLZ/NPA/NPA
+PLZ/
+NPA/
+NPA
 
-Wohnort/Localité/Domicilio
+Wohnort/
+Localité/
+Domicilio
+
+Unterschrift/
+Signature/
+Firma
+
+Datum/
+Date/
+Data
+
+52
+
+78
+
+Anciennement annexe 4. Introduite par le ch. II de l’O du 26 fév. 1997 (RO 1997 761). Nouvelle teneur selon le ch. II de l’O du 13 janv. 2010,
+en vigueur depuis le 1er fév. 2010 (RO 2010 275).
+
+Mit den Originalunterschriften versehen bis spätestens am ………….. zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
+A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
+Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
+
+1
+2
+…
+27
+
+Nr./
+No /
+N.
+
+Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel 68
+Absatz 1 Buchstaben c und e sowie 73 und 74 des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR 161.1), dass sie die eidgenössische
+Volksinitiative «…» hiermit rechtsgültig, unwiderruflich und vorbehaltlos zurückziehen:
+Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils constituent
+la majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. c et e, 73 et 74 de la loi
+fédérale du 17 décembre 1976 sur les droits politiques (RS 161.1), retirer de manière irrévocable, comme le droit les y autorise et sans condition aucune l’initiative
+populaire fédérale «…»:
+I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …). Costituiscono la maggioranza assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera c ed e nonché 73 e 74 della legge federale sui
+diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza riserve l’iniziativa popolare federale «…»:
+
+Erklärung des unbedingten Rückzugs/Déclaration de retrait inconditionnel/Dichiarazione di ritiro incondizionato
+
+Formular/Formule/Modulo
+Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…»
+
+Droits politiques
+
+Annexe 4b79
+(art. 25, al. 1bis, let. b)
+
+161.11
+
+79
+
+Anciennement annexe 4. Introduite par le ch. II de l’O du 26 fév. 1997 (RO 1997 761). Nouvelle teneur selon le ch. II de l’O du 13 janv. 2010,
+en vigueur depuis le 1er fév. 2010 (RO 2010 275).
+
+53
+
+Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und haben davon Kenntnis genommen, dass die eidgenössischen Räte als indirekten Gegenvorschlag zur genannten Volksinitiative das
+Bundesgesetz vom … über … verabschiedet haben (vgl. BBl …). Sie erklären gestützt auf die Artikel 68 Absatz 1 Buchstaben c und e sowie 73 und 73a des Bundesgesetzes vom 17. Dezember 1976 über die politischen Rechte (SR 161.1) mit ihrer Unterschrift, dass sie die eidgenössische Volksinitiative «…» rechtsgültig,
+unwiderruflich und ohne jeden weiteren Vorbehalt wie folgt zurückziehen:
+Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils ont pris acte
+du fait que l’Assemblée fédérale a adopté la loi fédérale du … sur … (cf. FF …) au titre de contre-projet indirect à ladite initiative. Par leur signature, ils déclarent,
+en application des art. 68, al. 1, let. c et e, 73 et 73a de la loi fédérale du 17 décembre 1976 sur les droits politiques (RS 161.1), retirer de manière irrévocable,
+comme le droit les y autorise et sans autre condition l’initiative populaire fédérale «…», comme indiqué ci-après:
+I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …) e hanno preso atto del fatto
+che le Camere federali hanno adottato, quale controprogetto indiretto all’iniziativa, la legge federale del … … (cfr. FF …). In virtù degli articoli 68 capoverso 1
+lettera c ed e nonché 73 e 73a della legge federale sui diritti politici (RS 161.1), dichiarano di ritirare validamente, definitivamente e senza ulteriori riserve
+l’iniziativa popolare federale «…», come indicato qui di seguito:
+
+Erklärung/Déclaration/Dichiarazione
+a. des bedingten Rückzugs zugunsten des indirekten Gegenvorschlags gemäss dem Bundesgesetz vom … über …/de retrait conditionnel en faveur du
+contre-projet indirect élaboré sous la forme de la loi fédérale du … sur …/di ritiro condizionato a favore del controprogetto indiretto secondo la legge
+federale del … …; oder/ou/o
+b. des unbedingten Rückzugs/de retrait inconditionnel/di ritiro incondizionato
+
+Formular/Formule/Modulo
+Eidgenössische Volksinitiative «…»/Initiative populaire fédérale «…»/Iniziativa popolare federale «…».
+
+Ordonnance
+
+Vorname/
+Prénom(s)/
+Nome
+
+Strasse/
+Rue/
+Via
+
+Nr./
+No /
+N.
+
+PLZ/
+NPA/
+NPA
+
+Wohnort/
+Localité/
+Domicilio
+
+Datum/
+Date/
+Data
+Für unbedingten
+Rückzug*
+En faveur du
+retrait inconditionnel*
+Favorevole al
+ritiro incondizionato*
+
+den unbedingten
+Rückzug/
+au retrait inconditionnel
+il ritiro incondizionato
+
+den bedingten Rückzug
+zugunsten des indirekten
+Gegenvorschlags
+au retrait conditionnel en faveur
+du contre-projet indirect
+il ritiro condizionato a favore
+del controprogetto indiretto
+
+Für Rückzug,
+Falls sowohl die Erklärung des bedingten als auch die
+sofern der indirekte Erklärung des unbedingten Rückzugs die Mehrheit des
+Gegenvorschlag in Initiativkomitees finden, ziehe ich vor (Zutreffendes
+Kraft tritt*
+ankreuzen so X):
+En faveur du retrait, Si tant la déclaration de retrait conditionnel que la
+à la condition que déclaration de retrait inconditionnel sont soutenues
+le contre-projet
+par la majorité des membres du comité d’initiative,
+indirect entre en
+je donne la préférence (cocher ce qui convient):
+vigueur*
+Qualora la maggioranza del comitato d’iniziativa
+Favorevole al ritiro, dovesse esprimersi a favore di entrambe le forme di
+a condizione che
+ritiro, opto per (apporre una crocetta nella casella
+entri in vigore
+corrispondente):
+il controprogetto
+ACHTUNG: NUR 1 FELD ANKREUZEN!
+indiretto*
+ATTENTION: NE COCHER QU’UNE SEULE
+CASE!
+ATTENZIONE: QUI POTETE APPORRE UNA
+SOLA CROCETTA!
 
 Unterschrift/Signature/Firma
 
-Datum/Date/Data
+161.11
 
-50
+54
 
-72
-
-Introduite par le ch. II de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
-
-Mit den Originalunterschriften versehen bis spätestens am .............. (Datum des Poststempels) zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische
-Rechte, 3003 Bern.
-A renvoyer, muni des signatures, d’ici au ............ (le timbre postal faisant foi) à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
-Da rispedire con le firme originali, al più tardi entro il ............ (data del timbro postale), a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
-
-27
-
-…
-
-3
-
-2
+Mit den Originalunterschriften versehen bis spätestens am ………….. zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
+A renvoyer, muni des signatures, d’ici au ………… à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
+Da rispedire con le firme originali, al più tardi entro il ………… a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
+* Es ist zulässig, an dieser Stelle sowohl für den unbedingten Rückzug als auch für den bedingten Rückzug zu optieren./Il est possible d’opter à la fois pour l’une et
+pour l’autre de ces colonnes./Qui è possibile optare per entrambe le forme di ritiro.
 
 1
+2
+…
+27
 
-Nr./No/N.
-
-Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «…» (vgl. BBl …) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel 68 Absatz
-1 Buchstabe e und 73 des Bundesgesetzes über die politischen Rechte (SR 161.1), dass sie die eidgenössische Volksinitiative «…» hiermit rechtsgültig und unwiderruflich zurückziehen:
-Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «…» (cf. FF …). Ils constituent
-la majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. e, et 73 de la loi fédérale
-sur les droits politiques (RS 161.1), retirer de manière irrévocable et comme le droit les y autorise l’initiative populaire fédérale «…»:
-I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «…» (cfr. FF …). Costituiscono la maggioranza assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera e nonché 73 della legge federale sui diritti politici
-(RS 161.1), dichiarano di ritirare validamente e definitivamente l’iniziativa popolare federale «…»:
-
-Eidgenössische Volksinitiative/Initiative populaire fédérale/Iniziativa popolare federale
-«...»
-Rückzugserklärung/Déclaration de retrait/Dichiarazione di ritiro
+Nr./ Name/
+No/ Nom/
+N.
+Cognome
 
 Droits politiques
