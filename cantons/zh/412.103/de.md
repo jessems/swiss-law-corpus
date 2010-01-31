@@ -3,18 +3,18 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2008-08-18"
-source: "https://www.lexfind.ch/tolv/132365/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/132367/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "pdf"
 ---
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
 Verordnung
-über die sonderpädagogischen Massnahmen
+über die sonderpädagogischen Massnahmen (VSM)6
 (vom 11. Juli 2007)1
 Der Regierungsrat beschliesst:
 
@@ -28,8 +28,7 @@ abweichenden Bestimmungen gelten.
 gisches Bedürfnis, wenn ihre schulische Förderung in der Regelklasse pädagogische
 Bedürfnisse
 allein nicht erbracht werden kann.
-2 Besondere pädagogische Bedürfnisse entstehen vor allem auf
-Grund ausgeprägter Begabung, von Leistungsschwäche, des Erlernens
+2 Besondere pädagogische Bedürfnisse entstehen vor allem aufgrund ausgeprägter Begabung, von Leistungsschwäche, des Erlernens
 von Deutsch als Zweitsprache, auffälliger Verhaltensweisen oder von
 Behinderungen.
 § 3. Inwieweit eine Schülerin oder ein Schüler mit einem beson- Schulung in der
@@ -45,13 +44,13 @@ ausgeprägter Begabung auf eigene Kosten über die im 2. Abschnitt ausgeprägter
 dieser Verordnung genannten Massnahmen hinausgehende Angebote Begabung
 zur Verfügung stellen.
 
-1. 10. 08 - 62
+1. 4. 10 - 68
 
 1
 
 412.103
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 2. Abschnitt: Die einzelnen Massnahmen
 A. Integrative Förderung
@@ -94,7 +93,7 @@ bedarf der Bewilligung durch die Bildungsdirektion.
 
 2
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
@@ -121,21 +120,21 @@ Regelklasse. Er findet in der Regel in Gruppen statt.
 2 Auf der Kindergartenstufe wird er in den Kindergartenbetrieb a. Allgemeines
 integriert.
 § 13. Der Aufnahmeunterricht dauert drei Jahre und wird auf- b. Dauer
-geteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen auf Grund von Sprachstandserhebungen zulässig.
+geteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen aufgrund von Sprachstandserhebungen zulässig.
 § 14. 1 Die Gemeinden bieten Aufnahmeunterricht in insgesamt c. Angebot
 folgendem Umfang an:
 a. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Kindergartenstufe,
 b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primarund der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
-1. 10. 08 - 62
+1. 4. 10 - 68
 
 3
 
 412.103
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-2 Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt auf Grund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den
+2 Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt aufgrund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den
 Schulen, die Schulleitung den Klassen und Gruppen zu.
 3 Die Gemeinden können das Angebot erhöhen, um zu gewährleisten, dass einzelne Schülerinnen und Schüler im Anfangsunterricht
 mindestens eine Lektion pro Tag sowie im Kindergarten und im Aufbauunterricht mindestens zwei Lektionen pro Woche besuchen.
@@ -175,7 +174,7 @@ Förderbedarf führen.
 
 4
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
@@ -208,19 +207,19 @@ c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung
 stehen,
 d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 3 Im Übrigen finden die §§ 69–71 der Volksschulverordnung4 Anwendung.
-§ 22. 1 Die integrierte Sonderschulung findet mindestens teil- Integrierte
+§ 22. 1 Die integrierte Sonderschulung findet mindestens teilweise Integrierte
 Sonderschulung
-weise in einer Regelklasse statt.
+in einer Regelklasse statt.
 2 Die Schülerinnen oder Schüler werden administrativ einer Sonderschule zugeteilt. Diese trifft in Zusammenarbeit mit der Regelschule die notwendigen sonder- oder sozial-pädagogischen Massnahmen.
 Sie sorgt insbesondere dafür, dass die erforderliche Tagesstruktur eingerichtet wird.
-1. 10. 08 - 62
+1. 4. 10 - 68
 
 5
 
 412.103
 Einzelunterricht
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 § 23. 1 In Ausnahmefällen erhalten Schülerinnen und Schüler, die
 nicht in einer Gruppe unterrichtet werden können, Einzelunterricht.
@@ -247,8 +246,8 @@ c. Unklarheiten bestehen.
 2 Die Abklärung wird in der Regel beim zuständigen schulpsychologischen Dienst durchgeführt. Dieser kann weitere Unterlagen beiziehen.
 3 Er veranlasst eine Abklärung durch Fachleute, wenn besondere,
 vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
-4 Die abklärende Fachperson verfasst einen Bericht mit einer
-Empfehlung über Art und Umfang einer allfälligen Massnahme.
+4 Der schulpsychologische Dienst verfasst einen Bericht mit einer
+Empfehlung über Art und Umfang einer allfälligen Massnahme.6
 5 Steht eine stationäre Massnahme zur Diskussion, sind in der
 Regel die Organe der Jugendfürsorge einzubeziehen.
 6 Die Bildungsdirektion bezeichnet Fachleute für die Abklärungen
@@ -263,7 +262,7 @@ Die Abklärung darf nicht mehr als zwei Jahre zurückliegen. Mit der
 Zustimmung durch die Schulleitung wird der Vorschlag zur Entscheidung.
 6
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
 412.103
 
@@ -279,8 +278,7 @@ erst vorgenommen, nachdem die Schülerin oder der Schüler während
 mindestens vier Monaten in einer parallel geführten Regelklasse oder,
 wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde
 unterrichtet wurde.
-2 Von der Beobachtungszeit kann abgesehen werden, wenn auf
-Grund der konkreten Umstände die notwendige schulische Förderung
+2 Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung
 offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen
 nicht zumutbar ist.
 § 28. 1 Jede sonderpädagogische Massnahme wird in dem Zeit- Überprüfung
@@ -297,29 +295,51 @@ Weiterführung der Massnahme entschieden. Das Verfahren richtet
 sich nach den §§ 24–26.
 
 4. Abschnitt: Ausbildungsanforderungen
-§ 29. 1 Die Tätigkeit als Lehrperson an Einschulungs- und Klein- Ausbildung
-klassen, als Förderlehrperson und als Lehrperson in der Sonderschulung setzt neben einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannten Hochschulabschluss
-in Schulischer Heilpädagogik ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson voraus.
+§ 29.6 1 Lehrpersonen an Einschulungs- und Kleinklassen, Förder- Ausbildung
+lehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein
+von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit
+Vertiefungsrichtung Schulische Heilpädagogik.
 
-1. 10. 08 - 62
+1. 4. 10 - 68
 
 7
 
 412.103
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
 
-2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen überdies einen zertifizierten Lehrgang
-in Deutsch als Zweitsprache.
+2 Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
+a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
+b. einen Abschluss eines zertifizierten Lehrganges in Deutsch als
+Zweitsprache für die Volksschule.
 3 Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
-4 Die Bildungsdirektion kann im Einzelfall andere gleichwertige
-Ausbildungen oder die Berufserfahrung als genügende Ausbildung anerkennen.
+4 Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die
+Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
+5 Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination
+mit Berufserfahrung als genügende Ausbildung anerkennen.
+6 Das Volksschulamt kann im Einzelfall einer Person die Zulassung
+zu einer Unterrichtstätigkeit in einem Teilbereich erteilen, sofern sie
+die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann mit Auflagen und Bedingungen verbunden werden.
+7 Das Volksschulamt kann einer Person eine befristete Zulassung
+zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
+a. abgeschlossene Grundausbildung und
+b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
+8 Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum
+ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In
+begründeten Fällen kann die Frist verlängert werden.
 
 5. Abschnitt: Schlussbestimmung
 Inkrafttreten
 
 § 30. 1 Diese Verordnung tritt auf Beginn des Schuljahres 2008/09
 (18. August 2008) in Kraft.
+
+8
+
+Verordnung über die sonderpädagogischen Massnahmen (VSM)
+
+412.103
+
 2 Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum
 VSG vom 28. Juni 20063 gelten die Bestimmungen dieser Verordnung
 a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09,
@@ -336,6 +356,10 @@ LS 412.100.
 3 LS 412.100.2.
 4 LS 412.101.
 5 LS 412.31. Heute: Lehrpersonalgesetz.
+6 Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In
+Kraft seit 1. Februar 2010.
 2
 
-8
+1. 4. 10 - 68
+
+9
