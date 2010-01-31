@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/128253/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/128268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -170,12 +170,15 @@ Forme
 consultation aura lieu par voie de conférence et non par écrit. La consultation fait l'objet d'un procèsverbal.
 3 Le dépôt d'un avis écrit reste possible dans les cas de consultation par voie de conférence.
 
-Art. 11
+Art. 11 [Teneur du 2. 12. 2009]
 Evaluation
-1 La Direction compétente ou la Chancellerie d'Etat dépouille les avis et met le projet au net.
-2 Le rapport soumis au Conseil-exécutif présente sous une forme appropriée le résultat de la procédure
+1 La Direction compétente ou la Chancellerie d’Etat dépouille les avis et met le projet au net. Les avis des
 
-de consultation et indique les points principaux sur lesquels le projet est contesté.
+Directions et de la Chancellerie d’Etat sont dépouillés séparément.
+2 Le rapport présente sous une forme appropriée le résultat de la procédure de consultation et indique les
+
+points principaux sur lesquels le projet est contesté. Les avis des Directions et de la Chancellerie d’Etat ne
+sont pas mentionnés.
 2.1.3 Information du public
 Art. 12
 Publication
@@ -223,13 +226,14 @@ Principe de la publicité
 1 Les documents soumis à la consultation, les avis émis, les procès-verbaux des consultations menées
 
 par voie de conférence et les rapports d’évaluation sont accessibles au public. [Teneur du 17. 5. 2006]
+
 2 Il incombe à la Chancellerie d’Etat de publier les documents soumis à la consultation dès l’adoption de
 
 l’arrêté du Conseil-exécutif sur l’ouverture de la procédure de consultation. [Teneur du 17. 5. 2006]
 3 Les Directions ou la Chancellerie d’Etat décident de la publication éventuelle des avis émis, des procès-
 
-verbaux des consultations menées par voie de conférence et des rapports d’évaluation. [Introduit le 17. 5.
-2006]
+verbaux des consultations menées par voie de conférence et des rapports d’évaluation. Les avis des
+Directions et de la Chancellerie d’Etat sont confidentiels. [Teneur du 2. 12. 2009]
 4 Lorsqu'il s'agit d'un projet de grande envergure, l'Office de la communication [Teneur du 2. 7. 2008]
 
 diffuse une information sur les résultats de la consultation. [Ancien alinéa 2]
@@ -313,6 +317,7 @@ peuvent également déposer un avis par écrit.
 Art. 17b [Introduit le 17. 5. 2006]
 Traitement des avis
 1 Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
+
 2 Le dépôt d’un avis ne confère pas le droit de recevoir une réponse ni d’être consulté une seconde fois.
 
 2.1.5 Frais
@@ -380,7 +385,6 @@ Forme
 2 Elle peut se dérouler sur support papier ou par voie électronique concernant les actes législatifs.
 
 Art. 24
-
 Délai
 1 Le délai de réponse est d’au moins trois semaines. Il est prolongé dans une mesure appropriée lorsqu’il
 
@@ -396,10 +400,15 @@ b
 lorsque les Directions et la Chancellerie d'Etat ont déjà été consultées durant la procédure
 préliminaire.
 
-Art. 25
+Art. 25 [Teneur du 2. 12. 2009]
 Résultat
-Le rapport soumis au Conseil-exécutif présente le résultat de la procédure de corapport. Il indique les
-modifications apportées au projet suite au corapport ainsi que les opinions divergentes.
+La lettre au Conseil-exécutif concernant l’inscription du projet à l’ordre du jour présente le résultat de la
+procédure de corapport. Elle indique les modifications apportées au projet suite au corapport ainsi que les
+opinions divergentes.
+Art. 25a [Introduit le 2. 12. 2009]
+Confidentialité
+Les avis des membres du Conseil-exécutif, des Directions et de la Chancellerie d’Etat dans la procédure
+de corapport ainsi que les informations sur le résultat de la procédure de corapport sont confidentiels.
 4. Projets de la Confédération
 Art. 26
 1 Sous réserve des droits de participation de la population et du Grand Conseil, le Conseil-exécutif est
@@ -416,7 +425,7 @@ l’Assemblée fédérale, aux professionnels des médias accrédités et, sur d
 Art. 26a [Introduit le 17. 5. 2006]
 Les documents produits dans le cadre d’une procédure de consultation ou de corapport doivent être
 archivés sur support papier conformément aux dispositions de l’ordonnance du 24 juin 1992 sur les
-Archives de l’Etat de Berne [RSB 421.21] .
+Archives de l’Etat de Berne [Abrogée par O du 4. 11. 2009 sur l'archivage (OArch); RSB 108.111] .
 5. Dispositions finales
 Art. 27
 Modification d'un acte législatif
@@ -429,14 +438,15 @@ Art. 29
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 1996.
 Berne, 26 juin 1996
+
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
+
 Annexe à l'ordonnance sur les procédures de consultation et de corapport [Abrogée le 17. 5. 2006]
 Appendice
 26.6.1996 O
 ROB 96–49; en vigueur dès le 1. 8. 1996
-
 Modifications
 17.5.2006 O
 ROB 06–63; en vigueur dès le 1. 8. 2006
@@ -447,3 +457,5 @@ CHA); en vigueur dès le 1. 8. 2008
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 25.2.2009 O
 ROB 09–29; en vigueur dès le 1. 5. 2009
+2.12.2009 O
+ROB 10–1; en vigueur dès le 1. 2. 2010
