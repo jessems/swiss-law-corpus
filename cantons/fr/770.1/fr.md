@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/27512/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/27513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "pdf"
 ---
@@ -92,15 +92,34 @@ labellisation définis par le règlement d’exécution.
 
 2
 
-Energie – L
-
 770.1
 
+Energie – L
+
+4 Pour tous leurs nouveaux bâtiments construits à compter de l'entrée en
+
+vigueur de la présente disposition, l'Etat et les communes utilisent des
+moyens de production de chaleur destinée au chauffage et à l'eau chaude
+sanitaire neutres du point de vue des émissions de CO2.
+5 Si le recours à une production de chaleur neutre en CO
+2 n'est
+techniquement, économiquement ou écologiquement pas possible, une
+compensation équivalente doit être effectuée prioritairement par
+l'assainissement de la production de chaleur d'un bâtiment existant
+consommant une énergie fossile ou par des mesures visant à réduire
+d'autant les besoins de chaleur sur un ou des bâtiments existants.
+6 Pour leurs propres besoins en électricité, les bâtiments de l'Etat et des
+communes sont progressivement alimentés par les entreprises
+d'approvisionnement en électricité au moyen de courant vert labellisé
+« Naturemade star », ou équivalent, produit dans le canton.
 CHAPITRE 2
 Politique et planification énergétiques
 Art. 6
+
 Politique énergétique cantonale
+
 1 Le Conseil d’Etat définit la politique énergétique cantonale ; il en fixe les
+
 priorités et les exigences en tenant compte de la politique fédérale en la
 matière.
 2 Elle est réexaminée périodiquement et adaptée si nécessaire.
@@ -119,6 +138,13 @@ Plan communal des énergies
 1 Sur la base du plan sectoriel de l’énergie, chaque commune établit, dans
 un délai de sept ans à compter de l’entrée en vigueur de la présente loi, un
 plan communal des énergies, soumis à l’approbation de la Direction
+
+3
+
+Energie – L
+
+770.1
+
 chargée de l’aménagement du territoire et des constructions 1),
 conformément à la législation spéciale en la matière.
 2 Lors de l’élaboration des plans des énergies, les communes délimitent les
@@ -134,11 +160,6 @@ c) secteurs sans spécification.
 entendu les fournisseurs ou les distributeurs concernés.
 5 Les plans communaux des énergies font l’objet d’un examen périodique
 et sont adaptés si besoin est.
-3
-
-770.1
-
-Energie – L
 1) Actuellement :
 
 Direction de l’aménagement, de l’environnement et des
@@ -165,7 +186,15 @@ gratuitement la pose des conduites dans leur terrain.
 4 Les bâtiments neufs couvrent l’essentiel de leurs besoins de chaleur par
 le réseau de chaleur dès leur occupation. Le raccordement des bâtiments
 existants reste facultatif.
-5 L’énergie du réseau de chaleur doit assurer le chauffage de base du
+
+4
+
+770.1
+
+Energie – L
+5
+
+L’énergie du réseau de chaleur doit assurer le chauffage de base du
 bâtiment nouvellement raccordé.
 6 Celui qui couvre une partie notable de ses besoins au moyen de sources
 d’énergies renouvelables ne peut être obligé de se raccorder au réseau de
@@ -183,20 +212,16 @@ priorités en matière de politique énergétique.
 nécessaires.
 3 Les collaborateurs du Service et les personnes mandatées par lui sont
 tenus d’observer les règles découlant du secret de fonction et de la
-
-4
-
-770.1
-
-Energie – L
-
 protection des données ; le secret de fabrication et le secret d’affaires sont
 garantis dans tous les cas.
 CHAPITRE 3
 Utilisation rationnelle et économe de l’énergie
 Art. 11
+
 Principes
+
 1 Dans le but d’utiliser l’énergie de manière aussi économe et rationnelle
+
 que possible, des mesures doivent être prises, notamment dans les secteurs
 énumérés dans le présent chapitre, en se fondant sur l’état de la technique.
 2 Le Conseil d’Etat précise l’état de la technique.
@@ -215,9 +240,15 @@ l’accumulation thermique et de la perméabilité de l’air.
 2 Le Conseil d’Etat fixe les exigences relatives à l’isolation thermique des
 bâtiments, notamment la méthode de calcul à appliquer et les valeurs
 admissibles de demande d’énergie thermique.
+5
+
+770.1
+
+Energie – L
+
 Art. 13
 Chauffage et eau chaude
-Les installations de chauffage et de préparation d’eau chaude sont
+1 Les installations de chauffage et de préparation d’eau chaude sont
 conçues, montées et exploitées de manière à assurer une consommation
 d’énergie aussi limitée que possible et à éviter les nuisances.
 2 Les installations de combustion doivent faire l’objet de contrôles
@@ -225,28 +256,17 @@ périodiques, conformément à la législation sur la protection de
 l’environnement.
 3 Le Conseil d’Etat peut édicter des dispositions sur le chauffage en plein
 air.
-1
-
 Art. 14
 Décompte individuel des frais de chauffage et d’eau chaude
 Le décompte individuel des frais de chauffage et d’eau chaude est
 obligatoire pour les bâtiments neufs, au sens de la présente loi.
-
-1
-
-5
-
-770.1
-
-Energie – L
-
 2 Sont considérés comme neufs les bâtiments mis au bénéfice d’un permis
-
 de construire après l’entrée en vigueur de la présente loi.
 3 Le Conseil d’Etat fixe les conditions particulières d’exploitation ; il arrête
-
 notamment les possibilités de dérogation pour les bâtiments neufs à faible
 consommation d’énergie.
+1
+
 Art. 15
 
 Chauffage électrique
@@ -272,7 +292,15 @@ b) l’installation répond à un besoin.
 3 Le besoin est établi notamment lorsque la destination d’un bâtiment ou de
 certaines de ses parties, leur emplacement ou leur protection contre les
 nuisances rendent de telles installations nécessaires.
-4 Le Conseil d’Etat édicte les prescriptions d’exécution et fixe les
+
+6
+
+770.1
+
+Energie – L
+4
+
+Le Conseil d’Etat édicte les prescriptions d’exécution et fixe les
 conditions particulières d’exploitation, telle l’installation d’un dispositif de
 récupération de chaleur.
 Art. 17
@@ -286,13 +314,6 @@ d’extraction mécaniques de l’air, de ventilation et de climatisation, doive
 être valorisés.
 2 Le Service peut octroyer une dérogation si celle-ci se justifie sur les plans
 économique et énergétique.
-
-6
-
-770.1
-
-Energie – L
-
 Art. 18
 Piscines
 Lors de la construction, du renouvellement ou de la transformation
@@ -303,7 +324,7 @@ CHAPITRE 4
 Production d’électricité
 Art. 19
 Procédure d’autorisation
-1 La construction ou la transformation d’une installation productrice
+La construction ou la transformation d’une installation productrice
 d’électricité alimentée aux combustibles fossiles est soumise à autorisation
 du Service.
 2 L’autorisation ne peut être accordée que dans les cas suivants :
@@ -311,6 +332,8 @@ a) la preuve est apportée par le requérant que la majorité des rejets de
 chaleur est utilisée ;
 b) il s’agit d’une installation de secours ;
 c) l’installation n’est pas raccordée au réseau électrique.
+1
+
 Art. 20
 
 Conditions de raccordement des producteurs indépendants
@@ -322,7 +345,14 @@ l’énergie.
 2 Le Service est compétent pour réduire le tarif de reprise, dans des cas
 isolés, s’il y a disproportion manifeste entre son taux et les coûts de
 production.
+7
+
+770.1
+
+Energie – L
+
 3 Il est chargé, en cas de litige, de fixer les conditions de raccordement des
+
 producteurs d’électricité indépendants.
 CHAPITRE 5
 Mesures d’encouragement et aides financières
@@ -334,13 +364,6 @@ Informations et conseils
 
 a) dispenser, au public et aux autorités, informations et conseils
 concernant l’énergie et son utilisation rationnelle et économe ;
-
-7
-
-770.1
-
-Energie – L
-
 b) sensibiliser les consommateurs à la nécessité d’économiser l’énergie et
 à l’emploi des énergies renouvelables ;
 c) coordonner les activités exercées dans ce domaine.
@@ -370,7 +393,15 @@ b) d’augmenter l’efficacité énergétique ;
 c) de récupérer les rejets de chaleur ;
 d) d’utiliser des énergies renouvelables ;
 e) de réduire la pollution due à l’énergie.
-3 En fonction des objectifs et des priorités de la politique énergétique
+
+8
+
+770.1
+
+Energie – L
+3
+
+En fonction des objectifs et des priorités de la politique énergétique
 cantonale, le Conseil d’Etat définit quels sont les domaines à promouvoir
 et fixe les conditions techniques ainsi que le taux de la subvention.
 4 Le Service est chargé de l’application des mesures.
@@ -381,18 +412,11 @@ d’utilisation rationnelle de l’énergie, de diversification des énergies et
 recours aux énergies renouvelables.
 2 Il peut également soutenir des projets pilotes et de démonstration, des
 expérimentations, des analyses et des essais dans le terrain.
-1
-
-8
-
-770.1
-
-Energie – L
-
 3 Dans la mesure du possible, il s’assure la collaboration de l’Université,
-
 de la Haute Ecole fribourgeoise de technique et de gestion, des écoles
 professionnelles ainsi que des associations professionnelles.
+1
+
 CHAPITRE 6
 Organisation et exécution
 Art. 25
@@ -423,7 +447,15 @@ Commissions communales de l’énergie
 
 peut être rattachée à une commission existante ou en constituer un
 élargissement.
+
+9
+
+770.1
+
+Energie – L
+
 2 Des commissions régionales, remplaçant les commissions de plusieurs
+
 communes, peuvent être instituées par les communes concernées.
 Art. 28
 
@@ -438,17 +470,14 @@ du territoire et les constructions.
 avertissement préalable, exécuter les contrôles d’application de la présente
 loi et, à cet effet, visiter les constructions et les installations ; il peut au
 besoin requérir l’intervention de la commune et dénoncer le cas au préfet.
-9
-
-Energie – L
-
-770.1
-
 Ces contrôles sont financés par la perception d’émoluments, pour autant
 qu’un défaut ait été constaté.
 Art. 29
+
 Sanctions
+
 1 Toute infraction à la présente loi et aux dispositions s’y rapportant (en
+
 particulier les articles 12 à 19) est passible d’une amende pouvant aller
 jusqu’à 50 000 francs, prononcée conformément au code de procédure
 pénale.
@@ -470,6 +499,12 @@ Art. 32
 Droit transitoire
 La présente loi n’est pas applicable aux projets de construction dont la
 procédure est en cours au moment de son entrée en vigueur.
+10
+
+Energie – L
+
+770.1
+
 Art. 33
 Modification
 La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
@@ -478,13 +513,6 @@ La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
 Art. 34
 Abrogation
 La loi du 11 mai 1984 sur l’énergie (RSF 770.1) est abrogée.
-
-10
-
-Energie – L
-
-770.1
-
 Art. 35
 Exécution et entrée en vigueur
 Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
