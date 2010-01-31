@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20081015-it-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,14 +13,14 @@ format: "pdf"
 Ordinanza
 concernente il trapianto di organi, tessuti e cellule umani
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 15 ottobre 2008)
+del 16 marzo 2007 (Stato 1° febbraio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
 14 capoverso 4, 15, 24 capoverso 2, 25 capoverso 4, 26, 29 capoverso 2,
 30 capoverso 3, 31 capoversi 2 e 3, 36 capoverso 3, 42, 50 capoverso 2, 54,
 59 capoverso 6 e 60 capoverso 1 della legge dell’8 ottobre 20041 sui trapianti
-(Legge sui trapianti),
+(legge sui trapianti),
 ordina:
 
 Capitolo primo: Oggetto, campo d’applicazione e definizioni
@@ -142,11 +142,11 @@ d.
 
 altre persone prossime alla persona deceduta.
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 Art. 4
+
+810.211
 
 Assenza di un consenso o di un rifiuto documentati
 
@@ -311,9 +311,9 @@ opzioni terapeutiche per il ricevente.
 fini della decisione.
 4
 
-810.211
+Ordinanza sui trapianti
 
-O sui trapianti
+810.211
 
 4 Essi devono documentare lo svolgimento dell’informazione e conservare i docu-
 
@@ -339,9 +339,9 @@ Copertura assicurativa
 1 Chi preleva organi, tessuti o cellule da una persona vivente deve accertarsi che la
 
 stessa abbia concluso un contratto di assicurazione in virtù della legge federale del
-2 aprile 19083 sul contratto d’assicurazione, a copertura, durante almeno 12 mesi dal
-prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo periodo
-in conseguenza del prelievo.
+2 aprile 19083 sul contratto d’assicurazione, a copertura, durante almeno dodici mesi
+dal prelievo, dei rischi di morte e invalidità che potrebbero insorgere in questo
+periodo in conseguenza del prelievo.
 2 In caso di morte la prestazione assicurativa ammonta a 250 000 franchi. Ne hanno
 
 diritto i superstiti.
@@ -451,9 +451,9 @@ a un trapianto autogeno deve annunciarlo all’Ufficio federale della sanità pu
 Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 
-810.211
+Ordinanza sui trapianti
 
-O sui trapianti
+810.211
 
 Sezione 3: Obbligo d’autorizzazione e condizioni d’autorizzazione
 Art. 16
@@ -591,9 +591,9 @@ importanti conoscenze riguardanti gli effetti e gli effetti secondari della tera
 Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4461).
 
-810.211
+Ordinanza sui trapianti
 
-O sui trapianti
+810.211
 
 e.
 
@@ -740,11 +740,11 @@ degli agenti terapeutici si applicano nei confronti dell’UFSP.
 
 RS 812.214.2
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 Art. 27
+
+810.211
 
 Direttive della Buona prassi clinica
 
@@ -867,9 +867,9 @@ l’esecuzione di ispezioni ai Cantoni o a terzi.
 
 12
 
-810.211
+Ordinanza sui trapianti
 
-O sui trapianti
+810.211
 
 2 L’UFSP
 
@@ -1019,13 +1019,13 @@ cliniche e precliniche;
 
 RS 814.912
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 b.
 
 Art. 38
+
+810.211
 
 i documenti e i moduli concernenti l’informazione e il consenso della donna
 donatrice o della coppia interessata.
@@ -1169,11 +1169,11 @@ c.
 
 accertamento della morte;
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 d.
+
+810.211
 
 informazione e assistenza di congiunti prossimi, incluso l’ottenimento del
 consenso;
@@ -1327,9 +1327,9 @@ le caratteristiche dei tessuti.
 
 RS 235.11
 
-810.211
+Ordinanza sui trapianti
 
-O sui trapianti
+810.211
 
 Capitolo 9: Disposizioni finali
 Art. 53
@@ -1357,7 +1357,7 @@ Disposizioni transitorie
 dell’entrata in vigore della presente ordinanza, possono essere proseguite fino alla
 seguente modifica essenziale del protocollo delle sperimentazioni o fino alla scadenza dell’autorizzazione, ma al più tardi fino al 1° luglio 2012, secondo le disposizioni
 dell’ordinanza del 26 giugno 199614 concernente il controllo degli espianti.
-2 ...15
+2 …15
 
 Art. 56a16
 
@@ -1388,34 +1388,37 @@ Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008
 
 Medicina e dignità umana
 
-Allegato 1
-(art. 7, 27, 29 cpv. 1 lett. a, 51 cpv. 3)
+Allegato 117
+(art. 7, 27, 29 cpv. 1 lett. a e 51 cpv. 3)
 
 Direttive
 1.
 
 Direttive medico-etiche dell’Accademia svizzera delle scienze mediche
 concernenti l’accertamento della morte nel contesto del trapianto di organi,
-nella versione del 24 maggio 200517.
+nella versione del 24 maggio 200518.
 
 2.
 
 Direttive della Buona prassi clinica della Conferenza internazionale di
-armonizzazione, nella versione del 10 giugno 199618 (Direttive ICH).
+armonizzazione, nella versione del 10 giugno 199619 (Direttive ICH).
 
 3.
 
 Direttive della World Marrow Donor Association nella versione del
-15 dicembre 200519.
+1° novembre 200820.
 
 17
-
 18
 
 19
 
 20
 
+20
+
+Aggiornato dal n. I cpv. 1 dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
+(RU 2010 373).
 Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio federale
 della sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto presso
 l’Accademia svizzera delle scienze mediche, Petersplatz 13, 4051 Basilea o richiamato
@@ -1423,23 +1426,23 @@ dal sito Internet www.samw.ch (Rubrica Etica / Direttive).
 Il testo delle Direttive può essere ottenuto dietro fattura oppure visionato a titolo gratuito
 presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o
 richiamato dal sito Internet www.bag.admin.ch/transplantation/.
-Il testo delle Direttive può essere ottenuto dietro fattura oppure visionato a titolo gratuito
-presso l’Ufficio federale della sanità pubblica, 3003 Berna o richiamato dal sito Internet
-www.bag.admin.ch/transplantation/.
+Il testo delle Direttive può essere ottenuto dietro fattura o visionato gratuitamente presso
+l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamato
+dal sito Internet www.bag.admin.ch/transplantation/.
 
-O sui trapianti
+Ordinanza sui trapianti
 
 810.211
-Allegato 2
-(art. 13, 14 cpv. 1 e 2, 16 lett. d, 17 lett. b, 18 lett. b, 34 lett. b)
+Allegato 221
+(art. 13, 14 cpv. 1 e 2, 16 lett. d, 17 lett. b, 18 lett. b e 34 lett. b)
 
 Norme internazionali concernenti la sicurezza e la garanzia
 della qualità nell’impiego di organi, tessuti e cellule
 La guida del Consiglio d’Europa concernente la sicurezza e la garanzia della qualità
-di organi, tessuti e cellule nella versione di gennaio 200720 è applicabile come
-segue:
+di organi, tessuti e cellule nella versione del 200922 è applicabile come segue:
 
-20
+21
+22
 
 1.
 
@@ -1453,10 +1456,11 @@ al periodo che si estende dal prelievo di organi fino al momento immediatamente 
 
 al prelievo, alla preparazione e alla conservazione di tessuti e cellule, eccettuate le cellule staminali del sangue, le disposizioni del capitolo 5 (eccettuato il n. 7) e del capitolo 6;
 
+Aggiornato dal n. I cpv. 1 dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
+(RU 2010 373).
 La guida («Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules,
-3e édition») può essere visionata gratuitamente presso l’Ufficio federale della sanità
-pubblica, Divisione biomedicina, 3003 Berna. Essa può essere ottenuta dietro fattura nelle
-lingue francese o inglese.
+3e édition et addendum 2009») può essere ottenuta dietro fattura o visionata gratuitamente in lingua francese o inglese presso l’Ufficio federale della sanità pubblica,
+Divisione biomedicina, 3003 Berna.
 
 21
 
@@ -1464,55 +1468,57 @@ lingue francese o inglese.
 
 Medicina e dignità umana
 
-Allegato 321
+Allegato 323
 (art. 14 cpv. 2)
 
 Norme internazionali della Buona prassi di fabbricazione
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice;
 GMP) sono applicabili le seguenti disposizioni:
 
-21
-22
-
 23
-
 24
+
+25
+
+26
 
 22
 
 1.
 
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200322, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
+Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200324, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
 
 2.
 
 Guida per la Buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione europea (EudraLex,
-volume 4)23;
+volume 4)25;
 
 3.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197024 per il riconoscimento reciproco delle ispezioni
-concernenti la fabbricazione dei prodotti farmaceutici, nella versione del settembre 2007.
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197026 per il riconoscimento reciproco delle ispezioni
+concernenti la fabbricazione dei prodotti farmaceutici, nella versione del
+gennaio 2009.
 
-Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
+Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
+dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
 GUCE n. L 262 del 14.10.2003, pag. 22. Il testo della direttiva può essere ottenuto dietro
 fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, visionato
 gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
-La guida «Rules Governing Medicinal Products in the European Union, Volume 4:
+La guida («Rules Governing Medicinal Products in the European Union, Volume 4:
 Medicinal Products for Human and Veterinary Use – Good Manufacturing Practices
-(2006)» può essere ottenuta dietro fattura presso l’Ufficio federale della sanità pubblica,
-Divisione biomedicina, 3003 Berna, visionata gratuitamente o richiamata sul sito Internet
-www.bag.admin.ch/transplantation/.
+(2009)») può essere ottenuta dietro fattura o visionata gratuitamente presso l’Ufficio
+federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamata dal sito
+Internet www.bag.admin.ch/transplantation/.
 RS 0.812.101. Il testo di questi principi e di queste direttrici può essere ottenuto dietro
-fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna,
-visionato gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
+fattura o visionato gratuitamente presso l’Ufficio federale della sanità pubblica,
+Divisione biomedicina, 3003 Berna o richiamato dal sito Internet
+www.bag.admin.ch/transplantation/.
 
-O sui trapianti
+Ordinanza sui trapianti
 
 810.211
-Allegato 425
+Allegato 427
 (art. 14 cpv. 3)
 
 Norme internazionali concernenti l’utilizzazione
@@ -1520,31 +1526,31 @@ di cellule staminali del sangue
 Quali norme per l’impiego di cellule staminali del sangue sono applicabili le
 seguenti disposizioni:
 
-25
-26
-
 27
+28
+
+29
 
 1.
 
-norme concernenti il prelievo, la preparazione e il trapianto di cellule staminali ematopoietiche, terza versione del 19 febbraio 200726;
+norme internazionali concernenti il prelievo, la preparazione e il trapianto di
+cellule staminali ematopoietiche, quarta versione dell’ottobre 200828;
 
 2.
 
 norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
 conservazione, la selezione e la consegna di sangue del cordone ombelicale,
-terza versione del dicembre 200627.
+nella versione del dicembre 200829.
 
-Nuovo testo giusta il n. II cpv. 2 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
+Nuovo testo giusta il n. I cpv. 2 dell'O del DFI del 12 gen. 2010, in vigore dal
+1° feb. 2010 (RU 2010 373).
 Il testo dei «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» può essere ottenuto dietro fattura presso
-l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna, visionato
-gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
+Collection, Processing, and Administration» può essere ottenuto dietro fattura o visionato
+gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione biomedicina,
+3003 Berna o richiamato dal sito Internet www.bag.admin.ch/transplantation/.
 Il testo dei «NetCord FACT International Standards for Cord Blood Collection,
-Processing, Testing, Banking, Selection and Release » può essere ottenuto dietro fattura
-presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna,
-visionato gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
+Processing, Testing, Banking, Selection and Release» può essere ottenuto dietro fattura o
+visionato gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamato dal sito Internet www.bag.admin.ch/transplantation/.
 
 23
 
@@ -1552,7 +1558,7 @@ visionato gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transpla
 
 Medicina e dignità umana
 
-Allegato 528
+Allegato 530
 (art. 14 cpv. 3, 23 cpv. 2)
 
 Valutazione dell’idoneità alla donazione, esclusione dalla
@@ -1591,14 +1597,14 @@ un’esclusione:
 2. nel caso di donatori di cornea che soffrono di affezioni maligne,
 purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
 
-28
+30
 
 24
 
-Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4461).
+Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
+dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
 
-O sui trapianti
+Ordinanza sui trapianti
 
 810.211
 
@@ -1639,8 +1645,7 @@ a. gli anticorpi contro l’HIV 1 e l’HIV 2 per i donatori di organi, tessuti 
 cellule;
 abis. l’antigene p24 dell’HIV 1 per i donatori di tessuti o cellule, ad
 eccezione delle isole di Langerhans trapiantate direttamente;
-b. il genoma virale HIV 1 e HIV 2 mediante una tecnica appropriata di
-amplificazione degli acidi nucleici per i donatori viventi di organi;
+b. il genoma virale HIV 1 mediante una tecnica appropriata di amplificazione degli acidi nucleici per i donatori viventi di organi;
 c. l’antigene di superficie dell’HBV (HBsAg) e gli anticorpi anti-HBc per
 i donatori di organi, tessuti o cellule;
 d. gli anticorpi contro l’HCV per i donatori di organi, tessuti o cellule;
@@ -1697,7 +1702,7 @@ secondo test non esclude il trapianto.
 5.2.2
 
 Si può rinunciare al secondo test di cui al numero 5.2.1 se:
-a. i virus HIV 1 e HIV 2 nonché HBV e HCV sono stati determinati, oltre
+a. i genomi virali HIV 1 nonché HBV e HCV sono stati determinati, oltre
 che dai test sierologici, anche mediante una tecnica appropriata di
 amplificazione degli acidi nucleici; o
 b. è applicato un procedimento per eliminare o inattivare gli agenti patogeni, convalidato per i virus in questione.
@@ -1747,12 +1752,12 @@ di superficie del virus dell’HBV (HBsAg);
 
 26
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 b.
 c.
+
+810.211
 
 il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc; o
 il donatore è risultato positivo al test per il rilevamento di anticorpi antiHBc e per il rilevamento degli antigeni di superficie dell’HBV
@@ -1869,14 +1874,14 @@ b. reparto cure intense;
 
 28
 
-810.211
-
-O sui trapianti
+Ordinanza sui trapianti
 
 c.
 d.
 e.
 f.
+
+810.211
 
 sale operatorie;
 coordinamento dei trapianti;
@@ -1903,13 +1908,13 @@ Allegato 7
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza del 17 ottobre 200129 sull’autorizzazione dei medicamenti
+1. Ordinanza del 17 ottobre 200131 sull’autorizzazione dei medicamenti
 Art. 1
 …
 Art. 48a
 …
 
-2. Ordinanza del 17 ottobre 200130 sui medicamenti
+2. Ordinanza del 17 ottobre 200132 sui medicamenti
 Art. 1 cpv. 1bis e 1ter
 …
 Art. 44d
@@ -1919,13 +1924,13 @@ Art. 19 rubrica
 Art. 19a
 …
 
-3. Ordinanza del 17 ottobre 200131 sulla pubblicità dei medicamenti
+3. Ordinanza del 17 ottobre 200133 sulla pubblicità dei medicamenti
 Art. 1 rubrica e cpv. 1bis
 …
 
-29
-30
 31
+32
+33
 
 30
 
@@ -1933,16 +1938,16 @@ RS 812.212.1. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 812.212.21. Le modifiche qui appresso sono inserite nell’O menzionata.
 RS 812.212.5. La modifica qui appresso é inserita nell’O menzionata.
 
-O sui trapianti
+Ordinanza sui trapianti
 
 810.211
 
-4. Ordinanza del 17 ottobre 200132 sulle sperimentazioni cliniche con
+4. Ordinanza del 17 ottobre 200134 sulle sperimentazioni cliniche con
 agenti terapeutici
 Art. 2 cpv. 1bis
 …
 
-32
+34
 
 RS 812.214.2. La modifica qui appresso é inserita nell’O menzionata.
 

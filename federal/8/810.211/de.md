@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20081015-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Organen, Geweben und Zellen
 810.211
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 15. Oktober 2008)
+vom 16. März 2007 (Stand am 1. Februar 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
@@ -85,16 +85,13 @@ Begriffe
 Im Sinne dieser Verordnung gelten als:
 a.
 
-Umgang: jede Tätigkeit mit Organen, Geweben oder Zellen, namentlich
-deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und
+Umgang: jede Tätigkeit mit Organen, Geweben oder Zellen, namentlich deren Entnahme, Testung, Aufbereitung, Ein- und Ausfuhr, Lagerung und
 Transplantation;
 
 b.
 
 Aufbereitung: jede Tätigkeit mit Organen, Geweben oder Zellen, die dazu
-dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in
-ihren physiologischen Eigenschaften oder in ihren Funktionen verändert
-werden; als Aufbereitung gilt namentlich auch die Kultivierung;
+dient, sie für eine spätere Transplantation bereitzustellen, ohne dass sie in ihren physiologischen Eigenschaften oder in ihren Funktionen verändert werden; als Aufbereitung gilt namentlich auch die Kultivierung;
 
 c.
 
@@ -279,9 +276,8 @@ Spenders;
 
 d.
 
-die voraussichtliche Dauer des Spitalaufenthalts und das Ausmass der
-Arbeitsunfähigkeit oder anderer Einschränkungen für die Spenderin oder
-den Spender;
+die voraussichtliche Dauer des Spitalaufenthalts und das Ausmass der Arbeitsunfähigkeit oder anderer Einschränkungen für die Spenderin oder den
+Spender;
 
 e.
 
@@ -294,8 +290,7 @@ die Pflicht des Transplantationszentrums, die Nachverfolgung des Gesundheitszust
 
 g.
 
-den Versicherungsschutz nach Artikel 11 und den Aufwandersatz nach
-Artikel 12;
+den Versicherungsschutz nach Artikel 11 und den Aufwandersatz nach Artikel 12;
 
 h.
 
@@ -303,8 +298,7 @@ die Grundzüge der Datenbearbeitung;
 
 i.
 
-das Recht, die Spende ohne Angabe von Gründen abzulehnen oder die
-erteilte Zustimmung formlos zu widerrufen;
+das Recht, die Spende ohne Angabe von Gründen abzulehnen oder die erteilte Zustimmung formlos zu widerrufen;
 
 j.
 
@@ -573,9 +567,8 @@ weisungsbefugt ist und die Verantwortung für die Qualität trägt;
 
 b.
 
-die Qualität und die biologische Sicherheit der gentechnisch veränderten
-Organe, Gewebe oder Zellen gegenüber der Patientin oder dem Patienten
-sowie für Mensch, Tier und Umwelt gewährleistet sind;
+die Qualität und die biologische Sicherheit der gentechnisch veränderten Organe, Gewebe oder Zellen gegenüber der Patientin oder dem Patienten sowie
+für Mensch, Tier und Umwelt gewährleistet sind;
 
 c.
 
@@ -614,8 +607,7 @@ sechs und nach zwölf Monaten, danach jährlich;
 
 c.
 
-die Überlebensrate der Organe nach einem, nach sechs und nach zwölf
-Monaten, danach jährlich;
+die Überlebensrate der Organe nach einem, nach sechs und nach zwölf Monaten, danach jährlich;
 
 d.
 
@@ -630,9 +622,7 @@ und das Zeitintervall ihres Auftretens nach der Transplantation;
 
 f.
 
-alle weiteren Daten, welche die Transplantationszentren im Rahmen von
-nationalen und internationalen Studien oder Registern erheben, sowie die
-dazugehörigen Auswertungen.9
+alle weiteren Daten, welche die Transplantationszentren im Rahmen von nationalen und internationalen Studien oder Registern erheben, sowie die dazugehörigen Auswertungen.9
 
 3 Das Eidgenössische Departement des Innern kann:
 
@@ -642,8 +632,7 @@ Kriterien für die Aufzeichnung und Auswertung der Transplantationsergebnisse fe
 
 b.
 
-vorschreiben, dass die Transplantationszentren dem BAG weitere Daten
-zustellen müssen, wenn diese für die Beurteilung der Qualität der Transplantationen erforderlich sind.
+vorschreiben, dass die Transplantationszentren dem BAG weitere Daten zustellen müssen, wenn diese für die Beurteilung der Qualität der Transplantationen erforderlich sind.
 
 4 Stellt ein Transplantationszentrum ein Transplantationsprogramm vorübergehend
 
@@ -804,8 +793,7 @@ Medizin und Menschenwürde
 
 a.
 
-die Dokumentation nach der Leitlinie der Guten Klinischen Praxis (Anhang
-1 Ziff. 2);
+die Dokumentation nach der Leitlinie der Guten Klinischen Praxis (Anhang 1 Ziff. 2);
 
 b.
 
@@ -847,9 +835,8 @@ weisungsbefugt ist und die Verantwortung für die Qualität trägt;
 
 b.
 
-die Qualität und die biologische Sicherheit der gentechnisch veränderten
-Organe, Gewebe oder Zellen gegenüber der Versuchsperson sowie für
-Mensch, Tier und Umwelt gewährleistet sind;
+die Qualität und die biologische Sicherheit der gentechnisch veränderten Organe, Gewebe oder Zellen gegenüber der Versuchsperson sowie für Mensch,
+Tier und Umwelt gewährleistet sind;
 
 c.
 
@@ -888,8 +875,7 @@ sich auf die Sicherheit der Versuchspersonen auswirken können;
 
 b.
 
-die anderen von der Ethikkommission beurteilten Daten und Dokumente
-beeinflussen.
+die anderen von der Ethikkommission beurteilten Daten und Dokumente beeinflussen.
 
 4 Das BAG prüft die Änderungen nach Absatz 2 innerhalb von 30 Tagen nach Ein-
 
@@ -1225,15 +1211,17 @@ e.
 
 Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
 
-f.
-
-Meldung von Organtransplantationen an die Nationale Zuteilungsstelle;
 17
 
 810.211
-g.
 
 Medizin und Menschenwürde
+
+f.
+
+Meldung von Organtransplantationen an die Nationale Zuteilungsstelle;
+
+g.
 
 Information von Gewebe- und Zellbanken über Spenderinnen und Spender.
 
@@ -1406,7 +1394,7 @@ vor Inkrafttreten dieser Verordnung begonnen wurden, dürfen bis zur nächsten
 wesentlichen Änderung des Versuchsplans oder bis zum Ablauf der Bewilligung,
 längstens aber bis zum 1. Juli 2012, nach den Bestimmungen der Verordnung vom
 26. Juni 199615 über die Kontrolle von Transplantaten weitergeführt werden.
-2 ...16
+2 …16
 
 Art. 56a17
 
@@ -1438,25 +1426,27 @@ Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 Transplantationsverordnung
 
 810.211
-Anhang 1
-(Art. 7, 27, 29 Abs. 1 Bst. a, 51 Abs. 3)
+Anhang 118
+(Art. 7, 27, 29 Abs. 1 Bst. a und 51 Abs. 3)
 
 Richtlinien
 1.
 
-Medizinisch-ethische Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung vom 24. Mai 200518.
+Medizinisch-ethische Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung vom 24. Mai 200519.
 
 2.
 
-Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199619 (ICH-Leitlinie).
+Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 10. Juni 199620 (ICH-Leitlinie).
 
 3.
 
 Richtlinien der World Marrow Donor Association in der Fassung vom
-15. Dezember 200520.
+1. November 200821.
 
 18
 
+Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit
+1. Febr. 2010 (AS 2010 373).
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern, kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
 Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel, bezogen oder unter der
@@ -1465,8 +1455,7 @@ Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin
 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der
 Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der
-Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
 19
 
@@ -1474,20 +1463,22 @@ Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
 21
 
+21
+
 810.211
 
 Medizin und Menschenwürde
 
-Anhang 2
-(Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b, 34 Bst. b)
+Anhang 222
+(Art. 13, 14 Abs. 1 und 2, 16 Bst. d, 17 Bst. b, 18 Bst. b und 34 Bst. b)
 
 Internationale Regeln zur Sicherheit und Qualitätssicherung
 beim Umgang mit Organen, Geweben und Zellen
 Der Ratgeber des Europarates über die Sicherheit und die Qualitätssicherung von
-Organen, Geweben und Zellen in der Fassung vom Januar 200721 ist wie folgt
-anwendbar:
+Organen, Geweben und Zellen in der Fassung von 200923 ist wie folgt anwendbar:
 
-21
+22
+23
 
 22
 
@@ -1505,57 +1496,52 @@ Bestimmungen des 4. Kapitels;
 auf die Entnahme, Aufbereitung und Lagerung von Geweben und Zellen,
 mit Ausnahme von Blut-Stammzellen, die Bestimmungen des 5. (mit Ausnahme von Ziff. 7) und des 6. Kapitels.
 
+Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit
+1. Febr. 2010 (AS 2010 373).
 Der Text des Ratgebers («Guide sur la sécurité et l’assurance de qualité des organes,
-tissus et cellules», 3e édition) kann beim Bundesamt für Gesundheit, Abteilung
-Biomedizin, 3003 Bern, kostenlos eingesehen und gegen Verrechnung in französischer
-oder englischer Sprache bezogen werden.
+tissus et cellules», 3e édition et addendum 2009) kann beim Bundesamt für Gesundheit,
+Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen oder gegen Verrechnung in französischer oder englischer Sprache bezogen werden.
 
 Transplantationsverordnung
 
 810.211
-Anhang 322
+Anhang 324
 (Art. 14 Abs. 2)
 
 Internationale Regeln der Guten Herstellungspraxis
 Als Regeln der Guten Herstellungspraxis (Good Manufacturing Practice; GMP) sind
 folgende Bestimmungen anwendbar:
 
-22
-23
-
 24
-
 25
+
+26
+
+27
 
 1.
 
-Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200323 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für
-Humanarzneimittel und für zur Anwendung beim Menschen bestimmte
-Prüfpräparate.
+Richtlinie 2003/94/EG der Kommission vom 8. Oktober 200325 zur Festlegung der Grundsätze und Leitlinien der Guten Herstellungspraxis für Humanarzneimittel und für zur Anwendung beim Menschen bestimmte Prüfpräparate.
 
 2.
 
-Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)24.
+Leitfaden für die Gute Herstellungspraxis, Humanarzneimittel und Tierarzneimittel der Europäischen Kommission (EudraLex, Band 4)26.
 
 3.
 
-Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197025 zur gegenseitigen Anerkennung von
-Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der
-Fassung vom September 2007.
+Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen vom 8. Oktober 197027 zur gegenseitigen Anerkennung von Inspektionen betreffend die Herstellung pharmazeutischer Produkte in der Fassung vom Januar 2009.
 
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
+Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
 ABl. L 262 vom 14.10.2003, S. 22. Der Text der Richtlinie kann beim Bundesamt für
 Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
 eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/
 abgerufen werden.
 Der Text des Leitfadens «Rules Governing Medicinal Products in the European Union,
 Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
-Practices (2006)» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
+Practices (2009)» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
+SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
 werden.
 
 23
@@ -1564,48 +1550,45 @@ werden.
 
 Medizin und Menschenwürde
 
-Anhang 426
+Anhang 428
 (Art. 14 Abs. 3)
 
 Internationale Regeln für den Umgang mit Blut-Stammzellen
 Als Regeln für den Umgang mit Blut-Stammzellen sind folgende Bestimmungen
 anwendbar:
 
-26
-27
-
 28
+29
+
+30
 
 24
 
 1.
 
 Internationale Normen für die Entnahme, Aufbereitung und Transplantation
-von hämatopoietischen Stammzellen, Dritte Version in der Fassung vom
-19. Februar 200727.
+von hämatopoietischen Stammzellen, Vierte Version in der Fassung vom
+Oktober 200829.
 
 2.
 
 Internationale Normen für die Entnahme, Aufbereitung, Testung, Lagerung,
-Auswahl und Abgabe von Nabelschnurblut, Dritte Version in der Fassung
-vom Dezember 200628.
+Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
+200830.
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
-Der Text der«FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» kann beim Bundesamt für Gesundheit,
+Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
+1. Febr. 2010 (AS 2010 373).
+Der Text der «FACT-JACIE International Standards for Cellular Therapy Product
+Collection, Processing, and Administration» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder
+unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+Der Text der «NetCord FACT International Standards for Cord Blood Collection, Processing, Testing, Banking, Selection, and Release» kann beim Bundesamt für Gesundheit,
 Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen
 oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-Der Text der «NetCord FACT International Standards for Cord Blood Collection,
-Processing, Testing, Banking, Selection, and Release» kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
-werden.
 
 Transplantationsverordnung
 
 810.211
-Anhang 529
+Anhang 531
 (Art. 14 Abs. 3, 23 Abs. 2)
 
 Beurteilung der Spendetauglichkeit, Ausschluss von der Spende,
@@ -1630,8 +1613,7 @@ sind, oder von Anzeichen einer Prionenerkrankung.
 
 Ausschluss von der Spende
 Von der Spende auszuschliessen sind Personen:
-a. mit schweren systemischen Infektionen, die nicht behandelbar oder
-unbekannten Ursprungs sind;
+a. mit schweren systemischen Infektionen, die nicht behandelbar oder unbekannten Ursprungs sind;
 b. mit einer Prionenerkrankung, dem Risiko für eine solche Erkrankung,
 dem Verdacht auf eine Infektion mit dem Tollwutvirus oder mit einer
 anderen degenerativen Erkrankung des zentralen Nervensystems unbekannten Ursprungs;
@@ -1643,10 +1625,10 @@ bei Personen:
 mit Ausnahme von Personen mit Retinoblastom, hämatologischen
 Neoplasien oder malignen Tumoren des Augenhintergrunds.
 
-29
+31
 
-Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4461).
+Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
+Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
 
 25
 
@@ -1692,14 +1674,11 @@ a. Antikörper gegen HIV 1 und HIV 2 bei Spenderinnen oder Spendern
 von Organen, Geweben oder Zellen;
 abis. das HIV 1-Antigen p24 bei Spenderinnen und Spendern von Geweben
 oder Zellen, mit Ausnahme der direkt transplantierten Inseln;
-b. das HIV 1- und HIV 2-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Lebendspenderinnen und -spendern von
-Organen;
-c. das Oberflächenantigen des HBV (HBsAg) und die Antikörper antiHBc bei Spenderinnen oder Spendern von Organen, Geweben oder
-Zellen;
+b. das HIV 1-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Lebendspenderinnen und -spendern von Organen;
+c. das Oberflächenantigen des HBV (HBsAg) und die Antikörper antiHBc bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
 d. Antikörper gegen das HCV bei Spenderinnen oder Spendern von Organen, Geweben oder Zellen;
 e. das HCV-Virusgenom mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik bei Spenderinnen oder Spendern von Geweben und
-Zellen, mit Ausnahme der direkt transplantierten Inseln, sowie bei
-Lebendspenderinnen und -spendern von Organen.
+Zellen, mit Ausnahme der direkt transplantierten Inseln, sowie bei Lebendspenderinnen und -spendern von Organen.
 
 4.3
 
@@ -1736,8 +1715,7 @@ unmittelbar vor oder nach der Entnahme der Gewebe oder Zellen zu entnehmen.
 5.2
 
 Bei lebenden Personen sind die Proben zur Durchführung der Tests zum
-Zeitpunkt der Entnahme der Gewebe oder Zellen, höchstens aber sieben
-Tage vorher oder nachher zu entnehmen.
+Zeitpunkt der Entnahme der Gewebe oder Zellen, höchstens aber sieben Tage vorher oder nachher zu entnehmen.
 
 5.2.1
 
@@ -1747,8 +1725,8 @@ Ergebnis des Tests der zweiten Probe die Transplantation nicht ausschliesst.
 5.2.2
 
 Auf einen zweiten Test nach Ziffer 5.2.1 kann verzichtet werden, wenn:
-a. zusätzlich zu den serologischen Tests das HIV 1- und HIV 2- sowie das
-HBV- und HCV-Virusgenom mit einer geeigneten NukleinsäurenAmplifikationstechnik bestimmt worden sind; oder
+a. zusätzlich zu den serologischen Tests das HIV 1- sowie das HBV- und
+HCV-Virusgenom mit einer geeigneten Nukleinsäuren-Amplifikationstechnik bestimmt worden sind; oder
 b. ein Verfahren zur Entfernung oder Inaktivierung von Krankheitserregern zur Anwendung kommt, das für die betreffenden Viren validiert
 ist.
 
@@ -1760,9 +1738,8 @@ Vorgehen bei reaktivem Testergebnis auf HIV, HBV und HCV
 
 Allgemein
 Ein Testergebnis gilt als reaktiv, wenn nach dem Stand von Wissenschaft
-und Technik auf das Vorhandensein einer Infektion beziehungsweise von
-Infektionsparametern geschlossen werden kann. Dies kann bedingen, dass
-verschiedene Tests kombiniert werden oder einzelne Testergebnisse wiederholt reaktiv sein müssen.
+und Technik auf das Vorhandensein einer Infektion beziehungsweise von Infektionsparametern geschlossen werden kann. Dies kann bedingen, dass verschiedene Tests kombiniert werden oder einzelne Testergebnisse wiederholt
+reaktiv sein müssen.
 
 6.1.1
 
@@ -1780,8 +1757,7 @@ Vorgehen bei reaktivem Testergebnis bei Organen und Inseln
 
 6.2.1
 
-Ist das Testergebnis reaktiv auf HIV, so dürfen Organe und Inseln transplantiert werden, wenn auch bei der empfangenden Person das Testergebnis
-reaktiv auf HIV ist.
+Ist das Testergebnis reaktiv auf HIV, so dürfen Organe und Inseln transplantiert werden, wenn auch bei der empfangenden Person das Testergebnis reaktiv auf HIV ist.
 
 6.2.2
 
@@ -1810,13 +1786,11 @@ c.
 6.2.3
 
 Ist das Testergebnis reaktiv auf HCV, so dürfen Organe und Inseln transplantiert werden, wenn:
-a. bei der verstorbenen spendenden Person der Test auf die Antikörper
-anti-HCV positiv ist und bei der empfangenden Person der Test auf die
+a. bei der verstorbenen spendenden Person der Test auf die Antikörper anti-HCV positiv ist und bei der empfangenden Person der Test auf die
 Antikörper anti-HCV positiv oder negativ ist und bei ihr HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist;
 b. bei der Lebendspenderin oder dem Lebendspender und bei der empfangenden Person der Test auf die Antikörper anti-HCV positiv oder negativ ist und bei beiden HCV-Ribonukleinsäure mittels einer geeigneten
 Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist;
-c. bei der Lebendspenderin oder dem Lebendspender der Test auf die
-Antikörper anti-HCV positiv ist, bei ihr oder ihm keine HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist und bei der empfangenden Person:
+c. bei der Lebendspenderin oder dem Lebendspender der Test auf die Antikörper anti-HCV positiv ist, bei ihr oder ihm keine HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist und bei der empfangenden Person:
 1. der Test auf die Antikörper anti-HCV positiv ist, oder
 2. der Test auf die Antikörper anti-HCV negativ ist und HCV-Ribonukleinsäure mittels einer geeigneten Nukleinsäuren-Amplifikationstechnik nachgewiesen worden ist.
 
@@ -1841,9 +1815,7 @@ Gewebe oder Zellen vorbehältlich Ziffer 6.3.4 nicht transplantiert werden.
 6.3.4
 
 Ist das Testergebnis negativ auf das Oberflächenantigen des HBV (HBsAg)
-und positiv auf die Antikörper anti-HBc, so dürfen andere Gewebe oder
-Zellen transplantiert werden, wenn gewährleistet werden kann, dass eine
-HBV-Infektion der Spenderin oder des Spenders ausgeschlossen ist.
+und positiv auf die Antikörper anti-HBc, so dürfen andere Gewebe oder Zellen transplantiert werden, wenn gewährleistet werden kann, dass eine HBVInfektion der Spenderin oder des Spenders ausgeschlossen ist.
 
 6.3.5
 
@@ -1937,13 +1909,13 @@ Anhang 7
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200130
+1. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200132
 Art. 1
 …
 Art. 48a
 …
 
-2. Arzneimittelverordnung vom 17. Oktober 200131
+2. Arzneimittelverordnung vom 17. Oktober 200133
 Art. 1 Abs. 1bis und 1ter
 …
 Art. 44d
@@ -1953,13 +1925,13 @@ Art. 19 Sachüberschrift
 Art. 19a
 …
 
-3. Arzneimittel-Werbeverordnung vom 17. Oktober 200132
+3. Arzneimittel-Werbeverordnung vom 17. Oktober 200134
 Art. 1 Sachüberschrift und Abs. 1bis
 …
 
-30
-31
 32
+33
+34
 
 SR 812.212.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 812.212.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
@@ -1971,12 +1943,12 @@ SR 812.212.5. Die hiernach aufgeführten Änd. sind eingefügt in der genannten 
 
 Medizin und Menschenwürde
 
-4. Verordnung vom 17. Oktober 200133
+4. Verordnung vom 17. Oktober 200135
 über klinische Versuche mit Heilmitteln
 Art. 2 Abs. 1bis
 …
 
-33
+35
 
 32
 

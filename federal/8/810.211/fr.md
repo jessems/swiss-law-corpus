@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20081015-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la transplantation d’organes, de tissus et de cellules
 d’origine humaine
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 15 octobre 2008)
+du 16 mars 2007 (Etat le 1er février 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
@@ -213,11 +213,9 @@ Art. 6
 
 Personne de confiance
 
-1 Toute
+1 Toute personne de plus de 16 ans est habilitée à désigner une personne de confian-
 
-personne de plus de 16 ans est habilitée à désigner une personne de
-confiance en vertu de l’art. 8, al. 6, de la loi sur la transplantation.
-
+ce en vertu de l’art. 8, al. 6, de la loi sur la transplantation.
 2 Si la personne décédée a désigné plusieurs personnes de confiance, le prélèvement
 
 est autorisé si:
@@ -346,9 +344,9 @@ celui-ci est gratuit.
 2 Le spécialiste doit documenter la vérification et conserver les documents pendant
 
 dix ans, séparément du dossier médical.
-3 Si un donneur potentiel vivant est exclu du don, il a le droit de requérir un
+3 Si un donneur potentiel vivant est exclu du don, il a le droit de requérir un deuxiè-
 
-deuxième avis.
+me avis.
 Art. 11
 
 Assurance
@@ -402,9 +400,8 @@ les frais découlant du suivi à vie de l’état de santé du donneur conformé
 
 d.
 
-les frais engagés pour les auxiliaires rémunérés auxquels le donneur doit
-faire appel, notamment les aides ménagères ou les aides nécessaires à la
-prise en charge de personnes.
+les frais engagés pour les auxiliaires rémunérés auxquels le donneur doit faire appel, notamment les aides ménagères ou les aides nécessaires à la prise
+en charge de personnes.
 
 Chapitre 4
 Section 1
@@ -1514,7 +1511,7 @@ Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2
 Ordonnance sur la transplantation
 
 810.211
-Annexe 1
+Annexe 117
 (art. 7, 27, 29, al. 1, let. a, et 51, al. 3)
 
 Directives
@@ -1522,21 +1519,21 @@ Directives
 
 Directives médico-éthiques de l’Académie suisse des sciences médicales
 relatives au diagnostic de la mort dans le contexte de la transplantation
-d’organes, dans leur version du 24 mai 200517.
+d’organes, dans leur version du 24 mai 200518.
 
 2.
 
 Directives des bonnes pratiques cliniques de la Conférence internationale sur
-l’harmonisation (Directives ICH), dans leur version du 10 juin 199618.
+l’harmonisation (Directives ICH), dans leur version du 10 juin 199619.
 
 3.
 
-Lignes directrices de la World Marrow Donor Association (association
-mondiale des donneurs de moelle), dans leur version du 15 décembre
-200519.
+Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200820.
 
 17
 
+Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
+1er fév. 2010 (RO 2010 373).
 Le texte des directives peut être consulté gratuitement auprès de l’Office fédéral de la
 santé publique, division Biomédecine, 3003 Berne. Il peut être obtenu auprès de
 l’Académie suisse des sciences médicales, Petersplatz 13, 4051 Bâle; il peut également
@@ -1544,14 +1541,14 @@ l’Académie suisse des sciences médicales, Petersplatz 13, 4051 Bâle; il peu
 Le texte de ces directives peut être commandé contre paiement ou consulté gratuitement
 auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
 également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
-Le texte de ces lignes directrices peut être commandé contre paiement ou consulté
-gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine,
-3003 Berne; il peut également être téléchargé à l’adresse Internet
-www.bag.admin.ch/transplantation/.
+Le texte de ces lignes directrices peut être commandé contre paiement ou consulté gratuitement auprès de l’Office fédéral de le santé publique, division Biomédecine, 3003 Berne;
+il peut également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
 
 18
 
 19
+
+20
 
 21
 
@@ -1559,17 +1556,17 @@ www.bag.admin.ch/transplantation/.
 
 Médecine et dignité humaine
 
-Annexe 2
+Annexe 221
 (art. 13, 14, al. 1 et 2, 16, let. d, 17, let. b, 18, let. b, et 34, let. b)
 
 Règles internationales concernant la sécurité et l’assurance
 qualité applicables à l’utilisation d’organes, de tissus et
 de cellules
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules du
-Conseil de l’Europe, dans sa version de janvier 200720, est applicable de la façon
-suivante:
+Conseil de l’Europe, dans sa version de 200922, est applicable de la façon suivante:
 
-20
+21
+22
 
 22
 
@@ -1586,62 +1583,62 @@ greffe sont régies par les dispositions du chap. 4;
 
 le prélèvement, la préparation et le stockage de tissus et de cellules, exception faite des cellules souches hématopoïétiques, sont régis par les dispositions du chap. 5 (à l’exception du ch. 7) et du chap. 6.
 
+Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
+1er fév. 2010 (RO 2010 373).
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules
-(3e édition) peut être commandé contre paiement ou consulté gratuitement auprès de
-l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il existe en
-français et en anglais.
+(3e édition et addendum 2009) peut être commandé contre paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne.
 
 810.211
 
 Ordonnance sur la transplantation
 
-Annexe 321
+Annexe 323
 (art. 14, al. 2)
 
 Règles internationales de Bonnes pratiques de fabrication
 Les dispositions applicables au titre des règles de Bonnes pratiques de fabrication
 (BPF) sont les suivantes:
 
-21
-22
-
 23
-
 24
+
+25
+
+26
 
 1.
 
 Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les
 principes et lignes directrices de bonnes pratiques de fabrication concernant
 les médicaments à usage humain et les médicaments expérimentaux à usage
-humain22;
+humain24;
 
 2.
 
-Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)23;
+Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)25.
 
 3.
 
 Principes et lignes directrices de bonnes pratiques de fabrication établies en
 vertu de la Convention du 8 octobre 1970 pour la reconnaissance mutuelle
-des inspections concernant la fabrication des produits pharmaceutiques, dans
-leur version de septembre 200724.
+des inspections concernant la fabrication des produits pharmaceutiques26,
+dans leur version de janvier 2009.
 
-Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
+Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
+l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
 JO L 262 du 14.10.2003, p. 22. Le texte de cette directive peut être commandé contre
 paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
 division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
 www.bag.admin.ch/transplantation/.
 Le texte du guide «Rules Governing Medicinal Products in the European Union,
 Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
-Practices (2006)» peut être commandé contre paiement ou consulté gratuitement auprès
+Practices (2009)» peut être commandé contre paiement ou consulté gratuitement auprès
 de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
 également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
 RS 0.812.101. Le texte de ces principes et lignes directrices peut être commandé contre
 paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique,
 division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet
-www.bag.admin.ch/transplantation/.
+www.bag.admin.ch/transplantation.
 
 23
 
@@ -1649,7 +1646,7 @@ www.bag.admin.ch/transplantation/.
 
 Médecine et dignité humaine
 
-Annexe 425
+Annexe 427
 (art. 14, al. 3)
 
 Règles internationales concernant l’utilisation de cellules souches
@@ -1657,25 +1654,25 @@ hématopoïétiques
 Les dispositions applicables à l’utilisation de cellules souches hématopoïétiques sont
 les suivantes:
 
-25
-26
-
 27
+28
+
+29
 
 24
 
 1.
 
-Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, troisième édition, dans leur
-version du 19 février 200726.
+Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, quatrième édition, dans
+leur version d’octobre 200828.
 
 2.
 
 Normes internationales régissant le prélèvement, la préparation, la soumission à des tests, le stockage, la sélection et la remise du sang de cordon
-ombilical, troisième édition, dans leur version de décembre 200627.
+ombilical, dans leur version de décembre 200829.
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 10 sept. 2008, en vigueur depuis le
-15 oct. 2008 (RO 2008 4461).
+Nouvelle teneur selon le ch. I al. 2 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
+1er fév. 2010 (RO 2010 373).
 Le texte intitulé «FACT-JACIE International Standards for Cellular Therapy Product
 Collection, Processing, and Administration» peut être commandé contre paiement ou
 consulté gratuitement auprès de l’Office fédéral de la santé publique, division
@@ -1690,7 +1687,7 @@ www.bag.admin.ch/transplantation/.
 Ordonnance sur la transplantation
 
 810.211
-Annexe 528
+Annexe 530
 (art. 14, al. 3, et 23, al. 2)
 
 Evaluation de l’aptitude au don, exclusion du don,
@@ -1729,10 +1726,10 @@ cinq ans;
 2. les personnes atteintes par une affection maligne pour les dons de
 cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
 
-28
+30
 
-Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4461).
+Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
+l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
 
 25
 
@@ -1775,9 +1772,7 @@ Les tests doivent porter sur la détection des éléments suivants:
 a. anticorps anti-VIH-1 et anti-VIH-2 chez les donneurs d’organes, de tissus ou de cellules;
 abis. antigène p24 du VIH-1 chez les donneurs de tissus ou de cellules, à
 l’exception des îlots pancréatiques transplantés directement;
-b. génome viral VIH-1 et VIH-2 au moyen d’une technique appropriée
-d’amplification des acides nucléiques chez les donneurs vivants
-d’organes;
+b. génome viral VIH-1 au moyen d’une technique appropriée d’amplification des acides nucléiques chez les donneurs vivants d’organes;
 c. antigène de surface du VHB (Ag HBs) et anticorps anti-HBc chez les
 donneurs d’organes, de tissus ou de cellules;
 d. anticorps anti-VHC chez les donneurs d’organes, de tissus ou de cellules;
@@ -1835,8 +1830,9 @@ effectué sur le second échantillon n’exclut pas une transplantation.
 5.2.2
 
 Il est possible de renoncer à un second test selon le ch. 5.2.1, si:
-a. en complément aux tests sérologiques, les génomes viraux VIH-1,
-VIH-2, VHB ainsi que VHC ont pu être déterminés à l’aide d’une technique appropriée d’amplification des acides nucléiques; ou
+a. en complément aux tests sérologiques, le génomes viraux VIH-1, VHB
+et VHC ont pu être déterminés à l’aide d’une technique appropriée
+d’amplification des acides nucléiques, ou que
 b. un procédé d’extraction ou d’inactivation des agents pathogènes, validé
 pour les virus concernés, a pu être appliqué.
 
@@ -1898,7 +1894,8 @@ En cas de réactivité au test VHC, les organes et les îlots pancréatiques peu
 a. le résultat du test de détection des anticorps anti-VHC est positif chez le
 donneur décédé et positif ou négatif chez le receveur et que la présence
 d’acide ribonucléique du VHC a été mise en évidence chez le receveur
-au moyen d’une technique appropriée d’amplification des acides nucléiques;
+au moyen d’une technique appropriée d’amplification des acides
+nucléiques;
 b. le résultat du test de détection des anticorps anti-VHC est positif ou
 négatif chez le donneur vivant comme chez le receveur et que la présence d’acide ribonucléique du VHC a été mise en évidence chez le
 donneur comme chez le receveur, au moyen d’une technique appropriée
@@ -2033,15 +2030,15 @@ Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
 1. Ordonnance du 17 octobre 2001 sur les autorisations dans
-le domaine des médicaments29
+le domaine des médicaments31
 Art. 1
 …
 Art. 48a
 …
 
-2. Ordonnance du 17 octobre 2001 sur les médicaments30
+2. Ordonnance du 17 octobre 2001 sur les médicaments32
 Art. 1, al. 1bis et 1ter
-…
+...
 Art. 44d
 …
 Art. 19, titre
@@ -2049,8 +2046,8 @@ Art. 19, titre
 Art. 19a
 …
 
-29
-30
+31
+32
 
 RS 812.212.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
@@ -2064,17 +2061,17 @@ ordonnance.
 Médecine et dignité humaine
 
 3. Ordonnance du 17 octobre 2001 sur la publicité pour
-les médicaments31
+les médicaments33
 Art. 1, titre et al. 1bis
 …
 
 4. Ordonnance du 17 octobre 2001 sur les essais cliniques de
-produits thérapeutiques32
+produits thérapeutiques34
 Art. 2, al. 1bis
 …
 
-31
-32
+33
+34
 
 32
 
