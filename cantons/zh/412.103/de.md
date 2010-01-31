@@ -3,16 +3,16 @@ jurisdiction: "ZH"
 number: "412.103"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/412.103-062.html"
+version: "2010-02-01"
+source: "https://zh.odat.ch/cc/412.103-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die sonderpädagogischen Massnahmen
+Verordnung über die sonderpädagogischen Massnahmen (VSM)[^1]
 
-(vom 11. Juli 2007)[^1]
+(vom 11. Juli 2007)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -20,7 +20,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^2] über die sonderpädagogischen Massnahmen.
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bestimmungen des Volksschulgesetzes vom 7. Februar 2005 (VSG)[^3] über die sonderpädagogischen Massnahmen.
 
 <sup>2</sup> Auf Spitalschulen ist sie nur anwendbar, soweit für diese keine abweichenden Bestimmungen gelten.
 
@@ -28,7 +28,7 @@ Der Regierungsrat beschliesst:
 
 <sup>1</sup> Schülerinnen und Schüler haben ein besonderes pädagogisches Bedürfnis, wenn ihre schulische Förderung in der Regelklasse allein nicht erbracht werden kann.
 
-<sup>2</sup> Besondere pädagogische Bedürfnisse entstehen vor allem auf Grund ausgeprägter Begabung, von Leistungsschwäche, des Erlernens von Deutsch als Zweitsprache, auffälliger Verhaltensweisen oder von Behinderungen.
+<sup>2</sup> Besondere pädagogische Bedürfnisse entstehen vor allem aufgrund ausgeprägter Begabung, von Leistungsschwäche, des Erlernens von Deutsch als Zweitsprache, auffälliger Verhaltensweisen oder von Behinderungen.
 
 ###### § 3 Schulung in der Regelklasse
 
@@ -67,7 +67,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ###### § 8 Mindestangebot
 
-<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen oder Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^3] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
+<sup>1</sup> Die Gemeinden setzen pro 100 Schülerinnen oder Schüler mindestens folgende Anteile der ihnen gemäss § 3 des Lehrerpersonalgesetzes[^4] zugeteilten Vollzeiteinheiten für Förderlehrpersonen ein:
 
 - a. 0,4 auf der Kindergartenstufe,
 - b. 0,5 auf der Primarstufe,
@@ -79,7 +79,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ###### § 9 Arten
 
-<sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^2] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
+<sup>1</sup> Therapien im Sinne von § 34 Abs. 3 VSG[^3] sind die logopädische Therapie, die psychomotorische Therapie und die Psychotherapie.
 
 <sup>2</sup> Als Therapien gelten auch die audiopädagogischen Angebote.
 
@@ -112,7 +112,7 @@ Die Gemeinden können für Schülerinnen und Schüler mit ausgeprägter Begabung
 
 ###### § 13 b. Dauer
 
-Der Aufnahmeunterricht dauert drei Jahre und wird aufgeteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen auf Grund von Sprachstandserhebungen zulässig.
+Der Aufnahmeunterricht dauert drei Jahre und wird aufgeteilt in einen einjährigen Anfangs- und einen zweijährigen Aufbauunterricht in Deutsch als Zweitsprache. Im Einzelfall sind Abweichungen aufgrund von Sprachstandserhebungen zulässig.
 
 ###### § 14 c. Angebot
 
@@ -122,7 +122,7 @@ Der Aufnahmeunterricht dauert drei Jahre und wird aufgeteilt in einen einjährig
 - b. zwei Wochenlektionen pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im ersten Jahr (Anfangsunterricht),
 - c. 0,5–0,75 Wochenlektion pro Schülerin oder Schüler auf der Primar- und der Sekundarstufe im zweiten und im dritten Jahr (Aufbauunterricht).
 
-<sup>2</sup> Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt auf Grund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den Schulen, die Schulleitung den Klassen und Gruppen zu.
+<sup>2</sup> Die Berechnung der von einer Gemeinde anzubietenden Lektionen erfolgt aufgrund der Anzahl Schülerinnen und Schüler der jeweiligen Stufe, welche die Vorraussetzungen zum Besuch des Aufnahmeunterrichts erfüllen. Die Schulpflege teilt die Wochenlektionen den Schulen, die Schulleitung den Klassen und Gruppen zu.
 
 <sup>3</sup> Die Gemeinden können das Angebot erhöhen, um zu gewährleisten, dass einzelne Schülerinnen und Schüler im Anfangsunterricht mindestens eine Lektion pro Tag sowie im Kindergarten und im Aufbauunterricht mindestens zwei Lektionen pro Woche besuchen.
 
@@ -183,7 +183,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 - c. geeignete Räumlichkeiten samt Nebeneinrichtungen zur Verfügung stehen,
 - d. die Sonderschule allfällige bundesrechtliche Voraussetzungen erfüllt.
 
-<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^4] Anwendung.
+<sup>3</sup> Im Übrigen finden die §§ 69–71 der Volksschulverordnung[^5] Anwendung.
 
 ###### § 22 Integrierte Sonderschulung
 
@@ -217,7 +217,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>3</sup> Er veranlasst eine Abklärung durch Fachleute, wenn besondere, vor allem medizinische, logopädische oder psychomotorische Kenntnisse notwendig sind.
 
-<sup>4</sup> Die abklärende Fachperson verfasst einen Bericht mit einer Empfehlung über Art und Umfang einer allfälligen Massnahme.
+<sup>4</sup> Der schulpsychologische Dienst verfasst einen Bericht mit einer Empfehlung über Art und Umfang einer allfälligen Massnahme.[^1]
 
 <sup>5</sup> Steht eine stationäre Massnahme zur Diskussion, sind in der Regel die Organe der Jugendfürsorge einzubeziehen.
 
@@ -237,7 +237,7 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Die Zuweisung von einer Regel- in eine Kleinklasse wird erst vorgenommen, nachdem die Schülerin oder der Schüler während mindestens vier Monaten in einer parallel geführten Regelklasse oder, wo eine solche fehlt, in der Regelklasse einer anderen Gemeinde unterrichtet wurde.
 
-<sup>2</sup> Von der Beobachtungszeit kann abgesehen werden, wenn auf Grund der konkreten Umstände die notwendige schulische Förderung offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht zumutbar ist.
+<sup>2</sup> Von der Beobachtungszeit kann abgesehen werden, wenn aufgrund der konkreten Umstände die notwendige schulische Förderung offensichtlich nur in einer Kleinklasse erfolgen kann oder die Versetzung für die Schülerin oder den Schüler aus besonderen Gründen nicht zumutbar ist.
 
 ###### § 28 Überprüfung
 
@@ -252,15 +252,29 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 # 4. Abschnitt: Ausbildungsanforderungen
 
-###### § 29 Ausbildung
+###### § 29[^1] Ausbildung
 
-<sup>1</sup> Die Tätigkeit als Lehrperson an Einschulungs- und Kleinklassen, als Förderlehrperson und als Lehrperson in der Sonderschulung setzt neben einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannten Hochschulabschluss in Schulischer Heilpädagogik ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson voraus.
+<sup>1</sup> Lehrpersonen an Einschulungs- und Kleinklassen, Förderlehrpersonen und Lehrpersonen in der Sonderschulung benötigen ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Hochschuldiplom in Sonderpädagogik mit Vertiefungsrichtung Schulische Heilpädagogik.
 
-<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen überdies einen zertifizierten Lehrgang in Deutsch als Zweitsprache.
+<sup>2</sup> Lehrpersonen, die Aufnahmeunterricht erteilen oder an Aufnahmeklassen unterrichten, benötigen
+
+- a. ein von der EDK anerkanntes Lehrdiplom als Regelklassenlehrperson und
+- b. einen Abschluss eines zertifizierten Lehrganges in Deutsch als Zweitsprache für die Volksschule.
 
 <sup>3</sup> Die übrigen in der Sonderpädagogik tätigen Fachpersonen müssen für ihre Tätigkeit über eine von der EDK, der Gesundheitsgesetzgebung oder dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
 
-<sup>4</sup> Die Bildungsdirektion kann im Einzelfall andere gleichwertige Ausbildungen oder die Berufserfahrung als genügende Ausbildung anerkennen.
+<sup>4</sup> Das Volksschulamt prüft vor der Anstellung des leitenden Personals einer Sonderschule und eines Schulheims, ob die Ausbildungsanforderungen erfüllt sind. Zum leitenden Personal gehören insbesondere die Gesamtleitung, die Schulleitung, die Internatsleitung und die Therapieleitung. Die Bildungsdirektion legt die Ausbildungsanforderungen fest.
+
+<sup>5</sup> Das Volksschulamt kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination mit Berufserfahrung als genügende Ausbildung anerkennen.
+
+<sup>6</sup> Das Volksschulamt kann im Einzelfall einer Person die Zulassung zu einer Unterrichtstätigkeit in einem Teilbereich erteilen, sofern sie die für diese Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann mit Auflagen und Bedingungen verbunden werden.
+
+<sup>7</sup> Das Volksschulamt kann einer Person eine befristete Zulassung zu einer Unterrichtstätigkeit erteilen, sofern folgende Voraussetzungen erfüllt sind:
+
+- a. abgeschlossene Grundausbildung und
+- b. Anmeldung zur notwendigen Zusatzausbildung oder deren Absolvierung.
+
+<sup>8</sup> Die befristete Zulassung gemäss Abs. 7 darf die Dauer bis zum ordentlichen Abschluss der Zusatzausbildung nicht überschreiten. In begründeten Fällen kann die Frist verlängert werden.
 
 # 5. Abschnitt: Schlussbestimmung
 
@@ -268,15 +282,16 @@ Sonderschulung findet in Sonderschulen, als integrierte Sonderschulung oder als 
 
 <sup>1</sup> Diese Verordnung tritt auf Beginn des Schuljahres 2008/09 (18. August 2008) in Kraft.
 
-<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^5] gelten die Bestimmungen dieser Verordnung
+<sup>2</sup> Entsprechend der Umsetzung der Bestimmungen über die sonderpädagogischen Massnahmen gemäss § 6 der Übergangsordnung zum VSG vom 28. Juni 2006[^6] gelten die Bestimmungen dieser Verordnung
 
 - a. für die Gemeinden der ersten Staffel ab dem Schuljahr 2008/09, ausgenommen §§ 8 und 11,
 - b. für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
 
 <sup>3</sup> §§ 8 und 11 gelten für die Gemeinden der ersten Staffel erst ab dem Schuljahr 2009/10.
 
-[^1]: OS 62, 305; Begründung siehe ABl 2007, 1407.
-[^2]: LS 412.100.
-[^3]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^4]: LS 412.101.
-[^5]: LS 412.100.2.
+[^1]: Fassung gemäss RRB vom 16. Dezember 2009 (OS 65, 17; ABl 2009, 2651). In Kraft seit 1. Februar 2010.
+[^2]: OS 62, 305; Begründung siehe ABl 2007, 1407.
+[^3]: LS 412.100.
+[^4]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^5]: LS 412.101.
+[^6]: LS 412.100.2.
