@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2009-03-18"
-source: "https://www.lexfind.ch/tolv/3242/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/3245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 1
 
 411.012
@@ -56,13 +56,13 @@ vorgesehenen Kinder spätestens bis Ende März beim Schulrat an.
 
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
-2009 und 18. März 2009.
+2009, 18. März 2009 und 28. Oktober 2009.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -130,7 +130,7 @@ Am Anfang der ersten Einführungsklasse werden zusätzliche Programme zur indivi
 Gegen Ende der zweiten Einführungsklasse wird ein Übungsprogramm zur Vorbereitung auf den Übertritt in eine zweite Klasse durchgeführt. Es wird auf vermehrte
 Selbständigkeit und raschere Arbeitsweise geachtet.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 3
 
 411.012
@@ -189,7 +189,7 @@ Testergebnisse mit der Begründung für den Antrag auf die Einweisung in die Vor
 Verfahren zur
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -258,7 +258,7 @@ Die Inhaber der elterlichen Sorge oder die Kindergärtnerin, letztere nach Orien
 Die Lehrkraft hat die Möglichkeit, nach Orientierung der Inhaber der elterlichen
 Sorge, beim Schulrat ein Kind zur Einteilung in die Kleinklasse anzumelden.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 5
 
 411.012
@@ -322,7 +322,7 @@ Schulgemeinde Oberegg eine Integrative Schulungsform führt.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -369,7 +369,7 @@ Veränderungen in der Stundentafel vorgenommen werden. Grundvoraussetzung ist
 die pädagogische Begründung und die organisatorische Machbarkeit einer solchen
 Massnahme.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 7
 
 411.012
@@ -445,7 +445,7 @@ den Erziehungsauftrag von Art. 2 Abs. 3 SchG nicht erfüllen.
 
 Entzug der Bewilligung
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -512,7 +512,7 @@ zur Verfügung zu halten.
 
 Diese Schulen unterstehen der ordentlichen Aufsicht durch die Behörden.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 9
 
 411.012
@@ -567,7 +567,7 @@ Die institutionelle Lehrerfortbildung der Innerrhoder Lehrkräfte geschieht in Z
 
 Koordination
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -631,7 +631,7 @@ ist unter Beilage des Budgets eine Bewilligung der Landesschulkommission einzuho
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006.
 2 Angefügt (Abs. 4) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 11
 
 411.012
@@ -694,7 +694,7 @@ a) erfüllte Fortbildungspflicht;
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -755,7 +755,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 13
 
 411.012
@@ -807,7 +807,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -870,7 +870,7 @@ Diese sind von unten nach oben zu erteilen, z.B. 5–6,
 2 = schwach
 1 = sehr schwach
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 15
 
 411.012
@@ -921,7 +921,7 @@ nicht textil
 Bildnerisches Gestalten (3. Klasse *)
 Musik (3. Klasse *)
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
@@ -947,16 +947,18 @@ auf längerfristigen Beobachtungen abgestützt sein. Bemerkungen zu einzelnen Vo
 
 Besondere Bemerkungen über den Charakter des Schülers sind den Inhabern der
 elterlichen Sorge mündlich oder in einem verschlossenen Brief bekanntzugeben.
-Art. 47
+Art. 471
 Information an
 die Inhaber der
 elterlichen Sorge
 
-Bei Unklarheiten und bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft rechtzeitig die Inhaber der elterlichen Sorge schriftlich
-und das Kind zusätzlich mündlich über die Bewertungen und deren Hintergründe
-und bespricht mit ihnen die möglichen Folgerungen.
-Art. 481
+1
 
+Schriftliche Prüfungen samt der Lehrerbeurteilung werden den Inhabern der elterlichen Sorge zur Kenntnisnahme nach Hause mitgegeben. Die Inhaber der elterlichen Gewalt bestätigen die Einsichtnahme durch ihre Unterschrift.
+2
+
+Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft die Inhaber der elterlichen Sorge rechtzeitig und bespricht mit ihnen die möglichen Folgerungen.
+Art. 482
 Klassenrepetition
 
 1
@@ -979,20 +981,20 @@ Wer in der 2. bis 5. Primarklasse im 2. Semester den geforderten Notenschnitt vo
 
 Liegt der Notenschnitt bei 3,5 bis und mit 3,9 tritt bedingte Beförderung ein.
 
+1 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010).
+2 Ergänzt (Abs. 2) durch LdsKB vom 7. Dezember 2005. Abgeändert (Abs. 3) durch LdsKB vom 16.
+Januar 2008.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+17
+
+411.012
+
 4
 
 Bei bedingter Beförderung, bei längerem Schulversäumnis oder bei sehr knappen
 Leistungen kann auf Wunsch der Inhaber der elterlichen Sorge die Klasse auch
 dann repetiert werden, wenn der geforderte Notenschnitt erreicht ist.
-
-1 Ergänzt (Abs. 2) durch LdsKB vom 7. Dezember 2005. Abgeändert (Abs. 3) durch LdsKB vom 16.
-Januar 2008.
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-17
-
-411.012
-
 5
 
 Die 6. Primarklasse kann auch bei ungenügenden Leistungen nicht repetiert werden.
@@ -1036,9 +1038,19 @@ Art. 53
 Diese Bestimmungen gelten für die Sekundarstufe I mit Ausnahme der 1. bis 3.
 Klassen des Gymnasiums.
 
+1 Abgeändert durch LdsKB vom 27. Juni 2007.
+
 Geltungsbereich
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+
+411.012
+
+18
+
 Art. 54
+Zeugnis
+
 1
 
 Die Lehrkräfte der Sekundarstufe I stellen jährlich auf den letzten Freitag im Januar
@@ -1046,16 +1058,6 @@ und auf Schuljahresschluss Schulzeugnisse aus.
 2
 
 Die Zeugnisse sind vom Inhaber der elterlichen Sorge einzusehen und der Lehrkraft nach der von ihr festgesetzten Frist unterschrieben zurückzugeben.
-1 Abgeändert durch LdsKB vom 27. Juni 2007.
-
-Zeugnis
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-
-411.012
-
-18
-
 3
 
 Beschwerden der Inhaber der elterlichen Sorge sind innert zehn Tagen unter Beilage des unterschriebenen Zeugnisses an den Schulrat zu richten.
@@ -1104,21 +1106,24 @@ Art. 56
 Absenzen
 
 Entschuldigte sowie unentschuldigte Absenzen sind voneinander getrennt im Zeugnis einzutragen.
-Art. 57
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+19
+
+411.012
+
+Art. 571
+1
+
+Schriftliche Prüfungen samt der Lehrerbeurteilung werden den Inhabern der elterlichen Sorge zur Kenntnisnahme nach Hause mitgegeben. Die Inhaber der elterlichen Gewalt bestätigen die Einsichtnahme durch ihre Unterschrift.
 
 Information an
 die Inhaber der
 elterlichen Sorge
 
-Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft rechtzeitig die Inhaber der elterlichen Sorge schriftlich und das Kind zusätzlich
-mündlich über die Bewertungen und deren Hintergründe und bespricht mit ihnen die
-möglichen Folgerungen.
+1
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
-19
-
-411.012
-
+Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Lehrkraft die Inhaber der elterlichen Sorge rechtzeitig und bespricht mit ihnen die möglichen Folgerungen.
 Art. 58
 1
 
@@ -1144,40 +1149,39 @@ elf Wochen. Nach bedingter Beförderung entscheidet die Lehrkraft aufgrund der e
 4
 
 Der Entscheid ist den Inhabern der elterlichen Sorge am Ende der Probezeit schriftlich, mit Begründung und mit entsprechender Rechtsmittelbelehrung mitzuteilen.
-Art. 591
+Art. 592
 In Absprache mit dem Schulamt und den Inhabern der elterlichen Sorge kann die
 Lehrkraft für Schüler in einzelnen Fächern Lernziele festlegen oder vom Unterricht
 in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutragen.
 
+1 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010).
+2 Abgeändert durch LdsKB vom 27. Juni 2007.
+
 Individuelle
 Lernziele
 
-III. Gemeinsame Bestimmungen
-Art. 60
-1
-
-Alle Eintragungen sind ausschliesslich mit dokumentechten Stiften, Schreibmaschine oder Drucker vorzunehmen.
-
-Einträge, Korrektur
-
-2
-
-Radierungen dürfen nicht vorgenommen werden. Müssen irrtümliche Eintragungen
-geändert werden, ist nur das Neuerstellen der betreffenden Seite zulässig.
-Art. 61
-Bei Entlassung aus der Schule resp. beim Übertritt in die nächste Stufe ist das
-Zeugnis dem Schüler zuhanden der Inhaber der elterlichen Sorge zu übergeben.
-
-1 Abgeändert durch LdsKB vom 27. Juni 2007.
-
-Entlassung
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
 20
 
+III. Gemeinsame Bestimmungen
+Art. 60
+Einträge, Korrektur
+
+1
+
+Alle Eintragungen sind ausschliesslich mit dokumentechten Stiften, Schreibmaschine oder Drucker vorzunehmen.
+2
+
+Radierungen dürfen nicht vorgenommen werden. Müssen irrtümliche Eintragungen
+geändert werden, ist nur das Neuerstellen der betreffenden Seite zulässig.
+Art. 61
+Entlassung
+
+Bei Entlassung aus der Schule resp. beim Übertritt in die nächste Stufe ist das
+Zeugnis dem Schüler zuhanden der Inhaber der elterlichen Sorge zu übergeben.
 Übertrittsregelungen
 
 I. Übertrittsregelungen zur Aufnahme in die Abteilungen der Sekundarstufe I
@@ -1215,12 +1219,19 @@ Die Prüfungs- und Erfahrungselemente sind in ihrer Bedeutung gleichgestellt.
 
 ln einer Dokumentation halten die Lehrkräfte die Ergebnisse der Elemente von lit. a
 und b dieses Artikels fest.
-Art. 641
-Prüfungselement
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+21
+
+411.012
+
+Art. 641
 1
 
 Das Prüfungselement besteht in der Regel und zur Hauptsache aus Vergleichsarbeiten resp. Tests, die in der 4., 5., und 6. Klasse und der 1. Realklasse durchgeführt werden, sowie der Zeugnisnoten dieser und der Sekundarklassen.
+
+Prüfungselement
+
 2
 
 Die Vergleichsarbeiten werden unter der Leitung des Schulamtes erstellt und ausgewertet, von den Klassenlehrkräften durchgeführt und in der Regel korrigiert.
@@ -1229,19 +1240,13 @@ Die Vergleichsarbeiten werden unter der Leitung des Schulamtes erstellt und ausg
 Die Ergebnisse der Vergleichsarbeiten dienen den Lehrkräften für die Beurteilung,
 welche Oberstufenabteilung für das Kind die geeignete ist sowie als Kontrollinstrument für die Aufnahmekommission.
 Art. 65
-Erfahrungselement
-
 1
 
 Das Erfahrungselement besteht aus zwei Teilen:
 a) Beurteilung durch die abgebenden Lehrkräfte;
 b) Beurteilung durch die aufnehmenden Lehrkräfte während der Probezeit.
-1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
-21
-
-411.012
+Erfahrungselement
 
 2
 
@@ -1267,44 +1272,46 @@ gesamthaft 60 - 70 % in die anforderungsreicheren Abteilungen, davon 50 - 55 % d
 3
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
-Art. 671
+Art. 672
 1
 
 Die Lehrkräfte der abgebenden Schulen:
-– führen in ihren Klassen die Vergleichsarbeiten und Tests durch und korrigieren
-diese in Absprache mit dem Schulamt in der Regel selbst;
-– führen je in der 5. und 6. Primarklasse (resp. 1. Real- und Sekundarklasse) Elterngespräche durch, in denen sie die Inhaber der elterlichen Sorge über die
-Leistungen des Kindes orientieren und ihre Empfehlung für den Übertritt in die
-Sekundarstufe l und die Schule mit höheren Anforderungen innerhalb der Sekundarstufe I begründen;
-– geben die definitive Empfehlung aufgrund der Prüfungsergebnisse und der Erfahrungswerte per 14. März an die Aufnahmekommission ab. Vorgängig sind
-die Inhaber der elterlichen Sorge zu orientieren. Diese bestätigen die Kenntnisnahme durch ihre Unterschrift. Die Inhaber der elterlichen Sorge haben die
-Möglichkeit, auf diesem Bogen oder anschliessend schriftlich eine andere Meinung an die Aufnahmekommission zu melden.
-2
 
-Die Lehrkräfte der abnehmenden Stufe:
-– führen die Schüler in die Besonderheiten der entsprechenden Abteilung ein;
-– führen in der Probezeit einen Elternabend durch;
-– leiten die Schüler zu stufengerechten Lerntechniken und zur Selbständigkeit an;
-
-1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007.
+2 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006. Abgeändert (Abs. 3 und 6) und Abs. 7 aufgehoben durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
+–
 –
 
 –
 
 22
 
-melden vor dem Ende des 1. Semesters der Aufnahmekommission jene Schüler, die den erforderlichen Notendurchschnitt nicht erreicht haben und geben ihre Empfehlung ab;
-informieren bei einem Übertritt in eine andere Abteilung die entsprechenden
-Lehrkräfte mit der Dokumentation über die bisherigen Leistungen.
+führen in ihren Klassen die Vergleichsarbeiten und Tests durch und korrigieren
+diese in Absprache mit dem Schulamt in der Regel selbst;
+führen je in der 5. und 6. Primarklasse (resp. 1. Real- und Sekundarklasse) Elterngespräche durch, in denen sie die Inhaber der elterlichen Sorge über die
+Leistungen des Kindes orientieren und ihre Empfehlung für den Übertritt in die
+Sekundarstufe l und die Schule mit höheren Anforderungen innerhalb der Sekundarstufe I begründen;
+geben die definitive Empfehlung aufgrund der Prüfungsergebnisse und der Erfahrungswerte per 14. März an die Aufnahmekommission ab. Vorgängig sind
+die Inhaber der elterlichen Sorge zu orientieren. Diese bestätigen die Kenntnisnahme durch ihre Unterschrift. Die Inhaber der elterlichen Sorge haben die
+Möglichkeit, auf diesem Bogen oder anschliessend schriftlich eine andere Meinung an die Aufnahmekommission zu melden.
 
+2
+
+Die Lehrkräfte der abnehmenden Stufe:
+– führen die Schüler in die Besonderheiten der entsprechenden Abteilung ein;
+– führen in der Probezeit einen Elternabend durch;
+– leiten die Schüler zu stufengerechten Lerntechniken und zur Selbständigkeit an;
+– melden vor dem Ende des 1. Semesters der Aufnahmekommission jene Schüler, die den erforderlichen Notendurchschnitt nicht erreicht haben und geben ihre Empfehlung ab;
+– informieren bei einem Übertritt in eine andere Abteilung die entsprechenden
+Lehrkräfte mit der Dokumentation über die bisherigen Leistungen.
 3
 
 Die Aufnahmekommissionen des inneren Landesteils entscheidet aufgrund der
@@ -1327,8 +1334,18 @@ in andere Abteilungen der Sekundarstufe l.
 
 Die Landesschulkommission:
 – wählt auf Antrag der entsprechenden Gremien die Mitglieder der Aufnahmekommission;
-– führt die Oberaufsicht über das Übertrittsverfahren;
-– behandelt abschliessend die Rekurse gegen Entscheide der Aufnahmekommission.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+23
+
+–
+–
+
+411.012
+
+führt die Oberaufsicht über das Übertrittsverfahren;
+behandelt abschliessend die Rekurse gegen Entscheide der Aufnahmekommission.
+
 6
 
 Die Aufnahmekommission des inneren Landesteils besteht aus:
@@ -1338,23 +1355,18 @@ der Realschule, der Sekundarschule und des Gymnasiums;
 der Landschulgemeinden des inneren Landesteils;
 – sowie einem Vertreter des Erziehungsdepartementes (nachfolgend Departement genannt).
 Art. 68
-Probezeit
-
 1
 
 Wer aufgrund der Prüfungsergebnisse und der Empfehlung durch die abgebende
 Lehrkraft in eine Abteilung mit erhöhten Anforderungen aufgenommen wurde, hat
 eine Probezeit von einem Semester zu absolvieren.
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-23
-
-411.012
-
 Die Probezeit gilt als bestanden, wenn der Schüler im Durchschnitt der Prüfungsfächer die Note 4 erreicht hat.
 Die Durchschnittsnote wird ermittelt:
 Schnitt von (3 x Deutsch + 2 x Französisch + 2 x Englisch + 3 x Arithmetik + 2 x
 Geometrie + Geschichte + Geografie + Biologie + Physik/Chemie)
+
+Probezeit
+
 2
 
 Über alle aufgenommenen Schüler, welche den zum Bestehen der Probezeit nötigen Durchschnitt nicht erreichen, erstatten die Lehrkräfte Bericht an die Aufnahmekommission, welche anhand dieses Berichtes den Schüler in der Regel unter Mitteilung an die betreffenden Lehrkräfte und die Inhaber der elterlichen Sorge auf den
@@ -1370,9 +1382,6 @@ Art. 69
 Der Übertritt aus einer gleichwertigen Schule ist möglich, sofern die Leistungen den
 Anforderungen der jeweiligen Abteilungen entsprechen. Die Aufnahme erfolgt auf
 Empfehlung des Schulamtes, welches die notwendigen Vorabklärungen vornimmt.
-
-Übertritt
-
 2
 
 ln besonderen Fällen kann die Aufnahmekommission Schüler auch aufnehmen,
@@ -1381,28 +1390,29 @@ wenn sie keine gleichartige Schule besuchten. Dabei ist eine Probezeit anzusetze
 
 Von diesem Übertrittsverfahren sind in der Regel Primar- und Realschüler aus dem
 Kanton Appenzell I.Rh. ausgeschlossen.
-II. Übertrittsregelung zur Aufnahme in die integrierte Sekundarschule von
-Oberegg1
-Art. 69a
-Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
 
-Geltungsbereich
+Übertritt
 
-Art. 69b
-Die integrierte Sekundarschule von Oberegg hat den Schülern in ihren individuellen
-Fähigkeiten so gerecht zu werden, dass optimale Voraussetzungen für die nachfolgenden Ausbildungsstufen gegeben sind.
-
-1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007.
-
-Grundsätzliches
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
 24
 
-Art. 69c1
+II. Übertrittsregelung zur Aufnahme in die integrierte Sekundarschule von
+Oberegg1
+Art. 69a
+Geltungsbereich
+
+Die Bestimmungen dieses Abschnittes gelten für die Sekundarschule Oberegg, solange die Schulgemeinde Oberegg eine integrierte Sekundarschule führt.
+Art. 69b
+
+Grundsätzliches
+
+Die integrierte Sekundarschule von Oberegg hat den Schülern in ihren individuellen
+Fähigkeiten so gerecht zu werden, dass optimale Voraussetzungen für die nachfolgenden Ausbildungsstufen gegeben sind.
+Art. 69c2
+
 Zuteilungen in
 die Stammklassen
 
@@ -1417,7 +1427,7 @@ b) ausgeglichene Verteilung von Mädchen und Knaben.
 Die Sekundarlehrkräfte erstellen zuhanden des Schulrates einen Einteilungsvorschlag unter Berücksichtigung der Vorschläge der Primarlehrkräfte, sowie der folgenden zusätzlichen Kriterien:
 a) Belegung von Wahlfächern;
 b) Machbarkeit des Stundenplanes.
-Art. 69d2
+Art. 69d3
 Zuteilungen in
 die Leistungsniveaus
 
@@ -1429,51 +1439,51 @@ b) das voraussichtliche Leistungsvermögen auf der Sekundarschulstufe (in Franz�
 c) den Lernwillen und das Durchhaltevermögen;
 d) das Lerntempo und
 e) die geistige Beweglichkeit.
-Art. 69e3
 
-Entscheid
+1 Eingefügt (Abschnitt II.) durch LdsKB vom 28. November 2007.
+2 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+25
+
+411.012
+
+Art. 69e1
 Der Schulrat nimmt die Einteilung in die Stammklassen und Niveaugruppen vor und
 teilt den Entscheid den Inhabern der elterlichen Sorge schriftlich mit.
 
-Umstufungen
-
-1
+Entscheid
 
 Art. 69f
+1
+
 Der Wechsel der Niveaugruppe ist grundsätzlich während der gesamten Schulzeit
 durch die Sekundarlehrkräfte möglich. Sie entscheiden:
 a) auf begründetes Gesuch der Inhaber der elterlichen Sorge oder
 b) aufgrund der Fachleistung und des Arbeits- und Lernverhaltens des Schülers.
+
+Umstufungen
+
 2
 
 Ein Wechsel in ein höheres Niveau setzt gute bis sehr gute Leistungen über längere Zeit im aktuellen Niveau voraus.
 3
 
 Ein Wechsel in ein tieferes Niveau kann nur bei ungenügenden Leistungen im aktuellen Niveau über längere Zeit trotz guter Arbeitshaltung vorgenommen werden.
-
-1 Abgeändert (Abs. 2) durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-3 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-25
-
-411.012
-
 Der Wechsel erfolgt grundsätzlich nur um eine Niveaustufe pro Umstufungstermin.
 Als Umstufungstermine gelten:
 Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
-Schulversuche1
+Schulversuche2
 
-Art. 702
+Art. 703
 Die Beschlüsse der Landesschulkommission betreffend die Bewilligung von Schulversuchen werden als Anhänge zu diesem Beschluss veröffentlicht.
 
 Bewilligung
 
-Organisatorisches3
+Organisatorisches4
 
 I. Allgemeines
 Art. 71
@@ -1482,22 +1492,32 @@ Art. 71
 Die Unterrichtspräsenz im Kindergarten beträgt:
 a) für die 6-jährigen Kinder 16 - 20 Lektionen pro Woche und
 b) für die 5-jährigen Kinder 10 - 16 Lektionen pro Woche.
+1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008).
+2 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember
+2005.
+3 Eingefügt durch LdsKB vom 7. Dezember 2005.
+4 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
 
 Unterrichtszeiten
 für Vollzeitkindergärten
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+
+411.012
+
+26
 
 2
 
 Eine Wochenlektion dauert 45 Minuten.
 Art. 72
 
+Blockzeiten
+
 1
 
 Die Schulgemeinden sind verpflichtet an drei Vormittagen oder an zwei Vormittagen
 und einem Nachmittag pro Woche den Unterricht in Blockzeiten durchzuführen.
-
-Blockzeiten
-
 2
 
 Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Primarschule hat zum gleichen Zeitpunkt zu beginnen und zu enden.
@@ -1506,24 +1526,12 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 Die Blockzeiten gelten nicht für das 1. Kindergartenjahr.
 Art. 73
 
+Stundenplanabgabe
+
 1
 
 Die Lehrkräfte reichen die Stundenpläne für das neue Schuljahr spätestens bis zum
 10. Juni an das Schulamt zur Prüfung ein.
-
-1 Die bisherigen Art. 70 - 75 aufgehoben und im Anhang I neu geregelt durch LdsKB vom 7. Dezember
-2005.
-2 Eingefügt durch LdsKB vom 7. Dezember 2005.
-3 Die bisherigen Art. 76 - 92 werden Art. 71 -87 durch LdsKB vom 7. Dezember 2005.
-
-Stundenplanabgabe
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-
-411.012
-
-26
-
 2
 
 Die Inhaber der elterlichen Sorge erhalten die Stundenpläne für das neue Schuljahr
@@ -1559,6 +1567,12 @@ Lehrmittelverzeichnisses
 Weitere Lehrmittel, die im Lehrmittelverzeichnis nicht enthalten sind, dürfen erst
 verwendet werden, wenn ein Visum des Schulinspektors vorliegt. Die Anschaffung
 solcher Lehrmittel erfolgt im Rahmen der durch die Schulräte bewilligten Kredite.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+27
+
+411.012
+
 2
 
 Wo keine Rahmenkredite bestehen, entscheidet der Schulrat.
@@ -1572,12 +1586,13 @@ Für Lesehefte im Deutschunterricht wird kein Visum des Schulinspektors benötig
 Die auf Kosten der Schulverwaltungen angeschafften Lehrmittel und Handbücher
 verbleiben in deren Eigentum.
 Art. 78
-Bestellwesen
-
 1
 
 Die Lehrkräfte bestellen ihren jährlichen Bedarf in der Regel auf Schuljahresbeginn
 bei der Lehrmittelverwaltung. Sie holen die bestellten Lehrmittel dort ab.
+
+Bestellwesen
+
 2
 
 Die Bestellung und die Auslieferung der Verwaltungsdrucksachen erfolgt durch die
@@ -1586,24 +1601,11 @@ Lehrmittelverwaltung.
 
 Folgende Drucksachen werden an Lehrkräfte und Schulbehörden zu Lasten des
 Kantons abgegeben:
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-27
-
-–
-–
-–
-–
-–
-
-411.012
-
-Zeugnisse,
-Schülerausweise bei Wohnortswechsel,
-Formulare und Merkblätter der Schuldienste,
-gesetzliche Erlasse,
-Lehrpläne.
-
+– Zeugnisse,
+– Schülerausweise bei Wohnortswechsel,
+– Formulare und Merkblätter der Schuldienste,
+– gesetzliche Erlasse,
+– Lehrpläne.
 4
 
 Folgende Drucksachen werden den Schulgemeinden verrechnet, wie:
@@ -1627,33 +1629,33 @@ Lehrmittel
 Art. 80
 Das Schulamt stellt den Schulgemeinden Rechnung über die ausgeführten Lieferungen.
 
+1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
+
 Verrechnung
 
-Art. 80a2
-Bei Bedarf kann die Landesschulkommission zu einzelnen Fächern, Lehrmitteln oder Hilfsmitteln besondere Weisungen erteilen, die nicht in der Gesetzessammlung
-zu publizieren sind.
-
-Besondere Weisungen
-
-III. Berufsfindung
-Art. 81
-Die Schnupperlehre ist ein Mittel zur Berufsfindung und erst in der Endphase des
-Berufswahlprozesses einzusetzen. Einerseits gibt sie dem vor dem Berufswahlentscheid stehenden Jugendlichen Gelegenheit, durch praktische Arbeit und eigenes
-Erleben seine Vorstellungen von einem bestimmten Beruf bzw. einer bestimmten
-Lehrstelle zu überprüfen, andererseits gibt sie dem Lehrbetrieb Gelegenheit, den
-Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
-1 Abgeändert (lit. b) durch LdsKB vom 5. November 2008.
-2 Eingefügt durch LdsKB vom 30. August 2006.
-
-Ziel der Schnupperlehre
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
 28
 
+Art. 80a1
+Besondere Weisungen
+
+Bei Bedarf kann die Landesschulkommission zu einzelnen Fächern, Lehrmitteln oder Hilfsmitteln besondere Weisungen erteilen, die nicht in der Gesetzessammlung
+zu publizieren sind.
+III. Berufsfindung
+Art. 81
+
+Ziel der Schnupperlehre
+
+Die Schnupperlehre ist ein Mittel zur Berufsfindung und erst in der Endphase des
+Berufswahlprozesses einzusetzen. Einerseits gibt sie dem vor dem Berufswahlentscheid stehenden Jugendlichen Gelegenheit, durch praktische Arbeit und eigenes
+Erleben seine Vorstellungen von einem bestimmten Beruf bzw. einer bestimmten
+Lehrstelle zu überprüfen, andererseits gibt sie dem Lehrbetrieb Gelegenheit, den
+Jugendlichen, seine Arbeitsweise und sein Verhalten kennen zu lernen.
 Art. 82
+
 Anstoss zur
 Schnupperlehre
 
@@ -1675,13 +1677,13 @@ Klein- und Realklassen
 Schüler der Kleinklasse und Realschüler dürfen/können im Laufe der zweiten
 und/oder dritten Klasse während der Schulzeit insgesamt zwei Schnupperlehren
 von je einer Woche absolvieren. Über den Zeitpunkt entscheidet der Klassenlehrer.
-Art. 85
 
 Regelung für
 Schüler der Sekundarschule
 
 1
 
+Art. 85
 Sekundarschüler absolvieren Schnupperlehren grundsätzlich während der Ferienzeit.
 2
 
@@ -1689,7 +1691,17 @@ In begründeten Fällen können ihnen im Laufe der zweiten und/oder dritten Klas
 während der Schulzeit maximal zwei Schnupperlehren von je einer Woche bewilligt
 werden. In diesem Fall muss der Nachweis erbracht werden, dass:
 eine Schnupperlehre im gewünschten Lehrbetrieb bzw. Beruf während der Ferienzeit nicht möglich ist;
+1 Eingefügt durch LdsKB vom 30. August 2006.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+29
+
+-
+
+411.012
+
 die gewünschte Schnupperlehre für das Auswahlverfahren bzw. für den Zuschlag der freien Lehrstelle notwendig ist.
+
 3
 
 Das Gesuch für eine Schnupperlehre während der Schulzeit ist dem Klassenlehrer
@@ -1700,12 +1712,13 @@ Klassenlehrer.
 Sekundarschüler, welche während der Schulzeit eine Schnupperlehre absolvieren
 wollen, haben sich über alle absolvierten oder geplanten Schnupperlehren auszuweisen (Schnupperlehrpass).
 Art. 86
-Gestaltung der
-Schnupperlehre
-
 1
 
 Die Schnupperlehre muss in einem Betrieb stattfinden, welcher über eine Ausbildungsbewilligung für den entsprechenden Beruf verfügt (anerkannter Lehrbetrieb).
+
+Gestaltung der
+Schnupperlehre
+
 2
 
 Die Gestaltung der Schnupperlehre ist grundsätzlich Sache des Lehrbetriebes.
@@ -1714,12 +1727,6 @@ Die Gestaltung der Schnupperlehre ist grundsätzlich Sache des Lehrbetriebes.
 
 Der Schüler hat am Schluss einer Schnupperlehre während der Schulzeit dem
 Klassenlehrer einen Bericht oder Beurteilungsbogen abzuliefern.
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-29
-
-411.012
-
 Art. 87
 Gemäss Art. 1a Abs. 1 der Verordnung über die Unfallversicherung vom 20. Dezember 1982 (UVV) sind Personen, die zur Abklärung der Berufswahl bei einem Arbeitgeber tätig sind, für die Dauer dieser Tätigkeit obligatorisch versichert.
 
@@ -1741,7 +1748,18 @@ schulfrei zu erklären.
 2
 
 Der Schüler hat das Recht auf einen frei wählbaren Urlaubstag pro Schuljahr. Dieser Urlaubstag darf nicht zur Verlängerung der Wochenenden und der Ferien, an im
-Voraus bekannten Prüfungstagen sowie in den letzten zwei Wochen des Schuljahres bezogen werden. Begehren um einen Urlaubstag sind der Lehrkraft mindestens
+Voraus bekannten Prüfungstagen sowie in den letzten zwei Wochen des Schuljah1 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
+2 Abgeändert durch LdsKB vom 27. September 2006.
+
+Urlaubstage
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+
+411.012
+
+30
+
+res bezogen werden. Begehren um einen Urlaubstag sind der Lehrkraft mindestens
 14 Tage im Voraus schriftlich einzureichen und müssen mit dem Einverständnis der
 Inhaber der elterlichen Sorge versehen sein.
 3
@@ -1765,18 +1783,6 @@ des Schulrates unter Angaben des Urlaubsgrundes Notiz zu nehmen.
 5
 
 Längere Abwesenheiten kann nur der Schulrat unter Bekanntgabe an die Landesschulkommission gestatten.
-
-1 Die bisherigen Art. 93 - 98 werden Art. 88 - 93 durch LdsKB vom 7. Dezember 2005.
-2 Abgeändert durch LdsKB vom 27. September 2006.
-
-Urlaubstage
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-
-411.012
-
-30
-
 II. Absenzen
 Art. 90
 Kontrolle
@@ -1806,35 +1812,36 @@ f) Verhinderung wegen ungangbar gewordener Schulwege.
 
 Die Lehrkraft ist berechtigt, in Zweifelsfällen eine schriftliche Bestätigung der Absenzursache durch den Inhaber der elterlichen Sorge oder den behandelnden Arzt
 zu verlangen. Absenzgesuche sind vorgängig an die Lehrkraft zu richten.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+31
+
+411.012
+
 3
 
 Für Absenzen aus andern Ursachen als den oben genannten, kann die Lehrkraft
 für je einen Tag Dispens erteilen, für einen Schüler gesamthaft höchstens drei Tage
 in einem Jahr. Dispensgesuche sind vorgängig an die Lehrkraft zu richten.
 Art. 92
-Unentschuldigte
-Absenzen
-
 Bei fünf unentschuldigten Absenzen hat die Lehrkraft innert drei Tagen dem Schulpräsidenten Bericht zu erstatten. Dieser verwarnt nach Art. 76 SchG den für den
 Schulbesuch Verantwortlichen sofort schriftlich. Bei weiteren unentschuldigten Absenzen ist das Verfahren gemäss Art. 77 SchG anzuwenden.
 
-Aufsicht
-
-1
+Unentschuldigte
+Absenzen
 
 Art. 93
+1
+
 Der Schulrat setzt die Schulzeiten fest, überwacht die Kontrolle des Schulbesuches
 gemäss Art. 68 SchG und ahndet die unentschuldigten Absenzen gemäss Art. 77
 SchG.
+
+Aufsicht
+
 2
 
 Der Schulrat kann die Handhabung des Absenzenwesens seinem Präsidenten, einem andern Mitglied oder einer Kommission gemäss Art. 66 SchG übertragen.
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-31
-
-411.012
-
 Finanzen1
 
 I. Härtefallbeiträge
@@ -1856,34 +1863,33 @@ ausserkantonale Schulkosten
 verhältnismässig viele Schüler in den Kleinklassen
 verhältnismässig grosser Aufwand für Therapiemassnahmen
 übermässig hohe Transportkosten und Mittagsverpflegungen
+1 Die bisherigen Art. 99 - 109 werden Art. 94 - 104 durch LdsKB vom 7. Dezember 2005.
 
 Kriterien
 
-Art. 96
-Gesuche um Härtefallbeiträge sind jeweils schriftlich unter Beilage der letzten Jahresrechnung bis am 28. Februar beim Departement einzureichen. In der Regel entscheidet die Landesschulkommission an der nächstfolgenden Sitzung.
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
+411.012
+
+32
+
+Art. 96
 Gesuchstellung
 
+Gesuche um Härtefallbeiträge sind jeweils schriftlich unter Beilage der letzten Jahresrechnung bis am 28. Februar beim Departement einzureichen. In der Regel entscheidet die Landesschulkommission an der nächstfolgenden Sitzung.
 II. Beiträge für Renovationsarbeiten und Umbauten
 Art. 97
+
+Umbauten
+
 Für den Umbau von Schulräumlichkeiten können Kantonsbeiträge ausgerichtet
 werden, wenn der Umbau eine Wertvermehrung in eigener Sache bringt, insbesondere wenn Gebäulichkeiten für den Schulunterricht besser genutzt werden können.
 Dazu können bei anerkannter Notwendigkeit gehören:
 Vergrösserung ungenügend grosser Schulzimmer
 Einbau von Gruppenräumen
 Einbau von Materialräumen für den Schulunterricht usw.
-
-1 Die bisherigen Art. 99 - 109 werden Art. 94 - 104 durch LdsKB vom 7. Dezember 2005.
-
-Umbauten
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-
-411.012
-
-32
-
 Art. 98
+
 Renovationen
 
 1
@@ -1920,12 +1926,15 @@ Diese Freizeitveranstaltungen werden in der unterrichtsfreien Zeit in Form von W
 
 Ein Freizeitkurs dauert mindestens vier Einzellektionen zu 90 Minuten.
 
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+33
+
+411.012
+
 3
 
 Mehrere Lektionen werden zu einem halben Kurstag von mindestens zwei Lektionen à 90 Minuten oder zu einem Kurstag von mindestens vier Lektionen à 90 Minuten zusammengefasst.
 Art. 1021
-Kursleiterentschädigung
-
 1
 
 Ein Kurs muss in der Regel mindestens fünf Teilnehmer umfassen.
@@ -1933,20 +1942,15 @@ Ein Kurs muss in der Regel mindestens fünf Teilnehmer umfassen.
 2
 
 Ab 16 Teilnehmern kann bei ausgewiesener Notwendigkeit ein zweiter, entschädigungsberechtigter Kursleiter eingesetzt werden.
+
+Kursleiterentschädigung
+
 3
 
 Die Kursleiter werden für die Tätigkeit nach folgenden Ansätzen entschädigt:
 Fr. 3.-- pro Lektion und Teilnehmer, maximal Fr. 36.--,
 Fr. 6.-- pro Tag und Teilnehmer, maximal Fr. 72.--,
 Fr. 2.50 pro Tag und Teilnehmer als Lagerentschädigung zusätzlich.
-1 Abgeändert (Abs. 4) durch LdsKB vom 16. April 2008 und 18. März 2009 (Inkrafttreten: 1. August
-2009).
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
-33
-
-411.012
-
 4
 
 Die Abgeltung pro Kurs beträgt höchstens Fr. 2'500 und kann pauschal erfolgen.
@@ -1954,7 +1958,7 @@ Die Abgeltung pro Kurs beträgt höchstens Fr. 2'500 und kann pauschal erfolgen.
 5
 
 An Materialkosten werden keine Beiträge ausgerichtet.
-Art. 1031
+Art. 1032
 
 1
 
@@ -1985,48 +1989,55 @@ Oberegg
 
 Der Schulgemeinde Oberegg wird jährlich ein Betrag von Fr. 500.-- an die Kosten
 der Musikschule, welcher sie angeschlossen ist, zugesprochen.
-Schlussbestimmung
 
-Art. 105
-Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
-1. August 2005 in Kraft.
+1 Abgeändert (Abs. 4) durch LdsKB vom 16. April 2008 und 18. März 2009 (Inkrafttreten: 1. August
+2009).
+2 Abgeändert durch LdsKB vom 16. April 2008
 
-1 Abgeändert durch LdsKB vom 16. April 2008
-
-Inkrafttreten
-
-Gesetzessammlung Appenzell I. Rh. – August 2009
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
 34
+
+Schlussbestimmung
+
+Art. 105
+Inkrafttreten
+
+Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
+1. August 2005 in Kraft.
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
+35
+
+411.012
 
 Anhang I1
 
 Schulische Betreuung mit nicht pädagogisch ausgebildeten Personen
 
 Art. 1
-Grundsatz
-
 Die Landesschulkommission kann im Sinne eines Schulversuches Schulgemeinden,
 welche dies wünschen, den zeitlich auf ein Jahr begrenzten Einsatz von Assistenzpersonen gestatten; dieser Einsatz kann durch die Landesschulkommission auf Antrag des Schulrates verlängert werden. Dabei gelten die nachstehenden Bestimmungen.
 
-Unterrichtsassistenz / Lernhilfe
-
-1
+Grundsatz
 
 Art. 2
+1
+
 Der Schulrat kann nicht pädagogisch ausgebildete Personen als Unterrichtsassistenten anstellen, welche die Lehrkräfte in Teilbereichen entlasten, pädagogische
 Aufgaben während des Unterrichts wahrnehmen und nicht Elternteil innerhalb der
 Klasse sind.
+
+Unterrichtsassistenz / Lernhilfe
+
 2
 
 Der Einsatz von Assistenzpersonen in einer Klasse bedarf des Antrages und eines
 personellen Vorschlages der betreffenden Lehrerperson. Beim Einsatz ausserhalb
 des Klassenverbandes ist die Zustimmung der Lehrerschaft nicht erforderlich.
 Art. 3
-Anforderungsprofil
-
 Personenkreis:
 Fähigkeiten:
 
@@ -2035,28 +2046,30 @@ Qualifikation:
 Erwachsene
 sicherer, korrekter sprachlicher Ausdruck, gute Rechenfertigkeiten im Rahmen des Schulstoffes bis 9. Schuljahr, pädagogisches Geschick, natürliche Autorität, Zugänglichkeit, Kooperationsfähigkeit, Lernbereit-schaft, Verpflichtung auf eine pädagogische Grundhaltung gemäss Lehrplan
 Das Schulamt klärt die Eignung der Assistenzpersonen ab.
+
+Anforderungsprofil
+
 Art. 4
-
-Aufgabenbereich
-
 Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Aufrechterhaltung der Arbeitsdisziplin, Aufsicht, Begleitung bei Aktivitäten und Exkursionen.
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 28. November 2007.
 
-Gesetzessammlung Appenzell I. Rh. – August 2009
-35
+Aufgabenbereich
+
+Gesetzessammlung Appenzell I. Rh. – Februar 2010
 
 411.012
 
+36
+
 Art. 5
+Verantwortlichkeit
+
 1
 
 Die Verantwortung für die Planung, den Lernstoff, die Beurteilung der Schülerinnen
 und Schüler, Elterninformation, erzieherische Grundhaltung und Massnahmen liegt
 bei der Lehrkraft.
-
-Verantwortlichkeit
-
 2
 
 Die Lernhelferin / der Lernhelfer unterstellt sich den Bedingungen und Vorgaben
@@ -2067,11 +2080,11 @@ Die Lernhilfe untersteht dem Berufsgeheimnis.
 Beim Einsatz ausserhalb des Klassenverbandes (z.B. Lern- und Aufgabenhilfe) liegt
 die Verantwortlichkeit bei der Assistenzperson.
 Art. 6
-Die Schulgemeinde klärt mit der Haftpflichtversicherung die Abdeckung für die Unterrichtsassistenten im Schadensfalle im gleichen Umfang wie für die Lehrkräfte.
-
 Haftung
 
+Die Schulgemeinde klärt mit der Haftpflichtversicherung die Abdeckung für die Unterrichtsassistenten im Schadensfalle im gleichen Umfang wie für die Lehrkräfte.
 Art. 7
-Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
 
 Entschädigung
+
+Die Entschädigung erfolgt gemäss Vereinbarung zwischen Schulrat und der Assistenzperson zu Lasten der Schulgemeinde.
