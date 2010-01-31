@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100101-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2010)
+du 4 avril 2007 (Etat le 1er février 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -775,8 +775,8 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 (RO 2009 2619), du 28 juin 2009 (RO 2009 3549), le ch. II de l'O du DFF du 17 juillet
 2009 (RO 2009 3731), le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du
 28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
-(RO 2009 5691), du 25 nov. 2009 (RO 2009 6509) et du 23 déc. 2009, en vigueur depuis
-le 1er janv. 2010 (RO 2010 67).
+(RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67) et du
+29 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 531).
 RS 632.10 annexe
 
 11
@@ -1116,7 +1116,7 @@ de boulgour
 pour la fabrication de blé
 dur précuit
 
-6.65
+5.28
 
 pour la fabrication
 d’enzymes pour les
@@ -1143,7 +1143,7 @@ denrées alimentaires
 pour la fabrication de
 pop-corn
 
-7.98
+6.37
 
 2.—
 ––.10
@@ -2802,7 +2802,7 @@ exempt
 
 pour usages techniques
 
-1.70
+1.—
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2811,7 +2811,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.20
+––.10
 
 6.—
 

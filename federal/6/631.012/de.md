@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100101-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2010)
+vom 4. April 2007 (Stand am 1. Februar 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -734,8 +734,8 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
 28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29. Okt. 2009
-(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509) und vom 23. Dez. 2009, in Kraft
-seit 1. Jan. 2010 (AS 2010 67).
+(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67)
+und vom 29. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 531).
 SR 632.10 Anhang
 
 631.012
@@ -1019,7 +1019,7 @@ zur Herstellung
 von vorgekochtem
 Hartweizen
 
-6.65
+5.28
 
 zur Herstellung von
 Futtermittelenzymen
@@ -1102,7 +1102,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-7.98
+6.37
 
 2.––
 2.—
@@ -3059,7 +3059,7 @@ frei
 zu technischen
 Zwecken
 
-1.70
+1.––
 
 als Nährstoff für
 Bakterien bei der
@@ -3068,7 +3068,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.20
+––.10
 
 zur industriellen
 Weiterverarbeitung
