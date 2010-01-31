@@ -3,174 +3,147 @@ jurisdiction: "BL"
 number: "146.94"
 title: "Dienstordnung der Fachstelle Erwachsenenbildung"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/12262/de"
+version: "2010-02-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.94/versions/1052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3081"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 146.94
 
-Dienstordnung
-der Fachstelle Erwachsenenbildung
-Vom 9. September 2003
+Dienstordnung<br>der Fachstelle Erwachsenenbildung
 
-GS 34.1179
+Vom 19.01.2010 (Stand 01.02.2010)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Gesetzes
-vom 6. Juni 19831 über die Organisation des Regierungsrates und der kantonalen
-Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni
-19832 zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-2
+gestützt auf § 8 des Gesetzes vom 6. Juni 1983[^1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni 1983[^2]) zum Verwaltungsorganisationsgesetz,
 
-146.94
+beschliesst:
 
-3
+###### § 1 Unterstellung
 
-Die Dienststellenleitung berät die Direktion in allen Fragen der Erwachsenenbildung und Lehrerinnen- und Lehrerweiterbildung.
-4
-Die Stellvertretung übernimmt bei Abwesenheit der Dienststellenleitung deren
-Aufgaben mit allen dazu gehörenden Rechten und Pflichten.
-§4
-Organisation
-Die Fachstelle gliedert sich in folgende Hauptabteilungen:
-a. Information und Koordination Erwachsenenbildung,
-b. Weiterbildung,
-c. Administration.
-§5
-Organigramm
-Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
-§6
+<sup>1</sup> Die Fachstelle Erwachsenenbildung (FEBL) ist eine Dienststelle der Bildungs-, Kultur- und Sportdirektion (Direktion) und untersteht deren Vorsteherin oder Vorsteher.
 
-§1
-Unterstellung
-Die Fachstelle Erwachsenenbildung (kurz: Fachstelle) ist eine Dienststelle der
-Bildungs-, Kultur- und Sportdirektion (kurz: Direktion) und untersteht deren
-Vorsteherin oder Vorsteher.
-§2
-Aufgaben
-1
-Der Fachstelle obliegt die Informations- und Koordinationsfunktion im gesamten
-Erwachsenenbildungsbereich des Kantons sowie die Koordination und Bereitstellung des Weiterbildungsangebotes in der Lehrerinnen- und Lehrerweiterbildung.
-2
-Die Hauptabteilungen der Fachstelle üben ihre Tätigkeit inhaltlich und operativ
-selbständig aus.
-§3
-Dienststellenleitung
-1
-Die Dienststellenleitung führt die Fachstelle gemäss Leistungsauftrag für die
-Fachstelle und den Führungsrichtlinien der Direktion.
-2
-Zu den Aufgaben der Dienststellenleitung gehört insbesondere:
-a. die Führung der Fachstelle nach innen;
-b. die Vertretung der Fachstelle nach aussen;
-c. der Erlass der Pflichtenhefte für die Mitarbeiterinnen und Mitarbeiter;
-d. die Verantwortung für das Budget der Dienststelle;
-e. die Verantwortung für Personalfragen.
-1
-2
+###### § 2 Aufgaben
 
-GS 28.436, SGS 140
-GS 28.448, SGS 140.1
+<sup>1</sup> Der Dienststelle obliegt die Informations- und Koordinationsfunktion sowie die Förderung und fachliche Weiterentwicklung im gesamten Erwachsenenbildungsbereich des Kantons sowie die Koordination und Bereitstellung des Weiterbildungsangebotes im Schulbereich.
 
-72 - 1.1.2004
+###### § 3 Dienststellenleitung
 
-Hauptabteilung Information und Koordination
-Erwachsenenbildung
-Die Hauptabteilung Erwachsenenbildung hat insbesondere folgende Aufgaben:
-a. Information über Erwachsenenbildungsangebote;
-b. Abschluss von Leistungsvereinbarungen mit Organisationen im Bereich der
-allgemeinen Erwachsenenbildung nach dem Prinzip der Subsidiarität;
-c. Koordination der Erwachsenbildungsangebote kantonaler Schulen;
-d. Zusammenarbeit mit Weiterbildungsinstitutionen bei Projektaufträgen im
-Nachholbereich und Organisation von Kontaktveranstaltungen.
-§7
-Hauptabteilung Weiterbildung
-Die Hauptabteilung Weiterbildung hat insbesondere folgende Aufgaben:
-a. Planung, Organisation und Durchführung von Weiterbildungsangeboten für
-Lehrerinnen und Lehrer sowie für Schulleitungen und Schulbehörden;
-b. Durchführung der Intensivweiterbildung (Semesterkurs);
-c. Organisation der Schulleitungsausbildung in Zusammenarbeit mit Ausbildungsinstitutionen beider Basel;
-d. Unterstützung der Lehrpersonen und Schulen durch Beratung;
-e. Unterstützung der Schulen im pädagogischen und didaktischen Bereich der
-Informatik.
-§8
-Hauptabteilung Administration
-1
-Die Hauptabteilung Administration hat insbesondere folgende Aufgaben:
-a. Leitung des Sekretariates;
-b. Führen der Finanz- und Betriebsbuchhaltung;
+<sup>1</sup> Die Dienststellenleitung führt die Dienststelle gemäss Leistungsauftrag der Dienststelle sowie den Führungsrichtlinien der Direktion.
 
-3
+<sup>2</sup> Zu den Aufgaben der Dienststellenleitung gehören insbesondere:
 
-146.94
+- a. Führung der Dienststelle nach innen;
+- b. Vertretung der Dienststelle nach aussen;
+- c. Erlass der Stellenbeschriebe für die Mitarbeiterinnen und Mitarbeiter;
+- d. Verantwortung für das Budget der Dienststelle;
+- e. Verantwortung für Personalfragen.
 
-c. Controlling der Leistungsaufträge;
-d. Erstellen der Statistik;
-e. Betreuung der Lehrlinge.
-2
-Der Hauptabteilungsleitung obliegt die Stellvertretung der Dienststellenleitung
-bei deren Abwesenheit.
+<sup>3</sup> Die Dienststellenleitung berät die Direktion in allen Fragen der Erwachsenenbildung und der Weiterbildung im Schulbereich.
 
-4
+###### § 4 Organisation
 
-146.94
+<sup>1</sup> Die Dienststelle gliedert sich in folgende Ressorts:
 
-§ 12
-Aufhebung bisherigen Rechts
-Die Verordnung vom 4. Dezember 19901 über die Lehrerinnen- und Lehrerfortbildung wird aufgehoben.
-§ 13
-In-Kraft-Treten
-Diese Dienstordnung tritt rückwirkend auf den 1. August 2003 in Kraft.
+- a. Weiterbildungsmonitoring
+- b. Angebote
+- c. Projekte
+- d. Förderung
 
-§9
-Kommission Erwachsenenbildung
-Der Fachstelle ist eine Kommission Erwachsenenbildung (kurz: Kommission)
-beigegeben, die beratende Funktion ausübt.
-2
-Die Kommission berät die Fachstelle in folgenden Bereichen:
-a. Bestimmen von inhaltlichen Schwerpunkten und Prioritäten für Jahresprogramme;
-b. Festlegen von Kriterien für die subsidiäre Unterstützung von Erwachsenenbildungsveranstaltungen;
-c. Lösung von Koordinationsfragen;
-d. Planung und Evaluation von Forumsveranstaltungen;
-e. Erstellen von Projektaufträgen für neue Schwerpunkte;
-f. Festlegen von Qualitäts- und Evaluationskriterien.
-3
-Sie besteht aus 9 Mitgliedern und wird vom Regierungsrat gewählt.
-4
-Die Kommission setzt sich zusammen aus Vertreterinnen und Vertretern der
-Lehrerschaft, der öffentlichen und privaten Erwachsenenbildung und der Wirtschaft.
-5
-Die Bildungs-, Kultur- und Sportdirektion schlägt die Mitglieder zur Wahl vor.
-6
-Die Leitung der Fachstelle gehört der Kommission von Amtes wegen an und
-führt den Vorsitz.
-1
+<sup>2</sup> Den Ressortleitungen obliegen insbesondere folgende Aufgaben:
 
-§ 10
-Forum Erwachsenenbildung
-1
-Das Forum Erwachsenenbildung (kurz: Forum) dient der gegenseitigen Information und Meinungsbildung und hilft, Schwerpunkte für die Planung der Erwachsenenbildung zu finden.
-2
-Es besteht aus Vertretungen aller an der Erwachsenenbildung interessierten
-Kreise und tagt in der Regel zweimal im Jahr.
-3
-Die Kommission lädt die im Forum zusammengefassten interessierten Kreise zu
-den Sitzungen ein. Die Teilnehmenden werden in der Regel durch die angeschriebenen interessierten Kreise delegiert.
+- a. selbständige Führung ihrer Ressorts in fachlicher Hinsicht;
+- b. Führung der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter.
 
-1
+###### § 5 Geschäftsleitung
 
-72 - 1.1.2004
+<sup>1</sup> Die Dienststellenleitung bildet zusammen mit den Ressortleitungen die Geschäftsleitung.
 
-GS 30.446, SGS 146.94
+<sup>2</sup> Der Geschäftsleitung obliegen insbesondere folgende Aufgaben:
 
-5
+- a. Beratung der Dienststellenleitung in Strategie- und Grundsatzfragen;
+- b. Beratung der Dienststellenleitung in finanziellen Belangen;
+- c. Planung und Koordination von ressortübergreifenden Projekten und Geschäften;
+- d. Vorschlag der Mitglieder für die Arbeitsgruppen zur Vernetzung.
 
-Organigramm der Fachstelle Erwachsenenbildung
+###### § 6 Organigramm
 
-72 - 1.1.2004
+<sup>1</sup> Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
 
-146.94
+###### § 7 Ressort Weiterbildungsmonitoring
+
+<sup>1</sup> Das Ressort Weiterbildungsmonitoring hat insbesondere folgende Aufgaben:
+
+- a. Systematische Beobachtung, Erhebung und Aufbereitung von Informationen und aktuellem Fachwissen zu Weiterbildung und Lebenslangem Lernen;
+- b. Beratung und Unterstützung der politischen Instanzen zu Fachfragen im Bereich Weiterbildung und Aufbereitung von Entscheidungsgrundlagen für die Weiterbildungspolitik und -planung, Ausarbeitung von Konzepten zu Rahmenbedingungen von Weiterbildung;
+- c. Öffentlichkeitsarbeit zu Weiterbildungspolitik, -entwicklungen und -angeboten für diverse Kundengruppen;
+- d. Unterhalt einer anwenderfreundlichen Internetseite;
+- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+
+###### § 8 Ressort Angebote
+
+<sup>1</sup> Das Ressort Angebote hat insbesondere folgende Aufgaben:
+
+- a. Bereitstellung von formalisierten und/oder fallspezifischen Weiterbildungsangeboten und Support in den Bereichen Weiterbildung Schule, Schulberatung, ICT Schulen (Informations- und Kommunikationstechnologien für Schulen);
+- b. Erstellung des Weiterbildungsprogramms für Schulbeteiligte zum Erwerb oder zur Weiterentwicklung unterschiedlichster Kompetenzen;
+- c. Vermittlung des methodisch-didaktischen Wissens zur Integration der Informations- und Kommunikationstechnologien im Unterricht sowie deren Support;
+- d. professionelle und situationsgerechte Beratung für Schulbeteiligte in Form von nicht formalisierter Weiterbildung bei strukturellen und inhaltlichen Entwicklungen;
+- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+
+<sup>2</sup> Die Ressortleitung obliegt der Dienststellenleitung.
+
+###### § 9 Ressort Projekte
+
+<sup>1</sup> Das Ressort Projekte hat insbesondere folgende Aufgaben:
+
+- a. Entwicklung und Leitung von Projekten in der Erwachsenenbildung und im pädagogischen Bereich;
+- b. Aufnahme von fachlichen und politischen Entwicklungen sowie Förderung von deren Umsetzung und Verknüpfung bezüglich der praktischen Bedürfnisse im kantonalen Kontext;
+- c. Entwicklung von entsprechenden Konzepten und Massnahmenkatalogen zuhanden politischer oder umsetzender Instanzen;
+- d. Erstellen von Weiterbildungskonzepten und Massnahmen aufgrund politischer Entscheide für die gezielte Weiterbildung von Schulbeteiligten;
+- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler, regionaler und schweizerischer Ebene.
+
+###### § 10 Ressort Förderung
+
+<sup>1</sup> Das Ressort Förderung hat insbesondere folgende Aufgaben:
+
+- a. Initiierung, Begleitung und Unterstützung von Massnahmen zu gesellschaftlich relevanten Themen und der Förderung des Lebenslangen Lernens, Konzeption und Umsetzung gezielter Kampagnen zu aktuellen gesellschaftlichen Themen;
+- b. subsidiäre finanzielle Unterstützung von Angeboten, Projekten und Erwachsenenbildungs-Institutionen gemäss den kantonalen Förderkriterien und der Verordnung über die Weiterbildung;
+- c. Abschluss und Controlling von programmbezogenen Leistungsvereinbarungen und Projektvereinbarungen bis max. 50'000 Fr. Die Leistungs- und Projektvereinbarungen werden vor Vertragsabschluss der Rechtsabteilung und dem Controlling der Direktion zur Prüfung eingereicht;
+- d. Erteilung von Kostengutsprachen für Schulleitungen und Lehrpersonen für SCHIWE (Schulinterne Weiterbildung) und von externen Weiterbildungsveranstaltungen;
+- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+
+###### § 11 Vernetzungsgremien
+
+<sup>1</sup> Mit dem Ziel, den Austausch zu aktuellen Bildungsentwicklungen und dem daraus resultierenden Weiterbildungsbedarf zwischen den an Weiterbildung beteiligten Dienststellen und Schulstufenvertretungen sowie Wirtschaft und Weiterbildungsanbietenden zu fördern, kann die Dienststelle bei der Direktion Antrag auf Einsetzung von entsprechenden Arbeitsgruppen stellen. Die Dienststelle schlägt die Mitglieder für diese Arbeitsgruppen vor.
+
+###### § 12 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Dienstordnung vom 9. September 2003[^3] der Fachstelle Erwachsenenbildung wird aufgehoben.
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Diese Dienstordnung tritt am 1. Februar 2010 in Kraft.
+
+GS 37.0009
+
+# Anhänge
+
+- [Anhang 1: Organigramm](https://bl.clex.ch/api/annex_document_dictionaries/652)
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | GS 37.0009 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | GS 37.0009 |
+
+[^1]: GS 28.436, SGS 140
+[^2]: GS 28.448, SGS 140.1
+[^3]: GS 34.1179, SGS 146.94
