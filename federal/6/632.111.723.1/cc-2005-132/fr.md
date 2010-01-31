@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100101-fr-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er janvier 2010)
+du 27 janvier 2005 (Etat le 1er février 2010)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-115,80
-251,65
-566,65
+113,05
+244,40
+553,55
 
-136,90
-300,40
-724,45
+119,65
+271,45
+656,90
 
 4
 5
@@ -174,9 +174,9 @@ BUT
 
 (eUE = cUE + d )
 
-115,80
-251,65
-566,65
+113,05
+244,40
+553,55
 
 (e monde = c monde + d )
 Somme
@@ -185,12 +185,12 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-136,90
-300,40
-724,45
+119,65
+271,45
+656,90
 
 Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du
-8 janv. 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 365).
+12 fév. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 659).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
@@ -231,11 +231,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-648,70
+628,30
 
 =
 
-332,00
+324,10
 
 Autres exportations7
 
@@ -265,11 +265,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-778,10
+714,70
 
 =
 
-392,30
+342,50
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -302,11 +302,11 @@ par 100 kg
 
 =
 
-687,50
+671,70
 
 =
 
-291,60
+279,10
 
 Sous réserve de l’art. 2, al. 2.
 
@@ -342,11 +342,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-880,00
+798,00
 
 =
 
-286,40
+255,90
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures.
