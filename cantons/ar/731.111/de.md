@@ -1,37 +1,959 @@
 ---
 jurisdiction: "AR"
 number: "731.111"
-title: "Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen"
+title: "Strassenverordnung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/187030/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/7283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2016"
 format: "pdf"
 ---
 
-889
+731.111
+
+Strassenverordnung
+(StrV)
+vom 19. Januar 2010 (Stand 1. Februar 2010)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 91 des Strassengesetzes vom 26. Oktober 20091),
+beschliesst:
+
+I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
+Strassenklassen, Begriffe
+a) Kantonsstrassen (Art. 6 StrG)
+
+1
+
+Hochleistungsstrassen (HLS)2) sind dem Motorfahrzeugverkehr vorbehaltene Strassen, die übergeordnete Netzfunktion erfüllen. Sie leiten grosse Verkehrsströme und verbinden überregionale und regionale Gebiete.
+2
+
+Hauptverkehrsstrassen (HVS)3) dienen dem gemischten Verkehr. Sie verbinden Regionen, regionale Zentren und grössere Siedlungsgebiete und haben überregionale, regionale und zwischenörtliche Bedeutung im Strassennetz. Zusammen mit den Hochleistungsstrassen bilden sie das übergeordnete Strassennetz.
+3
+
+Regionalverbindungsstrassen (RVS) und Lokalverbindungsstrassen (LVS)4)
+dienen dem gemischten Verkehr. RVS verbinden einzelne Ortschaften und
+Siedlungsgebiete einer Region. LVS stellen lokale Verbindungen innerhalb
+von Ortschaften und Siedlungsgebieten her. Ausserhalb besiedelter Gebiete
+ergänzen und verfeinern sie das übergeordnete Strassennetz. Innerhalb besiedelter Gebiete übernehmen sie auch Sammel- und Erschliessungsfunktionen.
+
+1)
+
+StrG (bGS 731.11)
+SN 640041
+3)
+SN 640042
+4)
+SN 640043
+2)
+
+1133
+
+1
+
+731.111
+Art. 2
+
+Ausserrhodische Gesetzessammlung
+
+b) Sammelstrassen (Art. 7 Abs. 1 lit. a StrG)
+
+1
+
+Sammelstrassen (SS)1) sind Strassen innerhalb besiedelter Gebiete mit örtlicher Bedeutung im Gemeindestrassennetz. Sie sammeln den Verkehr aus
+den Erschliessungsstrassen und führen ihn zu Strassen des gleichen Typs
+oder zu Kantonsstrassen. Sie stellen die lokalen Verbindungen zwischen
+den einzelnen Quartieren einer Ortschaft oder einzelner Gemeindeteile sicher.
+2
+
+Die Gemeinden können die Sammelstrassen einteilen in:
+
+a)
+b)
+3
+
+verkehrsorientierte Hauptsammelstrassen (HSS);
+siedlungsorientierte Quartiersammelstrassen (QSS).
+
+Sammelstrassen stehen dem allgemeinen Motorfahrzeugverkehr offen.
+
+Art. 3
+
+c) Erschliessungsstrassen (Art. 7 Abs. 1 lit. b StrG)
+
+1
+
+Erschliessungsstrassen (ES)2) sind Strassen innerhalb besiedelter Gebiete
+mit quartierinterner Bedeutung im Gemeindestrassennetz. Sie erschliessen
+einzelne Parzellen oder Gebäude inner- und ausserhalb der Bauzonen und
+führen den Verkehr zu den Sammelstrassen.
+2
+
+Die Gemeinden können die Erschliessungsstrassen einteilen in:
+
+a)
+b)
+c)
+
+Quartiererschliessungsstrassen (QES);
+Zufahrtsstrassen (ZS);
+Zufahrtswege (ZW).
+
+3
+
+QES erschliessen grössere Siedlungsgebiete (bis zu 250 Wohneinheiten
+oder gleichwertiges Verkehrsaufkommen). ZS dienen der Erschliessung kleinerer Gebiete mit geringer Verkehrsdichte (bis zu 75 Wohneinheiten oder
+gleichwertiges Verkehrsaufkommen). Beide stehen dem allgemeinen Motorfahrzeugverkehr in der Regel offen.
+4
+
+ZW erschliessen Restgebiete, einzelne Parzellen oder Gebäude (bis zu 10
+Wohneinheiten innerhalb der Bauzonen bzw. bis zu 5 Wohneinheiten ausserhalb der Bauzonen oder gleichwertiges Verkehrsaufkommen). Zufahrtswege stehen dem allgemeinen Motorfahrzeugverkehr in der Regel nicht offen.
+
+1)
+2)
+
+2
+
+SN 640044
+SN 640045
+
+Ausserrhodische Gesetzessammlung
+
+Art. 4
+
+731.111
+
+d) Land- und forstwirtschaftliche Güterstrassen
+(Art. 7 Abs. 1 lit. c StrG)
+
+1
+
+Land- und forstwirtschaftliche Güterstrassen (GS) sind Strassen ausserhalb besiedelter Gebiete. Sie dienen der Erschliessung von Grundstücken
+oder Gebieten ausserhalb der Bauzonen oder der Verbindung grösserer
+land- und forstwirtschaftlich genutzter Gebiete mit dem besiedelten Gebiet.
+2
+
+Die GS umfassen untergeordnete Erschliessungsstrassen ausserhalb der
+Bauzonen sowie die Strassen der Land- und Forstwirtschaft.
+3
+
+Sie stehen dem allgemeinen Motorfahrzeugverkehr in der Regel nicht offen.
+Art. 5
+
+e) Wege (Art. 7 Abs. 1 lit. d StrG)
+
+1
+
+Öffentliche Wege (inkl. Treppen) (W) liegen abseits von öffentlichen Strassen und dienen nicht dem Motorfahrzeugverkehr. Sie stehen dem allgemeinen Fussgängerverkehr in der Regel offen.
+2
+
+Die öffentlichen Wege können durch Fuss-, Wander- und Radwegnetze
+überlagert sein.
+Art. 6
+
+Strassenverzeichnis (Art. 8 StrG)
+
+1
+
+Die Strassenverzeichnisse von Kanton und Gemeinden haben mindestens
+folgende Angaben zu enthalten:
+a)
+b)
+c)
+d)
+e)
+2
+
+Streckenbezeichnung oder Strassenname;
+Strassenklasse;
+Eigentumsverhältnisse;
+Länge des Strassenstücks;
+Strassenplan (Übersichtsplan).
+
+Kanton und Gemeinden führen ihre Verzeichnisse laufend nach.
+
+3
+
+Die Kantons- und Gemeindestrassen sowie die öffentlichen Strassen im
+privaten Eigentum sind mit ihren Bestandteilen im Strassenplan grafisch zu
+dokumentieren und nachzuführen.
+4
+
+Der Strassenplan ist in elektronischer Form im Geoinformationssystem zu
+veröffentlichen. Das Departement Bau und Umwelt gibt ein Datenmodell vor
+und regelt die Darstellung.
+
+3
+
+731.111
+Art. 7
+1
+
+Ausserrhodische Gesetzessammlung
+
+Parzellierung (Art. 11 StrG)
+
+Als selbständige Grundstücke ins Grundbuch aufzunehmen sind:
+
+a)
+b)
+c)
+
+Kantons- und Gemeindestrassen;
+Trottoirs, Geh- und Radwege entlang von Kantonsstrassen;
+bestehende oder geplante Strassen privater Eigentümer, die von der
+Gemeinde zu Eigentum übernommen werden.
+
+Art. 8
+
+Strassennamen und Hausnummern
+
+1
+
+Die Bezeichnung der Namen der Strassen und der zugehörigen Hausnummern ist Sache der Gemeinden.
+
+II. Strassenbenützung
+Art. 9
+
+(2.)
+
+Vorübergehende Verkehrsbeschränkungen und -anordnungen
+(Art. 15 Abs. 2 StrG)
+
+1
+
+Vorübergehende Verkehrsbeschränkungen und -anordnungen wegen Bauund Unterhaltsarbeiten sind der Kantonspolizei vorgängig zu melden.
+2
+
+Die Signalisation für vorübergehende Verkehrsbeschränkungen und -anordnungen aufgrund gesteigerten Gemeingebrauchs besorgen die Gesuchsteller nach den Anordnungen der Kantonspolizei.
+Art. 10
+
+Verfahren für den Erlass von Verkehrsbeschränkungen und -anordnungen (Art. 15 StrG)
+
+1
+
+Verkehrsbeschränkungen und -anordnungen im Sinne von Art. 3 Abs. 3
+und 4 des Strassenverkehrsgesetzes1), die durch Vorschrifts- oder Vortrittssignale oder durch andere Signale mit Vorschriftscharakter angezeigt werden, sind von der zuständigen Behörde nach Art. 15 StrG zu verfügen und
+im ordentlichen Publikationsorgan mit Rechtsmittelbelehrung zu veröffentlichen.2) Die Auflagefrist beträgt 20 Tage.
+2
+
+Innerhalb der Auflagefrist kann bei der verfügenden Behörde schriftlich Einsprache erhoben werden. Die Einsprache ist mit einem bestimmten und begründeten Begehren zu versehen.
+1)
+2)
+
+4
+
+SVG (SR 741.01)
+Art. 107 Abs. 1 Signalisationsverordnung (SSV; SR 741.21)
 
 Ausserrhodische Gesetzessammlung
 
 731.111
 
-Verordnung
-zum Gesetz vom 30. April 1972
-über die Staatsstrassen
-Änderung vom 13. September 20041)
-Der Kantonsrat des Kantons Appenzell A.Rh.
-beschliesst:
+3
 
-I.
-Die Verordnung zum Gesetz vom 30. April 1972 über die Staatsstrassen wird
-wie folgt geändert:
-Art. 30
-(Abs. 1, 2, 3 lit. d–i und 4 unverändert)
-Abs. 3 lit. a–c, aufgehoben
+Die Einsprachelegitimation richtet sich nach Art. 32 des Gesetzes über die
+Verwaltungsrechtspflege3).
+Art. 11
 
-II.
-Die Änderung tritt am 1. Januar 2005 in Kraft.
+Bewilligungs- und Konzessionierungsverfahren (Art. 17, 18 und
+19 StrG)
+
+1
+
+Die Gesuche um Bewilligungen und Konzessionen nach Art. 17–19 des
+Gesetzes sind in der Regel einen Monat vor der geplanten Inanspruchnahme einer öffentlichen Strasse mit den erforderlichen Unterlagen bei der zuständigen Behörde einzureichen.
+2
+
+Sind von der bewilligungs- oder konzessionspflichtigen Nutzung verschiedene Gemeinwesen betroffen, so ist das Gesuch bei jenem Gemeinwesen
+einzureichen, das von der geplanten Nutzung am stärksten betroffen ist.
+3
+
+Die zuständige Behörde entscheidet über das Gesuch, eingeschlossen die
+Erhebung von Gebühren, einvernehmlich mit den zuständigen Behörden der
+übrigen betroffenen Gemeinwesen.
+4
+
+Ist die geplante Nutzung baubewilligungspflichtig, ist das Baubewilligungsverfahren das massgebliche Leitverfahren.
+Art. 12
+
+Verkehrskonzept (Art. 17 Abs. 5 StrG)
+
+1
+
+Im Verkehrskonzept werden insbesondere die Massnahmen zur Sicherung
+des Verkehrs, die erforderlichen Umleitungen, der Ordnungsdienst sowie die
+Parkraumbewirtschaftung festgelegt.
+Art. 13
+
+Leitungskataster (Art. 19 StrG)
+
+1
+
+Die Werkleitungseigentümer haben über ihre Werkleitungen einen Kataster
+zu führen.
+2
+
+Der Leitungskataster gibt Auskunft über Lage und Art der Leitungen und
+Schächte.
+3
+
+Die Werkleitungseigentümer stellen den Leitungskataster den Strasseneigentümern kostenlos und, falls vorhanden, digital zur Verfügung.
+
+3)
+
+VRPG (bGS 143.1)
+
+5
+
+731.111
+
+Ausserrhodische Gesetzessammlung
+
+III. Strassenbau
+Art. 14
+1
+
+(3.)
+
+Begriffe (Art. 23 StrG)
+
+Als Neubau gilt die Erstellung einer neuen Strasse.
+
+2
+
+Als Ausbau gilt die Erweiterung und wesentliche Verbesserung einer bestehenden Strasse durch Verbreiterung, Erstellen eines Trottoirs, Geh- oder
+Radwegs und dergleichen, die Strassenverlegung, mit der keine zusätzliche
+Verbindung geschaffen wird, sowie der Strassenrückbau.
+3
+
+Als Gesamterneuerung gilt der Ersatz von bestehenden Strassenabschnitten und Anlageteilen zum Zweck der Anpassung der Strasse an die technischen Erfordernisse wie die Verbesserung des Normalprofils, die Erhöhung
+der Tragfähigkeit, die Erneuerung der Entwässerung sowie die Erstellung
+von (begehbaren) Banketten.
+Art. 15
+1
+
+Fachstelle des Kantons für den Langsamverkehr ist das Planungsamt.
+
+Art. 16
+1
+
+Fachstelle Langsamverkehr (Art. 25 Abs. 2 StrG)
+
+Technische Vorschriften
+a) Kantonsstrassen
+
+Die nutzbare Fahrbahnbreite der Kantonsstrassen beträgt mindestens:
+
+a)
+b)
+c)
+d)
+
+bei Hochleistungsstrassen:
+bei Hauptverkehrsstrassen:
+bei Regionalverbindungsstrassen:
+bei Lokalverbindungsstrassen:
+
+7.50 m;
+6.50 m;
+6.00 m;
+5.50 m.
+
+2
+
+Bei bestehenden Strassen mit geringem Verkehrsaufkommen können die
+Minimalbreiten unterschritten werden, sofern die Verkehrssicherheit gewährleistet bleibt.
+3
+
+Im Übrigen erfolgt der Strassenbau nach den anerkannten Regeln der
+Strassenbautechnik, insbesondere den Normen des Schweizerischen Verbandes der Strassenfachleute.
+4
+
+Von den anerkannten Regeln der Strassenbautechnik kann im Sinne von
+einfacheren und kostengünstigeren Standards abgewichen werden, wenn
+die Verhältnisse es zulassen.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+Art. 17
+
+731.111
+
+b) Gemeindestrassennetz
+
+1
+
+Sind in einem kommunalen Reglement oder einem Sondernutzungsplan
+keine technischen Vorschriften (Fahrbahnbreite, Anzahl Fahrspuren, Anzahl
+Trottoirs, maximale Steigung etc.) geregelt, erfolgt der Strassenbau nach
+den anerkannten Regeln der Strassenbautechnik, insbesondere den Normen des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute.
+2
+
+Im Übrigen gilt Art. 16 sinngemäss.
+
+Art. 18
+
+c) Signalisation
+
+1
+
+Soweit die Signalisation nicht durch die Bundesgesetzgebung über den
+Strassenverkehr geregelt ist, sind die Normen des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute sowie die Vollzugshilfen des Bundes zu beachten.
+Art. 19
+
+d) Strassenentwässerung
+
+1
+
+Bezüglich der Strassenentwässerung und der Behandlung des Strassenabwassers sind die Richtlinien des Verbandes Schweizer Abwasser- und Gewässerschutzfachleute1) sowie des Bundesamtes für Umwelt2) zu beachten.
+Art. 20
+
+e) Beleuchtung (Art. 48 StrG)
+
+1
+
+Bezüglich der Beleuchtung sind die Normen des Schweizerischen Verbandes der Strassen- und Verkehrfachleute sowie der Schweizer Licht Gesellschaft zu beachten.
+Art. 21
+
+Auflage- und Anzeigeverfahren (Art. 37 StrG)
+
+1
+
+Das Auflage- und Anzeigeverfahren wird bei Kantonsstrassen durch das
+Tiefbauamt, bei Gemeindestrassen und öffentlichen Strassen privater Eigentümer durch die zuständige Gemeindebehörde durchgeführt.
 
 1)
 
-Vgl. lf. Nr. 887
+2)
+
+Richtlinie zur Versickerung, Retention und Ableitung von Niederschlagswasser in
+Siedlungsgebieten
+Wegleitung über den Gewässerschutz bei der Entwässerung von Verkehrswegen
+
+7
+
+731.111
+Art. 22
+
+Ausserrhodische Gesetzessammlung
+
+Landerwerb (Art. 44 StrG)
+
+1
+
+Die Verhandlungen mit den Grundeigentümerinnen und Grundeigentümern
+über den Erwerb der Rechte, Entschädigungen, Anpassungen und dergleichen werden bei Kantonsstrassen durch das Tiefbauamt, bei Gemeindestrassen durch die zuständige Gemeindebehörde geführt.
+2
+
+Im Zeitpunkt der Inanspruchnahme der Rechte sind 70 Prozent des Kaufpreises auszuzahlen, sofern dieser feststeht. Die Schlussabrechnung erfolgt
+nach der Vermarkung und der grundbuchamtlichen Bereinigung.
+
+IV. Strasse und angrenzendes Gebiet
+Art. 23
+
+(4.)
+
+Einfriedungen
+
+1
+
+Erstellung und Unterhalt von künstlichen Einfriedungen entlang von Strassen wie Mauern, Zäune und dergleichen, die nicht Bestandteil der Strassenanlage sind, ist Sache der Anstösser.
+2
+
+Einfriedungen sind in Art und Materialien so auszuführen, dass sie die Sicherheit der Verkehrsteilnehmer nicht gefährden. Zäune sind schneedurchlässig zu erstellen.
+Art. 24
+
+Ersatz von Stützmauern
+
+1
+
+Stützmauern in privatem Unterhalt entlang von Strassen können mit Zustimmung der Grundeigentümerin oder des Grundeigentümers durch eine
+Böschung ersetzt werden.
+2
+
+Wird dadurch die Unterhaltspflicht wesentlich erleichtert, können die Unterhaltspflichtigen zur Beitragsleistung herangezogen werden. Durch die Erstellung der Böschung dürfen dem Gemeinwesen keine Lasten entstehen.
+Art. 25
+
+Mangelnder Unterhalt von Bauten, Anlagen, Einfriedungen und
+Pflanzen (Art. 54 StrG)
+
+1
+
+Zur Durchsetzung von Art. 54 des Gesetzes setzt die zuständige Behörde
+dem Anstösser eine angemessene Frist zur Herstellung des gesetzlichen
+Zustandes verbunden mit der Androhung der Ersatzvornahme auf Kosten
+der Pflichtigen.
+2
+
+Bei unmittelbarer Gefahr ist die zuständige Behörde berechtigt, den gesetzlichen Zustand sofort selber oder durch Dritte herzustellen.
+8
+
+Ausserrhodische Gesetzessammlung
+
+Art. 26
+
+731.111
+
+Abstellplätze für Motorfahrzeuge
+
+1
+
+Zu- und Wegfahrten bei Abstellplätzen für Motorfahrzeuge entlang von öffentlichen Strassen sind so zu erstellen, dass die Verkehrssicherheit dauernd gewährleistet ist.
+2
+
+Bei Abstellplätzen entlang von Kantonsstrassen ist eine Wendemöglichkeit
+abseits der Strasse zu schaffen, sofern dies für den Gesuchsteller oder die
+Gesuchstellerin zumutbar ist.
+Art. 27
+
+Einfriedungen, Stützmauern und Hecken entlang von Trottoirs,
+Geh- und Radwegen innerorts (Art. 60 Abs. 2 StrG)
+
+1
+
+Nicht baubewilligungspflichtige neue Einfriedungen und Stützmauern dürfen innerorts entlang von Trottoirs, Geh- und Radwegen direkt an diese erstellt werden, wenn die zuständige Behörde vorgängig informiert wurde und
+innert 20 Tagen seit Eingang der Mitteilung das Vorhaben nicht verweigert.
+2
+
+Hecken dürfen innerorts entlang von Trottoirs, Geh- und Radwegen näher
+als einen Meter an diese gepflanzt werden, sofern sie unter Schnitt gehalten
+werden können.
+3
+
+Art. 65 Abs. 2 des Gesetzes bleibt in jedem Fall vorbehalten.
+
+Art. 28
+
+Beeinträchtigung des Lichtraumprofils (Art. 66 StrG)
+
+1
+
+Pflanzen entlang von Strassen sind jedes Jahr bis spätestens Ende Oktober zurückzuschneiden.
+2
+
+Durch Publikation in den amtlichen Publikationsorganen können die zuständigen Behörden jeweils rechtzeitig auf die Pflicht zur Freihaltung des
+Lichtraumprofils von Strassen aufmerksam machen. Dabei weisen sie darauf hin, dass nach Ablauf einer Frist von vier Wochen seit der Publikation
+die notwendigen Arbeiten im Unterlassungsfall auf Kosten der Pflichtigen
+durch den Unterhaltsdienst der betroffenen Gemeinwesen oder durch Dritte
+ausgeführt werden.
+Art. 29
+
+Technische Ausgestaltung und Lage von Zufahrten, Zugängen
+und Strasseneinmündungen (Art. 67 StrG)
+
+1
+
+Zufahrten und Strasseneinmündungen sind in der Regel so weit mit einem
+Belag zu versehen, dass kein Kies auf die Strasse geschleppt oder geschwemmt wird.
+
+9
+
+731.111
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Für die Erstellung von Zufahrten, Zugängen und Strasseneinmündungen
+sind im Übrigen die einschlägigen Normen des Schweizerischen Verbandes
+der Strassenfachleute massgebend. In besonderen Fällen können Abweichungen bewilligt werden.
+3
+
+Türen und Tore von Einfriedungen und Bauten sind gegen die Strasse hin
+so anzubringen, dass beim Öffnen kein öffentlicher Grund in Anspruch genommen wird.
+4
+
+Zufahrten und Strasseneinmündungen haben allen Grundstücken zu dienen, die unter dem Gesichtspunkt des Strassenverkehrs zweckmässigerweise über sie erschlossen werden. Ausnahmen werden nur bewilligt, wenn
+eine zweckmässige Erschliessung anders nicht möglich ist.
+
+V. Beiträge der Gemeinden
+Art. 30
+
+(5.)
+
+Teilzahlungen (Art. 75 StrG)
+
+1
+
+Die Gemeinden sind verpflichtet, für bereits ausgeführte Arbeiten Teilzahlungen zu leisten.
+
+VI. Perimeterverfahren (Art. 82 ff. StrG)
+Art. 31
+
+(6.)
+
+Zuständigkeiten
+
+1
+
+Das Perimeterverfahren wird bei Kantonsstrassen vom Departement Bau
+und Umwelt, bei Gemeindestrassen von der zuständigen Gemeindebehörde
+durchgeführt.
+2
+
+Die zuständige Gemeindebehörde kann für das Perimeterverfahren eine
+Perimeterkommission einsetzen. Die Kommission besteht aus der Präsidentin resp. dem Präsidenten und mindestens zwei weiteren Mitgliedern.
+Art. 32
+
+Perimeterbeitragsplan
+
+1
+
+Die zuständige Behörde erstellt den Perimeterbeitragsplan.
+
+2
+
+Der Perimeterbeitragsplan enthält:
+
+a)
+b)
+10
+
+einen Perimeterumgrenzungsplan (Perimeterplan);
+den Kostenvoranschlag des Bauprojekts;
+
+Ausserrhodische Gesetzessammlung
+
+c)
+d)
+e)
+f)
+
+die beitragspflichtigen Grundstücke mit der anrechenbaren Fläche (Perimeterfläche);
+die Anteile der Grundeigentümerinnen und Grundeigentümer (insgesamt und je Grundstück);
+den Anteil der Gemeinde;
+allfällige Anteile Dritter.
+
+Art. 33
+1
+
+731.111
+
+Perimeterumgrenzungsplan (Perimeterplan)
+
+Der Perimeterumgrenzungsplan enthält:
+
+a)
+
+b)
+c)
+
+Grundstücksgrenze, Grundstücksnummer (Parz. Nr.), bestehende Gebäude, umliegende Strassen mit Namen und Klassenzuteilung, Massstab, Datum, Nordrichtung;
+Markierung des Perimeterobjekts (Beginn und Ende);
+Umgrenzung der in den Perimeter einbezogenen Grundstücke.
+
+Art. 34
+
+Berechnung der Perimeteranteile
+a) Im Allgemeinen
+
+1
+
+Die Höhe des Sondervorteils der einzelnen Grundstücke berechnet sich
+nach dem Flächen- und Vorteilsprinzip schematisch nach folgender Formel:
+Perimeterfläche x Nutzungsfaktor x Korrekturfaktor = Perimeterpunkte (in
+Prozent)
+Art. 35
+
+b) Perimeterfläche
+
+1
+
+Weist ein Grundstück mehrere Nutzungsarten auf, ist die Perimeterfläche
+pro Nutzungszone und Nutzungsart aufzuteilen.
+2
+
+Bei Grundstücken innerhalb der Bauzonen erfolgt die Aufteilung der Perimeterfläche nach Nutzungszonen, bei Grundstücken ausserhalb der Bauzonen nach den unterschiedlichen Nutzungsarten wie Wiese, Wald, Wohnhaus, Ökonomiegebäude usw.
+3
+
+Nicht zur anrechenbaren Grundstücksfläche gehören andere öffentliche
+Strassen sowie die Strassenfläche der projektierten Strasse (Perimeterobjekt).
+
+11
+
+731.111
+Art. 36
+
+Ausserrhodische Gesetzessammlung
+
+c) Nutzungsfaktor
+
+1
+
+Für Perimeterflächen innerhalb der Bauzonen gelten, sofern in der kommunalen Bauordnung nichts anderes bestimmt ist, folgende Richtlinien:
+Perimeterfläche
+
+Nutzungsfaktor
+
+W1: Wohnzone eingeschossig
+
+0.350
+
+W2: Wohnzone zweigeschossig
+
+0.400
+
+OE: Zone für öffentliche Bauten und
+Anlagen
+
+0.500
+
+WG2: Wohn-Gewerbezone zweigeschossig
+
+0.500
+
+W3: Wohnzone dreigeschossig
+
+0.600
+
+WG3: Wohn-Gewerbezone dreigeschossig
+
+0.650
+
+G3: Gewerbezone dreigeschossig
+
+0.700
+
+W4: Wohnzone viergeschossig
+
+0.700
+
+WG4: Wohn-Gewerbezone viergeschossig
+
+0.750
+
+G4: Gewerbezone viergeschossig
+
+0.800
+
+I4: Industriezone viergeschossig
+
+0.800
+
+G5: Gewerbezone fünfgeschossig
+
+0.850
+
+I5: Industriezone fünfgeschossig
+
+0.900
+
+IE: Intensiverholungszone
+
+0.500–0.900
+
+KZ: Kurzone
+
+0.500–1.000
+
+K: Kernzone
+
+0.800–1.000
+
+GRi: Grünzone (je nach Nutzungsart)
+
+0.200–0.500
+
+2
+
+Für Perimeterflächen ausserhalb der Bauzonen gelten, sofern in der kommunalen Bauordnung nichts anderes bestimmt ist, folgende Richtlinien:
+Perimeterfläche
+
+Nutzungsfaktor
+
+Wiesland (unüberbaut, normale Nut- 0.010
+12
+
+Ausserrhodische Gesetzessammlung
+
+Perimeterfläche
+
+731.111
+
+Nutzungsfaktor
+
+zung)
+extensiv genutztes Land (z.B. Magerwiese, Streue etc.)
+
+0.003–0.005
+
+intensiv genutztes Land (z.B. Obstbaumanlagen)
+
+0.015
+
+Wald (Normalbewirtschaftung)
+
+0.005
+
+Wald (extensive Nutzung; z.B.
+schlecht zugänglich)
+
+0.003
+
+Übriges Gemeindegebiet (je nach
+Lage und Nutzung)
+
+0.010–0.100
+
+Übriges Gemeindegebiet (unproduk- 0.000–0.005
+tives Land)
+Wohnhäuser in Landwirtschaftzonen 0.400
+(Bauernhäuser)
+Ökonomiegebäude (Scheune, Remi- 0.400
+se, Schopf)
+andere Bauten je nach Nutzungsintensität
+
+0.350–1.000
+
+3
+
+Fehlt in der kommunalen Bauordnung eine Nutzungsziffer oder stimmt die
+tatsächliche Nutzung eines Grundstücks nicht mit der Bauordnung überein,
+geht die tatsächliche Nutzung (Ist-Zustand) in der Regel vor.
+Art. 37
+
+d) Korrekturfaktor
+
+1
+
+Mit dem Korrekturfaktor ist die Lage des beitragspflichtigen Grundstücks im
+Verhältnis zum Perimeterobjekt insbesondere bezüglich anderweitiger Erschliessung, Erschliessungsgrad und Benützungslänge zu berücksichtigen.
+2
+
+Ist ein Grundstück unerschlossen, weist es keine anderweitige Erschliessung auf und wird die ganze Strassenlänge benützt, beträgt der Korrekturfaktor 1.
+
+13
+
+731.111
+Art. 38
+
+Ausserrhodische Gesetzessammlung
+
+Anzeige
+
+1
+
+Die beitragspflichtigen Grundeigentümerinnen und Grundeigentümer werden im Planauflageverfahren mit schriftlicher Anzeige vom Beitragsplan in
+Kenntnis gesetzt.1)
+Art. 39
+
+Einsprache
+
+1
+
+Gegen den Perimeterbeitragsplan kann innert 30 Tagen bei der zuständigen Behörde schriftlich Einsprache erhoben werden. Die Einsprache ist mit
+einem bestimmten und begründeten Begehren zu versehen.
+2
+
+Gegen den Einspracheentscheid der zuständigen Gemeindebehörde kann
+beim Departement Bau und Umwelt Rekurs erhoben werden.
+3
+
+Der Rechtsschutz richtet sich im Übrigen nach dem Gesetz über die Verwaltungsrechtspflege2).
+Art. 40
+
+Beitragsverfügung, Fälligkeit
+
+1
+
+Nach Abschluss der Bauarbeiten verfügt die zuständige Behörde gestützt
+auf die Bauabrechnung die auf die einzelnen Grundeigentümerinnen und
+Grundeigentümer entfallenden Beiträge und die Zahlungsfrist.
+2
+
+Die Beitragsverfügung sowie die Zahlungsfrist wird den Beitragspflichtigen
+schriftlich angezeigt.
+3
+
+Gegen die Beitragsverfügung, nicht aber gegen die prozentuale Verteilung
+der Kosten auf die Beitragspflichtigen, kann innert 30 Tagen bei der zuständigen Behörde schriftlich Einsprache erhoben werden. Im Übrigen gilt
+Art. 39.
+4
+
+Die Perimeterbeiträge sind nach Ablauf der Zahlungsfrist zu verzinsen. Die
+Erhebung eines Rechtsmittels hemmt den Zinslauf nicht.
+Art. 41
+
+Teilzahlung, Stundung
+
+1
+
+Nach Abschluss der Hauptbauarbeiten können angemessene Teilzahlungen bis zu 80 Prozent der mutmasslich auf die Grundeigentümerinnen und
+Grundeigentümer entfallenden Beiträge eingefordert werden.
+
+1)
+2)
+
+14
+
+Art. 37 Abs. 4 StrG
+VRPG (bGS 143.1)
+
+Ausserrhodische Gesetzessammlung
+
+731.111
+
+2
+
+Beiträge können gegen angemessene Verzinsung bis zu zehn Jahren gestundet werden, bei Grundstücken in den Bauzonen nur aus wichtigen Gründen.
+Art. 42
+
+Gesetzliches Grundpfandrecht
+
+1
+
+Die zuständige Behörde kann das gesetzliche Grundpfandrecht1) zur Eintragung im Grundbuch anmelden. Werden Beiträge gestundet, so ist sie
+dazu verpflichtet.
+Art. 43
+
+Nachträgliche Beiträge
+
+1
+
+Grundeigentümerinnen und Grundeigentümer können nachträglich zu Beiträgen verpflichtet werden, wenn ihnen innert 15 Jahren nach dem Bau der
+Strasse ein Sondervorteil entsteht.
+2
+
+Nachträgliche Beiträge werden für Bau und Unterhalt der betreffenden
+Strasse verwendet.
+
+VII. Schlussbestimmungen
+Art. 44
+
+(7.)
+
+Entfernen von Fahrzeugen und Anhängern
+
+1
+
+Auf öffentlichen Strassen parkierte Fahrzeuge, Anhänger und dergleichen,
+welche den Strassenbau und -unterhalt, andere öffentliche Arbeiten sowie
+bewilligte Nutzungen nach Art. 17 des Gesetzes behindern oder gefährden,
+kann das Tiefbauamt, die zuständige Gemeindebehörde oder die Kantonspolizei auf Kosten und Gefahr der Halterin oder des Halters entfernen oder
+durch Dritte entfernen lassen.
+2
+
+Ausser in dringenden Fällen ist die Halterin oder der Halter vorgängig in
+geeigneter Weise zu verständigen und das Entfernen unter Ansetzung einer
+angemessen Frist anzudrohen.
+Art. 45
+
+Inkrafttreten
+
+1
+
+Diese Verordnung tritt am 1. Februar 2010 in Kraft.
+
+1)
+
+Art. 836 ZGB (SR 210), Art. 234 Abs. 1 G über die Einführung des Schweizerischen
+Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
+
+15
