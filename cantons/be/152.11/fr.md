@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127997/fr"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/128007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -94,7 +94,9 @@ la directrice, ou par le chancelier ou la chancelière.
 certains objets peuvent être mis à l'ordre du jour à des fins de discussion ne débouchant pas sur un arrêté.
 Art. 8
 Corapports
-1 Les résultats de la procédure de corapport doivent être mentionnés dans les rapports.
+1 Le résultat de la procédure de corapport doit être porté à la connaissance du Conseil-exécutif dans la
+
+lettre concernant l’inscription du projet à l’ordre du jour. [Teneur du 2. 12. 2009]
 2 Les corapports qui expriment une divergence dans des affaires importantes doivent être versés au
 
 dossier.
@@ -131,6 +133,7 @@ dernière les notifie aux destinataires.
 Art. 11
 Information du public
 1 Le Conseil-exécutif informe régulièrement le public sur ses décisions et ses délibérations.
+
 2 En règle générale, le ou la chef de l'Office de la communication [Teneur du 2. 7. 2008] participe aux
 
 séances du Conseil-exécutif. L'Office de la communication [Teneur du 2. 7. 2008] soumet au Conseilexécutif des propositions relatives à l'organisation de conférences de presse et à la communication
@@ -184,7 +187,6 @@ pas d'un pouvoir de décision propre.
 3 Les procès-verbaux et les documents de travail des cellules de réflexion sont à la disposition de tous les
 
 membres du Conseil-exécutif ainsi que du chancelier ou de la chancelière.
-
 VII. Rapports avec les Directions
 Art. 20
 Délai pour l'attribution des Directions; suppléance
@@ -238,8 +240,8 @@ Art. 26
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. Règlement du 29 décembre 1942 sur le Conseil-exécutif,
-2. Ordonnance du 15 mai 1970 concernant la délégation d'attributions administratives du Conseilexécutif (Modifications des prescriptions légales fixant la compétence).
 
+2. Ordonnance du 15 mai 1970 concernant la délégation d'attributions administratives du Conseilexécutif (Modifications des prescriptions légales fixant la compétence).
 Art. 27
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1996.
@@ -257,3 +259,5 @@ CHA); en vigueur dès le 1. 8. 2008
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+2.12.2009 O
+ROB 10–1 (II.); O sur les procédures de consultation et de corapport (OPC); en vigueur dès le 1. 2. 2010

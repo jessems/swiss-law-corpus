@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/127997/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/128007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -95,7 +95,9 @@ erstellt zu werden. Im übrigen können auch Geschäfte traktandiert werden, die
 zu keinem Beschluss führen.
 Art. 8
 Mitberichte
-1 Die Ergebnisse des Mitberichtverfahrens sind in den Vorträgen zu erwähnen.
+1 Das Ergebnis des Mitberichtsverfahrens ist dem Regierungsrat in einem Begleitschreiben zur
+
+Traktandierung der Vorlage zur Kenntnis zu bringen. [Fassung vom 2. 12. 2009]
 2 Mitberichte, in welchen in wesentlichen Fragen abweichende Auffassungen vertreten werden, sind dem
 
 Dossier beizulegen.
@@ -132,8 +134,8 @@ Ausfertigungen sind mit der Faksimileunterschrift versehen.
 übrigen Beschlüsse des Regierungsrates zusammen mit dem Dossier der antragstellenden Direktion zu,
 welche sie den Betroffenen eröffnet.
 Art. 11
-Information der Öffentlichkeit
 
+Information der Öffentlichkeit
 1 Der Regierungsrat informiert die Öffentlichkeit regelmässig über seine Beschlüsse und Beratungen.
 2 Der Regierungsrat zieht in der Regel die Vorsteherin oder den Vorsteher des Amts für Kommunikation
 
@@ -185,8 +187,8 @@ Art. 19
 1 Der Regierungsrat bestellt in der Regel zu Beginn der Legislaturperiode Ausschüsse aus der Mitte
 
 seiner Mitglieder und bestimmt deren Präsidien. Die Ausschüsse können Personen aus der Verwaltung
-sowie aussenstehende Dritte zur Teilnahme an den Beratungen einladen.
 
+sowie aussenstehende Dritte zur Teilnahme an den Beratungen einladen.
 2 Die Ausschüsse bereiten die Dossiers vor, die dem Kollegium zur Beschlussfassung vorgelegt werden.
 
 Sie verfügen über keine eigene Entscheidungsbefugnis.
@@ -242,8 +244,8 @@ Art. 25
 Die Verordnung vom 11. November 1987 über den Ratskredit [BSG 152.061]wird wie folgt geändert:
 Art. 26
 Aufhebung von Erlassen
-Folgende Erlasse werden aufgehoben:
 
+Folgende Erlasse werden aufgehoben:
 1. Geschäftsreglement vom 29. Dezember 1942 für den Regierungsrat,
 2. Verordnung vom 15. Mai 1970 über die Delegation von Verwaltungsbefugnissen des
 Regierungsrates (Änderung bestehender Kompetenznormen).
@@ -262,3 +264,5 @@ BAG 95–82, in Kraft am 1. 1. 1996.
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+2.12.2009 V
+über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 10–1(II.), in Kraft am 1. 2. 2010
