@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20090101-it-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20100201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-del 5 aprile 2006 (Stato 1° gennaio 2009)
+del 5 aprile 2006 (Stato 1° febbraio 2010)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 7 ottobre 20051 sulle finanze della Confederazione (LFC),
@@ -66,7 +66,7 @@ RS 611.0
 2
 RS 171.10
 3
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 1
 
@@ -81,8 +81,7 @@ Allegato al conto annuale
 L’allegato al conto annuale contiene ulteriori indicazioni segnatamente su:
 a.
 
-le modifiche ai principi dell’iscrizione a bilancio e della valutazione e le
-relative ripercussioni;
+le modifiche ai principi dell’iscrizione a bilancio e della valutazione e le relative ripercussioni;
 
 b.
 
@@ -128,8 +127,7 @@ garantire la stretta connessione con la pianificazione materiale per articolazio
 
 b.
 
-creare le condizioni per preventivi conformi al freno all’indebitamento e
-tenere conto delle opzioni di politica finanziaria dell’Assemblea federale;
+creare le condizioni per preventivi conformi al freno all’indebitamento e tenere conto delle opzioni di politica finanziaria dell’Assemblea federale;
 
 c.
 
@@ -152,8 +150,8 @@ a.
 
 degli atti normativi, delle decisioni finanziarie e delle assegnazioni dotati di
 efficacia giuridica;
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -305,7 +303,7 @@ grazie alla quale il Consiglio federale o l’unità amministrativa può, nell�
 
 4
 
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -325,8 +323,8 @@ Non sono chiesti crediti d’impegno:
 a.
 
 se i costi totali nei singoli casi ammontano a meno di 10 milioni di franchi:
-1. per la locazione a lungo termine di immobili;
-2. per l’acquisto di beni materiali al di fuori del settore edile e immobiliare;
+1. per la locazione a lungo termine di immobili,
+2. per l’acquisto di beni materiali al di fuori del settore edile e immobiliare,
 3. per l’acquisto di prestazioni di servizio;
 
 b.
@@ -488,10 +486,7 @@ Principi
 
 a.
 
-espressione al lordo: le spese e i ricavi, nonché le uscite e le entrate per
-investimenti sono indicate separatamente nel loro importo integrale, senza
-reciproca compensazione. L’Amministrazione delle finanze può ordinare
-deroghe in singoli casi d’intesa con il Controllo delle finanze;
+espressione al lordo: le spese e i ricavi, nonché le uscite e le entrate per investimenti sono indicate separatamente nel loro importo integrale, senza reciproca compensazione. L’Amministrazione delle finanze può ordinare deroghe in singoli casi d’intesa con il Controllo delle finanze;
 
 b.
 
@@ -531,8 +526,7 @@ Definizioni
 sino a concorrenza dell’importo stanziato, durante l’anno del preventivo:
 a.
 
-a effettuare uscite correnti e a contabilizzare spese che non incidono sul
-finanziamento (credito di spesa);
+a effettuare uscite correnti e a contabilizzare spese che non incidono sul finanziamento (credito di spesa);
 
 b.
 
@@ -586,7 +580,7 @@ d.
 determinare la spesa totale presunta e le uscite complessive per investimenti
 presunte, se i progetti si estendono oltre l’anno del preventivo.
 
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -620,12 +614,10 @@ Art. 24
 Crediti aggiuntivi a un credito a preventivo
 (art. 33 e 34 LFC)
 
-1 Il
+1 Il Consiglio federale sottopone all’Assemblea federale le domande di crediti ag-
 
-Consiglio federale sottopone all’Assemblea federale le domande di crediti
-aggiuntivi a un credito a preventivo nella sessione estiva (prima aggiunta) o nella
+giuntivi a un credito a preventivo nella sessione estiva (prima aggiunta) o nella
 sessione invernale (seconda aggiunta).
-
 2 Spese urgenti e uscite urgenti per investimenti sono autorizzate dal Consiglio
 
 federale con il consenso della Delegazione delle finanze (anticipazione ordinaria).
@@ -662,8 +654,7 @@ Gestione finanziaria
 
 3 Se un eventuale fabbisogno supplementare supera il residuo di credito inutilizzato
 
-dell’anno precedente, il credito aggiuntivo deve essere domandato per l’intero
-importo.
+dell’anno precedente, il credito aggiuntivo deve essere domandato per l’intero importo.
 4 Un residuo di credito riportato può essere utilizzato anche nell’anno successivo
 
 solo per il progetto corrispondente.
@@ -793,8 +784,7 @@ ca, organizzativa e tecnica del servizio finanze e contabilità delle unità amm
 3 La
 
 delega della contabilità a un’altra unità necessita di una regolamentazione
-scritta. Devono essere disciplinati l’entità delle prestazioni, la competenza, la
-responsabilità e gli aspetti inerenti alla sicurezza.
+scritta. Devono essere disciplinati l’entità delle prestazioni, la competenza, la responsabilità e gli aspetti inerenti alla sicurezza.
 
 11
 
@@ -816,12 +806,11 @@ Art. 34
 Inventari
 (art. 38 LFC)
 
-1 Le
+1 Le unità amministrative tengono gli inventari dei valori reali e contabili e li ag-
 
-unità amministrative tengono gli inventari dei valori reali e contabili e li
-aggiornano correntemente.
-
+giornano correntemente.
 2 Gli inventari dei valori contabili contengono gli investimenti, le riserve e le scorte
+
 attivati; gli inventari dei valori reali gli investimenti, le riserve e le scorte non attivati.
 3 Per le collezioni e gli oggetti d’arte si tiene di regola un inventario dei valori reali.
 4 Le unità amministrative verificano annualmente gli effettivi e ne registrano
@@ -924,9 +913,9 @@ centro di prestazioni di servizi dell’Amministrazione federale.
 10
 11
 
-Nuovo testo giusta il n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 13
 
@@ -999,16 +988,15 @@ adempiono prevalentemente compiti legali, sono gestite in funzione di mandati po
 
 b.
 
-come contabilità analitica semplificata con esigenze medie per le unità
-amministrative che dispongono di una certa autonomia aziendale e decidono
+come contabilità analitica semplificata con esigenze medie per le unità amministrative che dispongono di una certa autonomia aziendale e decidono in
 
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
 611.01
 
-in modo ampiamente autonomo su come fornire le prestazioni prestabilite; le
+modo ampiamente autonomo su come fornire le prestazioni prestabilite; le
 prestazioni devono essere chiaramente definibili, delimitabili e misurabili;
 c.
 
@@ -1229,11 +1217,9 @@ Art. 52
 Leasing
 (art. 39 e 57 cpv. 1 LFC)
 
-1 Le
+1 Le unità amministrative possono concludere contratti di leasing soltanto se è ne-
 
-unità amministrative possono concludere contratti di leasing soltanto se è
-necessario per l’impiego economico delle risorse.
-
+cessario per l’impiego economico delle risorse.
 2 L’Amministrazione delle finanze disciplina i dettagli mediante istruzioni.
 
 Art. 52a13
@@ -1286,14 +1272,13 @@ I seguenti principi si applicano alla presentazione dei conti:
 a.
 
 essenzialità: devono essere esposte tutte le informazioni necessarie per una
-valutazione rapida e completa della situazione inerente al patrimonio, alle
-finanze e ai ricavi;
+valutazione rapida e completa della situazione inerente al patrimonio, alle finanze e ai ricavi;
 
 b.
 
 comprensibilità: le informazioni devono essere chiare e comprensibili;
 
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -1306,8 +1291,7 @@ possibile;
 
 d.
 
-espressione al lordo: l’articolo 19 capoverso 1 lettera a è applicabile per
-analogia.
+espressione al lordo: l’articolo 19 capoverso 1 lettera a è applicabile per analogia.
 
 Sezione 2: Iscrizione a bilancio e valutazione
 Art. 55
@@ -1354,15 +1338,14 @@ franchi;
 
 b.14 nel settore dei sussidi: a partire da un importo di un milione di franchi
 d’intesa con l’Amministrazione delle finanze;
-c.15 nel settore delle entrate fiscali: a partire da un importo di un milione di
-franchi.
+c.15 nel settore delle entrate fiscali: a partire da un importo di un milione di franchi.
 
 14
 15
 
-Nuovo testo giusta il n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 19
 
@@ -1503,7 +1486,7 @@ a.
 
 l’Amministrazione delle finanze, qualora si tratti di denaro liquido o di titoli
 di credito;
-Nuovo testo giusta il n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
 
 21
@@ -1572,7 +1555,7 @@ consuntivo consolidato e ne disciplina i dettagli mediante istruzioni.
 
 22
 
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -1706,7 +1689,7 @@ c.
 
 l’importo dei pagamenti annuali sia certo o possa essere pianificato in anticipo.
 
-Introdotto dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -1865,12 +1848,12 @@ q. 23 la garanzia dei rischi di cambio (art. 70a).
 
 26
 
-Nuovo testo giusta il n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
-Nuovo testo giusta il n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6455).
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotta dal n. I dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 Finanze della Confederazione. O
 
@@ -1889,7 +1872,7 @@ L’ordinanza del 25 novembre 199825 sull’organizzazione del Governo e dell’
 Art. 7 cpv. 3
 Abrogato
 Art. 33
-...
+…
 Art. 78
 
 Disposizione transitoria
@@ -1898,8 +1881,7 @@ L’ordinanza dell’11 giugno 199026 sulle finanze della Confederazione continu
 applicarsi:
 a.
 
-all’esecuzione dell’ultimo preventivo deciso prima dell’entrata in vigore della legge del 7 ottobre 2005 sulle finanze della Confederazione, incluse le
-relative aggiunte;
+all’esecuzione dell’ultimo preventivo deciso prima dell’entrata in vigore della legge del 7 ottobre 2005 sulle finanze della Confederazione, incluse le relative aggiunte;
 
 b.
 
@@ -1944,12 +1926,12 @@ Passivi
 
 2
 
-Spese per
-l’armamento
-
-32
+33
 
 Ammortamenti
+
+Spese per
+l’armamento
 
 Spese per beni e
 servizi e altre
@@ -1957,7 +1939,7 @@ spese d’esercizio
 
 31
 
-33
+32
 
 Spese per il
 personale
@@ -1991,7 +1973,7 @@ Ricavi
 
 Conto economico
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 
 201 Impegni finanziari a
 breve termine
@@ -2002,12 +1984,12 @@ Limitazione
 205 Accantonamenti a
 contabile attiva
 breve termine
-Investimenti finan206 Impegni finanziari a
+206 Impegni finanziari a
+Investimenti finanlungo termine
 ziari a lungo termine
-lungo termine
 Crediti verso fondi a 208 Accantonamenti a
-destinazione vincolalungo termine
-ta nel capitale di terzi
+lungo termine
+destinazione vincolata nel capitale di terzi
 209 Impegni verso fondi
 a destinazione
 vincolata nel
@@ -2142,8 +2124,8 @@ straordinarie
 
 48
 
-Versamenti in
 45
+Versamenti in
 fondi a destinazione vincolata nel
 capitale di terzi
 Spese di riversamento
@@ -2292,8 +2274,8 @@ basano sull’ottica di finanziamento.
 
 30
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal
+n. I dell'O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 445).
 
 611.01
 
@@ -2339,16 +2321,13 @@ Prestazioni a favore dei lavoratori
 
 25
 
-Nell’allegato gli impegni della
-previdenza sono indicati negli
-impegni eventuali (rinuncia
-all’iscrizione a bilancio).
-
-31
-
-611.01
-
-Gestione finanziaria
+Gli impegni per prestazioni di
+previdenza come pure per altre
+prestazioni a favore dei lavoratori
+esigibili a lungo termine sono
+esposti nell’allegato al conto
+annuale negli impegni eventuali
+(rinuncia all’iscrizione a bilancio).
 
 Norme di riferimento complementari del conto
 della Confederazione
@@ -2356,15 +2335,18 @@ Oggetto
 
 Norma di riferimento
 
+Stato
+
 Valutazione degli strumenti
 finanziari in generale
 
-25 marzo 2004
 Direttive del 14 dicembre
 1994 della Commissione
-federale delle banche concernenti le prescrizioni
+federale delle banche29 concernenti le prescrizioni
 sull’allestimento dei conti
 articoli 23–27 OBCR (PACCFB)
+
+25 marzo 2004
 
 Voci contabili strategiche
 nel settore degli strumenti
@@ -2373,6 +2355,22 @@ finanziari derivati
 Numero 23b PAC-CFB
 
 31 dicembre 1996
+
+29
+
+Ora: Autorità federale di vigilanza sui mercati finanziari.
+
+31
+
+611.01
+
+Gestione finanziaria
+
+Oggetto
+
+Norma di riferimento
+
+Stato
 
 Valutazione degli investimenti immateriali
 
@@ -2384,13 +2382,11 @@ patrimoniali immateriali
 
 32
 
-Stato
-
 611.01
 
 Finanze della Confederazione. O
 
-Allegato 329
+Allegato 330
 (art. 64c cpv. 2)
 
 Deroghe del consuntivo consolidato della Confederazione
@@ -2421,16 +2417,56 @@ per la riscossione della ritenuta
 d’imposta UE è contabilizzato
 secondo il principio cash.
 
+3
+
+Metodi di iscrizione a bilancio e
+di valutazione
+
+3
+
+I valori equity (capitale proprio
+proporzionale) delle partecipazioni
+rilevanti si basano sulle singole
+chiusure secondo le rispettive
+norme di riferimento per la presentazione dei conti. Per il consolidamento secondo il metodo equity
+non si effettuano rivalutazioni ai
+sensi dei principi della presentazione dei conti del consuntivo
+consolidato della Confederazione.
+
 6
 
-La cerchia di consolidamento è
-definita secondo il principio del
-controllo.
+La cerchia di consolidamento
+è definita secondo il principio
+del controllo
 
 6
 
-La cerchia di consolidamento è
-disciplinata dall’articolo 55 LFC.
+La definizione delle unità considerate secondo il metodo del
+consolidamento integrale è retta
+dall’articolo 55 LFC. Le partecipazioni rilevanti in cui la Confederazione detiene una maggioranza
+del capitale vengono considerate
+nel consolidamento secondo il
+metodo equity (capitale proprio
+proporzionale).
+
+30
+
+Introdotto dal n. II cpv. 2 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. I
+dell'O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 445).
+
+33
+
+611.01
+
+Gestione finanziaria
+
+N.
+
+IPSAS
+
+N.
+
+Deroga
 
 15
 
@@ -2476,40 +2512,30 @@ diretta sono contabilizzati al
 momento della consegna della
 quota della Confederazione da
 parte dei Cantoni (Cash Accounting).
-
-29
-
-Introdotto dal n. II cpv. 2 dell'O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-
-33
-
-611.01
-
-N.
-
-Gestione finanziaria
-
-IPSAS
-
-N.
-
-Deroga
-
 23.2 I ricavi dalla tassa d’esenzione
 dall’obbligo militare sono contabilizzati al momento della consegna
 da parte dei Cantoni (Cash
 Accounting).
+
 25
+
+34
 
 Prestazioni a favore dei lavoratori
 
 25
 
-Nell’allegato gli impegni della
-previdenza sono indicati negli
-impegni eventuali (rinuncia
-all’iscrizione a bilancio).
+Gli impegni delle unità oggetto del
+consolidamento integrale per prestazioni di previdenza come pure
+per altre prestazioni a favore dei
+lavoratori esigibili a lungo termine
+sono esposti nell’allegato al conto
+annuale negli impegni eventuali
+(rinuncia all’iscrizione a bilancio).
+
+611.01
+
+Finanze della Confederazione. O
 
 Norme di riferimento complementari del consuntivo consolidato
 della Confederazione
@@ -2520,10 +2546,10 @@ Norma di riferimento
 Valutazione degli strumenti
 finanziari in generale
 
-25 marzo 2004
 Direttive del 14 dicembre
+25 marzo 2004
 1994 della Commissione
-federale delle banche concernenti le prescrizioni
+federale delle banche31 concernenti le prescrizioni
 sull’allestimento dei conti
 articoli 23–27 OBCR (PACCFB).
 1° gennaio 2005
@@ -2535,10 +2561,10 @@ Voci contabili strategiche
 nel settore degli strumenti
 finanziari derivati
 
-31 dicembre 1996
 Numero 23b PAC-CFB
-1° gennaio 2005
+31 dicembre 1996
 International Accounting
+1° gennaio 2005
 Standards (IAS) 39, strumenti
 finanziari: approccio e valutazione
 
@@ -2548,8 +2574,18 @@ International Accounting
 Standards (IAS) 38, valori
 patrimoniali immateriali
 
-34
+31
 
 Stato
 
 31 marzo 2004
+
+Ora: Autorità federale di vigilanza sui mercati finanziari.
+
+35
+
+611.01
+
+36
+
+Gestione finanziaria
