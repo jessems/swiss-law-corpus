@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/326"
 title: "Verordnung des EVD vom 10. Juni 1999 über die Produktion und das Inverkehrbringen von Futtermitteln, Zusatzstoffen für die Tierernährung, Silierungszusätzen und Diätfuttermitteln (Futtermittelbuch-Verordnung, FMBV)"
 short: "FMBV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20090701-de-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/326/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-326-20100201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EVD
 von Futtermitteln, Zusatzstoffen für die Tierernährung,
 Silierungszusätzen und Diätfuttermitteln
 (Futtermittelbuch-Verordnung, FMBV)
-vom 10. Juni 1999 (Stand am 1. Juli 2009)
+vom 10. Juni 1999 (Stand am 1. Februar 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 3 Absätze 1 und 2, 5 Absatz 3, 6 Absatz 3, 7 Absätze 2 und
@@ -329,8 +329,7 @@ An folgende Personen dürfen abgegeben werden:
 a.18 die in Anhang 2 Teil 3 Ziffer 4 Buchstabe d genannten Zusatzstoffe, die
 Spurenelemente Kupfer und Selen sowie die Vitamine A und D: an zugelassene Produzenten von Vormischungen und Mischfuttermitteln, sofern:
 1. die Zulassungsregelung für den Zusatzstoff eine direkte Beigabe zu den
-Mischfuttermitteln vorsieht, wenn der Zusatzstoff Gegenstand einer
-bestimmten Zubereitung ist, und
+Mischfuttermitteln vorsieht, wenn der Zusatzstoff Gegenstand einer bestimmten Zubereitung ist, und
 14
 15
 16
@@ -363,7 +362,9 @@ Mischfuttermittel beizugeben;
 b.
 
 Zusatzstoffe der Gruppen Carotinoide und Xanthophylle, Mikroorganismen,
-Enzyme, Vitamine und Provitamine sowie ähnlich wirkende Stoffe, ausgenommen die Vitamine A und D, Spurenelemente mit Ausnahme von Kupfer und Selen, Antioxidantien und andere Zusatzstoffe mit einem festgelegten Höchstgehalt: an zugelassene oder registrierte Produzenten von Vormischungen und Mischfuttermitteln;
+Enzyme, Vitamine und Provitamine sowie ähnlich wirkende Stoffe, ausgenommen die Vitamine A und D, Spurenelemente mit Ausnahme von
+Kupfer und Selen, Antioxidantien und andere Zusatzstoffe mit einem festgelegten Höchstgehalt: an zugelassene oder registrierte Produzenten von
+Vormischungen und Mischfuttermitteln;
 
 c.
 
@@ -376,8 +377,8 @@ Histomoniasis: an zugelassene Produzenten von Mischfuttermitteln;
 
 e.
 
-Vormischungen mit Zusatzstoffen der Gruppen Carotinoide und Xanthophylle, Vitamine, Provitamine und ähnlich wirkende Stoffe, Spurenelemente, Mikroorganismen, Enzyme, Antioxidantien, andere Zusatzstoffe mit
-einem festgelegtem Höchstgehalt: an zugelassene oder registrierte Produzenten von Mischfuttermitteln;
+Vormischungen mit Zusatzstoffen der Gruppen Carotinoide und Xanthophylle, Vitamine, Provitamine und ähnlich wirkende Stoffe, Spurenelemente, Mikroorganismen, Enzyme, Antioxidantien, andere Zusatzstoffe mit einem festgelegtem Höchstgehalt: an zugelassene oder registrierte
+Produzenten von Mischfuttermitteln;
 
 f.
 
@@ -433,8 +434,7 @@ dort aufgeführten Bedingungen vorhanden sein.
 Höchstgehalt nach Anhang 10 Teil 1 überschreitet, darf:
 a.
 
-nicht zu Verdünnungszwecken mit gleichen oder anderen Produkten
-gemischt werden;
+nicht zu Verdünnungszwecken mit gleichen oder anderen Produkten gemischt werden;
 
 b.
 
@@ -584,8 +584,7 @@ Inhaltsstoffen;
 
 h.
 
-die Gehalte anderer Inhaltsstoffe, sofern diese mit amtlich anerkannten
-Methoden nachgewiesen werden können.
+die Gehalte anderer Inhaltsstoffe, sofern diese mit amtlich anerkannten Methoden nachgewiesen werden können.
 
 5 Werden in Anhang 1 genannte Produkte zur Denaturierung oder zum Binden von
 
@@ -626,8 +625,7 @@ einer daran angebrachten Etikette, bei Loselieferungen auf den Begleitpapieren z
 Lieferung, die folgenden Angaben gemacht werden:
 a.
 
-die Tierart(en) oder die Tierkategorie(n), für die das Mischfuttermittel
-bestimmt ist;
+die Tierart(en) oder die Tierkategorie(n), für die das Mischfuttermittel bestimmt ist;
 
 b.
 
@@ -639,8 +637,7 @@ die Fütterungsanweisung, die eine angemessene Verwendung des Mischfutters ermö
 
 Landwirtschaft
 
-c.25 alle verwendeten Ausgangsprodukte in absteigender Reihenfolge ihres
-Gewichtsanteils;
+c.25 alle verwendeten Ausgangsprodukte in absteigender Reihenfolge ihres Gewichtsanteils;
 d.
 
 die Gehalte an Wasser und salzsäureunlöslicher Asche in den in Artikel 6
@@ -747,13 +744,11 @@ Hinweise auf die physikalische Beschaffenheit sowie die Be- und Verarbeitung;
 
 i.
 
-je nach Fall die in Anhang 8, Spalten 1, 2 und 4, aufgeführten Gehalte an
-Inhaltsstoffen;
+je nach Fall die in Anhang 8, Spalten 1, 2 und 4, aufgeführten Gehalte an Inhaltsstoffen;
 
 j.
 
-die Gehalte anderer Inhaltsstoffe, sofern diese mit amtlich anerkannten
-Methoden nachgewiesen werden können;
+die Gehalte anderer Inhaltsstoffe, sofern diese mit amtlich anerkannten Methoden nachgewiesen werden können;
 
 k.
 
@@ -844,8 +839,7 @@ das Nettogewicht oder bei flüssigen Zusatzstoffen entweder das Nettogewicht ode
 
 c.
 
-zusätzlich bei Enzymen und deren Zubereitungen, Mikroorganismen und
-deren Zubereitungen sowie Zusatzstoffen zur Verhütung der Kokzidiose und
+zusätzlich bei Enzymen und deren Zubereitungen, Mikroorganismen und deren Zubereitungen sowie Zusatzstoffen zur Verhütung der Kokzidiose und
 der Histomoniasis:
 1. der Name und die Adresse des Herstellers, wenn dieser für das Inverkehrbringen nicht verantwortlich ist,
 2. der Wirkstoffgehalt,
@@ -881,7 +875,10 @@ vom Herstellungsdatum an;
 zusätzlich bei Spurenelementen, färbenden Stoffen einschliesslich Pigmenten, konservierenden Stoffen und anderen Zusatzstoffen mit Ausnahme von
 Aromastoffen: der Wirkstoffgehalt;
 
-f.30 bei Aromastoffen: die Dosierung in Vormischungen; die Liste der Zusatzstoffe kann durch den Ausdruck «Mischung aus Aromastoffen» ersetzt werden; dies gilt nicht für Aromastoffe mit einer mengenmässigen Beschränkung bei der Verwendung in Futtermitteln.31
+f.30 bei Aromastoffen: die Dosierung in Mischfuttermitteln, gegebenenfalls die
+spezifische Dosierung für Vormischungen; die Liste der Zusatzstoffe aus der
+Gruppe der Aromastoffe kann durch den Ausdruck «Mischung aus Aromastoffen» ersetzt werden, ausser wenn die Aromastoffe einer mengenmässigen
+Beschränkung bei der Verwendung in Futtermitteln unterliegen.31
 2 Zusätzlich zu den vorgeschriebenen Angaben können die folgenden Angaben bei-
 
 gefügt werden:
@@ -910,7 +907,7 @@ Art. 23
 
 Deklarationsvorschriften für Zusatzstoffe in Vormischungen
 
-1 Zusätzlich zu den in der Futtermittel-Verordnung vom 26. Mai 1999 (Art. 22)
+1 Zusätzlich zu den in Artikel 22 der Futtermittel-Verordnung vom 26. Mai 1999
 
 vorgeschriebenen Angaben müssen für Vormischungen beim Inverkehrbringen auf
 der Verpackung oder einer daran angebrachten Etikette, bei Loselieferungen auf den
@@ -925,20 +922,12 @@ die Bezeichnung «Vormischung»;
 
 b.
 
-die spezifische Bezeichnung der Zusatzstoffe; bei Enzymen: spezifische
-Bezeichnung des oder der aktiven Bestandteils(e) gemäss seiner oder ihrer
-Enzymaktivität und Identifikationsnummer der Internationalen Union of
-Biochemistry; bei Mikroorganismen: Angabe des Stammes oder der Stämme
+die spezifische Bezeichnung der Zusatzstoffe; bei Enzymen: spezifische Bezeichnung des oder der aktiven Bestandteils(e) gemäss seiner oder ihrer Enzymaktivität und Identifikationsnummer der Internationalen Union of Biochemistry; bei Mikroorganismen: Angabe des Stammes oder der Stämme
 gemäss den anerkannten internationalen Nomenklaturcodices und Stammhinterlegungsnummer(n);
 
 c.
 
-die Tierart(en) oder die Tierkategorie(n), für welche die Vormischung
-bestimmt ist;
-
-d.
-
-die Gebrauchsanweisung;
+die Tierart(en) oder die Tierkategorie(n), für welche die Vormischung bestimmt ist;
 
 Fassung gemäss Ziff. I der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2853).
@@ -950,6 +939,10 @@ Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Sept. 
 916.307.1
 
 Landwirtschaft
+
+d.
+
+die Gebrauchsanweisung;
 
 e.
 
@@ -977,20 +970,22 @@ i.
 
 …35
 
-j.36 zusätzlich bei Vormischungen, die Enzyme und deren Zubereitungen, Mikroorganismen und deren Zubereitungen oder Zusatzstoffe zur Verhütung der
+j.36
+
+zusätzlich bei Vormischungen, die Enzyme und deren Zubereitungen, Mikroorganismen und deren Zubereitungen oder Zusatzstoffe zur Verhütung der
 Kokzidiose und der Histomoniasis enthalten:
 1. der Name und die Adresse des Herstellers, wenn dieser für das Inverkehrbringen nicht verantwortlich ist,
 2. der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
-vom Herstellungsdatum an; bei Enzymen und deren Zubereitungen
-sowie bei Mikroorganismen: zusätzlich die Lagertemperatur und die
-Pelletierstabilität;
+vom Herstellungsdatum an; bei Enzymen und deren Zubereitungen sowie bei Mikroorganismen: zusätzlich die Lagertemperatur und die Pelletierstabilität;
+
 k.
 
 zusätzlich bei Vitaminen, Provitaminen und ähnlich wirkenden Stoffen: der
 Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer vom Herstellungsdatum an;
 
 l.37 bei Vormischungen aus Aromastoffen: die Dosierung in Mischfuttermitteln,
-ohne den Wirkstoffgehalt; die Liste der Aromastoffe kann durch den Ausdruck «Mischung aus Aromastoffen» ersetzt werden, ausser wenn die Aromastoffe einer mengenmässigen Beschränkung bei der Verwendung in Futtermitteln unterliegen.
+ohne den Wirkstoffgehalt; die Liste der Aromastoffe kann durch den Ausdruck «Mischung aus Aromastoffen» ersetzt werden, ausser wenn die Aro-
+
 32
 33
 34
@@ -1019,9 +1014,10 @@ Futtermittelbuch-Verordnung
 
 916.307.1
 
-2 Zusätzlich zu den in Absatz 1 aufgeführten Angaben können die folgenden Anga-
+mastoffe einer mengenmässigen Beschränkung bei der Verwendung in Futtermitteln unterliegen.
+2 Zusätzlich zu den in Absatz 1 aufgeführten Angaben können die folgenden An-
 
-ben beigefügt werden:
+gaben beigefügt werden:
 a.
 
 der Handelsname;
@@ -1061,9 +1057,6 @@ oder ihrer Enzymaktivität und Identifikationsnummer der Internationalen Union o
 zu Ziffer 1 der Markenname aufgeführt werden,
 3. der Gehalt an Wirksubstanz, für Vitamin E der Gehalt an α-Tocopherylacetat, bei Enzymen: Einheiten der Aktivität41 (oder mg) pro kg oder
 pro l; bei Mikroorganismen: Anzahl KBE (oder mg) pro kg oder pro l,
-4. der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
-vom Herstellungsdatum an;
-
 38
 39
 40
@@ -1083,6 +1076,11 @@ Gramm Enzympräparat.
 916.307.1
 
 Landwirtschaft
+
+4.
+
+der Endtermin der Garantie des Gehaltes oder die Haltbarkeitsdauer
+vom Herstellungsdatum an;
 
 c.
 
@@ -1128,15 +1126,12 @@ EG-Nummer ergänzt werden.
 5bis Bei verpackten Futtermitteln für Heimtiere bis zu einem Gewicht von 10 kg, die
 
 Zusatzstoffe der Gruppen der Antioxidanzien, der Konservierungsstoffe oder der
-Farbstoffe einschliesslich Pigmente enthalten, kann anstelle der spezifischen
-Bezeichnung des Zusatzstoffes auf der Verpackung die Kennzeichnung «konserviert
+Farbstoffe einschliesslich Pigmente enthalten, kann anstelle der spezifischen Bezeichnung des Zusatzstoffes auf der Verpackung die Kennzeichnung «konserviert
 mit» «mit Konservierungsstoff(en)», «gefärbt mit» «mit Farbstoff(en)» oder «mit
 Antioxidanz(ien)» vor den Worten «EG-Zusatzstoff(en)» verwendet werden; Vorraussetzung in diesem Fall ist, dass auf der Verpackung eine Kontrollnummer zur
 spezifischen Kennzeichnung des Futtermittels aufgeführt ist und der Hersteller auf
 Anfrage die spezifische Bezeichnung des oder der verwendeten Zusatzstoffe mitteilt.42
-6 Die Gehalte an Zusatzstoffen sind, wo nichts anderes vorgeschrieben, in mg/kg
 
-Futtermittel, bezogen auf die Originalsubstanz, anzugeben. Bei Vitaminen, Provitaminen und anderen ähnlich wirkenden Substanzen ist auch die Angabe in Internationalen Einheiten (IE/kg) oder in μg /kg zulässig.
 42
 
 16
@@ -1147,6 +1142,9 @@ Futtermittelbuch-Verordnung
 
 916.307.1
 
+6 Die Gehalte an Zusatzstoffen sind, wo nichts anderes vorgeschrieben, in mg/kg
+
+Futtermittel, bezogen auf die Originalsubstanz, anzugeben. Bei Vitaminen, Provitaminen und anderen ähnlich wirkenden Substanzen ist auch die Angabe in Internationalen Einheiten (IE/kg) oder in μg /kg zulässig.
 7 Falls der Gehalt an Zusatzstoffen in einem Ergänzungsfuttermittel den für Allein-
 
 futter zulässigen Gehalt überschreitet, muss die Höchstmenge an Ergänzungsfuttermittel je Tier und Tag angegeben werden.
@@ -1211,18 +1209,6 @@ b.
 
 die genaue Zweckbestimmung;
 
-c.
-
-die wesentlichen ernährungsphysiologischen Merkmale des Futtermittels;
-
-d.
-
-die in der Bewilligung vorgeschriebenen Angaben, die den besonderen
-Ernährungszweck betreffen;
-
-e.
-
-die für dieses Futtermittel empfohlene Fütterungsdauer.
 Fassung gemäss Ziff. I der V des EVD vom 15. Dez. 2003 (AS 2003 5467).
 Eingefügt durch Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Sept. 2008
 (AS 2008 3663).
@@ -1232,6 +1218,18 @@ Eingefügt durch Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Sept.
 916.307.1
 
 Landwirtschaft
+
+c.
+
+die wesentlichen ernährungsphysiologischen Merkmale des Futtermittels;
+
+d.
+
+die in der Bewilligung vorgeschriebenen Angaben, die den besonderen Ernährungszweck betreffen;
+
+e.
+
+die für dieses Futtermittel empfohlene Fütterungsdauer.
 
 3 Unbeschadet des Artikels 20 Absatz 7 Buchstabe b kann bei der Kennzeichnung
 
@@ -1256,33 +1254,20 @@ Anforderungen an Betriebe, die Futtermittel produzieren
 und Vermarkten 47
 
 Im Anhang 11 sind die Anforderungen festgelegt, denen die Betriebe entsprechen
-müssen, die Futtermittel zur Vermarktung produzieren und vermarkten. Diese
-Anforderungen gelten auch für die Produktion von Mischfuttermitteln in einem
-Landwirtschaftsbetrieb für den Eigenbedarf, wenn bei der Aufbereitung der
-Mischungen Zusatzstoffe oder Vormischungen von Zusatzstoffen verwendet werden, mit Ausnahme der Silage.
+müssen, die Futtermittel zur Vermarktung produzieren und vermarkten. Diese Anforderungen gelten auch für die Produktion von Mischfuttermitteln in einem Landwirtschaftsbetrieb für den Eigenbedarf, wenn bei der Aufbereitung der Mischungen
+Zusatzstoffe oder Vormischungen von Zusatzstoffen verwendet werden, mit Ausnahme der Silage.
 Art. 27a48
 
 Meldung der Verwendung bestimmter Zusatzstoffe
 
 Bei der Meldung nach Artikel 20 Absatz 2 der Futtermittel-Verordnung muss die
 Verwendung folgender Zusatzstoffe angegeben werden:
-
 45
 46
 47
 48
 
 18
-
-a.
-
-Zusatzstoffe in Mischfuttermitteln, für die nach Anhang 2 ein Höchstgehalt
-gilt.
-
-b.
-
-Vormischungen mit Vitaminen oder Spurenelementen, für die nach
-Anhang 2 ein Höchstgehalt gilt.
 
 Fassung gemäss Ziff. I der V des EVD vom 26. Jan. 2005, in Kraft seit 1. März 2005
 (AS 2005 981).
@@ -1296,6 +1281,15 @@ Eingefügt durch Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2
 Futtermittelbuch-Verordnung
 
 916.307.1
+
+a.
+
+Zusatzstoffe in Mischfuttermitteln, für die nach Anhang 2 ein Höchstgehalt
+gilt.
+
+b.
+
+Vormischungen mit Vitaminen oder Spurenelementen, für die nach Anhang 2 ein Höchstgehalt gilt.
 
 4a. Kapitel: Transport von Futtermitteln für Nutztiere49
 Art. 2850
@@ -1325,11 +1319,6 @@ Art. 31
 Aufhebung bisherigen Rechts
 
 Die Futtermittelbuch-Verordnung vom 1. März 199554 wird aufgehoben.
-Art. 32
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 49
 50
@@ -1352,8 +1341,13 @@ Fassung gemäss Ziff. I der V des EVD vom 25. Juni 2008, in Kraft seit 1. Sept. 
 19
 
 916.307.1
+Art. 32
 
 Landwirtschaft
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
 Schlussbestimmungen zur Änderung vom 15. Dezember 200355
 Schlussbestimmungen zur Änderung vom 26. Januar 200556
@@ -1386,69 +1380,13 @@ Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 AS 2006 5213
 AS 2008 3663
 
-916.307.1
-
-Futtermittelbuch-Verordnung
-
-Anhänge 1–1159
-Anhang 1:
-
-Liste der zugelassenen Ausgangsprodukte (Futtermittelliste)
-
-Anhang 2:
-
-Liste der zugelassenen Zusatzstoffe und bestimmten Produkte
-(Zusatzstoffliste)
-
-Anhang 3:
-
-Liste der zugelassenen Diätfuttermittel (Diätfuttermittelliste)
-
-Anhang 4:
-
-Liste der verbotenen Stoffe und Verwendungen
-
-Anhang 5:
-
-Anforderungen an die Unterlagen bei Gesuchen für die Zulassung
-von Proteinprodukten aus Mikroorganismen
-
-Anhang 6:
-
-Anforderungen an die Unterlagen bei Gesuchen für die Zulassung
-von Zusatzstoffen
-
-Anhang 7:
-
-Toleranzen bei der amtlichen Untersuchung von Futtermitteln
-
-Anhang 8:
-
-Angaben in der Deklaration von Mischfuttermitteln
-
-Anhang 9:
-
-Probenahmeverfahren im Rahmen der amtlichen Futtermittelkontrolle
-
-Anhang 10: Unerwünschte Stoffe und Produkte in Futtermitteln
-Anhang 11: Anforderungen an Betriebe, die Futtermittel produzieren und
-vermarkten
-
-59
-
-Separatdrucke der V inkl. der dazugehörigen Anhänge sind beim Bundesamt für Bauten
-und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern erhältlich.Die Anhänge
-sind auch im Internet über folgenden Adressen abrufbar: http://www.blw.admin.ch. oder
-http://www.alp.admin.ch. Massgebend sind die gedruckten Fassungen der Anhänge (siehe
-AS 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217 Anhang Ziff. 7, 2008 3663).
-
-21
-
 9
 
 1.1
 
-22
+21
+
+60
 
 Biertreber,
 getrocknet
@@ -1478,24 +1416,12 @@ Rohfaser
 
 6
 
-Bereinigt gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2853).
-
-2
-
-1
-
-60
-
-Kategorie
-
-Nr.
-
 Wasser
 Rohasche
 Rohprotein
 Rohfaser
 Löslichkeit des
-Rohproteins61
+Rohproteins60
 
 7
 
@@ -1505,15 +1431,28 @@ min. 23 %
 max. 19,5 %
 min. 70 %
 
-Anforderungen hinsichtlich
-der Zusammensetzung (in der TS)
-
 8
 
 Bemerkung
 
-Die Kategorien, unter denen die Ausgangsprodukte bei Mischfuttermitteln für Heimtiere deklariert werden können, finden sich in
-Anhang 8 Teil 1.
+Fassung gemäss Ziff. III der V des EVD vom 25. Juni 2008. Bereinigt gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
+Pepsin und salzsäurelösliches Rohprotein, ausgedrückt in Prozent des Rohproteins.
+
+2
+
+1
+
+59
+
+Kategorie
+
+Nr.
+
+Anforderungen hinsichtlich
+der Zusammensetzung (in der TS)
+
+Die Kategorien, unter denen die Ausgangsprodukte bei Mischfuttermitteln für Heimtiere deklariert werden können, finden sich in Anhang 8 Teil 1.
 
 3.
 
@@ -1530,7 +1469,7 @@ Teil 1: Tierische, pflanzliche und mineralische Ausgangsprodukte
 Die Angaben in den Spalten 5 und 6 gelten als Deklarationsvorschriften für Ausgangsprodukte. Sie beziehen sich auf das Gewicht des
 Ausgangsproduktes im jeweils gegebenen Zustand.
 
-Anhang 160
+Anhang 159
 (Art. 2–5, 19 und 20)
 
 916.307.1
@@ -1539,7 +1478,9 @@ Anhang 160
 
 Liste der zugelassenen Ausgangsprodukte (Futtermittelliste)
 
-Landwirtschaft
+Futtermittelbuch-Verordnung
+
+2
 
 7
 
@@ -1551,6 +1492,10 @@ Landwirtschaft
 9
 
 9
+
+9
+
+1
 
 1.2
 
@@ -1563,43 +1508,15 @@ Landwirtschaft
 
 1.7
 
-23
+1.8
 
-Wasser
-Rohasche
+22
 
-Gerstenabfallmehl Nebenprodukt, das bei der Herstel- Rohfaser
-lung von Mehl aus Gerste anfällt,
-(Gerstenschälüberwiegend aus Teilen der
-mehl)
-Schalen und anderen Kornbestandteilen besteht und einen geringen
-Anteil an Spelzen enthält
+Kategorie
 
-Wasser
-Stärke
+Nr.
 
-Wasser
-Rohasche
-
-6
-
-Fakultative
-Angaben
-
-Wasser
-Rohasche
-
-Rohfaser
-
-Rohfaser
-
-5
-
-Obligatorische
-Angaben
-
-Rohfaser
-Stärke
+Landwirtschaft
 
 Körner von Hordeum vulgare L.
 Produkt, das durch Walzen von
@@ -1616,6 +1533,28 @@ Entspelzen des Dinkels anfällt
 4
 
 Beschreibung
+
+Rohfaser
+Stärke
+
+Rohfaser
+
+Rohfaser
+
+5
+
+Obligatorische
+Angaben
+
+Gerstenabfallmehl Nebenprodukt, das bei der Herstel- Rohfaser
+lung von Mehl aus Gerste anfällt,
+(Gerstenschälüberwiegend aus Teilen der
+mehl)
+Schalen und anderen Kornbestandteilen besteht und einen geringen
+Anteil an Spelzen enthält
+Getreideabgang
+Nebenprodukt, das bei der Getrei- Rohfaser
+dereinigung anfällt nach Entfernung von Fremdbestandteilen
 
 Gerstenfuttermehl Nebenprodukt der Verarbeitung
 von gereinigter und geschälter
@@ -1635,19 +1574,28 @@ Dinkel
 
 Bezeichnung
 
-Pepsin und salzsäurelösliches Rohprotein, ausgedrückt in Prozent des Rohproteins.
+–
 
-2
+Wasser
+Rohasche
 
-1
+Wasser
+Rohasche
 
-61
+Wasser
+Stärke
 
-Kategorie
+Wasser
+Rohasche
 
-Nr.
+6
 
-Futtermittelbuch-Verordnung
+Fakultative
+Angaben
+
+Wasser
+Rohasche
+Rohfaser
 
 Wasser
 Rohasche
@@ -1669,6 +1617,10 @@ Rohfaser
 Wasser
 
 7
+
+max. 13 %
+max. 6 %
+max. 14 %
 
 max. 14 %
 max. 6,5 %
@@ -1700,8 +1652,6 @@ Bemerkung
 
 2
 
-9
-
 7
 
 7
@@ -1715,10 +1665,9 @@ Bemerkung
 7
 
 7
+9
 
 1
-
-1.8
 
 1.9
 
@@ -1733,17 +1682,16 @@ Bemerkung
 1.14
 
 1.15
+1.16
 
-24
+23
 
 Kategorie
 
 Nr.
 
-Landwirtschaft
-
 Hirse, Besen(Zirok)
-Hirse, Rispen-
+Hirse, RispenHirsefuttermehl
 
 Haferspelzen
 
@@ -1756,13 +1704,11 @@ Haferflocken
 
 Hafer
 
-Getreideabgang
-
 3
 
 Bezeichnung
 
-Rohfaser
+Futtermittelbuch-Verordnung
 
 5
 
@@ -1770,8 +1716,14 @@ Obligatorische
 Angaben
 
 Körner von Panicum miliaceum L.
+Nebenprodukt, das bei der Herstellung von geschälter Hirse aus
+Rispenhirse anfällt und überwiegend aus Teilen der Schalen
+und anderen Kornbestandteilen
+besteht.
 
 Körner von Sorghum vulgare
+
+Rohfaser
 
 Nebenprodukt, das bei der VerRohfaser
 arbeitung von gereinigtem Hafer
@@ -1794,8 +1746,6 @@ Stärke
 entspelzten Hafers, Avena sativa L.
 und anderer kultivierter AvenaArten, zu Grütze oder Mehl
 
-Nebenprodukt, das bei der Getreidereinigung anfällt nach Entfernung von Fremdbestandteilen
-
 4
 
 Beschreibung
@@ -1809,7 +1759,8 @@ Rohasche
 Wasser
 Rohasche
 
-–
+Wasser
+Rohasche
 
 6
 
@@ -1817,6 +1768,9 @@ Fakultative
 Angaben
 
 Wasser
+Wasser
+Rohasche
+Rohfaser
 
 Wasser
 Rohasche
@@ -1824,6 +1778,9 @@ Rohfaser
 Wasser
 
 max. 14 %
+max. 14 %
+max. 8 %
+max. 18 %
 
 max. 12 %
 max. 6 %
@@ -1851,14 +1808,8 @@ Wasser
 Rohasche
 Rohfaser
 
-max. 13 %
-max. 6 %
-max. 14 %
 max. 14 %
 
-Wasser
-Rohasche
-Rohfaser
 Wasser
 
 7
@@ -1871,16 +1822,13 @@ Bemerkung
 
 916.307.1
 
+9
+
+9
+
+9
+
 7
-7
-
-9
-
-9
-
-9
-
-1.16
 
 1.17
 1.18
@@ -1891,17 +1839,24 @@ Bemerkung
 
 1.21
 
-25
+1.22
+
+24
 
 2
 
-9
+7
+7
 
 1
 
 Kategorie
 
 Nr.
+
+Landwirtschaft
+
+Maiskeime
 
 Maisspindelmehl
 
@@ -1912,15 +1867,9 @@ Maisfuttermehl
 Mais
 Maisflocken
 
-Hirsefuttermehl
-
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
-
-Rohfaser
 
 Rohfaser
 
@@ -1934,6 +1883,12 @@ Rohfaser
 Nebenprodukt, das beim Entfernen Rohfaser
 der Körner neben den Körnern
 anfällt und gemahlen wird
+Nebenprodukt, das bei der Gewin- Rohprotein
+nung von Maisgriess oder -mehl
+Rohfett
+anfällt, überwiegend aus Keimen
+besteht und Schalen und Teile des
+Endosperms enthält
 
 Nebenprodukt der Maismehl- oder
 Maisgriessherstellung, das hauptsächlich aus Maisschalen sowie
@@ -1943,10 +1898,6 @@ Maiskörperteilen besteht
 Nebenprodukt der Herstellung von Stärke
 Maismehl oder Maisgriess
 
-Nebenprodukt, das bei der Herstellung von geschälter Hirse aus
-Rispenhirse anfällt und überwiegend aus Teilen der Schalen
-und anderen Kornbestandteilen
-besteht.
 Körner von Zea Mays L.
 Produkt, das durch Walzen von
 Mais bei Behandlung mit Wasserdampf gewonnen wird
@@ -1954,6 +1905,10 @@ Mais bei Behandlung mit Wasserdampf gewonnen wird
 4
 
 Beschreibung
+
+Wasser
+Rohasche
+Rohfaser
 
 Wasser
 Rohasche
@@ -1970,20 +1925,24 @@ Rohasche
 Wasser
 Stärke
 
-Wasser
-Rohasche
-
 6
 
 Fakultative
 Angaben
+
+Wasser
+Rohprotein
+Rohfett
+
+max. 10 %
+min. 16 %
+min. 17 %
 
 max. 14 %
 
 max. 13 %
 max. 5 %
 max. 15 %
-
 Wasser
 Rohasche
 Rohfaser
@@ -2001,10 +1960,6 @@ max. 3,5 %
 min. 70 %
 max. 0,5 %
 
-max. 14 %
-max. 8 %
-max. 18 %
-
 Wasser
 Wasser
 Rohasche
@@ -2017,10 +1972,6 @@ Rohasche
 Rohfaser
 Stärke
 
-Wasser
-Rohasche
-Rohfaser
-
 7
 
 Anforderungen hinsichtlich
@@ -2037,9 +1988,7 @@ Bemerkung
 
 9
 
-9
-
-1.22
+7
 
 1.23
 
@@ -2049,58 +1998,60 @@ Bemerkung
 
 1.26
 
-26
+1.27
+
+25
 
 2
 
-7
+9
 
 1
 
 Kategorie
 
 Nr.
+5
 
-Landwirtschaft
+Obligatorische
+Angaben
 
-Maiskeimextraktionsschrot
-(Stärkeindustrie)
+Wasser
+Rohasche
+Rohfett
 
-Maiskeimkuchen
-(Maismühlenindustrie)
+Rohprotein
+Rohfaser
 
-Maiskeimkuchen
-(Stärkeindustrie)
+Rohfaser
 
-Maiskeimkleie
+Wasser
+Rohasche
+Stärke
 
-Maiskeime
+Wasser
+Rohasche
+Rohfaser
+Stärke
+Wasser
+Rohasche
 
-3
+6
 
-Bezeichnung
+Fakultative
+Angaben
 
-Nebenprodukt, das bei der Ölgewinnung durch Pressen aus
-Keimen anfällt, die auf nassem
-Wege aus Mais gewonnen werden
-und denen noch Teile des Endosperms und der Schale anhaften
-Nebenprodukt, das bei der Ölgewinnung durch Pressen aus
-Keimen anfällt, die bei der
-Trockenvermahlung aus Mais, Zea
-mays L., gewonnen werden und
-denen noch Teile des Endosperms
-und der Schale anhaften
-Nebenprodukt, das bei der Ölgewinnung durch Extraktion aus
-Keimen anfällt, die auf nassem
-Wege aus Mais gewonnen werden
-und denen noch Teile des Endosperms und der Schale anhaften
+Rohprotein
+Rohfett
+Rohfaser
 
-Nebenprodukt, das bei der Gewinnung von Maisgriess oder -mehl
-anfällt, überwiegend aus Keimen
-besteht und Schalen und Teile des
-Endosperms enthält
-Nebenprodukt der Herstellung von
-Maismehl, Maisgriess oder Maisstärke, das aus nicht extrahierten
+Rohprotein
+Rohfett
+Rohfaser
+
+Nebenprodukt der Herstellung von Rohprotein
+Maismehl, Maisgriess oder Mais- Rohfett
+stärke, das aus nicht extrahierten
 Keimen sowie aus Maisschalen
 und Teilen des Endosperms besteht
 
@@ -2108,93 +2059,82 @@ und Teilen des Endosperms besteht
 
 Beschreibung
 
-Rohprotein
-Rohfaser
+Nebenprodukt, das bei der Ölgewinnung durch Pressen aus
+Keimen anfällt, die auf nassem
+Wege aus Mais gewonnen werden
+und denen noch Teile des Endosperms und der Schale anhaften
+Maiskeimkuchen Nebenprodukt, das bei der Öl(Maismühlengewinnung durch Pressen aus
+industrie)
+Keimen anfällt, die bei der
+Trockenvermahlung aus Mais, Zea
+mays L., gewonnen werden und
+denen noch Teile des Endosperms
+und der Schale anhaften
+Maiskeimextrak- Nebenprodukt, das bei der Öltionsschrot
+gewinnung durch Extraktion aus
+(Stärkeindustrie) Keimen anfällt, die auf nassem
+Wege aus Mais gewonnen werden
+und denen noch Teile des Endosperms und der Schale anhaften
+Maiskolbenschrot Produkt, das durch Trocknen und
+ohne Lieschen
+Zerkleinern ganzer ausgereifter
+Maiskolben gewonnen wird und
+aus Korn- und Spindelteilen
+besteht
 
-Rohprotein
-Rohfett
-Rohfaser
+Maiskeimkuchen
+(Stärkeindustrie)
 
-Rohprotein
-Rohfett
-Rohfaser
+Maiskeimkleie
 
-Wasser
-Rohasche
-Rohfett
+3
 
-Wasser
-Rohasche
-Stärke
+Bezeichnung
 
-Wasser
-Rohasche
-Rohfaser
-Stärke
-Wasser
-Rohasche
+Futtermittelbuch-Verordnung
 
-Wasser
-Rohasche
-Rohfaser
-
-Rohprotein
-Rohfett
-
-6
-
-Rohprotein
-Rohfett
-
-Fakultative
-Angaben
-
-5
-
-Obligatorische
-Angaben
-
+max. 8,0 %
+max. 2 %
+min. 56 %
 max. 12,5 %
-max. 9 %
-min. 12,5 %
-max. 8 %
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
 
 max. 12,5 %
 max. 7,5 %
 min. 21,5 %
 max. 2,3 %
+Wasser
+Rohasche
+Rohprotein
+Rohfett
+Rohfaser
+Rohasche
+Stärke
+Wasser
+
+max. 12,5 %
+max. 9 %
+min. 12,5 %
+max. 8 %
 
 max. 12,5 %
 max. 7,5 %
 min. 20 %
 
-Wasser
-Rohasche
-Rohprotein
-
-Wasser
-Rohasche
-Rohprotein
-Rohfett
-
 max. 13 %
 max. 9 %
 min. 11 %
 
-max. 10 %
-min. 16 %
-min. 17 %
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+
+Wasser
+Rohasche
+Rohprotein
 
 Wasser
 Rohfaser
-Rohfett
-
-Wasser
-Rohprotein
 Rohfett
 
 7
@@ -2211,17 +2151,15 @@ Bemerkung
 
 7
 
-7
-
 9
 
 7
 
 7
 
-1
+7
 
-1.27
+1
 
 1.28
 
@@ -2231,15 +2169,22 @@ Bemerkung
 
 1.31
 
-27
+1.32
+
+26
 
 Kategorie
 
 Nr.
 
+Landwirtschaft
+
 4
 
 Beschreibung
+
+Maisquellstärke,
+teilverzuckert
 
 Maisquellstärke
 
@@ -2247,6 +2192,11 @@ Maisstärke
 
 Maiskeimextraktionsschrot
 (Maismühlenindustrie)
+
+Aus Mais gewonnene praktisch
+reine Stärke, die weitgehend
+aufgeschlossen und teilweise
+verzuckert ist
 
 Aus Mais gewonnene praktisch
 reine Stärke, die durch Hitzebehandlung weitgehend aufgeschlossen ist
@@ -2263,18 +2213,15 @@ mit Lieschen
 Zerkleinern ganzer ausgereifter
 Maiskolben mit Lieschen gewonnen wird und aus Korn-, Spindelund Lieschenteilen besteht
 
-Maiskolbenschrot Produkt, das durch Trocknen und
-ohne Lieschen
-Zerkleinern ganzer ausgereifter
-Maiskolben gewonnen wird und
-aus Korn- und Spindelteilen
-besteht
-
 3
 
 Bezeichnung
 
-Futtermittelbuch-Verordnung
+Stärke
+reduzierende
+Zucker,
+berechnet als
+Glukose
 
 Stärke
 
@@ -2285,12 +2232,13 @@ Rohfaser
 
 Rohfaser
 
-Rohfaser
-
 5
 
 Obligatorische
 Angaben
+
+Wasser
+Rohasche
 
 Wasser
 Rohasche
@@ -2316,11 +2264,14 @@ Rohasche
 Stärke
 salzsäureunlösliche
 Asche
-
-Rohfaser
-Rohasche
-Stärke
 Wasser
+Rohasche
+reduzierende
+Zucker, berechnet
+als Glukose
+salzsäureunlösliche
+Asche
+
 Rohfaser
 Rohasche
 Stärke
@@ -2333,6 +2284,12 @@ Rohfaser
 
 7
 
+max. 0,5 %
+
+max. 10 %
+max. 1,1 %
+min. 28 %
+
 max. 14 %
 max. 0,6 %
 min. 98 %
@@ -2341,10 +2298,6 @@ max. 0,6 %
 min. 98 %
 max. 0,5 %
 
-max. 8,0 %
-max. 2 %
-min. 56 %
-max. 12,5 %
 max. 10 %
 max. 2,5 %
 min. 52 %
@@ -2363,15 +2316,15 @@ Bemerkung
 
 916.307.1
 
-10
-
 9
 
 9
 
 9
 
-1.32
+7
+
+9
 
 1.33
 
@@ -2381,11 +2334,15 @@ Bemerkung
 
 1.35a
 
-28
+1.36
+
+1.37
+
+27
 
 2
 
-7
+10
 
 1
 
@@ -2393,7 +2350,9 @@ Kategorie
 
 Nr.
 
-Landwirtschaft
+Mühlennachproduktegemisch
+
+Malzkeime
 
 Malztreber, nass
 (Malztreber)
@@ -2404,25 +2363,23 @@ Maiskleberfutter
 
 Maiskleber
 
-Maisquellstärke,
-teilverzuckert
-
 3
 
 Bezeichnung
 
-Rohprotein
+Futtermittelbuch-Verordnung
 
-Stärke
-reduzierende
-Zucker,
-berechnet als
-Glukose
+Rohprotein
 
 5
 
 Obligatorische
 Angaben
+
+Rohprotein
+Nebenprodukt, das bei der Vermälzung von Getreide anfällt
+Gemisch wechselnder Mengen von Rohfaser
+Nachprodukten, die bei der Vermahlung von Getreide anfallen
 
 Getrocknetes Nebenprodukt der
 Rohprotein
@@ -2443,14 +2400,11 @@ Maisstärkegewinnung, das in der
 Hauptsache aus der Klebersubstanz besteht, die beim
 Abtrennen der Stärke anfällt
 
-Aus Mais gewonnene praktisch
-reine Stärke, die weitgehend
-aufgeschlossen und teilweise
-verzuckert ist
-
 4
 
 Beschreibung
+
+Wasser
 
 Rohasche
 Rohfett
@@ -2465,27 +2419,22 @@ Rohasche
 Rohfett
 Rohfaser
 
-Wasser
-Rohasche
-
 6
 
 Fakultative
 Angaben
 
 Wasser
-Rohprotein
+Rohasche
 Rohfaser
 
+Wasser
+Rohprotein
+Rohfaser
+Wasser
+
 Rohasche
 
-Wasser
-Rohasche
-reduzierende
-Zucker, berechnet
-als Glukose
-salzsäureunlösliche
-Asche
 Wasser
 Rohasche
 Rohprotein
@@ -2499,9 +2448,14 @@ Rohfaser
 
 7
 
+max. 14 %
+max. 6 %
+max. 11 %
+
 max. 71 %
 min. 23 %
 max. 16 %
+max. 13 %
 
 max. 5 %
 
@@ -2516,12 +2470,6 @@ min. 65 %
 max. 5 %
 max. 0,5 %
 
-max. 0,5 %
-
-max. 10 %
-max. 1,1 %
-min. 28 %
-
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
 8
@@ -2530,53 +2478,54 @@ Bemerkung
 
 916.307.1
 
+2
+
+7
+
+7
+
 9
 
-7
-
-7
-
-1.36
-
-1.37
+1
 
 1.38
 
 1.39
 
-29
+1.40
 
-2
-
-7
-
-1
+28
 
 Kategorie
 
 Nr.
 
+Landwirtschaft
+
+Reisfuttermehl,
+gelb
+
 Bruchreis
 
 Futterreis
 
-Mühlennachproduktegemisch
-
-Malzkeime
-
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
-
 5
 
 Obligatorische
 Angaben
 
-Stärke
+Nebenprodukt des ersten Polierens Rohprotein
+von geschältem Rohreis, Oryza
+Rohfett
+sativa L., das aus Silberhäutchen,
+Aleuronschicht, Teilen des Mehl- Rohfaser
+körpers und Keimen besteht
+
 Produkt, das durch Mahlen von
+Stärke
 Futterreis, Oryza sativa L., gewonnen wird, das aus unreifen, grünen
 oder kreidigen Körnern, die bei der
 Bearbeitung von Halbrohreis beim
@@ -2591,46 +2540,9 @@ Reis, Oryza sativa L., das im
 wesentlichen aus kleinen oder
 gebrochenen Körnern besteht
 
-Nebenprodukt, das bei der VerRohprotein
-mälzung von Getreide anfällt
-Gemisch wechselnder Mengen von Rohfaser
-Nachprodukten, die bei der Vermahlung von Getreide anfallen
-
 4
 
 Beschreibung
-
-Wasser
-Rohasche
-Rohprotein
-Rohfett
-Rohfaser
-
-Wasser
-
-6
-
-Fakultative
-Angaben
-
-max. 14 %
-max. 3,5 %
-max. 2,9 %
-min. 76 %
-max. 1 %
-
-max. 14 %
-max. 6 %
-max. 11 %
-
-max. 13 %
-
-max. 14 %
-Wasser
-salzsäureunlösliche max. 1 %
-Asche
-botanische Reinmin. 99 %
-heit
 
 Wasser
 Rohasche
@@ -2639,16 +2551,57 @@ Stärke
 salzsäureunlösliche
 Asche
 
-Wasser
-Rohasche
-Rohfaser
-
-Wasser
-
 7
+
+max. 3 %
+
+max. 12 %
+max. 13,5 %
+min. 13,5 %
+min. 13,5 %
+max. 12,5 %
+max. 1,7 %
+
+min. 99 %
+
+max. 14 %
+max. 1 %
+
+max. 14 %
+max. 3,5 %
+max. 2,9 %
+min. 76 %
+max. 1 %
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
+
+Wasser
+salzsäureunlösliche
+Asche
+botanische Reinheit
+Wasser
+Wasser
+Rohasche
+Rohasche
+Rohprotein
+salzsäureunlösliche Rohfett
+Asche
+Rohfaser
+salzsäureunlösliche
+Asche
+Reisspelzen
+
+Wasser
+Rohasche
+Rohprotein
+Rohfett
+Rohfaser
+
+6
+
+Fakultative
+Angaben
 8
 
 Bemerkung
@@ -2657,15 +2610,11 @@ Bemerkung
 
 9
 
-9
-
-1.40
-
 1.41
 
 1.42
 
-30
+29
 
 2
 
@@ -2677,24 +2626,17 @@ Kategorie
 
 Nr.
 
-Landwirtschaft
-
 Reisfuttermehl,
 kalkhaltig
 
 Reisfuttermehl,
 weiss
 
-Reisfuttermehl,
-gelb
-
 3
 
 Bezeichnung
-5
 
-Obligatorische
-Angaben
+Futtermittelbuch-Verordnung
 
 Nebenprodukt, das beim Polieren
 von geschältem Reis, Oryza sativa
@@ -2710,6 +2652,10 @@ den äusseren Teilen des Mehlkörpers besteht und ausserdem
 Bestandteile der Aleuronschicht
 und der Keime enthält
 
+4
+
+Beschreibung
+
 Rohprotein
 Rohfett
 Rohfaser
@@ -2719,22 +2665,11 @@ Rohprotein
 Rohfett
 Rohfaser
 
-Nebenprodukt des ersten Polierens Rohprotein
-von geschältem Rohreis, Oryza
-Rohfett
-sativa L., das aus Silberhäutchen,
-Aleuronschicht, Teilen des Mehl- Rohfaser
-körpers und Keimen besteht
+5
 
-4
-
-Beschreibung
+Obligatorische
+Angaben
 7
-
-Wasser
-Rohasche
-salzsäureunlösliche
-Asche
 
 max. 3 %
 max. 3 %
@@ -2747,20 +2682,12 @@ min. 13 %
 max. 12,5 %
 max. 1,7 %
 
-max. 3 %
 max. 12 %
 max. 10 %
 min. 13,5 %
 min. 13,5 %
 max. 7 %
 max. 0,6 %
-
-max. 12 %
-max. 13,5 %
-min. 13,5 %
-min. 13,5 %
-max. 12,5 %
-max. 1,7 %
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
@@ -2769,18 +2696,6 @@ Wasser
 Rohasche
 Rohprotein
 Rohfett
-Rohfaser
-salzsäureunlösliche
-Asche
-Reisspelzen
-Wasser
-Wasser
-Rohasche
-Rohasche
-Rohprotein
-salzsäureunlösliche
-Rohfett
-Asche
 Rohfaser
 salzsäureunlösliche
 Asche
@@ -2797,6 +2712,11 @@ salzsäureunlösliche
 Asche
 Reisspelzen
 Calciumcarbonat
+
+Wasser
+Rohasche
+salzsäureunlösliche
+Asche
 
 6
 
@@ -2822,7 +2742,7 @@ Bemerkung
 
 1.46
 
-31
+30
 
 2
 
@@ -2833,6 +2753,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Reisstärke
 
@@ -2846,8 +2768,6 @@ vorgekocht
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Aus Reis, Oryza sativa L., vornehmlich Bruchreis, gewonnene
 praktisch reine Stärke
@@ -2894,26 +2814,6 @@ Obligatorische
 Angaben
 
 Wasser
-Rohasche
-
-Wasser
-Rohasche
-Rohfett
-
-Wasser
-Rohasche
-
-Wasser
-Rohasche
-salzsäureunlösliche
-Asche
-
-6
-
-Fakultative
-Angaben
-
-Wasser
 Rohprotein
 Rohfett
 Rohfaser
@@ -2923,6 +2823,15 @@ Rohasche
 Stärke
 salzsäureunlösliche
 Asche
+Wasser
+Rohasche
+Rohfett
+
+Wasser
+Rohasche
+
+Wasser
+Rohasche
 
 Wasser
 Rohasche
@@ -2966,6 +2875,16 @@ max. 1,7 %
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
+
+Wasser
+Rohasche
+salzsäureunlösliche
+Asche
+
+6
+
+Fakultative
+Angaben
 8
 
 Bemerkung
@@ -2994,13 +2913,11 @@ Bemerkung
 
 1.51
 
-32
+31
 
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Getrocknetes Nebenprodukt der
 Stärkegewinnung aus Reis, Oryza
@@ -3051,6 +2968,8 @@ Reisquellstärke
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Wasser
 Rohasche
@@ -3134,7 +3053,7 @@ Bemerkung
 
 1.55
 
-33
+32
 
 4
 
@@ -3184,7 +3103,7 @@ Pepsin und salzsäurelösliches Rohprotein, ausgedrückt in Prozent des Rohprote
 
 1.52
 
-62
+61
 
 2
 
@@ -3196,7 +3115,7 @@ Kategorie
 
 Nr.
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 Wasser
 Rohprotein
@@ -3214,26 +3133,11 @@ Stärke
 Fakultative
 Angaben
 
-Wasser
-
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
-Löslichkeit des
-Rohproteins62
-Wasser
-
-Wasser
-Rohasche
-Rohfaser
-Stärke
-
-7
+max. 12,5 %
 
 max. 14 %
 
-max. 12,5 %
+Wasser
 
 max. 12,5 %
 max. 6,5 %
@@ -3245,6 +3149,21 @@ max. 14 %
 max. 4,5 %
 max. 4,5 %
 min. 32 %
+
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+Löslichkeit des
+Rohproteins61
+Wasser
+
+Wasser
+Rohasche
+Rohfaser
+Stärke
+
+7
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
@@ -3272,7 +3191,7 @@ Bemerkung
 
 1.59
 
-34
+33
 
 2
 
@@ -3283,8 +3202,6 @@ Bemerkung
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Weizenflocken
 
@@ -3299,6 +3216,8 @@ Sorghumkleberfutter
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Produkt, das durch Walzen von
 Weizen oder Spelzweizen,
@@ -3324,28 +3243,28 @@ rein mechanisches Müllereiverfahren
 
 Beschreibung
 
+Wasser
+Rohfett
+
+Wasser
+Rohasche
+Rohfett
+Rohfaser
+
 Rohprotein
 Rohfaser
 Rohasche
 
+6
+
 Rohprotein
+
+Fakultative
+Angaben
 
 5
 
 Obligatorische
-Angaben
-
-Wasser
-Rohfett
-
-Wasser
-Rohasche
-Rohfett
-Rohfaser
-
-6
-
-Fakultative
 Angaben
 
 min. 19 %
@@ -3403,7 +3322,7 @@ Bemerkung
 
 1.63
 
-35
+34
 
 2
 
@@ -3414,6 +3333,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 4
 
@@ -3449,8 +3370,6 @@ Weizenkleie
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Rohfaser
 
@@ -3547,7 +3466,7 @@ Bemerkung
 
 1.66
 
-36
+35
 
 2
 
@@ -3558,8 +3477,6 @@ Bemerkung
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Weizenkeimkuchen
 
@@ -3573,6 +3490,8 @@ Weizennachmehl
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Rohprotein
 Rohfaser
@@ -3631,26 +3550,6 @@ Fermentation unterzogen wurde
 
 Beschreibung
 
-Wasser
-Rohprotein
-Rohfett
-Rohfaser
-Rohasche
-Wasser
-Rohasche
-Rohprotein
-
-Wasser
-Rohprotein
-Rohfett
-Rohfaser
-
-Wasser
-Rohfaser
-Stärke
-
-7
-
 max. 10 %
 min. 14 %
 min. 3 %
@@ -3665,9 +3564,28 @@ min. 28,5 %
 min. 8 %
 max. 4,5 %
 
+Wasser
+Rohprotein
+Rohfett
+Rohfaser
+Wasser
+Rohprotein
+Rohfett
+Rohfaser
+Rohasche
+Wasser
+Rohasche
+Rohprotein
+
 max. 14 %
 max. 3,5 %
 min. 40 %
+
+Wasser
+Rohfaser
+Stärke
+
+7
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
@@ -3691,7 +3609,7 @@ Bemerkung
 
 1.70
 
-37
+36
 
 2
 
@@ -3702,6 +3620,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Weizenkleber
 
@@ -3714,8 +3634,6 @@ Weizenstärke
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Getrocknetes Nebenprodukt der
 Weizenstärkegewinnung, das in
@@ -3837,13 +3755,11 @@ Bemerkung
 
 1.72
 
-38
+37
 
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Weizenstärke
 flüssig
@@ -3853,6 +3769,8 @@ Weizenkleberfutter
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Getrocknetes Nebenprodukt der
 Weizenstärkegewinnung, das aus
@@ -3870,6 +3788,26 @@ besteht
 Beschreibung
 
 Wasser
+Stärke
+
+Rohasche
+Rohprotein
+Rohfaser
+
+5
+
+Obligatorische
+Angaben
+
+Wasser
+Rohfett
+
+6
+
+Fakultative
+Angaben
+
+Wasser
 Rohfaser
 Rohasche
 Zucker
@@ -3880,15 +3818,7 @@ Rohasche
 Rohprotein
 Rohfaser
 
-Wasser
-Rohfett
-
-Wasser
-Stärke
-
 7
-
-6
 
 max. 81 %
 max. 0.5 %
@@ -3903,18 +3833,6 @@ max. 15 %
 
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
-
-Rohasche
-Rohprotein
-Rohfaser
-
-Fakultative
-Angaben
-
-5
-
-Obligatorische
-Angaben
 8
 
 Bemerkung
@@ -3945,7 +3863,7 @@ Bemerkung
 
 2.5
 
-39
+38
 
 Kategorie
 
@@ -4017,7 +3935,7 @@ Angaben
 
 2. Ölsaaten, Ölfrüchte, deren Produkte und Nebenprodukte
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 Wasser
 Rohasche
@@ -4029,14 +3947,6 @@ Rohfett
 Wasser
 Rohasche
 Rohfett
-
-Wasser
-Rohasche
-
-6
-
-Fakultative
-Angaben
 
 max. 12 %
 max. 9 %
@@ -4053,9 +3963,6 @@ max. 9 %
 min. 45,5 %
 max. 12,5 %
 
-max. 12 %
-
-Wasser
 Wasser
 Rohasche
 Rohprotein
@@ -4075,16 +3982,26 @@ max. 12 %
 max. 7,5 %
 min. 22,5 %
 max. 17 %
+max. 12 %
 
 Wasser
 Rohasche
 Rohprotein
 Rohfaser
+Wasser
 
 7
 
+Wasser
+Rohasche
+
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
+
+6
+
+Fakultative
+Angaben
 8
 
 Bemerkung
@@ -4115,13 +4032,11 @@ Bemerkung
 
 2.10
 
-40
+39
 
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 4
 
@@ -4191,28 +4106,8 @@ geschälten Samen der Baumwollpflanze anfällt
 
 Bezeichnung
 
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
-Wasser
-Rohasche
-Rohprotein
-Rohfett
-Rohfaser
-Wasser
-Rohasche
-Rohprotein
-Rohfett
-Rohfaser
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
+Futtermittelbuch-Verordnung
+
 Wasser
 Rohasche
 
@@ -4227,9 +4122,38 @@ Wasser
 Rohasche
 Rohfett
 
-7
+Wasser
+Rohasche
 
 6
+
+Fakultative
+Angaben
+
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+Wasser
+Rohasche
+Rohprotein
+Rohfett
+Rohfaser
+Wasser
+Rohasche
+Rohprotein
+Rohfett
+Rohfaser
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+
+7
 
 max. 12 %
 max. 10 %
@@ -4256,12 +4180,6 @@ max. 16 %
 
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
-
-Wasser
-Rohasche
-
-Fakultative
-Angaben
 8
 
 Bemerkung
@@ -4290,7 +4208,7 @@ Bemerkung
 
 2.16
 
-41
+40
 
 2
 
@@ -4301,6 +4219,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Kakaoschalen
 
@@ -4317,9 +4237,6 @@ Hanfkuchen
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
-
 5
 
 Obligatorische
@@ -4460,7 +4377,7 @@ Bemerkung
 
 2.21
 
-42
+41
 
 2
 
@@ -4471,8 +4388,6 @@ Bemerkung
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Leinsaat
 
@@ -4487,6 +4402,8 @@ Kokosextraktionsschrot
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Samen des Leins Linum usitatissimum L.
 
@@ -4516,35 +4433,35 @@ Rohfaser
 Rohprotein
 Rohfaser
 
-Wasser
-Rohasche
-
-Wasser
-Rohasche
-Rohfett
-
-Wasser
-Rohasche
-
-Wasser
-Rohasche
-Rohfett
-
 Rohprotein
 Rohfett
 Rohfaser
 
-6
-
 Rohprotein
 Rohfaser
-
-Fakultative
-Angaben
 
 5
 
 Obligatorische
+Angaben
+
+Wasser
+Rohasche
+
+Wasser
+Rohasche
+Rohfett
+
+Wasser
+Rohasche
+
+Wasser
+Rohasche
+Rohfett
+
+6
+
+Fakultative
 Angaben
 
 Wasser
@@ -4626,11 +4543,13 @@ Bemerkung
 
 2.26
 
-43
+42
 
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Mandelkuchen
 
@@ -4645,8 +4564,6 @@ Leinsaat aufgeschlossen
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Nebenprodukt, das bei der Ölgewinnung durch Pressen aus den
 vom Fruchtfleisch befreiten Samen
@@ -4711,7 +4628,32 @@ Rohasche
 Fakultative
 Angaben
 
+Wasser
+Rohprotein
+Rohfett
+Rohfaser
+
+Wasser
+Rohasche
+Rohprotein
+Rohfaser
+Wasser
+Rohasche
+Rohprotein
+Rohfett
+Wasser
+Rohasche
+Rohprotein
+
+Wasser
+
+7
+
 max. 12 %
+min. 40 %
+min. 5 %
+max. 8,5 %
+
 max. 12 %
 max. 9 %
 min. 11,5 %
@@ -4725,29 +4667,6 @@ max. 8 %
 min. 29,5 %
 
 max. 12 %
-min. 40 %
-min. 5 %
-max. 8,5 %
-
-Wasser
-Wasser
-Rohasche
-Rohprotein
-Rohfaser
-Wasser
-Rohasche
-Rohprotein
-Rohfett
-Wasser
-Rohasche
-Rohprotein
-
-Wasser
-Rohprotein
-Rohfett
-Rohfaser
-
-7
 
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
@@ -4771,7 +4690,7 @@ Bemerkung
 
 2.30
 
-44
+43
 
 2
 
@@ -4782,8 +4701,6 @@ Bemerkung
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Pflanzenfett
 Pflanzenöl
@@ -4797,6 +4714,8 @@ Nigersaatkuchen
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Nebenprodukt, das bei der Ölgewinnung durch Pressen aus den
 soweit wie möglich von der
@@ -4848,6 +4767,18 @@ Wasser
 Rohasche
 
 Wasser
+Rohasche
+Rohfett
+
+Wasser
+Rohasche
+
+6
+
+Fakultative
+Angaben
+
+Wasser
 Petrolätherunlösliche Verunreinigungen
 Unverseifbares
 Fett
@@ -4864,13 +4795,7 @@ Wasser
 Rohasche
 Rohprotein
 
-Wasser
-Rohasche
-Rohfett
-
 7
-
-6
 
 max. 3 %
 
@@ -4892,12 +4817,6 @@ max. 3,4 %
 
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
-
-Wasser
-Rohasche
-
-Fakultative
-Angaben
 8
 
 Bemerkung
@@ -4914,7 +4833,7 @@ Bemerkung
 
 2.34
 
-45
+44
 
 Samen der Rapsarten Brassica
 napus L. ssp. oleifera (Metzg.)
@@ -4923,7 +4842,7 @@ Brassica napus L. Var. glauca
 (Roxb.), O.E. Schulz und Rübsen
 Brassica campestris L. ssp. oleifera (Metzg.) Sinsk.
 
-Rapssaat63
+Rapssaat62
 
 Rohprotein
 Rohfett
@@ -5028,7 +4947,7 @@ Die Bezeichnung «glucosinolatarm» ist zulässig, falls der Gesamtglucosinolatg
 
 2.31
 
-63
+62
 
 2
 
@@ -5040,7 +4959,7 @@ Kategorie
 
 Nr.
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 8
 
@@ -5070,7 +4989,7 @@ Bemerkung
 
 2.40
 
-46
+45
 
 2
 
@@ -5081,8 +5000,6 @@ Bemerkung
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 4
 
@@ -5122,6 +5039,8 @@ Rapsschalen
 
 Bezeichnung
 
+Futtermittelbuch-Verordnung
+
 Rohprotein
 Rohfett
 Rohfaser
@@ -5152,11 +5071,6 @@ Rohasche
 Fakultative
 Angaben
 
-max. 12 %
-max. 15 %
-min. 45,5 %
-max. 4,0 %
-max. 5 %
 Wasser
 Rohasche
 Rohprotein
@@ -5171,23 +5085,6 @@ Asche
 Wasser
 Ureaseaktivität
 
-max. 12 %
-max. 0,4
-
-max. 12 %
-max. 15 %
-min. 43 %
-max. 5 %
-
-max. 12 %
-max. 5 %
-min. 25 %
-max. 35 %
-max. 4,0 %
-max. 12 %
-
-max. 12 %
-
 Wasser
 Rohasche
 Rohprotein
@@ -5198,6 +5095,29 @@ Wasser
 Wasser
 
 7
+
+max. 12 %
+max. 0,4
+
+max. 12 %
+max. 15 %
+min. 43 %
+max. 5 %
+
+max. 12 %
+max. 15 %
+min. 45,5 %
+max. 4,0 %
+max. 5 %
+
+max. 12 %
+max. 5 %
+min. 25 %
+max. 35 %
+max. 4,0 %
+max. 12 %
+
+max. 12 %
 
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
@@ -5223,7 +5143,7 @@ Bemerkung
 
 2.45
 
-47
+46
 
 2
 
@@ -5234,6 +5154,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Soja(bohnen)
 schalen
@@ -5250,8 +5172,6 @@ unbehandelt
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Nebenprodukt, das beim Schälen
 von Sojabohnen anfällt
@@ -5300,25 +5220,12 @@ Rohfaser
 Fakultative
 Angaben
 
-max. 12 %
-max. 12 %
-max. 7,5 %
-min. 48,0 %
-max. 4,0 %
-max. 8 %
-max. 0,4
 Wasser
 Rohasche
 Rohprotein
 Rohfett
 Rohfaser
 Ureaseaktivität
-
-max. 0,5 %
-max. 10 %
-min. 63 %
-
-max. 12 %
 
 Wasser
 
@@ -5329,6 +5236,21 @@ Rohprotein
 Wasser
 
 7
+
+max. 12 %
+max. 7,5 %
+min. 48,0 %
+max. 4,0 %
+max. 8 %
+max. 0,4
+
+max. 12 %
+
+max. 0,5 %
+max. 10 %
+min. 63 %
+
+max. 12 %
 
 Anforderungen hinsichtlich der
 Zusammensetzung (in der TS)
@@ -5364,13 +5286,11 @@ Bemerkung
 
 2.49
 
-48
+47
 
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Nebenprodukt, das bei der Ölgewinnung durch Extraktion aus
 den geschälten Samen der Sojabohne anfällt und einer geeigneten
@@ -5393,40 +5313,20 @@ Rohprotein
 Rohfett
 Rohfaser
 
+Rohprotein
+Rohfaser
+
+5
+
+Obligatorische
+Angaben
+
 Nebenprodukt, das bei der Ölgewinnung durch Extraktion aus
 den teilweise geschälten Früchten
 der Sonnenblume anfällt
 
 Rohprotein
 Rohfaser
-
-Wasser
-Rohasche
-Rohfett
-
-Wasser
-Rohasche
-Rohfett
-
-Wasser
-Rohasche
-
-6
-
-Wasser
-Rohasche
-Rohfett
-
-Rohprotein
-Rohfaser
-
-Fakultative
-Angaben
-
-5
-
-Obligatorische
-Angaben
 
 Nebenprodukt, das bei der ÖlRohprotein
 gewinnung durch Extraktion aus
@@ -5448,6 +5348,28 @@ dampferhitzt
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
+
+Wasser
+Rohasche
+Rohfett
+
+Wasser
+Rohasche
+Rohfett
+
+Wasser
+Rohasche
+
+Wasser
+Rohasche
+Rohfett
+
+6
+
+Fakultative
+Angaben
 
 Wasser
 Rohasche
@@ -5525,7 +5447,7 @@ Bemerkung
 
 2.55
 
-49
+48
 
 2
 
@@ -5536,6 +5458,8 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Nebenprodukt, das bei der Ölgewinnung durch Pressen aus den
 soweit wie möglich geschälten
@@ -5579,8 +5503,6 @@ Saat
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
 
 Rohprotein
 Rohfaser
@@ -5711,7 +5633,7 @@ Bemerkung
 
 3.6
 
-50
+49
 
 Kategorie
 
@@ -5766,26 +5688,52 @@ Samen von Ervum ervilla L.
 
 Beschreibung
 
-Rohprotein
-Rohfaser
+max. 12 %
+max. 28 %
 
-Rohprotein
-Rohfaser
+max. 12 %
 
-Rohprotein
-
-5
-
-Obligatorische
-Angaben
-
-3. Körnerleguminosen, deren Produkte und Nebenprodukte
-
-Landwirtschaft
+Wasser
 
 Wasser
 Rohasche
 Rohfett
+
+Wasser
+Rohfaser
+Rohprotein
+Rohfaser
+
+max. 12 %
+min. 23,5 %
+max. 9,5 %
+Wasser
+Rohprotein
+Rohfaser
+
+Rohprotein
+Rohfaser
+
+max 12 %
+
+max. 12 %
+
+max. 12 %
+max. 12 %
+min. 78 %
+
+Wasser
+
+Wasser
+
+7
+
+Anforderungen hinsichtlich
+der Zusammensetzung (in der TS)
+
+Wasser
+Wasser
+Rohprotein
 
 Wasser
 Rohasche
@@ -5796,44 +5744,17 @@ Rohfett
 Fakultative
 Angaben
 
-Wasser
-
-Wasser
-Rohfaser
-
-Wasser
-Rohprotein
-Rohfaser
-
-Wasser
-Wasser
 Rohprotein
 
-Wasser
+5
 
-Wasser
+Obligatorische
+Angaben
 
-7
+3. Körnerleguminosen, deren Produkte und Nebenprodukte
 
-max. 12 %
+Futtermittelbuch-Verordnung
 
-max. 12 %
-max. 28 %
-
-max. 12 %
-min. 23,5 %
-max. 9,5 %
-
-max. 12 %
-max. 12 %
-min. 78 %
-
-max 12 %
-
-max. 12 %
-
-Anforderungen hinsichtlich
-der Zusammensetzung (in der TS)
 8
 
 Bemerkung
@@ -5866,7 +5787,7 @@ Bemerkung
 
 3.13
 
-51
+50
 
 Wicklinse
 
@@ -5874,7 +5795,7 @@ Wicken
 
 Süsslupinen
 
-Platterbse64
+Platterbse63
 
 Kichererbsen
 Linsen
@@ -5913,21 +5834,9 @@ Angaben
 
 Wasser
 
-max. 12 %
-
-max. 12 %
-
-max. 12 %
-
-Wasser
 Wasser
 
-max. 12 %
-
-max. 12 %
-max. 12 %
-
-max. 12 %
+Wasser
 
 Wasser
 
@@ -5938,6 +5847,19 @@ Wasser
 
 7
 
+max. 12 %
+
+max. 12 %
+
+max. 12 %
+
+max. 12 %
+
+max. 12 %
+max. 12 %
+
+max. 12 %
+
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
 
@@ -5947,13 +5869,13 @@ Diese Bezeichnung muss ergänzt werden durch die Angabe der Art der durchgeführ
 
 1
 
-64
+63
 
 Kategorie
 
 Nr.
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 8
 
@@ -5981,7 +5903,7 @@ Bemerkung
 
 4.4
 
-52
+51
 
 Kategorie
 
@@ -6026,7 +5948,18 @@ Beschreibung
 
 4. Knollen, Wurzeln, deren Produkte und Nebenprodukte
 
-Landwirtschaft
+Futtermittelbuch-Verordnung
+
+Rohfett
+Rohasche
+Natrium
+
+Stärke
+
+5
+
+Obligatorische
+Angaben
 
 Wasser
 Rohasche
@@ -6042,20 +5975,9 @@ als Saccharose
 salzsäureunlösliche
 Asche
 
-Rohfett
-Rohasche
-Natrium
-
 6
 
-Stärke
-
 Fakultative
-Angaben
-
-5
-
-Obligatorische
 Angaben
 
 max. 13 %
@@ -6115,11 +6037,13 @@ Bemerkung
 
 4.9
 
-53
+52
 
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Kartoffelquellstärke
 
@@ -6135,9 +6059,6 @@ Kartoffeleiweiss
 3
 
 Bezeichnung
-
-Futtermittelbuch-Verordnung
-
 5
 
 Obligatorische
@@ -6275,13 +6196,11 @@ Bemerkung
 
 4.13
 
-54
+53
 
 Kategorie
 
 Nr.
-
-Landwirtschaft
 
 Maniokmehl Typ
 55 oder Maniokschnitzel Typ 55
@@ -6298,6 +6217,8 @@ Kartoffelquellstärke, teilverzuckert
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
 
 Nicht geschälte, gegebenenfalls
 gewaschene, getrocknete Wurzelknollen des Maniokstrauchs,
@@ -6429,6 +6350,8 @@ Bemerkung
 
 8
 
+8
+
 1
 
 4.14
@@ -6439,11 +6362,17 @@ Bemerkung
 
 4.17
 
-55
+4.18
+
+54
 
 Kategorie
 
 Nr.
+
+Landwirtschaft
+
+Süssholzwurzeln
 
 Meerrettichwurzeln, getrocknet
 
@@ -6459,14 +6388,16 @@ getrocknet
 
 Bezeichnung
 
-Futtermittelbuch-Verordnung
-
 Stärke
 
 5
 
 Obligatorische
 Angaben
+
+Geschälte, getrocknete Wurzeln
+von Süssholz, Glycyrrhiza
+glabra L.
 
 Produkt, das durch Zerkleinern
 von gewaschenen und getrockneten Wurzeln des Meerrettichs
@@ -6475,6 +6406,10 @@ gewonnen wird
 Aus den Wurzeln des Maniokstrauchs gewonnene praktisch
 reine Stärke, Volumen evtl. durch
 Hitzebehandlung stark erhöht
+
+Wasser
+Rohfaser
+
 Rohprotein
 Rohfaser
 Rohasche
@@ -6513,6 +6448,9 @@ Angaben
 
 Wasser
 Rohasche
+
+Wasser
+Rohasche
 Rohfaser
 Stärke
 salzsäureunlösliche
@@ -6530,6 +6468,9 @@ Asche
 Wasser
 
 7
+
+max. 5 %
+max. 5 %
 
 max. 13 %
 
@@ -6569,7 +6510,7 @@ Bemerkung
 
 8
 
-8
+9
 
 9
 
@@ -6579,8 +6520,6 @@ Bemerkung
 
 1
 
-4.18
-
 4.19
 
 4.20
@@ -6589,13 +6528,15 @@ Bemerkung
 
 4.22
 
-56
+4.23
+
+55
 
 Kategorie
 
 Nr.
 
-Landwirtschaft
+ZuckerrübenPressschnitzel
 
 (Zuckerrüben)
 Melasseschnitzel
@@ -6608,15 +6549,18 @@ getrocknet
 Topinamburschnitzel oder
 Topinamburmehl
 
-Süssholzwurzeln
-
 3
 
 Bezeichnung
+
+Futtermittelbuch-Verordnung
+
 5
 
 Obligatorische
 Angaben
+
+Nebenprodukt der Zuckergewinnung bestehend aus Zuckerrübenschnitzeln entzuckert und abgepresst
 
 Sirupartiger Rückstand der Gewinnung oder Raffinierung von
 Zucker aus der Zuckerrübe, Beta
@@ -6627,6 +6571,8 @@ Trocknung extrahierter, melassierter Pressschnitzel von Zuckerrüben
 gewonnen wird
 
 Nebenprodukt der Endivienproduktion, getrocknet
+
+Wasser
 
 Gesamtzucker,
 berechnet als
@@ -6639,11 +6585,6 @@ Saccharose
 
 Stärke
 
-Geschälte, getrocknete Wurzeln
-Wasser
-von Süssholz, Glycyrrhiza
-Rohfaser
-glabra L.
 Produkte, die durch Zerkleinern
 Inulin
 bzw. Vermahlen von gereinigten
@@ -6654,6 +6595,9 @@ L., gewonnen werden
 4
 
 Beschreibung
+
+Rohprotein
+Rohfaser
 
 Wasser
 Rohasche
@@ -6671,28 +6615,19 @@ Rohfaser
 Fakultative
 Angaben
 
-min. 40 %
+Wasser
+Gesamtzuckerberechnet als Saccharose
+salzsäureunlösliche
+Asche
+Wasser
+salzsäureunlösliche
+Asche
 
 max. 13 %
 max. 6 %
 max. 6 %
 min. 40 %
 max. 2,5 %
-
-max. 13 %
-max. 4,6 %
-max. 6,5 %
-min. 63 %
-
-max. 5 %
-max. 5 %
-
-Wasser
-max. 13 %
-Gesamtzuckerbemin. 16 %
-rechnet als Saccharose
-salzsäureunlösliche max. 3,5 %
-Asche
 
 Wasser
 Rohasche
@@ -6702,13 +6637,25 @@ salzsäureunlösliche
 Asche
 Gesamtzuckerberechnet als Saccharose in der Originalsubstanz
 
+max. 83 %
+max. 3,5 %
+
+max. 3,5 %
+
+max. 13 %
+min. 16 %
+
+min. 40 %
+
+max. 13 %
+max. 4,6 %
+max. 6,5 %
+min. 63 %
+
 Wasser
 Rohasche
 Rohfaser
 Inulin
-
-Wasser
-Rohasche
 
 7
 
@@ -6722,13 +6669,11 @@ Bemerkung
 
 9
 
-9
-
 8
 
 9
 
-4.23
+9
 
 4.24
 
@@ -6738,7 +6683,9 @@ Bemerkung
 
 4.27
 
-57
+4.28
+
+56
 
 2
 
@@ -6749,6 +6696,10 @@ Bemerkung
 Kategorie
 
 Nr.
+
+Landwirtschaft
+
+(Zucker)Rübenvinasse
 
 Zuckerrübenschnitzel, teilentzuckert, getrocknet
 
@@ -6761,13 +6712,15 @@ Zuckerrübensirup
 (Rübendicksaft)
 (Rübensirup)
 
-ZuckerrübenPressschnitzel
-
 3
 
 Bezeichnung
 
-Futtermittelbuch-Verordnung
+Nebenprodukt, das nach der
+fermentativen Gewinnung von
+Alkohol, Hefe, Zitronensäure und
+anderer organischer Substanzen
+aus Rübenmelasse anfällt
 
 Getrocknete, teilweise entzuckerte
 Schnitzel von gewaschenen
@@ -6778,12 +6731,17 @@ Getrocknete Schnitzel von gewaschenen Zuckerrüben
 Nebenprodukt der Zuckergewinnung, bestehend aus Zuckerrübenschnitzeln, entzuckert und
 getrocknet
 
-Nebenprodukt der Zuckergewinnung bestehend aus Zuckerrübenschnitzeln entzuckert und abgepresst
 Zwischenprodukt bei der Zuckerherstellung aus Zuckerrüben
 
 4
 
 Beschreibung
+6
+
+Fakultative
+Angaben
+
+Wasser
 
 Gesamtzucker, Wasser
 berechnet als Rohasche
@@ -6801,16 +6759,6 @@ Saccharose
 Gesamtzucker, Rohprotein
 berechnet als Rohfaser
 Saccharose
-
-6
-
-Rohprotein
-Rohfaser
-
-Wasser
-
-Fakultative
-Angaben
 
 5
 
@@ -6838,6 +6786,8 @@ Gesamtzucker
 berechnet als
 Saccharose
 
+7
+
 max. 13 %
 max. 7 %
 min. 20,5 %
@@ -6855,13 +6805,6 @@ min. 10 %
 max. 34 %
 min. 62 %
 
-Wasser
-max. 83 %
-salzsäureunlösliche max. 3,5 %
-Asche
-
-7
-
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
 8
@@ -6869,14 +6812,6 @@ der Zusammensetzung (in der TS)
 Bemerkung
 
 916.307.1
-
-9
-
-4.28
-
-4.29
-
-58
 
 2
 
@@ -6884,28 +6819,24 @@ Bemerkung
 
 1
 
-Kategorie
-
-Nr.
-
-Landwirtschaft
+4.29
 
 Getrocknete
 Zichorienpülpe
 
-(Zucker)Rübenvinasse
-
 3
 
 Bezeichnung
+5
 
-Nebenprodukt, das nach der
-fermentativen Gewinnung von
-Alkohol, Hefe, Zitronensäure und
-anderer organischer Substanzen
-aus Rübenmelasse anfällt
-Nebenprodukt, das durch Extraktion von Inulin nach Zerkleinern
+Obligatorische
+Angaben
+
+Nebenprodukt, das durch Extrakti- Rohprotein,
+on von Inulin nach Zerkleinern
+Rohfaser
 bzw. Vermahlen von gereinigten
+Rohasche
 und getrockneten Wurzeln von
 Zichorien anfällt.
 
@@ -6913,46 +6844,11 @@ Zichorien anfällt.
 
 Beschreibung
 
-Rohprotein,
-Rohfaser
-Rohasche
-
-Wasser
-
-5
-
-Obligatorische
-Angaben
-6
-
-Fakultative
-Angaben
-
-Wasser
-Salzsäureunlösliche Asche
-
-7
-
-max. 13 %
-max. 3.5 %
-
-Anforderungen hinsichtlich
-der Zusammensetzung (in der TS)
-8
-
-Bemerkung
-
-916.307.1
-
 9
 
 13
 
 13
-
-9
-
-15
 
 9
 
@@ -6966,11 +6862,7 @@ Bemerkung
 
 5.5
 
-5.6
-
-5.7
-
-59
+57
 
 2
 
@@ -6986,87 +6878,13 @@ Nr.
 
 Beschreibung
 
-Früchtesirup
-
-Fenchel
-
 Birnentrester
 
 Bananen,
 ungeschält
 
-Rohfaser
-Gesamtzucker,
-berechnet als
-Saccharose
-Rohfaser
-Gesamtzucker,
-berechnet als
-Saccharose
-Rohfaser
-
-Gesamtzucker,
-berechnet
-als Saccharose
-
-max. 12 %
-
-max. 12 %
-max. 35 %
-
-Wasser
-Rohfaser
-Wasser
-
-max. 12 %
-max. 6 %
-
-max. 12 %
-max. 3 %
-
-max. 12 %
-
-max. 12 %
-max. 24 %
-
-Wasser
-Rohfaser
-
-Wasser
-Rohfaser
-
-Wasser
-
-Rohfaser
-
-7
-
-Anforderungen hinsichtlich
-der Zusammensetzung (in der TS)
-
-Wasser
-Rohfaser
-
-6
-
-Fakultative
-Angaben
-
-Rohfaser
-
-5
-
-Obligatorische
-Angaben
-
 Nebenprodukt, das bei der Gewinnung von Birnensaft durch Pressen
 von Birnen anfällt, getrocknet
-Getrocknete Samen von Fenchel,
-Foeniculum vulgare Miller
-Produkt, das bei der Extraktion
-Wasser
-von Pektin aus Apfeltrester anfällt
-(Zuckersirup-Konzentrat)
 
 Bananen ungeschält und getrocknet
 
@@ -7086,9 +6904,88 @@ Apfeltrester
 
 Bezeichnung
 
+max. 12 %
+max. 6 %
+max. 12 %
+max. 35 %
+
+Wasser
+Rohfaser
+
+max. 12 %
+max. 3 %
+
+max. 12 %
+
+max. 12 %
+max. 24 %
+
+Wasser
+Rohfaser
+
+Wasser
+Rohfaser
+
+Wasser
+
+7
+
+Rohfaser
+Rohfaser
+Gesamtzucker,
+berechnet als
+Saccharose
+Rohfaser
+Gesamtzucker,
+berechnet als
+Saccharose
+Rohfaser
+
+max. 13 %
+max. 3.5 %
+
+Anforderungen hinsichtlich
+der Zusammensetzung (in der TS)
+
+Wasser
+Salzsäureunlösliche Asche
+
+7
+
+Anforderungen hinsichtlich
+der Zusammensetzung (in der TS)
+
+Wasser
+Rohfaser
+
+6
+
+Fakultative
+Angaben
+
+6
+
+Fakultative
+Angaben
+
+Rohfaser
+
+5
+
+Obligatorische
+Angaben
+
 5. Andere Samen, Früchte, deren Produkte und Nebenprodukte
 
+Kategorie
+
+Nr.
+
 Futtermittelbuch-Verordnung
+
+8
+
+Bemerkung
 
 8
 
@@ -7097,6 +6994,10 @@ Bemerkung
 916.307.1
 
 2
+
+15
+
+9
 
 13
 
@@ -7110,9 +7011,11 @@ Bemerkung
 
 9
 
-9
-
 1
+
+5.6
+
+5.7
 
 5.8
 
@@ -7126,9 +7029,7 @@ Bemerkung
 
 5.13
 
-5.14
-
-60
+58
 
 Kategorie
 
@@ -7144,6 +7045,12 @@ Produkt, das aus getrockneten, von
 den Samen (Kernen) befreiten
 Früchten des Johannisbrotbaums,
 Ceratonia siliqua L., durch Zerkleinern hergestellt wird
+
+Getrocknete Samen von Fenchel,
+Foeniculum vulgare Miller
+Produkt, das bei der Extraktion
+von Pektin aus Apfeltrester anfällt
+(Zuckersirup-Konzentrat)
 
 4
 
@@ -7161,13 +7068,6 @@ von Obstwein gewonnen wird
 Obsttrester
 Nebenprodukt, das bei der Gewinnung von Saft aus Äpfeln oder
 Birnen anfällt und getrocknet ist
-TarakernNebenprodukt der Herstellung von
-Keimling und
-Tarakernmehl, das überwiegend
-Schalenmehl
-aus Teilen der Schale und des
-Keimlings von Caesalpinia
-spinosa L. besteht
 
 Johannisbrot,
 zerkleinert
@@ -7176,13 +7076,44 @@ Kümmel
 
 Hagebutten
 
+Früchtesirup
+
+Fenchel
+
 3
 
 Bezeichnung
 
-Wasser
+Rohfaser
+
+Essigsäure
 
 Rohprotein
+Rohfaser
+
+Wasser
+
+5
+
+Obligatorische
+Angaben
+
+Wasser
+Rohasche
+Gesamtzucker,
+berechnet
+als Saccharose
+
+Gesamtzucker,
+berechnet
+als Saccharose
+
+6
+
+Fakultative
+Angaben
+
+Wasser
 Rohfaser
 
 Wasser
@@ -7197,9 +7128,9 @@ Wasser
 
 Wasser
 
-7
+Wasser
 
-max. 13 %
+7
 
 max. 12 %
 max. 29 %
@@ -7214,41 +7145,15 @@ max. 12 %
 
 max. 12 %
 
+max. 12 %
+
 Anforderungen hinsichtlich
 der Zusammensetzung (in der TS)
-
-Wasser
-Rohfaser
-
-Wasser
-Rohasche
-Gesamtzucker,
-berechnet
-als Saccharose
-
-6
-
-Fakultative
-Angaben
-
-Rohfaser
-
-Essigsäure
-
-Rohprotein
-Rohfaser
-
-5
-
-Obligatorische
-Angaben
 8
 
 Bemerkung
 
 916.307.1
-
-2
 
 9
 
@@ -7260,7 +7165,7 @@ Bemerkung
 
 9
 
-1
+5.14
 
 5.15
 
@@ -7272,12 +7177,6 @@ Bemerkung
 
 5.19
 
-61
-
-Kategorie
-
-Nr.
-
 Zitrustrester
 
 Wacholderbeeren
@@ -7288,12 +7187,50 @@ Traubenkerne
 
 Tomatentrester
 
+TarakernKeimling und
+Schalenmehl
+
 3
 
 Bezeichnung
 
+2
+
+1
+
+59
+
+Kategorie
+
+Nr.
+
+3
+
+Bezeichnung
+
+6. Grünfutter und Rauhfutter
+
+2
+
+9
+
+1
+
+Kategorie
+
+Nr.
+
 Futtermittelbuch-Verordnung
 
+4
+
+Beschreibung
+
+Nebenprodukt der Herstellung von
+Tarakernmehl, das überwiegend
+aus Teilen der Schale und des
+Keimlings von Caesalpinia
+spinosa L. besteht
 Nebenprodukt, das bei der Gewinnung von Tomatensaft durch
 Pressen von Tomaten Solanum
 lycopersicum Karst. anfällt
@@ -7310,24 +7247,26 @@ dem Fruchtfleisch von Zitrusfrüchten anfallendes Nebenprodukt
 
 Beschreibung
 
-Wasser
+5
+
+Obligatorische
+Angaben
+
+6
+
+Fakultative
+Angaben
 
 Wasser
-Gesamtsäure,
-berechnet als
-wasserfreie
-Zitronensäure
-
-max. 12 %
-
-Wasser
-Rohfaser
-
-max. 12 %
-max. 28 %
 
 Wasser
 Rohfaser
+
+Rohfaser
+
+Rohfaser
+
+Wasser
 
 Rohfaser
 
@@ -7336,9 +7275,29 @@ max. 4,6 %
 
 max. 12 %
 
-Wasser
+max. 12 %
+max. 28 %
 
 max. 12 %
+
+max. 12 %
+
+max. 13 %
+
+7
+
+Anforderungen hinsichtlich
+der Zusammensetzung (in der TS)
+
+Wasser
+Gesamtsäure,
+berechnet als
+wasserfreie
+Zitronensäure
+
+Wasser
+
+Wasser
 
 Rohfaser
 
@@ -7354,12 +7313,18 @@ Wasser
 Fakultative
 Angaben
 
+Rohprotein
 Rohfaser
 
 5
 
 Obligatorische
 Angaben
+
+8
+
+Bemerkung
+
 8
 
 Bemerkung
@@ -7386,11 +7351,13 @@ Bemerkung
 
 6.4
 
-62
+60
 
 Kategorie
 
 Nr.
+
+Landwirtschaft
 
 Kleegrünmehl
 
@@ -7404,10 +7371,6 @@ Bockshornklee
 3
 
 Bezeichnung
-
-6. Grünfutter und Rauhfutter
-
-Landwirtschaft
 
 Rohfaser
 
@@ -7534,11 +7497,11 @@ Bemerkung
 6.9
 6.10
 
-63
+61
 
 Getreidestroh
 Getreidestroh
-behandelt65
+behandelt64
 
 Luzernetrester
 
@@ -7652,7 +7615,7 @@ Die Bezeichnung muss ergänzt werden mit der Art der chemischen Behandlung und d
 
 1
 
-65
+64
 
 Kategorie
 
@@ -7678,7 +7641,7 @@ Bemerkung
 
 6.12
 
-64
+62
 
 Kategorie
 
@@ -7767,7 +7730,7 @@ Bemerkung
 
 7.6
 
-65
+63
 
 Kategorie
 
@@ -7903,7 +7866,7 @@ Bemerkung
 
 7.7
 
-66
+64
 
 Kategorie
 
@@ -7972,7 +7935,7 @@ Bemerkung
 
 8.5
 
-67
+65
 
 Kategorie
 
@@ -8101,7 +8064,7 @@ Bemerkung
 
 8.11
 
-68
+66
 
 Kategorie
 
@@ -8248,7 +8211,7 @@ Bemerkung
 
 8.15
 
-69
+67
 
 2
 
@@ -8389,7 +8352,7 @@ Bemerkung
 
 9.2
 
-70
+68
 
 Eigelb-Protein
 
@@ -8432,9 +8395,9 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 1
 
+65
 66
 67
-68
 
 Kategorie
 
@@ -8460,7 +8423,7 @@ Wasser
 Rohasche
 Rohprotein
 Löslichkeit des
-Rohproteins68
+Rohproteins67
 
 7
 
@@ -8495,7 +8458,7 @@ werden.
 
 Bemerkung
 
-«Alle Produkte müssen den Anforderungen der Tierseuchenverordnung vom 27. Juni 199566 und der Verordnung vom 23. Juni 200467 über die
+«Alle Produkte müssen den Anforderungen der Tierseuchenverordnung vom 27. Juni 199565 und der Verordnung vom 23. Juni 200466 über die
 Entsorgung von tierischen Nebenprodukten (VTNP) entsprechen»
 
 9. Produkte von Landtieren
@@ -8512,7 +8475,7 @@ Landwirtschaft
 
 9.5
 
-71
+69
 
 Fett (Misch-)
 
@@ -8564,7 +8527,7 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 9.2a
 
-69
+68
 
 2
 
@@ -8615,7 +8578,7 @@ Wasser
 salzsäuRohprotein
 reunlösliche Löslichkeit des
 Asche
-Rohproteins69
+Rohproteins68
 salzsäureunlösliche
 Asche
 Wasser
@@ -8659,7 +8622,7 @@ Bemerkung
 
 9.7
 
-72
+70
 
 2
 
@@ -8758,7 +8721,7 @@ der Zusammensetzung (in der TS)
 
 9.9
 
-73
+71
 
 Produkt, das durch Trocknen und
 Mahlen sowie Teilentfetten von
@@ -8810,8 +8773,8 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 1
 
+69
 70
-71
 
 Kategorie
 
@@ -8848,7 +8811,7 @@ Angaben
 Wasser
 Rohprotein
 Löslichkeit des
-Rohproteins71
+Rohproteins70
 salzsäureunlösliche
 Asche
 Chloride, berechnet als NaCl
@@ -8858,7 +8821,7 @@ Wasser
 Rohprotein
 Rohfett
 Löslichkeit des
-Rohproteins70
+Rohproteins69
 Gesamtphosphor
 Chloride, berechnet als NaCl
 
@@ -8913,7 +8876,7 @@ Bemerkung
 
 9.11
 
-74
+72
 
 Futterknochenschrot
 
@@ -8963,7 +8926,7 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 1
 
-72
+71
 
 Kategorie
 
@@ -8973,7 +8936,7 @@ Landwirtschaft
 
 Rohprotein
 Löslichkeit des
-Rohproteins72
+Rohproteins71
 Chloride, berechnet als NaCl
 Gesamtphosphor
 salzsäureunlösliche
@@ -9047,7 +9010,7 @@ Bemerkung
 
 9.14
 
-75
+73
 
 Griebenmehl
 
@@ -9100,7 +9063,7 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 1
 
-73
+72
 
 Kategorie
 
@@ -9135,7 +9098,7 @@ Angaben
 Wasser
 Rohprotein
 Löslichkeit des
-Rohproteins73
+Rohproteins72
 Chloride, berechnet als NaCl
 salzsäureunlösliche
 Asche
@@ -9217,7 +9180,7 @@ Bemerkung
 
 9.15
 
-76
+74
 
 Kategorie
 
@@ -9276,7 +9239,7 @@ der Zusammensetzung (in der TS)
 
 10.2
 
-77
+75
 
 Fischmehl
 (Dorschmehl)
@@ -9323,7 +9286,7 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 10.1
 
-74
+73
 
 2
 
@@ -9355,7 +9318,7 @@ Angaben
 Wasser
 Rohprotein
 Löslichkeit des
-Rohproteins74
+Rohproteins73
 Chloride, berechnet als NaCl
 Calciumcarbonat
 salzsäureunlösliche
@@ -9412,7 +9375,7 @@ Bemerkung
 
 10.4
 
-78
+76
 
 Fischmehl
 (Peru-Chile)
@@ -9453,8 +9416,8 @@ Pepsin und salzsäurelösbares Rohprotein, ausgedrückt in Prozent des Rohprotei
 
 10.3
 
+74
 75
-76
 
 2
 
@@ -9490,7 +9453,7 @@ Angaben
 Wasser
 Rohprotein
 Löslichkeit des
-Rohproteins75
+Rohproteins74
 Chloride, berechnet als NaCl
 Calciumcarbonat
 salzsäureunlösliche
@@ -9498,7 +9461,7 @@ Asche
 Wasser
 Rohprotein
 Löslichkeit des
-Rohproteins76
+Rohproteins75
 Chloride, berechnet als NaCl
 Calciumcarbonat
 salzsäureunlösliche
@@ -9563,7 +9526,7 @@ Bemerkung
 
 10.8
 
-79
+77
 
 2
 
@@ -9731,7 +9694,7 @@ Bemerkung
 
 11.9
 
-80
+78
 
 Kategorie
 
@@ -9875,7 +9838,7 @@ Bemerkung
 
 11.17
 
-81
+79
 
 Kategorie
 
@@ -10022,7 +9985,7 @@ Bemerkung
 
 11.25
 
-82
+80
 
 2
 
@@ -10205,7 +10168,7 @@ Bemerkung
 
 11.34
 
-83
+81
 
 Kategorie
 
@@ -10334,7 +10297,7 @@ Bemerkung
 
 11.43
 
-84
+82
 
 Kategorie
 
@@ -10468,7 +10431,7 @@ Bemerkung
 
 11.48
 
-85
+83
 
 Kategorie
 
@@ -10570,7 +10533,7 @@ Bemerkung
 
 12.3a
 
-86
+84
 
 Kategorie
 
@@ -10702,7 +10665,7 @@ Bemerkung
 
 12.9
 
-87
+85
 
 2
 
@@ -10830,7 +10793,7 @@ Bemerkung
 
 916.307.1
 
-88
+86
 
 11
 
@@ -10966,9 +10929,9 @@ Bemerkung
 
 12.17
 
-89
+87
 
-77
+76
 
 4
 
@@ -11005,7 +10968,7 @@ Süsswarenabfälle
 Saccharose
 (Futterzucker)
 Salze von
-Fettsäuren77
+Fettsäuren76
 
 12
 
@@ -11131,7 +11094,7 @@ Bemerkung
 
 12.21
 
-90
+88
 
 12.22
 
@@ -11319,7 +11282,7 @@ in der Futtermittelliste aufgeführten Ausgangsprodukten verwendeten Verfahren.
 Beinhalten die Bezeichnungen für die Ausgangsprodukte einen Trivialnamen oder
 einen Begriff aus diesem Glossar, muss das verwendete Verfahren den dort aufgeführten Definitionen entsprechen.
 
-91
+89
 
 Landwirtschaft
 
@@ -11373,7 +11336,7 @@ Alkalien
 Konzentrierung Anreicherung bestimmter Inhaltsstoffe durch Entfernen von Wasser
 oder sonstigen Bestandteilen
 
-92
+90
 
 Gebräuchliche Bezeichnung/Begriff
 
@@ -11429,7 +11392,7 @@ zwischen zwei Rollen
 Raffinieren
 Entfernen von Verunreinigungen aus
 Zucker, Ölen und andern Naturmaterialien durch chemische oder physikalische Behandlung
-Schälen78
+Schälen77
 Entfernen der äusseren Schalen von
 Körnern, Samen, Früchten, Nüssen
 und anderem
@@ -11443,7 +11406,7 @@ Vorverkleistern Modifizierung von Stärke, um die
 Quellfähigkeit in kaltem Wasser zu
 erhöhen
 
-78
+77
 
 916.307.1
 Gebräuchliche Bezeichnung/Begriff
@@ -11464,16 +11427,12 @@ vorverkleistert
 «Schälen» kann ggf. durch «Enthülsen» oder «Entspelzen» ersetzt werden.
 Der gebräuchliche Begriff wäre dann «enthülst» oder «entspelzt».
 
-93
+91
 
-Anhang 2
+Anhang 278
 (Art. 7)
 
 916.307.1
-
-1
-
-1
 
 E 200
 E 201
@@ -11481,29 +11440,7 @@ E 202
 E 203
 E 214
 
-E 215
-
-E 216
-
-94
-
-2
-
-1
-1
-1
-1
-1
-
-1
-
-Kategorie
-
-EG-Nr.
-
-a
-
-a
+92
 
 a
 a
@@ -11518,22 +11455,11 @@ Natriumsorbat
 Kaliumsorbat
 Calciumsorbat
 4-Hydroxybenzoesäureethylester
-4-HydroxybenzoesäureethylesterNatriumsalz
-4-Hydroxybenzoesäurepropylester
 
 4
 
 Funktions- Zusatzstoff
 Gruppe
-
-Funktionsgruppe: a) Konservierungsmittel
-
-Teil 1: Liste der zugelassenen Zusatzstoffe
-1. Kategorie: Technologische Zusatzstoffe
-
-C10H12O3
-
-C9H9O3Na
 
 C6H8O2
 C6H7O2Na
@@ -11546,10 +11472,6 @@ C9H10O3
 Chemische Bezeichnung,
 Beschreibung
 
-Heimtiere
-
-Heimtiere
-
 Alle
 Alle
 Alle
@@ -11560,10 +11482,6 @@ Heimtiere
 
 Tierart oder
 Tierkategorie
-
-–
-
-–
 
 –
 –
@@ -11578,20 +11496,12 @@ Höchstalter
 Höchstgehalt
 
 –
-
-–
-
-–
 –
 –
 –
 –
 
 8
-
-–
-
-–
 
 –
 –
@@ -11604,10 +11514,6 @@ mg/kg des Alleinfuttermittels
 Mindestgehalt
 
 Alle Futtermittel
-
-Alle Futtermittel
-
-Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
@@ -11616,6 +11522,30 @@ Alle Futtermittel
 9
 
 Sonstige Bestimmungen
+
+Fassung gemäss Ziff. III der V des EVD vom 25. Juni 2008. Bereinigt gemäss Ziff. II der V des EVD vom 1. Mai 2009 (AS 2009 2853) und Ziff. I der V des
+BLW vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 381).
+
+2
+
+1
+1
+1
+1
+1
+
+1
+
+78
+
+Kategorie
+
+EG-Nr.
+
+Funktionsgruppe: a) Konservierungsmittel
+
+Teil 1: Liste der zugelassenen Zusatzstoffe
+1. Kategorie: Technologische Zusatzstoffe
 
 Die Listen der bewilligten Zusatzstoffe und Silierungszusätze gemäss Artikel 10 der Futtermittel-Verordnung vom 26. Mai 1999 können bei der
 Forschungsanstalt Agroscope Liebefeld Posieux (ALP) oder via Internet bezogen werden: http://www.alp.admin.ch
@@ -11631,8 +11561,14 @@ Landwirtschaft
 1
 
 1
+
 1
+
 1
+
+E 216
+
+E 217
 
 E 218
 
@@ -11643,13 +11579,13 @@ E 222
 E 223
 
 E 236
-E 237
-E 238
 
-95
+93
 
 a
+
 a
+
 a
 
 a
@@ -11665,11 +11601,11 @@ a
 3
 
 Ameisensäure
-Natriumformiat
-Calciumformiat
 
 Natriummetabisulfit
 
+4-HydroxybenzoesäureethylesterNatriumsalz
+4-Hydroxybenzoesäurepropylester
 4-HydroxybenzoesäurepropylesterNatriumsalz
 4-Hydroxybenzoesäuremethylester
 4-HydroxybenzoesäuremethylesterNatriumsalz
@@ -11685,7 +11621,7 @@ Allein oder zusammen mit Natriumbisulfit.
 
 1
 
-E 217
+E 215
 
 79
 80
@@ -11703,8 +11639,6 @@ EG-Nr.
 Landwirtschaft
 
 CH2O2
-CHO2Na
-C2H2O4Ca
 
 Na2S2O5
 
@@ -11716,18 +11650,24 @@ C8H8O3
 
 C10H11O3Na
 
+C10H12O3
+
+C9H9O3Na
+
 5
 
 Chemische Bezeichnung,
 Beschreibung
 
 Alle
-Alle
-Alle
 
 Hunde und Katzen
 
 Hunde und Katzen
+
+Heimtiere
+
+Heimtiere
 
 Heimtiere
 
@@ -11741,7 +11681,9 @@ Tierart oder
 Tierkategorie
 
 –
+
 –
+
 –
 
 –
@@ -11761,7 +11703,9 @@ Höchstalter
 Höchstgehalt
 
 –
+
 –
+
 –
 
 –
@@ -11777,14 +11721,16 @@ Höchstgehalt
 8
 
 –
-–
-–
 
 500, ausgedrückt
 in SO280
 
 500, ausgedrückt
 in SO279
+
+–
+
+–
 
 –
 
@@ -11807,7 +11753,9 @@ verarbeitetes
 Fleisch und nicht
 verarbeiteter Fisch
 Alle Futtermittel
+
 Alle Futtermittel
+
 Alle Futtermittel
 
 Alle Futtermittel
@@ -11837,9 +11785,9 @@ Sonstige Bestimmungen
 1
 
 1
-1
-1
 
+E 237
+E 238
 E 240
 
 E 250
@@ -11857,13 +11805,13 @@ E 284
 E 285
 
 E 295
-E 296
-E 297
 
-96
+94
 
 2
 
+1
+1
 1
 
 1
@@ -11875,8 +11823,6 @@ EG-Nr.
 Landwirtschaft
 
 a
-a
-a
 
 a
 a
@@ -11892,13 +11838,13 @@ a
 
 a
 
+a
+a
 a
 
 3
 
 Ammoniumformiat
-DL-Apfelsäure
-Fumarsäure
 
 Essigsäure
 Kaliumacetat
@@ -11914,6 +11860,8 @@ Methylpropionsäure
 
 Natriumnitrit
 
+Natriumformiat
+Calciumformiat
 Formaldehyd
 
 4
@@ -11922,8 +11870,6 @@ Funktions- Zusatzstoff
 Gruppe
 
 CH5O2N
-C4H6O5
-C4H4O4
 
 C2H4O2
 C2H3O2K
@@ -11939,6 +11885,8 @@ C4H8O2
 
 NaNO2
 
+CHO2Na
+C2H2O4Ca
 CH2O
 
 5
@@ -11946,8 +11894,6 @@ CH2O
 Chemische Bezeichnung,
 Beschreibung
 
-–
-–
 –
 
 –
@@ -11981,15 +11927,17 @@ Alle
 Wiederkäuer mit
 Pansenfunktion
 Alle
-Alle
-Alle
 
+–
+–
 6 Monate
 
 7
 
 Höchstalter
 
+Alle
+Alle
 Schweine
 
 6
@@ -11999,8 +11947,6 @@ Tierkategorie
 
 Höchstgehalt
 
-–
-–
 –
 
 –
@@ -12019,11 +11965,11 @@ Höchstgehalt
 –
 
 –
+–
+–
 
 8
 
-–
-–
 –
 
 –
@@ -12042,15 +11988,17 @@ Höchstgehalt
 100
 
 –
+–
+–
 
 mg/kg des Alleinfuttermittels
 
 Mindestgehalt
 
 Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
 
+Alle Futtermittel
+Alle Futtermittel
 Nur in Magermilch:
 Höchstgehalt:
 600 mg/kg
@@ -12094,9 +12042,13 @@ Sonstige Bestimmungen
 1
 1
 1
+1
+1
 
 1
 
+E 296
+E 297
 E 325
 E 326
 E 327
@@ -12113,7 +12065,7 @@ E 490
 E 507
 E 513
 
-97
+95
 
 Kategorie
 
@@ -12136,9 +12088,13 @@ a
 a
 a
 a
+a
+a
 
 3
 
+DL-Apfelsäure
+Fumarsäure
 Natriumlactat
 Kaliumlactat
 Calciumlactat
@@ -12160,6 +12116,8 @@ Schwefelsäure
 Funktions- Zusatzstoff
 Gruppe
 
+C4H6O5
+C4H4O4
 C3H5O3Na
 C3H5O3K
 C6H10O6Ca
@@ -12193,6 +12151,8 @@ Alle
 Alle
 Alle
 Alle
+Alle
+Alle
 Hunde
 Alle
 Alle
@@ -12202,6 +12162,8 @@ Alle
 Tierart oder
 Tierkategorie
 
+–
+–
 –
 –
 –
@@ -12239,9 +12201,13 @@ Höchstgehalt
 –
 –
 –
+–
+–
 
 8
 
+–
+–
 –
 –
 –
@@ -12262,6 +12228,8 @@ mg/kg des Alleinfuttermittels
 
 Mindestgehalt
 
+Alle Futtermittel
+Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
@@ -12306,7 +12274,7 @@ E 309
 
 E 310
 
-98
+96
 
 b
 
@@ -12511,7 +12479,7 @@ E 321
 
 E 324
 
-99
+97
 
 b
 
@@ -12562,6 +12530,9 @@ Chemische Bezeichnung,
 Beschreibung
 
 Maximal 100 mg/kg allein oder aus E 310, E 311 und E 312 kombiniert.
+Maximal 100 mg/kg allein oder aus E 310, E 311 und E 312 kombiniert.
+Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
+Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
 Maximal 150 mg/kg allein oder aus E 320, E 321 und E 324 kombiniert.
 
 1
@@ -12572,6 +12543,9 @@ E 320
 
 82
 83
+84
+85
+86
 
 2
 
@@ -12617,16 +12591,16 @@ Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 
-15083
-15083
+15085
+15086
 
 9
 
 Sonstige Bestimmungen
 
 10082
-10082
-15083
+10083
+15084
 
 mg/kg des Alleinfuttermittels
 
@@ -12662,7 +12636,7 @@ E 413
 E 414
 E 415
 
-100
+98
 
 2
 
@@ -12853,9 +12827,6 @@ Sonstige Bestimmungen
 
 c; d; e; f
 c; d; e; f
-c; d; e; f
-
-c; d; e; f
 
 1
 
@@ -12876,14 +12847,14 @@ E 436
 E 440
 1
 E 450b(I) 1
-E 460
-1
 
-E 460(II) 1
+99
 
-101
-
-84
+87
+88
+89
+90
+91
 
 c; d; e; f
 
@@ -12911,12 +12882,6 @@ Polyoxyethylen(20)Sorbitan-Monostearat
 Polyoxyethylen(20)Sorbitan-Tristearat
 Pektine
 Pentanatriumtriphosphat
-Mikrokristalline
-Cellulose
-Cellulosepulver
-–
-
-–
 –
 –
 
@@ -12944,10 +12909,7 @@ Chemische Bezeichnung,
 Beschreibung
 
 Alle
-
-Alle
 Hunde und Katzen
-Alle
 
 Alle
 
@@ -12962,9 +12924,6 @@ Alle
 Alle
 Alle
 
-–
-
-–
 –
 –
 
@@ -12994,6 +12953,10 @@ Hunde und Katzen
 Tierart oder
 Tierkategorie
 
+Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
+Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
+Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
+Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
 Einzeln oder zusammen mit den anderen Polysorbaten (E 432, E 433, E 434, E 435, E 436).
 
 c; d; e; f
@@ -13031,9 +12994,6 @@ Mindestgehalt
 Höchstgehalt
 
 –
-
-–
-–
 –
 
 –
@@ -13054,29 +13014,24 @@ Höchstgehalt
 8
 
 –
-
-–
 5000
-–
 
-500084
+500091
 
-500084
+500090
 
-500084
+500089
 
-500084
+500088
 
-–
 –
 –
-500084
+–
+500087
 
 –
 
 mg/kg des Alleinfuttermittels
-
-Alle Futtermittel
 
 Nur bei Futtermitteln mit einem
 Feuchtigkeitsgehalt
@@ -13092,7 +13047,6 @@ Nur in Milchaustauschfuttermitteln
 Nur in Milchaustauschfuttermitteln
 Alle Futtermittel
 Alle Futtermittel
-Alle Futtermittel
 
 9
 
@@ -13102,13 +13056,22 @@ Sonstige Bestimmungen
 
 1
 1
+1
+1
+1
 
+1
 1
 
 1
 
 1
 
+1
+
+E 460
+
+E 460(II)
 E 461
 E 462
 E 463
@@ -13123,13 +13086,10 @@ E 471
 
 E 472
 
-102
+100
 
 2
 
-1
-1
-1
 1
 
 1
@@ -13140,58 +13100,41 @@ EG-Nr.
 
 Landwirtschaft
 
-c; d; e; f
+4
 
-c; d; e; f
-
-c; d; e; f
-
-c; d; e; f
-c; d; e; f
-
-c; d; e; f
-c; d; e; f
-c; d; e; f
-c; d; e; f
-
-3
-
-Methylcellulose
-Ethylcellulose
-Hydroxypropylcellulose
-Hydroxypropylmethylcellulose
-Methylethylcellulose
-Carboxymethylcellulose
+c; d; e; f Mikrokristalline
+Cellulose
+c; d; e; f Cellulosepulver
+c; d; e; f Methylcellulose
+c; d; e; f Ethylcellulose
+c; d; e; f Hydroxypropylcellulose
+c; d; e; f Hydroxypropylmethylcellulose
+c; d; e; f Methylethylcellulose
+c; d; e; f Carboxymethylcellulose
 (Natriumsalz des
 Cellulosecarboxymethylethers)
-Natrium-, Kalium- oder
+c; d; e; f Natrium-, Kalium- oder
 Calciumsalze der
 Speisefettsäuren, allein
 oder gemischt, die
 entweder aus Speisefetten oder aus destillierten Speisefettsäuren
 gewonnen wurden
-Mono- und Diglyceride
+c; d; e; f Mono- und Diglyceride
 von Speisefettsäuren
-Mono- und Diglyceride
+c; d; e; f Mono- und Diglyceride
 von Speisefettsäuren
 verestert mit:
 a) Essigsäure
-b) Milchsäure
-c) Zitronensäure
 
-4
+3
 
 Funktions- Zusatzstoff
 Gruppe
 
 Alle
 Alle
-Alle
-Alle
 
 –
-–
-–
 
 Alle
 
@@ -13203,6 +13146,9 @@ Alle
 Alle
 Alle
 Alle
+Alle
+Alle
+
 Alle
 
 6
@@ -13223,6 +13169,9 @@ Tierkategorie
 –
 –
 –
+–
+
+–
 
 5
 
@@ -13230,8 +13179,6 @@ Chemische Bezeichnung,
 Beschreibung
 
 –
-–
-–
 
 –
 
@@ -13245,6 +13192,9 @@ Beschreibung
 –
 –
 –
+–
+–
+
 –
 
 7
@@ -13256,8 +13206,6 @@ Mindestgehalt
 Höchstgehalt
 
 –
-–
-–
 
 –
 
@@ -13271,13 +13219,14 @@ Höchstgehalt
 –
 –
 –
+–
+–
+
 –
 
 8
 
 –
-–
-–
 
 –
 
@@ -13291,13 +13240,14 @@ Höchstgehalt
 –
 –
 –
+–
+–
+
 –
 
 mg/kg des Alleinfuttermittels
 
 Alle Futtermittel
-Alle Futtermittel
-Alle Futtermittel
 
 Alle Futtermittel
 
@@ -13311,6 +13261,9 @@ Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
+Alle Futtermittel
+Alle Futtermittel
+
 Alle Futtermittel
 
 9
@@ -13334,7 +13287,6 @@ Sonstige Bestimmungen
 
 1
 
-1
 1
 
 1
@@ -13353,9 +13305,8 @@ E 481
 E 482
 
 E 483
-E 484
 
-103
+101
 
 Kategorie
 
@@ -13363,7 +13314,6 @@ EG-Nr.
 
 Landwirtschaft
 
-c; d; e; f
 c; d; e; f
 
 c; d; e; f
@@ -13382,29 +13332,17 @@ c; d; e; f
 3
 
 –
-–
 
 –
 
 –
 –
 
-–
-
-–
-
-–
-
-Alle
 Alle
 
 Alle
 
 Alle
-Alle
-
-Alle
-
 Alle
 
 Alle
@@ -13412,25 +13350,40 @@ Alle
 Alle
 
 –
+–
+
+Alle
+
+Alle
+
+Alle
+Alle
+Alle
+Alle
 
 6
 
-Alle
-Alle
+Tierart oder
+Tierkategorie
+
+–
+
+–
 
 5
 
 –
 –
-
-Tierart oder
-Tierkategorie
+–
+–
 
 4
 
 Chemische Bezeichnung,
 Beschreibung
 
+b) Milchsäure
+c) Zitronensäure
 d) Weinsäure
 e) Monoacetyl- und
 Diacetyl-Weinsäure
@@ -13451,13 +13404,11 @@ Stearyl-2-lactylsäure
 Natriumstearyllactyl-2lactat
 Calciumstearyllactyl-2lactat
 Stearyltartrat
-Polyethylenglykolglycerylricinoleat
 
 Funktions- Zusatzstoff
 Gruppe
 
 –
-–
 
 –
 
@@ -13472,6 +13423,8 @@ Gruppe
 
 –
 
+–
+–
 –
 –
 
@@ -13484,7 +13437,6 @@ Mindestgehalt
 Höchstgehalt
 
 –
-–
 
 –
 
@@ -13499,13 +13451,14 @@ Höchstgehalt
 
 –
 
+–
+–
 –
 –
 
 8
 
 –
-–
 
 –
 
@@ -13520,13 +13473,14 @@ Höchstgehalt
 
 –
 
+–
+–
 –
 –
 
 mg/kg des Alleinfuttermittels
 
 Alle Futtermittel
-Alle Futtermittel
 
 Alle Futtermittel
 
@@ -13541,6 +13495,8 @@ Alle Futtermittel
 
 Alle Futtermittel
 
+Alle Futtermittel
+Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 
@@ -13551,18 +13507,22 @@ Sonstige Bestimmungen
 916.307.1
 
 1
-
 1
 
 1
 
 1
+
+1
+
 1
 1
 1
 1
 1
 1
+
+E 484
 
 E 486
 E 487
@@ -13579,13 +13539,11 @@ E 493
 E 494
 E 495
 E 496
-E 497
 
-104
+102
 
 2
 
-1
 1
 
 1
@@ -13604,7 +13562,6 @@ c; d; e; f
 c; d; e; f
 c; d; e; f
 c; d; e; f
-c; d; e; f
 
 Sorbitan-Monostearat
 Sorbitan-Tristearat
@@ -13612,10 +13569,8 @@ Sorbitan-Monolaurat
 Sorbitan-Monooleat
 Sorbitan-Monopalmitat
 Polyethylenglykol 6000
-Polymere von
-Polyoxypropylenpolyoxyethylen
-(M.G. 6800–9000)
 
+c; d; e; f Polyethylenglykolglycerylricinoleat
 c; d; e; f Dextrane
 c; d; e; f PolyethylenglykolSojaölfettsäureester
 c; d; e; f Polyethylenglykolglyceryl-Talgfettsäureester
@@ -13636,20 +13591,8 @@ Gruppe
 –
 –
 –
-–
 
 –
-
-–
-
-–
-
-–
-
-5
-
-Chemische Bezeichnung,
-Beschreibung
 
 Milchkühe
 Mastrinder, Kälber, Schafe,
@@ -13661,14 +13604,18 @@ Alle
 Alle
 Alle
 Alle
+
+Kälber
+
+Kälber
+
+–
+–
+
 Alle
-
-Kälber
-
 Kälber
 
 Alle
-Kälber
 
 6
 
@@ -13676,6 +13623,14 @@ Tierart oder
 Tierkategorie
 
 –
+
+–
+
+5
+
+Chemische Bezeichnung,
+Beschreibung
+
 –
 –
 –
@@ -13684,6 +13639,8 @@ Tierkategorie
 –
 
 –
+–
+
 –
 
 –
@@ -13706,9 +13663,10 @@ Höchstgehalt
 –
 –
 –
-–
 
 –
+–
+
 –
 
 –
@@ -13725,7 +13683,6 @@ Höchstgehalt
 –
 –
 300
-50
 
 12000
 36000
@@ -13736,6 +13693,8 @@ Höchstgehalt
 
 6000
 
+–
+
 mg/kg des Alleinfuttermittels
 
 Alle Futtermittel
@@ -13744,7 +13703,6 @@ Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
 Alle Futtermittel
-Alle Futtermittel
 
 Alle Futtermittel
 Alle Futtermittel
@@ -13753,6 +13711,8 @@ Alle Futtermittel
 Nur in Milchaustauschfuttermitteln
 Nur in Milchaustauschfuttermitteln
 Nur in Milchaustauschfuttermitteln
+
+Alle Futtermittel
 
 9
 
@@ -13762,11 +13722,15 @@ Sonstige Bestimmungen
 
 1
 
+1
+
+E 497
+
 E 498
 
 E 499
 
-105
+103
 
 2
 
@@ -13782,6 +13746,9 @@ Landwirtschaft
 
 4
 
+c; d; e; f Polymere von
+Polyoxypropylenpolyoxyethylen
+(M.G. 6800–9000)
 c; d; e; f Teilpolyglycerinester
 von polykondensierten
 Rizinusfettsäuren
@@ -13794,21 +13761,27 @@ Gruppe
 
 –
 
-–
-
-5
-
-Chemische Bezeichnung,
-Beschreibung
-
 Hunde und Katzen
 
 Hunde
 
+Alle
+
+–
+
 6
+
+5
 
 Tierart oder
 Tierkategorie
+
+–
+
+Chemische Bezeichnung,
+Beschreibung
+
+–
 
 –
 
@@ -13826,11 +13799,15 @@ Höchstgehalt
 
 –
 
+–
+
 8
 
 17600
 
 –
+
+50
 
 mg/kg des Alleinfuttermittels
 
@@ -13838,6 +13815,8 @@ Nur bei Futtermitteln mit einem
 Feuchtigkeitsgehalt
 von mehr als
 20 Prozent
+
+Alle Futtermittel
 
 Alle Futtermittel
 
@@ -13853,6 +13832,17 @@ Sonstige Bestimmungen
 
 1
 
+1
+
+1
+
+1
+
+1
+
+E 330
+E 470
+
 E 516
 
 E 535
@@ -13861,7 +13851,30 @@ E 536
 
 E 551a
 
-106
+E 551b
+
+E 551c
+
+E 552
+
+104
+
+2
+
+1
+1
+
+1
+
+Kategorie
+
+EG-Nr.
+
+g; i
+
+g; i
+
+g; i
 
 g; i
 
@@ -13878,6 +13891,13 @@ g; i
 
 Kieselsäure, gefällt und
 getrocknet
+Kolloidales
+Siliciumdioxid
+Kieselgur
+(Diatomeenerde,
+gereinigt)
+Calcium-Silikat,
+synthetisch
 
 Kaliumferrocyanid
 
@@ -13893,6 +13913,23 @@ Calciumstearate
 Funktions- Zusatzstoff
 Gruppe
 
+H
+
+–*
+10H
+
+–*
+9H
+
+–*
+1H8
+
+–*
+
+K4[Fe(CN)6] · 3H2O
+
+7H
+
 Alle
 
 Alle
@@ -13905,25 +13942,38 @@ Tierkategorie
 
 Alle
 
-–85
-7H
+Alle
 
 Alle
 
-K4[Fe(CN)6] · 3H2O
+Alle
+
+Alle
 
 Na4[Fe(CN)6] · 10H2O Alle
 
 C6H8O7
 C18H35O2Na,
 C18H35O2K und
-C36H70O4Ca85
-CaSO4 · 2H2O85
+C36H70O4Ca*
+CaSO4 · 2H2O*
 
 5
 
 Chemische Bezeichnung,
 Beschreibung
+
+Funktionsgruppe: g) Bindemittel und i) Trennmittel
+
+1. Kategorie: Technologische Zusatzstoffe
+
+Landwirtschaft
+
+–
+
+–
+
+–
 
 –
 
@@ -13945,9 +13995,21 @@ Höchstgehalt
 –
 
 –
+
+–
+
+–
+
+–
 –
 
 8
+
+–
+
+–
+
+–
 
 –
 
@@ -13957,6 +14019,12 @@ Höchstgehalt
 –
 
 mg/kg des Alleinfuttermittels
+
+Alle Futtermittel
+
+Alle Futtermittel
+
+Alle Futtermittel
 
 Höchstgehalt:
 80 mg/kg NaCl
@@ -13979,20 +14047,20 @@ Sonstige Bestimmungen
 
 916.307.1
 
-Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
-Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze
-liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
+1
 
 1
 
-E 330
-E 470
+E 554
 
-85
+Paraf.
+
+E 558
+
+105
 
 2
 
-1
 1
 
 1
@@ -14001,37 +14069,7 @@ Kategorie
 
 EG-Nr.
 
-Funktionsgruppe: g) Bindemittel und i) Trennmittel
-
-1. Kategorie: Technologische Zusatzstoffe
-
 Landwirtschaft
-
-1
-
-1
-
-1
-
-1
-
-E 551c
-
-E 552
-
-E 554
-
-Paraf.
-
-E 558
-
-107
-
-g; i
-
-g; i
-
-g; i
 
 g; i
 
@@ -14043,13 +14081,6 @@ g; i
 
 Bentonit – Montmorillonit
 
-Kolloidales
-Siliciumdioxid
-Kieselgur
-(Diatomeenerde,
-gereinigt)
-Calcium-Silikat,
-synthetisch
 Natriumaluminiumsilikat, synthetisch
 Paraffinöl
 
@@ -14057,52 +14088,28 @@ Paraffinöl
 
 Funktions- Zusatzstoff
 Gruppe
+5
 
-Alle
-
-Alle
-
-–86
-1H
-
-–86
-
-Alle
-
-–86
-10H
-
-Alle
-
-Alle
-
-–86
+–*
 
 Medizinisches Weissöl
 
-Alle
-
-9H
-
-6
-H
-
-5
-
-Tierart oder
-Tierkategorie
-
-–86
-1H8
+–*
+1H
 
 Chemische Bezeichnung,
 Beschreibung
 
-–
+Alle
 
-–
+Alle
 
-–
+Alle
+
+6
+
+Tierart oder
+Tierkategorie
 
 –
 
@@ -14117,12 +14124,6 @@ Höchstalter
 Mindestgehalt
 
 Höchstgehalt
-
-–
-
-–
-
-–
 
 –
 
@@ -14138,12 +14139,6 @@ Höchstgehalt
 
 –
 
-–
-
-–
-
-–
-
 mg/kg des Alleinfuttermittels
 
 In Zusatzstoffvormischungen und in
@@ -14155,12 +14150,12 @@ Gruppen «Zusatzstoffe zur Verhütung der Kokzidiose und der
 Histomoniasis» sind
 unzulässig, ausser
 Monensin-Natrium,
-
-Alle Futtermittel
-
-Alle Futtermittel
-
-Alle Futtermittel
+Narasin, LasalocidNatrium, Salinomycin-Natrium,
+Robenidin. >>
+Angabe auf der
+Etikette: spezifische
+Bezeichnung des
+Zusatzstoffes
 
 Alle Futtermittel
 
@@ -14170,26 +14165,9 @@ Sonstige Bestimmungen
 
 916.307.1
 
-Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
-Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
-
-1
-
-E 551b
-
-86
-
-2
-
 1
 
 1
-
-Kategorie
-
-EG-Nr.
-
-Landwirtschaft
 
 1
 
@@ -14199,7 +14177,31 @@ E 559
 
 E 560
 
-108
+E 561
+
+E 562
+
+E 565
+
+106
+
+2
+
+1
+
+1
+
+Kategorie
+
+EG-Nr.
+
+Landwirtschaft
+
+g; i
+
+g; i
+
+g; i
 
 g; i
 
@@ -14211,21 +14213,29 @@ g; i
 
 Chemische Bezeichnung,
 Beschreibung
-6
 
-Tierart oder
-Tierkategorie
-
-Natürliche Mischungen Alle
+Natürliche Mischungen
 von tonartigen Mineralien mit einem Gehalt
 von mindestens 65 %
-komplexen wasserhaltigen Aluminiumsilikaten, deren Hauptbestandteil Kaolinit ist87
+komplexen wasserhaltigen Aluminiumsilikaten, deren Hauptbestandteil Kaolinit ist*
 Steatit, chlorithaltig
-Natürliche Mischungen Alle
+Natürliche Mischungen
 (natürliche Mischungen) von Steatit und Chlorit,
 asbestfrei
 – Mindestreinheit der
 Mischungen: 85 %
+Vermiculit
+Natürliches Magnesium-Aluminium-EisenSilikat, hitzeexpandiert,
+asbestfrei
+Höchstgehalt an Fluor:
+0,3 %*
+Sepiolit
+Wasserhaltiges Magnesium-Silikat sedimentärer Herkunft mit min.
+60 % Sepiolit und max.
+30 % Montmorillonit,
+asbestfrei
+Ligninsulfonate
+–*
 
 Kaolinit-Tone,
 asbestfrei
@@ -14235,114 +14245,10 @@ asbestfrei
 Funktions- Zusatzstoff
 Gruppe
 
-Mindestgehalt
-
-Höchstgehalt
-
-–
-
-–
-
-–
-
-8
-
-–
-
-–
-
-mg/kg des Alleinfuttermittels
-
-–
-
-7
-
-Höchstalter
-
-Alle Futtermittel
-
-9
-
-Narasin, LasalocidNatrium, Salinomycin-Natrium,
-Robenidin. >>
-Angabe auf der
-Etikette: spezifische
-Bezeichnung des
-Zusatzstoffes
-Alle Futtermittel
-
-Sonstige Bestimmungen
-
-916.307.1
-
-Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
-Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
-
-2
-
-1
-
-87
-
-Kategorie
-
-EG-Nr.
-
-Landwirtschaft
-
-1
-1
-
-E 562
-
-E 565
-E 566
-
-109
-
-g; i
-g; i
-
-g; i
-
-g; i
-
-3
-
-Ligninsulfonate
-Natrolith-Phonolith
-
-Sepiolit
-
-Vermiculit
-
-4
-
-Funktions- Zusatzstoff
-Gruppe
-
-13H
-
-Natürliches Magnesium-Aluminium-EisenSilikat, hitzeexpandiert,
-asbestfrei
-Höchstgehalt an Fluor:
-0,3 %88
-Wasserhaltiges Magnesium-Silikat sedimentärer Herkunft mit min.
-60 % Sepiolit und max.
-30 % Montmorillonit,
-asbestfrei
-–88
-Natürliche Mischungen
-von Alumosilikaten
-(alkali- und erdalkalihaltig) und Alumohydrosilikaten, Natrolith (43–46,5 %) und
-Feldspat88
-
-5
-
-Chemische Bezeichnung,
-Beschreibung
+Alle
 
 Alle
+
 Alle
 
 Alle
@@ -14355,6 +14261,9 @@ Tierart oder
 Tierkategorie
 
 –
+
+–
+
 –
 
 –
@@ -14370,6 +14279,9 @@ Mindestgehalt
 Höchstgehalt
 
 –
+
+–
+
 –
 
 –
@@ -14379,15 +14291,21 @@ Höchstgehalt
 8
 
 –
-25000
 
 20000
+
+–
+
+–
 
 –
 
 mg/kg des Alleinfuttermittels
 
 Alle Futtermittel
+
+Alle Futtermittel
+
 Alle Futtermittel
 
 Alle Futtermittel
@@ -14400,34 +14318,17 @@ Sonstige Bestimmungen
 
 916.307.1
 
-Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
-Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
-
-1
-
-E 561
-
-88
-
-2
-
 1
 
 1
 
-Kategorie
-
-EG-Nr.
-
-Landwirtschaft
-
-1
+E 566
 
 E 567
 
 E 568
 
-110
+107
 
 2
 
@@ -14440,6 +14341,8 @@ Kategorie
 EG-Nr.
 
 Landwirtschaft
+
+g; i
 
 g; i
 
@@ -14451,11 +14354,17 @@ Klinoptilolith sedimentären Ursprungs
 
 Klinoptilolith vulkanischen Ursprungs
 
+Natrolith-Phonolith
+
 4
 
 Funktions- Zusatzstoff
 Gruppe
 
+Natürliche Mischungen
+von Alumosilikaten
+(alkali- und erdalkalihaltig) und Alumohydrosilikaten, Natrolith (43–46,5 %) und
+Feldspat*
 Calcium-Alumosilikathydrat vulkanischen
 Ursprungs mit einem
 Mindestgehalt von
@@ -14484,16 +14393,20 @@ Beschreibung
 
 –
 
+Schweine, Kaninchen, Geflügel
+
 Mastschweine,
 Masthühner,
 Masttruthühner,
 Rinder, Lachs
 
+–
+
 7
 
-Schweine, Kaninchen, Geflügel
-
 Höchstalter
+
+Alle
 
 6
 
@@ -14508,13 +14421,19 @@ Höchstgehalt
 
 –
 
+–
+
 8
 
 20000
 
 20000
 
+25000
+
 mg/kg des Alleinfuttermittels
+
+Alle Futtermittel
 
 Alle Futtermittel
 
@@ -14526,6 +14445,10 @@ Sonstige Bestimmungen
 
 916.307.1
 
+2
+
+1
+
 1
 
 1
@@ -14533,8 +14456,6 @@ Sonstige Bestimmungen
 E 598
 
 E 599
-
-111
 
 g; i
 
@@ -14553,19 +14474,39 @@ Gruppe
 
 Natürliches NatriumAluminium-Silikat,
 hitzeexpandiert,
-asbestfrei89
+asbestfrei*
 
 Mischungen von
 Calciumaluminaten, die
 zwischen 35 und 51 %
 AI2O3 enthalten
 Höchstgehalt an
-Molybdän: 20 mg/kg89
+Molybdän: 20 mg/kg*
 
 5
 
 Chemische Bezeichnung,
 Beschreibung
+
+Mindestgehalt
+
+Höchstgehalt
+
+–
+
+–
+
+8000
+
+–
+
+–
+
+20000
+
+8
+
+mg/kg des Alleinfuttermittels
 7
 
 Höchstalter
@@ -14583,26 +14524,6 @@ Alle
 Tierart oder
 Tierkategorie
 
-Mindestgehalt
-
-Höchstgehalt
-
-–
-
-8000
-
-–
-
-–
-
-20000
-
-–
-
-8
-
-mg/kg des Alleinfuttermittels
-
 Alle Futtermittel
 
 Alle Futtermittel
@@ -14615,14 +14536,10 @@ Sonstige Bestimmungen
 
 916.307.1
 
-Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
+108
+
+* Höchstgehalt an Dioxinen: 500 pg WHO-PCDD/F-TEQ/kg. Der Dioxingehalt ist die Summe polychlorierter Dibenzo-para-dioxine (PCDD) und polychlorierter
 Dibenzofurane (PCDF), ausgedrückt in toxischen Äquivalenten der Weltgesundheitsorganisation (WHO) unter Anwendung der WHO-TEF (Toxizitätsäquivalenzfaktoren). Der Gehalt ist als Höchstgehalt auszudrücken, d.h. bei der Berechnung der Gehalte ist davon auszugehen, dass alle unter der Nachweisgrenze liegenden Werte aller gleichartigen Verbindungen der Nachweisgrenze entsprechen.
-
-2
-
-1
-
-89
 
 Kategorie
 
@@ -14640,7 +14557,7 @@ Landwirtschaft
 E 170
 E 210
 
-112
+109
 
 Kategorie
 
@@ -14771,7 +14688,7 @@ E 450a(I)
 
 E 450a(III)
 
-113
+110
 
 2
 
@@ -14848,6 +14765,10 @@ Mindestgehalt
 
 8
 
+Hunde und Katzen –
+
+–
+
 –
 
 –
@@ -14858,24 +14779,19 @@ Hunde und Katzen –
 –
 
 –
-Hunde und Katzen –
-
-Hunde und Katzen –
-
-–
-–
-
 –
 
 Hunde und Katzen –
+
 Hunde und Katzen –
 Hunde und Katzen –
 
 –
 
-Hunde und Katzen –
-
 –
+
+Hunde und Katzen –
+Hunde und Katzen –
 
 –
 
@@ -14884,8 +14800,11 @@ Hunde und Katzen –
 –
 
 –
-–
 
+Hunde und Katzen –
+
+–
+–
 –
 
 Hunde und Katzen –
@@ -14919,8 +14838,6 @@ Höchstgehalt
 –
 
 mg/kg des Alleinfuttermittels
-
-Hunde und Katzen –
 
 Hunde und Katzen –
 
@@ -15010,7 +14927,7 @@ E 526
 E 529
 E 540
 
-114
+111
 
 Kategorie
 
@@ -15206,7 +15123,7 @@ Sonstige Bestimmungen
 
 E 131
 
-115
+112
 
 Kategorie
 
@@ -15286,7 +15203,7 @@ Sonstige Bestimmungen
 
 E 142
 
-116
+113
 
 Kategorie
 
@@ -15388,7 +15305,7 @@ E 131
 
 E 132
 
-117
+114
 
 a (iii)
 
@@ -15405,7 +15322,7 @@ Patentblau V
 Gelborange S
 (Sunsetgelb FCF)
 
-a (iii)90
+a (iii)92
 
 a (iii)
 
@@ -15524,7 +15441,7 @@ iii) Stoffe, die die Farbe von Zierfischen und -vögeln positiv beeinflussen.
 
 1
 
-90
+92
 
 Kategorie
 
@@ -15561,9 +15478,13 @@ Sonstige Bestimmungen
 E 161b
 E 161c
 
-118
+115
 
-91
+93
+94
+95
+96
+97
 
 2
 2
@@ -15682,8 +15603,8 @@ Höchstgehalt
 –
 –
 
-8091
-8091
+8096
+8097
 
 –
 
@@ -15697,9 +15618,9 @@ Sonstige Bestimmungen
 –
 –
 –
-8091
-8091
-8091
+8093
+8094
+8095
 
 150
 –
@@ -15716,6 +15637,10 @@ mg/kg des Alleinfuttermittels
 
 Höchstalter
 
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
 Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
 
 a
@@ -15761,7 +15686,7 @@ Landwirtschaft
 
 E 161g
 
-119
+116
 
 Kategorie
 
@@ -15792,7 +15717,6 @@ Mindestgehalt
 Höchstgehalt
 
 –
-–
 
 –
 –
@@ -15812,9 +15736,9 @@ Heim- und Ziervögel
 
 –
 
-8
+–
 
-7
+8
 
 –
 
@@ -15830,13 +15754,15 @@ mg/kg des Alleinfuttermittels
 
 –
 
-6
+7
 
 Höchstalter
 
 anderes Geflügel
 als Legehennen
 Legehennen
+
+6
 
 Tierart oder
 Tierkategorie
@@ -15874,7 +15800,7 @@ E 161h
 E 161i
 E 161j
 
-120
+117
 
 a
 a
@@ -15936,12 +15862,13 @@ Höchstgehalt
 
 –
 
-8092
-8092
+8098
+8099
 100
 
 mg/kg des Alleinfuttermittels
 
+Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
 Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 160e, E 160f, E 161b, E 161 c, E 161g, E 161h, E 161i).
 
 2
@@ -15952,7 +15879,8 @@ Einzeln oder zusammen mit den anderen Carotinoiden und Xanthophyllen (E 160c, E 
 
 1
 
-92
+98
+99
 
 Kategorie
 
@@ -15983,9 +15911,7 @@ Sonstige Bestimmungen
 
 916.307.1
 
-121
-
-4
+118
 
 2
 a (iii)
@@ -15993,6 +15919,8 @@ Eisenoxidrot
 Alle Stoffe, die zur Färbung von
 Lebensmitteln zugelassen sind, ausser
 Patentblau V und Brillantsäuregrün
+
+4
 
 E 172
 
@@ -16087,7 +16015,7 @@ E 954(II)
 E 954(III)
 E 959
 
-122
+119
 
 –
 
@@ -16206,7 +16134,7 @@ E 672
 
 E 670
 
-123
+120
 
 2
 
@@ -16216,7 +16144,7 @@ E 670
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 a
 
@@ -16224,15 +16152,14 @@ a
 
 3
 
-FunktionsGruppe
-
 Vitamin D2
 
 Vitamin A
 
 4
 
-Zusatzstoff
+Funktions- Zusatzstoff
+gruppe
 
 –
 
@@ -16240,17 +16167,21 @@ Zusatzstoff
 
 5
 
-Zusatzstoff
+Chemische Bezeichnung,
+Beschreibung
 
-Rinder, Schafe,
+Rinder
+Schafe
 Equiden
-Sonstige Tierarten oder
-Tierkategorien, ausser
-Geflügel und Fische
+Sonstige Tierarten
+oder Tierkategorien,
+ausser Geflügel und
+Fische
 
 Andere Tierarten oder
 Tierkategorien
-Ferkel, Kälber
+Ferkel
+Kälber
 
 Masthühner
 Mastenten
@@ -16264,31 +16195,31 @@ Mastkälber
 
 Tierart oder Tierkategorie
 
-4000
-2000
+4000 IE
+2000 IE
 
 –
-
-10000
-
 –
 
 –
 
 –
 
-25000
+10000 IE
+
+25000 IE
 
 –
+
 –
 
-13500
+13500 IE
 
 8
 
-Höchstgehalt des
-Elementes in IE/kg
-des Alleinfuttermittels
+Höchstgehalt pro kg
+Alleinfuttermittel mit
+12 % Feuchtigkeitsgehalt
 
 –
 
@@ -16311,8 +16242,8 @@ Nur in Milchaustauschfuttermitteln
 Nur in Milchaustauschfuttermitteln
 Alle Futtermittel
 
-Alle Futtermittel
-mit Ausnahme der
+Alle Futtermittel mit
+Ausnahme der
 Futtermittel für
 Jungtiere
 
@@ -16330,66 +16261,54 @@ D3 unzulässig
 
 916.307.1
 
-124
-
-4
-
-5
-
-–
-
-3
-
-a
-
-Zusatzstoff
-
-Alle Stoffe der Gruppe, ausgenommen Vitamin A und Vitamin D
-
-E 671
-
-Zusatzstoff
-
-–
-
 2
 
 3
 
 1
 
-FunktionsGruppe
+E 671
 
-Vitamin D3
+121
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 Landwirtschaft
 
-2000
+a
 
-–
-–
+3
 
-3000
+Vitamin D3
 
-–
+4
 
-–
-
-5000
-
-–
-
-Alle
-
-4000
+Funktions- Zusatzstoff
+gruppe
 
 –
 
-Rinder, Schafe,
+5
+
+Chemische Bezeichnung,
+Beschreibung
+
+10000 IE
+
+4000 IE
+5000 IE
+3000 IE
+2000 IE
+
+–
+–
+–
+–
+
+Rinder
+Schafe
 Equiden
 Masthühner und
 Truthühner
@@ -16398,13 +16317,11 @@ und Fische
 Sonstige Tierarten
 oder Tierkategorien
 
-10000
-
 8
 
-Höchstgehalt des
-Elementes in IE/kg
-des Alleinfuttermittels
+Höchstgehalt pro kg
+Alleinfuttermittel mit
+12 % Feuchtigkeitsgehalt
 
 –
 
@@ -16412,13 +16329,12 @@ des Alleinfuttermittels
 
 Höchstalter
 
-Ferkel, Kälber
+Ferkel
+Kälber
 
 6
 
 Tierart oder Tierkategorie
-
-Alle Futtermittel
 
 –
 
@@ -16440,8 +16356,6 @@ Sonstige Bestimmungen
 
 "
 
-"
-
 Gleichzeitige
 Verabreichung
 von Vitamin
@@ -16456,13 +16370,207 @@ D2 unzulässig
 
 1
 
-E1
+3a670a
 
-125
+122
 
 Kategorie
 
-EG-Nr.
+Kennnummer
+
+Landwirtschaft
+
+a
+
+3
+
+25-Hydroxycholecalciferol
+
+4
+
+Funktions- Zusatzstoff
+gruppe
+
+Zusammensetzung
+des Zusatzstoffs:
+Stabilisierte Form
+von 25-Hydroxycholecalciferol
+Charakterisierung
+des Wirkstoffs:
+25-Hydroxycholecalciferol,
+C27H44O2.H2O,
+CAS-Nummer:
+63283-36-3
+Reinheitsanforderungen: 25-Hydroxycholecalciferol
+> 94 %
+Sonstige verwandte
+Sterole jeweils < 1 %
+Erythrosin < 5 mg/kg
+Analysemethode:
+Bestimmung von
+25-Hydroxycholecalciferol: Hochleistungsflüssigchromatographie mit
+Massenspektrometrie-Kopplung
+(HPLC-MS)
+
+5
+
+Chemische Bezeichnung,
+Beschreibung
+
+Masthühner
+Sonstiges Geflügel
+Masttruthühner
+Schweine
+
+6
+
+Tierart oder Tierkategorie
+
+–
+–
+–
+–
+
+7
+
+Höchstalter
+
+0,100 mg
+0,080 mg
+0,100 mg
+0,050 mg
+
+8
+
+Höchstgehalt pro kg
+Alleinfuttermittel mit
+12 % Feuchtigkeitsgehalt
+
+1. Der Zusatzstoff
+wird Futtermitteln
+als Vormischung
+beigegeben.
+2. Höchstgehalt der
+Kombination
+25-Hydroxychole
+calciferol/
+Vitamin D3 (Cholecalciferol) je kg
+Alleinfuttermittel
+(40 IE Vit. D3 =
+0,001 mg):
+– ≤ 0,125 mg
+(5000 IE Vitamin D3) für
+Masthühner
+und Masttruthühner;
+– ≤ 0,080 mg für
+sonstiges Geflügel;
+– ≤ 0,050 mg für
+Schweine.
+3. Gleichzeitige
+Verabreichung
+von Vitamin D2
+unzulässig
+
+9
+
+Sonstige Bestimmungen
+
+Provisorische
+Zulassung,
+gestützt auf
+Artikel 7
+Absatz 4 der
+FuttermittelVerordnung,
+bis 31. Juli
+2010
+
+916.307.1
+
+123
+
+Alle Stoffe der Gruppe,
+ausgenommen Vitamin A
+und Vitamin D
+
+4
+
+–
+
+3
+
+2
+
+1
+
+Funktions- Zusatzstoff
+gruppe
+
+Kategorie
+
+Kennnummer
+
+Landwirtschaft
+
+Bestimmung von
+Vitamin D3 in
+Alleinfuttermittel:
+Reverse-Phase-HPLC
+mit UV-Detektion bei
+265 nm
+[EN 12821:2000]
+
+5
+
+Chemische Bezeichnung,
+Beschreibung
+
+Alle
+
+6
+
+Tierart oder Tierkategorie
+
+–
+
+7
+
+Höchstalter
+
+–
+
+8
+
+Höchstgehalt pro kg
+Alleinfuttermittel mit
+12 % Feuchtigkeitsgehalt
+
+Alle Futtermittel
+
+4. Ethoxyquingehalt
+ist auf dem Etikett anzugeben.
+5. Sicherheit: Es ist
+Atemschutz zu
+tragen.
+
+9
+
+Sonstige Bestimmungen
+
+916.307.1
+
+2
+
+3
+
+1
+
+E1
+
+124
+
+Kategorie
+
+Kennnummer
 
 b
 
@@ -16472,8 +16580,8 @@ Eisen – Fe
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
 
 Glycin-Eisenchelat-Hydrat
 
@@ -16499,7 +16607,7 @@ Hydrat
 
 Zusatzstoff
 
-Funktionsgruppe: b) Verbindungen von Spurelementen
+Funktionsgruppe: b) Verbindungen von Spurenelementen
 
 3. Kategorie: Ernährungsphysiologische Zusatzstoffe
 
@@ -16548,7 +16656,8 @@ andere Tierarten 750
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 Fe2O3
 FeSO4 · H2O
@@ -16575,7 +16684,7 @@ E2
 
 E3
 
-126
+125
 
 2
 
@@ -16585,7 +16694,7 @@ E3
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 Landwirtschaft
 
@@ -16602,8 +16711,8 @@ Jod – I
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
 
 Kobalt (II)-acetat,
 Tetrahydrat
@@ -16650,15 +16759,18 @@ Sonstige Bestimmungen
 –
 
 Equiden: 4 (insgesamt);
-Milchkühe und Legehennen 5 (insgesamt); Fische:
-20 (insgesamt) andere
-Tierarten oder Tierkategorien: 10 (insgesamt)
+Milchkühe und Legehennen 5 (insgesamt);
+Fische: 20 (insgesamt)
+andere Tierarten oder
+Tierkategorien: 10
+(insgesamt)
 2 (insgesamt)
 
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 2CoCO3 · 3Co(OH)2 · H2O
 
@@ -16683,11 +16795,11 @@ Chemische Bezeichnung
 
 E4
 
-127
+126
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 Landwirtschaft
 
@@ -16699,8 +16811,8 @@ Kupfer – Cu
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
 
 Glycin-Kupferchelat-Hydrat
 
@@ -16766,24 +16878,25 @@ sonstige Tierarten 25
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 Folgende Erklärungen sind
-auf der Etikette und in den
-Begleitpapieren von
-Mischfuttermitteln anzubringen:
+auf dem Etikett und in den
+Begleitpapieren anzubringen:
 * Mischfuttermittel für
 Schweine: Deklaration
 von Cu obligatorisch.
-** Bei Rinder nach Beginn
-des Wiederkäueralters:
+** Bei Rindern nach
+Beginn des Wiederkäueralters:
 Sofern der Kupfergehalt
 in Futtermitteln weniger
 als 20 mg/kg beträgt:
 «Der Kupfergehalt dieses Futtermittels kann
 bei Rindern, die auf
-Weiden mit hohem Molybdän oder Schwefelgehalt gehalten werden,
-zu Kupfermangel führen».
+Weiden mit hohem
+Molybdän- oder Schwefelgehalt gehalten werden, zu Kupfermangel
+führen».
 *** Bei Schafen: Sofern
 der Gehalt an Kupfer in
 Futtermitteln 10 mg/kg
@@ -16805,11 +16918,11 @@ Sonstige Bestimmungen
 
 E5
 
-128
+127
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 Landwirtschaft
 
@@ -16822,8 +16935,8 @@ Mn
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
 
 Glycin-ManganchelatHydrat
 
@@ -16879,7 +16992,8 @@ sonstige Tierarten 150
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 MnHPO4 · 3H2O
 
@@ -16902,7 +17016,7 @@ E7
 
 E8
 
-129
+128
 
 2
 
@@ -16912,7 +17026,7 @@ E8
 
 Kategorie
 
-EG-Nr.
+Kennnummer
 
 Landwirtschaft
 
@@ -16933,8 +17047,8 @@ Zink – Zn
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
 
 Ammoniummolybdat
 Natriummolybdat
@@ -16984,10 +17098,8 @@ Chemische Bezeichnung
 
 2,5 (insgesamt)
 
-Heimtiere 250
-(insgesamt)
-Fische 200
-(insgesamt)
+Heimtiere 250 (insgesamt)
+Fische 200 (insgesamt)
 Milchaustauschfuttermittel
 200 (insgesamt)
 sonstige Tierarten 150
@@ -16996,7 +17108,8 @@ sonstige Tierarten 150
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 –
 –
@@ -17020,22 +17133,28 @@ Sonstige Bestimmungen
 
 916.307.1
 
-3
+3b8.11
 
-E 8.1
+129
 
-130
+b
 
 b
 
 3
 
+Se
+
 Selen
 
 4
 
-Funktions- Zusatzstoff
-Gruppe
+Funktions- Element
+gruppe
+
+Alcosel 2000
+Selenmethionin aus Saccharomyces cerevisiae NCYC
+R397 (inaktivierte Selenhefe)
 
 Selen in organischer Form
 aus Saccharomyces
@@ -17048,7 +17167,8 @@ Zusatzstoff
 7
 
 Höchstgehalt des Elementes in
-mg/kg des Alleinfuttermittels
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
 
 0,5 (insgesamt)
 Selen in organischer Form,
@@ -17057,7 +17177,18 @@ hauptsächlich Selenmethionin
 Gehalt von 2000–2400 mg
 Se/kg (97–99 % Selen in
 organischer Form)
-Analysemethode 16F93:
+Analysemethode100:
+Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
+(AAS) oder Hydrid-AAS
+Charakterisierung des WirkAlle Tierarten
+stoffs:
+0,5 (insgesamt)
+Selen in organischer Form,
+hauptsächlich Selenmethionin
+(63 %) Inhalt von 2000–2400
+mg Se/kg (97–99 % Selen in
+organischer Form)
+Analysemethode:
 Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 (AAS) oder Hydrid-AAS
 
@@ -17065,27 +17196,121 @@ Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
 
 Chemische Bezeichnung
 
-Detaillierte Informationen betreffend Analysenmethoden auf die Internetseite www.irmm.jrc.be/html/crlfaa/
-
-2
-
-1
-
-93
-
-Kategorie
-
-EG-Nr.
-
-Landwirtschaft
+Provisorische Zulassung,
+gestützt auf Artikel 7
+Absatz 4 der FuttermittelVerordnung, bis 31. Juli
+2010
+1. Der Zusatzstoff wird
+Futtermitteln als Vormischung beigegeben.
+2. Zur Sicherheit der
+Anwender: Atemschutz,
+Schutzbrille und Handschuhe während der
+Handhabung.
 
 Der Zusatzstoff soll in
 Form einer Vormischung
 Bestandteil von Mischfuttermitteln sein.
-Zur Anwendersicherheit:
-Atemschutz, Schutzbrille
-und Handschuhe während
-der Handhabung
+Zur Sicherheit der Anwender: Atemschutz, Schutzbrille und Handschuhe
+während der Handhabung.
+
+8
+
+Sonstige Bestimmungen
+
+916.307.1
+
+Ausführliche Informationen zu den Analysemethoden sind auf der Homepage des gemeinschaftlichen Referenzlabors unter www.irmm.jrc.be/html/crlfaa/
+abrufbar.
+
+3
+
+3b8.10
+(E 8.1)
+
+100
+
+2
+
+3
+
+1
+
+Kategorie
+
+Kennnummer
+
+Landwirtschaft
+
+2
+
+3
+
+1
+
+3b8.12
+
+130
+
+Kategorie
+
+Kennnummer
+
+Landwirtschaft
+
+b
+
+3
+
+Se
+
+4
+
+Funktions- Element
+gruppe
+
+Selsaf
+Selenmethionin aus Saccharomyces cerevisiae CNCM
+I-3399 (inaktivierte
+Selenhefe)
+
+5
+
+Zusatzstoff
+7
+
+Höchstgehalt des Elementes in
+mg/kg des Alleinfuttermittels mit
+12 % Feuchtigkeitsgehalt
+
+Charakterisierung des Zusatz- Alle Tierarten
+stoffs:
+0,5 (insgesamt)
+Selen in organischer Form,
+hauptsächlich Selenmethionin
+(63 %) Inhalt von 2000–
+2400 mg Se/kg (97–99 %
+Selen in organischer Form)
+Charakterisierung des Wirkstoffs:
+Selenmethionin aus Saccharomyces cerevisiae CNCM
+I-3399 (inaktivierte Selenhefe)
+Analysemethode:
+Zeeman-GraphitrohrofenAtomabsorptionsspektrometrie
+(AAS) oder Hydrid-AAS
+
+6
+
+Chemische Bezeichnung
+
+Provisorische Zulassung,
+gestützt auf Artikel 7
+Absatz 4 der FuttermittelVerordnung, bis 31. Juli
+2010
+1. Der Zusatzstoff wird
+Futtermitteln als Vormischung beigegeben.
+2. Zur Sicherheit der
+Anwender: Atemschutz,
+Schutzbrille und Handschuhe während der
+Handhabung.
 
 8
 
@@ -17372,7 +17597,7 @@ in der Trockensubstanz
 
 3.1.8
 
-94
+101
 
 2
 
@@ -17420,7 +17645,7 @@ L-Lysin
 L-Lysin
 
 Monomere
-Ester94
+Ester101
 Feuchtigkeitsgehalt:
 
 8
@@ -17855,7 +18080,7 @@ Wachstumsförderer
 
 138
 
-95
+102
 
 Kokzidiostatika und Histomonostatika
 
@@ -17869,7 +18094,7 @@ Funktionsgruppe: b) Darmflorastabilisatoren (Microorganismen [Probiotika])
 
 Funktionsgruppe: a) Verdaulichkeitsförderer (Enzyme und Enzymmischungen)
 
-4. Kategorie: Zootechnische Zusatzstoffe95
+4. Kategorie: Zootechnische Zusatzstoffe102
 
 Landwirtschaft
 
@@ -17896,7 +18121,7 @@ In der Trockensubstanz
 
 1
 
-96
+103
 
 Bezeichnung
 
@@ -17971,13 +18196,15 @@ Wasser
 
 7
 
+min. 68 %
+min. 50
+
 6
 
 Bemerkung
 
-Rohprotein96 min. 68 %
-Reflexions- min. 50
-zahl
+Rohprotein103
+Reflexionszahl
 
 Anforderungen hinsichtlich
 der Zusammensetzung
@@ -18092,7 +18319,7 @@ Lysinherstellung)
 
 141
 
-97
+104
 
 In der Trockensubstanz.
 
@@ -18142,19 +18369,21 @@ Beschreibung
 Fakultative
 Angaben
 
-min. 48 %
-
 Rohprotein
 
-min. 45 %
-
-max. 12 %
 Wasser
-Rohprotein97 min. 75 %
+Rohprotein104
 
 Rohprotein
 
 6
+
+min. 45 %
+
+max. 12 %
+min. 75 %
+
+min. 48 %
 
 Anforderungen hinsichtlich
 der Zusammensetzung
@@ -18174,7 +18403,7 @@ Bemerkung
 
 142
 
-98
+105
 
 In der Trockensubstanz
 
@@ -18242,13 +18471,16 @@ Ammonium- min. 35 %
 sulfat
 
 Wasser
-Stickstoff
-
-Wasser
 Rohasche
 Rohprotein
 Wasser
 Rohprotein
+
+max. 12 %
+min. 71 %
+
+Wasser
+Stickstoff
 
 6
 
@@ -18256,9 +18488,8 @@ Anforderungen hinsichtlich
 der Zusammensetzung
 in der Originalsubstanz
 
-max. 12 %
 Wasser
-Rohprotein98 min. 71 %
+Rohprotein105
 
 5
 
@@ -18302,8 +18533,7 @@ Säureregulatoren: Stoffe, die den pH-Wert eines Futtermittels regulieren;
 Silierzusatzstoffe: Stoffe, einschliesslich Enzyme oder Mikroorganismen, die Futtermitteln zugesetzt werden, um die Silageerzeugung zu
 verbessern;
 
-Vergällungsmittel: Stoffe, die, wenn sie bei der Herstellung verarbeiteter Futtermittel verwendet werden, den Herkunftsnachweis für
-bestimmte Lebensmittel oder Futtermittel-Ausgangsprodukte ermöglichen.
+Vergällungsmittel: Stoffe, die, wenn sie bei der Herstellung verarbeiteter Futtermittel verwendet werden, den Herkunftsnachweis für bestimmte Lebensmittel oder Futtermittel-Ausgangsprodukte ermöglichen.
 
 h.
 
@@ -18413,19 +18643,21 @@ a.
 
 Landwirtschaft
 
-Anhang 3
+Anhang 3106
 (Art. 14)
 
 916.307.1
 
 145
 
-99
+106
+107
 
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2853).
 ABl. L 62 vom 6. März 2008, S. 9, zuletzt geändert durch die Richtlinie 2008/82/EG der Kommission vom 30. Juli 2008, ABl. L 202 vom 31. Juli 2008, S. 48
 
 Das Verzeichnis der zugelassenen Verwendungszwecke (Ernährungszwecke) für Diätfuttermittel, sowie die entsprechenden Gehaltsanforderungen
-und Verwendungseinschränkungen, entsprechen Anhang 1 Teile A und B der Richtlinie 2008/38/EG der Kommission vom 5. März 200899 mit
+und Verwendungseinschränkungen, entsprechen Anhang 1 Teile A und B der Richtlinie 2008/38/EG der Kommission vom 5. März 2008107 mit
 dem Verzeichnis der Verwendungen von Futtermitteln für besondere Ernährungszwecke.
 
 Liste der zugelassenen Ernährungszwecke für Diätfuttermittel (Diätfuttermittelliste)
@@ -18435,7 +18667,7 @@ Futtermittelbuch-Verordnung
 Landwirtschaft
 
 916.307.1
-Anhang 4
+Anhang 4108
 (Art. 18 und 28)
 
 Liste der verbotenen Stoffe
@@ -18459,8 +18691,7 @@ auf seine Zweckbestimmung einer besonderen Behandlung mit Pflanzenschutzmitteln 
 
 d.
 
-Mit Holzschutzmitteln behandeltes Holz und Sägemehl sowie daraus
-gewonnene Nebenerzeugnisse;
+Mit Holzschutzmitteln behandeltes Holz und Sägemehl sowie daraus gewonnene Nebenerzeugnisse;
 
 e.
 
@@ -18487,6 +18718,18 @@ auf n-Alkanen gezüchtete Hefen der Art «Candida».
 Teil 2
 Die folgenden Produkte dürfen weder zur Produktion von Futter für Nutztiere noch
 als Futter für Nutztiere in Verkehr gebracht oder an Nutztiere verfüttert werden:
+
+108
+
+146
+
+Fassung gemäss Ziff. II der V des EVD vom 2. Nov. 2006. Bereinigt gemäss Ziff. II der
+V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2853).
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
 a.
 
 Blutmehl, Blutplasma und Blutzellen von Wiederkäuern (Produkte, die
@@ -18494,14 +18737,7 @@ durch Trocknen – evtl. nach mechanischer Separation – von Blut geschlachtete
 
 b.
 
-Federmehl (Produkt, das durch Hydrolyse, Trocknen und Mahlen von
-Geflügelfedern gewonnen wird);
-
-146
-
-Futtermittelbuch-Verordnung
-
-916.307.1
+Federmehl (Produkt, das durch Hydrolyse, Trocknen und Mahlen von Geflügelfedern gewonnen wird);
 
 c.
 
@@ -18555,7 +18791,7 @@ Hanf oder Produkte davon in jeder Form oder Art.
 Landwirtschaft
 
 916.307.1
-Anhang 5
+Anhang 5109
 (Art. 5)
 
 Anforderungen an die Unterlagen bei Gesuchen für
@@ -18584,17 +18820,22 @@ als Futtermittel oder Futtermittelbestandteil aufgemacht wird.
 Jede Änderung im Herstellungsverfahren eines Produktes oder in den Bedingungen
 für dessen Anwendung ist mitzuteilen und kann die Vorlage von Unterlagen erfordern, die eine erneute Beurteilung erlauben.
 
-Darlegung der Untersuchungen
-I.
+109
 
 148
 
-Mikroorganismus, Kulturmedium und Herstellungsverfahren, Merkmale des
-Produkt, Aufmachung und Anwendungsbedingungen sowie Kontrollmethoden.
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
 
 Futtermittelbuch-Verordnung
 
 916.307.1
+
+Darlegung der Untersuchungen
+I.
+
+Mikroorganismus, Kulturmedium und Herstellungsverfahren, Merkmale des
+Produkt, Aufmachung und Anwendungsbedingungen sowie Kontrollmethoden.
 
 II.
 
@@ -18656,6 +18897,12 @@ Physikalische und physikalisch-chemische Eigenschaften: Makro- und
 mikroskopische Morphologie, Teilchengrösse, Dichte, spezifisches Gewicht,
 Wasseranlagerung, Löslichkeit, elektrostatische Eigenschaften usw.
 
+149
+
+Landwirtschaft
+
+916.307.1
+
 3.2
 
 Chemische Zusammensetzung und Merkmale:
@@ -18667,16 +18914,9 @@ Gehalt an Wasser, Rohprotein, Rohfett, Rohzellulose, Rohasche, Kohlehydraten. Sc
 3.2.2
 
 Gehalte an Gesamtstickstoff, Protein, Nukleinsäuren, Ammoniak- und
-Aminostickstoff, Nitraten und Nitriten. Qualitative und quantitative Zusam-
-
-149
-
-Landwirtschaft
-
-916.307.1
-
-mensetzung der Aminosäuren insgesamt und der freien Aminosäuren sowie
+Aminostickstoff, Nitraten und Nitriten. Qualitative und quantitative Zusammensetzung der Aminosäuren insgesamt und der freien Aminosäuren sowie
 der Purin- und Pyrimidin-Basen.
+
 3.2.3
 
 Qualitative und quantitative Zusammensetzung der Lipide (Fettsäuren,
@@ -18736,6 +18976,12 @@ N.B.: Die Beschreibung dieser Methoden sollte mit folgenden Angaben ergänzt
 werden. Spezifität, Empfindlichkeit, Nachweisgrenzen, Fehlerspannen und eventuelle Interferenzen anderer Stoffe. Proben des Produktes in den vorgesehenen
 verschiedenen Aufmachungen sollten zur Verfügung stehen.
 
+150
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
 Kapitel 2
 Untersuchungen der ernährungsphysiologischen Eigenschaften
 des Produktes
@@ -18751,13 +18997,7 @@ Chemische, biochemische und mikrobiologische Untersuchungen.
 
 Untersuchung an Labortieren im Vergleich zum Kontrolleiweiss.
 
-150
-
-Futtermittelbuch-Verordnung
-
 2.
-
-916.307.1
 
 Untersuchungen an für die Anwendung vorgesehenen
 Tierarten
@@ -18804,6 +19044,12 @@ eine statistische Analyse ausreichen).
 
 Prozentualer Anteil des Produktes, qualitative und quantitative Zusammensetzung der Futterration sowie ihre Analyse.
 
+151
+
+Landwirtschaft
+
+916.307.1
+
 3.4
 
 Ort der Versuche sowie verantwortliche Institutionen und Personen, physiologischer und Gesundheitszustand der Tiere sowie die verschiedenen Aufzuchtsbedingungen (nach der allgemein gültigen Praxis).
@@ -18817,19 +19063,11 @@ Genaue Dauer der Versuche und Datum der Untersuchungen.
 Nachteilige Auswirkungen im Verlauf der Versuche und Zeitpunkt ihres
 Auftretens.
 
-151
-
-Landwirtschaft
-
-916.307.1
-
 Kapitel 3
 Untersuchungen über biologische Folgen der Verwendung
 des Produktes in der Tierernährung
 Die in diesem Kapitel angegebenen Untersuchungen sind zur Bewertung der Sicherheit bei der Verwendung des Produktes für alle betroffenen Tierarten sowie zur
-Bewertung der Risiken bestimmt, die sich mittel- oder unmittelbar aus dieser
-Anwendung für den Menschen und die Umwelt ergeben können. Die hierfür erforderlichen toxikologischen Untersuchungen hängen von der Art des Produktes, der
-jeweiligen Tierart und dem Stoffwechsel des Produktes im Labortier ab.
+Bewertung der Risiken bestimmt, die sich mittel- oder unmittelbar aus dieser Anwendung für den Menschen und die Umwelt ergeben können. Die hierfür erforderlichen toxikologischen Untersuchungen hängen von der Art des Produktes, der jeweiligen Tierart und dem Stoffwechsel des Produktes im Labortier ab.
 
 1.
 
@@ -18857,27 +19095,26 @@ pathogenen Mikroorganismen.
 
 1.4
 
-Unter den vorgeschlagenen praktischen Anwendungsbedingungen Feststellung möglicher Rückstände des Produktes (Substrat, Kulturmedium,
-Lösungsmittel, Kontaminanten) in den tierischen Nahrungsmitteln.
+Unter den vorgeschlagenen praktischen Anwendungsbedingungen Feststellung möglicher Rückstände des Produktes (Substrat, Kulturmedium, Lösungsmittel, Kontaminanten) in den tierischen Nahrungsmitteln.
 
 1.5
 
 Unter den vorgeschlagenen praktischen Anwendungsbedingungen Feststellung möglicher Reste des Produktes (Substrat, Kulturmedium, Lösungsmittel, Kontaminanten) in den Exkreten.
 
+152
+
+Futtermittelbuch-Verordnung
+
 2.
 2.1
+
+916.307.1
 
 Untersuchung an Labortieren
 Metabolismus
 Verhalten des Produktes im Organismus; Absorption, Akkumulation, biologische Umsetzung, Ausscheidung usw.
 
-152
-
-Futtermittelbuch-Verordnung
-
 2.2
-
-916.307.1
 
 Mutagenität
 Untersuchungen über die durch Kontaminanten (insbesondere Mykotoxine
@@ -18889,9 +19126,8 @@ Lösungsmittel) hervorgerufene mögliche Mutagenität einschliesslich Versuchen 
 Toxikologische Untersuchungen
 Die nachstehenden Untersuchungen werden im Vergleich zu Kontrolltiergruppen angestellt, denen unter denselben Voraussetzungen der ernährungsphysiologischen Ausgeglichenheit herkömmliche Futtermittel mit äquivalenten Eiweissstickstoffmengen verabreicht werden. Die beobachteten
 toxischen Auswirkungen werden untersucht, um deren Ursache und Verlauf
-zu ergründen und um insbesondere zu ermitteln, ob sie nicht auf einem
-ernährungsphysiologischen Ungleichgewicht oder auf einer Überdosis des
-zu untersuchenden Produktes beruhen.
+zu ergründen und um insbesondere zu ermitteln, ob sie nicht auf einem ernährungsphysiologischen Ungleichgewicht oder auf einer Überdosis des zu
+untersuchenden Produktes beruhen.
 
 2.3.1
 
@@ -18918,16 +19154,15 @@ von Tieren jeden Geschlechts bestehen. Eine Kontrollgruppe ist in jedem
 Fall vorzusehen.
 Die biologischen Untersuchungen, auf die unter 2.3.1 Bezug genommen
 wird, werden vorzugsweise an einer kleinen «Satelliten»-Gruppe von Tieren
-(getrennte, von der Hauptgruppe abhängige Gruppe) im Verlauf der Untersuchung in geeigneten zeitlichen Abständen sowie am Ende des Versuchs an
-überlebenden Tieren vorgenommen.
-
 153
 
 Landwirtschaft
 
-2.3.3
-
 916.307.1
+
+(getrennte, von der Hauptgruppe abhängige Gruppe) im Verlauf der Untersuchung in geeigneten zeitlichen Abständen sowie am Ende des Versuchs an
+überlebenden Tieren vorgenommen.
+2.3.3
 
 Kanzerogenität
 Zur Untersuchung der Kanzerogenität sind der Zeitpunkt des ersten Erscheinens, die histologischen Typen der Tumore sowie ihrer Häufigkeit festzustellen. Die Auswirkungen, die auf der durch Beimischung des Produktes
@@ -18941,9 +19176,8 @@ ausführlich darzulegen und, soweit möglich, statistisch auszuwerten.
 Sonstige Untersuchungen
 Fortpflanzungsversuche erstrecken sich auf mindestens zwei Generationen
 in direkter Abstammungslinie und können mit Untersuchungen der Embryotoxizität einschliesslich Teratogenität verbunden werden. Besondere Aufmerksamkeit ist der Fruchtbarkeit sowie den Würfen und deren Entwicklung
-nach der Geburt zu schenken. Jede andere Methode, die wissenschaftlich
-belegbar ist und messbare Ergebnisse (z.B. Relais-Toxizität) liefern kann,
-kann vorgelegt werden.
+nach der Geburt zu schenken. Jede andere Methode, die wissenschaftlich belegbar ist und messbare Ergebnisse (z.B. Relais-Toxizität) liefern kann, kann
+vorgelegt werden.
 
 2.5
 
@@ -18957,8 +19191,8 @@ Art, Rasse, Stamm und Geschlecht der Tiere.
 
 2.5.2
 
-Anzahl der Versuchs- und Kontrollgruppen, Anzahl der Tiere in jeder
-Gruppe (diese Anzahl muss bei Anwendung geeigneter statistischer Parameter für eine statistische Analyse ausreichen).
+Anzahl der Versuchs- und Kontrollgruppen, Anzahl der Tiere in jeder Gruppe (diese Anzahl muss bei Anwendung geeigneter statistischer Parameter für
+eine statistische Analyse ausreichen).
 
 2.5.3
 
@@ -19008,7 +19242,7 @@ Produkt beurteilen und vorbeugende Massnahmen treffen zu können.
 Landwirtschaft
 
 916.307.1
-Anhang 6
+Anhang 6110
 (Art. 12)
 
 Anforderungen an die Unterlagen bei Gesuchen
@@ -19036,8 +19270,8 @@ exponiert sind;
 
 c.
 
-die Verbraucher, die von den mit dem Zusatzstoff gefütterten Tieren stammende Lebensmittel konsumieren, die Rückstände des Zusatzstoffs oder
-seiner Metaboliten enthalten könnten; dies wird in der Regel durch die Festsetzung von Höchstmengen für Rückstände (MRL) und Wartezeiten gewährleistet;
+die Verbraucher, die von den mit dem Zusatzstoff gefütterten Tieren stammende Lebensmittel konsumieren, die Rückstände des Zusatzstoffs oder seiner Metaboliten enthalten könnten; dies wird in der Regel durch die Festsetzung von Höchstmengen für Rückstände (MRL) und Wartezeiten
+gewährleistet;
 
 d.
 
@@ -19050,15 +19284,20 @@ die Umwelt, die nicht durch den Zusatzstoff selbst oder von ihm stammende
 Stoffe belastet werden soll, sei es durch direkte Auswirkung, durch tierische
 Ausscheidungen oder durch beides.
 
-Prinzipiell müssen Studien zur Identität, zu den Anwendungsbedingungen, den
-physikalisch-chemischen Eigenschaften, den Nachweisverfahren und der Wirksamkeit des Zusatzstoffs, zu seinem Stoffwechsel, seinen Rückständen und seinen
-physiologischen und toxikologischen Wirkungen bei der Zieltierart vorgelegt wer156
+110
+
+156
+
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
 
 Futtermittelbuch-Verordnung
 
 916.307.1
 
-den. Ist der Zusatzstoff speziell für eine bestimmte Kategorie von Tieren gedacht,
+Prinzipiell müssen Studien zur Identität, zu den Anwendungsbedingungen, den
+physikalisch-chemischen Eigenschaften, den Nachweisverfahren und der Wirksamkeit des Zusatzstoffs, zu seinem Stoffwechsel, seinen Rückständen und seinen
+physiologischen und toxikologischen Wirkungen bei der Zieltierart vorgelegt werden. Ist der Zusatzstoff speziell für eine bestimmte Kategorie von Tieren gedacht,
 die zu einer besonderen Spezies gehören, so sind die Untersuchungen zu Wirksamkeit und Rückständen an dieser Zieltierkategorie durchzuführen. Die Untersuchungen zur Bewertung der Risiken für die menschliche Gesundheit und die Umwelt
 richten sich hauptsächlich nach der Art des Zusatzstoffs und seinen Anwendungsbedingungen. Dafür gelten keine starren Regeln. Erforderlichenfalls werden zusätzliche Angaben eingeholt. Fehlen Daten, die in diesen Leitlinien vorgesehen sind, in
 dem Dossier, so ist dies zu begründen. Die Studien zur Mutagenität, Kanzerogenität
@@ -19072,9 +19311,9 @@ Berichte müssen eine kritische Einschätzung der vom Antragsteller vorgelegten
 Dokumentation enthalten; eine Zusammenfassung des reinen Sachverhalts ist nicht
 ausreichend.
 Die Bestimmung der physikalisch-chemischen, toxikologischen und ökotoxikologischen Eigenschaften soll in Übereinstimmung mit den Verfahren gemäss der Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und
-Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung
-gefährlicher Stoffe, zuletzt geändert durch die Richtlinie 2000/33/EG der Kommission, oder mit aktualisierten, von internationalen wissenschaftlichen Gremien anerkannten Verfahren durchgeführt werden. Die Anwendung sonstiger Verfahren
-müsste begründet werden.
+Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, zuletzt geändert durch die Richtlinie 2000/33/EG der Kommission,
+oder mit aktualisierten, von internationalen wissenschaftlichen Gremien anerkannten
+Verfahren durchgeführt werden. Die Anwendung sonstiger Verfahren müsste begründet werden.
 Jedes Dossier enthält eine sachdienliche Zusammenfassung, einen Vorschlag für den
 Anhang und gegebenenfalls eine Monographie. Die Dossiers über Kokzidiostatika,
 Histomonostatika und andere Arzneimittel enthalten eine nach dem Muster in Kapitel V erstellte Monographie, anhand derer der betreffende Zusatzstoff identifiziert
@@ -19085,29 +19324,30 @@ Mutagenität, Reproduktionstoxizität und Kanzerogenität unterzogen werden, das
 Futtermittelzusatzstoffe für Nutztiere, aus denen Erzeugnisse für die menschliche
 Ernährung gewonnen werden, vorgeschrieben ist. Rückstandsuntersuchungen an
 Heimtieren sind nicht erforderlich.
-Die Untersuchung der Pharmakokinetik des Zusatzstoffs in Lebensmittel liefernden
-Zieltieren sowie in Labortieren für Toxizitätstests ist erforderlich:
-a.
 
 157
-
-um sicherzustellen, dass hinreichende Daten zur Toxizität des Zusatzstoffs
-selbst und seiner Metaboliten in der Zieltierart vorliegen, denen gegenüber
 
 Landwirtschaft
 
 916.307.1
 
+Die Untersuchung der Pharmakokinetik des Zusatzstoffs in Lebensmittel liefernden
+Zieltieren sowie in Labortieren für Toxizitätstests ist erforderlich:
+a.
+
+um sicherzustellen, dass hinreichende Daten zur Toxizität des Zusatzstoffs
+selbst und seiner Metaboliten in der Zieltierart vorliegen, denen gegenüber
 der Verbraucher exponiert werden könnte. Hierfür ist ein Vergleich der
 Pharmakokinetik des Zusatzstoffs in der Zieltierart und in Labortierarten für
 Toxizitätstests von Bedeutung;
-b.
 
-1.
+b.
 
 um die geeigneten Markerrückstände zu identifizieren und quantifizieren,
 die für die Festsetzung der MRL für den Markerrückstand und der Wartezeit
 für das Endprodukt verwendet werden sollen.
+
+1.
 
 Kapitel I:
 Zusammenfassung der Daten im Dossier
@@ -19137,8 +19377,7 @@ Verwendungszwecke des Wirkstoffs sind anzugeben.
 
 2.1.3
 
-Qualitative und quantitative Zusammensetzung (Wirkstoff, sonstige
-Bestandteile, Verunreinigungen, Chargenstreuung). Handelt es sich bei dem
+Qualitative und quantitative Zusammensetzung (Wirkstoff, sonstige Bestandteile, Verunreinigungen, Chargenstreuung). Handelt es sich bei dem
 Wirkstoff um ein Gemisch aus eindeutig definierbaren Wirkstoffkomponenten, so sind die Hauptkomponenten gesondert zu beschreiben und ihr Anteil
 im Gemisch ist anzugeben.
 
@@ -19160,23 +19399,20 @@ Merkmale des Wirkstoffs/der Wirkstoffe
 Generische Bezeichnung, chemische Bezeichnung nach der IUPAC-Nomenklatur (IUPAC: Internationale Union für reine und angewandte Chemie),
 sonstige internationale generische Bezeichnungen und Abkürzungen. CASNummer (CAS: Chemical Abstracts Service).
 
-2.2.2
-
-Summen- und Strukturformel, Molekulargewicht.
-Für Wirkstoffe, die Fermentationsprodukte sind: mikrobiologischer
-Ursprung (Name und Anschrift der als Internationale Hinterlegungsstelle
-anerkannten Kultursammlung, vorzugsweise in der Europäischen Union, wo
-
 158
 
 Futtermittelbuch-Verordnung
 
+2.2.2
+
 916.307.1
 
-der Stamm hinterlegt ist, ferner Hinterlegungsnummer und alle für seine
-Identifizierung relevanten morphologischen, physiologischen, genetischen
-und molekularen Merkmale). Bei genetisch veränderten Stämmen sind
-Angaben zu der genetischen Veränderung zu machen.
+Summen- und Strukturformel, Molekulargewicht.
+Für Wirkstoffe, die Fermentationsprodukte sind: mikrobiologischer Ursprung (Name und Anschrift der als Internationale Hinterlegungsstelle anerkannten Kultursammlung, vorzugsweise in der Europäischen Union, wo der
+Stamm hinterlegt ist, ferner Hinterlegungsnummer und alle für seine Identifizierung relevanten morphologischen, physiologischen, genetischen und
+molekularen Merkmale). Bei genetisch veränderten Stämmen sind Angaben
+zu der genetischen Veränderung zu machen.
+
 2.2.3
 
 Reinheit.
@@ -19224,6 +19460,12 @@ Möglicherweise zu erwartende Unverträglichkeiten oder Wechselwirkungen
 mit Futtermitteln, Trägerstoffen, anderen zugelassenen Zusatzstoffen oder
 Arzneimitteln.
 
+159
+
+Landwirtschaft
+
+916.307.1
+
 2.4
 
 Anwendungsbedingungen des Zusatzstoffs
@@ -19234,12 +19476,6 @@ Hat ein Zusatzstoff wichtige technologische und zootechnische Wirkungen,
 so muss er die Anforderungen beider beanspruchten Wirkungen erfüllen.
 Die beanspruchten Wirkungen sind für jeden Zusatzstoff anzugeben und zu
 begründen.
-
-159
-
-Landwirtschaft
-
-916.307.1
 
 2.4.2
 
@@ -19265,8 +19501,8 @@ Landwirtschaft und Industrie).
 
 2.4.6
 
-Vorgeschlagenes Sicherheitsdatenblatt gemäss zur Festlegung der Einzelheiten eines besonderen Informationssystems für gefährliche sowie erforderlichenfalls vorgeschlagene Massnahmen zur Verhütung berufsbedingter
-Risiken und Schutzmassnahmen bei der Herstellung, Handhabung, Anwendung und Entsorgung.
+Vorgeschlagenes Sicherheitsdatenblatt gemäss zur Festlegung der Einzelheiten eines besonderen Informationssystems für gefährliche sowie erforderlichenfalls vorgeschlagene Massnahmen zur Verhütung berufsbedingter Risiken und Schutzmassnahmen bei der Herstellung, Handhabung,
+Anwendung und Entsorgung.
 
 2.5
 
@@ -19282,40 +19518,32 @@ Nummern 2.1.3, 2.1.4, 2.2.3, 2.2.4, 2.3.1, 2.3.2, 2.3.3 und 2.3.4.
 Beschreibung der qualitativen und quantitativen Analysemethoden, die zur
 routinemässigen Überwachung des Wirkstoffs in Vormischungen und Futtermitteln angewandt werden. Diese Methode muss in einem Ringversuch
 mit Mindestens vier Laboratorien oder betriebsintern gemäss international
-harmonisierten Leitlinien für die betriebsinterne Validierung von Analysemethoden100 validiert werden, und zwar hinsichtlich der folgenden Parameter: Anwendbarkeit, Selektivität, Kalibrierung, Richtigkeit, Genauigkeit,
-Spannweite, Nachweisgrenze, Quantifizierungsgrenze, Empfindlichkeit,
-Unanfälligkeit und Handhabbarkeit. Der Nachweis darüber, dass diese
-Merkmale bewertet wurden, muss zur Verfügung gestellt werden (2.5.4).
+harmonisierten Leitlinien für die betriebsinterne Validierung von Analysemethoden111 validiert werden, und zwar hinsichtlich der folgenden Parameter: Anwendbarkeit, Selektivität, Kalibrierung, Richtigkeit, Genauigkeit,
+Spannweite, Nachweisgrenze, Quantifizierungsgrenze, Empfindlichkeit, Unanfälligkeit und Handhabbarkeit. Der Nachweis darüber, dass diese Merkmale bewertet wurden, muss zur Verfügung gestellt werden (2.5.4).
+
+111
+
+160
+
+Method Validation – A Laboratory Guide, EURACHEM Secretariat, Laboratory of the
+Government Chemist, Teddington, UK, 1996.
+
+Futtermittelbuch-Verordnung
+
+916.307.1
 
 2.5.3
 
 Beschreibung der qualitativen und quantitativen Analysemethoden zur
-Bestimmung der Markerrückstände101 des Wirkstoffs in Zielgeweben und
+Bestimmung der Markerrückstände112 des Wirkstoffs in Zielgeweben und
 tierischen Erzeugnissen.
 
 2.5.4
 
 Zu den unter 2.5.2 und 2.5.3 genannten Methoden sind auch die jeweiligen
 Probenahmeverfahren, die Wiederfindungsrate, die Spezifität, Richtigkeit,
-Genauigkeit, Nachweisgrenzen, Quantifizierungsgrenzen und die angewand-
-
-100
-
-Method Validation – A Laboratory Guide, EURACHEM Secretariat, Laboratory of the
-Government Chemist, Teddington, UK, 1996.
-101 Beim Markerrückstand handelt es sich um einen Rückstand, dessen Konzentration in
-einem bekannten Verhältnis zu der Geschwindigkeit steht, mit der die Konzentration des
-Gesamtrückstands im Zielgewebe zur MRL depletiert.
-
-160
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
-ten Validierungsverfahren anzugeben. Es müssen Referenzstandards des
-Wirkstoffs und/oder der Markerrückstände sowie Informationen zu den
-optimalen Lagerungsbedingungen für die Referenz-standards zur Verfügung
+Genauigkeit, Nachweisgrenzen, Quantifizierungsgrenzen und die angewandten Validierungsverfahren anzugeben. Es müssen Referenzstandards des
+Wirkstoffs und/oder der Markerrückstände sowie Informationen zu den optimalen Lagerungsbedingungen für die Referenz-standards zur Verfügung
 gestellt werden. Bei der Entwicklung von Methoden ist zu berücksichtigen,
 dass ihre Quantifizierungsgrenzen niedriger sein müssen als die MRL. Ausserdem ist darauf zu achten, dass sich die Methoden für routinemässige Analysen eignen müssen.
 
@@ -19340,12 +19568,13 @@ einzelnen Behandlungs- und Prüfbedingungen vorzulegen. Für jeden Versuch sind 
 
 Untersuchungen über die Auswirkungen auf Tiere
 Untersuchungen über Zusatzstoffe für zootechnische Zwecke müssen an
-denjenigen Zieltierarten bzw. Tierkategorien, für die der Zusatzstoff bestimmt ist, und unter Heranziehung negativer Kontrollgruppen (ohne Antibiotika, Wachstumsförderer oder sonstige Arzneimittel) durchgeführt werden;
-nach Möglichkeit ist auch ein Vergleich mit Kontrollgruppen vorzunehmen,
-die Futtermittel mit Zusatzstoffen bekannter Wirkung, die in der Schweiz
-zugelassen sind, in der jeweils empfohlenen Dosierung erhalten (Positivkontrolle).
-Die eingesetzten Tiere sollten gesund sein und vorzugsweise einem homogenen Bestand entstammen.
-Die Untersuchungen müssen die Beurteilung der Wirksamkeit des Zusatzstoffs entsprechend der landwirtschaftlichen Praxis in der Schweiz ermögli-
+denjenigen Zieltierarten bzw. Tierkategorien, für die der Zusatzstoff bestimmt ist, und unter Heranziehung negativer Kontrollgruppen (ohne Antibi-
+
+112
+
+Beim Markerrückstand handelt es sich um einen Rückstand, dessen Konzentration in
+einem bekannten Verhältnis zu der Geschwindigkeit steht, mit der die Konzentration des
+Gesamtrückstands im Zielgewebe zur MRL depletiert.
 
 161
 
@@ -19353,7 +19582,12 @@ Landwirtschaft
 
 916.307.1
 
-chen. Nach Möglichkeit sind für sämtliche Versuche die gleichen Protokolle
+otika, Wachstumsförderer oder sonstige Arzneimittel) durchgeführt werden;
+nach Möglichkeit ist auch ein Vergleich mit Kontrollgruppen vorzunehmen,
+die Futtermittel mit Zusatzstoffen bekannter Wirkung, die in der Schweiz
+zugelassen sind, in der jeweils empfohlenen Dosierung erhalten (Positivkontrolle).
+Die eingesetzten Tiere sollten gesund sein und vorzugsweise einem homogenen Bestand entstammen.
+Die Untersuchungen müssen die Beurteilung der Wirksamkeit des Zusatzstoffs entsprechend der landwirtschaftlichen Praxis in der Schweiz ermöglichen. Nach Möglichkeit sind für sämtliche Versuche die gleichen Protokolle
 zu verwenden, so dass abschliessend die Daten auf ihre Homogenität getestet und (bei positivem Testergebnis) für die statistische Auswertung gepoolt
 werden können.
 Um Flexibilität und wissenschaftliches Ermessen bei der Planung und
@@ -19373,8 +19607,7 @@ zu erheben:
 a. kontrollierte Studien in Bodenhaltung (Simulation der Anwendungsbedingungen);
 b. kontrollierte Feldversuche (echte Anwendungsbedingungen).
 Im Rahmen der Wirksamkeitsprüfungen sollten dort, wo dies relevant ist,
-gleichzeitig zusätzliche Daten erhoben werden, die eine Beurteilung der
-Interferenz mit Wachstum und Futterverwertung (Mastgeflügel, ErsatzLegehennen und Kaninchen) sowie der Auswirkungen auf die Fertilität der
+gleichzeitig zusätzliche Daten erhoben werden, die eine Beurteilung der Interferenz mit Wachstum und Futterverwertung (Mastgeflügel, ErsatzLegehennen und Kaninchen) sowie der Auswirkungen auf die Fertilität der
 Eier und die Schlupffähigkeit (Brutvögel) ermöglichen.
 
 3.2.2
@@ -19384,7 +19617,13 @@ Es sind Informationen vorzulegen über die Auswirkungen auf die Futtermittelaufn
 jeden sonstigen Parameter, der sich günstig für das Tier, die Umwelt, den
 Erzeuger oder den Verbraucher auswirkt. Die Untersuchungen sollten gegebenenfalls auch Angaben zum Dosis/Wirkungs-Verhältnis beinhalten.
 
+162
+
+Futtermittelbuch-Verordnung
+
 3.2.3
+
+916.307.1
 
 Versuchsbedingungen
 Die Versuche sollten an mindestens zwei verschiedenen Orten durchgeführt
@@ -19392,16 +19631,8 @@ werden. Über jeden einzelnen Versuch ist Bericht zu erstatten mit Angaben
 zu den Kontrollen und zu jeder experimentellen Behandlung.
 Das sorgfältig anzufertigende Versuchsprotokoll enthält allgemeine Angaben zu folgenden Punkten:
 
-3.2.3.1 Bestand: Ort und Grösse; Fütterungs- und Aufzuchtbedingungen, Fütterungsmethoden; bei Wassertieren: Grösse und Anzahl der Tanks oder
-Becken in dem Betrieb, Wasserqualität.
-162
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
-3.2.3.2 Tiere: Spezies (bei Wassertieren, die für den menschlichen Verzehr
-bestimmt sind, erfolgt die Identifizierung anhand der umgangssprachlichen
+3.2.3.1 Bestand: Ort und Grösse; Fütterungs- und Aufzuchtbedingungen, Fütterungsmethoden; bei Wassertieren: Grösse und Anzahl der Tanks oder Becken in dem Betrieb, Wasserqualität.
+3.2.3.2 Tiere: Spezies (bei Wassertieren, die für den menschlichen Verzehr bestimmt sind, erfolgt die Identifizierung anhand der umgangssprachlichen
 Bezeichnung, der in Klammern die lateinische oder die Linné-Bezeichnung
 beizufügen ist), Rasse, Alter, Geschlecht, Identifizierungsverfahren, physiologisches Stadium und allgemeiner Gesundheitszustand.
 3.2.3.3 Anzahl der Versuchs- und Kontrollgruppen, Anzahl der Tiere in jeder Gruppe. Die Zahl der Versuchstiere muss eine statistische Analyse ermöglichen.
@@ -19423,9 +19654,14 @@ wird. Zur Dosisfindung sind eine Kontrolle (ohne Antibiotika, Wachstumsförderer
 Zieltier erforderlich.
 3.2.3.8 Zeitpunkt des Auftretens und Prävalenz etwaiger unerwünschter Folgen der
 Behandlung bei Einzeltieren oder Tiergruppen sind zu berichten (mit näheren Angaben zum Beobachtungsprogramm der Studie).
+163
+
+Landwirtschaft
+
+916.307.1
+
 3.2.3.9 Für alle unter den Bedingungen des Haltungsbetriebs getesteten Zusatzstoffe
-müssen stichhaltige wissenschaftliche Beweise der Sicherheit für den
-Anwender, den Verbraucher, das Tier und die Umwelt vorliegen. Erfüllt ein
+müssen stichhaltige wissenschaftliche Beweise der Sicherheit für den Anwender, den Verbraucher, das Tier und die Umwelt vorliegen. Erfüllt ein
 Zusatzstoff die Anforderungen an die Verbrauchersicherheit nicht, so sind
 sämtliche Studien dergestalt auszulegen, dass kein von den Versuchstieren
 stammendes Erzeugnis in die Nahrungskette des Menschen gelangt.
@@ -19435,13 +19671,7 @@ Untersuchungen über die Qualität der tierischen Erzeugnisse
 Die tierischen Erzeugnisse sind gegebenenfalls auf ihre organoleptischen,
 nutritiven, hygienischen und technologischen Eigenschaften zu untersuchen.
 
-163
-
-Landwirtschaft
-
 3.4
-
-916.307.1
 
 Untersuchungen über die Auswirkungen auf die Merkmale tierischer
 Ausscheidungsprodukte
@@ -19468,17 +19698,14 @@ enthalten;
 
 –
 
-Risiken durch Inhalation oder sonstigen Schleimhaut-, Augen- bzw. Hautkontakt für Personen, die mit dem Zusatzstoff als solchem bzw. als Teil
-einer Vormischung oder eines Futtermittels umgehen;
+Risiken durch Inhalation oder sonstigen Schleimhaut-, Augen- bzw. Hautkontakt für Personen, die mit dem Zusatzstoff als solchem bzw. als Teil einer Vormischung oder eines Futtermittels umgehen;
 
 –
 
 Risiken schädlicher Wirkungen auf die Umwelt durch den Zusatzstoff selbst
-oder von ihm stammende Stoffe, sei es durch direkte Auswirkung, durch
-tierische Ausscheidungen oder durch beides.
+oder von ihm stammende Stoffe, sei es durch direkte Auswirkung, durch tierische Ausscheidungen oder durch beides.
 
-Zu beachten sind bekannte Unverträglichkeiten und/oder Wechselwirkungen zwischen dem Zusatzstoff und Veterinärarzneimitteln und/oder Bestandteilen der
-Ernährung, die für die betreffende Tierart relevant sind.
+Zu beachten sind bekannte Unverträglichkeiten und/oder Wechselwirkungen zwischen dem Zusatzstoff und Veterinärarzneimitteln und/oder Bestandteilen der Ernährung, die für die betreffende Tierart relevant sind.
 In der Regel werden diese Studien in vollem Umfang für jeden einzelnen Zusatzstoff
 verlangt, es sei denn, diese Leitlinien enthalten hierzu spezielle Ausnahmen oder
 Änderungen.
@@ -19486,6 +19713,12 @@ Wird die Ausweitung eines bereits zugelassenen Verwendungszwecks auf eine
 Tierart beantragt, die derjenigen, für die der Zusatzstoff bereits zugelassen ist, in
 physiologischer und metabolischer Hinsicht nahe steht, so wird in der Regel ein
 weniger umfangreiches Dossier akzeptiert. Dieses beschränkte Datenmaterial sollte
+164
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
 die Sicherheit in Bezug auf die neue Tierart nachweisen wie auch das Fehlen signifikanter Unterschiede bei der Pharmakokinetik und bei den Rückständen im essbaren Gewebe. Die Vorschläge für MRL und Wartezeit sind zu begründen.
 Um die Risiken für den Verbraucher bewerten und zu diesem Zweck die MRL und
 die Wartezeit bestimmen zu können, müssen folgende Informationen eingereicht
@@ -19497,12 +19730,6 @@ die chemische Struktur des Wirkstoffs;
 –
 
 der Metabolismus bei der vorgeschlagenen Zieltierart;
-
-164
-
-Futtermittelbuch-Verordnung
-
-916.307.1
 
 –
 
@@ -19531,11 +19758,11 @@ Untersuchungen an Zieltierarten
 
 Toleranztests an Zieltierarten/Tierkategorien
 Zweck ist die Bestimmung einer Sicherheitsspanne (d.h. eines Abstands
-zwischen der vorgeschlagenen Höchstdosis in Futtermitteln und der geringsten Dosis, bei der ungünstige Auswirkungen auftreten). Eine Sicherheitsspanne in Höhe von mindestens dem Faktor zehn wird als hinreichend
-betrachtet, um weitere Untersuchungen zu erübrigen. Ein derartiger Toleranztest ist an den Zieltierarten/Tierkategorien vorzugsweise während des
-gesamten Produktionszyklus durchzuführen, wenngleich eine Prüfzeit von
-einem Monat in der Regel akzeptabel wäre. Erforderlich ist mindestens die
-Beurteilung klinischer Symptome und sonstiger Parameter, die die Auswirkungen auf die Gesundheit des Zieltieres erkennen lassen. Eine negative
+zwischen der vorgeschlagenen Höchstdosis in Futtermitteln und der geringsten Dosis, bei der ungünstige Auswirkungen auftreten). Eine Sicherheitsspanne in Höhe von mindestens dem Faktor zehn wird als hinreichend betrachtet, um weitere Untersuchungen zu erübrigen. Ein derartiger
+Toleranztest ist an den Zieltierarten/Tierkategorien vorzugsweise während
+des gesamten Produktionszyklus durchzuführen, wenngleich eine Prüfzeit
+von einem Monat in der Regel akzeptabel wäre. Erforderlich ist mindestens
+die Beurteilung klinischer Symptome und sonstiger Parameter, die die Auswirkungen auf die Gesundheit des Zieltieres erkennen lassen. Eine negative
 Kontrollgruppe (ohne sonstige Arzneimittel) ist einzubeziehen. Je nach dem
 toxikologischen Profil können noch weitere Parameter gefordert werden. In
 diesem Teil sind auch etwaige schädliche Wirkungen zu berichten, die während der Wirksamkeitsprüfung festgestellt wurden.
@@ -19543,8 +19770,13 @@ Ist das Erzeugnis für Tiere bestimmt, die eventuell zur Zucht verwendet
 werden, so sind Untersuchungen durchzuführen, um eine mögliche Beeinträchtigung der männlichen oder weiblichen Fortpflanzungsfunktion oder
 nachteilige Folgen für die Nachkommenschaft zu ermitteln, die sich aus der
 Verabreichung des zu prüfenden Zusatzstoffes ergeben.
+165
+
+Landwirtschaft
 
 4.1.2
+
+916.307.1
 
 Mikrobiologische Sicherheit des Zusatzstoffs
 
@@ -19552,13 +19784,6 @@ Mikrobiologische Sicherheit des Zusatzstoffs
 4.1.2.2 Besitzt der Wirkstoff in der mit dem Futter verabreichten Konzentration
 antimikrobielle Eigenschaften, so ist die Minimale Hemmkonzentration
 (MHK) in geeigneten pathogenen und nichtpathogenen, endogenen und exogenen Bakterien anhand von Standardverfahren zu bestimmen.
-
-165
-
-Landwirtschaft
-
-916.307.1
-
 4.1.2.3 Versuche zur Bestimmung der Fähigkeit des Zusatzstoffs:
 – eine Kreuzresistenz gegenüber relevanten Antibiotika zu erzeugen;
 – in der Zieltierart unter Feldbedingungen resistente Bakterienstämme zu
@@ -19580,81 +19805,64 @@ die toxikologische Bewertung;
 – die ausgeschiedenen Stoffe zu identifizieren als Voraussetzung für die
 Beurteilung ihrer Auswirkungen auf die Umwelt.
 In bestimmten Fällen, beispielsweise bei Zusatzstoffen, die durch Fermentierung gewonnen werden, könnte es erforderlich sein, diese Studien auf andere Stoffe auszuweiten, die während des Fermentierungsprozesses hinzugefügt werden oder entstehen. Ein Beispiel wäre der Fall, dass eine Toxizität
-vorliegt, die im Verhältnis zu derjenigen des Zusatzstoff-Wirkstoffs (der
-Zusatzstoff-Wirkstoffe) von Belang ist.
+vorliegt, die im Verhältnis zu derjenigen des Zusatzstoff-Wirkstoffs (der Zusatzstoff-Wirkstoffe) von Belang ist.
 4.1.3.2 Pharmakokinetik
 Bei der Planung und Konzipierung der Studien sind die anatomische, physiologische (Alter, Art, Geschlecht) und zootechnische Kategorie sowie ökologische Besonderheiten der Zielpopulation zu berücksichtigen. Gegebenenfalls ist der Einfluss der Darm- oder Magenflora, des enterohepatischen
 Kreislaufs oder der Zökotrophie zu beachten. Untersucht werden muss diejenige Dosis, die für die Anwendung bestimmt ist, sowie – nach Möglichkeit
 und sofern gerechtfertigt – auch ein Vielfaches dieser Dosis. Der Wirkstoff
 (einschliesslich der markierten Substanz) muss dem Futtermittel zugesetzt
 worden sein, es sei denn, es gäbe Gründe, die dagegen sprechen.
-Folgende Studien werden verlangt:
-– metabolisches Gleichgewicht und Kinetik in Plasma/Blut nach Verabreichung einer Einzeldosis zwecks Bewertung der Resorptionsge-
-
 166
 
 Futtermittelbuch-Verordnung
 
 916.307.1
 
-schwindigkeit und der resorbierten Menge, der Verteilung und der Ausscheidung (Urin, Faezes, Kiemen, Galle, Ausatemluft, Milch, Eier);
-–
-–
-
-Ermittlung der Metaboliten mit dem höchsten (> 10 %) Anteil im
-Exkret; Ausnahme: wenn ein Metabolit mit geringerem Anteil (< 10 %)
+Folgende Studien werden verlangt:
+– metabolisches Gleichgewicht und Kinetik in Plasma/Blut nach Verabreichung einer Einzeldosis zwecks Bewertung der Resorptionsgeschwindigkeit und der resorbierten Menge, der Verteilung und der Ausscheidung (Urin, Faezes, Kiemen, Galle, Ausatemluft, Milch, Eier);
+– Ermittlung der Metaboliten mit dem höchsten (> 10 %) Anteil im Exkret; Ausnahme: wenn ein Metabolit mit geringerem Anteil (< 10 %)
 toxikologisch besorgniserregend sein sollte;
-Verteilung des markierten Materials in Geweben und Produkten nach
+– Verteilung des markierten Materials in Geweben und Produkten nach
 Verabreichung einer Einzeldosis an Tiere, die sich bereits in einem
 ausgewogenen Gleichgewicht (Steady state) befinden, das mit dem
 nicht markierten Zusatzstoff erreicht wurde.
-
 Die unter 4.1.3.1 und 4.1.3.2 genannten Studien sind mit Isotopenmarkern
 oder relevanten Alternativverfahren durchzuführen.
 4.1.3.3 Rückstandsversuche
-– Ermittlung derjenigen Rückstände (Muttersubstanz, Metaboliten,
-Abbauprodukte, gebundene Rückstände102), die mehr als 10 % des
-Gesamtrückstands (Ausnahme: wenn ein Metabolit mit geringerem
-Anteil toxikologisch besorgniserregend sein sollte) in den essbaren
-Geweben und Produkten (Milch, Eier) ausmachen, und dies bei metabolischem Gleichgewicht, d.h. nach Verabreichung mehrerer Dosen der
-markierten Substanz; Verhältnis zwischen Markerrückstand und
-Gesamtrückstand;
+– Ermittlung derjenigen Rückstände (Muttersubstanz, Metaboliten, Abbauprodukte, gebundene Rückstände113), die mehr als 10 % des Gesamtrückstands (Ausnahme: wenn ein Metabolit mit geringerem Anteil
+toxikologisch besorgniserregend sein sollte) in den essbaren Geweben
+und Produkten (Milch, Eier) ausmachen, und dies bei metabolischem
+Gleichgewicht, d.h. nach Verabreichung mehrerer Dosen der markierten Substanz; Verhältnis zwischen Markerrückstand und Gesamtrückstand;
 – kinetische Untersuchung der Rückstände in den Geweben (gegebenenfalls auch in Milch und Eiern) während der Depletionszeit nach Erreichung des Steady state und unter Anwendung der höchsten vorgeschlagenen Menge, Erstellung des metabolischen Profils, Bestimmung des
-Zielgewebes103 und des Markerrückstands;
-– Untersuchung der Depletion des Markerrückstands aus den Zielgeweben (auch aus Milch und Eiern, sofern relevant), nachdem der
-Zusatzstoff im Anschluss an seine wiederholte, zur Herbeiführung des
+Zielgewebes114 und des Markerrückstands;
+– Untersuchung der Depletion des Markerrückstands aus den Zielgeweben (auch aus Milch und Eiern, sofern relevant), nachdem der Zusatzstoff im Anschluss an seine wiederholte, zur Herbeiführung des
 Steady state hinreichende Verabreichung unter den vorgeschlagenen
 Anwendungsbedingungen abgesetzt wurde, mit dem Ziel, unter
 Zugrundelegung der festgesetzten MRL eine Wartezeit zu bestimmen;
-
-102
+– die Wartezeit für den Zusatzstoff muss mindestens der Zeit entsprechen, die erforderlich ist, damit die im Zielgewebe festgestellte Konzentration des Markerrückstands unter den MRL-Wert fällt (95 % Konfidenzintervall). Als Mindestanforderung sind je nach Tierart (Grösse,
+genetische Variabilität) mindestens vier Tiere an auseinanderliegenden,
+113
 
 Beim Markerrückstand handelt es sich um einen Rückstand, dessen Konzentration in
 einem bekannten Verhältnis zu der Geschwindigkeit steht, mit der die Konzentration des
 Gesamtrückstands im Zielgewebe zur MRL depletiert.
-103 Das Zielgewebe ist das essbare Gewebe, welches für die Überwachung des Gesamtrückstands im Zieltier ausgewählt wurde.
+114 Das Zielgewebe ist das essbare Gewebe, welches für die Überwachung des Gesamtrückstands im Zieltier ausgewählt wurde.
 
 167
 
 Landwirtschaft
 
-–
-
-4.2
-
 916.307.1
 
-die Wartezeit für den Zusatzstoff muss mindestens der Zeit entsprechen, die erforderlich ist, damit die im Zielgewebe festgestellte Konzentration des Markerrückstands unter den MRL-Wert fällt (95 % Konfidenzintervall). Als Mindestanforderung sind je nach Tierart (Grösse,
-genetische Variabilität) mindestens vier Tiere an auseinanderliegenden,
-in Bezug auf die Depletionsphase des Wirkstoffs und seiner Metaboliten gewählten Zeitpunkten zu betrachten104.
+in Bezug auf die Depletionsphase des Wirkstoffs und seiner Metaboliten gewählten Zeitpunkten zu betrachten115.
+4.2
 
 Untersuchungen an Labortieren
 Diese Untersuchungen sind mit dem Wirkstoff durchzuführen unter Anwendung international anerkannter Standardtestmethoden entsprechend den
 OECD-Leitlinien und unter Einhaltung der Grundsätze der Guten Laborpraxis (GLP). Es können zusätzliche Studien über bestimmte von der Zieltierart
 produzierte Metaboliten erforderlich sein, falls diese nicht in nennenswerter
 Menge von der Labortierart gebildet werden. Bei der Entscheidung über die
-Durchführung weiterer Studien sind gegebenenfalls auch vorliegende
-Humandaten in Betracht zu ziehen.
+Durchführung weiterer Studien sind gegebenenfalls auch vorliegende Humandaten in Betracht zu ziehen.
 
 4.2.1
 
@@ -19666,14 +19874,20 @@ bestimmen, in der Regel reicht eine näherungsweise Bestimmung der niedrigsten l
 Tiere zu verringern, sollte die Höchstdosis 2000 mg/kg KG nicht übersteigen
 und es werden alternative Verfahren (Limit-Test, Fixdosisverfahren, Verfahren der akuten Toxizitätsklassen) empfohlen.
 Risiken für die Arbeitnehmer sind in einer Untersuchungsreihe mit dem
-Erzeugnis (Wirkstoff plus Trägermaterial in der Form, die in Verkehr
-gebracht werden soll) zu bewerten. Es müssen Studien zur Hautreizung
-durchgeführt werden sowie, im Fall positiver Ergebnisse, zur Reizung der
+Erzeugnis (Wirkstoff plus Trägermaterial in der Form, die in Verkehr gebracht werden soll) zu bewerten. Es müssen Studien zur Hautreizung durchgeführt werden sowie, im Fall positiver Ergebnisse, zur Reizung der
 Schleimhäute (z.B. am Auge). Zu bewerten ist ferner das allergene Potenzial/die Fähigkeit zur Hautsensibilisierung. Ist das Produkt geeignet, einen
-atembaren Staub oder Nebel zu bilden, sind Untersuchungen zur akuten
-Inhalationstoxizität durchzuführen.
+atembaren Staub oder Nebel zu bilden, sind Untersuchungen zur akuten Inhalationstoxizität durchzuführen.
 
-104
+4.2.2
+
+Untersuchungen zur Genotoxizität einschliesslich Mutagenität
+Um Wirkstoffe und gegebenenfalls ihre Metaboliten und Abbauprodukte zu
+identifizieren, die mutagene und genotoxische Eigenschaften aufweisen,
+muss eine ausgewählte Kombination von mindestens drei verschiedenen
+Genotoxizitätstests durchgeführt werden. Die Testbatterie sollte in der Regel
+Tests an prokaryotischen und eukaryotischen Systemen umfassen einschliesslich In-vitro- und In-vivo-Testsystemen von Säugern. Gegebenen-
+
+115
 
 168
 
@@ -19690,16 +19904,9 @@ Leistung in einem späten Laktationsstadium);
 
 Futtermittelbuch-Verordnung
 
-4.2.2
-
 916.307.1
 
-Untersuchungen zur Genotoxizität einschliesslich Mutagenität
-Um Wirkstoffe und gegebenenfalls ihre Metaboliten und Abbauprodukte zu
-identifizieren, die mutagene und genotoxische Eigenschaften aufweisen,
-muss eine ausgewählte Kombination von mindestens drei verschiedenen
-Genotoxizitätstests durchgeführt werden. Die Testbatterie sollte in der Regel
-Tests an prokaryotischen und eukaryotischen Systemen umfassen einschliesslich In-vitro- und In-vivo-Testsystemen von Säugern. Gegebenenfalls sind die Tests ohne und mit metabolischer Aktivierung durch Säugerpräparat durchzuführen.
+falls sind die Tests ohne und mit metabolischer Aktivierung durch Säugerpräparat durchzuführen.
 Die Auswahl der Tests ist unter dem Gesichtspunkt ihrer Zuverlässigkeit bei
 der Bewertung genotoxischer Wirkungen auf unterschiedliche genetische
 Endpunkte an Genen, Chromosomen und Genom zu begründen. Je nach
@@ -19707,7 +19914,6 @@ Testergebnis und unter Berücksichtigung des gesamten Toxizitätsprofils des
 Stoffs sowie seiner vorgesehenen Verwendung sind Zusatzuntersuchungen
 unter Umständen angezeigt. Die Tests sind nach anerkannten validierten
 Verfahren durchzuführen. Handelt es sich bei dem Zielgewebe um Knochenmark, so ist im Fall eines negativen Ergebnisses der Nachweis erforderlich, dass die Zellen tatsächlich der Prüfsubstanz ausgesetzt worden sind.
-
 4.2.3
 
 Studien zur subchronischen oralen Toxizität (90 Tage)
@@ -19715,8 +19921,7 @@ Die Versuchsdauer beträgt mindestens 90 Tage. Für Zusatzstoffe, die zur
 Anwendung bei Lebensmittel liefernden Tierarten bestimmt sind, sind die
 Studien an zwei Tierarten durchzuführen, von denen die eine Art kein Nager
 sein darf, aber die Zieltierart sein kann. Für Zusatzstoffe zur Anwendung bei
-Tieren, die nicht für den menschlichen Verzehr bestimmt sind, reichen
-Untersuchungen an der Zieltierart aus. Hierbei muss der Wirkstoff den Versuchstieren und einer Kontrollgruppe in mindestens drei Dosen oral verabreicht werden, so dass eine Dosis/Wirkungs-Beziehung ermittelt werden
+Tieren, die nicht für den menschlichen Verzehr bestimmt sind, reichen Untersuchungen an der Zieltierart aus. Hierbei muss der Wirkstoff den Versuchstieren und einer Kontrollgruppe in mindestens drei Dosen oral verabreicht werden, so dass eine Dosis/Wirkungs-Beziehung ermittelt werden
 kann.
 Normalerweise sollte die höchste Dosis schädliche Wirkungen zur Folge
 haben. Bei der niedrigsten Dosis dürfen keine Anzeichen von Toxizität auftreten.
@@ -19727,19 +19932,12 @@ Studien zur chronischen oralen Toxizität (einschliesslich Kanzerogenitätsstudi
 An mindestens einer Nagerart ist eine Studie zur chronischen Toxizität
 durchzuführen, die auch eine Kanzerogenitätsprüfung beinhalten kann.
 Kanzerogenitätsstudien erübrigen sich, wenn der Wirkstoff und seine Metaboliten:
-– in einer geeigneten Batterie von Genotoxizitätstests stets negative
-Ergebnisse liefern;
+– in einer geeigneten Batterie von Genotoxizitätstests stets negative Ergebnisse liefern;
 – nicht strukturell mit bekannten Karzinogenen verwandt sind; und
 – in den Untersuchungen zur chronischen Toxizität keinerlei Wirkung
 aufweisen, die Hinweise auf potenzielle (Prä-)Neoplasien liefern.
 
-169
-
-Landwirtschaft
-
 4.2.5
-
-916.307.1
 
 Studien zur Reproduktionstoxizität einschliesslich Teratogenität
 
@@ -19747,11 +19945,21 @@ Studien zur Reproduktionstoxizität einschliesslich Teratogenität
 – Es sind Studien zur Reproduktionsfunktion durchzuführen, die sich
 über mindestens zwei Generationen von Nachkommen (F1, F2) erstrecken; sie können mit einer Teratogenitätsstudie kombiniert werden. Der
 zu prüfende Stoff ist den männlichen und weiblichen Versuchstieren zu
+
+169
+
+Landwirtschaft
+
+–
+
+916.307.1
+
 einem angemessenen Zeitpunkt vor der Paarung zu verabreichen. Die
 Verabreichung ist bis zur Entwöhnung der F2-Generation fortzusetzen.
-– Fruchtbarkeit, Trächtigkeit, Geburt, Verhalten des Muttertiers, Säugen,
+Fruchtbarkeit, Trächtigkeit, Geburt, Verhalten des Muttertiers, Säugen,
 Wachstum und Entwicklung der F1-Generation von der Befruchtung
 bis zur Reife sowie die Entwicklung der F2-Generation bis zur Entwöhnung sind sorgfältig zu beobachten und zu dokumentieren.
+
 4.2.5.2 Teratogenitätsstudie
 Gegenstand der Teratogenitätsstudie ist die Embryo- und Fötotoxizität. Sie
 ist an mindestens zwei Tierarten durchzuführen.
@@ -19761,10 +19969,9 @@ Studien zu Metabolismus und Ausscheidung
 Es müssen Studien zur Resorption, zur Verteilung in Körperflüssigkeiten
 und -gewebe sowie zu den Ausscheidungswegen durchgeführt werden. Eine
 Metabolismusstudie, die auch das metabolische Gleichgewicht und die Identifizierung der wichtigsten Metaboliten in Urin und Faezes behandelt, ist an
-Tieren beiderlei Geschlechts und an denselben Stämmen wie den für die
-Toxizitätsuntersuchungen verwendeten durchzuführen. Eine Einzeldosis des
-markierten Moleküls (siehe 4.1.3) ist zu verabreichen, nachdem durch
-Anwendung der nicht markierten Verbindung in einer Dosis, die der höchsten für die Zieltierart vorgeschlagenen Menge entspricht, ein ausgewogenes
+Tieren beiderlei Geschlechts und an denselben Stämmen wie den für die Toxizitätsuntersuchungen verwendeten durchzuführen. Eine Einzeldosis des
+markierten Moleküls (siehe 4.1.3) ist zu verabreichen, nachdem durch Anwendung der nicht markierten Verbindung in einer Dosis, die der höchsten
+für die Zieltierart vorgeschlagenen Menge entspricht, ein ausgewogenes
 Gleichgewicht (Steady state) erreicht wurde.
 
 4.2.7
@@ -19786,6 +19993,12 @@ Bestimmung des No-Observed-Effect-Level (NOEL)
 Bei der Ermittlung eines NOEL, ausgedrückt als mg/kg Körpergewicht pro
 Tag, sind sämtliche oben genannten Ergebnisse und die relevanten veröffentlichten Daten (einschliesslich etwa geeigneter Informationen über die
 Effekte des Wirkstoffs beim Menschen) sowie gegebenenfalls Informationen
+über eng verwandte chemische Strukturen zu berücksichtigen. Es ist der
+niedrigste NOEL zu wählen.
+Allerdings sollte der zur ADI-Berechnung heranzuziehende NOEL-Wert
+unter Zugrundelegung der toxikologischen bzw. pharmakologischen Wirkungen gewählt werden. Für einige Zusatzstoffe, beispielsweise antibakterielle Substanzen, kann die ADI besser anhand der Wirkungen auf die
+menschliche Darmflora festgelegt werden. Da international anerkannte und
+validierte Verfahren zur Beschreibung der Darmflora nicht vorliegen, dürfte
 
 170
 
@@ -19793,12 +20006,6 @@ Futtermittelbuch-Verordnung
 
 916.307.1
 
-über eng verwandte chemische Strukturen zu berücksichtigen. Es ist der
-niedrigste NOEL zu wählen.
-Allerdings sollte der zur ADI-Berechnung heranzuziehende NOEL-Wert
-unter Zugrundelegung der toxikologischen bzw. pharmakologischen Wirkungen gewählt werden. Für einige Zusatzstoffe, beispielsweise antibakterielle Substanzen, kann die ADI besser anhand der Wirkungen auf die
-menschliche Darmflora festgelegt werden. Da international anerkannte und
-validierte Verfahren zur Beschreibung der Darmflora nicht vorliegen, dürfte
 eine Beschreibung der Wirkungen auf ausgewählte und empfindliche Bakterienstämme des menschlichen Darms angemessener sein.
 4.3
 
@@ -19814,8 +20021,7 @@ und mit einem mittleren menschlichen Körpergewicht (KG) von 60 kg multipliziert
 toxikologischer oder pharmakologischer Ergebnisse gewählt werden. In einigen Fällen ist möglicherweise eine ADI relevanter, die auf den mikrobiologischen Eigenschaften des Zusatzstoffes beruht. Die Entscheidung hängt
 davon ab, welche Eigenschaft unter dem Gesichtspunkt der gesundheitlichen
 Gefährdung des Verbrauchers eher relevant ist.
-Bei der Wahl des Sicherheitsfaktors für die Festlegung der ADI eines
-bestimmten Zusatzstoffs sind folgende Punkte zu beachten:
+Bei der Wahl des Sicherheitsfaktors für die Festlegung der ADI eines bestimmten Zusatzstoffs sind folgende Punkte zu beachten:
 – die Art der biologischen Wirkung, anhand deren der NOEL bestimmt
 wurde;
 – die Bedeutung dieser Wirkung für den Menschen und die Reversibilität
@@ -19823,27 +20029,24 @@ der Wirkung;
 – Umfang und Qualität des für die NOEL-Bestimmung herangezogenen
 Datenmaterials;
 – etwa bekannte Wirkungen der Rückstandsbestandteile.
-Es ist üblich, bei der ADI-Berechnung einen Sicherheitsfaktor von mindestens 100 anzuwenden (einen Faktor von 10 zur Berücksichtigung potenzieller Interspezies-Schwankungen und einen weiteren Faktor von 10 zur
-Berücksichtigung möglicher individueller Unterschiede bei der Reaktion des
+Es ist üblich, bei der ADI-Berechnung einen Sicherheitsfaktor von mindestens 100 anzuwenden (einen Faktor von 10 zur Berücksichtigung potenzieller Interspezies-Schwankungen und einen weiteren Faktor von 10 zur Berücksichtigung möglicher individueller Unterschiede bei der Reaktion des
 Menschen). Liegen Humandaten zum Wirkstoff vor, so kann unter Umständen auch ein niedrigerer Sicherheitsfaktor akzeptiert werden.
 
 4.3.2
 
 Vorschlag für Höchstmengen für Rückstände (MRL) des Zusatzstoffs
 Bei der MRL-Berechnung geht man davon aus, dass die Aufnahme von
-essbaren Geweben, Milch- und Eiprodukten die einzige Quelle einer poten-
-
+essbaren Geweben, Milch- und Eiprodukten die einzige Quelle einer potenziellen Exposition des Menschen ist. Ist dies nicht der Fall, so sind die übrigen Quellen zu berücksichtigen.
+Einige dieser Stoffe werden bereits als Futtermittelzusatzstoffe und zu
+anderen Zwecken verwendet. In diesen Fällen ist zu erwarten, dass die gleichen MRL berechnet werden. Es kann auch der Fall eintreten, dass aufgrund
+streng wissenschaftlicher Überlegungen für die diversen Verwendungszwecke unterschiedliche MRL berechnet werden, und zwar dann, wenn
+Aufnahmeweg, Menge, Anwendungshäufigkeit und -dauer sich so von denjenigen bei der Verwendung als Futtermittelzusatzstoff unterscheiden, dass
 171
 
 Landwirtschaft
 
 916.307.1
 
-ziellen Exposition des Menschen ist. Ist dies nicht der Fall, so sind die übrigen Quellen zu berücksichtigen.
-Einige dieser Stoffe werden bereits als Futtermittelzusatzstoffe und zu
-anderen Zwecken verwendet. In diesen Fällen ist zu erwarten, dass die gleichen MRL berechnet werden. Es kann auch der Fall eintreten, dass aufgrund
-streng wissenschaftlicher Überlegungen für die diversen Verwendungszwecke unterschiedliche MRL berechnet werden, und zwar dann, wenn
-Aufnahmeweg, Menge, Anwendungshäufigkeit und -dauer sich so von denjenigen bei der Verwendung als Futtermittelzusatzstoff unterscheiden, dass
 es Hinweise darauf gibt, dass die Kinetik und/oder der Metabolismus unterschiedliche Rückstandsprofile zur Folge hat. Es wird davon ausgegangen,
 dass in solchen Fällen die niedrigste MRL Anwendung findet.
 Zur Festlegung einer MRL muss der chemische Charakter des von dem
@@ -19892,27 +20095,27 @@ Muskel und Haut im natürlichen Verhältnis.
 ** Beim Schwein: 50 g Fett und Haut im natürlichen Verhältnis.
 *** Fett und Haut im natürlichen Verhältnis.
 
-172
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 Die einzelnen MRL für verschiedene Gewebe sollen die Depletionskinetik
 der Rückstände in den betreffenden Geweben bei der für die Verwendung
 vorgesehenen Tierart widerspiegeln. Erforderlich ist ein Analyseverfahren,
 dessen Quantifizierungsgrenze unter der MRL liegt (siehe Kap. II
 Ziff. 2.5.3).
 Besteht die Möglichkeit, dass ein Stoff Rückstände in Geweben und Erzeugnissen bildet, so ist die MRL dergestalt vorzuschlagen, dass die Gesamtmenge des täglich aufgenommenen toxikologisch (oder mikrobiologisch)
-signifikanten Rückstands105 unter der ADI liegen sollte (siehe obige Tabelle).
+
+172
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
+signifikanten Rückstands116 unter der ADI liegen sollte (siehe obige Tabelle).
 Die MRL sollte erst nach Betrachtung und Einbeziehung sämtlicher sonstiger potenzieller Quellen einer Exposition des Verbrauchers gegenüber
 Rückstandsbestandteilen festgesetzt werden.
 Bei bestimmten Zusatzstoffen könnten in Milch, Eiern oder Fleisch Rückstände auftreten, die unterhalb der MRL liegen, aber mit der für bestimmte
 Verfahren der Lebensmittelherstellung erforderlichen Lebensmittelqualität
 unvereinbar sind, so z.B. bei der für die Käseherstellung verwendeten Milch.
 Es kann angezeigt sein, für solche Zusatzstoffe zusätzlich zur MRL einen
-«maximalen mit der Lebensmittelherstellung vereinbaren Rückstand» in
-Erwägung zu ziehen.
+«maximalen mit der Lebensmittelherstellung vereinbaren Rückstand» in Erwägung zu ziehen.
 Unter bestimmten Umständen ist eine MRL nicht erforderlich, beispielsweise:
 – wenn die Rückstände nicht bioverfügbar sind und keine schädlichen
 Wirkungen auf den menschlichen Darm und seine Mikroflora haben;
@@ -19921,44 +20124,41 @@ Wirkungen auf den menschlichen Darm und seine Mikroflora haben;
 «nicht angegeben» wird;
 – wenn die Verwendung auf Futtermittel für Heimtiere beschränkt ist;
 – wenn ein Stoff auch als Lebensmittelzusatzstoff zugelassen ist, wird in
-der Regel eine MRL nicht verlangt, sofern es sich bei dem Markerrückstand im Wesentlichen um die Muttersubstanz handelt und diese nur
-einen unbedeutenden Bruchteil der ADI des Lebensmittelzusatzstoffs
+der Regel eine MRL nicht verlangt, sofern es sich bei dem Markerrückstand im Wesentlichen um die Muttersubstanz handelt und diese nur einen unbedeutenden Bruchteil der ADI des Lebensmittelzusatzstoffs
 ausmacht.
 4.3.3
 
 Vorschlag für die Wartezeit
 Die Wartezeit wird nach Massgabe der MRL festgesetzt. Hierbei handelt es
-sich um den Zeitraum nach dem Absetzen der vorgeschlagenen Formulie-
-
-105
-
-173
-
-Vorschlag für die Berechnung: (500 g Fleisch [bestehend aus 300 g Muskel, 100 g Leber,
-50 g Niere, 50 g Fett] oder 500 g Geflügel [bestehend aus 300 g Muskel, 100 g Leber,
-10 g Niere, 90 g Fett] oder 300 g Fisch) + 1500 g Milch + 100 g Ei.
-
-Landwirtschaft
-
-916.307.1
-
-rung des Zusatzstoffs, welcher erforderlich ist, damit die Rückstandsmengen
+sich um den Zeitraum nach dem Absetzen der vorgeschlagenen Formulierung des Zusatzstoffs, welcher erforderlich ist, damit die Rückstandsmengen
 bis unter die MRL sinken können (95 % Konfidenzintervall).
 Zur Bestimmung einer Wartezeit kann ein bestimmtes essbares Gewebe als
-Surrogat für andere verwendet werden; es wird häufig als Zielgewebe
-bezeichnet.
+Surrogat für andere verwendet werden; es wird häufig als Zielgewebe bezeichnet.
+
 4.4
 
 Bewertung der Sicherheit der Arbeitnehmer
 Eine Exposition von Arbeitnehmern kann hauptsächlich inhalativ oder
 topisch bei der Herstellung, Handhabung oder Anwendung des Zusatzstoffs
 erfolgen; so sind landwirtschaftliche Arbeitskräfte beispielsweise bei der
+
+116
+
+Vorschlag für die Berechnung: (500 g Fleisch [bestehend aus 300 g Muskel, 100 g Leber,
+50 g Niere, 50 g Fett] oder 500 g Geflügel [bestehend aus 300 g Muskel, 100 g Leber,
+10 g Niere, 90 g Fett] oder 300 g Fisch) + 1500 g Milch + 100 g Ei.
+
+173
+
+Landwirtschaft
+
+916.307.1
+
 Handhabung oder Mischung des Zusatzstoffs exponiert. Es sollten zusätzliche Informationen über die Art und Weise der Handhabung geliefert werden. Eine Bewertung des für die Arbeitnehmer bestehenden Risikos ist beizufügen.
 Erfahrungen im Herstellungsbetrieb sind häufig eine wichtige Informationsquelle für die Beurteilung des für die Arbeitnehmer bestehenden Risikos
 aufgrund der inhalativen oder topischen Exposition gegenüber dem Zusatzstoff. Besondere Beachtung verdienen Zusatzstoffe bzw. mit Zusatzstoffen
 behandelte Futtermittel und/oder tierische Ausscheidungen, die in getrockneter Pulverform vorliegen bzw. eine solche Form annehmen können, sowie
 Zusatzstoffe mit möglichem allergenem Potenzial.
-
 4.4.1
 
 Toxikologische Risikobewertung im Hinblick auf die Sicherheit der Arbeitnehmer
@@ -19969,42 +20169,34 @@ Nachweis Inhalationsstudien an Labortieren, veröffentlichte epidemiologische
 Daten und/oder die im eigenen Betrieb des Antragstellers gewonnenen Daten
 und/oder Tests auf Reizung und Sensibilisierung des Atmungssystems.
 4.4.1.2 Wirkungen auf Augen und Haut
-Sofern verfügbar, sind direkte Nachweise darüber vorzulegen, dass in
-bekannten Situationen beim Menschen keine Reizung und/oder Sensibilisierung hervorgerufen wird. In Ergänzung hierzu sind Ergebnisse validierter
+Sofern verfügbar, sind direkte Nachweise darüber vorzulegen, dass in bekannten Situationen beim Menschen keine Reizung und/oder Sensibilisierung hervorgerufen wird. In Ergänzung hierzu sind Ergebnisse validierter
 Tierversuche auf Haut- und Augenreizung sowie auf Sensibilisierungspotenzial einzureichen.
 4.4.1.3 Systemische Toxizität
 Die zur Erfüllung der Sicherheitsanforderungen gewonnenen Toxizitätsdaten
 (auch zur Toxizität bei wiederholter Verabreichung, Mutagenität, Kanzerogenität und zu Reproduktionsuntersuchungen) sind heranzuziehen, um andere Aspekte der Arbeitnehmersicherheit zu bewerten. Dabei ist daran zu erinnern, dass die Kontamination der Haut und/oder das Einatmen des
 Zusatzstoffs die häufigsten Expositionswege sind.
-174
-
-Futtermittelbuch-Verordnung
-
 4.4.2
-
-916.307.1
 
 Expositionsbewertung
 Es sind Informationen darüber vorzulegen, auf welche Weise die Anwendung des Zusatzstoffs zur Exposition führen kann — durch Einatmen, über
 die Haut oder durch orale Aufnahme. Diese Angaben schliessen eine quantitative Bewertung ein, sofern eine solche vorliegt, beispielsweise zu der typischen Konzentration in der Luft, zur Hautkontamination oder zur oralen
 Aufnahme. Liegen keine quantitativen Angaben vor, so sind ausreichende
-Informationen zu liefern, damit eine angemessene Expositionsbewertung
-erfolgen kann.
+Informationen zu liefern, damit eine angemessene Expositionsbewertung erfolgen kann.
+
+174
+
+Futtermittelbuch-Verordnung
 
 4.4.3
+
+916.307.1
 
 Massnahmen zur Expositionsbegrenzung
 Anhand der Informationen, die die Toxizitäts- und Expositionsbewertung
 geliefert hat, ist eine Schlussfolgerung bezüglich der gesundheitlichen Risiken (systemische Toxizität, Reizung oder Sensibilisierung) zu ziehen, die bei
-Anwendung von Massnahmen zur Expositionsbegrenzung, die unter den
-gegebenen Umständen vernünftig sind, für die Anwender bestehen. Ist das
-Risiko nicht akzeptabel, so sind Schutzmassnahmen zur Eindämmung oder
-Beseitigung der Exposition zu treffen. Eine Neuformulierung des Produkts
-oder eine Änderung der Verfahren zur Herstellung, Anwendung und/oder
-Entsorgung des Zusatzstoffs sind die bevorzugten Lösungen. Der Einsatz
-persönlicher Schutzausrüstungen sollte nur als letzter Ausweg in Betracht
-gezogen werden, und zwar zum Schutz vor etwaigen Restrisiken, die nach
-Einführung von Schutzmassnahmen verbleiben.
+Anwendung von Massnahmen zur Expositionsbegrenzung, die unter den gegebenen Umständen vernünftig sind, für die Anwender bestehen. Ist das Risiko nicht akzeptabel, so sind Schutzmassnahmen zur Eindämmung oder Beseitigung der Exposition zu treffen. Eine Neuformulierung des Produkts oder
+eine Änderung der Verfahren zur Herstellung, Anwendung und/oder Entsorgung des Zusatzstoffs sind die bevorzugten Lösungen. Der Einsatz persönlicher Schutzausrüstungen sollte nur als letzter Ausweg in Betracht gezogen
+werden, und zwar zum Schutz vor etwaigen Restrisiken, die nach Einführung von Schutzmassnahmen verbleiben.
 
 4.5
 
@@ -20013,10 +20205,8 @@ Es ist wichtig, die Auswirkungen von Futtermittelzusatzstoffen auf die
 Umwelt zu betrachten, da diese typischerweise über einen langen Zeitraum
 hinweg verabreicht werden (sogar lebenslang), da grosse Gruppen von Tieren betroffen sein können und da zahlreiche Zusatzstoffe schlecht resorbiert
 und somit nahezu unverändert ausgeschieden werden. Dennoch besteht in
-bestimmten Fällen nur ein geringerer Bedarf an einer Bewertung der
-Umweltverträglichkeit. Es ist nicht angezeigt, im Rahmen dieser allgemeinen Leitlinien strenge Regeln aufzustellen. Bei der Bestimmung der Auswirkungen von Futtermittelzusatzstoffen auf die Umwelt sollte schrittweise
-vorgegangen werden (siehe Entscheidungsbaum), wobei in der ersten Phase
-diejenigen Zusatzstoffe, die keiner weiteren Prüfung bedürfen, eindeutig
+bestimmten Fällen nur ein geringerer Bedarf an einer Bewertung der Umweltverträglichkeit. Es ist nicht angezeigt, im Rahmen dieser allgemeinen
+Leitlinien strenge Regeln aufzustellen. Bei der Bestimmung der Auswirkungen von Futtermittelzusatzstoffen auf die Umwelt sollte schrittweise vorgegangen werden (siehe Entscheidungsbaum), wobei in der ersten Phase diejenigen Zusatzstoffe, die keiner weiteren Prüfung bedürfen, eindeutig
 identifizierbar sind. Für die übrigen Zusatzstoffe ist eine zweite Phase von
 Studien erforderlich (Phase II A) zwecks Gewinnung zusätzlicher Informationen, auf deren Grundlage sich weitere Studien (Phase II B) als notwendig
 erweisen können.
@@ -20033,22 +20223,10 @@ andere Zwecke erhoben wurden.
 
 Landwirtschaft
 
-176
-
-916.307.1
-
-Futtermittelbuch-Verordnung
-
 Umweltrisiko durch Futtermittel-Zusatzstoffe
 Entscheidungsbaum für Phase I
 
-177
-
-916.307.1
-
-Landwirtschaft
-
-178
+176
 
 916.307.1
 
@@ -20071,8 +20249,7 @@ schlimmsten Fall so niedrig ist, dass kein Anlass zur Besorgnis besteht.
 Die im schlimmsten Fall zu erwartende Umweltkonzentration im Boden
 entsteht wahrscheinlich dadurch, dass der während der maximalen Ausscheidung der Hauptrückstandsbestandteile (des Zusatzstoffs oder seiner
 wichtigsten Metaboliten) anfallende Mist auf dem Acker ausgestreut wird.
-Die PEC ist für jeden Hauptbestandteil des Rückstands im Dung und für
-jedes relevante Medium zu bewerten. Für den Boden kann dann auf weitere
+Die PEC ist für jeden Hauptbestandteil des Rückstands im Dung und für jedes relevante Medium zu bewerten. Für den Boden kann dann auf weitere
 Untersuchungen verzichtet werden, wenn die PEC für die summierten wichtigsten Rückstandsbestandteile im Mist nicht grösser ist als 100 μg/kg oder
 wenn die wichtigsten Rückstandsbestandteile im Mist problemlos zu natürlichen Stoffen oder zu Konzentrationen unter 100 μg/kg abgebaut werden
 (Abbauzeit DT 50 < 30 Tage) (sofern die entsprechenden Daten vorliegen)
@@ -20083,19 +20260,15 @@ den Zusatzstoff und seine Metaboliten enthalten, in Gewässer gelangen oder
 dass in den Exkrementen oder im Boden enthaltene Stoffe in das Grundwasser sickern. Wird die PEC für die Kontamination von Gewässern zuverlässig
 auf unter 0,1 μg pro Liter geschätzt, so ist eine Phase-II-A-Bewertung der
 Umweltauswirkungen des Zusatzstoffs auf Wasser nicht erforderlich.
-Kann der Antragsteller nicht nachweisen, dass der vorgeschlagene Zusatzstoff in eine dieser Ausnahmekategorien fällt, oder wird der Zusatzstoff
-unmittelbar in die Umwelt freigesetzt (z.B. Aquakultur), so ist in der Regel
-eine Phase-II-Bewertung erforderlich.
+Kann der Antragsteller nicht nachweisen, dass der vorgeschlagene Zusatzstoff in eine dieser Ausnahmekategorien fällt, oder wird der Zusatzstoff unmittelbar in die Umwelt freigesetzt (z.B. Aquakultur), so ist in der Regel eine Phase-II-Bewertung erforderlich.
 4.5.2
 
 Phase-II-Bewertung
 Phase-II-Bewertung in zwei Abschnitten – Phase II A und Phase II B
 Das Bioakkumulationspotenzial des Zusatzstoffs und/oder seiner wichtigsten
-Metaboliten sowie der Einfluss dieses Potenzials auf den vorausgesagten
-Sicherheitsabstand sind zu bewerten. Es wird von einer potenziell nicht signifikanten Bioakkumulation ausgegangen, wenn z.B. Kow (Verteilungskoeffizient) < 3 ist. Kann ein entsprechender Sicherheitsabstand nicht festgelegt
+Metaboliten sowie der Einfluss dieses Potenzials auf den vorausgesagten Sicherheitsabstand sind zu bewerten. Es wird von einer potenziell nicht signifikanten Bioakkumulation ausgegangen, wenn z.B. Kow (Verteilungskoeffizient) < 3 ist. Kann ein entsprechender Sicherheitsabstand nicht festgelegt
 werden, so sind geeignete Phase-II-Bstudien erforderlich.
-
-179
+177
 
 Landwirtschaft
 
@@ -20105,8 +20278,7 @@ Landwirtschaft
 Zweck der Phase-II-A-Bewertung ist die Ermittlung des Umweltrisikos
 durch:
 – verfeinerte Berechnung der PEC;
-– Bestimmung des Verhältnisses zwischen Exposition, Menge des
-Zusatzstoffs und/oder seiner wichtigsten Metaboliten und kurzfristigen
+– Bestimmung des Verhältnisses zwischen Exposition, Menge des Zusatzstoffs und/oder seiner wichtigsten Metaboliten und kurzfristigen
 schädlichen Wirkungen bei relevanten Surrogat-Tier bzw. -Pflanzenarten für die betrachteten Umweltmedien;
 – Bestimmung des PNEC-Wertes anhand dieser Ergebnisse (PNEC:
 Konzentration, bei der keine Wirkung zu erwarten ist).
@@ -20124,19 +20296,16 @@ am Boden und die Persistenz von Rückständen im Boden (DT50
 und DT90); bei Aquakultur: im Sediment;
 – sonstige Faktoren wie Photolyse, Hydrolyse, Verdampfung, Abbau
 im Boden- oder Wassersedimentsystem; Verdünnung beim Pflügen usw.
-Für die Zwecke der Risikobewertung in Phase II A ist für jedes
-Umweltmedium der höchste auf diese Weise errechnete PEC-Wert zu
-verwenden.
+Für die Zwecke der Risikobewertung in Phase II A ist für jedes Umweltmedium der höchste auf diese Weise errechnete PEC-Wert zu verwenden.
 Ist im Steady state mit einer hohen Persistenz im Boden (DT90 > 1 Jahr)
 bei Konzentrationen über 10 g/kg Boden zu rechnen, so kann sich eine
 Phase-II-B-Bewertung als notwendig erweisen.
-b. Als nächstes sind diejenigen Mengen zu bestimmen, die bei unterschiedlichem trophischem Niveau ernste kurzfristige schädliche Wirkungen in den betrachteten Umweltmedien (Boden, Wasser) hervorrufen. Dabei sind die Leitlinien der OECD106 oder Leitlinien mit
+b. Als nächstes sind diejenigen Mengen zu bestimmen, die bei unterschiedlichem trophischem Niveau ernste kurzfristige schädliche Wirkungen in den betrachteten Umweltmedien (Boden, Wasser) hervorrufen. Dabei sind die Leitlinien der OECD117 oder Leitlinien mit
 vergleichbarem Status zu befolgen. Geeignete Tests für den Boden
-sind: Regenwurmtest (50 % Letale Konzentration, LC50-Wert), Phytotoxizität (50 % Wirkkonzentration, EC50-Wert) in Bodenpflanzen, Wirkungen auf Mikroorganismen im Boden (z.B.: EC50 für Effekte auf
-Methanbildung und Stickstofffixierung). Für die aquatische Umwelt:
-106
+sind: Regenwurmtest (50 % Letale Konzentration, LC50-Wert), Phytotoxizität (50 % Wirkkonzentration, EC50-Wert) in Bodenpflanzen, Wirkungen auf Mikroorganismen im Boden (z.B.: EC50 für Effekte auf Methanbildung und Stickstofffixierung). Für die aquatische Umwelt:
+117
 
-180
+178
 
 OECD Guidelines for Testing of Chemicals
 
@@ -20162,18 +20331,15 @@ bei höheren Verhältniszahlen Phase-II-B-Tests erforderlich.
 
 4.5.2.2 Phase II B (eingehendere toxikologische Studien)
 Bleiben bei einem Zusatzstoff nach der Phase-II-A-Bewertung Zweifel
-hinsichtlich seiner Umweltauswirkungen bestehen, so sind eingehendere
-Untersuchungen der Effekte auf die biologischen Spezies in dem Umweltmedium erforderlich, in dem die Phase-II-A-Studien mögliche Probleme
-erkennen liessen. In diesem Fall müssen weitere Tests durchgeführt werden,
-um die chronischen und spezifischeren Wirkungen auf entsprechende Tier-,
+hinsichtlich seiner Umweltauswirkungen bestehen, so sind eingehendere Untersuchungen der Effekte auf die biologischen Spezies in dem Umweltmedium erforderlich, in dem die Phase-II-A-Studien mögliche Probleme erkennen liessen. In diesem Fall müssen weitere Tests durchgeführt werden, um
+die chronischen und spezifischeren Wirkungen auf entsprechende Tier-,
 Pflanzen und Mikrobenarten zu bestimmen. Möglicherweise wurde bei der
 Phase-II-A-Bewertung der PEC-Wert zu hoch angesetzt. Um dies zu beweisen, können Messungen der Umweltkonzentrationen und der Persistenz des
 Zusatzstoffs und/oder seiner wichtigsten Metaboliten unter Feldbedingungen
 erforderlich sein.
 Geeignete zusätzliche Ökotoxizitätstests sind in einer Reihe von Veröffentlichungen beschrieben, unter anderem in den OECD-Leitlinien. Es kann sich
 als notwendig erweisen, drei Kategorien von Umweltspezies zu betrachten:
-Tiere, Pflanzen und Mikroorganismen. Die Tests sind sorgfältig auszuwählen, um sicherzustellen, dass sie sich für die Bedingungen eignen, unter
-denen der Zusatzstoff und/oder seine Metaboliten in die Umwelt freigesetzt
+Tiere, Pflanzen und Mikroorganismen. Die Tests sind sorgfältig auszuwählen, um sicherzustellen, dass sie sich für die Bedingungen eignen, unter denen der Zusatzstoff und/oder seine Metaboliten in die Umwelt freigesetzt
 bzw. dort verbreitet werden.
 Die Bewertung der Auswirkungen auf den Boden kann Folgendes umfassen:
 – eine Untersuchung der subletalen Wirkung auf Regenwürmer, weitere
@@ -20181,7 +20347,7 @@ Studien zur Auswirkung auf die Bodenmikroflora, Phytotoxizitätstests
 an einem Spektrum ökonomisch wichtiger Pflanzenarten, Untersuchungen an Wirbellosen des Grünlands, wie Insekten, und an Wildvögeln;
 – NB: Eine gesonderte Untersuchung der Säugertoxizität kann sich erübrigen, da dieser Aspekt schon im Rahmen der diesbezüglichen Untersuchungen zur ADI-Bestimmung betrachtet worden sein dürfte.
 
-181
+179
 
 Landwirtschaft
 
@@ -20213,8 +20379,7 @@ andere Verwendungszwecke des Wirkstoffs sind anzugeben.
 
 5.1.3
 
-Qualitative und quantitative Zusammensetzung (Wirkstoff, sonstige
-Bestandteile, Verunreinigungen, Chargenstreuung). Handelt es sich bei dem
+Qualitative und quantitative Zusammensetzung (Wirkstoff, sonstige Bestandteile, Verunreinigungen, Chargenstreuung). Handelt es sich bei dem
 Wirkstoff um ein Gemisch aus eindeutig definierbaren Wirkstoffkomponenten, so sind die Hauptkomponenten gesondert zu beschreiben und ihr Anteil
 im Gemisch ist anzugeben.
 
@@ -20249,7 +20414,7 @@ Reinheit
 Qualitative und quantitative Zusammensetzung der Wirkstoffe und der
 zusammen mit ihnen auftretenden Verunreinigungen und toxischen Substanzen, Bestätigung des Fehlens von Produktionsorganismen.
 
-182
+180
 
 Futtermittelbuch-Verordnung
 
@@ -20324,9 +20489,7 @@ Bewertung der Schädigungen).
 5.5.2
 
 Für Zusatzstoffe, die für zootechnische Zwecke bestimmt sind und nicht
-unter 5.5.1 fallen: Einzelheiten zu den Wirkungen auf Futteraufnahme, Kör-
-
-183
+unter 5.5.1 fallen: Einzelheiten zu den Wirkungen auf Futteraufnahme, Kör181
 
 Landwirtschaft
 
@@ -20413,7 +20576,7 @@ Generische Bezeichnung, chemische Bezeichnung, CAS-Nummer:
 
 Summenformel
 
-184
+182
 
 Futtermittelbuch-Verordnung
 
@@ -20511,8 +20674,7 @@ neuesten Leitlinien zu erstellen; ferner ist ein Verzeichnis sämtlicher wie
 auch immer gearteter Änderungen seit der Genehmigung des Inverkehrbringens oder seit der letzten Verlängerung vorzulegen.
 Es muss bestätigt werden, dass die Monographie und das Sicherheitsdatenblatt dergestalt angepasst wurden, dass sie sämtliche neuen Angaben enthalten, die für den Zusatzstoff relevant sind oder infolge der Änderung dieser
 Leitlinien nunmehr verlangt werden.
-
-185
+183
 
 Landwirtschaft
 
@@ -20543,11 +20705,9 @@ gegen antimikrobielle Substanzen während der Langzeitanwendung unter
 Praxisbedingungen zu richten. Daher müssen die Tests unter Feldbedingungen in Betrieben durchgeführt werden, in denen der Zusatzstoff so lange wie
 möglich routinemässig angewandt wurde. Als Testorganismen ist eine Auswahl der üblichen Darmbakterien zu verwenden, darunter relevante endogene und exogene grampositive sowie gramnegative Organismen.
 Ergeben die Tests gegenüber den ursprünglichen Zahlen eine Veränderung
-im Resistenzmuster, so sind die resistenten Bakterien auf Kreuzresistenz
-gegenüber den zur Behandlung von Infektionskrankheiten bei Mensch und
-Tier eingesetzten relevanten Antibiotika zu prüfen. Am wichtigsten sind
-Antibiotika, die zur gleichen Gruppe gehören wie der Zusatzstoff; aber auch
-andere Antibiotikagruppen sind in den Versuch einzubeziehen.
+im Resistenzmuster, so sind die resistenten Bakterien auf Kreuzresistenz gegenüber den zur Behandlung von Infektionskrankheiten bei Mensch und Tier
+eingesetzten relevanten Antibiotika zu prüfen. Am wichtigsten sind Antibiotika, die zur gleichen Gruppe gehören wie der Zusatzstoff; aber auch andere
+Antibiotikagruppen sind in den Versuch einzubeziehen.
 Ein Bericht über die Ergebnisse der entsprechenden Überwachungsprogramme ist beizufügen.
 
 5.
@@ -20559,10 +20719,9 @@ Inverkehrbringens oder seit der letzten Verlängerung vorzulegen, die Angaben zu
 nicht bekannte Wirkungen, schwerwiegende Wirkungen jeglicher Art,
 erhöhte Inzidenz bekannter Wirkungen) bei Zieltieren, Anwendern und
 Umwelt. In dem Bericht sind Angaben zur Art der Wirkung, zur Anzahl
-der betroffenen Tiere/Personen/Organismen, zu den Folgen, den
-Anwendungsbedingungen und zur Kausalitätsbewertung zu machen;
+der betroffenen Tiere/Personen/Organismen, zu den Folgen, den Anwendungsbedingungen und zur Kausalitätsbewertung zu machen;
 
-186
+184
 
 Futtermittelbuch-Verordnung
 
@@ -20600,20 +20759,18 @@ Wesentlichen derjenigen des bereits zugelassenen Produkts entspricht.
 Inverkehrbringens des ursprünglichen Zusatzstoffs gewonnenen neueren wissenschaftlichen Erkenntnisse in der verfügbaren Literatur über
 den Zusatzstoff die ursprüngliche Wirksamkeitsbewertung nicht verändert haben.
 – Besonderes Augenmerk ist auf die mögliche Entwicklung einer Resistenz gegen antimikrobielle Substanzen während der Langzeitanwendung unter Praxisbedingungen zu richten. Daher müssen die Tests unter
-Feldbedingungen in Betrieben durchgeführt werden, in denen der
-Zusatzstoff so lange wie möglich routinemässig angewandt wurde. Als
+Feldbedingungen in Betrieben durchgeführt werden, in denen der Zusatzstoff so lange wie möglich routinemässig angewandt wurde. Als
 Testorganismen ist eine Auswahl der üblichen Darmbakterien zu verwenden, darunter relevante endogene und exogene grampositive sowie
 gramnegative Organismen.
 – Ergeben die Tests gegenüber den ursprünglichen Zahlen eine Veränderung im Resistenzmuster, so sind die resistenten Bakterien auf Kreuzresistenz gegenüber den zur Behandlung von Infektionskrankheiten bei
-
-187
+185
 
 Landwirtschaft
 
 –
 –
 
-188
+186
 
 916.307.1
 
@@ -20629,7 +20786,7 @@ Es ist nachzuweisen, dass die Wartezeit den MRL entspricht.
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 7
+Anhang 7118
 (Art. 6 und 30)
 
 Toleranzen bei der amtlichen Untersuchung von Futtermitteln
@@ -20638,6 +20795,9 @@ Toleranzen bei der amtlichen Untersuchung von Ausgangsprodukten
 Ergeben die amtlichen Untersuchungen von Ausgangsprodukten Abweichungen
 nach der wertmindernden Seite gegenüber einem deklarierten oder geforderten
 Gehalt, so werden folgende Abweichungen toleriert:
+
+118
+
 a.
 
 Rohprotein, Gesamtzucker, reduzierenden Zuckern, Saccharose, Laktose
@@ -20671,19 +20831,25 @@ und Magnesium, Säurezahl, petrolätherunlösliche Verunreinigungen:
 und mehr,
 – je nach Fall 10 % des deklarierten Gehalts (Wertes) bei deklarierten
 Gehalten (Werten) von weniger als 10 % (10),
-– je nach Fall 0,2 Einheiten bei deklarierten Gehalten (Werten) von
-weniger als 2 % (2);
+– je nach Fall 0,2 Einheiten bei deklarierten Gehalten (Werten) von weniger als 2 % (2);
 
 e.
 
 salzsäureunlöslicher Asche und in NaCl berechneten Chloriden:
 – 10 % des deklarierten Gehalts bei deklarierten Gehalten von 3 % und
 mehr,
-– 0,3 Einheiten bei deklarierten Gehalten von weniger als 3 %;
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
 
-189
+187
 
 Landwirtschaft
+
+–
+
+916.307.1
+
+0,3 Einheiten bei deklarierten Gehalten von weniger als 3 %;
 
 f.
 
@@ -20705,15 +20871,13 @@ i.
 Spurenelemente
 – 20 % des geforderten Gehaltes.
 
-916.307.1
-
 Teil 2
 Toleranzen bei der amtlichen Untersuchung von Mischfuttermitteln
 für Nutztiere
 Ergeben sich bei amtlichen Untersuchungen Abweichungen gegenüber dem angegebenen Gehalt, so gelten folgende Toleranzen für Mischfuttermittel:
 1.
 
-190
+188
 
 Liegt der festgestellte Gehalt unter dem angegebenen Gehalt, so gelten folgende Toleranzen:
 a. Rohprotein:
@@ -20755,8 +20919,6 @@ h.
 i.
 
 2.
-
-191
 
 0,75 Einheiten bei angegebenen Gehaltswerten von weniger als
 7,5 %,
@@ -20800,6 +20962,7 @@ c. Rohfaser:
 von weniger als 12 %,
 – 0,9 Einheiten bei angegebenen Gehaltswerten von weniger als
 6 %;
+189
 
 Landwirtschaft
 
@@ -20822,8 +20985,7 @@ Energie
 
 Bei festgestellten Abweichungen nach der entgegengesetzten Seite, die zu
 den unter den Nummern 1 und 2 genannten Abweichungen im entsprechenden Verhältnis stehen, gelten folgende Toleranzen:
-a. Rohprotein, Rohfett, Gesamtzucker, Stärke: doppelte Toleranz von
-jener, die für diese Substanzen in Punkt 1 angenommen wurde;
+a. Rohprotein, Rohfett, Gesamtzucker, Stärke: doppelte Toleranz von jener, die für diese Substanzen in Punkt 1 angenommen wurde;
 b. Gesamtphosphor, Kalzium, Kalium, Magnesium, Natrium, Rohasche,
 Rohfaser: dreifache Toleranz von jener, die für diese Substanzen in
 Punkt 1 und 2 angenommen wurde.
@@ -20920,7 +21082,7 @@ E
 
 Inhaltsstoffe u.ä.
 
-192
+190
 
 Futtermittelbuch-Verordnung
 
@@ -21112,11 +21274,11 @@ E
 R
 X
 
-193
-
 = Toleranz in Prozent-Einheiten
 = Toleranz in % des deklarierten oder geforderten Gehaltes
 = Toleranz in mg/kg
+
+191
 
 Landwirtschaft
 
@@ -21136,7 +21298,7 @@ für Heimtiere
 Ergeben sich bei amtlichen Untersuchungen Abweichungen gegenüber dem angegebenen Gehalt, so gelten folgende Toleranzen für Mischfuttermittel:
 1.
 
-194
+192
 
 Liegt der festgestellte Gehalt unter dem angegebenen Gehalt:
 a. Rohprotein:
@@ -21224,8 +21386,7 @@ e. Energie
 Bei festgestellten Abweichungen nach der entgegengesetzten Seite, die zu
 den unter den Nummern 1 und 2 genannten Abweichungen im entsprechenden Verhältnis stehen, gelten folgende Toleranzen:
 a. Rohes Protein, fettige Rohstoffe, Gesamtzucker, Stärke: doppelte Toleranz von jener, die für diese Substanzen in Punkt 1 angenommen wurde;
-
-195
+193
 
 Landwirtschaft
 
@@ -21389,7 +21550,7 @@ E
 R
 E
 
-196
+194
 
 Futtermittelbuch-Verordnung
 
@@ -21509,14 +21670,14 @@ Diätfuttermittel werden folgende Abweichungen, bezogen auf die vorgeschriebene
 Deklarationslimite, toleriert:
 –
 
-197
-
 50 % des gefundenen Gehaltes, gemessen mit einer quantitativen PCRMethode.
+
+195
 
 Landwirtschaft
 
 916.307.1
-Anhang 8
+Anhang 8119
 (Art. 20 und 21)
 
 Angaben in der Deklaration von Mischfuttermitteln
@@ -21588,9 +21749,6 @@ umstrukturiert (texturiert) sein können
 Alle anorganischen Stoffe, die für die Tierernährung geeignet
 sind
 Alle Zuckerarten
-Alle Arten von Früchten, frisch oder durch ein geeignetes
-Verfahren haltbar gemacht
-Alle Kerne von Schalenfrüchten
 
 9.
 
@@ -21599,10 +21757,12 @@ Pflanzliche Nebenprodukte
 
 11. Mineralstoffe
 12. Zucker
-13. Früchte
-14. Nüsse
+119
 
-198
+196
+
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
 
 Futtermittelbuch-Verordnung
 
@@ -21611,6 +21771,8 @@ Kategorie
 916.307.1
 Definition
 
+13. Früchte
+14. Nüsse
 15. Saaten
 16. Algen
 17. Weich- und Krebstiere
@@ -21618,6 +21780,9 @@ Definition
 19. Bäckereiprodukte
 20. Kräuter
 
+Alle Arten von Früchten, frisch oder durch ein geeignetes
+Verfahren haltbar gemacht
+Alle Kerne von Schalenfrüchten
 Alle Saaten unzerkleinert oder grob gemahlen
 Alle Arten von Algen, frisch oder durch ein geeignetes
 Verfahren haltbar gemacht
@@ -21686,11 +21851,6 @@ Saccharose berechnet)
 Gesamtzucker plus
 Stärke
 Calcium
-Natrium
-Phosphor
-Für Fische, ausgenommen Zierfische
-
-199
 
 "
 "
@@ -21708,9 +21868,8 @@ Für alle Tiere
 "
 "
 "
-"
-Für andere Tiere als
-Fische, ausgenommen
+
+197
 
 Landwirtschaft
 
@@ -21723,6 +21882,9 @@ Analytische Bestandteile
 und Gehalt
 2
 
+Natrium
+Phosphor
+
 Tierart oder Tiergattung
 Obligatorische Angaben
 
@@ -21732,9 +21894,7 @@ Fakultative Angaben
 
 4
 
-Zierfische
-Für alle Tiere
-"
+Für Fische, ausgenommen Zierfische
 
 Magnesium
 Kalium
@@ -21791,34 +21951,34 @@ Magnesium ≥ 0,5 % Für Wiederkäuer
 Andere Ergänzungs- Rohprotein
 futtermittel
 Rohfett
-Rohfaser
-Rohasche
 
-200
+198
+
+"
+Für andere Tiere als
+Fische, ausgenommen
+Zierfische
+Für alle Tiere
+"
+
+Für andere Tiere
+als Wiederkäuer
+Für alle Tiere
+
+Für alle Tiere
+"
+"
+"
+"
+Für andere Tiere
+als Wiederkäuer
+Für alle Tiere
 
 Für alle Tiere,
-ausgenommen andere
+Für andere Heimtiere
+ausgenommen andere als Hunde und Katzen
 Heimtiere als Hunde
 und Katzen
-"
-"
-"
-
-Für andere Tiere
-als Wiederkäuer
-Für alle Tiere
-
-Für alle Tiere
-"
-"
-"
-"
-Für andere Tiere
-als Wiederkäuer
-Für alle Tiere
-Für andere Heimtiere
-als Hunde und Katzen
-"
 "
 "
 
@@ -21832,7 +21992,27 @@ Futtermittel
 
 Analytische Bestandteile
 und Gehalt
+
+Fakultative Angaben
+
 2
+
+3
+
+4
+
+Rohfaser
+Rohasche
+
+"
+"
+
+"
+"
+
+Für alle Tiere, ausgenommen Heimtiere
+
+Für Heimtiere
 
 Calcium
 
@@ -21842,18 +22022,6 @@ Phosphor
 
 <5%
 ≥2%
-
-201
-
-Fakultative Angaben
-
-3
-
-4
-
-Für alle Tiere, ausgenommen Heimtiere
-
-Für Heimtiere
 
 Für alle Tiere, ausgenommen Heimtiere
 
@@ -21871,7 +22039,7 @@ Lysin
 
 Für Schweine
 
-Methionin107
+Methionin120
 
 Für Geflügel
 
@@ -21884,7 +22052,7 @@ Saccharose berechnet)
 Gesamtzucker
 plus Stärke
 
-107
+120
 
 Tierart oder Tiergattung
 Obligatorische Angaben
@@ -21913,6 +22081,8 @@ Für alle Tiere
 Bei Mischfuttermitteln, die Hydroxy-Analog von Methionin oder Calciumsalz des
 Hydroxy-Analogs von Methionin enthalten, ist zusätzlich der Gehalt an monomerer Säure
 anzugeben.
+
+199
 
 Landwirtschaft
 
@@ -21952,7 +22122,7 @@ APDOS (g/kg) = 560 + 0,00033xRP2OS – 5,8230xaRP – 0,00384xRL2OS –
 0,4886xRFOS
 Angabe der Rohnährstoffgehalte in g/kg OS, Angabe von aRP in Prozent.
 
-202
+200
 
 Futtermittelbuch-Verordnung
 
@@ -21992,7 +22162,7 @@ Verdauliche Energie Pferde (VEP)
 VEPOS (MJ/kg) = 13,24 + 0,0097xRPOS – 0,0126xRFOS + 0,0216xRLOS
 Angabe der Rohnährstoffe in g/kg OS
 
-203
+201
 
 Landwirtschaft
 
@@ -22032,9 +22202,11 @@ Angabe der Rohnährstoffgehalte in g/kg Futtermittel
 Die Angabe der Energiegehalte in Mischfuttermitteln wird mit 1 Dezimalstelle
 gemacht.
 
-204
+202
 
 Futtermittelbuch-Verordnung
+
+916.307.1
 
 Abkürzungen
 OS
@@ -22050,8 +22222,6 @@ St
 Zuck
 aRP
 vE
-
-205
 
 =
 =
@@ -22081,12 +22251,12 @@ Gesamtzucker, berechnet als Saccharose
 Abbaubarkeit des Rohproteins
 Verdaulichkeit der Energie
 
-916.307.1
+203
 
 Landwirtschaft
 
 916.307.1
-Anhang 9
+Anhang 9121
 (Art. 29)
 
 Probenahmeverfahren im Rahmen
@@ -22141,18 +22311,23 @@ Probestecher mit langem Schlitz oder Kammerstecher. Die Grösse des
 Probestechers ist den Merkmalen der Partie (Tiefe des Behälters,
 Grösse des Sacks usw.) und der Grösse der Futtermittelteilchen anzupassen.
 
+121
+
+204
+
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
+
+Futtermittelbuch-Verordnung
+
 3.2.2
+
+916.307.1
 
 Mechanische Probenahme
 Geeignete mechanische Geräte dürfen zur Probenahme aus in Bewegung befindlichen Futtermitteln verwendet werden.
 
-206
-
-Futtermittelbuch-Verordnung
-
 3.2.3
-
-916.307.1
 
 Probenteiler
 Zur Zerlegung der Probe in ungefähr gleiche Teile bestimmte Geräte
@@ -22160,9 +22335,11 @@ dürfen zur Herstellung der reduzierten Sammelprobe und der Endprobe sowie zur H
 
 4. Mengenmässige Anforderungen
 4.A.
-4.A.1
 
 Zur Kontrolle von Stoffen oder Produkten, die gleichmässig im Futtermittel verteilt sind.
+
+4.A.1
+
 Partie
 Die Partie darf nur so gross sein, dass von allen Teilen, aus denen die
 Partie besteht, Proben entnommen werden können.
@@ -22174,8 +22351,6 @@ Einzelproben
 4.A.2.1
 
 Lose Futtermittel
-
-Mindestzahl von Einzelproben
 
 4.A.2.1.1
 
@@ -22189,7 +22364,7 @@ Partien von mehr als 2,5 Tonnen
 
 Quadratwurzel aus [10mal die
 Anzahl der Tonnen, aus denen die
-Partie besteht]108, begrenzt auf
+Partie besteht]122, begrenzt auf
 höchstens 10 Einzelproben
 
 4.A.2.2
@@ -22197,11 +22372,13 @@ höchstens 10 Einzelproben
 Verpackte Futtermittel
 
 Mindestzahl der zu bemusternden
-Packungen109
+Packungen123
 
 4.A.2.2.1
 
 Packungen von mehr als 1 kg Inhalt
+
+Mindestzahl von Einzelproben
 
 4.A.2.2.1.1 Partien aus 1 bis 4 Packungen
 
@@ -22215,41 +22392,43 @@ Packungen von mehr als 1 kg Inhalt
 
 Quadratwurzel aus [Anzahl der
 Packungen, aus denen die Partie
-besteht]108, begrenzt auf höchstens 8 Packungen
+besteht]124, begrenzt auf höchstens 8 Packungen
 
 4.A.2.2.2
 
+3
+
 Packungen bis zu 1 kg Inhalt
 
-3
+122
+
+Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
+aufzurunden.
+123 Für Packungen oder Behälter bis zu 1 kg oder 1 l Inhalt sowie für Futterblöcke und
+Lecksteine bis zu 1 kg bildet der Inhalt einer Originalpackung oder eines Originalbehälters, ein Futterblock oder ein Leckstein die Einzelprobe.
+124 Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
+aufzurunden.
+
+205
+
+Landwirtschaft
 
 4.A.2.3
 
 Flüssige und halbflüssige
 Futtermittel
 
-Mindestzahl der zu bemusternden
-Behälter109
-
 4.A.2.3.1
 
 Behälter von mehr als 1 Liter Inhalt
 
 4.A.2.3.1.1 Partien aus 1 bis 4 Behälter
-108
-
-2 Behälter
-
-Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
-aufzurunden.
-109 Für Packungen oder Behälter bis zu 1 kg oder 1 l Inhalt sowie für Futterblöcke und
-Lecksteine bis zu 1 kg bildet der Inhalt einer Originalpackung oder eines Originalbehälters, ein Futterblock oder ein Leckstein die Einzelprobe.
-
-207
-
-Landwirtschaft
 
 916.307.1
+
+Mindestzahl der zu bemusternden
+Behälter125
+2 Behälter
 
 4.A.2.3.1.2 Partien aus 5 bis 16 Behälter
 
@@ -22259,7 +22438,7 @@ Landwirtschaft
 
 Quadratwurzel aus [Anzahl der
 Behälter, aus denen die Partie
-besteht]110, begrenzt auf höchstens 8 Behälter
+besteht]126, begrenzt auf höchstens 8 Behälter
 
 4.A.2.3.2
 
@@ -22272,7 +22451,7 @@ Behälter bis zu einem Liter Inhalt
 Futterblöcke und Lecksteine
 
 Mindestzahl der zu bemusternden
-Futterblöcke oder Lecksteine111.
+Futterblöcke oder Lecksteine127.
 Ein Futterblock oder Leckstein
 pro Partie von 25 Einheiten begrenzt auf höchstens 4 Futterblöcke oder Lecksteine
 
@@ -22309,8 +22488,6 @@ Futtermittel
 
 Behälter von mehr als 1 Liter Inhalt 2 l
 
-Gewicht des Inhalts von 2 Originalpackungen
-
 4.A.3.3.2
 
 Behälter bis zu 1 Liter Inhalt
@@ -22319,42 +22496,43 @@ Behälter bis zu 1 Liter Inhalt
 
 Futterblöcke und Lecksteine
 
-Inhalt von 2 Originalbehältern
-
 4.A.3.4.1
 
 mit einem Einzelgewicht über 1 kg
 
+125
+
+Gewicht des Inhalts von 2 Originalpackungen
+
+Inhalt von 2 Originalbehältern
 2 kg
 
+Für Packungen oder Behälter bis zu 1 kg oder 1 l Inhalt sowie für Futterblöcke und
+Lecksteine bis zu 1 kg bildet der Inhalt einer Originalpackung oder eines Originalbehälters, ein Futterblock oder ein Leckstein die Einzelprobe.
+126 Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
+aufzurunden.
+127 Für Packungen oder Behälter bis zu 1 kg oder 1 l Inhalt sowie für Futterblöcke und
+Lecksteine bis zu 1 kg bildet der Inhalt einer Originalpackung oder eines Originalbehälters, ein Futterblock oder ein Leckstein die Einzelprobe.
+
+206
+
+Futtermittelbuch-Verordnung
+
 4.A.3.4.2
+4.A.4
 
 mit einem Einzelgewicht
 bis zu 1 kg
 
+916.307.1
+
 Gewicht von 2 Originalblöcken
 oder -steinen
-
-4.A.4
 
 Endproben
 Die Sammelprobe dient, sofern erforderlich, nach Reduzierung der
 Herstellung der Endproben. Die Untersuchung mindestens einer Endprobe ist erforderlich. Die Menge jeder zur Untersuchung bestimmten
 Endprobe darf nicht unter den nachstehend festgesetzten Mindestmengen liegen:
-
-110
-
-Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
-aufzurunden.
-111 Für Packungen oder Behälter bis zu 1 kg oder 1 l Inhalt sowie für Futterblöcke und
-Lecksteine bis zu 1 kg bildet der Inhalt einer Originalpackung oder eines Originalbehälters, ein Futterblock oder ein Leckstein die Einzelprobe.
-
-208
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 Feste Futtermittel
 
 500 g
@@ -22367,7 +22545,7 @@ Futtermittel
 4.B
 
 zur Kontrolle der unerwünschten Stoffe oder Produkte, die ungleichmässig im Futtermittel verteilt sein können, wie zum Beispiel
-Aflatoxine, Mutterkorn, Ricinus und Crotolaria in Einzelfuttermitteln112
+Aflatoxine, Mutterkorn, Ricinus und Crotolaria in Einzelfuttermitteln128
 
 4.B.1
 
@@ -22408,7 +22586,7 @@ Partien aus mehr als 16 Packungen
 
 Quadratwurzel aus [Anzahl der
 Packungen, aus denen die Partie
-besteht]113, begrenzt auf höchstens 10 Packungen
+besteht]129, begrenzt auf höchstens 10 Packungen
 
 4.B.3
 
@@ -22422,10 +22600,6 @@ angegeben. Die Gesamtmenge der Einzelproben, die jede Sammelprobe
 ergeben sollen, darf nicht unter 2 kg liegen.
 4.B.3.1
 
-4.B.3.2
-
-112
-
 Lose Futtermittel
 Grösse der Partie in Tonnen
 
@@ -22435,6 +22609,24 @@ pro Partie
 bis zu 10 Tonnen
 
 1
+
+128
+
+Die unter Punkt 4.A vorgesehenen Modalitäten finden auf die Kontrolle von Aflatoxinen,
+Mutterkorn, Ricinus und Crotolaria in den Allein- und Ergänzungsfuttermitteln
+Anwendung.
+129 Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
+aufzurunden.
+
+207
+
+Landwirtschaft
+
+4.B.3.2
+
+4.B.4
+
+916.307.1
 
 mehr als 10 bis 40 Tonnen
 
@@ -22459,20 +22651,7 @@ mehr als 201 bis 800
 
 2
 
-Die unter Punkt 4.A vorgesehenen Modalitäten finden auf die Kontrolle von Aflatoxinen,
-Mutterkorn, Ricinus und Crotolaria in den Allein- und Ergänzungsfuttermitteln
-Anwendung.
-113 Wenn die Zahl einen Bruch ergibt, ist dieser auf die nächsthöhere ganze Zahl
-aufzurunden.
-
-209
-
-Landwirtschaft
-
 mehr als 800
-4.B.4
-
-916.307.1
 
 3
 
@@ -22515,23 +22694,23 @@ Verpackte Futtermittel
 Die erforderliche Anzahl der zu bemusternden Packungen ist nach 4.A.2
 festgelegt; aus jeder dieser Packungen ist ein Teil des Inhaltes mit einem
 Probestecher oder einer Schaufel zu entnehmen. Gegebenenfalls sind die
+
+208
+
+Futtermittelbuch-Verordnung
+
+916.307.1
+
 Proben zu entnehmen, nachdem die Packungen getrennt entleert worden
 sind. Auf Antrag des Futtermittelherstellers kann die Anzahl der bemusterten Packungen reduziert werden. Die Verantwortung für die Homogenität der Endprobe liegt dann beim Futtermittelhersteller.
-
 5.2.A.3
 
 Flüssige oder halbflüssige homogene oder homogenisierbare Futtermittel
 Die erforderliche Anzahl der zu bemusternden Behälter ist nach 4.A.2
 festgelegt, aus jedem dieser Behälter ist mindestens eine Probe zu
 entnehmen, nachdem sein Inhalt, falls nötig, homogenisiert worden ist.
-
-210
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 Die Probenahme kann auch beim Ablassen des Produktes erfolgen.
+
 5.2.A.4
 
 Flüssige oder halbflüssige nicht homogenisierbare Futtermittel
@@ -22554,11 +22733,22 @@ Mutterkorn, Ricinus und Crotolaria in Einzelfuttermitteln
 Die Partie ist symbolisch in eine Anzahl ungefähr gleicher Teile aufzuteilen, entsprechend der Anzahl der Sammelproben, wie unter 4.B.3
 vorgesehen. Falls die Anzahl grösser als 1 ist, ist die Gesamtanzahl der
 unter 4.B.2 vorgesehenen Einzelproben ungefähr gleich auf die verschiedenen Teile zu verteilen. Anschliessend sind Proben ungefähr
-gleicher Menge114 dergestalt zu ziehen, dass die Gesamtmenge der
+gleicher Menge130 dergestalt zu ziehen, dass die Gesamtmenge der
 Proben jedes Teiles nicht unter dem Mindestgewicht von 2 kg liegt, wie
 dies für jede Sammelprobe erforderlich ist. Die aus verschiedenen
 Teilen stammenden Einzelproben dürfen nicht miteinander vereinigt
 werden.
+
+130
+
+Bei den verpackten Futtermitteln ist ein Teil des zu bemusternden Inhalts mittels eines
+Probestechers oder einer Schaufel zu entnehmen, eventuell nachdem die Packungen getrennt geleert wurden.
+
+209
+
+Landwirtschaft
+
+916.307.1
 
 5.3
 
@@ -22578,23 +22768,11 @@ Die Einzelproben aus jedem Teil der Partie sind zu sammeln und daraus
 die in 4.B.3 vorgesehene Anzahl Sammelproben herzustellen. Es ist
 darauf zu achten, die Herkunft jeder Sammelprobe anzugeben.
 
-114
-
-211
-
-Bei den verpackten Futtermitteln ist ein Teil des zu bemusternden Inhalts mittels eines
-Probestechers oder einer Schaufel zu entnehmen, eventuell nachdem die Packungen
-getrennt geleert wurden.
-
-Landwirtschaft
-
 5.4
-
-916.307.1
 
 Fertigung der Endproben
 Die Gesamtmenge jeder Sammelprobe ist sorgfältig zu mischen, bis
-man eine homogene Probe erhält115. Wenn nötig, kann die Sammelprobe bis zu mindestens 2 kg zw. 2 l entweder mittels eines mechanischen
+man eine homogene Probe erhält131. Wenn nötig, kann die Sammelprobe bis zu mindestens 2 kg zw. 2 l entweder mittels eines mechanischen
 Probeteilers oder durch das Vierteilungsverfahren reduziert werden
 (reduzierte Sammelprobe).
 Dann werden mindestens drei ungefähr gleich grosse Endproben hergestellt, entsprechend den mengenmässigen Anforderungen unter 4.A.4
@@ -22614,14 +22792,9 @@ bzw. der Plombe mit erfasst werden.
 Für jede Probenahme ist ein Probenahmeprotokoll zu erstellen, aus dem die Identität
 der bemusterten Partie eindeutig hervorgeht.
 
-7. Verwendung der Endproben
-Für jede Sammelprobe wird so schnell wie möglich mindestens eine Endprobe an
-das mit der Untersuchung beauftragte Laboratorium gesandt zusammen mit den
-Angaben, die für die Untersuchung erforderlich sind.
+131
 
-115
-
-212
+210
 
 Wenn erforderlich, sind Klumpen bei jeder Sammelprobe zu zerdrücken; dabei werden
 diese gegebenenfalls von dem übrigen Material abgetrennt und anschliessend wieder
@@ -22630,7 +22803,18 @@ gründlich untergemischt.
 Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 10
+
+7. Verwendung der Endproben
+Für jede Sammelprobe wird so schnell wie möglich mindestens eine Endprobe an
+das mit der Untersuchung beauftragte Laboratorium gesandt zusammen mit den
+Angaben, die für die Untersuchung erforderlich sind.
+
+211
+
+Landwirtschaft
+
+916.307.1
+Anhang 10132
 (Art. 15 und 17)
 
 Unerwünschte Stoffe in Futtermitteln
@@ -22638,7 +22822,7 @@ Teil 1
 Höchstgehalte für unerwünschte Stoffe in Futtermitteln
 1.
 
-Die Höchstkonzentrationen an unerwünschten Stoffen in Futtermitteln entsprechen den Vorschriften von Anhang I der Richtlinie 2002/32/EG116 des
+Die Höchstkonzentrationen an unerwünschten Stoffen in Futtermitteln entsprechen den Vorschriften von Anhang I der Richtlinie 2002/32/EG133 des
 Europäischen Parlaments und des Rates vom 7. Mai 2002 über unerwünschte Stoffe in der Tierernährung.
 
 2.
@@ -22670,20 +22854,28 @@ ganzen Körnern
 Teil 2
 Aktionsgrenzwerte (Auslösewerte) für unerwünschte Stoffe in Futtermitteln
 Die für Futtermittel geltenden Auslösewerte entsprechen den Vorschriften von
-Anhang II der Richtlinie 2002/32/EG116. Die Kolonne 4 dieses Anhangs enthält die
+Anhang II der Richtlinie 2002/32/EG134. Die Kolonne 4 dieses Anhangs enthält die
 Massnahmen, die im Fall einer Überschreitung der Auslösewerte zu treffen sind.
 
-116
+132
 
-213
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009 (AS 2009 2853). Bereinigt
+gemäss Ziff. I der V des BLW vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010
+(AS 2010 381).
+133 ABl. Nr. L 140 vom 30. Mai 2002, S. 10; zuletzt geändert durch die Richtlinie
+2009/124/EG des Europäischen Parlaments und des Rates vom 25. September 2009,
+ABl. Nr. L 254 vom 26.9.2009, S. 100.
+134 ABl. Nr. L 140 vom 30. Mai 2002, S. 10; zuletzt geändert durch die Richtlinie
+2009/124/EG des Europäischen Parlaments und des Rates vom 25. September 2009,
+ABl. Nr. L 254 vom 26.9.2009, S. 100.
 
-ABl. L 140 vom 30. Mai 2002, S. 10, zuletzt geändert durch die Richtlinie 2008/76/EG
-der Kommission vom 25. Juli 2008, ABl. L 198 vom 26. Juli 2008, S. 37
+212
 
-Landwirtschaft
+Futtermittelbuch-Verordnung
 
 916.307.1
-Anhang 11
+
+Anhang 11135
 (Art. 27 und Art. 20g der Futtermittel-Verordnung vom 26. Mai 1999)
 
 Anforderungen an Betriebe, die Futtermittel produzieren
@@ -22736,17 +22928,22 @@ jedes Risiko der Kontamination von Futtermitteln vermieden wird.
 6 Bei der Herstellung von Futtermitteln verwendetes Wasser muss für Tiere geeignet
 
 sein; die Wasserleitungen müssen aus inertem Material sein.
+
+135
+
+Fassung gemäss Ziff. II der V des EVD vom 1. Mai 2009, in Kraft seit 1. Juli 2009
+(AS 2009 2853).
+
+213
+
+Landwirtschaft
+
+916.307.1
+
 7 Abwässer, Abfälle und Regenwasser sind so zu beseitigen, dass die Ausrüstungen
 
 sowie Sicherheit und Qualität der Futtermittel nicht beeinträchtigt werden. Verunreinigungen und Staubansammlungen sind zu kontrollieren, um das Eindringen von
 Schädlingen zu verhindern.
-
-214
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 8 Fenster und sonstige Öffnungen müssen, sofern erforderlich, schädlingssicher sein.
 
 Türen müssen dicht schliessen und in geschlossenem Zustand schädlingssicher sein.
@@ -22781,15 +22978,15 @@ Herstellungsvorgangs Kontrollen durchführen zu können.
 Gesundheit von Mensch oder Tier unerwünschten Stoffen sowie anderen Kontaminanten ist zu überwachen und es sind geeignete Kontrollstrategien zur Gefahrenminimierung vorzusehen.
 6 Abfälle und Stoffe, die nicht als Futtermittel geeignet sind, sollten isoliert und
 identifiziert werden. Derartige Stoffe, die gefährliche Mengen von Tierarzneimitteln,
-Kontaminanten oder sonstigen gefährlichen Stoffen enthalten, sind auf geeignete
-Weise zu beseitigen und dürfen nicht als Futtermittel verwendet werden.
 
-215
+214
 
-Landwirtschaft
+Futtermittelbuch-Verordnung
 
 916.307.1
 
+Kontaminanten oder sonstigen gefährlichen Stoffen enthalten, sind auf geeignete
+Weise zu beseitigen und dürfen nicht als Futtermittel verwendet werden.
 7 Die Futtermittelunternehmer müssen durch angemessene Massnahmen gewährleis-
 
 ten, dass die Erzeugnisse auf jeden Fall zurückverfolgt werden können.
@@ -22831,17 +23028,18 @@ der Futtermittelhersteller nur Proben des Enderzeugnisses aufbewahren.
 1 Verarbeitete Futtermittel sind von nicht verarbeiteten Futtermittelausgangserzeug-
 
 nissen und -zusatzstoffen getrennt zu halten, um eine Kreuzkontamination der verarbeiteten Futtermittel zu vermeiden; es ist geeignetes Verpackungsmaterial zu verwenden.
+
+215
+
+Landwirtschaft
+
+916.307.1
+
 2 Futtermittel sind in geeigneten Behältern zu lagern und zu befördern. Sie müssen
 
 an Orten gelagert werden, die so gestaltet, angepasst und instandgehalten werden,
 dass gute Lagerungsbedingungen gewährleistet sind, und zu denen nur von den
 Futtermittelunternehmern ermächtigte Personen Zutritt haben.
-216
-
-Futtermittelbuch-Verordnung
-
-916.307.1
-
 3 Die Futtermittel sind so zu lagern und zu befördern, dass sie leicht zu identifizieren
 
 sind, damit keine Verwechslung oder Kreuzkontamination möglich ist und keine
@@ -22890,27 +23088,23 @@ werden kann, wer die Verantwortung getragen hat.
 
 b.
 
-217
+216
 
 Unterlagen über die Rückverfolgbarkeit, und zwar insbesondere in Bezug
 auf
-i) Futtermittelzusatzstoffe:
 
-Landwirtschaft
-
-‒
+Futtermittelbuch-Verordnung
 
 916.307.1
 
-Art und Menge der hergestellten Zusatzstoffe, jeweiliges Herstellungsdatum und gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
-‒ Name und Anschrift des Betriebs, der mit dem Zusatzstoff beliefert wurde, Art und Menge der gelieferten Zusatzstoffe sowie
-gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
+i)
+
+Futtermittelzusatzstoffe:
+‒ Art und Menge der hergestellten Zusatzstoffe, jeweiliges Herstellungsdatum und gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
+‒ Name und Anschrift des Betriebs, der mit dem Zusatzstoff beliefert wurde, Art und Menge der gelieferten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
 ii) Proteinerzeugnisse aus Mikroorganismen, nichteiweisshaltige N-Verbindungen, Aminosäuren und ihre Salze sowie analoge Erzeugnisse:
 ‒ Art der Erzeugnisse und hergestellte Menge, jeweiliges Herstellungsdatum und gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
-‒ Name und Anschrift der mit diesen Erzeugnissen belieferten
-Betriebe oder Verwender (Betriebe bzw. Landwirte) mit näheren
-Angaben über Art und Menge der gelieferten Erzeugnisse sowie
-gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
+‒ Name und Anschrift der mit diesen Erzeugnissen belieferten Betriebe oder Verwender (Betriebe bzw. Landwirte) mit näheren Angaben über Art und Menge der gelieferten Erzeugnisse sowie gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher Herstellung;
 iii) Vormischungen:
 ‒ Name und Anschrift der Hersteller oder Lieferer von Zusatzstoffen, Art und Menge der verwendeten Zusatzstoffe sowie gegebenenfalls Nummer der Partie oder der Teilpartie bei kontinuierlicher
 Herstellung;
@@ -22926,9 +23120,9 @@ iv) Mischfuttermittel/Futtermittelausgangserzeugnisse:
 oder Mischfuttermittel, mit Herstellungsdatum, sowie Name und
 Anschrift des Käufers (z.B. Landwirte, sonstige Futtermittelunternehmer).
 
-218
+217
 
-Futtermittelbuch-Verordnung
+Landwirtschaft
 
 916.307.1
 
@@ -22941,10 +23135,4 @@ fung von Beanstandungen ein.
 im Verteilungsnetzwerk ein. Sie müssen den Verbleib der zurückgerufenen Erzeugnisse schriftlich festhalten; diese Erzeugnisse müssen vor einem etwaigen erneuten
 Inverkehrbringen durch eine Qualitätskontrolle erneut beurteilt werden.
 
-219
-
-Landwirtschaft
-
-220
-
-916.307.1
+218
