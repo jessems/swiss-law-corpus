@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/126122/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/126124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "pdf"
 ---
@@ -40,23 +40,39 @@ den nächstmöglichen Termin für den Studiengang einschreibt, bezahlt
 keine Einschreibegebühr.
 § 4. Die Studiengebühr für das Bachelor- und Masterstudium Semestergebühr
 beträgt Fr. 680 pro Semester. Darin enthalten ist eine pauschale Prüfungsgebühr.
-§ 5. Studierende mit stipendienrechtlichem Wohnsitz ausserhalb Zusätzliche
-des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der SemesterWohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulver- gebühren
-Aussereinbarung vom 12. Juni 20033 an den Kosten der Hochschulen beteiligt. a.
-kantonale
-Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang Studierende
-dieser Vereinbarung4.
-§ 6. Ausländische Studierende mit zivilrechtlichem Wohnsitz b. Ausländische
-ausserhalb der Schweiz zahlen eine zusätzliche Semestergebühr von Studierende
-Fr. 500.
+§ 4 a.5 1 Die Hochschulen sind Mitglied des Akademischen Sport- Akademischer
+Sportverband
+verbandes Zürich (ASVZ).
+2 Die Studierenden der Hochschulen sind berechtigt, das Angebot
+des ASVZ zu nutzen.
+3 Der Beitrag der Studierenden beträgt Fr. 25. Er wird mit der
+Semestergebühr erhoben.
 
-1. 10. 08 - 62
+1. 4. 10 - 68
 
 1
 
 414.20
 
 V über die Studiengebühren an der Zürcher Fachhochschule
+
+Zusätzliche
+Semestergebühren
+a. Ausserkantonale
+Studierende
+
+§ 5. Studierende mit stipendienrechtlichem Wohnsitz ausserhalb
+des Kantons zahlen eine zusätzliche Semestergebühr, sofern sich der
+Wohnsitzkanton nicht gemäss der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 20033 an den Kosten der Hochschulen beteiligt.
+Die zusätzliche Gebühr entspricht dem Beitragssatz gemäss Anhang
+dieser Vereinbarung4.
+
+b. Ausländische
+Studierende
+
+§ 6. Ausländische Studierende mit zivilrechtlichem Wohnsitz
+ausserhalb der Schweiz zahlen eine zusätzliche Semestergebühr von
+Fr. 500.
 
 Auditorinnen
 und Auditoren
@@ -88,6 +104,8 @@ OS 63, 425; Begründung siehe ABl 2008, 1333.
 LS 414.10.
 3 LS 414.12.
 4 Einsichtnahme in den Anhang unter www.edk.ch.
+5 Eingefügt durch RRB vom 13. Januar 2010 (OS 65, 89; ABl 2010, 115). In
+Kraft seit 1. Februar 2010.
 2
 
 2
