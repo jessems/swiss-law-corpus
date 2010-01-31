@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.111"
 title: "Verordnung über die kantonalen Naturschutzgebiete"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/14889/de"
+version: "2010-02-01"
+source: "https://www.lexfind.ch/tolv/14893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3541"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2010
+1. Februar 2010
 
 790.111
 
@@ -66,16 +66,17 @@ Regierungsratsverordnung über die Aufnahme des Feuchtbiotopes Eimatt,
 Rümlingen, in das Inventar der geschützten Naturdenkmäler
 GS 31.352 vom 7. September 1993
 Verordnung über das Naturschutzgebiet Reinacherheide, Reinach und Arlesheim
-GS - vom 2. Oktober 1962
-Regierungsratsbeschluss betreffend Naturschutzreservat "In der Röthi", Gemeinde Oltingen
+GS 36.52 vom 29. März 2007
+Verordnung über das Naturschutzgebiet "Rumpel-Chlapfen", Oltingen
 GS 33.1317 vom 8. August 2000
 Verordnung über das Naturschutzgebiet "Andil", Liesberg
 GS 30.464 vom 11. Dezember 1990
 Verordnung über das Naturschutzgebiet “Chilpen”, Diegten
 GS 27.165 vom 18. September 1979
 Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
-
-84 - 1.1.2010
+GS 27.166 vom 18. September 1979
+Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
+85 - 1.9.2010
 
 2
 
@@ -84,12 +85,6 @@ Regierungsratsverordnung über den Naturschutzweiher Brunnmatt in Bubendorf
 3
 
 790.111
-
-GS 27.166 vom 18. September 1979
-Regierungsratsverordnung über 9 Naturschutzgebiete in Bretzwil
-
-GS 32.996 vom 2. Dezember 1997
-Verordnung über das Naturschutzgebiet "Oltme“, Liesberg
 
 GS 27.460 vom 1. April 1980
 Regierungsratsverordnung über 2 Naturschutzgebiete in Buus
@@ -128,6 +123,8 @@ GS 32.835 vom 27. Mai 1997
 Verordnung über das Naturschutzgebiet "Dürstelberg", Langenbruck
 GS 32.919 vom 9. September 1997
 Verordnung über das Naturschutzgebiet "Dübach", Rothenfluh
+GS 32.996 vom 2. Dezember 1997
+Verordnung über das Naturschutzgebiet "Oltme“, Liesberg
 
 GS 33.450 vom 8. Dezember 1998
 Verordnung über das Naturschutzgebiet "Stellihübel-Furtboden", Seltisberg
@@ -154,28 +151,24 @@ Verordnung über das Naturschutzgebiet "W asserfalle - Roti Flue", Diegten und
 Eptingen
 GS 33.758 vom 17. August 1999
 Verordnung über das Naturschutzgebiet "Rutenrain", Diegten
-84 - 1.1.2010
+GS 33.761 vom 17. August 1999
+Verordnung über das Naturschutzgebiet "Ränggen", Diegten
+85 - 1.9.2010
 
 4
 
 790.111
 
-5
-
-GS 33.761 vom 17. August 1999
-Verordnung über das Naturschutzgebiet "Ränggen", Diegten
-
-GS 33.1445 vom 12. Dezember 2000
-Verordnung über das Naturschutzgebiet "Deigsberg", Lauwil
-
 GS 33.768 vom 7. September 1999
 Verordnung über das Naturschutzgebiet "Rebhalde-Rehhag", Diepflingen und
 Gelterkinden
 
-GS 33.1449 vom 12. Dezember 2000
-Verordnung über das Naturschutzgebiet "Bürtenfluh-Arifluh", Lauwil
+5
 
 790.111
+
+GS 33.1449 vom 12. Dezember 2000
+Verordnung über das Naturschutzgebiet "Bürtenfluh-Arifluh", Lauwil
 
 GS 33.777 vom 14. September 1999
 Verordnung über das Naturschutzgebiet "Ermitage", Arlesheim
@@ -252,17 +245,19 @@ Reigoldswil und Titterten
 
 GS 33.1441 vom 12. Dezember 2000
 Verordnung über das Naturschutzgebiet "Muniloch-Aletenfluh", Lauwil
+GS 33.1445 vom 12. Dezember 2000
+Verordnung über das Naturschutzgebiet "Deigsberg", Lauwil
 
 GS 34.909 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Gillen", Reigoldswil
-84 - 1.1.2010
+GS 34.913 vom 9. Dezember 2002
+Verordnung über das Naturschutzgebiet "Baberten", Reigoldswil und Titterten
+85 - 1.9.2010
 
 6
 
 790.111
 
-GS 34.913 vom 9. Dezember 2002
-Verordnung über das Naturschutzgebiet "Baberten", Reigoldswil und Titterten
 GS 34.917 vom 9. Dezember 2002
 Verordnung über das Naturschutzgebiet "Geissrain", Gemeinde Reigoldswil
 GS 34.920 vom 9. Dezember 2002
@@ -290,6 +285,8 @@ Verordnung über das Naturschutzgebiet "Chienberg", Böckten, Gelterkinden,
 Rickenbach, Sissach und Wintersingen
 GS 35. 1036 vom 28. November 2006
 Verordnung über das Naturschutzgebiet "Farnsberg", Rickenbach und Ormalingen
+GS 36.52 vom 20. März 2007
+Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
 
 7
 
@@ -327,6 +324,10 @@ W enslingen
 GS 36.1277 vom 8. Dezember 2009
 Verordnung über das Naturschutzgebiet "Martiswald", Roggenburg
 
-GS 36.52 vom 20. März 2007
-Verordnung über das Naturschutzgebiet “Rumpel-Chlapfen”, Oltingen
-84 - 1.1.2010
+85 - 1.9.2010
+
+8
+GS 36.1284 vom 15. Dezember 2009
+Verordnung über das Naturschutzgebiet “Studenweid”, Liedertswil
+
+790.111
