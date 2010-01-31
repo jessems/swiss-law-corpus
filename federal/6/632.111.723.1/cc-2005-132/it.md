@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100101-it-pdf-a.pdf"
+version: "2010-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° gennaio 2010)
+del 27 gennaio 2005 (Stato 1° febbraio 2010)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -148,13 +148,19 @@ MMP
 VMP
 BUT
 
-115.80
-251.65
-566.65
+113.05
+244.40
+553.55
 
-136.90
-300.40
-724.45
+4
+5
+6
+
+2
+
+119.65
+271.45
+656.90
 
 (d )
 
@@ -175,28 +181,20 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-115.80
-251.65
-566.65
+113.05
+244.40
+553.55
 
-136.90
-300.40
-724.45
+119.65
+271.45
+656.90
 
 0.00
 0.00
 0.00
 
-3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
-
-4
-5
-6
-
-2
-
-Aggiornato dai n. I delle O del DFF del 26 feb. 2009 (RU 2009 861) e dell'8 gen. 2010
-(RU 2010 365).
+Aggiornato dai n. I delle O del DFF del 26 feb. 2009 (RU 2009 861) e del 12 feb. 2010,
+in vigore dal 1° feb. 2010 (RU 2010 359).
 RS 632.10 allegato
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
 per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
@@ -206,6 +204,7 @@ Contributi all’esportazione dei prodotti agricoli di base
 
 632.111.723.1
 
+3. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è inferiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
 
 Aliquota materie grasse del latte UE =
@@ -234,11 +233,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-648.70
+628.30
 
 =
 
-332.00
+324.10
 
 Altre esportazioni7
 
@@ -269,11 +268,11 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 =
 
-778.10
+714.70
 
 =
 
-392.30
+342.50
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -302,11 +301,11 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-687.50
+671.70
 
 =
 
-291.60
+279.10
 Aliquota
 (fr./100 kg)
 
@@ -337,14 +336,14 @@ b BUT ⋅ a VMP − b VMP ⋅ a BUT
 
 =
 
-880.00
+798.00
 
 =
 
-286.40
+255.90
 
-Fatto salvo l’art. 2 cpv. 2.
-Fatto salvo l’art. 2 cpv. 2.
+Fatto salvo l’art. 2 n. 2.
+Fatto salvo l’art. 2 n. 2.
 
 3
 
@@ -416,6 +415,7 @@ ex
 3048
 4019
 4021
+4029
 ex
 
 4
@@ -431,15 +431,16 @@ verso altri Paesi
 82.95
 156.73
 43.23
-59.80b
-59.80b
-59.80b
-59.80b
-59.80b
-59.80b
-59.80b
-59.80b
+59.55b
+59.55b
+59.55b
+59.55b
+59.55b
+59.55b
+59.55b
+59.55b
 28.80
+0.00
 0.00
 0.00
 0.00
@@ -457,27 +458,28 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-54.20
-54.20
-54.20
-54.20
-54.20
-54.20
-54.20
-54.20
+54.15
+54.15
+54.15
+54.15
+54.15
+54.15
+54.15
+54.15
 28.80
 0.00
 0.00
 14.65c, d
 18.89c
 0.00
-3.74c
+2.31c
 61.61c
-4.65c
-10.56c
-6.82c
+2.83c
+6.38c
+6.27c
 61.61c
 53.55c
+6.38c
 
 632.111.723.1
 
@@ -489,12 +491,11 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-4029
 6010
 6021
 6028
 9019
-1702. 9022
+9022
 9023
 9028
 9031
@@ -523,18 +524,16 @@ gli Stati membri dell’UE
 0.00
 0.00
 0.00
-0.00
 
 Per le esportazioni
 verso altri Paesi
 
-10.56c
 18.89c
 53.55c
 0.00
 0.00
 0.00
-4.65c
+2.83c
 18.89c
 53.55c
 0.00
