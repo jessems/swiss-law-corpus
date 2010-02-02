@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocole additionnel du 8 novembre 2001 à la Convention pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel concernant les autorités de contrôle et les flux transfrontières de données"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20080401-fr-pdf-a.pdf"
+version: "2010-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20100203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20100203-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,9 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 20 décembre 2007
 Entré en vigueur pour la Suisse le 1er avril 2008
 
-(Etat le 1er avril 2008)
+(Etat le 3
+
+février 2010)
 
 Préambule
 Les Parties au présent Protocole additionnel à la Convention pour la protection des
@@ -199,45 +201,61 @@ Traitement automatisé des données à caractère personnel
 concernant les autorités de contrôle et flux transfrontières
 de données. Prot. ad.
 
-Champ d’application le 7 mars 2008
+Champ d’application le 3 février 20103
 Etats parties
 
 Ratification
 
 Albanie
 Allemagne*
+Andorre
+Autriche
 Bosnie et Herzégovine
 Chypre
 Croatie
+Estonie
 France
 Hongrie
+Irlande
 Lettonie
+Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
+Monaco
 Pays-Basa
 Pologne
 Portugal
 République tchèque
 Roumanie
+Serbie
 Slovaquie
 Suède
 Suisse
 
 14 février
 12 mars
+6 mai
+4 avril
 31 mars
 17 mars
 21 juin
+28 juillet
 22 mai
 4 mai
+5 mai
 21 novembre
+28 janvier
 2 mars
 23 janvier
+26 septembre
+24 décembre
 8 septembre
 12 juillet
 11 janvier
 24 septembre
 15 février
+8 décembre
 24 juillet
 8 novembre
 20 décembre
@@ -246,71 +264,100 @@ Suisse
 
 a
 
+3
+
 Entrée en vigueur
 
 2005
 2003
+2008
+2008
 2006
 2004
 2005
+2009
 2007
 2005
+2009
 2007
+2010
 2004
 2007
+2008
+2008
 2004
 2005
 2007
 2003
 2006
+2008
 2002
 2001
 2007
 
 1er juin
 1er juillet
+1er septembre
+1er août
 1er juillet
 1er juillet
 1er octobre
+1er novembre
+1er septembre
 1er septembre
 1er septembre
 1er mars
+1er mai
 1er juillet
 1er mai
+1er janvier
+1er janvier
 1er janvier
 1er novembre
 1er mai
 1er juillet
 1er juin
+1er avril
 1er juillet
 1er juillet
 1er avril
 
 2005
 2004
-2006
-2004
-2005
-2007
-2005
 2008
+2008
+2006
+2004
+2005
+2009
+2007
+2005
+2009
+2008
+2010
 2004
 2007
+2009
+2009
 2005
 2005
 2007
 2004
 2006
+2009
 2004
 2004
 2008
 
-Réserves et déclarations
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe :
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 5
 
