@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Zusatzprotokoll vom 8. November 2001 zum Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bezüglich Aufsichtsbehörden und grenzüberschreitende Datenübermittlung"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20080401-de-pdf-a.pdf"
+version: "2010-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20100203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20100203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 20. Dezember 2007
 Inkrafttreten für die Schweiz am 1. April 2008
 
-(Stand am 1. April 2008)
+(Stand am 3. Februar 2010)
 
 Präambel
 Die Vertragsparteien dieses Zusatzprotokolls zum Übereinkommen zum Schutz des
@@ -45,9 +45,6 @@ Aufsichtsbehörden
 die Einhaltung jener innerstaatlichen Rechtsvorschriften zu gewährleisten, durch die
 die in Kapitel II und III des Übereinkommens bzw. in diesem Protokoll festgelegten
 Grundsätze umgesetzt werden.
-2. a.
-
-Zu diesem Zweck sind die besagten Behörden insbesondere befugt, Ermittlungen durchzuführen und einzuschreiten sowie Klagen anzustrengen bzw.
 
 AS 2008 731; BBl 2003 2101
 1
@@ -64,13 +61,15 @@ SR 0.235.1
 
 Datenschutz
 
+2. a.
+
+Zu diesem Zweck sind die besagten Behörden insbesondere befugt, Ermittlungen durchzuführen und einzuschreiten sowie Klagen anzustrengen bzw.
 den zuständigen Justizbehörden Verstösse gegen innerstaatliche Rechtsvorschriften, die der Umsetzung der Grundsätze gemäss Absatz 1 Artikel 1 dieses Protokolls dienen, zur Kenntnis zu bringen.
+
 b.
 
-Jede Aufsichtsbehörde hört innerhalb ihres Zuständigkeitsbereiches die
-Beschwerden von Personen in Bezug auf den Schutz ihrer Rechte und
-grundlegenden Freiheiten hinsichtlich der Verarbeitung personenbezogener
-Daten an.
+Jede Aufsichtsbehörde hört innerhalb ihres Zuständigkeitsbereiches die Beschwerden von Personen in Bezug auf den Schutz ihrer Rechte und grundlegenden Freiheiten hinsichtlich der Verarbeitung personenbezogener Daten
+an.
 
 3. Die Aufsichtsbehörden sind bei der Wahrnehmung ihrer Aufgaben völlig unabhängig.
 4. Entscheidungen der Aufsichtsbehörden, die zu Beschwerden Anlass geben,
@@ -91,6 +90,9 @@ dieser Staat bzw. diese Organisation einen angemessenen Schutz für die beabsich
 2. Abweichend von den Bestimmungen gemäss Absatz 1 des Artikels 2 dieses
 Protokolls kann jede Vertragspartei die Übermittlung personenbezogener Daten
 zulassen:
+
+2
+
 a.
 
 sofern dies im innerstaatlichen Recht vorgesehen ist:
@@ -104,22 +106,19 @@ Klauseln ergeben können, von dem für die Übermittlung Verantwortlichen
 getroffen werden und diese nach Auffassung der zuständigen Behörde und
 in Übereinstimmung mit dem innerstaatlichen Recht angemessen sind.
 
+Bei der automatischen Verarbeitung personenbezogener Daten
+bezüglich Aufsichtsbehörden und grenzüberschreitende
+Datenübermittlung. Zusatzprotokoll
+
 Art. 3
+
+0.235.11
 
 Schlussbestimmungen
 
 1. Die Vertragsparteien betrachten die Bestimmungen gemäss Artikel 1 und 2 dieses
 Protokolls als Zusatzartikel des Übereinkommens, und sämtliche Bestimmungen des
 Übereinkommens gelten entsprechend.
-
-2
-
-Bei der utomatischen Verarbeitung personenbezogener Daten
-bezüglich Aufsichtsbehörden und grenzüberschreitende
-Datenübermittlung. Zusatzprot.
-
-0.235.11
-
 2. Dieses Protokoll liegt für alle Signatarstaaten des Übereinkommens zur Unterzeichnung auf. Nachdem die Europäischen Gemeinschaften dem Übereinkommen
 unter den darin vorgesehenen Bedingungen beigetreten sind, können sie dieses
 Protokoll unterzeichnen. Dieses Protokoll bedarf der Ratifikation, Annahme oder
@@ -145,9 +144,8 @@ Nach Inkrafttreten dieses Protokolls kann jeder Staat, der dem Übereinkommen be
 
 b.
 
-Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats, wobei die Beitrittsurkunde am ersten Tag des
-Monats wirksam wird, der auf eine Frist von drei Monaten, gerechnet vom
-Tag ihrer Hinterlegung, folgt.
+Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde beim Generalsekretär des Europarats, wobei die Beitrittsurkunde am ersten Tag des Monats wirksam wird, der auf eine Frist von drei Monaten, gerechnet vom Tag
+ihrer Hinterlegung, folgt.
 
 5. a.
 
@@ -167,6 +165,12 @@ b.
 
 jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
 
+3
+
+0.235.11
+
+Datenschutz
+
 c.
 
 jeden Zeitpunkt des Inkrafttretens dieses Protokolls gemäss Artikel 3;
@@ -175,12 +179,6 @@ d.
 
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Protokoll.
-
-3
-
-0.235.11
-
-Datenschutz
 
 Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichner dieses Protokoll
 unterschrieben.
@@ -194,11 +192,11 @@ allen zum Beitritt zum Übereinkommen eingeladenen Staaten beglaubigte Abschrift
 
 0.235.11
 
-Bei der utomatischen Verarbeitung personenbezogener Daten
+Bei der automatischen Verarbeitung personenbezogener Daten
 bezüglich Aufsichtsbehörden und grenzüberschreitende
-Datenübermittlung. Zusatzprot.
+Datenübermittlung. Zusatzprotokoll
 
-Geltungsbereich am 7. März 2008
+Geltungsbereich am 3. Februar 20104
 Vertragsstaaten
 
 Ratifikation
@@ -206,19 +204,27 @@ Ratifikation
 Inkrafttreten
 
 Albanien
+Andorra
 Bosnien und Herzegowina
 Deutschland*
+Estland
 Frankreich
+Irland
 Kroatien
 Lettland
+Liechtenstein
 Litauen
 Luxemburg
+Mazedonien
+Monaco
 Niederlandea
+Österreich
 Polen
 Portugal
 Rumänien
 Schweden
 Schweiz
+Serbien
 Slowakei
 Tschechische Republik
 Ungarn
@@ -226,20 +232,32 @@ Zypern
 
 14. Februar
 2005
+6. Mai
+2008
 31. März
 2006
 12. März
 2003
+28. Juli
+2009
 22. Mai
 2007
+5. Mai
+2009
 21. Juni
 2005
 21. November 2007
+28. Januar
+2010
 2. März
 2004
 23. Januar
 2007
+26. September 2008
+24. Dezember 2008
 8. September 2004
+4. April
+2008
 12. Juli
 2005
 11. Januar
@@ -248,6 +266,7 @@ Zypern
 2006
 8. November 2001
 20. Dezember 2007
+8. Dezember 2008
 24. Juli
 2002
 24. September 2003
@@ -258,21 +277,32 @@ Zypern
 
 1. Juni
 2005
+1. September 2008
 1. Juli
 2006
 1. Juli
 2004
+1. November 2009
 1. September 2007
+1. September 2009
 1. Oktober
 2005
 1. März
 2008
+1. Mai
+2010
 1. Juli
 2004
 1. Mai
 2007
 1. Januar
+2009
+1. Januar
+2009
+1. Januar
 2005
+1. August
+2008
 1. November 2005
 1. Mai
 2007
@@ -282,6 +312,8 @@ Zypern
 2004
 1. April
 2008
+1. April
+2009
 1. Juli
 2004
 1. Juli
@@ -294,12 +326,17 @@ Zypern
 
 a
 
+4
+
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
+und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 

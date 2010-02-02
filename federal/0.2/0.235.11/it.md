@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocollo aggiuntivo dell' 8 novembre 2001 alla Convenzione per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale concernente le autorità di controllo e i flussi internazionali di dati"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20080401-it-pdf-a.pdf"
+version: "2010-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20100203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20100203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Strumento di ratifica depositato dalla Svizzera il 20 dicembre 2007
 Entrato in vigore per la Svizzera il 1o aprile 2008
 
-(Stato 1° aprile 2008)
+(Stato 3 febbraio 2010)
 
 Preambolo
 Le Parti al presente Protocollo aggiuntivo alla Convenzione per la protezione delle
@@ -122,7 +122,7 @@ Il presente Protocollo entra in vigore il primo giorno del mese che segue la
 scadenza di un periodo di tre mesi a contare dalla data in cui cinque dei suoi
 
 Protezione delle persone in relazione all’elaborazione
-automatica dei datia carattere personale – Prot. addizionale
+automatica dei datia carattere personale. Prot. addizionale
 
 0.235.11
 
@@ -194,44 +194,60 @@ Comunità europea e a ogni Stato invitato ad aderire alla Convenzione.
 
 Protezione dei dati
 
-Campo d’applicazione il 7 marzo 2008
+Campo di applicazione il 3 febbraio 20104
 Stati partecipanti
 
 Ratifica
 
 Albania
-Bosnia ed Erzegovina
+Andorra
+Austria
+Bosnia e Erzegovina
+Ceca, Repubblica
 Cipro
 Croazia
+Estonia
 Francia
 Germania*
+Irlanda
 Lettonia
+Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
+Monaco
 Paesi Bassia
 Polonia
 Portogallo
-Repubblica ceca
 Romania
+Serbia
 Slovacchia
 Svezia
 Svizzera
 Ungheria
 
 14 febbraio
+6 maggio
+4 aprile
 31 marzo
+24 settembre
 17 marzo
 21 giugno
+28 luglio
 22 maggio
 12 marzo
+5 maggio
 21 novembre
+28 gennaio
 2 marzo
 23 gennaio
+26 settembre
+24 dicembre
 8 settembre
 12 luglio
 11 gennaio
-24 settembre
 15 febbraio
+8 dicembre
 24 luglio
 8 novembre
 20 dicembre
@@ -243,64 +259,80 @@ a
 
 4
 
+4
+
 Entrata in vigore
 
 2005
+2008
+2008
 2006
+2003
+2004
+2005
+2009
+2007
+2003
+2009
+2007
+2010
+2004
+2007
+2008
+2008
 2004
 2005
 2007
-2003
-2007
-2004
-2007
-2004
-2005
-2007
-2003
 2006
+2008
 2002
 2001
 2007
 2005
 
 1° giugno
+2005
+1° settembre 2008
+1° agosto
+2008
 1° luglio
+2006
 1° luglio
+2004
+1° luglio
+2004
 1° ottobre
-1° settembre
+2005
+1° novembre 2009
+1° settembre 2007
 1° luglio
+2004
+1° settembre 2009
 1° marzo
-1° luglio
+2008
 1° maggio
-1° gennaio
-1° novembre
-1° maggio
+2010
 1° luglio
+2004
+1° maggio
+2007
+1° gennaio 2009
+1° gennaio 2009
+1° gennaio 2005
+1° novembre 2005
+1° maggio
+2007
 1° giugno
-1° luglio
-1° luglio
+2006
 1° aprile
-1° settembre
-
-2005
-2006
+2009
+1° luglio
 2004
-2005
-2007
+1° luglio
 2004
+1° aprile
 2008
-2004
-2007
-2005
-2005
-2007
-2004
-2006
-2004
-2004
-2008
-2005
+1° settembre 2005
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
@@ -308,3 +340,6 @@ può essere consultato sul sito Internet del Consiglio d’Europa: http://conven
 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
