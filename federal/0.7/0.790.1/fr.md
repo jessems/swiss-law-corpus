@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accord du 22 avril 1968 sur le sauvetage des astronautes, le retour des astronautes et la restitution des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2004-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20041118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20041118-fr-pdf-a.pdf"
+version: "2010-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,9 @@ Approuvé par l’Assemblée fédérale le 2 octobre 19691
 Instrument de ratification déposé par la Suisse le 18 décembre 1969
 Entrée en vigueur pour la Suisse le 18 décembre 1969
 
-(Etat le 5 avril 2005)
+(Etat le 4
+
+février 2010)
 
 Les Parties contractantes,
 Notant l’importance considérable du Traité2 sur les principes régissant les activités
@@ -49,8 +51,9 @@ dont elle dispose;
 
 b.
 
-En informera immédiatement le Secrétaire général de l’Organisation des Nations Unies à qui il appartiendra de diffuser cette information sans délai par
-tous les moyens de communication appropriés dont il dispose.
+En informera immédiatement le Secrétaire général de l’Organisation des
+Nations Unies à qui il appartiendra de diffuser cette information sans délai
+par tous les moyens de communication appropriés dont il dispose.
 
 RO 1970 99; FF 1969 I 865
 1
@@ -72,7 +75,8 @@ l’Organisation des Nations Unies des mesures qu’elle prend et des progrès r
 Si l’aide de l’autorité de lancement peut faciliter un prompt sauvetage ou contribuer
 sensiblement à l’efficacité des opérations de recherche et de sauvetage, l’autorité de
 lancement coopérera avec la Partie contractante afin que ces opérations de recherche
-et de sauvetage soient menées avec efficacité. Ces opérations auront lieu sous la direction et le contrôle de la Partie contractante, qui agira en consultation étroite et
+et de sauvetage soient menées avec efficacité. Ces opérations auront lieu sous la
+direction et le contrôle de la Partie contractante, qui agira en consultation étroite et
 continue avec l’autorité de lancement.
 Art. 3
 Si l’on apprend ou si l’on constate que l’équipage d’un engin spatial a amerri en
@@ -108,16 +112,15 @@ extra-atmosphérique ou les éléments constitutifs desdits objets trouvés au-d
 limites territoriales de l’autorité de lancement seront remis aux représentants de
 l’autorité de lancement ou tenus à leur disposition, ladite autorité devant fournir, sur
 demande, des données d’identification avant que ces objets ne lui soient restitués.
-4. Nonobstant les dispositions des paragraphes 2 et 3 du présent article, toute Partie
-contractante qui a des raisons de croire qu’un objet spatial ou des éléments constitutifs dudit objet qui ont été découverts sur un territoire relevant de sa juridiction ou
-qu’elle a récupérés en tout autre lieu sont, par leur nature, dangereux ou délétères,
-peut en informer l’autorité de lancement, qui prendra immédiatement des mesures
-efficaces, sous la direction et le contrôle de ladite Partie contractante, pour éliminer
-tout danger possible de préjudice.
+4. Nonobstant les dispositions des par. 2 et 3 du présent article, toute Partie contractante qui a des raisons de croire qu’un objet spatial ou des éléments constitutifs dudit
+objet qui ont été découverts sur un territoire relevant de sa juridiction ou qu’elle a
+récupérés en tout autre lieu sont, par leur nature, dangereux ou délétères, peut en
+informer l’autorité de lancement, qui prendra immédiatement des mesures efficaces,
+sous la direction et le contrôle de ladite Partie contractante, pour éliminer tout danger possible de préjudice.
 5. Les dépenses engagées pour remplir les obligations concernant la récupération et
 la restitution d’un objet spatial ou d’éléments constitutifs dudit objet conformément
-aux dispositions des paragraphes 2 et 3 du présent article seront à la charge de
-l’autorité de lancement.
+aux dispositions des par. 2 et 3 du présent article seront à la charge de l’autorité de
+lancement.
 Art. 6
 Aux fins du présent Accord, l’expression «autorités de lancement» vise l’Etat responsable du lancement, ou, si une organisation intergouvernementale internationale
 est responsable du lancement, la dite organisation, pourvu qu’elle déclare accepter
@@ -128,13 +131,14 @@ d’utilisation de l’espace extra-atmosphérique, y compris la Lune et les aut
 célestes.
 Art. 7
 1. Le présent Accord est ouvert à la signature de tous les Etats. Tout Etat qui n’aura
-pas signé le présent Accord avant son entrée en vigueur conformément au paragraphe 3 du présent article pourra y adhérer à tout moment.
+pas signé le présent Accord avant son entrée en vigueur conformément au par. 3 du
+présent article pourra y adhérer à tout moment.
 2. Le présent Accord sera soumis à la ratification des Etats signataires. Les instruments de ratification et les instruments d’adhésion seront déposés auprès des Gouvernements des Etats-Unis d’Amérique, du Royaume-Uni de Grande-Bretagne et
 d’Irlande du Nord et de l’Union des Républiques socialistes soviétiques, qui sont
 désignés comme étant les gouvernements dépositaires.
-3. Le présent Accord entrera en vigueur lorsque cinq gouvernements, y compris ceux
-qui sont désignés comme étant les gouvernements dépositaires aux termes du présent
-Accord, auront déposé leurs instruments de ratification.
+3. Le présent Accord entrera en vigueur lorsque cinq gouvernements, y compris
+ceux qui sont désignés comme étant les gouvernements dépositaires aux termes du
+présent Accord, auront déposé leurs instruments de ratification.
 4. Pour les Etats dont les instruments de ratification ou d’adhésion seront déposés
 après l’entrée en vigueur du présent Accord, celui-ci prendra effet à la date du dépôt
 de leurs instruments de ratification ou d’adhésion.
@@ -150,7 +154,7 @@ signé le présent Accord ou y auront adhéré de la date de chaque signature, d
 du dépôt de chaque instrument de ratification du présent Accord ou d’adhésion au
 présent Accord, de la date d’entrée en vigueur de l’Accord ainsi que de toute autre
 communication.
-6. Le présent Accord sera enregistré par les gouvernements dépositaires conformément à l’Article 102 de la Charte des Nations Unies3.
+6. Le présent Accord sera enregistré par les gouvernements dépositaires conformément à l’Art. 102 de la Charte des Nations Unies3.
 Art. 8
 Tout Etat partie au présent Accord peut proposer des amendements à l’Accord. Les
 amendements prendront effet à l’égard de chaque Etat partie à l’Accord acceptant les
@@ -182,19 +186,16 @@ RS 0.120
 Sauvetage et retour des astronautes ainsi que la restitution des objets
 lancés dans l’espace extra-atmosphérique
 
-Champ d’application le 18 mars 2005
+Champ d’application le 4 février 20104
 Etats parties
 
-Ratification
+Ratification5
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Afrique du Sud
-Agence spatiale européenne
-(ASE)
+Agence spatiale européenne (ASE)
 Allemagne
 Antigua-et-Barbuda
 Argentine
@@ -223,24 +224,8 @@ El Salvador
 Equateur
 Espagne
 Etats-Unis
-Fidji
-Finlande
-France
-Gabon
-Gambie
-Grèce
-Guinée-Bissau
-Guyana
-Hongrie**
 
 24 septembre
-
-1969
-
-24 septembre
-
-1969
-
 25 juin
 17 février
 26 décembre
@@ -270,16 +255,13 @@ Hongrie**
 7 mars
 26 février
 3 décembre
-14 juillet
-10 septembre
-31 décembre
-2 avril
-26 juillet
-7 juillet
-14 octobre
-30 mai
-4 juin
 
+4
+5
+
+Entrée en vigueur
+
+1969
 1975
 1972
 1988 S
@@ -309,16 +291,8 @@ Hongrie**
 1969
 2001 A
 1968
-1972 S
-1970
-1975 A
-1969 A
-1968 A
-1975
-1976 A
-1969
-1969
 
+24 septembre
 31 décembre
 17 février
 1er novembre
@@ -348,16 +322,8 @@ Hongrie**
 7 mars
 26 février
 3 décembre
-10 octobre
-10 septembre
-31 décembre
-2 avril
-3 décembre
-7 juillet
-14 octobre
-30 mai
-4 juin
 
+1969
 1975
 1972
 1981
@@ -387,117 +353,133 @@ Hongrie**
 1969
 2001
 1968
-1970
-1970
-1975
-1969
-1968
-1975
-1976
-1969
-1969
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+Les instruments de ratification ou d’adhésion ou les déclarations de succession sont
+déposés auprès des Gouvernements des Etats-Unis, du Royaume-Uni et de la Fédération
+de Russie, soit simultanément, soit à des dates différentes, ou seulement auprès de l’un ou
+de plusieurs des Gouvernements précités. Les dates figurant dans la présente liste sont
+celles qui sont relatives à la première ratification, adhésion ou déclaration de succession
+intervenue.
+
 5
 
 0.790.1
 
-Etats parties
-
 Droit spatial
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+EUMETSAT
+Fidji
+Finlande
+France
+Gabon
+Gambie
+Grèce
+Guinée-Bissau
+Guyana
+Hongrie**
 Inde
-9 juillet
 Indonésie
-27 juin
 Iran
-21 décembre
 Iraq
-12 mars
 Irlande
-29 août
 Islande
-4 décembre
 Israël
-19 décembre
 Italie
-31 mars
 Japon
-20 juin
 Kazakhstan
-11 juillet
 Koweït*
-7 juin
 Laos
-27 novembre
 Liban
-31 mars
+Libye
 Madagascar
-11 février
 Maldives
-3 avril
 Maroc
-20 novembre
 Maurice
-16 avril
 Mexique
-11 mars
 Mongolie**
-31 janvier
+Monténégro
 Népal
-11 juillet
 Niger
-15 janvier
 Nigéria
-26 février
 Norvège
-20 avril
 Nouvelle-Zélande
-8 juillet
 Pakistan
-17 octobre
 Papouasie-Nouvelle-Guinée
-27 octobre
 Pays-Bas
-17 février
 Antilles néerlandaises
-17 février
-Arubac
-20 décembre
+Aruba
 Pérou
-21 mars
 Pologne
-14 février
 Portugal
+
+19 décembre
+14 juillet
+10 septembre
+31 décembre
+2 avril
+26 juillet
+7 juillet
+14 octobre
+30 mai
+4 juin
+9 juillet
+27 juin
+21 décembre
+12 mars
+29 août
+4 décembre
+19 décembre
+31 mars
+20 juin
+11 juillet
+7 juin
+27 novembre
+31 mars
+10 décembre
+11 février
+3 avril
+20 novembre
+16 avril
+11 mars
+31 janvier
+9 janvier
+11 juillet
+15 janvier
+26 février
+20 avril
+8 juillet
+17 octobre
+27 octobre
+17 février
+17 février
+20 décembre
+21 mars
+14 février
 25 mars
-République tchèque
-29 septembre
-Roumanie*
-28 juin
-Royaume-Uni
-3 décembre
-Anguilla
-3 décembre
-Territoires sous la
-souveraineté territoriale
-du Royaume-Uni
-3 décembre
-Russie
-3 décembre
-Saint-Marin
-10 août
-Saint-Vincent-et-les Grenadines13 mai
-Serbie-et-Monténégro
-27 avril
-Seychelles
-5 janvier
+
 6
 
 Entrée en vigueur
 
+2005
+1972 S
+1970
+1975 A
+1969 A
+1968 A
+1975
+1976 A
+1969
+1969
 1979 A
 1999 A
 1970
@@ -511,12 +493,14 @@ Entrée en vigueur
 1972 A
 1972
 1969
+2009 A
 1969
 1970
 1970
 1969 A
 1969
 1969
+2007 S
 1968
 1969
 1973
@@ -530,11 +514,17 @@ Entrée en vigueur
 1979 A
 1969
 1970
-1993 S
-1971
-1968
-1968
 
+19 décembre
+10 octobre
+10 septembre
+31 décembre
+2 avril
+3 décembre
+7 juillet
+14 octobre
+30 mai
+4 juin
 9 juillet
 27 juin
 21 décembre
@@ -548,12 +538,14 @@ Entrée en vigueur
 7 juin
 27 novembre
 31 mars
+10 décembre
 11 février
 3 avril
 20 novembre
 16 avril
 11 mars
 31 janvier
+3 juin
 3 décembre
 15 janvier
 26 février
@@ -567,11 +559,17 @@ Entrée en vigueur
 21 mars
 14 février
 25 mars
-1er janvier
-28 juin
-3 décembre
-3 décembre
 
+2005
+1970
+1970
+1975
+1969
+1968
+1975
+1976
+1969
+1969
 1979
 1999
 1970
@@ -585,12 +583,14 @@ Entrée en vigueur
 1972
 1972
 1969
+2009
 1969
 1970
 1970
 1969
 1969
 1969
+2006
 1968
 1969
 1973
@@ -604,31 +604,6 @@ Entrée en vigueur
 1979
 1969
 1970
-1993
-1971
-1968
-1968
-
-1968
-1968
-1970
-1999 S
-1992 S
-1978 A
-
-3 décembre
-3 décembre
-10 août
-3 décembre
-1er mars
-5 janvier
-
-1968
-1968
-1970
-1968
-1971
-1978
 
 0.790.1
 
@@ -642,6 +617,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+République tchèque
+Roumanie*
+Royaume-Uni
+Anguilla
+Territoires sous la
+souveraineté territoriale
+du Royaume-Uni
+Russie
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Serbie
+Seychelles
 Singapour
 Slovénie
 Suède
@@ -651,10 +638,37 @@ Syrie
 Thaïlande
 Tonga
 Tunisie
+Turquie
 Ukraine
 Uruguay
 Zambie
 
+29 septembre
+28 juin
+3 décembre
+3 décembre
+
+1993 S
+1971
+1968
+1968
+
+1er janvier
+28 juin
+3 décembre
+3 décembre
+
+1993
+1971
+1968
+1968
+
+3 décembre
+3 décembre
+10 août
+13 mai
+27 avril
+5 janvier
 10 septembre
 27 mai
 21 juillet
@@ -664,12 +678,17 @@ Zambie
 26 mai
 22 juin
 10 février
+6 décembre
 16 janvier
 25 février
 20 août
 
-Entrée en vigueur
-
+1968
+1968
+1970
+1999 S
+1992 S
+1978 A
 1976 A
 1992 S
 1969 A
@@ -679,10 +698,17 @@ Entrée en vigueur
 1969 A
 1971 S
 1971
+2006
 1969
 1969
 1973 A
 
+3 décembre
+3 décembre
+10 août
+3 décembre
+1er mars
+5 janvier
 10 septembre
 1er janvier
 21 juillet
@@ -692,10 +718,17 @@ Entrée en vigueur
 26 mai
 4 juin
 10 février
+6 décembre
 16 janvier
 25 février
 20 août
 
+1968
+1968
+1970
+1968
+1971
+1978
 1976
 1993
 1969
@@ -705,33 +738,36 @@ Entrée en vigueur
 1969
 1970
 1971
+2006
 1969
 1969
 1973
 
-* Réserves et déclarations.
-** Objections.
+*
+**
 
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+a
+
+b
+
+Entrée en vigueur
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a
 Du 3 déc. 1968 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
 Kong est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b
 Du 25 mars 1970 au 19 déc. 1999, la Conv. était applicable à Macao sur la base d’une
 déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
 RAS Macao à partir du 20 déc. 1999.
-c
-Au 1er janv. 1986, l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis
-son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 7
 

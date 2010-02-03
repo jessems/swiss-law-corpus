@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Übereinkommen vom 22. April 1968 über die Rettung und die Rückführung von Raumfahrern sowie die Rückgabe von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2004-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20041118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20041118-de-pdf-a.pdf"
+version: "2010-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 2. Oktober 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Dezember 1969
 In Kraft getreten für die Schweiz am 18. Dezember 1969
 
-(Stand am 5. April 2005)
+(Stand am 4. Februar 2010)
 
 Die Vertragsparteien,
 Eingedenk der grossen Bedeutung des Vertrags3 über die Grundsätze zur Regelung
@@ -39,7 +39,8 @@ Art. 1
 Erfährt oder entdeckt eine Vertragspartei, dass die Besatzung eines Raumfahrzeugs
 in einem ihrer Hoheitsgewalt unterstehenden Gebiet oder auf hoher See oder an
 einem anderen keiner staatlichen Hoheitsgewalt unterstehenden Ort einen Unfall
-erlitten hat oder in Not ist oder eine unbeabsichtigte oder Notlandung oder wasserung vorgenommen hat, so unterrichtet sie sofort
+erlitten hat oder in Not ist oder eine unbeabsichtigte oder Notlandung oder
+-wasserung vorgenommen hat, so unterrichtet sie sofort
 a)
 
 die Startbehörde oder gibt, falls sie die Startbehörde nicht feststellen und
@@ -49,7 +50,8 @@ bekannt;
 
 AS 1970 95; BBl 1969 I 857
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1970 85
 3
@@ -177,13 +179,12 @@ SR 0.120
 Rettung und Rückführung von Raumfahrern sowie Rückgabe
 von in den Weltraum gestarteten Gegenständen
 
-Geltungsbereich am 18. März 2005
+Geltungsbereich am 4. Februar 20105
 Vertragsstaaten
 
-Ratifikation5
+Ratifikation6
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Ägypten
 11. Dezember 1968
@@ -219,16 +220,15 @@ Bulgarien
 2. April
 1969
 Chile
-8. Oktober
-1981
+8. Oktober 1981
 China
 20. Dezember 1988 B
 Hongkonga
 3. Juni
 1997
-Macaub
 13. Oktober
 1999
+Macaub
 Dänemark
 6. Mai
 1969
@@ -241,10 +241,12 @@ Ecuador
 El Salvador
 19. Februar
 1970
+EUMETSAT
+19. Dezember 2005
 Europäische Weltraum-Organisation
+(ESA)
 25. Juni
 1975
-(ESA)
 Fidschi
 14. Juli
 1972 N
@@ -267,20 +269,11 @@ Guinea-Bissau
 Guyana
 30. Mai
 1969
-Indien
-9. Juli
-1979 B
-Indonesien
-27. Juni
-1999 B
-Irak
-12. März
-1970 B
-Iran
-21. Dezember 1970
-5
 
-In-Kraft-Treten
+5
+6
+
+Inkrafttreten
 
 11. Dezember 1968
 1. November 1981
@@ -303,8 +296,7 @@ In-Kraft-Treten
 1973
 2. April
 1969
-8. Oktober
-1981
+8. Oktober 1981
 20. Dezember 1988
 1. Juli
 1997
@@ -317,9 +309,9 @@ In-Kraft-Treten
 1969
 19. Februar
 1970
+19. Dezember 2005
 31. Dezember 1975
-10. Oktober
-1970
+10. Oktober 1970
 10. September 1970
 31. Dezember 1975
 2. April
@@ -327,18 +319,12 @@ In-Kraft-Treten
 3. Dezember 1968
 7. Juli
 1975
-14. Oktober
-1976
+14. Oktober 1976
 30. Mai
 1969
-9. Juli
-1979
-27. Juni
-1999
-12. März
-1970
-21. Dezember 1970
 
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 Die Ratifikations- oder Beitrittsurkunden oder Nachfolgeerklärungen werden bei den
 Regierungen der Vereinigten Staaten von Amerika, des Vereinigten Königreichs und der
 Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten
@@ -354,13 +340,16 @@ Weltraumrecht
 
 Vertragsstaaten
 
-Ratifikation5
+Ratifikation6
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Indien
+Indonesien
+Irak
+Iran
 Irland
 Island
 Israel
@@ -374,16 +363,18 @@ Kuba
 Kuwait*
 Laos
 Libanon
+Libyen
 Madagaskar
 Malediven
 Marokko
 Mauritius
 Mexiko
 Mongolei**
+Montenegro
 Nepal
 Neuseeland
 Niederlande
-Arubac
+Aruba
 Niederländische Antillen
 Niger
 Nigeria
@@ -398,14 +389,14 @@ Rumänien*
 Russland
 Sambia
 San Marino
-Schweden
-Schweiz
-Serbien und Montenegro
-Seychellen
-Singapur
-Slowenien
-Spanien
 
+9. Juli
+1979 B
+27. Juni
+1999 B
+12. März
+1970 B
+21. Dezember 1970
 29. August
 1968
 4. Dezember 1969
@@ -429,6 +420,7 @@ Spanien
 27. November 1972
 31. März
 1969
+10. Dezember 2009 B
 11. Februar
 1969
 3. April
@@ -440,6 +432,8 @@ Spanien
 1969
 31. Januar
 1969
+9. Januar
+2007 N
 11. Juli
 1968
 8. Juli
@@ -474,19 +468,14 @@ Spanien
 1973 B
 10. August
 1970
-21. Juli
-1969 B
-18. Dezember 1969
-27. April
-1992 N
-5. Januar
-1978 B
-10. September 1976 B
-27. Mai
-1992 N
-26. Februar
-2001 B
 
+9. Juli
+1979
+27. Juni
+1999
+12. März
+1970
+21. Dezember 1970
 3. Dezember 1968
 4. Dezember 1969
 19. Dezember 1969
@@ -509,6 +498,7 @@ Spanien
 27. November 1972
 31. März
 1969
+10. Dezember 2009
 11. Februar
 1969
 3. April
@@ -520,6 +510,8 @@ Spanien
 1969
 31. Januar
 1969
+3. Juni
+2006
 3. Dezember 1968
 8. Juli
 1969
@@ -537,10 +529,8 @@ Spanien
 1970
 19. Februar
 1970
-17. Oktober
-1973
-27. Oktober
-1980
+17. Oktober 1973
+27. Oktober 1980
 21. März
 1979
 14. Februar
@@ -554,6 +544,86 @@ Spanien
 1973
 10. August
 1970
+
+6
+
+0.790.1
+
+Rettung und Rückführung von Raumfahrern sowie Rückgabe
+von in den Weltraum gestarteten Gegenständen
+
+Vertragsstaaten
+
+Ratifikation6
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Schweden
+Schweiz
+Serbien
+Seychellen
+Singapur
+Slowenien
+Spanien
+St. Vincent und die Grenadinen
+Südafrika
+Swasiland
+Syrien
+Thailand
+Tonga
+Tschechische Republik
+Tunesien
+Türkei
+Ukraine
+Ungarn**
+Uruguay
+Vereinigte Staaten
+Vereinigtes Königreich
+Anguilla
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+Zypern
+
+21. Juli
+1969 B
+18. Dezember 1969
+27. April
+1992 N
+5. Januar
+1978 B
+10. September 1976 B
+27. Mai
+1992 N
+26. Februar
+2001 B
+13. Mai
+1999 N
+24. September 1969
+9. Juni
+1969 B
+14. August
+1969
+26. Mai
+1969 B
+22. Juni
+1971 N
+29. September 1993 N
+10. Februar
+1971
+6. Dezember 2006
+16. Januar
+1969
+4. Juni
+1969
+25. Februar
+1969
+3. Dezember 1968
+3. Dezember 1968
+3. Dezember 1968
+
 21. Juli
 1969
 18. Dezember 1969
@@ -566,84 +636,6 @@ Spanien
 1993
 26. Februar
 2001
-
-6
-
-0.790.1
-
-Rettung und Rückführung von Raumfahrern sowie Rückgabe
-von in den Weltraum gestarteten Gegenständen
-
-Vertragsstaaten
-
-Ratifikation5
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-St. Vincent und die Grenadinen
-13. Mai
-1999 N
-Südafrika
-24. September 1969
-Swasiland
-9. Juni
-1969 B
-Syrien
-14. August
-1969
-Thailand
-26. Mai
-1969 B
-Tonga
-22. Juni
-1971 N
-Tschechische Republik
-29. September 1993 N
-Tunesien
-10. Februar
-1971
-Ukraine
-16. Januar
-1969
-Ungarn**
-4. Juni
-1969
-Uruguay
-25. Februar
-1969
-Vereinigte Staaten
-3. Dezember 1968
-Vereinigtes Königreich
-3. Dezember 1968
-Anguilla
-3. Dezember 1968
-Britische Salomon-Inseln
-3. Dezember 1968
-Brunei
-3. Dezember 1968
-Dominica
-3. Dezember 1968
-Grenada
-3. Dezember 1968
-St. Christoph und Nevis (St. Kitts
-und Nevis)
-3. Dezember 1968
-St. Lucia
-3. Dezember 1968
-Zypern
-17. Dezember 1970
-*
-**
-
-a
-
-b
-
-c
-
-In-Kraft-Treten
-
 3. Dezember 1968
 24. September 1969
 9. Juni
@@ -658,6 +650,7 @@ In-Kraft-Treten
 1993
 10. Februar
 1971
+6. Dezember 2006
 16. Januar
 1969
 4. Juni
@@ -667,13 +660,19 @@ In-Kraft-Treten
 3. Dezember 1968
 3. Dezember 1968
 3. Dezember 1968
-3. Dezember 1968
-3. Dezember 1968
-3. Dezember 1968
-3. Dezember 1968
-3. Dezember 1968
+
 3. Dezember 1968
 17. Dezember 1970
+
+3. Dezember 1968
+17. Dezember 1970
+
+*
+**
+
+a
+
+b
 
 Vorbehalte und Erklärungen.
 Einwendungen.
@@ -690,10 +689,6 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft
-nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.
 
 7
 
