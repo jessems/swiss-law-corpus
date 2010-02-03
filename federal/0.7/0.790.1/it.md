@@ -4,8 +4,8 @@ sr: "0.790.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/95_99_99"
 title: "Accordo del 22 aprile 1968 sul salvataggio ed il ricupero dei cosmonauti nonché sulla restituzione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2004-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20041118/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20041118-it-pdf-a.pdf"
+version: "2010-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/95_99_99/20100204/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-95_99_99-20100204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 2 ottobre 19692
 Strumento di ratificazione depositato dalla Svizzera il 18 dicembre 1969
 Entrato in vigore per la Svizzera il 18 dicembre 1969
 
-(Stato 5 aprile 2005)
+(Stato 4 febbraio 2010)
 
 Gli Stati partecipi del presente Accordo,
 riconosciuta l’importanza considerevole del Trattato3 sulle norme per l’esplorazione
@@ -89,8 +89,7 @@ ottenuti.
 Art. 4
 Qualora l’equipaggio di un veicolo spaziale venga a trovarsi, per incidenti, difficoltà,
 atterraggio o ammaraggio di emergenza o involontario, nella circoscrizione territoriale di competenza di una Parte contraente o in alto mare, come pure in qualsiasi
-altro luogo che non è sottoposto alla giurisdizione di uno Stato, esso è immediatamente restituito, con tutte le misure di sicurezza possibili, ai rappresentanti
-dell’autorità di lancio.
+altro luogo che non è sottoposto alla giurisdizione di uno Stato, esso è immediatamente restituito, con tutte le misure di sicurezza possibili, ai rappresentanti dell’autorità di lancio.
 Art. 5
 1. La Parte contraente che apprende o costata che un oggetto spaziale o parti componenti di esso sono caduti sulla Terra nella circoscrizione territoriale di sua competenza, in alto mare o in qualsiasi altro luogo che non è sottoposto alla giurisdizione
 di uno Stato, deve comunicarlo all’autorità di lancio e al Segretario generale
@@ -115,9 +114,8 @@ numeri 2 e 3 del presente articolo, un oggetto spaziale o parti componenti di es
 rinvenuti nella circoscrizione territoriale di sua competenza o da essa ricuperati in
 qualsiasi altro luogo, possano essere di per sé pericolosi o deleteri, essa può comunicarlo all’autorità di lancio; quest’ultima prende immediatamente le misure adeguate
 all’eliminazione di qualsiasi pericolo o danno, secondo le direttive e sotto la sorveglianza della Parte contraente interessata.
-5. Le spese per l’adempimento degli obblighi concernenti il ricupero e la restituzione
-di un oggetto spaziale o di sue parti componenti sono a carico dell’autorità di lancio,
-giusta le disposizioni dei numeri 2 e 3 del presente articolo.
+5. Le spese per l’adempimento degli obblighi concernenti il ricupero e la restituzione di un oggetto spaziale o di sue parti componenti sono a carico dell’autorità di
+lancio, giusta le disposizioni dei numeri 2 e 3 del presente articolo.
 Art. 6
 Nel presente Accordo l’espressione «autorità di lancio» indica lo Stato responsabile
 del lancio o, se la responsabilità incombe a un’Organizzazione governativa internazionale, la detta Organizzazione, quando essa dichiari di accettare i diritti e gli
@@ -157,8 +155,7 @@ Gli emendamenti entrano in vigore il giorno della loro accettazione da parte del
 maggioranza degli Stati contraenti, per ogni Stato contraente che li accetta, e, successivamente, per ciascun altro Stato contraente, il giorno della sua accettazione.
 Art. 9
 Il presente Accordo può essere disdetto da ogni Stato contraente, dopo un anno dalla
-sua entrata in vigore, mediante notificazione scritta ai Governi depositari. La
-disdetta ha effetto un anno dopo il giorno della notificazione.
+sua entrata in vigore, mediante notificazione scritta ai Governi depositari. La disdetta ha effetto un anno dopo il giorno della notificazione.
 Art. 10
 Il presente Accordo, i cui testi inglese, russo, spagnolo, francese e cinese fanno
 ugualmente fede, è depositato negli archivi dei Governi depositari. Detti Governi
@@ -180,93 +177,86 @@ RS 0.120
 Salvataggio e ricupero dei cosmonauti nonché restituzione
 degli oggetti lanciati nello spazio extra-atmosferico
 
-Campo d'applicazione il 18 marzo 2005
+Campo di applicazione il 4 febbraio 20105
 Stati partecipanti
 
-Ratifica
+Ratifica6
 Adesione (A)
 Dichiarazione di
 successione (S)
 
 Antigua e Barbuda
-26 dicembre
 Argentina
-26 marzo
 Australia
-18 marzo
 Austria
-19 febbraio
 Bahamas
-11 agosto
 Barbados
-20 febbraio
 Belarus
-2 dicembre
 Belgio
-15 aprile
 Bosnia e Erzegovina
-15 agosto
 Botswana
-10 aprile
 Brasile
-27 febbraio
 Bulgaria
-2 aprile
 Camerun
-10 gennaio
 Canada
-20 febbraio
+Ceca, Repubblica
 Cile
-8 ottobre
 Cina
-20 dicembre
-Hong Kong a
-3 giugno
-Macao b
-13 ottobre
+Hong Konga
+Macaob
 Cipro
-17 dicembre
 Corea (Sud)
-4 aprile
 Cuba
-3 aprile
 Danimarca
-6 maggio
 Ecuador
-7 marzo
 Egitto
-11 dicembre
 El Salvador
-19 febbraio
-European Space Agency (ESA) 25 giugno
+EUMETSAT
+European Space Agency (ESA)
 Figi
-14 luglio
 Finlandia
-10 settembre
 Francia
-31 dicembre
 Gabon
-2 aprile
 Gambia
-26 luglio
 Germania
+
+26 dicembre
+26 marzo
+18 marzo
+19 febbraio
+11 agosto
+20 febbraio
+2 dicembre
+15 aprile
+15 agosto
+10 aprile
+27 febbraio
+2 aprile
+10 gennaio
+20 febbraio
+29 settembre
+8 ottobre
+20 dicembre
+3 giugno
+13 ottobre
+17 dicembre
+4 aprile
+3 aprile
+6 maggio
+7 marzo
+11 dicembre
+19 febbraio
+19 dicembre
+25 giugno
+14 luglio
+10 settembre
+31 dicembre
+2 aprile
+26 luglio
 17 febbraio
-Giappone
-20 giugno
-Grecia
-7 luglio
-Guinea-Bissau
-14 ottobre
-Guyana
-30 maggio
-India
-9 luglio
-Indonesia
-27 giugno
-Iran
-21 dicembre
-Iraq
-12 marzo
+
+5
+6
 
 Entrata in vigore
 
@@ -284,6 +274,7 @@ Entrata in vigore
 1969
 1969
 1975
+1993 S
 1981
 1988 A
 1997
@@ -295,6 +286,7 @@ Entrata in vigore
 1969
 1968
 1970
+2005
 1975
 1972 S
 1970
@@ -302,14 +294,6 @@ Entrata in vigore
 1969 A
 1968 A
 1972
-1983 A
-1975
-1976 A
-1969
-1979 A
-1999 A
-1970
-1970 A
 
 1° novembre
 26 marzo
@@ -325,6 +309,7 @@ Entrata in vigore
 2 aprile
 10 gennaio
 20 febbraio
+1° gennaio
 8 ottobre
 20 dicembre
 1° luglio
@@ -336,6 +321,7 @@ Entrata in vigore
 7 marzo
 11 dicembre
 19 febbraio
+19 dicembre
 31 dicembre
 10 ottobre
 10 settembre
@@ -343,14 +329,6 @@ Entrata in vigore
 2 aprile
 3 dicembre
 17 febbraio
-20 giugno
-7 luglio
-14 ottobre
-30 maggio
-9 luglio
-27 giugno
-21 dicembre
-12 marzo
 
 1981
 1969
@@ -366,6 +344,7 @@ Entrata in vigore
 1969
 1969
 1975
+1993
 1981
 1988
 1997
@@ -377,6 +356,7 @@ Entrata in vigore
 1969
 1968
 1970
+2005
 1975
 1970
 1970
@@ -384,14 +364,13 @@ Entrata in vigore
 1969
 1968
 1972
-1983
-1975
-1976
-1969
-1979
-1999
-1970
-1970
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+Gli strumenti di ratifica o di adesione o le dichiarazioni di successione sono stati
+depositati presso i Governi degli Stati Uniti, del Regno Unito e della Federazione Russa,
+sia simultaneamente, sia in date diverse, sia presso uno, sia presso alcuni dei Governi precitati. Le date si riferiscono alla prima ratifica, adesione o dichiarazione di successione.
+
 5
 
 0.790.1
@@ -400,11 +379,19 @@ Diritto spaziale
 
 Stati partecipanti
 
-Ratifica
+Ratifica6
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giappone
+Grecia
+Guinea-Bissau
+Guyana
+India
+Indonesia
+Iran
+Iraq
 Irlanda
 Islanda
 Israele
@@ -413,12 +400,14 @@ Kazakstan
 Kuwait*
 Laos
 Libano
+Libia
 Madagascar
 Maldive
 Marocco
 Maurizio
 Messico
 Mongolia**
+Montenegro
 Nepal
 Niger
 Nigeria
@@ -426,7 +415,7 @@ Norvegia
 Nuova Zelanda
 Paesi Bassi
 Antille olandesi
-Aruba c
+Aruba
 Pakistan
 Papua Nuova Guinea
 Perù
@@ -434,22 +423,20 @@ Polonia
 Portogallo
 Regno Unito
 Anguilla
-Brunei
-Dominica
-Grenada
-Isole Salomone britanniche
-San Cristoforo e Nevis
-(Saint-Kitts e Nevis)
-Santa-Lucia
-Repubblica Ceca
+Territori sotto la sovranità
+territoriale del Regno Unito
 Romania*
 Russia
 Saint Vincent e Grenadine
-San Marino
-Seicelle
-Serbia e Montenegro
-Singapore
 
+20 giugno
+7 luglio
+14 ottobre
+30 maggio
+9 luglio
+27 giugno
+21 dicembre
+12 marzo
 29 agosto
 4 dicembre
 19 dicembre
@@ -458,12 +445,14 @@ Singapore
 7 giugno
 27 novembre
 31 marzo
+10 dicembre
 11 febbraio
 3 aprile
 20 novembre
 16 aprile
 11 marzo
 31 gennaio
+9 gennaio
 11 luglio
 15 gennaio
 26 febbraio
@@ -479,11 +468,15 @@ Singapore
 25 marzo
 3 dicembre
 3 dicembre
-3 dicembre
-3 dicembre
-3 dicembre
-3 dicembre
 
+1983 A
+1975
+1976 A
+1969
+1979 A
+1999 A
+1970
+1970 A
 1968
 1969
 1969
@@ -492,12 +485,14 @@ Singapore
 1972 A
 1972
 1969
+2009 A
 1969
 1970
 1970
 1969 A
 1969
 1969
+2007 S
 1968
 1969
 1973
@@ -513,11 +508,15 @@ Singapore
 1970
 1968
 1968
-1968
-1968
-1968
-1968
 
+20 giugno
+7 luglio
+14 ottobre
+30 maggio
+9 luglio
+27 giugno
+21 dicembre
+12 marzo
 3 dicembre
 4 dicembre
 19 dicembre
@@ -526,12 +525,14 @@ Singapore
 7 giugno
 27 novembre
 31 marzo
+10 dicembre
 11 febbraio
 3 aprile
 20 novembre
 16 aprile
 11 marzo
 31 gennaio
+3 giugno
 3 dicembre
 15 gennaio
 26 febbraio
@@ -547,11 +548,15 @@ Singapore
 25 marzo
 3 dicembre
 3 dicembre
-3 dicembre
-3 dicembre
-3 dicembre
-3 dicembre
 
+1983
+1975
+1976
+1969
+1979
+1999
+1970
+1970
 1968
 1969
 1969
@@ -560,12 +565,14 @@ Singapore
 1972
 1972
 1969
+2009
 1969
 1970
 1970
 1969
 1969
 1969
+2006
 1968
 1969
 1973
@@ -581,54 +588,26 @@ Singapore
 1970
 1968
 1968
-1968
-1968
-1968
-1968
 
 3 dicembre
-3 dicembre
-29 settembre
 28 giugno
 3 dicembre
 13 maggio
-10 agosto
-5 gennaio
-27 aprile
-10 settembre
 
 1968
-1968
-1993 S
 1971
 1968
 1999 S
-1970
-1978 A
-1992 S
-1976 A
 
 3 dicembre
-3 dicembre
-1° gennaio
 28 giugno
 3 dicembre
 3 dicembre
-10 agosto
-5 gennaio
-1° marzo
-10 settembre
 
 1968
-1968
-1993
 1971
 1968
 1968
-1970
-1978
-1971
-1976
 
 6
 
@@ -641,11 +620,15 @@ degli oggetti lanciati nello spazio extra-atmosferico
 
 Stati partecipanti
 
-Ratifica
+Ratifica6
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+San Marino
+Seicelle
+Serbia
+Singapore
 Siria
 Slovenia
 Spagna
@@ -657,11 +640,16 @@ Swaziland
 Thailandia
 Tonga
 Tunisia
+Turchia
 Ucraina
 Ungheria**
 Uruguay
 Zambia
 
+10 agosto
+5 gennaio
+27 aprile
+10 settembre
 14 agosto
 27 maggio
 26 febbraio
@@ -673,15 +661,25 @@ Zambia
 26 maggio
 22 giugno
 10 febbraio
+6 dicembre
 16 gennaio
 4 giugno
 25 febbraio
 20 agosto
 
 *
+**
+
+a
+
+b
 
 Entrata in vigore
 
+1970
+1978 A
+1992 S
+1976 A
 1969
 1992 S
 2001 A
@@ -693,11 +691,16 @@ Entrata in vigore
 1969 A
 1971 S
 1971
+2006
 1969
 1969
 1969
 1973 A
 
+10 agosto
+5 gennaio
+1° marzo
+10 settembre
 14 agosto
 1° gennaio
 26 febbraio
@@ -709,11 +712,16 @@ Entrata in vigore
 26 maggio
 4 giugno
 10 febbraio
+6 dicembre
 16 gennaio
 4 giugno
 25 febbraio
 20 agosto
 
+1970
+1978
+1971
+1976
 1969
 1993
 2001
@@ -725,27 +733,26 @@ Entrata in vigore
 1969
 1970
 1971
+2006
 1969
 1969
 1969
 1973
 
 Riserve e dichiarazioni.
-
-** Obiezioni.
-
-Riserve, dichiarazione ed obiezioni non sono pubblicate nella RU. I testi, in lingua inglese,
-delle stesse possono essere ottenuti presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione dei trattati internazionali, 3003 Berna.
-a Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una
+Obiezioni.
+Riserve, dichiarazione ed obiezioni, non sono pubblicate nella RU. I testi, in lingua
+inglese, delle stesse possono essere ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.
+Dal 3 dic. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
-1° lug. 1997.
-b Dal 25 mar. 1970 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-c Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno.
+dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
 
 7
 
