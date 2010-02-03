@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.400"
 title: "Gesetz über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/15616/de"
+version: "2010-02-04"
+source: "https://www.lexfind.ch/tolv/15617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3662"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ V. Rechtskraft und Wirksamkeit . . . . . . . . . . . . . . . . . . . . . . . . .
 12
 
 1
-1. 1. 2009 81
+1. 5. 2010 84
 
 Krankenversicherung: G
 
@@ -160,7 +160,7 @@ publiziert am 15. 3. 1997); Abs. 4 aufgehoben durch GRB vom 20. 2. 2008 (wirksam
 2)
 
 3
-1. 1. 2009 81
+1. 5. 2010 84
 
 834.400
 
@@ -224,7 +224,7 @@ Der Regierungsrat legt für die Kategorie der Alleinstehenden einerseits und fü
 werden so bemessen, dass die Versicherten in tieferen Einkommensgruppen stärker entlastet werden als Versicherte in höheren Einkommensgruppen derselben Kategorie. Für durch faktische Lebensgemeinschaft verbundene Personen mit im Haushalt lebenden gemeinsamen
 Kindern sowie für Alleinerziehende sind die selben Einkommensgruppen massgebend wie für Verheiratete.
 3
-Bei versicherten Rentnerinnen und Rentnern, die Anspruch auf Ergänzungsleistungen und/oder kantonale Beihilfe haben, richtet sich der
+Bei versich erten Rentnerinnen und Rentnern, die Anspruch auf Ergänzungsleistungen und/oder kantonale Beihilfe haben, richtet sich der
 Anspruch auf Prämienbeiträge ausschliesslich nach dem Bundesgesetz
 über die Ergänzungsleistungen zur AHV/IV. Personen, welche Sozialhilfe beziehen, erhalten Prämienbeiträge grundsätzlich auf der Grundlage des Sozialhilfegesetzes. Sozialhilfe beziehenden Personen, welche
 auch Beiträge auf der Grundlage des GKV beziehen, werden die Leistungen gemäss GKV an die Leistungen der Sozialhilfe angerechnet.
@@ -234,7 +234,8 @@ Anreiz auszustatten. Das zuständige Departement regelt das Nähere.
 5
 
 Der Kanton sorgt dafür, dass seine Einwohnerinnen und Einwohner
-in klarer und leichtverständlicher Weise über die Möglichkeit der Prämienverbilligung informiert werden. Personen, die aufgrund der Steuerdaten Anspruch auf Prämienbeiträge haben könnten, werden persönlich angeschrieben. Der Regierungsrat regelt das Nähere.
+in klarer und leichtverständlicher Weise über die Möglichkeit der Prämienverbilligung informiert werden. Personen, die aufgrund der Steu-
+
 13)
 
 Titel C. in der Fassung des GRB vom 19. 11. 2003 (wirksam seit 4. 1. 2004).
@@ -252,26 +253,26 @@ Fassung des GRB vom 12. 3. 1997 und erweitert durch GRB vom 24. 10. 2001.
 14)
 
 5
-1. 1. 2009 81
+1. 5. 2010 84
 
 834.400
 
 Kranken- und Unfallversicherung
 
+erdaten Anspruch auf Prämienbeiträge haben könnten, werden persönlich angeschrieben. Der Regierungsrat regelt das Nähere.
 Anrechenbares Einkommen
 § 18.16) Die Berechnung des massgeblichen Einkommens der massgeblichen wirtschaftlichen Haushaltseinheit richtet sich nach den Bestimmungen des Gesetzes über die Harmonisierung und Koordination
 von bedarfsabhängigen Sozialleistungen vom 25. Juni 2008 (Harmonisierungsgesetz Sozialleistungen).
 Vermögensanrechnung
 § 19.17)
 Beitragsanspruch
-§ 20.18) Der Anspruch auf Prämienbeiträge muss von den Versicherten beim zuständigen Amt geltend gemacht und mit den erforderlichen
-schriftlichen Unterlagen nachgewiesen werden.
+§ 20.18) Der Anspruch auf Prämienbeiträge muss von den Versicherten bei der zuständigen Stelle geltend gemacht und mit den erforderlichen schriftlichen Unterlagen nachgewiesen werden.
 2
 Die Meldepflicht der Beitragsberechtigten bei veränderten Verhältnissen richtet sich nach § 16 des Gesetzes über die Harmonisierung und
 Koordination von bedarfsabhängigen Sozialleistungen vom 25. Juni
 2008 (Harmonisierungsgesetz Sozialleistungen).
 3
-Das zuständige Amt überprüft die Anspruchsberechtigung regelmässig.
+Die zuständige Stelle überprüft die Anspruchsberechtigung regelmässig.
 4
 Die Rückerstattung zu Unrecht bezogener Beiträge und der Erlass
 richtet sich nach § 17 des Gesetzes über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen vom 25. Juni 2008
@@ -279,9 +280,6 @@ richtet sich nach § 17 des Gesetzes über die Harmonisierung und Koordination v
 Beginn des Anspruches
 § 21. Der Anspruch auf Prämienbeiträge entsteht ab Beginn des auf
 die Antragsstellung folgenden Monats.
-2
-Der Regierungsrat regelt den Beginn der Anspruchsberechtigung
-bei unterjährigem Zuzug in den Kanton unter Vorbehalt der zwingenden Zuständigkeitsregeln des Bundesrechts.19)
 
 16)
 
@@ -291,20 +289,21 @@ bei unterjährigem Zuzug in den Kanton unter Vorbehalt der zwingenden Zuständig
 § 19 aufgehoben durch § 29 Ziff. 2 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag Nr.
 07.1592.01, Kommissionsbericht Nr. 07.1592.02).
 18)
-§ 20: Abs. 2 und 4 in der Fassung von § 29 Ziff. 2 des Harmonisierungsgesetzes
-Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02); Abs. 5 (eingefügt
-durch GRB vom 8. 12. 2004) aufgehoben durch den vorgenannten GRB vom
-25. 6. 2008.
-19)
-§ 21 Abs. 2 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 1. 1. 1997,
-publiziert am 15. 3. 1997).
+§ 20: Abs. 1 und 3 in der Fassung von Abschn. III. 2. des GRB vom 14. 1. 2009
+(wirksam seit 4. 2. 2010; Ratschlag Nr. 08.0999.01, Kommissionsbericht Nr.
+08.0999.02); Abs. 2 und 4 in der Fassung von § 29 Ziff. 2 des Harmonisierungsgesetzes Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700;
+Ratschlag Nr. 07.1592.01, Kommissionsbericht Nr. 07.1592.02); Abs. 5 (eingefügt durch GRB vom 8. 12. 2004) aufgehoben durch den vorgenannten GRB
+vom 25. 6. 2008.
 
 6
 
 834.400
 
 Krankenversicherung: G
+2
 
+Der Regierungsrat regelt den Beginn der Anspruchsberechtigung
+bei unterjährigem Zuzug in den Kanton unter Vorbehalt der zwingenden Zuständigkeitsregeln des Bundesrechts.19)
 Ende des Anspruches
 § 22.20) Der Anspruch auf Prämienbeiträge erlischt bei Wegfall der
 persönlichen und finanziellen Voraussetzungen.
@@ -328,10 +327,10 @@ und Ergänzungsleistung können mit fälligen Prämienbeiträgen verrechnet werd
 
 § 24.23)
 § 25.24)
-§ 26.25)
-§ 27.26)
-20)
+19)
 
+§ 21 Abs. 2 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 1. 1. 1997,
+publiziert am 15. 3. 1997).
 § 22: Abs. 1 und 2 in der Fassung des GRB vom 19. 11. 2003 (wirksam seit 4. 1.
 2004); durch denselben GRB wurden der bisherige 2. Satz von Abs. 1 zu Abs. 3
 und Abs. 2 zu Abs. 4; Abs. 3 (bisher 2. Satz von Abs. 1) und Abs. 4 (bisher
@@ -352,18 +351,17 @@ berücksichtigen.
 §§ 25 und 26 aufgehoben durch GRB vom 19. 11. 2003 (wirksam seit 4. 1. 2004).
 Abschn. III des GRB enthält bezüglich des aufgehobenen § 25 folgende Übergangsbestimmung: Mütter, die vor Wirksamkeit dieser Gesetzesänderung geboren haben, haben noch gemäss der bisherigen Bestimmung (§ 25) Anspruch
 auf die Ausrichtung von Stillgeld.
-25)
-§ 26: Siehe Fussnote 24.
-26)
-Abschnittstitel IV. und § 27 aufgehoben durch GRB vom 19. 11. 2003 (wirksam
-seit 4. 1. 2004).
+20)
 
 7
-1. 1. 2009 81
+1. 5. 2010 84
 
 834.400
 
 Kranken- und Unfallversicherung
+
+§ 26.25)
+§ 27.26)
 
 D. Öffentliche Krankenkasse Basel
 I. Rechtsstellung, Aufgabe, Sitz
@@ -382,12 +380,13 @@ Sozialversicherungsgericht des Kantons Basel-Stadt 34)
 und Schiedsgericht in Sozialversicherungssachen
 § 52.34) Das Sozialversicherungsgericht amtet als kantonales Versicherungsgericht gemäss Art. 57 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). Es ist auch für die
 Entscheidungen von Streitigkeiten aus Zusatzversicherungen zur obligatorischen Krankenpflegeversicherung zuständig.
-2
-Über Streitigkeiten zwischen Versicherern und Leistungserbringern
-gemäss Art. 89 KVG entscheidet das Schiedsgericht in Sozialversicherungssachen.
 
+25)
+
+§ 26: Siehe Fussnote 24.
+Abschnittstitel IV. und § 27 aufgehoben durch GRB vom 19. 11. 2003 (wirksam
+seit 4. 1. 2004).
 27)
-
 §§ 28–34, 37–39, 41–50 aufgehoben durch GRB vom 20. 2. 2008 (wirksam seit
 31. 12. 2008; Ratschlag Nr. 07.0128.01, Kommissionsbericht Nr. 07.0128.02).
 28)
@@ -405,6 +404,7 @@ am 15. 3. 1997).
 § 51 aufgehoben durch GRB vom 19. 11. 2003 (wirksam seit 4. 1. 2004).
 34)
 §§ 52 und 53 jeweils samt Titel in der Fassung des GRB vom 19. 11. 2003 (wirksam seit 4. 1. 2004).
+26)
 
 8
 
@@ -412,6 +412,10 @@ Krankenversicherung: G
 
 834.400
 
+2
+
+Über Streitigkeiten zwischen Versicherern und Leistungserbringern
+gemäss Art. 89 KVG entscheidet das Schiedsgericht in Sozialversicherungssachen.
 Einsprache35)
 § 53.35) Gegen Verfügungen betreffend die Unterstellung unter die
 schweizerische Krankenpflegeversicherung gemäss § 4 dieses Gesetzes
@@ -442,7 +446,7 @@ Sozialleistungen vom 25. 6. 2008 (wirksam seit 1. 1. 2009; SG 890.700; Ratschlag
 36)
 
 9
-1. 1. 2009 81
+1. 5. 2010 84
 
 834.400
 
@@ -496,8 +500,8 @@ b) Äufnung eines freiwilligen Schwankungsfonds der Krankenpflegeversicherung vo
 c) Reduktion der bisherigen freien Reserven aus Krankengeld- und
 Zusatzversicherungen auf fünfzehn Millionen Franken.
 5
-Der Finanzierungsbedarf der ÖKK Basel bemisst sich für das Jahr
-1991 (Basisjahr gemäss § 36 dieses Gesetzes) auf 73,5 Millionen Franken.
+Der Finanzierungsbedarf der ÖKK Basel bemisst sich für das Jahr 1991
+(Basisjahr gemäss § 36 dieses Gesetzes) auf 73,5 Millionen Franken.
 6
 Am 1. Januar 2004 geltende Subventionsverträge sind von der Aufhebung der Bestimmungen über die Risiko- und Betriebsbeiträge nicht
 berührt. Von 2007–2012 werden die Risikobeiträge an die ÖKK in folgenden Schritten auf Null abgebaut:39)
@@ -526,7 +530,7 @@ vom 7. 9. 2005 (wirksam seit 23. 10. 2005; Ratschlag Nr. 03.1666.02, Kommissions
 § 61: Diese Änderungen werden hier nicht abgedruckt.
 
 11
-1. 1. 2009 81
+1. 5. 2010 84
 
 834.400
 
