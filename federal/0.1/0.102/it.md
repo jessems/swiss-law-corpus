@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Carta europea dell'autonomia locale del 15 ottobre 1985"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20050601-it-pdf-a.pdf"
+version: "2010-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 20042
 Strumento di ratifica depositato dalla Svizzera il 17 febbraio 2005
 Entrata in vigore per la Svizzera il 1° giugno 2005
 
-(Stato 21 giugno 2005)
+(Stato 5 febbraio 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Carta,
@@ -391,7 +391,7 @@ autenticata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d’applicazione il 7 aprile 2005
+Campo di applicazione il 5 febbraio 20103
 Stati partecipanti
 
 Ratifica
@@ -401,14 +401,15 @@ Armenia*
 Austria*
 Azerbaigian*
 Belgio*
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Bulgaria*
 Ceca, Repubblica*
 Cipro*
 Croazia*
-Danimarca*
+Danimarca* a
 Estonia*
 Finlandia
+Francia*
 Georgia*
 Germania*
 Grecia*
@@ -422,19 +423,20 @@ Lussemburgo
 Macedonia
 Malta*
 Moldova
+Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassi* b
 Polonia
 Portogallo
 Regno Unito*
 Romania*
 Russia
+Serbia*
 Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
-Turchia*
 
 4 aprile
 25 gennaio
@@ -449,6 +451,7 @@ Turchia*
 3 febbraio
 16 dicembre
 3 giugno
+17 gennaio
 8 dicembre
 17 maggio
 6 settembre
@@ -462,6 +465,7 @@ Turchia*
 6 giugno
 6 settembre
 2 ottobre
+12 settembre
 26 maggio
 20 marzo
 22 novembre
@@ -469,12 +473,14 @@ Turchia*
 24 aprile
 28 gennaio
 5 maggio
+6 settembre
 1° febbraio
 15 novembre
 8 novembre
 29 agosto
 17 febbraio
-9 dicembre
+
+3
 
 8
 
@@ -493,6 +499,7 @@ Entrata in vigore
 1988
 1994
 1991
+2007
 2004
 1988
 1989
@@ -506,6 +513,7 @@ Entrata in vigore
 1997
 1993
 1997
+2008
 1989
 1991
 1993
@@ -513,92 +521,79 @@ Entrata in vigore
 1998
 1998
 1998
+2007
 2000
 1996
 1988
 1989
 2005
-1992
 
 1° agosto
+2000
 1° maggio
-1° settembre
+2002
+1° settembre 1988
 1° agosto
-1° dicembre
-1° novembre
-1° settembre
-1° settembre
-1° settembre
-1° febbraio
-1° settembre
+2002
+1° dicembre 2004
+1° novembre 2002
+1° settembre 1995
+1° settembre 1999
+1° settembre 1988
+1° febbraio 1998
+1° settembre 1988
 1° aprile
+1995
 1° ottobre
-1° aprile
-1° settembre
-1° gennaio
-1° settembre
-1° luglio
-1° settembre
-1° aprile
-1° settembre
-1° ottobre
-1° settembre
-1° ottobre
-1° gennaio
-1° febbraio
-1° settembre
-1° luglio
-1° marzo
-1° aprile
-1° agosto
+1991
 1° maggio
-1° settembre
-1° giugno
-1° marzo
-1° marzo
-1° dicembre
-1° giugno
+2007
 1° aprile
+2005
+1° settembre 1988
+1° gennaio 1990
+1° settembre 2002
+1° luglio
+1991
+1° settembre 1990
+1° aprile
+1997
+1° settembre 1988
+1° ottobre
+1999
+1° settembre 1988
+1° ottobre
+1997
+1° gennaio 1994
+1° febbraio 1998
+1° gennaio
+2009
+1° settembre 1989
+1° luglio
+1991
+1° marzo
+1994
+1° aprile
+1991
+1° agosto
+1998
+1° maggio
+1998
+1° settembre 1998
+1° gennaio
+2008
+1° giugno
+2000
+1° marzo
+1997
+1° marzo
+1989
+1° dicembre 1989
+1° giugno
+2005
 
-2000
-2002
-1988
-2002
-2004
-2002
-1995
-1999
-1988
-1998
-1988
-1995
-1991
-2005
-1988
-1990
-2002
-1991
-1990
-1997
-1988
-1999
-1988
-1997
-1994
-1998
-1989
-1991
-1994
-1991
-1998
-1998
-1998
-2000
-1997
-1989
-1989
-2005
-1993
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.102
 
@@ -608,34 +603,37 @@ Stati partecipanti
 
 Ratifica
 
+Turchia*
 Ucraina
 Ungheria
 
+9 dicembre
 11 settembre
 21 marzo
 
-*
-
 Entrata in vigore
 
+1992
 1997
 1994
 
+1° aprile
 1° gennaio
 1° luglio
 
+1993
 1998
 1994
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi possono essere consultati sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU, eccetto quelle della Svizzera.Il testo, in francese e inglese, può essere consultare sul sito
+Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Carta non s’applica né alla Groenlandia né alle isole Faeröer.
+b Per il Regno in Europa.
 
 Dichiarazioni
-Svizzera3
+Svizzera4
 Conformemente all’articolo 12 paragrafo 2 della Carta europea dell’autonomia locale,
 la Svizzera dichiara che s’impegna a considerarsi vincolata dalle seguenti disposizioni:
 – articolo 2;
@@ -650,7 +648,7 @@ la Svizzera dichiara che s’impegna a considerarsi vincolata dalle seguenti dis
 – articolo 11.
 In Svizzera la Carta, secondo il suo articolo 13, si applica ai Comuni politici (‹Einwohnergemeinde›/‹communes politiques›).
 
-3
+4
 
 Art. 1 cpv. 2 del DF del 15 dic. 2004 (RU 2005 2391).
 
