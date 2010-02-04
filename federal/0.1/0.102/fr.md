@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Charte européenne de l'autonomie locale du 15 octobre 1985"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20050601-fr-pdf-a.pdf"
+version: "2010-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 15 décembre 20041
 Instrument de ratification déposé par la Suisse le 17 février 2005
 Entrée en vigueur pour la Suisse le 1er juin 2005
 
-(Etat le 21 juin 2005)
+(Etat le 5
+
+février 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Charte,
@@ -32,7 +34,8 @@ d’accords dans le domaine administratif;
 considérant que les collectivités locales sont l’un des principaux fondements de tout
 régime démocratique;
 considérant que le droit des citoyens de participer à la gestion des affaires publiques
-fait partie des principes démocratiques communs à tous les Etats membres du Conseil de l’Europe;
+fait partie des principes démocratiques communs à tous les Etats membres du
+Conseil de l’Europe;
 convaincus que c’est au niveau local que ce droit peut être exercé le plus directement;
 convaincus que l’existence de collectivités locales investies de responsabilités effectives permet une administration à la fois efficace et proche du citoyen;
 conscients du fait que la défense et le renforcement de l’autonomie locale dans les
@@ -330,8 +333,7 @@ précédent, dénoncer tout paragraphe de la partie I de la Charte qu’elle a a
 sous réserve que le nombre et la catégorie des paragraphes auxquels cette Partie est
 tenue restent conformes aux dispositions de l’art. 12, par. 1. Toute Partie qui, à la
 suite de la dénonciation d’un paragraphe, ne se conforme plus aux dispositions de
-l’art. 12, par. 1, sera considérée comme ayant dénoncé également la Charte
-elle-même.
+l’art. 12, par. 1, sera considérée comme ayant dénoncé également la Charte elle-même.
 Art. 18
 
 Notifications
@@ -361,8 +363,7 @@ toute notification reçue en application des dispositions de l’art. 13;
 
 f.
 
-tout autre acte, notification ou communication ayant trait à la présente
-Charte.
+tout autre acte, notification ou communication ayant trait à la présente Charte.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Charte.
@@ -377,7 +378,7 @@ Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en comm
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 7 avril 2005
+Champ d’application le 5 février 20102
 Etats parties
 
 Ratification
@@ -392,10 +393,11 @@ Bosnie et Herzégovine
 Bulgarie*
 Chypre*
 Croatie*
-Danemark*
+Danemark* a
 Espagne*
 Estonie*
 Finlande
+France*
 Géorgie*
 Grèce*
 Hongrie
@@ -409,14 +411,16 @@ Luxembourg
 Macédoine
 Malte*
 Moldova
+Monténégro
 Norvège
-Pays-Bas*
+Pays-Bas* b
 Pologne
 Portugal
 République tchèque*
 Roumanie*
 Royaume-Uni*
 Russie
+Serbie*
 Slovaquie*
 Slovénie*
 Suède*
@@ -435,6 +439,7 @@ Suède*
 8 novembre
 16 décembre
 3 juin
+17 janvier
 8 décembre
 6 septembre
 21 mars
@@ -448,6 +453,7 @@ Suède*
 6 juin
 6 septembre
 2 octobre
+12 septembre
 26 mai
 20 mars
 22 novembre
@@ -456,9 +462,12 @@ Suède*
 28 janvier
 24 avril
 5 mai
+6 septembre
 1er février
 15 novembre
 29 août
+
+2
 
 8
 
@@ -478,6 +487,7 @@ Entrée en vigueur
 1988
 1994
 1991
+2007
 2004
 1989
 1994
@@ -491,6 +501,7 @@ Entrée en vigueur
 1997
 1993
 1997
+2008
 1989
 1991
 1993
@@ -499,6 +510,7 @@ Entrée en vigueur
 1998
 1998
 1998
+2007
 2000
 1996
 1989
@@ -517,6 +529,7 @@ Entrée en vigueur
 1er mars
 1er avril
 1er octobre
+1er mai
 1er avril
 1er janvier
 1er juillet
@@ -530,6 +543,7 @@ Entrée en vigueur
 1er octobre
 1er janvier
 1er février
+1er janvier
 1er septembre
 1er juillet
 1er mars
@@ -538,6 +552,7 @@ Entrée en vigueur
 1er mai
 1er août
 1er septembre
+1er janvier
 1er juin
 1er mars
 1er décembre
@@ -556,6 +571,7 @@ Entrée en vigueur
 1989
 1995
 1991
+2007
 2005
 1990
 1994
@@ -569,6 +585,7 @@ Entrée en vigueur
 1997
 1994
 1998
+2009
 1989
 1991
 1994
@@ -577,9 +594,13 @@ Entrée en vigueur
 1998
 1998
 1998
+2008
 2000
 1997
 1989
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 0.102
 
@@ -599,6 +620,9 @@ Ukraine
 
 *
 
+a
+b
+
 Entrée en vigueur
 
 2005
@@ -616,12 +640,13 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La Charte ne s’applique pas au Groenland et aux Iles Féroé.
+Pour le Royaume en Europe.
 
 Déclarations
-Suisse2
+Suisse3
 Conformément à l’art. 12, par. 2, de la Charte européenne de l’autonomie locale, la
 Suisse déclare qu’elle s’engage à se considérer comme liée par les dispositions
 suivantes:
@@ -638,9 +663,9 @@ suivantes:
 Aux termes de son art. 13, la Charte s’applique en Suisse aux communes politiques
 (‹Einwohnergemeinde›/‹comuni politici›).
 
-2
+3
 
-Art. 1 al. 2 de l'AF du 15 déc. 2004 (RO 2005 2391).
+Art. 1 al. 2 de l’AF du 15 déc. 2004 (RO 2005 2391).
 
 9
 

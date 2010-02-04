@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Europäische Charta der kommunalen Selbstverwaltung vom 15. Oktober 1985"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20050601-de-pdf-a.pdf"
+version: "2010-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20100205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-412-20100205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 20042
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Februar 2005
 In Kraft getreten für die Schweiz am 1. Juni 2005
 
-(Stand am 21. Juni 2005)
+(Stand am 5. Februar 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die diese Charta unterzeichnen,
@@ -47,7 +47,7 @@ sind wie folgt übereingekommen:
 
 AS 2005 2393; BBl 2004 79
 1
-Übersetzung des französischen Originaltextes (RO 2005 2393).
+Der französische Originaltext fndet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2005 2391
 
@@ -78,9 +78,9 @@ der kommunalen Gebietskörperschaften, im Rahmen des Gesetzes einen bedeutenden 
 ihrer Einwohner zu regeln und zu gestalten.
 2. Dieses Recht wird von Räten oder Versammlungen ausgeübt, deren Mitglieder
 aus freien, geheimen, gleichen, direkten und allgemeinen Wahlen hervorgegangen
-sind und die über Exekutivorgane verfügen können, die ihnen gegenüber verantwortlich sind. Der Rückgriff auf Bürgerversammlungen, Volksabstimmungen oder jede
-sonstige Form direkter Beteiligung der Bürger, sofern dies gesetzlich zulässig ist,
-wird dadurch nicht berührt.
+sind und die über Exekutivorgane verfügen können, die ihnen gegenüber verantwortlich sind. Der Rückgriff auf Bürgerversammlungen, Volksabstimmungen oder
+jede sonstige Form direkter Beteiligung der Bürger, sofern dies gesetzlich zulässig
+ist, wird dadurch nicht berührt.
 Art. 4
 
 Umfang der kommunalen Selbstverwaltung
@@ -378,7 +378,7 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Europäische Charta der kommunalen Selbstverwaltung
 
-Geltungsbereich am 7. April 2005
+Geltungsbereich am 5. Februar 20103
 Vertragsstaaten
 
 Ratifikation
@@ -389,10 +389,11 @@ Aserbaidschan*
 Belgien*
 Bosnien und Herzegowina
 Bulgarien*
-Dänemark*
+Dänemark* a
 Deutschland*
 Estland*
 Finnland
+Frankreich*
 Georgien*
 Griechenland*
 Irland*
@@ -405,8 +406,9 @@ Litauen
 Luxemburg
 Malta*
 Mazedonien
+Montenegro
 Moldau
-Niederlande*
+Niederlande* b
 Norwegen
 Österreich*
 Polen
@@ -415,13 +417,13 @@ Rumänien*
 Russland
 Schweden*
 Schweiz*
+Serbien*
 Slowakei*
 Slowenien*
 Spanien*
 Tschechische Republik*
 Türkei*
 Ukraine
-Ungarn
 
 4. April
 25. Januar
@@ -433,6 +435,7 @@ Ungarn
 17. Mai
 16. Dezember
 3. Juni
+17. Januar
 8. Dezember
 6. September
 14. Mai
@@ -445,6 +448,7 @@ Ungarn
 15. Mai
 6. September
 6. Juni
+12. September
 2. Oktober
 20. März
 26. Mai
@@ -455,15 +459,17 @@ Ungarn
 5. Mai
 29. August
 17. Februar
+6. September
 1. Februar
 15. November
 8. November
 7. Mai
 9. Dezember
 11. September
-21. März
 
-In-Kraft-Treten
+3
+
+Inkrafttreten
 
 2000
 2002
@@ -475,6 +481,7 @@ In-Kraft-Treten
 1988
 1994
 1991
+2007
 2004
 1989
 2002
@@ -487,6 +494,7 @@ In-Kraft-Treten
 1987
 1993
 1997
+2008
 1997
 1991
 1989
@@ -497,13 +505,13 @@ In-Kraft-Treten
 1998
 1989
 2005
+2007
 2000
 1996
 1988
 1999
 1992
 1997
-1994
 
 1. August
 1. Mai
@@ -515,6 +523,7 @@ In-Kraft-Treten
 1. September
 1. April
 1. Oktober
+1. Mai
 1. April
 1. Januar
 1. September
@@ -527,6 +536,7 @@ In-Kraft-Treten
 1. September
 1. Januar
 1. Oktober
+1. Januar
 1. Februar
 1. Juli
 1. September
@@ -537,13 +547,13 @@ In-Kraft-Treten
 1. September
 1. Dezember
 1. Juni
+1. Januar
 1. Juni
 1. März
 1. März
 1. September
 1. April
 1. Januar
-1. Juli
 
 2000
 2002
@@ -555,6 +565,7 @@ In-Kraft-Treten
 1988
 1995
 1991
+2007
 2005
 1990
 2002
@@ -567,6 +578,7 @@ In-Kraft-Treten
 1988
 1994
 1997
+2009
 1998
 1991
 1989
@@ -577,13 +589,16 @@ In-Kraft-Treten
 1998
 1989
 2005
+2008
 2000
 1997
 1989
 1999
 1993
 1998
-1994
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 9
 
@@ -595,33 +610,43 @@ Vertragsstaaten
 
 Ratifikation
 
+Ungarn
 Vereinigtes Königreich*
 Zypern*
 
+21. März
 24. April
 16. Mai
 
 *
 
-In-Kraft-Treten
+a
+b
 
+Inkrafttreten
+
+1994
 1998
 1988
 
+1. Juli
 1. August
 1. September
 
+1994
 1998
 1988
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Charta findet keine Anwendung auf Grönland und die Färöer.
+Für das Königreich in Europa.
 
 Erklärungen
-Schweiz3
+Schweiz4
 Gemäss Artikel 12 Absatz 2 der Europäischen Charta der kommunalen Selbstverwaltung erklärt die Schweiz, dass sie die folgenden Artikel und Absätze für sich als
 bindend ansieht:
 – Artikel 2;
@@ -637,7 +662,7 @@ bindend ansieht:
 Gemäss Artikel 13 der Charta gilt diese in der Schweiz für die Einwohnergemeinden
 (‹communes politiques›/‹comuni politici›).
 
-3
+4
 
 10
 
