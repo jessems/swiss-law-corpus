@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "944.1"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/106201/de"
+version: "2010-02-06"
+source: "https://www.lexfind.ch/tolv/106202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20219"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ GS 27, 763
 BGS 111.1
 
 1
-2. A. – 1. 1. 2007 – 0
+2. A. – 1. 4. 2010 – 10
 
 944.1
 2
@@ -74,10 +74,11 @@ des Fremdenverkehrs vom 17. April 19751) aufgehoben.
 §7
 Inkrafttreten
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Es tritt am 1. Januar 2004 in Kraft und ist befristet bis
-zum 31. Dezember 2010.
+Kantonsverfassung. Es tritt am 1. Januar 2004 in Kraft.2)
 1)
+2)
 
 2
 
 GS 20, 565
+Fassung gemäss Änderung vom 26. November 2009 (GS 30, 427); in Kraft am 6. Febr. 2010.
