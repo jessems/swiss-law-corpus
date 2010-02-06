@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.510"
 title: "Verordnung über die Zeugnisse, die Promotionen und Remotionen an der Verkehrsschule"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/14245/de"
+version: "2010-02-07"
+source: "https://www.lexfind.ch/tolv/14248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3428"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ vom 22. 9. 2009 (wirksam seit 10. 8. 2009, publiziert am 26. 9. 2009).
 2)
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 413.510
 
@@ -161,7 +161,7 @@ findet.
 § 10 samt Titel: Siehe Fussnote 2.
 
 3
-1. 1. 2010 83
+1. 5. 2010 84
 
 413.510
 
@@ -224,6 +224,45 @@ Die mündige Schülerin oder der mündige Schüler bzw. die Inhaberin
 oder der Inhaber der elterlichen Sorge sind dafür verantwortlich, dass
 die Klassenlehrkraft über die in Abs. 1 genannten Beeinträchtigungen
 spätestens acht Tage vor der Zeugnisklassenkonferenz in Kenntnis gesetzt wird. Spätestens bis zur Zeugnisklassenkonferenz sind entsprechende Dokumente beizubringen.
+Schülerinnen und Schüler der ersten Klasse des Schuljahres 2010/11 und
+der zweiten Klasse des Schuljahres 2011/12
+§ 17a.13) Für die Schülerinnen und Schüler der ersten Klasse des
+Schuljahres 2010/11 und der zweiten Klasse des Schuljahres 2011/12
+sind die §§ 11–17 nicht anwendbar.
+2
+Die Schülerinnen und Schüler, welche probeweise in die erste Klasse
+des Schuljahres 2010/11 aufgenommen wurden, werden definitiv aufgenommen, falls sie nicht von der Schule gewiesen werden. Von der
+Schule werden die Schülerinnen und Schüler gewiesen, wenn sie im
+ersten Semesterzeugnis die doppelte Summe aller Notenabweichungen
+von 4 nach unten grösser ist als die Summe aller Notenabweichungen
+von 4 nach oben oder wenn im Zeugnis mehr als drei ungenügende
+Noten gesetzt sind. Die Zeugnisklassenkonferenz kann im Einverständnis der Schulleitung von einer Wegweisung absehen, wenn die
+Leistungen einer Schülerin bzw. eines Schülers durch unregelmässige
+Vorbildung, längere Krankheit oder ungünstige häusliche Verhältnisse
+so beeinträchtigt worden sind, dass in einzelnen Fächern keine oder
+keine genügenden Noten erteilt werden konnten.
+3
+Die Schülerinnen und Schüler, welche definitiv in die erste Klasse des
+Schuljahres 2010/11 aufgenommen wurden oder die die erste Klasse
+des Schuljahres 2010/11 wiederholen, erhalten im ersten Semester des
+Schuljahres 2010/11 ein Notenzeugnis ohne Promotionsverfügungen.
+3
+Die Schülerinnen und Schüler im zweiten Semester der ersten Klasse
+des Schuljahres 2010/11 und der zweiten Klasse des Schuljahres 2011/12
+erhalten ein Notenzeugnis ohne Promotions- oder Remotionsverfügungen.
+
+12)
+13)
+
+§ 17: Siehe Fussnote 2.
+§ 17a eingefügt durch RRB vom 2. 2. 2010 (wirksam seit 7. 2. 2010).
+
+5
+1. 5. 2010 84
+
+413.510
+
+Mittelschulen
 
 ii. beurteilungsgespräche
 § 18. Mit jeder Schülerin und mit jedem Schüler wird pro Schuljahr
@@ -238,34 +277,36 @@ Klassenwiederholung
 § 20. Schülerinnen und Schüler, die an der Verkehrsschule mehr als
 einmal wegen ungenügender Leistungen nicht befördert werden, werden von der Schule gewiesen.
 2
-Die Schulleitung entscheidet in begründeten Fällen über Ausnahmen.13)
-
-12)
-13)
-
-§ 17: Siehe Fussnote 2.
-§ 20 Abs. 2: Siehe Fussnote 3.
-
-5
-1. 1. 2010 83
-
-413.510
-
-Mittelschulen
-
+Die Schulleitung entscheidet in begründeten Fällen über Ausnahmen.14)
 Austritt
-§ 21.14) Treten Schülerinnen und Schüler innerhalb von acht Tagen
+§ 21.15) Treten Schülerinnen und Schüler innerhalb von acht Tagen
 vor der Zeugnisklassenkonferenz aus der Schule aus, so erhalten sie ein
 vollständiges Zeugnis.
 Wiedereintritt
-§ 22.15) Die Schulleitung entscheidet über die Bedingungen eines
+§ 22.16) Die Schulleitung entscheidet über die Bedingungen eines
 Wiedereintritts.
 
 iv. rechtsmittel
-Rekurs16)
-§ 23.16) Gegen Zeugnisse und gegen Verfügungen der Schulleitung
+Rekurs17)
+§ 23.17) Gegen Zeugnisse und gegen Verfügungen der Schulleitung
 kann nach den Bestimmungen des Organisationsgesetzes an die Vorsteherin bzw. den Vorsteher des Erziehungsdepartements rekurriert
 werden.
+
+14)
+
+§ 20 Abs. 2: Siehe Fussnote 3.
+§ 21: Siehe Fussnote 3.
+16)
+§ 22: Siehe Fussnote 3.
+17)
+§ 23 samt Titel: Siehe Fussnote 2.
+15)
+
+6
+
+Promotionsverordnung VS
+
+413.510
 
 v. schluss- und übergangsbestimmungen
 § 24. Auf die ab Schuljahr 2000/2001 neu gebildeten Klassen der Verkehrsschule findet die Verordnung über die Zeugnisse und die Promotionen und Remotionen für die Kantonale Handelsschule Basel vom
@@ -273,12 +314,5 @@ v. schluss- und übergangsbestimmungen
 2
 Diese Verordnung ist zu publizieren; sie wird auf Beginn des Schuljahres 2000/2001 am 14. August 2000 wirksam.
 
-14)
-
-§ 21: Siehe Fussnote 3.
-§ 22: Siehe Fussnote 3.
-16)
-§ 23 samt Titel: Siehe Fussnote 2.
-15)
-
-6
+7
+1. 5. 2010 84
