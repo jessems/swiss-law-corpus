@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.520"
 title: "Reglement über die Diplomprüfungen der Verkehrsschule"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/19544/de"
+version: "2010-02-07"
+source: "https://www.lexfind.ch/tolv/19545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4526"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Ingress: Siehe Fussnote 1.
 2)
 
 1
-1. 7. 2009 82
+1. 5. 2010 84
 
 413.520
 
@@ -117,6 +117,11 @@ d) keine Note unter 2 liegt.
 2
 Für die Fälle a)–d) sind die Fächer der §§ 7, 8 und 11 Abs. 1 massgebend.
 § 14. Schüler und Schülerinnen, die das Diplomzeugnis nicht erhalten haben, können das letzte Schuljahr und die Diplomprüfung wiederholen. Eine zweite Wiederholung ist ausgeschlossen.
+§14a.8) Für die Schülerinnen und Schüler des Schuljahres 2011/12 ist
+§ 14 nicht anwendbar.
+2
+Die Schülerinnen und Schüler des Schuljahres 2011/12, die die
+Diplomprüfung nicht bestanden haben, erhalten kein Diplomzeugnis.
 Diplomzeugnis
 § 15. Das Diplomzeugnis enthält:
 1. Name, Vorname, Bürgerort und Geburtsdatum;
@@ -127,16 +132,27 @@ Diplomzeugnis
 Das Diplomzeugnis trägt die Unterschriften des Vorstehers oder der
 Vorsteherin des Erziehungsdepartementes und des Rektors oder der
 Rektorin.
-Schlussbestimmung
-§ 16. Dieses Reglement ist zu publizieren; es wird sofort wirksam.8)
-Auf den gleichen Zeitpunkt wird das Reglement über die Diplomprüfungen an der Verkehrsabteilung der Kantonalen Handelsschule Basel
-vom 29. April 1987 aufgehoben.
 
 7)
 8)
 
 § 11 Abs. 1: Siehe Fussnote 5.
-Wirksam seit 18. 2. 1996.
+§ 14a eingefügt durch ERB vom 21. 12. 2009 (wirksam seit 7. 2. 2010).
 
 3
-1. 7. 2009 82
+1. 5. 2010 84
+
+413.520
+
+Mittelschulen
+
+Schlussbestimmung
+§ 16. Dieses Reglement ist zu publizieren; es wird sofort wirksam.9)
+Auf den gleichen Zeitpunkt wird das Reglement über die Diplomprüfungen an der Verkehrsabteilung der Kantonalen Handelsschule Basel
+vom 29. April 1987 aufgehoben.
+
+9)
+
+4
+
+Wirksam seit 18. 2. 1996.
