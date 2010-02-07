@@ -4,14 +4,13 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convenzione internazionale del 21 dicembre 1965 sull'eliminazione di ogni forma di discriminazione razziale"
 lang: "it"
-version: "2007-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20070319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20070319-it-pdf-a.pdf"
+version: "2010-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.104
+Traduzione1
 
 Convenzione internazionale
 sull’eliminazione di ogni forma di discriminazione
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 9 marzo 19932
 Istrumento di adesione depositato dalla Svizzera il 29 novembre 1994
 Entrata in vigore per la Svizzera il 29 dicembre 1994
 
-(Stato 19 marzo 2007)
+(Stato 8 febbraio 2010)
 
 Gli Stati Parti della presente Convenzione,
 Considerando che lo Statuto delle Nazioni Unite3 è basato sui principi della dignità e
@@ -48,7 +47,6 @@ forma di discriminazione razziale del 20 novembre 1963 (Risoluzione n. 1904
 rapidamente tutte le forme e tutte le manifestazioni di discriminazione razziale in ogni
 parte del mondo, nonché di assicurare la comprensione ed il rispetto della dignità della
 persona umana,
-
 RU 1995 1164; FF 1992 III 217
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -217,17 +215,17 @@ b)
 diritto alla sicurezza personale ed alla protezione dello Stato contro le violenze o le sevizie da parte sia di funzionari governativi, sia di ogni individuo,
 gruppo od istituzione;
 
-c)
-
-diritti politici, ed in particolare il diritto di partecipare alle elezioni, di votare e
-di presentarsi candidato in base al sistema dei suffragio universale ed eguale
-
 Eliminazione d'ogni di discriminazione razziale
 
 0.104
 
+c)
+
+diritti politici, ed in particolare il diritto di partecipare alle elezioni, di votare e
+di presentarsi candidato in base al sistema dei suffragio universale ed eguale
 per tutti, il diritto di partecipare al governo ed alla direzione degli affari pubblici, a tutti i livelli, nonché il diritto di accedere, a condizioni di parità, alle
 cariche pubbliche;
+
 d)
 
 altri diritti civili quali:
@@ -269,14 +267,15 @@ che, contrariamente alla presente Convenzione, ne violerebbero i diritti individ
 le libertà fondamentali nonché il diritto di chiedere a tali tribunali soddisfazione o una
 giusta ed adeguata riparazione per qualsiasi danno di cui potrebbe essere stata vittima
 a seguito di una tale discriminazione.
-Art. 7
-Gli Stati contraenti si impegnano ad adottare immediate ed efficaci misure, in particolare nei campi dell’insegnamento, dell’educazione, della cultura e dell’informa5
+
+5
 
 0.104
 
 Diritti dell’uomo e libertà fondamentali
 
-zione, per lottare contro i pregiudizi che portano alla discriminazione razziale e a
+Art. 7
+Gli Stati contraenti si impegnano ad adottare immediate ed efficaci misure, in particolare nei campi dell’insegnamento, dell’educazione, della cultura e dell’informazione, per lottare contro i pregiudizi che portano alla discriminazione razziale e a
 favorire la comprensione, la tolleranza e l’amicizia tra le Nazioni ed i gruppi razziali
 ed etnici, nonché a promuovere gli scopi ed i principi dello Statuto delle Nazioni
 Unite, della Dichiarazione universale dei diritti dell’uomo, della Dichiarazione delle
@@ -313,15 +312,14 @@ Per colmare le casuali vacanze, lo Stato contraente il cui esperto abbia cessato
 di esercitare le proprie funzioni di Membro del Comitato nominerà un altro
 esperto tra i propri concittadini, con riserva dell’approvazione del Comitato.
 
-6. Le spese dei membri del Comitato, per il periodo in cui assolvono le loro funzioni
-in seno al Comitato sono a carico degli Stati contraenti.
-
 6
 
 Eliminazione d'ogni di discriminazione razziale
 
 0.104
 
+6. Le spese dei membri del Comitato, per il periodo in cui assolvono le loro funzioni
+in seno al Comitato sono a carico degli Stati contraenti.
 Art. 9
 1. Gli Stati contraenti s’impegnano a presentare al Segretario generale dell’Organizzazione delle Nazioni Unite, perché venga esaminato dal Comitato, un rapporto
 sulle misure di carattere legislativo, giudiziario, amministrativo o di altro genere che
@@ -361,15 +359,15 @@ con soddisfazione di entrambi gli Stati, sia mediante negoziati bilaterali che m
 qualsiasi altra procedura di cui potranno disporre, sia l’uno che l’altro avranno il
 diritto di sottoporre nuovamente il problema al Comitato inviandone notifica al
 Comitato stesso nonché all’altro Stato interessato.
-3. Il Comitato non può occuparsi di una questione che gli è sottoposta in conformità
-del paragrafo 2 del presente articolo che dopo essersi accertato che tutti i ricorsi
-interni a disposizione sono stati utilizzati o esperiti conformemente ai principi gene7
+7
 
 0.104
 
 Diritti dell’uomo e libertà fondamentali
 
-ralmente riconosciuti del diritto internazionale. Tale regola non viene applicata
+3. Il Comitato non può occuparsi di una questione che gli è sottoposta in conformità
+del paragrafo 2 del presente articolo che dopo essersi accertato che tutti i ricorsi
+interni a disposizione sono stati utilizzati o esperiti conformemente ai principi generalmente riconosciuti del diritto internazionale. Tale regola non viene applicata
 quando le procedure di ricorso superano dei termini ragionevoli.
 4. Il Comitato può rivolgersi direttamente agli Stati contraenti per chiedere loro tutte
 le informazioni supplementari relative alla questione che gli viene sottoposta.
@@ -412,15 +410,16 @@ Segretario generale dell’Organizzazione delle Nazioni Unite.
 7. Il Segretario generale sarà autorizzato, ove occorra, a rimborsare ai Membri della
 Commissione le spese sostenute, prima ancora che il rimborso sia stato effettuato
 dagli Stati parti nella controversia in conformità del paragrafo 6 del presente articolo.
-8. Le informazioni ricevute ed esaminate dal Comitato sono poste a disposizione
-della Commissione, e la Commissione può chiedere agli Stati interessati di fornirle
-ogni informazione supplementare al riguardo.
+
 8
 
 Eliminazione d'ogni di discriminazione razziale
 
 0.104
 
+8. Le informazioni ricevute ed esaminate dal Comitato sono poste a disposizione
+della Commissione, e la Commissione può chiedere agli Stati interessati di fornirle
+ogni informazione supplementare al riguardo.
 Art. 13
 1. Dopo aver studiato il problema in tutti i suoi aspetti, la Commissione prepara e
 sottopone al Presidente del Comitato un rapporto con le sue conclusioni su tutte le
@@ -455,9 +454,6 @@ delle quali il Comitato è già investito.
 articolo dovrà tenere un registro delle petizioni e copie del registro certificate conformi saranno depositate ogni anno presso il Segretario generale per il tramite dei
 competenti canali, restando inteso che il contenuto delle dette copie non verrà reso
 pubblico.
-5. Chi abbia rivolto una petizione e non riesca ad avere soddisfazione dell’Organismo
-istituito o designato conformemente al paragrafo 2 del presente articolo, ha il diritto di
-inviare in merito, entro sei mesi, una comunicazione al Comitato.
 
 9
 
@@ -465,6 +461,9 @@ inviare in merito, entro sei mesi, una comunicazione al Comitato.
 
 Diritti dell’uomo e libertà fondamentali
 
+5. Chi abbia rivolto una petizione e non riesca ad avere soddisfazione dell’Organismo
+istituito o designato conformemente al paragrafo 2 del presente articolo, ha il diritto di
+inviare in merito, entro sei mesi, una comunicazione al Comitato.
 6. a)
 
 Il Comitato, sottopone a titolo confidenziale qualsiasi comunicazione che gli
@@ -515,14 +514,14 @@ abbiano rapporto diretto con i principi e gli obiettivi della presente Convenzio
 petizioni ricevute al momento dell’esame delle petizioni provenienti dagli
 abitanti di territori sotto amministrazione fiduciaria o non autonomi o di ogni
 altro territorio al quale si applichi la Risoluzione 1514 (XV) dell’Assemblea
-generale, e che riguardino questioni previste dalla presente Convenzione,
-delle quali i summenzionati organi sono investiti.
 
 Eliminazione d'ogni di discriminazione razziale
 
-b)
-
 0.104
+
+generale, e che riguardino questioni previste dalla presente Convenzione,
+delle quali i summenzionati organi sono investiti.
+b)
 
 Il Comitato riceve dagli organi competenti dell’Organizzazione delle Nazioni
 Unite, copie dei rapporti concernenti le misure di ordine legislativo, giudiziario, amministrativo o altro riguardanti direttamente i principi e gli obiettivi
@@ -553,8 +552,6 @@ nonché di ogni altro Stato invitato dall’Assemblea generale dell’Organizzaz
 Nazioni Unite a divenire parte della presente Convenzione.
 2. La presente Convenzione è sottoposta a ratifica e gli strumenti di ratifica saranno
 depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
-Art. 18
-1. La presente Convenzione resterà aperta all’adesione di ogni Stato citato al paragrafo 1 dell’articolo 17 della Convenzione.
 
 5
 
@@ -566,6 +563,8 @@ RS 0.193.501
 
 Diritti dell’uomo e libertà fondamentali
 
+Art. 18
+1. La presente Convenzione resterà aperta all’adesione di ogni Stato citato al paragrafo 1 dell’articolo 17 della Convenzione.
 2. L’adesione avverrà mediante il deposito di uno strumento di adesione presso il
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. 19
@@ -597,7 +596,6 @@ all’applicazione della presente Convenzione, che non sia stata definita median
 negoziati o a mezzo di procedure espressamente previste dalla detta Convenzione,
 sarà portata, a richiesta di una qualsiasi delle parti in controversia, dinanzi alla Corte
 internazionale dì giustizia perché essa decida in merito, a meno che le parti in controversia non convengano di definire la questione altrimenti.
-
 12
 
 Eliminazione d'ogni di discriminazione razziale
@@ -651,7 +649,7 @@ Fatto a New York, il ventun dicembre millenovecentosessantacinque.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione della Convenzione il 19 marzo 20076
+Campo di applicazione l'8 febbraio 20106
 Stati partecipanti
 
 Ratifica
@@ -850,8 +848,8 @@ Entrata in vigore
 27 ottobre
 2004
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet
-del DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.104
 
@@ -868,7 +866,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba*
 Danimarca* **
@@ -907,7 +905,6 @@ Irlanda*
 Islanda
 Israele*
 Italia* **
-Kazakstan
 
 11 luglio
 21 aprile
@@ -952,7 +949,6 @@ Kazakstan
 13 marzo
 3 gennaio
 5 gennaio
-26 agosto
 
 Entrata in vigore
 
@@ -999,7 +995,6 @@ Entrata in vigore
 1967
 1979
 1976
-1998 A
 
 10 agosto
 21 maggio
@@ -1044,7 +1039,6 @@ Entrata in vigore
 4 gennaio
 2 febbraio
 4 febbraio
-25 settembre
 
 1988
 1976
@@ -1089,7 +1083,7 @@ Entrata in vigore
 1969
 1979
 1976
-1998
+
 15
 
 0.104
@@ -1103,6 +1097,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kazakstan
 Kenya
 Kirghizistan
 Kuwait*
@@ -1146,8 +1141,8 @@ Paraguay
 Perù
 Polonia*
 Portogallo
-Qatar
 
+26 agosto
 13 settembre
 5 settembre
 15 ottobre
@@ -1191,12 +1186,12 @@ Qatar
 29 settembre
 5 dicembre
 24 agosto
-22 luglio
 
 16
 
 Entrata in vigore
 
+1998 A
 2001 A
 1997 A
 1968 A
@@ -1240,8 +1235,8 @@ Entrata in vigore
 1971
 1968
 1982 A
-1976 A
 
+25 settembre
 13 ottobre
 5 ottobre
 4 gennaio
@@ -1285,8 +1280,8 @@ Entrata in vigore
 29 ottobre
 4 gennaio
 23 settembre
-21 agosto
 
+1998
 2001
 1997
 1969
@@ -1330,7 +1325,6 @@ Entrata in vigore
 1971
 1969
 1982
-1976
 
 0.104
 
@@ -1343,11 +1337,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Qatar
 Regno Unito* **
 Anguilla
 Rep. Centrafricana
 Romania* **
-Ruanda*
+Ruanda
 Russia*
 Saint Kitts e Nevis
 Saint Lucia
@@ -1386,8 +1381,8 @@ Ucraina*
 Uganda
 Ungheria*
 Uruguay
-Uzbekistan
 
+22 luglio
 7 marzo
 7 marzo
 16 marzo
@@ -1431,10 +1426,10 @@ Uzbekistan
 21 novembre
 4 maggio
 30 agosto
-28 settembre
 
 Entrata in vigore
 
+1976 A
 1969
 1969
 1971
@@ -1478,8 +1473,8 @@ Entrata in vigore
 1980 A
 1967
 1968
-1995 A
 
+21 agosto
 6 aprile
 6 aprile
 15 aprile
@@ -1523,8 +1518,8 @@ Entrata in vigore
 21 dicembre
 4 gennaio
 4 gennaio
-28 ottobre
 
+1976
 1969
 1969
 1971
@@ -1568,7 +1563,6 @@ Entrata in vigore
 1980
 1969
 1969
-1995
 17
 
 0.104
@@ -1582,12 +1576,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uzbekistan
 Venezuela
 Vietnam*
 Yemen*
 Zambia
 Zimbabwe
 
+28 settembre
 10 ottobre
 9 giugno
 18 ottobre
@@ -1596,40 +1592,43 @@ Zimbabwe
 
 Entrata in vigore
 
+1995 A
 1967
 1982 A
 1972 A
 1972
 1991 A
 
+28 ottobre
 4 gennaio
 9 luglio
 17 novembre
 5 marzo
 12 giugno
 
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi originali si possono consultare sotto:
+www.untreaty.un.org/
+od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+
+18
+
+1995
 1969
 1982
 1972
 1972
 1991
 
-* Riserve e dichiarazioni.
-** Obiezioni.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
-
-18
-
 Eliminazione d'ogni di discriminazione razziale
 
 0.104
 
-Stati che, conformemente all’articolo 14 della Convenzione,
-hanno riconosciuto la competenza del Comitato per l’eliminazione della
-discriminazione razziale
+Stati che hanno riconosciuto la competenza del Comitato per
+l’eliminazione della discriminazione razziale in virtù dell’articolo 14
+della Convenzione
 Algeria
 Andorra
 Argentina
@@ -1652,6 +1651,7 @@ Germania
 Irlanda
 Islanda
 Italia
+Kazakstan
 Liechtenstein
 Lussemburgo
 Macedonia
@@ -1670,6 +1670,7 @@ Repubblica Ceca
 Repubblica di Corea
 Romania
 Russia
+San Marino
 Senegal
 Serbia
 Slovacchia
@@ -1690,9 +1691,7 @@ La Svizzera si riserva il diritto di adottare le misure legislative necessarie
 all’applicazione dell’articolo 4 tenuto debitamente conto della libertà di opinione e di
 associazione, segnatamente formulate nella Dichiarazione universale dei diritti
 dell’uomo.
-b) Riserva all’articolo 2 capoverso 1 lettera a:
-La Svizzera si riserva il diritto di applicare le proprie disposizioni legali concernenti
-l’ammissione degli stranieri sul mercato del lavoro svizzero.
+
 7
 
 Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e DCF del
@@ -1704,6 +1703,9 @@ Art. 1 cpv. 1 let. a e b del DF del 9 mar. 1993 (RU 1995 1163; FF 1992 II 217) e
 
 Diritti dell’uomo e libertà fondamentali
 
+b) Riserva all’articolo 2 capoverso 1 lettera a:
+La Svizzera si riserva il diritto di applicare le proprie disposizioni legali concernenti
+l’ammissione degli stranieri sul mercato del lavoro svizzero.
 Dichiarazione in virtù dell’art. 14.
 La Svizzera riconosce, in applicazione dell’articolo 14 paragrafo 1 della Convenzione, la competenza del Comitato per l’eliminazione della discriminazione razziale
 (CERD) a ricevere ed esaminare le comunicazioni ai sensi della disposizione summenzionata, sempreché il Comitato esamini le comunicazioni che promanano da una
