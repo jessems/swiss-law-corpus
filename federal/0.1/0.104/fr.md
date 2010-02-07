@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale"
 lang: "fr"
-version: "2007-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20070319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20070319-fr-pdf-a.pdf"
+version: "2010-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 9 mars 19931
 Instrument d’adhésion déposé par la Suisse le 29 novembre 1994
 Entrée en vigueur pour la Suisse le 29 décembre 1994
 
-(Etat le 19 mars 2007)
+(Etat le 8
+
+février 2010)
 
 Les Etats parties à la présente Convention,
 considérant que la Charte des Nations Unies2 est fondée sur les principes de la
@@ -45,7 +47,7 @@ toutes les formes et toutes les manifestations de discrimination raciale dans to
 parties du monde et d’assurer la compréhension et le respect de la dignité de la
 personne humaine,
 
-RO 1994 1164; FF 1992 III 265
+RO 1995 1164; FF 1992 III 265
 1
 RO 1995 1163
 2
@@ -633,7 +635,7 @@ Fait à New York, le vingt et un décembre mil neuf cent soixante-cinq.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 19 mars 20075
+Champ d’application le 8 février 20105
 Etats parties
 
 Ratification
@@ -771,84 +773,72 @@ Entrée en vigueur
 9 janvier
 10 juin
 15 mars
-15 juin
-22 octobre
-1er novembre
-23 octobre
-4 janvier
-23 juillet
-30 octobre
-8 juin
-15 septembre
-10 juillet
-26 avril
-11 juillet
-8 décembre
-8 mai
-6 septembre
-14 décembre
-30 décembre
-22 octobre
-6 mars
-22 mars
-4 janvier
-4 janvier
-17 août
-26 novembre
-28 décembre
-24 juillet
-13 novembre
-2 novembre
-19 novembre
-28 janvier
-1er juillet
-20 décembre
-4 janvier
-2 octobre
-27 octobre
 
 1983
 1999
 1994
 1972
 1969
+15 juin
 2006
+22 octobre
 1981
+23 octobre
 1997
+4 janvier
 1969
+23 juillet
 1993
+30 octobre
 1975
+8 juin
 1972
-1996
+15 septembre 1996
+10 juillet
 1973
+26 avril
 1990
+11 juillet
 1979
-1972
+8 décembre 1972
+8 mai
 1969
-1975
-2001
-2001
+6 septembre 1975
+14 décembre 2001
+30 décembre 2001
+22 octobre
 1970
+6 mars
 1992
+22 mars
 1974
+4 janvier
 1969
+4 janvier
 1969
+17 août
 1974
-1977
-1983
+26 novembre 1977
+28 décembre 1983
+24 juillet
 1971
-1970
-1979
-1971
+13 novembre 1970
+2 novembre 1979
+19 novembre 1971
+28 janvier
 1982
+1er juillet
 1997
-1999
+20 décembre 1999
+4 janvier
 1969
+2 octobre
 1981
+27 octobre
 2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.104
 
@@ -1251,7 +1241,7 @@ Entrée en vigueur
 31 mars
 9 janvier
 31 mai
-17 septembre
+17 novembre
 9 mars
 11 juillet
 24 mai
@@ -1341,91 +1331,93 @@ Déclaration de
 succession (S)
 
 Pologne*
-5 décembre
 Portugal
-24 août
 Qatar
-22 juillet
 République centrafricaine
-16 mars
 République dominicaine
-25 mai
 République tchèque
-22 février
-15 septembre
 Roumanie* **
 Royaume-Uni* **
-7 mars
 Anguilla
-7 mars
 Russie*
-4 février
-Rwanda*
-16 avril
+Rwanda
 Sainte-Lucie
-14 février
 Saint-Kitts-et-Nevis
-13 octobre
 Saint-Marin
-12 mars
 Saint-Siège
-1er mai
-Saint-Vincent-et-les Grenadines 9 novembre
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-17 mars
 Sénégal
-19 avril
 Serbie*
-12 mars
 Seychelles
-7 mars
 Sierra Leone
-2 août
 Slovaquie
-28 mai
 Slovénie
-6 juillet
 Somalie
-26 août
 Soudan
-21 mars
 Sri Lanka
-18 février
 Suède**
-6 décembre
 Suisse*
-29 novembre
 Suriname
-15 mars
 Swaziland
-7 avril
 Syrie*
-21 avril
 Tadjikistan
-11 janvier
 Tanzanie
-27 octobre
 Tchad
-17 août
 Thaïlande*
-28 janvier
 Timor-Leste
-16 avril
 Togo
-1er septembre
 Tonga*
-16 février
 Trinité-et-Tobago
-4 octobre
 Tunisie
-13 janvier
 Turkménistan
-29 septembre
 Turquie*
-16 septembre
 Ukraine*
-7 mars
 Uruguay
+
+5 décembre
+24 août
+22 juillet
+16 mars
+25 mai
+22 février
+15 septembre
+7 mars
+7 mars
+4 février
+16 avril
+14 février
+13 octobre
+12 mars
+1er mai
+9 novembre
+17 mars
+19 avril
+12 mars
+7 mars
+2 août
+28 mai
+6 juillet
+26 août
+21 mars
+18 février
+6 décembre
+29 novembre
+15 mars
+7 avril
+21 avril
+11 janvier
+27 octobre
+17 août
+28 janvier
+16 avril
+1er septembre
+16 février
+4 octobre
+13 janvier
+29 septembre
+16 septembre
+7 mars
 30 août
 
 Entrée en vigueur
@@ -1641,7 +1633,7 @@ Hongrie
 Irlande
 Islande
 Italie
-
+Kazakhstan
 18
 
 1969
@@ -1666,6 +1658,7 @@ Portugal
 République tchèque
 Roumanie
 Russie
+Saint-Marin
 Sénégal
 Serbie
 Slovaquie
@@ -1691,8 +1684,9 @@ b) Réserve portant sur l’art. 2, al. 1, let. a:
 La Suisse se réserve le droit d’appliquer ses dispositions légales relatives à
 l’admission des étrangères et des étrangers sur le marché du travail suisse.
 Déclaration en vertu de l’art. 14, par. 1
-La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la compétence du Comité pour l’élimination de la discrimination raciale (CERD) pour recevoir et examiner les communications au sens de la disposition précitée, sous réserve
-que le Comité n’examine pas les communications émanant d’une personne ou d’un
+La Suisse reconnaît, en application de l’art. 14, par. 1, de la convention la compétence du Comité pour l’élimination de la discrimination raciale (CERD) pour recevoir
+et examiner les communications au sens de la disposition précitée, sous réserve que
+le Comité n’examine pas les communications émanant d’une personne ou d’un
 groupe de personnes sans s’être assuré que la même affaire n’est pas examinée ou
 n’a pas été examinée dans le cadre d’une autre procédure d’enquête ou de règlement
 international.
