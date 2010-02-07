@@ -4,8 +4,8 @@ sr: "0.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164"
 title: "Internationales Übereinkommen vom 21. Dezember 1965 zur Beseitigung jeder Form von Rassendiskriminierung"
 lang: "de"
-version: "2007-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20070319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20070319-de-pdf-a.pdf"
+version: "2010-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1164_1164_1164/20100208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1164_1164_1164-20100208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 19932
 Schweizerische Beitrittsurkunde hinterlegt am 29. November 1994
 In Kraft getreten für die Schweiz am 29. Dezember 1994
 
-(Stand am 19. März 2007)
+(Stand am 8. Februar 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Tatsache, dass die Charta der Vereinten Nationen3 auf dem Grundsatz
@@ -494,8 +494,7 @@ Stellungnahmen und Empfehlungen zu diesen Petitionen.
 b)
 
 Der Ausschuss erhält von den zuständigen Stellen der Vereinten Nationen
-Abschriften der Berichte über die unmittelbar mit den Grundsätzen und Zielen dieses Übereinkommens zusammenhängenden Gesetzgebungs-,
-Gerichts-, Verwaltungs- und sonstigen Massnahmen, die in den unter Buchstabe a bezeichneten Hoheitsgebieten von der Verwaltungsmacht getroffen
+Abschriften der Berichte über die unmittelbar mit den Grundsätzen und Zielen dieses Übereinkommens zusammenhängenden Gesetzgebungs-, Gerichts-, Verwaltungs- und sonstigen Massnahmen, die in den unter Buchstabe a bezeichneten Hoheitsgebieten von der Verwaltungsmacht getroffen
 worden sind, und richtet Stellungnahmen und Empfehlungen an diese Stellen.
 
 3. Der Ausschuss nimmt in seinem Bericht an die Generalversammlung eine Kurzdarstellung der ihm von den Stellen der Vereinten Nationen zugeleiteten Petitionen
@@ -607,12 +606,15 @@ Geschehen in New York, am 21. Dezember 1965.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 19. März 20076
+Geltungsbereich am 8. Februar 20106
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan*
 Ägypten*
@@ -655,173 +657,148 @@ El Salvador
 Eritrea
 
 6. Juli
+1983 B
 1. Mai
+1967
 11. Mai
+1994 B
 14. Februar
-22. September
+1972
+22. September 2006
 25. Oktober
+1988 N
 8. Oktober
+2002 B
 2. Oktober
+1968
 23. Juni
+1993 B
 16. August
+1996 B
 23. Juni
-30. September
+1976 B
+30. September 1975
 5. August
+1975 N
 27. März
+1990 B
 11. Juni
-8. November
+1979 B
+8. November 1972 B
 8. April
+1969
 7. August
-14. November
-30. November
-22. September
+1975
+14. November 2001
+30. November 2001
+22. September 1970
 16. Juli
+1993 N
 20. Februar
+1974 B
 27. März
+1968
 8. August
+1966
 18. Juli
+1974 B
 27. Oktober
+1977
 20. Oktober
-29. Dezember
+1971
+29. Dezember 1981 B
 10. Juni
+1997
 19. Oktober
+1999
 16. Januar
+1967
 4. Januar
-9. Dezember
+1973 B
+9. Dezember 1971
 16. Mai
+1969
 25. Mai
-22. September
-30. November
+1983 B
+22. September 1966 B
+30. November 1979 B
 31. Juli
+2001 B
+
+5. August
+1983
+4. Januar
+1969
+10. Juni
+1994
+15. März
+1972
+22. Oktober
+2006
+1. November 1981
+7. November 2002
+4. Januar
+1969
+23. Juli
+1993
+15. September 1996
+23. Juli
+1976
+30. Oktober
+1975
+10. Juli
+1973
+26. April
+1990
+11. Juli
+1979
+8. Dezember 1972
+8. Mai
+1969
+6. September 1975
+14. Dezember 2001
+30. Dezember 2001
+22. Oktober
+1970
+6. März
+1992
+22. März
+1974
+4. Januar
+1969
+4. Januar
+1969
+17. August
+1974
+26. November 1977
+19. November 1971
+28. Januar
+1982
+1. Juli
+1997
+20. Dezember 1999
+4. Januar
+1969
+3. Februar
+1973
+8. Januar
+1972
+15. Juni
+1969
+24. Juni
+1983
+4. Januar
+1969
+30. Dezember 1979
+30. August
+2001
 
 6
 
 14
 
-Inkrafttreten
-
-1983 B
-1967
-1994 B
-1972
-2006
-1988 N
-2002 B
-1968
-1993 B
-1996 B
-1976 B
-1975
-1975 N
-1990 B
-1979 B
-1972 B
-1969
-1975
-2001
-2001
-1970
-1993 N
-1974 B
-1968
-1966
-1974 B
-1977
-1971
-1981 B
-1997
-1999
-1967
-1973 B
-1971
-1969
-1983 B
-1966 B
-1979 B
-2001 B
-
-5. August
-4. Januar
-10. Juni
-15. März
-22. Oktober
-1. November
-7. November
-4. Januar
-23. Juli
-15. September
-23. Juli
-30. Oktober
-10. Juli
-26. April
-11. Juli
-8. Dezember
-8. Mai
-6. September
-14. Dezember
-30. Dezember
-22. Oktober
-6. März
-22. März
-4. Januar
-4. Januar
-17. August
-26. November
-19. November
-28. Januar
-1. Juli
-20. Dezember
-4. Januar
-3. Februar
-8. Januar
-15. Juni
-24. Juni
-4. Januar
-30. Dezember
-30. August
-
-1983
-1969
-1994
-1972
-2006
-1981
-2002
-1969
-1993
-1996
-1976
-1975
-1973
-1990
-1979
-1972
-1969
-1975
-2001
-2001
-1970
-1992
-1974
-1969
-1969
-1974
-1977
-1971
-1982
-1997
-1999
-1969
-1973
-1972
-1969
-1983
-1969
-1979
-2001
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.104
 
@@ -831,7 +808,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Estland
 Fidschi*
@@ -879,185 +859,162 @@ Kuwait*
 Laos
 
 21. Oktober
-11. Januar
-14. Juli
-28. Juli
-29. Februar
-29. Dezember
-2. Juni
-8. September
-18. Juni
-18. Januar
-14. März
-15. Februar
-19. Dezember
-1. Mai
-10. Oktober
-3. Dezember
-25. Juni
-14. Januar
-29. August
-29. Dezember
-13. März
-3. Januar
-5. Januar
-4. Juni
-15. Dezember
-18. Oktober
-30. Mai
-28. November
-24. Juni
-14. Oktober
-3. Oktober
-26. August
-22. Juli
-13. September
-5. September
-2. September
-27. September
-11. Juli
-21. April
-5. Dezember
-12. Oktober
-15. Februar
-15. Oktober
-22. Februar
-
-Inkrafttreten
-
 1991 B
+11. Januar
 1973 N
+14. Juli
 1970
+28. Juli
 1971 B
+29. Februar
 1980
-1978 B
+29. Dezember 1978 B
+2. Juni
 1999 B
-1966
+8. September 1966
+18. Juni
 1970
-1983
-1977
-1977
-1972
-1969
-2002 B
-1968
-1999 B
-1970
-1968
-2000
-1967
-1979
-1976
-1971
-1995 B
-1972 B
-1974 B
-1983
-1971
-1970
-1979 B
-1998 B
-1976 B
-2001 B
-1997 B
-1981
-2004
-1988 B
-1976 B
-1978
-1992 N
-1972
-1968 B
-1974 B
-
-20. November
-10. Oktober
-13. August
-27. August
-30. März
-28. Januar
-2. Juli
-4. Januar
-18. Juli
-17. Februar
-13. April
-17. März
 18. Januar
-31. Mai
-9. November
-4. Januar
-25. Juli
-13. Februar
-4. Januar
-28. Januar
-4. Januar
-2. Februar
-4. Februar
-4. Juli
+1983
+14. März
+1977
+15. Februar
+1977
+19. Dezember 1972
+1. Mai
+1969
+10. Oktober
+2002 B
+3. Dezember 1968
+25. Juni
+1999 B
 14. Januar
-17. November
-29. Juni
-28. Dezember
-24. Juli
-13. November
-2. November
-25. September
-21. August
-13. Oktober
-5. Oktober
-2. Oktober
-27. Oktober
-10. August
-21. Mai
-4. Januar
-8. Oktober
-16. März
-4. Januar
-24. März
+1970
+29. August
+1968
+29. Dezember 2000
+13. März
+1967
+3. Januar
+1979
+5. Januar
+1976
+4. Juni
+1971
+15. Dezember 1995 B
+18. Oktober
+1972 B
+30. Mai
+1974 B
+28. November 1983
+24. Juni
+1971
+14. Oktober
+1970
+3. Oktober
+1979 B
+26. August
+1998 B
+22. Juli
+1976 B
+13. September 2001 B
+5. September 1997 B
+2. September 1981
+27. September 2004
+11. Juli
+1988 B
+21. April
+1976 B
+5. Dezember 1978
+12. Oktober
+1992 N
+15. Februar
+1972
+15. Oktober
+1968 B
+22. Februar
+1974 B
 
-1991
+20. November 1991
+10. Oktober
 1970
+13. August
 1970
+27. August
 1971
+30. März
 1980
+28. Januar
 1979
+2. Juli
 1999
+4. Januar
 1969
+18. Juli
 1970
+17. Februar
 1983
+13. April
 1977
+17. März
 1977
+18. Januar
 1973
+31. Mai
 1969
-2002
+9. November 2002
+4. Januar
 1969
+25. Juli
 1999
+13. Februar
 1970
+4. Januar
 1969
+28. Januar
 2001
+4. Januar
 1969
+2. Februar
 1979
+4. Februar
 1976
+4. Juli
 1971
+14. Januar
 1996
-1972
+17. November 1972
+29. Juni
 1974
-1983
+28. Dezember 1983
+24. Juli
 1971
-1970
-1979
-1998
+13. November 1970
+2. November 1979
+25. September 1998
+21. August
 1976
+13. Oktober
 2001
+5. Oktober
 1997
+2. Oktober
 1981
+27. Oktober
 2004
+10. August
 1988
+21. Mai
 1976
+4. Januar
 1979
+8. Oktober
 1991
+16. März
 1972
+4. Januar
 1969
+24. März
 1974
 15
 
@@ -1069,7 +1026,10 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Lesotho
 Lettland
@@ -1112,193 +1072,164 @@ Peru
 Philippinen
 Polen*
 Portugal
-Ruanda*
+Ruanda
 Rumänien* **
 Russland*
 
-4. November
+4. November 1971 B
 14. April
-12. November
-5. November
+1992 B
+12. November 1971
+5. November 1976 B
 3. Juli
+1968 B
 1. März
-10. Dezember
+2000 B
+10. Dezember 1998
 1. Mai
+1978
 7. Februar
+1969
 11. Juni
+1996 B
 24. April
+1984 B
 16. Juli
+1974 B
 27. Mai
-18. Dezember
-13. Dezember
+1971
+18. Dezember 1970
+13. Dezember 1988
 30. Mai
+1972 B
 18. Januar
+1994 N
 20. Februar
+1975
 26. Januar
-27. September
+1993 B
+27. September 1995 B
 6. August
+1969
 23. Oktober
+2006 N
 18. April
-11. November
+1983 B
+11. November 1982 B
 30. Januar
-22. November
+1971 B
+22. November 1972
 15. Februar
-10. Dezember
+1978 B
+10. Dezember 1971
 27. April
+1967
 16. Oktober
+1967 B
 6. August
+1970
 2. Januar
+2003 B
 9. Mai
-21. September
+1972
+21. September 1966
 16. August
+1967
 27. Januar
+1982 B
 18. August
-29. September
-15. September
-5. Dezember
+2003
+29. September 1971
+15. September 1967
+5. Dezember 1968
 24. August
+1982 B
 16. April
-15. September
+1975 B
+15. September 1970 B
 4. Februar
+1969
+
+4. Dezember 1971
+14. Mai
+1992
+12. Dezember 1971
+5. Dezember 1976
+4. Januar
+1969
+31. März
+2000
+9. Januar
+1999
+31. Mai
+1978
+9. März
+1969
+11. Juli
+1996
+24. Mai
+1984
+15. August
+1974
+26. Juni
+1971
+17. Januar
+1971
+12. Januar
+1989
+29. Juni
+1972
+17. September 1991
+22. März
+1975
+25. Februar
+1993
+27. Oktober
+1995
+5. September 1969
+3. Juni
+2006
+18. Mai
+1983
+11. Dezember 1982
+1. März
+1971
+22. Dezember 1972
+17. März
+1978
+9. Januar
+1972
+4. Januar
+1969
+4. Januar
+1969
+5. September 1970
+1. Februar
+2003
+8. Juni
+1972
+4. Januar
+1969
+4. Januar
+1969
+26. Februar
+1982
+17. September 2003
+29. Oktober
+1971
+4. Januar
+1969
+4. Januar
+1969
+23. September 1982
+16. Mai
+1975
+15. Oktober
+1970
+6. März
+1969
 
 16
-
-Inkrafttreten
-
-1971 B
-1992 B
-1971
-1976 B
-1968 B
-2000 B
-1998
-1978
-1969
-1996 B
-1984 B
-1974 B
-1971
-1970
-1988
-1972 B
-1994 N
-1975
-1993 B
-1995 B
-1969
-2006 N
-1983 B
-1982 B
-1971 B
-1972
-1978 B
-1971
-1967
-1967 B
-1970
-2003 B
-1972
-1966
-1967
-1982 B
-2003
-1971
-1967
-1968
-1982 B
-1975 B
-1970 B
-1969
-
-4. Dezember
-14. Mai
-12. Dezember
-5. Dezember
-4. Januar
-31. März
-9. Januar
-31. Mai
-9. März
-11. Juli
-24. Mai
-15. August
-26. Juni
-17. Januar
-12. Januar
-29. Juni
-17. September
-22. März
-25. Februar
-27. Oktober
-5. September
-3. Juni
-18. Mai
-11. Dezember
-1. März
-22. Dezember
-17. März
-9. Januar
-4. Januar
-4. Januar
-5. September
-1. Februar
-8. Juni
-4. Januar
-4. Januar
-26. Februar
-17. September
-29. Oktober
-4. Januar
-4. Januar
-23. September
-16. Mai
-15. Oktober
-6. März
-
-1971
-1992
-1971
-1976
-1969
-2000
-1999
-1978
-1969
-1996
-1984
-1974
-1971
-1971
-1989
-1972
-1991
-1975
-1993
-1995
-1969
-2006
-1983
-1982
-1971
-1972
-1978
-1972
-1969
-1969
-1970
-2003
-1972
-1969
-1969
-1982
-2003
-1971
-1969
-1969
-1982
-1975
-1970
-1969
 
 0.104
 
@@ -1308,225 +1239,207 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
-
-Salomoninseln
-17. März
-Sambia
-4. Februar
-San Marino
-12. März
-St. Lucia
-14. Februar
-St. Vincent und die Grenadinen 9. November
-Saudi-Arabien*
-23. September
-Schweden**
-6. Dezember
-Schweiz*
-29. November
-Senegal
-19. April
-Serbien
-12. März
-Seychellen
-7. März
-Sierra Leone
-2. August
-Simbabwe
-13. Mai
-Slowakei
-28. Mai
-Slowenien
-6. Juli
-Somalia
-26. August
-Spanien**
-13. September
-Sri Lanka
-18. Februar
-St. Kitts und Nevis
-13. Oktober
-Sudan
-21. März
-Suriname
-15. März
-Swasiland
-7. April
-Syrien*
-21. April
-Südafrika
-10. Dezember
-Tadschikistan
-11. Januar
-Tansania
-27. Oktober
-Thailand*
-28. Januar
-Timor-Leste
-16. April
-Togo
-1. September
-Tonga*
-16. Februar
-Trinidad und Tobago
-4. Oktober
-Tschad
-17. August
-Tschechische Republik
-22. Februar
-Tunesien
-13. Januar
-Türkei*
-16. September
-Turkmenistan
-29. September
-Uganda
-21. November
-Ukraine*
-7. März
-Ungarn*
-4. Mai
-Uruguay
-30. August
-Usbekistan
-28. September
-Venezuela
-10. Oktober
-Vereinigte Arabische Emirate 20. Juni
+Nachfolgeerklärung
+(N)
 
 Inkrafttreten
 
+Salomoninseln
+Sambia
+San Marino
+St. Lucia
+St. Vincent und die Grenadinen
+Saudi-Arabien*
+Schweden**
+Schweiz*
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Somalia
+Spanien**
+Sri Lanka
+St. Kitts und Nevis
+Sudan
+Suriname
+Swasiland
+Syrien*
+Südafrika
+Tadschikistan
+Tansania
+Thailand*
+Timor-Leste
+Togo
+Tonga*
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei*
+Turkmenistan
+Uganda
+Ukraine*
+Ungarn*
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+
+17. März
 1982 N
+4. Februar
 1972
+12. März
 2002
+14. Februar
 1990 N
-1981 B
-1997 B
-1971
-1994 B
+9. November 1981 B
+23. September 1997 B
+6. Dezember 1971
+29. November 1994 B
+19. April
 1972
+12. März
 2001 N
+7. März
 1978 B
+2. August
 1967
+13. Mai
 1991 B
+28. Mai
 1993 N
+6. Juli
 1992 N
+26. August
 1975
-1968 B
+13. September 1968 B
+18. Februar
 1982 B
+13. Oktober
 2006 B
+21. März
 1977 B
+15. März
 1984 N
+7. April
 1969 B
+21. April
 1969 B
-1998
+10. Dezember 1998
+11. Januar
 1995 B
+27. Oktober
 1972 B
+28. Januar
 2003 B
+16. April
 2003 B
+1. September 1972 B
+16. Februar
 1972 B
-1972 B
+4. Oktober
 1973
+17. August
 1977 B
+22. Februar
 1993 N
+13. Januar
 1967
-2002 B
-1994 B
-1980 B
+16. September 2002 B
+29. September 1994 B
+21. November 1980 B
+7. März
 1969
+4. Mai
 1967
+30. August
 1968
-1995 B
+28. September 1995 B
+10. Oktober
 1967
+20. Juni
 1974 B
 
 7. Juli
+1978
 5. März
+1972
 11. April
+2002
 22. Februar
-9. Dezember
-23. Oktober
-5. Januar
-29. Dezember
-19. Mai
-27. April
-6. April
-4. Januar
-12. Juni
-1. Januar
-25. Juni
-25. September
-4. Januar
-20. März
-12. November
-20. April
-25. November
-7. Mai
-21. Mai
-9. Januar
-10. Februar
-26. November
-27. Februar
-16. Mai
-1. Oktober
-17. März
-3. November
-16. September
-1. Januar
-4. Januar
-16. Oktober
-29. Oktober
-21. Dezember
-6. April
-4. Januar
-4. Januar
-28. Oktober
-4. Januar
-20. Juli
-
-1978
-1972
-2002
 1979
-1981
+9. Dezember 1981
+23. Oktober
 1997
+5. Januar
 1972
-1994
+29. Dezember 1994
+19. Mai
 1972
+27. April
 1992
+6. April
 1978
+4. Januar
 1969
+12. Juni
 1991
+1. Januar
 1993
+25. Juni
 1991
-1975
+25. September 1975
+4. Januar
 1969
+20. März
 1982
-2006
+12. November 2006
+20. April
 1977
-1975
+25. November 1975
+7. Mai
 1969
+21. Mai
 1969
+9. Januar
 1999
+10. Februar
 1995
-1972
+26. November 1972
+27. Februar
 2003
+16. Mai
 2003
+1. Oktober
 1972
+17. März
 1972
-1973
-1977
+3. November 1973
+16. September 1977
+1. Januar
 1993
+4. Januar
 1969
+16. Oktober
 2002
+29. Oktober
 1994
-1980
+21. Dezember 1980
+6. April
 1969
+4. Januar
 1969
+4. Januar
 1969
+28. Oktober
 1995
+4. Januar
 1969
+20. Juli
 1974
 
 17
@@ -1539,7 +1452,8 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Vereinigte Staaten*
 Vereinigtes Königreich* **
@@ -1569,26 +1483,24 @@ Inkrafttreten
 1971
 1967
 
-20. November
+20. November 1994
 6. April
+1969
 6. April
+1969
 9. Juli
-15. April
-4. Januar
-
-1994
-1969
-1969
 1982
+15. April
 1971
+4. Januar
 1969
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Beseitigung jeder Form von Rassendiskriminierung
 
@@ -1617,6 +1529,7 @@ Georgien
 Irland
 Island
 Italien
+Kasachstan
 Korea (Süd-)
 Liechtenstein
 Luxemburg
@@ -1635,6 +1548,7 @@ Polen
 Portugal
 Rumänien
 Russland
+San Marino
 Schweden
 Schweiz
 Senegal
@@ -1654,10 +1568,8 @@ Vorbehalte und Erklärungen
 Schweiz7
 a. Vorbehalt zu Artikel 4:
 Die Schweiz behält sich vor, die notwendigen gesetzgeberischen Massnahmen zur
-Umsetzung von Artikel 4 in gebührender Berücksichtigung der Meinungsäusserung— und der Vereinsfreiheit zu ergreifen, welche unter anderem in der Allgemeinen Erklärung der Menschenrechte verankert sind.
-b. Vorbehalt zu Artikel 2 Absatz 1 Buchstabe a:
-Die Schweiz behält sich ihre Gesetzgebung über die Zulassung von Ausländerinnen
-und Ausländern zum schweizerischen Arbeitsmarkt vor.
+Umsetzung von Artikel 4 in gebührender Berücksichtigung der Meinungsäusserungs- und der Vereinsfreiheit zu ergreifen, welche unter anderem in der Allgemeinen Erklärung der Menschenrechte verankert sind.
+
 7
 
 Art. 1 Abs. 1 Bst. a und b des BB vom 9. März 1993 (AS 1995 1163; BBl 1992 III 269)
@@ -1669,6 +1581,9 @@ und BB vom 6. März 2003 (AS 2005 87; BBl 2001 5927).
 
 Menschenrechte und Grundfreiheiten
 
+b. Vorbehalt zu Artikel 2 Absatz 1 Buchstabe a:
+Die Schweiz behält sich ihre Gesetzgebung über die Zulassung von Ausländerinnen
+und Ausländern zum schweizerischen Arbeitsmarkt vor.
 Erklärung betreffend Art. 14
 Die Schweiz anerkennt in Anwendung des Artikels 14 Absatz 1 des Übereinkommens die Zuständigkeit des Ausschusses zur Beseitigung jeder Form von Rassendiskriminierung (CERD) für die Entgegennahme und Erörterung von Mitteilungen im
 Sinne der genannten Bestimmung unter dem Vorbehalt, dass sich der Ausschuss mit
