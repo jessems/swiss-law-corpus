@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Europäisches Übereinkommen vom 26. November 1987 zur Verhütung von Folter und unmenschlicher oder erniedrigender Behandlung oder Strafe (mit Anlage)"
 lang: "de"
-version: "2006-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20060706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20060706-de-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Oktober 1988
 in Kraft getreten für die Schweiz am 1. Februar 1989
 
-(Stand am 25. Juli 2006)
+(Stand am 9. Februar 2010)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 in Anbetracht der Bestimmungen der Konvention zum Schutze der Menschenrechte
@@ -60,8 +60,7 @@ SR 0.101
 Menschenrechte und Grundfreiheiten
 
 Art. 2
-Jede Vertragspartei lässt Besuche nach diesem Übereinkommen an allen ihrer
-Hoheitsgewalt unterstehenden Orten zu, an denen Personen durch eine öffentliche
+Jede Vertragspartei lässt Besuche nach diesem Übereinkommen an allen ihrer Hoheitsgewalt unterstehenden Orten zu, an denen Personen durch eine öffentliche
 Behörde die Freiheit entzogen ist.
 Art. 3
 Bei der Anwendung dieses Übereinkommens arbeiten der Ausschuss und die zuständigen innerstaatlichen Behörden der betreffenden Vertragspartei zusammen.
@@ -90,8 +89,8 @@ der betreffenden Vertragspartei.4
 
 2
 
-Unterabsatz eingefügt durch gemäss Art. 1 des Prot. Nr. 1 vom 4. Nov. 1993, in Kraft seit 1.
-März 2002 (AS 2003 2581).
+Unterabsatz eingefügt durch gemäss Art. 1 des Prot. Nr. 1 vom 4. Nov. 1993, in Kraft seit
+1. März 2002 (AS 2003 2581).
 
 Verhütung von Folter und unmenschlicher oder erniedrigender
 Behandlung oder Strafe
@@ -222,8 +221,7 @@ den Ausschuss unterstützen, haben während und nach ihrer Tätigkeit die Vertra
 oder Angaben zu wahren.
 Art. 14
 1. Die Namen der Personen, die den Ausschuss unterstützen, werden in der Notifikation nach Artikel 8 Absatz 1 angegeben.
-2. Die Sachverständigen handeln nach den Weisungen und unter der Verantwortung
-des Ausschusses. Sie müssen besondere Kenntnisse und Erfahrungen in den von dem
+
 8
 
 Fassung gemäss Art. 2 des Prot. Nr. 1 vom 4. Nov. 1993, in Kraft seit 1. März 2002
@@ -235,6 +233,8 @@ Fassung gemäss Art. 2 des Prot. Nr. 1 vom 4. Nov. 1993, in Kraft seit 1. März 
 
 Menschenrechte und Grundfreiheiten
 
+2. Die Sachverständigen handeln nach den Weisungen und unter der Verantwortung
+des Ausschusses. Sie müssen besondere Kenntnisse und Erfahrungen in den von dem
 Übereinkommen erfassten Bereichen besitzen und unterliegen in derselben Weise wie
 die Mitglieder des Ausschusses der Pflicht zur Unabhängigkeit, Unparteilichkeit und
 Verfügbarkeit.
@@ -432,10 +432,8 @@ gewährt wird, aufgehoben werden kann.
 Verhütung von Folter und unmenschlicher oder erniedrigender
 Behandlung oder Strafe
 
-Geltungsbereich am 6. Juli 200618
+Geltungsbereich am 9. Februar 201018
 Vertragsstaaten
-
-Ratifikation
 
 Albanien
 Andorra
@@ -463,7 +461,8 @@ Malta
 Mazedonien
 Moldau
 Monacoa
-Niederlande
+Montenegroa
+Niederlandeb
 Aruba
 Niederländische Antillen
 Norwegen
@@ -474,186 +473,165 @@ Rumänien
 Russland
 San Marino
 Schweden
-Schweiz
-Serbiena
-
-2. Oktober
-6. Januar
-18. Juni
-15. April
-23. Juli
-12. Juli
-3. Mai
-21. Februar
-2. Mai
-6. November
-20. Dezember
-9. Januar
-20. Juni
-2. August
-14. März
-19. Juni
-29. Dezember
-11. Oktober
-10. Februar
-12. September
-26. November
-6. September
-7. März
-6. Juni
-2. Oktober
-30. November
-12. Oktober
-12. Oktober
-12. Oktober
-21. April
-6. Januar
-10. Oktober
-29. März
-4. Oktober
-5. Mai
-31. Januar
-21. Juni
-7. Oktober
-3. März
-
 18
 
-In-Kraft-Treten
+Ratifikation
+Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+2. Oktober
 1996
+6. Januar
 1997
+18. Juni
 2002
+15. April
 2002
+23. Juli
 1991
+12. Juli
 2002
+3. Mai
 1994
+21. Februar
 1990
+2. Mai
 1989
-1996
-1990
+6. November 1996
+20. Dezember 1990
+9. Januar
 1989
+20. Juni
 2000
+2. August
 1991
+14. März
 1988
+19. Juni
 1990
-1988
+29. Dezember 1988
+11. Oktober
 1997
+10. Februar
 1998
-1991
-1998
+12. September 1991
+26. November 1998
+6. September 1988
+7. März
 1988
-1988
+6. Juni
 1997
+2. Oktober
 1997
-2005
+30. November 2005
+6. Juni
+2006 N
+12. Oktober
 1988
+12. Oktober
 1988
+12. Oktober
 1988
+21. April
 1989
+6. Januar
 1989
+10. Oktober
 1994
+29. März
 1990
+4. Oktober
 1994
+5. Mai
 1998
+31. Januar
 1990
+21. Juni
 1988
-1988
-2004
 
 1. Februar
+1997
 1. Mai
+1997
 1. Oktober
+2002
 1. August
-1. November
-1. November
-1. September
+2002
+1. November 1991
+1. November 2002
+1. September 1994
 1. Juni
-1. September
+1990
+1. September 1989
 1. März
+1997
 1. April
+1991
 1. Mai
+1989
 1. Oktober
-1. Dezember
+2000
+1. Dezember 1991
 1. Februar
+1989
 1. Oktober
+1990
 1. April
+1989
 1. Februar
+1998
 1. Juni
+1998
 1. Januar
-1. März
-1. Februar
-1. Februar
-1. Oktober
-1. Februar
-1. März
-1. Februar
-1. Februar
-1. Februar
-1. August
-1. Mai
-1. Februar
-1. Juli
-1. Februar
-1. September
-1. Mai
-1. Februar
-1. Februar
-1. Juli
-
-1997
-1997
-2002
-2002
-1991
-2002
-1994
-1990
-1989
-1997
-1991
-1989
-2000
-1991
-1989
-1990
-1989
-1998
-1998
 1992
+1. März
 1999
+1. Februar
 1989
+1. Februar
 1989
+1. Oktober
 1997
+1. Februar
 1998
+1. März
 2006
+6. Juni
+2006
+1. Februar
 1989
+1. Februar
 1989
+1. Februar
 1989
+1. August
 1989
+1. Mai
 1989
+1. Februar
 1995
+1. Juli
 1990
+1. Februar
 1995
-1998
+1. September 1998
+1. Mai
 1990
+1. Februar
 1989
-1989
-2004
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
 0.106
 
-Menschenrechte und Grundfreiheiten
-
 Vertragsstaaten
 
-Ratifikation
-
+Schweiz
+Serbiena
 Slowakei
 Slowenien
 Spanien
@@ -667,70 +645,74 @@ Guernsey
 Insel Man
 Jersey
 Zypern
-
-11. Mai
-2. Februar
-2. Mai
-7. September
-26. Februar
-5. Mai
-4. November
-24. Juni
-5. September
-8. November
-5. September
-24. Juni
-3. April
-
 *
 a
+b
 
-In-Kraft-Treten
+Menschenrechte und Grundfreiheiten
 
-1994
-1994
-1989
-1995
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+7. Oktober
 1988
+3. März
+2004
+11. Mai
+1994
+2. Februar
+1994
+2. Mai
+1989
+7. September 1995
+26. Februar
+1988
+5. Mai
 1997
-1993
+4. November 1993
+24. Juni
 1988
+5. September 1988
+8. November 1994
+5. September 1988
+24. Juni
 1988
-1994
-1988
-1988
+3. April
 1989
 
-1. September
+1. Februar
+1989
+1. Juli
+2004
+1. September 1994
 1. Juni
-1. September
+1994
+1. September 1989
 1. Januar
-1. Februar
-1. September
-1. März
-1. Februar
-1. Februar
-1. März
-1. Februar
-1. Februar
-1. August
-
-1994
-1994
-1989
 1996
+1. Februar
 1989
-1997
+1. September 1997
+1. März
 1994
+1. Februar
 1989
+1. Februar
 1989
+1. März
 1995
+1. Februar
 1989
+1. Februar
 1989
+1. August
 1989
 
 Erklärungen siehe hiernach.
 Die Ratifikation gilt für das durch die Protokolle 1 und 2 geänderte Übereinkommen.
+Für das Königreich in Europa.
 
 Erklärungen
 Aserbaidschan

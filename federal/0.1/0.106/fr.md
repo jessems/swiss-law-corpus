@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Convention européenne du 26 novembre 1987 pour la prévention de la torture et des peines ou traitements inhumains ou dégradants (avec annexe)"
 lang: "fr"
-version: "2006-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20060706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20060706-fr-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 5 octobre 19881
 Instrument de ratification déposé par la Suisse le 7 octobre 1988
 Entrée en vigueur pour la Suisse le 1er février 1989
 
-(Etat le 25 juillet 2006)
+(Etat le 9
+
+février 2010)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 vu les dispositions de la Convention de sauvegarde des Droits de l’Homme et des
@@ -120,10 +122,13 @@ l’Europe.
 Chapitre III
 Art. 7
 1. Le Comité organise la visite des lieux visés à l’art. 2. Outre des visites périodiques, le Comité peut organiser toute autre visite lui paraissant exigée par les circonstances.
-2. Les visites sont effectuées en règle générale par au moins deux membres du Comité. Ce dernier peut, s’il l’estime nécessaire, être assisté par des experts et des interprètes.
+2. Les visites sont effectuées en règle générale par au moins deux membres du
+Comité. Ce dernier peut, s’il l’estime nécessaire, être assisté par des experts et des
+interprètes.
 Art. 8
 1. Le Comité notifie au gouvernement de la Partie concernée son intention
-d’effectuer une visite. A la suite d’une telle notification, le Comité est habilité à visiter, à tout moment, les lieux visés à l’art. 2.
+d’effectuer une visite. A la suite d’une telle notification, le Comité est habilité à
+visiter, à tout moment, les lieux visés à l’art. 2.
 2. Une Partie doit fournir au Comité les facilités suivantes pour l’accomplissement
 de sa tâche:
 
@@ -136,7 +141,8 @@ l’accès à son territoire et le droit de s’y déplacer sans restrictions;
 
 b.
 
-tous renseignements sur les lieux où se trouvent des personnes privées de liberté;
+tous renseignements sur les lieux où se trouvent des personnes privées de
+liberté;
 
 Introduit par l’art. 1 ch. 2 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
 1er mars 2002 (RO 2003 2584).
@@ -158,7 +164,8 @@ d.
 
 toute autre information dont dispose la Partie et qui est nécessaire au Comité
 pour l’accomplissement de sa tâche. En recherchant cette information, le
-Comité tient compte des règles de droit et de déontologie applicables au niveau national.
+Comité tient compte des règles de droit et de déontologie applicables au
+niveau national.
 
 3. Le Comité peut s’entretenir sans témoin avec les personnes privées de liberté.
 4. Le Comité peut entrer en contact librement avec toute personne dont il pense
@@ -181,8 +188,10 @@ l’occasion de celle-ci en tenant compte de toutes observations éventuellement
 les recommandations qu’il juge nécessaires. Le Comité peut entrer en consultation
 avec la Parité en vue de suggérer, s’il y a lieu, des améliorations dans la protection
 des personnes privées de liberté.
-2. Si la Partie ne coopère pas ou refuse d’améliorer la situation à la lumière des recommandations du Comité, celui-ci peut décider, à la majorité des deux tiers de ses
-membres, après que la Partie aura eu la possibilité de s’expliquer, de faire une déclaration publique à ce sujet.
+2. Si la Partie ne coopère pas ou refuse d’améliorer la situation à la lumière des
+recommandations du Comité, celui-ci peut décider, à la majorité des deux tiers de
+ses membres, après que la Partie aura eu la possibilité de s’expliquer, de faire une
+déclaration publique à ce sujet.
 
 4
 
@@ -198,9 +207,10 @@ lorsque celle-ci le demande.
 3. Toutefois, aucune donnée à caractère personnel ne doit être rendue publique sans
 le consentement explicite de la personne concernée.
 Art. 127
-Chaque année, le Comité soumet au Comité des Ministres, en tenant compte des règles de confidentialité prévues à l’art. 11, un rapport général sur ses activités, qui est
-transmis à l’Assemblée Consultative, ainsi qu’à tout Etat non membre du Conseil de
-l’Europe partie à la Convention, et rendu public.
+Chaque année, le Comité soumet au Comité des Ministres, en tenant compte des
+règles de confidentialité prévues à l’art. 11, un rapport général sur ses activités, qui
+est transmis à l’Assemblée Consultative, ainsi qu’à tout Etat non membre du Conseil
+de l’Europe partie à la Convention, et rendu public.
 Art. 13
 Les membres du Comité, les experts et les autres personnes qui l’assistent sont soumis, durant leur mandat et après son expiration, à l’obligation de garder secrets les
 faits ou informations dont ils ont connaissance dans l’accomplissement de leurs
@@ -251,7 +261,8 @@ Protocoles additionnels du 8 juin 197710.
 Chapitre V
 Art. 18
 1. La présente Convention est ouverte à la signature des Etats membres du Conseil
-de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le
+Secrétaire Général du Conseil de l’Europe.
 2. Le Comité des Ministres du Conseil de l’Europe peut inviter tout Etat non membre du Conseil de l’Europe à adhérer à la Convention.11
 Art. 19
 1. La présente Convention entrera en vigueur le premier jour du mois qui suit
@@ -268,8 +279,8 @@ du Conseil de l’Europe auront exprimé leur consentement à être liés par la
 RS 0.101
 RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
 RS 0.518.521, 0.518.522
-Introduit par l’art. 3 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
-1er mars 2002 (RO 2003 2581).
+Introduit par l’art. 3 du prot. no 1 du 4 nov. 1993, en vigueur depuis le 1er mars 2002
+(RO 2003 2581).
 
 Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
@@ -386,8 +397,8 @@ hauts-fonctionnaires se rendant à l’étranger an mission officielle temporair
 
 b.
 
-par les gouvernements des autres Parties, les mêmes facilités que celles reconnues aux représentants de gouvernements étrangers en mission officielle
-temporaire.
+par les gouvernements des autres Parties, les mêmes facilités que celles
+reconnues aux représentants de gouvernements étrangers en mission officielle temporaire.
 
 4. Les documents et papiers du Comité sont inviolables, pour autant qu’ils concernent l’activité du Comité.
 La correspondance officielle et autres communications officielles du Comité ne peuvent être retenues ou censurées.
@@ -409,20 +420,22 @@ l’immunité peut être levée sans nuire au but pour lequel elle est accordée
 
 Droits de l’homme et libertés fondamentales
 
-Champ d'application le 6 juillet 200617
+Champ d'application le 9 février 201017
 Etats parties
 
 Ratification
 Signature sans
 réserve de ratification
 (Si)
+Déclaration de
+succession (S)
 
 Albanie
 Allemagne
 Andorre
 Arméniea
 Autriche
-Azerbaïdjana *
+Azerbaïdjana*
 Belgique
 Bosnie et Herzégovinea
 Bulgarie
@@ -447,53 +460,51 @@ Macédoine
 Malte
 Moldova
 Monacoa
+Monténégroa
 Norvège
-Pays-Bas
+Pays-Basb
 Antilles néerlandaises
 Aruba
 Pologne
 Portugal
-République tchèque
-Roumanie
 
 2 octobre
-13 décembre
-13 juillet
+21 février
+6 janvier
 18 juin
-30 avril
+6 janvier
 15 avril
-12 septembre
+23 juillet
 12 juillet
-27 octobre
-10 septembre
-4 novembre
-26 avril
-8 juin
+3 mai
+3 avril
+11 octobre
+2 mai
+2 mai
 6 novembre
-4 novembre
-14 août
+20 décembre
+9 janvier
 20 juin
 2 août
 4 novembre
-10 avril
-29 juin
-8 mars
+14 mars
+19 juin
+29 décembre
 10 février
-5 mai
+12 septembre
 26 novembre
-20 juillet
+6 septembre
 6 juin
-4 novembre
+7 mars
 2 octobre
 30 novembre
-4 novembre
-23 février
-23 février
-23 février
-24 mars
-3 février
-7 septembre
-4 octobre
+6 juin
+21 avril
+12 octobre
+12 octobre
+12 octobre
+10 octobre
+29 mars
 
 17
 
@@ -502,120 +513,121 @@ Roumanie
 Entrée en vigueur
 
 1996
-1996
-2000
-2002
-1996
-2002
-1996
-2002
+1990
 1997
-1997
-2000
+2002
+1989
+2002
+1991
+2002
 1994
-1995
+1989
+1997
+1989
+1989
 1996
-1993 Si
-1996
+1990 Si
+1989
 2000
 1991
 1993 Si
-1996 Si
-1995
-1999
+1968
+1990
+1988
 1998
-1995
+1991
 1998
-1995
+1988
 1997
-1993 Si
+1988 Si
 1997
 2005
-1993 Si
-1995
-1995
-1995
-1995
-2000
-1995
+2006 S
+1989 Si
+1988
+1988
+1988
 1994
+1990
 
-1er mars
-2002
-2002
-1er mars
-1er mars
-2002
-1er octobre 2002
-2002
-1er mars
+1er février
+1er juin
+1er mai
+1er octobre
+1er mai
 1er août
-2002
+1er novembre
+1er novembre
+1er septembre
+1er août
+1er février
+1er septembre
+1er septembre
 1er mars
-2002
-1er novembre 2002
+1er avril
+1er mai
+1er octobre
+1er décembre
 1er mars
-2002
+1er février
+1er octobre
+1er avril
+1er juin
+1er janvier
 1er mars
-2002
-2002
+1er février
+1er octobre
+1er février
+1er février
 1er mars
-1er mars
+6 juin
+1er août
+1er février
+1er février
+1er février
+1er février
+1er juillet
+
+1997
+1990
+1997
 2002
-1er mars
+1989
 2002
+1991
 2002
-1er mars
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er décembre 1991
-1er mars
-2002
-2002
-1er mars
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
+1994
+1989
+1998
+1989
+1989
+1997
+1991
+1989
+2000
+1991
+1994
+1989
+1990
+1989
+1998
+1992
+1999
+1989
+1997
+1989
+1998
 2006
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
-2002
-1er mars
-1er mars
-2002
-1er mars
-2002
-1er mars
-2002
+2006
+1989
+1989
+1989
+1989
+1995
+1990
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
+(http://www.dfae.admin.ch/traites).
 
 Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
@@ -625,12 +637,16 @@ Ratification
 Signature sans
 réserve de ratification
 (Si)
+Déclaration de
+succession (S)
 
+République tchèque
+Roumanie
 Royaume-Uni
 Gibraltar
 Guernesey
 Ile de Man
-Jersey
+Jersey,
 Russie
 Saint-Marin
 Serbiea
@@ -641,75 +657,85 @@ Suisse
 Turquie
 Ukraine
 
-11 avril
-11 avril
-11 avril
-11 avril
-11 avril
+7 septembre
+4 octobre
+24 juin
+5 septembre
+8 novembre
+24 juin
+24 juin
 5 mai
-5 décembre
+31 janvier
 3 mars
 11 mai
-16 février
-7 mars
-9 mars
-17 septembre
-7 novembre
+2 février
+21 juin
+7 octobre
+26 février
+5 mai
 
 *
 a
+b
 
 0.106
 
 Entrée en vigueur
 
-1996
-1996
-1996
-1996
-1996
+1995
+1994
+1988
+1988
+1994
+1988
+1988
 1998
-1996
+1990
 2004
 1994
-1995
-1994 Si
-1994 Si
+1994
+1988 Si
+1988 Si
+1988
 1997
-2001
 
+1er janvier
+1er février
+1er février
+1er février
 1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
+1er février
+1er février
+1er septembre
+1er mai
 1er juillet
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
+1er septembre
+1er juin
+1er février
+1er février
+1er février
+1er septembre
 
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+1996
+1995
+1989
+1989
+1995
+1989
+1989
+1998
+1990
 2004
-2002
-2002
-2002
-2002
-2002
-2002
+1994
+1994
+1989
+1989
+1989
+1997
 
 Déclarations, voir ci-après.
 La ratification vaut pour la convention telle qu’amendée par les protocoles 1 et 2.
+Pour le Royaume en Europe.
 
 Déclarations
 Azerbaïdjan
@@ -723,16 +749,17 @@ de la torture et des peines ou traitements inhumains ou dégradants sur les terr
 de l’Abkhazie et de la région Tskhinval jusqu’à ce que l’intégrité territoriale de la
 Géorgie soit restaurée et que le contrôle entier et effectif de ces territoires soit exercé
 par les autorités légitimes.
+
+11
+
+0.106
+
+Droits de l’homme et libertés fondamentales
+
 Italie
 Le Gouvernement italien déclare que le par. 2 (a) de l’Annexe sur les Privilèges et
 Immunités ne pourrait être interprété comme excluant tout contrôle de police ou de
 douane sur le bagages des membres du Comité, pourvu que le contrôle soit fait dans
 le respect des règles de confidentialité prévues à l’art. 11 de la convention.
 
-11
-
-0.106
-
 12
-
-Droits de l’homme et libertés fondamentales
