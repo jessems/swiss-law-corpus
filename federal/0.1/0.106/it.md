@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Convenzione europea del 26 novembre 1987 per la prevenzione della tortura e delle pene o trattamenti inumani o degradanti (con All.)"
 lang: "it"
-version: "2006-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20060706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20060706-it-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20100209/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20100209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 ottobre 19882
 Istrumento di ratificazione depositato dalla Svizzera il 7 ottobre 1988
 Entrata in vigore per la Svizzera il 1° febbraio 1989
 
-(Stato 25 luglio 2006)
+(Stato 9 febbraio 2010)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 viste le disposizioni della Convenzione per la salvaguardia dei Diritti dell’Uomo e
@@ -36,18 +36,17 @@ hanno convenuto quanto segue:
 
 Capitolo I
 Art. 1
-È istituito un Comitato europeo per la prevenzione della tortura e delle pene o
-trattamenti inumani o degradanti (qui di seguito denominato: «il Comitato»). Il
-Comitato esamina, per mezzo di sopralluoghi, il trattamento delle persone private di
-libertà allo scopo di rafforzare, se necessario, la loro protezione dalla tortura e dalle
-pene o trattamenti inumani o degradanti.
+È istituito un Comitato europeo per la prevenzione della tortura e delle pene o trattamenti inumani o degradanti (qui di seguito denominato: «il Comitato»). Il Comitato esamina, per mezzo di sopralluoghi, il trattamento delle persone private di libertà
+allo scopo di rafforzare, se necessario, la loro protezione dalla tortura e dalle pene o
+trattamenti inumani o degradanti.
 Art. 2
 Ciascuna Parte autorizza il sopralluogo, in conformità con la presente Convenzione,
 in ogni luogo dipendente dalla propria giurisdizione nel quale vi siano persone
 private di libertà da un’Autorità pubblica.
 RU 1989 150; FF 1988 Il 789
 1
-Testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1989 149
 3
@@ -70,8 +69,7 @@ Art. 4
 competenza in materia di diritti dell’uomo o in possesso di esperienza professionale
 nei campi di applicazione della presente Convenzione.
 3. Il Comitato non può comprendere più di un cittadino dello stesso Stato.
-4. I membri partecipano a titolo individuale, sono indipendenti ed imparziali
-nell’esercizio del loro mandato e si rendono disponibili in modo da svolgere le loro
+4. I membri partecipano a titolo individuale, sono indipendenti ed imparziali nell’esercizio del loro mandato e si rendono disponibili in modo da svolgere le loro
 funzioni in maniera effettiva.
 Art. 5
 1. I membri del Comitato sono eletti dal Comitato dei Ministri del Consiglio
@@ -99,8 +97,8 @@ che uno o più mandati dei membri da eleggere avranno una durata diversa da quat
 
 Cpv. introdotto dall’art. 1 del Prot. n. 1 del 4 nov. 1993, in vigore dal 1° mar. 2002
 (RU 2003 2581).
-Nuovo testo del per. giusta l’art. 1 n. 1 del Prot. n. 2 del 4 nov. 1993, in vigore dal 1° mar.
-2002 (RU 2003 2584).
+Nuovo testo del per. giusta l’art. 1 n. 1 del Prot. n. 2 del 4 nov. 1993, in vigore dal
+1° mar. 2002 (RU 2003 2584).
 
 Prevenzione della tortura e delle pene o trattamenti inumani o degradanti
 
@@ -110,8 +108,7 @@ anni, senza tuttavia che questa durata possa superare sei anni o essere inferior
 anni.6
 5. Qualora occorra conferire più mandati e quando il Comitato dei Ministri applica
 il paragrafo precedente, la ripartizione dei mandati sarà effettuata mediante un
-sorteggio effettuato dal Segretario Generale del Consiglio d’Europa,
-immediatamente dopo l’elezione.7
+sorteggio effettuato dal Segretario Generale del Consiglio d’Europa, immediatamente dopo l’elezione.7
 Art. 6
 1. Il Comitato si riunisce a porte chiuse. Il quorum è costituito dalla maggioranza
 dei suoi membri. Le decisioni del Comitato sono prese a maggioranza dei membri
@@ -255,8 +252,8 @@ una limitazione o una deroga alle competenze degli organi della Convenzione euro
 Convenzione.
 3. Il Comitato non effettuerà sopralluoghi nei luoghi che sono visitati effettivamente
 e regolarmente da rappresentanti o delegati di potenze protettrici o del Comitato
-internazionale della Croce Rossa a’ termini delle Convenzioni di Ginevra del 12
-agosto 194910 e loro Protocolli aggiuntivi dell’8 giugno 197711.
+internazionale della Croce Rossa a termini delle Convenzioni di Ginevra del
+12 agosto 194910 e loro Protocolli aggiuntivi dell’8 giugno 197711.
 
 Capitolo V
 Art. 18
@@ -264,7 +261,8 @@ Art. 18
 d’Europa. Essa sarà sottoposta a ratifica, accettazione o approvazione. Gli strumenti
 di ratifica, di accettazione o di approvazione saranno depositati presso il Segretario
 Generale del Consiglio d’Europa.
-2. Il Comitato dei Ministri del Consiglio d’Europa può invitare ogni Stato non membro del Consiglio d’Europa ad aderire alla Convenzione.12
+2. Il Comitato dei Ministri del Consiglio d’Europa può invitare ogni Stato non
+membro del Consiglio d’Europa ad aderire alla Convenzione.12
 Art. 19
 1. La presente Convenzione entrerà in vigore il primo giorno del mese successivo
 allo scadere di un periodo di tre mesi a partire dalla data alla quale sette Stati membri del Consiglio d’Europa avranno espresso il loro consenso ad essere vincolati
@@ -360,8 +358,7 @@ Espressione sostituita dall’art. 6 n. 2 del Prot. n. 1 del 4 nov. 1993, in vig
 
 Diritti dell’uomo e libertà fondamentali
 
-In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la
-presente Convenzione.
+In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Strasburgo, il 26 novembre 1987, in francese ed in inglese, entrambi i testi
 facenti ugualmente fede, in un unico esemplare che sarà depositato negli archivi del
 Consiglio d’Europa. Il Segretario Generale ne comunicherà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
@@ -424,7 +421,7 @@ alle finalità per le quali essa è accordata.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 6 luglio 200618
+Campo di applicazione il 9 febbraio 201018
 Stati partecipanti
 
 Ratifica
@@ -439,6 +436,7 @@ Azerbaigian* a
 Belgio
 Bosnia e Erzegovinaa
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
@@ -459,17 +457,13 @@ Macedonia
 Malta
 Moldova
 Monacoa
+Montenegroa
 Norvegia
-Paesi Bassi
+Paesi Bassib
 Antille olandesi
 Aruba
 Polonia
 Portogallo
-Regno Unito
-Gibilterra
-Guernesey
-Isola di Man
-Jersey
 
 2 ottobre
 13 luglio
@@ -479,6 +473,7 @@ Jersey
 12 settembre
 12 luglio
 27 ottobre
+7 settembre
 10 settembre
 4 novembre
 26 aprile
@@ -487,7 +482,7 @@ Jersey
 14 agosto
 20 giugno
 13 dicembre
-2 agosto
+29 giugno
 10 aprile
 29 giugno
 8 marzo
@@ -499,17 +494,13 @@ Jersey
 4 novembre
 2 ottobre
 30 novembre
+6 giugno
 4 novembre
 23 febbraio
 23 febbraio
 23 febbraio
 24 marzo
 3 febbraio
-11 aprile
-11 aprile
-11 aprile
-11 aprile
-11 aprile
 
 18
 
@@ -525,6 +516,7 @@ Entrata in vigore
 1996
 2002
 1997
+1995
 1997
 2000
 1994
@@ -533,7 +525,7 @@ Entrata in vigore
 1996
 2000
 1996
-1991
+1994
 1996 F
 1995
 1999
@@ -545,17 +537,13 @@ Entrata in vigore
 1993 F
 1997
 2005
+2006 S
 1993 F
 1995
 1995
 1995
 1995
 2000
-1996
-1996
-1996
-1996
-1996
 
 1° marzo
 2002
@@ -570,6 +558,8 @@ Entrata in vigore
 1° marzo
 2002
 1° novembre 2002
+1° marzo
+2002
 1° marzo
 2002
 1° marzo
@@ -611,16 +601,8 @@ Entrata in vigore
 2002
 1° marzo
 2006
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
-1° marzo
-2002
+6 giugno
+2006
 1° marzo
 2002
 1° marzo
@@ -634,8 +616,8 @@ Entrata in vigore
 1° marzo
 2002
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.106
 
@@ -647,7 +629,11 @@ Ratifica
 Firmato senza riserva
 di ratificazione (F)
 
-Repubblica Ceca
+Regno Unito
+Gibilterra
+Guernesey
+Isola di Man
+Jersey
 Romania
 Russia
 San Marino
@@ -661,7 +647,11 @@ Turchia
 Ucraina
 Ungheria
 
-7 settembre
+11 aprile
+11 aprile
+11 aprile
+11 aprile
+11 aprile
 4 ottobre
 5 maggio
 5 dicembre
@@ -675,12 +665,13 @@ Ungheria
 7 novembre
 4 novembre
 
-*
-a
-
 Entrata in vigore
 
-1995
+1996
+1996
+1996
+1996
+1996
 1994
 1998
 1996
@@ -694,6 +685,10 @@ Entrata in vigore
 2001
 1993 F
 
+1° marzo
+1° marzo
+1° marzo
+1° marzo
 1° marzo
 1° marzo
 1° marzo
@@ -712,6 +707,10 @@ Entrata in vigore
 2002
 2002
 2002
+2002
+2002
+2002
+2002
 2004
 2002
 2002
@@ -722,8 +721,9 @@ Entrata in vigore
 2002
 2002
 
-Riserve e dichiarazioni, vedi qui appresso.
-La ratifica vale per la Conv. come emendata dalli Prot. No. 1 e 2.
+* Riserve e dichiarazioni, vedi qui appresso.
+a La ratifica vale per la Conv. come emendata dai Prot. No. 1 e 2.
+b Al Regno in Europa.
 
 Dichiarazioni
 Azerbaigian
@@ -740,13 +740,14 @@ Italia
 Il Governo italiano dichiara che il paragrafo 2 (a) dell’Allegato sui privilegi ed
 immunità non può essere interpretato come escludente qualsiasi controllo di polizia
 o doganale del bagaglio dei Membri del Comitato, purché detto controllo venga
-effettuato nel rispetto delle norme di riservatezza previste nell’articolo 11 della
-Convenzione.
 
 11
 
 0.106
 
-12
-
 Diritti dell’uomo e libertà fondamentali
+
+effettuato nel rispetto delle norme di riservatezza previste nell’articolo 11 della
+Convenzione.
+
+12
