@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20081016/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20081016-fr-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification suisse déposé le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 16 octobre 2008)
+(Etat le 9
+
+février 2010)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -137,8 +139,7 @@ l’esprit de bâtir des passerelles entre les peuples;
 
 e)
 
-de promouvoir le respect de la diversité des expressions culturelles et la
-prise de conscience de sa valeur aux niveaux local, national et international;
+de promouvoir le respect de la diversité des expressions culturelles et la prise de conscience de sa valeur aux niveaux local, national et international;
 
 f)
 
@@ -1046,23 +1047,26 @@ celle-ci décide si elle est ou non compétente.
 
 Arts. Culture
 
-Champ d’application le 11 septembre 20085
+Champ d’application le 9 février 20105
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Allemagne
 Andorre
 Argentine*
 Arménie
+Australie*
 Autriche
 Bangladesh
 Bélarus
 Bénin
 Bolivie
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burkina Faso
@@ -1074,8 +1078,7 @@ Chine
 Hong Kong
 Macao
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
+Congo (Brazzaville)
 Côte d’Ivoire
 Croatie
 Cuba
@@ -1090,20 +1093,21 @@ France
 Gabon
 Géorgie
 Grèce
-Guatemala
-Guinée
 
+30 mars
 21 décembre
 17 novembre
 12 mars
 6 février
 7 mai
 27 février
+18 septembre
 18 décembre
 31 mai
 6 septembre
 20 décembre
 4 août
+27 janvier
 16 janvier
 18 décembre
 15 septembre
@@ -1115,77 +1119,7 @@ Guinée
 30 janvier
 30 janvier
 19 décembre
-
-2006
-2006 A
-2007
-2007 A
-2008
-2007 A
-2006
-2007
-2006
-2007
-2006
-2007
-2006
-2006
-2007 A
-2006 A
-2005
-2007
-2007
-2007
-2007
-2006
-
-21 mars
-18 mars
-18 mars
-6 mai
-7 août
-27 mai
-18 mars
-31 août
-18 mars
-20 mars
-18 mars
-16 avril
-18 mars
-18 mars
-19 décembre
-18 mars
-18 mars
-13 juin
-30 avril
-30 avril
-30 avril
-19 mars
-
-2007
-2007
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-
-18 décembre
+22 octobre
 16 avril
 31 août
 29 mai
@@ -1200,10 +1134,39 @@ Guinée
 15 mai
 1er juillet
 3 janvier
-25 octobre
-20 février
 
+5
+
+20
+
+Entrée en vigueur
+
+2009
+2006
 2006 A
+2007
+2007 A
+2008
+2007 A
+2009 A
+2006
+2007
+2006
+2007
+2006
+2009
+2007
+2006
+2006
+2007 A
+2006 A
+2005
+2007
+2007
+2007
+2007
+2006
+2008
 2007
 2006
 2007
@@ -1218,10 +1181,33 @@ Guinée
 2007
 2008
 2007
-2006
-2008
 
+30 juin
+21 mars
 18 mars
+18 mars
+6 mai
+7 août
+27 mai
+18 décembre
+18 mars
+31 août
+18 mars
+20 mars
+18 mars
+27 avril
+16 avril
+18 mars
+18 mars
+19 décembre
+18 mars
+18 mars
+13 juin
+30 avril
+30 avril
+30 avril
+19 mars
+22 février
 16 juillet
 18 mars
 29 août
@@ -1236,10 +1222,33 @@ Guinée
 15 août
 1er octobre
 3 avril
-18 mars
-20 mai
 
+2009
 2007
+2007
+2007
+2007
+2008
+2007
+2009
+2007
+2007
+2007
+2008
+2007
+2009
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2007
+2009
 2007
 2007
 2007
@@ -1254,14 +1263,6 @@ Guinée
 2007
 2008
 2007
-2007
-2008
-
-5
-
-20
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1275,6 +1276,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Grenade
+Guatemala
+Guinée
+Guyana
 Hongrie
 Inde
 Irlande
@@ -1300,6 +1305,7 @@ Mongolie
 Monténégro
 Mozambique
 Namibie
+Nicaragua
 Niger
 Nigéria
 Norvège
@@ -1307,20 +1313,19 @@ Nouvelle-Zélande* a
 Oman
 Panama
 Paraguay
+Pays-Bas
 Pérou
 Pologne
 Portugal
+Qatar
+République dominicaine
 Roumanie
 Royaume-Uni
-Sainte-Lucie
-Sénégal
-Seychelles
-Slovaquie
-Slovénie
-Soudan
-Suède
-Suisse
 
+15 janvier
+25 octobre
+20 février
+14 décembre
 9 mai
 15 décembre
 22 décembre
@@ -1346,6 +1351,7 @@ Suisse
 24 juin
 18 octobre
 29 novembre
+5 mars
 14 mars
 21 janvier
 17 janvier
@@ -1353,22 +1359,21 @@ Suisse
 16 mars
 22 janvier
 30 octobre
+9 octobre
 16 octobre
 17 août
 16 mars
+21 avril
+24 septembre
 20 juillet
 7 décembre
-1er février
-7 novembre
-20 juin
-18 décembre
-18 décembre
-19 juin
-18 décembre
-16 juillet
 
 Entrée en vigueur
 
+2009
+2006
+2008
+2009
 2008
 2006
 2006
@@ -1394,6 +1399,7 @@ Entrée en vigueur
 2008
 2007
 2006
+2009
 2007
 2008
 2007
@@ -1401,20 +1407,19 @@ Entrée en vigueur
 2007
 2007
 2007
+2009 A
 2006 A
 2007 A
 2007
+2009 A
+2009 A
 2006 A
-2008
-2007
-2006
-2008
-2006
-2006
-2008
-2006
 2008
 
+15 avril
+18 mars
+20 mai
+14 mars
 9 août
 18 mars
 22 mars
@@ -1440,6 +1445,7 @@ Entrée en vigueur
 24 septembre
 18 janvier
 18 mars
+5 juin
 14 juin
 21 avril
 17 avril
@@ -1447,20 +1453,19 @@ Entrée en vigueur
 16 juin
 22 avril
 30 janvier
+9 janvier
 18 mars
 17 novembre
 16 juin
+21 juillet
+24 décembre
 18 mars
 7 mars
-1er mai
-18 mars
-20 septembre
-18 mars
-18 mars
-19 septembre
-18 mars
-16 octobre
 
+2009
+2007
+2008
+2010
 2008
 2007
 2007
@@ -1486,6 +1491,7 @@ Entrée en vigueur
 2008
 2008
 2007
+2009
 2007
 2008
 2007
@@ -1493,17 +1499,12 @@ Entrée en vigueur
 2007
 2007
 2008
+2010
 2007
 2007
 2007
-2007
-2008
-2007
-2007
-2008
-2007
-2007
-2008
+2009
+2009
 2007
 2008
 21
@@ -1517,20 +1518,42 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Sénégal
+Serbie
+Seychelles
+Slovaquie
+Slovénie
+Soudan
+Suède
+Suisse
 Syrie
 Tadjikistan
 Tchad
 Togo
 Tunisie
+Union européenne (UE)*
 Uruguay
 Vietnam*
 Zimbabwe
 
+1er février
+25 septembre
+7 novembre
+2 juillet
+20 juin
+18 décembre
+18 décembre
+19 juin
+18 décembre
+16 juillet
 5 février
 24 octobre
 17 juin
 5 septembre
 15 février
+18 décembre
 18 janvier
 7 août
 15 mai
@@ -1543,27 +1566,60 @@ a
 
 Entrée en vigueur
 
+2007
+2009 A
+2006
+2009
+2008
+2006
+2006
+2008
+2006
+2008
 2008 A
 2007
 2008
 2006
 2007
+2006 A
 2007
 2007
 2008
 
+1er mai
+25 décembre
+18 mars
+2 octobre
+20 septembre
+18 mars
+18 mars
+19 septembre
+18 mars
+16 octobre
 5 mai
 24 janvier
 17 septembre
 18 mars
 15 mai
+18 mars
 18 avril
 7 novembre
 15 août
 
+2007
+2009
+2007
+2009
+2008
+2007
+2007
+2008
+2007
 2008
 2008
 2008
+2008
+2007
 2007
 2007
 2007
@@ -1573,7 +1629,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«textes normatifs») ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Unies pour l’éducation, la science et la culture (UNESCO):
+http://portal.unesco.org (voir «textes normatifs») ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas au Tokélaou.

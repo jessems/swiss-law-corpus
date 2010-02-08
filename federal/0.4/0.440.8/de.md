@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20081016/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20081016-de-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 16. Oktober 2008)
+(Stand am 9. Februar 2010)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -161,8 +161,7 @@ i)
 
 Kunst.Kultur
 
-die internationale Zusammenarbeit und Solidarität in einem Geist der Partnerschaft zu stärken, um insbesondere die Fähigkeiten der Entwicklungsländer zum Schutz und zur Förderung der Vielfalt kultureller Ausdrucksformen
-zu erhöhen.
+die internationale Zusammenarbeit und Solidarität in einem Geist der Partnerschaft zu stärken, um insbesondere die Fähigkeiten der Entwicklungsländer zum Schutz und zur Förderung der Vielfalt kultureller Ausdrucksformen zu erhöhen.
 
 Art. 2
 
@@ -374,8 +373,7 @@ Massnahmen zur Förderung kultureller Ausdrucksformen
 a)
 
 ihre eigenen kulturellen Ausdrucksformen zu schaffen, herzustellen, zu
-verbreiten, zu vertreiben und Zugang zu ihnen zu haben, wobei die besonderen Bedingungen und Bedürfnisse von Frauen sowie von verschiedenen
-gesellschaftlichen Gruppen, einschliesslich der Personen, die Minderheiten
+verbreiten, zu vertreiben und Zugang zu ihnen zu haben, wobei die besonderen Bedingungen und Bedürfnisse von Frauen sowie von verschiedenen gesellschaftlichen Gruppen, einschliesslich der Personen, die Minderheiten
 oder indigenen Völkern angehören, gebührend berücksichtigt werden;
 
 b)
@@ -417,8 +415,7 @@ Ausdrucksformen in ihrem Hoheitsgebiet und auf internationaler Ebene
 ergriffenen Massnahmen vor;
 b)
 
-bezeichnen eine Kontaktstelle, die für den Informationsaustausch in
-Zusammenhang mit diesem Übereinkommen verantwortlich ist;
+bezeichnen eine Kontaktstelle, die für den Informationsaustausch in Zusammenhang mit diesem Übereinkommen verantwortlich ist;
 
 c)
 
@@ -759,7 +756,9 @@ der Konferenz der Vertragsparteien Berichte der Vertragsparteien des Übereinkom
 
 d)
 
-geeignete Empfehlungen für Situationen abzugeben, auf die er von Vertragsparteien des Übereinkommens in Übereinstimmung mit den einschlägigen Bestimmungen des Übereinkommens, insbesondere Artikel 8, hingewiesen wird;
+geeignete Empfehlungen für Situationen abzugeben, auf die er von Vertragsparteien des Übereinkommens in Übereinstimmung mit den einschlägigen
+Bestimmungen des Übereinkommens, insbesondere Artikel 8, hingewiesen
+wird;
 
 e)
 
@@ -854,8 +853,8 @@ sind ein oder mehrere Mitgliedstaaten einer solchen Organisation auch Vertragspa
 dieser Mitgliedstaat beziehungsweise diese Mitgliedstaaten über ihre Verantwortlichkeiten hinsichtlich der Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. Eine derartige Aufteilung der Verantwortlichkeiten
 gilt nach Abschluss des unter Buchstabe c beschriebenen Notifikationsverfahrens. Die Organisation und die Mitgliedstaaten sind nicht berechtigt, die
 Rechte aufgrund dieses Übereinkommens gleichzeitig auszuüben. Ferner
-üben Organisationen der regionalen Wirtschaftsintegration in Angelegenheiten ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl von Stimmen aus, die
-der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses
+üben Organisationen der regionalen Wirtschaftsintegration in Angelegenheiten ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl von Stimmen aus,
+die der Anzahl ihrer Mitgliedstaaten entspricht, die Vertragsparteien dieses
 Übereinkommens sind. Eine solche Organisation übt ihr Stimmrecht nicht
 aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben, und umgekehrt;
 
@@ -931,9 +930,9 @@ Durchführung in die Zuständigkeit des Bundes- oder Zentral-Gesetzgebungsorgans
 
 b)
 
-hinsichtlich derjenigen Bestimmungen des Übereinkommens, deren Durchführung in die Zuständigkeit einzelner Glieder, wie Bundesstaaten, Grafschaften, Provinzen oder Kantone, fällt, die nicht durch das Verfassungssystem des Bundes verpflichtet sind, gesetzgeberische Massnahmen zu treffen,
-unterrichtet die Bundesregierung die zuständigen Stellen der einzelnen Glieder, wie Bundesstaaten, Grafschaften, Provinzen oder Kantone, von den
-genannten Bestimmungen und empfiehlt ihnen ihre Annahme.
+hinsichtlich derjenigen Bestimmungen des Übereinkommens, deren Durchführung in die Zuständigkeit einzelner Glieder, wie Bundesstaaten, Grafschaften, Provinzen oder Kantone, fällt, die nicht durch das Verfassungssystem des Bundes verpflichtet sind, gesetzgeberische Massnahmen zu
+treffen, unterrichtet die Bundesregierung die zuständigen Stellen der einzelnen Glieder, wie Bundesstaaten, Grafschaften, Provinzen oder Kantone, von
+den genannten Bestimmungen und empfiehlt ihnen ihre Annahme.
 
 Art. 31
 
@@ -1067,7 +1066,7 @@ Kommission.
 
 Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
 
-Geltungsbereich am 11. September 20086
+Geltungsbereich am 9. Februar 20106
 Vertragsstaaten
 
 Ratifikation
@@ -1075,15 +1074,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten
 Albanien
 Andorra
 Argentinien*
 Armenien
+Australien*
 Bangladesch
 Belarus
 Benin
 Bolivien
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Burkina Faso
@@ -1094,28 +1096,27 @@ Macau
 Côte d'Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 Dschibuti
 Ecuador
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich
 Gabun
 Georgien
+Grenada
 Griechenland
 Guatemala
 Guinea
+Guyana
 Indien
 Irland
 Island
 Italien
-Jamaika
-Jordanien
-Kambodscha
-Kamerun
-Kanada
 
+30. März
+2009
 23. August
 2007
 17. November 2006 B
@@ -1125,12 +1126,15 @@ Kanada
 2008
 27. Februar
 2007 B
+18. September 2009 B
 31. Mai
 2007
 6. September 2006
 20. Dezember 2007
 4. August
 2006
+27. Januar
+2009
 16. Januar
 2007
 18. Dezember 2006
@@ -1148,11 +1152,36 @@ Kanada
 18. Dezember 2006
 12. März
 2007
+24. September 2009 B
 9. August
 2006
 8. November 2006 B
 18. Dezember 2006
+18. Dezember 2006 B
+18. Dezember 2006
+18. Dezember 2006 B
+15. Mai
+2007
+1. Juli
+2008
+15. Januar
+2009
+3. Januar
+2007
+25. Oktober
+2006
+20. Februar
+2008
+14. Dezember 2009
+15. Dezember 2006
+22. Dezember 2006
+1. Februar
+2007
+19. Februar
+2007
 
+30. Juni
+2009
 23. November 2007
 18. März
 2007
@@ -1162,6 +1191,7 @@ Kanada
 2008
 27. Mai
 2007
+18. Dezember 2009
 31. August
 2007
 18. März
@@ -1170,6 +1200,8 @@ Kanada
 2008
 18. März
 2007
+27. April
+2009
 16. April
 2007
 18. März
@@ -1190,40 +1222,13 @@ Kanada
 2007
 18. März
 2007
+24. Dezember 2009
 18. März
 2007
 18. März
 2007
 18. März
 2007
-
-18. Dezember 2006 B
-18. Dezember 2006
-18. Dezember 2006 B
-15. Mai
-2007
-1. Juli
-2008
-3. Januar
-2007
-25. Oktober
-2006
-20. Februar
-2008
-15. Dezember 2006
-22. Dezember 2006
-1. Februar
-2007
-19. Februar
-2007
-4. Mai
-2007
-16. Februar
-2007
-19. September 2007 B
-22. November 2006 B
-28. November 2005
-
 18. März
 2007
 18. März
@@ -1234,12 +1239,16 @@ Kanada
 2007
 1. Oktober
 2008
+15. April
+2009
 3. April
 2007
 18. März
 2007
 20. Mai
 2008
+14. März
+2010
 18. März
 2007
 22. März
@@ -1247,15 +1256,6 @@ Kanada
 1. Mai
 2007
 19. Mai
-2007
-4. August
-2007
-16. Mai
-2007
-19. Dezember 2007
-18. März
-2007
-18. März
 2007
 
 6
@@ -1276,7 +1276,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jamaika
+Jordanien
+Kambodscha
+Kamerun
+Kanada
+Katar
 Kenia
+Kongo (Brazzaville)
 Kroatien
 Kuba
 Kuwait
@@ -1297,6 +1304,8 @@ Montenegro
 Mosambik
 Namibia
 Neuseeland* a
+Nicaragua
+Niederlande
 Niger
 Nigeria
 Norwegen
@@ -1311,19 +1320,21 @@ Rumänien
 Schweden
 Schweiz
 Senegal
-Seychellen
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-St. Lucia
-Südafrika
-Sudan
-Syrien
-Tadschikistan
+Serbien
 
+4. Mai
+2007
+16. Februar
+2007
+19. September 2007 B
+22. November 2006 B
+28. November 2005
+21. April
+2009 B
 24. Oktober
 2007
+22. Oktober
+2008
 31. August
 2006
 29. Mai
@@ -1357,6 +1368,10 @@ Tadschikistan
 29. November 2006
 5. Oktober
 2007 B
+5. März
+2009
+9. Oktober
+2009 B
 14. März
 2007
 21. Januar
@@ -1382,25 +1397,24 @@ Tadschikistan
 16. Juli
 2008
 7. November 2006
-20. Juni
-2008
-15. Mai
-2008
-18. Dezember 2006
-18. Dezember 2006
-18. Dezember 2006
-1. Februar
-2007
-21. Dezember 2006
-19. Juni
-2008
-5. Februar
-2008 B
-24. Oktober
-2007
+2. Juli
+2009
 
+4. August
+2007
+16. Mai
+2007
+19. Dezember 2007
+18. März
+2007
+18. März
+2007
+21. Juli
+2009
 24. Januar
 2008
+22. Februar
+2009
 18. März
 2007
 29. August
@@ -1439,6 +1453,10 @@ Tadschikistan
 2007
 5. Januar
 2008
+5. Juni
+2009
+9. Januar
+2010
 14. Juni
 2007
 21. April
@@ -1466,24 +1484,8 @@ Tadschikistan
 2008
 18. März
 2007
-20. September 2008
-15. August
-2008
-18. März
-2007
-18. März
-2007
-18. März
-2007
-1. Mai
-2007
-21. März
-2007
-19. September 2008
-5. Mai
-2008
-24. Januar
-2008
+2. Oktober
+2009
 
 22
 
@@ -1498,6 +1500,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Syrien
+Tadschikistan
 Togo
 Tschad
 Tunesien
@@ -1507,6 +1520,23 @@ Vereinigtes Königreich
 Vietnam*
 Zypern
 
+20. Juni
+2008
+15. Mai
+2008
+18. Dezember 2006
+18. Dezember 2006
+18. Dezember 2006
+1. Februar
+2007
+25. September 2009 B
+21. Dezember 2006
+19. Juni
+2008
+5. Februar
+2008 B
+24. Oktober
+2007
 5. September 2006
 17. Juni
 2008
@@ -1521,6 +1551,25 @@ Zypern
 2007
 19. Dezember 2006
 
+20. September 2008
+15. August
+2008
+18. März
+2007
+18. März
+2007
+18. März
+2007
+1. Mai
+2007
+25. Dezember 2009
+21. März
+2007
+19. September 2008
+5. Mai
+2008
+24. Januar
+2008
 18. März
 2007
 17. September 2008
@@ -1541,11 +1590,10 @@ Zypern
 a
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten
 Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
 (siehe «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
 
 23
