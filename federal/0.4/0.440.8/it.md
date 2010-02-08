@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2008-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20081016/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20081016-it-pdf-a.pdf"
+version: "2010-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 16 ottobre 2008)
+(Stato 9 febbraio 2010)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -44,7 +44,6 @@ Millennio dell’ONU (2000), che mette in rilievo lo sradicamento della povertà
 considerando che la cultura assume forme diverse nel tempo e nello spazio e che
 questa diversità è riflessa nell’originalità e nella pluralità delle identità, così come
 nelle espressioni culturali delle società e dei popoli umani,
-riconoscendo l’importanza del sapere tradizionale quale fonte di ricchezza immateriale e materiale e, segnatamente, dei sistemi di conoscenza dei popoli indigeni, il
 
 RU 2008 4823; FF 2007 6617
 1
@@ -59,6 +58,7 @@ RU 2008 4821
 
 Arti. Cultura
 
+riconoscendo l’importanza del sapere tradizionale quale fonte di ricchezza immateriale e materiale e, segnatamente, dei sistemi di conoscenza dei popoli indigeni, il
 loro contributo positivo a favore di uno sviluppo sostenibile nonché la necessità di
 garantire loro protezione e promozione in modo adeguato,
 consapevole della necessità di prendere misure volte a proteggere la diversità delle
@@ -93,15 +93,16 @@ squilibrio fra Paesi ricchi e Paesi poveri.
 consapevole del mandato specifico attribuito all’UNESCO, di garantire il rispetto
 della diversità culturale e di raccomandare gli accordi internazionali che ritiene utili
 per facilitare la libera circolazione delle idee nelle parole e nelle immagini,
-riferendosi alle disposizioni degli strumenti internazionali adottati dall’UNESCO
-riguardanti la diversità culturale e l’esercizio dei diritti culturali, in particolar modo
-la Dichiarazione universale sulla diversità culturale del 2001,
+
 2
 
 Protezione e promozione della diversità delle espressioni culturali
 
 0.440.8
 
+riferendosi alle disposizioni degli strumenti internazionali adottati dall’UNESCO
+riguardanti la diversità culturale e l’esercizio dei diritti culturali, in particolar modo
+la Dichiarazione universale sulla diversità culturale del 2001,
 adotta la presente Convenzione il 20 ottobre 2005:
 
 I. Scopi e principi fondamentali
@@ -166,16 +167,15 @@ Principi fondamentali
 La protezione e la promozione della diversità culturale presuppongono il rispetto dei
 diritti umani, delle libertà fondamentali quali la libertà di espressione, d’informazione e di comunicazione nonché la possibilità degli individui di scegliere le proprie
 espressioni culturali. Le disposizioni della presente Convenzione non possono essere
-invocate al fine di pregiudicare le libertà fondamentali e i diritti umani, sanciti dalla
-Dichiarazione universale dei diritti dell'uomo o dal diritto internazionale, oppure di
-limitarne la portata.
-
 3
 
 0.440.8
 
 Arti. Cultura
 
+invocate al fine di pregiudicare le libertà fondamentali e i diritti umani, sanciti dalla
+Dichiarazione universale dei diritti dell'uomo o dal diritto internazionale, oppure di
+limitarne la portata.
 2. Principio di sovranità
 In conformità allo Statuto delle Nazioni Unite3 e ai principi del diritto internazionale, gli Stati possono far valere il loro diritto sovrano per adottare misure e politiche
 volte a proteggere e a promuovere la diversità delle espressioni culturali sul proprio
@@ -1034,21 +1034,24 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo d’applicazione l’11 settembre 20086
+Campo di applicazione il 9 febbraio 20106
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Andorra
 Argentina*
 Armenia
+Australia*
 Austria
 Bangladesh
-Bielorussia
+Belarus
 Benin
 Bolivia
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Burkina Faso
@@ -1061,11 +1064,12 @@ Cina
 Hong Kong
 Macao
 Cipro
-Comunità europea (CE/UE/CEE)*
-Costa d’Avorio
+Congo (Brazzaville)
+Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 Estonia
@@ -1076,20 +1080,19 @@ Georgia
 Germania
 Giamaica
 Gibuti
-Giordania
-Grecia
-Guatemala
-Guinea
 
+30 marzo
 17 novembre
 6 febbraio
 7 maggio
 27 febbraio
+18 settembre
 18 dicembre
 31 maggio
 6 settembre
 20 dicembre
 4 agosto
+27 gennaio
 16 gennaio
 18 dicembre
 15 settembre
@@ -1102,11 +1105,12 @@ Guinea
 30 gennaio
 30 gennaio
 19 dicembre
-18 dicembre
+22 ottobre
 16 aprile
 31 agosto
 29 maggio
 18 dicembre
+24 settembre
 8 novembre
 23 agosto
 18 dicembre
@@ -1117,10 +1121,6 @@ Guinea
 12 marzo
 4 maggio
 9 agosto
-16 febbraio
-3 gennaio
-25 ottobre
-20 febbraio
 
 6
 
@@ -1128,15 +1128,18 @@ Guinea
 
 Entrata in vigore
 
+2009
 2006 A
 2007 A
 2008
 2007 A
+2009 A
 2006
 2007
 2006
 2007
 2006
+2009
 2007
 2006
 2006
@@ -1149,11 +1152,12 @@ Entrata in vigore
 2007
 2007
 2006
-2006 A
+2008
 2007
 2006
 2007
 2006
+2009 A
 2006 A
 2007
 2006
@@ -1164,20 +1168,19 @@ Entrata in vigore
 2007
 2007
 2006
-2007
-2007
-2006
-2008
 
+30 giugno
 18 marzo
 6 maggio
 7 agosto
 27 maggio
+18 dicembre
 18 marzo
 31 agosto
 18 marzo
 20 marzo
 18 marzo
+27 aprile
 16 aprile
 18 marzo
 18 marzo
@@ -1190,11 +1193,12 @@ Entrata in vigore
 30 aprile
 30 aprile
 19 marzo
-18 marzo
+22 febbraio
 16 luglio
 18 marzo
 29 agosto
 18 marzo
+24 dicembre
 18 marzo
 23 novembre
 18 marzo
@@ -1205,40 +1209,22 @@ Entrata in vigore
 18 marzo
 4 agosto
 18 marzo
-16 maggio
-3 aprile
-18 marzo
-20 maggio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
+2009
 2007
 2007
 2008
 2007
-2007
-2007
-2007
-2008
-2007
-2007
-2007
-2007
+2009
 2007
 2007
 2007
 2008
 2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
+2009
 2007
 2007
 2007
@@ -1251,8 +1237,22 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2007
+2009
+2007
+2007
+2007
+2007
+2009
+2007
+2007
+2007
+2007
+2007
 2007
 2008
+2007
+2007
+2007
 
 0.440.8
 
@@ -1263,6 +1263,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea
+Guyana
 India
 Irlanda
 Islanda
@@ -1285,30 +1291,30 @@ Mongolia
 Montenegro
 Mozambico
 Namibia
+Nicaragua
 Niger
 Nigeria
 Norvegia
 Nuova Zelanda* a
 Oman
+Paesi Bassi
 Panama
 Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito
 Romania
-Santa Lucia
-Seicelle
-Senegal
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sudafrica
-Sudan
-Svezia
-Svizzera
+Saint Lucia
+Saint Vincent e Grenadine
 
+16 febbraio
+3 gennaio
+15 gennaio
+25 ottobre
+20 febbraio
+14 dicembre
 15 dicembre
 22 dicembre
 1° febbraio
@@ -1331,32 +1337,32 @@ Svizzera
 24 giugno
 18 ottobre
 29 novembre
+5 marzo
 14 marzo
 21 gennaio
 17 gennaio
 5 ottobre
 16 marzo
+9 ottobre
 22 gennaio
 30 ottobre
 16 ottobre
 17 agosto
 16 marzo
+21 aprile
 7 dicembre
 20 luglio
 1° febbraio
-20 giugno
-7 novembre
-5 febbraio
-18 dicembre
-18 dicembre
-18 dicembre
-21 dicembre
-19 giugno
-18 dicembre
-16 luglio
+25 settembre
 
 Entrata in vigore
 
+2007
+2007
+2009
+2006
+2008
+2009
 2006
 2006
 2007
@@ -1379,30 +1385,30 @@ Entrata in vigore
 2008
 2007
 2006
+2009
 2007
 2008
 2007
 2007 A
 2007
+2009 A
 2007
 2007
 2006 A
 2007 A
 2007
+2009 A
 2008
 2006 A
 2007
-2008
-2006
-2008 A
-2006
-2006
-2006
-2006
-2008
-2006
-2008
+2009 A
 
+16 maggio
+3 aprile
+15 aprile
+18 marzo
+20 maggio
+14 marzo
 18 marzo
 22 marzo
 1° maggio
@@ -1425,32 +1431,32 @@ Entrata in vigore
 24 settembre
 18 gennaio
 18 marzo
+5 giugno
 14 giugno
 21 aprile
 17 aprile
 5 gennaio
 16 giugno
+9 gennaio
 22 aprile
 30 gennaio
 18 marzo
 17 novembre
 16 giugno
+21 luglio
 7 marzo
 18 marzo
 1° maggio
-20 settembre
-18 marzo
-5 maggio
-18 marzo
-18 marzo
-18 marzo
-21 marzo
-19 settembre
-18 marzo
-16 ottobre
+25 dicembre
 
 2007
 2007
+2009
+2007
+2008
+2010
+2007
+2007
 2007
 2007
 2008
@@ -1471,29 +1477,23 @@ Entrata in vigore
 2008
 2008
 2007
+2009
 2007
 2008
 2007
 2008
 2007
+2010
 2007
 2008
 2007
 2007
 2007
+2009
 2008
 2007
 2007
-2008
-2007
-2008
-2007
-2007
-2007
-2007
-2008
-2007
-2008
+2009
 21
 
 0.440.8
@@ -1505,58 +1505,114 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Seicelle
+Senegal
+Serbia
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Sudan
+Svezia
+Svizzera
 Tagikistan
 Togo
 Tunisia
 Ungheria
+Unione europea*
 Uruguay
 Vietnam*
 Zimbabwe
 
+20 giugno
+7 novembre
+2 luglio
+5 febbraio
+18 dicembre
+18 dicembre
+18 dicembre
+21 dicembre
+19 giugno
+18 dicembre
+16 luglio
 24 ottobre
 5 settembre
 15 febbraio
 9 maggio
+18 dicembre
 18 gennaio
 7 agosto
 15 maggio
 
-*
-
-a
-
-22
-
 Entrata in vigore
 
+2008
+2006
+2009
+2008 A
+2006
+2006
+2006
+2006
+2008
+2006
+2008
 2007
 2006
 2007
 2008
+2006 A
 2007
 2007
 2008
 
+20 settembre
+18 marzo
+2 ottobre
+5 maggio
+18 marzo
+18 marzo
+18 marzo
+21 marzo
+19 settembre
+18 marzo
+16 ottobre
 24 gennaio
 18 marzo
 15 maggio
 9 agosto
+18 marzo
 18 aprile
 7 novembre
 15 agosto
 
 2008
 2007
+2009
+2008
+2007
+2007
+2007
 2007
 2008
+2007
+2008
+2008
+2007
+2007
+2008
+2007
 2007
 2007
 2008
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
-l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes
-normatifs») oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non vale per Tokelau.
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
+la scienza e la cultura (UNESCO): http://portal.unesco.org (vedi «textes normatifs») oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+a La Conv. non vale per Tokelau.
+
+22
