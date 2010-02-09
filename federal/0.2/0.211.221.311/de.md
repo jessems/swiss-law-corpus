@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2008-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20080220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20080220-de-pdf-a.pdf"
+version: "2010-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20012
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 1. April 2008)
+(Stand am 10. Februar 2010)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -105,7 +105,7 @@ im Heimatstaat entschieden haben, dass eine internationale Adoption dem
 Wohl des Kindes dient;
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -207,7 +207,7 @@ den Aufbau von Diensten zur Beratung während und nach der Adoption in
 ihrem Staat zu fördern;
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -322,7 +322,7 @@ c)
 die Zentralen Behörden beider Staaten der Fortsetzung des Adoptionsverfahrens zugestimmt haben und
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 d)
 
@@ -417,7 +417,7 @@ Ausstellung der Bescheinigung zuständig sind. Er notifiziert ihm ferner jede Ä
 8
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -505,7 +505,7 @@ unangemessen hohe Vergütung erhalten.
 10
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -566,9 +566,8 @@ Vereinbarungen zur erleichterten Anwendung des Übereinkommens in ihren gegensei
 solche Vereinbarung geschlossen haben, übermitteln dem Depositar des Übereinkommens eine Abschrift.
 Art. 40
 Vorbehalte zu dem Übereinkommen sind nicht zulässig.
-Art. 41
-Das Übereinkommen ist in jedem Fall anzuwenden, in dem ein Antrag nach Artikel 14 eingegangen ist, nachdem das Übereinkommen im Aufnahmestaat in Kraft
-getreten ist.
+Art. 414
+Das Übereinkommen ist in jedem Fall anzuwenden, in dem ein Antrag nach Artikel 14 eingegangen ist, nachdem das Übereinkommen im Aufnahme- und im Heimatstaat in Kraft getreten ist.
 Art. 42
 Der Generalsekretär der Haager Konferenz für Internationales Privatrecht beruft in
 regelmässigen Abständen eine Spezialkommission zur Prüfung der praktischen
@@ -580,10 +579,14 @@ Art. 43
 der Haager Konferenz für Internationales Privatrecht Mitglied der Konferenz waren,
 sowie für die anderen Staaten, die an dieser Tagung teilgenommen haben, zur Unterzeichnung auf.
 
+4
+
 12
 
+AS 2008 5909
+
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -674,14 +677,14 @@ Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift
 14
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
 Verzeichnis der zentralen und der zuständigen Behörden, welche die
 ihnen gemäss Artikel 6 und 23 des Übereinkommens über den Schutz
 von Kindern und die Zusammenarbeit auf dem Gebiet der
-Internationalen Adoption übertragenen Aufgaben wahrnehmen4
+Internationalen Adoption übertragenen Aufgaben wahrnehmen5
 Schweiz
 Zentrale eidgenössische Behörde
 Bundesamt für Justiz
@@ -694,7 +697,7 @@ Telefax +41 (31) 322 7864
 E-Mail: kindesschutz@bj.admin.ch
 Zuständige kantonale Behörden
 
-Aarau
+Aargau
 Departement Volkswirtschaft und Inneres
 Sektion Bürgerrecht und Personenstand
 Bleichemattstrasse 1
@@ -703,7 +706,7 @@ Postfach 2254
 Telefon 062 835 14 49
 Telefax 062 835 14 59
 
-Appenzell-Ausserhoden
+Appenzell Ausserrhoden
 Departement Inneres und Kultur
 Zivilstands- und Bürgerrechtsdienst
 Obstmarkt 1
@@ -711,7 +714,7 @@ Obstmarkt 1
 Telefon 071 353 64 60
 Telefax 071 353 64 59
 
-4
+5
 
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
 veröffentlicht. Die französische und englische Übersicht kann auf der Internet-Seite der
@@ -724,7 +727,7 @@ bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
 
 0.211.221.311
 
-Appenzell-Innerhoden
+Appenzell Innerrhoden
 Standeskommission des Kantons
 Appenzell Innerrhoden
 Marktgasse 2
@@ -770,7 +773,7 @@ Téléfax 026 305 15 59
 Privatrecht
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -798,7 +801,7 @@ Telefon 081 257 26 62
 Telefax 081 257 21 48
 
 Jura
-Service de l'action sociale
+Service de l’action sociale
 Faubourg des Capucins 20
 2800 Delémont
 Téléphone 032 420 51 54
@@ -870,7 +873,7 @@ Telefax 032 627 22 95
 Privatrecht
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -941,11 +944,11 @@ Telefax 043 259 96 08
 Privatrecht
 
 Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
+der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
-Geltungsbereich am 1. April 20085
+Geltungsbereich am 10. Februar 20106
 Vertragsstaaten
 
 Ratifikation
@@ -955,7 +958,7 @@ Inkrafttreten
 
 Albanien
 Andorra*
-Armeniena *
+Armenien* a
 Aserbaidschan*
 Australien*
 Belarus*
@@ -971,27 +974,27 @@ China*
 Costa Rica
 Dänemark*
 Färöer
+Grönland
 Deutschland*
-Dominikanische Republikb
+Dominikanische Republik
 Ecuador
 El Salvador*
 Estland
 Finnland
 Frankreich*
 Georgien
-Guatemalac
-Guinead
+Griechenland*
+Guatemalab
+Guineac
 Indien
 Island
 Israel
 Italien*
-Kambodschae
+Kambodschad
 Kanada*
 Kenia
 Kolumbien*
 Kuba
-Lettland*
-Litauen
 
 12. September 2000
 3. Januar
@@ -1025,6 +1028,7 @@ Litauen
 2. Juli
 1997
 15. Dezember 2006
+4. September 2009
 22. November 2001
 22. November 2006 B
 7. September 1995
@@ -1037,6 +1041,7 @@ Litauen
 1998
 9. April
 1999 B
+2. September 2009
 26. November 2002 B
 21. Oktober
 2003 B
@@ -1057,10 +1062,6 @@ Litauen
 1998
 20. Februar
 2007 B
-9. August
-2002
-29. April
-1998 B
 
 1. Januar
 2001
@@ -1092,6 +1093,8 @@ Litauen
 1. November 1997
 1. April
 2007
+1. Januar
+2010
 1. März
 2002
 1. März
@@ -1108,6 +1111,8 @@ Litauen
 1998
 1. August
 1999
+1. Januar
+2010
 1. März
 2003
 1. Februar
@@ -1129,11 +1134,8 @@ Litauen
 1. November 1998
 1. Juni
 2007
-1. Dezember 2002
-1. August
-1998
 
-5
+6
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
@@ -1151,10 +1153,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lettland*
+Liechtenstein*
+Litauen
 Luxemburg*
 Madagaskar
 Mali
 Malta
+Mazedonien
 Mauritius
 Mexiko*
 Moldau
@@ -1174,6 +1180,7 @@ Rumänien
 San Marino
 Schweden*
 Schweiz*
+Seychellen
 Slowakei
 Slowenien
 Spanien*
@@ -1186,10 +1193,13 @@ Ungarn*
 Uruguay
 Venezuela*
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Insel Man
-Zypern*
 
+9. August
+2002
+26. Januar
+2009 B
+29. April
+1998 B
 5. Juli
 2002
 12. Mai
@@ -1198,6 +1208,7 @@ Zypern*
 2006 B
 13. Oktober
 2004 B
+23. Dezember 2008 B
 28. September 1998 B
 14. September 1994
 10. April
@@ -1228,6 +1239,8 @@ Zypern*
 28. Mai
 1997
 24. September 2002
+26. Juni
+2008 B
 6. Juni
 2001
 24. Januar
@@ -1250,18 +1263,19 @@ Zypern*
 10. Januar
 1997
 12. Dezember 2007
-27. Februar
-2003
-1. Juli
-2003
-20. Februar
-1995
 
+1. Dezember 2002
+1. Mai
+2009
+1. August
+1998
 1. November 2002
 1. September 2004
 1. September 2006
 1. Februar
 2005
+1. April
+2009
 1. Januar
 1999
 1. Mai
@@ -1297,6 +1311,8 @@ Zypern*
 1. Januar
 2003
 1. Oktober
+2008
+1. Oktober
 2001
 1. Mai
 2002
@@ -1317,43 +1333,52 @@ Zypern*
 1997
 1. April
 2008
+
+22
+
+Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
+der Internationalen Adoption. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vereinigtes Königreich*
+Insel Man
+Zypern*
+
+27. Februar
+1. Juli
+20. Februar
+
+*
+
+a
+b
+c
+d
+
+0.211.221.311
+
+Inkrafttreten
+
+2003
+2003
+1995
+
 1. Juni
 2003
 1. November 2003
 1. Juni
 1995
 
-*
-
-a
-b
-
-22
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt Armeniens wurde durch Deutschland und die Niederlande nicht
-angenommen.
-Der Beitritt der Dominikanischen Republik wurde durch Deutschland nicht angenommen.
-
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption – Übereink.
-
-Vertragsstaaten
-c
-d
-e
-
-Ratifikation
-Beitritt (B)
-
-0.211.221.311
-
-Inkrafttreten
-
+Der Beitritt Armeniens wurde durch die Niederlande nicht angenommen.
 Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
 und Vereinigtes Königreich nicht angenommen.
 Der Beitritt Guineas wurde durch Deutschland nicht angenommen.

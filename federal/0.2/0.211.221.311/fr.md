@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2008-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20080220/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20080220-fr-pdf-a.pdf"
+version: "2010-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 1er avril 2008)
+(Etat le 10
+
+février 2010)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
@@ -178,8 +180,9 @@ enfants et réaliser les autres objectifs de la Convention.
 (2) Elles prennent directement toutes mesures appropriées pour:
 a)
 
-fournir des informations sur la législation de leurs Etats en matière d’adoption et d’autres informations générales, telles que des statistiques et formules
-types;
+fournir des informations sur la législation de leurs Etats en matière
+d’adoption et d’autres informations générales, telles que des statistiques et
+formules types;
 
 b)
 
@@ -411,9 +414,11 @@ Art. 23
 l’Etat contractant où elle a eu lieu est reconnue de plein droit dans les autres Etats
 contractants. Le certificat indique quand et par qui les acceptations visées à l’art. 17,
 let. c, ont été données.
-(2) Tout Etat contractant, au moment de la signature, de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la Convention
-l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat, sont compétentes pour délivrer le certificat. Il lui notifiera aussi toute modification dans la
-désignation de ces autorités.
+(2) Tout Etat contractant, au moment de la signature, de la ratification, de
+l’acceptation, de l’approbation ou de l’adhésion, notifiera au dépositaire de la
+Convention l’identité et les fonctions de l’autorité ou des autorités qui, dans cet Etat,
+sont compétentes pour délivrer le certificat. Il lui notifiera aussi toute modification
+dans la désignation de ces autorités.
 Art. 24
 La reconnaissance d’une adoption ne peut être refusée dans un Etat contractant que
 si l’adoption est manifestement contraire à son ordre public, compte tenu de l’intérêt
@@ -666,16 +671,24 @@ de droit international privé lors de la dix-septième session, ainsi qu’à ch
 autres Etats ayant participé à cette Session.
 (Suivent les signatures)
 
-13
-
-0.211.221.311
-
-Droit civil
-
 Liste des autorités centrales et autorités compétentes chargées de
 satisfaire aux obligations qui lui sont imposées par la Convention
 sur la protection des enfants et la coopération en matière d’adoption
 internationale selon art. 6 et 233
+
+3
+
+La liste des autorités centrales et autorités compétentes étrangères n’est pas publiée au
+RO. Les listes en français et en anglais pouront être consultées à l’adresse du site Internet
+de la Conférence de La Haye:
+http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 ou obtenues à la
+Direction du droit international public (DDIP) Section des traités internationaux,
+3003 Berne (voir RO 2008 1635).
+
+13
+
+0.211.221.311
+
 Suisse
 Autorité centrale fédérale
 Office fédéral de la Justice
@@ -705,21 +718,6 @@ Obstmarkt 1
 Telefon 071 353 64 60
 Telefax 071 353 64 59
 
-3
-
-14
-
-La liste des autorités centrales et autorités compétentes étrangères n’est pas publiée au
-RO. Les listes en français et en anglais pouront être consultées à l’adresse du site Internet
-de la Conférence de La Haye:
-http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 ou obtenues à la
-Direction du droit international public (DDIP) Section des traités internationaux,
-3003 Berne (voir RO 2008 1635).
-
-Protection des enfants et coopération en matière d’adoption – Conv.
-
-0.211.221.311
-
 Appenzell I. Rh.
 Standeskommission des Kantons
 Appenzell Innerrhoden
@@ -736,6 +734,13 @@ Leimenstrasse 1
 4001 Basel
 Telefon 061 267 84 66
 Telefax 061 267 84 94
+14
+
+Droit civil
+
+Protection des enfants et coopération en matière d’adoption – Conv.
+
+0.211.221.311
 
 Bâle-campagne
 Justiz-, Polizei- und Militärdirektion
@@ -761,10 +766,6 @@ Case postale 29
 Téléphone 026 305 15 30
 Téléfax 026 305 15 59
 
-15
-
-0.211.221.311
-
 Genève
 Office de la jeunesse
 Évaluation des lieux de placement
@@ -787,6 +788,9 @@ Gürtelstrasse 89
 7000 Chur
 Telefon 081 257 26 62
 Telefax 081 257 21 48
+15
+
+0.211.221.311
 
 Jura
 Service de l’action sociale
@@ -808,14 +812,6 @@ Faubourg de l’Hôpital 36
 2000 Neuchâtel
 Téléphone 032 889 66 40
 Téléfax 032 889 60 93
-
-16
-
-Droit civil
-
-Protection des enfants et coopération en matière d’adoption – Conv.
-
-0.211.221.311
 
 Nidwald
 Gesundheits- und Sozialdirektion Nidwalden
@@ -839,6 +835,14 @@ Mühlentalstrasse 105
 Telefon 052 632 75 22
 Telefax 052 632 77 85
 
+16
+
+Droit civil
+
+Protection des enfants et coopération en matière d’adoption – Conv.
+
+0.211.221.311
+
 Saint-Gall
 Amt für Soziales des Kantons St.Gallen
 Spisergasse 41
@@ -859,10 +863,6 @@ Ambassadorenhof
 4509 Solothurn
 Telefon 032 627 22 82
 Telefax 032 627 22 95
-
-17
-
-0.211.221.311
 
 Tessin
 Dipartimento della sanità e della socialità
@@ -889,6 +889,9 @@ Rathausplatz 5
 6460 Altdorf
 Telefon 041 875 22 73
 Telefax 041 875 22 53
+17
+
+0.211.221.311
 
 Valais
 Office cantonal pour la protection de l’enfant
@@ -904,14 +907,6 @@ Av. des Casernes 2
 1014 Lausanne
 Téléphone 021 316 53 04
 Téléfax 021 316 53 30
-
-18
-
-Droit civil
-
-Protection des enfants et coopération en matière d’adoption – Conv.
-
-0.211.221.311
 
 Zoug
 Direktion des Innern
@@ -930,13 +925,15 @@ Dörflistrasse 120
 Telefon 043 259 96 60
 Telefax 043 259 96 08
 
-19
-
-0.211.221.311
+18
 
 Droit civil
 
-Champ d’application le 1er avril 20084
+Protection des enfants et coopération en matière d’adoption – Conv.
+
+0.211.221.311
+
+Champ d’application le 10 février 20104
 Etats parties
 
 Ratification
@@ -967,6 +964,7 @@ Colombie*
 Costa Rica
 Cuba
 Danemark*
+Groenland
 Iles Féroé
 El Salvador*
 Equateur
@@ -976,12 +974,11 @@ Etats-Unis*
 Finlande
 France*
 Géorgie
+Grèce*
 Guatemalac
 Guinéed
 Hongrie*
 Inde
-Islande
-Israël
 
 21 août
 12 septembre
@@ -1007,6 +1004,26 @@ Israël
 13 juillet
 30 octobre
 20 février
+2 juillet
+4 septembre
+15 décembre
+17 novembre
+7 septembre
+11 juillet
+22 février
+12 décembre
+27 mars
+30 juin
+9 avril
+2 septembre
+26 novembre
+21 octobre
+6 avril
+6 juin
+
+4
+
+Entrée en vigueur
 
 2003 A
 2000
@@ -1032,6 +1049,22 @@ Israël
 1998
 1995
 2007
+1997
+2009
+2006
+1998
+1995
+1995
+2002 A
+2007
+1997
+1998
+1999 A
+2009
+2002 A
+2003 A
+2005
+2003
 
 1er décembre
 1er janvier
@@ -1057,6 +1090,22 @@ Israël
 1er novembre
 1er février
 1er juin
+1er novembre
+1er janvier
+1er avril
+1er mars
+1er janvier
+1er novembre
+1er juin
+1er avril
+1er juillet
+1er octobre
+1er août
+1er janvier
+1er mars
+1er février
+1er août
+1er octobre
 
 2003
 2001
@@ -1082,55 +1131,8 @@ Israël
 1998
 1996
 2007
-
-15 décembre
-17 novembre
-7 septembre
-11 juillet
-22 février
-12 décembre
-27 mars
-30 juin
-9 avril
-26 novembre
-21 octobre
-6 avril
-6 juin
-17 janvier
-3 février
-
-2006
-1998
-1995
-1995
-2002 A
-2007
 1997
-1998
-1999 A
-2002 A
-2003 A
-2005
-2003
-2000 A
-1999
-
-1er avril
-1er mars
-1er janvier
-1er novembre
-1er juin
-1er avril
-1er juillet
-1er octobre
-1er août
-1er mars
-1er février
-1er août
-1er octobre
-1er mai
-1er juin
-
+2010
 2007
 1999
 1996
@@ -1140,34 +1142,35 @@ Israël
 1997
 1998
 1999
+2010
 2003
 2004
 2005
 2003
-2000
-1999
-
-4
-
-20
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-Protection des enfants et coopération en matière d’adoption – Conv.
+19
+
+0.211.221.311
+
+Droit civil
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Islande
+Israël
 Italie*
 Kenya
 Lettonie*
+Liechtenstein*
 Lituanie
 Luxembourg*
+Macédoine
 Madagascar
 Mali
 Malte
@@ -1185,12 +1188,13 @@ Pérou*
 Philippines
 Pologne*
 Portugal*
-République dominicainee
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni*
 Ile de Man
 Saint-Marin
+Seychelles
 Slovaquie
 Slovénie
 Sri Lanka*
@@ -1198,11 +1202,15 @@ Suède*
 Suisse*
 Thaïlande
 
+17 janvier
+3 février
 18 janvier
 12 février
 9 août
+26 janvier
 29 avril
 5 juillet
+23 décembre
 12 mai
 2 mai
 13 octobre
@@ -1226,6 +1234,7 @@ Thaïlande
 27 février
 1er juillet
 6 octobre
+26 juin
 6 juin
 24 janvier
 23 janvier
@@ -1233,15 +1242,19 @@ Thaïlande
 24 septembre
 29 avril
 
-0.211.221.311
+20
 
 Entrée en vigueur
 
+2000 A
+1999
 2000
 2007 A
 2002
+2009 A
 1998 A
 2002
+2008 A
 2004
 2006 A
 2004 A
@@ -1265,6 +1278,7 @@ Entrée en vigueur
 2003
 2003
 2004 A
+2008 A
 2001
 2002
 1995
@@ -1274,9 +1288,13 @@ Entrée en vigueur
 
 1er mai
 1er juin
+1er mai
+1er juin
 1er décembre
+1er mai
 1er août
 1er novembre
+1er avril
 1er septembre
 1er septembre
 1er février
@@ -1301,6 +1319,7 @@ Entrée en vigueur
 1er novembre
 1er février
 1er octobre
+1er octobre
 1er mai
 1er mai
 1er septembre
@@ -1308,10 +1327,14 @@ Entrée en vigueur
 1er août
 
 2000
+1999
+2000
 2007
 2002
+2009
 1998
 2002
+2009
 2004
 2006
 2005
@@ -1335,6 +1358,7 @@ Entrée en vigueur
 2003
 2003
 2005
+2008
 2001
 2002
 1995
@@ -1342,11 +1366,7 @@ Entrée en vigueur
 2003
 2004
 
-21
-
-0.211.221.311
-
-Droit civil
+Protection des enfants et coopération en matière d’adoption – Conv.
 
 Etats parties
 
@@ -1367,7 +1387,8 @@ a
 b
 c
 d
-e
+
+0.211.221.311
 
 Entrée en vigueur
 
@@ -1376,24 +1397,23 @@ Entrée en vigueur
 1997
 
 1er septembre 2004
-2004
 1er avril
+2004
 1er mai
 1997
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à la
 Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-L’adhésion de l’Arménie n’a pas été acéptée par l’Allemagne et les Pays-Bas.
+L’adhésion de l’Arménie n’a pas été acceptée par les Pays-Bas.
 L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et
 le Royaume-Uni.
 L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne,
 les Pays-Bas et le Royaume-Uni.
 L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.
-L’adhésion de la République dominicaine n’a pas été accéptée par l’Allemagne.
 
 Déclarations
 Suisse
@@ -1406,4 +1426,10 @@ La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Co
 les adoptions faites conformément à un accord conclu en application de l’art. 39
 par. 2 , de celle -ci.
 
+21
+
+0.211.221.311
+
 22
+
+Droit civil
