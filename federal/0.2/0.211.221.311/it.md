@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2008-02-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20080220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20080220-it-pdf-a.pdf"
+version: "2010-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20100210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20100210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 giugno 20012
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-(Stato 1° aprile 2008)
+(Stato 10 febbraio 2010)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
@@ -105,7 +105,7 @@ l’adozione, sono state assistite con la necessaria consulenza e sono state
 debitamente informate sulle conseguenze del loro consenso, in partico-
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 2)
 3)
@@ -210,7 +210,7 @@ loro idoneità a svolgere correttamente i compiti che potrebbero essere loro aff
 4
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -316,7 +316,7 @@ condizioni fissate dall’articolo 17 si sono verificate.
 6
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -415,7 +415,7 @@ b)
 della responsabilità parentale dei genitori adottivi nei confronti del minore;
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 c)
 
@@ -496,7 +496,7 @@ modo sollecito.
 10
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -581,7 +581,7 @@ unità territoriali in cui la Convenzione si applica.
 12
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -652,7 +652,7 @@ Stati che hanno partecipato a tale Sessione.
 14
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -754,7 +754,7 @@ Mme Mireille Chervaz Dramé
 Diritto civile
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -857,7 +857,7 @@ CH-6501 Bellinzona
 Diritto civile
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 0.211.221.311
 
@@ -923,9 +923,9 @@ Diritto civile
 0.211.221.311
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
-Campo di applicazione il 1° aprile 20085
+Campo di applicazione il 10 febbraio 20105
 Stati partecipanti
 
 Ratifica
@@ -956,7 +956,8 @@ Costa Rica
 Cuba
 Danimarca*
 Isole Faeröer
-Dominicana, Repubblicac
+Groenlandia
+Dominicana, Repubblica
 Ecuador
 El Salvador*
 Estonia
@@ -965,7 +966,8 @@ Finlandia
 Francia*
 Georgia
 Germania*
-Guatemalad
+Guatemalac
+Grecia*
 
 12 settembre
 3 gennaio
@@ -992,6 +994,7 @@ Guatemalad
 20 febbraio
 2 luglio
 15 dicembre
+4 settembre
 22 novembre
 7 settembre
 17 novembre
@@ -1002,6 +1005,7 @@ Guatemalad
 9 aprile
 22 novembre
 26 novembre
+2 settembre
 
 5
 
@@ -1029,9 +1033,10 @@ Entrata in vigore
 1995
 1998
 1995
-2007 A
+2007
 1997
 2006
+2009
 2006 A
 1995
 1998
@@ -1042,6 +1047,7 @@ Entrata in vigore
 1999 A
 2001
 2002 A
+2009
 
 1° gennaio 2001
 1° maggio
@@ -1081,6 +1087,7 @@ Entrata in vigore
 1° novembre 1997
 1° aprile
 2007
+1° gennaio 2010
 1° marzo
 2007
 1° gennaio 1996
@@ -1099,8 +1106,9 @@ Entrata in vigore
 2002
 1° marzo
 2003
+1° gennaio 2010
 
-Una versione del campo di applicazione aggiornata è pubblicata sul sito Internet del
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
 21
@@ -1114,15 +1122,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Guineae
+Guinead
 India
 Islanda
 Israele
 Italia*
 Kenya
 Lettonia*
+Liechtenstein*
 Lituania
 Lussemburgo*
+Macedonia
 Madagascar
 Mali
 Malta
@@ -1143,6 +1153,7 @@ Regno Unito*
 Isola di Man
 Romania
 San Marino
+Seicelle
 Slovacchia
 Slovenia
 Spagna*
@@ -1153,8 +1164,6 @@ Svezia*
 Svizzera*
 Thailandia
 Turchia
-Ungheria*
-Uruguay
 
 21 ottobre
 6 giugno
@@ -1163,8 +1172,10 @@ Uruguay
 18 gennaio
 12 febbraio
 9 agosto
+26 gennaio
 29 aprile
 5 luglio
+23 dicembre
 12 maggio
 2 maggio
 13 ottobre
@@ -1185,6 +1196,7 @@ Uruguay
 1° luglio
 28 dicembre
 6 ottobre
+26 giugno
 6 giugno
 24 gennaio
 11 luglio
@@ -1195,8 +1207,6 @@ Uruguay
 24 settembre
 29 aprile
 27 maggio
-6 aprile
-3 dicembre
 
 22
 
@@ -1209,8 +1219,10 @@ Entrata in vigore
 2000
 2007 A
 2002
+2009 A
 1998 A
 2002
+2008 A
 2004
 2006 A
 2004 A
@@ -1231,6 +1243,7 @@ Entrata in vigore
 2003
 1994
 2004 A
+2008 A
 2001
 2002
 1995
@@ -1241,8 +1254,6 @@ Entrata in vigore
 2002
 2004
 2004
-2005
-2003
 
 1° febbraio 2004
 1° ottobre
@@ -1256,9 +1267,13 @@ Entrata in vigore
 1° giugno
 2007
 1° dicembre 2002
+1° maggio
+2009
 1° agosto
 1998
 1° novembre 2002
+1° aprile
+2009
 1° settembre 2004
 1° settembre 2006
 1° febbraio 2005
@@ -1289,6 +1304,8 @@ Entrata in vigore
 1995
 1° febbraio 2005
 1° ottobre
+2008
+1° ottobre
 2001
 1° maggio
 2002
@@ -1303,23 +1320,23 @@ Entrata in vigore
 1° agosto
 2004
 1° settembre 2004
-1° agosto
-2005
-1° aprile
-2004
 
 0.211.221.311
 
 Protezione dei minori e cooperazione
-in materia di adozione internazionale – Convenzione
+in materia di adozione internazionale. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Ungheria*
+Uruguay
 Venezuela*
 
+6 aprile
+3 dicembre
 10 gennaio
 
 *
@@ -1328,29 +1345,32 @@ a
 b
 c
 d
-e
 
 Entrata in vigore
 
+2005
+2003
 1997
 
+1° agosto
+1° aprile
 1° maggio
 
+2005
+2004
 1997
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
-nella RU. I testi francesi e inglesi possono essere consultati sul sito Internet della
-Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuti presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-L’adesione dell’Armenia non è stata accettata dalla Germania e dai Paesi Bassi.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+L’adesione dell’Armenia non è stata accettata dai Paesi Bassi.
 L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal
 Regno Unito.
-L’adesione della Repubblica Dominicana non è stata accettata dalla Germania.
 L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi
 Bassi, dal Regno Unito e dalla Spagna.
-L’adesione della Guinea non è stata accettata dalla Germania.
+L’adesione della Guinea non è stata accettata dalla Germania
 
 Dichiarazioni
 Svizzera
