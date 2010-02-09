@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2008-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20080115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20080115-fr-pdf-a.pdf"
+version: "2010-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20100210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20100210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 15 janvier 2008)
+(Etat le 10 février 2010)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -64,7 +64,7 @@ aux documents administratifs ayant trait directement à une opération commercia
 Art. 2
 Chacun des Etats contractants dispense de légalisation les actes auxquels s’applique
 la présente Convention et qui doivent être produits sur son territoire.
-RO 1973 347; FF 1971 II 409
+RO 1973 347
 1
 Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
@@ -267,8 +267,6 @@ Attesté
 par ..........................................................................................
 ................................................................................................
 
-6
-
 8.
 
 sous No ...................................
@@ -279,9 +277,9 @@ Sceau/timbre:
 
 10. Signature:
 
-..............................................
+.............................................. ..............................................
 
-..............................................
+6
 
 0.172.030.4
 
@@ -343,13 +341,13 @@ Die Standeskanzlei
 Pass- und Patentamt
 Die Staatskanzlei
 La Cancelleria dello Stato
-La Chancellerie d’Etat
+Préfecture du district de Lausanne
 La Chancellerie d’Etat (Die Staatskanzlei)
 La Chancellerie d’Etat
 Le Département des Institutions
 La Chancellerie d’Etat
 
-RO 1973 354, 1982 155, 2003 2401
+RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 
 7
 
@@ -374,7 +372,7 @@ Direction du droit international public (DDIP), Section des traités internation
 
 Suppression pour les actes publics étrangers
 
-Champ d’application le 11 juillet 20073
+Champ d’application le 10 février 20103
 Etats parties
 
 Ratification
@@ -401,6 +399,7 @@ Bosnie et Herzégovine
 Botswana
 Brunéi
 Bulgarie
+Cap-Vert
 Chine
 Hong Kong* c
 Macaod
@@ -417,10 +416,6 @@ Estonie
 Etats-Unis*
 Fidji
 Finlande
-France
-Comoresf
-Guadeloupe
-Guyana (française)
 
 3 août
 3 septembre
@@ -441,6 +436,7 @@ Guyana (française)
 16 septembre
 23 février
 1er août
+7 mai
 
 1994 A
 2003 A
@@ -461,6 +457,7 @@ Guyana (française)
 1968 S
 1987 A
 2000 A
+2009 A
 
 30 avril
 9 mai
@@ -481,6 +478,7 @@ Guyana (française)
 30 septembre
 3 décembre
 29 avril
+13 février
 
 1995
 2004
@@ -501,6 +499,7 @@ Guyana (française)
 1966
 1987
 2001
+2010
 
 12 juin
 10 décembre
@@ -517,10 +516,6 @@ Guyana (française)
 24 décembre
 29 mars
 27 juin
-25 novembre
-25 novembre
-25 novembre
-25 novembre
 
 1985
 1999
@@ -537,10 +532,6 @@ Guyana (française)
 1980 A
 1971 S
 1985
-1964
-1964
-1964
-1964
 
 1er juillet
 20 décembre
@@ -557,10 +548,6 @@ Guyana (française)
 15 octobre
 10 octobre
 26 août
-24 janvier
-24 janvier
-24 janvier
-24 janvier
 
 1997
 1999
@@ -577,17 +564,13 @@ Guyana (française)
 1981
 1970
 1985
-1965
-1965
-1965
-1965
 
 3
 
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 9
 
@@ -602,6 +585,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+France
+Comoresf
+Guadeloupe
+Guyana (française)
 Iles de Wallis-et-Futuna
 Martinique
 Nouvelle-Calédonie
@@ -640,13 +627,11 @@ Malawi
 Malte
 Maurice
 Mexique
-Moldova j
-Monaco
-Monténégro
-Namibie
-Nioué
-Norvège
 
+25 novembre
+25 novembre
+25 novembre
+25 novembre
 25 novembre
 25 novembre
 25 novembre
@@ -654,11 +639,23 @@ Norvège
 1964
 1964
 1964
+1964
+1964
+1964
+1964
 
 24 janvier
 24 janvier
 24 janvier
+24 janvier
+24 janvier
+24 janvier
+24 janvier
 
+1965
+1965
+1965
+1965
 1965
 1965
 1965
@@ -709,12 +706,6 @@ Norvège
 12 juin
 20 décembre
 1er décembre
-19 juin
-24 avril
-30 janvier
-25 avril
-10 juin
-30 mai
 
 1964
 2006 A
@@ -742,12 +733,6 @@ Norvège
 1967 A
 1968 S
 1994 A
-2006 A
-2002 A
-2007 S
-2000 A
-1998 A
-1983
 
 24 janvier
 14 mai
@@ -757,7 +742,7 @@ Norvège
 18 janvier
 30 avril
 14 août
-14 juin
+14 juillet
 9 mars
 27 novembre
 14 août
@@ -775,12 +760,6 @@ Norvège
 3 mars
 12 mars
 14 août
-16 mars
-1er novembre
-3 juin
-30 janvier
-2 mars
-29 juillet
 
 1965
 2007
@@ -808,12 +787,6 @@ Norvège
 1968
 1968
 1995
-2007
-2002
-2006
-2001
-1999
-1983
 
 10
 
@@ -832,6 +805,13 @@ succession (S)
 
 Entrée en vigueur
 
+Moldova j
+Monaco
+Mongoliek
+Monténégro
+Namibie
+Nioué
+Norvège
 Nouvelle-Zélande*
 Panama
 Pays-Bas
@@ -840,12 +820,13 @@ Aruba
 Pologne
 Portugal
 Territoires portugais
+République dominicainel
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltark
+Gibraltarm
 Guernesey
 Guyane britanniquef
 Ile de Man
@@ -868,15 +849,14 @@ Territoire antarctique
 britannique
 Russie
 Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les
-Grenadines
-Sainte-Lucie
-Samoa
-Serbie
-Seychelles
-Slovaquie
 
+19 juin
+24 avril
+2 avril
+30 janvier
+25 avril
+10 juin
+30 mai
 7 février
 30 octobre
 9 août
@@ -885,6 +865,7 @@ Slovaquie
 17 novembre
 6 décembre
 22 octobre
+12 décembre
 23 juin
 7 juin
 21 août
@@ -903,6 +884,13 @@ Slovaquie
 21 août
 24 février
 
+2006 A
+2002 A
+2009 A
+2007 S
+2000 A
+1998 A
+1983
 2001 A
 1990 A
 1965
@@ -911,6 +899,7 @@ Slovaquie
 2004 A
 1968
 1969 A
+2008 A
 1998 A
 2000 A
 1964
@@ -929,6 +918,13 @@ Slovaquie
 1964 A
 1965 A
 
+16 mars
+1er novembre
+31 décembre
+3 juin
+30 janvier
+2 mars
+29 juillet
 22 novembre
 4 août
 8 octobre
@@ -937,6 +933,7 @@ Slovaquie
 14 août
 4 février
 21 décembre
+30 août
 16 mars
 16 mars
 24 janvier
@@ -955,6 +952,13 @@ Slovaquie
 24 janvier
 25 avril
 
+2007
+2002
+2009
+2006
+2001
+1999
+1983
 2001
 1991
 1965
@@ -963,6 +967,7 @@ Slovaquie
 2005
 1969
 1969
+2009
 1999
 2001
 1965
@@ -1001,53 +1006,20 @@ Slovaquie
 
 1965
 
-24 février
-4 septembre
-26 février
-26 mai
-
-1965 A
-1991 A
-1994 A
-1994 A
-
 25 avril
 31 mai
 14 décembre
-13 février
 
 1965
 1992
 1994
-1995
 
-2 mai
-5 décembre
-18 janvier
-26 avril
-9 juin
-6 juin
+24 février
+1965 A
+4 septembre 1991 A
+26 février
+1994 A
 
-2002 S
-2001 A
-1999 A
-2001 S
-1978 A
-2001 A
-
-25 avril
-7 avril
-13 septembre
-24 janvier
-31 mars
-18 février
-
-1965
-2002
-1999
-1965
-1979
-2002
 11
 
 0.172.030.4
@@ -1061,6 +1033,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Serbie
+Seychelles
+Slovaquie
 Slovénie
 Suède
 Suisse
@@ -1069,9 +1049,18 @@ Swaziland
 Tonga
 Trinité-et-Tobago
 Turquie
-Ukraine l
+Ukrainen
+Vanuatu
 Venezuela
 
+26 mai
+2 mai
+5 décembre
+18 janvier
+19 décembre
+26 avril
+9 juin
+6 juin
 8 juin
 2 mars
 10 janvier
@@ -1081,6 +1070,7 @@ Venezuela
 28 octobre
 31 juillet
 2 avril
+1er août
 1er juillet
 
 *
@@ -1094,18 +1084,18 @@ d
 e
 f
 
-g
-h
-i
-
-j
-k
-l
-
 12
 
 Entrée en vigueur
 
+1994 A
+2002 S
+2001 A
+1999 A
+2007 A
+2001 S
+1978 A
+2001 A
 1992 S
 1999
 1973
@@ -1115,8 +1105,17 @@ Entrée en vigueur
 1999 A
 1985
 2003 A
+2008 S
 1998 A
 
+13 février
+25 avril
+7 avril
+13 septembre
+13 septembre
+24 janvier
+31 mars
+18 février
 25 juin
 1er mai
 11 mars
@@ -1126,8 +1125,17 @@ Entrée en vigueur
 14 juillet
 29 septembre
 22 décembre
+30 juillet
 16 mars
 
+1995
+1965
+2002
+1999
+2008
+1965
+1979
+2002
 1991
 1999
 1973
@@ -1137,6 +1145,7 @@ Entrée en vigueur
 2000
 1985
 2003
+1980
 1999
 
 Réserves et déclarations.
@@ -1152,22 +1161,60 @@ la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir
 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
 République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985,
 la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-En vertu d’une déclaration de la République populaire de Chine du 10 déc. 1999, la
-Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir
-du 20 déc. 1999.
+Du 4 février 1969 au 19 décembre 1999, la Convention était applicable à Macao sur la
+base d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999,
+Macao est devenue une Régio administrative spéciale (RAS) de la République populaire
+de Chine. En vertu d’une déclaration de la République populaire de Chine du 10 déc.
+1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à
+partir du 20 déc. 1999.
 La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
 Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
 vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
 République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
 Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement
 Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues
-la République de Vanuatu (30 juillet 1980); la Rhodésie du Sud est devenue la
-République du Zimbabwe (18 avril 1980).
-L’adhésion de la Géorgie n’a pas été acceptée par l’Allemagne et la Grèce.
-L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
-la Finlande et les Pays-Bas.
+la République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie
+du Sud est devenue la République du Zimbabwe (18 avril 1980).
+
+Suppression pour les actes publics étrangers
+
+Etats parties
+
+g
+h
+i
+
+j
+k
+l
+m
+n
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+0.172.030.4
+
+Entrée en vigueur
+
+L’adhésion de la Géorgie n’a pas été acceptée par la Grèce.
+L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
 L’adhésion du Libéria n’a pas été acceptée par l’Allemagne, la Belgique et les
 Etats-Unis.
 L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
+L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique,
+la Finlande et la Grèce.
+L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne,
+l’Autriche, la Belgique et les Pays-Bas.
 L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
 L’adhésion de l’Ukraine n’a pas été acceptée par l’Allemagne.
+
+13
+
+0.172.030.4
+
+14
+
+Légalisation
