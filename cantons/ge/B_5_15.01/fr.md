@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2009-10-22"
-source: "https://www.lexfind.ch/tolv/171015/fr"
+version: "2010-02-11"
+source: "https://www.lexfind.ch/tolv/171016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -263,6 +263,7 @@ Chancellerie
 3.3
 3.4
 3.5
+3.6
 
 4.
 
@@ -286,11 +287,16 @@ Finances, administration et logistique
 
 Directeur administration finances et logistique
 
+Groupe de confiance
+
+Responsable du groupe de confiance
+
 32
 27
 29
 27
 27
+27(28)
 
 Département des finances
 4.1
@@ -309,7 +315,6 @@ Département des finances
 4.13
 4.14
 4.15
-4.16
 
 Secrétariat général – DF
 
@@ -371,10 +376,6 @@ Inspection cantonale des finances
 
 Directeur inspection cantonale des finances
 
-Unité des systèmes d'information
-
-Directeur systèmes d'information – DF
-
 32
 27
 27
@@ -390,14 +391,21 @@ Directeur systèmes d'information – DF
 27
 30
 30
-28
 
+4.16
 4.17
 4.18
 4.19
 4.20
 4.21
-5.
+4.22
+4.23
+
+28
+
+Unité des systèmes d'information
+
+Directeur systèmes d'information – DF
 
 OPE – Secteur santé du personnel de l'Etat
 
@@ -419,12 +427,28 @@ DGFE – Centrale commune d'achats
 
 Directeur centrale commune d'achats
 
+27(27)
+
+Office des poursuites
+
+Préposé poursuites ou faillites
+
+28(28)
+
+Office des faillites
+
+Préposé poursuites ou faillites
+
+28(28)
+
+27
 27
 32
 32
-27(27)
 
-Département de l'instruction publique
+Département de l'instruction publique, de la culture et du sport (28)
+
+5.
 5.1
 5.2
 5.3
@@ -434,7 +458,6 @@ Département de l'instruction publique
 5.7
 5.8
 5.9
-
 5.10
 5.11
 5.12
@@ -444,7 +467,6 @@ Département de l'instruction publique
 5.16
 5.17
 5.18
-6.
 
 Secrétariat général – DIP
 
@@ -537,15 +559,10 @@ Directeur du contrôle interne
 27
 27
 
-Département des institutions
-6.1
-6.2
-6.3
-6.4
-6.5
-6.6
+Département de la sécurité, de la police et de l’environnement (28)
 
-Secrétariat général – DI
+6.
+6.1
 
 Secrétaire général de département
 
@@ -557,76 +574,91 @@ Office des droits humains
 
 Directrice générale ODH
 
-Office des poursuites
-
-Préposé poursuites ou faillites
-
 Corps de police
 
 Commandant de gendarmerie
+
+29(28)
 
 Section gardiens de prison
 
 Directeur prison
 
+28(28)
+
 Corps de police
 
 Commissaire de police
+
+28(28)
 
 Office pénitentiaire
 
 Directeur de l’office pénitentiaire
 
+28(28)
+
 Systèmes d'information et logistique
 
-Directeur des systèmes d'information – DI
+Directeur des systèmes d'information – DSPE
+
+27(28)
 
 Corps de police
 
 Chef de la police de sécurité internationale – PSI
 
+29(28)
+
 Office cantonal des automobiles et de la navigation
 
 Directeur service automobiles
+
+27(28)
 
 Gendarmerie
 
 Commandant remplaçant
 
+27(28)
+
 Police judiciaire
 
 Chef de la police judiciaire remplaçant
 
-Office des faillites
-
-Préposé poursuites ou faillites
+27(28)
 
 Corps de police
 
 Chef d’état-major
 
+28(28)
+
 Corps de police
 
 Chef des services généraux – Police
+
+28(28)
 
 Office cantonal de la population
 
 Directeur général de l'office cantonal de la population
 
+29(28)
+
 Corps de police
 
 Chef de la police remplaçant
 
-Corps de police
+31(28)
 
-Chef de la police judiciaire
+6.2
 
-Direction départementale des finances
-
-Directrice départementale des finances
-
+6.3
+6.4
+6.5
+6.6
 6.7
-
 6.8
 6.9
 6.10
@@ -636,38 +668,60 @@ Directrice départementale des finances
 6.14
 6.15
 6.16
+
+32
+
+Secrétariat général – DSPE
+
+33
+
+27
+
 6.17
 6.18
 6.19
 6.20
+6.21
+6.22
 7.
 
-27
+Corps de police
 
-32
-33
-27
-28
-29
-28
-28
+Chef de la police judiciaire
+
+29(28)
+
+Direction départementale des finances
+
+Directrice départementale des finances
+
+27(28)
+
+Environnement
+
+Directeur général de l’environnement
+
+29(28)
+
+DGE – Service de géologie, sols et déchets
+
+Directeur du service de géologie, sols et déchets
+
+27(28)
+
+DGE – Service de l'énergie
+
+Directeur du ScanE
+
+27(28)
+
+Service des affaires militaires
+
+Directeur du service des affaires militaires
+
+29(28)
 
 Département des constructions et des technologies de l'information
-
-28
-27(26)
-29
-27
-27
-27
-28
-29
-28(26)
-29
-31
-29
-27(26)
-
 7.1
 7.2
 7.3
@@ -677,12 +731,12 @@ Département des constructions et des technologies de l'information
 7.7
 7.8
 7.9
+
 7.10
 7.11
 7.12
 7.13
 7.14
-7.15
 
 Secrétariat général – DCTI
 
@@ -737,10 +791,6 @@ Registre foncier
 
 Directeur conservateur registre foncier
 
-Office de la sécurité civile
-
-Direction sécurité civile et insp. cant. feu + SC
-
 32
 30
 28
@@ -755,41 +805,83 @@ Direction sécurité civile et insp. cant. feu + SC
 29
 27
 28
-29
 
-7.16 Centre des technologies
+7.15 Centre des technologies
 de l'information
 
 Directeur-trice
 « Pôle clients »
 
-27(26)
+27(28)
 
-7.17 Centre des technologies
+7.16 Centre des technologies
 de l'information
 
 Directeur-trice
 « Centre de solutions »
 
-27(26)
+27(28)
 
-7.18 Centre des technologies
+7.17 Centre des technologies
 de l'information
 
 Directeur-trice « Infrastructures »
 
-7.19 Centre des technologies
+7.18 Centre des technologies
 de l'information
 
 Directeur-trice
 « Services »
 
+7.19
+7.20
+7.21
+7.22
+7.23
+7.24
+
+27(28)
+27(28)
+
+Aménagement du territoire
+
+Directeur général de l’aménagement du territoire
+
+29(28)
+
+DGAT – Service planification directrice cantonale et régionale
+
+Directeur du projet d’agglomération
+
+28(28)
+
+Office des bâtiments
+
+Directeur à l'office des bâtiments
+
+27(28)
+
+Office du génie civil
+
+Directeur de la voirie cantonale
+
+27(28)
+
+Office du génie civil
+
+Directeur opérationnel
+
+27(28)
+
+Centre des technologies de l'information
+
+Directeur du projet administration en ligne (AeL)
+
+27(28)
+
+Département de l’intérieur et de la mobilité (28)
+
 8.
-
-27(26)
-27(26)
-
-Département du territoire
 8.1
 8.2
 8.3
@@ -799,108 +891,90 @@ Département du territoire
 8.7
 8.8
 8.9
-
 8.10
 8.11
-8.12
-8.13
-8.14
-8.15
-8.16
-8.17
-8.18
-9.
 
-Secrétariat général – DT
+32
+
+Secrétariat général – DIM
 
 Secrétaire général de département
-
-Environnement
-
-Directeur général de l’environnement
 
 Mobilité
 
 Directeur général de la mobilité
 
+30(28)
+
 Mobilité
 
 Directrice du service de la planification et des offres de mobilité
+
+27(28)
 
 Mobilité
 
 Directeur du service de l’organisation et de l’exploitation du réseau routier
 
+27(28)
+
 Intérieur
 
 Directeur général de l’intérieur
 
-DGE – Service de géologie, sols et déchets
-
-Directeur du service de géologie, sols et déchets
+29(28)
 
 SG – Service des finances
 
 Directeur du service des finances
 
+27(28)
+
 Nature et paysage
 
 Directeur général de la nature et du paysage
+
+28(28)
 
 SG – Service de l’organisation et des systèmes d’information
 
 Directeur du service d’organisation et des systèmes d’information
 
-DGI – Service des affaires extérieures
-
-Directeur du service des affaires extérieures
+27(28)
 
 DGI – Service de la mensuration officielle
 
 Directeur du service de la mensuration officielle
 
-DGI – Service des affaires militaires
-
-Directeur du service des affaires militaires
+27(28)
 
 Direction générale de l’eau
 
 Directeur général de l’eau
 
-DGAT – Service planification directrice cantonale et régionale
-
-Directrice du projet d'agglomération
-
-Aménagement du territoire
-
-Directrice générale de l’aménagement du territoire
+28(28)
 
 Agriculture
 
 Directeur général de l’agriculture
 
+28(28)
+
+8.12
+8.13
+9.
+
 SG – Service des ressources humaines et gestion
 
 Directeur du service des ressources humaines et gestion
 
-32
-29
-30
-27
-27
-29
-27
-27
-28
-27
-28
-27
-29
-28
-28(26)
-29
-28
-27
+27(28)
+
+Office de la sécurité civile
+
+Direction sécurité civile et insp. feu + SC
+
+29(28)
 
 Département de la solidarité et de l’emploi
 9.1
@@ -910,6 +984,44 @@ Département de la solidarité et de l’emploi
 9.5
 9.6
 9.7
+9.8
+9.9
+
+9.10
+10.
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+10.7
+10.8
+10.9
+10.10
+10.11
+10.12
+10.13
+10.14
+10.15
+10.16
+11.
+11.1
+11.2
+11.3
+11.4
+11.5
+12.
+12.1
+12.2
+12.3
+12.4
+12.5
+12.6
+
+12.7
+13.
+13.1
 
 Secrétariat général – DSE
 
@@ -939,21 +1051,6 @@ Service financier
 
 Directeur financier
 
-32
-27
-28(26)
-27
-28(26)
-27
-28
-
-9.8
-9.9
-9.10
-10.
-10.1
-10.2
-
 Office cantonal de l'emploi
 
 Directeur général office cantonal de l'emploi
@@ -966,64 +1063,29 @@ OCIRT
 
 Directeur de l’OCIRT
 
-10.5
-10.6
-10.7
-10.8
-10.9
-10.10
-10.11
-10.12
-10.13
-10.14
-11.
-11.1
-11.2
-11.3
-11.4
-11.5
-12.
-12.1
-12.2
-12.3
-12.4
-12.5
-12.6
-12.7
-13.
-13.1
-13.2
-13.3
-13.4
-13.5
-13.6
-14.
-14.1
-14.2
-15.
-15.1
-16.
-16.1
-16.2
-16.3
-17.
-
+32
+27
+28(26)
+27
+28(26)
+27
+28
+30
 31
 27
 
-Département de l'économie et de la santé
-Secrétariat général – DES
+Département des affaires régionales, de l'économie et de la santé (28)
+32
+
+Secrétariat général – DARES
 
 Secrétaire générale de département
 
 Direction générale de la santé
 
-Directeur de la santé – DES
+Directeur de la santé – DARES
 
-10.3 Service de la consommation et des affaires vétérinaires
-10.4
-
-30
+Service de la consommation et des affaires vétérinaires
 
 Chimiste cantonal
 
@@ -1042,7 +1104,7 @@ Secrétaire général adjoint
 
 Direction générale des affaires économiques
 
-Directeur des affaires économiques – DES
+Directeur des affaires économiques – DARES
 
 DAO
 
@@ -1055,7 +1117,7 @@ Directrice des affaires juridiques
 
 Direction financière
 
-Directeur finances et comptabilités – DES
+Directeur finances et comptabilités – DARES
 
 Service du pharmacien cantonal
 
@@ -1073,27 +1135,25 @@ Service de la consommation et des affaires vétérinaires
 
 Chimiste cantonal adjoint
 
-32
-31
-29
-28
-31
-27
-31
-27
-27
-28
-27
-28
-28
 27(26)
 
-Université
-27
+Direction générale de la santé
+
+Médecin cantonal
+
+28(28)
+
+Service des affaires extérieures
+
+Directeur du service des affaires extérieures
+
+28(28)
 
 Université
 
-Secrétaire général
+Secrétaire général Université
+
+28(28)
 
 Université
 
@@ -1116,6 +1176,21 @@ Université
 Directeur de la promotion et de la communication de l'université
 
 27(27)
+
+31
+29
+28
+31
+27
+31
+27
+27
+28
+27
+28
+28
+
+Université
 
 27
 
@@ -1154,12 +1229,64 @@ Directeur d'école HEM
 28
 28(27)
 28
+
 28
 
 Hospice général
 Direction
 
 Directeur général
+
+31
+
+13.2
+13.3
+13.4
+13.5
+13.6
+14.
+14.1
+14.2
+15.
+15.1
+16.
+16.1
+16.2
+16.3
+17.
+17.1
+17.2
+17.3
+17.4
+17.5
+17.6
+17.7
+17.8
+17.9
+17.10
+17.11
+17.12
+17.13
+17.14
+17.15
+17.16
+17.17
+17.18
+17.19
+17.20
+17.21
+17.22
+17.23
+17.24
+17.25
+17.26
+17.27
+17.28
+17.29
+17.30
+17.31
+17.32
+17.33
 
 Direction
 
@@ -1181,7 +1308,6 @@ Ressources humaines
 
 Directeur
 
-31
 28
 28
 28
@@ -1220,59 +1346,11 @@ OCAI
 
 Directeur général adjoint
 
-Hôpitaux universitaires de Genève
-
 29
 28
 27
 
-17.1
-17.2
-17.3
-17.4
-17.5
-17.6
-17.7
-17.8
-17.9
-17.10
-17.11
-17.12
-17.13
-17.14
-17.15
-17.16
-17.17
-17.18
-17.19
-17.20
-17.21
-17.22
-17.23
-17.24
-17.25
-17.26
-17.27
-17.28
-17.29
-17.30
-17.31
-17.32
-17.33
-17.34
-17.35
-17.36
-17.37
-17.38
-17.39
-17.40
-17.41
-17.42
-17.43
-17.44
-17.45
-17.46
-
+Hôpitaux universitaires de Genève
 DG – Direction générale
 
 Directeur général adjoint
@@ -1405,6 +1483,72 @@ SETE – Service technique-staff
 
 Chef de service technique
 
+32
+28
+27
+28
+28
+31
+30
+30
+30
+31
+30
+28
+30
+27
+27
+27
+27
+28
+30
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+
+17.34
+17.35
+17.36
+17.37
+17.38
+17.39
+17.40
+17.41
+17.42
+17.43
+17.44
+17.45
+17.46
+17.47
+17.48
+17.49
+17.50
+17.51
+17.52
+17.53
+17.54
+17.55
+17.56
+17.57
+17.58
+17.59
+17.60
+17.61
+17.62
+17.63
+17.64
+
 SEC – Service études et constructions
 
 Chef du service projets constructions
@@ -1456,100 +1600,6 @@ Médecin adjoint agrégé
 AP – Secteur chirurgie digestive et urologie
 
 Médecin adjoint agrégé
-
-32
-28
-27
-28
-28
-31
-30
-30
-30
-31
-30
-28
-30
-27
-27
-27
-27
-28
-30
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-28
-27
-27
-27
-28
-28
-28
-28
-27
-27
-
-17.47
-17.48
-17.49
-17.50
-17.51
-17.52
-17.53
-17.54
-17.55
-17.56
-17.57
-17.58
-17.59
-17.60
-17.61
-17.62
-17.63
-17.64
-17.65
-17.66
-17.67
-17.68
-17.69
-17.70
-17.71
-17.72
-17.73
-17.74
-17.75
-17.76
-17.77
-17.78
-17.79
-17.80
-17.81
-17.82
-17.83
-17.84
-17.85
-17.86
-17.87
-17.88
-17.89
-17.90
-17.91
-17.92
 
 AP – Secteur chirurgie digestive et urologie
 
@@ -1623,7 +1673,21 @@ CH – Unité de transplantation n-c
 
 Médecin adjoint agrégé
 
-CH – Gestion service de chirurgie maxillo-faciale
+17.65 CH – Gestion service de chirurgie maxillo-faciale
+17.66
+17.67
+17.68
+17.69
+17.70
+17.71
+17.72
+17.73
+17.74
+17.75
+17.76
+17.77
+17.78
+17.79
 
 Médecin adjoint agrégé
 
@@ -1683,6 +1747,73 @@ MGL – Laboratoire des agents infectieux
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
+27
+27
+27
+28
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+
+17.80
+17.81
+17.82
+17.83
+17.84
+17.85
+17.86
+17.87
+17.88
+17.89
+17.90
+17.91
+17.92
+17.93
+17.94
+17.95
+17.96
+17.97
+17.98
+
 RG – EM SMIR Beau‑Séjour
 
 Médecin chef de service
@@ -1734,100 +1865,6 @@ Médecin adjoint agrégé
 PE – Div. de néonatologie et S.I. de pédiatrie
 
 Médecin chef de service
-
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-
-17.93
-17.94
-17.95
-17.96
-17.97
-17.98
-17.99
-17.100
-17.101
-17.102
-17.103
-17.104
-17.105
-17.106
-17.107
-17.108
-17.109
-17.110
-17.111
-17.112
-17.113
-17.114
-17.115
-17.116
-17.117
-17.118
-17.119
-17.120
-17.121
-17.122
-17.123
-17.124
-17.125
-17.126
-17.127
-17.128
-17.129
-17.130
-17.131
-17.132
-17.133
-17.134
-17.135
-17.136
-17.137
-17.138
 
 PE – UM/Unité de néphrologie pédiatrique
 
@@ -1961,6 +1998,131 @@ RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
 
+17.99
+
+17.100
+17.101
+17.102
+17.103
+17.104
+17.105
+17.106
+17.107
+17.108
+17.109
+17.110
+17.111
+17.112
+17.113
+17.114
+17.115
+17.116
+17.117
+17.118
+17.119
+17.120
+17.121
+17.122
+17.123
+17.124
+17.125
+
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+
+17.126
+17.127
+17.128
+17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+17.143
+17.144
+17.145
+17.146
+17.147
+17.148
+17.149
+17.150
+17.151
+17.152
+17.153
+17.154
+17.155
+17.156
+17.157
+17.158
+17.159
+17.160
+17.161
+17.162
+17.163
+17.164
+17.165
+17.166
+17.167
+
+17.168
+17.169
+17.170
+17.171
+
 MC – Service d'enseignement thérapeutique pour maladie
 
 Médecin chef de service
@@ -2012,100 +2174,6 @@ Médecin chef de service
 ME – service de gastro-entérologie et d'hépatologie
 
 Médecin chef de service
-
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-
-17.139
-17.140
-17.141
-17.142
-17.143
-17.144
-17.145
-17.146
-17.147
-17.148
-17.149
-17.150
-17.151
-17.152
-17.153
-17.154
-17.155
-17.156
-17.157
-17.158
-17.159
-17.160
-17.161
-17.162
-17.163
-17.164
-17.165
-17.166
-17.167
-17.168
-17.169
-17.170
-17.171
-17.172
-17.173
-17.174
-17.175
-17.176
-17.177
-17.178
-17.179
-17.180
-17.181
-17.182
-17.183
-17.184
 
 ME – Unité SIDA
 
@@ -2239,6 +2307,104 @@ ME – Néphrologie
 
 Médecin adjoint agrégé
 
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+
+27
+27
+27
+27
+
+17.172
+17.173
+17.174
+17.175
+17.176
+17.177
+17.178
+17.179
+17.180
+17.181
+17.182
+17.183
+17.184
+17.185
+17.186
+17.187
+17.188
+17.189
+17.190
+17.191
+17.192
+17.193
+17.194
+17.195
+17.196
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+17.205
+17.206
+17.207
+17.208
+17.209
+18.
+18.1
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+
+27
+
 ME – Service de gastro-entérologie et d'hépatologie
 
 Médecin adjoint agrégé
@@ -2290,94 +2456,6 @@ Médecin chef de service
 NS – Unité de neuropsychologie
 
 Médecin adjoint agrégé resp. d’unité
-
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-
-17.185
-17.186
-17.187
-17.188
-17.189
-17.190
-17.191
-17.192
-17.193
-17.194
-17.195
-17.196
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
-17.203
-17.204
-17.205
-17.206
-17.207
-17.208
-17.209
-18.
-18.1
-19.
-19.1
-20.
-20.1
-20.2
-20.3
-20.4
-20.5
-20.6
-21.
-21.1
-
-27
 
 NS – Ophtalmologie – « INV »
 
@@ -2490,6 +2568,19 @@ Médecin adjoint responsable d'unité
 27(27)
 
 27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
 27
 27
 28
@@ -2540,6 +2631,16 @@ FSASD
 
 Directeur financier
 
+31
+29
+27
+27
+
+20.5
+20.6
+21.
+21.1
+
 FSASD
 
 Directrice des pratiques professionnelles
@@ -2548,19 +2649,20 @@ FSASD
 
 Directrice des ressources humaines
 
-31
-29
-27
-27
 27
 27
 
 Fondation pour les terrains industriels de Genève
 Direction
 
+21.2 Finances, contrôle interne, ressources humaines et
+communication
+
 Directeur
+Responsable financier et administratif
 
 31
+27(28)
 
 RSG
 
@@ -2581,25 +2683,77 @@ vigueur
 
 01.01.1980
 
+1. n. : 13A-13F, 14/2;
 03.02.1982
+n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
+a. : 6/1c
+2. n.t. : 13D
+15.05.1984
+3. n.t. : 2/2, 3-4
+20.11.1985
+4. n.t. : 13D-13E
+27.03.1991
+5. n.t. : 5/5, 8/4b
+23.12.1992
+6. n.t. : 3/2
+03.11.1993
+7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
+26.01.1994
+8. n.t. : 3/2
+21.12.1994
+9. n.t. : 5A/1c
+13.03.1995
+10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
+30.07.1997
+a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
+—
+11. n.t. : 12
+01.07.1998
+12. n.t. : 5A
+24.02.1999
+13. n.t. : 3, 10
+07.03.2001
+14. n. : 11C
+14.11.2001
+15. n. : 16;
+05.06.2002
+n.t. : 3, 4, 5/5, 13;
+a. : 2/2, 5/3, 5A/2, 6, tableaux
+16. n. : 16/2
+20.11.2002
+17. n.t. : 16/2
+29.10.2003
+18. n.t. : 16/2
+27.09.2004
+19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
+26.04.2006
+20. a. : 16
+09.05.2007
+21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
+09.05.2007
+22. n.t. : 11C
+23.07.2008
+23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
+18.12.2008
+24. n. : 13G, annexe; n.t. : 16/1b
+14.01.2009
+25. n.t. : 13E/2
+01.04.2009
+26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
+13.05.2009
+n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
+27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
+14.10.2009
+n.t. : annexe (12.5)
+28. n. : annexe (3.6, 4.22, 4.23, 6.13, 6.19, 6.20, 6.21, 6.22, 7.19, 7.20, 7.21, 7.22, 7.23, 7.24, 8.13, 10.15, 10.16, 21.2);
+03.02.2010
+n.t. : annexe (5 (note), 6 (note), 8 (note), 10 (note), 11.1);
+a. : annexe (6.4 (d. : 6.5-6.13 >> 6.4-6.12), 6.14-6.15 ( d. : 6.16-6.20 >> 6.14-6.18), 7.15 ( d. : 7.16-7.19 >> 7.15-7.18), 8.2, 8.7, 8.11, 8.13, 8.15, 8.16 ( d. : 8.3-8.18 >>
+8.2-8.12))
 
 01.02.1982
 
-15.05.1984
-20.11.1985
-27.03.1991
-23.12.1992
-03.11.1993
-26.01.1994
-21.12.1994
-13.03.1995
-30.07.1997
-—
-01.07.1998
-24.02.1999
-07.03.2001
-14.11.2001
-05.06.2002
+Modifications et commentaires:
 
 24.05.1984
 01.01.1986
@@ -2617,18 +2771,6 @@ vigueur
 22.11.2001
 01.07.2002
 
-20.11.2002
-29.10.2003
-27.09.2004
-26.04.2006
-09.05.2007
-09.05.2007
-23.07.2008
-18.12.2008
-14.01.2009
-01.04.2009
-13.05.2009
-
 28.11.2002
 06.11.2003
 07.10.2004
@@ -2640,43 +2782,5 @@ vigueur
 01.01.2009
 25.08.2009
 21.05.2009
-
-14.10.2009
-
 22.10.2009
-
-Modifications et commentaires:
-1. n. : 13A-13F, 14/2;
-n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
-a. : 6/1c
-2. n.t. : 13D
-3. n.t. : 2/2, 3-4
-4. n.t. : 13D-13E
-5. n.t. : 5/5, 8/4b
-6. n.t. : 3/2
-7. n. : 5A; n.t. : 5/1, 6/1 phr. 1, 6/1b
-8. n.t. : 3/2
-9. n.t. : 5A/1c
-10. n. : 11A-11B; n.t. : 11/3, 11/3 (sous-note)
-a. ad 12 : les modifications du 30.07.1997 touchant l’art.12, dont l’entrée en vigueur a été différée par règlement du 22.12.1997, ont été abrogées le 01.07.1998
-11. n.t. : 12
-12. n.t. : 5A
-13. n.t. : 3, 10
-14. n. : 11C
-15. n. : 16;
-n.t. : 3, 4, 5/5, 13;
-a. : 2/2, 5/3, 5A/2, 6, tableaux
-16. n. : 16/2
-17. n.t. : 16/2
-18. n.t. : 16/2
-19. n. : (d. : 9/2-4 >> 9/3-5) 9/2; n.t. : 9 (note)
-20. a. : 16
-21. n.t. : 5/1 phr. 1, 5A phr. 1, 5A/a, 5A/d
-22. n.t. : 11C
-23. n. : 8/5, 9/6, 16; n.t. : 3/2, 13A, 13C, 13F
-24. n. : 13G, annexe; n.t. : 16/1b
-25. n.t. : 13E/2
-26. n. : annexe (6.20, 7.16, 7.17, 7.18, 7.19, 10.14);
-n.t. : annexe (5.16, 6.9, 6.16, 8.15, 9.3, 9.5)
-27. n. : annexe (4.21, 11.3, 11.4, 11.5, 17.205, 17.206, 17.207, 17.208, 17.209);
-n.t. : annexe (12.5)
+11.02.2010
