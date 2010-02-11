@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2009-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-fr-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20100212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20100212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 21 juillet 2009)
+(Etat le 12 février 2010)
 
 Préambule
 Les Etats parties au présent Protocole,
@@ -542,7 +542,7 @@ Criminalité transnationale organisée. Traite des personnes - Prot. add.
 
 0.311.542
 
-Champ d’application le 21 juillet 20095
+Champ d’application le 12 février 20105
 Etats parties
 
 Ratification
@@ -554,6 +554,7 @@ Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
 Arménie
@@ -577,10 +578,10 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chine*
+Macao
 Chypre
 Colombie*
-Communauté européenne
-(CE/UE/CEE)*
 Congo (Kinshasa)
 Costa Rica
 Croatie
@@ -593,6 +594,7 @@ El Salvador*
 21 août
 9 mars
 14 juin
+17 février
 20 juillet
 19 novembre
 1er juillet
@@ -616,13 +618,27 @@ El Salvador*
 13 mai
 15 juillet
 29 novembre
+8 février
+8 février
 6 août
 4 août
+28 octobre
+9 septembre
+24 janvier
+30 septembre
+20 avril
+5 mars
+18 mars
+
+5
+
+Entrée en vigueur
 
 2004
 2002
 2004
 2006
+2010
 2007
 2002
 2003
@@ -646,13 +662,23 @@ El Salvador*
 2002
 2004
 2004
+2010 A
+2010
 2003
+2004
+2005 A
+2003
+2003
+2003
+2005 A
+2004
 2004
 
 21 mars
 25 décembre
 8 avril
 14 juillet
+19 mars
 19 août
 25 décembre
 25 décembre
@@ -676,13 +702,23 @@ El Salvador*
 25 décembre
 14 août
 29 décembre
+10 mars
+10 mars
 25 décembre
 3 septembre
+27 novembre
+25 décembre
+25 décembre
+25 décembre
+20 mai
+4 avril
+17 avril
 
 2004
 2003
 2004
 2006
+2010
 2007
 2003
 2003
@@ -706,37 +742,10 @@ El Salvador*
 2003
 2004
 2004
+2010
+2010
 2003
 2004
-
-6 septembre
-28 octobre
-9 septembre
-24 janvier
-30 septembre
-20 avril
-5 mars
-18 mars
-
-2006
-2005 A
-2003
-2003
-2003
-2005 A
-2004
-2004
-
-6 octobre
-27 novembre
-25 décembre
-25 décembre
-25 décembre
-20 mai
-4 avril
-17 avril
-
-2006
 2005
 2003
 2003
@@ -744,10 +753,6 @@ El Salvador*
 2005
 2004
 2004
-
-5
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -782,6 +787,7 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Indonésie*
 Iraq
 Israël
 Italie
@@ -807,7 +813,6 @@ Malaisie*
 Malawi*
 Mali
 Malte
-Maurice
 
 21 janvier
 17 septembre
@@ -826,6 +831,7 @@ Maurice
 14 septembre
 1er avril
 22 décembre
+28 septembre
 9 février
 23 juillet
 2 août
@@ -851,7 +857,6 @@ Maurice
 17 mars
 12 avril
 24 septembre
-24 septembre
 
 12
 
@@ -874,6 +879,7 @@ Entrée en vigueur
 2004 A
 2008 A
 2006
+2009
 2009 A
 2008
 2006
@@ -899,7 +905,6 @@ Entrée en vigueur
 2005 A
 2002
 2003
-2003 A
 
 20 février
 25 décembre
@@ -918,6 +923,7 @@ Entrée en vigueur
 14 octobre
 1er mai
 21 janvier
+28 octobre
 11 mars
 22 août
 1er septembre
@@ -943,7 +949,6 @@ Entrée en vigueur
 16 avril
 25 décembre
 25 décembre
-25 décembre
 
 2009
 2003
@@ -963,6 +968,7 @@ Entrée en vigueur
 2008
 2007
 2009
+2009
 2008
 2006
 2003
@@ -985,7 +991,6 @@ Entrée en vigueur
 2005
 2009
 2005
-2003
 2003
 2003
 
@@ -1002,6 +1007,7 @@ succession (S)
 
 Entrée en vigueur
 
+Maurice
 Mauritanie
 Mexique
 Moldova*
@@ -1044,8 +1050,8 @@ Suède
 Suisse
 Suriname
 Syrie*
-Tadjikistan
 
+24 septembre
 22 juillet
 4 mars
 16 septembre
@@ -1065,6 +1071,7 @@ Tadjikistan
 18 août
 22 septembre
 
+2003 A
 2005 A
 2003
 2005
@@ -1084,6 +1091,7 @@ Tadjikistan
 2004
 2004
 
+25 décembre
 21 août
 25 décembre
 16 octobre
@@ -1103,6 +1111,7 @@ Tadjikistan
 17 septembre
 22 octobre
 
+2003
 2005
 2003
 2005
@@ -1145,7 +1154,6 @@ Tadjikistan
 27 octobre
 25 mai
 8 avril
-8 juillet
 
 2007
 2002
@@ -1170,7 +1178,6 @@ Tadjikistan
 2006
 2007 A
 2009
-2002 A
 
 18 janvier
 25 décembre
@@ -1195,7 +1202,6 @@ Tadjikistan
 26 novembre
 24 juin
 8 mai
-25 décembre
 
 2007
 2003
@@ -1220,7 +1226,6 @@ Tadjikistan
 2006
 2007
 2009
-2003
 
 13
 
@@ -1235,27 +1240,85 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tadjikistan
 Tanzanie
+Tchad
+Timor-Leste
 Togo
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
+Union européenne
+(UE)*
 Ukraine
 Uruguay
 Venezuela
 Zambie
 
+8 juillet
 24 mai
+18 août
+9 novembre
 8 mai
 6 novembre
 14 juillet
 28 mars
 25 mars
+
+2002 A
+2006
+2009 A
+2009 A
+2009
+2007
+2003
+2005 A
+2003
+
+25 décembre
+23 juin
+17 septembre
+9 décembre
+7 juin
+6 décembre
+25 décembre
+27 avril
+25 décembre
+
+2003
+2006
+2009
+2009
+2009
+2007
+2003
+2005
+2003
+
+6 septembre
 21 mai
 4 mars
 13 mai
 24 avril
+
+2006
+2004
+2005
+2002
+2005 A
+
+6 octobre
+20 juin
+3 avril
+25 décembre
+24 mai
+
+2006
+2004
+2005
+2003
+2005
 
 *
 
@@ -1266,39 +1329,6 @@ c
 14
 
 Entrée en vigueur
-
-2006
-2009
-2007
-2003
-2005 A
-2003
-2004
-2005
-2002
-2005 A
-
-23 juin
-7 juin
-6 décembre
-25 décembre
-27 avril
-25 décembre
-20 juin
-3 avril
-25 décembre
-24 mai
-
-2006
-2009
-2007
-2003
-2005
-2003
-2004
-2005
-2003
-2005
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
