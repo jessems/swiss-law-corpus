@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocole de signature facultative du 24 avril 1963 à la Convention de Vienne sur les relations consulaires, concernant le règlement obligatoire des différends"
 lang: "fr"
-version: "2007-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-fr-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20100212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20100212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,16 @@ Approuvé par l’Assemblée fédérale le 18 décembre 19641
 Instrument de ratification déposé par la Suisse le 3 mai 1965
 Entré en vigueur pour la Suisse le 19 mars 1967
 
-(Etat le 7 février 2007)
+(Etat le 12
+
+février 2010)
 
 Les Etats parties au présent Protocole et à la Convention de Vienne sur les relations
 consulaires2, ci-après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
 Exprimant leur désir de recourir, pour ce qui les concerne, à la juridiction obligatoire
 de la Cour internationale de Justice pour la solution de tous différends touchant
-l’interprétation ou l’application de la Convention, à moins qu’un autre mode de règlement n’ait été accepté d’un commun accord par les parties dans un délai raisonnable.
+l’interprétation ou l’application de la Convention, à moins qu’un autre mode de
+règlement n’ait été accepté d’un commun accord par les parties dans un délai raisonnable.
 Sont convenus des dispositions suivantes:
 Art. I
 Les différends relatifs à l’interprétation ou à l’application de la Convention relèvent
@@ -41,10 +44,11 @@ lieu du recours à la Cour internationale de Justice, une procédure devant un t
 d’arbitrage. Ce délai étant écoulé, chaque partie peut, par voie de requête, saisir la
 Cour du différend.
 Art. III
-1. Les parties peuvent également convenir d’un commun accord, dans le même délai de deux mois, de recourir à une procédure de conciliation avant d’en appeler à la
-Cour internationale de Justice.
+1. Les parties peuvent également convenir d’un commun accord, dans le même
+délai de deux mois, de recourir à une procédure de conciliation avant d’en appeler à
+la Cour internationale de Justice.
 
-RO 1968 960; FF 1964 II 477
+RO 1968 960
 1
 RO 1968 925
 2
@@ -68,10 +72,11 @@ l’acquisition de la nationalité. Ces déclarations seront notifiées au Secr�
 de l’Organisation des Nations Unies.
 Art. V
 Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront Parties à la Convention, de la manière suivante: jusqu’au 31 octobre 1963 au Ministère
-fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au 31
-mars 1964, au siège de l’Organisation des Nations Unies à New York.
+fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au
+31 mars 1964, au siège de l’Organisation des Nations Unies à New York.
 Art. VI
-Le présent Protocole sera ratifié. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+Le présent Protocole sera ratifié. Les instruments de ratification seront déposés
+auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. VII
 Le présent Protocole restera ouvert à l’adhésion de tous les Etats qui deviendront
 Parties à la Convention. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
@@ -123,7 +128,7 @@ Fait à Vienne, le vingt-quatre avril mil neuf cent soixante-trois.
 
 Relations consulaires
 
-Champ d'application le 7 février 20073
+Champ d’application le 12 février 20103
 Etats parties
 
 Ratification
@@ -133,6 +138,7 @@ Allemagne
 Australie
 Autriche
 Belgique
+Botswana
 Bulgarie
 Burkina Faso
 Corée (Sud)
@@ -164,16 +170,16 @@ Oman
 Pakistan
 Panama
 Paraguay
-Pays-Bas
+Pays-Basa
 Antilles néerlandaises
 Aruba
-Philippines
-République dominicaine
+Pérou
 
 7 septembre
 12 février
 12 juin
 9 septembre
+12 mai
 11 juillet
 11 août
 7 mars
@@ -208,8 +214,7 @@ République dominicaine
 17 décembre
 17 décembre
 17 décembre
-15 novembre
-4 mars
+23 mars
 
 3
 
@@ -221,6 +226,7 @@ Entrée en vigueur
 1973 A
 1969
 1970
+2008 A
 1989 A
 1964
 1977 A
@@ -255,13 +261,13 @@ Entrée en vigueur
 1985 A
 1985
 1985
-1965
-1964
+2007
 
 7 octobre
 14 mars
 12 juillet
 9 octobre
+11 juin
 10 août
 19 mars
 6 avril
@@ -296,13 +302,13 @@ Entrée en vigueur
 16 janvier
 16 janvier
 16 janvier
-19 mars
-19 mars
+22 avril
 
 1971
 1973
 1969
 1970
+2008
 1989
 1967
 1977
@@ -337,11 +343,10 @@ Entrée en vigueur
 1986
 1986
 1986
-1967
-1967
+2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.191.021
 
@@ -352,8 +357,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Philippines
+République dominicaine
+Roumanie
 Royaume-Uni
 Territoires sous la souveraineté
 territoriale du Royaume-Uni
@@ -364,12 +370,24 @@ Suède
 Suisse
 Suriname
 
+15 novembre
+4 mars
+19 septembre
 9 mai
 
+1965
+1964
+2007 A
 1972
 
+19 mars
+19 mars
+19 octobre
 8 juin
 
+1967
+1967
+2007
 1972
 
 9 mai
@@ -403,6 +421,12 @@ Suriname
 1974
 1967
 1980
+
+a
+
+Entrée en vigueur
+
+Pour le Royaume en Europe.
 
 5
 

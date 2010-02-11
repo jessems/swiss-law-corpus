@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Protocollo di firma facoltativa del 24 aprile 1963 alla Convenzione di Vienna sulle relazioni consolari, concernente il regolamento obbligatorio delle controversie"
 lang: "it"
-version: "2007-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-it-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20100212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20100212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 18 dicembre 19642
 Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
 Entrato in vigore per la Svizzera il 19 marzo 1967
 
-(Stato 7 febbraio 2007)
+(Stato 12 febbraio 2010)
 
 Gli Stati Parti al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 consolari3, chiamata appresso «Convenzione», approvata dalla Conferenza delle
@@ -30,7 +30,6 @@ Corte internazionale di Giustizia per la soluzione di ogni controversia concerne
 l’interpretazione o l’applicazione della Convenzione, qualora le parti non abbiano
 accettato di comune accordo, entro un termine ragionevole, un altro modo di regolamento,
 hanno convenuto:
-
 Art. I
 Le controversie concernenti l’interpretazione o l’applicazione della Convenzione
 sono obbligatoriamente di competenza della Corte internazionale di Giustizia, la
@@ -66,11 +65,10 @@ Giustizia.
 che seguono la sua costituzione. Se esse non sono accolte dalle parti in conflitto
 entro due mesi dal giorno in cui sono state fatte, ciascuna parte ha facoltà di sottoporre alla Corte, mediante petizione, la controversia.
 Art. IV
-Gli Stati che partecipano alla Convenzione, al Protocollo di firma facoltativa
-concernente l’acquisto della cittadinanza e al presente Protocollo possono dichiarare
-in ogni tempo d’estendere quest’ultimo alle controversie risultanti
-dall’interpretazione o dall’applicazione del Protocollo di firma facoltativo concernente l’acquisto della cittadinanza. Queste dichiarazioni sono notificate al Segretario
-generale dell’Organizzazione delle Nazioni Unite.
+Gli Stati che partecipano alla Convenzione, al Protocollo di firma facoltativa concernente l’acquisto della cittadinanza e al presente Protocollo possono dichiarare in
+ogni tempo d’estendere quest’ultimo alle controversie risultanti dall’interpretazione
+o dall’applicazione del Protocollo di firma facoltativo concernente l’acquisto della
+cittadinanza. Queste dichiarazioni sono notificate al Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. V
 Il presente Protocollo rimane aperto alla firma di tutti gli Stati che diverranno Parti
 alla Convenzione, nella maniera seguente: fino al 31 ottobre 1963, al Ministero
@@ -126,7 +124,7 @@ Fatto a Vienna, il ventiquattro aprile millenovecentosessantatre.
 
 Relazioni consolari
 
-Campo d'applicazione il 7 febbraio 20074
+Campo d’applicazione il 12 febbraio 20104
 Stati partecipanti
 
 Ratifica
@@ -135,6 +133,7 @@ Adesione (A)
 Australia
 Austria
 Belgio
+Botswana
 Bulgaria
 Burkina Faso
 Corea (Sud)
@@ -165,7 +164,7 @@ Niger
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
+Paesi Bassia
 Antille olandesi
 Aruba
 Pakistan
@@ -174,6 +173,7 @@ Panama
 12 febbraio
 12 giugno
 9 settembre
+12 maggio
 11 luglio
 11 agosto
 7 marzo
@@ -219,6 +219,7 @@ Entrata in vigore
 1973 A
 1969
 1970
+2008 A
 1989 A
 1964
 1977 A
@@ -258,6 +259,7 @@ Entrata in vigore
 14 marzo
 12 luglio
 9 ottobre
+11 giugno
 10 agosto
 19 marzo
 6 aprile
@@ -294,12 +296,13 @@ Entrata in vigore
 28 aprile
 27 settembre
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1973
 1969
 1970
+2008
 1989
 1967
 1977
@@ -345,12 +348,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Entrata in vigore
-
 Paraguay
+Perù
 Regno Unito
 Territori sotto la sovranità
 territoriale del Regno Unito
+Romania
 Seicelle
 Senegal
 Slovacchia
@@ -360,18 +363,23 @@ Svizzera
 Ungheria
 
 23 dicembre
+23 marzo
 9 maggio
 
 1969 A
+2007
 1972
 
 22 gennaio
+22 aprile
 8 giugno
 
 1970
+2007
 1972
 
 9 maggio
+19 settembre
 29 maggio
 29 aprile
 27 aprile
@@ -381,6 +389,7 @@ Ungheria
 8 dicembre
 
 1972
+2007 A
 1979 A
 1966 A
 1999 A
@@ -390,6 +399,7 @@ Ungheria
 1989 A
 
 8 giugno
+19 ottobre
 28 giugno
 19 marzo
 27 maggio
@@ -399,6 +409,7 @@ Ungheria
 7 gennaio
 
 1972
+2007
 1979
 1967
 1999
@@ -406,6 +417,12 @@ Ungheria
 1974
 1967
 1990
+
+a
+
+Entrata in vigore
+
+Per il Regno in Europa.
 
 5
 
