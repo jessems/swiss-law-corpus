@@ -4,8 +4,8 @@ sr: "0.191.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/918_960_876"
 title: "Fakultativprotokoll vom 24. April 1963 zum Wiener Übereinkommen über konsularische Beziehungen betreffend die obligatorische Beilegung von Streitigkeiten"
 lang: "de"
-version: "2007-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20070207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20070207-de-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/918_960_876/20100212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-918_960_876-20100212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19642
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965
 In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 7. Februar 2007)
+(Stand am 12. Februar 2010)
 
 Die Vertragsstaaten dieses Protokolls und des Wiener Übereinkommens über konsularische Beziehungen3, im folgenden als «Übereinkommen» bezeichnet, das von der
 vom 4. März bis zum 22. April 1963 in Wien abgehaltenen Konferenz der Vereinten
@@ -39,9 +39,7 @@ Art. II
 Binnen zwei Monaten, nachdem eine Partei der andern notifiziert hat, dass nach
 ihrer Auffassung eine Streitigkeit vorliegt, können die Parteien Übereinkommen,
 diese nicht dem Internationalen Gerichtshof, sondern einem Schiedsgericht zu unterbreiten. Nach Ablauf der genannten Frist kann jede Partei die Streitigkeit im Klagewege dem Gerichtshof unterbreiten.
-Art. III
-1. Innerhalb derselben Frist von zwei Monaten können die Parteien vereinbaren, vor
-Anrufung des Internationalen Gerichtshofs eine Vergleichsverfahren einzuleiten.
+
 AS 1968 918; BBl 1964 II 457
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -57,6 +55,9 @@ SR 0.191.02
 
 Konsularische Beziehungen
 
+Art. III
+1. Innerhalb derselben Frist von zwei Monaten können die Parteien vereinbaren, vor
+Anrufung des Internationalen Gerichtshofs ein Vergleichsverfahren einzuleiten.
 2. Die Vergleichskommission hat binnen fünf Monaten nach ihrer Einsetzung ihre
 Empfehlungen abzugeben. Nehmen die Streitparteien diese Empfehlungen nicht
 binnen zwei Monaten nach ihrer Abgabe an, so kann jede Partei die Streitigkeit im
@@ -85,17 +86,18 @@ Beitrittsurkunde zu dem Protokoll beim Generalsekretär der Vereinten Nationen
 hinterlegt worden ist, je nachdem, welcher Tag später liegt.
 2. Für jeden Staat, der dieses Protokoll nach seinem gemäss Ziffer 1 erfolgten
 Inkrafttreten ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
-Art. IX
-Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die Vertragsparteien des Übereinkommens werden,
-a.
 
 2
-
-die Unterzeichnungen dieses Protokolls und die Hinterlegung der Ratifikations- und Beitrittsurkunden gemäss den Artikeln V, VI und VIII;
 
 Obligatorische Beilegung von Streitigkeiten – Protokoll
 
 0.191.021
+
+Art. IX
+Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die Vertragsparteien des Übereinkommens werden,
+a.
+
+die Unterzeichnungen dieses Protokolls und die Hinterlegung der Ratifikations- und Beitrittsurkunden gemäss den Artikeln V, VI und VIII;
 
 b.
 
@@ -120,7 +122,7 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 Konsularische Beziehungen
 
-Geltungsbereich am 7. Februar 20074
+Geltungsbereich am 12. Februar 20104
 Vertragsstaaten
 
 Ratifikation
@@ -130,6 +132,7 @@ Inkrafttreten
 
 Australien
 Belgien
+Botsuana
 Bulgarien
 Burkina Faso
 Dänemark
@@ -156,7 +159,7 @@ Mexiko
 Nepal
 Neuseeland
 Nicaragua
-Niederlande
+Niederlandea
 Aruba
 Niederländische Antillen
 Niger
@@ -166,12 +169,12 @@ Oman
 Pakistan
 Panama
 Paraguay
-Philippinen
-Schweden
 
 12. Februar
 1973 B
 9. September 1970
+12. Mai
+2008 B
 11. Juli
 1989 B
 11. August
@@ -234,14 +237,13 @@ Schweden
 28. August
 1967
 23. Dezember 1969 B
-15. November 1965
-19. März
-1974
 
 14. März
 1973
 9. Oktober
 1970
+11. Juni
+2008
 10. August
 1989
 19. März
@@ -308,17 +310,13 @@ Schweden
 27. September 1967
 22. Januar
 1970
-19. März
-1967
-18. April
-1974
 
 4
 
 4
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.191.021
 
@@ -329,6 +327,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Peru
+23. März
+2007
+Philippinen
+15. November 1965
+Rumänien
+19. September 2007 B
+Schweden
+19. März
+1974
 Schweiz
 3. Mai
 1965
@@ -351,9 +359,14 @@ Vereinigtes Königreich
 Gebiete unter territorialer Souveränität des Vereinigten Königreichs
 9. Mai
 1972
+a
 
 Inkrafttreten
 
+22. April
+19. März
+19. Oktober
+18. April
 19. März
 19. März
 28. Juni
@@ -362,6 +375,10 @@ Inkrafttreten
 7. Januar
 8. Juni
 
+2007
+1967
+2007
+1974
 1967
 1967
 1979
@@ -373,6 +390,8 @@ Inkrafttreten
 8. Juni
 
 1972
+
+Für das Königreich in Europa.
 
 5
 
