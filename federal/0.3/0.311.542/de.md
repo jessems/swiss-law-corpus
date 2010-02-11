@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2009-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-de-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20100212/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20100212-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 21. Juli 2009)
+(Stand am 12. Februar 2010)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -524,19 +524,19 @@ Für Österreich: Das Original
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 21. Juli 20098
+Geltungsbereich am 12. Februar 20108
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Ägypten
 Albanien
 Algerien*
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
@@ -555,6 +555,8 @@ Brasilien
 Bulgarien
 Burkina Faso
 Chile
+China*
+Macau
 Costa Rica
 Dänemarka
 Deutschland
@@ -563,16 +565,13 @@ Dschibuti
 Ecuador*
 El Salvador*
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich
 Gambia
 Georgien
 Grenada
 Guatemala
-Guinea
-Guinea-Bissau
 
 5. März
 2004
@@ -580,6 +579,8 @@ Guinea-Bissau
 2002
 9. März
 2004
+17. Februar
+2010
 7. Februar
 2003
 19. November 2002
@@ -610,6 +611,10 @@ Guinea-Bissau
 15. Mai
 2002
 29. November 2004
+8. Februar
+2010 B
+8. Februar
+2010
 9. September 2003
 30. September 2003
 14. Juni
@@ -623,12 +628,25 @@ Guinea-Bissau
 2004
 12. Mai
 2004
+6. September 2006
+7. September 2006
+29. Oktober
+2002
+5. Mai
+2003
+5. September 2006
+21. Mai
+2004 B
+1. April
+2004 B
 
 4. April
 2004
 25. Dezember 2003
 8. April
 2004
+19. März
+2010
 25. Dezember 2003
 25. Dezember 2003
 25. Dezember 2003
@@ -652,6 +670,10 @@ Guinea-Bissau
 25. Dezember 2003
 25. Dezember 2003
 29. Dezember 2004
+10. März
+2010
+10. März
+2010
 25. Dezember 2003
 25. Dezember 2003
 14. Juli
@@ -665,21 +687,6 @@ Guinea-Bissau
 2004
 11. Juni
 2004
-
-6. September 2006
-7. September 2006
-29. Oktober
-2002
-5. Mai
-2003
-5. September 2006
-21. Mai
-2004 B
-1. April
-2004 B
-9. November 2004 B
-10. September 2007
-
 6. Oktober
 2006
 7. Oktober
@@ -692,16 +699,13 @@ Guinea-Bissau
 2004
 1. Mai
 2004
-9. Dezember 2004
-10. Oktober
-2007
 
 8
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 Grenzüberschreitende organisierte Kriminalität. Verhütung, Bekämpfung
 und Bestrafung des Menschenhandels - Zusatzprotokoll
@@ -712,13 +716,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Guinea
+Guinea-Bissau
 Guyana
 Honduras
+Indonesien*
 Irak
 Israel
 Italien
@@ -757,13 +763,13 @@ Mazedonien
 Mexiko
 Moldau*
 Monaco
-Mongolei
-Montenegro
-Mosambik
 
+9. November 2004 B
+10. September 2007
 14. September 2004 B
 1. April
 2008 B
+28. September 2009
 9. Februar
 2009 B
 23. Juli
@@ -830,16 +836,16 @@ Mosambik
 16. September 2005
 5. Juni
 2001
-27. Juni
-2008 B
-23. Oktober
-2006 N
-20. September 2006
 
+9. Dezember 2004
+10. Oktober
+2007
 14. Oktober
 2004
 1. Mai
 2008
+28. Oktober
+2009
 11. März
 2009
 22. August
@@ -900,12 +906,6 @@ Mosambik
 16. Oktober
 2005
 25. Dezember 2003
-27. Juli
-2008
-3. Juni
-2006
-20. Oktober
-2006
 13
 
 0.311.542
@@ -916,11 +916,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mongolei
+Montenegro
+Mosambik
 Myanmar*
 Namibia
 Neuseelandb
@@ -958,13 +960,15 @@ Suriname
 Syrien*
 Tadschikistan
 Tansania
+Timor-Leste
 Togo
 Trinidad und Tobago
-Tunesien*
-Türkei
-Turkmenistan
-Ukraine
 
+27. Juni
+2008 B
+23. Oktober
+2006 N
+20. September 2006
 30. März
 2004 B
 16. August
@@ -1030,18 +1034,17 @@ Ukraine
 2002 B
 24. Mai
 2006
+9. November 2009 B
 8. Mai
 2009
 6. November 2007
-14. Juli
-2003
-25. März
-2003
-28. März
-2005 B
-21. Mai
-2004
 
+27. Juli
+2008
+3. Juni
+2006
+20. Oktober
+2006
 29. April
 2004
 25. Dezember 2003
@@ -1099,15 +1102,10 @@ Ukraine
 25. Dezember 2003
 23. Juni
 2006
+9. Dezember 2009
 7. Juni
 2009
 6. Dezember 2007
-25. Dezember 2003
-25. Dezember 2003
-27. April
-2005
-20. Juni
-2004
 
 14
 
@@ -1120,11 +1118,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tschad
+Tunesien*
+Türkei
+Turkmenistan
+Ukraine
 Ungarn
 Uruguay
 Usbekistan*
@@ -1135,6 +1137,16 @@ Vereinigtes Königreich
 Zentralafrikanische Republik
 Zypern
 
+18. August
+2009 B
+14. Juli
+2003
+25. März
+2003
+28. März
+2005 B
+21. Mai
+2004
 22. Dezember 2006
 4. März
 2005
@@ -1152,6 +1164,13 @@ Zypern
 6. August
 2003
 
+17. September 2009
+25. Dezember 2003
+25. Dezember 2003
+27. April
+2005
+20. Juni
+2004
 21. Januar
 2007
 3. April
@@ -1173,9 +1192,9 @@ b
 c
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für die Färöer und für Grönland.
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.

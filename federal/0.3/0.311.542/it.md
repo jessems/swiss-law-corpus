@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2009-07-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20090721/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20090721-it-pdf-a.pdf"
+version: "2010-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20100212/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-864-20100212-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 giugno 20062
 Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrato in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 21 luglio 2009)
+(Stato 12 febbraio 2010)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -530,7 +530,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 Criminalità organizzata transnazionale. Tratta di persone,
 in particolare di donne e bambini. Prot. add.
 
-Campo d'applicazione il 21 luglio 20096
+Campo d'applicazione il 12 febbraio 20106
 Stati partecipanti
 
 Ratifica
@@ -540,6 +540,7 @@ successione (S)
 
 Albania
 Algeria*
+Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
@@ -562,10 +563,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ciad
 Cile
+Cina*
+Macao
 Cipro
 Colombia*
-Comunità europea (CE/UE/CEE)*
 Congo (Kinshasa)
 Costa Rica
 Croazia
@@ -573,12 +576,10 @@ Danimarcaa
 Dominicana, Repubblica
 Ecuador*
 Egitto
-El Salvador*
-Emirati Arabi Uniti*
-Estonia
 
 21 agosto
 9 marzo
+17 febbraio
 20 luglio
 19 novembre
 1° luglio
@@ -601,10 +602,12 @@ Estonia
 6 febbraio
 13 maggio
 15 luglio
+18 agosto
 29 novembre
+8 febbraio
+8 febbraio
 6 agosto
 4 agosto
-6 settembre
 28 ottobre
 9 settembre
 24 gennaio
@@ -612,9 +615,6 @@ Estonia
 5 febbraio
 17 settembre
 5 marzo
-18 marzo
-21 gennaio
-12 maggio
 
 6
 
@@ -622,6 +622,7 @@ Entrata in vigore
 
 2002
 2004
+2010
 2007
 2002
 2003
@@ -644,10 +645,12 @@ Entrata in vigore
 2006
 2002
 2004
+2009 A
 2004
+2010 A
+2010
 2003
 2004
-2006
 2005 A
 2003
 2003
@@ -655,12 +658,10 @@ Entrata in vigore
 2008
 2002
 2004
-2004
-2009 A
-2004
 
 25 dicembre
 8 aprile
+19 marzo
 19 agosto
 25 dicembre
 25 dicembre
@@ -683,10 +684,12 @@ Entrata in vigore
 8 marzo
 25 dicembre
 14 agosto
+17 settembre
 29 dicembre
+10 marzo
+10 marzo
 25 dicembre
 3 settembre
-6 ottobre
 27 novembre
 25 dicembre
 25 dicembre
@@ -694,12 +697,10 @@ Entrata in vigore
 6 marzo
 25 dicembre
 4 aprile
-17 aprile
-20 febbraio
-11 giugno
 
 2003
 2004
+2010
 2007
 2003
 2003
@@ -721,20 +722,19 @@ Entrata in vigore
 2007
 2006
 2003
-2004
-2004
-2003
-2004
-2006
-2005
-2003
-2003
-2003
-2008
-2003
-2004
 2004
 2009
+2004
+2010
+2010
+2003
+2004
+2005
+2003
+2003
+2003
+2008
+2003
 2004
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
@@ -753,6 +753,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+El Salvador*
+Emirati Arabi Uniti*
+Estonia
 Filippine
 Finlandia
 Francia
@@ -769,6 +772,7 @@ Guinea equatoriale
 Guinea-Bissau
 Guyana
 Honduras
+Indonesia*
 Iraq
 Israele
 Italia
@@ -792,11 +796,10 @@ Malawi*
 Malaysia*
 Mali
 Malta
-Mauritania
-Maurizio
-Messico
-Moldova*
 
+18 marzo
+21 gennaio
+12 maggio
 28 maggio
 7 settembre
 29 ottobre
@@ -813,6 +816,7 @@ Moldova*
 10 settembre
 14 settembre
 1° aprile
+28 settembre
 9 febbraio
 23 luglio
 2 agosto
@@ -836,15 +840,14 @@ Moldova*
 26 febbraio
 12 aprile
 24 settembre
-22 luglio
-24 settembre
-4 marzo
-16 settembre
 
 12
 
 Entrata in vigore
 
+2004
+2009 A
+2004
 2002
 2006
 2002
@@ -861,6 +864,7 @@ Entrata in vigore
 2007
 2004 A
 2008 A
+2009
 2009 A
 2008
 2006
@@ -884,11 +888,10 @@ Entrata in vigore
 2009 A
 2002
 2003
-2005 A
-2003 A
-2003
-2005
 
+17 aprile
+20 febbraio
+11 giugno
 25 dicembre
 7 ottobre
 25 dicembre
@@ -905,6 +908,7 @@ Entrata in vigore
 10 ottobre
 14 ottobre
 1° maggio
+28 ottobre
 11 marzo
 22 agosto
 1° settembre
@@ -928,11 +932,10 @@ Entrata in vigore
 28 marzo
 25 dicembre
 25 dicembre
-21 agosto
-25 dicembre
-25 dicembre
-16 ottobre
 
+2004
+2009
+2004
 2003
 2006
 2003
@@ -950,6 +953,7 @@ Entrata in vigore
 2004
 2008
 2009
+2009
 2008
 2006
 2008
@@ -972,10 +976,6 @@ Entrata in vigore
 2009
 2003
 2003
-2005
-2003
-2003
-2005
 
 0.311.542
 
@@ -989,6 +989,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mauritania
+Maurizio
+Messico
+Moldova*
 Monaco
 Mongolia
 Montenegro
@@ -1028,11 +1032,11 @@ Sudafrica*
 Suriname
 Svezia
 Svizzera
-Tagikistan
-Tanzania
-Togo
-Trinidad e Tobago
 
+22 luglio
+24 settembre
+4 marzo
+16 settembre
 5 giugno
 27 giugno
 23 ottobre
@@ -1072,13 +1076,13 @@ Trinidad e Tobago
 25 maggio
 1° luglio
 27 ottobre
-8 luglio
-24 maggio
-8 maggio
-6 novembre
 
 Entrata in vigore
 
+2005 A
+2003 A
+2003
+2005
 2001
 2008 A
 2006 S
@@ -1118,11 +1122,11 @@ Entrata in vigore
 2007 A
 2004
 2006
-2002 A
-2006
-2009
-2007
 
+21 agosto
+25 dicembre
+25 dicembre
+16 ottobre
 25 dicembre
 27 luglio
 3 giugno
@@ -1162,11 +1166,11 @@ Entrata in vigore
 24 giugno
 31 luglio
 26 novembre
-25 dicembre
-23 giugno
-7 giugno
-6 dicembre
 
+2005
+2003
+2003
+2005
 2003
 2008
 2006
@@ -1206,10 +1210,6 @@ Entrata in vigore
 2007
 2004
 2006
-2003
-2006
-2009
-2007
 13
 
 0.311.542
@@ -1223,20 +1223,32 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tagikistan
+Tanzania
+Timor-Leste
+Togo
+Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
 Ucraina
+UE*
 Ungheria
 Uruguay
 Uzbekistan*
 Venezuela
 Zambia
 
+8 luglio
+24 maggio
+9 novembre
+8 maggio
+6 novembre
 14 luglio
 25 marzo
 28 marzo
 21 maggio
+6 settembre
 22 dicembre
 4 marzo
 12 agosto
@@ -1253,10 +1265,16 @@ c
 
 Entrata in vigore
 
+2002 A
+2006
+2009 A
+2009
+2007
 2003
 2003
 2005 A
 2004
+2006
 2006
 2005
 2008
@@ -1264,9 +1282,15 @@ Entrata in vigore
 2005 A
 
 25 dicembre
+23 giugno
+9 dicembre
+7 giugno
+6 dicembre
+25 dicembre
 25 dicembre
 27 aprile
 20 giugno
+6 ottobre
 21 gennaio
 3 aprile
 11 settembre
@@ -1274,9 +1298,15 @@ Entrata in vigore
 24 maggio
 
 2003
+2006
+2009
+2009
+2007
+2003
 2003
 2005
 2004
+2006
 2007
 2005
 2008
