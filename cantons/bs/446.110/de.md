@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.110"
 title: "Ordnung für die Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/15784/de"
+version: "2010-02-14"
+source: "https://www.lexfind.ch/tolv/15785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3692"
 format: "pdf"
 ---
@@ -30,39 +30,47 @@ der Universität Basel.
 Die Fakultät erlässt in Ergänzung zu dieser Ordnung für jeden Studiengang einen Studienplan. Diese sind integrierter Bestandteil dieser
 Ordnung und werden in den Anhängen aufgeführt.2)
 Verliehene Grade
-§ 2. Die Fakultät verleiht für ein bestandenes Bachelorstudium den
+§ 2.3) Die Fakultät verleiht für ein bestandenes Bachelorstudium den
 Grad «Bachelor of Theology».
 2
-Die Fakultät verleiht für ein bestandenes Masterstudium den Grad
-«Master of Theology». Wird eine Vertiefungsrichtung gemäss Studienplan studiert, so folgt dem verliehenen Grad die Nennung der Vertiefungsrichtung.
+Die Fakultät verleiht für ein bestandenes Masterstudium Theologie
+den Grad «Master of Theology». Wird eine Vertiefungsrichtung gemäss Studienplan studiert, so folgt dem verliehenen Grad die Nennung
+der Vertiefungsrichtung.
+3
+Die Fakultät verleiht für ein bestandenes Masterstudium Religion –
+Wirtschaft – Politik den Grad «Master of Arts in Religion – Wirtschaft –
+Politik der Universitäten Basel, Luzern und Zürich».
 Zulassung zum Studium
 § 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
 Studium sind in der Studierenden-Ordnung der Universität Basel vom
 18. Mai 2005 sowie in den vom Rektorat erlassenen Zulassungsrichtlinien geregelt. Sowohl für das Bachelor- als auch für das Masterstudium
 in Theologie ist der Nachweis ausreichender Deutschkenntnisse gemäss § 14 Abs. 2 der Studierenden-Ordnung zu erbringen.
-2
-Die Zulassung zum Masterstudium Theologie setzt grundsätzlich
-einen dem Bachelor of Theology der Universität Basel äquivalenten
-Abschluss im Umfang von 180 Kreditpunkten voraus, welcher an einer
-von der Universität Basel anerkannten Hochschule erworben wurde.
-Allfällige nähere Zulassungskriterien sind in den jeweiligen Studienplänen geregelt.
+
 1)
-2)
 
 SG 440.110.
 § 1 Abs. 2: Die Anhänge werden hier nicht abgedruckt. Sie können auf der
 Homepage der Universität Basel http://www.unibas.ch unter «Dokumente»
 und «Rechtserlasse» eingesehen werden.
+3)
+§ 2: Abs. 2 in der Fassung des Fakultätsbeschlusses vom 19. 10. 2009 (wirksam
+seit 14. 2. 2010); Abs. 3 beigefügt durch denselben Fakultätsbeschluss.
+2)
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 446.110
+2
 
 Fakultäten
 
+Die Zulassung zum Masterstudium Theologie setzt grundsätzlich
+einen dem Bachelor of Theology der Universität Basel äquivalenten
+Abschluss im Umfang von 180 Kreditpunkten voraus, welcher an einer
+von der Universität Basel anerkannten Hochschule erworben wurde.
+Allfällige nähere Zulassungskriterien sind in den jeweiligen Studienplänen geregelt.
 3
-
 Die Zulassung zum Masterstudium Theologie erfolgt auf Antrag der
 Prüfungskommission der Theologischen Fakultät durch das Rektorat.
 4
@@ -94,24 +102,22 @@ mitgeteilt. Die Zulassungsverfügung wird vom Rektorat erlassen.
 Das Bachelor- bzw. das Masterstudium kann im Herbst- oder im
 Frühjahrsemester begonnen werden.
 
-II. Studium
-Umfang der Studiengänge
-§ 4. Für das Bestehen des Bachelorstudiums sind insgesamt 180 Kreditpunkte zu erwerben. Dies entspricht einer Regelstudienzeit von drei
-Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer
-entsprechend.
-
 2
 
 Theol. Fak.: Bachelor- und MasterstudienO
 
 446.110
 
+II. Studium
+Umfang der Studiengänge
+§ 4. Für das Bestehen des Bachelorstudiums sind insgesamt 180 Kreditpunkte zu erwerben. Dies entspricht einer Regelstudienzeit von drei
+Jahren. Bei einem Teilzeitstudium verlängert sich die Studiendauer
+entsprechend.
 2
-
-Für das Bestehen des Masterstudiums sind zusätzlich zum Bachelor
-je nach Studiengang zwischen 90 und 120 Kreditpunkte zu erwerben.
-Dies entspricht einer Regelstudienzeit von eineinhalb bis zwei Jahren.
-Bei einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
+Für das Bestehen des Masterstudiums sind zusätzlich zum Bachelor je
+nach Studiengang zwischen 90 und 120 Kreditpunkte zu erwerben. Dies
+entspricht einer Regelstudienzeit von eineinhalb bis zwei Jahren. Bei
+einem Teilzeitstudium verlängert sich die Studiendauer entsprechend.
 3
 Die Berechnung der Kreditpunkte richtet sich nach dem European
 Credit Transfer and Accumulation System ECTS. Die Anzahl Kreditpunkte (KP) pro Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden
@@ -122,11 +128,12 @@ Die Leistungsüberprüfungen mit Angabe der erwerbbaren Kreditpunkte werden im V
 Die Prüfungskommission genehmigt jedes Semester die Anzahl der
 in den Lehrveranstaltungen erwerbbaren Kreditpunkte für alle Bachelor- und Masterstudiengänge an der Theologischen Fakultät der Universität Basel.
 Studiengänge
-§ 5. Die Fakultät bietet folgenden Bachelorstudiengang an (B Th):
-a) Bachelor of Theology
+§ 5.4) Die Fakultät bietet folgenden Bachelorstudiengang an:
+a) Bachelor of Theology (B Th)
 2
-Die Fakultät bietet folgenden Masterstudiengang an (M Th):
-a) Master of Theology
+Die Fakultät bietet folgende Masterstudiengänge an:
+a) Master of Theology (M Th)
+b) Master of Arts in Religion – Wirtschaft – Politik (M A)
 Studienpläne
 § 6. Die Fakultät erlässt für jeden Studiengang einen Studienplan.
 Diese werden vom Universitätsrat genehmigt.
@@ -142,7 +149,21 @@ e) die Zuweisung der Leistungsüberprüfungsformen in den Modulen
 gemäss dieser Ordnung,
 f) Anforderungen zum Bestehen des Studiums,
 g) Berechnung der Abschlussnote
+
+4)
+
+§ 5 in der Fassung des Fakultätsbeschlusses vom 19. 10. 2009 (wirksam seit 14. 2.
+2010).
+
 3
+1. 5. 2010 84
+
+446.110
+
+Fakultäten
+
+3
+
 In Ergänzung zu den Studienplänen werden in der Wegleitung die
 Pflichtlehrveranstaltungen innerhalb der Module bekannt gegeben.
 Die Wegleitungen werden von der Fakultät genehmigt.
@@ -153,14 +174,6 @@ Die Wegleitungen der Studiengänge dürfen keine Auswahlkriterien
 oder -verfahren einführen, die über die dieser Ordnung oder des jeweiligen Studienplans hinausgehen. Im Streitfall gehen die Bestimmungen
 in der Ordnung und den Studienplänen denjenigen der Reglemente
 vor.
-
-3
-1. 1. 2010 83
-
-446.110
-
-Fakultäten
-
 Gliederung
 § 7. Das Bachelorstudium gliedert sich in:
 a) Module des Studiengangs im Umfang von mind. 154 KP,
@@ -189,27 +202,22 @@ k) Modulprüfung: 2 KP
 l) Bachelorarbeit und Kolloquium: 10 KP
 m) Masterarbeit und Kolloquium: 20 KP
 4
-Die Zuordnung von Kreditpunkten bei studentischen Leistungen
-wie insbesondere
+Die Zuordnung von Kreditpunkten bei studentischen Leistungen wie
+insbesondere
 a) begleitetes Selbststudium,
 b) Mitarbeit an einem Forschungsprojekt,
 c) Praktika
 erfolgt auf der Grundlage eines von der jeweiligen Prüfungskommission genehmigten Studienvertrags gemäss § 14 dieser Ordnung zwischen Studierenden und Dozierenden.
-5
-Für tutorielle Tätigkeit, Tätigkeit in der studentischen Selbstverwaltung sowie andere organisatorische Gremienarbeit kann die Prüfungskommission auf Basis eines Studienvertrags gemäss § 14 dieser Ordnung bis zu 6 KP anrechnen.3)
-
-3)
 
 4
-
-§ 7 Abs. 5: Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max.
-6 KP für das Bachelor- und Masterstudium zusammen angerechnet werden
-können.
 
 Theol. Fak.: Bachelor- und MasterstudienO
 
 446.110
 
+5
+
+Für tutorielle Tätigkeit, Tätigkeit in der studentischen Selbstverwaltung sowie andere organisatorische Gremienarbeit kann die Prüfungskommission auf Basis eines Studienvertrags gemäss § 14 dieser Ordnung bis zu 6 KP anrechnen.5)
 Bestehen des Bachelor- bzw. des Masterstudiums
 § 8. Das Bachelorstudium ist bestanden, wenn:
 a) In Modulen des Studiengang 154 KP gemäss den Vorgaben des
@@ -230,8 +238,26 @@ Erwerb von Kreditpunkten
 2
 Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang für alle
 Studierenden nach den gleichen Prüfungsmodalitäten. Die Überprüfung studentischer Leistungen erfolgt somit durch anbieterbezogene
-Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.4)
+Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.6)
+
+5)
+
+§ 7 Abs. 5: Für Tätigkeiten in der studentischen Selbstverwaltung gilt, dass max.
+6 KP für das Bachelor- und Masterstudium zusammen angerechnet werden
+können.
+6)
+§ 9 Abs. 2: Eine studiengangseigene Leistungsüberprüfung kommt bei derjenigen Lehrveranstaltung zum Zuge, die aus dem eigenen Angebot des betreffenden Studiengangs stammt und deren Modalitäten die eigene Studienordnung
+bestimmt. Die anbieterbezogene Leistungsüberprüfung kommt bei Lehrveranstaltungen anderer Anbieter zum Zuge. Ihre Modalitäten bestimmt der jeweilige Anbieter.
+
+5
+1. 5. 2010 84
+
+446.110
+
+Fakultäten
+
 3
+
 Die Überprüfung studentischer Leistungen erfolgt durch folgende
 Arten der Leistungsüberprüfung:
 a) Modulprüfungen
@@ -241,21 +267,9 @@ d) Seminararbeiten
 f) Leistungsüberprüfung gemäss Studienvertrag
 g) Bachelorarbeit mit Kolloquium
 h) Masterarbeit mit Kolloquium
-4)
-
-§ 9 Abs. 2: Eine studiengangseigene Leistungsüberprüfung kommt bei derjenigen Lehrveranstaltung zum Zuge, die aus dem eigenen Angebot des betreffenden Studiengangs stammt und deren Modalitäten die eigene Studienordnung
-bestimmt. Die anbieterbezogene Leistungsüberprüfung kommt bei Lehrveranstaltungen anderer Anbieter zum Zuge. Ihre Modalitäten bestimmt der jeweilige Anbieter.
-
-5
-1. 1. 2010 83
-
-446.110
-
-Fakultäten
-
 4
+Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen Erwerb von Kreditpunkten ist im Anh. 17) aufgeführt.
 
-Eine Übersicht über die Zuordnung der Leistungsüberprüfungsformen zu den Lehr- und Lernformen sowie dem damit verbundenen Erwerb von Kreditpunkten ist im Anh. 15) aufgeführt.
 Leistungsbewertung
 § 10. Studentische Leistungen werden durch die Dozierenden entweder mit «bestanden» / «nicht bestanden» (pass / fail) oder mit einer
 Note bewertet.
@@ -292,16 +306,9 @@ zuständigen Dozentin bzw. dem zuständigen Dozenten zu erfolgen.
 Die Durchführung obliegt dem bzw. der zuständigen Dozierenden.
 5
 Die Aufsicht über die Modulprüfungen obliegt dem Studiendekanat.
-6
-Die Dauer einer mündlichen Modulprüfung beträgt maximal 40 Minuten. Sie findet in Gegenwart einer fachlich qualifizierten Beisitzerin
-bzw. eines fachlich qualifizierten Beisitzers statt.
-7
-Eine schriftliche Modulprüfung erfolgt durch eine zwei- bis dreistündige Prüfung.
-8
-Die Modulprüfungen werden von den zuständigen Dozierenden benotet.
 2
 
-5)
+7)
 
 6
 
@@ -311,8 +318,15 @@ Theol. Fak.: Bachelor- und MasterstudienO
 
 446.110
 
-9
+6
 
+Die Dauer einer mündlichen Modulprüfung beträgt maximal 40 Minuten. Sie findet in Gegenwart einer fachlich qualifizierten Beisitzerin
+bzw. eines fachlich qualifizierten Beisitzers statt.
+7
+Eine schriftliche Modulprüfung erfolgt durch eine zwei- bis dreistündige Prüfung.
+8
+Die Modulprüfungen werden von den zuständigen Dozierenden benotet.
+9
 Eine nicht bestandene Modulprüfung kann zweimal wiederholt werden. Die Anmeldung zur Wiederholungsprüfung erfolgt automatisch.
 Die Wiederholungsprüfung findet innerhalb von 3 Monaten nach dem
 letzten Versuch statt.
@@ -352,9 +366,8 @@ mitzuteilen. Die Abmeldung wird bei der Bewertung mit dem Eintrag
 4
 Die Bewertung erfolgt durch die für die Lehrveranstaltung zuständigen Dozierenden nach dem Prinzip «bestanden» / «nicht bestanden»
 (pass / fail) oder mit Note.
-
 7
-1. 1. 2010 83
+1. 5. 2010 84
 
 446.110
 
@@ -450,7 +463,7 @@ Das erfolgreich absolvierte Kolloquium gilt als Voraussetzung für
 den Erwerb der Kreditpunkte der Bachelor- und Masterarbeit.
 
 9
-1. 1. 2010 83
+1. 5. 2010 84
 
 446.110
 
@@ -461,9 +474,7 @@ Bachelor- bzw. Masterurkunde
 hat, erhält eine von der Dekanin bzw. dem Dekan unterzeichnete Urkunde, aus welcher der studierte Studiengang, eine allfällige Vertiefungsrichtung sowie das Gesamtprädikat hervorgehen. Die Urkunde
 wird mit dem Siegel der Fakultät versehen.
 Zeugnis und Diploma Supplement
-§ 18. Die erbrachten Studienleistungen werden in einem Zeugnis
-aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür
-erworbenen Kreditpunkte und Noten, der Titel der Bachelor- bzw. der
+§ 18. Die erbrachten Studienleistungen werden in einem Zeugnis aufgeführt, in welchem die besuchten Lehrveranstaltungen, die dafür erworbenen Kreditpunkte und Noten, der Titel der Bachelor- bzw. der
 Masterarbeit sowie die Bachelor- bzw. Masternote detailliert ausgewiesen sind.
 2
 Den Studierenden wird zusätzlich ein Diploma Supplement ausgehändigt.
@@ -527,7 +538,7 @@ Stimmberechtigt sind alle Mitglieder der Kommission, insofern sie
 selbst über die zur Abstimmung stehende Qualifikation verfügen.
 
 11
-1. 1. 2010 83
+1. 5. 2010 84
 
 446.110
 
@@ -587,4 +598,4 @@ und die Ordnung für das Masterstudium Theologie an der Universität
 Basel vom 9. Februar 2004 aufgehoben.
 
 13
-1. 1. 2010 83
+1. 5. 2010 84
