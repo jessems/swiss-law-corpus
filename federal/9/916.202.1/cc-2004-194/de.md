@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Verordnung des BLW vom 25. Februar 2004 über die vorübergehenden Pflanzenschutzmassnahmen (VvPM)"
 short: "VvPM"
 lang: "de"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20081015-de-pdf-a.pdf"
+version: "2010-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20100215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20100215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BLW
 über die vorübergehenden Pflanzenschutzmassnahmen
 (VvPM)
-vom 25. Februar 2004 (Stand am 15. Oktober 2008)
+vom 25. Februar 2004 (Stand am 15. Februar 2010)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 4 Absatz 2 und 41 Absatz 6 der Verordnung vom
@@ -64,22 +64,21 @@ in ’t Veld sp. nov;
 
 b.
 
-anfällige Pflanzen: Pflanzen, ausser Früchten und Samen, von Acer macrophyllum Pursh., Acer pseudoplatanus L., Adiantum aleuticum (Rupr.)
-Paris, Adiantum jordanii C. Muell., Aesculus californica (Spach) Nutt.,
-Aesculus hippocastanum L., Arbutus menziesii Pursh., Arbutus unedo L.,
-Arctostaphylos spp. Adans, Calluna vulgaris (L.) Hull, Camellia spp. L.,
-Castanea sativa Mill., Fagus sylvatica L., Frangula californica (Eschsch.)
-Gray, Frangula purshiana (DC.) Cooper, Fraxinus excelsior L., Griselinia
-littoralis (Raoul), Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M. Roemer, Kalmia latifolia L., Laurus nobilis L., Leucothoe spp. D.
-Don, Lithocarpus densiflorus (Hook. & Arn.) Rehd., Lonicera hispidula
-(Lindl.) Dougl. ex Torr. & Gray, Magnolia spp. L., Michelia doltsopa
-Buch.-Ham. ex DC, Nothofagus obliqua (Mirbel) Blume, Osmanthus heterophyllus (G. Don) P. S. Green, Parrotia persica (DC) C.A. Meyer, Photinia
-x fraseri Dress, Pieris spp. D. Don, Pseudotsuga menziesii (Mirbel) Franco,
-Quercus spp. L., Rhododendron spp. L. – à l’exception des végétaux de
-l’espèce Rhododendron simsii Planch. –, Rosa gymnocarpa Nutt., Salix
-caprea L., Sequoia sempervirens (Lamb. ex D. Don) Endl., Syringa vulgaris
-L., Taxus spp. L., Trientalis latifolia (Hook), Umbellularia californica
-(Hook. & Arn.) Nutt., Vaccinium ovatum Pursh. und Viburnum spp. L.;
+anfällige Pflanzen: Pflanzen, ausser Früchten und Samen, von Acer macrophyllum Pursh., Acer pseudoplatanus L., Adiantum aleuticum (Rupr.) Paris,
+Adiantum jordanii C. Muell., Aesculus californica (Spach) Nutt., Aesculus
+hippocastanum L., Arbutus menziesii Pursh., Arbutus unedo L., Arctostaphylos spp. Adans, Calluna vulgaris (L.) Hull, Camellia spp. L., Castanea sativa Mill., Fagus sylvatica L., Frangula californica (Eschsch.) Gray, Frangula purshiana (DC.) Cooper, Fraxinus excelsior L., Griselinia littoralis
+(Raoul), Hamamelis virginiana L., Heteromeles arbutifolia (Lindley) M.
+Roemer, Kalmia latifolia L., Laurus nobilis L., Leucothoe spp. D. Don,
+Lithocarpus densiflorus (Hook. & Arn.) Rehd., Lonicera hispidula (Lindl.)
+Dougl. ex Torr. & Gray, Magnolia spp. L., Michelia doltsopa Buch.-Ham.
+ex DC, Nothofagus obliqua (Mirbel) Blume, Osmanthus heterophyllus (G.
+Don) P. S. Green, Parrotia persica (DC) C.A. Meyer, Photinia x fraseri
+Dress, Pieris spp. D. Don, Pseudotsuga menziesii (Mirbel) Franco, Quercus
+spp. L., Rhododendron spp. L. – à l’exception des végétaux de l’espèce
+Rhododendron simsii Planch. –, Rosa gymnocarpa Nutt., Salix caprea L.,
+Sequoia sempervirens (Lamb. ex D. Don) Endl., Syringa vulgaris L., Taxus
+spp. L., Trientalis latifolia (Hook), Umbellularia californica (Hook. & Arn.)
+Nutt., Vaccinium ovatum Pursh. und Viburnum spp. L.;
 
 c.
 
@@ -98,9 +97,9 @@ des Schadorganismus sind verboten.
 
 2
 
-Fassung gemäss Ziff. I Bst. a der V des BLW vom 1.Okt. 2008, in Kraft seit 15. Okt.
-2008
-(AS 2008 4521).
+Fassung gemäss Ziff. I Bst. a der V des BLW vom 1.Okt. 2008 (AS 2008 4521).
+Bereinigt gemäss Ziff. I der V des BLW vom 3. Febr. 2010, in Kraft seit 15. Febr. 2010
+(AS 2010 537).
 
 Vorübergehende Pflanzenschutzmassnahmen
 
@@ -140,17 +139,16 @@ Schweiz erzeugt wurden oder mit Ursprung in der Europäischen Gemeinschaft,
 dürfen nur in Verkehr gebracht werden, wenn sie die Voraussetzungen gemäss
 Punkt 3 der Anlage zu diesem Abschnitt erfüllen. Die Erzeuger dieser Pflanzen
 müssen gemäss den Bestimmungen nach Artikel 23 PSV zugelassen sein.
-
-3
+VI
+Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
+Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
+Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betrof3
 
 916.202.1
 
 Landwirtschaft
 
-VI
-Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
-Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
-Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
+fenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
 auf das Auftreten des Schadorganismus dem BLW.
 VII
 Die in diesem Abschnitt verordneten Massnahmen werden spätestens am 31. Oktober 2010 überprüft.
@@ -200,22 +198,18 @@ entrindet und:
 i) bis zur völligen Beseitigung der Rundung seiner Oberfläche vierseitig zugerichtet wurde,
 ii) der Feuchtigkeitsgehalt des Holzes 20 Prozent, ausgedrückt in Prozent der Trockenmasse, nicht übersteigt, oder
 iii) das Holz mit Hilfe einer geeigneten Heissluft- oder Heisswasserbehandlung desinfiziert wurde; oder
-
+c. erteilt wird bei Schnittholz mit oder ohne Rindenreste, bei dem durch
+die Handelsklasse «Kiln-dried», «KD» oder eine andere international
 5
 
 916.202.1
 
 Landwirtschaft
 
-c.
-
-erteilt wird bei Schnittholz mit oder ohne Rindenreste, bei dem durch
-die Handelsklasse «Kiln-dried», «KD» oder eine andere international
 anerkannte Handelsklasse, anzugeben nach üblichem Handelsbrauch
 auf dem Holz oder seiner Verpackung, nachgewiesen wird, dass das
 Holz einer künstlichen Trocknung bei geeigneter Temperatur/Zeit-Relation bis auf einen Feuchtigkeitsgehalt von weniger als 20 Prozent TS
 zur Zeit der Behandlung unterzogen wurde.
-
 3.
 
 6
@@ -247,13 +241,13 @@ erfolgten, und
 – während des genannten Dreimonatszeitraums keine Behandlung vorgenommen wurde, die die Symptome des Schadorganismus unterdrücken kann, und
 – die Pflanzen bei diesen amtlichen Untersuchungen als frei
 von dem Schadorganismus befunden wurden,
+iii) alle anderen anfälligen Pflanzen am Erzeugungsort nach der Feststellung des Befalls einer weiteren intensiven amtlichen Überprüfung mit negativem Befund unterzogen und dabei als frei von dem
+Schadorganismus befunden wurden,
 
 Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
 
-iii) alle anderen anfälligen Pflanzen am Erzeugungsort nach der Feststellung des Befalls einer weiteren intensiven amtlichen Überprüfung mit negativem Befund unterzogen und dabei als frei von dem
-Schadorganismus befunden wurden,
 iv) angemessene phythosanitäre Massnahmen auf der Anbaufläche im
 Umkreis von 2 m von befallenen Pflanzen getroffen wurden.
 4.
@@ -403,7 +397,7 @@ deren Überseegebiete;
 e.
 
 Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
-Gemeinschaft, jedoch einschliesslich die Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+Gemeinschaft, jedoch einschliesslich der Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
 
 II
 Die Einschleppung und Ausbreitung des Schadorganismus sind verboten.
@@ -411,7 +405,7 @@ III
 Pflanzen aus Drittländern dürfen nur dann eingeführt werden, wenn sie:
 a.
 
-den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen; und
+den besonderen Anforderungen gemäss Kapitel I der Anlage genügen; und
 
 b.
 
@@ -422,24 +416,25 @@ befunden werden.
 
 IV
 Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
-gemäss Ziffer III eingeführten Pflanzen dürfen nur dann von ihrem Erzeugungsort,
+gemäss Kapitel III eingeführten Pflanzen dürfen nur dann von ihrem Erzeugungsort,
 einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr gebracht werden,
-wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
-
-12
+wenn sie den Bedingungen nach Kapitel II der Anlage genügen.
+V
+Das BLW kann die Kantone mit der Durchführung von Erhebungen zum Auftreten
+dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem Schadorganis12
 
 Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
 
-V
-Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
-Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
-Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht
-auf das Auftreten des Schadorganismus dem BLW.
+mus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen Kantone
+melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht auf das Auftreten des Schadorganismus dem BLW.
 VI
+Bestätigen die Erhebungen gemäss Kapitel V den Befall mit diesem Schadorganismus in einer Zone oder wird der Befall anhand anderer Mittel festgestellt, wird die
+betroffene Zone gemäss des in Kapitel III der Anlage festgelegten Verfahrens abgegrenzt. In den betroffenen Zonen werden die amtlichen Massnahmen gemäss Kapitel IV der Anlage getroffen.
+VII
 Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
-31. Oktober 2010 überprüft.
+31. Oktober 2011 überprüft.
 
 13
 
@@ -448,38 +443,98 @@ Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
 Landwirtschaft
 
 Anlage zu Abschnitt 4
-1.
+I.
 
 Besondere Anforderungen bei der Einfuhr
-Unbeschadet der Bestimmungen von Anhang 3 Teil A Punkt 2 und
-Anhang 4 Teil A Abschnitt I Punkte 11.1, 11.2, 33, 36.1, 39 und 40 der PSV
-werden Pflanzen mit Ursprung in Drittländern von einem Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet, in dem im Feld «Zusätzliche Erklärung» erklärt wird,
+Unbeschadet der Bestimmungen von Anhang 3 Teil A Nummer 2 und
+Anhang 4 Teil A Abschnitt I Nummern 11.1, 11.2, 33, 36.1, 39 und 40 PSV
+werden Pflanzen mit Ursprung in Drittländern von einem Pflanzenschutzzeugnis gemäss Artikel 8 PSV begleitet, in dem im Feld «Zusätzliche Erklärung» erklärt wird:
 a. dass die Pflanzen ununterbrochen an Erzeugungsorten in Ländern
 gestanden haben, in denen ein Auftreten des Schadorganismus nicht
 bekannt ist; oder
 b. die Pflanzen ununterbrochen an Erzeugungsorten in einem von der
 nationalen Pflanzenschutzorganisation des Ursprungslandes nach den
 einschlägigen internationalen Normen für phytosanitäre Massnahmen
-anerkannten schadorganismenfreien Gebiet standen, und im Feld
-«Ursprung» der Name des schadorganismenfreien Gebiets angegeben ist.
+anerkannten schadorganismusfreien Gebiet standen, und im Feld
+«Ursprung» der Name des schadorganismusfreien Gebiets angegeben
+ist.
 
-2.
+II.
 
 Bedingungen für das Inverkehrbringen
-Unbeschadet der Bestimmungen nach Anhang 4 Teil A Abschnitt II Punkt 7
-sowie Anhang 5 Teil A Abschnitt I Punkt 2.1 der PSV können alle aus der
-Schweiz oder der Gemeinschaft stammenden oder gemäss Ziffer III dieses
-Abschnitts eingeführten Pflanzen nur dann vom Erzeugungsort, einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr gebracht werden, wenn
-sie von einem nach Anhang 8 und gemäss den Artikeln 20–22 PSV ausgestellten Pflanzenpass begleitet sind und
+Unbeschadet der Bestimmungen nach Anhang 4 Teil A Abschnitt II Nummer 7 sowie Anhang 5 Teil A Abschnitt I Nummer 2.1 PSV können alle aus
+der Schweiz oder der Gemeinschaft stammenden oder gemäss Kapitel III
+dieses Abschnitts eingeführten Pflanzen nur dann vom Erzeugungsort, einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr gebracht werden, wenn sie von einem nach Anhang 8 und gemäss den Artikeln 20–22
+PSV ausgestellten Pflanzenpass begleitet sind und:
 a. die Pflanzen mit Ursprung im genannten Erzeugungsgebiet ununterbrochen oder seit ihrer Einfuhr in die Gemeinschaft an einem Erzeugungsort in einem Mitgliedstaat standen, in dem ein Auftreten des Schadorganismus nicht bekannt ist; oder
-b. die Pflanzen ununterbrochen oder seit ihrer Einfuhr in die Gemeinschaft an einem Erzeugungsort in einem Gebiet standen, das vom nationalen Pflanzenschutzdienst in einem Mitgliedstaat nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als
-schadorganismenfrei anerkannt wurde.
+b. die Pflanzen ununterbrochen oder seit ihrer Einfuhr in die Gemeinschaft an einem Erzeugungsort in einem Gebiet standen, das vom
+nationalen Pflanzenschutzdienst in einem Mitgliedstaat nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als
+schadorganismusfrei anerkannt wurde.
+
+III.
+
+Einrichtung abgegrenzter Gebiete
+
+1.
+
+Die abgegrenzten Gebiete gemäss Kapitel VI umfassen:
+a. eine Befallszone, in der das Auftreten des Schadorganismus bestätigt
+wurde und die alle Pflanzen einschliesst, die durch den Schadorganismus verursachte Symptome aufweisen, sowie gegebenenfalls alle
+Pflanzen derselben Anpflanzungspartie;
+b. eine Fokuszone in einem Umkreis von mindestens 5 km über die
+Grenze der Befallszone hinaus; und
 
 14
 
 Vorübergehende Pflanzenschutzmassnahmen
 
+c.
+
 916.202.1
+
+eine Pufferzone in einem Umkreis von mindestens 10 km über die
+Grenze der Fokuszone hinaus.
+
+In den Fällen, in denen sich mehrere Pufferzonen überschneiden oder in
+geografischer Nähe zueinander liegen, wird ein grösseres abgegrenztes
+Gebiet eingerichtet, das die betreffenden abgegrenzten Zonen einschliesst.
+2.
+
+Die genaue Abgrenzung der Zonen gemäss Buchstabe a stützt sich auf solide
+wissenschaftliche Grundsätze, die Biologie des Schadorganismus, den Befallsgrad, den Zeitraum innerhalb des Jahres und die Verteilung der Pflanzen
+in dem betreffenden Kanton.
+
+3.
+
+Wird ausserhalb der Befallszone ein Auftreten des Schadorganismus festgestellt, so werden die Grenzen der bisherigen Zonen entsprechend geändert.
+
+4.
+
+Wird bei den jährlichen Untersuchungen nach Kapitel V der Schadorganismus in einer der abgegrenzten Zonen über einen Zeitraum von drei Jahren
+nicht festgestellt, so werden diese Zonen aufgehoben, und es sind keine weiteren Massnahmen gemäss Kapitel IV dieser Anlage mehr erforderlich.
+
+5.
+
+Die Kantone unterrichten das BLW umgehend anhand von Karten im geeigneten Massstab über die Einrichtung der Zonen gemäss Nummer 1 dieses
+Kapitels sowie über die Massnahmen, mit denen der Schadorganismus ausgerottet oder eingedämmt werden soll.
+
+IV.
+
+Massnahmen in den abgegrenzten Gebieten
+Die amtlichen Massnahmen in den abgegrenzten Gebieten gemäss Kapitel VI umfassen zumindest:
+a. Verbot des Inverkehrbringens von Pflanzen ausserhalb oder innerhalb
+der abgegrenzten Zonen;
+b. bei bestätigtem Befall der Pflanzen an einem Erzeugungsort geeignete
+Massnahmen zur Vernichtung des Schadorganismus durch zumindest
+die Beseitigung der befallenen Pflanzen, aller Pflanzen mit durch den
+Organismus verursachten Symptomen und gegebenenfalls aller Pflanzen, die zum Zeitpunkt der Pflanzung Teil derselben Partie waren, und
+Massnahmen zur Überwachung des Organismus durch geeignete Kontrollen während der Zeit möglicher Gallbildung.
+
+15
+
+916.202.1
+
+Landwirtschaft
 
 Abschnitt 5
 Massnahmen zum Schutz gegen die Einschleppung und
@@ -535,11 +590,11 @@ Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
 gemäss Ziffer III eingeführten anfälligen Pflanzen dürfen nur dann von ihrem
 Erzeugungsort, einschliesslich gegebenenfalls Gärtnereien, (weiter) in Verkehr
 gebracht werden, wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
-15
+16
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 V
 Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
@@ -550,11 +605,11 @@ VI
 Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
 31. Oktober 2010 überprüft.
 
-16
-
-Vorübergehende Pflanzenschutzmassnahmen
+17
 
 916.202.1
+
+Landwirtschaft
 
 Anlage zu Abschnitt 5
 1.
@@ -598,17 +653,15 @@ c. vor dem Inverkehrbringen zwei Jahre lang an einem Erzeugungsort in
 der Schweiz oder in der Gemeinschaft gestanden haben, und wenn in
 dieser Zeit
 
-17
+18
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 i)
 
 d.
-
-18
 
 die anfälligen Pflanzen an einem Ort standen, der durch einen vollständigen physischen Schutz vor der Einschleppung des Schadorganismus oder durch die Anwendung geeigneter Präventivbehandlungen gekennzeichnet war, und
 ii) im Zuge amtlicher Kontrollen, die mindestens alle drei Monate
@@ -624,9 +677,11 @@ ii) im Zuge amtlicher Kontrollen, die mindestens alle drei Monate
 durchgeführt wurden, keine Anzeichen des Schadorganismus
 beobachtet wurden.
 
-Vorübergehende Pflanzenschutzmassnahmen
+19
 
 916.202.1
+
+Landwirtschaft
 
 Abschnitt 6
 Massnahmen zum Schutz gegen die Einschleppung und
@@ -672,11 +727,11 @@ V
 Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
 31. Oktober 2010 überprüft.
 
-19
+20
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 Anlage zu Abschnitt 6
 1.
@@ -692,8 +747,7 @@ und:
 a. der in einem Land liegt, in dem ein Auftreten von Potato spindle tuber
 viroid nicht bekannt ist; oder
 b. in einem von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen anerkannten schadorganismenfreien Gebiet standen.
-Der Name des schadorganismusfreien Gebiets ist in der Rubrik
-«Ursprungsort» einzutragen; oder
+Der Name des schadorganismusfreien Gebiets ist in der Rubrik «Ursprungsort» einzutragen; oder
 c. an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
 untersucht worden sind und frei von Potato spindle tuber viroid waren;
 oder
@@ -716,14 +770,13 @@ viroid nicht bekannt ist; oder
 b. der von der nationalen Pflanzenschutzorganisation nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als frei von
 Potato spindle tuber viroid anerkannt ist oder
 
-20
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-c.
-d.
+21
 
 916.202.1
+
+Landwirtschaft
+
+c.
 
 an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
 untersucht worden sind und frei von Potato spindle tuber viroid waren;
@@ -732,11 +785,13 @@ an dem alle Mutterpflanzen der genannten Pflanzen vor der Verbringung der genann
 Wachstumsbedingungen dergestalt sein, dass die implizierten Mutterpflanzen und die genannten Pflanzen vor dem Inverkehrbringen frei
 von Potato spindle tuber viroid bleiben.
 
-21
+d.
+
+22
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 Abschnitt 7
 Massnahmen zum Schutz gegen die Einschleppung und
@@ -788,11 +843,11 @@ IV
 Die in der Schweiz oder in der Gemeinschaft erzeugten oder aus Drittländern
 gemäss Ziffer III eingeführten Pflanzen dürfen nur dann in Verkehr gebracht werden, wenn sie den Bedingungen nach Punkt 2 der Anlage genügen.
 
-22
-
-Vorübergehende Pflanzenschutzmassnahmen
+23
 
 916.202.1
+
+Landwirtschaft
 
 V
 Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
@@ -803,11 +858,11 @@ VI
 Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
 31. Oktober 2010 überprüft.
 
-23
+24
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 Anlage zu Abschnitt 7
 1.
@@ -852,13 +907,214 @@ Mitgliedstaat nach den einschlägigen internationalen Normen für Pflanzenschutz
 c. von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
 innerhalb von zwei Jahren vor der Ausfuhr keine Anzeichen des Schadorganismus festgestellt wurden, und die Pflanzen unmittelbar vor der
 Ausfuhr untersucht wurden.
+25
 
-24
+916.202.1
+
+Landwirtschaft
+
+Abschnitt 8
+Massnahmen zum Schutz gegen die Einschleppung und Ausbreitung
+von Anoplophora chinensis (Forster)
+I
+In diesem Abschnitt bedeuten:
+a.
+
+spezifizierte Pflanzen: zum Anpflanzen bestimmte Pflanzen, ausgenommen
+Samen, von Acer spp., Aesculus hippocastanum, Alnus spp., Betula spp.,
+Carpinus spp., Citrus spp., Corylus spp., Fagus spp., Lagerstroemia spp.,
+Malus spp., Platanus spp., Populus spp., Prunus spp., Pyrus spp., Salix spp.
+und Ulmus spp.;
+
+b.
+
+Erzeugungsort: Erzeugungsort gemäss Definition nach der einschlägigen
+internationalen Norm für phytosanitäre Massnahmen Nr. 5 der FAO «Glossary of Phytosanitary Terms», das heisst jedes Betriebsgelände oder jede
+Reihe von Feldern, das oder die als eine Pflanzenerzeugungseinheit betrieben wird; dazu können auch Erzeugungsorte zählen, die aus phytosanitären
+Gründen getrennt bewirtschaftet werden;
+
+c.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft, jedoch ohne
+deren Überseegebiete;
+
+d.
+
+Drittländer: andere Länder als die Mitgliedstaaten der Europäischen
+Gemeinschaft, jedoch einschliesslich der Überseegebiete von Mitgliedstaaten der Europäischen Gemeinschaft.
+
+II
+Unbeschadet der Bestimmungen nach den Artikeln 5 Absatz 1, 9 Absatz 1 und 23
+Absatz 1 PSV dürfen spezifizierte Pflanzen aus Drittländern, in denen bekanntermassen Anoplophora chinensis (Forster) auftritt, nur in die Schweiz eingeführt
+werden, wenn die spezifizierten Pflanzen:
+a.
+
+den besonderen Anforderungen gemäss Kapitel I der Anlage genügen; und
+
+b.
+
+bei der Einfuhr in die Schweiz oder in die Gemeinschaft einer amtlichen
+phytosanitären Kontrolle zur Feststellung von Anoplophora chinensis (Forster) unterzogen werden und keine Anzeichen dieses Schadorganismus
+gefunden wurden.
+
+III
+Sollen spezifizierte Pflanzen aus der Gemeinschaft eingeführt werden, ist darauf zu
+achten, ob sie aus Gebieten stammen, in denen Anoplophora chinensis (Forster)
+bekanntermassen auftritt. Falls ja, darf die Einfuhr nur dann erfolgen, wenn die
+spezifizierten Pflanzen:
+
+26
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+a.
+b.
+
+916.202.1
+
+aus abgegrenzten Gebieten gemäss der Entscheidung 2008/840/EG der
+Kommission vom 7. November 20083 kommen;
+sie den Bedingungen gemäss Kapitel II der Anlage entsprechen.
+
+IV
+1 Spezifizierte Pflanzen, die gemäss Kapitel II aus Drittländern eingeführt wurden,
+
+in denen bekanntermassen Anoplophora chinensis (Forster) auftritt, dürfen nur
+dann in Verkehr gebracht werden, wenn sie den Bedingungen gemäss Kapitel III
+Nummer 1 der Anlage entsprechen.
+2 Spezifizierte Pflanzen, die aus abgegrenzten Gebieten innerhalb der Gemeinschaft
+stammen, dürfen nur dann in Verkehr gebracht werden, wenn sie den Bedingungen
+gemäss Kapitel III Nummer 2 der Anlage entsprechen.
+
+V
+Das BLW kann die Kantone mit der Durchführung Erhebungen zum Auftreten von
+Anoplophora chinensis (Forster) oder zu Anzeichen eines Befalls mit diesem Schadorganismus auf ihrem Gebiet beauftragen. Die zuständigen Stellen der betroffenen
+Kantone melden unverzüglich jeden Verdachtsfall oder bestätigten Verdacht auf das
+Auftreten des Schadorganismus dem BLW.
+VI
+Die in diesem Abschnitt verordneten Massnahmen werden spätestens am
+31. Oktober 2011 überprüft.
+
+3
+
+ABl. L 300 vom 11. 11. 2008, S. 36.
+
+27
+
+916.202.1
+
+Landwirtschaft
+
+Anlage zu Abschnitt 8
+I.
+
+Besondere Bedingungen für die Einfuhr spezifizierter Pflanzen
+mit Ursprung in Drittländern
+
+1.
+
+Unbeschadet der Bestimmungen in Anhang 3 Teil A Ziffern 9, 9.2 und 18
+PSV und der Bestimmungen in Anhang 4 Teil A Abschnitt I Ziffern 14, 15,
+17, 18, 19.2, 20, 22.1, 22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43,
+44 und 46 PSV muss spezifizierten Pflanzen mit Ursprung in Drittländern, in
+denen bekanntermassen Anoplophora chinensis (Forster) auftritt, ein Zeugnis gemäss Artikel 8 Absatz 1 PSV beigelegt sein; im Feld «Zusätzliche
+Erklärung» des Zeugnisses wird angegeben, dass:
+a. die Pflanzen immer an einem Erzeugungsort in einem Gebiet gestanden
+haben, das die Pflanzenschutzstelle des Ursprungslandes nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als
+schadorganismusfrei anerkannt hat. Die Bezeichnung des schadorganismusfreien Gebiets wird im Feld «Ursprungsort» eingetragen; oder
+b. die Pflanzen vor der Ausfuhr mindestens zwei Jahre lang an einem
+Erzeugungsort gestanden haben, der nach den einschlägigen internationalen Normen für phytosanitäre Massnahmen als frei von Anoplophora
+chinensis (Forster) anerkannt wurde und:
+i) der bei der Pflanzenschutzstelle des Ursprungslandes registriert ist
+und von dieser überwacht wird, und
+ii) der zweimal jährlich zu geeigneter Zeit amtlich auf Anzeichen von
+Anoplophora chinensis (Forster) untersucht wurde, wobei keine
+Anzeichen des Schadorganismus gefunden wurden, und
+iii) an dem die Pflanzen in einer Umgebung gestanden haben:
+– auf der ein vollständiger physischer Schutz gegen die Einschleppung von Anoplophora chinensis (Forster) bestand oder
+– auf der geeignete Präventivbehandlungen zur Anwendung
+kamen und die von einer Pufferzone in einem Umkreis von
+mindestens 2 km umgeben war, in der jedes Jahr zu geeigneter Zeit amtliche Erhebungen zu Vorkommen oder Anzeichen
+von Anoplophora chinensis (Forster) durchgeführt werden;
+werden Anzeichen von Anoplophora chinensis (Forster)
+gefunden, so werden unverzüglich Massnahmen zu dessen
+Ausrottung getroffen, damit die Befallsfreiheit der Pufferzone
+wiederhergestellt wird, und
+iv) an dem Sendungen mit Pflanzen unmittelbar vor der Ausfuhr einer
+gründlichen amtlichen Untersuchung auf Anoplophora chinensis
+(Forster) unterzogen wurden, insbesondere die Wurzeln und
+Stämme der Pflanzen. Gegebenenfalls sollte diese Untersuchung
+eine destruktive Probenahme einschliessen.
+
+2.
+
+Spezifizierte Pflanzen, die gemäss Nummer 1 eingeführt werden sollen,
+werden am Ort der Einfuhr gemäss Artikel 9 PSV oder an einem anderen
+geeignetem Standort gemäss Artikel 10 Absatz 5 PSV gründlich untersucht.
+Die angewandte Untersuchungsmethode muss sicherstellen, dass jedes
+
+28
 
 Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-Anhang 23
+
+Anzeichen von Anoplophora chinensis (Forster), insbesondere in Wurzeln
+und Stämmen der Pflanzen, erkannt wird. Gegebenenfalls sollte diese Untersuchung eine destruktive Probenahme einschliessen. Genügen die spezifizierten Pflanzen den Importanforderungen, so stellt das Bundesamt für
+Landwirtschaft einen Pflanzenpass gemäss Artikel 21 Absatz 1 PSV aus.
+II.
+
+Bedingungen für die Einfuhr spezifizierter Pflanzen aus abgegrenzten
+Gebieten innerhalb der Gemeinschaft
+Spezifizierte Pflanzen, die aus abgegrenzten Gebieten im Sinne von Kapitel 3 stammen, dürfen nur eingeführt werden, wenn ihnen ein EG-Pflanzenpass nach der Richtlinie 92/105/EWG der Kommission vom 3. Dezember
+19924 erstellt und ausgestellt wurde, und wenn sie vor dem Inverkehrbringen
+mindestens zwei Jahre lang an einem Erzeugungsort gestanden haben:
+i) der nach der Richtlinie 92/90/EWG der Kommission vom 3. November
+19925 registriert ist; und
+ii) der zweimal jährlich zu geeigneter Zeit einer gründlichen amtlichen
+Untersuchung auf Anzeichen von Anoplophora chinensis (Forster) unterzogen wurde, wobei keine Anzeichen des Schadorganismus gefunden wurden; gegebenenfalls sollte diese Untersuchung eine destruktive
+Probenahme einschliessen; und
+iii) an dem die Pflanzen in einer Umgebung gestanden haben:
+– auf der ein vollständiger physischer Schutz gegen die Einschleppung von Anoplophora chinensis (Forster) bestand, oder
+– auf der geeignete Präventivbehandlungen zur Anwendung kamen
+und die von einer Pufferzone in einem Umkreis von mindestens
+2 km über die Grenze der Befallszone hinaus umgeben war, in der
+jedes Jahr zu geeigneter Zeit amtliche Erhebungen zu Vorkommen
+oder Anzeichen von Anoplophora chinensis (Forster) durchgeführt
+werden. Wurden Anzeichen von Anoplophora chinensis (Forster)
+gefunden, so werden unverzüglich Massnahmen zu dessen Ausrottung getroffen, damit die Befallsfreiheit der Pufferzone wiederhergestellt wird.
+
+III.
+
+Bedingungen für das Inverkehrbringen
+
+1.
+
+Spezifizierte Pflanzen, die aus Drittländern, in denen bekanntermassen
+Anoplophora chinensis (Forster) auftritt, eingeführt wurden, dürfen nur dann
+weiter in Verkehr gebracht werden, wenn ihnen der Pflanzenpass gemäss
+Kapitel I Nummer 2 oder ein Austauschpass gemäss Artikel 22 PSV beiliegt.
+
+2.
+
+Spezifizierte Pflanzen, die aus abgegrenzten Gebieten innerhalb der
+Gemeinschaft im Sinne von Kapitel 3 eingeführt wurden, dürfen nur dann
+weiter in Verkehr gebracht werden, wenn ihnen der EG-Pflanzenpass
+gemäss Kapitel II oder ein Austauschpass gemäss Artikel 22 PSV beiliegt.
+
+4
+5
+
+ABl. L 4 vom 8. 1. 1993, S. 22.
+ABl. L 344 vom 26. 11. 1992, S. 38.
+
+29
+
+916.202.1
+
+Landwirtschaft
+
+Anhang 26
 (Art. 2)
 
 Abschnitt 1
@@ -895,18 +1151,19 @@ bis 31.12.2010
 IV
 Diese Bestimmungen werden spätestens am 31. Oktober 2010 überprüft.
 
-3
+6
 
-Bereinigt durch Ziff. I der V des BLW vom 10. Febr. 2005 (AS 2005 1121) und durch
-Ziff. I Bst. b der V vom 1.Okt. 2008, in Kraft seit 15. Okt. 2008 (AS 2008 4521).
+30
 
-25
+Bereinigt gemäss Ziff. I der V des BLW vom 10. Febr. 2005 (AS 2005 1121), gemäss
+Ziff. I Bst. b der V vom 1.Okt. 2008 (AS 2008 4521) und gemäss Ziff. I der V des BLW
+vom 3. Febr. 2010, in Kraft seit 15. Febr. 2010 (AS 2010 537).
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
 
-Landwirtschaft
-
-Anlage
+Anlage zu Abschnitt 1
 Voraussetzungen für Pflanzen mit Ursprung in Japan,
 für die eine Bewilligungspflicht gemäss Ziffer I gilt:
 1.
@@ -957,15 +1214,13 @@ iv) Popillia japonica Newman;
 v) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen;
 
-26
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-b.
-
-c.
+31
 
 916.202.1
+
+Landwirtschaft
+
+b.
 
 im Falle von Chamaecyparis-Pflanzen:
 i) Popillia japonica Newman;
@@ -984,6 +1239,8 @@ ix) Popillia japonica Newman;
 x) Thecodiplosis japonensis Uchida & Inouye
 xi) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen.
+
+c.
 
 Die Pflanzen müssen bei diesen Untersuchungen als frei von den betreffenden Schadorganismen befunden worden sein. Befallene Pflanzen sind zu
 entfernen. Die verbleibenden Pflanzen sind wirksam zu behandeln.
@@ -1010,11 +1267,11 @@ stammen;
 d. mit einer an jeder Einzelpflanze anzubringenden Markierung gekennzeichnet sein, die der Pflanzenschutzbehörde Japans mitgeteilt worden
 ist und aus der die zugelassene Baumschule und das Eintopfjahr ersichtlich sind.
 
-27
+32
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 7.
 
@@ -1060,19 +1317,19 @@ Die Einfuhrquarantäneuntersuchung nach Punkt 10 wird:
 a. vom Eidgenössischen Pflanzenschutzdienst überwacht;
 b. an einem amtlich zugelassenen Ort durchgeführt, der mit den geeigneten Einrichtungen ausgerüstet ist, die eine Isolierung der Schadorganismen sowie eine Behandlung des Materials gewährleisten, so dass die
 Gefahr der Ausbreitung von Schadorganismen ausgeschlossen ist;
-c. an jeder Einzelpflanze vorgenommen durch:
-i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
 
-28
-
-Vorübergehende Pflanzenschutzmassnahmen
-
-ii)
+33
 
 916.202.1
 
+Landwirtschaft
+
+c.
+
+an jeder Einzelpflanze vorgenommen durch:
+i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
 Abständen unter Berücksichtigung der Art des Materials und seines Entwicklungsstadiums während der Quarantänezeit;
-geeignete Tests zur Bestimmung des Schadorganismus, der das
+ii) geeignete Tests zur Bestimmung des Schadorganismus, der das
 visuell erfasste Symptom verursacht hat.
 
 12.
@@ -1094,11 +1351,11 @@ Verkehr gebracht werden, wenn ein Pflanzenpass gemäss den Artikeln 21
 und 22 PSV entsprechend den einschlägigen Bestimmungen dieser Verordnung ausgestellt und dem Material , seiner Verpackung oder dem Transportfahrzeug beigefügt wurde. Auf dem Pflanzenpass muss der Name des
 Ursprungslandes vermerkt sein.
 
-29
+34
+
+Vorübergehende Pflanzenschutzmassnahmen
 
 916.202.1
-
-Landwirtschaft
 
 Abschnitt 2
 Einfuhr von auf natürliche oder künstliche Weise kleinwüchsig
@@ -1134,13 +1391,13 @@ vom 1.11.2009 bis 31.3.2010
 IV
 Diese Bestimmungen werden spätestens am 31. Oktober 2010 überprüft.
 
-30
-
-Vorübergehende Pflanzenschutzmassnahmen
+35
 
 916.202.1
 
-Anlage
+Landwirtschaft
+
+Anlage zu Abschnitt 2
 Voraussetzungen für Pflanzen mit Ursprung in der Republik Korea,
 für die eine Bewilligungspflicht gemäss Ziffer I gilt:
 1.
@@ -1188,13 +1445,15 @@ iv) Popillia japonica Newman
 v) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen;
 
-31
+36
 
-916.202.1
-
-Landwirtschaft
+Vorübergehende Pflanzenschutzmassnahmen
 
 b.
+
+c.
+
+916.202.1
 
 im Falle von Chamaecyparis-Pflanzen:
 i) Popillia japonica Newman;
@@ -1213,8 +1472,6 @@ ix) Popillia japonica Newman;
 x) Thecodiplosis japonensis Uchida & Inouye;
 xi) alle anderen Schadorganismen, von denen nicht bekannt ist, ob sie
 in der Schweiz vorkommen.
-
-c.
 
 Die Pflanzen müssen bei diesen Untersuchungen als frei von den betreffenden Schadorganismen befunden worden sein. Befallene Pflanzen sind zu
 entfernen. Die verbleibenden Pflanzen sind wirksam zu behandeln.
@@ -1239,11 +1496,11 @@ Unterlagen anderer Pinus-Arten als Pinus parviflora Sieb. & Zucc. Unterlagen auf
 stammen;
 d. mit einer an jeder Einzelpflanze anzubringenden Markierung gekennzeichnet sein, die der Pflanzenschutzbehörde der Republik Korea mitzuteilen ist und aus der die zugelassene Baumschule und das Eintopfjahr ersichtlich sind.
 
-32
-
-Vorübergehende Pflanzenschutzmassnahmen
+37
 
 916.202.1
+
+Landwirtschaft
 
 7.
 
@@ -1289,18 +1546,19 @@ Die Einfuhrquarantäneuntersuchung nach Punkt 10 wird:
 a. vom Eidgenössischen Pflanzenschutzdienst überwacht;
 b. an einem amtlich zugelassenen Ort durchgeführt, der mit den geeigneten Einrichtungen ausgerüstet ist, die eine Isolierung der Schadorganismen sowie eine Behandlung des Materials gewährleisten, so dass die
 Gefahr der Ausbreitung von Schadorganismen ausgeschlossen ist;
-c. an jeder Einzelpflanze vorgenommen durch:
-i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
-33
+
+38
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+c.
 
 916.202.1
 
-Landwirtschaft
-
-ii)
-
+an jeder Einzelpflanze vorgenommen durch:
+i) visuelle Erfassung der Schadorganismen oder der von ihnen verursachten Symptome bei der Ankunft und danach in regelmässigen
 Abständen unter Berücksichtigung der Art des Materials und seines Entwicklungsstadiums während der Quarantänezeit;
-geeignete Tests zur Bestimmung des Schadorganismus, der das
+ii) geeignete Tests zur Bestimmung des Schadorganismus, der das
 visuell erfasste Symptom verursacht hat.
 
 12.
@@ -1320,4 +1578,328 @@ Material, das der Einfuhrquarantäneuntersuchung gemäss Punkt 10 unterzogen wur
 21 und 22 PSV entsprechend den einschlägigen Bestimmungen dieser Verordnung ausgestellt und dem Material, seiner Verpackung oder dem Transportfahrzeug beigefügt wurde. Im Pflanzenpass muss der Name des
 Ursprungslandes vermerkt sein.
 
-34
+39
+
+916.202.1
+
+Landwirtschaft
+
+Abschnitt 3
+Einfuhr von konsumfähigen Kartoffeln aus Ägypten
+für die Saison 2010
+I
+In diesem Abschnitt bedeuten:
+a.
+
+Kartoffeln: zur Verwendung als Speisekartoffeln bestimmte Knollen von
+Solanum tuberosum L.;
+
+b.
+
+Pseudomonas: Pseudomonas solanacearum (Smith) Smith [Syn.: Ralstonia
+solanacearum (Smith) Yabuuchi et al.];
+
+c.
+
+EU-Entscheidung: Entscheidung 2004/4/EG der Kommission vom
+22. Dezember 20037 zur befristeten Ermächtigung der Mitgliedstaaten, zum
+Schutz vor der Verbreitung von Pseudomonas solanacearum (Smith) Smith
+Sofortmassnahmen gegenüber Ägypten zu treffen, zuletzt geändert durch die
+Entscheidung 2009/839/EG vom 13. November 20098;
+
+d.
+
+EU-Richtlinie: die Richtlinie 98/57/EG des Rates vom 20. Juli 19989 zur
+Bekämpfung von Ralstonia solanacearum (Smith) Yabuuchi et al.;
+
+e.
+
+Gemeinschaft: Mitgliedstaaten der Europäischen Gemeinschaft;
+
+f.
+
+Becken: eine Bewässerungseinheit;
+
+g.
+
+Sektor: eine bereits festgelegte Verwaltungseinheit, die mehrere Becken umfasst;
+
+h.
+
+anerkanntes schadorganismusfreies Gebiet: ein Sektor oder ein Becken, der
+oder das gemäss der einschlägigen internationalen Norm für phytosanitäre
+Massnahmen Nr. 4 der FAO «Requirements for the establishment of pest
+free areas» frei von einem Befall von Pseudomonas ist und als solcher oder
+solches von der Gemeinschaft im Sinne der EU-Entscheidung anerkannt und
+anhand einer individuellen amtlichen Code-Nummer identifiziert ist.
+
+II
+1 Die Einfuhr von Kartoffeln aus Ägypten ist bewilligungspflichtig.
+2 Das BLW erteilt die Bewilligung auf Gesuch hin nur:
+
+7
+8
+9
+
+40
+
+a.
+
+für Sendungen von mindestens 25 Tonnen;
+
+b.
+
+für Kartoffeln aus von der Gemeinschaft anerkannten schadorganismusfreien
+Gebieten, die die Anforderungen gemäss Anlage erfüllen; und
+
+ABl. L 2 vom 6. 1. 2004, S. 50.
+ABl. L 301 vom 17. 11. 2009, S. 52.
+ABl. L 235 vom 21. 8 1998, S. 1.
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+c.
+
+916.202.1
+
+wenn der Gesuchsteller sich verpflichtet, die einschlägigen Bestimmungen
+dieses Abschnitts einzuhalten, namentlich jene in den Nummern 1 Buchstabe c, 2, 3 und 5 Buchstabe b der Anlage.
+
+III
+1 Für die Verwendung gemäss Kapitel I Buchstabe a können nur Sendungen freige-
+
+geben werden:
+a.
+
+die aus Kartoffeln bestehen, die alle Anforderungen gemäss Nummer 1 der
+Anlage erfüllen; und
+
+b.
+
+die bei ihrer Einfuhr in die Schweiz einer eingehenden phytosanitären Kontrolle unterzogen wurden, bei der keine besonders gefährlichen Schadorganismen, namentlich Pseudomonas, festgestellt wurden.
+
+2 Sollten die Untersuchungen gemäss Nummer 2 Buchstaben a–c oder 3 der Anlage
+
+ergeben, dass Kartoffel-Partien von Pseudomonas befallen sind, werden die Massnahmen gemäss Nummer 2 Buchstabe d getroffen.
+IV
+1 Die Gebiete, aus denen eine in die Schweiz oder in die Gemeinschaft im Sinne der
+
+EU-Entscheidung eingeführte Partie stammt, bei der ein Befall von Pseudomonas
+festgestellt wurde, unterliegen den Bestimmungen gemäss Nummer 5 Buchstabe b
+und gegebenenfalls c.
+2 Unabhängig von ihrem Bestimmungsland verliert die Ausnahme vom Einfuhrver-
+
+bot gemäss diesem Abschnitt ihre Gültigkeit von dem Zeitpunkt an, da KartoffelPartien in die Schweiz oder in die Gemeinschaft im Sinne der EU-Entscheidung
+eingeführt werden, sobald in sechs Kartoffel-Sendungen ein Befall der Knollen mit
+Pseudomonas festgestellt wurde und nachgewiesen wurde, dass die Befälle zeigen,
+dass die Methode zur Identifikation von schadorganismusfreien Gebieten in Ägypten
+oder die amtlichen Nachverfolgungsverfahren in Ägypten nicht ausreichten, um dem
+Risiko einer Einschleppung von Pseudomonas in die Schweiz oder in die Gemeinschaft vorzubeugen.
+V
+Diese Bestimmungen werden spätestens am 20. Dezember 2010 überprüft.
+
+41
+
+916.202.1
+
+Landwirtschaft
+
+Anlage zu Abschnitt 3
+Auflagen für Kartoffeln aus Ägypten, für die eine Bewilligung
+gemäss Kapitel II dieses Abschnitts erlassen wurde
+Neben den Anforderungen für Kartoffeln gemäss Anhang 1 und 2 Teil A und
+Anhang 4 Teil A Abschnitt I PSV mit Ausnahme jener gemäss Anhang 4 Teil A
+Abschnitt I Nummer 25.8 sind folgende Massnahmen einzuhalten:
+1.
+
+a.
+b.
+
+42
+
+Die Kartoffeln wurden in Ägypten in Feldern innerhalb eines anerkannten schadorganismusfreien Gebiets produziert.
+Die unter Nummer 1 Buchstabe a genannten Kartoffeln müssen in
+Ägypten:
+i) direkt aus Kartoffeln gezogen worden sein, die aus der Gemeinschaft stammen oder zuvor aus solchen Kartoffeln gezogen wurden, und in einem anerkannten schadorganismusfreien Gebiet
+erzeugt und nach dem Untersuchungsprogramm gemäss der EURichtlinie unmittelbar vor dem Anpflanzen amtlich auf latente
+Infektionen untersucht und dabei als frei von Pseudomonas befunden werden;
+ii) während der Pflanzsaison auf dem Feld amtlich auf von Pseudomonas verursachte Symptome untersucht und dabei als frei von
+solchen Symptomen befunden werden; so kurz wie möglich vor
+bzw. nach der Ernte muss eine Probe von 500 Knollen je 5 Feddan
+(= 2,02 ha) oder 200 Knollen je Feddan (= 0,41 ha) oder bei kleineren Feldern ein Teil davon entnommen und einer Laboruntersuchung, die einen Inkubationstest und eine Augenscheinprüfung
+mit Aufschneiden der Knollen umfasst, auf von Pseudomonas verursachte Symptome unterzogen und dabei als frei von solchen
+Symptomen befunden werden;
+iii) zu Verpackungszentren gebracht werden, die von den ägyptischen
+Behörden amtlich zugelassen sind, ausschliesslich die für die Ausfuhr in die Gemeinschaft oder in die Schweiz in der Ausfuhrsaison
+2009/10 in Betracht kommenden Kartoffeln zu verpacken, und
+beim Eintreffen im Verpackungszentrum:
+– von Unterlagen begleitet sein, die jeder LKW-Ladung auf
+dem Erntefeld beigefügt werden und aus denen der Ursprung
+der Ladung aus dem jeweiligen Gebiet gemäss Nummer 1
+Buchstabe a hervorgeht. Diese Unterlagen sind im Verpackungszentrum bis nach dem Ende der Ausfuhrsaison aufzubewahren;
+– an Proben aufgeschnittener Knollen von 10 % der Säcke und
+40 Knollen je Sack bei Säcken mit einem Fassungsvermögen
+von 70 kg oder einer entsprechenden Menge bzw. an Proben
+von 50 % der Säcke und 40 Knollen je Sack bei Säcken mit
+einem Fassungsvermögen von 1 oder 1,5 Tonnen amtlich auf
+von Pseudomonas verursachte Symptome untersucht und
+dabei als frei von solchen Symptomen befunden werden. Das
+von den zuständigen ägyptischen Behörden erstellte Ver-
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+916.202.1
+
+zeichnis der amtlich registrierten Ausführer muss dem BLW
+vor der Erteilung der ersten Einfuhrbewilligung für Kartoffeln
+aus Ägypten übermittelt werden;
+– unter amtlicher Aufsicht stehen von ihrem Eintreffen im Verpackungszentrum bis zu ihrer Abpackung in versiegelte Säcke
+gemäss Nummer 1 Buchstabe b Ziffer x dieser Anlage;
+iv) nach dem Packen der Säcke im Verpackungszentrum an Proben
+von 2 % der Säcke je Sendung und 30 Knollen je Sack auf von
+Pseudomonas verursachte Symptome untersucht und dabei als frei
+von solchen Symptomen befunden werden;
+v) unmittelbar vor der Ausfuhr in die Schweiz im Versandhafen einer
+amtlichen Kontrolle unterzogen werden, indem 400 Knollen aus
+jedem schadorganismusfreien Gebiet in einer Sendung, die aus
+mindestens zehn Säcken je schadorganismusfreies Gebiet zu entnehmen sind, aufgeschnitten werden;
+vi) an Proben jeder Sendung amtlich auf latente Infektion untersucht
+werden; während der Ausfuhrsaison muss mindestens eine Probe
+je Becken oder Sektor, der in der Sendung vertreten ist, genommen
+werden; auf jeden Fall müssen jedoch mindestens fünf Proben
+genommen, einer Laboranalyse nach dem Untersuchungsprogramm gemäss der EU-Richtlinie unterzogen und dabei als frei
+von Pseudomonas befunden werden;
+vii) falls die Untersuchungen oder Tests gemäss den Ziffern ii–vi dieser Anlage einen Verdacht auf Pseudomonas ergeben, bis zur Entkräftung des Verdachts Gegenstand einer amtlichen Anordnung
+sein, wonach weitere Behandlungen zur Vorbereitung ihres Versands in die Schweiz aus dem betreffenden Becken ausgesetzt
+werden. Bei der Verhängung der genannten Ausfuhraussetzung
+wird gleichzeitig eine Pufferzone um das von dem Verdacht
+betroffene Becken ausgewiesen, sofern es kein natürliches Hindernis gibt (im Fall von Pivots z. B. die Wüste). Bis zur Entkräftung
+des Verdachts dürfen keine Kartoffeln aus der betreffenden Pufferzone ausgeführt werden. Bei der Abgrenzung der Pufferzone ist
+dem Risiko der Ausbreitung von Pseudomonas aus dem anerkannten schadorganismusfreien Gebiet Rechnung zu tragen. Die Angaben zur Ausweisung des genannten Beckens und seiner Pufferzone
+mithilfe ihrer individuellen amtlichen Code-Nummern sowie die
+Endergebnisse der Untersuchung des Verdachts sind der Kommission und dem BLW unverzüglich zur Verfügung zu stellen;
+viii) nach Möglichkeit getrennt geerntet, bearbeitet und eingesackt
+werden, wobei auch die Maschinen und Geräte so weit wie möglich je Becken, auf jeden Fall aber je Gebiet im Sinne des anerkannten schadorganismusfreien Gebiets gesondert eingesetzt werden sollen;
+ix) in Partien zusammengestellt werden, die jeweils ausschliesslich
+aus Kartoffeln eines einzigen anerkannten schadorganismusfreien
+Gebiets bestehen;
+43
+
+916.202.1
+
+Landwirtschaft
+
+x)
+
+c.
+
+2.
+
+a.
+
+b.
+
+c.
+
+44
+
+auf jedem versiegelten Sack unverwischbar unter Aufsicht der
+zuständigen ägyptischen Behörden mit der jeweiligen amtlichen
+Code-Nummer gemäss dem Verzeichnis der «anerkannten schadorganismusfreien Gebiete» und der jeweiligen Partienummer
+gekennzeichnet werden;
+xi) von dem gemäss Artikel 8 PSV erforderlichen Pflanzenschutzzeugnis begleitet werden, in dem die Partienummer(n) in der Rubrik «Unterscheidungsmerkmale» und die amtliche(n) CodeNummer(n) gemäss Ziffer x in der Rubrik «Zusätzliche Erklärung» angegeben sind; in letzterer Rubrik ist ausserdem die Nummer der Partie zu vermerken, von der die Probe für den unter
+Nummer 1 Buchstabe b Ziffer vi dieser Anlage genannten Zweck
+entnommen worden ist, und die Durchführung der Untersuchung
+amtlich zu bestätigen;
+xii) von einem amtlich registrierten Ausführer, der im Verzeichnis
+gemäss Nummer 1 Buchstabe b Ziffer iii zweiter Aufzählungsstrich dieser Anlage aufgeführt ist, ausgeführt werden, dessen
+Name oder Handelsbezeichnung auf jeder Sendung anzugeben ist.
+Das BLW und die mit der Durchführung der eingehenden phytosanitären Kontrolle gemäss Kapitel II Absatz 2 Buchstabe b beauftragten
+Organismen werden im Voraus über das wahrscheinliche Ankunftsdatum der Kartoffel-Partien sowie die versandten Mengen in Kenntnis
+gesetzt.
+Die eingehenden phytosanitären Kontrollen gemäss Kapitel II Absatz 2
+Buchstabe b umfassen zuerst eine Untersuchung, die nach dem Aufschneiden der Knollen an Proben von jeweils mindestens 200 Knollen
+je Partie der Sendung oder, wenn das Gewicht der Partie 25 Tonnen
+überschreitet, je 25 Tonnen oder Teilmenge davon in einer solchen Partie vorgenommen wird.
+Jede Partie der vorgenannten Sendung verbleibt unter amtlicher Kontrolle und darf weder verwendet noch in Verkehr gebracht werden, bis
+bestätigt worden ist, dass die Anwesenheit von Pseudomonas bei diesen
+Untersuchungen nicht vermutet oder festgestellt werden konnte. Zusätzlich müssen, falls in einer Partie typische Symptome von Pseudomonas
+festgestellt werden oder aufgrund der Symptomatik der Verdacht einer
+solchen Infektion besteht, alle weiteren Partien dieser Sendung und Partien in anderen Sendungen, die aus demselben Gebiet stammen, unter
+amtlicher Kontrolle verbleiben, bis das Vorhandensein von Pseudomonas in der vorgenannten Partie bestätigt oder entkräftet worden ist.
+Werden bei den vorgenannten Untersuchungen Symptome von Pseudomonas festgestellt oder besteht aufgrund der Symptomatik der
+Verdacht einer solchen Infektion, so erfolgt die Bestätigung oder Entkräftung des Verdachts auf Pseudomonas nach dem Untersuchungsprogramm gemäss Nummer 1 Buchstabe b Ziffer vi dieser Anlage.
+
+Vorübergehende Pflanzenschutzmassnahmen
+
+3.
+
+916.202.1
+
+d.
+
+Wird das Auftreten von Pseudomonas bestätigt, so werden folgende
+Massnahmen getroffen:
+i) die Kartoffeln der Partie, von der die Probe stammt, werden auf
+Kosten des Einführers und unter Aufsicht des BLW vernichtet;
+ii) alle weiteren Partien dieser Sendung aus demselben Gebiet werden
+gemäss Nummer 3 untersucht.
+
+a.
+
+Die eingehenden phytosanitären Kontrollen gemäss Nummer 2 umfassen zudem Screeningtests zur Feststellung latenter Infektionen nach
+dem Untersuchungsprogramm gemäss Nummer 1 Buchstabe b Ziffer vi
+dieser Anlage bei Proben aus jedem anerkannten schadorganismusfreien Gebiet: Während der Ausfuhrsaison muss mindestens eine Probe
+von jedem Sektor oder Becken je anerkanntes schadorganismusfreies
+Gebiet genommen werden, die jeweils 200 Knollen aus einer einzigen
+Partie umfasst. Die für die Untersuchung auf latente Infektionen entnommene Probe wird auch nach dem Aufschneiden der Knollen untersucht. Bei jeder untersuchten Probe, für die ein positiver Befund
+erbracht wurde, sollte jeglicher verbleibende Kartoffelauszug zurückgehalten und in geeigneter Form aufbewahrt werden.
+Jede Partie, aus der die Proben entnommen wurden, verbleibt unter amtlicher Kontrolle und darf weder verwendet noch in Verkehr gebracht
+werden, bis bestätigt worden ist, dass die Anwesenheit von Pseudomonas bei diesen Untersuchungen nicht bestätigt werden konnte.
+
+b.
+
+4.
+
+Bei bestätigtem Auftreten von Pseudomonas oder Verdacht darauf unterrichtet das BLW unverzüglich Ägypten und die Europäische Kommission. Die
+Meldung des Verdachts erfolgt auf der Grundlage eines positiven Befunds
+bei dem oder den Schnell-Screeningtest(s) gemäss Anhang II Kapitel I
+Nummer 1 und Kapitel II oder Screeningtest(s) gemäss Anhang II Kapitel I
+Nummer 2 und Kapitel III des Untersuchungsprogramms nach Nummer 1
+Buchstabe b Ziffer vi dieser Anlage.
+
+5.
+
+a.
+
+b.
+
+c.
+
+Das BLW sorgt dafür, dass ihr genaue Angaben zur Durchführung und
+zu den Ergebnissen der Augenscheinprüfungen gemäss Nummer 1
+Buchstabe b Ziffern ii–v und der Untersuchungen gemäss Nummer 1
+Buchstabe b Ziffer vi übermittelt werden. Nach Rücksprache mit der
+Europäischen Kommission wird das Verzeichnis der anerkannten
+schadorganismusfreien Gebiete nach Massgabe dieser Ergebnisse und
+der Erkenntnisse nach den Nummern 2 und 3 gutgeheissen.
+Was die Meldung eines Verdachtsfalls gemäss Nummer 4 betrifft, so
+wird das Verzeichnis der anerkannten schadorganismusfreien Gebiete
+angepasst, sodass bis zur Entkräftung des Verdachts auf Pseudomonas
+die weiteren Ausfuhren in die Schweiz von Kartoffeln, die aus dem von
+der Verdachtsmeldung betroffenen Becken in dem anerkannten schadorganismusfreien Gebiet stammen, ausgesetzt wird.
+Bei Erhalt der Mitteilung über das angepasste Verzeichnis der anerkannten schadorganismusfreien Gebiete weisen die ägyptischen Behörden eine Pufferzone gemäss Nummer 1 Buchstabe b Ziffer vii aus. Die
+Angaben zur Identifizierung der Pufferzone anhand der individuellen
+45
+
+916.202.1
+
+Landwirtschaft
+
+amtlichen Code-Nummern werden dem BLW unverzüglich zur Verfügung gestellt. Liegen diese Angaben innerhalb von drei Arbeitstagen
+nach dem Verdachtsfall nicht vor, so ändert das BLW nach Rücksprache mit der Europäischen Kommission das Verzeichnis der anerkannten
+schadorganismusfreien Gebiete, indem sie den gesamten Sektor, in dem
+sich das von der genannten Verdachtsmeldung betroffene Becken
+befindet, für den verbleibenden Zeitraum der Einfuhrsaison von weiteren Ausfuhren ausschliesst.
+
+46
