@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171064/fr"
+version: "2010-02-16"
+source: "https://www.lexfind.ch/tolv/171065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches adminis
 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus.
 3 Le nombre des personnes gradées est fixé par le département, compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 Art. 4 Attributions du directeur
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : le
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après :
 département).(11)
 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 Art. 5 Conseil de direction
@@ -192,48 +192,20 @@ traitement brut à l'exclusion de tout autre élément de rémunération; concer
 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque le Tribunal administratif a constaté l'absence de violation des devoirs de service ou de fonction.
 
 Chapitre IV Traitements et autres prestations
-Art. 21 Principe
-Sous réserve des dispositions spéciales de la présente loi, les traitements des fonctionnaires sont déterminés conformément aux articles 2, 10, 14 à 23 de la loi concernant le
-traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur le traitement du
-personnel de l’Etat).
-Art. 22
-Les traitements sont fixés comme suit :
-a) directeur, directeur adjoint et autres membres du conseil de direction: selon décision du Conseil d’Etat, en application des articles 4, alinéa 2, 11 et 12 de la loi sur le traitement
-du personnel de l’Etat;
-b) autres fonctionnaires :
-1° gardien sous-chef et surveillante-chef
-
-classe 17
-(pos. 8 à 17)
-
-2° gardien principal et surveillante principale classe 16
-(pos. 8 à 17)
-3° gardien principal adjoint et
-surveillante principale adjointe
-
-classe 15
-(pos. 6 à 12)
-classe 16
-(pos. 10 à 11)
-
-4° gardien et surveillante
-
-classe 12
-(pos. 0 à 2 )
-classe 14
-(pos. 1 à 20) (16)
-
-Art. 23 Augmentations périodiques de traitement
-1 Le Conseil d’Etat fixe la périodicité des augmentations dans les limites du traitement attribué à chaque fonction.
-2 En cas de promotion, le nouveau traitement est calculé compte tenu des années de service accomplies à la prison.
-Art. 24(16) Indemnité pour inconvénients de service
-Les fonctionnaires reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gardien, à l’exclusion du 13 e salaire.
+Art. 21(17) Traitements
+Les fonctionnaires de la prison sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers,
+du 21 décembre 1973, et à ses dispositions d’exécution, sous réserve des dispositions particulières de la présente loi.
+[Art. 22, 23] (17)
+Art. 24(17) Indemnité pour risques inhérents à la fonction
+Les fonctionnaires de la prison reçoivent une indemnité pour les risques inhérents à la fonction.
 Art. 25 Indemnité pour service de nuit et travaux spéciaux
 1 Les fonctionnaires qui effectuent un service de nuit, dirigent des travaux manuels ou d’instruction dans les ateliers reçoivent une indemnité mensuelle dont le montant est fixé par le
 Conseil d’Etat, compte tenu des connaissances des intéressés et de leur responsabilité.
 2 Pour chaque journée d’absence, cette indemnité est diminuée de un trentième.
 Art. 26 Habillement
 L’Etat fournit aux fonctionnaires l’habillement nécessaire à l’accomplissement du service.
+Art. 26A(17) Indemnités
+Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de la prison conformément à la présente loi.
 Art. 27 Interdiction des casuels
 Les fonctionnaires n’ont droit, en dehors du traitement et des indemnités prévus par la présente loi, à aucun casuel de quelque nature que ce soit.
 Art. 28(4) Visite médicale
@@ -264,7 +236,6 @@ b) aux règles à suivre pour la visite médicale prévue à l’article 28 et a
 c) aux limites dans lesquelles les soins dentaires peuvent être pris en charge par l’Etat;
 d) à la durée des congés annuels;
 e) aux autres droits et devoirs des fonctionnaires;
-
 f) la délégation des articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, 15A, alinéa 2. (14)
 Art. 34 Clause abrogatoire
 La loi concernant le personnel de la prison, du 5 juillet 1958, est abrogée.
@@ -317,9 +288,11 @@ Entrée en vigueur
 
 18.09.2008
 13.11.2008
+17.12.2009
 
 01.01.2009
 01.01.2009
+16.02.2010
 
 Modifications :
 1. n.t. : 1/2
@@ -340,3 +313,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2;
 a. : 30, 31
 15. n.t. : 20, 20A
 16. n.t. : 22/b, 24
+17. n. : 26A; n.t. : 21, 24; a. : 22, 23
