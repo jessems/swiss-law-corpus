@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/174224/fr"
+version: "2010-02-16"
+source: "https://www.lexfind.ch/tolv/174226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -27,15 +27,16 @@ Titre I Dispositions générales
 Art. 1 Champ d’application
 1 La présente loi s’applique aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution
 de la République et canton de Genève, du 24 mai 1847.
-2 La présente loi s’applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical
-énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux.
-3 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (6)
-4 Les fonctions qui relèvent des lois :
+2 La présente loi s'applique aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (12)
+3 La présente loi s’applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical
+énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux. (12)
+4 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (12)
+5 Les fonctions qui relèvent des lois :
 a) sur l’instruction publique, du 6 novembre 1940;
 b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique; (10)
 c) sur la police, du 26 octobre 1957;
-d) sur l’organisation et le personnel de la prison, du 21 juin 1984;
-font l’objet d’une réglementation particulière. (5)
+d) (12)
+font l’objet d’une réglementation particulière.
 Art. 2 (3) But – Autorité compétente
 1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis.
 2 Les membres du personnel de l’administration cantonale relèvent de l’autorité du Conseil d’Etat.
@@ -88,14 +89,14 @@ Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
-1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 
+1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
 mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
-a) le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif,
+a) le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif,
 technique et manuel de l’administration cantonale;
 b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements
 publics médicaux ou de l'Hospice général.(6)
@@ -107,7 +108,7 @@ Art. 10 Autorité de nomination et d’engagement
 Art. 11(9) Délégation
 1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la
 nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres
-du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur les traitements).
+du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur les traitements).
 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du
 personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les
 traitements.
@@ -170,6 +171,7 @@ Art. 20 Délais de résiliation
 2 Après le temps d’essai et pendant la 1ère année d’activité, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 Lorsque les rapports de service ont duré plus d’une année, le délai de résiliation est de 3 mois pour la fin d’un mois.
 4 En cas de résiliation pour suppression d'un poste selon l'article 23, le délai de résiliation est de quatre mois pour la fin d'un mois. (9)
+
 5 Les cas de résiliation des rapports de service avec effet immédiat sont réservés. (9)
 
 Section 2 Fonctionnaires et employés
@@ -242,7 +244,7 @@ dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’a
 
 Section 2 Contentieux
 Art. 30(9) Recours contre une sanction disciplinaire
-1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant le conseiller ou la conseillère d’Etat en charge du département ou la direction
+1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction
 générale de l’établissement.
 2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir au Tribunal administratif.
 3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
@@ -250,8 +252,8 @@ Art. 31 Recours contre une décision de résiliation des rapports de service
 1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
 2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l’autorité compétente la réintégration.
 3 En cas de décision négative de l'autorité compétente, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à
-l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois. (9)
 
+l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois. (9)
 Art. 31A(1) Recours en matière de certificat de travail
 Tout membre du personnel peut recourir au Tribunal administratif contre les décisions relatives à un certificat de travail le concernant.
 Art. 32 Procédure
@@ -320,9 +322,11 @@ Entrée en vigueur
 
 13.06.2008
 25.06.2009
+17.12.2009
 
 17.03.2009
 25.08.2009
+16.02.2010
 
 Modifications :
 1. n. : 31A
@@ -337,3 +341,4 @@ Modifications :
 n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
 10. n.t. : 1/4b
 11. n. : (d. : 3/4 >> 3/6) 3/4-5
+12. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d
