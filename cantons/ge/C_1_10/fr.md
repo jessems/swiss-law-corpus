@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/174439/fr"
+version: "2010-02-16"
+source: "https://www.lexfind.ch/tolv/174440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -46,9 +46,9 @@ Art. 3B (72) Composition
 1 La conférence de l’instruction publique se compose de 46 membres.
 2 En font partie :
 a) d’office :
-1° le chef du département;
-2° le secrétaire général du département;
-3° le recteur de l’université ou un membre du rectorat;
+1° le chef du département,
+2° le secrétaire général du département,
+3° le recteur de l’université ou un membre du rectorat,
 4° le directeur général de l’office pour l’orientation, la formation professionnelle et continue ou son représentant;
 b) 2 inspecteurs de l’enseignement primaire, désignés par le département;
 c) 2 directeurs d’écoles secondaires, désignés par le département;
@@ -633,10 +633,15 @@ Art. 122 Nomination
 1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence
 au conseiller ou à la conseillère d’Etat en charge du département agissant d’entente avec l’office du personnel de l’Etat.(109)
-3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle est acquise en emploi, elle intervient de surcroît une
-année après l’obtention du titre professionnel requis.(109)
-4 Les membres du corps enseignant de l’université sont nommés, suivant les catégories auxquelles ils appartiennent, à terme ou pour une durée indéterminée. (98)
+3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de
+surcroît une année après l'obtention du titre professionnel requis.(117)
+4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement
+primaire – de l'Université de Genève (ci-après : l’université) ou d'une formation jugée équivalente par la Conférence suisse des directeurs de l'instruction publique. Les titulaires d'un
 
+baccalauréat obtenu dans une haute école d'un autre canton ne sont pas astreints à une formation complémentaire. (117)
+5 Le Conseil d'Etat fixe, dans un règlement, les critères d'admission à la formation initiale, en particulier les niveaux d'exigence à la maîtrise des langues, en référence au portfolio
+européen des langues et à la politique des langues fixée par l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (concordat HarmoS), du 14 juin 2007.(117)
+6 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience. (117)
 Art. 123 (98) Engagement (109)
 1 Le Conseil d’Etat engage les membres du corps enseignant. Pour les membres du corps enseignant non nommés ou non stabilisés, il peut déléguer cette compétence aux directions
 d’établissement scolaire agissant d’entente avec le service du personnel compétent du département.(109)
@@ -715,11 +720,11 @@ personnelles requises pour occuper le nouveau poste,
 5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande, en dérogation au délai de résiliation ordinaire de
 trois mois pour la fin d'un mois.
+
 Art. 130A(109) Procédure pour sanctions disciplinaires
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 2 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l'article 130, alinéa 1, lettre c.
-
 3 L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
@@ -751,24 +756,28 @@ accorder au fonctionnaire une pension qui est au maximum l’équivalent de cell
 Chapitre II Fonctionnaires de l’enseignement primaire
 Section 1(85) Exigences à l’engagement et formation
 Art. 133 (85)
-Art. 134 (85) Engagement
-Peuvent être engagées dans l’enseignement primaire, les personnes titulaires de la licence en sciences de l’éducation, mention « enseignement », de la faculté de psychologie et des
-sciences de l’éducation de l’université de Genève ou d’un autre titre jugé équivalent, notamment brevet genevois d’aptitude à l’enseignement primaire décerné jusqu’en 1995.
-Art. 134A(85) Stages dans l’enseignement primaire
-1 Les stages doivent répondre aux exigences de formation fixées par la section des sciences de l’éducation.
-2 L’enseignement primaire met à disposition de la faculté de psychologie et des sciences de l’éducation les places de stages prévues dans le cursus de la licence en sciences de
-l’éducation, mention « enseignement », afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de
-places de stages est fixé par le département pour 4 ans, après consultation de la section des sciences de l’éducation, en fonction de la capacité d’accueil et d’encadrement de
-l’enseignement primaire.
-3 Toute autre place de stage, pour autant qu’elle réponde aux exigences formulées à l’alinéa 1, peut être reconnue.
-4 Lorsque le nombre d’étudiants du 1 er cycle, désirant suivre le cursus de 2 e cycle mention « enseignement », dépasse le nombre de places de stages disponibles, la faculté choisit les
-candidats qui semblent les plus aptes à suivre la formation sur la base d’un dossier et d’entretiens et, cas échéant, d’évaluations complémentaires. Les candidats refusés à l’entrée au
-2 e cycle peuvent se représenter dans le cadre d’une procédure d’admission ultérieure.
+Art. 134 (117) Engagement
+1 Les candidats et candidates à un poste d'enseignant ou d'enseignante dans l'enseignement primaire doivent répondre aux exigences fixées dans le règlement concernant la
+reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire, adopté le 10 juin 1999 par la Conférence suisse des
+directeurs de l'instruction publique.
+2 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée adopté le 12 juin 2008 par la
+Conférence suisse des directeurs de l'instruction publique est exigé des enseignants et enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou
+handicapés.
+Art. 134A(117) Stages dans l'enseignement primaire
+1 Les stages doivent répondre aux exigences de formation fixées par l'université et le département.
+2 L'enseignement primaire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l'université et le département, les places de stages prévues
+dans le cursus de formation de l'enseignement primaire afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le
+nombre de places de stages est fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement primaire.
+3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants primaires dépasse le nombre de places de stages disponibles, l'université choisit les candidats
+qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se
+représenter dans le cadre d'une procédure d'admission ultérieure.
+Art. 134B(117) Procédure de reconnaissance et de validation d'acquis
+L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences
+professionnelles. Dans cette perspective, les stages linguistiques sont valorisés.
 
 Section 2 Corps enseignant
-Art. 135 (85)
-1 Le corps enseignant est constitué d’institutrices et d’instituteurs.
-2 En outre, l’enseignement de certaines disciplines peut être confié à des maîtresses et maîtres spécialisés.
+Art. 135 (117) Composition du corps enseignant
+Le Conseil d’Etat fixe la composition du corps enseignant primaire par voie réglementaire.
 Art. 135A(85) Pénurie
 Au cas où sévirait une pénurie d’institutrices et d’instituteurs, le Conseil d’Etat est autorisé à stabiliser dans leurs fonctions certaines catégories du personnel enseignant suppléant à des
 conditions et selon des modalités déterminées par un règlement.
@@ -788,6 +797,7 @@ e) un membre du corps enseignant primaire.
 Art. 140
 Le Conseil d’Etat a toujours le droit de permuter sans indemnité un fonctionnaire d’une commune dans une autre. Il en avise préalablement les communes intéressées.
 Art. 141 (108)
+
 Art. 142
 Les instituteurs ne peuvent, sans l’autorisation du Conseil d’Etat, remplir les fonctions de secrétaire de commune ni exercer une industrie ou un commerce quelconque.
 
@@ -796,7 +806,6 @@ Art. 143 (1)
 1 Le directeur de l’enseignement primaire a la direction générale des écoles enfantines, des écoles primaires ainsi que des classes et institutions spécialisées. (53)
 2 Il est assisté dans sa tâche par un secrétaire administratif, par un directeur des études chargé de la préparation des candidats, par l’inspectrice des écoles enfantines, par les
 inspecteurs et inspectrices des écoles primaires et par les inspecteurs et inspectrices des branches spéciales (gymnastique, dessin, chant, couture).
-
 Art. 144
 1 Dans chaque école, le département désigne un instituteur chargé d’assurer la bonne marche de l’école. (1)
 2 Dans les écoles enfantines ayant plusieurs classes, la maîtresse chargée de ces fonctions porte le titre de maîtresse principale.
@@ -804,34 +813,37 @@ Art. 144
 
 Chapitre III Fonctionnaires de l’enseignement secondaire
 Section 1(91) Titres et formations professionnelles
-Art. 153 (91) Exigences de titres et d’expérience professionnelle
-Enseignement général ou technique et enseignement spécial
+Art. 153 (117) Exigences de titres et d’expérience professionnelle
+Enseignement général et enseignement d'une discipline spéciale
 
-1 Les candidats et candidates à un poste de maître ou maîtresse secondaire d’enseignement général ou technique doivent avoir un grade universitaire attestant leur maîtrise des
-disciplines d’enseignement et un certificat d’aptitude à l’enseignement secondaire attestant de leurs compétences professionnelles, ou des titres équivalents.
-2 L’exigence du certificat d’aptitude à l’enseignement secondaire est également requise pour les candidats et candidates à un poste de maître ou maîtresse d’enseignement spécial
-(éducation physique, économie familiale, travaux manuels), titulaires d’un diplôme professionnel et du diplôme de culture générale.
+1 Les candidats et candidates à un poste d'enseignant ou d'enseignante d'enseignement général et d'éducation physique doivent être titulaires d'un master et du diplôme
+d'enseignement requis par :
+a) le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998, et
+b) le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la
+Conférence suisse des directeurs cantonaux de l'instruction publique.
+2 Les candidats et candidates à un poste d'enseignant ou d'enseignante qui enseignent une discipline spéciale (en particulier l'économie familiale, les travaux manuels) doivent être
+titulaires d'un diplôme professionnel, du diplôme de culture générale et du diplôme d'enseignement requis par le règlement mentionné à l’alinéa 1, lettre b.
+3 Le diplôme complémentaire reconnu selon le règlement concernant la reconnaissance des diplômes dans le domaine de la pédagogie spécialisée, adopté le 12 juin 2008 par la
+Conférence suisse des directeurs de l'instruction publique, est exigé des enseignants et des enseignantes chargés de l'enseignement aux élèves à besoins éducatifs particuliers ou
+handicapés.
 Enseignements professionnels
 
-3 Les candidats et les candidates à un poste de maître ou maîtresse secondaire d’enseignement professionnel doivent avoir un titre professionnel reconnu (ingénieur EPF, ingénieur
-HES, maîtrise fédérale ou un autre diplôme professionnel, selon les disciplines d’enseignement professionnel, ou un titre jugé équivalent) ainsi qu’une expérience professionnelle et des
-compétences pédagogiques certifiées.
-Art. 154 (91) Formation professionnelle initiale d’enseignant ou d’enseignante en emploi
-Enseignement général ou technique et enseignement spécial
-
-1 Les compétences professionnelles pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement général ou technique, ou d’enseignement
-spécial, sont acquises dans le cadre d’une formation professionnelle initiale en emploi. Elles doivent répondre aux exigences intercantonales concernant la reconnaissance de diplôme
-d’enseignement pour les écoles de maturité.
-2 L’institut de formation des maîtres et maîtresses de l’enseignement secondaire et les directions d’établissements scolaires secondaires ont la responsabilité conjointe de la
-certification de la formation professionnelle initiale.
-3 Les conditions d’octroi du certificat d’aptitude à l’enseignement secondaire sont fixées dans un règlement du Conseil d’Etat.
-Enseignements professionnels
-
-4 Les compétences pédagogiques d’un candidat ou d’une candidate à un poste de maître ou maîtresse d’enseignement professionnel, sont acquises dans le cadre d’une formation
-pédagogique en emploi. Elles doivent répondre aux exigences définies par la législation fédérale sur la formation professionnelle.
-5 L’institut de formation des maîtres et maîtresses de l’enseignement secondaire, les directions d’établissements scolaires secondaires d’enseignements professionnels ainsi que le
-centre de formation professionnelle santé-social, ont la responsabilité conjointe de la certification de la formation pédagogique.(102)
-6 Les conditions d’octroi du certificat de formation pédagogique sont fixées dans un règlement du Conseil d’Etat conforme aux prescriptions de la Confédération.
+4 Les candidats et les candidates à un poste d’enseignant ou d’enseignante d'enseignement professionnel doivent être titulaires d'un titre professionnel requis reconnu (ingénieur EPF,
+ingénieur HES, maîtrise fédérale ou autre diplôme professionnel, selon les disciplines d'enseignement professionnel, ou un autre titre jugé équivalent), d'une expérience professionnelle
+et d'un diplôme ou d'un certificat de formation pédagogique, méthodologique et didactique délivré par l'Institut fédéral des hautes études en formation professionnelle, conformément à la
+législation fédérale sur la formation professionnelle.
+Art. 154 (117) Stages en responsabilité dans l'enseignement secondaire
+et tertiaire ne relevant pas des hautes écoles
+1 Les stages en responsabilité rémunérés doivent répondre aux exigences de formation fixées par l'université et le département.
+2 L'enseignement secondaire obligatoire et postobligatoire met à disposition de l'université, dans le cadre de la Convention de partenariat conclue entre l’université et le département,
+des places de stages afin que la formation des étudiants permette une forte articulation entre connaissances théoriques et expériences pratiques. Le nombre de places de stages est
+fixé par le département, après consultation de l'université, en fonction de la capacité d'accueil et d'encadrement de l'enseignement secondaire obligatoire et postobligatoire.
+3 Lorsque le nombre d'étudiants désirant suivre le cursus de formation des enseignants secondaires dépasse le nombre de places de stages disponibles, l'université choisit les
+candidats qui semblent les plus aptes à suivre la formation sur la base d'un dossier et d'entretiens et, le cas échéant, d'évaluations complémentaires. Les candidats refusés peuvent se
+représenter dans le cadre d'une procédure d'admission ultérieure.
+Art. 154A(117) Procédure de reconnaissance et de validation d'acquis
+L'université applique, pour les formations qu'elle certifie et le cas échéant en partenariat avec d'autres hautes écoles, une procédure de validation d'acquis de formation et d'expériences
+professionnelles.
 Art. 155
 1 Lorsque le département envisage une nomination, il ouvre une inscription de 15 jours au moins.
 2 Une commission de 5 membres nommés par le département préavise sur les titres des candidats. Elle comprend entre autres le directeur et un représentant du corps enseignant
@@ -839,19 +851,9 @@ secondaire. Au centre de Lullier, la commission de préavis est constituée par 
 3 Le département peut, même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
 
 Section 2 Corps enseignant
-Art. 156 (33)
-Le corps enseignant est constitué :
-a) par des maîtres et maîtresses chargés d’une ou de plusieurs disciplines d’enseignement général ou technique, titulaires d’un grade universitaire et porteurs du certificat
-pédagogique complémentaire;
-b) par des maîtres chargés d’enseignements techniques spécialisés, titulaires d’un diplôme d’école d’ingénieurs et porteurs du certificat pédagogique complémentaire; (60)
-c) par des maîtres et maîtresses spéciaux pour la cuisine, la couture, les travaux manuels;
-d) par des maîtres et maîtresses de gymnastique porteurs du diplôme fédéral I de maître de gymnastique;
-e) par des maîtres et maîtresses de métier au bénéfice de la maîtrise fédérale;
-f) par des maîtres et maîtresses d’atelier au bénéfice de la maîtrise fédérale;
-g) par des chefs de cultures au bénéfice de la maîtrise fédérale; (57)
-h) par des maîtres de cultures pratiques au bénéfice de la maîtrise fédérale; (57)
-i) par les maîtres et maîtresses de formation professionnelle, titulaires d’un diplôme professionnel reconnu; (74)
-j) par les maîtres et maîtresses de formation clinique ou pratique, titulaires d’un diplôme professionnel reconnu. (74)
+Art. 156 (117) Composition du corps enseignant secondaire et tertiaire
+ne relevant pas des hautes écoles
+Le Conseil d’Etat fixe la composition du corps enseignant secondaire par voie réglementaire.
 [Art. 157, 157A, 158, 159, 160] (56)
 
 Section 3 Directions
@@ -876,6 +878,7 @@ Les candidats entrés aux études pédagogiques avant le 1 er septembre 1992 et 
 Art. 166 (112) Titres professionnels délivrés
 Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la formation professionnelle, du 19 avril 1978, et l'accord intercantonal sur la reconnaissance des diplômes de
 fins d'études, du 18 février 1993, jusqu'à l'entrée en vigueur dans les divers pôles des ordonnances fédérales sur la formation professionnelle prises en application de la loi fédérale sur
+
 la formation professionnelle, du 13 décembre 2002.
 
 RSG
@@ -1201,3 +1204,6 @@ a. : 11/4, 49A, 56/3 ( d. : 56/4 >> 56/3), chap. IV du titre III, chap. V du tit
 14.11.2008 01.01.2010
 a. : rectification selon 216A/3a, B 1 01 (4B, 4C)
 04.12.2009 01.01.2010
+117. n. : 122/5, 122/6, 134B, 154A;
+17.12.2009 16.02.2010
+n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
