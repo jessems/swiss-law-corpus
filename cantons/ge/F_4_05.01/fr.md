@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/174580/fr"
+version: "2010-02-16"
+source: "https://www.lexfind.ch/tolv/174581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -397,9 +397,13 @@ c) la récupération d’objets : de 100 F à 500 F;
 d) le levage et le treuillage : de 400 F à 2 000 F;
 e) la lutte contre les inondations qui ne découlent pas des forces de la nature (pompage de l'eau) : de
 200 F à 5 000 F;
-f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 F
-à 2 000 F;
+f) la prévention de la chute de matériaux non consécutive à un phénomène météorologique : de 100 F à
+2 000 F;
 g) le déclenchement erroné d’alarme automatique : de 500 F à 2 000 F.
+
+2 La facturation tient compte du matériel et du personnel engagés, ainsi que du temps consacré à
+l'intervention.
+3 La facturation est établie par la commune dont dépend le service de défense qui est intervenu.
 
 Chapitre VII(16) Directives techniques
 Art. 46(16)
@@ -430,20 +434,19 @@ Des consignes indiquant le comportement à suivre en cas de sinistre doivent êt
 permanence, à l’usage du personnel et de la clientèle. Elles doivent attirer l’attention (voir point 1.4.).
 Les consignes sont rédigées en français, sauf cas particuliers. Le texte est clair et concis.
 Le personnel est instruit sur leur application dès son entrée en fonction et régulièrement par la suite.
-L’office de la sécurité civile(14) peut demander qu’une information complémentaire ou particulière en matière
-de prévention et de sécurité incendie soit remise au personnel.
-
+Le service de la police du feu peut demander qu’une information complémentaire ou particulière en matière de
+prévention et de sécurité incendie soit remise au personnel.(17)
 1.3. Affichage, emplacements
 La consigne doit être protégée par une vitre ou du plexiglas et placée notamment :
 – près de chaque appareil téléphonique à l’usage des responsables et du personnel;
 – sur les tableaux d’affichage destinés au personnel;
 – dans les vestiaires du personnel;
-– à chaque emplacement fixé par l’office de la sécurité civile(14).
+– à chaque emplacement fixé par le service de la police du feu.(17)
 1.4. Exemple de consigne « en cas de sinistre »
 Le graphisme officiel est représenté aux points 1.10 à 1.14. Le fond est blanc, les flammes sont rouge orangé,
 le texte est noir et les logos en couleurs.
-Des consignes particulières peuvent être réalisées mais doivent toujours obtenir l'approbation de l’office de la
-sécurité civile(14) avant leur impression.
+Des consignes particulières peuvent être réalisées mais doivent toujours obtenir l'approbation du service de la
+police du feu avant leur impression.(17)
 1.5. Consigne pour hôtels, pensions, hôpitaux et assimilés
 1.6. Consigne « réception »
 Cette consigne est destinée aux collaborateurs qui occupent ce poste, en permanence ou non. Elle indique
@@ -467,10 +470,10 @@ Cette consigne se trouve dans chaque chambre, affichée en évidence. Elle indiq
 – où sont situés les moyens d’alarme et de lutte contre le feu (extincteurs, etc.);
 – par quel système l’évacuation est ordonnée et le comportement à suivre dans ce cas;
 – les chemins de fuite.
+
 Cette consigne doit rassurer le client en l’informant que la direction a pris toutes les mesures nécessaires pour
 assurer sa sécurité.
 1.9. Plans de situation
-
 Dans certains cas, dès qu’il y a un second cheminement de fuite, des plans schématiques doivent indiquer ou
 rappeler au personnel et aux clients ou aux visiteurs l’emplacement des moyens d’alarme et de lutte contre le
 feu, les cheminements de fuite, les sorties de secours et, dans la mesure du possible, les places de
@@ -582,8 +585,8 @@ Ces moyens peuvent être :
 – un message parlé, enregistré et diffusé par haut-parleurs;
 – des trompes, klaxons;
 − des gongs;
-– la recherche de personne (bip), fréquence alarme: critère « évacuation »;
-− les postes mobiles (technologie DECT), fréquence alarme : critère « évacuation »
+– la recherche de personne (bip), fréquence alarme : critère « évacuation »;
+− les postes mobiles (technologie DECT), fréquence alarme : critère « évacuation »;
 – des appareils téléphoniques.
 Ils sont appropriés au genre de l’établissement. Le message parlé, enregistré et diffusé par haut-parleurs est,
 en principe, utilisé pour s’adresser au public, à la clientèle et aux visiteurs. Selon les besoins, ils peuvent être
@@ -592,8 +595,8 @@ Dans les crèches, garderies, écoles enfantines et primaires, l’évacuation e
 ou locaux occupés); dans les autres bâtiments scolaires et assimilés (collèges, universités, etc.) par un
 message enregistré.
 Pour les aulas et les salles polyvalentes occupés par du public en dehors des horaires scolaires, un système
-combiné (gong et message) doit être installé. Ce type d’installation doit obtenir l’approbation préalable de
-l’office de la sécurité civile(14).
+combiné (gong et message) doit être installé. Ce type d’installation doit obtenir l’approbation préalable du
+service de la police du feu.(17)
 2.4. Message
 
 Le message est diffusé au moyen d’un circuit numérisé, par exemple sur supports « EPROM », « REPROM »,
@@ -617,7 +620,8 @@ de fin de leçon. Les notes sont diffusées par intermittence, avec une fréquen
 La durée de fonctionnement est de 3 minutes.
 2.7. Recherche de personne
 Ce type d’installation n’est admis que dans certains cas, tels que bâtiments hospitaliers et assimilés. Il doit
-obtenir l’approbation préalable de l’office de la sécurité civile(14).
+obtenir l’approbation préalable du service de la police du feu.(17)
+
 Seuls les bips ayant la possibilité d’afficher un code écrit sont acceptés.
 
 2.8. Postes mobiles (technologie DECT)
@@ -625,9 +629,8 @@ En fonction de l’établissement, le système doit permettre la transmission de
 minimum de 5 à 10 postes mobiles.
 Les alarmes acoustiques sur les postes mobiles doivent être identifiables distinctement des appels
 téléphoniques. Seuls les appareils ayant la possibilité d’afficher un code écrit sont acceptés.
-Dans tous les cas, ce système doit obtenir l’approbation de l’office de la sécurité civile(14) avant son
-installation.
-
+Dans tous les cas, ce système doit obtenir l’approbation du service de la police du feu avant son
+installation.(17)
 2.9 Appareils téléphoniques
 Ce type d’installation est principalement destiné aux chambres d’hôtels.
 La sonnerie et le message doivent fonctionner au minimum 45 secondes à chaque cycle d’appel. Après repose
@@ -650,7 +653,7 @@ les conditions techniques le permettent.
 Dans les établissements où le personnel ne peut remplir les conditions de l’effectif nécessaire à assurer la
 sécurité des personnes, l’évacuation est alors ordonnée automatiquement par l’installation de détection
 incendie.
-Les modalités d’application sont à définir avec l’office de la sécurité civile(14).
+Les modalités d’application sont à définir avec le service de la police du feu.(17)
 2.12. Généralités d’exécution concernant les installations d’alarme « évacuation »
 L’alimentation électrique par le secteur doit constituer un circuit distinct protégé par son propre coupe-circuit,
 signalé « installation d’évacuation » et connecté de manière fixe, sans prise.
@@ -673,9 +676,9 @@ suivants :
 − dans la cabine de l’aula (accessible en tout temps) ou de la salle polyvalente;
 − dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
 Un voyant lumineux doit confirmer la mise en fonction de l’installation.
-L’alarme est sans limite de temps, sauf cas particuliers réglés avec l’office de la sécurité civile(14). L’arrêt doit
+L’alarme est sans limite de temps, sauf cas particuliers réglés avec le service de la police du feu.(17) L’arrêt
 
-être manuel et indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et
+doit être manuel et indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et
 depuis un autre emplacement à définir.
 Les feux type « flash » ou clignotants verts destinés à signaler les sorties de secours, ainsi que ceux installés
 dans des locaux occupés par des personnes ne pouvant entendre l’alarme, doivent être asservis à la
@@ -998,8 +1001,8 @@ Contrôles alternatifs et périodiques :
 une fois 15 minutes, une fois 50 minutes;
 – les extincteurs et les postes incendie à voie axiale doivent être contrôlés périodiquement.
 En cas de défectuosité, ces installations sont immédiatement remises en état.
-Ces contrôles sont inscrits dans le carnet destiné à cet usage et tenu à disposition de l’office de la sécurité
-civile(14).
+Ces contrôles sont inscrits dans le carnet destiné à cet usage et tenu à disposition du service de la police du
+feu.(17)
 
 En aucun cas ces contrôles ne remplacent les contrats d’entretien obligatoires conclus auprès des fournisseurs
 agréés.
@@ -1048,11 +1051,14 @@ Les organisateurs de manifestations sont responsables de l’application de ces 
 Ils doivent exécuter les mesures demandées par les services officiels compétents.
 Les plans des aménagements extérieurs et intérieurs sont soumis aux services compétents pour approbation.
 6.3. Construction, aménagement, installation
-Compétence : département de justice, police et sécurité, sécurité civile.
+Compétence : office de la sécurité civile.(17)
+
 L’approbation des matériaux de construction, toiles de tente comprises, et la disposition des aménagements
 tels que parois, stands, mobilier, podiums, gradins, estrades et, par voie de conséquence, les couloirs de
 circulation, d’évacuation, les sorties de secours, etc., ainsi que les installations d’éclairage de secours, de
-dégagement et de signalisation sont du ressort de ce service.
+dégagement et de signalisation sont du ressort de cet office, sous réserve du dépôt d’une demande
+d’autorisation de construire.(17)
+
 Il en est de même pour les diverses installations de cuisson et de chauffage à gaz.
 
 6.4. Installation électrique
@@ -1061,22 +1067,26 @@ Toute installation électrique, même temporaire, doit être effectuée par un i
 concessionnaire qui l’annonce au service d’électricité des SIG.
 Ce dernier contrôle l’installation.
 6.5. Aménagement décoratif
-Compétence : sécurité civile.
-Le service susmentionné est compétent pour définir les matériaux et matières de décoration admissibles.
+
+Compétence : office de la sécurité civile.(17)
+
+L’office susmentionné est compétent pour définir les matériaux et matières de décoration admissibles.(17)
 L’emploi de matériaux facilement combustibles ou d’un comportement au feu dangereux est interdit.
 Les décorations, tentures, plafonds et couvertures notamment doivent être en matériaux difficilement
 combustibles ou ignifugés.
 Une attestation d’ignifugation récente peut être exigée.
 6.6. Accès feu
 Compétences :
-– sécurité civile;
+
+– office de la sécurité civile;(17)
 – police.
 Dans les manifestations importantes, des accès réservés à l’intervention des services du feu peuvent être
 exigés (directive N° 7).
 La largeur des portails est de 3 mètres et la hauteur de 4 mètres au minimum afin de permettre le passage
 des véhicules des services du feu.
 6.7. Lutte contre le feu
-Compétence : sécurité civile.
+
+Compétence : office de la sécurité civile.(17)
 Les moyens d’alarme sont toujours visibles, indiqués sur les plans et leur emplacement connu des
 responsables de la lutte incendie désignés ainsi que des exploitants. Le numéro d’appel des services de secours
 est indiqué visiblement à côté de chaque appareil téléphonique.
@@ -1094,7 +1104,8 @@ Les organisateurs font appel aux autorités susmentionnées pour obtenir une gar
 Dans tous les cas, les sapeurs-pompiers de garde ou en intervention ne sont pas responsables de l’évacuation
 du public.
 6.9. Evacuation
-Compétence : sécurité civile.
+
+Compétence : office de la sécurité civile.(17)
 Les organisateurs sont responsables de la préparation et de l’exécution de l’évacuation. Ils veillent à ce que les
 issues normales et de secours soient signalées visiblement, libres de tout encombrement intérieur et extérieur
 et ouvrables en tout temps, rapidement et sûrement, de l'intérieur vers l'extérieur.
@@ -1127,9 +1138,9 @@ incendie (AEAI).(7)
 Hormis les villas, toute construction au sens de l’article 96 susmentionné doit être facilement accessible aux
 engins du service du feu.
 7.3. Appartements et locaux traversants ou non traversants
+
 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du
 service du feu d’atteindre, par les façades, chaque cellule de la construction.
-
 7.4. Voies d’accès
 Les chaussées et aires d’accès doivent être construites en matériau dur et supporter une charge de
 18 tonnes. La largeur minimum est de 3 m et le dégagement en hauteur est de 4 m. L’axe de la chaussée
@@ -1144,9 +1155,9 @@ Les chaussées sont signalées par des panneaux rectangulaires, fond rouge, text
 INCENDIE » ou « ACCÈS FEU » en blanc.
 7.5. Stationnement
 Les chaussées qui n’ont pas d’autre destination que l’accès des engins du service du feu doivent être fermées
-par des potelets, chaînes ou autres dispositifs agréés par l’office de la sécurité civile(14) et pourvus d’une
-serrure ou d’un cadenas type « FEU » des Services industriels de Genève. Leur destination doit être
-visiblement signalée.
+par des potelets, chaînes ou autres dispositifs agréés par le service de la police du feu et pourvus d’une serrure
+ou d’un cadenas type « FEU » des Services industriels de Genève.(17) Leur destination doit être visiblement
+signalée.
 
 7.6. Bâtiments publics, établissements privés importants ou présentant des risques particuliers
 L’accès et l’ouverture des portails doivent permettre une entrée aisée aux engins du service du feu.
@@ -1182,10 +1193,10 @@ vigueur
 
 06.04.1995
 
-3. n.t. : 2.4-2.6 de la directive n°2 sur décision du DIER,
-2.12 de la directive n°2 sur décision du DIER,
-4.7 de la directive n°4 sur décision du DIER,
-8.4, 8.6 de la directive n°8 sur décision du DIER
+3. n.t. : 2.4-2.6, 2.12 de la directive N° 2,
+4.7 de la directive N° 4,
+8.4, 8.6 de la directive N° 8
+sur décision du DIER
 
 22.07.1996
 
@@ -1204,23 +1215,25 @@ n.t. : 23/1, 24/4
 
 23.01.1997
 
-6. n.t. : 1.14 de la directive n°1 sur décision du DIER,
-2.4, 2.5 de la directive n°2 sur décision du DIER,
-4.7, 4.10 de la directive n°4 sur décision du DIER
+6. n.t. : 1.14 de la directive N° 1,
+2.4, 2.5 de la directive N° 2,
+4.7, 4.10 de la directive N° 4
+sur décision du DIER
 
 02.05.1997
 
 02.05.1997
 
-7. n. : 1.1 phr. 3 de la directive n°1 sur décision du DIAE,
-2.1 phr. 6 de la directive n°2 sur décision du DIAE,
-3.1 phr. 5 de la directive n°3 sur décision du DIAE,
-4.1 phr. 4 de la directive n°4 sur décision du DIAE,
-5.1 phr. 3 de la directive n°5 sur décision du DIAE,
-6.1 phr. 4 de la directive n°6 sur décision du DIAE,
-7.1 phr. 11 de la directive n°7 sur décision du DIAE,
-8.1 phr. 4 de la directive n°8 sur décision du DIAE ;
-n.t. : 2.12 de la directive n°2 sur décision du DIAE
+7. n. : 1.1 phr. 3 de la directive N° 1,
+2.1 phr. 6 de la directive N° 2,
+3.1 phr. 5 de la directive N° 3
+4.1 phr. 4 de la directive N° 4,
+5.1 phr. 3 de la directive N° 5,
+6.1 phr. 4 de la directive N° 6,
+7.1 phr. 11 de la directive N° 7,
+8.1 phr. 4 de la directive N° 8;
+n.t. : 2.12 de la directive N° 2
+sur décision du DIAE
 
 13.07.1998
 
@@ -1232,14 +1245,14 @@ n.t. : 2.12 de la directive n°2 sur décision du DIAE
 
 10.09.1998
 
-9. n.t. : directives n°1-7; a. : directive n°8
+9. n.t. : directives N° 1-7; a. : directive N° 8
 sur décision du DJPS
 
 14.02.2003
 
 14.02.2003
 
-10. n.t. : rectification selon 7C/1, B 2 05 (directive n°6)
+10. n.t. : rectification selon 7C/1, B 2 05 (directive N° 6)
 
 30.05.2006
 
@@ -1257,7 +1270,7 @@ sur décision du DJPS
 
 15.03.2007
 
-13. n.t. : directive n°6 (art. 6.1.)
+13. n.t. : directive N° 6 (art. 6.1.)
 
 18.04.2007
 
@@ -1294,3 +1307,14 @@ Modifications :
 26.08.2009
 
 03.09.2009
+
+17. n.t. : 1.2, 1.3, 1.4 de la directive N° 1,
+2.3, 2.7, 2.8, 2.11, 2.12 de la directive N° 2,
+5.8 de la directive N° 5,
+6.3, 6.5, 6.6, 6.7, 6.9 de la directive N° 6,
+7.5 de la directive N° 7
+sur décision du DIM
+
+16.02.2010
+
+16.02.2010
