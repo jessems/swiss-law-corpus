@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2009-08-25"
-source: "https://www.lexfind.ch/tolv/175937/fr"
+version: "2010-02-16"
+source: "https://www.lexfind.ch/tolv/175938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -25,23 +25,17 @@ décrète ce qui suit :
 
 Titre I(2) Champ d’application
 Art. 1 (24) Champ d’application
-1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent
-de la loi sur l’instruction publique et de la loi sur l’université, ainsi que, en ce qui concerne les articles 2, 10 et 14 à 23, les fonctions qui relèvent de la loi concernant le personnel de la
-prison.(29)
+1 La présente loi concerne la rémunération des membres du personnel de l'Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent
+de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008. (31)
 2 Les fonctionnaires de police sont soumis à la présente loi, dans les limites de l'article 44 de la loi sur la police, du 26 octobre 1957.
-3 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
+3 Les fonctionnaires de la prison sont soumis à la présente loi, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (31)
+4 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis. (31)
 
 Titre II(2) Traitement
 Chapitre I Détermination
 Art. 2 (29) Echelle des traitements
 1 Les traitements annuels, 13 e salaire inclus, sont déterminés selon l'échelle suivante, état au 31 décembre 2007 :
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 4
 
@@ -51,6 +45,12 @@ Pos.
 
 7
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 564
 
 562
@@ -58,6 +58,9 @@ Pos.
 566
 
 591
+
+Pos.
+4 à 11
 
 1'493 1'490 1'498 1'565
 
@@ -170,6 +173,12 @@ Classe
 
 14
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 618
 
 633
@@ -184,16 +193,10 @@ Classe
 
 788
 
-1'636 1'676 1'751 1'830 1'912
-
-1'998
+1'636 1'676 1'751 1'830 1'912 1'998
 
 2'088
 
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
 Pos.
 4 à 11
 Position
@@ -290,12 +293,6 @@ Position
 82'241 85'494 89'330 93'354 97'552 101'934 106'523
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 15
 
@@ -311,6 +308,12 @@ Pos.
 
 21
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 824
 
 861
@@ -325,7 +328,8 @@ Pos.
 
 1'073
 
-2'182
+Pos.
+4 à 11
 
 2'280
 
@@ -338,6 +342,8 @@ Pos.
 2'719
 
 2'842
+
+2'182
 
 Position
 0
@@ -433,12 +439,6 @@ Position
 111'325 116'331 121'573 127'035 132'746 138'731 144'976
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 22
 
@@ -452,6 +452,12 @@ Pos.
 
 27
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 1'121
 
 1'171
@@ -464,7 +470,8 @@ Pos.
 
 1'397
 
-2'970
+Pos.
+4 à 11
 
 3'103
 
@@ -475,6 +482,8 @@ Pos.
 3'541
 
 3'701
+
+2'970
 
 Position
 0
@@ -570,12 +579,6 @@ Position
 151'496 158'303 165'433 172'878 180'658 188'791
 
 Classe
-Pos.
-1 à 3 et
-Augmentations 12 à 22
-annuelles
-Pos.
-4 à 11
 
 28
 
@@ -589,6 +592,12 @@ Pos.
 
 33
 
+Pos.
+Augmentations
+1 à 3 et
+annuelles
+12 à 22
+
 1'460
 
 1'525
@@ -601,7 +610,8 @@ Pos.
 
 1'819
 
-3'867
+Pos.
+4 à 11
 
 4'041
 
@@ -612,6 +622,8 @@ Pos.
 4'611
 
 4'819
+
+3'867
 
 Position
 0
@@ -1038,8 +1050,10 @@ des établissements hospitaliers
 01.01.2009
 
 25.06.2009
+17.12.2009
 
 25.08.2009
+16.02.2010
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1084,3 +1098,4 @@ a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 
 n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
 a. : 17/4, 19
 30. n.t. : 21
+31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
