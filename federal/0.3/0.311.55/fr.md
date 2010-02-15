@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convention pénale du 27 janvier 1999 sur la corruption"
 lang: "fr"
-version: "2008-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-fr-pdf-a.pdf"
+version: "2010-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entrée en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 1er mai 2008)
+(Etat le 16
+
+février 2010)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -795,13 +797,14 @@ adhérer.
 
 Répression de certains délits
 
-Champ d’application le 1er mai 20083
+Champ d’application le 16 février 20103
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie*
+Andorre*
 Arménie*
 Azerbaïdjan*
 Bélarus*
@@ -813,8 +816,9 @@ Croatie*
 Danemark*
 Estonie*
 Finlande*
+France*
 Géorgie*
-Grèce
+Grèce*
 Hongrie*
 Irlande*
 Islande*
@@ -837,8 +841,10 @@ Russie*
 Serbie*
 Slovaquie*
 Slovénie*
+Suède*
 
 19 juillet
+6 mai
 9 janvier
 11 février
 6 novembre
@@ -850,6 +856,7 @@ Slovénie*
 2 août
 6 décembre
 3 octobre
+25 avril
 10 janvier
 10 juillet
 22 novembre
@@ -874,6 +881,7 @@ Slovénie*
 18 décembre
 9 juin
 12 mai
+25 juin
 
 3
 
@@ -882,6 +890,7 @@ Slovénie*
 Entrée en vigueur
 
 2001
+2008
 2006
 2004
 2007
@@ -893,6 +902,7 @@ Entrée en vigueur
 2000
 2001
 2002
+2008
 2008
 2007
 2000
@@ -917,8 +927,10 @@ Entrée en vigueur
 2002 A
 2000
 2000
+2004
 
 1er juillet
+1er septembre
 1er mai
 1er juin
 1er mars
@@ -930,6 +942,7 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er février
+1er août
 1er mai
 1er novembre
 1er juillet
@@ -954,8 +967,10 @@ Entrée en vigueur
 1er avril
 1er juillet
 1er juillet
+1er octobre
 
 2002
+2008
 2006
 2004
 2008
@@ -967,6 +982,7 @@ Entrée en vigueur
 2002
 2002
 2003
+2008
 2008
 2007
 2002
@@ -991,6 +1007,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1004,13 +1021,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Suède*
 Suisse*
 Turquie
+Ukraine*
 
-25 juin
 31 mars
 29 mars
+27 novembre
 
 *
 
@@ -1019,17 +1036,17 @@ b
 
 Entrée en vigueur
 
-2004
 2006
 2004
+2009
 
-1er octobre
 1er juillet
 1er juillet
+1er mars
 
-2004
 2006
 2004
+2010
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au

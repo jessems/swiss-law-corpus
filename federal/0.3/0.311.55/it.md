@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Convenzione penale del 27 gennaio 1999 sulla corruzione"
 lang: "it"
-version: "2008-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-it-pdf-a.pdf"
+version: "2010-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 7 ottobre 20052
 Ratificata con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrata in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 1° maggio 2008)
+(Stato 16 febbraio 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -803,13 +803,14 @@ ad aderirvi.
 
 Repressione di taluni reati
 
-Campo di applicazione il 1° maggio 20084
+Campo di applicazione il 16 febbraio 20104
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania*
+Andorra*
 Armenia*
 Azerbaigian*
 Belarus*
@@ -822,6 +823,7 @@ Croazia*
 Danimarca*a
 Estonia*
 Finlandia*
+Francia*
 Georgia*
 Grecia*
 Irlanda*
@@ -848,6 +850,7 @@ Svezia*
 Svizzera*
 
 19 luglio
+6 maggio
 9 gennaio
 11 febbraio
 6 novembre
@@ -860,6 +863,7 @@ Svizzera*
 2 agosto
 6 dicembre
 3 ottobre
+25 aprile
 10 gennaio
 10 luglio
 3 ottobre
@@ -892,6 +896,7 @@ Svizzera*
 Entrata in vigore
 
 2001
+2008
 2006
 2004
 2007
@@ -904,6 +909,7 @@ Entrata in vigore
 2000
 2001
 2002
+2008
 2008
 2007
 2003
@@ -931,6 +937,7 @@ Entrata in vigore
 
 1° luglio
 2002
+1° settembre 2008
 1° maggio
 2006
 1° giugno
@@ -954,6 +961,8 @@ Entrata in vigore
 1° luglio
 2002
 1° febbraio 2003
+1° agosto
+2008
 1° maggio
 2008
 1° novembre 2007
@@ -1009,9 +1018,11 @@ Ratifica
 Adesione (A)
 
 Turchia
+Ucraina*
 Ungheria*
 
 29 marzo
+27 novembre
 22 novembre
 
 *
@@ -1022,12 +1033,15 @@ b
 Entrata in vigore
 
 2004
+2009
 2000
 
 1° luglio
+1° marzo
 1° luglio
 
 2004
+2010
 2002
 
 Riserve e dichiarazioni.

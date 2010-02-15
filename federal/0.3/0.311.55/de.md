@@ -4,8 +4,8 @@ sr: "0.311.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/367"
 title: "Strafrechtsübereinkommen vom 27. Januar 1999 über Korruption"
 lang: "de"
-version: "2008-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20080131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20080131-de-pdf-a.pdf"
+version: "2010-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/367/20100216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-367-20100216-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 1. Mai 2008)
+(Stand am 16. Februar 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -37,8 +37,8 @@ der Demokratie und der Menschenrechte darstellt, die Grundsätze verantwortungsb
 Stabilität der demokratischen Institutionen und die sittlichen Grundlagen der Gesellschaft gefährdet;
 in der Überzeugung, dass es für eine wirksame Bekämpfung der Korruption einer
 verstärkten, zügigen und sachgerechten internationalen Zusammenarbeit in Strafsachen bedarf;
-erfreut über jüngste Entwicklungen, die auf internationaler Ebene zu einem
-geschärften Bewusstsein und besserer Zusammenarbeit im Kampf gegen die Korruption beitragen, einschliesslich der Massnahmen der Vereinten Nationen, der Weltbank, des Internationalen Währungsfonds, der Welthandelsorganisation, der Organisation Amerikanischer Staaten, der OECD und der Europäischen Union;
+erfreut über jüngste Entwicklungen, die auf internationaler Ebene zu einem geschärften Bewusstsein und besserer Zusammenarbeit im Kampf gegen die Korruption beitragen, einschliesslich der Massnahmen der Vereinten Nationen, der Weltbank, des Internationalen Währungsfonds, der Welthandelsorganisation, der
+Organisation Amerikanischer Staaten, der OECD und der Europäischen Union;
 im Hinblick auf das Aktionsprogramm gegen Korruption, das im November 1996
 vom Ministerkomitee des Europarats auf die Empfehlungen der 19. Konferenz der
 europäischen Justizminister (La Valletta 1994) hin angenommen worden ist;
@@ -92,8 +92,7 @@ a.
 2
 
 wird der Ausdruck «Amtsträger» entsprechend der Bestimmung des Begriffs
-«Beamter», «Bediensteter im öffentlichen Dienst», «Bürgermeister»,
-«Minister» oder «Richter» im innerstaatlichen Recht des Staates, in dem die
+«Beamter», «Bediensteter im öffentlichen Dienst», «Bürgermeister», «Minister» oder «Richter» im innerstaatlichen Recht des Staates, in dem die
 
 Strafrechtsübereink. über Korruption
 
@@ -113,8 +112,7 @@ Begriffs «Amtsträger» nur insoweit anwenden, als sie mit seinem innerstaatlic
 
 d.
 
-bedeutet «juristische Person» jeden Rechtsträger, der auf Grund des
-anwendbaren innerstaatlichen Rechts diese Rechtsstellung innehat, mit Ausnahme von Staaten oder anderen Körperschaften des öffentlichen Rechts, die
+bedeutet «juristische Person» jeden Rechtsträger, der auf Grund des anwendbaren innerstaatlichen Rechts diese Rechtsstellung innehat, mit Ausnahme von Staaten oder anderen Körperschaften des öffentlichen Rechts, die
 staatliche Befugnisse ausüben, und der öffentlichrechtlichen internationalen
 Organisationen.
 
@@ -294,10 +292,9 @@ ist;
 
 c.
 
-wenn an der Straftat ein Amtsträger oder ein Mitglied einer inländischen
-öffentlichrechtlichen Versammlung der betreffenden Vertragspartei oder
-eine in den Artikeln 9–11 genannte Person, die zugleich Staatsangehörige
-dieser Vertragspartei ist, beteiligt ist.
+wenn an der Straftat ein Amtsträger oder ein Mitglied einer inländischen öffentlichrechtlichen Versammlung der betreffenden Vertragspartei oder eine
+in den Artikeln 9–11 genannte Person, die zugleich Staatsangehörige dieser
+Vertragspartei ist, beteiligt ist.
 
 2. Jede Vertragspartei kann bei der Unterzeichnung oder bei der Hinterlegung ihrer
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch eine an den
@@ -393,8 +390,7 @@ Amtsträger mit den für die Ermittlung und Verfolgung von Straftaten zuständig
 Behörden zusammenarbeiten:
 a.
 
-indem sie die betreffenden Behörden von sich aus unterrichten, wenn
-begründeter Anlass zu der Vermutung besteht, dass eine auf Grund der Artikel 2–14 umschriebene Straftat begangen wurde; oder
+indem sie die betreffenden Behörden von sich aus unterrichten, wenn begründeter Anlass zu der Vermutung besteht, dass eine auf Grund der Artikel 2–14 umschriebene Straftat begangen wurde; oder
 
 b.
 
@@ -787,13 +783,14 @@ diesem Übereinkommen eingeladenen Staat beglaubigte Abschriften.
 
 Strafrechtsübereink. über Korruption
 
-Geltungsbereich am 1. Mai 20086
+Geltungsbereich am 16. Februar 20106
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Albanien*
+Andorra*
 Armenien*
 Aserbaidschan*
 Belarus*
@@ -803,6 +800,7 @@ Bulgarien*
 Dänemark* a
 Estland*
 Finnland*
+Frankreich*
 Georgien*
 Griechenland*
 Irland*
@@ -829,9 +827,9 @@ Slowakei*
 Slowenien*
 Tschechische Republik*
 Türkei
-Ungarn*
 
 19. Juli
+6. Mai
 9. Januar
 11. Februar
 6. November
@@ -841,6 +839,7 @@ Ungarn*
 2. August
 6. Dezember
 3. Oktober
+25. April
 10. Januar
 10. Juli
 3. Oktober
@@ -867,13 +866,13 @@ Ungarn*
 12. Mai
 8. September
 29. März
-22. November
 
 6
 
 Inkrafttreten
 
 2001
+2008
 2006
 2004
 2007
@@ -883,6 +882,7 @@ Inkrafttreten
 2000
 2001
 2002
+2008
 2008
 2007
 2003
@@ -909,9 +909,9 @@ Inkrafttreten
 2000
 2000
 2004
-2000
 
 1. Juli
+1. September
 1. Mai
 1. Juni
 1. März
@@ -921,6 +921,7 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Februar
+1. August
 1. Mai
 1. November
 1. Februar
@@ -947,9 +948,9 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
-1. Juli
 
 2002
+2008
 2006
 2004
 2008
@@ -959,6 +960,7 @@ Inkrafttreten
 2002
 2002
 2003
+2008
 2008
 2007
 2004
@@ -985,10 +987,10 @@ Inkrafttreten
 2002
 2002
 2004
-2002
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+Diese Veröffentlichung ergänzt die früheren in AS 2006 2391 und 2008 657.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 17
 
@@ -1001,9 +1003,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Ukraine*
+Ungarn*
 Vereinigtes Königreich*
 Zypern*
 
+27. November
+22. November
 9. Dezember
 17. Januar
 
@@ -1014,18 +1020,24 @@ b
 
 Inkrafttreten
 
+2009
+2000
 2003
 2001
 
+1. März
+1. Juli
 1. April
 1. Juli
 
+2010
+2002
 2004
 2002
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
