@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convention européenne du 24 novembre 1983 relative au dédommagement des victimes d'infractions violentes"
 lang: "fr"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20070307-fr-pdf-a.pdf"
+version: "2010-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20100217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20100217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 20 juin 19911
 Instrument de ratification déposé par la Suisse le 7 septembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 7 mars 2007)
+(Etat le 17
+
+février 2010)
 
 Les Etats membres du Conseil de l’Europe,
 signataires de la présente Convention,
@@ -45,7 +47,7 @@ Art. 1
 Les Parties s’engagent à prendre les dispositions nécessaires pour donner effet aux
 principes énoncés au Titre I de la présente Convention.
 
-RO 1993 1152; FF 1990 II 909
+RO 1993 1152
 1
 RO 1993 1151
 
@@ -200,7 +202,8 @@ une notification au Secrétaire Général du Conseil de l’Europe.
 période de six mois après la date de réception de la notification par le Secrétaire
 Général.
 Art. 20
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil et à tout Etat ayant adhéré à la présente Convention:
 a.
 
 toute signature;
@@ -217,7 +220,8 @@ articles 15, 16 et 17;
 
 d.
 
-tout autre acte, notification ou communication ayant trait à la présente Convention.
+tout autre acte, notification ou communication ayant trait à la présente
+Convention.
 
 5
 
@@ -239,7 +243,7 @@ l’Europe et à tout Etat invité à adhérer à la présente Convention.
 
 Dédommagement des victimes d’infractions violentes
 
-Champ d'application le 7 mars 20073
+Champ d'application le 17 février 20103
 Etats parties
 
 Ratification
@@ -252,19 +256,22 @@ Azerbaïdjan
 Belgique
 Bosnie et Herzégovine
 Chypre*
+Croatie
 Danemark a
-Espagne
+Espagne*
 Estonie
 Finlande
 France*
+Liechtenstein
 Luxembourg
 Norvège
 Pays-Bas b
 Portugal
 République tchèque*
+Roumanie
 Royaume-Uni
 Ile de Man
-Roumanie
+Slovaquie*
 Suède
 Suisse
 
@@ -275,19 +282,22 @@ Suisse
 23 mars
 25 avril
 17 janvier
+4 juillet
 9 octobre
 31 octobre
 26 janvier
 15 novembre
 1er février
+17 décembre
 21 mai
 22 juin
 16 juillet
 13 août
 8 septembre
+15 février
 7 février
 1er juin
-15 février
+12 mars
 30 septembre
 7 septembre
 
@@ -302,24 +312,27 @@ Entrée en vigueur
 
 2004
 1996
-2006 A
+2006
 2000 A
 2004
 2005
 2001
+2008
 1987
 2001
 2006
 1990
 1990
+2008
 1985
 1992
 1984
 2001
 2000
+2006
 1990
 1995
-2006
+2009
 1988
 1992
 
@@ -332,20 +345,23 @@ Entrée en vigueur
 2000
 1er juillet
 2004
-2005
 1er août
+2005
 1er mai
 2001
+1er novembre 2008
 1er février
 1988
-2002
 1er février
+2002
 1er mai
 2006
 1er mars
 1991
 1er juin
 1990
+1er avril
+2009
 1er février
 1988
 1er octobre 1992
@@ -354,14 +370,16 @@ Entrée en vigueur
 1er décembre 2001
 1er janvier
 2001
-1990
-1er juin
-1er juin
-1995
 1er juin
 2006
-1989
+1er juin
+1990
+1er juin
+1995
+1er juillet
+2009
 1er janvier
+1989
 1er janvier
 1993
 
@@ -375,7 +393,7 @@ La convention ne s'applique pas aux Iles Féroé ni au Groenland.
 La convention ne s'applique qu'au Royaume en Europe.
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 7
 

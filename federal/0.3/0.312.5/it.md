@@ -4,8 +4,8 @@ sr: "0.312.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152"
 title: "Convenzione europea del 24 novembre 1983 relativa al risarcimento delle vittime di reati violenti"
 lang: "it"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20070307-it-pdf-a.pdf"
+version: "2010-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1152_1152_1152/20100217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1152_1152_1152-20100217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 giugno 19912
 Istrumento di ratificazione depositato dalla Svizzera il 7 settembre 1992
 Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 7 marzo 2007)
+(Stato 17 febbraio 2010)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari della presente Convenzione,
@@ -242,7 +242,7 @@ invitati ad aderire alla presente Convenzione.
 
 Risarcimento delle vittime di reati violenti
 
-Campo d'applicazione il 7 marzo 20074
+Campo di applicazione il 17 febbraio 20104
 Stati partecipanti
 
 Ratifica
@@ -255,11 +255,13 @@ Belgio
 Bosnia e Erzegovina
 Ceca, Repubblica*
 Cipro*
+Croazia
 Danimarcaa
 Estonia
 Finlandia
 Francia*
 Germania*
+Liechtenstein
 Lussemburgo
 Norvegia
 Paesi Bassib
@@ -267,7 +269,8 @@ Portogallo
 Regno Unito
 Isola di Man
 Romania
-Spagna
+Slovacchia*
+Spagna*
 Svezia
 Svizzera
 
@@ -278,11 +281,13 @@ Svizzera
 25 aprile
 8 settembre
 17 gennaio
+4 luglio
 9 ottobre
 26 gennaio
 15 novembre
 1° febbraio
 27 novembre
+17 dicembre
 21 maggio
 22 giugno
 16 luglio
@@ -290,24 +295,34 @@ Svizzera
 7 febbraio
 1° giugno
 15 febbraio
+12 marzo
 31 ottobre
 30 settembre
 7 settembre
 
+*
+
+a
+b
+
+4
+
 Entrata in vigore
 
 2004
-2006 A
+2006
 2000 A
 2004
 2005
 2000
 2001
+2008
 1987
 2006
 1990
 1990
 1996
+2008
 1985
 1992
 1984
@@ -315,72 +330,63 @@ Entrata in vigore
 1990
 1995
 2006
+2009
 2001
 1988
 1992
 
 1° marzo
-1° dicembre
-1° luglio
-1° luglio
-1° agosto
-1° gennaio
-1° maggio
-1° febbraio
-1° maggio
-1° marzo
-1° giugno
-1° marzo
-1° febbraio
-1° ottobre
-1° febbraio
-1° dicembre
-1° giugno
-1° giugno
-1° giugno
-1° febbraio
-1° gennaio
-1° gennaio
-
 2005
-2006
+1° dicembre 2006
+1° luglio
 2000
+1° luglio
 2004
+1° agosto
 2005
+1° gennaio 2001
+1° maggio
 2001
-2001
-1988
+1° novembre 2008
+1° febbraio 1988
+1° maggio
 2006
+1° marzo
 1991
+1° giugno
 1990
+1° marzo
 1997
-1988
+1° aprile
+2009
+1° febbraio 1988
+1° ottobre
 1992
-1988
-2001
+1° febbraio 1988
+1° dicembre 2001
+1° giugno
 1990
+1° giugno
 1995
+1° giugno
 2006
-2002
-1989
-1993
+1° luglio
+2009
+1° febbraio 2002
+1° gennaio 1989
+1° gennaio 1993
 
-La Conv. non s'applica alle Isole Faeröer né alla Groenlandia.
+Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni
+di tutti gli Stati partecipanti relative alle autorità competenti, conformemente all’art. 12).
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non s'applica alle Isole Feroe né alla Groenlandia.
 La Conv. s'applica al Regno in Europa.
-* Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di
-tutti gli Stati partecipanti relative alle autorità competenti, conformemente all’art. 12).
-Le riserve, dichiarazioni e autorità competenti non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-a
 
-b
-
-4
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 7
 
