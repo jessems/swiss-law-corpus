@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20090201-fr-pdf-a.pdf"
+version: "2010-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20100217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20100217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 1er février 2009)
+(Etat le 17 février 2010)
 
 Art. 1
 
@@ -52,7 +52,7 @@ Nouvelle teneur selon l’art. 1 ch. 2 de l’ac. du 26 oct. 2004 entre la Conf�
 et la Communauté européenne modifiant l’accord entre la Confédération suisse et la
 Communauté économique européenne du 22 juillet 1972 pour ce qui concerne les
 dispositions applicables aux produits agricoles transformés, approuvé par l’Ass. féd. le
-8 déc. 2004 et en vigueur depuis le 30 mars 2005 (RS 0.632.401.23).
+8 déc. 2004 et en vigueur depuis le 30 mars 2005 (RO 2005 1533; FF 2004 5593).
 2
 Art. 1 al. 1 de l’AF du 3 oct. 1972 (RO 1972 3165)
 3
@@ -731,11 +731,11 @@ ex.90
 Protocole n° 2
 
 Tableau III8
-Prix de référence intérieurs communautaires et suisses
+Prix de référence intérieurs UE et suisses
 Matière première agricole
 
 Blé tendre
-Blé dur
+Blé dura
 Seigle
 Orge
 Maïs
@@ -744,35 +744,38 @@ Lait entier en poudre
 Lait écrémé en poudre
 Beurre
 Sucre
-Œufsa
+Œufsb
 Pommes de terre fraîches
-Graisse végétaleb
+Graisse végétalec
 a
 b
+c
 
 8
-
-Prix de référence
-intérieur
-suisse
-
-Prix de référence
-intérieur
-communautaire
 
 Art. 4 (1)
 appliqué du côté
 suisse
-Différence de
-prix de référence
-Suisse/CE
 
 Art. 3 (3)
-appliqué du côté
-communautaire
+appliqué du
+côté UE
+
+Prix de référence
+intérieur
+suisse
+
+Prix de référence
+intérieur
+UE
+
 Différence de
 prix de référence
-Suisse/CE
+Suisse/UE
+
+Différence de
+prix de référence
+Suisse/UE
 
 fr. par 100 kg net
 
@@ -782,53 +785,53 @@ fr. par 100 kg net
 
 € par 100 kg net
 
-59.11
-52.93
-53.63
-27.21
-23.31
-111.26
-678.50
-555.19
-1005.04
+48.35
 –
-212.80
-42.00
-381.00
-
-25.74
-51.73
-21.70
-27.21
-23.31
-46.02
-386.70
-321.37
-397.76
+43.12
 –
-174.80
-23.80
-160.00
+–
+101.91
+630.22
+438.91
+1049.06
+–
+–
+42.70
+–
 
-33.35
+18.28
+–
+13.56
+–
+–
+38.54
+355.18
+291.45
+418.47
+–
+–
+19.69
+–
+
+30.05
 1.20
-31.95
-0.00
-0.00
-65.25
-291.80
-233.80
-607.30
+29.55
+–
+–
+63.35
+275.05
+147.45
+630.60
 –
 38.00
-18.20
-221.00
+23.00
+170.00
 
 0.00
 0.00
 0.00
-0.00
-0.00
+–
+–
 0.00
 0.00
 0.00
@@ -838,13 +841,14 @@ fr. par 100 kg net
 0.00
 0.00
 
-Prix dérivés de ceux des œufs des oiseaux liquides, hors coquilles, multipliés par le
-facteur 0,85.
-Prix pour les graisses végétales (destinées à la boulangerie et à l’industrie alimentaire)
-avec une teneur en graisse de 100 %.
+Différence de prix sur la base des coûts de stockage.
+Différence de prix sur la base du prélèvement à la frontière sur les importations relevant
+de la rubrique 0407.0010 du tarif douanier suisse.
+Différence de prix sur la base du prélèvement à la frontière sur les importations relevant
+de la rubrique 1512.1998 du tarif douanier suisse.
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2009 du Comité mixte
-du 14 janv. 2009, en vigueur depuis le 1er fév. 2009 (RO 2009 1709).
+Nouvelle teneur selon l’art. 1 de la D no 1/2010 du Comité mixte
+du 28 janv. 2010, en vigueur depuis le 17 fév. 2010 (RO 2010 4917).
 
 11
 
@@ -891,44 +895,49 @@ ex 2103.9000
 2106.9024
 2106.9029
 2106.9030
+2106.9040
+2106.9099
+ex 2202.9090
+2208.9010
+2208.9099
 
 10
 
 12
 
 Art. 4 (2)
-appliqué du côté
-communautaire
+appliqué du
+côté UE
 Montant de base
 
 fr. par 100 kg net
 
 € par 100 kg net
 
-28.00
+26.00
 1.00
-27.00
-0.00
-0.00
-55.00
-248.00
-199.00
-516.00
-0.00
+25.00
+–
+–
+54.00
+234.00
+125.00
+536.00
+–
 32.00
-15.00
-188.00
+20.00
+145.00
 
 0.00
 0.00
 0.00
+–
+–
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
+–
 0.00
 0.00
 0.00
@@ -940,16 +949,18 @@ N° du tarif douanier suisse10
 9
 
 Art. 3 (2)
-appliqué du côté
-suisse
+appliqué du
+côté suisse
 Montant de base
 
 Observations
 
 Autres que chutney de mangue liquide
 
-Mis à jour selon l’art. 1 des D n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 1/2009
-du Comité mixte du 14 janv. 2009, en vigueur depuis le 1er fév. 2009 (RO 2009 1709).
+Contenant des composants laitiers des no 0401 et 0402
+
+Mis à jour selon l’art. 1 des D n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et no 1/2010
+du Comité mixte du 28 janv. 2010, en vigueur depuis le 17 fév. 2010 (RO 2010 4917).
 RS 632.10 annexe
 
 0.632.401.2
@@ -957,18 +968,6 @@ RS 632.10 annexe
 Protocole n° 2
 
 d)
-
-N° du tarif douanier suisse
-
-Observations
-
-2106.9040
-2106.9099
-ex 2202.9090
-2208.9010
-2208.9099
-
-Contenant des composants laitiers des no 0401 et 0402
 
 A compter de l’application du présent Protocole, les droits de douane pour
 les produits énumérés dans le tableau ci-dessous sont réduits à zéro en trois
@@ -1209,30 +1208,9 @@ poudre
 
 6
 
-80
-
 15
 
-Graisse
-végétale
-
-80
-
-Pommes
-de terre
-fraîches
-
 15
-
-œufs
-
-80
-
-9
-
-9
-
-Sucre
 
 15
 
@@ -1244,6 +1222,27 @@ Lait
 Beurre
 écrémé en
 poudre
+
+9
+
+9
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+80
+
+80
+
+80
+
+Graisse
+végétale
 
 0.632.401.2
 
@@ -1322,34 +1321,13 @@ Lait
 entier en
 poudre
 
-25
-
-25
-
-10
-
 15
 
 15
 
 15
 
-Graisse
-végétale
-
-40
-
-Pommes
-de terre
-fraîches
-
 15
-
-œufs
-
-40
-
-Sucre
 
 15
 
@@ -1357,6 +1335,27 @@ Lait
 Beurre
 écrémé en
 poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+10
+
+25
+
+25
+
+40
+
+40
+
+Graisse
+végétale
 
 0.632.401.2
 
@@ -1438,36 +1437,11 @@ Lait
 entier en
 poudre
 
-85
+15
 
 15
 
-52
-
-65
-
-85
-
 15
-
-Graisse
-végétale
-
-85
-
-Pommes
-de terre
-fraîches
-
-15
-
-œufs
-
-10
-
-74
-
-Sucre
 
 15
 
@@ -1475,6 +1449,31 @@ Lait
 Beurre
 écrémé en
 poudre
+
+52
+
+65
+
+74
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+85
+
+85
+
+85
+
+10
+
+Graisse
+végétale
 
 0.632.401.2
 
@@ -1700,22 +1699,7 @@ Protocole no 2
 
 45
 
-20
-
-8
-
-Graisse
-végétale
-
 55
-
-Pommes
-de terre
-fraîches
-
-20
-
-œufs
 
 55
 
@@ -1736,6 +1720,21 @@ fraîches
 15
 
 Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+20
+
+8
+
+20
+
+Graisse
+végétale
 
 0.632.401.2
 
@@ -1774,28 +1773,7 @@ Maïs
 
 1806.3119
 
-15
-
-5
-
-10
-
-8
-
-Graisse
-végétale
-
 45
-
-Pommes
-de terre
-fraîches
-
-30
-
-œufs
-
-0.632.401.2
 
 45
 
@@ -1876,6 +1854,27 @@ douanier suisse
 
 Régime tarifaire selon les accords avec la CEE et la CECA
 
+œufs
+
+Pommes
+de terre
+fraîches
+
+15
+
+5
+
+10
+
+30
+
+8
+
+Graisse
+végétale
+
+0.632.401.2
+
 Blé
 dur
 
@@ -1912,55 +1911,32 @@ ex
 
 6
 
-8
-
-8
-
 6
+
+8
+
+8
+
+45
+
+45
+
+45
+
+45
+
+45
+
+45
 
 D’une teneur en poids de
 graisses excédant 2 %
 mais n’excédant pas 8 %
 
-12
-
-6
-
-45
-
-6
-
-12
-
-17
-
-Graisse
-végétale
-
-45
-
-Pommes
-de terre
-fraîches
-
-17
-
-œufs
-
-0.632.401.2
-
-45
-
-45
-
-45
-
-45
+8
 
 ex
 1806.9011
-
-8
 
 6
 
@@ -1969,18 +1945,18 @@ de graisses excédant
 8 % mais n’excédant
 pas 15 %
 
-8
-
-6
-
 ex
 1806.9011
+
+8
 
 55
 
 Sucre
 
 45
+
+6
 
 Lait
 Beurre
@@ -2020,6 +1996,29 @@ douanier suisse
 
 Protocole no 2
 
+œufs
+
+Pommes
+de terre
+fraîches
+
+6
+
+12
+
+17
+
+6
+
+12
+
+17
+
+Graisse
+végétale
+
+0.632.401.2
+
 Blé
 dur
 
@@ -2033,15 +2032,8 @@ Maïs
 
 1901.1022
 
+30
 35
-
-65
-
-55
-
-10
-
-40
 
 D’une teneur en poids
 de matières grasses
@@ -2052,11 +2044,7 @@ n’excédant pas 3 %
 ex
 1901.1013
 
-30
-
-4
-
-40
+1901.1021
 
 D’une teneur en poids
 de matières grasses
@@ -2064,12 +2052,28 @@ provenant du lait
 excédant 1 % mais
 n’excédant pas 1,5 %
 
-ex
-1901.1013
+65
 
-1901.1021
+55
+
+40
+
+40
+
+10
+
+4
 
 25
+
+18
+
+18
+
+10
+
+ex
+1901.1013
 
 40
 
@@ -2079,14 +2083,18 @@ provenant du lait
 excédant 6 % mais
 n’excédant pas 12 %
 
+18
+
+20
+
+20
+
+20
+
+20
+
 ex
 1901.1012
-
-18
-
-18
-
-10
 
 15
 
@@ -2099,21 +2107,9 @@ mais n’excédant pas 6 %
 ex
 1901.1012
 
-18
-
-20
-
-20
-
-20
-
-20
-
-20
-
 Sucre
 
-50
+20
 18
 
 Lait
@@ -2122,6 +2118,8 @@ Beurre
 poudre
 
 30
+
+50
 
 Lait
 entier en
@@ -2176,17 +2174,9 @@ Orge
 
 Maïs
 
-8
-
-10
-
 50
 55
 70
-52
-
-52
-
 52
 
 D’une teneur en poids de
@@ -2220,25 +2210,19 @@ ex
 
 23
 
-50
-
-6
+1901.2091
 
 50
 
 1901.2018
 
-1901.2091
-
-10
-
 50
 
-5
+52
 
-Lait
-entier en
-poudre
+52
+
+50
 
 1901.2012
 
@@ -2260,6 +2244,20 @@ Observations
 douanier suisse
 
 Protocole no 2
+
+10
+
+8
+
+6
+
+10
+
+5
+
+Lait
+entier en
+poudre
 
 10
 
@@ -2342,36 +2340,6 @@ Orge
 
 Maïs
 
-60
-60
-
-1901.9018
-
-1901.9019
-166
-
-60
-
-1901.9012
-
-24
-
-1901.9021
-
-60
-
-1901.9011
-
-5
-
-5
-
-5
-
-12
-
-55
-
 D’une teneur en poids
 de matières grasses
 provenant du lait
@@ -2381,11 +2349,30 @@ n’excédant pas 12 %
 ex
 1901.2093
 
+60
+60
+60
+60
+
+1901.9011
+
+1901.9012
+
+1901.9018
+
+1901.9019
+
+24
+
+1901.9021
+
 90
 
-6
-
 55
+
+1901.2099
+
+166
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 3 %
@@ -2393,10 +2380,7 @@ mais n’excédant pas 6 %
 
 ex
 1901.2093
-
-1901.2099
-
-3
+55
 
 55
 
@@ -2404,21 +2388,8 @@ D’une teneur en poids de
 matières grasses provenant du lait excédant 1 %
 mais n’excédant pas 3 %
 
-5
-
-Lait
-Beurre
-écrémé en
-poudre
-
 ex
 1901.2093
-
-Lait
-entier en
-poudre
-
-22
 
 Farine
 de blé
@@ -2438,6 +2409,31 @@ Observations
 douanier suisse
 
 Régime tarifaire selon les accords avec la CEE et la CECA
+
+Lait
+entier en
+poudre
+
+5
+
+5
+
+5
+
+5
+
+12
+
+6
+
+3
+
+22
+
+Lait
+Beurre
+écrémé en
+poudre
 
 20
 
@@ -2932,10 +2928,6 @@ Seigle
 
 28
 
-20
-
-3
-
 50
 
 ex
@@ -2946,42 +2938,13 @@ grasses provenant du lait
 excédant 1 % mais
 n’excédant pas 3 %
 
-25
-
-25
-
-25
-
 50
-
-10
-
-25
-
-25
-
-10
-
-Sucre
 
 1905.2030
 
 35
 
-8
-
 35
-
-Lait
-Beurre
-écrémé en
-poudre
-
-3
-
-Lait
-entier en
-poudre
 
 35
 
@@ -3043,6 +3006,39 @@ Observations
 douanier suisse
 
 Régime tarifaire selon les accords avec la CEE et la CECA
+
+Lait
+entier en
+poudre
+
+3
+
+10
+
+8
+
+3
+
+Lait
+Beurre
+écrémé en
+poudre
+
+20
+
+25
+
+25
+
+25
+
+25
+
+25
+
+10
+
+Sucre
 
 œufs
 
@@ -3131,50 +3127,50 @@ Kg de matières premières pour 100 kg net de produits finis
 Blé
 tendre
 
-20
+50
 
-20
+50
 
 50
 
 50
 
-20
-
-20
-
-20
-
 50
-
-20
-
-20
-
-Sucre
-
-50
-
-15
-
-50
-
-Lait
-Beurre
-écrémé en
-poudre
-
-6
-
-Lait
-entier en
-poudre
 
 50
 
 Farine
 de blé
 tendre
+
+Lait
+entier en
+poudre
+
+20
+
+15
+
+6
+
+Lait
+Beurre
+écrémé en
+poudre
+
+20
+
+20
+
+20
+
+20
+
+20
+
+20
+
+Sucre
 
 œufs
 
@@ -3770,11 +3766,9 @@ Lait
 entier en
 poudre
 
-7
+10
 
 11
-
-10
 
 20
 
@@ -3791,6 +3785,8 @@ poudre
 Sucre
 
 10
+
+7
 
 Lait
 Beurre
@@ -3823,6 +3819,10 @@ Maïs
 
 5
 
+19
+
+14
+
 35
 
 ex
@@ -3838,13 +3838,9 @@ ex
 
 1
 
-19
-
 10
 
 10
-
-14
 
 10
 
@@ -4010,15 +4006,21 @@ Farine
 de blé
 tendre
 
-6
+10
 
-12
+10
+
+10
+
+Lait
+entier en
+poudre
 
 20
 
-10
+12
 
-10
+6
 
 50
 
@@ -4029,12 +4031,6 @@ tendre
 Lait
 Beurre
 écrémé en
-poudre
-
-10
-
-Lait
-entier en
 poudre
 
 5
@@ -4135,52 +4131,23 @@ Farine
 de blé
 tendre
 
-6
+10
 
-30
+10
 
-30
-
-Graisse
-végétale
-
-25
-
-25
+Lait
+entier en
+poudre
 
 15
 
 15
 
-6
-
-32
-
-18
-
-70
-
-Pommes
-de terre
-fraîches
+20
 
 20
 
-30
-
-œufs
-
-50
-
 10
-
-10
-
-30
-
-Sucre
-
-20
 
 5
 
@@ -4189,11 +4156,40 @@ Beurre
 écrémé en
 poudre
 
-10
+25
 
-Lait
-entier en
-poudre
+25
+
+30
+
+30
+
+Sucre
+
+6
+
+6
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+32
+
+18
+
+70
+
+50
+
+30
+
+30
+
+Graisse
+végétale
 
 0.632.401.2
 
@@ -4202,12 +4198,6 @@ Seigle
 Orge
 
 Maïs
-
-40
-
-35
-
-10
 
 Autres que les colles de
 caséine
@@ -4235,6 +4225,8 @@ ex
 
 2106.9096
 
+40
+
 301
 
 301
@@ -4245,9 +4237,7 @@ ex
 
 5
 
-35
-
-Sucre
+10
 
 10
 
@@ -4255,6 +4245,12 @@ Lait
 Beurre
 écrémé en
 poudre
+
+35
+
+35
+
+Sucre
 
 35
 
