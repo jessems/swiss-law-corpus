@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocollo n. 2 del 22 luglio 1972 riguardante taluni prodotti agricoli trasformati"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20090201-it-pdf-a.pdf"
+version: "2010-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20100217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20100217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 3 ottobre 19722
 Ratificazione svizzera comunicata il 21 dicembre 1972
 Entrato in vigore per la Svizzera il 1° gennaio 1973
 
-(Stato 1° febbraio 2009)
+(Stato 17 febbraio 2010)
 
 Art. 1
 
@@ -52,7 +52,7 @@ Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 26 ott. 2004 tra la Confedera
 Comunità europea che modifica l’accordo del 22 lug. 1972 tra la Confederazione Svizzera e
 la Comunità economica europea per quanto concerne le disposizioni che si applicano ai
 prodotti agricoli trasformati, approvato dall’Ass. fed. l’8 dic. 2004, in vigore dal
-30 mar. 2005 (RS 0.632.401.23).
+30 mar. 2005 (RU 2005 1533; FF 2004 5273).
 2
 Art. 1 n. 1 del 1317 del 3 ott. 1972 (RU 1972 2945).
 3
@@ -197,8 +197,6 @@ Altri ortaggi e legumi, preparati o conservati ma non nell’aceto o acido aceti
 congelati, diversi dai prodotti della voce 2006:
 – Patate:
 – – sotto forma di farina, semolino o fiocchi
-Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
-congelati, diversi dai prodotti della voce 2006:
 
 .10
 ex .10
@@ -223,14 +221,13 @@ ex .90
 2004
 .10
 ex .10
-2005
 
 6
 
 4
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1163).
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE
+del 31 gen. 2006 (RU 2006 1163).
 
 0.632.401.2
 
@@ -240,10 +237,10 @@ Codice SA
 
 Denominazione dei prodotti
 
-.20
-ex .20
-2008
+2005
 
+Altri ortaggi e legumi preparati o conservati ma non nell’aceto o acido acetico, non
+congelati, diversi dai prodotti della voce 2006:
 – Patate:
 – – sotto forma di farina, semolino o fiocchi
 Frutta ed altre parti commestibili di piante, altrimenti preparate o conservate, con o
@@ -287,6 +284,10 @@ frutta o di ortaggi o legumi della voce 2009
 – altre:
 – – contenenti componenti del latte delle voci 0401 e 0402
 
+.20
+ex .20
+2008
+
 .11
 ex .11
 2101
@@ -313,28 +314,36 @@ ex .10
 .90
 ex.90
 2208
+
+Alcole etilico non denaturato con titolo alcolometrico volumico inferiore a 80 %
+vol; acquaviti, liquori e altre bevande contenenti alcole di distillazione:
+– altri:
+– – diversi dal succo d’uva concentrato con aggiunta di alcole
+
 .90
 ex.90
 3501
 
 .10
 .90
-ex .90
 
-Alcole etilico non denaturato con titolo alcolometrico volumico inferiore a 80 %
-vol; acquaviti, liquori e altre bevande contenenti alcole di distillazione:
-– altri:
-– – diversi dal succo d’uva concentrato con aggiunta di alcole
 Caseine, caseinati e altri derivati delle caseine, colle di caseine:
 – caseina
 – altra:
-– – altri, diversi dalle colle di caseine
 
 5
 
 0.632.401.2
 
+Codice SA
+
+ex .90
+
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Denominazione dei prodotti
+
+– – altri, diversi dalle colle di caseine
 
 Tabella II7
 Prodotti oggetto di libero scambio
@@ -381,11 +390,6 @@ Caffè, anche torrefatto o decaffeinizzato; bucce e pellicole di caffè; succeda
 caffè contenenti caffè in qualsiasi proporzione
 Tè, anche aromatizzato
 Mate
-Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
-refrigerate, congelate o secche, anche polverizzate; noccioli e mandorle di frutti e
-altri prodotti vegetali (comprese le radici di cicoria non torrefatte della varietà
-Cichorium intybus sativum) impiegati principalmente nell’alimentazione umana,
-non nominati né compresi altrove:
 
 0503
 0505
@@ -411,13 +415,12 @@ ex .90
 0901
 0902
 0903
-1212
-
 7
 
 6
 
-Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
+Aggiornata dall’art. 1 della Dec. n. 2/2006 del Comitato misto Svizzera–UE del 31 gen.
+2006
 (RU 2006 1163).
 
 0.632.401.2
@@ -428,9 +431,13 @@ Codice SA
 
 Denominazione dei prodotti
 
-ex .20
-1302
+1212
 
+Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
+refrigerate, congelate o secche, anche polverizzate; noccioli e mandorle di frutti e
+altri prodotti vegetali (comprese le radici di cicoria non torrefatte della varietà
+Cichorium intybus sativum) impiegati principalmente nell’alimentazione umana,
+non nominati né compresi altrove:
 – Alghe (per usi diversi dall’alimentazione animale)
 Succhi ed estratti vegetali; sostanze pectiche, pectinati e pectati; agar-agar ed altre
 mucillagini ed ispessenti derivati da vegetali, anche modificati
@@ -477,10 +484,9 @@ naturale; zuccheri e melassi caramellati:
 – altri, compreso lo zucchero invertito e gli altri zuccheri e sciroppi di zucchero,
 contenenti, in peso, allo stato secco, 50 % di fruttosio:
 – – Maltosio chimicamente puro (diverso da quello per l’alimentazione animale)
-Pasta di cacao, anche sgrassata
-Burro, grasso e olio di cacao
-Cacao in polvere, senza aggiunta di zuccheri o di altri dolcificanti
 
+ex .20
+1302
 1401
 1402
 1403
@@ -508,9 +514,6 @@ ex .00
 .50
 .90
 ex .90
-1803
-1804
-1805
 
 7
 
@@ -522,8 +525,14 @@ Codice SA
 
 Denominazione dei prodotti
 
+1803
+1804
+1805
 1903
 
+Pasta di cacao, anche sgrassata
+Burro, grasso e olio di cacao
+Cacao in polvere, senza aggiunta di zuccheri o di altri dolcificanti
 Tapioca e suoi succedanei preparati a partire da fecole, in forma di fiocchi, grumi,
 granelli perlacei, scarti di setacciature o forme simili
 Ortaggi e legumi, frutta e altre parti commestibili di piante, preparati o conservati
@@ -572,10 +581,6 @@ latte inferiore all’1,5 %, di proteine del latte inferiore al 2,5 %, di zucche
 o di amido inferiore al 5 %
 – Cicoria torrefatta ed altri succedanei torrefatti del caffè e loro estratti, essenze
 e concentrati
-Lieviti (vivi o morti): altri microorganismi monocellulari morti (esclusi i vaccini
-della voce 3002); lieviti in polvere, preparati:
-– Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
-animale)
 
 2001
 .90
@@ -605,8 +610,6 @@ ex .12
 ex .20
 
 .30
-2102
-ex .10
 
 8
 
@@ -616,36 +619,14 @@ Prot. n. 2
 
 Codice SA
 
-ex .20
-.30
-2103
-.10
-.30
-ex .30
-.90
-ex .90
-2106
-.10
-ex .10
-2201
-2202
-.10
-.90
-ex.90
-2203
-2205
-2207
-2208
-.20
-.30
-.40
-.50
-.60
-.70
-2209
-
 Denominazione dei prodotti
 
+2102
+
+Lieviti (vivi o morti): altri microorganismi monocellulari morti (esclusi i vaccini
+della voce 3002); lieviti in polvere, preparati:
+– Lieviti vivi (diversi dai lieviti di panificazione e da quelli per l’alimentazione
+animale)
 – Lieviti morti; altri microrganismi monocellulari morti, per uso diverso
 dall’alimentazione animale
 – Lieviti in polvere preparati
@@ -685,6 +666,35 @@ vol: acquaviti, liquori ed altre bevande contenenti alcole di distillazione:
 – Liquori
 Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 
+ex .10
+ex .20
+.30
+2103
+.10
+.30
+ex .30
+.90
+ex .90
+2106
+.10
+ex .10
+2201
+2202
+.10
+.90
+ex.90
+2203
+2205
+2207
+2208
+.20
+.30
+.40
+.50
+.60
+.70
+2209
+
 9
 
 0.632.401.2
@@ -692,32 +702,13 @@ Aceti commestibili e loro succedanei commestibili ottenuti dall’acido acetico
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
 Tabella III8
-Prezzi di riferimento interni della CE e della Svizzera
+Prezzi di riferimento interni della UE e della Svizzera
 Materia prima agricola
-
-Art. 4 (1)
-applicato in
-Svizzera
-Differenza prezzo
-di riferimento
-Svizzera/CE
-
-Art. 3 (3)
-applicato
-nella CE
-Differenza prezzo
-di riferimento
-Svizzera/CE
-
-fr. per 100 kg netti fr. per 100 kg netti fr. per 100 kg netti
-
-€ per 100 kg netti
-
 Prezzo di riferimento interno
 della Svizzera
 
 Frumento tenero
-Frumento duro
+Frumento duroa
 Segale
 Orzo
 Granoturco
@@ -726,78 +717,112 @@ Latte intero in polvere
 Latte scremato in polvere
 Burro
 Zucchero bianco
-Uovaa
+Uovab
 Patate fresche
-Grassi vegetalib
+Grassi vegetalic
 a
 b
+c
 
 8
 
 10
 
-59.11
-52.93
-53.63
-27.21
-23.31
-111.26
-678.50
-555.19
-1005.04
-212.80
-42.00
-381.00
-
 Prezzo di riferimento interno
-della CE
+della UE
 
-25.74
-51.73
-21.70
-27.21
-23.31
-46.02
-386.70
-321.37
-397.76
-174.80
-23.80
-160.00
+Art. 4 (1)
+applicato in
+Svizzera
+Differenza
+prezzo di
+riferimento
+Svizzera/UE
 
-33.35
+Art. 3 (3)
+applicato
+nella UE
+Differenza
+prezzo di
+riferimento
+Svizzera/UE
+
+fr. per 100 kg
+netti
+
+fr. per 100 kg
+netti
+
+fr. per 100 kg
+netti
+
+€ per 100 kg
+netti
+
+48.35
+–
+43.12
+–
+–
+101.91
+630.22
+438.91
+1049.06
+–
+–
+42.70
+–
+
+18.28
+–
+13.56
+–
+–
+38.54
+355.18
+291.45
+418.47
+–
+–
+19.69
+–
+
+30.05
 1.20
-31.95
-0.00
-0.00
-65.25
-291.80
-233.80
-607.30
+29.55
+–
+–
+63.35
+275.05
+147.45
+630.60
+–
 38.00
-18.20
-221.00
+23.00
+170.00
 
 0.00
 0.00
 0.00
+–
+–
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
+–
 0.00
 0.00
 0.00
 
-Derivato dai prezzi delle uova di volatili liquide, senza guscio, moltiplicati per il
-coefficiente 0,85.
-Prezzi dei grassi vegetali (destinati all’industria alimentare e dei prodotti da forno)
-aventi un tenore di materie grasse pari al 100 %.
+Differenza di prezzo sulla base dei diritti di magazzinaggio.
+Differenza di prezzo risultante dall’imposizione doganale delle importazioni relative alla
+voce tariffaria svizzera 0407.0010.
+Differenza di prezzo risultante dall’imposizione doganale delle importazioni relative alla
+voce tariffaria svizzera 1512.1998.
 
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2009 del Comitato misto del 14 gen. 2009, in
-vigore per la Svizzera dal 1° feb. 2009 (RU 2009 1709).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del Comitato misto Svizzera–UE
+del 28 gen. 2010, in vigore per la Svizzera dal 17 feb. 2010 (RU 2010 4917).
 
 0.632.401.2
 
@@ -816,6 +841,11 @@ b)
 Importi di base per le materie prime di origine agricola presi in considerazione
 per il calcolo degli elementi agricoli:
 Materia prima agricola
+
+Art. 3 (2)
+applicato in
+Svizzera
+Importo di base
 
 Frumento tenero
 Frumento duro
@@ -848,41 +878,35 @@ ex 2103.9000
 
 10
 
-Art. 4 (2)
-applicato
-nella CE
-Importo di base
-
 fr. per 100 kg
 netti
 
-€ per 100 kg
-netti
+€ per 100 kg netti
 
-28.00
+26.00
 1.00
-27.00
-0.00
-0.00
-55.00
-248.00
-199.00
-516.00
-0.00
+25.00
+–
+–
+54.00
+234.00
+125.00
+536.00
+–
 32.00
-15.00
-188.00
+20.00
+145.00
 
 0.00
 0.00
 0.00
+–
+–
 0.00
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
+–
 0.00
 0.00
 0.00
@@ -892,18 +916,18 @@ Voce tariffaria svizzera10
 
 9
 
-Art. 3 (2)
-applicato in
-Svizzera
+Art. 4 (2)
+applicato
+nella UE
 Importo di base
 
 Osservazioni
 
 Diverse dal «chutney» di mango liquido
 
-Aggiornata dall’art. 1 delle Dec. n. 2/2006 del Comitato misto del 31 gen. 2006
-(RU 2006 1163), e n. 1/2009 del 14 gen. 2009, in vigore per la Svizzera dal 1° feb. 2009
-(RU 2009 1709).
+Aggiornata dagli art. 1 delle Decc. n. 2/2006 del 31 gen. 2006 (RU 2006 1163), n. 1/2009
+del 14 gen. 2009 (RU 2009 1709) e n. 1/2010 del Comitato misto Svizzera–UE del
+28 gen. 2010, in vigore per la Svizzera dal 17 feb. 2010 (RU 2010 4917).
 RS 632.10, All.
 
 11
@@ -1761,25 +1785,11 @@ vegetale
 
 0.632.401.2
 
-Avente tenore, in peso,
-di materie grasse
-superiore al 15 %
+Orzo
 
-Avente tenore, in peso,
-di materie grasse
-superiore all’8 % e
-uguale o inferiore al 15 %
-
-Avente tenore, in peso,
-di materie grasse
-superiore al 2 % e uguale
-o inferiore all’8 %
-
-ex
-1806.9011
-
-ex
-1806.9011
+Granturco Farina di
+frumento
+tenero
 
 Avente tenore, in peso,
 di materie grasse
@@ -1800,20 +1810,76 @@ ex
 
 1806.9019
 
-Orzo
+Avente tenore, in peso,
+di materie grasse
+superiore al 2 % e uguale
+o inferiore all’8 %
+6
 
-Granturco Farina di
-frumento
-tenero
+6
+
+8
+
+8
+
+45
+
+45
+
+45
+
+45
+
+45
+
+ex
+1806.9011
+
+8
+
+Avente tenore, in peso,
+di materie grasse
+superiore all’8 % e
+uguale o inferiore al 15 %
+
+ex
+1806.9011
+6
+
+45
+
+8
+
+55
+
+Zucchero
+
+Avente tenore, in peso,
+di materie grasse
+superiore al 15 %
+6
+
+Latte
+Burro
+scremato
+in polvere
+
+ex
+1806.9011
+
+9
+
+Latte
+intero in
+polvere
+
+55
 
 Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
 duro
-
-ex
-1806.9011
 
 1806.3290
 
@@ -1824,34 +1890,14 @@ svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-6
+Uova
 
-8
-
-8
-
-8
-
-6
-
-6
-
-8
-
-Latte
-Burro
-scremato
-in polvere
-
-6
-
-9
-
-Latte
-intero in
-polvere
+Patate
+fresche
 
 12
+
+17
 
 6
 
@@ -1861,31 +1907,6 @@ polvere
 
 Grasso
 vegetale
-
-45
-
-Patate
-fresche
-
-17
-
-Uova
-
-45
-
-45
-
-45
-
-45
-
-45
-
-55
-
-55
-
-Zucchero
 
 0.632.401.2
 
@@ -1920,14 +1941,16 @@ di materie grasse provenienti dal latte superiore
 al 6 % e uguale o
 inferiore al 12 %
 
+20
+
+20
+
+20
+
 ex
 1901.1012
 
-20
-
-20
-
-20
+15
 
 40
 
@@ -1939,15 +1962,11 @@ inferiore al 6 %
 ex
 1901.1012
 
-15
-
-20
-
 45
 
 Zucchero
 
-30
+20
 18
 
 Latte
@@ -1955,7 +1974,7 @@ Burro
 scremato
 in polvere
 
-1901.1011
+30
 
 50
 
@@ -1963,16 +1982,18 @@ Latte
 intero in
 polvere
 
+1901.1011
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Orzo
+
 55
 
 Avente tenore, in peso,
 di materie grasse
 superiore al 2 % e uguale
 o inferiore all’8 %
-
-Orzo
-
-Kg di materia prima per 100 kg netti di prodotto finito
 
 Frumento Frumento Segala
 tenero
@@ -2840,12 +2861,6 @@ vegetale
 
 0.632.401.2
 
-28
-
-6
-
-20
-
 Avente tenore, in peso,
 di materie grasse provenienti dal latte superiore
 al 3 % e uguale o
@@ -2854,11 +2869,7 @@ inferiore al 6 %
 ex
 1905.3110
 
-50
-
-20
-
-3
+28
 
 50
 
@@ -2870,30 +2881,9 @@ inferiore al 3 %
 ex
 1905.3110
 
-25
-
-25
-
-25
-
-Zucchero
-
-25
-
-10
-
-8
-
-Latte
-Burro
-scremato
-in polvere
-
 50
 
-Latte
-intero in
-polvere
+50
 
 1905.2030
 
@@ -2936,6 +2926,37 @@ Voce tariffaria Osservazioni
 svizzera
 
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
+
+Latte
+intero in
+polvere
+
+6
+
+3
+
+10
+
+8
+
+Latte
+Burro
+scremato
+in polvere
+
+20
+
+20
+
+25
+
+25
+
+25
+
+25
+
+Zucchero
 
 Uova
 
@@ -3352,25 +3373,6 @@ vegetale
 
 0.632.401.2
 
-Orzo
-
-Granturco Farina di
-frumento
-tenero
-
-2
-
-Grasso
-vegetale
-
-32
-
-10
-
-35
-
-10
-
 Avente tenore, in peso,
 di materie grasse provenienti dal latte uguale o
 superiore all’1,5 %, di
@@ -3378,28 +3380,11 @@ proteine del latte uguale o
 superiore al 2,5 %, di
 zucchero o di amido
 uguale o superiore al 5 %
-
-410
-
-570
-
-Patate
-fresche
 
 ex
 2101.1290
 
-45
-
-8
-
-Uova
-
-15
-
-20
-
-Zucchero
+32
 
 Avente tenore, in peso,
 di materie grasse provenienti dal latte uguale o
@@ -3409,31 +3394,8 @@ superiore al 2,5 %, di
 zucchero o di amido
 uguale o superiore al 5 %
 
-5
-
-Latte
-Burro
-scremato
-in polvere
-
 ex
 2101.1210
-
-2
-
-Latte
-intero in
-polvere
-
-25
-
-Kg di materia prima per 100 kg netti di prodotto finito
-
-Frumento Frumento Segala
-tenero
-duro
-
-0.632.401.2
 
 2008.1110
 
@@ -3444,18 +3406,66 @@ duro
 Voce tariffaria Osservazioni
 svizzera
 
+Orzo
+
+Granturco Farina di
+frumento
+tenero
+
+Kg di materia prima per 100 kg netti di prodotto finito
+
+Frumento Frumento Segala
+tenero
+duro
+
 Ordinamento tariffale secondo gli accordi con la CEE e la CECA
 
-Avente tenore, in peso,
-di materie grasse provenienti dal latte uguale o
-superiore all’1,5 %, di
-proteine del latte uguale o
-superiore al 2,5 %, di
-zucchero o di amido
-uguale o superiore al 5 %
+10
 
-ex
-2101.2090
+20
+
+2
+
+Latte
+intero in
+polvere
+
+5
+
+Latte
+Burro
+scremato
+in polvere
+
+35
+
+45
+
+Zucchero
+
+8
+
+Uova
+
+410
+
+570
+
+Patate
+fresche
+
+10
+
+15
+
+25
+
+2
+
+Grasso
+vegetale
+
+0.632.401.2
 
 33
 
@@ -3482,7 +3492,26 @@ superiore al 2,5 %, di
 zucchero o di amido
 uguale o superiore al 5 %
 
+ex
+2101.2090
+
 2104.2000
+
+Avente tenore, in peso,
+di materie grasse provenienti dal latte uguale o
+superiore all’1,5 %, di
+proteine del latte uguale o
+superiore al 2,5 %, di
+zucchero o di amido
+uguale o superiore al 5 %
+
+ex
+2101.2010
+
+Voce tariffaria Osservazioni
+svizzera
+
+Prot. n. 2
 
 Orzo
 
@@ -3497,14 +3526,6 @@ Kg di materia prima per 100 kg netti di prodotto finito
 Frumento Frumento Segala
 tenero
 duro
-
-ex
-2101.2010
-
-Voce tariffaria Osservazioni
-svizzera
-
-Prot. n. 2
 
 10
 
@@ -3987,19 +4008,9 @@ ex
 
 5
 
-35
-
-35
-
 10
 
 10
-
-25
-
-25
-
-Zucchero
 
 15
 
@@ -4011,6 +4022,16 @@ Latte
 Burro
 scremato
 in polvere
+
+35
+
+35
+
+25
+
+25
+
+Zucchero
 
 35
 
