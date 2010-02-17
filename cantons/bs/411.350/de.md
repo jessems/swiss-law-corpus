@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Ordnung für die Schulleitungen der Volksschule"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/20516/de"
+version: "2010-02-18"
+source: "https://www.lexfind.ch/tolv/20517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ SG 410.100.
 § 4 Abs. 2 geändert durch ERB vom 25. 5. 2009 (wirksam seit 10. 8. 2009).
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 411.350
 
@@ -138,7 +138,7 @@ f) das zur Verfügung gestellte Budget für den Sachaufwand für Unterricht, Sch
 Die Schulleitung ist gegenüber der Volksschulleitung bzw. der zuständigen Stelle der Gemeinden für die Einhaltung der Budgets verantwortlich.
 
 3
-1. 1. 2010 83
+1. 5. 2010 84
 
 411.350
 
@@ -146,7 +146,7 @@ Behörden/Personal
 
 IV. Zuständigkeiten im Personalbereich
 Zuständigkeiten im Personalbereich
-§ 11. Die Schulleitung hat für die Lehrpersonen (einschliesslich der
+§ 11.5) Die Schulleitung hat für die Lehrpersonen (einschliesslich der
 Heilpädagoginnen und Heilpädagogen), die Mitarbeitenden des Schulsekretariats und die Leitungsperson des Tagesstrukturbetriebs die Personalverantwortung und ist für die Personalentwicklung zuständig. Sie
 kann dabei die Unterstützung der Volksschulleitung in Anspruch nehmen.
 2
@@ -166,27 +166,32 @@ erfüllen.
 d) Sie bestimmt die Verantwortlichen für die Pensenlegung, die Materialverwaltung, das Mentorat und die Schulbibliothek sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere besondere Aufgabenträgerinnen und -träger.
 e) Sie führt die Mitarbeitendengespräche und besucht in regelmässigen Abständen den Unterricht der Lehrpersonen (§§ 12–14).
 f) Sie führt die Personalakte.
-g) Sie bewilligt Urlaub; bei Lehrpersonen ist die Bewilligung der
-Volksschulleitung zur Kenntnis zu geben.
-h) Sie ist bei ungenügenden Leistungen oder einfachen Verletzungen
+g) Sie kann Weiterbildungen für obligatorisch erklären.
+h) Sie bewilligt Urlaub; bei Lehrpersonen, deren Urlaub ein Semester oder länger dauert, ist die Bewilligung der Volksschulleitung
+zur Kenntnis zu geben.
+i) Sie ist bei ungenügenden Leistungen oder einfachen Verletzungen
 von vertraglichen oder gesetzlichen Pflichten für die Ansetzung
 einer Bewährungsfrist zuständig (für Lehrpersonen vgl. § 15).
-i) Sie ist für personalrechtliche Massnahmen (§§ 24 und 25 Personalgesetz) und die Beendigung des Arbeitsverhältnisses (§§ 27 ff. Personalgesetz) zuständig. Personalrechtliche Massnahmen und die
-Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32, 33
-und 34 Personalgesetz bedürfen der Genehmigung durch die
-Volksschulleitung.
-j) Sie behandelt Aufsichtsbeschwerden gegen Lehrpersonen und andere Mitarbeitende der Schule.
-k) Sie kontrolliert die Einhaltung der Vorschriften für Nebenbeschäftigungen.
-l) Sie schlägt dem Erziehungsdepartement die Anstellung der Schulhauswartinnen und Schulhauswarte vor.
+j) Sie ist für personalrechtliche Massnahmen (§§ 24 und 25 Personalgesetz) und die Beendigung des Arbeitsverhältnisses (§§ 27 ff. Personalgesetz) zuständig. Personalrechtliche Massnahmen und die
+Beendigung des Arbeitsverhältnisses gemäss §§ 30 Abs. 2, 32 und
+33 Personalgesetz bedürfen der Genehmigung durch die Volksschulleitung.
+
+5)
 
 4
+
+§ 11: Abs. 3 lit. g eingefügt durch ERB vom 21. 12. 2009 (wirksam seit 18. 2.
+2010); dadurch wurden die bisherigen lit. g, h, i, j, k und l zu lit. h, i, j, k, l und m;
+Abs. 3 lit. h und j geändert durch denselben ERB.
 
 Schulleitungen der Volksschule. V
 
 411.350
 
+k) Sie behandelt Aufsichtsbeschwerden gegen Lehrpersonen und andere Mitarbeitende der Schule.
+l) Sie kontrolliert die Einhaltung der Vorschriften für Nebenbeschäftigungen.
+m) Sie schlägt dem Erziehungsdepartement die Anstellung der Schulhauswartinnen und Schulhauswarte vor.
 4
-
 Für schulbetriebliche und pädagogische Fragen ist die Schulleitung
 die vorgesetzte Stelle der Schulhauswartinnen und Schulhauswarte.
 Unterrichtsbesuche
@@ -221,35 +226,33 @@ insbesondere:
 a) die Erfüllung des Bildungs- und Erziehungsauftrags;
 b) die Arbeit für die Schule als Ganzes und im Klassenteam;
 c) das zukünftige Arbeitspensum und die zukünftigen im Berufsauftrag definierten Arbeitsfelder;
-d) die Weiterbildung und die persönliche berufliche Weiterentwicklung;
-e) die allfällige Planung von Urlaub, des Ruhestandes oder anderer
-persönlicher Ereignisse;
-f) die individuelle Zielvereinbarung;
-g) die Arbeitsbedingungen an der Schule.
 
 5
-1. 1. 2010 83
+1. 5. 2010 84
 
 411.350
 
 Behörden/Personal
 
+d) die Weiterbildung und die persönliche berufliche Weiterentwicklung;
+e) die allfällige Planung von Urlaub, des Ruhestandes oder anderer
+persönlicher Ereignisse;
+f) die individuelle Zielvereinbarung;
+g) die Arbeitsbedingungen an der Schule.
 2
-
 Die Lehrpersonen beurteilen aus ihrer Sicht die Leistungen der
 Schulleitung und das Verhältnis der Schulleitung zu den Lehrpersonen.
 Bewährungsfrist bei Lehrpersonen
-§ 15. Ergibt das Mitarbeitendengespräch, dass eine Lehrperson ungenügende Leistungen erbringt oder liegen einfache Verletzungen von
-vertraglichen oder gesetzlichen Pflichten vor, setzt die Schulleitung
-schriftlich und begründet eine Bewährungsfrist an und informiert die
-Volksschulleitung.
+§ 15. Erbringt eine Lehrperson ungenügende Leistungen oder liegen
+einfache Verletzungen von vertraglichen oder gesetzlichen Pflichten
+vor, setzt die Schulleitung schriftlich und begründet eine Bewährungsfrist an und informiert die Volksschulleitung.6)
 2
 Die Bewährungsfrist beträgt in der Regel sechs Monate. Sie ist mit
 einer Zielsetzung zu versehen und soll der Lehrperson aufzeigen, wie
 diese erreicht werden kann. Die Schulleitung unterstützt die Lehrperson durch Mentorat, Weiterbildung, Gespräch oder andere Angebote.
 
 V. Schulbetrieb
-§ 16.5) Die Schulleitung leitet den Schulbetrieb. Sie hat in dieser Beziehung gegenüber den Schülerinnen und Schülern Weisungsbefugnis.
+§ 16.7) Die Schulleitung leitet den Schulbetrieb. Sie hat in dieser Beziehung gegenüber den Schülerinnen und Schülern Weisungsbefugnis.
 2
 Die Schulleitung hat insbesondere die folgenden Aufgaben:
 a) Sie entscheidet im Rahmen des Lektionenbudgets für den Unterricht über die Klassen- und Lerngruppenbildung sowie über die
@@ -261,21 +264,23 @@ die Schülerinnen und Schüler in die Klassen ein und ist für schulinterne Klas
 c) Sie sorgt zusammen mit den zuständigen Fachstellen für die Integration von Schülerinnen und Schülern mit besonderem Bildungsbedarf und verantwortet die Zuteilung der Förderressourcen.
 d) Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten der Schülerinnen und Schüler in Schulfragen und sorgt
 für eine förderliche Kooperation zwischen der Schule und den Erziehungsberechtigten (siehe § 91 Schulgesetz).
-e) Sie ist für die Kommunikation an die Schulöffentlichkeit (z.B. Internetauftritt, Elternbriefe) zuständig und pflegt das Ansehen der
-Schule im Quartier.
-f) Sie übernimmt die in den Lernbeurteilungsverordnungen festgelegten Aufgaben im Rahmen der Promotion und Leistungsbeurteilung der Schülerinnen und Schüler.
 
-5)
+6)
+7)
 
 6
 
-§ 16: Abs. 1 lit. b, k und m geändert durch ERB vom 25. 5. 2009 (wirksam seit
-10. 8. 2009); Abs. 2 lit. d in der Fassung desselben ERB.
+§ 15 Abs. 1 geändert durch ERB vom 21. 12. 2009 (wirksam seit 18. 2. 2010).
+§ 16: Abs. 2 lit. b, k und m geändert durch ERB vom 25. 5. 2009 (wirksam seit
+10. 8. 2009); Abs. 2 lit. d in der Fassung desselben ERB; Abs. 2 lit. k und r geändert durch ERB vom 21. 12. 2009 (wirksam seit 18. 2. 2010).
 
 Schulleitungen der Volksschule. V
 
 411.350
 
+e) Sie ist für die Kommunikation an die Schulöffentlichkeit (z.B. Internetauftritt, Elternbriefe) zuständig und pflegt das Ansehen der
+Schule im Quartier.
+f) Sie übernimmt die in den Lernbeurteilungsverordnungen festgelegten Aufgaben im Rahmen der Promotion und Leistungsbeurteilung der Schülerinnen und Schüler.
 g) Sie ist zuständig für die Beurlaubung und die Dispensation von
 Schülerinnen und Schülern gemäss den Bestimmungen der Schulordnung.
 h) Sie ist Disziplinarinstanz für Schülerinnen und Schüler und verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung.
@@ -283,9 +288,8 @@ Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliesse
 i) Sie meldet der Vormundschaftsbehörde Gefährdungen der Entwicklung von Schülerinnen und Schülern.
 j) Sie ist verantwortlich für den Aufbau und die Durchführung des
 Qualitätsmanagements nach den kantonalen Vorgaben. Sie steuert den Schulentwicklungsprozess.
-k) Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und leitet die Rückmeldung an die Volksschulleitung bzw. die zuständige Stelle der
-Gemeinden weiter. Das Verfahren wird mit der Schulkonferenz
-vereinbart.
+k) Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und setzt die Volksschulleitung bzw. die zuständige Stelle der Gemeinden über die
+Ergebnisse in Kenntnis. Das Verfahren wird mit der Schulkonferenz vereinbart.
 l) Sie kann schulinterne Anlässe für obligatorisch erklären. Einzelne
 Schülerinnen und Schüler können im Rahmen der individuellen
 Förderung zu zusätzlichem Schulbesuch verpflichtet werden.
@@ -298,12 +302,12 @@ p) Sie führt regelmässig Schulsitzungen mit den Mitarbeitenden der
 Schule durch.
 q) Sie ist verantwortlich für die Zuteilung der Schulräume für den
 Schulbetrieb.
-r) Sie kann Lehrpersonenkonferenzen anordnen (§ 118 Schulgesetz).
+r) Sie kann Schulkonferenzen anordnen (§ 118 Schulgesetz).
 s) Sie hat die Volksschulleitung bzw. die zuständige Stelle der Gemeinden umgehend über besondere Vorkommnisse an ihrer
 Schule zu informieren. In Krisensituationen übernimmt die Volksschulleitung die Federführung für die Kommunikation.
 
 7
-1. 1. 2010 83
+1. 5. 2010 84
 
 411.350
 
@@ -320,7 +324,7 @@ c) eine anerkannte Schulleitungsausbildung
 Die Ausbildung gemäss Abs. 1 lit. c kann auch unmittelbar nach der
 Anstellung erworben werden.
 Anstellung
-§ 18.6) Das Schulleitungsmitglied wird nach Massgabe der Bestimmungen des kantonalen Personalrechts durch die Volksschulleitung
+§ 18.8) Das Schulleitungsmitglied wird nach Massgabe der Bestimmungen des kantonalen Personalrechts durch die Volksschulleitung
 angestellt. Vor der Anstellung sind der Vorstand der Schulkonferenz
 und die Präsidentin bzw. der Präsident des Schulrats anzuhören.
 Jahresarbeitszeit
@@ -329,7 +333,7 @@ nicht. Allfällige Überschreitungen der gesetzlichen Wochenarbeitszeit
 des Kantonspersonals während der Unterrichtsquartale sind während
 der Schulferien auszugleichen.
 Arbeitsumfang
-§ 20.7) Den Mitgliedern der Schulleitung wird für die Erfüllung der
+§ 20.9) Den Mitgliedern der Schulleitung wird für die Erfüllung der
 Leitungsaufgaben ein Grundstock an Leitungszeit an die Arbeitszeit
 angerechnet. Entsprechend der Anzahl der Schulklassen und besonderen Beanspruchungen wie Koordination zwischen verschiedenen
 Standorten und/oder Stufen wird ihnen für Leitungsaufgaben zusätzliche Arbeitszeit angerechnet.
@@ -339,8 +343,8 @@ der Leitungszeit noch Arbeitszeit übrig ist, haben die Schulleitungsmitglieder 
 Weiterbeschäftigung als Lehrperson
 § 21. Schulleitungsmitglieder haben nach Aufgabe der Schulleitungstätigkeit Anspruch auf Weiterbeschäftigung als Lehrperson.
 
-6)
-7)
+8)
+9)
 
 8
 
@@ -387,4 +391,4 @@ VIII. Schlussbestimmung
 Schuljahres 2009/10 am 10. August 2009 wirksam.
 
 9
-1. 1. 2010 83
+1. 5. 2010 84
