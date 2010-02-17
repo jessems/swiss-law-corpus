@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2010-01-21"
-source: "https://www.lexfind.ch/tolv/176412/fr"
+version: "2010-02-18"
+source: "https://www.lexfind.ch/tolv/176413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -1034,11 +1034,7 @@ Chapitre VII Subventions
 Art. 50 Début et fin
 1 La subvention est allouée, en principe, dès la date d’entrée moyenne des locataires.
 2 Elle est versée pendant la durée et selon les modalités fixées par le Conseil d’Etat.
-
-Art. 51 Calcul
-La subvention est calculée au taux et sur le montant fixés par le Conseil d’Etat conformément à l’article 23 de la loi,
-déduction faite des amortissements, prévus ou effectués, des prêts portant intérêts; il n’est pas tenu compte des
-amortissements échus et exigibles le jour du versement de la subvention.
+Art. 51(23)
 Art. 52 Versement
 1 La subvention est versée par arrérages, en principe le 30 juin et le 31 décembre.
 2 La subvention est versée sur demande et sur présentation des justificatifs.
@@ -1077,10 +1073,10 @@ Lorsqu'il est constaté que les conditions de l'exonération fiscale n'étaient 
 l'exonération, la procédure prévue par les dispositions de la loi de procédure fiscale, du 4 octobre 2001, et de la loi
 relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin
 2008.
-
 Art. 59(13) Déclarations obligatoires
 Toutes les personnes sans exception admises au bénéfice del’exonération de l’impôt immobilier complémentaire ou
 d’un taux d’imposition réduit restent soumises aux obligations de déclarations, justifications et contrôles institués par
+
 la législation sur l’imposition des personnes physiques.
 
 Chapitre IX Restrictions de droit public, hypothèque légale
@@ -1160,9 +1156,9 @@ j) tous les justificatifs requis concernant le prix du terrain et les frais d'ac
 k) dans le cadre de prêts à terme consentis aux coopératives d'habitation, le détail des frais à couvrir par le prêt
 demandé avec justificatifs, la démonstration de l'insuffisance des fonds propres par les comptes de la
 coopérative, cas échéant copie de l'autorisation préalable ou définitive en force;
-
 l) dans le cadre de prêts accordés à la coopérative pour les coopérateurs en application de l'article 39E de la loi,
 la demande et les pièces annexes visées à l'article 34F du présent règlement.
+
 Art. 68 Accord de principe
 1 En cas d’acceptation de la demande préliminaire, le service compétent prend acte des déclarations faites et des
 documents produits.
@@ -1213,32 +1209,22 @@ au service compétent.
 2 Les prestations sollicitées dans les limites de l’accord de principe doivent être indiquées dans les conclusions de la
 demande.
 
-Art. 76 Pièces annexes
+Art. 76(23) Pièces annexes
 A la demande doivent être annexés :
-a) (13)
-
-b) le permis d’occuper provisoire ou définitif;(13)
-c) la déclaration par laquelle les prêteurs qui ont accordé les crédits de construction donnent décharge, à la
+a) la déclaration par laquelle les prêteurs qui ont accordé les crédits de construction donnent décharge, à la
 condition que les crédits ouverts soient consolidés par le ou les prêts hypothécaires, le cas échéant, cautionnés
 par l’Etat;
-d) le plan financier définitif, complet, daté et signé, selon modèle adopté par le Conseil d’Etat;
-e) tous les justificatifs requis concernant le prix de revient définitif global de l’opération;
-f) s’il y a lieu, un jeu complet de plans d’exécution au 1:50, avec une liste des modifications apportées aux plans
-soumis pour la mise en location provisoire;
-g) une copie des accords de consolidation hypothécaires, avec indication du taux d’intérêt hypothécaire
+b) le plan financier définitif, complet, daté et signé, selon modèle adopté par le Conseil d’Etat;
+c) tous les justificatifs requis concernant le prix de revient définitif global de l’opération;
+d) s’il y a lieu, un jeu complet de plans d’exécution au 1:50, avec une liste des modifications apportées aux
+plans soumis pour la mise en location provisoire;
+e) une copie des accords de consolidation hypothécaires, avec indication du taux d’intérêt hypothécaire
 applicable au moment de la demande définitive;
-h) un rapport d’expert fixant la valeur de gage de l’immeuble;
-i) une attestation notariée récente de propriété avec indication de l’état des gages et l’absence de toute charge
-foncière;
-j) une attestation irrévocable de domicile élu, attributif de for judiciaire dans le canton;
-k) tous documents utiles concernant la situation parcellaire et cadastrale (notamment dernier tableau de
-mutation, état des contenances, bulletin de cadastration);
-l) pour les personnes morales : extrait récent du registre du commerce et derniers statuts;
-m) un état locatif nominatif détaillé, daté et signé, indiquant la date d’entrée de chaque locataire et la date
+f) une attestation irrévocable de domicile élu, attributif de for judiciaire dans le canton;
+g) un état locatif nominatif détaillé, daté et signé, indiquant la date d’entrée de chaque locataire et la date
 d’entrée moyenne de ceux-ci et mentionnant les logements pour lesquels le choix des locataires est réservé au
 service compétent, selon l’article 6, alinéa 2;
-n) le cas échéant, la liste des locataires bénéficiant de l’article 20.
-
+h) le cas échéant, la liste des locataires bénéficiant de l’article 20.
 Art. 77 Contrôle
 1 Le service compétent, lorsque la demande définitive est recevable, procède à l’examen des pièces produites.
 2 Le requérant est tenu de lui remettre sur demande tous documents utiles à cet examen, notamment devis,
@@ -1331,6 +1317,7 @@ Art. 86 Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement d’exécution de la loi générale sur le logement et la protection des locataires, du 20 décembre
 1978;
+
 b) le règlement d’exécution de la loi concernant l’allocation de logement dans les immeubles autres que les HBM,
 HLM et HCM, du 28 février 1990;
 c) le règlement concernant les comptes de chauffage et d’eau chaude, du 29 mars 1949.
@@ -1426,6 +1413,7 @@ Annexe 1
 Règles et usages locatifs du canton de Genève applicables
 aux immeubles soumis à la LGL ou la LGZD
 (Edition 2001)
+
 Préambule
 
 Tout ou partie des articles 5b, 7, 8, 12, 13, 18, 21, 22, 23, 27B, 29B, 32 et 34 ont été établis
@@ -1493,7 +1481,6 @@ pour lequel elle a été louée sans que le locataire en soit responsable;
 d) si la chose n'est pas délivrée à la date convenue;
 e) si, en cours de bail, la chose présente un défaut dont le locataire n'est pas responsable,
 excluant ou entravant considérablement l'usage pour lequel elle a été louée, et pour autant qu'elle
-
 ne soit pas remise en état dans un délai convenable.
 Art. 7 Logement de la famille
 
@@ -1510,6 +1497,7 @@ B. Divorce ou séparation de corps
 En cas de jugement définitif de divorce ou de séparation de corps, le locataire a l'obligation de
 transmettre au bailleur les informations concernant l'attribution du logement familial. Lorsque les époux
 étaient co-locataires et que le juge attribue le logement familial à l'un ou l'autre des époux, cette
+
 attribution met un terme au bail entre le bailleur et l'ex-époux.
 Si le logement est attribué à l'époux non locataire, le bailleur ne peut pas s'opposer au changement de
 titulaire de bail.
@@ -1576,7 +1564,6 @@ Le retrait de tout ou partie des sommes ou valeurs déposées à titre de garant
 que sous la double signature du bailleur et du locataire ou en vertu d'une décision judiciaire. A défaut
 d'une action judiciaire intentée dans le délai d'une année à compter de la date où le locataire a libéré les
 locaux faisant l'objet de la garantie, celle-ci est de plein droit débloquée et le locataire ou son
-
 mandataire est autorisé à reprendre possession des fonds.
 
 III. Chauffage, eau chaude, climatisation
@@ -1587,6 +1574,7 @@ droits et obligations découlant du bail. Le locataire doit payer les redevances
 l'un ou l'autre sont mis à sa disposition, même si, pour un motif qui lui est personnel, il ne les utilise pas.
 Art. 15 Conduite des services généraux
 La conduite du chauffage et du service d'eau chaude (durée, température, mode de répartition des frais,
+
 etc.) est du ressort du bailleur.
 Le bailleur assure aux locaux loués une température normale au moyen de l'installation de chauffage
 existante, sous réserve d'une aération rationnelle des locaux par le locataire.
@@ -1658,7 +1646,6 @@ est immédiatement remis à chacune d'elles.
 Il fait partie intégrante du bail.
 A la demande du locataire, le bailleur lui remet une copie de l'état des lieux de sortie du précédent
 locataire.
-
 Le bailleur doit informer le locataire des défauts dont il a connaissance.
 Art. 19 Bon d'entrée
 Le locataire ne peut emménager avant d'avoir payé le premier mois de loyer et reçu l'autorisation écrite
@@ -1669,6 +1656,7 @@ requiert à ses frais des services publics compétents la mise en service des in
 
 V. Inspection et visite de la chose
 Art. 21 Visite
+
 Le locataire doit autoriser le bailleur à inspecter la chose dans la mesure où cet examen est nécessaire à
 l'entretien, à la vente ou à une location ultérieure.
 Sauf cas urgent, lorsque le propriétaire doit visiter ou faire visiter les locaux loués, il donne un préavis de
@@ -1734,7 +1722,6 @@ aussitôt que possible le locataire, sauf cas urgent, et lui donner l'occasion d
 solliciter des renseignements complémentaires.
 
 B. Obligations du locataire
-
 Art. 28 Entretien des locaux loués
 Une fois en possession des locaux, le locataire est tenu d'en user avec soin et de les maintenir propres
 et en bon état.
@@ -1747,6 +1734,7 @@ l'autorisation écrite du bailleur) ; les dégâts causés par des talons-aiguil
 griffures et des taches importantes ne sont pas assimilables à l'usure normale;
 d) remplacer les joints usés des robinets, les brise-jets, les flexibles, les interrupteurs usés, les
 prises et les fusibles, les ampoules et tubes fluorescents;
+
 e) changer les cordes et les sangles de tirage usées des volets à rouleaux et des stores, même si
 elles étaient déjà usées lors de la prise de possession de l'appartement;
 f) rabattre les volets à rouleaux en cas d'intempéries;
@@ -1886,7 +1874,6 @@ Même s'il existe un service de conciergerie, le locataire procède au nettoyage
 l'allée, de l'escalier, de l'ascenseur et des locaux communs, ainsi que de leurs accès, lorsqu'ils ont été
 salis ou détériorés par lui ou ses fournisseurs (approvisionnement, transports, emménagements,
 déménagements, etc.) ou par des animaux dont il est détenteur.
-
 Art. 45 Plantes et fleurs
 Il est interdit de placer des récipients contenant des plantes ou des fleurs à l'extérieur des balcons ou de
 la façade.
@@ -1898,6 +1885,7 @@ Les plaques-adresses de sonnettes, de boîtes aux lettres ou de boîtes auxiliai
 et couleur déterminés par le bailleur, sont à la charge du locataire.
 Art. 47 Règlements
 Les locataires doivent observer les règlements qui peuvent être affichés dans l'immeuble.
+
 Art. 48 Toiles de tentes
 L'installation, l'entretien et le remplacement des toiles de tentes sont à la charge des locataires qui
 doivent s'en tenir au modèle et à la teinte choisis par le bailleur. Celui-ci ne peut toutefois obliger le
@@ -3190,3 +3178,9 @@ Modifications :
 13.01.2010
 
 21.01.2010
+
+23. n.t. : 76; a. : 51
+
+10.02.2010
+
+18.02.2010
