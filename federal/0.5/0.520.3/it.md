@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convenzione dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-it-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 15 marzo 19622
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrata in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 28 novembre 2006)
+(Stato 18 febbraio 2010)
 
 Le Alte Parti contraenti,
 Riscontrato che i beni culturali hanno subito gravi danni nel corso degli ultimi
@@ -168,19 +168,21 @@ Concessione della protezione speciale
 
 1. Può essere sottoposto a protezione speciale un numero limitato di rifugi destinato
 a proteggere dei beni culturali mobili in caso di conflitto armato, di centri monumentali e di altri beni culturali immobili di massima importanza, a condizione:
-a)
 
-che si trovino a distanza adeguata da qualsiasi centro industriale o punto che
-costituisca un obbiettivo militare importante, come un aerodromo, una
-stazione di radiodiffusione, un istituto che lavora per la difesa nazionale, un
-porto o una stazione ferroviaria di una certa importanza o una grande via di
-comunicazione;
 3
 
 0.520.3
-b)
 
 Protezione dei beni culturali
+
+a)
+
+che si trovino a distanza adeguata da qualsiasi centro industriale o punto che
+costituisca un obbiettivo militare importante, come un aerodromo, una stazione di radiodiffusione, un istituto che lavora per la difesa nazionale, un
+porto o una stazione ferroviaria di una certa importanza o una grande via di
+comunicazione;
+
+b)
 
 che non siano usati per fini militari.
 
@@ -215,14 +217,7 @@ Segnalamento e controllo
 Durante un conflitto armato, i beni culturali sotto protezione speciale devono essere
 provveduti del contrassegno definito nell’articolo 16 e accessibili a un controllo
 internazionale in conformità del Regolamento di esecuzione7.
-Art. 11
 
-Sospensione dell’immunità
-
-1. Ove una delle Alte Parti contraenti violi, rispetto a un bene culturale sotto protezione speciale, un impegno preso in virtù dell’articolo 9, la Parte avversa è liberata,
-per tutto il tempo della violazione, dall’obbligo di assicurarne l’immunità. Essa
-nondimeno, quando sia possibile, diffiderà prima l’altra Parte a porre fine entro un
-termine ragionevole alla violazione.
 6
 7
 
@@ -233,8 +228,16 @@ RS 0.520.31
 
 Convenzione dell’Aia
 
+Art. 11
+
 0.520.3
 
+Sospensione dell’immunità
+
+1. Ove una delle Alte Parti contraenti violi, rispetto a un bene culturale sotto protezione speciale, un impegno preso in virtù dell’articolo 9, la Parte avversa è liberata,
+per tutto il tempo della violazione, dall’obbligo di assicurarne l’immunità. Essa
+nondimeno, quando sia possibile, diffiderà prima l’altra Parte a porre fine entro un
+termine ragionevole alla violazione.
 2. A prescindere dal caso previsto al paragrafo 1 del presente articolo, l’immunità di
 un bene culturale sotto protezione speciale non può essere sospesa che in casi
 eccezionali di necessità militare ineluttabile, e per il tempo in cui questa sussista.
@@ -242,9 +245,8 @@ Tale necessità può essere accertata soltanto dal comandante di una formazione 
 importanza pari o superiore a quella di una divisione. Quando le circostanze lo
 permettano, la decisione di sospendere l’immunità è notificata per tempo alla Parte
 avversa.
-3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare
-per iscritto il Commissario generale per i beni culturali previsto dal Regolamento di
-esecuzione8, indicandone i motivi.
+3. La Parte che sospende l’immunità deve, nel più breve termine possibile, informare per iscritto il Commissario generale per i beni culturali previsto dal Regolamento
+di esecuzione8, indicandone i motivi.
 
 Capitolo III
 Trasporto dei beni culturali
@@ -270,9 +272,6 @@ non ne sia stata domandata l’immunità secondo l’articolo 12 e che la domand
 stata respinta. Nei limiti del possibile, il trasporto deve essere notificato alle Parti
 avverse. Un trasporto nel territorio di un altro paese non può, in alcun caso, essere
 provveduto del contrassegno, se l’immunità non sia stata espressamente accordata.
-2. Le Alte Parti contraenti prenderanno, quando sia possibile, le precauzioni necessarie a proteggere da ogni atto d’ostilità i trasporti previsti nel paragrafo 1 del
-presente articolo e recanti il contrassegno.
-
 8
 9
 
@@ -282,9 +281,11 @@ RS 0.520.31
 5
 
 0.520.3
-Art. 14
 
 Protezione dei beni culturali
+
+2. Le Alte Parti contraenti prenderanno, quando sia possibile, le precauzioni necessarie a proteggere da ogni atto d’ostilità i trasporti previsti nel paragrafo 1 del presente articolo e recanti il contrassegno.
+Art. 14
 
 Immunità dal sequestro, dalla cattura e dalla presa
 
@@ -329,7 +330,13 @@ Uso del contrassegno
 1. Il contrassegno ripetuto tre volte può essere adoperato soltanto per:
 a.
 
+6
+
 i beni culturali immobili sotto protezione speciale;
+
+Convenzione dell’Aia
+
+0.520.3
 
 b.
 
@@ -341,19 +348,10 @@ i rifugi improvvisati, nelle condizioni previste nel Regolamento d’esecuzione1
 
 2. Il contrassegno può essere adoperato semplice soltanto per:
 a.
-10
-
-6
 
 i beni culturali che non sono sotto protezione speciale;
 
-RS 0.520.31
-
-Convenzione dell’Aia
-
 b.
-
-0.520.3
 
 le persone cui è commessa la vigilanza conformemente al Regolamento
 d’esecuzione;
@@ -379,10 +377,8 @@ Art. 18
 
 Applicazione della Convenzione
 
-1. Salvo le disposizioni che devono entrare in vigore fin dal tempo di pace, la
-presente Convenzione si applicherà in caso di guerra dichiarata o di ogni altro
-conflitto armato tra due o più Alte Parti contraenti, anche se lo stato di guerra non
-sia riconosciuto da una o parecchie di esse.
+1. Salvo le disposizioni che devono entrare in vigore fin dal tempo di pace, la presente Convenzione si applicherà in caso di guerra dichiarata o di ogni altro conflitto
+armato tra due o più Alte Parti contraenti, anche se lo stato di guerra non sia riconosciuto da una o parecchie di esse.
 2. La Convenzione si applicherà, del pari, in tutti i casi d’occupazione totale o
 parziale dei territorio di un’altra Parte contraente, anche se non sia opposta alcuna
 resistenza armata.
@@ -396,18 +392,23 @@ Conflitti non internazionali
 Parti contraenti, ognuna delle parti in conflitto sarà tenuta ad applicare almeno
 quelle disposizioni della presente Convenzione che si riferiscono al rispetto dei beni
 culturali.
-2. Le parti in conflitto si sforzeranno di mettere in vigore mediante accordi speciali
-tutto o parte delle altre disposizioni della presente Convenzione.
-3. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
-può offrire i suoi servigi alle parti in conflitto.
-4. L’applicazione delle disposizioni che precedono non avrà effetto sullo stato
-giuridico delle parti in conflitto.
+
+10
+
+RS 0.520.31
 
 7
 
 0.520.3
 
 Protezione dei beni culturali
+
+2. Le parti in conflitto si sforzeranno di mettere in vigore mediante accordi speciali
+tutto o parte delle altre disposizioni della presente Convenzione.
+3. L’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura
+può offrire i suoi servigi alle parti in conflitto.
+4. L’applicazione delle disposizioni che precedono non avrà effetto sullo stato
+giuridico delle parti in conflitto.
 
 Capitolo VII
 Esecuzione della Convenzione
@@ -446,28 +447,25 @@ Art. 23
 
 Concorso dell’Unesco
 
-1. Le Alte Parti contraenti possono valersi della collaborazione tecnica
-dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura sia
-per ordinare la protezione dei loro beni culturali sia per ogni altro problema derivante dalla applicazione della presente Convenzione e del suo Regolamento d’esecuzione14. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
-2. A questo riguardo l’Organizzazione può presentare proposte alle Alte Parti contraenti.
-
+1. Le Alte Parti contraenti possono valersi della collaborazione tecnica dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura sia per
 11
 12
 13
-14
 
 8
 
 RS 0.520.31
 RS 0.520.31
 RS 0.520.31
-RS 0.520.31
 
 Convenzione dell’Aia
 
-Art. 24
-
 0.520.3
+
+ordinare la protezione dei loro beni culturali sia per ogni altro problema derivante
+dalla applicazione della presente Convenzione e del suo Regolamento d’esecuzione14. L’Organizzazione collabora nei limiti del suo programma e delle sue possibilità.
+2. A questo riguardo l’Organizzazione può presentare proposte alle Alte Parti contraenti.
+Art. 24
 
 Accordi speciali
 
@@ -503,19 +501,10 @@ Adunanze
 scienza e la cultura può, con l’approvazione del Consiglio esecutivo, convocare delle
 adunanze di rappresentanti delle Alte Parti contraenti. Egli è tenuto a convocarle
 quando siano domandate da almeno un quinto delle Alte Parti contraenti.
-2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
-3. L’adunanza può inoltre imprendere la revisione della Convenzione e del suo
-Regolamento d’esecuzione, conformemente alle disposizioni dell’articolo 39, se sia
-rappresentata la maggioranza delle Alte Parti contraenti.
-Art. 28
 
-Sanzioni
-
-Le Alte Parti contraenti si obbligano a prendere, secondo il loro diritto penale, tutte
-le misure affinché siano perseguite e punite con sanzioni penali o disciplinari le
+14
 15
 16
-17
 
 RS 0.520.31
 RS 0.520.31
@@ -527,6 +516,16 @@ RS 0.520.31
 
 Protezione dei beni culturali
 
+2. Salvo ogni altro ufficio conferitole dalla presente Convenzione o dal suo Regolamento d’esecuzione17, l’adunanza ha il compito di studiare i problemi d’applicazione di questi atti e fare delle raccomandazioni in proposito.
+3. L’adunanza può inoltre imprendere la revisione della Convenzione e del suo
+Regolamento d’esecuzione, conformemente alle disposizioni dell’articolo 39, se sia
+rappresentata la maggioranza delle Alte Parti contraenti.
+Art. 28
+
+Sanzioni
+
+Le Alte Parti contraenti si obbligano a prendere, secondo il loro diritto penale, tutte
+le misure affinché siano perseguite e punite con sanzioni penali o disciplinari le
 persone, di qualsiasi cittadinanza, che hanno commesso o dato l’ordine di commettere un’infrazione alla presente Convenzione.
 
 Disposizioni finali
@@ -561,6 +560,17 @@ Adesione
 A contare dal giorno dell’entrata in vigore, la presente Convenzione sarà aperta
 all’adesione di tutti gli Stati, indicati nell’articolo 30, che non l’abbiano firmata, e a
 quella di ogni altro Stato invitato ad aderirvi dal Consiglio esecutivo dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura. L’adesione
+
+17
+
+10
+
+RS 0.520.31
+
+Convenzione dell’Aia
+
+0.520.3
+
 si opera con il deposito di uno strumento d’adesione presso il Direttore generale
 dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 Art. 33
@@ -575,13 +585,7 @@ dopo il deposito del suo strumento di ratificazione o di adesione.
 ratificazioni e adesioni depositate dalle Parti in conflitto, prima o dopo l’inizio delle
 ostilità o dell’occupazione. In questi casi, il Direttore generale dell’Organizzazione
 delle Nazioni Unite per l’educazione, la scienza e la cultura farà, per la via più rapida, le comunicazioni previste nell’articolo 38.
-10
-
-Convenzione dell’Aia
-
 Art. 34
-
-0.520.3
 
 Applicazione effettiva
 
@@ -609,6 +613,20 @@ Regolamento annesso, e la Convenzione dell’Aia del 18 ottobre 1907 concernente
 bombardamento con forze navali in tempo di guerra (IX)19 tra le Potenze che partecipano tanto a essa come a quelle Convenzioni, e sostituisce il contrassegno previsto
 nel suo articolo 16 a quello previsto nell’articolo 5 della Convenzione summenzionata (IX) nei casi in cui essa e il suo Regolamento d’esecuzione20 ne prevedono
 l’impiego.
+18
+19
+20
+
+RS 0.515.111 e 0.515.112
+RS 0.515.125
+RS 0.520.31
+
+11
+
+0.520.3
+
+Protezione dei beni culturali
+
 2. La presente Convenzione completa il Patto di Washington del 15 aprile 193521
 per la protezione di istituzioni artistiche e scientifiche e di monumenti storici (Patto
 Roerich) tra le Potenze che partecipano a entrambi, e sostituisce il contrassegno
@@ -625,22 +643,6 @@ generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienz
 cultura.
 3. Essa avrà effetto un anno dopo il ricevimento dello strumento. Tuttavia, se al
 termine di detto anno la Parte che recede sia implicata in un conflitto armato, la
-18
-19
-20
-21
-
-RS 0.515.111 e 0.515.112
-RS 0.515.125
-RS 0.520.31
-La Svizzera non è Stato partecipante di questo Patto.
-
-11
-
-0.520.3
-
-Protezione dei beni culturali
-
 disdetta è sospesa sino alla fine delle ostilità, ma in ogni caso, fino a quando non
 siano terminate le operazioni di rimpatrio dei beni culturali.
 Art. 38
@@ -672,6 +674,19 @@ se respingono l’emendamento proposto senza la convocazione di una conferenza.
 
 2. Il Direttore generale trasmetterà a tutte le Alte Parti contraenti le risposte ricevute
 in applicazione dei primo paragrafo del presente articolo.
+
+21
+22
+
+12
+
+La Svizzera non è Stato partecipante di questo Patto.
+RS 0.520.31
+
+Convenzione dell’Aia
+
+0.520.3
+
 3. Se tutte le Alte Parti contraenti che, nel termine previsto, abbiano comunicato al
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura le loro intenzioni conformemente alla lettera b del paragrafo 1
@@ -688,16 +703,6 @@ alla Conferenza e accettati da tutte le Alte Parti contraenti.
 dalla conferenza prevista nei paragrafi 4 e 5, sarà fatta mediante il deposito di uno
 strumento formale presso il Direttore generale dell’Organizzazione delle Nazioni
 Unite per l’educazione, la scienza e la cultura.
-22
-
-12
-
-RS 0.520.31
-
-Convenzione dell’Aia
-
-0.520.3
-
 7. Dopo l’entrata in vigore di emendamenti della presente Convenzione o del suo
 Regolamento d’esecuzione, solo il testo così modificato rimarrà aperto alla ratificazione o all’adesione.
 Art. 40
@@ -725,7 +730,7 @@ RS 0.120
 
 Protezione dei beni culturali
 
-Campo di applicazione il 20 settembre 200624
+Campo di applicazione il 18 febbraio 201024
 Stati partecipanti
 
 Ratifica
@@ -740,6 +745,7 @@ Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
 Bangladesh
 Barbados
 Belarus
@@ -754,6 +760,8 @@ Cambogia
 Camerun
 Canada
 Ceca, Repubblica
+Ciad
+Cile
 Cina
 Cipro
 Colombia
@@ -766,12 +774,6 @@ Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
-El Salvador
-Eritrea
-Estonia
-Finlandia
-Francia
-Gabon
 
 20 dicembre
 20 gennaio
@@ -780,6 +782,7 @@ Gabon
 19 settembre
 25 marzo
 20 settembre
+26 agosto
 23 giugno
 9 aprile
 7 maggio
@@ -794,6 +797,8 @@ Gabon
 12 ottobre
 11 dicembre
 26 marzo
+17 giugno
+11 settembre
 5 gennaio
 9 settembre
 18 giugno
@@ -806,12 +811,6 @@ Gabon
 5 gennaio
 2 ottobre
 17 agosto
-19 luglio
-6 agosto
-4 aprile
-16 settembre
-7 giugno
-4 dicembre
 
 24
 
@@ -826,6 +825,7 @@ Entrata in vigore
 1984
 1964
 1993 A
+2008 A
 2006 A
 2002 A
 1957
@@ -840,6 +840,8 @@ Entrata in vigore
 1961 A
 1998 A
 1993 S
+2008 A
+2008 A
 2000 A
 1964 A
 1998 A
@@ -852,12 +854,6 @@ Entrata in vigore
 1960 A
 1956
 1955
-2001 A
-2004 A
-1995 A
-1994 A
-1957
-1961 A
 
 20 marzo
 20 aprile
@@ -866,7 +862,8 @@ Entrata in vigore
 19 dicembre
 25 giugno
 20 dicembre
-13 settembre
+26 novembre
+23 settembre
 9 luglio
 7 agosto
 16 dicembre
@@ -880,6 +877,8 @@ Entrata in vigore
 12 gennaio
 11 marzo
 1° gennaio
+17 settembre
+11 dicembre
 5 aprile
 9 dicembre
 18 settembre
@@ -892,12 +891,9 @@ Entrata in vigore
 5 aprile
 2 gennaio
 7 agosto
-19 ottobre
-6 novembre
-4 luglio
-16 dicembre
-7 settembre
-4 marzo
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 1961
 1971
@@ -906,6 +902,7 @@ Entrata in vigore
 1984
 1964
 1993
+2008
 2006
 2002
 1957
@@ -920,6 +917,8 @@ Entrata in vigore
 1962
 1999
 1993
+2008
+2008
 2000
 1964
 1998
@@ -932,15 +931,6 @@ Entrata in vigore
 1960
 1957
 1956
-2001
-2004
-1995
-1994
-1957
-1962
-
-Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.520.3
 
@@ -953,9 +943,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+El Salvador
+Eritrea
+Estonia
+Finlandia
+Francia
+Gabon
 Georgia
 Germania
 Ghana
+Giappone
 Giordania
 Grecia
 Guatemala
@@ -982,25 +979,23 @@ Madagascar
 Malaysia
 Mali
 Marocco
+Maurizioa
 Messico
 Moldova
 Monaco
 Mongolia
-Myanmar
-Nicaragua
-Niger
-Nigeria
-Norvegia
-Oman
-Paesi Bassi
-Pakistan
-Panama
-Paraguay
-Perù
+Montenegro
 
+19 luglio
+6 agosto
+4 aprile
+16 settembre
+7 giugno
+4 dicembre
 4 novembre
 11 agosto
 25 luglio
+10 luglio
 2 ottobre
 9 febbraio
 2 ottobre
@@ -1027,27 +1022,25 @@ Perù
 12 dicembre
 18 maggio
 30 agosto
+22 settembre
 7 maggio
 9 dicembre
 10 dicembre
 4 novembre
-10 febbraio
-25 novembre
-6 dicembre
-5 giugno
-19 settembre
-26 ottobre
-14 ottobre
-27 marzo
-17 luglio
-9 novembre
-21 luglio
+26 aprile
 
 Entrata in vigore
 
+2001 A
+2004 A
+1995 A
+1994 A
+1957
+1961 A
 1992 S
 1967
 1960 A
+2007 A
 1957
 1981
 1985 A
@@ -1074,25 +1067,23 @@ Entrata in vigore
 1960 A
 1961 A
 1968 A
+2006 A
 1956
 1999 A
 1957
 1964 A
-1956
-1959
-1976 A
-1961 A
-1961
-1977 A
-1958
-1959 A
-1962 A
-2004 A
-1989 A
+2007 S
 
+19 ottobre
+6 novembre
+4 luglio
+16 dicembre
+7 settembre
+4 marzo
 21 dicembre
 11 novembre
 25 ottobre
+10 ottobre
 2 gennaio
 9 maggio
 2 gennaio
@@ -1119,25 +1110,23 @@ Entrata in vigore
 12 marzo
 18 agosto
 30 novembre
+22 dicembre
 7 agosto
 9 marzo
 10 marzo
 4 febbraio
-7 agosto
-25 febbraio
-6 marzo
-5 settembre
-19 dicembre
-26 gennaio
-14 gennaio
-27 giugno
-17 ottobre
-9 febbraio
-21 ottobre
+3 giugno
 
+2001
+2004
+1995
+1994
+1957
+1962
 1991
 1967
 1960
+2007
 1958
 1981
 1986
@@ -1164,21 +1153,13 @@ Entrata in vigore
 1961
 1961
 1968
+2006
 1956
 2000
 1958
 1965
-1956
-1960
-1977
-1961
-1961
-1978
-1959
-1959
-1962
-2005
-1989
+2006
+
 15
 
 0.520.3
@@ -1192,6 +1173,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Myanmar
+Nicaragua
+Niger
+Nigeria
+Norvegia
+Nuova Zelandab
+Oman
+Paesi Bassi
+Pakistan
+Panama
+Paraguay
+Perù
 Polonia
 Portogallo
 Qatar
@@ -1208,6 +1201,7 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
+Stati Uniti
 Sudafrica
 Sudan
 Svezia
@@ -1221,10 +1215,19 @@ Ucraina
 Ungheria
 Uruguay
 Uzbekistan
-Venezuela
-Yemen (Aden)
-Zimbabwe
 
+10 febbraio
+25 novembre
+6 dicembre
+5 giugno
+19 settembre
+24 luglio
+26 ottobre
+14 ottobre
+27 marzo
+17 luglio
+9 novembre
+21 luglio
 6 agosto
 4 agosto
 31 luglio
@@ -1241,6 +1244,7 @@ Zimbabwe
 5 novembre
 7 luglio
 11 maggio
+13 giugno
 18 dicembre
 23 luglio
 22 gennaio
@@ -1254,14 +1258,23 @@ Zimbabwe
 17 maggio
 24 settembre
 21 febbraio
-9 maggio
-6 febbraio
-9 giugno
 
 16
 
 Entrata in vigore
 
+1956
+1959
+1976 A
+1961 A
+1961
+2008
+1977 A
+1958
+1959 A
+1962 A
+2004 A
+1989 A
 1956
 2000
 1973 A
@@ -1278,6 +1291,7 @@ Entrata in vigore
 1992 S
 1960
 2004 A
+2009
 2003 A
 1970 A
 1985 A
@@ -1291,10 +1305,19 @@ Entrata in vigore
 1956
 1999
 1996 A
-2005 A
-1970 A
-1998 A
 
+7 agosto
+25 febbraio
+6 marzo
+5 settembre
+19 dicembre
+24 ottobre
+26 gennaio
+14 gennaio
+27 giugno
+17 ottobre
+9 febbraio
+21 ottobre
 6 novembre
 4 novembre
 31 ottobre
@@ -1311,6 +1334,7 @@ Entrata in vigore
 25 giugno
 7 ottobre
 11 agosto
+13 settembre
 18 marzo
 23 ottobre
 22 aprile
@@ -1324,10 +1348,19 @@ Entrata in vigore
 17 agosto
 24 dicembre
 21 maggio
-9 agosto
-6 maggio
-9 settembre
 
+1956
+1960
+1977
+1961
+1961
+2008
+1978
+1959
+1959
+1962
+2005
+1989
 1956
 2000
 1973
@@ -1344,6 +1377,7 @@ Entrata in vigore
 1991
 1960
 2004
+2009
 2004
 1970
 1985
@@ -1357,6 +1391,50 @@ Entrata in vigore
 1956
 1999
 1996
+
+0.520.3
+
+Convenzione dell’Aia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela
+Yemen
+Zimbabwe
+
+9 maggio
+6 febbraio
+9 giugno
+
+Entrata in vigore
+
+2005 A
+1970 A
+1998 A
+
+9 agosto
+6 maggio
+9 settembre
+
 2005
 1970
 1998
+
+a La Conv. si applica all’isola di Maurizio, a Rodrigues, Agalega, Tromelin, Cargados Carajos
+
+e all’archipelo Chagos con Diego Garcia, e a ogni isola che fa parte dello Stato di Maurizio.
+
+b La Conv. non si applica a Tokelau.
+
+17
+
+0.520.3
+
+18
+
+Protezione dei beni culturali

@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Haager Abkommen vom 14. Mai 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-de-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 15. März 19622
 Schweizerische Beitrittsurkunde hinterlegt am 15. Mai 1962
 In Kraft getreten für die Schweiz am 15. August 1962
 
-(Stand am 28. November 2006)
+(Stand am 18. Februar 2010)
 
 Die Hohen Vertragsparteien –
 In der Erkenntnis, dass das Kulturgut während der letzten bewaffneten Konflikte
@@ -77,8 +77,7 @@ Kunstwerke, Manuskripte, Bücher und andere Gegenstände von künstlerischem, hi
 b)
 
 Gebäude, die in der Hauptsache und tatsächlich der Erhaltung oder Ausstellung des unter a umschriebenen beweglichen Guts dienen, wie z.B. Museen,
-grosse Bibliotheken, Archive sowie Bergungsorte, in denen im Falle bewaffneter Konflikte das unter a umschriebene bewegliche Kulturgut in
-Sicherheit gebracht werden soll;
+grosse Bibliotheken, Archive sowie Bergungsorte, in denen im Falle bewaffneter Konflikte das unter a umschriebene bewegliche Kulturgut in Sicherheit gebracht werden soll;
 
 c)
 
@@ -102,7 +101,8 @@ Art. 4
 
 Respektierung des Kulturguts
 
-1. Die Hohen Vertragsparteien verpflichten sich, das auf ihrem eigenen Hoheitsgebiet oder auf dem Hoheitsgebiet anderer Hoher Vertragsparteien befindliche Kulturgut zu respektieren, indem sie es unterlassen, dieses Gut, die zu dessen Schutz
+1. Die Hohen Vertragsparteien verpflichten sich, das auf ihrem eigenen Hoheitsgebiet oder auf dem Hoheitsgebiet anderer Hoher Vertragsparteien befindliche
+Kulturgut zu respektieren, indem sie es unterlassen, dieses Gut, die zu dessen Schutz
 bestimmten Einrichtungen und die unmittelbare Umgebung für Zwecke zu benutzen,
 die es im Falle bewaffneter Konflikte der Vernichtung oder Beschädigung aussetzen
 könnten, und indem sie von allen gegen dieses Gut gerichteten feindseligen Handlungen Abstand nehmen.
@@ -155,8 +155,6 @@ militärischen Dienstvorschriften oder Anweisungen Bestimmungen aufzunehmen,
 die geeignet sind, die Einhaltung dieses Abkommens zu gewährleisten und den
 Angehörigen ihrer Streitkräfte Achtung vor der Kultur und dem Kulturgut aller
 Völker beizubringen.
-2. Die Hohen Vertragsparteien verpflichten sich, bereits in Friedenszeiten bei ihren
-Streitkräften Dienststellen oder Fachpersonal vorzubereiten oder einzugliedern, mit
 
 3
 
@@ -164,6 +162,8 @@ Streitkräften Dienststellen oder Fachpersonal vorzubereiten oder einzugliedern,
 
 Schutz von Kulturgut
 
+2. Die Hohen Vertragsparteien verpflichten sich, bereits in Friedenszeiten bei ihren
+Streitkräften Dienststellen oder Fachpersonal vorzubereiten oder einzugliedern, mit
 der Aufgabe, über die Respektierung des Kulturguts zu wachen und mit den für
 dessen Sicherung verantwortlichen zivilen Behörden zusammenzuarbeiten.
 
@@ -618,11 +618,9 @@ Art. 36
 
 Zusammenhang mit früheren Abkommen
 
-In den Beziehungen zwischen Mächten, die durch die Haager Abkommen betreffend
-die Gesetze und Gebräuche des Landkriegs (IV) und betreffend die Beschiessung
-durch Seestreitkräfte in Kriegszeiten (IX) – seien es die Abkommen vom 29. Juli
-1899 oder vom 18. Oktober 1907 – gebunden und gleichzeitig Vertragsparteien des
-vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen18 im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene Kennzeichen wird ersetzt durch das in Artikel 16 des vorliegenden Abkommens
+1. In den Beziehungen zwischen Mächten, die durch die Haager Abkommen betreffend die Gesetze und Gebräuche des Landkriegs (IV) und betreffend die Beschiessung durch Seestreitkräfte in Kriegszeiten (IX) – seien es die Abkommen vom
+29. Juli 1899 oder vom 18. Oktober 1907 – gebunden und gleichzeitig Vertragsparteien des vorliegenden Abkommens sind, ergänzt dieses letztere das genannte Seekriegsabkommen (IX) und die Ausführungsbestimmungen18 im Anhang zum Landkriegsabkommen (IV); das in Artikel 5 des Seekriegsabkommens (IX) beschriebene
+Kennzeichen wird ersetzt durch das in Artikel 16 des vorliegenden Abkommens
 beschriebene in allen Fällen, in denen dieses selbst und seine Ausführungsbestimmungen die Verwendung des Kennzeichens vorsehen.
 2. In den Beziehungen zwischen Mächten, die durch den Vertrag von Washington
 vom 15. April 193519 über den Schutz künstlerischer und wissenschaftlicher Einrichtungen und geschichtlicher Denkmäler (Roerich-Pakt) gebunden und gleichzeitig
@@ -687,8 +685,7 @@ Konferenz eintreten.
 
 2. Der Generaldirektor übermittelt die gemäss Absatz 1 dieses Artikels bei ihm
 eingegangenen Antworten allen Hohen Vertragsparteien.
-3. Sprechen sich alle Hohen Vertragsparteien, die innerhalb der vorgeschriebenen
-Frist dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung,
+
 20
 
 SR 0.520.31
@@ -699,10 +696,12 @@ SR 0.520.31
 
 Schutz von Kulturgut
 
+3. Sprechen sich alle Hohen Vertragsparteien, die innerhalb der vorgeschriebenen
+Frist dem Generaldirektor der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur gemäss Absatz 1 Unterabsatz b dieses Artikels ihre Stellungnahme bekanntgegeben haben, für Annahme des Abänderungsvorschlags ohne
 Abhaltung einer Konferenz aus, so wird dieser Entscheid durch den Generaldirektor
-gemäss Artikel 38 bekannt gemacht. Die Abänderung tritt dann nach Ablauf von 90
-Tagen, vom Datum der Bekanntmachung an gerechnet, für alle Hohen Vertragsparteien in Kraft.
+gemäss Artikel 38 bekannt gemacht. Die Abänderung tritt dann nach Ablauf von
+90 Tagen, vom Datum der Bekanntmachung an gerechnet, für alle Hohen Vertragsparteien in Kraft.
 4. Der Generaldirektor hat eine Konferenz der Hohen Vertragsparteien zur Erörterung des Abänderungsvorschlages einzuberufen, wenn mehr als ein Drittel der
 Hohen Vertragsparteien dies verlangt.
 5. Abänderungsvorschläge zum Abkommen oder zu seinen Ausführungsbestimmungen, die gemäss dem in Absatz 4 dieses Artikels festgelegten Verfahren behandelt werden, treten erst in Kraft, nachdem sie von den an der Konferenz vertretenen
@@ -728,7 +727,6 @@ Archiven der Organisation der Vereinten Nationen für Erziehung, Wissenschaft un
 Kultur hinterlegt wird und von dem beglaubigte Ausfertigungen allen in den Artikeln 30 und 32 bezeichneten Staaten sowie den Vereinten Nationen übermittelt
 werden.
 (Es folgen die Unterschriften)
-
 21
 
 14
@@ -739,12 +737,14 @@ SR 0.120
 
 Haager Abkommen
 
-Geltungsbereich am 20. September 200622
+Geltungsbereich am 18. Februar 201022
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -753,6 +753,7 @@ Argentinien
 Armenien
 Aserbaidschan
 Australien
+Bahrain
 Bangladesch
 Barbados
 Belarus
@@ -763,6 +764,7 @@ Botsuana
 Brasilien
 Bulgarien
 Burkina Faso
+Chile
 China
 Costa Rica
 Côte d’Ivoire
@@ -781,177 +783,131 @@ Ghana
 Griechenland
 Guatemala
 Guinea
-Heiliger Stuhl
-Honduras
-Indien
-Indonesien
 
 17. August
-20. Dezember
-19. November
+1955
+20. Dezember 1960 B
+19. November 2003 B
 22. März
-5. September
-20. September
-19. September
+1989 B
+5. September 1993 N
+20. September 1993 B
+19. September 1984
+26. August
+2008 B
 23. Juni
+2006 B
 9. April
+2002 B
 7. Mai
-16. September
-17. November
+1957
+16. September 1960
+17. November 2004 B
 12. Juli
+1993 N
 3. Januar
-12. September
+2002 B
+12. September 1958
 7. August
-18. Dezember
+1956 B
+18. Dezember 1969 B
+11. September 2008 B
 5. Januar
+2000 B
 3. Juni
+1998 B
 24. Januar
+1980 B
 26. März
+2003
 11. August
+1967
 5. Januar
+1960 B
 2. Oktober
+1956
 19. Juli
+2001 B
 6. August
+2004 B
 4. April
-16. September
+1995 B
+16. September 1994 B
 7. Juni
-4. Dezember
-4. November
+1957
+4. Dezember 1961 B
+4. November 1992 N
 25. Juli
+1960 B
 9. Februar
+1981
 2. Oktober
-20. September
-24. Februar
+1985 B
+20. September 1960 B
+
+7. August
+1956
+20. März
+1961
+19. Februar
+2004
+22. Juni
+1989
+21. Dezember 1991
+20. Dezember 1993
+19. Dezember 1984
+26. November 2008
+23. September 2006
+9. Juli
+2002
+7. August
+1957
+16. Dezember 1960
+17. Februar
+2005
+6. März
+1992
+3. April
+2002
+12. Dezember 1958
+7. November 1956
+18. März
+1970
+11. Dezember 2008
+5. April
+2000
+3. September 1998
+24. April
+1980
+26. Juni
+2003
+11. November 1967
+5. April
+1960
+2. Januar
+1957
+19. Oktober
+2001
+6. November 2004
+4. Juli
+1995
+16. Dezember 1994
+7. September 1957
+4. März
+1962
+21. Dezember 1991
 25. Oktober
-16. Juni
-10. Januar
+1960
+9. Mai
+1981
+2. Januar
+1986
+20. Dezember 1960
 
 22
 
-Inkrafttreten
-
-1955
-1960 B
-2003 B
-1989 B
-1993 N
-1993 B
-1984
-2006 B
-2002 B
-1957
-1960
-2004 B
-1993 N
-2002 B
-1958
-1956 B
-1969 B
-2000 B
-1998 B
-1980 B
-2003
-1967
-1960 B
-1956
-2001 B
-2004 B
-1995 B
-1994 B
-1957
-1961 B
-1992 N
-1960 B
-1981
-1985 B
-1960 B
-1958 B
-2002 B
-1958
-1967
-
-7. August
-20. März
-19. Februar
-22. Juni
-21. Dezember
-20. Dezember
-19. Dezember
-13. September
-9. Juli
-7. August
-16. Dezember
-17. Februar
-6. März
-3. April
-12. Dezember
-7. November
-18. März
-5. April
-3. September
-24. April
-26. Juni
-11. November
-5. April
-2. Januar
-19. Oktober
-6. November
-4. Juli
-16. Dezember
-7. September
-4. März
-21. Dezember
-25. Oktober
-9. Mai
-2. Januar
-20. Dezember
-24. Mai
-25. Januar
-16. September
-10. April
-
-1956
-1961
-2004
-1989
-1991
-1993
-1984
-2006
-2002
-1957
-1960
-2005
-1992
-2002
-1958
-1956
-1970
-2000
-1998
-1980
-2003
-1967
-1960
-1957
-2001
-2004
-1995
-1994
-1957
-1962
-1991
-1960
-1981
-1986
-1960
-1958
-2003
-1958
-1967
-
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -965,10 +921,17 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Heiliger Stuhl
+Honduras
+Indien
+Indonesien
 Irak
 Iran
 Israel
 Italien
+Japan
 Jemen
 Jordanien
 Kambodscha
@@ -992,207 +955,165 @@ Madagaskar
 Malaysia
 Mali
 Marokko
+Mauritiusa
 Mazedonien
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Myanmar
+Neuseelandb
 Nicaragua
-Niederlande
-Niger
-Nigeria
-Norwegen
-Oman
-Österreich
-Pakistan
-Panama
-Paraguay
-Peru
 
-21. Dezember
+24. Februar
+1958 B
+25. Oktober
+2002 B
+16. Juni
+1958
+10. Januar
+1967
+21. Dezember 1967
 22. Juni
+1959
 3. Oktober
+1957
 9. Mai
+1958
+10. Juli
+2007 B
 6. Februar
+1970 B
 2. Oktober
+1957
 4. April
+1962
 12. Oktober
-11. Dezember
+1961 B
+11. Dezember 1998 B
 14. März
+1997 N
 31. Juli
+1973 B
 3. Juli
+1995 B
 18. Juni
+1998 B
 18. April
+1961 B
 1. Juli
-26. November
+1992 N
+26. November 1957
 6. Juni
-19. Dezember
+1969 B
+19. Dezember 2003 B
 1. Juni
-19. November
+1960
+19. November 1957
 28. April
+1960 B
 27. Juli
-29. September
-3. November
-12. Dezember
+1998 B
+29. September 1961
+3. November 1961 B
+12. Dezember 1960 B
 18. Mai
+1961 B
 30. August
+1968 B
+22. September 2006 B
 30. April
+1997 N
 7. Mai
-9. Dezember
-10. Dezember
-4. November
+1956
+9. Dezember 1999 B
+10. Dezember 1957
+4. November 1964 B
+26. April
+2007 N
 10. Februar
-25. November
-14. Oktober
-6. Dezember
-5. Juni
-19. September
-26. Oktober
-25. März
-27. März
-17. Juli
-9. November
-21. Juli
+1956
+24. Juli
+2008
+25. November 1959
+
+24. Mai
+1958
+25. Januar
+2003
+16. September 1958
+10. April
+1967
+21. März
+1968
+22. September 1959
+3. Januar
+1958
+9. August
+1958
+10. Oktober
+2007
+6. Mai
+1970
+2. Januar
+1958
+4. Juli
+1962
+12. Januar
+1962
+11. März
+1999
+21. Dezember 1991
+31. Oktober
+1973
+3. Oktober
+1995
+18. September 1998
+18. Juli
+1961
+8. Oktober
+1991
+26. Februar
+1958
+6. September 1969
+19. März
+2004
+1. September 1960
+19. Februar
+1958
+28. Juli
+1960
+27. Oktober
+1998
+29. Dezember 1961
+3. Februar
+1962
+12. März
+1961
+18. August
+1961
+30. November 1968
+22. Dezember 2006
+17. November 1991
+7. August
+1956
+9. März
+2000
+10. März
+1958
+4. Februar
+1965
+3. Juni
+2006
+7. August
+1956
+24. Oktober
+2008
+25. Februar
+1960
 
 16
-
-Inkrafttreten
-
-1967
-1959
-1957
-1958
-1970 B
-1957
-1962
-1961 B
-1998 B
-1997 N
-1973 B
-1995 B
-1998 B
-1961 B
-1992 N
-1957
-1969 B
-2003 B
-1960
-1957
-1960 B
-1998 B
-1961
-1961 B
-1960 B
-1961 B
-1968 B
-1997 N
-1956
-1999 B
-1957
-1964 B
-1956
-1959
-1958
-1976 B
-1961 B
-1961
-1977 B
-1964
-1959 B
-1962 B
-2004 B
-1989 B
-
-21. März
-22. September
-3. Januar
-9. August
-6. Mai
-2. Januar
-4. Juli
-12. Januar
-11. März
-21. Dezember
-31. Oktober
-3. Oktober
-18. September
-18. Juli
-8. Oktober
-26. Februar
-6. September
-19. März
-1. September
-19. Februar
-28. Juli
-27. Oktober
-29. Dezember
-3. Februar
-12. März
-18. August
-30. November
-17. November
-7. August
-9. März
-10. März
-4. Februar
-7. August
-25. Februar
-14. Januar
-6. März
-5. September
-19. Dezember
-26. Januar
-25. Juni
-27. Juni
-17. Oktober
-9. Februar
-21. Oktober
-
-1968
-1959
-1958
-1958
-1970
-1958
-1962
-1962
-1999
-1991
-1973
-1995
-1998
-1961
-1991
-1958
-1969
-2004
-1960
-1958
-1960
-1998
-1961
-1962
-1961
-1961
-1968
-1991
-1956
-2000
-1958
-1965
-1956
-1960
-1959
-1977
-1961
-1961
-1978
-1964
-1959
-1962
-2005
-1989
 
 0.520.3
 
@@ -1204,6 +1125,18 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Niederlande
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Panama
+Paraguay
+Peru
 Polen
 Portugal
 Ruanda
@@ -1227,6 +1160,7 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Tschad
 Tschechische Republik
 Tunesien
 Türkei
@@ -1235,146 +1169,189 @@ Ungarn
 Uruguay
 Usbekistan
 Venezuela
-Zypern
 
-6. August
-4. August
-28. Dezember
-21. März
-4. Januar
-9. Februar
-20. Januar
-22. Januar
-15. Mai
-17. Juni
-11. September
-8. Oktober
-9. Juni
-31. März
-5. November
-7. Juli
-11. Mai
-18. Dezember
-23. Juli
-6. März
-28. August
-23. September
-2. Mai
-26. März
-28. Januar
-15. Dezember
-6. Februar
-17. Mai
-24. September
-21. Februar
-9. Mai
-9. September
-
-Inkrafttreten
-
-1956
-2000
-2000 B
+14. Oktober
 1958
-1957
-1956
-1971 B
-1985 B
-1962 B
-1987 B
-2001 N
-2003 B
-1998 B
-1993 N
-1992 N
-1960
-2004 B
-2003 B
-1970 B
-1958
-1992 N
-1971 B
-1958 B
-1993 N
-1981 B
-1965 B
-1957
-1956
-1999
-1996 B
-2005 B
-1964 B
-
-6. November
-4. November
-28. März
-21. Juni
-4. April
-7. August
-20. April
-22. April
-15. August
-17. September
-27. April
-8. Januar
-9. September
-1. Januar
-25. Juni
-7. Oktober
-11. August
-18. März
-23. Oktober
-6. Juni
-21. Dezember
-23. Dezember
-2. August
-1. Januar
-28. April
-15. März
-6. Mai
-17. August
-24. Dezember
-21. Mai
-9. August
-9. Dezember
-
-1956
-2000
-2001
-1958
-1957
-1956
-1971
-1985
-1962
-1987
-1992
-2004
-1998
-1993
-1991
-1960
-2004
-2004
-1970
-1958
-1991
-1971
-1958
-1993
-1981
-1966
-1957
-1956
-1999
-1996
-2005
+6. Dezember 1976 B
+5. Juni
+1961 B
+19. September 1961
+26. Oktober
+1977 B
+25. März
 1964
+27. März
+1959 B
+17. Juli
+1962 B
+9. November 2004 B
+21. Juli
+1989 B
+6. August
+1956
+4. August
+2000
+28. Dezember 2000 B
+21. März
+1958
+4. Januar
+1957
+9. Februar
+1956
+20. Januar
+1971 B
+22. Januar
+1985 B
+15. Mai
+1962 B
+17. Juni
+1987 B
+11. September 2001 N
+8. Oktober
+2003 B
+9. Juni
+1998 B
+31. März
+1993 N
+5. November 1992 N
+7. Juli
+1960
+11. Mai
+2004 B
+18. Dezember 2003 B
+23. Juli
+1970 B
+6. März
+1958
+28. August
+1992 N
+23. September 1971 B
+2. Mai
+1958 B
+17. Juni
+2008 B
+26. März
+1993 N
+28. Januar
+1981 B
+15. Dezember 1965 B
+6. Februar
+1957
+17. Mai
+1956
+24. September 1999
+21. Februar
+1996 B
+9. Mai
+2005 B
+
+14. Januar
+1959
+6. März
+1977
+5. September 1961
+19. Dezember 1961
+26. Januar
+1978
+25. Juni
+1964
+27. Juni
+1959
+17. Oktober
+1962
+9. Februar
+2005
+21. Oktober
+1989
+6. November 1956
+4. November 2000
+28. März
+2001
+21. Juni
+1958
+4. April
+1957
+7. August
+1956
+20. April
+1971
+22. April
+1985
+15. August
+1962
+17. September 1987
+27. April
+1992
+8. Januar
+2004
+9. September 1998
+1. Januar
+1993
+25. Juni
+1991
+7. Oktober
+1960
+11. August
+2004
+18. März
+2004
+23. Oktober
+1970
+6. Juni
+1958
+21. Dezember 1991
+23. Dezember 1971
+2. August
+1958
+17. September 2008
+1. Januar
+1993
+28. April
+1981
+15. März
+1966
+6. Mai
+1957
+17. August
+1956
+24. Dezember 1999
+21. Mai
+1996
+9. August
+2005
 
 17
 
 0.520.3
 
+Schutz von Kulturgut
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Zypern
+
+13. Juni
+2009
+9. September 1964 B
+
+13. Juni
+2009
+9. Dezember 1964
+
+a
+
+b
+
 18
 
-Schutz von Kulturgut
+Das Übereinkommen gilt für die Insel Mauritius, Rodrigues, Agalega, Tromelin,
+Cargados Carjos und den Archipel Chagos, einschliesslich Diego Garcia und jedwede
+andere Insel im Hoheitsgebiet des Staates Mauritius.
+Das Übereinkommen gilt nicht für Tokelau.
