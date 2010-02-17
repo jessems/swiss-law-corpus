@@ -4,14 +4,13 @@ sr: "0.520.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071"
 title: "Protocollo dell'Aia del 14 maggio 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20060920-it-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1033_1068_1071/20100218/it/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1033_1068_1071-20100218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.520.32
+Traduzione1
 
 Protocollo dell’Aia
 per la protezione dei beni culturali
@@ -21,7 +20,7 @@ Approvato dall’Assemblea federale il 15 marzo 19622
 Istrumento di ratificazione depositato dalla Svizzera il 15 maggio 1962
 Entrato in vigore per la Svizzera il 15 agosto 1962
 
-(Stato 28 novembre 2006)
+(Stato 18 febbraio 2010)
 
 Le Alte Parti contraenti hanno convenuto quanto segue:
 I
@@ -31,9 +30,7 @@ definiti nell’articolo 1 della Convenzione per la protezione dei beni cultural
 di conflitto armato, firmata all’Aia il 14 maggio 19543.
 2. Ogni Alta Parte contraente si obbliga a porre sotto sequestro i beni culturali
 importati sul suo territorio o provenienti direttamente o indirettamente da qualsiasi
-territorio occupato. Il sequestro sarà ordinato d’ufficio al momento
-dell’importazione, oppure, in difetto d’un tale provvedimento, a richiesta delle
-autorità del territorio occupato.
+territorio occupato. Il sequestro sarà ordinato d’ufficio al momento dell’importazione, oppure, in difetto d’un tale provvedimento, a richiesta delle autorità del territorio occupato.
 3. Ogni Alta Parte contraente si obbliga a consegnare alla fine delle ostilità alle
 autorità competenti del territorio precedentemente occupato i beni culturali che si
 trovano presso di essa, qualora siano stati esportati in violazione del principio del
@@ -61,8 +58,7 @@ Protezione dei beni culturali
 II
 5. Cessate le ostilità, i beni culturali provenienti dal territorio di un’Alta Parte
 contraente e da essa depositati nel territorio di un’altra Alta Parte contraente, al fine
-di proteggerli contro i pericoli di un conflitto armato, saranno da quest’ultima
-consegnati alle autorità competenti del territorio di provenienza.
+di proteggerli contro i pericoli di un conflitto armato, saranno da quest’ultima consegnati alle autorità competenti del territorio di provenienza.
 III
 6. Il presente Protocollo recherà la data del 14 maggio 1954 e rimarrà aperto sino al
 31 dicembre 1954 alla firma di tutti gli Stati invitati alla Conferenza adunata all’Aia
@@ -109,7 +105,7 @@ affinché sia effettivamente applicato nel termine di sei mesi.
 
 RS 0.520.3
 
-Protocollo dell’Aia
+Prot. dell’Aia
 
 b)
 
@@ -155,7 +151,8 @@ alla Conferenza e accettati da ciascuna delle Alte Parti contraenti.
 
 d)
 
-L’accettazione, da parte delle Alte Parti contraenti, degli emendamenti approvati dalla Conferenza prevista nelle lettere b e c, sarà fatto mediante il
+L’accettazione, da parte delle Alte Parti contraenti, degli emendamenti
+approvati dalla Conferenza prevista nelle lettere b e c, sarà fatto mediante il
 deposito di uno strumento formale presso il Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
 
 e)
@@ -188,9 +185,9 @@ RS 0.120
 
 0.520.32
 
-Protocollo dell’Aia
+Prot. dell’Aia
 
-Campo d’applicazione il 20 settembre 20066
+Campo di applicazione il 18 febbraio 20106
 Stati partecipanti
 
 Ratifica
@@ -199,10 +196,14 @@ Dichiarazione di
 successione (S)
 
 Albania
+Arabia Saudita
+Argentina
 Armenia
 Austria
 Azerbaigian
+Bahrein
 Bangladesh
+Barbados
 Belarus
 Belgio
 Bosnia e Erzegovina
@@ -212,6 +213,8 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
+Cile
 Cina
 Cipro
 Colombia
@@ -220,6 +223,7 @@ Costa Rica
 Croazia
 Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -230,17 +234,16 @@ Gabon
 Georgia
 Germania
 Ghana
-Giordania
-Grecia
-Guatemala
-Guinea
-Honduras
 
 20 dicembre
+6 novembre
+10 maggio
 5 settembre
 25 marzo
 20 settembre
+26 agosto
 23 giugno
+2 ottobre
 7 maggio
 16 settembre
 12 luglio
@@ -250,6 +253,8 @@ Honduras
 4 aprile
 12 ottobre
 29 novembre
+26 marzo
+11 settembre
 5 gennaio
 9 settembre
 18 giugno
@@ -258,6 +263,7 @@ Honduras
 6 luglio
 26 novembre
 26 marzo
+21 marzo
 8 febbraio
 17 agosto
 27 marzo
@@ -268,21 +274,20 @@ Honduras
 4 novembre
 11 agosto
 25 luglio
-2 ottobre
-9 febbraio
-19 maggio
-11 dicembre
-25 ottobre
 
 6
 
 Entrata in vigore
 
 1960 A
+2007 A
+2007 A
 1993 S
 1964
 1993 A
+2008 A
 2006 A
+2008 A
 1957
 1960
 1993 S
@@ -292,6 +297,8 @@ Entrata in vigore
 1962
 1961 A
 2005 A
+1993 S
+2008
 2000 A
 1964 A
 1998 A
@@ -300,6 +307,7 @@ Entrata in vigore
 1992 S
 1957
 2003
+2002 A
 1961
 1955
 2002
@@ -310,17 +318,16 @@ Entrata in vigore
 1992 S
 1967
 1960 A
-1957
-1981
-1994 A
-1961 A
-2002 A
 
 20 marzo
+6 febbraio
+10 agosto
 21 dicembre
 25 giugno
 20 dicembre
+26 novembre
 23 settembre
+2 gennaio
 7 agosto
 16 dicembre
 6 marzo
@@ -330,6 +337,8 @@ Entrata in vigore
 4 luglio
 12 gennaio
 28 febbraio
+1° gennaio
+11 dicembre
 5 aprile
 9 dicembre
 18 settembre
@@ -338,6 +347,7 @@ Entrata in vigore
 8 ottobre
 26 febbraio
 26 giugno
+21 giugno
 8 maggio
 7 agosto
 27 giugno
@@ -348,17 +358,16 @@ Entrata in vigore
 21 dicembre
 11 novembre
 25 ottobre
-2 gennaio
-9 maggio
-19 agosto
-11 marzo
-25 gennaio
 
 1961
+2008
+2007
 1991
 1964
 1993
+2008
 2006
+2009
 1957
 1960
 1992
@@ -368,6 +377,8 @@ Entrata in vigore
 1962
 1962
 2006
+1993
+2008
 2000
 1964
 1998
@@ -376,6 +387,7 @@ Entrata in vigore
 1991
 1958
 2003
+2002
 1961
 1956
 2002
@@ -386,16 +398,9 @@ Entrata in vigore
 1991
 1967
 1960
-1958
-1981
-1994
-1962
-2003
 
-Completa quelli in RU 1962 1074, 1971 1822, 1979 962, 1982 1319, 1985 1614,
-1987 1038, 1989 348 e 2005 1217.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
@@ -410,6 +415,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giappone*
+Giordania
+Grecia
+Guatemala
+Guinea
+Honduras
 India
 Indonesia
 Iran
@@ -432,6 +443,7 @@ Marocco
 Messico
 Moldova
 Monaco
+Montenegro
 Myanmar
 Nicaragua
 Niger
@@ -444,17 +456,16 @@ Paraguay
 Perù
 Polonia
 Portogallo
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Russia
 San Marino
-Santa Sede
-Senegal
-Serbia e Montenegro
-Siria
-Slovacchia
 
+10 settembre
+2 ottobre
+9 febbraio
+19 maggio
+11 dicembre
+25 ottobre
 16 giugno
 26 luglio
 22 giugno
@@ -477,6 +488,7 @@ Slovacchia
 7 maggio
 9 dicembre
 10 dicembre
+26 aprile
 10 febbraio
 25 novembre
 6 dicembre
@@ -489,21 +501,20 @@ Slovacchia
 21 luglio
 6 agosto
 18 febbraio
-26 marzo
-21 marzo
 21 marzo
 4 gennaio
 9 febbraio
-24 febbraio
-17 giugno
-11 settembre
-6 marzo
-31 marzo
 
 6
 
 Entrata in vigore
 
+2007 A
+1957
+1981
+1994 A
+1961 A
+2002 A
 1958
 1967
 1959
@@ -526,6 +537,7 @@ Entrata in vigore
 1956
 1999 A
 1957
+2007 S
 1956
 1959
 1976 A
@@ -538,17 +550,16 @@ Entrata in vigore
 1989 A
 1956
 2005 A
-1993 S
-2002 A
 1958 A
 1957
 1956
-1958 A
-1987 A
-2001 S
-1958
-1993 S
 
+10 dicembre
+2 gennaio
+9 maggio
+19 agosto
+11 marzo
+25 gennaio
 16 settembre
 26 ottobre
 22 settembre
@@ -571,6 +582,7 @@ Entrata in vigore
 7 agosto
 9 marzo
 10 marzo
+3 giugno
 7 agosto
 25 febbraio
 6 marzo
@@ -583,17 +595,16 @@ Entrata in vigore
 21 ottobre
 6 novembre
 18 maggio
-1° gennaio
-21 giugno
 21 giugno
 4 aprile
 7 agosto
-24 maggio
-17 settembre
-27 aprile
-6 giugno
-1° gennaio
 
+2007
+1958
+1981
+1994
+1962
+2003
 1958
 1967
 1959
@@ -616,6 +627,7 @@ Entrata in vigore
 1956
 2000
 1958
+2006
 1956
 1960
 1977
@@ -628,20 +640,13 @@ Entrata in vigore
 1989
 1956
 2005
-1993
-2002
 1958
 1957
 1956
-1958
-1987
-1992
-1958
-1993
 
 0.520.32
 
-Protocollo dell’Aia
+Prot. dell’Aia
 
 Stati partecipanti
 
@@ -650,6 +655,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Santa Sede
+Senegal
+Serbia
+Siria
+Slovacchia
 Slovenia
 Spagna
 Svezia
@@ -663,6 +673,11 @@ Ungheria
 Uruguay
 Yemen
 
+24 febbraio
+17 giugno
+11 settembre
+6 marzo
+31 marzo
 5 novembre
 26 giugno
 22 gennaio
@@ -676,8 +691,15 @@ Yemen
 24 settembre
 6 febbraio
 
+*
+
 Entrata in vigore
 
+1958 A
+1987 A
+2001 S
+1958
+1993 S
 1992 S
 1992
 1985 A
@@ -691,6 +713,11 @@ Entrata in vigore
 1999
 1970 A
 
+24 maggio
+17 settembre
+27 aprile
+6 giugno
+1° gennaio
 25 giugno
 26 settembre
 22 aprile
@@ -704,6 +731,11 @@ Entrata in vigore
 24 dicembre
 6 maggio
 
+1958
+1987
+1992
+1958
+1993
 1991
 1992
 1985
@@ -716,6 +748,13 @@ Entrata in vigore
 1956
 1999
 1970
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per
+l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
+(vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 7
 
