@@ -4,8 +4,8 @@ sr: "0.520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045"
 title: "Convention de La Haye du 14 mai 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20060920-fr-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1007_1041_1045/20100218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1962-1007_1041_1045-20100218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 15 mars 19621
 Instrument d’adhésion déposé par la Suisse le 15 mai 1962
 Entrée en vigueur pour la Suisse le 15 août 1962
 
-(Etat le 28 novembre 2006)
+(Etat le 18 février 2010)
 
 Les Hautes Parties contractantes,
 Constatant que les biens culturels ont subi de graves dommages au cours des derniers conflits et qu’ils sont, par suite du développement de la technique de la guerre,
@@ -39,16 +39,15 @@ le temps de paix par des mesures tant nationales qu’internationales,
 Résolues à prendre toutes les dispositions possibles pour protéger les biens culturels,
 Sont convenues des dispositions qui suivent:
 
-RO 1962 1041; FF 1961 II 1197
-RO 1962 1039
-RS 0.515.111
-RS 0.515.112
-La Suisse n’est pas partie à ce pacte.
-
+RO 1962 1041
 1
+RO 1962 1039
 2
+RS 0.515.111
 3
+RS 0.515.112
 4
+La Suisse n’est pas partie à ce pacte.
 
 1
 
@@ -69,16 +68,18 @@ a)
 les biens, meubles ou immeubles, qui présentent une grande importance pour
 le patrimoine culturel des peuples, tels que les monuments d’architecture,
 d’art ou d’histoire, religieux ou laïques, les sites archéologiques, les ensembles de constructions qui, en tant que tels, présentent un intérêt historique ou
-artistique, les œuvres d’art, les manuscrits, livres et autres objets d’intérêt artistique, historique ou archéologique, ainsi que les collections scientifiques
+artistique, les œuvres d’art, les manuscrits, livres et autres objets d’intérêt
+artistique, historique ou archéologique, ainsi que les collections scientifiques
 et les collections importantes de livres, d’archives ou de reproductions des
 biens définis ci-dessus;
 
 b)
 
 les édifices dont la destination principale et effective est de conserver ou
-d’exposer les biens culturels meubles définis à l’alinéa a, tels que les musées, les grandes bibliothèques, les dépôts d’archives, ainsi que les refuges
-destinés à abriter, en cas de conflit armé, les biens culturels meubles définis
-à l’alinéa a;
+d’exposer les biens culturels meubles définis à l’alinéa a, tels que les
+musées, les grandes bibliothèques, les dépôts d’archives, ainsi que les
+refuges destinés à abriter, en cas de conflit armé, les biens culturels meubles
+définis à l’alinéa a;
 
 c)
 
@@ -134,7 +135,8 @@ les efforts des autorités nationales compétentes du territoire occupé à l’
 d’assurer la sauvegarde et la conservation de ses biens culturels.
 2. Si une intervention urgente est nécessaire pour la conservation des biens culturels
 situés en territoire occupé et endommagés par des opérations militaires, et si les
-autorités nationales compétentes ne peuvent pas s’en charger, la Puissance occupante prend, autant que possible, les mesures conservatoires les plus nécessaires
+autorités nationales compétentes ne peuvent pas s’en charger, la Puissance
+occupante prend, autant que possible, les mesures conservatoires les plus nécessaires
 en étroite collaboration avec ces autorités.
 3. Toute Haute Partie contractante dont le gouvernement est considéré par les membres d’un mouvement de résistance comme leur gouvernement légitime, attirera si
 possible l’attention de ces membres sur l’obligation d’observer celles des dispositions de la Convention qui ont trait au respect des biens culturels.
@@ -142,8 +144,8 @@ Art. 6
 
 Signalisation des biens culturels
 
-Conformément aux dispositions de l’article 16, les biens culturels peuvent être
-munis d’un signe distinctif de nature à faciliter leur identification.
+Conformément aux dispositions de l’art. 16, les biens culturels peuvent être munis
+d’un signe distinctif de nature à faciliter leur identification.
 Art. 7
 
 Mesures d’ordre militaire
@@ -191,11 +193,13 @@ avec les opérations militaires, le cantonnement du personnel militaire ou la pr
 des biens culturels énumérés au paragraphe premier, par des gardiens armés spécialement habilités à cet effet, ou la présence auprès de ce bien culturel de forces de
 police normalement chargées d’assurer l’ordre public.
 5. Si l’un des biens culturels énumérés au premier paragraphe du présent article est
-situé près d’un objectif militaire important au sens de ce paragraphe, il peut néanmoins être mis sous protection spéciale si la Haute Partie contractante qui en présente la demande s’engage à ne faire, en cas de conflit armé, aucun usage de
-l’objectif en cause, et notamment, s’il s’agit d’un port, d’une gare ou d’un aérodrome, à en détourner tout trafic. Dans ce cas, le détournement doit être organisé dès
-le temps de paix.
+situé près d’un objectif militaire important au sens de ce paragraphe, il peut néanmoins être mis sous protection spéciale si la Haute Partie contractante qui en présente la demande s’engage à ne faire, en cas de conflit armé, aucun usage de l’objectif
+en cause, et notamment, s’il s’agit d’un port, d’une gare ou d’un aérodrome, à en
+détourner tout trafic. Dans ce cas, le détournement doit être organisé dès le temps de
+paix.
 6. La protection spéciale est accordée aux biens culturels par leur inscription au
-«Registre international des biens culturels sous protection spéciale». Cette inscription ne peut être effectuée que conformément aux dispositions de la présente Convention et dans les conditions prévues au Règlement d’exécution5.
+«Registre international des biens culturels sous protection spéciale». Cette inscription ne peut être effectuée que conformément aux dispositions de la présente
+Convention et dans les conditions prévues au Règlement d’exécution5.
 
 5
 
@@ -213,8 +217,8 @@ Immunité des biens culturels sous protection spéciale
 
 Les Hautes Parties contractantes s’engagent à assurer l’immunité des biens culturels
 sous protection spéciale en s’interdisant, dès l’inscription au Registre international,
-tout acte d’hostilité à leur égard et, sauf dans les cas prévus au paragraphe 5 de
-l’article 8, toute utilisation de ces biens ou de leurs abords à des fins militaires.
+tout acte d’hostilité à leur égard et, sauf dans les cas prévus au par. 5 de l’art. 8, toute
+utilisation de ces biens ou de leurs abords à des fins militaires.
 Art. 10
 
 Signalisation et contrôle
@@ -226,7 +230,7 @@ Art. 11
 Levée de l’immunité
 
 1. Si l’une des Hautes Parties contractantes commet relativement à un bien culturel
-sous protection spéciale une violation des engagements pris en vertu de l’article 9, la
+sous protection spéciale une violation des engagements pris en vertu de l’art. 9, la
 Partie adverse est, aussi longtemps que cette violation subsiste, dégagée de son
 obligation d’assurer l’immunité du bien considéré. Cependant, chaque fois qu’Elle le
 peut, Elle fait préalablement la sommation de mettre fin à cette violation dans un
@@ -269,7 +273,7 @@ Protection des biens culturels
 
 2. Le transport sous protection spéciale est réalisé sous la surveillance de caractère
 international prévue au Règlement d’exécution et muni du signe distinctif défini à
-l’article 16.
+l’art. 16.
 3. Les Hautes Parties contractantes s’interdisent tout acte d’hostilité à l’égard d’un
 transport sous protection spéciale.
 Art. 13
@@ -277,10 +281,10 @@ Art. 13
 Transport en cas d’urgence
 
 1. Si une Haute Partie contractante estime que la sécurité de certains biens culturels
-exige leur transfert et qu’il y a une urgence telle que la procédure prévue à l’article
-12 ne peut pas être suivie, notamment au début d’un conflit armé, le transport peut
-être muni du signe distinctif défini à l’article 16, à moins qu’il n’ait fait l’objet d’une
-demande d’immunité au sens de l’article 12 et que la dite demande n’ait été refusée.
+exige leur transfert et qu’il y a une urgence telle que la procédure prévue à l’art. 12
+ne peut pas être suivie, notamment au début d’un conflit armé, le transport peut être
+muni du signe distinctif défini à l’art. 16, à moins qu’il n’ait fait l’objet d’une
+demande d’immunité au sens de l’art. 12 et que la dite demande n’ait été refusée.
 Autant que possible, notification du transport doit être faite aux Parties adverses. Un
 transport vers le territoire d’un autre pays ne peut en aucun cas être muni du signe
 distinctif si l’immunité ne lui a pas été accordée expressément.
@@ -294,8 +298,8 @@ Immunité de saisie, de capture et de prise
 1. Jouissent de l’immunité de saisie, de capture et de prise:
 a)
 
-les biens culturels bénéficiant de la protection prévue à l’article 12 ou de
-celle prévue à l’article 13,
+les biens culturels bénéficiant de la protection prévue à l’art. 12 ou de celle
+prévue à l’art. 13,
 
 b)
 
@@ -331,7 +335,7 @@ sautoir de bleu-roi et de blanc (un écusson formé d’un carré bleu-roi dont 
 angles s’inscrit dans la pointe de l’écusson, et d’un triangle bleu-roi au-dessus du
 carré, les deux délimitant un triangle blanc de chaque côté).
 2. Le signe est employé isolé ou répété trois fois en formation triangulaire (un signe
-en bas), dans les conditions prévues à l’article 17.
+en bas), dans les conditions prévues à l’art. 17.
 Art. 17
 
 Usage du signe
@@ -343,8 +347,8 @@ les biens culturels immeubles sous protection spéciale;
 
 b)
 
-les transports de biens culturels, dans les conditions prévues aux articles 12
-et 13,
+les transports de biens culturels, dans les conditions prévues aux art. 12 et
+13,
 
 c)
 
@@ -422,7 +426,13 @@ Règlement d’exécution
 
 Les modalités d’application de la présente Convention sont déterminées dans le
 Règlement d’exécution10 qui en est partie intégrante.
+Art. 21
 
+Puissances protectrices
+
+La présente Convention et son Règlement d’exécution11 sont appliqués avec le
+concours des Puissances protectrices chargées de sauvegarder les intérêts des Parties
+au conflit.
 10
 
 8
@@ -431,16 +441,9 @@ RS 0.520.31
 
 Convention de La Haye
 
-Art. 21
+Art. 22
 
 0.520.3
-
-Puissances protectrices
-
-La présente Convention et son Règlement d’exécution11 sont appliqués avec le
-concours des Puissances protectrices chargées de sauvegarder les intérêts des Parties
-au conflit.
-Art. 22
 
 Procédure de conciliation
 
@@ -455,8 +458,7 @@ biens culturels, éventuellement sur un territoire neutre convenablement choisi.
 Parties au conflit sont tenues de donner suite aux propositions de réunion qui leur
 sont faites. Les Puissances protectrices proposent à l’agrément des Parties au conflit
 une personnalité appartenant à une Puissance neutre, ou présentée par le Directeur
-général de l’Organisation des Nations Unies pour l’éducation, la science et la
-culture, qui est appelée à participer à cette réunion en qualité de président.
+général de l’Organisation des Nations Unies pour l’éducation, la science et la culture, qui est appelée à participer à cette réunion en qualité de président.
 Art. 23
 
 Concours de l’UNESCO
@@ -476,21 +478,7 @@ Accords spéciaux
 question qu’il leur paraît opportun de régler séparément.
 2. Il ne peut être conclu aucun accord spécial diminuant la protection assurée par la
 présente Convention aux biens culturels et au personnel qui leur est affecté.
-
-11
-12
-13
-
-RS 0.520.31
-RS 0.520.31
-RS 0.520.31
-
-9
-
-0.520.3
 Art. 25
-
-Protection des biens culturels
 
 Diffusion de la Convention
 
@@ -499,6 +487,23 @@ temps de paix et en temps de conflit armé, le texte de la présente Convention 
 son Règlement d’exécution14 dans leur pays respectifs. Elles s’engagent notamment
 à en incorporer l’étude dans les programmes d’instruction militaire et, si possible,
 civile, de telle manière que les principes en puissent être connus de l’ensemble de la
+
+11
+12
+13
+14
+
+RS 0.520.31
+RS 0.520.31
+RS 0.520.31
+RS 0.520.31
+
+9
+
+0.520.3
+
+Protection des biens culturels
+
 population, en particulier des forces armées et du personnel affecté à la protection
 des biens culturels.
 Art. 26
@@ -524,7 +529,9 @@ un cinquième au moins des Hautes Parties contractantes le demandent.
 Convention ou son Règlement d’exécution16, la réunion a pour attributions d’étudier
 les problèmes relatifs à l’application de la Convention et de son Règlement
 d’exécution, et de formuler des recommandations à ce propos.
-3. La réunion peut en outre procéder à la revision de la Convention ou de son Règlement d’exécution si la majorité des Hautes Parties contractantes se trouve représentée, et conformément aux dispositions de l’article 39.
+3. La réunion peut en outre procéder à la revision de la Convention ou de son
+Règlement d’exécution si la majorité des Hautes Parties contractantes se trouve
+représentée, et conformément aux dispositions de l’art. 39.
 Art. 28
 
 Sanctions
@@ -534,20 +541,6 @@ de droit pénal, toutes mesures nécessaires pour que soient recherchées et fra
 sanctions pénales ou disciplinaires les personnes, quelle que soit leur nationalité, qui
 ont commis ou donné l’ordre de commettre une infraction à la présente Convention.
 
-14
-15
-16
-
-10
-
-RS 0.520.31
-RS 0.520.31
-RS 0.520.31
-
-Convention de La Haye
-
-0.520.3
-
 Dispositions finales
 Art. 29
 
@@ -555,6 +548,19 @@ Langues
 
 1. La présente Convention est établie en anglais, en espagnol, en français et en
 russe, les quatre textes faisant également foi.
+
+15
+16
+
+10
+
+RS 0.520.31
+RS 0.520.31
+
+Convention de La Haye
+
+0.520.3
+
 2. L’Organisation des Nations Unies pour l’éducation, la science et la culture fera
 établir des traductions dans les autres langues officielles de sa Conférence générale.
 Art. 30
@@ -568,7 +574,8 @@ Art. 31
 
 Ratification
 
-1. La présente Convention sera soumise à la ratification des Etats signataires conformément à leurs procédures constitutionnelles respectives.
+1. La présente Convention sera soumise à la ratification des Etats signataires
+conformément à leurs procédures constitutionnelles respectives.
 2. Les instruments de ratification seront déposés auprès du Directeur général de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 Art. 32
@@ -576,8 +583,8 @@ Art. 32
 Adhésion
 
 A dater du jour de son entrée en vigueur, la présente Convention sera ouverte à
-l’adhésion de tous les Etats visés à l’article 30, non signataires, de même qu’à celle
-de tout autre Etat invité à y adhérer par le Conseil exécutif de l’Organisation des
+l’adhésion de tous les Etats visés à l’art. 30, non signataires, de même qu’à celle de
+tout autre Etat invité à y adhérer par le Conseil exécutif de l’Organisation des
 Nations Unies pour l’éducation, la science et la culture. L’adhésion se fera par le
 dépôt d’un instrument d’adhésion auprès du Directeur général de l’Organisation des
 Nations Unies pour l’éducation, la science et la culture.
@@ -589,17 +596,12 @@ Entrée en vigueur
 de ratification auront été déposés.
 2. Ultérieurement, elle entrera en vigueur, pour chaque Haute Partie contractante,
 trois mois après le dépôt de son instrument de ratification ou d’adhésion.
-3. Les situations prévues aux articles 18 et 19 donneront effet immédiat aux ratifications et aux adhésions déposées par les Parties au conflit avant ou après le début des
+3. Les situations prévues aux art. 18 et 19 donneront effet immédiat aux ratifications
+et aux adhésions déposées par les Parties au conflit avant ou après le début des
 hostilités ou de l’occupation. Dans ces cas le Directeur général de l’Organisation des
 Nations Unies pour l’éducation, la science et la culture fera, par la voie la plus
-rapide, les communications prévues à l’article 38.
-
-11
-
-0.520.3
+rapide, les communications prévues à l’art. 38.
 Art. 34
-
-Protection des biens culturels
 
 Mise en application effective
 
@@ -609,7 +611,13 @@ effective dans un délai de six mois.
 2. Ce délai sera de six mois à compter du dépôt de l’instrument de ratification ou
 d’adhésion, pour tous les Etats qui déposeraient leur instrument de ratification ou
 d’adhésion après la date d’entrée en vigueur de la Convention.
+
+11
+
+0.520.3
 Art. 35
+
+Protection des biens culturels
 
 Extension territoriale de la Convention
 
@@ -627,16 +635,15 @@ Relation avec les Conventions antérieures
 concernant les lois et coutumes de la guerre sur terre (IV) et concernant le bombardement par des forces navales en temps de guerre (IX)17, qu’il s’agisse de celles du
 29 juillet 1899 ou de celles du 18 octobre 1907, et qui sont Parties à la présente
 Convention, cette dernière complétera la susdite Convention (IX) et le Règlement
-annexé à la susdite Convention (IV) et remplacera le signe défini à l’article 5 de la
-susdite Convention (IX) par le signe défini à l’article 16 de la présente Convention
-pour les cas dans lesquels celle-ci et son Règlement d’exécution18 prévoient l’emploi
-de ce signe distinctif.
+annexé à la susdite Convention (IV) et remplacera le signe défini à l’art. 5 de la
+susdite Convention (IX) par le signe défini à l’art. 16 de la présente Convention pour
+les cas dans lesquels celle-ci et son Règlement d’exécution18 prévoient l’emploi de
+ce signe distinctif.
 2. Dans les rapports entre Puissances liées par le Pacte de Washington du 15 avril
 193519 pour la protection d’institutions artistiques et scientifiques et de monuments
-historiques (Pacte Roerich) et qui sont Parties à la présente Convention, cette dernière complétera le Pacte Roerich et remplacera le drapeau distinctif défini à
-l’Article III du Pacte par le signe défini à l’article 16 de la présente Convention, pour
-les cas dans lesquels celle-ci et son Règlement d’exécution prévoient l’emploi de ce
-signe distinctif.
+historiques (Pacte Roerich) et qui sont Parties à la présente Convention, cette dernière complétera le Pacte Roerich et remplacera le drapeau distinctif défini à l’Art. III
+du Pacte par le signe défini à l’art. 16 de la présente Convention, pour les cas dans
+lesquels celle-ci et son Règlement d’exécution prévoient l’emploi de ce signe distinctif.
 Art. 37
 
 Dénonciation
@@ -644,6 +651,11 @@ Dénonciation
 1. Chacune des Hautes Parties contractantes aura la faculté de dénoncer la présente
 Convention en son nom propre ou au nom de tout territoire dont elle assure les
 relations internationales.
+2. La dénonciation sera notifiée par un instrument écrit déposé auprès du Directeur
+général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
+3. La dénonciation prendra effet une année après réception de l’instrument de
+dénonciation. Si toutefois, au moment de l’expiration de cette année, la Partie dénonçante se trouve impliquée dans un conflit armé, l’effet de la dénonciation demeurera suspendu jusqu’à la fin des hostilités et en tout cas aussi longtemps que les
+opérations de rapatriement des biens culturels ne seront pas terminées.
 
 17
 18
@@ -657,21 +669,16 @@ La Suisse n’est pas partie à ce pacte.
 
 Convention de La Haye
 
-0.520.3
-
-2. La dénonciation sera notifiée par un instrument écrit déposé auprès du Directeur
-général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
-3. La dénonciation prendra effet une année après réception de l’instrument de dénonciation. Si toutefois, au moment de l’expiration de cette année, la Partie dénonçante se trouve impliquée dans un conflit armé, l’effet de la dénonciation demeurera
-suspendu jusqu’à la fin des hostilités et en tout cas aussi longtemps que les opérations de rapatriement des biens culturels ne seront pas terminées.
 Art. 38
+
+0.520.3
 
 Notifications
 
-Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture informera les Etats visés aux articles 30 et 32, ainsi que
-l’Organisation des Nations Unies, du dépôt de tous les instruments de ratification,
-d’adhésion ou d’acceptation mentionnés aux articles 31, 32 et 39, de même que des
-notifications et dénonciations respectivement prévues aux articles 35, 37 et 39.
+Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture informera les Etats visés aux art. 30 et 32, ainsi que l’Organisation
+des Nations Unies, du dépôt de tous les instruments de ratification, d’adhésion ou
+d’acceptation mentionnés aux art. 31, 32 et 39, de même que des notifications et
+dénonciations respectivement prévues aux art. 35, 37 et 39.
 Art. 39
 
 Revision de la Convention et de son Règlement d’exécution
@@ -680,7 +687,8 @@ Revision de la Convention et de son Règlement d’exécution
 présente Convention et à son Règlement d’exécution20. Tout amendement ainsi
 proposé sera communiqué au Directeur général de l’Organisation des Nations Unies
 pour l’éducation, la science et la culture, qui en transmettra le texte à toutes les
-Hautes Parties contractantes auxquelles il demandera en même temps de faire connaître dans les quatre mois:
+Hautes Parties contractantes auxquelles il demandera en même temps de faire
+connaître dans les quatre mois:
 a)
 
 si Elles désirent qu’une conférence soit convoquée pour étudier l’amendement proposé;
@@ -700,9 +708,15 @@ paragraphe du présent article à toutes les Hautes Parties contractantes.
 l’éducation, la science et la culture conformément à l’alinéa b du paragraphe premier
 du présent article, informent le Directeur général qu’Elles sont d’avis d’adopter
 l’amendement sans qu’une conférence se réunisse, notification de leur décision sera
-faite par le Directeur général conformément à l’article 38. L’amendement prendra
-effet, à l’égard de toutes les Hautes Parties contractantes, dans un délai de 90 jours à
-dater de cette notification.
+faite par le Directeur général conformément à l’art. 38. L’amendement prendra effet,
+à l’égard de toutes les Hautes Parties contractantes, dans un délai de 90 jours à dater
+de cette notification.
+4. Le Directeur général convoquera une conférence des Hautes Parties contractantes
+en vue d’étudier l’amendement proposé, si la demande lui en est faite par plus d’un
+tiers des Hautes Parties contractantes.
+5. Les amendements à la Convention ou à son Règlement d’exécution soumis à la
+procédure prévue au paragraphe précédent n’entreront en vigueur qu’après avoir été
+adoptés à l’unanimité par les Hautes Parties contractantes représentées à la conférence et avoir été acceptés par chacune des Hautes Parties contractantes.
 
 20
 
@@ -714,16 +728,9 @@ RS 0.520.31
 
 Protection des biens culturels
 
-4. Le Directeur général convoquera une conférence des Hautes Parties contractantes
-en vue d’étudier l’amendement proposé, si la demande lui en est faite par plus d’un
-tiers des Hautes Parties contractantes.
-5. Les amendements à la Convention ou à son Règlement d’exécution soumis à la
-procédure prévue au paragraphe précédent n’entreront en vigueur qu’après avoir été
-adoptés à l’unanimité par les Hautes Parties contractantes représentées à la conférence et avoir été acceptés par chacune des Hautes Parties contractantes.
 6. L’acceptation par les Hautes Parties contractantes des amendements à la Convention ou à son Règlement d’exécution qui auront été adoptés par la conférence visée
-aux paragraphes 4 et 5, s’effectuera par le dépôt d’un instrument formel auprès du
-Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et
-la culture.
+aux par. 4 et 5, s’effectuera par le dépôt d’un instrument formel auprès du Directeur
+général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 7. Après l’entrée en vigueur d’amendements à la présente Convention ou à son
 Règlement d’exécution, seul le texte ainsi modifié de ladite Convention ou de son
 Règlement d’exécution restera ouvert à la ratification ou à l’adhésion.
@@ -731,9 +738,9 @@ Art. 40
 
 Enregistrement
 
-Conformément à l’article 102 de la Charte des Nations Unies21, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur
-général de l’Organisation des Nations Unies pour l’éducation, la science et la
-culture.
+Conformément à l’art. 102 de la Charte des Nations Unies21, la présente Convention
+sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de
+l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 En foi de quoi, les soussignés dûment autorisés ont signé la présente Convention.
 Fait à La Haye, le 14 mai 1954, en un seul exemplaire qui sera déposé dans les
 archives de l’Organisation des Nations Unies pour l’éducation, la science et la
@@ -751,7 +758,7 @@ RS 0.120
 
 Convention de La Haye
 
-Champ d’application le 20 septembre 200622
+Champ d’application le 18 février 201022
 Etats parties
 
 Ratification
@@ -768,6 +775,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan
+Bahreïn
 Bangladesh
 Barbade
 Bélarus
@@ -781,6 +789,7 @@ Burkina Faso
 Cambodge
 Cameroun
 Canada
+Chili
 Chine
 Chypre
 Colombie
@@ -793,10 +802,6 @@ Danemark
 Egypte
 El Salvador
 Equateur
-Erythrée
-Espagne
-Estonie
-Finlande
 
 18 décembre
 20 décembre
@@ -807,6 +812,7 @@ Finlande
 19 septembre
 25 mars
 20 septembre
+26 août
 23 juin
 9 avril
 7 mai
@@ -820,6 +826,7 @@ Finlande
 4 avril
 12 octobre
 11 décembre
+11 septembre
 5 janvier
 9 septembre
 18 juin
@@ -832,10 +839,6 @@ Finlande
 17 août
 19 juillet
 2 octobre
-6 août
-7 juillet
-4 avril
-16 septembre
 
 22
 
@@ -850,6 +853,7 @@ Entrée en vigueur
 1984
 1964
 1993 A
+2008 A
 2006 A
 2002 A
 1957
@@ -863,6 +867,7 @@ Entrée en vigueur
 1962
 1961 A
 1998 A
+2008 A
 2000 A
 1964 A
 1998 A
@@ -875,10 +880,6 @@ Entrée en vigueur
 1955
 2001 A
 1956
-2004 A
-1960
-1995 A
-1994 A
 
 18 mars
 20 mars
@@ -889,7 +890,8 @@ Entrée en vigueur
 19 décembre
 25 juin
 20 décembre
-13 septembre
+26 novembre
+23 septembre
 9 juillet
 7 août
 16 décembre
@@ -902,6 +904,7 @@ Entrée en vigueur
 4 juillet
 12 janvier
 11 mars
+11 décembre
 5 avril
 9 décembre
 18 septembre
@@ -914,10 +917,6 @@ Entrée en vigueur
 7 août
 19 octobre
 2 janvier
-6 novembre
-7 octobre
-4 juillet
-16 décembre
 
 2004
 1961
@@ -928,6 +927,7 @@ Entrée en vigueur
 1984
 1964
 1993
+2008
 2006
 2002
 1957
@@ -941,6 +941,7 @@ Entrée en vigueur
 1962
 1962
 1999
+2008
 2000
 1964
 1998
@@ -953,13 +954,9 @@ Entrée en vigueur
 1956
 2001
 1957
-2004
-1960
-1995
-1994
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 15
 
@@ -974,6 +971,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Erythrée
+Espagne
+Estonie
+Etats-Unis
+Finlande
 France
 Gabon
 Géorgie
@@ -990,6 +992,7 @@ Iran
 Iraq
 Israël
 Italie
+Japon
 Jordanie
 Kazakhstan
 Kirghizistan
@@ -1005,20 +1008,17 @@ Madagascar
 Malaisie
 Mali
 Maroc
+Mauricea
 Mexique
 Moldova
 Monaco
 Mongolie
-Myanmar
-Nicaragua
-Niger
-Nigéria
-Norvège
-Oman
-Ouzbékistan
-Pakistan
-Panama
 
+6 août
+7 juillet
+4 avril
+13 juin
+16 septembre
 7 juin
 4 décembre
 4 novembre
@@ -1035,6 +1035,7 @@ Panama
 21 décembre
 3 octobre
 9 mai
+10 juillet
 2 octobre
 14 mars
 3 juillet
@@ -1050,24 +1051,21 @@ Panama
 12 décembre
 18 mai
 30 août
+22 septembre
 7 mai
 9 décembre
 10 décembre
 4 novembre
-10 février
-25 novembre
-6 décembre
-5 juin
-19 septembre
-26 octobre
-21 février
-27 mars
-17 juillet
 
 16
 
 Entrée en vigueur
 
+2004 A
+1960
+1995 A
+2009
+1994 A
 1957
 1961 A
 1992 S
@@ -1084,6 +1082,7 @@ Entrée en vigueur
 1967
 1957
 1958
+2007 A
 1957
 1997 S
 1995 A
@@ -1099,20 +1098,17 @@ Entrée en vigueur
 1960 A
 1961 A
 1968 A
+2006 A
 1956
 1999 A
 1957
 1964 A
-1956
-1959
-1976 A
-1961 A
-1961
-1977 A
-1996 A
-1959 A
-1962 A
 
+6 novembre
+7 octobre
+4 juillet
+13 septembre
+16 décembre
 7 septembre
 4 mars
 21 décembre
@@ -1129,6 +1125,7 @@ Entrée en vigueur
 21 mars
 3 janvier
 9 août
+10 octobre
 2 janvier
 21 décembre
 3 octobre
@@ -1144,20 +1141,17 @@ Entrée en vigueur
 12 mars
 18 août
 30 novembre
+22 décembre
 7 août
 9 mars
 10 mars
 4 février
-7 août
-25 février
-6 mars
-5 septembre
-19 décembre
-26 janvier
-21 mai
-27 juin
-17 octobre
 
+2004
+1960
+1995
+2009
+1994
 1957
 1962
 1991
@@ -1174,6 +1168,7 @@ Entrée en vigueur
 1968
 1958
 1958
+2007
 1958
 1991
 1995
@@ -1189,19 +1184,11 @@ Entrée en vigueur
 1961
 1961
 1968
+2006
 1956
 2000
 1958
 1965
-1956
-1960
-1977
-1961
-1961
-1978
-1996
-1959
-1962
 
 0.520.3
 
@@ -1214,6 +1201,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monténégro
+Myanmar
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélandeb
+Oman
+Ouzbékistan
+Pakistan
+Panama
 Paraguay
 Pays-Bas
 Pérou
@@ -1239,15 +1237,23 @@ Suisse
 Syrie
 Tadjikistan
 Tanzanie
+Tchad
 Thaïlande
 Tunisie
 Turquie
 Ukraine
-Uruguay
-Venezuela
-Yémen
-Zimbabwe
 
+26 avril
+10 février
+25 novembre
+6 décembre
+5 juin
+19 septembre
+24 juillet
+26 octobre
+21 février
+27 mars
+17 juillet
 9 novembre
 14 octobre
 21 juillet
@@ -1273,17 +1279,25 @@ Zimbabwe
 6 mars
 28 août
 23 septembre
+17 juin
 2 mai
 28 janvier
 15 décembre
 6 février
-24 septembre
-9 mai
-6 février
-9 juin
 
 Entrée en vigueur
 
+2007 S
+1956
+1959
+1976 A
+1961 A
+1961
+2008
+1977 A
+1996 A
+1959 A
+1962 A
 2004 A
 1958
 1989 A
@@ -1309,15 +1323,23 @@ Entrée en vigueur
 1958
 1992 S
 1971 A
+2008 A
 1958 A
 1981 A
 1965 A
 1957
-1999
-2005 A
-1970 A
-1998 A
 
+3 juin
+7 août
+25 février
+6 mars
+5 septembre
+19 décembre
+24 octobre
+26 janvier
+21 mai
+27 juin
+17 octobre
 9 février
 14 janvier
 21 octobre
@@ -1343,15 +1365,23 @@ Entrée en vigueur
 6 juin
 21 décembre
 23 décembre
+17 septembre
 2 août
 28 avril
 15 mars
 6 mai
-24 décembre
-9 août
-6 mai
-9 septembre
 
+2006
+1956
+1960
+1977
+1961
+1961
+2008
+1978
+1996
+1959
+1962
 2005
 1959
 1989
@@ -1377,19 +1407,59 @@ Entrée en vigueur
 1958
 1991
 1971
+2008
 1958
 1981
 1966
 1957
-1999
-2005
-1970
-1998
 
 17
 
 0.520.3
 
+Protection des biens culturels
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Uruguay
+Venezuela
+Yémen
+Zimbabwe
+
+24 septembre
+9 mai
+6 février
+9 juin
+
+a
+
+b
+
 18
 
-Protection des biens culturels
+Entrée en vigueur
+
+1999
+2005 A
+1970 A
+1998 A
+
+24 décembre
+9 août
+6 mai
+9 septembre
+
+1999
+2005
+1970
+1998
+
+La convention s’applique à l’Ile Maurice, Rodrigues, Agalega, Tromelin, Cargados
+Carjos et l’Archipel de Chagos y compris Diego Garcia et toute autre île faisant partie de
+l’Etat de Maurice.
+La convention ne s’applique pas au Tokélaou.
