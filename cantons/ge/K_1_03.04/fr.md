@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "K 1 03.04"
-title: "Règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services"
+title: "Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/178778/fr"
+version: "2010-02-18"
+source: "https://www.lexfind.ch/tolv/178779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
 Règlement fixant les émoluments perçus par le
-département de l'économie et de la santé et ses
-services
-(REmDES)
+département des affaires régionales, de
+l'économie et de la santé et ses services
+(REmDARES)
 
 K 1 03.04
 
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
 Art. 1 Direction générale de la santé
-Le département de l'économie et de la santé, soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
+Le département des affaires régionales, de l'économie et de la santé, soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° profession médicale, à l'exception des pharmaciens
 
@@ -158,7 +158,7 @@ facturation en fonction du temps consacré à la prestation selon le barême sui
 3° expertises extérieures : à charge du requérant de l'autorisation (4)
 
 Art. 2 Service du pharmacien cantonal
-1 Le département de l'économie et de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
+1 Le département des affaires régionales, de l'économie et de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° pharmacien
 
@@ -297,7 +297,8 @@ m) émoluments divers :
 2 Lors d'une délégation d'inspection selon l'article 17 du règlement sur les produits thérapeutiques, du 22 août 2006, l'inspecteur délégué facture directement ses prestations à
 l'entreprise concernée en appliquant par analogie les tarifs prévus à l'alinéa 1, lettre g.
 Art. 3 (3) Service de la consommation et des affaires vétérinaires
-1 Le département de l'économie et de la santé, soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments suivants :
+1 Le département des affaires régionales, de l'économie et de la santé, soit pour lui le service de la consommation et des affaires vétérinaires, est autorisé à percevoir les émoluments
+suivants :
 a) contrôle officiel des denrées alimentaires et des objets usuels :
 1° analyses qui ont donné lieu à contestation facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse (ACCS); des émoluments administratifs
 sont perçus selon le barème horaire (lettre g)
@@ -341,37 +342,75 @@ installations
 e) analyses et expertises effectuées à la demande de tiers :
 1° les prestations, qui font l'objet d'un devis, sont facturées selon le tarif établi par l'Association des chimistes cantonaux de Suisse pour le contrôle officiel et le barème
 horaire (lettre g)
-2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux analyses
-et expertises
+2° sur la base d'une directive du service, un rabais, qui ne peut excéder 50%, peut être consenti en fonction du nombre d'échantillons et du temps consacré aux
+analyses et expertises
 f) affaires vétérinaires :
 1° autorisation de détention d'animaux domestiques ou sauvages
-2° autorisation, décision et intervention prévues par la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003
 
 100 F
+
+2° autorisation, décision, test de maîtrise et de comportement canin effectué par le service de la consommation et des affaires vétérinaires, évaluation et intervention
+prévus par la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1er octobre 2003
+
+100 F à
+5 000 F
+
+3° autorisation, décision et intervention conformément à la loi fédérale sur les épizooties, du 1 er juillet 1966
+
+100 F à
+5 000 F
+
+4° autorisation, décision et intervention conformément à la loi fédérale sur la protection des animaux, du 16 décembre 2005
+
+100 F à
+5 000 F
+
+5° autorisation de commerce d'animaux, d'exhibition et publicité y relative
+
+100 F à
+200 F
+
+6° pièce officielle, authentification de certificat, authentification de passeport, annonce TRACES, déclaration sanitaire ou autre type de certificat
+
+30 F à
+90 F
+
+7° retrait d'une autorisation selon le barême horaire (lettre g), mais au minimum
+
+200 F
+
+8° carnet d'attestation de réussite concernant la formation théorique et pratique pour les chiens
+
+25 F
+
+9° contrôle, intervention et décision en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacie vétérinaire, de remise de médicament
+vétérinaire, de pratique interdite ou d'hygiène de la production primaire, examen particulier, épidémiosurveillance, frais de dossiers ou autre prestation effectuée à la
+demande de tiers : selon le barème horaire (lettre g)
+10° autorisation et décision pour la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce zoologique
+
+350 F
+
+11° modification de l'autorisation concernant la remise directe de médicament vétérinaire par une pharmacie vétérinaire, un inspecteur des ruchers ou un commerce
+zoologique
+
+100 F
+
+12° autorisation, préavis, inspection, intervention et mesure conformément à l'ordonnance concernant l'élimination des sous-produits animaux, du 23 juin 2004
+
 200 F à
-1 500 F
+2 000 F
 
-3° autorisation de commerce d'animaux et publicité y relative
-
-200 F
-
-4° pièce officielle, authentification de certificat, déclaration sanitaire ou autre type de certificat
-
-30 F
-
-5° retrait d'une autorisation selon le barême horaire (lettre g), mais au minimum
-
-200 F
-
-6° contrôle ou intervention en matière de commerce, d'exposition, de détention ou de transport d'animaux, de pharmacies vétérinaires, de pratiques interdites ou
-d'hygiène de la production primaire, examens particuliers, évaluation de conduite et de maîtrise canine ordonnée officiellement, épidémiosurveillance, frais de dossiers
-ou autres prestations effectuées à la demande de tiers : selon le barème horaire (lettre g)
+13° fourrière cantonale :
+– taxe d’entrée administrative (séquestre, mesure, levée de corps, etc.)
+– taxe de garde de jour
+– taxe de transport
+les frais vétérinaires, s’il y a lieu, sont facturés à part (6)
 g) prestations, interventions et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par
 l'Association des chimistes cantonaux de Suisse (lettre a), ou effectué à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire
 au déplacement, est facturé selon le barème horaire suivant :
-1° intervention du chimiste cantonal, de son adjoint ou du vétérinaire désigné
+1° intervention du chimiste cantonal, de son adjoint, du vétérinaire cantonal, du vétérinaire cantonal délégué ou du vétérinaire désigné
 
-200 F
+200 F (6)
 
 2° intervention d’un chef de section ou d'un vétérinaire
 
@@ -432,11 +471,11 @@ i) émoluments divers :
 j) indemnités :
 1° les indemnités versées aux vétérinaires et aux inspecteurs des ruchers pour les vacations officielles ordonnées par le vétérinaire cantonal sont versées selon le
 barème horaire (lettre g)
-2° l'indemnité kilométrique est fixée selon l'article 3, alinéa 1, du règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du
-personnel de l'administration cantonale, du 21 février 2007
+2° l'indemnité kilométrique est fixée selon l'article 3, alinéa 1, du règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur
+du personnel de l'administration cantonale, du 21 février 2007
 2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers (alinéa 1, lettres d, e et g).
 Art. 4 Autres émoluments
-Sont réservés les émoluments que le département de l'économie et de la santé peut percevoir en exécution d'autres législations cantonales.
+Sont réservés les émoluments que le département des affaires régionales, de l'économie et de la santé peut percevoir en exécution d'autres législations cantonales.
 
 Chapitre II Dispositions finales et transitoires
 Art. 5 (3) Clause abrogatoire
@@ -451,13 +490,14 @@ RSG
 
 Intitulé
 
-K 1 03.04
-
-R fixant les émoluments perçus par le département de l'économie et de la santé et ses services
-
 Date d'adoption
 
 Entrée en vigueur
+
+K 1 03.04
+
+R fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la
+santé et ses services
 
 22.08.2006
 
@@ -476,8 +516,10 @@ Entrée en vigueur
 02.04.2009
 
 03.06.2009
+10.02.2010
 
 01.07.2009
+18.02.2010
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -488,3 +530,4 @@ n.t. : 1/k
 n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
 a. : 1/j ( d. : 1/k-n >> 1/j-m)
 5. n.t. : 1/k
+6. n.t. : 3/1f, 3/1g 1°
