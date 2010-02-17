@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2008-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20080625/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20080625-it-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20100218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20100218-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004
 Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 25 giugno 2008)
+(Stato 18 febbraio 2010)
 
 Le Parti,
 coscienti della necessità di migliorare la protezione dei beni culturali in caso di
@@ -1038,7 +1038,7 @@ copie del quale, certificate conformi, saranno rimesse a tutte le Alte Parti con
 
 Protezione dei beni culturali
 
-Campo d'applicazione il 25 giugno 20085
+Campo d'applicazione il 18 febbraio 20105
 Stati partecipanti
 
 Ratifica
@@ -1049,26 +1049,34 @@ Argentina
 Armenia
 Austria*
 Azerbaigian*
+Bahrein
+Barbados
 Belarus
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Canada
 Ceca, Repubblica
+Cile
 Cipro
 Costa Rica
 Croazia
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Estonia
 Finlandia
 Gabon
+Germania
 Giappone
+Giordania
 Grecia
 Guatemala
 Guinea equatoriale
 Honduras
 Iran*
+Italia
 Libia
 Lituania
 Lussemburgo
@@ -1076,40 +1084,40 @@ Macedonia
 Messico
 Montenegro
 Nicaragua
-Niger
-Nigeria
-Paesi Bassi
-Panama
-Paraguay
-Perù
-Qatar
-Romania
 
 6 novembre
 7 gennaio
 18 maggio
 1° marzo
 17 aprile
+26 agosto
+2 ottobre
 13 dicembre
+22 maggio
 23 settembre
 14 giugno
 29 novembre
 8 giugno
+11 settembre
 16 maggio
 9 dicembre
 8 febbraio
+3 marzo
 2 agosto
 3 agosto
 27 marzo
 17 gennaio
 27 agosto
 29 agosto
+25 novembre
 10 settembre
+5 maggio
 20 aprile
 4 febbraio
 19 novembre
 26 gennaio
 24 maggio
+10 luglio
 20 luglio
 13 marzo
 30 giugno
@@ -1117,14 +1125,6 @@ Romania
 7 ottobre
 26 aprile
 1° giugno
-16 giugno
-21 ottobre
-30 gennaio
-8 marzo
-9 novembre
-24 maggio
-4 settembre
-7 agosto
 
 5
 
@@ -1137,26 +1137,34 @@ Entrata in vigore
 2006
 2002
 2001 A
+2008 A
+2008 A
 2000
+2009 A
 2005 A
 2000
 2005 A
 2007 A
+2008 A
 2001
 2003 A
 2006
+2009
 2004
 2005
 2002 A
 2005
 2004
 2003 A
+2009
 2007
+2009 A
 2005
 2005 A
 2003 A
 2003 A
 2005 A
+2009
 2001 A
 2002 A
 2005
@@ -1164,40 +1172,40 @@ Entrata in vigore
 2003 A
 2007 S
 2001 A
-2006 A
-2005
-2007
-2001 A
-2004 A
-2005
-2000
-2006
 
 6 febbraio
 9 marzo
 18 agosto
 9 marzo
 9 marzo
+26 novembre
+2 gennaio
 9 marzo
+22 agosto
 23 dicembre
 9 marzo
 28 febbraio
 8 settembre
+11 dicembre
 9 marzo
 9 marzo
 8 maggio
+3 giugno
 2 novembre
 3 novembre
 9 marzo
 17 aprile
 27 novembre
 9 marzo
+25 febbraio
 10 dicembre
+5 agosto
 20 luglio
 4 maggio
 9 marzo
 9 marzo
 24 agosto
+10 ottobre
 9 marzo
 9 marzo
 30 settembre
@@ -1205,14 +1213,6 @@ Entrata in vigore
 9 marzo
 3 giugno
 9 marzo
-16 settembre
-21 gennaio
-30 aprile
-9 marzo
-9 febbraio
-24 agosto
-9 marzo
-7 novembre
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (http://www.dfae.admin.ch/trattati).
@@ -1222,26 +1222,34 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2004
 2004
+2008
+2009
 2004
+2009
 2005
 2004
 2006
 2007
+2008
 2004
 2004
 2006
+2009
 2004
 2005
 2004
 2005
 2004
 2004
+2010
 2007
+2009
 2005
 2005
 2004
 2004
 2005
+2009
 2004
 2004
 2005
@@ -1249,14 +1257,6 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2006
 2004
-2006
-2006
-2007
-2004
-2005
-2005
-2004
-2006
 
 0.520.33
 
@@ -1267,19 +1267,37 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Niger
+Nigeria
+Paesi Bassi
+Panama
+Paraguay
+Perù
+Qatar
+Romania
 Serbia
 Slovacchia
 Slovenia
 Spagna
+Stati Uniti*
 Svizzera
 Tagikistan
 Ungheria
 Uruguay
 
+16 giugno
+21 ottobre
+30 gennaio
+8 marzo
+9 novembre
+24 maggio
+4 settembre
+7 agosto
 2 settembre
 11 febbraio
 13 aprile
 6 luglio
+13 marzo
 9 luglio
 21 febbraio
 26 ottobre
@@ -1289,38 +1307,67 @@ Uruguay
 
 Entrata in vigore
 
+2006 A
+2005
+2007
+2001 A
+2004 A
+2005
+2000
+2006
 1999 A
 2004
 2004 A
 2001
+2009
 2004
 2006 A
 2005
 2007 A
 
+16 settembre
+21 gennaio
+30 aprile
+9 marzo
+9 febbraio
+24 agosto
+9 marzo
+7 novembre
 9 marzo
 11 maggio
 13 luglio
 9 marzo
+13 marzo
 9 ottobre
 21 maggio
 26 gennaio
 3 aprile
 
+2006
+2006
+2007
+2004
+2005
+2005
+2004
+2006
 2004
 2004
 2004
 2004
+2009
 2004
 2006
 2006
 2007
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la
-scienza e la cultura (UNESCO): http://portal.unesco.org od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione
+delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO):
+http://portal.unesco.org (vedi «conventions et recommandations») oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 
 19
 

@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2008-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20080625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20080625-fr-pdf-a.pdf"
+version: "2010-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20100218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-29-20100218-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 9 juillet 2004
 Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(Etat le 25 juin 2008)
+(Etat le 18
+
+février 2010)
 
 Les Parties,
 conscientes de la nécessité d’améliorer la protection des biens culturels en cas de
@@ -329,19 +331,18 @@ d’inviter une Partie à demander l’inscription de ce bien culturel sur la Li
 une souveraineté ou une juridiction revendiqué par plus d’un Etat, ni l’inscription
 d’un tel bien, ne portent en aucune manière préjudice aux droits des parties au différend.
 (5) Lorsque le Comité a reçu une demande d’inscription sur la Liste, il en informe
-toutes les Parties. Les Parties peuvent soumettre au Comité, dans un délai de
-soixante jours, leurs représentations relatives à une telle demande. Ces représentations seront fondées seulement sur les critères mentionnés à l’art. 10. Elles doivent
-être spécifiques et porter sur les faits. Le Comité examine ces représentations en
-fournissant à la Partie qui demande l’inscription l’occasion de répondre avant de
-prendre sa décision. Lorsque de telles représentations ont été soumises au Comité, la
+toutes les Parties. Les Parties peuvent soumettre au Comité, dans un délai de soixante jours, leurs représentations relatives à une telle demande. Ces représentations
+seront fondées seulement sur les critères mentionnés à l’art. 10. Elles doivent être
+spécifiques et porter sur les faits. Le Comité examine ces représentations en fournissant à la Partie qui demande l’inscription l’occasion de répondre avant de prendre sa
+décision. Lorsque de telles représentations ont été soumises au Comité, la décision
 5
 
 0.520.33
 
 Protection des biens culturels
 
-décision quant à l’inscription sur la Liste est prise, nonobstant l’art. 26, à la majorité
-des quatre cinquièmes des membres du Comité présents et votant.
+quant à l’inscription sur la Liste est prise, nonobstant l’art. 26, à la majorité des
+quatre cinquièmes des membres du Comité présents et votant.
 (6) En statuant sur une demande, le Comité devrait demander l’avis d’organisations
 gouvernementales et non gouvernementales, ainsi que d’experts individuels.
 (7) La décision d’octroyer ou de refuser la protection renforcée peut seulement être
@@ -1047,21 +1048,26 @@ et dont des copies certifiées conformes seront remises à toutes les Hautes Par
 contractantes.
 (Suivent les signatures)
 
-Champ d’application le 25 juin 20085
+Champ d’application le 18 février 20105
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Allemagne
 Arabie Saoudite
 Argentine
 Arménie
 Autriche*
 Azerbaïdjan*
+Bahreïn
+Barbade
 Bélarus
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Canada
+Chili
 Chypre
 Costa Rica
 Croatie
@@ -1070,26 +1076,26 @@ El Salvador
 Equateur
 Espagne
 Estonie
+Etats-Unis*
 Finlande
 Gabon
 Grèce
 Guatemala
-Guinée équatoriale
-Honduras
-Hongrie
-Iran*
-Japon
-Libye
 
+25 novembre
 6 novembre
 7 janvier
 18 mai
 1er mars
 17 avril
+26 août
+2 octobre
 13 décembre
+22 mai
 23 septembre
 14 juin
 29 novembre
+11 septembre
 16 mai
 9 décembre
 8 février
@@ -1098,16 +1104,11 @@ Libye
 2 août
 6 juillet
 17 janvier
+13 mars
 27 août
 29 août
 20 avril
 4 février
-19 novembre
-26 janvier
-26 octobre
-24 mai
-10 septembre
-20 juillet
 
 5
 
@@ -1115,15 +1116,20 @@ Libye
 
 Entrée en vigueur
 
+2009
 2007 A
 2002 A
 2006
 2002
 2001 A
+2008 A
+2008 A
 2000
+2009 A
 2005 A
 2000
 2005 A
+2008 A
 2001
 2003 A
 2006
@@ -1132,26 +1138,26 @@ Entrée en vigueur
 2004
 2001
 2005
+2009
 2004
 2003 A
 2005
 2005 A
-2003 A
-2003 A
-2005
-2005 A
-2007
-2001 A
 
+25 février
 6 février
 9 mars
 18 août
 9 mars
 9 mars
+26 novembre
+2 janvier
 9 mars
+22 août
 23 décembre
 9 mars
 28 février
+11 décembre
 9 mars
 9 mars
 8 mai
@@ -1160,44 +1166,39 @@ Entrée en vigueur
 2 novembre
 9 mars
 17 avril
+13 mars
 27 novembre
 9 mars
 20 juillet
 4 mai
-9 mars
-9 mars
-26 janvier
-24 août
-10 décembre
-9 mars
 
+2010
 2008
 2004
 2006
 2004
 2004
+2008
+2009
 2004
+2009
 2005
 2004
 2006
-2004
-2004
-2006
-2005
-2004
-2004
-2004
-2005
-2004
-2004
-2005
-2005
+2008
 2004
 2004
 2006
 2005
-2007
 2004
+2004
+2004
+2005
+2009
+2004
+2004
+2005
+2005
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1211,6 +1212,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Guinée équatoriale
+Honduras
+Hongrie
+Iran*
+Italie
+Japon
+Jordanie
+Libye
 Lituanie
 Luxembourg
 Macédoine
@@ -1224,6 +1233,7 @@ Paraguay
 Pays-Bas
 Pérou
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Serbie
@@ -1233,6 +1243,14 @@ Suisse
 Tadjikistan
 Uruguay
 
+19 novembre
+26 janvier
+26 octobre
+24 mai
+10 juillet
+10 septembre
+5 mai
+20 juillet
 13 mars
 30 juin
 19 avril
@@ -1246,6 +1264,7 @@ Uruguay
 30 janvier
 24 mai
 4 septembre
+3 mars
 8 juin
 7 août
 2 septembre
@@ -1259,6 +1278,14 @@ Uruguay
 
 Entrée en vigueur
 
+2003 A
+2003 A
+2005
+2005 A
+2009
+2007
+2009 A
+2001 A
 2002 A
 2005
 2002
@@ -1272,6 +1299,7 @@ Entrée en vigueur
 2007
 2005
 2000
+2009
 2007 A
 2006
 1999 A
@@ -1281,6 +1309,14 @@ Entrée en vigueur
 2006 A
 2007 A
 
+9 mars
+9 mars
+26 janvier
+24 août
+10 octobre
+10 décembre
+5 août
+9 mars
 9 mars
 30 septembre
 9 mars
@@ -1294,6 +1330,7 @@ Entrée en vigueur
 30 avril
 24 août
 9 mars
+3 juin
 8 septembre
 7 novembre
 9 mars
@@ -1303,6 +1340,14 @@ Entrée en vigueur
 21 mai
 3 avril
 
+2004
+2004
+2006
+2005
+2009
+2007
+2009
+2004
 2004
 2005
 2004
@@ -1316,6 +1361,7 @@ Entrée en vigueur
 2007
 2005
 2004
+2009
 2007
 2006
 2004
@@ -1329,8 +1375,8 @@ Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
 Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+(voir «conventions et recommandations») ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 19
 
