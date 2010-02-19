@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/106120/de"
+version: "2010-02-20"
+source: "https://www.lexfind.ch/tolv/106132/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20208"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 c) Radstrecken, bestehend aus Radwegen mit separatem Trassee, aus Radstreifen oder aus Strassen für den gemischten Verkehr;
@@ -131,7 +131,7 @@ Fassung gemäss § 9 G öff. Verkehr vom 22. Febr. 2007 (GS 29, 187); in Kraft a
 2)
 
 3
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 §8
@@ -221,7 +221,7 @@ Baubewilligung und Kreditbeschluss sind Voraussetzungen für die Baufreigabe.
 BGS 721.11
 
 5
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 § 16
@@ -307,7 +307,7 @@ Die Bewilligung kann entschädigungslos entzogen werden, wenn sich
 die Verhältnisse geändert haben oder wenn Vorschriften, Bedingungen oder
 Auflagen nicht erfüllt werden.
 7
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 § 23
@@ -388,7 +388,7 @@ a) die Kosten für den Bau der kantonalen Radstrecken und Wanderwege;
 b) einen pauschalen Anteil der Kosten der Einwohnergemeinden für Betrieb
 und betrieblichen Unterhalt der Beleuchtung von Kantonsstrassen, ferner
 9
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 die vollen Kosten für den Betrieb und den betrieblichen Unterhalt der Beleuchtung von Kantonsstrassen, welche im Nationalstrassen-Unterhaltsperimeter liegen.
@@ -472,7 +472,7 @@ Der Regierungsrat erlässt die Vollzugsbestimmungen.
 Fassung gemäss Änderung vom 5. Juli 2007 (GS 29, 333); in Kraft am 1. Jan. 2008.
 
 11
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 § 41
@@ -547,71 +547,54 @@ Inkrafttreten am 1. Januar 1997
 2)
 
 13
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 Anhang I
 
-Verzeichnis der National- und Kantonsstrassen
+Verzeichnis der Kantonsstrassen1)
 gemäss § 5 GSW
-Strassennummer und Beschrieb des Strassenverlaufs
-Nationalstrassen
-N4.I
+Strassen (Strassennummer und Beschrieb des Strassenverlaufs)1)
+A4a Anschluss Baar (A4a) – Walterswil
+4 Grenze ZG/ZH (Sihlbrugg) – Walterswil – Ziegelbrücke – Kreuzplatz –
+Weststrasse – Nordstrasse – Abachstrasse (Gubelstrasse) und
+Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern –
+Lindenplatz – Grenze ZG/LU (bei Honau)
+4b Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz,
+Strasse 25)
+25 Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse
+(Strasse 4) und
+Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz – Bundesplatz –
+Postplatz – Oberwil – Walchwil – Grenze ZG/SZ (bei St. Adrian) und
+Erlenplatz – Vorstadt – Postplatz
+338 Sihlbrugg (Strasse 4) – Grenze ZG/ZH (Sihlbrücke)
+368 Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch –
+Oberrisch – Grenze ZG/SZ (bei Fänn)
+381 Kolinplatz (Strasse 25) – Talacher – Nidfuren – Schmittli – Unterägeri
+– Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen)
+382 Cham (Strasse 4) – Pfad – Oberwil bei Cham – Grenze ZG/ZH
+(bei Knonau)
+A Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel)
+B Lindenplatz (Strasse 4) – Buonas (Strasse 368)
+C Cham (Strasse 4) – Hünenberg (Strasse 368)
+D Matten (Strasse 25) – Bützen – Grenze ZG/ZH (bei Maschwanden)
+E Halten (Strasse 25) – Hagendorn – Rumentikon
+F Grindel (Strasse G) – Hinterberg – Alpenblick (Strasse 4)
+G Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel – St. Martin
+(Strasse H)
 
-Grenze Kanton ZG/ZH (bei Knonau) – Verzweigung Blegi –
-Anschluss Cham – Verzweigung Rütihof
-N4.II Verzweigung Rütihof – Anschluss Rotkreuz –
-Grenze Kanton ZG/LU/SZ (bei Fänn)
-N4a Verzweigung Blegi – Anschluss Zug – Anschluss Baar (Fortsetzung
-kantonale Autobahn T4 bis Walterswil)
-N 14 Grenze Kanton ZG/AG (bei Reussbrücke) – Verzweigung Rütihof
-Kantonsstrassen
-4a
-4b
+1)
 
-Sihlbrugg – Baar/Ziegelbrücke
-Baar/Ziegelbrücke – Baar/Kreuzplatz, Baar/Neufeld – Zug/Bundesplatz
-4c
-Zug/Bundesplatz – Cham/Zythus (Grenze Cham/Hünenberg)
-4d
-Cham/Zythus (Grenze Cham/Hünenberg) – Rotkreuz/Chamerstrasse
-(Abzweigung Alte Chamerstrasse), Rotkreuz/Lindenplatz – Grenze
-ZG/LU (bei Honau)
-4f
-Rotkreuz/Chamerstrasse (Abzweigung Alte Chamerstrasse)
-Rotkreuz/Lindenplatz
-4g
-Anschluss Baar (N4a) – Walterswil (identisch T4)
-4h
-Baar/Kreuzplatz – Neugasse – Weststrasse – Südstrasse –
-Baar/Neufeld
-25a Reussbrücke (bei Sins) – Halten – Lindencham – Cham (Strasse 4c)
-25b Zug/Bundesplatz (Strasse 4b/c) – Oberwil – Walchwil –
-Grenze ZG/SZ (bei St. Adrian)
-25c Zug Vorstadt, Erlenplatz – Postplatz
-338 Sihlbrugg (Strasse 4a) – Brücke über die Sihl (bis zur Kantonsgrenze)
-368a Zollweid (Strasse 25a) – Hünenberg – Holzhäusern (Strasse 4d)
-368b Holzhäusern (Strasse 4d) – Buonas – Risch – Oberrisch –
-Grenze ZG/SZ (bei Fänn)
+Fassung gemäss Änderung vom 5. Febr. 2010 (GS 30, 449); in Kraft am 20. Febr. 2010.
 
 14
 
 751.14
-381a
-381b
-381c
-382
-A
-B
-C
-D
-E
-F
-G
 H
 J
 K
 L
+M
 N
 O
 P
@@ -621,50 +604,41 @@ S
 T
 U
 
-Zug/Kolinplatz – Nidfuren – Schmittli
-Schmittli – Unterägeri – Oberägeri – Sulzmatt
-Sulzmatt – Grenze ZG/SZ (bei Schornen)
-Cham (Strasse 4c) – Fad – Oberwil Cham – Grenze ZG/ZH
-(bei Knonau)
-Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel)
-Rotkreuz/Lindenplatz (Strasse 4d/f) – Buonas (Strasse 368b)
-Cham (Strasse 4c) – Hünenberg (Strasse 368a)
-Matten (Strasse 25a) – Bützen – Grenze ZG/ZH (bei Maschwanden)
-Halten (Strasse 25a) – Hagendorn – Rumentikon
-Grindel (Strasse G) – Hinterberg – Alpenblick (Strassen 4c/G)
-Alpenblick (Strasse 4c) – Anschluss Zug N4a –
-Steinhausen (Strasse H)
-Rank (Strasse 4c) – Steinhauserbrücke – Sennweid – Letten –
-Bibersee – Grenze ZG/ZH (bei Knonau)
-Baar (Strasse 4h) – Schochenmühle – Steinhauserbrücke (Strasse H)
-Baar/Weststrasse (Strasse 4h) – Blickensdorf – Gulmatt – Grenze
-ZG/ZH (bei Kappel bzw. bei Uerzlikon)
-Baar (Strasse 4b) – Geissbühl – Moos – Talacher (Strasse 381a)
-Baar/Ziegelbrücke (Strasse 4a/b) – Baarburg – Neuheim/Hinterburgmühle (Strasse P)
-Sihlbrugg (Strasse 4a) – Tännlimoos – Grenze ZG/ZH
-(bei Ebertswil)
-Sihlbrugg (Strasse 338) – Neuheim – Edlibach (Strasse Q)
-– Schmittli (Strasse 381a/b) [bisher]
-Nidfuren (Strasse 381a) – Edlibach – Menzingen – Finstersee
-Grenze ZG/ZH (bei Finstersee/Sihlbrücke)
-Oberägeri (Strasse 381b) – Alosen – Raten – Wissenbach –
+Rank (Strasse 4) – Autobahnbrücke – Sennweid – Letten – Bibersee –
+Grenze ZG/ZH (bei Knonau)
+Nordstrasse (Strasse 4) – Schochenmühle – Steinhauserstrasse
+(Strasse H)
+Weststrasse (Strasse 4) – Blickensdorf – Gulmatt – Grenze ZG/ZH
+(bei Kappel bzw. bei Uerzlikon)
+Baar (Strasse 4) – Geissbühl – Moos – Talacher (Strasse 381)
+Südstrasse (Strasse 4) – Zugerstrasse (Strasse 4b)
+Ziegelbrücke (Strasse 4) – Baarburg – Hinterburgmühle (Strasse P)
+Sihlbrugg (Strasse 4) – Tännlimoos – Grenze ZG/ZH (bei Ebertswil)
+Sihlbrugg (Strasse 338) – Neuheim – Edlibach – Schmittli
+(Strasse 381)
+Nidfuren (Strasse 381) – Edlibach – Menzingen – Finstersee –
+Grenze ZG/ZH (bei Sihlbrücke)
+Oberägeri (Strasse 381) – Alosen – Raten – Wissenbach –
 Grenze ZG/SZ (bei Biberbrugg)
-Moosrank (Strasse 381a) – Allenwinden – Schmittli (Strasse 381a/b)
-Neuheim/Felderhus (Strasse P) – Neuheim
-Zug/Gartenstadt – Neuhof/Baar (Anschluss Baar zur N4a)1)
+Moosrank (Strasse 381) – Allenwinden – Schmittli (Strasse 381)
+Felderhus (Strasse P) – Neuheim
+Feldstrasse (Strasse 4) – Baarerstrasse (Strasse 4b)
 
-Brücken
+Brücken1)
 Folgende Brücken stehen im Eigentum des Kantons und werden von ihm
 unterhalten:
-Alte Lorzentobelbrücke
+Holzbrücke Sins
 Mühlauerbrücke
-Alte Reussbrücke (Holzbrücke)
+Steinbogenbrücke Lorzentobel
+Folgende Brücke steht im Eigentum des Kantons und wird von der Gemeinde unterhalten:
+Holzbrücke Lorzentobel
+
 1)
 
-Fassung gemäss Änderung vom 24. Mai 2004 (GS 28, 91); in Kraft am 29. Mai 2004.
+Fassung gemäss Änderung vom 5. Febr. 2010 (GS 30, 449); in Kraft am 20. Febr. 2010.
 
 15
-2. A. – 10. 4. 2008 – 4
+2. A. – 1. 8. 2011 – 14
 
 751.14
 Anhang II
