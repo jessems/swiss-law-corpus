@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2009-02-12"
-source: "https://www.lexfind.ch/tolv/172614/fr"
+version: "2010-02-25"
+source: "https://www.lexfind.ch/tolv/172615/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ Art. 2 Mariage d'étrangers (3)
 conditions prévues par le droit national de l’un des fiancés et s’il est compatible avec l’ordre public suisse (art. 73, al. 3, et 74, OEC).(3)
 Art. 3 (3) Enfant mort-né
 Un certificat médical émanant d'un médecin autorisé à pratiquer dans le canton de Genève doit être établi pour chaque naissance d'un enfant mort-né (art. 35, al. 5, OEC).
-Art. 4 Direction cantonale de l'état civil
-La direction cantonale de l’état civil est placée sous la surveillance directe du département des institutions. (1)
+Art. 4 (6) Direction cantonale de l'état civil
+La direction cantonale de l’état civil est placée sous la surveillance directe du département de la sécurité, de la police et de l’environnement (ci-après : département).
 Art. 5 Office cantonal de l'état civil spécialisé
 L’office cantonal de l’état civil spécialisé est rattaché administrativement à la direction cantonale de l’état civil.
 Art. 6 Attributions de la direction cantonale de l'état civil
@@ -73,12 +73,12 @@ g) enregistrer dans le système « Infostar » les décisions administratives de
 décision a été prise en première instance par un tribunal genevois.(3)
 Art. 7A (4) Frais de développement et d'exploitation du système « Infostar »
 Les frais de développement et d'exploitation du système « Infostar » sont répartis comme suit :
-a) 25% à charge du département des institutions;
+a) 25% à charge du département; (6)
 b) 75% à charge des arrondissements, en fonction de la population.
 Art. 8 Nomination des officiers de l'état civil
 1 Conformément à l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, et sur délégation du Conseil d'Etat, le
-département des institutions est compétent pour nommer les officiers de l'état civil, selon les propositions des autorités communales (art. 48, lettre t, de la loi sur l'administration des
-communes, du 13 avril 1984).(5)
+département est compétent pour nommer les officiers de l'état civil, selon les propositions des autorités communales (art. 48, lettre t, de la loi sur l'administration des communes, du
+13 avril 1984).(6)
 2 Le nombre des officiers de l'état civil est déterminé en fonction du taux d'occupation calculé pour chaque arrondissement. Le taux d'activité d'un officier de l'état civil doit toutefois être
 supérieur à 40% en ce qui concerne les tâches relatives à l'état civil (art. 1, al. 1, OEC).(3)
 3 S'il y a plusieurs officiers de l'état civil dans un arrondissement, l'un d'eux est désigné comme chef de l'arrondissement. (3)
@@ -86,10 +86,9 @@ supérieur à 40% en ce qui concerne les tâches relatives à l'état civil (art
 5 Les magistrats des communes peuvent être désignés comme officiers de l’état civil extraordinaires, exclusivement pour la célébration du mariage (art. 96, OEC).
 6 Les conditions de nomination sont soumises aux dispositions de l’article 4, OEC. L’article 4, alinéa 3, lettre c, OEC ne s’applique pas aux magistrats désignés comme officiers de
 l’état civil extraordinaires.
-Art. 9 (3) Officiers de l'état civil nommés pour l'ensemble des arrondissements
-Si, à titre exceptionnel, les officiers de l'état civil sont tous empêchés, le directeur ou la directrice de la direction cantonale de l'état civil et, avec son autorisation, les officiers membres
-de la commission cantonale de formation des officiers et du personnel instituée à l'article 20 du présent règlement sont habilités à fonctionner en qualité d'officier de l'état civil pour
-l'ensemble des arrondissements (art. 4, OEC).
+Art. 9 (6) Officiers de l'état civil nommés pour l'ensemble des arrondissements
+Si, à titre exceptionnel, les officiers de l'état civil d'un arrondissement sont tous empêchés, le directeur ou la directrice de la direction cantonale de l'état civil et, avec son autorisation,
+les officiers d'un autre arrondissement sont habilités à fonctionner en qualité d'officiers d'état civil remplaçants.
 Art. 10 Limite d'âge
 1 La limite d’âge pour être nommé officier de l’état civil est fixée à 65 ans révolus.
 2 Cette limite ne concerne pas les magistrats désignés officiers de l’état civil extraordinaires.
@@ -108,9 +107,9 @@ Art. 13 Obligations des officiers de l'état civil et du personnel de l'état ci
 1 L’officier de l’état civil est tenu d’exercer ses fonctions d’une manière strictement conforme aux dispositions du code civil suisse, de l’ordonnance fédérale sur l’état civil, de la loi
 genevoise sur l’état civil et du présent règlement, ainsi qu’à toutes dispositions légales et instructions édictées en la matière par les autorités fédérales et cantonales.
 2 Il a en particulier l’obligation :
-a) de participer aux cours organisés par la commission cantonale de formation des officiers de l’état civil et du personnel de l’état civil instituée à l’article 20 du présent règlement
-ou par la commission intercantonale latine de formation, afin d’acquérir la formation lui permettant d’assurer une exacte exécution de ses tâches (art. 1, al. 1, OEC); les magistrats
-désignés comme officiers de l’état civil extraordinaires sont astreints à un cours relatif à la célébration des mariages (art. 96, al. 1, lettre b, OEC);
+a) de participer aux cours organisés par le groupe de formation des cantons latins et par la direction cantonale de l'état civil, afin d'acquérir la formation lui permettant d'assurer
+une exacte exécution de ses tâches (art. 1, al. 1, OEC); les magistrats désignés comme officiers de l'état civil extraordinaires sont astreints à un cours relatif à la célébration des
+mariages (art. 96, al. 1, lettre b, OEC);(6)
 b) de conserver dans un dossier spécial, muni d’un répertoire, les textes législatifs (ordonnance, loi, règlement), et les circulaires fédérales et cantonales relatives à l’état civil;
 c) d’être abonné à la revue de l’état civil, le coût de l’abonnement étant à la charge du budget communal;
 d) de classer les pièces justificatives qui ont servi à l'enregistrement de données de l'état civil ou ont été produites en vue du mariage ou du partenariat enregistré selon les
@@ -147,49 +146,17 @@ b) à la direction de l’enregistrement et à la justice de paix, une communica
 novembre 1887).
 2 L'office cantonal d'état civil spécialisé est chargé de la communication, à la direction de l'enregistrement et à la justice de paix, des décès survenus dans un autre canton ou à
 l'étranger, en cas de domicile dans le canton et pour autant qu'il en ait connaissance.
-Art. 18 Recours
-Les décisions de l’officier de l’état civil peuvent faire l’objet d’un recours au département des institutions (1) dans les 30 jours dès la notification de la décision ou la connaissance de
-l’acte (art. 90, al. 1, OEC et art. 5 de la loi sur l’état civil, du 19 décembre 1953).
-Art. 19 Formation
-1 Le département des institutions (1) est chargé de la formation du personnel de l’état civil (art. 4, OEC).
-2 L’association des officiers de l’état civil collabore à cette formation.
-3 La formation du personnel de l’état civil peut également être assurée par la commission intercantonale latine de formation.
-Art. 20 Commission cantonale de formation
-Il est institué une commission dénommée commission cantonale de formation des officiers et du personnel de l’état civil (ci-après : commission), placée sous le contrôle du département
-des institutions.(1)
-Art. 21 Compétence
-1 La commission assure de façon permanente, en collaboration avec l’association des officiers de l’état civil, la formation des officiers et du personnel de l’état civil.
-2 Elle est notamment chargée :
-a) d’organiser des cours théoriques et pratiques à l’intention des officiers et du personnel de l’état civil;
-b) de prévoir des stages de formation, soit auprès de la direction cantonale de l’état civil, soit auprès de l’office cantonal de l’état civil spécialisé, soit auprès des offices de l’état
-civil;
-c) de contrôler les connaissances professionnelles des officiers et du personnel de l’état civil au moyen de tests;
-d) de préparer les officiers de l’état civil à atteindre les conditions professionnelles obligatoires en vue de l’obtention du certificat fédéral d’officier de l’état civil;
-e) de collaborer étroitement avec l’association des officiers de l’état civil dans l’élaboration d’une documentation professionnelle.
-Art. 22 Composition
-1 La commission est composée :
-a) du directeur ou de la directrice et d'un collaborateur ou d'une collaboratrice de la direction cantonale de l'état civil; (3)
-b) d'un ou plusieurs officiers de l'état civil en fonction pouvant justifier d'une grande expérience dans la pratique de l'état civil et être en possession du certificat fédéral de capacité
-d'officier de l'état civil.(3)
-2 Les membres de la commission peuvent être sollicités à faire partie de la commission intercantonale latine de formation.
-Art. 23 Nomination
-Les membres de la commission sont nommés par le département des institutions, (1) sur proposition de la direction cantonale de l’état civil et de l’association des officiers de l’état civil,
-pour une période de 4 ans correspondant à la durée du mandat des magistrats communaux.
-Art. 24 Présidence et secrétariat
-1 La commission est présidée par le directeur ou la directrice de la direction cantonale de l'état civil. (3)
-2 Le secrétariat de la commission est assuré par la direction cantonale de l’état civil.
-Art. 25 Organisation
-
-La commission se réuni aussi souvent que cela est nécessaire, sur convocation de son président.
-Art. 26 Indemnité
-1 Les membres de la commission reçoivent une indemnité annuelle forfaitaire versée par le département des institutions. (1)
-2 Les frais relatifs à la participation à la commission intercantonale latine de formation sont assurés par le département des institutions. (1)
-Art. 27 Révocation
-Le département des institutions (1) peut révoquer d’office un membre de la commission qui ne remplit plus les conditions de sa nomination, qui s’est montré incapable d’exercer sa
-fonction ou dont le comportement est inconciliable avec celle-ci.
-Art. 28 Clause abrogatoire
+Art. 18(6) Recours
+Les décisions de l'officier de l'état civil peuvent faire l'objet d'un recours au département dans les 30 jours dès la notification de la décision ou la connaissance de l'acte (art. 90, al. 1,
+OEC et art. 5 de la loi sur l'état civil, du 19 décembre 1953).
+Art. 19(6) Formation
+1 La formation du personnel de l'état civil est assurée par le groupe de formation des cantons latins.
+2 Elle peut également être assurée par la direction cantonale de l'état civil, avec la collaboration de l'association des officiers de l'état civil.
+Art. 20(6) Frais
+Les frais relatifs à la participation au groupe de formation des cantons latins sont assurés par le département.
+Art. 21(6) Clause abrogatoire
 Le règlement sur l’état civil, du 8 décembre 1999, est abrogé.
-Art. 29 Entrée en vigueur
+Art. 22(6) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -218,9 +185,11 @@ R sur l’état civil
 
 15.12.2008
 04.02.2009
+17.02.2010
 
 20.12.2008
 12.02.2009
+25.02.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
@@ -230,3 +199,5 @@ n.t. : 2 (note), 3, 6/a, 6/c, 6/e, 6/g, 6/h, 6/j, 6/k, 7/d, 7/e, 7/f, 8/2, 8/3, 
 a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
 4. n. : 7A
 5. n.t. : 8/1
+6. n.t. : 4, 7A/a, 8/1, 9, 13/2a, 18, 19, 20;
+a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
