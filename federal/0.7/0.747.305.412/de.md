@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2008-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-de-pdf-a.pdf"
+version: "2010-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20100225/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20100225-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. November 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977
 In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 3. Januar 2008)
+(Stand am 25. Februar 2010)
 
 Die Vertragsregierungen,
 von dem Wunsche geleitet, einheitliche Grundsätze und Regeln hinsichtlich der
@@ -751,28 +751,28 @@ Nettoraumzahl
 
 1) Die Nettoraumzahl (NRZ) eines Schiffes wird nach der Formel
 2
-N ⎞
-⎛
-⎛ 4T ⎞
-NRZ = K2Vc ⎜
-⎟ + K 3⎜⎜ N1 + 2 ⎟⎟
+N 
+
+ 4T 
+NRZ = K2Vc 
+  K 3 N1  2 
 3
 H
-10 ⎠
-⎝
-⎠
-⎝
+10 
+
+
+
 ermittelt; hierin dürfen
 2
-⎛ 4T ⎞
-a) der Faktor ⎜
-⎟ Formel niemals grösser als eins,
-⎝ 3H ⎠
+ 4T 
+a) der Faktor 
+ Formel niemals grösser als eins,
+ 3H 
 2
-⎛ 4T ⎞
-b) der Ausdruck K2Vc ⎜
-⎟ niemals kleiner als 0,25 BRZ und
-⎝ 3H ⎠
+ 4T 
+b) der Ausdruck K2Vc 
+ niemals kleiner als 0,25 BRZ und
+ 3H 
 c) NRZ niemals kleiner als 0,30 BRZ sein;
 in der Formel bedeuten
 Vc
@@ -830,7 +830,8 @@ erteilten Sommerfreibord (ohne Berücksichtigung eines Holzfreibords) entspricht
 b)
 
 für Fahrgastschiffe der Tiefgang, der der nach dem in Kraft befindlichen Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf See
-oder einer anderen anwendbaren Internationalen Übereinkunft erteilten obersten Schottenladelinie entspricht;
+oder einer anderen anwendbaren Internationalen Übereinkunft erteilten
+obersten Schottenladelinie entspricht;
 
 c)
 
@@ -984,7 +985,7 @@ Bild 6
 Regel 2 Abs. 5
 Buchstabe b)
 
-h≤
+h
 
 H
 , jedoch mindestens 0.75 m (2,5 Fuss).
@@ -1006,7 +1007,7 @@ querschiffs
 geschlossen
 Länge des ausgesonderten Raumes
 
-h≥
+h
 
 H
 , jedoch mindestens 0,75 m (2,5 Fuss)
@@ -1487,7 +1488,7 @@ BEMERKUNGEN:
 
 Schiffahrt
 
-Geltungsbereich am 3. Januar 20087
+Geltungsbereich am 25. Februar 20107
 Vertragsstaaten
 
 Ratifikation
@@ -1519,6 +1520,7 @@ China*
 Hongkonga
 Macaub
 Cook-Inseln
+Costa Rica
 Côte d’Ivoire
 Dänemark*
 Deutschland*
@@ -1530,9 +1532,6 @@ Estland
 Fidschi
 Finnland
 Frankreich*
-Gabun
-Gambia
-Georgien
 
 3. April
 4. Oktober
@@ -1559,6 +1558,7 @@ Georgien
 5. Juni
 13. Dezember
 21. Dezember
+27. Mai
 5. Oktober
 22. Juni
 7. Mai
@@ -1570,9 +1570,6 @@ Georgien
 29. November
 6. Februar
 31. Oktober
-12. April
-1. November
-19. April
 
 7
 
@@ -1605,6 +1602,7 @@ Inkrafttreten
 1997
 1999
 2001 B
+2009 B
 1987 B
 1982
 1975
@@ -1616,9 +1614,6 @@ Inkrafttreten
 1972 B
 1973
 1980
-2005 B
-1991 B
-1994 B
 
 3. Juli
 18. Juli
@@ -1645,6 +1640,7 @@ Inkrafttreten
 1. Juli
 20. Dezember
 21. März
+27. August
 5. Januar
 22. September
 18. Juli
@@ -1656,12 +1652,9 @@ Inkrafttreten
 18. Juli
 18. Juli
 18. Juli
-12. Juli
-1. Februar
-19. Juli
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 2003
 1982
@@ -1688,6 +1681,7 @@ EDA (http://www.eda.admin.ch/vertraege).
 1997
 1999
 2002
+2009
 1988
 1982
 1982
@@ -1699,9 +1693,6 @@ EDA (http://www.eda.admin.ch/vertraege).
 1982
 1982
 1982
-2005
-1992
-1994
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -1711,9 +1702,13 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Gabun
+Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
+Guatemala
 Guinea
 Guyana
 Haiti
@@ -1736,6 +1731,7 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -1748,17 +1744,14 @@ Lettland
 Libanon
 Liberia
 Libyen
-Litauen
-Luxemburg
-Malaysia
-Malediven
-Malta
-Marokko
-Marshallinseln
 
+12. April
+1. November
+19. April
 13. Dezember
 28. Juni
 19. August
+20. Februar
 19. Januar
 10. Dezember
 6. April
@@ -1781,6 +1774,7 @@ Marshallinseln
 7. März
 3. Februar
 15. Dezember
+5. Februar
 16. Juni
 22. November
 7. August
@@ -1793,21 +1787,18 @@ Marshallinseln
 16. Dezember
 25. September
 28. April
-4. Dezember
-14. Februar
-24. April
-2. Juni
-20. März
-28. Juni
-25. April
 
 0.747.305.412
 
 Inkrafttreten
 
+2005 B
+1991 B
+1994 B
 1973
 2004 B
 1983
+2008 B
 1981 B
 1997 B
 1989 B
@@ -1830,6 +1821,7 @@ Inkrafttreten
 1994 B
 1986 B
 1992 B
+2007 B
 1976 B
 2000 B
 2002 B
@@ -1842,17 +1834,14 @@ Inkrafttreten
 1994 B
 1972
 2005 B
-1991 B
-1991 B
-1984 B
-1983 B
-1989 B
-1990 B
-1989 B
 
+12. Juli
+1. Februar
+19. Juli
 18. Juli
 28. September
 19. November
+20. Mai
 18. Juli
 10. März
 6. Juli
@@ -1875,6 +1864,7 @@ Inkrafttreten
 7. Juni
 3. Mai
 15. März
+5. Mai
 18. Juli
 22. Februar
 7. November
@@ -1887,17 +1877,14 @@ Inkrafttreten
 16. März
 18. Juli
 28. Juli
-4. März
-14. Mai
-24. Juli
-2. September
-20. Juni
-28. September
-25. Juli
 
+2005
+1992
+1994
 1982
 2004
 1983
+2008
 1982
 1998
 1989
@@ -1920,6 +1907,7 @@ Inkrafttreten
 1994
 1986
 1993
+2007
 1982
 2001
 2002
@@ -1932,13 +1920,7 @@ Inkrafttreten
 1995
 1982
 2005
-1992
-1991
-1984
-1983
-1989
-1990
-1989
+
 27
 
 0.747.305.412
@@ -1951,6 +1933,20 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Litauen
+4. Dezember
+Luxemburg
+14. Februar
+Malaysia
+24. April
+Malediven
+2. Juni
+Malta
+20. März
+Marokko
+28. Juni
+Marshallinseln
+25. April
 Mauretanien
 24. November
 Mauritius
@@ -1963,14 +1959,16 @@ Monaco
 19. Januar
 Mongolei
 26. Juni
+Montenegro
+3. Juni
 Mosambik
 30. Oktober
 Myanmar
 4. Mai
 Namibia
 27. November
-6. Januar
 Neuseeland*
+6. Januar
 Nicaragua
 2. Februar
 Niederlande
@@ -2003,8 +2001,8 @@ Portugal
 1. Juni
 21. Mai
 Rumänien*
-20. November
 Russland*
+20. November
 Salomoninseln
 30. Juni
 Samoa
@@ -2018,36 +2016,25 @@ São Tomé und Príncipe
 29. Oktober
 Saudi-Arabien
 20. Januar
-Schweden
-11. Mai
-Schweiz
-21. Juni
-Senegal
-16. Januar
-Serbien
-29. April
-Sierra Leone
-26. Juli
-Singapur
-6. Juni
-Slowakei
-30. Januar
-Slowenien
-12. November
-Spanien
-6. November
-Sri Lanka
-11. März
+
 28
 
 Inkrafttreten
 
+1991 B
+1991 B
+1984 B
+1983 B
+1989 B
+1990 B
+1989 B
 1997 B
 1988 B
 1972
 2005 B
 1971 B
 2002 B
+2006 N
 1991 B
 1988 B
 2000 B
@@ -2076,23 +2063,21 @@ Inkrafttreten
 1983 B
 1998 B
 1975 B
-1979
-1977
-1997 B
-1971
-2001 B
-1985 B
-1995 N
-1992 N
-1972
-1992 B
 
+4. März
+14. Mai
+24. Juli
+2. September
+20. Juni
+28. September
+25. Juli
 24. Februar
 11. Januar
 18. Juli
 11. Januar
 18. Juli
 26. September
+3. Juni
 30. Januar
 4. August
 27. Februar
@@ -2121,23 +2106,21 @@ Inkrafttreten
 28. Januar
 29. Januar
 18. Juli
-18. Juli
-18. Juli
-16. April
-18. Juli
-26. Oktober
-6. September
-1. Januar
-25. Juni
-18. Juli
-11. Juni
 
+1992
+1991
+1984
+1983
+1989
+1990
+1989
 1998
 1989
 1982
 2006
 1982
 2002
+2006
 1992
 1988
 2001
@@ -2166,16 +2149,6 @@ Inkrafttreten
 1984
 1999
 1982
-1982
-1982
-1997
-1982
-2001
-1985
-1993
-1991
-1982
-1992
 
 Internationales Schiffsvermessungs-Übereinkommen von 1969
 
@@ -2185,6 +2158,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Schweden
+Schweiz
+Senegal
+Serbien
+Sierra Leone
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
 Südafrika
 Sudan
 Syrien*
@@ -2196,6 +2179,7 @@ Trinidad und Tobago
 Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Tuvalu
 Ukraine
 Ungarn*
@@ -2212,8 +2196,17 @@ Guernsey
 Insel Man
 Jersey
 Kaimaninseln
-Vietnam
 
+11. Mai
+21. Juni
+16. Januar
+29. April
+26. Juli
+6. Juni
+30. Januar
+12. November
+6. November
+11. März
 24. November
 21. Mai
 6. Februar
@@ -2225,6 +2218,7 @@ Vietnam
 19. Oktober
 13. Januar
 16. Mai
+4. Februar
 22. August
 25. Oktober
 23. Mai
@@ -2241,12 +2235,21 @@ Vietnam
 11. Oktober
 24. Oktober
 9. Mai
-18. Dezember
 
 0.747.305.412
 
 Inkrafttreten
 
+1979
+1977
+1997 B
+1971
+2001 B
+1985 B
+1995 N
+1992 N
+1972
+1992 B
 1982 B
 2002 B
 1975 B
@@ -2258,6 +2261,7 @@ Inkrafttreten
 1993 N
 1999 B
 1980 B
+2009 B
 1985 B
 1993 B
 1975 B
@@ -2274,8 +2278,17 @@ Inkrafttreten
 1984
 2005
 1988
-1990 B
 
+18. Juli
+18. Juli
+16. April
+18. Juli
+26. Oktober
+6. September
+1. Januar
+25. Juni
+18. Juli
+11. Juni
 24. Februar
 21. August
 18. Juli
@@ -2287,6 +2300,7 @@ Inkrafttreten
 1. Januar
 13. April
 18. Juli
+4. Mai
 22. November
 25. Januar
 18. Juli
@@ -2303,8 +2317,17 @@ Inkrafttreten
 19. Oktober
 24. Oktober
 23. Juni
-18. März
 
+1982
+1982
+1997
+1982
+2001
+1985
+1993
+1991
+1982
+1992
 1983
 2002
 1982
@@ -2316,6 +2339,7 @@ Inkrafttreten
 1993
 1999
 1982
+2009
 1985
 1994
 1982
@@ -2332,7 +2356,6 @@ Inkrafttreten
 1984
 2005
 1988
-1991
 
 29
 
@@ -2346,36 +2369,35 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vietnam
 Zypern
 
+18. Dezember
 9. Mai
-
-*
-**
-
-a
-
-b
-
-c
-
-30
 
 Inkrafttreten
 
+1990 B
 1986 B
 
+18. März
 9. August
 
+1991
 1986
+
+*
+**
 
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die englischen Texte können auf der Internet-Seite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/Conventions/mainframe.asp?topic_id=248 und
 http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+a
+
 Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
@@ -2390,3 +2412,9 @@ Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Anti
 die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung
 betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs
 der Niederlande.
+
+b
+
+c
+
+30

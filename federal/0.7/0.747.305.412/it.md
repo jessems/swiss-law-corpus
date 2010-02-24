@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.)"
 lang: "it"
-version: "2008-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-it-pdf-a.pdf"
+version: "2010-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20100225/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20100225-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 novembre 19762
 Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977
 Entrata in vigore per la Svizzera il 18 luglio 1982
 
-(Stato 3 gennaio 2008)
+(Stato 25 febbraio 2010)
 
 I Governi contraenti,
 Desiderosi di fissare principi e norme uniformi per la determinazione della stazza
@@ -61,10 +61,11 @@ come Paese a se stante;
 per «stazza lorda» si intendono le dimensioni, fuori tutto, di una nave, determinate in base alle disposizioni della presente Convenzione;
 
 RU 1982 1326; FF 1976 II 1153
-1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Art. 1 del DF del 30 nov. 1976 (RU 1978 167).
+1
 
 1
 
@@ -145,7 +146,7 @@ internazionali operanti.
 
 Attualmente: «Organizzazione marittima internazionale»
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 
@@ -256,7 +257,7 @@ paragrafo 3 del presente articolo.
 Governi contraenti, il suo certificato internazionale di stazzatura (1969) perdurerà
 4
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 
@@ -388,7 +389,7 @@ avranno provveduto a depositare uno strumento di ratifica o di adesione, conform
 
 RS 0.193.501
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 
@@ -507,7 +508,7 @@ deposito del relativo strumento presso l’Organizzazione, la quale ne informer�
 Governi contraenti.
 8
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Art. 19
 
@@ -587,9 +588,9 @@ all’originale, recante in calce le rispettive firme.
 
 10
 
-SR 0.120
+RS 0.120
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 Allegato I
@@ -701,7 +702,7 @@ escluso in virtù dei capoversi a) i) e/o ii), tale esclusione verrà meno se
 la distanza che separa questi due spazi è inferiore alla minor semilarghezza del ponte, verticalmente a tale distanza (appendice 1, figg. 5 e
 6).
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 
@@ -779,33 +780,33 @@ Stazza netta
 1) La stazza netta (NT) di una nave sarà calcolata in base alla seguente formula:
 2
 
-⎛ 4d ⎞
-N ⎞
-⎛
-⎟ + K3 ⎜ N1 + 2 ⎟ ,
-NT = K2Vc ⎜⎜
-⎟
-10 ⎠
+ 4d 
+N 
+
+ + K3  N1  2  ,
+NT = K2Vc 
+
+10 
 3
 D
-⎝
-⎝
-⎠
+
+
+
 in cui:
 2
 
-⎛ 4d ⎞
-⎟ non dovrà essere superiore a 1;
-a) il fattore ⎜⎜
-⎟
-⎝ 3D ⎠
+ 4d 
+ non dovrà essere superiore a 1;
+a) il fattore 
+
+ 3D 
 2
 
-⎛ 4d ⎞
-⎟ non dovrà essere inferiore a 0,25 GT;
-b) il termine K2Vc ⎜⎜
-⎟
-⎝ 3D ⎠
+ 4d 
+ non dovrà essere inferiore a 0,25 GT;
+b) il termine K2Vc 
+
+ 3D 
 c)
 
 NT non dovrà essere inferiore a 0,30 GT, ed in cui:
@@ -823,6 +824,8 @@ K2
 
 0,2 + 0,02 log10 Vc (K2 potrà anche essere ottenuto per mezzo
 della tabella riportata nell’appendice 2);
+GT  10000
+10000
 
 K3
 
@@ -832,15 +835,15 @@ D
 
 =
 
-puntale dello scafo al centro della nave, espresso in metri, così
-come definito dalla norma 2-2;
+puntale dello scafo al centro della nave, espresso in metri, così come
+definito dalla norma 2-2;
 
 d
 
 =
 
-pescaggio, fuori ossatura, calcolato al centro della nave, espresso
-in metri, così come definito dalla presente norma, paragrafo 2;
+pescaggio, fuori ossatura, calcolato al centro della nave, espresso in
+metri, così come definito dalla presente norma, paragrafo 2;
 
 N1
 
@@ -852,25 +855,23 @@ N2
 
 =
 
-numero di passeggeri, a prescindere da quelli di cabine con non
-oltre 8 cuccette;
+numero di passeggeri, a prescindere da quelli di cabine con non oltre
+8 cuccette;
 
 N1 + N2
 
 =
 
 numero complessivo dei passeggeri che la nave è autorizzata a
-trasportare, conformemente alle indicazioni del certificato rilasciato alle navi passeggeri; ove N1 + N2 sia inferiore a 13, N1 e N2
-saranno considerati eguali a zero;
+trasportare, conformemente alle indicazioni del certificato rilasciato
+alle navi passeggeri; ove N1 + N2 sia inferiore a 13, N1 e N2 saranno
+considerati eguali a zero;
 
 14
 
 1,25
 
-GT + 10000
-10000
-
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 GT
 
@@ -878,8 +879,8 @@ GT
 
 0.747.305.412
 
-stazza lorda della nave calcolata in base alle disposizioni della
-norma 3.
+stazza lorda della nave calcolata in base alle disposizioni della norma
+3.
 
 2) Per pescaggio fuori ossatura (d), di cui si parla al paragrafo 1 della presente
 norma, si intende uno dei seguenti pescaggi:
@@ -977,37 +978,18 @@ controllati.
 
 16
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 0.747.305.412
 Appendice 1
 
 Figure cui è menzione nella norma 2 paragrafo 5)
 Nelle figure qui di seguito:
-O
-
-=
-
-spazio escluso
-
-C
-
-=
-
-spazio chiuso
-
-I
-
-=
-
-spazio da considerarsi come spazio chiuso.
+O = spazio escluso
+C = spazio chiuso
+I = spazio da considerarsi come spazio chiuso.
 Le parti tratteggiate raffigurano gli spazi chiusi.
-
-B
-
-=
-
-larghezza del ponte per il traverso dell’apertura.
+B = larghezza del ponte per il traverso dell’apertura.
 Nelle navi con trincarino arrotondato, la larghezza sarà misurata come da
 fig. 11.
 
@@ -1018,7 +1000,6 @@ Fig. 1
 17
 
 0.747.305.412
-
 Norma 2 (5) (a) (ii)
 
 Fig. 2
@@ -1033,7 +1014,7 @@ Navigazione
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Norma 2 (5) (a) (ii)
 
@@ -1075,7 +1056,7 @@ Fig. 7
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Norma 2 (5) (c)
 paratia traversale chiusa
@@ -1128,7 +1109,7 @@ Fig. 11
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Appendice 2
 
@@ -1504,7 +1485,7 @@ le présent certificat.
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 ESPACES INCLUS DANS LA JAUGE
 JAUGE BRUTE
@@ -1553,7 +1534,7 @@ OBSERVATIONS:
 
 Navigazione
 
-Campo di applicazione il 3 gennaio 20087
+Campo di applicazione il 25 febbraio 20107
 Stati partecipanti
 
 Ratifica
@@ -1597,7 +1578,7 @@ Comore
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Côte d'Ivoire
+Costa Rica
 
 3 aprile
 2003 A
@@ -1659,8 +1640,8 @@ Côte d'Ivoire
 1989 A
 18 gennaio
 1980
-5 ottobre
-1987 A
+27 maggio
+2009 A
 
 3 luglio
 18 luglio
@@ -1696,7 +1677,7 @@ Côte d'Ivoire
 7 novembre
 18 gennaio
 18 luglio
-5 gennaio
+27 agosto
 
 7
 
@@ -1739,11 +1720,11 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2002
 1990
 1982
-1988
+2009
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Stati partecipanti
 
@@ -1754,9 +1735,10 @@ successione (S)
 
 Entrata in vigore
 
+Côte d'Ivoire
 Croazia
 Cuba*
-Danimarca
+Danimarca*
 Dominica
 Ecuador
 El Salvador
@@ -1778,6 +1760,7 @@ Giappone
 Giordania
 Grecia
 Grenada
+Guatemala
 Guinea
 Guinea equatoriale
 Guyana
@@ -1791,9 +1774,9 @@ Irlanda
 Islanda
 Isole Cook
 Isole Marshall
-Israele**
-Italia
 
+5 ottobre
+1987 A
 27 luglio
 1992 S
 9 novembre 1982 A
@@ -1833,6 +1816,8 @@ Italia
 1983
 28 giugno
 2004 A
+20 febbraio
+2008 A
 19 gennaio
 1981 A
 24 aprile
@@ -1855,10 +1840,8 @@ Italia
 21 dicembre 2001 A
 25 aprile
 1989 A
-13 febbraio
-1975
-10 settembre 1974
 
+5 gennaio
 8 ottobre
 9 febbraio
 22 settembre
@@ -1883,6 +1866,7 @@ Italia
 3 gennaio
 19 novembre
 28 settembre
+20 maggio
 18 luglio
 24 luglio
 10 marzo
@@ -1896,9 +1880,8 @@ Italia
 18 luglio
 21 marzo
 25 luglio
-18 luglio
-18 luglio
 
+1988
 1991
 1983
 1982
@@ -1923,6 +1906,7 @@ Italia
 1996
 1983
 2004
+2008
 1982
 1996
 1998
@@ -1936,8 +1920,6 @@ Italia
 1982
 2002
 1989
-1982
-1982
 
 27
 
@@ -1952,8 +1934,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Israele**
+Italia
 Kazakstan
 Kenya
+Kiribati
 Kuwait
 Lettonia
 Libano
@@ -1971,6 +1956,7 @@ Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1987,14 +1973,12 @@ Panama
 Papua Nuova Guinea
 Perù
 Polonia
-Portogallo
-Qatar
-Regno Unito*
-Bermuda
-Gibilterra
 
+13 febbraio
+10 settembre
 7 marzo
 15 dicembre
+5 febbraio
 2 marzo
 11 maggio
 16 dicembre
@@ -2012,6 +1996,7 @@ Gibilterra
 11 ottobre
 19 gennaio
 26 giugno
+3 giugno
 30 ottobre
 4 maggio
 27 novembre
@@ -2028,18 +2013,16 @@ Gibilterra
 25 ottobre
 16 luglio
 27 luglio
-1° giugno
-3 febbraio
-8 gennaio
-11 novembre
-7 dicembre
 
 28
 
 Entrata in vigore
 
+1975
+1974
 1994 A
 1992 A
+2007 A
 1983
 1998 A
 1994 A
@@ -2057,6 +2040,7 @@ Entrata in vigore
 2005 A
 1971 A
 2002 A
+2006 S
 1991 A
 1988 A
 2000 A
@@ -2073,14 +2057,12 @@ Entrata in vigore
 1993 A
 1982 A
 1976
-1987
-1986 A
-1971
-1982
-1988
 
+18 luglio
+18 luglio
 7 giugno
 15 marzo
+5 maggio
 2 giugno
 11 agosto
 16 marzo
@@ -2098,6 +2080,7 @@ Entrata in vigore
 11 gennaio
 18 luglio
 26 settembre
+3 giugno
 30 gennaio
 4 agosto
 27 febbraio
@@ -2114,14 +2097,12 @@ Entrata in vigore
 25 gennaio
 16 ottobre
 18 luglio
-1° settembre
-3 maggio
-18 luglio
-6 dicembre
-1° dicembre
 
+1982
+1982
 1994
 1993
+2007
 1983
 1998
 1995
@@ -2139,6 +2120,7 @@ Entrata in vigore
 2006
 1982
 2002
+2006
 1992
 1988
 2001
@@ -2155,15 +2137,10 @@ Entrata in vigore
 1994
 1982
 1982
-1987
-1986
-1982
-1982
-1988
 
 0.747.305.412
 
-Stazzatura delle navi – Convenzione
+Stazzatura delle navi. Conv.
 
 Stati partecipanti
 
@@ -2172,6 +2149,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Portogallo
+Qatar
+Regno Unito*
+Bermuda
+Gibilterra
 Guernesey
 Jersey
 Isola di Man
@@ -2206,13 +2188,12 @@ Tonga
 Trinidad e Tobago
 Tunisia
 Turchia
-Tuvalu
-Ucraina
-Ungheria*
-Uruguay
-Vanuatu
-Venezuela
 
+1° giugno
+3 febbraio
+8 gennaio
+11 novembre
+7 dicembre
 30 dicembre
 24 ottobre
 11 ottobre
@@ -2247,15 +2228,14 @@ Venezuela
 15 febbraio
 13 gennaio
 16 maggio
-22 agosto
-25 ottobre
-23 maggio
-3 febbraio
-13 gennaio
-6 luglio
 
 Entrata in vigore
 
+1987
+1986 A
+1971
+1982
+1988
 1988
 2005
 1984
@@ -2290,13 +2270,12 @@ Entrata in vigore
 1979 A
 1999 A
 1980 A
-1985 A
-1993 A
-1975 A
-1989 A
-1989 A
-1983
 
+1° settembre
+3 maggio
+18 luglio
+6 dicembre
+1° dicembre
 1° gennaio
 24 ottobre
 19 ottobre
@@ -2331,13 +2310,12 @@ Entrata in vigore
 18 luglio
 13 aprile
 18 luglio
-22 novembre
-25 gennaio
-18 luglio
-3 maggio
-13 aprile
-6 ottobre
 
+1987
+1986
+1982
+1982
+1988
 1989
 2005
 1984
@@ -2372,12 +2350,6 @@ Entrata in vigore
 1982
 1999
 1982
-1985
-1994
-1982
-1989
-1989
-1983
 
 29
 
@@ -2392,9 +2364,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria*
+Uruguay
+Vanuatu
+Venezuela
 Vietnam
 Yemen
 
+4 febbraio
+22 agosto
+25 ottobre
+23 maggio
+3 febbraio
+13 gennaio
+6 luglio
 18 dicembre
 6 marzo
 
@@ -2402,12 +2388,33 @@ Yemen
 
 Entrata in vigore
 
+2009 A
+1985 A
+1993 A
+1975 A
+1989 A
+1989 A
+1983
 1990 A
 1979 A
 
+4 maggio
+22 novembre
+25 gennaio
+18 luglio
+3 maggio
+13 aprile
+6 ottobre
 18 marzo
 18 luglio
 
+2009
+1985
+1994
+1982
+1989
+1989
+1983
 1991
 1982
 
@@ -2417,9 +2424,9 @@ Riserve e dichiarazioni.
 
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
 essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione
-marittima (IMO): www.imo.org/Conventions/mainframe.asp?topic_id=248 e
-http://www.imo.org/includes/blastDataOnly.asp/data_id%3D8140/8387.pdf oppure ottenuti
-presso la Direzione d
+marittima (IMO): http://www.imo.org/Conventions/mainframe.asp?topic_id=248 oppure
+ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
 a
 Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
