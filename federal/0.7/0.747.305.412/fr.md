@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices)"
 lang: "fr"
-version: "2008-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20080103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20080103-fr-pdf-a.pdf"
+version: "2010-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20100225/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20100225-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,13 @@ Approuvée par l’Assemblée fédérale le 30 novembre 19761
 Instrument de ratification déposé par la Suisse le 21 juin 1977
 Entrée en vigueur pour la Suisse le 18 juillet 1982
 
-(Etat le 3 janvier 2008)
+(Etat le 25 février 2010)
 
 Les Gouvernements contractants,
 Désireux d’établir des principes et des règles uniformes relatifs à la détermination de
 la jauge des navires effectuant des voyages internationaux;
-Considérant que le meilleur moyen de parvenir à cette fin est de conclure une Convention;
+Considérant que le meilleur moyen de parvenir à cette fin est de conclure une
+Convention;
 Sont convenus des dispositions suivantes:
 Art. 1
 
@@ -54,8 +55,7 @@ bat pavillon;
 l’expression «voyage international» désigne un voyage par mer entre un
 pays auquel s’applique la présente Convention et un port situé en dehors de
 ce pays, ou inversement. A cet égard, tout territoire dont les relations internationales sont assurées par un Gouvernement contractant ou dont
-l’Organisation des Nations Unies assure l’administration est considéré
-comme un pays distinct;
+l’Organisation des Nations Unies assure l’administration est considéré comme un pays distinct;
 
 4)
 
@@ -67,7 +67,7 @@ déterminées conformément aux dispositions de la présente Convention;
 l’expression «jauge nette» représente la capacité d’utilisation d’un navire,
 déterminée conformément aux dispositions de la présente Convention;
 
-RO 1982 1326; FF 1976 11 1153
+RO 1982 1326; FF 1976 II 1153
 1
 Art. 1 de l’AF du 30 nov. 1976 (RO 1978 167)
 
@@ -222,7 +222,8 @@ Navigation
 
 Délivrance d’un certificat par un autre gouvernement
 
-1) Un Gouvernement contractant peut, à la requête d’un autre Gouvernement contractant, déterminer les jauges brute et nette d’un navire et délivrer ou autoriser la
+1) Un Gouvernement contractant peut, à la requête d’un autre Gouvernement
+contractant, déterminer les jauges brute et nette d’un navire et délivrer ou autoriser la
 délivrance au navire d’un certificat international de jaugeage (1969), conformément
 aux dispositions de la présente Convention.
 2) Il est remis dès que possible, au gouvernement qui en a fait la demande, copie du
@@ -401,7 +402,8 @@ prévue au paragraphe 1 du présent article, l’approbation ou l’adhésion pr
 moment de l’entrée en vigueur de la présente Convention ou trois mois après le
 dépôt de l’instrument d’approbation ou d’adhésion, si cette dernière date est postérieure.
 3) Pour les gouvernements qui déposent un instrument d’approbation de la présente
-Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
+Convention ou d’adhésion à celle-ci après la date de son entrée en vigueur, la
+Convention prend effet trois mois après la date de dépôt de l’instrument considéré.
 4) Tout instrument d’approbation ou d’adhésion déposé après la date à laquelle ont
 été prises toutes les mesures nécessaires pour qu’un amendement à la présente
 Convention entre en vigueur, ou après la date à laquelle il est jugé, en vertu de
@@ -426,8 +428,9 @@ b)
 
 Tout amendement ainsi adopté entre en vigueur douze mois après la date de
 son approbation par tous les Gouvernements contractants, à moins que
-ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement contractant qui n’a pas notifié à l’Organisation son approbation ou son refus de
-l’amendement dans un délai de vingt-quatre mois à compter de la date où
+ceux-ci ne conviennent d’une date plus rapprochée. Un Gouvernement
+contractant qui n’a pas notifié à l’Organisation son approbation ou son refus
+de l’amendement dans un délai de vingt-quatre mois à compter de la date où
 l’Organisation le lui a communiqué, est réputé avoir approuvé ledit amendement.
 
 3) Amendement après examen au sein de l’Organisation:
@@ -795,34 +798,34 @@ Jauge nette
 1) La jauge nette (NT) d’un navire est calculée à l’aide de la formule
 2
 
-N ⎞
-⎛ 4d ⎞
-⎛
-NT = K 2 Vc ⎜
-⎟ + K 3 ⎜ N1 + 2 ⎟,
+N 
+ 4d 
+
+NT = K 2 Vc 
+  K 3  N1  2 ,
 3D
-10 ⎠
-⎝
-⎠
-⎝
+10 
+
+
+
 dans laquelle
 2
 
-⎛ 4d ⎞
-a) le facteur ⎜
-⎟ ne doit pas être supérieur à 1;
-⎝ 3D ⎠
+ 4d 
+a) le facteur 
+ ne doit pas être supérieur à 1;
+ 3D 
 2
 
-⎛ 4d ⎞
-b) le terme K2Vc ⎜
-⎟ ne doit pas être inférieur à 0,25 GT;
-⎝ 3D ⎠
+ 4d 
+b) le terme K2Vc 
+ ne doit pas être inférieur à 0,25 GT;
+ 3D 
 c) NT ne doit pas être inférieur à 0,30 GT,
 et où Vc = volume total des espaces à cargaison, exprimé en mètres cubes,
 K2 = 0,2 + 0,02 log10 Vc (K2 peut aussi être obtenu au moyen de la table
 donnée à l’appendice 2),
-GT + 10000
+GT  10000
 ,
 K3 = 1,25
 10000
@@ -855,14 +858,13 @@ Jaugeage des navires
 a)
 
 pour les navires auxquels s’applique la Convention internationale sur les
-lignes de charge5 en vigueur, le tirant d’eau correspondant à la ligne de
-charge d’été (autre que les lignes de charge pour le transport de bois en pontée) assignée conformément à ladite Convention;
+lignes de charge5 en vigueur, le tirant d’eau correspondant à la ligne de charge d’été (autre que les lignes de charge pour le transport de bois en pontée)
+assignée conformément à ladite Convention;
 
 b)
 
-pour les navires à passagers, le tirant d’eau correspondant à la ligne de
-charge de compartimentage la plus élevée qui est assignée conformément à
-la Convention internationale pour la sauvegarde de la vie humaine en mer en
+pour les navires à passagers, le tirant d’eau correspondant à la ligne de charge de compartimentage la plus élevée qui est assignée conformément à la
+Convention internationale pour la sauvegarde de la vie humaine en mer en
 vigueur ou, s’il y a lieu, à tout autre accord international;
 
 c)
@@ -1503,7 +1505,7 @@ OBSERVATIONS:
 
 Navigation
 
-Champ d'application le 3 janvier 20086
+Champ d'application le 25 février 20106
 Etats parties
 
 Ratification
@@ -1548,9 +1550,6 @@ Comores
 Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
-Côte d'Ivoire
-Croatie
-Cuba*
 
 24 novembre 1982 A
 3 avril
@@ -1613,11 +1612,6 @@ Cuba*
 1989 A
 18 janvier
 1980
-5 octobre
-1987 A
-27 juillet
-1992 S
-9 novembre 1982 A
 
 24 février
 1983
@@ -1684,12 +1678,6 @@ Cuba*
 1990
 18 juillet
 1982
-5 janvier
-1988
-8 octobre
-1991
-9 février
-1983
 
 6
 
@@ -1711,6 +1699,10 @@ succession (S)
 
 Entrée en vigueur
 
+Costa Rica
+Côte d'Ivoire
+Croatie
+Cuba*
 Danemark*
 Dominique
 El Salvador
@@ -1730,6 +1722,7 @@ Géorgie
 Ghana
 Grèce
 Grenade
+Guatemala
 Guinée
 Guinée équatoriale
 Guyana
@@ -1747,13 +1740,14 @@ Islande
 Israël**
 Italie
 Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kenya
-Koweït
-Lettonie
 
+27 mai
+2009 A
+5 octobre
+1987 A
+27 juillet
+1992 S
+9 novembre 1982 A
 22 juin
 1982
 21 juin
@@ -1784,6 +1778,8 @@ Lettonie
 1983
 28 juin
 2004 A
+20 février
+2008 A
 19 janvier
 1981 A
 24 avril
@@ -1812,18 +1808,11 @@ Lettonie
 1975
 10 septembre 1974
 8 septembre 2000 A
-17 juillet
-1980
-3 octobre
-1995 A
-7 mars
-1994 A
-15 décembre 1992 A
-2 mars
-1983
-11 mai
-1998 A
 
+27 août
+5 janvier
+8 octobre
+9 février
 22 septembre
 21 septembre
 25 juillet
@@ -1843,6 +1832,7 @@ Lettonie
 18 juillet
 19 novembre
 28 septembre
+20 mai
 18 juillet
 24 juillet
 10 mars
@@ -1860,13 +1850,11 @@ Lettonie
 18 juillet
 18 juillet
 8 décembre
-18 juillet
-3 janvier
-7 juin
-15 mars
-2 juin
-11 août
 
+2009
+1988
+1991
+1983
 1982
 2000
 1997
@@ -1886,6 +1874,7 @@ Lettonie
 1982
 1983
 2004
+2008
 1982
 1996
 1998
@@ -1903,12 +1892,6 @@ Lettonie
 1982
 1982
 2000
-1982
-1996
-1994
-1993
-1983
-1998
 
 27
 
@@ -1923,6 +1906,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Japon
+Jordanie
+Kazakhstan
+Kenya
+Kiribati
+Koweït
+Lettonie
 Liban
 Libéria
 Libye
@@ -1938,6 +1928,7 @@ Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1959,12 +1950,14 @@ Portugal
 Qatar
 République tchèque
 Roumanie*
-Royaume-Uni
-Bermudes
-Gibraltar
-Guernesey
-Ile de Man
 
+17 juillet
+3 octobre
+7 mars
+15 décembre
+5 février
+2 mars
+11 mai
 16 décembre
 25 septembre
 28 avril
@@ -1980,6 +1973,7 @@ Ile de Man
 11 octobre
 19 janvier
 26 juin
+3 juin
 30 octobre
 4 mai
 27 novembre
@@ -2001,16 +1995,18 @@ Ile de Man
 3 février
 19 octobre
 21 mai
-8 janvier
-11 novembre
-7 décembre
-30 décembre
-11 octobre
 
 28
 
 Entrée en vigueur
 
+1980
+1995 A
+1994 A
+1992 A
+2007 A
+1983
+1998 A
 1994 A
 1972
 2005 A
@@ -2026,6 +2022,7 @@ Entrée en vigueur
 2005 A
 1971 A
 2002 A
+2006 S
 1991 A
 1988 A
 2000 A
@@ -2047,12 +2044,21 @@ Entrée en vigueur
 1986 A
 1993 S
 1976 A
-1971
-1982
-1988
-1988
-1984
 
+18 juillet
+1982
+3 janvier
+1996
+7 juin
+1994
+15 mars
+1993
+5 mai
+2007
+2 juin
+1983
+11 août
+1998
 16 mars
 1995
 18 juillet
@@ -2080,6 +2086,8 @@ Entrée en vigueur
 18 juillet
 1982
 26 septembre 2002
+3 juin
+2006
 30 janvier
 1992
 4 août
@@ -2116,18 +2124,10 @@ Entrée en vigueur
 1er septembre 1987
 3 mai
 1986
-1er janvier
 1993
-18 juillet
-1982
-18 juillet
-1982
-6 décembre 1982
-1er décembre 1988
 1er janvier
-1989
-19 octobre
-1984
+18 juillet
+1982
 
 0.747.305.412
 
@@ -2140,6 +2140,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Royaume-Uni
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
 Iles Cayman
 Iles Falkland
 Jersey
@@ -2167,6 +2172,7 @@ Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
@@ -2174,6 +2180,11 @@ Uruguay
 Vanuatu
 Venezuela
 
+8 janvier
+11 novembre
+7 décembre
+30 décembre
+11 octobre
 9 mai
 16 juin
 24 octobre
@@ -2201,6 +2212,7 @@ Venezuela
 12 avril
 15 février
 13 janvier
+4 février
 16 mai
 22 août
 25 octobre
@@ -2210,6 +2222,11 @@ Venezuela
 
 Entrée en vigueur
 
+1971
+1982
+1988
+1988
+1984
 1988
 1995
 2005
@@ -2237,6 +2254,7 @@ Entrée en vigueur
 1977 A
 1979 A
 1999 A
+2009 A
 1980 A
 1985 A
 1993 A
@@ -2244,72 +2262,76 @@ Entrée en vigueur
 1989 A
 1983
 
+18 juillet
+1982
+6 décembre 1982
+1er décembre 1988
+1989
+1er janvier
+19 octobre
+1984
 23 juin
+1988
 16 juin
+1995
 24 octobre
+2005
 18 juillet
+1982
 20 août
-11 septembre
+2004
+11 septembre 2004
 28 janvier
-30 septembre
+1984
+30 septembre 2004
 18 août
+2004
 29 janvier
+1999
 16 avril
+1997
 18 juillet
+1982
 26 octobre
-6 septembre
+2001
+6 septembre 1985
+1993
 1er janvier
 25 juin
-21 août
-11 juin
-18 juillet
-18 juillet
-18 juillet
-28 juin
-11 septembre
-19 octobre
-18 juillet
-18 juillet
-13 avril
-18 juillet
-22 novembre
-25 janvier
-3 mai
-13 avril
-6 octobre
-
-1988
-1995
-2005
-1982
-2004
-2004
-1984
-2004
-2004
-1999
-1997
-1982
-2001
-1985
-1993
 1991
+21 août
 2002
+11 juin
 1992
+18 juillet
 1982
+18 juillet
 1982
+18 juillet
 1982
+28 juin
 2001
-1996
+11 septembre 1996
+19 octobre
 1989
+18 juillet
 1982
+18 juillet
 1982
+13 avril
 1999
+4 mai
+2009
+18 juillet
 1982
-1985
+22 novembre 1985
+25 janvier
 1994
+3 mai
 1989
+13 avril
 1989
+6 octobre
 1983
 
 29
