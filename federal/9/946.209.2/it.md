@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20090415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20090415-it-pdf-a.pdf"
+version: "2010-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100226-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 15 aprile 2009)
+del 19 marzo 2002 (Stato 26 febbraio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -63,7 +63,8 @@ RS 946.202
 RS 514.51
 5
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
+stato tenuto conto in tutto il presente testo.
 
 1
 
@@ -128,10 +129,9 @@ te all’articolo 9 della legge sugli embarghi.
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 3976).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3976).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3976).
 
@@ -217,7 +217,6 @@ a) amatolo;
 b) nitrocellulosa (contenente oltre il 12,5 per cento di azoto);
 c) nitroglicole;
 d) tetranitrato di pentaeritrite (PETN);
-e) cloruro di picrile;
 
 11
 
@@ -239,6 +238,7 @@ Provvedimenti nei confronti dello Zimbabwe
 
 946.209.2
 
+e) cloruro di picrile;
 f) 2,4,6 trinitrotoluene (TNT).
 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o
@@ -344,15 +344,15 @@ degli articoli di cui al presente elenco.
 
 6
 
+946.209.2
+
 Provvedimenti nei confronti dello Zimbabwe
 
-946.209.2
 Allegato 214
 (art. 2 cpv. 1 e 2, art. 4 cpv. 1)
 
 I. Elenco delle persone fisiche interessate dalle sanzioni finanziarie
 e dal divieto di entrata e transito in Svizzera
-(*: nuove iscrizioni valide dal 15 aprile 2009)
 Nome
 
 Carica, altre informazioni
@@ -366,43 +366,28 @@ MJ
 
 2.
 
-*Al Shanfari,
-Thamer Bin
-
-3.
-
-*Barwe, Reuben
+Barwe, Reuben
 
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e nel corso delle elezioni.
-Legato al governo e coinvolto in
-attività che costituiscono una
-seria minaccia per la democrazia,
-il rispetto dei diritti umani e lo
-Stato di diritto.
 Ha contribuito attivamente alla
 campagna di terrore organizzata
 dal governo prima e dopo le
 elezioni del 2008.
 
-4.
+3.
 
 Bonyongwe,
 Happyton
 
-5.
+4.
 
-*Bonyongwe,
-Willa (alias Willia)
+Bonyongwe, Willa
+(alias Willia)
 
 Vice maresciallo
 dell’aeronautica, Matebeleland meridionale.
-Ex presidente di Oryx
-Group e Oryx Natural
-Resources (vedi la voce 22
-della parte II), data di
-nascita 3.1.1968.
 Giornalista presso la
 Zimbabwe Broadcasting
 Corporation, data di nascita
@@ -412,28 +397,32 @@ Direttore generale
 dell’Organizzazione
 centrale di intelligence,
 data di nascita 6.11.1960,
-passaporte: AD002214.
+passaporto: AD002214.
 Presidente della Commissione titoli, moglie di
 Happyton Bonyongwe.
 
+5.
+
+Bredenkamp, John
+Arnold
+
 6.
-
-*Bredenkamp,
-John Arnold
-
-7.
 
 Buka (alias Bhuka), Ufficio del Presidente (ex
 Flora
 Ministro degli affari
 speciali incaricata delle
 questioni fondiarie e dei
-programmi di reinsediamento (ex Ministro aggiunto presso l’Ufficio del Vice
-Presidente ed ex Ministro
-aggiunto incaricata della
-riforma agraria presso
-l’Ufficio del Presidente),
-data di nascita 25.2.1968.
+programmi di reinsediamento) (ex Ministro
+aggiunto presso l’Ufficio
+del Vice Presidente ed ex
+Ministro aggiunto incaricata della riforma agraria
+presso l’Ufficio del Presidente), data di nascita
+25.2.1968.
+Bvudzijena, Wayne Vice capo della polizia,
+portavoce della polizia.
+
+7.
 
 14
 
@@ -465,33 +454,34 @@ costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
 
-Nuovo testo giusta il n. I dell’O del DFE del 1° apr. 2009, in vigore dal 15 apr. 2009
-(RU 2009 1523).
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+dei diritti umani.
+
+Nuovo testo giusta il n. I cpv. 2 dell'O del DFE del 23 feb. 2010, in vigore dal
+26 feb. 2010 (RU 2010 739).
 
 7
 
 946.209.2
 
-Nome
-
 Commercio con l’estero
+
+Nome
 
 Carica, altre informazioni
 
+Motivi dell’inserimento nell’elenco
+
 8.
 
-Bvudzijena, Wayne Vice capo della polizia,
-portavoce della polizia.
-
-9.
-
-*Chairuka, Annie
+Chairuka, Annie
 Flora Imagine
 
 Moglie di Paradzai
 Zimondi.
 
-10.
+9.
 
 Chapfika, David
 
@@ -500,13 +490,13 @@ dell’agricoltura (ex Vice
 Ministro delle finanze),
 data di nascita 7.4.1957.
 
-11.
+10.
 
 Charamba, George
 
-12.
+11.
 
-*Charamba, Rudo
+Charamba, Rudo
 Grace
 
 Segretario permanente,
@@ -515,58 +505,13 @@ data di nascita 4.4.1963,
 passaporto AD002226.
 Moglie di George
 Charamba, data di nascita
-20.06.1964.
+20.6.1964.
 
-13.
+12.
 
 Charumbira,
 Fortune Zefanaya
 
-14.
-
-Chidarikire, Faber
-Edmund
-
-15.
-
-Chigudu, Tinaye
-
-16.
-
-Chigwedere,
-Aeneas Soko
-
-17.
-
-Chihota, Phineas
-
-18.
-
-Chihuri, Augustine
-
-19.
-
-*Chihuri, Isobel
-(alias Isabel)
-Halima
-
-8
-
-Ex Vice Ministro degli enti
-locali, dei lavori pubblici e
-dell’edilizia abitativa, data
-di nascita 10.6.1962.
-Governatore della provincia del Mashonaland
-occidentale. Ex sindaco di
-Chinhoyi, data di nascita
-6.6.1946.
-Governatore della provincia di Manicaland.
-
-Motivi dell’inserimento nell’elenco
-
-Membro delle forze di sicurezza e
-responsabile di gravi violazioni
-dei diritti umani.
 Sostenitrice e beneficiaria del
 regime grazie agli stretti legami
 con uno dei membri principali del
@@ -587,12 +532,58 @@ con uno dei membri principali del
 governo.
 Ex membro del governo, con cui
 mantiene legami.
+
+13.
+
+Chidarikire, Faber
+Edmund
+
+14.
+
+Chigudu, Tinaye
+
+15.
+
+Chigwedere,
+Aeneas Soko
+
+16.
+
+Chihota, Phineas
+
+17.
+
+Chihuri, Augustine
+
+18.
+
+Chihuri, Isobel
+(alias Isabel)
+Halima
+
+19.
+
+Chimbudzi, Alice
+
+8
+
+Ex Vice Ministro degli enti
+locali, dei lavori pubblici e
+dell’edilizia abitativa, data
+di nascita 10.6.1962.
+Governatore della provincia del Mashonaland
+occidentale. Ex sindaco di
+Chinhoyi, data di nascita
+6.6.1946.
+Ex Governatore della
+provincia di Manicaland.
+
 Legato al governo.
 
 Legato al governo e responsabile
 di gravi violazioni dei diritti
 umani.
-Governatore della provinEx Membro del governo e, come
+Governatore della provinEx membro del governo e, come
 cia del Mashonaland
 tale, coinvolto in attività che
 orientale, data di nascita
@@ -618,6 +609,10 @@ regime grazie agli stretti legami
 14.4.1974.
 con uno dei membri principali del
 governo.
+Membro del Comitato del
+Membro del Politburo e, come
+Politburo dello ZANU-PF. tale, strettamente legata al
+governo e alla sua politica.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -631,24 +626,17 @@ Motivi dell’inserimento nell’elenco
 
 20.
 
-Chimbudzi, Alice
-
-Membro del Comitato del
-Politburo dello ZANU- PF.
-
-21.
-
 Chimedza, Paul
 
-22.
+21.
 
 Chimutengwende,
 Chenhamo
 Chekezha
 
-23.
+22.
 
-*Chinamasa,
+Chinamasa,
 Monica
 
 Presidente
@@ -657,20 +645,25 @@ dello Zimbabwe, Dottore,
 data di nascita 29.6.1967.
 Ministro aggiunto per gli
 affari pubblici e interattivi
-(ex Ministro
-dell’informazione, ex
-Ministro delle poste e
-telecomunicazioni), data di
-nascita 28.8.1943.
+(ex Ministro delle poste e
+delle telecomunicazioni),
+data di nascita 28.8.1943.
 Presidente della Zimbabwe
 National Farmers’ Union,
 moglie di Patrick
-Chinamasa, data di nascita
+Chinamasa, anno di nascita
 1950.
 
-Membro del Politburo e, come
-tale, strettamente legata al
-governo e alla sua politica.
+23.
+
+Chinamasa, Patrick
+Anthony
+
+24.
+
+Chindori-Chininga,
+Edward Takaruza
+
 Coinvolto in attività che costituiscono una seria minaccia per la
 democrazia, il rispetto dei diritti
 umani e lo Stato di diritto.
@@ -679,17 +672,6 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-
-24.
-
-Chinamasa, Patrick
-Anthony
-
-25.
-
-Chindori-Chininga,
-Edward Takaruza
-
 Sostenitrice e beneficiaria del
 regime grazie agli stretti legami
 con uno dei membri principali del
@@ -704,7 +686,7 @@ diritti umani e lo Stato di diritto.
 Ex membro del governo, con cui
 mantiene legami.
 
-28.
+27.
 
 Chipanga,
 Tongesai Shadreck
@@ -721,17 +703,22 @@ prima e nel corso delle elezioni.
 Ex membro del governo, con cui
 mantiene legami.
 
-29.
+28.
 
 Chipwere,
 Augustine
 
-30.
+29.
 
 Chiremba, Mirirai
 
+30.
+
+Chitakunye,
+Eliphas
+
+25.
 26.
-27.
 
 Ministro della giustizia e
 degli affari giuridici e
@@ -763,6 +750,7 @@ informazione finanziaria
 presso la Reserve Bank of
 Zimbabwe, data di nascita
 14.5.1962.
+Alta Corte di giustizia.
 
 Direttamente coinvolto nella
 campagna di terrore condotta
@@ -770,6 +758,9 @@ prima e nel corso delle elezioni.
 Legami con il governo e partecipazione alla definizione o
 all’attuazione della sua politica
 repressiva.
+Ha negato l’autorizzazione di
+indagare su rapimenti e torture ad
+opera degli agenti di sicurezza.
 
 9
 
@@ -785,46 +776,41 @@ Motivi dell’inserimento nell’elenco
 
 31.
 
-*Chitakunye,
-Eliphas
-
-Alta Corte di giustizia.
-
-32.
-
 Chitepo, Victoria
 
-33.
+Membro del Politburo e, come
+tale, strettamente legata al
+governo e alla sua politica.
+
+32.
 
 Chiwenga,
 Constantine
 
-34.
+33.
 
 Chiwenga,
 Jocelyn
 
-35.
+34.
 
 Chiweshe, George
 
-36.
+35.
 
 Chiwewe, Willard
 
-37.
+36.
 
 Chombo, Ignatius
 Morgan Chiminya
 
 Membro del Comitato del
 Politburo dello ZANU-PF
-(ex Ministro
-dell’informazione, ex
-Ministro delle poste e
-telecomunicazioni, ex
-Ministro del turismo), data
-di nascita 27.3.1928.
+(ex Ministro dell’informazione, ex Ministro delle
+poste e telecomunicazioni,
+ex Ministro del turismo),
+data di nascita 27.3.1928.
 Comandante delle forze di
 difesa dello Zimbabwe,
 generale (ex comandante
@@ -852,24 +838,29 @@ dei lavori pubblici e dello
 sviluppo urbano, data di
 nascita 1.8.1952.
 
-Ha negato l’autorizzazione di
-indagare su rapimenti e torture ad
-opera degli agenti di sicurezza.
-Membro del Politburo e, come
-tale, strettamente legata al
-governo e alla sua politica.
+37.
 
-38.
+Damasane, Abigail
 
-Dabengwa, Dumiso Ex membro del «Senior
-Committee» del Politburo
-dello ZANU-PF, data di
-nascita 1939.
-Damasane, Abigail Vice Ministro incaricata
+Vice Ministro incaricata
 della condizione femminile, delle questioni di genere
 e dello sviluppo sociale.
 
+38.
+
+Deketeke,
+Pikirayi
+
 39.
+
+Dinha, Martin
+
+Presidente della
+Broadcasting Authority of
+Zimbabwe e redattore del
+quotidiano ufficiale progovernativo The Herald.
+Governatore della provincia del Mashonaland
+centrale.
 
 10
 
@@ -880,7 +871,7 @@ Coinvolta in attività che costituiscono una seria minaccia per la
 democrazia, il rispetto dei diritti
 umani e lo Stato di diritto.
 Legami con il governo e
-partecipa alla definizione o
+partecipazione alla definizione o
 all’attuazione della sua politica
 repressiva.
 
@@ -894,18 +885,20 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Ex membro del Politburo e, come
-tale, strettamente legato al
-governo e alla sua politica.
 Membro del governo e, come
 tale, coinvolta in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-
-946.209.2
+Legato al governo e coinvolto in
+attività che costituiscono una
+seria minaccia per la libertà di
+espressione e i media.
+Legato al governo.
 
 Provvedimenti nei confronti dello Zimbabwe
+
+946.209.2
 
 Nome
 
@@ -915,71 +908,26 @@ Motivi dell’inserimento nell’elenco
 
 40.
 
-*Deketeke,
-Pikirayi
-
-Legato al governo e coinvolto in
-attività che costituiscono una
-seria minaccia per la libertà di
-espressione e i media.
-
-41.
-
-Dinha, Martin
-
-42.
-
 Dokora, Lazarus
 
-Presidente della
-Broadcasting Authority of
-Zimbabwe e redattore del
-quotidiano ufficiale progovernativo The Herald.
-Governatore della provincia del Mashonaland
-centrale.
 Vice Ministro
 dell’istruzione superiore e
 terziaria, data di nascita
 3.11.1957.
 
-43.
+41.
 
 Dube, Tshinga
 Judge
 
-44.
+42.
 
 Gambe,
 Theophilus
 
-45.
+43.
 
 Georgias, Aguy
-
-46.
-
-Goche, Nicholas
-Tasunungurwa
-
-47.
-
-Gono, Gideon
-
-48.
-
-*Gono, Helen
-(alias Hellin)
-Mushanyuri
-
-49.
-
-Gula-Ndebele,
-Sobuza
-
-50.
-
-Gumbo, Rugare
-Eleck Ngidi
 
 Presidente di Zimbabwe
 Defence Industries e
@@ -992,6 +940,56 @@ delle elezioni.
 Vice Ministro dello
 sviluppo economico, data
 di nascita 22.6.1935.
+
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Legami con il governo e partecipazione alla definizione o
+all’attuazione della sua politica
+repressiva.
+
+44.
+
+Goche, Nicholas
+Tasunungurwa
+
+45.
+
+Gono, Gideon
+
+46.
+
+Gono, Helen
+(alias Hellin)
+Mushanyuri
+
+47.
+
+Gula-Ndebele,
+Sobuza
+
+48.
+
+Gumbo, Rugare
+Eleck Ngidi
+
+49.
+
+Gurira, Cephas T.
+
+50.
+
+Gwekwerere,
+Stephen
+
+51.
+
+Hungwe, Josaya
+(alias Josiah)
+Dunira
+
 Ministro della funzione
 pubblica, del lavoro e della
 previdenza sociale (ex
@@ -1006,15 +1004,6 @@ centrale), data di nascita
 Moglie di Gideon Gono,
 data di nascita 6.5.1962.
 
-Legato al governo.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Legami con il governo e partecipazione alla definizione o
-all’attuazione della sua politica
-repressiva.
 Corresponsabile delle elezioni
 fraudolente del 2005.
 Membro del governo e, come
@@ -1035,17 +1024,34 @@ Sostenitrice e beneficiaria del
 regime grazie agli stretti legami
 con uno dei membri principali del
 governo.
-Ex procuratore generale (ex Legami con il governo e parteciPresidente della commispa alla definizione o
+Ex procuratore generale (ex Legami con il governo e partecipazione alla definizione o
+Presidente della commisall’attuazione della sua politica
 sione per la supervisione
-all’attuazione della sua politica
-delle elezioni.
 repressiva.
-Ex ministro dell’agricoltura Ex membro del governo e, come
-(ex Ministro dello sviluppo tale, coinvolto in attività che
-economico), data di nascita costituiscono una seria minaccia
-8.3.1940.
+delle elezioni).
+Ex Ministro
+Ex membro del governo e, come
+dell’agricoltura (ex Minitale, coinvolto in attività che
+stro dello sviluppo econocostituiscono una seria minaccia
+mico), data di nascita
 per la democrazia, il rispetto dei
+8.3.1940.
 diritti umani e lo Stato di diritto.
+Colonnello, Mhondoro
+Direttamente coinvolto nella
+Mubaira.
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+Colonnello, Chinhoyi.
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+Ex Governatore della
+Legato al governo e responsabile
+provincia di Masvingo,
+di gravi violazioni dei diritti
+data di nascita 7.11.1935.
+umani.
 
 11
 
@@ -1059,74 +1065,45 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-51.
-
-Gurira, Cephas T.
-
-Colonnello, Mhondoro
-Mubaira.
-
 52.
 
-Gwekwerere,
-Stephen
+Huni, Munyaradzi
 
-Colonnello, Chinhoyi.
+Ha contribuito attivamente alla
+campagna di terrore condotta
+prima e dopo le elezioni.
 
 53.
 
-Hove, Richard
+Kachepa, Newton
 
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Membro del Politburo e, come
-tale, strettamente legato al
-governo e alla sua politica.
+Giornalista presso il
+quotidiano ufficiale progovernativo «The Herald»,
+data di nascita 24.7.1973,
+passaporto: BN160327.
+Parlamentare per il Mudzi
+settentrionale.
 
 54.
-55.
 
+Kangai, Kumbirai
+
+55.
 56.
+
 57.
+
 58.
+
 59.
+
 60.
 
 61.
 
 62.
 
-63.
-
 12
-
-Segretario del Politburo
-dello ZANU-PF, incaricato
-degli affari economici, data
-di nascita 1935.
-Hungwe, Josaya
-Ex Governatore della
-(alias Josiah)
-provincia di Masvingo,
-Dunira
-data di nascita 7.11.1935.
-Huni, Munyaradzi
-Giornalista presso il
-quotidiano ufficiale progovernativo «The Herald»,
-data di nascita 24.7.1973,
-passaporto: BN160327.
-Jangara (alias
-Vice commissario, capo
-Changara)Thomsen della polizia, distretto di
-Harare sud.
-Kachepa, Newton
-Parlamentare per il Mudzi
-settentrionale.
-Kangai, Kumbirai
 
 Membro del Comitato del
 Politburo dello ZANU-PF,
@@ -1155,20 +1132,26 @@ Joseph
 provincia del Mashonaland
 orientale, data di nascita
 4.3.1963.
-*Kazangarare,
-Consigliere dello ZANUJawet
-PF nell’Hurungwe settentrionale e veterano di
+Kazangarare, Jawet Consigliere dello ZANUPF nell’Hurungwe settentrionale e veterano di
 guerra.
+Kazembe, Joyce
+Vice presidente della
+Laetitia
+commissione elettorale
+dello Zimbabwe e presidente della commissione
+per il monitoraggio dei
+media della commissione
+elettorale dello Zimbabwe.
+Kereke,
+Consulente principale del
+Munyaradzi
+governatore della Reserve
+Bank of Zimbabwe,
+data di nascita 29.7.1972.
+Khumalo,
+Generale di brigata, MateSibangumuzi
+beleland settentrionale.
 
-Legato al governo e responsabile
-di gravi violazioni dei diritti
-umani.
-Ha contribuito attivamente alla
-campagna di terrore prima e dopo
-le elezioni.
-Membro delle forze di sicurezza e
-responsabile di gravi violazioni
-della libertà di riunione pacifica.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e dopo le elezioni.
@@ -1195,6 +1178,15 @@ Direttamente coinvolto nella
 campagna di terrore condotta dal
 governo prima e nel corso delle
 elezioni.
+Corresponsabile delle elezioni
+fraudolente del 2008.
+
+Legami con il governo e partecipazione alla definizione o
+all’attuazione della sua politica
+repressiva.
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -1206,53 +1198,22 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-64.
+63.
 
-Kazembe, Joyce
-Laetitia
-
-Corresponsabile delle elezioni
-fraudolente del 2008.
-
-65.
-
-Kereke,
-Munyaradzi
-
-66.
-
-Khumalo,
-Sibangumuzi
-
-Vice presidente della
-commissione elettorale
-dello Zimbabwe e presidente della commissione
-per il monitoraggio dei
-media della commissione
-elettorale dello Zimbabwe.
-Consulente principale del
-governatore della della
-Reserve Bank of
-Zimbabwe, data di nascita
-29.7.1972.
-Generale di brigata, Matebeleland settentrionale.
-
-67.
-
-*Kunonga, Nolbert
+Kunonga, Nolbert
 (alias Nobert)
 
 Vescovo anglicano autonominato.
 
-68.
-69.
+64.
+65.
 
 Kuruneri,
 Christopher
 Tichaona
 Kwainona, Martin
 
-70.
+66.
 
 Kwenda, R.
 
@@ -1263,30 +1224,51 @@ Vice commissario, data di
 nascita 19.1.1953, passaporto AD001073.
 Maggiore, Zaka orientale.
 
-71.
+Acceso sostenitore del regime. I
+suoi seguaci hanno commesso atti
+di violenza con il sostegno della
+polizia.
+Ex membro del governo, con cui
+mantiene legami.
+
+67.
 
 Langa, Andrew
 
-72.
+68.
 
 Lesabe,
 Thenjiwe V.
 
-73.
+69.
 
 Mabunda,
 Musarahana
 
-74.
+70.
 
 Machaya, Jason
 (alias Jaison) Max
 Kokerai
 
-75.
+71.
 
 Made, Joseph
 Mtakwese
+
+72.
+
+Made, Patricia A.
+
+73.
+
+Madzongwe, Edna
+(alias Edina)
+
+74.
+
+Mahofa,
+Shuvai Ben
 
 Vice Ministro
 dell’ambiente e del turismo
@@ -1294,7 +1276,7 @@ dell’ambiente e del turismo
 trasporti e delle comunicazioni).
 Membro del Comitato del
 Politburo dello ZANU-PF,
-data di nascita 1933.
+anno di nascita 1933.
 Vice capo della polizia.
 Governatore della provincia del Midlands. Ex Vice
 Ministro delle attività
@@ -1308,21 +1290,19 @@ meccanizzazione agricola
 dell’agricoltura e dello
 sviluppo rurale), data di
 nascita 21.11.1954.
+Ex direttrice dell’InterPress Service, moglie di
+Joseph Made.
 
-Legami con il governo e partecipazione alla definizione o
-all’attuazione della sua politica
-repressiva.
+Presidente del Senato dello
+ZANU-PF, data di nascita
+11.7.1943.
+Ex Vice Ministro della
+gioventù, delle questioni di
+genere e dell’occupazione,
+data di nascita 4.4.1941.
+
 Direttamente coinvolto nella
 campagna di terrore condotta
-prima e nel corso delle elezioni.
-Acceso sostenitore del regime. I
-suoi seguaci hanno commesso atti
-di violenza con il sostegno della
-polizia.
-Ex membro del governo, con cui
-mantiene legami.
-Direttamente coinvolto nella
-campagna di terrore lanciata
 prima e dopo le elezioni.
 Direttamente coinvolto nella
 campagna di terrore condotta
@@ -1345,6 +1325,17 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
+Sostenitrice e beneficiaria del
+regime grazie agli stretti legami
+con uno dei membri principali del
+governo e coinvolta in attività che
+costituiscono una minaccia per la
+libertà di espressione e i media.
+Membro del Politburo e, come
+tale, strettamente legata al
+governo e alla sua politica.
+Ex membro del governo, con cui
+mantiene legami.
 
 13
 
@@ -1358,44 +1349,19 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-76.
-
-*Made, Patricia A.
-
-Ex direttrice dell’InterPress Service, moglie di
-Joseph Made.
-
-77.
-
-Madzongwe, Edna
-(alias Edina)
-
-78.
-
-Mahofa,
-Shuvai Ben
-
-79.
+75.
 
 Mahoso, Tafataona
 
-80.
+76.
 
-* Makwanya,
-Judith
+Makwanya, Judith
 
-81.
+77.
 
 Makwavarara,
 Sekesai
 
-Presidente del Senato dello
-ZANU-PF, data di nascita
-11.7.1943.
-Ex Vice Ministro della
-gioventù, delle questioni di
-genere e dell’occupazione,
-data di nascita 4.4.1941.
 Presidente della commissione per l’informazione
 dei media.
 Giornalista presso la
@@ -1404,73 +1370,9 @@ Corporation, data di nascita
 22.10.1963.
 Ex sindaco di Harare.
 
-Sostenitrice e beneficiaria del
-regime grazie agli stretti legami
-con uno dei membri principali del
-governo e coinvolta in attività che
-hanno costituito una minaccia per
-la libertà di espressione e i media.
-Membro del Politburo e, come
-tale, strettamente legata al
-governo e alla sua politica.
-Ex membro del governo, con cui
-mantiene legami.
-
-82.
+78.
 
 Malinga, Joshua
-
-83.
-
-Maluleke, Titus
-
-84.
-
-Mangwana, Paul
-Munyaradzi
-
-Ministro aggiunto
-dell’indigenizzazione e
-dell’emancipazione, data di
-nascita 10.8.1961.
-
-85.
-
-Manyonda,
-Kenneth
-Vhundukai
-
-86.
-
-Marumahoko,
-Reuben
-
-Ex Vice Ministro
-dell’industria e del commercio internazionale, data
-di nascita 10.8.1934.
-Vice Ministro degli esteri
-(ex Vice Ministro
-dell’interno), data di
-nascita 4.4.1948.
-
-87.
-
-Masawi, Ephrahim
-Sango
-
-14
-
-Vice Segretario del Politburo dello ZANU-PF,
-incaricato delle persone
-disabili e svantaggiate, data
-di nascita 28.4.1944.
-Governatore della provincia del Masvingo (vice
-Ministro dell’istruzione,
-dello sport e della cultura).
-
-Ex Governatore della
-provincia del Mashonaland
-centrale.
 
 Legato al governo e responsabile
 di gravi violazioni della libertà di
@@ -1485,6 +1387,74 @@ umani.
 Membro del Politburo e, come
 tale, strettamente legato al
 governo e alla sua politica.
+
+79.
+
+Maluleke, Titus
+
+80.
+
+Mangwana, Paul
+Munyaradzi
+
+Ministro aggiunto
+dell’indigenizzazione e
+dell’emancipazione, data di
+nascita 10.8.1961.
+
+81.
+
+Manyonda,
+Kenneth
+Vhundukai
+
+82.
+
+Marumahoko,
+Reuben
+
+Ex Vice Ministro
+dell’industria e del commercio internazionale, data
+di nascita 10.8.1934.
+Vice Ministro degli esteri
+(ex Vice Ministro
+dell’interno), data di
+nascita 4.4.1948.
+
+83.
+
+Masawi, Ephrahim
+Sango
+
+84.
+
+Mashava, G.
+
+85.
+
+Masuku, Angeline
+
+86.
+
+Matanyaire,
+Munyaradzi
+
+14
+
+Vice Segretario del Politburo dello ZANU-PF,
+incaricato delle persone
+disabili e svantaggiate, data
+di nascita 28.4.1944.
+Governatore della provincia del Masvingo (ex Vice
+Ministro dell’istruzione,
+dello sport e della cultura).
+
+Ex Governatore della
+provincia del Mashonaland
+centrale.
+Colonnello, Chiredzi
+centrale.
+
 Ex membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
@@ -1505,8 +1475,44 @@ diritti umani e lo Stato di diritto.
 Legato al governo e responsabile
 di gravi violazioni dei diritti
 umani.
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+Legata al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+
+Governatore della provincia del Matabeleland
+meridionale e Segretario
+del Politburo dello ZANUPF incaricata delle persone
+disabili e svantaggiate, data
+di nascita 14.10.1936.
+Amministratore delegato
+Legato al governo e coinvolto in
+della Zimbabwe Interattività che costituiscono una
+Africa News Agency.
+seria minaccia per la libertà di
+espressione e i media.
 
 Provvedimenti nei confronti dello Zimbabwe
+
+87.
+88.
+
+89.
+
+90.
+
+91.
+
+92.
+
+93.
+94.
+
+95.
+96.
+97.
 
 946.209.2
 
@@ -1516,75 +1522,23 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-88.
-
-Mashava, G.
-
-Colonnello, Chiredzi
-centrale.
-
-89.
-
-Masuku, Angeline
-
-90.
-
-*Matanyaire,
-Munyaradzi
-
-Governatore della provincia del Matabeleland
-meridionale [Segretario del
-Politburo dello ZANU-PF
-incaricata delle persone
-disabili e svantaggiate],
-data di nascita 14.10.1936.
-Amministratore delegato
-della Zimbabwe InterAfrica News Agency.
-
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Legata al governo e responsabile
-di gravi violazioni dei diritti
-umani.
-
-91.
-
 Mathema, Cain
 Ginyilitshe
 Ndabazekhaya
 Mathuthu,
 Thokozile
 
-92.
+Governatore della provincia di Bulawayo.
 
-93.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
 
 Matiza, Joel Biggie
 
-94.
-
-Matonga, Brighton
-
-95.
-
-Matshalaga, Obert
-
-96.
-
-Matshiya, Melusi
-(Mike)
-
-97.
-
-Mavhaire,
-Dzikamai
-
-98.
-
-Mbiriri, Partson
-
-Governatore della provincia di Bulawayo.
 Governatore della provincia del Matabeleland
 settentrionale e Vice
 Segretario del Politburo
@@ -1595,30 +1549,19 @@ Vice Ministro degli insediamenti rurali e delle
 infrastrutture sociali, data
 di nascita 17.8.1960.
 
-Legato al governo e coinvolto in
-attività che costituiscono una
-seria minaccia per la libertà di
-espressione e i media.
-Legato al governo e responsabile
-di gravi violazioni dei diritti
-umani.
-Legato al governo e responsabile
-di gravi violazioni dei diritti
-umani.
-
 Membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Vice Ministro dell’informa- Membro del governo e, come
+Matonga, Brighton Vice Ministro dell’informa- Membro del governo e, come
 zione e della propaganda,
 tale, coinvolto in attività che
-data di nascita 1969.
+anno di nascita 1969.
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Vice Ministro dell’interno
+Matshalaga, Obert Vice Ministro dell’interno
 Membro del governo e, come
 (ex Ministro degli esteri),
 tale, coinvolto in attività che
@@ -1628,17 +1571,22 @@ luogo di nascita Mhute
 per la democrazia, il rispetto dei
 Kraal-Zvishavane.
 diritti umani e lo Stato di diritto.
+Matshiya, Melusi
 Segretario permanente,
 Membro del governo e, come
+(Mike)
 Ministero dell’interno.
 tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
+Mavhaire,
 Membro del Comitato del
 Membro del Politburo e, come
+Dzikamai
 Politburo dello ZANU-PF. tale, strettamente legato al
 governo e alla sua politica.
+Mbiriri, Partson
 Segretario permanente,
 Membro del governo e, come
 Ministero degli enti locali, tale, coinvolto in attività che
@@ -1647,6 +1595,29 @@ costituiscono una seria minaccia
 sviluppo urbano.
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
+Mhandu, Cairo
+Maggiore, esercito nazioDirettamente coinvolto nella
+(alias Kairo)
+nale dello Zimbabwe.
+campagna di terrore condotta
+prima e dopo le elezioni.
+Mhonda, Fidellis
+Colonnello, Rushinga.
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+Midzi, Amos
+Ex Ministro delle attività
+Ex membro del governo e, come
+Bernard (Mugenva) minerarie e dello sviluppo
+tale, coinvolto in attività che
+minerario (ex Ministro
+costituiscono una seria minaccia
+dell’energia e dello
+per la democrazia, il rispetto dei
+sviluppo energetico), data
+diritti umani e lo Stato di diritto.
+di nascita 4.7.1952.
 
 15
 
@@ -1660,91 +1631,80 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
+98.
+
+Mnangagwa,
+Emmerson
+Dambudzo
+
 99.
 
-Mhandu, Cairo
-(alias Kairo)
-
-Maggiore, esercito nazionale dello Zimbabwe.
+Mohadi, Kembo
+Campbell Dugishi
 
 100.
 
-Mhonda, Fidellis
+Mombeshora,
+Millicent Sibongile
 
-Colonnello, Rushinga.
-
-101.
-
-Midzi, Amos
-Ex ministro delle attività
-Bernard (Mugenva) minerarie e dello sviluppo
-minerario (ex Ministro
-dell’energia e dello
-sviluppo energetico), data
-di nascita 4.7.1952.
-Mnangagwa,
-Ministro degli insediamenti
-Emmerson
-rurali e delle infrastrutture
-Dambudzo
-sociali (ex Presidente del
-Parlamento), data di nascita
-15.9.1946.
-Mohadi, Kembo
-Ministro dell’interno (ex
-Campbell Dugishi
-Vice Ministro degli enti
-locali, dei lavori pubblici e
-dell’edilizia abitativa), data
-di nascita 15.11.1949.
-* Mombeshora,
-Capo della sezione StrateMillicent Sibongile gic Planning and Special
-Projects, Reserve Bank of
-Zimbabwe, data di nascita
-8.7.1965, passaporto
-BN177069.
-Moyo, Gilbert
-«Veterano di guerra», capo
-milizia dello ZANU-PF.
-
-Direttamente coinvolto nella
-campagna di terrore lanciata
-prima e dopo le elezioni.
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Ex membro del governo e, come
+Membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Legami con il governo e partecipazione alla definizione o
+all’attuazione della sua politica
+repressiva.
+
+101.
+
+Moyo, Gilbert
+
+Ministro degli insediamenti
+rurali e delle infrastrutture
+sociali (ex Presidente del
+Parlamento), data di nascita
+15.9.1946.
+Ministro dell’interno (ex
+Vice Ministro degli enti
+locali, dei lavori pubblici e
+dell’edilizia abitativa), data
+di nascita 15.11.1949.
+Capo della sezione Strategic Planning and Special
+Projects, Reserve Bank of
+Zimbabwe, data di nascita
+8.7.1965, passaporto
+BN177069.
+«Veterano di guerra», capo
+milizia dello ZANU-PF.
 
 102.
 
-103.
-
-104.
-
-105.
-
-106.
-
 Moyo, Jonathan
 
-107.
+103.
 
 Moyo, July
 Gabarari
 
-108.
+104.
 
 Moyo, Sibusio
 Bussie
 
-109.
+105.
 
 Moyo, Simon
 Khaya
+
+106.
+
+Mpabanga, S.
 
 16
 
@@ -1766,22 +1726,11 @@ Ambasciatore in Sudafrica
 e vice Segretario del
 Politburo dello ZANU-PF,
 incaricato degli affari
-giuridici, data di nascita
+giuridici, anno di nascita
 1945.
+Tenente colonnello,
+Mwenezi orientale.
 
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Legami con il governo e partecipazione alla definizione o
-all’attuazione della sua politica
-repressiva.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e nel corso delle elezioni
@@ -1800,6 +1749,10 @@ Membro del Politburo, che
 mantiene legami con il governo e
 con la sua politica.
 
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+
 Provvedimenti nei confronti dello Zimbabwe
 
 946.209.2
@@ -1810,71 +1763,58 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-110.
-
-Mpabanga, S.
-
-Tenente colonnello,
-Mwenezi orientale.
-
-111.
+107.
 
 Mpofu, Obert
 Moses
 
-112.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
 
-Msika, Joseph W.
+108.
+
+Msipa, Cephas
+George
 
 Ministro dell’industria e
 del commercio internazionale (ex Governatore
 della provincia del Matabeleland settentrionale)
-[vice Segretario del Politburo dello ZANU-PF,
+(Vice Segretario del Politburo dello ZANU-PF,
 incaricato della sicurezza
-nazionale], data di nascita
+nazionale), data di nascita
 12.10.1951.
-Vice Presidente, data di
-nascita 6.12.1923.
+Ex Governatore della
+provincia di Midlands, data
+di nascita 7.7.1931.
+Amministratore facente
+funzioni della Zimbabwe
+Broadcasting Corporation.
 
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
+109.
+
+110.
+111.
+
+112.
 
 113.
 114.
-
 115.
-116.
 
+116.
 117.
 
-118.
-119.
-
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Msipa, Cephas
-Ex Governatore della
 Legato al governo e responsabile
-George
-provincia di Midlands, data di gravi violazioni dei diritti
-di nascita 7.7.1931.
+di gravi violazioni dei diritti
 umani.
-*Muchechetere,
-Amministratore facente
+Muchechetere,
 Legato al governo e coinvolto in
 Happison
-funzioni della Zimbabwe
 attività che costituiscono una
-Broadcasting Corporation. seria minaccia per la libertà di
+seria minaccia per la libertà di
 espressione e i media.
 Muchena, Henry
 Vice maresciallo
@@ -1920,6 +1860,30 @@ dello stato civile, data di
 pazione alla definizione o
 nascita 22.12.1942.
 all’attuazione della sua politica.
+Mudenge, Isack
+Ministro dell’istruzione
+Membro del governo e, come
+Stanilaus
+superiore e terziaria (ex
+tale, coinvolto in attività che
+Gorerazvo
+Ministro degli esteri), data costituiscono una seria minaccia
+di nascita 17.12.1941.
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Direttamente coinvolto nella
+Mudonhi,
+Assistente ispettore della
+campagna di terrore condotta
+Columbus
+Polizia della Repubblica
+prima e dopo le elezioni.
+dello Zimbabwe.
+Mudzvova, Paul
+Sergente
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e dopo le elezioni.
 
 17
 
@@ -1933,43 +1897,18 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-120.
-
-Mudenge, Isack
-Stanilaus
-Gorerazvo
-
-Ministro dell’istruzione
-superiore e terziaria (ex
-Ministro degli esteri), data
-di nascita 17.12.1941.
-
-121.
-
-Mudonhi,
-Columbus
-
-122.
-
-Mudzvova, Paul
-
-Assistente ispettore della
-Polizia della Repubblica
-dello Zimbabwe.
-Sergente
-
-123.
+118.
 
 Mugabe, Grace
 
 Data di nascita 23.7.1965,
 passaporto AD001159.
 
-124.
+119.
 
-*Mugabe, Leo
+Mugabe, Leo
 
-125.
+120.
 
 Mugabe, Robert
 Gabriel
@@ -1982,17 +1921,6 @@ Presidente, data di nascita
 21.2.1924, passaporto
 AD001095.
 
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Direttamente coinvolto nella
-campagna di terrore lanciata
-prima e dopo le elezioni.
-Direttamente coinvolto nella
-campagna di terrore lanciata
-prima e dopo le elezioni.
 Moglie del capo del governo e,
 come tale, coinvolta in attività
 che costituiscono una seria
@@ -2003,32 +1931,41 @@ Uomo d’affari strettamente legato
 al governo dello Zimbabwe e
 nipote di Robert Mugabe.
 
-126.
+121.
 
 Mugabe, Sabina
 
-127.
+122.
 
 Mugariri, Bothwell
 
-128.
+123.
 
 Muguti, Edwin
 
-129.
+124.
 
 Mujuru, Joyce
 Teurai Ropa
 
-130.
+125.
 
 Mujuru, Solomon
 T.R.
 
-131.
+126.
 
-*Mukosi, Musoro
+Mukosi, Musoro
 Wegomo
+
+127.
+
+Mumba, Isaac
+
+128.
+
+Mumbengegwi,
+Samuel Creighton
 
 18
 
@@ -2052,7 +1989,7 @@ Ex membro delle forze di sicurezza e responsabile di gravi
 violazioni della libertà di riunione
 pacifica.
 Vice Ministro della salute e Membro del governo e, come
-dell’infanzia, data di
+dell’infanzia, anno di
 tale, coinvolto in attività che
 nascita 1965.
 costituiscono una seria minaccia
@@ -2079,6 +2016,19 @@ campagna di terrore organizzata
 Corporation.
 dal governo prima e dopo le
 elezioni del 2008.
+Sovrintendente
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e dopo le elezioni.
+Ex Ministro delle finanze;
+Ex membro del governo e, come
+ex Ministro aggiunto
+tale, coinvolto in attività che
+dell’indigenizzazione e
+costituiscono una seria minaccia
+dell’emancipazione, data di per la democrazia, il rispetto dei
+nascita 23.10.1942.
+diritti umani e lo Stato di diritto.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -2090,33 +2040,17 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-132.
-
-Mumba, Isaac
-
-Sovrintendente
-
-133.
-
-Mumbengegwi,
-Samuel Creighton
-
-134.
+129.
 
 Mumbengegwi,
 Simbarashe
 Simbanenduku
 
-Ex Ministro delle finanze;
-ex Ministro aggiunto
-dell’indigenizzazione e
-dell’emancipazione, data di
-nascita 23.10.1942.
 Ministro degli esteri, data
 di nascita 20.7.1945,
-Passaporto: AD001086.
+passaporto: AD001086.
 
-135.
+130.
 
 Murerwa, Herbert
 Muchemwa
@@ -2127,33 +2061,33 @@ Ex Ministro delle finanze,
 data di nascita 31.7.1941.
 Vice capo della polizia.
 
-137.
+132.
 
 Mushohwe,
 Christopher
 Chindoti
 
-138.
+133.
 
 Mutasa, Didymus
 Noel Edwin
 
-139.
+134.
 
-*Mutasa, Gertrude
+Mutasa, Gertrude
 
-140.
+135.
 
-*Mutasa, Justin
+Mutasa, Justin
 Mutsawehuni
 
-141.
+136.
 
 Mutezo, Munacho
 
-Governatore della provincia del Manicaland. (ex
-ministro dei trasporti e
-delle comunicazioni ex
+Governatore della provincia del Manicaland (ex
+Ministro dei trasporti e
+delle comunicazioni, ex
 Vice Ministro dei trasporti
 e delle comunicazioni),
 data di nascita 6.2.1954.
@@ -2179,14 +2113,6 @@ Ex Ministro delle risorse
 idriche e dello sviluppo
 infrastrutturale.
 
-Direttamente coinvolto nella
-campagna di terrore lanciata
-prima e dopo le elezioni.
-Ex membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
 Membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
@@ -2203,17 +2129,26 @@ costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
 
-142.
+137.
 
 Mutinhiri, Ambros
 (alias Ambrose)
-
-136.
 
 Ministro della gioventù,
 delle questioni di genere e
 dell’occupazione, generale
 di brigata in pensione.
+
+138.
+
+Mutinhiri, Tracey
+
+Vice Ministro
+dell’indigenizzazione e
+dell’emancipazione (ex
+Vicepresidente del Senato).
+
+131.
 
 Membro del governo e, come
 tale, coinvolto in attività che
@@ -2238,34 +2173,28 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
+Membro del governo e, come
+tale, coinvolta in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
 
 19
 
 946.209.2
 
-Commercio con l’estero
-
 Nome
+
+139.
+
+Commercio con l’estero
 
 Carica, altre informazioni
 
-Motivi dell’inserimento nell’elenco
-
-143.
-
-Mutinhiri, Tracey
-
-Vice Ministro
-dell’indigenizzazione e
-dell’emancipazione (ex
-Vicepresidente del Senato).
-
-144.
-
-145.
+140.
 
 Mutiwekuziva,
-Ex vice Ministro dello
+Ex Vice Ministro dello
 Kenneth Kaparadza sviluppo delle piccole e
 medie imprese e
 dell’occupazione, data di
@@ -2273,43 +2202,28 @@ nascita 27.5.1948.
 Mutsvunguma, S.
 Colonnello, Headlands
 
-146.
+141.
 
 Muzenda, Tsitsi V.
 
-Membro del governo e, come
-tale, coinvolta in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Ex membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
-Membro del Politburo e, come
-tale, strettamente legato al
-governo e alla sua politica.
-
-147.
+142.
 
 Muzonzini, Elisha
 
-148.
+143.
 
 Mzembi, Walter
 
+144.
+145.
+
+146.
+
+147.
+
+148.
+
 149.
-150.
-
-151.
-
-152.
-
-153.
 
 20
 
@@ -2327,6 +2241,19 @@ idriche e dello sviluppo
 infrastrutturale, data di
 nascita 16.3.1964.
 
+Motivi dell’inserimento nell’elenco
+
+Ex membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
 Ex membro delle forze di sicurezza e responsabile di gravi
 violazioni della libertà di riunione
 pacifica.
@@ -2364,7 +2291,7 @@ tale, strettamente legato al
 incaricato della logistica,
 governo e alla sua politica.
 data di nascita 26.6.1942.
-Ndlovu, Sikhanyiso Ex ministro
+Ndlovu, Sikhanyiso Ex Ministro
 Ex membro del governo e, come
 dell’informazione e della
 tale, coinvolto in attività che
@@ -2375,6 +2302,16 @@ per la democrazia, il rispetto dei
 superiore e terziaria), data
 diritti umani e lo Stato di diritto.
 di nascita 20.9.1949.
+Nguni, Sylvester
+Ministro dello sviluppo
+Membro del governo e, come
+economico (ex Vice
+tale, coinvolto in attività che
+Ministro dell’agricoltura),
+costituiscono una seria minaccia
+data di nascita 4.8.1955.
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -2386,16 +2323,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-154.
-
-Nguni, Sylvester
-
-Ministro dello sviluppo
-economico (ex Vice
-Ministro dell’agricoltura),
-data di nascita 4.8.1955.
-
-155.
+150.
 
 Nhema, Francis
 
@@ -2408,27 +2336,22 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
 
-156.
+151.
 
-*Nkala, Herbert
+Nkala, Herbert
 
-157.
+152.
 
 Nkomo, John
 Landa
 
-158.
+153.
 
 Nyambuya,
 Michael Reuben
 
-159.
+154.
 
 Nyanhongo,
 Magadzire Hubert
@@ -2441,10 +2364,8 @@ Banking Corporation.
 Ex Presidente del Parlamento (ex Ministro degli
 affari speciali presso
 l’Ufficio del Presidente),
-presidente nazionale dello
-ZANU-PF, data di nascita
-22.8.1934.
-Ex ministro dell’energia e
+data di nascita 22.8.1934.
+Ex Ministro dell’energia e
 dello sviluppo energetico
 (ex tenente generale,
 governatore della provincia
@@ -2453,29 +2374,34 @@ nascita 23.7.1955.
 Vice Ministro dei trasporti
 e delle comunicazioni.
 
-160.
+155.
 
 Nyathi, George
 
-161.
+156.
 
 Nyawani,
 Misheck
 
-162.
+157.
 
 Nyikayaramba,
 Douglas
 
-163.
+158.
 
 Nyoni, Sithembiso
 Gile Glad
 
-164.
+159.
 
-*Parirenyatwa,
+Parirenyatwa,
 Choice
+
+160.
+
+Parirenyatwa,
+David Pagwese
 
 Ex membro del governo e, come
 tale, coinvolto in attività che
@@ -2523,6 +2449,15 @@ Parirenyatwa.
 regime grazie agli stretti legami
 con uno dei membri principali del
 governo.
+Ministro della salute e
+Membro del governo e, come
+dell’infanzia (ex Vice
+tale, coinvolto in attività che
+Ministro), data di nascita
+costituiscono una seria minaccia
+2.8.1950.
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
 
 21
 
@@ -2536,32 +2471,22 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-165.
-
-Parirenyatwa,
-David Pagwese
-
-Ministro della salute e
-dell’infanzia (ex Vice
-Ministro), data di nascita
-2.8.1950.
-
-166.
+161.
 
 Patel, Bharat
 
 Ex procuratore generale ad
 interim, giudice, on.
 
-167.
+162.
 
 Patel, Khantibhal
 
-168.
+163.
 
 Pote, Selina M.
 
-169.
+164.
 
 Rangwani, Dani
 
@@ -2575,11 +2500,6 @@ genere e della cultura.
 Ispettore investigativo di
 polizia.
 
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
 Coinvolto in attività che costituiscono una seria minaccia per la
 democrazia, il rispetto dei diritti
 umani e lo Stato di diritto.
@@ -2587,43 +2507,44 @@ Membro del Politburo e, come
 tale, strettamente legato al
 governo e alla sua politica.
 
-170.
+165.
 
-*Rautenbach,
-Muller Conrad
-(alias Billy)
-
-Uomo d’affari, data di
-nascita: 23.9.1959, PO Box
+Rautenbach, Muller Uomo d’affari, data di
+Conrad (alias Billy) nascita: 23.9.1959, PO Box
 CH52, Chisipite, Harare,
 passaporto: BN491589.
 
-171.
+166.
 
 Rugeje, Engelbert
 Abel
 
-Maggiore generale,
-provincia del Masvingo.
-
-172.
+167.
 
 Rungani, Victor TC Colonnello, Chikomba.
 
-173.
+168.
 
 Ruwodo, Richard
 
-174.
+169.
 
 Sakabuya, Morris
 
-175.
+170.
 
 Sakupwanya,
 Stanley
 
+171.
+
+Samkange, Nelson
+Tapera Crispen
+
 22
+
+Maggiore generale,
+provincia del Masvingo.
 
 Generale di brigata, promosso il 12 agosto 2008 a
 Maggiore Generale (in
@@ -2636,14 +2557,19 @@ dell’edilizia abitativa.
 Vice Segretario del Politburo dello ZANU-PF,
 incaricato della sanità e
 dell’infanzia.
+Ex Governatore della
+provincia del Mashonaland
+occidentale.
 
 Membro del Politburo e, come
 tale, strettamente legata al
 governo e alla sua politica.
-Membro delle forze di sicurezza e
-coinvolto in attività che costituiscono una seria minaccia per la
-democrazia, il rispetto dei diritti
-umani e lo Stato di diritto.
+Membro delle forze di sicurezza
+e, come tale, coinvolto in attività
+che costituiscono una seria
+minaccia per la democrazia, il
+rispetto dei diritti umani e lo
+Stato di diritto.
 Uomo d’affari strettamente legato
 al governo dello Zimbabwe che
 ha sostenuto, tra l’altro, gli alti
@@ -2669,6 +2595,9 @@ diritti umani e lo Stato di diritto.
 Membro del Politburo e, come
 tale, strettamente legato al
 governo e alla sua politica.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -2680,35 +2609,24 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-176.
-
-Samkange, Nelson
-Tapera Crispen
-
-177.
+172.
 
 Sandi E.
 
-Legato al governo e responsabile
-di gravi violazioni dei diritti
-umani.
 Membro del Politburo e, come
 tale, strettamente legata al
 governo e alla sua politica.
 
-178.
+173.
 
 Savanhu, Tendai
 
-179.
+174.
 
 Sekeramayi,
 Sydney (alias
 Sidney) Tigere
 
-Ex Governatore della
-provincia del Mashonaland
-occidentale.
 Vice Segretario del Politburo dello ZANU-PF,
 incaricata della condizione
 femminile.
@@ -2720,33 +2638,33 @@ sociale, data di nascita
 Ministro della difesa, data
 di nascita 30.3.1944.
 
-180.
+175.
 
-*Sekeremayi (alias
+Sekeremayi (alias
 Sekeramayi), Tsitsi
 Chihuri
 
 Moglie di Sydney Sekeremayi, data di nascita 1944.
 
-181.
+176.
 
 Sekeremayi,
 Lovemore
 
 Commissario elettorale.
 
-182.
+177.
 
 Shamu, Webster
 Kotiwani
 
-183.
+178.
 
 Shamuyarira,
 Nathan
 Marwirakuwa
 
-184.
+179.
 
 Shiri, Perence
 (alias Bigboy
@@ -2769,21 +2687,21 @@ data di nascita 29.9.1928.
 Generale dell’aviazione,
 data di nascita 1.11.1955.
 
-185.
+180.
 
 Vice Ministro
 dell’istruzione, dello sport
 e della cultura, data di
 nascita 3.1.1949.
 
-186.
+181.
 
 Shungu, Etherton
 
 Generale di brigata,
 Mashonaland centrale.
 
-187.
+182.
 
 Sibanda, Chris
 
@@ -2826,7 +2744,7 @@ campagna di terrore condotta
 prima e nel corso delle elezioni.
 Direttamente coinvolto nella
 campagna di terrore condotta
-prima e nel corso delle Elezioni.
+prima e nel corso delle elezioni.
 
 23
 
@@ -2840,7 +2758,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-188.
+183.
 
 Sibanda, Jabulani
 
@@ -2848,7 +2766,7 @@ Sibanda, Jabulani
 alla definizione o all’attuazione
 della sua politica di oppressione.
 
-189.
+184.
 
 Sibanda, Misheck
 Julius Mpande
@@ -2859,7 +2777,7 @@ nascita 31.12.1970.
 Capo di gabinetto (successore di Charles Utete), data
 di nascita 3.5.1949.
 
-190.
+185.
 
 Sibanda, Phillip
 Valerio (alias
@@ -2870,48 +2788,47 @@ nazionale dello Zimbabwe,
 Generale di divisione, data
 di nascita 25.8.1956.
 
-191.
+186.
 
 Sigauke, David
 
 Generale di brigata, provincia di Mash occidentale.
 
-192.
+187.
 
 Sikosana, Absolom
 
-193.
+188.
 
 Stamps, Timothy
 
-194.
+189.
 
 Tarumbwa,
 Nathaniel Charles
 
-195.
+190.
 
-*Tomana,
+Tomana,
 Johannes
 
 Segretario del Politburo
 dello ZANU-PF, incaricato
 degli affari della gioventù.
 Consigliere per la sanità
-presso l’Ufficio del Presidente, ex Ministro della
-sanità, data di nascita
+presso l’Ufficio del Presidente, data di nascita
 15.10.1936.
 Generale di brigata, Manicaland e Mutare meridionale.
 Procuratore generale.
 
-196.
+191.
 
 Tonderai Matibiri,
 Innocent
 
 Vice capo della polizia.
 
-197.
+192.
 
 Udenge, Samuel
 
@@ -2920,11 +2837,11 @@ imprese pubbliche (ex Vice
 Ministro dello sviluppo
 economico).
 
-198.
+193.
 
 Utete, Charles
 
-199.
+194.
 
 Veterai, Edmore
 
@@ -2960,13 +2877,15 @@ della sua politica di oppressione.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e nel corso delle elezioni.
-Coinvolto in attività che costituiscono unaseria minaccia per la
+Coinvolto in attività che costituiscono una seria minaccia per la
 democrazia, il rispetto dei diritti
 umani e lo Stato di diritto.
-Membro delle forze di sicurezza e
-coinvolto in attività che costituiscono una seria minaccia per la
-democrazia, il rispetto dei diritti
-umani e lo Stato di diritto.
+Membro delle forze di sicurezza
+e, come tale, coinvolto in attività
+che costituiscono una seria
+minaccia per la democrazia, il
+rispetto dei diritti umani e lo
+Stato di diritto.
 Membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
@@ -2986,7 +2905,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-200.
+195.
 
 Zhuwao, Patrick
 
@@ -2994,7 +2913,7 @@ Vice Ministro della scienza
 e della tecnologia (NB:
 nipote di Mugabe)
 
-201.
+196.
 
 Zimondi, Paradzai
 
@@ -3003,20 +2922,12 @@ dell’amministrazione
 penitenziaria, data di
 nascita 4.3.1947.
 
-202.
+197.
 
 Zvayi, Caesar
 
-203.
-
-Zvinavashe, Vitalis
-
 Giornalista presso il
 quotidiano ufficiale progovernativo «The Herald».
-Politburo, Comitato per
-l’indigenizzazione e
-l’emancipazione, data di
-nascita 27.9.1943.
 
 Membro del governo e, come
 tale, coinvolto in attività che
@@ -3030,10 +2941,6 @@ governo.
 Ha contribuito attivamente alla
 campagna di terrore prima e dopo
 le elezioni.
-Ex membro delle forze di
-sicurezza; partecipa alla definizione o all’attuazione della
-politica repressiva del governo ed
-è membro del Politburo.
 
 II. Elenco delle persone giuridiche interessate dalle sanzioni finanziarie
 1.
@@ -3045,11 +2952,10 @@ Indirizzo
 
 Ulteriori informazioni
 
-*Alpha
+Alpha
 International (PVT)
 Ltd
-*Breco (Asia
-Pacific) Ltd
+Breco (Asia Pacific) Ltd
 
 Park Road, Camberley,
 Surrey GU15 2SP, UK.
@@ -3080,28 +2986,31 @@ Sunningdale, Ascot,
 Berkshire SL5 0DJ, UK.
 Thetford Farm, PO Box
 HP86, Mount Pleasant,
-Harare, Zimbabwe; Sandford Lane, Hurst, Rea-
+Harare, Zimbabwe; Sandford Lane, Hurst, Reading,
+Berks RG10 0SQ, UK;
+London Road, Sunningdale, Ascot, Berks, SL5
+0DJ, UK.
 
 Di proprietà di John Arnold
 Bredenkamp.
 
 3.
 
-*Breco (Eastern
+Breco (Eastern
 Europe) Ltd
 
 4.
 
-*Breco (South
+Breco (South
 Africa) Ltd
 
 5.
 
-*Breco (UK) Ltd
+Breco (UK) Ltd
 
 6.
 
-*Breco Group
+Breco Group
 
 Di proprietà di John Arnold
 Bredenkamp.
@@ -3138,48 +3047,42 @@ Nome
 
 16.
 
-17.
-
 26
+
+Breco
+International
+Breco Nominees
+Ltd
 
 Commercio con l’estero
 
 Indirizzo
 
-ding, Berks RG10 0SQ,
-UK; London Road, Sunningdale, Ascot, Berks,
-SL5 0DJ, UK.
-*Breco
 25 Broad Street, St. Helier
-International
 JE2 3RR, Jersey.
-*Breco Nominees
 UK Company Registration
-Ltd
 2799499 - London Road,
 Sunningdale, Ascot,
 Berkshire SL5 0DJ, UK.
-*Breco Services
-UK Company Registration
-Ltd
+Breco Services Ltd UK Company Registration
 2824946 - London Road,
 Sunningdale, Ascot,
 Berkshire SL5 0DJ, UK.
 Cold Comfort Farm 7 Cowie Road, Tynwald,
 Trust Co-operative Harare, Zimbabwe
-*Comoil (PVT) Ltd Block D, Emerald Hill
+Comoil (PVT) Ltd Block D, Emerald Hill
 Office, Emerald Park,
 Harare, Zimbabwe; 2nd
 Floor, Travel Plaza, 29
 Mazoe Street, Box
 CY22344, Causeway,
 Harare, Zimbabwe.
-*Corybantes Ltd
+Corybantes Ltd
 London Road, Sunningdale, Ascot, Berkshire SL5
 0DJ, UK; Titlarks Hill
 Road, Sunningdale, Ascot,
 Berkshire, SL5 0JB, UK.
-*Divine Homes
+Divine Homes
 6 Hillside Shopping Centre,
 (PVT) Ltd
 Harare, Zimbabwe; 31
@@ -3187,29 +3090,31 @@ Kensington Highlands,
 Harare, Zimbabwe; 12
 Meredith Drive, Eastlea,
 Harare, Zimbabwe.
-*Echo Delta
-Thetford Farm, PO Box
-Holdings
+Echo Delta HolThetford Farm, PO Box
+dings
 HP86, Mount Pleasant,
-Harare, Zimbabwe; Sandford Lane, Hurst, Reading, Berks RG10 0SQ,
-UK; London Road, Sunningdale, Ascot, Berks,
-SL5 0DJ, UK.
-*Famba Safa
+Harare, Zimbabwe; Sandford Lane, Hurst, Reading,
+Berks RG10 0SQ, UK;
+London Road, Sunningdale, Ascot, Berks, SL5
+0DJ, UK.
+Famba Safaris
 4 Wayhill Lane, Umwisdale, Harare, Zimbabwe; PO
 Box CH273, Chisipite,
 Harare, Zimbabwe.
-*Industrial
-93 Park Lane, PO Box
-Development
-CY1431, Harare,
-Corporation of
-Zimbabwe.
-Zimbabwe
-*Intermarket
-Zimbank House, 46 Speke
-Holdings Ltd
-Avenue, PO Box 3198,
-Harare, Zimbabwe.
+14 Austin Road, Coventry
+Jongwe Printing
+Road, Workington, Harare,
+and Publishing
+Zimbabwe; PO Box 5988,
+Company (PVT)
+Harare, Zimbabwe
+Ltd (alias Jongwe
+Printing and
+Publishing Co.,
+alias Jongwe
+Printing and
+Publishing
+Company)
 
 Ulteriori informazioni
 
@@ -3234,18 +3139,12 @@ Bredenkamp.
 
 Azionista principale: Webster
 Shamu.
-Interamente detenuta dal governo
-dello Zimbabwe.
-Controllata di ZB Financial
-Holdings Ltd.
+Braccio editoriale dello
+ZANU-PF.
 
 946.209.2
 
 Provvedimenti nei confronti dello Zimbabwe
-
-18.
-
-19.
 
 Nome
 
@@ -3253,26 +3152,29 @@ Indirizzo
 
 Ulteriori informazioni
 
-Jongwe Printing
-and Publishing
-Company (PVT)
-Ltd (alias Jongwe
-Printing and
-Publishing Co.,
-alias Jongwe
-Printing and
-Publishing
-Company)
-*M & S Syndicate
+17.
+
+M & S Syndicate
 (PVT) Ltd
 
-14 Austin Road, Coventry
-Road, Workington, Harare,
-Zimbabwe; PO Box 5988,
-Harare, Zimbabwe
-
-Braccio editoriale dello
+Società d’investimento dello
 ZANU-PF.
+
+18.
+
+Masters
+International Ltd
+
+19.
+
+Ndlovu
+Motorways
+
+20.
+
+OSLEG Ltd (alias
+Operation Sovereign Legitimacy)
+Piedmont (UK) Ltd
 
 First Floor, Victory House,
 88 Robert Mugabe Road,
@@ -3286,16 +3188,6 @@ Berkshire SL5 0DJ, UK.
 Sam Nujoma Street,
 Livingston Avenue, Harare,
 Zimbabwe.
-Alexander Forbes Building,
-Windhoek, Namibia; Parc
-Nicol Offices, 6, 301
-William Nicol Drive,
-Bryanston, Gauteng 2021,
-South Africa; S Drive,
-Georgetown, Grand Cayman, Cayman Islands; 3
-Victor Darcy Close, Borrowdale, Harare, Zimbabwe; Bank of Nova Scotia
-Building, 4th Floor, Georgetown, Grand Cayman,
-Cayman Islands.
 Lonhoro House, Union
 Avenue, Harare,
 Zimbabwe.
@@ -3303,125 +3195,46 @@ London Road, Sunningdale, Ascot, Berkshire SL5
 0DJ, UK.
 Zimbabwe
 
-Società d’investimento dello
-ZANU-PF.
-
-20.
-
-*Masters
-International Ltd
-
 21.
-
-*Ndlovu
-Motorways
-
 22.
-
-*Oryx Diamonds
-Ltd (alias Oryx
-Natural Resources)
-
 23.
 
-*OSLEG Ltd (alias
-Operation Sovereign Legitimacy)
-*Piedmont (UK)
-Ltd
-
-24.
-25.
-26.
-
-*Raceview
+Raceview
 Enterprises
-*Ridgepoint
+Ridgepoint
 Overseas
 Developments Ltd
 (alias Ridgepoint
 Overseas
 Developments Ltd)
 
-C/o: Mossack Fonseca &
-Co. BVI Ltd, Akara
-Building, 24 DeCastro St,
-Road Town, Tortola,
-British Virgin Islands; P.O.
-Box 3136, Road Town,
-Tortola, British Virgin
-Islands.
+24.
 
-Di proprietà di John Arnold
-Bredenkamp.
-Controllata da Sikhanyiso
-Ndlovu.
-Società che permette ai funzionari
-dello ZANU-PF di trarre benefici
-personali dall'attività mineraria
-svolta nella Repubblica democratica del Congo.
-
-Controllata dall’esercito dello
-Zimbabwe.
-Di proprietà di John Arnold
-Bredenkamp.
-Di proprietà di John Arnold
-Bredenkamp.
-Di proprietà di Billy Rautenbach.
-
-27
-
-946.209.2
-
-Commercio con l’estero
-
-Nome
-
-Indirizzo
-
-Ulteriori informazioni
-
-27.
-
-*Scotfin Ltd
-
-Interamente detenuta da ZB
-Financial Holdings Ltd.
-
-28.
-
-*Scottlee Holdings
+Scottlee Holdings
 (PVT) Ltd
 
-29.
+25.
 
-*Scottlee Resorts
+Scottlee Resorts
 Ltd
 
-30.
+26.
 
-*Swift
+Swift
 Investments (PVT)
 Ltd
 
-31.
+27.
 
-*Timpani Export
+Timpani Export
 Ltd
 
-32.
-
-*Tremalt Ltd
-
-33.
-
-*ZB Financial
-Holdings Ltd (alias
-Finhold)
-*B Holdings Ltd
-
-Zimbank House, 46 Speke
-Avenue, PO Box 3198,
-Harare, Zimbabwe.
+C/o: Mossack Fonseca &
+Co. BVI Ltd, Akara Building, 24 DeCastro St, Road
+Town, Tortola, British
+Virgin Islands; P.O. Box
+3136, Road Town, Tortola,
+British Virgin Islands.
 124 Josiah Chinamano
 Avenue, PO Box CY3371,
 Causeway, Harare,
@@ -3446,40 +3259,18 @@ Abbot, Devon TQ12 2LG,
 UK; Mapstone Hill,
 Lustleigh, Newton Abbot,
 Devon TQ13 9SE, UK.
-Thetford Farm, PO Box
-HP86, Mount Pleasant,
-Harare, Zimbabwe; Hurst
-Grove, Hurst, Reading,
-Berks RG10 0SQ, UK;
-London Road, Sunningdale, Ascot, Berks, SL5
-0DJ, UK.
-Zimbank House, 46 Speke
-Avenue, PO Box 3198,
-Harare, Zimbabwe.
-Zimbank House, 46 Speke
-Avenue, PO Box 3198,
-Harare, Zimbabwe.
-PO Box 1275, Harare,
-Zimbabwe
 
-34.
-35.
-
-36.
-
-28
-
-Zidco Holdings
-(alias Zidco
-Holdings (PVT)
-Ltd)
-Zimbabwe Defence
-Industries
-
-10th Floor, Trustee House,
-55 Samora Machel Avenue,
-PO Box 6597, Harare,
-Zimbabwe
+Di proprietà di John Arnold
+Bredenkamp.
+Controllata da Sikhanyiso
+Ndlovu.
+Controllata dall’esercito dello
+Zimbabwe.
+Di proprietà di John Arnold
+Bredenkamp.
+Di proprietà di John Arnold
+Bredenkamp.
+Di proprietà di Billy Rautenbach.
 
 Di proprietà di John Arnold
 Bredenkamp.
@@ -3492,28 +3283,11 @@ dei direttori è Vitalis Zvinavashe.
 Di proprietà di John Arnold
 Bredenkamp.
 
-Di proprietà di John Arnold
-Bredenkamp.
-
-Detenuta per oltre il 25 % dal
-governo dello Zimbabwe.
-Interamente detenuta da ZB
-Financial Holdings Ltd.
-Holding finanziaria dello
-Zanu-PF.
-Interamente posseduta dal governo dello Zimbabwe. Fra i direttori
-figurano Leo Mugabe e Solomon
-Mujuru.
+27
 
 946.209.2
 
-Provvedimenti nei confronti dello Zimbabwe
-
-37.
-
-38.
-39.
-40.
+Commercio con l’estero
 
 Nome
 
@@ -3521,49 +3295,53 @@ Indirizzo
 
 Ulteriori informazioni
 
-*Zimbabwe Iron
-and Steel Company
-(alias Zisco,
-Ziscosteel)
-*Zimbabwe Mining
-Development
-Corporation
-*Zimre Holdings
-Ltd
+28.
 
-2 Redcliff, Zimbabwe.
+Tremalt Ltd
 
-Detenuta per oltre l’88 % dal
-governo dello Zimbabwe.
+Di proprietà di John Arnold
+Bredenkamp.
 
+29.
+
+Zidco Holdings
+(alias Zidco
+Holdings (PVT)
+Ltd)
+Zimbabwe Defence
+Industries
+
+Thetford Farm, PO Box
+HP86, Mount Pleasant,
+Harare, Zimbabwe; Hurst
+Grove, Hurst, Reading,
+Berks RG10 0SQ, UK;
+London Road, Sunningdale, Ascot, Berks, SL5
+0DJ, UK.
+PO Box 1275, Harare,
+Zimbabwe
+10th Floor, Trustee House,
+55 Samora Machel Avenue,
+PO Box 6597, Harare,
+Zimbabwe
 90 Mutare Road, PO Box
 2628, Harare, Zimbabwe.
 
+Interamente posseduta dal governo dello Zimbabwe. Fra i direttori
+figurano Leo Mugabe e Solomon
+Mujuru.
 Interamente detenuta dal governo
 dello Zimbabwe.
 
-9th Floor, Zimre Centre, 25
-Kwama Nkrumah Avenue,
-Harare, Zimbabwe.
-9th Floor, Zimre Centre, 25
-Kwama Nkrumah Avenue,
-Harare, Zimbabwe.
+30.
 
-Detenuta per oltre il 69 % dal
-governo dello Zimbabwe.
+31.
 
-*Zimre
-Reinsurance
-Company (PVT)
-Ltd
+28
 
-Interamente detenuta da Zimre
-Holdings Ltd.
+Zimbabwe Mining
+Development
+Corporation
 
-29
-
-946.209.2
-
-30
-
-Commercio con l’estero
+Holding finanziaria dello
+Zanu-PF.
