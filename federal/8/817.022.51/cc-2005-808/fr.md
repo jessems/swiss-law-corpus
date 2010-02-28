@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM)"
 short: "ODAlGM"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20080401-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur les denrées alimentaires génétiquement modifiées
 (ODAlGM)
-du 23 novembre 2005 (Etat le 1er avril 2008)
+du 23 novembre 2005 (Etat le 1er mars 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 22, al. 4, 23, al. 2, 24, al. 5, 25, al. 2, 26, al. 5, et 80, al. 9, de l’ordonnance
@@ -83,7 +83,7 @@ Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
 
 817.022.51
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Section 2
 
@@ -138,7 +138,8 @@ l’art. 22, al. 2, ODAlOUs.6
 2 Il publie l’autorisation dans la Feuille officielle suisse du commerce.
 3 L’autorisation est limitée à dix ans. Elle peut être renouvelée sur demande. Elle
 
-devient caduque si aucune demande de renouvellement n’a été déposée avant l’expiration de la durée de validité.
+devient caduque si aucune demande de renouvellement n’a été déposée avant
+l’expiration de la durée de validité.
 4 Elle
 
 est renouvelée pour autant que de nouvelles connaissances scientifiques
@@ -151,15 +152,18 @@ a.
 
 3
 4
+
 5
 6
 
 2
 
 lorsque le titulaire de l’autorisation contrevient gravement aux charges attachées à cette dernière;
-
 Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
-RS 814.911
+[RO 1999 2748, 2001 522 annexe ch. 4 1191 art. 51 ch. 2 3294 ch. II 9, 2003 4793 ch. I 2,
+2004 4801 art. 14, 2005 973 ch. II 2603 art. 8 ch. 1 2695 ch. II 14 3035 art. 69 ch. 2,
+2006 4705 ch. II 81. RO 2008 4377 art. 60]. Voir actuellement l'O du 10 sept. 2008
+(RS 814.911).
 Nouvelle teneur selon le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4987).
@@ -199,8 +203,7 @@ b.
 
 si les conditions ci-après sont satisfaites:
 1. les quantités ne sont pas supérieures à 0,5 % masse, par rapport à l’ingrédient,
-2. tout danger pour la santé humaine peut être exclu par l’OFSP sur la
-base d’une évaluation conforme aux avancées techniques et scientifiques,
+2. tout danger pour la santé humaine peut être exclu par l’OFSP sur la base d’une évaluation conforme aux avancées techniques et scientifiques,
 3. le public a accès à des méthodes de détection et à des matériaux de référence appropriés.
 
 2 S’il s’agit de quantités restreintes de denrées alimentaires, d’additifs ou d’auxi-
@@ -233,7 +236,7 @@ Introduite par le ch. I de l'O du DFI du 7 mars 2008 (RO 2008 1057).
 
 817.022.51
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 5 Les matériels génétiquement modifiés qui sont tolérés selon l’al. 1 dans les denrées
 
@@ -373,7 +376,7 @@ Vente des publications fédérales, 3003 Berne.
 
 817.022.51
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 c.
 
@@ -506,7 +509,7 @@ RS 814.912
 
 817.022.51
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 Annexe 120
 (art. 3, al. 2, let. a)
@@ -690,7 +693,7 @@ d’acides nucléiques, de protéines ou d’autres molécules obtenues);
 
 817.022.51
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
 
 4.4
 
@@ -737,19 +740,29 @@ Plans de protection de la santé humaine en cas d’apparition d’effets indés
 
 10
 
+817.022.51
+
 Denrées alimentaires génétiquement modifiées
 
-817.022.51
 Annexe 221
 (art. 6a, al. 5)
 
-Liste des matériels tolérés22
+Liste des matériels tolérés
+Désignation
+Identificateur unique
+
+Restrictions/conditions
+
+Maïs NK603
+MON-ØØ6Ø3-6
+
+aucune
 
 21
-22
 
 Introduite par le ch. II al. 2 de l'O du DFI du 7 mars 2008 (RO 2008 1057).
-Cette liste est provisoirement vide.
+Nouvelle teneur selon le ch. I de l'O du DFI du 8 fév. 2010, en vigueur depuis le
+1er mars 2010 (RO 2010 667).
 
 11
 
@@ -757,4 +770,4 @@ Cette liste est provisoirement vide.
 
 12
 
-Denrées alimentaires et divers objets usuels
+Denrées alimentaires et objets usuels
