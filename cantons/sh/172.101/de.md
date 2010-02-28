@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/71466/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/71469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ p) Bewilligung von Lotterie- und Ausspielgeschäften (OR Art.
 Amtsblatt 1986, S. 435.
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 1
 
@@ -72,7 +72,8 @@ Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat (mit Gesundheitsamt und Koordinationsstelle für
 Umweltschutz)
-b) Ausländeramt
+31)
+b) Migrationsamt und Passbüro
 c) Amt für Lebensmittelkontrolle und Umweltschutz
 17)
 d) ...
@@ -412,7 +413,7 @@ am 1. Januar 2009 (Amtsblatt 2008, S. 1354).
 am 11. November 2008 (Amtsblatt 2008, S. 1662).
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2011
 
 7
 
@@ -426,6 +427,8 @@ am 1. Februar 2010 (Amtsblatt 2009, S. 1921).
 am 1. Februar 2010 (Amtsblatt 2009, S. 1921).
 30) Eingefügt durch RRB vom 15. Dezember 2009, in Kraft getreten am
 1. Februar 2010 (Amtsblatt 2009, S. 1921).
+31) Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am
+1. März 2010 (Amtsblatt 2009, S. 1807).
 
 8
 
