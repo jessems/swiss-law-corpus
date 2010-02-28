@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20090201-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er février 2009)
+du 18 mai 2005 (Etat le 1er mars 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -1083,8 +1083,7 @@ consommation ou en dépôt franc sous douane est considérée comme une importat
 
 5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
 
-consommation ou d’un dépôt franc sous douane vers l’étranger est considérée
-comme une exportation.
+consommation ou d’un dépôt franc sous douane vers l’étranger est considérée comme une exportation.
 
 2
 2.1
@@ -1122,7 +1121,6 @@ d’importer des substances appauvrissant la couche d’ozone:
 
 23
 24
-25
 
 a.
 
@@ -1132,11 +1130,10 @@ b.
 
 à partir des pays qui respectent les dispositions du Protocole de Montréal du
 16 septembre 1987 relatif à des substances qui appauvrissent la couche
-d’ozone23 et des amendements au Protocole des 29 juin 199024, 25 novembre 199225, 17 septembre 199726 et 3 décembre 199927 (Protocole de Montréal) approuvées par la Suisse.
+d’ozone23 et des amendements au Protocole des 29 juin 199024, 25 novem-
 
 RS 0.814.021
 RS 0.814.021.1
-RS 0.814.021.2
 
 17
 
@@ -1144,6 +1141,7 @@ RS 0.814.021.2
 
 Protection de l’équilibre écologique
 
+bre 199225, 17 septembre 199726 et 3 décembre 199927 (Protocole de Montréal) approuvées par la Suisse.
 2 Pour les substances au sens du ch. 1, al. 1, let. a et c à h, l’autorisation générale
 
 d’importation n’est accordée que dans le cadre des quantités et des emplois approuvés par les Parties au Protocole de Montréal.
@@ -1199,12 +1197,13 @@ Demande
 1 Toute personne désirant obtenir une autorisation générale d’importation doit en
 
 faire la demande à l’OFEV.
-
+25
 26
 27
 
 18
 
+RS 0.814.021.2
 RS 0.814.021.3
 RS 0.814.021.4
 
@@ -1822,8 +1821,7 @@ si ces appareils ont été mis en service avant le 1er mars 1990, et que
 
 b.
 
-si les pièces ne contiennent de l’amiante qu’en petites quantités et sous
-forme liée uniquement.
+si les pièces ne contiennent de l’amiante qu’en petites quantités et sous forme liée uniquement.
 
 3 Sur demande motivée, l’OFEV peut octroyer, d’entente avec l’OFSP, des déroga-
 
@@ -2091,8 +2089,7 @@ dans le produit final.
 
 Autres dérogations
 
-Sur demande motivée, l’OFEV peut, d’entente avec l’OFSP, octroyer d’autres
-dérogations:
+Sur demande motivée, l’OFEV peut, d’entente avec l’OFSP, octroyer d’autres dérogations:
 a.
 
 si, selon l’état de la technique, on ne connaît pas encore de substitut exempt
@@ -2178,8 +2175,7 @@ graisse à traire contenant ces substances comme émulgateurs;
 
 i.
 
-produits biocides et produits phytosanitaires contenant ces substances
-comme coformulants.
+produits biocides et produits phytosanitaires contenant ces substances comme coformulants.
 
 2 Il est interdit d’employer de l’octylphénol, du nonylphénol et leurs éthoxylates à
 
@@ -2581,7 +2577,8 @@ ont un titre massique qui dépasse la concentration fixée:
 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999
 concernant le rapprochement des dispositions législatives, réglementaires et administratives des Etats membres relatives à la classification, à
 l’emballage et à l’étiquetage des préparations dangereuses44, si l’annexe
-I de la Directive 67/548/CEE ne contient pas de valeur limite de concentration.
+I de la Directive 67/548/CEE ne contient pas de valeur limite de
+concentration.
 
 2…
 
@@ -3398,8 +3395,8 @@ les produits à dérouiller.
 
 2 Par composant, il faut entendre toute substance d’origine synthétique ou naturelle
 
-incluse intentionnellement dans la composition d’une lessive. Aux fins de la présente annexe, un parfum, une huile essentielle ou un colorant doit être considéré
-comme un composant à part entière dans la mesure où il ne contient aucune substance odorante allergène au sens du ch. 3, al. 4.
+incluse intentionnellement dans la composition d’une lessive. Aux fins de la présente annexe, un parfum, une huile essentielle ou un colorant doit être considéré comme
+un composant à part entière dans la mesure où il ne contient aucune substance odorante allergène au sens du ch. 3, al. 4.
 
 2
 
@@ -3414,8 +3411,9 @@ produits de nettoyage qui contiennent:
 52
 
 Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O
-du 13 fév. 2008 (RO 2008 561) et le ch. 2 de l'annexe à l'O du 14 janv. 2009, en vigueur
-depuis le 1er fév. 2009 (RO 2009 401).
+du 13 fév. 2008 (RO 2008 561), le ch. 2 de l'annexe à l'O du 14 janv. 2009
+(RO 2009 401) et le ch. I de l'O de l'OFEV du 19 oct. 2009, en vigueur depuis le
+1er mars 2010 (RO 2009 5429).
 
 814.81
 
@@ -3491,7 +3489,7 @@ c.
 
 agents de surface anioniques;
 JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le Règlement (CE)
-no 907/2006 de la Commission, du 20 juin 2006 (JOCE L 168 du 21.6.2006, p. 5).
+no 551/2009 de la Commission, du 25 juin 2009 (JOCE L 164 du 26.6.2009, p. 3).
 Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés
 contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception
 des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse
@@ -3738,12 +3736,26 @@ Réduction des risques liés aux produits chimiques
 Nom (nomenclature
 de l’UICPA)
 
-N° EINECS ou
-ELINCS
+N° CE
+
+Alcools, Guerbet, Néant (polymère)
+C16-20, éthoxylés,
+éther n-butylique
+(7-8 EO)
 
 N° CAS
 
 Restrictions
+
+147993-59-7
+
+Peuvent être utilisés
+dans les applications
+industrielles suivantes
+jusqu’au 27 juin 2019:
+– lavage de bouteilles,
+– nettoyage en place,
+– nettoyage des métaux
 
 5 L’OFEV adapte les dispositions de l’al. 4 aux modifications du Règlement (CE)
 
@@ -4844,8 +4856,9 @@ dans les eaux superficielles et sur une bande de 3 m de large le long de celles-
 
 e.
 
-dans la zone S1 de protection des eaux souterraines (art. 29, al. 2, de
-l’ordonnance du 28 oct. 1998 sur la protection des eaux, OEaux76, à l’exception de l’herbe fauchée laissée sur place.
+dans la zone S1 de protection des eaux souterraines (art. 29, al. 2, de l’O du
+28 oct. 1998 sur la protection des eaux, OEaux76), à l’exception de l’herbe
+fauchée laissée sur place.
 
 2 Il est interdit d’épandre des engrais de ferme liquides ou des engrais de recyclage
 
@@ -5421,8 +5434,10 @@ d’importer au sens du ch. 2, al. 1, let. b, ne s’applique pas à
 l’importation:
 a.
 
-de réfrigérateurs, de chauffe-eau et de réservoirs pour l’eau chaude qui contiennent des mousses synthétiques renfermant des chlorofluorocarbures partiellement halogénés (annexe 1.4), si ces appareils ont été fabriqués avant le
-1er janvier 2000;
+de réfrigérateurs, de chauffe-eau et de réservoirs pour l’eau chaude qui
+contiennent des mousses synthétiques renfermant des chlorofluorocarbures
+partiellement halogénés (annexe 1.4), si ces appareils ont été fabriqués avant
+le 1er janvier 2000;
 
 b.
 
