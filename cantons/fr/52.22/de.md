@@ -1,0 +1,135 @@
+---
+jurisdiction: "FR"
+number: "52.22"
+title: "Verordnung über die Ausbildung und die Übungen der für den Bevölkerungsschutz zuständigen Organe"
+lang: "de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/30765/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6376"
+format: "pdf"
+---
+
+52.22
+Verordnung
+vom 9. Februar 2010
+
+über die Ausbildung und die Übungen der für den
+Bevölkerungsschutz zuständigen Organe
+
+Der Staatsrat des Kantons Freiburg
+gestützt auf Artikel 11 Abs. 3 Bst. b des Gesetzes vom 13. Dezember 2007
+über den Bevölkerungsschutz (BevSG);
+auf Antrag der Sicherheits- und Justizdirektion,
+
+beschliesst:
+Art. 1
+Gegenstand
+Diese Verordnung führt das Gesetz über den Bevölkerungsschutz aus und
+regelt:
+a) die Ausbildung und die Übungen der Führungsorgane;
+b) die Ausbildung und die Übungen der Partnerorganisationen;
+c) die Übernahme der entsprechenden Kosten.
+Art. 2
+
+Kantonales Führungsorgan
+a) Ausbildung
+1 Das kantonale Führungsorgan sorgt für die Grundausbildung und die
+Weiterbildung:
+a) seiner Chefin oder seines Chefs, seiner Mitglieder und ihrer
+Stellvertreterinnen oder Stellvertreter;
+b) seiner Führungsgehilfen;
+c) der an seinen Tätigkeiten beteiligten Führungskräfte und Fachleute;
+d) der Mitglieder der Organe, an die es Führungsaufgaben delegiert hat.
+2 Es setzt die Ausbildungsziele fest und bestimmt in Absprache mit den
+Chefinnen und Chefs der Einheiten, denen die auszubildenden Personen
+angehören, das entsprechende Ausbildungsprogramm.
+
+1
+
+Bevölkerungsschutz, Ausbildung und Übungen der Organe – V
+
+52.22
+
+Art. 3
+b) Übungen
+1 Das kantonale Führungsorgan führt Stabsübungen und Einsatzübungen
+durch.
+2 Im Rahmen einer vom Staatsrat genehmigten Mehrjahresplanung erstellt
+es jeweils ein Jahresprogramm für diese Übungen.
+3 Es lässt Übungen durch die Organe durchführen, denen es
+Führungsaufgaben delegiert hat.
+Art. 4
+
+Kommunales Führungsorgan
+a) Ausbildung
+1 Die Chefin oder der Chef und die Mitglieder des kommunalen
+Führungsorgans müssen sich im Hinblick auf die Erfüllung ihrer Aufgaben
+ausbilden.
+2
+Sie besuchen die Kurse, die vom Amt für Militär und
+Bevölkerungsschutz (das Amt) unter der Leitung des kantonalen
+Führungsorgans durchgeführt werden.
+3 Sie können weitere Kurse, insbesondere solche zu Risikoanalyse und
+Prävention, besuchen.
+Art. 5
+
+b) Übungen
+
+1 Das kommunale Führungsorgan führt mindestens alle zwei Jahre eine
+
+Stabsübung oder eine Einsatzübung durch.
+2 Es kann bei der Vorbereitung und Leitung seiner Übungen die Dienste
+
+des Amtes in Anspruch nehmen.
+Art. 6
+Partnerorganisationen
+Das kantonale Führungsorgan bestimmt in Absprache mit jeder
+Partnerorganisation (Art. 3 BevSG) regelmässig:
+a) die Ziele der Ausbildung, die innerhalb der Partnerorganisation zur
+Erfüllung ihrer Aufgaben im Bereich des Bevölkerungsschutzes
+durchzuführen ist;
+b) das Programm der Kurse und der Übungen, an denen die
+Partnerorganisation und ihre Mitglieder teilnehmen müssen.
+2 Es kontrolliert die Ergebnisse der Ausbildung.
+1
+
+2
+
+Bevölkerungsschutz, Ausbildung und Übungen der Organe – V
+
+52.22
+
+Art. 7
+
+Kosten
+a) Organisation der Kurse und der Übungen
+1 Die Kosten für die Organisation der Kurse und Übungen werden von
+derjenigen Körperschaft getragen, der die betreffenden Organe oder
+Organisationen angehören.
+2 Der Staat übernimmt die Kosten für die Organisation:
+a) der Kurse, die vom Amt zugunsten der Mitglieder der kommunalen
+Führungsorgane durchgeführt werden (Art. 4 Abs. 2);
+b) der Übungen, die sowohl kantonale als auch kommunale Organe
+betreffen.
+Art. 8
+
+b) Teilnahme an den Kursen und Übungen
+
+1 Die Kosten der Personen, die an den Kursen und Übungen teilnehmen,
+
+werden von der Organisation getragen, der sie angehören.
+Die Kosten für das Material, das die an einer Übung teilnehmenden
+Organisationen einsetzen, werden von der jeweiligen Organisation
+getragen.
+
+2
+
+Art. 9
+c) Ausbildung und Übungen in den Partnerorganisationen
+Die Kosten für die Ausbildung und die Übungen in den
+Partnerorganisationen werden von der jeweiligen Organisation getragen.
+Art. 10
+Inkrafttreten
+Diese Verordnung tritt am 1. März 2010 in Kraft.
+
+3
