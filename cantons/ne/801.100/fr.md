@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/62793/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/62795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -20,12 +20,10 @@ universitaires et des autres professions de la santé1)
 
 Etat au
 er
-1 avril 2009
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-3)
-
-vu les articles 52 à 73 de la loi de santé, du 6 février 1995 ;
+vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 sur préavis du Conseil de santé,
@@ -37,7 +35,7 @@ Section 1: Régime de l'autorisation
 Professions de la
 santé
 
-Article premier4) 1Les professions de la santé soumises à la loi de santé
+Article premier3) 1Les professions de la santé soumises à la loi de santé
 (LS), du 6 février 1995, qui comprennent les professions médicales
 universitaires et les autres professions de la santé, sont définies à l'article 52
 LS.
@@ -59,6 +57,7 @@ suivantes :
 –
 –
 –
+Principe
 
 audioprothésiste
 bandagiste-orthopédiste
@@ -75,36 +74,32 @@ psychologue-psychothérapeute
 sage-femme
 technicien-dentiste.
 
-o
+Art. 1a4) 1Toute personne qui entend exercer à titre indépendant ou
+dépendant une activité relevant des professions médicales universitaires ou
+1)
 
-FO 1998 N 18
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+FO 1998 N° 18
 2)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-3)
 RSN 800.1
-4)
+3)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+4)
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 
 1
 
 801.100
-Principe
-
-Art. 1a5) 1Toute personne qui entend exercer à titre indépendant ou
-dépendant une activité relevant des professions médicales universitaires ou
 des autres professions de la santé doit être, sauf exception, au bénéfice d'une
 autorisation délivrée par le Département de la santé et des affaires sociales
 (ci-après: le département).
 2
 
-L'autorisation peut être refusée à la personne qui ne remplit pas les
-conditions formelles ou personnelles au sens des articles 56 et 56a LS.
-
+L'autorisation peut être refusée à la personne qui ne remplit pas les conditions
+formelles ou personnelles au sens des articles 56 et 56a LS.
 Exceptions
 
-6)
-
-Art. 1b Conformément à l'article 55, alinéa 4 LS, les autres professions de
+Art. 1b5) Conformément à l'article 55, alinéa 4 LS, les autres professions de
 la santé suivantes, qui sont exercées à titre dépendant sous la responsabilité
 et la surveillance d'un autre professionnel autorisé de la même branche, ne
 sont pas soumises à autorisation:
@@ -120,9 +115,7 @@ cabinet d'un médecin-dentiste autorisé à pratiquer dans le canton.
 Procédure
 d'autorisation
 
-7) 1
-La demande d'autorisation est adressée par écrit au service de la
-Art. 2
+Art. 26) 1La demande d'autorisation est adressée par écrit au service de la
 santé publique (ci-après: le service).
 2
 
@@ -151,42 +144,36 @@ justificatifs utiles.
 Qualification
 professionnelle
 
-Art. 38) 1En matière de qualification professionnelle, l'équivalence des titres
+Art. 37) 1En matière de qualification professionnelle, l'équivalence des titres
 est appréciée en fonction du programme et de la durée de la formation suivie.
+2
 
+L'équivalence ne peut toutefois être reconnue si le titre invoqué ne confère
+pas à son titulaire le droit de pratiquer dans le canton ou le pays qui l'a délivré.
+3
+
+Si la formation suivie a été essentiellement théorique, le département peut
+subordonner l'équivalence à l'accomplissement d'un stage pratique.
 5)
 6)
 7)
-8)
 
 2
 
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 
 801.100
-2
-
-L'équivalence ne peut toutefois être reconnue si le titre invoqué ne confère
-pas à son titulaire le droit de pratiquer dans le canton ou le pays qui l'a délivré.
-
-3
-
-Si la formation suivie a été essentiellement théorique, le département peut
-subordonner l'équivalence à l'accomplissement d'un stage pratique.
-
 4
 
-Lorsque la surveillance de la formation est confiée à la Conférence suisse
-des directrices et directeurs cantonaux de la santé (CDS) ou à la Croix-Rouge,
-les titres reconnus par elles sont admis dans le canton.
-
+Lorsque la surveillance de la formation est confiée à la Conférence suisse des
+directrices et directeurs cantonaux de la santé (CDS) ou à la Croix-Rouge, les
+titres reconnus par elles sont admis dans le canton.
 Information
 subséquente
 
-Art. 49) 1Toute personne autorisée à exercer dans le canton une profession
+Art. 48) 1Toute personne autorisée à exercer dans le canton une profession
 médicale universitaire ou une autre profession de la santé est tenue d'informer
 le service:
 a) lorsqu'elle cesse son activité ou lorsqu'elle quitte le canton;
@@ -210,7 +197,7 @@ Section 2: Droits et obligations
 Locaux et
 installations
 
-Art. 610) 1Les professionnels de la santé au sens de l'article 53, alinéa 2, lettre
+Art. 69) 1Les professionnels de la santé au sens de l'article 53, alinéa 2, lettre
 a ou b LS doivent disposer des locaux, des installations et des appareils
 adéquats pour l'exercice de leur profession.
 2
@@ -218,17 +205,15 @@ adéquats pour l'exercice de leur profession.
 Les installations et les appareils à disposition doivent répondre aux exigences
 techniques du moment. Ils doivent être régulièrement entretenus, et requalifiés
 au besoin.
-
 3
 
 Les locaux et leur équipement doivent être maintenus dans un état conforme
 aux règles d'hygiène requises pour les soins aux patients.
-
 Publicité
 a) règles
 générales
 
-Art. 711) 1Les professionnels de la santé au sens de l'article 53 LS doivent
+Art. 710) 1Les professionnels de la santé au sens de l'article 53 LS doivent
 s'abstenir de toute publicité qui n'est pas objective et qui ne répond pas à
 l'intérêt général; cette publicité ne doit en outre ni induire en erreur ni
 importuner.
@@ -237,32 +222,32 @@ importuner.
 La publicité à caractère purement commercial, allant au-delà de messages
 contenant des informations objectives et utiles au public, leur est notamment
 interdite.
-
 3
 
 Par publicité, on entend les annonces ou réclames dans les médias (presse,
 radio, télévision, cinéma, supports informatiques divers) ainsi que par voie
-
-9)
-
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-11)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-10)
-
-3
-
-801.100
 d'enseignes, d'affiches, de prospectus, de circulaires, de communiqués,
 d'articles ou d'autres moyens analogues.
 Responsabilité
 civile
 
-Art. 7a12) 1Les professionnels de la santé au sens de l'article 53, alinéa 2,
+Art. 7a11) 1Les professionnels de la santé au sens de l'article 53, alinéa 2,
 lettres a et b LS, doivent être couverts par une assurance responsabilité civile
-professionnelle dont le montant minimum de la couverture s'élève en principe
-à 3 millions de francs.
+8)
+
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+11)
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
+9)
+
+3
+
+801.100
+professionnelle dont le montant minimum de la couverture s'élève en principe à
+3 millions de francs.
 2
 
 Le département peut admettre un montant inférieur à cette couverture pour
@@ -272,11 +257,10 @@ certaines professions ou certains cas particuliers.
 Les professionnels de la santé mentionnés à l'alinéa 1 peuvent fournir des
 sûretés équivalentes; l'équivalence des sûretés est appréciée par le
 département.
-
 b) dispositions
 réservées
 
-Art. 813)
+Art. 812)
 
 Formation
 continue
@@ -288,12 +272,10 @@ et des compétences nécessaires au bon exercice de la profession.
 Elle est en principe assurée par la participation aux programmes mis sur pied
 par les écoles et les associations professionnelles. Elle peut toutefois revêtir
 d'autres formes.
-
 3
 
 Le service est habilité à prendre toutes les informations nécessaires sur la
 nature, le contenu et la qualité de la formation suivie.
-
 4
 
 Il émet au besoin les directives nécessaires.
@@ -308,7 +290,6 @@ cas échéant par spécialité.
 
 Elles sont habilitées à astreindre à ces services tant leurs membres que les
 praticiens non membres.
-
 b) organisation
 
 Art. 11
@@ -337,43 +318,39 @@ circonscription.
 
 Elles signalent au service les cas d'insoumission ou de négligence dans
 l'exercice du service de garde.
-
 c) dispense
 
 Art. 12 1Les associations peuvent dispenser du service de garde certaines
 catégories de praticiens, notamment pour des raisons d'âge ou de fonction.
-
-12)
-13)
-
-4
-
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
-Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
-
-801.100
 2
 
 Elles peuvent en outre accorder des dispenses individuelles pour de justes
 motifs.
-
 Sort des dossiers
 a) en cas de
 cessation
 d'activité
 
-Art. 1314) 1Le professionnel de la santé au sens de l'article 53, alinéa 2,
-lettres a et b LS qui cesse son activité remet les dossiers à ses patients ou
-aux personnes que ces derniers désignent à cet effet.
+Art. 1313) 1Le professionnel de la santé au sens de l'article 53, alinéa 2, lettres
+a et b LS qui cesse son activité remet les dossiers à ses patients ou aux
+personnes que ces derniers désignent à cet effet.
+12)
+13)
+
+4
+
+Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+
+801.100
 2
 
 Il est tenu de conserver, sous sa responsabilité, les éléments des dossiers qui
 ne peuvent être remis et qui présentent un intérêt pour la santé du patient.
-
 b) en cas de
 décès
 
-Art. 1415) 1En cas de décès du professionnel de la santé au sens de l'article
+Art. 1414) 1En cas de décès du professionnel de la santé au sens de l'article
 53, alinéa 2, lettres a et b LS, les dossiers qui ne peuvent être ni conservés ni
 remis aux patients ou à des personnes désignées à cet effet sont déposés
 auprès du service.
@@ -388,7 +365,7 @@ Section 3: Surveillance
 Autorité
 compétente
 
-Art. 1516) 1Le médecin cantonal et le pharmacien cantonal, en tant
+Art. 1515) 1Le médecin cantonal et le pharmacien cantonal, en tant
 qu'autorités de surveillance (art. 72, al. 1 et 2 LS), sont chargés de surveiller
 l'exercice des professions de la santé.
 2
@@ -399,7 +376,7 @@ leurs interventions.
 Contrôles
 nécessaires
 
-Art. 1617) 1L'autorité de surveillance procède, selon les besoins, à tous les
+Art. 1616) 1L'autorité de surveillance procède, selon les besoins, à tous les
 contrôles nécessaires pour répondre aux exigences de la santé publique et de
 la sécurité des patients.
 2
@@ -407,14 +384,13 @@ la sécurité des patients.
 Elle veille notamment à ce que les locaux, les installations et les appareils
 servant à l'exercice indépendant des professions de la santé soient conformes
 aux prescriptions de la loi et du présent règlement.
-
 Moyens à
 disposition
 
-Art. 1718) 1Pour procéder aux contrôles qui lui incombent, l'autorité de
+Art. 1717) 1Pour procéder aux contrôles qui lui incombent, l'autorité de
 surveillance peut s'assurer le concours d'autres services de l'administration
 cantonale, notamment le service de la consommation et des affaires
-vétérinaires (SCAV), le service de la protection de l'environnement, ainsi que
+vétérinaires (SCAV), le service de l'énergie et de l'environnement, ainsi que
 d'institutions paraétatiques.
 2
 
@@ -433,9 +409,8 @@ Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 16)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 17)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-18)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A d u 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A du
+22 février 2010 (FO 2010 N° 8)
 15)
 
 5
@@ -445,8 +420,7 @@ CHAPITRE 2
 Dispositions spéciales
 PREMIERE
 PARTIE:
-19)
-UNIVERSITAIRES
+UNIVERSITAIRES18)
 Médecin
 
 PROFESSIONS
@@ -454,9 +428,9 @@ PROFESSIONS
 MEDICALES
 
 Art. 19 1L'autorisation de pratiquer dans le canton en qualité de médecin
-confère à son titulaire le droit de prévenir, dépister, diagnostiquer et soigner
-les atteintes à la santé de l'être humain, de prescrire des agents
-thérapeutiques et d'ordonner des traitements particuliers.
+confère à son titulaire le droit de prévenir, dépister, diagnostiquer et soigner les
+atteintes à la santé de l'être humain, de prescrire des agents thérapeutiques et
+d'ordonner des traitements particuliers.
 2
 
 Le médecin est seul compétent pour établir les certificats de décès.
@@ -476,12 +450,10 @@ nécessaires.
 
 Le domaine d'activité du médecin-vétérinaire s'étend en outre à l'hygiène et à
 la protection des animaux.
-
 3
 
 La dispensation de médicaments pour le traitement des animaux nécessite
 une autorisation particulière.
-
 Pharmacien
 
 Art. 22 1L'autorisation de pratiquer dans le canton en qualité de pharmacien
@@ -494,14 +466,13 @@ de prévention.
 
 Les dispositions concernant l'exploitation de pharmacies font l'objet d'un
 règlement spécial.
-
 Chiropraticien
 
-Art. 22a20) 1L'autorisation de pratiquer dans le canton en qualité de
+Art. 22a19) 1L'autorisation de pratiquer dans le canton en qualité de
 chiropraticien confère à son titulaire le droit d'examiner, diagnostiquer,
 prescrire des agents thérapeutiques et ordonner des traitements particuliers
-ainsi qu'évaluer et traiter les troubles fonctionnels et les états douloureux dus
-à la déstabilisation, au blocage ou à d'autres lésions des structures
+ainsi qu'évaluer et traiter les troubles fonctionnels et les états douloureux dus à
+la déstabilisation, au blocage ou à d'autres lésions des structures
 biomécaniques du corps humain.
 2
 
@@ -510,8 +481,8 @@ diagnostic, notamment d'examens radiologiques ainsi que la prescription
 d'agents thérapeutiques, sont autorisés dans la mesure où ils s'appuient sur
 une formation spécifique et sur la pratique de la profession.
 
+18)
 19)
-20)
 
 6
 
@@ -523,9 +494,7 @@ DEUXIÈME PARTIE: AUTRES PROFESSIONS DE LA SANTÉ
 Section 1: Audioprothésiste
 Activité autorisée
 
-1
-
-Art. 23 L'autorisation de pratiquer dans le canton en qualité d'audioprothésiste confère à son titulaire le droit de procéder à l'appareillage acoustique
+Art. 23 1L'autorisation de pratiquer dans le canton en qualité d'audioprothésiste confère à son titulaire le droit de procéder à l'appareillage acoustique
 des personnes déficientes de l'ouïe.
 2
 
@@ -533,7 +502,6 @@ L'audioprothésiste conseille et choisit le type d'appareillage adéquat. Il ada
 les appareils acoustiques, veille à ce qu'ils soient bien tolérés, s'assure de leur
 efficacité et pourvoit à leurs contrôles subséquents, de même qu'à leur
 entretien.
-
 3
 
 Son activité est fondée sur le diagnostic d'un médecin-otologiste.
@@ -542,7 +510,6 @@ Son activité est fondée sur le diagnostic d'un médecin-otologiste.
 
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
-
 Titre requis
 
 Art. 24 L'autorisation de pratiquer en qualité d'audioprothésiste est accordée
@@ -573,7 +540,6 @@ essayer et appliquer sont notamment les prothèses, corsets, ceintures
 
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
-
 Titre requis
 
 Art. 27 L'autorisation de pratiquer en qualité de bandagiste-orthopédiste est
@@ -583,9 +549,9 @@ autre titre jugé équivalent par le département.
 Section 3: Chiropraticien
 Activité autorisée
 
-Art. 2821)
+Art. 2820)
 
-21)
+20)
 
 Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
 
@@ -594,7 +560,7 @@ Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
 801.100
 Titre requis
 
-Art. 2922)
+Art. 2921)
 
 Section 4: Diététicien
 Activité autorisée
@@ -609,7 +575,6 @@ médicales.
 
 Le diététicien peut en outre composer des régimes et donner des conseils en
 alimentation dans un but d'éducation et de prévention.
-
 b) vente de
 produits
 
@@ -641,7 +606,6 @@ de prévention.
 
 Les dispositions concernant l'exploitation des drogueries font l'objet d'un
 règlement spécial.
-
 Titre requis
 
 Art. 34 L'autorisation de pratiquer en qualité de droguiste diplômé est
@@ -656,7 +620,7 @@ Art. 35 L'autorisation de pratiquer dans le canton en qualité d'ergothérapeute
 confère à son titulaire le droit de participer à l'ensemble des mesures médicothérapeutiques visant à permettre au patient de retrouver ou de conserver une
 autonomie personnelle optimale dans les actes de la vie quotidienne en
 stimulant sa capacité de les accomplir.
-22)
+21)
 
 8
 
@@ -708,7 +672,7 @@ d'un autre titre jugé équivalent par le département.
 Section 9: Logopédiste-orthophoniste
 Activité autorisée
 
-Art. 4123) 1L'autorisation de pratiquer dans le canton en qualité de
+Art. 4122) 1L'autorisation de pratiquer dans le canton en qualité de
 logopédiste-orthophoniste confère à son titulaire le droit de s'occuper de la
 prévention, de l'évaluation, de la correction et du traitement des troubles du
 langage et de la phonation consécutifs à des problèmes organiques ou
@@ -718,12 +682,11 @@ fonctionnels chez l'adulte et chez l'enfant.
 La logopédie et l'orthophonie s'exercent sous surveillance médicale lorsqu'il
 s'agit de défauts importants pris en charge par le canton conformément au
 règlement transitoire d’exécution de la loi fédérale concernant l’adoption et la
-modification d’actes dans le cadre de la réforme de la péréquation financière
-et de la répartition des tâches entre la Confédération et les cantons (RPT) en
-matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200724).
-
+modification d’actes dans le cadre de la réforme de la péréquation financière et
+de la répartition des tâches entre la Confédération et les cantons (RPT) en
+matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200723).
+22)
 23)
-24)
 
 Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 RSN 410.131.6
@@ -744,10 +707,10 @@ Opticien
 a) activité
 autorisée
 
-Art. 43 L'autorisation de pratiquer dans le canton en qualité d'opticien
-confère à son titulaire le droit de préparer, adapter et vendre au public les
-moyens de correction visuelle, notamment les lunettes à verres surfacés, dits
-verres d'optique, prescrites par les médecins ophtalmologistes.
+Art. 43 L'autorisation de pratiquer dans le canton en qualité d'opticien confère
+à son titulaire le droit de préparer, adapter et vendre au public les moyens de
+correction visuelle, notamment les lunettes à verres surfacés, dits verres
+d'optique, prescrites par les médecins ophtalmologistes.
 
 b) titre requis
 
@@ -800,12 +763,11 @@ a) à traiter les ongles incarnés, hypertrophiés ou déformés;
 b) à exciser et abraser les cors, oeils-de-perdrix, durillons et autres
 hyperkératoses;
 c) à traiter les verrues plantaires;
-
+d) à confectionner et à appliquer des orthèses, notamment des onychoplasties, orthonyxies, orthoplasties externes, semelles orthopédiques et
+autres appareillages podologiques.
 10
 
 801.100
-d) à confectionner et à appliquer des orthèses, notamment des onychoplasties, orthonyxies, orthoplasties externes, semelles orthopédiques et
-autres appareillages podologiques.
 3
 
 Il peut accomplir d'autres travaux sur prescription médicale.
@@ -814,7 +776,6 @@ Il peut accomplir d'autres travaux sur prescription médicale.
 
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
-
 Titre requis
 
 Art. 49 L'autorisation de pratiquer en qualité de pédicure-podologue est
@@ -832,9 +793,7 @@ agents physiques, tels que le mouvement, la chaleur, l'eau, l'électricité ou l
 ondes électromagnétiques, destinés à améliorer, récupérer et entretenir la
 qualité et l'intégrité des principales fonctions du corps humain.
 2
-
 Le physiothérapeute travaille en principe sur prescription médicale.
-
 3
 
 Il peut toutefois dispenser, de manière autonome et dans les limites de ses
@@ -856,15 +815,14 @@ indiquée.
 
 Le psychologue-psychothérapeute n'a pas le droit de prescrire, administrer ou
 dispenser des médicaments.
-
 Titre et formation
 requis
 a) en général
 
 Art. 53 1L'autorisation de pratiquer en qualité de psychologuepsychothérapeute est accordée, sur préavis d'une commission spéciale, aux
 personnes titulaires de la licence en psychologie d'une université suisse ou
-d'un autre titre jugé équivalent, et qui justifient en outre de la formation
-intégrée complète en psychothérapie définie par le département.
+d'un autre titre jugé équivalent, et qui justifient en outre de la formation intégrée
+complète en psychothérapie définie par le département.
 2
 
 Cette formation dure cinq ans et comprend au moins:
@@ -873,15 +831,14 @@ a) une expérience clinique dans une institution traitant un large spectre de
 troubles psychiques;
 b) une formation théorique dans la méthode de la thérapie choisie;
 c) la supervision d'au moins deux psychothérapies suivies de bout en bout;
-
-11
-
-801.100
 d) une expérience sur soi.
 b) autorisation
 provisoire
 
 Art. 54 1Une autorisation de pratiquer en qualité de psychologuepsychothérapeute en formation peut être accordée à titre provisoire, pour une
+11
+
+801.100
 durée de cinq ans au maximum, aux personnes titulaires de la licence en
 psychologie d'une université suisse ou d'un autre titre jugé équivalent, et qui
 satisfont aux exigences minimales fixées par le département.
@@ -889,13 +846,11 @@ satisfont aux exigences minimales fixées par le département.
 
 Ces exigences comprennent au moins l'expérience clinique prévue à l'article
 53, alinéa 2, lettre a.
-
 3
 
 L'activité des psychologues-psychothérapeutes en formation est soumise au
 contrôle d'un psychologue-psychothérapeute ou d'un psychiatre FMH autorisé
 à pratiquer dans le canton.
-
 Commission
 spéciale
 
@@ -907,7 +862,6 @@ médecin psychiatre FMH autorisés à pratiquer dans le canton.
 Cette commission donne son préavis sur toutes les demandes d'autorisation
 de pratiquer dans le canton. Elle évalue en particulier la formation des
 candidats et se prononce sur les équivalences éventuelles.
-
 3
 
 Elle fait appel à des spécialistes lorsque les demandes relèvent de méthodes
@@ -918,9 +872,8 @@ Activité autorisée
 
 Art. 56 1L'autorisation de pratiquer dans le canton en qualité de sage-femme
 confère à son titulaire le droit:
-a) d'accompagner, assister et conseiller une femme lors de sa grossesse et
-de son accouchement physiologique, dans le post-partum et jusqu'au
-sevrage;
+a) d'accompagner, assister et conseiller une femme lors de sa grossesse et de
+son accouchement physiologique, dans le post-partum et jusqu'au sevrage;
 b) de conduire de façon indépendante un accouchement présumé normal;
 c) de donner les premiers soins à l'accouchée et au nouveau-né.
 2
@@ -944,34 +897,29 @@ faite par les personnes qui y sont légalement tenues.
 Lorsqu'elles se trouvent en présence d'un enfant mort-né, à terme ou
 prématurément, après le sixième mois de la grossesse, les sages-femmes
 doivent appeler un médecin pour constater le décès.
-
-12
-
-801.100
 Registre des
 accouchements à
 domicile
 
+12
+
 Art. 59 Chaque sage-femme tient un registre spécial, sur formule ad hoc, des
 accouchements auxquels elle procède à domicile.
 
+801.100
 Section 15: Technicien-dentiste
 Activité autorisée
 
-1
-
-Art. 60 L'autorisation de pratiquer dans le canton en qualité de techniciendentiste confère à son titulaire le droit de confectionner les appareils
+Art. 60 1L'autorisation de pratiquer dans le canton en qualité de techniciendentiste confère à son titulaire le droit de confectionner les appareils
 d'orthodontie et de prothèse dentaire.
 2
 
 Le technicien-dentiste ne peut travailler en bouche que pour l'adaptation et
 l'entretien ordinaire des appareils.
-
 3
 
 Les dispositions spéciales concernant les dispositifs médicaux sont en outre
 applicables.
-
 Titre requis
 
 Art. 61 L'autorisation de pratiquer en qualité de technicien-dentiste est
@@ -990,23 +938,22 @@ patient que sur la prescription d'un médecin-dentiste.
 
 CHAPITRE 3
 Dispositions finales
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 63
+antérieur
 
-Art. 63 Sont abrogés dès l'entrée en vigueur du présent règlement:
+Sont abrogés dès l'entrée en vigueur du présent règlement:
+
 a) l'arrêté concernant la réclame dans les professions médicales, médicales
-auxiliaires et paramédicales, du 9 juin 196125);
+auxiliaires et paramédicales, du 9 juin 196124);
 b) l'arrêté sur le service de garde dans les professions médicales, du 17 mars
-198626);
+198625);
 c) le règlement sur l'exercice de la chiropratique et des professions médicales
-auxiliaires, du 3 septembre 195227);
+auxiliaires, du 3 septembre 195226);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
-28)
-juin 1961 ;
-e) le règlement concernant les techniciens dentistes, du 21 octobre 195229);
+juin 196127);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 195228);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
-31 janvier 199630).
-
+31 janvier 199629).
 Entrée en vigueur
 
 Art. 64
@@ -1015,29 +962,26 @@ Art. 64
 
 Le présent règlement entre immédiatement en vigueur.
 
-25)
-
-RLN III 40
-RLN XI 379
-27)
-RLN II 394
-28)
-RLN III 43
-29)
-RLN II 426
-30)
-RSN 800.100
-26)
-
-13
-
-801.100
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-14
+24)
+
+RLN III 40
+RLN XI 379
+26)
+RLN II 394
+27)
+RLN III 43
+28)
+RLN II 426
+29)
+RSN 800.100
+25)
+
+13
 
 801.100
 TABLE DES MATIERES
@@ -1045,6 +989,9 @@ TABLE DES MATIERES
 Règlement concernant l'exercice des professions
 médicales universitaires
 et des autres professions de la santé
+
+14
+
 CHAPITRE PREMIER
 Dispositions générales
 Section 1: Régime de l'autorisation
@@ -1053,7 +1000,7 @@ Principe .......................................................................
 Exceptions ........................................................................................
 Procédure d'autorisation ..................................................................
 Qualification professionnelle ............................................................
-Information subséquente .................................................................
+Information subséquente ..................................................................
 Remplacement .................................................................................
 
 Article
@@ -1111,7 +1058,7 @@ PREMIERE PARTIE: PROFESSIONS MEDICALES
 UNIVERSITAIRES
 Médecin ...........................................................................................
 Médecin-dentiste ..............................................................................
-Médecin-vétérinaire ..........................................................................
+Médecin-vétérinaire .........................................................................
 Pharmacien ......................................................................................
 Chiropraticien ...................................................................................
 
@@ -1131,12 +1078,7 @@ Equipement technique ...........................................................
 24
 25
 
-15
-
 801.100
-
-16
-
 Section 2: Bandagiste-orthopédiste
 Activité autorisée ..............................................................................
 Titre requis .......................................................................................
@@ -1240,7 +1182,12 @@ Commission spéciale ...........................................................
 54
 55
 
+15
+
 801.100
+
+16
+
 Section 14: Sage-femme
 Activité autorisée ..............................................................................
 Titre requis .......................................................................................
@@ -1268,5 +1215,3 @@ Entrée en vigueur .............................................................
 
 63
 64
-
-17
