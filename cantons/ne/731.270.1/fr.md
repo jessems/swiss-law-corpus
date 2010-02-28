@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2009-01-26"
-source: "https://www.lexfind.ch/tolv/54682/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/54683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-26 janvier 2009
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -31,16 +32,16 @@ arrête:
 Autorités
 d'exécution
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
+Article premier2) 1Le Département de la gestion du territoire (ci-après: le
 département) est chargé de l'application de la LAEE et du présent arrêté.
 2
 
-Le service cantonal de l'énergie (ci-après: le service) est l'organe d'exécution
-du département.
+Le service de l'énergie et de l'environnement (ci-après: le service) est l'organe
+d'exécution du département.
 Aires de desserte:
 a) Répartition
 
-Art. 22) En accord avec les communes concernées, les entreprises
+Art. 23) En accord avec les communes concernées, les entreprises
 d'approvisionnement opérant sur le territoire cantonal se voient attribuer les
 aires de desserte comme suit:
 Entreprises:
@@ -67,10 +68,14 @@ La Goule St-Imier
 
 Les Brenets
 
-FO 2004 No 85
+o
+
+FO 2004 N 85
 1)
 RSN 731.270
 2)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+3)
 Teneur selon A du 27 août 2008 (FO 2008 N° 42), A du 22 décembre 2008 (FO 2008 N° 58)
 et A du 26 janvier 2009 (FO 2009 N° 4)
 
@@ -162,9 +167,6 @@ Entrée en vigueur
 et publication
 
 Art. 7
-
-2
-
 2
 
 1
@@ -173,3 +175,5 @@ Le présent arrêté entre en vigueur le 27 octobre 2004.
 
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+2
