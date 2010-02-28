@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "705.10"
 title: "Règlement d'exécution de la loi sur l'extraction de matériaux"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/58519/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/58520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11064"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Règlement d'exécution
 de la loi sur l'extraction de matériaux (RELEM)
 
 Etat au
-12 novembre 2008
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'extraction de matériaux (LEM), du 31 janvier 19911);
+1)
+
+vu la loi sur l'extraction de matériaux (LEM), du 31 janvier 1991 ;
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
 arrête:
 
@@ -37,7 +40,7 @@ d'exécution du département.
 3
 
 Il collabore avec les autres services concernés de l'administration cantonale,
-en particulier le service de la protection de l'environnement, le service de
+en particulier le service de l'énergie et de l'environnement, le service de
 l'inspection et de la santé au travail, le service de l'agriculture et le service de
 la faune, des forêts et de la nature.
 Plans d'extraction
@@ -81,7 +84,8 @@ RLN XVI 19
 1)
 RSN 705.0
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2008 (FO 2008 N° 52)
+et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -143,7 +147,9 @@ etc.).
 
 c) procédure
 
-Art. 9 1Si la demande ne lui paraît pas d'emblée irrecevable ou mal fondée, le
+1
+
+Art. 9 Si la demande ne lui paraît pas d'emblée irrecevable ou mal fondée, le
 département la transmet pour préavis à la ou aux communes concernées.
 2
 
@@ -154,7 +160,6 @@ plan d'extraction;
 b) que l'exploitant dispose des moyens techniques et financiers lui permettant
 d'exploiter le gisement selon le programme fixé, de manière rationnelle et
 en ménageant l'environnement.
-
 3)
 
 2
@@ -198,8 +203,8 @@ manière à assurer l'exécution des dispositions prévues par la loi, le plan
 d'extraction et le permis d'exploitation.
 2
 
-Il veille au contrôle régulier des installations, notamment en ce qui concerne la
-sécurité, et ordonne au besoin les mesures nécessaires.
+Il veille au contrôle régulier des installations, notamment en ce qui concerne
+la sécurité, et ordonne au besoin les mesures nécessaires.
 3
 
 Il vérifie périodiquement l'état d'avancement des travaux.
@@ -226,9 +231,9 @@ L'exploitant informe le département de la cessation de l'exploitation.
 2
 
 En collaboration avec le propriétaire, il fait enlever ou déplacer les
-installations et effectuer les travaux nécessaires pour que les lieux soient remis
-en état conformément aux dispositions du plan d'extraction et, le cas échéant,
-du permis d'exploitation.
+installations et effectuer les travaux nécessaires pour que les lieux soient
+remis en état conformément aux dispositions du plan d'extraction et, le cas
+échéant, du permis d'exploitation.
 3
 
 Lorsqu'il estime que la remise en état est terminée, l'exploitant en avise le
@@ -245,7 +250,7 @@ Fr.
 Fr.
 
 a) pour l'octroi, le refus ou le retrait du permis
-d'exploitation ...............................................................
+d'exploitation .............................................................
 
 100.– à
 
@@ -257,12 +262,6 @@ b) pour le constat de la remise en état des lieux ............
 
 500.–
 
-c) pour une décision sur réclamation ..............................
-
-100.– à
-
-200.–
-
 4)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -270,8 +269,14 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3
 
 705.10
+c) pour une décision sur réclamation .............................
+
+100.– à
+
+200.–
+
 d) pour une décision en matière de réparation des
-dommages causés aux voies publiques .....................
+dommages causés aux voies publiques ....................
 
 100.– à
 
@@ -279,7 +284,7 @@ dommages causés aux voies publiques .....................
 
 e) pour les autres décisions qu'il rend en application de
 la loi sur l'extraction de matériaux et du présent
-règlement ....................................................................
+règlement ..................................................................
 
 100.– à
 
