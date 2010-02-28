@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301.1"
 title: "Arrêté concernant les déchets de chantier"
 lang: "fr"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/60306/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/60307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11410"
 format: "pdf"
 ---
@@ -17,11 +17,17 @@ août
 Arrêté
 concernant les déchets de chantier (ADC)
 
+Etat au
+er
+1 mars 2010
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la protection de l'environnement (LPE), du 7 octobre 19831);
-vu l'ordonnance sur le traitement des déchets (OTD), du 10 décembre 19902);
+2)
+vu l'ordonnance sur le traitement des déchets (OTD), du 10 décembre 1990 ;
 vu l'ordonnance sur les mouvements de déchets spéciaux (ODS), du 12
-novembre 19863);
+3)
+novembre 1986 ;
 vu la loi cantonale concernant le traitement des déchets, du 13 octobre 19864),
 et son règlement d'exécution, du 16 juillet 19805);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -48,12 +54,12 @@ présentes dispositions.
 
 Justificatifs
 
-Art. 3 A la demande du service cantonal de la protection de l'environnement
-(ci-après: SCPE), le maître de l'ouvrage, ses mandataires, les entrepreneurs,
-les transporteurs et les preneurs de déchets doivent lui fournir tous
-renseignements utiles, notamment concernant l'organisation de la gestion des
-déchets, par exemple, en lui remettant les justificatifs attestant une destination
-des déchets conforme aux prescriptions.
+Art. 36) A la demande du service de l'énergie et de l'environnement (SENE),
+le maître de l'ouvrage, ses mandataires, les entrepreneurs, les transporteurs
+et les preneurs de déchets doivent lui fournir tous renseignements utiles,
+notamment concernant l'organisation de la gestion des déchets, par exemple,
+en lui remettant les justificatifs attestant une destination des déchets conforme
+aux prescriptions.
 
 Modes de tri
 
@@ -75,8 +81,9 @@ lieu de situation.
 2
 
 Les métaux doivent être remis à un récupérateur (ferrailleur) pour recyclage.
+o
 
-FO 2005 No 62
+FO 2005 N 62
 1)
 RS 814.01
 2)
@@ -87,6 +94,8 @@ RS 814.610
 RSN 805.30
 5)
 RSN 805.301
+6)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -131,7 +140,6 @@ b) bois de chantier Art. 8
 Tout bois provenant de chantiers ne peut être remis qu'à une
 entreprise ou une installation dûment autorisée pour accepter et traiter le bois
 à des fins de valorisation matérielle ou énergétique.
-
 2
 
 L'autorisation doit avoir été établie par l'autorité cantonale compétente du lieu
@@ -167,8 +175,8 @@ d) déchets inertes
 
 2
 
-Art. 11 1Sont notamment considérés comme déchets inertes (OTD, annexe 1,
-chiffres 1, 11 et 12), les déchets de chantier suivants qui n'ont pas été
+Art. 11 1Sont notamment considérés comme déchets inertes (OTD, annexe
+1, chiffres 1, 11 et 12), les déchets de chantier suivants qui n'ont pas été
 transformés pour être valorisés au sens de l'article 8:
 
 805.301.1
@@ -182,13 +190,13 @@ qu'ils contiennent au moins, en volume, 90% de matière minérale.
 Décharges
 autorisées
 
-Art. 12 1Les matériaux inertes ne peuvent être déposés que dans les
+Art. 127) 1Les matériaux inertes ne peuvent être déposés que dans les
 décharges autorisées et conformes aux exigences des articles 21 et suivants
 ou 53 OTD.
 2
 
 Les exploitants des DCMI sont tenus de refuser les autres matériaux qui n'ont
-pas été expressément admis par le SCPE.
+pas été expressément admis par le SENE.
 Exécution
 
 Art. 13
@@ -203,7 +211,7 @@ Il peut édicter des directives.
 
 Abrogation
 
-Art. 14 L'arrêté concernant les déchets de chantier, du 22 août 20006), est
+Art. 14 L'arrêté concernant les déchets de chantier, du 22 août 20008), est
 abrogé.
 
 Entrée en vigueur
@@ -222,8 +230,10 @@ neuchâteloise.
 Arrêté approuvé par le Département fédéral de l'environnement, des
 transports, de l'énergie et de la communication le 13 octobre 2005.
 
-6)
+7)
+8)
 
+Teneur selon A du 22 février 2010 (FO 201 N° 8)
 FO 2000 N° 92
 
 3
