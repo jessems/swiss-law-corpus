@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100201-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er février 2010)
+du 27 janvier 2005 (Etat le 1er mars 2010)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -83,12 +83,12 @@ douanes5
 Part de
 graisse du lait
 
-(a )
+a 
 
 Part de
 protéine du lait
 
-(b )
+b 
 
 ex 0402.1000
 ex 0402.2111/
@@ -124,11 +124,11 @@ Beurre (BUT)
 2. Les différences de prix et les aides intérieures ci-après sont applicables au calcul
 des taux des contributions à l’exportation:
 
-(cUE )
+cUE 
 
-(c monde )
+c monde 
 
-(d )
+d 
 
 Sigle
 
@@ -163,6 +163,7 @@ BUT
 656,90
 
 4
+
 5
 6
 
@@ -172,13 +173,13 @@ BUT
 0,00
 0,00
 
-(eUE = cUE + d )
+eUE  cUE  d 
 
 113,05
 244,40
 553,55
 
-(e monde = c monde + d )
+e monde  c monde  d 
 Somme
 différence de prix
 Suisse – autres pays et
@@ -189,8 +190,9 @@ fr./100 kg
 271,45
 656,90
 
-Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861) et du
-12 fév. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 659).
+Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861), du
+12 fév. 2010 (RO 2010 659) et du 16 mars 2010, en vigueur depuis le 1er mars 2010
+(RO 2010 1267).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
@@ -204,7 +206,7 @@ Taux des contributions à l'exportation de produits agricoles de base
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
 Exportations vers les Etats membres de l’UE
 
-Taux graisse du lait UE =
+Taux graisse du lait UE 
 
 Taux en fr.
 par 100 kg
@@ -212,22 +214,22 @@ par 100 kg
 MMP
 MMP
 e VMP
-− e UE
-⋅ b VMP
-UE ⋅ b
+ e UE
+ b VMP
+UE  b
 
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
+aVMP  b MMP  a MMP  b VMP
 
-Taux protéine du lait UE =
+Taux protéine du lait UE 
 
 MMP
 MMP
 e VMP
-− e UE
-⋅ a VMP
-UE ⋅ a
+ e UE
+ a VMP
+UE  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+b VMP  a MMP  b MMP  a VMP
 
 =
 
@@ -242,26 +244,26 @@ Autres exportations7
 Taux en fr.
 par 100 kg
 
-Taux graisse du lait monde =
+Taux graisse du lait monde 
 
 MMP
 MMP
 e VMP
-− e monde
-⋅ b VMP
-monde ⋅ b
+ e monde
+ b VMP
+monde  b
 
-Taux protéine du lait monde =
+Taux protéine du lait monde 
 
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
+aVMP  b MMP  a MMP  b VMP
 MMP
 MMP
 e VMP
-− e monde
-⋅ a VMP
-monde ⋅ a
+ e monde
+ a VMP
+monde  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+b VMP  a MMP  b MMP  a VMP
 
 =
 
@@ -275,27 +277,27 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
 Exportations vers les Etats membres de l’UE
 
-Taux graisse du lait UE =
+Taux graisse du lait UE 
 
 BUT
 BUT
 e UE
-⋅ b VMP − e VMP
-UE ⋅ b
+ b VMP  e VMP
+UE  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 
-Taux protéine du lait UE =
+Taux protéine du lait UE 
 
 7
 
 BUT
 BUT
 e UE
-⋅ a VMP − e VMP
-UE ⋅ a
+ a VMP  e VMP
+UE  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
+b BUT  a VMP  b VMP  a BUT
 
 Taux en fr.
 par 100 kg
@@ -321,24 +323,24 @@ Autres exportations8
 Taux en fr.
 par 100 kg
 
-Taux graisse du lait monde =
+Taux graisse du lait monde 
 
 BUT
 BUT
 e monde
-⋅ b VMP − e VMP
-monde ⋅ b
+ b VMP  e VMP
+monde  b
 
-Taux protéine du lait monde =
+Taux protéine du lait monde 
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 BUT
 BUT
 e monde
-⋅ a VMP − e VMP
-monde ⋅ a
+ a VMP  e VMP
+monde  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
+b BUT  a VMP  b VMP  a BUT
 
 =
 
@@ -408,11 +410,11 @@ ex
 82.95
 156.73
 43.23
-65.25b
-65.25b
-65.25b
-65.25b
-65.25b
+59.55b
+59.55b
+59.55b
+59.55b
+59.55b
 
 Sous réserve de l’art. 2, al. 2.
 
@@ -420,11 +422,11 @@ Sous réserve de l’art. 2, al. 2.
 82.95a
 156.73
 43.23
-62.55
-62.55
-62.55
-62.55
-62.55
+54.15
+54.15
+54.15
+54.15
+54.15
 
 632.111.723.1
 
@@ -468,74 +470,77 @@ ex
 9033
 9034
 9038
+
+59.55b
+59.55b
+59.55b
+28.80
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+54.15
+54.15
+54.15
+28.80
+0.00
+0.00
+14.65c, d
+18.89c
+0.00
+0.99c
+61.61c
+1.21c
+2.86c
+5.83c
+61.61c
+53.55c
+2.86c
+18.89c
+53.55c
+0.00
+0.00
+0.00
+1.21c
+18.89c
+53.55c
+0.00
+0.00
+11.00c
+11.00c
+
 1703. 1010
 1090
 9010
 9099
 
-65.25b
-65.25b
-65.25b
-28.80
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
+0.00
+0.00
+0.00
+0.00
 
-62.55
-62.55
-62.55
-28.80
-2.02c
-2.01c
-14.65c, d
-18.89c
-0.00
-4.51c
-61.61c
-5.56c
-12.65c
-7.15c
-61.61c
-53.55c
-12.65c
-18.89c
-53.55c
-0.00
-2.02c
-0.00
-5.56c
-18.89c
-53.55c
-0.00
-0.00
-11.00c
-11.00c
 53.55c
 10.50c
 53.55c
