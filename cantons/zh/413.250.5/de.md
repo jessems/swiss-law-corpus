@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2008-05-01"
-source: "https://zh.odat.ch/cc/413.250.5-061.html"
+version: "2010-03-01"
+source: "https://zh.odat.ch/cc/413.250.5-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,21 +12,27 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Reglement für die Aufnahme in die kantonalen Handelsmittelschulen
 
-(vom 10. Januar 1995)[^1]
+(vom 13. Januar 2010)[^1][^2]
+
+Der Regierungsrat,
+
+gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 1999[^3],
+
+beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1[^2] Vorbildung – Zulassung
+###### § 1 Vorbildung – Zulassung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
 <sup>2</sup> Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
 
-###### § 1a[^3]
+###### § 1a
 
 ###### § 2 Altersgrenze
 
-<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Alterjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.[^4]
+<sup>1</sup> In die 1. Klasse werden nur Bewerber zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Alterjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 
 <sup>2</sup> In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
@@ -48,7 +54,7 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 6 Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe[^2] sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe[^2] an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 7 Prüfungsfächer
 
@@ -61,7 +67,7 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 | Deutsch: | Verfassen eines Textes Textverständnis und Sprachbetrachtung | 90 Minuten 45 Minuten |
 |---|---|---|
 | Französisch: | Textverständnis, Schreiben, Sprachbetrachtung | 90 Minuten |
-| Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten<sup>[^5]</sup> |
+| Mathematik: | Arithmetik/Algebra und Geometrie | 90 Minuten |
 
 <sup>2</sup> Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen. Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet; Sekundarlehrer wirken dabei als Experten mit.
 
@@ -73,22 +79,22 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 ###### § 10 Prüfungsnote Schriftlich – Mündlich – Allgemein
 
-<sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.[^5]
+<sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 
 <sup>2</sup> Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
 
 <sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
 
-###### § 11 Erfahrungsnote Berechtigung
+###### § 11 Erfahrungsnote
 
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:[^2]
+<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
 
 - a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
 - b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
 - c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
 - d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
 
-<sup>2</sup> Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.[^6]
+<sup>2</sup> Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.
 
 <sup>3</sup>
 
@@ -100,13 +106,13 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 *Berechnung*
 
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.[^7]
+<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
 
 ###### § 12 Entscheid mit Erfahrungsnote
 
 <sup>1</sup> Die Aufnahmeprüfung gilt als bestanden, wenn das Notenmittel aus schriftlicher Prüfung und Erfahrung mindestens 4,12 beträgt. Wer das Mittel 3,87 nicht erreicht, wird abgewiesen. Wer einen Durchschnitt von mindestens 3,87, aber weniger als 4,12 erreicht, muss sich in allen Fächern einer mündlichen Prüfung unterziehen. Für die Aufnahme ist ein Durchschnitt von mindestens 4,12 (Mittel aus der Erfahrungsnote und dem Durchschnitt aller Prüfungsnoten) erforderlich.
 
-<sup>2</sup> Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie eine Doppelanmeldung eingereicht haben.[^4]
+<sup>2</sup> Schüler, welche die Aufnahmeprüfung ins Gymnasium nicht bestanden haben, aber die Aufnahmebedingungen der Handelsmittelschule erfüllen, werden in die Handelsmittelschule aufgenommen, sofern sie eine Doppelanmeldung eingereicht haben.
 
 ###### § 13 Entscheid ohne Erfahrungsnote
 
@@ -140,11 +146,11 @@ Die übrigen Mittelschüler haben sich den gleichen Bedingungen zu unterziehen w
 
 <sup>1</sup> Schüler, die in eine höhere Klasse oder nach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein Jahr vor dem Diplomabschluss erfolgen.
 
-<sup>2</sup> Schülern, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische Mittelschule verweigert werden. Der Präsident der Schulkommission[^2] entscheidet darüber auf Antrag der Schulleitung.
+<sup>2</sup> Schülern, die ihre bisherige Schule aus disziplinarischen Gründen verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische Mittelschule verweigert werden. Der Präsident der Schulkommission entscheidet darüber auf Antrag der Schulleitung.
 
 ###### § 18 Aufnahmebedingungen
 
-<sup>1</sup> Schüler aus eidgenössisch anerkannten Handelsmittelschulen werden mit dem gleichen Promotionsstand prüfungsfrei übernommen, sofern der Schulwechsel durch einen Wohnortswechsel der Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den zürcherischen Handelsmittelschulen entsprechen, werden angerechnet.[^8]
+<sup>1</sup> Schüler aus eidgenössisch anerkannten Handelsmittelschulen werden mit dem gleichen Promotionsstand prüfungsfrei übernommen, sofern der Schulwechsel durch einen Wohnortswechsel der Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den zürcherischen Handelsmittelschulen entsprechen, werden angerechnet.
 
 <sup>2</sup> Alle andern Schüler haben eine Prüfung nach Anordnung der Schulleitung abzulegen.
 
@@ -158,9 +164,9 @@ Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt grundsätzlich ei
 
 # D. Schulinterner Übertritt
 
-###### § 21 Prüfungsfreier Übertritt Gymnasium Wirtschaftlich-rechtliches Profil – / Handelsmittelschule
+###### § 21 Prüfungsfreier Übertritt Gymnasium Wirtschaftlich-rechtliches Profil/ Handelsmittelschule
 
-Am Ende der Probezeit kann ein prüfungsfreier Übertritt vom Gymnasium mit wirtschaftlich-rechtlichem Profil[^4] in die Handelsmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss § 16.
+Am Ende der Probezeit kann ein prüfungsfreier Übertritt vom Gymnasium mit wirtschaftlich-rechtlichem Profil in die Handelsmittelschule erfolgen. Voraussetzung ist die definitive Aufnahme gemäss § 16.
 
 # E. Besondere Bestimmungen
 
@@ -172,21 +178,17 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen, Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
-# F. . . .[^3]
+# F.
 
-###### § 24[^3]
+###### § 24
 
 # G. Schlussbestimmung
 
 ###### § 25 Gültigkeit
 
-Dieses Reglement tritt sofort in Kraft. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3. Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
+Dieses Reglement tritt sofort in Kraft[^4]. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3. Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
 
-[^1]: OS 61, 300. Vom Erziehungsrat erlassen.
-[^2]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). In Kraft seit 1. Mai 2008.
-[^3]: Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). In Kraft seit 1. Mai 2008.
-[^4]: Fassung gemäss ERB vom 29. Juni 1999. In Kraft seit 1. Januar 2000.
-[^5]: Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
-[^6]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 286; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
-[^7]: Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 306; ABl 2006, 1060). In Kraft seit 21. August 2006.
-[^8]: Fassung gemäss ERB vom 26. März 1996.
+[^1]: OS 65, 94; Begründung siehe ABl 2010, 118.
+[^2]: Inkrafttreten: 1. März 2010.
+[^3]: LS 413.21.
+[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 10. Januar 1995.
