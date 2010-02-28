@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/54133/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/54135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif aux obligations attachées à certaines fonctions
 de l'administration cantonale
 
 Etat au
-12 novembre 2008
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -31,8 +32,13 @@ arrête:
 
 Objet
 
-Article premier3) 1Le présent règlement détermine les exigences particulières
-liées à l'exercice de certaines fonctions.
+Article premier3) 1Le présent règlement détermine
+particulières liées à l'exercice de certaines fonctions.
+
+les
+
+exigences
+
 2
 
 Les fonctions concernées figurent dans le tableau annexé.
@@ -54,7 +60,9 @@ Prestation de
 serment
 a) principe
 
-Art. 3 1Les fonctionnaires exerçant des tâches de police qui peuvent porter
+1
+
+Art. 3 Les fonctionnaires exerçant des tâches de police qui peuvent porter
 atteinte à la liberté individuelle et qui sont armés pour leur service sont tenus
 de prêter serment.
 2
@@ -70,13 +78,16 @@ fonctionnaires intéressés avant leur entrée en fonction.
 La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
 remplir fidèlement et consciencieusement les devoirs de ma charge".
 
-FO 1996 No 97
+o
+
+FO 1996 N 97
 1)
 RSN 152.510
 2)
 FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
 3)
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1er janvier 2003
+er
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1 janvier 2003
 
 1
 
@@ -102,15 +113,17 @@ travail, les titulaires de fonctions publiques peuvent être tenus de se domicil
 Certificat médical
 a) exigence
 
-Art. 7 1L'exercice de certaines fonctions peut être subordonné à la
+Art. 7 L'exercice de certaines fonctions peut être subordonné à la
 présentation d'un certificat médical satisfaisant, avant ou pendant les rapports
 de service, notamment lorsqu'un bon état de santé est nécessaire ou lorsque
 existe un risque de contracter une affection d'ordre professionnel.
+
+1
+
 2
 
 L'examen médical s'effectue auprès d'un médecin autorisé à pratiquer dans le
 canton. L'avis du médecin cantonal peut être requis.
-
 3
 
 Le service du personnel règle la procédure à suivre par voie de directives.
@@ -135,8 +148,8 @@ présentent des risques particuliers dans le cadre où elles s'exercent.
 b) conditions
 
 Art. 10 1Pour pouvoir bénéficier du droit que leur confèrent les articles 40 et
-67 de la loi, les titulaires de fonctions publiques intéressés doivent avoir exercé
-une activité qualifiée de pénible durant les vingt dernières années qui
+67 de la loi, les titulaires de fonctions publiques intéressés doivent avoir
+exercé une activité qualifiée de pénible durant les vingt dernières années qui
 précèdent l'âge de 60 ans.
 2
 
@@ -152,7 +165,9 @@ d'autres tâches pour raisons médicales.
 c) supplément
 temporaire
 
-Art. 11 1Le supplément temporaire prévu à l'article 67, alinéa 1, de la loi
+1
+
+Art. 11 Le supplément temporaire prévu à l'article 67, alinéa 1, de la loi
 correspond au montant de la rente de vieillesse simple auquel l'intéressé
 pourrait prétendre s'il remplissait les conditions d'ouverture du droit à une telle
 rente.
@@ -173,10 +188,10 @@ en vigueur de celui-ci peuvent être mis, à choix, au bénéfice de l'ancien ou
 nouveau droit s'ils ont atteint à cette date l'âge de 60 ans révolus.
 2
 
-Lorsque des fonctions qualifiées de particulièrement pénibles par l'ancien droit
-ne sont plus reconnues comme telles par le présent règlement, leurs titulaires
-conservent les prérogatives de l'ancien droit s'ils ont atteint l'âge de 55 ans
-révolus lors de l'entrée en vigueur du nouveau droit.
+Lorsque des fonctions qualifiées de particulièrement pénibles par l'ancien
+droit ne sont plus reconnues comme telles par le présent règlement, leurs
+titulaires conservent les prérogatives de l'ancien droit s'ils ont atteint l'âge de
+55 ans révolus lors de l'entrée en vigueur du nouveau droit.
 3
 
 Les membres de la police cantonale qui ont exercé une activité considérée
@@ -185,7 +200,9 @@ d'autres tâches conservent les prérogatives de l'ancien droit s'ils ont attein
 l'âge de 45 ans révolus lors de l'entrée en vigueur du nouveau droit.
 Uniforme
 
-Art. 13 1Les titulaires de fonctions publiques tenus de porter un uniforme de
+1
+
+Art. 13 Les titulaires de fonctions publiques tenus de porter un uniforme de
 service le reçoivent gratuitement.
 2
 
@@ -283,8 +300,8 @@ Pharmacien cantonal
 
 4
 
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48) avec effet au 1er janvier 2003, A du 28 juin
-2004 (FO 2004 N° 50) et A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 28 juin 2004 (FO 2004 N° 50), A du 12 novembre 2008 (FO 2008 N° 52)
+et A du 22 février 2010 (FO 2010 N° 8)
 
 152.511.4
 Exigence
@@ -389,13 +406,12 @@ Chef du service
 Chef de la section des mesures
 administratives
 
-Service des affaires
-militaires
+Service des affaires militaires
 Chef du service
 Commandant d'arrond. et chef du
 service cantonal de la défense
-Adjoint au chef du service cantonal
-de la défense
+Adjoint au chef du service
+cantonal de la défense
 Chef du bureau des contrôles
 Teneur de contrôle
 Chef de section
@@ -492,13 +508,13 @@ Voyer-chef
 Chef d'équipe
 Cantonnier
 
-Service de la protection de
+Service de l'énergie et de
 l'environnement
 Chef du service
 Adjoint au chef du service
 
-Service de l'aménagement
-du territoire
+Service de l'aménagement du
+territoire
 Chef du service
 
 Service des mensurations
