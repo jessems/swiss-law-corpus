@@ -3,888 +3,451 @@ jurisdiction: "NW"
 number: "232.1"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/68699/de"
+version: "2010-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/232.1/versions/845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13410"
-format: "pdf"
+format: "lexwork"
 ---
 
-232.1 Gesetz über den Datenschutz (Kantonales Datenschutzgesetz, kDSG)
-vom 20. Februar 2008 1
+232.1
+
+Gesetz<br>über den Datenschutz
+
+(Kantonales Datenschutzgesetz, kDSG)
+
+vom 20.02.2008 (Stand 01.03.2010)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 37 des Bundesgesetzes vom 19. Juni 1992 über den
-Datenschutz (DSG) 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 37 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz (DSG)[^1],
+
 beschliesst:
-I.
 
-ZWECK, GELTUNGSBEREICH, BEGRIFFE
+# 1 Zweck, Geltungsbereich, Begriffe
 
-Art. 1
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt den Schutz der Persönlichkeit und der Grundrechte von Personen, über die Daten bearbeitet werden.
 
-Dieses Gesetz bezweckt den Schutz der Persönlichkeit und der Grundrechte von Personen, über die Daten bearbeitet
-werden.
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Dieses Gesetz gilt für die Bearbeitung von Daten natürlicher und juristischer Personen durch kantonale und kommunale Organe.
 
-1 Dieses Gesetz gilt für die Bearbeitung von Daten natürlicher und juristischer Personen durch kantonale und
-kommunale Organe.
-2 Es ist nicht anwendbar auf:
+<sup>2</sup> Es ist nicht anwendbar auf:
 
-1.
+- 1. das nicht hoheitliche Handeln von Organen bei der Teilnahme am wirtschaftlichen Wettbewerb;
+- 2. Geschäfte, über welche die Stimmberechtigten oder der Landrat beschliessen;
+- 3. hängige Zivilprozesse, Strafverfahren sowie staats- und verwaltungsrechtliche Verfahren mit Ausnahme erstinstanzlicher Verwaltungsverfahren;
+- 4. die öffentlichen Register des Privatrechtsverkehrs;
+- 5. verwaltungsinterne Akten wie Notizbücher und Agenden, die als persönliche Arbeitsmittel dienen.
 
-das nicht hoheitliche Handeln von Organen bei der Teilnahme am wirtschaftlichen Wettbewerb;
+<sup>3</sup> Für private Personen und Bundesorgane gelten die Vorschriften des DSG[^2].
 
-2.
+###### Art. 3 Begriffe
 
-Geschäfte, über welche die Stimmberechtigten oder der Landrat beschliessen;
+<sup>1</sup> Die folgenden Begriffe bedeuten:
 
-3.
+- 1. Personendaten (Daten): alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen;
+- 2. betroffene Personen: natürliche oder juristische Personen, über die Daten bearbeitet werden;
+- 3. besonders schützenswerte Daten: Daten über:
+  -  religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten oder Tätigkeiten;
+  -  Gesundheit, Intimsphäre oder Rassenzugehörigkeit;
+  -  Massnahmen der sozialen Hilfe;
+  -  administrative oder strafrechtliche Verfolgungen und Sanktionen;
+- 4. Persönlichkeitsprofil: eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person erlaubt;
+- 5. Bearbeiten: jeder Umgang mit Daten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Beschaffen, Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben, Archivieren oder Vernichten von Daten;
+- 6. Bekanntgeben: das Zugänglichmachen von Daten wie das Einsichtgewähren, Weitergeben oder Veröffentlichen;
+- 7. Datensammlung: jeder Bestand von Daten, der so aufgebaut ist, dass die Daten nach betroffenen Personen erschliessbar sind;
+- 8. Organe:
+  -  Behörden oder Verwaltungsstellen des Kantons, der Gemeinden und Gemeindeverbände sowie der kantonalen und kommunalen selbständigen öffentlichrechtlichen Körperschaften und Anstalten;
+  -  Personen, soweit sie mit öffentlichen Aufgaben von Behörden oder Verwaltungsstellen im Sinne von lit. a betraut sind;
+- 9. Inhaberin oder Inhaber der Datensammlung: Organe, die über den Zweck und den Inhalt der Datensammlung entscheiden;
+- 10. Gesetz im formellen Sinn:
+  -  Erlasse und Beschlüsse im Sinne von Art. 3 lit. j DSG[^3];
+  -  kantonale Gesetze, kommunale Reglemente sowie alle übrigen referendumspflichtigen kantonalen und kommunalen Erlasse.
 
-hängige Zivilprozesse, Strafverfahren sowie staats- und verwaltungsrechtliche Verfahren mit Ausnahme
-erstinstanzlicher Verwaltungsverfahren;
+# 2 Datenschutzbestimmungen
 
-4.
+###### Art. 4 Grundsätze
 
-die öffentlichen Register des Privatrechtsverkehrs;
+<sup>1</sup> Daten dürfen nur rechtmässig bearbeitet werden.
 
-5.
+<sup>2</sup> Ihre Bearbeitung hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
 
-verwaltungsinterne Akten wie Notizbücher und Agenden, die als persönliche Arbeitsmittel dienen.
-3 Für private Personen und Bundesorgane gelten die Vorschriften des DSG 2 .
+<sup>3</sup> Daten dürfen nur zu dem Zweck bearbeitet werden, der:
 
-Art. 3
+- 1. bei der Beschaffung angegeben wurde;
+- 2. aus den Umständen ersichtlich ist; oder
+- 3. gesetzlich vorgesehen ist.
 
-Begriffe
+<sup>4</sup> Die Beschaffung von Daten und insbesondere der Zweck ihrer Bearbeitung müssen für die betroffene Person erkennbar sein.
 
-Die folgenden Begriffe bedeuten:
-1.
+<sup>5</sup> Ist für die Datenbearbeitung die Einwilligung der betroffenen Person erforderlich, so ist diese Einwilligung erst gültig, wenn sie nach angemessener Information freiwillig erfolgt. Bei der Bearbeitung von besonders schützenswerten Daten oder Persönlichkeitsprofilen muss die Einwilligung zudem ausdrücklich erfolgen.
 
-Personendaten (Daten): alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen;
+###### Art. 5 Richtigkeit der Daten
 
-2.
+<sup>1</sup> Wer Daten bearbeitet, hat sich über deren Richtigkeit zu vergewissern.
 
-betroffene Personen: natürliche oder juristische Personen, über die Daten bearbeitet werden;
+<sup>2</sup> Jede betroffene Person kann verlangen, dass unrichtige Daten berichtigt werden.
 
-3.
+###### Art. 6 Bekanntgabe ins Ausland
 
-besonders schützenswerte Daten: Daten über:
-a)
+<sup>1</sup> Daten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Personen schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz gewährleistet.
 
-religiöse, weltanschauliche, politische oder gewerkschaftliche Ansichten oder Tätigkeiten;
+<sup>2</sup> Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, können Daten ins Ausland nur bekanntgegeben werden, wenn:
 
-b)
+- 1. hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
+- 2. die betroffene Person im Einzelfall zugestimmt hat;
+- 3. die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist;
+- 4. die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen;
+- 5. die betroffene Person die Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
 
-Gesundheit, Intimsphäre oder Rassenzugehörigkeit;
+<sup>3</sup> Die Aufsichtsstelle muss über die Garantien nach Abs. 2 Ziff. 1 informiert werden.
 
-c)
+###### Art. 7 Datensicherheit
 
-Massnahmen der sozialen Hilfe;
+<sup>1</sup> Daten müssen durch angemessene technische und organisatorische Massnahmen gegen unbefugte Bearbeitung geschützt werden.
 
-d)
+<sup>2</sup> Der Regierungsrat erlässt Vorschriften über die Mindestanforderungen an die Datensicherheit.
 
-administrative oder strafrechtliche Verfolgungen und Sanktionen;
+###### Art. 8 Informationspflicht bei der Beschaffung von besonders schützenswerten Daten und Persönlichkeitsprofilen
 
-4.
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Datensammlung ist verpflichtet, die betroffene Person über die Beschaffung von besonders schützenswerten Daten oder Persönlichkeitsprofilen zu informieren. Diese Informationspflicht gilt auch dann, wenn die Daten bei Dritten beschafft werden.
 
-Persönlichkeitsprofil: eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der
-Persönlichkeit einer natürlichen Person erlaubt;
+<sup>2</sup> Der betroffenen Person sind mindestens mitzuteilen:
 
-5.
+- 1. die Inhaberin oder der Inhaber der Datensammlung;
+- 2. der Zweck der Datenbearbeitung;
+- 3. die Kategorien der Datenempfängerinnen und Datenempfänger, wenn eine Datenbekanntgabe vorgesehen ist.
 
-Bearbeiten: jeder Umgang mit Daten, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das
-Beschaffen, Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben, Archivieren oder Vernichten von Daten;
+<sup>3</sup> Wenn Daten nicht bei der betroffenen Person beschafft werden, hat deren Information spätestens bei Beginn der Speicherung der Daten oder, wenn auf die Speicherung verzichtet wird, mit der ersten Bekanntgabe an Dritte zu erfolgen.
 
-6.
+<sup>4</sup> Die Informationspflicht der Inhaberin oder des Inhabers der Datensammlung entfällt, wenn die betroffene Person bereits informiert wurde oder, in Fällen nach Abs. 3, wenn:
 
-Bekanntgeben: das Zugänglichmachen von Daten wie das Einsichtgewähren, Weitergeben oder Veröffentlichen;
+- 1. die Speicherung oder die Bekanntgabe der Daten ausdrücklich durch ein Gesetz im formellen Sinn vorgesehen ist;
+- 2. die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
 
-7.
+###### Art. 9 Datenbearbeitung durch Dritte
 
-Datensammlung: jeder Bestand von Daten, der so aufgebaut ist, dass die Daten nach betroffenen Personen
-erschliessbar sind;
+<sup>1</sup> Die Datenbearbeitung kann durch Vereinbarung oder Gesetz Dritten übertragen werden, wenn:
 
-8.
+- 1. die Daten nur so bearbeitet werden, wie die Auftraggeberin oder der Auftraggeber selbst es tun dürfte;
+- 2. keine gesetzliche oder vertragliche Geheimhaltungspflicht es verbietet.
 
-Organe:
-a)
+<sup>2</sup> Die Auftraggeberin oder der Auftraggeber muss sich insbesondere vergewissern, dass der Dritte die Datensicherheit gewährleistet.
 
-Behörden oder Verwaltungsstellen:
+###### Art. 10 Verantwortliches Organ
 
-b)
+<sup>1</sup> Für den Datenschutz ist jenes Organ verantwortlich, das die Daten in Erfüllung seiner gesetzlichen Aufgaben bearbeitet oder bearbeiten lässt.
 
-–
+<sup>2</sup> Bearbeiten mehrere Organe Daten aus einer gemeinsamen Datensammlung, trägt in erster Linie die Inhaberin oder der Inhaber der Datensammlung die Verantwortung; jedes Organ bleibt für seinen Bereich verantwortlich.
 
-des Kantons;
+<sup>3</sup> Der Inhaberin oder dem Inhaber der Datensammlung ist die Durchführung von Kontrollen über die Einhaltung der Datenschutzbestimmungen bei den andern Organen zu gestatten.
 
-–
+###### Art. 11 Rechtsgrundlagen
 
-der Gemeinden und Gemeindeverbände;
+<sup>1</sup> Organe dürfen Daten bearbeiten, wenn dafür eine gesetzliche Grundlage besteht.
 
-–
+<sup>2</sup> Besonders schützenswerte Daten und Persönlichkeitsprofile dürfen sie nur bearbeiten, wenn ein Gesetz im formellen Sinn es ausdrücklich vorsieht oder wenn ausnahmsweise:
 
-der kantonalen und kommunalen selbständigen öffentlichrechtlichen Körperschaften und Anstalten;
+- 1. es für eine in einem Gesetz im formellen Sinn klar umschriebene Aufgabe unentbehrlich ist;
+- 2. der Regierungsrat es im Einzelfall bewilligt, weil die Rechte der betroffenen Person nicht gefährdet sind;
+- 3. die betroffene Person im Einzelfall eingewilligt oder ihre Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt hat.
 
-Personen, soweit sie mit öffentlichen Aufgaben von Behörden oder Verwaltungsstellen im Sinne von lit. a
-betraut sind;
+###### Art. 12 Datenbeschaffung
 
-9.
+<sup>1</sup> Bei systematischen Erhebungen, namentlich mit Fragebogen, geben die Organe den Zweck und die Rechtsgrundlage der Bearbeitung, die Kategorien der an der Datensammlung Beteiligten sowie der Datenempfängerinnen und Datenempfänger bekannt.
 
-Inhaberin oder Inhaber der Datensammlung: Organe, die über den Zweck und den Inhalt der Datensammlung
-entscheiden;
+###### Art. 13 Datenbekanntgabe 1. im Allgemeinen
 
-10.
+<sup>1</sup> Organe dürfen Daten bekannt geben, wenn dafür Rechtsgrundlagen im Sinne von Art. 11 bestehen oder wenn:
 
-Gesetz im formellen Sinn:
+- 1. die Daten für die Empfängerin oder den Empfänger im Einzelfall zur Erfüllung ihrer beziehungsweise seiner gesetzlichen Aufgabe unentbehrlich sind;
+- 2. die betroffene Person im Einzelfall eingewilligt hat;
+- 3. die betroffene Person ihre Daten allgemein zugänglich gemacht und eine Bekanntgabe nicht ausdrücklich untersagt hat; oder
+- 4. die Empfängerin oder der Empfänger glaubhaft macht, dass die betroffene Person die Einwilligung verweigert oder die Bekanntgabe sperrt, um die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren; der betroffenen Person ist vorher wenn möglich Gelegenheit zur Stellungnahme zu geben.
 
-II.
+<sup>2</sup> Besteht eine gesetzliche Ermächtigung oder Verpflichtung hierzu oder tut das datenempfangende Organ dar, es sei unter Vorbehalt von Geheimhaltungsvorschriften zur Bearbeitung der verlangten Daten berechtigt, dürfen Daten öffentlichen Organen auch durch ein Abrufverfahren zugänglich gemacht werden. Besonders schützenswerte Daten und Persönlichkeitsprofile dürfen durch ein Abrufverfahren nur zugänglich gemacht werden, wenn ein Gesetz im formellen Sinn es ausdrücklich vorsieht.
 
-a)
+<sup>3</sup> Organe lehnen die Bekanntgabe ab, schränken sie ein oder verbinden sie mit Auflagen, wenn es verlangt wird durch:
 
-Erlasse und Beschlüsse im Sinne von Art. 3 lit. j DSG 2 ;
+- 1. wesentliche öffentliche Interessen oder offensichtlich schutzwürdige Interessen der betroffenen Person; oder
+- 2. gesetzliche Geheimhaltungspflichten oder besondere Datenschutzvorschriften.
 
-b)
+###### Art. 14 2. durch die Einwohnerkontrolle
 
-kantonale Gesetze, kommunale Reglemente sowie alle übrigen referendumspflichtigen kantonalen und
-kommunalen Erlasse.
+<sup>1</sup> Die Einwohnerkontrolle kann auf Gesuch hin Dritten bekannt geben:
 
-DATENSCHUTZBESTIMMUNGEN
+- 1. Einzelauskünfte über Name, Vorname, Geschlecht und aktuelle Adresse (bei Wegzug Wegzugsdatum und ‑ort) voraussetzungslos; Gesuch und Auskunft können schriftlich oder mündlich erfolgen;
+- 2. Einzelauskünfte über Geburtsdatum, Zivilstand, Heimatort, Staatsangehörigkeit und Zuzugsort, soweit ein schutzwürdiges Interesse glaubhaft gemacht wird; Gesuch und Auskunft erfolgen schriftlich;
+- 3. Sammelauskünfte über Name, Vorname, Geschlecht, Geburtsdatum, aktuelle Adresse und die in einem bestimmten Zeitraum zugezogenen Personen, soweit:
+  -  ein Interesse glaubhaft gemacht wird;
+  -  die Daten für einen ideellen Zweck verwendet werden;
+  -  die nachfragende natürliche oder juristische Person Wohnsitz beziehungsweise Sitz im Kanton hat.
 
-Art. 4
+<sup>2</sup> Die Sammelauskünfte können nach einem oder mehreren der vorgenannten Merkmale sortiert bekanntgegeben werden. Gesuch und Auskunft erfolgen schriftlich. Die Gesuchstellerinnen und Gesuchsteller haben sich unterschriftlich zu verpflichten, die Daten ausschliesslich zum angegebenen Zweck zu verwenden und sie nicht weiterzugeben.
 
-Grundsätze
+<sup>3</sup> … \*
 
-1 Daten dürfen nur rechtmässig bearbeitet werden.
-2 Ihre Bearbeitung hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
-3 Daten dürfen nur zu dem Zweck bearbeitet werden, der:
+###### Art. 15 Sperrung der Bekanntgabe
 
-1.
+<sup>1</sup> Eine betroffene Person, die ein schutzwürdiges Interesse glaubhaft macht, kann von der Inhaberin oder dem Inhaber der Datensammlung verlangen, dass es die Bekanntgabe von bestimmten Daten sperrt.
 
-bei der Beschaffung angegeben wurde;
+<sup>2</sup> Das Organ verweigert die Sperrung oder hebt sie auf, wenn:
 
-2.
+- 1. eine Rechtspflicht zur Bekanntgabe besteht;
+- 2. die Erfüllung seiner Aufgabe sonst gefährdet wäre.
 
-aus den Umständen ersichtlich ist; oder
+###### Art. 16 Datenbearbeitung für nicht personenbezogene Zwecke
 
-3.
+<sup>1</sup> Organe dürfen Daten für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik bearbeiten, wenn:
 
-gesetzlich vorgesehen ist.
+- 1. die Daten anonymisiert werden, sobald es der Zweck der Bearbeitung erlaubt;
+- 2. die Empfängerin oder der Empfänger die Daten nur mit Zustimmung des Organs weitergibt;
+- 3. die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
 
-4 Die Beschaffung von Daten und insbesondere der Zweck ihrer Bearbeitung müssen für die betroffene Person
-erkennbar sein.
-5 Ist für die Datenbearbeitung die Einwilligung der betroffenen Person erforderlich, so ist diese Einwilligung erst gültig,
-wenn sie nach angemessener Information freiwillig erfolgt. Bei der Bearbeitung von besonders schützenswerten Daten
-oder Persönlichkeitsprofilen muss die Einwilligung zudem ausdrücklich erfolgen.
+<sup>2</sup> Die Anforderungen der folgenden Bestimmungen müssen nicht erfüllt sein:
 
-Art. 5
+- 1. Art. 4 Abs. 3 über den Zweck der Bearbeitung;
+- 2. Art. 11 Abs. 2 über die Rechtsgrundlagen für die Bearbeitung von besonders schützenswerten Daten und Persönlichkeitsprofilen;
+- 3. Art. 13 Abs. 1 über die Bekanntgabe von Daten.
 
-Richtigkeit der Daten
+###### Art. 17 Einsatz technischer Überwachungsgeräte
 
-1 Wer Daten bearbeitet, hat sich über deren Richtigkeit zu vergewissern.
-2 Jede betroffene Person kann verlangen, dass unrichtige Daten berichtigt werden.
+<sup>1</sup> Öffentlich zugängliche Orte dürfen zum Schutz von Personen und Sachen mit technischen Geräten wie insbesondere Bildaufzeichnungsgeräten überwacht werden, wenn:
 
-Art. 6
+- 1. die Überwachung in geeigneter Weise erkennbar gemacht wird;
+- 2. die gespeicherten Daten nach spätestens 30 Tagen gelöscht oder innerhalb dieser Frist mit einem Strafantrag beziehungsweise einer Strafanzeige der Polizei übergeben werden;
+- 3. die Aufsichtsstelle vorgängig über die Einführung der Überwachung informiert wurde.
 
-Bekanntgabe ins Ausland
+<sup>2</sup> Der Einsatz technischer Geräte kann von jener Instanz angeordnet werden, der das Benützungsrecht oder die Hoheit über den zu überwachenden Ort zusteht.
 
-1 Daten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die Persönlichkeit der betroffenen Personen
-schwerwiegend gefährdet würde, namentlich weil eine Gesetzgebung fehlt, die einen angemessenen Schutz
-gewährleistet.
-2 Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, können Daten ins Ausland nur
-bekanntgegeben werden, wenn:
+###### Art. 18 Datenarchivierung, Datenvernichtung
 
-1.
+<sup>1</sup> Werden Daten zur Erfüllung gesetzlicher Aufgaben oder zu Beweis- oder Sicherungszwecken nicht mehr benötigt, sind sie zu vernichten, sofern sie nicht gemäss den Bestimmungen der Archivgesetzgebung[^4] zu archivieren sind.
 
-hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
+# 3 Register der Datensammlungen
 
-2.
+###### Art. 19 Registerführung
 
-die betroffene Person im Einzelfall zugestimmt hat;
+<sup>1</sup> Der Kanton, die Gemeinden, die Gemeindeverbände sowie die kantonalen und kommunalen selbständigen öffentlichrechtlichen Körperschaften und Anstalten führen je ein öffentliches Register über die Datensammlungen ihrer Organe.
 
-3.
+<sup>2</sup> Die Aufsichtsstelle führt:
 
-die Bekanntgabe im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die
-Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist;
+- 1. das Register des Kantons;
+- 2. ein zentrales Register der übrigen registrierten Datensammlungen.
 
-4.
+<sup>3</sup> Sie kann den anderen Registerführungspflichtigen Weisungen erteilen. Änderungen im Register sind der Aufsichtsstelle zu melden.
 
-die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person
-zu schützen;
+###### Art. 20 Registerinhalt
 
-5.
+<sup>1</sup> Das Register enthält für jede Datensammlung Angaben über:
 
-die betroffene Person die Daten allgemein zugänglich gemacht und eine Bearbeitung nicht ausdrücklich untersagt
-hat.
-3 Die Aufsichtsstelle muss über die Garantien nach Abs. 2 Ziff. 1 informiert werden.
+- 1. die Inhaberin oder den Inhaber der Datensammlung;
+- 2. die Rechtsgrundlage;
+- 3. den Zweck, die Mittel und das Verfahren der Datenbearbeitung;
+- 4. die Art und die Herkunft der Daten;
+- 5. die regelmässigen Empfängerinnen und Empfänger der Daten;
+- 6. andere an der Datensammlung beteiligte Organe;
+- 7. den Aufenthaltsort von Kopien.
 
-Art. 7
+<sup>2</sup> Nicht in das Register aufzunehmen sind Datensammlungen, die:
 
-Datensicherheit
+- 1. nur kurzfristig geführt werden;
+- 2. rechtmässig veröffentlicht sind;
+- 3. Hilfsdatensammlungen darstellen.
 
-1 Daten müssen durch angemessene technische und organisatorische Massnahmen gegen unbefugte Bearbeitung
-geschützt werden.
-2 Der Regierungsrat erlässt Vorschriften über die Mindestanforderungen an die Datensicherheit.
+###### Art. 21 Einsichtsrecht
 
-Art. 8
+<sup>1</sup> Jede Person kann die Register einsehen.
 
-Informationspflicht bei der Beschaffung von besonders schützenswerten Daten und
-Persönlichkeitsprofilen
+# 4 Kontrollrechte
 
-1 Die Inhaberin oder der Inhaber einer Datensammlung ist verpflichtet, die betroffene Person über die Beschaffung von
-besonders schützenswerten Daten oder Persönlichkeitsprofilen zu informieren. Diese Informationspflicht gilt auch dann,
-wenn die Daten bei Dritten beschafft werden.
-2 Der betroffenen Person sind mindestens mitzuteilen:
+###### Art. 22 Auskunftsrecht
 
-1.
+<sup>1</sup> Jede Person kann von der Inhaberin oder vom Inhaber einer Datensammlung Auskunft darüber verlangen, ob Daten über sie bestehen oder bearbeitet werden.
 
-die Inhaberin oder der Inhaber der Datensammlung;
+<sup>2</sup> Die Inhaberin oder der Inhaber der Datensammlung muss der betroffenen Person mitteilen:
 
-2.
+- 1. alle über sie in der Datensammlung vorhandenen Daten einschliesslich der verfügbaren Angaben über die Herkunft der Daten;
+- 2. den Zweck und gegebenenfalls die Rechtsgrundlagen der Bearbeitung sowie die Kategorien der bearbeiteten Daten, der an der Sammlung Beteiligten sowie der Datenempfängerinnen und Datenempfänger.
 
-der Zweck der Datenbearbeitung;
+<sup>3</sup> Daten über die Gesundheit kann die Inhaberin oder der Inhaber der Datensammlung der betroffenen Person durch eine von ihr bezeichnete Ärztin oder einen von ihr bezeichneten Arzt mitteilen lassen.
 
-3.
+<sup>4</sup> Lässt die Inhaberin oder der Inhaber der Datensammlung Daten durch einen Dritten bearbeiten, bleibt sie beziehungsweise er auskunftspflichtig. Der Dritte ist auskunftspflichtig, wenn er die Inhaberin oder den Inhaber nicht bekannt gibt oder diese keinen Wohnsitz im Kanton haben.
 
-die Kategorien der Datenempfängerinnen und Datenempfänger, wenn eine Datenbekanntgabe vorgesehen ist.
+<sup>5</sup> Die Auskunft ist in der Regel schriftlich, in Form eines Ausdrucks oder einer Fotokopie zu erteilen.
 
-3 Wenn Daten nicht bei der betroffenen Person beschafft werden, hat deren Information spätestens bei Beginn der
-Speicherung der Daten oder, wenn auf die Speicherung verzichtet wird, mit der ersten Bekanntgabe an Dritte zu
-erfolgen.
-4 Die Informationspflicht der Inhaberin oder des Inhabers der Datensammlung entfällt, wenn die betroffene Person
-bereits informiert wurde oder, in Fällen nach Abs. 3, wenn:
+<sup>6</sup> Niemand kann im Voraus auf das Auskunftsrecht verzichten.
 
-1.
+###### Art. 23 Einschränkungen des Auskunftsrechts
 
-die Speicherung oder die Bekanntgabe der Daten ausdrücklich durch ein Gesetz im formellen Sinn vorgesehen ist;
+<sup>1</sup> Die Inhaberin oder der Inhaber der Datensammlung kann die Information nach Art. 8 oder die Auskunft nach Art. 22 verweigern, einschränken oder aufschieben, soweit:
 
-2.
+- 1. ein Gesetz im formellen Sinn dies vorsieht;
+- 2. es wegen überwiegender öffentlicher oder privater Interessen erforderlich ist;
+- 3. die Information oder die Auskunft den Zweck einer Strafuntersuchung oder eines andern Untersuchungsverfahrens in Frage stellt.
 
-die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
+###### Art. 24 Weitere Ansprüche
 
-Art. 9
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Inhaberin oder vom Inhaber der Datensammlung verlangen, dass sie beziehungsweise er:
 
-Datenbearbeitung durch Dritte
+- 1. die widerrechtliche Datenbearbeitung unterlässt;
+- 2. die Folgen einer widerrechtlichen Bearbeitung beseitigt;
+- 3. die Widerrechtlichkeit der Bearbeitung feststellt.
 
-1 Die Datenbearbeitung kann durch Vereinbarung oder Gesetz Dritten übertragen werden, wenn:
+<sup>2</sup> Kann weder die Richtigkeit noch die Unrichtigkeit von Daten bewiesen werden, so hat das Organ einen entsprechenden Vermerk anzubringen.
 
-1.
+<sup>3</sup> Die betroffene Person kann insbesondere verlangen, dass das Organ:
 
-die Daten nur so bearbeitet werden, wie die Auftraggeberin oder der Auftraggeber selbst es tun dürfte;
+- 1. Daten berichtigt, vernichtet oder die Bekanntgabe an Dritte sperrt;
+- 2. seinen Entscheid, namentlich die Berichtigung, Vernichtung, Sperre oder den Vermerk über die Bestreitung Dritten mitteilt.
 
-2.
+###### Art. 25 Ablehnung von Gesuchen
 
-keine gesetzliche oder vertragliche Geheimhaltungspflicht es verbietet.
+<sup>1</sup> Wird dem Gesuch um Auskunft oder um Erfüllung eines Anspruches im Sinne von Art. 24 nicht vollumfänglich entsprochen und verlangt es die betroffene Person, erlässt das Organ eine anfechtbare Verfügung.
 
-2 Die Auftraggeberin oder der Auftraggeber muss sich insbesondere vergewissern, dass der Dritte die Datensicherheit
-gewährleistet.
+<sup>2</sup> Diese ist zusätzlich der Aufsichtsstelle mitzuteilen.
 
-Art. 10
+# 5 Aufsicht
 
-Verantwortliches Organ
+###### Art. 26 Aufsichtsstelle
 
-1 Für den Datenschutz ist jenes Organ verantwortlich, das die Daten in Erfüllung seiner gesetzlichen Aufgaben
-bearbeitet oder bearbeiten lässt.
-2 Bearbeiten mehrere Organe Daten aus einer gemeinsamen Datensammlung, trägt in erster Linie die Inhaberin oder
-der Inhaber der Datensammlung die Verantwortung; jedes Organ bleibt für seinen Bereich verantwortlich.
-3 Der Inhaberin oder dem Inhaber der Datensammlung ist die Durchführung von Kontrollen über die Einhaltung der
-Datenschutzbestimmungen bei den andern Organen zu gestatten.
+<sup>1</sup> Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine Beauftragte oder einen Beauftragten für den Datenschutz als Aufsichtsstelle.
 
-Art. 11
+<sup>2</sup> Die Aufsichtsstelle erfüllt ihre Aufgaben unabhängig und ist der Staatskanzlei administrativ zugeordnet.
 
-Rechtsgrundlagen
+<sup>3</sup> Der Regierungsrat kann die Aufgaben der Aufsichtsstelle einer Stelle eines anderen Kantons übertragen oder mit anderen Kantonen eine gemeinsame Aufsichtsstelle einrichten.
 
-1 Organe dürfen Daten bearbeiten, wenn dafür eine gesetzliche Grundlage besteht.
-2 Besonders schützenswerte Daten und Persönlichkeitsprofile dürfen sie nur bearbeiten, wenn ein Gesetz im formellen
-Sinn es ausdrücklich vorsieht oder wenn ausnahmsweise:
+###### Art. 27 Aufgaben
 
-1.
+<sup>1</sup> Die Aufsichtsstelle ist das Kontrollorgan im Sinne von Art. 37 Abs. 2 DSG[^5] und:
 
-es für eine in einem Gesetz im formellen Sinn klar umschriebene Aufgabe unentbehrlich ist;
+- 1. überwacht die Einhaltung der Vorschriften über den Datenschutz durch die Organe, indem sie von Amtes wegen oder auf Anzeige hin Kontrollen durchführt;
+- 2. berät die Organe in Fragen des Datenschutzes;
+- 3. erteilt betroffenen Personen Auskunft über ihre Rechte;
+- 4. vermittelt zwischen den Organen und betroffenen Personen in allen Anständen über den Datenschutz;
+- 5. nimmt frühzeitig Stellung zu Erlassen und Projekten, die Aspekte des Datenschutzes berühren können, insbesondere im Sinne einer Vorabkontrolle bei der beabsichtigten Datenbearbeitung mit besonderen Risiken für die Rechte und Freiheiten der Personen;
+- 6. orientiert die Organe über wesentliche Anliegen des Datenschutzes;
+- 7. veröffentlicht Stellungnahmen;
+- 8. arbeitet mit Kontrollorganen anderer Kantone, des Bundes und des Auslandes zusammen;
+- 9. erstattet dem Regierungsrat jährlich Bericht, der öffentlich zugänglich gemacht wird.
 
-2.
+###### Art. 28 Arbeitsweise
 
-der Regierungsrat es im Einzelfall bewilligt, weil die Rechte der betroffenen Person nicht gefährdet sind;
+<sup>1</sup> Die Aufsichtsstelle kann ungeachtet allfälliger Geheimhaltungsbestimmungen bei den Organen Auskünfte über die Datenbearbeitung einholen, Einsicht in Datensammlungen, Unterlagen und Akten nehmen und sich die Datenbearbeitung vorführen lassen. Sie kann für einzelne Aufgaben externe Expertinnen und Experten beiziehen.
 
-3.
+<sup>2</sup> Sie untersteht denselben Geheimhaltungsbestimmungen wie das die Daten bearbeitende Organ, dies auch nach der Beendigung der Berufsausübung.
 
-die betroffene Person im Einzelfall eingewilligt oder ihre Daten allgemein zugänglich gemacht und eine Bearbeitung
-nicht ausdrücklich untersagt hat.
+<sup>3</sup> Die Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen.
 
-Art. 12
+###### Art. 29 Massnahmen 1. Empfehlung
 
-Datenbeschaffung
+<sup>1</sup> Ergeben die Abklärungen der Aufsichtstelle, dass Datenschutzvorschriften verletzt werden, empfiehlt sie der Inhaberin oder dem Inhaber der Datensammlung, die Bearbeitung zu ändern oder zu unterlassen.
 
-Bei systematischen Erhebungen, namentlich mit Fragebogen, geben die Organe den Zweck und die Rechtsgrundlage
-der Bearbeitung, die Kategorien der an der Datensammlung Beteiligten sowie der Datenempfängerinnen und
-Datenempfänger bekannt.
-Art. 13
+<sup>2</sup> Sie orientiert über ihre Empfehlungen:
 
-Datenbekanntgabe
-1. im Allgemeinen
+- 1. bei Behörden oder Verwaltungsstellen:
+  -  des Kantons die zuständige Direktion oder die Staatskanzlei;
+  -  der Gemeinden den administrativen Rat;
+  -  der Gemeindeverbände den Vorstand;
+  -  der kantonalen und kommunalen selbständigen öffentlichrechtlichen Körperschaften und Anstalten die Geschäftsleitung;
+- 2. bei Personen, soweit sie mit öffentlichen Aufgaben betraut sind, die zu orientierende Instanz gemäss Ziff. 1.
 
-1 Organe dürfen Daten bekannt geben, wenn dafür Rechtsgrundlagen im Sinne von Art. 11 bestehen oder wenn:
+###### Art. 30 2. Verfügung
 
-1.
+<sup>1</sup> Wird eine Empfehlung nicht befolgt oder abgelehnt, so kann die Aufsichtsstelle die Angelegenheit der orientierten Instanz zum Entscheid vorlegen.
 
-die Daten für die Empfängerin oder den Empfänger im Einzelfall zur Erfüllung ihrer beziehungsweise seiner
-gesetzlichen Aufgabe unentbehrlich sind;
+<sup>2</sup> Der Entscheid wird der betroffenen Person und der Aufsichtsstelle in Form einer Verfügung mitgeteilt.
 
-2.
+# 6 Rechtsschutz, Gebühren
 
-die betroffene Person im Einzelfall eingewilligt hat;
+###### Art. 31 Beschwerde
 
-3.
+<sup>1</sup> Verfügungen gestützt auf Art. 25 und Art. 30 in Verbindung mit Art. 29 Abs. 2 Ziff. 1 lit. a–c können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
 
-die betroffene Person ihre Daten allgemein zugänglich gemacht und eine Bekanntgabe nicht ausdrücklich untersagt
-hat; oder
+<sup>2</sup> Die übrigen Verfügungen sowie die Beschwerdeentscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 
-4.
+###### Art. 32 Beschwerdebefugnis
 
-die Empfängerin oder der Empfänger glaubhaft macht, dass die betroffene Person die Einwilligung verweigert oder
-die Bekanntgabe sperrt, um die Durchsetzung von Rechtsansprüchen oder die Wahrnehmung anderer
-schutzwürdiger Interessen zu verwehren; der betroffenen Person ist vorher wenn möglich Gelegenheit zur
-Stellungnahme zu geben.
+<sup>1</sup> Die Aufsichtsstelle kann die Rechtsmittel des kantonalen Rechts ergreifen.
 
-2 Besteht eine gesetzliche Ermächtigung oder Verpflichtung hierzu oder tut das datenempfangende Organ dar, es sei
-unter Vorbehalt von Geheimhaltungsvorschriften zur Bearbeitung der verlangten Daten berechtigt, dürfen Daten
-öffentlichen Organen auch durch ein Abrufverfahren zugänglich gemacht werden. Besonders schützenswerte Daten und
-Persönlichkeitsprofile dürfen durch ein Abrufverfahren nur zugänglich gemacht werden, wenn ein Gesetz im formellen
-Sinn es ausdrücklich vorsieht.
-3 Organe lehnen die Bekanntgabe ab, schränken sie ein oder verbinden sie mit Auflagen, wenn es verlangt wird durch:
+###### Art. 33 Gebühren
 
-1.
+<sup>1</sup> Die Organe und die Aufsichtsstelle erheben für Gesuche von Personen, die von den ihnen nach diesem Gesetz zustehenden Kontrollrechten Gebrauch machen, keine Gebühren.
 
-wesentliche öffentliche Interessen oder offensichtlich schutzwürdige Interessen der betroffenen Person; oder
+<sup>2</sup> Von gesuchstellenden Personen kann eine Gebühr von höchstens Fr. 1'000.– verlangt werden bei:
 
-2.
+- 1. Gesuchen, die einen grossen Aufwand erfordern;
+- 2. wiederholt oder rechtsmissbräuchlich erhobenen Gesuchen.
 
-gesetzliche Geheimhaltungspflichten oder besondere Datenschutzvorschriften.
+<sup>3</sup> Die Gebührenpflicht nach der Gebührengesetzgebung[^6] für die Bekanntgabe von Daten an Dritte bleibt vorbehalten, sofern sie nicht ausschliesslich ideellen Zwecken dient.
 
-Art. 14
+# 7 Straf-, Übergangs- und Schlussbestimmungen
 
-2. durch die Einwohnerkontrolle
+###### Art. 34 Strafbestimmung
 
-1 Die Einwohnerkontrolle kann auf Gesuch hin Dritten bekannt geben:
+<sup>1</sup> Mit Busse bis Fr. 100'000.– wird bestraft:
 
-1.
+- 1. wer Sammelauskünfte im Sinne von Art. 14 Abs. 1 Ziff. 3 nicht für ideelle Zwecke verwendet oder sie an Dritte weitergibt;
+- 2. wer für nicht personenbezogene Zwecke überlassene Daten nach Art. 16 zweckwidrig verwendet oder sie an Dritte weitergibt.
 
-Einzelauskünfte über Name, Vorname, Geschlecht und aktuelle Adresse (bei Wegzug Wegzugsdatum und –ort)
-voraussetzungslos; Gesuch und Auskunft können schriftlich oder mündlich erfolgen;
+###### Art. 35 Übergangsbestimmung
 
-2.
+<sup>1</sup> Die Register der Datensammlungen sind binnen eines Jahres nach dem Inkrafttreten dieses Gesetzes zu erstellen.
 
-Einzelauskünfte über Geburtsdatum, Zivilstand, Heimatort, Staatsangehörigkeit und Zuzugsort, soweit ein
-schutzwürdiges Interesse glaubhaft gemacht wird; Gesuch und Auskunft erfolgen schriftlich;
+<sup>2</sup> Die Datensammlungen sind binnen zweier Jahre nach dem Inkrafttreten dieses Gesetzes dem neuen Recht anzupassen. Der Regierungsrat kann diese Frist aus wichtigen Gründen für einzelne Datensammlungen erstrecken.
 
-3.
+###### Art. 36 Änderung bisherigen Rechts 1. Niederlassungsgesetz
 
-Sammelauskünfte über Name, Vorname, Geschlecht, Geburtsdatum, aktuelle Adresse und die in einem
-bestimmten Zeitraum zugezogenen Personen, soweit:
-a)
+<sup>1</sup> Das Gesetz vom 27. April 1980 über die Niederlassung der Schweizer[^7] wird wie folgt geändert: …
 
-ein Interesse glaubhaft gemacht wird;
+###### Art. 37 2. Personalgesetz
 
-b)
+<sup>1</sup> Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)[^8] wird wie folgt geändert: …
 
-die Daten für einen ideellen Zweck verwendet werden;
+###### Art. 38 3. Verordnung über das Staatsarchiv
 
-c)
+<sup>1</sup> Die Verordnung vom 12. Juni 1975 über das Staatsarchiv[^9] wird wie folgt geändert: …
 
-die nachfragende natürliche oder juristische Person Wohnsitz beziehungsweise Sitz im Kanton hat.
+###### Art. 39 4. Polizeigesetz
 
-2 Die Sammelauskünfte können nach einem oder mehreren der vorgenannten Merkmale sortiert bekanntgegeben
-werden. Gesuch und Auskunft erfolgen schriftlich. Die Gesuchstellerinnen und Gesuchsteller haben sich unterschriftlich
-zu verpflichten, die Daten ausschliesslich zum angegebenen Zweck zu verwenden und sie nicht weiterzugeben.
-3 Die Einwohnerkontrolle für ausländische Personen ist das zuständige kantonale Amt.
+<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^10] wird wie folgt geändert: …
 
-Art. 15
+###### Art. 40 Vollzug
 
-Sperrung der Bekanntgabe
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-1 Eine betroffene Person, die ein schutzwürdiges Interesse glaubhaft macht, kann von der Inhaberin oder dem Inhaber
-der Datensammlung verlangen, dass es die Bekanntgabe von bestimmten Daten sperrt.
-2 Das Organ verweigert die Sperrung oder hebt sie auf, wenn:
+###### Art. 41 Inkrafttreten
 
-1.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-eine Rechtspflicht zur Bekanntgabe besteht;
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^11] fest.
 
-2.
+A 2008, 347, 978
 
-die Erfüllung seiner Aufgabe sonst gefährdet wäre.
+# Änderungstabelle - Nach Beschluss
 
-Art. 16
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.02.2008 | 01.06.2008 | Erlass | Erstfassung | A 2008, 347, 978 |
+| 16.09.2009 | 01.03.2010 | Art. 14 Abs. 3 | aufgehoben | A 2009, 1669, A 2010, 71 |
 
-Datenbearbeitung für nicht personenbezogene Zwecke
+# Änderungstabelle - Nach Artikel
 
-1 Organe dürfen Daten für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik
-bearbeiten, wenn:
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.02.2008 | 01.06.2008 | Erstfassung | A 2008, 347, 978 |
+| Art. 14 Abs. 3 | 16.09.2009 | 01.03.2010 | aufgehoben | A 2009, 1669, A 2010, 71 |
 
-1.
-
-die Daten anonymisiert werden, sobald es der Zweck der Bearbeitung erlaubt;
-
-2.
-
-die Empfängerin oder der Empfänger die Daten nur mit Zustimmung des Organs weitergibt;
-
-3.
-
-die Ergebnisse so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
-2 Die Anforderungen der folgenden Bestimmungen müssen nicht erfüllt sein:
-
-1.
-
-Art. 4 Abs. 3 über den Zweck der Bearbeitung;
-
-2.
-
-Art. 11 Abs. 2 über die Rechtsgrundlagen für die Bearbeitung von besonders schützenswerten Daten und
-Persönlichkeitsprofilen;
-
-3.
-
-Art. 13 Abs. 1 über die Bekanntgabe von Daten.
-
-Art. 17
-
-Einsatz technischer Überwachungsgeräte
-
-1 Öffentlich zugängliche Orte dürfen zum Schutz von Personen und Sachen mit technischen Geräten wie insbesondere
-Bildaufzeichnungsgeräten überwacht werden, wenn:
-
-1.
-
-die Überwachung in geeigneter Weise erkennbar gemacht wird;
-
-2.
-
-die gespeicherten Daten nach spätestens 30 Tagen gelöscht oder innerhalb dieser Frist mit einem Strafantrag
-beziehungsweise einer Strafanzeige der Polizei übergeben werden;
-
-3.
-
-die Aufsichtsstelle vorgängig über die Einführung der Überwachung informiert wurde.
-
-2 Der Einsatz technischer Geräte kann von jener Instanz angeordnet werden, der das Benützungsrecht oder die Hoheit
-über den zu überwachenden Ort zusteht.
-
-Art. 18
-
-Datenarchivierung, Datenvernichtung
-
-Werden Daten zur Erfüllung gesetzlicher Aufgaben oder zu Beweis- oder Sicherungszwecken nicht mehr benötigt, sind
-sie zu vernichten, sofern sie nicht gemäss den Bestimmungen der Archivgesetzgebung 3 zu archivieren sind.
-III.
-
-REGISTER DER DATENSAMMLUNGEN
-
-Art. 19
-
-Registerführung
-
-1 Der Kanton, die Gemeinden, die Gemeindeverbände sowie die kantonalen und kommunalen selbständigen
-öffentlichrechtlichen Körperschaften und Anstalten führen je ein öffentliches Register über die Datensammlungen ihrer
-Organe.
-2 Die Aufsichtsstelle führt:
-
-1.
-
-das Register des Kantons;
-
-2.
-
-ein zentrales Register der übrigen registrierten Datensammlungen.
-
-3 Sie kann den anderen Registerführungspflichtigen Weisungen erteilen. Änderungen im Register sind der
-Aufsichtsstelle zu melden.
-
-Art. 20
-
-Registerinhalt
-
-1 Das Register enthält für jede Datensammlung Angaben über:
-
-1.
-
-die Inhaberin oder den Inhaber der Datensammlung;
-
-2.
-
-die Rechtsgrundlage;
-
-3.
-
-den Zweck, die Mittel und das Verfahren der Datenbearbeitung;
-
-4.
-
-die Art und die Herkunft der Daten;
-
-5.
-
-die regelmässigen Empfängerinnen und Empfänger der Daten;
-
-6.
-
-andere an der Datensammlung beteiligte Organe;
-
-7.
-
-den Aufenthaltsort von Kopien.
-2 Nicht in das Register aufzunehmen sind Datensammlungen, die:
-
-1.
-
-nur kurzfristig geführt werden;
-
-2.
-
-rechtmässig veröffentlicht sind;
-
-3.
-
-Hilfsdatensammlungen darstellen.
-
-Art. 21
-
-Einsichtsrecht
-
-Jede Person kann die Register einsehen.
-IV.
-
-KONTROLLRECHTE
-
-Art. 22
-
-Auskunftsrecht
-
-1 Jede Person kann von der Inhaberin oder vom Inhaber einer Datensammlung Auskunft darüber verlangen, ob Daten
-über sie bestehen oder bearbeitet werden.
-2 Die Inhaberin oder der Inhaber der Datensammlung muss der betroffenen Person mitteilen:
-
-1.
-
-alle über sie in der Datensammlung vorhandenen Daten einschliesslich der verfügbaren Angaben über die Herkunft
-der Daten;
-
-2.
-
-den Zweck und gegebenenfalls die Rechtsgrundlagen der Bearbeitung sowie die Kategorien der bearbeiteten
-Daten, der an der Sammlung Beteiligten sowie der Datenempfängerinnen und Datenempfänger.
-
-3 Daten über die Gesundheit kann die Inhaberin oder der Inhaber der Datensammlung der betroffenen Person durch
-eine von ihr bezeichnete Ärztin oder einen von ihr bezeichneten Arzt mitteilen lassen.
-4 Lässt die Inhaberin oder der Inhaber der Datensammlung Daten durch einen Dritten bearbeiten, bleibt sie
-beziehungsweise er auskunftspflichtig. Der Dritte ist auskunftspflichtig, wenn er die Inhaberin oder den Inhaber nicht
-bekannt gibt oder diese keinen Wohnsitz im Kanton haben.
-5 Die Auskunft ist in der Regel schriftlich, in Form eines Ausdrucks oder einer Fotokopie zu erteilen.
-6 Niemand kann im Voraus auf das Auskunftsrecht verzichten.
-
-Art. 23
-
-Einschränkungen des Auskunftsrechts
-
-Die Inhaberin oder der Inhaber der Datensammlung kann die Information nach Art. 8 oder die Auskunft nach Art. 22
-verweigern, einschränken oder aufschieben, soweit:
-1.
-
-ein Gesetz im formellen Sinn dies vorsieht;
-
-2.
-
-es wegen überwiegender öffentlicher oder privater Interessen erforderlich ist;
-
-3.
-
-die Information oder die Auskunft den Zweck einer Strafuntersuchung oder eines andern Untersuchungsverfahrens
-in Frage stellt.
-
-Art. 24
-
-Weitere Ansprüche
-
-1 Wer ein schutzwürdiges Interesse hat, kann von der Inhaberin oder vom Inhaber der Datensammlung verlangen,
-dass sie beziehungsweise er:
-
-1.
-
-die widerrechtliche Datenbearbeitung unterlässt;
-
-2.
-
-die Folgen einer widerrechtlichen Bearbeitung beseitigt;
-
-3.
-
-die Widerrechtlichkeit der Bearbeitung feststellt.
-
-2 Kann weder die Richtigkeit noch die Unrichtigkeit von Daten bewiesen werden, so hat das Organ einen
-entsprechenden Vermerk anzubringen.
-3 Die betroffene Person kann insbesondere verlangen, dass das Organ:
-
-1.
-
-Daten berichtigt, vernichtet oder die Bekanntgabe an Dritte sperrt;
-
-2.
-
-seinen Entscheid, namentlich die Berichtigung, Vernichtung, Sperre oder den Vermerk über die Bestreitung Dritten
-
-mitteilt.
-Art. 25
-
-Ablehnung von Gesuchen
-
-1 Wird dem Gesuch um Auskunft oder um Erfüllung eines Anspruches im Sinne von Art. 24 nicht vollumfänglich
-entsprochen und verlangt es die betroffene Person, erlässt das Organ eine anfechtbare Verfügung.
-2 Diese ist zusätzlich der Aufsichtsstelle mitzuteilen.
-
-V.
-
-AUFSICHT
-
-Art. 26
-
-Aufsichtsstelle
-
-1 Der Regierungsrat wählt auf die verfassungsmässige Amtsdauer eine Beauftragte oder einen Beauftragten für den
-Datenschutz als Aufsichtsstelle.
-2 Die Aufsichtsstelle erfüllt ihre Aufgaben unabhängig und ist der Staatskanzlei administrativ zugeordnet.
-3 Der Regierungsrat kann die Aufgaben der Aufsichtsstelle einer Stelle eines anderen Kantons übertragen oder mit
-anderen Kantonen eine gemeinsame Aufsichtsstelle einrichten.
-
-Art. 27
-
-Aufgaben
-
-Die Aufsichtsstelle ist das Kontrollorgan im Sinne von Art. 37 Abs. 2 DSG 2 und:
-1.
-
-überwacht die Einhaltung der Vorschriften über den Datenschutz durch die Organe, indem sie von Amtes wegen
-oder auf Anzeige hin Kontrollen durchführt;
-
-2.
-
-berät die Organe in Fragen des Datenschutzes;
-
-3.
-
-erteilt betroffenen Personen Auskunft über ihre Rechte;
-
-4.
-
-vermittelt zwischen den Organen und betroffenen Personen in allen Anständen über den Datenschutz;
-
-5.
-
-nimmt frühzeitig Stellung zu Erlassen und Projekten, die Aspekte des Datenschutzes berühren können,
-insbesondere im Sinne einer Vorabkontrolle bei der beabsichtigten Datenbearbeitung mit besonderen Risiken für
-die Rechte und Freiheiten der Personen;
-
-6.
-
-orientiert die Organe über wesentliche Anliegen des Datenschutzes;
-
-7.
-
-veröffentlicht Stellungnahmen;
-
-8.
-
-arbeitet mit Kontrollorganen anderer Kantone, des Bundes und des Auslandes zusammen;
-
-9.
-
-erstattet dem Regierungsrat jährlich Bericht, der öffentlich zugänglich gemacht wird.
-
-Art. 28
-
-Arbeitsweise
-
-1 Die Aufsichtsstelle kann ungeachtet allfälliger Geheimhaltungsbestimmungen bei den Organen Auskünfte über die
-Datenbearbeitung einholen, Einsicht in Datensammlungen, Unterlagen und Akten nehmen und sich die
-Datenbearbeitung vorführen lassen. Sie kann für einzelne Aufgaben externe Expertinnen und Experten beiziehen.
-2 Sie untersteht denselben Geheimhaltungsbestimmungen wie das die Daten bearbeitende Organ, dies auch nach der
-Beendigung der Berufsausübung.
-3 Die Organe sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen.
-
-Art. 29
-
-Massnahmen
-1. Empfehlung
-
-1 Ergeben die Abklärungen der Aufsichtstelle, dass Datenschutzvorschriften verletzt werden, empfiehlt sie der
-Inhaberin oder dem Inhaber der Datensammlung, die Bearbeitung zu ändern oder zu unterlassen.
-2 Sie orientiert über ihre Empfehlungen:
-
-1.
-
-bei Behörden oder Verwaltungsstellen:
-a)
-
-des Kantons die zuständige Direktion oder die Staatskanzlei;
-
-b)
-
-der Gemeinden den administrativen Rat;
-
-2.
-
-c)
-
-der Gemeindeverbände den Vorstand;
-
-d)
-
-der kantonalen und kommunalen selbständigen öffentlichrechtlichen Körperschaften und Anstalten die
-Geschäftsleitung;
-
-bei Personen, soweit sie mit öffentlichen Aufgaben betraut sind, die zu orientierende Instanz gemäss Ziff. 1.
-
-Art. 30
-
-2. Verfügung
-
-1 Wird eine Empfehlung nicht befolgt oder abgelehnt, so kann die Aufsichtsstelle die Angelegenheit der orientierten
-Instanz zum Entscheid vorlegen.
-2 Der Entscheid wird der betroffenen Person und der Aufsichtsstelle in Form einer Verfügung mitgeteilt.
-
-VI.
-
-RECHTSSCHUTZ, GEBÜHREN
-
-Art. 31
-
-Beschwerde
-
-1 Verfügungen gestützt auf Art. 25 und Art. 30 in Verbindung mit Art. 29 Abs. 2 Ziff. 1 lit. a – c können binnen 20 Tagen
-nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
-2 Die übrigen Verfügungen sowie die Beschwerdeentscheide des Regierungsrates können binnen 20 Tagen nach
-erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
-
-Art. 32
-
-Beschwerdebefugnis
-
-Die Aufsichtsstelle kann die Rechtsmittel des kantonalen Rechts ergreifen.
-Art. 33
-
-Gebühren
-
-1 Die Organe und die Aufsichtsstelle erheben für Gesuche von Personen, die von den ihnen nach diesem Gesetz
-zustehenden Kontrollrechten Gebrauch machen, keine Gebühren.
-2 Von gesuchstellenden Personen kann eine Gebühr von höchstens Fr. 1'000.- verlangt werden bei:
-
-1.
-
-Gesuchen, die einen grossen Aufwand erfordern;
-
-2.
-
-wiederholt oder rechtsmissbräuchlich erhobenen Gesuchen.
-3 Die Gebührenpflicht nach der Gebührengesetzgebung 4 für die Bekanntgabe von Daten an Dritte bleibt vorbehalten,
-
-sofern sie nicht ausschliesslich ideellen Zwecken dient.
-VII.
-
-STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-Art. 34
-
-Strafbestimmung
-
-Mit Busse bis Fr. 100'000.- wird bestraft:
-1.
-
-wer Sammelauskünfte im Sinne von Art. 14 Abs. 1 Ziff. 3 nicht für ideelle Zwecke verwendet oder sie an Dritte
-weitergibt;
-
-2.
-
-wer für nicht personenbezogene Zwecke überlassene Daten nach Art. 16 zweckwidrig verwendet oder sie an Dritte
-weitergibt.
-
-Art. 35
-
-Übergangsbestimmung
-
-1 Die Register der Datensammlungen sind binnen eines Jahres nach dem Inkrafttreten dieses Gesetzes zu erstellen.
-2 Die Datensammlungen sind binnen zweier Jahre nach dem Inkrafttreten dieses Gesetzes dem neuen Recht
-anzupassen. Der Regierungsrat kann diese Frist aus wichtigen Gründen für einzelne Datensammlungen erstrecken.
-
-Art. 36
-
-Änderung bisherigen Rechts
-1. Niederlassungsgesetz
-
-Das Gesetz vom 27. April 1980 über die Niederlassung der Schweizer 5 wird wie folgt geändert: ...
-Art. 37
-
-2.
-
-Personalgesetz
-
-Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz) 6 wird wie folgt geändert:
-...
-
-Art. 38
-
-3.
-
-Verordnung über das Staatsarchiv
-
-Die Verordnung vom 12. Juni 1975 über das Staatsarchiv 3 wird wie folgt geändert: ...
-Art. 39
-
-4.
-
-Polizeigesetz
-
-Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz) 8 wird wie folgt geändert: ...
-Art. 40
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 41
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-
-Endnoten
-1
-
-A 2008, 347, 978; Datum des Inkrafttretens: 1. Juni 2008
-
-2
-
-SR 235.1
-
-3
-
-NG 323.1
-
-4
-
-NG 265.5
-
-5
-
-NG 122.1
-
-6
-
-NG 165.1
-
-7
-
-NG 323.1
-
-8
-
-NG 911.1
+[^1]: SR 235.1
+[^2]: SR 235.1
+[^3]: SR 235.1
+[^4]: NG 323.1
+[^5]: SR 235.1
+[^6]: NG 265.5
+[^7]: NG 122.1
+[^8]: NG 165.1
+[^9]: NG 323.1
+[^10]: NG 911.1
+[^11]: Datum des Inkrafttretens: 1. Juni 2008
