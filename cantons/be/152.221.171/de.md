@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126987/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/127002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -87,7 +87,7 @@ Verwaltungsführung (NEF); [Fassung vom 27. 4. 2005]
 
 o
 
-führt die Anlaufstelle Bürokratiebremse; [Fassung vom 27. 4. 2005]
+... [Aufgehoben am 16. 12. 2009]
 
 p
 
@@ -120,7 +120,7 @@ Personalamt (PA),
 
 d
 
-Amt für Informatik und Organisation (KAIO), [Fassung vom 27. 4. 2005]
+Amt für Informatik und Organisation (KAIO). [Fassung vom 27. 4. 2005]
 
 e
 
@@ -141,7 +141,7 @@ Steuerveranlagung,
 
 b
 
-Kassenwesen.
+Steuerinkasso. [Fassung vom 16. 12. 2009]
 
 Art. 3
 Unternehmen und Institutionen
@@ -162,7 +162,7 @@ Kommissionen
 Kommissionen zugeordnet:
 a
 
-die paritätische Personalkommission,
+die Bewertungskommission, [Fassung vom 16. 12. 2009]
 
 b
 
@@ -467,8 +467,9 @@ und stellt Antrag auf Wahl deren Mitglieder;
 m betreut die Fälle des erbenlosen Nachlasses;
 n
 
-kann in Absprache mit den Gemeinden Dienstleistungen wie den Bezug von Gemeindeabgaben
-erbringen; [Fassung vom 27. 4. 2005]
+ist zuständig für die Koordination der Gemeinden im Bereich der Steuern und kann in Absprache
+mit den Gemeinden Dienstleistungen wie die Bewirtschaftung von Steuer- und Abgaberegistern
+sowie den Bezug von Gemeindeabgaben erbringen; [Fassung vom 16. 12. 2009]
 
 o
 
@@ -514,7 +515,8 @@ Weisungen;
 f
 
 erarbeitet und realisiert direktionsübergreifende Massnahmen zur Aus- und Weiterbildung des
-Personals und koordiniert die Lehrlingsausbildung in der Kantonsverwaltung;
+Personals und koordiniert die Lernendenausbildung [Fassung vom 16. 12. 2009] in der
+Kantonsverwaltung;
 
 g
 
@@ -533,7 +535,7 @@ macht die in seinem Verantwortungsbereich liegenden Rückerstattungsansprüche g
 
 k
 
-führt und überwacht den Personal- und Stellenetat des Kantons;
+überwacht [Fassung vom 16. 12. 2009] den Personal- und Stellenetat des Kantons;
 
 l
 
@@ -552,7 +554,8 @@ stellt die Verbindungen des Kantons zur Bernischen Pensionskasse sicher;
 
 p
 
-bereitet die Geschäfte der Personalkommission vor und vollzieht deren Beschlüsse;
+bereitet die Geschäfte der Bewertungskommission [Fassung vom 16. 12. 2009] vor und vollzieht
+deren Beschlüsse;
 
 q
 
@@ -635,8 +638,13 @@ Aufgabenbereich; [Die Buchstaben m bis o entsprechen den bisherigen Buchstaben l
 o
 
 besorgt in seinem Geschäftskreis die Planung, den Vollzug und das Berichtswesen bezüglich
-Aufgaben und Mittel sowie das Risikomanagement. [Die Buchstaben m bis o entsprechen den
+Aufgaben und Mittel sowie das Risikomanagement; [Die Buchstaben m bis o entsprechen den
 bisherigen Buchstaben l bis n]
+
+p
+
+ist verantwortlich für die Grundversorgung der Finanzdirektion in den Bereichen der Informatik
+und der Telekommunikation. [Eingefügt am 16. 12. 2009]
 
 Art. 12
 ... [Aufgehoben am 20. 10. 2004]
@@ -672,11 +680,11 @@ Organigramm
 
 Anhang II
 18.10.1995 V
+
 BAG 95–84, in Kraft am 1. 1. 1996
 Änderungen
 29.10.1997 V
 BAG 97–98, in Kraft am 1. 1. 1998
-
 1.11.2000 V
 BAG 00–116, in Kraft am 1. 1. 2001
 2.7.2003 V
@@ -691,3 +699,5 @@ BAG 05–35, in Kraft am 1. 7. 2005
 über die Harmonisierung amtlicher Register, BAG 08–40 (Art. 36), in Kraft am 1. 6. 2008
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+16.12.2009 V
+BAG 10–8, in Kraft am 1. 3. 2010

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126987/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/127002/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -88,7 +88,7 @@ l’ensemble du canton; [Teneur du 27. 4. 2005]
 
 o
 
-gère l’antenne «Frein à la bureaucratie»; [Teneur du 27. 4. 2005]
+... [Abrogée le 16. 12. 2009]
 
 p
 
@@ -142,7 +142,7 @@ taxation fiscale,
 
 b
 
-gestion des caisses.
+encaissement des impôts. [Teneur du 16. 12. 2009]
 
 Art. 3
 Entreprises et institutions
@@ -163,7 +163,7 @@ Commissions
 Direction des finances:
 a
 
-la commission paritaire du personnel,
+la commission d’évaluation, [Teneur du 16. 12. 2009]
 
 b
 
@@ -470,8 +470,9 @@ commissions;
 m traite les cas de succession en déshérence;
 n
 
-peut, en accord avec les communes, offrir des services tels que la perception de taxes
-communales; [Teneur du 27. 4. 2005]
+est compétente pour la coordination des communes dans le domaine fiscal et peut, d’entente
+avec les communes, offrir des services tels que la gestion des registres des impôts et des taxes
+ainsi que la perception de taxes communales; [Teneur du 16. 12. 2009]
 
 o
 
@@ -517,7 +518,8 @@ nécessaires;
 f
 
 élabore et réalise des mesures interdirectionnelles de formation et de perfectionnement du
-personnel et coordonne la formation des apprentis dans l'administration cantonale;
+personnel et coordonne la formation des personnes en apprentissage [Teneur du 16. 12. 2009]
+dans l'administration cantonale;
 
 g
 
@@ -537,7 +539,7 @@ de recours;
 
 k
 
-gère et surveille l'état des effectifs du canton et celui des emplois à pourvoir;
+surveille l'état des effectifs du canton et celui des emplois à pourvoir; [Teneur du 16. 12. 2009]
 
 l
 
@@ -556,7 +558,8 @@ assure la liaison entre le canton et la Caisse de pension bernoise;
 
 p
 
-prépare les affaires de la commission du personnel et en exécute les décisions;
+prépare les affaires de la commission d'évaluation [Teneur du 16. 12. 2009] et en exécute les
+décisions;
 
 q
 
@@ -639,10 +642,15 @@ n
 est compétent pour le service juridique et la préparation de la législation dans son domaine
 d’attribution; [Anciennes lettres l à n]
 
-0
+o
 
 s’occupe, dans son domaine d’activité, de la planification des tâches et des ressources, de leur
-exécution et des rapports y relatifs, ainsi que de la gestion des risques. [Anciennes lettres l à n]
+exécution et des rapports y relatifs, ainsi que de la gestion des risques; [Anciennes lettres l à n]
+
+p
+
+est responsable de la fourniture des prestations de base de la Direction des finances dans les
+domaines de l’informatique et de la télécommunication. [Introduite le 16. 12. 2009]
 
 Art. 12
 ... [Abrogé le 20. 10. 2004]
@@ -679,7 +687,6 @@ organigramme
 Appendice
 18.10.1995 O
 ROB 95–84; en vigueur dès le 1. 1. 1996
-
 Modifications
 29.10.1997 O
 ROB 97–98; en vigueur dès le 1. 1. 1998
@@ -701,3 +708,5 @@ ROB 08–40 (art. 36); O sur l'harmonisation des registres officiels (OReg); en 
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+16.12.2009 O
+ROB 10–8; en vigueur dès le 1. 3. 2010
