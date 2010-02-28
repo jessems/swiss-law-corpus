@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/77415/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/77417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
 
 125.12
 Gesetz über die Gerichtsorganisation
-Vom 13. März 1977 (Stand 1. Januar 2010)
+Vom 13. März 1977 (Stand 1. März 2010)
 
 Der Kantonsrat von Solothurn
 1
@@ -806,7 +806,8 @@ Die Verwaltungsgerichtsbeschwerde ist nicht zulässig gegen Verfügungen und Ent
 über Gerichte.
 4
 Sie ist überdies nicht zulässig gegen Erlasse und gegen Verfügungen und
-Entscheide über die Genehmigung von Erlassen und – insbesondere zwischen Gemeinden geschlossenen - Verträgen sowie über Bürgerrechtsangelegenheiten.
+Entscheide über die Genehmigung von Erlassen und – insbesondere zwi6
+schen Gemeinden geschlossenen – Verträgen. )
 1
 
 ________________
@@ -820,6 +821,8 @@ ________________
 )
 5
 )
+6
+)
 2
 
 bis
@@ -829,6 +832,7 @@ bis
 GS 93, 1060 (BGS 113.111).
 GS 92, 325 (BGS 131.1).
 § 50 Fassung vom 29. Oktober 2008.
+§ 50 Absatz 4 Fassung vom 4. November 2009.
 
 11
 
@@ -1715,7 +1719,7 @@ Verwaltungsgerichtes, Versicherungsrichter und Ersatzrichter des Versicherungsge
 zer Bürgerrecht. )
 2
 Wahlerfordernis für den Staatsanwalt ist das Anwaltspatent eines
-schweizerischen Kantons und das Schweizerbürgerrecht. In Ausnahmefällen genügt eine an einer schweizerischen Hochschule abgeschlossene juri6
+schweizerischen Kantons und das Schweizer Bürgerrecht. In Ausnahmefällen genügt eine an einer schweizerischen Hochschule abgeschlossene juri6
 stische oder andere fachbezogene Ausbildung. )
 3
 7
@@ -2195,7 +2199,7 @@ ________________
 
 § 107 Fassung vom 23. Juni 2004.
 § 108 Absatz 1 Fassung vom 5. November 2003.
-aufgehoben am 5. November 2003.
+§ 108 Absatz 2 Teilsatz aufgehoben am 5. November 2003.
 § 108 Absatz 3 Fassung vom 23. Juni 2004.
 § 109 Absatz 1 Fassung vom 23. Juni 2004.
 § 110 Fassung vom 23. Juni 2004.
@@ -2420,4 +2424,5 @@ gilt § 122;
 - 31. Januar 2007 am 1. Juni 2007;
 - 5. Dezember 2007 am 1. April 2008;
 - 29. Oktober 2008 am 1. Januar 2009;
-- 4. März 2009 am 1. Januar 2010.
+- 4. März 2009 am 1. Januar 2010;
+- 4. November 2009 am 1. März 2010.
