@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301"
 title: "Règlement d'exécution de la loi concernant le traitement des déchets solides"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55657/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/55658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10487"
 format: "pdf"
 ---
@@ -16,13 +16,14 @@ juillet
 
 Règlement d'exécution
 de la loi concernant le traitement
-des déchets solides
+des déchets solides (RLTD)1)
 
 Etat au
-24 mai 2006
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le traitement des déchets solides, du 11 octobre 19781);
+vu la loi concernant le traitement des déchets solides, du 11 octobre 19782);
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
@@ -42,7 +43,7 @@ ou appareils servant au traitement des eaux.
 
 Déchets polluants
 
-Art. 22) 1Les déchets qui présentent un risque pour la santé publique ou
+Art. 23) 1Les déchets qui présentent un risque pour la santé publique ou
 l'environnement ne peuvent être traités, sans autorisation préalable du service
 cantonal de la protection de l’environnement (ci-après: le service). Ce dernier
 peut autoriser, avant l'élimination par des moyens appropriés, des dépôts
@@ -54,13 +55,13 @@ Les producteurs de tels déchets sont tenus d'en indiquer leur composition.
 Recyclage et
 récupération
 
-Art. 33) 1Le recyclage des déchets consiste à les remettre dans le circuit
+Art. 34) 1Le recyclage des déchets consiste à les remettre dans le circuit
 économique sous une nouvelle forme, après transformation.
 2
 
 Peuvent notamment être recyclés: le papier, le verre, les matières plastiques,
 les textiles, les métaux ainsi que d'autres déchets, sous réserve de l'accord du
-service des ponts et chaussées.
+service de l'énergie et de l'environnement.
 3
 
 Le mode et les moyens de recyclage doivent satisfaire aux exigences de la
@@ -69,18 +70,21 @@ protection de l'environnement et être agréés par le service.
 
 La récupération consiste à réutiliser des objets sans transformation.
 
-RLN VII 785
 1)
-RSN 805.30
+
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+RLN VII 785
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 805.30
 3)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
 805.301
-Mode d'élimination Art. 44)
+Mode d'élimination Art. 45)
 
 1
 
@@ -108,13 +112,18 @@ d) d'autres systèmes
 2
 
 Dans tous les cas, l'élimination se fera conformément aux directives publiées
-par l'Office fédéral de la protection de l'environnement (OFPE) et aux décisions
-du Département de la gestion du territoire (ci-après: le département).
-
+par l'Office fédéral de la protection de l'environnement (OFPE) et aux
+décisions du Département de la gestion du territoire (ci-après: le
+département).
 Décharges
 I. conditions
 
-Art. 55) 1Seules les décharges aménagées
+6)
+
+1
+
+Art. 5
+Seules les décharges aménagées
 exceptionnel, au sens de l'article 5 de la loi.
 
 sont
@@ -166,9 +175,8 @@ l'environnement sont remplies.
 La requête, ainsi qu'un rapport sur l'organisation et le mode d'exploitation
 projetés sont joints à la demande du permis de construire exigé par la loi sur
 les constructions (LC).
-
-4)
 5)
+6)
 
 2
 
@@ -193,8 +201,8 @@ soumise à l'autorisation du département qui en fixe les conditions.
 2
 
 Si celles-ci ne sont pas observées ou si l'exploitant n'exécute pas, dans le
-délai qui lui est imparti, les travaux ou modifications demandés, le département
-peut retirer l'autorisation d'exploiter sans indemnité.
+délai qui lui est imparti, les travaux ou modifications demandés, le
+département peut retirer l'autorisation d'exploiter sans indemnité.
 Accès
 
 Art. 9 Les accès aux installations de traitement des déchets doivent garantir
@@ -204,7 +212,7 @@ aménagements incombent aux propriétaires des installations.
 
 Taxes
 
-Art. 106) Les taxes prévues à l'article 22 de la loi sont fixées selon les critères
+Art. 107) Les taxes prévues à l'article 22 de la loi sont fixées selon les critères
 suivants:
 1. Pour les personnes physiques:
 a) par habitant;
@@ -236,28 +244,34 @@ prévue à l'article 11 de la loi.
 
 Le département est compétent pour engager les poursuites pénales.
 
-Exécution
+7)
 
-Art. 13 Le département est chargé d'assurer l'exécution du présent
-règlement.
-6)
+Teneur selon A du 28 juin 2000 (FO 2000 N° 50) et A du 1
+86)
 
-Teneur selon A du 28 juin 2000 (FO 2000 N° 50) et A du 1er novembre 2004 (FO 2004 N° 86)
+er
+
+novembre 2004 (FO 2004 N°
 
 3
 
 805.301
+Exécution
+
+Art. 13 Le département est chargé d'assurer l'exécution du présent
+règlement.
+
 Entrée en vigueur
 
 Art. 14 Le présent règlement entre immédiatement en vigueur. Il sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Disposition transitoire à la modification du 26 juin 20017)
+Disposition transitoire à la modification du 26 juin 20018)
 Les communes ayant déjà introduit une taxe et dont la période de taxation ne
 correspond pas à l'année civile ont jusqu'à la prochaine échéance en 2001
 pour s'adapter au système de taxation fixé à l'article dix.
 
-7)
+8)
 
 4
 
