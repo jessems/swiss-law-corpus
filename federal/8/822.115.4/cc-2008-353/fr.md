@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordonnance du DFE du 29 mai 2008 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 29 mai 2008 (Etat le 1er mai 2009)
+du 29 mai 2008 (Etat le 1er mars 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
-travailleurs (OLT 5)1,
+travailleurs1,
 arrête:
 Art. 1
 
@@ -155,7 +155,7 @@ Au maximum 2 dimanches par mois. 2
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 avril 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1613).
 
 Dérogations à l’interdiction du travail de nuit et du dimanche
@@ -242,7 +242,7 @@ par an, dont 25 nuits jusqu’à 1 heure (heure de fin de la
 plage de travail) et 25 nuits à partir de 3 heures (heure de
 début de la plage de travail).
 
-Introduit par le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
+Introduit par le ch. I de l’O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1613).
 
 3
@@ -309,7 +309,7 @@ une semaine de travail de jour.
 
 4
 
-Introduit par le ch. I de l'O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
+Introduit par le ch. I de l’O du DFE du 9 avril 2009, en vigueur depuis le 1er mai 2009
 (RO 2009 1613).
 
 Dérogations à l’interdiction du travail de nuit et du dimanche
@@ -393,7 +393,20 @@ aide-soignant/aide-soignante;
 
 d.
 
-assistant médical qualifié/assistante médicale qualifiée.
+assistant médical qualifié/assistante médicale qualifiée;
+
+e.5 assistant en médecine vétérinaire CFC/assistante en médecine vétérinaire
+CFC.
+5
+
+Introduite par le ch. I de l’O du DFE du 27 janv. 2010, en vigueur depuis le 1er mars 2010
+(RO 2010 533).
+
+5
+
+822.115.4
+
+Protection des travailleurs
 
 2 Les personnes en formation sont autorisées à travailler la nuit dans les limites
 
@@ -402,11 +415,6 @@ Dès 17 ans révolus
 
 Au maximum 2 nuits dans la même semaine; au maximum
 10 nuits dans l’année.
-5
-
-822.115.4
-
-Protection des travailleurs
 
 3 Les personnes en formation sont autorisées à travailler le dimanche et les jours
 
@@ -445,14 +453,14 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale5 est abrogée.
+L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale6 est abrogée.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 juin 2008.
 
-5
+6
 
 6
 

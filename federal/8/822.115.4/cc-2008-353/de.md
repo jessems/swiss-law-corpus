@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Verordnung des EVD vom 29. Mai 2008 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Verordnung des EVD
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 29. Mai 2008 (Stand am 1. Mai 2009)
+vom 29. Mai 2008 (Stand am 1. März 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
-28. September 20071 (ArGV 5),
+28. September 20071,
 verordnet:
 Art. 1
 
@@ -385,8 +385,9 @@ Pflegeassistent/Pflegeassistentin;
 
 d.
 
-gelernter medizinischer Praxisassistent/gelernte medizinische Praxisassistentin.
+gelernter medizinischer Praxisassistent/gelernte medizinische Praxisassistentin;
 
+e.5 tiermedizinischer Praxisassistent/tiermedizinische Praxisassistentin EFZ.
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -411,6 +412,18 @@ Gleisbauer/Gleisbauerin EFZ
 1 Die Bestimmungen gelten für folgenden Beruf:
 
 Gleisbauer/Gleisbauerin EFZ (Berufsfeld Verkehrswegbau).
+
+5
+
+Eingefügt durch Ziff. I der V des EVD vom 27. Jan. 2010, in Kraft seit 1. März 2010
+(AS 2010 533).
+
+5
+
+822.115.4
+
+Arbeitnehmerschutz
+
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -419,26 +432,22 @@ vollendeten
 
 Höchstens sechs Nächte pro Woche; höchstens 15 Nächte innert
 zwei Monaten; höchstens 40 Nächte pro Jahr.
-Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
-
-5
-
-822.115.4
 
 ab dem
 vollendeten
 17. Altersjahr
 
-Art. 10
-
-Arbeitnehmerschutz
-
 Höchstens sechs Nächte pro Woche; höchstens 15 Nächte innert
 zwei Monaten; höchstens 60 Nächte pro Jahr.
+
+Art. 10
+
+Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
+
 Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 4. Dezember 20075 über die Ausnahmen vom Verbot
+Die Verordnung des EVD vom 4. Dezember 20076 über die Ausnahmen vom Verbot
 von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 Art. 11
 
@@ -446,7 +455,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Juni 2008 in Kraft.
 
-5
+6
 
 6
 
