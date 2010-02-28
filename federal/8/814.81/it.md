@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20090201-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,22 +19,22 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° febbraio 2009)
+del 18 maggio 2005 (Stato 1° marzo 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
-capoverso 2, 45 capoversi 2 e 5 e 46 capoverso 1 della legge del 15 dicembre 20001
+visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
+44 capoverso 2, 45 capoversi 2 e 5 e 46 capoverso 1 della legge del 15 dicembre 20001
 sui prodotti chimici (LPChim);
-visti gli articoli 29, 30a, 30b, 30c capoverso 3, 30d, 32abis, 38 capoverso 3, 39
-capoversi 1 e 1bis, 41 capoverso 3, 44 capoversi 2 e 3, 46 capoversi 2 e 3, 48
-capoverso 2 e 63 capoverso 2 della legge del 7 ottobre 19832 sulla protezione
+visti gli articoli 29, 30a, 30b, 30c capoverso 3, 30d, 32abis, 38 capoverso 3,
+39 capoversi 1 e 1bis, 41 capoverso 3, 44 capoversi 2 e 3, 46 capoversi 2 e 3,
+48 capoverso 2 e 63 capoverso 2 della legge del 7 ottobre 19832 sulla protezione
 dell’ambiente (LPAmb);
 visti gli articoli 9 capoverso 2 lettera c, 27 capoverso 2 e 48 capoverso 2 della legge
 del 24 gennaio 19913 sulla protezione delle acque;
 visti gli articoli 9 e 14 capoverso 2 della legge del 9 ottobre 19924 sulle derrate
 alimentari;
-in esecuzione della legge federale del 6 ottobre 19955 sugli ostacoli tecnici al
-commercio,
+in esecuzione della legge federale del 6 ottobre 19955 sugli ostacoli tecnici
+al commercio,
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -816,7 +816,8 @@ DDT e composti simili
 f.
 
 Acidi grassi triclorofenossici e loro derivati
-– acido 2,4,5-triclorofenossiacetico (n. CAS 93-76-5), i suoi sali e i composti 2,4,5 fenossiacetilici;
+– acido 2,4,5-triclorofenossiacetico (n. CAS 93-76-5), i suoi sali e i
+composti 2,4,5 fenossiacetilici;
 – acido 2-(2,4,5 triclorofenossi)propionico (n. CAS 93-72-1), i suoi sali e i
 composti 2-(2,4,5-triclorofenossi)propionici.
 
@@ -1613,7 +1614,8 @@ di zolfo;
 
 b.
 
-non si impiega più esafluoruro di zolfo di quello necessario per lo scopo perseguito;
+non si impiega più esafluoruro di zolfo di quello necessario per lo scopo
+perseguito;
 
 c.
 
@@ -2584,14 +2586,17 @@ prodotti cosmetici si applica l’ordinanza del 23 novembre 200547 sulle derrate
 44
 45
 
+–
+–
+
 46
 47
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 GU L 262 del 27/9/1976, p. 201, modificata da ultimo dalle direttive:
-– 2003/36/CE (GU L 156 del 25/6/2003, p. 26)
-– 2005/90/CE (GU L 33 del 4/2/2006, p. 28).
+2003/36/CE (GU L 156 del 25/6/2003, p. 26)
+2005/90/CE (GU L 33 del 4/2/2006, p. 28).
 GU L 200 del 30/7/1999, pag. 1, modificata da ultimo dalla direttiva 2001/60/CE
 (GU L 226 del 22/8/2001, pag. 5).
 RS 817.02
@@ -2755,8 +2760,8 @@ Definizione
 È considerato colorante blu il colorante azoico con i seguenti componenti:
 a.
 
-disodio-(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-naftolato
-)(1-(5-cloro-2-ossidofenilazo)-2-naftolato)cromato(1-)
+disodio-(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-naftolato)(
+1-(5-cloro-2-ossidofenilazo)-2-naftolato)cromato(1-)
 (formula bruta C39H23ClCrN7O12S.2Na; n. CAS 118685-33-9); e
 
 b.
@@ -3393,8 +3398,8 @@ a.
 composti organici alogenati liquidi quali diclorometano (n. CAS 75-09-2),
 tricloroetilene (n. CAS 79-01-6), tetracloroetilene (n. CAS 127-18-4);
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O del
-13 feb. 2008 (RU 2008 561) e dal n. 2 dell’all. all' O del 14 gen. 2009, in vigore dal
-1° feb. 2009 (RU 2009 401).
+13 feb. 2008 (RU 2008 561), dal n. 2 dell’all. all' O del 14 gen. 2009 (RU 2009 401) e dal
+n. I dell'O dell'UFAM del 19 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5429).
 
 814.81
 
@@ -3482,11 +3487,11 @@ g.
 
 sbiancanti a base di ossigeno;
 
-GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della
-Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici
-dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati
-gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure
-consultati al sito internet www.cheminfo.ch.
+GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009
+della Commissione, del 25 giu. 2009 (GU L 164 del 26/6/2009, pag. 3). I testi degli atti
+giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o
+visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna,
+oppure consultati al sito internet www.cheminfo.ch.
 International Union of Pure and Applied Chemistry.
 
 53
@@ -3698,12 +3703,25 @@ attivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/200
 Nome (Nomenclatura
 IUPAC)
 
-N. EINECS o
-N. ELINCS
+N. CE
 
 N. CAS
 
+Alcoli, Guerbet,
+Nessuno (polimero) 147993-59-7
+C16-20, etossilati,
+etere n-butilico
+(7-8 EO)
+
 Limitazioni
+
+Può essere utilizzato per le
+seguenti applicazioni
+industriali fino al
+27 giugno 2019:
+– lavaggio di bottiglie
+– cleaning-in-place (CIP)
+– pulizia dei metalli
 
 5 L’UFAM adegua le disposizioni di cui al capoverso 4 alle modifiche del regola-
 
@@ -4519,9 +4537,9 @@ a partire da una quota superiore al 50 % di escrementi di suini rispetto
 alla sostanza secca 600 g/t TS
 
 **
-2
 
-Per il compost e il digestato si applicano in via suppletiva le seguenti esigenze
+2 Per il compost e il digestato si applicano in via suppletiva le seguenti esigenze
+
 relative ai corpi estranei inerti:
 a.
 
@@ -4728,7 +4746,8 @@ Principi
 
 a.
 
-dei nutrienti presenti nel suolo e del fabbisogno di nutrienti delle piante (raccomandazioni sui fertilizzanti);
+dei nutrienti presenti nel suolo e del fabbisogno di nutrienti delle piante
+(raccomandazioni sui fertilizzanti);
 
 b.
 
@@ -4823,7 +4842,8 @@ nelle praterie a carice e nelle paludi per le quali non si applicano le disposiz
 
 c.
 
-nelle siepi e nei boschetti campestri nonché in una striscia di tre metri di larghezza lungo gli stessi;
+nelle siepi e nei boschetti campestri nonché in una striscia di tre metri di
+larghezza lungo gli stessi;
 
 d.
 
@@ -4948,7 +4968,8 @@ Composti organici alogenati adsorbibili
 2000
 500 (valore indicativo)
 
-non vengano aggiunti prodotti fitosanitari o prodotti che influiscono sui processi biologici del suolo; e
+non vengano aggiunti prodotti fitosanitari o prodotti che influiscono sui
+processi biologici del suolo; e
 75
 
 814.81
@@ -5221,7 +5242,7 @@ Disposizioni transitorie
 1 Le pitture e le lacche al piombo come pure gli oggetti trattati con tali prodotti
 
 possono essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006.
-2 e 3 ...
+2e3…
 
 81
 
@@ -5396,8 +5417,9 @@ Disposizioni transitorie
 all’importazione di:
 a.
 
-apparecchi frigoriferi, scaldacqua e boiler con materie plastiche espanse contenenti clorofluorocarburi parzialmente alogenati (allegato 1.4) se sono stati
-fabbricati prima del 1° gennaio 2000;
+apparecchi frigoriferi, scaldacqua e boiler con materie plastiche espanse
+contenenti clorofluorocarburi parzialmente alogenati (allegato 1.4) se sono
+stati fabbricati prima del 1° gennaio 2000;
 
 b.
 
