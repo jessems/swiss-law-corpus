@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)"
 short: "LDI"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20081205-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.1
 
 (Loi sur les documents d’identité, LDI)
-du 22 juin 2001 (Etat le 1er octobre 2002)
+du 22 juin 2001 (Etat le 1er mars 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 38, al. 1, de la Constitution1,
@@ -45,10 +45,7 @@ Contenu du document d’identité
 
 1 Chaque document d’identité doit comporter les données suivantes:
 
-a.
-
-nom;
-
+a.5 nom d’état civil;
 b.
 
 prénoms;
@@ -69,6 +66,28 @@ f.
 
 nationalité;
 
+RO 2002 3061
+1
+RS 101
+2
+FF 2000 4391
+3
+RS 0.191.01
+4
+RS 0.191.02
+5
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+1
+
+143.1
+
+Droit de cité. Etablissement. Séjour
+
 g.
 
 taille;
@@ -80,22 +99,6 @@ signature;
 i.
 
 photographie;
-
-RO 2002 3061
-1
-RS 101
-2
-FF 2000 4391
-3
-RS 0.191.01
-4
-RS 0.191.02
-
-1
-
-143.1
-
-Droit de cité. Etablissement. Séjour
 
 j.
 
@@ -113,62 +116,163 @@ m. numéro et type du document.
 2 Les mentions visées aux let. a à d, f et k à m figurent également sur le document
 
 sous une forme qui permet une lecture automatisée.
+2bis Le document d’identité peut être muni d’une puce. La puce peut contenir la
+
+photographie et les empreintes digitales du titulaire. Les autres données prévues aux
+al. 1, 3, 4 et 5, peuvent également être enregistrées dans la puce.6
+2ter Le Conseil fédéral définit les types de documents d’identité munis d’une puce et
+
+les données qui doivent y être enregistrées. 7
+2quater Ces documents peuvent en outre contenir une identité électronique utilisable à
+
+des fins d’authentification, de signature et de cryptage. 8
 3 La validité du document peut être restreinte.
 4 Sur demande du requérant, le document d’identité peut en outre comporter le nom
 
-d’alliance, le nom reçu dans un ordre religieux ou le nom d’artiste, et la mention de
-signes particuliers tels que handicaps, prothèses ou implants.
+d’alliance, le nom reçu dans un ordre religieux, le nom d’artiste ou le nom de partenariat, et la mention de signes particuliers tels que handicaps, prothèses ou implants.9
 5 Les documents d’identité des mineurs peuvent, sur demande, comporter le nom de
 
 leurs représentants légaux.
+
+6
+
+7
+
+8
+
+9
+
+2
+
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+Documents d’identité des ressortissants suisses - LF
+
+Art. 2a10
+
+143.1
+
+Sécurité et lecture de la puce
+
+1 La puce doit être protégée contre les falsifications et la lecture non autorisée. Le
+
+Conseil fédéral fixe les exigences techniques.
+2 Le Conseil fédéral est autorisé à conclure des traités avec d’autres Etats concernant
+
+la lecture des empreintes digitales enregistrées dans la puce, pour autant que les
+Etats concernés disposent d’une protection des données analogue à celle appliquée
+par la Suisse.
+3 Il peut autoriser les compagnies de transport, les exploitants d’aéroports et d’autres
+services adéquats qui doivent vérifier l’identité de personnes à lire les empreintes
+digitales enregistrées dans la puce.
+
 Art. 3
 
 Durée de validité
 
-La durée de validité des documents d’identité est limitée. Elle est fixée par le Conseil fédéral.
+La durée de validité des documents d’identité est limitée. Elle est fixée par le
+Conseil fédéral.
 
 Section 2
-Etablissement, retrait et perte des documents d’identité
+Etablissement, production, retrait et perte des documents d’identité11
 Art. 4
 
 Autorité d’établissement
 
-1 En Suisse, les documents d’identité sont établis par les services désignés par les
+1 Les documents d’identité sont établis en Suisse par les services désignés par les
 
-cantons. Le Conseil fédéral peut désigner d’autres services.
+cantons. Le Conseil fédéral peut désigner d’autres services. Si un canton dispose de
+plusieurs autorités habilitées à établir des documents d’identité, il désigne un service
+responsable. 12
 2 A l’étranger, les documents d’identité sont établis par les services désignés par le
 
 Conseil fédéral.
 3 Le Conseil fédéral règle les compétences à raison du lieu et de la matière.
 
-Art. 5
+10
+
+11
+
+12
+
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+3
+
+143.1
+
+Droit de cité. Etablissement. Séjour
+
+Art. 513
 
 Demande d’établissement
 
-1 Le requérant se présente en personne à sa commune de domicile ou à la représen-
+1 Le requérant se présente en personne au service désigné par son canton de domicile
 
-tation suisse à l’étranger pour y déposer une demande d’établissement de document
-d’identité. Les cantons peuvent désigner, outre la commune de domicile, d’autres
-services habilités à recevoir les demandes. Les mineurs et les interdits doivent produire l’autorisation de leur représentant légal.
-2 Le Conseil fédéral règle les détails de la procédure. Il peut prévoir des dérogations
+ou à une représentation suisse à l’étranger pour y déposer une demande d’établissement d’un document d’identité. Les mineurs et les interdits doivent produire l’autorisation de leur représentant légal.
+2 Le Conseil fédéral édicte des dispositions relatives à la procédure de demande et à la
+procédure d’établissement des documents d’identité, notamment en ce qui concerne:
 
-à l’obligation de se présenter en personne.
+a.
+
+les données utilisées et leur source;
+
+b.
+
+les exigences auxquelles sont soumises les autorités;
+
+c.
+
+l’infrastructure technique.
+
+3 Le Conseil fédéral peut, tout en tenant compte des dispositions internationales et
+
+des possibilités techniques, prévoir des exceptions à l’obligation du requérant de se
+présenter en personne.
 Art. 6
 
 Décision
 
-1 Les autorités visées à l’art. 5 transmettent la demande à l’autorité d’établissement.
+1 L’autorité qui établit le document d’identité vérifie si les données sont exactes et
 
-Celle-ci vérifie si les indications sont correctes et complètes.
-2
+complètes et contrôle l’identité du requérant. 14
+2 Elle statue sur la demande. Si elle accepte d’établir le document d’identité, elle
 
-Documents d'identité des ressortissants suisses - LF
-
-143.1
-
-2 L’autorité d’établissement statue sur la demande. Si elle accepte l’établissement du
-document d’identité, elle charge le centre désigné à cet effet de confectionner le
-document d’identité. Elle lui transmet les données nécessaires.
+charge le centre désigné à cet effet de le produire. Elle lui transmet les données
+nécessaires. 15
 3 L’établissement d’un document d’identité est refusé:
 
 a.
@@ -185,13 +289,154 @@ poursuite ou d’exécution pénale.
 
 pétente lorsque le requérant fait l’objet d’un mandat d’arrêt pour un crime ou un
 délit signalé dans le système de recherches informatisées de police (RIPOL).
+
+13
+
+14
+
+15
+
+4
+
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+Documents d’identité des ressortissants suisses - LF
+
+143.1
+
 5 L’établissement d’un document d’identité est refusé lorsque le requérant dépose sa
 
-demande dans un Etat étranger où il est poursuivi ou a été condamné pour une
-infraction qui constitue un crime ou un délit selon le droit suisse et qu’il y a lieu de
-craindre qu’il entende se soustraire à la poursuite pénale ou à l’exécution de la peine.
-L’établissement du document n’est pas refusé lorsque les conséquences de la peine
-prévue sont incompatibles avec l’ordre public suisse.
+demande dans un Etat étranger et qu’il est poursuivi ou a été condamné dans un Etat
+étranger pour une infraction qui constitue un crime ou un délit selon le droit suisse et
+qu’il y a lieu de craindre qu’il veuille se soustraire à la poursuite pénale ou à
+l’exécution de la peine. L’établissement du document d’identité n’est pas refusé
+lorsque les conséquences de la peine prévue sont incompatibles avec l’ordre public
+suisse.16
+Art. 6a17
+
+Centres chargés de produire les documents d’identité,
+entreprises générales, prestataires de services et fournisseurs
+
+1 Les centres chargés de produire les documents d’identité et les entreprises généra-
+
+les impliquées doivent prouver qu’ils remplissent les conditions suivantes:
+a.
+
+ils disposent des connaissances et des qualifications nécessaires;
+
+b.
+
+ils assurent une sécurité et une qualité élevées dans la production des documents d’identité et garantissent le respect des délais et des spécifications;
+
+c.
+
+ils garantissent le respect de la protection des données;
+
+d.
+
+ils disposent de moyens financiers suffisants.
+
+2 Les ayants droit économiques, les personnes qui détiennent des participations dans
+
+l’entreprise, qui sont membres du conseil d’administration, d’un organe comparable
+ou de la direction, ainsi que les autres personnes exerçant ou pouvant exercer une
+influence déterminante sur l’entreprise ou sur la production des documents d’identité
+doivent jouir d’une bonne réputation. Elles peuvent être soumises à des contrôles de
+sécurité conformément à l’art. 6 de l’ordonnance du 19 décembre 2001 sur les
+contrôles de sécurité relatifs aux personnes18.
+3 L’Office fédéral de la police peut exiger en tout temps les documents nécessaires à
+
+la vérification des conditions mentionnées aux al. 1 et 2. Si le centre chargé de
+produire les documents d’identité fait partie d’un groupe d’entreprises, ces conditions valent pour l’ensemble du groupe.
+4 Les dispositions prévues aux al. 1 à 3 sont applicables aux prestataires de services
+
+et aux fournisseurs lorsque les prestations fournies revêtent une importance déterminante dans la production des documents d’identité.
+
+16
+
+17
+
+18
+
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+RS 120.4
+
+5
+
+143.1
+
+Droit de cité. Etablissement. Séjour
+
+5 Le Conseil fédéral détermine les autres conditions applicables aux centres chargés
+de produire les documents d’identité, aux entreprises générales, aux prestataires de
+services et aux fournisseurs.
+
+Art. 6b19
+
+Tâches de l’Office fédéral de la police
+
+1 Outre les tâches figurant dans la présente loi et dans les dispositions d’exécution,
+
+l’Office fédéral de la police assume les tâches suivantes:
+a.
+
+veiller au respect de l’art. 6a;
+
+b.
+
+renseigner les services suisses et étrangers et émettre des directives concernant les documents d’identité suisses, sous réserve d’intérêts liés au maintien
+du secret et à la protection des données;
+
+c.
+
+renseigner les particuliers sur les documents d’identité suisses et leur établissement, sous réserve d’intérêts liés au maintien du secret et à la protection
+des données;
+
+d.
+
+renseigner les centres chargés de produire les documents d’identité et les
+entreprises générales et leur adresser des directives ainsi que veiller au respect des spécifications;
+
+e.
+
+suivre les développements internationaux dans le domaine des documents
+d’identité et assumer la responsabilité de la mise en œuvre des standards
+internationaux;
+
+f.
+
+gérer l’infrastructure à clé publique (ICP) pour les documents d’identité
+suisses;
+
+g.
+
+sous réserve de dispositions spéciales dérogatoires, gérer le service de la
+Confédération spécialisé dans le domaine des documents d’identité et des
+pièces de légitimation.
+
 Art. 7
 
 Retrait
@@ -212,9 +457,23 @@ c.
 lorsqu’il contient des inscriptions inexactes ou non officielles ou qu’il a été
 modifié d’une autre façon.
 
-2 Le service compétent de la Confédération5 peut, après avoir consulté l’autorité de
+2 Le service compétent de la Confédération20 peut, après avoir consulté l’autorité de
+
 poursuite ou d’exécution pénale compétente, retirer ou invalider un document
 d’identité lorsque son titulaire est à l’étranger et:
+19
+
+6
+
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+Documents d’identité des ressortissants suisses - LF
+
+143.1
 
 a.
 
@@ -235,16 +494,8 @@ Art. 9
 
 Emoluments
 
-Le Conseil fédéral règle l’assujettissement et fixe le montant des émoluments.
-5
-
-Office fédéral de la police
-
-3
-
-143.1
-
-Droit de cité. Etablissement. Séjour
+1 Le Conseil fédéral règle l’assujettissement et fixe le montant des émoluments.
+2 Le montant des émoluments doit être favorable aux familles avec enfants. 21
 
 Section 3
 
@@ -255,18 +506,25 @@ Art. 10
 Principe
 
 Le traitement des données est régi dans le cadre de la présente loi par la loi fédérale
-du 19 juin 1992 sur la protection des données6.
+du 19 juin 1992 sur la protection des données22.
 Art. 11
 
 Système d’information
 
-1 Le service compétent de la Confédération7 exploite un système d’information. Ce
+1 L’Office
 
-système contient les données personnelles qui doivent figurer dans le document
-d’identité ainsi que:
-a.
+fédéral de la police exploite un système d’information. Ce système
+contient les données personnelles qui figurent sur le document d’identité et celles
+qui y sont enregistrées ainsi que: 23
+a.24 la mention de l’autorité qui a établi le document et du centre qui l’a produit;
 
-l’autorité qui transmet la demande d’établissement;
+20
+21
+
+22
+23
+
+24
 
 b.
 
@@ -275,6 +533,29 @@ le lieu de naissance;
 c.
 
 d’autres lieux d’origine;
+Office fédéral de la police
+Introduit par l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la Communauté européenne concernant la reprise
+du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+RS 235.1
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+7
+
+143.1
+
+Droit de cité. Etablissement. Séjour
 
 d.
 
@@ -308,83 +589,102 @@ j.
 
 les particularités des documents d’identité des personnes qui jouissent de
 privilèges et d’immunités en vertu de la Convention de Vienne du 18 avril
-1961 sur les relations diplomatiques8 et de la Convention de Vienne du
-24 avril 1963 sur les relations consulaires9.
+1961 sur les relations diplomatiques25 et de la Convention de Vienne du
+24 avril 1963 sur les relations consulaires26.
 
-2 Le traitement des données vise à éviter l’établissement non autorisé de plusieurs
+2 Le traitement des données sert à établir les documents d’identité; il vise à éviter
 
-documents d’identité à la même personne et tout usage abusif.
-Art. 12
+l’établissement non autorisé de documents ainsi que tout usage abusif. 27
+Art. 1228
 
 Traitement et communication des données
 
 1 Pour accomplir les tâches qui leur incombent de par la loi, les autorités et organes
 
-suivants sont habilités à introduire directement des données dans le système
-d’information:
-
-6
-7
-8
-9
-
-4
-
-RS 235.1
-Office fédéral de la police
-RS 0.191.01
-RS 0.191.02
-
-Documents d'identité des ressortissants suisses - LF
-
+suivants sont habilités à introduire directement des données dans le système d’information:
 a.
 
-le service compétent de la Confédération10;
+l’Office fédéral de la police;
 
 b.
 
-les autorités d’établissement;
+les autorités d’établissement des documents d’identité;
 
 c.
 
-le centre chargé de confectionner les documents.
-
-143.1
+les centres chargés de produire les documents d’identité.
 
 2 Pour accomplir les tâches qui leur incombent de par la loi, les autorités et organes
 
 suivants sont habilités à consulter en ligne les données du système d’information:
+
+25
+26
+27
+
+28
+
+8
+
 a.
 
-le service compétent de la Confédération11;
+l’Office fédéral de la police;
 
 b.
 
-les autorités d’établissement;
+les autorités d’établissement des documents d’identité;
 
 c.
 
-le Corps des gardes-frontière, uniquement pour les vérifications d’identité;
+le Corps des gardes-frontière, exclusivement pour les vérifications d’identité;
+RS 0.191.01
+RS 0.191.02
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
+
+Documents d’identité des ressortissants suisses - LF
+
+143.1
 
 d.
 
-les services de police désignés par les cantons, uniquement pour les vérifications d’identité et pour l’enregistrement de la perte de documents
-d’identité;
+les services de police désignés par la Confédération et les cantons, exclusivement pour les vérifications d’identité;
 
 e.
 
-le service de police compétent de la Confédération désigné pour le traitement des demandes de vérification d’identité émanant de l’étranger, uniquement pour les vérifications d’identité.
+les services de police chargés par les cantons d’enregistrer les déclarations
+de perte de documents d’identité;
 
-3 Les dispositions relatives à l’entraide administrative s’appliquent aux renseigne-
+f.
 
-ments donnés à d’autres autorités.
-Art. 13
+le service de police de la Confédération désigné pour le traitement des
+demandes de vérification d’identité émanant de l’étranger, exclusivement
+pour les vérifications d’identité.
+
+3 Les données du système d’information peuvent être transmises à des fins d’identi-
+
+fication de victimes d’accidents, de catastrophes naturelles et d’actes de violence
+ainsi que de personnes disparues. La transmission de renseignements à d’autres
+autorités se fonde sur les principes de l’assistance administrative.
+4 Les autorités désignées à l’al. 2, let. c et d, peuvent également consulter en ligne
+
+les données du système d’information sur la base du nom et des données biométriques de la personne concernée lorsque celle-ci ne peut présenter de document
+d’identité.
+Art. 1329
 
 Obligation d’annoncer
 
-1 L’autorité qui a rendu la décision annonce à l’autorité d’établissement de son can-
+1 L’autorité qui a rendu la décision annonce à l’autorité d’établissement du docu-
 
-ton:
+ment d’identité compétente:
 a.
 
 la décision de saisie de documents d’identité et la levée de cette mesure;
@@ -399,16 +699,12 @@ les mesures de protection des mineurs ou des interdits relatives à l’établis
 
 d.
 
-la perte de la nationalité, par le seul effet de la loi ou par décision de l’autorité.
+la perte de la nationalité, par le seul effet de la loi ou par décision de
+l’autorité.
 
-2 L’autorité
+2 L’autorité d’établissement du document d’identité introduit ces données dans le
 
-d’établissement du canton introduit ces données dans le système
-d’information de la Confédération.
-
-3 Si les autorités fédérales sont compétentes, elles transmettent directement les don-
-
-nées au service de la Confédération chargé d’exploiter le système d’information12.
+système d’information de la Confédération.
 Art. 14
 
 Interdiction de tenir des fichiers parallèles
@@ -416,15 +712,15 @@ Interdiction de tenir des fichiers parallèles
 La tenue de fichiers parallèles est interdite à l’exception de la conservation, par
 l’autorité d’établissement, des formules de demande, pendant une durée déterminée.
 
-10
-11
-12
+29
 
-Office fédéral de la police
-Office fédéral de la police
-Office fédéral de la police
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
 
-5
+9
 
 143.1
 
@@ -455,11 +751,12 @@ Section 4
 
 Dispositions finales
 
-Art. 16
+Art. 1630
 
 Exécution
 
-Le Conseil fédéral règle l’exécution de la présente loi.
+Le Conseil fédéral règle l’exécution de la présente loi. Au besoin, il prend en considération les dispositions de l’Union européenne et les recommandations et standards
+de l’Organisation internationale de l’aviation civile (OACI) applicables aux documents d’identité.
 Art. 17
 
 Référendum et entrée en vigueur
@@ -467,10 +764,26 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200213
+Date de l’entrée en vigueur: 1er octobre 200231
 
-13
+Disposition transitoire de la modification du 13 juin 200832
+Les cartes d’identité sans puce peuvent encore être commandées en Suisse selon
+l’ancienne procédure auprès de la commune de domicile dans un délai de deux ans
+au plus à compter de l’entrée en vigueur de la présente modification; les cantons
+fixent la date à partir de laquelle elles ne pourront plus être commandées qu’aux
+autorités d’établissement des documents d’identité.
 
-6
+30
 
+31
+32
+
+10
+
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 13 juin 2008 portant approbation et mise
+en œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant
+la reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques
+et aux documents de voyage, en vigueur depuis le 1er mars 2010 (RO 2009 5521 5528;
+FF 2007 4893).
 Al. 1 de l’O du 20 sept. 2002 [RO 2002 3067]
+RO 2009 5521; FF 2007 4893
