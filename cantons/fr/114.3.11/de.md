@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.3.11"
 title: "Verordnung über die Ausweise"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/29284/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/29288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6173"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ gestützt auf das Ausweisgesetz des Bundes vom 22. Juni 2001 (AwG);
 gestützt auf die Ausweisverordnung des Bundes vom 20. September 2002
 (VAwG);
 in Erwägung:
-Am 22. Juni 2001 haben die eidgenössischen Räte ein neues
-Ausweisgesetz (AwG) verabschiedet, um die Bundesgesetzgebung den
-neuen internationalen Anforderungen im Bereich der Identitätspapiere
+Am 22. Juni 2001 haben die eidgenössischen Räte ein neues Ausweisgesetz
+(AwG) verabschiedet, um die Bundesgesetzgebung den neuen
+internationalen Anforderungen im Bereich der Identitätspapiere
 anzupassen. Dieses Gesetz ist am 1. Oktober 2002 in Kraft getreten. Mit
 Verordnung vom 20. September 2002 (VAwG), welche ebenfalls am 1.
 Oktober 2002 in Kraft getreten ist, hat der Bundesrat die
@@ -48,38 +48,45 @@ der Anwendung der Bundesgesetzgebung über die Ausweise.
 
 Ausweise – V
 
+Art. 2
+
 114.3.11
 
-Art. 2
-Einreichung und Weiterleitung des Antrags
-1 Der Antrag auf Ausstellung eines Ausweises muss bei der
-Wohnsitzgemeinde eingereicht werden; diese leitet den Antrag an die
-ausstellende Behörde weiter.
-2 Personen ohne festen Wohnsitz beantragen den Ausweis an ihrem
-Aufenthaltsort.
-Art. 3
 Ausstellende Behörde
+
 Das Amt für Bevölkerung und Migration (das Amt) ist die für die
 Ausstellung der Ausweise zuständige Behörde.
+Art. 3
+
+Biometrische Daten
+
+Die digitale Fotografie wird ausschliesslich im Amt aufgenommen.
 Art. 4
 Kantonspolizei
-1 Der Verlust eines Ausweises muss unverzüglich der Kantonspolizei
+Der Verlust eines Ausweises muss unverzüglich der Kantonspolizei
 mitgeteilt werden.
-2 Diese gibt den Verlust in das automatisierte Fahndungssystem RIPOL
-ein.
-3 Sie ist überdies berechtigt, das Informationssystem Ausweisschriften
-(ISA) für Identitätsabklärungen abzufragen.
+2 Diese gibt den Verlust in das automatisierte Fahndungssystem RIPOL ein.
+3 Sie ist entsprechend den Vorschriften der Bundesgesetzgebung berechtigt,
+für Identitätsabklärungen das Informationssystem Ausweisschriften (ISA)
+abzufragen.
+1
+
 Art. 5
+
 Gebühren
-1 Das Bundesrecht regelt die Höhe der Gebühren, das Verfahren für die
-Erhebung dieser Gebühren sowie deren Aufteilung zwischen dem Bund
-und den Kantonen.
-2 Der Anteil des Kantons an den Gebühren wird zu gleichen Teilen auf den
-Staat und die antragstellende Gemeinde aufgeteilt.
+
+1
+
+Das Bundesrecht regelt die Höhe der Gebühren und ihre Aufteilung
+zwischen dem Bund und den Kantonen.
+2 Die Gebühren werden bei der antragstellenden Person eingezogen, wenn
+diese persönlich auf dem Amt erscheint.
 Art. 6
 Rechtsmittel
-Verfügungen des Amtes können nach dem Gesetz über
+Verfügungen des Amtes können nach dem Gesetz
 Verwaltungsrechtspflege mit Beschwerde angefochten werden.
+
+über
 
 die
 
