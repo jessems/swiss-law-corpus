@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.202"
 title: "Arrêté déléguant à la ville du Locle différentes compétences relatives à l'utilisation rationnelle de l'énergie dans le bâtiment"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/53428/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/53429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10051"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ déléguant à la ville du Locle différentes compétences
 relatives à l'utilisation rationnelle de l'énergie
 dans le bâtiment
 
+Etat au
+er
+1 mars 2010
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'énergie (LCEn), du 18 juin 20011);
 vu le règlement d'exécution de la loi cantonale sur l'énergie (RELCEn), du 19
@@ -27,7 +31,7 @@ sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
 
-Article premier 1Dotée de services techniques, la commune du Locle
+Article premier3) 1Dotée de services techniques, la commune du Locle
 dispose de moyens de contrôle suffisants au sens de l'article 13 LCEn.
 2
 
@@ -49,26 +53,32 @@ c) selon l'article 39 LCEn, demander les indices de dépense d'énergie
 thermique.
 3
 
-Elle est également dispensée de demander le préavis du service cantonal de
-l'énergie s'agissant de l'examen des justificatifs énergétiques concernant les
-domaines énumérés à l'alinéa précédent.
-Art. 2 1L'examen des dossiers et les contrôles de conformité sont effectués
+Elle est également dispensée de demander le préavis du service de l'énergie
+et de l'environnement s'agissant de l'examen des justificatifs énergétiques
+concernant les domaines énumérés à l'alinéa précédent.
+Art. 24) 1L'examen des dossiers et les contrôles de conformité sont effectués
 par la commune conformément aux articles 3 et 47 à 54 du RELCEn.
-2
+o
 
-Elle utilise les formulaires officiels et les directives établis par le service
-cantonal de l'énergie et les tient à disposition des intéressés.
-FO 2002 No 97
+FO 2002 N 97
 1)
 RSN 740.1
 2)
 RSN 740.10
+3)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+4)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
 720.202
+2
+
+Elle utilise les formulaires officiels et les directives établis par le service de
+l'énergie et de l'environnement et les tient à disposition des intéressés.
 Art. 3 L'arrêté déléguant à la ville du Locle différentes compétences relatives
-à l'utilisation rationnelle de l'énergie dans le bâtiment, du 28 mai 19973), est
+à l'utilisation rationnelle de l'énergie dans le bâtiment, du 28 mai 19975), est
 abrogé dès l'entrée en vigueur du présent arrêté.
 Art. 4 1Le Département de la gestion du territoire est chargé de l'application
 du présent arrêté qui entre en vigueur le 1er janvier 2003.
@@ -77,7 +87,7 @@ du présent arrêté qui entre en vigueur le 1er janvier 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+5)
 
 2
 
