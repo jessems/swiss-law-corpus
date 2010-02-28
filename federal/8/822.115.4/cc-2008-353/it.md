@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordinanza del DFE del 29 maggio 2008 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20090501-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,11 +13,11 @@ format: "pdf"
 Ordinanza del DFE
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 29 maggio 2008 (Stato 1° maggio 2009)
+del 29 maggio 2008 (Stato 1° marzo 2010)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20071 sulla protezione dei giovani
-lavoratori (OLL 5),
+lavoratori,
 ordina:
 Art. 1
 
@@ -404,22 +404,21 @@ c.
 
 assistente di cura;
 
-d.
-
-assistente di studio medico qualificato/assistente di studio medico qualificata.
-
-2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
-
-limiti:
-
 5
 
 822.115.4
-
-Dai 17 anni
-compiuti
+d.
 
 Tutela dei lavoratori
+
+assistente di studio medico qualificato/assistente di studio medico qualificata;
+
+e.5 assistente di studio veterinario AFC.
+2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
+
+limiti:
+Dai 17 anni
+compiuti
 
 Al massimo due notti alla settimana; al massimo 10 notti all’anno.
 
@@ -462,7 +461,7 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 4 dicembre 20075 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DFE del 4 dicembre 20076 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 11
 
 Entrata in vigore
@@ -470,7 +469,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 15 giugno 2008.
 
 5
+6
 
 6
 
+Introdotta dal n. I dell’O del DFE del 27 gen. 2010, in vigore dal 1° mar. 2010
+(RU 2010 533).
 [RU 2007 6833]
