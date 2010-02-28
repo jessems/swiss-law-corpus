@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.151"
 title: "Règlement sur les piscines, les plages et les lieux de baignade publics"
 lang: "fr"
-version: "2009-02-16"
-source: "https://www.lexfind.ch/tolv/61461/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/61462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11615"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur les piscines, les plages et les lieux de baignade
 publics
 
 Etat au
-16 février 2009
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -49,7 +50,9 @@ santé publique, de l'Office fédéral de l'environnement, des forêts et du
 paysage, de l'Association des chimistes cantonaux de Suisse et de
 l'Association des médecins cantonaux de Suisse;
 
-FO 2004 No 45
+o
+
+FO 2004 N 45
 1)
 RS 818.101
 2)
@@ -203,9 +206,9 @@ consommation et des affaires vétérinaires.
 
 L'eau de vidange de la piscine doit être évacuée par infiltration. Si l'infiltration
 ne peut être réalisée, une demande d'autorisation d'évacuer les eaux de
-vidange dans les canalisations d'eaux claires doit être adressée au service
-cantonal de la protection de l'environnement. Le traitement de l'eau doit être
-interrompu 48 heures avant de procéder à la vidange.
+vidange dans les canalisations d'eaux claires doit être adressée au service de
+l'énergie et de l'environnement. Le traitement de l'eau doit être interrompu 48
+heures avant de procéder à la vidange.
 4
 
 Le cas échéant, les eaux de rinçage à contre-courant du filtre doivent être
@@ -218,7 +221,7 @@ moins:
 
 13)
 
-Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7) et A du 22 février 2010 (FO 2010 N° 8)
 
 3
 
@@ -302,8 +305,7 @@ douche raccordée à une canalisation d’eau potable.
 Il sera en outre précédé, à l’extérieur de la plage, d’une aire en dur.
 
 Poste de premiers Art. 15 1Toute piscine doit posséder un poste de premiers secours distinct et
-secours et matériel
-accessible en permanence. Il doit permettre de donner les soins d’urgence en
+secours et matériel accessible en permanence. Il doit permettre de donner les soins d’urgence en
 de sauvetage
 
 cas d’accident.
@@ -362,8 +364,8 @@ le service de la consommation et des affaires vétérinaires.
 La mise en service initiale doit être précédée du contrôle de conformité de la
 réalisation au permis de construire par l'autorité communale et des opérations
 de contrôle suivantes effectuées par le service de la consommation et des
-affaires vétérinaires pour les points a et b, par le service de la protection de
-l'environnement pour le point c et par le service de l'énergie pour le point d:
+affaires vétérinaires pour les lettres a) et b), par le service de l'énergie et de
+l'environnement pour les lettres c) et d):
 a) conformité et fonctionnement des installations de traitement de l'eau;
 b) qualité de l’eau mise à la disposition des baigneurs;
 c) évacuation des eaux;
@@ -390,7 +392,7 @@ La piscine doit être fermée au public pendant la révision.
 Teneur selon A du 16 février 2009 (FO 2009 N° 7)
 RS 814.012
 16)
-Teneur selon A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7) et A du 22 février 2010 (FO 2010 N° 8)
 15)
 
 5
@@ -680,11 +682,11 @@ RLN VI 644
 ANNEXE 1
 Exigences de qualité de l'eau dans le bassin et exigences
 d'hygiène aux alentours du bassin et dans les locaux des piscines
-publiques 33)
+publiques33)
 1. Exigences de qualité de l'eau dans le bassin des piscines publiques
 1a) Microbiologie:
 valeurs de tolérance1
-– Germes aérobies mésophiles: ≤ 1000 UFC/ml (UFC: unités formant des
+– Germes aérobies mésophiles: 1000 UFC/ml (UFC: unités formant des
 colonies);
 – Escherichia coli: non décelable dans 100 ml;
 – Pseudomonas aeruginosa: non décelable dans 100 ml;
@@ -757,7 +759,7 @@ atteinte;
 731.151
 ANNEXE 2
 Exigences de qualité de l'eau dans la zone dévolue à la baignade
-des étangs publics artificiels biologiques 34)
+des étangs publics artificiels biologiques34)
 1a)
 
 Microbiologie:
@@ -773,7 +775,7 @@ valeurs de tolérance1
 
 – limpidité de l'eau suffisante pour voir au moins sur une distance de 2 m
 en profondeur;
-– phosphore total: 10 µg P/l au maximum;
+– phosphore total: 10 g P/l au maximum;
 – pH: 6 à 9.
 1
 
