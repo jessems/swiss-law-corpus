@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.4125"
 title: "REGLEMENT zum Ausweisgesetz"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/88361/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/88363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17892"
 format: "pdf"
 ---
@@ -12,103 +12,108 @@ format: "pdf"
 1.4125
 REGLEMENT
 zum Ausweisgesetz (AuR)
-(vom 26. November 20021; Stand am 1. Januar 2007)
+(vom 29. September 20091; Stand am 1. März 2010)
 
-Der Regierungsrat des Kantons Uri
+Der Regierungsrat des Kantons Uri,
 gestützt auf das Bundesgesetz vom 22. Juni 2001 über die Ausweise für
-Schweizer Staatsangehörige2 und die Verordnung des Bundesrates dazu
-vom 20. September 20023 sowie auf Artikel 94 Absatz 1 der Kantonsverfassung4,
+Schweizer Staatsangehörige (Ausweisgesetz, AwG) 2, die Verordnung vom
+20. September 2002 über die Ausweise für Schweizer Staatsangehörige
+(Ausweisverordnung, VAwG)3, das Bundesgesetz vom 16. Dezember 2005
+über die Ausländerinnen und Ausländer (AuG)4 und Artikel 94 Absatz 1 der
+Kantonsverfassung5,
 beschliesst:
 Artikel 1
 
 Ausstellende Behörde
 
-Die Standeskanzlei ist die ausstellende Behörde nach Artikel 4 Absatz 1 des
-Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige5.
-Artikel 1a6
+1 Die Standeskanzlei ist die ausstellende Behörde nach Artikel 4 Absatz 1
 
-Antragstellende Behörde
+AwG.
 
-Neben den Wohnsitzgemeinden wird die Standeskanzlei als zusätzliche
-Stelle bezeichnet, die Anträge im Sinne von Artikel 5 des Bundesgesetzes
-über die Ausweise für Schweizer Staatsangehörige7 entgegennehmen kann.
+2 Sie stellt alle Ausweise im Sinne des Ausweisgesetzes aus.
+
 Artikel 2
 
-Gebühren
+Antrag auf Ausstellung
 
-Die Gebühren für die Ausweise richten sich nach dem Bundesgesetz8 und
-der Verordnung9über Ausweise für Schweizer Staatsangehörige.
+1 Wer einen Ausweis erhalten will, muss den Antrag dazu persönlich bei der
+
+Standeskanzlei einreichen.
+
+2 Die beantragende Person kann der Standeskanzlei die Daten zu ihrer
+
+Person vorgängig per Internet oder Telefon oder anlässlich der persönlichen
+Vorsprache mitteilen.
 Artikel 3
 
-Abrechnung
+Digitales Gesichtsbild
 
-1 Die Standeskanzlei rechnet periodisch mit der antragstellenden Behörde
-
-ab und stellt ihr den nach Abzug des Gemeindeanteils verbleibenden Betrag
-___________
-
-1
-
-AB vom 6. Dezember 2002.
+Das digitale Gesichtsbild der Antrag stellenden Person wird unmittelbar bei
+der Standeskanzlei angefertigt. Von Privaten oder andern Dritten erstellte
+digitale Fotos werden nicht angenommen.
+AB vom 16. Oktober 2009
 SR 143.1
+3
 SR 143.11
 4
-RB 1.1101
+SR 142.20
 5
-SR 143.1
-6
-Eingefügt durch RRB vom 6. September 2005, in Kraft gesetzt auf den 1. Oktober 2005
-(AB vom 23. September 2005).
-7
-SR 143.1
-8
-SR 143.1
-9
-SR 143.11
+RB 1.1101
+1
 2
-3
 
 1
 
 1.4125
-der erhobenen Gebühr in Rechnung. Der Gemeindeanteil entfällt, wenn die
-Standeskanzlei antragstellende Behörde ist.10
-2 Der Gebührenanteil der antragstellenden Behörde wird in der Tarifordnung
-nach Artikel 8a des Gebührenreglements11 festgelegt.
-3 Die Zahlungsfrist beträgt dreissig Tage.
 Artikel 4
+
+Gebühren
+
+Die Gebühren für die Ausweise richten sich nach dem Ausweisgesetz und
+der Ausweisverordnung.
+Artikel 5
 
 Datenbearbeitung und Datenbekanntgabe
 
-Neben den in Artikel 12 des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige12 erwähnten Behörden sind das Polizeikommando Uri
-und dessen Aussenstellen in den Werkhöfen Flüelen und Göschenen berechtigt, zur Identitätsabklärung und zur Aufnahme von Verlustmeldungen
-Daten im Abrufverfahren abzufragen.
-Artikel 5
+Neben den in Artikel 12 AwG erwähnten Behörden sind das Polizeikommando Uri und dessen Aussenstellen in den Werkhöfen Flüelen und
+Göschenen berechtigt, zur Identitätsabklärung und zur Aufnahme von
+Verlustmeldungen Daten im Abrufverfahren abzufragen.
+Artikel 6
+
+Ausweise für Ausländerinnen und Ausländer
+
+1 Für Ausländerinnen und Ausländer mit Wohnsitz im Kanton Uri erfasst die
+
+Standeskanzlei, im Auftrag des Amts für Arbeit und Migration, die biometrischen Daten für die Ausweisarten L, B, C, für das Visum von ausländischen
+Staatsangehörigen und für das schweizerische Reisedokument von ausländischen Personen. Der Aufwand wird intern nicht verrechnet.
+2 Die Standeskanzlei übermittelt dem Amt für Arbeit und Migration die
+
+erfassten biometrischen Daten, damit dieses den Ausweis ausstellen kann.
+Artikel 7
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach den Bundesvorschriften und nach der
-Verordnung über die Verwaltungsrechtspflege13.
-Artikel 6
+Der Rechtsschutz richtet sich nach dem Bundesrecht und der Verordnung
+über die Verwaltungsrechtspflege6.
+Artikel 8
+
+Aufhebung bisherigen Rechts
+
+Das Reglement vom 26. November 2002 zum Ausweisgesetz (AuR)7 wird
+aufgehoben.
+Artikel 9
 
 Inkrafttreten
 
-Dieses Reglement tritt rückwirkend auf den 1. Oktober 2002 in Kraft.
-Im Namen des Regierungsrates
-Frau Landammann: Dr. Gabi Huber
+Dieses Reglement tritt am 1. März 2010 in Kraft.
+Im Namen des Regierungsrats
+Der Landammann: Isidor Baumann
 Der Kanzleidirektor: Dr. Peter Huber
 
-___________
-10
+6
+7
 
-Fassung gemäss RRB vom 6. September 2005, in Kraft gesetzt auf den 1. Oktober
-2005
-(AB vom 23. September 2005).
-11
-RB 3.2521
-12
-SR 143.1
-13
 RB 2.2345
+RB 1.4125
 
 2
