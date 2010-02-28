@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/525"
 title: "Verordnung vom 26. September 2003 über die Informatik und Telekommunikation in der Bundesverwaltung (Bundesinformatikverordnung, BinfV)"
 short: "BinfV"
 lang: "de"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20070801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20070801-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Bundesverwaltung
 172.010.58
 
 (Bundesinformatikverordnung, BinfV)
-vom 26. September 2003 (Stand am 1. August 2007)
+vom 26. September 2003 (Stand am 1. März 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 und 47 des Regierungs- und
@@ -135,9 +135,9 @@ Art. 4
 
 Ziele
 
-1 Die IKT wird so eingesetzt, dass sie die Geschäftsprozesse der Verwaltungseinhei-
+1 Die IKT wird so eingesetzt, dass sie die Geschäftsprozesse der Verwaltungsein-
 
-ten optimal unterstützt.
+heiten optimal unterstützt.
 2 Der IKT-Einsatz orientiert sich an den Grundsätzen der Zweckmässigkeit, Wirt-
 
 schaftlichkeit und Benutzerorientierung.
@@ -328,8 +328,7 @@ Er initialisiert und steuert departementsübergreifende Informatikprogramme.
 f.
 
 Er entscheidet über das Konfigurations- und Release-Management, sofern
-Auswirkungen auf Geschäftsprozesse, Benutzer und Benutzerinnen (insbesondere Auslösung von Schulungsbedarf), andere Applikationen oder die
-Interoperabilität abzusehen sind.
+Auswirkungen auf Geschäftsprozesse, Benutzer und Benutzerinnen (insbesondere Auslösung von Schulungsbedarf), andere Applikationen oder die Interoperabilität abzusehen sind.
 
 g.
 
@@ -415,26 +414,57 @@ e.
 
 Es leitet Informatikprogramme.
 
+f.2
+
+Es führt die Geschäftsstelle «E-Government Schweiz».
+
+g.3 Es führt die Fachstelle «Informationstechnologien im öffentlichen Beschaffungswesen».
 3 Im Bereich der Informatiksicherheit hat das ISB folgende Aufgaben:
 
 a.
 
-Es erarbeitet auf der Grundlage des mit den Verwaltungseinheiten gemeinsam ermittelten Schutzbedarfs die Massnahmen zum Schutz von Schutzobjekten und ordnet die zu ergreifenden konkreten Sicherheitsmassnahmen
-an.
+Es erarbeitet auf der Grundlage des mit den Verwaltungseinheiten gemeinsam ermittelten Schutzbedarfs die Massnahmen zum Schutz von Schutzobjekten und ordnet die zu ergreifenden konkreten Sicherheitsmassnahmen an.
 
 b.
 
 Es klärt als Sachverständigenorgan im Auftrag eines Departementes, der
 Bundeskanzlei oder des IRB vermutete oder erfolgte Sicherheitsvorfälle ab.
 
-4 Das ISB arbeitet mit Stellen ausserhalb der Bundesverwaltung zusammen.
+c.4 Es stellt die Informatiksicherheitsbeauftragte oder den Informatiksicherheitsbeauftragten des Bundes.
+d.5 Es führt die «Melde und Analysestelle Informationssicherung (MELANI)»
+in Zusammenarbeit mit dem Nachrichtendienst des Bundes.
+4 Es arbeitet mit den Kantonen, einschlägigen Organisationen, der Wirtschaft und
+ausländischen Partnern zusammen und vertritt den Bund in entsprechenden Organisationen.6
 
 Art. 15
 
 Ausschuss Informatiksicherheit (A-IS)
 
 Der A-IS ist das für die Informatiksicherheit zuständige Fachorgan des IRB.
+2
+3
+4
+5
+6
+
+6
+
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
+Eingefügt durch Anhang Ziff. 2 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
+Fassung gemäss Anhang Ziff. 2 der Organisationsverordnung für das eidgenössische
+Finanzdepartement vom 17. Febr. 2010, in Kraft seit 1. März 2010 (SR 172.215.1).
+
+Bundesinformatikverordnung
+
 Art. 16
+
+172.010.58
 
 Organisation des A-IS
 
@@ -442,8 +472,6 @@ Organisation des A-IS
 
 der Departemente und der Bundeskanzlei.
 2 Mitglieder mit beratender Stimme sind der Vertreter oder die Vertreterin:
-
-6
 
 a.
 
@@ -469,15 +497,11 @@ f.
 
 des Bundesamtes für Bauten und Logistik (BBL);
 
-Bundesinformatikverordnung
-
 g.
 
-172.010.58
+des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten7;
 
-des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten2;
-
-h.3 der Koordinationsstelle für den Informationsschutz im Bund.
+h.8 der Koordinationsstelle für den Informationsschutz im Bund.
 3 Der A-IS wird von dem oder der Informatiksicherheitsbeauftragten des Bundes
 
 geleitet.
@@ -498,10 +522,27 @@ Aufgaben des A-IS
 
 1 Der A-IS berät den IRB in Fragen der Informatiksicherheit.
 2 Er nimmt zuhanden des IRB Stellung zu Weisungen über die Informatiksicherheit.
-3 Er entscheidet über Anträge der Departemente, der Bundeskanzlei und der Verwal-
+3 Er entscheidet über Anträge der Departemente, der Bundeskanzlei und der Ver-
 
-tungseinheiten bezüglich der Vergabe von sicherheitsrelevanten Rechten und Mandaten, insbesondere im Zusammenhang mit Firewalls, Zugriffsrechten und Privilegien.
-3bis Er koordiniert seine Tätigkeit mit der Koordinationsstelle für den Informationsschutz im Bund.4
+waltungseinheiten bezüglich der Vergabe von sicherheitsrelevanten Rechten und
+Mandaten, insbesondere im Zusammenhang mit Firewalls, Zugriffsrechten und
+Privilegien.
+3bis Er koordiniert seine Tätigkeit mit der Koordinationsstelle für den Informationsschutz im Bund.9
+
+7
+8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
+(SR 510.411).
+
+7
+
+172.010.58
+
+Organisation der Bundesverwaltung
+
 4 Er bringt dem IRB seine Entscheide umgehend zur Kenntnis.
 
 2. Abschnitt: Leistungsbezüger
@@ -514,24 +555,7 @@ Grundsätze
 
 Beschlüsse des IRB und der Departemente beziehungsweise der Bundeskanzlei in
 ihrem Zuständigkeitsbereich verantwortlich.
-
-2
-3
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
-(SR 510.411).
-Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
-(SR 510.411).
-
-7
-
-172.010.58
 Art. 19
-
-Organisation der Bundesverwaltung
 
 Aufgaben der Leistungsbezüger
 
@@ -568,6 +592,17 @@ tungen gemäss den entsprechenden Projekt- und Leistungsvereinbarungen.
 3 Sie können im Einverständnis mit ihrem Departement ihre Leistungen auch ande-
 
 ren Verwaltungseinheiten und bundesnahen Institutionen mit öffentlicher Zweckbestimmung anbieten.
+9
+
+8
+
+Eingefügt durch Art. 22 Abs. 2 der Informationsschutzverordnung vom 4. Juli 2007
+(SR 510.411).
+
+Bundesinformatikverordnung
+
+172.010.58
+
 4 Die internen Leistungserbringer führen ein Sachinventar der IKT-Mittel. Sie stel-
 
 len dieses dem ISB zur Verfügung.
@@ -590,12 +625,6 @@ munikation (BIT) führt den Vorsitz.
 Verordnung und die darauf gestützten Vorschriften und Vorgaben einzuhalten, einen
 stimmberechtigten Vertreter oder eine stimmberechtigte Vertreterin in die IBK
 entsenden können.
-8
-
-Bundesinformatikverordnung
-
-172.010.58
-
 4 Mitglieder mit beratender Stimme sind der Vertreter oder die Vertreterin:
 
 a.
@@ -632,10 +661,20 @@ Verfahren
 
 1 Das Verfahren zum externen Bezug von IKT-Leistungen richtet sich nach dem
 
-Bundesgesetz vom 16. Dezember 19945 über das öffentliche Beschaffungswesen
+Bundesgesetz vom 16. Dezember 199410 über das öffentliche Beschaffungswesen
 (BoeB) und der zugehörigen Verordnung sowie nach der Verordnung vom
-14. Dezember 19986 über das Immobilienmanagement und die Logistik des Bundes.
-Das BBL erlässt in Absprache mit dem ISB spezifische Weisungen.
+
+10
+
+SR 172.056.1
+
+9
+
+172.010.58
+
+Organisation der Bundesverwaltung
+
+14. Dezember 199811 über das Immobilienmanagement und die Logistik des Bundes. Das BBL erlässt in Absprache mit dem ISB spezifische Weisungen.
 2 Interne Leistungserbringer sind keine Anbieter im beschaffungsrechtlichen Sinn.
 
 Sie können aber im Rahmen eines Beschaffungsverfahrens eingeladen werden,
@@ -650,18 +689,6 @@ Musterverträge
 
 Der Auftraggeber orientiert sich für den externen Bezug von IKT-Leistungen an den
 bestehenden Musterverträgen.
-
-5
-6
-
-SR 172.056.1
-SR 172.010.21
-
-9
-
-172.010.58
-
-Organisation der Bundesverwaltung
 
 5. Abschnitt: Die Informatikrevision
 Art. 26
@@ -682,7 +709,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
+11
+
 10
+
+[AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1
+5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2
+Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1. AS 2008 6279 Art. 42]. Siehe heute die V
+vom 5. Dez. 2008 (SR 172.010.21).
 
 Bundesinformatikverordnung
 
@@ -695,17 +729,17 @@ I
 Die nachstehenden Erlasse werden aufgehoben:
 1.
 
-Bundesinformatikverordnung vom 23. Februar 20007;
+Bundesinformatikverordnung vom 23. Februar 200012;
 
 2.
 
-Weisungen des Bundesrates vom 23. Februar 20008 über die Informatik und
+Weisungen des Bundesrates vom 23. Februar 200013 über die Informatik und
 Telekommunikation in der Bundesverwaltung.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Organisationsverordnung vom 11. Dezember 20009 für
+1. Organisationsverordnung vom 11. Dezember 200014 für
 das Eidgenössische Finanzdepartement
 Art. 8
 ...
@@ -714,19 +748,20 @@ Art. 21
 Art. 22
 ...
 
-2. Verordnung vom 30. Juni 199310 über die Organisation
+2. Verordnung vom 30. Juni 199315 über die Organisation
 der Bundesstatistik
 Art. 10 Abs. 2
 ...
 
-7
-8
-9
-10
+12
+13
+14
+15
 
 [AS 2000 1227]
 [BBl 2000 2853]
-SR 172.215.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
+Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]
 SR 431.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 11
@@ -735,29 +770,29 @@ SR 431.011. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
 Organisation der Bundesverwaltung
 
-3. Verordnung vom 13. Januar 199911
+3. Verordnung vom 13. Januar 199916
 über die Eidgenössische Volkszählung 2000
 Art. 25 Abs. 3
 ...
 
-4. Verordnung vom 30. Juni 199312 über das Betriebs- und
+4. Verordnung vom 30. Juni 199317 über das Betriebs- und
 Unternehmensregister
 Art. 15
 ...
 
-5. Landwirtschaftliche Datenverordnung vom 7. Dezember 199813
+5. Landwirtschaftliche Datenverordnung vom 7. Dezember 199818
 Art. 19
 ...
 
-6. Verordnung vom 16. März 199814 über die Meldestelle
+6. Verordnung vom 16. März 199819 über die Meldestelle
 für Geldwäscherei
 Art. 17 Abs. 1
 ...
 
-11
-12
-13
-14
+16
+17
+18
+19
 
 12
 
