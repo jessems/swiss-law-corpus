@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20091201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20091201-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° dicembre 2009)
+del 30 ottobre 2002 (Stato 1° marzo 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -63,10 +63,6 @@ a.
 alla pianificazione e al coordinamento della produzione in funzione dello
 smercio;
 
-b.
-
-ai programmi di miglioramento della qualità aventi quale conseguenza diretta una limitazione del volume o delle capacità di produzione;
-
 RU 2002 4327
 1
 RS 910.1
@@ -74,9 +70,14 @@ RS 910.1
 1
 
 919.117.72
-c.
 
 Agricoltura
+
+b.
+
+ai programmi di miglioramento della qualità aventi quale conseguenza diretta una limitazione del volume o delle capacità di produzione;
+
+c.
 
 alle misure di sgravio del mercato.2
 
@@ -134,26 +135,27 @@ c.
 
 le regioni nelle quali è prodotto o trasformato il prodotto o il gruppo di prodotti sono rappresentate equamente in seno all’organizzazione;
 
-d.
-
-almeno i tre quarti dei rappresentanti dei produttori, degli addetti alla trasformazione ed eventualmente dei commercianti in seno all’assemblea
-dell’organizzazione di categoria esercitano personalmente un’attività ineren-
-
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6465).
 
-Organizzazioni di categoria e di produttori
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
 
-te alla produzione, alla trasformazione o al commercio del prodotto o del
-gruppo di prodotti in questione;
-e.
+d.
 
-Art. 5
+almeno i tre quarti dei rappresentanti dei produttori, degli addetti alla trasformazione ed eventualmente dei commercianti in seno all’assemblea
+dell’organizzazione di categoria esercitano personalmente un’attività inerente alla produzione, alla trasformazione o al commercio del prodotto o del
+gruppo di prodotti in questione;
+
+e.
 
 i rappresentanti in seno all’assemblea dell’organizzazione di categoria sono
 nominati dall’assemblea della loro organizzazione o dall’insieme dei membri al loro livello.
+
+Art. 5
+
 Rappresentatività delle organizzazioni di produttori
 
 Un’organizzazione di produttori è considerata rappresentativa se:
@@ -207,9 +209,6 @@ Consiglio federale la sua estensione.
 2 Un’organizzazione di produttori deve prendere decisioni a maggioranza dei due
 
 terzi.
-3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
-
-terzi a livello della produzione, della trasformazione ed eventualmente del commercio.
 
 3
 
@@ -217,6 +216,9 @@ terzi a livello della produzione, della trasformazione ed eventualmente del comm
 
 Agricoltura
 
+3 Un’organizzazione di categoria deve prendere decisioni a maggioranza dei due
+
+terzi a livello della produzione, della trasformazione ed eventualmente del commercio.
 4 Se un’azienda possiede due terzi o più dei voti disponibili al suo livello, si tiene
 
 conto dei voti degli altri votanti dello stesso livello.
@@ -275,22 +277,21 @@ all’articolo 1 capoverso 1 lettera f.
 possono riferirsi a una durata massima di quattro anni. Le domande concernenti le
 misure volte ad adeguare la produzione e l’offerta alle esigenze del mercato possono
 riferirsi a una durata massima di due anni. Le organizzazioni di categoria e le
-organizzazioni di produttori possono chiedere al Consiglio federale una proroga
-dell’estensione al termine di un nuovo esame.4
 3
-4
 
 4
 
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6465).
-Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
 
-Organizzazioni di categoria e di produttori
-
-Art. 9
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
+
+organizzazioni di produttori possono chiedere al Consiglio federale una proroga
+dell’estensione al termine di un nuovo esame.4
+Art. 9
 
 Pubblicazione delle domande
 
@@ -343,16 +344,11 @@ contributivo dei non membri, il contributo dei non membri è ridotto in modo cor
 modifiche dei contributi. Il Dipartimento federale dell’economia adegua l’allegato in
 modo corrispondente. 6
 
-3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
-
-benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
-4 Le organizzazioni di categoria e le organizzazioni di produttori tengono un conto
-
-separato il cui controllo è affidato ad un organo di revisione indipendente.
-
+4
 5
 6
 
+Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5581).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
@@ -361,9 +357,16 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 5
 
 919.117.72
-Art. 12
 
 Agricoltura
+
+3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
+
+benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
+4 Le organizzazioni di categoria e le organizzazioni di produttori tengono un conto
+
+separato il cui controllo è affidato ad un organo di revisione indipendente.
+Art. 12
 
 Esecuzione delle misure
 
@@ -410,7 +413,18 @@ Disposizioni transitorie
 
 Il nuovo diritto si applica alle domande pendenti al momento dell’entrata in vigore
 della presente ordinanza.
+7
+
+6
+
+[RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
+
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
+
 Art. 17
+
+919.117.72
 
 Entrata in vigore
 
@@ -418,26 +432,23 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 7
 
-6
-
-[RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
-
-Organizzazioni di categoria e di produttori
-
 919.117.72
+
+Agricoltura
+
 Allegato 18
 (art. 10)
 
-Organizzazione di categoria del Gruyère
+A. Organizzazione di categoria Interprofession du Gruyère
 1. Marcatura
 In occasione della fabbricazione ogni forma di formaggio deve essere marchiata
 sullo scalzo (superficie laterale) con un marchio comprendente almeno il numero di
 ammissione del luogo di fabbricazione e le denominazioni Gruyère o Gruyère
 d’alpage.
 2 Sistema di sanzioni
-2.1 I produttori di Gruyère che non sono membri dell’organizzazione di categoria
-del Gruyère e non soddisfano le esigenze dell’elenco degli obblighi della DOCGruyère per quanto concerne il tenore d’acqua o di materia grassa o la tassazione
-devono pagare i seguenti importi.
+2.1 I produttori di Gruyère che non sono membri dell’Interprofession du Gruyère e
+non soddisfano le esigenze dell’elenco degli obblighi della DOC-Gruyère per quanto
+concerne il tenore d’acqua o di materia grassa o la tassazione devono pagare i seguenti importi.
 fr./100 kg
 
 Tenore medio di acqua delle partite superiore al massimo
@@ -468,29 +479,31 @@ Tassazione
 100.–
 150.–
 
-2.2 L’organizzazione di categoria del Gruyère è incaricata di incassare gli importi.
+2.2 L’Interprofession du Gruyère è incaricata di incassare gli importi.
 2.3 Dopo deduzione delle spese per l’incasso, gli importi sono versati alla Confederazione.
 
 8
 
-Aggiornato dal n. I dell’O del 26 nov. 2003 (RU 2003 4983), dal n. II cpv. 1 dell’O del
-23 nov. 2005 (RU 2005 5581) e dal n. II dell’O del 14 nov. 2007, in vigore dal
-1° gen. 2008 (RU 2007 6465).
+8
 
-7
+Aggiornato dal n. I dell’O del 26 nov. 2003 (RU 2003 4983), dal n. II cpv. 1 dell’O del
+23 nov. 2005 (RU 2005 5581), dal n. II dell’O del 14 nov. 2007 (RU 2007 6465) e dal
+n. I dell'O del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 677).
+
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
 
-Agricoltura
-
-3 Informazioni concernenti gli altri formaggi fabbricati nei caseifici che
+3. Informazioni concernenti gli altri formaggi fabbricati nei caseifici che
 producono Gruyère
-In caso di procedimento legale, i produttori di Gruyère indicano, su richiesta,
-all’organizzazione di categoria del Gruyère i quantitativi di altro formaggio fabbricati, il nome dell’acquirente e la denominazione con la quale è venduto il prodotto.
+In caso di procedimento legale, i produttori di Gruyère indicano, su richiesta, all’
+Interprofession du Gruyère i quantitativi di altro formaggio fabbricati, il nome
+dell’acquirente e la denominazione con la quale è venduto il prodotto.
 4. Trasmissione di dati
 4.1. Per ogni produttore di Gruyère o di «altro formaggio a pasta dura, grasso»
-(lettera d), giusta la lista dei prodotti SAAL, la TSM Fiduciaria (TSM) trasmette
-all’organizzazione di categoria del Gruyère, su richiesta, i seguenti dati:
+(lettera d), giusta la lista dei prodotti SAAL, la TSM Fiduciaria sagl (TSM) trasmette
+all’ Interprofession du Gruyère, su richiesta, i seguenti dati:
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -515,17 +528,205 @@ e.
 il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
 le cui forme hanno un peso compreso fra 15 e 62 chilogrammi.
 
-4.2. L’organizzazione di categoria del Gruyère può trasmettere ai servizi regionali
-di consulenza in materia di economia lattiera nonché alla Stazione di ricerca Agroscope Liebefeld-Posieux (ALP) i dati necessari e i risultati di analisi.
+4.2. L’Interprofession du Gruyère può trasmettere ai servizi regionali di consulenza
+in materia di economia lattiera nonché alla Stazione di ricerca Agroscope LiebefeldPosieux (ALP) i dati necessari e i risultati di analisi.
 5. Validità
 Le misure sono applicabili fino al 31 dicembre 2011.
 
-8
+B. Organizzazione di categoria Interprofessione Latte
+1. Campo d’applicazione
+Le disposizioni si applicano a:
+a.
 
-Organizzazioni di categoria e di produttori
+addetti alla trasformazione di latte di latteria che trasformano in latticini
+almeno 5 milioni di chilogrammi di latte acquistato, proveniente da una produzione convenzionale (latte non biologico) con somministrazione di insilati, latte di regolazione proveniente da caseifici o eccedenze di latte biologico avviate alla trasformazione convenzionale;
+
+b.
+
+organizzazioni di produttori, organizzazioni di produttori-valorizzatore,
+caseifici, commercianti di latte e produttori di latte che vendono latte agli
+addetti alla trasformazione di latte di latteria di cui alla lettera a (fornitori di
+latte).
+
+9
 
 919.117.72
-Allegato 29
+
+Agricoltura
+
+2. Principio
+Gli addetti alla trasformazione di latte di latteria non membri dell’Interprofessione
+Latte (IP Latte) come pure i loro fornitori di latte non membri dell’IP Latte, devono
+partecipare alla gestione dei quantitativi dell’IP Latte per quanto concerne il latte di
+latteria.
+3. Definizioni
+Quantitativo di latte contrattuale: quantitativo di latte convenuto tra un addetto alla
+trasformazione di latte di latteria e i suoi fornitori di latte, fissato in un contratto che
+adempie le condizioni di cui al numero 4.
+Latte di borsa: latte che non può essere commercializzato al livello «latte contrattuale».
+Indice del quantitativo di latte contrattuale: coefficiente di adeguamento stabilito
+dall’IP Latte, laddove il quantitativo di latte contrattuale del 2009 corrisponde
+all’indice 100.
+Quantitativo aggiuntivo: quantitativo di latte commercializzato nell’anno lattiero
+2008/09 (1° maggio 2008–30 aprile 2009) meno il quantitativo di base nell’anno
+lattiero 2008/09 e meno i contingenti supplementari nell’anno lattiero 2008/09.
+4. Livello «latte contrattuale»
+4.1 Il contratto tra l’addetto alla trasformazione di latte di latteria e i suoi fornitori di
+latte deve contenere un accordo sul quantitativo di latte contrattuale e i prezzi del
+latte.
+4.2 L’accordo sul quantitativo deve essere concluso per un anno civile.
+4.3 La gestione dei quantitativi è a cura dell’IP Latte mediante la determinazione
+dell’indice del quantitativo di latte contrattuale. Gli addetti alla trasformazione di
+latte di latteria e i loro fornitori di latte devono adeguare il loro quantitativo di latte
+contrattuale in base all’indice del quantitativo di latte contrattuale stabilito trimestralmente dall’IP Latte. In caso di riduzione dell’indice, la riduzione viene applicata
+nella misura dell’80 per cento (in kg di latte) sul quantitativo aggiuntivo che rientra
+nel quantitativo di latte contrattuale e nella misura del 20 per cento (in kg di latte)
+sul rimanente quantitativo di latte contrattuale.
+4.4 D’intesa con tutti i fornitori di latte, un addetto alla trasformazione di latte di
+latteria può convenire un adeguamento che deroga dalle disposizioni di cui al
+numero 4.3. L’adeguamento del quantitativo di latte contrattuale stabilito dall’IP
+Latte deve essere in ogni caso rispettato globalmente.
+5. Livello «latte di borsa»
+5.1 Il latte che non può essere commercializzato al livello «latte contrattuale» deve
+essere contrattato nella borsa del latte (piattaforma commerciale).
+
+10
+
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
+
+919.117.72
+
+5.2 Gli addetti alla trasformazione di latte di latteria e i loro fornitori di latte devono
+contrattare tale latte sulla piattaforma commerciale gestita dall’IP Latte, rispettando
+il regolamento di borsa del 27 novembre 20099 dell’IP Latte.
+5.3 Al di fuori della piattaforma commerciale, gli addetti alla trasformazione di latte
+di latteria possono acquistare latte di borsa direttamente da organizzazioni di produttori-valorizzatore, caseifici, produttori di latte, fornitori di latte biologico avviato alla
+trasformazione convenzionale nonché da altri addetti alla trasformazione di latte di
+latteria, se pagano il prezzo commerciale medio stabilito dalla piattaforma commerciale per la settimana in cui avviene la fornitura di latte. Se non è disponibile un
+prezzo medio di borsa settimanale, va pagato l’ultimo prezzo commerciale medio
+settimanale stabilito dalla piattaforma commerciale.
+6. Tassa per il latte di borsa contrattato al di sotto della soglia di prezzo
+6.1 Per il latte di borsa contrattato a un prezzo inferiore alla soglia di prezzo definita
+dall’IP Latte, gli addetti alla trasformazione di latte di latteria devono pagare una
+tassa di 20 centesimi il chilogrammo di latte.
+6.2 La soglia di prezzo è fissata dall’IP Latte in base al regolamento di borsa del
+27 novembre 2009 dell’IP Latte.
+6.3 Previa deduzione dei costi per l’incasso, gli importi vanno versati alla Confederazione.
+7. Obblighi di notifica
+7.1 Gli addetti alla trasformazione di latte di latteria e i loro fornitori di latte devono
+notificare alla TSM:
+a.
+
+entro il 1° marzo, il quantitativo di latte contrattuale per l’anno civile in
+corso e la durata del contratto;
+
+b.
+
+entro due mesi dall’entrata in vigore di una modifica dell’indice del quantitativo di latte contrattuale, gli adeguamenti del quantitativo di latte contrattuale;
+
+c.
+
+mensilmente o al più tardi due mesi dopo la fine di un trimestre, gli acquisti
+e le vendite di latte contrattuale realmente effettuati per ogni partner nel
+quadro del latte contrattuale;
+
+d.
+
+mensilmente o al più tardi due mesi dopo la fine di un trimestre, gli acquisti
+e le vendite di latte di borsa realmente effettuati;
+
+e.
+
+mensilmente o al più tardi due mesi dopo la fine di un trimestre, gli acquisti
+e le vendite realmente effettuati a un prezzo inferiore alla soglia di prezzo
+definita dall’IP Latte.
+
+7.2 Gli obblighi di notifica di cui al numero 7.1 non si applicano ai produttori di
+latte.
+
+9
+
+Il regolamento di borsa può essere richiesto all’IP Latte e consultato sul sito Internet
+www.milchclick.ch
+
+11
+
+919.117.72
+
+Agricoltura
+
+7.3 La TSM rende accessibili all’IP Latte i quantitativi di latte contrattuale nonché
+gli acquisti e le vendite di latte contrattuale e di latte di borsa realmente effettuati in
+forma tale da non poter risalire alle singole imprese e organizzazioni.
+7.4 La TSM può accordare accesso ai dati delle imprese e delle organizzazioni di
+non membri a un tribunale arbitrale dell’IP Latte, indipendente e legato al segreto
+professionale, composto di persone non attive nel mercato del latte.
+8. Sistema di sanzioni
+8.1 Le sanzioni vengono irrogate esclusivamente in relazione al quantitativo di latte
+che non adempie le disposizioni.
+8.2 Agli addetti alla trasformazione di latte di latteria e ai fornitori di latte che non
+adempiono le condizioni poste ai contratti di cui ai numeri 4.1 e 4.2 viene concesso,
+per scritto, un termine di 30 giorni affinché provvedano all’adempimento e addebitato un importo di 500 franchi. Dopo la scadenza del termine, il latte deve essere
+contrattato come latte di borsa.
+8.3 Gli addetti alla trasformazione di latte di latteria e i fornitori di latte che non
+adempiono le disposizioni per l’adeguamento dei quantitativi di latte contrattuale di
+cui ai numeri 4.3 e 4.4 devono versare un importo di 10 centesimi il chilogrammo di
+latte. Una prima contravvenzione alle disposizioni comporta un ammonimento
+scritto.
+8.4 Gli addetti alla trasformazione di latte di latteria e i fornitori di latte che non
+adempiono le disposizioni sul latte di borsa di cui al numero 5 devono versare un
+importo di 10 centesimi il chilogrammo di latte. Una prima contravvenzione alle
+disposizioni comporta un ammonimento scritto.
+8.5 Gli addetti alla trasformazione di latte di latteria e i fornitori di latte che non
+adempiono gli obblighi di notifica di cui al numero 7 vengono esortati, mediante
+diffida scritta per ogni notifica non pervenuta, ad adempiere l’obbligo di notifica
+entro i termini indicati di seguito e a versare i seguenti importi:
+a.
+
+prima diffida con termine di 30 giorni: 200 franchi;
+
+b.
+
+seconda diffida con termine di 20 giorni: 500 franchi;
+
+c.
+
+terza diffida con termine di 10 giorni: 20 000 franchi.
+
+8.6 Le sanzioni sono irrogate dall’IP Latte.
+8.7 Previa deduzione dei costi per l’incasso, gli importi vanno versati alla Confederazione.
+9. Trasmissione di dati
+L’Ufficio federale trasmette all’IP Latte, su richiesta, i seguenti dati:
+
+12
+
+a.
+
+il quantitativo di base, il quantitativo dei contingenti supplementari e il
+quantitativo supplementare per l’anno lattiero 2008/09 per organizzazione di
+produttori e per organizzazione di produttori-valorizzatore;
+
+b.
+
+il quantitativo di latte commercializzato nell’anno lattiero 2008/09 per organizzazione di produttori e per organizzazione di produttori-valorizzatore.
+
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
+
+919.117.72
+
+10. Validità
+L’obbligo di partecipare alla gestione dei quantitativi dell’IP Latte è applicabile fino
+al 31 dicembre 2010.
+
+13
+
+919.117.72
+
+Agricoltura
+
+Allegato 210
 (art. 11)
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
@@ -572,18 +773,19 @@ indire un bando di concorso.
 2.5 Nel rapporto annuale di cui all’articolo 13 devono essere illustrati all’attenzione
 dell’Amministrazione i mezzi impiegati per ogni singola azienda.
 
-9
+10
+
+14
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005 (RU 2005 5581). Aggiornato dal
 n. I dell’O del 12 set. 2007 (RU 2007 4665), dal n. II dell’O del 14 nov. 2007 (RU 2007
-6465), dal n. I delle O del 25 feb. 2009 (RU 2009 883) e del 18 nov. 2009, in vigore dal
-1° dic. 2009 (RU 2009 5883).
+6465), dal n. I delle O del 25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883)
+e del 17 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 677).
 
-9
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
-
-Agricoltura
 
 2.6 Il contributo versato conformemente al numero 1 lettera b deve essere impiegato
 per le seguenti misure di solidarietà internazionali, nazionali o regionali intese a
@@ -638,9 +840,6 @@ per l’importo di cui al numero 1 lettera b, fino al 31 dicembre 2011.
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
 I non membri devono versare all’Unione svizzera dei contadini (USC), quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seguenti contributi:
-
-10
-
 a.
 
 9 centesimi per ogni animale nato della specie bovina;
@@ -657,15 +856,16 @@ d.
 
 1 centesimo per ogni animale nato della specie caprina.
 
-Organizzazioni di categoria e di produttori
+15
 
 919.117.72
+
+Agricoltura
 
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
 marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1
-dell’ordinanza del 7 dicembre 199810 sulla promozione dello smercio.
-
+dell’ordinanza del 7 dicembre 199811 sulla promozione dello smercio.
 3. Trasmissione di dati
 L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentori di animali
 nonché i rispettivi effettivi di bestiame.
@@ -693,7 +893,9 @@ del 7 dicembre 1998 sulla promozione dello smercio.
 3. Trasmissione dei dati
 L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
 
-10
+11
+
+16
 
 a.
 
@@ -710,11 +912,10 @@ rispettivi quantitativi importati.
 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio
 di prodotti agricoli (RS 916.010).
 
-11
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
-
-Agricoltura
 
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
@@ -779,13 +980,14 @@ g.
 il quantitativo di latte trasformato in «formaggio a pasta dura, materia prima
 per formaggio fuso, grasso» le cui forme pesano di più di 70 chilogrammi.
 
-4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
-12
-
-Organizzazioni di categoria e di produttori
+17
 
 919.117.72
+
+Agricoltura
+
+4. Validità
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
 E. Organizzazione di categoria del Vacherin Fribourgeois
 1. Importo dei contributi
@@ -839,14 +1041,14 @@ le cui forme hanno un peso compreso fra 5 e 12 chilogrammi.
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
-F. …
+18
 
-13
+Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
+di produttori
 
 919.117.72
 
-Agricoltura
-
+F. …
 G. Organizzazione di produttori Produttori svizzeri di bestiame bovino
 PSBB
 1. Importo dei contributi
@@ -874,4 +1076,53 @@ il numero di animali della specie bovina detenuto mediamente da un detentore di 
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2010.
 
-14
+H. Organizzazione di categoria Interprofessione Latte
+1. Importo dei contributi
+I non membri indicati di seguito devono versare i seguenti contributi all’Interprofessione Latte (IP Latte) in qualità di organizzazione di categoria giusta l’articolo 2 capoverso 1:
+a.
+
+fabbricanti di burro che nell’anno civile 2009 hanno fabbricato oltre 5 tonnellate di burro: 1 franco il chilogrammo di grasso nella panna trasformata in
+burro;
+
+b.
+
+produttori di latte: 1 centesimo il chilogrammo di latte commercializzato.
+
+19
+
+919.117.72
+
+Agricoltura
+
+2. Utilizzazione dei contributi
+I contributi versati giusta il numero 1 devono essere impiegati per la promozione
+temporanea dello smercio di burro.
+3. Trasmissione di dati
+La TSM trasmette all’IP Latte, su richiesta, i seguenti dati:
+a.
+
+gli indirizzi degli addetti alla trasformazione di latte, dei venditori diretti e
+dei fabbricanti di burro;
+
+b.
+
+il quantitativo di latte che i produttori hanno venduto agli addetti alla valorizzazione del latte nel periodo fino al 30 aprile 2010;
+
+c.
+
+il quantitativo di burro fabbricato dai fabbricanti di burro nel 2009 e nel
+periodo dal 1° maggio 2010 al 31 agosto 2010.
+
+4. Validità
+L’obbligo contributivo per i non membri si applica:
+
+20
+
+a.
+
+per il contributo di cui al numero 1 lettera a, dal 1° maggio 2010 al 31 agosto
+2010;
+
+b.
+
+per il contributo di cui al numero 1 lettera b, fino al 30 aprile 2010.
