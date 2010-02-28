@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/561"
 title: "Verordnung vom 22. Juni 2006 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20070701-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung)
-vom 22. Juni 2006 (Stand am 1. Juli 2007)
+vom 22. Juni 2006 (Stand am 1. März 2010)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institut),
 gestützt auf Artikel 65 Absätze 4 und 5 und 72 Buchstabe f des Heilmittelgesetzes
@@ -92,8 +92,8 @@ Zuschlag
 
 In Fällen, in denen ein erhöhter Verwaltungsaufwand entsteht, namentlich weil die
 Unterlagen zu einem Gesuch mangelhaft sind, erhebt das Institut für den bei der
-Bearbeitung entstehenden Mehraufwand einen pro Arbeitsstunde bemessenen
-Zuschlag gemäss Anhang Ziffer V auf den Pauschalgebühren gemäss Anhang Ziffern I–IV.
+Bearbeitung entstehenden Mehraufwand einen pro Arbeitsstunde bemessenen Zuschlag gemäss Anhang Ziffer V auf den Pauschalgebühren gemäss Anhang Ziffern
+I–IV.
 Art. 5
 
 Auslagen
@@ -168,8 +168,8 @@ sungsinhaberin fest.
 2 Die Zulassungsinhaberin hat für jedes Kalenderjahr eine Selbstdeklaration einzu-
 
 reichen. Diese enthält die Anzahl der in der Schweiz in jeder Preisstufe in Verkehr
-gebrachten Arzneimittelpackungen und Einheiten von Transplantationsprodukten
-und die entsprechenden Belege.8
+gebrachten Arzneimittelpackungen und Einheiten von Transplantatprodukten und
+die entsprechenden Belege.8
 3 Reicht sie die Selbstdeklaration trotz Mahnung nicht oder unvollständig ein, so
 
 schätzt das Institut die gemäss Absatz 2 zu deklarierenden Werte und nimmt die
@@ -179,8 +179,7 @@ Art. 9
 Voraussichtliche Kosten
 
 Erfordert ein Verwaltungsakt einen aussergewöhnlichen Aufwand, so unterrichtet
-das Institut die gebührenpflichtige Person vorgängig über die voraussichtliche
-Gebühr.
+das Institut die gebührenpflichtige Person vorgängig über die voraussichtliche Gebühr.
 Art. 10
 
 Rechnungsstellung und Gebührenverfügung
@@ -333,6 +332,7 @@ g.
 2 Prüfung eines Gesuchs um vereinfachte Zulassung eines:
 
 10
+
 11
 
 a.
@@ -369,8 +369,9 @@ Artikel 12 VAM
 
 3 000.–
 
-Bereinigt gemäss Ziff. II der V des Instituts vom 15. März 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2041).
+Bereinigt gemäss Ziff. II der V des Instituts vom 15. März 2007 (AS 2007 2041)
+und Anhang der Allergenverordnung vom 11. Dez. 2009, in Kraft seit 1. März 2010
+(SR 812.216.2).
 SR 812.212.21
 
 5
@@ -395,6 +396,10 @@ h.
 
 Arzneimittels nach anerkanntem Formularium
 
+1 500.–
+500.–
+3 000.–
+
 i.
 
 Arzneimittels nach eigener Formel
@@ -413,9 +418,33 @@ Arzneimittels gegen lebensbedrohende Krankheiten
 
 3 000.–
 
-1 500.–
+l.
+
+Epikutan- oder Patchtests
+
+100.–
+
+m. Intrakutan-, Prick- oder Provokationstests
+
 500.–
+
+n.
+
+170.–
+
+Anschlusspräparats zur In-vivo-Diagnose
+
+o.
+
+Allergenpräparats für die spezifische Immuntherapie
+
 3 000.–
+
+p.
+
+Anschlusspräparats für die spezifische Immuntherapie
+
+1 000.–
 
 3 Prüfung eines Gesuchs um Zulassung eines Arzneimittels im Melde-
 
@@ -432,8 +461,6 @@ eines Master-Dossiers für homöopathische oder
 anthroposophische Arzneimittel
 
 1 000.–
-
-b.
 
 eines Firmenbasisdossiers für homöopathische,
 anthroposophische oder asiatische Arzneimittel
@@ -466,8 +493,6 @@ f.
 
 der Qualitätsspezifikationen im Rahmen eines Chargenfreigabegesuchs
 
-2 000.–
-
 g.
 
 eines Plasmapools im Rahmen eines Chargenfreigabegesuchs
@@ -478,14 +503,24 @@ eines aktualisierten Plasma-Master File (PMF)
 
 2 000.–
 
-300.–
-
 i.
 
 eines Periodic Safety Update Report (PSUR)
 
 2 000.–
 
+b.
+
+6
+
+2 000.–
+300.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
 5 Prüfung eines Gesuchs um Durchführung des beschleunigten
 
 Zulassungsverfahrens für ein Arzneimittel
@@ -515,14 +550,6 @@ einer Zulassung für ein Herstellungsverfahren
 
 8 Prüfung eines Gesuchs um Änderung:
 
-6
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-Franken
-
 a.
 
 eines Arzneimittels mit wissenschaftlicher Begutachtung
@@ -551,6 +578,37 @@ e.
 
 der Angaben und Texte auf Behälter und Packungsmaterial
 eines Arzneimittels (exkl. Packungsbeilage)
+
+250.–
+
+f.
+
+eines Epikutan- oder Patchtests
+
+50.–
+
+g.
+
+eines Intrakutan-, Prick- oder Provokationstests
+
+250.–
+
+h.
+
+jedes weiteren Allergenpräparats zur In-vivo-Diagnose im
+Rahmen eines Sammelgesuchs
+
+25.–
+
+i.
+
+eines Allergenpräparats für die spezifische Immuntherapie
+
+1 000.–
+
+j.
+
+jedes weiteren Allergenpräparats für die spezifische Immuntherapie im Rahmen eines Sammelgesuchs
 
 250.–
 
@@ -604,6 +662,14 @@ der gleichen Werbung für jedes weitere Arzneimittel
 
 250.–
 
+7
+
+812.214.5
+
+Heilmittel
+
+Franken
+
 e.
 
 der Änderung einer bewilligungspflichtigen Werbung
@@ -611,12 +677,12 @@ für Arzneimittel
 
 400.–
 
+f.
+
 der Ein- oder Ausfuhr eines Arzneimittels, von Blut oder
 eines Blutprodukts
 
 100.–
-
-f.
 
 11 Prüfung eines Gesuchs um Umteilung in eine andere
 
@@ -655,21 +721,34 @@ Arzneimittel
 
 500.–
 
+d.
+
 von Einzelmeldungen für homöopathische, anthroposophische
 oder asiatische Arzneimittel ohne Indikation für jedes weitere
 Arzneimittel
 
 10.–
 
-d.
+e.
 
-7
+der Zulassung eines Allergenpräparats zur In-vivo-Diagnose
 
-812.214.5
+25.–
 
-Heilmittel
+f.
 
-Franken
+der Zulassung eines Allergenpräparats für die spezifische
+Immuntherapie
+
+200.–
+
+g.
+
+der Zulassung eines Anschlusspräparats für die spezifische
+Immuntherapie
+
+100.–
+
 13 Entgegennahme einer Meldung:
 
 a.
@@ -685,13 +764,20 @@ c.
 
 für einen klinischen Versuch mit einem Arzneimittel
 
+d.
+
+für die Änderung eines Allergenpräparats zur In-vivo-Diagnose
+
 500.–
 250.–
 1 000.–
+25.–
 
 14 Ausstellen oder Bestätigen:
 
 a.
+
+8
 
 eines Betriebs-, Chargenfreigabe-, Einfuhr- oder
 Ausfuhrzertifikats
@@ -709,6 +795,10 @@ c.
 einer Beilage zu einem Zertifikat
 
 100.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
 
 Ia. Gebühren für Transplantatprodukte
 Franken
@@ -779,8 +869,6 @@ Release eines Transplantatprodukts
 
 6 Prüfung eines Gesuchs um Änderung:
 
-8
-
 a.
 
 eines Transplantatprodukts im beschleunigten Verfahren
@@ -792,11 +880,6 @@ einer Zulassung für ein Herstellungsverfahren
 5 000.–
 500.–
 
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-Franken
 7 Prüfung eines Gesuchs um Änderung:
 
 a.
@@ -826,15 +909,24 @@ Transplantatprodukt für seltene Krankheiten
 
 a.
 
-b.
-
 eines klinischen Versuchs der somatischen Gentherapie mit
 Transplantatprodukten, die gentechnisch veränderte Mikroorganismen enthalten
+
+2 000.–
+
+9
+
+812.214.5
+
+Heilmittel
+
+Franken
+
+b.
+
 der Änderung eines klinischen Versuchs der somatischen
 Gentherapie mit Transplantatprodukten oder mit Transplantatprodukten, die gentechnisch veränderte Mikroorganismen
 enthalten
-
-2 000.–
 
 500.–
 
@@ -858,13 +950,13 @@ a.
 
 für die Änderung eines Transplantatprodukts
 
+200.–
+
 b.
 
 für einen klinischen Versuch mit einem Transplantatprodukt
 
 1 000.–
-
-200.–
 
 c.
 
@@ -892,12 +984,6 @@ c.
 einer Beilage zu einem Zertifikat
 
 100.–
-
-9
-
-812.214.5
-
-Heilmittel
 
 II. Gebühren für Medizinprodukte
 Franken
@@ -929,7 +1015,13 @@ für das Inverkehrbringen eines nicht konformen Medizinprodukts
 
 produkt
 
+10
+
 300.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
 
 III. Gebühren für Tierarzneimittel
 Franken
@@ -953,13 +1045,12 @@ a.
 
 wichtigen Arzneimittels für seltene Krankheiten
 
-500.–
-
 b.
 
 Arzneimittels gegen lebensbedrohende Krankheiten
 (Art. 9 Abs. 4 HMG)
 
+500.–
 500.–
 
 c.
@@ -996,8 +1087,6 @@ von Änderungen einer Präparate-Monografie
 
 5 Prüfung eines Gesuchs um Änderung:
 
-10
-
 a.
 
 eines Arzneimittels mit wissenschaftlicher Begutachtung
@@ -1015,12 +1104,6 @@ c.
 jedes weiteren Arzneimittel im Rahmen eines Sammelgesuchs
 
 125.–
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-Franken
 
 d.
 
@@ -1064,6 +1147,14 @@ Ausfuhrzertifikats
 
 100.–
 
+11
+
+812.214.5
+
+Heilmittel
+
+Franken
+
 b.
 
 eines Produktzertifikats
@@ -1081,6 +1172,8 @@ Franken
 1 Prüfung eines Gesuchs um Erteilung oder Erneuerung einer
 
 Betriebsbewilligung für:
+
+12
 
 12
 
@@ -1147,16 +1240,6 @@ der Vorläuferverordnung vom 29. Mai 199612
 
 200.–
 
-SR 812.121.3
-
-11
-
-812.214.5
-
-Heilmittel
-
-Franken
-
 k.
 
 die Beimischung von Tierarzneimitteln auf betriebseigenen
@@ -1193,6 +1276,13 @@ Ausland
 
 500.–
 
+SR 812.121.3
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
 2 Prüfung eines Gesuchs um Änderung einer Betriebsbewilligung oder
 
 Entgegennahme der Meldung einer wesentlichen Änderung an Anlagen,
@@ -1299,39 +1389,36 @@ Ausland
 
 bzw. Inspektorin
 
-12
-
 800.–
 
-812.214.5
-
-Heilmittel-Gebührenverordnung
-
-Franken
 4 Prüfung eines Gesuchs um Bewilligung der Einfuhr oder Ausfuhr
 
 von Betäubungsmitteln, psychotropen Stoffen, Vorläufern oder
 anderen Chemikalien, die zur Herstellung von Betäubungsmitteln und
 psychotropen Stoffen verwendet werden:
 a.
+b.
+c.
 
 für einmalige Einfuhr oder Ausfuhr mit einem Warenwert
 bis zu 100 Franken
 
 50.–
 
-b.
-
 für einmalige Einfuhr oder Ausfuhr mit einem Warenwert
 über 100 Franken
 
 100.–
 
-c.
-
 für generelle Einfuhr oder Ausfuhr
 
 200.–
+
+13
+
+812.214.5
+
+Heilmittel
 
 V. Verwaltungsgebühren pro Stunde
 Franken
@@ -1340,7 +1427,7 @@ Verwaltungsgebühr nach Aufwand pro Stunde
 
 200.–
 
-VI. Verkaufsabgabe auf Arzneimitteln
+VI. Verkaufsabgabe auf Arzneimitteln und Transplantatprodukten
 Stufe
 
 1
@@ -1358,6 +1445,8 @@ Stufe
 13
 14
 15
+
+14
 
 Fabrikabgabepreis des Arzneimittels
 oder Transplantatprodukts
@@ -1399,11 +1488,3 @@ ab 1000
 2.1
 3.1
 5
-
-13
-
-812.214.5
-
-14
-
-Heilmittel

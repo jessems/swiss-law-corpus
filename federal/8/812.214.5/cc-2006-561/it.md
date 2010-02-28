@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/561"
 title: "Ordinanza del 22 giugno 2006 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20070701-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per gli agenti terapeutici
 812.214.5
 
 (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)
-del 22 giugno 2006 (Stato 1° luglio 2007)
+del 22 giugno 2006 (Stato 1° marzo 2010)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
 visti gli articoli 65 capoversi 4 e 5 nonché 72 lettera f della legge del
@@ -188,9 +188,9 @@ Fatturazione e decisione relativa all’emolumento
 1 L’Istituto allestisce la fattura dell’emolumento immediatamente dopo l’esecuzione
 
 dell’atto amministrativo.
-2 La tassa per la vendita è riscossa all’inizio di ogni anno civile per l’anno preceden-
+2 La tassa per la vendita è riscossa all’inizio di ogni anno civile per l’anno prece-
 
-te.
+dente.
 3 In caso di controversia sulla fattura l’Istituto emana una decisione.
 
 Art. 11
@@ -279,8 +279,6 @@ a.
 
 medicamento a base di un principio attivo nuovo
 
-25 000.–
-
 b.
 
 medicamento a base di un principio attivo nuovo
@@ -331,9 +329,12 @@ di una modalità di applicazione con procedura accelerata
 
 g.
 
+25 000.–
+
 2 Esame di una domanda per l’omologazione semplificata di un:
 
 10
+
 11
 
 a.
@@ -363,15 +364,10 @@ a base di principi attivi noti
 
 3 000.–
 
-e.
-
-medicamento complementare e fitoterapeutico con indicazione
-secondo l’articolo 12 OM
-
-3 000.–
-
-Aggiornato dal n. II dell’O dell’Istituto del 15 mar. 2007, in vigore dal 1° lug. 2007
-(RU 2007 2041).
+Aggiornato dal n. II dell’O dell’Istituto del 15 mar. 2007 (RU 2007 2041) e dall'all.
+all'O dell’Istituto svizzero per gli agenti terapeutici dell'11 dic. 2009 concernente
+l’omologazione semplificata di preparati di allergeni, in vigore dal 1° mar. 2010
+(RS 812.216.2).
 RS 812.212.21
 
 5
@@ -382,10 +378,19 @@ Sostanze terapeutiche
 
 franchi
 
+e.
+
+medicamento complementare e fitoterapeutico con indicazione
+secondo l’articolo 12 OM
+
+3 000.–
+
 f.
 
 medicamento omeopatico, antroposofico o asiatico senza
 indicazione
+
+1 500.–
 
 g.
 
@@ -397,6 +402,8 @@ h.
 medicamento secondo un Formularium riconosciuto
 
 3 000.–
+
+500.–
 
 i.
 
@@ -416,8 +423,33 @@ medicamento per malattie suscettibili di avere esito letale
 
 3 000.–
 
-1 500.–
+l.
+
+test epicutaneo o patch test
+
+100.–
+
+m. test intracutaneo o prick test o test di provocazione
+
 500.–
+
+n.
+
+preparato affine destinato alla diagnostica in vivo
+
+170.–
+
+o.
+
+preparato di allergeni destinato all’immunoterapia specifica
+
+3 000.–
+
+p.
+
+preparato affine destinato all’immunoterapia specifica
+
+1 000.–
 
 3 Esame di una domanda per l’omologazione di un medicamento con
 
@@ -434,8 +466,6 @@ un modello di dossier per medicamenti omeopatici o
 antroposofici
 
 1 000.–
-
-b.
 
 un dossier di base dell’azienda per medicamenti omeopatici,
 antroposofici o asiatici
@@ -469,14 +499,10 @@ f.
 le specifiche sulla qualità nell’ambito di una domanda
 di liberazione dei lotti
 
-2 000.–
-
 g.
 
 un pool di plasma nell’ambito di una domanda di liberazione
 dei lotti
-
-300.–
 
 h.
 
@@ -490,6 +516,18 @@ un Periodic Safety Update Report (PSUR)
 
 2 000.–
 
+b.
+
+6
+
+2 000.–
+300.–
+
+Emolumenti per gli agenti terapeutici
+
+812.214.5
+
+franchi
 5 Esame di una domanda per l’esecuzione di una procedura accelerata
 
 di omologazione per un medicamento
@@ -505,8 +543,6 @@ con principi attivi noti
 
 7 Esame di una domanda per la modifica di:
 
-6
-
 a.
 
 un medicamento con procedura accelerata
@@ -519,11 +555,6 @@ un’omologazione per un procedimento di fabbricazione
 
 2 000.–
 
-Emolumenti per gli agenti terapeutici
-
-812.214.5
-
-franchi
 8 Esame di una domanda per la modifica di:
 
 a.
@@ -554,6 +585,38 @@ e.
 
 dati e testi apposti su contenitori e confezioni di un
 medicamento (escluso il foglietto illustrativo)
+
+250.–
+
+f.
+
+un test epicutaneo o patch test
+
+50.–
+
+g.
+
+un test intracutaneo o prick test o un test di provocazione
+
+250.–
+
+h.
+
+ogni ulteriore preparato di allergeni destinato alla diagnostica
+in vivo nell’ambito di una domanda collettiva
+
+25.–
+
+i.
+
+un preparato di allergeni destinato all’immunoterapia specifica
+
+1 000.–
+
+j.
+
+ogni ulteriore preparato di allergeni destinato all’immunoterapia
+specifica nell’ambito di una domanda collettiva
 
 250.–
 
@@ -607,6 +670,14 @@ la stessa pubblicità per ogni medicamento aggiuntivo
 
 250.–
 
+7
+
+812.214.5
+
+Sostanze terapeutiche
+
+franchi
+
 e.
 
 la modifica di una pubblicità soggetta all’obbligo di
@@ -658,20 +729,31 @@ senza indicazione per il primo medicamento
 
 500.–
 
-7
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
-
 d.
 
 di notifiche singole per medicamenti omeopatici, antroposofici
 o asiatici senza indicazione per ogni ulteriore medicamento
 
+e.
+
+dell’omologazione di un preparato di allergeni destinato alla
+diagnostica in vivo
+
+f.
+
+dell’omologazione di un preparato di allergeni destinato
+all’immunoterapia specifica
+
+g.
+
+dell’omologazione di un preparato affine destinato
+all’immunoterapia specifica
+
 10.–
+25.–
+
+200.–
+100.–
 
 13 Ricezione di una notifica:
 
@@ -688,11 +770,19 @@ c.
 
 per una sperimentazione clinica con un medicamento
 
+d.
+
+per la modifica di un preparato di allergeni destinato alla
+diagnostica in vivo
+
 500.–
 250.–
 1 000.–
+25.–
 
 14 Rilascio o conferma di:
+
+8
 
 a.
 
@@ -712,6 +802,10 @@ c.
 un allegato a un certificato
 
 100.–
+
+Emolumenti per gli agenti terapeutici
+
+812.214.5
 
 Ia. Emolumenti per espianti standardizzati
 franchi
@@ -781,15 +875,8 @@ standardizzato
 
 di Monitored Release di un espianto standardizzato
 
-8
-
 500.–
 
-Emolumenti per gli agenti terapeutici
-
-812.214.5
-
-franchi
 6 Esame di una domanda per la modifica di:
 
 a.
@@ -830,6 +917,13 @@ standardizzato importante per malattie rare
 
 500.–
 
+9
+
+812.214.5
+
+Sostanze terapeutiche
+
+franchi
 9 Esame di una domanda per l’autorizzazione:
 
 a.
@@ -869,8 +963,6 @@ a.
 
 per la modifica di un espianto standardizzato
 
-200.–
-
 b.
 
 per una sperimentazione clinica con un espianto standardizzato
@@ -881,6 +973,8 @@ c.
 
 per la modifica di una sperimentazione clinica con un espianto
 standardizzato
+
+200.–
 
 200.–
 
@@ -904,12 +998,6 @@ c.
 un allegato a un certificato
 
 100.–
-
-9
-
-812.214.5
-
-Sostanze terapeutiche
 
 II. Emolumenti per dispositivi medici
 franchi
@@ -942,7 +1030,13 @@ non conforme
 
 dispositivo medico
 
+10
+
 300.–
+
+Emolumenti per gli agenti terapeutici
+
+812.214.5
 
 III. Emolumenti per medicamenti veterinari
 franchi
@@ -1006,8 +1100,6 @@ modifiche di una monografia dei preparati
 
 5 Esame di una domanda per la modifica di:
 
-10
-
 a.
 
 un medicamento con perizia scientifica
@@ -1020,12 +1112,6 @@ un medicamento senza perizia scientifica
 
 250.–
 
-Emolumenti per gli agenti terapeutici
-
-812.214.5
-
-franchi
-
 c.
 
 ogni altro medicamento nell’ambito di una domanda collettiva
@@ -1037,10 +1123,9 @@ d.
 dati e testi apposti su contenitori e confezioni di un
 medicamento (escluso il foglietto illustrativo)
 
-125.–
-
 6 Esame di una domanda per la proroga dell’omologazione di
 
+125.–
 250.–
 
 un medicamento
@@ -1084,15 +1169,17 @@ c.
 un allegato a un certificato
 
 100.–
+11
+
+812.214.5
+
+Sostanze terapeutiche
 
 IV. Emolumenti per autorizzazioni di esercizio e ispezioni
 franchi
 1 Esame di una domanda per il rilascio o il rinnovo di un’autorizzazione
 
 di esercizio per:
-
-12
-
 a.
 
 la fabbricazione di medicamenti
@@ -1155,23 +1242,12 @@ dell’ordinanza del 29 maggio 199612 sui precursori
 
 200.–
 
-RS 812.121.3
-
-11
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
-
-k.
-
 l’aggiunta di medicamenti veterinari in impianti propri
 all’azienda
 
 500.–
 
+k.
 l.
 
 la fabbricazione di espianti standardizzati
@@ -1204,6 +1280,11 @@ il commercio di espianti standardizzati dalla Svizzera all’estero
 
 di esercizio o ricezione di una notifica di una modifica importante
 agli impianti, all’attrezzatura o ai procedimenti per:
+
+12
+
+12
+
 a.
 
 la fabbricazione di medicamenti
@@ -1246,6 +1327,14 @@ g.
 la fabbricazione e la lavorazione di stupefacenti
 
 200.–
+
+RS 812.121.3
+
+812.214.5
+
+Emolumenti per gli agenti terapeutici
+
+franchi
 
 h.
 
@@ -1298,10 +1387,9 @@ p.
 
 il commercio di espianti standardizzati dalla Svizzera all’estero
 
-200.–
-
 3 Ispezione per mezza giornata e per ispettore
 
+200.–
 800.–
 
 4 Esame di una domanda per l’autorizzazione di importazione
@@ -1310,28 +1398,18 @@ o di esportazione di stupefacenti, sostanze psicotrope, precursori
 o altre sostanze chimiche impiegate nella fabbricazione di stupefacenti
 e sostanze psicotrope:
 a.
-
-12
+b.
+c.
 
 per un’unica importazione o esportazione con un valore
 delle merci fino a 100 franchi
 
 50.–
 
-812.214.5
-
-Emolumenti per gli agenti terapeutici
-
-franchi
-
-b.
-
 per un’unica importazione o esportazione con un valore
 delle merci oltre 100 franchi
 
 100.–
-
-c.
 
 per l’importazione e l’esportazione generali
 
@@ -1352,16 +1430,6 @@ Livello
 3
 4
 5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
 
 Prezzo di fabbrica per la consegna di un
 medicamento o di un espianto standardizzato
@@ -1377,6 +1445,42 @@ in franchi
 5– 10.99
 11– 16.99
 17– 21.99
+
+–.014
+–.042
+–.084
+–.14
+–.196
+13
+
+812.214.5
+
+Livello
+
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+
+14
+
+Sostanze terapeutiche
+
+Prezzo di fabbrica per la consegna di un
+medicamento o di un espianto standardizzato
+in franchi
+
+Tassa per confezione
+venduta (per unità di
+espianti standardizzati)
+in franchi
+
 22– 27.99
 28– 41.99
 42– 55.99
@@ -1388,11 +1492,6 @@ in franchi
 500–999.99
 a partire da 1000
 
-–.014
-–.042
-–.084
-–.14
-–.196
 –.252
 –.35
 –.49
@@ -1403,11 +1502,3 @@ a partire da 1000
 2.1
 3.1
 5
-
-13
-
-812.214.5
-
-14
-
-Sostanze terapeutiche
