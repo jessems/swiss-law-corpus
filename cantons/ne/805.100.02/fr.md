@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100.02"
 title: "Arrêté portant sur l'adoption des secteurs de protection des eaux"
 lang: "fr"
-version: "1996-02-21"
-source: "https://www.lexfind.ch/tolv/62067/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/62069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11730"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Arrêté
 portant sur l'adoption des secteurs de protection des eaux
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux (LEaux), du 24 janvier 19911),
@@ -32,8 +36,8 @@ arrête:
 
 Article premier La carte établie à l'échelle 1:25.000 représentant les
 secteurs A, B et C de protection des eaux est adoptée.
-Art. 2 1La carte est périodiquement tenue à jour selon les données les plus
-récentes et peut être consultée auprès du service de la protection de
+Art. 25) 1La carte est périodiquement tenue à jour selon les données les plus
+récentes et peut être consultée auprès du service de l'énergie et de
 l'environnement.
 2
 
@@ -53,10 +57,10 @@ nouvelle carte des secteurs de protection des eaux.
 
 Demeurent toutefois réservées les mesures à prendre en application d'un
 règlement de zones S de protection des eaux.
-Art. 4 Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la
-Feuille officielle et inséré dans le Recueil de la législation neuchâteloise.
-FO 1996 No 16
+
+o
+
+FO 1996 N 16
 1)
 RS 814.20
 2)
@@ -65,5 +69,14 @@ RS 814.226.21
 RSN 805.10
 4)
 RSN 805.100
+5)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
+
+805.100.02
+Art. 4 Le Département de la gestion du territoire est chargé de l'application
+du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la
+Feuille officielle et inséré dans le Recueil de la législation neuchâteloise.
+
+2
