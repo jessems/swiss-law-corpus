@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20080801-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Bundesgesetz
 414.110
 
 (ETH-Gesetz)
-vom 4. Oktober 1991 (Stand am 1. August 2008)
+vom 4. Oktober 1991 (Stand am 1. März 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1,2
+gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1, 2
 nach Einsicht in eine Botschaft des Bundesrates vom 14. Dezember 19873,
 beschliesst:
 
@@ -103,7 +103,7 @@ Zusammenarbeit und Koordination
 1 Die ETH und die Forschungsanstalten arbeiten mit andern schweizerischen oder
 
 ausländischen Ausbildungs- und Forschungsinstitutionen zusammen. Sie fördern den
-Austausch von Studierenden und Wissenschaftern und die gegenseitige Anerkennung von Studienleistungen und Diplomen,
+Austausch von Studierenden und Wissenschaftern und die gegenseitige Anerkennung von Studienleistungen und Diplomen.
 2 Sie schliessen zu diesem Zweck privatrechtliche und öffentlichrechtliche Verein-
 
 barungen ab.
@@ -495,8 +495,7 @@ Art. 1830
 
 Wissenschaftliche Veröffentlichungen
 
-In den wissenschaftlichen Veröffentlichungen müssen alle Personen aufgeführt
-werden, die wissenschaftlich mitgearbeitet haben.
+In den wissenschaftlichen Veröffentlichungen müssen alle Personen aufgeführt werden, die wissenschaftlich mitgearbeitet haben.
 Art. 19
 
 Akademische Titel, Venia legendi und Zeugnisse
@@ -818,7 +817,7 @@ Lehre, Forschung und Planung jeder ETH;
 
 b.
 
-am Entscheid über diese Fragen in ihrem Unterrichts- und Forschungseinheiten.
+am Entscheid über diese Fragen in ihren Unterrichts- und Forschungseinheiten.
 
 2 Die Schulleitung sorgt für eine umfassende Information der Hochschulangehöri-
 
@@ -1040,25 +1039,13 @@ Beschwerdeentscheide Beschwerde zu führen, wenn sie in der gleichen Sache als
 erste Instanz verfügt haben. Die Hochschulversammlungen sind zur Beschwerde
 gegen Verfügungen über Gegenstände der Mitwirkung berechtigt.
 
-3 Die ETH-Beschwerdekommission beurteilt Beschwerden gegen Verfügungen der
+3 Gegen Verfügungen der ETH und der Forschungsanstalten kann bei der ETH-
 
-ETH und der Forschungsanstalten betreffend:
-a.
-
-öffentlich-rechtliche Arbeitsverhältnisse;
-
-b.
-
-die Zulassung zum Studium;
-
-c.
-
-das Ergebnis von Prüfungen und Promotionen.
-
+Beschwerdekommission Beschwerde geführt werden. Ausgenommen sind Verfügungen, die sich auf das Verantwortlichkeitsgesetz vom 14. März 195851 stützen.52
 4 Mit der Beschwerde gegen Verfügungen über das Ergebnis von Prüfungen und
 
 Promotionen kann die Unangemessenheit nicht gerügt werden.
-Art. 37a51
+Art. 37a53
 
 ETH-Beschwerdekommission
 
@@ -1078,12 +1065,14 @@ Art. 38
 
 Schutz der ETH-Titel
 
-1 Mit Busse wird bestraft, wer:52
+1 Mit Busse wird bestraft, wer:54
 
 49
 50
 51
 52
+53
+54
 
 a.
 
@@ -1097,6 +1086,9 @@ Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (SR 173.32).
+SR 170.32
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010
+(AS 2010 651 658; BBl 2009 469).
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
@@ -1114,11 +1106,11 @@ verliehen worden.
 
 2 Die Strafverfolgung ist Sache der Kantone.
 
-8. Kapitel:53 Schlussbestimmungen
-1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen54
+8. Kapitel:55 Schlussbestimmungen
+1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen56
 Art. 39
 
-…55
+…57
 
 1 Der Bundesrat übt die Oberaufsicht über die ETH und die Forschungsanstalten aus.
 2 Er erlässt die Ausführungsvorschriften. Er kann die Regelung von Einzelheiten an
@@ -1132,31 +1124,31 @@ Verträge abschliessen.
 rechtlicher Verträge den ETH-Rat an. Vor dem Erlass dienstrechtlicher Vorschriften
 sind die Personalverbände anzuhören.
 
-2. Abschnitt: Änderung bisherigen Rechts56
+2. Abschnitt: Änderung bisherigen Rechts58
 Art. 40
 
-Aufhebung und Änderung bisherigen Rechts57
+Aufhebung und Änderung bisherigen Rechts59
 
 1 Es werden aufgehoben:
 
-53
-54
 55
 56
 57
 58
 59
+60
+61
 
 16
 
 1.
 
-Das Bundesgesetz vom 7. Februar 185458 betreffend die Errichtung einer
+Das Bundesgesetz vom 7. Februar 185460 betreffend die Errichtung einer
 eidgenössischen polytechnischen Schule.
 
 2.
 
-Das Bundesgesetz vom 11. Dezember 196459 über die Zuständigkeit zur
+Das Bundesgesetz vom 11. Dezember 196461 über die Zuständigkeit zur
 Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
 
 Ursprünglich 6. Kap.
@@ -1177,24 +1169,24 @@ ETH-Gesetz
 
 3.
 
-Die Bundesbeschlüsse vom 24. Juni 197060, vom 20. Juni 197561, vom
-21. März 198062 und vom 26. Juni 198563 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
+Die Bundesbeschlüsse vom 24. Juni 197062, vom 20. Juni 197563, vom
+21. März 198064 und vom 26. Juni 198565 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
 
-2 Die nachstehenden Erlasse werden wie folgt geändert:64
+2 Die nachstehenden Erlasse werden wie folgt geändert:66
 
-1. Finanzhaushaltsgesetz vom 6. Oktober 198965
+1. Finanzhaushaltsgesetz vom 6. Oktober 198967
 Art. 1 Abs. 3
 Aufgehoben
 Art. 35 Abs. 2 erster Satz
 …
-2. Forschungsgesetz vom 7. Oktober 198366
+2. Forschungsgesetz vom 7. Oktober 198368
 Art. 16 Abs. 1
 …
-3. Bundesgesetz vom 20. Dezember 196867 über das Verwaltungsverfahren
+3. Bundesgesetz vom 20. Dezember 196869 über das Verwaltungsverfahren
 Art. 71d Bst. i
 …
 
-3. Abschnitt:68
+3. Abschnitt:70
 Übergangsbestimmungen zur Änderung vom 21. März 2003
 Art. 40a
 
@@ -1204,16 +1196,16 @@ Der ETH-Rat wird ermächtigt, die Amtsdauer der ordentlichen und ausserordentlic
 die Überführung in das neue Arbeitsverhältnis zu regeln. Die Regelung bedarf der
 Genehmigung des Bundesrates.
 
-60
-61
 62
 63
 64
 65
-
 66
 67
+
 68
+69
+70
 
 [AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
 [AS 1975 1759]
@@ -1276,15 +1268,15 @@ kel 37 Absatz 1 der ETH-Rat zuständig.
 
 Beschwerden in die Zuständigkeit der ETH-Beschwerdekommission über.
 
-3a. Abschnitt:69
+3a. Abschnitt:71
 Übergangsbestimmungen zur Änderung vom 5. Oktober 2007
 Art. 40e
 Artikel 17a gilt für alle externen Lehraufträge, die ab Inkrafttreten der Änderung
-dieses Gesetzes vom 5. Oktober 200770 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
+dieses Gesetzes vom 5. Oktober 200772 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
 darauf folgende Semester angepasst werden.
 
-69
-70
+71
+72
 
 18
 
@@ -1296,19 +1288,19 @@ AS 2008 431
 
 ETH-Gesetz
 
-4. Abschnitt: Referendum und Inkrafttreten71
+4. Abschnitt: Referendum und Inkrafttreten73
 Art. 41
 
-…72
+…74
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199373
+Datum des Inkrafttretens: 1. Februar 199375
 
-71
-72
 73
+74
+75
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4265 4277; BBl 2002 3465).

@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20080801-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui politecnici federali
 414.110
 
 (Legge sui PF)
-del 4 ottobre 1991 (Stato 1° agosto 2008)
+del 4 ottobre 1991 (Stato 1° marzo 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 e 27sexies della Costituzione federale1;2
@@ -147,7 +147,7 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 Art. 4a9
 
@@ -295,7 +295,7 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 Art. 12
 
@@ -461,7 +461,7 @@ RS 172.220.1
 [RU 2001 707, 2004 5264, 2006 2197 all. n. 13, 2007 2821. RU 2007 2239 art. 27].
 Vedi ora la LF del 20 dic. 2006 su PUBLICA (RS 172.222.1).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 414.110
 
@@ -602,7 +602,7 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 a.
 
@@ -769,7 +769,7 @@ Testo rettificato dalla Commissione di redazione dell’Ass. fed. (art. 58 cpv. 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 Art. 31
 
@@ -903,7 +903,7 @@ realizzazione degli obiettivi.
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 Art. 34b
 
@@ -1022,7 +1022,7 @@ Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 414.110
 
@@ -1039,25 +1039,14 @@ retta dalle disposizioni generali sull’amministrazione della giustizia federal
 decisioni su ricorso nella cause in cui hanno pronunciato come autorità di prima
 istanza. Le assemblee delle scuole sono legittimate a ricorrere contro le decisioni in
 materia di cogestione.
-3 La Commissione di ricorso dei PF giudica i ricorsi contro le decisioni dei PF e
+3 Contro le decisioni dei PF e degli istituti di ricerca può essere interposto ricorso
 
-degli istituti di ricerca in materia di:
-a.
-
-rapporti di lavoro di diritto pubblico;
-
-b.
-
-ammissione agli studi;
-
-c.
-
-esito di esami e promozioni.
-
+alla Commissione di ricorso dei PF. Sono eccettuate le decisioni rette dalla legge del
+14 marzo 195851 sulla responsabilità.52
 4 Nelle procedure di ricorso contro le decisioni in materia di esito di esami e promo-
 
 zioni non può essere invocata l’inadeguatezza.
-Art. 37a51
+Art. 37a53
 
 Commissione di ricorso dei PF
 
@@ -1079,7 +1068,7 @@ Art. 38
 
 Protezione dei titoli conferiti dai PF
 
-1 È punito con la multa chiunque:52
+1 È punito con la multa chiunque:54
 
 a.
 
@@ -1087,12 +1076,18 @@ a.
 50
 51
 52
+53
+54
 
 si fregia del titolo di docente di un PF, senza essere stato nominato a tale funzione;
+
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 Nuovo testo giusta il n. 36 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RS 173.32).
+RS 170.32
+Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010
+(RU 2010 651 658; FF 2009 413).
 Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
@@ -1114,11 +1109,11 @@ si serve di un titolo, tale da far credere che gli sia stato conferito da un PF.
 
 2 Il perseguimento penale spetta ai Cantoni.
 
-Capitolo 8:53 Disposizioni finali
-Sezione 1: Alta sorveglianza, norme d’esecuzione54
+Capitolo 8:55 Disposizioni finali
+Sezione 1: Alta sorveglianza, norme d’esecuzione56
 Art. 39
 
-…55
+…57
 
 1 Il Consiglio federale esercita l’alta sorveglianza sui PF e sugli istituti di ricerca.
 2 Esso emana le norme d’esecuzione. Può delegare il disciplinamento di dettaglio al
@@ -1132,30 +1127,30 @@ dei crediti stanziati.
 dere accordi internazionali. Le associazioni del personale vanno consultate prima di
 emanare norme relative ai rapporti di servizio.
 
-Sezione 2: Modifica del diritto vigente56
+Sezione 2: Modifica del diritto vigente58
 Art. 40
 
-Abrogazione e modifica del diritto vigente57
+Abrogazione e modifica del diritto vigente59
 
 1 Sono abrogate:
 
-53
-54
 55
 56
 57
 58
 59
+60
+61
 
 16
 
 1.
 
-la legge federale del 7 febbraio 185458 sull’istituzione di una Scuola politecnica svizzera;
+la legge federale del 7 febbraio 185460 sull’istituzione di una Scuola politecnica svizzera;
 
 2.
 
-la legge federale dell’11 dicembre 196459 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola
+la legge federale dell’11 dicembre 196461 concernente la competenza di stabilire le prestazioni della Confederazione agli ex-professori della Scuola
 politecnica federale e ai loro superstiti;
 
 Originario capitolo 6.
@@ -1170,30 +1165,30 @@ Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 200
 [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
 [RU 1965 415]
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 3.
 
 414.110
 
-i decreti federali del 24 giugno 197060, 20 giugno 197561, 21 marzo 198062 e
-26 giugno 198563 sui politecnici federali (disciplinamento transitorio).
+i decreti federali del 24 giugno 197062, 20 giugno 197563, 21 marzo 198064 e
+26 giugno 198565 sui politecnici federali (disciplinamento transitorio).
 
-2 Le seguenti leggi sono modificate come segue:64
+2 Le seguenti leggi sono modificate come segue:66
 
-1. Legge federale del 6 ottobre 198965 sulle finanze della Confederazione
+1. Legge federale del 6 ottobre 198967 sulle finanze della Confederazione
 Art. 1 cpv. 3
 Abrogato
 Art. 35 cpv. 2, primo periodo
 …
-2. Legge federale del 7 ottobre 198366 sulla ricerca
+2. Legge federale del 7 ottobre 198368 sulla ricerca
 Art. 16 cpv. 1
 …
-3. Legge federale del 20 dicembre 196867 sulla procedura amministrativa
+3. Legge federale del 20 dicembre 196869 sulla procedura amministrativa
 Art. 71d lett. i
 …
 
-Sezione 3:68
+Sezione 3:70
 Disposizioni transitorie relative alla modifica del 21 marzo 2003
 Art. 40a
 
@@ -1203,16 +1198,16 @@ Il Consiglio dei PF è autorizzato a porre termine in un momento da esso stabili
 mandato dei professori ordinari e straordinari e a disciplinare il passaggio al nuovo
 rapporto di lavoro. Tale disciplinamento deve essere approvato dal Consiglio federale.
 
-60
-61
 62
 63
 64
 65
-
 66
 67
+
 68
+69
+70
 
 [RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
 [RU 1975 1759]
@@ -1269,15 +1264,15 @@ tente a statuire sui ricorsi di cui all’articolo 37 capoverso 1.
 
 competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
 
-Sezione 3a:69 Disposizioni transitorie della modifica del 5 ottobre 2007
+Sezione 3a:71 Disposizioni transitorie della modifica del 5 ottobre 2007
 Art. 40e
 L’articolo 17a si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo
-l’entrata in vigore della modifica della presente legge del 5 ottobre 200770. Gli
+l’entrata in vigore della modifica della presente legge del 5 ottobre 200772. Gli
 incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in
 vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
 
-69
-70
+71
+72
 
 18
 
@@ -1285,23 +1280,23 @@ Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008
 (RU 2008 431 432; FF 2007 1131).
 RU 2008 431
 
-Politecnici federali – LF
+Politecnici federali. LF
 
 414.110
 
-Sezione 4: Referendum ed entrata in vigore71
+Sezione 4: Referendum ed entrata in vigore73
 Art. 41
 
-…72
+…74
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 199373
+Data dell’entrata in vigore: 1° febbraio 199375
 
-71
-72
 73
+74
+75
 
 Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4265 4276; FF 2002 3125).
