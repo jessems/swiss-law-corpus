@@ -1,69 +1,70 @@
 ---
 jurisdiction: "TI"
 number: "142.110"
-title: "Regolamento della legge di applicazione alla Legge sui documenti di identità dei cittadini svizzeri"
+title: "Regolamento della legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri"
 lang: "it"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/111794/it"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/111801/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20773"
 format: "pdf"
 ---
 
+1.2.1.2.1: R della legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri - 9
+febbraio 2010
+
 1.2.1.2.1
 Regolamento
-della legge di applicazione alla Legge sui documenti di identità
-dei cittadini svizzeri
-(del 4 febbraio 2003)
+della legge di applicazione alla legge federale sui documenti
+di identità dei cittadini svizzeri
+(del 9 febbraio 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la legge di applicazione alla Legge federale sui documenti di identità dei cittadini svizzeri,
+richiamata la Legge di applicazione alla legge federale sui documenti di identità dei cittadini svizzeri,
 d e c r e t a :
-Capitolo I
-Autorità competente
-Autorità competenti (art. 2 lett. a)
+Autorità competenti
 1
 Art. 1
 Il Dipartimento delle istituzioni, Sezione della popolazione, Uﬃcio dei permessi (in seguito:
-Ufficio) è l’autorità competente ad applicare la legge.1)
+Uﬃcio) è l’autorità competente ad applicare la legislazione federale e cantonale in materia di documenti
+d’identità dei cittadini svizzeri.
 2
-La Polizia cantonale dell’aeroporto di Lugano-Agno è competente per il rilascio di passaporti provvisori per
-passeggeri in partenza.
-Capitolo II
-Tasse
-Ripartizione delle tasse con i Comuni
-per documenti ordinari (art. 2 lett. d)
-1
+Le Guardie di conﬁne dell’aeroporto di Lugano-Agno sono competenti per il rilascio dei passaporti
+provvisori per passeggeri in partenza.
+3
+I centri regionali di registrazione (in seguito: centri regionali) di Biasca, Locarno, Lugano e Mendrisio
+unitamente all’Ufficio sono competenti per il rilascio dei documenti d’identità ordinari.
+Istruzioni
 Art. 2
-Per l’emissione di ogni documento d’identità i Comuni trattengono i seguenti importi:
-passaporto ordinario per adulti
-fr. 45.--;
-passaporto ordinario per bambini fr. 21.--;
-carta d’identità per adulti
-fr. 31.--;
-carta d’identità per bambini
-fr. 14.--.
-2
-In caso di richiesta contemporanea di passaporto ordinario e carta d’identità i comuni trattengono l’importo
-relativo al passaporto.
-Ripartizione delle tasse con i Comuni
-per passaporti provvisori (art. 2 lett. d)
+
+L’Ufficio può emanare all’attenzione dei centri regionali delle istruzioni vincolanti.
+
+Ripartizione delle tasse con i centri regionali
+per i documenti d’identità ordinari
 1
 Art. 3
-Per l’emissione di ogni passaporto provvisorio i Comuni trattengono fr. 20.--.
+Per l’emissione di ogni documento d’identità i centri regionali trattengono i seguenti importi:
+passaporto ordinario per adulti
+fr. 59.90
+passaporto ordinario per bambini fr. 21.20
+carta d’identità per adulti
+fr. 41.60
+carta d’identità per bambini
+fr. 13.80
 2
-Per i passaporti provvisori rilasciati direttamente dall’Uﬃcio, senza intervento della cancelleria comunale, i
-Comuni non percepiscono alcuna tassa.
-Disposizione abrogativa
+In caso di richiesta contemporanea di passaporto ordinario e carta d’identità i centri regionali trattengono
+l’importo relativo al passaporto.
+Obbligo di autocertificazione
 Art. 4
-È abrogato il Regolamento concernente i documenti di frontiera del 30 novembre 1994.
-Entrata in vigore
+In caso di richiesta di un documento d’identità a favore di minorenni o persone sotto tutela, i
+detentori dell’autorità parentale ed i tutori sono tenuti a sottoscrivere un’autocertiﬁcazione che attesti tale
+rapporto.
+Norma abrogativa
 Art. 5
+È abrogato il Regolamento della legge di applicazione alla Legge sui documenti di identità dei
+cittadini svizzeri del 4 febbraio 2003.
+Entrata in vigore
+Art. 6
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra in vigore il 1° gennaio 2003.
+entra in vigore il 1° marzo 2010.
 
-Pubblicato nel BU 2003, 61.
-
-Note:
-1)
-
-Cpv. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 462.
+Pubblicato nel BU 2010, 56.
