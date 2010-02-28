@@ -1,160 +1,107 @@
 ---
 jurisdiction: "SH"
 number: "744.115"
-title: "Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderungskonzession"
+title: "Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/74091/de"
+version: "2010-03-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/744.115/versions/969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14666"
-format: "pdf"
+format: "lexwork"
 ---
 
 744.115
 
-Verordnung
-über das Bewilligungsverfahren
-nach der Verordnung über die
-Personenbeförderungskonzession 3)
-vom 21. Januar 1997
+Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderung
+
+Vom 02.03.2010 (Stand 01.03.2010)
 
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 1, Art. 6 Abs. 2 sowie Art. 32 bis 36 und 53 Abs. 6
-der Verordnung des Bundesrates über die Personenbeförderungskonzession vom 25. November 1998 (VPK), 3)
-verordnet:
-§ 1
-1
-Das Baudepartement entscheidet über Bewilligungen gemäss Art. Zuständigkeit
-6 Abs. 2 sowie Art. 32 bis 35 VPK. 3)
-2
-Die Aufsicht über die Einhaltung der technischen Anforderungen
-und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder
-Schiffe obliegt dem Strassenverkehrs- und Schifffahrtsamt. 3) Für
-die Aufsicht über die Einhaltung der übrigen Bewilligungsvoraussetzungen ist das Baudepartement 2) zuständig.
-§ 2
-Für die Bewilligungspflicht sowie für die Erteilung, die Erneuerung, Bewilligungsund
-die Übertragung, die Änderung, den Verzicht, den Widerruf und die pflicht
-kantonale
-Dauer von kantonalen Bewilligungen gelten die Bestimmungen des Bewilligungen
-Bundesrechts.
-§ 3
-1
-Bewilligungsgesuche sind dem Baudepartement 2) in zweifacher Gesuche
-Ausfertigung spätestens zwei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
-2
-Die Gesuche haben zu enthalten:
-a) Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers;
-Amtsblatt 1997, S. 107.
-Schaffhauser Rechtsbuch 1997
 
-1/2004
+gestützt auf Art. 7 des Bundesgesetzes über die Personenbeförderung vom 20. März 2009 (PBG) und Art. 7 sowie Art. 30 bis 36 der Verordnung des Bundesrates über die Personenbeförderung vom 4. November 2009 (VPB),
 
-1
+beschliesst:
 
-744.115
+###### § 1 Zuständigkeit
 
-Bewilligungsverfahren nach Automobilkonzessionsverordnung
-b) Zweck der Fahrten;
-c) Angaben über die zu befördernden Personen;
-d) vorgesehene Fahrstrecke mit Bezeichnung der Anfangs- und
-Endpunkte sowie der Haltestellen;
-e) Angaben über die Zahl und die Häufigkeit der Fahrten sowie die
-Zeitspanne, während der die Fahrten ausgeführt werden;
-f) Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden;
-g) Zeitpunkt der vorgesehenen Betriebsaufnahme;
-h) gewünschte Bewilligungsdauer;
-i) eine topographische Karte, auf der Strecke und Haltestellen
-eingezeichnet sind;
-j) Fahrplan und Tarif;
-k) Angaben über die Art und die Zulassung der einzusetzenden
-Fahrzeuge oder Schiffe; 3)
-l) Angaben zur Art der Bewilligung;
-m) bei Änderungen zusätzlich deren Umschreibung;
-n) bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss Buchstabe a – k über den künftigen Inhaber oder die Inhaberin der Bewilligung.
-3
-Das Baudepartement 2) kann weitere Angaben verlangen.
+<sup>1</sup> Das Baudepartement entscheidet über Bewilligungen gemäss Art. 7 PBG und Art. 7 sowie Art. 32 bis 35 VPB.
 
-Fahrbetrieb
+<sup>2</sup> Die Aufsicht über die Einhaltung der technischen Anforderungen und der Zulassungsvorschriften der eingesetzten Fahrzeuge oder Schiffe obliegt dem Strassenverkehrs- und Schifffahrtsamt. Für die Aufsicht über die Einhaltung der übrigen Bewilligungsvoraussetzungen ist das Baudepartement zuständig.
 
-Unterhalts- und
-Meldepflicht
+###### § 2 Bewilligungspflicht und kantonale Bewilligungen
 
-Verzicht
+<sup>1</sup> Für die Bewilligungspflicht sowie für die Erteilung, die Erneuerung, die Übertragung, die Änderung, den Verzicht, den Widerruf und die Dauer von kantonalen Bewilligungen gelten die Bestimmungen des Bundesrechts.
 
-Grundgebühr
+###### § 3 Gesuche
 
-2
+<sup>1</sup> Bewilligungsgesuche sind dem Baudepartement in dreifacher Ausfertigung spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
 
-§ 4
-Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
-§ 5 3)
-1
-Die verwendeten Fahrzeuge oder Schiffe sind ständig in gutem
-Zustand zu halten.
-2
-Der Wechsel von Fahrzeugen oder Schiffen und andere wesentliche Änderungen, die die Angaben gemäss § 3 betreffen, sind dem
-Baudepartement unverzüglich zu melden.
-§ 6
-Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht
-auf die Bewilligung schriftlich dem Baudepartement 2) .
-§ 7
-Die Grundgebühren für Bewilligungsentscheide werden in einem
-Rahmen von Fr. 300.-- – Fr. 1'000.-- festgesetzt.
-2
-Die Verwaltungsgebührenverordnung ist ergänzend anwendbar.
-1
+<sup>2</sup> Die Gesuche haben zu enthalten:
 
-Schaffhauser Rechtsbuch 1997
+- a) Name, Vorname und Wohnadresse oder Firma, Sitz und Adresse der Gesuchstellerin oder des Gesuchstellers
+- b) Zweck der Fahrten
+- c) Angaben über die zu befördernden Personen
+- d) Angaben zur vorgesehenen Fahrstrecke mit Bezeichnung der Anfangs- und Endpunkte sowie der Haltestellen, mit Berechnung der Streckenlänge
+- e) Angaben über die Zahl und die Häufigkeit der Fahrten sowie die Zeitspanne, während der die Fahrten ausgeführt werden
+- f) Angaben, ob die Fahrten in eigener Regie oder im Auftragsverhältnis ausgeführt werden
+- g) Zeitpunkt der vorgesehenen Betriebsaufnahme
+- h) gewünschte Bewilligungsdauer
+- i) eine topographische Karte, auf der Strecke und Haltestellen eingezeichnet sind
+- j) Fahrplan und Tarif
+- k) Angaben über die Art und die Zulassung der einzusetzenden Fahrzeuge oder Schiffe
+- l) Angaben zur Art der Bewilligung
+- m) bei Änderungen zusätzlich deren Umschreibung
+- n) bei Übertragungen zusätzlich alle erforderlichen Angaben gemäss Buchstabe a–k über den künftigen Inhaber oder die Inhaberin der Bewilligung
 
-744.115
+<sup>3</sup> Das Baudepartement kann weitere Angaben verlangen.
 
-Bewilligungsverfahren nach Automobilkonzessionsverordnung
+###### § 4 Fahrbetrieb
 
-§ 8
-1
-Für Bewilligungserteilungen, Bewilligungserneuerungen sowie Regalgebühr
-Bewilligungsänderungen wegen Streckenerweiterung erhebt das
-Baudepartement 2) eine Regalgebühr. Sie beträgt für jedes Geltungsjahr der Bewilligung 8 Franken pro Kilometer der auf Kantonsgebiet bewilligten Strecke. Angebrochene Kilometer werden auf
-den nächsten Kilometer aufgerundet.
-2
-Die Regalgebühr wird für die ganze Geltungsdauer der verliehenen Bewilligung berechnet. Bei nicht ganzjährigen Betrieben gilt bis
-zu sechs Monaten der halbe Jahressatz, für mehr als sechs Monate der ganze.
-§ 9 3)
-Bei Schülertransporten gemäss Art. 6 Abs. 2 lit. d VPK wird die SonderGrundgebühr auf die Hälfte reduziert und die Regalgebühr entfällt. regelungen
-§ 10
-Bestehende Bewilligungen bleiben in Kraft. Änderungen im Sinne Übergangsvon § 5 Abs. 2 sind dem Baudepartement 2) unverzüglich zu mel- bestimmungen
-den.
-2
-Gesuche, die vor der Änderung dieser Verordnung eingereicht
-wurden, werden nach den Übergangsbestimmungen gemäss Art.
-53 VPK behandelt. 3)
-3
-Für bestehende, bisher nicht konzessionspflichtige Fahrbetriebe,
-die neu eine kantonale Bewilligung benötigen, ist das Gesuch spätestens drei Monate nach Inkrafttreten der Verordnung einzureichen. Der Fahrbetrieb darf einstweilen weitergeführt werden, sofern
-die im Betrieb eingesetzten Fahrzeuge den gesetzlichen Anforderungen entsprechen.
-1
+<sup>1</sup> Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 
-§ 11
-1
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1997 in Inkrafttreten
-Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+###### § 5 Unterhalts- und Meldepflicht
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die verwendeten Fahrzeuge oder Schiffe sind ständig in gutem Zustand zu halten.
 
-1/2004
+<sup>2</sup> Der Wechsel von Fahrzeugen oder Schiffen und andere wesentliche Änderungen, die die Angaben gemäss § 3 betreffen, sind dem Baudepartement unverzüglich zu melden.
 
-3
+###### § 6 Verzicht
 
-744.115
+<sup>1</sup> Die Inhaberin oder der Inhaber der Bewilligung meldet den Verzicht auf die Bewilligung schriftlich dem Baudepartement.
 
-Bewilligungsverfahren nach Automobilkonzessionsverordnung
-Fussnoten:
-1) SR 744.11.
-2) Fassung gemäss V vom 3. Januar 2001, in Kraft getreten am 1. Januar 2001 (Amtsblatt 2001, S. 68).
-3) Fassung gemäss RRB vom 30. September 2003, in Kraft getreten
-am 1. Januar 2004 (Amtsblatt 2003, S. 1467).
+###### § 7 Grundgebühr
 
-4
+<sup>1</sup> Die Grundgebühren für Bewilligungsentscheide werden in einem Rahmen von Fr. 300.00 bis Fr. 1'000.00 festgesetzt.
 
-Schaffhauser Rechtsbuch 1997
+<sup>2</sup> Die Verwaltungsgebührenverordnung ist ergänzend anwendbar.
+
+###### § 8 Regalgebühr
+
+<sup>1</sup> Für Bewilligungserteilungen, Bewilligungserneuerungen sowie Bewilligungsänderungen wegen Streckenerweiterung erhebt das Baudepartement eine Regalgebühr. Sie beträgt für jedes Geltungsjahr der Bewilligung Fr. 8.00 pro Kilometer der auf Kantonsgebiet bewilligten Strecke. Angebrochene Kilometer werden auf den nächsten Kilometer aufgerundet.
+
+<sup>2</sup> Die Regalgebühr wird für die ganze Geltungsdauer der verliehenen Bewilligung berechnet. Bei nicht ganzjährigen Betrieben gilt bis zu sechs Monaten der halbe Jahressatz, für mehr als sechs Monate der ganze.
+
+###### § 9 Sonderregelungen
+
+<sup>1</sup> Bei Schülertransporten gemäss Art. 7 lit. b VPB wird die Grundgebühr auf die Hälfte reduziert und die Regalgebühr entfällt.
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. März 2010 in Kraft. Sie ersetzt die Verordnung über das Bewilligungsverfahren nach der Verordnung über die Personenbeförderungskonzession vom 21. Januar 1997.
+
+<sup>2</sup> Diese Verordnung ist im Amtsblatt zu veröffentlichen[^1] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 2010, S. 329
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.03.2010 | 01.03.2010 | Erlass | Erstfassung | Abl. 2010, S. 329 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.03.2010 | 01.03.2010 | Erstfassung | Abl. 2010, S. 329 |
+
+[^1]: Amtsblatt 2010, S. 329.
