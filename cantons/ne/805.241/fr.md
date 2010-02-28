@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.241"
 title: "Arrêté concernant les mesures temporaires à prendre en cas de pollution excessive de l’air par des poussières fines"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63128/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/63129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12014"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Arrêté
 concernant les mesures temporaires à prendre en cas
 de pollution excessive de l’air par des poussières fines
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l’environnement (LPE), du 7 octobre
@@ -47,18 +51,19 @@ la population.
 Autorités
 compétentes
 
-Art. 2 1Le Département de la gestion du territoire (ci-après: le département)
+Art. 28) 1Le Département de la gestion du territoire (ci-après: le département)
 est chargé de l’exécution du présent arrêté.
 2
 
-Le service cantonal de la protection de l’environnement (SCPE) est l’organe
-d’exécution du département. Il est notamment chargé de la préparation de la
-mise en place des mesures et de la coordination avec les autorités
-compétentes de la région Ouest, ainsi qu’avec les entités cantonales
-concernées, en particulier le bureau de la communication, le service des ponts
-et chaussées et la police cantonale.
+Le service de l'énergie et de l'environnement (SENE) est l’organe d’exécution
+du département. Il est notamment chargé de la préparation de la mise en place
+des mesures et de la coordination avec les autorités compétentes de la région
+Ouest, ainsi qu’avec les entités cantonales concernées, en particulier le
+bureau de la communication, le service des ponts et chaussées et la police
+cantonale.
+o
 
-FO 2006 No 96
+FO 2006 N 96
 1)
 RS 814.01
 2)
@@ -73,6 +78,8 @@ RSN 152.100
 RSN 761.10
 7)
 RSN 761.100
+8)
+Teneur selon A du 22 février 2010 (FO 2010 N°8)
 
 1
 
@@ -97,9 +104,9 @@ a) seuil d’information .......................................................
 b) seuil d’intervention 1 ..............................................................
 c) seuil d’intervention 2 ..............................................................
 
-75 µg/m3
-100 µg/m3
-150 µg/m3
+75 g/m3
+100 g/m3
+150 g/m3
 
 2
 
@@ -108,18 +115,17 @@ référence dans au moins deux cantons de la région Ouest ont dépassé la
 valeur fixée au premier alinéa et que les prévisions météorologiques de
 MétéoSuisse ne laissent pas entrevoir une amélioration de la situation dans les
 trois jours suivants.
-
 Seuil d’information
 
-Art. 5 Lorsque le seuil d’information est atteint, le SCPE informe la population
-par des communiqués de presse incluant des informations sur la situation
-actuelle, l’évolution prévue pour les prochains jours, ainsi que des
+Art. 59) Lorsque le seuil d’information est atteint, le SENE informe la
+population par des communiqués de presse incluant des informations sur la
+situation actuelle, l’évolution prévue pour les prochains jours, ainsi que des
 recommandations sanitaires et des incitations comportementales.
 
 Seuil
 d’intervention 1
 
-Art. 6 Lorsque le seuil d’intervention est atteint, le SCPE informe la
+Art. 610) Lorsque le seuil d’intervention est atteint, le SENE informe la
 population sur les mesures suivantes qui sont mises en œuvre:
 a) limitation de la vitesse à 80 km/h sur le réseau autoroutier et semiautoroutier neuchâtelois pour une durée maximale de huit jours consécutifs;
 b) interdiction de faire des feux en plein air;
@@ -129,7 +135,7 @@ non indispensables au chauffage des bâtiments.
 Seuil
 d’intervention 2
 
-Art. 7 1Lorsque le seuil d’intervention est atteint, le SCPE informe la
+Art. 711) 1Lorsque le seuil d’intervention est atteint, le SENE informe la
 population sur les mesures suivantes qui sont mises en œuvre:
 a) interdiction d’utiliser des machines de chantier de plus de 37 kW, non
 équipées de filtres à particules;
@@ -139,19 +145,29 @@ sylviculture et la viticulture.
 
 Contrôle
 
-Art. 8 Le SCPE, en collaboration avec la police cantonale et les communes,
-contrôle le respect des mesures.
+Art. 812) Le SENE, en collaboration avec la police cantonale et les
+communes, contrôle le respect des mesures.
 
-Levée des
-mesures
+9)
 
-Art. 9 La levée des mesures temporaires doit intervenir lorsque les stations
-de référence mesurent à nouveau des concentrations de PM10 inférieures à
-50 µg/m3 en moyenne journalière; le SCPE en informe la population.
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+11)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+12)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+10)
 
 2
 
 805.241
+Levée des
+mesures
+
+Art. 913) La levée des mesures temporaires doit intervenir lorsque les stations
+de référence mesurent à nouveau des concentrations de PM10 inférieures à
+50 g/m3 en moyenne journalière; le SENE en informe la population.
+
 Sanctions
 
 Art. 10 En cas de contravention, les sanctions sont celles prévues par la
@@ -170,5 +186,9 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+13)
+
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 3
