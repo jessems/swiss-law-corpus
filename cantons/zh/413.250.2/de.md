@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 2. Klasse der Sekundarschule"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/131146/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/131148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "pdf"
 ---
@@ -15,31 +15,35 @@ Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 
 Reglement
 für die Aufnahme in die Gymnasien mit Anschluss
-an die 2. Klasse der Sekundarstufe7
-(vom 23. Juli 1985)1
+an die 2. Klasse der Sekundarstufe
+(vom 13. Januar 2010)1, 2
+Der Regierungsrat,
+gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 19994,
+beschliesst:
+
 A. Allgemeine Bestimmungen
-§ 1.7 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
+§ 1. 1 Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse Vorbildung
 (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 2 Es werden Schüler zu den Aufnahmeprüfungen zugelassen, die Zulassung
 zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
 besuchen und, sofern bei einem oder mehreren Prüfungsfächern
 Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I
 oder II unterrichtet werden.
-§ 1a.8
+§ 1a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
-einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.5
+einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 § 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal Prüfungstermine
 des Schuljahres statt.
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
 angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
 des Wohnortes).
-§ 4. Die Durchführung der Prüfungen obliegt den einzelnen Durchführung
-Schulen. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
+§ 4. Die Durchführung der Prüfungen obliegt den einzelnen Schu- Durchführung
+len. Für ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
 § 5. Die Prüfungen sind nicht öffentlich.
 
-1. 7. 08 - 61
+1. 4. 10 - 68
 
 Ausschluss der
 Öffentlichkeit
@@ -52,9 +56,8 @@ Anforderungen
 
 § 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
 werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarstufe7 sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Sekundarstufe7 an
-zürcherische Mittelschulen massgebend.
+zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene
+Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
 
@@ -77,7 +80,7 @@ Sprachbetrachtung
 Mathematik:
 Arithmetik/Algebra
 und Geometrie
-90 Minuten3
+90 Minuten
 2 Die schriftlichen Prüfungsaufgaben werden durch Fachausschüsse
 von Mittelschullehrern gestellt und mit Sekundarlehrern besprochen.
 Die mit der Prüfung beauftragten Lehrer stellen gemeinsame Bewertungsrichtlinien auf. Die schriftliche Leistung wird von Mittelschullehrern bewertet, Sekundarlehrer wirken dabei als Experten mit.
@@ -95,13 +98,13 @@ Schriftlich
 § 10. 1 Die schriftliche Prüfungsnote ist das Mittel aus den Noten
 in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im
 Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note
-für Textverständnis und Sprachbetrachtung einfaches Gewicht.3
+für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 2 Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen
 drei Fächern.
 3 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
-ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das
-zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
-Mitte, so ist aufzurunden.
+ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote
+auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so
+ist aufzurunden.
 
 Mündlich
 Allgemein
@@ -113,10 +116,9 @@ Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 413.250.2
 
 § 11. 1 Für den Entscheid über die Aufnahme werden bei Kandida- Erfahrungsnote
-ten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekun- Berechtigung
-darstufe oder einer entsprechenden ausserkantonalen öffentlichen
+ten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen
 Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt,
-wenn die Kandidaten im Zeitpunkt der Anmeldung:7
+wenn die Kandidaten im Zeitpunkt der Anmeldung:
 a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
 besuchen,
 b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
@@ -127,14 +129,14 @@ d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die
 Anforderungsstufe und in diesem Fach die Anforderungsstufe I
 besuchen.
 2 Bei Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie
-besucht haben.9
+besucht haben.
 3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
 4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
 das Zeugnis mit der Anmeldung erhält.
 5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Fran- Berechnung
 zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für
-Geometrie einfach.6
+Geometrie einfach.
 § 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
 schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
 mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
@@ -148,14 +150,13 @@ nicht erreichen, werden abgewiesen.
 berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
-1. 7. 08 - 61
+1. 4. 10 - 68
 
 3
 
 413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
-2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen
-Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden
-abgewiesen.
+2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen,
+bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
 
 Übertritt aus
 kantonalzürcherischen Maturitätsschulen
@@ -166,7 +167,7 @@ mit Anschluss an die 6. Klasse der Primarschule werden mit dem gleichen
 Promotionsstand prüfungsfrei übernommen, sofern sie an ihrer angestammten Schulabteilung in die 3. Klasse übertreten könnten. Eine
 allfällige Repetition wird angerechnet.
 2 Nach dem reglementarischen 9. Schuljahr werden Schüler kantonalzürcherischer Maturitätsschulen prüfungsfrei und definitiv in die
-1. Klasse einer vierjährigen5 Maturitätsschule übernommen, wenn sie
+1. Klasse einer vierjährigen Maturitätsschule übernommen, wenn sie
 an ihrer angestammten Schulabteilung noch repetieren könnten. Ein
 solcher Übertritt gilt als Repetition. Eine allfällige Versetzung ins
 Provisorium am Ende des 1. Semesters des reglementarischen 9. Schuljahres wird angerechnet.
@@ -175,9 +176,7 @@ Provisorium am Ende des 1. Semesters des reglementarischen 9. Schuljahres wird a
 wenn sie ohne Anrechnung einer allfälligen Repetition oder provisorischen Promotion in das neue Maturitätsprofil übertreten wollen oder
 wenn ein direkter, prüfungsfreier Übertritt in Frage gestellt ist. Diese
 Schüler werden, falls sie die Prüfung nach § 13 bestehen, gemäss § 16
-in eine Probezeit aufgenommen und den Schülern, die aus der
-Sekundarstufe7 übertreten, hinsichtlich der Promotionsbestimmungen
-in jeder Beziehung gleichgestellt.
+in eine Probezeit aufgenommen und den Schülern, die aus der Sekundarstufe übertreten, hinsichtlich der Promotionsbestimmungen in jeder Beziehung gleichgestellt.
 
 Übertritt aus
 anderen als
@@ -197,7 +196,7 @@ Probezeit
 § 16. 1 Die Aufnahme in die 1. Klasse erfolgt auf eine Probezeit.
 Diese dauert vom Beginn des Schuljahres bis Ende November. Nach
 ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleiben § 14
-Abs. 1 und 2 und § 15 Abs. 1.2
+Abs. 1 und 2 und § 15 Abs. 1.
 
 4
 
@@ -218,32 +217,30 @@ entsprechende Vorbildung ausweisen. Der Eintritt kann spätestens ein
 Jahr vor dem Maturitätsabschluss erfolgen.
 2 Schülern, die ihre bisherige Schule aus disziplinarischen Gründen
 verlassen mussten, kann ein sofortiger Übertritt an eine zürcherische
-Mittelschule verweigert werden. Der Präsident der Schulkommission7
+Mittelschule verweigert werden. Der Präsident der Schulkommission
 entscheidet darüber auf Antrag der Schulleitung.
 § 18. 1 Schüler aus eidgenössisch anerkannten Maturitätsschulen Aufnahmewerden mit dem gleichen Promotionsstand prüfungsfrei übernommen, bedingungen
 sofern kein Profilwechsel vorliegt und sofern der Schulwechsel durch
 einen Wohnortswechsel der Eltern notwendig wird. Allfällige Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen
-zürcherischen Maturitätsschulen entsprechen, werden angerechnet.4, 5
+zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
 2 Bei Übertritten aus Mittelschulen, die dem kantonalzürcherischen
 Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden gemäss der Regelung in § 14 auch frühere Repetitionen
 und Provisorien berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird verzichtet, wenn sich der Schüler einer Aufnahmeprüfung unterzieht.
 3 Alle andern Schüler haben eine Prüfung nach Anordnung der
-Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen5 zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
+Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den vierjährigen zürcherischen Maturitätsschulen entsprechen, werden angerechnet.
 § 19. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
 Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
 einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
 gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 18 Abs. 1.
 
-1. 7. 08 - 61
+1. 4. 10 - 68
 
 5
 
 413.250.2 Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
 Wiedereintritt
 
-§ 20. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der
-Schulleitung zu bestehen. Eine allfällige Repetition und allfällige
-Provisorien werden angerechnet.
+§ 20. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden angerechnet.
 
 D. Besondere Bestimmungen
 Freie Würdigung
@@ -254,17 +251,15 @@ Rechnung tragen.
 
 Hospitanten
 
-§ 22. Die Schulleitung ist berechtigt, Schüler in besonderen
-Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen
-nicht.
+§ 22. Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
-E. . . .8
-§ 23.8
+E.
+§ 23.
 
 F. Schlussbestimmung
 Gültigkeit
 
-§ 24. Das vorliegende Reglement tritt auf den 1. Januar 1986 in
+§ 24. Das vorliegende Reglement tritt auf den 1. Januar 19863 in
 Kraft und ersetzt die folgenden Reglemente:
 – Reglement für die Aufnahme in die Gymnasien der Typen B, C, D
 und E mit Anschluss an die 2. Klasse der Sekundarschule vom
@@ -274,30 +269,12 @@ Lehramtsschulen.
 
 1
 
-OS 61, 284. Vom Erziehungsrat erlassen.
-Fassung gemäss ERB vom 27. Oktober 1987. In Kraft seit 1. Januar 1989.
-3 Fassung gemäss ERB vom 19. Dezember 1995. In Kraft seit 1. Januar 1996.
-4 Fassung gemäss ERB vom 26. März 1996.
+OS 65, 91; Begründung siehe ABl 2010, 118.
+Inkrafttreten: 1. März 2010.
+3 Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März
+2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
+vom 23. Juli 1985.
+4 LS 413.21.
 2
 
 6
-
-Aufnahme in Gymnasien mit Anschluss an die 2. Klasse der Sek.
-
-413.250.2
-
-5
-
-Fassung gemäss ERB vom 29. Juni 1999. In Kraft seit 1. Januar 2000.
-Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 291; ABl 2006, 1060). In Kraft
-seit 21. August 2006.
-7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). In Kraft
-seit 1. Mai 2008.
-8 Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). In
-Kraft seit 1. Mai 2008.
-9 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 280; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
-6
-
-1. 7. 08 - 61
-
-7
