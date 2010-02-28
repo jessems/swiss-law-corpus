@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.105"
 title: "Arrêté concernant l'objectif d'évolution des gros consommateurs d'énergie"
 lang: "fr"
-version: "2005-05-04"
-source: "https://www.lexfind.ch/tolv/58315/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/58316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11028"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Arrêté
 concernant l'objectif d'évolution des gros consommateurs
 d'énergie
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la réduction des émissions de CO2, du 8 octobre 19991),
@@ -41,7 +45,8 @@ Article premier En harmonie avec les autres dispositions actuellement en
 vigueur en Suisse, l'objectif d'évolution de l'efficacité énergétique des gros
 consommateurs neuchâtelois est fixé à 117% pour la 10e année après l'année
 initiale de la convention.
-Art. 2 Le service de l'énergie contrôle le suivi des objectifs.
+Art. 23) Le service de l'énergie et de l'environnement contrôle le suivi des
+objectifs.
 Art. 3 1Le Département de la gestion du territoire est chargé de l'exécution du
 présent arrêté qui entre en vigueur immédiatement.
 2
@@ -49,10 +54,14 @@ présent arrêté qui entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2005 No 34
+o
+
+FO 2005 N 34
 1)
 RS 641.71
 2)
 RSN 740.1
+3)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
