@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "615.100"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/43938/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/43941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8170"
 format: "pdf"
 ---
@@ -14,96 +14,104 @@ format: "pdf"
 Verordnung über die Ausstellung von Ausweisen für
 Schweizer Staatsangehörige
 In Vollziehung der eidgenössischen Ausweisgesetzgebung 1)
-von der Regierung erlassen am 25. November 2002
-Art. 1 2)
-1
+von der Regierung erlassen am 9. Februar 2010
+Art. 1
 Ausstellende Behörde im Sinne der eidgenössischen Ausweisgesetzge- Ausstellende
 Behörde
-bung 3) ist das Amt für Polizeiwesen und Zivilrecht.
+bung 2) ist das Amt für Polizeiwesen und Zivilrecht.
 Art. 2
-4)Das Amt für Polizeiwesen und Zivilrecht erstellt auf Gesuch hin wäh- Provisorische
-Pässe
-rend den ordentlichen Öffnungszeiten provisorische Pässe.
-2
-Die provisorischen Pässe sind in der Regel über die Einwohnerkontrolle
-der Wohnsitzgemeinde zu beantragen.
-3 5)
-Schweizer Staatsangehörige mit Wohnsitz im Bezirk Moesa sind berechtigt, provisorische Pässe im Kanton Tessin zu beziehen. Das Amt für
-Polizeiwesen und Zivilrecht ist ermächtigt, die notwendigen Absprachen
-vorzunehmen.
-1
-
+Örtliche Polizei im Sinne der eidgenössischen Ausweisgesetzgebung 3) für Örtliche Polizei,
+die Entgegennahme von Anzeigen eines Ausweisverlustes ist die Kantons- Verlustanzeigen
+polizei Graubünden.
 Art. 3
 1
-Die ordentlichen dem Kanton zufallenden Gebühren werden zwischen Aufteilung der
-den antragsstellenden Behörden und der ausstellenden Behörde so aufge- Gebühren
-teilt, dass die antragstellenden Behörden 25 Prozent des Gebührenanteils
-erhalten.
-
+Das Amt für Polizeiwesen und Zivilrecht stellt auf Gesuch hin im Aus- Provisorische
+weiszentrum Chur während den ordentlichen Öffnungszeiten provisori- Pässe
+sche Pässe aus.
+2
+In den regionalen Ausweiszentren werden keine provisorischen Pässe
+ausgestellt.
+Art. 4
+1
+Antragstellung
+Sämtliche bundesrechtlich vorgesehenen Antragsarten sind zulässig.
+2
+Die Verwendung von extern angefertigten digitalen Fotografien ist nicht
+zulässig.
+Art. 5
+Schweizer Staatsangehörige mit Wohnsitz im Bezirk Moesa sind berech- Ausserkantonale
+tigt, im Kanton Tessin die Pässe zu beantragen und die biometrischen Da- Antragstellung
+ten erheben zu lassen. Das Amt für Polizeiwesen und Zivilrecht ist ermächtigt, die notwendigen Absprachen vorzunehmen.
+Art. 6
+Die Gemeinden haben dem Amt für Polizeiwesen und Zivilrecht kostenlos Auskunftsdurch
+die für die Ausweiserstellung notwendigen Auskünfte über Personendaten erteilung
+Gemeinden
+der Einwohnerregister zu erteilen.
 1) SR 143.1
-2) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
+2) SR 143.1
 3) SR 143.1
-4) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-5) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-1.7.2005
+
+1.07.2010
 
 1
 
 615.100
 
+Übergangsphase,
+Identitätskarten
+
+Aufteilung der
+Gebühren für
+Identitätskarten
+
 RV über die Ausstellung von Ausweisen für Schweizer Staatsangehörige
+
+Art. 7
+1
+Während der gesetzlich vorgesehenen Übergangsphase werden die Identitätskarten in der Regel weiterhin bei der Einwohnerkontrolle der Wohnsitzgemeinde beantragt.
 2
-Bei provisorischen Pässen erheben die antragstellenden Behörden direkt
-25 Prozent des nach Abzug des Produktionsanteils verbleibenden Gebührenanteils, aufgerundet auf den nächsten vollen Franken. Der Anteil der
-ausstellenden Behörde wird direkt durch diese eingezogen. Vorbehalten
-bleiben Abweichungen im Zusammenhang mit der Regelung gemäss Artikel 2 Absatz 3 dieser Verordnung.
-3 1)
-Die Rechnungsstellung des Amtes für Polizeiwesen und Zivilrecht an
-die antragstellenden Behörden erfolgt in der Regel einmal monatlich.
-
-Ausserordentliche
-Kosten
-
-In-Kraft-Treten
-
-Art. 4
-1 2)
-Bei eingereichten Antragsformularen, die von den antragstellenden
-Behörden nicht gemäss Vorgaben des Bundes ausgefüllt sind, kann das
-Amt für Polizeiwesen und Zivilrecht den antragstellenden Behörden eine
-Unkostenpauschale von 20 Franken in Rechnung stellen.
+Wird die Identitätskarte zusammen mit einem Pass beantragt, ist kein zusätzliches Verfahren bei der Einwohnerkontrolle der Wohnsitzgemeinde
+notwendig.
+3
+Das Amt für Polizeiwesen und Zivilrecht ist berechtigt, unter Berücksichtigung einer dreimonatigen Mitteilungsfrist an die Gemeinden den
+Zeitpunkt für die Anwendung des neuen Antragsverfahrens für die Identitätskarten zu bestimmen.
+Art. 8
+1
+Die ordentlichen dem Kanton zufallenden Gebühren für Identitätskarten
+werden zwischen den antragstellenden Behörden und der ausstellenden
+Behörde so aufgeteilt, dass die antragstellenden Behörden 25 Prozent des
+Gebührenanteils erhalten.
+2
+Die Rechnungsstellung des Amtes für Polizeiwesen und Zivilrecht an die
+antragstellenden Behörden erfolgt in der Regel einmal monatlich.
+Art. 9
+Bei eingereichten Antragsformularen für Identitätskarten, die von den
+antragstellenden Behörden nicht gemäss Vorgaben des Bundes ausgefüllt
+sind, kann das Amt für Polizeiwesen und Zivilrecht den antragstellenden
+Behörden eine Unkostenpauschale von 20 Franken in Rechnung stellen.
 2
 Diese Kosten dürfen von der antragstellenden Behörde nicht den gesuchstellenden Personen weiterverrechnet werden.
-Art. 5
-Diese Verordnung tritt zusammen mit den eidgenössischen Ausweisbestimmungen in Kraft.
-2
-Mit dieser Verordnung werden die Verordnung über die Ausstellung von
-Schweizerpässen vom 12. März 1954 3) und der Beschluss des Kleinen
-Rates vom 11. Januar 1957, Protokoll Nr. 102, aufgehoben.
+
+Ausserordentliche
+Kosten bei der
+Antragstellung
+durch Gemeinden
+
 1
 
-1) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
+Inkrafttreten
 
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-2) Fassung gemäss Verordnung über die Anpassung regierungsrätlicher Erlasse im
-Zusammenhang mit der Reorganisation und der Neuunterstellung des Amtes für
-Zivilrecht vom 1. Februar 2005; tritt rückwirkend auf den 1. Januar 2005 in
-Kraft
-3) aRB 596 und Änderungen gemäss AGS 1962, 80, AGS 1971, 98, AGS 1981,
-853, AGS 1985, 1486, AGS 1990, 2268 und AGS 1994, 3083
+1
+
+Art. 10
+Diese Verordnung tritt zusammen mit der revidierten Ausweisgesetzgebung des Bundes am 1. März 2010 in Kraft.
+2
+Auf diesen Zeitpunkt wird die Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige vom 25. November 2002 1)
+aufgehoben.
+
+1)
 
 2
 
-1.7.2005
+AGS 2002, KA 2002, 3867
+1.07.2010
