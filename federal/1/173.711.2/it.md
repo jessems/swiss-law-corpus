@@ -4,18 +4,19 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20070101-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 173.711.2
 Ordinanza dell’Assemblea federale
-concernente i rapporti di lavoro e la retribuzione
-dei giudici del Tribunale penale federale e del Tribunale
-amministrativo federale
+concernente i rapporti di lavoro e la retribuzione dei
+giudicidel Tribunale penale federale, dei giudici del
+Tribunale amministrativo federale e dei giudici ordinari del
+Tribunale federale dei brevetti
 (Ordinanza sui giudici)1
-del 13 dicembre 2002 (Stato 31 ottobre 2006)
+del 13 dicembre 2002 (Stato 1° marzo 2010)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 12 capoverso 3 della legge federale del 4 ottobre 20022 sul Tribunale
@@ -31,7 +32,8 @@ Art. 15
 Oggetto
 
 La presente ordinanza disciplina i rapporti di lavoro e la retribuzione dei giudici del
-Tribunale penale federale e del Tribunale amministrativo federale.
+Tribunale penale federale, dei giudici del Tribunale amministrativo federale e dei
+giudici ordinari del Tribunale federale dei brevetti.
 
 Sezione 2: Costituzione e risoluzione del rapporto di lavoro
 Art. 2
@@ -48,8 +50,8 @@ di regola determinati prima dell’elezione e con riserva della stessa.
 
 RU 2003 2159
 1
-Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
-1° gen. 2007 (RS 173.321).
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RS 173.411).
 2
 RS 173.71
 3
@@ -57,8 +59,8 @@ FF 2001 3764
 4
 FF 2002 5273
 5
-Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
-1° gen. 2007 (RS 173.321).
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RS 173.411).
 
 1
 
@@ -69,9 +71,9 @@ Autorità giudiziarie federali
 
 Durata della carica
 
-La durata della carica è disciplinata dall’articolo 9 della legge del 4 ottobre 20027 sul
-Tribunale penale federale e dall’articolo 9 della legge del 17 giugno 20058 sul
-Tribunale amministrativo federale.
+La durata della carica è disciplinata dall’articolo 9 della legge del 4 ottobre 2002 sul
+Tribunale penale federale, dall’articolo 9 della legge del 17 giugno 20057 sul Tribunale amministrativo federale e dall’articolo 13 della legge del 20 marzo 20098 sul
+Tribunale federale dei brevetti.
 Art. 4
 
 Disdetta
@@ -93,9 +95,9 @@ Stipendio
 dinanza del 3 luglio 20019 sul personale della Confederazione.
 2 Per determinare lo stipendio iniziale la commissione giudiziaria si basa innanzi
 
-tutto sull’età del giudice. Tiene inoltre conto in giusta misura della formazione e
-dell’esperienza professionale e di vita del giudice, nonché della situazione sul mercato del lavoro. Lo stipendio iniziale corrisponde almeno all’80 per cento
-dell’importo massimo del livello di valutazione A della classe di stipendio 29 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001 sul personale federale.10
+tutto sull’età del giudice. Tiene inoltre conto in giusta misura della formazione e dell’esperienza professionale e di vita del giudice, nonché della situazione sul mercato
+del lavoro. Lo stipendio iniziale corrisponde almeno all’80 per cento dell’importo
+massimo del livello di valutazione A della classe di stipendio 29 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001 sul personale federale.10
 3 Il 1° gennaio di ogni anno lo stipendio aumenta dell’1,2 per cento dell’importo
 
 massimo del livello di valutazione A della classe di stipendio 33, fino al raggiungimento di tale importo massimo.11
@@ -107,7 +109,6 @@ Assegni di presidenza
 
 federale ricevono un assegno di presidenza non assicurato di 30 000 franchi
 all’anno.
-
 6
 7
 8
@@ -119,10 +120,10 @@ all’anno.
 
 2
 
-Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
-1° gen. 2007 (RS 173.321).
-RS 173.71
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RS 173.411).
 RS 173.32
+RS 173.41
 RS 172.220.111.3
 Nuovo testo giusta il n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
@@ -132,8 +133,7 @@ del presente testo.
 Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
 1° gen. 2007 (RS 173.321).
 
-Rapporti di lavoro e la retribuzione
-dei giudici del Tribunale penale federale
+Rapporti di lavoro e retribuzione dei giudici del Tribunale penale federale
 
 173.711.2
 
@@ -148,8 +148,8 @@ all’anno.
 
 gno di presidenza non assicurato di 5000 franchi all’anno.13
 5 Chi esercita simultaneamente più funzioni presidenziali riceve il più alto degli
-assegni previsti per tali funzioni.14
 
+assegni previsti per tali funzioni.14
 Art. 6a15
 
 Assegno di funzione
@@ -178,7 +178,8 @@ Sezione 4: Prestazioni sociali
 Art. 9
 Le prestazioni che il datore di lavoro versa ai giudici in caso d’impedimento al
 lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile, servizio civile e maternità nonché le prestazioni che il datore di lavoro
-
+versa ai superstiti in caso di decesso del giudice sono disciplinate dalle disposizioni
+concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
 13
 14
 15
@@ -195,9 +196,6 @@ Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 200
 173.711.2
 
 Autorità giudiziarie federali
-
-versa ai superstiti in caso di decesso del giudice sono disciplinate dalle disposizioni
-concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
 Art. 10
@@ -243,9 +241,9 @@ Art. 13
 1 Ai giudici sono rimborsate le spese supplementari sostenute nell’esercizio della
 
 loro funzione.
-2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale federa-
+2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale fede-
 
-le si applicano per analogia per:
+rale si applicano per analogia per:
 
 4
 
@@ -269,8 +267,7 @@ e.
 
 spese di rappresentanza.
 
-Rapporti di lavoro e la retribuzione
-dei giudici del Tribunale penale federale
+Rapporti di lavoro e retribuzione dei giudici del Tribunale penale federale
 
 173.711.2
 
@@ -294,18 +291,16 @@ sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale16).
 Sezione 8: Disposizione finale
 Art. 16
 La presente ordinanza dell’Assemblea federale entra in vigore simultaneamente alla
-legge federale del 4 ottobre 200217 sul Tribunale penale federale il 1° agosto 2003.
+legge federale del 4 ottobre 2002 sul Tribunale penale federale il 1° agosto 2003.
 
-Disposizione transitoria della modifica del 6 ottobre 200618
+Disposizione transitoria della modifica del 6 ottobre 200617
 Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
 soltanto a partire dall’inizio del secondo mandato.
 
 16
 17
-18
 
 RS 311.0
-RS 173.71
 RU 2006 4217; FF 2006 2021
 
 5
