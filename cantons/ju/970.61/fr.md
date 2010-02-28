@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "970.61"
 title: "Loi concernant le fonds de la coopération"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/46434/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/46436/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8702"
 format: "pdf"
 ---
@@ -13,6 +13,8 @@ format: "pdf"
 
 Loi
 concernant le fonds de la coopération
+
+(Abrogée le 17 décembre 2014, avec effet au 1er janvier 2016)
 du 15 février 1990
 
 Le Parlement de la République et Canton du Jura,
@@ -24,6 +26,7 @@ l'imposition des rémunérations des travailleurs frontaliers2),
 vu les articles 7 et 27 de la loi du 26 octobre 1978 sur les finances de la
 République et Canton du Jura et des communes3),
 arrête :
+
 Principe
 
 Article premier Il est institué un fonds de la coopération.
@@ -40,27 +43,31 @@ c) coopération avec des organisations et institutions européennes.
 
 Alimentation
 
-Utilisation
-
 Art. 3 1 Le fonds est alimenté chaque année, notamment par le versement de
 70 % de la compensation financière acquise au Canton en application de
 l'Accord entre la Suisse et la France relatif à l'imposition des rémunérations
 des travailleurs frontaliers4), déduction faite des frais de gestion encourus par
 l'Etat à ce titre.5)
+1bis
+
+Toutefois, l'alimentation du fonds ne peut être supérieure à la somme des
+dépenses nettes imputées à celui-ci au cours du même exercice comptable.8)
 2
 
 Le capital du fonds peut être entamé.
 
+1
+
+970.61
 3
 
 Le produit des intérêts est ajouté au capital.
 
+Utilisation
+
 Art. 4 Les ressources du fonds sont utilisées exclusivement pour les buts
 mentionnés à l'article 2.
 
-1
-
-970.61
 Compétence
 
 Art. 5 Le Gouvernement décide de l'emploi du fonds.
@@ -92,7 +99,6 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
-
 1)
 2)
 3)
@@ -103,6 +109,7 @@ Le secrétaire : Jean-Claude Montavon
 6)
 
 7)
+8)
 
 RSJU 101
 RSJU 649.751.1
@@ -112,22 +119,20 @@ perçue par la République et Canton du Jura en application de l'Accord entre la
 France relatif à l'imposition des rémunérations des travailleurs frontaliers (RSJU
 649.751.1)
 Nouvelle teneur selon la section 6 de la loi du 21 octobre 1992 instituant des mesures
-er
-d'économie, en vigueur du 1 janvier 1993 au 31 décembre 1993 et selon l'arrêté du
+d'économie, en vigueur du 1er janvier 1993 au 31 décembre 1993 et selon l'arrêté du
 Parlement du 22 septembre 1993 prorogeant les mesures d'économie appliquées en 1993,
-er
-en vigueur du 1 janvier 1994 au 31 décembre 1994. Nouvelle teneur selon la section 5 de
-er
-la loi du 22 juin 1994 instituant des mesures d'économie 1995, en vigueur depuis le 1
+en vigueur du 1er janvier 1994 au 31 décembre 1994. Nouvelle teneur selon la section 5 de
+la loi du 22 juin 1994 instituant des mesures d'économie 1995, en vigueur depuis le 1er
 janvier 1995.
-er
-Introduit par le ch. I de la loi du 21 décembre 1994, en vigueur depuis le 1 janvier 1995;
-er
-nouvelle teneur selon le ch. I de la loi du 18 mars 1998, en vigueur depuis le 1 janvier
+Introduit par le ch. I de la loi du 21 décembre 1994, en vigueur depuis le 1er janvier 1995;
+nouvelle teneur selon le ch. I de la loi du 18 mars 1998, en vigueur depuis le 1er janvier
 1998. Nouvelle teneur selon le ch. I de la loi du 16 décembre 1998, en vigueur depuis le
-er
-1 janvier 1999.
-er
-1 mai 1990
+1er janvier 1999
+1er mai 1990
+Introduit par le ch. I de la loi du 18 décembre 2009, en vigueur depuis le 1er mars 2010
 
 2
+
+970.61
+
+3
