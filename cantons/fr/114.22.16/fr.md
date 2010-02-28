@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/20297/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/20298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -134,8 +134,8 @@ ou renseignement écrit (déclarations, attestations,
 déclarations de garantie)
 n) pour toute procédure cantonale spéciale
 nécessitant l’approbation d’une autorité fédérale
-o) pour toute procédure en établissement ou prolongation
-d’un document de voyage
+o) pour toute procédure en établissement
+ou prolongation d’un document de voyage
 p) pour l’envoi d’un téléfax ou d’un message électronique
 q) pour les prestations effectuées sur demande en dehors
 des heures normales d’ouverture des bureaux
@@ -157,7 +157,7 @@ de fax ou d’encaissement
 
 15.– à 40.–
 30.–
-20.–
+25.–
 15.– à 40.–
 60.–
 1.–
