@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/561"
 title: "Ordonnance du 22 juin 2006 sur les émoluments de l'Institut suisse des produits thérapeutiques (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)"
 short: "OEPT"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20070701-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/561/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-561-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits thérapeutiques
 812.214.5
 
 (Ordonnance sur les émoluments des produits thérapeutiques, OEPT)
-du 22 juin 2006 (Etat le 1er juillet 2007)
+du 22 juin 2006 (Etat le 1er mars 2010)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
 vu les art. 65, al. 4 et 5, et 72, let. f, de la loi du 15 décembre 2000 sur les produits
@@ -283,6 +283,8 @@ a.
 
 d’un médicament contenant un nouveau principe actif
 
+25 000.–
+
 b.
 
 d’un médicament contenant un nouveau principe actif,
@@ -333,11 +335,10 @@ d’application, en procédure rapide
 
 g.
 
-25 000.–
-
 2 Examen d’une demande d’autorisation simplifiée:
 
 10
+
 11
 
 a.
@@ -374,8 +375,9 @@ indication au sens de l’art. 12 OMéd
 
 3 000.–
 
-Mise à jour selon le ch. II de l’O de l’institut du 15 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2041).
+Mise à jour selon le ch. II de l’O de l’institut du 15 mars 2007 (RO 2007 2041) et l'annexe
+de l'O du Conseil de l'institut du 11 déc. 2009 sur les allergènes, en vigueur depuis le
+1er mars 2010 (RS 812.216.2).
 RS 812.212.21
 
 5
@@ -404,6 +406,8 @@ d’un médicament basé sur un formulaire pharm. reconnu
 
 3 000.–
 
+1 500.–
+
 i.
 
 d’un médicament fabriqué selon une formule propre
@@ -422,7 +426,35 @@ d’un médicament contre des maladies mortelles
 
 3 000.–
 
-1 500.–
+l.
+
+d’un test épicutané ou un patch-test
+
+100.–
+
+m. d’un test intradermique, un prick-test ou un test de provocation
+
+500.–
+
+n.
+
+d’une préparation parente destinée au diagnostic in vivo
+
+170.–
+
+o.
+
+d’une préparation à base d’allergènes destinée à
+l’immunothérapie spécifique
+
+3 000.–
+
+p.
+
+d’une préparation parente destinée à l’immunothérapie
+spécifique
+
+1 000.–
 
 3 Examen d’une demande d’autorisation d’un médicament dans une
 
@@ -439,8 +471,6 @@ d’un dossier maître pour des médicaments homéopathiques
 ou anthroposophiques
 
 1 000.–
-
-b.
 
 d’un dossier de base pour des médicaments homéopathiques,
 anthroposophiques ou asiatiques
@@ -462,6 +492,8 @@ indication
 
 500.–
 
+e.
+
 de tout médicament supplémentaire dans le cadre d’une
 demande comprenant des annonces individuelles pour des
 médicaments homéopathiques, anthroposophiques ou
@@ -469,14 +501,13 @@ asiatiques sans indication
 
 10.–
 
+f.
+
 des spécifications de qualité dans le cadre d’une demande
 de libération de lots
 
 2 000.–
 
-e.
-
-f.
 g.
 
 d’un pool plasmatique dans le cadre d’une demande
@@ -489,6 +520,16 @@ h.
 d’un dossier de référence plasma (PMF) actualisé
 
 2 000.–
+
+b.
+
+6
+
+Emoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
 
 i.
 
@@ -507,15 +548,8 @@ rapide d’un médicament
 un médicament contenant un nouveau principe actif ou des principes
 actifs connus
 
-6
-
 1 000.–
 
-Emoluments des produits thérapeutiques
-
-812.214.5
-
-Francs
 7 Examen d’une demande de modification:
 
 a.
@@ -535,6 +569,8 @@ d’une autorisation pour un procédé de fabrication
 a.
 
 d’un médicament avec expertise scientifique
+
+2 000.–
 
 b.
 
@@ -560,9 +596,41 @@ d’emballage d’un médicament (sauf notice d’emballage)
 
 250.–
 
+f.
+
+d’un test épicutané ou d’un patch-test
+
+50.–
+
+g.
+
+d’un test intradermique, d’un prick-test ou d’un test de
+provocation
+
+250.–
+
+h.
+
+de toute préparation à base d’allergènes supplémentaire destinée
+au diagnostic in vivo dans le cadre d’une demande groupée
+
+i.
+
+d’une préparation à base d’allergènes destinée à
+l’immunothérapie spécifique
+
+j.
+
+de toute préparation à base d’allergènes supplémentaire destinée
+à l’immunothérapie spécifique dans le cadre d’une demande
+groupée
+
 e.
 
-2 000.–
+25.–
+1 000.–
+
+250.–
 
 9 Examen d’une demande de reconnaissance:
 
@@ -594,6 +662,14 @@ génétiquement modifiés
 
 5 000.–
 
+7
+
+812.214.5
+
+Substances thérapeutiques
+
+Francs
+
 b.
 
 de modification d’un essai clinique de thérapie génique
@@ -621,12 +697,12 @@ sur des médicaments
 
 400.–
 
-f.
-
 d’importation ou d’exportation d’un médicament, de sang
 ou d’un produit sanguin
 
 100.–
+
+f.
 
 11 Examen d’une demande de transfert dans une autre catégorie
 
@@ -657,17 +733,7 @@ de l’autorisation pour un procédé de fabrication
 
 500.–
 
-7
-
-812.214.5
-
-Substances thérapeutiques
-
-Francs
-
 c.
-
-d.
 
 du premier médicament dans le cadre d’annonces individuelles
 pour des médicaments homéopathiques, anthroposophiques ou
@@ -675,13 +741,38 @@ asiatiques sans indication
 
 500.–
 
+d.
+
 de tout médicament supplémentaire dans le cadre d’annonces
 individuelles pour des médicaments homéopathiques,
 anthroposophiques ou asiatiques sans indication
 
 10.–
 
+e.
+
+de l’autorisation d’une préparation à base d’allergènes destinée
+au diagnostic in vivo
+
+25.–
+
+f.
+
+de l’autorisation d’une préparation à base d’allergènes destinée
+à l’immunothérapie spécifique
+
+200.–
+
+g.
+
+de l’autorisation d’une préparation parente destinée à
+l’immunothérapie spécifique
+
+100.–
+
 13 Réception d’une annonce:
+
+8
 
 a.
 
@@ -696,10 +787,21 @@ c.
 
 d’un essai clinique de médicament
 
+d.
+
+pour la modification d’une préparation à base d’allergènes
+destinée au diagnostic in vivo
+
 500.–
 250.–
 1 000.–
+25.–
 
+Emoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
 14 Etablissement ou confirmation:
 
 a.
@@ -765,12 +867,13 @@ standardisé contre des maladies mortelles
 3 Examen:
 
 a.
-b.
 
 des spécifications de qualité dans le cadre d’une demande
 de libération de lots
 
 500.–
+
+b.
 
 d’un rapport PSUR (Periodic Safety Update Report)
 
@@ -780,15 +883,8 @@ d’un rapport PSUR (Periodic Safety Update Report)
 
 rapide d’un transplant standardisé
 
-8
-
 500.–
 
-Emoluments des produits thérapeutiques
-
-812.214.5
-
-Francs
 5 Contrôle des charges et des conditions Monitored Release pour
 
 un transplant standardisé
@@ -830,7 +926,13 @@ d’emballage d’un transplant standardisé (sauf notice
 d’emballage)
 
 100.–
+9
 
+812.214.5
+
+Substances thérapeutiques
+
+Francs
 8 Examen d’une demande de reconnaissance du statut de transplant
 
 standardisé essentiel contre des maladies rares
@@ -841,11 +943,12 @@ standardisé essentiel contre des maladies rares
 
 a.
 
-b.
-
 d’un essai clinique de thérapie génique somatique sur
 des transplants standardisés, ou sur des transplants standardisés
 contenant des microorganismes génétiquement modifiés
+
+b.
+
 de modification d’un essai clinique de thérapie génique
 somatique sur des transplants standardisés, ou sur
 des transplants standardisés contenant des microorganismes
@@ -910,12 +1013,6 @@ d’une annexe à un certificat
 
 100.–
 
-9
-
-812.214.5
-
-Substances thérapeutiques
-
 II. Emoluments pour dispositifs médicaux
 Francs
 1 Désignation d’un organe d’évaluation de la conformité pour
@@ -944,7 +1041,13 @@ sur le marché d’un dispositif médical non conforme
 
 d’un dispositif médical
 
+10
+
 300.–
+
+Emoluments des produits thérapeutiques
+
+812.214.5
 
 III. Emoluments pour médicaments à usage vétérinaire
 Francs
@@ -1011,8 +1114,6 @@ de modifications d’une monographie de préparations
 
 5 Examen d’une demande de modification:
 
-10
-
 a.
 
 d’un médicament avec expertise scientifique
@@ -1031,12 +1132,6 @@ de tout médicament supplémentaire dans le cadre
 d’une demande groupée
 
 125.–
-
-Emoluments des produits thérapeutiques
-
-812.214.5
-
-Francs
 
 d.
 
@@ -1081,6 +1176,14 @@ d’importation ou d’exportation
 
 100.–
 
+11
+
+812.214.5
+
+Substances thérapeutiques
+
+Francs
+
 b.
 
 d’un certificat de produit
@@ -1098,9 +1201,6 @@ Francs
 1 Examen d’une demande d’octroi ou de renouvellement
 
 d’une autorisation d’exploitation pour:
-
-12
-
 a.
 
 la fabrication de médicaments
@@ -1164,16 +1264,6 @@ de l’ordonnance du 29 mai 1996 sur les précurseurs12
 
 200.–
 
-RS 812.121.3
-
-11
-
-812.214.5
-
-Substances thérapeutiques
-
-Francs
-
 k.
 
 l’adjonction de médicaments vétérinaires aux aliments à l’aide
@@ -1216,9 +1306,21 @@ d’exploitation ou réception de l’annonce d’une modification essentielle
 apportée à des installations, équipements ou processus destinés à:
 a.
 
+12
+
+12
+
 la fabrication de médicaments
 
+RS 812.121.3
+
 200.–
+
+Emoluments des produits thérapeutiques
+
+812.214.5
+
+Francs
 
 b.
 
@@ -1312,21 +1414,14 @@ de la Suisse
 200.–
 
 3 Inspection, par demi-journée et par inspecteur/inspectrice
+
+800.–
+
 4 Examen d’une demande d’autorisation d’importation ou d’exportation
 
 de stupéfiants, de substances psychotropes, de précurseurs ou d’autres
 produits chimiques utilisés pour la fabrication de stupéfiants et
 de substances psychotropes, en vue:
-12
-
-800.–
-
-812.214.5
-
-Emoluments des produits thérapeutiques
-
-Francs
-
 a.
 
 d’une importation ou exportation unique de marchandises
@@ -1353,6 +1448,12 @@ Francs
 Emoluments administratifs selon temps consacré, par heure
 
 200.–
+
+13
+
+812.214.5
+
+Substances thérapeutiques
 
 VI. Emoluments de vente de médicaments et de transplants
 standardisés
@@ -1414,10 +1515,4 @@ dès 1000
 3.1
 5
 
-13
-
-812.214.5
-
 14
-
-Substances thérapeutiques
