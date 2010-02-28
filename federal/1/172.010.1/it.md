@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20090701-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° luglio 2009)
+del 25 novembre 1998 (Stato 1° marzo 2010)
 
 Il Consiglio federale svizzero,
-visti gli articoli 24, 43, 47 e 57f capoverso 1, secondo periodo della legge del
-21 marzo 19971 sull’organizzazione del Governo e dell’Amministrazione (LOGA),2
+visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
+sull’organizzazione del Governo e dell’Amministrazione (LOGA),2
 ordina:
 
 Capitolo 1: Il Consiglio federale
@@ -37,7 +37,9 @@ tito singolo, o sbrigati in procedura scritta. Sono fatte salve le decisioni pre
 secondo l’articolo 26 capoverso 4 LOGA.
 4 Se le circostanze lo esigono e non vi è tempo per una seduta, il Consiglio federale
 
-può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le decisioni presidenziali secondo l’articolo 26 capoversi 1 a 3 LOGA.
+può anche dibattere singoli affari secondo il capoverso 2 per scritto o con altri
+mezzi. Queste decisioni sono parificate a quelle delle sedute. Sono fatte salve le
+decisioni presidenziali secondo l’articolo 26 capoversi 1 a 3 LOGA.
 5 Le decisioni vengono messe per scritto separatamente per ogni affare.
 
 Art. 2
@@ -54,10 +56,10 @@ zione stabilisce gli affari più importanti e le priorità per un trimestre o se
 
 RU 1999 1258
 1
-RS 172.010; RU 2008 5941
+RS 172.010
 2
-Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5949).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6137).
 
 1
 
@@ -224,7 +226,7 @@ dell’attività amministrativa. Dipendono dalle istruzioni del dipartimento e g
 subordinate.
 2 Gli uffici sono direttamente subordinati al dipartimento. Possono essere riuniti in
 gruppi, se la gestione del dipartimento ne può risultare agevolata.
-3 ...11
+3 …11
 
 Art. 8
 
@@ -283,9 +285,9 @@ Art. 8c
 
 Rappresentanza dei sessi
 
-1 La rappresentanza dell’uno o dell’altro sesso in una commissione extraparlamenta-
+1 La rappresentanza dell’uno o dell’altro sesso in una commissione extraparlamen-
 
-re non può essere inferiore al 30 per cento. Occorre perseguire a lungo termine una
+tare non può essere inferiore al 30 per cento. Occorre perseguire a lungo termine una
 rappresentanza paritetica dei due sessi.
 2 Se la proporzione di uomini o di donne è inferiore al 30 per cento, la Cancelleria
 
@@ -321,16 +323,12 @@ Decisione istitutiva
 federale.
 2 La decisione istitutiva deve in particolare:
 
-12
-
 a.
+
+12
 
 motivare la necessità della commissione e definirne in modo dettagliato i
 compiti;
-
-b.
-
-citare i nomi dei membri della commissione indicando i dati di cui agli articoli 8f e 8k capoverso 2;
 
 Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
 
@@ -340,6 +338,7 @@ Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2
 
 Organizzazione dell’Amministrazione federale
 
+b.13 citare i nomi dei membri della commissione e degli eventuali membri supplenti indicando i dati di cui agli articoli 8f e 8k capoverso 2;
 c.
 
 motivare, se del caso, un superamento del numero massimo di membri previsto dalla legge;
@@ -371,11 +370,9 @@ i.
 
 disciplinare, se necessario, i rapporti della commissione con i Cantoni, i partiti e le altre organizzazioni;
 
-j.
-
-designare il servizio amministrativo che assume il lavoro di segreteria per la
-commissione;
-
+j.14 attribuire la commissione all’autorità competente (dipartimento o Cancelleria
+federale) e designare il servizio amministrativo che assume il lavoro di
+segreteria per la commissione;
 k.
 
 definire il quadro finanziario generale, in particolare i crediti disponibili per i
@@ -385,7 +382,7 @@ l.
 
 disciplinare il dovere dell’amministrazione di informare la commissione.
 
-Art. 8f13
+Art. 8f15
 
 Indicazione delle relazioni d’interesse
 
@@ -414,7 +411,26 @@ e.
 
 la sua partecipazione ad altri organi della Confederazione.
 
-2 È fatto salvo il segreto professionale ai sensi del Codice penale14.
+2 È fatto salvo il segreto professionale ai sensi del Codice penale16.
+
+13
+14
+15
+16
+
+6
+
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6137).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6137).
+Vedi anche le disp. trans. della mod. del 26 nov. 2008 alla fine del presente testo.
+RS 311.0
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 3 Il membro della commissione annuncia senza indugio ogni modifica delle relazioni
 
 d’interesse intervenuta durante il mandato al dipartimento competente. Quest’ultimo
@@ -426,21 +442,9 @@ Durata del mandato
 1 La durata del mandato dei membri delle commissioni extraparlamentari è di quat-
 
 tro anni. Essa corrisponde al periodo di legislatura del Consiglio nazionale.
-13
-14
-
-6
-
-Vedi anche le disp. trans. della mod. del 26 nov. 2008 alla fine del presente testo.
-RS 311.0
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 2 Il mandato dei membri nominati nel corso della legislatura termina alla fine di
-quest’ultima.
 
+quest’ultima.
 Art. 8h
 
 Rinnovo integrale
@@ -471,29 +475,18 @@ federazione che sono indispensabili al buon funzionamento delle commissioni
 extraparlamentari o la cui qualità di membro è prevista d’ufficio da un altro atto
 normativo.
 
-Sezione 1b:15 Organi di direzione di stabilimenti della Confederazione
+Sezione 1b:17 Organi di direzione di stabilimenti della Confederazione
 e rappresentanti della Confederazione in organizzazioni di diritto
 pubblico e privato
 Art. 8j
 1 Il Consiglio federale nomina:
 
-15
-16
-
 a.
+17
 
-il consiglio d’amministrazione o il consiglio d’istituto degli stabilimenti della Confederazione;
-
-b.
-
-i rappresentanti della Confederazione in organizzazioni di diritto pubblico;
-
-c.
-
-i rappresentanti che la Confederazione ha il diritto di delegare in organizzazioni di diritto privato in virtù dell’articolo 762 del Codice delle obbligazioni16 e designa i rappresentanti che l’assemblea generale deve eleggere.
-
+il consiglio d’amministrazione o il consiglio d’istituto degli stabilimenti
+della Confederazione;
 Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
-RS 220
 
 7
 
@@ -501,12 +494,20 @@ RS 220
 
 Organizzazione dell’Amministrazione federale
 
+b.
+
+i rappresentanti della Confederazione in organizzazioni di diritto pubblico;
+
+c.
+
+i rappresentanti che la Confederazione ha il diritto di delegare in organizzazioni di diritto privato in virtù dell’articolo 762 del Codice delle obbligazioni18 e designa i rappresentanti che l’assemblea generale deve eleggere.
+
 2 Per ogni organizzazione il Consiglio federale elabora un profilo dei requisiti tecnici
 
 e personali che un rappresentante deve soddisfare. Esercita il suo diritto di nomina e
 di designazione sulla base di tale profilo.
 
-Sezione 1c:17 Elenco dei membri delle commissioni extraparlamentari,
+Sezione 1c:19 Elenco dei membri delle commissioni extraparlamentari,
 degli organi di direzione e dei rappresentanti della Confederazione
 Art. 8k
 1 In collaborazione con i dipartimenti, la Cancelleria federale pubblica in forma
@@ -548,7 +549,180 @@ relazioni d’interesse.
 della persona interessata.
 5 I dati possono essere archiviati per scopi statistici.
 
-Sezione 2:18
+Sezione 1d: 20
+Indennizzo dei membri delle commissioni extraparlamentari
+Art. 8l
+
+Aventi diritto
+
+Ha diritto a un indennizzo conformemente alla presente sezione chi è stato nominato
+membro o membro supplente di una commissione extraparlamentare.
+18
+19
+20
+
+8
+
+RS 220
+Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
+Introdotta dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+Art. 8m
+
+172.010.1
+
+Commissioni politico-sociali e commissioni di vigilanza sul mercato
+
+Per quanto concerne l’indennizzo dei loro membri, le commissioni consultive e le
+commissioni decisionali sono suddivise in due gruppi:
+a.
+
+le commissioni politico-sociali, ossia le commissioni che sostengono
+l’Assemblea federale, il Consiglio federale e l’Amministrazione federale e
+trattano principalmente questioni politico-sociali;
+
+b.
+
+le commissioni di vigilanza sul mercato, ossia le commissioni che vigilano
+sul funzionamento di un mercato o lo sostengono in modo determinante.
+
+Art. 8n
+
+Categorie di commissioni politico-sociali
+
+1 Per quanto concerne l’indennizzo dei loro membri, le commissioni politico-sociali
+
+sono suddivise nelle seguenti categorie in base alle conoscenze richieste ai loro
+membri e ai compiti da esse svolti:
+a.
+
+categoria S3: le commissioni la cui attività richiede elevate conoscenze specialistiche specifiche, segnatamente i cui membri devono essere autorità
+riconosciute nel settore di competenza della commissione e possedere conoscenze che non possono essere acquisite in tempo breve;
+
+b.
+
+categoria S2: le commissioni la cui attività richiede elevate conoscenze specialistiche generali e che dispongono di poteri decisionali sovrani;
+
+c.
+
+categoria S1: le commissioni la cui attività richiede elevate conoscenze specialistiche generali e che hanno compiti consultivi.
+
+2 Il Consiglio federale decide in merito all’attribuzione delle commissioni politico-
+
+sociali alle categorie di indennizzo e designa l’autorità competente per le singole
+commissioni. Le commissioni e la loro attribuzione sono elencate nell’allegato 2.
+Art. 8o
+
+Indennizzo dei membri delle commissioni politico-sociali
+
+1 I membri e i membri supplenti delle commissioni politico-sociali hanno diritto a
+
+una diaria per l’attività svolta in seno alla commissione.
+2 Gli importi sono riportati nell’allegato 2. Essi si applicano per il vicepresidente e
+
+per gli altri membri.
+3 La diaria del presidente è maggiorata del 25 per cento. In casi eccezionali motivati,
+
+l’autorità competente può accordare al presidente al massimo una diaria doppia.
+4 L’autorità
+
+competente può accordare al massimo una diaria supplementare al
+membro che, al di fuori delle sedute e delle ispezioni, risulta impegnato considerevolmente nello studio di atti o rapporti o nella preparazione di relazioni.
+
+5 L’autorità competente accorda, per il giorno di viaggio, una mezza diaria al mem-
+
+bro di una commissione che deve lasciare il domicilio già la vigilia della seduta
+oppure che può farvi ritorno soltanto l’indomani.
+6 Nessuno può percepire più di una diaria per lo stesso giorno, anche se ha svolto
+
+compiti diversi o da conteggiare separatamente.
+7 Gli importi non sono adattati al rincaro.
+
+9
+
+172.010.1
+Art. 8p
+
+Organizzazione dell’Amministrazione federale
+
+Categorie di commissioni di vigilanza sul mercato
+
+1 Per quanto concerne l’indennizzo dei loro membri, le commissioni di vigilanza sul
+
+mercato sono suddivise nelle seguenti categorie in base alla portata dei loro lavori:
+a.
+
+categoria M3: commissioni i cui lavori hanno un influsso sull’intera economia;
+
+b.
+
+categoria M2/A: commissioni i cui lavori hanno un influsso su un intero settore;
+
+c.
+
+categoria M2/B: commissioni i cui lavori hanno un influsso su un intero settore e che sostengono il funzionamento di un mercato, ma non si occupano
+della sua vigilanza;
+
+d.
+
+categoria M1: commissioni i cui lavori hanno un influsso su una parte di un
+settore o che esercitano funzioni d’arbitrato.
+
+2 Il Consiglio federale decide in merito all’attribuzione delle commissioni di vigi-
+
+lanza sul mercato alle categorie di indennizzo e designa l’autorità competente per le
+singole commissioni. Le commissioni e la loro attribuzione sono elencate nell’allegato 3.
+Art. 8q
+
+Indennizzo dei membri delle commissioni di vigilanza sul mercato
+
+1 I membri delle commissioni di vigilanza sul mercato hanno diritto a un’indennità
+
+forfetaria per l’attività svolta in seno alla commissione.
+2 Gli importi sono riportati nell’allegato 3.
+3 Gli importi comprendono tutte le spese, eccetto quelle rimborsate.
+4 Gli importi sono calcolati per un posto a tempo pieno, sulla base di 220 giorni
+lavorativi all’anno.
+5 Gli importi non sono adattati al rincaro.
+
+Art. 8r
+
+Rimborso delle spese
+
+Il rimborso delle spese sostenute dai membri e dai membri supplenti delle commissioni extraparlamentari è disciplinato dalle corrispondenti disposizioni applicabili al
+personale federale.
+Art. 8s
+
+Membri di una commissione al servizio della Confederazione
+
+1I
+
+membri e i membri supplenti delle commissioni extraparlamentari impiegati
+presso l’Amministrazione federale centrale o decentralizzata non hanno diritto a un
+indennizzo.
+2 Eccezioni sono ammesse con l’accordo dell’autorità competente se la qualità di
+
+membro della commissione non è in rapporto con l’impiego presso l’Amministrazione federale centrale o decentralizzata.
+3 Le indennità per i viaggi di servizio, i pasti e i pernottamenti sono disciplinate dalle
+
+disposizioni applicabili al personale federale.
+10
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+Art. 8t
+
+172.010.1
+
+Esclusione del doppio indennizzo
+
+I membri delle commissioni extraparlamentari possono essere indennizzati soltanto
+in base agli importi applicabili alla loro commissione. Un ulteriore indennizzo per le
+attività svolte in relazione con il mandato della commissione è escluso.
+
+Sezione 2:21
 Gestione mediante mandati di prestazione e preventivo globale
 (GEMAP)
 Art. 9
@@ -561,19 +735,6 @@ sono idonee per la GEMAP secondo l’articolo 44 LOGA.
 2 Un’unità amministrativa è idonea per la GEMAP se sono segnatamente soddisfatte
 
 le seguenti premesse:
-
-17
-18
-
-8
-
-Introdotta dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5949).
-Nuovo testo giusta il n. I dell’O del 16 gen. 2008 (RU 2008 191).
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 a.
 
 il compito non può essere meglio adempiuto a medio termine né mediante
@@ -616,10 +777,19 @@ Convenzione sulle prestazioni
 
 leria federale concludono con le unità amministrative GEMAP convenzioni annuali
 sulle prestazioni.
+21
+
+Nuovo testo giusta il n. I dell’O del 16 gen. 2008 (RU 2008 191).
+
+11
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 2 I dipartimenti o la Cancelleria federale possono rinunciare a una convenzione sulle
 
-prestazioni con un fornitore di prestazioni nell’ambito delle tecnologie
-dell’informazione e della comunicazione.
+prestazioni con un fornitore di prestazioni nell’ambito delle tecnologie dell’informazione e della comunicazione.
 3 Se soltanto una parte di un ufficio è retta con GEMAP, il dipartimento può delega-
 
 re all’ufficio la conclusione della convenzione sulle prestazioni; è fatta salva l’approvazione della convenzione da parte del dipartimento.
@@ -634,12 +804,6 @@ Cancelleria federale o all’ufficio su come gli obiettivi della convenzione sul
 
 amministrativa GEMAP redige un rapporto sull’adempimento delle prestazioni e
 sugli effetti ottenuti.
-
-9
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Capitolo 3: Direzione dell’attività del Governo e dell’Amministrazione
 Sezione 1: Principi
@@ -671,6 +835,9 @@ Principi della direzione dell’Amministrazione
 1 A tutti i livelli, i responsabili della direzione operano fondandosi sui principi
 
 seguenti:
+
+12
+
 a.
 
 dirigono negoziando gli obiettivi e i risultati da conseguire;
@@ -687,6 +854,10 @@ d.
 
 utilizzano il margine di manovra di cui dispongono, esercitano le loro competenze decisionali e permettono ai loro collaboratori di fare altrettanto nel
 loro campo;
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
 
 e.
 
@@ -714,12 +885,6 @@ ria competenza politica e materiale. L’attribuzione a unità al di sotto del l
 dell’ufficio è effettuata soltanto in casi eccezionali, debitamente motivati.
 3 Eccezionalmente, un affare viene sottoposto all’unità superiore per decisione o per
 ottenere istruzioni se la sua importanza o la sua complessità particolare lo richiede.
-
-10
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
 
 Sezione 2: Collaborazione
 Art. 14
@@ -749,7 +914,13 @@ scritto.
 
 nistrative interessate. In casi eccezionali, queste ultime possono domandare un
 appianamento delle divergenze al livello immediatamente superiore.
+
+13
+
+172.010.1
 Art. 16
+
+Organizzazione dell’Amministrazione federale
 
 Conferenza dei segretari generali
 (art. 53 LOGA)
@@ -768,7 +939,9 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
+
+zioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
@@ -776,13 +949,8 @@ a.
 pianificazioni globali che comprendono tutti gli ambiti della politica della
 Confederazione; ne fanno parte le linee direttive della politica di governo
 secondo l’articolo 18 e gli obiettivi annui del Consiglio federale secondo
-l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanzia11
+l’articolo 19 come pianificazioni materiali, nonché le pianificazioni finanziarie previste dalla legge federale del 6 ottobre 198922 sulle finanze della Confederazione e dalla relativa ordinanza dell’11 giugno 199023;
 
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
-rie previste dalla legge federale del 6 ottobre 198919 sulle finanze della Confederazione e dalla relativa ordinanza dell’11 giugno 199020;
 b.
 
 pianificazioni specifiche relative a singoli ambiti della politica della Confederazione o a settori di questi ambiti;
@@ -803,10 +971,29 @@ L’Amministrazione federale delle finanze prepara il preventivo e il piano fina
 5 Per le unità amministrative subordinate sono vincolanti le pianificazioni del Con-
 
 siglio federale, rispettivamente dei Dipartimenti.
+
+22
+
+23
+
+14
+
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
+art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
+2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
+Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
+art. 76]. Vedi ora l’Ô del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 Art. 18
 
+172.010.1
+
 Linee direttive della politica di Governo
-(art. 45bis LRC21)
+(art. 45bis LRC24)
 
 1 Le linee direttive della politica di Governo danno un orientamento politico globale
 
@@ -828,35 +1015,8 @@ e designano gli affari da licenziare a destinazione delle Camere federali.
 2 Gli obiettivi annui costituiscono la base per la pianificazione degli affari del Con-
 
 siglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la
-19
-
-20
-
-21
-
-12
-
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
-Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
-[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
-2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
-art. 76]. Vedi ora l’Ô del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
-1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
-1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371
-all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul
-Parlamento (RS 171.10).
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di
-gestione secondo l’articolo 45 della legge del 23 marzo 196222 sui rapporti fra i
+gestione secondo l’articolo 45 della legge del 23 marzo 196225 sui rapporti fra i
 Consigli (LRC).
 Art. 20
 
@@ -868,7 +1028,7 @@ Obiettivi annui dei dipartimenti e della Cancelleria federale
 pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 2 Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di
 
-gestione del Consiglio federale in virtù dell’articolo 45 LRC23.
+gestione del Consiglio federale in virtù dell’articolo 45 LRC26.
 Art. 21
 
 Supervisione
@@ -880,6 +1040,28 @@ continuativamente sui processi di conseguimento degli obiettivi a tutti i livell
 
 federale e dal Dipartimento federale delle finanze. A tal fine, la Cancelleria federale
 e il Dipartimento federale delle finanze collaborano con i dipartimenti.
+
+24
+
+25
+26
+
+[RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
+1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
+1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371
+all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul
+Parlamento (RS 171.10).
+Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
+
+15
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 3 I dipartimenti sono competenti per la supervisione nel loro ambito. Armonizzano il
 
 loro operato con quello del Consiglio federale.
@@ -893,27 +1075,13 @@ degli atti. Prendono i provvedimenti organizzativi, amministrativi e tecnici nec
 per una regolare costituzione e gestione degli atti.
 2 L’Archivio federale coordina e controlla la gestione degli atti e assiste le unità
 amministrative.
-3 L’Ufficio federale dell’informatica e della telecomunicazione24 coordina e sostiene
+3 L’Ufficio federale dell’informatica e della telecomunicazione27 coordina e sostiene
 l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo
 della burotica.
 4 Per il resto si applica la legislazione federale sull’archiviazione.
 
-22
-23
-24
-
-Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
-Vedi ora la L del 13 dic. 2002 sul Parlamento (RS 171.10).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-
-13
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Sezione 4: Informazione e comunicazione
-(art. 10, 10a, 11, 34, 40 e 54 LOGA)25
+(art. 10, 10a, 11, 34, 40 e 54 LOGA)28
 
 Art. 23
 1 La Cancelleria federale è competente, in collaborazione con i dipartimenti, per
@@ -931,6 +1099,19 @@ della Confederazione e a questo scopo può emanare istruzioni.
 4 In caso di necessità, il Consiglio federale può centralizzare l’informazione e la
 comunicazione presso il presidente della Confederazione, presso la Cancelleria federale, presso un dipartimento o presso un altro ente designato. L’ente designato ha
 corrispondenti competenze di emanare istruzioni.
+
+27
+28
+
+16
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
 
 Sezione 5: Vigilanza
 Art. 24
@@ -957,20 +1138,10 @@ Controllo
 
 a.
 
-25
-
-14
-
 alla chiarificazione approfondita di particolari interrogativi risultanti da
 avvenimenti attuali o da disfunzioni constatate;
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-
-Organizzazione del Governo e dell’Amministrazione. O
 
 b.
-
-172.010.1
 
 all’esame periodico di particolari settori.
 
@@ -978,7 +1149,7 @@ all’esame periodico di particolari settori.
 
 controlli sono affidati di massima a speciali servizi indipendenti dalle unità
 amministrative controllate.
-Art. 2626
+Art. 2629
 
 Controllo da parte del Consiglio federale
 (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
@@ -987,7 +1158,7 @@ Nell’esercizio dei compiti legali di controllo, il Consiglio federale e il pre
 della Confederazione sono assistiti dalla Cancelleria federale. Per chiarire questioni
 interdipartimentali è possibile ricorrere a gruppi di lavoro giusta l’articolo 56 LOGA
 o a una consulenza esterna ai sensi dell’articolo 57 LOGA.
-Art. 2727
+Art. 2730
 
 Controllo dei compiti della Confederazione
 (art. 5 LOGA)
@@ -999,7 +1170,21 @@ necessità e della conformità ai principi degli articoli 11 e 12; provvedono af
 vengano prese le corrispondenti misure di adeguamento e di rinuncia.
 2 La Conferenza dei Segretari generali assume un ruolo di coordinamento.
 
-Sezione 6:28 Inchiesta amministrativa
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
+(RU 2002 2827).
+
+17
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
+Sezione 6:31 Inchiesta amministrativa
 Art. 27a
 
 Scopo
@@ -1011,7 +1196,7 @@ d’ufficio per salvaguardare l’interesse pubblico.
 2 L’inchiesta amministrativa non è diretta contro una persona determinata. Sono fatti
 
 salvi l’inchiesta disciplinare ai sensi dell’articolo 98 dell’ordinanza del 3 luglio
-200129 sul personale federale nonché i procedimenti penali.
+200132 sul personale federale nonché i procedimenti penali.
 Art. 27b
 
 Procedimenti parallelamente in corso
@@ -1022,25 +1207,7 @@ degli organi di vigilanza parlamentari.
 2 Se si può prevedere un conflitto di procedura, l’autorità che ha ordinato l’inchiesta
 
 sospende o interrompe l’inchiesta amministrativa.
-
-26
-27
-28
-29
-
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 2827).
-Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5251).
-RS 172.220.111.3
-
-15
-
-172.010.1
 Art. 27c
-
-Organizzazione dell’Amministrazione federale
 
 Autorità competente a ordinare un’inchiesta amministrativa
 
@@ -1077,10 +1244,25 @@ Queste agiscono in veste di mandatari dell’autorità che ordina l’inchiesta.
 3 L’organo d’inchiesta può, nei limiti del suo mandato, emanare le necessarie istru-
 
 zioni ma non decisioni formali.
-4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 PA30 sono applica-
+4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale
 
-bili per analogia.
+del 20 dicembre 196833 (PA) sono applicabili per analogia.
+
+31
+32
+33
+
+18
+
+Introdotta dal n. I dell’O del 10 dic. 2004 (RU 2004 5251).
+RS 172.220.111.3
+RS 172.021
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 Art. 27e
+
+172.010.1
 
 Mandato d’inchiesta
 
@@ -1125,17 +1307,7 @@ lo scadenzario.
 
 2 Al mandato d’inchiesta sono allegati eventuali atti già esistenti.
 
-30
-
-16
-
-RS 172.021
-
-Organizzazione del Governo e dell’Amministrazione. O
-
 Art. 27f
-
-172.010.1
 
 Apertura
 
@@ -1152,7 +1324,7 @@ Esecuzione
 1 Per
 
 accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui
-all’articolo 12 PA31. Nell’ambito dell’inchiesta amministrativa non si procede però
+all’articolo 12 PA34. Nell’ambito dell’inchiesta amministrativa non si procede però
 all’audizione di testimoni.
 
 2 Le autorità e gli impiegati della Confederazione coinvolti nell’inchiesta ammini-
@@ -1175,6 +1347,16 @@ Interrogazioni
 1 Le persone coinvolte nell’inchiesta amministrativa possono farsi rappresentare o
 
 patrocinare.
+34
+
+RS 172.021
+
+19
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 2 L’organo d’inchiesta informa le persone le quali devono essere sentite che esse
 
 possono rifiutarsi di deporre qualora la deposizione arrecasse loro pregiudizio in
@@ -1188,7 +1370,7 @@ Protezione dei dati personali
 
 Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati
 personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle
-disposizioni della legge federale del 19 giugno 199232 sulla protezione dei dati.
+disposizioni della legge federale del 19 giugno 199235 sulla protezione dei dati.
 Art. 27j
 
 Risultati
@@ -1196,19 +1378,6 @@ Risultati
 1 L’organo d’inchiesta fornisce all’autorità che ordina l’inchiesta gli atti d’inchiesta
 
 completi e un rapporto.
-
-31
-32
-
-RS 172.021
-RS 235.1
-
-17
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 2 Nel rapporto, oltre a descrivere lo svolgimento e i risultati dell’inchiesta, formula
 
 proposte sul seguito del procedimento.
@@ -1222,7 +1391,7 @@ amministrativa.
 
 altri procedimenti, segnatamente di diritto del personale.
 
-Capitolo 3a:33 Approvazione di atti legislativi dei Cantoni
+Capitolo 3a:36 Approvazione di atti legislativi dei Cantoni
 Art. 27k
 
 Presentazione
@@ -1237,7 +1406,20 @@ del termine di referendum.
 3 I Cantoni possono sottoporre al previo esame della Cancelleria federale i progetti
 
 di atti legislativi che sottostanno all’approvazione della Confederazione.
+
+35
+36
+
+20
+
+RS 235.1
+Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 Art. 27l
+
+172.010.1
 
 Trasmissione al dipartimento competente
 
@@ -1261,19 +1443,7 @@ Approvazione in casi controversi
 (art. 61b cpv. 3 LOGA)
 
 1 Se giunge alla conclusione che l’atto non è conforme al diritto federale e non può
-
 quindi essere approvato o potrebbe esserlo soltanto con riserva, il dipartimento
-
-33
-
-18
-
-Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 prende una decisione provvisoria entro due mesi dall’inoltro. Trasmette la decisione
 con una breve motivazione al Cantone fissandogli un termine di risposta.
 2 Se la risposta del Cantone lo persuade che l’atto non è incompatibile con il diritto
@@ -1284,7 +1454,7 @@ risposta.
 
 due mesi, proponendogli di approvare l’atto con riserva o di rifiutare l’approvazione.
 
-Capitolo 3b:34 Trattati intercantonali o dei Cantoni con l’estero
+Capitolo 3b:37 Trattati intercantonali o dei Cantoni con l’estero
 Art. 27o
 
 Informazione nei confronti della Confederazione
@@ -1305,7 +1475,16 @@ nel caso dei trattati dei Cantoni con l’estero, prima della loro conclusione.
 
 3 All’informazione è allegato il testo del trattato.
 
+37
+
+Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
+
+21
+
+172.010.1
 Art. 27p
+
+Organizzazione dell’Amministrazione federale
 
 Esame preliminare di trattati intercantonali
 
@@ -1326,17 +1505,7 @@ visione.
 3 Ai trattati dei Cantoni con l’estero conclusi per il tramite della Confederazione si
 
 applicano per analogia i capoversi 1 e 2.
-
-34
-
-Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
-
-19
-
-172.010.1
 Art. 27r
-
-Organizzazione dell’Amministrazione federale
 
 Trasmissione al dipartimento competente
 
@@ -1372,6 +1541,12 @@ Reclamo all’Assemblea federale
 Se l’opposizione al diritto o agli interessi della Confederazione permane, il dipartimento chiede al Consiglio federale di sollevare reclamo all’Assemblea federale
 contro il trattato interessato.
 
+22
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Capitolo 4: Disposizioni finali
 Sezione 1: Altre disposizioni d’esecuzione
 Art. 28
@@ -1382,9 +1557,6 @@ dei dipartimenti e della Cancelleria federale
 
 Il Consiglio federale emana un’ordinanza sull’organizzazione di ogni dipartimento e
 della Cancelleria federale. Vi disciplina in particolare:
-
-20
-
 a.
 
 gli obiettivi, i principi e le competenze dei dipartimenti, rispettivamente
@@ -1399,11 +1571,7 @@ c.
 l’attribuzione delle unità dell’Amministrazione decentralizzata, nonché,
 nella misura in cui non siano disciplinati in altro modo, i loro obiettivi, compiti e competenze.
 
-Organizzazione del Governo e dell’Amministrazione. O
-
 Art. 29
-
-172.010.1
 
 Regolamenti interni dei dipartimenti e della Cancelleria federale
 (art. 37 e 43 cpv. 4 LOGA)
@@ -1424,7 +1592,7 @@ c.
 
 la procura a firmare;
 
-d.35
+d.38
 
 il ricorso a consulenti esterni da parte di gruppi e uffici.
 
@@ -1444,9 +1612,8 @@ timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliar
 buon funzionamento dell’Amministrazione.
 2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
-35
-36
-37
+38
+39
 
 a.
 
@@ -1454,7 +1621,16 @@ la preparazione degli affari del Consiglio federale;
 
 b.
 
-…36
+…39
+
+Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+
+23
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 c.
 
@@ -1471,7 +1647,7 @@ i principi dell’attribuzione delle competenze al livello adeguato;
 f.
 
 la procedura legislativa preliminare, nella misura in cui non sia disciplinata
-nell’ordinanza del 17 giugno 199137 sulla procedura di consultazione;
+nell’ordinanza del 17 giugno 199140 sulla procedura di consultazione;
 
 g.
 
@@ -1491,16 +1667,6 @@ la cura dei rapporti internazionali dell’Amministrazione federale;
 j.
 
 l’attività commerciale accessoria delle unità amministrative;
-Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-[RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005
-sulla consultazione (RS 172.061.1).
-
-21
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 k.
 
@@ -1514,57 +1680,53 @@ m. il coordinamento dell’informazione e della comunicazione.
 
 Sezione 2:
 Autorizzazione a compiere atti per conto di uno Stato estero e di
-tribunali internazionali38
+tribunali internazionali41
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle
 
-autorizzazioni secondo l’articolo 271 numero 1 del Codice penale39 a compiere atti
+autorizzazioni secondo l’articolo 271 numero 1 del Codice penale42 a compiere atti
 per conto di uno Stato estero.
 1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
-sensi dell’articolo 22 del Decreto federale del 21 dicembre 199540 concernente la
+sensi dell’articolo 22 del Decreto federale del 21 dicembre 199543 concernente la
 cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
-violazioni gravi del diritto internazionale umanitario.41
+violazioni gravi del diritto internazionale umanitario.44
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
 Consiglio federale.
-3 Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai
 
-dipartimenti cointeressati.42
-
-Sezione 3:43 …
-Art. 32
-
-Sezione 4:44 …
-Art. 33
-
-38
-39
 40
 41
 42
 43
 44
 
-22
+24
 
+[RU 1991 1632, 1996 1651 art. 22. RU 2005 4103 art. 22]. Vedi ora l’O del 17 ago. 2005
+sulla consultazione (RS 172.061.1).
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 RS 311.0
-RS 351.20
+RS 351.20. Ora : Legge federale.
 Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
-Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 433).
-Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
-Abrogata dal n. I dell’O del 16 gen. 2008 (RU 2008 191).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+3 Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai
+dipartimenti cointeressati.45
+
+Sezione 3:46 …
+Art. 32
+
+Sezione 4:47 …
+Art. 33
+
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
-Il decreto del Consiglio federale del 7 luglio 197145 che dà facoltà ai Dipartimenti e
+Il decreto del Consiglio federale del 7 luglio 197148 che dà facoltà ai Dipartimenti e
 alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271
 numero 1 del Codice penale svizzero è abrogato.
 
@@ -1573,32 +1735,55 @@ Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio
 
-199946 sull’organizzazione della Cancelleria federale.
+199949 sull’organizzazione della Cancelleria federale.
 
-Disposizione transitoria relativa alla modifica del 26 novembre 200847
+Disposizione transitoria relativa alla modifica del 26 novembre 200850
 1 Fino al rinnovo integrale nel 2011, i dipartimenti continuano a provvedere alle
 
 nomine sostitutive dei membri delle commissioni extraparlamentari che hanno
 istituito prima del 1° gennaio 2009.
-2 Fino al rinnovo integrale nel 2011, l’articolo 8f sull’indicazione delle relazioni
-d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
 
 45
 46
 47
+48
+49
+50
 
+Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 433).
+Abrogata dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
+Abrogata dal n. I dell’O del 16 gen. 2008 (RU 2008 191).
 [RU 1971 1053]
 [RU 1999 1757, 2002 2827 n. III, 2004 4521, 2007 349 4477 n. IV 7. RU 2008 5153
 art. 11]. In vigore dal 1° giu. 1999.
 RU 2008 5949
 
-23
+25
 
 172.010.1
 
 Organizzazione dell’Amministrazione federale
 
-Allegato48
+2 Fino al rinnovo integrale nel 2011, l’articolo 8f sull’indicazione delle relazioni
+d’interesse si applica solo ai membri delle commissioni extraparlamentari neocostituite.
+
+Disposizione transitoria concernente la modifica
+del 27 novembre 200951
+Le indennità dei membri delle commissioni extraparlamentari sono adeguate quanto
+prima alle disposizioni della modifica del 27 novembre 2009 della presente ordinanza, ma al più tardi per l’inizio del prossimo mandato.
+
+51
+
+26
+
+RU 2009 6137
+
+172.010.1
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+Allegato 152
 (art. 6 cpv. 3)
 
 Elenco delle unità amministrative dell’Amministrazione federale
@@ -1615,10 +1800,7 @@ Incaricato federale della protezione dei dati e della trasparenza
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Préposé fédéral à la protection des données et à la transparence
 Incumbensà federal per la protecziun da datas e per la transparernza
-
-48
-
-24
+52
 
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
 all’O del 06 dic. 1999 sull’organizzazione del DATEC (RS 172.217.1), il n. II 5 dell’all.
@@ -1626,7 +1808,7 @@ all’O del 17 nov. 1999 sull’organizzazione del DFGP (RS 172.213.1), l’art.
 23 feb. 2000 sulla meteorologia e la climatologia [RU 2000 1163], il n. II dell’O del
 28 giu. 2000 (RU 2000 1849), l’art. 19 n. 3 dell’O del 28 giu. 2000 sull’organizzazione
 del DFI (RS 172.212.1), l’art. 13 dell’O del 25 ott. 2000 concernente la promozione
-dell’immagine della Svizzera all’estero (RS 194.11), il n. II dell’O del 4 dic. 2000
+dell’immagine della Svizzera all’estero [RU 2000 2613], il n. II dell’O del 4 dic. 2000
 (RU 2001 265), l’art. 33 n. 1 dell’O dell’11 dic. 2000 sull’organizzazione del DFF,
 in vigore dal 1° feb. 2001 (RS 172.215.1), l’art. 13 n. 1 dell’O del 28 set. 2001
 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RS 812.216),
@@ -1644,14 +1826,17 @@ dal n. 1 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari
 dal n. 4 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare
 (RS 732.21), dai n. II delle O del 12 dic. 2008 (RU 2008 6401), del 12 dic. 2008
 (RU 2008 6405), dal n. 1 dell’art. 8 dell’O del 12 dic. 2008 sulla comunicazione
-dell’immagine nazionale (RS 194.11), e dal n. II dell'O del 24 giu. 2009, in vigore dal
-1° lug. 2009 (RU 2009 3131).
+dell’immagine nazionale (RS 194.11), dal n. II dell'O del 24 giu. 2009 (RU 2009 3131),
+dal n. II 8 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RS 121.1) e dal n. 1 dell'all. all'O del 17 feb. 2010 sull’organizzazione del
+Dipartimento federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
 La designazione di alcune unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Organizzazione del Governo e dell’Amministrazione. O
+27
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 B. Dipartimenti
 Die Departemente
@@ -1689,11 +1874,11 @@ Direcziun da resursas e da la rait exteriura
 2. Unità amministrative dell’Amministrazione federale decentralizzata
 Nessuna
 
-25
+28
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale dell’interno
 Eidgenössisches Departement des Innern
@@ -1737,11 +1922,11 @@ Staatssekretariat für Bildung und Forschung
 Secrétariat d’Etat à l’éducation et à la recherche
 Secretariat da stadi per furmaziun e perscrutaziun
 
-26
-
-Organizzazione del Governo e dell’Amministrazione. O
+29
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
@@ -1781,11 +1966,11 @@ Swissmedic, Institut Suisse des produits thérapeutiques
 Swissmedic, Institut svizzer per products terapeutics
 Swissmedic, Swiss Agency for Therapeutic Products
 
-27
+30
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento federale di giustizia e polizia
 Eidgenössisches Justiz- und Polizeidepartement
@@ -1827,11 +2012,11 @@ Eidgenössisches Institut für Geistiges Eigentum
 Institut Fédéral de la Propriété Intellectuelle
 Institut Federal da Proprietad Intellectuala
 
-28
-
-Organizzazione del Governo e dell’Amministrazione. O
+31
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Servizio di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
@@ -1845,22 +2030,17 @@ Autoritad federala da surveglianza en chaussas da revisiun (ASR)
 Dipartimento federale della difesa, della protezione della popolazione
 e dello sport
 Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
-Département fédéral de la défense, de la protection de la population
-et des sports
+Département fédéral de la défense, de la protection de la population et des sports
 Departament federal da defensiun, protecziun da la populaziun e sport
 1. Unità dell’Amministrazione federale centrale:
 Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-Direzione del Servizio di analisi e prevenzione49
-Direktion Dienst für Analyse und Prävention
-Direction du Service d’analyse et de prévention
-Direcziun dal servetsch d’analisa e prevenziun
-Direzione del Servizio informazioni strategico50
-Direktion Strategischer Nachrichtendienst
-Direction du renseignement stratégique
-Direcziun dal servetsch d’infurmaziun strategic
+Servizio delle attività informative della Confederazione
+Nachrichtendienst des Bundes
+Service de renseignements de la Confédération
+Servetsch d’infurmaziun de la confederaziun
 Ufficio dell’uditore in capo
 Oberauditorat
 Office de l’auditeur en chef
@@ -1869,19 +2049,6 @@ Aggruppamento Difesa
 Gruppe Verteidigung
 Groupement Défense
 Gruppa da defensiun
-
-49
-50
-
-Stato maggiore
-Stato maggiore
-
-29
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Stato maggiore dell’esercito
 Armeestab
 Etat-major de l’armée
@@ -1890,6 +2057,13 @@ Stato maggiore di condotta dell’esercito
 Führungsstab der Armee
 Etat-major de conduite de l’armée
 Stab directiv da l’armada
+
+32
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Istruzione superiore dei quadri dell’esercito
 Höhere Kaderausbildung der Armee
 Instruction supérieure des cadres de l’armée
@@ -1922,13 +2096,6 @@ Ufficio federale di topografia (swisstopo)
 Bundesamt für Landestopografie (swisstopo)
 Office fédéral de topographie (swisstopo)
 Uffizi federal da topografia (swisstopo)
-
-30
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Ufficio federale della protezione della popolazione
 Bundesamt für Bevölkerungsschutz
 Office fédéral de la protection de la population
@@ -1939,6 +2106,13 @@ Office fédéral du sport
 Uffizi federal da sport
 2. Unità dell’Amministrazione federale decentralizzata:
 Nessuna
+
+33
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Dipartimento federale delle finanze
 Eidgenössisches Finanzdepartement
 Département fédéral des finances
@@ -1948,6 +2122,10 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
+Segreteria di Stato per le questioni finanziarie internazionali (SFI)
+Staatssekretariat für internationale Finanzfragen (SIF)
+Secrétariat d’Etat aux questions financières internationales (SFI)
+Secretariat da stadi per dumondas finanzialas internaziunalas (SFI)
 Amministrazione federale delle finanze
 Eidgenössische Finanzverwaltung
 Administration fédérale des finances
@@ -1968,13 +2146,6 @@ Ufficio federale dell’informatica e della telecomunicazione
 Bundesamt für Informatik und Telekommunikation
 Office fédéral de l’informatique et de la télécommunication
 Uffizi federal d’informatica e da telecommunicaziun
-
-31
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Ufficio federale delle costruzioni e della logistica
 Bundesamt für Bauten und Logistik
 Office fédéral des constructions et de la logistique
@@ -1984,6 +2155,12 @@ Ne fanno parte segnatamente:
 Regìa federale degli alcool
 Eidgenössische Alkoholverwaltung
 Régie fédérale des alcools
+34
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Administraziun federala d’alcohol
 Controllo federale delle finanze
 Eidgenössische Finanzkontrolle
@@ -2014,13 +2191,6 @@ Segreteria di Stato dell’economia
 Staatssekretariat für Wirtschaft
 Secrétariat d’Etat à l’économie
 Secretariat da stadi per l’economia
-
-32
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Ufficio federale della formazione professionale e della tecnologia
 Bundesamt für Berufsbildung und Technologie
 Office fédéral de la formation professionnelle et de la technologie
@@ -2033,6 +2203,12 @@ Ufficio federale di veterinaria
 Bundesamt für Veterinärwesen
 Office vétérinaire fédéral
 Uffizi federal veterinar
+35
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Ufficio federale per l’approvvigionamento economico del Paese
 Bundesamt für wirtschaftliche Landesversorgung
 Office fédéral pour l’approvisionnement économique du pays
@@ -2060,13 +2236,6 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-
-33
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 Ufficio federale dei trasporti
 Bundesamt für Verkehr
 Office fédéral des transports
@@ -2079,6 +2248,13 @@ Ufficio federale dell’energia
 Bundesamt für Energie
 Office fédéral de l’énergie
 Uffizi federal d’energia
+
+36
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+
 Ufficio federale delle strade
 Bundesamt für Strassen
 Office fédéral des routes
@@ -2108,13 +2284,6 @@ Autorità indipendente di ricorso in materia radiotelevisiva
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 Autorité indépendante d’examen des plaintes en matière de radio-télévision
 Autoritad independenta da recurs davart radio e televisiun
-
-34
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 Commissione federale sugli infortuni aeronautici
 Eidgenössische Flugunfallkommission
 Commission fédérale sur les accidents d’avion
@@ -2127,15 +2296,408 @@ Commissione d’arbitrato in materia ferroviaria
 Schiedskommission im Eisenbahnverkehr
 Commission d’arbitrage dans le domaine des chemins de fer
 Cumissiun da cumpromiss concernent la viafier
+
+37
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 Ispettorato federale della sicurezza nucleare
 Eidgenössisches Nuklear-Sicherheitsinspektorat
 Inspection fédérale de la sécurité nucléaire
 Inspecturat federal per la segirezza nucleara
 
-35
+38
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+172.010.1
+Allegato 253
+(art. 8n cpv. 2 e 8o cpv. 2)
+
+Commissioni extraparlamentari politico-sociali: categoria
+di indennizzo, importo della diaria e autorità competente
+Categoria
+
+Dipartimento
+competente
+
+Nome della commissione
+
+S3
+Diaria
+400 fr.
+
+DFI
+
+Commissione federale di esperti per il segreto
+professionale nella ricerca medica
+Commissione federale dei monumenti storici
+Commissione federale della radioprotezione e della
+sorveglianza della radioattività
+Commissione di esperti per gli esami genetici
+sull’essere umano
+Commissione nazionale d’etica in materia di medicina umana
+Commissione tecnica per i radiofarmaci
+Commissione delle professioni mediche
+Consiglio svizzero di accreditamento
+Consiglio svizzero della scienza e della tecnologia
+
+DFF
+
+Commissione federale dei prodotti da costruzione
+
+DFE
+
+Commissione di sorveglianza per il fondo di
+compensazione dell’assicurazione contro la
+disoccupazione
+Commissione di formazione del servizio veterinario
+Consiglio per l’assetto del territorio
+
+DATEC
+
+Commissione federale per la ricerca energetica
+Commissione federale per la sicurezza biologica
+Commissione federale d’etica per la biotecnologia
+nel settore non umano
+Commissione federale per la protezione della natura
+e del paesaggio
+Commissione federale per la sicurezza nucleare
+Commissione di esperti in ecotossicologia
+Commissione della gestione delle scorie radioattive
+Commissione per le condizioni di raccordo delle
+energie rinnovabili
+
+53
+
+Introdotto dall’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
+
+39
 
 172.010.1
 
-36
+Categoria
+
+S2
+Diaria
+300 fr.
+
+S1
+Diaria
+200 fr.
+
+40
 
 Organizzazione dell’Amministrazione federale
+
+Dipartimento
+competente
+
+Nome della commissione
+
+DDPS
+
+Commissione federale di geologia
+Commissione federale per la protezione NBC
+Commissione federale per la medicina militare e la
+medicina in caso di catastrofi
+Comitato svizzero della protezione dei beni culturali
+
+DFI
+
+Comitato direttivo per gli esami federali di chimico
+delle derrate alimentari
+Comitato direttivo per gli esami federali di ispettore
+delle derrate alimentari
+Commissione d’esame per gli esami di chimico
+delle derrate alimentari
+Commissione d’esame per gli esami di ispettore
+delle derrate alimentari
+
+DFF
+
+Commissione degli esami federali dei saggiatori
+giurati
+
+DATEC
+
+Commissione federale del Parco nazionale
+Fondo svizzero per la prevenzione degli infortuni
+stradali (Fondo di sicurezza stradale)
+
+DDPS
+
+Commissione federale di vigilanza sull’istruzione
+aeronautica preparatoria
+Commissione federale degli ingegneri geometri
+
+DFAE
+
+Commissione consultiva per la cooperazione internazionale allo sviluppo
+Commissione svizzera per l’UNESCO
+
+DFI
+
+Gruppo di lavoro Influenza
+Commissione di sorveglianza della Collezione
+Oskar Reinhart Am Römerholz a Winterthur
+Commissione federale dei medicamenti
+Commissione federale del design
+Commissione federale per l’alimentazione
+Commissione federale del cinema
+Commissione federale della fondazione
+Gottfried Keller
+Commissione federale per i problemi dell’AIDS
+Commissione federale per i problemi inerenti
+all’alcool
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+Categoria
+
+Dipartimento
+competente
+
+172.010.1
+
+Nome della commissione
+
+Commissione federale delle prestazioni generali
+e delle questioni fondamentali
+Commissione federale delle analisi, dei mezzi e degli
+apparecchi
+Commissione federale dell’assicurazione per
+la vecchiaia, i superstiti e l’invalidità
+Commissione federale della previdenza professionale
+Commissione federale per le questioni relative alla
+droga
+Commissione federale per le questioni femminili
+Commissione federale per le vaccinazioni
+Commissione federale per l’infanzia e la gioventù
+Commissione federale per la prevenzione del
+tabagismo
+Commissione federale per le questioni spaziali
+Commissione federale contro il razzismo
+Commissione federale di coordinamento per
+le questioni familiari
+Commissione federale delle belle arti
+Commissione federale delle borse per studenti
+stranieri
+Commissione peritale per il fondo per la prevenzione
+del tabagismo
+Commissione di esperti per la promozione
+cinematografica
+Commissione della Biblioteca nazionale svizzera
+Commissione della statistica federale
+Commissione per il promovimento dell’istruzione
+dei giovani Svizzeri all’estero
+Commissione delle statistiche dell’assicurazione
+contro gli infortuni
+Comitato nazionale svizzero del Codex Alimentarius
+DFF
+
+Commissione per l’armonizzazione delle imposte
+dirette della Confederazione, dei Cantoni e dei
+Comuni
+Commissione di conciliazione secondo la legge sulla
+parità dei sessi
+
+41
+
+172.010.1
+
+Categoria
+
+42
+
+Organizzazione dell’Amministrazione federale
+
+Dipartimento
+competente
+
+Nome della commissione
+
+DFGP
+
+Commissione federale di metrologia
+Commissione federale della migrazione
+Commissione federale degli esperti del registro
+di commercio
+Commissione incaricata di esaminare le domande
+di sussidio per progetti sperimentali
+Commissione federale in materia di esecuzione e
+fallimento
+
+DFE
+
+Commissione consultiva per l’agricoltura
+Commissione federale tripartita inerente alle attività
+dell’OIL
+Commissione federale del lavoro
+Commissione federale della formazione professionale
+Commissione federale delle scuole universitarie
+professionali
+Commissione federale del consumo
+Commissione federale dell’abitazione
+Commissione federale di accreditamento
+Commissione federale di maturità professionale
+Ufficio federale di conciliazione per i conflitti
+collettivi di lavoro
+Commissione federale per i responsabili della
+formazione professionale
+Commissione federale per le scuole specializzate
+superiori
+Commissione federale per gli esperimenti sugli
+animali
+Commissione federale per gli affari riguardanti la
+Convenzione sulla protezione delle specie (CITES)
+Forum PMI
+Commissione per gli impianti di stabulazione
+Commissione federale delle denominazioni
+di origine e delle indicazioni geografiche
+Commissione per la politica economica
+Commissione degli appalti pubblici ConfederazioneCantoni
+Consiglio della ricerca agronomica
+Comitato svizzero per la FAO
+
+Organizzazione del Governo e dell’Amministrazione. O
+
+Categoria
+
+Dipartimento
+competente
+
+172.010.1
+
+Nome della commissione
+
+Commissione tripartita federale per le misure accompagnatorie alla libera circolazione delle persone
+Commissione di periti doganali
+DATEC
+
+Commissione federale della legge sulla durata
+del lavoro
+Commissione federale d’igiene dell’aria
+Commissione federale per la lotta contro il rumore
+Commissione per la tassa d’incentivazione sui COV
+Commissione per la ricerca nel settore stradale
+Piattaforma nazionale «Pericoli naturali»
+
+DDPS
+
+Commissione telematica
+Commissione federale di tiro
+Commissione federale dello sport
+Commissione federale delle inchieste presso
+i giovani e le reclute (ch-x)
+Commissione per gli impieghi militari della Svizzera
+per il promovimento internazionale della pace
+Commissione dell’armamento
+Commissione del servizio militare non armato
+per motivi di coscienza
+
+43
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
+Allegato 354
+(art. 8p cpv. 2 e 8q cpv. 2)
+
+Commissioni extraparlamentari di vigilanza sul mercato:
+categoria di indennizzo, importo forfetario e autorità competente
+Categoria
+
+Presidente
+(100 %)
+
+Vicepresidente
+(100 %)
+
+Membro
+(100 %)
+
+Dipartimento
+competente
+
+Nome della commissione
+
+M3
+
+280 000
+
+200 000
+
+180 000
+
+DFE
+
+Commissione della
+concorrenza
+
+M2/A
+
+250 000
+
+180 000
+
+150 000
+
+DATEC
+
+Commissione federale
+delle comunicazioni
+Commissione federale
+dell’energia elettrica
+
+DATEC
+M2/B
+
+225 000
+
+160 000
+
+135 000
+
+DFE
+
+Commissione per la
+tecnologia e l’innovazione
+
+M1
+
+200 000
+
+140 000
+
+120 000
+
+DFGP
+
+Commissione arbitrale
+federale per la gestione
+dei diritti d’autore e dei
+diritti affini
+Commissione federale
+delle case da gioco
+Commissione d’arbitrato
+in materia ferroviaria
+Commissione Uffici
+postali
+Autorità indipendente
+di ricorso in materia
+radiotelevisiva
+
+DFGP
+DATEC
+DATEC
+DATEC
+
+54
+
+44
+
+Introdotto dall’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6137).
