@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Vollzugsverordnung zur Verordnung über den Finanzhaushalt"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/81802/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/81810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf"
 ---
@@ -18,16 +18,13 @@ Vollzugsverordnung zur Verordnung über den Finanzhaushalt
 
 Der Regierungsrat das Kantons Schwyz,
 gestützt auf § 40 Abs. 3 der Verordnung über den Finanzhaushalt vom 22.
-2
-Oktober 1986,
+Oktober 1986,2
 
 beschliesst:
 I. Verwaltungsrechnung
 §1
 
 Gliederung
-
-1
 
 Voranschlag und Rechnung werden nach Institutionen, nach Arten und nach
 Aufgaben gegliedert.
@@ -40,11 +37,11 @@ führt den Kontenplan.
 4
 Die funktionale Gliederung unterteilt den Haushalt nach Aufgabenbereichen.
 Sie wird von der Finanzverwaltung statistisch erstellt.
+1
+
 §2
 
 Laufende Rechnung
-
-1
 
 Die Laufende Rechnung enthält den Aufwand und den Ertrag des Rechnungsjahres.
 2
@@ -68,7 +65,9 @@ d) Entgelten;
 e) Anteilen und Beiträgen ohne Zweckbindung;
 f) Rückerstattungen von Gemeinwesen;
 g) Beiträgen für eigene Rechnung;
-SRSZ 1.2.2008
+1
+
+SRSZ 1.2.2011
 
 1
 
@@ -81,12 +80,12 @@ k) internen Verrechnungen.
 Abschreibungen
 
 1
-
 Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens betragen:
 a) bei den Mobilien und Investitionsbeiträgen 25 Prozent;
 b) bei den übrigen Sachgütern 10 Prozent.
 2
 Die Abschreibungen der Darlehen und Beteiligungen des Verwaltungsvermögens richten sich nach § 12, diejenigen der Vorräte nach § 11 Abs. 1 Bst. e.
+
 §4
 
 Interne Zinsen
@@ -96,8 +95,6 @@ und Spezialfonds wird vom Regierungsrat mit den Budgetrichtlinien festgelegt.
 §5
 
 Investitionsrechnung
-
-1
 
 Die Investitionsrechnung erfasst die Ausgaben und Einnahmen zur Schaffung
 oder Auflösung von Verwaltungsvermögen.
@@ -115,17 +112,19 @@ b) Nutzungsabgaben und Vorteilsentgelte;
 c) die Rückzahlung von Darlehen und Beteiligungen;
 d) die Rückerstattung für Sachgüter und von Investitionsbeiträgen;
 e) die eingehenden Investitionsbeiträge.
+1
+
 §6
 
 Investitionen
 
 1
-
 Investitionen bis Fr. 100 000.- im Einzelfall werden der Laufenden Rechnung,
 darüberliegende der Investitionsrechnung belastet.
 2
 Vorbehalten bleiben besondere Regelungen für Anstalten, die interkantonal
 geführt werden.
+
 §7
 1
 
@@ -136,13 +135,12 @@ Investitionsbeiträge
 Investitionsbeiträge sind in jedem Fall der Investitionsrechnung zu belasten.
 
 144.111
-2
-
 Darlehen des Verwaltungsvermögens werden als Investitionsbeiträge verbucht,
 wenn nur eine bedingte Rückerstattungspflicht besteht.
 3
-Beteiligungen des Verwaltungsvermögens werden als Investitionsbeiträge
-verbucht, wenn sie keinen Ertrag abwerfen.
+Beteiligungen des Verwaltungsvermögens werden als Investitionsbeiträge verbucht, wenn sie keinen Ertrag abwerfen.
+2
+
 §8
 
 Rechnungsabschluss
@@ -159,11 +157,8 @@ II. Bestandesrechnung
 
 Bilanz
 
-1
-
 Der Aufbau der Bestandesrechnung richtet sich nach dem Kontenrahmen für
-die Aktiven und Passiven. Die Finanzverwaltung eröffnet die erforderlichen
-Konten.
+die Aktiven und Passiven. Die Finanzverwaltung eröffnet die erforderlichen Konten.
 2
 Die Aktiven setzen sich zusammen aus:
 a) dem Finanzvermögen:
@@ -191,7 +186,9 @@ a) dem Fremdkapital:
 b) Spezialfinanzierungen / Spezialfonds:
 - Verpflichtungen für Spezialfinanzierungen und Spezialfonds.
 c) dem Eigenkapital.
-SRSZ 1.2.2008
+1
+
+SRSZ 1.2.2011
 
 3
 
@@ -207,8 +204,6 @@ Beeinträchtigung der Aufgabenerfüllung veräussert werden können.
 § 11
 
 Bewertung des Finanzvemögens
-
-1
 
 Das Finanzvermögen wird wie folgt bewertet:
 a) flüssige Mittel und Guthaben:
@@ -226,11 +221,11 @@ e) Vorräte:
 Anschaffungswert.
 2
 Allfällige Wertberichtigungen sind über die Laufende Rechnung zu verbuchen.
+1
+
 § 12
 
 Bewertung des Verwaltungsvermögens
-
-1
 
 Die Bewertung des Verwaltungsvermögens ergibt sich aus der Aktivierung der
 Investitionsausgaben sowie der Passivierung der Investitionseinnahmen und
@@ -238,6 +233,8 @@ Abschreibungen.
 2
 Darlehen und Beteiligungen des Verwaltungsvermögens werden bei angemessener Rendite zum Nominalwert bewertet. Wird kein oder ein bescheidener
 Ertrag erzielt, werden sie auf den Erinnerungsfranken abgeschrieben.
+1
+
 § 13
 
 Bewertung der Passiven
@@ -249,7 +246,8 @@ III. Verpflichtungskredite
 Berechnung
 
 Das für die Vorbereitung eines Verpflichtungskredits zuständige Departement ist
-für die sorgfältige Kostenberechnung auf dem letztbekannten Preisstand verantwortlich. Für Unsicherheiten wird eine offene Reserve in die Kostenberechnung aufgenommen.
+für die sorgfältige Kostenberechnung auf dem letztbekannten Preisstand verantwortlich. Für Unsicherheiten wird eine offene Reserve in die Kostenberechnung
+aufgenommen.
 4
 
 144.111
@@ -273,7 +271,6 @@ sowie die Folgekosten Aufschluss erteilen.
 Teuerungsbedingte Mehrkosten
 
 1
-
 Die teuerungsbedingten Mehrkosten während der Ausführung eines Objektes
 werden genau ermittelt.
 2
@@ -281,62 +278,60 @@ Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt
 der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- und Grosshandelspreisindexes. Für die Zeit
 zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern und Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen
 getroffen und in die Berechnung übernommen.
+
 § 18
 
 Zusatzkredit
 
 1
-
 Sobald sich zeigt, dass ein Verpflichtungskredit zuzüglich der teuerungsbedingten Mehrkosten nicht ausreicht, hat das für die Abwicklung des Vorhabens
 zuständige Departement dem Regierungsrat Antrag zu stellen, beim Kantonsrat
 einen Zusatzkredit einzuholen.
 2
 Ein Zusatzkredit ist grundsätzlich vor dem Eingehen neuer Verpflichtungen
-einzuholen. Ist das Einholen eines Zusatzkredites vor dem Eingehen neuer
-Verpflichtungen mit bedeutenden nachteiligen Folgen verbunden, kann der
-Regierungsrat ausnahmsweise unter Kenntnisgabe an die Staatswirtschaftskommission die Fortführung der Arbeiten bewilligen, bevor der Kantonsrat einen
-Zusatzkredit gesprochen hat.
+einzuholen. Ist das Einholen eines Zusatzkredites vor dem Eingehen neuer Verpflichtungen mit bedeutenden nachteiligen Folgen verbunden, kann der Regierungsrat ausnahmsweise unter Kenntnisgabe an die Staatswirtschaftskommission die Fortführung der Arbeiten bewilligen, bevor der Kantonsrat einen Zusatzkredit gesprochen hat.
+
 § 19
 
 Kontrolle
 
-1
-
-Das für die Abwicklung eines Vorhabens zuständige Departement führt über
-die bereits eingegangenen und die künftigen Verpflichtungen im Rahmen eines
+Das für die Abwicklung eines Vorhabens zuständige Departement führt über die
+bereits eingegangenen und die künftigen Verpflichtungen im Rahmen eines
 Verpflichtungskredits Kontrolle. Es erstellt dazu regelmässig Endkostenschätzungen.
 
-SRSZ 1.2.2008
+1
+
+SRSZ 1.2.2011
 
 5
 
 144.111
-2
-
 Die Finanzverwaltung führt das Verzeichnis der beanspruchten und noch verfügbaren Verpflichtungskredite, das zusammen mit dem Voranschlag und der
 Rechnung veröffentlicht wird.
+2
+
 § 20
 
 Abrechnung
-
-1
 
 Ein Verpflichtungskredit wird abgerechnet, sobald das Vorhaben ausgeführt ist
 und die Beiträge Dritter zur Hauptsache eingegangen sind.
 2
 Das für die Abwicklung des Vorhabens zuständige Departement legt die erstellte und von der Finanzkontrolle geprüfte Abrechnung dem Regierungsrat zur
 Genehmigung vor.
+1
+
 IV. Finanzplan und Voranschlag
 § 21
 
 Richtlinien
 
-1
-
 Das Finanzdepartement stellt dem Regierungsrat Antrag für die Finanzplanund Budgetrichtlinien.
 2
 Die Richtlinien enthalten die Weisungen hinsichtlich der zeitlich und sachlich
 koordinierten Eingaben der Departemente für den Finanzplan und den Voranschlag an das Finanzdepartement und der dafür erforderlichen Begründungen.
+1
+
 § 22
 
 Prüfung
@@ -347,7 +342,6 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 Nachkreditbegehren
 
 1
-
 Die Departemente reichen dem Finanzdepartement die mit einer Begründung
 versehenen Nachkreditbegehren ein, sobald sie feststellen, dass für eine notwendige Ausgabe kein Voranschlagskredit verfügbar ist oder ein Voranschlagskredit nicht ausreicht.
 2
@@ -356,13 +350,12 @@ Regierungsrat im April und im August Sammelvorlagen, mit denen beim Kantonsrat N
 3
 Das Finanzdepartement bringt der Staatswirtschaftskommission Ausgaben zur
 Kenntnis, welche die Voranschlagskredite übersteigen, für die aber beim Kantonsrat keine Nachkredite eingeholt werden müssen.
-§ 24
-1
 
-3
+§ 24 3
 
 Ausgabenkompetenzen
 
+1
 Über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite entscheiden:
 
 6
@@ -389,13 +382,13 @@ Nachkredite.
 2
 Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente
 zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
+
 V. Anweisungsverfahren
 § 25
 
 Anweisung
 
 1
-
 Jede Zahlung bedarf eines Belegs. Die Zahlungsanweisung ist auf dem Beleg
 zu vermerken.
 2
@@ -407,18 +400,17 @@ Verrechnung, dass die Belege materiell, formell und rechnerisch in Ordnung
 befunden worden sind.
 4
 Der Anweisungsberechtigte darf keine Buchungen oder Zahlungen vornehmen.
-Zahlungsanweisungen für sich selbst sind unzulässig. Wo personelle Verhältnisse diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen
-bewilligen.
+Zahlungsanweisungen für sich selbst sind unzulässig. Wo personelle Verhältnisse
+diese Trennung nicht gestatten, kann das Finanzdepartement Ausnahmen bewilligen.
+
 § 26
 
 Prüfung
 
-1
-
 Vor der Bestätigung der materiellen Richtigkeit eines Belegs wird geprüft, ob
-die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig er-
+die auf dem Beleg verrechnete Leistung dem Auftrag entsprechend richtig er1
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 7
 
@@ -426,35 +418,40 @@ SRSZ 1.2.2008
 folgt ist. Geprüft wird auch der verrechnete Preis sowie die Berechtigung von
 Zuschlägen und Abzügen. Bei Zahlungen ohne Gegenleistung erfolgt die materielle Prüfung aufgrund der Rechtsgrundlagen.
 2
-Vor der Bestätigung der formellen Richtigkeit wird geprüft, ob die Belege
-ordnungsgemäss erstellt sind.
+Vor der Bestätigung der formellen Richtigkeit wird geprüft, ob die Belege ordnungsgemäss erstellt sind.
 3
-Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden
-sind.
-§ 27
+Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
+§ 27 4
 
 Kontrolle
 
 1
-
 Die materielle, formelle und rechnerische Richtigkeit eines Belegs wird vom
 Anweisungsberechtigten auf dem Beleg mit einem Visum bestätigt.
 2
 Die Departementsvorsteher können generell oder in besonderen Fällen verlangen, dass ihnen die Belege zum Endvisum vorgelegt werden.
 3
-Die Zahlungsanweisungen sind vor dem Vollzug der Finanzkontrolle zuzustellen. Die Finanzkontrolle prüft die Belege, versieht sie mit ihrem Kontrollstempel
-und übergibt die Anweisungen zum Vollzug der Finanzverwaltung.
+Die Belege über Löhne und Spesen sind dem Personalamt, alle andern Belege
+der Finanzverwaltung zum Vollzug zuzustellen.
+4
+Finanzverwaltung und Personalamt prüfen die Ordnungsmässigkeit der Belege,
+insbesondere auf:
+a) Kontierung;
+b) Vollständigkeit;
+c) Unterschriften der Anweisungsberechtigten;
+d) Einhaltung der Zahlungsmodalitäten (Skonto, Währung usw.).
+5
+Nicht ordnungsgemäss erstellte Belege sind an die zahlungsanweisende Stelle
+zur Korrektur zurückzuweisen.
+
 VI. Zahlungsverkehr
 § 28
 
 Zuständigkeit
 
-1
-
 Die Finanzverwaltung besorgt den Zahlungsverkehr.
-Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur
-Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvorsteher bezeichnen die verantwortlichen Kassenführer.
-
+Der Vorsteher des Finanzdepartements kann bestimmte Dienststellen zur Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvorsteher bezeichnen die verantwortlichen Kassenführer.
+1
 2
 
 § 29
@@ -462,7 +459,6 @@ Errichtung eigener Kassenstellen ermächtigen. Die zuständigen Departementsvors
 Bargeld, Postcheck- und Bankkonten
 
 1
-
 Der Zahlungsverkehr ist soweit als möglich bargeldlos durch Postcheck-, Bankoder Verrechnungsanweisungen zu vollziehen.
 2
 Die Eröffnung neuer Postcheck- und Bankrechnungen bedarf der Zustimmung
@@ -472,47 +468,50 @@ des Vorstehers des Finanzdepartements.
 werden. Die Zeichnungsberechtigten werden durch Beschluss des Regierungsrates bestimmt.
 4
 Bargeldbestände und Guthaben auf Postcheck- und Bankkonten sind möglichst klein zu halten. Entbehrliche Mittel sind ohne Verzug der Finanzverwaltung zu überweisen.
+
+8
+
+144.111
 § 30
-1
 
 Aufbewahrung
 
+1
 Bargeld, Wertschriften und andere Wertgegenstände sind möglichst feuer- und
 diebstahlsicher zu verwahren.
 2
 Die Kassenbestände dürfen nicht unter gemeinsamem Verschluss mit privaten
 Werten aufbewahrt werden.
-8
 
-144.111
 VII. Schlussbestimmungen
 § 31
 
 Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den
-4
-Finanzhaushalt des Kantons Schwyz vom 19. November 1973 wird aufgehoben.
+Finanzhaushalt des Kantons Schwyz vom 19. November 1973 5 wird aufgehoben.
 § 32
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-5
-Sie tritt am 1. Januar 1987 in Kraft.
+Sie tritt am 1. Januar 1987 in Kraft.6
+
 1
+GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130) und vom 9. Februar 2010 (GS
+22-93).
 2
-3
-4
-5
-
-GS 17-633 mit Änderung vom 12. Juni 2007 (GS 21-130)
 SRSZ 144.110.
+3
 Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
+4
+Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
+5
 GS 16-364, 16-857.
-Änderung vom 12. Juni 2007 ist am 1. Juli 2007 (Abl 2007 1090) in Kraft getreten.
+6
+Änderungen vom 12. Juni 2007 sind am 1. Juli 2007 (Abl 2007 1090) und vom 9. Februar
+2010 am 1. März 2010 (Abl 2010 386) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 9
