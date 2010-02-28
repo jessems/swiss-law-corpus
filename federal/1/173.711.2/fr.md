@@ -4,20 +4,19 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20070101-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance de l’Assemblée fédérale
-concernant les rapports de travail et le traitement
-des juges du Tribunal pénal fédéral
-et du Tribunal administratif fédéral
-
 173.711.2
-
+Ordonnance de l’Assemblée fédérale
+concernant les rapports de travail et
+le traitement des juges du Tribunal pénal fédéral,
+des juges du Tribunal administratif fédéral et
+des juges ordinaires du Tribunal fédéral des brevets
 (Ordonnance sur les juges)1
-du 13 décembre 2002 (Etat le 31 octobre 2006)
+du 13 décembre 2002 (Etat le 1er mars 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 12, al. 3, de la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral2,
@@ -35,7 +34,8 @@ Art. 15
 Objet
 
 La présente ordonnance régit les rapports de travail et le traitement des juges du
-Tribunal pénal fédéral et du Tribunal administratif fédéral.
+Tribunal pénal fédéral, des juges du Tribunal administratif fédéral et des juges
+ordinaires du Tribunal fédéral des brevets.
 
 Section 2
 
@@ -54,8 +54,8 @@ voyance professionnelle) sont en général fixés au préalable par la commissio
 
 RO 2003 2159
 1
-Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
-depuis le 1er janv. 2007 (RS 173.321).
+Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
+des brevets, en vigueur depuis le 1er mars 2010 (RS 173.411).
 2
 RS 173.71
 3
@@ -63,8 +63,8 @@ FF 2001 4000
 4
 FF 2002 5487
 5
-Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
-depuis le 1er janv. 2007 (RS 173.321).
+Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
+des brevets, en vigueur depuis le 1er mars 2010 (RS 173.411).
 
 1
 
@@ -75,8 +75,8 @@ Autorités judiciaires fédérales
 
 Période des fonction
 
-La période de fonction est régie par l’art. 9 de la loi du 4 octobre 2002 sur le Tribunal pénal fédéral7 et par l’art. 9 de la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral8.
+La période de fonction est régie par l’art. 9 de la loi du 4 octobre 2002 sur le Tribunal pénal fédéral, par l’art. 9 de la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral7 et par l’art. 13 de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets8.
 Art. 4
 
 Résiliation
@@ -118,14 +118,14 @@ montant.11
 
 2
 
-Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
-depuis le 1er janv. 2007 (RS 173.321).
-RS 173.71
+Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du Tribunal fédéral
+des brevets, en vigueur depuis le 1er mars 2010 (RS 173.411).
 RS 173.32
+RS 173.41
 RS 172.220.111.3
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
-Nouvelle teneur selon le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115). Voir aussi les disp. trans. de cette modification à la fin du présent texte.
 
 Ordonnance sur les juges
@@ -184,11 +184,11 @@ partiel sont adaptés à leur degré d’occupation.
 
 Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
 depuis le 1er janv. 2007 (RS 173.321).
-Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
-Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
-Introduit par le ch. I de l'O de l'Ass. féd. du 6 oct. 2006, en vigueur depuis le
+Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 
 3
@@ -313,19 +313,17 @@ Disposition finale
 
 Art. 16
 La présente ordonnance de l’Assemblée fédérale entre en vigueur en même temps
-que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral17 le 1er août 2003.
+que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral le 1er août 2003.
 
-Disposition transitoire concernant la modification du 6 octobre 200618
+Disposition transitoire concernant la modification du 6 octobre 200617
 L’art. 5, al. 3, dans sa teneur du 6 octobre 2006 ne s’applique par analogie aux juges
 du Tribunal pénal fédéral qui ont été élus par l’Assemblée fédérale le 1er octobre
 2003 qu’à compter du début de leur seconde période de fonction.
 
 16
 17
-18
 
 RS 311.0
-RS 173.71
 RO 2006 4217; FF 2006 2115
 
 5

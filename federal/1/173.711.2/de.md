@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts (Richterverordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20070101-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Verordnung der Bundesversammlung
 über das Arbeitsverhältnis und die Besoldung
 der Richter und Richterinnen des Bundesstrafgerichts
-und des Bundesverwaltungsgerichts
+und des Bundesverwaltungsgerichts sowie der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts
 (Richterverordnung)1
-vom 13. Dezember 2002 (Stand am 31. Oktober 2006)
+vom 13. Dezember 2002 (Stand am 1. März 2010)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 12 Absatz 3 des Strafgerichtsgesetzes vom 4. Oktober 20022,
@@ -30,7 +30,9 @@ Art. 15
 Gegenstand
 
 Diese Verordnung regelt das Arbeitsverhältnis und die Besoldung der Richter und
-Richterinnen des Bundesstrafgerichts und des Bundesverwaltungsgerichts.
+Richterinnen des Bundesstrafgerichts und des Bundesverwaltungsgerichts sowie das
+Arbeitsverhältnis und die Besoldung der hauptamtlichen Richter und Richterinnen
+des Bundespatentgerichts.
 
 2. Abschnitt: Begründung und Auflösung des Arbeitsverhältnisses
 Art. 2
@@ -49,8 +51,8 @@ Festlegung erfolgt in der Regel vor der Wahl und unter deren Vorbehalt.
 
 AS 2003 2159
 1
-Fassung gemäss Art. 2 der Richterstellenverordnung vom 17. Juni 2005, in Kraft seit
-1. Jan. 2007 (SR 173.321).
+Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
+1. März 2010 (SR 173.411).
 2
 SR 173.71
 3
@@ -58,8 +60,8 @@ BBl 2001 4202
 4
 BBl 2002 5903
 5
-Fassung gemäss Art. 2 der Richterstellenverordnung vom 17. Juni 2005, in Kraft seit
-1. Jan. 2007 (SR 173.321).
+Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
+1. März 2010 (SR 173.411).
 
 1
 
@@ -71,7 +73,8 @@ Eidgenössische richterliche Behörden
 Amtsdauer
 
 Die Amtsdauer richtet sich nach Artikel 9 des Strafgerichtsgesetzes vom 4. Oktober
-20027 und nach Artikel 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 20058.
+2002, nach Artikel 9 des Verwaltungsgerichtsgesetzes vom 17. Juni 20057 und nach
+Artikel 13 des Patentgerichtsgesetzes vom 20. März 20098.
 Art. 4
 
 Kündigung
@@ -92,14 +95,14 @@ Lohn
 
 Bundespersonalverordnung vom 3. Juli 20019 eingereiht.
 2 Bei der Festlegung des Anfangslohns stellt die Gerichtskommission in erster Linie
-
 auf das Alter des Richters oder der Richterin ab. Sie berücksichtigt ausserdem angemessen die Ausbildung und die Berufs- und Lebenserfahrung des Richters oder
 der Richterin sowie die Lage auf dem Arbeitsmarkt. Der Anfangslohn entspricht
 mindestens 80 Prozent des Höchstbetrags der Beurteilungsstufe A der Lohnklasse 29
 nach Artikel 36 der Bundespersonalverordnung vom 3. Juli 2001.10
-3 Der Lohn erhöht sich auf den 1. Januar jedes Jahres um 1,2 Prozent des Höchstbe-
+3 Der Lohn erhöht sich auf den 1. Januar jedes Jahres um 1,2 Prozent des Höchst-
 
-trags der Beurteilungsstufe A der Lohnklasse 33, bis er diesen Höchstbetrag erreicht.11
+betrags der Beurteilungsstufe A der Lohnklasse 33, bis er diesen Höchstbetrag
+erreicht.11
 Art. 612
 
 Präsidialzulagen
@@ -108,7 +111,6 @@ Präsidialzulagen
 
 waltungsgerichts erhalten eine nicht versicherte Präsidialzulage von 30 000 Franken
 pro Jahr.
-
 6
 7
 8
@@ -120,10 +122,10 @@ pro Jahr.
 
 2
 
-Fassung gemäss Art. 2 der Richterstellenverordnung vom 17. Juni 2005, in Kraft seit
-1. Jan. 2007 (SR 173.321).
-SR 173.71
+Fassung gemäss Art. 2 der Patentrichterverordnung vom 20. März 2009, in Kraft seit
+1. März 2010 (SR 173.411).
 SR 173.32
+SR 173.41
 SR 172.220.111.3
 Fassung gemäss Ziff. I der V der BVers vom 6. Okt. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4217; BBl 2006 2165).
@@ -226,9 +228,10 @@ c.
 7 Wochen vom Beginn des Kalenderjahres, in dem sie das 60. Altersjahr
 vollenden.
 
-2 Ferien sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der An-
+2 Ferien
 
-spruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
+sind grundsätzlich in dem Kalenderjahr zu beziehen, in welchem der
+Anspruch entsteht. Ist dies nicht möglich, so sind sie im Folgejahr zu beziehen.
 Art. 12
 
 Urlaub
@@ -296,18 +299,16 @@ Amtsgeheimnis zuständig ist (Art. 320 Ziffer 2 des Strafgesetzbuches16).
 
 8. Abschnitt: Schlussbestimmung
 Art. 16
-Diese Verordnung der Bundesversammlung tritt mit dem Inkrafttreten des Strafgerichtsgesetzes vom 4. Oktober 200217 auf den 1. August 2003 in Kraft.
+Diese Verordnung der Bundesversammlung tritt mit dem Inkrafttreten des Strafgerichtsgesetzes vom 4. Oktober 2002 auf den 1. August 2003 in Kraft.
 
-Schlussbestimmung zur Änderung vom 6. Oktober 200618
+Schlussbestimmung zur Änderung vom 6. Oktober 200617
 Für die Richter und Richterinnen des Bundesstrafgerichts, die von der Bundesversammlung am 1. Oktober 2003 gewählt worden sind, gilt Artikel 5 Absatz 3 in der
 Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
 
 16
 17
-18
 
 SR 311.0
-SR 173.71
 AS 2006 4217; BBl 2006 2165
 
 5
