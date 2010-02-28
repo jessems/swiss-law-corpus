@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.111"
 title: "Vollzugsverordnung zur Verordnung über den Finanzhaushalt"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/81802/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/81810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16598"
 format: "pdf-layout"
 ---
@@ -255,7 +255,9 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
   - - Ehrenkosten über Fr. 5 000.–;
   - - Verpflichtungen, Zusicherungen und Ausgaben, die in der Gesetzgebung ausdrücklich dem Regierungsrat vorbehalten sind.
 - b) die Departemente: Die Departemente verfügen über die Verwendung der rechtskräftig bewilligten Voranschlags- und Nachkredite, soweit sie nicht dem Regierungsrat vorbehalten sind. Für die Vergebung von Arbeiten und Lieferungen sowie von Projektaufträgen, Gutachten und Studien über Fr. 10 000.– müssen von den Departementsvorstehern entsprechende Aufträge erteilt werden. Die Departementsvorsteher können sich die Auftragserteilung auch für Vergebungen mit niedrigerem Auftragswert vorbehalten.
-- c) die Gerichte: Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
+- c) die Gerichte:
+
+Die Gerichte verfügen selbständig über die bewilligten Voranschlags- und Nachkredite.
 
 <sup>2</sup> Der Regierungsrat kann über die Ausgabenkompetenzen der Departemente zusätzliche Weisungen erlassen und insbesondere die Mitwirkung des Finanzdepartements regeln.
 
@@ -279,13 +281,22 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 <sup>3</sup> Vor der Bestätigung der rechnerischen Richtigkeit wird geprüft, ob die Rechenvorgänge stimmen und allfällige Rabatte und Skonti abgezogen worden sind.
 
-###### § 27 Kontrolle
+###### § 27[^4] Kontrolle
 
 <sup>1</sup> Die materielle, formelle und rechnerische Richtigkeit eines Belegs wird vom Anweisungsberechtigten auf dem Beleg mit einem Visum bestätigt.
 
 <sup>2</sup> Die Departementsvorsteher können generell oder in besonderen Fällen verlangen, dass ihnen die Belege zum Endvisum vorgelegt werden.
 
-<sup>3</sup> Die Zahlungsanweisungen sind vor dem Vollzug der Finanzkontrolle zuzustellen. Die Finanzkontrolle prüft die Belege, versieht sie mit ihrem Kontrollstempel und übergibt die Anweisungen zum Vollzug der Finanzverwaltung.
+<sup>3</sup> Die Belege über Löhne und Spesen sind dem Personalamt, alle andern Belege der Finanzverwaltung zum Vollzug zuzustellen.
+
+<sup>4</sup> Finanzverwaltung und Personalamt prüfen die Ordnungsmässigkeit der Belege, insbesondere auf:
+
+- a) Kontierung;
+- b) Vollständigkeit;
+- c) Unterschriften der Anweisungsberechtigten;
+- d) Einhaltung der Zahlungsmodalitäten (Skonto, Währung usw.).
+
+<sup>5</sup> Nicht ordnungsgemäss erstellte Belege sind an die zahlungsanweisende Stelle zur Korrektur zurückzuweisen.
 
 # VI. Zahlungsverkehr
 
@@ -315,16 +326,17 @@ Das Finanzdepartement prüft die Eingaben der Departemente für den Finanzplan u
 
 ###### § 31 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^4] wird aufgehoben.
+Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über den Finanzhaushalt des Kantons Schwyz vom 19. November 1973[^5] wird aufgehoben.
 
 ###### § 32
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^5]
+<sup>2</sup> Sie tritt am 1. Januar 1987 in Kraft.[^6]
 
-[^1]: GS 17-633 mit Änderung vom 12. Juni 2007 (GS 21-130)
+[^1]: GS 17-633 mit Änderungen vom 12. Juni 2007 (GS 21-130) und vom 9. Februar 2010 (GS 22-93).
 [^2]: SRSZ 144.110.
 [^3]: Abs. 1 Bst. a und b in der Fassung vom 12. Juni 2007.
-[^4]: GS 16-364, 16-857.
-[^5]: Änderung vom 12. Juni 2007 ist am 1. Juli 2007 (Abl 2007 1090) in Kraft getreten.
+[^4]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 9. Februar 2010.
+[^5]: GS 16-364, 16-857.
+[^6]: Änderungen vom 12. Juni 2007 sind am 1. Juli 2007 (Abl 2007 1090) und vom 9. Februar 2010 am 1. März 2010 (Abl 2010 386) in Kraft getreten.
