@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100201-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Februar 2010)
+vom 27. Januar 2005 (Stand am 1. März 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -81,12 +81,12 @@ Referenzprodukt (Kurzbezeichnung)
 Anteil
 Milchfett
 
-(a )
+a 
 
 Anteil
 Milchprotein
 
-(b )
+b 
 
 ex 0402.1000
 ex 0402.2111/
@@ -122,15 +122,15 @@ Butter (BUT)
 2. Zur Berechnung der Ausfuhrbeitragsansätze gelten folgende Preisunterschiede
 und Inlandbeihilfen:
 
-(c )
+c 
 
-(cWelt )
+cWelt 
 
-(d )
+d 
 
-(e EU = c EU + d )
+e EU  c EU  d 
 
-(eWelt = cWelt + d )
+eWelt  cWelt  d 
 
 Kurzbezeichnung
 
@@ -188,13 +188,15 @@ EU
 ?
 
 4
+
 5
 6
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861) und vom
-12. Febr. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 659).
+Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861), vom
+12. Febr. 2010 (AS 2010 659) und vom 16. März 2010, in Kraft seit 1. März 2010
+(AS 2010 1267).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 vom 22. Juli 1972 über bestimmte
 landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
@@ -207,7 +209,7 @@ Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe
 ist, gelten folgende Ansätze:
 Ausfuhren nach EU-Mitgliedstaaten
 
-Ansatz Milchfett EU =
+Ansatz Milchfett EU 
 
 Ansatz in
 Fr. je 100 kg
@@ -215,22 +217,22 @@ Fr. je 100 kg
 MMP
 VMP
 e VMP
-− e MMP
-EU ⋅ b
-EU ⋅ b
+ e MMP
+EU  b
+EU  b
 
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
+aVMP  b MMP  a MMP  b VMP
 
-Ansatz Milchprotein EU =
+Ansatz Milchprotein EU 
 
 MMP
 VMP
 e VMP
-− e MMP
-EU ⋅ a
-EU ⋅ a
+ e MMP
+EU  a
+EU  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+b VMP  a MMP  b MMP  a VMP
 
 =
 
@@ -242,29 +244,29 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 
 Andere Ausfuhren7
 
-Ansatz Milchfett Welt =
+Ansatz Milchfett Welt 
 
 Ansatz in
 Fr. je 100 kg
 MMP
 MMP
 e VMP
-− e Welt
-⋅ b VMP
-Welt ⋅ b
+ e Welt
+ b VMP
+Welt  b
 
-aVMP ⋅ b MMP − a MMP ⋅ b VMP
+aVMP  b MMP  a MMP  b VMP
 
-Ansatz Milchprotein Welt =
+Ansatz Milchprotein Welt 
 
 MMP
 MMP
 e VMP
-− e Welt
-⋅ a VMP
-Welt ⋅ a
+ e Welt
+ a VMP
+Welt  a
 
-b VMP ⋅ a MMP − b MMP ⋅ a VMP
+b VMP  a MMP  b MMP  a VMP
 
 =
 
@@ -278,7 +280,7 @@ b VMP ⋅ a MMP − b MMP ⋅ a VMP
 grösser ist, gelten folgende Ansätze:
 Ausfuhren nach EU-Mitgliedstaaten
 
-Ansatz Milchfett EU =
+Ansatz Milchfett EU 
 
 Ansatz in
 Fr. je 100 kg
@@ -286,22 +288,22 @@ Fr. je 100 kg
 VMP
 BUT
 e BUT
-− e VMP
-EU ⋅ b
-EU ⋅ b
+ e VMP
+EU  b
+EU  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 
-Ansatz Milchprotein EU =
+Ansatz Milchprotein EU 
 
 VMP
 BUT
 e BUT
-− e VMP
-EU ⋅ a
-EU ⋅ a
+ e VMP
+EU  a
+EU  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
+b BUT  a VMP  b VMP  a BUT
 
 =
 
@@ -328,25 +330,25 @@ Andere Ausfuhren8
 Ansatz in
 Fr. je 100 kg
 
-Ansatz Milchfett Welt =
+Ansatz Milchfett Welt 
 
 BUT
 BUT
 e Welt
-⋅ b VMP − e VMP
-Welt ⋅ b
+ b VMP  e VMP
+Welt  b
 
-a BUT ⋅ b VMP − a VMP ⋅ b BUT
+a BUT  b VMP  a VMP  b BUT
 
-Ansatz Milchprotein Welt =
+Ansatz Milchprotein Welt 
 
 BUT
 BUT
 e Welt
-⋅ a VMP − e VMP
-Welt ⋅ a
+ a VMP  e VMP
+Welt  a
 
-b BUT ⋅ a VMP − b VMP ⋅ a BUT
+b BUT  a VMP  b VMP  a BUT
 
 =
 
@@ -402,8 +404,6 @@ ex 1104. 1919
 ex
 2918
 ex
-3089
-ex
 
 Ansatz in Fr. je 100 kg
 Für Ausfuhren
@@ -424,7 +424,6 @@ nach anderen Ländern
 59.55b
 59.55b
 59.55b
-28.80
 
 215.15
 82.95a
@@ -438,7 +437,6 @@ nach anderen Ländern
 54.15
 54.15
 54.15
-28.80
 
 ?
 
@@ -458,6 +456,74 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
+Für Ausfuhren
+nach anderen Ländern
+
+28.80
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+28.80
+0.00
+0.00
+14.65c, d
+18.89c
+0.00
+0.99c
+61.61c
+1.21c
+2.86c
+5.83c
+61.61c
+53.55c
+2.86c
+18.89c
+53.55c
+0.00
+0.00
+0.00
+1.21c
+18.89c
+53.55c
+0.00
+0.00
+11.00c
+11.00c
+53.55c
+10.50c
+53.55c
+10.50c
+
+ex
+
+3089
 1701. 1200
 9999
 1702. 1100/1900
@@ -488,76 +554,8 @@ nach EU-Mitgliedstaaten
 9010
 9099
 
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-Für Ausfuhren
-nach anderen Ländern
-
-0.00
-0.00
-14.65c, d
-18.89c
-0.00
-2.31c
-61.61c
-2.83c
-6.38c
-6.27c
-61.61c
-53.55c
-6.38c
-18.89c
-53.55c
-0.00
-0.00
-0.00
-2.83c
-18.89c
-53.55c
-0.00
-0.00
-11.00c
-11.00c
-53.55c
-10.50c
-53.55c
-10.50c
-Ansatz
-
 a
 b
-
-c
-
-d
 
 Zur Herstellung von Produkten der Tarifnummer 2103.9000
 1.05
@@ -569,6 +567,12 @@ worden sind, entspricht der Ausfuhrbeitragsansatz dem
 reduzierten Zollansatz.
 In Sirupform
 15.95
+
+Ansatz
+
+c
+
+d
 
 5
 
