@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
 lang: "de"
-version: "2008-05-01"
-source: "https://zh.odat.ch/cc/413.250.32-061.html"
+version: "2010-03-01"
+source: "https://zh.odat.ch/cc/413.250.32-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,13 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich
 
-(vom 17. November 1999)[^1]
+(vom 13. Januar 2010)[^1][^2]
+
+Der Regierungsrat,
+
+gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 1999[^3],
+
+beschliesst:
 
 # A. Allgemeine Bestimmungen
 
@@ -20,13 +26,13 @@ Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaft
 
 Das Aufnahmeverfahren umfasst eine Aufnahmeprüfung ans Gymnasium und eine Eignungsabklärung. An die musikalischen, sportlichen bzw. tänzerischen Fähigkeiten der Kandidatinnen und Kandidaten werden besondere Anforderungen gestellt.
 
-###### § 2[^2] Vorbildung – Zulassung
+###### § 2 Vorbildung – Zulassung
 
 <sup>1</sup> Der Eintritt in die 1. Klasse setzt den Besuch der 2. Klasse (10. Schuljahr) der zürcherischen Sekundarstufe oder eine gleichwertige Ausbildung voraus.
 
 <sup>2</sup> Es werden Schülerinnen und Schüler zu den Aufnahmeprüfungen zugelassen, die im Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder II unterrichtet werden.
 
-###### § 2a[^3]
+###### § 2a
 
 ###### § 3 Eignungsabklärung, Anmeldetermin
 
@@ -58,7 +64,7 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 8 Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe[^2] sowie das Anschlussprogramm für den Übertritt von der Sekundarstufe[^2] an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 9 Prüfungsfächer
 
@@ -81,30 +87,24 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 <sup>2</sup> Die mündliche Prüfung wird in jedem Fach von einer Mittelschullehrperson und einer Sekundarlehrperson gemeinsam abgenommen.
 
-###### § 12 Prüfungsnote Schriftlich
+###### § 12 Prüfungsnote Schriftlich – Mündlich – Allgemein
 
 <sup>1</sup> Die schriftliche Prüfungsnote ist das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten Text doppeltes, die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 
-<sup>2</sup>
-
-*Mündlich*
-
-Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
-
-*Allgemein*
+<sup>2</sup> Die mündliche Prüfungsnote ist das Mittel aus den Noten in allen drei Fächern.
 
 <sup>3</sup> Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so ist aufzurunden.
 
-###### § 13 Erfahrungsnote Berechtigung
+###### § 13 Erfahrungsnote
 
-<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidatinnen und Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:[^2]
+<sup>1</sup> Für den Entscheid über die Aufnahme werden bei Kandidatinnen und Kandidaten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:
 
 - a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
 - b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
 - c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern Anforderungsstufen und davon mindestens in einem Prüfungsfach die Anforderungsstufe I besuchen,
 - d. die Abteilung A der Sekundarstufe und in einem Prüfungsfach die Anforderungsstufe und in diesem Fach die Anforderungsstufe I besuchen.
 
-<sup>2</sup> Bei Kandidatinnen und Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.[^4]
+<sup>2</sup> Bei Kandidatinnen und Kandidaten aus der 3. Sekundarstufe werden die Erfahrungsnoten gemäss Abs. 1 nur berücksichtigt, wenn sie das Fach Geometrie besucht haben.
 
 <sup>3</sup>
 
@@ -116,7 +116,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 *Berechnung*
 
-<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.[^5]
+<sup>5</sup> Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
 
 ###### § 14 Entscheid mit Erfahrungsnote
 
@@ -158,7 +158,7 @@ Massgebend ist das letzte reguläre Zeugnis.
 
 <sup>1</sup> Die Schulleitung entscheidet über die Aufnahme aufgrund der Aufnahmeprüfung, der Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich und nach Massgabe der verfügbaren Plätze.
 
-<sup>2</sup> Für Schülerinnen und Schüler, welche die Anforderungen gemäss §§ 14/17 erfüllen, besteht kein Ansprach auf Aufnahme in eine K+S Klasse. Im Falle einer Abweisung sind sie jedoch berechtigt, in ein anderes kantonales Gymnasium mit Anschluss an die 2. Klasse der Sekundarstufe[^2] mit gewünschtem Profil einzutreten.
+<sup>2</sup> Für Schülerinnen und Schüler, welche die Anforderungen gemäss §§ 14/17 erfüllen, besteht kein Ansprach auf Aufnahme in eine K+S Klasse. Im Falle einer Abweisung sind sie jedoch berechtigt, in ein anderes kantonales Gymnasium mit Anschluss an die 2. Klasse der Sekundarstufe mit gewünschtem Profil einzutreten.
 
 ## 5. Probezeit
 
@@ -200,18 +200,17 @@ Schülerinnen und Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt
 
 Schulleitung oder zuständige Konvente können bei ihrem Entscheid über die Aufnahme besonderen Umständen angemessen Rechnung tragen.
 
-# E. . . .[^3]
+# E.
 
-###### § 25[^3]
+###### § 25
 
 # F. Schlussbestimmung
 
 ###### § 26 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2000 in Kraft.
+Dieses Reglement tritt am 1. Januar 2000 in Kraft[^4].
 
-[^1]: OS 61, 292. Vom Bildungsrat erlassen.
-[^2]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). In Kraft seit 1. Mai 2008.
-[^3]: Aufgehoben durch RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). In Kraft seit 1. Mai 2008.
-[^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 282; ABl 2008, 896). Inkrafttreten: 1. Januar 2009.
-[^5]: Fassung gemäss RRB vom 12. Juli 2006 (OS 61, 299; ABl 2006, 1060). In Kraft seit 21. August 2006.
+[^1]: OS 65, 92; Begründung siehe ABl 2010, 118.
+[^2]: Inkrafttreten: 1. März 2010.
+[^3]: LS 413.21.
+[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
