@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.13"
 title: "Règlement d'exécution de l'ordonnance fédérale sur la qualité écologique (OQE)"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/54631/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/54633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10271"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de l'ordonnance fédérale sur la qualité écologique (OQE)
 
 Etat au
-12 novembre 2008
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981);
@@ -58,7 +59,9 @@ l'organe officiel de la Chambre neuchâteloise d'agriculture et de viticulture e
 dans la Feuille officielle les délais et modalités de dépôt des demandes des
 contributions et des rapports concernant les réseaux;
 b) verser les contributions;
-FO 2004 No 93
+o
+
+FO 2004 N 93
 1)
 RS 910.1
 2)
@@ -141,7 +144,7 @@ c) trois représentants des milieux agricoles;
 d) trois représentants d'une ou plusieurs associations de protection de la
 nature;
 e) un autre membre du service de la faune, des forêts et de la nature, ou un
-membre du service de la protection de l'environnement.
+membre du service de l'énergie et de l'environnement.
 2
 
 A l'exception du chef de la section nature et du chef de l'OPDI, qui en font
@@ -151,8 +154,8 @@ partie d'office, les membres de la commission sont nommés pour une durée de
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 11)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008
-N° 52)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 12 novembre 2008 (FO 2008 N° 52)
+et A du 22 février 2010 (FO 2010 N° 8)
 10)
 
 2
@@ -377,13 +380,12 @@ fonctionnement du réseau.
 Le cas échéant, le rapport précise que les partenaires du réseau entendent
 conserver ce dernier pour une nouvelle période de six ans et propose
 d'éventuelles adaptations du projet.
-b) conservation du Art. 2527)
+b) conservation du Art. 2527) 1Si les partenaires demandent à conserver
 réseau
-
-1
-
-Si les partenaires demandent à conserver le réseau, le
 Département de la gestion du territoire statue sur leur requête.
+
+le réseau, le
+
 2
 
 Au préalable, la section nature peut charger un expert de contrôler le
