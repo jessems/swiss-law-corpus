@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100201-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2010)
+vom 4. April 2007 (Stand am 1. März 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -734,8 +734,9 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
 28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29. Okt. 2009
-(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67)
-und vom 29. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 531).
+(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67),
+vom 29. Jan. 2010 (AS 2010 531) und vom 23. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 881).
 SR 632.10 Anhang
 
 631.012
@@ -1266,7 +1267,7 @@ brutto
 frei
 4.––
 8.50
-7.––
+6.50
 20.—
 20.—
 20.—
@@ -1349,8 +1350,7 @@ Triticale
 12 90
 
 Getreidekörner, anders bearbeitet (z. B.
-geschält, gequetscht, in Flocken,
-gerollt, geschnitten oder geschrotet),
+geschält, gequetscht, in Flocken, gerollt, geschnitten oder geschrotet),
 ausgenommen Reis der Nr. 1006;
 Getreidekeime, ganz, gequetscht, in
 Flocken oder gemahlen
@@ -1443,7 +1443,6 @@ Tarifnummer
 29 32
 29 99
 29 99
-30 89
 
 16
 
@@ -1513,11 +1512,6 @@ Futtermittelanfall
 – – – von anderem Getreide
 zu technischen
 Zwecken
-– Weizenkeime, ganz, gequetscht,
-zur menschlichen
-in Flocken oder gemahlen
-Ernährung, jedoch nicht
-zur Teilentfettung
 
 Zollansatz
 Fr. je 100 kg
@@ -1535,11 +1529,10 @@ brutto
 40.—
 1.—
 10.—
-13.80
+13.20
 10.—
 10.—
 10.—
-26.13
 
 631.012
 
@@ -1553,9 +1546,14 @@ Verwendung
 
 30 89
 
-– Weizenkeime
+– Weizenkeime, ganz, gequetscht,
+in Flocken oder gemahlen
 
-28.80
+26.13
+
+30 89
+
+– Weizenkeime
 
 30 89
 
@@ -1567,6 +1565,9 @@ Malz, auch geröstet
 – nicht geröstet
 – – nicht zerkleinert
 
+zur menschlichen
+Ernährung, jedoch nicht
+zur Teilentfettung
 zur Teilentfettung für
 die menschliche
 Ernährung
@@ -1675,6 +1676,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+28.80
 10.—
 
 10.—
@@ -1764,6 +1766,8 @@ Speisefetten
 1502.
 1503.
 
+1504.
+
 18
 
 00 23
@@ -1792,24 +1796,18 @@ Speisefetten
 00 99
 00 91
 00 99
+10 98
+10 99
+20 91
+20 99
+30 91
+30 99
 
 Rapssamen
 
 Schweineschmalz, ausgeschmolzen
 oder ausgepresst
 Schweineschmalz
-
-als Hilfsmittel bei der
-Schinkenherstellung
-Schweinefett (einschliesslich Schweine- zu technischen
-schmalz) und Geflügelfett
-Zwecken
-
-Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
-Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
-Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl, weder
-emulgiert, vermischt noch in anderer
-Weise zubereitet
 
 Zollansatz
 Fr. je 100 kg
@@ -1820,8 +1818,24 @@ brutto
 3.—
 
 20.—
+
+als Hilfsmittel bei der
+Schinkenherstellung
+Schweinefett (einschliesslich Schweine- zu technischen
+schmalz) und Geflügelfett
+Zwecken
+
 20.—
-1.—
+
+Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
+Fette von Tieren der Rindvieh-, Schafoder Ziegengattung, roh oder ausgeschmolzen, auch ausgepresst
+Schmalzstearin, Schmalzöl, Oleostearin, Oleomargarin und Talgöl, weder
+emulgiert, vermischt noch in anderer
+Weise zubereitet
+Fette und Öle und ihre Fraktionen, von
+Fischen oder Meeressäugetieren, auch
+raffiniert, aber nicht chemisch
+modifiziert
 
 zur Herstellung von
 Speisefetten
@@ -1838,6 +1852,13 @@ Zwecken
 
 1.—
 
+zu technischen
+Zwecken
+
+1.—
+
+1.—
+
 631.012
 
 Zollerleichterungsverordnung
@@ -1848,17 +1869,7 @@ Warenbezeichnung
 
 Verwendung
 
-1504.
-
-Fette und Öle und ihre Fraktionen, von
-Fischen oder Meeressäugetieren, auch
-raffiniert, aber nicht chemisch
-modifiziert
-
-zu technischen
-Zwecken
-
-1.—
+1506.
 
 Andere tierische Fette und Öle und ihre
 Fraktionen, auch raffiniert, aber nicht
@@ -1890,6 +1901,13 @@ nicht chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
 des Sojaöls liegt
 
+90 19
+
+Fraktionen von Sojaöl, auch raffiniert,
+nicht chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen
+des Sojaöls liegt
+
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -1915,22 +1933,19 @@ umfasst eine oder mehrere der folgenden
 Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
 
-1506.
+1507.
+
+1507.
+
 1507.
 
 1507.
 
 1507.
 
-1507.
-
-10 98
-10 99
-20 91
-20 99
-30 91
-30 99
 00 91
 00 99
 10 90
@@ -1939,12 +1954,20 @@ Desodorieren.)
 90 98
 90 99
 
-90 19
+90 18
 
-Fraktionen von Sojaöl, auch raffiniert,
-nicht chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Sojaöls liegt
+Fraktionen von Sojaöl, nicht chemisch
+modifiziert, mit einem Schmelzpunkt,
+der über demjenigen des Sojaöls liegt,
+raffiniert
+Bemerkung:
+Die Zollbegünstigung wird nur gewährt,
+wenn die Fraktionen durch Vermischen
+mit andern Rohstoffen und Materialien
+einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
+kleinere Behältnisse oder in bestimmte
+Formen für den Einzelverkauf genügt
+nicht.
 
 Zollansatz
 Fr. je 100 kg
@@ -1956,6 +1979,8 @@ brutto
 
 140.90
 
+144.90
+
 19
 
 631.012
@@ -1966,24 +1991,12 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 1507.
 
 Fraktionen von Sojaöl, nicht chemisch
+zur Herstellung von
 modifiziert, mit einem Schmelzpunkt,
-der über demjenigen des Sojaöls liegt,
-raffiniert
-Bemerkung:
-Die Zollbegünstigung wird nur gewährt,
-wenn die Fraktionen durch Vermischen
-mit andern Rohstoffen und Materialien
-einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
-kleinere Behältnisse oder in bestimmte
-Formen für den Einzelverkauf genügt
-nicht.
-Fraktionen von Sojaöl, nicht chemisch
-modifiziert, mit einem Schmelzpunkt,
+Speiseölen und -fetten
 der über demjenigen des Sojaöls liegt,
 raffiniert
 Bemerkung:
@@ -1995,26 +2008,31 @@ kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
 Pflanzliche Fette und Öle
-
-zur Herstellung von
-Speiseölen und -fetten
-
-144.90
-
-zur Herstellung von
-Speiseölen und -fetten
-
-146.15
-
 zur Herstellung von
 Produkten der
 Tarifnummer 2103.9000
+Erdnussöl und seine Fraktionen, auch
 zu technischen
+raffiniert, aber nicht chemisch
 Zwecken
+modifiziert
 
-1.—
+146.15
 
-1507.
+90 98
+
+Erdnussöl und seine Fraktionen,
+auch raffiniert, aber nicht chemisch
+modifiziert
+
+140.20
+
+90 18
+
+Fraktionen von Erdnussöl, auch
+raffiniert, nicht chemisch modifiziert,
+mit einem Schmelzpunkt, der über
+demjenigen des Erdnussöls liegt
 
 1507
 /
@@ -2023,9 +2041,11 @@ Zwecken
 
 1508.
 
-20
+1508.
 
-90 18
+1508.
+
+20
 
 90 19
 
@@ -2034,16 +2054,34 @@ Zwecken
 90 19
 90 98
 90 99
-90 98
 
-Erdnussöl und seine Fraktionen, auch
-raffiniert, aber nicht chemisch
-modifiziert
+90 19
 
-Erdnussöl und seine Fraktionen,
-auch raffiniert, aber nicht chemisch
-modifiziert
+Fraktionen von Erdnussöl, auch
+raffiniert, nicht chemisch modifiziert,
+mit einem Schmelzpunkt, der über
+demjenigen des Erdnussöls liegt
 
+Verwendung
+
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -2059,8 +2097,11 @@ Fr. je 100 kg
 brutto
 
 1.—
+1.—
 
-140.20
+139.75
+
+140.90
 
 631.012
 
@@ -2073,65 +2114,6 @@ Warenbezeichnung
 Verwendung
 
 1508.
-
-Fraktionen von Erdnussöl, auch
-raffiniert, nicht chemisch modifiziert,
-mit einem Schmelzpunkt, der über
-demjenigen des Erdnussöls liegt
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Herstellung von
-Speiseölen und -fetten
-
-139.75
-
-zur Herstellung von
-Speiseölen und -fetten
-
-146.15
-
-1508.
-
-1508.
-
-1508.
-
-1509.
-
-90 18
-
-90 19
-
-90 18
-
-90 19
-
-10 91
-10 99
-90 91
-90 99
-
-Fraktionen von Erdnussöl, auch
-raffiniert, nicht chemisch modifiziert,
-mit einem Schmelzpunkt, der über
-demjenigen des Erdnussöls liegt
 
 Fraktionen von Erdnussöl, nicht
 chemisch modifiziert, mit einem
@@ -2161,32 +2143,20 @@ Olivenöl und seine Fraktionen, auch
 raffiniert, aber nicht chemisch
 modifiziert
 
-zu technischen
-Zwecken
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-140.90
+zur Herstellung von
+Speiseölen und -fetten
 
 144.90
 
+zur Herstellung von
+Speiseölen und -fetten
+
+146.15
+
+zu technischen
+Zwecken
+
 1.—
-
-21
-
-631.012
-
-Zollordnung im Allgemeinen
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-1510.
 
 Andere ausschliesslich aus Oliven
 gewonnene Öle und ihre Fraktionen,
@@ -2216,6 +2186,90 @@ zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
 (Die Nachraffination
+
+––.10
+
+1508.
+
+1509.
+
+1510.
+
+1511.
+
+1511
+
+.
+
+1511.
+
+90 18
+
+90 19
+
+10 91
+10 99
+90 91
+90 99
+00 91
+00 99
+
+10 90
+90 18
+90 19
+90 98
+90 99
+10 90
+90 18
+
+Fraktionen von Palmöl, auch raffiniert,
+nicht chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen
+des Palmöls liegt
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+139.75
+
+21
+
+631.012
+
+Tarifnummer
+
+1511.
+
+1511.
+
+1511.
+
+1511.
+1511.
+
+22
+
+90 19
+
+90 18
+
+90 19
+
+90 18
+90 18
+
+Zollordnung im Allgemeinen
+
+Warenbezeichnung
+
+Fraktionen von Palmöl, auch raffiniert,
+nicht chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen
+des Palmöls liegt
+
+Verwendung
+
 umfasst eine oder
 mehrere der folgenden
 Stufen der Raffination:
@@ -2233,47 +2287,6 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
-––.10
-
-1511.
-
-1511
-
-.
-
-1511.
-
-1511.
-
-1511.
-
-22
-
-00 91
-00 99
-
-10 90
-90 18
-90 19
-90 98
-90 99
-10 90
-90 18
-
-90 19
-
-90 18
-
-Fraktionen von Palmöl, auch raffiniert,
-nicht chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Palmöls liegt
-
-Fraktionen von Palmöl, auch raffiniert,
-nicht chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Palmöls liegt
-
 Fraktionen von Palmöl, nicht chemisch
 modifiziert, mit einem Schmelzpunkt,
 der über demjenigen des Palmöls liegt,
@@ -2286,27 +2299,6 @@ einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
 kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-139.75
-
-140.90
-
-144.90
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
-1511.
-
 Fraktionen von Palmöl, nicht chemisch zur Herstellung von
 modifiziert, mit einem Schmelzpunkt,
 Speiseölen und -fetten
@@ -2331,38 +2323,25 @@ der Tarifnummer
 (Die Nachraffination
 umfasst eine oder
 mehrere der folgende
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-Palmöl und seine Fraktionen,
-zur Nachraffination und
-auch raffiniert, aber nicht chemisch
-anschliessenden Hermodifiziert
-stellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-Palmöl, anderes als rohes
-zur Herstellung von
-Produkten der Tarifnummer 2104.1000
-Palmöl, anderes als rohes
-zur Nachraffination und
-anschliessenden Herstellung von Produkten
-der Tarifnummer
-2104.1000
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgende
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
 
-1511.
-1511.
+Zollansatz
+Fr. je 100 kg
+brutto
+
+140.90
+
+144.90
+
+146.15
+
+10.––
+––.10
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
 
 1511.
 
@@ -2371,98 +2350,16 @@ Desodorieren.)
 
 .
 
-90 19
+1512.
 
-90 18
-90 18
+1512.
+
+1512.
 
 90 98
 
 90 98
 9098
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-146.15
-
-10.––
-––.10
-
-140.20
-
-10.––
-––.10
-
-23
-
-631.012
-
-Zollordnung im Allgemeinen
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-1512.
-
-Sonnenblumenöl, Safloröl oder
-Baumwollsamenöl und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch
-modifiziert
-
-zu technischen
-Zwecken
-
-Sonnenblumenöl, Safloröl oder
-Baumwollsamenöl und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch
-modifiziert
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Herstellung von
-Speiseölen und -fetten
-
-1512.
-
-1512.
-
-1512.
-
-1512.
-
-24
 
 11 90
 19 18
@@ -2477,15 +2374,127 @@ Speiseölen und -fetten
 
 19 18
 
-19 19
+Warenbezeichnung
 
-19 18
+Palmöl und seine Fraktionen,
+auch raffiniert, aber nicht chemisch
+modifiziert
+
+Palmöl, anderes als rohes
+Palmöl, anderes als rohes
+
+Sonnenblumenöl, Safloröl oder
+Baumwollsamenöl und ihre Fraktionen,
+auch raffiniert, aber nicht chemisch
+modifiziert
+
+Sonnenblumenöl, Safloröl oder
+Baumwollsamenöl und ihre Fraktionen,
+auch raffiniert, aber nicht chemisch
+modifiziert
 
 Fraktionen von Sonnenblumenöl oder
 Safloröl, auch raffiniert, aber nicht
 chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
 des Sonnenblumen- oder Safloröls liegt
+
+Verwendung
+
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Produkten der Tarifnummer 2104.1000
+zur Nachraffination und
+anschliessenden Herstellung von Produkten
+der Tarifnummer
+2104.1000
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgende
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zu technischen
+Zwecken
+
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+140.20
+
+10.––
+––.10
+
+1.—
+
+140.20
+
+139.75
+
+23
+
+631.012
+
+Tarifnummer
+
+1512.
+
+1512.
+
+1512.
+
+1513.
+
+24
+
+19 19
+
+19 18
+
+19 19
+
+11 90
+19 18
+19 19
+19 98
+19 99
+21 90
+29 18
+29 19
+29 98
+29 99
+
+Zollordnung im Allgemeinen
+
+Warenbezeichnung
 
 Fraktionen von Sonnenblumenöl oder
 Safloröl, auch raffiniert, aber nicht
@@ -2505,33 +2514,6 @@ einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
 kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-1.—
-
-140.20
-
-139.75
-
-140.90
-
-144.90
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-1512.
-
 Fraktionen von Sonnenblumenöl oder
 Safloröl, aber nicht chemisch
 modifiziert, mit einem Schmelzpunkt,
@@ -2549,8 +2531,52 @@ Babassuöl und ihre Fraktionen, auch
 raffiniert, aber nicht chemisch
 modifiziert
 
+Verwendung
+
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
+
+zur Herstellung von
+Speiseölen und -fetten
+
+zu technischen
+Zwecken
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+140.90
+
+144.90
+
+146.15
+
+1.—
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
+
+1513.
 
 Kokosöl (Kopraöl), Palmkernöl oder
 Babassuöl und ihre Fraktionen, auch
@@ -2580,6 +2606,17 @@ mehrere der folgenden
 Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
 
 1513.
 
@@ -2589,22 +2626,14 @@ Desodorieren.)
 
 1513.
 
-19 19
-
-11 90
-19 18
-19 19
 19 98
-19 99
+29 98
+
 21 90
+
 29 18
-29 19
-29 98
-29 99
-19 98
-29 98
 
-21 90
+29 19
 
 29 18
 
@@ -2616,22 +2645,39 @@ chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
 des Palmkern- oder Babassuöls liegt
 
-zu technischen
-Zwecken
+Fraktionen von Palmkernöl oder
+Babassuöl, auch raffiniert, aber nicht
+chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen
+des Palmkern- oder Babassuöls liegt
+
+Fraktionen von Palmkernöl oder
+Babassuöl, nicht chemisch modifiziert,
+mit einem Schmelzpunkt, der über
+demjenigen des Palmkern- oder
+Babassuöls liegt, raffiniert
+Bemerkung:
+Die Zollbegünstigung wird nur gewährt,
+wenn die Fraktionen durch Vermischen
+mit anderen Rohstoffen und Materialien
+einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
+kleinere Behältnisse oder in bestimmte
+Formen für den Einzelverkauf genügt
+nicht.
 
 Zollansatz
 Fr. je 100 kg
 brutto
-
-146.15
-
-1.—
 
 147.55
 
 6.—
 
 154.40
+
+155.70
+
+159.60
 
 25
 
@@ -2648,41 +2694,32 @@ Verwendung
 1513.
 
 Fraktionen von Palmkernöl oder
-Babassuöl, auch raffiniert, aber nicht
-chemisch modifiziert, mit einem
-Schmelzpunkt, der über demjenigen
-des Palmkern- oder Babassuöls liegt
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Herstellung von
-Speiseölen und -fetten
-
-155.70
+Babassuöl, nicht chemisch modifiziert,
+mit einem Schmelzpunkt, der über
+demjenigen des Palmkern- oder
+Babassuöls liegt, raffiniert
+Bemerkung:
+Die Zollbegünstigung wird nur gewährt,
+wenn die Fraktionen durch Vermischen
+mit anderen Rohstoffen und Materialien
+einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
+kleinere Behältnisse oder in bestimmte
+Formen für den Einzelverkauf genügt
+nicht.
+Rapsöl, Rüböl oder Senföl und ihre
+Fraktionen, auch raffiniert, aber nicht
+chemisch modifiziert
 
 zur Herstellung von
 Speiseölen und -fetten
-
-160.95
-
-1513.
-
-1513.
 
 1514.
 
+1514.
+
+1515.
+
 26
-
-29 19
-
-29 18
 
 29 19
 
@@ -2692,101 +2729,6 @@ Speiseölen und -fetten
 91 90
 99 91
 99 99
-
-Fraktionen von Palmkernöl oder
-Babassuöl, nicht chemisch modifiziert,
-mit einem Schmelzpunkt, der über
-demjenigen des Palmkern- oder
-Babassuöls liegt, raffiniert
-Bemerkung:
-Die Zollbegünstigung wird nur gewährt,
-wenn die Fraktionen durch Vermischen
-mit anderen Rohstoffen und Materialien
-einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
-kleinere Behältnisse oder in bestimmte
-Formen für den Einzelverkauf genügt
-nicht.
-Fraktionen von Palmkernöl oder
-Babassuöl, nicht chemisch modifiziert,
-mit einem Schmelzpunkt, der über
-demjenigen des Palmkern- oder
-Babassuöls liegt, raffiniert
-Bemerkung:
-Die Zollbegünstigung wird nur gewährt,
-wenn die Fraktionen durch Vermischen
-mit anderen Rohstoffen und Materialien
-einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
-kleinere Behältnisse oder in bestimmte
-Formen für den Einzelverkauf genügt
-nicht.
-Rapsöl, Rüböl oder Senföl und ihre
-Fraktionen, auch raffiniert, aber nicht
-chemisch modifiziert
-
-zu technischen
-Zwecken
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-159.60
-
-1.—
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-1514.
-
-Rapsöl, Rüböl oder Senföl und ihre
-Fraktionen, auch raffiniert, aber nicht
-chemisch modifiziert
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zu technischen
-Zwecken
-
-140.20
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-Tierische oder pflanzliche Fette und Öle zu technischen
-und ihre Fraktionen, ganz oder teilweise Zwecken
-hydriert, umgeestert, wiederverestert
-oder elaidiniert, auch raffiniert, jedoch
-nicht anders zubereitet
-
-140.20
-
-1515.
-
-1515.
-
-1516.
-
 19 91
 99 91
 
@@ -2810,6 +2752,68 @@ nicht anders zubereitet
 90 39
 90 98
 90 99
+
+Rapsöl, Rüböl oder Senföl und ihre
+Fraktionen, auch raffiniert, aber nicht
+chemisch modifiziert
+
+Andere pflanzliche Fette und andere
+fette pflanzliche Öle (einschliesslich
+Jojoba-Öl) und ihre Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
+
+zu technischen
+Zwecken
+
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zu technischen
+Zwecken
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+160.95
+
+1.—
+
+140.20
+
+1.—
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
+
+Warenbezeichnung
+
+1515.
+
+Andere pflanzliche Fette und andere
+fette pflanzliche Öle (einschliesslich
+Jojoba-Öl) und ihre Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
+
+1516.
+
+1516.
+
+1516.
+
+1516.
+
 19 91
 29 91
 30 91
@@ -2824,38 +2828,37 @@ nicht anders zubereitet
 20 93
 20 97
 20 98
+10 91
+20 93
 
-Andere pflanzliche Fette und andere
-fette pflanzliche Öle (einschliesslich
-Jojoba-Öl) und ihre Fraktionen, auch
-raffiniert, aber nicht chemisch
-modifiziert
+10 99
+20 98
 
-Andere pflanzliche Fette und andere
-fette pflanzliche Öle (einschliesslich
-Jojoba-Öl) und ihre Fraktionen, auch
-raffiniert, aber nicht chemisch
-modifiziert
+10 91
+20 93
+
+Verwendung
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-1.—
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+Tierische oder pflanzliche Fette und Öle zu technischen
+und ihre Fraktionen, ganz oder teilweise Zwecken
+hydriert, umgeestert, wiederverestert
+oder elaidiniert, auch raffiniert, jedoch
+nicht anders zubereitet
 
-1.––
-
-27
-
-631.012
-
-Zollordnung im Allgemeinen
-
-Tarifnummer
-
-Warenbezeichnung
-
-1516.
+140.20
 
 Tierische oder pflanzliche Fette und Öle
 und ihre Fraktionen, andere als Kokosund Palmkernöle, ganz oder teilweise
@@ -2863,27 +2866,7 @@ hydriert, umgeestert, wiederverestert
 oder elaidiniert, auch raffiniert, jedoch
 nicht anders zubereitet
 
-1516.
-
-1516.
-
-1516.
-
-28
-
-10 91
-20 93
-
-10 99
-20 98
-
-10 91
-20 93
-
-10 99
-20 98
-
-Verwendung
+139.75
 
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
@@ -2895,12 +2878,12 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
 Tierische oder pflanzliche Fette und Öle zur Nachraffination und
-und ihre Fraktionen, andere als Kokos- anschliessenden Herstellung von Speiseölen
-und Palmkernöle, ganz oder teilweise
+und ihre Fraktionen, andere als Kokos- anschliessenden Herund Palmkernöle, ganz oder teilweise
+stellung von Speiseölen
 hydriert, umgeestert, wiederverestert
 und -fetten
-(Die Nachraffination
 oder elaidiniert, auch raffiniert, jedoch
+(Die Nachraffination
 nicht anders zubereitet
 umfasst eine oder
 mehrere der folgenden
@@ -2921,9 +2904,27 @@ einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
 kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
-Tierische oder pflanzliche Fette und Öle zur Herstellung von
-und ihre Fraktionen, andere als Kokos- Speiseölen und -fetten
-und Palmkernöle, ganz oder teilweise
+
+1.––
+
+140.90
+
+144.90
+
+27
+
+631.012
+
+Tarifnummer
+
+1516.
+
+Zollordnung im Allgemeinen
+
+Warenbezeichnung
+
+Tierische oder pflanzliche Fette und Öle
+und ihre Fraktionen, andere als Kokosund Palmkernöle, ganz oder teilweise
 hydriert, umgeestert, wiederverestert
 oder elaidiniert, auch raffiniert, jedoch
 nicht anders zubereitet, raffiniert
@@ -2935,29 +2936,7 @@ einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in
 kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-139.75
-
-140.90
-
-144.90
-
-146.15
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
 1517.
-
 Flüssige, geniessbare Mischungen oder
 90 62/ Zubereitungen von tierischen oder
 90 99 pflanzlichen Fetten oder Ölen oder von
@@ -2994,38 +2973,28 @@ Glukosesirup
 30 48
 1904.
 
-2001.
-2001.
-2001.
+28
 
-14
+10 99
+20 98
 
 90 90
-
-10 10
-90 91
-90 98
 
 Getreidekörner, gebrochen und
 zubereitet
 Bemerkung:
 Waren aus der Europäischen Gemeinschaft, aus der Europäischen Freihandelsassoziation und aus begünstigten Ländern gemäss Verordnung vom
-27. Juni 199514 über die Zollansätze für
-Waren im Verkehr mit Staaten,
-mit denen Freihandelsabkommen
-bestehen: Fr. 4.80.
-Cornichons, in Behältnissen von mehr
-als 50 kg
-Silberzwiebeln, in Behältnissen von
-mehr als 50 kg
-Peperoncini (capsicum annuum L.),
-in Behältnissen von mehr als 50 kg
 
 Verwendung
+
+zur Herstellung von
+Speiseölen und -fetten
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+146.15
 
 zu technischen
 Zwecken
@@ -3059,7 +3028,7 @@ frei
 zu technischen
 Zwecken
 
-1.––
+––.50
 
 als Nährstoff für
 Bakterien bei der
@@ -3070,54 +3039,18 @@ dergleichen
 
 ––.10
 
-zur industriellen
-Weiterverarbeitung
-zur industriellen
-Weiterverarbeitung
-zur industriellen
-Weiterverarbeitung
-
-3.—
-
 6.—
-
-3.—
-3.—
-
-SR 632.319
-
-29
 
 631.012
 
-Zollordnung im Allgemeinen
+Zollerleichterungsverordnung
 
 Tarifnummer
 
-Warenbezeichnung
-
-Verwendung
-
+2001.
+2001.
+2001.
 2002.
-
-Tomatenpulpe, Tomatenpüree und
-Tomatenkonzentrat, in Behältnissen
-von mehr als 5 kg, mit einem Gehalt an
-Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und
-Wasser bestehend, auch mit Salz oder
-anderen Würzzusätzen
-
-zur Weiterverarbeitung
-und zum Abfüllen in
-luftdicht verschlossene
-Behältnisse von nicht
-mehr als 5 kg sowie zur
-industriellen Herstellung von Tomatenpulver
-zur Herstellung von
-Fertigsaucen
-zur Herstellung von
-koch- oder tafelfertigen
-Suppen und Saucen
 
 2002.
 2005.
@@ -3129,13 +3062,12 @@ Suppen und Saucen
 
 2008.
 2008.
-2009.
 
-2009.
-2009.
+14
 
-30
-
+10 10
+90 91
+90 98
 90 10
 
 90 10
@@ -3159,20 +3091,57 @@ Suppen und Saucen
 99 97
 99 99
 99 99
-61 11
 
-80 81
-80 89
+Warenbezeichnung
 
+27. Juni 199514 über die Zollansätze für
+Waren im Verkehr mit Staaten,
+mit denen Freihandelsabkommen
+bestehen: Fr. 4.80.
+Cornichons, in Behältnissen von mehr
+als 50 kg
+Silberzwiebeln, in Behältnissen von
+mehr als 50 kg
+Peperoncini (capsicum annuum L.),
+in Behältnissen von mehr als 50 kg
+Tomatenpulpe, Tomatenpüree und
+Tomatenkonzentrat, in Behältnissen
+von mehr als 5 kg, mit einem Gehalt an
+Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und
+Wasser bestehend, auch mit Salz oder
+anderen Würzzusätzen
 Tomatenpulpe, mit einem Trockengehalt von 7 bis 10 %
 Hülsenfrüchte, ausgelöst, vorgekocht
 oder gedämpft, getrocknet,
 in Behältnissen von mehr als 5 kg
 
+Verwendung
+
+zur industriellen
+Weiterverarbeitung
+zur industriellen
+Weiterverarbeitung
+zur industriellen
+Weiterverarbeitung
+zur Weiterverarbeitung
+und zum Abfüllen in
+luftdicht verschlossene
+Behältnisse von nicht
+mehr als 5 kg sowie zur
+industriellen Herstellung von Tomatenpulver
+zur Herstellung von
+Fertigsaucen
+zur Herstellung von
+koch- oder tafelfertigen
+Suppen und Saucen
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
+3.—
+3.—
+3.—
 frei
 
 frei
@@ -3207,19 +3176,31 @@ Chips
 
 Süsskartoffeln, geschnitten, in kochendem Wasser gebleicht, in Zuckerlösung
 getaucht und gefroren
-Traubensaft, nicht eingedickt, nicht
-gegoren, ohne Zusatz von Alkohol, in
-Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-Säfte von tropischen Früchte, ohne
-Zusatz von Zucker oder anderen Süssstoffen
-Andere Säfte als von tropischen
-Früchte, ohne Zusatz von Zucker
-oder anderen Süssstoffen
 
 3.—
 ––.10
 
 ––.10
+
+SR 632.319
+
+29
+
+631.012
+
+Zollordnung im Allgemeinen
+
+Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
+
+2009.
+
+Traubensaft, nicht eingedickt, nicht
+gegoren, ohne Zusatz von Alkohol, in
+Behältnissen mit einem Fassungsvermögen von mehr als 3 l
 
 zur Herstellung von
 alkoholfreiem
@@ -3237,28 +3218,19 @@ Tarifnummer 2007
 
 ––.10
 
-––.10
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-2102.
-
-Hefesuspensionen «Metiozim»
-
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 zur Weiterverarbeitung
 zu Extrakten, Pulver
 und Flocken für die
 Lebensmittelindustrie
 zur Weiterverarbeitung
+
+1.—
+
+2009.
+2009.
+
+2102.
 
 2102.
 
@@ -3275,10 +3247,12 @@ zur Weiterverarbeitung
 
 2207.
 
-2208.
+30
 
-2302.
-2302.
+61 11
+
+80 81
+80 89
 
 10 99
 
@@ -3295,10 +3269,23 @@ zur Weiterverarbeitung
 29 41
 29 42
 
+Säfte von tropischen Früchte, ohne
+Zusatz von Zucker oder anderen Süssstoffen
+Andere Säfte als von tropischen
+Früchte, ohne Zusatz von Zucker
+oder anderen Süssstoffen
+Hefesuspensionen «Metiozim»
+
 Gärkellerhefen mit einem
 Trockenstoffgehalt bis 20 %
 Sojasauce
 Gewürzsaucen
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+––.10
 
 1.—
 
@@ -3306,6 +3293,12 @@ Gewürzsaucen
 10.—
 
 Sojaproteinkonzentrat
+
+zur Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zu Futterzwecken
+
 Sojaproteinkonzentrat
 
 zu Futterzwecken
@@ -3326,6 +3319,8 @@ Nahrungsmittelzubereitungen
 
 Verarbeitungsweine, weisse oder rote
 
+10 00
+
 Ethylalkohol, nicht denaturiert, mit
 einem Alkoholgehalt von 80 % Vol
 oder mehr
@@ -3335,32 +3330,6 @@ oder mehr
 Ethylalkohol, nicht denaturiert, mit
 einem Alkoholgehalt von 80 % Vol
 oder mehr
-
-90 10
-
-Ethylalkohol, nicht denaturiert, mit
-einem Alkoholgehalt von weniger
-als 80 % Vol
-
-30 10
-
-1.—
-
-zur Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zu Futterzwecken
-
-10 00
-
-30 10
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-Weizenkleie
-Weizenmalzkleie, aromatisiert
 
 zur Weiterverarbeitung,
 andere als Herstellung
@@ -3373,14 +3342,6 @@ zur Denaturierung durch
 alcosuisse, Profitcenter
 der Eidg.
 Alkoholverwaltung
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung eingehend, für Pflichtlager
-zu diätetischen
-Zwecken für die
-menschliche Ernährung
-zur Verwendung als
-Brotbackhilfsmittel
 
 ––.10
 
@@ -3392,16 +3353,9 @@ Brotbackhilfsmittel
 
 —.70
 
-15.—
-
-70.—
-70.—
-
-31
-
 631.012
 
-Zollordnung im Allgemeinen
+Zollerleichterungsverordnung
 
 Tarifnummer
 
@@ -3409,15 +3363,20 @@ Warenbezeichnung
 
 Verwendung
 
-2309.
+2208.
 
-Tierfutterzubereitungen ohne
-Futterwert
-Bemerkung:
-In der Einfuhrzollanmeldung ist der
-Produktename gemäss Bewilligung der
-Forschungsanstalt Agroscope Liebefeld-Posieux ALP anzugeben.
+Ethylalkohol, nicht denaturiert, mit
+einem Alkoholgehalt von weniger
+als 80 % Vol
 
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung eingehend, für Pflichtlager
+zu diätetischen
+Zwecken für die
+menschliche Ernährung
+zur Verwendung als
+Brotbackhilfsmittel
 zur Verwendung als
 technischem Hilfsstoff
 für Tierfutter für Tiere
@@ -3436,12 +3395,20 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+2302.
+2302.
+2309.
+
 2903.
 
 3823.
 
 3824.
 
+90 10
+
+30 10
+30 10
 90 81
 90 82
 90 89
@@ -3450,6 +3417,14 @@ zur Weiterverarbeitung
 
 11 90
 
+Weizenkleie
+Weizenmalzkleie, aromatisiert
+Tierfutterzubereitungen ohne
+Futterwert
+Bemerkung:
+In der Einfuhrzollanmeldung ist der
+Produktename gemäss Bewilligung der
+Forschungsanstalt Agroscope Liebefeld-Posieux ALP anzugeben.
 Chloroform (Trichlormethan),
 technisches
 Stearinsäure
@@ -3472,13 +3447,6 @@ Unterlage
 
 4104.
 4105.
-4106.
-
-4703.
-
-4703.
-
-32
 
 90 98
 
@@ -3492,6 +3460,10 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+15.—
+
+70.—
+70.—
 frei
 
 1.50
@@ -3523,14 +3495,38 @@ zum Gerben
 —.30
 
 10 00
-21 00
-31 00
-40 00
-91 00
-11 00
-19 00
-29 00
-21 00
+
+31
+
+631.012
+
+Tarifnummer
+
+4106.
+
+4703.
+
+4703.
+4705.
+
+4802.
+
+4804.
+4804.
+
+4804.
+
+32
+
+Zollordnung im Allgemeinen
+
+Warenbezeichnung
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
@@ -3547,20 +3543,29 @@ zum Auflösen
 zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
+zur Herstellung von
+Papier und Pappe oder
+Windeln und dgl.
 
 —.10
 
-631.012
+21 00
+31 00
+40 00
+91 00
+11 00
+19 00
+29 00
+21 00
+00 00
 
-Zollerleichterungsverordnung
+55 19
+58 10
 
-Tarifnummer
+11 00
+19 00
 
-Warenbezeichnung
-
-Verwendung
-
-4705.
+21 00
 
 Halbzellstoff aus Holz, chemisch,
 thermisch und mechanisch aufgeschlossen (CTMP = Chemical
@@ -3576,10 +3581,15 @@ einer minimalen Berstfestigkeit nach
 Mullen entsprechend den Werten in der
 Übersicht in UnternummernAnmerkung 1 zu Kapitel 48
 Kraftpapier und Kraftpappe
+Kraftpapier und Kraftpappe
 
-zur Herstellung von
-Papier und Pappe oder
-Windeln und dgl.
+Kraftpapier, mit einem auf den gesamten Fasergehalt bezogenen Anteil an im
+Sulfat- oder Natronverfahren chemisch
+gewonnenen Fasern aus Holz von
+mindestens 80 Gewichtsprozent, einem
+Quadratmetergewicht von 115 g und
+einer minimalen Berstfestigkeit nach
+Mullen von 393 kPa
 
 —.10
 
@@ -3597,47 +3607,22 @@ zur Herstellung von
 Karton zu Verpackungszwecken oder Displays
 
 ––.10
+––.10
 
-4802.
+––.10
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
 
 4804.
-4804.
 
-4804.
-
-4804.
-
-4810.
-
-4810.
-
-00 00
-
-55 19
-58 10
-
-11 00
-19 00
-
-21 00
-
-31 90
-
-13 10
-
-13 10
-14 10
-19 00
-
-Kraftpapier und Kraftpappe
-
-Kraftpapier, mit einem auf den gesamten Fasergehalt bezogenen Anteil an im
-Sulfat- oder Natronverfahren chemisch
-gewonnenen Fasern aus Holz von
-mindestens 80 Gewichtsprozent, einem
-Quadratmetergewicht von 115 g und
-einer minimalen Berstfestigkeit nach
-Mullen von 393 kPa
 Kraftpapier, maschinenglatt oder einseitig glatt, in Rollen, mit einem auf den
 gesamten Fasergehalt bezogenen Anteil
 an im Sulfat- oder Natronverfahren
@@ -3649,18 +3634,6 @@ nach Mullen von 393 kPa
 Karton aus Zellulose, in Rollen,
 mit einem Quadratmetergewicht
 von mehr als 150 g
-Papier, glatt, unbedruckt, gebleicht,
-ohne mechanisch aufbereitete Fasern,
-einseitig mit Kaolin bestrichen, in
-Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-––.10
-
-––.10
 
 zur Herstellung von
 Karton zu Verpackungszwecken oder Displays
@@ -3677,32 +3650,18 @@ zur Verwendung für
 den Displaymarkt oder
 als Standbaumaterial
 für Messen
-
-6.—
-
-6.—
-
-33
-
-631.012
-
-Zollordnung im Allgemeinen
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-4810.
-
-Kraftpappe, einseitig gestrichen
-
 zur Herstellung von
 Verpackungen
 gewerbsmässige
 Stickerei
 
+6.—
+
+4810.
+
+4810.
+
+4810.
 5007.
 
 5007.
@@ -3713,15 +3672,14 @@ Stickerei
 5208.
 
 5210.
-5212.
-5208
 
-5210.
-5212.
-5208
-5209.
+31 90
 
-34
+13 10
+
+13 10
+14 10
+19 00
 
 39 10
 10 00
@@ -3729,7 +3687,22 @@ Stickerei
 20 20
 90 10
 90 20
+20 10
+11 00
+19 00
+90 00
+11 10
+11 90
+19 10
+19 90
+90 10
+90 90
 
+Papier, glatt, unbedruckt, gebleicht,
+ohne mechanisch aufbereitete Fasern,
+einseitig mit Kaolin bestrichen, in
+Rollen oder Bogen, mit einem Quadratmetergewicht von mehr als 150 g
+Kraftpappe, einseitig gestrichen
 Gewebe aus Seide oder aus Abfällen
 von Seide, roh, abgekocht, gebleicht
 oder gefärbt
@@ -3737,6 +3710,8 @@ oder gefärbt
 Zollansatz
 Fr. je 100 kg
 brutto
+
+6.—
 
 frei
 150.—
@@ -3769,51 +3744,25 @@ Stickerei
 
 50.—
 
-Batist-, Calicot-, Cambric-, Mousseline- gewerbsmässige
-Stickerei
-11 00/ , Nansooc-, Percal- und Voilegewebe
-19 00 aus Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g,
-jedoch nicht mehr als 120 g
-
-10.—
-
-20 10
-11 00
-19 00
-90 00
-11 10
-11 90
-19 10
-19 90
-90 10
-90 90
-
-Batist-, Calicot-, Cambric-, Mousseli11 00/ ne-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit einem
+Batist-, Calicot-, Cambric-, Mousse11 00/ line-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit einem
 Quadratmetergewicht von nicht mehr
 als 60 g
 11 00
 19 00
-11 00
 
-11 00
-19 00
-11 00
-Gewebe aus Baumwolle, roh oder
-12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
-11 00/
-19 00
-
-gewerbsmässige
-Stickerei
-
-20.—
+33
 
 631.012
 
-Zollerleichterungsverordnung
-
 Tarifnummer
 
+5212.
+5208
+
+5210.
+5212.
+5208
+5209.
 5210.
 5211.
 5212.
@@ -3822,13 +3771,40 @@ Tarifnummer
 
 5402.
 5402.
+5402.
+5402.
+
+34
+
+Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
 Verwendung
 
-Multifilament-Garne aus Polyamid, im
-Titerbereich von 220 bis 5500 Dezitex
+Zollansatz
+Fr. je 100 kg
+brutto
+
+11 00
+Batist-, Calicot-, Cambric-, Mousseline- gewerbsmässige
+Stickerei
+11 00/ , Nansooc-, Percal- und Voilegewebe
+19 00 aus Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g,
+jedoch nicht mehr als 120 g
+
+10.—
+
+11 00
+19 00
+11 00
+Gewebe aus Baumwolle, roh oder
+12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
+
+gewerbsmässige
+Stickerei
+
+20.—
 
 zur Herstellung von
 Seilen, Kordeln,
@@ -3846,6 +3822,8 @@ Weben
 
 ––.50
 
+11 00/
+19 00
 11 00
 19 00
 11 00/
@@ -3860,7 +3838,13 @@ Weben
 45 00
 51 00
 20 00
+31 00
+32 00
+49 00
+59 00
 
+Multifilament-Garne aus Polyamid, im
+Titerbereich von 220 bis 5500 Dezitex
 Synthetische Filamentgarne (andere als
 Nähgarne) aus Polyamid, roh, gebleicht
 oder weiss mattiert, nicht texturiert,
@@ -3869,45 +3853,100 @@ weniger, nicht in Aufmachung für den
 Einzelverkauf
 Multifilament-Garne aus Polyester, im
 Titerbereich von 220 bis 5500 Dezitex
-
 Cordura, texturierte Garne aus
 Polyamid, mit einem Titer von
 180 bis 370 dtex
-5402.
-Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
-5402.
-Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleicht
-59 00 oder weiss mattiert, ungezwirnt, nicht
+Cordura, texturierte Garne aus Polyamid, mit einem Titer von 560 dtex
+Synthetische Filamentgarne (Elastomerfäden) aus Polyurethan, roh, gebleicht
+oder weiss mattiert, ungezwirnt, nicht
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
-5404.
-Monofile (Elastomerfäden) aus Polyu11 00 rethan, roh, gebleicht oder weiss mattiert
-5404.
-Synthetische Monofile in Längen von
-11 00/ höchstens 1,5 m, auch in Bündeln mit
-19 00 anderen Fasern gemischt
-5404.
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-31 00
-
-90 00
-
-Fibrillierte Streifen aus Polypropylen
-
-10.—
-
-55.—
 
 zum Zwirnen oder
 Weben
 zum Umspinnen oder
 Umzwirnen
 
+10.—
+
+55.—
 40.—
+10.—
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
+
+5404.
+
+Warenbezeichnung
+
+Monofile (Elastomerfäden) aus Polyurethan, roh, gebleicht oder weiss mattiert
+5404.
+Synthetische Monofile in Längen von
+11 00/ höchstens 1,5 m, auch in Bündeln mit
+19 00 anderen Fasern gemischt
+5404.
+5407.
+
+5407.
+
+5408.
+
+5512.
+
+5513.
+5514.
+
+11 00
+
+90 00
+41 00
+42 00
+51 00
+52 00
+61 10
+61 20
+69 10
+69 20
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+21 00
+31 00
+11 00
+19 10
+21 00
+29 10
+91 00
+99 10
+
+11 00/
+29 00
+11 00/
+29 00
+
+Fibrillierte Streifen aus Polypropylen
+Gewebe aus synthetischen
+Filamentgarnen, roh, gebleicht, weiss
+mattiert oder gefärbt
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 zum Umspinnen oder
 Umzwirnen
@@ -3919,34 +3958,12 @@ Bürsten- und Pinselwaren, Besen und Staubwischern
 zur Herstellung von
 Seilen, Kordeln,
 Bändern und Gurten
-
-30.—
-
-10.—
-
-––.50
-
-35
-
-631.012
-
-Zollordnung im Allgemeinen
-
-Tarifnummer
-
-Warenbezeichnung
-
-Verwendung
-
-5407.
-
-Gewebe aus synthetischen
-Filamentgarnen, roh, gebleicht, weiss
-mattiert oder gefärbt
-
 gewerbsmässige
 Stickerei
 
+30.—
+
+––.50
 100.—
 
 Gewebe aus Filamentgarnen aus
@@ -3982,63 +3999,16 @@ Quadratmetergewicht von
 gewerbsmässige
 Stickerei
 
-5407.
-
-5408.
-
-5512.
-
-5513.
-5514.
-
-36
-
-41 00
-42 00
-51 00
-52 00
-61 10
-61 20
-69 10
-69 20
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
-21 00
-31 00
-11 00
-19 10
-21 00
-29 10
-91 00
-99 10
-
-11 00/
-29 00
-11 00/
-29 00
-
 – mehr als 170 g
 
-Zollansatz
-Fr. je 100 kg
-brutto
+50.—
+50.—
 
-50.—
-50.—
+35
 
 631.012
 
-Zollerleichterungsverordnung
+Zollordnung im Allgemeinen
 
 Tarifnummer
 
@@ -4135,6 +4105,8 @@ Filtern
 6403.
 7019.
 
+36
+
 11 10
 11 20
 12 10
@@ -4178,11 +4150,9 @@ brutto
 
 27.—
 
-37
-
 631.012
 
-Zollordnung im Allgemeinen
+Zollerleichterungsverordnung
 
 Tarifnummer
 
@@ -4263,8 +4233,6 @@ Elektrobleche aus Siliciumstahl, in
 7605.
 8408.
 
-38
-
 49 00
 
 Zollansatz
@@ -4315,9 +4283,11 @@ Kolbenmotoren mit Kompressionszündung (Dieselmotoren)
 —.60
 21.––
 
+37
+
 631.012
 
-Zollerleichterungsverordnung
+Zollordnung im Allgemeinen
 
 Anhang 2
 (Art. 8 Abs. 1 und 17 Abs. 3)
@@ -4331,20 +4301,14 @@ muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
 Text des Verwendungsvorbehaltes für Futtermittel für Zoo-,
 Labor- und andere Tiere (Art. 17 Abs. 3)
 Für die gelieferte Ware wurde der Einfuhrzoll im Rahmen der Artikel 13–18 der
-Zollerleichterungsverordnung vom 4. April 2007 rückerstattet. Sie darf nur an andere als landwirtschaftliche Nutztiere verfüttert werden. Eine allfällige Änderung des
-Verwendungszweckes muss der Oberzolldirektion vorgängig gemeldet und die
+Zollerleichterungsverordnung vom 4. April 2007 rückerstattet. Sie darf nur an andere als landwirtschaftliche Nutztiere verfüttert werden. Eine allfällige Änderung
+des Verwendungszweckes muss der Oberzolldirektion vorgängig gemeldet und die
 Einfuhrabgaben müssen nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom
 18. März 2005).
 Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung sowie Kaninchen und Hausgeflügel.
 
 15
 
+38
+
 Verwendungszweck, zu dem die Ware veranlagt wurde, einsetzen.
-
-39
-
-631.012
-
-40
-
-Zollordnung im Allgemeinen

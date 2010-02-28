@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100201-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er février 2010)
+du 4 avril 2007 (Etat le 1er mars 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -775,8 +775,9 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 (RO 2009 2619), du 28 juin 2009 (RO 2009 3549), le ch. II de l'O du DFF du 17 juillet
 2009 (RO 2009 3731), le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du
 28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
-(RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67) et du
-29 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 531).
+(RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67),
+du 29 janv. 2010 (RO 2010 531) et du 23 fév. 2010, en vigueur depuis le 1er mars 2010
+(RO 2010 881).
 RS 632.10 annexe
 
 11
@@ -1291,7 +1292,7 @@ exempt
 
 8.50
 
-7.—
+6.50
 
 20.—
 20.—
@@ -1521,7 +1522,7 @@ dégraissage partiel
 1.00
 
 10.—
-13.80
+13.20
 
 10.—
 10.—
@@ -2802,7 +2803,7 @@ exempt
 
 pour usages techniques
 
-1.—
+––.50
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -3889,8 +3890,8 @@ pour la fabrication de
 10 10
 pointes en fil de fer
 construction de parties
-7225.
-Tôles magnétiques en acier au siliélectriques de machines
+Tôles magnétiques en acier au sili7225.
+électriques de machines
 11 11/ cium,
 et d’appareils
 19 90 en feuilles ou en bandes, sans égard à
