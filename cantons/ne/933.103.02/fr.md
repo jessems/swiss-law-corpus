@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.103.02"
 title: "Arrêté concernant l'attribution à la Ville de La Chaux-de-Fonds de compétences en matière de protection contre les nuisances sonores et les rayons laser, lors de manifestations"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57300/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/57302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10842"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ concernant l'attribution à la Ville de La Chaux-de-Fonds
 de compétences en matière de protection contre les
 nuisances sonores et les rayons laser, lors de
 manifestations
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement (LPE), du 7 octobre
@@ -36,27 +40,26 @@ arrête:
 
 Principes
 
-Article premier 1Sous réserve de l'article 2 du présent arrêté, les
-compétences attribuées au service cantonal de la protection de
-l'environnement (SCPE) par l'AOSLa sont déléguées à la commune de La
-Chaux-de-Fonds (ci-après: la commune) qui dispose du personnel et du
-matériel spécialisés à cet effet.
+Article premier4) 1Sous réserve de l'article 2 du présent arrêté, les
+compétences attribuées au service de l'énergie et de l'environnement (SENE)
+par l'AOSLa sont déléguées à la commune de La Chaux-de-Fonds (ci-après: la
+commune) qui dispose du personnel et du matériel spécialisés à cet effet.
 2
 
-Toutefois, la haute surveillance du SCPE demeure réservée.
+Toutefois, la haute surveillance du SENE demeure réservée.
 
 Manifestations
 (art. 7 OSLa)
 
-Art. 2 En cas de manifestations, au sens de l'article 7 OSLa, la commune
-soumet son préavis au SCPE qui, après observations éventuelles, le transmet
+Art. 25) En cas de manifestations, au sens de l'article 7 OSLa, la commune
+soumet son préavis au SENE qui, après observations éventuelles, le transmet
 à l'office du commerce (ci-après: l'office) pour décision.
 
 Abrogation
 
 Art. 3 L'arrêté concernant l'attribution à la ville de Neuchâtel de compétences
 en matière de protection contre les nuisances sonores et les rayons laser, lors
-de manifestations, du 24 novembre 19994), est abrogé.
+de manifestations, du 24 novembre 19996), est abrogé.
 
 Exécution
 
@@ -73,6 +76,10 @@ RS 814.49
 3)
 RSN 933.103
 4)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+5)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+6)
 FO 1999 N° 93
 
 1
