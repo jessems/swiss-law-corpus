@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/60439/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/60441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-1er janvier 2009
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -77,8 +78,7 @@ rattachés.
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
 Tâches générales Art. 42) Le Département de la justice, de la sécurité et des finances (DJSF)
-des départements
-assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
+des départements assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
 1. Département de
 la justice, de la police, de la sécurité civile et militaire, de l'exécution des peines, des finances,
 sécurité et des des contributions publiques, des services juridiques, de la gestion du
@@ -88,7 +88,9 @@ personnel, de l'organisation, de l'informatique, de la politique familiale et de
 l'égalité, ainsi qu'en matière de communes, de caisse de pensions et de
 relations entre les Eglises et l'Etat.
 
-FO 2005 No 40
+o
+
+FO 2005 N 40
 1)
 RSN 152.100
 2)
@@ -98,8 +100,7 @@ Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 152.100.0
 2. Département de Art. 53) Le Département de la santé et des affaires sociales (DSAS) assume
-la santé et des
-les tâches dévolues à l’Etat dans les domaines de la santé publique, de l’action
+la santé et des les tâches dévolues à l’Etat dans les domaines de la santé publique, de l’action
 affaires sociales
 
 sociale, de l’assurance-maladie, des mineurs et des tutelles, ainsi que dans
@@ -115,11 +116,10 @@ territoire, de la protection de l’environnement, de la nature, des forêts, de
 faune, ainsi que dans ceux relatifs au cadastre, au registre foncier, aux
 bâtiments et au logement.
 
-4. Département de Art. 75)
+4. Département de Art. 75) Le Département de l’économie (DEC) assume les tâches dévolues à
 l'économie
-
-Le Département de l’économie (DEC) assume les tâches dévolues à
 l’Etat dans le domaine du développement et de la promotion de l’économie et
+
 du tourisme, de la politique régionale et des affaires extérieures, de la
 statistique, de l’emploi et de la lutte contre le chômage, de l’intégration
 professionnelle, des migrations, de l’intégration des étrangers et de la
@@ -129,10 +129,8 @@ AVS, AI, et APG, des allocations familiales, ainsi que dans ceux relatifs à
 l’agriculture, à la viticulture, à l’approvisionnement économique, à la
 consommation, aux affaires vétérinaires, aux poursuites et faillites et au
 registre du commerce.
-
 5. Département de Art. 8 Le Département de l'éducation, de la culture et des sports (DECS)
-l'éducation, de
-assume les tâches dévolues à l'Etat dans les domaines de la formation, de la
+l'éducation, de assume les tâches dévolues à l'Etat dans les domaines de la formation, de la
 la culture et des
 culture et des sports.
 sports
@@ -243,8 +241,8 @@ Service de la gérance des immeubles
 Service des communes
 7)
 
-Teneur selon A du 13 août 2008 (FO 2008 N° 39), A du 12 novembre 2008 (FO 2008 N° 52)
-et A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 22 décembre 2008 (FO 2008
+N° 58) et A du 22 février 2010 (FO 2010 N° 8)
 
 3
 
@@ -275,8 +273,7 @@ Office de l'entretien
 Office des ressources générales (OREG)
 Laboratoire d’Etudes et d’Analyses Routières (LEAR)
 Bureau des affaires juridiques et des acquisitions de terrains
-Service de la protection de l'environnement
-Service de l'énergie
+Service de l'énergie et de l'environnement (SENE)
 Service de l'aménagement du territoire
 Service de la géomatique et du registre foncier
 Office du registre foncier de l'arrondissement des Montagnes et du Val-de-Ruz
@@ -302,12 +299,12 @@ Service de l'emploi
 Direction de la formation
 Direction juridique
 Office des emplois temporaires
+Office régional de placement du Littoral neuchâtelois
+Office régional de placement des Montagnes neuchâteloises
 
 4
 
 152.100.0
-Office régional de placement du Littoral neuchâtelois
-Office régional de placement des Montagnes neuchâteloises
 Office de surveillance, d'inspection et de la santé au travail
 Office de conciliation en matière de conflits du travail
 Office de développement, d’analyses et de projets
@@ -361,4 +358,5 @@ Service du matériel et des imprimés
 
 Contrôle cantonal des finances
 Préposé cantonal à la gestion de l’information
+
 5
