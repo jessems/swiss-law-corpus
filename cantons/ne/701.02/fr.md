@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/56692/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/56693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -20,11 +20,12 @@ sur l'aménagement du territoire (RELCAT)
 
 Etat au
 er
-1 juillet 2009
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
-19911);
+1)
+1991 ;
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -54,10 +55,9 @@ l'organe d'exécution du département.
 2
 
 Il collabore avec les autres services concernés de l'administration cantonale,
-en particulier les services des ponts et chaussées, de la protection de
+en particulier les services des ponts et chaussées, de l'énergie et de
 l'environnement, de l'agriculture, des forêts et de la protection des monuments
 et des sites, ainsi qu'avec l'architecte cantonal.
-
 b) réserve
 
 Art. 4 Le service des ponts et chaussées est chargé de l'élaboration et de
@@ -81,7 +81,7 @@ RSN 701.0
 2)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N°25)
 3)
-Teneur selon R du 22 juin 2009 (FO 2009 N°25)
+Teneur selon R du 22 juin 2009 (FO 2009 N°25) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -109,15 +109,12 @@ b) la désignation des parcelles et du lieu-dit;
 c) le lieu et les dates de dépôt du dossier, ainsi que le délai d'opposition.
 Opposition
 
-1
-
-Art. 7 Le délai d'opposition est de vingt jours dès la première publication
+Art. 7 1Le délai d'opposition est de vingt jours dès la première publication
 dans la Feuille officielle.
 2
 
 Ont, en particulier, qualité pour s'opposer au projet les titulaires de droits
 réels restreints.
-
 3
 
 L'opposition, dûment motivée, doit être envoyée au Conseil communal.
@@ -129,8 +126,11 @@ auprès de l'administration communale jusqu'à l'expiration du délai d'oppositi
 
 Décision
 
-Art. 9 1Dans la décision de rectification de limites, le Conseil communal se
+Art. 9 Dans la décision de rectification de limites, le Conseil communal se
 prononce sur les oppositions.
+
+1
+
 2
 
 La décision est notifiée aux propriétaires concernés et aux opposants.
@@ -175,7 +175,9 @@ ou lorsque l'aménagement remonte à de nombreuses années.
 Surface
 constructible
 
-Art. 13 1La surface constructible d'un bien-fonds correspond à sa surface
+1
+
+Art. 13 La surface constructible d'un bien-fonds correspond à sa surface
 sise en zone d'urbanisation.
 2
 
@@ -197,9 +199,7 @@ quartier lors d'un regroupement des constructions au sens des articles 68 et
 Taux d'occupation
 du sol
 
-1
-
-Art. 14 Le taux d'occupation du sol est le rapport entre l'emprise au sol des
+Art. 14 1Le taux d'occupation du sol est le rapport entre l'emprise au sol des
 bâtiments et la surface constructible d'un bien-fonds.
 2
 
@@ -209,14 +209,17 @@ Le taux d'occupation du sol est exprimé en pour-cent.
 
 Les garages et locaux enterrés (trois faces et toiture sous terre) n'entrent pas
 dans le calcul du taux d'occupation du sol.
-
 Densité
 
 Art. 15 1La densité est le rapport entre le volume apparent des bâtiments et
 la surface constructible d'un bien-fonds.
 2
 
-Elle s'exprime en m3/m2.
+3
+
+2
+
+Elle s'exprime en m /m .
 
 3
 
@@ -254,9 +257,11 @@ d'un bien-fonds.
 Il est exprimé en pour-cent.
 
 Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
+4)
+
 Objectif
 
-Art. 184) Les gabarits ont pour objectif de fixer les distances entre les
+Art. 18 Les gabarits ont pour objectif de fixer les distances entre les
 bâtiments en fonction de leur hauteur, de façon à assurer à chacun l'espace,
 l'ensoleillement et la lumière nécessaires.
 
@@ -272,12 +277,10 @@ Le gabarit est un plan dont la trace est au sol.
 
 Son degré est déterminé par son inclinaison par rapport à l'horizontale, à
 partir d'une limite de propriété, d'un alignement ou de l'axe d'une rue.
-
 3
 
 La trace du gabarit est représentée par son intersection avec le terrain
 naturel, sous réserve des articles 26 et 27 du règlement.
-
 4
 
 Sur les angles des bâtiments, les gabarits sont raccordés par une section de
@@ -318,9 +321,7 @@ d'implantation, les gabarits ne s'appliquent pas dans la direction concernée.
 d) croisement de
 gabarits
 
-10)
-Les traces des gabarits de deux bâtiments ne doivent pas se
-Art. 24
+Art. 2410) Les traces des gabarits de deux bâtiments ne doivent pas se
 croiser, même si ceux-ci sont situés sur une même parcelle.
 
 Application des
@@ -347,7 +348,6 @@ s'appliquent sur les façades ouest, nord et est, jusqu'au droit de la façade s
 Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal dont le
 niveau est situé à la cote moyenne du pied de la façade sud sur terrain
 naturel.
-
 c) terrains inclinés Art. 2713)
 différemment
 
@@ -369,17 +369,14 @@ Le gabarit est déterminé à partir:
 
 Est assimilée à une limite de propriété la limite fictive fixée par une convention
 que concluent les propriétaires voisins (art. 11a, LCAT).
-
 3
 
 Si l'alignement n'existe que du côté où doit être construit le bâtiment, le
 gabarit est attaché à un alignement fictif.
-
 4
 
 Si le bâtiment est prévu sur une place, l'autorité communale donnera un
 alignement fictif correspondant à l'axe des rues conduisant à cette place.
-
 e) degrés
 
 Art. 2915)
@@ -415,7 +412,6 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 
 L'inclinaison ne peut excéder 60° dans la direction donnée par la façade
 principale.
-
 f) application au
 haut des
 bâtiments
@@ -463,7 +459,7 @@ d'alignement
 
 2
 
-Le gabarit de 60° s'applique de tous côtés aux bâti ments dont la façade la
+Le gabarit de 60° s'applique de tous côtés aux bâtiments dont la façade la
 plus longue s'oriente dans la direction générale nord-sud et dépasse 15 m de
 longueur.
 Règles
@@ -513,12 +509,7 @@ a) direction
 générale
 applicable
 
-20)
-
-1
-
-Art. 34
-Pour les bâtiments de moins de 20 m de hauteur de corniche, les
+Art. 3420) 1Pour les bâtiments de moins de 20 m de hauteur de corniche, les
 communes peuvent fixer, dans leurs plans d'affectation, pour l'ensemble de
 leur territoire, par zones ou par quartiers, une direction générale d'application
 des gabarits.
@@ -527,7 +518,6 @@ des gabarits.
 Ces directions, reportées sur le plan d'aménagement communal, sur le plan
 spécial ou sur le plan de quartier, sont cotées en degré par rapport aux points
 cardinaux.
-
 3
 
 Abrogé
@@ -547,9 +537,12 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 6
 
 701.02
+21)
+
 b) degrés
 
-Art. 3521) Pour les bâtiments de moins de 20 m de hauteur de corniche, les
+Art. 35
+Pour les bâtiments de moins de 20 m de hauteur de corniche, les
 communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou par
 quartier, le degré des gabarits dans les limites de l'article 29 (degrés des
 gabarits) et en dérogation aux articles 31 et 33 (règles applicables en fonction
@@ -559,19 +552,13 @@ Représentation
 sur les plans
 a) en plan
 
-Art. 36
-Le report en plan des gabarits d'une construction se calcule
+Art. 3622) 1Le report en plan des gabarits d'une construction se calcule
 trigonométriquement en divisant la hauteur de corniche par la tangente de
 l'angle égal au degré des gabarits:
-
-22)
-
 –
 –
 –
 –
-
-1
 
 à 30°, la hauteur divisée par 0,58
 à 45°, la hauteur divisée par 1,00
@@ -677,7 +664,9 @@ individuel)
 
 14
 
-Art. 42 1Sont considérées comme habitations individuelles des constructions
+1
+
+Art. 42 Sont considérées comme habitations individuelles des constructions
 comportant au maximum trois logements.
 
 701.02
@@ -697,8 +686,7 @@ bande continues, comprenant au minimum quatre unités.
 
 Maisons-terrasses
 
-Art. 44
-Sont considérées comme maisons en terrasses des habitations
+Art. 4424) Sont considérées comme maisons en terrasses des habitations
 superposées mais décalées les unes par rapport aux autres selon un angle
 parallèle (ou proche) de celui de la pente du terrain naturel, ce décalage
 permettant de doter chaque niveau d'une terrasse ouverte aménagée sur la
@@ -710,8 +698,6 @@ collectives
 
 Art. 45 Sont considérées comme habitations
 constructions comportant plus de trois logements.
-
-24)
 
 collectives
 
@@ -741,7 +727,6 @@ angles du bâtiment.
 
 La hauteur au faîte correspond à la moyenne des hauteurs mesurées selon la
 définition de l'article 50.
-
 3
 
 Si la construction comporte deux ou plusieurs corps contigus nettement
@@ -792,9 +777,7 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 Section 6: Longueur des bâtiments (art. 59, al. 2, lettre b, LCAT)
 Longueur
 
-1
-
-Art. 51 La longueur est la dimension la plus grande du quadrilatère dans
+Art. 51 1La longueur est la dimension la plus grande du quadrilatère dans
 lequel s'inscrit la construction.
 2
 
@@ -851,7 +834,9 @@ Dérogations aux plans d'alignement
 Section 1: Plans d'alignement communaux
 Procédure
 
-Art. 58 1La demande de dérogation aux plans d'alignement communaux,
+1
+
+Art. 58 La demande de dérogation aux plans d'alignement communaux,
 écrite et motivée, est adressée au Conseil communal en même temps que la
 demande de sanction préalable ou définitive.
 2
@@ -867,9 +852,7 @@ commune à faire élaborer et signer une convention de précarité.
 Section 2: Plans d'alignement cantonaux
 Procédure
 
-1
-
-Art. 60 La demande de dérogation aux plans d'alignement cantonaux, écrite
+Art. 60 1La demande de dérogation aux plans d'alignement cantonaux, écrite
 et motivée, est adressée au Conseil communal en même temps que la
 demande de sanction préalable ou définitive.
 2
@@ -905,17 +888,17 @@ Art. 63 1Les plans d'affectation sont établis sur la base des plans cadastraux
 Les plans de quartier et de lotissement sont établis en règle générale à
 l'échelle 1:500.
 
-18
-
-701.02
 CHAPITRE 8
 Zone réservée et interdiction de bâtir
 Zone réservée
+
+18
 
 Art. 64 La création d'une zone réservée au sens de l'article 57 LCAT suit la
 procédure relative aux plans d'aménagement. Il n'est toutefois pas nécessaire
 que le plan soit signé par une personne autorisée.
 
+701.02
 Interdiction
 Art. 65
 temporaire de bâtir
@@ -936,7 +919,7 @@ grand volume bâtissable selon le plan de quartier.
 
 Exigibilité
 
-Art. 67 1La participation des propriétaires aux frais est exigible dès l'entrée
+Art. 67 La participation des propriétaires aux frais est exigible dès l'entrée
 en force du plan de quartier. La commune peut demander des avances en
 proportion des travaux entrepris ou, dans des cas particuliers, différer la
 perception de la participation aux frais.
@@ -944,6 +927,8 @@ perception de la participation aux frais.
 Intérêt moratoire
 
 2
+
+1
 
 Lorsque la perception de la participation aux frais est différée, un intérêt
 moratoire dont le taux est fixé par le règlement d'exécution de la loi sur les
@@ -971,11 +956,26 @@ Intérêt moratoire
 
 3
 
+Equipement de la
+zone
+d'urbanisation
+
+Art. 69 La zone d'urbanisation est équipée en fonction du principe de
+l'utilisation mesurée du sol.
+
 Les contributions qui ne sont pas payées à l'échéance du délai de paiement
 ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
 fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
 novembre 196526).
+1
 
+2
+
+Les voies d'accès sont aménagées de manière à tenir compte:
+
+a) de la sécurité de tous les usagers;
+b) de la lutte contre le bruit et la pollution de l'air;
+c) des particularités du site et de la topographie;
 26)
 
 er
@@ -985,19 +985,6 @@ RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
 19
 
 701.02
-Equipement de la
-zone
-d'urbanisation
-
-Art. 69 1La zone d'urbanisation est équipée en fonction du principe de
-l'utilisation mesurée du sol.
-2
-
-Les voies d'accès sont aménagées de manière à tenir compte:
-
-a) de la sécurité de tous les usagers;
-b) de la lutte contre le bruit et la pollution de l'air;
-c) des particularités du site et de la topographie;
 d) de la modération de la circulation;
 e) des transports publics.
 Largeur des
@@ -1020,27 +1007,18 @@ normes de l'USPR (VSS).
 
 CHAPITRE 11
 Taxes d'administration
-27)
-
 Département
 
-Art. 71
-Les décisions du département font l'objet d'une taxe
+Art. 7127) Les décisions du département font l'objet d'une taxe
 d'administration d'un montant de 100 à 3000 francs à charge du requérant.
 
 Préavis du
 département
 a) principe
 
-Art. 71a
-Le préavis du département concernant des plans spéciaux ou des
+Art. 71a28) 1Le préavis du département concernant des plans spéciaux ou des
 plans de quartier fait l'objet d'une taxe d'administration à charge de la
 commune, d'un montant maximum de 5000 francs.
-
-28)
-
-1
-
 2
 
 La commune peut reporter la taxe d'administration sur les propriétaires.
@@ -1049,7 +1027,8 @@ b) plans de
 quartier
 
 Art. 71b29) 1La taxe d'administration est calculée à raison d'une taxe de base
-d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
+2
+d'un montant de 500 francs par dossier et de 0,40 franc par m de surface
 constructible comprise dans le plan de quartier.
 2
 
@@ -1057,20 +1036,27 @@ Elle couvre les prestations usuelles du service pour l'examen d'un plan de
 quartier, depuis les premiers contacts et jusqu'au préavis du département, à
 savoir l'élaboration et la rédaction du préavis et trois séances au maximum
 avec le service.
-
 3
 
 Pour toute prestation supplémentaire par rapport à celles définies à l'alinéa 2,
 une taxe d'administration complémentaire est due selon le temps consacré,
 aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
 ponts et chaussées pour l'année en cours.
+c) plans spéciaux
+
+Art. 71c30) 1La taxe d'administration est calculée à raison d'une taxe de base
+d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
+correspondant à:
 
 27)
 
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) e t A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
 29)
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
+2006 N° 39)
+30)
 Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
 2006 N° 39)
 28)
@@ -1078,21 +1064,14 @@ Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai
 20
 
 701.02
-c) plans spéciaux
-
-Art. 71c30) 1La taxe d'administration est calculée à raison d'une taxe de base
-d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
-correspondant à:
 2
 
 a) 0,80 franc par m de surface de vente, pour les centres d'achats jusqu'à
-2
-2499 m de surface de vente;
+2499 m2 de surface de vente;
 2
 
 b) 1 franc par m de surface de vente, pour les centres d'achats de plus de
-2
-2500 m de surface de vente;
+2500 m2 de surface de vente;
 c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
 manèges;
 d) 5‰ des garanties déposées, pour les plans d'extraction;
@@ -1147,24 +1126,24 @@ loi fédérale sur les crédits d'investissements dans l'agriculture et l'aide a
 exploitations paysannes;
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
-30)
+d) la requête est introduite auprès du service de l'agriculture avant la
+conclusion de la transaction immobilière.
 
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
-2006 N° 39)
 31)
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
 32)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15)
 Teneur selon R du 22 juin 2009 (FO 2009 N°25)
 
 21
 
 701.02
-d) la requête est introduite auprès du service de l'agriculture avant la
-conclusion de la transaction immobilière.
 b) quant à
 l'emprunt
 
-Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
+1
+
+Art. 74 La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
 loi fédérale sur le droit foncier rural, du 4 octobre 199133), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
@@ -1174,7 +1153,6 @@ règlement.
 Les emprunts, garantis par un droit de gage sous la forme d'hypothèque,
 seront amortis par des annuités équivalant au moins à la quinzième partie du
 capital primitif.
-
 Fin de l'aide
 
 Art. 75
@@ -1191,7 +1169,6 @@ En cas d'amélioration sensible de la situation financière du bénéficiaire, l
 peut être dénoncée prématurément et des intérêts aux taux usuels peuvent lui
 être réclamés en tout ou partie pour la durée pendant laquelle il a bénéficié de
 l'aide.
-
 Gestion
 
 Art. 76)34 Le fonds est géré par le Département de la justice, de la sécurité et
@@ -1235,17 +1212,22 @@ Entrée en vigueur
 
 Art. 81
 
-33)
-
-1
-
-22
+aux
 
 plans
 
 d'affectation
 
+1
+
 Le présent règlement entre en vigueur le 1er janvier 1997.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise
+
+33)
 
 RS 211.412.11
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
@@ -1253,14 +1235,9 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN XVI 314
 34)
 
-aux
+22
 
 701.02
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise
-
 Disposition transitoire à la modification du 30 mars 2009
 
 36)
