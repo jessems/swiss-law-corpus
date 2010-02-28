@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.60"
 title: "Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63505/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/63507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12106"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ février
 Règlement d'exécution
 de la législation fédérale sur la protection contre
 les substances et les préparations dangereuses (RChim)
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection contre les substances et les préparations
@@ -48,12 +52,12 @@ Autorités
 compétentes:
 1. DGT
 
-Art. 2 1Sauf disposition contraire, le Département de la gestion du territoire
+Art. 29) 1Sauf disposition contraire, le Département de la gestion du territoire
 (DGT) est le département chargé de l’exécution de la législation fédérale sur
 les produits chimiques.
 2
 
-Il agit par son service de la protection de l’environnement (SCPE).
+Il agit par son service de l'énergie et de l'environnement (SENE).
 
 3
 
@@ -61,8 +65,9 @@ Pour le contrôle des dispositions relatives à l’application des produits
 phytosanitaires et d’engrais en forêt, ainsi que des produits pour la
 conservation du bois, il agit par son service de la faune, des forêts et de la
 nature (SFFN), section des forêts.
+o
 
-FO 2008 No 14
+FO 2008 N 14
 1)
 RS 813.1
 2)
@@ -79,6 +84,8 @@ RS 910.1
 RS 916.161
 8)
 RSN 152.100
+9)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -104,7 +111,7 @@ substances ou préparations.
 
 Coordination
 
-Art. 4 1Le SCPE est l’organe cantonal de coordination, y compris dans les
+Art. 410) 1Le SENE est l’organe cantonal de coordination, y compris dans les
 rapports entre le canton et la Confédération.
 2
 
@@ -136,7 +143,7 @@ Art. 6 Les décisions des services et offices peuvent faire l’objet d’un rec
 hiérarchique au département et les décisions de ce dernier au Tribunal
 administratif conformément à la loi sur l’organisation du Conseil d’Etat et de
 l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19799).
+et la juridiction administratives (LPJA), du 27 juin 197911).
 
 Entrée en vigueur
 et publication
@@ -152,8 +159,10 @@ Le présent règlement entre en vigueur le 1er mars 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-9)
+10)
+11)
 
 2
 
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 RSN 152.130
