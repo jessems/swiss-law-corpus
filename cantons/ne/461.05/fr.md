@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "461.05"
-title: "Arrêté concernant le tarif des émoluments perçus par le service de la protection de l'environnement"
+title: "Arrêté concernant le tarif des émoluments perçus par le service de l'énergie et de l'environnement en matière de protection de l'environnement"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/55605/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/55606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10479"
 format: "pdf"
 ---
@@ -16,23 +16,25 @@ novembre
 
 Arrêté
 concernant le tarif des émoluments perçus par
-le service de la protection de l'environnement
+le service de l'énergie et de l'environnement en matière de
+protection de l'environnement1)
 
 Etat au
 er
-1 mai 2005
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du
-7 octobre 19831);
+7 octobre 19832);
 vu les articles 45 et 54 de la loi fédérale sur la protection des eaux, du 24
-janvier 19912);
+janvier 19913);
 vu l'article 14 de la loi cantonale sur la protection des eaux, du 15 octobre
-19843);
+4)
+1984 ;
 vu l'article 32 de la loi cantonale concernant le traitement des déchets, du 13
-octobre 19864);
+octobre 19865);
 vu l'article 2 de la loi cantonale concernant les émoluments, du 10 novembre
-19205);
+19206);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -41,49 +43,58 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier Les prestations effectuées, d'office ou sur requête, par le
-service de la protection de l'environnement (SPE) donnent lieu à la perception
-des émoluments fixés par le présent arrêté.
+Article premier7) Les prestations effectuées, d'office ou sur requête, par le
+service de l'énergie et de l'environnement (SENE) donnent lieu, en matière de
+protection de l'environnement, à la perception des émoluments fixés par le
+présent règlement.
 
 Débiteur
 
-Art. 2 L'émolument est dû par la personne physique ou morale qui demande
-ou provoque une prestation du SPE, le cas échéant et subsidiairement, par la
-commune concernée.
+Art. 28) L'émolument est dû par la personne physique ou morale qui
+demande ou provoque une prestation du SENE, le cas échéant et
+subsidiairement, par la commune concernée.
 
 Exonération ou
 réduction
 
-Art. 36)
+Art. 39)
 
 1
 
 Aucun émolument n'est perçu:
 
 a) pour les travaux relatifs à l'observation générale de l'environnement;
-b) pour les informations et les conseils de portée générale donnés par le SPE;
-c) pour les activités de haute surveillance;
-d) pour les prestations financées partiellement par le fonds cantonal des eaux;
-
-FO 1994 No 91
 1)
-RS 814.01
+
+Teneur selon A du 22 février 2010 (FO 2010 N°8)
+o
+FO 1994 N 91
 2)
-RS 814.20
+RS 814.01
 3)
-RSN 805.10
+RS 814.20
 4)
-RSN 805.30
+RSN 805.10
 5)
-RSN 152.150
+RSN 805.30
 6)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
+RSN 152.150
+7)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+9)
+Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
 461.05
+b) pour les informations et les conseils de portée générale donnés par le
+SENE;
+c) pour les activités de haute surveillance;
+d) pour les prestations financées partiellement par le fonds cantonal des eaux;
 e) pour les contrôles de conformité effectués, sur le terrain ou auprès
-d'installations, à l'initiative du SPE dans le cadre de ses activités de
+d'installations, à l'initiative du SENE dans le cadre de ses activités de
 surveillance générale. Toutefois, lorsque ces contrôles nécessitent des
 prélèvements en vue d'analyses au laboratoire et/ou in situ, un émolument
 couvrant les frais correspondants est néanmoins perçu.
@@ -112,9 +123,9 @@ Calcul
 a) Frais de
 personnel
 
-Art. 67) Les frais de personnel sont facturés, selon le temps consacré, au tarif
-correspondant à 75% du coût horaire moyen du personnel du SPE ressortant
-de la comptabilité analytique de l'exercice de l'année écoulée.
+Art. 610) Les frais de personnel sont facturés, selon le temps consacré, au
+tarif correspondant à 75% du coût horaire moyen du personnel du SENE
+ressortant de la comptabilité analytique de l'exercice de l'année écoulée.
 
 b) Frais de
 déplacement
@@ -124,15 +135,15 @@ Art. 7 Les frais de déplacement sont fixés forfaitairement à 30 francs.
 c) Frais
 d'appareillage
 
-Art. 88) Les frais d'appareillage sont calculés, par jour, sur la base du coût
+Art. 811) Les frais d'appareillage sont calculés, par jour, sur la base du coût
 annuel d'exploitation de chaque appareil, composé des frais financiers et
 d'exploitation, compte tenu du nombre de jours d'engagement.
 
 d) Frais d'analyse
 
-Art. 99) 1Les frais d'analyses sont calculés, selon le nombre de points, sur la
+Art. 912) 1Les frais d'analyses sont calculés, selon le nombre de points, sur la
 base du tarif faisant partie intégrante du système d'assurance qualité du
-laboratoire du SPE et qui peut être obtenu auprès de ce dernier.
+laboratoire du SENE et qui peut être obtenu auprès de ce dernier.
 2
 
 La valeur du point est fixée par le Conseil d'Etat.
@@ -141,6 +152,18 @@ La valeur du point est fixée par le Conseil d'Etat.
 
 Si certaines analyses doivent être sous-traitées, les frais en résultant sont
 facturés au prix coûtant.
+
+10)
+
+Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
+12)
+Teneur selon A du 20 avril 2005 (FO 2005 N° 31) et A du 22 février 2010 (FO 2010 N° 8)
+11)
+
+2
+
+461.05
 e) Frais de
 reproduction
 
@@ -149,30 +172,21 @@ a) Photocopie
 b) Extrait, copie de rapport
 c) Autres
 
-7)
-8)
-9)
+Emoluments
+forfaitaires
 
-2
+13)
+
+Art. 11
 
 par page
 par page
-
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
-Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
 
 Fr.
 0,20
 Fr.
 8.—
 prix coûtant
-
-461.05
-Emoluments
-forfaitaires
-
-Art. 1110)
 
 1
 
@@ -197,7 +211,7 @@ de
 
 b) l'examen de dossiers relatifs à l'implantation
 d'installations émettant des rayonnements non
-ionisants............................................................
+ionisants ...........................................................
 
 de
 
@@ -231,7 +245,7 @@ des heures d'ouverture:
 – véhicule immatriculé hors canton: ...............
 2
 
-Le SPE fixe l'émolument en fonction de sa mise à contribution, de
+Le SENE fixe l'émolument en fonction de sa mise à contribution, de
 l'importance du dossier et de ses difficultés.
 
 CHAPITRE 3
@@ -239,7 +253,7 @@ Dispositions finales
 Abrogation
 
 Art. 12 L'arrêté concernant le tarif des émoluments perçus par le service de
-la protection de l'environnement, du 18 septembre 198511), est abrogé.
+la protection de l'environnement, du 18 septembre 198514), est abrogé.
 
 Entrée en vigueur
 
@@ -247,8 +261,8 @@ Art. 13 Le Département de la gestion du territoire est chargé de l'application
 du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la
 Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-10)
-11)
+13)
+14)
 
 Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
 RLN XI 210
