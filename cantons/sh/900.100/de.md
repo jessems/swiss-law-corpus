@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "900.100"
 title: "Wirtschaftsförderungsgesetz"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/74196/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/74197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14690"
 format: "pdf"
 ---
@@ -137,17 +137,17 @@ Kredite diejenigen Bundesprogramme durchführen, die der Förde- Kantons
 rung der Wirtschaft dienen und eine kantonale Beteiligung vorschreiben.
 
 III. Finanzierung
-Art. 9 3)
+Art. 9 6)
 Die Kosten für die Führung der Wirtschaftsförderungsstelle und für Kosten der
-die von ihr erbrachten Leistungen (Art. 3-4) werden vom Grossen Wirtschaftsförderungsstelle
-Rat mit dem Voranschlag bewilligt. Sie dürfen insgesamt 2,5 Mio.
+die von ihr erbrachten Leistungen (Art. 3 - 4) werden vom Kantons- Wirtschaftsförderungsstelle
+rat mit dem Voranschlag bewilligt. Sie dürfen insgesamt 3,2 Mio.
 Franken pro Jahr nicht übersteigen. Dieser Betrag entspricht dem
-Stand des Landesindexes der Konsumentenpreise vom Juni 2001;
+Stand des Landesindexes der Konsumentenpreise vom Mai 2009;
 er verändert sich jährlich gemäss der Entwicklung dieses Indexes.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 3
 
@@ -160,19 +160,13 @@ an Bundesprogrammen
 Berichterstattung
 
 Wirtschaftsförderungsgesetz
-
-Art. 10
+Art. 10 6)
 1
 Zur Finanzierung der einzelbetrieblichen Förderungsmassnahmen
 sowie für die Beteiligung an Bundesprogrammen (Art. 5 - 8) ist der
-Grosse Rat berechtigt, für die ersten fünf Jahre nach Inkrafttreten
-dieses Gesetzes Verpflichtungskredite von insgesamt höchstens 10
-Mio. Franken zu beschliessen.
+Kantonsrat berechtigt, für die Jahre 2010 bis und mit 2019 Verpflichtungskredite von insgesamt höchstens 20 Mio. Franken zu
+beschliessen.
 2
-Erfordert die Finanzierung weitere Mittel, so ist er ermächtigt, für
-maximal weitere fünf Jahre nochmals Verpflichtungskredite von
-höchstens demselben Umfang zu beschliessen.
-3
 Steuererleichterungen fallen nicht unter diese Verpflichtungskredite.
 Art. 11
 Der Regierungsrat erstattet im Verwaltungsbericht über die verwendeten Mittel, die getroffenen Massnahmen und die erzielten
@@ -181,8 +175,7 @@ Auswirkungen Bericht.
 IV. Schlussbestimmungen und Inkrafttreten
 
 Verordnung des
-Regierungsrate
-s
+Regierungsrates
 
 Inkrafttreten
 
@@ -194,7 +187,6 @@ Dieses Gesetz tritt nach der Annahme durch das Volk auf einen
 vom Regierungsrat festzulegenden Zeitpunkt in Kraft. 1)
 2
 Es ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-
 Fussnoten:
 1) In Kraft getreten am 1. März 1999 (Amtsblatt 1999, S. 276).
 2) Amtsblatt 1999, S. 277.
@@ -203,6 +195,8 @@ am 1. Januar 2002 (Amtsblatt 2001, S. 1927, 1928).
 4) Eingefügt durch GRB vom 17. September 2001, in Kraft getreten am
 1. Januar 2002 (Amtsblatt 2001, S. 1927, 1928).
 5) Aufgehoben durch G vom 19. Mai 2008, in Kraft getreten am 1. September 2008 (Amtsblatt 2008, S. 737).
+6) Fassung gemäss KRB vom 9. November 2009, in Kraft getreten am
+1. März 2010 (Amtsblatt 2009, S. 1681, 2010, S. 253).
 
 4
 
