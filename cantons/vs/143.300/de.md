@@ -3,52 +3,70 @@ jurisdiction: "VS"
 number: "143.300"
 title: "Anwendungsverordnung über die Ausweisschriften"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/96048/de"
+version: "2010-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/143.300/versions/1581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18964"
-format: "pdf"
+format: "lexwork"
 ---
 
 143.300
--1-
 
 Anwendungsverordnung über die Ausweisschriften
-vom 11. Dezember 2002
+
+vom 24.02.2010 (Stand 01.03.2010)
 
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 91 des Gesetzes über die Organisation der Räte und
-die Beziehungen zwischen den Gewalten;
-eingesehen das Bundesgesetz über die Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001 (AwG) und seine Verordnung vom 20. September
-2002 (VAwG);
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit;
-verfügt:
-Art. 1
-1
-Die kantonale Behörde für die Ausstellung der Schweizer Identitätsausweise
-ist die kantonale Passstelle, angegliedert an die Dienststelle für Zivilstandswesen und Fremdenkontrolle.
-2
-Die Behörde, die für die Zustellung der Gesuche um Ausstellung eines Ausweises für Schweizer Staatsangehörige beauftragt ist, ist die Einwohnerkontrolle der Gemeinde.
-Art. 2
-Die kantonale Passstelle stellt nach den Richtlinien, die in der schweizerischen Gesetzgebung festgelegt sind, provisorische Pässe während den offiziellen Arbeitstagen, von 8 Uhr 30 bis 11 Uhr 30 und von 14 Uhr bis 17 Uhr (16
-Uhr Vortag vor Feiertagen) aus.
-Art. 3
-1
-Der Anteil der Gebühren, der nach der schweizerischen Gesetzgebung dem
-Kanton zusteht, wird zu je 50 Prozent zwischen dem Kanton und der Gemeinden aufgeteilt.
-2
-Dieser Verteilungsschlüssel ist auch anzuwenden, wenn das Gesuch für einen provisorischen Pass bei der Gemeinde eingereicht wird.
-Art. 4
-1
-Alle entgegen vorliegender Verordnung lautende Bestimmungen, im Besonderen das Ausführungsreglement vom 5. Juli 1960 zur bundesrätlichen Passverordnung, sind aufgehoben.
 
-143.300
--22
+eingesehen Artikel 91 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 
-Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1.
-Januar 2003 in Kraft.
-3
-Das Departement für Volkswirtschaft, Institutionen und Sicherheit ist mit
-der Anwendung dieser Verordnung beauftragt .
-So beschlossen im Staatsrat zu Sitten, den 11. Dezember 2002.
-Der Präsident des Staatsrates: Thomas Burgener
-Der Staatskanzler: Henri v. Roten
+eingesehen den Bundesbeschluss vom 13. Juni 2008 über die Genehmigung und Umsetzung des Notenaustauschs zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EG) Nr. 2252/2004 über biometrische Pässe und Reisedokumente;
+
+eingesehen das Bundesgesetz über die Ausweise für Schweizer Staatsangehörige vom 22. Juni 2001 (AwG) und seine Verordnung vom 20. September 2002 (VAwG);
+
+auf Antrag des Departements für Sicherheit, Sozialwesen und Integration,
+
+verordnet:
+
+###### Art. 1
+
+<sup>1</sup> Die zuständige kantonale Behörde für die Ausstellung der Schweizer Identitätsausweise ist das kantonale Ausweiszentrum, welches administrativ an die Dienststelle für Bevölkerung und Migration angegliedert ist.
+
+<sup>2</sup> Die Einwohnerkontrolle der Gemeinde ist die für die Zustellung der Gesuche um Ausstellung der Schweizer Identitätskarte zuständige Behörde.
+
+<sup>3</sup> Die Einreichung eines Antrages für eine Identitätskarte in Verbindung mit einem Passantrag erfolgt beim kantonalen Ausweiszentrum.
+
+###### Art. 2
+
+<sup>1</sup> Das Mitbringen einer digitalen Fotografie durch den Gesuchsteller ist nicht zulässig.
+
+<sup>2</sup> Die Personendaten können dem kantonalen Ausweiszentrum über Internet oder Telefon übermittelt werden.
+
+###### Art. 3
+
+<sup>1</sup> Der Anteil der Gebühren für die schweizerischen Identitätsausweise, der nach der Bundesgesetzgebung dem Kanton zusteht, wird zu je 50 Prozent zwischen dem Kanton und der Gemeinde aufgeteilt.
+
+<sup>2</sup> Bei der kombinierten Ausstellung eines Passes und einer Identitätskarte wird der Anteil des Kantons einzig dem Kanton zugeteilt.
+
+###### Art. 4
+
+<sup>1</sup> Alle der vorliegenden Verordnung entgegenstehenden Bestimmungen sind aufgehoben, insbesondere die Ausführungsverordnung über die Ausweisschriften vom 11. Dezember 2002.
+
+<sup>2</sup> Das Departement für Sicherheit, Sozialwesen und Integration ist mit der Anwendung der vorliegenden Verordnung beauftragt.
+
+###### Art. 5
+
+<sup>1</sup> Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt am 1. März 2010 in Kraft.
+
+CSW BO/Abl. 9/2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.02.2010 | 01.03.2010 | Erlass | Erstfassung | BO/Abl. 9/2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.02.2010 | 01.03.2010 | Erstfassung | BO/Abl. 9/2010 |
