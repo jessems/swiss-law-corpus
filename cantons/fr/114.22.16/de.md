@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.16"
 title: "Verordnung über die Gebühren im Bereich der Fremdenpolizei"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/20297/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/20298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4667"
 format: "pdf"
 ---
@@ -153,9 +153,9 @@ oder für die Erteilung einer schriftlichen Auskunft
 n) für jedes besondere kantonale Verfahren,
 das der Zustimmung der Bundesbehörde bedarf
 30.–
-o) für jedes Verfahren um Erteilung oder Verlängerung
-eines Reisedokuments
-20.–
+o) für jedes Verfahren um Erteilung
+oder Verlängerung eines Reisedokuments
+25.–
 p) für den Versand eines Telefax oder eines E-Mails
 15.– bis 40.–
 q) für die auf Verlangen ausserhalb der ordentlichen
