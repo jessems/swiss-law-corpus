@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En)"
 short: "OE-En"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20090101-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’energia (OE-En)1
 
 730.05
 
-del 22 novembre 2006 (Stato 1° gennaio 2009)
+del 22 novembre 2006 (Stato 1° marzo 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 52a della legge del 22 dicembre 19162 sulle forze idriche;
@@ -169,7 +169,7 @@ Nuovo testo giusta il n. 1 dell’all. all’O sull’approvvigionamento elettri
 Nuovo testo giusta il n. 1 dell’all. all’O sull’approvvigionamento elettrico del
 14 mar. 2008 (RS 734.71).
 
-O emolumenti e sulle tasse di vigilanza nel settore dell’energia
+Emolumenti e tasse di vigilanza nel settore dell’energia
 
 730.05
 
@@ -178,7 +178,13 @@ O emolumenti e sulle tasse di vigilanza nel settore dell’energia
 sull’emolumento di base può essere fatturato oltre agli esborsi.
 3 I supplenti sugli emolumenti devono essere motivati e indicati separatamente.
 
-Art. 617
+Art. 5a17
+
+Acconti
+
+Per le procedure la cui durata è superiore a un anno, l’Ufficio può fatturare acconti
+annui degli emolumenti, corrispondenti agli oneri sostenuti.
+Art. 618
 
 Riscossione di emolumenti da parte di un altro organo di esecuzione
 
@@ -194,7 +200,7 @@ esecuzione non è in grado di riscuoterli.
 3 Se l’Ufficio affida l’esecuzione ad altri organi di esecuzione, le due parti concordano quale parte degli emolumenti gli organi di esecuzione possono utilizzare per
 coprire i propri oneri.
 
-Art. 718
+Art. 719
 
 Riscossione di emolumenti e tasse di vigilanza
 
@@ -221,17 +227,9 @@ Emolumenti nel settore dell’utilizzazione delle forze idriche
 
 17
 18
+19
 
-a.
-
-l’esame delle domande di rilascio, di modifica, di rinnovo o di proroga delle
-concessioni di diritti d’acqua o delle concessioni complementari per gli
-impianti idroelettrici di confine;
-
-b.
-
-le decisioni relative al ritiro o alla decadenza di tali concessioni;
-
+Introdotto dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
 Nuovo testo giusta il n. 1 dell’all. all’O sull’approvvigionamento elettrico del
 14 mar. 2008 (RS 734.71).
 Nuovo testo giusta il n. 1 dell’all. all’O sull’approvvigionamento elettrico del
@@ -242,6 +240,16 @@ Nuovo testo giusta il n. 1 dell’all. all’O sull’approvvigionamento elettri
 730.05
 
 Energia
+
+a.
+
+l’esame delle domande di rilascio, di modifica, di rinnovo o di proroga delle
+concessioni di diritti d’acqua o delle concessioni complementari per gli
+impianti idroelettrici di confine;
+
+b.
+
+le decisioni relative al ritiro o alla decadenza di tali concessioni;
 
 c.
 
@@ -279,12 +287,12 @@ dei rapporti tecnici sulle verifiche della sicurezza;
 
 e.
 
-dei regolamenti d’esercizio e di vigilanza degli sbarramenti.
+dei regolamenti d’esercizio e di vigilanza degli sbarramenti;
 
-3 Gli emolumenti per la vigilanza sugli impianti internazionali sono calcolati in
+f.20 dei dossier relativi alla pianificazione in caso d’emergenza.
+3 Nel caso di impianti internazionali sono fatti salvi gli accordi internazionali di
 
-proporzione alle quote di forza idrica destinate alla Svizzera; sono fatti salvi gli
-accordi internazionali contrari.
+diverso tenore.21
 Art. 10
 
 Emolumenti nel settore dell’energia in generale
@@ -303,13 +311,15 @@ c.
 le decisioni di misure in rapporto con il controllo successivo di impianti e
 apparecchi.
 
-Art. 1119
+Art. 1122
 
 Emolumenti nel settore dell’energia nucleare
 
 L’Ufficio riscuote emolumenti in particolare per:
 
-19
+20
+21
+22
 
 4
 
@@ -321,6 +331,14 @@ b.
 
 le autorizzazioni per la manipolazione di prodotti nucleari o di scorie radioattive;
 
+Introdotta dal n. I dell’O del 3 feb. 2010, in vigore dal 1° mar. 2010 (RU 2010 665).
+Nuovo testo giusta il n. I dell’O del 2 feb. 2010, in vigore dal 1° mar. 2010
+(RU 2010 665).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5737).
+
+Emolumenti e tasse di vigilanza nel settore dell’energia
+
 c.
 
 le autorizzazioni per studi geologici;
@@ -329,16 +347,11 @@ d.
 
 gli esami preliminari;
 
+730.05
+
 e.
 
 le perizie di progetti;
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5737).
-
-O emolumenti e sulle tasse di vigilanza nel settore dell’energia
-
-730.05
 
 f.
 
@@ -350,7 +363,7 @@ g.
 
 le attività legate al controllo dei materiali nucleari.
 
-Art. 1220
+Art. 1223
 
 Tasse di vigilanza nel settore dell’energia nucleare
 
@@ -375,7 +388,7 @@ Art. 13
 Emolumenti nel settore dell’elettricità
 
 L’Ufficio riscuote emolumenti per le approvazioni dei piani.
-Art. 13a21
+Art. 13a24
 
 Emolumenti nel settore dell’approvvigionamento elettrico
 e della produzione di energia
@@ -394,25 +407,16 @@ c.
 
 ai supplementi sui costi di trasporto delle reti ad alta tensione.
 
-Art. 13b22
+Art. 13b25
 
 Tassa di vigilanza nel settore dell’approvvigionamento elettrico
 
 L’Ufficio e la ElCom riscuotono la tassa di vigilanza per la collaborazione con
 autorità estere. La tassa di vigilanza comprende in particolare i costi per:
+23
+24
 
-20
-21
-
-22
-
-a.
-
-la partecipazione al forum dei regolatori europei;
-
-b.
-
-la partecipazione a gruppi di lavoro su compiti internazionali come le procedure per far fronte alle congestioni;
+25
 
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5737).
@@ -427,6 +431,14 @@ Introdotto dal n. 1 dell’all. all’O sull’approvvigionamento elettrico del 
 730.05
 
 Energia
+
+a.
+
+la partecipazione al forum dei regolatori europei;
+
+b.
+
+la partecipazione a gruppi di lavoro su compiti internazionali come le procedure per far fronte alle congestioni;
 
 c.
 
@@ -457,7 +469,7 @@ le decisioni legate ai progetti di costruzione di terzi.
 a.
 
 la vigilanza tecnica sulla costruzione secondo l’articolo 18 dell’ordinanza
-del 2 febbraio 200023 sugli impianti di trasporto in condotta (OITC);
+del 2 febbraio 200026 sugli impianti di trasporto in condotta (OITC);
 
 b.
 
@@ -472,7 +484,7 @@ Art. 15
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 30 settembre 198524 sugli emolumenti nel campo dell’energia
+L’ordinanza del 30 settembre 198527 sugli emolumenti nel campo dell’energia
 nucleare è abrogata.
 Art. 16
 
@@ -485,8 +497,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-23
-24
+26
+27
 
 6
 
@@ -495,25 +507,28 @@ RS 746.11
 
 730.05
 
-O emolumenti e sulle tasse di vigilanza nel settore dell’energia
+Emolumenti e tasse di vigilanza nel settore dell’energia
 
-Allegato 125
+Allegato 128
 (art. 3 cpv. 1)
 
 Aliquote degli emolumenti
 1. Emolumenti per la vigilanza sugli impianti di accumulazione
 Gli emolumenti per la vigilanza sugli impianti di accumulazione e per l’esame dei
 progetti di costruzione di impianti di accumulazione sono calcolati in base al
-dispendio di tempo. Gli emolumenti di vigilanza annuali non possono tuttavia superare, controllo quinquennale incluso, i seguenti importi:
+dispendio di tempo. Gli emolumenti di vigilanza annuali per i compiti di cui
+all’articolo 9 capoverso 2 non possono tuttavia superare, controllo quinquennale
+incluso, i seguenti importi:
 franchi
 
 per una ritenuta di una capacità inferiore a 1 milione di m3
-per una ritenuta di una capacità inferiore a 5 milione di m3
+per una ritenuta di una capacità pari o superiore a 1 milione di m3 ma
+inferiore a 5 milioni di m3
 per una ritenuta di una capacità pari o superiore a 5 milioni di m3
 
-5 000
 7 000
-12 000
+10 000
+17 000
 
 2. ...
 3. Emolumenti nel settore degli impianti di trasporto in condotta
@@ -542,9 +557,10 @@ Le spese dell’Ispettorato federale degli oleo e gasdotti non sono contenute in
 aliquote e sono riscosse a titolo supplementare. La base di calcolo è data dalle
 aliquote usuali nell’economia privata per lavori equivalenti.
 
-25
+28
 
-Aggiornato dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5739).
+Aggiornato dai n. I delle O del 12 nov. 2008 (RU 2008 5739) e del 3 feb. 2010, in vigore
+dal 1° mar. 2010 (RU 2010 665).
 
 7
 
@@ -556,7 +572,7 @@ Allegato 2
 (art. 16)
 
 Modifica del diritto vigente
-1. Ordinanza del 3 luglio 200126 sugli emolumenti dell’Ufficio federale
+1. Ordinanza del 3 luglio 200129 sugli emolumenti dell’Ufficio federale
 delle acque e della geologia
 Sezione 2 (art. 8–11)
 Abrogata
@@ -568,7 +584,7 @@ Abrogato
 Allegato n. 1–6
 Abrogato
 
-2. Ordinanza del 7 dicembre 199827 sull’energia
+2. Ordinanza del 7 dicembre 199830 sull’energia
 Titolo prima dell’art. 27
 
 Capitolo 6: …
@@ -577,19 +593,19 @@ Abrogato
 Art. 28 rubrica
 Abrogata
 
-26
-27
+29
+30
 
 8
 
-RS 721.803. La modifica qui appresso é inserita nell’O menzionata.
+[RU 2001 2133, 2003 3677, 2006 4705 n. II 58. RU 2009 6189 n. II 5].
 RS 730.01. La modifica qui appresso é inserita nell’O menzionata.
 
-O emolumenti e sulle tasse di vigilanza nel settore dell’energia
+Emolumenti e tasse di vigilanza nel settore dell’energia
 
 730.05
 
-3. Ordinanza del 2 febbraio 200028 sulla procedura d’approvazione dei
+3. Ordinanza del 2 febbraio 200031 sulla procedura d’approvazione dei
 piani di impianti elettrici
 Titolo prima dell’art. 16
 
@@ -599,12 +615,12 @@ Abrogato
 Art. 17 rubrica
 Abrogata
 
-4. Ordinanza del 2 febbraio 200029 sugli impianti di trasporto
+4. Ordinanza del 2 febbraio 200032 sugli impianti di trasporto
 in condotta
 Sezione 7 (art. 29–33)
 Abrogata
 
-5. Ordinanza del 3 giugno 200530 sugli emolumenti dell’UFAFP
+5. Ordinanza del 3 giugno 200533 sugli emolumenti dell’UFAFP
 Titolo
 …
 Sostituzione di espressioni
@@ -615,9 +631,9 @@ Art. 8a
 …
 Allegato, n. 1, 2a lett. b e c nonché 8
 …
-28
-29
-30
+31
+32
+33
 
 RS 734.25. La modifica qui appresso é inserita nell’O menzionata.
 RS 746.11
