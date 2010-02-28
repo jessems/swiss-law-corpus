@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/525"
 title: "Ordinanza del 26 settembre 2003 concernente l'informatica e la telecomunicazione nell'Amministrazione federale (Ordinanza sull'informatica nell'Amministrazione federale, OIAF)"
 short: "OIAF"
 lang: "it"
-version: "2007-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20070801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20070801-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’Amministrazione federale
 172.010.58
 
 (Ordinanza sull’informatica nell’Amministrazione federale, OIAF)
-del 26 settembre 2003 (Stato 1° agosto 2007)
+del 26 settembre 2003 (Stato 1° marzo 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 e 47 della legge del 21 marzo 19971 sull’organizzazione
@@ -413,8 +413,14 @@ e assicurare il controlling informatico per il CIC;
 
 e.
 
-dirigere programmi informatici.
+dirigere programmi informatici;
 
+f.2
+
+gestire la Segreteria «e-government Svizzera»;
+
+g.3 gestire il Servizio specializzato «Tecnologie dell’informazione nell’ambito
+degli acquisti pubblici».
 3 Riguardo alla sicurezza informatica, l’OSIC ha i seguenti compiti:
 
 a.
@@ -425,10 +431,34 @@ sicurezza concrete da adottare;
 
 b.
 
-accertare, quale organo peritale incaricato da un dipartimento, dalla Cancelleria federale o dal CIC, i fatti legati a incidenti presunti o avvenuti in relazione alla sicurezza.
+accertare, quale organo peritale incaricato da un dipartimento, dalla Cancelleria federale o dal CIC, i fatti legati a incidenti presunti o avvenuti in relazione alla sicurezza;
 
-4 L’OSIC collabora con servizi esterni all’Amministrazione federale.
+c.4 nominare l’Incaricato della sicurezza informatica della Confederazione.
 
+2
+3
+4
+
+6
+
+Introdotta dal n. 2 dell'all. all'O del 17 feb. 2010 sull’organizzazione del Dipartimento
+federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
+Introdotta dal n. 2 dell'all. all'O del 17 feb. 2010 sull’organizzazione del Dipartimento
+federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
+Introdotta dal n. 2 dell'all. all'O del 17 feb. 2010 sull’organizzazione del Dipartimento
+federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
+
+Informatica e telecomunicazione
+
+172.010.58
+
+d.5 gestire la «Centrale d’annuncio e d’analisi per la sicurezza dell’informazione
+MELANI» in collaborazione con il Servizio delle attività informative della
+Confederazione.
+4 L’OSIC collabora con i Cantoni, con le competenti organizzazioni, con l’economia
+
+e con partner esteri e rappresenta la Confederazione in seno alle organizzazioni
+interessate.6
 Art. 15
 
 Comitato per la sicurezza informatica (C-SI)
@@ -441,13 +471,6 @@ Organizzazione del C-SI
 1 Sono membri con diritto di voto del C-SI gli incaricati della sicurezza informatica
 
 dei dipartimenti e della Cancelleria federale.
-
-6
-
-Informatica e telecomunicazione
-
-172.010.58
-
 2 Sono membri con voto consultivo i rappresentanti:
 
 a.
@@ -476,13 +499,10 @@ dell’Ufficio federale delle costruzioni e della logistica (UFCL);
 
 g.
 
-dell’Incaricato federale della protezione dei dati e della trasparenza2;
+dell’Incaricato federale della protezione dei dati e della trasparenza7;
 
-h.3
-
-dell’organo di coordinamento per la protezione delle informazioni in seno
+h.8 dell’organo di coordinamento per la protezione delle informazioni in seno
 alla Confederazione.
-
 3 Il C-SI è diretto dall’Incaricato della sicurezza informatica della Confederazione.
 4 Il C-SI si riunisce periodicamente o per ordine del CIC o su richiesta di uno dei
 
@@ -496,7 +516,25 @@ Egli decide in caso di parità.
 7 Ogni membro votante e l’OSIC possono sottoporre le decisioni del C-SI al CIC.
 
 Quest’ultimo le può modificare o annullare.
+5
+6
+7
+8
+
+Introdotta dal n. 2 dell'all. all'O del 17 feb. 2010 sull’organizzazione del Dipartimento
+federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
+Nuovo testo giusta il n. 2 dell'all. all'O del 17 feb. 2010 sull’organizzazione del Dipartimento federale delle finanze, in vigore dal 1° mar. 2010 (RS 172.215.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Introdotta dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
+(RS 510.411).
+
+7
+
+172.010.58
 Art. 17
+
+Organizzazione dell’Amministrazione federale
 
 Compiti del C-SI
 
@@ -509,25 +547,8 @@ informatica.
 amministrative in relazione all’attribuzione di diritti e mandati rilevanti dal profilo
 della sicurezza, in particolare riguardo a firewall, diritti d’accesso e privilegi.
 3bis Esso coordina le proprie attività con l’organo di coordinamento per la protezione
-delle informazioni in seno alla Confederazione.4
+delle informazioni in seno alla Confederazione.9
 4 Esso comunica senza indugio le sue decisioni al CIC.
-
-2
-3
-4
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotta dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
-(RS 510.411).
-Introdotto dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
-(RS 510.411).
-
-7
-
-172.010.58
-
-Organizzazione dell’Amministrazione federale
 
 Sezione 2: Beneficiari di prestazioni
 Art. 18
@@ -566,7 +587,18 @@ no.
 2 I fornitori di prestazioni interni sono responsabili del rispetto delle direttive infor-
 
 matiche e delle decisioni del CIC e dei dipartimenti nel loro settore di competenza.
+9
+
+8
+
+Introdotto dall’art. 22 cpv. 2 dell’O del 4 lug. 2007 sulla protezione delle informazioni
+(RS 510.411).
+
+Informatica e telecomunicazione
+
 Art. 21
+
+172.010.58
 
 Compiti dei fornitori di prestazioni interni
 
@@ -588,12 +620,6 @@ Organizzazione della Conferenza dei gestori informatici (CGI)
 
 fornitori di prestazioni interni dei dipartimenti e della Cancelleria federale, designati
 appositamente quali membri con diritto di voto.
-8
-
-Informatica e telecomunicazione
-
-172.010.58
-
 2 Il direttore dell’Ufficio federale dell’informatica e della telecomunicazione (UFIT)
 ne assume la presidenza.
 3 La CGI decide se altre unità, che si impegnano a rispettare la presente ordinanza e
@@ -628,6 +654,12 @@ zioni.
 il Configuration Management e il Release Management, nonché altri aspetti rilevanti
 dal profilo dell’esercizio.
 
+9
+
+172.010.58
+
+Organizzazione dell’Amministrazione federale
+
 Sezione 4:
 Acquisizione di prestazioni TIC da fornitori esterni
 all’Amministrazione federale
@@ -637,9 +669,9 @@ Procedura
 
 1 La procedura d’acquisizione di prestazioni TIC da fornitori esterni è retta dalla
 
-legge federale del 16 dicembre 19945 sugli acquisti pubblici (LAPub) e dalla relativa
-ordinanza, come pure dall’ordinanza del 14 dicembre 19986 sulla gestione immobiliare e la logistica della Confederazione. L’UFCL emana, d’intesa con l’OSIC,
-direttive specifiche.
+legge federale del 16 dicembre 199410 sugli acquisti pubblici (LAPub) e dalla relativa ordinanza, come pure dall’ordinanza del 14 dicembre 199811 sulla gestione
+immobiliare e la logistica della Confederazione. L’UFCL emana, d’intesa con
+l’OSIC, direttive specifiche.
 2 I fornitori di prestazioni interni non sono considerati offerenti ai sensi della legisla-
 
 zione in materia di acquisti. Essi possono tuttavia essere invitati a presentare pure
@@ -649,19 +681,7 @@ possibilità nel bando di concorso.
 
 rischi. Se la commessa è aggiudicata a un fornitore di prestazioni interno, sono
 applicabili per analogia gli articoli 27–35 LAPub sui rimedi giuridici.
-
-5
-6
-
-RS 172.056.1
-RS 172.010.21
-
-9
-
-172.010.58
 Art. 25
-
-Organizzazione dell’Amministrazione federale
 
 Contratti modello
 
@@ -684,17 +704,33 @@ Art. 27
 Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
+
+10
+11
+
+10
+
+RS 172.056.1
+RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5074 all. II 1, 2004
+305 all. n. II 2, 2005 481, 2006 5613 art 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1.
+RU 2008 6279 art. 42]. Vedi ora l'O del 5 dic. 2008 (RS 172.010.21).
+
+Informatica e telecomunicazione
+
 Art. 28
+
+172.010.58
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2003.
 
-10
-
-Informatica e telecomunicazione
+11
 
 172.010.58
+
+Organizzazione dell’Amministrazione federale
+
 Allegato
 (art. 27)
 
@@ -703,16 +739,16 @@ I
 I seguenti atti normativi sono abrogati:
 1.
 
-ordinanza del 23 febbraio 20007 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
+ordinanza del 23 febbraio 200012 concernente l’informatica e la telecomunicazione nell’Amministrazione federale;
 
 2.
 
-istruzioni del Consiglio federale del 23 febbraio 20008 concernenti l’informatica e la telecomunicazione nell’Amministrazione federale.
+istruzioni del Consiglio federale del 23 febbraio 200013 concernenti l’informatica e la telecomunicazione nell’Amministrazione federale.
 
 II
 Le seguenti ordinanze sono modificate come segue:
 
-1. Ordinanza dell’11 dicembre 20009 sull’organizzazione
+1. Ordinanza dell’11 dicembre 200014 sull’organizzazione
 del Dipartimento federale delle finanze
 Art. 8
 ...
@@ -721,55 +757,62 @@ Art. 21
 Art. 22
 ....
 
-2. Ordinanza del 30 giugno 199310 sull’organizzazione
+2. Ordinanza del 30 giugno 199315 sull’organizzazione
 della statistica federale
 Art. 10 cpv. 2
 ...
 
-7
-8
-9
-10
+12
+13
+14
+15
+
+12
 
 [RU 2000 1227]
 [FF 2000 2549]
-RS 172.215.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+[RU 2001 267, 2003 1801 art. 19 2122, 2007 1409, 2008 2181 n. II 1 5363 all. n. 2.
+RU 2010 635 art. 28].
 RS 431.011. La modifica qui appresso è inserita nell’O menzionata.
 
-11
+Informatica e telecomunicazione
 
 172.010.58
 
-Organizzazione dell’Amministrazione federale
-
-3. Ordinanza del 13 gennaio 199911 sul censimento federale della
+3. Ordinanza del 13 gennaio 199916 sul censimento federale della
 popolazione del 2000
 Art. 25 cpv. 3
 ...
 
-4. Ordinanza del 30 giugno 199312 sul registro delle imprese
+4. Ordinanza del 30 giugno 199317 sul registro delle imprese
 e degli stabilimenti
 Art. 15
 ...
 
-5. Ordinanza del 7 dicembre 199813 sui dati agricoli
+5. Ordinanza del 7 dicembre 199818 sui dati agricoli
 Art. 19
 ...
 
-6. Ordinanza del 16 marzo 199814 sull’Ufficio di comunicazione
+6. Ordinanza del 16 marzo 199819 sull’Ufficio di comunicazione
 in materia di riciclaggio di denaro (OURD)
 Art. 17 cpv. 1
 ...
 
-11
-12
-13
-14
-
-12
+16
+17
+18
+19
 
 RS 431.112.1. La modifica qui appresso è inserita nell’O menzionata.
 RS 431.903. La modifica qui appresso è inserita nell’O menzionata.
 RS 919.117.71. La modifica qui appresso è inserita nell’O menzionata.
 [RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362.
 RU 2004 4181 art. 30].
+
+13
+
+172.010.58
+
+14
+
+Organizzazione dell’Amministrazione federale
