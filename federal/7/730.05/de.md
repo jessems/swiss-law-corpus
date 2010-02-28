@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20090101-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ im Energiebereich
 730.05
 
 (GebV-En)1
-vom 22. November 2006 (Stand am 1. Januar 2009)
+vom 22. November 2006 (Stand am 1. März 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 52a des Wasserrechtsgesetzes vom 22. Dezember 19162,
@@ -169,7 +169,14 @@ Gebühren und Aufsichtsabgaben im Energiebereich
 lagen ein Verwaltungszuschlag von 20 Prozent der ordentlichen Gebühr in Rechnung gestellt werden.
 3 Gebührenzuschläge sind zu begründen und gesondert auszuweisen.
 
-Art. 617
+Art. 5a17
+
+Akontozahlungen
+
+Für Verfahren, die sich über mehr als ein Jahr erstrecken, kann das Bundesamt
+entsprechend seinem Aufwand jährliche Akontozahlungen an die Gebühren in
+Rechnung stellen.
+Art. 618
 
 Gebührenerhebung durch ein anderes Vollzugsorgan
 
@@ -183,7 +190,7 @@ es die Gebühren selber in Rechnung stellt, insbesondere wenn das andere Vollzug
 
 zwei Parteien, welche Anteile der Gebührenerträge das andere Vollzugsorgan zur
 Deckung des eigenen Aufwands verwenden kann.
-Art. 718
+Art. 719
 
 Erhebung von Aufsichtsgebühren und Aufsichtsabgaben
 
@@ -200,21 +207,12 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder
 seit der letzten Anpassung 5 Prozent oder mehr beträgt.
 
-2. Abschnitt: Besondere Bestimmungen
-Art. 9
-
-Gebühren im Bereich Wasserkraftnutzung
-
-1 Das Bundesamt erhebt Gebühren namentlich für:
-
-a.
-
 17
 18
+19
 
-die Prüfung von Gesuchen über die Erteilung, Änderung, Erneuerung oder
-Verlängerung von Wasserkraftnutzungskonzessionen oder -zusatzkonzessionen für Grenzkraftwerke;
-
+Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 665).
 Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
 (SR 734.71).
 Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
@@ -225,6 +223,18 @@ Fassung gemäss Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
 730.05
 
 Energie
+
+2. Abschnitt: Besondere Bestimmungen
+Art. 9
+
+Gebühren im Bereich Wasserkraftnutzung
+
+1 Das Bundesamt erhebt Gebühren namentlich für:
+
+a.
+
+die Prüfung von Gesuchen über die Erteilung, Änderung, Erneuerung oder
+Verlängerung von Wasserkraftnutzungskonzessionen oder -zusatzkonzessionen für Grenzkraftwerke;
 
 b.
 
@@ -257,8 +267,7 @@ der Berichte über die Fünfjahreskontrollen;
 
 c.
 
-der Berichte über die Funktionsproben an den Grundablässen und den
-Hochwasserentlastungsorganen;
+der Berichte über die Funktionsproben an den Grundablässen und den Hochwasserentlastungsorganen;
 
 d.
 
@@ -266,18 +275,23 @@ der technischen Berichte betreffend Sicherheitsüberprüfungen;
 
 e.
 
-der Überwachungs- und Wehrreglemente.
+der Überwachungs- und Wehrreglemente;
 
-3 Bei
+f.20 der Dossiers zur Notfallplanung.
+3 Bei internationalen Werken bleiben anderslautende staatsvertragliche Vereinba-
 
-internationalen Werken werden die Aufsichtsgebühren entsprechend dem
-schweizerischen Anteil an der Wasserkraft bemessen; vorbehalten bleiben anders
-lautende staatsvertragliche Vereinbarungen.
+rungen vorbehalten.21
 Art. 10
 
 Gebühren im Bereich allgemeine Energie
 
 Das Bundesamt erhebt Gebühren namentlich für:
+
+20
+21
+
+4
+
 a.
 
 Bewilligungen;
@@ -291,16 +305,20 @@ c.
 Verfügungen von Massnahmen im Zusammenhang mit der nachträglichen
 Kontrolle von Anlagen und Geräten.
 
-Art. 1119
+Eingefügt durch Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 665).
+Fassung gemäss Ziff. I der V vom 3. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 665).
+
+Gebühren und Aufsichtsabgaben im Energiebereich
+
+Art. 1122
+
+730.05
 
 Gebühren im Bereich Kernenergie
 
 Das Bundesamt erhebt Gebühren namentlich für:
-
-19
-
-4
-
 a.
 
 Rahmen-, Bau- und Betriebsbewilligungen;
@@ -321,13 +339,6 @@ e.
 
 das Begutachten von Vorhaben;
 
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5737).
-
-Gebühren und Aufsichtsabgaben im Energiebereich
-
-730.05
-
 f.
 
 die Umsetzung, Überprüfung und Überwachung von Arbeiten im Zusammenhang mit dem Auswahlverfahren für geologische Tiefenlager und dem
@@ -337,7 +348,7 @@ g.
 
 Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle.
 
-Art. 1220
+Art. 1223
 
 Aufsichtsabgaben im Bereich Kernenergie
 
@@ -362,14 +373,32 @@ Art. 13
 Gebühren im Bereich Elektrizität
 
 Das Bundesamt erhebt Gebühren namentlich für die Erteilung von Plangenehmigungen.
-Art. 13a21
+Art. 13a24
 
 Gebühren im Bereich Stromversorgung und Energieproduktion
 
 Das Bundesamt und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich für Verfügungen und Entscheide im Zusammenhang mit:
 a.
 
+22
+23
+24
+
 der Stromversorgung;
+
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5737).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5737).
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5739).
+
+5
+
+730.05
+
+Energie
 
 b.
 
@@ -379,32 +408,12 @@ c.
 
 den Zuschlägen auf die Übertragungskosten der Hochspannungsnetze.
 
-Art. 13b22
+Art. 13b25
 
 Aufsichtsabgabe im Bereich Stromversorgung
 
 Das Bundesamt und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die
 Kosten für die:
-
-20
-21
-
-22
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5737).
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
-(SR 734.71). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5739).
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
-(SR 734.71).
-
-5
-
-730.05
-
-Energie
-
 a.
 
 Teilnahme am Forum der europäischen Regulatoren;
@@ -415,7 +424,8 @@ Teilnahme an Arbeitsgruppen zu internationalen Aufgaben wie Engpassverfahren;
 
 c.
 
-Kontakte mit der Gruppe der europäischen Elektrizitäts- und GasRegulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
+Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission
+betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
 
 Art. 14
 
@@ -437,10 +447,15 @@ Entscheide im Zusammenhang mit Bauvorhaben Dritter.
 
 2 Das Eidgenössische Rohrleitungsinspektorat erhebt Gebühren namentlich für:
 
+25
+26
+
+6
+
 a.
 
 die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung
-vom 2. Februar 200023 (RLV);
+vom 2. Februar 200026 (RLV);
 
 b.
 
@@ -450,12 +465,20 @@ c.
 
 die Mitwirkung an Plangenehmigungsverfahren.
 
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(SR 734.71).
+SR 746.11
+
+Gebühren und Aufsichtsabgaben im Energiebereich
+
+730.05
+
 3. Abschnitt: Schlussbestimmungen
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 198524 über die Gebühren auf dem Gebiet der
+Die Verordnung vom 30. September 198527 über die Gebühren auf dem Gebiet der
 Kernenergie wird aufgehoben.
 Art. 16
 
@@ -468,34 +491,35 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-23
-24
+27
 
-6
-
-SR 746.11
 [AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
+
+7
 
 730.05
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+Energie
 
-Anhang 125
+Anhang 128
 (Art. 3 Abs. 1)
 
 Gebührenansätze
 1. Gebühren für die Aufsicht über Stauanlagen
 Die Gebühren für die Aufsicht über die Stauanlagen sowie für die Prüfung von
-Bauprojekten für Stauanlagen bemessen sich nach Zeitaufwand. Die jährliche Aufsichtsgebühr, einschliesslich der Fünfjahreskontrolle, beträgt jedoch höchstens:
+Bauprojekten für Stauanlagen bemessen sich nach Zeitaufwand. Die jährliche Aufsichtsgebühr für die Aufgaben nach Artikel 9 Absatz 2, einschliesslich der Fünfjahreskontrolle, beträgt jedoch höchstens:
 Franken
 
 für Stauräume mit einem Speicherinhalt von weniger als 1 Mio. m3
-für Stauräume mit einem Speicherinhalt von weniger als 5 Mio. m3
+
+7 000
+
+für Stauräume mit einem Speicherinhalt ab 1 Mio. m3, jedoch
+weniger als 5 Mio. m3
 für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 
-5 000
-7 000
-12 000
+10 000
+17 000
 
 2. …
 3. Gebühren im Bereich Rohrleitungen
@@ -524,22 +548,21 @@ Die Aufwendungen des Eidgenössischen Rohrleitungsinspektorats sind in diesen
 Ansätzen nicht enthalten und werden zusätzlich erhoben. Bemessungsgrundlage sind
 die in der Privatwirtschaft üblichen Ansätze für gleichwertige Arbeiten.
 
-25
+28
 
-Bereinigt gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5739).
+8
 
-7
+Bereinigt gemäss Ziff. I der V vom 12. Nov. 2008 (AS 2008 5739) und vom 3. Febr.
+2010, in Kraft seit 1. März 2010 (AS 2010 665).
+
+Gebühren und Aufsichtsabgaben im Energiebereich
 
 730.05
-
-Energie
-
 Anhang 2
 (Art. 16)
 
 Änderung bisherigen Rechts
-1. Verordnung vom 3. Juli 200126
+1. Verordnung vom 3. Juli 200129
 über die Gebühren des Bundesamtes für Wasser und Geologie
 2. Abschnitt (Art. 8–11)
 Aufgehoben
@@ -550,7 +573,7 @@ Aufgehoben
 Anhang Ziff. 1–6
 Aufgehoben
 
-2. Energieverordnung vom 7. Dezember 199827
+2. Energieverordnung vom 7. Dezember 199830
 Gliederungstitel vor Art. 27
 …
 Art. 27
@@ -558,19 +581,17 @@ Aufgehoben
 Art. 28 Sachüberschrift
 Aufgehoben
 
-26
-27
+29
+30
 
-8
-
-SR 721.803. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 2001 2133, 2003 3677, 2006 4705 Ziff. II 58. AS 2009 6189 Ziff. II 5]
 SR 730.01. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 
-Gebühren und Aufsichtsabgaben im Energiebereich
+9
 
 730.05
 
-3. Verordnung vom 2. Februar 200028
+3. Verordnung vom 2. Februar 200031
 über das Plangenehmigungsverfahren für elektrische Anlagen
 Gliederungstitel vor Art. 16
 …
@@ -579,11 +600,11 @@ Aufgehoben
 Art. 17 Sachüberschrift
 Aufgehoben
 
-4. Rohrleitungsverordnung vom 2. Februar 200029
+4. Rohrleitungsverordnung vom 2. Februar 200032
 Siebter Abschnitt (Art. 29–33)
 Aufgehoben
 
-5. Gebührenverordnung BUWAL vom 3. Juni 200530
+5. Gebührenverordnung BUWAL vom 3. Juni 200533
 Titel
 …
 Ersetzen von Ausdrücken
@@ -595,18 +616,14 @@ Art. 8a
 Anhang Ziff. 1, 2a Bst. b und c und 8
 …
 
-28
-29
-30
+31
+32
+33
+
+10
 
 SR 734.25. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
 SR 746.11
 SR 814.014. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-9
-
-730.05
-
-10
 
 Energie
