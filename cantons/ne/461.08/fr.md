@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.08"
 title: "Arrêté concernant le radon"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/63907/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/63910/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12213"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mai
 
 Arrêté
 concernant le radon
+
+Etat au
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 44, alinéa 1 de la loi sur la radioprotection (LRaP), du 22 mars
@@ -35,7 +39,6 @@ protection contre le radon.
 
 Il peut déléguer certaines tâches à une commune qui dispose du personnel et
 du matériel spécialisé nécessaire.
-
 Département
 
 Art. 2 Le Département de la gestion du territoire (désigné ci-après: le
@@ -44,18 +47,18 @@ canton en vertu du droit fédéral en la matière et du présent arrêté.
 
 Service
 
-Art. 3 1Le service cantonal de la protection de l'environnement (SCPE) est
-l'organe d'exécution du département.
+Art. 34) 1Le service de l'énergie et de l'environnement (SENE) est l'organe
+d'exécution du département.
 2
 
-En cas de délégation à une commune, le SCPE est l'organe de surveillance et
+En cas de délégation à une commune, le SENE est l'organe de surveillance et
 peut émettre des directives.
 Voie de recours
 
-Art. 4 Les décisions rendues par le service ou le Conseil communal sont
+Art. 45) Les décisions rendues par le SENE ou le Conseil communal sont
 susceptibles de recours au département et celles de ce dernier au Tribunal
 administratif, conformément aux dispositions de la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19794).
+juridiction administratives (LPJA), du 27 juin 19796).
 
 Publication des
 mesures
@@ -64,19 +67,6 @@ Art. 5 L'ensemble des mesures de radon est publié et accessible par voie
 électronique, via le guichet cartographique du système d'information du
 territoire neuchâtelois (SITN).
 
-Entrée en vigueur
-et publication
-
-Art. 6
-
-1
-
-Le présent arrêté entre en vigueur le 1er juin 2009.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au recueil de la législation
-neuchâteloise.
 o
 
 FO 2009 N 21
@@ -87,6 +77,26 @@ RS 814.501
 3)
 RSN 152.100
 4)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+5)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+6)
 RSN 152.130
 
 1
+
+461.08
+Entrée en vigueur
+et publication
+
+Art. 6
+2
+
+1
+
+Le présent arrêté entre en vigueur le 1er juin 2009.
+
+Il sera publié dans la Feuille officielle et inséré au recueil de la législation
+neuchâteloise.
+
+2
