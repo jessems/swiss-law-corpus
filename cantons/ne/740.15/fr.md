@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.15"
 title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie"
 lang: "fr"
-version: "2006-11-08"
-source: "https://www.lexfind.ch/tolv/55826/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/55827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10516"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les émoluments de décisions perçus
 par les autorités compétentes en matière d'énergie (AMOL)
 
 Etat au
-8 novembre 2006
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981), et son ordonnance
@@ -32,12 +33,12 @@ arrête:
 
 Principe
 
-Article premier Les décisions d'octroi ou de refus d'autorisations,
+Article premier5) Les décisions d'octroi ou de refus d'autorisations,
 respectivement de dérogations prises par les autorités compétentes en matière
-d'énergie, à savoir par le Département de la gestion du territoire, le service
-cantonal de l'énergie ou les communes auxquelles certaines compétences du
-service cantonal de l'énergie ont été déléguées par le Conseil d'Etat, donnent
-lieu à la perception des émoluments suivants:
+d'énergie, à savoir par le Département de la gestion du territoire, le service de
+l'énergie et de l'environnement ou les communes auxquelles certaines
+compétences du service cantonal de l'énergie ont été déléguées par le Conseil
+d'Etat, donnent lieu à la perception des émoluments suivants:
 Décisions spéciales concernant:
 Fr.
 
@@ -58,7 +59,7 @@ de
 
 500.–
 
-c) stations d'épuration .........................................
+c) stations d'épuration ........................................
 (art. 35 LCEn)
 
 de
@@ -107,7 +108,9 @@ a) installations productrices d'électricité
 alimentées aux combustibles fossiles .............
 (art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
 
-FO 2002 No 97
+o
+
+FO 2002 N 97
 1)
 RS 730.0
 2)
@@ -116,6 +119,8 @@ RS 730.01
 RSN 740.1
 4)
 RSN 740.10
+5)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -129,7 +134,7 @@ de
 
 300.–
 
-i) part maximale d'énergies non renouvelables .
+i) part maximale d'énergies non renouvelables ..
 (art. 38 LCEn; art. 18 à 21 RELCEn)
 
 de
@@ -147,7 +152,7 @@ de
 
 300.–
 
-k) aération et ventilation ......................................
+k) aération et ventilation .....................................
 (art. 42 et 43 LCEn; art. 17 et 26 RELCEn)
 
 de
@@ -196,7 +201,7 @@ o) exemplarité des bâtiments publics ..................
 Calcul de
 l'émolument
 
-Art. 25) L’émolument est calculé selon le temps consacré, au 80% du tarif
+Art. 26) L’émolument est calculé selon le temps consacré, au 80% du tarif
 “honoraires des bureaux d’études” prévu par le service des ponts et chaussées
 pour l’année en cours.
 
@@ -222,19 +227,19 @@ Art. 5 L'émolument est dû par le destinataire de la décision.
 
 Expertises
 
-Art. 5a6) Lorsque l’autorité compétente est sollicitée pour une expertise
+Art. 5a7) Lorsque l’autorité compétente est sollicitée pour une expertise
 énergétique, elle peut facturer ses prestations selon la méthode prévue à
 l’article 2.
 
 Abrogation
 
 Art. 6 L'arrêté concernant les émoluments de décisions perçus par les
-autorités compétentes en matière d'énergie, du 14 avril 19997), est abrogé dès
+autorités compétentes en matière d'énergie, du 14 avril 1999 8), est abrogé dès
 l'entrée en vigueur du présent arrêté.
 
-5)
 6)
 7)
+8)
 
 2
 
