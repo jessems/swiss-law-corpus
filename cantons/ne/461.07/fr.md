@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.07"
 title: "Arrêté concernant l'utilisation en forêt de produits de traitement des plantes et d'engrais et l'octroi du permis \"forêt\""
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/61856/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/61857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11689"
 format: "pdf"
 ---
@@ -19,13 +19,15 @@ concernant l'utilisation en forêt de produits de traitement
 des plantes et d'engrais et l'octroi du permis "forêt"
 
 Etat au
-12 novembre 2008
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19831);
 vu l'ordonnance sur les substances dangereuses pour l'environnement, du 9
 juin 19862);
-vu l'ordonnance sur les forêts, du 30 novembre 19923);
+3)
+vu l'ordonnance sur les forêts, du 30 novembre 1992 ;
 vu l'ordonnance relative au permis pour l'utilisation de produits de traitement
 des plantes dans l'économie forestière, du 17 mai 19914);
 vu l'arrêté d'exécution de l'ordonnance fédérale sur les substances
@@ -39,13 +41,9 @@ Compétences
 Article premier6) Les services responsables de l'application en forêt de
 l'ordonnance sur les substances dangereuses pour l'environnement, du 9 juin
 1986, sont les suivants:
-– le service cantonal de la protection de l'environnement (SCPE);
+– le service de l'énergie et de l'environnement (SENE);
 – le service de la faune, des forêts et de la nature (SFFN).
-
-Principe
-d'utilisation
-
-Le SCPE
+Le SENE
 
 – délivre les permis "forêt";
 – délimite les zones de protection des eaux souterraines;
@@ -63,9 +61,9 @@ permis "forêt";
 – tient un registre des substances dangereuses utilisées en
 forêt.
 
-Art. 2 L'utilisation en forêt de produits de traitement des plantes et d'engrais
-doit si possible être évitée, sinon soigneusement préparée, coordonnée et
-FO 1993 No 16
+o
+
+FO 1993 N 16
 1)
 RS 814.01
 2)
@@ -77,20 +75,27 @@ RS 814.013.52
 5)
 RLN XIII 214; abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 6)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010
+N° 8)
 
 1
 
 461.07
+Principe
+d'utilisation
+
+Art. 2 L'utilisation en forêt de produits de traitement des plantes et d'engrais
+doit si possible être évitée, sinon soigneusement préparée, coordonnée et
 conduite. Les principes énoncés dans le présent arrêté s'appliquent aussi aux
 pâturages boisés.
+
 Traitement des
 bois
 
-Art. 37) Sous réserve des restrictions légales, l'autorisation de traitement des
+Art. 3 Sous réserve des restrictions légales, l'autorisation de traitement des
 bois abattus est accordée par l'ingénieur forestier d'arrondissement compétent
-sur la base d'une demande d'autorisation présentée par le garde forestier, chef
-de cantonnement, pour les forêts publiques, et par le propriétaire ou son
+sur la base d'une demande d'autorisation présentée par le garde forestier,
+chef de cantonnement, pour les forêts publiques, et par le propriétaire ou son
 représentant pour les forêts privées.
 
 Cicatrisants,
@@ -98,67 +103,89 @@ phéromones et
 substances
 répulsives
 
-Art. 48) Sous réserve des restrictions légales, l'utilisation en forêt de
+Art. 4 Sous réserve des restrictions légales, l'utilisation en forêt de
 cicatrisants, de phéromones et de substances répulsives contre le gibier fait
 l'objet d'une autorisation globale délivrée par l'ingénieur forestier
 d'arrondissement compétent.
 
 Décision
 
-Art. 59) L'ingénieur d'arrondissement fonde sa décision sur les indications
-relatives à la protection des eaux fournies par le service cantonal de la
-protection de l'environnement, puis au fur et à mesure de leur disponibilité, sur
-les documents officiels concernant la protection des eaux. Il fonde également
-sa décision sur les directives du service de la faune, des forêts et de la nature.
+Art. 5 L'ingénieur d'arrondissement fonde sa décision sur les indications
+relatives à la protection des eaux fournies par le SENE, puis au fur et à
+mesure de leur disponibilité, sur les documents officiels concernant la
+protection des eaux. Il fonde également sa décision sur les directives du
+service de la faune, des forêts et de la nature.
 
-Autres substances
+7)
 
-Art. 610) L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
+8)
+
+9)
+
+Autres substances Art. 610)
+
+L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
 traitement des plantes autres que ceux servant au traitement des bois abattus
 et autres que les cicatrisants, phéromones et substances répulsives contre le
-gibier est interdite. Elle peut toutefois, dans les cas fixés dans l'ordonnance sur
-les forêts, faire l'objet d'une autorisation exceptionnelle délivrée par le service
-de la faune, des forêts et de la nature. L'utilisation des rodenticides est
-soumise à une autorisation délivrée par le service cantonal de la protection de
-l'environnement.
+gibier est interdite. Elle peut toutefois, dans les cas fixés dans l'ordonnance
+sur les forêts, faire l'objet d'une autorisation exceptionnelle délivrée par le
+service de la faune, des forêts et de la nature. L'utilisation des rodenticides est
+soumise à une autorisation délivrée par le SENE.
+11)
 
 Collège d'experts
 
-Art. 7 Le collège des experts à l'examen en vue de l'obtention du permis
+Art. 7
+Le collège des experts à l'examen en vue de l'obtention du permis
 "forêt" est désigné au début de chaque période administrative par le
-département de l'Agriculture11).
+Département de la gestion du territoire.
 
 Cours
 
-Art. 812) D'entente avec le service de la protection de l'environnement, le
-service de la faune, des forêts et de la nature désigne un groupe de travail
-chargé des cours de préparation à l'examen.
+Art. 812) D'entente avec le SENE, le service de la faune, des forêts et de la
+nature désigne un groupe de travail chargé des cours de préparation à
+l'examen.
 
 Dispositions
 finales
 
 Art. 9 Il est perçu un émolument de 100 francs pour le cours, l'examen et le
 permis.
-Art. 10 1(Les départements des Travaux publics et de l'Agriculture)13) sont
-chargés de l'application du présent arrêté qui entre immédiatement en vigueur.
-2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 7)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 9)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010 N°
+8)
 10)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010 N°
+8)
 11)
-Actuellement le Département de la gestion du territoire
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 12)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-13)
-Actuellement le Département de la gestion du territoire
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010 N°
+8)
 8)
 
 2
+
+461.07
+13)
+
+1
+
+Art. 10
+Le Département de la gestion du territoire est chargé de
+l'application du présent arrêté qui entre immédiatement en vigueur.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+13)
+
+Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+
+3
