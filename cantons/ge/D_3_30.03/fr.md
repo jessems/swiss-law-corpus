@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/170110/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/170113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 1 er mars 2004
 (Entrée en vigueur : 4 mars 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 8A de la loi sur les droits d'enregistrement, du 9 octobre 1969 (ci‑après : la loi),
 arrête :
 
@@ -35,18 +35,19 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2009
-5 Pour l’adaptation en 2009, le niveau de l’indice s’élève à 116,0 points. (5)
-6 Les montants indexés s’élèvent à :
-a) valeur maximale des opérations : 1 154 229 F;
-b) réduction du droit de vente : 17 313 F. (5)
+Adaptation au 1er mars 2010
+
+5 Pour l'adaptation en 2010, le niveau de l'indice s'élève à 114,6 points. (6)
+6 Les montants indexés s'élèvent à :
+a) valeur maximale des opérations : 1 140 299 F;
+b) réduction du droit de vente : 17 104 F. (6)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
 Valeur maximale des opérations
 
-1 Lorsque le logement n'est pas encore construit, la valeur de l'opération comprend le prix ou la valeur vénale du bien-fonds ainsi que le montant de toutes les prestations
-découlant de contrats d'entreprise et contrats analogues (art. 83 de la loi).
+1 Lorsque le logement n'est pas encore construit, la valeur de l'opération comprend le prix ou la valeur vénale du bien-fonds ainsi que le montant de toutes les prestations découlant de
+contrats d'entreprise et contrats analogues (art. 83 de la loi).
 Droits susceptibles de réduction
 
 2 Sont réduits les droits d'enregistrement des actes suivants :
@@ -118,12 +119,14 @@ Entrée en vigueur
 21.02.2007
 20.02.2008
 18.02.2009
+17.02.2010
 
 01.03.2005
 01.03.2006
 01.03.2007
 01.03.2008
 01.03.2009
+01.03.2010
 
 Modifications :
 1. n. : 1/5, 1/6
@@ -131,3 +134,4 @@ Modifications :
 3. n.t. : 1/5, 1/6
 4. n.t. : 1/5, 1/6
 5. n.t. : 1/5, 1/6
+6. n.t. : 1/5, 1/6
