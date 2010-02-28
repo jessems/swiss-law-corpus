@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales (Loi sur les EPF)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20080801-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les écoles polytechniques fédérales
 414.110
 
 (Loi sur les EPF)
-du 4 octobre 1991 (Etat le 1er août 2008)
+du 4 octobre 1991 (Etat le 1er mars 2010)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 27 et 27sexies de la constitution1,2
@@ -1068,25 +1068,14 @@ fédérale, à moins que la présente loi n’en dispose autrement.
 recourir contre les décisions rendues sur recours s’ils ont statué dans la même cause
 à titre de première instance. Les assemblées des écoles ont qualité pour recourir si la
 décision attaquée a trait à leur participation.
-3 La commission de recours des EPF statue sur les recours contre les décisions
+3 Les décisions rendues par les EPF et par les établissements de recherche peuvent
 
-rendues par les EPF et les établissements de recherche concernant:
-a.
-
-les rapports de travail de droit public;
-
-b.
-
-l’admission à la formation;
-
-c.
-
-les résultats d’examens et de promotions.
-
+faire l’objet d’un recours auprès de la Commission de recours interne des EPF. Sont
+exceptées les décisions relevant de la loi du 14 mars 1958 sur la responsabilité53.54
 4 Le grief de l’inopportunité ne peut être invoqué en cas de recours contre des déci-
 
 sions portant sur les résultats d’examens et de promotions.
-Art. 37a53
+Art. 37a55
 
 Commission de recours interne des EPF
 
@@ -1115,6 +1104,8 @@ a.
 51
 52
 53
+54
+55
 
 se fait passer pour un enseignant d’une EPF sans avoir été nommé à cette
 fonction;
@@ -1123,6 +1114,9 @@ Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 
 (RO 2003 4265 4277; FF 2002 3251).
 Nouvelle teneur selon le ch. 36 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+RS 170.32
+Nouvelle teneur selon le ch. II al. 2 de la LF du 25 sept. 2009, en vigueur depuis le
+1er mars 2010 (RO 2010 651 658; FF 2009 419).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
 
@@ -1138,16 +1132,16 @@ porte un titre conféré par une EPF sans l’avoir obtenu;
 
 c.
 
-se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.54
+se sert d’un titre laissant accroire qu’il lui a été conféré par une EPF.56
 
 2 La poursuite pénale est du ressort des cantons.
 
-Chapitre 855 Dispositions finales
+Chapitre 857 Dispositions finales
 Section 1
-Haute surveillance; dispositions d’exécution56
+Haute surveillance; dispositions d’exécution58
 Art. 39
 
-…57
+…59
 
 1 Le Conseil fédéral exerce la haute surveillance sur les EPF et sur les établissements
 
@@ -1165,34 +1159,34 @@ avant d’arrêter des dispositions concernant les rapports de service.
 
 Section 2
 
-Modification du droit en vigueur58
+Modification du droit en vigueur60
 
 Art. 40
 
-Abrogation et modification du droit en vigueur59
+Abrogation et modification du droit en vigueur61
 
 1 Sont abrogés:
 
-54
-55
 56
 57
 58
 59
 60
 61
+62
+63
 
 16
 
 1.
 
 la loi fédérale du 7 février 1854 sur la création d’une école polytechnique
-suisse60;
+suisse62;
 
 2.
 
 la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les
-prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants61;
+prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants63;
 
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
@@ -1215,24 +1209,24 @@ Loi sur les EPF
 
 3.
 
-les arrêtés fédéraux des 24 juin 197062, 20 juin 197563, 21 mars 198064 et
-26 juin 198565 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
+les arrêtés fédéraux des 24 juin 197064, 20 juin 197565, 21 mars 198066 et
+26 juin 198567 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
 
-2 Les lois mentionnées ci-après sont modifiées comme suit:66
+2 Les lois mentionnées ci-après sont modifiées comme suit:68
 
-1. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération67
+1. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération69
 Art. 1, al. 3
 Abrogé
 Art. 35, al. 2, 1re phrase
 …
-2. Loi fédérale du 7 octobre 1983 sur la recherche68
+2. Loi fédérale du 7 octobre 1983 sur la recherche70
 Art. 16, al. 1
 …
-3. Loi fédérale du 20 décembre 1968 sur la procédure administrative69
+3. Loi fédérale du 20 décembre 1968 sur la procédure administrative71
 Art. 71d, let. i
 …
 
-Section 370
+Section 372
 Dispositions transitoires de la modification du 21 mars 2003
 Art. 40a
 
@@ -1242,16 +1236,16 @@ Le Conseil des EPF est autorisé à mettre un terme au mandat des professeurs or
 aux nouveaux rapports de travail. Cette réglementation est soumise à l’approbation
 du Conseil fédéral.
 
-62
-63
 64
 65
 66
 67
-
 68
 69
+
 70
+71
+72
 
 [RO 1970 1085, 1975 1759, 1980 886]
 [RO 1975 1759]
@@ -1312,15 +1306,15 @@ statuer sur les recours visés à l’art. 37, al. 1.
 
 est compétente pour statuer sur les recours pendants devant le Conseil des EPF.
 
-Section 3a71
+Section 3a73
 Dispositions transitoires de la modification du 5 octobre 2007
 Art. 40e
 L’art. 17a s’applique à tous les mandats d’enseignement externes délivrés après
-l’entrée en vigueur de la modification du 5 octobre 200772 de la présente loi. Les
+l’entrée en vigueur de la modification du 5 octobre 200774 de la présente loi. Les
 mandats d’enseignement externes en cours à cette date doivent être adaptés au nouveau droit au plus tard au début du semestre suivant.
 
-71
-72
+73
+74
 
 18
 
@@ -1334,20 +1328,20 @@ Loi sur les EPF
 
 Section 4
 
-Référendum et entrée en vigueur73
+Référendum et entrée en vigueur75
 
 Art. 41
 
-…74
+…76
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199375
+Date de l’entrée en vigueur: 1er février 199377
 
-73
-74
 75
+76
+77
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4265 4277; FF 2002 3251).
