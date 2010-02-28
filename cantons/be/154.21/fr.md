@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124681/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/124709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5416,10 +5416,7 @@ Communication de données
 personnelles aux autorités de la
 commune d’origine (art. 49, al. 1
 OEC [RS 211.112.2] et art. 21, al.
-1 OCEC [RS 211.112.2] et art.
-21, al. 1 OCEC [Abrogée par O du
-3. 6. 2009 sur l'état civil (OCEC);
-RSB 212.121])
+1 OCEC [Abrogée par O du 3. 6.
 
 15
 
@@ -5428,6 +5425,9 @@ RSB 212.121])
 200 à 400
 
 100 à 1000
+
+2009 sur l'état civil (OCEC); RSB
+212.121])
 
 a
 
@@ -5787,6 +5787,9 @@ partielle)
 Tracteurs, chariots à moteur,
 monoaxes (expertise complète,
 expertise partielle)
+
+1.8.4
+
 a
 
 véhicules agricoles
@@ -5795,17 +5798,14 @@ b
 
 véhicules industriels
 
-80.– à 400.–
-
-60.– à 300.–
-120.– à 600.–
-
-1.8.4
-
 Machines de travail légères
 (expertise complète, expertise
 partielle)
 
+80.– à 400.–
+
+60.– à 300.–
+120.– à 600.–
 120.– à 600.–
 
 1.8.5
@@ -5813,8 +5813,6 @@ partielle)
 Machines de travail lourdes
 (expertise complète, expertise
 partielle)
-
-120.– à 600.–
 
 1.8.6
 
@@ -5883,6 +5881,8 @@ b
 avec préavis, (expertise
 complète)
 
+120.– à 600.–
+
 30.– à 150.–
 tarif selon l'émolument applicable
 à l'expertise concernée
@@ -5914,16 +5914,16 @@ a
 exigeant une activité
 administrative minime
 
-60.– à 300.–
-
-30.– à 150.– [Teneur du 17. 5.
-2006]
-
 b
 
 exigeant une activité
 administrative plus
 importante
+
+60.– à 300.–
+
+30.– à 150.– [Teneur du 17. 5.
+2006]
 
 120.– à 600.–
 
@@ -6032,14 +6032,6 @@ Surveillance
 Entreprise autorisée à
 réceptionner des véhicules neufs
 
-20.– à 100.–
-
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
-
 2.1.1
 
 Cours d'instruction (par
@@ -6052,6 +6044,14 @@ jour/personne)
 Autorisation (entreprise)
 
 120.– à 300.–
+
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
+tarif selon l'émolument applicable
+au contrôle concerné
 
 2.1.3
 
@@ -6196,8 +6196,6 @@ détentrices de permis de
 conduire ou les moniteurs et
 monitrices de conduite
 
-30.– à 150.–
-
 3.2
 
 Permis de détenteurs et
@@ -6245,8 +6243,6 @@ Echange d'un permis valable
 
 20.– à 60.–
 
-20.– à 100.–
-
 3.2.6
 
 Etablissement, modification ou
@@ -6259,6 +6255,10 @@ véhicule de remplacement
 (les autorisations pour une durée
 allant jusqu'à 24 heures sont
 établies gratuitement)
+
+30.– à 150.–
+
+20.– à 100.–
 
 3.2.7
 
@@ -7177,10 +7177,12 @@ et enquêtes préliminaires (dans
 la mesure imputable), mesures
 spécifiques (acoustique du bruit)
 
-1.3
+1.3 [Teneur du 23. 12. 2009]
 
 Transfert de personnes en
-établissement
+établissement et transport de
+personnes pour les
+établissements
 
 selon le temps requis
 
@@ -7291,9 +7293,22 @@ par pièce et par jour
 
 20
 
+2.2.6 [Introduit le 23. 12. 2009]
+
+Coûts d'entrepôt du matériel
+
+25 par m2 ou 35 par m3 (par
+mois)
+
+2.2.7 [Introduit le 23. 12. 2009]
+
+Coûts de destruction du matériel frais effectifs
+
 2.3
 
 Appareils
+
+selon le temps requis
 
 2.3.1
 
@@ -7311,8 +7326,6 @@ Bateau-grue «Mars-Uto»
 Par intervention, avec ou sans
 croisillon et câbles
 
-selon le temps requis
-
 50
 
 2.3.2.2
@@ -7329,12 +7342,10 @@ cale sèche, par jour
 
 20
 
-2.3.3
+2.3.3 [Teneur du 23. 12. 2009]
 
-Système d’immobilisation (p.ex.
-sabot), par jour
-
-50
+Systèmes d’immobilisation (p.ex. 200
+sabot)
 
 3.
 
@@ -7569,6 +7580,8 @@ téléphone ou par un autre moyen
 (sans utilisation du système
 Alarmlink)
 
+600
+
 4.3.3
 
 pour les installations d’alarme où 500
@@ -7582,8 +7595,6 @@ une centrale d’alarme privée)
 5.
 
 Autres émoluments
-
-600
 
 5.1
 
@@ -7676,6 +7687,7 @@ Les émoluments suivants sont exprimés en points. Leur équivalent en francs es
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
 Points
+
 1.
 
 Administration des finances
@@ -7699,6 +7711,8 @@ selon le temps requis
 Publications de la section
 Péréquation financière en
 matière de statistiques
+
+10 à 40
 
 2.
 
@@ -7730,8 +7744,6 @@ an
 b
 
 2000 francs et plus
-
-10 à 40
 
 gratuit
 
@@ -7949,6 +7961,8 @@ Formations gymnasiales
 
 Examen de maturité
 
+200
+
 3.2.2 [Introduit le 7. 5. 2008]
 
 Inscription dans des formations
@@ -7960,10 +7974,6 @@ axées sur les besoins des adultes
 
 Examens d'admission à
 l'Université, par branche
-
-200
-
-de 50 à 150
 
 3.4
 
@@ -8028,13 +8038,15 @@ Examen final
 
 Office de l'enseignement
 supérieur
+
+de 50 à 150
+
 Les émoluments indiqués aux
 chiffres 4.1 et 4.2 comprennent
 les frais d'établissement des
 diplômes et des brevets ainsi que
 des certificats d'équivalence ou
 de reconnaissance.
-
 4.1
 
 Brevet d'enseignant
@@ -8078,6 +8090,8 @@ l'éducation et examens pratiques
 pour le brevet d'enseignement
 secondaire
 
+100
+
 4.1.6
 
 Examens en sciences de
@@ -8103,8 +8117,6 @@ Examen propédeutique
 Leçon probatoire
 
 75
-
-100
 
 4.2
 
@@ -8240,7 +8252,6 @@ Les émoluments suivants sont exprimés en points. Leur équivalent en francs es
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
 La détermination précise du nombre de points à l'intérieur des fourchettes indiquées incombe aux offices,
-
 qui se référeront à des critères objectifs. Les émoluments qui, constituant des cas isolés, ne figurent pas
 dans la liste ci-dessous, seront calculés en fonction des frais effectifs.
 Les émoluments des offices non mentionnés de la Direction des travaux publics, des transports et de
@@ -8322,7 +8333,6 @@ tiers dans les limites des
 distances minimales légales d’une
 installation existante ou en voie
 de réalisation
-
 Les frais découlant de l’activité
 exercée par l’Inspection fédérale
 des pipelines ou d’autres services
@@ -8396,6 +8406,16 @@ conduites
 
 niveaux de tolérance 1 et 2
 
+8
+2
+0,5
+
+12
+3
+0,75
+
+16
+
 –
 
 niveau de tolérance 3
@@ -8409,15 +8429,6 @@ d
 Couche d'informations
 altimétrie
 
-8
-2
-0,5
-
-12
-3
-0,75
-
-16
 4
 1
 
@@ -8498,6 +8509,15 @@ niveaux de tolérance 3
 
 niveaux de tolérance 4 et 5
 
+1,2
+0,4
+0,1
+
+1,8
+0,6
+
+0,15
+
 c
 
 Couche d'informations
@@ -8513,18 +8533,6 @@ niveaux de tolérance 1 et 2
 
 niveau de tolérance 3
 
-1,2
-0,4
-0,1
-
-1,8
-0,6
-0,15
-
-2,4
-
-0,8
-
 –
 
 niveaux de tolérance 4 et 5
@@ -8537,6 +8545,8 @@ altimétrie
 selon tarif de l'Office fédéral de
 topographie (swisstopo)
 2.1.4
+
+2.1.5
 
 N'ont à payer que les frais de
 traitement exigés par le service
@@ -8576,8 +8586,6 @@ permis de construire (plan
 de situation) ou à des fins
 scientifiques.
 
-2.1.5
-
 Les émoluments sous chiffre
 2.1.1 peuvent être équitablement
 réduits dans la mesure où l’utilité
@@ -8587,6 +8595,10 @@ ou si celui-ci ou celle-ci a
 notablement contribué à
 l'établissement de la mensuration
 officielle.
+
+2,4
+0,8
+0,2
 
 2.1.6
 
@@ -8603,11 +8615,9 @@ la bénéficiaire.
 
 Utilisation commerciale des
 données de la mensuration:
-
-0,2
-
 Les tarifs sont régis par les
 prescriptions de la Confédération.
+
 2.3
 
 Données géographiques sous
@@ -8667,6 +8677,8 @@ a
 
 Banques
 
+200 à 1000
+
 La base de calcul de l'émolument
 est le volume hypothécaire dans
 le canton de Berne, autrement dit
@@ -8680,9 +8692,6 @@ fermes contre couverture
 hypothécaire. Est déterminant le
 volume hypothécaire au 31
 décembre de l'année précédente.
-
-200 à 1000
-
 Volume hypothécaire jusqu'à un
 milliard de francs
 
@@ -8750,17 +8759,16 @@ e
 
 Notaires
 
+12* √ Ρ
+
+2000
+
 Si plusieurs notaires d'une étude
 avec comptabilité commune ont
 accès à GRUDIS, l'émolument se
 calcule pour chaque notaire selon
 la formule suivante:
 2000: (√ N)
-
-12* √ Ρ
-
-2000
-
 Nest le nombre de notaires de
 l'étude commune avec accès à
 GRUDIS. Sont déterminantes les
@@ -8830,6 +8838,8 @@ Frais de préparation par heure
 
 2.11
 
+3.
+
 90
 
 Marchés publics
@@ -8861,14 +8871,11 @@ b
 
 frais de traitement
 
-Divers
-
 500 à 2500
 jusqu'à 4 pour mille de la somme
 du décompte
 
-3.
-
+Divers
 a
 
 port et emballage
@@ -8931,15 +8938,15 @@ du traitement et de
 l’admission d’oppositions
 nombreuses et complexes
 
-b
-
-traitement d’oppositions
-téméraires
-
 100 à 500
 
 gratuit
 400 à 4000
+
+b
+
+traitement d’oppositions
+téméraires
 
 200 à 2000
 
@@ -8980,12 +8987,12 @@ traitement d’oppositions
 non liquidées, exigeant
 beaucoup de travail
 
-selon le temps requis
-
 b
 
 traitement de demandes de
 dérogation, par demande
+
+selon le temps requis
 
 50
 
@@ -9038,6 +9045,10 @@ c
 avec utilisation du treuil et
 des stabilisateurs
 
+Les utilisations de longue durée
+peuvent être facturées sur une
+base forfaitaire.
+
 120
 
 100 à 2000
@@ -9045,11 +9056,8 @@ gratuit
 
 250
 310
-340
 
-Les utilisations de longue durée
-peuvent être facturées sur une
-base forfaitaire.
+340
 
 3.4.2
 
@@ -9079,12 +9087,12 @@ base forfaitaire.
 Utilisation d’autres véhicules
 nautiques, par heure
 d’exploitation
-Les utilisations de longue durée
-peuvent être facturées sur une
-base forfaitaire.
 
 30 à 150
 
+Les utilisations de longue durée
+peuvent être facturées sur une
+base forfaitaire.
 3.4.4
 
 Utilisation de machines et
@@ -9165,6 +9173,10 @@ occasionnellement, dans le cadre
 des dispositions légales.
 3.8
 
+3.9
+
+3.10
+
 Conseils et contrôles STEP: sont
 gratuits les contrôles périodiques
 des installations de plus de 100
@@ -9184,14 +9196,6 @@ Autres STEP
 c
 
 Contrôles supplémentaires
-
-200 à 500
-200 à 800
-300 à 800
-
-3.9
-
-3.10
 
 d
 
@@ -9228,6 +9232,8 @@ e
 Autorisations de postes de
 collecte communaux
 
+200 à 800
+300 à 800
 100 à 800
 
 200 à 3000
@@ -9248,7 +9254,10 @@ plus.
 
 3.11
 
+200 à 500
+
 Installations de citernes
+
 a
 
 Autorisations de citerne: la
@@ -9275,12 +9284,6 @@ l’exécution par substitution
 c
 
 Exécution par substitution
-
-113 à 2700
-
-250
-
-300
 
 d
 
@@ -9322,6 +9325,11 @@ b
 Tarif horaire ou journalier
 (sans le personnel)
 
+113 à 2700
+
+250
+
+300
 100
 
 0,2 à 0,5
@@ -9333,6 +9341,9 @@ Véhicules routiers:
 d’intervention/hydrocarbures
 produits chimiques, par
 heure
+
+300 à 1000
+
 – Petit véhicule
 d’intervention/hydrocarbures
 produits chimiques, par
@@ -9360,8 +9371,6 @@ lac, par heure
 
 Séparateurs mobiles
 d’huiles minérales, par jour
-
-300 à 1000
 
 150 à 500
 
@@ -9400,6 +9409,9 @@ détenteurs de véhicules.
 3.12.3
 
 Intervention d’engins
+
+3.12.4
+
 a
 
 Barrage flottant, avec
@@ -9410,8 +9422,6 @@ b
 
 Brûleur Tarei, par heure
 
-3.12.4
-
 Remplacement/nettoyage de
 matériel: les produits et
 l’utilisation des installations de
@@ -9420,6 +9430,12 @@ tarifs d’usage local. Les
 indemnités du personnel de
 nettoyage sont régies par le
 chiffre 3.12.5.
+
+2à6
+
+5 à 10
+
+50 à 120
 
 3.12..5
 
@@ -9453,16 +9469,6 @@ des eaux et des déchets; il se
 calcule conformément aux
 principes énoncés dans la
 présente ordonnance.
-
-2à6
-
-5 à 10
-
-50 à 120
-
-30 à 120
-
-25
 
 3.13
 
@@ -9500,6 +9506,10 @@ supplémentaires des
 résultats quantitatifs sont
 fixés selon les frais
 occasionnés.
+
+30 à 120
+
+25
 
 d
 
@@ -9599,9 +9609,10 @@ contributions d'une
 commune au coût des eaux
 d'une autre commune au
 sens de l'article 37 LAE
-[RSB 751.11]
 
 300 à 2000
+
+[RSB 751.11]
 
 120
 –
@@ -9651,16 +9662,13 @@ h
 
 ... [Abrogée le 29. 10. 2008]
 
+10–40
+
 iTeneur Utilisation d’une partie
 du 29. de la surface de la
 10.
 route, points par mètre
 2008 carré
-
-10–40
-
-5–30
-
 k
 
 Emolument de prélèvement
@@ -9692,6 +9700,8 @@ base
 –
 
 Emolument de traitement
+
+5–30
 
 5 à 15
 
@@ -9736,16 +9746,17 @@ expressément la perception d'une
 indemnité pour l'établissement
 d'une conduite
 
-30 à 1000
-
 7.2 [Introduit le 20. 10. 2004]
 
 Décisions concernant l'utilisation
 de voies d'eau publiques
 
+Annexe IX
+
+30 à 1000
+
 200 à 2000
 
-Annexe IX
 Emoluments des préfectures [Teneur du 19. 10. 2005]
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
@@ -9834,8 +9845,6 @@ personnes dans le besoin au
 sens de la législation sur les
 uvres sociales.
 
-100
-
 3.4
 
 Examen d'un compte ou d'un
@@ -9844,15 +9853,16 @@ pupille capable d'exercer une
 activité lucrative, apurement et
 transcription
 
+100
+
+20
+
 3.4.1
 
 Chaque pupille verse en outre un
 supplément calculé en fonction
 de sa fortune nette selon le
 barème suivant:
-
-20
-
 de plus de 10 000 francs à 20
 000 francs
 
@@ -9891,6 +9901,9 @@ de plus de 800 000 francs à 900 490
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
+
+540
+
 Le ou la pupille verse en outre
 l'équivalent de 150 points par
 tranche supplémentaire d'un
@@ -9918,14 +9931,14 @@ curatelle et de conseil légal.
 
 Successions
 
-540
-
 4.1
 
 Opérations ayant trait à la
 répudiation d'une succession
 (art. 570, 574, 575 et 588 CCS
 [RS 210]), par personne
+
+30
 
 4.2
 
@@ -9977,8 +9990,6 @@ pour une fortune brute
 de plus de 25 000 francs à 200
 000 francs
 
-30
-
 50
 
 100
@@ -10020,6 +10031,9 @@ de plus de 25 000 francs à 200
 
 de plus de 200 000 francs à 500 75
 000 francs
+
+4.10
+
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -10034,13 +10048,12 @@ de plus de 2 000 000 francs
 
 250
 
-4.10
-
 Décision ordonnant un inventaire
 officiel, réception et contrôle des
 écrits, transmission des dossiers
 au ou à la notaire pour une
 fortune brute
+
 jusqu'à 75 000 francs
 
 100
@@ -10619,3 +10632,5 @@ ROB 09–125 (II.); O sur le contrôle des viandes (OCoV); en vigueur dès le 1.
 21.10.2009 O
 ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI); en
 vigueur dès le 1. 1. 2010
+23.12.2009 O
+ROB 10–10; en vigueur dès le 1. 3. 2010

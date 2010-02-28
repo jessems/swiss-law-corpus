@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124681/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/124709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -6952,10 +6952,12 @@ Spezialmessungen
 
 nach Zeitaufwand
 
-1.3
+1.3 [Fassung vom 23. 12. 2009]
 
 Zuführungen von Personen in
-jegliche Institutionen
+jegliche Institutionen und
+Personentransporte für
+Institutionen
 
 nach Zeitaufwand
 
@@ -7069,6 +7071,14 @@ und Tag
 
 20
 
+2.2.6 [Eingefügt am 23. 12. 2009] Lagerungskosten Material
+
+monatlich 25/m2 oder 35/m3
+
+2.2.7 [Eingefügt am 23. 12. 2009] Vernichtungskosten Material
+
+nach Aufwand
+
 2.3
 
 Gerätschaften
@@ -7107,11 +7117,7 @@ Kranplatz pro Tag
 
 20
 
-2.3.3
-
-Radblockiersysteme (z.B. Sheriff) 50
-pro Tag
-
+2.3.3 [Fassung vom 23. 12. 2009] Radblockiersysteme (z.B. Sheriff) 200
 3.
 
 Fahrzeuge und Boote
@@ -7457,7 +7463,6 @@ Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag bere
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
-
 1.
 
 Finanzverwaltung
@@ -8484,6 +8489,14 @@ Anzahl der Gemeindemitglieder (P)
 nach dem Ergebnis der letzten
 Volkszählung
 Die Gebühr beträgt höchstens
+Der Zugriff für Gemeindeverbände ist
+gebührenfrei, sofern alle
+Mitgliedsgemeinden einen
+gebührenpflichtigen Zugang auf
+GRUDIS haben. Ist dies nicht der
+Fall, so hat der Gemeindeverband die
+Gebühren dieser Gemeinden zu
+übernehmen.
 d
 
 Nachführungsgeometerinnen
@@ -8505,8 +8518,6 @@ massgebend.
 e
 
 Notarinnen oder Notare
-
-2 000
 
 Haben mehrere Notarinnen bzw.
 Notare eines Büros mit gemeinsamer
@@ -8534,16 +8545,15 @@ versorgten Personen (P). Die Gebühr
 berechnet sich nach folgender
 Formel:
 36* √ P
+
+2 000
+
 Für die Anzahl der versorgten
 Personen sind die Verhältnisse am
 31. Dezember des Vorjahres
 massgebend.
 Die Gebühr beträgt mindestens
 Die Gebühr beträgt höchstens
-
-5 000
-25 000
-
 g
 
 Bernische Pensionskasse und
@@ -8560,6 +8570,8 @@ i
 Organisationseinheiten der
 Bundesverwaltung [Eingefügt
 
+5 000
+25 000
 5 000
 
 gebührenfrei
@@ -8767,6 +8779,11 @@ Schwemmholzentsorgung
 Benützung des Transportschiffes pro
 Stunde
 (ohne Bedienungspersonal):
+
+120
+100 bis 2 000
+gebührenfrei
+
 a
 
 ohne Benützung Ladekran
@@ -8780,17 +8797,12 @@ c
 mit Benützung Ladekran und
 Abstützrohren.
 
-Langzeiteinsätze können pauschal
-verrechnet werden.
-
-120
-100 bis 2 000
-gebührenfrei
-
 250
 310
 340
 
+Langzeiteinsätze können pauschal
+verrechnet werden.
 Je nach Einsatzart kann zusätzlich
 eine Bereitstellungspauschale
 erhoben werden
@@ -8878,6 +8890,9 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
+100 bis 4 000
+gebührenfrei
+
 Für Leistungen, die im Rahmen der
 gesetzlichen Bestimmungen dauernd
 oder gelegentlich durch Private
@@ -8885,10 +8900,6 @@ erbracht werden, können von den
 nachstehenden Gebühren
 abweichende Tarife festgelegt
 werden.
-
-100 bis 4 000
-gebührenfrei
-
 3.8
 
 3.9
@@ -8948,9 +8959,16 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
+Die Gebühr beträgt mindestens 500,
+maximal 20 000 Taxpunkte
+
+3.11
+
+Tankanlagen
 
 200 bis 500
 200 bis 800
+
 300 bis 800
 100 bis 800
 
@@ -8966,11 +8984,6 @@ Materialentnahmen (pro 100 m3)
 
 1 bis 5
 
-Die Gebühr beträgt mindestens 500,
-maximal 20 000 Taxpunkte
-3.11
-
-Tankanlagen
 a
 
 Tankbewilligungen: der tiefere
@@ -8989,10 +9002,6 @@ b
 
 Anordnung der
 Ersatzvornahme
-
-113 bis 2 700
-
-250
 
 c
 
@@ -9033,6 +9042,10 @@ b
 Tarif pro Stunde oder Tag
 (ohne Personal)
 
+113 bis 2 700
+
+250
+
 300
 100
 
@@ -9060,6 +9073,13 @@ pro Stunde
 Tankkontrollfahrzeuge, pro
 Stunde
 
+300 bis 1 000
+
+150 bis 500
+
+150 bis 500
+50 bis 100
+
 –
 
 Saug- und
@@ -9074,20 +9094,6 @@ Stunde
 –
 
 Mobile Ölabscheider, pro Tag
-Wasserfahrzeuge
-Müssen bei Schadenfällen
-Wasserfahrzeuge des Amtes
-für Wasser und Abfall
-eingesetzt werden, kommen
-die Tarife gemäss Ziff. 3.4 zur
-Anwendung.
-
-300 bis 1 000
-
-150 bis 500
-
-150 bis 500
-50 bis 100
 
 100 bis 300
 
@@ -9095,6 +9101,13 @@ Anwendung.
 
 100 bis 200
 
+Wasserfahrzeuge
+Müssen bei Schadenfällen
+Wasserfahrzeuge des Amtes
+für Wasser und Abfall
+eingesetzt werden, kommen
+die Tarife gemäss Ziff. 3.4 zur
+Anwendung.
 c
 
 zusätzlich pro km
@@ -9136,6 +9149,9 @@ Ziffer 3.12.5.
 3.12..5
 
 Personalaufwand
+
+3.12.6
+
 a
 
 Öl- und
@@ -9146,12 +9162,20 @@ b
 
 pro Hauptmahlzeit
 
-3.12.6
-
 Brandfälle: Bei Brandfällen gilt dieser
 Tarif nur, soweit die Gesetzgebung
 über das Feuerwehrwesen keine
 Anwendung findet.
+
+2 bis 6
+
+5 bis 10
+
+50 bis 120
+
+30 bis 120
+
+25
 
 3.12.7
 
@@ -9176,16 +9200,6 @@ Gebührentarif für die amtlichen
 Laboratorien der
 Lebensmittelkontrolle der
 Schweiz.
-
-2 bis 6
-
-5 bis 10
-
-50 bis 120
-
-30 bis 120
-
-25
 
 b
 
@@ -9390,6 +9404,7 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
+
 120
 –
 
@@ -9447,6 +9462,7 @@ Gewässern
 
 Anhang IX
 Gebührentarif für die Regierungsstatthalterämter
+
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -9756,6 +9772,7 @@ bis Fr. 75 000.–
 
 von über Fr. 75 000.– bis Fr. 200 150
 000.–
+
 von über Fr. 200 000.– bis Fr.
 500 000.–
 
@@ -9871,13 +9888,12 @@ Dienstleistungsautomaten)
 
 ... [Aufgehoben am 12. 5. 1999]
 
+20 bis 400
+
 8.3
 
 Spielsalons und Jetonsapparat in
 Gastgewerbebetrieben [Eingefügt
-
-20 bis 400
-
 am 20. 12. 1995]
 
 8.3.1
@@ -9905,6 +9921,9 @@ Jährliche Gebühr für jeden
 bewilligungspflichtigen,
 aufgestellten Spielapparat,
 inklusive Jetonsapparate
+
+100–300
+
 [Eingefügt am 20. 12. 1995]
 
 8.4
@@ -9939,8 +9958,6 @@ gemischten Gemeinden
 Zwecken) bei einem reinen
 Vermögen [Fassung vom 5. 7.
 2000]
-
-100–300
 
 bis Fr. 50'000.–
 
@@ -10049,7 +10066,6 @@ BAG 95–48 (Art. 15), in Kraft am 1. 10. 1995
 über die Fischerei, BAG 95–63 (Art. 16), in Kraft am 1. 1. 1996
 18.10.1995 V
 BAG 95–86, in Kraft am 1. 1. 1996
-
 II.
 Diese Änderung tritt am 1. Januar 1996 in Kraft. Die neuen Gebührensätze (Ziffer 2.4) gelten für alle
 Teilungspläne ab Steuerjahr 1995, die zu diesem Zeitpunkt nicht bereits eröffnet worden sind.
@@ -10068,6 +10084,7 @@ BAG 96–35, in Kraft am 1. 7. 1996
 29.5.1996 V
 BAG 96–41, in Kraft am 1. 8. 1996
 26.6.1996 V
+
 über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 96–49 (Art. 27), in Kraft am 1. 8. 1996
 9.10.1996 V
 über die Aufnahmeprüfungen der Universität Bern, BAG 96–85 (II.), in Kraft am 1. 1. 1997
@@ -10102,7 +10119,6 @@ BAG 98–45, in Kraft am 1. 10. 1998
 Übergangsbestimmungen:
 Die jährliche Gebühr nach Ziffer 2.1 Buchstabe cAnhang VIII der Verordnung vom 22. Februar 1995 über
 die Gebühren der Kantonsverwaltung gilt auch für Verträge betreffend den Datenbezug im Abonnement,
-
 die vor dem Inkrafttreten dieser Änderung abgeschlossen worden sind.
 14.10.1998 V
 Kantonale Rohrleitungsverordnung, BAG 98–74 (Art. 15), in Kraft am 28. 12. 1998
@@ -10120,6 +10136,7 @@ BAG 99–1, in Kraft am 1. 2. 1999
 BAG 99–51, in Kraft am 1. 8. 1999
 19.5.1999 V
 BAG 99–53, in Kraft am 1. 8. 1999
+
 20.10.1999 V
 BAG 99–90, in Kraft am 1. 1. 2000
 27.10.1999 V
@@ -10153,7 +10170,6 @@ II.
 des Wintersemesters 2001/2002 die bis zum 31. Dezember 2001 gültige Regelung.
 2. Die Fachschulen 1 und 2 des mlz sind für Teilnehmende des Wintersemesters 2001/2002
 gebührenfrei.
-
 Inkrafttreten
 Diese Änderung tritt mit Ausnahme der Ziffern 1.1.1, 1.1.5 und 1.2.2 des Anhanges II B am 1. Januar 2002
 in Kraft. Die Ziffern 1.1.5 und 1.2.2 des Anhanges II B treten rückwirkend auf den 1. August 2001 in Kraft.
@@ -10172,6 +10188,7 @@ zur eidgenössischen Ausweisweisverordnung, BAG 02–78 (Art. 7), in Kraft am 1.
 BAG 02–86, in Kraft am 1. 1. 2003
 27.11.2002 V
 BAG 03–4, in Kraft am 1. 1. 2003
+
 27.11.2002 V
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
 2003
@@ -10206,7 +10223,6 @@ BAG 04–24, in Kraft am 1. 7. 2004
 23.6.2004 V
 über die Aufnahmen und Promotionen an den kantonalen Fachmittelschulen mit Fachmaturität, BAG 04–
 54 (Art. 27), in Kraft am 1. 8. 2004
-
 16.6.2004 V
 BAG 04–53, in Kraft am 1. 10. 2004
 20.10.2004 V
@@ -10224,6 +10240,7 @@ BAG 05–25, in Kraft am 1. 6. 2005
 27.4.2005 V
 Organisationsverordnung FIN, BAG 05–35 (II.), in Kraft am 1. 7. 2005
 5.4.2005 V
+
 über die kantonalen Fachmittelschulen mit Fachmaturität, BAG 05–32 (Art. 63), in Kraft am 1. 8. 2005
 25.5.2005 V
 Rebbauverordnung, BAG 05–57 (II.), in Kraft am 1. 9. 2005
@@ -10258,7 +10275,6 @@ BAG 06–114, in Kraft am 1. 11. 2006
 22.11.2006 V
 BAG 07–13, in Kraft am 1. 2. 2007
 23.5.2007 EV
-
 zur eidgenössischen Tierschutzgesetzgebung, BAG 07–68 (II.), in Kraft am 1. 8. 2007
 20.6.2007 V
 über das Grundstückdateninformationssystem, BAG 07–75 (II.), in Kraft am 1. 9. 2007
@@ -10278,6 +10294,7 @@ Mittelschulverordnung, BAG 08–57 (II.), in Kraft am 1. 8. 2008
 2.7.2008 V
 über die Organisation und die Aufgaben der Staatskanzlei, BAG 08–73 (II.), in Kraft am 1. 8. 2008
 20.8.2008 V
+
 BAG 08–94, in Kraft am 1. 11. 2008
 17.9.2008 V
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
@@ -10311,7 +10328,8 @@ BAG 09–91, in Kraft am 1. 11. 2009
 BAG 09–119, in Kraft am 1. 1. 2010
 21.10.2009 V
 Fleischkontrollverordnung, BAG 09–125 (II.), in Kraft am 1. 1. 2010
-
 21.10.2009 V
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1.
 1. 2010
+23.12.2009 V
+BAG 10–10, in Kraft am 1. 3. 2010
