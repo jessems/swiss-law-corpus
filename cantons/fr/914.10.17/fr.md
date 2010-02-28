@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.17"
 title: "Verordnung über die Entschädigungen der Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/18855/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/18857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4393"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Contenu de l’indemnité
 Les indemnités couvrent la rémunération de l’activité vétérinaire
 proprement dite (exercice de l’art vétérinaire) ainsi que tous les frais y
 relatifs, à savoir notamment les coûts :
-a) de déplacement et de transport ;
+a) de préparation, de déplacement et de transport ;
 b) d’identification des animaux ;
 1
 

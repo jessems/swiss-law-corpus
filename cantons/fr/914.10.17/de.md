@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.17"
 title: "Verordnung über die Entschädigungen der Tierärzte für die Bekämpfung von Tierseuchen und die amtlichen Verrichtungen für die Sanima"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/18855/de"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/18857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4393"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ Inhalt der Entschädigung
 Die Entschädigung deckt die eigentlichen tierärztlichen Verrichtungen
 sowie alle damit zusammenhängenden Kosten ab, namentlich die Kosten
 für:
-a) den Weg und den Transport;
+a) die Vorbereitung, den Weg und den Transport;
 b) die Kennzeichnung der Tiere;
 c) das Material für Probeentnahmen;
 1
