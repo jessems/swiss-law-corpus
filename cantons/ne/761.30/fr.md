@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.30"
 title: "Arrêté d'exécution de l'ordonnance fédérale relative au transport des marchandises dangereuses par route"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57159/fr"
+version: "2010-03-01"
+source: "https://www.lexfind.ch/tolv/57160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10822"
 format: "pdf"
 ---
@@ -19,11 +19,13 @@ de l'ordonnance fédérale relative au transport
 des marchandises dangereuses par route
 
 Etat au
-24 mai 2006
+er
+1 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance du Conseil fédéral relative au transport des marchandises
-dangereuses par route, du 17 avril 19851), appelée ci-après: "l'ordonnance";
+1)
+dangereuses par route, du 17 avril 1985 , appelée ci-après: "l'ordonnance";
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
@@ -46,7 +48,7 @@ Art. 34) En particulier, le service des automobiles et de la navigation est
 chargé:
 a) d'organiser le contrôle des véhicules et des citernes (art. 34, al. 3 et 4);
 b) de prévoir la formation et l'instruction des conducteurs (art. 16).
-Art. 45) 1Le service des ponts et chaussées, le service de la protection de
+Art. 45) 1Le service des ponts et chaussées, le service de l'énergie et de
 l'environnement et le service de la consommation sont tenus de prêter leur
 concours lorsque les organes de police ou le service cantonal des automobiles
 le requiert et, si besoin est, de se rendre sur place.
@@ -60,7 +62,7 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -69,8 +71,11 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 Il en est de même des centres de secours intercommunaux dont le chef ou le
 personnel peuvent être mobilisés dans le cadre de l'article 18 de la loi sur la
-police du feu, du 28 mai 19626).
-Art. 57) Toute décision prise par le service des automobiles et de la
+6)
+police du feu, du 28 mai 1962 .
+7)
+
+Art. 5 Toute décision prise par le service des automobiles et de la
 navigation en vertu de l'ordonnance peut faire l'objet d'un recours au
 Département de la gestion du territoire, puis au Tribunal administratif
 conformément à la loi sur la procédure et la juridiction administratives.
