@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/808"
 title: "Verordnung des EDI vom 23. November 2005 über gentechnisch veränderte Lebensmittel (VGVL)"
 short: "VGVL"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20080401-de-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/808/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-808-20100301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.022.51
 
 (VGVL)
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 1. März 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 22 Absatz 4, 23 Absatz 2, 24 Absatz 5, 25 Absatz 2,
@@ -34,9 +34,9 @@ a.
 
 das Bewilligungsverfahren für GVO-Erzeugnisse;
 
-abis.2 die
+abis.2
 
-Voraussetzungen, unter denen nicht bewilligte pflanzliche GVOErzeugnisse toleriert werden;
+die Voraussetzungen, unter denen nicht bewilligte pflanzliche GVOErzeugnisse toleriert werden;
 
 b.
 
@@ -142,30 +142,35 @@ eine Neubeurteilung erfordern.
 5 Die Bewilligung wird widerrufen, wenn die Voraussetzungen, unter denen sie
 
 erteilt wurde, nicht mehr gegeben sind, insbesondere, wenn:
-a.
 
 3
 4
 5
+
 6
 7
 
 2
 
-die Inhaberin der Bewilligung in grober Weise gegen die mit der Bewilligung verbundenen Auflagen verstösst;
-
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
-SR 814.911
+[1999 2748, 2001 522 Anhang Ziff. 4 1191 Art 51 Ziff. 2 3294 Ziff. II 9, 2003 4793
+Ziff. I 2, 2004 4801 Art. 14, 2005 973 Ziff. II 2603 Art. 8 Ziff. 1 2695 Ziff. II 14 3035
+Art. 69 Ziff. 2, 2006 4705 Ziff. II 81. AS 2008 4377 Art. 60]. Siehe heute: die V vom
+10. Sept. 2008 (SR 814.911).
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4987).
 
 Gentechnisch veränderte Lebensmittel
 
-b.
-
 817.022.51
+
+a.
+
+die Inhaberin der Bewilligung in grober Weise gegen die mit der Bewilligung verbundenen Auflagen verstösst;
+
+b.
 
 der begründete Verdacht besteht, dass das bewilligte GVO-Erzeugnis die
 Gesundheit oder die Umwelt gefährden kann.
@@ -209,6 +214,8 @@ werden kann.
 3 Das BAG unterbreitet den Bericht seiner Beurteilung zur Stellungnahme innerhalb
 von 30 Tagen:
 
+8
+
 a.
 
 dem BAFU;
@@ -220,12 +227,6 @@ dem BVET;
 c.
 
 dem BLW.
-
-4 Es kann das Inverkehrbringen von Erzeugnissen nach Absatz 1 einschränken oder
-
-mit Auflagen versehen.
-8
-
 Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
 
 3
@@ -234,6 +235,9 @@ Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1057).
 
 Lebensmittel und Gebrauchsgegenstände
 
+4 Es kann das Inverkehrbringen von Erzeugnissen nach Absatz 1 einschränken oder
+
+mit Auflagen versehen.
 5 Gentechnisch veränderte Materialien, die nach Absatz 1 in Lebensmitteln, Zusatz-
 
 stoffen oder Verarbeitungshilfsstoffen toleriert werden, werden in Anhang 2 aufgeführt.
@@ -271,6 +275,12 @@ gleicher Schriftgrösse angebracht werden wie das Verzeichnis der Zutaten.
 7 Auf den Hinweis kann beim Vorhandensein von Material, das aus GVO besteht,
 
 solche enthält oder daraus gewonnen ist, verzichtet werden, wenn:
+
+9
+10
+
+4
+
 a.
 
 keine Zutat solches Material im Umfang von mehr als 0,9 Massenprozent
@@ -281,22 +291,18 @@ b.
 belegt werden kann, dass die geeigneten Massnahmen ergriffen wurden, um
 das Vorhandensein solchen Materials in der Zutat zu vermeiden.
 
-7bis Auf den Hinweis kann bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen verzichtet werden, wenn:
-
-a.
-9
-10
-
-4
-
-sie aus gentechnisch veränderten Mikroorganismen gewonnen wurden;
-
 X = Name des gentechnisch veränderten Organismus.
 Y = Namen der gentechnisch veränderten Mikroorganismen.
 
 Gentechnisch veränderte Lebensmittel
 
 817.022.51
+
+7bis Auf den Hinweis kann bei Lebensmitteln, Zusatzstoffen und Verarbeitungshilfsstoffen verzichtet werden, wenn:
+
+a.
+
+sie aus gentechnisch veränderten Mikroorganismen gewonnen wurden;
 
 b.
 
@@ -338,25 +344,9 @@ Ausgangsprodukten produziert werden dürfen, die gentechnisch veränderte Organi
 ausgenommen ist der Hinweis nach Artikel 13 Absatz 1 Buchstabe b der Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom
 22. September 200313 über genetisch veränderte Lebensmittel und Futtermittel.
 
-4. Abschnitt: Dokumentation
-Art. 8
-
-Inhalt
-
-1 Aus der Dokumentation nach Artikel 24 LGV muss hervorgehen:
-
 11
 12
 13
-
-a.
-
-dass das Lebensmittel, der Zusatzstoff oder der Verarbeitungshilfsstoff ein
-GVO-Erzeugnis ist;
-
-b.
-
-die Bezeichnung der GVO, die im Lebensmittel, Zusatzstoff oder Verarbeitungshilfsstoff enthalten sind;
 
 SR 814.912
 Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2007 (AS 2007 2935).
@@ -369,6 +359,22 @@ bezogen werden.
 817.022.51
 
 Lebensmittel und Gebrauchsgegenstände
+
+4. Abschnitt: Dokumentation
+Art. 8
+
+Inhalt
+
+1 Aus der Dokumentation nach Artikel 24 LGV muss hervorgehen:
+
+a.
+
+dass das Lebensmittel, der Zusatzstoff oder der Verarbeitungshilfsstoff ein
+GVO-Erzeugnis ist;
+
+b.
+
+die Bezeichnung der GVO, die im Lebensmittel, Zusatzstoff oder Verarbeitungshilfsstoff enthalten sind;
 
 c.
 
@@ -404,18 +410,25 @@ Wer mit Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen umgeht, die
 GVO sind oder enthalten, muss zur Gewährleistung der Trennung des Warenflusses
 nach Artikel 25 LGV über ein geeignetes System zur Qualitätssicherung verfügen,
 welches namentlich Folgendes umfassen muss:
+a.
 
 14
 15
 
 6
 
-a.
-
 die Identifikation von Punkten entlang des Warenflusses beim Umgang mit
 Lebensmitteln, Zusatzstoffen oder Verarbeitungshilfsstoffen, an denen unerwünschte Vermischungen auftreten können;
+SR 817.022.21
+ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
+Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
+bezogen werden.
+
+Gentechnisch veränderte Lebensmittel
 
 b.
+
+817.022.51
 
 die Festlegung von Vorgaben und Massnahmen an den Punkten nach Buchstabe a, um unerwünschte Vermischungen zu vermeiden;
 
@@ -434,14 +447,6 @@ die geeignete Ausbildung der mit der Durchführung der Massnahmen beauftragten P
 f.
 
 die Dokumentation der Vorgaben und Massnahmen nach den Buchstaben a–e.
-SR 817.022.21
-ABl. Nr. L 10 vom 16.1.2004, S. 5. Der Verordnungstext kann beim Bundesamt für
-Gesundheit eingesehen oder beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-bezogen werden.
-
-Gentechnisch veränderte Lebensmittel
-
-817.022.51
 
 6. Abschnitt: Schlussbestimmungen16
 Art. 10a17
@@ -720,19 +725,29 @@ unerwünschter Wirkungen.
 
 10
 
+817.022.51
+
 Gentechnisch veränderte Lebensmittel
 
-817.022.51
 Anhang 222
 (Art. 6a Abs. 5)
 
-Liste der tolerierten Materialien23
+Liste der tolerierten Materialien
+Bezeichnung
+Erkennungsmarker
+
+Einschränkungen/Auflagen
+
+Mais NK603
+MON-ØØ6Ø3-6
+
+keine
 
 22
-23
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1057).
-Diese Liste ist vorläufig leer.
+Fassung gemäss Ziff. I der V des BAG vom 8. Febr. 2010, in Kraft seit 1. März 2010
+(AS 2010 667).
 
 11
 
