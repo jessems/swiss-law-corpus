@@ -1,0 +1,169 @@
+---
+jurisdiction: "ZH"
+number: "414.253.311"
+title: "Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften"
+lang: "de"
+version: "2010-03-01"
+source: "https://zh.odat.ch/cc/414.253.311-068.html"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
+---
+
+Studienordnung für die Bachelorstudiengänge Biotechnologie, Chemie, Lebensmitteltechnologie, Umweltingenieurwesen und Facility Management an der Zürcher Hochschule für Angewandte Wissenschaften
+
+(vom 12. November 2009)[^1]
+
+Die Hochschulleitung,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+
+beschliesst:
+
+# A. Allgemeine Bestimmungen
+
+###### § 1 Gegenstand
+
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Life Sciences und Facility Management.
+
+###### § 2 Anhang
+
+Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, den Modulgruppen, den Modultypen und der Anzahl Credits pro Modul, werden in einem Anhang geregelt.
+
+###### § 3 Studiengänge und Studienform
+
+<sup>1</sup> Am Departement Life Sciences und Facility Management der ZHAW können in den Bachelorstudiengängen folgende Vertiefungen studiert werden:
+
+- a. Biotechnologie
+  - Biotechnologie,
+  - Pharmazeutische Biotechnologie,
+- b. Chemie
+  - Chemie,
+  - Biologische Chemie,
+- c. Facility Management
+  - Immobilienmanagement,
+  - Hospitality Management,
+- d. Lebensmitteltechnologie
+  - Lebensmitteltechnologie,
+  - Getränketechnologie,
+  - Ernährung,
+- e. Umweltingenieurwesen
+  - Landschaft – Bildung – Tourismus,
+  - Biologische Landwirtschaft und Hortikultur,
+  - Nachwachsende Rohstoffe und Erneuerbare Energien,
+  - Naturmanagement,
+  - Urbaner Gartenbau.
+
+<sup>2</sup> Die Bachelorstudiengänge können als Vollzeit- und als Teilzeitstudium angeboten werden.
+
+###### § 4 Anrechnung von Credits
+
+An der ZHAW oder andernorts erworbene Credits können höchstens zehn Jahre ab dem Semester ihres Erwerbs angerechnet werden. Über Ausnahmen entscheidet die Studienleitung.
+
+# B. Zulassung zum Studium
+
+###### § 5 Aufnahmeprüfung
+
+Für nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter werden Aufnahmeprüfungen durchgeführt. Die Einzelheiten sind im Anhang geregelt.
+
+###### § 6 Anrechnung von Noten beim Übertritt innerhalb der ZHAW
+
+Beim Übertritt aus einem Studiengang eines andern Departements der ZHAW entscheidet die Studienleitung, welche Noten übernommen werden und wie sie in die Modulnoten einfliessen.
+
+# C. Eintritt ins dritte Semester
+
+###### § 7 Eintrittsbedingungen
+
+<sup>1</sup> Für einen Eintritt ins dritte Semester müssen mindestens 40 Credits in den für den Studiengang im Anhang vorgegebenen Modulen erworben sein.
+
+<sup>2</sup> Für Teilzeitstudierende gelten grundsätzlich die gleichen Eintrittsbedingungen. Über Ausnahmen entscheidet die Studienleitung.
+
+# D. Prüfungen und andere Leistungsnachweise
+
+###### § 8 Einsatz von Expertinnen und Experten – a. Allgemein
+
+<sup>1</sup> In mündlichen Modulprüfungen sowie bei Bachelorarbeiten werden zusätzlich zu den prüfenden Dozierenden Expertinnen und Experten beigezogen.
+
+<sup>2</sup> Die Experten und Expertinnen werden auf Antrag der Studiengangleitung durch die Studienleitung ernannt.
+
+###### § 9 b. Mündliche Prüfungen
+
+<sup>1</sup> Die Experten und Expertinnen führen bei mündlichen Prüfungen ein Protokoll.
+
+<sup>2</sup> Die Benotung erfolgt einvernehmlich zwischen dem Experten oder der Expertin und der prüfenden Dozentin oder dem prüfenden Dozenten. Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
+
+<sup>3</sup> Der Experte oder die Expertin kann bei der Studienleitung ein Gesuch um Korrektur der Note einreichen. Die Studienleitung entscheidet in Absprache mit der Studiengangleitung und dem prüfenden Dozenten oder der prüfenden Dozentin.
+
+###### § 10 Bachelorarbeit – a. Allgemein
+
+Die Bachelorarbeit ist eine praxisbezogene Arbeit. Sie wird mit einem schriftlichen Bericht und einem mündlichen Leistungsnachweis abgeschlossen. Die Anforderungen sind in der Modulbeschreibung geregelt.
+
+###### § 11 b. Expertinnen und Experten
+
+<sup>1</sup> Die Expertin oder der Experte beurteilt die Bachelorarbeit zusätzlich zum Dozierenden und von diesem unabhängig.
+
+<sup>2</sup> Weichen die Noten der beiden Beurteilungen um mehr als 0,5 Notenpunkte voneinander ab, so haben sich Expertin bzw. Experte und Dozentin bzw. Dozent auf eine Note zu einigen. Bei Uneinigkeit wird wie in § 9 verfahren.
+
+###### § 12 c. Nachbesserung
+
+Für Leistungsnachweise in der Bachelorarbeit kann eine einmalige Nachbesserung erbracht werden, wenn die Gesamtbewertung der Bachelorarbeit zwischen 3,5 und 3,9 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,0 erteilt.
+
+# E. Module und Kurse
+
+###### § 13 Module
+
+Ein Modul ist bestanden, wenn
+
+- a. die Modulnote 4,00 oder die Modulgruppennote, zu welcher das Modul gehört, 4,00 erreicht ist und
+- b. keine Kursnote unter 2,5 liegt und
+- c. alle Kurse, die nicht benotet werden, bestanden sind.
+
+###### § 14 Überzählige Module
+
+<sup>1</sup> Überzählige Module oder Credits werden nicht berücksichtigt.
+
+<sup>2</sup> Massgebend sind die zuerst absolvierten Module. Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den tieferen Noten als überzählig weg.
+
+###### § 15 Wiederholung von Leistungsnachweisen in Modulen
+
+Der Termin für die Anmeldungen wird von der Studienleitung bekannt gegeben. Bei der Anmeldung zur Wiederholung eines Moduls entscheidet sich die oder der Studierende für eine der folgenden Varianten:
+
+- a. Alle bewerteten Leistungsnachweise werden anlässlich der nächsten regulären Moduldurchführung wiederholt;
+- b. nur die zeitlich abgesetzten Prüfungen des Moduls werden anlässlich des nächsten regulären Prüfungstermins wiederholt, die alten Bewertungen der Leistungsnachweise während des Semesters werden für die Notenberechnung übernommen.
+
+# F. Studienabschluss und Bachelordiplom
+
+###### § 16 Titel
+
+Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
+
+- Bachelor of Science ZFH in Biotechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
+- Bachelor of Science ZFH in Chemie mit Vertiefung in [gewählte Vertiefungsrichtung],
+- Bachelor of Science ZFH in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
+- Bachelor of Science ZFH in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung],
+- Bachelor of Science ZFH in Facility Management mit Vertiefung in [gewählte Vertiefungsrichtung].
+
+###### § 17 Bestehensvoraussetzungen
+
+Das Studium ist bestanden, wenn aus Pflicht- und Wahlpflichtmodulen des Studienganges gemäss Anhang 180 Credits erworben oder anerkannt wurden.
+
+###### § 18 Abschlussnote
+
+Die Abschlussnote setzt sich aus den Modulnoten aller im Studium bewerteten Pflicht- und Wahlpflichtmodule zusammen. Die Modulnoten werden nach Credits gewichtet.
+
+# G. Schluss- und Übergangsbestimmungen
+
+###### § 19 Genehmigung und Inkrafttreten
+
+<sup>1</sup> Diese Studienordnung tritt nach Genehmigung durch den Fachhochschulrat am 1. März 2010 in Kraft.
+
+<sup>2</sup> Sie ersetzt die Studien- und Prüfungsordnung für Bachelor-Studiengänge der Hochschule Wädenswil vom 1. September 2006.
+
+###### § 20 Übergangsbestimmungen
+
+<sup>1</sup> Studierende, die ihr Studium im Herbst 2009 oder früher aufgenommen haben, setzen es nach der Studien- und Prüfungsordnung für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
+
+<sup>2</sup> Studierende im Vollzeitstudium, die bis Ende Frühjahrssemester 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+[^1]: OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
+[^2]: LS 414.252.3.
