@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20081205-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les documents d’identité des ressortissants suisses
 143.11
 
 (Ordonnance sur les documents d’identité, OLDI)
-du 20 septembre 2002 (Etat le 5 décembre 2008)
+du 20 septembre 2002 (Etat le 1er mars 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 1, al. 3, 3, 4, al. 3, 5, al. 2, 9 et 15 de la loi du 22 juin 2001
@@ -40,11 +40,12 @@ b.
 
 la carte d’identité.
 
-Art. 2
+Art. 22
 
-Types de passeport
+Types de passeports
 
-Les types de passeport sont:
+1 Les types de passeports sont:
+
 a.
 
 le passeport ordinaire;
@@ -59,29 +60,26 @@ le passeport diplomatique ordinaire;
 
 d.
 
-le passeport de service ordinaire;
+le passeport diplomatique provisoire;
 
 e.
 
-le passeport diplomatique provisoire;
+le passeport de service ordinaire;
 
 f.
 
 le passeport de service provisoire.
 
-Art. 2a2
+2 Les passeports ordinaires, les passeports diplomatiques ordinaires et les passeports
 
-Passeports biométriques
-
-Les passeports ordinaires, les passeports diplomatiques ordinaires et les passeports
-de service ordinaires peuvent être munis d’une puce. Ils sont alors appelés «passeports biométriques». Ils sont établis dans le cadre du projet pilote visé à l’art. 58a.
+de service ordinaires sont munis d’une puce.
 
 RO 2002 3151
 1
 RS 143.1
 2
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
 1
 
@@ -89,6 +87,7 @@ Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 20
 
 Droit de cité. Etablissement. Séjour
 
+Art. 2a3
 Art. 3
 
 Passeport provisoire
@@ -122,122 +121,109 @@ Durée de validité
 
 1 Le passeport ordinaire et la carte d’identité sont émis:
 
-a.
-
-pour 10 ans: pour les personnes âgées de 18 ans au moins au moment de la
+a.4 pour dix ans: pour les personnes âgées de 18 ans au moins au moment de la
 demande;
-
-b.
-
-pour 5 ans: pour les personnes âgées de plus de 3 ans, mais de moins de
-18 ans au moment de la demande;
-
+b.5 pour cinq ans: pour les personnes âgées de moins de 18 ans au moment de la
+demande.
 c.
 
-pour 3 ans: pour les personnes âgées de moins de 3 ans au moment de la
-demande.
+…6
 
-1bis Le passeport biométrique est émis:
-
-a.
-
-pour 5 ans: pour les personnes âgées de plus de 3 ans au moment de la
-demande;
-
-b.
-
-pour 3 ans: pour les personnes âgées de moins de 3 ans au moment de la
-demande.3
-
+1bis …7
 2 Le passeport provisoire est émis pour la durée du séjour à l’étranger, au besoin
 
 pour la durée requise par le pays de séjour, mais au maximum pour 12 mois.
-3 En cas de perte de plus de trois documents d’identité du même type en l’espace de
+3 En cas de perte de trois documents d’identité ou plus du même type en l’espace de
 
-5 ans, la durée de validité du nouveau document d’identité est limitée à 2 ans, sauf si
-l’intéressé rend vraisemblable le fait qu’il n’a pas commis d’abus.
+cinq ans, la durée de validité du nouveau document d’identité est limitée à deux ans
+sauf si l’intéressé rend vraisemblable le fait qu’il en a pris soin. La limitation de la
+durée de validité n’a pas d’incidence sur le montant des émoluments. 8
 4 En règle générale, la durée de validité d’un document d’identité ne peut pas être
 
 prolongée.
-5 Si la production de nouveaux passeports s’avère impossible pendant une longue
-
-période, la durée de validité des passeports déjà émis peut être prolongée de 3 ans au
-plus et des passeports provisoires peuvent être émis pour une durée de 3 ans. Le
-département règle les détails.
 3
-
-2
-
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
-Chapitre 2
-Section 1
-
-Demande, établissement, perte et restitution
-Autorité chargée de transmettre la demande
-
-Art. 6
-
-Documents d’identité ordinaires et passeports biométriques4
-
-143.11
-
-1 En Suisse, la commune de domicile, le cas échéant un ou plusieurs services sup-
-
-plémentaires désignés par le canton, est chargée de transmettre la demande de
-document d’identité.
-2 A l’étranger, la représentation diplomatique ou consulaire suisse auprès de laquelle
-
-le requérant est immatriculé est chargée de transmettre la demande.
-3 Les personnes qui ne sont pas immatriculées auprès d’une représentation diploma-
-
-tique ou consulaire, ou qui n’ont pas de domicile fixe en Suisse, présentent leur
-demande de document d’identité à l’autorité chargée de transmettre la demande de
-leur lieu de séjour actuel.
-4 Si les circonstances le justifient, l’autorité du lieu de séjour peut également accep-
-
-ter une demande de document d’identité avec l’accord préalable de l’autorité compétente chargée de transmettre la demande.5
-Art. 7
-
-Passeports provisoires
-
-1 Le passeport provisoire doit être demandé à l’autorité chargée de transmettre la
-
-demande (art. 6). Si cela est impossible, faute de temps, le passeport provisoire peut
-être demandé directement à l’autorité d’établissement compétente.
-2 Les personnes qui attestent la perte d’un document d’identité ou qui possèdent un
-
-document dont la durée de validité échoit avant la fin du voyage peuvent, en cas
-d’urgence, demander un passeport provisoire à l’autorité compétente de leur lieu de
-séjour actuel. …6
-3 …7
-
-Art. 7a8
-
-Exception
-
-Les documents d’identité ordinaires et les passeports biométriques ne peuvent pas
-être demandés dans les aéroports.
-
 4
 5
 6
 7
 8
 
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Phrase abrogée par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Abrogé par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+2
+
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l'O
+du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Abrogée par le ch. I de l'O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l'O
+du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+Documents d'identité - O
+
+143.11
+
+5 Si la production de nouveaux passeports s’avère impossible pendant une longue
+
+période, la durée de validité des passeports déjà émis peut être prolongée de 3 ans au
+plus et des passeports provisoires peuvent être émis pour une durée de 3 ans. Le
+département règle les détails.
+
+Chapitre 2
+Section 19
+
+Demande, établissement, perte et restitution
+Autorité d'établissement
+
+Art. 6
+
+Documents d’identité ordinaires
+
+1 En Suisse, les services désignés par les cantons de domicile sont chargés d’établir
+
+les documents d’identité.
+2 A l’étranger, la représentation diplomatique ou consulaire suisse auprès de laquelle
+
+le requérant est immatriculé est chargée d’établir les documents d’identité.
+3 Les personnes qui ne sont pas immatriculées auprès d’une représentation diploma-
+
+tique ou consulaire et qui n’ont pas de domicile en Suisse, présentent leur demande
+de document d’identité à l’autorité d’établissement compétente de leur lieu de séjour
+actuel.
+4 Si les circonstances le justifient, l’autorité d’établissement du lieu de séjour peut
+
+également accepter une demande de document d’identité avec l’accord préalable de
+l’autorité d’établissement compétente.
+Art. 7
+
+Passeports provisoires
+
+1 Le passeport provisoire doit être demandé à l’autorité d’établissement compétente
+
+(art. 6). Il est produit par l’autorité d’établissement compétente et remis au requérant. L’art. 6, al. 3 et 4, est applicable par analogie. Il n’est pas nécessaire de requérir
+l’accord préalable prévu à l’art. 6, al. 4, lorsque l’identité et les données personnelles
+du requérant sont établies de manière univoque.
+2 Les cantons peuvent désigner, dans les aéroports en particulier, des autorités exclu-
+
+sivement chargées d’établir des passeports provisoires. Ces services peuvent être
+exploités notamment par le Corps des gardes-frontière ou par la police, sous la surveillance du canton.
+Art. 8
+
+Conflits de compétence
+
+1 Si l’autorité d’établissement ne peut être déterminée de façon certaine et incontes-
+
+table parmi les services responsables visés à l’art. 4, al. 1, LDI, l’Office fédéral de la
+police (office) tranche.
+2 Si l’autorité d’établissement ne peut être déterminée de façon certaine et incontestable parmi les autorités d’établissement à l’étranger visées à l’art. 4, al. 2, LDI, le
+Département fédéral des affaires étrangères (DFAE) tranche.
+9
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
 3
 
@@ -245,42 +231,102 @@ Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 20
 
 Droit de cité. Etablissement. Séjour
 
-Art. 8
-
-Conflits de compétence
-
-Si l’autorité compétente chargée de transmettre la demande ne peut être déterminée
-de manière certaine et incontestable, l’Office fédéral de la police (office) tranche.
+3 Si l’autorité d’établissement ne peut être déterminée de façon certaine et incontestable entre les services responsables visés à l’art. 4, al. 1, LDI et les autorités
+d’établissement visées à l’art. 4, al. 2, LDI, l’office tranche.
 
 Section 2
 
-Procédure de demande
+Procédure de demande et procédure d'établissement10
 
-Art. 9
+Art. 911
 
-Conditions de demande
+Demande d’établissement
 
-Le requérant doit se présenter à l’autorité chargée de transmettre la demande, attester
-de son identité et apporter une photo d’identité. L’office détermine les exigences
-auxquelles cette photo doit satisfaire.
-Art. 10
+1 Le requérant peut transmettre ses données personnelles à l’autorité d’établissement
 
-Dérogation à l’obligation de se présenter en personne
+compétente par Internet ou par téléphone avant de se présenter personnellement
+(art. 12) ou au moment de se présenter personnellement. Les autorités d’établissement compétentes déterminent le mode de transmission de la demande qu’elles
+autorisent.
+2 Les cantons décident si le requérant peut apporter une photographie numérique. Le
 
-1 Dans des cas exceptionnels, l’autorité chargée de transmettre la demande peut dis-
+département détermine les exigences auxquelles cette photographie doit satisfaire.
+Les autorités d’établissement examinent la qualité de la photographie et décident si
+celle-ci satisfait aux exigences.
+Art. 1012
 
-penser le requérant de se présenter dans la mesure où son identité peut être attestée
-de façon certaine d’une autre manière.
-2 Sont dispensés de se présenter les requérants:
+Reprise et vérification des données personnelles
+
+1 L’autorité d’établissement compétente reprend les données personnelles du registre
+
+électronique de l’état civil (Infostar) et les transfère dans le système d’information
+relatif aux documents d’identité (ISA) visé à l’art. 11 LDI. Si cela n’est pas possible,
+les données personnelles peuvent être reprises du registre du contrôle des habitants,
+pour autant que celui-ci soit géré sur la base des actes d’origine ou du registre des
+familles.
+2 Les données personnelles déjà enregistrées dans ISA peuvent être reprises pour une
+
+nouvelle demande lorsqu’il n’est pas possible de reprendre les données des registres
+visés à l’al. 1. Elles doivent impérativement être comparées à une deuxième source
+de données. A ces fins, les autorités d’établissement peuvent exiger du requérant
+qu’il apporte un document (par ex. document de l’office de l’état civil ou attestation
+de domicile).
+3 L’autorité d’établissement compétente vérifie les données reprises dans ISA et
+
+notamment le fait que le requérant est de nationalité suisse. Si les données ne peuvent être reprises des registres visés aux al. 1 ou 2 ou s’il y a des doutes quant à
+l’exactitude des données personnelles, l’autorité d’établissement compétente doit les
+faire vérifier par la commune de domicile du requérant ou par l’office de l’état civil
+compétent.
+4 Le requérant confirme par sa signature l’exactitude des données.
+10
+11
+12
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+Documents d'identité - O
+
+143.11
+
+5 Les données suivantes peuvent être reprises d’Infostar:
 
 a.
 
-qui souffrent de graves infirmités physiques ou psychiques;
+nom(s) et prénom(s) du requérant;
 
 b.
 
-qui vivent à l’étranger, si l’obligation de se présenter entraînait un voyage
-long ou malaisé qu’on ne peut raisonnablement exiger d’eux.
+sexe;
+
+c.
+
+lieu et date de naissance;
+
+d.
+
+nom(s) de famille et prénom(s) des parents;
+
+e.
+
+droit de cité ou nationalité;
+
+f.
+
+lieu(x) d’origine;
+
+g.
+
+statut de vie;
+
+h.
+
+numéro d’assuré AVS.
 
 Art. 11
 
@@ -292,102 +338,39 @@ signe la demande.
 2 Si les circonstances ne permettent pas de présumer l’accord de l’autre parent, le
 
 consentement de ce dernier doit également être obtenu.
-Art. 12
+Art. 1213
 
-Formule de demande
+Présentation en personne
 
-1 L’autorité chargée de transmettre la demande complète et signe la formule de
+1 Le requérant doit se présenter personnellement à l’autorité d’établissement compé-
 
-demande sur la base des indications du registre des familles ou du registre électronique de l’état civil.
-2 En Suisse, ces indications peuvent également être tirées de l’acte d’origine ou du
+tente, muni des éventuels documents requis par l’autorité d’établissement, et attester
+de son identité. L’autorité d’établissement contrôle l’identité du requérant.
+2 Le requérant peut se présenter à l’autorité d’établissement d’un autre canton pour
 
-registre des habitants, qui se fonde sur les actes d’origine.
-3 A l’étranger, c’est le rôle d’immatriculation qui fait foi.
-4 Le requérant confirme l’exactitude des indications par sa signature.
+autant que les deux cantons concernés aient conclu une convention allant dans ce
+sens. Dans des cas particuliers, le requérant peut se présenter à l’autorité d’établissement d’un autre canton si les autorités concernées ont donné leur accord. La
+demande selon l’art. 9, al. 1, doit être déposée auprès de l’autorité d’établissement
+compétente du canton de domicile.
+3 Une
 
-Art. 13
+personne immatriculée à l’étranger peut se présenter personnellement à
+n’importe quelle autorité d’établissement à l’étranger. Dans des cas particuliers, le
+requérant peut se présenter à l’autorité d’établissement d’un canton si les autorités
+concernées ont donné leur accord. La demande selon l’art. 9, al. 1, doit être déposée
+auprès de la représentation diplomatique ou consulaire suisse auprès de laquelle le
+requérant est immatriculé.
 
-Transmission de la formule de demande
+4 L’autorité d’établissement compétente peut dispenser le requérant qui souffre de
 
-1 L’autorité chargée de transmettre la demande envoie la formule de demande inté-
+graves infirmités physiques ou psychiques de se présenter personnellement si son
+identité peut être attestée de façon certaine d’une autre manière et si les données
+nécessaires peuvent être obtenues par un autre biais.
 
-gralement remplie à l’autorité d’établissement.
+13
 
-4
-
-Documents d'identité - O
-
-143.11
-
-2 En cas d’urgence, le requérant peut être autorisé à remettre directement la formule
-
-de demande de passeport provisoire à l’autorité d’établissement.
-Art. 14
-
-Contenu du document d’identité
-
-1 Les données énumérées à l’art. 2, al. 1, let. a à e, LDI, sont celles qui figurent au
-
-registre des familles ou au registre électronique de l’état civil.9 Le requérant peut
-toutefois demander l’inscription de son nom d’alliance.10
-2 Si le requérant a plusieurs lieux d’origine, il peut choisir le lieu d’origine qui sera
-
-inscrit dans le document d’identité. L’autorité d’établissement inscrit au plus trois
-lieux d’origine supplémentaires dans le système d’information relatif aux documents
-d’identité (ISA).
-3 Les indications concernant la taille sont omises pour les enfants de moins de
-
-14 ans. La taille peut être omise pour les personnes en fauteuil roulant.
-4 Les enfants de moins de 7 ans et les personnes durablement ou temporairement
-
-incapables d’écrire ne doivent pas signer la formule de demande.
-5 La personne qui désire faire apposer une inscription selon l’art. 2, al. 4, LDI doit
-
-rendre vraisemblables les faits correspondants. La personne qui désire faire inscrire
-un nom d’artiste doit prouver qu’elle est généralement connue sous ce nom.
-L’autorité d’établissement statue sur cette inscription.
-6 A l’exception du nom d’alliance, les inscriptions particulières selon l’art. 2, al. 4
-
-et 5, LDI sont exclues pour la carte d’identité.11
-Art. 14a12
-
-Contenu du passeport biométrique
-
-1 Le passeport biométrique contient:
-
-a.
-
-les données prévues à l’art. 2, al. 1, let. a à h et j à m, LDI;
-
-b.
-
-une photographie numérique du visage, et
-
-c.
-
-une puce munie d’une antenne.
-
-2 L’art. 14 s’applique par analogie.
-3 Les données mentionnées à l’al. 1, let. a et b, sont en outre enregistrées dans la
-
-puce. Le contenu de la puce est certifié par une signature électronique.
-4 Le règlement (CE) no 2252/2004 du 13 décembre 2004 du Conseil établissant des
-
-normes pour les éléments de sécurité et les éléments biométriques intégrés dans les
-passeports et les documents de voyage délivrés par les Etats membres, ainsi que ses
-dispositions d’exécution, sont applicables.
-
-9
-10
-11
-12
-
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
-Nouvelle teneur selon le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
 5
 
@@ -395,137 +378,286 @@ Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 20
 
 Droit de cité. Etablissement. Séjour
 
-Art. 14b13
+Art. 1314
 
-Accès au contenu de la puce d’un passeport biométrique
+Saisie de la photographie et des empreintes digitales
 
-Pour que l’accès au contenu de la puce soit possible, la zone de lecture automatisée
-du passeport biométrique doit être placée sur un lecteur spécialement conçu à cet
-effet.
+1 L’autorité
 
-Section 3
+d’établissement compétente prend une photographie numérique du
+requérant si celui-ci n’en a pas apporté une lui-même ou que la photographie ne
+satisfait pas aux exigences visées à l’art. 9, al. 2.
 
-Procédure d’établissement
+2 Elle prend à plat les empreintes digitales des index gauche et droit du requérant. En
 
-Art. 15
+cas d’absence d’index, de qualité insuffisante de l’empreinte ou de blessure au bout
+du doigt, l’empreinte du majeur, de l’annulaire ou du pouce est prise.
+3 Les empreintes digitales ne sont pas prises lorsque le requérant a moins de douze
 
-Autorité d’établissement à l’étranger
+ans ou lorsque des raisons médicales durables rendent leur prise impossible. Les
+empreintes digitales ne sont pas prises pour les demandes de carte d’identité.
+4 Lorsque, pour des raisons médicales temporaires, les empreintes digitales ne peu-
 
-L’autorité d’établissement à l’étranger est une représentation diplomatique ou consulaire.
-Art. 16
-
-Vérification et saisie des données du document d’identité
-
-1 L’autorité d’établissement vérifie que la demande est complète; elle contrôle la
-
-qualité de la photo.
-2 Elle saisit les données dans ISA. Les données et en particulier la nationalité suisse
-
-sont vérifiées à l’aide du registre des familles ou du registre électronique de l’état
-civil.
-3 S’il n’est pas possible d’effectuer la vérification à l’aide du registre électronique de
-l’état civil et qu’il y a doute quant à l’exactitude des données personnelles, l’autorité
-d’établissement procède à une comparaison avec les inscriptions au registre des
-familles.
-4 Si les données sont inexactes ou incomplètes, l’autorité d’établissement en informe
-
-l’autorité chargée de transmettre la demande. Cette dernière communique l’information au requérant aussi rapidement que possible.14
-Art. 17
+vent être prises, l’autorité d’établissement établit un passeport dont la durée de validité est limitée à une année. La limitation de la durée de validité n’a pas d’incidence
+sur le montant des émoluments.
+Art. 13a15
 
 Autres vérifications et décision d’établissement
 
-1 L’autorité d’établissement vérifie:
-
-13
-14
-
-6
+1 L’autorité d’établissement compétente vérifie:
 
 a.
 
-si, le cas échéant, l’autorisation du représentant légal est jointe à la demande;
+si, dans les cas où elle est nécessaire, l’autorisation du représentant légal est
+jointe à la demande;
 
 b.
 
-si un autre document d’identité valable du même type existe déjà;
+si un autre document d’identité du même type existe déjà pour le requérant;
 
 c.
 
-si le requérant fait l’objet d’un signalement pour un crime ou un délit; elle
-consulte au besoin l’autorité qui a diffusé le signalement;
+si le requérant fait l’objet d’un mandat d’arrêt pour un crime ou un délit; elle
+consulte le cas échéant l’autorité qui a émis le mandat d’arrêt;
 
 d.
 
-s’il existe un autre motif de refus selon l’art. 6 LDI.
+s’il existe un autre motif de refus selon l’art. 6 LDI;
 
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+e.
+
+si la photographie et les empreintes digitales du requérant concordent avec
+des données existantes le concernant.
+
+2 Elle se fonde sur ISA, Infostar et le système de recherches informatisées de police
+
+RIPOL pour vérifier les critères définis à l’al. 1, let. b à e.
+3 Elle vérifie si la demande est complète et correcte. Après approbation, elle trans-
+
+met sans délai la demande au centre chargé de produire les documents d’identité.
+4 Le cas échéant, elle notifie au requérant une décision de refus indiquant les voies
+
+de recours.
+
+14
+15
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
 Documents d'identité - O
 
+Art. 1416
+
 143.11
 
-2 Elle se fonde sur ISA et le RIPOL pour vérifier les données selon l’al. 1, let. b
+Contenu du document d’identité
 
-à d.15
-3 Le cas échéant, elle notifie au requérant une décision de refus indiquant les voies
+1 Les données énumérées à l’art. 2, al. 1, let. a à f, LDI sont celles qui figurent dans
 
-de recours. Elle informe l’autorité chargée de transmettre la demande du refus.
-Art. 17a16
+Infostar, au registre des familles ou, exceptionnellement, dans ISA (cf. art. 10, al. 1
+et 2). Le requérant peut toutefois demander l’inscription de son nom d’alliance.
+2 Seul un lieu d’origine peut figurer dans le document d’identité. Si le requérant a
 
-Procédure complémentaire pour les passeports biométriques
+plusieurs lieux d’origine, il doit choisir le lieu d’origine qui sera inscrit dans le
+document d’identité. Seul ce lieu d’origine sera enregistré dans ISA.
+3 L’autorité d’établissement qui figure dans le document d’identité est le service
+responsable au sens de l’art. 4, al. 1 LDI.
+4 Les indications concernant la taille sont omises pour les enfants de moins de qua-
 
-1 La personne qui dépose une demande de passeport biométrique doit se rendre per-
+torze ans. La taille peut être omise pour les personnes en fauteuil roulant. La signature n’est pas requise pour les enfants de moins de sept ans et les personnes durablement ou temporairement incapables d’écrire.
+5 La personne qui désire faire apposer une inscription selon l’art. 2, al. 4, LDI doit
 
-sonnellement dans un centre de saisie biométrique (art. 58, al. 4) dans les 30 jours
-ouvrables qui suivent le dépôt de la demande, mais au plus tôt 5 jours ouvrables
-après le dépôt de la demande. Sa demande devient caduque si elle ne s’acquitte pas
-de cette obligation dans le délai de 30 jours qui lui est imparti.
-2 L’autorité d’établissement qui fait office de centre de saisie biométrique en Suisse
+rendre vraisemblables les faits correspondants. La personne qui désire faire inscrire
+un nom d’artiste doit prouver qu’elle est généralement connue sous ce nom.
+L’autorité d’établissement compétente statue sur cette demande.
+6 A l’exception du nom d’alliance, les inscriptions particulières selon l’art. 2, al. 4 et
 
-peut relever les données biométriques sur-le-champ pour autant que les circonstances le justifient. Le gain de temps ne constitue pas à lui seul un motif justificatif.
-3 Si la personne dépose sa demande auprès d’une représentation suisse à l’étranger
+5, LDI sont exclues pour la carte d’identité.
+Art. 14a17
 
-faisant office de centre de saisie biométrique, celle-ci peut relever les données biométriques sur-le-champ lorsqu’il n’y a aucun doute sur l’identité du requérant.
-4 Le centre de saisie biométrique prend une photographie numérique du visage du
+Contenu supplémentaire du passeport
 
-requérant et la saisit dans ISA.
-Art. 18
+1 Les données suivantes sont enregistrées dans la puce des passeports visés à l’art. 2,
 
-Confection des passeports provisoires
+al. 2:
+a.
 
-Les passeports provisoires sont confectionnés par l’autorité d’établissement et remis
-aux requérants.
-Art. 19
+les données prévues à l’art. 2, al. 1, let. a à h et j à m, LDI;
 
-Conservation de la formule de demande
+b.
 
-1 L’autorité d’établissement conserve la formule de demande pendant deux mois.
+une photographie du visage;
 
-Passé ce délai, elle la détruit.
-1bis Les formules de demande pour un passeport biométrique sont conservées six
+c.
 
-mois.17
-2 Si la décision concernant une demande dépend de l’issue d’un procès, la formule
+deux empreintes digitales.
 
-correspondante est conservée jusqu’à ce que ce procès ait fait l’objet d’une décision.
+2 Le contenu de la puce est certifié par une signature électronique.
+3 Le règlement (CE) no 2252/2004 du Conseil du 13 décembre 2004 établissant des
 
-15
+normes pour les éléments de sécurité et les éléments biométriques intégrés dans les
+passeports et les documents de voyage délivrés par les Etats membres18 est applicable.
 
 16
 17
+18
 
-Nouvelle teneur selon le ch. I 7 de l’O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Nouvelle teneur selon le
+ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+JO L 385 du 29.12.2004, p. 1; modification la plus récente par le Règlement (CE)
+no 444/2009, JO L 142 du 6.6.2009, p. 1.
 
 7
+
+143.11
+
+Droit de cité. Etablissement. Séjour
+
+Art. 14b19
+
+Section 3
+Centres chargés de produire les documents d’identité,
+entreprises générales, prestataires de services et fournisseurs20
+Art. 1521
+
+Preuve de la bonne réputation
+
+1 Pour établir la preuve de la bonne réputation, l’office peut demander, en plus du
+
+contrôle de sécurité des personnes, que les personnes physiques ou morales visées à
+l’art. 6a, al. 1 et 2, LDI ou leurs organes lui fournissent notamment les documents
+suivants:
+a.
+
+extrait du casier judiciaire central;
+
+b.
+
+extrait du registre du commerce;
+
+c.
+
+extrait du registre des poursuites pour dettes et faillites portant sur les dix
+dernières années;
+
+d.
+
+curriculum vitae, inventaire complet des engagements commerciaux compris;
+
+e.
+
+vue d’ensemble des participations financières des dix dernières années;
+
+f.
+
+liste complète des enquêtes pénales et des procédures pénales et civiles des
+dix dernières années.
+
+2 Sont
+
+réputées ayants droit économiques et titulaires de participations pouvant
+exercer une influence déterminante sur l’entreprise les personnes qui disposent
+d’une participation directe ou indirecte supérieure à 10 % du capital ou des droits de
+vote. Lorsqu’il estime que cela est nécessaire, l’office peut aussi réclamer les documents précités de personnes dont la participation directe ou indirecte est inférieure à
+10 % du capital ou des droits de vote.
+
+3 Si l’une des personnes mentionnées aux al. 1 et 2 avait son siège ou son domicile à
+
+l’étranger au cours des dix dernières années, elle doit fournir les documents étrangers équivalents.
+4 L’office peut demander que les centres visés à l’art. 6a, al. 1, LDI vérifient pério-
+
+diquement et de manière autonome la bonne réputation des personnes concernées et
+confirment qu’elles jouissent d’une bonne réputation.
+
+19
+20
+21
+
+8
+
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l'O
+du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+Documents d'identité - O
+
+Art. 1622
+
+143.11
+
+Devoir de production et de contrôle
+
+1 L’office peut demander aux centres visés à l’art. 6a, al. 1, LDI et, le cas échéant,
+
+aux membres du groupe d’entreprises de produire notamment les documents suivants:
+a.
+
+comptes annuels contrôlés;
+
+b.
+
+liste de tous les ayants droit économiques et titulaires de participations;
+
+c.
+
+informations sur l’organisation de l’entreprise et sur les responsabilités de
+chaque personne;
+
+d.
+
+système de gestion de la qualité certifié et adapté à la production de documents d’identité;
+
+e.
+
+programme de mesures de sécurité présentant notamment les mesures visant
+à garantir la protection des données et la sécurité des documents d’identité à
+produire et des éléments qui les composent;
+
+f.
+
+description des mesures prises en vue d’acquérir, de maintenir à niveau et de
+développer les connaissances spécifiques et les qualifications dans le
+domaine des documents d’identité.
+
+2 Les comptes annuels doivent être contrôlés par un organe de révision économi-
+
+quement et juridiquement indépendant dans le cadre d’une révision ordinaire. Les
+entreprises agréées en tant qu’expert-réviseur au sens de l’ordonnance du 22 août
+2007 sur l’agrément et la surveillance des réviseurs23 peuvent exercer la fonction
+d’organe de révision. Pour les sociétés dont le siège se trouve à l’étranger, les exigences étrangères équivalentes sont applicables.
+3 Les centres visés à l’art. 6a, al. 1, LDI apportent régulièrement la preuve qu’ils
+
+respectent et tiennent à jour le système de gestion de la qualité et le programme de
+mesures de sécurité.
+Art. 1724
+Art. 17a25
+Art. 18 et 1926
+
+22
+23
+24
+25
+26
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+RS 221.302.3
+Abrogés par le ch. I de l'O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l'O
+du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Abrogés par le ch. I de l'O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+
+9
 
 143.11
 
@@ -590,16 +722,16 @@ b.
 
 de l’autorité de police étrangère compétente: à l’étranger.
 
-Art. 2418
+Art. 2427
 
 Documents d’identité perdus et documents d’identité retrouvés
 
 1 La perte d’un document d’identité au sens de l’art. 22 entraîne son invalidité. Le
 
 document d’identité cesse d’être utilisable.
-18
+27
 
-8
+10
 
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
@@ -620,20 +752,19 @@ Art. 25
 
 Principe
 
-1 L’ancien document d’identité est remis à l’autorité auprès de laquelle le nouveau
+1 L’ancien document d’identité est remis à l’autorité auprès de laquelle le requérant
 
-document d’identité est demandé. Celle-ci le rend inutilisable avant de transmettre la
-demande.
+doit se présenter personnellement conformément à l’art. 12. Celle-ci le rend inutilisable avant d’approuver la demande. 28
 2 Si l’ancien document d’identité ne peut être remis au moment de la demande, par
 
-exemple parce qu’il est encore requis pour un acte juridique, l’échange de documents d’identité peut être effectué par une autre autorité, telle que l’office de l’état
-civil ou un tribunal.
+exemple parce qu’il est encore requis pour un voyage ou un acte juridique, l’échange
+de documents d’identité doit être effectué par une autorité. 29
 3 Sur demande, le document d’identité annulé peut être remis à son titulaire ou aux
 
 parents d’une personne décédée si aucun abus n’est à craindre.
 4 L’office peut exiger que d’anciens documents d’identité lui soient remis intacts
 
-pour contrôle et évaluation.19
+pour contrôle et évaluation.30
 Art. 26
 
 Restitution des passeports provisoires
@@ -647,53 +778,60 @@ l’expiration de sa durée de validité.
 
 Section 7
 
-Remise, contrôle et manipulation20
+Remise, contrôle et manipulation31
 
-Art. 27
+Art. 2732
 
-Remise21
+Remise
 
-1 Le centre chargé de confectionner les documents envoie directement le document
-d’identité à l’adresse indiquée sur la formule de demande.
-2 Le Département fédéral des affaires étrangères (DFAE) peut édicter des disposi-
+1 Le centre chargé de produire les documents d’identité envoie directement le docu-
 
-tions dérogatoires pour la remise de documents d’identité à l’étranger.
-3 Les documents d’identité qui n’ont pas pu être remis ou dont le titulaire n’a pas
+ment d’identité à l’adresse indiquée par le requérant.
+2 Le DFAE peut édicter des dispositions dérogatoires pour la remise de documents
 
-pris livraison sont remis à l’autorité d’établissement. Celle-ci les conserve pendant
-12 mois à compter de la date d’établissement puis les détruit.
-19
-20
-21
+d’identité à l’étranger.
 
+28
+29
+30
+31
+32
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
-9
+11
 
 143.11
 
 Droit de cité. Etablissement. Séjour
 
-4 Le centre chargé de confectionner les documents vérifie le bon fonctionnement du
+3 Les documents d’identité qui n’ont pas pu être remis ou dont le titulaire n’a pas
 
-passeport biométrique avant de l’envoyer à son titulaire.22
-Art. 27a23
+pris livraison sont remis à l’autorité d’établissement compétente. Celle-ci les conserve pendant douze mois à compter de la date d’établissement puis les détruit.
+4 Le centre chargé de produire les documents d’identité vérifie le bon fonctionne-
+
+ment du passeport avant de l’envoyer à son titulaire.
+Art. 27a33
 
 Contrôle
 
 1 La personne qui reçoit un document d’identité doit immédiatement contrôler qu’il
 
 ne contient pas d’erreurs et qu’il n’a pas été endommagé.
-2 La personne qui reçoit un passeport biométrique doit pouvoir contrôler son bon
+2 Le titulaire d’un passeport peut contrôler son bon fonctionnement et accéder au
 
-fonctionnement et accéder au contenu de la puce en se rendant à un point de contrôle
-biométrique (art. 58, al. 4).
-3 Le centre chargé de confectionner les documents informe le titulaire:
+contenu de la puce. Les autorités d’établissement mettent à disposition les appareils
+de contrôle nécessaires. 34
+3 Le centre chargé de produire les documents informe le titulaire: 35
 
 a.
 
@@ -703,11 +841,8 @@ b.
 
 de l’obligation de le manipuler avec soin selon l’art. 27b, et
 
-c.
-
-de la possibilité qu’il a de contrôler le bon fonctionnement du passeport biométrique selon l’al. 2.
-
-Art. 27b24
+c.36 de la possibilité qu’il a de contrôler le bon fonctionnement du passeport selon l’al. 2.
+Art. 27b37
 
 Manipulation
 
@@ -724,19 +859,36 @@ Art. 28
 But
 
 ISA permet notamment:
-a.25 de vérifier l’identité annoncée sur la base du document d’identité présenté ou
+a.38 de vérifier l’identité annoncée sur la base du document d’identité présenté ou
 des données biométriques;
-
-22
-23
-24
-25
-
-10
-
 b.
+33
+34
+35
+36
+37
+38
+
+12
 
 de contrôler les documents d’identité valables et invalides;
+
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+
+Documents d'identité - O
+
+143.11
 
 c.
 
@@ -751,18 +903,6 @@ e.
 
 de traiter des demandes d’entraide judiciaire en relation avec l’usage abusif
 de documents d’identité;
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
-143.11
 
 f.
 
@@ -775,8 +915,14 @@ de vérifier l’authenticité des documents;
 
 h.
 
-de gérer les documents vierges et les spécimens.
+de gérer les documents vierges et les spécimens;
 
+i.39
+
+d’identifier les victimes d’accidents, de catastrophes naturelles et d’actes de
+violence ainsi que les personnes disparues;
+
+k.40 d’enregistrer les résultats du contrôle des passeports prévu à l’art. 27a, al. 2.
 Art. 29
 
 Contenu
@@ -823,29 +969,41 @@ Droits d’accès
 1 L’accès des autorités concernées à ISA et l’étendue de leurs droits sont réglés à
 
 l’annexe 1.
-2 Les données d’ISA pour la vérification de l’identité peuvent être consultées exclu-
 
-sivement au moyen du numéro du document d’identité à contrôler. Lorsqu’une personne ne peut pas présenter un document d’identité mais qu’elle consent à une telle
-consultation, le Corps des gardes-frontière et les services de police désignés par les
-cantons peuvent consulter les données d’ISA au moyen du nom et des données biométriques. La consultation pour la vérification de l’identité sur la seule base du nom
-ou sur la seule base des données biométriques est interdite.26
+39
+40
+
+Introduite par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduite par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+13
+
+143.11
+
+Droit de cité. Etablissement. Séjour
+
+2 La consultation des données d’ISA aux fins de la vérification de l’identité se fait
+
+exclusivement au moyen du numéro du document d’identité à contrôler. Lorsqu’une
+personne ne peut pas présenter un document d’identité mais qu’elle consent à une
+telle consultation, le Corps des gardes-frontière et les services de police désignés par
+la Confédération et les cantons peuvent consulter les données d’ISA au moyen du
+nom et des données biométriques. La consultation aux fins de la vérification de
+l’identité sur la seule base du nom ou sur la seule base des données biométriques est
+interdite. 41
+3 La
+
+consultation des données d’ISA aux fins de l’identification des victimes
+d’accidents, de catastrophes naturelles et d’actes de violence ainsi que des personnes
+disparues est possible sur la seule base des noms et prénoms. 42
 Art. 31
 
 Communication de données à des fins administratives
 
 Des données d’ISA sont transmises périodiquement par voie électronique aux autorités d’établissement à des fins comptables, administratives et statistiques.
-
-26
-
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-11
-
-143.11
 Art. 32
-
-Droit de cité. Etablissement. Séjour
 
 Communication de données pour l’enregistrement d’annonces
 de perte
@@ -853,7 +1011,7 @@ de perte
 1 Les
 
 services cantonaux saisissent les pertes de documents d’identité dans le
-RIPOL.27
+RIPOL.43
 
 2 ISA met une interface à la disposition des services cantonaux afin qu’ils puissent
 
@@ -875,14 +1033,33 @@ possibilités pour l’enregistrement des données dans ISA.
 
 qui concerne le traitement électronique des données, l’office établit des règles en
 accord avec le DFAE.
+
+41
+42
+43
+
+14
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I 7 de l'O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+
+Documents d'identité - O
+
 Art. 35
 1 L’autorité
+
+143.11
 
 Rectification et regroupement des données
 d’établissement rectifie les données supplémentaires selon l’art. 11,
 
 al. 1, LDI.
 2 Si, par exemple à la suite d’un changement de nom, la même personne fait l’objet
+
 de plusieurs entrées dans ISA, ces entrées doivent être regroupées par l’autorité
 d’établissement de sorte que les liens apparaissent entre les données.
 3 Si le changement de nom résulte d’une adoption ou d’un changement de sexe, les
@@ -899,19 +1076,7 @@ nelles soient traitées conformément aux prescriptions.
 
 duit dans le système ou qu’elle fournit à l’autorité compétente sont complètes,
 exactes et à jour.
-
-27
-
-12
-
-Nouvelle teneur selon le ch. I 7 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d'information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-
-Documents d'identité - O
-
 Art. 37
-
-143.11
 
 Archivage et destruction des données
 
@@ -923,51 +1088,21 @@ données personnelles.
 
 le jour même de la réception de la décision de levée de la mesure.
 
-Section 2a28
-Système d’information relatif aux points de contrôle biométrique
-Art. 37a
-1 L’office exploite un système d’information relatif aux points de contrôle biométri-
-
-que. Ce système est destiné à enregistrer les résultats des contrôles des passeports
-biométriques prévus à l’art. 27a, al. 2.
-2 Le système contient:
-
-a.
-
-le lieu et la date du contrôle;
-
-b.
-
-le numéro des passeports biométriques contrôlés;
-
-c.
-
-les indications relatives au contrôle (test complet de la fonctionnalité de la
-puce et vérification de l’identité du détenteur par comparaison avec les données biométriques figurant dans la puce).
-
-3 Sont habilités à consulter en ligne les données du système:
-
-a.
-
-l’office;
-
-b.
-
-les autorités d’établissement;
-
-c.
-
-les centres de saisie biométrique.
-
-4 Les données du système sont effacées cinq ans après le contrôle.
-5 Le système peut être intégré à ISA. Les art. 38 à 41 de la présente ordonnance sont
-
-applicables par analogie.
-
 Section 3
 
-Sécurité des données et surveillance
+Sécurité des données et surveillance44
 
+Art. 37a45
+
+Exigences concernant les autorités d’établissement
+
+1 L’autorité d’établissement compétente veille à ce qu’au moins deux personnes
+
+participent au traitement de chaque demande.
+2 Si cela n’est pas possible, les personnes chargées du traitement des demandes
+
+doivent se soumettre à un contrôle de sécurité relatif aux personnes et d’autres
+mesures de contrôle appropriées doivent être prises.
 Art. 38
 
 Exigences concernant les terminaux
@@ -976,13 +1111,14 @@ Exigences concernant les terminaux
 
 aux exigences techniques de la Confédération.
 2 L’office règle les détails.
+44
+45
 
-28
+Anciennement avant l'art. 38. Remplace la section 2a.
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Nouvelle teneur selon le
+ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
 
-Introduite par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-13
+15
 
 143.11
 Art. 39
@@ -1024,7 +1160,7 @@ traitées.
 2 Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes
 
 les données sur le requérant qui sont enregistrées dans le système d’information.
-3 L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données29 s’appli-
+3 L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données46 s’appli-
 
 que au refus, à la restriction et au report de la communication des renseignements.
 4 Toute personne peut demander la rectification des données inexactes la concernant.
@@ -1033,53 +1169,51 @@ Art. 43
 
 Autres droits des intéressés
 
-L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données30 s’applique
+L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données47 s’applique
 aux autres droits des intéressés.
 
-Section 5
+46
+47
 
-Répartition des coûts entre la Confédération et les cantons
-
-Art. 44
-1 La Confédération finance le raccordement et l’exploitation des circuits de trans-
-
-mission du centre serveur jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
-29
-30
-
-14
+16
 
 RS 235.1
 RS 235.1
 
 Documents d'identité - O
 
+Section 5
+
 143.11
 
+Répartition des coûts entre la Confédération et les cantons
+
+Art. 4448
+1 La Confédération finance le raccordement et l’exploitation des circuits de trans-
+
+mission du centre serveur jusqu’au dispositif central de connexion (distributeur
+principal) du chef-lieu du canton.
 2 Les cantons prennent en charge les frais d’installation et d’exploitation du réseau
 
 de distribution sur leur territoire.
-3 Les cantons et les autres autorités raccordées à ISA prennent en charge les frais
+3 Les cantons et les autres autorités raccordées à ISA prennent en charge les frais de
 
-d’acquisition et d’exploitation de leurs appareils si ceux-ci ne font pas partie des
-équipements financés par la Confédération.
-4 L’acquisition des appareils de saisie et de contrôle des données biométriques dans
+maintenance et de remplacement des appareils acquis lors de l’introduction du
+passeport 03.
+4 La Confédération définit les appareils de saisie et de contrôle des données biomé-
 
-son ensemble relève de la Confédération. Elle est soumise au droit fédéral des marchés publics.31
-5 Les autorités cantonales ou fédérales responsables des centres de saisie biométri-
+triques et désigne leurs fournisseurs. L’acquisition des appareils est soumise à la loi
+fédérale du 16 décembre 1994 sur les marchés publics49.
+5 Les cantons acquièrent exclusivement les appareils définis par la Confédération
 
-que et des points de contrôle biométrique se fournissent exclusivement auprès de la
-Confédération pour les appareils visés à l’al. 4.32
-6 Les
-
-autorités qui exploitent les centres de saisie biométrique et les points de
-contrôle biométrique prennent en charge les coûts d’exploitation et les coûts de remplacement des appareils.33
+auprès des fournisseurs désignés par celle-ci. Les cantons prennent en charge les
+coûts d’acquisition, de maintenance et de remplacement de l’infrastructure nécessaire à l’établissement et au contrôle des documents d’identité.
 
 Chapitre 4
 
 Emoluments
 
-Art. 4534
+Art. 4550
 
 Emoluments pour les documents d’identité
 
@@ -1106,28 +1240,20 @@ l’établissement d’un passeport provisoire dans un aéroport.
 
 2 Un émolument peut être perçu pour les prestations suivantes:
 
-a.35 les investigations supplémentaires liées à l’établissement d’un document
-d’identité ordinaire, d’un passeport biométrique ou d’un passeport provisoire
-en vertu de l’art. 6, al. 4, de l’art. 7, al. 2, ou de l’art. 17a, al. 2 ou 3;
+a.51 les investigations supplémentaires liées à l’établissement d’un document
+d’identité ordinaire ou d’un passeport provisoire en vertu de l’art. 6, al. 4;
 
-31
-32
-33
-34
-35
+48
+49
+50
 
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+RS 172.056.1
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
 
-15
+17
 
 143.11
 
@@ -1154,19 +1280,9 @@ Art. 48
 
 Adaptation des émoluments
 
-1 Le Conseil fédéral adapte les émoluments lorsque:
+1 Le Conseil fédéral examine, après une phase de consolidation, si les émoluments
 
-a.
-
-l’indice suisse des prix à la consommation a varié de plus de 5 % par rapport
-à la dernière indexation;
-
-b.
-
-l’augmentation des frais liés au matériel et aux salaires, établie sur la base de
-l’indice usuel de la branche, a varié de plus de 5 % par rapport à la dernière
-indexation.
-
+permettent de couvrir les frais. 52
 2 Les émoluments sont arrondis aux 5 francs supérieurs ou inférieurs.
 
 Art. 49
@@ -1193,107 +1309,99 @@ c.
 
 les frais de matériel et de diffusion.
 
-Art. 50
+Art. 5053
 
 Encaissement
 
-1 Les émoluments sont versés au service compétent lors du dépôt de la demande.
-1bis Pour les passeports biométriques, le requérant verse directement au centre de
-saisie biométrique la part d’émolument qui lui revient.36
-2 Pour
+1 Les émoluments sont en principe versés par le requérant à l’autorité d’établisse-
 
-les passeports provisoires, le service compétent ne perçoit que sa part
-d’émolument, le reste étant perçu par l’autorité d’établissement.
-
-3 Les émoluments pour d’autres prestations et les débours sont perçus par l’autorité
+ment lorsqu’il se présente personnellement auprès d’elle. L’autorité d’établissement
+décide du mode de paiement.
+2 Les émoluments pour d’autres prestations et les débours sont perçus par l’autorité
 
 qui fournit les prestations.
-
-36
-
-16
-
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-Documents d'identité - O
-
-143.11
-
-4 A l’étranger, les émoluments et les débours sont payés en monnaie locale. Le
+3 A l’étranger, les émoluments et les débours sont payés en monnaie locale. Le
 
 DFAE peut prévoir des dispositions dérogatoires. Les représentations déterminent le
 taux de change conformément aux directives du DFAE.
-Art. 51
+
+51
+52
+53
+
+18
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+Documents d'identité - O
+
+Art. 5154
+
+143.11
 
 Remboursement en cas de refus de documents d’identité
 
-Si le document d’identité demandé ne peut être établi, l’autorité chargée de transmettre la demande rembourse la part des frais relative à la confection selon l’annexe
-3, si celle-ci n’a pas encore eu lieu.
-Art. 5237
+Si le document d’identité demandé ne peut être établi, l’autorité d’établissement
+compétente rembourse la part des frais relative à la production selon l’annexe 3,
+pour autant que celle-ci n’ait pas encore eu lieu.
+Art. 5255
 
 Prise en charge des frais en cas de défauts et de retards de livraison
 
 1 Si le requérant reçoit un document d’identité erroné, incomplet ou endommagé, un
 
-document de remplacement lui est fourni gratuitement s’il signale les défauts:
-a.
+document de remplacement lui est fourni gratuitement s’il signale les défauts dans
+les 30 jours ouvrables suivant la réception du document d’identité.
+2 Le délai de livraison du document d’identité est, en Suisse, de dix jours ouvrables
 
-dans les 30 jours ouvrables suivant la réception, dans le cas d’un passeport
-biométrique remis en Suisse;
+et, à l’étranger, de 30 jours ouvrables à compter de l’approbation de la demande par
+l’autorité compétente. Dans des cas d’espèce, la représentation étrangère peut prévoir un délai de livraison plus long.
+3 Si les circonstances le justifient, par exemple en cas de problème technique, le
 
-b.
-
-dans les 60 jours ouvrables suivant la réception, dans le cas d’un passeport
-biométrique remis à l’étranger;
-
-c.
-
-dans les 10 jours ouvrables suivant la réception, dans le cas de tout autre
-document d’identité.
-
-2 En Suisse, le délai de livraison du document d’identité est de 15 jours ouvrables à
-
-compter de la demande. A l’étranger, le délai de livraison est de 40 jours ouvrables à
-compter de la réception de la demande. Dans des cas d’espèce, la représentation
-étrangère peut prévoir un délai de livraison plus long.
-3 Le délai de livraison des passeports biométriques commence à courir le jour où les
-
-données biométriques relatives au requérant sont saisies par un centre de saisie biométrique. Il est de 30 jours ouvrables en Suisse et de 60 jours ouvrables à l’étranger.
-Si les circonstances le justifient, par exemple en cas de problème technique, le
-département peut fixer un délai plus long. La prolongation du délai est publiée dans
-la Feuille fédérale.
+département peut décider d’un délai plus long. La prolongation du délai est publiée
+dans la Feuille fédérale.
 4 Si le délai de livraison n’est pas respecté, le requérant peut le signaler dans les
 
-5 jours qui suivent. Dans ce cas, il a droit à un nouveau document d’identité gratuit.
-Si nécessaire, lorsque les circonstances ne permettent pas d’attendre la réception
-d’un document d’identité ordinaire, l’autorité d’établissement établit gratuitement un
-passeport provisoire en sus.
-5 Si le centre chargé de confectionner les documents est responsable du défaut ou du
+cinq jours ouvrables qui suivent. Dans ce cas, il a droit à l’établissement sans frais
+d’un passeport provisoire s’il en a besoin pour un voyage ou à d’autres fins. Si le
+requérant ne reçoit pas le passeport qu’il a demandé et si sa réception ne peut plus
+raisonnablement être escomptée, le requérant a droit à l’établissement sans frais d’un
+nouveau passeport.
+5 Si le centre chargé de produire les documents d’identité est responsable du défaut
 
-retard de livraison, l’autorité chargée de transmettre la demande, l’autorité d’établissement ou le centre de saisie biométrique lui fournit les documents justifiant la
-confection gratuite du document d’identité.
-6 L’office tranche en cas de divergences entre l’autorité d’établissement, le centre de
+ou du retard de livraison, l’autorité d’établissement compétente lui fournit les documents justifiant la production gratuite du document d’identité.
+6 L’office tranche en cas de divergences entre l’autorité d’établissement compétente
 
-saisie biométrique et le centre chargé de confectionner les documents.
+et le centre chargé de produire les documents d’identité.
+7 Si le document d’identité n’est plus utilisable bien que son titulaire en ait pris soin,
 
-37
-
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-17
-
-143.11
-
-Droit de cité. Etablissement. Séjour
-
+ou si la puce est défectueuse, le titulaire reçoit gratuitement un nouveau passeport
+pour la durée de validité restante. Le titulaire ne peut pas prétendre au remboursement de ses frais.
 Art. 53
 
 Décompte et répartition des émoluments
 
 1 La Confédération et les cantons se répartissent les émoluments.
 2 La répartition est réglée à l’annexe 3.
+
+54
+55
+
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+19
+
+143.11
+
+Droit de cité. Etablissement. Séjour
 
 Chapitre 5
 
@@ -1302,7 +1410,7 @@ Voies de droit
 Art. 54
 1 Les décisions de l’autorité cantonale compétente sont susceptibles de recours
 conformément au droit cantonal applicable. Les décisions cantonales de dernière
-instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.38
+instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.56
 2 L’office
 
 est l’autorité de décision pour les documents d’identité demandés à
@@ -1354,45 +1462,39 @@ pour les présidents du Conseil national et du Conseil des Etats et pour les
 personnes exerçant une fonction aux Chambres fédérales qui voyagent à
 l’étranger dans le cadre d’une commission parlementaire.
 
-2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.39
-38
-39
+2 Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.57
+3 … 58
+4 Le DFAE règle les détails.59
 
-18
+56
+57
+58
+59
+
+20
 
 Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle
 du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
+Abrogé par le ch. I de l'O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
 
 Documents d'identité - O
 
+Art. 5660
+
 143.11
-
-3 Le passeport diplomatique biométrique et le passeport de service biométrique sont
-
-toutefois établis:
-a.
-
-pour une durée maximale de cinq ans;
-
-b.
-
-pour une durée maximale de trois ans pour les personnes âgées de moins de
-trois ans au moment de la demande.40
-
-4 Le DFAE règle les détails.41
-
-Art. 5642
 
 Particularités
 
 1 Le DFAE règle les modalités relatives aux passeports diplomatiques et aux passe-
 
 ports de service selon les chap. 1 à 5 de la présente ordonnance.
-2 Il exploite un centre de saisie biométrique pour l’établissement et le contrôle des
+2 Il exploite sa propre autorité d’établissement pour l’établissement et le contrôle des
 
-passeports biométriques. Il peut également exploiter un point de contrôle biométrique.
+documents d’identité. 61
 Art. 57
 
 Décisions
@@ -1405,7 +1507,7 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 5843
+Art. 5862
 
 Exécution
 
@@ -1413,64 +1515,9 @@ Exécution
 2 Il édicte les directives relatives aux documents d’identité nécessaires à l’exécution
 
 de la présente ordonnance.
-3 Dans
+3 et 4 … 63
 
-le cadre du projet pilote prévu à l’art. 58a, il détermine le nombre et
-l’emplacement des centres de saisie biométrique et des points de contrôle biométrique après avoir consulté les cantons. Il tient compte des particularités géographiques
-et linguistiques de la Suisse. Il détermine le nombre et l’emplacement des centres de
-saisie biométrique et, le cas échéant, des points de contrôle biométrique à l’étranger
-après avoir consulté le DFAE.
-
-40
-41
-42
-43
-
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-19
-
-143.11
-
-Droit de cité. Etablissement. Séjour
-
-4 Les cantons exploitent les centres de saisie biométrique et les points de contrôle
-
-biométrique situés sur leur territoire. La Confédération exploite les centres de saisie
-biométrique et les points de contrôle biométrique situés à l’étranger, ainsi que le
-centre de saisie et le point de contrôle visés à l’art. 56.
-Art. 58a44
-
-Projet pilote et rapport d’évaluation
-
-1 Les dispositions de la présente ordonnance concernant les passeports biométriques
-
-sont appliquées dans le cadre d’un projet pilote.
-2 Le projet pilote dure au maximum cinq ans. Il vise à préparer l’introduction défi-
-
-nitive des documents d’identité biométriques.
-3 La production annuelle de passeports biométriques est limitée à 100 000 unités
-
-pendant le projet pilote. Une fois ce chiffre atteint, le département peut suspendre,
-pour une durée limitée, la possibilité de demander un passeport biométrique. Il peut
-également augmenter la capacité de production annuelle maximale. Les communications en la matière sont publiées dans la Feuille fédérale.
-4 Lors de l’entrée en vigueur de la présente modification, la Confédération prend en
-
-charge l’acquisition et la livraison de deux appareils de saisie pour chaque centre de
-saisie biométrique. Elle prend également en charge l’acquisition et la livraison d’un
-appareil de contrôle pour chaque centre de saisie biométrique en Suisse, à l’exception du centre visé à l’art. 56, al. 2.
-5 L’office présente un rapport au Conseil fédéral au plus tard deux ans après le début
-
-du projet pilote. Ce rapport évalue les expériences faites pendant le projet pilote et
-sert de base à l’adaptation éventuelle des bases légales applicables aux passeports
-biométriques.
+Art. 58a64
 Art. 59
 
 Abrogation du droit en vigueur
@@ -1478,49 +1525,58 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-Ordonnance du 17 juillet 1959 relative aux passeports45;
+Ordonnance du 17 juillet 1959 relative aux passeports65;
 
 2.
 
-Ordonnance du 18 mai 1994 relative à la carte d’identité suisse46.
+Ordonnance du 18 mai 1994 relative à la carte d’identité suisse66.
 
 Art. 60
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil47
-Annexe 1, ch. 2.1
-…
-44
-45
-46
-47
 
-20
+60
+61
+62
+63
+64
+65
+66
 
-Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
 (RO 2006 2611).
+Nouvelle teneur selon le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
+(RO 2006 2611).
+Abrogés par le ch. I de l'O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l'O
+du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
 [RO 1959 603, 1969 81 ch. II let. C ch. 1]
 [RO 1994 1412]
-RS 172.042.110. La disposition mentionnée ci-dessous est insérée dans ladite
-ordonnance.
 
-Documents d'identité - O
+21
 
 143.11
 
+Droit de cité. Etablissement. Séjour
+
+1. Ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil67
+Annexe 1, ch. 2.1
+…
 Annexe 4, ch. 3.1 à 3.1.2
 Abrogés
 2. Ordonnance du 17 novembre 1999 sur l’organisation du Département fédéral de
-justice et police48
+justice et police68
 Art. 11, al. 4
 …
-3. Ordonnance RIPOL du 19 juin 199549
+3. Ordonnance RIPOL du 19 juin 199569
 Art. 3, al. 3, let. i
 …
 4. Ordonnance du 30 janvier 1985 sur les émoluments à percevoir
-par les représentations diplomatiques et consulaires suisses50
+par les représentations diplomatiques et consulaires suisses70
 Art. 14
 Abrogé
 Art. 61
@@ -1535,21 +1591,23 @@ crite dans ISA.
 rités d’établissement sont tenues de consulter la banque de données fédérale sur la
 carte d’identité 95 et leurs registres cantonaux aussi longtemps qu’y figurent des
 enregistrements de documents d’identité valables. A cet effet, elles peuvent comparer les données d’ISA avec celles de leurs registres.
-Art. 61bis51
+Art. 61bis71
 
 Nouveau document d’identité avec nom d’alliance
 
 1 Quiconque a reçu ou commandé un document d’identité sur lequel ne figure pas le
 
 nom d’alliance peut demander un nouveau document d’identité sur lequel celui-ci
-figure, et ce à un prix réduit du fait de la déduction de la participation de la Confédération (part production et part fédérale au sens étroit; annexe 3). La présente disposition ne s’applique pas aux passeports provisoires.
-2 La présente réglementation est en vigueur jusqu’au 31 juillet 2004.
+figure, et ce à un prix réduit du fait de la déduction de la participation de la Confé67
+68
+69
+70
+71
 
-48
-49
-50
-51
+22
 
+RS 172.042.110. La disposition mentionnée ci-dessous est insérée dans ladite
+ordonnance.
 RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
 2004 4813 annexe ch. 8, 2006 937. RO 2008 5013 art. 24]
@@ -1557,7 +1615,65 @@ RS 172.213.1. La disposition mentionnée ci-dessous est insérée dans ladite or
 2000 1480, 2001 1370. RO 2004 815 art. 16]
 Introduit par le ch. I de l’O du 2 juillet 2003 (RO 2003 2195).
 
-21
+Documents d'identité - O
+
+143.11
+
+dération (part production et part fédérale au sens étroit; annexe 3). La présente disposition ne s’applique pas aux passeports provisoires.
+2 La présente réglementation est en vigueur jusqu’au 31 juillet 2004.
+
+Art. 61ter72
+
+Procédure en vue de l’établissement de cartes d’identité auprès
+de la commune de domicile: demande
+
+1 Les cantons peuvent prévoir que les demandes de cartes d’identité puissent conti-
+
+nuer d’être déposées auprès de la commune de domicile pendant une phase transitoire de deux ans au maximum à compter de l’entrée en vigueur de la présente
+ordonnance.
+2 Le requérant doit se présenter personnellement à la commune de domicile et attes-
+
+ter de son identité. Il doit apporter une photographie. Le département détermine les
+exigences auxquelles la photographie doit satisfaire.
+3 La commune de domicile remplit la formule de demande de manière complète et
+
+exacte sur la base des indications du registre des familles ou de l’acte d’origine ou
+en utilisant Infostar.
+4 Le requérant confirme l’exactitude des indications par sa signature et s’acquitte de
+
+l’émolument.
+5 La commune de domicile envoie la formule de demande remplie de manière com-
+
+plète à l’autorité d’établissement compétente.
+Art. 61quater73 Procédure en vue de l’établissement de cartes d’identité auprès de
+la commune de domicile: vérification de la demande et établissement
+1 L’autorité d’établissement compétente vérifie si la demande est complète et exacte
+
+et contrôle la qualité de la photographie et de la signature. Elle saisit les données de
+la demande dans ISA.
+2 Si les données sont inexactes ou incomplètes, l’autorité d’établissement compé-
+
+tente en informe la commune de domicile, qui communique l’information au requérant.
+3 L’autorité
+
+d’établissement compétente procède aux vérifications prévues à
+
+l’art. 13a.
+4 L’autorité d’établissement compétente conserve la formule de demande pendant
+
+deux mois. Passé ce délai, elle la détruit. Si la décision concernant une demande
+dépend de l’issue d’un procès, la formule correspondante est conservée jusqu’à ce
+que ce procès ait fait l’objet d’une décision.
+
+72
+73
+
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+Introduit par le ch. I de l'O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+23
 
 143.11
 Art. 62
@@ -1571,18 +1687,19 @@ Entrée en vigueur
 l’al. 2.
 2 Les art. 59 et 60 entrent en vigueur le 1er janvier 2003.
 
-22
+24
 
 143.11
 
 Documents d'identité - O
 
-Annexe 152
+Annexe 174
 (art. 30, al. 1)
 
-Autorisation de traiter ou de consulter des données enregistrées
-dans ISA
-A = Consultation; E = Entrée et Consultation
+Autorisation de traiter ou de consulter des données
+enregistrées dans ISA
+
+DFAE Int A. ét.
 
 Cgfr
 
@@ -1590,12 +1707,26 @@ Cant. A. ét.
 
 APP
 
-A. pol. Vérif. id.
+A. pol. Vérif. Id.
 
-A. pol. Perte doc.
+A. pol. Perte
+doc.
 
-Nom selon art. 2, al. 1, let. a, LDI,
-ou nom d’alliance
+Tiers
+
+DFAE Ext A. ét.
+
+Cantons
+
+Fedpol Pol
+
+Confédération
+Fedpol Doc. id
+
+Nom du champ de données
+
+Nom selon art. 2, al. 1, let. a, LDI, ou
+nom d’alliance
 
 E
 
@@ -1755,8 +1886,7 @@ A
 
 A
 
-Photographie, let. i/photographie
-numérique (art. 14a, al. 1, OLDI)
+Photographie, let. i/photographie numérique, art. 14a, al. 1, let. b, OLDI
 
 E
 
@@ -1774,9 +1904,26 @@ E
 
 A
 
-A
+Empreintes digitales, art. 14a, al. 1,
+let. c, OLDI
 
-Autorité d’établissement, let. j
+E
+
+A1
+
+E1
+
+E1
+
+A1
+
+E1
+
+E1
+
+A1
+
+Autorité d’établissement, let. j LDI
 
 E
 
@@ -1794,7 +1941,63 @@ E
 
 A
 
+C. co.
+
+A = Consultation; E = Entrée et consultation
+
+Enregistrement documents
+d’identité + banque de données
+I. Données relatives aux documents
+d’identité
+
+E
+
+E
+
 A
+
+1 Seulement à titre de comparaison, pas d’affichage à l’écran et pas de possibilité d’exporter
+
+des données.
+
+74
+
+Nouvelle teneur selon le ch. II de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
+
+25
+
+143.11
+
+DFAE Int A. ét.
+
+Cgfr
+
+Cant. A. ét.
+
+APP
+
+A. pol. Vérif. Id.
+
+A. pol. Perte
+doc.
+
+C. co.
+
+Tiers
+
+DFAE Ext A. ét.
+
+Cantons
+
+Fedpol Pol
+
+Confédération
+Fedpol Doc. id
+
+Nom du champ de données
+
+Droit de cité. Etablissement. Séjour
 
 Date d’établissement, let. k
 
@@ -1840,72 +2043,6 @@ A
 
 E
 
-C. co.
-
-DFAE Int A. ét.
-
-Tiers
-
-DFAE Ext A. ét.
-
-Cantons
-
-Fedpol Pol
-
-Confédération
-
-Fedpol Doc. id
-
-Nom du champ de données
-
-Enregistrement documents
-d’identité + banque de données
-I. Données relatives aux documents
-d’identité
-
-52
-
-E
-
-E
-
-Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
-
-23
-
-143.11
-
-DFAE Int A. ét.
-
-Cgfr
-
-Cant. A. ét.
-
-APP
-
-A. pol. Vérif. id.
-
-A. pol. Perte doc.
-
-C. co.
-
-Tiers
-
-DFAE Ext A. ét.
-
-Cantons
-
-Fedpol Pol
-
-Confédération
-
-Fedpol Doc. id
-
-Nom du champ de données
-
-Droit de cité. Etablissement. Séjour
-
 Numéro du document, let. m
 
 E
@@ -1948,8 +2085,8 @@ A
 
 A
 
-Zone de lecture automatisée, art. 2,
-al. 2, LDI
+Zone de lecture automatisée,
+art. 2, al. 2, LDI
 
 E
 
@@ -2030,8 +2167,8 @@ A
 
 A
 
-Autorité chargée de transmettre
-la demande, art. 11, al. 1, let. a, LDI
+Autorité qui transmet la demande
+d’établissement, art. 11, al. 1, let. a, LDI
 
 E
 
@@ -2091,6 +2228,78 @@ A
 
 A
 
+Numéro de l’objet
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Numéro du dossier
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Type de la demande
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Motif de la demande
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Remarques concernant la demande
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Documents relatifs à la demande
+
+E
+
+E
+
+E
+
+E
+
+E
+
 Date de la saisie
 
 E
@@ -2139,19 +2348,49 @@ E
 
 A
 
-Code de langue
+E
+
+II. Données supplémentaires de
+la banque de données
+
+26
+
+A
+
+A
+
+E
+A
+
+A
+
+E
+E
+
+143.11
+
+Documents d'identité - O
+
+APP
+
+A. pol. Vérif. Id.
+
+A. pol. Perte
+doc.
 
 E
 
 E
 
-E
+A
 
 E
 
 E
 
-Date de prise en charge
+A
+
+A
 
 E
 
@@ -2183,7 +2422,31 @@ E
 
 E
 
-Confirmation d’envoi
+Date d’envoi
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Adresse du domicile
+
+E
+
+E
+
+E
+
+E
+
+E
+
+Données de contact
 
 E
 
@@ -2207,60 +2470,25 @@ E
 
 E
 
-Lieu de naissance, let. b
+Code de langue
 
 E
 
-E
+Date de prise en charge
 
 E
-
 E
 
-E
-
-Autres lieux d’origine, let. c
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-II. Données supplémentaires
-de la banque de données
-
-24
-
-A
-
-A
-
-A
-
-A
-
-A
+Lieu de naissance, art. 11, al. 1, let. b, LDI E
 
 A
 
 E
-A
-
-A
 
 E
-E
 
 A
 
-A
 E
 
 E
@@ -2269,34 +2497,7 @@ A
 
 A
 
-DFAE Int A. ét.
-
-Cgfr
-
-Cant. A. ét.
-
-APP
-
-A. pol. Vérif. id.
-
-A. pol. Perte doc.
-
-Tiers
-
-DFAE Ext A. ét.
-
-Cantons
-
-Fedpol Pol
-
-Confédération
-
-Fedpol Doc. id
-
-Nom du champ de données
-
-Nom, nom avant le mariage et
-prénom(s) des parents, let. d
+Noms et prénoms des parents, let. d
 
 E
 
@@ -2316,8 +2517,11 @@ A
 
 A
 
-Date du premier et du nouvel
-établissement, let. e
+Numéro d’assuré AVS
+
+A
+
+Date du premier et du nouvel établissement, let. e
 
 E
 
@@ -2337,8 +2541,8 @@ A
 
 A
 
-Modification des mentions
-figurant dans le document d’identité
+Modifications des mentions figurant
+dans le document d’identité
 
 E
 
@@ -2358,8 +2562,8 @@ A
 
 A
 
-Inscriptions concernant la saisie
-de documents d’identité, let. f
+Inscriptions concernant la saisie de
+documents d’identité, let. f
 
 E
 
@@ -2427,8 +2631,8 @@ E
 
 A
 
-Mesures de protection des mineurs
-et des interdits, let. g
+Mesures de protection des mineurs et
+des interdits, let. g
 
 E
 
@@ -2440,9 +2644,9 @@ E
 
 A
 
-Signature des représentants légaux
-pour les documents d’identité
-des mineurs ou des interdits, let. h
+Signature des représentants légaux pour
+les documents d’identité des mineurs,
+let. h
 
 E
 
@@ -2464,17 +2668,46 @@ E
 
 A
 
+A
+
+A
+
+A
+
+C. co.
+
+Cant. A. ét.
+
+A
+
+Fedpol Doc. id
+
+Cgfr
+
+Tiers
+
+DFAE Int A. ét.
+
+Cantons
+
+DFAE Ext A. ét.
+
+Confédération
+
+Fedpol Pol
+
+Nom du champ de données
+
 E
+A
 
 A
 
-Particularités des documents d’identité
-diplomatiques et consulaires, let. j
-(champ particulier)
+27
+
+143.11
 
 A
-
-Statut du document d’identité
 
 E
 
@@ -2486,59 +2719,69 @@ A
 
 C. co.
 
-143.11
+DFAE Int A. ét.
 
-Documents d'identité - O
+DFAE Ext A. ét.
 
-E
-A
-
-A
-
-A
-
-A
+A. pol. Perte
+doc.
 
 E
 
+A. pol. Vérif. Id.
+
+Statut du document d’identité
+
+Tiers
+
+APP
+
 A
 
-E
+Cantons
 
-E
+Cant. A. ét.
 
-A
+Particularités des documents d’identité
+diplomatiques et consulaires, let. j
+(champ particulier)
 
-25
+Fedpol Pol
 
-143.11
+Confédération
+Fedpol Doc. id
+
+Nom du champ de données
+
+Cgfr
 
 Droit de cité. Etablissement. Séjour
 
+E
+
+A
+
+E
+
+E
+
 Abréviations:
-Fedpol Doc. id.:
+Fedpol Doc. Id.:
 
 Section Documents d’identité de l’Office fédéral de la police
-(service compétent de la Confédération, art. 12, al. 1, let. a,
-LDI)
+(service compétent de la Confédération, art. 12, al. 1, let. a, LDI)
 
 Fedpol Pol:
 
-Office fédéral de la police en tant que service de police
-compétent de la Confédération (art. 12, al. 2, let. e, LDI)
+Office fédéral de la police en tant que service de police compétent de la Confédération (art. 12, al. 2, let. d et f, et 3, LDI)
 
-DFAE Ext A. ét.:
-
-Autorité d’établissement externe du DFAE pour les documents
-d’identité, les passeports provisoires et les passeports biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse
-à l’étranger, y compris le centre de saisie biométrique et le
-point de contrôle biométrique selon l’art. 56 OLDI
-
+DFAE Ext A. ét.: Autorité d’établissement externe du DFAE pour les documents
+d’identité, les passeports provisoires et les passeports biométriques (art. 12, al. 1, let. b, LDI) = représentation suisse à
+l’étranger
 DFAE Int A. ét.:
 
 Autorité d’établissement interne du DFAE pour les passeports
-diplomatiques, les passeports de service et les passeports
-provisoires (art. 12, al. 1, let. b, LDI)
+diplomatiques biométriques, les passeports de service biométriques et les passeports provisoires (art. 12, al. 1, let. b, LDI)
 
 Cgfr:
 
@@ -2546,88 +2789,72 @@ Corps des gardes-frontière (art. 12, al. 2, let. c, LDI)
 
 Cant. A. ét.:
 
-Autorité d’établissement cantonale (art. 12, al. 1, let. b, LDI),
-y compris les centres de saisie biométrique
+Autorité d’établissement cantonale (art. 12, al. 1, let. b, LDI)
 
 APP:
 
 Autorité d’établissement pour les passeports provisoires
 (art. 12, al. 1, let. b, LDI)
 
-A. pol. Vérif. id.:
-
-Autorités de police désignées par les cantons pour vérifier
+A. pol. Vérif. Id.: Autorités de police désignées par les cantons pour vérifier
 l’identité (art. 12, al. 2, let. d, LDI)
-
-A. pol. Perte doc.:
-
-Autorités de police désignées par les cantons pour enregistrer
-les annonces de perte (art. 12, al. 2, let. d, LDI)
-
+A. pol. Perte doc.: Autorités de police désignées par les cantons pour enregistrer
+les annonces de perte (art. 12, al. 2, let. e, LDI)
 C. co.:
 
-Centre chargé de confectionner les documents d’identité
-ordinaires (art. 12, al. 1, let. c, LDI) et les passeports biométriques
+28
 
-26
+Centre chargé de produire les documents d’identité ordinaires
+(art. 12, al. 1, let. c, LDI)
 
 143.11
 
 Documents d'identité - O
 
-Annexe 253
+Annexe 275
 (art. 47)
 
 Emoluments pour les documents d’identité (art. 45)
 
 Enfants*
 Adultes*
+*
 
-Carte
-d’identité
-Fr.
+Carte d’identité
 
 Passeport
-Fr.
 
-Passeport +
-carte d’identité
-Fr.
+fr.
+
+fr.
+
+Passeport + carte
+d’identité
+fr.
 
 Passeport
 provisoire
-Fr.
-
-Passeport
-biométrique
-Fr.
+fr.
 
 30.–
 65.–
 
-55.–
-120.–
+60.–
+140.–
 
-63.–
-128.–
+68.–
+148.–
 
-100.–**
-100.–**
+100.–
+100.–
 
-180.–***
-250.–***
-
-*
-
-Pour le passeport biométrique, enfants = personnes de moins de 3 ans;
-adultes = toutes les personnes ayant atteint l’âge de 3 ans.
-** dont une partie est encaissée par le service compétent (art. 50, al. 2).
-*** dont 50 francs sont encaissés par un centre de saisie biométrique (art. 50, al. 1bis).
+Passeport: enfants = personnes âgées de moins de 18 ans;
+adultes = personnes âgées de 18 ans ou plus.
 
 Emoluments pour d’autres prestations (art. 46)
-Suppléments obligatoires (al. 1)
+Suppléments obligatoires (al. 1):
 
-Fr.
+fr.
 
 a.
 
@@ -2637,7 +2864,7 @@ inscriptions ultérieures par une autorité d’établissement
 
 b.
 
-établissement d’un passeport provisoire
+établissement d’un passeport provisoire:
 – en dehors des heures de bureau normales
 – le samedi, le dimanche, les jours fériés légaux
 
@@ -2650,15 +2877,14 @@ b.
 
 c.
 
-Suppléments facultatifs (al. 2)
-
-53
-
+Suppléments facultatifs (al. 2):
 a.
 
+75
+
 investigations particulières liées à l’établissement
-d’un document d’identité ordinaire, d’un passeport
-biométrique ou d’un passeport provisoire
+d’un document d’identité ordinaire ou d’un passeport
+provisoire:
 – temps de travail / barème horaire
 
 80.–
@@ -2677,7 +2903,7 @@ restitution d’un document d’identité
 
 d.
 
-obtention de documents et transmission de documents
+obtention de documents et transmission de documents:
 – émolument de base
 – frais selon l’art. 49
 
@@ -2685,16 +2911,16 @@ obtention de documents et transmission de documents
 selon les frais
 effectifs
 
-Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. II de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
 
-27
+29
 
 143.11
 
 Droit de cité. Etablissement. Séjour
 
-Annexe 354
+Annexe 376
 (art. 53, al. 2)
 
 Répartition des émoluments entre la Confédération et les cantons
@@ -2702,18 +2928,19 @@ Documents
 
 Confédération
 
-Cantons ou représentation suisse à
-l’étranger
+Part production
 
-Part
-production
-Fr.
+Cantons ou
+représentations suisses
+à l’étranger
+
+fr.
 
 Part fédérale
 au sens étroit
-Fr.
+fr.
 
-Fr.
+fr.
 
 Carte d’identité
 Enfants
@@ -2732,27 +2959,27 @@ Passeport
 Enfants
 Adultes
 
-17.20
-37.50
+17.70
+45.90
 
-3.40
-7.50
+11.10
+24.20
 
-34.40
-75.—
+31.20
+69.90
 
-Pass. + carte d’id.
+Passeport + carte d’identité
 Enfants
 Adultes
 
-25.20
-45.50
+25.70
+53.90
 
-3.40
-7.50
+11.10
+24.20
 
-34.40
-75.—
+31.20
+69.90
 
 Passeport provisoire
 
@@ -2762,30 +2989,9 @@ Passeport provisoire
 
 70.—
 
-Passeport biométrique
-Enfants jusqu’à 3 ans
-Autres personnes
+76
 
-57.20
-77.50
+30
 
-38.40
-47.50
-
-34.40
-75.—
-
-54
-
-28
-
-Centres de saisie
-biométrique
-Part centre
-Fr.
-
-50.—
-50.—
-
-Nouvelle teneur selon le ch. II de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006
-(RO 2006 2611).
+Nouvelle teneur selon le ch. II de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010
+(RO 2009 5535).
