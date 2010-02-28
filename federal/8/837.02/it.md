@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100101-it-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° gennaio 2010)
+del 31 agosto 1983 (Stato 1° marzo 2010)
 
 II Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -124,9 +124,9 @@ Originario art. 1. Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1
 RS 220
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 Il termine quadro prolungato secondo l’articolo 9a capoverso 1 LADI è sostituito
 
@@ -142,7 +142,7 @@ Termini quadro in caso di periodo educativo
 
 zione sono prolungati dopo un periodo educativo se, al momento del riannuncio
 (art. 9b cpv. 1 lett. a e b LADI) o dell’annuncio alla disoccupazione (art. 9b cpv. 2
-LADI), il figlio dell’assicurato ha un’età inferiore ai 10 anni.
+LADI), il figlio dell’assicurato ha un’età inferiore ai dieci anni.
 2 L’assicurato non può far valere più di una volta per lo stesso figlio il diritto al
 
 prolungamento dei termini quadro per la riscossione della prestazione e per il periodo di contribuzione in caso di periodo educativo.
@@ -233,7 +233,7 @@ di motivazione secondo l’articolo 64a capoverso 1 lettera c LADI durante il pe
 di attesa di cui ai capoversi 1 e 1bis.16
 2 Gli altri assicurati esonerati dall’adempimento del periodo di contribuzione devono
 
-compiere un periodo di attesa di 5 giorni.
+compiere un periodo di attesa di cinque giorni.
 3 Se le circostanze per la determinazione del periodo di attesa mutano, il nuovo
 
 periodo di attesa si applica nella misura in cui sia più favorevole all’assicurato.
@@ -265,7 +265,7 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 837.02
 
@@ -276,8 +276,8 @@ per motivi economici;
 
 d.
 
-se, per un periodo di controllo, l’assicurato non comprova più di 5 giorni di
-lavoro.
+se, per un periodo di controllo, l’assicurato non comprova più di cinque
+giorni di lavoro.
 
 6 Il periodo di attesa dev’essere compiuto ulteriormente al periodo di attesa generale
 
@@ -421,11 +421,11 @@ Abrogato dal n. I dell’O del 6 nov. 1996 (RU 1996 3071).
 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2132).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 10a23
+
+837.02
 
 Prestazioni volontarie del datore di lavoro in caso di scioglimento
 del rapporto di lavoro
@@ -551,9 +551,9 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 I periodi parificati ai periodi di contribuzione (art. 13 cpv. 2 LADI) e quelli durante
 
@@ -680,11 +680,11 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° giu. 2002
 (RU 2002 1094).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 14
+
+837.02
 
 Idoneità al collocamento dei lavoratori a domicilio e dei lavoratori
 temporanei45
@@ -824,13 +824,13 @@ Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3071).
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modificazione alla fine del
+(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modifica alla fine del
 presente testo.
 RS 210
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 5 I tutelati e i soggiornanti settimanali devono partecipare ai colloqui di consulenza e
 
@@ -851,8 +851,8 @@ competente indirizzano l’assicurato al competente organo esecutivo.
 3 Il Comune o il servizio competente conferma all’assicurato la data del suo annun-
 
 cio e la cassa scelta. Il Cantone è responsabile della registrazione dei dati di controllo. Tali dati devono essere registrati entro sette giorni dall’annuncio al Comune o
-al servizio competente. Il servizio cantonale può prolungare tale termine fino a
-quindici giorni al massimo, in particolare nel caso di licenziamenti collettivi.
+al servizio competente. Il servizio cantonale può prolungare tale termine fino a 15
+giorni al massimo, in particolare nel caso di licenziamenti collettivi.
 Art. 19a57
 
 Informazione su diritti e obblighi
@@ -890,7 +890,7 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 (RU 2003 1828).
 Introdotto dal n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3945).
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modificazione alla fine del
+(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modifica alla fine del
 presente testo.
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
@@ -953,11 +953,11 @@ dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 RS 0.831.109.268.1
 RS 0.831.109.268.11
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 2168
+
+837.02
 
 Consulenza e controllo
 (art. 17 cpv. 2 LADI)
@@ -980,10 +980,9 @@ Art. 2269
 Colloqui di consulenza e di controllo
 (art. 17 cpv. 2 LADI)
 
-1 Il primo colloquio di consulenza e di controllo si svolge entro quindici giorni dalla
+1 Il primo colloquio di consulenza e di controllo si svolge entro 15 giorni dalla data
 
-data in cui l’assicurato si è annunciato per il collocamento al Comune o al servizio
-competente.70
+in cui l’assicurato si è annunciato per il collocamento al Comune o al servizio competente.70
 2 Il servizio competente effettua un colloquio di consulenza e di controllo con ogni
 
 assicurato almeno una volta al mese. Durante il colloquio esamina l’idoneità e la
@@ -1091,7 +1090,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 837.02
 
@@ -1156,7 +1155,7 @@ dell’O del 27 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1352).
 RS 0.831.109.268.1
 RS 0.831.109.268.11
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
-(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modificazione alla fine del
+(RU 1996 3071). Vedi anche il cpv. 1 delle disp. fin. di detta modifica alla fine del
 presente testo.
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
@@ -1182,10 +1181,8 @@ Giorni esenti dall’obbligo di controllo
 
 1 Dopo 60 giorni di disoccupazione controllata durante il termine quadro, l’assicu-
 
-rato ha diritto a 5 giorni consecutivi senza controllo, che può scegliere liberamente.
-Durante i giorni esenti dall’obbligo di controllo non deve necessariamente essere
-idoneo al collocamento, ma deve adempiere gli altri presupposti da cui dipende il
-diritto all’indennità (art. 8 LADI).
+rato ha diritto a cinque giorni consecutivi senza controllo, che può scegliere liberamente. Durante i giorni esenti dall’obbligo di controllo non deve necessariamente
+essere idoneo al collocamento, ma deve adempiere gli altri presupposti da cui dipende il diritto all’indennità (art. 8 LADI).
 2 Sono considerati giorni di disoccupazione controllata quelli durante i quali l’assi-
 
 curato adempie i presupposti da cui dipende il diritto all’indennità.
@@ -1222,11 +1219,11 @@ Nuovo testo giusta il n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 200
 (RU 2000 174).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 27a88
+
+837.02
 
 Periodo di controllo
 (art. 18a LADI)89
@@ -1377,11 +1374,11 @@ Introdotto dal n. I dell’O del 22 nov. 2000 (RU 2000 2921). Nuovo testo giusta
 del 15 nov. 2000, in vigore dal 1° giu. 2002 (RU 2002 1094).
 Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4861).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 31107
+
+837.02
 
 Anticipazione
 (art. 19 LPGA e 20 LADI)108
@@ -1516,16 +1513,16 @@ RS 0.831.109.268.11
 Nuovo testo giusta n. I dell’O del 15 nov. 2000, in vigore dal 1° giu. 2002
 (RU 2002 1094).
 Nuova denominazione giusta l’art. 22 cpv. 1 n. 16 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
+1° lug. 1999 (RU 2000 187). Di detta modifica è stato tenuto conto in tutto il presente
+testo.
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 36124
+
+837.02
 
 Assicurazione obbligatoria degli infortuni non professionali
 (art. 22a cpv. 4 LADI)125
@@ -1601,8 +1598,7 @@ Assicurazione contro la disoccupazione
 a.
 
 la somma del reddito soggetto a contribuzione e delle indennità compensative computabili conformemente all’articolo 23 capoversi 4 e 5 LADI è divisa per il numero di mesi civili da prendere in considerazione; sono presi in
-considerazione i mesi civili necessari al raggiungimento dei 6 o 12 mesi di
-contribuzione secondo i capoversi 1 o 2;
+considerazione i mesi civili necessari al raggiungimento dei sei o dodici mesi di contribuzione secondo i capoversi 1 o 2;
 
 b.
 
@@ -1666,11 +1662,11 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 (RU 2003 1828).
 Abrogato(i) dal n. I dell’O del 28 ago. 1991 (RU 1991 2132).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 40a140
+
+837.02
 
 Conversione del guadagno mensile in guadagno giornaliero
 (art. 23 cpv. 1 LADI)
@@ -1801,7 +1797,7 @@ il tempo di lavoro è mantenuto, ma il salario ridotto.154
 Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3071).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+modifica è stato tenuto conto in tutto il presente testo.
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
@@ -1811,9 +1807,9 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 1997 (RU 1997 2446).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 4 Se l’assicurato non ha più diritto a pagamenti compensativi ai sensi dell’articolo 24
 
@@ -1946,9 +1942,9 @@ Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2529).
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 Il servizio competente registra nello schedario «dati di controllo» la durata dell’in-
 
@@ -2043,7 +2039,7 @@ una sospensione o un periodo di attesa già in corso.
 
 a.
 
-1–15 giorni in caso di colpa lieve;
+uno a quindici giorni in caso di colpa lieve;
 
 b.
 
@@ -2075,8 +2071,8 @@ medio convenuto contrattualmente è considerato tempo di lavoro normale.
 
 esubero effettuate dal lavoratore, non raggiunge il tempo di lavoro normale. Per ore
 in esubero s’intendono le ore pagate o non pagate che superano il tempo di lavoro
-convenuto contrattualmente. Il saldo di tempo sino a venti ore risultante dall’orario
-di lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
+convenuto contrattualmente. Il saldo di tempo sino a 20 ore risultante dall’orario di
+lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
 3 Dal primo giorno del primo periodo di conteggio per cui è versata un’indennità per
 
 lavoro ridotto o per intemperie decorre un termine quadro di due anni per la riscossione della prestazione.
@@ -2096,9 +2092,9 @@ Nuovo testo giusta il n. I dell’O del 6 nov. 1996, in vigore dal 1° gen. 1997
 
 30
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 5 Durante il termine quadro per la riscossione della prestazione, le ore in esubero
 effettuate dai singoli lavoratori sino a una nuova perdita di lavoro, ma al massimo
@@ -2159,7 +2155,7 @@ della perdita di lavoro dell’azienda.
 2 La perdita di lavoro di un lavoratore a domicilio è computata soltanto nella misura
 
 in cui il suo salario, per un periodo di conteggio, sia inferiore del 20 per cento o più
-al salario medio che detto lavoratore ha ottenuto innanzi il primo periodo di conteggio, ma al massimo durante gli ultimi 12 mesi.
+al salario medio che detto lavoratore ha ottenuto innanzi il primo periodo di conteggio, ma al massimo durante gli ultimi dodici mesi.
 
 178
 
@@ -2239,9 +2235,9 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Abrogato dal n. I dell’O del 28 ago. 1991 (RU 1991 2132). Nuovo testo giusta il n. I
 dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 Se
 
@@ -2306,9 +2302,9 @@ attività.
 Introdotto dal n. I dell’O del 19 sett. 2003 (RU 2003 3491). Nuovo testo giusta il n. I
 dell’O dell’11 feb. 2009, in vigore dal 1° apr. 2009 al 31 mar. 2009 (RU 2009 1027).
 183 Introdotto dal n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2132).
-Giusta il n. II di detta modificazione il termine di attesa di due settimane a norma del
+Giusta il n. II di detta modifica il termine di attesa di due settimane a norma del
 cpv. 4 può cominciare a decorrere già prima dell’entrata in vigore della presente
-modificazione, nella misura in cui è stato preannunciato il lavoro ridotto.
+modifica, nella misura in cui è stato preannunciato il lavoro ridotto.
 
 33
 
@@ -2360,20 +2356,20 @@ Art. 53
 Periodo di conteggio
 (art. 32 cpv. 5 LADI)
 
-1 È considerato periodo di conteggio un periodo di tempo di 4 settimane se i salari
-sono pagati ad intervalli di 1, 2 o 4 settimane. In tutti gli altri casi, il periodo di
-conteggio è di un mese.
+1 È considerato periodo di conteggio un periodo di tempo di quattro settimane se i
+salari sono pagati ad intervalli di una, due o quattro settimane. In tutti gli altri casi, il
+periodo di conteggio è di un mese.
 2 Se un’azienda prevede diversi periodi di salario, all’indennità per lavoro ridotto è
 
-applicabile il periodo di conteggio corrispondente a un mese o a 4 settimane.
+applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
 
 34
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 54
+
+837.02
 
 Perdita di lavoro computabile in caso di lavoro ridotto prima
 o dopo giorni festivi o vacanze aziendali
@@ -2383,13 +2379,12 @@ o dopo giorni festivi o vacanze aziendali
 
 a.
 
-durante i 2 giorni di lavoro immediatamente precedenti o seguenti giorni
+durante i due giorni di lavoro immediatamente precedenti o seguenti giorni
 festivi che non cadono di sabato o di domenica;
 
 b.
 
-durante 5 giorni di lavoro immediatamente precedenti e seguenti le vacanze
-aziendali.
+durante cinque giorni di lavoro immediatamente precedenti e seguenti le vacanze aziendali.
 
 2 Nei casi di cui al capoverso 1 lettera b, la SECO può, su domanda del datore di
 
@@ -2502,7 +2497,7 @@ Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Introdotto dal n. I dell’O dell’11 feb. 2009, in vigore dal 1° apr. 2009 al 31 mar. 2009
 (RU 2009 1027).
 
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 837.02
 
@@ -2658,9 +2653,9 @@ pesca professionale;
 Abrogato dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 h.191 trasporti, nella misura in cui i veicoli siano esclusivamente utilizzati per il
 trasporto di materiale di scavo e di costruzione verso e da i cantieri o il trasporto di sabbia e ghiaia dai luoghi di estrazione;
@@ -2695,8 +2690,8 @@ medio convenuto contrattualmente è considerato tempo di lavoro normale.
 
 esubero effettuate dal lavoratore, non raggiunge il tempo di lavoro normale. Per ore
 in esubero s’intendono le ore pagate o non pagate che superano il tempo di lavoro
-convenuto contrattualmente. Il saldo di tempo sino a venti ore risultante dall’orario
-di lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
+convenuto contrattualmente. Il saldo di tempo sino a 20 ore risultante dall’orario di
+lavoro flessibile dell’azienda e le ore previste dalla stessa per compensare o recuperare ponti tra giorni festivi non sono considerati ore in esubero.
 3 Dal primo giorno del primo periodo di conteggio per cui è versata un’indennità per
 
 lavoro ridotto o per intemperie decorre un termine quadro di due anni per la riscossione della prestazione.
@@ -2761,11 +2756,11 @@ Periodo di conteggio
 (art. 43 cpv. 4 LADI)
 
 1 È considerato periodo di conteggio dell’indennità per intemperie un periodo di
-4 settimane se i salari sono pagati ad intervalli di 1, 2 o 4 settimane. In tutti gli altri
-casi, il periodo di conteggio è di un mese.
+quattro settimane se i salari sono pagati ad intervalli di una, due o quattro settimane.
+In tutti gli altri casi, il periodo di conteggio è di un mese.
 2 Se un’azienda prevede diversi periodi di salario, all’indennità per intemperie è
 
-applicabile il periodo di conteggio corrispondente a un mese o a 4 settimane.
+applicabile il periodo di conteggio corrispondente a un mese o a quattro settimane.
 Art. 69199
 
 Annuncio
@@ -2787,9 +2782,9 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Nuovo testo giusta il n. I dell’O del 28 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2132).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 Il servizio cantonale determina, mediante decisione, i giorni per i quali può essere
 
@@ -2926,9 +2921,9 @@ Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2
 Nuovo testo giusta il n. IV 55 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 2 Se necessario, la cassa fissa all’assicurato un congruo termine per completare i
 
@@ -3042,11 +3037,11 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 81c214
+
+837.02
 
 Assegnazione di sussidi per provvedimenti inerenti al mercato
 del lavoro
@@ -3164,9 +3159,9 @@ del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
 46
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 dimento di formazione. La cassa effettua il versamento basandosi sulla decisione del
 servizio cantonale e sull’attestazione compilata dall’organizzatore.
@@ -3200,10 +3195,9 @@ Rimborso e anticipazioni
 liere, se egli comprova le spese entro la fine del periodo di controllo (art. 18 cpv. 2
 LADI). I partecipanti a un corso, che non riscuotono indennità giornaliere, presentano i loro documenti alla cassa entro la fine di ogni mese. Le fatture concernenti le
 quote d’iscrizione e gli acquisti importanti di materiale didattico possono essere consegnate alla cassa per il pagamento diretto.
-2 Il rimborso non è eseguito qualora l’assicurato non l’abbia fatto valere il più tardi 3
+2 Il rimborso non è eseguito qualora l’assicurato non l’abbia fatto valere il più tardi
 
-mesi dopo la fine del mese durante il quale le spese sono state operate. Gli importi
-non recapitabili si prescrivono in 3 anni.
+tre mesi dopo la fine del mese durante il quale le spese sono state operate. Gli importi non recapitabili si prescrivono in tre anni.
 3 La cassa può versare un’anticipazione per le spese di viaggio, di vitto ed alloggio,
 se altrimenti l’assicurato cadrebbe nel bisogno.
 
@@ -3308,9 +3302,9 @@ Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 Introdotta dal n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 1bis Gli assegni per il periodo di introduzione possono essere versati per un periodo
 di dodici mesi al massimo se, in base alla situazione personale dell’assicurato, si
@@ -3442,11 +3436,11 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 
 50
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 94
+
+837.02
 
 Perdite finanziarie rispetto all’ultima attività240
 (art. 68 cpv. 3 LADI)241
@@ -3473,7 +3467,8 @@ necessari documenti giustificativi. La cassa può versare un’anticipazione par
 massimo ai due terzi del sussidio mensile presunto, se altrimenti l’assicurato cadrebbe nel bisogno.
 5 Le prestazioni non sono pagate se l’assicurato non fa valere il suo diritto il più tardi
 
-3 mesi dopo la fine del mese nel corso del quale le spese sono state cagionate. I sussidi non recapitabili si prescrivono in 3 anni.
+tre mesi dopo la fine del mese nel corso del quale le spese sono state cagionate. I
+sussidi non recapitabili si prescrivono in tre anni.
 Art. 95a244
 
 Fase di progettazione
@@ -3575,9 +3570,9 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 cantonale inoltra la domanda con una copia della corrispondente decisione alla
 cooperativa regionale di fideiussione competente, per esame materiale.
@@ -3624,8 +3619,8 @@ vizio cantonale.
 
 253
 
-[RU 1949 1691, 1954 455, 1968 105. RU 2007 3363]. Vedi ora la LF del 6 ott. 2006 sugli
-aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie
+[RU 1949 1691, 1954 455, 1968 105. RU 2007 3363]. Vedi ora la LF del 6 ott. 2006
+sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie
 imprese (RS 951.25).
 254 Introdotto dal n. I dell’O dell’11 dic. 1995 (RU 1996 295). Nuovo testo giusta il n. I
 dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
@@ -3702,9 +3697,9 @@ Introdotto dal n. I 6 dell’O dell’11 ago. 1999 sul programma di stabilizzazi
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 a.
 
@@ -3843,14 +3838,14 @@ Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Abrogato dal n. I d
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 3 L’assegnazione di sussidi può essere vincolata a oneri.
 4 Le domande di sussidio devono di regola essere presentate all’ufficio di compen-
 
-sazione almeno 3 mesi prima dell’inizio dell’esecuzione del programma.272
+sazione almeno tre mesi prima dell’inizio dell’esecuzione del programma.272
 5 Il beneficiario dei sussidi presenta un rapporto sui risultati della ricerca all’ufficio
 
 di compensazione, a destinazione della Commissione di sorveglianza.273
@@ -3972,11 +3967,11 @@ Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 200
 (RU 2000 3097).
 Nuovo testo giusta il n. I dell’O dell’11 dic. 1995 (RU 1996 295).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 c.
+
+837.02
 
 la revisione dei pagamenti e i controlli presso i datori di lavoro (art. 110);
 
@@ -4046,7 +4041,7 @@ Assicurazione contro la disoccupazione
 3 La revisione delle casse si estende ai fatti accaduti dall’ultima revisione. Se dall’ul-
 
 tima revisione è trascorso meno di un anno, il controllo può concernere tutti i fatti
-degli ultimi 12 mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.292
+degli ultimi dodici mesi. Se un pagamento è stato ottenuto mediante un reato, è determinante il termine della prescrizione penale.292
 4 L’ufficio di compensazione e gli uffici fiduciari da esso incaricati controllano per
 
 sondaggio presso i datori di lavoro le indennità pagate per lavoro ridotto e per
@@ -4107,11 +4102,11 @@ dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 112
+
+837.02
 
 Obiezioni e completamento degli atti
 (art. 83 cpv. 1 lett. d LADI)
@@ -4241,9 +4236,9 @@ del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3097).
 
 62
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 Sezione 2: Fondo di compensazione
 Art. 118
@@ -4380,11 +4375,11 @@ Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003
 (RU 2003 1828).
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Art. 119b318
+
+837.02
 
 Requisiti professionali delle persone incaricate del servizio pubblico
 di collocamento
@@ -4503,9 +4498,9 @@ dell’esercizio annuo, articolati secondo le singole casse di compensazione AVS
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
 dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 Sezione 5: Commissione di sorveglianza
 Art. 121322
@@ -4624,9 +4619,7 @@ dell’O del 28 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1828).
 
 68
 
-837.02
-
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 a.
 
@@ -4635,6 +4628,8 @@ l’attuazione degli obiettivi dell’esecuzione della legge;
 b.
 
 gli indicatori concernenti la valutazione degli effetti;
+
+837.02
 
 c.
 
@@ -4746,10 +4741,10 @@ Art. 125334
 Conservazione degli atti
 (art. 46 LPGA, 79, 81 cpv. 1 e 96b LADI)335
 
-1 Le casse conservano i loro libri giustificativi contabili per 10 anni e gli atti sui casi
+1 Le casse conservano i loro libri giustificativi contabili per dieci anni e gli atti sui
 
-assicurativi per almeno 5 anni dopo la fine del termine quadro per la riscossione
-della prestazione.
+casi assicurativi per almeno cinque anni dopo la fine del termine quadro per la
+riscossione della prestazione.
 2 Gli atti su casi chiusi possono essere conservati sotto forma di registrazioni su sup-
 
 porti di immagini o di dati. Le registrazioni devono riprodurre fedelmente i documenti originali.
@@ -4772,17 +4767,17 @@ dell’11 set. 2002 (RU 2002 3945).
 
 70
 
-837.02
+Ordinanza sull’assicurazione contro la disoccupazione
 
-OADI
+837.02
 
 4 In caso di scioglimento della cassa, il titolare è responsabile della debita conserva-
 
 zione degli atti. In difetto di titolare, la cassa designa, nella decisione di liquidazione, una persona o un ente responsabile della debita conservazione degli atti.
-5 Al più tardi dopo 10 anni, gli atti e le registrazioni su supporti di immagini e di dati
+5 Al più tardi dopo dieci anni, gli atti e le registrazioni su supporti di immagini e di
 
-contenenti indicazioni personali, devono essere distrutti. È fatto salvo l’obbligo di
-deposito dei documenti negli archivi pubblici.
+dati contenenti indicazioni personali, devono essere distrutti. È fatto salvo l’obbligo
+di deposito dei documenti negli archivi pubblici.
 6 Le casse sono responsabili della registrazione degli atti da conservare su supporti
 
 di immagini e di dati. Se delegano tale compito a un servizio centrale, occorre designare una cassa che assuma l’intera responsabilità. Quest’ultima emana un regolamento per il trattamento, contenente le disposizioni prescritte dalla legislazione
@@ -4912,7 +4907,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 72
 
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 837.02
 
@@ -5051,7 +5046,7 @@ l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008
 
 837.02
 
-OADI
+Ordinanza sull’assicurazione contro la disoccupazione
 
 Allegato357
 (art. 41c cpv. 9)
@@ -5082,8 +5077,8 @@ Neuchâtel
 
 120
 
-1° gennaio 2010–
-28 febbraio 2010
+1° marzo 2010–
+31 agosto 2010
 
 Cantone di Vaud
 
@@ -5096,10 +5091,9 @@ Cantone di Vaud
 
 357
 
-Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Nuovo testo giusta il n. I
-dell’O del 19 ago. 2009 (RU 2009 4237). Aggiornato dal n. I delle O del 14 ott. 2009
-(RU 2009 5267), dell'11 nov. 2009 (RU 2009 5859) e del 27 nov. 2009, in vigore dal
-1° gen. 2010 (RU 2009 6561).
+Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dal n. I delle O
+del 14 ott. 2009 (RU 2009 5267), dell'11 nov. 2009 (RU 2009 5859) e del 17 feb. 2010,
+in vigore dal 1° mar. 2010 (RU 2010 669).
 
 75
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100101-fr-pdf-a.pdf"
+version: "2010-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er janvier 2010)
+du 31 août 1983 (Etat le 1er mars 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -5331,7 +5331,7 @@ Canton de Neuchâtel
 120
 
 1er janvier 2010–
-28 février 2010
+31 août 2010
 
 Canton de Vaud
 
@@ -5344,10 +5344,9 @@ Canton de Vaud
 
 363
 
-Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon
-le ch. I de l’O du 19 août 2009 (RO 2009 4237). Mise à jour selon le ch. I des O du
-14 oct. 2009 (RO 2009 5267), du 11 nov. 2009 (RO 2009 5859) et du 27 nov. 2009, en
-vigueur depuis le 1er janv. 2010 (RO 2009 6561).
+Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le
+ch. I des O du 14 oct. 2009 (RO 2009 5267), du 11 nov. 2009 (RO 2009 5859)
+et du 17 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 669).
 
 79
 
