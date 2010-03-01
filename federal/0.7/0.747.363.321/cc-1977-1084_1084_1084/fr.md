@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2009-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20091201/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20091201-fr-xml.xml"
+version: "2010-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20100302/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20100302-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 1<sup>er</sup> décembre 2009)
+(État le 2 mars 2010)
 
 Les parties à la présente Convention,
 
@@ -1006,7 +1006,7 @@ Annexe IV
 - a) morceau de toile de couleur orange soit avec un carré et un cercle de couleur noire soit avec un autre symbole approprié (pour repérage aérien);
 - b) colorant.
 
-Champ d’application le 28 mai 2008
+Champ d’application le 2 mars 2010
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -1105,6 +1105,7 @@ Champ d’application le 28 mai 2008
 | Kenya | 15 décembre | 1992 A | 15 décembre | 1992 |
 | Koweït | 4 juin | 1979 | 4 juin | 1979 |
 | Lettonie | 20 mai | 1992 A | 20 mai | 1992 |
+| Liban | 10 novembre | 2008 A | 10 novembre | 2008 |
 | Libéria | 28 décembre | 1973 A | 15 juillet | 1977 |
 | Libye | 28 avril | 2005 A | 28 avril | 2005 |
 | Lituanie | 4 décembre | 1991 A | 4 décembre | 1991 |
@@ -1119,6 +1120,7 @@ Champ d’application le 28 mai 2008
 | Moldova | 11 octobre | 2005 A | 11 octobre | 2005 |
 | Monaco | 18 janvier | 1977 A | 15 juillet | 1977 |
 | Mongolie | 26 juin | 2002 A | 26 juin | 2002 |
+| Monténégro | 3 juin | 2006 S | 3 juin | 2006 |
 | Mozambique | 30 octobre | 1991 A | 30 octobre | 1991 |
 | Myanmar | 11 novembre | 1987 A | 11 novembre | 1987 |
 | Namibie | 27 novembre | 2000 A | 27 novembre | 2000 |
@@ -1171,11 +1173,13 @@ Champ d’application le 28 mai 2008
 | Suède | 28 avril | 1975 | 15 juillet | 1977 |
 | Suisse | 30 décembre | 1975 | 15 juillet | 1977 |
 | Syrie | 16 février | 1976 A | 15 juillet | 1977 |
+| Tanzanie | 16 mai | 2006 A | 16 mai | 2006 |
 | Thaïlande | 6 août | 1979 A | 6 août | 1979 |
 | Togo | 19 juillet | 1989 A | 19 juillet | 1989 |
 | Tonga | 12 avril | 1977 A | 15 juillet | 1977 |
 | Trinité-et-Tobago | 15 février | 1979 A | 15 février | 1979 |
 | Tunisie | 1<sup>er</sup> février | 1978 A | 1<sup>er</sup> février | 1978 |
+| Turkménistan | 4 février | 2009 A | 4 février | 2009 |
 | Turquie | 16 mai | 1980 A | 16 mai | 1980 |
 | Tuvalu | 22 août | 1985 S | 1<sup>er</sup> octobre | 1978 |
 | Ukraine | 5 mars | 1993 A | 5 mars | 1993 |
