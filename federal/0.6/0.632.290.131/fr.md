@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accord complémentaire du 20 juillet 1972 à l'«Accord concernant les produits horlogers entre la Confédération suisse et la CEE ainsi que les États membres»"
 lang: "fr"
-version: "2009-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091103-fr-pdf-a.pdf"
+version: "2010-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20100302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20100302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 27 septembre 19721
 Instrument de ratification déposé par la Suisse le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 3 novembre 2009)
+(Etat le 2 mars 2010)
 
 Le Conseil fédéral suisse,
 d’une part,
@@ -263,7 +263,7 @@ Nouvelle teneur selon le ch. I 1 de la D de la Commission mixte horlogère du 4 
 du 4 oct. 2005 (RO 2005 4683), les modifications entrées en vigueur le 11 oct. 2005
 (RO 2005 4701), le 30 août 2007 (RO 2007 4123), le 15 janv. 2008 (RO 2008 93), le
 25 nov. 2008 (RO 2008 5397 6259), le 4 août 2009 (RO 2009 3881), le 27 oct. 2009
-(RO 2009 5289) et le 3 nov. 2009 (RO 2009 5381).
+(RO 2009 5289) le 3 nov. 2009 (RO 2009 5381) et le 2 mars 2010 (RO 2010 791).
 
 5
 
@@ -475,7 +475,7 @@ Quartz analogique, 3 aiguilles, date
 Quartz analogique, 3 aiguilles, date, jour
 Quartz analogique, 3 aiguilles, date, diurne et nocturne
 Chronographe quartz analogique avec compteurs en secondes et
-minutes par tranches de 30 minutes durant 5 heures + date par
+minutes par tranches de 30 minutes durant 5 heures  date par
 quantième et jour par aiguille - hauteur 4,3 mm.
 Quartz analogique, 2 aiguilles
 Quartz analogique, 2 aiguilles
@@ -850,21 +850,21 @@ Tarifs douaniers
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 
 Hanhart GmbH
-19″ 111
-19″ 112
-19″ 115
-19″ 116
-19″ 121
-19″ 122
-19″ 125
-19″ 126
-19″ 141
-19″ 152
-19″ 164
-19″ 174
-19″ 185
-19″ 135
-19″ 137
+19 111
+19 112
+19 115
+19 116
+19 121
+19 122
+19 125
+19 126
+19 141
+19 152
+19 164
+19 174
+19 185
+19 135
+19 137
 
 Compteur simple capacité, 15/30 min., Echap. à goupilles
 Compteur simple capacité, 15/30 min., Echap. à goupilles
@@ -1118,9 +1118,21 @@ FW98 RETRO 16 1/2
 FW98 REGUL 16 1/2
 FW98WT
 
-12
+16 1/2
+
+FW98-SAT
 
 16 1/2
+
+FW98-GD31
+
+16 1/2
+
+FW98S&24H
+
+16 1/2
+
+12
 
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm, heure/minute centrale, petite seconde à 6 h, indicateur de réserve
 de marche à 11 h
@@ -1135,3 +1147,12 @@ heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
 compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale, compteur de minute à 12 h, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+tige 3 heures, indication de l'heure et minute par satellite,
+petite seconde à 6 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+tige 3 heures, indication heure/minute centrale, petite seconde
+à 6 heures, grande date 31/01 sur 2 guichets à 12 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.50 mm,
+tige 3 heures, indication de l'heure/minute centrale, petite seconde
+à 6 heures, version soignée et indication 12 et 24 heures
