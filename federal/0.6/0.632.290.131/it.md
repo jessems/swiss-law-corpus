@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Accordo complementare del 20 luglio 1972 all'Accordo concernente i prodotti orologieri fra la Confederazione Svizzera e la Comunità Economica Europea nonché i suoi Stati membri"
 lang: "it"
-version: "2009-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091103-it-pdf-a.pdf"
+version: "2010-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20100302/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20100302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 27 settembre 19722
 Istrumento di ratificazione depositato dalla Svizzera il 21 dicembre 1972
 Entrato in vigore il 1° gennaio 1973
 
-(Stato 3 novembre 2009)
+(Stato 2 marzo 2010)
 
 Il Consiglio federale svizzero
 da una parte,
@@ -275,9 +275,9 @@ Nuovo testo giusta il n. I 1 della Dec. della Commissione mista orologiera del 4
 (RU 1994 3149). Aggiornato dalle modifiche del 1996 (RU 1996 2866), del 1999 (RU 1999
 1405), del 1° lug. 1999 (RU 2000 82), del 2002 (RU 2002 81 454), dalle modifiche entrate
 in vigore il 30 ago. 2005 (RU 2005 4391), il 4 ott. 2005 (RU 2005 4683), l’11 ott. 2005
-(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123), il 15 gen. 2008 (RU 2008 93), il
-25 nov. 2008 (RU 2008 5397 6259), il 4 ago. 2009 (RU 2009 3881), il 27 ott. 2009
-(RU 2009 5289) e il 3 nov. 2009 (RU 2009 5381).
+(RU 2005 4701), il 30 ago. 2007 (RU 2007 4123), il 15 gen. 2008 (RU 2008 93), il 25 nov.
+2008 (RU 2008 5397 6259), il 4 ago. 2009 (RU 2009 3881), il 27 ott. 2009 (RU 2009 5289),
+il 3 nov. 2009 (RU 2009 5381) e il 2 mar. 2010 (RU 2010 791).
 
 5
 
@@ -437,7 +437,7 @@ ISA K62/10 63/4×8
 et 20/6
 ISA K62/310 63/4×8
 ISA K62/320 63/4×8
-ISA–K63/302–13″
+ISA–K63/302–13
 ISA 369/11 63/4×8
 ISA 389/11 83/4
 ISA 389/31 83/4
@@ -1122,9 +1122,21 @@ FW98 RETRO 16 1/2
 FW98REGUL 16 1/2
 FW98WT
 
-12
+16 1/2
+
+FW98-SAT
 
 16 1/2
+
+FW98-GD31
+
+16 1/2
+
+FW98S&24H
+
+16 1/2
+
+12
 
 Quartz 6 aiguilles, avec affichage des heures,
 minutes, secondes, date à guichet, chronographe
@@ -1169,3 +1181,12 @@ Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
 compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale,
 compteur de minute à 12 h, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+tige 3 heures, indication de l'heure et minute par satellite,
+petite seconde à 6 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+tige 3 heures, indication heure/minute centrale, petite seconde
+à 6 heures, grande date 31/01 sur 2 guichets à 12 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.50 mm,
+tige 3 heures, indication de l'heure/minute centrale, petite seconde à
+6 heures, version soignée et indication 12 et 24 heures

@@ -4,8 +4,8 @@ sr: "0.632.290.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153"
 title: "Ergänzendes Abkommen vom 20. Juli 1972 zum «Abkommen betreffend die Erzeugnisse der Uhrenindustrie zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft und ihren Mitgliedstaaten» (mit Beilage)"
 lang: "de"
-version: "2009-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20091103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20091103-de-pdf-a.pdf"
+version: "2010-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3319_3373_3153/20100302/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3319_3373_3153-20100302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1972
 In Kraft getreten für die Schweiz am 1. Januar 1973
 Abgeschlossen am 20. Juli 1972
 
-(Stand am 3. November 2009)
+(Stand am 2. März 2010)
 
 Der Schweizerische Bundesrat
 einerseits,
@@ -232,7 +232,6 @@ France Ebauches
 13 FE 5618
 51/2–63/4 FE 5020
 51/2–63/4 FE 5120
-51/2–63/4 FE 5124
 8
 
 Ancre, sans seconde, 21 600 A/h
@@ -255,22 +254,23 @@ Ancre, automatique, seconde au centre, mois et date, 21 600 A/h
 Ancre, automatique, seconde au centre, jour et date, 21 600 A/h
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde
-Quartz analogique, sans minute, sans seconde, heure sur 24 h
 
-Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994 (AS 1994
-3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999 (AS 1999 1405), der
-Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002 (AS 2002 81 454), der am
-30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391), der am 4. Okt. 2005 in Kraft
-getretenen Änd. (AS 2005 4683), der am 11. Okt. 2005 in Kraft getretenen Änd.
-(AS 2005 4701), der am 30. Aug. 2007 in Kraft getretenen Änd. (AS 2007 4123), der
-am 15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93), der am 25. Nov. 2008 in Kraft
-getretenen Änd. (AS 2008 5397 6259), der am 4. Aug. 2009 in Kraft getretenen Änd.
-(AS 2009 3881), der am 27. Okt. 2009 in Kraft getretenen Änd. (AS 2009 5289) sowie
-der am 3. Nov. 2009 in Kraft getretenen Änd. (AS 2009 5381).
+Fassung gemäss Ziff. I 1 des Ergänzenden Abkommens vom 4. Mai 1994
+(AS 1994 3149). Bereinigt gemäss Änd. 1996 (AS 1996 2866), Änd. 1999
+(AS 1999 1405), der Änd. vom 1. Juli 1999 (AS 2000 82), der Änd. von 2002
+(AS 2002 81 454), der am 30. Aug. 2005 in Kraft getretenen Änd. (AS 2005 4391),
+der am 4. Okt. 2005 in Kraft getretenen Änd. (AS 2005 4683), der am 11. Okt. 2005 in
+Kraft getretenen Änd. (AS 2005 4701), der am 30. Aug. 2007 in Kraft getretenen Änd.
+(AS 2007 4123), der am 15. Jan. 2008 in Kraft getretenen Änd. (AS 2008 93), der am
+25. Nov. 2008 in Kraft getretenen Änd. (AS 2008 5397 6259), der am 4. Aug. 2009 in
+Kraft getretenen Änd. (AS 2009 3881), der am 27. Okt. 2009 in Kraft getretenen Änd.
+(AS 2009 5289), der am 3. Nov. 2009 in Kraft getretenen Änd. (AS 2009 5381) sowie
+der am 2. März 2010 in Kraft getretenen Änd. (AS 2010 791).
 
 5
 
 0.632.290.131
+51/2–63/4 FE 5124
 51/2–63/4 FE 5130
 51/2–63/4 FE 5180
 51/2–63/4 FE 5184
@@ -325,13 +325,12 @@ der am 3. Nov. 2009 in Kraft getretenen Änd. (AS 2009 5381).
 111/2 FE 7229
 111/2 FE 7234
 111/2 FE 7237
-111/2 FE 11021
-111/2 FE 11030
 
 6
 
 Zolltarife
 
+Quartz analogique, sans minute, sans seconde, heure sur 24 h
 Quartz analogique, seconde au centre
 Quartz analogique, sans seconde, mise à l’heure électrique
 Quartz analogique, sans seconde, heure sur 24 h mise à l’heure
@@ -389,12 +388,12 @@ Quartz analogique, seconde au centre, date et phases de lune
 Quartz analogique, date et deuxième fuseau à aiguille
 Quartz analogique, seconde au centre, date, double indication de
 l’heure (12 et 24)
-Quartz analogique, sans seconde, date
-Quartz analogique, seconde au centre
 
 Erzeugnisse der Uhrenindustrie –
 Ergänzendes Abkommen mit der EWG
 
+111/2 FE 11021
+111/2 FE 11030
 111/2 FE 11031
 111/2 FE 11032
 111/2 FE 11522
@@ -412,6 +411,8 @@ FE 3 DA
 
 0.632.290.131
 
+Quartz analogique, sans seconde, date
+Quartz analogique, seconde au centre
 Quartz analogique, seconde au centre, date
 Quartz analogique, seconde au centre, jour et date
 Quartz analogique, seconde au centre, jour et date
@@ -433,38 +434,38 @@ ISA 138/103–83/4’’’
 
 Quartz analog mit Mittelsekunde und Datum - Höhe 1,95 mm auf
 Brücke
-ISA 268/310 63/4×8
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
-Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
+ISA 268/310 63/4×8
 ISA 268/320 63/4×8
+Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 ISA K62/10 et 20/6 63/4×8 Quartz analogique, 2 aiguilles
 ISA K62/310 63/4×8
 Quartz analogique, 2 aiguilles, électroset par poussoir latéral
-Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 ISA K62/320 63/4×8
-ISA K63/302 13″
+Quartz analogique, 2 aiguilles, électroset poussoir fond de boîtier
 Analog-Quartz für 3 Zeiger und digital (LCD) Multifunktion mit
+ISA K63/302 13
 Wecker
 ISA 369/11 63/4×8
 Quartz analogique, 3 aiguilles
-ISA 389/11 83/4
 Quartz analogique, 3 aiguilles
+ISA 389/11 83/4
 ISA 389/31 83/4
 Quartz analogique, 3 aiguilles, date
-Quartz analogique, 3 aiguilles, date, jour
 ISA 389/41 83/4
+Quartz analogique, 3 aiguilles, date, jour
 ISA 389/81 83/4
 Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 307/30 101/2
 Quartz analogique, 3 aiguilles, date
-Quartz analogique, 3 aiguilles, date, jour
 ISA 307/40 101/2
+Quartz analogique, 3 aiguilles, date, jour
 ISA 307/80 101/2
 Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 317/30 111/2
 Quartz analogique, 3 aiguilles, date
-Quartz analogique, 3 aiguilles, date, jour
 ISA 317/40 111/2
+Quartz analogique, 3 aiguilles, date, jour
 ISA 317/80 111/2
 Quartz analogique, 3 aiguilles, date, diurne et nocturne
 ISA 8162–111/2’’’
@@ -472,38 +473,36 @@ Chronograph Quartz Analog mit Sekunden und Minuten Zeigerzähler aus Fraktionen 
 Datum pro Montastage und Tage pro Zeiger - Höhe 4,3 mm.
 ISA 125–73/4 51/2
 Quartz analogique, 2 aiguilles
-Quartz analogique, 2 aiguilles
 ISA 127–73/4
-122/133–73/4
+Quartz analogique, 2 aiguilles
 Quartz analogique, 2 aiguilles date
+122/133–73/4
 128/1331–83/4
 Quartz analogique, 2 aiguilles date
-Quartz analogique, 3 aiguilles
 138/101–83/4
-120/1331–101/2
+Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles date
+120/1331–101/2
 130/103–101/2
 Quartz analogique, 3 aiguilles date
-GMT alarme date réserve de marche quartz analogique
 8153–111/2
-8155–111/2
+GMT alarme date réserve de marche quartz analogique
 Alarme date réserve de marche quartz analogique
+8155–111/2
 8154/220–111/2
 Chronographe quartz alarme analogique avec compteur 1/5 de
 seconde et 30 minutes date et jour par aiguille
 Chronographe quartz analogique avec compteur 1/5 de seconde et
 8161/201–111/2
 30 minutes date
-Chronographe quartz analogique avec compteur 1/5 de seconde et
 8161/202–111/2
-30 minutes date par aiguille
-8161/204–111/2
 Chronographe quartz analogique avec compteur 1/5 de seconde et
-30 minutes date et indicateur de phase de lune
+30 minutes date par aiguille
 
 7
 
 0.632.290.131
+8161/204–111/2
 257/130–51/2
 J326/101–63/4 8
 J326/130–63/4 8
@@ -596,9 +595,6 @@ K83-104
 8270
 8271
 8272
-1198-105
-9001-1300
-9001-7300
 
 11 ½
 11 ½
@@ -606,14 +602,13 @@ K83-104
 11 ½
 11 ½
 11 ½
-13
-14
-14
 
 8
 
 Zolltarife
 
+Chronographe quartz analogique avec compteur 1/5 de seconde et
+30 minutes date et indicateur de phase de lune
 Quartz analogique, 2 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 2 aiguilles
@@ -670,14 +665,19 @@ Chronographe quartz analogique, 3 aiguilles, date, alarme sport.
 Chronographe quartz analogique, régate, date, alarme.
 Chronographe quartz analogique football, date.
 Chronographe quartz analogique marée, date.
-Quartz analogique, 3 aiguilles, date, jour.
-Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
-Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
 
 Erzeugnisse der Uhrenindustrie –
 Ergänzendes Abkommen mit der EWG
 
-9002-1300 14
+1198-105
+9001-1300
+9001-7300
+9002-1300
+
+13
+14
+14
+14
 
 0.632.290.131
 
@@ -717,6 +717,9 @@ Ergänzendes Abkommen mit der EWG
 
 51/2 x 73/4
 
+Quartz analogique, 3 aiguilles, date, jour.
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
+Quartz anadigit multifonctions, 2 aiguilles, chrono, alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
 alarme, LCD
 Quartz anadigit multifonctions, 2 aiguilles, mode boussole, chrono,
@@ -807,18 +810,12 @@ Société Parrenin
 63/4–8 HP 6060
 63/4–8 HP 6653
 83/4 HP 6870
-83/4 HP 6871
-101/2 HP 6881
-101/2 HP 6884
 
 Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
 Quartz analogique, sans seconde
 Quartz analogique, sans seconde, épaisseur 2,75 mm
 Quartz analogique, 3 aiguilles, épaisseur 2,85 mm
 Quartz analogique, seconde au centre
-Quartz analogique, seconde au centre, date
-Quartz analogique, 3 aiguilles
-Quartz analogique, 3 aiguilles, phase de lune
 
 9
 
@@ -826,6 +823,9 @@ Quartz analogique, 3 aiguilles, phase de lune
 
 Zolltarife
 
+83/4 HP 6871
+101/2 HP 6881
+101/2 HP 6884
 111/2 HP 6640 B
 111/2 HP 6641 B
 111/2 HP 6641 B
@@ -839,6 +839,9 @@ Zolltarife
 131/2 HP 3640 D
 131/2 HP 3641 D
 
+Quartz analogique, seconde au centre, date
+Quartz analogique, 3 aiguilles
+Quartz analogique, 3 aiguilles, phase de lune
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles
 Quartz analogique, 3 aiguilles et date
@@ -853,21 +856,21 @@ Echappement à chevilles, trotteuse centrale, 18 000 A/h
 Echappement à chevilles, trotteuse centrale, calendrier, 18 000 A/h
 
 Hanhart GmbH
-19″ 111
-19″ 112
-19″ 115
-19″ 116
-19″ 121
-19″ 122
-19″ 125
-19″ 126
-19″ 141
-19″ 152
-19″ 164
-19″ 174
-19″ 185
-19″ 135
-19″ 137
+19 111
+19 112
+19 115
+19 116
+19 121
+19 122
+19 125
+19 126
+19 141
+19 152
+19 164
+19 174
+19 185
+19 135
+19 137
 
 Compteur simple capacité 15/30 min Echap. à goupilles
 Compteur simple capacité 15/30 min Echap. à goupilles
@@ -951,11 +954,11 @@ Glashütte
 Ancre automatique, hauteur 4,2 mm, 22 rubis
 
 Gesellschaft Comexhor Feba
-63/4×8″ 6235
+63/48 6235
 
 Quartz analog. mit Mittelsekunde angetrieben mit 120 Schritt/min.
 mit Kräftepaar verstärkt
-Quartz analog. mit runden Support ∅ 26,2 mm für runde Platte
+Quartz analog. mit runden Support  26,2 mm für runde Platte
 angetrieben mit 120 Schritt/min. mit Kräftepaar verstärkt
 Quartz analog. Mittelsekunde und Datum
 Quartz analog. ohne Sekunde mit Datum
@@ -963,12 +966,12 @@ Quartz analog. ohne Sekunde mit Datum
 Quartz analog. ohne Sekunde mit Datum
 Quartz analog. ohne Sekunde mit Datum
 
-63/4×8″ 62351
-83/4″ 2831
-73/4″ 2721
-83/4″ 2821
-101/2″ 2021
-111/2″ 2121
+63/48 62351
+83/4 2831
+73/4 2721
+83/4 2821
+101/2 2021
+111/2 2121
 
 Société TECHNOTIME
 TT 5820–51/2×63/4
@@ -1123,9 +1126,16 @@ FW98 RETRO 16 1/2
 FW98REGUL 16 1/2
 FW98WT
 
-12
+16 1/2
+
+FW98-SAT
 
 16 1/2
+
+FW98-GD31 16 1/2
+FW98S&24H 16 1/2
+
+12
 
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
 heure/minute centrale, petite seconde à 6h, indicateur de réserve
@@ -1143,3 +1153,12 @@ heure centrale, minute rétrograde à 12 h, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
 compteur d’heure à 12 h, minute centrale, petite seconde à 6 h
 Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50, heure centrale, compteur de minute à 12 h, petite seconde à 6 h
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.50 mm,
+tige 3 heures, indication de l'heure et minute par satellite,
+petite seconde à 6 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 5.90 mm,
+tige 3 heures, indication heure/minute centrale, petite seconde
+à 6 heures, grande date 31/01 sur 2 guichets à 12 heures
+Mouvement mécanique 17 rubis, 37.20 mm, H. 4.50 mm,
+tige 3 heures, indication de l'heure/minute centrale, petite seconde
+à 6 heures, version soignée et indication 12 et 24 heures
