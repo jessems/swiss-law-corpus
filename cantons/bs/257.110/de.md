@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12111/de"
+version: "2010-03-07"
+source: "https://www.lexfind.ch/tolv/12114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ SG 257.100.
 lit. sbis eingefügt durch RRB vom 16. 2 1999 (wirksam seit 21. 2. 1999).
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -163,7 +163,7 @@ und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) vom 25. 
 Art. 105;
 
 3
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -252,7 +252,7 @@ seit 1. 1. 2008); lit. h (beigefügt durch den vorgenannten RRB vom 20. 2. 2001)
 in der Fassung des erstgenannten RRB vom 3. 6. 2003.
 
 5
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -320,7 +320,7 @@ Anhang zu § 2 Abs. 2 der Verordnung über die Verfolgung von Straftaten durch V
 Die folgenden Behörden untersuchen und verzeigen im Verzeigungsverfahren aus dem eidgenössischen, kantonalen und kommunalen Recht die folgenden Übertretungen:
 
 7
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 1.7)
@@ -393,11 +393,13 @@ vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110)
 Ziff. 2.1.3. und 2.1.4. in der Fassung von § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.1.5. aufgehoben durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.1.6. aufgehoben durch RRB vom 16. 2. 1999 (wirksam seit 21. 2.
 1999; Ziff. 2.2.1. geändert duch RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999)
 und geändert duch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006) und geändert
-durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.2.3. und 2.2.4.bis gestrichen resp. eingefügt resp. geändert durch RRB vom 29. 8. 2006 (wirksam
-seit 7. 9. 2006); Ziff. 2.2.5. aufgehoben durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.2.6., 2.2.7. und 2.2..8. in der Fassung des resp. gestrichen
-resp. geändert durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006); Ziff. 2.2.9.
-gestrichen durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.2.11. und
-2.2.12. gestrichen durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
+durch § 3 Ziff. 29 der vorerwähnten ZuständigkeitsV und geändert durch RRB
+vom 2. 3. 2010 (wirksam seit 7. 3. 2010); Ziff. 2.2.3. und 2.2.4.bis gestrichen resp.
+eingefügt resp. geändert durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006);
+Ziff. 2.2.5. aufgehoben durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV;
+Ziff. 2.2.6., 2.2.7. und 2.2..8. in der Fassung des resp. gestrichen resp. geändert
+durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006); Ziff. 2.2.9. gestrichen
+durch § 3 Ziff. 29 der vorewähnten ZuständigkeitsV; Ziff. 2.2.11. und 2.2.12. gestrichen durch RRB vom 29. 8. 2006 (wirksam seit 7. 9. 2006).
 
 8
 
@@ -430,7 +432,6 @@ vom 15. Juni 1978 (253.100):
 § 57 über öffentliche Brunnen,
 § 60 über Grenzzeichen,
 § 61 über Gefährdung durch Gegenstände und Flüssigkeiten,
-§ 62 über gesundheitswidriges Wohnen,
 § 69 über Gewerbebetriebe,
 § 86 über baupolizeiliche Bestimmungen und Sicherungsmassnahmen, bei Bauten,
 § 91 über Natur- und Landschaftsschutz; Schädlingsbekämpfung,
@@ -463,7 +464,7 @@ Ziff. 2.2.2., 5.2.3., 6.2.18. und 9.2.1.: Dieses G ist aufgehoben. Massgebend is
 jetzt das G betreffend das Halten von Hunden (Hundegesetz) vom 14. 12. 2006.
 
 9
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 2.2.10.
@@ -618,7 +619,7 @@ Ziff. 29 der vorerwähnten ZuständigkeitsV; Ziff. 5.1.18. in der Fassung von §
 Ziff. 29 der vorerwähnten ZuständigkeitsV.
 
 11
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 5.1.7.
@@ -732,7 +733,7 @@ einzukassieren:
 5.2.2.
 
 13
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -863,15 +864,17 @@ Art. 37;
 
 257.110
 
-Ziff. 6 Titel sowie Ziff. 6.1.3., 6.1.4.bis, 6.2.19., 6.2.22., 6.2.23 in der Fassung des
+Ziff. 6: Titel sowie Ziff. 6.1.3., 6.1.4.bis, 6.2.19., 6.2.22., 6.2.23 in der Fassung des
 resp. eingefügt resp. gestrichen resp. geändert durch RRB vom 29. 8. 2006
 (wirksam seit 7. 9. 2006); Ziff. 6.1.2.bis, 6.1.2.ter, 6.1.2.quater und 6.1.2.quinquies beigefügt durch RRB vom 8. 7. 2008 (wirksam seit 13. 7. 2008); dadurch wurde
 Ziff. 6.1.2.bis (eingefügt durch RRB vom 29. 8. 2006) zu Ziff. 6.1.2.sexies; Ziff. 6.2.1.
-geändert durch vorerwähnten RRB vom 8. 7. 2008; Ziff. 6.2.2. in der Fassung
-und Ziff. 6.2.5., 6.2.7. und 6.2.8. aufgehoben durch RRB vom 15. 6. 1999 (wirksam seit 20. 6. 1999).
+geändert durch vorerwähnten RRB vom 8. 7. 2008 und geändert durch RRB
+vom 2. 3. 2010 (wirksam seit 7. 3. 2010); Ziff. 6.2.2. in der Fassung und Ziff.
+6.2.5., 6.2.7. und 6.2.8. aufgehoben durch RRB vom 15. 6. 1999 (wirksam seit
+20. 6. 1999).
 
 15
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -921,6 +924,7 @@ vom 15. Juni 1978 (253.100):
 privatem Grund,
 § 27 Abs. 1 über öffentliches Baden,
 § 53 über öffentliche Versicherungen,
+§ 62 über gesundheitswidriges Wohnen,
 § 66 über Medizinalberufe,
 § 67 über Arzneien,
 § 87 über Halten gefährlicher Tiere;
@@ -1003,7 +1007,7 @@ Lebensmittel und Gebrauchsgegenstände vom 8. 7. 2008.
 20)
 
 17
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 6.2.18.
@@ -1127,7 +1131,7 @@ vom 4. Oktober 1991 (SR 921.0):
 Art. 43;
 
 19
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 7.1.15.
@@ -1262,7 +1266,7 @@ Ziff. 8.1. in der Fassung des RRB vom 16. 2. 1999 (wirksam seit 21. 2. 1999).
 25)
 
 21
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 
@@ -1404,7 +1408,7 @@ Ziff. 11. beigefügt durch RRB vom 20. 2. 2001 (wirksam seit 25. 2. 2001);
 Ziff. 11.1.1. in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 1. 1. 2008).
 
 23
-1. 1. 2010 83
+1. 5. 2010 84
 
 257.110
 12.31)
