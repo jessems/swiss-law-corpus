@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "914.110"
 title: "Verordnung zum Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/12661/de"
+version: "2010-03-07"
+source: "https://www.lexfind.ch/tolv/12662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3139"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Im Einladungsverfahren und im freihändigen Verfahren ist die Bestätigung auf V
 SG 914.100.
 
 1
-1. 1. 2009 81
+1. 5. 2010 84
 
 914.110
 
@@ -135,7 +135,7 @@ der Regel nicht als Anbieterin oder Anbieter am Verfahren teilnehmen.
 Ausnahmen müssen in der Ausschreibung bekannt gegeben werden.
 
 3
-1. 1. 2009 81
+1. 5. 2010 84
 
 914.110
 
@@ -209,7 +209,7 @@ b) bei Verträgen mit unbestimmter Laufzeit die monatliche Rate
 multipliziert mit 48.
 
 5
-1. 1. 2009 81
+1. 5. 2010 84
 
 914.110
 
@@ -303,7 +303,7 @@ In der Ausschreibung ist festzuhalten, ob die Gebühr bei Einreichung
 eines vollständigen Angebots zurückerstattet wird.
 
 7
-1. 1. 2009 81
+1. 5. 2010 84
 
 914.110
 
@@ -381,7 +381,7 @@ zu berichtigen.
 unzulässig.
 
 9
-1. 1. 2009 81
+1. 5. 2010 84
 
 914.110
 
@@ -393,8 +393,8 @@ iii. zuschlag
 Preis-Leistungs-Verhältnis.
 2
 Zur Wertung der Angebote sind neben dem Preis die wesentlichen
-wertbestimmenden Eigenschaften zu berücksichtigen wie etwa Qualität, Erfahrung, Kreativität, Infrastruktur, Lieferfristen, Ausführungsdauer, Betriebskosten, Rentabilität, Ästhetik, Zweckmässigkeit, technischer Wert, Umweltverträglichkeit, Kundendienst, technische Hilfe
-und Versorgungssicherheit.
+wertbestimmenden Eigenschaften zu berücksichtigen wie etwa Qualität, Erfahrung, Kreativität, Infrastruktur, Lieferfristen, Ausführungsdauer, Betriebskosten, Rentabilität, Ästhetik, Zweckmässigkeit, technischer Wert, Umweltverträglichkeit, Kundendienst, technische Hilfe,
+Versorgungssicherheit und Ausbildung von Lernenden.2)
 3
 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der
 Reihenfolge ihrer Bedeutung und entsprechend ihrer Gewichtung bekannt zu geben.
@@ -412,6 +412,10 @@ Anbieter für die Auftraggebenden schwerwiegende technische
 oder wirtschaftliche Nachteile hätte und
 d) wenn sie die Anbieterin oder der Anbieter zu den gleichen Bedingungen auszuführen bereit ist wie den Hauptauftrag.
 
+2)
+
+§ 30 Abs. 2 in der Fassung des RRB vom 4. 11. 2008 (wirksam seit 7. 3. 2010).
+
 10
 
 Beschaffungsverordnung
@@ -424,13 +428,13 @@ Beschaffungen des Kantons Basel-Stadt die Vorsteherinnen und Vorsteher der sachl
 2
 Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben vollziehen die Vorschriften über öffentliche Beschaffungen nach
 den speziellen Zuständigkeitsregelungen.
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.2) Die
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.3) Die
 Verordnung zum Gesetz betreffend die Vergabe von Arbeiten und Lieferungen durch die öffentliche Verwaltung (Submissionsverordnung)
 vom 19. April 1994 ist aufgehoben.
 
-2)
+3)
 
 Wirksam seit 16. 4. 2000.
 
 11
-1. 1. 2009 81
+1. 5. 2010 84
