@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "101.000"
 title: "Costituzione della Repubblica e Cantone Ticino"
 lang: "it"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/104427/it"
+version: "2010-03-07"
+source: "https://www.lexfind.ch/tolv/104432/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20038"
 format: "pdf"
 ---
@@ -66,8 +66,8 @@ Uguaglianza
 1Nessuno deve subire svantaggio o trarre privilegio per motivi di origine, razza, posizione
 Art. 7
 sociale, convinzione religiosa, filosofica, politica o stato di salute.
-2Donne e uomini sono uguali davanti alla legge.
 
+2Donne e uomini sono uguali davanti alla legge.
 3Per lavoro di pari valore donne e uomini ricevono retribuzione uguale.
 4Nella Costituzione, nelle leggi e nell’attività dello Stato le parole che si riferiscono all’uomo in genere
 
@@ -192,10 +192,11 @@ natura pubblica, mista o privata.
 3Il consorzio di Comuni è un ente di diritto pubblico costituito per l’esercizio di attività di pubblico interesse
 con statuto approvato dai Comuni e dal Consiglio di Stato.
 Fusione e divisione di Comuni
+1
+
 [1] 1
 Art. 20
 I Comuni non possono fondersi con altri Comuni o dividersi senza il consenso dei loro cittadini
-
 e l’approvazione del Gran Consiglio.
 2
 Il Cantone favorisce la fusione dei Comuni.
@@ -244,11 +245,14 @@ Art. 27
 conformità della Costituzione e delle relative leggi.
 2È escluso dai diritti politici l’interdetto per infermità o debolezza mentali e incapace di discernimento.
 2. diritto di voto
-1Il diritto di voto è il diritto di partecipare alle votazioni ed elezioni cantonali e comunali.
+[2] 1
 Art. 28
-2Esso comprende il diritto di sottoscrivere le domande di iniziativa, di referendum e di revoca del Consiglio
-di Stato.
-3Il diritto di voto si esercita nel Comune di domicilio, salvo eccezioni stabilite dalla legge.
+Il diritto di voto è il diritto di partecipare alle votazioni ed elezioni cantonali e comunali.
+2
+Esso comprende il diritto di sottoscrivere le domande di iniziativa, di referendum, di revoca del Consiglio di
+Stato e di revoca del Municipio.
+3
+Il diritto di voto si esercita nel Comune di domicilio, salvo eccezioni stabilite dalla legge.
 3. eleggibilità
 1È eleggibile a membro di un’autorità cantonale chi ha il diritto di voto a livello federale.
 Art. 29
@@ -259,12 +263,11 @@ Art. 29
 Art. 30
 Il ticinese all’estero acquista i diritti politici a diciotto anni compiuti. La legge ne disciplina
 l’esercizio.
-Segretezza
 
+Segretezza
 1Il segreto del voto è inviolabile.
 Art. 31
 2La legge provvede a impedire il controllo per garantire la libertà del cittadino.
-
 Dovere di votare
 Art. 32
 La partecipazione alle votazioni e alle elezioni è un dovere civico.
@@ -277,7 +280,10 @@ Informazione e agevolazione del voto
 Art. 34
 2L’esercizio del diritto di voto deve essere agevolato.
 TITOLO VI
-Elezioni, iniziativa popolare e referendum
+Elezioni, iniziativa popolare, referendum e revoca
+
+[3]
+
 Elezioni popolari
 1Sono eletti dal popolo in un unico circondario costituito dall’intero Cantone:
 Art. 35
@@ -292,7 +298,7 @@ a) il Consiglio comunale;
 b) il Municipio;
 c) il Sindaco.
 Elezioni di competenza del Gran Consiglio
-[2] 1
+[4] 1
 Art. 36
 Sono eletti dal Gran Consiglio:
 a) i giudici del Tribunale d’appello;
@@ -320,11 +326,11 @@ Art. 38
 Se il numero di ﬁrme è raggiunto, il Gran Consiglio esamina preliminarmente la ricevibilità della
 domanda di iniziativa, veriﬁcandone la conformità al diritto superiore, l’unità della forma e della materia e
 l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del risultato della domanda.
+
 3. forma della domanda
 1La domanda di iniziativa popolare può essere presentata in forma elaborata o generica.
 Art. 39
 2Nel primo caso, se non è accolta dal Gran Consiglio, la domanda viene sottoposta al voto popolare. Nel
-
 secondo caso, il Gran Consiglio è tenuto a elaborare il progetto nel senso della domanda.
 3Il Gran Consiglio può sottoporre contemporaneamente un controprogetto sulla stessa materia. In ogni caso
 l’iniziativa può essere ritirata.
@@ -364,17 +370,35 @@ revoca del Consiglio di Stato.
 anni dall’elezione integrale.
 3La raccolta delle ﬁrme deve avvenire entro sessanta giorni dalla data di pubblicazione sul Foglio uﬃciale
 della domanda di revoca.
+Revoca del Municipio
+[5] 1
+Art. 44a
+I cittadini del Comune aventi diritto di voto possono presentare al Consiglio di Stato la
+domanda di revoca del Municipio.
+2
+La domanda di revoca non può essere depositata né nel primo né nell’ultimo anno della legislatura.
+3
+La domanda di revoca del Municipio deve raccogliere l’adesione di almeno il 30% dei cittadini aventi diritto
+di voto, nel termine di sessanta giorni dalla sua pubblicazione all’albo comunale.
 Norme di applicazione
+[6]
 Art. 45
 La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni, di iniziativa, di
-referendum e di revoca del Consiglio di Stato.
+referendum, di revoca del Consiglio di Stato e di revoca del Municipio.
 Votazione
-1Le votazioni in materia di iniziativa, di referendum e di revoca del Consiglio di Stato devono aver
+[7]
+1
 Art. 46
-luogo entro sessanta giorni dalla pubblicazione nel Foglio uﬃciale del risultato della domanda,
+Le votazioni in materia di iniziativa, di referendum e di revoca del Consiglio di Stato devono
+aver luogo entro sessanta giorni dalla pubblicazione nel Foglio uﬃciale del risultato della domanda,
 rispettivamente dalla conclusione delle deliberazioni del Gran Consiglio.
-2La votazione popolare deve aver luogo in ogni caso al più tardi entro due anni dalla pubblicazione nel
+2
+La votazione popolare deve aver luogo in ogni caso al più tardi entro due anni dalla pubblicazione nel
 Foglio ufficiale del risultato della domanda di iniziativa.
+3
+La votazione in materia di revoca del Municipio deve avere luogo entro sessanta giorni dalla pubblicazione
+
+all’albo comunale del risultato della domanda.
 TITOLO VII
 Relazioni con la Confederazione, i Cantoni e i Paesi limitrofi
 Relazioni con la Confederazione e i Cantoni
@@ -386,7 +410,6 @@ Deputati al Consiglio degli Stati
 Art. 48
 I deputati al Consiglio degli Stati sono eletti ogni quattro anni contemporaneamente ai deputati al
 Consiglio nazionale, con la maggioranza assoluta al primo turno.
-
 Cooperazione transfrontaliera
 Art. 49
 Il Cantone agevola e promuove la cooperazione transfrontaliera.
@@ -434,13 +457,14 @@ Gran Consiglio
 Art. 57
 2Esso esercita l’alta vigilanza sul Consiglio di Stato e sui tribunali ed esercita gli attributi della sovranità che
 la Costituzione non riserva esplicitamente ad altra autorità.
+
 Elezione
 1Il Gran Consiglio è eletto in un unico circondario con il sistema proporzionale con facoltà ai
 Art. 58
 partiti di garantire la rappresentanza regionale.
 2La legge ne disciplina le modalità.
 Competenze
-[3] 1
+[8] 1
 Art. 59
 Il Gran Consiglio:
 a) stabilisce la sua organizzazione e le modalità per le discussioni e le decisioni;
@@ -448,8 +472,8 @@ b) verifica i poteri dei suoi membri;
 c) adotta, modifica o respinge i progetti di legge e di decreto legislativo;
 d) autorizza il prelevamento delle imposte e le spese;
 e) decide i programmi attribuitigli per legge, esamina quelli elaborati dal Consiglio di Stato e ne veriﬁca
-
 l’attuazione;
+f)
 stabilisce, su proposta del Consiglio di Stato, il bilancio preventivo delle entrate e delle spese del
 Cantone;
 g)
@@ -471,8 +495,6 @@ soggetta a referendum;
 r) esercita i diritti di iniziativa e referendum che la Costituzione federale attribuisce al Cantone.
 2A ciascun membro del Gran Consiglio spetta il diritto di iniziativa in materia di revisione parziale della
 Costituzione e in materia legislativa.
-f)
-
 Sedute
 1Il Gran Consiglio è convocato dal Consiglio di Stato in seduta costitutiva entro trenta giorni dalla
 Art. 60
@@ -503,7 +525,9 @@ C. Potere esecutivo
 Consiglio di Stato
 1Il Consiglio di Stato di cinque membri è l’autorità governativa ed esecutiva del Cantone.
 Art. 65
+
 2Esso dirige collegialmente gli aﬀari cantonali in base alle competenze previste dalla Costituzione e dalle
+
 leggi.
 Elezione
 1Il Consiglio di Stato è eletto in un unico circondario con il sistema proporzionale.
@@ -516,7 +540,6 @@ assegnatigli aumentato di uno, ritenuto:
 a) che al gruppo che ottiene il maggior quoziente è assegnato un ulteriore seggio;
 b) che l’operazione va ripetuta fino alla ripartizione di tutti i seggi.
 5La legge regola le modalità dell’elezione nel caso di una vacanza durante il periodo amministrativo, in
-
 particolare se un gruppo non propone il subentrante quando la lista dei candidati è esaurita.
 Ineleggibilità
 Art. 67
@@ -570,6 +593,7 @@ Consiglio.
 Presenza in Gran Consiglio
 Art. 72
 Il Consiglio di Stato assiste al completo o per delegazione alle sedute del Gran Consiglio.
+
 D. Potere giudiziario
 Tribunali
 1I tribunali esercitano il potere giudiziario.
@@ -581,17 +605,16 @@ Art. 74
 I tribunali hanno giurisdizione in materia civile, penale e amministrativa. A un tribunale possono
 essere affidate più giurisdizioni.
 Tribunali civili
-[4] 1
+[9] 1
 Art. 75
 La giurisdizione civile è esercitata:
 a) dai Giudici di pace;
-
 b) dai Pretori;
 c) dal Tribunale d’appello.
 2Le controversie di diritto commerciale, del lavoro e di locazione possono dalla legge essere attribuite ad
 altri tribunali.
 Tribunali penali
-[5] 1
+[10] 1
 Art. 76
 La giurisdizione penale è esercitata:
 a) dal Tribunale penale di prima istanza;
@@ -607,12 +630,12 @@ a) dal Tribunale amministrativo;
 b) dal Tribunale delle assicurazioni;
 c) dal Tribunale fiscale;
 d) dal Tribunale delle espropriazioni;
-[6]
+[11]
 e) …
 2Le decisioni di prima istanza possono essere affidate ad autorità amministrative.
 3La legge stabilisce l’autorità che decide i conflitti di competenza in materia di diritto amministrativo.
 Inchieste giudiziarie e pubblica accusa
-[7]
+[12]
 Art. 78
 La legge aﬃda a magistrati il compito di esperire l’inchiesta giudiziaria e di rappresentare la
 pubblica accusa.
@@ -627,7 +650,7 @@ Art. 80
 La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure, i requisiti di
 formazione professionale e l’età massima per i magistrati.
 Periodo di nomina ed elezione
-[8] [9] 1
+[13] [14] 1
 Art. 81
 Il periodo di nomina dei magistrati è di dieci anni.
 2
@@ -636,6 +659,7 @@ proporzionale negli altri casi.
 3
 La legge regola le nomine di competenza del Gran Consiglio.
 TITOLO IX
+
 Revisione della Costituzione
 Principio
 1La Costituzione può essere modificata in ogni tempo totalmente o parzialmente.
@@ -650,10 +674,9 @@ a) dal Consiglio di Stato;
 b) dal Gran Consiglio, con il voto della maggioranza dei suoi membri;
 c) da almeno diecimila cittadini aventi diritto di voto.
 2La raccolta delle ﬁrme deve avvenire entro sessanta giorni dalla data di pubblicazione nel Foglio uﬃciale
-
 della domanda di iniziativa.
 2. Procedura
-[10] 1
+[15] 1
 Art. 84
 Quando la proposta è di iniziativa popolare o del Gran Consiglio i cittadini aventi diritto di voto
 devono preliminarmente decidere, in un’unica votazione, se vogliono la revisione totale e se il progetto deve
@@ -695,13 +718,14 @@ progetto, i cittadini aventi diritto di voto devono decidere, in un’unica vota
 il controprogetto rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le
 proposte e di esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
 Termini
-[11]
+[16]
 1
 Art. 89
 Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque anni
 dalla pubblicazione nel Foglio ufficiale dei risultati della votazione preliminare.
 2
 Nel caso di revisione parziale, il Gran Consiglio deve concludere le deliberazioni entro 18 mesi dalla
+
 pubblicazione nel Foglio uﬃciale del risultato della domanda d’iniziativa popolare o dalla presentazione del
 messaggio relativo del Consiglio di Stato.
 Votazione
@@ -714,11 +738,10 @@ conclusione delle deliberazioni del Gran Consiglio o della Costituente.
 dalla pubblicazione nel Foglio ufficiale del risultato della domanda.
 TITOLO X
 Norme transitorie e finali
-
 Entrata in vigore
 1La Costituzione entra in vigore il primo gennaio dell’anno successivo a quello dell’approvazione
 Art. 91
-[12]
+[17]
 del popolo.
 2Da questa data la Costituzione della Repubblica e Cantone del Ticino del 4 luglio 1830, riordinata il 29
 ottobre 1967, è abrogata.
@@ -739,7 +762,7 @@ Art. 94
 Iniziative depositate e referendum promossi contro leggi e decreti legislativi approvati prima
 dell’entrata in vigore della Costituzione sono regolati dal vecchio diritto.
 Autorità e magistrati
-[13]
+[18]
 Art. 95
 Il vecchio diritto regola la durata in carica di autorità e magistrati nonché la loro sostituzione
 fino alla scadenza del periodo di elezione o di nomina.
@@ -755,43 +778,58 @@ Entrata in vigore: 1° gennaio 1998.
 Modifica dell’art. 20 cpv. 1, 3 e 4 (nuovo) approvata con votazione popolare del 25.9.2005:
 voti favorevoli 56'691, voti contrari 18'688 - BU 2005, 363.
 [2]
+Modiﬁca dell’art. 28 cpv. 2 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
+contrari 33'772 - BU 2011, 93.
+[3]
+Modiﬁca del sottotitolo approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti contrari
+33'772 - BU 2011, 93.
+
+[4]
+
 Modifica dell’art. 36 cpv. 1 lett. h) approvata con votazione popolare del 25.9.2005:
 voti favorevoli 59'745, voti contrari 14'775 - BU 2005, 363.
-[3]
+[5]
+Introduzione dell’art. 44a approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
+contrari 33'772 - BU 2011, 93.
+[6]
+Modiﬁca dell’art. 45 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti contrari
+33'772 - BU 2011, 93.
+[7]
+Introduzione dell’art. 46 cpv. 3 approvata con votazione popolare del 7 marzo 2010: voti favorevoli 47'602, voti
+contrari 33'772 - BU 2011, 93.
+[8]
 Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005:
 voti favorevoli 58'456, voti contrari 15'731 - BU 2005, 363.
-[4]
+[9]
 Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
 23’108 - BU 2008, 327. (RL 1.1.1.1.1)
-[5]
+[10]
 Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
 23’108 - BU 2008, 327. (RL 1.1.1.1.1)
-[6]
+[11]
 Abrogazione della lett. e) dell’art. 77 approvata con votazione popolare del 25.9.2005: voti favorevoli
 59'767, voti contrari 14'452; in vigore dal 14.7.2006 - BU 2006, 215.
-[7]
+[12]
 Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
 23’108 - BU 2008, 327. (RL 1.1.1.1.1)
-[8]
+[13]
 Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
 23’108 - BU 2008, 327. (RL 1.1.1.1.1)
-[9]
+[14]
 Modifica dell’art. 81 cpv. 1 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 42'139, voti contrari 33'912 in vigore dal 1.1.2006 - BU 2005, 365.
-
-[10]
-
+[15]
 Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 59'151, voti contrari 14'847 - BU 2005, 363.
-[11]
+[16]
 Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005:
 voti favorevoli 59'453, voti contrari 14'419 - BU 2005, 363.
-[12]
+[17]
 La Segreteria del Gran Consiglio, visto il regolamento sulle deleghe del 24 agosto 1994; visto l’esito della
 votazione popolare del 14 dicembre 1997,
 ordina:
 il testo della nuova Costituzione cantonale è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
 Cantone Ticino ed entra in vigore il 1° gennaio 1998.
-[13]
+[18]
 Norma transitoria approvata con votazione popolare del 1.6.2008: voti favorevoli 68’127, voti contrari
 23’108 - BU 2008, 327. (RL 1.1.1.1.1)
