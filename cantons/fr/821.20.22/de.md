@@ -1,173 +1,134 @@
 ---
 jurisdiction: "FR"
 number: "821.20.22"
-title: "Beschluss über klinische Versuche am Menschen"
+title: "Verordnung über die Ethikkommission für Forschung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26319/de"
+version: "2010-03-09"
+source: "https://www.lexfind.ch/tolv/26321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5757"
 format: "pdf"
 ---
 
 821.20.22
-Beschluss
-vom 12. September 1995
+Verordnung
+vom 9. März 2010
 
-über klinische Versuche am Menschen
+über die Ethikkommission für Forschung
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 2, 7, 8, 39 et 79 Abs. 1 des Sanitätsgesetzes vom
-6. Mai 1943;
-gestützt auf die Artikel 52 und 54ter der Ausführungsverordnung vom
-16. März 1948 zum Sanitätsgesetz;
-gestützt auf die Interkantonale Vereinbarung vom 3. Juni 1971 über die
-Kontrolle der Heilmittel;
-gestützt auf das Reglement der Interkantonalen Kontrollstelle für
-Heilmittel vom 18. November 1993 über die Heilmittel im klinischen
-Versuch;
-in Erwägung:
-Der Kanton Freiburg ist Mitglied der Interkantonalen Vereinigung für die
-Kontrolle der Heilmittel (die Interkantonale Vereinigung), die die
-Vereinheitlichung der Kontrolle der Heilmittel bezweckt. Die Konferenz
-der Interkantonalen Vereinigung verabschiedete am 18. November 1993
-ein Reglement über die Heilmittel im klinischen Versuch. Dieses bezweckt
-die Kontrolle der Heilmittel, die am Menschen erforscht werden. Dadurch
-soll der Schutz der Versuchspersonen gewährleistet und die Qualität der
-Ergebnisse sichergestellt werden. Als Heilmittel gelten die Arzneimittel,
-die für den Publikumsgebrauch bestimmten Heilvorrichtungen und die für
-die Verabreichung eines Arzneimittels gebrauchten Hilfsmittel.
-Zu den im Reglement festgelegten Voraussetzungen für die Durchführung
-von klinischen Versuchen gehört die Genehmigung durch die
-Ethikkommission für klinische Versuche. Die Kantone Neuenburg,
-Freiburg und Jura haben beschlossen, bei der Kontrolle der klinischen
-Versuche
-mit
-Heilmitteln
-und
-der
-Kontrolle
-jeglicher
-Forschungsuntersuchungen am Menschen zusammenzuarbeiten.
-Diese Forschungsuntersuchungen sind in unserem Kanton eher selten. Es
-handelt sich dabei um humanphysiologische und biochemische
-Untersuchungen, namentlich aufgrund von Blutentnahmen.
-1
-
-Klinische Versuche am Menschen – B
-
-821.20.22
-
-Auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+gestützt auf den Artikel 57 Abs. 4 des Bundesgesetzes vom 15. Dezember
+2000 über Arzneimittel und Medizinprodukte (HMG);
+gestützt auf den Artikel 29 Abs. 1 der Verordnung vom 17. Oktober 2001
+über klinische Versuche mit Heilmitteln (VKlin);
+gestützt auf den Artikel 69 Abs. 2 des Gesundheitsgesetzes vom 16.
+November 1999 (GesG);
+auf Antrag der Direktion für Gesundheit und Soziales und der Direktion für
+Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
-Zweck und Geltungsbereich
-Dieser Beschluss bezweckt die Kontrolle aller im Kanton an Menschen
-durchgeführten Forschungsuntersuchungen, um den Schutz der
-Versuchspersonen
-zu
-gewährleisten
-und
-die
-Qualität
-der
-Forschungsergebnisse sicherzustellen.
+Einsetzung und Zusammensetzung
+1 Es wird eine kantonale Ethikkommission (die Kommission) eingesetzt.
+2 Zu ihren Mitgliedern gehören mindestens drei Medizinerinnen oder
+Mediziner mit vertiefter Erfahrung in der Beurteilung der Wirksamkeit und
+Sicherheit von Heilmitteln oder in klinischen Versuchen sowie drei
+Nichtmedizinerinnen oder Nichtmediziner mit Erfahrung auf ethischem,
+sozialem oder juristischem Gebiet. Ein Mitglied der Kommission muss eine
+Fachperson für Biometrie sein. Mindestens ein Mitglied muss von der
+durchführenden Institution unabhängig sein.
+3 Die Kommission kann externe Fachleute beiziehen. Wenn notwendige
+Fachkenntnisse für die Begleitung eines Projektes fehlen, ist die
+Kommission zum Beizug von Fachleuten verpflichtet.
+4 Der Staatsrat ernennt ein Mitlied der Kommission zur Präsidentin oder
+zum Präsidenten.
 Art. 2
-Grundsätze
-1 Jeder klinische Versuch mit Heilmitteln muss in Übereinstimmung mit
-den Bestimmungen des Schweizerischen Heilmittelinstituts (Swissmedic),
-namentlich mit der Guten Praxis der klinischen Versuche, durchgeführt
-werden.
-Diese
-Bestimmungen
-gelten
-sinngemäss
-für
-jede
-Forschungsuntersuchung am Menschen.
-2 Jede Forschungsuntersuchung am Menschen muss durch eine zuständige
-Ethikkommission für klinische Versuche genehmigt werden.
-3 Jede Forschungsuntersuchung am Menschen, deren Meldung an die
-Swissmedic nicht obligatorisch ist, muss der zuständigen Behörde
-angezeigt werden.
-4 Eine Forschungsuntersuchung am Menschen, die den Anforderungen
-dieses Beschlusses nicht genügt, darf nicht weitergeführt werden.
-Art. 3
-Zuständige Behörde
-1 Die Direktion für Gesundheit und Soziales (die Direktion) sorgt für den
-Vollzug dieses Beschlusses.
-2 In Erfüllung dieser Aufgabe:
-a) überprüft sie, ob die nach diesem Beschluss vom Kanton anerkannten
-Ethikkommissionen für klinische Versuche den geltenden Vorschriften
-entsprechen, insbesondere dem Reglement der Swissmedic über die
-Heilmittel im klinischen Versuch, und führt ein Verzeichnis dieser
-Ethikkommissionen;
-b) erstellt sie ein Verzeichnis der von den Prüfern oder von der
-Swissmedic mitgeteilten Forschungsuntersuchungen am Menschen;
-c) kann sie die Versuchsorte und die verwendeten Mittel inspizieren.
 
+Organisation und Entschädigungen
+
+1
+
+Die Kommission kann ihre Organisation in Übereinstimmung mit der
+Bundesgesetzgebung über klinische Versuche mit Heilmitteln in einem
+Reglement festhalten, das der Genehmigung des Staatsrats bedarf. Im
+1
+
+Ethikkommission für Forschung – V
+
+821.20.22
+
+Übrigen gelten für die Organisation der Kommission die Bestimmungen
+des Reglements über die Organisation und die Arbeitsweise der
+Kommissionen des Staates.
+2 Die Mitglieder der Kommission werden gemäss den Bestimmungen des
+Beschlusses betreffend die Entschädigungen der Mitglieder der
+Kommissionen der Staatsverwaltung und denjenigen des Beschlusses über
+die Stundenentschädigungen der Mitglieder gewisser Kommissionen des
+Staates für die ausserhalb von Sitzungen geleisteten Arbeiten sowie der mit
+einem Auftrag betrauten Personen entschädigt.
+Art. 3
+
+Zuständigkeit
+
+1
+
+Die Ethikkommissionen anderer Kantone sind befugt, die im Kanton
+Freiburg durchgeführten biomedizinischen Forschungsprojekte zu prüfen.
+2 Die Kommission prüft die bereits von Swissmedic oder einer
+Ethikkommission eines anderen Kantons bewilligten Forschungsprojekte
+anhand eines einfachen und raschen Verfahrens. Sie gewährleistet deren
+Begleitung an dem oder den betroffenen Freiburger Standorten.
+Art. 4
+
+Verfahren
+
+1 Die bereits von Swissmedic oder einer Ethikkommission eines anderen
+
+Kantons bewilligten Forschungsprojekte sind der Kommission zu melden.
+Die Präsidentin oder der Präsident der Kommission nimmt dazu Stellung
+oder erteilt die kantonale Bewilligung; bei Bedarf kann sie oder er ein
+weiteres Mitglied oder eine externe Fachperson beiziehen.
+2 Die Präsidentin oder der Präsident entscheidet über die angemessene
+Organisation der Begleitung der Projekte.
+3 Die Kommission kann ihre befürwortende Stellungnahme zurückziehen
+oder die kantonale Bewilligung entziehen, wenn neue wissenschaftliche
+Kenntnisse, das unerwünschte schwerwiegende Ereignisse oder eine
+Änderung des betreffenden Forschungsprojekts dies rechtfertigen.
+Art. 5
+
+Aufbewahrung der Akten
+
+Die Kommission bewahrt alle Akten in Zusammenhang mit den
+bearbeiteten Forschungsprojekten während mindestens 20 Jahren auf.
+Art. 6
+
+Finanzierung
+
+1 Für die Kosten des Stellungnahme- bzw. Bewilligungsverfahrens sowie
+
+der Begleitung der Forschungsprojekte wird bei den Prüferinnen oder den
+Prüfern eine Gebühr erhoben. Die Kommission legt einen Gebührentarif
+fest; wegweisend ist dabei der Arbeitsaufwand für die Dossierbearbeitung.
+In Ausnahmefällen kann die Kommission auf die Erhebung einer Gebühr
 2
 
-Klinische Versuche am Menschen – B
+Ethikkommission für Forschung – V
 
 821.20.22
 
-3
-
-Sie arbeitet mit der Swissmedic zusammen, wenn die Swissmedic
-Kontrollen und Überwachungen von klinischen Versuchen mit Heilmitteln
-im Kanton durchführt.
-Art. 4
-Ethikkommissionen für klinische Versuche
-Der Staatsrat bezeichnet die zuständigen Ethikkommissionen für klinische
-Versuche.
-Art. 5
-Mitteilung
-1 Bei klinischen Versuchen mit Heilmitteln gilt die Mitteilung an die
-Swissmedic gleichzeitig als Mitteilung an die Direktion.
-2 Jede andere Forschungsuntersuchung am Menschen muss der Direktion
-mit dem hierfür vorgesehenen Formular mitgeteilt werden, wobei folgende
-Unterlagen mitzuliefern sind:
-a) die Genehmigung der Forschungsuntersuchung durch die zuständige
-Ethikkommission für klinische Versuche;
-b) Kopien aller der zuständigen Ethikkommission für klinische Versuche
-vorgelegten Unterlagen.
-3 Bei Empfang der vollständigen Mitteilungsunterlagen weist die Direktion
-der Forschungsuntersuchung eine Referenznummer zu, die sie dem Prüfer
-mitteilt. Der Prüfer kann mit dem Versuch beginnen, wenn er innert
-dreissig Tagen keine gegenteilige Mitteilung erhalten hat.
-Art. 6
-Kosten, Gebühren
-1 Die effektiven Kosten für die Prüfung der Forschungsprotokolle sind von
-den Prüfern gemäss dem Tarif der Ethikkommission für klinische Versuche
-zu tragen. Die Ethikkommission unterscheidet zwischen klinischen
-Versuchen mit Heilmitteln und anderen Forschungsuntersuchungen am
-Menschen.
-2 Der Aufwand für die Tätigkeiten der Direktion (Überprüfung, Erstellung
-eines Verzeichnisses, Mitteilungen, Überwachung, Kontrollen usw.) wird
-durch Verwaltungsgebühren gedeckt.
+verzichten oder deren Betrag reduzieren; dies gilt namentlich dann, wenn
+das Projekt nicht durch einen Sponsor finanziert wird.
+2 Die ungedeckten Kosten in Zusammenhang mit der Umsetzung dieser
+Verordnung übernimmt der Staat.
 Art. 7
-Rechtsmittel
-Gegen die Entscheide der Direktion kann Beschwerde nach dem Gesetz
-vom 23. Mai 1991 über die Verwaltungsrechtspflege erhoben werden.
+
+Aufhebung bisherigen Rechts
+
+Der Beschluss vom 12. September 1995 über klinische Versuche am
+Menschen (SGF 821.20.22) wird aufgehoben.
+Art. 8
+
+Inkrafttreten
+
+Diese Verordnung tritt sofort in Kraft.
 
 3
-
-Klinische Versuche am Menschen – B
-
-821.20.22
-
-Art. 8
-Strafen
-1 Prüfer, die gegen die Bestimmungen dieses Beschlusses verstossen,
-unterliegen den Strafbestimmungen der Gesundheitsgesetzgebung.
-2 Die Direktion verzeigt jeden ihr zur Kenntnis gelangenden Verstoss
-gegen die Bestimmungen dieses Beschlusses bei den zuständigen
-Behörden.
-Art. 9
-Inkrafttreten
-1 Dieser Beschluss tritt am 1. Januar 1996 in Kraft.
-2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
-
-4
