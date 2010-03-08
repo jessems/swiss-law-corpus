@@ -1,26 +1,26 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2009/10"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2010/11"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/19963/fr"
+version: "2010-03-09"
+source: "https://www.lexfind.ch/tolv/19965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Ordonnance
-du 17 mars 2009
+du 9 mars 2010
 
 concernant la capacité d’accueil et le test d’aptitudes pour
 les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2009/10
+l’Université de Fribourg pour l’année académique 2010/11
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
-Le 3 mars 2009, la Conférence universitaire suisse, après avoir constaté
+Le 3 mars 2010, la Conférence universitaire suisse, après avoir constaté
 que les capacités d’accueil étaient une nouvelle fois dépassées de 20 % et
 que des transferts d’une université à l’autre ne parvenaient pas à résoudre
 les problèmes posés, a renouvelé sa recommandation aux cantons
@@ -31,9 +31,8 @@ possibilité de poursuivre leurs études dans une autre université, étant
 donné qu’une grande partie des étudiants et étudiantes continuent leurs
 études dans l’une des universités alémaniques qui ont introduit le test
 d’aptitudes.
-Le Rectorat de l’Université de Fribourg, en sa séance du 3 février 2009, et
-le Sénat, en sa séance du 23 février 2009, ont préavisé favorablement le
-recours au test d’aptitudes dans ces conditions.
+Le Rectorat de l’Université de Fribourg, en sa séance du 26 janvier 2010, a
+préavisé favorablement le recours au test d’aptitudes dans ces conditions.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
@@ -45,13 +44,13 @@ médecine humaine et dentaire par le biais d’un test d’aptitudes.
 
 1
 
-Université, capacité d'accueil en médecin humaine et dentaire – O
+Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
 Art. 2
 Capacité d’accueil
-Pour l’année académique 2009/10, la capacité d’accueil a été fixée à 103
+Pour l’année académique 2010/11, la capacité d’accueil a été fixée à 103
 places pour la première année d’études de médecine humaine et à 17
 places pour la première année d’études de médecine dentaire.
 Art. 3
@@ -73,14 +72,14 @@ Art. 6
 Participation aux frais
 1 Les candidats et candidates doivent s’acquitter d’une participation de 200
 francs aux frais liés au déroulement du test d’aptitudes.
-2 Toute personne n’ayant pas versé ce montant jusqu’au 19 mai 2009 au
+2 Toute personne n’ayant pas versé ce montant jusqu’au 25 mai 2010 au
 plus tard à la Conférence des recteurs des universités suisses n’est pas
 admise à passer le test d’aptitudes. Son inscription est considérée comme
 retirée.
 Art. 7
 Date du test d’aptitudes
 Conformément à la décision de la Conférence universitaire suisse, le test
-d’aptitudes pour l’année académique 2009/10 est fixé au 3 juillet 2009.
+d’aptitudes pour l’année académique 2010/11 est fixé au 9 juillet 2010.
 Art. 8
 Irrégularités pendant le test d’aptitudes
 Quiconque perturbe le bon déroulement du test d’aptitudes peut être
@@ -93,7 +92,7 @@ procédés frauduleux peut être renvoyé avant la fin du test par la personne
 
 2
 
-Université, capacité d'accueil en médecin humaine et dentaire – O
+Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
@@ -139,26 +138,27 @@ Est pris en compte le résultat ainsi obtenu.
 
 3
 
-Université, capacité d'accueil en médecin humaine et dentaire – O
+Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
 Art. 11
 Décision d’admission
-1 Le Rectorat communique la décision d’admission aux candidats et
-candidates qui ont opté en premier choix pour l’Université de Fribourg.
-2 Le Rectorat communique la décision d’admission en outre aux candidats
-et candidates qui ont opté en premier choix pour une autre université et
-qui, à la suite d'un transfert, ont obtenu une place d’études à l’Université
-de Fribourg.
+1 Le Service d’admission et d’inscription communique la décision
+d’admission aux candidats et candidates qui ont opté en premier choix
+pour l’Université de Fribourg.
+2 Il communique la décision d’admission en outre aux candidats et
+candidates qui ont opté en premier choix pour une autre université et qui, à
+la suite d’un transfert, ont obtenu une place d’études à l’Université de
+Fribourg.
 Art. 12
 
 Confirmation de la place d’études
 
 1 Toute personne qui est admise et qui veut faire valoir sa place d’études
 
-doit le confirmer au Rectorat dans les dix jours à compter de la réception
-de la décision d’admission.
+doit le confirmer au Service d’admission et d’inscription dans les dix jours
+à compter de la réception de la décision d’admission.
 2 En l’absence de cette confirmation, la décision d’admission est annulée,
 et la place d’études devient disponible. Les places d’études vacantes sont
 alors attribuées, selon la procédure décrite à l’article 9, aux candidats et
@@ -191,7 +191,7 @@ places d’études doivent être disponibles.
 
 4
 
-Université, capacité d'accueil en médecin humaine et dentaire – O
+Université, capacité d'accueil en médecine humaine et dentaire – O
 
 431.62
 
@@ -200,7 +200,9 @@ Dispositions finales
 1 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi que les dispositions concernant l’admission des candidats
 et candidates étrangers aux études de médecine à l’Université de Fribourg.
-2 Les décisions du Rectorat peuvent faire l’objet d’un recours auprès de la
+2 Les décisions du Service d’admission et d’inscription peuvent faire
+l’objet d’un recours auprès du Rectorat.
+3 Les décisions du Rectorat peuvent faire l’objet d’un recours auprès de la
 Commission de recours de l’Université de Fribourg.
 Art. 15
 Entrée en vigueur
