@@ -1,145 +1,133 @@
 ---
 jurisdiction: "FR"
 number: "821.20.22"
-title: "Beschluss über klinische Versuche am Menschen"
+title: "Verordnung über die Ethikkommission für Forschung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26319/fr"
+version: "2010-03-09"
+source: "https://www.lexfind.ch/tolv/26321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5757"
 format: "pdf"
 ---
 
 821.20.22
-Arrêté
-du 12 septembre 1995
+Ordonnance
+du 9 mars 2010
 
-concernant les essais cliniques sur l’être humain
+sur la Commission d’éthique de recherche
 
 Le Conseil d’Etat du canton de Fribourg
-Vu les articles 2, 7, 8, 39 et 79 al. 1 de la loi du 6 mai 1943 sur la police de
-santé ;
-Vu les articles 52 et 54ter du règlement du 16 mars 1948 d’exécution de la
-loi sur la police de santé ;
-Vu la convention intercantonale du 3 juin 1971 sur le contrôle des
-médicaments ;
-Vu le règlement du 18 novembre 1993 sur les médicaments au stade
-d’essai clinique de l’Office intercantonal de contrôle des médicaments ;
-Considérant :
-Le canton de Fribourg est membre de l’Union intercantonale pour le
-contrôle des médicaments (UICM) qui a pour but d’unifier le contrôle des
-médicaments. L’assemblée des délégués de l’UICM a adopté, le 18
-novembre 1993, un règlement sur les médicaments au stade d’essai
-clinique. Le but est d’établir le contrôle des agents thérapeutiques qui font
-l’objet d’études sur l’être humain, afin de garantir la protection des sujets
-de recherche et d’assurer la qualité des résultats. Par agents thérapeutiques
-il faut entendre les médicaments, les appareils et articles médicaux destinés
-à l’usage du public et les instruments utilisés pour l’administration des
-médicaments.
-Au nombre des conditions fixées à la réalisation de l’essai clinique, le
-règlement exige l’approbation par le comité d’éthique de la recherche. Les
-cantons de Neuchâtel, de Fribourg et du Jura ont décidé de collaborer pour
-le contrôle des essais cliniques d’agents thérapeutiques et de toute
-recherche sur l’être humain.
-Ces recherches sont peu fréquentes dans notre canton. Il s’agit d’études sur
-la physiologie humaine et biochimiques, notamment par des prélèvements
-sanguins.
-
-1
-
-Essais cliniques sur l'être humain – A
-
-821.20.22
-
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+Vu l’article 57 al. 4 de la loi fédérale du 15 décembre 2000 sur les
+médicaments et les dispositifs médicaux (LPTh) ;
+Vu l’article 29 al. 1 de l’ordonnance fédérale du 17 octobre 2001 sur les
+essais cliniques de produits thérapeutiques (OClin) ;
+Vu l’article 69 al. 2 de la loi du 16 novembre 1999 sur la santé (LSan) ;
+Sur la proposition de la Direction de la santé et des affaires sociales et de la
+Direction de l'instruction publique, de la culture et du sport,
 
 Arrête :
 Art. 1
-But et champ d’application
-Le présent arrêté a pour but d’établir le contrôle de toute recherche sur
-l’être humain effectuée dans le canton, afin de garantir la protection des
-sujets de recherche et d’assurer la qualité des résultats de recherche.
+Constitution et composition
+1 Une Commission d’éthique cantonale (ci-après : la Commission) est
+instituée.
+2 Elle compte parmi ses membres au moins trois médecins disposant d’une
+expérience approfondie dans l’évaluation de l’efficacité et de la sécurité des
+produits thérapeutiques ou dans le domaine des essais cliniques ainsi que
+trois non-médecins justifiant d’une expérience dans le domaine éthique,
+social ou juridique. Au moins un membre de la Commission doit être
+compétent en biométrie. Au moins un membre doit être indépendant de
+l’institution conduisant l’essai clinique.
+3 La Commission peut faire appel à des experts ou expertes externes. Si les
+connaissances spécialisées lui font défaut pour suivre un projet, elle est
+tenue de le faire.
+4 Le président ou la présidente est désigné-e par le Conseil d’Etat parmi les
+membres de la Commission.
 Art. 2
-Principes
-1 Tout essai clinique de médicaments doit se dérouler conformément aux
-dispositions de Swissmedic, Institut suisse des produits thérapeutiques (ciaprès : Swissmedic), notamment aux bonnes pratiques des essais cliniques.
-Ces dispositions s’appliquent par analogie à toute recherche sur l’être
-humain.
-2 Toute recherche sur l’être humain doit être approuvée par un comité
-d’éthique de la recherche compétent.
-3 Toute recherche sur l’être humain qui n’est pas obligatoirement notifiée à
-Swissmedic doit être notifiée à l’autorité compétente.
-4 La poursuite d’une recherche sur l’être humain qui ne répond pas aux
-exigences du présent arrêté est interdite.
+
+Organisation et indemnités
+
+1
+
+Sous réserve des dispositions de la législation fédérale sur les essais
+cliniques de produits thérapeutiques, la Commission peut arrêter son
+organisation dans un règlement approuvé par le Conseil d’Etat. A défaut,
+1
+
+Commission d'éthique de recherche – O
+
+821.20.22
+
+l’organisation de la Commission est régie par les dispositions du règlement
+sur l’organisation et le fonctionnement des commissions de l’Etat.
+2 Les membres de la Commission sont indemnisés conformément aux
+dispositions de l’arrêté sur les indemnités dues aux membres des
+commissions de l’Etat ainsi qu’à celles de l’arrêté fixant la rémunération
+horaire pour les travaux hors séance des membres de certaines commissions
+de l’Etat et les travaux de personnes chargées d’exécuter un mandat.
 Art. 3
-Autorité compétente
-1 La Direction de la santé et des affaires sociales (ci-après : la Direction)
-pourvoit à l’exécution du présent arrêté.
-2 Dans l’accomplissement de cette tâche, elle :
-a) vérifie la conformité des comités d’éthique de la recherche reconnus
-par le canton au sens du présent arrêté par rapport aux normes
-applicables, notamment au règlement sur les médicaments au stade
-d’essai clinique de Swissmedic, et en tient un registre ;
-b) établit un registre des recherches sur l’être humain notifiées par les
-investigateurs ou par Swissmedic ;
-c) peut inspecter les sites de recherche et les moyens utilisés.
-3 Elle collabore aux procédures de contrôle et de surveillance des essais
-cliniques de médicaments menées dans le canton par Swissmedic.
+
+Compétences
+
+1
+
+Les commissions d’éthique désignées par un autre canton sont
+compétentes pour vérifier les projets de recherche biomédicale effectués
+dans le canton de Fribourg.
+2 La Commission vérifie, moyennant une procédure simple et rapide, les
+projets déjà autorisés par Swissmedic ou par une commission d’éthique
+désignée par un autre canton. Elle en assure le suivi sur le ou les sites
+fribourgeois concernés.
+Art. 4
+Procédure
+Les projets de recherche déjà autorisés par Swissmedic ou par une
+commission d’éthique désignée par un autre canton doivent être annoncés à
+la Commission. Le préavis ou l’autorisation cantonale sont octroyés par le
+président ou la présidente de la Commission, qui fait au besoin appel à un
+autre membre ou à un expert ou une experte externe.
+2 Le président ou la présidente décide de l’organisation adéquate du suivi
+des projets.
+3 La Commission peut retirer son préavis favorable ou l’autorisation
+cantonale lorsque l’acquisition de nouvelles connaissances scientifiques, la
+survenance d’événements indésirables graves ou la modification du projet
+de recherche le justifient.
+1
+
+Art. 5
+
+Conservation des dossiers
+
+La Commission conserve, pendant vingt ans au minimum, tous les dossiers
+concernant les projets de recherche traités.
+Art. 6
+
+Financement
+
+1 Les frais relatifs à la procédure de préavis ou d’autorisation des projets de
+
+recherche ainsi qu’à leur suivi font l’objet d’un émolument perçu auprès
+des investigateurs au sens de l'OClin. Les émoluments sont fixés selon un
+tarif établi par la Commission ; ils dépendent du travail qu’implique le
+traitement des dossiers. La Commission peut exceptionnellement renoncer
 
 2
 
-Essais cliniques sur l'être humain – A
+Commission d'éthique de recherche – O
 
 821.20.22
 
-Art. 4
-Comité d’éthique de la recherche
-Le Conseil d’Etat désigne les comités d’éthique de la recherche
-compétents.
-Art. 5
-Procédure de notification
-1 La notification à Swissmedic tient lieu de notification à la Direction
-s’agissant des essais cliniques de médicaments.
-2 Toute autre recherche sur l’être humain doit être notifiée à la Direction au
-moyen de la formule prévue à cet effet accompagnée notamment :
-a) de l’approbation de la recherche par le comité d’éthique de la
-recherche compétent ;
-b) d’une copie de l’ensemble des documents fournis au comité d’éthique
-de la recherche.
-3 Dès réception du dossier complet de notification, la Direction attribue un
-numéro de référence à la recherche, qu’elle communique à l’investigateur.
-Ce dernier peut commencer son essai s’il n’a pas reçu d’avis contraire dans
-les trente jours.
-Art. 6
-Frais / émolument
-1 Les frais effectifs d’examen des protocoles de recherche sont pris en
-charge par les investigateurs selon un tarif établi par le comité d’éthique.
-Le comité distingue les essais cliniques des médicaments des autres
-recherches sur l’être humain.
-2 Les activités incombant à la Direction (vérification, établissement d’un
-registre, notifications, surveillance, contrôles, etc.) sont couvertes par des
-émoluments administratifs.
+à la perception d’un émolument ou en réduire le montant, notamment en
+cas de projet non financé par un promoteur.
+2 L’Etat prend en charge les frais non couverts liés à l’exécution de la
+présente ordonnance.
 Art. 7
-Voies de droit
-Les décisions de la Direction sont sujettes à recours conformément au code
-du 23 mai 1991 de procédure et de juridiction administrative.
+
+Abrogation
+
+L’arrêté du 12 septembre 1995 concernant les essais cliniques sur l’être
+humain (RSF 821.20.22) est abrogé.
 Art. 8
-Sanctions
-1 L’investigateur qui ne respecte pas les présentes dispositions est passible
-des sanctions prévues par la législation sanitaire.
-2 La Direction dénonce aux autorités compétentes toute infraction dont elle
-a connaissance concernant le présent arrêté.
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur immédiatement.
 
 3
-
-Essais cliniques sur l'être humain – A
-
-821.20.22
-
-Art. 9
-Entrée en vigueur
-1 Cet arrêté entre en vigueur le 1er janvier 1996.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
-
-4
