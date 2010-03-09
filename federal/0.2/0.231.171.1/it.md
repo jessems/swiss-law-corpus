@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Trattato OMPI del 20 dicembre 1996 sulle interpretazioni ed esecuzioni e sui fonogrammi (WPPT) (con dich.)"
 short: "WPPT"
 lang: "it"
-version: "2009-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-it-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 3 aprile 2009)
+(Stato 10 marzo 2010)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -612,7 +612,7 @@ gestione dei diritti) del presente trattato.
 
 Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
 
-Campo d'applicazione il 3 aprile 20095
+Campo d'applicazione il 10 marzo 20105
 Stati partecipanti
 
 Ratifica
@@ -622,11 +622,13 @@ Albania
 Argentina
 Armenia
 Australia*
+Austria
 Azerbaigian
 Bahrein
 Belarus
 Belgio*
 Benin
+Bosnia ed Erzegovina
 Botswana
 Bulgaria
 Burkina Faso
@@ -637,37 +639,37 @@ Hong Kong
 Cipro
 Colombia
 Corea del Sud*
-Costa Rica
+Costa Rica*
 Croazia
+Danimarca*
 Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
+Estonia
 Filippine
+Finlandia*
+Francia*
 Gabon
 Georgia
+Germania*
 Giamaica
 Giappone*
 Giordania
+Grecia
 Guatemala
-Guinea
-Honduras
-Indonesia
-Kazakstan
-Kirghizistan
-Lettonia
-Liechtenstein
-Lituania
 
 17 maggio
 19 novembre
 6 dicembre
 26 aprile
+14 dicembre
 11 gennaio
 15 settembre
 15 luglio
 30 maggio
 16 gennaio
+25 agosto
 27 ottobre
 29 marzo
 19 luglio
@@ -680,25 +682,23 @@ Lituania
 18 dicembre
 23 maggio
 3 luglio
+12 marzo
 10 ottobre
 21 giugno
 20 ottobre
 9 marzo
+14 dicembre
 4 luglio
+14 dicembre
+14 dicembre
 6 dicembre
 4 luglio
+14 dicembre
 12 marzo
 9 luglio
 24 febbraio
+14 dicembre
 8 ottobre
-25 febbraio
-20 febbraio
-15 novembre
-12 agosto
-15 maggio
-22 marzo
-30 gennaio
-26 gennaio
 
 5
 
@@ -708,11 +708,13 @@ Entrata in vigore
 1999
 2004 A
 2007 A
+2009
 2006 A
 2005 A
 1998
 2006
 2006 A
+2009 A
 2004 A
 2001 A
 1999
@@ -725,35 +727,35 @@ Entrata in vigore
 2008 A
 2000
 2000
+2009
 2005 A
 2000
 1998 A
 2005 A
+2009
 2002 A
+2009
+2009
 2001 A
 2001 A
+2009
 2002 A
 2002 A
 2004 A
+2009
 2002 A
-2002 A
-2002 A
-2004
-2004
-2002 A
-2000 A
-2007 A
-2001 A
 
 20 maggio
 20 maggio
 6 marzo
 26 luglio
+14 marzo
 11 aprile
 15 dicembre
 20 maggio
 30 agosto
 16 aprile
+25 novembre
 27 gennaio
 20 maggio
 20 maggio
@@ -766,35 +768,35 @@ Entrata in vigore
 18 marzo
 20 maggio
 20 maggio
+14 marzo
 10 gennaio
 20 maggio
 20 maggio
 9 giugno
+14 marzo
 4 ottobre
+14 marzo
+14 marzo
 20 maggio
 20 maggio
+14 marzo
 12 giugno
 9 ottobre
 24 maggio
+14 marzo
 8 gennaio
-25 maggio
-20 maggio
-15 febbraio
-12 novembre
-15 agosto
-20 maggio
-30 aprile
-20 maggio
 
 2002
 2002
 2005
 2007
+2010
 2006
 2005
 2002
 2006
 2006
+2009
 2005
 2002
 2002
@@ -807,28 +809,26 @@ Entrata in vigore
 2009
 2002
 2002
+2010
 2006
 2002
 2002
 2005
+2010
+2002
+2010
+2010
 2002
 2002
-2002
+2010
 2002
 2002
 2004
+2010
 2003
-2002
-2002
-2005
-2004
-2002
-2002
-2007
-2002
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+Una versione del aggiornata campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 13
 
@@ -841,19 +841,34 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guinea
+Honduras
+Indonesia
+Irlanda
+Italia
+Kazakstan
+Kirghizistan
+Lettonia
+Liechtenstein
+Lituania
+Lussemburgo
 Macedonia*
 Mali
+Malta
 Messico
 Moldova
 Mongolia
 Montenegro
 Nicaragua
 Oman
+Paesi Bassi
 Panama
 Paraguay
 Perù
 Polonia
+Portogallo
 Qatar
+Regno Unito
 Romania
 Russia*
 Saint Lucia
@@ -862,28 +877,44 @@ Serbia
 Singapore*
 Slovacchia
 Slovenia
+Spagna
 Stati Uniti
+Svezia*
 Svizzera*
 Togo
 Trinidad e Tobago
 Turchia
 Ucraina
 Ungheria
-Uruguay
 
+25 febbraio
+20 febbraio
+15 novembre
+14 dicembre
+14 dicembre
+12 agosto
+15 maggio
+22 marzo
+30 gennaio
+26 gennaio
+14 dicembre
 20 dicembre
 22 ottobre
+14 dicembre
 17 novembre
 13 marzo
 25 luglio
 13 marzo
 6 dicembre
 20 giugno
+14 dicembre
 17 marzo
 29 novembre
 18 aprile
 21 luglio
+14 dicembre
 28 luglio
+14 dicembre
 1° febbraio
 5 novembre
 24 novembre
@@ -892,30 +923,48 @@ Uruguay
 17 gennaio
 14 gennaio
 19 novembre
+14 dicembre
 14 settembre
+14 dicembre
 31 marzo
 21 febbraio
 28 agosto
 28 agosto
 29 novembre
 27 novembre
-28 maggio
+
+14
 
 Entrata in vigore
 
+2002 A
+2002 A
+2004
+2009
+2009
+2004
+2002 A
+2000 A
+2007 A
+2001 A
+2009
 2004 A
 2001 A
+2009 A
 1999
 1998
 2002
 2003 A
 2002 A
 2005 A
+2009
 1999
 2000 A
 2002 A
 2003 A
+2009
 2005 A
+2009
 2001
 2008 A
 1999 A
@@ -924,28 +973,44 @@ Entrata in vigore
 2005 A
 2000
 1999
+2009
 1999
+2009
 2008
 2003
 2008 A
 2008 A
 2001 A
 1998
-2008
 
+25 maggio
+20 maggio
+15 febbraio
+14 marzo
+14 marzo
+12 novembre
+15 agosto
+20 maggio
+30 aprile
+20 maggio
+14 marzo
 20 marzo
 20 maggio
+14 marzo
 20 maggio
 20 maggio
 25 ottobre
 3 giugno
 6 marzo
 20 settembre
+14 marzo
 20 maggio
 20 maggio
 18 luglio
 21 ottobre
+14 marzo
 28 ottobre
+14 marzo
 20 maggio
 5 febbraio
 20 maggio
@@ -954,28 +1019,44 @@ Entrata in vigore
 17 aprile
 20 maggio
 20 maggio
+14 marzo
 20 maggio
+14 marzo
 1° luglio
 21 maggio
 28 novembre
 28 novembre
 20 maggio
 20 maggio
-28 agosto
 
+2002
+2002
+2005
+2010
+2010
+2004
+2002
+2002
+2007
+2002
+2010
 2005
 2002
+2010
 2002
 2002
 2002
 2006
 2003
 2005
+2010
 2002
 2002
 2002
 2003
+2010
 2005
+2010
 2002
 2009
 2002
@@ -984,13 +1065,40 @@ Entrata in vigore
 2005
 2002
 2002
+2010
 2002
+2010
 2008
 2003
 2008
 2008
 2002
 2002
+
+0.231.171.1
+
+Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Unione europea
+Uruguay
+
+14 dicembre
+28 maggio
+
+Entrata in vigore
+
+2009
+2008
+
+14 marzo
+28 agosto
+
+2010
 2008
 
 * Riserve e dichiarazioni.
@@ -1005,13 +1113,6 @@ Riserve e dichiarazioni
 Svizzera
 In conformità all’articolo 3 paragrafo 3 del Trattato, la Svizzera notifica la propria
 intenzione di non applicare il criterio della prima fissazione avvalendosi della facoltà
-
-14
-
-Interpretazioni, esecuzioni e fonogrammi. Trattato OMPI
-
-0.231.171.1
-
 prevista all’articolo 5 capoverso 3 della Convenzione di Roma. Applicherà invece il
 criterio della prima pubblicazione.
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "WIPO-Vertrag vom 20. Dezember 1996 über Darbietungen und Tonträger (WPPT) (mit Erkl.)"
 short: "WPPT"
 lang: "de"
-version: "2009-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-de-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 3. April 2009)
+(Stand am 10. März 2010)
 
 Die Vertragsparteien,
 in dem Wunsch, den Rechtsschutz für ausübende Künstler und Hersteller von Tonträgern in möglichst wirksamer und gleichmässiger Weise fortzuentwickeln und
@@ -75,8 +75,8 @@ Begriffsbestimmungen
 Im Sinne dieses Vertrags:
 a.
 
-sind «ausübende Künstler» Schauspieler, Sänger, Musiker, Tänzer und andere Personen, die Werke der Literatur und Kunst oder Ausdrucksformen der
-Volkskunst aufführen, singen, vortragen, vorlesen, spielen, interpretieren
+sind «ausübende Künstler» Schauspieler, Sänger, Musiker, Tänzer und andere Personen, die Werke der Literatur und Kunst oder Ausdrucksformen
+der Volkskunst aufführen, singen, vortragen, vorlesen, spielen, interpretieren
 oder auf andere Weise darbieten;
 
 b.
@@ -288,7 +288,8 @@ Art. 15
 Vergütungsrecht für Sendung und öffentliche Wiedergabe
 
 1. Werden zu gewerblichen Zwecken veröffentliche Tonträger unmittelbar oder
-mittelbar für eine Sendung oder öffentliche Wiedergabe benutzt, so haben ausübende Künstler und Tonträgerhersteller Anspruch auf eine einzige angemessene Vergütung.
+mittelbar für eine Sendung oder öffentliche Wiedergabe benutzt, so haben ausübende Künstler und Tonträgerhersteller Anspruch auf eine einzige angemessene
+Vergütung.
 2. Die Vertragsparteien können in ihren Rechtsvorschriften bestimmen, dass der
 ausübende Künstler oder der Tonträgerhersteller oder beide von dem Benutzer die
 Zahlung der einzigen angemessenen Vergütung verlangen. Die Vertragsparteien
@@ -428,8 +429,7 @@ c.
 Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie
 entsandt hat. Die Versammlung kann die WIPO um finanzielle Unterstützung bitten, um die Teilnahme von Delegationen von Vertragsparteien zu
 erleichtern, die nach der bestehenden Übung der Generalversammlung der
-Vereinten Nationen als Entwicklungsländer angesehen werden oder die
-Länder im Übergang zur Marktwirtschaft sind.
+Vereinten Nationen als Entwicklungsländer angesehen werden oder die Länder im Übergang zur Marktwirtschaft sind.
 
 2. a.
 
@@ -564,12 +564,6 @@ Verwahrer
 Verwahrer dieses Vertrags ist der Generaldirektor der WIPO.
 (Es folgen die Unterschriften)
 
-11
-
-0.231.171.1
-
-Urheberrecht
-
 Vereinbarte Erklärungen
 Zu Art. 1 Abs. 2
 Artikel 1 Absatz 2 präzisiert das Verhältnis zwischen Rechten an Tonträgern im
@@ -594,17 +588,17 @@ bezeichnet, wenn er sich auf diesen Vertrag bezieht, im Hinblick auf eine zwisch
 Staaten, die Mitglieder dieser Organisation sind.
 Zu Art. 3 Abs. 2
 Im Sinne von Artikel 3 Absatz 2 bedeutet Festlegung die Fertigstellung des MasterBands.
+
+11
+
+0.231.171.1
+
+Urheberrecht
+
 Zu den Art. 7, 11 und 16
 Das in den Artikeln 7 und 11 niedergelegte Vervielfältigungsrecht mit den in Artikel 16 aufgeführten zulässigen Ausnahmen findet in vollem Umfang im digitalen
 Bereich Anwendung, insbesondere auf die Verwendung von Darbietungen und
 Tonträgern in digitaler Form. Die elektronische Speicherung einer geschützten
-
-12
-
-WIPO-Vertrag über Darbietungen und Tonträger
-
-0.231.171.1
-
 Darbietung oder eines geschützten Tonträgers in digitaler Form gilt als Vervielfältigung im Sinne dieser Artikel.
 Zu Art. 15
 Der Umfang der Sende- und Wiedergaberechte, die ausübende Künstler und Tonträgerhersteller im Zeitalter der Digitaltechnik in Anspruch nehmen können, ist in
@@ -624,13 +618,13 @@ Zu Art. 19
 Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für
 die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags gilt mutatis mutandis ebenfalls für Artikel 19 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Vertrags über Darbietungen und Tonträger.
 
-13
+12
 
 0.231.171.1
 
-Urheberrecht
+WIPO-Vertrag über Darbietungen und Tonträger
 
-Geltungsbereich am 3. April 20095
+Geltungsbereich am 10. März 20105
 Vertragsstaaten
 
 Ratifikation
@@ -647,36 +641,37 @@ Bahrain
 Belarus
 Belgien*
 Benin
+Bosnien und Herzegowina
 Botsuana
 Bulgarien
 Burkina Faso
 Chile*
 China* a
 Hongkong
-Costa Rica
+Costa Rica*
+Dänemark*
+Deutschland*
 Dominikanische Republik
 Ecuador
 El Salvador
+Estland
+Europäische Union
+Finnland*
+Frankreich*
 Gabun
 Georgien
+Griechenland
 Guatemala
 Guinea
 Honduras
 Indonesien
+Irland
+Italien
 Jamaika
 Japan*
 Jordanien
 Kasachstan
 Katar
-Kirgisistan
-Kolumbien
-Korea (Süd-)*
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Mali
-Mazedonien*
 
 17. Mai
 2001 B
@@ -693,6 +688,8 @@ Mazedonien*
 2006
 16. Januar
 2006 B
+25. August
+2009 B
 27. Oktober
 2004 B
 29. März
@@ -706,15 +703,23 @@ Mazedonien*
 23. September 2008
 23. Mai
 2000
+12. März
+2009
+14. Dezember 2009
 10. Oktober
 2005 B
 21. Juni
 2000
 20. Oktober
 1998 B
+14. Dezember 2009
+14. Dezember 2009
+14. Dezember 2009
+14. Dezember 2009
 6. Dezember 2001 B
 4. Juli
 2001 B
+14. Dezember 2009
 8. Oktober
 2002 B
 25. Februar
@@ -722,6 +727,8 @@ Mazedonien*
 20. Februar
 2002 B
 15. November 2004
+14. Dezember 2009
+14. Dezember 2009
 12. März
 2002 B
 9. Juli
@@ -732,21 +739,6 @@ Mazedonien*
 2004
 28. Juli
 2005 B
-15. Mai
-2002 B
-29. November 2000
-18. Dezember 2008 B
-3. Juli
-2000
-22. März
-2000 B
-30. Januar
-2007 B
-26. Januar
-2001 B
-22. Oktober
-2001 B
-20. Dezember 2004 B
 
 20. Mai
 2002
@@ -765,6 +757,7 @@ Mazedonien*
 2006
 16. April
 2006
+25. November 2009
 27. Januar
 2005
 20. Mai
@@ -779,16 +772,30 @@ Mazedonien*
 2008
 20. Mai
 2002
+14. März
+2010
+14. März
+2010
 10. Januar
 2006
 20. Mai
 2002
 20. Mai
 2002
+14. März
+2010
+14. März
+2010
+14. März
+2010
+14. März
+2010
 20. Mai
 2002
 20. Mai
 2002
+14. März
+2010
 8. Januar
 2003
 25. Mai
@@ -797,6 +804,10 @@ Mazedonien*
 2002
 15. Februar
 2005
+14. März
+2010
+14. März
+2010
 12. Juni
 2002
 9. Oktober
@@ -806,35 +817,17 @@ Mazedonien*
 12. November 2004
 28. Oktober
 2005
-15. August
-2002
-20. Mai
-2002
-18. März
-2009
-20. Mai
-2002
-20. Mai
-2002
-30. April
-2007
-20. Mai
-2002
-20. Mai
-2002
-20. März
-2005
 
 5
-
-14
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
+13
+
 0.231.171.1
 
-WIPO-Vertrag über Darbietungen und Tonträger
+Urheberrecht
 
 Vertragsstaaten
 
@@ -843,25 +836,41 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kirgisistan
+Kolumbien
+Korea (Süd-)*
+Kroatien
+Lettland
+Liechtenstein
+Litauen
+Luxemburg
+Mali
+Malta
+Mazedonien*
 Mexiko
 Moldau
 Mongolei
 Montenegro
 Nicaragua
+Niederlande
 Oman
+Österreich
 Panama
 Paraguay
 Peru
 Philippinen
 Polen
+Portugal
 Rumänien
 Russland*
+Schweden*
 Schweiz*
 Senegal
 Serbien
 Singapur*
 Slowakei
 Slowenien
+Spanien
 St. Lucia
 Togo
 Trinidad und Tobago
@@ -872,8 +881,24 @@ Ungarn
 Uruguay
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Zypern
 
+15. Mai
+2002 B
+29. November 2000
+18. Dezember 2008 B
+3. Juli
+2000
+22. März
+2000 B
+30. Januar
+2007 B
+26. Januar
+2001 B
+14. Dezember 2009
+22. Oktober
+2001 B
+14. Dezember 2009 B
+20. Dezember 2004 B
 17. November 1999
 13. März
 1998
@@ -882,8 +907,10 @@ Zypern
 13. März
 2003 B
 6. Dezember 2002 B
+14. Dezember 2009
 20. Juni
 2005 B
+14. Dezember 2009
 17. März
 1999
 29. November 2000 B
@@ -893,9 +920,11 @@ Zypern
 2002 B
 21. Juli
 2003 B
+14. Dezember 2009
 1. Februar
 2001
 5. November 2008 B
+14. Dezember 2009
 31. März
 2008
 18. Februar
@@ -907,6 +936,7 @@ Zypern
 14. Januar
 2000
 19. November 1999
+14. Dezember 2009
 24. November 1999 B
 21. Februar
 2003
@@ -923,8 +953,29 @@ Zypern
 9. März
 2005 B
 14. September 1999
-2. September 2005 B
 
+15. August
+2002
+20. Mai
+2002
+18. März
+2009
+20. Mai
+2002
+20. Mai
+2002
+30. April
+2007
+20. Mai
+2002
+14. März
+2010
+20. Mai
+2002
+14. März
+2010
+20. März
+2005
 20. Mai
 2002
 20. Mai
@@ -935,7 +986,11 @@ Zypern
 2006
 6. März
 2003
+14. März
+2010
 20. September 2005
+14. März
+2010
 20. Mai
 2002
 20. Mai
@@ -946,10 +1001,14 @@ Zypern
 2002
 21. Oktober
 2003
+14. März
+2010
 20. Mai
 2002
 5. Februar
 2009
+14. März
+2010
 1. Juli
 2008
 20. Mai
@@ -962,6 +1021,8 @@ Zypern
 2002
 20. Mai
 2002
+14. März
+2010
 20. Mai
 2002
 21. Mai
@@ -980,6 +1041,28 @@ Zypern
 2005
 20. Mai
 2002
+
+14
+
+0.231.171.1
+
+WIPO-Vertrag über Darbietungen und Tonträger
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigtes Königreich
+Zypern
+
+14. Dezember 2009
+2. September 2005 B
+
+14. März
+2010
 2. Dezember 2005
 
 *
@@ -987,18 +1070,10 @@ Zypern
 a
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der
+Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Dieser Vertag gilt nicht für Macau.
-
-15
-
-0.231.171.1
-
-Urheberrecht
 
 Erklärung
 Schweiz
@@ -1006,4 +1081,10 @@ Die Schweiz notifiziert gemäss Artikel 3 Absatz 3 des Vertrages, dass sie von d
 Möglichkeiten nach Artikel 5 Absatz 3 des Rom-Abkommens macht und anstelle
 des Merkmals der ersten Festlegung das Merkmal der ersten Veröffentlichung anwenden wird.
 
+15
+
+0.231.171.1
+
 16
+
+Urheberrecht
