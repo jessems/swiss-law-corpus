@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/359"
 title: "Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.)"
 short: "WPPT"
 lang: "fr"
-version: "2009-04-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20090403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20090403-fr-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/359/20100310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-359-20100310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 3 avril 2009)
+(Etat le 10 mars 2010)
 
 Les Parties contractantes,
 désireuses de développer et d’assurer la protection des droits des artistes interprètes
@@ -636,21 +636,24 @@ Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
 
 0.231.171.1
 
-Champ d’application le 3 avril 20094
+Champ d’application le 10 mars 20104
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Allemagne*
 Argentine
 Arménie
 Australie*
+Autriche
 Azerbaïdjan
 Bahreïn
 Bélarus
 Belgique*
 Bénin
+Bosnie et Herzégovine
 Botswana
 Bulgarie
 Burkina Faso
@@ -660,38 +663,38 @@ Hong Kong
 Chypre
 Colombie
 Corée (Sud)*
-Costa Rica
+Costa Rica*
 Croatie
+Danemark*
 El Salvador
 Emirats arabes unis
 Equateur
+Espagne
+Estonie
 Etats-Unis
+Finlande*
+France*
 Gabon
 Géorgie
+Grèce
 Guatemala
 Guinée
 Honduras
 Hongrie
 Indonésie
-Jamaïque
-Japon*
-Jordanie
-Kazakhstan
-Kirghizistan
-Lettonie
-Liechtenstein
-Lituanie
-Macédoine*
 
 17 mai
+14 décembre
 19 novembre
 6 décembre
 26 avril
+14 décembre
 11 janvier
 15 septembre
 15 juillet
 30 mai
 16 janvier
+25 août
 27 octobre
 29 mars
 19 juillet
@@ -703,40 +706,40 @@ Macédoine*
 18 décembre
 23 mai
 3 juillet
+12 mars
 20 octobre
 9 mars
 21 juin
+14 décembre
+14 décembre
 14 septembre
+14 décembre
+14 décembre
 6 décembre
 4 juillet
+14 décembre
 8 octobre
 25 février
 20 février
 27 novembre
 15 novembre
-12 mars
-9 juillet
-24 février
-12 août
-15 mai
-22 mars
-30 janvier
-26 janvier
-20 décembre
 
 4
 
 Entrée en vigueur
 
 2001 A
+2009
 1999
 2004 A
 2007 A
+2009
 2006 A
 2005 A
 1998
 2006
 2006 A
+2009 A
 2004 A
 2001 A
 1999
@@ -748,36 +751,36 @@ Entrée en vigueur
 2008 A
 2000
 2000
+2009
 1998 A
 2005 A
 2000
+2009
+2009
 1999
+2009
+2009
 2001 A
 2001 A
+2009
 2002 A
 2002 A
 2002 A
 1998
 2004
-2002 A
-2002 A
-2004 A
-2004
-2002 A
-2000 A
-2007 A
-2001 A
-2004 A
 
 20 mai
+14 mars
 20 mai
 6 mars
 26 juillet
+14 mars
 11 avril
 15 décembre
 20 mai
 30 août
 16 avril
+25 novembre
 27 janvier
 20 mai
 20 mai
@@ -789,36 +792,36 @@ Entrée en vigueur
 18 mars
 20 mai
 20 mai
+14 mars
 20 mai
 9 juin
 20 mai
+14 mars
+14 mars
+20 mai
+14 mars
+14 mars
 20 mai
 20 mai
-20 mai
+14 mars
 8 janvier
 25 mai
 20 mai
 20 mai
 15 février
-12 juin
-9 octobre
-24 mai
-12 novembre
-15 août
-20 mai
-30 avril
-20 mai
-20 mars
 
 2002
+2010
 2002
 2005
 2007
+2010
 2006
 2005
 2002
 2006
 2006
+2009
 2005
 2002
 2002
@@ -830,24 +833,21 @@ Entrée en vigueur
 2009
 2002
 2002
+2010
 2002
 2005
 2002
+2010
+2010
+2002
+2010
+2010
 2002
 2002
-2002
+2010
 2003
 2002
 2002
-2002
-2005
-2002
-2002
-2004
-2004
-2002
-2002
-2007
 2002
 2005
 
@@ -865,7 +865,20 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Irlande
+Italie
+Jamaïque
+Japon*
+Jordanie
+Kazakhstan
+Kirghizistan
+Lettonie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine*
 Mali
+Malte
 Mexique
 Moldova
 Mongolie
@@ -874,13 +887,16 @@ Nicaragua
 Oman
 Panama
 Paraguay
+Pays-Bas
 Pérou
 Philippines
 Pologne
+Portugal
 Qatar
 République dominicaine
 République tchèque
 Roumanie
+Royaume-Uni
 Russie*
 Sainte-Lucie
 Sénégal
@@ -888,14 +904,26 @@ Serbie
 Singapour*
 Slovaquie
 Slovénie
+Suède*
 Suisse*
 Togo
 Trinité-et-Tobago
 Turquie
-Ukraine
-Uruguay
 
+14 décembre
+14 décembre
+12 mars
+9 juillet
+24 février
+12 août
+15 mai
+22 mars
+30 janvier
+26 janvier
+14 décembre
+20 décembre
 22 octobre
+14 décembre
 17 novembre
 13 mars
 25 juillet
@@ -904,13 +932,16 @@ Uruguay
 20 juin
 17 mars
 29 novembre
+14 décembre
 18 avril
 4 juillet
 21 juillet
+14 décembre
 28 juillet
 10 octobre
 10 octobre
 1er février
+14 décembre
 5 novembre
 24 novembre
 18 février
@@ -918,11 +949,166 @@ Uruguay
 17 janvier
 14 janvier
 19 novembre
+14 décembre
 31 mars
 21 février
 28 août
 28 août
+
+14
+
+Entrée en vigueur
+
+2009
+2009
+2002 A
+2002 A
+2004 A
+2004
+2002 A
+2000 A
+2007 A
+2001 A
+2009
+2004 A
+2001 A
+2009 A
+1999
+1998
+2002
+2003 A
+2002 A
+2005 A
+1999
+2000 A
+2009
+2002 A
+2002 A
+2003 A
+2009
+2005 A
+2005 A
+2001 A
+2001
+2009
+2008 A
+1999 A
+2002
+2003 A
+2005 A
+2000
+1999
+2009
+2008
+2003
+2008 A
+2008 A
+
+14 mars
+14 mars
+12 juin
+9 octobre
+24 mai
+12 novembre
+15 août
+20 mai
+30 avril
+20 mai
+14 mars
+20 mars
+20 mai
+14 mars
+20 mai
+20 mai
+25 octobre
+3 juin
+6 mars
+20 septembre
+20 mai
+20 mai
+14 mars
+18 juillet
+4 octobre
+21 octobre
+14 mars
+28 octobre
+10 janvier
+20 mai
+20 mai
+14 mars
+5 février
+20 mai
+20 mai
+13 juin
+17 avril
+20 mai
+20 mai
+14 mars
+1er juillet
+21 mai
+28 novembre
+28 novembre
+
+2010
+2010
+2002
+2002
+2004
+2004
+2002
+2002
+2007
+2002
+2010
+2005
+2002
+2010
+2002
+2002
+2002
+2006
+2003
+2005
+2002
+2002
+2010
+2002
+2002
+2003
+2010
+2005
+2006
+2002
+2002
+2010
+2009
+2002
+2002
+2003
+2005
+2002
+2002
+2010
+2008
+2003
+2008
+2008
+
+0.231.171.1
+
+Interprétations, exécutions et phonogrammes. Tr. de l’OMPI
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Ukraine
+Union européenne
+Uruguay
+
 29 novembre
+14 décembre
 28 mai
 
 *
@@ -932,93 +1118,15 @@ a
 Entrée en vigueur
 
 2001 A
-1999
-1998
-2002
-2003 A
-2002 A
-2005 A
-1999
-2000 A
-2002 A
-2002 A
-2003 A
-2005 A
-2005 A
-2001 A
-2001
-2008 A
-1999 A
-2002
-2003 A
-2005 A
-2000
-1999
-2008
-2003
-2008 A
-2008 A
-2001 A
+2009
 2008
 
 20 mai
-20 mai
-20 mai
-25 octobre
-3 juin
-6 mars
-20 septembre
-20 mai
-20 mai
-18 juillet
-4 octobre
-21 octobre
-28 octobre
-10 janvier
-20 mai
-20 mai
-5 février
-20 mai
-20 mai
-13 juin
-17 avril
-20 mai
-20 mai
-1er juillet
-21 mai
-28 novembre
-28 novembre
-20 mai
+14 mars
 28 août
 
 2002
-2002
-2002
-2002
-2006
-2003
-2005
-2002
-2002
-2002
-2002
-2003
-2005
-2006
-2002
-2002
-2009
-2002
-2002
-2003
-2005
-2002
-2002
-2008
-2003
-2008
-2008
-2002
+2010
 2008
 
 Réserves et déclarations.
@@ -1034,4 +1142,11 @@ Suisse
 La Suisse notifie, conformément à l’art. 3, par. 3 du traité, qu’elle fait usage de la
 faculté prévue à l’art. 5 al. 3 de la Convention de Rome et rejette le critère de la
 première fixation. Elle appliquera donc le critère de la première publication.
-14
+
+15
+
+0.231.171.1
+
+16
+
+Droit d’auteur
