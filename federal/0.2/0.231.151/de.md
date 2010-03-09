@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "WIPO-Urheberrechtsvertrag vom 20. Dezember 1996 (WCT) (mit Erkl.)"
 short: "WCT"
 lang: "de"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-de-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Oktober 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 5. Juni 2009)
+(Stand am 10. März 2010)
 
 Die Vertragsparteien,
 in dem Wunsch, den Schutz der Rechte der Urheber an ihren Werken der Literatur
@@ -251,8 +251,8 @@ c.
 
 Die Kosten jeder Delegation werden von der Vertragspartei getragen, die sie
 entsandt hat. Die Versammlung kann die Weltorganisation für geistiges Eigentum (im folgenden als «WIPO» bezeichnet) um finanzielle Unterstützung
-bitten, um die Teilnahme von Delegationen von Vertragsparteien zu erleichtern, die nach der bestehenden Übung der Generalversammlung der Vereinten Nationen als Entwicklungsländer angesehen werden oder die Länder im
-Übergang zur Marktwirtschaft sind.
+bitten, um die Teilnahme von Delegationen von Vertragsparteien zu erleichtern, die nach der bestehenden Übung der Generalversammlung der
+Vereinten Nationen als Entwicklungsländer angesehen werden oder die Länder im Übergang zur Marktwirtschaft sind.
 
 2. a.
 
@@ -420,9 +420,9 @@ körperliche Gegenstände in Verkehr gebracht werden können.
 
 SR 0.632.20, Anhang 1C
 
-0.231.151
-
 WIPO-Urheberrechtsvertrag
+
+0.231.151
 
 Zu Art. 7
 Artikel 7 Absatz 1 verpflichtet die Vertragsparteien nicht, Urhebern, denen nach
@@ -452,7 +452,13 @@ der Berner Übereinkunft oder diesem Vertrag nicht zulässig sind und den freien
 Warenverkehr unterbinden oder den Genuss von Rechten verhindern, die dieser
 Vertrag gewährleistet.
 
-Geltungsbereich am 5. Juni 20095
+9
+
+0.231.151
+
+Urheberrecht
+
+Geltungsbereich am 10. März 20105
 Vertragsstaaten
 
 Ratifikation
@@ -462,35 +468,6 @@ Inkrafttreten
 
 Albanien
 Argentinien
-
-6. Mai
-2005 B
-19. November 1999
-
-6. August
-6. März
-
-5
-
-2005
-2002
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-9
-
-0.231.151
-
-Urheberrecht
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
 Armenien
 Aserbaidschan
 Australien
@@ -498,6 +475,7 @@ Bahrain
 Belarus
 Belgien
 Benin
+Bosnien und Herzegowina
 Botsuana
 Bulgarien
 Burkina Faso
@@ -505,38 +483,33 @@ Chile
 Chinaa
 Hongkong
 Costa Rica
+Dänemark
+Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
+Estland
+Europäische Union
+Finnland
+Frankreich
 Gabun
 Georgien
 Ghana
+Griechenland
 Guatemala
 Guinea
 Honduras
 Indonesien
+Irland
+Italien
 Jamaika
 Japan
 Jordanien
 Kasachstan
-Katar
-Kirgisistan
-Kolumbien
-Korea (Süd-)
-Kroatien
-Lettland
-Liechtenstein
-Litauen
-Mali
-Mazedonien
-Mexiko
-Moldau
-Mongolei
-Montenegro
-Nicaragua
-Oman
-Panama
 
+6. Mai
+2005 B
+19. November 1999
 6. Dezember 2004 B
 11. Januar
 2006 B
@@ -549,6 +522,8 @@ Panama
 2006
 16. Januar
 2006 B
+25. August
+2009 B
 27. Oktober
 2004 B
 29. März
@@ -562,17 +537,24 @@ Panama
 23. September 2008
 23. Mai
 2000
+14. Dezember 2009
+14. Dezember 2009
 10. Oktober
 2005 B
 21. Juni
 2000
 20. Oktober
 1998 B
+14. Dezember 2009
+14. Dezember 2009
+14. Dezember 2009
+14. Dezember 2009
 6. Dezember 2001 B
 4. Juli
 2001 B
 18. August
 2006
+14. Dezember 2009
 4. November 2002 B
 25. Februar
 2002 B
@@ -580,6 +562,8 @@ Panama
 2002 B
 5. Juni
 1997
+14. Dezember 2009
+14. Dezember 2009
 12. März
 2002 B
 6. Juni
@@ -588,37 +572,11 @@ Panama
 2004 B
 12. August
 2004
-28. Juli
-2005 B
-10. September 1998
-29. November 2000
-24. März
-2004 B
-3. Juli
-2000
-22. März
-2000 B
-30. Januar
-2007 B
-18. Juni
-2001 B
-24. Januar
-2002 B
-4. November 2003 B
-18. Mai
-2000
-13. März
-1998
-25. Juli
-2002
-13. März
-2003 B
-6. Dezember 2002 B
-20. Juni
-2005 B
-17. März
-1999
 
+6. August
+2005
+6. März
+2002
 6. März
 2005
 11. April
@@ -632,6 +590,7 @@ Panama
 2006
 16. April
 2006
+25. November 2009
 27. Januar
 2005
 6. März
@@ -646,17 +605,31 @@ Panama
 2008
 6. März
 2002
+14. März
+2010
+14. März
+2010
 10. Januar
 2006
 6. März
 2002
 6. März
 2002
+14. März
+2010
+14. März
+2010
+14. März
+2010
+14. März
+2010
 6. März
 2002
 6. März
 2002
 18. November 2006
+14. März
+2010
 4. Februar
 2003
 25. Mai
@@ -665,6 +638,10 @@ Panama
 2002
 6. März
 2002
+14. März
+2010
+14. März
+2010
 12. Juni
 2002
 6. März
@@ -672,6 +649,144 @@ Panama
 27. April
 2004
 12. November 2004
+
+5
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
+
+0.231.151
+
+WIPO-Urheberrechtsvertrag
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Katar
+Kirgisistan
+Kolumbien
+Korea (Süd-)
+Kroatien
+Lettland
+Liechtenstein
+Litauen
+Luxemburg
+Mali
+Malta
+Mazedonien
+Mexiko
+Moldau
+Mongolei
+Montenegro
+Nicaragua
+Niederlande
+Oman
+Österreich
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Rumänien
+Russland
+Schweden
+Schweiz
+Senegal
+Serbien
+Singapur
+Slowakei
+Slowenien
+Spanien
+St. Lucia
+Tadschikistan
+Togo
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Uruguay
+
+28. Juli
+2005 B
+10. September 1998
+29. November 2000
+24. März
+2004 B
+3. Juli
+2000
+22. März
+2000 B
+30. Januar
+2007 B
+18. Juni
+2001 B
+14. Dezember 2009
+24. Januar
+2002 B
+14. Dezember 2009 B
+4. November 2003 B
+18. Mai
+2000
+13. März
+1998
+25. Juli
+2002
+13. März
+2003 B
+6. Dezember 2002 B
+14. Dezember 2009
+20. Juni
+2005 B
+14. Dezember 2009
+17. März
+1999
+29. November 2000 B
+30. Juli
+2001 B
+4. Juli
+2002 B
+23. Dezember 2003 B
+14. Dezember 2009
+1. Februar
+2001
+5. November 2008 B
+14. Dezember 2009
+31. März
+2008
+18. Februar
+2002
+13. März
+2003 B
+17. Januar
+2005 B
+14. Januar
+2000
+19. November 1999
+14. Dezember 2009
+24. November 1999 B
+5. Januar
+2009 B
+21. Februar
+2003
+28. August
+2008 B
+10. Oktober
+2001 B
+28. August
+2008 B
+29. November 2001 B
+27. November 1998
+5. März
+2009
+
 28. Oktober
 2005
 6. März
@@ -688,8 +803,12 @@ Panama
 2007
 6. März
 2002
+14. März
+2010
 24. April
 2002
+14. März
+2010
 4. Februar
 2004
 6. März
@@ -702,89 +821,13 @@ Panama
 2006
 6. März
 2003
+14. März
+2010
 20. September 2005
+14. März
+2010
 6. März
 2002
-
-10
-
-0.231.151
-
-WIPO-Urheberrechtsvertrag
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Paraguay
-Peru
-Philippinen
-Polen
-Rumänien
-Russland
-Schweiz
-Senegal
-Serbien
-Singapur
-Slowakei
-Slowenien
-St. Lucia
-Tadschikistan
-Togo
-Trinidad und Tobago
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Zypern
-
-29. November 2000 B
-30. Juli
-2001 B
-4. Juli
-2002 B
-23. Dezember 2003 B
-1. Februar
-2001
-5. November 2008 B
-31. März
-2008
-18. Februar
-2002
-13. März
-2003 B
-17. Januar
-2005 B
-14. Januar
-2000
-19. November 1999
-24. November 1999 B
-5. Januar
-2009 B
-21. Februar
-2003
-28. August
-2008 B
-10. Oktober
-2001 B
-28. August
-2008 B
-29. November 2001 B
-27. November 1998
-5. März
-2009
-14. April
-2004 B
-14. September 1999
-4. August
-2003 B
-
 6. März
 2002
 6. März
@@ -793,10 +836,14 @@ Zypern
 2002
 23. März
 2004
+14. März
+2010
 6. März
 2002
 5. Februar
 2009
+14. März
+2010
 1. Juli
 2008
 18. Mai
@@ -809,6 +856,8 @@ Zypern
 2002
 6. März
 2002
+14. März
+2010
 6. März
 2002
 5. April
@@ -825,20 +874,41 @@ Zypern
 2002
 5. Juni
 2009
-14. Juli
-2004
-6. März
-2002
-4. November 2003
-
-a
-
-Dieser Vertag gilt nicht für Macau.
-
 11
 
 0.231.151
 
+Urheberrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Zypern
+
+14. April
+2004 B
+14. September 1999
+14. Dezember 2009
+4. August
+2003 B
+
+14. Juli
+2004
+6. März
+2002
+14. März
+2010
+4. November 2003
+
+a
+
 12
 
-Urheberrecht
+Dieser Vertag gilt nicht für Macau.

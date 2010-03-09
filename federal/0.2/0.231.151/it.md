@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Trattato OMPI del 20 dicembre 1996 sul diritto d'autore (WCT) (con dich.)"
 short: "WCT"
 lang: "it"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-it-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 5 ottobre 20072
 Ratificato dalla Svizzera con strumento depositato il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 5 giugno 2009)
+(Stato 10 marzo 2010)
 
 Le Parti contraenti,
 desiderose di proteggere nel modo più efficace e uniforme possibile i diritti degli
@@ -416,7 +416,6 @@ L’oggetto della protezione per quanto riguarda la compilazione di dati (banche
 di cui all’articolo 5, in combinato disposto con l’articolo 2 del presente trattato,
 corrisponde all’articolo 2 della Convenzione di Berna e alle pertinenti disposizioni
 dell’accordo TRIPS.
-
 In merito agli art. 6 e 7
 Per «copie» e «opere originali o copia delle stesse», in quanto oggetto del diritto di
 distribuzione e del diritto di noleggio ai sensi degli articoli in questione, si intendono
@@ -435,6 +434,9 @@ paragrafo 2 della Convenzione di Berna.
 In merito all’art. 10
 Resta inteso che l’articolo 10 dà facoltà alle Parti contraenti di inserire ed estendere
 nei modi appropriati nell’ambiente digitale le limitazioni e eccezioni di diritto interno ritenute accettabili ai sensi della Convenzione di Berna. Parimenti, l’articolo 10
+va inteso nel senso che consente alle Parti contraenti di contemplare nuove limitazioni e eccezioni adeguate al settore delle reti digitali.
+Resta altresì inteso che l’articolo 10 paragrafo 2 non riduce né amplia l’ambito di
+applicazione delle limitazioni e eccezioni contemplate dalla Convenzione di Berna.
 4
 
 8
@@ -445,9 +447,6 @@ Trattato OMPI
 
 0.231.151
 
-va inteso nel senso che consente alle Parti contraenti di contemplare nuove limitazioni e eccezioni adeguate al settore delle reti digitali.
-Resta altresì inteso che l’articolo 10 paragrafo 2 non riduce né amplia l’ambito di
-applicazione delle limitazioni e eccezioni contemplate dalla Convenzione di Berna.
 In merito all’art. 12
 Resta inteso che l’espressione «qualsiasi violazione dei diritti contemplati dal presente trattato o dalla Convenzione di Berna» si intende riferita tanto ai diritti esclusivi quanto al diritto a un’equa remunerazione.
 Resta altresì inteso che le Parti contraenti non potranno avvalersi di questo articolo
@@ -462,7 +461,7 @@ trattato.
 
 Diritto d’autore
 
-Campo d'applicazione il 5 giugno 20095
+Campo d'applicazione il 10 marzo 20105
 Stati partecipanti
 
 Ratifica
@@ -472,11 +471,13 @@ Albania
 Argentina
 Armenia
 Australia
+Austria
 Azerbaigian
 Bahrein
 Belarus
 Belgio
 Benin
+Bosnia ed Erzegovina
 Botswana
 Bulgaria
 Burkina Faso
@@ -489,35 +490,35 @@ Colombia
 Corea (Sud)
 Costa Rica
 Croazia
+Danimarca
 Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
+Estonia
 Filippine
+Finlandia
+Francia
 Gabon
 Georgia
+Germania
 Ghana
 Giamaica
 Giappone
 Giordania
-Guatemala
-Guinea
-Honduras
-Indonesia
-Kazakstan
-Kirghizistan
-Lettonia
-Liechtenstein
+Grecia
 
 6 maggio
 19 novembre
 6 dicembre
 26 aprile
+14 dicembre
 11 gennaio
 15 settembre
 15 luglio
 30 maggio
 16 gennaio
+25 agosto
 27 ottobre
 29 marzo
 19 luglio
@@ -530,25 +531,23 @@ Liechtenstein
 24 marzo
 23 maggio
 3 luglio
+14 dicembre
 10 ottobre
 21 giugno
 20 ottobre
 14 aprile
+14 dicembre
 4 luglio
+14 dicembre
+14 dicembre
 6 dicembre
 4 luglio
+14 dicembre
 18 agosto
 12 marzo
 6 giugno
 27 gennaio
-4 novembre
-25 febbraio
-20 febbraio
-5 giugno
-12 agosto
-10 settembre
-22 marzo
-30 gennaio
+14 dicembre
 
 5
 
@@ -560,11 +559,13 @@ Entrata in vigore
 1999
 2004 A
 2007 A
+2009
 2006 A
 2005 A
 1998
 2006
 2006 A
+2009 A
 2004 A
 2001 A
 1999
@@ -577,66 +578,64 @@ Entrata in vigore
 2004 A
 2000
 2000
+2009
 2005 A
 2000
 1998 A
 2004 A
+2009
 2002 A
+2009
+2009
 2001 A
 2001 A
+2009
 2006
 2002 A
 2000 A
 2004 A
-2002 A
-2002 A
-2002 A
-1997
-2004
-1998
-2000 A
-2007 A
+2009
 
 6 agosto
 6 marzo
 6 marzo
 26 luglio
+14 marzo
 11 aprile
 15 dicembre
 6 marzo
 30 agosto
 16 aprile
+25 novembre
 27 gennaio
 6 marzo
 6 marzo
 6 marzo
 6 marzo
 9 giugno
-1° gennaio
+1° dicembre
 4 novembre
 6 marzo
 24 giugno
 6 marzo
 6 marzo
+14 marzo
 10 gennaio
 6 marzo
 6 marzo
 14 luglio
+14 marzo
 4 ottobre
+14 marzo
+14 marzo
 6 marzo
 6 marzo
+14 marzo
 18 novembre
 12 giugno
 6 marzo
 27 aprile
-4 febbraio
-25 maggio
-20 maggio
-6 marzo
-12 novembre
-6 marzo
-6 marzo
-30 aprile
+14 marzo
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (http://www.dfae.admin.ch/trattati).
@@ -645,11 +644,13 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2002
 2005
 2007
+2010
 2006
 2005
 2002
 2006
 2006
+2009
 2005
 2002
 2002
@@ -662,25 +663,23 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2002
 2002
+2010
 2006
 2002
 2002
 2004
+2010
+2002
+2010
+2010
 2002
 2002
-2002
+2010
 2006
 2002
 2002
 2004
-2003
-2002
-2002
-2002
-2004
-2002
-2002
-2007
+2010
 
 0.231.151
 
@@ -691,20 +690,35 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guatemala
+Guinea
+Honduras
+Indonesia
+Irlanda
+Italia
+Kazakstan
+Kirghizistan
+Lettonia
+Liechtenstein
 Lituania
+Lussemburgo
 Macedonia
 Mali
+Malta
 Messico
 Moldova
 Mongolia
 Montenegro
 Nicaragua
 Oman
+Paesi Bassi
 Panama
 Paraguay
 Perù
 Polonia
+Portogallo
 Qatar
+Regno Unito
 Romania
 Russia
 Saint Lucia
@@ -713,30 +727,44 @@ Serbia
 Singapore
 Slovacchia
 Slovenia
+Spagna
 Stati Uniti
+Svezia
 Svizzera
 Tagikistan
 Togo
 Trinidad e Tobago
 Turchia
-Ucraina
-Ungheria
-Uruguay
 
+4 novembre
+25 febbraio
+20 febbraio
+5 giugno
+14 dicembre
+14 dicembre
+12 agosto
+10 settembre
+22 marzo
+30 gennaio
 18 giugno
+14 dicembre
 4 novembre
 24 gennaio
+14 dicembre
 18 maggio
 13 marzo
 25 luglio
 13 marzo
 6 dicembre
 20 giugno
+14 dicembre
 17 marzo
 29 novembre
 30 luglio
 23 dicembre
+14 dicembre
 28 luglio
+14 dicembre
 1° febbraio
 5 novembre
 24 novembre
@@ -745,34 +773,46 @@ Uruguay
 17 gennaio
 14 gennaio
 19 novembre
+14 dicembre
 14 settembre
+14 dicembre
 31 marzo
 5 gennaio
 21 febbraio
 28 agosto
 28 agosto
-29 novembre
-27 novembre
-5 marzo
-
-a
 
 Entrata in vigore
 
+2002 A
+2002 A
+2002 A
+1997
+2009
+2009
+2004
+1998
+2000 A
+2007 A
 2001 A
+2009
 2003 A
 2002 A
+2009 A
 2000
 1998
 2002
 2003 A
 2002 A
 2005 A
+2009
 1999
 2000 A
 2001 A
 2003 A
+2009
 2005 A
+2009
 2001
 2008 A
 1999 A
@@ -781,30 +821,44 @@ Entrata in vigore
 2005 A
 2000
 1999
+2009
 1999
+2009
 2008
 2009 A
 2003
 2008 A
 2008 A
-2001 A
-1998
-2009
 
+4 febbraio
+25 maggio
+20 maggio
 6 marzo
+14 marzo
+14 marzo
+12 novembre
+6 marzo
+6 marzo
+30 aprile
+6 marzo
+14 marzo
 4 febbraio
 24 aprile
+14 marzo
 6 marzo
 6 marzo
 25 ottobre
 3 giugno
 6 marzo
 20 settembre
+14 marzo
 6 marzo
 6 marzo
 6 marzo
 23 marzo
+14 marzo
 28 ottobre
+14 marzo
 6 marzo
 5 febbraio
 6 marzo
@@ -813,30 +867,44 @@ Entrata in vigore
 17 aprile
 6 marzo
 6 marzo
+14 marzo
 6 marzo
+14 marzo
 1° luglio
 5 aprile
 21 maggio
 28 novembre
 28 novembre
-6 marzo
-6 marzo
-5 giugno
 
+2003
 2002
+2002
+2002
+2010
+2010
 2004
 2002
+2002
+2007
+2002
+2010
+2004
+2002
+2010
 2002
 2002
 2002
 2006
 2003
 2005
+2010
 2002
 2002
 2002
 2004
+2010
 2005
+2010
 2002
 2009
 2002
@@ -845,22 +913,54 @@ Entrata in vigore
 2005
 2002
 2002
+2010
 2002
+2010
 2008
 2009
 2003
 2008
 2008
-2002
-2002
-2009
-
-Il trattato non s'applica a Macao.
-
 11
 
 0.231.151
 
+Diritto d’autore
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ucraina
+Ungheria
+Unione europea
+Uruguay
+
+29 novembre
+27 novembre
+14 dicembre
+5 marzo
+
+a
+
+Il trattato non s'applica a Macao.
+
 12
 
-Diritto d’autore
+Entrata in vigore
+
+2001 A
+1998
+2009
+2009
+
+6 marzo
+6 marzo
+14 marzo
+5 giugno
+
+2002
+2002
+2010
+2009

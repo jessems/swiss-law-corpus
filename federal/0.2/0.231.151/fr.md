@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/358"
 title: "Traité de l'OMPI du 20 décembre 1996 sur le droit d'auteur (WCT) (avec décl.)"
 short: "WCT"
 lang: "fr"
-version: "2009-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20090330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20090330-fr-pdf-a.pdf"
+version: "2010-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/358/20100310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-358-20100310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 5 octobre 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 5
-
-juin 2009)
+(Etat le 10 mars 2010)
 
 Les Parties contractantes,
 Désireuses de développer et d’assurer la protection des droits des auteurs sur leurs
@@ -471,21 +469,24 @@ jouissance des droits reconnus par le présent traité.
 
 Droit d’auteur
 
-Champ d’application le 5 juin 20094
+Champ d’application le 10 mars 20104
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Allemagne
 Argentine
 Arménie
 Australie
+Autriche
 Azerbaïdjan
 Bahreïn
 Bélarus
 Belgique
 Bénin
+Bosnie et Herzégovine
 Botswana
 Bulgarie
 Burkina Faso
@@ -497,36 +498,36 @@ Colombie
 Corée (Sud)
 Costa Rica
 Croatie
+Danemark
 El Salvador
 Emirats arabes unis
 Equateur
+Espagne
+Estonie
 Etats-Unis
+Finlande
+France
 Gabon
 Géorgie
 Ghana
+Grèce
 Guatemala
 Guinée
 Honduras
 Hongrie
-Indonésie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
-Kirghizistan
-Lettonie
-Liechtenstein
-Lituanie
 
 6 mai
+14 décembre
 19 novembre
 6 décembre
 26 avril
+14 décembre
 11 janvier
 15 septembre
 15 juillet
 30 mai
 16 janvier
+25 août
 27 octobre
 29 mars
 19 juillet
@@ -538,26 +539,23 @@ Lituanie
 24 mars
 23 mai
 3 juillet
+14 décembre
 20 octobre
 14 avril
 21 juin
+14 décembre
+14 décembre
 14 septembre
+14 décembre
+14 décembre
 6 décembre
 4 juillet
 18 août
+14 décembre
 4 novembre
 25 février
 20 février
 27 novembre
-5 juin
-12 mars
-6 juin
-27 janvier
-12 août
-10 septembre
-22 mars
-30 janvier
-18 juin
 
 4
 
@@ -566,14 +564,17 @@ Lituanie
 Entrée en vigueur
 
 2005 A
+2009
 1999
 2004 A
 2007 A
+2009
 2006 A
 2005 A
 1998
 2006
 2006 A
+2009 A
 2004 A
 2001 A
 1999
@@ -585,36 +586,36 @@ Entrée en vigueur
 2004 A
 2000
 2000
+2009
 1998 A
 2004 A
 2000
+2009
+2009
 1999
+2009
+2009
 2001 A
 2001 A
 2006
+2009
 2002 A
 2002 A
 2002 A
 1998
-1997
-2002 A
-2000 A
-2004 A
-2004
-1998
-2000 A
-2007 A
-2001 A
 
 6 août
+14 mars
 6 mars
 6 mars
 26 juillet
+14 mars
 11 avril
 15 décembre
 6 mars
 30 août
 16 avril
+25 novembre
 27 janvier
 6 mars
 6 mars
@@ -626,36 +627,36 @@ Entrée en vigueur
 24 juin
 6 mars
 6 mars
+14 mars
 6 mars
 14 juillet
 6 mars
+14 mars
+14 mars
 6 mars
+14 mars
+14 mars
 6 mars
 6 mars
 18 novembre
+14 mars
 4 février
 25 mai
 20 mai
 6 mars
-6 mars
-12 juin
-6 mars
-27 avril
-12 novembre
-6 mars
-6 mars
-30 avril
-6 mars
 
 2005
+2010
 2002
 2005
 2007
+2010
 2006
 2005
 2002
 2006
 2006
+2009
 2005
 2002
 2002
@@ -667,25 +668,22 @@ Entrée en vigueur
 2004
 2002
 2002
+2010
 2002
 2004
 2002
+2010
+2010
 2002
+2010
+2010
 2002
 2002
 2006
+2010
 2003
 2002
 2002
-2002
-2002
-2002
-2002
-2004
-2004
-2002
-2002
-2007
 2002
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
@@ -700,8 +698,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Indonésie
+Irlande
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
+Kirghizistan
+Lettonie
+Liechtenstein
+Lituanie
+Luxembourg
 Macédoine
 Mali
+Malte
 Mexique
 Moldova
 Mongolie
@@ -710,13 +721,16 @@ Nicaragua
 Oman
 Panama
 Paraguay
+Pays-Bas
 Pérou
 Philippines
 Pologne
+Portugal
 Qatar
 République dominicaine
 République tchèque
 Roumanie
+Royaume-Uni
 Russie
 Sainte-Lucie
 Sénégal
@@ -724,16 +738,27 @@ Serbie
 Singapour
 Slovaquie
 Slovénie
+Suède
 Suisse
 Tadjikistan
 Togo
 Trinité-et-Tobago
-Turquie
-Ukraine
-Uruguay
 
+5 juin
+14 décembre
+14 décembre
+12 mars
+6 juin
+27 janvier
+12 août
+10 septembre
+22 mars
+30 janvier
+18 juin
+14 décembre
 4 novembre
 24 janvier
+14 décembre
 18 mai
 13 mars
 25 juillet
@@ -742,13 +767,16 @@ Uruguay
 20 juin
 17 mars
 29 novembre
+14 décembre
 30 juillet
 4 juillet
 23 décembre
+14 décembre
 28 juillet
 10 octobre
 10 octobre
 1er février
+14 décembre
 5 novembre
 24 novembre
 18 février
@@ -756,20 +784,29 @@ Uruguay
 17 janvier
 14 janvier
 19 novembre
+14 décembre
 31 mars
 5 janvier
 21 février
 28 août
-28 août
-29 novembre
-5 mars
-
-a
 
 Entrée en vigueur
 
+1997
+2009
+2009
+2002 A
+2000 A
+2004 A
+2004
+1998
+2000 A
+2007 A
+2001 A
+2009
 2003 A
 2002 A
+2009 A
 2000
 1998
 2002
@@ -778,13 +815,16 @@ Entrée en vigueur
 2005 A
 1999
 2000 A
+2009
 2001 A
 2002 A
 2003 A
+2009
 2005 A
 2005 A
 2001 A
 2001
+2009
 2008 A
 1999 A
 2002
@@ -792,16 +832,27 @@ Entrée en vigueur
 2005 A
 2000
 1999
+2009
 2008
 2009 A
 2003
 2008 A
-2008 A
-2001 A
-2009
 
+6 mars
+14 mars
+14 mars
+12 juin
+6 mars
+27 avril
+12 novembre
+6 mars
+6 mars
+30 avril
+6 mars
+14 mars
 4 février
 24 avril
+14 mars
 6 mars
 6 mars
 25 octobre
@@ -810,13 +861,16 @@ Entrée en vigueur
 20 septembre
 6 mars
 6 mars
+14 mars
 6 mars
 4 octobre
 23 mars
+14 mars
 28 octobre
 10 janvier
 6 mars
 6 mars
+14 mars
 5 février
 6 mars
 18 mai
@@ -824,16 +878,27 @@ Entrée en vigueur
 17 avril
 6 mars
 6 mars
+14 mars
 1er juillet
 5 avril
 21 mai
 28 novembre
-28 novembre
-6 mars
-5 juin
 
+2002
+2010
+2010
+2002
+2002
+2004
 2004
 2002
+2002
+2007
+2002
+2010
+2004
+2002
+2010
 2002
 2002
 2002
@@ -842,13 +907,16 @@ Entrée en vigueur
 2005
 2002
 2002
+2010
 2002
 2002
 2004
+2010
 2005
 2006
 2002
 2002
+2010
 2009
 2002
 2002
@@ -856,20 +924,51 @@ Entrée en vigueur
 2005
 2002
 2002
+2010
 2008
 2009
 2003
 2008
-2008
-2002
-2009
-
-Le traité ne s’applique pas à Macao.
-
 11
 
 0.231.151
 
+Droit d’auteur
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Ukraine
+Union européenne
+Uruguay
+
+28 août
+29 novembre
+14 décembre
+5 mars
+
+a
+
 12
 
-Droit d’auteur
+Le traité ne s’applique pas à Macao.
+
+Entrée en vigueur
+
+2008 A
+2001 A
+2009
+2009
+
+28 novembre
+6 mars
+14 mars
+5 juin
+
+2008
+2002
+2010
+2009
