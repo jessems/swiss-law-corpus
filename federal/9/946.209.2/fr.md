@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2010-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100226/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100226-fr-pdf-a.pdf"
+version: "2010-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 26 février 2010)
+du 19 mars 2002 (Etat le 11 mars 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -463,8 +463,8 @@ droit.
 au cabinet du président),
 née le 25.2.1968.
 
-Nouvelle teneur selon le ch. I al. 2 de l'O du DFE du 23 fév. 2010, en vigueur depuis le
-26 fév. 2010 (RO 2010 739).
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 mars 2010, en vigueur depuis le
+11 mars 2010 (RO 2010 905).
 
 7
 
@@ -1087,13 +1087,16 @@ Huni, Munyaradzi
 
 53.
 
-Kachepa, Newton
+Jangara (alias
+Changara),
+Thomsen
 
 Journaliste au journal officiel
 progouvernemental «The Herald»,
 passeport: BN160327.
-Membre du Parlement pour Mudzi
-Nord.
+Préfet de police adjoint,
+responsable du district de Harare
+Sud.
 
 Membre du gouvernement
 et participant, en tant que
@@ -1139,10 +1142,12 @@ l’homme.
 A attisé la campagne de
 terreur menée avant et
 après les élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
+Membre des forces de
+sécurité et portant une
+large responsabilité dans
+les graves violations de la
+liberté de réunion
+pacifique.
 
 12
 
@@ -1154,67 +1159,70 @@ Fonction, autres informations
 
 54.
 
-Kangai, Kumbirai
+Kachepa, Newton
 
-Membre du comité du Politburo de
-la ZANU-PF, né le 17.2.1938.
+Membre du Parlement pour Mudzi
+Nord.
 
 55.
+
+Kangai, Kumbirai
+
+56.
 
 Karakadzai, Mike
 Tichafa
 
-56.
+57.
 
 Karimanzira,
 David Ishemunyoro Godi
 
-57.
+58.
 
 Kasukuwere,
 Saviour
 
-58.
+59.
 
 Kaukonde, Ray
 Joseph
 
-59.
+60.
 
 Kazangarare,
 Jawet
 
-60.
+61.
 
 Kazembe, Joyce
 Laetitia
 
-61.
+62.
 
 Kereke, Munyaradzi
 
-62.
+63.
 
 Khumalo,
 Sibangumuzi
 
-63.
+64.
 
 Kunonga, Nolbert
 (alias Nobert)
-
-64.
-
-Kuruneri,
-Christopher
-Tichaona
 
 946.209.2
 
 Raison de leur présence sur la
 liste
 
-Membre du Politburo et
+Directement impliqué dans
+la campagne de terreur
+menée avant et après les
+élections.
+Membre du comité du Politburo de Membre du Politburo et
+la ZANU-PF, né le 17.2.1938.
 étroitement lié, en tant que
 tel, au gouvernement et à
 sa politique.
@@ -1278,12 +1286,6 @@ A soutenu très énergiquement le régime. Ses fidèles
 ont commis des actes de
 violence avec l’appui de la
 police.
-Ancien ministre des finances et
-Ancien membre du
-du développement économique,
-gouvernement ayant gardé
-né le 4.4.1949.
-des liens avec ce dernier.
 
 13
 
@@ -1298,20 +1300,26 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-65.
+66.
 
+Kuruneri,
+Christopher
+Tichaona
 Kwainona, Martin
 
+Ancien ministre des finances et
+du développement économique,
+né le 4.4.1949.
 Préfet adjoint, né le 19.1.1953,
 passeport AD001073.
 
-66.
+67.
 
 Kwenda, R.
 
 Major, Zaka Est.
 
-67.
+68.
 
 Langa, Andrew
 
@@ -1319,7 +1327,7 @@ Vice-ministre de l’environnement
 et du tourisme (anciennement viceministre des transports et des
 communications).
 
-68.
+69.
 
 Lesabe, Thenjiwe
 V.
@@ -1327,20 +1335,20 @@ V.
 Membre du comité du Politburo
 de la ZANU-PF, née en 1933.
 
-69.
+70.
 
 Mabunda,
 Musarashana
 
 Préfet de police adjoint.
 
-70.
+71.
 
 Machaya, Jason
 (alias Jaison) Max
 Kokerai
 
-71.
+72.
 
 Made, Joseph
 Mtakwese
@@ -1354,6 +1362,9 @@ rural et de la mécanisation (anciennement: ministre de l’agriculture et
 du développement rural), né le
 21.11.1954.
 
+Ancien membre du
+gouvernement ayant gardé
+des liens avec ce dernier.
 Directement impliqué dans
 la campagne de terreur
 menée avant et après les
@@ -1383,7 +1394,7 @@ Ancien membre du
 gouvernement ayant gardé
 des liens avec ce dernier.
 
-72.
+73.
 
 Made,
 Patricia A.
@@ -1391,7 +1402,7 @@ Patricia A.
 Ancienne directrice d’Inter-Press
 Service, épouse de Joseph Made.
 
-73.
+74.
 
 Madzongwe, Edna
 (alias Edina)
@@ -1399,13 +1410,7 @@ Madzongwe, Edna
 Présidente ZANU-PF du sénat, née
 le 11.7.1943.
 
-74.
-
-Mahofa, Shuvai
-Ben
-
-Ancien vice-ministre de la jeunesse, de la parité et de la création
-d’emplois, née le 4.4.1941.
+65.
 
 14
 
@@ -1429,15 +1434,12 @@ Membre du Politburo et
 étroitement liée, en tant
 que telle, au gouvernement
 et à sa politique.
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
 
 Mesures à l’encontre du Zimbabwe
 
 Nom
 
 75.
-
 76.
 
 77.
@@ -1449,9 +1451,11 @@ Nom
 80.
 
 81.
-82.
 
+82.
 83.
+
+84.
 
 Fonction, autres informations
 
@@ -1460,15 +1464,12 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-Mahoso, Tafataona Président de la Commission des
-médias et de l’information.
-
+Ancien membre du gouvernement ayant gardé des
+liens avec ce dernier.
 Est lié au gouvernement et
 porte une large responsabilité dans les graves
 violations de la liberté
-d’expression et de
-l’indépendance des
-médias.
+d’expression et de l’indépendance des médias.
 Makwanya, Judith Journaliste à la Zimbabwe BroadA attisé la campagne de
 casting Corporation, née le
 terreur orchestrée par le
@@ -1538,6 +1539,13 @@ Mashonaland Central
 porte une large responsabilité dans les graves
 violations des droits de
 l’homme.
+Mahofa, Shuvai
+Ben
+
+Ancien vice-ministre de la jeunesse, de la parité et de la création
+d’emplois, née le 4.4.1941.
+Mahoso, Tafataona Président de la Commission des
+médias et de l’information.
 
 15
 
@@ -1552,17 +1560,17 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-84.
+85.
 
 Mashava, G.
 
 Colonel, Chiredzi Central
 
-85.
+86.
 
 Masuku, Angeline
 
-86.
+87.
 
 Matanyaire,
 Munyaradzi
@@ -1574,7 +1582,7 @@ et défavorisées, née le 14.10.1936.
 Directeur général de l’agence
 Zimbabwe Inter-Africa News.
 
-87.
+88.
 
 Mathema, Cain
 Ginyilitshe
@@ -1583,12 +1591,12 @@ Ndabazekhaya
 Gouverneur de la province
 Bulawayo.
 
-88.
+89.
 
 Mathuthu,
 Thokozile
 
-89.
+90.
 
 Matiza, Joel
 Biggie
@@ -1601,12 +1609,12 @@ Vice-ministre du logement rural
 et des équipements sociaux,
 né le 17.8.1960.
 
-90.
+91.
 
 Matonga, Brighton Vice-ministre de l’information et
 de la communication, né en 1969.
 
-91.
+92.
 
 Matshalaga, Obert
 
@@ -1615,7 +1623,7 @@ Vice-ministre de l’intérieur
 des affaires étrangères),
 né le 21.4.1951 à Mhute KraalZvishavane.
 
-92.
+93.
 
 Matshiya, Melusi
 (Mike)
@@ -1686,7 +1694,7 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-93.
+94.
 
 Mavhaire,
 Dzikamai
@@ -1694,7 +1702,7 @@ Dzikamai
 Membre du comité du Politburo
 de la ZANU-PF.
 
-94.
+95.
 
 Mbiriri, Partson
 
@@ -1703,7 +1711,7 @@ l’administration locale, des travaux
 publics et du développement
 urbain.
 
-95.
+96.
 
 Mhandu, Cairo
 (alias Kairo)
@@ -1711,13 +1719,13 @@ Mhandu, Cairo
 Major de l’armée nationale
 du Zimbabwe.
 
-96.
+97.
 
 Mhonda, Fidellis
 
 Colonel, Rushinga
 
-97.
+98.
 
 Midzi, Amos
 Bernard
@@ -1727,7 +1735,7 @@ Ancien ministre des mines et du
 développement minier (anciennement: ministre de l’énergie et de
 l’électricité), né le 4.7.1952.
 
-98.
+99.
 
 Mnangagwa,
 Emmerson
@@ -1737,15 +1745,25 @@ Ministre du logement rural et des
 équipements sociaux (anciennement: président du parlement),
 né le 15.9.1946.
 
-99.
-
-Mohadi, Kembo
+100. Mohadi, Kembo
 Campbell Dugishi
 
 Ministre de l’intérieur (anciennement: vice-ministre de
 l’administration locale, des travaux
 publics et du logement),
 né le 15.11.1949.
+
+101. Mombeshora,
+Millicent
+Sibongile
+
+Responsable de la planification
+stratégique et des projets spéciaux
+de la Banque centrale du
+Zimbabwe, né le 8.7.1965,
+passeport: BN177069.
+«Ancien combattant», chef des
+milices du ZANU-PF.
 
 Membre du Politburo et
 étroitement lié, en tant que
@@ -1797,18 +1815,7 @@ la campagne de terreur
 menée avant et après les
 élections dans le Mashonaland Ouest (Chegutu).
 
-100. Mombeshora,
-Millicent
-Sibongile
-101. Moyo, Gilbert
-
-Responsable de la planification
-stratégique et des projets spéciaux
-de la Banque centrale du
-Zimbabwe, né le 8.7.1965,
-passeport: BN177069.
-«Ancien combattant», chef des
-milices du ZANU-PF.
+102. Moyo, Gilbert
 
 17
 
@@ -1823,13 +1830,13 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-102. Moyo, Jonathan
+103. Moyo, Jonathan
 
 Ancien ministre d’Etat chargé de
 l’information et de la communication au cabinet du président,
 né le 12.1.1957.
 
-103. Moyo, July Gabarari
+104. Moyo, July Gabarari
 
 Ancien ministre de l’énergie et
 de l’électricité (anciennement:
@@ -1846,24 +1853,24 @@ libertés fondamentales.
 Ancien membre du gouvernement ayant gardé des
 liens avec ce dernier.
 
-104. Moyo, Sibusio
+105. Moyo, Sibusio
 Bussie
-105. Moyo, Simon
+106. Moyo, Simon
 Khaya
-106. Mpabanga, S.
+107. Mpabanga, S.
 
-107. Mpofu, Obert
+108. Mpofu, Obert
 Moses
 
-108. Msipa, Cephas
+109. Msipa, Cephas
 George
 
-109. Muchechetere,
+110. Muchechetere,
 Happison
 
-110. Muchena, Henry
+111. Muchena, Henry
 
-111. Muchena, Olivia
+112. Muchena, Olivia
 Nyembesi (alias
 Nyembezi)
 
@@ -1938,7 +1945,7 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-112. Muchinguri,
+113. Muchinguri,
 Oppah Chamu
 Zvipange
 
@@ -1950,18 +1957,18 @@ de la parité et du développement
 communautaire),
 née le 14.12.1958.
 
-113. Muchono, C.
+114. Muchono, C.
 
 Lieutenant-colonel, Mwenezi
 Ouest.
 
-114. Mudede, Tobaiwa
+115. Mudede, Tobaiwa
 (alias Tonneth)
 
 «Registrar General»,
 né le 22.12.1942.
 
-115. Mudenge, Isack
+116. Mudenge, Isack
 Stanilaus
 Gorerazvo
 
@@ -1969,28 +1976,28 @@ Ministre de l’enseignement supérieur (anciennement: ministre
 des affaires étrangères),
 né le 17.12.1941.
 
-116. Mudonhi,
+117. Mudonhi,
 Columbus
 
 Inspecteur adjoint de l’armée
 nationale du Zimbabwe.
 
-117. Mudzvova, Paul
+118. Mudzvova, Paul
 
 Sergent
 
-118. Mugabe, Grace
+119. Mugabe, Grace
 
 Née le 23.7.1965, passeport:
 AD001159.
 
-119. Mugabe, Leo
+120. Mugabe, Leo
 
 Directeur de Zimbabwe Defence
 Industries, né le a) 28.8.1962;
 28.2.1957.
 
-120. Mugabe, Robert
+121. Mugabe, Robert
 Gabriel
 
 Président, né le 21.2.1924,
@@ -2049,7 +2056,7 @@ droit.
 
 Nom
 
-121. Mugabe, Sabina
+122. Mugabe, Sabina
 
 Commerce extérieur
 
@@ -2112,46 +2119,46 @@ démocratie, au respect des
 droits de l’homme et à
 l’Etat de droit.
 
-122. Mugariri, Bothwell Ancien préfet de police adjoint
+123. Mugariri, Bothwell Ancien préfet de police adjoint
 principal.
 
-123. Muguti, Edwin
+124. Muguti, Edwin
 
 Vice-ministre de la santé et
 de la protection de l’enfance,
 né en 1965.
 
-124. Mujuru, Joyce
+125. Mujuru, Joyce
 Teurai Ropa
 
 Vice-président (anciennement:
 ministre des ressources en eau et
 du développement des infrastructures), né le 15.4.1955.
 
-125. Mujuru, Solomon
+126. Mujuru, Solomon
 T.R.
 
 Cadre du comité du Politburo de la
 ZANU-PF, née le 1.5.1949.
 
-126. Mukosi, Musoro
+127. Mukosi, Musoro
 Wegomo
 
 Producteur auprès de la Zimbabwe
 Broadcasting Corporation.
 
-127. Mumba, Isaac
+128. Mumba, Isaac
 
 Commissaire principal
 
-128. Mumbengegwi,
+129. Mumbengegwi,
 Samuel Creighton
 
 Ancien ministre des finances;
 ancien ministre d’Etat chargé de
 l’indigénisation et de l’autonomisation, né le 23.10.1942.
 
-129. Mumbengegwi,
+130. Mumbengegwi,
 Simbarashe
 Simbanenduku
 
@@ -2172,18 +2179,18 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-130. Murerwa, Herbert
+131. Murerwa, Herbert
 Muchemwa
 
 Ancien ministre des finances,
 né le 31.7.1941.
 
-131. Musariri,
+132. Musariri,
 Munyaradzi
 
 Préfet de police adjoint.
 
-132. Mushohwe,
+133. Mushohwe,
 Christopher
 Chindoti
 
@@ -2192,7 +2199,7 @@ transports et des communications,
 vice-ministre des transports et des
 communications), né le 6.2.1954.
 
-133. Mutasa, Didymus
+134. Mutasa, Didymus
 Noel Edwin
 
 Ministre d’Etat chargé de la
@@ -2251,22 +2258,22 @@ démocratie, au respect des
 droits de l’homme et à
 l’Etat de droit.
 
-134. Mutasa,
+135. Mutasa,
 Gertrude
-135. Mutasa, Justin
+136. Mutasa, Justin
 Mutsawehuni
 
 Président de Zimbabwe Broadcasting Holdings et directeur général
 de Zimbabwe Newspapers, né le
 6.4.1954, passeport: BN498951.
 
-136. Mutezo, Munacho
+137. Mutezo, Munacho
 
 Ancien ministre des ressources
 en eau et du développement des
 infrastructures.
 
-137. Mutinhiri, Ambros
+138. Mutinhiri, Ambros
 (alias Ambrose)
 
 Ministre de la jeunesse, de la parité
@@ -2279,7 +2286,7 @@ de brigade à la retraite.
 
 Nom
 
-138. Mutinhiri, Tracey
+139. Mutinhiri, Tracey
 
 Commerce extérieur
 
@@ -2297,7 +2304,7 @@ portant gravement atteinte
 à la démocratie, au respect
 des droits de l’homme et à
 l’Etat de droit.
-139. Mutiwekuziva,
+140. Mutiwekuziva,
 Ancien vice-ministre du dévelopAncien membre du gouKenneth
 pement des petites et moyennes
 vernement et participant,
@@ -2310,25 +2317,25 @@ atteinte à la démocratie, au
 respect des droits de
 l’homme et à l’Etat de
 droit.
-140. Mutsvunguma, S.
+141. Mutsvunguma, S.
 Colonel, Headlands
 Directement impliqué dans
 la campagne de terreur
 menée avant et après les
 élections.
-141. Muzenda, Tsitsi V. Cadre du comité du Politburo de la Membre du Politburo et
+142. Muzenda, Tsitsi V. Cadre du comité du Politburo de la Membre du Politburo et
 ZANU-PF, née le 28.10.1922.
 étroitement liée, en tant
 que telle, au gouvernement
 et à sa politique.
-142. Muzonzini, Elisha Général de brigade (anciennement: Ancien membre des forces
+143. Muzonzini, Elisha Général de brigade (anciennement: Ancien membre des forces
 directeur général des services de
 de sécurité et portant une
 renseignement), né le 24.6.1957.
 large responsabilité dans
 les graves violations de la
 liberté de réunion pacifique.
-143. Mzembi, Walter
+144. Mzembi, Walter
 Vice-ministre des ressources
 Membre du gouvernement
 hydriques et du développement des et participant, en tant que
@@ -2338,14 +2345,14 @@ gravement atteinte à la
 démocratie, au respect des
 droits de l’homme et à
 l’Etat de droit.
-144. Mzilikazi,
+145. Mzilikazi,
 Colonel (MID), Buhera Central.
 Directement impliqué dans
 Morgan S.
 la campagne de terreur
 menée avant et après les
 élections.
-145. Ncube, Abedinico Vice-ministre de la fonction
+146. Ncube, Abedinico Vice-ministre de la fonction
 Membre du gouvernement
 publique, du travail et des affaires
 et participant, en tant que
@@ -2357,7 +2364,7 @@ démocratie, au respect des
 droits de l’homme et à
 l’Etat de droit.
 Membre du Politburo et
-146. Ndlovu, Naison K. Vice-président du Sénat et
+147. Ndlovu, Naison K. Vice-président du Sénat et
 secrétaire du Politburo de la
 étroitement lié, en tant que
 ZANU-PF, chargé de la production tel, au gouvernement et à
@@ -2370,24 +2377,24 @@ Mesures à l’encontre du Zimbabwe
 
 Nom
 
-147. Ndlovu, Richard
+148. Ndlovu, Richard
 
-148. Ndlovu,
+149. Ndlovu,
 Sikhanyiso
 
-149. Nguni, Sylvester
+150. Nguni, Sylvester
 
-150. Nhema, Francis
+151. Nhema, Francis
 
-151. Nkala, Herbert
+152. Nkala, Herbert
 
-152. Nkomo, John
+153. Nkomo, John
 Landa
 
-153. Nyambuya,
+154. Nyambuya,
 Michael Reuben
 
-154. Nyanhongo,
+155. Nyanhongo,
 Magadzire Hubert
 
 Fonction, autres informations
@@ -2483,24 +2490,24 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-155. Nyathi, George
+156. Nyathi, George
 
 Secrétaire adjoint du Politburo de
 la ZANU-PF, chargé des sciences
 et de la technologie.
 
-156. Nyawani,
+157. Nyawani,
 Misheck
 
 Directeur retraité.
 
-157. Nyikayaramba,
+158. Nyikayaramba,
 Douglas
 
 Général de brigade, Mashonaland
 Est.
 
-158. Nyoni, Sithembiso
+159. Nyoni, Sithembiso
 Gile Glad
 
 Ministre du développement des
@@ -2508,35 +2515,35 @@ petites et moyennes entreprises et
 de la création d’emploi, né le
 20.9.1949.
 
-159. Parirenyatwa,
+160. Parirenyatwa,
 Choice
 
 Mariée à David Parirenyatwa.
 
-160. Parirenyatwa,
+161. Parirenyatwa,
 David Pagwese
 
 Ministre de la santé et de la protection de l’enfance (anciennement:
 vice-ministre), né le 2.8.1950.
 
-161. Patel, Bharat
+162. Patel, Bharat
 
 Ancien procureur-général par
 intérim honoraire.
 
-162. Patel, Khantibhal
+163. Patel, Khantibhal
 
 Secrétaire adjoint du Politburo de
 la ZANU-PF, chargé des finances,
 né le 28.10.1928.
 
-163. Pote, Selina M.
+164. Pote, Selina M.
 
 Secrétaire adjoint du Politburo de
 la ZANU-PF, chargée de l’égalité
 entre les sexes et de la culture.
 
-164. Rangwani, Dani
+165. Rangwani, Dani
 
 Commissaire de police,
 
@@ -2598,28 +2605,28 @@ Mesures à l’encontre du Zimbabwe
 
 Nom
 
-165. Rautenbach,
+166. Rautenbach,
 Muller Conrad
 (alias Billy)
 
-166. Rugeje, Engelbert
+167. Rugeje, Engelbert
 Abel
-167. Rungani, Victor
+168. Rungani, Victor
 TC
-168. Ruwodo, Richard
+169. Ruwodo, Richard
 
-169. Sakabuya, Morris
+170. Sakabuya, Morris
 
-170. Sakupwanya,
+171. Sakupwanya,
 Stanley
-171. Samkange, Nelson
+172. Samkange, Nelson
 Tapera Crispen
 
-172. Sandi E.
+173. Sandi E.
 
-173. Savanhu, Tendai
+174. Savanhu, Tendai
 
-174. Sekeramayi,
+175. Sekeramayi,
 Sydney (alias
 Sidney) Tigere
 
@@ -2706,30 +2713,30 @@ l’Etat de droit.
 
 Nom
 
-175. Sekeremayi (alias
+176. Sekeremayi (alias
 Sekeramayi),
 Tsitsi Chihuri
-176. Sekeremayi,
+177. Sekeremayi,
 Lovemore
 
-177. Shamu, Webster
+178. Shamu, Webster
 Kotiwani
 
-178. Shamuyarira,
+179. Shamuyarira,
 Nathan
 Marwirakuwa
-179. Shiri, Perence
+180. Shiri, Perence
 (alias Bigboy
 Samson
 Chikerema)
-180. Shumba, Isaiah
+181. Shumba, Isaiah
 Masvayamwando
 
-181. Shungu, Etherton
+182. Shungu, Etherton
 
-182. Sibanda, Chris
+183. Sibanda, Chris
 
-183. Sibanda, Jabulani
+184. Sibanda, Jabulani
 
 26
 
@@ -2818,13 +2825,13 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-184. Sibanda, Misheck
+185. Sibanda, Misheck
 Julius Mpande
 
 Chef de cabinet (successeur de
 Charles Utete), né le 3.5.1949.
 
-185. Sibanda, Phillip
+186. Sibanda, Phillip
 Valerio (alias
 Valentine)
 
@@ -2832,38 +2839,38 @@ Commandant de l’armée nationale
 du Zimbabwe, général de corps
 d’armée, né le 25.8.1956.
 
-186. Sigauke, David
+187. Sigauke, David
 
 Général de brigade province de
 Mash Ouest.
 
-187. Sikosana, Absolom
+188. Sikosana, Absolom
 
 Secrétaire du Politburo de la
 ZANU-PF, chargé de la jeunesse.
 
-188. Stamps, Timothy
+189. Stamps, Timothy
 
 Conseiller pour la santé au cabinet
 du président, né le 15.10.1936.
 
-189. Tarumbwa,
+190. Tarumbwa,
 Nathaniel Charles
 
 Général de brigade, Manicaland et
 Mutare Sud.
 
-190. Tomana,
+191. Tomana,
 Johannes
 
 Procureur général.
 
-191. Tonderai Matibiri,
+192. Tonderai Matibiri,
 Innocent
 
 Préfet de police adjoint.
 
-192. Udenge, Samuel
+193. Udenge, Samuel
 
 Ministre d’Etat chargé des entreprises publiques (anciennement:
 vice-ministre du développement
@@ -2932,30 +2939,30 @@ Fonction, autres informations
 Raison de leur présence sur la
 liste
 
-193. Utete, Charles
+194. Utete, Charles
 
 Président du comité
 présidentiel de révision foncière
 (anciennement: chef de cabinet),
 né le 30.10.1938.
 
-194. Veterai, Edmore
+195. Veterai, Edmore
 
 «Senior Assistant Police Commissioner», commandant des forces de
 police de Harare.
 
-195. Zhuwao, Patrick
+196. Zhuwao, Patrick
 
 Vice-ministre des sciences et
 de la technologie (NB: neveu de
 Mugabe).
 
-196. Zimonte, Paradzai
+197. Zimonte, Paradzai
 
 Directeur de l’administration
 pénitentiaire, né le 4.3.1947.
 
-197. Zvayi, Caesar
+198. Zvayi, Caesar
 
 Journaliste au journal officiel
 progouvernemental «The Herald».

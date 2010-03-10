@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2010-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100226/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100226-it-pdf-a.pdf"
+version: "2010-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 26 febbraio 2010)
+del 19 marzo 2002 (Stato 11 marzo 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -344,10 +344,9 @@ degli articoli di cui al presente elenco.
 
 6
 
-946.209.2
-
 Provvedimenti nei confronti dello Zimbabwe
 
+946.209.2
 Allegato 214
 (art. 2 cpv. 1 e 2, art. 4 cpv. 1)
 
@@ -458,8 +457,8 @@ Membro delle forze di sicurezza e
 responsabile di gravi violazioni
 dei diritti umani.
 
-Nuovo testo giusta il n. I cpv. 2 dell'O del DFE del 23 feb. 2010, in vigore dal
-26 feb. 2010 (RU 2010 739).
+Nuovo testo giusta il n. I dell'O del DFE del 9 mar. 2010, in vigore dall'11 mar. 2010
+(RU 2010 905).
 
 7
 
@@ -1074,23 +1073,28 @@ campagna di terrore condotta
 prima e dopo le elezioni.
 
 53.
+54.
 
+Jangara (alias
+Changara)
+Thomsen
 Kachepa, Newton
 
 Giornalista presso il
 quotidiano ufficiale progovernativo «The Herald»,
 data di nascita 24.7.1973,
 passaporto: BN160327.
+Vice commissario, capo
+della polizia, distretto di
+Harare sud.
 Parlamentare per il Mudzi
 settentrionale.
 
-54.
+55.
 
 Kangai, Kumbirai
 
-55.
 56.
-
 57.
 
 58.
@@ -1148,10 +1152,10 @@ Munyaradzi
 governatore della Reserve
 Bank of Zimbabwe,
 data di nascita 29.7.1972.
-Khumalo,
-Generale di brigata, MateSibangumuzi
-beleland settentrionale.
 
+Membro delle forze di sicurezza e
+responsabile di gravi violazioni
+della libertà di riunione pacifica.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e dopo le elezioni.
@@ -1184,9 +1188,6 @@ fraudolente del 2008.
 Legami con il governo e partecipazione alla definizione o
 all’attuazione della sua politica
 repressiva.
-Direttamente coinvolto nella
-campagna di terrore condotta
-prima e nel corso delle elezioni.
 
 Provvedimenti nei confronti dello Zimbabwe
 
@@ -1200,20 +1201,27 @@ Motivi dell’inserimento nell’elenco
 
 63.
 
+Khumalo,
+Sibangumuzi
+
+Generale di brigata, Matebeleland settentrionale.
+
+64.
+
 Kunonga, Nolbert
 (alias Nobert)
 
 Vescovo anglicano autonominato.
 
-64.
 65.
+66.
 
 Kuruneri,
 Christopher
 Tichaona
 Kwainona, Martin
 
-66.
+67.
 
 Kwenda, R.
 
@@ -1224,6 +1232,9 @@ Vice commissario, data di
 nascita 19.1.1953, passaporto AD001073.
 Maggiore, Zaka orientale.
 
+Direttamente coinvolto nella
+campagna di terrore condotta
+prima e nel corso delle elezioni.
 Acceso sostenitore del regime. I
 suoi seguaci hanno commesso atti
 di violenza con il sostegno della
@@ -1231,44 +1242,39 @@ polizia.
 Ex membro del governo, con cui
 mantiene legami.
 
-67.
+68.
 
 Langa, Andrew
 
-68.
+69.
 
 Lesabe,
 Thenjiwe V.
 
-69.
+70.
 
 Mabunda,
 Musarahana
 
-70.
+71.
 
 Machaya, Jason
 (alias Jaison) Max
 Kokerai
 
-71.
+72.
 
 Made, Joseph
 Mtakwese
 
-72.
+73.
 
 Made, Patricia A.
 
-73.
+74.
 
 Madzongwe, Edna
 (alias Edina)
-
-74.
-
-Mahofa,
-Shuvai Ben
 
 Vice Ministro
 dell’ambiente e del turismo
@@ -1296,10 +1302,6 @@ Joseph Made.
 Presidente del Senato dello
 ZANU-PF, data di nascita
 11.7.1943.
-Ex Vice Ministro della
-gioventù, delle questioni di
-genere e dell’occupazione,
-data di nascita 4.4.1941.
 
 Direttamente coinvolto nella
 campagna di terrore condotta
@@ -1334,8 +1336,6 @@ libertà di espressione e i media.
 Membro del Politburo e, come
 tale, strettamente legata al
 governo e alla sua politica.
-Ex membro del governo, con cui
-mantiene legami.
 
 13
 
@@ -1351,17 +1351,29 @@ Motivi dell’inserimento nell’elenco
 
 75.
 
-Mahoso, Tafataona
+Mahofa,
+Shuvai Ben
+
+Ex membro del governo, con cui
+mantiene legami.
 
 76.
 
-Makwanya, Judith
+Mahoso, Tafataona
 
 77.
+
+Makwanya, Judith
+
+78.
 
 Makwavarara,
 Sekesai
 
+Ex Vice Ministro della
+gioventù, delle questioni di
+genere e dell’occupazione,
+data di nascita 4.4.1941.
 Presidente della commissione per l’informazione
 dei media.
 Giornalista presso la
@@ -1370,29 +1382,15 @@ Corporation, data di nascita
 22.10.1963.
 Ex sindaco di Harare.
 
-78.
+79.
 
 Malinga, Joshua
 
-Legato al governo e responsabile
-di gravi violazioni della libertà di
-espressione e dei media.
-Ha contribuito attivamente alla
-campagna di terrore organizzata
-dal governo prima e dopo le
-elezioni del 2008.
-Legato al governo e responsabile
-di gravi violazioni dei diritti
-umani.
-Membro del Politburo e, come
-tale, strettamente legato al
-governo e alla sua politica.
-
-79.
+80.
 
 Maluleke, Titus
 
-80.
+81.
 
 Mangwana, Paul
 Munyaradzi
@@ -1402,13 +1400,13 @@ dell’indigenizzazione e
 dell’emancipazione, data di
 nascita 10.8.1961.
 
-81.
+82.
 
 Manyonda,
 Kenneth
 Vhundukai
 
-82.
+83.
 
 Marumahoko,
 Reuben
@@ -1421,23 +1419,18 @@ Vice Ministro degli esteri
 dell’interno), data di
 nascita 4.4.1948.
 
-83.
+84.
 
 Masawi, Ephrahim
 Sango
 
-84.
+85.
 
 Mashava, G.
 
-85.
-
-Masuku, Angeline
-
 86.
 
-Matanyaire,
-Munyaradzi
+Masuku, Angeline
 
 14
 
@@ -1454,7 +1447,25 @@ provincia del Mashonaland
 centrale.
 Colonnello, Chiredzi
 centrale.
+Governatore della provincia del Matabeleland
+meridionale e Segretario
+del Politburo dello ZANUPF incaricata delle persone
+disabili e svantaggiate, data
+di nascita 14.10.1936.
 
+Legato al governo e responsabile
+di gravi violazioni della libertà di
+espressione e dei media.
+Ha contribuito attivamente alla
+campagna di terrore organizzata
+dal governo prima e dopo le
+elezioni del 2008.
+Legato al governo e responsabile
+di gravi violazioni dei diritti
+umani.
+Membro del Politburo e, come
+tale, strettamente legato al
+governo e alla sua politica.
 Ex membro del governo e, come
 tale, coinvolto in attività che
 costituiscono una seria minaccia
@@ -1482,37 +1493,7 @@ Legata al governo e responsabile
 di gravi violazioni dei diritti
 umani.
 
-Governatore della provincia del Matabeleland
-meridionale e Segretario
-del Politburo dello ZANUPF incaricata delle persone
-disabili e svantaggiate, data
-di nascita 14.10.1936.
-Amministratore delegato
-Legato al governo e coinvolto in
-della Zimbabwe Interattività che costituiscono una
-Africa News Agency.
-seria minaccia per la libertà di
-espressione e i media.
-
 Provvedimenti nei confronti dello Zimbabwe
-
-87.
-88.
-
-89.
-
-90.
-
-91.
-
-92.
-
-93.
-94.
-
-95.
-96.
-97.
 
 946.209.2
 
@@ -1522,6 +1503,16 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
+87.
+
+Matanyaire,
+Munyaradzi
+
+Amministratore delegato
+della Zimbabwe InterAfrica News Agency.
+
+88.
+
 Mathema, Cain
 Ginyilitshe
 Ndabazekhaya
@@ -1530,6 +1521,10 @@ Thokozile
 
 Governatore della provincia di Bulawayo.
 
+Legato al governo e coinvolto in
+attività che costituiscono una
+seria minaccia per la libertà di
+espressione e i media.
 Legato al governo e responsabile
 di gravi violazioni dei diritti
 umani.
@@ -1537,7 +1532,42 @@ Legato al governo e responsabile
 di gravi violazioni dei diritti
 umani.
 
+89.
+
+90.
+
 Matiza, Joel Biggie
+
+91.
+
+Matonga, Brighton
+
+92.
+
+Matshalaga, Obert
+
+93.
+
+Matshiya, Melusi
+(Mike)
+
+94.
+
+Mavhaire,
+Dzikamai
+
+95.
+
+Mbiriri, Partson
+
+96.
+
+Mhandu, Cairo
+(alias Kairo)
+
+97.
+
+Mhonda, Fidellis
 
 Governatore della provincia del Matabeleland
 settentrionale e Vice
@@ -1554,14 +1584,14 @@ tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Matonga, Brighton Vice Ministro dell’informa- Membro del governo e, come
+Vice Ministro dell’informa- Membro del governo e, come
 zione e della propaganda,
 tale, coinvolto in attività che
 anno di nascita 1969.
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Matshalaga, Obert Vice Ministro dell’interno
+Vice Ministro dell’interno
 Membro del governo e, come
 (ex Ministro degli esteri),
 tale, coinvolto in attività che
@@ -1571,22 +1601,17 @@ luogo di nascita Mhute
 per la democrazia, il rispetto dei
 Kraal-Zvishavane.
 diritti umani e lo Stato di diritto.
-Matshiya, Melusi
 Segretario permanente,
 Membro del governo e, come
-(Mike)
 Ministero dell’interno.
 tale, coinvolto in attività che
 costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Mavhaire,
 Membro del Comitato del
 Membro del Politburo e, come
-Dzikamai
 Politburo dello ZANU-PF. tale, strettamente legato al
 governo e alla sua politica.
-Mbiriri, Partson
 Segretario permanente,
 Membro del governo e, come
 Ministero degli enti locali, tale, coinvolto in attività che
@@ -1595,118 +1620,91 @@ costituiscono una seria minaccia
 sviluppo urbano.
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
-Mhandu, Cairo
 Maggiore, esercito nazioDirettamente coinvolto nella
-(alias Kairo)
 nale dello Zimbabwe.
 campagna di terrore condotta
 prima e dopo le elezioni.
-Mhonda, Fidellis
 Colonnello, Rushinga.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e nel corso delle elezioni.
-Midzi, Amos
-Ex Ministro delle attività
-Ex membro del governo e, come
-Bernard (Mugenva) minerarie e dello sviluppo
-tale, coinvolto in attività che
-minerario (ex Ministro
-costituiscono una seria minaccia
-dell’energia e dello
-per la democrazia, il rispetto dei
-sviluppo energetico), data
-diritti umani e lo Stato di diritto.
-di nascita 4.7.1952.
 
 15
 
 946.209.2
 
-Commercio con l’estero
-
 Nome
-
-Carica, altre informazioni
-
-Motivi dell’inserimento nell’elenco
 
 98.
 
-Mnangagwa,
-Emmerson
-Dambudzo
-
 99.
-
-Mohadi, Kembo
-Campbell Dugishi
 
 100.
 
-Mombeshora,
-Millicent Sibongile
-
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Membro del governo e, come
-tale, coinvolto in attività che
-costituiscono una seria minaccia
-per la democrazia, il rispetto dei
-diritti umani e lo Stato di diritto.
-Legami con il governo e partecipazione alla definizione o
-all’attuazione della sua politica
-repressiva.
-
 101.
 
-Moyo, Gilbert
+102.
 
+Carica, altre informazioni
+
+Midzi, Amos
+Ex Ministro delle attività
+Bernard (Mugenva) minerarie e dello sviluppo
+minerario (ex Ministro
+dell’energia e dello
+sviluppo energetico), data
+di nascita 4.7.1952.
+Mnangagwa,
 Ministro degli insediamenti
+Emmerson
 rurali e delle infrastrutture
+Dambudzo
 sociali (ex Presidente del
 Parlamento), data di nascita
 15.9.1946.
+Mohadi, Kembo
 Ministro dell’interno (ex
+Campbell Dugishi
 Vice Ministro degli enti
 locali, dei lavori pubblici e
 dell’edilizia abitativa), data
 di nascita 15.11.1949.
-Capo della sezione Strategic Planning and Special
+Mombeshora,
+Capo della sezione StrateMillicent Sibongile gic Planning and Special
 Projects, Reserve Bank of
 Zimbabwe, data di nascita
 8.7.1965, passaporto
 BN177069.
+Moyo, Gilbert
 «Veterano di guerra», capo
 milizia dello ZANU-PF.
 
-102.
+103.
 
 Moyo, Jonathan
 
-103.
+104.
 
 Moyo, July
 Gabarari
 
-104.
+105.
 
 Moyo, Sibusio
 Bussie
 
-105.
+106.
 
 Moyo, Simon
 Khaya
 
-106.
+107.
 
 Mpabanga, S.
 
 16
+
+Commercio con l’estero
 
 Ex Ministro aggiunto
 dell’informazione e della
@@ -1731,6 +1729,26 @@ giuridici, anno di nascita
 Tenente colonnello,
 Mwenezi orientale.
 
+Motivi dell’inserimento nell’elenco
+
+Ex membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Membro del governo e, come
+tale, coinvolto in attività che
+costituiscono una seria minaccia
+per la democrazia, il rispetto dei
+diritti umani e lo Stato di diritto.
+Legami con il governo e partecipazione alla definizione o
+all’attuazione della sua politica
+repressiva.
 Direttamente coinvolto nella
 campagna di terrore condotta
 prima e nel corso delle elezioni
@@ -1763,7 +1781,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-107.
+108.
 
 Mpofu, Obert
 Moses
@@ -1774,7 +1792,7 @@ costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
 
-108.
+109.
 
 Msipa, Cephas
 George
@@ -1793,19 +1811,19 @@ Amministratore facente
 funzioni della Zimbabwe
 Broadcasting Corporation.
 
-109.
-
 110.
-111.
 
+111.
 112.
 
 113.
+
 114.
 115.
-
 116.
+
 117.
+118.
 
 Legato al governo e responsabile
 di gravi violazioni dei diritti
@@ -1897,18 +1915,18 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-118.
+119.
 
 Mugabe, Grace
 
 Data di nascita 23.7.1965,
 passaporto AD001159.
 
-119.
+120.
 
 Mugabe, Leo
 
-120.
+121.
 
 Mugabe, Robert
 Gabriel
@@ -1931,38 +1949,38 @@ Uomo d’affari strettamente legato
 al governo dello Zimbabwe e
 nipote di Robert Mugabe.
 
-121.
+122.
 
 Mugabe, Sabina
 
-122.
+123.
 
 Mugariri, Bothwell
 
-123.
+124.
 
 Muguti, Edwin
 
-124.
+125.
 
 Mujuru, Joyce
 Teurai Ropa
 
-125.
+126.
 
 Mujuru, Solomon
 T.R.
 
-126.
+127.
 
 Mukosi, Musoro
 Wegomo
 
-127.
+128.
 
 Mumba, Isaac
 
-128.
+129.
 
 Mumbengegwi,
 Samuel Creighton
@@ -2040,7 +2058,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-129.
+130.
 
 Mumbengegwi,
 Simbarashe
@@ -2050,7 +2068,7 @@ Ministro degli esteri, data
 di nascita 20.7.1945,
 passaporto: AD001086.
 
-130.
+131.
 
 Murerwa, Herbert
 Muchemwa
@@ -2061,27 +2079,27 @@ Ex Ministro delle finanze,
 data di nascita 31.7.1941.
 Vice capo della polizia.
 
-132.
+133.
 
 Mushohwe,
 Christopher
 Chindoti
 
-133.
+134.
 
 Mutasa, Didymus
 Noel Edwin
 
-134.
+135.
 
 Mutasa, Gertrude
 
-135.
+136.
 
 Mutasa, Justin
 Mutsawehuni
 
-136.
+137.
 
 Mutezo, Munacho
 
@@ -2129,7 +2147,7 @@ costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
 
-137.
+138.
 
 Mutinhiri, Ambros
 (alias Ambrose)
@@ -2139,7 +2157,7 @@ delle questioni di genere e
 dell’occupazione, generale
 di brigata in pensione.
 
-138.
+139.
 
 Mutinhiri, Tracey
 
@@ -2148,7 +2166,7 @@ dell’indigenizzazione e
 dell’emancipazione (ex
 Vicepresidente del Senato).
 
-131.
+132.
 
 Membro del governo e, come
 tale, coinvolto in attività che
@@ -2185,13 +2203,13 @@ diritti umani e lo Stato di diritto.
 
 Nome
 
-139.
+140.
 
 Commercio con l’estero
 
 Carica, altre informazioni
 
-140.
+141.
 
 Mutiwekuziva,
 Ex Vice Ministro dello
@@ -2202,21 +2220,19 @@ nascita 27.5.1948.
 Mutsvunguma, S.
 Colonnello, Headlands
 
-141.
+142.
 
 Muzenda, Tsitsi V.
 
-142.
+143.
 
 Muzonzini, Elisha
 
-143.
+144.
 
 Mzembi, Walter
 
-144.
 145.
-
 146.
 
 147.
@@ -2224,6 +2240,8 @@ Mzembi, Walter
 148.
 
 149.
+
+150.
 
 20
 
@@ -2323,7 +2341,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-150.
+151.
 
 Nhema, Francis
 
@@ -2337,21 +2355,21 @@ costituiscono una seria minaccia
 per la democrazia, il rispetto dei
 diritti umani e lo Stato di diritto.
 
-151.
+152.
 
 Nkala, Herbert
 
-152.
+153.
 
 Nkomo, John
 Landa
 
-153.
+154.
 
 Nyambuya,
 Michael Reuben
 
-154.
+155.
 
 Nyanhongo,
 Magadzire Hubert
@@ -2374,31 +2392,31 @@ nascita 23.7.1955.
 Vice Ministro dei trasporti
 e delle comunicazioni.
 
-155.
+156.
 
 Nyathi, George
 
-156.
+157.
 
 Nyawani,
 Misheck
 
-157.
+158.
 
 Nyikayaramba,
 Douglas
 
-158.
+159.
 
 Nyoni, Sithembiso
 Gile Glad
 
-159.
+160.
 
 Parirenyatwa,
 Choice
 
-160.
+161.
 
 Parirenyatwa,
 David Pagwese
@@ -2471,22 +2489,22 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-161.
+162.
 
 Patel, Bharat
 
 Ex procuratore generale ad
 interim, giudice, on.
 
-162.
+163.
 
 Patel, Khantibhal
 
-163.
+164.
 
 Pote, Selina M.
 
-164.
+165.
 
 Rangwani, Dani
 
@@ -2507,36 +2525,36 @@ Membro del Politburo e, come
 tale, strettamente legato al
 governo e alla sua politica.
 
-165.
+166.
 
 Rautenbach, Muller Uomo d’affari, data di
 Conrad (alias Billy) nascita: 23.9.1959, PO Box
 CH52, Chisipite, Harare,
 passaporto: BN491589.
 
-166.
+167.
 
 Rugeje, Engelbert
 Abel
 
-167.
+168.
 
 Rungani, Victor TC Colonnello, Chikomba.
 
-168.
+169.
 
 Ruwodo, Richard
 
-169.
+170.
 
 Sakabuya, Morris
 
-170.
+171.
 
 Sakupwanya,
 Stanley
 
-171.
+172.
 
 Samkange, Nelson
 Tapera Crispen
@@ -2609,7 +2627,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-172.
+173.
 
 Sandi E.
 
@@ -2617,11 +2635,11 @@ Membro del Politburo e, come
 tale, strettamente legata al
 governo e alla sua politica.
 
-173.
+174.
 
 Savanhu, Tendai
 
-174.
+175.
 
 Sekeramayi,
 Sydney (alias
@@ -2638,7 +2656,7 @@ sociale, data di nascita
 Ministro della difesa, data
 di nascita 30.3.1944.
 
-175.
+176.
 
 Sekeremayi (alias
 Sekeramayi), Tsitsi
@@ -2646,25 +2664,25 @@ Chihuri
 
 Moglie di Sydney Sekeremayi, data di nascita 1944.
 
-176.
+177.
 
 Sekeremayi,
 Lovemore
 
 Commissario elettorale.
 
-177.
+178.
 
 Shamu, Webster
 Kotiwani
 
-178.
+179.
 
 Shamuyarira,
 Nathan
 Marwirakuwa
 
-179.
+180.
 
 Shiri, Perence
 (alias Bigboy
@@ -2687,21 +2705,21 @@ data di nascita 29.9.1928.
 Generale dell’aviazione,
 data di nascita 1.11.1955.
 
-180.
+181.
 
 Vice Ministro
 dell’istruzione, dello sport
 e della cultura, data di
 nascita 3.1.1949.
 
-181.
+182.
 
 Shungu, Etherton
 
 Generale di brigata,
 Mashonaland centrale.
 
-182.
+183.
 
 Sibanda, Chris
 
@@ -2758,7 +2776,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-183.
+184.
 
 Sibanda, Jabulani
 
@@ -2766,7 +2784,7 @@ Sibanda, Jabulani
 alla definizione o all’attuazione
 della sua politica di oppressione.
 
-184.
+185.
 
 Sibanda, Misheck
 Julius Mpande
@@ -2777,7 +2795,7 @@ nascita 31.12.1970.
 Capo di gabinetto (successore di Charles Utete), data
 di nascita 3.5.1949.
 
-185.
+186.
 
 Sibanda, Phillip
 Valerio (alias
@@ -2788,26 +2806,26 @@ nazionale dello Zimbabwe,
 Generale di divisione, data
 di nascita 25.8.1956.
 
-186.
+187.
 
 Sigauke, David
 
 Generale di brigata, provincia di Mash occidentale.
 
-187.
+188.
 
 Sikosana, Absolom
 
-188.
+189.
 
 Stamps, Timothy
 
-189.
+190.
 
 Tarumbwa,
 Nathaniel Charles
 
-190.
+191.
 
 Tomana,
 Johannes
@@ -2821,14 +2839,14 @@ presso l’Ufficio del Presidente, data di nascita
 Generale di brigata, Manicaland e Mutare meridionale.
 Procuratore generale.
 
-191.
+192.
 
 Tonderai Matibiri,
 Innocent
 
 Vice capo della polizia.
 
-192.
+193.
 
 Udenge, Samuel
 
@@ -2837,11 +2855,11 @@ imprese pubbliche (ex Vice
 Ministro dello sviluppo
 economico).
 
-193.
+194.
 
 Utete, Charles
 
-194.
+195.
 
 Veterai, Edmore
 
@@ -2905,7 +2923,7 @@ Carica, altre informazioni
 
 Motivi dell’inserimento nell’elenco
 
-195.
+196.
 
 Zhuwao, Patrick
 
@@ -2913,7 +2931,7 @@ Vice Ministro della scienza
 e della tecnologia (NB:
 nipote di Mugabe)
 
-196.
+197.
 
 Zimondi, Paradzai
 
@@ -2922,7 +2940,7 @@ dell’amministrazione
 penitenziaria, data di
 nascita 4.3.1947.
 
-197.
+198.
 
 Zvayi, Caesar
 
