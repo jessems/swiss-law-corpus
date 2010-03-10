@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2008-04-10"
-source: "https://www.lexfind.ch/tolv/173384/fr"
+version: "2010-03-11"
+source: "https://www.lexfind.ch/tolv/173385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -311,8 +311,12 @@ b) ne répond pas ou plus aux conditions pour être admis à soumissionner;
 c) a fourni de faux renseignements;
 d) a conclu un accord qui porte atteinte à une concurrence efficace;
 e) n'a pas justifié les prix d'une offre anormalement basse, conformément à l'article 41;
-f) fait l'objet d'une sanction entrée en force prononcée en application de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17
-juin 2005.(1)
+f) fait l'objet, à la date du dépôt de l'offre ou en cours de procédure :
+1° d'une sanction entrée en force prononcée en application de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin
+2005,
+2° d'une sanction entrée en force prononcée en application de l'article 9, alinéa 2, lettre b, de la loi fédérale sur les conditions minimales de travail et de salaire applicables
+aux travailleurs détachés en Suisse et sur les mesures d’accompagnement, du 8 octobre 1999, ou
+3° d'une mesure exécutoire prononcée en application de l'article 45, alinéa 2, de la loi sur l'inspection et les relations du travail, du 12 mars 2004. (2)
 2 L'autorité adjudicatrice peut également écarter l'offre d'un soumissionnaire qui :
 a) n'est pas à jour dans le paiement de ses impôts;
 b) ne respecte pas les prescriptions concernant la santé et la sécurité au travail;
@@ -355,10 +359,10 @@ Titre IV Dispositions spécifiques aux marchés soumis aux traités internationa
 Art. 49 Délais
 1 Dans le cadre d'une procédure sélective, le délai de remise des dossiers de candidature est fixé au minimum à 25 jours.
 2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40 jours.
+
 3 Les délais des alinéas 1 et 2 peuvent être réduits pour de justes motifs, mais en aucun cas être inférieurs à 10 jours.
 Art. 50 Prestataires admis à soumissionner
 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 31 à 33 et qui ont leur domicile ou leur siège :
-
 a) sur le territoire suisse;
 b) dans un Etat signataire d'un traité international sur les marchés publics et accordant la pleine réciprocité aux prestataires genevois exerçant la même activité.
 Art. 51 Publication de l'avis d'appel d'offres
@@ -441,19 +445,22 @@ ANNEXE 1a
 Seuils en CHF (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
 
 Autorités adjudicatrices
-Cantons
 
 Marchés de Marchés de
 fournitures services
-383 000
-(200 000)
-
-383 000
-(200 000)
 
 Marchés de
 construction
 (valeur totale de l'ouvrage)
+
+Cantons
+
+383 000
+(200 000)
+
+383 000
+(200 000)
+
 9 575 000
 (5 000 000)
 
@@ -620,12 +627,13 @@ n° de référence
 Entretien au sens large (entretien, inspection, réparations)
 Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
 Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
-Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
 6112, 6122, 633, 886
 712 (sauf 71235), 7512,
 87304
 73 (sauf 7321)
+
+Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 71235, 7321
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
@@ -651,20 +659,19 @@ Etudes de marché et sondages
 Conseil en gestion et services connexes
 Architecture, aménagement urbain et architecture paysagère
 
-12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
-concernant des projets de construction
-
 84
 862
 864
 865, 866*
 867
-867
 
+12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
+concernant des projets de construction
 13.
 
 Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
 
+867
 867
 
 14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
@@ -705,8 +712,11 @@ Entrée en vigueur
 01.01.2008
 
 02.04.2008
+03.03.2010
 
 10.04.2008
+11.03.2010
 
-Modification :
+Modifications :
 1. n. : 42/1f
+2. n.t. : 42/1f
