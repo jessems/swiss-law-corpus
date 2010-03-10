@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2010-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100226/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100226-de-pdf-a.pdf"
+version: "2010-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100311-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 26. Februar 2010)
+vom 19. März 2002 (Stand am 11. März 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -359,7 +359,7 @@ in dieser Liste aufgeführten Güter.
 Massnahmen gegenüber Simbabwe
 
 Anhang 213
-(Art. 2 Abs. 1 und 2 sowie Art. 4 Abs. 1)
+(Art. 2 Abs. 1 und 2 sowie 4 Abs. 1)
 
 I. Liste der natürlichen Personen, gegen die sich die Finanzsanktionen
 und Reiserestriktionen richten
@@ -396,7 +396,7 @@ Rundfunkanstalt, geb. am
 BN311374.
 Generaldirektor des
 Zentralen Nachrichtendienstes, geb. am
-6.11.1960, Passnr:
+6.11.1960, Pass Nr.
 AD002214.
 Vorsitzende des Börsenausschusses, verheiratet mit
 Happyton Bonyongwe.
@@ -428,7 +428,7 @@ einem wichtigen Regierungsmitglied.
 Bredenkamp, John Geschäftsmann, geb. am
 Enge Beziehungen zur Regierung
 Arnold
-11.8.1940, Passnrn:
+11.8.1940, Pass Nrn.
 Simbabwes. Leistete u.a. über
 Niederlande (1285143,
 seine Unternehmen finanzielle
@@ -445,7 +445,7 @@ Ehemaliges Regierungsmitglied
 kannt als Bhuka),
 des Präsidenten (ehemalige und als solches für Handlungen
 Flora
-Ministerin für Sonderaufmit verantwortlich, die die
+Ministerin für Sonderaufmitverantwortlich, die die
 gaben mit Zuständigkeit für Demokratie, die Achtung der
 Landentwicklungs- und
 Menschenrechte und die RechtsWiederansiedlungsstaatlichkeit ernsthaft unterprogramme) (ehemalige
@@ -455,13 +455,13 @@ des Vizepräsidenten und
 Staatsministerin für das
 Landreformprogramm im
 Amt des Präsidenten),
-geb. 25.2.1968.
+geb. am 25.2.1968.
 Bvudzijena, Wayne Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
 chef, Polizeisprecher.
 und einer der Hauptverantwortlichen für die Rechtfertigung
 schwerwiegender Menschenrechtsverletzungen.
-Fassung gemäss Ziff. I Abs. 2 der V vom 23. Febr. 2010, in Kraft seit 26. Febr. 2010
-(AS 2010 739).
+Fassung gemäss Ziff. I der V des EVD vom 9. März 2010, in Kraft seit 11. März 2010
+(AS 2010 905).
 
 7
 
@@ -672,7 +672,7 @@ des Regimes durch enge Verbindung mit einem wichtigen
 Regierungsmitglied.
 Ist als Mitglied des Politbüros der
 Regierung und ihrer Politik eng
-verbunden
+verbunden.
 Beteiligt an Massnahmen, die die
 Demokratie, die Achtung der
 Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
@@ -732,17 +732,16 @@ Oberst, Süd-Bindura.
 Enge Beziehungen zur Regierung
 und Beteiligung an Massnahmen,
 die die Rechtsstaatlichkeit untergraben.
-Beteiligung an Massnahmen, die
-die Demokratie, die Achtung der
+Beteiligt an Massnahmen, die die
+Demokratie, die Achtung der
 Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben, einschliesslich der
 direkten Mitwirkung an der
 Terrorkampagne vor und
 während der Wahlen.
 Ehemaliges Regierungsmitglied
 mit weiterhin engen Beziehungen
-zur Regierung
-Direkte Beteiligung an der
-Terrorkampagne vor und
+zur Regierung.
+Direkte Beteiligt an der Terrorkampagne vor und
 während der Wahlen.
 
 9
@@ -798,7 +797,8 @@ Befehlshaber der
 Verteidigungskräfte
 Simbabwes, General
 (ehemaliger Befehlshaber
-der Armee, Generalleutnant), geb. 25.8.1956.
+der Armee, Generalleutnant), geb. am
+25.8.1956.
 Geschäftsfrau, geb. am
 19.5.1955, verheiratet mit
 General Chiwenga, Stabschef der Streitkräfte.
@@ -809,9 +809,9 @@ staatlicher Massnahmen.
 Lehnte Ermittlungen in Fällen
 von Entführung und Folter durch
 Sicherheitskräfte ab.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik eng
-verbunden.
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
 
 34.
 
@@ -851,9 +851,9 @@ Mitglied der Sicherheitskräfte
 und Mittäterschaft bei der
 Planung und Ausführung
 repressiver staatlicher Massnahmen.
-Für Handlungen mitverantwortlich, die Demokratie, die Achtung
-der Menschenrechte und die
-Rechtsstaatlichkeit ernsthaft
+Für Handlungen mitverantwortlich, die die Demokratie, die
+Achtung der Menschenrechte und
+die Rechtsstaatlichkeit ernsthaft
 untergraben.
 Beziehungen zur Regierung und
 Mittäterschaft bei der Planung
@@ -1017,10 +1017,10 @@ schenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
 52.
 
 53.
+
 54.
 55.
 56.
-
 57.
 
 58.
@@ -1067,6 +1067,13 @@ vor und während der Wahlen.
 Herald», geb. am
 24.7.1973, Pass Nr.
 BN160327.
+Jangara (alias
+Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
+Changara),
+chef, Einsatzleiter für Süd
+und einer der HauptverantwortliThomsen
+Harare.
+chen für schwerwiegende Verstösse gegen die Versammlungsfreiheit.
 Kachepa, Newton
 Mitglied des Parlaments.
 Direkt an der Terrorkampagne
@@ -1119,13 +1126,6 @@ organisierten Terrorkampagne
 Kriegsveteran.
 vor und während der Wahlen
 beteiligt.
-Kazembe, Joyce
-Stellvertretende VorMitverantwortlich für Wahlbetrug
-Laetitia
-sitzende der Wahlbei den Wahlen im Jahr 2008.
-kommission von Simbabwe
-und Vorsitzende des ihr
-unterstellten Medienkontrollausschusses.
 
 946.209.2
 
@@ -1139,20 +1139,31 @@ Gründe für die Eintragung
 
 61.
 
+Kazembe, Joyce
+Laetitia
+
+Mitverantwortlich für Wahlbetrug
+bei den Wahlen im Jahr 2008.
+
+62.
+
 Kereke,
 Munyaradzi
 
-62.
+63.
 
 Khumalo
 Sibangumuzi
 
+Stellvertretende Vorsitzende der Wahlkommission von Simbabwe
+und Vorsitzende des ihr
+unterstellten Medienkontrollausschusses.
 Hauptberater des Gouverneurs der Zentralbank von
 Simbabwe, geb. am
 29.7.1972.
 Brigadegeneral, NordMatabeleland
 
-63.
+64.
 
 Kunonga, Nolbert
 (alias Nobert)
@@ -1160,17 +1171,17 @@ Kunonga, Nolbert
 Selbsternannter
 anglikanischer Bischof.
 
-64.
+65.
 
 Kuruneri,
 Christopher
 Tichaona
 
-65.
+66.
 
 Kwainona, Martin
 
-66.
+67.
 
 Kwenda, R.
 
@@ -1180,6 +1191,42 @@ Finanzen und Wirtschaftsentwicklung, geb. am
 Stellvertretender Polizeichef, geb. am 19.1.1953,
 Pass Nr. AD001073.
 Major, Ost-Zaka.
+
+68.
+
+Langa, Andrew
+
+Stellvertretender Minister
+für Umwelt und Tourismus
+(ehemaliger stellvertretender Minister für Verkehr
+und Kommunikation).
+
+69.
+
+Lesabe, Thenjiwe
+V.
+
+70.
+
+Mabunda,
+Musarashana
+
+Ausschussmitglied im
+Politbüro der ZANU-PF,
+geb. 1933.
+Stellvertretender Polizeichef.
+
+71.
+
+Machaya, Jason
+(alias Jaison) Max
+Kokerai
+
+Gouverneur der Provinz
+Midlands (ehemaliger
+stellvertretender Minister
+für Bergbau und Entwicklung der Bergbauindustrie),
+geb. am 13.6.1952.
 
 Enge Beziehungen zur Regierung
 und Mittäterschaft bei der
@@ -1193,52 +1240,6 @@ wurden von Polizei bei Gewaltakten unterstützt.
 Ehemaliges Regierungsmitglied
 mit weiterhin engen Beziehungen
 zur Regierung.
-
-67.
-
-Langa, Andrew
-
-Stellvertretender Minister
-für Umwelt und Tourismus
-(ehemaliger stellvertretender Minister für Verkehr
-und Kommunikation).
-
-68.
-
-Lesabe, Thenjiwe
-V.
-
-69.
-
-Mabunda,
-Musarashana
-
-Ausschussmitglied im
-Politbüro der ZANU-PF,
-geb. 1933
-Stellvertretender Polizeichef.
-
-70.
-
-Machaya, Jason
-(alias Jaison) Max
-Kokerai
-
-71.
-
-Made, Joseph
-Mtakwese
-
-Gouverneur der Provinz
-Midlands (ehemaliger
-stellvertretender Minister
-für Bergbau und Entwicklung der Bergbauindustrie),
-geb. am 13.6.1952.
-Staatsminister für Agrartechnik und Mechanisierung (ehemaliger Minister
-für Landwirtschaft und
-ländliche Entwicklung),
-geb. am 21.11.1954.
-
 Direkt an der Terrorkampagne
 vor und nach den Wahlen
 beteiligt.
@@ -1260,12 +1261,6 @@ Ehemaliges Regierungsmitglied
 mit weiterhin engen Beziehungen
 zur Regierung.
 
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-
 13
 
 946.209.2
@@ -1280,24 +1275,71 @@ Gründe für die Eintragung
 
 72.
 
+Made, Joseph
+Mtakwese
+
+73.
+
 Made, Patricia A.
 
+Staatsminister für Agrartechnik und Mechanisierung (ehemaliger Minister
+für Landwirtschaft und
+ländliche Entwicklung),
+geb. am 21.11.1954.
 Ehemalige Direktorin von
 Inter-Press Service; verheiratet mit Joseph Made.
 
-73.
+74.
 
 Madzongwe, Edna
 (alias Edina)
 
-74.
+75.
 
 Mahofa, Shuvai
 Ben
 
-75.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Unterstützerin und Nutzniesserin
+des Regimes durch die enge
+Verbindung mit einem wichtigen
+Regierungsmitglied und
+Beteiligung an Massnahmen, die
+die Meinungs- und Pressefreiheit
+untergraben.
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung.
+
+76.
 
 Mahoso, Tafataona
+
+77.
+
+Makwanya, Judith
+
+78.
+
+Makwavarara,
+Sekesai
+
+79.
+
+Malinga, Joshua
+
+80.
+
+Maluleke, Titus
+
+14
 
 Präsidentin des Senats,
 Mitglied der ZANU-PF,
@@ -1308,60 +1350,8 @@ Beschäftigungsförderung,
 geb. am 4.4.1941.
 Vorsitzender des MedienInformationsausschusses.
 
-Unterstützerin und Nutzniesserin
-des Regimes durch die enge
-Verbindung mit einem wichtigen
-Regierungsmitglied und
-Beteiligung an Massnahmen, die
-die Meinungs- und Pressefreiheit
-untergraben.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik eng
-verbunden.
-Ehemaliges Regierungsmitglied
-mit weiterhin engen Beziehungen
-zur Regierung.
-
-76.
-
-Makwanya, Judith
-
-77.
-
-Makwavarara,
-Sekesai
-
-78.
-
-Malinga, Joshua
-
-79.
-
-Maluleke, Titus
-
-80.
-
-Mangwana, Paul
-Munyaradzi
-
-Staatsminister für Einheimischen-Förderung
-(Indigenisation and
-Empowerment), geb. am
-10.8.1961.
-
-81.
-
-Manyonda,
-Kenneth
-Vhundukai
-
-Ehemaliger stellvertretender Minister für Industrie
-und Internationalen Handel, geb. am 10.8.1934.
-
-14
-
 Journalist für die Rundfunkgesellschaft
-Zimbabwes, geb. am
+Simbabwes, geb. am
 22.10.1963.
 Ehemaliger Bürgermeister
 von Harare.
@@ -1381,7 +1371,7 @@ gegen die Meinungs- und
 Medienfreiheit.
 Mitanstifter der von der
 Regierung organisierten Terrorkampagne vor und während der
-Wahlen 2008.
+Wahlen von 2008.
 Enge Beziehungen zur Regierung
 und einer der Hauptverantwortlichen für schwere Verstösse
 gegen die Menschenrechte.
@@ -1394,14 +1384,6 @@ und als solches für Handlungen
 mitverantwortlich, die die
 Demokratie, die Achtung der
 Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Ehemaliges Regierungsmitglied
-mit weiterhin engen Beziehungen
-zur Regierung.
 
 946.209.2
 
@@ -1413,16 +1395,43 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
+81.
+
+Mangwana, Paul
+Munyaradzi
+
+Staatsminister für Einheimischen-Förderung
+(Indigenisation and
+Empowerment), geb. am
+10.8.1961.
+
 82.
+
+Manyonda,
+Kenneth
+Vhundukai
+
+83.
 
 Marumahoko,
 Reuben
 
+Ehemaliger stellvertretender Minister für Industrie
+und Internationalen Handel, geb. am 10.8.1934.
 Stellvertretender Aussenminister (ehemaliger
 Stellvertretender Minister
 des Inneren), geb. 4.4.1948.
 
-83.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ehemaliges Regierungsmitglied
+mit weiterhin engen Beziehungen
+zur Regierung.
+
+84.
 
 Masawi, Ephrahim
 Sango
@@ -1430,17 +1439,17 @@ Sango
 Gouverneur der Provinz
 Zentral-Mashonaland.
 
-84.
+85.
 
 Mashava, G.
 
 Oberst, Zentral-Chiredzi.
 
-85.
+86.
 
 Masuku, Angeline
 
-86.
+87.
 
 Matanyaire,
 Munyaradzi
@@ -1449,26 +1458,11 @@ Gouverneurin der Provinz
 Matabeleland-Süd,
 Sekretärin für behinderte
 Menschen und benachteiligte Bevölkerungsgruppen im Politbüro der
-ZANU-PF , geb.
+ZANU-PF, geb. am
 14.10.1936.
 Generaldirektor der Interafrikanischen Nachrichtenagentur Simbabwes.
 
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Enge Beziehungen zur Regierung
-und einer der Hauptverantwortlichen für schwere Verstösse
-gegen die Menschenrechte.
-Direkt an der Terrorkampagne
-vor und während der Wahlen
-beteiligt.
-Enge Beziehungen zur Regierung
-und einer der Hauptverantwortlichen für schwere Verstösse
-gegen die Menschenrechte.
-
-87.
+88.
 
 Mathema, Cain
 Ginyilitshe
@@ -1477,12 +1471,12 @@ Ndabazekhaya
 Gouverneur der Provinz
 Bulawayo.
 
-88.
+89.
 
 Mathuthu,
 Thokozile
 
-89.
+90.
 
 Matiza, Joel Biggie
 
@@ -1495,15 +1489,22 @@ ZANU-PF.
 Stellvertretender Minister
 für ländliches Wohnen und
 soziale Einrichtungen,
-geb. 17.8.1960.
+geb. am 17.8.1960.
 
-90.
-
-Matonga, Brighton
-
-91.
-
-Matshalaga, Obert
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte.
+Direkt an der Terrorkampagne
+vor und während der Wahlen
+beteiligt.
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte.
 
 Enge Beziehungen zur Regierung
 und Beteiligung an Massnahmen,
@@ -1514,12 +1515,45 @@ gegen die Menschenrechte.
 Enge Beziehungen zur Regierung
 und einer der Hauptverantwortlichen für schwere Verstösse
 gegen die Menschenrechte.
-
 Regierungsmitglied und als
 solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+
+15
+
+946.209.2
+
+Name
+
+91.
+
+92.
+
+93.
+
+94.
+95.
+
+96.
+97.
+98.
+
+99.
+
+100.
+
+16
+
+Matonga, Brighton
+
+Aussenhandel
+
+Amt, sonstige Angaben
+
+Gründe für die Eintragung
+
 Stellvertretender Minister
 Regierungsmitglied und als
 für Information und Öffent- solches für Handlungen mitverlichkeitsarbeit, geb. 1969.
@@ -1527,159 +1561,82 @@ antwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Stellvertretender Minister
-Regierungsmitglied und als
-des Inneren (ehemaliger
-solches für Handlungen mitverStellvertretender Aussenantwortlich, die die Demokratie,
-minister), geb. am
+Matshalaga, Obert Stellvertretender Innenmi- Regierungsmitglied und als
+nister (ehemaliger Stellver- solches für Handlungen mitvertretender Aussenminister), antwortlich, die die Demokratie,
+geb. am 21.4.1951 in
 die Achtung der Menschenrechte
-21.4.1951 in Mhute Kraal – und die Rechtsstaatlichkeit
-Zvishavane.
+Mhute Kraal – Zvishavane. und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-
-15
-
-946.209.2
-
-Aussenhandel
-
-Name
-
-Amt, sonstige Angaben
-
-Gründe für die Eintragung
-
-92.
-
 Matshiya, Melusi
+Ständiger Staatssekretär,
+Regierungsmitglied und als
 (Mike)
-
-Ständiger Staatssekretär,
-Ministerium des Inneren.
-
-93.
-
+Innenministerium.
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 Mavhaire,
-Dzikamai
-
 Ausschussmitglied im
+Ist als Mitglied des Politbüros mit
+Dzikamai
 Politbüro der ZANU-PF.
-
-94.
-
+der Regierung und ihrer Politik
+eng verbunden.
 Mbiriri, Partson
-
 Ständiger Staatssekretär,
-Ministerium für Lokalverwaltungen, öffentliche
-Arbeiten und städtebauliche Entwicklung.
-
-95.
-
+Regierungsmitglied und als
+Ministerium für Lokalver- solches für Handlungen mitverwaltungen, öffentliche
+antwortlich, die die Demokratie,
+Arbeiten und städtedie Achtung der Menschenrechte
+bauliche Entwicklung.
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 Mhandu, Cairo
-(alias Kairo)
-
 Major der Nationalarmee
+Unmittelbar an der Terror(alias Kairo)
 Simbabwes.
-
-96.
-
-Mhonda, Fidellis
-
-Oberst, Rushinga.
-
-97.
-
-Midzi, Amos
-Ehemaliger Minister für
-Bernard (Mugenva) Bergbau und Entwicklung
-der Bergbauindustrie
-(ehemaliger Minister für
-die Entwicklung im
-Bereich Energie und
-Strom), geb. am 4.7.1952.
-Mnangagwa,
-Minister für ländliches
-Emmerson
-Wohnen und soziale
-Dambudzo
-Einrichtungen (ehemaliger
-Parlamentssprecher),
-geb. am 15.9.1946.
-
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik eng
-verbunden.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Unmittelbar an der Terrorkampagne vor und nach den
+kampagne vor und nach den
 Wahlen beteiligt.
+Mhonda, Fidellis
+Oberst, Rushinga.
 Direkt an der Terrorkampagne
 vor und während der Wahlen
 beteiligt.
+Midzi, Amos
+Ehemaliger Minister für
 Ehemaliges Regierungsmitglied
+Bernard (Mugenva) Bergbau und Entwicklung
 und als solches für Handlungen
-mitverantwortlich, die die Demokratie, die Achtung der Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
-
-98.
-
-99.
-
+der Bergbauindustrie
+mitverantwortlich, die die Demo(ehemaliger Minister für
+kratie, die Achtung der Mendie Entwicklung im
+schenrechte und die RechtsstaatBereich Energie und
+lichkeit ernsthaft untergraben.
+Strom), geb. am 4.7.1952.
+Mnangagwa,
+Minister für ländliches
+Regierungsmitglied und als
+Emmerson
+Wohnen und soziale
+solches für Handlungen mitverDambudzo
+Einrichtungen (ehemaliger antwortlich, die die Demokratie,
+Parlamentssprecher),
+die Achtung der Menschenrechte
+geb. am 15.9.1946.
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 Mohadi, Kembo
+Innenminister (ehemaliger Regierungsmitglied und als
 Campbell Dugishi
-
-100.
-
-Mombeshora,
-Millicent Sibongile
-
-101.
-
-Moyo, Gilbert
-
-16
-
-Innenminister (ehemaliger
-stellvertretender Minister
-für die Lokalverwaltungen,
+Stellvertretender Minister
+solches für Handlungen mitverfür die Lokalverwaltungen, antwortlich, die die Demokratie,
 öffentliche Arbeiten und
-das nationale Wohnungswesen) geb. am
+die Achtung der Menschenrechte
+das nationale Wohnungsund die Rechtsstaatlichkeit
+wesen) geb. am
+ernsthaft untergraben.
 15.11.1949.
-Leiter der Abteilung für
-strategische Planung und
-Sonderprojekte der
-Zentralbank von
-Simbabwe, geb. am
-8.7.1965. Pass Nr.
-BN177069.
-«Kriegsveteran» und
-Milizführer der ZANU-PF.
-
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Enge Beziehungen zur Regierung
-und Mittäterschaft bei der
-Planung und Ausführung
-repressiver staatlicher Massnahmen.
-Direkt an der Terrorkampagne
-vor und während der Wahlen in
-der Provinz West-Mashonaland
-(Chetugu) beteiligt.
 
 946.209.2
 
@@ -1691,23 +1648,67 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
+101.
+
+Mombeshora,
+Millicent Sibongile
+
+Enge Beziehungen zur Regierung
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen.
+
 102.
+
+Moyo, Gilbert
+
+Leiter der Abteilung für
+strategische Planung und
+Sonderprojekte der
+Zentralbank von
+Simbabwe, geb. am
+8.7.1965. Pass Nr.
+BN177069.
+«Kriegsveteran» und
+Milizführer der ZANU-PF.
+
+103.
 
 Moyo, Jonathan
 
-Ehemaliges Regierungsmitglied,
-für Handlungen mitverantwortlich, die die Grundfreiheiten
-massiv beschnitten haben.
-
-103.
+104.
 
 Moyo, July
 Gabarari
 
-104.
+105.
 
 Moyo, Sibusio
 Bussie
+
+106.
+
+Moyo, Simon
+Khaya
+
+107.
+
+Mpabanga S.
+
+108.
+
+Mpofu, Obert
+Moses
+
+109.
+
+Msipa, Cephas
+George
+
+110.
+
+Muchechetere,
+Happison
 
 Ehemaliger Staatsminister
 für Information und
@@ -1721,41 +1722,6 @@ ehemaliger Minister für
 den öffentlichen Dienst,
 Arbeit und soziale Wohlfahrt), geb. am 7.5.1950.
 Brigadegeneral der Nationalen Armee Simbabwes.
-
-105.
-
-Moyo, Simon
-Khaya
-
-106.
-
-Mpabanga S.
-
-107.
-
-Mpofu, Obert
-Moses
-
-108.
-
-Msipa, Cephas
-George
-
-109.
-
-Muchechetere,
-Happison
-
-110.
-
-Muchena, Henry
-
-111.
-
-Muchena, Olivia
-Nyembesi (alias
-Nyembezi)
-
 Botschafter in Südafrika
 und Stellvertretender
 Sekretär für Wirtschaftsfragen im Politbüro der
@@ -1763,6 +1729,13 @@ ZANU-PF, geb. 1945.
 Oberstleutnant,
 Ost-Mwenezi.
 
+Direkt an der Terrorkampagne
+vor und während der Wahlen in
+der Provinz West-Mashonaland
+(Chetugu) beteiligt.
+Ehemaliges Regierungsmitglied,
+für Handlungen mitverantwortlich, die die Grundfreiheiten
+massiv beschnitten haben.
 Ehemaliges Regierungsmitglied
 mit weiterhin engen Beziehungen
 zur Regierung.
@@ -1770,8 +1743,8 @@ zur Regierung.
 Direkt an der Terrorkampagne
 vor und nach den Wahlen
 beteiligt.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
 weiterhin eng verbunden.
 Direkt an der Terrorkampagne
 vor und während der Wahlen
@@ -1796,34 +1769,49 @@ Generaldirektor ad interim Enge Beziehungen zur Regierung
 der staatlichen Rundfunkund Beteiligung an Massnahmen,
 gesellschaft Simbabwes.
 die die Meinungs- und Pressefreiheit untergraben.
-Generalmajor (Luftwaffe), Direkt an der Terrorkampagne
-Midlands.
-vor und während der Wahlen
-beteiligt.
-Staatsministerin für
-Regierungsmitglied und als
-Wissenschaft und Techno- solches für Handlungen mitverlogie im Amt des Präsiden- antwortlich, die die Demokratie,
-ten (ehemalige Staatsdie Achtung der Menschenrechte
-ministerin im Amt des
-und die Rechtsstaatlichkeit
-Vizepräsidenten Msika),
-ernsthaft untergraben.
-geb. am 18.8.1946.
 
 17
 
 946.209.2
 
-Name
-
-112.
-
-113.
-
 Aussenhandel
+
+Name
 
 Amt, sonstige Angaben
 
+Gründe für die Eintragung
+
+111.
+
+Muchena, Henry
+
+Generalmajor (Luftwaffe),
+Midlands.
+
+112.
+
+Muchena, Olivia
+Nyembesi (alias
+Nyembezi)
+
+Direkt an der Terrorkampagne
+vor und während der Wahlen
+beteiligt.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
+113.
+
+114.
+
+Staatsministerin für
+Wissenschaft und Technologie im Amt des Präsidenten (ehemalige Staatsministerin im Amt des
+Vizepräsidenten Msika),
+geb. am 18.8.1946.
 Muchinguri, Oppah Sekretärin für GleichChamu Zvipange
 stellungsfragen und Kultur
 im Politbüro der ZANU-PF
@@ -1834,38 +1822,38 @@ Muchono C.
 Oberstleutnant,
 West-Mwenezi.
 
-114.
+115.
 
 Mudede, Tobaiwa
 (alias Tonneth)
 
-115.
+116.
 
 Mudenge, Isack
 Stanilaus
 Gorerazvo
 
-116.
+117.
 
 Mudonhi,
 Columbus
 
-117.
+118.
 
 Mudzvova, Paul
 
-118.
+119.
 
 Mugabe, Grace
 
 Geboren am 23.7.1965,
 Pass Nr. AD001159.
 
-119.
+120.
 
 Mugabe, Leo
 
-120.
+121.
 
 Mugabe, Robert
 Gabriel
@@ -1877,14 +1865,6 @@ am (a) 28.8.1962; (b)
 Präsident, geboren am
 21.2.1924, Pass Nr.
 AD001095.
-
-121.
-
-Mugabe, Sabina
-
-122.
-
-Mugariri, Bothwell
 
 18
 
@@ -1900,13 +1880,6 @@ Assistant Inspector der
 Polizeieinheit «Zimbabwe
 Republic Police».
 Sergeant
-
-Hochrangiges Ausschussmitglied im Politbüro der
-ZANU-PF, geb. am
-14.10.1934.
-Ehemaliger Stellvertretender Polizeichef.
-
-Gründe für die Eintragung
 
 Ehemaliges Regierungsmitglied
 und als solches für Handlungen
@@ -1942,12 +1915,6 @@ die die Demokratie, die Achtung
 der Menschenrechte und die
 Rechtsstaatlichkeit ernsthaft
 untergraben.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik eng
-verbunden.
-Angehöriger der Sicherheitskräfte
-und einer der Hauptverantwortlichen für schwerwiegende
-Verstösse gegen die Versammlungsfreiheit.
 
 946.209.2
 
@@ -1959,7 +1926,24 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
+122.
+
+Mugabe, Sabina
+
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
+
 123.
+
+Mugariri, Bothwell
+
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU-PF, geb. am
+14.10.1934.
+Ehemaliger Stellvertretender Polizeichef.
+
+124.
 
 Muguti, Edwin
 
@@ -1968,21 +1952,21 @@ für Gesundheitsfragen und
 Wohlfahrt der Kinder,
 geb. 1965.
 
-124.
+125.
 
 Mujuru, Joyce
 Teurai Ropa
 
 Vizepräsidentin (ehemalige
-Ministerin für Wasserwirtschaft und Infrastrukturentwicklung), geb.
+Ministerin für Wasserwirtschaft und Infrastrukturentwicklung), geb. am
 15.4.1955.
 
-125.
+126.
 
 Mujuru, Solomon
 T.R.
 
-126.
+127.
 
 Mukosi, Musoro
 Wegomo
@@ -1993,54 +1977,51 @@ ZANU-PF, geb. am
 Produzent der staatlichen
 Rundfunkanstalt.
 
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Ist als Mitglied des Politbüros der
-Regierung und ihrer Politik eng
-verbunden.
-
-127.
+128.
 
 Mumba, Isaac
 
-128.
+129.
 
 Mumbengegwi,
 Samuel Creighton
 
-129.
+130.
 
 Mumbengegwi,
 Simbarashe
 Simbanenduku
 
-130.
+131.
 
 Murerwa, Herbert
 Muchemwa
 
-131.
+132.
 
 Musariri,
 Munyaradzi
 
-132.
-
-Mushohwe,
-Christopher
-Chindoti
+Angehöriger der Sicherheitskräfte
+und einer der Hauptverantwortlichen für schwerwiegende
+Verstösse gegen die Versammlungsfreiheit.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
 
 Mitanstifter der von der
 Regierung organisierten Terrorkampagne vor und während der
-Wahlen 2008.
+Wahlen von 2008.
 Superintendent
 Direkt an der Terrorkampagne
 vor und nach den Wahlen
@@ -2068,16 +2049,6 @@ Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
 chef.
 und einer der Hauptverantwortlichen für schwerwiegende
 Verstösse gegen die Versammlungsfreiheit.
-Gouverneur der Provinz
-Ehemaliges Regierungsmitglied
-von Manicaland. Ehemali- und als solches für Handlungen
-ger Minister für Verkehr
-mitverantwortlich, die die Demound Kommunikation (ehe- kratie, die Achtung der
-maliger stellvertretender
-Menschenrechte und die RechtsMinister für Verkehr und
-staatlichkeit ernsthaft unterKommunikation), geb. am
-graben.
-6.2.1954.
 
 19
 
@@ -2093,19 +2064,30 @@ Gründe für die Eintragung
 
 133.
 
-Mutasa, Didymus
-Noel Edwin
+Mushohwe,
+Christopher
+Chindoti
 
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
+Ehemaliges Regierungsmitglied
+und als solches für Handlungen
+mitverantwortlich, die die Demokratie, die Achtung der
+Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
 
 134.
 
+Mutasa, Didymus
+Noel Edwin
+
+135.
+
 Mutasa, Gertrude
 
+Gouverneur der Provinz
+von Manicaland. Ehemaliger Minister für Verkehr
+und Kommunikation (ehemaliger stellvertretender
+Minister für Verkehr und
+Kommunikation), geb. am
+6.2.1954.
 Staatsminister für nationale
 Sicherheit, Bodenreform
 und Wiederansiedlung im
@@ -2117,37 +2099,29 @@ Oberst der simbabwischen
 Streitkräfte, verheiratet mit
 Didymus Mutasa.
 
-135.
+136.
 
 Mutasa, Justin
 Mutsawehuni
 
-136.
+137.
 
 Mutezo, Munacho
 
-137.
+138.
 
 Mutinhiri, Ambros
 (alias Ambrose)
 
-138.
+139.
 
 Mutinhiri, Tracey
 
-139.
+140.
 
 Mutiwekuziva,
 Kenneth
 Kaparadza
-
-140.
-
-Mutsvunguma, S.
-
-141.
-
-Muzenda, Tsitsi V.
 
 20
 
@@ -2159,9 +2133,13 @@ Ehemaliger Minister für
 Wasserwirtschaft und
 Infrastrukturentwicklung.
 
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
 Beteiligt an der rechtswidrigen
-Besetzung von landwirtschaftlichen Betrieben, der Eigentümer
-mit dem Tod bedroht wurden.
+Besetzung von landwirtschaftlichen Betrieben, deren Eigentümer mit dem Tod bedroht wurden.
 Enge Beziehungen zur Regierung
 und Beteiligung an Massnahmen,
 die die Meinungs- und Pressefreiheit untergraben.
@@ -2182,23 +2160,13 @@ Empowerment) (ehemalige die Achtung der Menschenrechte
 Sprecherin des Senats).
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Ehemaliger stellvertretenEhemaliges Regierungsmitglied
+Ehemaliger Stellvertreten- Ehemaliges Regierungsmitglied
 der Minister für die Entund als solches für Handlungen
 wicklung kleiner und
 mitverantwortlich, die die Demomittlerer Unternehmen und kratie, die Achtung der
 Beschäftigung, geb. am
 Menschenrechte und die Rechts27.5.1948.
 staatlichkeit ernsthaft untergraben.
-Oberst, Headlands
-Direkt an der Terrorkampagne
-vor und während der Wahlen
-beteiligt.
-Hochrangiges AusschussIst als Mitglied des Politbüros in
-mitglied im Politbüro der
-der Regierung und ihrer Politik
-ZANU-PF, geb. am
-eng verbunden.
-28.10.1922.
 
 946.209.2
 
@@ -2208,14 +2176,29 @@ Name
 
 Amt, sonstige Angaben
 
+Gründe für die Eintragung
+
+141.
+
+Mutsvunguma, S.
+
+Oberst, Headlands
+
 142.
 
-Muzonzini, Elisha
+Muzenda, Tsitsi V.
 
 143.
 
+Muzonzini, Elisha
+
+144.
+
 Mzembi, Walter
 
+Hochrangiges Ausschussmitglied im Politbüro der
+ZANU-PF, geb. am
+28.10.1922.
 Brigadegeneral (ehemaliger
 Generaldirektor des
 Zentralen Nachrichtendienstes), geb. am
@@ -2225,41 +2208,38 @@ für Wasserwirtschaft und
 Infrastrukturentwicklung,
 geb. am 16.3.1964.
 
-144.
+Direkt an der Terrorkampagne
+vor und während der Wahlen
+beteiligt.
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
+
+145.
 
 Mzilikazi,
 Morgan S.
 
-145.
+146.
 
 Ncube, Abedinico
 
-146.
+147.
 
 Ndlovu, Naison K.
 
-147.
+148.
 
 Ndlovu, Richard
 
-148.
+149.
 
 Ndlovu,
 Sikhanyiso
 
-149.
-
-Nguni, Sylvester
-
 150.
 
-Nhema, Francis
-
-151.
-
-Nkala, Herbert
-
-Gründe für die Eintragung
+Nguni, Sylvester
 
 Angehöriger der Sicherheitskräfte
 und einer der Hauptverantwortlichen für schwerwiegende
@@ -2281,13 +2261,13 @@ vertretender Aussenund die Rechtsstaatlichkeit
 minister), geb. am
 ernsthaft untergraben.
 13.10.1954.
-Stellvertretender Präsident Ist als Mitglied des Politbüros in
+Stellvertretender Präsident Ist als Mitglied des Politbüros mit
 des Senats und Sekretär für der Regierung und ihrer Politik
 eng verbunden.
 Produktion und Arbeit im
 Politbüro der ZANU-PF,
 geb. am 22.10.1930.
-Stellvertreter für Kommis- Ist als Mitglied des Politbüros in
+Stellvertreter für Kommis- Ist als Mitglied des Politbüros mit
 sariat im Politbüro der
 der Regierung und ihrer Politik
 ZANU-PF, geb. am
@@ -2311,16 +2291,6 @@ die Achtung der Menschenrechte
 geb. am 4.8.1955.
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Minister für Umwelt und
-Regierungsmitglied und als
-Tourismus, geb. am
-solches für Handlungen mitver7.4.1959
-antwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Präsident der Staatszeitungen, die staatliche Propaganda drucken, und der
-First Banking Corporation.
 
 21
 
@@ -2334,21 +2304,41 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
+151.
+
+Nhema, Francis
+
+Minister für Umwelt und
+Tourismus, geb. am
+7.4.1959
+
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+
 152.
+
+Nkala, Herbert
+
+153.
 
 Nkomo, John
 Landa
 
-153.
+154.
 
 Nyambuya,
 Michael Reuben
 
-154.
+155.
 
 Nyanhongo,
 Magadzire Hubert
 
+Präsident der Staatszeitungen, die staatliche Propaganda drucken, und der
+First Banking Corporation.
 Ehemaliger Parlamentssprecher (ehemaliger
 Minister für Sonderaufgaben im Amt des Präsidenten), nationaler Vorsitzender der ZANU-PF,
 geb. am 22.8.1934.
@@ -2361,11 +2351,11 @@ geb. am 23.7.1955.
 Stellvertretender Minister
 für Verkehr und Kommunikation.
 
-155.
+156.
 
 Nyathi, George
 
-156.
+157.
 
 Nyawani,
 Misheck
@@ -2375,6 +2365,33 @@ für Wissenschaft und
 Technologie im Politbüro
 der ZANU-PF.
 Superintendent im Ruhestand.
+
+158.
+
+Nyikayaramba,
+Douglas
+
+Brigadegeneral, OstMaschonaland.
+
+159.
+
+Nyoni, Sithembiso
+Gile Glad
+
+Minister für die Entwicklung kleiner und
+mittlerer Unternehmen und
+Beschäftigung, geb. am
+20.9.1949.
+
+160.
+
+Parirenyatwa,
+Choice
+
+Verheiratet mit David
+Parirenyatwa.
+
+22
 
 Ehemaliges Regierungsmitglied
 und als solches für Handlungen
@@ -2389,53 +2406,9 @@ solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Ist als Mitglied des Politbüros in
+Ist als Mitglied des Politbüros mit
 der Regierung und ihrer Politik
 eng verbunden.
-
-157.
-
-Nyikayaramba,
-Douglas
-
-Brigadegeneral, OstMaschonaland.
-
-158.
-
-Nyoni, Sithembiso
-Gile Glad
-
-Minister für die Entwicklung kleiner und
-mittlerer Unternehmen und
-Beschäftigung, geb. am
-20.9.1949.
-
-159.
-
-Parirenyatwa,
-Choice
-
-Verheiratet mit David
-Parirenyatwa.
-
-160.
-
-Parirenyatwa,
-David Pagwese
-
-Minister für Gesundheitsfragen und Wohlfahrt der
-Kinder (ehemaliger Stellvertretender Minister),
-geb. am 2.8.1950.
-
-161.
-
-Patel, Bharat
-
-Ehemaliger Generalstaatsanwalt ad interim, Justice
-Hon.
-
-22
-
 Direkt an der Terrorkampagne
 vor und nach den Wahlen
 beteiligt.
@@ -2451,15 +2424,6 @@ Unterstützerin und Nutzniesserin
 des Regimes durch die enge
 Verbindung mit einem wichtigen
 Regierungsmitglied.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Für Handlungen mitverantwortlich, die die Demokratie, die
-Achtung der Menschenrechte und
-die Rechtsstaatlichkeit ernsthaft
-untergraben.
 
 946.209.2
 
@@ -2471,19 +2435,31 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
+161.
+
+Parirenyatwa,
+David Pagwese
+
+Minister für Gesundheitsfragen und Wohlfahrt der
+Kinder (ehemaliger Stellvertretender Minister),
+geb. am 2.8.1950.
+
 162.
 
-Patel, Khantibhal
+Patel, Bharat
 
-Ist als Mitglied des Politbüros in
-der Regierung und ihrer Politik
-eng verbunden.
+Ehemaliger Generalstaatsanwalt ad interim, Justice
+Hon.
 
 163.
 
-Pote, Selina M.
+Patel, Khantibhal
 
 164.
+
+Pote, Selina M.
+
+165.
 
 Rangwani, Dani
 
@@ -2496,32 +2472,45 @@ und Kultur im Politbüro der
 ZANU-PF.
 Kriminalhauptkommissar
 
-165.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Für Handlungen mitverantwortlich, die die Demokratie, die
+Achtung der Menschenrechte und
+die Rechtsstaatlichkeit ernsthaft
+untergraben.
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
+
+166.
 
 Rautenbach, Muller Geschäftsmann, geb. am
 Conrad (alias Billy) 23.9.1959; PO Box CH52,
 Chisipite, Harare,
-Pass Nr.: BN491589
+Pass Nr. BN491589.
 
-166.
+167.
 
 Rugeje, Engelbert
 Abel
 
 Generalmajor, Provinz
-Masvingo
+Masvingo.
 
-167.
+168.
 
 Rungani Victor TC
 
 Oberst, Chikomba.
 
-168.
+169.
 
 Ruwodo, Richard
 
-169.
+170.
 
 Sakabuya, Morris
 
@@ -2534,24 +2523,7 @@ für Lokalverwaltungen,
 öffentliche Arbeiten und
 städtebauliche Entwicklung.
 
-170.
-
-Sakupwanya,
-Stanley
-
-171.
-
-Samkange, Nelson
-Tapera Crispen
-
-Stellvertretender Sekretär
-im Politbüro der ZANU-PF
-für Gesundheitsfragen und
-Wohlfahrt der Kinder.
-Ehemaliger Gouverneur
-der Provinz WestMashonaland.
-
-Ist als Mitglied des Politbüros in
+Ist als Mitglied des Politbüros mit
 der Regierung und ihrer Politik
 eng verbunden.
 Angehöriger der Sicherheitskräfte
@@ -2581,12 +2553,6 @@ solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Ist als Mitglied des Politbüros in
-der Regierung und ihrer Politik
-eng verbunden.
-Enge Beziehungen zur Regierung
-und einer der Hauptverantwortlichen für schwere Verstösse
-gegen die Menschenrechte.
 
 23
 
@@ -2600,145 +2566,128 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
-172.
+171.
 
-Sandi E.
+Sakupwanya,
+Stanley
 
-Ist als Mitglied des Politbüros in
+Ist als Mitglied des Politbüros mit
 der Regierung und ihrer Politik
 eng verbunden.
 
+172.
+
+Samkange, Nelson
+Tapera Crispen
+
+Stellvertretender Sekretär
+im Politbüro der ZANU-PF
+für Gesundheitsfragen und
+Wohlfahrt der Kinder.
+Ehemaliger Gouverneur
+der Provinz WestMashonaland.
+
 173.
+
+Sandi E.
+
+174.
 
 Savanhu, Tendai
 
-174.
+175.
 
 Sekeramayi,
 Sydney (alias
 Sidney) Tigere
 
-Stellvertretende Sekretärin
-für Gleichstellungsfragen
-und Kultur im Politbüro der
-ZANU-PF.
-Stellvertretender Sekretär
-für Verkehr und soziale
-Wohlfahrt im Politbüro der
-ZANU-PF, geb. am
-21.3.1968.
-Verteidigungsminister, geb.
-am 30.3.1944.
-
-175.
+176.
 
 Sekeremayi (alias
 Sekeramayi),
 Tsitsi Chihuri
 
-Verheiratet mit Sydney
-Sekeremayi, geb. 1944.
-
-176.
+177.
 
 Sekeremayi,
 Lovemore
 
-Wahlleiter
-
-177.
+178.
 
 Shamu, Webster
 Kotiwani
 
-178.
+179.
 
 Shamuyarira,
 Nathan
 Marwirakuwa
 
-179.
+180.
 
 Shiri, Perence
 (alias Bigboy
 Samson
 Chikerema)
 
-Staatsminister für
-Umsetzung politischer
-Entscheidungen (ehemaliger Staatsminister für
-Umsetzung politischer
-Entscheidungen im Amt
-des Präsidenten), geb. am
-6.6.1945.
-Sekretär für Information
-und Öffentlichkeitsarbeit
-im Politbüro der ZANUPF, geb. am 29.9.1928.
-Marschall der Luftwaffe,
-geb. am 1.11.1955.
-
-180.
-
-Shumba, Isaiah
-Masvayamwando
-
-Stellvertretender Minister
-für Bildung, Sport und
-Kultur, geb. am 3.1.1949.
-
-181.
-
-Shungu, Etherton
-
-Brigadegeneral, ZentralMaschonaland.
-
-182.
-
-Sibanda, Chris
-
-Oberst, Provinz Bulawayo.
-
 24
 
-Ist als Mitglied des Politbüros in
+Enge Beziehungen zur Regierung
+und einer der Hauptverantwortlichen für schwere Verstösse
+gegen die Menschenrechte.
+Stellvertretende Sekretärin Ist als Mitglied des Politbüros mit
+für Gleichstellungsfragen
 der Regierung und ihrer Politik
-eng verbunden.
-Regierungsmitglied und als
+und Kultur im Politbüro der eng verbunden.
+ZANU-PF.
+Stellvertretender Sekretär
+Ist als Mitglied des Politbüros mit
+für Verkehr und soziale
+der Regierung und ihrer Politik
+Wohlfahrt im Politbüro der eng verbunden.
+ZANU-PF, geb. am
+21.3.1968.
+Verteidigungsminister, geb. Regierungsmitglied und als
+am 30.3.1944.
 solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
+Verheiratet mit Sydney
 Unterstützerin und Nutzniesserin
+Sekeremayi, geb. 1944.
 des Regimes durch die enge
 Verbindung mit einem wichtigen
 Regierungsmitglied.
+Wahlleiter
 Enge Beziehungen zur Regierung
 und Mittäterschaft bei der
 Planung und Ausführung
 repressiver staatlicher Massnahmen.
+Staatsminister für
 Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
+Umsetzung politischer
+solches für Handlungen mitverEntscheidungen (eheantwortlich, die die Demokratie,
+maliger Staatsminister für
 die Achtung der Menschenrechte
+Umsetzung politischer
 und die Rechtsstaatlichkeit
+Entscheidungen im Amt
 ernsthaft untergraben.
-Ist als Mitglied des Politbüros in
+des Präsidenten), geb. am
+6.6.1945.
+Ist als Mitglied des Politbüros mit
+Sekretär für Information
 der Regierung und ihrer Politik
+und Öffentlichkeitsarbeit
 eng verbunden.
+im Politbüro der ZANUPF, geb. am 29.9.1928.
+Marschall der Luftwaffe,
 Enge Beziehungen zur Regierung
+geb. am 1.11.1955.
 und Mittäterschaft bei der
 Planung und Ausführung
 repressiver staatlicher Massnahmen.
-Regierungsmitglied und als
-solches für Handlungen mitverantwortlich, die die Demokratie,
-die Achtung der Menschenrechte
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Direkt an der Terrorkampagne
-vor und während der Wahlen
-beteiligt.
-Direkt an der Terrorkampagne
-vor und während der Wahlen
-beteiligt.
 
 946.209.2
 
@@ -2748,7 +2697,30 @@ Name
 
 Amt, sonstige Angaben
 
+Gründe für die Eintragung
+
+181.
+
+Shumba, Isaiah
+Masvayamwando
+
+Stellvertretender Minister
+für Bildung, Sport und
+Kultur, geb. am 3.1.1949.
+
+182.
+
+Shungu, Etherton
+
+Brigadegeneral, ZentralMaschonaland.
+
 183.
+
+Sibanda, Chris
+
+Oberst, Provinz Bulawayo.
+
+184.
 
 Sibanda, Jabulani
 
@@ -2757,118 +2729,110 @@ des nationalen Verbandes
 der Kriegsveteranen,
 geb. am 31.12.1970.
 
-184.
+185.
 
 Sibanda, Misheck
 Julius Mpande
 
-185.
+Kabinettschef (Nachfolger
+von Charles Utete), geb.
+am 3.5.1949.
+
+186.
 
 Sibanda, Phillip
 Valerio (alias
 Valentine)
 
-186.
+187.
 
 Sigauke, David
 
-187.
-
-Sikosana, Absolom
+Befehlshaber der
+Nationalen Armee
+Simbabwes, Generalleutnant, geb. am
+25.8.1956.
+Brigadegeneral, Provinz
+West-Mash.
 
 188.
 
-Stamps, Timothy
+Sikosana, Absolom
 
 189.
+
+Stamps, Timothy
+
+190.
 
 Tarumbwa,
 Nathaniel Charles
 
-190.
+191.
 
 Tomana,
 Johannes
 
-191.
+Generalstaatsanwalt
+
+192.
 
 Tonderai Matibiri,
 Innocent
 
-192.
+Stellvertretender Polizeichef.
 
-Udenge, Samuel
-
-193.
-
-Utete, Charles
-
-Gründe für die Eintragung
-
-Enge Beziehungen zur Regierung
-und Mittäterschaft bei der
-Planung und Ausführung
-repressiver staatlicher Massnahmen.
-Kabinettschef (Nachfolger Regierungsmitglied und als
-von Charles Utete), geb.
-solches für Handlungen mitveram 3.5.1949.
-antwortlich, die die Demokratie,
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Befehlshaber der
-Enge Beziehungen zur Regierung
-Nationalen Armee
-und Mittäterschaft bei der
-Simbabwes, GeneralPlanung und Ausführung
-leutnant, geb. am
-repressiver staatlicher Mass25.8.1956.
-nahmen.
-Brigadegeneral, Provinz
 Direkt an der Terrorkampagne
-West-Mash.
 vor und während der Wahlen
 beteiligt.
-Sekretär für Jugendfragen
-Ist als Mitglied des Politbüros in
-im Politbüro der
-der Regierung und ihrer Politik
-ZANU-PF.
-eng verbunden.
-Berater für GesundheitsEnge Beziehungen zur Regierung
-fragen im Amt des
+Direkt an der Terrorkampagne
+vor und während der Wahlen
+beteiligt.
+Enge Beziehungen zur Regierung
 und Mittäterschaft bei der
-Präsidenten, geb. am
 Planung und Ausführung
-15.10.1936.
 repressiver staatlicher Massnahmen.
-Brigadegeneral, ManicaDirekt an der Terrorkampagne
-land und Süd-Mutare.
+Regierungsmitglied und als
+solches für Handlungen mitverantwortlich, die die Demokratie,
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Enge Beziehungen zur Regierung
+und Mittäterschaft bei der
+Planung und Ausführung
+repressiver staatlicher Massnahmen.
+Direkt an der Terrorkampagne
 vor und während der Wahlen
 beteiligt.
-Generalstaatsanwalt
+Ist als Mitglied des Politbüros mit
+der Regierung und ihrer Politik
+eng verbunden.
+Enge Beziehungen zur Regierung
+und Mittäterschaft bei der Planung und Ausführung repressiver
+staatlicher Massnahmen.
+Direkt an der Terrorkampagne
+vor und während der Wahlen
+beteiligt.
 An Handlungen beteiligt, die die
 Demokratie, die Achtung der
 Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
-Stellvertretender PolizeiAngehöriger der Sicherheitskräfte
-chef.
+Angehöriger der Sicherheitskräfte
 und an Handlungen beteiligt, die
 die Demokratie, die Achtung der
 Menschenrechte und die Rechtsstaatlichkeit ernsthaft untergraben.
-Staatsminister für staatliche Regierungsmitglied und als
-Unternehmen (ehemaliger
-solches für Handlungen mitverStellvertretender Minister
-antwortlich, die die Demokratie,
-für Wirtschaftsentwickdie Achtung der Menschenrechte
-lung).
-und die Rechtsstaatlichkeit
-ernsthaft untergraben.
-Vorsitzender des Präsidial- Enge Beziehungen zur Regierung
-ausschusses für die Grund- und Mittäterschaft bei der
-Planung und Ausführung
-eigentumsüberprüfung
-(ehemaliger Kabinettschef), repressiver staatlicher Massgeb. am 30.10.1938.
-nahmen.
+
+Sekretär für Jugendfragen
+im Politbüro der
+ZANU-PF.
+Berater für Gesundheitsfragen im Amt des
+Präsidenten, geb. am
+15.10.1936.
+Brigadegeneral, Manicaland und Süd-Mutare.
 
 25
 
@@ -2880,55 +2844,74 @@ Name
 
 Amt, sonstige Angaben
 
-Gründe für die Eintragung
+193.
+
+Udenge, Samuel
+
+Staatsminister für staatliche
+Unternehmen (ehemaliger
+Stellvertretender Minister
+für Wirtschaftsentwicklung).
 
 194.
 
-Veterai, Edmore
-
-Hauptstellvertreter des
-Polizeikommissars,
-Polizeichef von Harare.
+Utete, Charles
 
 195.
 
-Zhuwao, Patrick
-
-Stellvertretender Minister
-für Wissenschaft und
-Technologie (Anm.: Neffe
-Mugabes).
+Veterai, Edmore
 
 196.
+
+Zhuwao, Patrick
+
+197.
 
 Zimondi,
 Paradzai
 
-Leiter der Strafvollzugsanstalten, geb. am
-4.3.1947.
-
-197.
+198.
 
 Zvayi, Caesar
 
-Journalist bei der regierungsnahen Staatszeitung
-«The Herald».
+26
 
-Angehöriger der Sicherheitskräfte
-und einer der Hauptverantwortlichen für schwerwiegende Verstösse gegen die Versammlungsfreiheit.
+Gründe für die Eintragung
+
 Regierungsmitglied und als
 solches für Handlungen mitverantwortlich, die die Demokratie,
 die Achtung der Menschenrechte
 und die Rechtsstaatlichkeit
 ernsthaft untergraben.
-Mitglied der Sicherheitskräfte
+Vorsitzender des Präsidial- Enge Beziehungen zur Regierung
+ausschusses für die Grund- und Mittäterschaft bei der
+Planung und Ausführung
+eigentumsüberprüfung
+(ehemaliger Kabinettschef), repressiver staatlicher Massgeb. am 30.10.1938.
+nahmen.
+Hauptstellvertreter des
+Angehöriger der Sicherheitskräfte
+Polizeikommissars,
+und einer der HauptverantwortliPolizeichef von Harare.
+chen für schwerwiegende Verstösse gegen die Versammlungsfreiheit.
+Stellvertretender Minister
+Regierungsmitglied und als
+für Wissenschaft und
+solches für Handlungen mitverTechnologie (Anm.: Neffe antwortlich, die die Demokratie,
+von Robert Mugabe).
+die Achtung der Menschenrechte
+und die Rechtsstaatlichkeit
+ernsthaft untergraben.
+Leiter der StrafvollzugsMitglied der Sicherheitskräfte
+anstalten, geb. am
 und Mittäterschaft bei der
+4.3.1947.
 Planung und Ausführung
 repressiver staatlicher Massnahmen.
-Mitanstifter der Terrorkampagne
+Journalist bei der regieMitanstifter der Terrorkampagne
+rungsnahen Staatszeitung
 vor und während der Wahlen.
-
-26
+«The Herald».
 
 946.209.2
 
