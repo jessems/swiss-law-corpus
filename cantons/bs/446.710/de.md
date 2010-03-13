@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.710"
 title: "Ordnung für die Bachelor- und Masterstudiengänge sowie die Doktoratsstudien an der Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/10256/de"
+version: "2010-03-14"
+source: "https://www.lexfind.ch/tolv/10257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2791"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ sowie die Doktoratsstudien an der PhilosophischNaturwissenschaftlichen Fakultät
 Vom 13. Februar 2007
 Vom Universitätsrat genehmigt am 22. März 2007
 Die Philosophisch-Naturwissenschaftliche Fakultät der Universität
-Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d des Universitätsstatuts vom 12. Dezember
-20071), die folgende Ordnung.2)
+Basel erlässt unter Vorbehalt der Genehmigung durch den Universitätsrat, gestützt auf § 16 lit. d des Statuts der Universität Basel vom
+12. Dezember 20071), die folgende Ordnung.2)
 
 I. Allgemeines
 Zweck und Geltungsbereich
@@ -44,14 +44,14 @@ Grad «Doktor der Philosophie» (Dr. phil., engl. PhD).
 1)
 
 SG 440.110.
-Ingress in der Fassung des Fakultätsbeschlusses vom 11. 12. 2007 (wirksam seit
-28. 2. 2008).
+Ingress in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam seit
+14. 3. 2010).
 3)
 Ausgenommen sind die in § 5 ebenfalls genannten Spezialisierten Masterstudiengänge.
 2)
 
 1
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
@@ -96,19 +96,25 @@ Universität Basel anerkannten Hochschule erworben wurden.
 Zuständig für die Anerkennung von auswärtigen Studienabschlüssen
 ist die Prüfungskommission.
 5
-Zuständig für die Anrechnung einzelner Studienleistungen sind die
-für den jeweiligen Studiengang zuständigen Gremien.
-6
-Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen universitären Hochschule werden zu den universitären konsekutiven Master-Studiengängen in der entsprechenden Studienrichtung ohne zusätzliche Anforderungen zugelassen.
+Zuständig für die Anrechnung einzelner Studienleistungen ist die
+Prüfungskommission auf Antrag der für den jeweiligen Studiengang
+zuständigen Unterrichtskommission.4)
+
+4)
 
 2
+
+§ 4 Abs. 5 in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam seit
+14. 3. 2010).
 
 Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
 446.710
 
-7
+6
 
+Inhaberinnen und Inhaber eines Bachelorabschlusses einer schweizerischen universitären Hochschule werden zu den universitären konsekutiven Master-Studiengängen in der entsprechenden Studienrichtung ohne zusätzliche Anforderungen zugelassen.
+7
 Die Zulassung zu den Master- und Doktoratsstudien erfolgt auf Antrag der Prüfungskommission durch das Rektorat. Nähere Zulassungskriterien sind in den jeweiligen Studienordnungen bzw. in der Promotionsordnung geregelt.
 8
 Bei der Zulassung von Studierenden mit ausländischen Universitätsabschlüssen sind übergeordnete Bestimmungen zu berücksichtigen.
@@ -127,7 +133,7 @@ Den Betroffenen wird der Zulassungsentscheid mittels Verfügung
 mitgeteilt. Die Zulassungsverfügung wird aufgrund der allgemeinen
 universitären Zulassungsbestimmungen vom Rektorat erlassen.
 Studiengänge
-§ 5. Die Fakultät bietet folgende Bachelorabschlüsse an (B Sc):
+§ 5.5) Die Fakultät bietet folgende Bachelorabschlüsse an (B Sc):
 a) Bachelor of Science in Nanosciences
 b) Bachelor of Science in Computer Science
 c) Bachelor of Science in Biology
@@ -140,23 +146,27 @@ i) Bachelor of Science in Prehistory and Archaeological Science
 j) Bachelor of Science in Vertiefungsrichtungen der Computational
 Sciences
 
+5)
+
+§ 5: Abs. 2 lit. d und g aufgehoben durch Fakultätsbeschluss vom 8. 12. 2009
+(wirksam seit 14. 3. 2010); Abs. 2 lit. f, q und r in der Fassung desselben Fakultätsbeschlusses.
+
 3
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
+2
 
 Fakultäten
-
-2
 
 Die Fakultät bietet folgende Masterabschlüsse an (M Sc):
 a) Master of Science in Animal Biology
 b) Master of Science in Chemistry
 c) Master of Science in Computer Science
-d) Master of Science in Earth Sciences
+d)
 e) Master of Science in Ecology
-f) Master of Science in Environmental Geosciences
-g) Master of Science in Geography
+f) Master of Science in Geosciences
+g)
 h) Master of Science in Infection Biology and Epidemiology
 i) Master of Science in Mathematics
 j) Master of Science in Molecular Biology
@@ -166,7 +176,9 @@ m) Master of Science in Pharmaceutical Sciences
 n) Master of Science in Physics
 o) Master of Science in Plant Science
 p) Master of Science in Prehistory and Archaeological Science
-q) 4)
+q) Master of Science in Sustainable Development zusammen mit der
+Philosophisch-Historischen Fakultät und der Wirtschaftswissenschaftlichen Fakultät
+r) Master of Science in Actuarial Science zusammen mit der Wirtschaftswissenschaftlichen Fakultät
 3
 Die Fakultät bietet folgende Doktorabschlüsse an:
 a) Astronomie
@@ -196,12 +208,7 @@ x) Medizinisch-biologische Forschung
 y) Pharmakologie
 z) Geschichte der Naturwissenschaften
 
-4)
-
 4
-
-§ 5 Abs. 2 lit. q aufgehoben durch Fakultätsbeschluss vom 11. 12. 2007 (wirksam
-seit 28. 2. 2008).
 
 Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 
@@ -242,7 +249,7 @@ keine Auswahlkriterien oder -verfahren einführen, die über die dieser
 Rahmenordnung, der jeweiligen Studienordnung bzw. der Promotionsordnung hinausgehen.
 
 5
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
@@ -254,7 +261,7 @@ Erwerb von Kreditpunkten
 2
 Die Überprüfung studentischer Leistungen in einer Lerneinheit erfolgt unabhängig von deren Zuordnung zu einem Studiengang nach für
 alle gleichen Prüfungsmodalitäten. Die Überprüfung studentischer
-Leistungen erfolgt somit durch anbieterbezogene Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.5).
+Leistungen erfolgt somit durch anbieterbezogene Leistungsüberprüfungen oder durch studiengangseigene Leistungsüberprüfungen.6).
 3
 Die Überprüfung studentischer Leistungen erfolgt durch folgende
 Arten der Leistungsüberprüfung:
@@ -285,7 +292,7 @@ halben Noten. Dabei wird folgender Notenschlüssel verwendet:
 1,5 «keine erkennbare Leistung»
 1 «keine Leistung»
 
-5)
+6)
 
 6
 
@@ -313,7 +320,7 @@ Examen
 Praktikum innerhalb eines Moduls findet durch ein Examen statt.
 2
 Die Studierenden müssen sich für Examen fristgerecht anmelden.
-Eine Abmeldung ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich. Sie hat schriftlich zu erfolgen.6)
+Eine Abmeldung ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich. Sie hat schriftlich zu erfolgen.7)
 3
 Examen werden benotet.
 4
@@ -332,8 +339,8 @@ Versuchs. Das Nichterscheinen zu einer Wiederholung gilt als Verzicht
 auf diese und wird bei der Bewertung mit «nicht erschienen» vermerkt.
 9
 Ein zweites Nichtbestehen eines Examens führt, vorbehältlich
-Abs. 10, zum Ausschluss von den Studiengängen, in denen dieses Examen obligatorischer Bestandteil ist. Das zweite Nichtbestehen wird
-von der Fakultät verfügt und ergeht getrennt von einer allfälligen Ausschlussverfügung.
+Abs. 10, zum Ausschluss von den und zur Nichtzulassung zu den Studiengängen, in denen dieses Examen obligatorischer Bestandteil ist.
+Das zweite Nichtbestehen wird von der Fakultät verfügt und ergeht getrennt von einer allfälligen Ausschlussverfügung.8)
 10
 Studienordnungen können Kompensationsregeln vorsehen. Wo
 Kompensation möglich ist, erfolgt diese erst nach Wahrnehmung der
@@ -341,13 +348,16 @@ Wiederholungsmöglichkeit oder nach Verzicht auf dieselbe.
 11
 Einzelheiten zu Anmeldefrist, Form, Dauer und Zeitpunkt des Examens sowie zum Zeitpunkt der Wiederholung werden den Studierenden im Vorlesungsverzeichnis frühzeitig bekannt gegeben.
 
-6)
+7)
 
 § 9 Abs. 2 in der Fassung des Fakultätsbeschlusses vom 20. 5. 2008 (wirksam seit
 1. 8. 2008).
+8)
+§ 9 Abs. 9 in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam seit
+14. 3. 2010).
 
 7
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
@@ -405,22 +415,26 @@ Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 446.710
 
 Leistungsüberprüfungen gemäss Studienvertrag
-§ 11. Studentische Leistungen können ausserhalb von Lehrveranstaltungen erbracht werden, insbesondere durch Projekte ausserhalb von
-Lehrveranstaltungen, ausseruniversitäre Praktika, tutorielle Tätigkeit
-oder Tätigkeit in der studentischen Selbstverwaltung.
+§ 11.9) Studentische Leistungen können ausserhalb von Lehrveranstaltungen erbracht werden, insbesondere durch Projekte ausserhalb
+von Lehrveranstaltungen, ausseruniversitäre Praktika, tutorielle Tätigkeit oder Tätigkeit in der universitären Selbstverwaltung. Die Anzahl
+der anrechenbaren KP aus der Beteiligung an der universitären Selbstverwaltung beträgt im Bachelorstudium max. 3 KP und im Masterstudium max. 1 KP. Ausnahmen sind dem Studiendekan zu beantragen.
+Die Anzahl der anrechenbaren KP für tutorielle Tätigkeiten beträgt im
+Bachelorstudium max. 2 KP und im Masterstudium max. 4 KP.
 2
 Die Anmeldung zu einer studentischen Leistung ausserhalb von
 Lehrveranstaltungen erfolgt durch einen Studienvertrag.
 3
-Der Studienvertrag legt den verantwortlichen Dozenten bzw. die verantwortliche Dozentin, das Thema, den Inhalt und Umfang, den Beginn sowie die Dauer, allfällige Überarbeitungs- und Wiederholungsmöglichkeiten, die Anzahl erwerbbarer Kreditpunkte sowie die Anrechnung in einem bestimmten Modul fest. Er wird vom Studierenden,
-dem verantwortlichen Dozenten bzw. der verantwortlichen Dozentin
-sowie vom bzw. von der Vorsitzenden der Unterrichtskommission vor
-Beginn unterschrieben.
+Im Studienvertrag legt der verantwortliche Dozent bzw. die verantwortliche Dozentin das Thema, den Inhalt die Dauer, Form und den
+Umfang der Leistungsüberprüfung, allfällige Überarbeitungs- und
+Wiederholungsmöglichkeiten, die Anzahl erwerbbarer Kreditpunkte
+sowie die Bewertungsart und Anrechnung in einem bestimmten Modul
+fest. Er wird vom Studierenden, vom verantwortlichen Dozenten bzw.
+von der verantwortlichen Dozentin sowie vom bzw. von der Vorsitzenden der Unterrichtskommission vor Beginn unterschrieben.
 4
 Studentische Leistungen ausserhalb von Lehrveranstaltungen werden mit bestanden/nicht bestanden (pass/fail) bewertet oder benotet.
 Bachelor und Masterprüfungen
-§ 12. In den Bachelor- bzw. Masterprüfungen werden vertiefte
-Kenntnisse aus dem Gebiet des Bachelor- bzw. Masterstudiums geprüft, welche über den Stoff einzelner Lehrveranstaltungen hinausgehen.
+§ 12. In den Bachelor- bzw. Masterprüfungen werden vertiefte Kenntnisse aus dem Gebiet des Bachelor- bzw. Masterstudiums geprüft, welche
+über den Stoff einzelner Lehrveranstaltungen hinausgehen.
 2
 Die Studierenden müssen sich für Bachelor- und Masterprüfungen
 bei dem für ihren Studiengang zuständigen Sekretariat schriftlich anmelden. Eine schriftliche Abmeldung ist bis drei Wochen vor Prüfungstermin im Prüfungssekretariat des Dekanats möglich.
@@ -436,9 +450,12 @@ Masterprüfung führt zum Ausschluss vom entsprechenden Studiengang. Der Ausschl
 6
 Einzelheiten zu Dauer, Prüfende und Beisitzende, sowie Zeitpunkt
 der Bachelor- bzw. Masterprüfungen sind in der Studienordnung geregelt.
+9)
+
+§ 11 Abs. 1 und 3 in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam seit 14. 3. 2010).
 
 9
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
@@ -530,19 +547,18 @@ Bei Verhinderung aus gesundheitlichen Gründen ist dem Prüfungssekretariat des 
 Bleibt eine Studentin bzw. ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einem Examen, einer Bachelor- oder einer
 Masterprüfung fern, so gilt diese als nicht bestanden und wird mit der
 Note 1,0 bewertet.
-
+Unlauteres Prüfungsverhalten
+§ 21. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
+bei schriftlichen Arbeiten insbesondere durch die unbefugte Verwertung
+unter Anmassung der Autorenschaft, gilt die betreffende Prüfung als
+nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im jeweiligen Studiengang beschliessen. Der Ausschluss wird von der Fakultät verfügt.
 11
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
 Fakultäten
 
-Unlauteres Prüfungsverhalten
-§ 21. Falls eine Kandidatin bzw. ein Kandidat eine Leistungsüberprüfung mit unlauteren Mitteln beeinflusst oder zu beeinflussen versucht,
-bei schriftlichen Arbeiten insbesondere durch die unbefugte Verwertung unter Anmassung der Autorenschaft, gilt die betreffende Prüfung
-als nicht bestanden (fail) bzw. wird mit der Note 1,0 bewertet. Die Prüfungskommission kann einen Ausschluss vom Studium im jeweiligen
-Studiengang beschliessen. Der Ausschluss wird von der Fakultät verfügt.
 Einsichtsrecht
 § 22. Nach Abschluss schriftlicher Leistungsüberprüfungen wird der
 Kandidatin bzw. dem Kandidaten auf Verlangen Einblick in die schriftlichen Prüfungsunterlagen gewährt.
@@ -551,23 +567,36 @@ Anrechnung von Studien- und Prüfungsleistungen
 Basel bzw. einer anderen Hochschule erbracht wurden bzw. werden,
 sowie über die Anrechnung von Kreditpunkten, welche in einem anderen Studiengang der Universität Basel bzw. einer anderen Hochschule
 erworben wurden bzw. werden, entscheidet die Prüfungskommission
-auf Antrag des für den jeweiligen Studiengang zuständigen Gremiums
-unter Berücksichtigung übergeordneter Bestimmungen.
+auf Antrag der für den jeweiligen Studiengang zuständigen Unterrichtskommission unter Berücksichtigung übergeordneter Bestimmungen.10)
 2
 Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
 Anrechnungsverfügung ergeht von der Fakultät.
 
 III. Zuständigkeiten
-Zuständige Gremien für die Bachelor- und Masterstudiengänge
-§ 24. Die Zusammensetzung des für den jeweiligen Studiengang zuständigen Gremiums ist in der Studienordnung geregelt.
+Unterrichtskommission11)
+§ 24.11) Jeder Studiengang ist einer Unterrichtskommission zugeordnet. Die Unterrichtskommissionen sind zuständig für die Belange der
+Lehre in den ihnen zugeordneten Studiengängen.
 2
-Das für den jeweiligen Studiengang zuständige Gremium hat die in
-dieser Ordnung genannten sowie die ihm in der Studienordnung zugewiesenen Aufgaben.
+Sie haben die in dieser Ordnung genannten Aufgaben.
+3
+Sie erarbeiten Studienordnungen und Wegleitungen zu Handen der
+Fakultät.
+4
+Sie überprüfen im Auftrag der Prüfungskommission das Lehrangebot der ihnen zugeordneten Studiengänge.
+5
+Ihre Zusammensetzung und weitere Funktionen sind in den jeweiligen Studienordnungen festgelegt.
 Dissertationskomitee für die Doktoratsstudien
 § 25. Für die Doktoratsstudien wird jeweils ein Dissertationskomitee
 gebildet. Die Zusammensetzung ist in der Promotionsordnung geregelt.
 2
 Das Dissertationskomitee hat die ihm in der Promotionsordnung zugewiesenen Aufgaben.
+
+10)
+
+§ 23 Abs. 1 in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam
+seit 14. 3. 2010).
+11)
+§ 24 samt Titel in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009 (wirksam seit 14. 3. 2010).
 
 12
 
@@ -576,14 +605,15 @@ Phil.-Nat. Fak.: Bachelor, Master und Doktorat. O
 446.710
 
 Prüfungskommission
-§ 26. Die Prüfungskommission besteht aus fünf Mitgliedern der Fakultät (drei Mitglieder der Gruppierung I, je ein Mitglied der Gruppierungen II und III). Den Vorsitz führt ein Mitglied der Gruppierung I.
+§ 26.12) Die Prüfungskommission besteht aus fünf Mitgliedern der Fakultät (drei Mitglieder der Gruppierung I, je ein Mitglied der Gruppierungen II und III). Den Vorsitz führt ein Mitglied der Gruppierung I.
 2
 Die Kommissionsmitglieder werden von der Fakultätsversammlung
-gewählt.
+für eine Amtsdauer von vier Jahren gewählt, Wiederwahl ist möglich.
 3
-Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, beaufsichtigt alle weiteren in dieser Ordnung genannten Aufgaben und entscheidet in Rücksprache mit den zuständigen Gremien der Studiengänge bzw. dem jeweiligen Dissertationskomitee in allen Fragen der Leistungsüberprüfung, für welche diese Ordnung, die jeweilige Studienordnung bzw. die Promotionsordnung keine
-Bestimmungen enthalten. Darüber hinaus trägt sie die Verantwortung
-für die Organisation und den korrekten Ablauf der Leistungsüberprüfungen.
+Die Prüfungskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr, beaufsichtigt alle weiteren in dieser Ordnung genannten Aufgaben und entscheidet in Rücksprache mit der zuständigen Unterrichtskommission bzw. dem jeweiligen Dissertationskomitee
+in allen Fragen der Leistungsüberprüfung, für welche diese Ordnung,
+die jeweilige Studienordnung bzw. die Promotionsordnung keine Bestimmungen enthalten. Darüber hinaus trägt sie die Verantwortung für
+die Organisation und den korrekten Ablauf der Leistungsüberprüfungen.
 4
 Die Fakultät kann auf Antrag der Prüfungskommission bestimmte
 Entscheide an die Vorsitzende bzw. den Vorsitzenden der Prüfungskommission delegieren.
@@ -601,8 +631,13 @@ der zuständigen Stelle schriftlich und mit einer Rechtsmittelbelehrung
 versehen, mitzuteilen. Sie können gemäss dem Vertrag zwischen den
 Kantonen Basel-Landschaft und Basel-Stadt über die gemeinsame Trägerschaft der Universität Basel bei der vom Universitätsrat eingesetzten Rekurskommission angefochten werden.
 
+12)
+
+§ 26 Abs. 2 und 3 in der Fassung des Fakultätsbeschlusses vom 8. 12. 2009
+(wirksam seit 14. 3. 2010).
+
 13
-1. 10. 2008 80
+1. 5. 2010 84
 
 446.710
 
