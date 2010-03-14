@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "161.1"
 title: "Gesetz über das Stimm- und Wahlrecht"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/87943/de"
+version: "2010-03-15"
+source: "https://www.lexfind.ch/tolv/87946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17825"
 format: "pdf"
 ---
@@ -30,26 +30,25 @@ beratend mitwirken, insbesondere an der Gemeindeversammlung teilnehmen und Meinu
 2
 Bürgergemeinden können in der Gemeindeordnung zudem dasselbe
 Mitwirkungsrecht für Stimmberechtigte ohne Nutzungsrecht vorsehen.
+§ 3
+Das Stimm- und Wahlrecht wird am politischen Wohnsitz ausgeübt,
+nämlich in der Gemeinde, wo der oder die Stimmberechtigte wohnt und
+angemeldet ist.
+§ 3a 4)
+1
+Der Kanton führt das Stimmregister für Auslandschweizerinnen und
+-schweizer.
 
 Geltungsbereich
 
 Beratende
 Mitwirkung
 
-§ 3
-Das Stimm- und Wahlrecht wird am politischen Wohnsitz ausgeübt,
-nämlich in der Gemeinde, wo der oder die Stimmberechtigte wohnt und
-angemeldet ist.
-
 Politischer
 Wohnsitz
 
-§ 4 3)
-1
-Vom Volk gewählte Personen können ein Amt nur ausüben, wenn sie
-Wohnsitz im Amtsgebiet haben.
-
-Wohnsitzpflicht
+Auslandschweizerinnen
+und -schweizer
 
 1) Vom Bund genehmigt am 23. März 1995, in Kraft gesetzt auf den 1. Juli 1995.
 2) SR 161.1
@@ -57,7 +56,11 @@ Wohnsitzpflicht
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-1/2009
+4) Fassung gemäss G vom 1. Juli 2009, vom Bund genehmigt am 13. Oktober
+
+2009, in Kraft gesetzt auf den 15. März 2010.
+
+2/2010
 
 1
 
@@ -66,18 +69,27 @@ Wohnsitzpflicht
 Stimm- und Wahlrecht - G
 
 2
+Eintragungen und Streichungen richten sich nach den Bestimmungen des
+Bundes.
+
+Wohnsitzpflicht
+
+Stimmregister
+
+§ 4 1)
+1
+Vom Volk gewählte Personen können ein Amt nur ausüben, wenn sie
+Wohnsitz im Amtsgebiet haben.
+2
 In begründeten Fällen kann die Wahlgenehmigungsbehörde den Amtsantritt bewilligen, bevor der Wohnsitz ins Amtsgebiet verlegt wird. Sie
 legt eine angemessene Übergangsfrist fest und regelt die Säumnisfolgen.
-1)3 Für die Wahl in den Grossen Rat ist der Wohnsitz im Wahlkreis zum
+2)3 Für die Wahl in den Grossen Rat ist der Wohnsitz im Wahlkreis zum
 Zeitpunkt der Wahl erforderlich. Gewählte Mitglieder bleiben bei einem
 Wegzug in einen anderen Wahlkreis des Kantons bis zum Ende der
 Amtsdauer im Amt.
 4
 Mitglieder der Rechnungsprüfungskommission der Gemeinde sind von
 der Wohnsitzpflicht ausgenommen.
-
-Stimmregister
-
 § 5
 1
 Eintragungen und Streichungen im Stimmregister sind von Amtes wegen
@@ -93,9 +105,6 @@ II. Abstimmungen und Wahlen an der Urne
 A. Gemeinsame Bestimmungen
 Abstimmungstag
 
-Kantonales
-Wahlbüro
-
 § 6
 1
 Als Abstimmungstag gilt das festgelegte Datum einer Abstimmung oder
@@ -103,23 +112,29 @@ Wahl.
 2
 Der Regierungsrat legt das Datum für kantonale Abstimmungen und
 Wahlen fest.
-3
-Die Gemeindebehörde legt das Datum für kommunale Abstimmungen
-und Wahlen fest. Sie beachtet bei der Gesamterneuerung der Gemeindebehörden die vom Regierungsrat festgesetzten Termine.
-§ 7
-Bei eidgenössischen und kantonalen Abstimmungen und Wahlen amtet die
-Staatskanzlei als kantonales Wahlbüro.
+1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
-1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
+2003, in Kraft gesetzt auf den 1. September 2003.
+
+2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
 2009.
 
 2
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
+161.1
+
+Die Gemeindebehörde legt das Datum für kommunale Abstimmungen
+und Wahlen fest. Sie beachtet bei der Gesamterneuerung der Gemeindebehörden die vom Regierungsrat festgesetzten Termine.
+3
+
+§ 7
+Bei eidgenössischen und kantonalen Abstimmungen und Wahlen amtet die
+Staatskanzlei als kantonales Wahlbüro.
 § 8
 1
 Jede Gemeinde wählt aus dem Kreis ihrer Stimmberechtigten ein Wahlbüro. Von Amtes wegen obliegen die Leitung dem oder der Vorsitzenden
@@ -148,16 +163,10 @@ Die Stimmberechtigten können ihre Stimme an der Urne, vorzeitig bei
 einer von der Gemeindebehörde bezeichneten Stelle oder brieflich abgeben.
 1)2 Im gleichen Haushalt lebende Ehegatten oder Personen in eingetragener Partnerschaft können sich an der Urne oder bei der vorzeitigen
 Stimmabgabe gegenseitig vertreten.
-3
-Stimmberechtigte, die am Schreiben wegen Krankheit, Unfall oder Gebrechen verhindert sind, können eine andere Person ermächtigen, die
-Stimm- oder Wahlzettel nach ihrem Willen auszufüllen sowie die zur
-brieflichen Stimmabgabe nötigen Handlungen vorzunehmen.
-4
-Die briefliche Stimmabgabe ist ab Zustellung des Stimmaterials zulässig.
-Die Stimme hat spätestens am Vortag des Abstimmungstages einzutreffen.
 1
 
-161.1
+Kantonales
+Wahlbüro
 
 Kommunales
 Wahlbüro
@@ -170,7 +179,7 @@ Stimmabgabe
 
 zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
-1/2009
+2/2010
 
 3
 
@@ -178,14 +187,16 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 Stimm- und Wahlrecht - G
 
+3
+Stimmberechtigte, die am Schreiben wegen Krankheit, Unfall oder Gebrechen verhindert sind, können eine andere Person ermächtigen, die
+Stimm- oder Wahlzettel nach ihrem Willen auszufüllen sowie die zur
+brieflichen Stimmabgabe nötigen Handlungen vorzunehmen.
+4
+Die briefliche Stimmabgabe ist ab Zustellung des Stimmaterials zulässig.
+Die Stimme hat spätestens am Vortag des Abstimmungstages einzutreffen.
+
 Elektronische
 Stimmabgabe
-
-§ 10a 1)
-Versuche zur elektronischen Stimmabgabe sind im Einvernehmen mit
-interessierten Gemeinden zulässig.
-2
-Der Regierungsrat regelt die Einzelheiten.
 
 Stimm- oder
 Wahlzettel
@@ -196,12 +207,12 @@ von Resultaten
 
 Ungültige Stimmoder Wahlzettel
 
-Massgebliche
-Stimm- oder
-Wahlzettel
-
+§ 10a 1)
 1
-
+Versuche zur elektronischen Stimmabgabe sind im Einvernehmen mit
+interessierten Gemeinden zulässig.
+2
+Der Regierungsrat regelt die Einzelheiten.
 § 11
 1
 Für die Stimmabgabe sind amtliche Stimm- oder Wahlzettel zu verwenden.
@@ -226,24 +237,27 @@ Ein Stimm- oder Wahlzettel ist ungültig, wenn er:
 7. die Zustimmung zu Initiative und Gegenvorschlag enthält;
 8. bei Proporzwahlen keinen Namen einer wählbaren Person enthält
 oder keinen Kontrollvermerk aufweist.
-§ 14
-Für die Ermittlung des Ergebnisses sind von der Gesamtzahl der Stimmoder Wahlzettel die leeren und die ungültigen abzuziehen.
-
 1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
 4
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
+§ 14
+Für die Ermittlung des Ergebnisses sind von der Gesamtzahl der Stimmoder Wahlzettel die leeren und die ungültigen abzuziehen.
 § 15
 Der Regierungsrat kann nach Anhörung der Gemeinden für die Ermittlung
 der Abstimmungs- oder Wahlergebnisse mit technischen Mitteln besondere Bestimmungen erlassen.
 
 161.1
+
+Massgebliche
+Stimm- oder
+Wahlzettel
 
 Technische
 Hilfsmittel
@@ -272,9 +286,6 @@ werden.
 Die Gemeinden können Vorlagen und Botschaften pro Haushalt nur
 einmal zustellen, falls nicht ein stimmberechtigtes Haushaltsmitglied die
 persönliche Zustellung verlangt.
-§ 19
-Eine Vorlage ist angenommen, wenn die Zahl der Ja-Stimmen jene der
-Nein-Stimmen übertrifft.
 
 Stimmmaterial
 
@@ -282,9 +293,6 @@ Botschaften
 
 Zustellung des
 Stimmaterials
-
-Annahme
-der Vorlage
 
 1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
@@ -294,13 +302,20 @@ der Vorlage
 
 zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
-1/2009
+2/2010
 
 5
 
 161.1
 
+Annahme
+der Vorlage
+
 Stimm- und Wahlrecht - G
+
+§ 19
+Eine Vorlage ist angenommen, wenn die Zahl der Ja-Stimmen jene der
+Nein-Stimmen übertrifft.
 
 C. Wahlen
 1. Allgemeines
@@ -341,7 +356,6 @@ Sofern keine Verzichtserklärungen vorliegen, entscheidet das Los:
 erreicht haben;
 2. bei gleichzeitiger Wahl von Personen, die gemäss § 30 der Kantonsverfassung 1) nicht gleichzeitig einer Behörde angehören dürfen;
 3. bei gleichzeitiger Wahl von mehreren Mitgliedern des Regierungsrates in die Bundesversammlung.
-
 1) 101
 2) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
@@ -351,7 +365,7 @@ erreicht haben;
 
 6
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -401,7 +415,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-1/2009
+2/2010
 
 7
 
@@ -463,7 +477,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 8
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -519,7 +533,7 @@ Wahlvorschläge sind bis zum 55. Tag vor dem Abstimmungstag einzureichen.
 Jeder Vorschlag hat eine von den übrigen Vorschlägen unterscheidbare
 Listenbezeichnung aufzuweisen.
 
-1/2009
+2/2010
 
 Wahlvorschläge
 
@@ -580,7 +594,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 10
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -627,7 +641,7 @@ Zahl der ihr bereits zugeteilten Mandate geteilt.
 
 1
 
-1/2009
+2/2010
 
 Zustellung
 der Listen
@@ -704,7 +718,7 @@ den Ersatzleuten die Person mit der höchsten Stimmenzahl nach. Kann
 oder will diese Person das Amt nicht antreten, rückt die nächste an ihre
 Stelle.
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -758,7 +772,7 @@ Abstimmungen
 
 gesetzt auf den 1. Januar 2000.
 
-1/2009
+2/2010
 
 13
 
@@ -816,7 +830,7 @@ Werbung enthalten.
 
 14
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -871,7 +885,7 @@ Unterzeichnung
 
 gesetzt auf den 1. Januar 2000.
 
-1/2009
+2/2010
 
 15
 
@@ -931,7 +945,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 16
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -973,7 +987,7 @@ Die Staatskanzlei eröffnet den Mitgliedern des Initiativkomitees vor
 Ansetzung der Volksabstimmung eine Frist von 30 Tagen, innert welcher
 die Initiative zurückgezogen werden kann.
 
-1/2009
+2/2010
 
 161.1
 
@@ -1050,7 +1064,7 @@ separate Begehren zu verlangen.
 
 18
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -1112,7 +1126,7 @@ Zustandekommen
 
 2) 131.1
 
-1/2009
+2/2010
 
 19
 
@@ -1166,7 +1180,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 20
 
-1/2009
+2/2010
 
 Stimm- und Wahlrecht - G
 
@@ -1209,6 +1223,6 @@ Inkrafttreten
 
 2) Änderung und Aufhebung bisherigen Rechts, ABl. 1995, Seite 614.
 
-1/2009
+2/2010
 
 21
