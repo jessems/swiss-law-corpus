@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "161.11"
 title: "Verordnung des Regierungsrates zum Gesetz über das Stimm- und Wahlrecht"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/91621/de"
+version: "2010-03-15"
+source: "https://www.lexfind.ch/tolv/91624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18393"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Eintragungen
 
 1) Vom Bund genehmigt am 20. September 2003.
 
-1/2004
+2/2010
 
 1
 
@@ -65,6 +65,9 @@ Die Eintragung von Auslandschweizerinnen und -schweizern sowie von
 Personen, die politischen Wohnsitz erwerben wollen, richtet sich nach den
 Bestimmungen des Bundes.
 
+Auslandschweizerinnen
+und -schweizer
+
 Streichungen
 
 Gestaltung der
@@ -73,6 +76,10 @@ Stimmrechtsausweise
 Verwendung der
 Stimmrechtsausweise
 
+§ 4a 1)
+Bei der Ausübung der politischen Rechte der Auslandschweizerinnen und
+-schweizer nimmt die Staatskanzlei die Aufgaben wahr, die für die
+übrigen Stimmberechtigten den Gemeinden zugewiesen sind.
 § 5
 Einträge sind zu streichen:
 1. bei Aufgabe des Wohnsitzes in der Gemeinde;
@@ -84,9 +91,7 @@ Wohnsitz erwerben wollen;
 1
 Die Angaben auf den Stimmrechtsausweisen müssen eine eindeutige
 Identifizierung der Stimmberechtigten ermöglichen.
-2
-Bei verheirateten Personen muss bei beiden Ehegatten der Familienname
-und der voreheliche Name der Frau aufgeführt werden.
+1)2 ...
 § 7
 Mit Zustimmung der Politischen Gemeinde können ihre Stimmrechtsausweise auch für Wahlen und Abstimmungen der Schul-, Bürger- oder
 Kirchgemeinden verwendet werden.
@@ -95,18 +100,28 @@ III. Vorbereitung von Wahlen und Abstimmungen
 A. Ankündigung, Fristen, Botschaften
 Ankündigung
 
-2
-
 § 8
 Wahlen und Abstimmungen werden innert angemessener Frist angekündigt:
-1. in eidgenössischen und kantonalen Angelegenheiten durch den
-Regierungsrat im Amtsblatt;
-2. in kommunalen Angelegenheiten durch die Gemeindebehörde im
-ortsüblichen Rahmen.
 
-1/2004
+1) Fassung gemäss RRV vom 2. März 2010, vom Bund genehmigt am 3. März
+
+2010, in Kraft gesetzt auf den 15. März 2010.
+
+2
+
+2/2010
 
 Stimm- und Wahlgesetz - RRV
+
+1.
+2.
+
+161.11
+
+in eidgenössischen und kantonalen Angelegenheiten durch den
+Regierungsrat im Amtsblatt;
+in kommunalen Angelegenheiten durch die Gemeindebehörde im
+ortsüblichen Rahmen.
 
 § 9
 1
@@ -122,8 +137,6 @@ Botschaften zu kantonalen Vorlagen werden von der Staatskanzlei im
 Amtsblatt veröffentlicht.
 2
 Zusätzlich können Botschaften der Öffentlichkeit elektronisch zugänglich gemacht werden.
-
-161.11
 
 Fristen für
 Wahlvorschläge
@@ -145,14 +158,8 @@ stimmberechtigt sind.
 2
 Pro vorgeschlagene Person dürfen höchstens drei Angaben zum Beruf
 aufgeführt werden.
-§ 13
-1
-Wahlvorschläge können nachträglich ergänzt werden, wenn:
-1. vorgeschlagene Personen gestrichen werden mussten;
-2. die Zustimmung von vorgeschlagenen Personen fehlt;
-3. die Zahl der unterzeichnenden Stimmberechtigten nicht mehr genügt.
 
-1/2004
+2/2010
 
 Zuständige
 Behörden
@@ -160,22 +167,28 @@ Behörden
 Bereinigung von
 Wahlvorschlägen
 
-Ergänzung von
-Wahlvorschlägen
-
 3
 
 161.11
 
-Stimm- und Wahlgesetz - RRV
-
-2
-Der Person oder Gruppierung, die den Wahlvorschlag eingereicht hat, ist
-eine kurze Frist zur Ergänzung anzusetzen.
+Ergänzung von
+Wahlvorschlägen
 
 Einsehbarkeit
 von
 Wahlvorschlägen
+
+Stimm- und Wahlgesetz - RRV
+
+§ 13
+Wahlvorschläge können nachträglich ergänzt werden, wenn:
+1. vorgeschlagene Personen gestrichen werden mussten;
+2. die Zustimmung von vorgeschlagenen Personen fehlt;
+3. die Zahl der unterzeichnenden Stimmberechtigten nicht mehr genügt.
+2
+Der Person oder Gruppierung, die den Wahlvorschlag eingereicht hat, ist
+eine kurze Frist zur Ergänzung anzusetzen.
+1
 
 § 14
 Wahlvorschläge können von den Stimmberechtigten bei der Staatskanzlei
@@ -206,8 +219,6 @@ vorschriften
 
 Letzter Termin
 
-Listenbezeichnungen
-
 4
 
 § 16
@@ -218,13 +229,13 @@ Bundes analog anwendbar.
 Letzter Termin für die Änderung von Wahlvorschlägen und die Erklärung
 von Listenverbindungen ist der erste Montag nach dem Schlusstermin für
 die Einreichung der Wahlvorschläge.
-§ 18
-Listenbezeichnungen, die zu Verwechslungen Anlass geben oder unsachgemässe Angaben enthalten, werden nach Rücksprache mit der vorschlagenden Person oder Gruppierung korrigiert.
 
-1/2004
+2/2010
 
 Stimm- und Wahlgesetz - RRV
 
+§ 18
+Listenbezeichnungen, die zu Verwechslungen Anlass geben oder unsachgemässe Angaben enthalten, werden nach Rücksprache mit der vorschlagenden Person oder Gruppierung korrigiert.
 § 19
 1
 Die Listennummern ergeben sich aus der Reihenfolge des Eingangs der
@@ -245,6 +256,8 @@ werden die letzten gestrichen.
 
 161.11
 
+Listenbezeichnungen
+
 Listennummern
 
 Aufgeführte
@@ -252,29 +265,26 @@ Namen
 
 C. Stimm- und Wahlmaterial
 § 21
-1
-Für den Stimmrechtsausweis und das Stimmzettelcouvert ist die Gemeindebehörde verantwortlich.
+1)1 Für den Stimmrechtsausweis und das Stimmzettelcouvert ist die
+Gemeindebehörde verantwortlich, bei Auslandschweizerinnen und
+-schweizern der Kanton.
 2
 Das weitere Stimm- und Wahlmaterial wird bei kantonalen Angelegenheiten durch die Staatskanzlei, bei kommunalen Angelegenheiten durch
 die Gemeindebehörde hergestellt.
-§ 22
-Die Staatskanzlei stellt den Gemeinden die Unterlagen für eidgenössische und kantonale Abstimmungen sowie für erste Wahlgänge kantonaler Majorzwahlen spätestens vier Wochen vor dem Abstimmungstag zu.
-2
-Bei Nationalrats- und Grossratswahlen sowie zweiten Wahlgängen kantonaler Majorzwahlen erfolgt die Zustellung spätestens drei Wochen vor
-dem Abstimmungstag.
-3
-Die Gemeinden sorgen für die rechtzeitige Zustellung an die Stimmberechtigten.
-1
-
-1/2004
 
 Herstellung
 
-Zustellung
+1) Fassung gemäss RRV vom 2. März 2010, vom Bund genehmigt am 3. März
+
+2010, in Kraft gesetzt auf den 15. März 2010.
+
+2/2010
 
 5
 
 161.11
+
+Zustellung
 
 Nachträgliche
 Abgabe
@@ -284,15 +294,23 @@ bei Proporzwahlen
 
 Stimm- und Wahlgesetz - RRV
 
+§ 22
+Die Staatskanzlei stellt den Gemeinden die Unterlagen für eidgenössische und kantonale Abstimmungen sowie für erste Wahlgänge kantonaler Majorzwahlen spätestens vier Wochen vor dem Abstimmungstag zu.
+2
+Bei Nationalrats- und Grossratswahlen sowie zweiten Wahlgängen kantonaler Majorzwahlen erfolgt die Zustellung spätestens drei Wochen vor
+dem Abstimmungstag.
+3
+Die Gemeinden sorgen für die rechtzeitige Zustellung an die Stimmberechtigten.
+1
+
 § 23
+1
 Das Stimm- und Wahlmaterial wird nachträglich abgegeben, wenn
 Stimmberechtigte nach dem ordentlichen Versand in das Stimmregister
 eingetragen werden oder den Verlust der Unterlagen glaubhaft machen
 können.
 2
 Im Wahllokal dürfen keine Unterlagen aufliegen.
-1
-
 § 24
 1
 Bei Proporzwahlen sorgen die Staatskanzlei und die Gemeinden für
@@ -307,9 +325,6 @@ A. Vorzeitige und briefliche Stimmabgabe
 Vorzeitige
 Stimmabgabe
 
-Briefliche
-Stimmabgabe
-
 6
 
 § 25
@@ -320,18 +335,21 @@ vier letzten Tage vor dem Abstimmungstag durch Abgabe der Stimm- und
 Wahlzettel in einem Couvert bei der bezeichneten Amtsstelle.
 2
 Die Gemeindebehörde bestimmt die Zeiten und bezeichnet die Amtsstelle.
+
+2/2010
+
+Stimm- und Wahlgesetz - RRV
+
 § 26
-Bei der brieflichen Stimmabgabe ist dem Wahlbüro der Gemeinde in einer
-separaten Sendung zuzustellen:
+1
+Bei der brieflichen Stimmabgabe ist dem Wahlbüro der Gemeinde in
+einer separaten Sendung zuzustellen:
 1. der Stimmrechtsausweis;
 2. eine unterschriebene Erklärung der stimmenden Person, dass sie
 brieflich stimme;
 3. ein Couvert mit höchstens einem Stimm- oder Wahlzettel pro Abstimmungsgegenstand oder Wahl.
-
-1/2004
-
-Stimm- und Wahlgesetz - RRV
-
+1)2 Auslandschweizerinnen und -schweizer senden die Unterlagen an das
+kantonale Stimmbüro für Auslandschweizerinnen und -schweizer.
 § 27
 1
 Stimm- oder Wahlzettel, die an einer andern als der bezeichneten Amtsstelle, nicht in der vorgeschriebenen Weise oder zu spät eingereicht werden, gelten als unkorrekt abgegeben und sind ungültig.
@@ -340,6 +358,9 @@ Befinden sich in einem brieflich eingereichten oder vorzeitig abgegebenen Couver
 ungültig.
 
 161.11
+
+Briefliche
+Stimmabgabe
 
 Unkorrekte
 Abgabe,
@@ -361,49 +382,84 @@ In den Wahllokalen sind aufzustellen:
 Die Urnen sind deutlich zu kennzeichnen und durch Schlösser, Plomben
 oder Siegel zu sichern. Sie dürfen erst zur Ermittlung der Ergebnisse
 wieder geöffnet werden.
-§ 30
-1
-In jedem Wahllokal müssen sich während der Abstimmungszeit genügend, mindestens jedoch zwei Mitglieder des Wahlbüros als Urnenoffizianten aufhalten.
-2
-Die Urnenoffizianten sorgen für eine störungsfreie und korrekte Stimmabgabe.
-3
-Die Urnenoffizianten der Politischen Gemeinden können im gegenseitigen Einvernehmen auch von den Schul-, Bürger und Kirchgemeinden
-beigezogen werden.
-
-1/2004
 
 Wahllokale
 
 Urnen
 
-Urnenoffizianten
+1) Fassung gemäss RRV vom 2. März 2010, vom Bund genehmigt am 3. März
+
+2010, in Kraft gesetzt auf den 15. März 2010.
+
+2/2010
 
 7
 
 161.11
 
+Urnenoffizianten
+
 Stimm- und Wahlgesetz - RRV
 
-V. Ermittlung der Ergebnisse
-A. Gemeinsame Bestimmungen
-Gegenseitige
-Kontrolle
+§ 30
+In jedem Wahllokal müssen sich während der Abstimmungszeit genügend, mindestens jedoch zwei Mitglieder des Wahlbüros als Urnenoffizianten aufhalten.
+2
+Die Urnenoffizianten sorgen für eine störungsfreie und korrekte Stimmabgabe.
+1)3 Die Urnenoffizianten der Politischen Gemeinden können im gegenseitigen Einvernehmen auch von den Schul-, Bürger- und Kirchgemeinden sowie vom Kanton für die Stimmabgabe der Auslandschweizerinnen und -schweizer beigezogen werden.
+1
 
-Ausscheidung
-der Stimm- und
-Wahlzettel
+C. Elektronische Stimmabgabe für Auslandschweizerinnen
+und -schweizer 1)
+Beschluss zur
+Durchführung
 
-Bereinigung
-der Wahlzettel
+Stimmbüro für
+Auslandschweizerinnen
+und -schweizer
 
-Protokollierung
+Stimmabgabe
 
-Weiterleitung
-von Protokollen
-und Wahlzetteln
+§ 30a 1)
+1
+Der Regierungsrat beschliesst die Durchführung von Versuchen mit
+elektronischer Stimmabgabe.
+2
+Er legt das Verfahren nach Massgabe der Bestimmungen der Bundesgesetzgebung fest und holt beim Bundesrat die Genehmigung ein.
+§ 30b 1)
+1
+Der Regierungsrat bestimmt mindestens fünf Mitglieder des Stimmbüros
+für Auslandschweizerinnen und -schweizer.
+2
+Das Stimmbüro für Auslandschweizerinnen und -schweizer kann bei
+Bedarf Stimmenzählerinnen und Stimmenzähler aufbieten.
+§ 30c 1)
+1
+Die stimmberechtigten Auslandschweizerinnen und -schweizer können
+ihre Stimme brieflich, elektronisch oder persönlich abgeben.
+2
+Die Staatskanzlei regelt die Stimmabgabe.
+
+1) Fassung gemäss RRV vom 2. März 2010, vom Bund genehmigt am 3. März
+
+2010, in Kraft gesetzt auf den 15. März 2010.
 
 8
 
+2/2010
+
+Stimm- und Wahlgesetz - RRV
+
+§ 30d 1)
+Das Stimmbüro für Auslandschweizerinnen und -schweizer überwacht
+den Ablauf, die Entschlüsselung und die Auswertung der elektronisch abgegebenen Stimmen.
+
+161.11
+
+Überwachung
+Stimmabgabe
+
+V. Ermittlung der Ergebnisse
+A. Gemeinsame Bestimmungen
 § 31
 Die Auszählung erfolgt unter gegenseitiger Kontrolle der Beteiligten nach
 den Weisungen der Staatskanzlei.
@@ -426,8 +482,41 @@ Die Ergebnisse der Auszählung sind in den amtlichen Formularen zu
 protokollieren.
 2
 Protokolle der Gemeinden müssen den kantonalen Formularen entsprechen.
+
+Gegenseitige
+Kontrolle
+
+Ausscheidung
+der Stimm- und
+Wahlzettel
+
+Bereinigung
+der Wahlzettel
+
+Protokollierung
+
+1) Fassung gemäss RRV vom 2. März 2010, vom Bund genehmigt am 3. März
+
+2010, in Kraft gesetzt auf den 15. März 2010.
+
+2/2010
+
+9
+
+161.11
+
+Weiterleitung
+von Protokollen
+und Wahlzetteln
+
+Nachzählung
+
+Zusammenstellung der
+Ergebnisse
+
+Stimm- und Wahlgesetz - RRV
+
 § 35
-1
 Die unterzeichneten Protokolle sind wie folgt weiterzuleiten:
 1. bei eidgenössischen und kantonalen Wahlen und Abstimmungen an
 die Staatskanzlei;
@@ -435,10 +524,7 @@ die Staatskanzlei;
 2
 Bei der Wahl des Nationalrates sind zusätzlich die Wahlzettel an die
 Staatskanzlei weiterzuleiten.
-
-1/2004
-
-Stimm- und Wahlgesetz - RRV
+1
 
 § 36
 Eine Nachzählung wird vom Wahlbüro oder vom zuständigen Departement angeordnet, wenn Anhaltspunkte dafür bestehen, dass ein unrichtiges Ergebnis ermittelt worden sein könnte.
@@ -449,14 +535,17 @@ Die Staatskanzlei stellt die Ergebnisse von eidgenössischen und kantonalen Urne
 Bei Bezirks- und Kreiswahlen ermittelt die Staatskanzlei das Ergebnis
 für die einzelnen Wahlkreise.
 
-161.11
-
-Nachzählung
-
-Zusammenstellung der
-Ergebnisse
-
 B. Besondere Bestimmungen für Proporzwahlen
+Unveränderte
+Wahlzettel
+
+Veränderte
+Wahlzettel
+
+Gesamtzahl
+
+10
+
 § 38
 Die unveränderten Wahlzettel werden separat gezählt und die daraus
 resultierenden Kandidaten- und Zusatzstimmen für jede Liste protokolliert.
@@ -468,12 +557,20 @@ Anzahl der Mandate des Wahlkreises entsprechen muss.
 2
 Bei einem Widerspruch zwischen Name und Nummer einer kandidierenden Person gilt der Name.
 § 40
+1
 Die Gesamtzahl der Kandidaten- und Zusatzstimmen wird für jede Liste
 protokolliert.
-2
+
+2/2010
+
+Stimm- und Wahlgesetz - RRV
+
+161.11
+
 Die Namen der Kandidatinnen und Kandidaten sind in der Reihenfolge
 der amtlichen Listen aufzuführen.
-1
+
+2
 
 § 41
 Bei National- und Grossratswahlen erfolgt die Ermittlung der Ergebnisse
@@ -483,38 +580,9 @@ Gemeinden übermittelten Daten.
 Bei Proporzwahlen der Gemeinde nimmt das Wahlbüro die Sitzverteilung vor.
 1
 
-1/2004
-
-Unveränderte
-Wahlzettel
-
-Veränderte
-Wahlzettel
-
-Gesamtzahl
-
 Sitzverteilung
 
-9
-
-161.11
-
-Stimm- und Wahlgesetz - RRV
-
 VI. Veröffentlichung der Ergebnisse und weitere Massnahmen
-Veröffentlichung
-
-Unvereinbarkeit
-bei einer einzigen
-Person
-
-Unvereinbarkeit
-mehrerer Personen, Stimmengleichheit
-
-Losentscheid
-
-10
-
 § 42
 Die Ergebnisse von Wahlen und Abstimmungen werden wie folgt veröffentlicht:
 1. bei eidgenössischen und kantonalen Urnengängen durch die Staatskanzlei im Amtsblatt;
@@ -530,14 +598,41 @@ selbst zu beheben.
 2
 Kommt sie dieser Pflicht nicht nach, trifft die zur Wahlgenehmigung zuständige Behörde die geeigneten Massnahmen.
 § 44
-1
 Bei Unvereinbarkeit mehrerer Personen oder bei Stimmengleichheit setzt
 das Wahlbüro den Betroffenen eine kurze Frist zur Einigung an.
 2
 Erfolgt keine fristgerechte Verzichtserklärung, ersucht das Wahlbüro die
 zuständige Behörde um einen Losentscheid.
-§ 45
 1
+
+2/2010
+
+Veröffentlichung
+
+Unvereinbarkeit
+bei einer einzigen
+Person
+
+Unvereinbarkeit
+mehrerer Personen, Stimmengleichheit
+
+11
+
+161.11
+
+Losentscheid
+
+Wahlgenehmigung
+
+Aufbewahrung
+und Vernichtung
+der Stimmzettel
+
+Nachrücken
+
+Stimm- und Wahlgesetz - RRV
+
+§ 45
 Ein allfälliger Losentscheid wird vorgenommen:
 1. bei Ständerats-, Grossrats- und Regierungsratswahlen durch das Büro
 des Grossen Rates;
@@ -546,20 +641,17 @@ Departement.
 2
 Den betroffenen Kandidatinnen und Kandidaten sowie der Vertretung
 des Wahlvorschlages ist Gelegenheit zu geben, dem Losentscheid beizuwohnen.
-
-1/2004
-
-Stimm- und Wahlgesetz - RRV
+1
 
 § 46
+1
 Die Wahlgenehmigung erfolgt nach unbenütztem Ablauf der Rechtsmittelfrist beziehungsweise nach der rechtskräftigen Erledigung allfälliger
 Rechtsmittelverfahren.
 2
 Die zuständige Stelle überzeugt sich von der rechtmässigen Durchführung des Wahlganges, von der Richtigkeit der Ergebnisermittlung und
 der Wählbarkeit der gewählten Personen.
-1
-
 § 47
+1
 Die Stimm- und Wahlzettel sind nach der Auszählung sortiert und verschlossen aufzubewahren.
 2
 Die Vernichtung erfolgt:
@@ -569,21 +661,19 @@ Rechtsmittelverfahren.
 3
 Bei eidgenössischen und kantonalen Wahlen und Abstimmungen ordnet
 die Staatskanzlei, bei Bezirks- und Kreiswahlen das zuständige Departement im Amtsblatt die Vernichtung an.
-1
-
 § 48
 Der Regierungsrat, in den Gemeinden die Gemeindebehörde, erklärt die
 gemäss § 48 des Gesetzes 1) nachrückende Person als gewählt.
 
+1) 161.1
+
+12
+
+2/2010
+
+Stimm- und Wahlgesetz - RRV
+
 161.11
-
-Wahlgenehmigung
-
-Aufbewahrung
-und Vernichtung
-der Stimmzettel
-
-Nachrücken
 
 VII. Volksbegehren
 § 49
@@ -596,36 +686,17 @@ der folgenden Gründe vorliegt:
 4. nicht im Stimmregister eingetragene Person;
 5. mehrfach aufgeführte Person;
 6. mehrfache Unterschriften von gleicher Hand.
-
-Verweigerung
-der Stimmrechtsbescheinigung
-
-1) 161.1
-
-1/2004
-
-11
-
-161.11
-
-Stimm- und Wahlgesetz - RRV
-
-Vernichtung der
-Unterschriftenlisten
-
 § 50
 Die Unterschriftenlisten sind zu vernichten, wenn der Entscheid über das
 Zustandekommen des Volksbegehrens rechtskräftig geworden ist.
 
+Verweigerung
+der Stimmrechtsbescheinigung
+
+Vernichtung der
+Unterschriftenlisten
+
 VIII. Schlussbestimmungen
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
-12
-
 § 51
 Die Verordnung des Regierungsrates zum Gesetz über das Stimm- und
 Wahlrecht vom 27. Juni 1995 wird aufgehoben.
@@ -634,4 +705,12 @@ Das Gesetz betreffend die Änderung des Gesetzes über das Stimm- und
 Wahlrecht vom 18. Juni 2003 und diese Verordnung treten auf den
 1. September 2003 in Kraft.
 
-1/2004
+2/2010
+
+Aufhebung
+bisherigen
+Rechtes
+
+Inkrafttreten
+
+13
