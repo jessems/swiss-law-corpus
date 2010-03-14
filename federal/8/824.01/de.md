@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV)"
 short: "ZDV"
 lang: "de"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20090401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20090401-de-pdf-a.pdf"
+version: "2010-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20100315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20100315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 824.01
 
 (Zivildienstverordnung, ZDV)
-vom 11. September 1996 (Stand am 1. April 2009)
+vom 11. September 1996 (Stand am 15. März 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 79 Absatz 1 des Zivildienstgesetzes vom 6. Oktober 19951 (ZDG),
@@ -232,8 +232,7 @@ Die Bewirtschafterinnen und Bewirtschafter sind nach Artikel 2 DZV beitragsberec
 b.
 
 Betriebsgemeinschaften sind nach Artikel 29a der Landwirtschaftlichen
-Begriffsverordnung vom 7. Dezember 199820 (LBV) anerkannt und alle
-Mitglieder erfüllen die Voraussetzungen nach Buchstabe a.
+Begriffsverordnung vom 7. Dezember 199820 (LBV) anerkannt und alle Mitglieder erfüllen die Voraussetzungen nach Buchstabe a.
 
 Art. 621
 
@@ -743,11 +742,10 @@ Art. 1845
 Arbeitsunfähigkeit
 (Art. 11 Abs. 3 Bst. a und 33 ZDG)
 
-1 Die Vollzugsstelle kann eine zivildienstpflichtige Person durch eine Vertrauensärz-
+1 Die Vollzugsstelle kann eine zivildienstpflichtige Person durch eine Vertrauens-
 
-tin oder einen Vertrauensarzt zwecks Beurteilung ihrer Arbeitsfähigkeit untersuchen
-lassen. Vertrauensärztin oder Vertrauensarzt kann eine Ärztin oder ein Arzt der für
-den Sanitätsdienst der Armee zuständigen Stelle sein.46
+ärztin oder einen Vertrauensarzt zwecks Beurteilung ihrer Arbeitsfähigkeit untersuchen lassen. Vertrauensärztin oder Vertrauensarzt kann eine Ärztin oder ein Arzt der
+für den Sanitätsdienst der Armee zuständigen Stelle sein.46
 2 Der Vertrauensarzt teilt der Vollzugsstelle mit, in welchem Ausmass die zivil-
 
 dienstpflichtige Person arbeitsfähig ist und welche Massnahmen sich aus seiner
@@ -826,9 +824,7 @@ Die Kompetenzen des Führungsstabes der Armee (Art. 73–75 MDV) werden, soweit 
 
 b.
 
-In Fällen nach Artikel 75 Buchstabe d Ziffer 1 MDV berücksichtigt die
-Vollzugsstelle die Anzahl der bereits von der Militärdienstpflicht befreiten
-Personen.
+In Fällen nach Artikel 75 Buchstabe d Ziffer 1 MDV berücksichtigt die Vollzugsstelle die Anzahl der bereits von der Militärdienstpflicht befreiten Personen.
 
 Art. 21
 
@@ -930,24 +926,24 @@ SR 511.12
 13
 
 824.01
-Art. 26
 
 Arbeitsleistung im öffentlichen Interesse
 
-Vorrangig behandelte Gesuche
-(Art. 17 Abs. 2 ZDG)
+Art. 2656
 
-Die Vollzugsstelle behandelt vorrangig Gesuche, die:
-a.
+Gesuche während der Militärdienstleistung
+(Art. 17 Abs. 2 und 18 ZDG)
 
-während einer mindestens vierwöchigen Militärdienstleistung eingereicht
-werden;
+1 Über Gesuche, die während einer Militärdienstleistung eingereicht werden, ent-
 
-b.
+scheidet die Vollzugsstelle frühestens nach vier Wochen.
+2 Wird die gesuchstellende Person vor Ablauf der vier Wochen aus der Militär-
 
-von Auslandschweizerinnen und Auslandschweizern nach dem Einrücken
-eingereicht werden.
+dienstleistung entlassen, so behandelt die Vollzugsstelle das Gesuch unverzüglich
+nach der Entlassung.
+3 Gesuche von Auslandschweizerinnen und Auslandschweizern behandelt die Voll-
 
+zugsstelle vorrangig.
 Art. 27
 
 Berechnung der Dauer der ordentlichen Zivildienstleistungen
@@ -1002,14 +998,19 @@ Entscheid
 Die Vollzugsstelle kann ihre Entscheide mit maschinengefertigten Unterschriften
 unterzeichnen.
 
+56
+
 14
+
+Fassung gemäss Ziff. I der V vom 24. Febr. 2010, in Kraft seit 15. März 2010
+(AS 2010 839).
 
 Zivildienstverordnung
 
 824.01
 
 6. Kapitel: Leistung des Zivildienstes
-1. Abschnitt:56 Begriffe
+1. Abschnitt:57 Begriffe
 Art. 29
 
 Einsatz
@@ -1041,19 +1042,19 @@ Probeeinsatz
 Der Probeeinsatz dient der vertieften Abklärung der Eignung einer zivildienstpflichtigen Person für einen bestimmten Einsatz.
 
 2. Abschnitt: Vorbereitung der Einsätze
-Art. 3057
-Art. 3158
+Art. 3058
+Art. 3159
 
 Erhebung von Angaben über zivildienstpflichtige Personen
-(Art. 19 und 80 Abs. 1bis Bst. c ZDG)59
+(Art. 19 und 80 Abs. 1bis Bst. c ZDG)60
 
 Die Vollzugsstelle kann von der zivildienstpflichtigen Person zusätzliche Angaben
 erheben, insbesondere über:
 
-56
 57
 58
 59
+60
 
 a.
 
@@ -1084,7 +1085,7 @@ Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 15
 
 824.01
-Art. 31a60
+Art. 31a61
 
 Arbeitsleistung im öffentlichen Interesse
 
@@ -1093,23 +1094,23 @@ Suche nach Einsatzmöglichkeiten
 
 1 Die zivildienstpflichtige Person sucht Einsatzbetriebe und spricht die Einsätze mit
 
-ihnen ab. Die Artikel 8a Absatz 2, 8b Absatz 3 und 8c Absatz 3 bleiben vorbehalten.61
+ihnen ab. Die Artikel 8a Absatz 2, 8b Absatz 3 und 8c Absatz 3 bleiben vorbehalten.62
 2 Die Vollzugsstelle stellt ihr die für die Suche erforderlichen Informationen zur
 
-Verfügung und unterstützt sie auf Anfrage.62
-3 …63
+Verfügung und unterstützt sie auf Anfrage.63
+3 …64
 4 Erlauben die Ergebnisse der Suche den Erlass eines Aufgebotes nicht, so legt die
 
 Vollzugsstelle in einem Aufgebot selbst fest, wann und wo der Einsatz geleistet wird
 (Aufgebot von Amtes wegen). Sie berücksichtigt dabei die Eignung der zivildienstpflichtigen Person und die Interessen eines geordneten Vollzugs. Sie kann von
-Artikel 39a abweichen, soweit keine Einsatzbetriebe zur Verfügung stehen.64
+Artikel 39a abweichen, soweit keine Einsatzbetriebe zur Verfügung stehen.65
 5 Die
 
 Vollzugsstelle spricht die Einsätze nach Absatz 4 mit den vorgesehenen
 Einsatzbetrieben ab und gibt der zivildienstpflichtigen Person Gelegenheit zur
-Stellungnahme.65
+Stellungnahme.66
 
-Art. 3266
+Art. 3267
 
 Mitwirkung des Einsatzbetriebes
 (Art. 19 ZDG)
@@ -1121,7 +1122,7 @@ zivildienstpflichtigen Person mit.
 
 2 Er kann eine ungeeignete zivildienstpflichtige Person ablehnen.
 
-Art. 32a67
+Art. 32a68
 
 Beurteilung der Eignung
 (Art. 19 Abs. 2 ZDG)
@@ -1131,7 +1132,6 @@ Person für einen Einsatz insbesondere auf das Ergebnis der Absprache mit dem
 Einsatzbetrieb und darauf, ob die Person die besonderen Anforderungen erfüllt, die
 der Einsatz gemäss Pflichtenheft an sie stellt.
 
-60
 61
 62
 63
@@ -1139,6 +1139,7 @@ der Einsatz gemäss Pflichtenheft an sie stellt.
 65
 66
 67
+68
 
 16
 
@@ -1162,7 +1163,7 @@ Art. 33
 Probeeinsätze
 (Art. 19 ZDG)
 
-1 …68
+1 …69
 2 Die
 
 Vollzugsstelle kann einen Probeeinsatz von höchstens fünf Tagen Dauer
@@ -1177,11 +1178,11 @@ b.
 
 die zivildienstpflichtige Person schwer vermittelbar ist.
 
-Art. 3469
+Art. 3470
 
 3. Abschnitt:
 Mindestdauer und zeitliche Abfolge der einzelnen Einsätze
-Art. 3570
+Art. 3571
 
 Grundsätze
 (Art. 20 ZDG)
@@ -1189,7 +1190,7 @@ Grundsätze
 1 Die zivildienstpflichtige Person plant und leistet ihre Einsätze so, dass sie die
 
 Gesamtheit der nach Artikel 8 ZDG verfügten ordentlichen Zivildienstleistungen vor
-der Entlassung aus der Zivildienstpflicht erbracht hat. Vorbehalten bleibt Artikel 118quater.71
+der Entlassung aus der Zivildienstpflicht erbracht hat. Vorbehalten bleibt Artikel 118quater.72
 2 Die Vollzugsstelle bietet die zivildienstpflichtige Person entsprechend auf.
 3 Sie bietet die zivildienstpflichtige Person so auf, dass der Einsatz in der Regel an
 
@@ -1197,8 +1198,8 @@ einem Montag beginnt und an einem Freitag endet.
 4 Das Leisten des Zivildienstes mit einem Teilzeitpensum ist ausgeschlossen. Vor-
 
 behalten bleibt Artikel 53 Absatz 5.
-Art. 3672
-Art. 3773
+Art. 3673
+Art. 3774
 
 Langer Einsatz
 (Art. 20 ZDG)
@@ -1207,12 +1208,12 @@ Langer Einsatz
 
 mehr Diensttage umfassen, leistet einen langen Einsatz von mindestens 180 Tagen
 Dauer.
-68
 69
 70
 71
 72
 73
+74
 
 Aufgehoben durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519).
 Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
@@ -1231,7 +1232,7 @@ Arbeitsleistung im öffentlichen Interesse
 
 2 Die zivildienstpflichtige Person, deren ordentliche Zivildienstleistungen weniger
 als 340 Tage umfassen und die keine Rekrutenschule bestanden hat, leistet einen
-langen Einsatz von mindestens der Hälfte der zu leistenden Zivildiensttage.74
+langen Einsatz von mindestens der Hälfte der zu leistenden Zivildiensttage.75
 3 Die zivildienstpflichtige Person kann den langen Einsatz in zwei Teilen innerhalb
 
 von zwei Kalenderjahren leisten.
@@ -1241,16 +1242,16 @@ ob sie ihn in einem oder zwei Teilen leistet.
 5 Die zivildienstpflichtige Person, die im Rahmen eines langen Einsatzes 90 Tage
 
 oder länger Dienst leistet, leistet diesen vorrangig in einem Schwerpunktprogramm,
-im Ausland oder bei der Vollzugsstelle.75
+im Ausland oder bei der Vollzugsstelle.76
 6 Bei langen Einsätzen im Umwelt- und Naturschutz oder in der Landschaftspflege
 
 kann die Vollzugsstelle einen Wechsel des Einsatzbetriebes bewilligen, wenn die
 Einsatzdauer saisonal oder vom Arbeitsvolumen her begrenzt ist.
-7 …76
+7 …77
 
-Art. 3877
+Art. 3878
 
-Mindestdauer78
+Mindestdauer79
 (Art. 20 ZDG)
 
 1 Die Mindestdauer eines Einsatzes beträgt 26 Tage.
@@ -1284,14 +1285,14 @@ g.
 
 der letzte Einsatz.
 
-Art. 38a79
+Art. 38a80
 
-74
 75
 76
 77
 78
 79
+80
 
 18
 
@@ -1309,7 +1310,7 @@ Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
 
 Zivildienstverordnung
 
-Art. 3980
+Art. 3981
 
 824.01
 
@@ -1320,7 +1321,7 @@ Die zivildienstpflichtige Person beginnt ihren ersten Einsatz nach Ablauf der in
 Artikel 21 ZDG festgesetzten Frist, wenn die Vollzugsstelle:
 a.
 
-…81
+…82
 
 b.
 
@@ -1330,7 +1331,7 @@ c.
 
 sie nicht in einem geeigneten Einsatzbetrieb einsetzen kann.
 
-Art. 39a82
+Art. 39a83
 
 Abfolge der Einsätze
 (Art. 20 ZDG)
@@ -1374,9 +1375,9 @@ Erreichen der ordentlichen Altersgrenze im Durchschnitt noch maximal 26 zu leist
 
 sätzen 2–4 nicht ausreichend Hand, so wird sie durch die Vollzugsstelle von Amtes
 wegen (Art. 31a Abs. 4) zu einem Einsatz aufgeboten, der so viele Zivildiensttage
-80
 81
 82
+83
 
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
@@ -1394,7 +1395,7 @@ umfasst, dass in den Folgejahren bis zum Erreichen der ordentlichen Altersgrenze
 Durchschnitt noch maximal 26 zu leistende Diensttage verbleiben.
 
 4. Abschnitt: Aufgebot und Zivildienstausweis
-Art. 4083
+Art. 4084
 
 Aufgebot
 (Art. 22 Abs. 1 ZDG)
@@ -1417,7 +1418,7 @@ für Arztbesuche gilt eine Aufgebotsfrist von zehn Tagen.
 5 Die Vollzugsstelle bietet die zivildienstpflichtige Person nicht zu einem Einsatz
 
 auf, der innerhalb von drei Monaten vor einer wichtigen Prüfung stattfinden würde.
-Art. 40a84
+Art. 40a85
 
 Aufgebot zu Spezialeinsätzen und zu Einsätzen zur Bewältigung
 von Katastrophen und Notlagen
@@ -1427,7 +1428,7 @@ von Katastrophen und Notlagen
 
 Einsätzen zur Bewältigung von Katastrophen und Notlagen aufbieten, sobald der
 Entscheid betreffend die Zulassung zum Zivildienst rechtskräftig ist.
-2 …85
+2 …86
 3 Die Aufgebotsfrist beträgt:
 
 a.
@@ -1443,9 +1444,9 @@ für Einsätze zur Bewältigung von Katastrophen und Notlagen von längstens
 
 brieflich.
 
-83
 84
 85
+86
 
 20
 
@@ -1456,7 +1457,7 @@ Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 
 Zivildienstverordnung
 
-Art. 40b86
+Art. 40b87
 
 824.01
 
@@ -1489,7 +1490,7 @@ durchgeführt oder weitergeführt wird.
 7 Aufgebote per Telefon, Fax oder E-Mail bestätigt die Vollzugsstelle unverzüglich
 
 brieflich.
-Art. 4187
+Art. 4188
 
 Ausbleiben des Aufgebots
 (Art. 22 Abs. 2 ZDG)
@@ -1508,8 +1509,8 @@ einen Zivildienstausweis aus.
 
 sowie die Folgen von dessen Verlust.
 
-86
 87
+88
 
 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
@@ -1527,9 +1528,9 @@ Art. 43
 
 1 Die Vollzugsstelle prüft den Abbruch eines Einsatzes von Amtes wegen oder auf
 
-schriftlichen Antrag einer zivildienstleistenden Person oder eines Einsatzbetriebes.88
+schriftlichen Antrag einer zivildienstleistenden Person oder eines Einsatzbetriebes.89
 2 Sie kann den Abbruch eines laufenden Einsatzes verfügen, um die zivildienstleistende Person in einen Einsatz zur Bewältigung von Katastrophen und Notlagen,
-einen Spezialeinsatz oder einen Piketteinsatz umzuteilen.89
+einen Spezialeinsatz oder einen Piketteinsatz umzuteilen.90
 3 Bricht die Vollzugsstelle den Einsatz ab, so verfügt sie, ab welchem Datum der
 
 Abbruch wirksam wird. Sie kann einen rückwirkenden Abbruch auf den Zeitpunkt
@@ -1541,20 +1542,20 @@ Abbruch eines Probeeinsatzes.
 4bis Betrifft der Abbruch einen langen Einsatz oder einen Teil davon, so leistet die
 
 zivildienstpflichtige Person die fehlenden Tage innerhalb der zwei Kalenderjahre,
-innert derer der lange Einsatz geleistet werden muss.90
+innert derer der lange Einsatz geleistet werden muss.91
 5 Die zivildienstpflichtige Person, der Einsatzbetrieb und Dritte können aus dem
 
 Abbruch des Einsatzes keinen Schadenersatzanspruch ableiten.
 
 6. Abschnitt: Dienstverschiebung
-Art. 4491
+Art. 4492
 
 Einreichung eines Gesuchs
 (Art. 24 ZDG)
 
 1 Ein Gesuch um Dienstverschiebung ist einzureichen, wenn eine gesetzliche Ver-
 
-pflichtung oder ein Aufgebot nicht befolgt werden kann.92
+pflichtung oder ein Aufgebot nicht befolgt werden kann.93
 2 Die
 
 zivildienstpflichtige Person und der Einsatzbetrieb reichen Gesuche um
@@ -1564,11 +1565,11 @@ Dienstverschiebung schriftlich bei der Vollzugsstelle ein.
 
 Angabe des Zeitraums, in welchem der fragliche Einsatz geleistet werden soll.
 
-88
 89
 90
 91
 92
+93
 
 22
 
@@ -1581,7 +1582,7 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 
 Zivildienstverordnung
 
-Art. 4593
+Art. 4594
 
 824.01
 
@@ -1598,12 +1599,12 @@ Gründe
 1 Die Vollzugsstelle kann von Amtes wegen eine Dienstverschiebung anordnen,
 
 wenn insbesondere:
-a.94 der vorgesehene Einsatz sich als undurchführbar erweist oder das Aufgebot
+a.95 der vorgesehene Einsatz sich als undurchführbar erweist oder das Aufgebot
 nicht umgesetzt werden kann;
 b.
 
 die zivildienstpflichtige Person zu einem Einsatz zur Bewältigung von
-Katastrophen und Notlagen, zu einem Spezialeinsatz oder zu einem Piketteinsatz aufgeboten wird.95
+Katastrophen und Notlagen, zu einem Spezialeinsatz oder zu einem Piketteinsatz aufgeboten wird.96
 
 2 Sie kann das Gesuch eines Einsatzbetriebes um Dienstverschiebung gutheissen,
 
@@ -1629,16 +1630,22 @@ d.
 
 vorübergehend aus gesundheitlichen Gründen nicht in der Lage ist, den vorgesehenen Einsatz zu absolvieren; die Vollzugsstelle kann eine vertrauensärztliche Untersuchung anordnen;
 
-e.96 glaubwürdig darlegt, dass die Ablehnung des Gesuchs für sie, ihre engsten
+e.97 glaubwürdig darlegt, dass die Ablehnung des Gesuchs für sie, ihre engsten
 Angehörigen oder ihren Arbeitgeber eine ausserordentliche Härte bedeuten
 würde.
-4 …97
+4 …98
+5 Die Vollzugsstelle lehnt Gesuche insbesondere ab, wenn:
 
-93
+a.
+
 94
 95
 96
 97
+98
+
+den Anliegen der zivildienstpflichtigen Person durch die Gewährung von
+Urlaub weitgehend entsprochen werden kann; oder
 
 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
@@ -1654,15 +1661,8 @@ Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-5 Die Vollzugsstelle lehnt Gesuche insbesondere ab, wenn:
-
-a.
-
-den Anliegen der zivildienstpflichtigen Person durch die Gewährung von
-Urlaub weitgehend entsprochen werden kann; oder
-
-b.98 nicht gewährleistet ist, dass die zivildienstpflichtige Person vor ihrer Entlassung aus der Zivildienstpflicht die Gesamtdauer der ordentlichen Zivildienstleistungen absolviert.99
-Art. 46a100
+b.99 nicht gewährleistet ist, dass die zivildienstpflichtige Person vor ihrer Entlassung aus der Zivildienstpflicht die Gesamtdauer der ordentlichen Zivildienstleistungen absolviert.100
+Art. 46a101
 
 Geplante Auslandeinsätze
 (Art. 7, 11 Abs. 2bis und 24 ZDG)
@@ -1674,8 +1674,8 @@ wegen längstens bis sechs Jahre vor Erreichen der Altersgrenze zur Entlassung a
 der Zivildienstpflicht bewilligen.
 2 Sie überprüft die entsprechende Absicht der zivildienstpflichtigen Person perio-
 
-disch. Gibt die zivildienstpflichtige Person ihre Absicht auf, so widerruft die Vollzugsstelle die Dienstverschiebung und die betroffene Person erfüllt ihre Zivildienstleistungspflicht nach Artikel 39a.101
-Art. 47102
+disch. Gibt die zivildienstpflichtige Person ihre Absicht auf, so widerruft die Vollzugsstelle die Dienstverschiebung und die betroffene Person erfüllt ihre Zivildienstleistungspflicht nach Artikel 39a.102
+Art. 47103
 
 Folgen des Entscheids
 (Art. 24 ZDG)
@@ -1688,19 +1688,28 @@ Aufgebot auf. Die zivildienstpflichtige Person schickt es mit den Beilagen der V
 erlassen. Sie ist an die Fristen nach Artikel 22 ZDG nicht gebunden.
 3 Sie legt im gutheissenden Entscheid fest, wann die Diensttage des verschobenen
 
-Einsatzes nachgeholt werden müssen.103
+Einsatzes nachgeholt werden müssen.104
 4 Die
 
 zivildienstpflichtige Person, der Einsatzbetrieb und Dritte können aus der
 Gutheissung eines Gesuchs um Dienstverschiebung keinen Schadenersatzanspruch
 ableiten.
 
-98
+7. Abschnitt: Auslandurlaub
+Art. 48
+
+Gesuch
+(Art. 24 ZDG)
+
+1 Eine zivildienstpflichtige Person, die sich für mehr als zwölf Monate ununterbro-
+
+chen im Ausland aufhalten will oder die mit Wohnsitz in der Schweiz zur Besatzung
 99
 100
 101
 102
 103
+104
 
 24
 
@@ -1718,20 +1727,11 @@ Zivildienstverordnung
 
 824.01
 
-7. Abschnitt: Auslandurlaub
-Art. 48
-
-Gesuch
-(Art. 24 ZDG)
-
-1 Eine zivildienstpflichtige Person, die sich für mehr als zwölf Monate ununterbro-
-
-chen im Ausland aufhalten will oder die mit Wohnsitz in der Schweiz zur Besatzung
 eines Hochsee- oder Rheinschiffes gehört, braucht eine Bewilligung für einen Auslandurlaub.
 2 Sie
 
 reicht rechtzeitig vor der Abreise bei der Vollzugsstelle ein schriftliches
-Gesuch um Auslandurlaub ein. Die Vollzugsstelle kann weitere Unterlagen einfordern.104
+Gesuch um Auslandurlaub ein. Die Vollzugsstelle kann weitere Unterlagen einfordern.105
 
 3 Ein Zivildiensteinsatz im Ausland (Art. 7 ZDG) erfordert keinen Auslandurlaub im
 Sinne von Absatz 1.
@@ -1740,7 +1740,7 @@ Sinne von Absatz 1.
 Schweiz arbeitet oder eine Ausbildung absolviert, braucht keinen Auslandurlaub. Sie
 meldet der Vollzugsstelle den schweizerischen Arbeits- oder Ausbildungsort sowie
 dessen Wechsel und dessen Aufgabe. Beendet sie ihre Tätigkeit in der Schweiz, so
-stellt sie ein Gesuch um Auslandurlaub.105
+stellt sie ein Gesuch um Auslandurlaub.106
 5 Eine zivildienstpflichtige Person, die sich ohne Auslandurlaub ins Ausland bege-
 
 ben hat und länger als zwölf Monate dort bleiben will, reicht bei der Vollzugsstelle
@@ -1753,12 +1753,12 @@ Bewilligung
 
 1 Der Auslandurlaub wird erteilt, wenn die zivildienstpflichtige Person ihre Pflichten
 
-nach dem Bundesgesetz vom 12. Juni 1959106 über die Wehrpflichtersatzabgabe
-(WPEG) erfüllt hat.107
+nach dem Bundesgesetz vom 12. Juni 1959107 über die Wehrpflichtersatzabgabe
+(WPEG) erfüllt hat.108
 2 Einer zivildienstpflichtigen Person, die zu einem Einsatz aufgeboten ist, wird der
 
 Auslandurlaub in der Regel erst erteilt, wenn sie den Einsatz geleistet hat oder wenn
-die Vollzugsstelle ein Dienstverschiebungsgesuch gutgeheissen hat.108
+die Vollzugsstelle ein Dienstverschiebungsgesuch gutgeheissen hat.109
 3 Die Vollzugsstelle kann den Auslandurlaub befristen und der zivildienstpflichtigen
 
 Person mit der Erteilung des Auslandurlaubs das Aufgebot für den nächsten Einsatz
@@ -1767,11 +1767,19 @@ eröffnen.
 
 verfahren wegen eines Verstosses gegen die Artikel 72–76 ZDG läuft oder die eine
 gestützt auf diese Artikel ausgesprochene Strafe noch nicht verbüsst hat.
-104
+5 Einer Person, die zur Besatzung eines Hochsee- oder Rheinschiffes gehört, wird
+
+der Auslandurlaub erst erteilt, wenn sie Zivildienstleistungen erbracht hat, deren
+Dauer 1,5 mal so lange ist wie die Rekrutenschule, die sie hätte absolvieren müssen.
+Die teilweise Absolvierung der Rekrutenschule wird berücksichtigt.
+6 Die Vollzugsstelle informiert die betroffene Person über ihre Pflichten im Zusam-
+
+menhang mit einem Auslandurlaub und teilt die Erteilung des Auslandurlaubs soweit
 105
 106
 107
 108
+109
 
 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
@@ -1786,26 +1794,18 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-5 Einer Person, die zur Besatzung eines Hochsee- oder Rheinschiffes gehört, wird
-
-der Auslandurlaub erst erteilt, wenn sie Zivildienstleistungen erbracht hat, deren
-Dauer 1,5 mal so lange ist wie die Rekrutenschule, die sie hätte absolvieren müssen.
-Die teilweise Absolvierung der Rekrutenschule wird berücksichtigt.
-6 Die Vollzugsstelle informiert die betroffene Person über ihre Pflichten im Zusam-
-
-menhang mit einem Auslandurlaub und teilt die Erteilung des Auslandurlaubs soweit
 erforderlich der Behörde für die Wehrpflichtersatzabgabe des Wohnsitzkantons
-mit.109
+mit.110
 Art. 50
 
 Meldepflichten
-(Art. 32 ZDG)110
+(Art. 32 ZDG)111
 
 1 Die zivildienstpflichtige Person meldet der Vollzugsstelle, wenn sie den erteilten
 
 Auslandurlaub nicht oder erst zu einem späteren Zeitpunkt antritt. Die Vollzugsstelle
 hebt den Auslandurlaub auf, wenn er nicht innert zwei Monaten ab dem bewilligten
-Urlaubsbeginn angetreten wird.111
+Urlaubsbeginn angetreten wird.112
 2 Die zivildienstpflichtige Person im Auslandurlaub meldet der Vollzugsstelle ihren
 
 Wohnsitz im Ausland oder, wenn sie keinen Wohnsitz im Ausland hat, eine Zustelladresse in der Schweiz, sowie sämtliche Wohnsitzwechsel.
@@ -1815,11 +1815,11 @@ Rückkehr in die Schweiz
 (Art. 24 ZDG)
 
 1 Die zivildienstpflichtige Person meldet ihre Wohnsitznahme in der Schweiz innert
-14 Tagen der Vollzugsstelle.112
+14 Tagen der Vollzugsstelle.113
 2 Die Vollzugsstelle hebt den Auslandurlaub auf. Sie meldet dies soweit erforderlich
 
 der Behörde für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der
-zivildienstpflichtigen Person.113
+zivildienstpflichtigen Person.114
 3 Die zivildienstpflichtige Person leistet nach ihrer Rückkehr die Gesamtzahl der
 
 noch nicht geleisteten ordentlichen Zivildiensttage. Bei einem Auslandaufenthalt
@@ -1830,12 +1830,14 @@ Zivildiensttage pro zusätzliches Jahr um einen Zehntel.
 vorübergehend in der Schweiz auf, so ist sie nicht meldepflichtig und der Auslandurlaub wird nicht aufgehoben, wenn der Aufenthalt in der Schweiz nicht länger als
 drei Monate dauert. In begründeten Fällen kann die Vollzugsstelle diese Frist auf
 Gesuch hin bis auf sechs Monate verlängern. Sie teilt die Verlängerung der Behörde
+für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person mit.115
 
-109
 110
 111
 112
 113
+114
+115
 
 26
 
@@ -1848,12 +1850,11 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Zivildienstverordnung
 
 824.01
-
-für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person mit.114
 
 8. Abschnitt:
 Ordentliche Zivildienstleistungen von Personen, die im Ausland
@@ -1881,12 +1882,9 @@ Anrechenbare Diensttage
 
 1 An die Erfüllung der ordentlichen Zivildienstleistungen werden angerechnet:
 
-114
-115
-
 a.
 
-…115
+…116
 
 b.
 
@@ -1919,16 +1917,6 @@ h.
 
 Arbeitstage, an denen die zivildienstleistende Person Überstunden ausgleicht;
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
-(AS 2009 1101).
-
-27
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
 i.
 
 Arbeits- und Einführungstage, an denen die zivildienstpflichtige Person aus
@@ -1936,7 +1924,19 @@ anderen Gründen als Krankheit oder Unfall ohne ihr Verschulden ihren Einsatz ni
 
 j.
 
-Ferientage im Sinne von Artikel 72.116
+Ferientage im Sinne von Artikel 72.117
+
+116
+
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1101).
+117 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+27
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
 
 2 Die Vollzugsstelle rechnet diese Leistungen nur an, wenn sie im Rahmen eines
 
@@ -1945,7 +1945,7 @@ ist.
 3 Bei Einsätzen mit einer Gesamt- oder Restdauer von weniger als 26 Tagen rechnet
 
 die Vollzugsstelle höchstens die Anzahl arbeitsfreier Tage nach Anhang 2 Ziffer 1
-an, unabhängig davon, ob in den Einsatz arbeitsfreie Feiertage fielen.117
+an, unabhängig davon, ob in den Einsatz arbeitsfreie Feiertage fielen.118
 4 Die Anrechnung von Diensttagen erfolgt in ganzen Tagen.
 5 Wenn die zivildienstleistende Person in Befolgung eines Aufgebots der Vollzugs-
 
@@ -1961,7 +1961,7 @@ Anrechenbare Abwesenheitstage infolge von Krankheit oder Unfall
 
 oder unfallbedingte Abwesenheitstage an die Erfüllung der ordentlichen Zivildienstleistungen an.
 2 Für kürzere Einsätze und Teile von 30 Tagen rechnet die Vollzugsstelle höchstens
-die Anzahl von Abwesenheitstagen nach Anhang 2 Ziffer 2 an.118
+die Anzahl von Abwesenheitstagen nach Anhang 2 Ziffer 2 an.119
 3 Tage, an denen eine zivildienstleistende Person nur teilweise arbeitsfähig ist, gelten
 
 nicht als Abwesenheitstage.
@@ -1980,35 +1980,34 @@ geplanten Dauer ihres Einsatzes entspricht.
 
 Anzahl bezogener Abwesenheits- und Ferientage an die Erfüllung der Zivildienstleistungen an, auf deren Bezug angesichts der tatsächlichen Dauer des Einsatzes
 Anspruch bestand.
-
-116
-117
-118
-
-28
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-Zivildienstverordnung
-
 Art. 56
-
-824.01
 
 Nicht anrechenbare Diensttage
 (Art. 24 ZDG)
 
 1 Nicht an die Erfüllung der ordentlichen Zivildienstleistungen angerechnet werden:
 
+118
+119
+120
+
+28
+
 a.
 
-…119
+…120
 
 b.
 
 Vorstellungsgespräche bei möglichen Einsatzbetrieben;
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+Zivildienstverordnung
+
+824.01
 
 c.
 
@@ -2021,7 +2020,7 @@ Urlaub hat;
 
 e.
 
-…120
+…121
 
 f.
 
@@ -2055,29 +2054,14 @@ Arztbesuche, zu denen die Vollzugsstelle ausserhalb eines Zivildiensteinsatzes a
 oder Unfall vorübergehend arbeitsunfähig, so rechnet die Vollzugsstelle die Tage
 der Arbeitsunfähigkeit im Rahmen der Abwesenheitstage nach Artikel 54 an die
 Erfüllung der Zivildienstleistungen an.
-Art. 56a121
+Art. 56a122
 
 Betriebsferien
 (Art. 24 ZDG)
 
 Arbeitstage, die in die Betriebsferien des Einsatzbetriebes fallen, werden nicht an die
 Erfüllung der ordentlichen Zivildienstleistungen angerechnet, es sei denn, die zivildienstleistende Person beziehe ihre Ferientage.
-
-119
-120
-121
-
-Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519).
-Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss
-Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-
-29
-
-824.01
 Art. 57
-
-Arbeitsleistung im öffentlichen Interesse
 
 Mitteilung der angerechneten Tage
 (Art. 24 ZDG)
@@ -2086,29 +2070,42 @@ Die Vollzugsstelle teilt der zivildienstleistenden Person und dem Einsatzbetrieb
 welche Tage sie nicht angerechnet hat. Die zivildienstleistende Person kann innert
 30 Tagen eine beschwerdefähige Verfügung verlangen.
 
+121
+122
+
+Aufgehoben durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519).
+Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss
+Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+
+29
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 10. Abschnitt: Dienstbüchlein
 Art. 58
 
-(Art. 24 und 79 Abs. 1 ZDG)122
+(Art. 24 und 79 Abs. 1 ZDG)123
 
 1 Die Vollzugsstelle legt fest, welche Daten im Dienstbüchlein einzutragen sind.
 2 Stimmen die Einträge im Dienstbüchlein mit den Daten des Informationssystems
 
-des Zivildienstes (ZIVI+) nicht überein, so gelten grundsätzlich die Daten des Informationssystems.123
+des Zivildienstes (ZIVI+) nicht überein, so gelten grundsätzlich die Daten des Informationssystems.124
 3 Verliert die zivildienstpflichtige Person ihr Dienstbüchlein, so bestellt die Voll-
 
 zugsstelle beim Führungsstab der Armee ein Duplikat. Die zivildienstpflichtige
-Person trägt die Kosten.124
+Person trägt die Kosten.125
 4 Die Kosten betragen höchstens 300 Franken. Die zuständigen Stellen können auf
 
-die Rechnungsstellung verzichten.125
+die Rechnungsstellung verzichten.126
 
 7. Kapitel: Stellung der zivildienstpflichtigen Person
 1. Abschnitt: Allgemeine Rechte und Pflichten
 Art. 59
 
 Beratung und Unterstützung
-(Art. 26 Abs. 2 ZDG und 13 ZUG)126
+(Art. 26 Abs. 2 ZDG und 13 ZUG)127
 
 1 Die Vollzugsstelle berät und unterstützt auf Verlangen hilfesuchende zivildienst-
 
@@ -2116,14 +2113,20 @@ pflichtige Personen bei ihren Kontakten mit spezialisierten öffentlichen und pr
 Stellen.
 2 Sie berät auf Verlangen die zivildienstpflichtigen Personen in Rechtsfragen, die
 sich im Zusammenhang mit dem Vollzug des Zivildienstes stellen.
-3 Nach Bedarf besucht sie die zivildienstleistenden Personen im Einsatz.127
+3 Nach Bedarf besucht sie die zivildienstleistenden Personen im Einsatz.128
+4 Für die soziale Beratung und Unterstützung einer zivildienstleistenden Person, die
 
-122
+ihren Einsatz ausserhalb ihres Wohnsitzkantons erbringt, sind dann die Sozialhilfebehörden des Aufenthaltskantons zuständig, wenn die zivildienstleistende Person für
+einen Besuch bei der Sozialhilfebehörde voraussichtlich mehr als einen Arbeitstag
+vom Einsatzbetrieb abwesend wäre.129
+
 123
 124
 125
 126
 127
+128
+129
 
 30
 
@@ -2136,20 +2139,17 @@ Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1101).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
 
 Zivildienstverordnung
 
 824.01
 
-4 Für die soziale Beratung und Unterstützung einer zivildienstleistenden Person, die
-
-ihren Einsatz ausserhalb ihres Wohnsitzkantons erbringt, sind dann die Sozialhilfebehörden des Aufenthaltskantons zuständig, wenn die zivildienstleistende Person für
-einen Besuch bei der Sozialhilfebehörde voraussichtlich mehr als einen Arbeitstag
-vom Einsatzbetrieb abwesend wäre.128
-Art. 59a129
-Art. 60130
-Art. 60a131
-Art. 61132
+Art. 59a130
+Art. 60131
+Art. 60a132
+Art. 61133
 
 Politische und religiöse Propaganda
 (Art. 27 ZDG)
@@ -2174,28 +2174,6 @@ mässig auf alle Mitglieder der Gruppe verteilt werden.
 
 Gruppe die Belastung, die sich aus der Erfüllung der zusätzlichen Aufgaben ergibt.
 
-128
-129
-130
-131
-132
-
-Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch
-Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
-(AS 2009 1101).
-Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Aufgehoben durch
-Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-31
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
 2. Abschnitt: Rechte gegenüber dem Einsatzbetrieb
 Art. 63
 
@@ -2205,6 +2183,23 @@ Berücksichtigung religiöser Pflichten
 Bei der Festlegung der Arbeits- und Ruhezeiten berücksichtigt der Einsatzbetrieb die
 religiösen Pflichten der zivildienstleistenden Person im gleichen Mass, wie er sie
 gegenüber seinen Arbeitnehmerinnen und Arbeitnehmern berücksichtigt.
+
+130
+
+Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch
+Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+131 Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1101).
+132 Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Aufgehoben durch
+Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083).
+133 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+31
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 Art. 64
 
 Ausgleich von Überstunden
@@ -2219,7 +2214,7 @@ und Arbeitnehmern keinen oder einen geringeren Ausgleich der Überstunden.
 ausgeglichen sind.
 3 Ein Einsatz darf nicht verlängert werden, damit Überstunden ausgeglichen werden
 
-können.133
+können.134
 Art. 65
 
 Leistungen zugunsten der zivildienstleistenden Person
@@ -2228,7 +2223,7 @@ im allgemeinen
 
 1 Das Eidgenössische Volkswirtschaftsdepartment legt die Höhe der nach Artikel 29
 
-ZDG geschuldeten Geldleistungen fest.134
+ZDG geschuldeten Geldleistungen fest.135
 2 Beansprucht die zivildienstleistende Person durch den Einsatzbetrieb angebotene
 
 Naturalleistungen nicht, so hat sie keinen Anspruch auf entsprechende Geldleistungen, es sei denn, die Annahme der Naturalleistungen könne ihr nicht zugemutet
@@ -2255,35 +2250,38 @@ Lösung darstellt.
 2 Er bezahlt der zivildienstleistenden Person in diesen Fällen die finanzielle Ent-
 
 schädigung nach Artikel 29 Absatz 2 ZDG.
-
-133
-134
-
-32
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-Zivildienstverordnung
-
 Art. 67
 
-824.01
-
 Wegkostenentschädigung
-(Art. 29 Abs. 1 Bst. e ZDG)135
+(Art. 29 Abs. 1 Bst. e ZDG)136
 
 1 Die zivildienstleistende Person hat gegenüber dem Einsatzbetrieb Anspruch auf die
 
 Entschädigung der nachgewiesenen effektiven Kosten, die durch die Benützung der
 öffentlichen Verkehrsmittel entstehen.
+
+134
+135
+136
+
+32
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4877).
+
+Zivildienstverordnung
+
+824.01
+
 1bis Benützt die zivildienstleistende Person ein privates Abonnement, so übernimmt
 der Einsatzbetrieb diejenigen Kosten, die er andernfalls im Rahmen von Absatz 1
-tragen müsste.136
+tragen müsste.137
 2 Will
 
 die zivildienstleistende Person anstelle der zumutbaren öffentlichen Verkehrsmittel ein Privatfahrzeug benützen, so hat sie keinen Anspruch auf eine Wegkostenentschädigung. Die Benützung der öffentlichen Verkehrsmittel ist zumutbar,
-wenn der tägliche Arbeitsweg (Hin- und Rückweg) drei Stunden nicht übersteigt.137
+wenn der tägliche Arbeitsweg (Hin- und Rückweg) drei Stunden nicht übersteigt.138
 
 3 Ist die Benützung eines privaten Motorfahrzeugs für den ganzen Arbeitsweg oder
 
@@ -2304,23 +2302,24 @@ Der Einsatzbetrieb übernimmt bei Einsätzen im Ausland diejenigen Kosten, die b
 der Aufgabenerfüllung notwendigerweise anfallen und die er seinen eigenen Arbeitnehmerinnen und Arbeitnehmern im Ausland üblicherweise auch erstattet. Die Vollzugsstelle regelt die Einzelheiten.
 Art. 69
 
-Ausschluss weiterer Leistungen138
+Ausschluss weiterer Leistungen139
 (Art. 29 ZDG)
 
 1 Absprachen
 
 zwischen dem Einsatzbetrieb und der zivildienstleistenden Person,
 welche eine Ausdehnung oder eine Reduktion der Leistungen nach Artikel 29 ZDG
-beinhalten, sind nichtig.139
+beinhalten, sind nichtig.140
 
-135
-136
+2 Der Einsatzbetrieb darf über Artikel 29 ZDG hinaus weder der zivildienstleistenden Person noch ihr nahe stehenden Personen geldwerte Leistungen erbringen, es sei
+denn, es handle sich um Geldleistungen anstelle von nicht beanspruchten Naturalleistungen (Art. 65 Abs. 2).141
+
 137
 138
 139
+140
+141
 
-Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4877).
 Eingefügt durch Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
 (AS 1998 2519).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
@@ -2328,6 +2327,8 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3461).
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3461).
+Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
+(AS 1998 2519).
 
 33
 
@@ -2335,17 +2336,15 @@ Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 
 Arbeitsleistung im öffentlichen Interesse
 
-2 Der Einsatzbetrieb darf über Artikel 29 ZDG hinaus weder der zivildienstleistenden Person noch ihr nahe stehenden Personen geldwerte Leistungen erbringen, es sei
-denn, es handle sich um Geldleistungen anstelle von nicht beanspruchten Naturalleistungen (Art. 65 Abs. 2).140
 3 Die zivildienstleistende Person erstattet Leistungen, welche unter Missachtung von
 
-Absatz 2 erbracht wurden, nach Massgabe von Artikel 64 des Obligationenrechts141
+Absatz 2 erbracht wurden, nach Massgabe von Artikel 64 des Obligationenrechts142
 an den Einsatzbetrieb zurück.
 4 Geldleistungen, welche die zivildienstleistende Person als Spende oder dergleichen
 
 während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind vollumfänglich zurückzuerstatten. Zahlungsversprechen für Spenden oder dergleichen,
 welche die zivildienstleistende Person im Rahmen der Planung ihrer Einsätze oder
-während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind nichtig.142
+während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind nichtig.143
 Art. 70
 
 Urlaub
@@ -2358,15 +2357,15 @@ betrieb gewährt oder durch die Vollzugsstelle im Aufgebot bewilligt.
 2 Die zivildienstleistende Person stellt das Urlaubsgesuch schriftlich und legt allfäl-
 
 lige Beweismittel bei.
-3 …143
+3 …144
 4 Sie
 
 darf einen bewilligten Urlaub nicht antreten oder weiterführen, wenn der
-Urlaubsgrund wegfällt.144
+Urlaubsgrund wegfällt.145
 
 5 Der Einsatzbetrieb legt der Diensttagemeldung an die Vollzugsstelle das bewilligte
 
-Urlaubsgesuch bei.145
+Urlaubsgesuch bei.146
 Art. 71
 
 b. Richtlinien zum Entscheid
@@ -2375,16 +2374,6 @@ b. Richtlinien zum Entscheid
 1 Der Einsatzbetrieb gewährt der zivildienstleistenden Person in folgenden Fällen
 
 Urlaub von längstens drei Tagen Dauer:
-
-140
-141
-142
-143
-144
-145
-
-34
-
 a.
 
 bei Tod oder schwerer Erkrankung eines nahen Angehörigen;
@@ -2393,8 +2382,21 @@ b.
 
 wenn sie heiratet;
 
-Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
-(AS 1998 2519).
+c.
+
+bei der Geburt eines eigenen Kindes;
+
+d.147 für das Ablegen von Prüfungen der beruflichen Ausbildung, die nicht verschoben werden können.
+2 Er gewährt ferner Urlaub von längstens einem Tag Dauer für:
+142
+143
+144
+145
+146
+147
+
+34
+
 SR 220
 Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3461).
@@ -2404,21 +2406,15 @@ Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
 (AS 1998 2519).
 Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998
 (AS 1998 2519).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Zivildienstverordnung
 
-c.
-
 824.01
-
-bei der Geburt eines eigenen Kindes;
-
-d.146 für das Ablegen von Prüfungen der beruflichen Ausbildung, die nicht verschoben werden können.
-2 Er gewährt ferner Urlaub von längstens einem Tag Dauer für:
 
 a.
 
-…147
+…148
 
 b.
 
@@ -2437,12 +2433,12 @@ a.
 für dringliche Verrichtungen, welche die zivildienstleistende Person nicht in
 die Freizeit verlegen und nicht während der Gleitzeit erledigen kann;
 
-b.148 zu anderen wichtigen Zwecken, wenn die Ablehnung des Gesuchs für die
+b.149 zu anderen wichtigen Zwecken, wenn die Ablehnung des Gesuchs für die
 zivildienstleistende Person oder ihren Arbeitgeber unzumutbar wäre.
 4 Will
 
 der Einsatzbetrieb einen längeren Urlaub bewilligen, so beantragt er die
-entsprechende Befugnis bei der Vollzugsstelle.149
+entsprechende Befugnis bei der Vollzugsstelle.150
 
 5 Für die berufliche Aus- oder Weiterbildung kann der Einsatzbetrieb der zivil-
 
@@ -2457,28 +2453,32 @@ Ferientage
 1 In einem einzelnen ununterbrochenen Einsatz von mindestens 180 Tagen hat die
 
 zivildienstleistende Person für die ersten sechs Monate einen Anspruch auf acht
-Ferientage, für jeden zusätzlichen Monat auf weitere zwei Ferientage.150
-2 …151
+Ferientage, für jeden zusätzlichen Monat auf weitere zwei Ferientage.151
+2 …152
 3 Nicht bezogene Ferientage verfallen entschädigungslos.
 4 Findet ein ununterbrochener Einsatz in mehreren Einsatzbetrieben statt, so bezieht
 
 die zivildienstleistende Person die Ferientage anteilsmässig beim jeweiligen
-Einsatzbetrieb.152
-146
-147
+Einsatzbetrieb.153
+5 Will eine zivildienstpflichtige Person einen Einsatz von weniger als 180 Tagen
+
+Dauer so verlängern, dass sie Anspruch auf den Bezug von Ferientagen erhält, und
+will sie zugleich den Einsatzbetrieb wechseln, so heisst die Vollzugsstelle die Verlängerung nur gut, wenn die Einsatzbetriebe sich über den Bezug der Ferientage
+einigen.154
 148
 149
 150
 151
+152
 
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 4877).
-152 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+153 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+154 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 35
 
@@ -2486,11 +2486,6 @@ Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 
 Arbeitsleistung im öffentlichen Interesse
 
-5 Will eine zivildienstpflichtige Person einen Einsatz von weniger als 180 Tagen
-
-Dauer so verlängern, dass sie Anspruch auf den Bezug von Ferientagen erhält, und
-will sie zugleich den Einsatzbetrieb wechseln, so heisst die Vollzugsstelle die Verlängerung nur gut, wenn die Einsatzbetriebe sich über den Bezug der Ferientage
-einigen.153
 Art. 73
 
 Betriebsferien
@@ -2513,11 +2508,11 @@ Arbeitszeugnis
 
 1 Der Einsatzbetrieb stellt ein Arbeitszeugnis aus, wenn der Einsatz 26 Tage oder
 
-länger gedauert hat.154
+länger gedauert hat.155
 2 Er stellt der Vollzugsstelle eine Kopie des Arbeitszeugnisses zu.
 
 3. Abschnitt: Pflichten gegenüber Behörden und Einsatzbetrieb
-Art. 75155
+Art. 75156
 
 Meldepflicht
 a. Kontrolldaten
@@ -2540,29 +2535,9 @@ den Beruf und dessen Änderung;
 
 d.
 
-…156.
+…157.
 
-2 …157
-
-153
-154
-155
-156
-
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 4877).
-157 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 4877).
-
-36
-
-Zivildienstverordnung
-
-824.01
-
+2 …158
 3 Zivildienstpflichtige
 
 Personen, die während mehr als sechs Monaten an den
@@ -2574,7 +2549,24 @@ Zustelladresse in der Schweiz.
 sitz und den Aufenthaltsort einer zivildienstpflichtigen Person ausfindig zu machen.
 5 Sie leitet die Änderung der Personalien dem Führungsstab der Armee weiter.
 
+155
+156
+157
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 4877).
+158 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 4877).
+
+36
+
+Zivildienstverordnung
+
 Art. 76
+
+824.01
 
 b. Arbeitsunfähigkeit
 (Art. 32 ZDG)
@@ -2591,10 +2583,10 @@ sich die zivildienstleistende Person ein Arztzeugnis, welches sie innert drei Ta
 dem Einsatzbetrieb vorlegt. In der Arztwahl ist sie frei.
 4 Der Einsatzbetrieb meldet der Vollzugsstelle sofort, wenn die voraussichtliche
 
-Dauer der Arbeitsunfähigkeit fünf Tage überschreitet.158
+Dauer der Arbeitsunfähigkeit fünf Tage überschreitet.159
 5 Er legt das Arztzeugnis der nächsten Diensttagemeldung an die Vollzugsstelle bei.
 
-Art. 76a159
+Art. 76a160
 
 c. Beeinträchtigung des Gesundheitszustandes
 (Art. 32 ZDG)
@@ -2602,7 +2594,7 @@ c. Beeinträchtigung des Gesundheitszustandes
 Die zivildienstleistende Person meldet der Vollzugsstelle zu Beginn jedes Einsatzes
 Beeinträchtigungen ihres Gesundheitszustandes sowie ihrer Arbeitsfähigkeit. Sie
 legt der Meldung ein Arztzeugnis bei.
-Art. 77160
+Art. 77161
 
 Auskunftspflicht
 (Art. 32 ZDG)
@@ -2615,21 +2607,7 @@ Einfluss auf die Ausgestaltung des Einsatzes haben könnten.
 
 stelle sowie bei Massnahmen der Wirkungs-, Qualitäts- und Erfolgskontrolle mit.
 
-158
-159
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I
-der V vom 5. Dez. 2003 (AS 2003 5215).
-160 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-37
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
-4. Abschnitt:161 Einführung und Ausbildung
+4. Abschnitt:162 Einführung und Ausbildung
 Art. 77a
 
 Einführungskurse der Vollzugsstelle
@@ -2639,10 +2617,26 @@ Einführungskurse der Vollzugsstelle
 
 Rechte und Pflichten der zivildienstpflichtigen Personen und über den Vollzug des
 Zivildienstes.
+
+159
+160
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I
+der V vom 5. Dez. 2003 (AS 2003 5215).
+161 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+162 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+37
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 2 Sie kann weitere Inhalte vermitteln, die einen engen Bezug zum Zivildienst haben
 
 und nach denen im Vollzug des Zivildienstes ein Bedarf besteht.
-3 …162
+3 …163
 
 Art. 78
 
@@ -2671,7 +2665,7 @@ Gesuch ohne besonderen Grund erst nach Beginn der Einführung bei der Vollzugsst
 4 Die Vollzugsstelle kann mit der Kostengutsprache Auflagen und Bedingungen
 
 verfügen.
-Art. 80163
+Art. 80164
 
 Ausbildungskurse der Vollzugsstelle
 (Art. 36 Abs. 4 und 37 Abs. 1 ZDG)
@@ -2680,18 +2674,7 @@ Ausbildungskurse der Vollzugsstelle
 
 Themen:
 
-161
-162
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
-(AS 2009 1101).
-163 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-
-38
-
-Zivildienstverordnung
+163
 
 a.
 
@@ -2709,8 +2692,6 @@ d.
 
 Gesundheits- und Krankenpflege;
 
-824.01
-
 e.
 
 Umwelt- und Naturschutz;
@@ -2722,6 +2703,17 @@ gewaltfreier Umgang mit Konflikten;
 g.
 
 Handhabung von Motorsägen bei Einsätzen in der Land- und der Waldwirtschaft.
+
+Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009
+(AS 2009 1101).
+164 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+
+38
+
+Zivildienstverordnung
+
+824.01
 
 2 Sie kann weitere Ausbildungskurse organisieren:
 
@@ -2751,7 +2743,7 @@ Einführungspflicht nach Artikel 78.
 5 Der Bund bezahlt Kurskosten bis zu 3000 Franken pro Kursteilnehmerin oder
 
 Kursteilnehmer und Kurs.
-Art. 81164
+Art. 81165
 
 Ausbildungskurs für Pflegeaufgaben
 (Art. 36 Abs. 3 ZDG)
@@ -2769,9 +2761,6 @@ Einsatzes besucht werden, sofern der Einsatzbetrieb damit einverstanden ist.
 4 Eine zivildienstpflichtige Person muss keinen Ausbildungskurs für Pflegeaufgaben
 
 besuchen, wenn sie:
-
-164
-
 a.
 
 einen Pflegeberuf erlernt hat oder ausübt;
@@ -2780,15 +2769,7 @@ b.
 
 die Rekrutenschule als Sanitätssoldatin oder Sanitätssoldat bestanden hat.
 
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-
-39
-
-824.01
-Art. 81a165
-
-Arbeitsleistung im öffentlichen Interesse
+Art. 81a166
 
 Dauer der Ausbildungskurse und der anschliessenden Einsätze
 (Art. 36 Abs. 3 und 4 ZDG)
@@ -2801,6 +2782,19 @@ Kursdauer genehmigen.
 
 zivildienstpflichtige Person in der Folge Einsätze im entsprechenden Einsatzbereich,
 die insgesamt mindestens zehnmal länger dauern als der Kurs.
+165
+
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+166 Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+
+39
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 3 Dauert der Ausbildungskurs mindestens 5 Tage, so leistet die zivildienstpflichtige
 
 Person in der Folge Einsätze im entsprechenden Einsatzbereich von insgesamt
@@ -2832,33 +2826,34 @@ Reisen ohne Kostenfolge für die zivildienstpflichtige Person
 
 1 Anlässlich des Einrückens und der Entlassung reist die zivildienstpflichtige Person
 
-kostenlos mit den öffentlichen Verkehrsmitteln von ihrem Wohnsitz oder Aufenthaltsort an den Einsatzort und zurück.166
-2 …167
+kostenlos mit den öffentlichen Verkehrsmitteln von ihrem Wohnsitz oder Aufenthaltsort an den Einsatzort und zurück.167
+2 …168
+3 Die zivildienstleistende Person, die während ihres Einsatzes nicht ihre Privatunter-
 
-165
+kunft benützt, hat zudem Anspruch auf eine wöchentliche kostenlose Reise mit den
+öffentlichen Verkehrsmitteln vom Einsatzort an ihren Wohnsitz oder Aufenthaltsort
+und zurück.169
+4 Die Vollzugsstelle legt die Anzahl der Reisen nach Absatz 3 im Verhältnis zur
+Einsatzdauer fest.170
+5 Die zivildienstleistende Person erhält auf Gesuch hin die erforderlichen Fahrausweise.171
 
-Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-166 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-167 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+167
+168
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 4877).
+169 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+170 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
 
 40
 
 Zivildienstverordnung
 
+Art. 84172
+
 824.01
-
-3 Die zivildienstleistende Person, die während ihres Einsatzes nicht ihre Privatunter-
-
-kunft benützt, hat zudem Anspruch auf eine wöchentliche kostenlose Reise mit den
-öffentlichen Verkehrsmitteln vom Einsatzort an ihren Wohnsitz oder Aufenthaltsort
-und zurück.168
-4 Die Vollzugsstelle legt die Anzahl der Reisen nach Absatz 3 im Verhältnis zur
-Einsatzdauer fest.169
-5 Die zivildienstleistende Person erhält auf Gesuch hin die erforderlichen Fahrausweise.170
-
-Art. 84171
 
 Meldung und Abrechnung
 (Art. 39 ZDG)
@@ -2869,7 +2864,7 @@ che Reisen nach Artikel 83 sie unternommen haben.
 2 Der Bund erstattet den Unternehmungen des öffentlichen Verkehrs die Kosten
 
 dieser Reisen. Es gilt ein ermässigter Fahrpreis.
-Art. 85172
+Art. 85173
 
 Reisen zum ermässigten Fahrpreis
 (Art. 39 ZDG)
@@ -2887,24 +2882,41 @@ des Einrückens und der Entlassung selbst.
 2 Die Vollzugsstelle zahlt der zivildienstpflichtigen Person gegen Vorlage der Quit-
 
 tungen die Kosten der Gepäcktransporte mit den Unternehmungen des öffentlichen
-Verkehrs, sofern die Transporte notwendig waren. Sie übernimmt keine Umzugskosten.173
+Verkehrs, sofern die Transporte notwendig waren. Sie übernimmt keine Umzugskosten.174
 
-168
-169
-170
+6. Abschnitt:175 Ausrüstung zur Kennzeichnung
+Art. 86a176
+
+Kennzeichnung der zivildienstleistenden Personen
+(Art. 40a ZDG)
+
+1 Die Vollzugsstelle legt fest, welche Ausrüstungsgegenstände der zivildienstleis-
+
+tenden Person zu ihrer Kennzeichnung unentgeltlich als Eigentum abgegeben werden können.
+2 Der Umfang der unentgeltlich abgegebenen Ausrüstungsgegenstände ist abhängig
+
+von der Anzahl noch zu leistender Zivildiensttage.
+3 Zusätzliche Ausrüstungsgegenstände können zivildienstpflichtigen Personen gegen
+
+Gebühr abgegeben werden.
+
 171
 172
 173
+174
+175
+176
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4877).
 Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
 
 41
 
@@ -2912,22 +2924,6 @@ Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-6. Abschnitt:174 Ausrüstung zur Kennzeichnung
-Art. 86a175
-
-Kennzeichnung der zivildienstleistenden Personen
-(Art. 40a ZDG)
-
-1 Die Vollzugsstelle legt fest, welche Ausrüstungsgegenstände der zivildienstleisten-
-
-den Person zu ihrer Kennzeichnung unentgeltlich als Eigentum abgegeben werden
-können.
-2 Der Umfang der unentgeltlich abgegebenen Ausrüstungsgegenstände ist abhängig
-
-von der Anzahl noch zu leistender Zivildiensttage.
-3 Zusätzliche Ausrüstungsgegenstände können zivildienstpflichtigen Personen gegen
-
-Gebühr abgegeben werden.
 4 Die Vollzugsstelle erlässt Weisungen zur Verwendung und Behandlung der Aus-
 
 rüstungsgegenstände.
@@ -2945,7 +2941,7 @@ Verfügung stellt.
 Vollzugsstelle sorgt dafür, dass Gruppeneinsätze als Zivildiensteinsätze
 gekennzeichnet werden können.
 
-8. Kapitel:176 Verfahren der Anerkennung als Einsatzbetrieb
+8. Kapitel:177 Verfahren der Anerkennung als Einsatzbetrieb
 Art. 87
 
 Gesuch
@@ -2955,8 +2951,6 @@ Gesuch
 
 nach den Artikeln 2 bis 6 ZDG erfüllt.
 2 Sie legt dem Gesuch zudem folgende Unterlagen bei:
-
-174
 
 a.
 
@@ -2969,18 +2963,6 @@ die Statuten und Rechtsgrundlagen;
 c.
 
 ein Organigramm der gesamten Institution und einen Stellenplan des betroffenen Teilbereichs;
-
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-175 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-176 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-42
-
-Zivildienstverordnung
-
-824.01
 
 d.
 
@@ -3005,7 +2987,17 @@ mit anderen Mitteln der Schadenbehebung sowie eine Aufwandschätzung.
 
 a.
 
+177
+
+42
+
 welche Einführung zivildienstleistende Personen brauchen und wie sie diesen Einführungsbedarf abdecken kann;
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+Zivildienstverordnung
+
+824.01
 
 b.
 
@@ -3014,7 +3006,7 @@ welche Einsätze besondere Anforderungen an den Leumund der zivildienstpflichtig
 c.
 
 welche besonderen Anforderungen, die der Einsatz gemäss Pflichtenheft an
-die zivildienstleistende Person stellt, durch die Vollzugsstelle überprüft werden sollen.177
+die zivildienstleistende Person stellt, durch die Vollzugsstelle überprüft werden sollen.178
 
 6 Sie erklärt ihren Willen, als Einsatzbetrieb die Pflichten und Rechte nach dem
 
@@ -3030,7 +3022,7 @@ Elektronisch eingereichtes Gesuch
 
 betrieb auf elektronischem Weg einreichen. Sie bestätigt die Einreichung mit einer
 im Original nachgereichten, von Hand unterzeichneten Erklärung nach Artikel 87
-Absatz 6.178
+Absatz 6.179
 2 Anträge
 
 auf Anpassung der Anerkennung benötigen keine Bestätigung nach
@@ -3044,20 +3036,6 @@ Ablehnung infolge genügender Nachfrage
 1 Die Vollzugsstelle beurteilt die Nachfrage nach Einsatzmöglichkeiten mit Blick
 
 auf die einzelnen Wirtschaftsräume des Einzugsgebiets eines Regionalzentrums.
-
-177
-
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-178 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-
-43
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
 2 Zur Beurteilung der Nachfrage stellt sie auf die Belegung ähnlich ausgerichteter
 
 Pflichtenhefte in vergleichbaren Einsatzbetrieben ab.
@@ -3091,6 +3069,19 @@ e.
 
 die Bezeichnung der gegenüber der zivildienstleistenden Person weisungsberechtigten Stelle.
 
+178
+
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+179 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+
+43
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
 2 Die Vollzugsstelle befristet den Anerkennungsentscheid, wenn es sich um Einsätze
 
 zur Bewältigung von Katastrophen und Notlagen handelt.
@@ -3123,16 +3114,10 @@ Art. 91
 gesetzlichen Anforderungen entspricht.
 2 Sie kann vom Einsatzbetrieb Unterlagen und Auskünfte verlangen.
 
-44
-
-Zivildienstverordnung
-
 Art. 92
 
-824.01
-
 Anpassung und Widerruf des Anerkennungsentscheides
-(Art. 23 Abs. 1 und 43 Abs. 4 ZDG)179
+(Art. 23 Abs. 1 und 43 Abs. 4 ZDG)180
 
 1 Die Vollzugsstelle kann den Anerkennungsentscheid anpassen, wenn der Einsatz-
 
@@ -3148,6 +3133,10 @@ drei aufeinander folgenden Jahren kein Einsatz oder nur Probeeinsätze stattgefu
 haben.
 4 Sie widerruft den Anerkennungsentscheid, wenn der Einsatzbetrieb:
 
+180
+
+44
+
 a.
 
 eine Anerkennungsvoraussetzung nach den Artikeln 2–6 ZDG nicht mehr
@@ -3161,13 +3150,20 @@ Verordnungen oder die Anerkennungsverfügung auferlegen; oder
 c.
 
 aus anderen Gründen keine Gewähr für einen ordentlichen Vollzug des
-Zivildienstes mehr bietet.180
+Zivildienstes mehr bietet.181
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+
+Zivildienstverordnung
+
+824.01
 
 4bis Wenn die Vollzugsstelle Kenntnis von Umständen bekommt, welche den Widerruf der Anerkennung zur Folge haben können, kann sie bereits verfügte Aufgebote
-zu Einsätzen widerrufen, die noch nicht angetreten wurden.181
+zu Einsätzen widerrufen, die noch nicht angetreten wurden.182
 4ter Die Vollzugsstelle vermittelt der von einem Widerruf des Aufgebots betroffenen
 
-zivildienstpflichtigen Person sofort einen neuen Einsatz.182
+zivildienstpflichtigen Person sofort einen neuen Einsatz.183
 5 Der Widerruf wird auf einen Zeitpunkt hin verfügt, in dem alle laufenden Einsätze
 
 beendet sind.
@@ -3177,34 +3173,11 @@ bei weiteren spezialisierten Institutionen Informationen einholen.
 7 Eine Institution, deren Anerkennungsentscheid gestützt auf Absatz 4 Buchstaben b
 
 oder c widerrufen worden ist, kann frühestens fünf Jahre nach Eintritt der Rechtskraft des Widerrufsentscheids ein neues Gesuch um Anerkennung als Einsatzbetrieb
-stellen.183
-
-179
-180
-181
-182
-183
-
-Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
-(AS 2007 3461).
-
-45
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
+stellen.184
 
 9. Kapitel: Stellung des Einsatzbetriebes
 1. Abschnitt: Verhältnis zu den Behörden
-Art. 93184
+Art. 93185
 
 Inspektionen im Einsatzbetrieb
 (Art. 44 ZDG)
@@ -3228,8 +3201,33 @@ Vorkommnisse.
 
 2 Er stellt der Vollzugsstelle innert fünf Tagen ab Ende der Abrechnungsperiode die
 
-Diensttagemeldung zu.185
-Art. 95186
+Diensttagemeldung zu.186
+
+181
+182
+183
+184
+185
+186
+
+Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
+(AS 2007 3461).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+45
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+Art. 95187
 
 Höhe der Abgaben des Einsatzbetriebes
 (Art. 46 Abs. 1 ZDG)
@@ -3241,43 +3239,25 @@ Beginn einer Meldeperiode gilt.
 2 Während der ersten 26 Tage des Einsatzes schuldet der Einsatzbetrieb nur die
 
 halbe Abgabe.
-Art. 96187
+Art. 96188
 
 Verzicht auf die Erhebung der Abgaben
-(Art. 46 Abs. 1bis, 2 und 3 ZDG)188
+(Art. 46 Abs. 1bis, 2 und 3 ZDG)189
 
 1 Die Vollzugsstelle kann auf die Erhebung der Abgaben ganz oder teilweise ver-
 
 zichten:
 a.
 
-184
-185
-186
-
 wenn in einem Tätigkeitsbereich in einer Region das Angebot an bewilligten
 Arbeitsplätzen die Nachfrage nach entsprechenden Einsatzmöglichkeiten zu
 weniger als 50 Prozent deckt;
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-187 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-188 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-
-46
-
-Zivildienstverordnung
-
 b.
 
-824.01
+…190
 
-…189
-
-c.190 in begründeten Fällen bei Aufgeboten von Amtes wegen (Art. 31a Abs. 4).
+c.191 in begründeten Fällen bei Aufgeboten von Amtes wegen (Art. 31a Abs. 4).
 2 Sie sieht von der Erhebung der Abgaben ab:
 
 a.
@@ -3289,41 +3269,27 @@ b.
 bei Einsätzen, für die der Einsatzbetrieb Finanzhilfen nach Artikel 47 ZDG
 erhält;
 
-c.191 wenn der Einsatzbetrieb ein privater Landwirtschaftsbetrieb oder ein Sömmerungsbetrieb ist, dessen Einkommen 25 000 Franken im Jahr nicht übersteigt;
-d.192 wenn es sich um einen Einsatz zur Bewältigung von Katastrophen und Notlagen handelt;
-e.193 wenn der Einsatzbetrieb eine Institution des Bundes ist.
+c.192 wenn der Einsatzbetrieb ein privater Landwirtschaftsbetrieb oder ein Sömmerungsbetrieb ist, dessen Einkommen 25 000 Franken im Jahr nicht übersteigt;
+d.193 wenn es sich um einen Einsatz zur Bewältigung von Katastrophen und Notlagen handelt;
+e.194 wenn der Einsatzbetrieb eine Institution des Bundes ist.
 3 Sie erhebt jedoch die Abgaben:
 
-a.
-
-bei Betriebsgemeinschaften, auch wenn sie sich aus Landwirtschaftsbetrieben zusammensetzen, deren einzelne Einkommen 25 000 Franken im Jahr
-nicht übersteigen;
-
-b.
-
-bei Sömmerungsbetrieben, die aus mehreren privaten Selbstbewirtschafterinnen und Selbstbewirtschaftern bestehen.194
-
-4 Die Vollzugsstelle bemisst das Einkommen nach Absatz 2 Buchstabe c und Ab-
-
-satz 3 Buchstabe a wie folgt: steuerbares Einkommen, veranlagt nach den Grundsätzen der direkten Bundessteuer, plus ein Zuschlag von 500 Franken je
-10 000 Franken steuerbares Vermögen gemäss letzter rechtskräftiger Veranlagung.195
-Art. 97
-
-Finanzhilfe zugunsten des Einsatzbetriebes
-(Art. 47 ZDG)
-
-1 Die Vollzugsstelle kann zugunsten eines Projektes, das praktische Arbeiten im
-
-Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege» beinhaltet und an
-dessen Durchführung die Vollzugsstelle besonders interessiert ist, Finanzhilfe
-gewähren, wenn der Einsatzbetrieb die Finanzierung des Projekts trotz nachgewie189
+187
+188
+189
 190
 191
 192
 193
 194
-195
 
+46
+
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
 Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 4877).
 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
@@ -3334,18 +3300,34 @@ Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4877).
 Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1101).
-Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4877).
-Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4877).
 
-47
+Zivildienstverordnung
 
 824.01
 
-Arbeitsleistung im öffentlichen Interesse
+a.
 
-senen Sparanstrengungen nicht vollständig sicherstellen kann und daran die Durchführung des Projektes scheitern würde.196
+bei Betriebsgemeinschaften, auch wenn sie sich aus Landwirtschaftsbetrieben zusammensetzen, deren einzelne Einkommen 25 000 Franken im Jahr
+nicht übersteigen;
+
+b.
+
+bei Sömmerungsbetrieben, die aus mehreren privaten Selbstbewirtschafterinnen und Selbstbewirtschaftern bestehen.195
+
+4 Die Vollzugsstelle bemisst das Einkommen nach Absatz 2 Buchstabe c und Ab-
+
+satz 3 Buchstabe a wie folgt: steuerbares Einkommen, veranlagt nach den Grundsätzen der direkten Bundessteuer, plus ein Zuschlag von 500 Franken je
+10 000 Franken steuerbares Vermögen gemäss letzter rechtskräftiger Veranlagung.196
+Art. 97
+
+Finanzhilfe zugunsten des Einsatzbetriebes
+(Art. 47 ZDG)
+
+1 Die Vollzugsstelle kann zugunsten eines Projektes, das praktische Arbeiten im
+
+Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege» beinhaltet und an
+dessen Durchführung die Vollzugsstelle besonders interessiert ist, Finanzhilfe
+gewähren, wenn der Einsatzbetrieb die Finanzierung des Projekts trotz nachgewiesenen Sparanstrengungen nicht vollständig sicherstellen kann und daran die Durchführung des Projektes scheitern würde.197
 2 Der Einsatzbetrieb stellt rechtzeitig vor Projektbeginn bei der Vollzugsstelle ein
 
 Gesuch. Das Gesuch wird im Doppel eingereicht und enthält insbesondere folgende
@@ -3362,8 +3344,8 @@ c.
 
 den Nachweis, dass alle zumutbaren Massnahmen zur Kostensenkung ergriffen wurden;
 
-d.197 den Nachweis, dass alle anderen Finanzierungsquellen abgeklärt und ausgeschöpft sind;
-e.198 einen vollständigen Finanzierungsplan, der auch Auskunft über den noch
+d.198 den Nachweis, dass alle anderen Finanzierungsquellen abgeklärt und ausgeschöpft sind;
+e.199 einen vollständigen Finanzierungsplan, der auch Auskunft über den noch
 ungedeckten Finanzbedarf gibt.
 3 Die Vollzugsstelle unterbreitet das Gesuch der zuständigen Fachstelle des Bundes
 
@@ -3371,18 +3353,38 @@ oder des betroffenen Kantons zur Begutachtung. Diese beurteilt zuhanden der Voll
 vorgeschlagenen Projektes.
 4 Die Finanzhilfe des Bundes trägt dazu bei, den ungedeckten Finanzbedarf des
 
-Projektes zu decken. Sie wird nur in dem Umfang gewährt, in welchem die Projektkosten durch die Teilnahme zivildienstleistender Personen am Projekt verursacht
+Projektes zu decken. Sie wird nur in dem Umfang gewährt, in welchem die Projekt195
+196
+197
+198
+199
+
+Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4877).
+Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4877).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+47
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+kosten durch die Teilnahme zivildienstleistender Personen am Projekt verursacht
 werden.
 5 Die Festsetzung des Bundesbeitrages erfolgt auf der Grundlage des genehmigten
 
 Projektbudgets pauschal je Diensttag mit Festlegung eines Kostendachs. Die Finanzhilfe darf die Hälfte der budgetierten anrechenbaren Projektkosten nicht übersteigen.
 Nicht anrechenbar sind Projektkosten, die vor der Gesuchseinreichung entstanden
-sind.199
-6 Die Auszahlung erfolgt auf der Basis der geleisteten Diensttage.200
+sind.200
+6 Die Auszahlung erfolgt auf der Basis der geleisteten Diensttage.201
 7 Der Einsatzbetrieb erstattet der Vollzugsstelle regelmässig Bericht über den Ver-
 
-lauf des Projektes.201
-Art. 97a202
+lauf des Projektes.202
+Art. 97a203
 
 Leihmaterial zur Kennzeichnung von Einsatzbetrieben
 (Art. 40a ZDG)
@@ -3390,30 +3392,6 @@ Leihmaterial zur Kennzeichnung von Einsatzbetrieben
 1 Die Vollzugsstelle kann allen Einsatzbetrieben Beschriftungstafeln zu ihrer Kenn-
 
 zeichnung leihweise abgeben.
-
-196
-197
-198
-199
-200
-201
-202
-
-48
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
-
-Zivildienstverordnung
-
-824.01
-
 2 Sie
 
 kann Einsatzbetrieben zur Kennzeichnung bei Gruppeneinsätzen folgendes
@@ -3445,7 +3423,7 @@ Tätigkeiten im Rahmen des Zivildienstes verwenden und es weder veräussern noch
 verpfänden.
 7 Die Vollzugsstelle erlässt Weisungen zur Rückgabe des Leihmaterials.
 
-Art. 98203
+Art. 98204
 
 Institutionen des Bundes als Einsatzbetrieb
 (Art. 44–47 ZDG)
@@ -3453,6 +3431,24 @@ Institutionen des Bundes als Einsatzbetrieb
 1 Ist der Einsatzbetrieb eine Institution des Bundes, so findet Artikel 47 ZDG auf ihn
 
 keine Anwendung.
+200
+201
+202
+203
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+204 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+48
+
+Zivildienstverordnung
+
+824.01
+
 2 Die
 
 Vollzugsstelle kann solchen Einsatzbetrieben Empfehlungen abgeben und
@@ -3467,39 +3463,24 @@ Art. 99
 1 Die Übertragung des Weisungsrechts auf Dritte ist nur möglich, wenn der Einsatz
 
 der zivildienstleistenden Person zugunsten von Dritten im Pflichtenheft vorgesehen
-ist.204
+ist.205
 2 Der Einsatzbetrieb schränkt das übertragene Weisungsrecht in zeitlicher, örtlicher
 
-und sachlicher Hinsicht sowie bezüglich den begünstigten Dritten ein. Eine vollständige Abtretung des Weisungsrechts an Dritte ist nicht zulässig.205
+und sachlicher Hinsicht sowie bezüglich den begünstigten Dritten ein. Eine vollständige Abtretung des Weisungsrechts an Dritte ist nicht zulässig.206
 3 Die Übertragung des Weisungsrechts entbindet den Einsatzbetrieb nicht von seinen
 
 Pflichten.
-
-203
-204
-205
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-49
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
 4 Der Einsatzbetrieb trägt die Verantwortung für die Handhabung des Weisungs-
 
 rechts durch die Dritten sowie für deren Handlungen und Unterlassungen gegenüber
-der zivildienstleistenden Person.206
+der zivildienstleistenden Person.207
 5 Er legt der zivildienstleistenden Person dar, inwiefern Dritte ihr Weisungen ertei-
 
-len dürfen.207
+len dürfen.208
 6 Die Dritten dürfen das ihnen übertragene Weisungsrecht nicht auf weitere Perso-
 
-nen oder Institutionen übertragen.208
-Art. 99a209
+nen oder Institutionen übertragen.209
+Art. 99a210
 
 Weisungsrecht bei Gruppeneinsätzen
 (Art. 27 Abs. 5 und 49 ZDG)
@@ -3521,7 +3502,28 @@ Art. 100
 
 tragen will, reicht bei der Vollzugsstelle ein Gesuch ein, das bezüglich jeder der
 betroffenen Institutionen die Anforderungen von Artikel 87 Absätze 2 und 4 erfüllt.
-1bis Die Vollzugsstelle kann das Gesuch der zuständigen kantonalen Arbeitsmarktbehörde und weiteren spezialisierten Institutionen zur Stellungnahme unterbreiten.210
+
+205
+206
+207
+208
+209
+210
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+49
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+1bis Die Vollzugsstelle kann das Gesuch der zuständigen kantonalen Arbeitsmarktbehörde und weiteren spezialisierten Institutionen zur Stellungnahme unterbreiten.211
 2 Die
 
 Vollzugsstelle entscheidet das Gesuch im Rahmen des Anerkennungsentscheids, mit dem Aufgebot oder in Form einer separaten Verfügung.
@@ -3536,38 +3538,17 @@ b.
 
 den betroffenen Institutionen;
 
-c.211 den Institutionen nach Absatz 1bis, wenn sie eine Stellungnahme abgaben.
+c.212 den Institutionen nach Absatz 1bis, wenn sie eine Stellungnahme abgaben.
 d.
 
-…212
+…213
 
 4 Durch die Zustimmung der Vollzugsstelle werden die begünstigten Institutionen
 
 nicht zu anerkannten Einsatzbetrieben.
+5 Ansprechpartner der Vollzugsstelle bleibt der Einsatzbetrieb. Er trägt die Verant-
 
-206
-207
-208
-209
-210
-211
-212
-
-50
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-Zivildienstverordnung
-
-824.01
-
-5 Ansprechpartner der Vollzugsstelle bleibt der Einsatzbetrieb. Er trägt die Verantwortung für die Handhabung der Rechte und Pflichten durch die begünstigten Institutionen sowie für deren Handlungen und Unterlassungen gegenüber den zivildienstleistenden Personen.
+wortung für die Handhabung der Rechte und Pflichten durch die begünstigten Institutionen sowie für deren Handlungen und Unterlassungen gegenüber den zivildienstleistenden Personen.
 6 Die begünstigten Institutionen, auf welche die Rechte und Pflichten übertragen
 
 wurden, dürfen diese nicht auf weitere Institutionen übertragen.
@@ -3589,18 +3570,35 @@ Dienstpflichtbetrug
 
 der Erfüllung der Zivildienstpflicht dauernd oder vorübergehend zu entziehen,
 gegenüber der Vollzugsstelle oder anderen Behörden auf Täuschung berechnete
-Mittel anwenden, werden mit Busse bestraft.213
+Mittel anwenden, werden mit Busse bestraft.214
 2 In leichten Fällen erfolgt disziplinarische Bestrafung.
+
+211
+212
+213
+214
+
+50
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
+2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+
+Zivildienstverordnung
+
+824.01
 
 11. Kapitel:
 Arbeitsleistung infolge Militärdienstverweigerung
 (Art. 81 MStG)
-Art. 103214
+Art. 103215
 
 Zeitraum für die Erbringung der Arbeitsleistung
 (Art. 11 ZDG, Art. 81 Abs. 3–5 MStG)
 
-1 Arbeitspflichtige Personen leisten jährlich einen Einsatz.215
+1 Arbeitspflichtige Personen leisten jährlich einen Einsatz.216
 2 Arbeitspflichtige Personen, die aus der Armee ausgeschlossen worden sind, erbrin-
 
 gen ihre Arbeitsleistung vor dem Eintritt der Vollstreckungsverjährung nach Artikel 57 MStG.
@@ -3608,21 +3606,7 @@ gen ihre Arbeitsleistung vor dem Eintritt der Vollstreckungsverjährung nach Art
 
 erbringen ihre Arbeitsleistung innert drei Jahren ab Eintritt der Rechtskraft des
 militärgerichtlichen Urteils.
-
-213
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-214 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-215 Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4877).
-
-51
-
-824.01
-Art. 104216
-
-Arbeitsleistung im öffentlichen Interesse
+Art. 104217
 
 Auf die Arbeitsleistung nicht anwendbare Bestimmungen des ZDG
 (Art. 81 Abs. 5 MStG)
@@ -3640,7 +3624,7 @@ Aufgebote zur Arbeitsleistung von arbeitspflichtigen Personen, die schutzdienstp
 2 Die Zivilschutzstelle der Wohngemeinde stellt sicher, dass die arbeitspflichtige
 
 Person während Einsätzen im Rahmen der Arbeitsleistung nicht zu Schutzdienstleistungen aufgeboten wird.
-Art. 106217
+Art. 106218
 
 Information der kontrollführenden Militärbehörde
 (Art. 81 Abs. 5 MStG)
@@ -3652,7 +3636,23 @@ Arbeitsleistung von arbeitspflichtigen Personen, die nicht aus der Armee ausgesc
 
 rend Einsätzen im Rahmen der Arbeitsleistung nicht zu Militärdienstleistungen
 aufgeboten wird.
-Art. 107218
+
+215
+216
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4877).
+217 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+218 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+
+51
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+Art. 107219
 
 Entlassung nach Abschluss der Arbeitsleistung
 (Art. 81 Abs. 5 MStG)
@@ -3667,24 +3667,8 @@ Dienstpflichtverletzungen
 
 1 Dienstpflichtverletzungen einer arbeitspflichtigen Person werden nach den Arti-
 
-keln 72–78 ZDG beurteilt.219
+keln 72–78 ZDG beurteilt.220
 2 Der Richter kann die fehlbare Person von der Arbeitsleistung ausschliessen.
-
-216
-217
-218
-219
-
-52
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-
-Zivildienstverordnung
-
-824.01
 
 12. Kapitel: Vollzug
 Art. 109
@@ -3697,7 +3681,7 @@ Hilfsmittel
 lare zur Verfügung.
 2 Sie kann ihre Verfügungen mit maschinell ausgefertigten Unterschriften versehen.
 
-Art. 110220
+Art. 110221
 Art. 111
 
 Ermächtigung für Versuche
@@ -3710,46 +3694,46 @@ a.
 
 Ausdehnung des Anwendungsbereichs der Probeeinsätze (Art. 33);
 
-b.221 Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und
+b.222 Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und
 38);
-c.222 Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen
+c.223 Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen
 dauern (Art. 38);
-d.223 Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
-e.224 Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer
-(Art. 71);
-f.225 Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach
-Artikel 75.
-g.
+d.224 Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
 
-…226
-
-2 Es begrenzt die Geltungsdauer der Versuche.
-
+219
 220
 221
 222
 223
 224
-225
-226
 
+52
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
-Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 
-53
+Zivildienstverordnung
 
 824.01
-Art. 111a227
 
-Arbeitsleistung im öffentlichen Interesse
+e.225 Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer
+(Art. 71);
+f.226 Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach
+Artikel 75.
+g.
+
+…227
+
+2 Es begrenzt die Geltungsdauer der Versuche.
+
+Art. 111a228
 
 Verwarnung
-(Art. 79 ZDG, Art. 4 des BG vom 4. Okt. 1974228 über Massnahmen zur
+(Art. 79 ZDG, Art. 4 des BG vom 4. Okt. 1974229 über Massnahmen zur
 Verbesserung des Bundeshaushaltes)
 
 1 Die Vollzugsstelle verwarnt Personen und Institutionen schriftlich, welche nach
@@ -3758,36 +3742,26 @@ einer schriftlichen Mahnung eine Geldschuld gegenüber der Vollzugsstelle nicht
 innerhalb der gesetzten Nachfrist bezahlt haben.
 2 Wer verwarnt wird, schuldet der Vollzugsstelle eine Gebühr von 50 Franken.
 
-Art. 111b229
+Art. 111b230
 
-Gebühr für Aufgebote von Amtes wegen230
+Gebühr für Aufgebote von Amtes wegen231
 (Art. 46a RVOG)
 
 1 Die Vollzugsstelle erhebt für die Ausstellung eines Aufgebots von Amtes wegen
 
-(Art. 31a Abs. 4) eine Gebühr.231
+(Art. 31a Abs. 4) eine Gebühr.232
 2 Die Gebühr wird nach dem Zeitaufwand berechnet; sie beträgt jedoch höchstens
 
 400 Franken. Pro aufgewendete Stunde werden 70 Franken berechnet.
-Art. 111c232
+Art. 111c233
 
 Anwendbarkeit der allgemeinen Gebührenverordnung
 (Art. 46a RVOG)
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004233.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004234.
 
-13. Kapitel: Übergangsbestimmungen
-Art. 112234
-
-Personen, die zu einer Arbeitsleistung verpflichtet wurden
-(Art. 83 Abs. 3 ZDG)
-
-1 Personen, die zu einer Arbeitsleistung verpflichtet wurden, erbringen ihre Arbeits-
-
-leistung vollständig, unabhängig davon, ob sie die Altersgrenze nach Artikel 11
-Absatz 2 ZDG überschritten haben.
-2 Artikel 103 kommt zur Anwendung.
-
+225
+226
 227
 228
 229
@@ -3797,8 +3771,9 @@ Absatz 2 ZDG überschritten haben.
 233
 234
 
-54
-
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
+Aufgehoben durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).
 Eingefügt durch Ziff. I der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3083).
 SR 611.010
@@ -3811,14 +3786,26 @@ Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009
 Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2687).
 SR 172.041.1
-Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
-(AS 2009 1101).
 
-Zivildienstverordnung
-
-Art. 113235
+53
 
 824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+13. Kapitel: Übergangsbestimmungen
+Art. 112235
+
+Personen, die zu einer Arbeitsleistung verpflichtet wurden
+(Art. 83 Abs. 3 ZDG)
+
+1 Personen, die zu einer Arbeitsleistung verpflichtet wurden, erbringen ihre Arbeits-
+
+leistung vollständig, unabhängig davon, ob sie die Altersgrenze nach Artikel 11
+Absatz 2 ZDG überschritten haben.
+2 Artikel 103 kommt zur Anwendung.
+
+Art. 113236
 
 Zivildiensteinsätze von Personen, die dreissigjährig oder älter sind
 (Art. 20 ZDG)
@@ -3855,7 +3842,7 @@ Nachteilen verbunden wäre.
 der Vollzugsstelle einzureichen.
 3 Artikel 46 Absatz 5 Buchstabe b ist sinngemäss anwendbar.
 
-Art. 114236
+Art. 114237
 
 Übergangsbestimmung zur Änderung vom 15. Oktober 2008
 
@@ -3867,19 +3854,7 @@ ordentlichen Altersgrenze nach Artikel 11 ZDG im Durchschnitt noch maximal 26
 zu leistende Diensttage verbleiben.
 2 Vor dem 1. Januar 2009 verfügte Aufgebote und Einsatzplanungen gelten weiter-
 
-hin. Kann eine Einsatzplanung nicht befolgt werden, so ist ein Gesuch um Dienstverschiebung einzureichen. Die Einsatzplanung gilt, solange die Dienstverschiebung
-nicht bewilligt ist.
-3 Anerkennungen
-
-von Einsatzbetrieben im Tätigkeitsbereich der Landwirtschaft
-gelten bis zum Ablauf der Befristung der Anerkennungsverfügung, der zugesprochenen Kontingente oder der Pflichtenhefte.
-Art. 115237
-
-Übergangsbestimmungen zur Änderung vom 6. März 2009
-
-1 Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden der
-
-Vollzugsstelle bis zum 30. Juni 2010:
+hin. Kann eine Einsatzplanung nicht befolgt werden, so ist ein Gesuch um Dienst-
 
 235
 
@@ -3890,12 +3865,25 @@ Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 237 Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
 (AS 2009 1101).
 
-55
+54
+
+Zivildienstverordnung
 
 824.01
 
-Arbeitsleistung im öffentlichen Interesse
+verschiebung einzureichen. Die Einsatzplanung gilt, solange die Dienstverschiebung
+nicht bewilligt ist.
+3 Anerkennungen
 
+von Einsatzbetrieben im Tätigkeitsbereich der Landwirtschaft
+gelten bis zum Ablauf der Befristung der Anerkennungsverfügung, der zugesprochenen Kontingente oder der Pflichtenhefte.
+Art. 115238
+
+Übergangsbestimmungen zur Änderung vom 6. März 2009
+
+1 Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden der
+
+Vollzugsstelle bis zum 30. Juni 2010:
 a.
 
 welche Einsätze besondere Anforderungen an den Leumund einer zivildienstpflichtigen Person stellen;
@@ -3908,12 +3896,24 @@ die zivildienstleistende Person stellt, durch die Vollzugsstelle überprüft wer
 2 Muss in der Anerkennungsverfügung eines Einsatzbetriebes die Kategorie nach
 
 Anhang 2a angepasst werden, so bezahlt der Einsatzbetrieb so lange noch die Abgabe gestützt auf die bisher festgelegte Kategorie, bis die Änderung rechtskräftig ist.
-Art. 116 und 117238
-Art. 118239
-Art. 118bis 240
-Art. 118ter 241
-Art. 118quater 242
-Art. 118quinquies 243
+
+238
+
+Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009
+(AS 2009 1101).
+
+55
+
+824.01
+
+Arbeitsleistung im öffentlichen Interesse
+
+Art. 116 und 117239
+Art. 118240
+Art. 118bis 241
+Art. 118ter 242
+Art. 118quater 243
+Art. 118quinquies 244
 
 14. Kapitel: Inkrafttreten
 Art. 119
@@ -3927,13 +3927,13 @@ in Kraft.
 
 jahr 1997 anwendbar.
 
-238
 239
 240
-
 241
+
 242
 243
+244
 
 56
 
@@ -3954,7 +3954,7 @@ Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
 
 Zivildienstverordnung
 
-Anhang 1244
+Anhang 1245
 (Art. 9 Abs. 1 und 3)
 
 Maximale Anzahl zivildienstleistender Personen
@@ -4049,7 +4049,7 @@ Maximum
 Bei Betrieben mit mehr als 50 Mitarbeitenden wird die maximale Anzahl zivildienstleistender Personen zudem pro Bereich des Einsatzbetriebes festgelegt. Es gelten
 dabei die gleichen Regeln wie für den gesamten Einsatzbetrieb.
 
-244
+245
 
 Fassung gemäss Ziff. III Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5215).
 
@@ -4059,7 +4059,7 @@ Fassung gemäss Ziff. III Abs. 1 der V vom 5. Dez. 2003 (AS 2003 5215).
 
 Arbeitsleistung im öffentlichen Interesse
 
-Anhang 2245
+Anhang 2246
 (Art. 53 Abs. und 54 Abs. 2)
 
 Anrechnung von arbeitsfreien Tagen (Art. 53 Abs. 3) und
@@ -4069,7 +4069,7 @@ von Abwesenheitstagen infolge von Krankheit oder Unfall
 
 2.
 
-245
+246
 
 58
 
@@ -4156,7 +4156,7 @@ gemäss Ziff. II der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 48
 
 Zivildienstverordnung
 
-Anhang 2a246
+Anhang 2a247
 (Art. 95 Abs. 1)
 
 Höhe der Abgaben in Abhängigkeit vom Bruttolohn
@@ -4227,7 +4227,7 @@ ab 8400.–
 *
 **
 
-246
+247
 
 Orts- und berufsüblicher Bruttolohn, den der Einsatzbetrieb einer
 Arbeitnehmerin oder einem Arbeitnehmer für eine vergleichbare
@@ -4249,107 +4249,14 @@ Arbeitsleistung im öffentlichen Interesse
 Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
-1. Die Verordnung vom 1. Juli 1992247 über die Arbeitsleistung infolge
+1. Die Verordnung vom 1. Juli 1992248 über die Arbeitsleistung infolge
 Militärdienstverweigerung (VAL) wird aufgehoben.
-2. Verordnung vom 9. Mai 1979248 über die Aufgaben der
-Departemente, Gruppen und Ämter
-Art. 13 Ziff. 3 Bst. l
-…
+2.–9. …249
 
-3. RIPOL-Verordnung vom 19. Juni 1995249
-Art. 3 Abs. 1 Bst. g und h
-…
-
-4. Verordnung vom 24. November 1993250 über die medizinische
-Beurteilung der Diensttauglichkeit und Dienstfähigkeit
-Art. 18 Abs. 3bis
-…
-
-5. Verordnung vom 30. August 1995251 über den Militärpflichtersatz
-(MPEV)
-Titel:
-…
-247
 248
-
-[AS 1992 1516, 1994 3094, 1996 1477]
-[AS 1979 684, 1983 1051, 1990 606 Art. 30 Ziff. 1 1535 1611, 1992 2 Art. 2 Bst. b 366
-Art. 31 Abs. 2, 1994 1080, 1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang
-Ziff. 3 291 Anhang Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1.
-AS 2001 267 Art. 32 Bst. a]
-249 [AS 1995 3641, 1996 2685 Anhang 3 Ziff. 3, 2000 2951, 2002 3151 Art. 60 Ziff. 3,
-2004 4813 Anhang Ziff. 8, 2006 937. AS 2008 5013 Art. 24]
-250 [AS 1993 3306, 1994 2646 Art. 74. AS 1998 2656 Art. 55].
-251 SR 661.1. Heute: WPEV. Die hiernach aufgeführten Änd. sind eingefügt im genannten
-Erlass.
+249
 
 60
 
-Zivildienstverordnung
-
-824.01
-
-Im Ingress und in den Artikeln 2 Absatz 2, 13, 16 Absatz 1, 17 Absatz 1, 18 Absätze 1–3, 37 Absätze 3 und 4, 38 Absatz 1, 48 Absatz 2, 49 Absätze 1 und 3, 51 Absatz
-1, 53 Absatz 1 und 54 Absatz 2 wird der Ausdruck «Militärpflichtersatz» ersetzt
-durch «…».
-In den Artikeln 2, 28 Absatz 3 und 54 Absatz 1 wird der Ausdruck «Militärdienst»
-ersetzt durch «…».
-In den Artikeln 4, 14 Absatz 2, 18 Absatz 1, 50 Absatz 1 und 54 Absatz 4 wird der
-Ausdruck «militärisch» ersetzt durch «militärisch oder zivildienstlich» und in den
-Artikeln 15 Absatz 2, 17 Absätze 1, 2 und 4 sowie 54 Absatz 1 durch «…».Art. 15
-Abs. 1 Bst. d und e
-…
-Art. 54 Abs. 2 zweiter Satz
-…
-
-6. Verordnung vom 26. Januar 1972252 zum Arbeitszeitgesetz (AZGV)
-Art. 14 Abs. 6 Einleitungssatz
-…
-Art. 23 Bst. a
-…
-
-7. Verordnung vom 20. Dezember 1982253 über die Unfallversicherung
-(UVV)
-Art. 1 Bst. d
-Aufgehoben
-Art. 23 Abs. 1
-…
-Art. 24 Abs. 1
-…
-
-252
-253
-
-SR 822.211. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 832.202. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-61
-
-824.01
-
-Arbeitsleistung im öffentlichen Interesse
-
-8. Verordnung vom 10. November 1993254 über die Militärversicherung
-(MVV)
-Art. 7a
-…
-Art. 10 Abs. 2 und 4 erster Satz
-…
-
-9. Verordnung vom 24. Dezember 1959255 zur Erwerbsersatzordnung
-(EOV)
-Art. 14 Abs. 4 und 5
-…
-Art. 15 Abs. 1bis
-…
-
-254
-255
-
-62
-
-SR 833.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1959 2143, 1964 337, 1969 315 , 1973 2153, 1976 63, 1981 1020 Art. 5,
-1983 919 Art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 Anhang 3 Ziff. 9,
-1999 1854, 2002 723 Anhang 2 Ziff. 8 3350 3942, 2003 5215 Ziff. II, 2004 4377.
-AS 2005 1251 Art. 44 Bst. a]
+[AS 1992 1516, 1994 3094, 1996 1477]
+Die Änderungen können unter AS 1996 2685 konsultiert werden.
