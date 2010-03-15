@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2010-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100128-fr-pdf-a.pdf"
+version: "2010-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20100316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20100316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 28 janvier 2010)
+du 2 octobre 2000 (Etat le 16 mars 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -296,8 +296,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 27 juillet 2009 (RO 2009 3755).
 Voir aussi les modifications du 21 août 2009 (RO 2009 4271), du 29 sept. 2009,
-(RO 2009 5039), du 2 nov. 2009 (RO 2009 5439) et du 27 janv. 2010, en vigueur depuis
-le 28 janv. 2010 (RO 2010 555).
+(RO 2009 5039), du 2 nov. 2009 (RO 2009 5439), du 27 janv. 2010 (RO 2010 555) et du
+9 mars 2010, en vigueur depuis le 16 mars 2010 (RO 2010 891).
 Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. La version la plus
 récente du texte complet de l’annexe 2 ainsi que les modifications subséquentes peuvent
 être obtenues auprès du Secrétariat d’Etat à l’économie (SECO), Secteur Sanctions,
