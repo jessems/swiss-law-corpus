@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20090101-de-pdf-a.pdf"
+version: "2010-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20100316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20100316-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. Januar 2009)
+vom 14. März 2008 (Stand am 16. März 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -294,9 +294,9 @@ Stromversorgungsverordnung
 4 Jeder Netzbetreiber und Netzeigentümer muss die Regeln ausweisen, nach welchen
 
 Investitionen aktiviert werden.
-5 Er muss dem Netz Einzelkosten direkt und Gemeinkosten über verursachergerech-
+5 Er muss dem Netz Einzelkosten direkt und Gemeinkosten über verursacherge-
 
-te Schlüssel zuordnen. Die zu Grunde gelegten Schlüssel müssen sachgerecht,
+rechte Schlüssel zuordnen. Die zu Grunde gelegten Schlüssel müssen sachgerecht,
 nachvollziehbar und schriftlich festgehalten sein sowie dem Grundsatz der Stetigkeit
 entsprechen.
 6 Die Netzeigentümer liefern dem Netzbetreiber die für die Erstellung der Kosten-
@@ -437,15 +437,11 @@ Als betriebsnotwendige Vermögenswerte dürfen höchstens berechnet werden:
 sich aufgrund der Abschreibungen nach Absatz 2 per Ende des Geschäftsjahres ergeben; und
 2. das betriebsnotwendige Nettoumlaufvermögen.
 
-b.
-
-Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
+b.7 Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
 durchschnittlichen Rendite von Bundesobligationen mit einer Laufzeit von
-10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese beträgt im Jahr 2009 1.93 Prozentpunkte.
-Nach Konsultation der ElCom passt sie das Eidgenössische Departement für
-Umwelt, Verkehr, Energie und Kommunikation (UVEK) bei einer Änderung
-der Marktrisikoprämie jährlich entsprechend an.
-
+10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese beträgt ab dem Jahr 2009 1.93 und ab dem
+Jahr 2011 1.73 Prozentpunkte. Nach Konsultation der ElCom passt sie das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bei einer Änderung der Marktrisikoprämie jährlich entsprechend an.
 4 Können
 
 die ursprünglichen Anschaffungs- bzw. Herstellkosten für bestehende
@@ -455,26 +451,29 @@ offiziell ausgewiesenen Preisindizes auf den Anschaffungs- bzw. Herstellzeitpunk
 zurückgerechnet. Bereits in Rechnung gestellte Betriebs- und Kapitalkosten für
 betriebsnotwendige Vermögenswerte sind dabei in Abzug zu bringen. In jedem Fall
 ist höchstens der Wert einer vergleichbaren Anlage anrechenbar. Vom so ermittelten
-Wert sind 20 Prozent in Abzug zu bringen.7
+Wert sind 20 Prozent in Abzug zu bringen.8
 
-Art. 14
-
-Grenzüberschreitende Netznutzung
-
-1 Für die Berechnung der durch grenzüberschreitende Lieferungen nach Artikel 16
-
-StromVG verursachten Kosten bleiben internationale Regelungen vorbehalten.
 7
 
+8
+
+Fassung gemäss Art. 1 der V des UVEK vom 9. März 2010 über die risikogerechte Entschädigung für die betriebsnotwendigen Vermögenswerte, in Kraft seit 16. März 2010
+(AS 2010 883).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
 
 7
 
 734.71
+Art. 14
 
 Energie
 
+Grenzüberschreitende Netznutzung
+
+1 Für die Berechnung der durch grenzüberschreitende Lieferungen nach Artikel 16
+
+StromVG verursachten Kosten bleiben internationale Regelungen vorbehalten.
 2 Die Einnahmen aus der grenzüberschreitenden Nutzung des Übertragungsnetzes
 
 im Zusammenhang mit dem Ausgleich zwischen europäischen Übertragungsnetzbetreibern («Inter-Transmission System Operator-Compensation», ITC) sind nach
@@ -511,23 +510,21 @@ Ausnahmen nach Artikel 17 Absatz 6 StromVG abweichende Regeln vorsehen.
 2 Sie stellt den Netzbetreibern und den am Übertragungsnetz direkt angeschlossenen
 
 Endverbrauchern entsprechend der bezogenen elektrischen Energie der Endverbraucher folgende Kosten in Rechnung:
-a.8 die Kosten für Systemmanagement, Messdatenmanagement, Schwarzstartund Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, welche nicht einer Bilanzgruppe zugeordnet werden können. Die
+a.9 die Kosten für Systemmanagement, Messdatenmanagement, Schwarzstartund Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvorhaltung für die Sekundär- und Tertiärregelung, welche nicht einer Bilanzgruppe zugeordnet werden können. Die
 ElCom legt jährlich den Höchstbetrag fest;
+
+9
+10
+
+8
+
 b.
 
-die Kosten für notwendige Netzverstärkungen zur Einspeisung nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 19989; und
+die Kosten für notwendige Netzverstärkungen zur Einspeisung nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199810; und
 
 c.
 
 Zuschläge auf die Übertragungskosten der Hochspannungsnetze.
-
-3 Sie stellt den am Übertragungsnetz direkt angeschlossenen Endverbrauchern und
-
-Netzbetreibern diskriminierungsfrei und zu einem für die Regelzone Schweiz einheitlichen Tarif die verbleibenden anrechenbaren Kosten sowie Abgaben und Leistungen an Gemeinwesen wie folgt in Rechnung:
-8
-9
-
-8
 
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
@@ -537,6 +534,9 @@ Stromversorgungsverordnung
 
 734.71
 
+3 Sie stellt den am Übertragungsnetz direkt angeschlossenen Endverbrauchern und
+
+Netzbetreibern diskriminierungsfrei und zu einem für die Regelzone Schweiz einheitlichen Tarif die verbleibenden anrechenbaren Kosten sowie Abgaben und Leistungen an Gemeinwesen wie folgt in Rechnung:
 a.
 
 zu 30 Prozent entsprechend der elektrischen Energie, die von am Netz direkt
@@ -592,17 +592,18 @@ Art. 18
 Netznutzungstarife
 
 1 Die Netzbetreiber sind verantwortlich für die Festlegung der Netznutzungstarife.
-2 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
-
-in ganzjährig genutzten Liegenschaften ohne Leistungsmessung zu mindestens
-70 Prozent ein nicht-degressiver Arbeitstarif (Rp./kWh) sein.
 
 9
 
 734.71
-Art. 19
 
 Energie
+
+2 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
+
+in ganzjährig genutzten Liegenschaften ohne Leistungsmessung zu mindestens
+70 Prozent ein nicht-degressiver Arbeitstarif (Rp./kWh) sein.
+Art. 19
 
 Effizienzvergleiche, Überprüfung der Netznutzungs- und
 Elektrizitätstarife
@@ -671,7 +672,7 @@ oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a 
 verrechnen.
 3 Die Netzverstärkungen, welche durch Einspeisungen von Erzeugern von Energie
 
-nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199810 notwendig
+nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199811 notwendig
 werden, sind Teil der Systemdienstleistungen der nationalen Netzgesellschaft.
 4 Vergütungen
 
@@ -702,12 +703,12 @@ berücksichtigt dabei die Anliegen von kleinen Bilanzgruppen.
 gruppe gegenüber der nationalen Netzgesellschaft und Dritten vertritt (Bilanzgruppenverantwortlicher).
 5 Die Bilanzgruppen sind verpflichtet, der Bilanzgruppe für erneuerbare Energien
 
-für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199811 abgenommen wird, den Marktpreis nach Artikel 3j Absatz 2 der Energieverordnung vom
-7. Dezember 199812 zu vergüten.
+für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199812 abgenommen wird, den Marktpreis nach Artikel 3j Absatz 2 der Energieverordnung vom
+7. Dezember 199813 zu vergüten.
 
-10
 11
 12
+13
 
 SR 730.0
 SR 730.0
@@ -728,10 +729,10 @@ wortlichen der Bilanzgruppe für erneuerbare Energien.
 2 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien legt in Richtlinien
 
 transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität
-nach Artikel 7a des Energiegesetzes vom 26. Juni 199813 fest. Diese Richtlinien
+nach Artikel 7a des Energiegesetzes vom 26. Juni 199814 fest. Diese Richtlinien
 müssen vom BFE genehmigt werden. Der Verantwortliche der Bilanzgruppe für
 erneuerbare Energien kann für Technologien mit steuerbarer Produktion fahrplanorientierte Vergütungen festlegen. Der Jahresmittelpreis muss jedoch mindestens
-den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199814 entsprechen.
+den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199815 entsprechen.
 3 Er kann die Vergütung der gemäss Artikel 7a des Energiegesetzes vom 26. Juni
 
 1998 abgenommenen Elektrizität verweigern, solange der Erzeuger die benötigten
@@ -756,17 +757,18 @@ Zuordnung der Einspeisepunkte
 
 1 Einspeisepunkte mit einer Anschlussleistung von höchstens 30 kVA, über welche
 
-Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199815 abgenommen
+Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199816 abgenommen
 wird und die nicht mit einer Lastgangmessung mit automatischer Datenübermittlung
 ausgestattet sind, sowie Einspeisepunkte, über welche Elektrizität nach Artikel 28a
 des Energiegesetzes vom 26. Juni 1998 abgenommen wird, sind in diesem Umfang
 der Bilanzgruppe zugeordnet, welche die festen Endverbraucher in diesem Netzgebiet beliefert.
 2 Einspeisepunkte, über welche Elektrizität nach Artikel 7a des Energiegesetzes vom
-26. Juni 1998 abgenommen wird und die mit einer Lastgangmessung mit automatischer Datenübermittlung ausgestattet sind, sind in diesem Umfang der Bilanzgruppe für erneuerbare Energien zugeordnet.
+26. Juni 1998 abgenommen wird und die mit einer Lastgangmessung mit automatischer Datenübermittlung ausgestattet sind, sind in diesem Umfang der Bilanzgruppe
+für erneuerbare Energien zugeordnet.
 
-13
 14
 15
+16
 
 12
 
@@ -792,15 +794,15 @@ Elektrizität aus erneuerbarer Energie ein.
 
 dass ein Anreiz für einen gesamtschweizerisch effizienten Einsatz von Regelenergie
 und Regelleistungsvorhaltung besteht und Missbräuche verhindert werden. Die
-Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach
-Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
+Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten
+nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 27
-1 Das BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen Behör-
+1 Das BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen Be-
 
-de zugewiesen ist.
+hörde zugewiesen ist.
 2 Es erlässt die notwendigen technischen und administrativen Vorschriften.
 3 Es erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
 Wirtschaftlichkeit der Massnahmen des StromVG und der Verordnung.
@@ -812,14 +814,14 @@ einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
 
-verordnung vom 7. Dezember 1998 16 sinngemäss.
+verordnung vom 7. Dezember 1998 17 sinngemäss.
 3F
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28
 Die Änderungen bisherigen Rechts werden im Anhang geregelt.
 
-16
+17
 
 SR 730.01
 
@@ -835,7 +837,7 @@ Art. 29
 Lastgangmessung mit automatischer Datenübermittlung
 
 Erzeuger mit Anschlussbedingungen nach Artikel 28a des Energiegesetzes vom
-26. Juni 199817 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
+26. Juni 199818 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
 Installation einer Lastgangmessung mit automatischer Datenübermittlung nach
 Artikel 8 Absatz 5 befreit.
 Art. 30
@@ -857,7 +859,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss
 Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt
 sind.
 
-4. Abschnitt:18
+4. Abschnitt:19
 Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 Art. 31a
 
@@ -876,8 +878,8 @@ wurde, oder die über eine nach Artikel 13 Absatz 1 festgelegte, einheitliche un
 sachgerechte Nutzungsdauer oder über einen längeren Zeitraum linear abgeschrieben wurden, können bei der ElCom beantragen, dass für diese Anlagen der Zinssatz
 ohne die Reduktion nach Absatz 1 verrechnet werden darf.
 
-17
 18
+19
 
 14
 
@@ -903,9 +905,8 @@ von Erzeugern, Spannungshaltung, Primärregelung und die Anteile der Leistungsvo
 zugeordnet werden können, zu höchstens 0,4 Rappen pro kWh in Rechnung.
 2 Sie stellt in den Jahren 2009–2013 den Betreibern von Kraftwerken mit einer
 
-elektrischen Leistung von mindestens 50 MW den Teil der Kosten der Systemdienstleistungen, der mit dem nach Absatz 1 festgelegten Tarif von 0,4 Rappen pro kWh
-nicht gedeckt werden kann, gemäss ihrem Anteil an der Bruttoenergieerzeugung
-individuell in Rechnung.
+elektrischen Leistung von mindestens 50 MW den Teil der Kosten der Systemdienstleistungen, der mit dem nach Absatz 1 festgelegten Tarif von 0,4 Rappen pro
+kWh nicht gedeckt werden kann, gemäss ihrem Anteil an der Bruttoenergieerzeugung individuell in Rechnung.
 Art. 31c
 
 Anwendung der neuen Tarife, Veröffentlichung und Rückerstattung
@@ -935,18 +936,18 @@ auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstab
 
 Energie
 
-5. Abschnitt: Inkrafttreten19
+5. Abschnitt: Inkrafttreten20
 Art. 32
 
-…20
+…21
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 2 Artikel 11 Absätze 1 und 4 tritt am 1. Januar 2009 in Kraft.
 3 Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
 4 Anhang Ziff. 2 (Energieverordnung) tritt wie folgt in Kraft:
 
-19
 20
+21
 
 16
 
@@ -968,179 +969,24 @@ Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 Aufgehoben durch Ziff. I der V vom 12. Dez. 2008, mit Wirkung seit 1. Jan. 2009
 (AS 2008 6467).
 
-734.71
-
 Stromversorgungsverordnung
 
+734.71
 Anhang
 (Art. 28)
 
 Änderung bisherigen Rechts
-Die nachstehenden Bundesgesetze werden wie folgt geändert:
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…22
 
-1. Verordnung vom 22. November 200621 über die Gebühren und
-Aufsichtsabgaben des Bundesamtes für Energie
-Titel
-…
-Ingress
-…
-Art. 1 Abs. 1 Bst. b, Abs. 2 und 4
-…
-Art. 4 Abs. 1 Einleitungssatz und Abs. 2
-…
-Art. 6
-…
-Art. 7
-…
-Art. 13a
-…
-Art. 13b
-…
+22
 
-21
-
-SR 730.05. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2008 1223 konsultiert werden.
 
 17
 
 734.71
 
-Energie
-
-2. Energieverordnung vom 7. Dezember 199822
-Art. 1 Bst. a–f, h und o
-a.–e. Aufgehoben
-f.
-
-…
-
-h.
-
-…
-
-o.
-
-…
-
-Art. 1d
-…
-Art. 1f
-…
-Art. 1g
-…
-
-2. Kapitel: …
-Art. 2
-…
-Art. 2a–2c
-…
-
-2a. Kapitel: …
-1. Abschnitt: …
-Art. 3
-…
-Art. 3a
-…
-
-22
-
 18
-
-SR 730.01. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Stromversorgungsverordnung
-
-734.71
-
-2. Abschnitt: …
-Art. 3b−3i
-…
-
-3. Abschnitt: …
-Art. 3j und 3k
-…
-
-4. Abschnitt: …
-Art. 3l−3o
-…
-
-5. Abschnitt: …
-Art. 3p und 3q
-…
-
-6. Abschnitt: …
-Art. 4 und 5
-…
-Art. 5a–5c
-Aufgehoben
-
-2b. Kapitel: …
-Art. 6
-…
-
-19
-
-734.71
-Gliederungstitel vor Art. 6a
-
-…
-Art. 6a
-…
-Gliederungstitel vor Art. 11a
-
-…
-Art. 11a
-…
-Gliederungstitel vor Art. 12
-
-…
-Art. 12 Abs. 2
-…
-Gliederungstitel vor Art. 17a
-
-…
-Art. 17a−17c
-…
-Art. 21 Abs. 1
-…
-Art. 22 Abs. 1 und 2
-…
-Art. 23 Abs. 1
-…
-Art. 26 Abs. 1
-Aufgehoben
-
-20
-
-Energie
-
-Stromversorgungsverordnung
-
-734.71
-
-Art. 28 Bst. e–g
-…
-Art. 28a
-…
-Art. 29
-…
-Art. 30 Bst. c
-…
-Anhänge
-1 Die bisherigen Anhänge 1.1 und 1.2 werden neu als Anhänge 2.1 und 2.2 numme-
-
-riert. Anhang 2.1 wird gemäss Beilage geändert.
-2 Der Anhang 3.6 (betrifft nur französischen Text) wird geändert und Anhang 4
-
-erhält die neue Fassung gemäss Beilage.
-3 Diese Verordnung erhält die zusätzlichen Anhänge 1.1–1.6 und 2.3 gemäss Bei-
-
-lage.
-
-21
-
-734.71
-
-22
 
 Energie
