@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20090101-fr-pdf-a.pdf"
+version: "2010-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20100316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20100316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er janvier 2009)
+du 14 mars 2008 (Etat le 16 mars 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -167,8 +167,9 @@ composante tarifaire s’appuie sur les prix du marché.
 
 2 Le gestionnaire du réseau de distribution est tenu de justifier, pour ses consomma-
 
-teurs finaux avec approvisionnement de base, la hausse ou la baisse des tarifs d’électricité. La justification doit indiquer les modifications de coûts qui sont à l’origine de
-la hausse ou de la baisse.
+teurs finaux avec approvisionnement de base, la hausse ou la baisse des tarifs
+d’électricité. La justification doit indiquer les modifications de coûts qui sont à
+l’origine de la hausse ou de la baisse.
 3 Le gestionnaire du réseau de distribution est tenu d’annoncer à l’ElCom les haus-
 
 ses des tarifs d’électricité ainsi que la justification communiquée aux consommateurs finaux au plus tard le 31 août.2
@@ -473,13 +474,24 @@ des réseaux, au maximum:
 l’exercice; et
 2. le capital de roulement net nécessaire à l’exploitation.
 
-b.
+b.7 Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pourcent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité
+de risque. Cette indemnité s’élèvera à 1,93 points à partir de 2009 et à
+1,73 points à partir de 2011. En cas de modification de la prime de marché,
+le Département fédéral de l’environnement, des transports, de l’énergie et de
+la communication (DETEC) adapte annuellement l’indemnité de risque
+après consultation de l’ElCom.
 
-Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pour-cent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité de risque. Cette indemnité s’élèvera à 1,93 points en 2009. En cas de
-modification de la prime de risque de marché, le Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication
-(DETEC) adapte annuellement l’indemnité de risque après consultation de
-l’ElCom.
+7
+
+Nouvelle teneur selon l’art. 1 de l’O du DETEC du 9 mars 2010 concernant l’indemnité
+de risque pour les valeurs patrimoniales nécessaires à l’exploitation des réseaux,
+en vigueur depuis le 16 mars 2010 (RO 2010 883).
+
+7
+
+734.71
+
+Energie
 
 4 Si, exceptionnellement, il n’est plus possible de déterminer les coûts d’acquisition
 
@@ -487,14 +499,8 @@ ou de fabrication des installations, il faut les calculer comme suit: les coûts
 officiels et appropriés, rétroactivement à la date d’acquisition ou de fabrication. Les
 coûts déjà facturés d’exploitation ou de capital des valeurs patrimoniales nécessaires
 à l’exploitation doivent être déduits. Dans tous les cas, seule entre en considération
-7
-
-734.71
-
-Energie
-
 la valeur d’une installation comparable. 20 % de la valeur ainsi calculée doivent être
-déduits.7
+déduits.8
 Art. 14
 
 Utilisation transfrontalière du réseau
@@ -540,17 +546,11 @@ LApEl.
 
 directement au réseau de transport, en proportion de l’énergie électrique soutirée par
 les consommateurs finaux:
-a.8 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
-démarrage autonome et de fonctionnement en îlotage des équipements producteurs, de maintien de la tension, de réglage primaire, ainsi que les parts
-de réserve de puissance pour les réglages secondaire et tertiaire qui ne peuvent être imputés à un groupe-bilan. Leur montant maximum est fixé chaque
-année par l’ElCom;
-7
+
 8
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6467).
 Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 
@@ -558,10 +558,14 @@ Approvisionnement en électricité. O
 
 734.71
 
+a.9 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
+démarrage autonome et de fonctionnement en îlotage des équipements producteurs, de maintien de la tension, de réglage primaire, ainsi que les parts
+de réserve de puissance pour les réglages secondaire et tertiaire qui ne peuvent être imputés à un groupe-bilan. Leur montant maximum est fixé chaque
+année par l’ElCom;
 b.
 
 les coûts des renforcements du réseau nécessaires à l’injection d’électricité
-visée aux art. 7, 7a et 7b de la loi du 26 juin 1998 sur l’énergie9; et
+visée aux art. 7, 7a et 7b de la loi du 26 juin 1998 sur l’énergie10; et
 
 c.
 
@@ -612,22 +616,26 @@ réseaux des niveaux inférieurs demandent au réseau de niveau supérieur.
 
 chaque niveau de réseau, les coûts imputables ainsi que les taxes et prestations
 fournies aux collectivités publiques de ce niveau de réseau.
-3 Si un réseau de distribution subit des surcoûts disproportionnés du fait du raccor-
-
-dement ou de l’exploitation d’équipements producteurs, ces surcoûts ne doivent pas
-être assimilés aux coûts du réseau, mais supportés dans une mesure raisonnable par
-les producteurs.
 
 9
+10
 
+Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6467).
 RS 730.0
 
 9
 
 734.71
-Art. 17
 
 Energie
+
+3 Si un réseau de distribution subit des surcoûts disproportionnés du fait du raccor-
+
+dement ou de l’exploitation d’équipements producteurs, ces surcoûts ne doivent pas
+être assimilés aux coûts du réseau, mais supportés dans une mesure raisonnable par
+les producteurs.
+Art. 17
 
 Imputation des coûts entre réseaux et détermination de la puissance
 maximale
@@ -669,20 +677,20 @@ Démarche en cas de congestion dans les fournitures transfrontalières
 mise en œuvre des dispositions sur les fournitures prioritaires prévues aux art. 13,
 al. 3 et 17, al. 2, LApEl et elle lui fait une proposition conforme à l’art. 17, al. 5,
 LApEl pour l’affectation des recettes.
+
+10
+
+Approvisionnement en électricité. O
+
+734.71
+
 2 Lors de l’attribution des capacités du réseau transfrontalier, les importateurs ne
 
 peuvent faire valoir le caractère prioritaire de l’approvisionnement de base des
 consommateurs finaux au sens de l’art. 17, al. 2, LApEl que s’ils établissent
 l’impossibilité de faire face à leurs obligations sans les importations ainsi que
 l’absence de livraisons notifiées dans la même période à des tiers à l’étranger.
-
-10
-
-Approvisionnement en électricité. O
-
 Art. 21
-
-734.71
 
 Exceptions portant sur l’accès au réseau et le calcul des coûts de
 réseau imputables
@@ -712,7 +720,7 @@ des coûts au sens de l’art. 15, al. 2, let. a.
 3 Les
 
 renforcements de réseau nécessaires pour les injections d’énergie par les
-producteurs au sens des art. 7, 7a et 7b de la loi du 26 juin 1998 sur l’énergie10 font
+producteurs au sens des art. 7, 7a et 7b de la loi du 26 juin 1998 sur l’énergie11 font
 partie des services-système de la société nationale du réseau de transport.
 4 Les indemnités pour les renforcements de réseau visés à l’al. 3 sont soumises à
 
@@ -735,13 +743,7 @@ trouver dans la zone de réglage Suisse. Tout point d’injection ou de soutirag
 
 minimales applicables aux groupes-bilan, selon des critères transparents et non
 discriminatoires. Elle le fait en tenant compte des besoins des petits groupes-bilan.
-3 Elle passe un contrat avec chaque groupe-bilan.
-4 Chaque groupe-bilan doit désigner un participant (responsable de groupe-bilan) qui
-
-le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
-tiers.
-
-10
+11
 
 RS 730.0
 
@@ -751,11 +753,16 @@ RS 730.0
 
 Energie
 
+3 Elle passe un contrat avec chaque groupe-bilan.
+4 Chaque groupe-bilan doit désigner un participant (responsable de groupe-bilan) qui
+
+le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
+tiers.
 5 Pour
 
 l’électricité reprise au sens de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie11 les groupes-bilan sont tenus de payer le prix usuel sur le marché selon
-l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie12 au groupe-bilan
+l’énergie12 les groupes-bilan sont tenus de payer le prix usuel sur le marché selon
+l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie13 au groupe-bilan
 pour les énergies renouvelables.
 Art. 24
 
@@ -767,11 +774,11 @@ après consultation de la société nationale du réseau de transport.
 2 Le responsable du groupe-bilan pour les énergies renouvelables édicte des direc-
 
 tives transparentes et non discriminatoires régissant l’injection d’électricité au sens
-de l’art. 7a de la loi du 26 juin 1998 sur l’énergie13. Ces directives sont soumises à
+de l’art. 7a de la loi du 26 juin 1998 sur l’énergie14. Ces directives sont soumises à
 l’approbation de l’OFEN. Pour les systèmes dont la production peut être contrôlée,
 le responsable du groupe-bilan pour les énergies renouvelables peut prévoir des
 rémunérations axées sur le programme prévisionnel. Cependant, le prix moyen sur
-l’année doit correspondre au moins aux rémunérations fixées dans les appendices 1.1 à 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie14.
+l’année doit correspondre au moins aux rémunérations fixées dans les appendices 1.1 à 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie15.
 3 Le responsable du groupe-bilan pour les énergies renouvelables peut refuser de
 
 rétribuer l’électricité reprise en vertu de l’art. 7a de la loi du 26 juin 1998 sur
@@ -791,11 +798,10 @@ fait l’objet d’une évaluation.
 société nationale du réseau de transport de prendre en charge la différence entre les
 rétributions pour l’injection au sens de l’art. 7a de la loi du 26 juin 1998 sur
 l’énergie et le prix du marché au sens de l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupebilan et ses coûts d’exécution.
-
-11
 12
 13
 14
+15
 
 12
 
@@ -814,7 +820,7 @@ Attribution des points d’injection
 
 1 Les points d’injection dont la puissance de raccordement ne dépasse pas 30 kVA,
 
-où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie15 et
+où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie16 et
 qui ne sont pas équipés d’un dispositif de mesure de la courbe de charge avec transmission automatique des données ainsi que les points d’injection où le courant est
 repris au sens de l’art. 28a de ladite loi sont attribués dans une mesure équivalente
 au groupe-bilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
@@ -858,7 +864,7 @@ après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’effic
 
 13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
 représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
-15
+16
 
 RS 730.0
 
@@ -870,7 +876,7 @@ Energie
 
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
 l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.
-5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie16 sont applica3F
+5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie17 sont applica3F
 
 bles par analogie à la collaboration d’organisations privées.
 
@@ -891,7 +897,7 @@ Mesure de la courbe de charge avec transmission automatique des
 données
 
 Les producteurs ayant des conditions de raccordement selon l’art. 28a de la loi du
-26 juin 1998 sur l’énergie17 sont libérés de l’obligation d’installer un système de
+26 juin 1998 sur l’énergie18 sont libérés de l’obligation d’installer un système de
 mesure de la courbe de charge avec transmission automatique des données au sens
 de l’art. 8, al. 5, quelle que soit leur puissance de raccordement.
 Art. 30
@@ -917,8 +923,8 @@ proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à 
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
 
-16
 17
+18
 
 14
 
@@ -929,7 +935,7 @@ Approvisionnement en électricité. O
 
 734.71
 
-Section 418
+Section 419
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -975,7 +981,7 @@ Application des nouveaux tarifs, publication et remboursement
 prévisionnels sur la base des art. 13, 31a et 31b.
 2 Ils publient ces tarifs conformément à l’art. 10 au plus tard le 1er avril 2009.
 
-18
+19
 
 Introduite par le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
@@ -1006,11 +1012,11 @@ prime l’intérêt privé au maintien de la décision.
 
 Section 5
 
-Entrée en vigueur19
+Entrée en vigueur20
 
 Art. 32
 
-...20
+...21
 
 1 La présente ordonnance entre en vigueur le 1er avril 2008, sous réserve des al. 2 à 4
 
@@ -1019,8 +1025,8 @@ ci-après.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
 4 Le ch. 2 de l’annexe (ordonnance sur l’énergie) entre en vigueur comme suit:
 
-19
 20
+21
 
 16
 
@@ -1050,172 +1056,16 @@ Annexe
 
 Modification du droit actuel
 Les actes législatifs fédéraux ci-après sont modifiés comme suit:
+...22
 
-1. Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de
-surveillance de l’Office fédéral de l’énergie21
-Titre:
-…
-Préambule
-…
-Art. 1, al. 1, let. b, al. 2 et 4
-…
-Art. 4, al. 1, phrase introductive et al. 2
-…
-Art. 6
-…
-Art. 7
-…
-Art. 13a
-…
-Art. 13b
-…
+22
 
-21
-
-RS 730.05. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2008 1223.
 
 17
 
 734.71
 
-Energie
-
-2. Ordonnance du 7 décembre 1998 sur l’énergie22
-Art. 1 let. a. à e. abrogées
-Art. 1 let. f, h et o
-…
-Art. 1d
-…
-Art. 1f et 1g
-…
-
-Chapitre 2
-
-…
-
-Art. 2, 2a à 2c
-…
-
-Chapitre 2a …
-Section 1
-Art. 3
-…
-Art. 3a
-…
-
-Section 2
-
-…
-
-Art. 3b à 3i
-…
-
-22
-
 18
-
-RS 730.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Approvisionnement en électricité. O
-
-Section 3
-
-734.71
-
-…
-
-Art. 3j et 3k
-…
-
-Section 4
-
-…
-
-Art. 3l à 3o
-…
-
-Section 5
-
-…
-
-Art. 3p et 3q
-…
-
-Section 6
-Art. 4 et 5
-…
-Art. 5a à 5c
-Abrogés
-
-Chapitre 2b …
-Art. 6
-…
-Titre précédent l’art. 6a
-
-Chapitre 2c …
-Art. 6a
-…
-
-19
-
-734.71
-Titre précédent l’art. 11a
-
-…
-Art. 11a
-…
-Titre précédent l’art. 12
-
-…
-Art. 12, al. 2
-…
-Titre précédent l’art. 17a
-
-…
-Art. 17a à 17c
-…
-Art. 21, al. 1
-…
-Art. 22, al. 1 et 2
-…
-Art. 23, al. 1
-...
-Art. 26, al. 1
-Abrogé
-Art. 28, let. e à g
-…
-Art. 28a
-…
-
-20
-
-Energie
-
-Approvisionnement en électricité. O
-
-734.71
-
-Art. 29
-…
-Art. 30, let. c
-…
-Appendices
-1 Les
-
-anciens appendices 1.1 et 1.2 deviennent les appendices 2.1 et 2.2.
-L’appendice 2.1 est modifié conformément au texte ci-joint.
-
-2 L’appendice 3.6 est modifié conformément au texte ci-joint et l’appendice 4 est
-
-remplacé par la version ci-jointe.
-3 L’ordonnance est complétée par les appendices 1.1 à 1.6 et 2.3 ci-joints.
-
-21
-
-734.71
-
-22
 
 Energie
