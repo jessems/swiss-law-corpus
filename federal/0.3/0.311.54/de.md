@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-de-pdf-a.pdf"
+version: "2010-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20100317/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20100317-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 19. Juni 2008)
+(Stand am 17. März 2010)
 
 Art. 1
 
@@ -87,7 +87,8 @@ von einem Gericht oder einer anderen zuständigen Behörde getroffenen Entscheid
 g)
 
 bezeichnet der Ausdruck «Einziehung», der gegebenenfalls den Verfall umfasst, die dauernde Entziehung von Vermögensgegenständen auf Grund einer
-von einem Gericht oder einer anderen zuständigen Behörde getroffenen Entscheidung;
+von einem Gericht oder einer anderen zuständigen Behörde getroffenen
+Entscheidung;
 
 h)
 
@@ -106,7 +107,8 @@ j)
 
 bezeichnet der Ausdruck «Organisation der regionalen Wirtschaftsintegration» eine von souveränen Staaten einer bestimmten Region gebildete Organisation, der ihre Mitgliedstaaten die Zuständigkeit für durch dieses Übereinkommen erfasste Angelegenheiten übertragen haben und die im Einklang
 mit ihren internen Verfahren ordnungsgemäss ermächtigt worden ist, dieses
-zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten; Bezugnahmen auf «Vertragsstaaten» in diesem Übereinkommen
+zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm
+beizutreten; Bezugnahmen auf «Vertragsstaaten» in diesem Übereinkommen
 finden auf solche Organisationen im Rahmen ihrer Zuständigkeit Anwendung.
 
 Art. 3
@@ -235,8 +237,7 @@ der Verfügung darüber oder des Eigentums oder der Rechte daran in der
 Kenntnis, dass es sich um Erträge aus Straftaten handelt;
 
 vorbehaltlich der Grundzüge seiner Rechtsordnung:
-i) den Erwerb, den Besitz oder die Verwendung von Vermögensgegenständen, wenn die betreffende Person bei Erhalt weiss, dass es sich um
-Erträge aus Straftaten handelt,
+i) den Erwerb, den Besitz oder die Verwendung von Vermögensgegenständen, wenn die betreffende Person bei Erhalt weiss, dass es sich um Erträge aus Straftaten handelt,
 ii) die Teilnahme an einer in Übereinstimmung mit diesem Artikel umschriebenen Straftat sowie die Vereinigung, die Verabredung, den Versuch, die Beihilfe, die Anstiftung, die Erleichterung und die Beratung in
 Bezug auf die Begehung einer solchen Straftat.
 
@@ -484,8 +485,8 @@ einziehbarer Vermögensgegenstände nachweist, soweit dies mit den Grundsätzen
 ihres innerstaatlichen Rechts und der Art der Gerichts- und anderen Verfahren vereinbar ist.
 (8) Dieser Artikel darf nicht so ausgelegt werden, dass er die Rechte gutgläubiger
 Dritter beeinträchtigt.
-(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht eines Vertragsstaats und
-vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
+(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten
+Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht eines Vertragsstaats und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
 Art. 13
 
 Internationale Zusammenarbeit zum Zweck der Einziehung
@@ -969,7 +970,8 @@ Sachverständiger vernommen8 werden muss, auf Ersuchen dieses anderen Vertragsst
 persönliche Erscheinen der betreffenden Person im Hoheitsgebiet des ersuchenden
 Vertragsstaats nicht möglich oder nicht wünschenswert ist. Die Vertragsstaaten
 können vereinbaren, dass die Vernehmung von einer Justizbehörde des ersuchenden
-Vertragsstaats in Gegenwart einer Justizbehörde des ersuchten Vertragsstaats durchgeführt wird.
+Vertragsstaats in Gegenwart einer Justizbehörde des ersuchten Vertragsstaats
+durchgeführt wird.
 (19) Der ersuchende Vertragsstaat übermittelt oder verwendet vom ersuchten Vertragsstaat erhaltene Informationen oder Beweismittel nicht ohne dessen vorherige
 Zustimmung für andere als in dem Ersuchen bezeichnete Ermittlungen, Strafverfolgungsmassnahmen oder Gerichtsverfahren. Dieser Absatz hindert den ersuchenden
 Vertragsstaat nicht daran, in seinem Verfahren Informationen oder Beweise offen zu
@@ -1106,7 +1108,8 @@ Rahmen der Zusammenarbeit auf internationaler Ebene zu schliessen. Diese Überei
 (3) In Ermangelung einer Übereinkunft nach Absatz 2 werden Entscheidungen über
 die Anwendung solcher besonderen Ermittlungsmethoden auf internationaler Ebene
 von Fall zu Fall getroffen und können, falls erforderlich, finanzielle Vereinbarungen
-und Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die betreffenden Vertragsstaaten in Betracht ziehen.
+und Absprachen im Hinblick auf die Ausübung der Gerichtsbarkeit durch die
+betreffenden Vertragsstaaten in Betracht ziehen.
 (4) Entscheidungen über die Anwendung der kontrollierten Lieferung auf internationaler Ebene können mit Zustimmung der betreffenden Vertragsstaaten auch
 Methoden umfassen, bei denen die Güter beispielsweise abgefangen und derart zur
 Weiterbeförderung freigegeben werden, dass sie entweder unangetastet bleiben oder
@@ -1469,7 +1472,8 @@ die Verhütung des Missbrauchs juristischer Personen durch organisierte
 kriminelle Gruppen; dies könnte folgende Massnahmen umfassen:
 i) die Einrichtung öffentlicher Register juristischer und natürlicher Personen, die an der Gründung, Leitung und Finanzierung juristischer Personen beteiligt sind,
 ii) die Schaffung der Möglichkeit, Personen, die wegen Straftaten nach
-diesem Übereinkommen verurteilt wurden, durch eine gerichtliche Entscheidung oder ein anderes geeignetes Mittel für einen angemessenen
+diesem Übereinkommen verurteilt wurden, durch eine gerichtliche
+Entscheidung oder ein anderes geeignetes Mittel für einen angemessenen
 
 27
 
@@ -1734,7 +1738,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 19. Juni 200812
+Geltungsbereich am 17. März 201012
 Vertragsstaaten
 
 Ratifikation
@@ -1755,6 +1759,7 @@ Armenien
 Aserbaidschan*
 Äthiopien*
 Australien
+Bahamas*
 Bahrain*
 Belarus*
 Belgien
@@ -1779,10 +1784,7 @@ Dschibuti
 Ecuador*
 El Salvador*
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
-Finnland
-Frankreich
+Europäische Union
 
 24. September 2003
 5. März
@@ -1804,6 +1806,7 @@ Frankreich
 2007
 27. Mai
 2004
+26. September 2008
 7. Juni
 2004 B
 25. Juni
@@ -1844,6 +1847,8 @@ Frankreich
 2004
 10. Februar
 2003
+21. Mai
+2004
 
 24. Oktober
 2003
@@ -1860,6 +1865,8 @@ Frankreich
 2007
 26. Juni
 2004
+26. Oktober
+2008
 7. Juli
 2004
 29. September 2003
@@ -1894,24 +1901,12 @@ Frankreich
 17. April
 2004
 29. September 2003
-
-21. Mai
-10. Februar
-29. Oktober
-
 20. Juni
 2004
-11. März
-2004
-29. September 2003
 
 12
 
 34
-
-2004
-2004
-2002
 
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
@@ -1929,6 +1924,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Finnland
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -1938,14 +1935,18 @@ Guinea
 Guinea-Bissau
 Guyana
 Honduras
+Indonesien*
 Irak
 Israel*
 Italien
 Jamaika
+Jemen*
+Jordanien
 Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar*
 Kenia
 Kirgisistan
@@ -1964,15 +1965,11 @@ Liberia
 Libyen
 Liechtenstein
 Litauen*
-Madagaskar
-Malawi
-Malaysia*
-Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
 
+10. Februar
+2004
+29. Oktober
+2002
 15. Dezember 2004 B
 5. Mai
 2003
@@ -1984,12 +1981,18 @@ Mauritius
 10. September 2007
 14. September 2004 B
 2. Dezember 2003
+20. April
+2009
 17. März
 2008 B
 27. Dezember 2006
 2. August
 2006
 29. September 2003
+8. Februar
+2010
+22. Mai
+2009
 12. Dezember 2005
 6. Februar
 2006
@@ -1997,6 +2000,8 @@ Mauritius
 2002
 15. Juli
 2004
+31. Juli
+2008
 10. März
 2008 B
 16. Juni
@@ -2027,19 +2032,10 @@ Mauritius
 2008
 9. Mai
 2002
-15. September 2005
-17. März
-2005
-24. September 2004
-12. April
-2002
-24. September 2003
-19. September 2002
-22. Juli
-2005 B
-21. April
-2003
 
+11. März
+2004
+29. September 2003
 14. Januar
 2005
 29. September 2003
@@ -2056,6 +2052,8 @@ Mauritius
 2004
 1. Januar
 2004
+20. Mai
+2009
 16. April
 2008
 26. Januar
@@ -2063,6 +2061,10 @@ Mauritius
 1. September 2006
 29. Oktober
 2003
+10. März
+2010
+21. Juni
+2009
 11. Januar
 2006
 8. März
@@ -2070,6 +2072,8 @@ Mauritius
 29. September 2003
 14. August
 2004
+30. August
+2008
 9. April
 2008
 16. Juli
@@ -2099,19 +2103,6 @@ Mauritius
 21. März
 2008
 29. September 2003
-15. Oktober
-2005
-16. April
-2005
-24. Oktober
-2004
-29. September 2003
-24. Oktober
-2003
-29. September 2003
-21. August
-2005
-29. September 2003
 
 35
 
@@ -2128,11 +2119,21 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Luxemburg
+Madagaskar
+Malawi
+Malaysia*
+Mali
+Malta
+Marokko
+Mauretanien
+Mauritius
 Mazedonien*
 Mexiko
 Mikronesien*
 Moldau*
 Monaco
+Mongolei
 Montenegro
 Mosambik
 Myanmar*
@@ -2147,6 +2148,7 @@ Nigeria
 Norwegen
 Oman
 Österreich
+Pakistan*
 Panama*
 Paraguay
 Peru
@@ -2158,20 +2160,21 @@ Rumänien
 Russland*
 Sambia
 São Tomé und Príncipe
-Saudi-Arabien*
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Simbabwe
-Singapur*
-Slowakei*
-Slowenien
-Spanien*
-Sri Lanka
-St. Kitts und Nevis
 
+12. Mai
+2008
+15. September 2005
+17. März
+2005
+24. September 2004
+12. April
+2002
+24. September 2003
+19. September 2002
+22. Juli
+2005 B
+21. April
+2003
 12. Januar
 2005
 4. März
@@ -2181,6 +2184,8 @@ St. Kitts und Nevis
 16. September 2005
 5. Juni
 2001
+27. Juni
+2008 B
 23. Oktober
 2006 N
 20. September 2006
@@ -2204,6 +2209,8 @@ St. Kitts und Nevis
 13. Mai
 2005 B
 23. September 2004
+13. Januar
+2010
 18. August
 2004
 22. September 2004
@@ -2222,29 +2229,22 @@ St. Kitts und Nevis
 2005 B
 12. April
 2006 B
-18. Januar
-2005
-30. April
-2004
-27. Oktober
-2006
-27. Oktober
-2003
-6. September 2001
-22. April
-2003
-12. Dezember 2007
-28. August
-2007
-3. Dezember 2003
-21. Mai
-2004
-1. März
-2002
-22. September 2006
-21. Mai
-2004
 
+11. Juni
+2008
+15. Oktober
+2005
+16. April
+2005
+24. Oktober
+2004
+29. September 2003
+24. Oktober
+2003
+29. September 2003
+21. August
+2005
+29. September 2003
 11. Februar
 2005
 29. September 2003
@@ -2253,6 +2253,8 @@ St. Kitts und Nevis
 16. Oktober
 2005
 29. September 2003
+27. Juli
+2008
 3. Juni
 2006
 20. Oktober
@@ -2277,6 +2279,8 @@ St. Kitts und Nevis
 2005
 23. Oktober
 2004
+12. Februar
+2010
 17. September 2004
 22. Oktober
 2004
@@ -2294,26 +2298,6 @@ St. Kitts und Nevis
 2005
 12. Mai
 2006
-17. Februar
-2005
-30. Mai
-2004
-26. November 2006
-26. November 2003
-29. September 2003
-29. September 2003
-11. Januar
-2008
-27. September 2007
-2. Januar
-2004
-20. Juni
-2004
-29. September 2003
-22. Oktober
-2006
-20. Juni
-2004
 
 36
 
@@ -2330,13 +2314,29 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Simbabwe
+Singapur*
+Slowakei*
+Slowenien
+Spanien*
+Sri Lanka
+St. Kitts und Nevis
 Südafrika*
 Sudan
 Suriname
+Syrien*
 Tadschikistan
 Tansania
+Timor-Leste
 Togo
 Trinidad und Tobago
+Tschad
 Tunesien*
 Türkei
 Turkmenistan
@@ -2352,21 +2352,46 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Gibraltar
 Falklandinseln
-Zentralafrikanische Republik
-Zypern
 
+18. Januar
+2005
+30. April
+2004
+27. Oktober
+2006
+27. Oktober
+2003
+6. September 2001
+22. April
+2003
+12. Dezember 2007
+28. August
+2007
+3. Dezember 2003
+21. Mai
+2004
+1. März
+2002
+22. September 2006
+21. Mai
+2004
 20. Februar
 2004
 10. Dezember 2004
 25. Mai
 2007 B
+8. April
+2009
 8. Juli
 2002
 24. Mai
 2006
+9. November 2009 B
 2. Juli
 2004
 6. November 2007
+18. August
+2009 B
 19. Juni
 2003
 25. März
@@ -2393,22 +2418,43 @@ Zypern
 27. November 2007
 11. Januar
 2007
-14. September 2004 B
-22. April
-2003
 
+17. Februar
+2005
+30. Mai
+2004
+26. November 2006
+26. November 2003
+29. September 2003
+29. September 2003
+11. Januar
+2008
+27. September 2007
+2. Januar
+2004
+20. Juni
+2004
+29. September 2003
+22. Oktober
+2006
+20. Juni
+2004
 21. März
 2004
 9. Januar
 2005
 24. Juni
 2007
+8. Mai
+2009
 29. September 2003
 23. Juni
 2006
+9. Dezember 2009
 1. August
 2004
 6. Dezember 2007
+17. September 2009
 29. September 2003
 29. September 2003
 27. April
@@ -2434,6 +2480,29 @@ Zypern
 27. November 2007
 11. Januar
 2007
+
+37
+
+0.311.54
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+14. September 2004 B
+22. April
+2003
+
 14. Oktober
 2004
 29. September 2003
@@ -2444,21 +2513,15 @@ a
 b
 c
 
-Vorbehalte und Erklärungen
-Die Vorbehalte, Erklärungen und Notifizierungen gemäss den Artikeln 5, 16, 18 und 31
-werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vorbehalte und Erklärungen (die Notifikationen der Vertragsstaaten über die zentralen
+Behörden, gemäss Artikel 18 Absatz 13 sowie die Notifikationen gemäss den Artikeln 5,
+Absatz 3, 16 Absatz 5, 18 Absatz 14 und 31 Absatz 6, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
+Die Vorbehalte, Erklärungen sowie die Notifikationen der Vertragsstaaten zu den erwähnten Artikeln werden mit Ausnahme jener der Schweiz in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Das Übereinkommen gilt nicht für Grönland und die Färöer.
 Das Übereinkommen gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-37
-
-0.311.54
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Notifizierung auf Grund des Artikels 18
 Schweiz

@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-fr-pdf-a.pdf"
+version: "2010-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20100317/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20100317-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 19 juin 2008)
+(Etat le 17
 
 Art. 1
+
+mars 2010)
 
 Objet
 
@@ -265,7 +267,9 @@ Criminalité transnationale organisée - conv.
 
 e)
 
-Lorsque les principes fondamentaux du droit interne d’un Etat partie l’exigent, il peut être disposé que les infractions énoncées au par. 1 du présent article ne s’appliquent pas aux personnes qui ont commis l’infraction principale;
+Lorsque les principes fondamentaux du droit interne d’un Etat partie
+l’exigent, il peut être disposé que les infractions énoncées au par. 1 du présent article ne s’appliquent pas aux personnes qui ont commis l’infraction
+principale;
 
 f)
 
@@ -392,9 +396,8 @@ dans l’attente du jugement ou de la procédure d’appel tiennent compte de la
 à l’esprit la gravité des infractions visées par la présente Convention lorsqu’ils
 envisagent l’éventualité d’une libération anticipée ou conditionnelle de personnes
 reconnues coupables de ces infractions.
-5. Lorsqu’il y a lieu, chaque Etat partie détermine, dans le cadre de son droit interne, une période de prescription prolongée au cours de laquelle des poursuites
-peuvent être engagées du chef d’une des infractions visées par la présente Convention, cette période étant plus longue lorsque l’auteur présumé de l’infraction s’est
-soustrait à la justice.
+5. Lorsqu’il y a lieu, chaque Etat partie détermine, dans le cadre de son droit interne, une période de prescription prolongée au cours de laquelle des poursuites peuvent être engagées du chef d’une des infractions visées par la présente Convention,
+cette période étant plus longue lorsque l’auteur présumé de l’infraction s’est soustrait à la justice.
 6. Aucune disposition de la présente Convention ne porte atteinte au principe selon
 lequel la définition des infractions établies conformément à celle-ci et des moyens
 juridiques de défense applicables ainsi que d’autres principes juridiques régissant la
@@ -478,9 +481,9 @@ territoire de l’Etat partie requis.
 2. Lorsqu’une demande est faite par un autre Etat partie qui a compétence pour
 connaître d’une infraction visée par la présente Convention, l’Etat partie requis
 prend des mesures pour identifier, localiser et geler ou saisir le produit du crime, les
-biens, les matériels ou les autres instruments visés au par. 1 de l’art. 12 de la présente Convention, en vue d’une éventuelle confiscation à ordonner soit par l’Etat
-partie requérant, soit comme suite à une demande formulée en vertu du par. 1 du
-présent article, par l’Etat partie requis.
+biens, les matériels ou les autres instruments visés au par. 1 de l’art. 12 de la présente Convention, en vue d’une éventuelle confiscation à ordonner soit par l’Etat partie
+requérant, soit comme suite à une demande formulée en vertu du par. 1 du présent
+article, par l’Etat partie requis.
 3. Les dispositions de l’art. 18 de la présente Convention s’appliquent mutatis
 mutandis au présent article. Outre les informations visées au par. 15 de l’art. 18, les
 demandes faites conformément au présent article contiennent:
@@ -998,9 +1001,10 @@ poursuivi, détenu, puni ou soumis à d’autres restrictions à sa liberté per
 ce territoire à raison d’actes, d’omissions ou de condamnations antérieurs à son
 départ du territoire de l’Etat partie requis. Cette immunité cesse lorsque le témoin,
 l’expert ou ladite personne ayant eu, pour une période de quinze jours consécutifs ou
-pour toute autre période convenue par les Etats parties, à compter de la date à laquelle ils ont été officiellement informés que leur présence n’était plus requise par
-les autorités judiciaires, la possibilité de quitter le territoire de l’Etat partie requérant, y sont néanmoins demeurés volontairement ou, l’ayant quitté, y sont revenus de
-leur plein gré.
+pour toute autre période convenue par les Etats parties, à compter de la date à laquelle ils ont été officiellement informés que leur présence n’était plus requise par les
+autorités judiciaires, la possibilité de quitter le territoire de l’Etat partie requérant, y
+sont néanmoins demeurés volontairement ou, l’ayant quitté, y sont revenus de leur
+plein gré.
 28. Les frais ordinaires encourus pour exécuter une demande sont à la charge de
 l’Etat partie requis, à moins qu’il n’en soit convenu autrement entre les Etats parties
 concernés. Lorsque des dépenses importantes ou extraordinaires sont ou se révèlent
@@ -1703,7 +1707,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 19 juin 20082
+Champ d’application le 17 mars 20102
 Etats parties
 
 Ratification
@@ -1723,6 +1727,7 @@ Arménie
 Australie
 Autriche
 Azerbaïdjan*
+Bahamas*
 Bahreïn*
 Bélarus*
 Belgique
@@ -1745,11 +1750,7 @@ Hong Kong
 Macao
 Chypre
 Colombie*
-Communauté européenne
-(CE/UE/CEE) *
 Comores
-Congo (Kinshasa)
-Costa Rica
 
 24 septembre
 20 février
@@ -1763,6 +1764,7 @@ Costa Rica
 27 mai
 23 septembre
 30 octobre
+26 septembre
 7 juin
 25 juin
 11 août
@@ -1785,6 +1787,13 @@ Costa Rica
 23 septembre
 22 avril
 4 août
+25 septembre
+
+2
+
+32
+
+Entrée en vigueur
 
 2003
 2004
@@ -1798,6 +1807,7 @@ Costa Rica
 2004
 2004
 2003
+2008
 2004 A
 2003
 2004
@@ -1820,6 +1830,7 @@ Costa Rica
 2003
 2003
 2004
+2003 A
 
 24 octobre
 21 mars
@@ -1833,6 +1844,7 @@ Costa Rica
 26 juin
 23 octobre
 29 novembre
+26 octobre
 7 juillet
 29 septembre
 10 septembre
@@ -1855,6 +1867,7 @@ Costa Rica
 23 octobre
 29 septembre
 3 septembre
+25 octobre
 
 2003
 2004
@@ -1868,6 +1881,7 @@ Costa Rica
 2004
 2004
 2003
+2008
 2004
 2003
 2004
@@ -1890,32 +1904,7 @@ Costa Rica
 2003
 2003
 2004
-
-21 mai
-25 septembre
-28 octobre
-24 juillet
-
-2004
-2003 A
-2005 A
 2003
-
-20 juin
-25 octobre
-27 novembre
-29 septembre
-
-2004
-2003
-2005
-2003
-
-2
-
-32
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1931,6 +1920,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
+Costa Rica
 Croatie
 Cuba*
 Danemarka
@@ -1956,25 +1947,22 @@ Guinée équatoriale
 Guyana
 Honduras
 Hongrie
+Indonésie*
 Iraq
 Israël*
 Italie
 Jamaïque
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
 Koweït
 Laos*
 Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Liechtenstein
-Lituanie*
-Macédoine*
-Madagascar
 
+28 octobre
+24 juillet
 24 janvier
 9 février
 30 septembre
@@ -2000,27 +1988,24 @@ Madagascar
 14 septembre
 2 décembre
 22 décembre
+20 avril
 17 mars
 27 décembre
 2 août
 29 septembre
+22 mai
+31 juillet
 16 juin
 2 octobre
 15 septembre
 12 mai
 26 septembre
 24 septembre
-7 décembre
-5 octobre
-22 septembre
-18 juin
-20 février
-9 mai
-12 janvier
-15 septembre
 
 Entrée en vigueur
 
+2005 A
+2003
 2003
 2007
 2003
@@ -2046,25 +2031,22 @@ Entrée en vigueur
 2004 A
 2003
 2006
+2009
 2008 A
 2006
 2006
 2003
+2009
+2008
 2004 A
 2003
 2005 A
 2006
 2003 A
 2003
-2001
-2005
-2004 A
-2004
-2008
-2002
-2005
-2005
 
+27 novembre
+29 septembre
 29 septembre
 11 mars
 30 octobre
@@ -2090,25 +2072,22 @@ Entrée en vigueur
 14 octobre
 1er janvier
 21 janvier
+20 mai
 16 avril
 26 janvier
 1er septembre
 29 octobre
+21 juin
+30 août
 16 juillet
 1er novembre
 15 octobre
 11 juin
 26 octobre
 24 octobre
-29 septembre
-4 novembre
-22 octobre
-18 juillet
-21 mars
-29 septembre
-11 février
-15 octobre
 
+2005
+2003
 2003
 2007
 2003
@@ -2134,24 +2113,19 @@ Entrée en vigueur
 2004
 2004
 2007
+2009
 2008
 2007
 2006
 2003
+2009
+2008
 2004
 2003
 2005
 2006
 2003
 2003
-2003
-2005
-2004
-2004
-2008
-2003
-2005
-2005
 
 33
 
@@ -2166,6 +2140,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie*
+Luxembourg
+Macédoine*
+Madagascar
 Malaisie*
 Malawi
 Mali
@@ -2177,6 +2160,7 @@ Mexique
 Micronésie*
 Moldova*
 Monaco
+Mongolie
 Monténégro
 Mozambique
 Myanmar*
@@ -2190,26 +2174,23 @@ Iles Cook
 Oman
 Ouganda
 Ouzbékistan*
+Pakistan*
 Panama*
 Paraguay
 Pays-Basc
 Aruba
 Pérou
 Philippines
-Pologne
-Portugal
-Qatar*
-République centrafricaine
-République dominicaine
-Roumanie
-Royaume-Uni
-Gibraltar
-Iles Falkland
-Russie*
-Rwanda
-Saint-Kitts-et-Nevis
-Sao Tomé-et-Principe
 
+7 décembre
+5 octobre
+22 septembre
+18 juin
+20 février
+9 mai
+12 mai
+12 janvier
+15 septembre
 24 septembre
 17 mars
 12 avril
@@ -2221,6 +2202,7 @@ Sao Tomé-et-Principe
 24 mai
 16 septembre
 5 juin
+27 juin
 23 octobre
 20 septembre
 30 mars
@@ -2234,30 +2216,27 @@ Sao Tomé-et-Principe
 13 mai
 9 mars
 9 décembre
+13 janvier
 18 août
 22 septembre
 26 mai
 18 janvier
 23 janvier
 28 mai
-12 novembre
-10 mai
-10 mars
-14 septembre
-26 octobre
-4 décembre
-9 février
-27 novembre
-11 janvier
-26 mai
-26 septembre
-21 mai
-12 avril
 
 34
 
 Entrée en vigueur
 
+2001
+2005
+2004 A
+2004
+2008
+2002
+2008
+2005
+2005
 2004
 2005
 2002
@@ -2269,6 +2248,7 @@ Entrée en vigueur
 2004 A
 2005
 2001
+2008 A
 2006 S
 2006
 2004 A
@@ -2282,26 +2262,23 @@ Entrée en vigueur
 2005 A
 2005
 2003
+2010
 2004
 2004
 2004
 2007
 2002
 2002
-2001
-2004
-2008 A
-2004 A
-2006
-2002
-2006
-2007
-2007
-2004
-2003
-2004
-2006 A
 
+29 septembre
+4 novembre
+22 octobre
+18 juillet
+21 mars
+29 septembre
+11 juin
+11 février
+15 octobre
 24 octobre
 16 avril
 29 septembre
@@ -2313,6 +2290,7 @@ Entrée en vigueur
 23 juin
 16 octobre
 29 septembre
+27 juillet
 3 juin
 20 octobre
 29 avril
@@ -2326,12 +2304,189 @@ Entrée en vigueur
 12 juin
 8 avril
 8 janvier
+12 février
 17 septembre
 22 octobre
 25 juin
 18 janvier
 29 septembre
 29 septembre
+
+2003
+2005
+2004
+2004
+2008
+2003
+2008
+2005
+2005
+2004
+2005
+2003
+2003
+2003
+2003
+2005
+2003
+2004
+2005
+2003
+2008
+2006
+2006
+2004
+2003
+2003
+2004
+2003
+2003
+2003
+2004
+2005
+2005
+2004
+2010
+2004
+2004
+2004
+2007
+2003
+2003
+
+0.311.54
+
+Criminalité transnationale organisée - conv.
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Pologne
+Portugal
+Qatar*
+République centrafricaine
+République dominicaine
+Roumanie
+Royaume-Uni
+Gibraltar
+Iles Falkland
+Russie*
+Rwanda
+Saint-Kitts-et-Nevis
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Singapour*
+Slovaquie*
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Timor-Leste
+Togo
+Trinité-et-Tobago
+Tunisie*
+Turkménistan
+Turquie
+Ukraine*
+Union européenne
+Uruguay
+Vanuatu
+Venezuela*
+
+12 novembre
+10 mai
+10 mars
+14 septembre
+26 octobre
+4 décembre
+9 février
+27 novembre
+11 janvier
+26 mai
+26 septembre
+21 mai
+12 avril
+27 octobre
+6 septembre
+22 avril
+28 août
+3 décembre
+21 mai
+10 décembre
+22 septembre
+30 avril
+27 octobre
+25 mai
+8 avril
+8 juillet
+24 mai
+18 août
+9 novembre
+2 juillet
+6 novembre
+19 juin
+28 mars
+25 mars
+21 mai
+21 mai
+4 mars
+4 janvier
+13 mai
+
+Entrée en vigueur
+
+2001
+2004
+2008 A
+2004 A
+2006
+2002
+2006
+2007
+2007
+2004
+2003
+2004
+2006 A
+2003
+2001
+2003
+2007
+2003
+2004
+2004
+2006
+2004
+2006
+2007 A
+2009
+2002
+2006
+2009 A
+2009 A
+2004
+2007
+2003
+2005 A
+2003
+2004
+2004
+2005
+2006 A
+2002
+
 29 septembre
 9 juin
 9 avril
@@ -2345,145 +2500,6 @@ Entrée en vigueur
 26 octobre
 20 juin
 12 mai
-
-2004
-2005
-2003
-2003
-2003
-2003
-2005
-2003
-2004
-2005
-2003
-2006
-2006
-2004
-2003
-2003
-2004
-2003
-2003
-2003
-2004
-2005
-2005
-2004
-2004
-2004
-2004
-2007
-2003
-2003
-2003
-2004
-2008
-2004
-2006
-2003
-2006
-2007
-2007
-2004
-2003
-2004
-2006
-
-0.311.54
-
-Criminalité transnationale organisée - conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Sénégal
-Serbie
-Seychelles
-Singapour*
-Slovaquie*
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Tadjikistan
-Tanzanie
-Togo
-Trinité-et-Tobago
-Tunisie*
-Turkménistan
-Turquie
-Ukraine*
-Uruguay
-Vanuatu
-Venezuela*
-Zambie
-Zimbabwe
-
-27 octobre
-6 septembre
-22 avril
-28 août
-3 décembre
-21 mai
-10 décembre
-22 septembre
-30 avril
-27 octobre
-25 mai
-8 juillet
-24 mai
-2 juillet
-6 novembre
-19 juin
-28 mars
-25 mars
-21 mai
-4 mars
-4 janvier
-13 mai
-24 avril
-12 décembre
-
-*
-
-a
-b
-c
-
-Entrée en vigueur
-
-2003
-2001
-2003
-2007
-2003
-2004
-2004
-2006
-2004
-2006
-2007 A
-2002
-2006
-2004
-2007
-2003
-2005 A
-2003
-2004
-2005
-2006 A
-2002
-2005 A
-2007
-
 26 novembre
 29 septembre
 29 septembre
@@ -2495,60 +2511,115 @@ Entrée en vigueur
 30 mai
 26 novembre
 24 juin
+8 mai
 29 septembre
 23 juin
+17 septembre
+9 décembre
 1er août
 6 décembre
 29 septembre
 27 avril
 29 septembre
 20 juin
+20 juin
 3 avril
 3 février
 29 septembre
-24 mai
-11 janvier
 
 2003
-2003
-2003
-2007
 2004
-2004
-2005
-2006
-2004
-2006
-2007
-2003
-2006
-2004
-2007
-2003
-2005
-2003
-2004
-2005
-2006
-2003
-2005
 2008
-
-Réserves et déclarations.
-Les réserves, déclarations et les notifications en vertu des art. 5, 16 18 et 31, à l’exception
-de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais
-pourront être consultés à l’adresse du site Internet des Nations Unies :
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas à Groënland et aux Iles Féroé.
-La convention ne s’applique pas à Tokélaou.
-Pour le Royaume en Europe.
+2004
+2006
+2003
+2006
+2007
+2007
+2004
+2003
+2004
+2006
+2003
+2003
+2003
+2007
+2004
+2004
+2005
+2006
+2004
+2006
+2007
+2009
+2003
+2006
+2009
+2009
+2004
+2007
+2003
+2005
+2003
+2004
+2004
+2005
+2006
+2003
 
 35
 
 0.311.54
 
 Répression de certains délits
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Yémen*
+Zambie
+Zimbabwe
+
+8 février
+24 avril
+12 décembre
+
+*
+
+a
+b
+c
+
+Entrée en vigueur
+
+2010
+2005 A
+2007
+
+10 mars
+24 mai
+11 janvier
+
+2010
+2005
+2008
+
+Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
+notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13
+ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5, art. 18, par. 14 et art. 31,
+par. 6).
+Les réserves, déclarations et notifications des Etats parties aux articles mentionnés
+ci-dessus, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
+Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des
+Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
+La convention ne s’applique pas au Groenland et aux Iles Féroé.
+La convention ne s’applique pas à Tokélaou.
+Pour le Royaume en Europe.
 
 Notification en vertu de l’art 18
 Suisse
