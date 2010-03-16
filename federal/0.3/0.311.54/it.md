@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2008-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20080619/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20080619-it-pdf-a.pdf"
+version: "2010-03-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20100317/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20100317-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 19 giugno 2008)
+(Stato 17 marzo 2010)
 
 Art. 1
 
@@ -1196,15 +1196,15 @@ Ciascuno Stato Parte adotta, in particolare, misure effettive per:
 a)
 
 rafforzare e, laddove necessario, istituire canali di comunicazione tra le
-rispettive autorità, istituzioni e servizi competenti, al fine di rendere più sem21
+rispettive autorità, istituzioni e servizi competenti, al fine di rendere più
+21
 
 0.311.54
 
 Repressione di taluni reati
 
-plice il sicuro e rapido scambio di informazioni riguardanti tutti gli aspetti
-dei reati di cui alla presente Convenzione, compresi, se gli Stati Parte lo
-ritengono opportuno, i collegamenti con altre attività criminali;
+semplice il sicuro e rapido scambio di informazioni riguardanti tutti gli aspetti dei reati di cui alla presente Convenzione, compresi, se gli Stati Parte
+lo ritengono opportuno, i collegamenti con altre attività criminali;
 b)
 
 cooperare con altri Stati Parte nella conduzione di indagini relative ai reati
@@ -1690,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale. Conv.
 
-Campo d’applicazione il 19 giugno 20083
+Campo di applicazione il 17 marzo 20103
 Stati partecipanti
 
 Ratifica
@@ -1708,13 +1708,14 @@ Armenia
 Australia
 Austria
 Azerbaigian*
+Bahamas*
 Bahrein*
 Belarus*
 Belgio
 Belize*
 Benin
 Bolivia*
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
 Brunei
@@ -1724,7 +1725,7 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-Centrafricana, Repubblica
+Ciad
 Cile
 Cina*
 Hong Kong
@@ -1732,11 +1733,7 @@ Macao
 Cipro
 Colombia*
 Comore
-Comunità europea (CE/UE/CEE)*
 Congo (Kinshasa)
-Costa Rica
-Croazia
-Cuba*
 
 24 settembre
 21 agosto
@@ -1748,6 +1745,7 @@ Cuba*
 27 maggio
 23 settembre
 30 ottobre
+26 settembre
 7 giugno
 25 giugno
 11 agosto
@@ -1764,7 +1762,7 @@ Cuba*
 6 febbraio
 13 maggio
 15 luglio
-14 settembre
+18 agosto
 29 novembre
 23 settembre
 27 settembre
@@ -1772,11 +1770,7 @@ Cuba*
 22 aprile
 4 agosto
 25 settembre
-21 maggio
 28 ottobre
-24 luglio
-24 gennaio
-9 febbraio
 
 3
 
@@ -1792,6 +1786,7 @@ Entrata in vigore
 2004
 2004
 2003
+2008
 2004 A
 2003
 2004
@@ -1808,7 +1803,7 @@ Entrata in vigore
 2006
 2002
 2004
-2004 A
+2009 A
 2004
 2003
 2006
@@ -1816,11 +1811,7 @@ Entrata in vigore
 2003
 2004
 2003 A
-2004
 2005 A
-2003
-2003
-2007
 
 24 ottobre
 29 settembre
@@ -1832,6 +1823,7 @@ Entrata in vigore
 26 giugno
 23 ottobre
 29 novembre
+26 ottobre
 7 luglio
 29 settembre
 10 settembre
@@ -1848,7 +1840,7 @@ Entrata in vigore
 8 marzo
 29 settembre
 14 agosto
-14 ottobre
+17 settembre
 29 dicembre
 23 ottobre
 27 settembre
@@ -1856,11 +1848,7 @@ Entrata in vigore
 29 settembre
 3 settembre
 25 ottobre
-20 giugno
 27 novembre
-29 settembre
-29 settembre
-11 marzo
 
 2003
 2003
@@ -1872,6 +1860,7 @@ Entrata in vigore
 2004
 2004
 2003
+2008
 2004
 2003
 2004
@@ -1888,7 +1877,7 @@ Entrata in vigore
 2006
 2003
 2004
-2004
+2009
 2004
 2003
 2006
@@ -1896,11 +1885,7 @@ Entrata in vigore
 2003
 2004
 2003
-2004
 2005
-2003
-2003
-2007
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -1918,6 +1903,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Costa Rica
+Croazia
+Cuba*
 Danimarcaa
 Dominicana, Repubblica
 Ecuador*
@@ -1935,16 +1923,19 @@ Georgia
 Germania
 Giamaica
 Gibuti
+Giordania
 Grenada
 Guatemala
 Guinea
-Guinea Equatoriale
+Guinea equatoriale
 Guinea-Bissau
 Guyana
 Honduras
+Indonesia*
 Iraq
 Israele*
 Italia
+Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -1952,16 +1943,10 @@ Kuwait
 Laos*
 Lesotho
 Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein
-Lituania*
-Macedonia*
-Madagascar
-Malawi
-Malaysia*
 
+24 luglio
+24 gennaio
+9 febbraio
 30 settembre
 26 ottobre
 17 settembre
@@ -1979,6 +1964,7 @@ Malaysia*
 14 giugno
 29 settembre
 20 aprile
+22 maggio
 21 maggio
 25 settembre
 9 novembre
@@ -1986,9 +1972,11 @@ Malaysia*
 10 settembre
 14 settembre
 2 dicembre
+20 aprile
 17 marzo
 27 dicembre
 2 agosto
+31 luglio
 16 giugno
 2 ottobre
 15 settembre
@@ -1996,20 +1984,14 @@ Malaysia*
 26 settembre
 24 settembre
 7 dicembre
-5 ottobre
-22 settembre
-18 giugno
-20 febbraio
-9 maggio
-12 gennaio
-15 settembre
-17 marzo
-24 settembre
 
 32
 
 Entrata in vigore
 
+2003
+2003
+2007
 2003
 2006
 2002
@@ -2027,6 +2009,7 @@ Entrata in vigore
 2006
 2003
 2005 A
+2009
 2004 A
 2003
 2004 A
@@ -2034,9 +2017,11 @@ Entrata in vigore
 2007
 2004 A
 2003
+2009
 2008 A
 2006
 2006
+2008
 2004 A
 2003
 2005 A
@@ -2044,103 +2029,73 @@ Entrata in vigore
 2003 A
 2003
 2001
-2005
-2004 A
-2004
-2008
-2002
-2005
-2005
-2005
-2004
 
-30 ottobre
-25 novembre
-29 settembre
-4 aprile
-17 aprile
-6 giugno
-29 settembre
-22 agosto
-29 settembre
+29 settembre 2003
+29 settembre 2003
 11 marzo
-29 settembre
+2007
+30 ottobre
+2003
+25 novembre 2006
+29 settembre 2003
+4 aprile
+2004
+17 aprile
+2004
+6 giugno
+2007
+29 settembre 2003
+22 agosto
+2007
+29 settembre 2003
+11 marzo
+2004
+29 settembre 2003
 14 gennaio
-29 settembre
+2005
+29 settembre 2003
 5 ottobre
+2006
 14 luglio
+2006
 29 ottobre
+2003
 20 maggio
+2005
+21 giugno
+2009
 20 giugno
+2004
 25 ottobre
-9 dicembre
-29 settembre
+2003
+9 dicembre 2004
+29 settembre 2003
 10 ottobre
+2007
 14 ottobre
-1° gennaio
+2004
+1° gennaio 2004
+20 maggio
+2009
 16 aprile
+2008
 26 gennaio
-1° settembre
+2007
+1° settembre 2006
+30 agosto
+2008
 16 luglio
-1° novembre
+2004
+1° novembre 2003
 15 ottobre
+2005
 11 giugno
+2006
 26 ottobre
+2003
 24 ottobre
-29 settembre
-4 novembre
-22 ottobre
-18 luglio
-21 marzo
-29 settembre
-11 febbraio
-15 ottobre
-16 aprile
-24 ottobre
-
 2003
-2006
-2003
-2004
-2004
-2007
-2003
-2007
-2003
-2004
-2003
-2005
-2003
-2006
-2006
-2003
-2005
-2004
-2003
-2004
-2003
-2007
-2004
-2004
-2008
-2007
-2006
-2004
-2003
-2005
-2006
-2003
-2003
-2003
-2005
-2004
-2004
-2008
-2003
-2005
-2005
-2005
-2004
+29 settembre 2003
 
 0.311.54
 
@@ -2153,6 +2108,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania*
+Lussemburgo
+Macedonia*
+Madagascar
+Malawi
+Malaysia*
 Mali
 Malta
 Marocco
@@ -2162,6 +2127,7 @@ Messico
 Micronesia*
 Moldova*
 Monaco
+Mongolia
 Montenegro
 Mozambico
 Myanmar*
@@ -2175,28 +2141,24 @@ Isole Cook
 Oman
 Paesi Bassic
 Aruba
+Pakistan*
 Panama*
 Paraguay
 Perù
 Polonia
 Portogallo
 Qatar*
-Regno Unito
-Falkland, Isole
-Gibilterra
-Romania
-Ruanda
-Russia*
-Saint Kitts e Nevis
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Singapore*
-Slovacchia*
-Slovenia
-Spagna*
 
+5 ottobre
+22 settembre
+18 giugno
+20 febbraio
+9 maggio
+12 maggio
+12 gennaio
+15 settembre
+17 marzo
+24 settembre
 12 aprile
 24 settembre
 19 settembre
@@ -2206,6 +2168,7 @@ Spagna*
 24 maggio
 16 settembre
 5 giugno
+27 giugno
 23 ottobre
 20 settembre
 30 marzo
@@ -2219,30 +2182,26 @@ Spagna*
 13 maggio
 26 maggio
 18 gennaio
+13 gennaio
 18 agosto
 22 settembre
 23 gennaio
 12 novembre
 10 maggio
 10 marzo
-9 febbraio
-11 gennaio
-27 novembre
-4 dicembre
-26 settembre
-26 maggio
-21 maggio
-12 aprile
-22 aprile
-27 ottobre
-6 settembre
-28 agosto
-3 dicembre
-21 maggio
-1° marzo
 
 Entrata in vigore
 
+2005
+2004 A
+2004
+2008
+2002
+2008
+2005
+2005
+2005
+2004
 2002
 2003
 2002
@@ -2252,6 +2211,7 @@ Entrata in vigore
 2004 A
 2005
 2001
+2008 A
 2006 S
 2006
 2004 A
@@ -2265,28 +2225,24 @@ Entrata in vigore
 2005 A
 2004
 2007
+2010
 2004
 2004
 2002
 2001
 2004
 2008 A
-2006
-2007
-2007
-2002
-2003
-2004
-2004
-2006 A
-2003
-2003
-2001
-2007
-2003
-2004
-2002
 
+4 novembre
+22 ottobre
+18 luglio
+21 marzo
+29 settembre
+11 giugno
+11 febbraio
+15 ottobre
+16 aprile
+24 ottobre
 29 settembre
 24 ottobre
 29 settembre
@@ -2296,6 +2252,7 @@ Entrata in vigore
 23 giugno
 16 ottobre
 29 settembre
+27 luglio
 3 giugno
 20 ottobre
 29 aprile
@@ -2309,28 +2266,24 @@ Entrata in vigore
 12 giugno
 25 giugno
 18 gennaio
+12 febbraio
 17 settembre
 22 ottobre
 29 settembre
 29 settembre
 9 giugno
 9 aprile
-11 marzo
-11 gennaio
-27 novembre
-29 settembre
-26 ottobre
-25 giugno
-20 giugno
-12 maggio
-29 settembre
-26 novembre
-29 settembre
-27 settembre
-2 gennaio
-20 giugno
-29 settembre
 
+2005
+2004
+2004
+2008
+2003
+2008
+2005
+2005
+2005
+2004
 2003
 2003
 2003
@@ -2340,6 +2293,7 @@ Entrata in vigore
 2004
 2005
 2003
+2008
 2006
 2006
 2004
@@ -2353,27 +2307,13 @@ Entrata in vigore
 2005
 2004
 2007
+2010
 2004
 2004
 2003
 2003
 2004
 2008
-2006
-2007
-2007
-2003
-2003
-2004
-2004
-2006
-2003
-2003
-2003
-2007
-2004
-2004
-2003
 
 33
 
@@ -2388,6 +2328,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Regno Unito
+Gibilterra
+Isole Falkland
+Rep. Centrafricana
+Romania
+Ruanda
+Russia*
+Saint Kitts e Nevis
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Singapore*
+Siria*
+Slovacchia*
+Slovenia
+Spagna*
 Sri Lanka
 Stati Uniti*
 Sudafrica*
@@ -2397,6 +2354,7 @@ Svezia
 Svizzera
 Tagikistan
 Tanzania
+Timor-Leste
 Togo
 Trinidad e Tobago
 Tunisia*
@@ -2405,13 +2363,29 @@ Turkmenistan
 Ucraina*
 Uganda
 Ungheria
+Unione europea
 Uruguay
 Uzbekistan*
 Vanuatu
 Venezuela*
-Zambia
-Zimbabwe
 
+9 febbraio
+27 novembre
+11 gennaio
+14 settembre
+4 dicembre
+26 settembre
+26 maggio
+21 maggio
+12 aprile
+22 aprile
+27 ottobre
+6 settembre
+28 agosto
+8 aprile
+3 dicembre
+21 maggio
+1° marzo
 22 settembre
 3 novembre
 20 febbraio
@@ -2421,6 +2395,7 @@ Zimbabwe
 27 ottobre
 8 luglio
 24 maggio
+9 novembre
 2 luglio
 6 novembre
 19 giugno
@@ -2429,10 +2404,155 @@ Zimbabwe
 21 maggio
 9 marzo
 22 dicembre
+21 maggio
 4 marzo
 9 dicembre
 4 gennaio
 13 maggio
+
+34
+
+Entrata in vigore
+
+2006
+2007
+2007
+2004 A
+2002
+2003
+2004
+2004
+2006 A
+2003
+2003
+2001
+2007
+2009
+2003
+2004
+2002
+2006
+2005
+2004
+2004
+2007 A
+2004
+2006
+2002
+2006
+2009 A
+2004
+2007
+2003
+2003
+2005 A
+2004
+2005
+2006
+2004
+2005
+2003
+2006 A
+2002
+
+11 marzo
+27 novembre
+11 gennaio
+14 ottobre
+29 settembre
+26 ottobre
+25 giugno
+20 giugno
+12 maggio
+29 settembre
+26 novembre
+29 settembre
+27 settembre
+8 maggio
+2 gennaio
+20 giugno
+29 settembre
+22 ottobre
+3 dicembre
+21 marzo
+9 gennaio
+24 giugno
+30 maggio
+26 novembre
+29 settembre
+23 giugno
+9 dicembre
+1° agosto
+6 dicembre
+29 settembre
+29 settembre
+27 aprile
+20 giugno
+8 aprile
+21 gennaio
+20 giugno
+3 aprile
+8 gennaio
+3 febbraio
+29 settembre
+
+2006
+2007
+2007
+2004
+2003
+2003
+2004
+2004
+2006
+2003
+2003
+2003
+2007
+2009
+2004
+2004
+2003
+2006
+2005
+2004
+2005
+2007
+2004
+2006
+2003
+2006
+2009
+2004
+2007
+2003
+2003
+2005
+2004
+2005
+2007
+2004
+2005
+2004
+2006
+2003
+
+0.311.54
+
+Criminalità organizzata transnazionale. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Yemen*
+Zambia
+Zimbabwe
+
+8 febbraio
 24 aprile
 12 dicembre
 
@@ -2444,84 +2564,27 @@ c
 
 Entrata in vigore
 
-2006
-2005
-2004
-2004
-2007 A
-2004
-2006
-2002
-2006
-2004
-2007
-2003
-2003
-2005 A
-2004
-2005
-2006
-2005
-2003
-2006 A
-2002
+2010
 2005 A
 2007
 
-22 ottobre
-3 dicembre
-21 marzo
-9 gennaio
-24 giugno
-30 maggio
-26 novembre
-29 settembre
-23 giugno
-1° agosto
-6 dicembre
-29 settembre
-29 settembre
-27 aprile
-20 giugno
-8 aprile
-21 gennaio
-3 aprile
-8 gennaio
-3 febbraio
-29 settembre
+10 marzo
 24 maggio
 11 gennaio
 
-2006
-2005
-2004
-2005
-2007
-2004
-2006
-2003
-2006
-2004
-2007
-2003
-2003
-2005
-2004
-2005
-2007
-2005
-2004
-2006
-2003
+2010
 2005
 2008
 
-Riserve e dichiarazioni.
-Le riserve, dichiarazioni e notificazioni in virtù degli art. 5, 16, 18 e 31, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere
-consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org
-oppure ottenenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-La Conv. non vale per la Groenlandia e le Isole Faeröer.
+Riserve e dichiarazioni (nel campo d’applicazione qui sopra le notifiche degli Stati Parte
+trasmesse attraverso le autorità centrali conformemente all’art. 18 par. 13 nonché le
+notifiche conformemente agli art. 5 par. 3, 16 par. 5, 18 par. 14 e 31 par. 6 non sono
+contrassegnate con *).
+Le riserve, le dichiarazioni e le notifiche degli Stati parte ai citati articoli non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non vale per la Groenlandia né per le Isole Faeröer.
 La Conv. non vale per il Tokelau.
 Per il Regno in Europa.
 
@@ -2532,13 +2595,6 @@ giudiziaria, in applicazione dell’articolo 18 paragrafo 13 della presente Conv
 è:
 Ufficio federale di giustizia
 CH – 3003 Berna
-
-34
-
-Criminalità organizzata transnazionale. Conv.
-
-0.311.54
-
 Conformemente all’articolo 18 paragrafo 14 della presente Convenzione, le domande di assistenza giudiziaria e i relativi documenti allegati devono essere indirizzati
 alla Svizzera unitamente alla loro traduzione certificata conforme in francese, tedesco o italiano, qualora non fossero redatti in una di tali lingue.
 
