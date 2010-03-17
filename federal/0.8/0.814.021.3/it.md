@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2009-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20090617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20090617-it-pdf-a.pdf"
+version: "2010-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20100318/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20100318-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 9 agosto 2009)
+(Stato 18 marzo 2010)
 
 Art. 1
 
@@ -123,7 +123,7 @@ approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 9 agosto 20094
+Campo d'applicazione il 18 marzo 20104
 Stati partecipanti
 
 Ratifica
@@ -158,6 +158,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Cambogia
+Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
@@ -167,9 +168,8 @@ Cile
 Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)
+Comunità europea
 Congo (Brazzaville)
-Congo (Kinshasa)
 
 17 giugno
 25 maggio
@@ -198,6 +198,7 @@ Congo (Kinshasa)
 11 novembre
 18 ottobre
 31 gennaio
+21 agosto
 27 marzo
 31 luglio
 5 novembre
@@ -209,7 +210,6 @@ Congo (Kinshasa)
 2 dicembre
 17 novembre
 19 ottobre
-23 marzo
 
 4
 
@@ -244,6 +244,7 @@ Entrata in vigore
 2002
 2001
 2007 A
+2009
 1998
 2001 A
 1999
@@ -255,7 +256,6 @@ Entrata in vigore
 2002 A
 2000
 2001 A
-2005 A
 
 15 settembre
 23 agosto
@@ -284,6 +284,7 @@ Entrata in vigore
 9 febbraio
 16 gennaio
 1° maggio
+19 novembre
 10 novembre
 29 ottobre
 3 febbraio
@@ -295,7 +296,6 @@ Entrata in vigore
 2 marzo
 15 febbraio
 17 gennaio
-21 giugno
 
 2004
 2006
@@ -324,6 +324,7 @@ Entrata in vigore
 2003
 2002
 2007
+2009
 1999
 2001
 2000
@@ -335,7 +336,6 @@ Entrata in vigore
 2003
 2001
 2002
-2005
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (http://www.dfae.admin.ch/trattati).
@@ -352,19 +352,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
 Croazia
 Cuba
-Danimarcaa
+Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
 Figi
 Filippine
 Finlandia
@@ -392,10 +395,8 @@ Iran
 Iraq
 Irlanda
 Islanda
-Isole Cook
-Isole Marshall
-Israele
 
+23 marzo
 13 dicembre
 19 agosto
 1° dicembre
@@ -403,12 +404,14 @@ Israele
 12 settembre
 24 settembre
 7 marzo
+1° ottobre
 16 febbraio
 20 luglio
 8 dicembre
 16 febbraio
 5 luglio
 11 aprile
+25 novembre
 19 febbraio
 23 maggio
 18 giugno
@@ -436,12 +439,10 @@ Israele
 25 giugno
 6 ottobre
 8 febbraio
-22 dicembre
-27 gennaio
-28 maggio
 
 Entrata in vigore
 
+2005 A
 2001 A
 1998
 2005
@@ -449,12 +450,14 @@ Entrata in vigore
 2005
 2003
 2006 A
+2009 A
 2007 A
 2000
 2000 A
 2005 A
 2005 A
 2003 A
+2009
 2007 A
 2006
 2001
@@ -482,10 +485,8 @@ Entrata in vigore
 2008 A
 2005
 2000
-2003 A
-2003 A
-2003
 
+21 giugno
 13 marzo
 10 novembre
 1° marzo
@@ -493,12 +494,14 @@ Entrata in vigore
 11 dicembre
 23 dicembre
 5 giugno
+30 dicembre
 17 maggio
 18 ottobre
 8 marzo
 17 maggio
 3 ottobre
 10 luglio
+23 febbraio
 20 maggio
 21 agosto
 16 settembre
@@ -526,10 +529,8 @@ Entrata in vigore
 23 settembre
 4 gennaio
 8 maggio
-23 marzo
-27 aprile
-26 agosto
 
+2005
 2002
 1999
 2006
@@ -537,12 +538,14 @@ Entrata in vigore
 2005
 2003
 2006
+2009
 2007
 2000
 2001
 2005
 2005
 2003
+2010
 2007
 2006
 2001
@@ -570,9 +573,6 @@ Entrata in vigore
 2008
 2006
 2000
-2004
-2003
-2003
 5
 
 0.814.021.3
@@ -586,6 +586,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Isole Cook
+Isole Marshall
+Israele
 Italia
 Kenya
 Kirghizistan
@@ -626,10 +629,10 @@ Paesi Bassi
 Pakistan
 Palau
 Panama
-Paraguay
-Perù
-Polonia
 
+22 dicembre
+27 gennaio
+28 maggio
 1° maggio
 12 luglio
 13 maggio
@@ -670,14 +673,14 @@ Polonia
 2 settembre
 29 maggio
 5 marzo
-27 aprile
-20 maggio
-6 dicembre
 
 6
 
 Entrata in vigore
 
+2003 A
+2003 A
+2003
 2001
 2000
 2003
@@ -718,10 +721,10 @@ Entrata in vigore
 2005
 2001 A
 1999
-2001
-2008 A
-1999
 
+23 marzo
+27 aprile
+26 agosto
 30 luglio
 10 ottobre
 11 agosto
@@ -762,10 +765,10 @@ Entrata in vigore
 1° dicembre
 27 agosto
 10 novembre
-26 luglio
-18 agosto
-5 marzo
 
+2004
+2003
+2003
 2001
 2000
 2003
@@ -806,9 +809,6 @@ Entrata in vigore
 2005
 2001
 1999
-2001
-2008
-2000
 
 0.814.021.3
 
@@ -822,6 +822,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Paraguay
+Perù
+Polonia
 Portogallo
 Qatar
 Regno Unito
@@ -857,15 +860,15 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
 
+27 aprile
+20 maggio
+6 dicembre
 3 ottobre
 29 gennaio
 12 ottobre
@@ -901,17 +904,17 @@ Ucraina
 7 maggio
 6 dicembre
 23 giugno
+16 settembre
 26 novembre
 26 novembre
 10 giugno
 19 ottobre
-24 ottobre
-28 marzo
-31 agosto
-4 maggio
 
 Entrata in vigore
 
+2001
+2008 A
+1999
 2003
 2009
 2001
@@ -947,15 +950,15 @@ Entrata in vigore
 2009 A
 2002
 2003
+2009 A
 2001
 2003
 1999
 1999
-2003
-2008 A
-2000
-2007
 
+26 luglio
+18 agosto
+5 marzo
 1° gennaio
 29 aprile
 10 gennaio
@@ -991,15 +994,15 @@ Entrata in vigore
 5 agosto
 6 marzo
 22 settembre
+15 dicembre
 24 febbraio
 24 febbraio
 10 novembre
 17 gennaio
-24 gennaio
-26 giugno
-29 novembre
-2 agosto
 
+2001
+2008
+2000
 2004
 2009
 2002
@@ -1035,14 +1038,11 @@ Entrata in vigore
 2009
 2003
 2003
+2009
 2002
 2004
 1999
 2000
-2004
-2008
-2000
-2007
 7
 
 0.814.021.3
@@ -1056,6 +1056,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -1065,6 +1069,10 @@ Vietnam
 Yemen
 Zambia
 
+24 ottobre
+28 marzo
+31 agosto
+4 maggio
 23 novembre
 26 luglio
 16 febbraio
@@ -1076,8 +1084,14 @@ Zambia
 
 *
 
+8
+
 Entrata in vigore
 
+2003
+2008 A
+2000
+2007
 1999 A
 1999
 2000 A
@@ -1087,6 +1101,10 @@ Entrata in vigore
 2001 A
 2007 A
 
+24 gennaio
+26 giugno
+29 novembre
+2 agosto
 21 febbraio
 10 novembre
 16 maggio
@@ -1096,6 +1114,10 @@ Entrata in vigore
 22 luglio
 9 giugno
 
+2004
+2008
+2000
+2007
 2000
 1999
 2000
@@ -1110,19 +1132,3 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in frances
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a L’emendamento non vale per le Isole Färöer.
-
-8
-
-Sostanze che impoveriscono lo strato d’ozono.
-Emendamento al Prot. di Montreal del 17 set. 1997
-
-0.814.021.3
-
-9
-
-0.814.021.3
-
-10
-
-Protezione dell’equilibrio ecologico
