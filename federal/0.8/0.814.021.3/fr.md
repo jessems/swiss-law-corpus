@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2009-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20090617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20090617-fr-pdf-a.pdf"
+version: "2010-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20100318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20100318-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 août 2009)
+(Etat le 18 mars 2010)
 
 Art. 1
 
@@ -128,11 +128,12 @@ ratification, d’acceptation ou d’approbation.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 9 août 20093
+Champ d’application le 18 mars 20103
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -163,17 +164,17 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+Cameroun
 Canada
 Cap-Vert
 Chili
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
+Corée (Sud)
 
 17 juin
 11 novembre
@@ -204,11 +205,23 @@ Corée (Nord)
 11 novembre
 18 octobre
 31 janvier
+21 août
 27 mars
 31 juillet
 17 juin
 2 juin
 16 juin
+2 décembre
+19 octobre
+23 mars
+13 décembre
+19 août
+
+3
+
+4
+
+Entrée en vigueur
 
 2004 A
 2004 A
@@ -239,11 +252,17 @@ Corée (Nord)
 2002
 2001
 2007 A
+2009
 1998
 2001 A
 1998
 2003
 2003 A
+2002 A
+2001 A
+2005 A
+2001 A
+1998
 
 15 septembre
 9 février
@@ -274,11 +293,17 @@ Corée (Nord)
 9 février
 16 janvier
 1er mai
+19 novembre
 10 novembre
 29 octobre
 10 novembre
 31 août
 14 septembre
+2 mars
+17 janvier
+21 juin
+13 mars
+10 novembre
 
 2004
 2005
@@ -309,41 +334,17 @@ Corée (Nord)
 2003
 2002
 2007
+2009
 1999
 2001
 1999
 2003
 2003
-
-17 novembre
-2 décembre
-19 octobre
-23 mars
-13 décembre
-
-2000
-2002 A
-2001 A
-2005 A
-2001 A
-
-15 février
-2 mars
-17 janvier
-21 juin
-13 mars
-
-2001
 2003
 2002
 2005
 2002
-
-3
-
-4
-
-Entrée en vigueur
+1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -356,12 +357,12 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
-Corée (Sud)
 Costa Rica
 Croatie
 Cuba
-Danemarka
+Danemark
 Djibouti
 Dominique
 Egypte
@@ -372,6 +373,7 @@ Erythrée
 Espagne
 Estonie
 Etats-Unis
+Ethiopie
 Fidji
 Finlande
 France
@@ -400,9 +402,7 @@ Islande
 Israël
 Italie
 Jamaïque
-Japon
 
-19 août
 1er décembre
 8 septembre
 12 septembre
@@ -417,6 +417,7 @@ Japon
 11 mai
 11 avril
 1er octobre
+25 novembre
 19 février
 18 juin
 25 juillet
@@ -445,11 +446,9 @@ Japon
 28 mai
 1er mai
 24 septembre
-30 août
 
 Entrée en vigueur
 
-1998
 2005
 2000
 2005
@@ -464,6 +463,7 @@ Entrée en vigueur
 1999
 2003 A
 2003
+2009
 2007 A
 2001
 2003
@@ -492,9 +492,7 @@ Entrée en vigueur
 2003
 2001
 2003 A
-2002
 
-10 novembre
 1er mars
 7 décembre
 11 décembre
@@ -509,6 +507,7 @@ Entrée en vigueur
 10 novembre
 10 juillet
 30 décembre
+23 février
 20 mai
 16 septembre
 23 octobre
@@ -537,9 +536,7 @@ Entrée en vigueur
 26 août
 30 juillet
 23 décembre
-28 novembre
 
-1999
 2006
 2000
 2005
@@ -554,6 +551,7 @@ Entrée en vigueur
 1999
 2003
 2003
+2010
 2007
 2001
 2003
@@ -582,7 +580,6 @@ Entrée en vigueur
 2003
 2001
 2003
-2002
 5
 
 0.814.021.3
@@ -593,7 +590,9 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Japon
 Jordanie
 Kenya
 Kirghizistan
@@ -637,9 +636,8 @@ Palaos
 Panama
 Paraguay
 Pays-Bas
-Pérou
-Philippines
 
+30 août
 3 février
 12 juillet
 13 mai
@@ -683,13 +681,12 @@ Philippines
 5 mars
 27 avril
 21 février
-20 mai
-23 mai
 
 6
 
 Entrée en vigueur
 
+2002
 1999
 2000
 2003
@@ -733,9 +730,8 @@ Entrée en vigueur
 1999
 2001
 2000
-2008 A
-2006
 
+28 novembre
 10 novembre
 10 octobre
 11 août
@@ -779,9 +775,8 @@ Entrée en vigueur
 10 novembre
 26 juillet
 21 mai
-18 août
-21 août
 
+2002
 1999
 2000
 2003
@@ -825,8 +820,6 @@ Entrée en vigueur
 1999
 2001
 2000
-2008
-2006
 
 0.814.021.3
 
@@ -836,11 +829,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Pérou
+Philippines
 Pologne
 Portugal
 Qatar
 République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -872,20 +869,19 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
 Tunisie
-Turkménistan
-Turquie
-Tuvalu
-Ukraine
-Uruguay
 
+20 mai
+23 mai
 6 décembre
 3 octobre
 29 janvier
 29 mai
+1er octobre
 5 novembre
 21 mai
 12 octobre
@@ -917,22 +913,21 @@ Uruguay
 6 décembre
 30 mai
 23 juin
+16 septembre
 26 novembre
 26 novembre
 10 juin
 19 octobre
-28 mars
-24 octobre
-31 août
-4 mai
-16 février
 
 Entrée en vigueur
 
+2008 A
+2006
 1999
 2003
 2009
 2008
+2009 A
 1999
 2001
 2001
@@ -964,20 +959,19 @@ Entrée en vigueur
 2002
 2001
 2003
+2009 A
 2001
 2003
 1999
 1999
-2008 A
-2003
-2000
-2007
-2000 A
 
+18 août
+21 août
 5 mars
 1er janvier
 29 avril
 27 août
+30 décembre
 3 février
 19 août
 10 janvier
@@ -1009,20 +1003,19 @@ Entrée en vigueur
 6 mars
 28 août
 22 septembre
+15 décembre
 24 février
 24 février
 10 novembre
 17 janvier
-26 juin
-24 janvier
-29 novembre
-2 août
-16 mai
 
+2008
+2006
 2000
 2004
 2009
 2008
+2009
 2000
 2001
 2002
@@ -1054,14 +1047,10 @@ Entrée en vigueur
 2003
 2001
 2003
+2009
 2002
 2004
 1999
-2000
-2008
-2004
-2000
-2007
 2000
 7
 
@@ -1073,12 +1062,25 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
+Turkménistan
+Turquie
+Tuvalu
+Ukraine
+Union européenne
+Uruguay
 Venezuela
 Vietnam
 Yémen
 Zambie
 
+28 mars
+24 octobre
+31 août
+4 mai
+17 novembre
+16 février
 13 mai
 3 décembre
 23 avril
@@ -1086,17 +1088,27 @@ Zambie
 
 *
 
-a
-
 8
 
 Entrée en vigueur
 
+2008 A
+2003
+2000
+2007
+2000
+2000 A
 2002
 2004
 2001 A
 2007 A
 
+26 juin
+24 janvier
+29 novembre
+2 août
+15 février
+16 mai
 11 août
 3 mars
 22 juillet
@@ -1107,8 +1119,13 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-L’amendement ne s’applique pas aux Iles Féroé.
 
+2008
+2004
+2000
+2007
+2001
+2000
 2002
 2005
 2001
