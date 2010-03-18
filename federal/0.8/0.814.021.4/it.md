@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2009-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20090630/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20090630-it-pdf-a.pdf"
+version: "2010-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20100319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20100319-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 9 agosto 2009)
+(Stato 19 marzo 2010)
 
 Art. 1
 
@@ -202,7 +202,7 @@ approvazione.
 Sostanze che impoveriscono lo strato d’ozono.
 Emendamento al Prot. di Montreal del 3 dic. 1999
 
-Campo d'applicazione il 9 agosto 20094
+Campo d'applicazione il 19 marzo 20104
 Stati partecipanti
 
 Ratifica
@@ -231,6 +231,7 @@ Bulgaria
 Burkina Faso
 Burundi
 Cambogia
+Camerun
 Canada
 Ceca, Repubblica
 Centrafricana, Repubblica
@@ -238,7 +239,6 @@ Cile
 Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -246,8 +246,6 @@ Corea (Sud)
 Costa Rica
 Croazia
 Cuba
-Danimarcaa
-Dominica
 
 17 giugno
 25 maggio
@@ -270,6 +268,7 @@ Dominica
 11 novembre
 18 ottobre
 31 gennaio
+21 agosto
 9 febbraio
 9 maggio
 29 maggio
@@ -277,7 +276,6 @@ Dominica
 2 settembre
 15 settembre
 2 dicembre
-25 marzo
 19 ottobre
 23 marzo
 13 dicembre
@@ -285,8 +283,6 @@ Dominica
 1° dicembre
 25 aprile
 12 settembre
-24 settembre
-7 marzo
 
 4
 
@@ -313,6 +309,7 @@ Entrata in vigore
 2002
 2001
 2007 A
+2009
 2001
 2001
 2008
@@ -320,7 +317,6 @@ Entrata in vigore
 2004
 2006 A
 2002 A
-2002
 2001 A
 2005 A
 2001 A
@@ -328,8 +324,6 @@ Entrata in vigore
 2008
 2002
 2005
-2003
-2006 A
 
 15 settembre
 23 agosto
@@ -352,6 +346,7 @@ Entrata in vigore
 9 febbraio
 25 febbraio
 1° maggio
+19 novembre
 25 febbraio
 25 febbraio
 27 agosto
@@ -359,7 +354,6 @@ Entrata in vigore
 1° dicembre
 14 dicembre
 2 marzo
-23 giugno
 25 febbraio
 21 giugno
 13 marzo
@@ -367,8 +361,6 @@ Entrata in vigore
 1° marzo
 24 luglio
 11 dicembre
-23 dicembre
-5 giugno
 
 2004
 2006
@@ -391,6 +383,7 @@ Entrata in vigore
 2003
 2002
 2007
+2009
 2002
 2002
 2008
@@ -399,15 +392,12 @@ Entrata in vigore
 2006
 2003
 2002
-2002
 2005
 2002
 2004
 2009
 2002
 2005
-2003
-2006
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (http://www.dfae.admin.ch/trattati).
@@ -425,11 +415,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarca
+Dominica
+Dominicana, Repubblica
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
+Etiopia
 Figi
 Filippine
 Finlandia
@@ -462,18 +456,16 @@ Kiribati
 Kuwait
 Laos
 Lettonia
-Libano
-Liberia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
 
+24 settembre
+7 marzo
+1° ottobre
 6 marzo
 13 novembre
 16 febbraio
 5 luglio
 22 dicembre
+25 novembre
 19 febbraio
 23 maggio
 18 giugno
@@ -506,22 +498,20 @@ Macedonia
 30 luglio
 28 giugno
 9 luglio
-21 novembre
-30 novembre
-23 dicembre
-17 marzo
-22 gennaio
-23 maggio
 
 6
 
 Entrata in vigore
 
+2003
+2006 A
+2009
 2009
 2007 A
 2005 A
 2005 A
 2003
+2009
 2007 A
 2006
 2001
@@ -554,18 +544,16 @@ Entrata in vigore
 2007 A
 2006 A
 2004
-2008 A
-2004 A
-2003
-2004
-2001
-2002 A
 
+23 dicembre
+5 giugno
+30 dicembre
 4 giugno
 11 febbraio
 17 maggio
 3 ottobre
 21 marzo
+23 febbraio
 20 maggio
 21 agosto
 25 febbraio
@@ -598,18 +586,16 @@ Entrata in vigore
 28 ottobre
 26 settembre
 7 ottobre
-19 febbraio
-28 febbraio
-22 marzo
-15 giugno
-25 febbraio
-21 agosto
 
+2003
+2006
+2009
 2009
 2008
 2005
 2005
 2004
+2010
 2007
 2006
 2002
@@ -642,12 +628,6 @@ Entrata in vigore
 2007
 2006
 2004
-2009
-2005
-2004
-2004
-2002
-2002
 
 0.814.021.4
 
@@ -661,6 +641,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libano
+Liberia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Malaysia
@@ -683,7 +669,7 @@ Norvegia
 Nuova Zelanda
 Tokelau
 Oman
-Paesi Bassib *
+Paesi Bassia*
 Pakistan
 Palau
 Panama
@@ -696,15 +682,13 @@ Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
 
+21 novembre
+30 novembre
+23 dicembre
+17 marzo
+22 gennaio
+23 maggio
 16 gennaio
 27 febbraio
 26 ottobre
@@ -740,17 +724,15 @@ Senegal
 7 gennaio
 14 dicembre
 8 gennaio
-12 dicembre
-11 maggio
-4 ottobre
-23 aprile
-5 maggio
-19 novembre
-26 agosto
-8 ottobre
 
 Entrata in vigore
 
+2008 A
+2004 A
+2003
+2004
+2001
+2002 A
 2002 A
 2009
 2001
@@ -786,15 +768,13 @@ Entrata in vigore
 2004 A
 2005
 2009
-2001
-2009 A
-2001
-2009 A
-2008 A
-2001 A
-2002 A
-2003
 
+19 febbraio
+28 febbraio
+22 marzo
+15 giugno
+25 febbraio
+21 agosto
 16 aprile
 28 maggio
 25 febbraio
@@ -830,15 +810,13 @@ Entrata in vigore
 6 aprile
 14 marzo
 8 aprile
-12 marzo
-9 agosto
-25 febbraio
-22 luglio
-3 agosto
-25 febbraio
-24 novembre
-6 gennaio
 
+2009
+2005
+2004
+2004
+2002
+2002
 2002
 2009
 2002
@@ -874,14 +852,7 @@ Entrata in vigore
 2004
 2006
 2009
-2002
-2009
-2002
-2009
-2008
-2002
-2002
-2004
+
 7
 
 0.814.021.4
@@ -895,6 +866,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal
 Serbia
 Sierra Leone
 Singapore
@@ -913,6 +892,7 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
@@ -923,12 +903,19 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione europea
 Uruguay
 Uzbekistan
 Venezuela
-Vietnam
-Zambia
 
+12 dicembre
+11 maggio
+4 ottobre
+23 aprile
+5 maggio
+19 novembre
+26 agosto
+8 ottobre
 22 marzo
 29 agosto
 10 gennaio
@@ -947,6 +934,7 @@ Zambia
 7 maggio
 6 dicembre
 14 novembre
+16 settembre
 26 novembre
 26 novembre
 29 ottobre
@@ -957,16 +945,23 @@ Zambia
 4 maggio
 27 luglio
 23 aprile
+25 marzo
 9 settembre
 31 ottobre
 22 dicembre
-3 dicembre
-11 ottobre
 
-*
+8
 
 Entrata in vigore
 
+2001
+2009 A
+2001
+2009 A
+2008 A
+2001 A
+2002 A
+2003
 2005 A
 2001 A
 2007 A
@@ -985,6 +980,7 @@ Entrata in vigore
 2009 A
 2002
 2006
+2009 A
 2001
 2003
 2003
@@ -995,12 +991,19 @@ Entrata in vigore
 2007
 2007 A
 2002
+2002
 2003 A
 2006
 2006
-2004
-2007 A
 
+12 marzo
+9 agosto
+25 febbraio
+22 luglio
+3 agosto
+25 febbraio
+24 novembre
+6 gennaio
 20 giugno
 25 febbraio
 10 aprile
@@ -1019,6 +1022,7 @@ Entrata in vigore
 5 agosto
 6 marzo
 12 febbraio
+15 dicembre
 25 febbraio
 24 febbraio
 27 gennaio
@@ -1029,12 +1033,19 @@ Entrata in vigore
 2 agosto
 25 ottobre
 22 luglio
+23 giugno
 8 dicembre
 29 gennaio
 22 marzo
-3 marzo
-9 gennaio
 
+2002
+2009
+2002
+2009
+2008
+2002
+2002
+2004
 2005
 2002
 2007
@@ -1053,6 +1064,7 @@ Entrata in vigore
 2009
 2003
 2007
+2009
 2002
 2004
 2004
@@ -1062,19 +1074,59 @@ Entrata in vigore
 2005
 2007
 2007
+2002
 2002
 2003
 2007
 2007
+
+0.814.021.4
+
+Sostanze che impoveriscono lo strato d’ozono.
+Emendamento al Prot. di Montreal del 3 dic. 1999
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vietnam
+Yemen
+Zambia
+
+3 dicembre
+13 ottobre
+11 ottobre
+
+Entrata in vigore
+
+2004
+2009 A
+2007 A
+
+3 marzo
+11 gennaio
+9 gennaio
+
 2005
+2010
 2008
+
+*
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
 essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a L’emendamento non vale per le Isole Färöer.
-b Al Regno in Europa.
+a Al Regno in Europa.
 
-8
+9
+
+0.814.021.4
+
+10
+
+Protezione dell’equilibrio ecologico
