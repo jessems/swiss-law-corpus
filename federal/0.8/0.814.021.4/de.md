@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2009-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20090630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20090630-de-pdf-a.pdf"
+version: "2010-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20100319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20100319-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 9. August 2009)
+(Stand am 19. März 2010)
 
 Art. 1
 
@@ -106,7 +106,7 @@ In Artikel 5 Absatz 4 des Protokolls werden die Worte Artikeln 2A bis 2H durch
 folgende Worte ersetzt: Artikeln 2A bis 2I
 2
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
@@ -186,17 +186,16 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 4
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 9. August 20094
+Geltungsbereich am 19. März 20104
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -208,6 +207,7 @@ Andorra
 Äquatorialguinea
 Argentinien
 Armenien
+Äthiopien
 Australien
 Bahamas
 Barbados
@@ -224,20 +224,17 @@ Burundi
 Chile
 Cook-Inseln
 Costa Rica
-Dänemarka
+Dänemark
 Deutschland
 Dominica
+Dominikanische Republik
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Fidschi
 Finnland
 Frankreich
-Gabun
-Gambia
-Ghana
 
 17. Juni
 2004 B
@@ -254,6 +251,7 @@ Ghana
 28. August
 2006
 18. Dezember 2008
+25. November 2009
 17. August
 2005
 16. März
@@ -286,10 +284,20 @@ Ghana
 2002
 7. März
 2006 B
+1. Oktober
+2009
 13. November 2007 B
 5. Juli
 2005 B
 22. Dezember 2003
+25. März
+2002
+19. Februar
+2007 B
+18. Juni
+2001
+25. Juli
+2003
 
 15. September 2004
 4. Juni
@@ -304,6 +312,8 @@ Ghana
 26. November 2006
 18. März
 2009
+23. Februar
+2010
 15. November 2005
 14. Juni
 2005
@@ -338,27 +348,13 @@ Ghana
 2003
 5. Juni
 2006
+30. Dezember 2009
 11. Februar
 2008
 3. Oktober
 2005
 21. März
 2004
-
-25. März
-2002
-19. Februar
-2007 B
-18. Juni
-2001
-25. Juli
-2003
-4. Dezember 2000 B
-30. April
-2008
-8. August
-2005 B
-
 23. Juni
 2002
 20. Mai
@@ -367,16 +363,11 @@ Ghana
 2002
 23. Oktober
 2003
-25. Februar
-2002
-29. Juli
-2008
-6. November 2005
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -388,11 +379,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gabun
+Gambia
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -409,8 +402,10 @@ Israel
 Italien
 Jamaika
 Japan
+Jemen
 Jordanien
 Kambodscha
+Kamerun
 Kanada
 Katar
 Kirgisistan
@@ -431,12 +426,12 @@ Liberia
 Liechtenstein
 Litauen
 Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
 
+4. Dezember 2000 B
+30. April
+2008
+8. August
+2005 B
 12. Januar
 2004 B
 27. Januar
@@ -466,10 +461,14 @@ Mali
 24. September 2003 B
 30. August
 2002
+13. Oktober
+2009 B
 1. Februar
 2001
 31. Januar
 2007 B
+21. August
+2009
 9. Februar
 2001
 29. Januar
@@ -503,16 +502,12 @@ Mali
 2004
 22. Januar
 2001
-16. Januar
-2002 B
-27. Februar
-2009
-26. Oktober
-2001
-3. September 2002 B
-25. März
-2004
 
+25. Februar
+2002
+29. Juli
+2008
+6. November 2005
 11. April
 2004
 27. April
@@ -541,10 +536,13 @@ Mali
 2005
 23. Dezember 2003
 28. November 2002
+11. Januar
+2010
 25. Februar
 2002
 1. Mai
 2007
+19. November 2009
 25. Februar
 2002
 29. April
@@ -581,19 +579,10 @@ Mali
 2004
 25. Februar
 2002
-16. April
-2002
-28. Mai
-2009
-25. Februar
-2002
-2. Dezember 2002
-23. Juni
-2004
 
 6
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
@@ -601,11 +590,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
 Malta
 Marshallinseln
 Mauritius
@@ -620,7 +613,7 @@ Namibia
 Nauru
 Neuseeland
 Tokelau
-Niederlande*b
+Niederlande*a
 Niger
 Nigeria
 Niue
@@ -643,13 +636,16 @@ San Marino
 São Tomé und Príncipe
 Schweden
 Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Singapur
-Slowakei
 
+16. Januar
+2002 B
+27. Februar
+2009
+26. Oktober
+2001
+3. September 2002 B
+25. März
+2004
 22. Dezember 2003
 19. Mai
 2004 B
@@ -710,19 +706,16 @@ Slowakei
 2002
 28. August
 2002
-8. Oktober
-2003
-22. März
-2005 B
-26. August
-2002 B
-29. August
-2001 B
-10. Januar
-2007 B
-22. Mai
-2002
 
+16. April
+2002
+28. Mai
+2009
+25. Februar
+2002
+2. Dezember 2002
+23. Juni
+2004
 21. März
 2004
 17. August
@@ -789,17 +782,6 @@ Slowakei
 26. Juni
 2002
 26. November 2002
-6. Januar
-2004
-20. Juni
-2005
-24. November 2002
-25. Februar
-2002
-10. April
-2007
-20. August
-2002
 
 7
 
@@ -811,16 +793,21 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur
+Slowakei
 Slowenien
 Somalia
 Spanien
-St. Kitts und Nevis
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
@@ -830,6 +817,7 @@ Swasiland
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -848,18 +836,28 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+8. Oktober
+2003
+22. März
+2005 B
+26. August
+2002 B
+29. August
+2001 B
+10. Januar
+2007 B
+22. Mai
+2002
 23. Januar
 2003
 1. August
 2001 B
 19. Februar
 2002
+27. November 2002
 8. Januar
 2009
-27. November 2002
 12. Dezember 2001
 11. Mai
 2009 B
@@ -873,6 +871,7 @@ Zypern
 2009 B
 6. Dezember 2002
 14. November 2006
+16. September 2009 B
 26. November 2001
 26. November 2003
 29. Oktober
@@ -904,20 +903,28 @@ Zypern
 12. Oktober
 2001
 3. Dezember 2004
-29. Mai
-2008
-2. September 2004
 
+6. Januar
+2004
+20. Juni
+2005
+24. November 2002
+25. Februar
+2002
+10. April
+2007
+20. August
+2002
 23. April
 2003
 25. Februar
 2002
 20. Mai
 2002
-8. April
-2009
 25. Februar
 2003
+8. April
+2009
 12. März
 2002
 9. August
@@ -936,6 +943,7 @@ Zypern
 2003
 12. Februar
 2007
+15. Dezember 2009
 25. Februar
 2002
 24. Februar
@@ -970,20 +978,47 @@ Zypern
 2002
 3. März
 2005
+
+8
+
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
+
+0.814.021.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+29. Mai
+2008
+2. September 2004
+
 27. August
 2008
 1. Dezember 2004
 
 a
-b
 
 *
 
-8
-
-Die Änd. gilt nicht für die Färöer.
 Für das Königreich in Europa.
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern bezogen werden.
+
+9
+
+0.814.021.4
+
+10
+
+Schutz des ökologischen Gleichgewichts

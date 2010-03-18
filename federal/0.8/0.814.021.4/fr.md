@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2009-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20090630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20090630-fr-pdf-a.pdf"
+version: "2010-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20100319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20100319-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 août 2009)
+(Etat le 19 mars 2010)
 
 Art. 1
 
@@ -193,7 +193,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 9 août 20095
+Champ d’application le 19 mars 20105
 Etats parties
 
 Ratification
@@ -222,12 +222,11 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+Cameroun
 Canada
 Chili
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -236,8 +235,9 @@ Corée (Sud)
 Costa Rica
 Croatie
 Cuba
-Danemarka
+Danemark
 Dominique
+Egypte
 
 17 juin
 11 novembre
@@ -262,10 +262,26 @@ Dominique
 11 novembre
 18 octobre
 31 janvier
+21 août
 9 février
 3 mai
 2 septembre
 15 septembre
+2 décembre
+19 octobre
+23 mars
+13 décembre
+9 janvier
+1er décembre
+25 avril
+12 septembre
+24 septembre
+7 mars
+6 mars
+
+5
+
+Entrée en vigueur
 
 2004 A
 2004 A
@@ -290,10 +306,22 @@ Dominique
 2002
 2001
 2007 A
+2009
 2001
 2000
 2004
 2006 A
+2002 A
+2001 A
+2005 A
+2001 A
+2004
+2008
+2002
+2005
+2003
+2006 A
+2009
 
 15 septembre 2004
 9 février
@@ -334,64 +362,33 @@ Dominique
 2002
 1er mai
 2007
+19 novembre 2009
 25 février
 2002
 25 février
 2002
 1er décembre 2004
 14 décembre 2006
-
-25 mars
-2 décembre
-19 octobre
-23 mars
-13 décembre
-9 janvier
-1er décembre
-25 avril
-12 septembre
-24 septembre
-7 mars
-
-2002
-2002 A
-2001 A
-2005 A
-2001 A
-2004
-2008
-2002
-2005
-2003
-2006 A
-
-23 juin
 2 mars
+2003
 25 février
+2002
 21 juin
+2005
 13 mars
+2002
 8 avril
-1er mars
-24 juillet
-11 décembre
-23 décembre
-5 juin
-
-5
-
-Entrée en vigueur
-
-2002
-2003
-2002
-2005
-2002
 2004
+1er mars
 2009
+24 juillet
 2002
-2005
-2003
+11 décembre 2005
+23 décembre 2003
+5 juin
 2006
+4 juin
+2009
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -407,13 +404,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Egypte
 El Salvador
 Emirats arabes unis
 Erythrée
 Espagne
 Estonie
 Etats-Unis
+Ethiopie
 Fidji
 Finlande
 France
@@ -453,13 +450,13 @@ Luxembourg
 Macédoine
 Madagascar
 
-6 mars
 13 novembre
 16 février
 5 juillet
 19 février
 22 décembre
 1er octobre
+25 novembre
 19 février
 18 juin
 25 juillet
@@ -503,13 +500,13 @@ Madagascar
 
 Entrée en vigueur
 
-2009
 2007 A
 2005 A
 2005 A
 2002
 2003
 2003
+2009
 2007 A
 2001
 2003
@@ -549,13 +546,13 @@ Entrée en vigueur
 2002 A
 2002 A
 
-4 juin
 11 février
 17 mai
 3 octobre
 20 mai
 21 mars
 30 décembre
+23 février
 20 mai
 25 février
 23 octobre
@@ -595,13 +592,13 @@ Entrée en vigueur
 21 août
 16 avril
 
-2009
 2008
 2005
 2005
 2002
 2004
 2003
+2010
 2007
 2002
 2003
@@ -677,12 +674,13 @@ Pakistan
 Palaos
 Panama
 Paraguay
-Pays-Basb *
+Pays-Basa *
 Philippines
 Pologne
 Portugal
 Qatar
 République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -693,7 +691,6 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
-Samoa
 
 26 octobre
 27 février
@@ -728,6 +725,7 @@ Samoa
 8 mai
 29 janvier
 29 mai
+1er octobre
 9 mai
 17 novembre
 12 octobre
@@ -738,7 +736,6 @@ Samoa
 23 avril
 5 mai
 11 mai
-4 octobre
 
 Entrée en vigueur
 
@@ -775,6 +772,7 @@ Entrée en vigueur
 2006
 2009
 2008
+2009
 2001
 2005
 2001
@@ -785,7 +783,6 @@ Entrée en vigueur
 2009 A
 2008 A
 2009 A
-2001
 
 25 février
 2002
@@ -846,6 +843,7 @@ Entrée en vigueur
 2009
 27 août
 2008
+30 décembre 2009
 25 février
 2002
 15 février
@@ -866,8 +864,6 @@ Entrée en vigueur
 2008
 9 août
 2009
-25 février
-2002
 7
 
 0.814.021.4
@@ -879,6 +875,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -897,6 +894,7 @@ Swaziland
 Tadjikistan
 Tanzanie
 Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -905,11 +903,14 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne
 Uruguay
 Venezuela
 Vietnam
+Yémen
 Zambie
 
+4 octobre
 19 novembre
 8 octobre
 22 mars
@@ -928,6 +929,7 @@ Zambie
 7 mai
 6 décembre
 14 novembre
+16 septembre
 26 novembre
 26 novembre
 29 octobre
@@ -936,20 +938,22 @@ Zambie
 24 octobre
 4 octobre
 4 mai
+25 mars
 9 septembre
 22 décembre
 3 décembre
+13 octobre
 11 octobre
 
 *
 
 a
-b
 
 8
 
 Entrée en vigueur
 
+2001
 2001 A
 2003
 2005 A
@@ -968,6 +972,7 @@ Entrée en vigueur
 2009 A
 2002
 2006
+2009 A
 2001
 2003
 2003
@@ -976,11 +981,14 @@ Entrée en vigueur
 2003
 2004
 2007
+2002
 2003 A
 2006
 2004
+2009 A
 2007 A
 
+25 février
 25 février
 6 janvier
 20 juin
@@ -999,6 +1007,7 @@ Entrée en vigueur
 5 août
 6 mars
 12 février
+15 décembre
 25 février
 24 février
 27 janvier
@@ -1007,9 +1016,11 @@ Entrée en vigueur
 24 janvier
 2 janvier
 2 août
+23 juin
 8 décembre
 22 mars
 3 mars
+11 janvier
 9 janvier
 
 Réserves et déclarations.
@@ -1017,9 +1028,9 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-L’amendement ne s’applique pas aux Iles Féroé.
 Pour le Royaume en Europe.
 
+2002
 2002
 2004
 2005
@@ -1038,6 +1049,7 @@ Pour le Royaume en Europe.
 2009
 2003
 2007
+2009
 2002
 2004
 2004
@@ -1046,7 +1058,9 @@ Pour le Royaume en Europe.
 2004
 2005
 2007
+2002
 2003
 2007
 2005
+2010
 2008
