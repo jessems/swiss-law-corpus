@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.100"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2009-11-29"
-source: "https://www.lexfind.ch/tolv/16387/de"
+version: "2010-03-21"
+source: "https://www.lexfind.ch/tolv/16389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3807"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ IV. Richterliche Aufhebung der Stiftung (ZGB 88, 89) . . . . . . . . . . . . . .
 17
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -249,7 +249,7 @@ Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 33
 
 3
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -436,7 +436,7 @@ II. Verschollenerklärung von Amts wegen, antragsberechtigte Behörde
 49
 
 5
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -603,7 +603,7 @@ VIII. Quellen und Brunnen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 63
 
 7
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -730,7 +730,7 @@ b) Zuständigkeit des Dreiergerichts . . . . . . . . . . . . . . . . . . . . . .
 76
 
 9
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -839,7 +839,7 @@ Jetzt: § 19 des Gerichtsorganisationsgesetzes.
 2)
 
 11
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -938,7 +938,7 @@ Abschn. V–XI (§§ 9–15) aufgehoben und durch neugefasste Abschn. V–X
 durch den erstgenannten GRB vom 8. 12. 1999.
 
 13
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1049,7 +1049,7 @@ Vorsorge vom 22. 2. 2005 (SG 833.100).
 15)
 
 15
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1154,7 +1154,7 @@ Titel «Erste Abteilung» und «Dritter Titel» in der Fassung des GRB vom
 2)
 
 17
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1269,7 +1269,7 @@ Abs. 4 beigefügt durch den erstgenannten GRB vom 18. 10. 2006.
 § 28: Untertitel III. und 1. Titel in der Fassung des GRB vom 8. 12. 1999 (wirksam seit 1. 1. 2000); Abs. 3 beigefügt durch denselben GRB.
 
 19
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1379,7 +1379,7 @@ Untertitel V. mit §§ 29a und 29b jeweils samt Titel beigefügt durch GRB vom
 16)
 
 21
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1477,7 +1477,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 § 32: Siehe Fussnote 19.
 
 23
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1576,7 +1576,7 @@ zuständigen Departements verwahrt.
 28)
 
 25
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1664,7 +1664,7 @@ Achter Titel sowie §§ 45, 46, 48–59 in der Fassung des G vom 15. 9. 1977.
 33)
 
 27
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1760,7 +1760,7 @@ Der Rekurs an das Zivilgericht und die Appellation haben keine aufschiebende Wir
 (wirksam seit 1. 1. 2000); Abs. 4 beigefügt durch denselben GRB.
 
 29
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1853,7 +1853,7 @@ Siehe auch Fussnote 34.
 42)
 
 31
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -1934,7 +1934,7 @@ und den behördlichen Jugendschutz.
 §§ 60–68 aufgehoben durch G vom 15. 9. 1977.
 
 33
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2008,7 +2008,7 @@ vermögenslos sind oder nur unzureichendes Vermögen besitzen, sowie
 53)
 
 35
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2100,7 +2100,7 @@ der Verzögerung mitzuteilen.57)
 § 89 Abs.2 in der Fassung von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 37
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2183,7 +2183,7 @@ von Abschn. II. 3. des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag
 Nr. 08.1209.01).
 
 39
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2259,7 +2259,7 @@ GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 § 98 Abs. 1: Siehe Fussnote 60.
 
 41
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2345,7 +2345,7 @@ und sonstigen Belege verlangen.
 (wirksam seit 23. 11. 1983).
 
 43
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2429,7 +2429,7 @@ Wertsachen bestimmt sich nach § 96 des Einführungsgesetzes.
 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 45
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2522,7 +2522,7 @@ Vormundschaftsbehörde aus.
 22. 4. 1976.
 
 47
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2622,7 +2622,7 @@ ZGB 550
 § 132 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 49
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2713,7 +2713,7 @@ vorbehalten.
 Ratschlag Nr. 05.1156.01).
 
 51
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2799,7 +2799,7 @@ Für Beschwerden gegen Massnahmen des vom Erbschaftsamt ernannten Liquidators is
 § 146 in der Fassung des G vom 11. 2. 1954.
 
 53
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2892,7 +2892,7 @@ deren Anrufung er eine angemessene Frist ansetzt.
 § 153 Abs. 1: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 55
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -2978,7 +2978,7 @@ Bau- und Unterhaltungskosten gemeinsam zu bestreiten. Der Eigentümer des untern
 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 
 57
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3078,7 +3078,7 @@ vom 3. 7. 1923 (Entscheidungen des Appellationsgerichts Bd. 4 S. 112).
 12)
 
 59
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3162,7 +3162,7 @@ des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG
 17)
 
 61
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3266,7 +3266,7 @@ zu Wasserversorgungen oder andern Unternehmungen des allgemeinen Wohls sind die 
 23)
 
 63
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3344,25 +3344,27 @@ verpflichtet;
 
 § 186 Abs. 2 und 3: Die Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 § 186 Abs. 3: Siehe Fussnote 26.
-28)
 § 187 samt Untertitel 1. aufgehoben durch § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100).
 29)
 § 188: Abs. 1 Ziff. 2, 3, 4 und 6 in der Fassung von § 187 des Bau- und Planungsgesetzes vom 17. 11. 1999 (wirksam seit 1. 1. 2001, SG 730.100); Abs. 1 Ziff. 5
 (beigefügt durch G vom 1. 9. 1949) in der Fassung von Ziff. II des GRB vom
 24. 1. 2001 (wirksam seit 15. 7. 2001); Abs. 1 Ziff. 7 (eingefügt durch § 27 des
 Baumgesetzes vom 16. 10. 1980) in der Fassung von Ziff. II des GRB vom
-14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 09.0476.01, Kommissionsbericht Nr. 09.0476.02); Abs. 2 und 3 beigefügt durch das erstgenannte G vom
-17. 11. 1999.
+14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 09.0476.01, Kommissionsbericht Nr. 09.0476.02); Abs. 1 Ziff. 8 beigefügt durch Ziff. II des GRB vom
+3. 2. 2010 (wirksam seit 21. 3. 2010, Ratschlag Nr. 08.1544.01); Abs. 2 und 3 beigefügt durch das erstgenannte G vom 17. 11. 1999.
 27)
+28)
 
 65
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-7. Ersatzabgaben und Kosten für Ersatzvornahmen gemäss Baumschutzgesetz.
+7. Ersatzabgaben und Kosten für Ersatzvornahmen gemäss Baumschutzgesetz;
+8. Abgaben nach Überschreitung der Jahresfahrtenzahl unter einem
+Fahrtenmodell.
 2
 Die Grundlasten umfassen auch Verzugszinsen und Betreibungskosten. Sie gehen den im Grundbuch eingetragenen Belastungen vor.
 3
@@ -3437,7 +3439,7 @@ ZGB 828–830
 § 192 Abs. 2: Zahl fünf durch zehn ersetzt durch G vom 15. 9. 1977.
 
 67
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3542,7 +3544,7 @@ Die Kosten trägt der Schuldner.
 (wirksam seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 
 69
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3624,7 +3626,7 @@ ZGB 961, 966
 § 206: Siehe Fussnote 41.
 
 71
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3717,7 +3719,7 @@ Untertitel IV. und § 214 samt Titel in der Fassung des GRB vom 8. 2. 1995
 § 214 samt Titel: Siehe Fussnote 1.
 
 73
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3820,7 +3822,7 @@ Nr. 08.1633.01); Ziff. 4 eingefügt durch den vorgenannten GRB vom 17. 12.
 7)
 
 75
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3918,7 +3920,7 @@ seit 1. 11. 1992).
 17)
 
 77
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -3984,7 +3986,7 @@ Gewalt zu ersetzen.
 2)
 
 79
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -4087,7 +4089,7 @@ den Grundsätzen des neuen Rechts über die Grundpfandverschreibung.
 § 223c samt Titel eingefügt durch G vom 8. 2. 1973.
 
 81
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
@@ -4167,7 +4169,7 @@ ZGBSchlT 57 aufgehoben durch BG vom 8. 11. 1934.
 11)
 
 83
-1. 1. 2010 83
+1. 5. 2010 84
 
 211.100
 
