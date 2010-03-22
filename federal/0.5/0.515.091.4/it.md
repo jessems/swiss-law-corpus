@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-it-pdf-a.pdf"
+version: "2010-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 19 novembre 2009)
+(Stato 23 marzo 2010)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
@@ -599,7 +599,7 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d'applicazione il 19 novembre 20097
+Campo d'applicazione il 23 marzo 20107
 Stati partecipanti
 
 Ratifica
@@ -608,10 +608,13 @@ Albania
 Australia
 Austria
 Belarus
+Belgio
 Bosnia e Erzegovina
 Bulgaria
 Canada
 Ceca, Repubblica
+Cile
+Cipro
 Corea (Sud)
 Costa Rica
 Croazia
@@ -630,6 +633,8 @@ Guinea-Bissau
 India
 Irlanda
 Islanda
+Italia
+Lettonia
 Liberia
 Liechtenstein
 Lituania
@@ -640,20 +645,18 @@ Mali
 Malta
 Moldova
 Nicaragua
-Norvegia
-Nuova Zelanda
-Tokelau
-Paesi Bassia
-Pakistan
 
 12 maggio
 4 gennaio
 1° ottobre
 29 settembre
+25 gennaio
 28 novembre
 7 novembre
 19 maggio
 6 giugno
+18 agosto
+11 marzo
 23 gennaio
 27 aprile
 7 febbraio
@@ -672,6 +675,8 @@ Pakistan
 18 maggio
 8 novembre
 22 agosto
+11 febbraio
+16 settembre
 16 settembre
 12 maggio
 29 settembre
@@ -682,11 +687,6 @@ Pakistan
 22 settembre
 21 aprile
 15 settembre
-8 dicembre
-2 ottobre
-2 ottobre
-18 luglio
-3 febbraio
 
 7
 
@@ -696,10 +696,13 @@ Entrata in vigore
 2007
 2007
 2008
+2010
 2007
 2005
 2009
 2006
+2009
+2010
 2008
 2009
 2005
@@ -718,6 +721,8 @@ Entrata in vigore
 2005
 2006
 2008
+2010
+2009
 2005
 2006
 2004
@@ -728,20 +733,18 @@ Entrata in vigore
 2006
 2008
 2005
-2005
-2007
-2007
-2005
-2009
 
 12 novembre
 4 luglio
 1° aprile
 29 marzo
+25 luglio
 28 maggio
 12 novembre
 19 novembre
 6 dicembre
+18 febbraio
+11 settembre
 23 luglio
 27 ottobre
 12 novembre
@@ -760,6 +763,8 @@ Entrata in vigore
 12 novembre
 8 maggio
 22 febbraio
+11 agosto
+16 marzo
 12 novembre
 12 novembre
 12 novembre
@@ -770,20 +775,18 @@ Entrata in vigore
 22 marzo
 21 ottobre
 12 novembre
-12 novembre
-2 aprile
-2 aprile
-12 novembre
-3 agosto
 
 2006
 2007
 2008
 2009
+2010
 2008
 2006
 2009
 2006
+2010
+2010
 2008
 2009
 2006
@@ -802,6 +805,8 @@ Entrata in vigore
 2006
 2007
 2009
+2010
+2010
 2006
 2006
 2006
@@ -812,11 +817,6 @@ Entrata in vigore
 2007
 2008
 2006
-2006
-2008
-2008
-2006
-2009
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -831,8 +831,15 @@ Stati partecipanti
 
 Ratifica
 
+Norvegia
+Nuova Zelanda
+Tokelau
+Paesi Bassia
+Pakistan
 Paraguay
+Perù
 Portogallo
+Qatar
 Romania
 Russia
 Santa Sede*
@@ -850,8 +857,15 @@ Ucraina
 Ungheria
 Uruguay
 
+8 dicembre
+2 ottobre
+2 ottobre
+18 luglio
+3 febbraio
 3 dicembre
+29 maggio
 22 febbraio
+16 novembre
 29 gennaio
 21 luglio
 13 dicembre
@@ -877,8 +891,15 @@ a
 
 Entrata in vigore
 
+2005
+2007
+2007
+2005
+2009
 2008
+2009
 2008
+2009
 2008
 2008
 2005
@@ -896,8 +917,15 @@ Entrata in vigore
 2006
 2007
 
+12 novembre
+2 aprile
+2 aprile
+12 novembre
+3 agosto
 3 giugno
+29 novembre
 22 agosto
+16 maggio
 29 luglio
 21 gennaio
 12 novembre
@@ -915,8 +943,15 @@ Entrata in vigore
 13 maggio
 7 febbraio
 
+2006
+2008
+2008
+2006
+2009
+2009
 2009
 2008
+2010
 2008
 2009
 2006

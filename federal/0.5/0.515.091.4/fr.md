@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-fr-pdf-a.pdf"
+version: "2010-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 19 novembre 2009)
+(Etat le 23 mars 2010)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -607,7 +607,7 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre - Prot. V
 
-Champ d’application le 19 novembre 20096
+Champ d’application le 23 mars 20106
 Etats parties
 
 Ratification
@@ -617,9 +617,12 @@ Allemagne
 Australie
 Autriche
 Bélarus
+Belgique
 Bosnie et Herzégovine
 Bulgarie
 Canada
+Chili
+Chypre
 Corée (Sud)
 Costa Rica
 Croatie
@@ -639,7 +642,9 @@ Hongrie
 Inde
 Irlande
 Islande
+Italie
 Jamaïque
+Lettonie
 Libéria
 Liechtenstein
 Lituanie
@@ -648,20 +653,18 @@ Macédoine
 Madagascar
 Mali
 Malte
-Moldova
-Nicaragua
-Norvège
-Nouvelle-Zélande
-Tokelau
 
 12 mai
 3 mars
 4 janvier
 1er octobre
 29 septembre
+25 janvier
 28 novembre
 7 novembre
 19 mai
+18 août
+11 mars
 23 janvier
 27 avril
 7 février
@@ -681,7 +684,9 @@ Tokelau
 18 mai
 8 novembre
 22 août
+11 février
 25 septembre
+16 septembre
 16 septembre
 12 mai
 29 septembre
@@ -690,11 +695,6 @@ Tokelau
 14 mars
 24 avril
 22 septembre
-21 avril
-15 septembre
-8 décembre
-2 octobre
-2 octobre
 
 6
 
@@ -705,9 +705,12 @@ Entrée en vigueur
 2007
 2007
 2008
+2010
 2007
 2005
 2009
+2009
+2010
 2008
 2009
 2005
@@ -727,7 +730,9 @@ Entrée en vigueur
 2005
 2006
 2008
+2010
 2008
+2009
 2005
 2006
 2004
@@ -736,20 +741,18 @@ Entrée en vigueur
 2008
 2009
 2006
-2008
-2005
-2005
-2007
-2007
 
 12 novembre
 12 novembre
 4 juillet
 1er avril
 29 mars
+25 juillet
 28 mai
 12 novembre
 19 novembre
+18 février
+11 septembre
 23 juillet
 27 octobre
 12 novembre
@@ -769,7 +772,9 @@ Entrée en vigueur
 12 novembre
 8 mai
 22 février
+11 août
 25 mars
+16 mars
 12 novembre
 12 novembre
 12 novembre
@@ -778,20 +783,18 @@ Entrée en vigueur
 14 septembre
 24 octobre
 22 mars
-21 octobre
-12 novembre
-12 novembre
-2 avril
-2 avril
 
 2006
 2006
 2007
 2008
 2009
+2010
 2008
 2006
 2009
+2010
+2010
 2008
 2009
 2006
@@ -811,7 +814,9 @@ Entrée en vigueur
 2006
 2007
 2009
+2010
 2009
+2010
 2006
 2006
 2006
@@ -820,11 +825,6 @@ Entrée en vigueur
 2008
 2009
 2007
-2008
-2006
-2006
-2008
-2008
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -839,10 +839,17 @@ Etats parties
 
 Ratification
 
+Moldova
+Nicaragua
+Norvège
+Nouvelle-Zélande
+Tokelau
 Pakistan
 Paraguay
 Pays-Basa
+Pérou
 Portugal
+Qatar
 République tchèque
 Roumanie
 Russie
@@ -858,10 +865,17 @@ Tunisie
 Ukraine
 Uruguay
 
+21 avril
+15 septembre
+8 décembre
+2 octobre
+2 octobre
 3 février
 3 décembre
 18 juillet
+29 mai
 22 février
+16 novembre
 6 juin
 29 janvier
 21 juillet
@@ -885,10 +899,17 @@ a
 
 Entrée en vigueur
 
+2008
+2005
+2005
+2007
+2007
 2009
 2008
 2005
+2009
 2008
+2009
 2006
 2008
 2008
@@ -904,10 +925,17 @@ Entrée en vigueur
 2005
 2007
 
+21 octobre
+12 novembre
+12 novembre
+2 avril
+2 avril
 3 août
 3 juin
 12 novembre
+29 novembre
 22 août
+16 mai
 6 décembre
 29 juillet
 21 janvier
@@ -923,10 +951,17 @@ Entrée en vigueur
 12 novembre
 7 février
 
+2008
+2006
+2006
+2008
+2008
 2009
 2009
 2006
+2009
 2008
+2010
 2006
 2008
 2009

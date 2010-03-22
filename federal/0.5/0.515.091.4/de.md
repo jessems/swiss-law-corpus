@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20090527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20090527-de-pdf-a.pdf"
+version: "2010-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20100323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20100323-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,11 +24,10 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 19. November 2009)
+(Stand am 23. März 2010)
 
 Die Hohen Vertragsparteien,
-in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten
-schwerwiegende humanitäre Probleme verursachen,
+in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
 eingedenk der Notwendigkeit, ein Protokoll über Abhilfemassnahmen allgemeiner
 Art nach Konflikten zu schliessen, um die Gefahren und Wirkungen explosiver
 Kriegsmunitionsrückstände auf ein Mindestmass zu beschränken,
@@ -53,8 +52,8 @@ In den für Deutschland und Österreich
 amtlichen deutschsprachigen Übersetzungen
 amtlichen deutschsprachigen Überverwendete Begriffe:
 setzungen verwendete Begriffe:
-explosive Munition
 explosive Kampfmittel
+explosive Munition
 explosive Kampfmittelaltlasten
 bestehende explosive Kriegsmunitionsrückstände
 explosive Kriegsmunitionsrückstände
@@ -130,7 +129,7 @@ SR 0.515.091
 SR 0.515.091.3
 SR 0.515.091.2
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
 Art. 3
 
@@ -158,24 +157,12 @@ humanitäre Gefahr bewertet werden, sind bei der Räumung, Beseitigung oder Zers
 ergreift jede Hohe Vertragspartei und jede an einem bewaffneten Konflikt beteiligte
 Partei die folgenden Massnahmen in betroffenen Gebieten unter ihrer Kontrolle, um
 die von explosiven Kriegsmunitionsrückständen ausgehenden Gefahren zu begrenzen:
-a)
-
-Untersuchung und Bewertung der von explosiven Kriegsmunitionsrückständen ausgehenden Bedrohung;
-
-b)
-
-Einschätzung und Ermittlung der vorrangigen Erfordernisse und der Durchführbarkeit hinsichtlich der Kennzeichnung und Räumung, Beseitigung oder
+a) Untersuchung und Bewertung der von explosiven Kriegsmunitionsrückständen ausgehenden Bedrohung;
+b) Einschätzung und Ermittlung der vorrangigen Erfordernisse und der Durchführbarkeit hinsichtlich der Kennzeichnung und Räumung, Beseitigung oder
 Zerstörung;
-
-c)
-
-Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver
+c) Kennzeichnung und Räumung, Beseitigung oder Zerstörung explosiver
 Kriegsmunitionsrückstände;
-
-d)
-
-Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchführung dieser Tätigkeiten.
-
+d) Ergreifung von Massnahmen zur Mobilisierung von Mitteln für die Durchführung dieser Tätigkeiten.
 4. Bei der Durchführung der oben genannten Tätigkeiten berücksichtigen die Hohen
 Vertragsparteien und die an einem bewaffneten Konflikt beteiligten Parteien internationale Normen einschliesslich der Internationalen Normen für Minenaktionen
 (International Mine Action Standards, IMAS).
@@ -236,7 +223,7 @@ Kriegsmunitionsrückstände
 Partei:
 4
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
@@ -326,7 +313,7 @@ genannten Massnahmen, ohne darauf begrenzt zu sein.
 
 6
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
@@ -421,7 +408,7 @@ gelangter explosiver Munition;
 (2) die Art und ungefähre Anzahl explosiver Munition, die in den
 Zielgebieten eingesetzt wurde;
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
@@ -514,7 +501,7 @@ h)
 Wenn möglich sollten die an einem Konflikt beteiligten Parteien jederzeit
 während eines Konflikts und danach möglichst früh und möglichst umfassend sicherstellen, dass Gebiete, in denen sich explosive Kriegsmunitions-
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
 0.515.091.4
 
@@ -604,9 +591,9 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 0.515.091.4
 
-Explosive Kriegsmunitionsrückstände - Prot. V
+Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 19. November 20097
+Geltungsbereich am 23. März 20107
 Vertragsstaaten
 
 Ratifikation
@@ -616,14 +603,16 @@ Inkrafttreten
 Albanien
 Australien
 Belarus
+Belgien
 Bosnien und Herzegowina
 Bulgarien
+Chile
 Costa Rica
 Dänemark
 Deutschland
 Ecuador
-Estland
 El Salvador
+Estland
 Finnland
 Frankreich
 Georgien
@@ -633,35 +622,37 @@ Heiliger Stuhl*
 Indien
 Irland
 Island
+Italien
 Jamaika
 Kanada
+Katar
 Korea (Süd-)
 Kroatien
+Lettland
 Liberia
 Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
-Kanada
+Mali
 Malta
 Mazedonien
 Moldau
 Neuseeland
 Tokelau
 Nicaragua
-Niederlandea
-Norwegen
-Österreich
-Pakistan
-Paraguay
 
 12. Mai
 2006
 4. Januar
 2007
 29. September 2008
+25. Januar
+2010
 28. November 2007
 7. November 2005
+18. August
+2009
 27. April
 2009
 28. Juni
@@ -670,9 +661,9 @@ Paraguay
 2005
 10. März
 2009
-18. Dezember 2006
 23. März
 2006
+18. Dezember 2006
 23. März
 2005
 31. Oktober
@@ -688,13 +679,17 @@ Paraguay
 8. November 2006
 22. August
 2008
+11. Februar
+2010
 25. September 2008
 19. Mai
 2009
+16. November 2009
 23. Januar
 2008
 7. Februar
 2005
+16. September 2009
 16. September 2005
 12. Mai
 2006
@@ -703,7 +698,7 @@ Paraguay
 2005
 14. März
 2008
-19. Mai
+24. April
 2009
 22. September 2006
 19. März
@@ -715,31 +710,27 @@ Paraguay
 2. Oktober
 2007
 15. September 2005
-18. Juli
-2005
-8. Dezember 2005
-1. Oktober
-2007
-3. Februar
-2009
-3. Dezember 2008
 
 12. November 2006
 4. Juli
 2007
 29. März
 2009
+25. Juli
+2010
 28. Mai
 2008
 12. November 2006
+18. Februar
+2010
 27. Oktober
 2009
 12. November 2006
 12. November 2006
 10. September 2009
+12. November 2006
 18. Juni
 2007
-12. November 2006
 12. November 2006
 30. April
 2007
@@ -755,18 +746,25 @@ Paraguay
 2007
 22. Februar
 2009
+11. August
+2010
 25. März
 2009
 19. November 2009
+16. Mai
+2010
 23. Juli
 2008
 12. November 2006
+16. März
+2010
 12. November 2006
 12. November 2006
 12. November 2006
 12. November 2006
 14. September 2008
-19. November 2009
+24. Oktober
+2009
 22. März
 2007
 19. September 2007
@@ -777,14 +775,6 @@ Paraguay
 2. April
 2008
 12. November 2006
-12. November 2006
-12. November 2006
-1. April
-2008
-3. August
-2009
-3. Juni
-2009
 
 7
 
@@ -803,25 +793,18 @@ Ratifikation
 
 Inkrafttreten
 
-Portugal
-Rumänien
-Russland
-Schweden
-Schweiz
-Senegal
-Sierra Leone
-Slowakei
-Slowenien
-Spanien
-Tadschikistan
-Tschechische Republik
-Tunesien
-Ukraine
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
+Niederlandea
 
+18. Juli
+2005
+8. Dezember 2005
+1. Oktober
+2007
+3. Februar
+2009
+3. Dezember 2008
+29. Mai
+2009
 22. Februar
 2008
 29. Januar
@@ -855,7 +838,18 @@ Vereinigte Staaten*
 2009
 21. Januar
 2009
+11. März
+2010
 
+12. November 2006
+12. November 2006
+1. April
+2008
+3. August
+2009
+3. Juni
+2009
+29. November 2009
 22. August
 2008
 29. Juli
@@ -884,7 +878,32 @@ Vereinigte Staaten*
 2009
 21. Juli
 2009
+11. September 2010
 
+Norwegen
+Österreich
+Pakistan
+Paraguay
+Peru
+Portugal
+Rumänien
+Russland
+Schweden
+Schweiz
+Senegal
+Sierra Leone
+Slowakei
+Slowenien
+Spanien
+Tadschikistan
+Tschechische Republik
+Tunesien
+Ukraine
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Zypern
 *
 
 a
