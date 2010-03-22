@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.350"
 title: "Regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato"
 lang: "it"
-version: "2008-05-09"
-source: "https://www.lexfind.ch/tolv/127537/it"
+version: "2010-03-23"
+source: "https://www.lexfind.ch/tolv/127543/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22771"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Commissioni Presupposti
 Art. 2
 La costituzione di commissioni si giustifica se lo svolgimento dei compiti:
 a) è stabilito dalla legge;
-b) esige conoscenze specialistiche non disponibili presso l’Amministrazione cantonale;
+b) esige conoscenze specialistiche non disponibili presso l'Amministrazione cantonale;
 c) necessita di un coinvolgimento di Enti locali o altri interlocutori qualiﬁcati non limitabile ad
 una procedura di consultazione;
 d) richiede competenze decisionali o di preavviso;
@@ -38,7 +38,7 @@ Istituzione
 Art. 3
 2Il Consiglio di Stato può delegare a un Dipartimento o alla Cancelleria dello Stato la
 competenza di istituire singole commissioni.
-3Esse sono istituite di regola entro il 30 giugno dell’anno successivo all’elezione del Consiglio
+3Esse sono istituite di regola entro il 30 giugno dell'anno successivo all'elezione del Consiglio
 di Stato.
 4Prima del rinnovo generale la loro esistenza, funzione e composizione è soggetta a
 valutazione.
@@ -47,41 +47,44 @@ Composizione
 Art. 4
 a) numero di membri limitato, variabile da 5 a 9;
 b) rappresentanza equilibrata, tenuto conto delle funzioni loro aﬃdate, dei sessi, delle fasce
-d’età, dei gruppi d’interesse, delle competenze e delle conoscenze specifiche;
+d'età, dei gruppi d'interesse, delle competenze e delle conoscenze specifiche;
 2Per le commissioni con preminente interesse politico, la composizione si stabilisce in base
 alla rappresentanza politica in Consiglio di Stato.
-3La ripartizione è retta dagli stessi criteri di quella del Consiglio di Stato: l’art. 80 della Legge
-sull’esercizio dei diritti politici è applicabile per analogia.
+3La ripartizione è retta dagli stessi criteri di quella del Consiglio di Stato: l'art. 80 della Legge
+sull'esercizio dei diritti politici è applicabile per analogia.
 4I dipendenti dello Stato possono far parte delle commissioni, in casi motivati o in virtù di una
 specifica funzione.
 5Contestualmente alla nomina dei membri delle singole commissioni vengono designati i
 rispettivi Presidenti e segretari.
-Indicazione delle relazioni d’interesse
+Indicazione delle relazioni d'interesse
 Art. 5
-All’atto della loro designazione, i membri delle commissioni segnalano le loro
-relazioni d’interesse alla Cancelleria dello Stato, la quale stabilisce le modalità esecutive e di
+All'atto della loro designazione, i membri delle commissioni segnalano le loro
+relazioni d'interesse alla Cancelleria dello Stato, la quale stabilisce le modalità esecutive e di
 accesso ai dati.
 Durata del mandato
-1Il limite d’età per l’esercizio del mandato è fissato a 70 anni.
+1Il limite d'età per l'esercizio del mandato è fissato a 70 anni.
 Art. 6
 2La durata del mandato è di quattro anni, rinnovabile e non può superare complessivamente
 12 anni.
 3Fanno eccezione i dipendenti dello Stato che agiscono in virtù della loro speciﬁca funzione
 presso l'Amministrazione cantonale.
 4Il mandato scade alla fine del mese in cui vengono raggiunti i limiti di cui ai cpv. 1 e 2.
+5Il mandato può essere prolungato oltre il limite d'età stabilito dal cpv. 1 ﬁno al prossimo
 
+rinnovo generale delle commissioni, gruppi di lavoro e rappresentanze presso Enti di nomina
+del Consiglio di Stato.[1]
 Segretezza e confidenzialità
-1Nell’attività delle commissioni sono applicabili le disposizioni in materia di
+1Nell'attività delle commissioni sono applicabili le disposizioni in materia di
 Art. 7
 segretezza, confidenzialità e protezione dei dati personali.
-2L’utilizzo e la diﬀusione di dati e documenti commissionali in occasione di corsi, dibattiti,
-conferenze stampa necessitano del preventivo consenso dell’Autorità di nomina.
+2L'utilizzo e la diﬀusione di dati e documenti commissionali in occasione di corsi, dibattiti,
+conferenze stampa necessitano del preventivo consenso dell'Autorità di nomina.
 Gruppi di lavoro
 1La costituzione di gruppi di lavoro si giustifica per affrontare temi ed oggetti che:
 Art. 8
 a) richiedono un coinvolgimento interdipartimentale e/o interdisciplinare;
 b) si riferiscono a singoli progetti;
-c) si esauriscono entro tempi a breve-medio termine, all’atto della conclusione del mandato
+c) si esauriscono entro tempi a breve-medio termine, all'atto della conclusione del mandato
 per il quale sono stati costituiti.
 2Per il resto si applicano di regola le disposizioni previste per le commissioni.
 Indennità
@@ -114,7 +117,7 @@ pari al 50% delle indennità di seduta.
 decise di volta in volta dal Consiglio di Stato su proposta congiunta del presidente della
 commissione e dei servizi centrali del personale.
 4Ai presidenti delle commissioni cui è richiesto un impegno di notevole rilievo al di fuori delle
-sedute della commissione stessa potrà essere corrisposta un’equa indennità annua da ﬁssarsi
+sedute della commissione stessa potrà essere corrisposta un'equa indennità annua da ﬁssarsi
 di volta in volta dal Consiglio di Stato.
 c) Indennità di trasferta
 Art. 11
@@ -123,7 +126,7 @@ previste per il personale dello Stato.
 Termini e pagamento
 1Le distinte per il pagamento delle indennità (formulari e liste di presenza) devono
 Art. 12
-venir trasmesse ai servizi preposti all’esecuzione, provviste del visto del presidente della
+venir trasmesse ai servizi preposti all'esecuzione, provviste del visto del presidente della
 commissione o del gruppo di lavoro.
 2Il pagamento avviene a ritmo mensile a cura della Sezione delle finanze.
 Rappresentanza presso Enti
@@ -131,12 +134,14 @@ Rappresentanza presso Enti
 Art. 13
 speciali e dagli statuti delle società, delle fondazioni e degli Enti interessati.
 2La designazione, riservata la partecipazione di membri del Consiglio di Stato secondo
-disposizioni particolari, segue per principio i criteri indicati nell’art. 4.
+disposizioni particolari, segue per principio i criteri indicati nell'art. 4.
 3I rappresentanti dipendenti dello Stato in Consigli di amministrazione o di fondazione
 svolgono il loro ruolo quale occupazione accessoria ai sensi della LORD.
-4Il tempo dedicato alla funzione è considerato tempo di lavoro.
-Indennità
+4
 
+4Il tempo dedicato alla funzione è considerato tempo di lavoro.
+
+Indennità
 a) In generale
 1Le indennità versate ai membri dei Consigli di amministrazione o di fondazione
 Art. 14
@@ -157,15 +162,13 @@ dipendenti dello Stato sono applicabili gli articoli 3, 4 e 5 del regolamento co
 indennità ai dipendenti dello Stato.
 Elenchi
 Art. 16
-La Cancelleria dello Stato tiene ed aggiorna l’elenco delle commissioni, dei gruppi
+La Cancelleria dello Stato tiene ed aggiorna l'elenco delle commissioni, dei gruppi
 di lavoro e delle rappresentanze presso Enti istituiti secondo il presente regolamento.
 Entrata in vigore
 Art. 17
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-[1]
-esecutivi ed entra immediatamente in vigore.
+esecutivi ed entra immediatamente in vigore.[2]
 Pubblicato nel BU 2008, 231; 241.
 
-[1]
-
-Entrata in vigore: 9 maggio 2008 - BU 2008, 231.
+[1] Cpv. introdotto dal R 16.3.2010; in vigore dal 23.3.2010 - BU 2010, 126.
+[2] Entrata in vigore: 9 maggio 2008 - BU 2008, 231.
