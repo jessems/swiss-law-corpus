@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2008-10-22"
-source: "https://www.lexfind.ch/tolv/56158/fr"
+version: "2010-03-24"
+source: "https://www.lexfind.ch/tolv/56159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -19,11 +19,12 @@ du fonds pour l'encouragement
 des activités culturelles et artistiques
 
 Etat au
-22 octobre 2008
+24 mars 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
-19961);
+1)
+1996 ;
 vu l'article 6 de la loi sur l'encouragement des activités culturelles, du 25 juin
 1991, modifié le 22 mai 19962);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
@@ -65,9 +66,12 @@ un budget détaillé;
 un plan de financement;
 la liste des institutions et entreprises sollicitées.
 
-FO 1996 No 63
+o
+
+FO 1996 N 63
 1)
-FO 1996 No 39
+o
+FO 1996 N 39
 2)
 RSN 451.01
 3)
@@ -127,6 +131,7 @@ un plan de financement de l'acquisition.
 
 En outre, la requête précise le délai dans lequel doit intervenir la décision
 d'achat.
+
 Commission
 
 Art. 75) 1Au début de chaque période administrative, le Conseil d'Etat nomme
@@ -138,8 +143,8 @@ canton;
 conservateurs, en vertu de l'article 14 du présent règlement.
 2
 
-La commission soumet des propositions au département. L'avis d'experts peut
-être sollicité.
+La commission soumet des propositions au département. L'avis d'experts
+peut être sollicité.
 Indemnités
 
 Art. 8 Les membres de la commission ont droit, cas échéant, aux indemnités
@@ -204,10 +209,10 @@ canton depuis 5 ans au moins et y exerçant une activité;
 
 Editions
 
-b) l'octroi de subsides d'aide à l'édition, après consultation de la souscommission littéraire neuchâteloise, aux éditeurs suisses, publiant des
-ouvrages d'écrivains de langue française, d'origine neuchâteloise domiciliés
-dans le canton de Neuchâtel ou en dehors de celui-ci ou d'auteurs suisses
-ou étrangers de langue française, habitant le canton de Neuchâtel depuis 5
+b) l'octroi de subsides d'aide à l'édition, après consultation de la souscommission littéraire neuchâteloise, aux éditeurs publiant des ouvrages
+d'écrivains de langue française, d'origine neuchâteloise domiciliés dans le
+canton de Neuchâtel ou en dehors de celui-ci ou d'auteurs suisses ou
+étrangers de langue française, habitant le canton de Neuchâtel depuis 5
 ans au moins et y exerçant une activité;
 
 Cotisations
@@ -220,15 +225,16 @@ Promotion
 touristique
 
 Art. 13 Un soutien peut être apporté aux initiatives prises par les musées:
-– en vue de la création et de la diffusion de documents visant à la promotion
-touristique cantonale des musées;
+
 6)
 
-Teneur selon A du 22 octobre 2008 (FO 2008 N° 49)
+Teneur selon A du 22 octobre 2008 (FO 2008 N° 49) e t A du 24 mars 2010 (FO 2010 N° 12)
 
 3
 
 451.03
+– en vue de la création et de la diffusion de documents visant à la promotion
+touristique cantonale des musées;
 – en vue de favoriser la visite des musées du canton.
 Cours de
 formation et de
