@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20080701-fr-pdf-a.pdf"
+version: "2010-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20100325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20100325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,11 @@ Approuvé par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 1er juillet 2008)
+(Etat le 25
 
 Art. 1
+
+mars 2010)
 
 Expressions abrégées
 
@@ -314,13 +316,12 @@ prescrit dans le règlement d’exécution en vertu de l’al. 1)iii) figure dan
 formulaire de requête.
 b)
 
-Nonobstant le sous-al. a), et sous réserve de l’art. 8.1), une Partie contractante accepte la présentation du contenu visé au sous-al. a) sur un formulaire
-de requête prévu dans le règlement d’exécution.
+Nonobstant le sous-al. a), et sous réserve de l’art. 8.1), une Partie contractante accepte la présentation du contenu visé au sous-al. a) sur un formulaire de
+requête prévu dans le règlement d’exécution.
 
 3. Une Partie contractante peut exiger une traduction de toute partie de la demande
-qui n’est pas rédigée dans une langue acceptée par son office. Une Partie contractante peut aussi exiger que les parties de la demande qui sont précisées dans le
-règlement d’exécution et rédigées dans une langue acceptée par l’office soient
-traduites dans toute autre langue acceptée par celui-ci.
+qui n’est pas rédigée dans une langue acceptée par son office. Une Partie contractante peut aussi exiger que les parties de la demande qui sont précisées dans le règlement d’exécution et rédigées dans une langue acceptée par l’office soient traduites
+dans toute autre langue acceptée par celui-ci.
 4. Une Partie contractante peut exiger que des taxes soient payées au titre de la
 demande. Une Partie contractante peut appliquer les dispositions du Traité de coopération en matière de brevets en ce qui concerne le paiement de taxes de dépôt.
 5. Lorsque la priorité d’une demande antérieure est revendiquée, une Partie contractante peut exiger qu’une copie de la demande antérieure, et une traduction lorsque la
@@ -501,8 +502,8 @@ règlement d’exécution.
 une Partie contractante à envoyer une notification au déposant, au titulaire ou à une
 autre personne intéressée si aucune indication permettant de joindre ceux ci n’a été
 fournie à l’office.
-3. Sous réserve de l’art. 10.1), lorsqu’un office ne notifie pas au déposant, au titulaire ou à une autre personne intéressée l’inobservation de conditions énoncées dans
-le présent traité ou dans son règlement d’exécution, cette absence de notification ne
+3. Sous réserve de l’art. 10.1), lorsqu’un office ne notifie pas au déposant, au titulaire ou à une autre personne intéressée l’inobservation de conditions énoncées dans le
+présent traité ou dans son règlement d’exécution, cette absence de notification ne
 libère pas le déposant, le titulaire ou l’autre personne intéressée de l’obligation de
 remplir ces conditions.
 Art. 10
@@ -939,8 +940,7 @@ c)
 
 Toute modification des dispositions visées au sous-al. a) entre en vigueur un
 mois après que le Directeur général a reçu, de la part des trois quarts des
-Parties contractantes qui étaient membres de l’Assemblée au moment où
-celle-ci a adopté la modification, des notifications écrites faisant état de
+Parties contractantes qui étaient membres de l’Assemblée au moment où celle-ci a adopté la modification, des notifications écrites faisant état de
 l’acceptation de cette modification conformément à leurs règles constitutionnelles respectives. Toute modification desdites dispositions ainsi acceptée lie toutes les Parties contractantes qui sont liées par le présent traité au
 moment où la modification entre en vigueur et les Etats ou organisations
 intergouvernementales qui le deviennent à une date ultérieure.
@@ -1092,9 +1092,9 @@ devenir partie au traité en vertu de l’art. 20.1) et par l’Organisation eur
 
 18
 
-Droit des brevets. Tr.
-
 0.232.141.2
+
+Droit des brevets. Tr.
 
 brevets, l’Organisation eurasienne des brevets et l’Organisation régionale africaine
 de la propriété industrielle.
@@ -1107,25 +1107,25 @@ Dépositaire; enregistrement
 l’Organisation des Nations Unies.
 (Suivent les signatures)
 
-19
-
-0.232.141.2
-
-Propriété industrielle
-
-Champ d’application le 23 mai 2008
+Champ d’application le 25 mars 20105
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Albanie
+Australie
 Bahreïn
 Croatie
 Danemark
 Estonie
 Finlande
+France
 Hongrie
 Kirghizistan
+Lettonie
+Liechtenstein
+Macédoine
 Moldova
 Nigéria
 Oman
@@ -1133,19 +1133,26 @@ Ouzbékistan
 Roumanie
 Royaume-Uni
 Ile de Man
+Russie
 Slovaquie
 Slovénie
 Suède
 Suisse
 Ukraine
 
+17 février
+16 décembre
 15 septembre
 20 décembre
 16 mars
 14 avril
 6 décembre
+5 octobre
 12 décembre
 24 avril
+12 mars
+18 septembre
+22 janvier
 27 septembre
 19 décembre
 16 juillet
@@ -1153,23 +1160,30 @@ Ukraine
 28 janvier
 22 décembre
 22 décembre
+12 mai
 16 juillet
 8 mai
 27 septembre
 31 mars
 31 mars
 
-20
+5
 
 Entrée en vigueur
 
+2010
+2008 A
 2005 A
 2004
 2004
 2003
 2005 A
+2009
 2007
 2002
+2010
+2009 A
+2010 A
 2001
 2002
 2007 A
@@ -1177,19 +1191,26 @@ Entrée en vigueur
 2005
 2005
 2005
+2009 A
 2002 A
 2002
 2007
 2008
 2003 A
 
+17 mai
+16 mars
 15 décembre
 28 avril
 28 avril
 28 avril
 6 mars
+5 janvier
 12 mars
 28 avril
+12 juin
+18 décembre
+22 avril
 28 avril
 28 avril
 16 octobre
@@ -1197,19 +1218,26 @@ Entrée en vigueur
 28 avril
 22 mars
 22 mars
+12 août
 28 avril
 28 avril
 27 décembre
 1er juillet
 28 avril
 
+2010
+2009
 2005
 2005
 2005
 2005
 2006
+2010
 2008
 2005
+2010
+2009
+2010
 2005
 2005
 2007
@@ -1217,8 +1245,20 @@ Entrée en vigueur
 2005
 2006
 2006
+2009
 2005
 2005
 2007
 2008
 2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+19
+
+0.232.141.2
+
+20
+
+Propriété industrielle
