@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080901-fr-pdf-a.pdf"
+version: "2010-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20100325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20100325-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 13 mai 2008)
+(Etat le 25
+
+mars 2010)
 
 Liste des articles du Protocole
 Art. 1
@@ -46,7 +48,6 @@ Art. 9sexies
 Art. 10
 Art. 11
 Art. 12
-Art. 13
 
 Appartenance à l’Union de Madrid
 Obtention de la protection par l’enregistrement international
@@ -73,11 +74,11 @@ Taxes pour certaines inscriptions
 Office commun de plusieurs Etats contractants
 Transformation d’un enregistrement international en demandes
 nationales ou régionales
-Sauvegarde de l’Arrangement de Madrid (Stockholm)
+Relations entre les Etats parties à la fois au présent Protocole et
+à l’Arrangement de Madrid (Stockholm)
 Assemblée
 Bureau international
 Finances
-Modification de certains articles du Protocole
 
 RO 1997 2350; FF 1996 II 1393
 1
@@ -89,11 +90,13 @@ Art. 1 al. 1 let. a de l’AF du 1er oct. 1996 (RO 1997 2283).
 
 Propriété industrielle
 
+Art. 13
 Art. 14
 Art. 15
 Art. 16
 Art. 1
 
+Modification de certains articles du Protocole
 Modalités pour devenir partie au Protocole; entrée en vigueur
 Dénonciation
 Signature; langues; fonctions de dépositaire
@@ -117,6 +120,11 @@ dispositions du présent Protocole, s’assurer la protection de sa marque sur l
 registre du Bureau international de l’Organisation Mondiale de la Propriété Intellectuelle (ci-après dénommés respectivement «l’enregistrement international», «le
 registre international», «le Bureau international» et «l’Organisation»), sous réserve
 que,
+
+2
+
+2
+
 i)
 
 lorsque la demande de base a été déposée auprès de l’Office d’un Etat
@@ -132,19 +140,15 @@ Office, la personne qui est le déposant de cette demande ou le titulaire de cet
 enregistrement soit le ressortissant d’un Etat membre de cette organisation
 contractante ou soit domiciliée, ou ait un établissement industriel ou commercial effectif et sérieux, sur le territoire de ladite organisation contractante.
 
-2) La demande d’enregistrement international (dénommée ci-après «la demande
-internationale») doit être déposée auprès du Bureau international par l’intermédiaire
-de l’Office auprès duquel la demande de base a été déposée ou par lequel l’en2
-
-2
-
 RS 0.232.112.3
 
 Enregistrement international des marques – Protocole
 
 0.232.112.4
 
-registrement de base a été effectué (ci-après dénommé «l’Office d’origine»), selon le
+2) La demande d’enregistrement international (dénommée ci-après «la demande
+internationale») doit être déposée auprès du Bureau international par l’intermédiaire
+de l’Office auprès duquel la demande de base a été déposée ou par lequel l’enregistrement de base a été effectué (ci-après dénommé «l’Office d’origine»), selon le
 cas.
 3) Dans le présent Protocole, le terme «Office» ou «Office d’une partie contractante» désigne l’office qui est chargé, pour le compte d’une partie contractante, de
 l’enregistrement des marques, et le terme «marques» désigne aussi bien les marques
@@ -174,19 +178,13 @@ marques4. Si le déposant ne donne pas cette indication, le Bureau international
 Bureau international, qui l’exercera en liaison avec l’Office d’origine. En cas de désaccord entre ledit Office et le Bureau international, l’avis de ce dernier sera déterminant.
 3) Si le déposant revendique la couleur à titre d’élément distinctif de sa marque, il
 sera tenu
+i)
 
 3
 4
 
-i)
-
 de le déclarer et d’accompagner sa demande internationale d’une mention
 indiquant la couleur ou la combinaison de couleurs revendiquée;
-
-ii)
-
-de joindre à sa demande internationale des exemplaires en couleur de ladite
-marque, qui seront annexés aux notifications faites par le Bureau international; le nombre de ces exemplaires sera fixé par le règlement d’exécution.
 
 RS 0.232.112.21
 RS 0.232.112.9
@@ -194,8 +192,12 @@ RS 0.232.112.9
 3
 
 0.232.112.4
+ii)
 
 Propriété industrielle
+
+de joindre à sa demande internationale des exemplaires en couleur de ladite
+marque, qui seront annexés aux notifications faites par le Bureau international; le nombre de ces exemplaires sera fixé par le règlement d’exécution.
 
 4) Le Bureau international enregistrera immédiatement les marques déposées conformément à l’art. 2. L’enregistrement international portera la date à laquelle la
 demande internationale a été reçue par l’Office d’origine pourvu que la demande
@@ -230,26 +232,29 @@ prescrit par le règlement d’exécution. Elle sera immédiatement inscrite par
 international, qui notifiera sans retard cette inscription à l’Office ou aux Offices intéressés. Cette inscription sera publiée dans la gazette périodique du Bureau international. Cette extension territoriale produira ses effets à partir de la date à laquelle
 elle aura été inscrite au registre international; elle cessera d’être valable à l’échéance
 de l’enregistrement international auquel elle se rapporte.
-Art. 4
-1) a)
 
 4
 
+Enregistrement international des marques – Protocole
+
+Art. 4
+
+0.232.112.4
+
 Effets de l’enregistrement international
+
+1) a)
+
 A partir de la date de l’enregistrement ou de l’inscription effectué selon les
 dispositions des art. 3 et 3ter, la protection de la marque dans chacune des
 parties contractantes intéressées sera la même que si cette marque avait été
 déposée directement auprès de l’Office de cette partie contractante. Si aucun
 refus n’a été notifié au Bureau international conformément à l’art. 5.1) et 2)
-
-Enregistrement international des marques – Protocole
-
-0.232.112.4
-
 ou si un refus notifié conformément audit article a été retiré ultérieurement,
 la protection de la marque dans la partie contractante intéressée sera, à partir
 de ladite date, la même que si cette marque avait été enregistrée par l’Office
 de cette partie contractante.
+
 b)
 
 L’indication des classes de produits et de services prévue à l’art. 3 ne lie pas
@@ -291,15 +296,8 @@ Refus et invalidation des effets de l’enregistrement international
 auquel le Bureau international a notifié une extension à cette partie contractante,
 selon l’art. 3ter.1) ou 2), de la protection résultant d’un enregistrement international
 aura la faculté de déclarer dans une notification de refus que la protection ne peut
-pas être accordée dans ladite partie contractante à la marque qui fait l’objet de cette
-extension. Un tel refus ne pourra être fondé que sur les motifs qui s’appliqueraient,
-en vertu de la Convention de Paris pour la protection de la propriété industrielle6,
-dans le cas d’une marque déposée directement auprès de l’Office qui notifie le refus.
-Toutefois, la protection ne pourra être refusée, même partiellement, pour le seul
 5
-6
 
-RS 0.232.04
 RS 0.232.04
 
 5
@@ -308,6 +306,11 @@ RS 0.232.04
 
 Propriété industrielle
 
+pas être accordée dans ladite partie contractante à la marque qui fait l’objet de cette
+extension. Un tel refus ne pourra être fondé que sur les motifs qui s’appliqueraient,
+en vertu de la Convention de Paris pour la protection de la propriété industrielle6,
+dans le cas d’une marque déposée directement auprès de l’Office qui notifie le refus.
+Toutefois, la protection ne pourra être refusée, même partiellement, pour le seul
 motif que la législation applicable n’autoriserait l’enregistrement que dans un nombre limité de classe ou pour un nombre limité de produits ou de services.
 2) a)
 
@@ -348,10 +351,12 @@ date ultérieure indiquée dans la déclaration, à l’égard des enregistremen
 internationaux dont la date est la même que celle à laquelle la déclaration
 prend effet ou est postérieure à cette date.
 
+6
 7
 
 6
 
+RS 0.232.04
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006
 (RO 2007 2867).
 
@@ -641,21 +646,41 @@ par la liste des produits et des services figurant dans l’enregistrement inter
 
 iii) que ladite demande soit conforme à toutes les exigences de la législation
 applicable, y compris celles qui ont trait aux taxes.
-Art. 9sexies
+Art. 9sexies10
 
-Sauvegarde de l’Arrangement de Madrid (Stockholm)
+Relations entre les Etats parties à la fois au présent Protocole et
+à l’Arrangement de Madrid (Stockholm)
 
-1) Lorsque, en ce qui concerne une demande internationale donnée ou un enregistrement international donné, l’Office d’origine est l’Office d’un Etat qui est partie à
-la fois au présent Protocole et à l’Arrangement de Madrid (Stockholm), les dispositions du présent Protocole n’ont pas d’effet sur le territoire de tout autre Etat qui est
-également partie à la fois au présent Protocole et à l’Arrangement de Madrid (Stockholm).
-2) L’Assemblée peut, à la majorité des trois quarts, abroger l’al. 1), ou restreindre la
-portée de l’al. 1), après l’expiration d’un délai de dix ans à compter de l’entrée en
-vigueur du présent Protocole, mais pas avant l’expiration d’un délai de cinq ans à
-compter de la date à laquelle la majorité des pays parties à l’Arrangement de Madrid
-(Stockholm) sont devenus parties au présent Protocole. Seuls les Etats qui sont
-parties audit Arrangement et au présent Protocole auront le droit de prendre part au
-vote de l’Assemblée.
+1) a)
+
+Seul le présent Protocole s’applique dans les relations mutuelles entre les
+Etats parties à la fois au présent Protocole et à l’Arrangement de Madrid
+(Stockholm).
+
+b)
+
+Nonobstant le sous-al. a), une déclaration faite selon l’art. 5.2)b), l’art. 5.2)c)
+ou l’art. 8.7) du présent Protocole par un Etat partie à la fois au présent Protocole et à l’Arrangement de Madrid (Stockholm) est sans effet sur les relations avec un autre Etat partie à la fois au présent Protocole et à
+l’Arrangement de Madrid (Stockholm).
+
+2) L’Assemblée examinera, après l’expiration d’un délai de trois ans à compter du
+1er septembre 2008, l’application de l’al. 1)b) et pourra, à tout moment après cela,
+l’abroger ou en restreindre la portée, à la majorité des trois quarts. Seuls les Etats qui
+sont parties à la fois à l’Arrangement de Madrid (Stockholm) et au présent Protocole
+auront le droit de prendre part au vote de l’Assemblée.
+
+10
+
+12
+
+Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 12 nov. 2007,
+en vigueur depuis le 1er sept. 2008 (RO 2009 287).
+
+Enregistrement international des marques – Protocole
+
 Art. 10
+
+0.232.112.4
 
 Assemblée
 
@@ -668,13 +693,7 @@ b)
 
 Chaque partie contractante est représentée dans cette Assemblée par un délégué, qui peut être assisté de suppléants, de conseillers et d’experts.
 
-12
-
-Enregistrement international des marques – Protocole
-
 c)
-
-0.232.112.4
 
 Les dépenses de chaque délégation sont supportées par la partie contractante
 qui l’a désignée, à l’exception des frais de voyage et des indemnités de
@@ -721,6 +740,11 @@ compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre desdits membres ayant ainsi exprimé
 leur vote ou leur abstention est au moins égal au nombre de membres qui
 faisait défaut pour que le quorum fût atteint lors de la session, lesdites décisions deviennent exécutoires, pourvu qu’en même temps la majorité nécessaire reste acquise.
+13
+
+0.232.112.4
+
+Propriété industrielle
 
 d)
 
@@ -731,12 +755,7 @@ e)
 
 L’abstention n’est pas considérée comme un vote.
 
-13
-
-0.232.112.4
 f)
-
-Propriété industrielle
 
 Un délégué ne peut représenter qu’un seul membre de l’Assemblée et ne
 peut voter qu’au nom de celui-ci.
@@ -778,8 +797,19 @@ est considéré comme un renvoi à l’art. 8 du présent Protocole. En outre, a
 l’art. 12.6)b) dudit Arrangement, les organisations contractantes sont, sous réserve
 d’une décision unanime contraire de l’Assemblée, considérées comme appartenant à
 la classe de contribution I (un) selon la Convention de Paris pour la protection de la
-propriété industrielle10.
+propriété industrielle11.
+
+11
+
+14
+
+RS 0.232.04
+
+Enregistrement international des marques – Protocole
+
 Art. 13
+
+0.232.112.4
 
 Modification de certains articles du Protocole
 
@@ -789,16 +819,6 @@ avant d’être soumises à l’examen de l’Assemblée.
 2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
 de l’article 10 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-10
-
-14
-
-RS 0.232.04
-
-Enregistrement international des marques – Protocole
-
-0.232.112.4
-
 3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
 réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
@@ -814,7 +834,7 @@ Modalités pour devenir partie au Protocole; entrée en vigueur
 1) a)
 
 Tout Etat partie à la Convention de Paris pour la protection de la propriété
-industrielle11 peut devenir partie au présent Protocole.
+industrielle12 peut devenir partie au présent Protocole.
 
 b)
 
@@ -834,26 +854,25 @@ Protocole.
 3) Les instruments visés à l’al. 2) sont déposés auprès du Directeur général.
 4) a)
 
+12
+
 Le présent Protocole entre en vigueur trois mois après le dépôt de quatre instruments de ratification, d’acceptation, d’approbation ou d’adhésion, sous
 réserve qu’au moins un des ces instruments ait été déposé par un pays partie
 à l’Arrangement de Madrid (Stockholm) et qu’au moins un autre de ces instruments ait été déposé par un Etat non partie à l’Arrangement de Madrid
 (Stockholm) ou par une des organisations visées à l’al. 1)b).
-
-b)
-
-A l’égard de tout autre Etat ou organisation visé à l’al. 1), le présent Protocole entre en vigueur trois mois après la date à laquelle sa ratification, son
-acceptation, son approbation ou son adhésion a été notifiée par le Directeur
-général.
-
-11
 
 RS 0.232.04
 
 15
 
 0.232.112.4
+b)
 
 Propriété industrielle
+
+A l’égard de tout autre Etat ou organisation visé à l’al. 1), le présent Protocole entre en vigueur trois mois après la date à laquelle sa ratification, son
+acceptation, son approbation ou son adhésion a été notifiée par le Directeur
+général.
 
 5) Tout Etat ou organisation visé à l’al. 1) peut, lors du dépôt de son instrument de
 ratification, d’acceptation ou d’approbation du présent Protocole, ou de son instrument d’adhésion audit Protocole, déclarer que la protection résultant d’un enregistrement international effectué en vertu du présent Protocole avant la date d’entrée
@@ -935,11 +954,12 @@ notification de dénonciation et toute déclaration prévue dans le présent Pro
 
 Propriété industrielle
 
-Champ d’application le 13 mai 200812
+Champ d’application le 25 mars 201013
 Etats parties
 
 Ratification
 Adhésion (A)
+Sucession (S)
 
 Albanie
 Allemagne
@@ -952,22 +972,24 @@ Bahreïn*
 Bélarus*
 Belgique*
 Bhoutan
+Bosnie et Herzégovine
 Botswana
 Bulgarie*
-Chine*
+Chine* a
 Chypre
-Communauté européenne*
 Corée (Nord)
 Corée (Sud)*
 Croatie
 Cuba
-Danemark*
+Danemark* b
+Egypte
 Espagne
 Estonie*
 Etats-Unis*
 Finlande*
-France
+France c
 Géorgie*
+Ghana*
 Grèce*
 Hongrie
 Iran
@@ -976,11 +998,6 @@ Islande*
 Italie*
 Japon*
 Kenya*
-Kirghizistan*
-Lesotho
-Lettonie
-Liechtenstein
-Lituanie*
 
 30 avril
 20 décembre
@@ -993,22 +1010,24 @@ Lituanie*
 18 octobre
 22 décembre
 4 mai
+27 octobre
 5 septembre
 2 juillet
 1er septembre
 4 août
-1er juillet
 3 juillet
 10 janvier
 23 octobre
 26 septembre
 10 novembre
+3 juin
 17 avril
 18 août
 2 août
 29 décembre
 7 août
 20 mai
+16 juin
 10 mai
 3 juillet
 25 septembre
@@ -1017,13 +1036,8 @@ Lituanie*
 17 janvier
 14 décembre
 26 mars
-17 mars
-12 novembre
-5 octobre
-17 décembre
-15 août
 
-12
+13
 
 18
 
@@ -1040,22 +1054,24 @@ Entrée en vigueur
 2001 A
 1997
 2000 A
+2008 A
 2006 A
 2001 A
 1995 A
 2003 A
-2004 A
 1996
 2003 A
 2003 A
 1995 A
 1995
+2009
 1991
 1998 A
 2003 A
 1995
 1997
 1998 A
+2008 A
 2000 A
 1997
 2003 A
@@ -1064,11 +1080,6 @@ Entrée en vigueur
 2000
 1999 A
 1998 A
-2004 A
-1998 A
-1999 A
-1997
-1997 A
 
 30 juillet
 20 mars
@@ -1081,22 +1092,24 @@ Entrée en vigueur
 18 janvier
 1er avril
 4 août
+27 janvier
 5 décembre
 2 octobre
 1er décembre
 4 novembre
-1er octobre
 3 octobre
 10 avril
 23 janvier
 26 décembre
 13 février
+3 septembre
 1er décembre
 18 novembre
 2 novembre
 1er avril
 7 novembre
 20 août
+16 septembre
 10 août
 3 octobre
 25 décembre
@@ -1105,11 +1118,6 @@ Entrée en vigueur
 17 avril
 14 mars
 26 juin
-17 juin
-12 février
-5 janvier
-17 mars
-15 novembre
 
 2003
 1996
@@ -1122,22 +1130,24 @@ Entrée en vigueur
 2002
 1998
 2000
+2009
 2006
 2001
 1995
 2003
-2004
 1996
 2003
 2004
 1995
 1996
+2009
 1995
 1998
 2003
 1996
 1997
 1998
+2008
 2000
 1997
 2003
@@ -1146,11 +1156,6 @@ Entrée en vigueur
 2000
 2000
 1998
-2004
-1999
-2000
-1998
-1997
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -1163,7 +1168,14 @@ Etats parties
 
 Ratification
 Adhésion (A)
+Sucession (S)
 
+Kirghizistan*
+Lesotho
+Lettonie
+Libéria
+Liechtenstein
+Lituanie*
 Luxembourg*
 Macédoine
 Madagascar*
@@ -1187,21 +1199,25 @@ Royaume-Uni*
 Ile de Man*
 Russie
 Saint-Marin*
+Sao Tomé-et-Principe
 Serbie
 Sierra Leone
 Singapour*
 Slovaquie*
 Slovénie
+Soudan
 Suède*
 Suisse*
 Swaziland
-Syrie
+Syrie*
 Turkménistan*
-Turquie*
-Ukraine*
-Vietnam*
-Zambie
 
+17 mars
+12 novembre
+5 octobre
+11 septembre
+17 décembre
+15 août
 1er janvier
 30 mai
 28 janvier
@@ -1209,7 +1225,7 @@ Zambie
 1er septembre
 27 juin
 16 mars
-17 janvier
+4 décembre
 7 juillet
 31 mars
 29 décembre
@@ -1225,25 +1241,27 @@ Zambie
 6 avril
 10 mars
 12 juin
+8 septembre
 17 novembre
 28 septembre
 31 juillet
 13 juin
 12 décembre
+16 novembre
 30 décembre
 1er février
 14 septembre
 5 mai
 28 juin
-1er octobre
-29 septembre
-11 avril
-15 août
-
-*
 
 Entrée en vigueur
 
+2004 A
+1998 A
+1999 A
+2009 A
+1997
+1997 A
 1998
 2002 A
 2008 A
@@ -1251,7 +1269,7 @@ Entrée en vigueur
 1997 A
 1996
 2001
-1997
+2006 S
 1998 A
 2004 A
 1995 A
@@ -1267,21 +1285,25 @@ Entrée en vigueur
 1995
 1997
 2007 A
+2008 A
 1997
 1999 A
 2000 A
 1997 A
 1997 A
+2009 A
 1994
 1997
 1998 A
 2004 A
 1999 A
-1998 A
-2000 A
-2006 A
-2001 A
 
+17 juin
+12 février
+5 janvier
+11 décembre
+17 mars
+15 novembre
 1er avril
 30 août
 28 avril
@@ -1305,21 +1327,25 @@ Entrée en vigueur
 1er décembre
 10 juin
 12 septembre
+8 décembre
 17 février
 28 décembre
 31 octobre
 13 septembre
 12 mars
+16 février
 1er décembre
 1er mai
 14 décembre
 5 août
 28 septembre
-1er janvier
-29 décembre
-11 juillet
-15 novembre
 
+2004
+1999
+2000
+2009
+1998
+1997
 1998
 2002
 2008
@@ -1343,18 +1369,66 @@ Entrée en vigueur
 1995
 1997
 2007
+2008
 1998
 1999
 2000
 1997
 1998
+2010
 1995
 1997
 1998
 2004
 1999
+
+19
+
+0.232.112.4
+
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Sucession (S)
+
+Turquie*
+Ukraine*
+Union européenne*
+Vietnam*
+Zambie
+
+1er octobre
+29 septembre
+1er juillet
+11 avril
+15 août
+
+*
+
+a
+b
+c
+
+Entrée en vigueur
+
+1998 A
+2000 A
+2004 A
+2006 A
+2001 A
+
+1er janvier
+29 décembre
+1er octobre
+11 juillet
+15 novembre
+
 1999
 2000
+2004
 2006
 2001
 
@@ -1364,12 +1438,10 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 de l’Organisation mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-19
-
-0.232.112.4
-
-Propriété industrielle
+Non applicable à la région administrative spéciale de Hong Kong et à la région
+administrative spéciale de Macao.
+Non applicable aux Iles Féroé ni au Groenland.
+Applicable aux départements et territoires d'outre-mer.
 
 Réserves et déclarations
 Suisse
