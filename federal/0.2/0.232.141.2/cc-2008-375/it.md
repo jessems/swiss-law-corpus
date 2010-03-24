@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Trattato del 1° giugno 2000 sul diritto dei brevetti"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20080701-it-pdf-a.pdf"
+version: "2010-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20100325/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20100325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 22 giugno 20072
 Strumento di ratificazione depositato dalla Svizzera il 31 marzo 2008
 Entrato in vigore per la Svizzera il 1° luglio 2008
 
-(Stato 1° luglio 2008)
+(Stato 25 marzo 2010)
 
 Art. 1
 
@@ -1092,24 +1092,31 @@ dell’Organizzazione delle Nazioni Unite.
 
 Proprietà industriale
 
-Campo d’applicazione il 23 maggio 2008
+Campo di applicazione il 25 marzo 20106
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
+Australia
 Bahrein
 Croazia
 Danimarca
 Estonia
 Finlandia
+Francia
 Kirghizistan
+Lettonia
+Liechtenstein
+Macedonia
 Moldova
 Nigeria
 Oman
 Regno Unito
 Isola di Man
 Romania
+Russia
 Slovacchia
 Slovenia
 Svezia
@@ -1118,18 +1125,25 @@ Ucraina
 Ungheria
 Uzbekistan
 
+17 febbraio
+16 dicembre
 15 settembre
 20 dicembre
 16 marzo
 14 aprile
 6 dicembre
+5 ottobre
 24 aprile
+12 marzo
+18 settembre
+22 gennaio
 27 settembre
 19 dicembre
 16 luglio
 22 dicembre
 22 dicembre
 28 gennaio
+12 maggio
 16 luglio
 8 maggio
 27 settembre
@@ -1138,22 +1152,31 @@ Uzbekistan
 12 dicembre
 19 aprile
 
+6
+
 20
 
 Entrata in vigore
 
+2010
+2008 A
 2005 A
 2004
 2004
 2003
 2005 A
+2009
 2002
+2010
+2009 A
+2010 A
 2001
 2002
 2007 A
 2005
 2005
 2005
+2009 A
 2002 A
 2002
 2007
@@ -1162,18 +1185,25 @@ Entrata in vigore
 2007
 2006 A
 
+17 maggio
+16 marzo
 15 dicembre
 28 aprile
 28 aprile
 28 aprile
 6 marzo
+5 gennaio
 28 aprile
+12 giugno
+18 dicembre
+22 aprile
 28 aprile
 28 aprile
 16 ottobre
 22 marzo
 22 marzo
 28 aprile
+12 agosto
 28 aprile
 28 aprile
 27 dicembre
@@ -1182,18 +1212,28 @@ Entrata in vigore
 12 marzo
 19 luglio
 
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2010
+2009
 2005
 2005
 2005
 2005
 2006
+2010
 2005
+2010
+2009
+2010
 2005
 2005
 2007
 2006
 2006
 2005
+2009
 2005
 2005
 2007
