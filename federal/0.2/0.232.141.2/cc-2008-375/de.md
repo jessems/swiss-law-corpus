@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Patentrechtsvertrag vom 1. Juni 2000"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20080701-de-pdf-a.pdf"
+version: "2010-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20100325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20100325-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 2008
 In Kraft getreten für die Schweiz am 1. Juli 2008
 
-(Stand am 1. Juli 2008)
+(Stand am 25. März 2010)
 
 Art. 1
 
@@ -92,8 +92,7 @@ xviii) bedeutet «Vertragspartei» jeder Staat oder jede zwischenstaatliche Orga
 xix) bedeutet «anwendbares Recht», sofern die Vertragspartei ein Staat ist, das
 Recht dieses Staates und, wenn die Vertragspartei eine zwischenstaatliche
 Organisation ist, die Rechtsnormen dieser zwischenstaatlichen Organisation;
-xx) ist «Ratifikationsurkunde» so zu verstehen, dass sie auch Annahme- und
-Genehmigungsurkunden einschliesst;
+xx) ist «Ratifikationsurkunde» so zu verstehen, dass sie auch Annahme- und Genehmigungsurkunden einschliesst;
 xxi) bedeutet «Organisation» die Weltorganisation für geistiges Eigentum;
 xxii) bedeutet «Internationales Büro» das internationale Büro der Organisation;
 xxiii) bedeutet «Generaldirektor» der Generaldirektor der Organisation.
@@ -131,8 +130,8 @@ Die Bestimmungen dieses Vertrags und der Ausführungsordnung sind
 anwendbar auf die nationalen und regionalen Anmeldungen für Erfindungsund Zusatzpatente, die beim Amt oder für das Amt einer Vertragspartei eingereicht werden, und die:
 i) bestimmten Kategorien von Anmeldungen angehören, die als internationale Anmeldungen nach dem Zusammenarbeitsvertrag eingereicht
 werden dürfen;
-ii) Teilanmeldungen von Anmeldungen für Erfindungs- oder Zusatzpatente sind, die zu solchen Kategorien von Anmeldungen gehören, die
-in Ziffer i sowie in Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunft genannt sind.
+ii) Teilanmeldungen von Anmeldungen für Erfindungs- oder Zusatzpatente sind, die zu solchen Kategorien von Anmeldungen gehören, die in
+Ziffer i sowie in Artikel 4G Absatz 1 oder 2 der Pariser Verbandsübereinkunft genannt sind.
 
 b)
 
@@ -161,9 +160,9 @@ Art. 5
 Anmeldedatum
 Soweit in der Ausführungsordnung nichts anderes vorgeschrieben ist und
 vorbehaltlich der Absätze 2–8, sieht eine Vertragspartei als Anmeldedatum
-das Datum des Tages vor, an dem ihr Amt alle folgenden Bestandteile erhalten hat, die nach Wahl des Anmelders auf Papier oder auf eine andere vom
-Amt zum Zwecke der Zuerkennung des Anmeldedatums zugelassene Art
-eingereicht wurden:
+das Datum des Tages vor, an dem ihr Amt alle folgenden Bestandteile erhalten hat, die nach Wahl des Anmelders auf Papier oder auf eine andere
+vom Amt zum Zwecke der Zuerkennung des Anmeldedatums zugelassene
+Art eingereicht wurden:
 3
 
 0.232.141.2
@@ -238,8 +237,7 @@ eingereicht, so wird dieser Teil der Beschreibung oder diese Zeichnung in
 die Anmeldung integriert, und das Anmeldedatum ist vorbehaltlich der
 Buchstaben b und c entweder das Datum des Tages, an dem das Amt diesen
 Teil der Beschreibung oder diese Zeichnung erhalten hat, oder das Datum,
-an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 vorgesehenen Bedingungen erfüllt sind, je nachdem welches der spätere Zeitpunkt
-ist.
+an dem alle von der Vertragspartei gemäss den Absätzen 1 und 2 vorgesehenen Bedingungen erfüllt sind, je nachdem welches der spätere Zeitpunkt ist.
 b)
 
 Wird der fehlende Teil der Beschreibung oder die fehlende Zeichnung
@@ -419,8 +417,8 @@ der in der Ausführungsordnung vorgeschriebenen Art vorgelegt wird.
 4. Eine Vertragspartei darf nicht verlangen, dass für die in den Absätzen 1–3 geregelten Angelegenheiten andere als die dort genannten Formerfordernisse erfüllt
 werden, soweit in diesem Vertrag oder der Ausführungsordnung nichts anderes
 vorgesehen ist.
-5. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder, dem Patentinhaber, dem Erwerber der Anmeldung oder einer anderen betroffenen Person mit
-und gibt ihnen die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
+5. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse nicht erfüllt, so teilt das Amt dies dem Anmelder, dem Patentinhaber, dem Erwerber der Anmeldung oder einer anderen betroffenen Person
+mit und gibt ihnen die Gelegenheit, innerhalb der in der Ausführungsordnung vorgeschriebenen Frist diese Erfordernisse zu erfüllen und Stellung zu nehmen.
 6. Sind ein oder mehrere von der Vertragspartei gemäss den Absätzen 1–3 angewandte Erfordernisse innerhalb der in der Ausführungsordnung vorgeschriebenen
 Frist nicht erfüllt, so kann die Vertragspartei die nach ihrem Recht vorgesehene
 Sanktion anwenden.
@@ -768,7 +766,8 @@ die internationale Zusammenarbeit auf dem Gebiet des Patentwesens nach dem
 Einzelfall mit drei Vierteln der abgegebenen Stimmen beschliesst.
 2. Eine Bestimmung des Zusammenarbeitsvertrags, wonach eine revidierte oder
 geänderte Bestimmung jenes Vertrags nicht für einen dem besagten Vertrag angehörenden Staat oder das Amt eines solches Staates oder ein Amt, das für einen solchen
-Staat handelt, gilt, soweit sie mit dem von diesem Staat oder diesem Amt angewandten Recht unvereinbar ist, gilt nicht für die Zwecke dieses Vertrags und der Ausführungsordnung.
+Staat handelt, gilt, soweit sie mit dem von diesem Staat oder diesem Amt angewandten Recht unvereinbar ist, gilt nicht für die Zwecke dieses Vertrags und der
+Ausführungsordnung.
 Art. 17
 1. a)
 b)
@@ -813,15 +812,11 @@ Ungeachtet des Buchstabens a kann die Versammlung Beschlüsse fassen,
 wenn während einer Tagung die Zahl der Mitglieder der Versammlung, die
 Staaten sind, zwar weniger als die Hälfte, aber mindestens ein Drittel der
 Mitglieder der Versammlung beträgt, die Staaten sind, doch werden diese
-Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur wirksam, wenn die nachstehend genannten Bedingungen erfüllt
-sind. Das Internationale Büro teilt die genannten Beschlüsse den Mitgliedern
-der Versammlung, die Staaten sind und die nicht vertreten waren, mit und
-fordert sie auf, innerhalb von drei Monaten ab dem Zeitpunkt der Mitteilung
-ihre Stimme oder ihre Stimmenthaltung schriftlich bekannt zu geben. Entspricht bei Ablauf dieser Frist die Anzahl der genannten Mitglieder, die auf
-diese Weise ihre Stimme oder ihre Stimmenthaltung bekannt gegeben haben,
-mindestens der Zahl der Mitglieder, die für die Erreichung des Quorums
-während der Tagung gefehlt hatte, so werden die Beschlüsse wirksam,
-sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
+Beschlüsse mit Ausnahme der Beschlüsse über das Verfahren der Versammlung nur wirksam, wenn die nachstehend genannten Bedingungen erfüllt sind. Das Internationale Büro teilt die genannten Beschlüsse den Mitgliedern der Versammlung, die Staaten sind und die nicht vertreten waren,
+mit und fordert sie auf, innerhalb von drei Monaten ab dem Zeitpunkt der
+Mitteilung ihre Stimme oder ihre Stimmenthaltung schriftlich bekannt zu
+geben. Entspricht bei Ablauf dieser Frist die Anzahl der genannten Mitglieder, die auf diese Weise ihre Stimme oder ihre Stimmenthaltung bekannt gegeben haben, mindestens der Zahl der Mitglieder, die für die Erreichung des
+Quorums während der Tagung gefehlt hatte, so werden die Beschlüsse wirksam, sofern gleichzeitig die erforderliche Mehrheit noch vorhanden ist.
 
 4. a)
 
@@ -999,8 +994,7 @@ dieses Vertrages;
 ii)
 
 jeden anderen Staat mit Ablauf von drei Monaten ab dem Tag, an dem der
-Staat seine Ratifikations- oder Beitrittsurkunde beim Generaldirektor hinterlegt hat, oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt,
-jedoch nicht später als sechs Monate nach dem Tag dieser Hinterlegung;
+Staat seine Ratifikations- oder Beitrittsurkunde beim Generaldirektor hinterlegt hat, oder ab einem späteren, in dieser Urkunde angegebenen Zeitpunkt, jedoch nicht später als sechs Monate nach dem Tag dieser Hinterlegung;
 
 iii) die Europäische Patentorganisation, die Eurasische Patentorganisation und
 die Afrikanische Regionale Organisation für gewerblichen Rechtsschutz mit
@@ -1031,14 +1025,16 @@ Art. 23
 
 Vorbehalte
 
-1. Jeder Staat oder jede zwischenstaatliche Organisation kann mittels eines Vorbehalts erklären, dass die Bestimmungen des Artikels 6 Absatz 1 nicht für Erfordernisse hinsichtlich der Einheitlichkeit der Erfindung Anwendung finden, die nach dem
-Patentzusammenarbeitsvertrag für internationale Anmeldungen gelten.
+1. Jeder Staat oder jede zwischenstaatliche Organisation kann mittels eines Vorbehalts erklären, dass die Bestimmungen des Artikels 6 Absatz 1 nicht für Erforder-
+
 18
 
 Patentrechtsvertrag
 
 0.232.141.2
 
+nisse hinsichtlich der Einheitlichkeit der Erfindung Anwendung finden, die nach
+dem Patentzusammenarbeitsvertrag für internationale Anmeldungen gelten.
 2. Vorbehalte nach Absatz 1 sind von dem Staat oder der zwischenstaatlichen
 Organisation, die den Vorbehalt erklären, in einer der Ratifikations- oder Beitrittsurkunde zu diesem Vertrag beigefügten Erklärung abzugeben.
 3. Vorbehalte nach Absatz 1 können jederzeit zurückgenommen werden.
@@ -1096,7 +1092,7 @@ registrieren.
 
 Patentrechtsvertrag
 
-Geltungsbereich am 23. Mai 2008
+Geltungsbereich am 25. März 20106
 Vertragsstaaten
 
 Ratifikation
@@ -1104,16 +1100,23 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
+Australien
 Bahrain
 Dänemark
 Estland
 Finnland
+Frankreich
 Kirgisistan
 Kroatien
+Lettland
+Liechtenstein
+Mazedonien
 Moldau
 Nigeria
 Oman
 Rumänien
+Russland
 Schweden
 Schweiz
 Slowakei
@@ -1124,21 +1127,33 @@ Usbekistan
 Vereinigtes Königreich
 Insel Man
 
+17. Februar
+2010
+16. Dezember 2008 B
 15. September 2005 B
 16. März
 2004
 14. April
 2003
 6. Dezember 2005 B
+5. Oktober
+2009
 24. April
 2002
 20. Dezember 2004
+12. März
+2010
+18. September 2009 B
+22. Januar
+2010 B
 27. September 2001
 19. Dezember 2002
 16. Juli
 2007 B
 28. Januar
 2005
+12. Mai
+2009 B
 27. September 2007
 31. März
 2008
@@ -1154,6 +1169,10 @@ Insel Man
 22. Dezember 2005
 22. Dezember 2005
 
+17. Mai
+2010
+16. März
+2009
 15. Dezember 2005
 28. April
 2005
@@ -1161,10 +1180,17 @@ Insel Man
 2005
 6. März
 2006
+5. Januar
+2010
 28. April
 2005
 28. April
 2005
+12. Juni
+2010
+18. Dezember 2009
+22. April
+2010
 28. April
 2005
 28. April
@@ -1173,6 +1199,8 @@ Insel Man
 2007
 28. April
 2005
+12. August
+2009
 27. Dezember 2007
 1. Juli
 2008
@@ -1190,6 +1218,11 @@ Insel Man
 2006
 22. März
 2006
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 21
 
