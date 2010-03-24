@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20080901-it-pdf-a.pdf"
+version: "2010-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20100325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20100325-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19962
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 13 maggio 2008)
+(Stato 25 marzo 2010)
 
 Elenco degli articoli del Protocollo
 Articolo 1:
@@ -43,7 +43,6 @@ Articolo 9ter:
 Articolo 9quater:
 Articolo 9quinquies:
 Articolo 9sexies:
-Articolo 10:
 
 Appartenenza all’Unione di Madrid
 Ottenimento della protezione attraverso la registrazione internazionale
@@ -68,8 +67,8 @@ Tasse per talune iscrizioni
 Ufficio comune a più Stati contraenti
 Trasformazione di una registrazione internazionale in domande
 nazionali o regionali
-Salvaguardia dell’Accordo di Madrid (Stoccolma)
-Assemblea
+Relazioni fra gli Stati partecipi sia del presente Protocollo sia
+dell’Accordo di Madrid (Stoccolma)
 
 RU 1997 2350; FF 1996 II 1273
 1
@@ -84,11 +83,13 @@ Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 
 Proprietà industriale
 
+Articolo 10:
 Articolo 11:
 Articolo 12:
 Articolo 13:
 Articolo 14:
 
+Assemblea
 Ufficio internazionale
 Finanze
 Modificazione di taluni articoli del Protocollo
@@ -643,18 +644,26 @@ dalla lista dei prodotti e servizi iscritti nella registrazione internazionale p
 ciò che concerne la parte contraente interessata, e
 
 iii) che tale domanda sia conforme a tutte le prescrizioni della legislazione applicabile, comprese quelle che si riferiscono alle tasse.
-Art. 9sexies
+Art. 9sexies10
 
-Salvaguardia dell’Accordo di Madrid (Stoccolma)
+Relazioni fra gli Stati partecipi sia del presente Protocollo sia
+dell’Accordo di Madrid (Stoccolma)
 
-1) Quando, per ciò che riguarda una data domanda internazionale o una data registrazione internazionale, l’Ufficio d’origine è l’Ufficio di uno Stato il quale è parte
-sia di questo Protocollo che dell’Accordo di Madrid (Stoccolma), le disposizioni di
-questo Protocollo non hanno validità sul territorio di qualsiasi altro Stato che sia
-anche partecipe sia di questo Protocollo che dell’Accordo di Madrid (Stoccolma).
-2) L’Assemblea può, con una maggioranza di tre quarti, abrogare l’alinea 1), o limitare la portata dell’alinea 1), dopo la scadenza di un termine di dieci anni a decorrere
-dall’entrata in vigore di questo Protocollo, ma non prima della scadenza di un termine di cinque anni a decorrere dalla data in cui la maggioranza dei paesi partecipi
-dell’Accordo di Madrid (Stoccolma) sono diventati partecipi di questo Protocollo.
-Solo gli Stati che sono partecipi del suddetto Accordo e di questo Protocollo avranno
+(1) a)
+
+Nelle relazioni fra gli Stati partecipi sia del presente Protocollo sia
+dell’Accordo di Madrid (Stoccolma) si applica unicamente il presente Protocollo.
+
+b)
+
+Indipendentemente dalla lettera a, una dichiarazione fatta secondo l’articolo 5.2)b) o 5.2)c) o l’articolo 8.7) del presente Protocollo da uno Stato partecipe sia del presente Protocollo sia dell’Accordo di Madrid (Stoccolma) non
+ha effetto alcuno sulle relazioni con un altro Stato partecipe sia del presente
+Protocollo sia dell’Accordo di Madrid (Stoccolma).
+
+(2) Alla scadenza di un periodo di tre anni dal 1° settembre 2008, l’Assemblea
+esamina l’applicazione del capoverso 1)b) e può, in ogni momento successivo,
+abrogarlo o limitarne la portata a maggioranza dei tre quarti. Solo gli Stati che sono
+partecipi sia dell’Accordo di Madrid (Stoccolma) sia del presente Protocollo hanno
 il diritto di partecipare al voto dell’Assemblea.
 Art. 10
 
@@ -678,22 +687,24 @@ dell’Unione.
 
 2) L’Assemblea, oltre alle funzioni che le incombono in virtù dell’Accordo di
 Madrid (Stoccolma),
+i)
+10
 
 12
 
-i)
-
 tratta tutte le questioni concernenti l’applicazione del presente Protocollo;
+Nuovo testo giusta la Dec. dell’Assemblea dell’Unione di Madrid del 12 nov. 2007,
+in vigore dal 1° set. 2008 (RU 2009 287).
+
+Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 ii)
+
+0.232.112.4
 
 impartisce all’Ufficio internazionale le direttive concernenti la preparazione
 delle conferenze di revisione di questo Protocollo, tenuto debito conto delle
 osservazioni dei paesi dell’Unione che non sono partecipi di questo Protocollo;
-
-Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
-
-0.232.112.4
 
 iii) adotta e modifica le disposizioni del regolamento d’esecuzione concernenti
 l’applicazione del presente Protocollo;
@@ -744,19 +755,18 @@ Un delegato può rappresentare un solo membro dell’Assemblea e votare soltanto
 dell’Accordo di Madrid (Stoccolma), l’Assemblea si riunisce in sessione straordinaria su convocazione indetta dal Direttore generale, dietro richiesta di un quarto dei
 membri dell’Assemblea aventi diritto di voto sulle questioni proposte per l’inclusione nell’ordine del giorno di tale sessione. L’ordine del giorno di detta sessione
 straordinaria è preparato dal Direttore generale.
+
+13
+
+0.232.112.4
 Art. 11
+
+Proprietà industriale
 
 Ufficio internazionale
 
 1) I compiti relativi alla registrazione internazionale in conformità di questo Protocollo come pure gli altri compiti amministrativi concernenti questo Protocollo sono
 svolti dall’Ufficio internazionale.
-
-13
-
-0.232.112.4
-
-Proprietà industriale
-
 2) a)
 
 L’Ufficio internazionale, conformemente alle direttive dell’Assemblea,
@@ -783,7 +793,7 @@ considerato come un rinvio all’articolo 8 del presente Protocollo. Inoltre, pe
 riguarda l’articolo 12.6)b) di detto Accordo, le organizzazioni contraenti sono,
 riservata una risoluzione unanimemente contraria dell’Assemblea, considerate come
 appartenenti alla classe di contribuzione I (uno) in conformità della Convenzione di
-Parigi10 per la protezione della proprietà industriale.
+Parigi11 per la protezione della proprietà industriale.
 Art. 13
 
 Modificazione di taluni articoli del Protocollo
@@ -799,10 +809,9 @@ dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni
 d’accettazione, effettuata conformemente alle loro rispettive regole costituzionali, da
 parte di tre quarti degli Stati e delle organizzazioni intergovernative che erano membri dell’Assemblea al momento in cui tale modificazione è stata adottata e che
 avevano il diritto di votare tale modificazione. Qualsiasi modificazione dei suddetti
-articoli in tal modo accettata vincola tutti gli Stati e le organizzazioni intergovernative che sono parti contraenti al momento in cui la modificazione stessa entra in
-vigore o che lo divengono più tardi.
+articoli in tal modo accettata vincola tutti gli Stati e le organizzazioni intergovernati-
 
-10
+11
 
 14
 
@@ -812,13 +821,15 @@ Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 0.232.112.4
 
+ve che sono parti contraenti al momento in cui la modificazione stessa entra in
+vigore o che lo divengono più tardi.
 Art. 14
 
 Modalità per diventare partecipe del Protocollo; entrata in vigore
 
 1) a)
 
-Qualsiasi Stato partecipe della Convenzione di Parigi11 per la protezione
+Qualsiasi Stato partecipe della Convenzione di Parigi12 per la protezione
 della proprietà industriale può diventare partecipe del presente Protocollo.
 
 b)
@@ -856,7 +867,17 @@ Direttore generale.
 del deposito del proprio strumento di ratifica, accettazione o approvazione del presente Protocollo, di dichiarare che la protezione risultante da una registrazione
 internazionale effettuata in virtù del presente Protocollo prima della data di entrata in
 vigore del suddetto Protocollo nei suoi confronti non può fare oggetto di un’estensione nei suoi confronti.
+
+12
+
+RS 0.232.04
+
+15
+
+0.232.112.4
 Art. 15
+
+Proprietà industriale
 
 Denuncia
 
@@ -864,16 +885,6 @@ Denuncia
 2) Ciascuna parte contraente può denunciare il presente Protocollo mediante notificazione indirizzata al Direttore generale.
 3) La denuncia avrà effetto un anno dopo il giorno in cui il Direttore generale ne
 avrà ricevuto la notificazione.
-11
-
-RS 0.232.04
-
-15
-
-0.232.112.4
-
-Proprietà industriale
-
 4) La facoltà di denuncia prevista nel presente articolo non potrà essere esercitata da
 una parte contraente prima dello scadere di un periodo di cinque anni a contare dalla
 data in cui il presente Protocollo è entrato in vigore nei confronti di tale parte contraente.
@@ -913,14 +924,7 @@ fanno ugualmente fede.
 b)
 
 Testi ufficiali del presente Protocollo saranno redatti dal Direttore generale,
-previa consultazione dei Governi e delle organizzazioni interessate, nelle lingue tedesca, araba, cinese, italiana, giapponese, portoghese e russa, e nelle
-altre lingue che l’Assemblea potrà indicare.
-
-2) Il presente Protocollo rimane aperto alla firma, a Madrid, fino al 31 dicembre
-1989.
-3) Il Direttore generale trasmette due copie, certificate conformi dal Governo della
-Spagna, dei testi firmati del presente Protocollo, a tutti gli Stati e organizzazioni
-intergovernative che possono diventare partecipi del presente Protocollo.
+previa consultazione dei Governi e delle organizzazioni interessate, nelle lin-
 
 16
 
@@ -928,6 +932,13 @@ Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
 0.232.112.4
 
+gue tedesca, araba, cinese, italiana, giapponese, portoghese e russa, e nelle
+altre lingue che l’Assemblea potrà indicare.
+2) Il presente Protocollo rimane aperto alla firma, a Madrid, fino al 31 dicembre
+1989.
+3) Il Direttore generale trasmette due copie, certificate conformi dal Governo della
+Spagna, dei testi firmati del presente Protocollo, a tutti gli Stati e organizzazioni
+intergovernative che possono diventare partecipi del presente Protocollo.
 4) Il Direttore generale fa registrare il presente Protocollo presso il Segretariato
 dell’Organizzazione delle Nazioni Unite.
 5) Il Direttore generale notifica a tutti gli Stati e organizzazioni internazionali che
@@ -943,11 +954,12 @@ ogni notificazione di denuncia e dichiarazione prevista nel presente Protocollo.
 
 Proprietà industriale
 
-Campo d’applicazione il 13 maggio 200812
+Campo di applicazione il 25 marzo 201013
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
 Albania
 Antigua e Barbuda
@@ -959,22 +971,24 @@ Bahrein*
 Belarus*
 Belgio*
 Bhutan
+Bosnia ed Erzegovina
 Botswana
 Bulgaria*
 Ceca, Repubblica
-Cina*
+Cinaa *
 Cipro
-Comunità europea*
 Corea (Nord)
 Corea (Sud)*
 Croazia
 Cuba
-Danimarca*
+Danimarcab *
+Egitto
 Estonia*
 Finlandia*
-Francia
+Franciac
 Georgia*
 Germania
+Ghana*
 Giappone*
 Grecia*
 Iran
@@ -984,11 +998,6 @@ Italia*
 Kenya*
 Kirghizistan*
 Lesotho
-Lettonia
-Liechtenstein
-Lituania*
-Lussemburgo*
-Macedonia
 
 30 aprile
 17 dicembre
@@ -1000,22 +1009,24 @@ Macedonia
 18 ottobre
 22 dicembre
 4 maggio
+27 ottobre
 5 settembre
 2 luglio
 25 giugno
 1° settembre
 4 agosto
-1° luglio
 3 luglio
 10 gennaio
 23 ottobre
 26 settembre
 10 novembre
+3 giugno
 18 agosto
 29 dicembre
 7 agosto
 20 maggio
 20 dicembre
+16 giugno
 14 dicembre
 10 maggio
 25 settembre
@@ -1025,13 +1036,8 @@ Macedonia
 26 marzo
 17 marzo
 12 novembre
-5 ottobre
-17 dicembre
-15 agosto
-1° gennaio
-30 maggio
 
-12
+13
 
 18
 
@@ -1047,22 +1053,24 @@ Entrata in vigore
 2001 A
 1997
 2000 A
+2008 A
 2006 A
 2001 A
 1996 A
 1995 A
 2003 A
-2004 A
 1996
 2003 A
 2003 A
 1995 A
 1995
+2009
 1998 A
 1995
 1997
 1998 A
 1995
+2008 A
 1999 A
 2000 A
 2003 A
@@ -1072,11 +1080,6 @@ Entrata in vigore
 1998 A
 2004 A
 1998 A
-1999 A
-1997
-1997 A
-1998
-2002 A
 
 30 luglio
 17 marzo
@@ -1088,22 +1091,24 @@ Entrata in vigore
 18 gennaio
 1° aprile
 4 agosto
+27 gennaio
 5 dicembre
 2 ottobre
 25 settembre
 1° dicembre
 4 novembre
-1° ottobre
 3 ottobre
 10 aprile
 23 gennaio
 26 dicembre
 13 febbraio
+3 settembre
 18 novembre
 1° aprile
 7 novembre
 20 agosto
 20 marzo
+16 settembre
 14 marzo
 10 agosto
 25 dicembre
@@ -1113,11 +1118,6 @@ Entrata in vigore
 26 giugno
 17 giugno
 12 febbraio
-5 gennaio
-17 marzo
-15 novembre
-1° aprile
-30 agosto
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -1132,22 +1132,24 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2002
 1998
 2000
+2009
 2006
 2001
 1996
 1995
 2003
-2004
 1996
 2003
 2004
 1995
 1996
+2009
 1998
 1996
 1997
 1998
 1996
+2008
 2000
 2000
 2003
@@ -1157,11 +1159,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1998
 2004
 1999
-2000
-1998
-1997
-1998
-2002
 
 Registrazione internazionale dei marchi. Prot. all’Acc. di Madrid
 
@@ -1169,7 +1166,14 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
+Lettonia
+Liberia
+Liechtenstein
+Lituania*
+Lussemburgo*
+Macedonia
 Madagascar*
 Marocco
 Moldova*
@@ -1189,14 +1193,16 @@ Isola di Man*
 Romania
 Russia
 San Marino*
+São Tomé e Príncipe
 Serbia
 Sierra Leone
 Singapore*
-Siria
+Siria*
 Slovacchia*
 Slovenia
 Spagna
 Stati Uniti*
+Sudan
 Svezia*
 Svizzera*
 Swaziland
@@ -1204,16 +1210,20 @@ Turchia*
 Turkmenistan*
 Ucraina*
 Ungheria
-Uzbekistan*
-Vietnam*
-Zambia
+Unione euroepa*
 
+5 ottobre
+11 settembre
+17 dicembre
+15 agosto
+1° gennaio
+30 maggio
 28 gennaio
 8 luglio
 1° settembre
 27 giugno
 16 marzo
-17 gennaio
+4 dicembre
 7 luglio
 31 marzo
 29 dicembre
@@ -1227,6 +1237,7 @@ Zambia
 28 aprile
 10 marzo
 12 giugno
+8 settembre
 17 novembre
 28 settembre
 31 luglio
@@ -1235,6 +1246,7 @@ Zambia
 12 dicembre
 17 aprile
 2 agosto
+16 novembre
 30 dicembre
 1° febbraio
 14 settembre
@@ -1242,22 +1254,24 @@ Zambia
 28 giugno
 29 settembre
 3 luglio
-27 settembre
-11 aprile
-15 agosto
-
-*
+1° luglio
 
 0.232.112.4
 
 Entrata in vigore
 
+1999 A
+2009 A
+1997
+1997 A
+1998
+2002 A
 2008 A
 1999
 1997 A
 1996
 2001
-1997
+2006 S
 1998 A
 2004 A
 1995 A
@@ -1271,6 +1285,7 @@ Entrata in vigore
 1998
 1997
 2007 A
+2008 A
 1997
 1999 A
 2000 A
@@ -1279,6 +1294,7 @@ Entrata in vigore
 1997 A
 1991
 2003 A
+2009 A
 1994
 1997
 1998 A
@@ -1286,10 +1302,14 @@ Entrata in vigore
 1999 A
 2000 A
 1997
-2006 A
-2006 A
-2001 A
+2004
 
+5 gennaio
+11 dicembre
+17 marzo
+15 novembre
+1° aprile
+30 agosto
 28 aprile
 8 ottobre
 1° dicembre
@@ -1309,6 +1329,7 @@ Entrata in vigore
 28 luglio
 10 giugno
 12 settembre
+8 dicembre
 17 febbraio
 28 dicembre
 31 ottobre
@@ -1317,6 +1338,7 @@ Entrata in vigore
 12 marzo
 1° dicembre
 2 novembre
+16 febbraio
 1° dicembre
 1° maggio
 14 dicembre
@@ -1324,10 +1346,14 @@ Entrata in vigore
 28 settembre
 29 dicembre
 3 ottobre
-27 dicembre
-11 luglio
-15 novembre
+1° ottobre
 
+2000
+2009
+1998
+1997
+1998
+2002
 2008
 1999
 1997
@@ -1347,6 +1373,7 @@ Entrata in vigore
 1998
 1997
 2007
+2008
 1998
 1999
 2000
@@ -1355,6 +1382,7 @@ Entrata in vigore
 1998
 1995
 2003
+2010
 1995
 1997
 1998
@@ -1362,22 +1390,58 @@ Entrata in vigore
 1999
 2000
 1997
-2006
-2006
-2001
-
-Riserve e dichiarazioni
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/
-oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
+2004
 
 19
 
 0.232.112.4
 
 Proprietà industriale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Successione (S)
+
+Uzbekistan*
+Vietnam*
+Zambia
+
+27 settembre
+11 aprile
+15 agosto
+
+*
+
+a
+b
+c
+
+Entrata in vigore
+
+2006 A
+2006 A
+2001 A
+
+27 dicembre
+11 luglio
+15 novembre
+
+2006
+2006
+2001
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
+amministrativa speciale di Macao.
+Non applicabile né alle Isole Faeröer né alla Groenlandia.
+Applicabile ai dipartimenti e territori d'oltremare.
 
 Riserve e dichiarazioni
 Svizzera
