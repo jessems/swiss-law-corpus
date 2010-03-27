@@ -3,54 +3,22 @@ jurisdiction: "LU"
 number: "282"
 title: "Verordnung über das Anwaltspraktikum und die für die Ausübung des Anwaltsberufes erforderlichen Prüfungen"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/55229/de"
+version: "2010-03-28"
+source: "https://www.lexfind.ch/tolv/55234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10398"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-282
-
-Titel
-
-Verordnung über das Anwaltspraktikum und die für die Ausübung des
-Anwaltsberufes erforderlichen Prüfungen
-
-Abkürzung
-
-APV, AnwPV
-
-Datum
-
-16. Mai 2002
-
-Inkrafttreten
-
-1. Juni 2002
-
-Fundstelle
-
-G 2002 155
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (131KB)
-
-SRL Nr. 282
+Nr. 282
 Verordnung
 über das Anwaltspraktikum und
 die für die Ausübung des Anwaltsberufes
 erforderlichen Prüfungen
-vom 16. Mai 2002*
+vom 16. Mai 2002 * (Stand 28. März 2010)
 
 Das Obergericht des Kantons Luzern,
 gestützt auf die §§ 3 Absatz 4, 4, 19 und 20 des Gesetzes über das Anwaltspatent und
-die Parteivertretung (Anwaltsgesetz) vom 4. März 20021,
+die Parteivertretung (Anwaltsgesetz) vom 4. März 2002 1,
 beschliesst:
 
 I. Geltungsbereich und allgemeine Bestimmungen
@@ -68,21 +36,24 @@ e. die Prüfungsgebühren.
 §2
 
 Zuständige Behörden
-Das Obergericht entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur
-Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch.
+
 1
 
-2
-Die Prüfungskommission führt die Anwaltsprüfung, die Eignungsprüfung und das Prüfungsgespräch durch.
+Das Obergericht entscheidet über Gesuche um Zulassung zum Anwaltspraktikum, zur
+Anwaltsprüfung, zur Eignungsprüfung und zum Prüfungsgespräch.
 
 * G 2002 155; Abkürzung APV
 1
 SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 2
-3
 
 Nr. 282
+
+2
+Die Prüfungskommission führt die Anwaltsprüfung, die Eignungsprüfung und das Prüfungsgespräch durch.
+3
+
 Sie erteilt das Anwaltspatent.
 
 §3
@@ -90,7 +61,7 @@ Sie erteilt das Anwaltspatent.
 Allgemeine Verfahrensvorschriften
 
 Soweit diese Verordnung oder übergeordnetes Recht keine besonderen Vorschriften
-enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 19722 sinngemäss Anwendung.
+enthält, findet das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972 2 sinngemäss Anwendung.
 
 II. Anwaltspraktikum
 §4
@@ -102,7 +73,6 @@ Zulassung
 Wer im Kanton Luzern ein Anwaltspraktikum absolvieren will, hat dem Obergericht
 unter Angabe der vollständigen Personalien ein schriftliches Gesuch einzureichen.
 2
-
 Dem Gesuch sind beizulegen:
 a. ein Ausweis über den Erwerb des Lizentiates in Rechtswissenschaften einer schweizerischen Hochschule oder eines gleichwertigen Hochschuldiploms eines Staates,
 der mit der Schweiz die gegenseitige Anerkennung vereinbart hat,
@@ -115,6 +85,7 @@ e. eine kurze Darstellung des Lebenslaufs.
 
 Gestaltung
 Das Anwaltspraktikum dauert mindestens ein Jahr und ist im Kanton Luzern zu absolvieren.
+
 1
 
 2
@@ -127,7 +98,6 @@ Während der restlichen Zeit können die Praktikantinnen und Praktikanten bei ei
 Gericht, der Staatsanwaltschaft, einer Strafuntersuchungsbehörde, einem Grundbuchoder Konkursamt oder bei einem Rechtsdienst der kantonalen Verwaltung ausgebildet
 werden.
 4
-
 Das Obergericht kann aus wichtigen Gründen eine andere Gestaltung des Anwaltspraktikums bewilligen.
 
 2
@@ -174,7 +144,7 @@ Praktikumsvertrag
 
 1
 
-Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal3 schriftliche Verträge ab. In den
+Für die bei Gerichten und anderen staatlichen Behörden auszubildenden Praktikantinnen und Praktikanten schliesst die Dienststelle Personal 3 schriftliche Verträge ab. In den
 Verträgen sind insbesondere die Arbeitszeit, die Probezeit, der Lohnanspruch, die Sozialzulagen, die Ferien, die Lohnfortzahlung und die Versicherungen zu regeln.
 2
 
@@ -248,10 +218,13 @@ Prüfungstermine, Zulassung
 
 1
 
-Die Anwaltsprüfung wird in der Regel zweimal pro Jahr durchgeführt. Die ordentlichen Termine sind im Frühling und im Herbst; sie werden im Luzerner Kantonsblatt
-publiziert.
+Die Anwaltsprüfung wird in der Regel dreimal pro Jahr durchgeführt. Die Termine
+werden im Luzerner Kantonsblatt publiziert. 4
 2
-Gesuche um Zulassung zur Anwaltsprüfung sind dem Obergericht bis 1. Februar beziehungsweise 1. August einzureichen.
+
+Gesuche um Zulassung zur Anwaltsprüfung sind dem Obergericht in der Regel bis Ende November, Ende März oder Ende Juli einzureichen. Vorbehalten bleiben andere, im
+Kantonsblatt bekannt gegebene Termine. 5
+
 3
 
 Dem Gesuch sind beizulegen:
@@ -266,17 +239,23 @@ Prüfungsteile
 Die Prüfung umfasst einen schriftlichen und einen mündlichen Teil.
 
 2
-
 Die Kandidatin oder der Kandidat ist erfolgreich, wenn sie oder er sowohl den schriftlichen wie auch den mündlichen Teil bestanden hat.
+
+4
+5
+
+Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
+Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
+
+Nr. 282
 3
+
+5
 
 Zum mündlichen Teil wird nur zugelassen, wer den schriftlichen Teil bestanden hat.
 
-Nr. 282
-
 § 16
 
-5
 Anforderungen
 
 1
@@ -312,12 +291,12 @@ Zu den einzelnen Prüfungsfächern gehören auch das massgebende internationale 
 § 18
 
 Rechtsbereiche
-
-1
-
 In den einzelnen Prüfungsfächern können Fragen aus allen Rechtsbereichen gestellt
 werden.
+1
+
 2
+
 Die Prüfungskommission bezeichnet in einer Richtlinie diejenigen Rechtsbereiche und
 Erlasse, bei denen in den einzelnen Prüfungsfächern das Schwergewicht liegt.
 
@@ -349,9 +328,8 @@ der Prüfungskommission als bestanden oder als nicht bestanden erklärt. Noten w
 nicht erteilt.
 2
 
-Die Prüfungskommission bescheinigt den erfolgreichen Kandidatinnen und Kandidaten
-gestützt auf eine Gesamtbewertung, ob sie die Prüfung mit Erfolg, mit gutem Erfolg
-oder mit sehr gutem Erfolg bestanden haben.
+Die Prüfungskommission qualifiziert aufgrund einer Gesamtbewertung überdurchschnittliche Prüfungsergebnisse mit dem Prädikat «mit gutem Erfolg» oder dem Prädikat
+«mit sehr gutem Erfolg». 6
 
 § 21
 1
@@ -396,8 +374,13 @@ zwei Stunden.
 2
 
 Der mündliche Teil ist bestanden, wenn die Prüfung in jedem Fach als bestanden erklärt wird.
+
 3
 Hat die Kandidatin oder der Kandidat den mündlichen Teil nicht bestanden, ist die gesamte mündliche Prüfung zu wiederholen.
+
+6
+
+Fassung gemäss Änderung vom 23. März 2010, in Kraft seit dem 28. März 2010 (G 2010 59).
 
 Nr. 282
 
@@ -420,6 +403,7 @@ grundsätzlich mündlich eröffnet. Die Eröffnung erfolgt in der Regel erst nac
 
 Wiederholung der Prüfung
 Die Kandidatin oder der Kandidat hat die Möglichkeit, die Prüfung zweimal zu wiederholen.
+
 1
 
 2
@@ -457,9 +441,9 @@ IV. Eignungsprüfung
 Bundesgesetz
 Die Zulassung zur Eignungsprüfung und ihr Gegenstand richten sich nach Artikel 31 des
 Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz,
-BGFA) vom 23. Juni 20004.
+BGFA) vom 23. Juni 2000 7.
 
-4
+7
 
 SR 935.61. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -493,6 +477,7 @@ Prüfungstermine
 Das Gesuch um Zulassung kann jederzeit eingereicht werden.
 
 2
+
 Nach Vorliegen des Zulassungsentscheides und Bezahlung der Prüfungsgebühr bestimmt das Präsidium der Prüfungskommission den Prüfungstermin. Die Eignungsprüfung wird in der Regel im Rahmen einer ordentlichen Session der Anwaltsprüfung abgenommen.
 
 § 31
@@ -575,6 +560,7 @@ Die Prüfungsgebühr beträgt 1500 Franken.
 Wird die schriftliche Prüfung trotz Zulassung nicht angetreten, geht ein Betrag von
 200 Franken an die Unkosten. Wird die mündliche Prüfung nicht angetreten, verfällt die
 ganze Gebühr.
+
 3
 
 Wird die schriftliche Prüfung nicht bestanden und auf eine Wiederholung verzichtet,
@@ -640,14 +626,13 @@ Die Verordnung tritt am 1. Juni 2002 in Kraft. Sie ist zu veröffentlichen.
 
 2
 
-Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 19825 und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 19836 werden aufgehoben. Vorbehalten bleibt § 39.
-
+Die Verordnung über die Prüfung der Rechtsanwälte vom 17. Juni 1982 8 und das Reglement für die Anwaltsprüfungen im Kanton Luzern vom 5. August 1983 9 werden aufgehoben. Vorbehalten bleibt § 39.
 Luzern, 16. Mai 2002
 Im Namen des Obergerichts
 Der Präsident: Michael Kreienbühl
 Der Kanzleichef: Marco Meier
-5
-6
+8
+9
 
 G 1982 189 (SRL Nr. 282)
 Dieses Reglement wurde weder im Kantonsblatt noch in der Gesetzessammlung publiziert.
