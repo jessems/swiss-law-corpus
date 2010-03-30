@@ -4,8 +4,8 @@ sr: "0.311.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/187_207_202"
 title: "Convention internationale du 30 septembre 1921 pour la suppression de la traite des femmes et des enfants (avec acte final)"
 lang: "fr"
-version: "2007-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20070131/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20070131-fr-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20100331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20100331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 19 juin 19251
 Instrument de ratification déposé par la Suisse le 20 janvier 1926
 Entrée en vigueur pour la Suisse le 1er février 1926
 
-(Etat le 31 janvier 2007)
+(Etat le 31
+
+mars 2010)
 
 L’Afrique du Sud, l’Albanie, l’Australie, l’Autriche, la Belgique, le Brésil, l’Empire
 britannique, le Canada, le Chili, la Colombie, Costa-Rica, l’Estonie, la Grèce,
@@ -37,7 +39,7 @@ Ont désigné à cet effet pour leurs plénipotentiaires:
 lesquels, après avoir communiqué leurs pleins pouvoirs reconnus en bonne et due
 forme, ont convenu des dispositions suivantes:
 
-RS 12 36; FF 1924 III 1059
+RO 12 36
 1
 RO 42 199. Cette approbation a pris effet le 1er fév. 1926, jour de l’entrée en vigueur
 de la LF du 30 sept. 1925 concernant la répression de la traite des femmes et des enfants
@@ -259,9 +261,8 @@ VIbis. La Conférence attire l’attention de la Commission internationale d’�
 sur la question de la traite et sur l’intérêt d’adopter des dispositions précises qui
 pourraient, éventuellement, être insérées dans un arrangement international.
 VII. La Conférence émet le vœu que les associations internationales compétentes
-soient invitées à s’entendre sur les mesures à prendre par elles pour assurer le
-voyage, jusqu’à leur pays de destination, des femmes ou jeunes filles expulsées par
-les autorités d’un autre pays ou qui n’auraient pas été autorisées à y séjourner.
+soient invitées à s’entendre sur les mesures à prendre par elles pour assurer le voyage, jusqu’à leur pays de destination, des femmes ou jeunes filles expulsées par les
+autorités d’un autre pays ou qui n’auraient pas été autorisées à y séjourner.
 VIII. Se référant à l’article 2 de l’Arrangement de 1904, la Conférence émet le vœu
 que les gouvernements interviennent auprès des administrations et des compagnies
 de transport pour assurer l’affichage gratuit, dans les stations de chemins de fer et
@@ -369,7 +370,7 @@ En foi de quoi, les délégués ont signé le présent Acte.
 Fait à Genève, le cinq juillet mil neuf cent vingt et un, en deux exemplaires originaux.
 (Suivent les signatures)
 
-Champ d'application le 31 janvier 200722
+Champ d'application le 31 mars 201022
 Etats parties
 
 Ratification
@@ -521,8 +522,8 @@ Entrée en vigueur
 1926
 1926
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 9
 
@@ -576,13 +577,13 @@ Roumanie
 Royaume-Uni
 Gibraltar
 Iles Falkland
-Iles Sous-le-Vent
 Russie
 Serbie
 Sierra Leone
 Singapour
 Slovaquie
 Soudan
+Suède
 
 7 avril
 1958 S
@@ -646,8 +647,6 @@ Soudan
 18 septembre 1922 A
 8 mai
 1924 A
-7 mars
-1924 A
 18 décembre 1947 A
 2 mai
 1929 A
@@ -659,6 +658,8 @@ Soudan
 1993 S
 1er juin
 1932 A
+9 juin
+1925
 
 5 mars
 1957
@@ -684,7 +685,7 @@ Soudan
 17 février
 1959
 31 décembre 1929
-17 septembre 1991
+17 novembre 1991
 18 février
 1963
 25 février
@@ -723,8 +724,6 @@ Soudan
 18 septembre 1922
 8 mai
 1924
-7 mars
-1924
 18 décembre 1947
 2 mai
 1929
@@ -736,6 +735,8 @@ Soudan
 1993
 1er juin
 1932
+9 juin
+1925
 
 10
 
@@ -753,7 +754,6 @@ succession (S)
 
 Entrée en vigueur
 
-Suède
 Suisse
 Syrie
 Thaïlande*
@@ -763,8 +763,6 @@ Uruguay
 Zambie
 Zimbabwe
 
-9 juin
-1925
 20 janvier
 1926
 2 juin
@@ -781,7 +779,6 @@ Zimbabwe
 1973 S
 1er décembre 1998 S
 
-9 juin
 1er février
 2 juin
 13 juillet
@@ -796,7 +793,6 @@ a
 
 b
 
-1925
 1926
 1930
 1922
@@ -826,7 +822,8 @@ de celui qui est spécifié à l’article 5 de la Convention.
 Italie
 Sous réserve que la limite d’âge des femmes et des enfants indigènes, indiquée à
 l’article 5, soit réduite de 21 ans révolus à 16 ans révolus.
-
+Myanmar
+Même réserve que l’Inde.
 23
 
 RS 0.311.32 in fine.
@@ -837,8 +834,6 @@ RS 0.311.32 in fine.
 
 Répression de certains délits
 
-Myanmar
-Même réserve que l’Inde.
 Thaïlande
 La Thaïlande fait des réserves sur la limite d’âge prescrite au paragraphe B du protocole final de la Convention de 191024 et de l’article 5 de la présente Convention, en
 tant qu’ils s’appliquent aux ressortissants du Siam (Thaïlande).

@@ -4,14 +4,13 @@ sr: "0.311.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/187_207_202"
 title: "Convenzione internazionale del 30 settembre 1921 per la repressione dalla tratta delle donne e dei fanciulli (con Atto finale)"
 lang: "it"
-version: "2007-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20070131/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20070131-it-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20100331/it/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20100331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.311.33
+Traduzione1
 
 Convenzione internazionale
 per la repressione
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 19 giugno 19252
 Istrumento di ratificazione depositato dalla Svizzera il 20 gennaio 1926
 Entrata in vigore per la Svizzera il l° febbraio 1926
 
-(Stato 31 gennaio 2007)
+(Stato 31 marzo 2010)
 
 L’Africa del Sud, l’Albania, l’Australia, l’Austria, il Belgio, il Brasile, l’Impero
 britannico, il Canada, il Cile, la Colombia, Costarica, l’Estonia, la Grecia, l’Italia, il
@@ -37,7 +36,8 @@ i quali, dopo essersi scambiati i loro pieni poteri riconosciuti in buona e debi
 forma, hanno convenuto le disposizioni seguenti:
 Art. 1
 La Alte Parti contraenti convengono, per quanto esse non siano ancora Parti
-dell’Accordo del 18 maggio 19045 e della Convenzione del 4 maggio 19106 di trasmettere, il più presto possibile e nella forma prevista dall’Accordo e dalla Convenzione menzionati sopra, le loro ratificazioni di detti Atti o le loro adesioni agli stessi.
+dell’Accordo del 18 maggio 19045 e della Convenzione del 4 maggio 19106 di tra-
+
 CS 12 36; FF 1924 III 1036 ediz. ted. 1059 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -62,6 +62,7 @@ RS 0.311.32
 
 Repressione di taluni reati
 
+smettere, il più presto possibile e nella forma prevista dall’Accordo e dalla Convenzione menzionati sopra, le loro ratificazioni di detti Atti o le loro adesioni agli stessi.
 Art. 2
 Le Alte Parti contraenti convengono di prendere tutte le misure che sono necessarie
 per scoprire e punire gli individui che si danno alla tratta dei fanciulli dell’uno e
@@ -89,9 +90,6 @@ Le Alte Parti contraenti convengono, per quanto riguarda i loro uffici di immigr
 combattere la tratta delle donne e dei fanciulli. Esse convengono, in particolare, di
 emanare i regolamenti necessari per la protezione delle donne e dei fanciulli che
 viaggiano su navi che trasportano emigranti, non solo alla partenza ed all’arrivo, ma
-anche nel corso della navigazione e a prendere delle disposizioni per far affiggere,
-nelle stazioni e nei porti, avvisi che mettano in guardia le donne e i fanciulli contro i
-
 7
 8
 9
@@ -107,10 +105,12 @@ RS 0.311.32, in fine
 Vedi la LF del 6 ott. 1989 sul collocamento (RS 823.11) e l’O del 16 gen. 1991 sul
 collocamento (RS 823.111).
 
-Repressione della tratta delle donne e dei fanciulli – Conv. del 1921
+Repressione della tratta delle donne e dei fanciulli. Conv. del 1921
 
 0.311.33
 
+anche nel corso della navigazione e a prendere delle disposizioni per far affiggere,
+nelle stazioni e nei porti, avvisi che mettano in guardia le donne e i fanciulli contro i
 pericoli della tratta ed indichino i luoghi ove essi possono trovare alloggio, aiuto ed
 assistenza.
 Art. 8
@@ -133,20 +133,15 @@ deposito della sua ratificazione o del suo atto di adesione.
 Art. 12
 La presente Convenzione potrà essere denunciata da ogni Membro della Società o da
 ogni Stato con un termine di disdetta di dodici mesi. La denuncia dev’essere fatta
-con comunicazione scritta al Segretario generale della Società15. Questi comunicherà
-copia della denuncia a tutte le altre Parti contraenti indicando la data di ricevimento.
+
 12
 
 13
 14
 
-15
-
 Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz. ted.
 1181 1187 e segg. ediz. franc.).
 [RU 36 631]
-Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz. ted.
-1181 1187 e segg. ediz. franc.).
 Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz. ted.
 1181 1187 e segg. ediz. franc.).
 
@@ -156,6 +151,8 @@ Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui
 
 Repressione di taluni reati
 
+con comunicazione scritta al Segretario generale della Società15. Questi comunicherà
+copia della denuncia a tutte le altre Parti contraenti indicando la data di ricevimento.
 La denuncia non avrà effetto che un anno dopo la data della notificazione al Segretario generale e sarà valida solo per lo Stato che l’avrà notificata.
 Art. 13
 Il Segretario generale della Società16 terrà un elenco di tutte le Parti che avranno
@@ -173,6 +170,8 @@ Fatto a Ginevra, il trenta settembre millenovecentoventuno in un sol esemplare, 
 resta depositato negli archivi della Società delle Nazioni17.
 (Seguono le firme)
 
+15
+
 16
 
 17
@@ -183,8 +182,10 @@ Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui
 1181 1187 e segg. ediz. franc.).
 Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz. ted.
 1181 1187 e segg. ediz. franc.).
+Dopo lo scioglimento della Società delle Nazioni, incaricato delle funzioni qui menzionate è il Segretariato generale delle Nazioni Unite (FF 1946 II 1222 1227 e segg. ediz. ted.
+1181 1187 e segg. ediz. franc.).
 
-Repressione della tratta delle donne e dei fanciulli – Conv. del 1921
+Repressione della tratta delle donne e dei fanciulli. Conv. del 1921
 
 0.311.33
 
@@ -249,7 +250,7 @@ RS 0.311.31
 RS 0.311.32
 RS 0.311.32, in fine
 
-Repressione della tratta delle donne e dei fanciulli – Conv. del 1921
+Repressione della tratta delle donne e dei fanciulli. Conv. del 1921
 
 0.311.33
 
@@ -347,7 +348,7 @@ XV. La Conferenza prega il Segretariato generale delle Società delle Nazioni di
 ringraziare, in suo nome, le diverse associazioni di cui le sono stati trasmessi i voti e
 8
 
-Repressione della tratta delle donne e dei fanciulli – Conv. del 1921
+Repressione della tratta delle donne e dei fanciulli. Conv. del 1921
 
 0.311.33
 
@@ -375,7 +376,7 @@ Vedi la nota all’art. 9 cpv. 1 della Conv.
 
 Repressione di taluni reati
 
-Campo d'applicazione il 31 gennaio 200724
+Campo di applicazione il 31 marzo 201024
 Stati partecipanti
 
 Ratifica
@@ -419,9 +420,6 @@ Iran
 Iraq*
 Irlanda
 Italia*
-Libano
-Libia
-Lussemburgo
 
 10 aprile
 13 ottobre
@@ -459,15 +457,6 @@ Lussemburgo
 15 maggio
 18 maggio
 30 giugno
-2 giugno
-17 febbraio
-31 dicembre
-
-24
-
-10
-
-Entrata in vigore
 
 1935 A
 1924
@@ -505,9 +494,6 @@ Entrata in vigore
 1925 A
 1934 A
 1924
-1930 A
-1959 A
-1929 A
 
 10 aprile
 13 ottobre
@@ -545,12 +531,6 @@ Entrata in vigore
 15 maggio
 18 maggio
 30 giugno
-2 giugno
-17 febbraio
-31 dicembre
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 1935
 1924
@@ -588,13 +568,34 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1925
 1934
 1924
+
+Libano
+Libia
+
+2 giugno
+17 febbraio
+
+1930 A
+1959 A
+
+2 giugno
+17 febbraio
+
 1930
 1959
-1929
+
+24
+
+10
+
+Entrata in vigore
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.311.33
 
-Repressione della tratta delle donne e dei fanciulli – Conv. del 1921
+Repressione della tratta delle donne e dei fanciulli. Conv. del 1921
 
 Stati partecipanti
 
@@ -603,6 +604,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lussemburgo
 Macedonia
 Madagascar
 Malawi
@@ -624,7 +626,6 @@ Portogallo
 Regno Unito
 Gibilterra
 Isole Falkland
-Isole Sotto Vento
 Romania
 Russia
 Serbia
@@ -642,9 +643,8 @@ Trinidad e Tobago
 Turchia
 Ungheria
 Uruguay
-Zambia
-Zimbabwe
 
+31 dicembre
 18 gennaio
 18 febbraio
 25 febbraio
@@ -666,7 +666,6 @@ Zimbabwe
 28 giugno
 18 settembre
 8 maggio
-7 marzo
 5 settembre
 18 dicembre
 2 maggio
@@ -684,13 +683,10 @@ Zimbabwe
 15 aprile
 25 aprile
 21 ottobre
-26 marzo
-1° dicembre
-
-*
 
 Entrata in vigore
 
+1929 A
 1994 S
 1963 A
 1966 A
@@ -712,7 +708,6 @@ Entrata in vigore
 1922
 1922 A
 1924 A
-1924 A
 1923
 1947 A
 1929 A
@@ -730,10 +725,9 @@ Entrata in vigore
 1937 A
 1925
 1924 A
-1973 S
-1998 S
 
-17 settembre
+31 dicembre
+17 novembre
 18 febbraio
 25 febbraio
 21 settembre
@@ -754,7 +748,6 @@ Entrata in vigore
 28 giugno
 18 settembre
 8 maggio
-7 marzo
 5 settembre
 18 dicembre
 2 maggio
@@ -772,9 +765,8 @@ Entrata in vigore
 15 aprile
 25 aprile
 21 ottobre
-24 ottobre
-18 aprile
 
+1929
 1991
 1963
 1966
@@ -796,7 +788,6 @@ Entrata in vigore
 1922
 1922
 1924
-1924
 1923
 1947
 1929
@@ -814,22 +805,14 @@ Entrata in vigore
 1937
 1925
 1924
-1964
-1980
-
-Riserve e dichiarazioni, vedi qui appresso.
 
 11
 
 0.311.33
 
-Stati partecipanti
-
-a
-
-b
-
 Repressione di taluni reati
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
@@ -838,16 +821,34 @@ successione (S)
 
 Entrata in vigore
 
+Zambia
+Zimbabwe
+
+26 marzo
+1973 S
+1° dicembre 1998 S
+
+24 ottobre
+18 aprile
+
+*
+a
+
+b
+
+1964
+1980
+
+Riserve e dichiarazioni, vedi qui appresso.
 Dal 18 set. 1922 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d'estensione territoriale del Regno Unito. Dal 1°lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 19 dic. 1984, la Conv. è applicabile anche alla RAS
-Hong Kong dal 1°lug. 1997.
-Dall’11 ago. 1999 al 19 dic. 1999, la Convenzione era applicabile a Macao in base a una
-dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
-della dichiarazione cinese del 30 dic. 1985, la Convenzione è applicabile anche alla RAS
-Macao dal 20 dic. 1999.
+Hong Kong dal 1° lug. 1997.
+Dall’11 ago. 1999 al 19 dic. 1999, la Conve. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione cinese del 30 dic. 1985, la Conv. è applicabile anche alla RAS Macao dal
+20 dic. 1999.
 
 Riserve e dichiarazioni
 India
