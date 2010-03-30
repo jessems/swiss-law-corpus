@@ -3,162 +3,124 @@ jurisdiction: "AG"
 number: "781.313"
 title: "Verordnung über Massnahmen bei ausserordentlich hohen Luftbelastungen durch Feinstaub"
 lang: "de"
-version: "2007-01-15"
-source: "https://www.lexfind.ch/tolv/4531/de"
+version: "2010-03-31"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.313/versions/1377/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1272"
-format: "pdf"
+format: "lexwork"
 ---
 
 781.313
 
-Verordnung
-über Massnahmen bei ausserordentlich hohen
-Luftbelastungen durch Feinstaub
+Verordnung<br>über Massnahmen bei ausserordentlich hohen Luftbelastungen durch Feinstaub
+
 (Feinstaubverordnung)
-Vom 20. Dezember 2006
+
+Vom 20.12.2006 (Stand 31.03.2010)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 10 Abs. 2 des Dekrets über die Umsetzung des Umweltschutzrechts (Umweltschutzdekret, USD) vom 27. Oktober 1998 1),
+
+gestützt auf § 24 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer (EG Umweltrecht, EG UWR) vom 4. September 2007[^1], \*
+
 beschliesst:
-§ 1
-1
-Diese Verordnung hält Massnahmen bei ausserordentlich hohen Luftbe- Zweck und
-Zuständigkeit
-lastungen durch Feinstaub fest.
-2
-Das zuständige Departement ist das Departement Bau, Verkehr und
-Umwelt (nachfolgend Departement).
-§ 2
-Für die Beurteilung der Belastungssituation betreibt das Departement an Grundlagen
-geeigneten Standorten im Mittelland und nördlich des Juras Anlagen zur
-permanenten Messung der Feinstaub-Konzentration. Es berücksichtigt für
-die Beurteilung der grossräumigen Belastungssituation zusätzlich die
-Messresultate in den Nachbarkantonen Basel-Landschaft, Bern, Luzern,
-Solothurn, Zürich und Zug.
-§ 3
-1
-Bei Situationen von grossräumigen, ausserordentlich hohen Luftbelas- Koordination
-tungen durch Feinstaub infolge austauscharmer Wetterlagen stellt das
-Departement die Koordination der Massnahmen mit den Nachbarkantonen
-und den kantonalen Stellen sicher.
 
-1) SAR 781.110
+###### § 1 Zweck und Zuständigkeit
 
-1
+<sup>1</sup> Diese Verordnung hält Massnahmen bei ausserordentlich hohen Luftbelastungen durch Feinstaub fest.
 
-781.313
+<sup>2</sup> Das zuständige Departement ist das Departement Bau, Verkehr und Umwelt (nachfolgend Departement).
 
-Feinstaubverordnung
+###### § 2 Grundlagen
 
-Das Departement bezeichnet das von der ausserordentlich hohen Luftbelastung durch Feinstaub betroffene Gebiet.
-2
+<sup>1</sup> Für die Beurteilung der Belastungssituation betreibt das Departement an geeigneten Standorten im Mittelland und nördlich des Juras Anlagen zur permanenten Messung der Feinstaub-Konzentration. Es berücksichtigt für die Beurteilung der grossräumigen Belastungssituation zusätzlich die Messresultate in den Nachbarkantonen Basel-Landschaft, Bern, Luzern, Solothurn, Zürich und Zug.
 
-Informationsstufe
-und
-Interventionsstufen
+###### § 3 Koordination
 
-§ 4
-Wird einer der Schwellenwerte gemäss nachfolgender Tabelle grossräumig überschritten und stellt das Departement fest, dass für die folgenden
-drei Tage eine stabile Wetterlage (Inversionslage) prognostiziert wird, gilt
-die Informationsstufe, die Interventionsstufe 1 beziehungsweise die
-Interventionsstufe 2 als erreicht.
+<sup>1</sup> Bei Situationen von grossräumigen, ausserordentlich hohen Luftbelastungen durch Feinstaub infolge austauscharmer Wetterlagen stellt das Departement die Koordination der Massnahmen mit den Nachbarkantonen und den kantonalen Stellen sicher.
 
-Feinstaub
-(PM10)
-Tagesmittelwert 1
+<sup>2</sup> Das Departement bezeichnet das von der ausserordentlich hohen Luftbelastung durch Feinstaub betroffene Gebiet.
 
-Informationsstufe
+###### § 4 Informationsstufe und Interventionsstufen
 
-Interventionsstufe 1
+<sup>1</sup> Wird einer der Schwellenwerte gemäss nachfolgender Tabelle grossräumig überschritten und stellt das Departement fest, dass für die folgenden drei Tage eine stabile Wetterlage (Inversionslage) prognostiziert wird, gilt die Informationsstufe, die Interventionsstufe 1 beziehungsweise die Interventionsstufe 2 als erreicht.
 
-Interventionsstufe 2
+| Stufe | Feinstaub (PM10)[^2] Tagesmittelwert |
+|---|---|
+| Informationsstufe | Das Anderthalbfache des IGW |
+| Interventionsstufe 1 | Das Doppelte des IGW |
+| Interventionsstufe 2 | Das Dreifache des IGW |
 
-Das Anderthalbfache des
-IGW
+###### § 5 Massnahmen der Informationsstufe
 
-Das Doppelte
-des IGW
+<sup>1</sup> Ist die Informationsstufe erreicht, informiert das Departement die Bevölkerung über die aktuelle Situation.
 
-Das Dreifache
-des IGW
+<sup>2</sup> Es veröffentlicht Verhaltensempfehlungen.
 
-)
+<sup>3</sup> Es ruft die Bevölkerung und die Gemeinden auf, die Schadstoffemissionen freiwillig zu vermindern beziehungsweise entsprechende Vorkehrungen zu veranlassen.
 
-Massnahmen der
-Informationsstufe
+###### § 6 Massnahmen der Interventionsstufen
 
-Massnahmen der
-Interventionsstufen
+<sup>1</sup> Ist die Interventionsstufe 1 erreicht, ist es im belasteten Gebiet verboten,
 
-§ 5
-1
-Ist die Informationsstufe erreicht, informiert das Departement die
-Bevölkerung über die aktuelle Situation.
-2
-Es veröffentlicht Verhaltensempfehlungen.
-3
-Es ruft die Bevölkerung und die Gemeinden auf, die Schadstoffemissionen freiwillig zu vermindern beziehungsweise entsprechende Vorkehrungen zu veranlassen.
-§ 6
-Ist die Interventionsstufe 1 erreicht, ist es im belasteten Gebiet verboten,
-a) Feststoff-Feuerungen, wie Cheminées und ähnliche Anlagen, zu
-betreiben, die für die Raumheizung nicht zwingend nötig sind
-(Zweitfeuerungen); ausgenommen sind Anlagen mit Filtern zur Feinstaubabscheidung und solche, die mit dem Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind,
-b) Feuer jeder Art im Freien zu entfachen.
-2
-Ist die Interventionsstufe 2 erreicht, kann das Departement weitere Einschränkungen erlassen, wie namentlich das Verbot des Einsatzes von
-dieselbetriebenen Geräten, Maschinen und Fahrzeugen mit hohen
-Partikelemissionen.
-1
+- a) Feststoff-Feuerungen, wie Cheminées und ähnliche Anlagen, zu betreiben, die für die Raumheizung nicht zwingend nötig sind (Zweitfeuerungen); ausgenommen sind Anlagen mit Filtern zur Feinstaubabscheidung und solche, die mit dem Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind,
+- b) Feuer jeder Art im Freien zu entfachen.
 
-1) Immissionsgrenzwert (IGW) gemäss Anhang 7 der Luftreinhalte-Verordnung
+<sup>2</sup> Ist die Interventionsstufe 2 erreicht, kann das Departement weitere Einschränkungen erlassen, wie namentlich das Verbot des Einsatzes von dieselbetriebenen Geräten, Maschinen und Fahrzeugen mit hohen Partikelemissionen.
 
-vom 16. Dezember 1985 (LRV; SR 814.318.142.1) = 50 µg/m3
+<sup>3</sup> Das Departement bezeichnet das belastete Gebiet und informiert die betroffenen Gemeinden direkt und die Bevölkerung über die Medien über die geltenden Massnahmen.
 
-2
+###### § 7 Verkehrsmassnahmen der Interventionsstufen
 
-Feinstaubverordnung
+<sup>1</sup> Ist eine der Interventionsstufen erreicht, kann das Departement Massnahmen nach Art. 3 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember 1958[^3] anordnen, insbesondere generelle Geschwindigkeitsbeschränkungen oder Überholverbote für den Schwerverkehr auf verkehrlich stark belasteten Abschnitten.
 
-781.313
+###### § 8 Kontrolle
 
-3
-Das Departement bezeichnet das belastete Gebiet und informiert die
-betroffenen Gemeinden direkt und die Bevölkerung über die Medien über
-die geltenden Massnahmen.
+<sup>1</sup> Die Gemeinden überprüfen die Einhaltung der Massnahmen nach § 6 mit Stichproben.
 
-§ 7
-Ist eine der Interventionsstufen erreicht, kann das Departement Mass- Verkehrsmassder
-nahmen nach Art. 3 des Strassenverkehrsgesetzes (SVG) vom nahmen
-Interventions19. Dezember
-1958 1)
-anordnen,
-insbesondere
-generelle stufen
-Geschwindigkeitsbeschränkungen oder Überholverbote für den Schwerverkehr auf verkehrlich stark belasteten Abschnitten.
-§ 8
-Die Gemeinden überprüfen die Einhaltung der Massnahmen nach § 6 Kontrolle
-mit Stichproben.
-2
-Sie ahnden Verstösse gegen § 6 nach den Strafbestimmungen des Baugesetzes 2).
-1
+<sup>2</sup> Sie ahnden Verstösse gegen § 6 nach den Strafbestimmungen des Baugesetzes[^4].
 
-§ 9
-1
-Wird der Schwellenwert gemäss der Tabelle in § 4 wieder grossräumig Aufhebung der
-eingehalten und stellt das Departement fest, dass eine entsprechende Massnahmen
-Veränderung der Wetterlage prognostiziert wird, hebt es die angeordneten
-Massnahmen auf.
-2
-Das Departement informiert die Gemeinden und die Bevölkerung über
-die Aufhebung der Massnahmen.
-§ 10
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt Inkrafttreten;
-Geltungsdauer
-am 15. Januar 2007 in Kraft.
-2
-Sie gilt bis zum 31. März 2010.
+###### § 9 Aufhebung der Massnahmen
 
-1) SR 741.01
-2) SAR 713.100
+<sup>1</sup> Wird der Schwellenwert gemäss der Tabelle in § 4 wieder grossräumig eingehalten und stellt das Departement fest, dass eine entsprechende Veränderung der Wetterlage prognostiziert wird, hebt es die angeordneten Massnahmen auf.
 
-3
+<sup>2</sup> Das Departement informiert die Gemeinden und die Bevölkerung über die Aufhebung der Massnahmen.
+
+###### § 10 Inkrafttreten; Geltungsdauer
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 15. Januar 2007 in Kraft.
+
+<sup>2</sup> Sie gilt bis zum 31. März 2020. \*
+
+Aarau, 20. Dezember 2006
+
+Regierungsrat Aargau
+
+Landammann
+
+Wernli
+
+Staatsschreiber
+
+Dr. Grünenfelder
+
+2007 S. 9
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 20.12.2006 | 15.01.2007 | Erlass | Erstfassung | 2007 S. 9 |
+| 10.03.2010 | 31.03.2010 | Ingress | geändert | 2010 S. 77 |
+| 10.03.2010 | 31.03.2010 | § 10 Abs. 2 | geändert | 2010 S. 77 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.12.2006 | 15.01.2007 | Erstfassung | 2007 S. 9 |
+| Ingress | 10.03.2010 | 31.03.2010 | geändert | 2010 S. 77 |
+| § 10 Abs. 2 | 10.03.2010 | 31.03.2010 | geändert | 2010 S. 77 |
+
+[^1]: SAR 781.200
+[^2]: Immissionsgrenzwert (IGW) gemäss Anhang 7 der Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV; SR 814.318.142.1) = 50 µg/m³
+[^3]: SR 741.01
+[^4]: SAR 713.100
