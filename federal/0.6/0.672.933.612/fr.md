@@ -4,8 +4,8 @@ sr: "0.672.933.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/687"
 title: "Accord du 19 août 2009 entre la Confédération suisse et les États-Unis d'Amérique concernant la demande de renseignements de l'Internal Revenue Service des États-Unis d'Amérique relative à la société de droit suisse UBS SA (avec annexe et décl.)"
 lang: "fr"
-version: "2009-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20090819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20090819-fr-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20100331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20100331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,40 +20,45 @@ des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA
 Conclu le 19 août 2009
 Entré en vigueur le 19 août 2009
 
-(Etat le 19 août 2009)
+(Etat le 31 mars 2010)
 
 La Confédération suisse
 et
 les Etats-Unis d’Amérique,
 ci-après dénommés «Parties»,
 désireux de réaffirmer et de renforcer les liens traditionnels d’amitié unissant leurs
-peuples et de poursuivre et d’enrichir la relation de coopération entre les deux pays;
+peuples et de poursuivre et d’enrichir la relation de coopération entre les deux pays,
 respectueux de leur souveraineté et de leurs traditions démocratiques respectives,
-ainsi que de l’Etat de droit;
+ainsi que de l’Etat de droit,
 soucieux de résoudre leurs différends à l’amiable dans le respect de leurs législations
-respectives;
+respectives,
 se fondant sur l’art. 26 de la Convention du 2 octobre 1996 entre la Confédération
 suisse et les Etats-Unis d’Amérique en vue d’éviter les doubles impositions en
 matière d’impôts sur le revenu2 (ci-après «Convention»), sur le protocole d’accord
 faisant partie intégrante de la Convention (ci-après «protocole»), et sur l’accord
 mutuel du 23 janvier 2003 portant sur l’application de l’art. 26 de la Convention, qui
 constituent un mécanisme élaboré en commun en vue d’échanger les renseignements
-nécessaires à la prévention des «fraudes et délits semblables»;
+nécessaires à la prévention des «fraudes et délits semblables»,
 vu que le 21 juillet 2008, l’Internal Revenue Service (IRS), agissant en vertu des
 compétences que lui confère l’art. 26 U.S.C. §7602(a), a déposé une plainte («John
 Doe Summons»; JDS) à l’encontre d’UBS SA, en vue d’obtenir des renseignements
-sur les comptes de certains de ses clients;
+sur les comptes de certains de ses clients,
 vu qu’à la date de la signature du présent Accord ou à une date proche, l’IRS et
-UBS SA ont conclu un accord séparé; et
-désireux de trouver un arrangement permettant d’éviter tout nouveau différend
-relatif à une demande de renseignements;
-sont convenus des dispositions suivantes en vertu des art. 25 et 26 de la Convention:
+UBS SA ont conclu un accord séparé, et
+désireux d’éviter tout nouveau différend relatif à une demande de renseignements,3
+sont convenus des dispositions suivantes en référence à l’art. 26 de la Convention:4
 
 RO 2009 5669
 1
 Traduction du texte original anglais.
 2
 RS 0.672.933.61
+3
+Nouvelle teneur selon l'art. 1 ch. 1 du prot. du 31 mars 2010, appliqué à titre provisoire à
+partir du 31 mars 2010 (RO 2010 1459).
+4
+Nouvelle teneur selon l'art. 1 ch. 2 du prot. du 31 mars 2010, appliqué à titre provisoire à
+partir du 31 mars 2010 (RO 2010 1459).
 
 1
 
@@ -64,15 +69,12 @@ Double imposition
 
 Demande d’entraide administrative
 
-1. Conformément à la Convention, la Confédération suisse traite la demande
-d’entraide administrative des Etats-Unis concernant les clients américains d’UBS SA
-(ci-après «demande d’entraide administrative») selon les critères établis dans
-l’annexe au présent Accord. Se fondant sur lesdits critères, les Parties estiment que la
-demande d’entraide administrative porte sur environ 4450 comptes ouverts ou clos.3
+1. La Confédération suisse traite la demande d’entraide administrative des EtatsUnis concernant les clients américains d’UBS SA (ci-après «demande d’entraide
+administrative») selon les critères établis dans l’annexe au présent Accord. Se fondant sur lesdits critères, les Parties estiment que la demande d’entraide administrative porte sur environ 4450 comptes ouverts ou clos.5 6
 2. La Confédération suisse met sur pied une unité opérationnelle spéciale permettant
 à l’Administration fédérale des contributions (AFC), dans le cadre de la demande
 d’entraide administrative, de rendre ses décisions finales au sens de l’art. 20j de
-l’ordonnance du 15 juin 1998 concernant la Convention de double imposition américano-suisse du 2 octobre 19964 selon une procédure accélérée. Les délais sont les
+l’ordonnance du 15 juin 1998 concernant la Convention de double imposition américano-suisse du 2 octobre 19967 selon une procédure accélérée. Les délais sont les
 suivants:
 –
 
@@ -86,8 +88,7 @@ réception de ladite demande.
 
 3. Dès réception de la demande d’entraide administrative, l’AFC en informe UBS
 SA. Elle soutient en toute priorité la procédure prévue au présent article en se fondant sur les critères établis en annexe. Elle s’engage à traiter toutes les questions qui
-pourraient survenir à cet égard selon le mécanisme défini à l’art. 5 du présent
-Accord.
+pourraient survenir à cet égard selon le mécanisme défini à l’art. 5 du présent Accord.
 4. En vue d’accélérer le traitement de la demande d’entraide administrative par
 l’AFC, l’IRS demandera à tous les clients d’UBS SA s’associant au programme de
 divulgation volontaire à compter de la date de signature du présent Accord de déclarer qu’ils autorisent UBS SA à lui fournir des renseignements sur leurs comptes.
@@ -95,17 +96,11 @@ divulgation volontaire à compter de la date de signature du présent Accord de 
 complémentaires de l’IRS relatives à l’affaire UBS SA, en vertu de l’art. 26 de la
 Convention, si, dans un arrêt futur, le Tribunal administratif fédéral étend les critères
 établis dans l’annexe.
-Art. 2
 
-Révision de la Convention
+5
 
-Les Parties s’engagent à signer dans les meilleurs délais, mais au plus tard le
-30 septembre 2009, le nouveau protocole paraphé le 18 juin 2009 modifiant, entre
-autres dispositions, l’art. 26 de la Convention. Elles veillent à faire ratifier le nou-
-
-3
-
-4
+6
+7
 
 2
 
@@ -113,17 +108,27 @@ UBS informera les titulaires des comptes concernés par la demande de renseignem
 (i) Ces comptes feront l’objet d’une décision finale de l’AFC conformément à la
 procédure définie dans la Convention, ou (ii) les documents bancaires correspondants
 seront transmis directement à l’IRS si les titulaires de ces comptes ont déclaré qu’ils y
-autorisaient UBS ou l’AFC, ou (iii) ces comptes ne seront plus soumis à la procédure définie dans la Convention si leurs titulaires ont habilité l’AFC à exiger des copies des déclarations FBAR à l’IRS pour les années concernées, comme décrit dans l’annexe aux
+autorisaient UBS ou l’AFC, ou (iii) ces comptes ne seront plus soumis à la procédure
+définie dans la Convention si leurs titulaires ont habilité l’AFC à exiger des copies des
+déclarations FBAR à l’IRS pour les années concernées, comme décrit dans l’annexe aux
 par. 2.A.b. et 2.B.b.
+Nouvelle teneur selon l'art. 1 ch. 3 du prot. du 31 mars 2010, appliqué à titre provisoire à
+partir du 31 mars 2010 (RO 2010 1459).
 RS 672.933.61
 
 Demande de renseignements de l’Internal Revenue Service
 des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
 Ac. avec les Etats-Unis
 
+Art. 2
+
 0.672.933.612
 
-veau protocole aussi rapidement que le leur permettent leurs procédures constitutionnelles respectives.
+Révision de la Convention
+
+Les Parties s’engagent à signer dans les meilleurs délais, mais au plus tard le
+30 septembre 2009, le nouveau protocole paraphé le 18 juin 2009 modifiant, entre
+autres dispositions, l’art. 26 de la Convention. Elles veillent à faire ratifier le nouveau protocole aussi rapidement que le leur permettent leurs procédures constitutionnelles respectives.
 Art. 3
 
 Retrait du John Doe Summons
@@ -139,7 +144,7 @@ comptes qui ne sont pas concernés par la demande d’entraide administrative.
 ultérieure pour les comptes concernés par la demande d’entraide administrative
 lorsqu’ils auront reçu tous les renseignements pertinents, quelle qu’en soit la source,
 fournis le 18 février 2009 ou à une date ultérieure, concernant 10 000 comptes non
-déclarés, ouverts ou clos, d’UBS SA.5 Les Etats-Unis renseigneront régulièrement
+déclarés, ouverts ou clos, d’UBS SA.8 Les Etats-Unis renseigneront régulièrement
 l’AFC sur le nombre de cas dans lesquels les renseignements ont été fournis.
 5. Sous réserve de l’observation des dispositions de l’art. 4 par UBS SA et sous
 réserve de l’art. 5, les Etats-Unis retireront le JDS sans conditions au plus tard
@@ -152,20 +157,12 @@ Obligations d’UBS
 1. Dans l’accord séparé conclu avec l’IRS, UBS SA s’est engagée à se conformer à
 la demande de l’AFC relative à la transmission d’informations dans le cadre de la
 demande d’entraide administrative, en respectant les délais suivants:
-
-5
-
 –
+
+8
 
 dans les 60 jours après qu’UBS SA aura été informée par l’AFC que cette
 dernière a reçu ladite demande, elle lui soumettra les 500 premiers cas;
-
-–
-
-dans les 180 jours après qu’UBS SA aura été informée par l’AFC que cette
-dernière a reçu ladite demande, elle lui soumettra les cas restants mentionnés
-respectivement aux par. 2.A.b et 2.B.b de l’annexe; et
-
 Dans ce paragraphe, l’expression «quelle qu’en soit la source» recouvre les informations
 fournies (i) dans le cadre de la demande de renseignements, (ii) dans le cadre du
 programme de divulgation volontaire de l’IRS, (iii) à la suite des autorisations fournies
@@ -179,9 +176,16 @@ après la signature du présent Accord et pour lesquelles elle a pu déterminer 
 3
 
 0.672.933.612
-–
 
 Double imposition
+
+–
+
+dans les 180 jours après qu’UBS SA aura été informée par l’AFC que cette
+dernière a reçu ladite demande, elle lui soumettra les cas restants mentionnés
+respectivement aux par. 2.A.b et 2.B.b de l’annexe; et
+
+–
 
 dans les 270 jours après qu’UBS SA aura été informée par l’AFC que cette
 dernière a reçu ladite demande, elle lui soumettra tous les cas restants.
@@ -197,11 +201,10 @@ Vérification de l’avancement de la procédure, consultations et
 autre mesures
 
 1. L’AFC, l’OFJ et l’IRS se réunissent une fois par trimestre avec UBS SA dans le
-but de vérifier l’avancement de la procédure instituée dans le cadre du présent
-Accord, en évaluant l’efficacité du programme de divulgation volontaire mis en
-place pour les clients américains d’UBS et en décidant d’autres mesures que les
-Parties peuvent raisonnablement adopter en vue de soutenir les intérêts légitimes de
-l’IRS dans l’application du droit fiscal des Etats-Unis.
+but de vérifier l’avancement de la procédure instituée dans le cadre du présent Accord, en évaluant l’efficacité du programme de divulgation volontaire mis en place
+pour les clients américains d’UBS et en décidant d’autres mesures que les Parties
+peuvent raisonnablement adopter en vue de soutenir les intérêts légitimes de l’IRS
+dans l’application du droit fiscal des Etats-Unis.
 2. Les Parties peuvent en tout temps demander de nouvelles consultations relatives
 à la mise en œuvre, à l’interprétation, à l’application et à la modification du présent
 Accord. Ces consultations (effectuées soit par oral, soit par écrit) ont lieu dans les
@@ -221,13 +224,6 @@ situation juridique qui prévalait pour chaque Partie juste avant qu’elles ne 
 adoptées.
 5. Les mesures adoptées en vertu du présent article n’imposent pas d’obligations
 d’ordre financier, ni de nouvelles obligations d’ordre extra-financier à UBS SA.
-Art. 6
-
-Confidentialité
-
-Les premières déclarations publiques auront lieu simultanément le 19 août 2009 à
-15h30. Afin d’éviter d’entraver l’administration fiscale tant aux Etats-Unis qu’en
-Suisse, les Parties conviennent de ne révéler les clauses de l’annexe au présent
 
 4
 
@@ -235,9 +231,16 @@ Demande de renseignements de l’Internal Revenue Service
 des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
 Ac. avec les Etats-Unis
 
+Art. 6
+
 0.672.933.612
 
-Accord et de ne publier cette dernière que 90 jours après la date de signature.6 Rien
+Confidentialité
+
+Les premières déclarations publiques auront lieu simultanément le 19 août 2009 à
+15h30. Afin d’éviter d’entraver l’administration fiscale tant aux Etats-Unis qu’en
+Suisse, les Parties conviennent de ne révéler les clauses de l’annexe au présent
+Accord et de ne publier cette dernière que 90 jours après la date de signature.9 Rien
 n’empêche cependant l’AFC d’expliquer aux titulaires des comptes concernés les
 critères spécifiques sur lesquels se fonderont ses décisions finales. Lesdits titulaires
 de comptes encourront une peine en vertu du droit pénal suisse s’ils révèlent ces
@@ -248,22 +251,48 @@ Droits des tiers
 
 Le présent Accord ne confère aucun droit ni avantage à des tiers autres que ceux qui
 y sont conférés à UBS SA.
+Art. 7a10
+
+Conflit de normes
+
+En cas de conflit de normes et aux fins de traitement de la demande d’entraide
+administrative, l’Accord et son annexe priment la Convention, son protocole et
+l’accord mutuel du 23 janvier 2003.
 Art. 8
 
 Entrée en vigueur
 
 Le présent Accord entre en vigueur dès sa signature.
-Art. 9
+Art. 911
 
 Modifications
 
-Le présent Accord peut être modifié par accord écrit entre les Parties. Les modifications entrent en vigueur dès leur signature conformément à l’art. 8.
+Le présent Accord peut être modifié par accord écrit entre les Parties. Si le droit
+suisse prévoit une procédure d’approbation supplémentaire, les Parties peuvent
+décider d’appliquer le texte modifié à titre provisoire jusqu’à son approbation.
 Art. 10
 
 Validité et dénonciation
 
 Le présent Accord reste en vigueur jusqu’à ce que les Parties aient confirmé par écrit
 qu’elles se sont acquittées des obligations qui en découlent.
+
+9
+10
+11
+
+L’annexe sera portée à la connaissance d’UBS SA, qui devra respecter les mêmes exigences quant à la confidentialité.
+Introduit par l'art. 1 ch. 4 du prot. du 31 mars 2010, appliqué à titre provisoire à partir du
+31 mars 2010 (RO 2010 1459).
+Nouvelle teneur selon l'art. 1 ch. 5 du prot. du 31 mars 2010, appliqué à titre provisoire à
+partir du 31 mars 2010 (RO 2010 1459).
+
+5
+
+0.672.933.612
+
+Double imposition
+
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé le présent Accord.
 Fait en deux exemplaires à Washington DC le 19 août 2009 en langue anglaise.
@@ -285,15 +314,13 @@ Large & Mid-Size Business
 
 6
 
-L’annexe sera portée à la connaissance d’UBS SA, qui devra respecter les mêmes exigences quant à la confidentialité.
-
-5
+Demande de renseignements de l’Internal Revenue Service
+des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
+Ac. avec les Etats-Unis
 
 0.672.933.612
 
-Double imposition
-
-Annexe
+Annexe12
 
 Critères permettant d’accorder l’entraide administrative dans
 le cadre de la demande de renseignements de l’IRS
@@ -303,12 +330,11 @@ Une demande d’entraide administrative implique en principe l’identification
 claire et précise des personnes concernées. Cependant, vu (i) le comportement fautif mis en évidence chez certains contribuables américains, titulaires
 de comptes non déclarés au moyen du formulaire W-9 (non-W-9) auprès
 d’UBS SA Suisse (UBS) à leur nom ou au nom d’une société offshore sans
-activités opérationnelles dont ils étaient ayants droit économiques, (ii) la
+activités opérationnelles dont ils étaient ayants droit économiques, et (ii) la
 spécificité du groupe de personnes concerné, décrit au ch. 4 de l’exposé des
 faits du Deferred Prosecution Agreement (DPA) conclu entre les Etats-Unis
-d’Amérique et UBS le 18 février 2009, et (iii) les exigences formulées dans
-l’arrêt du Tribunal administratif fédéral du 5 mars 2009, il n’est pas nécessaire de mentionner les noms des clients américains d’UBS dans la demande
-d’entraide administrative.
+d’Amérique et UBS le 18 février 2009, il n’est pas nécessaire de mentionner
+les noms des clients américains d’UBS dans la demande d’entraide administrative.
 Ainsi, en conformité avec le ch. 4 de l’exposé des faits du DPA, la condition
 générale relative à l’identification des personnes sur lesquelles porte
 l’entraide administrative est considérée comme remplie pour les personnes
@@ -324,55 +350,57 @@ ont commis des «fraudes ou délits semblables».
 
 2.
 
-6
+12
 
 Les critères convenus pour établir les «fraudes et délits semblables» dans le
-cadre de la présente demande d’entraide administrative sont les suivants:
+cadre de la présente demande d’entraide administrative en référence à la
+Convention sont les suivants:
 A. concernant les comptes-titres non déclarés (non-W-9) et les comptes de
 dépôt au sens du ch. 1.A de la présente annexe, l’existence d’états de
 fait pour lesquels il y a de sérieuses raisons de penser que des contribuables domiciliés aux Etats-Unis s’adonnaient aux activités suivantes:
 
-Demande de renseignements de l’Internal Revenue Service
-des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
-Ac. avec les Etats-Unis
+Mise à jour selon l'art. 1 ch. 6 à 8 du prot. du 31 mars 2010, appliqué à titre provisoire à
+partir du 31 mars 2010 (RO 2010 1459).
+
+7
 
 0.672.933.612
+
+Double imposition
 
 a.
 
 B.
 
-7
+13
+
+14
 
 8
 
-des activités présumées relever d’une attitude frauduleuse au sens
-du ch. 10, 2e par., 1re phrase du protocole, y compris des activités
-ayant entraîné la dissimulation d’avoirs ou la non-déclaration de
-certains revenus au moyen d’une construction mensongère7 ou de
-la communication de documents faux ou inexacts; lorsque de tels
-faits ont été établis, les personnes ayant détenu des comptes dont
-les avoirs se montaient à moins d’un million de francs (à
-l’exception des avoirs inférieurs à 250 000 francs) durant la période considérée sont également intégrées au groupe des ressortissants américains soumis à la demande d’entraide administrative;
-ou
+des activités présumées relever d’une attitude frauduleuse, y compris des activités ayant entraîné la dissimulation d’avoirs ou la
+non-déclaration de certains revenus au moyen d’une construction
+mensongère13 ou de la communication de documents faux ou
+inexacts; lorsque de tels faits ont été établis, les personnes ayant
+détenu des comptes dont les avoirs se montaient à moins d’un million de francs (à l’exception des avoirs inférieurs à 250 000 francs)
+durant la période considérée sont également intégrées au groupe
+des ressortissants américains soumis à la demande d’entraide administrative; ou
 b. des agissements représentant des comportements délictueux graves
 et durables à l’égard desquels la Confédération suisse peut obtenir
 des renseignements conformément à sa législation et à sa pratique
-administrative en vertu du ch. 10, 2e par., 3e phrase, du protocole.
-Selon l’interprétation des Parties, ces agissements incluent également les cas où (i) le contribuable domicilié aux Etats-Unis n’a pas
-fourni de formulaire W-98 pendant au moins trois ans (dont un an
-au moins couvert par la demande d’entraide administrative) et (ii)
-le compte détenu auprès d’UBS a généré des revenus de plus de
-100 000 francs en moyenne par an pour toute période de trois ans
-comprenant un an au moins couvert par la demande d’entraide
-administrative. L’analyse prend en compte le revenu brut (intérêts
-et dividendes) et les gains en capital (équivalant, dans le cadre de
-la demande d’entraide administrative, à 50 % du produit brut des
-ventes réalisées sur le compte durant la période considérée).
+administrative. Selon l’interprétation des Parties, ces agissements
+incluent également les cas où (i) le contribuable domicilié aux
+Etats-Unis n’a pas fourni de formulaire W-914 pendant au moins
+trois ans (dont un an au moins couvert par la demande d’entraide
+administrative) et (ii) le compte détenu auprès d’UBS a généré des
+revenus de plus de 100 000 francs en moyenne par an pour toute
+période de trois ans comprenant un an au moins couvert par la demande d’entraide administrative. L’analyse prend en compte le revenu brut (intérêts et dividendes) et les gains en capital (équivalant, dans le cadre de la demande d’entraide administrative, à 50 %
+du produit brut des ventes réalisées sur le compte durant la période
+considérée).
 concernant les comptes de sociétés offshore au sens du ch. 1.B de la
-présente annexe, l’existence d’états de fait pour lesquels il y a de
-sérieuses raisons de penser que les ayants droit économiques américains
+présente annexe, l’existence d’états de fait pour lesquels il y a de sérieuses raisons de penser que les ayants droit économiques américains
 s’adonnaient aux activités suivantes:
+a. des activités présumées relever d’une attitude frauduleuse, y compris les activités ayant entraîné la dissimulation d’avoirs ou la nondéclaration de certains revenus au moyen d’une construction men-
 
 De telles «constructions mensongères« peuvent exister lorsque, selon les indications
 fournies par les documents bancaires, les ayants droit économiques ont utilisé (i) de faux
@@ -387,42 +415,36 @@ penser qu’il s’agit d’un tel comportement délictueux si le ressortissant 
 de déclarer en vertu du droit fiscal liées aux intérêts qu’il possède dans de tels comptes
 (en autorisant l’AFC à demander à l’IRS des copies des déclarations FBAR pour la période considérée).
 
-7
-
-0.672.933.612
-
-Double imposition
-
-a.
-
-des activités présumées relever d’une attitude frauduleuse au sens
-du ch. 10, 2e par., 1re phrase du protocole, y compris les activités
-ayant entraîné la dissimulation d’avoirs ou la non-déclaration de
-certains revenus au moyen d’une construction mensongère9 ou de
-la communication de documents faux ou inexacts, à l’exception
-des ayants droit économiques américains de comptes de sociétés
-offshore ayant détenu des avoirs inférieurs à 250 000 francs durant
-la période considérée; ou
-des agissements représentant des comportements délictueux graves
-et durables à l’égard desquels la Confédération suisse peut obtenir
-des renseignements conformément à sa législation et à sa pratique
-administrative en vertu du ch. 10, 2e par., 3e phrase, du protocole.
-Selon l’interprétation des Parties, ces agissements incluent également les cas où le ressortissant américain n’a pas prouvé, suite à la
-notification de l’AFC, qu’il s’est conformé à ses obligations de déclarer liées aux intérêts qu’il possède dans des comptes de sociétés
-offshore (en autorisant l’AFC à demander à l’IRS des copies des
-déclarations FBAR pour la période considérée). A défaut d’une
-telle preuve, l’AFC fournit des renseignements dans la mesure où
-(i) le compte de la société offshore a existé pendant une période
-prolongée (c’est-à-dire au moins trois ans dont un an couvert par la
-demande d’entraide administrative) et (ii) les revenus générés se
-montent à plus de 100 000 francs en moyenne par an pour toute
-période de trois ans incluant un an au moins couvert par la demande d’entraide administrative. L’analyse prend en compte le revenu
+Demande de renseignements de l’Internal Revenue Service
+des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
+Ac. avec les Etats-Unis
 
 b.
 
-9
+15
 
-8
+0.672.933.612
+
+songère15 ou de la communication de documents faux ou inexacts,
+à l’exception des ayants droit économiques américains de comptes
+de sociétés offshore ayant détenu des avoirs inférieurs à 250 000
+francs durant la période considérée; ou
+des agissements représentant des comportements délictueux graves
+et durables à l’égard desquels la Confédération suisse peut obtenir
+des renseignements conformément à sa législation et à sa pratique
+administrative. Selon l’interprétation des Parties, ces agissements
+incluent également les cas où le ressortissant américain n’a pas
+prouvé, suite à la notification de l’AFC, qu’il s’est conformé à ses
+obligations de déclarer liées aux intérêts qu’il possède dans des
+comptes de sociétés offshore (en autorisant l’AFC à demander à
+l’IRS des copies des déclarations FBAR pour la période considérée). A défaut d’une telle preuve, l’AFC fournit des renseignements dans la mesure où (i) le compte de la société offshore a existé pendant une période prolongée (c’est-à-dire au moins trois ans
+dont un an couvert par la demande d’entraide administrative) et (ii)
+les revenus générés se montent à plus de 100 000 francs en
+moyenne par an pour toute période de trois ans incluant un an au
+moins couvert par la demande d’entraide administrative. L’analyse
+prend en compte le revenu brut (intérêts et dividendes) et les gains
+en capital (équivalant, dans le cadre de la demande d’entraide administrative, à 50 % du produit brut des ventes réalisées sur le
+compte durant la période considérée).
 
 De telles «constructions mensongères» peuvent exister lorsque, selon les indications
 fournies par les documents bancaires, les ayants droit économiques ont dirigé et contrôlé
@@ -445,16 +467,11 @@ offshore, garantis par ce compte ou payés à partir de ce compte. Ces exemples 
 exhaustifs et, selon les faits et les circonstances du cas, d’autres activités peuvent être
 considérées comme une construction mensongère par l’AFC.
 
-Demande de renseignements de l’Internal Revenue Service
-des Etats-Unis d’Amérique relative à la société de droit suisse UBS SA.
-Ac. avec les Etats-Unis
+9
 
 0.672.933.612
 
-brut (intérêts et dividendes) et les gains en capital (équivalant,
-dans le cadre de la demande d’entraide administrative, à 50 % du
-produit brut des ventes réalisées sur le compte durant la période
-considérée).
+Double imposition
 
 Déclarations
 
@@ -486,12 +503,6 @@ Chargé d’affaires a.i. pour la Suisse
 
 Barry B. Shott
 United States Competent Authority
-9
-
-0.672.933.612
-
-Double imposition
-
 Deputy Commissioner (International)
 Internal Revenue Service
 Large & Mid-Size Business

@@ -4,8 +4,8 @@ sr: "0.672.933.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/687"
 title: "Accordo del 19 agosto 2009 tra la Confederazione Svizzera e gli Stati Uniti d'America concernente la domanda di assistenza amministrativa relativa a UBS SA, una società di diritto svizzero, da parte dell'Internal Revenue Service degli Stati Uniti d'America (con all. e Dichiarazioni)"
 lang: "it"
-version: "2009-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20090819/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20090819-it-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20100331/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20100331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ degli Stati Uniti d’America
 Concluso il 19 agosto 2009
 Entrato in vigore il 19 agosto 2009
 
-(Stato 19 agosto 2009)
+(Stato 31 marzo 2010)
 
 La Confederazione Svizzera
 e
@@ -59,23 +59,23 @@ RS 0.672.933.61
 
 Doppia imposizione
 
-le Parti contraenti desiderano giungere a un’intesa che permetta di evitare vertenze
-future riguardanti richieste di informazioni;
-hanno convenuto quanto segue sulla base degli articoli 25 e 26 della Convenzione
-per evitare le doppie imposizioni:
+le Parti contraenti desiderano evitare future vertenze riguardanti domande di assistenza amministrativa;3
+convengono quanto segue facendo riferimento all’articolo 26 della Convenzione per
+evitare le doppie imposizioni: 4
 Art. 1
 
 Domanda di assistenza amministrativa
 
-1. In conformità con la vigente Convenzione per evitare le doppie imposizioni la
-Confederazione Svizzera tratta la domanda di assistenza amministrativa concernente
-clienti statunitensi di UBS SA presentata dagli Stati Uniti («Domanda di assistenza
-amministrativa») in base ai criteri stabiliti nell’Allegato del presente Accordo. Sulla
-base di tali criteri, le Parti contraenti stimano e prevedono che la Domanda di assistenza amministrativa riguardi approssimativamente 4450 conti aperti o chiusi3.
+1.5 La Confederazione Svizzera tratta la domanda di assistenza amministrativa
+concernente clienti statunitensi di UBS SA presentata dagli Stati Uniti («Domanda
+di assistenza amministrativa») in base ai criteri stabiliti nell’Allegato del presente
+Accordo. Sulla base di tali criteri, le Parti contraenti stimano e prevedono che la
+Domanda di assistenza amministrativa riguardi approssimativamente 4450 conti
+aperti o chiusi6.
 2. La Confederazione Svizzera istituisce un’unità operativa speciale che permetta
 all’Amministrazione federale delle contribuzioni («AFC») di emanare in modo
 rapido le decisioni finali (come descritto nel capo 4a, art. 20j dell’O del
-15 giu. 19984 concernente la convenzione svizzero-americana di doppia imposizione) relative alla Domanda di assistenza amministrativa nel rispetto dei seguenti
+15 giu. 19987 concernente la convenzione svizzero-americana di doppia imposizione) relative alla Domanda di assistenza amministrativa nel rispetto dei seguenti
 termini:
 –
 
@@ -92,23 +92,29 @@ nell’articolo 5 del presente Accordo.
 4. Al fine di accelerare l’elaborazione della Domanda di assistenza amministrativa
 da parte dell’AFC, l’IRS chiede tempestivamente a tutti i clienti UBS aderenti al
 programma di dichiarazione volontaria a partire dalla data della firma del presente
-Accordo di fornire a UBS SA una dichiarazione di consenso a trasmettere all’IRS le
-informazioni relative ai loro conti.
-5. Se una decisione futura del Tribunale amministrativo federale svizzero dovesse
-ampliare i criteri stabiliti nell’Allegato del presente Accordo, la Confederazione
 3
-
 4
+5
+
+6
+
+7
 
 2
 
+Nuovo testo giusta l'art. 1 cpv. 1 del Prot. d'emendamento del 31 mar. 2010, applicato
+provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
+Nuovo testo del semi per. giusta l'art. 1 cpv. 2 del Prot. d'emendamento del 31 mar. 2010,
+applicato provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
+Nuovo testo giusta l'art. 1 cpv. 3 del Prot. d'emendamento del 31 mar. 2010, applicato
+provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
 UBS informerà i titolari dei conti interessati dalla Domanda di assistenza amministrativa.
 Tali conti (i) saranno oggetto di una decisione finale da parte dell’AFC nell’ambito della
 procedura di assistenza amministrativa, oppure (ii) saranno trasmessi direttamente all’IRS
 in base a una dichiarazione di consenso fornita dai titolari dei conti a UBS o all’AFC,
 oppure (iii) saranno estromessi dalla procedura di assistenza amministrativa dopo che i
 titolari dei conti avranno autorizzato l’AFC a richiedere all’IRS copie delle dichiarazioni
-fiscali FBAR per gli anni in questione, come descritto nell’All. ai par. 2.A.b. e 2.B.b.
+fiscali FBAR per gli anni in questione, come descritto nell’Allegato ai par. 2.A.b. e 2.B.b.
 RS 672.933.61
 
 Domanda di assistenza amministrativa relativa a UBS SA.
@@ -116,6 +122,10 @@ Acc. con gli Stati Uniti
 
 0.672.933.612
 
+Accordo di fornire a UBS SA una dichiarazione di consenso a trasmettere all’IRS le
+informazioni relative ai loro conti.
+5. Se una decisione futura del Tribunale amministrativo federale svizzero dovesse
+ampliare i criteri stabiliti nell’Allegato del presente Accordo, la Confederazione
 Svizzera è disposta a trattare ulteriori domande di assistenza amministrativa presentate dall’IRS in relazione al caso UBS SA ai sensi dell’articolo 26 della vigente
 Convenzione per evitare le doppie imposizioni.
 Art. 2
@@ -141,15 +151,12 @@ presente Accordo.
 Accordo, entro il 31 dicembre 2009 gli Stati Uniti ritirano irrevocabilmente il JDS
 per quanto riguarda i conti non interessati dalla Domanda di assistenza amministrativa.
 4. Il 1° gennaio 2010 o in una data successiva, gli Stati Uniti ritirano irrevocabilmente il JDS per quanto riguarda i conti indicati nella Domanda di assistenza amministrativa una volta ricevute tutte le informazioni rilevanti provenienti da qualsiasi
-fonte5 a partire dal 18 febbraio 2009 concernenti 10 000 conti aperti o chiusi e non
+fonte8 a partire dal 18 febbraio 2009 concernenti 10 000 conti aperti o chiusi e non
 dichiarati di UBS SA. Gli Stati Uniti aggiornano l’AFC periodicamente sul numero
 di casi per i quali sono state fornite informazioni.
 5. Fatto salvo l’adempimento da parte di UBS SA dell’articolo 4 del presente
 Accordo e fatte salve le disposizioni dell’articolo 5 del presente Accordo, entro
-370 giorni dalla firma del presente Accordo gli Stati Uniti ritirano irrevocabilmente
-il JDS per quanto riguarda i conti interessati dalla Domanda di assistenza amministrativa.
-
-5
+8
 
 Ai fini del presente paragrafo, l’espressione «da qualsiasi fonte» si riferisce a informazioni relative ai conti fornite (i) nell’ambito della Domanda di assistenza amministrativa,
 (ii) nell’ambito del programma di dichiarazione volontaria dell’IRS, (iii) come risultato
@@ -163,9 +170,12 @@ fatto che le Parti contraenti hanno concluso il presente Accordo.
 3
 
 0.672.933.612
-Art. 4
 
 Doppia imposizione
+
+370 giorni dalla firma del presente Accordo gli Stati Uniti ritirano irrevocabilmente
+il JDS per quanto riguarda i conti interessati dalla Domanda di assistenza amministrativa.
+Art. 4
 
 Obblighi di UBS
 
@@ -214,10 +224,6 @@ misure idonee a garantire l’adempimento dell’Accordo.
 4. Se, decorsi 370 giorni dalla firma del presente Accordo, i risultati conseguiti e
 quelli previsti differiscono significativamente da ciò che ci si può ragionevolmente
 attendere in quel momento in base allo scopo del presente Accordo e se la questione
-non può essere risolta di comune accordo né (1) tramite le misure di consultazione di
-cui ai paragrafi 2 e 3 del presente articolo, né (2) tramite una modifica ai sensi
-dell’articolo 9, ciascuna Parte contraente può adottare misure di compensazione
-adeguate per rimediare allo squilibrio creatosi tra i diritti e i doveri stabiliti dal
 4
 
 Domanda di assistenza amministrativa relativa a UBS SA.
@@ -225,6 +231,10 @@ Acc. con gli Stati Uniti
 
 0.672.933.612
 
+non può essere risolta di comune accordo né (1) tramite le misure di consultazione di
+cui ai paragrafi 2 e 3 del presente articolo, né (2) tramite una modifica ai sensi
+dell’articolo 9, ciascuna Parte contraente può adottare misure di compensazione
+adeguate per rimediare allo squilibrio creatosi tra i diritti e i doveri stabiliti dal
 presente Accordo. Tuttavia, tali misure non possono andare oltre quanto necessario
 per salvaguardare la situazione giuridica delle Parti contraenti esistente immediatamente prima della loro adozione.
 5. Eventuali misure adottate in base al presente articolo non devono imporre a
@@ -236,7 +246,7 @@ Segretezza
 Le prime dichiarazioni pubbliche saranno fatte simultaneamente in data
 19 agosto 2009 alle ore 15.30. Per non pregiudicare gli interessi delle autorità fiscali
 negli Stati Uniti e in Svizzera, le Parti contraenti concordano di non discutere pubblicamente o pubblicare l’Allegato del presente Accordo prima che siano decorsi
-90 giorni dalla data della firma del presente Accordo6. Tuttavia, nessuna disposizione del presente Accordo impedisce all’AFC di spiegare al singolo titolare di un
+90 giorni dalla data della firma del presente Accordo9. Tuttavia, nessuna disposizione del presente Accordo impedisce all’AFC di spiegare al singolo titolare di un
 conto i criteri specifici su cui si basano le sue decisioni finali. Tali soggetti saranno
 vincolati dall’obbligo, la cui violazione è penalmente perseguibile secondo il diritto
 svizzero, di non rivelare tali informazioni a terzi prima della data di pubblicazione
@@ -246,17 +256,40 @@ Art. 7
 Diritti di terzi
 
 Il presente Accordo non conferisce diritti o benefici a terzi, fatto salvo quanto convenuto per UBS SA.
+Art. 7a10
+
+Disposizioni discordanti
+
+Ai fini dell’esecuzione della Domanda di assistenza amministrativa, in caso di
+disposizioni discordanti, l’Accordo e il relativo Allegato prevalgono sull’esistente
+Convenzione per evitare le doppie imposizioni, sul relativo Protocollo e sul Mutuo
+accordo del 23 gennaio 2003.
 Art. 8
 
 Entrata in vigore
 
 Il presente Accordo entra in vigore al momento della firma.
-Art. 9
+
+9
+10
+
+L’All. sarà reso noto a UBS SA con gli stessi obblighi di segretezza.
+Introdotto dal l'art. 1 cpv. 4 del Prot. d'emendamento del 31 mar. 2010, applicato
+provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
+
+5
+
+0.672.933.612
+Art. 911
+
+Doppia imposizione
 
 Modifiche
 
 Il presente Accordo può essere modificato per accordo scritto tra le Parti contraenti.
-Le modifiche entrano in vigore conformemente all’articolo 8 del presente Accordo.
+Nella misura in cui le modifiche richiedano una successiva approvazione secondo il
+diritto svizzero, le Parti contraenti possono deciderne l’applicazione provvisoria fino
+alla loro approvazione.
 Art. 10
 
 Durata e denuncia
@@ -264,16 +297,6 @@ Durata e denuncia
 Il presente Accordo rimane in vigore fino a quando entrambe le Parti contraenti
 avranno confermato per scritto l’adempimento degli obblighi assunti con il presente
 Accordo.
-
-6
-
-L’All. sarà reso noto a UBS SA con gli stessi obblighi di segretezza.
-
-5
-
-0.672.933.612
-
-Doppia imposizione
 
 In fede di che, i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno
 firmato il presente Accordo.
@@ -294,14 +317,19 @@ Deputy Commissioner (International)
 Internal Revenue Service
 Large & Mid-Size Business
 
+11
+
 6
+
+Nuovo testo giusta l'art. 1 cpv. 5 del Prot. d'emendamento del 31 mar. 2010, applicato
+provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
 
 Domanda di assistenza amministrativa relativa a UBS SA.
 Acc. con gli Stati Uniti
 
 0.672.933.612
 
-Allegato
+Allegato12
 
 Criteri per la concessione dell’assistenza amministrativa in base
 alla Domanda di assistenza amministrativa presentata dall’IRS
@@ -312,9 +340,10 @@ identificazione del/i soggetto/i interessato/i. Tuttavia, considerando (i) la
 specifica condotta illecita riscontrata a carico di alcuni contribuenti statunitensi titolari di conti non dichiarati per mezzo del modulo W-9 (conti non
 W-9) presso UBS SA Svizzera (UBS) intestati a loro nome oppure a nome di
 una società offshore non operativa di cui erano gli aventi diritto economico;
-(ii) la specificità delle persone fisiche coinvolte, descritte nel paragrafo 4
-dell’esposizione dei fatti del Deferred Prosecution Agreement («DPA») stipulato tra gli Stati Uniti d’America e UBS il 18 febbraio 2009; e (iii) le condizioni indicate nella sentenza del Tribunale amministrativo federale svizzero del 5 marzo 2009, nella presente Domanda di assistenza amministrativa
-non è necessario indicare i nomi dei clienti statunitensi di UBS.
+e (ii) la specificità delle persone fisiche coinvolte, descritte nel paragrafo 4
+dell’esposizione dei fatti del Deferred Prosecution Agreement («DPA») stipulato tra gli Stati Uniti d’America e UBS il 18 febbraio 2009, nella presente
+Domanda di assistenza amministrativa non è necessario indicare i nomi dei
+clienti statunitensi di UBS.
 Pertanto, in conformità con il paragrafo 4 dell’esposizione dei fatti del DPA,
 il requisito generale di identificazione dei soggetti interessati da una domanda di assistenza amministrativa si considera soddisfatto per le seguenti persone fisiche:
 A. clienti di UBS domiciliati negli Stati Uniti che, in un momento qualsiasi
@@ -327,12 +356,18 @@ sospetto di «truffe e reati analoghi».
 
 2.
 
+12
+
 I criteri concordati per determinare l’esistenza di «truffe e reati analoghi» ai
-fini dell’attuale Domanda di assistenza amministrativa, presentata in conformità con la vigente Convenzione per evitare le doppie imposizioni, sono
-soddisfatti nei seguenti casi:
+fini dell’attuale Domanda di assistenza amministrativa in relazione alla vigente Convenzione per evitare le doppie imposizioni, sono soddisfatti nei
+seguenti casi:
 A. per i conti di deposito titoli non dichiarati (non W-9) e per i conti di deposito (come descritti nel paragrafo 1.A. del presente Allegato), laddove vi sia un fondato sospetto che i contribuenti domiciliati negli Stati
 Uniti abbiano svolto le seguenti attività:
-a. attività che si suppone costituiscano un comportamento fraudolento (come descritto al n. 10 par. 2 primo periodo del Protocollo), incluse attività che hanno portato all’occultamento di valori
+a. attività che si suppone costituiscano un comportamento fraudolento, incluse attività che hanno portato all’occultamento di valori
+patrimoniali e alla dichiarazione di un reddito inferiore al dovuto,
+
+Aggiornato dall'art. 1 cpv. 6 a 8 del Prot. d'emendamento del 31 mar. 2010, applicato
+provvisoriamente dal 31 mar. 2010 (RU 2010 1459).
 
 7
 
@@ -340,33 +375,31 @@ a. attività che si suppone costituiscano un comportamento fraudolento (come des
 
 B.
 
-7
+13
 
-8
+14
 
 8
 
 Doppia imposizione
 
-patrimoniali e alla dichiarazione di un reddito inferiore al dovuto,
-facendo ricorso a «un castello di menzogne»7 o alla presentazione
+facendo ricorso a «un castello di menzogne»13 o alla presentazione
 di documenti inesatti e falsi. Laddove tale comportamento risulti
 accertato, anche i soggetti con conti di importo inferiore a 1 milione di franchi (fatta eccezione per titolari di patrimoni inferiori a
 250 000 franchi) durante il periodo indicato rientrano nel gruppo
 di cittadini statunitensi interessati dalla Domanda di assistenza
 amministrativa; oppure
-b. attività che costituiscono illeciti fiscali continuati e gravi per i quali la Confederazione Svizzera può ottenere informazioni conformemente al suo diritto e alla sua prassi amministrativa (come descritto al n. 10 par. 2 terzo periodo del Protocollo), il che, secondo
-l’interpretazione giuridica delle Parti contraenti, include i casi in
-cui (i) il contribuente domiciliato negli Stati Uniti non ha presentato il modulo W-98 per un periodo di almeno tre anni (di cui almeno
-uno coperto dalla Domanda di assistenza amministrativa) e (ii) il
-conto in essere presso UBS ha generato in media profitti per oltre
-100 000 franchi l’anno per un qualsiasi periodo di tre anni, di cui
-almeno uno coperto dalla Domanda di assistenza amministrativa.
-Ai fini di tale analisi, i profitti sono definiti come reddito lordo (interessi e dividendi) e utili di capitale (equivalenti, ai fini della Domanda di assistenza amministrativa, al 50 % dei ricavi lordi delle
-vendite conseguiti sui conti durante il periodo in questione);
+b. attività che costituiscono illeciti fiscali continuati e gravi per i quali la Confederazione Svizzera può ottenere informazioni conformemente al suo diritto e alla sua prassi amministrativa, il che, secondo l’interpretazione giuridica delle Parti contraenti, include i
+casi in cui (i) il contribuente domiciliato negli Stati Uniti non ha
+presentato il modulo W-914 per un periodo di almeno tre anni (di
+cui almeno uno coperto dalla Domanda di assistenza amministrativa) e (ii) il conto in essere presso UBS ha generato in media profitti per oltre 100 000 franchi l’anno per un qualsiasi periodo di tre
+anni, di cui almeno uno coperto dalla Domanda di assistenza amministrativa. Ai fini di tale analisi, i profitti sono definiti come
+reddito lordo (interessi e dividendi) e utili di capitale (equivalenti,
+ai fini della Domanda di assistenza amministrativa, al 50 % dei ricavi lordi delle vendite conseguiti sui conti durante il periodo in
+questione);
 per i conti di società offshore (come descritti nel paragrafo 1.B. del presente Allegato), laddove vi sia un fondato sospetto che gli aventi diritto
 economico statunitensi abbiano svolto le seguenti attività:
-a. attività che si suppone costituiscano un comportamento fraudolento (come descritto al n. 10 cpv. 2 primo periodo del Protocollo), incluse attività che hanno portato all’occultamento di valori
+a. attività che si suppone costituiscano un comportamento fraudolento, incluse attività che hanno portato all’occultamento di valori
 patrimoniali e alla dichiarazione di un reddito inferiore al dovuto,
 
 Un «castello di menzogne» può sussistere laddove, secondo le informazioni riportate nei
@@ -376,55 +409,62 @@ servendosi di persone giuridiche o fisiche vicine come intermediari o prestanome
 rimpatriare capitali o trasferirli in altro modo sul conto della società offshore); oppure (iii)
 hanno usato schede telefoniche per occultare la fonte delle contrattazioni. Questi esempi
 non sono esaustivi e, a seconda dei fatti e delle circostanze specifici, l’AFC può ritenere
-che anche altre attività vadano definite come «castello di menzogne».
+che anche altre attività vadano definite come «castello di
+menzogne».
 Per i conti di deposito, secondo l’interpretazione giuridica delle Parti contraenti, un
 fondato sospetto di tali illeciti fiscali sussiste se, in seguito alla notifica da parte
 dell’Amministrazione federale delle contribuzioni svizzera, il cittadino statunitense non è
 stato in grado di dimostrare di aver adempiuto ai suoi obblighi legali in materia di dichiarazioni fiscali in relazione ai suoi interessi in tali conti (vale a dire autorizzando l’AFC a
-richiedere all’IRS copie delle dichiarazioni FBAR del contribuente per gli anni in questione).
+richiedere all’IRS copie delle dichiarazioni FBAR del contribuente per gli anni in
+questione).
 
 Domanda di assistenza amministrativa relativa a UBS SA.
 Acc. con gli Stati Uniti
 
 b.
 
-9
+15
 
 0.672.933.612
 
-facendo ricorso a «un castello di menzogne»9 o alla presentazione
+facendo ricorso a «un castello di menzogne»15 o alla presentazione
 di documenti inesatti e falsi, fatta eccezione per gli aventi diritto
 economico statunitensi di conti di società offshore di importo inferiore a 250 000 franchi durante il periodo in questione; oppure
-attività che costituiscono illeciti fiscali continuati e gravi per i quali la Confederazione Svizzera può ottenere informazioni conformemente al suo diritto e alla sua prassi amministrativa (come descritto al n. 10 cpv. 2 terzo periodo del Protocollo), il che, secondo
-l’interpretazione giuridica delle Parti contraenti, include i casi in
-cui, nonostante la notifica da parte dell’Amministrazione federale
-delle contribuzioni, il cittadino statunitense non ha dimostrato di
-aver adempiuto ai suoi obblighi legali in materia di dichiarazioni
-fiscali in relazione ai suoi interessi in tali conti di società offshore
-(vale a dire autorizzando l’AFC a richiedere all’IRS copie delle dichiarazioni FBAR del contribuente per gli anni in questione). In
-mancanza di tale prova, l’Amministrazione federale delle contribuzioni fornisce informazioni nella misura in cui il conto della società offshore (i) sia stato in essere per un periodo di tempo prolungato (ossia almeno tre anni, di cui un anno coperto dalla
-Domanda di assistenza amministrativa) e (ii) abbia generato in
-media profitti per oltre 100 000 franchi l’anno per un qualsiasi periodo di tre anni, di cui almeno uno coperto dalla Domanda di assistenza amministrativa. Ai fini di tale analisi, i profitti sono definiti
-come reddito lordo (interessi e dividendi) e utili di capitale (equivalenti, ai fini della Domanda di assistenza amministrativa, al 50
-% dei ricavi lordi delle vendite conseguiti sui conti durante il periodo in questione).
+attività che costituiscono illeciti fiscali continuati e gravi per i quali la Confederazione Svizzera può ottenere informazioni conformemente al suo diritto e alla sua prassi amministrativa, il che, secondo l’interpretazione giuridica delle Parti contraenti, include i
+casi in cui, nonostante la notifica da parte dell’Amministrazione
+federale delle contribuzioni, il cittadino statunitense non ha dimostrato di aver adempiuto ai suoi obblighi legali in materia di
+dichiarazioni fiscali in relazione ai suoi interessi in tali conti di società offshore (vale a dire autorizzando l’AFC a richiedere all’IRS
+copie delle dichiarazioni FBAR del contribuente per gli anni in
+questione). In mancanza di tale prova, l’Amministrazione federale
+delle contribuzioni fornisce informazioni nella misura in cui il
+conto della società offshore (i) sia stato in essere per un periodo di
+tempo prolungato (ossia almeno tre anni, di cui un anno coperto
+dalla Domanda di assistenza amministrativa) e (ii) abbia generato
+in media profitti per oltre 100 000 franchi l’anno per un qualsiasi
+periodo di tre anni, di cui almeno uno coperto dalla Domanda di
+assistenza amministrativa. Ai fini di tale analisi, i profitti sono definiti come reddito lordo (interessi e dividendi) e utili di capitale
+(equivalenti, ai fini della Domanda di assistenza amministrativa, al
+50 % dei ricavi lordi delle vendite conseguiti sui conti durante il
+periodo in questione).
 
 Un «castello di menzogne» può sussistere laddove, secondo le informazioni riportate nei
 documenti bancari, gli aventi diritto economico hanno diretto e controllato in modo continuativo, totale o parziale, la gestione e il collocamento dei valori patrimoniali depositati
 sul conto della società offshore o hanno violato in altro modo le formalità o il contenuto
-dell’asserita proprietà della società (ossia la società offshore fungeva da prestanome, entità fittizia o alter ego dell’avente diritto economico statunitense), (i) prendendo decisioni
-d’investimento diverse rispetto alle dichiarazioni riportate nella documentazione relativa
-al conto o nei moduli fiscali presentati all’IRS e alla banca; (ii) utilizzando schede telefoniche o telefoni cellulari speciali per occultare la fonte delle contrattazioni; (iii) utilizzando carte di debito o di credito per rimpatriare occultamente capitali o trasferirli in altro
-modo al fine di pagare spese personali o eseguire pagamenti ricorrenti di fatture di carte
-di credito utilizzate per spese personali, servendosi del patrimonio depositato sul conto
-della società offshore; (iv) effettuando bonifici elettronici o altre forme di pagamento dal
-conto della società offshore a conti negli Stati Uniti o altrove, tenuti o controllati
-dall’avente diritto economico statunitense o da un soggetto a questi vicino al fine di
-occultare la vera origine della persona che ha disposto i pagamenti elettronici; (v) servendosi di persone giuridiche o fisiche vicine come intermediari o prestanome per rimpatriare
-capitali o trasferirli in altro modo sul conto della società offshore; o (vi) acc. «prestiti»
-all’avente diritto economico statunitense o a un soggetto a questi vicino attingendo a valori patrimoniali provenienti direttamente dal conto della società offshore, garantiti da tale
-conto o pagati con il patrimonio ivi depositato. Questi esempi non sono esaustivi e, a
-seconda dei fatti e delle circostanze specifici, l’AFC può ritenere che anche altre attività
-vadano definite come «castello di menzogne».
+dell’asserita proprietà della società (ossia la società offshore fungeva da prestanome, entità fittizia o alter ego dell’avente diritto economico statunitense),
+(i) prendendo decisioni d’investimento diverse rispetto alle dichiarazioni riportate nella
+documentazione relativa al conto o nei moduli fiscali presentati all’IRS e alla banca;
+(ii) utilizzando schede telefoniche o telefoni cellulari speciali per occultare la fonte delle
+contrattazioni; (iii) utilizzando carte di debito o di credito per rimpatriare occultamente
+capitali o trasferirli in altro modo al fine di pagare spese personali o eseguire pagamenti
+ricorrenti di fatture di carte di credito utilizzate per spese personali, servendosi del patrimonio depositato sul conto della società offshore; (iv) effettuando bonifici elettronici o
+altre forme di pagamento dal conto della società offshore a conti negli Stati Uniti o
+altrove, tenuti o controllati dall’avente diritto economico statunitense o da un soggetto a
+questi vicino al fine di occultare la vera origine della persona che ha disposto i pagamenti
+elettronici; (v) servendosi di persone giuridiche o fisiche vicine come intermediari o prestanome per rimpatriare capitali o trasferirli in altro modo sul conto della società offshore;
+o (vi) acc. «prestiti» all’avente diritto economico statunitense o a un soggetto a questi vicino attingendo a valori patrimoniali provenienti direttamente dal conto della società
+offshore, garantiti da tale conto o pagati con il patrimonio ivi depositato. Questi esempi
+non sono esaustivi e, a seconda dei fatti e delle circostanze specifici, l’AFC può ritenere
+che anche altre attività vadano definite come «castello di menzogne».
 
 9
 

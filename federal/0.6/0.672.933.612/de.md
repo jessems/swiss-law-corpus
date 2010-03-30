@@ -4,8 +4,8 @@ sr: "0.672.933.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/687"
 title: "Abkommen vom 19. August 2009 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Staaten von Amerika über ein Amtshilfegesuch des Internal Revenue Service der Vereinigten Staaten von Amerika betreffend UBS AG, einer nach schweizerischem Recht errichteten Aktiengesellschaft (mit Anhang und Erkl.)"
 lang: "de"
-version: "2009-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20090819/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20090819-de-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/687/20100331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-687-20100331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Aktiengesellschaft
 Abgeschlossen am 19. August 2009
 In Kraft getreten am 19. August 2009
 
-(Stand am 19. August 2009)
+(Stand am 31. März 2010)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -59,22 +59,22 @@ SR 0.672.933.61
 Doppelbesteuerung
 
 der IRS und die UBS AG am oder etwa am Datum der Unterzeichnung dieses Abkommens ein separates Abkommen schlossen; und
-die Vertragsparteien Übereinkünfte zur Vermeidung künftiger Streitigkeiten betreffend Auskunftsersuchen festschreiben wollen;
-vereinbaren nun, gestützt auf Artikel 25 und 26 des Doppelbesteuerungsabkommens,
-was folgt:
+die Vertragsparteien künftige Streitigkeiten betreffend Amtshilfeersuchen vermeiden
+wollen;3
+vereinbaren die Vertragsparteien nun, mit Bezug auf Artikel 26 des Doppelbesteuerungsabkommens, was folgt:4
 Art. 1
 
 Amtshilfegesuch
 
 1. Anhand der im Anhang zu diesem Abkommen dargelegten Kriterien wird die
-Schweizerische Eidgenossenschaft gestützt auf das geltende Doppelbesteuerungsabkommen ein Amtshilfegesuch der Vereinigten Staaten über US-Kunden der
-UBS AG bearbeiten (das «Amtshilfegesuch»). Aufgrund der im Anhang zu diesem
-Abkommen dargelegten Kriterien schätzen und erwarten die Vertragsparteien, dass
-die Anzahl der unter das Amtshilfegesuch fallenden laufenden oder saldierten Konten ungefähr 4450 beträgt.3
+Schweizerische Eidgenossenschaft ein Amtshilfegesuch der Vereinigten Staaten
+über US-Kunden der UBS AG bearbeiten («das Amtshilfegesuch»). Aufgrund der
+im Anhang zu diesem Abkommen dargelegten Kriterien schätzen und erwarten die
+Vertragsparteien, dass die Anzahl der unter das Amtshilfegesuch fallenden laufenden oder saldierten Konten ungefähr 4450 beträgt.5 6
 2. Die Schweizerische Eidgenossenschaft wird eine spezielle Task Force einsetzen,
 um die Eidgenössische Steuerverwaltung («EStV») in die Lage zu versetzen, ihre
 Schlussverfügungen (gemäss Abschnitt 4a, Art. 20j der Verordnung des Bundesrates
-vom 15. Juni 19984) gestützt auf das Amtshilfegesuch gemäss folgendem Zeitplan
+vom 15. Juni 19987) gestützt auf das Amtshilfegesuch gemäss folgendem Zeitplan
 beschleunigt zu erlassen:
 –
 
@@ -89,19 +89,26 @@ Eingang des Amtshilfegesuchs.
 das Amtshilfeverfahren gemäss diesem Artikel und den im Anhang dargelegten
 Kriterien mit höchster Priorität unterstützen. Sie verpflichtet sich, allfällige in diesem Zusammenhang auftretende Fragen gemäss dem in Artikel 5 dieses Abkommens geschilderten Vorgehen zu besprechen.
 4. Zur Beschleunigung der Behandlung des Amtshilfegesuchs durch die EStV wird
-der IRS alle UBS-Kunden, die zum Zeitpunkt der Unterzeichnung dieses Abkommens oder danach in das freiwillige Offenlegungsprogramm eintreten, unverzüglich
-auffordern, der UBS AG eine Zustimmungserklärung zur Übermittlung ihrer Kontoinformationen an den IRS abzugeben.
-3
-
+der IRS alle UBS-Kunden, die zum Zeitpunkt der Unterzeichnung dieses Abkom3
 4
+5
+
+6
+7
 
 2
 
+Fassung gemäss Art. 1 Ziff. 1 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
+Fassung gemäss Art. 1 Ziff. 2 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
 Bei diesen Konten wird die UBS die unter das Amtshilfegesuch fallenden Konteninhaber
 benachrichtigen. Diese Konten werden (i) Gegenstand einer Schlussverfügung der EStV
-im Amtshilfeverfahren sein, oder (ii) aufgrund einer von den Kontoinhabern der UBS
+im Amtshilfeverfahren sein, oder (ii) aufgrund einer von den Konteninhabern der UBS
 oder der EStV zugestellten Zustimmungserklärung direkt an den IRS übermittelt, oder
-(iii) aus dem Amtshilfeverfahren fallen, nachdem die Kontoinhaber die EStV zur Einholung von Kopien der FBAR-Erklärungen des Steuerpflichtigen beim IRS für die relevanten Jahre ermächtigten, wie im Anhang unter Ziffern 2.A.b und 2.B.b beschrieben.
+(iii) aus dem Amtshilfeverfahren fallen, nachdem die Kontoinhaber die EStV zur Einholung von Kopien der FBAR-Erklärungen des Steuerpflichtigen beim IRS für die relevanten Jahre ermächtigen, wie im Anhang unter Ziffern 2.A.b. und 2.B.b beschrieben.
+Fassung gemäss Art. 1 Ziff. 3 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
 SR 672.933.61
 
 Amtshilfegesuch des Internal Revenue Service der
@@ -109,6 +116,8 @@ Vereinigten Staaten von Amerika betreffend UBS AG. Abk. mit den USA
 
 0.672.933.612
 
+mens oder danach in das freiwillige Offenlegungsprogramm eintreten, unverzüglich
+auffordern, der UBS AG eine Zustimmungserklärung zur Übermittlung ihrer Kontoinformationen an den IRS abzugeben.
 5. Die Schweizerische Eidgenossenschaft ist bereit, ergänzende, auf Artikel 26 des
 geltenden Doppelbesteuerungsabkommens gestützte Amtshilfeersuchen des IRS mit
 Bezug auf den Fall UBS AG zu bearbeiten, wenn ein künftiges Urteil des Schweizerischen Bundesverwaltungsgerichts die im Anhang zu diesem Abkommen dargelegten Kriterien ausweiten sollte.
@@ -134,12 +143,9 @@ Abkommen in Kraft ist.
 UBS AG werden die Vereinigten Staaten den JDS bis spätestens 31. Dezember 2009
 für diejenigen Konten unwiderruflich zurückziehen, die nicht vom Amtshilfegesuch
 erfasst sind.
-4. Die Vereinigten Staaten werden den JDS mit Bezug auf die vom Amtshilfegesuch erfassten Konten am oder nach dem 1. Januar 2010 unwiderruflich zurückziehen, falls sie aus irgendeiner Quelle5 sämtliche relevanten am oder nach dem
+4. Die Vereinigten Staaten werden den JDS mit Bezug auf die vom Amtshilfegesuch erfassten Konten am oder nach dem 1. Januar 2010 unwiderruflich zurückziehen, falls sie aus irgendeiner Quelle8 sämtliche relevanten am oder nach dem
 18. Februar 2009 eingereichten Auskünfte über 10 000 laufende oder saldierte und
-nicht offengelegte Konten der UBS AG erhalten haben. Die Vereinigten Staaten
-werden die EStV über den Stand der Zahl solcher Offenlegungen regelmässig orientieren.
-
-5
+8
 
 Für die Zwecke dieses Absatzes bedeutet der Begriff «aus irgendeiner Quelle» Kontoauskünfte, welche offengelegt werden (i) im Rahmen des Amtshilfegesuchs, (ii) im Rahmen des Voluntary Disclosure Program des IRS, (iii) aufgrund von der UBS oder der
 EStV zugestellten Zustimmungserklärungen zur Übermittlung von Kontoauskünften an
@@ -154,6 +160,8 @@ wird der IRS soweit möglich Kontoauskünfte einschliessen, welche durch nach de
 
 Doppelbesteuerung
 
+nicht offengelegte Konten der UBS AG erhalten haben. Die Vereinigten Staaten
+werden die EStV über den Stand der Zahl solcher Offenlegungen regelmässig orientieren.
 5. Unter Vorbehalt der Einhaltung von Artikel 4 dieses Abkommens durch die
 UBS AG und unter Vorbehalt der Bestimmungen von Artikel 5 dieses Abkommens
 werden die Vereinigten Staaten den JDS bis spätestens 370 Tage nach der Unterzeichnung dieses Abkommens für diejenigen Konten unwiderruflich zurückziehen,
@@ -193,7 +201,6 @@ Vertragsparteien vernünftigerweise treffen können, um den berechtigten Interes
 des IRS bei der Durchsetzung des US-Steuerrechts nachzukommen.
 2. Jede Vertragspartei kann zu jeder Zeit weitere Konsultationen über die Umsetzung, Interpretation, Anwendung oder Änderung dieses Abkommens verlangen.
 Eine solche Konsultation (im Sinne von Gesprächen oder auf dem Korrespondenzweg) muss innert eines Zeitraums von 30 Tagen seit Empfang eines solchen Ersuchens stattfinden, sofern nicht anders vereinbart.
-3. Erfüllt eine Vertragspartei die in diesem Abkommen eingegangenen Verpflichtungen nicht, so kann die andere Vertragspartei unverzügliche Konsultationen verlangen, mit der Absicht, mit angemessenen Massnahmen die Erfüllung des Abkommens sicherzustellen.
 
 4
 
@@ -202,6 +209,7 @@ Vereinigten Staaten von Amerika betreffend UBS AG. Abk. mit den USA
 
 0.672.933.612
 
+3. Erfüllt eine Vertragspartei die in diesem Abkommen eingegangenen Verpflichtungen nicht, so kann die andere Vertragspartei unverzügliche Konsultationen verlangen, mit der Absicht, mit angemessenen Massnahmen die Erfüllung des Abkommens sicherzustellen.
 4. Wenn 370 Tage nach der Unterzeichnung dieses Abkommens die tatsächlichen
 und noch zu erwartenden Resultate bedeutend abweichen von dem, was zu diesem
 Zeitpunkt berechtigterweise im Hinblick auf den Zweck dieses Abkommen erwartet
@@ -220,7 +228,7 @@ Die ersten öffentlichen Verlautbarungen werden gleichzeitig am 19. August 2009,
 15.30 Uhr, erfolgen. Um eine Beeinträchtigung der Interessen der Steuerbehörden in
 den Vereinigten Staaten und der Schweiz zu vermeiden, kommen die Vertragsparteien überein, den Anhang zu diesem Übereinkommen nicht vor Ablauf von
 90 Tagen seit dem Datum der Unterzeichnung dieses Abkommens öffentlich zu
-diskutieren oder zu veröffentlichen6. Indessen hindert nichts in diesem Abkommen
+diskutieren oder zu veröffentlichen9. Indessen hindert nichts in diesem Abkommen
 die EStV daran, einem bestimmten Kontoinhaber die besonderen Umstände zu
 erläutern, welche einer abschliessenden Entscheidung zugrunde liegen. Solchen
 Personen wird unter Strafandrohung nach schweizerischem Recht untersagt, diese
@@ -231,29 +239,38 @@ Rechte von Drittpersonen
 
 Dieses Abkommen verschafft, unter Vorbehalt der darin bezüglich der UBS AG
 getroffenen Vereinbarungen, keiner Drittperson irgendwelche Rechte oder Vorteile.
-Art. 8
+Art. 7a10
 
-Inkrafttreten
+Kollisionsregeln
 
-Dieses Abkommen tritt mit der Unterzeichnung in Kraft.
-Art. 9
-
-Änderung
-
-Dieses Abkommen kann durch schriftliche Vereinbarung der Vertragsparteien
-geändert werden. Änderungen treten gemäss Artikel 8 des vorliegenden Abkommens in Kraft.
-
-6
+Das Abkommen und dessen Anhang haben zum Zweck der Behandlung des Amtshilfeersuchens Vorrang vor dem bestehenden Doppelbesteuerungsabkommen, seinem Protokoll und dem gegenseitigen Abkommen vom 23. Januar 2003 im Falle
+eines Normkonflikts.
+9
+10
 
 Der Anhang wird der UBS AG unter denselben Geheimhaltungsverpflichtungen bekannt
 gegeben.
+Eingefügt durch Art. 1 Ziff. 4 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
 
 5
 
 0.672.933.612
-Art. 10
+Art. 8
 
 Doppelbesteuerung
+
+Inkrafttreten
+
+Dieses Abkommen tritt mit der Unterzeichnung in Kraft.
+Art. 911
+
+Änderung
+
+Dieses Abkommen kann durch schriftliche Vereinbarung der Vertragsparteien geändert werden. Die Vertragsparteien können die vorläufige Anwendung bis zur
+Genehmigung beschliessen, sofern solche Änderungen gemäss schweizerischem
+Recht einer weiteren Genehmigung bedürfen.
+Art. 10
 
 Dauer und Beendigung
 
@@ -278,14 +295,19 @@ Deputy Commissioner (International)
 Internal Revenue Service
 Large & Mid-Size Business
 
+11
+
 6
+
+Fassung gemäss Art. 1 Ziff. 5 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
 
 Amtshilfegesuch des Internal Revenue Service der
 Vereinigten Staaten von Amerika betreffend UBS AG. Abk. mit den USA
 
 0.672.933.612
 
-Anhang
+Anhang12
 
 Kriterien zur Gewährung von Amtshilfe gemäss
 dem Amtshilfeersuchen
@@ -293,9 +315,8 @@ dem Amtshilfeersuchen
 
 Bekanntlich setzt ein Amtshilfeersuchen üblicherweise die klare Identifikation der betroffenen Person(en) voraus. Indessen brauchen die Namen der
 US-Kunden der UBS AG Schweiz (UBS) im vorliegenden Amtshilfeersuchen nicht erwähnt zu werden, dies im Hinblick auf (i) das ermittelte spezifische Fehlverhalten gewisser einzelner US-Steuerpflichtiger, welche «nonW-9-accounts» bei der UBS in ihrem Namen oder im Namen einer nicht
-operativ tätigen Offshore-Gesellschaft, an welcher sie wirtschaftlich berechtigt waren, innehielten, (ii) die Besonderheiten der in Ziffer 4 der Sachverhaltsdarstellung im Deferred Prosecution Agreement zwischen den Vereinigten Staaten von Amerika und der UBS vom 18. Februar 2009 ( dem «DPA»)
-beschriebenen Gruppe von natürlichen Personen und (iii) in Übereinstimmung mit den im Urteil des Schweizerischen Bundesverwaltungsgerichts
-vom 5. März 2009 genannten Voraussetzungen.
+operativ tätigen Offshore-Gesellschaft, an welcher sie wirtschaftlich berechtigt waren, innehielten, und (ii) die Besonderheiten der in Ziffer 4 der Sachverhaltsdarstellung im Deferred Prosecution Agreement zwischen den Vereinigten Staaten von Amerika und der UBS vom 18. Februar 2009 (dem
+«DPA») beschriebenen Gruppe von natürlichen Personen.
 Demnach und in Übereinstimmung mit Ziffer 4 der Darstellung der Tatsachen im DPA gilt die allgemeine Voraussetzung zur Identifikation der unter
 ein Amtshilfeersuchen fallenden Personen für folgende natürlichen Personen
 als erfüllt:
@@ -309,45 +330,43 @@ dergleichen» dargelegt werden kann.
 
 2.
 
-Die vereinbarten Kriterien zur Bestimmung von «Betrugsdelikten und dergleichen» für dieses auf das bestehende Doppelbesteuerungsabkommen gestützte Ersuchen werden wie folgt definiert:
-A. Bei «undisclosed (non-W-9) custody accounts» und «banking deposit
-accounts» (wie in Ziffer 1.A dieses Anhangs beschrieben), bei denen
-ein begründeter Verdacht besteht, dass die Steuerpflichtigen mit Wohnsitz in den USA Folgendes begingen:
+12
+
+Die vereinbarten Kriterien zur Bestimmung von «Betrugsdelikten und dergleichen» für dieses Ersuchen mit Bezug auf das geltende Doppelbesteuerungsabkommen werden wie folgt definiert:
+
+Bereinigt gemäss Art. 1 Ziff. 6–8 des Prot. vom 31. März 2010, vorläufig angewendet seit
+31. März 2010 (AS 2010 1459).
 
 7
 
 0.672.933.612
+A.
+
+13
+
+14
+
+8
 
 Doppelbesteuerung
 
-a.
-
-B.
-
-7
-
-8
-
-8
-
-Als betrügerisches Verhalten vermutete Handlungen (wie in Ziffer
-10, Absatz 2, erster Satz des Protokolls beschrieben), einschliesslich Handlungen, welche zu einer Verschleierung von Vermögenswerten und einer zu niedrigen Deklaration von Einkommen
-führten, basierend auf einem «Lügengebäude»7 oder dem Einreichen unrichtiger oder falscher Unterlagen. Wo solches Verhalten
-nachgewiesen worden ist, werden Inhaber von Konten mit Vermögenswerten von weniger als CHF 1 Million (mit Ausnahme von
-Konten mit Vermögenswerten von weniger als CHF 250 000.–)
-während des relevanten Zeitraums auch zur Gruppe der unter dieses Ersuchen fallenden US-Personen gezählt; oder
+Bei «undisclosed (non-W-9) custody accounts» und «banking deposit
+accounts» (wie in Ziffer 1.A dieses Anhangs beschrieben), bei denen
+ein begründeter Verdacht besteht, dass die Steuerpflichtigen mit Wohnsitz in den USA Folgendes begingen:
+a. Als betrügerisches Verhalten vermutete Handlungen, einschliesslich
+Handlungen, welche zu einer Verschleierung von Vermögenswerten und einer zu niedrigen Deklaration von Einkommen führten,
+basierend auf einem «Lügengebäude»13 oder dem Einreichen unrichtiger oder falscher Unterlagen. Wo solches Verhalten nachgewiesen worden ist, werden Inhaber von Konten mit Vermögenswerten von weniger als CHF 1 Million (mit Ausnahme von Konten
+mit Vermögenswerten von weniger als CHF 250 000.–) während
+des relevanten Zeitraums auch zur Gruppe der unter dieses Ersuchen fallenden US-Personen gezählt; oder
 b. Fortgesetzte und schwere Steuerdelikte, bei welchen die Schweizerische Eidgenossenschaft gemäss schweizerischem Recht und
-Verwaltungspraxis (wie in Ziffer 10, Absatz 2, dritter Satz des
-Protokolls beschrieben) Auskünfte beschaffen kann, was gestützt
-auf die rechtliche Auslegung der Vertragsparteien Fälle einschliesst, in welchen (i) der in den USA domizilierte Steuerpflichtige die Einreichung eines Formulars W-98 während eines Zeitraums von mindestens 3 Jahren (welcher mindestens ein vom
-Ersuchen umfasstes Jahr einschliesst) unterliess und (ii) das UBSKonto in einer beliebigen Dreijahresperiode, welche mindestens
-ein vom Ersuchen umfasstes Jahr einschliesst, jährliche Durchschnittseinkünfte von mehr als CHF 100 000.– erzielte. Für den
-Zweck dieser Analyse werden die Einkünfte definiert als Bruttoeinkommen (Zinsen und Dividenden) und Kapitalgewinne (welche
-zur Beurteilung der Hauptsache dieses Amtshilfeersuchens als
-50 % der während des relevanten Zeitraums auf den Konten erzielten Bruttoverkaufserlöse berechnet werden).
-Bei «offshore company accounts» (wie in Ziffer 1.B dieses Anhangs
-beschrieben), bei denen ein begründeter Verdacht besteht, dass die
-wirtschaftlich berechtigten Amerikaner Folgendes begingen:
+Verwaltungspraxis Auskünfte beschaffen kann, was gestützt auf
+die rechtliche Auslegung der Vertragsparteien Fälle einschliesst, in
+welchen (i) der in den USA domizilierte Steuerpflichtige die Einreichung eines Formulars W-914 während eines Zeitraums von
+mindestens 3 Jahren (welcher mindestens ein vom Ersuchen umfasstes Jahr einschliesst) unterliess und (ii) das UBS-Konto in einer beliebigen Dreijahresperiode, welche mindestens ein vom Ersuchen umfasstes Jahr einschliesst, jährliche Durchschnittseinkünfte von mehr als CHF 100 000.– erzielte. Für den Zweck
+dieser Analyse werden die Einkünfte definiert als Bruttoeinkommen (Zinsen und Dividenden) und Kapitalgewinne (welche zur
+Beurteilung der Hauptsache dieses Amtshilfeersuchens als 50 %
+der während des relevanten Zeitraums auf den Konten erzielten
+Bruttoverkaufserlöse berechnet werden).
 
 Solche «Lügengebäude» können gestützt auf die Bankunterlagen vorliegen, wenn wirtschaftlich Berechtigte (i) falsche Urkunden verwendeten; (ii) sich eines Handlungsmusters bedienten, welches in den «hypothetischen Fallstudien» im Anhang zum gegenseitigen Abkommen betreffend die Handhabung von Artikel 26 des Doppelbesteuerungsabkommens beschrieben ist (z.B. durch Einschaltung ihnen nahestehender juristischer
 oder natürlicher Personen als Durchlauf oder Strohmänner zur Repatriierung oder anderweitigen Überweisung von Vermögenswerten in den Offshore-Konten); oder (iii) Telefonkarten einsetzten, um die Quelle des Handels zu tarnen. Diese Beispiele sind nicht abschliessend. Je nach den massgeblichen Tatsachen und Umständen kann die EStV auch
@@ -360,26 +379,26 @@ die relevanten Jahre einzuholen).
 Amtshilfegesuch des Internal Revenue Service der
 Vereinigten Staaten von Amerika betreffend UBS AG. Abk. mit den USA
 
-a.
+B.
 
-b.
-
-9
+15
 
 0.672.933.612
 
-Als betrügerisches Verhalten vermutete Handlungen (wie in Ziffer 10, Absatz 2, erster Satz des Protokolls beschrieben), einschliesslich Handlungen, welche zu einer Verschleierung von
-Vermögenswerten und einer zu niedrigen Deklaration von Einkommen führten, basierend auf einem «Lügengebäude»9 oder dem
-Einreichen unrichtiger oder falscher Unterlagen, mit Ausnahme
-von US wirtschaftlich Berechtigten von Konten von OffshoreGesellschaften, welche während des relevanten Zeitraums Vermögenswerte von weniger als CHF 250 000.– innehielten; oder
-Fortgesetzte und schwere Steuerdelikte, bei welchen die Schweizerische Eidgenossenschaft gemäss schweizerischem Recht und
-Verwaltungspraxis (wie in Ziffer 10, Absatz 2, dritter Satz des
-Protokolls beschrieben) Auskünfte beschaffen kann, was gestützt
-auf die rechtliche Auslegung der Vertragsparteien Fälle einschliesst, in welchen es die US-Person trotz Aufforderung der
-EStV zu beweisen unterliess, dass die Person ihre steuerrechtlichen Meldepflichten in Bezug auf ihre Interessen an solchen Offshore-Gesellschaften erfüllte (d.h. durch Ermächtigung der EStV,
-beim IRS Kopien der FBAR-Erklärungen des Steuerpflichtigen für
-die relevanten Jahre einzuholen). Bei Fehlen einer solchen Bestätigung wird die Eidgenössische Steuerverwaltung Auskunft erteilen, sofern (i) das Konto der Offshore-Gesellschaft während eines
-längeren Zeitraums bestand (d.h. mindestens 3 Jahre, einschliesslich eines vom Ersuchen umfassten Jahres) und (ii) es in einer be-
+Bei «offshore company accounts» (wie in Ziffer 1.B dieses Anhangs
+beschrieben), bei denen ein begründeter Verdacht besteht, dass die
+wirtschaftlich berechtigten Amerikaner Folgendes begingen:
+a. Als betrügerisches Verhalten vermutete Handlungen, einschliesslich Handlungen, welche zu einer Verschleierung von Vermögenswerten und einer zu niedrigen Deklaration von Einkommen führten, basierend auf einem «Lügengebäude»15 oder dem Einreichen
+unrichtiger oder falscher Unterlagen, mit Ausnahme von US wirtschaftlich Berechtigten von Konten von Offshore-Gesellschaften,
+welche während des relevanten Zeitraums Vermögenswerte von
+weniger als CHF 250 000.– innehielten; oder
+b. Fortgesetzte und schwere Steuerdelikte, bei welchen die Schweizerische Eidgenossenschaft gemäss schweizerischem Recht und
+Verwaltungspraxis Auskünfte beschaffen kann, was gestützt auf
+die rechtliche Auslegung der Vertragsparteien Fälle einschliesst, in
+welchen es die US-Person trotz Aufforderung der EStV zu beweisen unterliess, dass die Person ihre steuerrechtlichen Meldepflichten in Bezug auf ihre Interessen an solchen OffshoreGesellschaften erfüllte (d.h. durch Ermächtigung der EStV, beim
+IRS Kopien der FBAR-Erklärungen des Steuerpflichtigen für die
+relevanten Jahre einzuholen). Bei Fehlen einer solchen Bestätigung wird die Eidgenössische Steuerverwaltung Auskunft erteilen,
+sofern (i) das Konto der Offshore-Gesellschaft während eines längeren Zeitraums bestand (d.h. mindestens 3 Jahre, einschliesslich
 
 Solche «Lügengebäude» können vorliegen, wenn aus den Bankunterlagen hervorgeht,
 dass die wirtschaftlich Berechtigten in dauernder Weise die Verwaltung und Anlage der
@@ -403,8 +422,7 @@ weitere Tätigkeiten als «Lügengebäude» qualifizieren.
 
 Doppelbesteuerung
 
-liebigen Dreijahresperiode, welche mindestens ein vom Ersuchen
-umfasstes Jahr einschliesst, jährliche Durchschnittseinkünfte von
+eines vom Ersuchen umfassten Jahres) und (ii) es in einer beliebigen Dreijahresperiode, welche mindestens ein vom Ersuchen umfasstes Jahr einschliesst, jährliche Durchschnittseinkünfte von
 mehr als CHF 100 000.– erzielte. Für den Zweck dieser Analyse
 werden die Einkünfte definiert als Bruttoeinkommen (Zins und
 Dividenden) und Kapitalgewinne (welche zur Beurteilung der
