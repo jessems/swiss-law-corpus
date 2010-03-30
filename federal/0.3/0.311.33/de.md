@@ -4,8 +4,8 @@ sr: "0.311.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/42/187_207_202"
 title: "Internationales Übereinkommen vom 30. September 1921 zur Unterdrückung des Frauen- und Kinderhandels (mit Schlussakte)"
 lang: "de"
-version: "2007-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20070131/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20070131-de-pdf-a.pdf"
+version: "2010-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/42/187_207_202/20100331/de/pdf-a/fedlex-data-admin-ch-eli-cc-42-187_207_202-20100331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19252
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Januar 1926
 In Kraft getreten für die Schweiz am 1. Februar 1926
 
-(Stand am 31. Januar 2007)
+(Stand am 31. März 2010)
 
 Südafrika, Albanien, Australien, Österreich, Belgien, Brasilien, Grossbritannien,
 Kanada, Chile, Kolumbien, Costa-Rica, Estland, Griechenland, Italien, Japan,
@@ -39,23 +39,18 @@ zu ihren Bevollmächtigten ernannt:
 (Es folgen die Namen der Bevollmächtigten)
 die nach Mitteilung ihrer in guter und gehöriger Form befundenen Vollmachten
 folgende Bestimmungen vereinbart haben:
-Art. 1
-Die Vertragsstaaten verpflichten sich, soweit sie noch nicht Vertragsteile des Abkommens vom 18. Mai 19045 und des Übereinkommens vom 4. Mai 19106 sind, ihre
+
 BS 12 37; BBl 1924 III 1036
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischenAusgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
+Ausgabe dieser Sammlung.
 2
-AS 42 179. Die Genehmigung wurde wirksam am 1. Febr. 1926, d. h. mit dem Inkrafttreten des BG vom 30. Sept. 1925 betreffend die Bestrafung des Frauen- und Kinderhandels
-sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen [AS 42 9.
-BS 3 203 Art. 398 Abs. 2 Bst. m], heute ersetzt durch das Strafgesetzbuch (StGB – SR
-311.0).
+AS 42 179. Die Genehmigung wurde wirksam am 1. Febr. 1926, d. h. mit dem Inkrafttreten des BG vom 30. Sept. 1925 betreffend die Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen
+[AS 42 9. BS 3 203 Art. 398 Abs. 2 Bst. m], heute ersetzt durch das Strafgesetzbuch
+(StGB – SR 311.0).
 3
 SR 0.311.31
 4
-SR 0.311.32
-5
-SR 0.311.31
-6
 SR 0.311.32
 
 1
@@ -64,6 +59,8 @@ SR 0.311.32
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Art. 1
+Die Vertragsstaaten verpflichten sich, soweit sie noch nicht Vertragsteile des Abkommens vom 18. Mai 19045 und des Übereinkommens vom 4. Mai 19106 sind, ihre
 Ratifikationen oder ihre Beitrittserklärungen in bezug auf diese Akte möglichst bald
 in der in dem Abkommen und dem Übereinkommen vorgesehenen Form zu übermitteln.
 Art. 2
@@ -84,27 +81,29 @@ Worte «vollendetes zwanzigstes Lebensjahr» ersetzt durch die Worte «vollendet
 einundzwanzigstes Lebensjahr».
 Art. 6
 Die Vertragsstaaten verpflichten sich, falls noch keine gesetzlichen oder Verwaltungsmassnahmen wegen der Zulassung und Überwachung der Agenturen und
-Büros für Stellenvermittlung ergangen sind, derartige Bestimmungen zu erlassen,
-um Frauen und Kinder, die in einem andern Lande Arbeit suchen, zu schützen.11
 
+5
+6
 7
 8
 9
 10
-11
 
 2
 
+SR 0.311.31
+SR 0.311.32
 SR 0.311.32
 SR 0.311.32
 SR 0.311.32
 SR 0.311.32 am Schluss.
-Siehe heute das BG vom 6. Okt. 1989 über die Arbeitsvermittlung und den Personalverleih (SR 823.11) und die zugehörige V vom 16. Jan. 1991 (SR 823.111).
 
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
+Unterdrückung des Frauen- und Kinderhandels. Übereink. von 1921
 
 0.311.33
 
+Büros für Stellenvermittlung ergangen sind, derartige Bestimmungen zu erlassen,
+um Frauen und Kinder, die in einem andern Lande Arbeit suchen, zu schützen.11
 Art. 7
 Die Vertragsstaaten verpflichten sich, im Ein- und Auswanderungsdienste Verwaltungs- und gesetzliche Massnahmen zur Bekämpfung des Frauen- und Kinderhandels zu treffen. Insbesondere werden sie Bestimmungen erlassen, um die auf Auswandererschiffen reisenden Frauen und Kinder nicht nur bei der Abfahrt und bei der
 Ankunft, sondern auch während der Überfahrt zu schützen; ferner werden sie dafür
@@ -118,7 +117,7 @@ unterzeichnet werden.
 Art. 9
 Dieses Übereinkommen bedarf der Ratifikation. Die Ratifikationsurkunden sind dem
 Generalsekretär des Völkerbundes zu übermitteln, der von ihrem Empfang den
-andern Mitgliedern des Völkerbundes und den zur Unterzeichnung des Übereinkommens zugelassenen Staaten Kenntnis gibt. Die Ratiflikationsurkunden sollen im
+andern Mitgliedern des Völkerbundes und den zur Unterzeichnung des Übereinkommens zugelassenen Staaten Kenntnis gibt. Die Ratifikationsurkunden sollen im
 Archiv des Sekretariates12 hinterlegt werden.
 Gemäss den Vorschriften des Artikels 18 des Völkerbundsvertrages13 wird der
 Generalsekretär dieses Übereinkommen eintragen, sobald die Hinterlegung der
@@ -129,14 +128,13 @@ Mitglieder des Völkerbundes, die dieses Übereinkommen nicht vor dem 1. April
 Das gleiche gilt für die nicht dem Bunde angehörenden Staaten, denen dieses Übereinkommen auf Beschluss des Völkerbundsrats amtlich mitgeteilt werden kann.
 Die Beitrittserklärungen sind dem Generalsekretär des Bundes14 anzuzeigen, der alle
 beteiligten Mächte unter Angabe des Tages der Anzeige davon verständigen wird.
-Art. 11
-Dieses Übereinkommen tritt für jeden Teil mit dem Tage der Hinterlegung seiner
-Ratifikationsurkunde oder seiner Beitrittserklärung in Kraft.
 
+11
 12
 13
 14
 
+Siehe heute das BG vom 6. Okt. 1989 über die Arbeitsvermittlung und den Personalverleih (SR 823.11) und die zugehörige V vom 16. Jan. 1991 (SR 823.111).
 Nach der Auflösung des Völkerbundes ist das Generalsekretariat der Vereinten Nationen
 mit den hier erwähnten Funktionen betraut (vgl. BBl 1946 II 1222 1227 ff.).
 [AS 36 6531]
@@ -149,6 +147,9 @@ mit den hier erwähnten Funktionen betraut (vgl. BBl 1946 II 1222 1227 ff.).
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Art. 11
+Dieses Übereinkommen tritt für jeden Teil mit dem Tage der Hinterlegung seiner
+Ratifikationsurkunde oder seiner Beitrittserklärung in Kraft.
 Art. 12
 Dieses Übereinkommen kann von jedem Bundesmitgliede oder von jedem Staate,
 der Vertragsteil dieses Übereinkommens ist, unter Einhaltung einer Kündigungsfrist
@@ -158,7 +159,7 @@ Die Kündigung wird wirksam nach Ablauf eines Jahres, gerechnet von dem Tage
 der Anzeige an den Generalsekretär und gilt nur für den Staat, der sie erklärt hat.
 Art. 13
 Der Generalsekretär des Völkerbundes16 wird ein Verzeichnis aller Vertragsteile
-führen, die dieses Übereinkommen unterzeichnet, ratifliziert oder gekündigt haben
+führen, die dieses Übereinkommen unterzeichnet, ratifiziert oder gekündigt haben
 oder ihm beigetreten sind. Dieses Verzeichnis wird jederzeit den Bundesmitgliedern
 zugänglich sein; es wird gemäss den Weisungen des Rates so oft als möglich veröffentlicht werden.
 Art. 14
@@ -183,7 +184,7 @@ mit den hier erwähnten Funktionen betraut (vgl. BBl 1946 II 1222 1227 ff.).
 Siehe Fussnote 1 zu Art. 9.
 Siehe Fussnote 1 zu Art. 9.
 
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
+Unterdrückung des Frauen- und Kinderhandels. Übereink. von 1921
 
 0.311.33
 
@@ -264,7 +265,7 @@ Frauen- und Kinderhandels warnen und zugleich die Stellen angeben, wo sie Unterk
 
 SR 0.311.32 am Schluss
 
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
+Unterdrückung des Frauen- und Kinderhandels. Übereink. von 1921
 
 0.311.33
 
@@ -307,9 +308,6 @@ eine internationale Frauenvereinigung;
 3.
 
 die folgenden internationalen Vereinigungen, einzeln oder insgesamt:
-a) die jüdische Vereinigung zum Schutze junger Mädchen;
-b) die internationale katholische Vereinigung zum Schutze des jungen
-Mädchens;
 
 [AS 36 653]
 
@@ -319,9 +317,15 @@ Mädchens;
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-c)
+a)
+b)
 
+die jüdische Vereinigung zum Schutze junger Mädchen;
+die internationale katholische Vereinigung zum Schutze des jungen
+Mädchens;
 den Bund der nationalen Vereinigungen der Freundinnen junger Mädchen.
+
+c)
 
 Die beratende Kommission tritt je nach Bedürfnis auf Einladung des Völkerbundsrates zusammen.
 Die Auslagen jedes Vertreters trägt der Staat oder die Vereinigung, den oder die er
@@ -354,14 +358,13 @@ der französischen Regierung übermittle, die in ihren Archiven das Abkommen von
 1904 und das Übereinkommen von 1910 aufbewahrt.
 Beglaubigte Abschriften werden den Mitgliedern des Völkerbundes und den an der
 Konferenz vertretenen Staaten zugestellt.
-
 22
 
 8
 
 Siehe Fussnote in Abs. 1 von Art. 9 des Übereinkommens.
 
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
+Unterdrückung des Frauen- und Kinderhandels. Übereink. von 1921
 
 0.311.33
 
@@ -376,7 +379,7 @@ Originalausfertigungen.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich des Übereinkommens am 31. Januar 200723
+Geltungsbereich am 31. März 201023
 Vertragsstaaten
 
 Ratifikation
@@ -395,7 +398,7 @@ Belgien
 Brasilien
 Bulgarien
 Chile
-China*
+China
 Hongkong1
 Macau2
 Dänemark
@@ -421,7 +424,6 @@ Luxemburg
 Madagaskar
 Malawi
 Malta
-Mauritius
 
 10. April
 13. April
@@ -461,13 +463,12 @@ Mauritius
 18. Februar
 25. Februar
 24. März
-18. Juli
 
 23
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
 1935 B
 1932 B
@@ -507,7 +508,6 @@ In-Kraft-Treten
 1963 B
 1966 B
 1967 N
-1969 N
 
 10. April
 13. April
@@ -547,10 +547,9 @@ In-Kraft-Treten
 18. Februar
 25. Februar
 21. September
-12. März
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 1935
 1932
@@ -590,11 +589,10 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 1963
 1966
 1964
-1968
 
 0.311.33
 
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
+Unterdrückung des Frauen- und Kinderhandels. Übereink. von 1921
 
 Vertragsstaaten
 
@@ -602,6 +600,7 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Mauritius
 Mazedonien
 Mexiko
 Monaco
@@ -639,6 +638,7 @@ Türkei
 Ungarn
 Uruguay
 
+18. Juli
 18. Januar
 10. Mai
 18. Juli
@@ -676,8 +676,9 @@ Uruguay
 25. April
 21. Oktober
 
-In-Kraft-Treten
+Inkrafttreten
 
+1969 N
 1994 N
 1932 B
 1931 B
@@ -715,7 +716,8 @@ In-Kraft-Treten
 1925
 1924 B
 
-17. September
+12. März
+17. November
 10. Mai
 18. Juli
 3. Juni
@@ -752,6 +754,7 @@ In-Kraft-Treten
 25. April
 21. Oktober
 
+1968
 1991
 1932
 1931
@@ -804,13 +807,11 @@ Nachfolgeerklärung (N)
 Vereinigtes Königreich
 Falklandinseln
 Gibraltar
-Inseln unter dem Winde
 Zypern
 
 28. Juni
 8. Mai
 18. September
-7. März
 16. Mai
 
 *
@@ -818,60 +819,41 @@ Zypern
 
 2
 
-In-Kraft-Treten
+Inkrafttreten
 
 1922
 1924 B
 1922 B
-1924 B
 1963 N
 
 28. Juni
 8. Mai
 18. September
-7. März
 16. August
 
 1922
 1924
 1922
-1924
 1960
 
 Vorbehalte und Erklärungen siehe hiernach.
-Vom 18. September 1922 bis zum 30. Juni 1997 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
-dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung von 19. Dezember 1984
-bleiben die jenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in
+Vom 18. September 1922 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesisch-britischen Erklärung von 19. Dezember 1984
+bleiben diejenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in
 Hongkong anwendbar waren, auch in der SAR Hongkong anwendbar.
 Vom 11. August 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund
-einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember
-1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 30. Dezember 1985 ist das Übereinkommen
-seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 30. Dezember 1985 ist das Übereinkommen seit
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 
 Vorbehalte und Erklärungen
-China
-Bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesisch-britischen Erklärung von 19. Dez. 1984 bleiben die
-jenigen Abkommen, welche vor der Rückgabe an die Volksrepublik China in Hongkong anwendbar waren, auch in der SAR Hongkong anwendbar.
 Indien
 Indien behält sich das volle Recht vor, an Stelle der im Abschnitt B des Schlussprotokolls des Übereinkommens vom 4. Mai 191024 und in Artikel 5 des Übereinkommens von 1921 vorgeschriebenen Altersgrenze das Alter von 16 Jahren oder jedes
 höhere Alter, das später bestimmt werden könnte, einzusetzen.
 Irak
 Die irakische Regierung behält sich das Recht vor, die Altersgrenze tiefer anzusetzen, als es in Artikel 5 des Übereinkommens geschehen ist.
-
-24
-
-12
-
-SR 0.311.32 am Schluss
-
-Unterdrückung des Frauen- und Kinderhandels – Übereink. von 1921
-
-0.311.33
-
 Italien
 Mit dem Vorbehalt, dass die in Artikel 5 vorgesehene Altersgrenze der eingeborenen
 Frauen und Kinder vom vollendeten 21. Jahr auf das vollendete 16. Jahr herabgesetzt werde.
@@ -880,15 +862,10 @@ Gleicher Vorbehalt wie Indien.
 Thailand
 Mit Vorbehalten in bezug auf die im Abschnitt B des Schlussprotokolls des Übereinkommens von 191025 und in Artikel 5 des gegenwärtigen Übereinkommens
 vorgesehene Altersgrenze, soweit es die thailändischen Staatsangehörigen betrifft.
-
+24
 25
 
+12
+
 SR 0.311.32 am Schluss
-
-13
-
-0.311.33
-
-14
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
+SR 0.311.32 am Schluss
