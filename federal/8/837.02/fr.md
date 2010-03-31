@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100301-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er mars 2010)
+du 31 août 1983 (Etat le 1er avril 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1584,7 +1584,7 @@ tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 Abrogé par l’art. 6 al. 3 de l’O du 24 mars 1993 concernant l’arrêté fédéral sur les
-mesures en matière d’assurance-chômage [RO 1993 1268]. Nouvelle teneur selon le ch. I
+mesures en matière d’assurance-chômage (RO 1993 1268). Nouvelle teneur selon le ch. I
 de l’O du 11 déc. 1995 (RO 1996 295).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
@@ -2322,9 +2322,9 @@ b.
 trois jours d’attente dès la 7e période de décompte.
 
 3 Lorsque le Conseil fédéral prolonge la durée maximale de l’indemnisation (art. 35,
-
 al. 2, LACI, et 57b OACI), on déduit de la perte de travail à prendre en considération
 un jour d’attente pour chaque période de décompte.184
+
 Art. 51
 
 Pertes de travail consécutives à des mesures prises par les autorités
@@ -2367,8 +2367,8 @@ tés sont consécutives à des circonstances dont l’employeur est responsable.
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 184 Introduit par le ch. I de l’O du 19 sept. 2003 (RO 2003 3491). Nouvelle teneur selon le
-ch. I de l'O du 11 fév. 2009, en vigueur du 1er avril 2009 au 31 mars 2011
-(RO 2009 1027).
+ch. I de l'O du 5 mars 2010, en vigueur du 1er avril 2010 au 31 déc. 2011
+(RO 2010 887).
 
 34
 
@@ -2550,7 +2550,7 @@ Durée maximale de l’indemnisation
 (art. 35, al. 2, LACI)
 
 La durée maximale de l’indemnisation en cas de réduction de l’horaire de travail est
-prolongée de six périodes de décomptes.
+prolongée de douze périodes de décomptes.
 Art. 58
 
 Délai de préavis
@@ -2563,13 +2563,14 @@ ment de trois jours lorsque l’employeur prouve que la réduction de l’horair
 
 journalière des commandes et qu’il n’est pas possible de travailler pour constituer un
 stock, la réduction de l’horaire de travail peut être encore annoncée immédiatement
-avant qu’elle ne commence, au besoin, par téléphone. L’employeur est tenu de confirmer immédiatement par écrit la communication téléphonique.
+
 188
 189
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
-Introduit pa le ch. I de l'O du 11 fév. 2009, en vigueur du 1er avril 2009 au 31 mars 2011
-(RO 2009 1027).
+Introduit pa le ch. I de l'O du 11 fév. 2009 (RO 2009 1027). Nouvelle teneur selon le
+ch. I de l'O du 5 mars 2010, en vigueur du 1er avril 2010 au 31 déc. 2011
+(RO 2010 887).
 
 37
 
@@ -2577,6 +2578,7 @@ Introduit pa le ch. I de l'O du 11 fév. 2009, en vigueur du 1er avril 2009 au 3
 
 Assurance-chômage
 
+avant qu’elle ne commence, au besoin, par téléphone. L’employeur est tenu de confirmer immédiatement par écrit la communication téléphonique.
 3 Il en va de même des autres cas dans lesquels l’employeur a été empêché de donner le préavis dans le délai imparti.
 4 Lorsqu’un employeur a annoncé tardivement et sans excuse valable la réduction de
 
@@ -2639,15 +2641,14 @@ l’horaire de travail auprès d’une autre caisse que s’il remplit l’une d
 4 Le SECO peut autoriser un changement de caisse si l’employeur prouve que l’an-
 
 cienne caisse n’est pas en mesure de régler le cas d’indemnisation conformément
-aux prescriptions ou qu’elle a commis de graves erreurs dans le règlement d’un cas
-d’indemnisation précédent.
-
 38
 
 837.02
 
 OACI
 
+aux prescriptions ou qu’elle a commis de graves erreurs dans le règlement d’un cas
+d’indemnisation précédent.
 5 Sur demande de la nouvelle caisse, l’ancienne caisse lui fournit toutes les indica-
 
 tions nécessaires, notamment le nombre de périodes de décompte pour lesquelles des
@@ -3998,7 +3999,7 @@ Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par l’art. 13 de l’O
 du 19 nov. 2003 sur le financement de l’assurance-chômage, avec effet au 1er juillet 2003
-(RS 837.141).
+(RO 2003 4863).
 Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097).
 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Abrogé par le ch. I de l’O du
 15 nov. 2000 (RO 2000 3097).
@@ -4518,7 +4519,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 314 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 315 Nouvelle teneur selon l’art. 35 ch. 4 de l’O du 22 mai 2002 sur l’introduction de la libre
-circulation des personnes (RS 142.203).
+circulation des personnes (RO 2002 1741).
 316 Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
 (RO 2002 1094).
 
@@ -5315,6 +5316,16 @@ Augmentation
 
 Durée de validité
 
+Canton de Berne
+Région de Moutier
+
+30 ans et plus
+
+120
+
+1er avril 2010–
+30 septembre 2010
+
 Canton du Jura
 
 30 ans et plus
@@ -5345,8 +5356,9 @@ Canton de Vaud
 363
 
 Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon le
-ch. I des O du 14 oct. 2009 (RO 2009 5267), du 11 nov. 2009 (RO 2009 5859)
-et du 17 fév. 2010, en vigueur depuis le 1er mars 2010 (RO 2010 669).
+ch. I des O du 14 oct. 2009 (RO 2009 5267), du 11 nov. 2009 (RO 2009 5859),
+du 17 fév. 2010 (RO 2010 669) et du 5 mars 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 1055).
 
 79
 
