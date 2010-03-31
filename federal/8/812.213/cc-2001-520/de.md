@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/520"
 title: "Medizinprodukteverordnung vom 17. Oktober 2001 (MepV)"
 short: "MepV"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20081001-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/520/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-520-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,18 +15,20 @@ Medizinprodukteverordnung
 812.213
 
 (MepV)
-vom 17. Oktober 2001 (Stand am 1. Oktober 2008)
+vom 17. Oktober 2001 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 2 Absatz 2, 4 Absatz 2, 45 Absatz 3, 46 Absatz 2, 47
-Absatz 2, 48, 49 Absatz 2, 50 Absatz 1, 51 und 82 des Heilmittelgesetzes
+gestützt auf die Artikel 2 Absatz 2, 4 Absatz 2, 45 Absatz 3, 46 Absatz 2,
+47 Absatz 2, 48, 49 Absatz 2, 50 Absatz 1, 51 und 82 des Heilmittelgesetzes
 vom 15. Dezember 20001 (HMG),
 auf Artikel 21 Ziffer 2 des Elektrizitätsgesetzes vom 24. Juni 19022,
-auf Artikel 9 Absatz 1 Buchstabe b des Bundesgesetzes vom 9. Juni 19773
-über das Messwesen
-und auf Artikel 37 des Strahlenschutzgesetzes vom 22. März 19914
-sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19955
-über die technischen Handelshemmnisse,
+auf Artikel 9 Absatz 1 Buchstabe b des Bundesgesetzes vom 9. Juni 19773 über
+das Messwesen,
+auf Artikel 4 des Bundesgesetzes vom 19. März 19764 über die Sicherheit
+von technischen Einrichtungen und Geräten
+und auf Artikel 37 des Strahlenschutzgesetzes vom 22. März 19915
+sowie in Ausführung des Bundesgesetzes vom 6. Oktober 19956 über
+die technischen Handelshemmnisse,7
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -34,28 +36,25 @@ Art. 1
 
 Medizinprodukte
 
-1 Medizinprodukte sind einzeln oder miteinander verbunden verwendete Instrumen-
+1 Medizinprodukte
 
-te, Apparate, Vorrichtungen, Stoffe oder andere medizinisch-technische Gegenstände, einschliesslich der eingesetzten Software sowie des Zubehörs, welche zur
-Anwendung beim Menschen bestimmt sind und deren bestimmungsgemässe Hauptwirkung im oder am menschlichen Körper nicht durch pharmakologische, immunologische oder metabolische Mittel erreicht wird, deren Wirkungsweise durch solche
-Mittel aber unterstützt werden kann und die dazu dienen, beim Menschen:
+sind einzeln oder miteinander verbunden verwendete Instrumente, Apparate, Vorrichtungen, Software, Stoffe, Zubehör oder andere medizinisch-technische Gegenstände, einschliesslich der speziell zur Anwendung für
+diagnostische oder therapeutische Zwecke bestimmten und für ein einwandfreies
+Funktionieren des Medizinprodukts eingesetzten Software:
 a.
 
-Krankheiten zu erkennen, zu verhüten, zu überwachen, zu behandeln oder zu
-lindern;
+die zur Anwendung beim Menschen bestimmt sind;
 
 b.
 
-Verletzungen oder Behinderungen zu erkennen, zu überwachen, zu behandeln oder zu lindern oder Behinderungen zu kompensieren;
+deren bestimmungsgemässe Hauptwirkung im oder am menschlichen Körper
+nicht durch pharmakologische, immunologische oder metabolische Mittel
+erreicht wird, deren Wirkungsweise durch solche Mittel aber unterstützt
+werden kann; und
 
 c.
 
-den anatomischen Aufbau zu untersuchen oder zu verändern, Teile des anatomischen Aufbaus zu ersetzen oder einen physiologischen Vorgang zu
-untersuchen, zu verändern oder zu ersetzen;
-
-d.
-
-die Empfängnis zu regeln oder Diagnosen im Zusammenhang mit der Empfängnis zu stellen.
+die dazu dienen:
 
 AS 2001 3487
 1
@@ -65,15 +64,34 @@ SR 734.0
 3
 SR 941.20
 4
-SR 814.50
+SR 819.1
 5
+SR 814.50
+6
 SR 946.51
+7
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
 1
 
 812.213
+1.
+2.
+3.
+4.
 
 Heilmittel
+
+Krankheiten zu erkennen, zu verhüten, zu überwachen, zu behandeln
+oder zu lindern,
+Verletzungen oder Behinderungen zu erkennen, zu überwachen, zu
+behandeln oder zu lindern oder Behinderungen zu kompensieren,
+den anatomischen Aufbau zu untersuchen oder zu verändern, Teile des
+anatomischen Aufbaus zu ersetzen oder einen physiologischen Vorgang
+zu untersuchen, zu verändern oder zu ersetzen,
+die Empfängnis zu regeln oder Diagnosen im Zusammenhang mit der
+Empfängnis zu stellen.8
 
 2 Sie werden unterteilt in:
 
@@ -114,8 +132,7 @@ zur Überwachung therapeutischer Massnahmen.
 
 a.
 
-deren Betrieb auf eine elektrische Energiequelle oder eine andere als die
-unmittelbar durch den menschlichen Körper oder die Schwerkraft erzeugte
+deren Betrieb auf eine elektrische Energiequelle oder eine andere als die unmittelbar durch den menschlichen Körper oder die Schwerkraft erzeugte
 Energie angewiesen ist;
 
 b.
@@ -131,6 +148,36 @@ dazu bestimmt sind, nach dem Eingriff dort zu bleiben.
 5 Klassische Medizinprodukte sind Medizinprodukte, die weder aktive implantier-
 
 bare Medizinprodukte noch Medizinprodukte für die In-vitro-Diagnostik sind.
+
+8
+
+2
+
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Medizinprodukteverordnung
+
+Art. 1a9
+
+812.213
+
+Sonderanfertigungen
+
+1 Sonderanfertigungen sind Medizinprodukte, die für eine bestimmte Patientin oder
+
+einen bestimmten Patienten hergestellt werden.
+2 Sie
+
+müssen nach schriftlicher Verordnung und unter der Verantwortung einer
+beruflich entsprechend qualifizierten Person hergestellt werden.
+
+3 Das Verfahren der Konformitätsbewertung richtet sich nach Anhang 3.
+4 Serienmässig
+
+hergestellte Medizinprodukte, die aufgrund einer spezifischen
+Anforderung der anwendenden Fachperson angepasst werden müssen, gelten nicht
+als Sonderanfertigungen.
 Art. 2
 
 Ausnahmen vom Geltungsbereich
@@ -141,36 +188,44 @@ devitalisiertes menschliches Gewebe verwendet wurde oder die solches Gewebe enth
 2 Diese Verordnung gilt in Bezug auf die klassischen und die aktiven implantierba-
 
 ren Medizinprodukte nicht für:
-a.
-
-2
-
-menschliches Blut, Produkte aus menschlichem Blut, menschliches Plasma
-oder Blutzellen menschlichen Ursprungs bzw. Produkte, die zum Zeitpunkt
-des Inverkehrbringens Blut, Blutprodukte, -plasma oder -zellen menschlichen Ursprungs enthalten, ausser es handle sich dabei um Stoffe, die –
-gesondert verwendet – als Arzneimittelbestandteil oder Arzneimittel aus
-menschlichem Blut oder Blutplasma im Sinne des Artikels 1 der Richtlinie
-
-Medizinprodukteverordnung
-
-812.213
-
-89/381/EWG6 betrachtet werden und die in Ergänzung zu dem Produkt eine
-Wirkung auf den menschlichen Körper entfalten können;
-b.
-
-vitale Organe, Gewebe oder Zellen menschlichen Ursprungs bzw. Produkte,
-die zum Zeitpunkt des Inverkehrbringens vitale Gewebe oder Zellen
-menschlichen Ursprungs enthalten;
-
+a.10 menschliches Blut, Produkte aus menschlichem Blut, menschliches Plasma
+oder Blutzellen menschlichen Ursprungs beziehungsweise Produkte, die
+zum Zeitpunkt des Inverkehrbringens Blut, Blutprodukte, -plasma oder
+-zellen menschlichen Ursprungs enthalten, ausser es handle sich dabei um
+Stoffe, die – gesondert verwendet – als Arzneimittelbestandteil oder Arzneimittel aus menschlichem Blut oder Blutplasma im Sinne des Artikels 1
+der Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom
+6. November 200111 zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel gelten und die in Ergänzung zu dem Produkt eine Wirkung
+auf den menschlichen Körper entfalten können;
+b.12 vitale Organe, Gewebe oder Zellen menschlichen Ursprungs beziehungsweise Transplantatprodukte;
 c.
+
+9
+10
+11
+
+12
 
 Organe, Gewebe oder Zellen tierischen Ursprungs, es sei denn, ein Produkt
 wird unter Verwendung von devitalisiertem tierischem Gewebe oder von
 devitalisierten Produkten hergestellt, die aus tierischem Gewebe gewonnen
 wurden.
 
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 311 vom 28.11.2001, S. 67; zuletzt geändert durch die Richtlinie
+2009/53/EG, ABl. L 168 vom 30.6.2009, S. 33. Die Texte der in dieser Verordnung
+erwähnten Richtlinien und Verordnungen können beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistr. 29, 8400 Winterthur bezogen oder unter der Internetadresse http://eur-lex.europa.eu/de/treaties/index.htm abgerufen werden.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+3
+
+812.213
 Art. 3
+
+Heilmittel
 
 Begriffe
 
@@ -185,53 +240,56 @@ verwenden sind;
 
 b.
 
-Sonderanfertigung: ein nicht serienmässig hergestelltes Medizinprodukt, das
-nach schriftlicher Verordnung und unter der Verantwortung einer beruflich
-entsprechend qualifizierten Person für eine mit Namen genannte Patientin
-oder einen mit Namen genannten Patienten angefertigt wird;
+…13
 
+bbis.14 betriebsintern hergestelltes Medizinprodukt: ein Medizinprodukt, das nur
+für die Anwendung im herstellenden Betrieb oder in einem Partnerbetrieb,
+der in das Qualitätssicherungssystem des herstellenden Betriebs eingebunden ist, vorgesehen ist;
+bter.15 System und Behandlungseinheit: Zusammenstellung mehrerer klassischer
+Medizinprodukte, für welche die Konformitätserklärungen vorliegen und die
+innerhalb der Zweckbestimmung zusammengestellt werden, die von der entsprechenden Person, die sie erstmals in Verkehr gebracht hat, vorgesehen
+ist;
 c.
 
 Leistungsbewertung: das Erbringen des Nachweises, dass ein Medizinprodukt für die In-vitro-Diagnostik unter normalen Einsatzbedingungen die leistungsrelevanten Anforderungen erreicht;
 
 d.
 
-schwerwiegendes Vorkommnis: Ereignis im Zusammenhang mit einem
-Medizinprodukt, das auf eine Funktionsstörung, Änderung wesentlicher
-Merkmale, unsachgemässe Kennzeichnung oder Gebrauchsanweisung des
-Produktes zurückzuführen ist und das zum Tod oder zu einer schwerwiegenden Beeinträchtigung des Gesundheitszustandes von Patientinnen oder
-Patienten, von Anwenderinnen oder Anwendern oder von Dritten geführt hat
-oder hätte führen können;
+schwerwiegendes Vorkommnis: Ereignis im Zusammenhang mit einem Medizinprodukt, das auf eine Funktionsstörung, Änderung wesentlicher Merkmale, unsachgemässe Kennzeichnung oder Gebrauchsanweisung des Produktes zurückzuführen ist und das zum Tod oder zu einer schwerwiegenden
+Beeinträchtigung des Gesundheitszustandes von Patientinnen oder Patienten,
+von Anwenderinnen oder Anwendern oder von Dritten geführt hat oder hätte
+führen können;
 
-e.7 Vertragsstaat: Staat, mit dem die Schweiz eine völkerrechtliche Vereinbarung zur gegenseitigen Anerkennung von Konformitätsbewertungen und
+e.16 Vertragsstaat: Staat, mit dem die Schweiz eine völkerrechtliche Vereinbarung zur gegenseitigen Anerkennung von Konformitätsbewertungen und
 -verfahren für Medizinprodukte geschlossen hat;
+f.17 Drittstaat: Staat, mit dem die Schweiz keine völkerrechtliche Vereinbarung
+zur gegenseitigen Anerkennung von Konformitätsbewertungen und -verfahren für Medizinprodukte geschlossen hat.
+2 Ein erstmaliges Inverkehrbringen liegt vor, wenn ein neues Produkt oder ein Pro-
 
-6
+dukt, das so wiederaufbereitet oder abgeändert wurde, dass es nicht mehr dem vorgesehenen Zweck dient oder die vorgesehene Leistung erbringt, in der Schweiz
+erstmals entgeltlich oder unentgeltlich überlassen oder übertragen wird. Als erstma13
+14
+15
+16
+17
 
-7
+4
 
-Richtlinie 89/381/EWG des Rates vom 14. Juni 1989 zur Erweiterung des Anwendungsbereiches der Richtlinien 65/65/EWG und 75/319/EWG zur Angleichung der Rechtsund Verwaltungsvorschriften über Arzneispezialitäten und zur Festlegung besonderer
-Vorschriften für Arzneimittel aus menschlichem Blut oder Blutplasma (ABl. L 181 vom
-28. 06. 1989, S. 44). Die Texte der in dieser Verordnung erwähnten Richtlinien können
-beim Schweizerischen Informationszentrum für technische Regeln, Bürglistr. 29,
-8400 Winterthur bezogen oder eingesehen werden auf der Internetseite
-http://eur-lex.europa.eu/JOIndex.do?ihmlang=de .
+Aufgehoben durch Ziff. I der V vom 24. März 2010, mit Wirkung seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
 Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
 
-3
+Medizinprodukteverordnung
 
 812.213
-f.8
 
-Heilmittel
-
-Drittstaat: Staat, mit dem die Schweiz keine völkerrechtliche Vereinbarung
-zur gegenseitigen Anerkennung von Konformitätsbewertungen und -verfahren für Medizinprodukte geschlossen hat.
-
-2 Die Anwendung durch Fachpersonen eines direkt aus einem Drittstaat eingeführten
-
-oder betriebsintern hergestellten Medizinproduktes, soweit es sich nicht um ein Reagenz für die In-vitro-Diagnostik handelt, sowie die Abgabe eines neu aufbereiteten
-Medizinproduktes gelten als erstmaliges Inverkehrbringen.
+liges Inverkehrbringen gilt auch die Anwendung durch Fachpersonen eines direkt
+aus einem Drittstaat eingeführten Medizinprodukts oder eines betriebsintern hergestellten Medizinprodukts.18
 
 2. Abschnitt: Voraussetzungen für das Inverkehrbringen
 Art. 4
@@ -241,132 +299,58 @@ Anforderungen an Medizinprodukte
 1 Die grundlegenden Anforderungen nach Artikel 45 Absatz 2 HMG sind festgelegt
 
 für:
-a.9 klassische Medizinprodukte in Anhang I der Richtlinie 93/42/EWG10;
+a.
+
+klassische Medizinprodukte: in Anhang I der Richtlinie 93/42/EWG des
+Rates vom 14. Juni 199319 über Medizinprodukte (Richtlinie 93/42/EWG);
+
 b.
 
-Medizinprodukte für die In-vitro-Diagnostik in Anhang I der Richtlinie
-98/79/EG11;
+Medizinprodukte für die In-vitro-Diagnostik: in Anhang I der Richtlinie
+98/79/EG des Europäischen Parlamentes und des Rates vom 27. Oktober
+199820 über In-vitro-Diagnostika (Richtlinie 98/79/EG);
 
 c.
 
-aktive implantierbare Medizinprodukte in Anhang 1 der Richtlinie 90/385/
-EWG12.
+aktive implantierbare Medizinprodukte: in Anhang 1 der Richtlinie
+90/385/EWG des Rates vom 20. Juni 199021 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische
+Geräte (Richtlinie 90/385/EWG).22
 
-2 Die Einhaltung der grundlegenden Anforderungen, die durch technische Normen13,
+1bis Klassische und aktive implantierbare Medizinprodukte, welche auch Maschinen
+im Sinne der Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates
+vom 17. Mai 200623 über Maschinen und zur Änderung der Richtlinie 95/16/EG
+(Neufassung) sind, müssen den grundlegenden Gesundheits- und Sicherheitsanforderungen gemäss Anhang I dieser Richtlinie entsprechen, sofern diese spezifischer sind als die grundlegenden Anforderungen gemäss Absatz 1.24
+1ter Klassische Medizinprodukte, welche sowohl zur Verwendung als Medizinpro-
 
-gemeinsame technische Spezifikationen14 oder durch Vorschriften der Pharmakopöe15 konkretisiert werden, wird vermutet, wenn das Medizinprodukt mit diesen
-Normen, Spezifikationen oder Vorschriften übereinstimmt.
-8
-9
-10
-
-11
-12
-
-13
-
-14
-15
-
-4
-
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte (ABl. L 169
-vom 12.07.1993, S. 1) zuletzt durch geändert durch die Richtlinie 2001/104/EG des
-Europäischen Parlaments und des Rates vom 7. Dez. 2001 zur Änderung der Richtlinie
-93/42/EWG des Rates über Medizinprodukte (ABl. L 6 vom 10.01.2002, S. 50) und
-Richtlinie 2003/32/EG der Kommission vom 23. April 2003 mit genauen Spezifikationen
-bezüglich der in der Richtlinie 93/42/EWG des Rates festgelegten Anforderungen an
-unter Verwendung von Gewebe tierischen Ursprungs hergestellte Medizinprodukte
-(ABl. L 105 vom 26.04.2003, S. 18).
-Richtlinie 98/79/EG des Europäischen Parlamentes und des Rates vom 27. Oktober 1998
-über In-vitro-Diagnostika, ABl. L 331 vom 07. 12. 1998, S. 1.
-Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte (ABl. L 189
-vom 20. 07. 1990, S. 17), geändert durch Richtlinie 93/42/EWG des Rates vom
-14. Juni 1993 über Medizinprodukte und Richtlinie 93/68/EWG des Rates vom
-22. Juli 1993 zur Änderung diverser Richtlinien der EWG (ABl. L 220 vom 30. 08. 1993,
-S. 1).
-Die technischen Normen sind beim Schweizerischen Informationszentrum für technische
-Regeln, Bürglistr. 29, 8400 Winterthur, bzw., für elektrische Geräte in medizinischer
-Anwendung, beim Schweizerischen Elektrotechnischen Verein (SEV), Luppmenstr. 1,
-8320 Fehraltorf, erhältlich.
-Die gemeinsamen technischen Spezifikationen sind beim Schweizerischen Informationszentrum für technische Regeln, Bürglistr. 29, 8400 Winterthur erhältlich.
-SR 812.211
-
-Medizinprodukteverordnung
-
-812.213
-
-3 Das Schweizerische Heilmittelinstitut (Institut) legt die technischen Normen und
-
-die gemeinsamen technischen Spezifikationen fest, die geeignet sind, die grundlegenden Anforderungen an Medizinprodukte zu konkretisieren, und lässt sie mit
-Titel sowie Fundstelle im Bundesblatt veröffentlichen.
-4 Für das Inverkehrbringen von Medizinprodukten, die Stoffe sind oder Organismen
-
-enthalten, bleiben die Bestimmungen des Umweltschutzgesetzes vom 7. Oktober
-198316 und des Gentechnikgesetzes vom 21. März 200317 vorbehalten.18
-5 Für die Einstufung, Verpackung und Kennzeichnung von Medizinprodukten für
-
-die In-vitro-Diagnostik sowie von klassischen Medizinprodukten, die nicht invasiv
-und nicht unter Körperberührung verwendet werden, gelten die entsprechenden
-Bestimmungen der Richtlinie 99/45/EG19.20
-Art. 521
-
-Klassifizierung
-
-1 Die klassischen Medizinprodukte sind auf Grund der möglichen Risiken, die sie im
-
-Hinblick auf den vorgesehenen Verwendungszweck aufweisen, von der Person, die
-sie erstmals in Verkehr bringt, in die Klassen I, IIa, IIb und III einzustufen. Für die
-Klassifizierung ist Anhang IX der Richtlinie 93/42/EWG22 massgebend.
-2 Für Medizinprodukte, die aus einem Vertragsstaat eingeführt werden, kann eine
-bereits durchgeführte Klassifizierung nach Absatz 1 übernommen werden.
-
-Art. 6
-
-Meldepflicht für das Inverkehrbringen von Medizinprodukten
-
-1 Wer
-
-folgende klassische oder aktive implantierbare Medizinprodukte in der
-Schweiz oder in einem Vertragsstaat erstmals in Verkehr bringt und Sitz in der
-Schweiz hat, muss dem Institut den Namen, die Adresse sowie eine Beschreibung
-der betreffenden Produkte bis spätestens zum Zeitpunkt des Inverkehrbringens angeben:
-
-16
-17
+dukt als auch zur Verwendung entsprechend den Vorschriften über persönliche
+Schutzausrüstungen im Sinne der Richtlinie 89/686/EWG des Rates vom
+21. Dezember 198925 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
+für persönliche Schutzausrüstungen bestimmt sind, müssen auch den einschlägigen
 18
 19
-
 20
 21
 22
+23
+24
+25
 
-a.
-
-Medizinprodukte der Klasse I;
-
-b.
-
-Sonderanfertigungen;
-
-c.
-
-Systeme und Behandlungseinheiten nach Ziffer 4 des Anhangs 3 dieser Verordnung.
-
-SR 814.01
-SR 814.91
-Fassung gemäss Anhang 5 Ziff. 2 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
-Richtlinie 1999/45/EG des Europäischen Parlamentes und des Rates vom 31. Mai 1999
-zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die
-Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (ABl L 200 vom
-30.07.1999, S. 1).
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-Neuklassifizierungen, die im Rahmen der Richtlinie 93/42/EWG beschlossen werden,
-sind auch für diese Verordnung massgebend.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 169 vom 12.7.1993, S.1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 157 vom 9.6.2006, S. 24, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 399 vom 30.12.1989, S. 18, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
 
 5
 
@@ -374,10 +358,107 @@ sind auch für diese Verordnung massgebend.
 
 Heilmittel
 
+grundlegenden Gesundheits- und Sicherheitsanforderungen dieser Richtlinie entsprechen.26
+2 Die Einhaltung der grundlegenden Anforderungen, die durch technische Normen27,
+
+gemeinsame technische Spezifikationen28 oder durch Vorschriften der Pharmakopöe29 konkretisiert werden, wird vermutet, wenn das Medizinprodukt mit diesen
+Normen, Spezifikationen oder Vorschriften übereinstimmt.
+3 Das Schweizerische Heilmittelinstitut (Institut) legt die technischen Normen und
+
+die gemeinsamen technischen Spezifikationen fest, die geeignet sind, die grundlegenden Anforderungen an Medizinprodukte zu konkretisieren, und lässt sie mit
+Titel sowie Fundstelle im Bundesblatt veröffentlichen.
+4 Für das Inverkehrbringen von Medizinprodukten, die Stoffe sind oder Organismen
+
+enthalten, bleiben die Bestimmungen des Umweltschutzgesetzes vom 7. Oktober
+198330 und des Gentechnikgesetzes vom 21. März 200331 vorbehalten.32
+5 Für die Einstufung, Verpackung und Kennzeichnung von Medizinprodukten für
+
+die In-vitro-Diagnostik sowie von klassischen Medizinprodukten, die nicht invasiv
+und nicht unter Körperberührung verwendet werden, gelten die entsprechenden
+Bestimmungen der Richtlinie 99/45/EG des Europäischen Parlamentes und des
+Rates vom 31. Mai 199933 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen.34
+Art. 535
+
+Klassifizierung
+
+1 Die klassischen Medizinprodukte sind aufgrund der möglichen Risiken, die sie im
+
+Hinblick auf den vorgesehenen Verwendungszweck aufweisen, von der Person, die
+
+26
+27
+
+28
+29
+30
+31
+32
+33
+34
+35
+
+6
+
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Die Texte dieser Normen (ausser elektrotechnische) können bezogen werden beim
+Schweiz. Informationszentrum für technische Regeln (switec), Bürglistasse 29, 8400 winterthur; telefon 052 224 54 54; www.snv.ch. Bezugsquelle für elektrotechnische Normen:
+Schweiz. Elektrotechnischer Verein (SEV), Normen- und Drucksachen, Luppmenstrasse
+1, 8320 Fehraltdorf; Telefon 0244 956 11 65; www.electrosuisse.ch.
+Die gemeinsamen technischen Spezifikationen sind beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistr. 29, 8400 Winterthur erhältlich.
+SR 812.211
+SR 814.01
+SR 814.91
+Fassung gemäss Anhang 5 Ziff. 2 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+ABl L 200 vom 30.7.1999, S. 1–68, zuletzt geändert durch die Verordnung (EG)
+Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037). Fassung gemäss
+Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010 (AS 2010 1215).
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+Medizinprodukteverordnung
+
+812.213
+
+sie erstmals in Verkehr bringt, in die Klassen I, IIa, IIb und III einzustufen. Für die
+Klassifizierung ist Anhang IX der Richtlinie 93/42/EWG36 massgebend37.38
+2 Für Medizinprodukte, die aus einem Vertragsstaat eingeführt werden, kann eine
+bereits durchgeführte Klassifizierung nach Absatz 1 übernommen werden.
+
+Art. 6
+
+Meldepflicht für das Inverkehrbringen von Medizinprodukten
+
+1 Wer folgende Medizinprodukte in der Schweiz oder in einem Vertragsstaat erst-
+
+mals in Verkehr bringt und Sitz in der Schweiz hat, muss dem Institut den Namen,
+die Adresse sowie eine Beschreibung der betreffenden Produkte bis spätestens zum
+Zeitpunkt des Inverkehrbringens angeben:
+a.
+
+klassische Medizinprodukte der Klasse I;
+
+b.
+
+Sonderanfertigungen klassischer oder aktiver implantierbarer Medizinprodukte;
+
+c.
+
+Systeme und Behandlungseinheiten.39
+
 2 Wer Medizinprodukte für die In-vitro-Diagnostik in der Schweiz oder in einem
 
 Vertragsstaat erstmals in Verkehr bringt und Sitz in der Schweiz hat, muss dem
 Institut bis spätestens zum Zeitpunkt des Inverkehrbringens angeben:
+
+36
+37
+38
+39
+40
+41
+
 a.
 
 den Namen und die Adresse;
@@ -389,14 +470,48 @@ generellen Technologie und Anwendung;
 
 c.
 
-für Produkte gemäss Anhang II der Richtlinie 98/79/EG und für Produkte
-zur Eigenanwendung:
+für Produkte gemäss Anhang II der Richtlinie 98/79/EG40 und für Produkte
+zur Eigenanwendung:41
 1. die Bezeichnung der Produkte,
 2. alle Angaben, die eine Identifizierung dieser Produkte ermöglichen,
 3. die Leistungscharakteristika nach Anhang I, Abschnitt A, Ziffer 3 der
 Richtlinie 98/79/EG,
 4. die Ergebnisse der Leistungsbewertung,
 5. die Bescheinigungen zu den durchgeführten Verfahren der Konformitätsbewertung.
+
+ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+Neuklassifizierungen, die im Rahmen der Richtlinie 93/42/EWG beschlossen werden,
+sind auch für diese Verordnung massgebend.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+7
+
+812.213
+
+Heilmittel
+
+2bis Für betriebsintern hergestellte Medizinprodukte für die In-vitro-Diagnostik muss
+nur eine Meldung eingereicht werden, wenn es sich um Medizinprodukte gemäss
+Anhang II der Richtlinie 98/79/EG handelt. Für Medizinprodukte nach Liste A
+dieses Anhangs ist der Meldung zusätzlich zu den Unterlagen nach Absatz 2 Buchstabe c auch die Bestätigung der Akkreditierung, Bewilligung oder Anerkennung
+beizulegen, wenn:
+
+a.
+
+der herstellende Betrieb ein national bezeichnetes Referenzlabor oder ein
+Labor mit gleichwertiger Qualifikation ist; und
+
+b.
+
+für das betreffende Medizinprodukt keine gemeinsamen technischen Spezifikationen bestehen.42
 
 3 Wer Medizinprodukte nach Artikel 2 Absatz 1 in der Schweiz in Verkehr bringt,
 
@@ -417,31 +532,59 @@ Art. 7
 
 Produktinformation
 
-1 Die Produktinformation für klassische Medizinprodukte richtet sich nach Ziffer 13
+1 Die Produktinformation richtet sich für:
 
-des Anhangs I der Richtlinie 93/42/EWG, für aktive implantierbare Medizinprodukte nach den Ziffern 14 und 15 des Anhangs 1 der Richtlinie 90/385/EWG und für
-Medizinprodukte für die In-vitro-Diagnostik nach Ziffer 8 des Anhangs I der Richtlinie 98/79/EG.
+a.
+
+klassische Medizinprodukte: nach Ziffer 13 des Anhangs I der Richtlinie
+93/42/EWG43;
+
+b.
+
+für aktive implantierbare Medizinprodukte: nach den Ziffern 14 und 15 des
+Anhangs 1 der Richtlinie 90/385/EWG44;
+
+c.
+
+für Medizinprodukte für die In-vitro-Diagnostik: nach Ziffer 8 des
+Anhangs I der Richtlinie 98/79/EG45.46
+
 2 Die Produktinformation muss in den drei Amtssprachen abgefasst sein. Symbole,
 
 die durch harmonisierte Normen konkretisiert sind, können sprachliche Aussagen ersetzen.
 3 Die Produktinformation kann sich auf weniger als drei Amtssprachen oder auf
 Englisch beschränken, sofern:
 
-6
+42
+43
+44
+45
+46
 
-a.
+8
 
-das Medizinprodukt ausschliesslich an Fachpersonen abgegeben wird oder
-es sich beim Medizinprodukt um eine Sonderanfertigung handelt;
-
-b.
-
-sichergestellt ist, dass die Anwenderin oder der Anwender die notwendigen
-fachlichen und sprachlichen Voraussetzungen mitbringt und mit der Sprachbeschränkung einverstanden ist;
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
 Medizinprodukteverordnung
 
 812.213
+
+a.47 das Medizinprodukt ausschliesslich an Fachpersonen abgegeben wird oder
+es sich beim Medizinprodukt um eine Sonderanfertigung oder um ein
+betriebsintern hergestelltes Medizinprodukt handelt;
+b.
+
+sichergestellt ist, dass die Anwenderin oder der Anwender die notwendigen
+fachlichen und sprachlichen Voraussetzungen mitbringt und mit der Sprachbeschränkung einverstanden ist;
 
 c.
 
@@ -459,13 +602,16 @@ in einer der Amtssprachen abzugeben.
 gebracht werden darf, mit einem solchen aber verwechselt werden kann, muss in der
 Anpreisung deutlich sichtbar und lesbar darauf hingewiesen werden, dass es kein
 Medizinprodukt ist und nicht für medizinische Zwecke geeignet ist.
-Art. 8
+Art. 848
 
 Konformitätskennzeichen und Kennnummer
 
-1 Alle Medizinprodukte, die in der Schweiz in Verkehr gebracht werden, müssen das
+1 Medizinprodukte, die in der Schweiz in Verkehr gebracht werden, müssen ein
 
-Konformitätskennzeichen nach Anhang 1 tragen. Ausgenommen sind:
+Konformitätskennzeichen nach Anhang 1 tragen. Als Konformitätskennzeichen
+zulässig ist ebenfalls ein in Anhang 2 aufgeführtes ausländisches Konformitätskennzeichen.
+2 Kein Konformitätskennzeichen ist nötig für:
+
 a.
 
 Sonderanfertigungen;
@@ -477,39 +623,62 @@ dienen;
 
 c.
 
-Produkte zur klinischen Prüfung;
+Systeme und Behandlungseinheiten;
 
 d.
 
+Produkte zur klinischen Prüfung;
+
+e.
+
 Produkte zur Leistungsbewertung.
 
-2 Zusätzlich zum Konformitätskennzeichen müssen Medizinprodukte, deren Konfor-
+3 Für ein betriebsintern hergestelltes Medizinprodukt für die In-vitro-Diagnostik ist
 
-mität nach Anhang 3 von einer Konformitätsbewertungsstelle zu beurteilen ist, die
-Kennnummer der verantwortlichen Stelle tragen.
-3 Das Konformitätskennzeichen und, wo nötig, die entsprechende Kennnummer sind
+nur ein Konformitätskennzeichen nötig, wenn es sich dabei um ein Medizinprodukt
+gemäss Anhang II der Richtlinie 98/79/EG49 handelt. Kein Konformitätskennzeichen ist hingegen nötig für ein Produkt nach Liste A dieses Anhangs, wenn:
+
+47
+48
+49
+
+a.
+
+der herstellende Betrieb ein national bezeichnetes Referenzlabor oder ein
+Labor mit gleichwertiger Qualifikation ist; und
+
+b.
+
+dafür keine gemeinsamen technischen Spezifikationen bestehen.
+
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+
+9
+
+812.213
+
+Heilmittel
+
+4 Zusätzlich zum Konformitätskennzeichen müssen Medizinprodukte, deren Kon-
+
+formität nach Anhang 3 von einer Konformitätsbewertungsstelle zu beurteilen ist,
+die Kennnummer der verantwortlichen Stelle tragen. Bei ausländischen Konformitätszeichen kann das Institut anstelle der Kennnummer andere Angaben über die
+Konformitätsbewertungsstelle akzeptieren.
+5 Das Konformitätskennzeichen und, wo nötig, die entsprechende Kennnummer sind
 
 auf dem Medizinprodukt selber oder, wo dies nicht möglich oder zweckmässig ist,
 auf der Verpackung sowie auf der Gebrauchsanweisung und, wenn möglich, auf der
 Handelspackung anzubringen. Die Aufschrift muss deutlich sichtbar, leicht lesbar
 und unauslöschbar sein.
-4 Statt des Konformitätskennzeichens nach Anhang 1 kann auch ein in der Schweiz
+6 Das
 
-im Rahmen einer Vereinbarung über die gegenseitige Anerkennung von Konformitätsbewertungen anerkanntes ausländisches Konformitätskennzeichen angebracht
-werden. Die entsprechenden Konformitätskennzeichen sind in Anhang 2 aufgeführt.
-5 Das Institut kann ausländische Konformitätskennzeichen und Kennnummern oder
-
-andere Angaben über die Konformitätsbewertungsstelle anerkennen. Diese ersetzen
-die Konformitätskennzeichen und die Kennnummer nach den Absätzen 1 und 2.
-6 Es kann die Kennnummern oder die sie ersetzenden Angaben nach den Absätzen 4
-
-und 5 veröffentlichen.
-
-7
-
-812.213
-
-Heilmittel
+Institut kann die Kennnummern oder die sie ersetzenden Angaben nach
+Absatz 4 veröffentlichen.
 
 3. Abschnitt: Konformitätsbewertung
 Art. 9
@@ -554,6 +723,13 @@ Konformitätserklärung richten sich nach Anhang 3.
 2 Wird eine Konformitätsbewertungsstelle beigezogen, so sind ihr alle für die Kon-
 
 formitätsbewertung erforderlichen Angaben zur Verfügung zu stellen.
+
+10
+
+Medizinprodukteverordnung
+
+812.213
+
 3 Eine von einer Konformitätsbewertungsstelle geänderte, ausgesetzte oder widerru-
 
 fene Bescheinigung darf nicht weiter in ihrer ursprünglichen Form verwendet werden.
@@ -565,26 +741,16 @@ Voraussetzungen
 
 1 Die Konformitätsbewertungsstellen müssen:
 
-23
-
-8
-
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199623 akkreditiert sein;
+199650 akkreditiert sein;
 
 b.
 
 durch andere bundesrechtliche Vorschriften ermächtigt sein; oder
 
-SR 946.512
-
-Medizinprodukteverordnung
-
 c.
-
-812.213
 
 von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
 sein.
@@ -606,24 +772,54 @@ Schweiz geforderten gleichwertig ist.
 ordnen, dass Stellen im Sinne von Absatz 2 oder von diesen ausgestellte Bescheinigungen nicht anerkannt werden, wenn geeignete schweizerische Stellen oder von
 solchen ausgestellte Bescheinigungen im Staat der ausländischen Stelle nicht anerkannt werden. Dabei sind neben den gesundheitspolitischen auch die gesamt- und
 aussenwirtschaftlichen Interessen der Schweiz zu berücksichtigen.
-Art. 12
+Art. 1251
 
 Gültigkeit der Bescheinigungen
 
-1 Die Konformitätsbewertungsstellen müssen eine von ihnen ausgestellte Bescheini-
+1 Entscheide und Bescheinigungen gemäss den Verfahren nach den Anhängen II, III,
+
+V und VI der Richtlinien 93/42/EWG52, nach den Anhängen 2, 3 und 5 der Richtlinie 90/385/EWG53 und den Anhängen III, IV, V und VII der Richtlinie 98/79/EG54
+dürfen von den Konformitätsbewertungsstellen mit einer Geltungsdauer von höchstens fünf Jahren getroffen beziehungsweise ausgestellt werden. Die Bescheinigungen können auf Antrag um jeweils höchstens fünf Jahre verlängert werden.
+50
+51
+52
+53
+54
+
+SR 946.512
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+
+11
+
+812.213
+
+Heilmittel
+
+2 Die Konformitätsbewertungsstellen müssen eine von ihnen ausgestellte Bescheini-
 
 gung aussetzen, widerrufen oder beschränken, wenn die Voraussetzungen zur Ausstellung nicht mehr erfüllt sind.
-2 Entscheide und Bescheinigungen gemäss den Verfahren nach den Anhängen II und
-
-III der Richtlinien 93/42/EWG bzw. 90/385/EWG und den Anhängen IV und V der
-Richtlinie 98/79/EG dürfen von den Konformitätsbewertungsstellen mit einer Geltungsdauer von höchstens fünf Jahren getroffen bzw. ausgestellt werden.
-Art. 13
+Art. 1355
 
 Melde- und Informationspflicht
 
-Die Konformitätsbewertungsstellen melden den anderen Konformitätsbewertungsstellen und dem Institut sämtliche von ihnen ausgesetzten, eingeschränkten oder
-widerrufenen Bescheinigungen unter Angabe der betroffenen Produkte. Auf Anfrage
-melden sie auch die ausgestellten oder verweigerten Bescheinigungen.
+1 Die
+
+Konformitätsbewertungsstellen melden dem Institut sämtliche von ihnen
+ausgestellten, geänderten, ergänzten, ausgesetzten, eingeschränkten, widerrufenen
+oder verweigerten Bescheinigungen unter Angabe der betroffenen Medizinprodukte.
+
+2 Die Konformitätsbewertungsstellen melden den anderen Konformitätsbewertungs-
+
+stellen die ausgesetzten, widerrufenen oder verweigerten Bescheinigungen unter
+Angabe der betroffenen Medizinprodukte. Auf Anfrage geben sie diesen auch Auskunft über ausgestellte, geänderte, ergänzte Bescheinigungen und stellen weitere
+relevante Informationen zur Verfügung.
 
 5. Abschnitt: Produktebeobachtung
 Art. 14
@@ -632,10 +828,7 @@ Selbstkontrolle
 
 1 Die Person, die ein Produkt in der Schweiz oder in einem Vertragsstaat erstmals in
 
-Verkehr bringt, führt ein Produktebeobachtungssystem.24 Darin erfasst sie produktespezifisch:
-
-24
-
+Verkehr bringt, führt ein Produktebeobachtungssystem.56 Darin erfasst sie produktespezifisch:
 a.
 
 Beanstandungen;
@@ -647,13 +840,6 @@ relevante Erfahrungen über Anwendung und Wirksamkeit;
 c.
 
 Berichte der Fachpresse;
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-9
-
-812.213
-
-Heilmittel
 
 d.
 
@@ -667,36 +853,130 @@ Korrekturmassnahmen.
 
 und relevante Erfahrungen über Anwendung und Wirksamkeit und liefert diese für
 das Produktebeobachtungssystem.
-Art. 15
+Art. 1557
 
-Meldung schwerwiegender Vorkommnisse und systematischer
-Rückrufe
+Meldung schwerwiegender Vorkommnisse
 
-1 Erhält
+1 Erhält die Person, die ein Medizinprodukt erstmals in Verkehr bringt, Kenntnis von
 
-die Person, die ein Produkt erstmals in Verkehr bringt, Kenntnis von
 schwerwiegenden Vorkommnissen in der Schweiz, so muss sie diese dem Institut
-melden und korrigierende Massnahmen einleiten. Ruft sie Produkte aus denselben
-Gründen systematisch zurück, so muss sie dies ebenfalls melden. Die entsprechenden Meldungen über schwerwiegende Vorkommnisse und systematische Rückrufe
-in einem Vertragsstaat sind an die zuständige Behörde des betroffenen Vertragsstaates zu richten.25
+melden. Erhält sie Kenntnis über schwerwiegende Vorkommnisse in einem Vertragsstaat, so richtet sie die Meldung an die zuständige Behörde des betroffenen
+Vertragsstaates.
 
-2 Sie erstattet die Meldung innerhalb von 30 Tagen nach Kenntnisnahme. Hat das
+55
+56
+57
 
-Vorkommnis zum Tod oder zu einer schwerwiegenden Beeinträchtigung der
-Gesundheit geführt, so muss sie die Meldung innerhalb von 10 Tagen erstatten.
-3 Sie muss zudem in angemessener Frist dem Institut einen Abschlussbericht über
+12
 
-die getroffenen Massnahmen und ihre Wirkungen einreichen.
-4 Wer als Fachperson bei der Anwendung von Medizinprodukten ein schwerwie-
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
-gendes Vorkommnis feststellt, muss dieses innerhalb der Frist nach Absatz 2 dem
-Institut melden.
-5 Spitäler bezeichnen und melden dem Institut eine geeignete sachkundige Person
+Medizinprodukteverordnung
 
-mit medizinischer oder technischer Ausbildung, welche die Meldepflicht wahrnimmt.
-6 Das Institut sorgt dafür, dass die Meldungen systematisch gesammelt, ausgewertet
+812.213
 
-und nötigenfalls weitergeleitet werden. Es informiert die Kantone und die zuständigen Behörden der Vertragsstaaten über schwerwiegende Vorkommnisse.
+2 Wer als Fachperson bei der Anwendung von Medizinprodukten ein schwerwiegen-
+
+des Vorkommnis feststellt, muss dieses dem Institut melden. Die Meldung kann
+durch eine Fachgesellschaft erfolgen.
+3 Die Meldung ist zu erstatten:
+
+a.
+
+bei einem Vorkommnis, das offensichtlich das Leben oder die Gesundheit
+einer Vielzahl von Personen unmittelbar schwerwiegend gefährdet oder
+gefährden könnte: unverzüglich, auf jeden Fall aber innerhalb von zwei
+Kalendertagen nach Kenntnisnahme;
+
+b.
+
+bei einem Vorkommnis, das zum Tod oder zu einer unerwarteten schwerwiegenden Beeinträchtigung des Gesundheitszustandes geführt hat: unverzüglich, auf jeden Fall aber innerhalb von zehn Kalendertagen nach Kenntnisnahme;
+
+c.
+
+in den übrigen Fällen: unverzüglich, auf jeden Fall aber innerhalb von
+30 Kalendertagen nach Kenntnisnahme.
+
+4 Spitäler errichten ein internes Meldesystem nach den Grundsätzen der Qualitäts-
+
+sicherung, bezeichnen eine geeignete sachkundige Person mit medizinischer oder
+technischer Ausbildung, welche die Meldepflicht gegenüber dem Institut wahrnimmt, und melden diese Person dem Institut.
+Art. 15a58
+
+Summarische Meldungen
+
+Das Institut kann auf Antrag bewilligen, dass die Person, die ein Medizinprodukt
+erstmals in Verkehr bringt, die Meldungen periodisch in summarischer Form einreicht, wenn die Fehlerursache bekannt ist oder sich nach der Umsetzung von Rückrufen und anderen Sicherheitsmassnahmen nach Artikel 15c weiterhin fehlerhafte
+Produkte in Verkehr befinden.
+Art. 15b59
+
+Trendbericht
+
+Stellt die Person, die ein Medizinprodukt erstmals in Verkehr bringt, im Rahmen der
+Produktbeobachtung eine deutliche Erhöhung der Rate von Vorkommnissen fest, so
+muss sie dies und allfällig getroffene Massnahmen dem Institut in einem Trendbericht zur Kenntnis bringen.
+Art. 15c60
+
+Massnahmen aufgrund von schwerwiegenden Vorkommnissen
+
+1 Die Person, die ein Medizinprodukt erstmals in Verkehr bringt und Kenntnis von
+
+schwerwiegenden Vorkommnissen im Zusammenhang mit diesem Produkt erhält,
+trifft die notwendigen internen Massnahmen sowie Sicherheitsmassnahmen an sich
+im Verkehr befindlichen Produkten zur Verminderung des Risikos wie Rückruf,
+58
+59
+60
+
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+13
+
+812.213
+
+Heilmittel
+
+Austausch, Abänderung, Vernichtung des Produkts oder Versenden eines Sicherheitshinweises für dessen Gebrauch.
+2 Sie meldet den Rückruf eines Produkts oder die anderen Sicherheitsmassnahmen
+
+an sich im Verkehr befindlichen Produkten unverzüglich dem Institut, sofern das
+Produkt in der Schweiz hergestellt worden oder in Verkehr ist. Ist das Produkt in
+einem Vertragsstaat hergestellt worden oder in Verkehr, so richtet sie die Meldung
+auch an die zuständige Behörde des betreffenden Vertragsstaats.
+3 Sie hat in angemessener Frist dem Institut einen Abschlussbericht über die getrof-
+
+fenen Massnahmen und ihre Wirkungen einzureichen.
+Art. 15d61
+
+Pflicht zur Weiterverbreitung von Rückrufen und
+anderen Sicherheitsmassnahmen
+
+Die Person, die ein Medizinprodukt weiter in Verkehr gebracht hat, ist verpflichtet,
+die Informationen zu Rückrufen oder anderen Sicherheitsmassnahmen an sich im
+Verkehr befindlichen Produkten auf geeignete Weise an die betroffenen Anwenderinnen und Anwender und gegebenenfalls Patientinnen und Patienten weiterzuleiten.
+Art. 15e62
+
+Sammlung und Auswertung der Meldungen
+
+1 Das Institut sorgt dafür, dass die Meldungen systematisch gesammelt, ausgewertet
+
+und nötigenfalls weitergeleitet werden.
+2 Es informiert bei Bedarf die Kantone und die zuständigen Behörden der Vertrags-
+
+staaten über schwerwiegende Vorkommnisse. Über Rückrufe und andere Sicherheitsmassnahmen an sich im Verkehr befindlichen Produkten informiert es auf jeden
+Fall.
+3 Bei Bedarf veröffentlicht das Institut die Rückrufe und die anderen Sicherheits-
+
+massnahmen an sich im Verkehr befindlichen Produkten in geeigneter Form.
 
 6. Abschnitt:
 Besondere Bestimmungen für den Umgang mit Medizinprodukten
@@ -710,11 +990,15 @@ Gesundheit des Menschen gefährden können oder die verschreibungspflichtige Arz
 2 Das Institut listet durch Verordnung die Produktegruppen auf, die nur auf ärztliche
 Verschreibung abgegeben werden dürfen.
 
-25
+61
+62
 
-10
+14
 
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
 Medizinprodukteverordnung
 
@@ -736,7 +1020,10 @@ die zur Eigenanwendung dienen, dürfen nur abgegeben werden, wenn die Abgabestel
 
 übertragbaren Krankheiten des Menschen an das Publikum ist verboten. Das Institut
 kann im Interesse der öffentlichen Gesundheit Ausnahmen bewilligen.
-Art. 1826
+4 Die Abgabe von betriebsintern hergestellten Medizinprodukten für die In-vitro-
+
+Diagnostik ist verboten.63
+Art. 1864
 
 Anwendung
 
@@ -750,22 +1037,40 @@ fachlichen und betrieblichen Voraussetzungen angewendet werden.
 
 passen und mit Produktegruppen zu ergänzen, die zur Anwendung durch Fachpersonen bestimmt sind und die bei nicht sachgemässer Anwendung die Gesundheit von
 Menschen gefährden können.
-Art. 19
+Art. 1965
 
-Wiederaufbereitung und Abänderung
+Wiederaufbereitung
 
-1 Wer
+1 Wer als Fachperson ein zur mehrmaligen Verwendung bestimmtes Medizinprodukt
 
-als Fachperson ein Medizinprodukt mehrfach verwendet, sorgt vor jeder
-erneuten Anwendung für die Prüfung der Funktionsfähigkeit und die korrekte Aufbereitung. Die Anweisungen der Person, die das Produkt erstmals in Verkehr
-gebracht hat, sind zu berücksichtigen.
+mehrfach verwendet, sorgt vor jeder erneuten Anwendung für die Prüfung der
+Funktionsfähigkeit und die korrekte Wiederaufbereitung.
+2 Als Wiederaufbereitung gilt jede Massnahme der Instandhaltung, die notwendig
 
-2 Die Prozess- und Validierungsdaten der Sterilisation sind aufzuzeichnen, wenn die
+ist, um ein gebrauchtes oder neues Medizinprodukt für seine vorgesehene Verwendung vorzubereiten, insbesondere Aktivitäten wie Reinigung, Desinfektion und
+Sterilisation.
+3 Die Prozess- und Validierungsdaten der Sterilisation sind aufzuzeichnen.
 
-Aufbereitung zu sterilen Medizinprodukten führen soll.
-3 Wer Medizinprodukte so abändert oder abändern lässt oder aufbereitet oder aufbe-
+63
+64
+65
 
-reiten lässt, dass sie nicht mehr dem vorgesehenen Zweck dienen oder die vorgesehene Leistung erbringen, muss die Anforderungen für das erstmalige Inverkehrbringen erfüllen.
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+15
+
+812.213
+
+Heilmittel
+
+4 Wer Medizinprodukte für Dritte wiederaufbereitet, hat sich über ein bestandenes
+
+Konformitätsbewertungsverfahren gemäss Anhang 3 für die Aufbereitung und
+Sterilisation von Medizinprodukten auszuweisen.
 Art. 20
 
 Instandhaltung
@@ -773,24 +1078,12 @@ Instandhaltung
 1 Wer Medizinprodukte als Fachperson anwendet, sorgt für die vorschriftsgemässe
 
 Durchführung der Instandhaltung und der damit verbundenen Prüfungen.
-
-26
-
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-11
-
-812.213
-
-Heilmittel
-
 2 Die Instandhaltung hat nach den Grundsätzen der Qualitätssicherung zu erfolgen,
 
 ist betriebsintern zweckmässig zu planen und zu organisieren und richtet sich insbesondere:
 a.
 
-nach den Anweisungen der Person, die das Produkt erstmals in Verkehr
-gebracht hat;
+nach den Anweisungen der Person, die das Produkt erstmals in Verkehr gebracht hat;
 
 b.
 
@@ -810,7 +1103,15 @@ kalibrierbare Medizinprodukte mit Messfunktion;
 
 4 Für Medizinprodukte mit Messfunktion können Prüfverfahren gemäss der Eich-
 
-verordnung vom 17. Dezember 198427 vorgesehen werden.
+verordnung vom 17. Dezember 198466 vorgesehen werden.
+Art. 20a67
+
+Abänderung
+
+Wer Medizinprodukte so abändert oder abändern lässt oder wiederaufbereitet oder
+wiederaufbereiten lässt, dass sie nicht mehr dem vorgesehenen Zweck dienen oder
+die vorgesehene Leistung erbringen, muss die Anforderungen für das erstmalige
+Inverkehrbringen erfüllen.
 Art. 21
 
 Werbung
@@ -825,16 +1126,29 @@ zinproduktes sind verboten.
 3 Die Publikumswerbung ist verboten für Medizinprodukte, die:
 
 a.
+66
+
+67
+
+16
 
 nur auf ärztliche Verschreibung abgegeben werden dürfen;
+[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1.
+AS 2006 1453 Art. 36]. Siehe heute: die Messmittelverordnung vom 15. Febr. 2006
+(SR 941.210).
+Eingefügt durch Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Medizinprodukteverordnung
 
 b.
 
-ausschliesslich für die Anwendung durch Fachpersonen in Verkehr gebracht
-werden.
-
 Art. 22
 
+812.213
+
+ausschliesslich für die Anwendung durch Fachpersonen in Verkehr gebracht
+werden.
 Einfuhr und Ausfuhr
 
 1 Das Institut kann für die Ausfuhr von Medizinprodukten in einen Drittstaat gegen
@@ -847,19 +1161,6 @@ chenden Unterlagen ein Einfuhrzertifikat ausstellen, wenn ein Drittstaat einen N
 3 In begründeten Fällen kann es die Ausstellung eines Zertifikates mit besonderen
 
 Auflagen verbinden.
-
-27
-
-12
-
-[AS 1985 56, 1996 987 Art. 20 Abs. 2, 1997 2761 Ziff. II Bst. b, 1999 133 Ziff. III 1.
-AS 2006 1453 Art. 36]. Siehe heute: die Messmittelverordnung vom 15. Febr. 2006
-(SR 941.210).
-
-Medizinprodukteverordnung
-
-812.213
-
 4 Es widerruft ein Zertifikat, wenn:
 
 a.
@@ -884,8 +1185,7 @@ Grundsatz
 1 Die Kontrolle im Rahmen der Marktüberwachung (nachträgliche Kontrolle) stellt
 
 sicher, dass die in Verkehr gebrachten Medizinprodukte, deren Verfahren zur Inverkehrbringung, die Produktebeobachtung sowie der Umgang mit Medizinprodukten
-den Vorschriften dieser Verordnung entsprechen. Die nachträgliche Kontrolle
-umfasst auch Medizinprodukte, die von Personen mit Sitz in der Schweiz in Vertragsstaaten in Verkehr gebracht werden, sowie die Verfahren zu deren Inverkehrbringung und die Produktebeobachtung.28
+den Vorschriften dieser Verordnung entsprechen. Die nachträgliche Kontrolle umfasst auch Medizinprodukte, die von Personen mit Sitz in der Schweiz in Vertragsstaaten in Verkehr gebracht werden, sowie die Verfahren zu deren Inverkehrbringung und die Produktebeobachtung.68
 2 Die
 
 nachträgliche Kontrolle wird in Form von Stichproben oder auf Grund
@@ -898,24 +1198,37 @@ Organe
 
 Für Teilbereiche dieser Kontrolle bleibt die Zuständigkeit anderer Bundesstellen
 oder Institutionen vorbehalten.
-2 Die Kantone kontrollieren:
+2 Die Kantone sind zuständig für die nachträgliche Kontrolle:
+
+68
+
+Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+
+17
+
+812.213
+
+Heilmittel
 
 a.
 
-den Detailhandel und die Abgabestellen;
+im Detailhandel und bei den Abgabestellen;
 
 b.
 
-die handwerkliche Herstellung von Sonderanfertigungen, von Systemen und
-von Behandlungseinheiten.
+der handwerklichen Herstellung von Sonderanfertigungen, von Systemen
+und von Behandlungseinheiten;
+
+c.
+
+der Instandhaltung und Wiederaufbereitung von Medizinprodukten bei den
+anwendenden Fachpersonen, ausser in Spitälern.69
 
 Art. 25
 
 Koordinationsorgan
 
 1 Das Institut kann ein Koordinationsorgan einsetzen. Dieses:
-
-28
 
 a.
 
@@ -926,17 +1239,9 @@ b.
 
 ist als einheitliche Anlaufstelle für Fragen und Meldungen im Zusammenhang mit Medizinprodukten tätig;
 
-Fassung gemäss Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-
-13
-
-812.213
 c.
 
-Heilmittel
-
-informiert die im Einzelfall für die nachträgliche Kontrolle zuständigen
-Organe über Meldungen, die nach Artikel 6 eingegangen sind.
+informiert die im Einzelfall für die nachträgliche Kontrolle zuständigen Organe über Meldungen, die nach Artikel 6 eingegangen sind.
 
 2 Im Koordinationsorgan sind die Behörden vertreten, die im Bereich der Medizin-
 
@@ -963,17 +1268,32 @@ c.
 
 Prüfungen veranlassen;
 
-d.
+d.70
 
-während der üblichen Arbeitszeit die Geschäftsräume auskunftspflichtiger
-Personen betreten und besichtigen;
+während der üblichen Arbeitszeit die Geschäftsräume und Einrichtungen
+auskunftspflichtiger Personen betreten und besichtigen;
 
-e.
+e.71 Unterlagen sichten und verlangen, dass diese oder weitere Informationen in
+einer der Amtssprachen oder in Englisch abgefasst werden.
 
-verlangen, dass Unterlagen oder Auskünfte in einer der Amtssprachen oder
-in Englisch abgefasst werden.
+69
+70
+71
 
-Art. 26a29
+18
+
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+
+Medizinprodukteverordnung
+
+Art. 26a72
+
+812.213
 
 Bearbeiten von Personendaten
 
@@ -981,9 +1301,9 @@ Bearbeiten von Personendaten
 
 beiten, die sie benötigen, um alle ihnen nach dieser Verordnung übertragenen Aufgaben zu erfüllen. Dazu gehören auch Daten über die Gesundheit, die im Zusammenhang mit der behördlichen Marktüberwachung (Art. 58 und 59 HMG) erhoben
 werden.
-2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199230 über
-den Datenschutz.
+2 Sämtliche Bearbeitungen unterstehen dem Bundesgesetz vom 19. Juni 199273 über
 
+den Datenschutz.
 Art. 27
 
 Verwaltungsmassnahmen
@@ -999,18 +1319,6 @@ ein.
 gesetzlichen Vorschriften entspricht, eine unmittelbare und ernsthafte Gefährdung
 der Gesundheit oder Sicherheit von Patientinnen und Patienten, von Anwenderinnen
 und Anwendern oder von Dritten ausgeht, so treffen die im Einzelfall zuständigen
-29
-30
-
-14
-
-Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
-SR 235.1
-
-Medizinprodukteverordnung
-
-812.213
-
 Vollzugsorgane unverzüglich Massnahmen, um das Medizinprodukt vom Markt zu
 nehmen, sein Inverkehrbringen zu verbieten oder es zu beschlagnahmen. Das Institut
 leitet anschliessend die nötigen Massnahmen ein.
@@ -1023,48 +1331,51 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 a.
 
-die Medizinprodukteverordnung vom 24. Januar 199631;
+die Medizinprodukteverordnung vom 24. Januar 199674;
 
 b.
 
-die Verordnung vom 24. Februar 199332 über In-vitro-Diagnostika.
+die Verordnung vom 24. Februar 199375 über In-vitro-Diagnostika.
 
-Art. 29
+Art. 2976
 
-Übergangsbestimmungen
+Übergangsbestimmungen zur Änderung vom 24 März 2010
 
-1 Medizinprodukte
+1 Die Spitäler errichten das interne Meldesystem nach den Grundsätzen der Quali-
 
-für die In-vitro-Diagnostik zur Erkennung von übertragbaren
-Krankheiten des Menschen dürfen gestützt auf die in Anhang 5 festgelegten Anforderungen in der Schweiz noch bis zum 7. Dezember 2003 erstmals in Verkehr gebracht werden. Bewilligungen und Registrierungen von Medizinprodukten für die
-In-vitro-Diagnostik nach bisherigem Recht bleiben bis zum Ablauf der Bewilligungsdauer oder spätestens bis drei Jahre nach Inkrafttreten dieser Verordnung gültig.
+tätssicherung bis zum 1. Juli 2011.
+2 Die Kontrolle der Instandhaltung und Wiederaufbereitung von Medizinprodukten
 
-2 Medizinprodukte der Klasse I dürfen nach bisherigem Recht noch während zweier
+bei den anwendenden Fachpersonen durch die Kantone erfolgt ab dem 1. Juli 2011.
+72
+73
+74
+75
+76
 
-Jahre nach Inkrafttreten dieser Verordnung erstmals in Verkehr gebracht werden.
-3 Medizinprodukte, die Stoffe enthalten die – gesondert verwendet – als Arzneimit-
+Eingefügt durch Ziff. I 5 der V vom 18. Aug. 2004 (AS 2004 4037).
+SR 235.1
+[AS 1996 987 1868, 1998 1496]
+[AS 1993 967, 1996 2348]
+Fassung gemäss Ziff. I der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 
-telbestandteil oder Arzneimittel aus menschlichem Blut oder Blutplasma im Sinne
-des Artikels 1 der Richtlinie 89/381/EWG betrachtet werden und die in Ergänzung
-zu dem Produkt eine Wirkung auf den menschlichen Körper entfalten können, dürfen nach bisherigem Recht noch bis zum 13. Dezember 2005 erstmals in Verkehr
-gebracht werden.
+19
+
+812.213
 Art. 30
+
+Heilmittel
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-31
-32
-
-[AS 1996 987 1868, 1998 1496]
-[AS 1993 967, 1996 2348]
-
-15
+20
 
 812.213
 
-Heilmittel
+Medizinprodukteverordnung
 
 Anhang 1
 (Art. 8 Abs. 1)
@@ -1078,30 +1389,44 @@ Konformitätskennzeichen auch ihre Kennnummer anzugeben.
 
 MD nnnnn
 
-16
+21
 
 812.213
 
-Medizinprodukteverordnung
+Heilmittel
 
-Anhang 2
-(Art. 8 Abs. 4)
-
-Konformitätskennzeichen
-Für die Angabe des Konformitätskennzeichens gilt folgende Darstellung:
+Anhang 277
+(Art. 8 Abs. 1)
+Das folgende Konformitätskennzeichen ist definiert in den Richtlinien 93/42/EWG78
+Anhang XII, 98/79/EG79 Anhang X und 90/385/EWG80 Anhang 9. Die Abbildung
+hat informativen Charakter.
 
 Sofern eine Konformitätsbewertungsstelle beigezogen werden muss, ist neben ihrem
 Konformitätskennzeichen auch ihre Kennnummer anzugeben.
 
 nnnn
 
-17
+77
+78
+79
+80
+
+22
+
+Fassung gemäss Ziff. III Abs. 2der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 169 vom 12.7.1993, S. 1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
 
 812.213
 
-Heilmittel
+Medizinprodukteverordnung
 
-Anhang 3
+Anhang 381
 (Art. 10 Abs. 1)
 
 Die Verfahren der Konformitätsbewertung
@@ -1109,17 +1434,17 @@ Die Verfahren der Konformitätsbewertung
 bringt. Die anzuwendenden Definitionen und Verfahren finden sich:
 a.
 
-für aktive implantierbare Medizinprodukte in den Anhängen 2–5 der Richtlinie 90/385/EWG;
+für aktive implantierbare Medizinprodukte in den Anhängen 2–5 der Richtlinie 90/385/EWG82;
 
 b.
 
-für klassische Medizinprodukte in den Anhängen II–X der Richtlinie
-93/42/EWG;
+für klassische Medizinprodukte in den Anhangen II–X der Richtlinie
+93/42/EWG83;
 
 c.
 
 für Medizinprodukte für die In-vitro-Diagnostik in den Anhängen II–VIII
-der Richtlinie 98/79/EG.
+der Richtlinie 98/79/EG84.
 
 2. Eine Konformitätsbewertungsstelle ist beizuziehen:
 a.
@@ -1132,15 +1457,22 @@ für klassische Medizinprodukte der Klassen IIa, IIb und III nach der Richtlinie
 
 c.
 
-für Medizinprodukte für die In-vitro-Diagnostik zur Eigenanwendung sowie
-für Medizinprodukte für die In-vitro-Diagnostik nach Anhang II der Richtlinie 98/79/EG;
+für Medizinprodukte für die In-vitro-Diagnostik zur Eigenanwendung;
 
+cbis. für Medizinprodukte für die In-vitro-Diagnostik nach Anhang II der Richtlinie 98/79/EG, auch wenn sie betriebsintern hergestellt werden (ausser für
+Produkte nach Ziff. 3 Bst. b;
 d.
 
 für klassische Medizinprodukte der Klasse I, sofern sie sterilisiert sind oder
 eine Messfunktion haben.
 
 3. Keine Konformitätsbewertungsstelle muss beigezogen werden für:
+
+81
+82
+83
+84
+
 a.
 
 die übrigen klassischen Medizinprodukte der Klasse I (nicht steril, nicht
@@ -1148,8 +1480,29 @@ messend);
 
 b.
 
-die übrigen Medizinprodukte für die In-vitro-Diagnostik (nicht zur Eigenanwendung, nicht nach Anhang II der Richtlinie 98/79/EG);
+betriebsintern hergestellte Medizinprodukte für die In-vitro-Diagnostik nach
+Anhang II Liste A der Richtlinie 98/79/EG, wenn:
+1. der herstellende Betrieb ein national bezeichnetes Referenzlabor oder
+ein Labor mit gleichwertiger Qualifikation ist; und
+2. und für diese keine gemeinsamen technischen Spezifikationen bestehen.
 
+Bereinigt gemäss Ziff. III Abs. 1 der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 169 vom 12.7.1993, S.1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+
+23
+
+812.213
+
+Heilmittel
+
+bbis. für die übrigen Medizinprodukte für die In-vitro-Diagnostik, die nicht unter
+Ziffer 2 fallen.
 c.
 
 alle Medizinprodukte, die einer klinischen Prüfung oder einer Leistungsbewertung unterzogen werden sollen;
@@ -1158,19 +1511,11 @@ d.
 
 Sonderanfertigungen.
 
-4. Stellt eine Anbieterin ein System oder eine Behandlungseinheit ausschliesslich
-aus Komponenten zusammen, für welche die Konformitätserklärungen vorliegen
-und die von der entsprechenden Person, die sie in Verkehr gebracht hat, für den
-vorgesehenen Verwendungszweck bestimmt sind, so muss sie erklären, dass:
+4. Stellt eine Anbieterin ein System oder eine Behandlungseinheit zusammen, so
+muss sie erklären, dass:
 a.
 
-18
-
 die gegenseitige Vereinbarkeit der Komponenten entsprechend den Hinweisen der Person, die sie in Verkehr gebracht hat, geprüft und gegeben ist;
-
-Medizinprodukteverordnung
-
-812.213
 
 b.
 
@@ -1191,8 +1536,7 @@ a.
 nach dem Verfahren der EG-Konformitätsbewertung gemäss Anhang VII
 dieser Richtlinie in Verbindung mit dem Verfahren:
 1. der EG-Prüfung gemäss Anhang IV,
-2. der EG-Konformitätsbewertung (Qualitätssicherung Produktion)
-gemäss Anhang V, oder
+2. der EG-Konformitätsbewertung (Qualitätssicherung Produktion) gemäss Anhang V, oder
 3. der EG-Konformitätsbewertung (Qualitätssicherung Produkt) gemäss
 Anhang VI;
 
@@ -1208,28 +1552,26 @@ Die Konformitätsbewertung ist wahlweise nach einem der folgenden Verfahren
 gemäss der Richtlinie 93/42/EWG durchzuführen:
 a.
 
+24
+
 nach dem Verfahren des vollständigen Qualitätssicherungssystems (EGKonformitätsbewertung gemäss Anhang II dieser Richtlinie); in diesem Fall
 findet Abschnitt 4 des Anhangs II keine Anwendung;
 
+Medizinprodukteverordnung
+
 b.
+
+812.213
 
 nach dem Verfahren der EG-Baumusterprüfung gemäss Anhang III dieser
 Richtlinie in Verbindung mit dem Verfahren:
 1. der EG-Prüfung gemäss Anhang IV,
-2. der EG-Konformitätsbewertung (Qualitätssicherung Produktion)
-gemäss Anhang V, oder
+2. der EG-Konformitätsbewertung (Qualitätssicherung Produktion) gemäss Anhang V, oder
 3. der EG-Konformitätsbewertung (Qualitätssicherung Produkt) gemäss
 Anhang VI.
 
 Vor dem erstmaligen Inverkehrbringen ist die erforderliche Konformitätserklärung
 zu erstellen.
-
-19
-
-812.213
-
-Heilmittel
-
 8. Konformitätsbewertung für klassische Medizinprodukte der Klasse III:
 Die Konformitätsbewertung ist wahlweise nach einem der folgenden Verfahren
 gemäss der Richtlinie 93/42/EWG durchzuführen:
@@ -1268,19 +1610,35 @@ Die Konformitätsbewertung ist nach Anhang VIII der Richtlinie 93/42/EWG oder
 für aktive implantierbare Medizinprodukte nach Anhang 6 der Richtlinie 90/385/
 EWG durchzuführen.
 11. Konformitätsbewertung für alle Medizinprodukte für die In-vitro-Diagnostik
-ausser denjenigen, die in Anhang II der Richtlinie 98/79/EG aufgeführt sind, denjenigen, die zur Eigenanwendung vorgesehen sind und denjenigen, die zur Leistungsbewertung vorgesehen sind:
-Die Konformitätsbewertung ist nach Anhang III der Richtlinie 98/79/EG durchzuführen. Vor dem erstmaligen Inverkehrbringen ist die erforderliche Konformitätserklärung zu erstellen.
-12. Konformitätsbewertung für Medizinprodukte für die In-vitro-Diagnostik zur
-Eigenanwendung:
-Die Konformitätsbewertung ist nach Anhang III der Richtlinie 98/79/EG durchzuführen; die Entwicklung der Produkte ist gemäss Artikel 6 des Anhangs III der
-Richtlinie 98/79/EG durch eine Konformitätsbewertungsstelle mit einer EG20
+ausser denjenigen, die in Anhang II der Richtlinie 98/79/EG aufgeführt sind, den-
 
-Medizinprodukteverordnung
+25
 
 812.213
 
-Auslegungsprüfbescheinigung zu bestätigen. Vor dem erstmaligen Inverkehrbringen
-ist die erforderliche Konformitätserklärung zu erstellen.
+Heilmittel
+
+jenigen, die zur Eigenanwendung vorgesehen sind und denjenigen, die zur Leistungsbewertung vorgesehen sind:
+Die Konformitätsbewertung ist nach Anhang III der Richtlinie 98/79/EG durchzuführen. Vor dem erstmaligen Inverkehrbringen ist die erforderliche Konformitätserklärung zu erstellen.
+12. Konformitätsbewertung für Medizinprodukte für die In-vitro-Diagnostik zur
+Eigenanwendung:
+Die Konformitätsbewertung ist nach einem der folgenden Verfahren durchzuführen:
+a.
+
+nach Anhang III der Richtlinie 98/79/EG;
+
+b.
+
+nach Ziffer 13;
+
+c.
+
+nach Ziffer 14.
+
+Wird das Verfahren nach Anhang III der Richtlinie 98/79/EG durchgeführt, so ist
+die Entwicklung der Produkte gemäss Ziffer 6 dieses Anhangs durch eine Konformitätsbewertungsstelle mit einer EG-Auslegungsprüfbescheinigung zu bestätigen
+und vor dem erstmaligen Inverkehrbringen die erforderliche Konformitätserklärung
+zu erstellen.
 13. Konformitätsbewertung für Medizinprodukte für die In-vitro-Diagnostik nach
 Anhang II, Liste B der Richtlinie 98/79/EG:
 Die Konformitätsbewertung ist wahlweise nach einem der folgenden Verfahren
@@ -1313,20 +1671,93 @@ Richtlinie in Verbindung mit dem Verfahren der Qualitätssicherung Produktion ge
 
 Vor dem erstmaligen Inverkehrbringen ist die erforderliche Konformitätserklärung
 zu erstellen.
-15. Konformitätsbewertung für Medizinprodukte für die In-vitro-Diagnostik zur
-Leistungsbewertung:
-Die Konformitätsbewertung ist nach Anhang VIII der Richtlinie 98/79/EG durchzuführen. Vor der Leistungsbewertung ist eine Erklärung nach Anhang VIII der Richtlinie 98/79/EG zu erstellen.
+26
 
-21
+Medizinprodukteverordnung
 
 812.213
 
+15. Konformitätsbewertung für Medizinprodukte für die In-vitro-Diagnostik zur
+Leistungsbewertung:
+Die Konformitätsbewertung ist nach Anhang VIII der Richtlinie 98/79/EG durchzuführen. Vor der Leistungsbewertung ist eine Erklärung nach Anhang VIII der Richtlinie 98/79/EG zu erstellen.
+16. Konformitätsbewertung für betriebsintern hergestellte Medizinprodukte für die
+In-vitro-Diagnostik:
+Für das Produkt muss eine Erklärung ausgestellt werden mit folgenden Angaben:
+a.
+
+Identifikation des Produkts;
+
+b.
+
+Name und Adresse des herstellenden Betriebs;
+
+c.
+
+Erklärung, dass das Produkt den grundlegenden Anforderungen entspricht.
+
+Der herstellende Betrieb muss über ein geeignetes Qualitätssicherungssystem nach
+national oder international anerkannten Normen verfügen (z.B. die Gute Praxis in
+mikrobiologischen und serologischen Laboratorien gemäss der Verordnung vom
+26. Juni 199685 über mikrobiologische und serologische Laboratorien, die Europäische Norm EN ISO/IEC 17025 2000 [Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien] oder EA-04/10: 2002 [Accreditation for
+Microbiological Laboratories]).
+Die das Produkt betreffende Dokumentation muss belegen, dass das Produkt den
+grundlegenden Anforderungen gemäss Anhang I der Richtlinie 98/79/EG entspricht
+und die angepriesene Leistung erfüllt.
+Für Medizinprodukte gemäss Anhang II der Richtlinie 98/79/EG kann ein solches
+Verfahren nur durchgeführt werden, wenn:
+a.
+
+der herstellende Betrieb ein national bezeichnetes Referenzlabor oder ein
+Labor mit gleichwertiger Qualifikation ist;
+
+b.
+
+es sich um Produkte nach Liste A dieses Anhangs handelt; und
+
+c.
+
+es dafür keine gemeinsamen technischen Spezifikationen gibt.
+
+17. Konformitätsbewertung für die Wiederaufbereitung von Medizinprodukten
+durch Dritte:
+a.
+
+85
+
+Für das wiederaufbereitete Produkt muss eine Erklärung ausgestellt werden
+mit folgenden Angaben:
+1. Identifikation des Produkts,
+2. Name und Adresse des wiederaufbereitenden Betriebs,
+3. Erklärung, dass das Produkt nach den Anweisungen der Person, die das
+Produkt erstmals in Verkehr gebracht hat, wiederaufbereitet worden ist,
+oder Erklärung, dass mit einer Risikoanalyse und einem Validierungsverfahren der Nachweis erbracht worden ist, dass das eigene Wiederaufbereitungsverfahren gleich sicher und wirksam angewendet wird.
+SR 818.123.1
+
+27
+
+812.213
+
+28
+
 Heilmittel
 
-Anhang 4
+b.
+
+Der wiederaufbereitende Betrieb muss über ein geeignetes Qualitätssicherungssystem nach national oder international anerkannten Normen verfügen.
+
+c.
+
+Die Dokumentation der Wiederaufbereitung muss belegen, dass das Produkt
+gemäss Buchstabe a Ziffer 3 wiederaufbereitet worden ist.
+
+812.213
+
+Medizinprodukteverordnung
+
+Anhang 486
 
 Entsprechungen von Ausdrücken in den EG-Richtlinien
-90/385/EWG, 93/42/EWG sowie 98/79/EG und in der MepV
+90/385/EWG87, 93/42/EWG88 sowie 98/79/EG89 und in der MepV
 Für die korrekte Auslegung der Anhänge der EG-Richtlinien, auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 EG-Ausdruck
 
@@ -1336,31 +1767,25 @@ benannte Stelle
 
 Konformitätsbewertungsstelle
 
-Richtlinie 80/181/EWG33
+Richtlinie 80/181/EWG90
 
 Einheiten-Verordnung vom 23. November
-1994 (SR 941.202)
+199491
 
 EG-Konformitätserklärung
 (Anhang 2 bzw. II, vollständiges
 Qualitätssicherungssystem)
 
-Konformitätserklärung zum
-vollständigen Qualitätssicherungssystem
+Konformitätserklärung zum vollständigen
+Qualitätssicherungssystem
 
-Verantwortliche Person
-gemäss Artikel 14 Absatz 2
-der Richtlinie 93/42 EWG
+Verantwortliche Person gemäss
+Artikel 14 Absatz 2 der Richtlinie
+93/42/EWG
 
 Person, die erstmals in Verkehr bringt
 
-in der Gemeinschaft niedergelassener
 Bevollmächtigter
-
-Person, die erstmals in Verkehr bringt
-
-in der Gemeinschaft niedergelassener
-Importeur
 
 Person, die erstmals in Verkehr bringt
 
@@ -1372,211 +1797,47 @@ Auslegung (von Produkten)
 
 Entwicklung (von Produkten)
 
-zuständige Stelle gemäss Richtlinie
-65/65/EWG34
-
-Schweizerisches Heilmittelinstitut, Bern
-
 EG-Baumusterprüfbescheinigung
 
 Baumusterprüfbescheinigung
 
-33
-34
-
-22
-
-ABl Nr. L 39 vom 15.02.1980, S. 4
-ABl Nr. L 22 vom 09.02.1965, S. 369/65
-
-812.213
-
-Medizinprodukteverordnung
-
-Anhang 5
-(Art. 29 Abs. 1)
-
-Voraussetzungen für Bewilligungen und Anmeldungen
-nach Artikel 29 Absatz 1 für Medizinprodukte für die
-In-vitro-Diagnostik zur Erkennung von übertragbaren
-Krankheiten des Menschen
-1 Voraussetzungen für den Vertrieb
-Medizinprodukte für die In-vitro-Diagnostik zur Erkennung von übertragbaren
-Krankheiten des Menschen (IVD) dürfen in der Schweiz nur in Verkehr gebracht
-werden, wenn:
-a.
-
-sie zur vorgesehenen Verwendung geeignet sind (Spezifität, Sensitivität);
-
-b.
-
-sie in ihrer Aufmachung Ziffer 3 entsprechen;
-
-c.
-
-die Herstellerin über ein Qualitätssicherungssystem verfügt und die sachgemässe Herstellung und Qualitätskontrolle der IVD gewährleistet.
-
-2 Produktedossier
-2.1 Die Person, die erstmals in Verkehr bringt, muss in einer Amtssprache oder in
-Englisch ein Produktedossier erstellen und laufend nachführen.
-2.2 Das Produktedossier zum IVD muss enthalten:
-a.
-
-den Namen und die Adresse des Herstellers und des Importeurs;
-
-b.
-
-den Handelsnamen;
-
-c.
-
-die Zusammensetzung;
-
-d.
-
-die Beschreibung des Herstellungsverfahrens;
-
-e.
-
-die Beschreibung der Massnahmen, die getroffen wurden, um mögliche, mit
-der Handhabung des IVD verbundene Gefahren zu eliminieren;
-
-f.
-
-die Gebrauchsanleitung;
-
-g.
-
-die Ergebnisse aller Studien über die Eignung zur vorgesehenen Verwendung;
-
-h.
-
-die Begründung der Haltbarkeitsdauer;
-
-i.
-
-Angaben über Verpackung, Behälter und Packungsbeilage.
-
-3 Aufmachung
-3.1 Die Verpackung eines IVD muss enthalten:
-a.
-
-den Namen des IVD;
-
-b.
-
-den Verwendungszweck;
-
-c.
-
-den Namen und die Adresse der Firma oder Person, welche das IVD angemeldet oder um eine Bewilligung zum Vertrieb nachgesucht hat;
-23
-
-812.213
-d.
-
-Heilmittel
-
-eine Warnung, wenn es sich um potenziell infektiöses oder sonstwie gefährliches Material handelt;
-
-e.
-
-die Lagerungsbedingungen;
-
-f.
-
-die Lotnummer;
-
-g.
-
-das Verfalldatum.
-
-3.2 IVD müssen auf dem Behälter mindestens folgende Angaben enthalten:
-a.
-
-den Namen des IVD;
-
-b.
-
-die Identifikation.
-
-3.3 Die Packungsbeilage muss enthalten:
-a.
-
-den Namen des Produktes, dessen Verwendungszweck, den Namen und die
-Adresse der Firma oder Person, welche das Produkt anmeldete oder um eine
-Bewilligung zum Vertrieb nachsuchte sowie eine Warnung, wenn es sich um
-potentiell infektiöses oder sonstwie gefährliches Material handelt;
-
-b.
-
-eine Anleitung für die Testdurchführung;
-
-c.
-
-Angaben über Vorsichtsmassnahmen und allfällige Störfaktoren.
-
-3.4 Die Packungsbeilage darf keine Angaben enthalten, die nicht im Produktedossier belegt sind.
-3.5 Können aus technischen Gründen nicht alle Angaben angebracht werden, so
-kann das Institut dem Gesuchsteller erlauben, auf gewisse Angaben zu verzichten.
-4 Anmeldung (notification)
-4.1 Die Person, die erstmals in Verkehr bringt, muss IVD, welche sie in der
-Schweiz vertreiben oder zu diesem Zweck in die Schweiz einführen will, vor dem
-Erstvertrieb dem Institut anmelden. Ziffer 5 bleibt vorbehalten.
-4.2 Mit der Anmeldung sind folgende Angaben zu machen:
-a.
-
-der Name und die Adresse des Herstellers und des Importeurs;
-
-b.
-
-der Handelsname;
-
-c.
-
-die Beschreibung;
-
-d.
-
-der Verwendungszweck;
-
-e.
-
-die Gebrauchsanleitung.
-
-4.3 Die Person, die erstmals in Verkehr bringt, muss eine Erklärung beilegen, mit
-der sie bestätigt, dass:
-a.
-
-das IVD den hier festgelegten Bestimmungen entspricht;
-
-b.
-
-ein Produktedossier nach Ziffer 2 besteht.
-
-4.4 Das IVD kann vertrieben werden, sobald das Institut den Empfang der Unterlagen bestätigt hat.
-
-24
-
-Medizinprodukteverordnung
-
-812.213
-
-5 Bewilligung zum Vertrieb (pre-market approval)
-5.1 Für den Vertrieb eines IVD zur direkten oder indirekten Erkennung von Infektionskrankheiten, die durch das Human Immunodeficiency Virus (HIV), das Hepatitis-B-Virus (HBV) oder das Hepatitis-C-Virus (HCV) verursacht werden, bedarf es
-einer Bewilligung des Instituts.
-5.2 Die Bewilligung wird erteilt, wenn die Voraussetzungen von Ziffer 1 erfüllt
-sind. Sie kann mit Auflagen verbunden werden.
-5.3 Die gesuchstellende Person muss das Produktedossier beilegen. Das Institut
-kann zusätzliche Angaben verlangen.
-
-25
+86
+87
+88
+89
+90
+91
+
+Fassung gemäss Ziff. III Abs. 2 der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
+ABl. L 189 vom 20.7.1990, S. 17, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 169 vom 12.7.1993, S.1, zuletzt geändert durch die Richtlinie 2007/47/EG,
+ABl. L 247 vom 21.9.2007, S. 21.
+ABl. L 331 vom 7.12.1998, S. 1, zuletzt geändert durch die Verordnung (EG)
+Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+ABl Nr. L 39 vom 15.02.1980. S. 4
+SR 941.202
+
+29
 
 812.213
 
 Heilmittel
 
-Anhang 635
+Anhang 592
+
+92
+
+30
+
+Aufgehoben durch Ziff. III Abs. 3 der V vom 24. März 2010, mit Wirkung seit 1. April
+2010 (AS 2010 1215).
+
+Medizinprodukteverordnung
+
+812.213
+Anhang 693
 (Art. 18)
 
 1. Produktegruppen
@@ -1590,15 +1851,18 @@ Produkte zur Injektion, die dazu bestimmt sind, länger als 30 Tage im Körper d
 
 b.
 
-Laser der Klasse 4 gemäss Norm EN 60825-1:199436 und Änderungen
-A1:2002 und A2:2001 (hochenergetische Laser).
+Laser der Klasse 4 gemäss Norm EN 60825-1:199494 und Änderungen
+A1:2002 und A2:2001 (hochenergetische Laser);
+
+c.
+
+Hochenergetische gepulste nichtkohärente Lichtquellen, wie z.B. hochenergetische Blitzlampen.
 
 2. Anforderungen an die Ausbildung:
 
-35
-36
+93
 
-26
+94
 
 a.
 
@@ -1607,15 +1871,24 @@ entsprechender Weiterbildung im Bereich der Injektion langzeitverbleibender Prod
 
 b.
 
-Hochenergetische Laser dürfen durch Kosmetiker und Kosmetikerinnen mit
-eidgenössischem oder gleichwertigem Fachausweis oder durch Personen mit
-gleichwertiger Ausbildung und Weiterbildung angewendet werden, sofern
-sie ausreichend zur Gerätebedienung ausgebildet wurden.
+Hochenergetische Laser und hochenergetische gepulste nichtkohärente
+Lichtquellen dürfen durch Kosmetikerinnen und Kosmetiker mit eidgenössischem oder gleichwertigem Fachausweis oder durch Personen mit gleichwertiger Ausbildung und Weiterbildung angewendet werden, sofern sie ausreichend zur Gerätebedienung ausgebildet wurden.
 
 c.
 
-Patientinnen und Patienten, die mit hochenergetischem Laser behandelt werden, sind vor und nach der Behandlung ärztlich zu betreuen.
+Patientinnen und Patienten, die mit hochenergetischem Laser oder hochenergetischen gepulsten nichtkohärenten Lichtquellen behandelt werden,
+sind vor und nach der Behandlung ärztlich zu betreuen.
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 18. Aug. 2004 (AS 2004 4037).
+Eingefügt durch Ziff. II Abs. 2 der V vom 18. Aug. 2004 (AS 2004 4037). Bereinigt
+gemäss Ziff. III Abs. 1 der V vom 24. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1215).
 Diese Norm kann beim Schweizerischen Informationszentrum für technische Regeln,
 Bürglistr. 29, 8400 Winterthur bezogen werden.
+
+31
+
+812.213
+
+32
+
+Heilmittel
