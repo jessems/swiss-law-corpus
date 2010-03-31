@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.315.2"
 title: "RÈGLEMENT relatif au système de rétribution des collaborateurs de l’Etat de Vaud"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/135306/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/135308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24198"
 format: "pdf"
 ---
 
-Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.12.2008 (en vigueur)
+Adopté le 28.11.2008, entrée en vigueur le 01.12.2008 - Etat au 01.04.2010 (en vigueur)
 
 RÈGLEMENT
 relatif au système de rétribution des collaborateurs de l’Etat de Vaud
@@ -43,7 +43,7 @@ L’échelle des salaires figure en annexe 2.
 Elle est divisée en 18 classes de salaire.
 
 Art. 3
-Classes salariales
+Classes salariales 1
 1
 Chaque classe comprend un salaire minimum et un salaire maximum.
 2
@@ -57,14 +57,61 @@ deuxième 9 échelons, la troisième 9 échelons.
 4
 
 La progression au sein de chaque classe est répartie de la manière suivante :
-a.
-b.
-c.
 
-dans la 1ère zone, l’augmentation représente 2,44% du salaire minimum ;
-dans la 2ème zone, l’augmentation représente 1,67% du salaire minimum ;
-dans la 3ème zone, l’augmentation représente 1,17% du salaire minimum.
+a. dans la 1ère zone, l’augmentation représente 2,44% du salaire minimum ;
+b. dans la 2ème zone, l’augmentation représente 1,67% du salaire minimum ;
+c. dans la 3ème zone, l’augmentation représente 1,17% du salaire minimum.
+5
+A chaque échelon correspond un salaire de référence.
+6
 
+Le montant de l'augmentation annuelle correspond à la différence entre deux échelons consécutifs.
+
+Fixation du salaire initial 1
+a) principe
+1
+Le Service du personnel fixe le salaire initial du collaborateur entre le minimum et le maximum de la classe salariale
+attribuée à la fonction.
+Art. 3a
+
+2
+
+L'expérience exploitable du collaborateur détermine l'échelon d'entrée dans la fonction.
+
+3
+
+Est considérée comme expérience exploitable, l'expérience utile pour l'exercice de la fonction.
+
+4
+
+L'expérience exploitable maximale correspond en règle générale à la différence entre l'âge du collaborateur et l'âge
+d'entrée théorique dans la fonction.
+5
+
+Les âges d'entrée théoriques dans les fonctions sont définis par le Conseil d'Etat.
+
+b) expérience exploitable 1
+Art. 3b
+1
+Les expériences du collaborateur résultant de son dossier de candidature sont converties en années d'expérience
+exploitable sur la base des coefficients suivants :
+a. expérience identique ou très semblable : 1.00 ;
+b. expérience en majeure partie exploitable : 0.66 ;
+c. expérience en partie exploitable : 0.33 ;
+d. expérience sans relation avec la fonction : 0.00.
+2
+Sont réservées les situations particulières, notamment celles dans lesquelles le salaire initial fixé conformément à l'alinéa
+premier n'est pas en adéquation avec les conditions du marché du travail.
+
+172.315.2
+
+R. système de rétribution
+
+c) réengagement 1
+Art. 3c
+1
+Lorsque le collaborateur démissionne et est réengagé dans la même fonction au cours de la même année civile, le salaire
+initial correspond au salaire prévalant à la date de la résiliation des rapports de travail.
 Art. 4
 
 Salaire
@@ -113,16 +160,41 @@ L’autorité d’engagement fixe en règle générale au collaborateur un déla
 d’accès à la fonction. Lorsqu’une formation est nécessaire, le règlement du 9 décembre 2002 sur la formation continue
 A
 s’applique.
+Art. 7 1
 
-172.315.2
+…
 
-R. système de rétribution
-
-Art. 7
-Réduction des augmentations annuelles
+Art. 7a
+Progression 1
 1
-En cas de congé non payé de plus de 3 mois, l’augmentation annuelle ordinaire de salaire est réduite proportionnellement
-à la durée totale du congé.
+Pour autant qu'il justifie six mois d'activité, le collaborateur progresse chaque année d'un échelon.
+Art. 7b
+Promotion 1
+1
+Lorsque le collaborateur fait l'objet d'une promotion, soit le passage à un niveau de fonction plus élevé, le Service du
+personnel détermine le nouveau salaire conformément aux dispositions relatives à la fixation du salaire initial.
+2
+
+Le salaire déterminé conformément à l'alinéa 1 ne peut pas être inférieur au salaire avant promotion.
+
+Art. 7c
+Indemnité pour travaux spéciaux 1
+1
+Il peut être versé une indemnité pour travaux spéciaux au collaborateur :
+a.
+
+qui accomplit des tâches particulières découlant notamment d'une modification de l'organisation du travail et
+qui ne figurent pas dans son cahier des charges ;
+b. qui assure le remplacement du titulaire d'une fonction supérieure pour une durée équivalente ou supérieure à un
+mois, lorsque ce remplacement ne figure pas dans son cahier des charges ou qu'il dépasse notablement les
+exigences de sa fonction.
+2
+L'autorité d'engagement fixe le montant de l'indemnité pour travaux spéciaux sur la base d'une proposition motivée et
+après avoir obtenu le préavis du SPEV.
+3
+
+L'indemnité au sens de l'alinéa 1, lettre a) ne peut en principe pas être cumulée avec l'augmentation de salaire prévue à
+l'article 26, alinéa 3 LPers A.
 Art. 8
 Abrogation
 1
@@ -263,10 +335,13 @@ Tableau des modifications ( RSRC )
 172.315.2
 
 en vigueur
-Etat au 01.12.2008
+Etat au 01.04.2010
 
 Règlement relatif au système de rétribution des collaborateurs de
 l’Etat de Vaud (RSRC)
+
+172.315.2-01
+
 du 28.11.2008
 
 (RA/FAO 02.12.2008)
@@ -274,6 +349,74 @@ du 28.11.2008
 ev le 01.12.2008
 
 (RA/FAO 02.12.2008)
+
+modif. en
+
+(RA/FAO 02/06.04.2010)
+
+ev le 01.04.2010
+
+(RA/FAO 02/06.04.2010)
+
+bloc le 17.03.2010
+Actes liés
+Art.
+3
+3a
+3b
+3c
+7
+7a
+7b
+7c
+
+Alinéa(s)
+5-6
+
+172.315.2-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+Abrogation
+Introduction
+Introduction
+Introduction
+
+(RA/FAO 15.06.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 15.06.2010)
+
+bloc le 19.05.2010
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 Tableau des commentaires (RSRC)
 
@@ -300,6 +443,12 @@ Art. 6
 lien vers article
 
 Comm. A : Règlement du 09.12.2002 sur la formation continue ( RSV 172.31.2)
+
+Art. 7c
+
+lien vers article
+
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Annexe 1
 Fonctions hors périmètre DECFO-SYSREM
