@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/104728/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/104735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2007 (en vigueur)
+Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 01.04.2010 (en vigueur)
 
 RÈGLEMENT
 sur les départements de l’administration
@@ -263,10 +263,19 @@ La Chancellerie d’Etat (y compris la médiation administrative et la lutte con
 administrativement à ce département, qui est par ailleurs chargé des relations avec le Tribunal cantonal et le Tribunal
 administratif.
 Art. 12
+
+1
+
 1
 
 La Chancellerie d’Etat est chargée, sous l’autorité de la présidente ou du président du Conseil d’Etat, de la coordination,
 de l’organisation, de l’information et de la représentation du Collège gouvernemental.
+2
+
+La Chancellerie d’Etat est également chargée de la transmission des décisions du Conseil d’Etat aux départements,
+services ou entités chargés de les exécuter et veille à en informer les secrétariats généraux. Pour les décisions dont l’enjeu
+ou tout motif particulier justifie que l’on s’assure de leur exécution dans un délai déterminé, elle assure directement le
+contrôle nécessaire.
 Art. 13
 1
 
@@ -299,7 +308,7 @@ Règlement sur les départements de l’administration (RdéA)
 172.215.1-01
 
 en vigueur
-Etat au 01.07.2007
+Etat au 01.04.2010
 Actes liés
 
 du 01.07.2007
