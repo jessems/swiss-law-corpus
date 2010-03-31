@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2010)
+vom 9. November 2001 (Stand am 1. April 2010)
 
 Das Schweizerische Heilmittelinstitut (Institut),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -34,13 +34,14 @@ a.
 Pharmacopoea Europaea, 6. Ausgabe (Ph. Eur. 6), vom März 20067, Nachtrag 6.1 zur Pharmacopoea Europaea vom März 20077, Nachtrag 6.2 zur
 Pharmacopoea Europaea vom März 20077, Nachtrag 6.3 zur Pharmacopoea
 Europaea vom März 20077, Nachtrag 6.4 zur Pharmacopoea Europaea vom
-März 20087, Nachtrag 6.5 zur Pharmacopoea Europaea vom März 20087
-und Nachtrag 6.6 zur Pharmacopoea Europaea vom März 20087;
+März 20087, Nachtrag 6.5 zur Pharmacopoea Europaea vom März 20087,
+Nachtrag 6.6 zur Pharmacopoea Europaea vom März 20087 und Nachtrag
+6.7 zur Pharmacopoea Europaea vom März 20097;
 
 AS 2001 3008
 1
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
-vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
+vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 2
 SR 812.21
 3
@@ -49,16 +50,16 @@ SR 812.212.1
 SR 812.216
 5
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
-vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
+vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 4. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4563).
+Fassung gemäss Ziff. I der V des Institutsrats vom 11. Dez. 2009, in Kraft seit 1. April
+2010 (AS 2009 7091).
 7
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
-kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen
-Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können
-einzelne Texte in deutscher Sprache als Druckfahnen bei der Abteilung Pharmakopöe der
-Swissmedic, dem Schweizerischen Heilmittelinstitut bezogen werden.
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen
+bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in
+deutscher Sprache als Druckfahnen bei der Abteilung Pharmakopöe der Swissmedic
+(Schweizerisches Heilmittelinstitut) bezogen werden.
 
 1
 
@@ -88,11 +89,11 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
 2
 
-Sie wird von der Swissmedic, dem Schweizerischen Heilmittelinstitut, herausgegeben und
-kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen
-Bedingungen bezogen werden.
+Sie wird von der Swissmedic (Schweizerischen Heilmittelinstitut) herausgegeben und
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen
+bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
-vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
+vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 
 Erlass der Pharmakopöe und Anerkennung von Arzneibüchern
 
@@ -126,7 +127,7 @@ Aus Grossbritannien: British Homoeopathic Pharmacopoeia 1999
 Herstellungsvorschriften Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 und 1213.
 
 Eingefügt durch Anhang 7 Ziff. II der Komplementär- und Phytoarzneimittelverordnung
-vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (SR 812.212.24).
+vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 Dieses Arzneibuch kann beim Deutschen Apotheker Verlag Stuttgart unter der InternetAdresse http://www.dav-buchhandlung.de oder beim Govi-Verlag – Pharmazeutischer
 Verlag GmbH Eschborn unter der Internet-Adresse http://www.govi.de bezogen werden.
 Dieses Arzneibuch kann bei Le moniteur des pharmacies et des laboratoires unter der
