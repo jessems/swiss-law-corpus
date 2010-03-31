@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.110"
 title: "Verordnung zum Gastgewerbegesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19282/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/19283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4472"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten inn
 SG 563.100.
 
 1
-1. 1. 2009 81
+1. 5. 2010 84
 
 563.110
 
@@ -141,7 +141,7 @@ der nach § 15 des Gesetzes zuständigen Fachbehörden eingeschränkt
 wurden.
 
 3
-1. 1. 2009 81
+1. 5. 2010 84
 
 563.110
 
@@ -207,13 +207,25 @@ sofern die Einhaltung dieser Bestimmungen durch Aufsichtspersonen
 sichergestellt ist.
 2
 Das Verbot des Alkoholangebots in Automaten beschränkt sich ausschliesslich auf öffentlich zugängliche Automaten.
-Rauchverbot
-§ 16. Betriebe mit einer Restaurationsfläche von mehr als 100 m2
-haben einen abgegrenzten Bereich mit einer genügenden Anzahl von
-Nichtraucherplätzen einzurichten. Diese müssen gut sichtbar gekennzeichnet sein.
+Rauchverbot in Innenräumen2a)
+§ 16.2a)Öffentlich zugänglich ist ein Raum, der von jedermann insbesondere zum Zweck des entgeltlichen Erwerbs von Speisen und/oder
+Getränken zum Konsum an Ort und Stelle betreten werden darf.
+2
+Ein Fumoir ist ein Raum innerhalb eines dem Gastgewerbegesetz unterstehenden Betriebs, in welchem geraucht werden darf. Gäste, die
+sich in Fumoirs aufhalten, dürfen nicht bedient werden. Fumoirs dürfen nicht als Durchgangsräume zu denjenigen Räumlichkeiten dienen,
+die für Nichtraucherinnen und Nichtraucher bestimmt sind. Sie müssen
+über eine eigene Lüftung verfügen.
+3
+Auch in Zelten, Wintergärten, Hallen oder Eingangsbereichen gilt
+das Rauchverbot, sofern sie auf mehr als der Hälfte aller Seiten geschlossen sind.
+
+2a)
+
+§ 16 samt Titel in der Fassung des RRB vom 17. 2. 2009 (wirksam seit 1. 4.
+2010).
 
 5
-1. 1. 2009 81
+1. 5. 2010 84
 
 563.110
 
@@ -273,4 +285,4 @@ Wirksam seit 17. 7. 2005.
 4)
 
 7
-1. 1. 2009 81
+1. 5. 2010 84
