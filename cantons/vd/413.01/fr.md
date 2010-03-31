@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.01"
 title: "LOI sur la formation professionnelle"
 lang: "fr"
-version: "2009-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8328d52a-bee8-46f4-a91c-26b59e0ba891/html"
+version: "2010-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/413.01?id=51e5078b-b43f-456f-96f1-668d540f65b6"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21987"
 format: "portal-html"
 ---
@@ -52,9 +52,9 @@ décrète
 
 ###### Art. 4 Département en charge de la formation
 
-<sup>1</sup> Le département en charge de la formation professionnelle (ci-après : le département) est l'autorité compétente en matière de formation professionnelle. Sauf dispositions contraires de la présente loi, il accomplit les tâches qui sont attribuées par le droit fédéral à l'autorité cantonale.
+<sup>1</sup> Le département en charge de la formation professionnelle (ci-après : le département)[^3] est l'autorité compétente en matière de formation professionnelle. Sauf dispositions contraires de la présente loi, il accomplit les tâches qui sont attribuées par le droit fédéral à l'autorité cantonale.
 
-<sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de la formation professionnelle (ci-après : le service) à moins que la présente loi n'en dispose autrement ou attribue la compétence au chef de département.
+<sup>2</sup> Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de la formation professionnelle (ci-après : le service)[^3] à moins que la présente loi n'en dispose autrement ou attribue la compétence au chef de département.
 
 <sup>3</sup> Le département ou le service peuvent en outre déléguer l'exécution de certaines tâches à des autorités communales, à des personnes morales de droit public, à des prestataires de droit privé accrédités, à des associations à but non lucratif ou à des organisations du monde du travail.
 
@@ -72,7 +72,7 @@ décrète
 - b. fournir au département un appui dans le domaine prospectif ;
 - c. assurer un lien avec les autres domaine de formation, en particulier la scolarité obligatoire.
 
-<sup>2</sup> Le règlement[^3] précise les missions, la composition et l'organisation du conseil.
+<sup>2</sup> Le règlement[^4] précise les missions, la composition et l'organisation du conseil.
 
 ###### Art. 7 Terminologie
 
@@ -107,7 +107,7 @@ décrète
 
 <sup>1</sup> La formation professionnelle initiale dispensée dans les écoles de culture générale et de commerce est régie par la présente loi.
 
-<sup>2</sup> La législation sur l'enseignement supérieur[^4] règle l'organisation de ces écoles, les admissions ainsi que les droits et obligations du personnel enseignant.
+<sup>2</sup> La législation sur l'enseignement supérieur[^5] règle l'organisation de ces écoles, les admissions ainsi que les droits et obligations du personnel enseignant.
 
 ###### Art. 10 Autres formes de formation
 
@@ -147,9 +147,9 @@ décrète
 
 <sup>1</sup> L'autorisation est octroyée à l'entreprise ou au réseau qui en fait la requête auprès du département si :
 
-- a. le formateur désigné remplit les conditions de la législation fédérale ;
+- a. le formateur désigné remplit les conditions de la législation fédérale[^1] ;
 - b. les conditions de formation sont adéquates, en particulier, elles respectent la législation sur le travail ;
-- c. l'ordonnance fédérale sur la formation professionnelle[^5] concernée est respectée. En particulier, l'activité professionnelle de l'entreprise ou du réseau couvre tous les domaines de la formation.
+- c. l'ordonnance fédérale sur la formation professionnelle[^6] concernée est respectée. En particulier, l'activité professionnelle de l'entreprise ou du réseau couvre tous les domaines de la formation.
 
 <sup>2</sup> L'entreprise ou le réseau joint à sa requête tous les documents requis par le département.
 
@@ -163,7 +163,7 @@ décrète
 
 <sup>1</sup> L'autorisation de former est accordée pour une durée de six ans. Elle est renouvelable sur requête de l'entreprise ou du réseau.
 
-<sup>2</sup> Le règlement[^3] précise les modalités pratiques du renouvellement qui garantit une procédure simple.
+<sup>2</sup> Le règlement[^4] précise les modalités pratiques du renouvellement qui garantit une procédure simple.
 
 ###### Art. 19 Devoir d'information
 
@@ -179,7 +179,7 @@ décrète
 
 ###### Art. 21 Approbation (14 LFPr)
 
-<sup>1</sup> L'entreprise soumet le contrat d'apprentissage signé par les parties à l'approbation du département dans le délai fixé par le règlement[^3] .
+<sup>1</sup> L'entreprise soumet le contrat d'apprentissage signé par les parties à l'approbation du département dans le délai fixé par le règlement[^4] .
 
 <sup>2</sup> Le contrat d'apprentissage soumis tardivement est transformé, avec l'accord des parties, en contrat de préapprentissage.
 
@@ -217,7 +217,7 @@ décrète
 
 <sup>1</sup> La personne qui désire fréquenter une école professionnelle ou à plein temps située dans un autre canton doit obtenir l'autorisation du département.
 
-<sup>2</sup> Le règlement[^3] précise les critères d'autorisation.
+<sup>2</sup> Le règlement[^4] précise les critères d'autorisation.
 
 ###### Art. 27 Règlement interne
 
@@ -225,7 +225,7 @@ décrète
 
 ###### Art. 28 Gestion des écoles publiques
 
-<sup>1</sup> Le règlement[^3] précise le cadre de gestion des écoles professionnelles, de métiers et de maturité professionnelle publiques.
+<sup>1</sup> Le règlement[^4] précise le cadre de gestion des écoles professionnelles, de métiers et de maturité professionnelle publiques.
 
 ###### Art. 29 Gratuité (22 al. 2 LFPr)
 
@@ -244,7 +244,7 @@ décrète
 - c. la Conférence du corps enseignant ;
 - d. le Conseil des élèves.
 
-<sup>2</sup> Le règlement[^3] précise la composition, la nomination et les attributions des organes.
+<sup>2</sup> Le règlement[^4] précise la composition, la nomination et les attributions des organes.
 
 ###### Art. 32 Conseil d'école
 
@@ -298,7 +298,7 @@ décrète
 
 ###### Art. 41 Ecolages pour les apprentis domiciliés hors canton
 
-<sup>1</sup> Le règlement[^3] précise le montant dû par les apprentis dont le domicile n'est pas situé dans le canton et qui ne bénéficient pas d'un accord sur le financement de la formation avec leur canton d'origine.
+<sup>1</sup> Le règlement[^4] précise le montant dû par les apprentis dont le domicile n'est pas situé dans le canton et qui ne bénéficient pas d'un accord sur le financement de la formation avec leur canton d'origine.
 
 ###### Art. 42 Admission : compétence
 
@@ -316,7 +316,7 @@ décrète
 
 <sup>3</sup> En cas de pénurie générale et durable en places de formation, l'Etat peut augmenter le nombre de places en école de métiers.
 
-<sup>4</sup> Le règlement[^3] précise les critères et la procédure d'admission.
+<sup>4</sup> Le règlement[^4] précise les critères et la procédure d'admission.
 
 ###### Art. 44 Emolument
 
@@ -364,8 +364,8 @@ décrète
 
 <sup>2</sup> Le département délivre l'accréditation si :
 
-- a. la formation, scolaire ou pratique, fournie correspond aux ordonnances fédérales sur la formation ;
-- b. les formateurs et enseignants répondent aux exigences de la législation fédérale ;
+- a. la formation, scolaire ou pratique, fournie correspond aux ordonnances fédérales sur la formation[^6] ;
+- b. les formateurs et enseignants répondent aux exigences de la législation fédérale[^1] ;
 - c. un système de contrôle de la qualité reconnu par la Confédération est mis en place ;
 - d. le lien avec le monde professionnel est garanti.
 
@@ -456,7 +456,7 @@ décrète
 
 <sup>4</sup> Celui qui a effectué la formation complète prévue par les ordonnances sur la formation peut accéder aux procédures de qualification. Le règlement précise les exceptions à cette règle.
 
-<sup>5</sup> Le règlement[^3] précise les modalités, en particulier l'inscription, les types d'examens autorisés, soit les examens partiels et avancés, ainsi que les modalités et types de mesures particulières pouvant être accordées aux candidats en raison d'un handicap.
+<sup>5</sup> Le règlement[^4] précise les modalités, en particulier l'inscription, les types d'examens autorisés, soit les examens partiels et avancés, ainsi que les modalités et types de mesures particulières pouvant être accordées aux candidats en raison d'un handicap.
 
 ###### Art. 63 Gratuité des examens (41 LFPr)
 
@@ -499,7 +499,7 @@ décrète
 
 ###### Art. 68 Accès
 
-<sup>1</sup> La procédure de validation d'acquis est ouverte, sous réserve des conditions prévues par la législation fédérale[^1] , tant aux candidats qui n'ont jamais subi les épreuves d'examens selon l'ordonnance sur la formation applicable, qu'à ceux ayant échoué à ces examens.
+<sup>1</sup> La procédure de validation d'acquis est ouverte, sous réserve des conditions prévues par la législation fédérale[^1] , tant aux candidats qui n'ont jamais subi les épreuves d'examens selon l'ordonnance sur la formation[^6] applicable, qu'à ceux ayant échoué à ces examens.
 
 ###### Art. 69 Bilan initial
 
@@ -509,7 +509,7 @@ décrète
 
 ###### Art. 70 Bilan de compétences
 
-<sup>1</sup> Le candidat établit un bilan de ses compétences ; le bilan est fondé sur le référentiel de compétences lié à l'ordonnance sur la formation concernée et reconnu par la Confédération ou le canton.
+<sup>1</sup> Le candidat établit un bilan de ses compétences ; le bilan est fondé sur le référentiel de compétences lié à l'ordonnance sur la formation[^6] concernée et reconnu par la Confédération ou le canton.
 
 <sup>2</sup> Le département peut proposer un accompagnement.
 
@@ -543,7 +543,7 @@ décrète
 
 <sup>1</sup> Le département met en œuvre les dispositions fédérales relatives à la maturité professionnelle.
 
-<sup>2</sup> Le règlement[^3] précise l'organisation, l'admission, la promotion et les examens en matière de maturité professionnelle.
+<sup>2</sup> Le règlement[^4] précise l'organisation, l'admission, la promotion et les examens en matière de maturité professionnelle.
 
 ###### Art. 76 b) Formation initiale de deux ans - Accès
 
@@ -599,7 +599,7 @@ décrète
 
 ###### Art. 81 Prestataire de la formation à la pratique professionnelle
 
-<sup>1</sup> Le département en charge des affaires pénitentiaires fait office d'entreprise formatrice.
+<sup>1</sup> Le département en charge des affaires pénitentiaires[^3] fait office d'entreprise formatrice.
 
 ## Chapitre VIII Mesures de préparation à la formation professionnelle initiale
 
@@ -607,7 +607,7 @@ décrète
 
 <sup>1</sup> Celui qui accuse un déficit de formation peut bénéficier d'une mesure de préparation à la formation professionnelle initiale (ci-après : mesures de transition).
 
-<sup>2</sup> Est un déficit de formation au sens de la présente loi, toute lacune en rapport avec les exigences figurant dans l'ordonnance sur la formation professionnelle initiale envisagée.
+<sup>2</sup> Est un déficit de formation au sens de la présente loi, toute lacune en rapport avec les exigences figurant dans l'ordonnance sur la formation professionnelle[^6] initiale envisagée.
 
 <sup>3</sup> Autant que possible, les mesures de transition pour les personnes accusant un déficit de formation préparent à une formation initiale qui mène à l'obtention d'un certificat fédéral de capacité.
 
@@ -619,7 +619,7 @@ décrète
 
 <sup>3</sup> Les écoles publiques peuvent proposer des mesures de transition.
 
-<sup>4</sup> Le règlement[^3] précise pour le surplus les différents types de mesures de transition.
+<sup>4</sup> Le règlement[^4] précise pour le surplus les différents types de mesures de transition.
 
 ###### Art. 84 Contenu des mesures (7 OFPr)
 
@@ -811,7 +811,7 @@ décrète
 
 ###### Art. 108 Enseignants des écoles publiques
 
-<sup>1</sup> Les droits et obligations du personnel enseignant des écoles publiques sont régis par la loi scolaire[^2] , sous réserve des dispositions particulières de la présente loi et de son règlement[^3] .
+<sup>1</sup> Les droits et obligations du personnel enseignant des écoles publiques sont régis par la loi scolaire[^2] , sous réserve des dispositions particulières de la présente loi et de son règlement[^4] .
 
 <sup>2</sup> Le règlement précise les droits et obligations du personnel enseignant des écoles publiques ainsi que les différentes catégories de fonctions. Il détermine aussi les conditions et les modalités en cas de détachement.
 
@@ -825,7 +825,7 @@ décrète
 
 <sup>1</sup> En plus des trois jours de disponibilité prévus à l'article 75, lettre b) de la loi scolaire[^2] , les enseignants des écoles publiques peuvent être convoqués jusqu'à concurrence de cinq jours au début des vacances d'été pour des travaux d'examen ou pour des activités dans le cadre de l'établissement.
 
-<sup>2</sup> Le règlement[^3] fixe les modalités.
+<sup>2</sup> Le règlement[^4] fixe les modalités.
 
 # Titre VII Formation continue à des fins professionnelles
 
@@ -845,7 +845,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat peut reconnaître un diplôme délivré à la suite d'une formation continue à des fins professionnelles.
 
-<sup>2</sup> Les critères sont fixés dans le règlement[^3] .
+<sup>2</sup> Les critères sont fixés dans le règlement[^4] .
 
 ###### Art. 113 Qualité (8 al. 1 LFPr)
 
@@ -911,7 +911,7 @@ décrète
 
 <sup>3</sup> Le montant de la subvention est au maximum équivalent aux coûts réels plafonnés supportés par le prestataire d'une tâche lorsque celle-ci lui a été déléguée par une autorité en application de la présente loi.
 
-<sup>4</sup> Le règlement[^3] précise les modalités de fixation des coûts réels plafonnés.
+<sup>4</sup> Le règlement[^4] précise les modalités de fixation des coûts réels plafonnés.
 
 ###### Art. 119 Forfaits
 
@@ -943,7 +943,7 @@ décrète
 
 <sup>1</sup> Les prestations offertes par les prestataires publics de la formation ou le département peuvent faire l'objet d'émoluments sous réserve de dispositions contraires du droit fédéral.
 
-<sup>2</sup> Le règlement[^3] en précise les modalités.
+<sup>2</sup> Le règlement[^4] en précise les modalités.
 
 # Titre IX Fondation en faveur de la formation professionnelle
 
@@ -958,7 +958,7 @@ décrète
 <sup>1</sup> La Fondation a pour but :
 
 - a. de répartir la charge des coûts non subventionnés liée à la formation professionnelle entre tous les employeurs du canton ;
-- b. d'encourager les entreprises prestataires de formation par la prise en charge des coûts de formation leur incombant en application de la législation fédérale[^1] et cantonale[^3] sur la formation professionnelle.
+- b. d'encourager les entreprises prestataires de formation par la prise en charge des coûts de formation leur incombant en application de la législation fédérale[^1] et cantonale[^4] sur la formation professionnelle.
 
 ## Chapitre II Organisation
 
@@ -976,7 +976,7 @@ décrète
 
 <sup>2</sup> Il assure le suivi et la surveillance de l'activité de l'administrateur.
 
-<sup>3</sup> Le règlement[^3] précise pour le reste les compétences du Conseil de fondation.
+<sup>3</sup> Le règlement[^4] précise pour le reste les compétences du Conseil de fondation.
 
 ###### Art. 128 Conseil de fondation - Composition
 
@@ -996,7 +996,7 @@ décrète
 
 <sup>2</sup> L'administrateur est nommé par le Conseil de fondation.
 
-<sup>3</sup> Le règlement[^3] précise les compétences de l'administrateur, les modalités du fonctionnement et la gestion de la Fondation.
+<sup>3</sup> Le règlement[^4] précise les compétences de l'administrateur, les modalités du fonctionnement et la gestion de la Fondation.
 
 ###### Art. 130 Organe de révision externe
 
@@ -1052,7 +1052,7 @@ décrète
 
 ###### Art. 137 Subsidiarité[^14]
 
-<sup>1</sup> La contribution à la Fondation cantonale est subsidiaire à celle à une fondation ou un fonds destiné à la formation professionnelle institué par une convention collective de travail ou par une autre loi cantonale ou fédérale (ci-après : la fondation ou le fonds institué).
+<sup>1</sup> La contribution à la Fondation cantonale est subsidiaire à celle à une fondation ou un fonds destiné à la formation professionnelle institué par une convention collective de travail ou par une autre loi cantonale (ci-après : la fondation ou le fonds institué).
 
 <sup>2</sup> La Fondation cantonale remet à la fondation ou au fonds institué tout ou partie des contributions encaissées auprès des entreprises affiliées à celui-ci en fonction des prestations figurant à l'article 139 prises en charge par la fondation ou le fonds institué.
 
@@ -1176,10 +1176,10 @@ décrète
 
 [^1]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
 [^2]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^3]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
-[^4]: Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
-[^5]: Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
-[^6]: Voir la section RS 412
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Règlement du 30.06.2010 d'application de la loi du 09.06.2009 sur la formation professionnelle (BLV 413.01.1)
+[^5]: Loi du 17.09.1985 sur l'enseignement secondaire supérieur (BLV 412.11)
+[^6]: Ordonnance du 19.11.2003 sur la formation professionnelle (RS 412.101)
 [^7]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^8]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
 [^9]: Loi du 20.09.2005 sur les finances (BLV 610.11)
@@ -1190,4 +1190,4 @@ décrète
 [^14]: Historique: Modif. 1 du 12.01.2010 (Modification Al. 1; entrée en vigueur au 01.04.2010)
 [^15]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
 [^16]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^17]: Voir l'organigramme de l'Etat de Vaud
+[^17]: Voir la section RS 412
