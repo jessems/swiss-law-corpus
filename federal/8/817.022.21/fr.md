@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'étiquetage et la publicité des denrées alimentaires (OEDAl)"
 short: "OEDAl"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20090525-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’étiquetage et la publicité des denrées alimentaires
 (OEDAl)
-du 23 novembre 2005 (Etat le 25
-
-mai 2009)
+du 23 novembre 2005 (Etat le 1er avril 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -595,7 +593,7 @@ dans les autres cas: dépasse ou puisse dépasser 1 g par kilogramme ou par
 litre de la denrée alimentaire prête à consommer;
 
 d.17 dans le cas des huiles et des graisses végétales contenant de l’huile
-d’arachide entièrement raffinée: dépasse ou puisse dépasser 1 g d’huile
+d’arachide entièrement raffinée: dépasse ou puisse dépasser 10 g d’huile
 d’arachide par kilogramme ou par litre de la denrée alimentaire prête à
 consommer.
 4 La personne responsable doit pouvoir démontrer que toutes les mesures requises
@@ -618,10 +616,12 @@ l’étiquetage des boissons titrant plus de 1,2 % d’alcool en volume. Cette i
 comporte le mot «contient» suivi de la dénomination des ingrédients concernés. 18
 
 17
+
 18
 
-Introduite par le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009
-(RO 2009 2025).
+Introduite par le ch. I de l'O du DFI du 11 mai 2009 (RO 2009 2025). Nouvelle teneur
+selon le ch. I de l'O du DFI du 17 mars 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 975).
 Introduit par le ch. I de l'O du DFI du 11 mai 2009, en vigueur depuis le 25 mai 2009
 (RO 2009 2025).
 
@@ -2172,6 +2172,7 @@ selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être remises au c
 
 déclarées et prônées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être
 remises au consommateur jusqu’à épuisement des stocks.
+2bis La durée d’application de l’al. 2 est prolongée jusqu’au 31 décembre 2010.61
 3 Les produits possédant déjà, avant le 1er janvier 2005, des marques de fabrique ou
 
 des noms commerciaux qui ne correspondent pas aux modifications du 7 mars 2008
@@ -2182,19 +2183,14 @@ jusqu’au 19 janvier 2022.
 cations du 7 mars 2008 de la présente ordonnance, un délai transitoire s’applique
 jusqu’au 31 mars 2009.
 
-Disposition transitoire de la modification du 11 mai 200961
-Les denrées alimentaires non conformes à la modification du 11 mai 2009 de la
-présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien
-droit jusqu’au 31 octobre 2011. Elles peuvent être remises au consommateur jusqu’à
-épuisement des stocks.
-
 59
 60
 61
 
 RO 2006 4981
 RO 2008 1029
-RO 2009 2025
+Introduit par le ch. II de l'O du DFI du 17 mars 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 975).
 
 31
 
@@ -2202,7 +2198,23 @@ RO 2009 2025
 
 Denrées alimentaires et objets usuels
 
-Annexe 162
+Disposition transitoire de la modification du 11 mai 200962
+Les denrées alimentaires non conformes à la modification du 11 mai 2009 de la
+présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien
+droit jusqu’au 31 octobre 2011. Elles peuvent être remises au consommateur jusqu’à
+épuisement des stocks.
+
+62
+
+32
+
+RO 2009 2025
+
+817.022.21
+
+Etiquetage et publicité
+
+Annexe 163
 (art. 8, al. 1 et 8)
 
 Ingrédients allergènes et autres ingrédients susceptibles
@@ -2211,9 +2223,7 @@ Les ingrédients ci-après et les produits dont ils sont dérivés peuvent provo
 allergies ou d’autres réactions indésirables et doivent donc toujours être indiqués
 dans l’étiquetage; l’art. 8, al. 7, est réservé:
 
-62
-
-32
+63
 
 1.
 
@@ -2259,11 +2269,12 @@ de soja;
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 
-Etiquetage et publicité
-
-a
+33
 
 817.022.21
+a
+
+Denrées alimentaires et objets usuels
 
 Et les produits dérivés, dans la mesure où la transformation qu’ils ont subie n’est pas
 susceptible d’élever le niveau d’allergénicité évalué par l’Autorité européenne de sécurité
@@ -2295,13 +2306,13 @@ céleri et produits à base de céleri;
 13. lupins et produits à base de lupins;
 14. mollusques et produits à base de mollusques.
 
-33
+34
 
 817.022.21
 
-Denrées alimentaires et objets usuels
+Etiquetage et publicité
 
-Annexe 263
+Annexe 264
 
 (art. 6, al. 2)
 
@@ -2363,16 +2374,16 @@ de la denrée alimentaire
 
 «épice(s)» ou «mélange d’épices»
 
-63
-
-34
+64
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 
+35
+
 817.022.21
 
-Etiquetage et publicité
+Denrées alimentaires et objets usuels
 
 Catégories
 
@@ -2445,13 +2456,13 @@ en poudre, etc., à usage colorant
 «jus de légumes colorant» ou «colorant
 de légumes»
 
-35
+36
+
+Etiquetage et publicité
 
 817.022.21
 
-Denrées alimentaires et objets usuels
-
-Annexe 364
+Annexe 365
 (art. 5, al. 2, let. i, ch. 3, art. 6, al. 3, let. a, et al. 8, let. a et b, et art. 38, let. a)
 
 Catégories d’additifs
@@ -2520,16 +2531,16 @@ certaine consistance par la formation d’un gel.
 «Agent d’enrobage» (y compris agents de glisse): substance qui, appliquée à
 la surface d’une denrée alimentaire, lui confère un aspect brillant ou constitue une couche protectrice.
 
-64
-
-36
+65
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 
-Etiquetage et publicité
+37
 
 817.022.21
+
+Denrées alimentaires et objets usuels
 
 14.
 
@@ -2590,11 +2601,11 @@ b. les colorants utilisés pour la coloration des parties extérieures non
 comestibles de denrées alimentaires, telles que les croûtes et les boyaux
 de charcuterie.
 
-37
+38
+
+Etiquetage et publicité
 
 817.022.21
-
-Denrées alimentaires et objets usuels
 
 23.
 
@@ -2633,12 +2644,13 @@ Ne sont pas considérées comme arômes:
 substances végétales, le cacao, le café, le miel et les fruits;
 2. les substances qui ont un goût exclusivement sucré, acide ou salé.
 
-38
-
-Etiquetage et publicité
+39
 
 817.022.21
-Annexe 465
+
+Denrées alimentaires et objets usuels
+
+Annexe 466
 
 (art. 28)
 
@@ -2688,17 +2700,16 @@ erythrite
 
 0 kJ/g ou 0 kcal/g
 
-65
+66
+
+40
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 
-39
+Etiquetage et publicité
 
 817.022.21
-
-Denrées alimentaires et objets usuels
-
 Annexe 5
 (art. 30, al. 5)
 
@@ -2734,13 +2745,13 @@ Nom et adresse de l’expéditeur:
 Nom et adresse du destinataire:
 .......................................................................................................................................
 
-40
+41
 
 817.022.21
 
-Etiquetage et publicité
+Denrées alimentaires et objets usuels
 
-Annexe 666
+Annexe 667
 (art. 35a)
 
 Déclaration des denrées alimentaires contenant de la réglisse ou
@@ -2810,18 +2821,18 @@ a
 La teneur en acide glycyrrhizinique (composant naturel de la réglisse) s’applique aux
 produits prêts à consommer ou reconstitués conformément aux instructions des fabricants
 
-66
+67
 
 Introduite par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4981).
 
-41
+42
 
 817.022.21
 
-Denrées alimentaires et objets usuels
+Etiquetage et publicité
 
-Annexe 767
+Annexe 768
 (art. 29c, al. 2 et 29d, al. 1)
 
 Allégations nutritionnelles et conditions d’utilisation
@@ -2858,9 +2869,7 @@ Faible teneur en matières grasses
 Une allégation selon laquelle une denrée alimentaire a une faible teneur en matières
 grasses ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si le produit contient:
 
-67
-
-42
+68
 
 a.
 
@@ -2875,9 +2884,11 @@ Introduite pa le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1029). Nou
 teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 
-Etiquetage et publicité
+43
 
 817.022.21
+
+Denrées alimentaires et objets usuels
 
 Sans matières grasses
 1 Une allégation selon laquelle une denrée alimentaire ne contient pas de matières
@@ -2930,11 +2941,11 @@ Une allégation selon laquelle une denrée alimentaire ne contient pas d’acide
 trans, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si la somme des acides gras saturés et des acides gras
 trans n’excède pas 0,1 g de graisses saturées par 100 g ou par 100 ml.
 
-43
+44
+
+Etiquetage et publicité
 
 817.022.21
-
-Denrées alimentaires et objets usuels
 
 Faible teneur en cholestérol
 Une allégation selon laquelle une denrée alimentaire a une faible teneur en cholestérol, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si le produit ne contient pas plus de 20 mg par 100 g ou
@@ -2983,11 +2994,11 @@ Pauvre en sodium ou en sel de cuisine
 sel de cuisine, ou toute autre allégation susceptible d’avoir le même sens pour le
 consommateur, ne peut être faite que si le produit ne contient pas plus de 0,12 g de
 sodium ou de l’équivalent en sel de cuisine par 100 g ou par 100 ml.
-44
-
-Etiquetage et publicité
+45
 
 817.022.21
+
+Denrées alimentaires et objets usuels
 
 2 Les condiments en poudre, les condiments et la moutarde sont réputés pauvres en
 
@@ -3035,11 +3046,11 @@ Une allégation selon laquelle une denrée alimentaire est riche en protéines, 
 autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être
 faite que si 20 % au moins de la valeur énergétique totale de la denrée alimentaire
 sont produits par des protéines.
-45
+46
+
+Etiquetage et publicité
 
 817.022.21
-
-Denrées alimentaires et objets usuels
 
 Source de [nom des vitamines, des sels minéraux ou d’une autre substance au
 sens de l’art. 26, al. 1]
@@ -3076,20 +3087,20 @@ un produit similaire.
 2 Pour les micronutriments, une différence de 10 % des rations journalières recom-
 
 mandées à l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition
-de substances essentielles ou physiologiquement utiles aux denrées alimentaires68
+de substances essentielles ou physiologiquement utiles aux denrées alimentaires69
 est admise.
 3 Pour le sodium ou la teneur correspondante en sel, une différence de 25 % est
 
 admise.
-68
-
-46
+69
 
 RS 817.022.32
 
-Etiquetage et publicité
+47
 
 817.022.21
+
+Denrées alimentaires et objets usuels
 
 Allégé/Light
 1 Une allégation selon laquelle un produit est «allégé», ou toute autre allégation
@@ -3103,13 +3114,13 @@ Naturellement/naturel
 Si une denrée alimentaire remplit naturellement la(les) condition(s) visée(s) dans la
 présente annexe pour l’utilisation d’une allégation nutritionnelle, le terme «naturellement/naturel» peut précéder cette allégation.
 
-47
+48
 
 817.022.21
 
-Denrées alimentaires et objets usuels
+Etiquetage et publicité
 
-Annexe 869
+Annexe 870
 (art. 29f, al. 2, 29g, al. 1, et 29h, al. 2)
 
 Allégations de santé admises pour les vitamines,
@@ -3122,7 +3133,7 @@ Allégations admises, si la ration journalière contient au moins
 30 % de l’apport journalier recommandé pour les adultes
 (annexes 1 et 3 de l’O du DFI du 23 nov. 2005 sur l’addition de
 substances essentielles ou physiologiquement utiles aux denrées
-alimentaires70)
+alimentaires71)
 
 Vitamine A
 
@@ -3176,18 +3187,18 @@ allégations que pour les vitamines du groupe B.
 Acide folique/folacine Est nécessaire à l’hématopoïèse (formation du sang). Est
 nécessaire au développement du tube neural chez le fœtus.
 
-69
 70
-
-48
+71
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
 RS 817.022.32
 
+49
+
 817.022.21
 
-Etiquetage et publicité
+Denrées alimentaires et objets usuels
 
 Vitamine C
 
@@ -3265,11 +3276,11 @@ nécessaire à la synthèse endogène des protéines. Est
 nécessaire aux métabolismes des protéines, des glucides,
 des lipides et de l’énergie.
 
-49
+50
 
 817.022.21
 
-Denrées alimentaires et objets usuels
+Etiquetage et publicité
 
 Sélénium
 
@@ -3315,8 +3326,6 @@ Acides gras
 – acides gras
 oméga 3
 
-50
-
 Favorisent les fonctions corporelles et aident à rester en
 bonne santé. Contribuent au développement normal et à la
 croissance de l’organisme. Les acides gras oméga 3
@@ -3335,12 +3344,13 @@ suivent s’appliquent aux denrées alimentaires d’origine
 animale (exceptées celles d’origine aquatique) et aux
 aliments composés qui contiennent des ingrédients d’origine
 animale et qui sont vendus sous une forme conventionnelle
+51
 
 817.022.21
 
-Etiquetage et publicité
-
 Autres nutriments
+
+Denrées alimentaires et objets usuels
 
 Conditions individuelles et publicité
 
@@ -3384,11 +3394,11 @@ ajouté à 1 g d’acide linoléique [diène]).
 Qualité des acides gras: la qualité des acides gras utilisés
 doit satisfaire aux exigences du Codex Alimentarius.
 
-51
+52
 
 817.022.21
 
-Denrées alimentaires et objets usuels
+Etiquetage et publicité
 
 Autres nutriments
 
@@ -3401,4 +3411,10 @@ naturelle d’énergie par l’organisme.
 Une ration journalière contient au moins 9 mg de coenzyme
 Q10.
 
-52
+53
+
+817.022.21
+
+54
+
+Denrées alimentaires et objets usuels
