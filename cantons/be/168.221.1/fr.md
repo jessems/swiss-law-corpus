@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.221.1"
 title: "Verordnung über die Anwaltsprüfung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123213/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/123219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22178"
 format: "pdf"
 ---
@@ -285,13 +285,28 @@ Possibilité de repasser l’examen et interruption de l’examen
 2 Quiconque se présente à l’examen d’avocat pour la seconde fois peut requérir la présence d’un
 
 deuxième membre de la commission des examens d’avocat aux épreuves orales.
-3 Toute personne qui, sans motifs impérieux, se retire en cours d’examen est considérée comme ayant
+3 Toute personne qui, sans motif important, interrompt un examen ou une partie d'examen au sens de
 
-échoué. Le président ou la présidente de la commission des examens d’avocat statue sur l’existence de
-motifs impérieux.
+l'article 10, ou ne se présente pas à une épreuve, est considérée comme ayant échoué à l'examen
+d'avocat. [Teneur du 13. 1. 2010]
+4 Les motifs importants sont notamment une maladie ou un accident d'une certaine gravité, ou encore le
+
+décès d'une personne proche. Le président ou la présidente de la commission des examens d'avocat
+statue sur l'existence de motifs importants. [Introduit le 13. 1. 2010]
+5 Les motifs importants doivent être immédiatement annoncés, certificat médical ou autres pièces utiles à
+
+l'appui. Le président ou la présidente de la commission des examens d'avocat peut recourir à un expert
+médical ou à une experte médicale. [Introduit le 13. 1. 2010]
+6 La commission des examens d'avocat invite la personne qui a interrompu un examen ou une partie
+
+d'examen ou qui ne s'est pas présentée à une épreuve pour un motif important à passer un examen de
+rattrapage. Ce dernier n'est pas considéré comme une répétition au sens de l'alinéa 1. [Introduit le 13. 1.
+2010]
+7 L'examen de rattrapage au sens de l'article 6 ne donne pas lieu à la perception d'un nouvel émolument.
+
+Les émoluments d'examen déjà versés ne sont en aucun cas remboursés. [Introduit le 13. 1. 2010]
 5. Epreuve d’aptitude et entretien de vérification des compétences professionnelles
 5.1 Dispositions générales
-
 Art. 21
 Admissibilité
 Le président ou la présidente de la commission des examens d’avocat détermine si le candidat ou la
@@ -356,7 +371,6 @@ Le président ou la présidente de la commission des examens d’avocat détermi
 de l’entretien de vérification dans le cadre du contenu défini à l’article 10.
 6. Emoluments
 Art. 28
-
 1 La commission des examens d’avocat perçoit les émoluments suivants:
 
 CHF
@@ -429,5 +443,9 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 Appendice
+
 25.10.2006 O
 ROB 06–118; en vigueur dès le 1. 1. 2007
+Modification
+13.1.2010 O
+ROB 10–16; en vigueur dès le 1. 4. 2010

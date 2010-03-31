@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.221.1"
 title: "Verordnung über die Anwaltsprüfung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123213/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/123219/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22178"
 format: "pdf"
 ---
@@ -287,12 +287,27 @@ Wiederholung und Prüfungsabbruch
 2 Wer die Anwaltsprüfung zum zweiten Mal ablegt, kann für die mündlichen Prüfungen den Beizug eines
 
 zweiten Mitglieds der Anwaltsprüfungskommission verlangen.
-3 Der Abbruch der Prüfung ohne zwingende Gründe wird dem Nichtbestehen gleichgestellt. Über das
+3 Der Abbruch oder das Fernbleiben von einer Prüfung oder einer Teilprüfung gemäss Artikel 10 ohne
 
-Vorliegen zwingender Gründe entscheidet die Präsidentin oder der Präsident der
-Anwaltsprüfungskommission.
+wichtigen Grund wird dem Nichtbestehen der Anwaltsprüfung gleichgestellt. [Fassung vom 13. 1. 2010]
+4 Wichtige Gründe stellen namentlich eine Krankheit oder ein Unfall von einer gewissen Schwere sowie
+
+der Todesfall einer nahe stehenden Person dar. Über das Vorliegen eines wichtigen Grundes entscheidet
+die Präsidentin oder der Präsident der Anwaltsprüfungskommission. [Eingefügt am 13. 1. 2010]
+
+5 Wichtige Gründe müssen unverzüglich gemeldet und durch ein Arztzeugnis oder andere sachdienliche
+
+Unterlagen belegt werden. Die Präsidentin oder der Präsident der Anwaltsprüfungskommission kann eine
+medizinische Sachverständige oder einen medizinischen Sachverständigen beiziehen. [Eingefügt am 13. 1.
+2010]
+6 Bei begründetem Abbruch oder Fernbleiben von Teilprüfungen oder der ganzen Prüfung bietet die
+
+Anwaltsprüfungskommission zur entsprechenden Nachprüfung auf. Diese gilt nicht als Wiederholung
+gemäss Absatz 1. [Eingefügt am 13. 1. 2010]
+7 Für die Nachprüfung gemäss Absatz 6 werden keine neuen Gebühren verlangt. Bereits geleistete
+
+Prüfungsgebühren werden in keinem Fall zurückerstattet. [Eingefügt am 13. 1. 2010]
 5. Eignungsprüfung und Prüfungsgespräch
-
 5.1 Allgemeine Bestimmungen
 Art. 21
 Zulassung
@@ -357,7 +372,6 @@ Die Präsidentin oder der Präsident der Anwaltsprüfungskommission bestimmt im 
 des Prüfungsgesprächs im Rahmen von Artikel 10.
 6. Gebühren
 Art. 28
-
 1 Die Anwaltsprüfungskommission erhebt folgende Gebühren:
 CHF
 
@@ -421,7 +435,7 @@ Aufhebung eines Erlasses
 Die Verordnung vom 19. Oktober 1994 über die Fürsprecherprüfung (BSG 168.221.1) wird aufgehoben.
 Art. 31
 Inkrafttreten
-Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft [1. 1. 2007].
 Bern, 25. Oktober 2006
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
@@ -429,3 +443,7 @@ Der Staatsschreiber: Nuspliger
 Anhang
 25.10.2006 V
 BAG 06–118, in Kraft am 1. 1. 2007
+
+Änderungen
+13.1.2010 V
+BAG 10–16, in Kraft am 1. 4. 2010
