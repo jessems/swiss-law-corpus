@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44914/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/44918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ cherung soll den beitragsberechtigten Personen in bescheidenen wirtschaftlichen 
 3) Einfügung gemäss Volksbeschluss vom 3. März 2002; B vom 26. Juni 2001,
 
 129; GRP 2001/2002, 248
-1.01.2007
+1.07.2010
 
 1
 
@@ -96,8 +96,7 @@ kann für besondere Fälle unterstützten Personen einen eigenständigen Anspruc
 
 Art. 7
 1 4)
-Die Regierung legt die für die Prämienverbilligung massgebenden
-Prämien fest. Sie orientiert sich dabei an den Durchschnittsprämien für die
+Die Regierung legt die für die Prämienverbilligung massgebenden Prämien fest. Sie orientiert sich dabei an den Durchschnittsprämien für die
 1) SR 831.10
 2) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 3) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
@@ -108,7 +107,7 @@ Kraft gesetzt.
 
 2
 
-1.01.2007
+1.07.2010
 
 Gesetz über die Krankenversicherung und die Prämienverbilligung
 
@@ -164,7 +163,7 @@ Kraft gesetzt.
 5) Einfügung gemäss GRB vom 1. September 2006, GRP 2006/2007, 258; B vom
 23. Mai 2006, 283; mit RB vom 19. Dezember 2006 auf den 1. Januar 2007 in
 Kraft gesetzt.
-1.01.2007
+1.07.2010
 
 3
 
@@ -211,11 +210,9 @@ Eine Neuberechnung des Prämienverbilligungsanspruchs für das laufende
 Jahr kann bei einer Änderung des anrechenbaren Einkommens von mindestens 20 Prozent oder bei einer Änderung der persönlichen und familiären
 Verhältnisse verlangt werden.
 Art. 9 6)
+1
 Die massgebenden Prämien werden vollumfänglich verbilligt bei Bezügerinnen und Bezügern von
 a) Ergänzungsleistungen zur AHV/IV;
-
-1
-
 1) Einfügung gemäss GRB vom 1. September 2006, GRP 2006/2007, 258; B vom
 
 23. Mai 2006, 283; mit RB vom 19. Dezember 2006 auf den 1. Januar 2007 in
@@ -230,7 +227,7 @@ Kraft gesetzt.
 
 4
 
-1.01.2007
+1.07.2010
 
 Gesetz über die Krankenversicherung und die Prämienverbilligung
 
@@ -274,7 +271,7 @@ Personen gegenüber dem Kanton.
 4) Einfügung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 5) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 
-1.01.2007
+1.07.2010
 
 5
 
@@ -332,17 +329,18 @@ Kraft gesetzt.
 
 6
 
-1.01.2007
+1.07.2010
 
 Gesetz über die Krankenversicherung und die Prämienverbilligung
 
 542.100
 
 Art. 14
+1
 Die für die Prämienverbilligung erforderlichen Mittel werden finanziert Finanzierung
 durch:
 a) Beiträge des Bundes;
-b) 1)Beiträge des Kantons, soweit sie zur Auslösung der Bundesbei1
+b) 1)Beiträge des Kantons, soweit sie zur Auslösung der Bundesbei-
 
 träge dienen.
 2
@@ -384,7 +382,7 @@ Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben nach Weisu
 5) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 6) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 
-1.01.2007
+1.07.2010
 
 7
 
@@ -405,60 +403,79 @@ Gegen Einspracheentscheide der AHV-Ausgleichskasse kann innert 30
 Tagen seit deren Mitteilung beim Verwaltungsgericht des Kantons Graubünden schriftlich Beschwerde eingereicht werden.
 
 III.
-Vollzug
+MammographieScreening
 
-Aufhebung von
-Erlassen
+Datenlieferung
 
-Änderung
-bisherigen Rechts
+Mammographie-Screening-Programm 3)
 
-Schluss- und Übergangsbestimmungen
-
-Art. 20 3)
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen. 4)
-Art. 21
-Das Gesetz über die Krankenversicherung vom 26. September 1993 5)
-wird aufgehoben.
-Art. 21a 6)
-Das Gesetz über Mutterschaftsbeiträge vom 8. Dezember 1991 7) wird wie
-folgt geändert:
-Art. 4 Abs. 2 Lit. c
-Aufgehoben.
-
-Aufnahme des
-Versichertenbestandes
-
-Art. 22
-Die Regierung kann die Versicherer im Hinblick auf die Inkraftsetzung
-des Gesetzes verpflichten, den Gemeinden zwecks Ermittlung der Versicherungspflicht eine Liste der für Krankenpflege versicherten Personen
-zuzustellen.
+Art. 19a 4)
+Der Kanton führt ein Mammographie-Screening-Programm zur Früherkennung von Brustkrebs gemäss den Vorgaben des Bundes durch, sofern
+die Krankenversicherer die Kosten der Screening-Mammographie übernehmen.
+Art. 19b 5)
+Die Gemeinden haben der vom Kanton mit der Durchführung des Programms betrauten Organisation unentgeltlich die erforderlichen Personendaten in elektronischer Form zuzustellen.
 
 1) Einfügung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
 2) Fassung gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 (VRG),
 AGS 2006, KA 3318, am 1. Januar 2007 in Kraft getreten.
-3) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
-4) BR 542.120
-5) AGS 1993, 2860
-6) Einfügung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
-7) BR 548.200
+3) Einfügung gemäss GRB vom 27. August 2009, GRP 2009/2010, 104; B vom
+26. Mai 2009, 5; mit RB vom 23. März 2010 auf den 1. April 2010 in Kraft
+gesetzt.
+4) Einfügung gemäss GRB vom 27. August 2009, GRP 2009/2010, 104; B vom
+26. Mai 2009, 5; mit RB vom 23. März 2010 auf den 1. April 2010 in Kraft
+gesetzt.
+5) Einfügung gemäss GRB vom 27. August 2009, GRP 2009/2010, 104; B vom
+26. Mai 2009, 5; mit RB vom 23. März 2010 auf den 1. April 2010 in Kraft
+gesetzt.
 
 8
 
-1.01.2007
+1.07.2010
 
 Gesetz über die Krankenversicherung und die Prämienverbilligung
 
+IV.
+
 542.100
 
+Schluss- und Übergangsbestimmungen 1)
+
+Art. 20 2)
+Die Regierung erlässt die erforderlichen Ausführungsbestimmungen. 3)
+
+Vollzug
+
+Art. 21
+Das Gesetz über die Krankenversicherung vom 26. September 1993 4) Aufhebung von
+Erlassen
+wird aufgehoben.
+Art. 21a 5)
+Das Gesetz über Mutterschaftsbeiträge vom 8. Dezember 1991 6) wird wie Änderung
+bisherigen Rechts
+folgt geändert:
+Art. 4 Abs. 2 Lit. c
+Aufgehoben.
+Art. 22
+Die Regierung kann die Versicherer im Hinblick auf die Inkraftsetzung Aufnahme des
+des Gesetzes verpflichten, den Gemeinden zwecks Ermittlung der Versi- Versichertenbestandes
+cherungspflicht eine Liste der für Krankenpflege versicherten Personen
+zuzustellen.
 Art. 23
 Das Gesetz wird nach der Annahme durch das Volk und der Genehmigung Inkrafttreten
-durch den Bund von der Regierung in Kraft gesetzt. 1)
+durch den Bund von der Regierung in Kraft gesetzt. 7)
 
-1) Mit RB vom 5. Dezember 1995 auf den l. Januar l996 in Kraft gesetzt
+1) Fassung gemäss GRB vom 27. August 2009, GRP 2009/2010, 104; B vom 26.
 
-1.01.2007
+Mai 2009, 5; mit RB vom 23. März 2010 auf den 1. April 2010 in Kraft gesetzt.
+2) Fassung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
+3) BR 542.120
+4) AGS 1993, 2860
+5) Einfügung gemäss Volksbeschluss vom 3. März 2002; siehe FN zu Art. 1
+6) BR 548.200
+7) Mit RB vom 5. Dezember 1995 auf den l. Januar l996 in Kraft gesetzt
+
+1.07.2010
 
 9

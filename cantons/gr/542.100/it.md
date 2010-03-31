@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44914/it"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/44918/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ assicurativa a condizioni finanziariamente sopportabili.
 3) Introduzione giusta decreto popolare del 3 mar. 2002; M del 26 giu. 2001, 129;
 
 PGC 2001/2002, 248
-1.1.2007
+1.7.2010
 
 1
 
@@ -115,15 +115,15 @@ tale scopo esso si basa sui premi medi per l'assicurazione malattie
 obbligatoria, in considerazione della riduzione dei premi conseguibile
 tramite forme assicurative con scelta limitata dei fornitori di prestazioni.
 1) RS 831.10
-2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 4) Testo giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag. 2006,
 
-283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
+283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006
 
 2
 
-1.1.2007
+1.7.2010
 
 Legge assicurazione malattie e riduzione dei premi
 
@@ -164,21 +164,21 @@ Se oltre il 30 percento delle persone soggette all'obbligo di assicurazione nel 
 Gran Consiglio può aumentare l'aliquota secondo il capoverso 2 di al massimo il 2 percento per ogni categoria di reddito o ridurre di al massimo
 5 000 franchi ognuna delle categorie di reddito del capoverso 3.
 
-1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 3) Testo giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag. 2006,
 
-283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
+283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006
 4) Testo giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag. 2006,
 
-283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
+283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006
 5) Introduzione giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag.
 
-2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
+2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006
 6) Introduzione giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag.
 
-2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
-1.1.2007
+2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006
+1.7.2010
 
 3
 
@@ -233,17 +233,17 @@ Le persone aventi diritto, le quali non sottostanno all'obbligo di assicurazione
 in modo proporzionale.
 4
 Per la determinazione del reddito computabile di persone assoggettate
-all’imposta alla fonte, i redditi lordi soggetti all'imposta alla fonte deter1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+all’imposta alla fonte, i redditi lordi soggetti all'imposta alla fonte deter1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 2) Testo giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag. 2006,
 
-283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
-3) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-4) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-5) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+283; posto in vigore il 1° gen. 2007 con DG del 19 dic. 2006
+3) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+4) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+5) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 
 4
 
-1.1.2007
+1.7.2010
 
 Legge assicurazione malattie e riduzione dei premi
 
@@ -288,16 +288,16 @@ l'assicuratore deve informare l'ufficio esecutivo e il comune di domicilio pagam
 persona
 della persona assicurata. Dopo la notifica dei pagamenti arretrati, la ridu- assicurata
 zione dei premi viene versata all'assicuratore. A partire dal secondo anno
-1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-4) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-5) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-6) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+1) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+4) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+5) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+6) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 7) Introduzione giusta DGC del 1° set. 2006; PGC 2006/2007, 258; M del 23 mag.
 
-2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006.
-1.1.2007
+2006, 283; posta in vigore il 1° gen. 2007 con DG del 19 dic. 2006
+1.7.2010
 
 5
 
@@ -353,13 +353,13 @@ ORGANIZZAZIONE E PROCEDURA
 Art. 15
 Il Governo esercita la vigilanza sull'esecuzione della riduzione dei premi.
 
-1) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-3) Abrogazione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+1) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+2) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+3) Abrogazione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 
 6
 
-1.1.2007
+1.7.2010
 
 Legge assicurazione malattie e riduzione dei premi
 
@@ -407,13 +407,13 @@ comunicazione presso il Tribunale amministrativo del Cantone dei
 Grigioni.
 1
 
-1) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-2) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-4) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-5) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
+1) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+2) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+3) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+4) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+5) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
 
-1.1.2007
+1.7.2010
 
 7
 
@@ -422,6 +422,21 @@ Grigioni.
 Legge assicurazione malattie e riduzione dei premi
 
 III.
+Screening
+mammografico
+
+Trasmissione dei
+dati
+
+Art. 19a 2)
+Il Cantone attua un programma di screening mammografico per la diagnosi precoce del tumore al seno, conformemente alle prescrizioni della
+Confederazione, se gli assicuratori malattia si assumono le spese per lo
+screening mammografico.
+Art. 19b 3)
+I comuni devono mettere gratuitamente a disposizione dell'organizzazione
+alla quale il Cantone ha affidato l'attuazione del programma i dati personali necessari in forma elettronica.
+
+IV.
 Esecuzione
 
 Abrogazione di
@@ -430,39 +445,56 @@ atti legislativi
 Modifica del
 diritto previgente
 
-Disposizioni finali e transitorie
+Programma di screening mammografico 1)
 
-Art. 20 1)
-Il Governo emana le necessarie disposizioni esecutive. 2)
+Disposizioni finali e transitorie 4)
+
+Art. 20 5)
+Il Governo emana le necessarie disposizioni esecutive. 6)
 Art. 21
-Viene abrogata la legge sull'assicurazione contro le malattie del 26 settembre 1993 3).
-Art. 21a 4)
-La legge sugli assegni maternità dell’8 dicembre 1991 5) viene modificata
+Viene abrogata la legge sull'assicurazione contro le malattie del 26 settembre 1993 7).
+Art. 21a 8)
+La legge sugli assegni maternità dell’8 dicembre 1991 9) viene modificata
 come segue:
 Art. 4 cpv. 2 lett. c
 Abrogata.
 
-Inventario degli
-assicurati
+1) Introduzione giusta DGC del 27 agosto 2009, PGC 2009/2010, 104; M del
 
-Art. 22
-In vista della messa in vigore della legge, il Governo può obbligare gli
-assicuratori a rimettere ai comuni una lista delle persone assicurate per le
-cure medico-sanitarie allo scopo di determinare l'obbligo d'assicurazione.
+26 maggio 2009, 5, posta in vigore il 1° aprile 2010 con DG del 23 marzo 2010
+2) Introduzione giusta DGC del 27 agosto 2009, PGC 2009/2010, 104; M del
 
-Entrata in vigore
+26 maggio 2009, 5, posta in vigore il 1° aprile 2010 con DG del 23 marzo 2010
+3) Introduzione giusta DGC del 27 agosto 2009, PGC 2009/2010, 104; M del
 
-Art. 23
-La legge viene dichiarata in vigore dal Governo dopo l'accettazione da
-parte del Popolo e l'approvazione della Confederazione. 6)
+26 maggio 2009, 5, posta in vigore il 1° aprile 2010 con DG del 23 marzo 2010
+4) Testo giusta DGC del 27 agosto 2009, PGC 2009/2010, 104; M del 26 maggio
 
-1) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-2) CSC 542.120
-3) AGS 1993, 2860
-4) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all’art. 1
-5) CSC 548.200
-6) Entrata in vigore il 1o gen. 1996 con DG del 5 dic. 1995
+2009, 5, posto in vigore il 1° aprile 2010 con DG del 23 marzo 2010
+5) Testo giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+6) CSC 542.120
+7) AGS 1993, 2860
+8) Introduzione giusta decreto popolare del 3 mar. 2002; vedi nota all'art. 1
+9) CSC 548.200
 
 8
 
-1.1.2007
+1.7.2010
+
+Legge assicurazione malattie e riduzione dei premi
+
+542.100
+
+Art. 22
+In vista della messa in vigore della legge, il Governo può obbligare gli Inventario degli
+assicuratori a rimettere ai comuni una lista delle persone assicurate per le assicurati
+cure medico-sanitarie allo scopo di determinare l'obbligo d'assicurazione.
+Art. 23
+La legge viene dichiarata in vigore dal Governo dopo l'accettazione da Entrata in vigore
+parte del Popolo e l'approvazione della Confederazione. 1)
+
+1) Entrata in vigore il 1o gen. 1996 con DG del 5 dic. 1995
+
+1.7.2010
+
+9
