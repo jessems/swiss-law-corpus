@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/84463/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/84465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf-layout"
 ---
@@ -753,7 +753,7 @@ Wird nach Paragraphen oder Abschnitten abgestimmt, so ist am Schluss noch ein Ha
 
 <sup>4</sup> Der Präsident nimmt an offenen Wahlen nicht teil, gibt aber den Stichentscheid, wenn in einem dritten Wahlgang zwei Kandidaten gleich viele Stimmen erhalten haben. An geheimen Wahlen entscheidet bei Stimmengleichheit das Los.
 
-###### § 77 Geheime Wahlen
+###### § 77[^71] Geheime Wahlen
 
 Durch geheime Wahlen werden gewählt:
 
@@ -761,13 +761,13 @@ Durch geheime Wahlen werden gewählt:
 - b) die Präsidenten und die Mitglieder des Kantonsgerichtes, des Verwaltungsgerichtes und des kantonalen Strafgerichtes;
 - c) der Bankrat, die Bankkommission nebst zwei Ersatzmännern sowie der Präsident des Bankrates und der Bankkommission;
 - d) die Mitglieder des Erziehungsrates;
-- e) der Staatsschreiber und der Staatsanwalt.
+- e) der Staatsschreiber sowie der Oberstaatsanwalt und die Stellvertretung.
 
 ###### § 78 Offene Wahlen
 
 Durch offenes Handmehr oder Erheben von den Sitzen werden alle Kommissionen bestellt und alle übrigen Wahlen vorgenommen.
 
-###### § 79[^71]
+###### § 79[^72]
 
 ###### § 80 Verfahren bei geheimen Wahlen
 
@@ -787,28 +787,28 @@ Am Schluss der Wahlen oder Sitzungen sind die eingesammelten Stimmzettel durch d
 
 # VII. Schlussbestimmungen
 
-###### § 82[^72] Änderung bisherigen Rechts
+###### § 82[^73] Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:[^73]
+- a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:[^74]
 
 § 53 Abs.2 Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kantonsrat Bericht und Antrag erstattet.
 
-- b) Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 27. November 1986:[^74]
+- b) Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung vom 27. November 1986:[^75]
 
 § 3 Abs. 3 (neu) Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal pro Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen Ziele und Mittel des staatlichen Handelns.
 
-- c) Verordnungen über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 20. November 1968:[^75]
+- c) Verordnungen über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals vom 20. November 1968:[^76]
 
 § 16 wird aufgehoben.
 
-- d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:[^76]
+- d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:[^77]
 
 § 172 Bst. b (Das Recht der Begnadigung wird ausgeübt:)
 
 - b) in den übrigen Fällen von der zuständigen Kommission des Kantonsrates.
-- e) Planungs- und Baugesetz vom 14. Mai 1987:[^77]
+- e) Planungs- und Baugesetz vom 14. Mai 1987:[^78]
 
 § 8 Abs. 3 Die zuständige Kommission des Kantonsrates begleitet die Richtplanung, gibt Stellungnahmen und Anträge ab und erstattet dem Kantonsrat Bericht.
 
@@ -829,7 +829,7 @@ ersetzt.
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.[^78]
+<sup>3</sup> Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.[^79]
 
 ## Übergangsbestimmung zur Änderung vom 26. Juni 2003
 
@@ -841,7 +841,7 @@ ersetzt.
 
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gewählten Mitglieder von Interkantonalen Geschäftsprüfungskommissionen bleiben bis zu einem allfälligen Rücktritt, längstens bis zum Ablauf der Amtsdauer 2004 – 2008 im Amt.
 
-# Anhang:[^79]
+# Anhang:[^80]
 
 # Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 
@@ -852,7 +852,7 @@ Staatswirtschaftskommission
 
 Rechts- und Justizkommission
 
-- - Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^80]
+- - Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und Datenschutz[^81]
 - - Prüfung der vom Kantonsrat zu validierenden Wahlen
 - - Vorberatung von neuen oder zu revidierenden Rechtspflegeerlassen
 - - Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der Verordnung über den Strafprozess
@@ -877,7 +877,7 @@ Kommission für Gesundheit und Soziale Sicherheit
 - - Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
 - - Vorberatung von Bürgerrechtsvorlagen
 
-Konkordatskommission[^81]
+Konkordatskommission[^82]
 
 - - Information über Aufnahme, Gegenstand und Verlauf von Konkordatsverhandlungen
 - - Abgabe von Stellungnahmen und Empfehlungen zu wichtigen Entscheidungen und zu Verhandlungen
@@ -887,9 +887,9 @@ Konkordatskommission[^81]
 
 Aufsichtskommission für die Kantonalbank
 
-- - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^82]
+- - vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank[^83]
 
-[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126) und vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d).
+[^1]: GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18-325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom 25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153d) und vom 18. November 2009 (Justizverordnung, GS 22-82n).
 [^2]: Neu eingefügt am 16. September 1998.
 [^3]: Neu eingefügt am 16. September 1998.
 [^4]: Fassung vom 16. September 1998.
@@ -959,15 +959,16 @@ Aufsichtskommission für die Kantonalbank
 [^68]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 26. Juni 2003. Die bisherigen Abs. 2 bis 5 werden zu Abs. 3 bis 6.
 [^69]: Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
 [^70]: Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4 und 5 wurden; Abs. 2 in der Fassung vom 16. September 1998.
-[^71]: Aufgehoben am 16. September 1998.
-[^72]: Fassung vom 16. September 1998.
-[^73]: SRSZ 120.100.
-[^74]: SRSZ 143.110.
-[^75]: SRSZ 140.510.
-[^76]: SRSZ 233.110.
-[^77]: SRSZ 400.100.
-[^78]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001) und vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) in Kraft getreten.
-[^79]: Neu angefügt am 16. September 1998.
-[^80]: Fassung vom 23. Mai 2007.
-[^81]: Neu eingefügt am 15. Februar 2006.
-[^82]: SRSZ 321.100.
+[^71]: Bst. e in der Fassung vom 18. November 2009.
+[^72]: Aufgehoben am 16. September 1998.
+[^73]: Fassung vom 16. September 1998.
+[^74]: SRSZ 120.100.
+[^75]: SRSZ 143.110.
+[^76]: SRSZ 140.510.
+[^77]: SRSZ 233.110.
+[^78]: SRSZ 400.100.
+[^79]: Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18. November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548), vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar 2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) und vom 18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) in Kraft getreten.
+[^80]: Neu angefügt am 16. September 1998.
+[^81]: Fassung vom 23. Mai 2007.
+[^82]: Neu eingefügt am 15. Februar 2006.
+[^83]: SRSZ 321.100.
