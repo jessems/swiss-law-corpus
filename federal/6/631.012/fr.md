@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100301-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mars 2010)
+du 4 avril 2007 (Etat le 1er avril 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -765,7 +765,7 @@ Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DG
 30 juin 2007 (RO 2007 3415), du 24 juillet 2007 (RO 2007 3721), du 31 août 2007
 (RO 2007 4311), du DFF du 27 sept. 2007 (RO 2007 4643), de la DGD du 28 sept. 2007
 (RO 2007 4645), du 31 oct. 2007 (RO 2007 5257), du DFF du 17 déc. 2007
-(RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), de la DGD du 29 mai 2008
+(RO 2008 3), de la DGD du 27 fév. 2008 (RO 2008 687), du 29 mai 2008
 (RO 2008 2625), du DFF du 30 juin 2008 (RO 2008 3157), de la DGD du 30 juin 2008,
 (RO 2008 3219), du 28 juillet 2008 (RO 2008 3677), du 29 août 2008 (RO 2008 4147),
 du 30 sept. 2008 (RO 2008 4693), du 29 oct. 2008 (RO 2008 5161), du 26 nov. 2008
@@ -776,8 +776,8 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 2009 (RO 2009 3731), le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du
 28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
 (RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67),
-du 29 janv. 2010 (RO 2010 531) et du 23 fév. 2010, en vigueur depuis le 1er mars 2010
-(RO 2010 881).
+du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881) et du 30 mars 2010,
+en vigueur depuis le 1er avril 2010 (RO 2010 1497).
 RS 632.10 annexe
 
 11
@@ -1290,7 +1290,7 @@ exempt
 
 4.—
 
-8.50
+6.50
 
 6.50
 
@@ -1480,7 +1480,7 @@ Fr. par 100 kg
 brut
 
 10.—
-12.—
+12.60
 
 —.60
 
@@ -1522,7 +1522,7 @@ dégraissage partiel
 1.00
 
 10.—
-13.20
+12.—
 
 10.—
 10.—
@@ -2803,7 +2803,7 @@ exempt
 
 pour usages techniques
 
-––.50
+––.10
 
 utilisé comme substance
 nutritive pour les bactéries lors de la fabrication
@@ -2812,7 +2812,7 @@ pour la fabrication de
 corn flakes et produits
 similaires
 
-––.10
+exempt
 
 6.—
 
