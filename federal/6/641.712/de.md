@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Verordnung vom 8. Juni 2007 über die CO<sub>2</sub>-Abgabe (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.712
 
 (CO2-Verordnung)
-vom 8. Juni 2007 (Stand am 1. Januar 2010)
+vom 8. Juni 2007 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6, 7 Absatz 3, 10, 11, 15 und 15bis Absatz 1 des
@@ -453,8 +453,7 @@ Art. 22
 Rückerstattung
 
 Wer abgabebelastete fossile Brennstoffe nicht energetisch nutzt, kann ein Gesuch
-um Rückerstattung der Abgabe stellen. Das Verfahren richtet sich nach den Bestimmungen der Mineralölsteuergesetzgebung. Für den Mindestbetrag und die
-Rückerstattungsgebühr gilt Artikel 15.
+um Rückerstattung der Abgabe stellen. Das Verfahren richtet sich nach den Bestimmungen der Mineralölsteuergesetzgebung. Für den Mindestbetrag und die Rückerstattungsgebühr gilt Artikel 15.
 
 4. Abschnitt:
 Abgabeerhebung für im Inland hergestellte oder gewonnene Kohle
@@ -471,23 +470,24 @@ Verfahren
 
 Für die Erhebung der Abgabe gelten die Bestimmungen der Mineralölsteuergesetzgebung.
 
-5. Abschnitt: Verteilung des Abgabeertrags an die Bevölkerung
+5. Abschnitt:10
+Verteilung des Anteils der Bevölkerung am Abgabeertrag
 Art. 25
-1 Die Versicherer verteilen im Auftrag und unter Aufsicht des BAFU den Abgabe-
+1 Die Versicherer verteilen im Auftrag und unter Aufsicht des BAFU den Anteil der
 
-ertrag an die Bevölkerung. Der Abgabeertrag wird jährlich als Jahresertrag im
-Umfang der Einnahmen per 31. Dezember einschliesslich Zinsen verteilt. Die Verteilung erfolgt jeweils im übernächsten Jahr (Verteilungsjahr).
-2 Als Versicherer gelten die Versicherer der obligatorischen Krankenversicherung
+Bevölkerung am Abgabeertrag (Ertragsanteil der Bevölkerung). Der Ertragsanteil
+umfasst den Anteil der Bevölkerung am geschätzten Jahresertrag und die Korrektur
+des zwei Jahre zuvor geschätzten Anteils.
+2 Die
 
-nach dem Bundesgesetz vom 18. März 199410 über die Krankenversicherung (KVG)
-sowie die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199211 über die
-Militärversicherung (MVG).
+Verteilung erfolgt jeweils im Jahr der Abgabeerhebung (Erhebungsjahr)
+gestützt auf eine Schätzung des Jahresertrags. Die Differenz zwischen dem geschätzten und dem tatsächlichen Jahresertrag wird jeweils bei der Ertragsverteilung
+im übernächsten Jahr ausgeglichen.
 
 10
-11
 
-SR 832.10
-SR 833.1
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. April 2010
+(AS 2010 2167).
 
 7
 
@@ -495,13 +495,22 @@ SR 833.1
 
 Steuern
 
-3 Die Versicherer verteilen den Jahresertrag, indem sie ihn mit den im Verteilungs-
+3 Der geschätzte Jahresertrag entspricht den voraussichtlichen Einnahmen zuzüglich
 
-jahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie informieren die
-Versicherten darüber anlässlich der Mitteilung der neuen Prämie für das Verteilungsjahr.
-4 Sie verteilen den Jahresertrag gleichmässig auf alle Personen, die am 1. Januar des
+positiver und abzüglich negativer Zinsen per 31. Dezember.
+4 Als Versicherer gelten die Versicherer der obligatorischen Krankenversicherung
 
-Verteilungsjahres:
+nach dem Bundesgesetz vom 18. März 199411 über die Krankenversicherung (KVG)
+sowie die Militärversicherung nach dem Bundesgesetz vom 19. Juni 199212 über die
+Militärversicherung (MVG).
+5 Die Versicherer verteilen den Ertragsanteil der Bevölkerung, indem sie ihn mit den
+
+im Erhebungsjahr fälligen Prämienrechnungen der Versicherten verrechnen. Sie
+informieren die Versicherten darüber anlässlich der Mitteilung der neuen Prämie für
+das Erhebungsjahr.
+6 Sie verteilen den Ertragsanteil der Bevölkerung gleichmässig auf alle Personen, die
+
+am 1. Januar des Erhebungsjahres:
 a.
 
 der Versicherungspflicht nach dem KVG oder nach Artikel 2 Absatz 1
@@ -511,40 +520,68 @@ b.
 
 ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in der Schweiz haben.
 
-5 Sie melden die Anzahl der Personen, welche die Voraussetzungen nach Absatz 4
+7 Sie melden die Anzahl der Personen, welche die Voraussetzungen nach Absatz 6
 
-erfüllen, bis zum 20. März des Verteilungsjahres dem Bundesamt für Gesundheit.
-6 Der Abgabeertrag wird den Versicherern jeweils bis zum 30. April des Vertei-
+erfüllen, bis zum 20. März des Erhebungsjahres dem Bundesamt für Gesundheit.
+8 Der Ertragsanteil der Bevölkerung wird den Versicherern jeweils bis zum 31. Mai
 
-lungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren Aufwand
-mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung ihres
-Anteils am Abgabeertrag zugutekommt.
+des Erhebungsjahres anteilsmässig ausgerichtet. Die Versicherer werden für ihren
+Aufwand mit dem Zinsvorteil entschädigt, der ihnen durch die vorzeitige Ausrichtung zugute kommt.
 
-6. Abschnitt: Verteilung des Abgabeertrags an die Wirtschaft
-Art. 26
+6. Abschnitt: Verteilung des Anteils der Wirtschaft am Abgabeertrag13
+Art. 2614
 
-Anteil der Wirtschaft
+Ertragsanteil der Wirtschaft
 
 1 Die AHV-Ausgleichskassen (Ausgleichskassen) verteilen im Auftrag und unter
 
-Aufsicht des BAFU sowie nach den Weisungen des Bundesamtes für Sozialversicherungen den Arbeitgebern den Anteil der Wirtschaft entsprechend dem abgerechneten massgebenden Lohn der Arbeitnehmerinnen und Arbeitnehmer. Nachträglich
-korrigierte Lohnsummen aus Arbeitgeberkontrollen werden nicht berücksichtigt.
-2 Der Abgabeertrag wird jährlich als Jahresertrag im Umfang der Einnahmen per
+Aufsicht des BAFU sowie nach den Weisungen des Bundesamtes für Sozialversicherungen den Arbeitgebern den Anteil der Wirtschaft am Abgabeertrag (Ertragsanteil der Wirtschaft). Der Ertragsanteil umfasst den Anteil der Wirtschaft am
+geschätzten Jahresertrag und die Korrektur des zwei Jahre zuvor geschätzten
+Anteils.
+2 Die Verteilung erfolgt jeweils im Erhebungsjahr gestützt auf eine Schätzung des
 
-31. Dezember einschliesslich Zinsen des Ertragsjahres verteilt. Die Verteilung
-erfolgt gestützt auf den im Ertragsjahr abgerechneten massgebenden Lohn jeweils
-bis 30. Juni des übernächsten Jahres (Verteilungsjahr).
+Jahresertrags. Die Differenz zwischen dem geschätzten und dem tatsächlichen
+Jahresertrag wird jeweils bei der Ertragsverteilung im übernächsten Jahr ausgeglichen.
+
+11
+12
+13
+14
+
+8
+
+SR 832.10
+SR 833.1
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. April 2010
+(AS 2010 2167).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. April 2010
+(AS 2010 2167).
+
+641.712
+
+CO2-Verordnung
+
+3 Der geschätzte Jahresertrag entspricht den voraussichtlichen Einnahmen zuzüglich
+
+positiver und abzüglich negativer Zinsen per 31. Dezember.
+4 Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft bis zum 30. Juni
+
+des Erhebungsjahres.
+5 Sie verteilen den Ertragsanteil der Wirtschaft entsprechend dem zwei Jahre vor
+
+dem Erhebungsjahr abgerechneten massgebenden Lohn der Arbeitnehmerinnen und
+Arbeitnehmer. Nachträglich korrigierte Lohnsummen aus Arbeitgeberkontrollen
+werden nicht berücksichtigt.
 Art. 27
 
 Organisation
 
 1 Das BAFU teilt den Ausgleichskassen jährlich den Verteilungsfaktor mit.
-2 Die Ausgleichskassen richten den Anteil in Form der Auszahlung oder der Ver-
+2 Die Ausgleichskassen richten den Ertragsanteil der Wirtschaft in Form der Aus-
 
-rechnung aus.
-3 Sie informieren die anspruchsberechtigten Arbeitgeber jährlich über den Vertei-
+zahlung oder der Verrechnung aus.15
+3 Sie informieren die anspruchsberechtigten Arbeitgeber jährlich über den Verteilungsfaktor und die ausbezahlte Summe.16
 
-lungsfaktor und den ausbezahlten Anteil.
 Art. 28
 
 Entschädigung der Ausgleichskassen
@@ -552,13 +589,6 @@ Entschädigung der Ausgleichskassen
 1 Das BAFU legt im Einvernehmen mit dem Bundesamt für Sozialversicherungen
 
 die Entschädigung der Ausgleichskassen fest.
-
-8
-
-641.712
-
-CO2-Verordnung
-
 2 Die Entschädigung erfolgt gestützt auf einen Kostenschlüssel, der die Anzahl der
 
 abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksichtigt.
@@ -567,7 +597,7 @@ abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksicht
 Aufwand, den die Einführung der Organisation der Verteilung des Abgabeertrags
 verursacht, mit Pauschalen gesondert entschädigt.
 
-6a. Abschnitt:12
+6a. Abschnitt:17
 Globale Finanzhilfen für Massnahmen zur Verminderung der
 CO2-Emissionen bei Gebäuden
 Art. 28a
@@ -579,6 +609,23 @@ Beitragsberechtigung
 Buchstabe a des Gesetzes (Finanzhilfen) für die Förderung von Massnahmen zur
 verbesserten Wärmedämmung der Gebäudehülle von bestehenden Wohn- und
 Dienstleistungsgebäuden (Gebäude).
+
+15
+16
+17
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. April 2010
+(AS 2010 2167).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. April 2010
+(AS 2010 2167).
+Eingefügt durch Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+
+9
+
+641.712
+
+Steuern
+
 2 Die Förderung erfolgt auch für nicht fossil beheizte Gebäude. Bisher unbeheizte
 
 Gebäude sind von der Förderung ausgeschlossen.
@@ -609,8 +656,6 @@ Programmvereinbarung
 gestützt auf die Angaben nach Artikel 28b eine Programmvereinbarung zur Gewährung der Finanzhilfe ab.
 2 Gegenstand der Programmvereinbarung sind insbesondere:
 
-12
-
 a.
 
 das Programmziel;
@@ -622,14 +667,6 @@ die Leistung des Kantons;
 c.
 
 die globale Beitragsleistung des Bundes;
-
-Eingefügt durch Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
-
-9
-
-641.712
-
-Steuern
 
 d.
 
@@ -659,6 +696,13 @@ Art. 28e
 Auszahlung
 
 Die Finanzhilfe wird in Tranchen ausbezahlt.
+
+10
+
+641.712
+
+CO2-Verordnung
+
 Art. 28f
 
 Vollzugskosten
@@ -709,12 +753,6 @@ die Verwendung der Finanzhilfe.
 3 Der Kanton stellt dem BAFU die notwendigen Unterlagen zum Bericht auf Ver-
 
 langen zur Verfügung.
-10
-
-641.712
-
-CO2-Verordnung
-
 Art. 28h
 
 Rückerstattung von nicht verpflichteten Beträgen
@@ -740,9 +778,16 @@ eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 
 Leistung mangelhaft erbracht hat, so verlangt das BAFU eine Nachbesserung. Es
 setzt dem Kanton eine angemessene Frist.
+
+11
+
+641.712
+
+Steuern
+
 3 Werden die Mängel nicht behoben, so richtet sich die Rückforderung nach Arti-
 
-kel 28 des Subventionsgesetzes vom 5. Oktober 199013.
+kel 28 des Subventionsgesetzes vom 5. Oktober 199018.
 Art. 28j
 
 Zusammenarbeit
@@ -750,7 +795,7 @@ Zusammenarbeit
 Bund und Kantone arbeiten bei der Umsetzung des Gebäudeprogramms eng zusammen.
 
 7. Abschnitt: Vollzug
-Art. 2914
+Art. 2919
 
 Vollzugsbehörden
 
@@ -762,27 +807,13 @@ ben die Absätze 2–4.
 keln 4–12 und 18 sowie die Bestimmungen über die Verteilung des Abgabeertrags.
 3 Das BFE und die von ihm nach den Artikeln 16 und 18 des Energiegesetzes vom
 
-26. Juni 199815 beauftragten privaten Agenturen (Agenturen) unterstützen das
+26. Juni 199820 beauftragten privaten Agenturen (Agenturen) unterstützen das
 BAFU beim Vollzug der Bestimmungen über die Abgabebefreiung, namentlich bei
 der Festlegung der Zielgrössen nach Artikel 8 sowie beim Monitoring nach Artikel 11.
 4 Das BAFU und das BFE vollziehen die Bestimmungen über die globalen Finanz-
 
 hilfen für Massnahmen zur Verminderung der CO2-Emissionen bei Gebäuden.
-
-13
-14
-15
-
-SR 616.1
-Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
-SR 730.0
-
-11
-
-641.712
-Art. 3016
-
-Steuern
+Art. 3021
 
 Aufwandsentschädigung
 
@@ -800,6 +831,24 @@ insbesondere bei Abgabepflichtigen sowie bei Personen, die ein Rückerstattungsg
 
 cher, Geschäftspapiere, elektronischen Daten und Urkunden vorzulegen, die für den
 Vollzug dieser Verordnung von Bedeutung sind.
+
+18
+19
+20
+21
+
+12
+
+SR 616.1
+Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+SR 730.0
+Fassung gemäss Ziff. I der V vom 26. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4783).
+
+641.712
+
+CO2-Verordnung
+
 Art. 32
 
 Nachweis der Abgabeentrichtung
@@ -816,31 +865,41 @@ Art. 33
 
 Änderung bisherigen Rechts
 
-…17
+…22
 Art. 34
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-16
-17
+Übergangsbestimmung zur Änderung vom 12. Mai 201023
+1 Der Abgabeertrag des Jahres 2008 wird nach bisherigem Recht verteilt.
+2 Der geschätzte Abgabeertrag des Jahres 2009 wird gemeinsam mit dem geschätz-
 
-12
+ten Abgabeertrag des Jahres 2010 verteilt. Die Differenz zwischen dem geschätzten
+und dem tatsächlichen Abgabeertrag des Jahres 2009 wird im Jahr 2011 ausgeglichen. Massgeblich für den Ertragsanteil der Wirtschaft ist der im Jahr 2008 abgerechnete massgebende Lohn der Arbeitnehmerinnen und Arbeitnehmer.
+3 Der geschätzte Abgabeertrag des Jahres 2010 wird nach neuem Recht verteilt.
+4 Der Ertragsanteil der Bevölkerung der Jahre 2008–2010 wird den Versicherern bis
 
-Fassung gemäss Ziff. I der V vom 26. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4783).
+zum 30. April 2010 ausgerichtet.
+
+22
+23
+
 Die Änderung kann unter AS 2007 2915 konsultiert werden.
+AS 2010 2167
+
+13
 
 641.712
 
-CO2-Verordnung
+Steuern
 
-Anhang18
+Anhang24
 (Art. 3 Abs. 2)
 
 CO2-Abgabetarif Brennstoffe: 36 Franken pro Tonne CO2
-Zolltarifnummer19
+Zolltarifnummer25
 
 Warenbezeichnung
 
@@ -930,22 +989,22 @@ je 1000 l
 bei 15 °C
 
 – – – – Gasöl
-18
-19
+24
+25
+
+14
 
 95.50
 
-Fassung gemäss Ziff. I der V des UVEK vom 19. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5945).
+Fassung gemäss Ziff. I der V des UVEK vom 19. Nov. 2009 (AS 2009 5945). Bereinigt
+gemäss Ziff. II der V vom 12. Mai 2010, in Kraft seit 1. April 2010 (AS 2010 2167).
 SR 632.10 Anhang
-
-13
 
 641.712
 
-Zolltarifnummer
+CO2-Verordnung
 
-Steuern
+Zolltarifnummer
 
 Warenbezeichnung
 
@@ -1013,7 +1072,7 @@ Erdölen oder Ölen aus bituminösen Mineralien:
 – – calciniert
 
 92.10
-114.20
+104.20
 
 118.40
 118.40
@@ -1022,8 +1081,14 @@ bei 15 °C
 
 …
 
-14
-
 Brennstoffe aus anderen fossilen Ausgangsstoffen
 
 84.20
+
+15
+
+641.712
+
+16
+
+Steuern

@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordinanza dell' 8 giugno 2007 relativa alla tassa sul CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla tassa sul CO2
 641.712
 
 (Ordinanza sul CO2)
-dell’8 giugno 2007 (Stato 1° gennaio 2010)
+dell’8 giugno 2007 (Stato 1° aprile 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6, 7 capoverso 3, 10, 11, 15 e 15bis capoverso 1 della legge
@@ -495,33 +495,39 @@ Procedura
 Per quanto concerne la riscossione della tassa si applicano le disposizioni della
 legislazione sull’imposizione degli oli minerali.
 
-Sezione 5: Distribuzione del prodotto della tassa alla popolazione
-Art. 25
-1 Gli
-
-assicuratori distribuiscono, su incarico e sotto la vigilanza dell’UFAM, il
-prodotto della tassa alla popolazione. Il prodotto della tassa è distribuito annualmente quale prodotto di un anno, costituito dall’ammontare delle entrate al 31 dicembre,
-
 7
 
 641.712
 
 Imposte
 
-compresi gli interessi. La distribuzione avviene due anni dopo (anno di distribuzione).
-2 Per
+Sezione 5: 10
+Distribuzione della quota del prodotto della tassa spettante
+alla popolazione
+Art. 25
+1 Gli assicuratori distribuiscono, su incarico e sotto la vigilanza dell’UFAM, la quota
 
-assicuratori si intendono gli assicuratori dell’assicurazione obbligatoria
-malattie secondo la legge federale del 18 marzo 199410 sull’assicurazione malattie
-(LAMal) e l’assicurazione militare secondo la legge federale del 19 giugno 199211
+del prodotto della tassa spettante alla popolazione (quota spettante alla popolazione).
+Questa quota comprende la quota del prodotto annuo stimato spettante alla popolazione e la correzione della quota stimata due anni prima.
+2 La distribuzione avviene nell’anno di riscossione della tassa (anno di riscossione)
+
+in base a una stima del prodotto annuo. La differenza tra il prodotto annuo stimato e
+quello effettivo è compensata al momento della distribuzione del prodotto della tassa
+di due anni dopo.
+3 La stima del prodotto annuo si basa su una previsione di entrata al 31 dicembre,
+
+compresi gli interessi attivi e dedotti gli interessi passivi.
+4 Per assicuratori si intendono gli assicuratori dell’assicurazione malattie obbligato-
+
+ria secondo la legge federale del 18 marzo 199411 sull’assicurazione malattie
+(LAMal) e l’assicurazione militare secondo la legge federale del 19 giugno 199212
 sull’assicurazione militare (LAM).
+5 Gli assicuratori distribuiscono la quota spettante alla popolazione detraendola dai
 
-3 Gli assicuratori distribuiscono il prodotto di un anno detraendolo dai premi degli
-
-assicurati esigibili nell’anno di distribuzione. Informano gli assicurati a tale riguardo
-in occasione della comunicazione dei nuovi premi per l’anno di distribuzione.
-4 Gli assicuratori distribuiscono equamente il prodotto della tassa a tutte le persone
-che al 1º gennaio dell’anno di distribuzione:
+premi degli assicurati esigibili nell’anno di riscossione. Informano gli assicurati a
+tale riguardo in occasione della comunicazione dei nuovi premi per l’anno di riscossione.
+6 Gli assicuratori distribuiscono equamente la quota spettante alla popolazione a
+tutte le persone che al 1º gennaio dell’anno di riscossione:
 
 a.
 
@@ -532,46 +538,58 @@ b.
 
 sono domiciliate o dimorano abitualmente in Svizzera.
 
-5 Gli
+7 Gli
 
 assicuratori comunicano all’Ufficio federale della sanità pubblica, entro il
-20 marzo dell’anno di distribuzione, il numero delle persone che soddisfano i presupposti secondo il capoverso 4.
+20 marzo dell’anno di riscossione, il numero delle persone che soddisfano i presupposti di cui al capoverso 6.
 
-6 Il prodotto della tassa è versato agli assicuratori, in rapporto alla loro quota, entro il
+8 La quota spettante alla popolazione è versata agli assicuratori, in rapporto alla loro
 
-30 aprile dell’anno di distribuzione. Per l’onere da loro assunto, gli assicuratori sono
-indennizzati con gli interessi di cui beneficiano in seguito al versamento anticipato
-della loro quota del prodotto della tassa.
+quota, entro il 31 maggio dell’anno di riscossione. Per l’onere da loro assunto, gli
+assicuratori sono indennizzati con gli interessi di cui beneficiano in seguito al versamento anticipato.
 
-Sezione 6: Distribuzione del prodotto della tassa all’economia
-Art. 26
+10
+11
+12
+
+8
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
+(RU 2010 2167).
+RS 832.10
+RS 833.1
+
+Ordinanza sul CO2
+
+641.712
+
+Sezione 6:
+Distribuzione della quota del prodotto della tassa spettante
+all’economia 13
+Art. 2614
 
 Quota spettante all’economia
 
 1 Le casse di compensazione AVS (casse di compensazione) distribuiscono ai datori
 
 di lavoro, su incarico e sotto la vigilanza dell’UFAM, nonché secondo le istruzioni
-dell’Ufficio federale delle assicurazioni sociali, la quota spettante all’economia in
-rapporto alla massa salariale determinante conteggiata. Successive modifiche di
-masse salariali, effettuate in seguito a controlli da parte dei datori di lavoro, non
-sono prese in considerazione.
-2 Il prodotto della tassa è distribuito annualmente quale prodotto di un anno, costi-
+dell’Ufficio federale delle assicurazioni sociali, la quota del prodotto della tassa
+spettante all’economia (quota spettante all’economia). Questa quota comprende la
+quota del prodotto annuo stimato spettante all’economia e la correzione della quota
+stimata due anni prima.
+2 La distribuzione avviene nell’anno di riscossione in base a una stima del prodotto
 
-tuito dall’ammontare delle entrate al 31 dicembre, compresi gli interessi. La distribuzione avviene entro il 30 giugno del secondo anno successivo alla riscossione
-(anno di distribuzione) in base al salario determinante conteggiato nell’anno di
-riscossione.
+annuo. La differenza tra il prodotto annuo stimato e quello effettivo è compensata al
+momento della distribuzione del prodotto della tassa di due anni dopo.
+3 La stima del prodotto annuo si basa su una previsione di entrata al 31 dicembre,
 
-10
-11
+compresi gli interessi attivi e dedotti gli interessi passivi.
+4 Le casse di compensazione distribuiscono la quota spettante all’economia entro il
 
-8
-
-RS 832.10
-RS 833.1
-
-641.712
-
-Ordinanza sul CO2
+30 giugno dell’anno di riscossione.
+5 Le casse di compensazione distribuiscono la quota spettante all’economia in base
+alla massa salariale determinante conteggiata due anni prima dell’anno di riscossione. Successive modifiche della massa salariale a seguito di controlli presso i
+datori di lavoro non sono prese in considerazione.
 
 Art. 27
 
@@ -580,13 +598,33 @@ Organizzazione
 1 L’UFAM comunica annualmente il fattore di distribuzione alle casse di compen-
 
 sazione.
-2 Le casse di compensazione versano la quota del prodotto sotto forma di pagamento
+2 Le casse di compensazione versano la quota spettante all’economia sotto forma di
 
-o di detrazione.
+pagamento o di detrazione.15
 3 Le casse di compensazione comunicano annualmente ai datori di lavoro aventi
 
-diritto il fattore di distribuzione e la quota pagata.
+diritto il fattore di distribuzione e l’importo pagato.16
+
+13
+14
+15
+16
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
+(RU 2010 2167).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
+(RU 2010 2167).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
+(RU 2010 2167).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
+(RU 2010 2167).
+
+9
+
+641.712
 Art. 28
+
+Imposte
 
 Indennizzo spettante alle casse di compensazione
 
@@ -604,7 +642,7 @@ interessate.
 indennizzati separatamente con importi forfettari per i costi sostenuti per introdurre
 l’organizzazione della distribuzione del prodotto della tassa.
 
-Sezione 6a:12
+Sezione 6a:17
 Aiuti finanziari globali per provvedimenti di riduzione delle emissioni
 di CO2 negli edifici
 Art. 28a
@@ -631,19 +669,10 @@ Il Cantone che intende ottenere un aiuto finanziario dalla Confederazione deve
 fornire all’UFAM indicazioni concernenti:
 a.
 
-12
-
 la riduzione stimata di CO2 che può essere presumibilmente ottenuta grazie
 ai provvedimenti per la durata dell’accordo programmatico;
 
-Intrdotta dal n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010 (RU 2010 953).
-
-9
-
-641.712
 b.
-
-Imposte
 
 la pianificazione dell’attuazione del programma.
 
@@ -656,6 +685,16 @@ Accordo programmatico
 base alle indicazioni di cui all’articolo 28b, l’UFAM e l’Ufficio federale
 dell’energia (UFE) concludono con il Cantone un accordo programmatico finalizzato alla concessione dell’aiuto finanziario.
 2 Oggetto dell’accordo programmatico sono in particolare:
+
+17
+
+10
+
+Introdotta dal n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010 (RU 2010 953).
+
+641.712
+
+Ordinanza sul CO2
 
 a.
 
@@ -693,9 +732,9 @@ Ammontare degli aiuti finanziari
 L’ammontare dell’aiuto finanziario è fissato in relazione all’obiettivo del programma concordato.
 
 2
-
 L’ammontare è stabilito in percentuale degli importi complessivi a disposizione
 ogni anno.
+
 Art. 28e
 
 Versamento
@@ -715,14 +754,7 @@ ragione del 6,5 per cento all’anno degli aiuti finanziari versati allo stesso.
 
 comunicazione svolte nell’ambito del programma, fino a un massimo di un milione
 di franchi all’anno.
-
-10
-
-Ordinanza sul CO2
-
 Art. 28g
-
-641.712
 
 Rendicontazione e verifica
 
@@ -744,6 +776,12 @@ le spese d’esecuzione;
 d.
 
 gli investimenti indotti.
+
+11
+
+641.712
+
+Imposte
 
 2 L’UFAM verifica a campione:
 
@@ -783,25 +821,15 @@ cagiona per colpa propria una grave inadempienza nella sua prestazione.
 propria prestazione soltanto in modo parziale, l’UFAM ne esige la corretta esecuzione. Quest’ultimo fissa al Cantone un termine adeguato.
 3 Se le lacune non sono colmate, la restituzione è retta dall’articolo 28 della legge
 
-del 5 ottobre 199013 sui sussidi.
+del 5 ottobre 199018 sui sussidi.
 Art. 28j
 
 Collaborazione
 
 La Confederazione e i Cantoni collaborano strettamente per attuare il programma.
 
-13
-
-RS 616.1
-
-11
-
-641.712
-
-Imposte
-
 Sezione 7: Esecuzione
-Art. 2914
+Art. 2919
 
 Autorità esecutive
 
@@ -813,13 +841,28 @@ salvi i capoversi 2–4.
 coli 4–12 e 18, nonché quelle concernenti la distribuzione del prodotto della tassa.
 3 L’UFE e le agenzie private (agenzie) da esso incaricate secondo gli articoli 16 e 18
 
-della legge del 26 giugno 199815 sull’energia sostengono l’UFAM nell’ambito
+della legge del 26 giugno 199820 sull’energia sostengono l’UFAM nell’ambito
 dell’esecuzione delle disposizioni sull’esenzione dalla tassa, in particolare per la
+18
+19
+20
+
+12
+
+RS 616.1
+Nuovo testo giusta il n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010
+(RU 2010 953).
+RS 730.0
+
+Ordinanza sul CO2
+
+641.712
+
 determinazione delle grandezze obiettivo di cui all’articolo 8, nonché per il monitoraggio di cui all’articolo 11.
 4 L’UFAM e l’UFE eseguono le disposizioni relative agli aiuti finanziari globali per
 
 i provvedimenti volti a ridurre le emissioni di CO2 negli edifici.
-Art. 3016
+Art. 3021
 
 Indennizzo
 
@@ -848,36 +891,23 @@ fatture emesse agli acquirenti l’aliquota applicata per la tassa.
 fatture emesse agli acquirenti il tipo e la quantità dei combustibili fossili, nonché
 l’aliquota applicata per la tassa.
 
-14
-15
-16
-
-12
-
-Nuovo testo giusta il n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010
-(RU 2010 953).
-RS 730.0
-Nuovo testo giusta il n. I dell'O del 26 ago. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4783).
-
-Ordinanza sul CO2
-
-641.712
-
 Sezione 8: Disposizioni finali
 Art. 33
 
 Modifica del diritto vigente
 
-…17
+…22
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-17
+21
+22
 
+Nuovo testo giusta il n. I dell'O del 26 ago. 2009, in vigore dal 1° gen. 2010
+(RU 2009 4783).
 La modifica può essere consultata alla RU 2007 2915.
 
 13
@@ -886,13 +916,35 @@ La modifica può essere consultata alla RU 2007 2915.
 
 Imposte
 
-Allegato18
+Disposizione transitoria relativa alla modifica del 12 maggio 201023
+1 Il prodotto della tassa del 2008 è distribuito secondo il diritto anteriore.
+2 Il prodotto della tassa stimato per il 2009 è distribuito assieme al prodotto della
+
+tassa stimato per il 2010. La differenza tra il prodotto della tassa stimato per il 2009
+e quello effettivo è compensata nel 2011. La quota spettante all’economia è stabilita
+in base alla massa salariale determinante conteggiata nel 2008.
+3 Il prodotto della tassa stimato per il 2010 è distribuito secondo il nuovo diritto.
+4 La quota spettante alla popolazione relativa agli anni 2008–2010 è versata agli
+
+assicuratori entro il 30 aprile 2010.
+
+23
+
+14
+
+RU 2010 9532167
+
+Ordinanza sul CO2
+
+641.712
+Allegato24
 (art. 3 cpv. 2)
 
 Tariffa della tassa CO2 sui combustibili:
 36 franchi per tonnellata di CO2
 Voce della
-tariffa doganale19
+tariffa
+doganale25
 
 Designazione della merce
 
@@ -976,27 +1028,28 @@ ogni 1000 kg
 
 – medio e pesante
 
-18
-19
-
-14
+24
+25
 
 114.20
 
-Nuovo testo giusta il n. I dell'O del DATEC del 19 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5945).
-RS 632.10 All.
+Nuovo testo giusta il n. I dell'O del DATEC del 19 nov. 2009 (RU 2009 5945).
+Aggiornato dal n. II dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010 (RU 2010 2167).
+RS 632.10 allegato
 
-Ordinanza sul CO2
+15
+
+641.712
 
 Voce della
-tariffa doganale
+tariffa
+doganale
 
 1999
 
-Designazione della merce
+Imposte
 
-641.712
+Designazione della merce
 
 Aliquota della
 tassa in fr.
@@ -1070,7 +1123,7 @@ di petrolio o di minerali bituminosi:
 – – calcinato
 
 92.10
-114.20
+104.20
 
 118.40
 118.40
@@ -1079,14 +1132,8 @@ a 15°C
 
 …
 
+16
+
 Combustibili derivanti da altre materie prime fossili
 
 84.20
-
-15
-
-641.712
-
-16
-
-Imposte
