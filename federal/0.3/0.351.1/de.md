@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Europäisches Übereinkommen vom 20. April 1959 über die Rechtshilfe in Strafsachen"
 lang: "de"
-version: "2005-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20050912/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20050912-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Von der Bundesversammlung genehmigt am 27. September 19662
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966
 In Kraft getreten für die Schweiz am 20. März 1967
 
-(Stand am 18. Oktober 2005)
+(Stand am 1. April 2010)
 
 Präambel
 Die unterzeichneten Regierungen, Mitglieder des Europarates,
-in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
-zwischen seinen Mitgliedern herbeizuführen;
+in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
 in der Überzeugung, dass die Annahme gemeinsamer Vorschriften auf dem Gebiet
 der Rechtshilfe in Strafsachen dazu beitragen wird, dieses Ziel zu erreichen;
-in der Erwägung, dass die Rechtshilfe mit der Auslieferung zusammenhängt, die bereits Gegenstand eines am 13. Dezember 19573 unterzeichneten Übereinkommens
+in der Erwägung, dass die Rechtshilfe mit der Auslieferung zusammenhängt, die
+bereits Gegenstand eines am 13. Dezember 19573 unterzeichneten Übereinkommens
 war,
 sind wie folgt übereingekommen:
 
@@ -44,8 +44,7 @@ die nicht nach gemeinem Recht strafbar sind.
 
 AS 1967 831; BBl 1966 I 494
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1967 805
 3
@@ -74,8 +73,9 @@ public) oder andere wesentliche Interessen seines Landes zu beeinträchtigen.
 Kapitel II
 Rechtshilfeersuchen
 Art. 3
-1. Rechtshilfeersuchen in einer Strafsache, die ihm von den Justizbehörden des ersuchenden Staates zugehen und die Vornahme von Untersuchungshandlungen oder die
-Übermittlung von Beweisstücken, Akten oder Schriftstücken zum Gegenstand
+1. Rechtshilfeersuchen in einer Strafsache, die ihm von den Justizbehörden des
+ersuchenden Staates zugehen und die Vornahme von Untersuchungshandlungen oder
+die Übermittlung von Beweisstücken, Akten oder Schriftstücken zum Gegenstand
 haben, lässt der ersuchte Staat in der in seinen Rechtsvorschriften vorgesehenen
 Form erledigen.
 2. Wünscht der ersuchende Staat, dass die Zeugen oder Sachverständigen unter Eid
@@ -85,7 +85,8 @@ Ersuchen stattzugeben, sofern sein Recht dem nicht entgegensteht.
 Ersuchen so weit wie irgend möglich stattgegeben.
 Art. 45
 Auf ausdrückliches Verlangen des ersuchenden Staates unterrichtet ihn der ersuchte
-Staat von Zeit und Ort der Erledigung des Rechtshilfeersuchens. Die beteiligten Behörden und Personen können bei der Erledigung vertreten sein, wenn der ersuchte
+Staat von Zeit und Ort der Erledigung des Rechtshilfeersuchens. Die beteiligten
+Behörden und Personen können bei der Erledigung vertreten sein, wenn der ersuchte
 Staat zustimmt.
 Art. 5
 1. Jede Vertragspartei kann sich bei der Unterzeichnung dieses Übereinkommens
@@ -124,7 +125,8 @@ andere Vertragspartei den Grundsatz der Gegenseitigkeit anwenden.
 Art. 6
 1. Der ersuchte Staat kann die Übergabe von Gegenständen, Akten oder Schriftstücken, um deren Übermittlung ersucht worden ist, aufschieben, wenn er sie für ein
 anhängiges Strafverfahren benötigt.
-2. Die Gegenstände sowie die Urschriften von Akten oder Schriftstücken, die in Erledigung eines Rechtshilfeersuchens übermittelt worden sind, werden vom ersuchenden Staat so bald wie möglich dem ersuchten Staat zurückgegeben, sofern dieser nicht darauf verzichtet.
+2. Die Gegenstände sowie die Urschriften von Akten oder Schriftstücken, die in
+Erledigung eines Rechtshilfeersuchens übermittelt worden sind, werden vom ersuchenden Staat so bald wie möglich dem ersuchten Staat zurückgegeben, sofern dieser nicht darauf verzichtet.
 
 Kapitel III
 Zustellung von Verfahrensurkunden und Gerichtsentscheidungen –
@@ -134,7 +136,8 @@ Art. 7
 Die Zustellung kann durch einfache Übergabe der Urkunde oder der Entscheidung
 an den Empfänger erfolgen. Auf ausdrückliches Verlangen des ersuchenden Staates
 bewirkt der ersuchte Staat die Zustellung in einer der in seinen Rechtsvorschriften
-für die Zustellung gleichartiger Schriftstücke vorgesehenen Formen oder in einer besonderen, mit diesen Rechtsvorschriften vereinbarten Form.
+für die Zustellung gleichartiger Schriftstücke vorgesehenen Formen oder in einer
+besonderen, mit diesen Rechtsvorschriften vereinbarten Form.
 2. Die Zustellung wird durch eine datierte und vom Empfänger unterschriebene
 Empfangsbestätigung nachgewiesen oder durch eine Erklärung des ersuchten Staates, welche die Tatsache, die Form und das Datum der Zustellung beurkundet. Die
 eine oder die andere dieser Urkunden wird dem ersuchenden Staat unverzüglich
@@ -148,7 +151,8 @@ der Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde durch eine an den Ge
 
 Rechtshilfe
 
-einen Beschuldigten, der sich in ihrem Hoheitsgebiet befindet, ihren Behörden innerhalb einer bestimmten Frist vor dem für das Erscheinen festgesetzten Zeitpunkt
+einen Beschuldigten, der sich in ihrem Hoheitsgebiet befindet, ihren Behörden
+innerhalb einer bestimmten Frist vor dem für das Erscheinen festgesetzten Zeitpunkt
 übermittelt wird. Die Frist ist in dieser Erklärung zu bestimmen und darf 50 Tage
 nicht übersteigen.
 Diese Frist ist bei der Festsetzung des Zeitpunktes für das Erscheinen und bei der
@@ -167,8 +171,9 @@ Art. 10
 dem Ersuchen um Zustellung der Vorladung; der ersuchte Staat fordert dann den
 Zeugen oder Sachverständigen auf, zu erscheinen.
 Der ersuchte Staat gibt die Antwort des Zeugen oder Sachverständigen dem ersuchenden Staat bekannt.
-2. Im Falle der Ziffer 1 muss das Ersuchen oder die Vorladung die annähernde Höhe
-der zu zahlenden Entschädigungen sowie der zu erstattenden Reise- und Aufenthaltskosten angeben.
+2. Im Falle der Ziffer 1 muss das Ersuchen oder die Vorladung die annähernde
+Höhe der zu zahlenden Entschädigungen sowie der zu erstattenden Reise- und
+Aufenthaltskosten angeben.
 3. Auf besonderes Ersuchen kann der ersuchte Staat dem Zeugen oder Sachverständigen einen Vorschuss gewähren. Dieser wird auf der Vorladung vermerkt und vom
 ersuchenden Staat erstattet.
 Art. 116
@@ -206,8 +211,9 @@ wenn andere gebieterische Erwägungen seiner Überstellung in das Hoheitsgebiet 
 
 2. Im Falle der Ziffer 1 und vorbehaltlich der Bestimmungen des Artikels 2 wird die
 Durchbeförderung des Häftlings durch das Hoheitsgebiet eines dritten Staates, der
-Partei dieses Übereinkommens ist, bewilligt auf Grund eines Ersuchens, das mit allen erforderlichen Schriftstücken vom Justizministerium des ersuchenden Staates an
-das Justizministerium des um Durchbeförderung ersuchten Staates gerichtet wird.
+Partei dieses Übereinkommens ist, bewilligt auf Grund eines Ersuchens, das mit
+allen erforderlichen Schriftstücken vom Justizministerium des ersuchenden Staates
+an das Justizministerium des um Durchbeförderung ersuchten Staates gerichtet wird.
 Eine Vertragspartei kann es ablehnen, die Durchbeförderung ihrer eigenen Staatsangehörigen zu bewilligen.
 3. Die überstellte Person muss im Hoheitsgebiet des ersuchenden Staates und gegebenenfalls im Hoheitsgebiet des um Durchbeförderung ersuchten Staates in Haft
 bleiben, sofern nicht der um Überstellung ersuchte Staat ihre Freilassung verlangt.
@@ -237,7 +243,8 @@ Art. 137
 eine Strafsache erbetene Auszüge aus dem Strafregister und auf dieses bezügliche
 Auskünfte in dem Umfang, in dem seine Justizbehörden sie in ähnlichen Fällen
 selbst erhalten könnten.
-2. In anderen als den in Ziffer 1 erwähnten Fällen wird einem solchen Ersuchen unter den Voraussetzungen stattgegeben, die in den gesetzlichen oder sonstigen Vorschriften oder durch die Übung des ersuchten Staates vorgesehen sind.
+2. In anderen als den in Ziffer 1 erwähnten Fällen wird einem solchen Ersuchen
+unter den Voraussetzungen stattgegeben, die in den gesetzlichen oder sonstigen Vorschriften oder durch die Übung des ersuchten Staates vorgesehen sind.
 
 Kapitel V
 Verfahren
@@ -264,8 +271,7 @@ soweit erforderlich, den Namen und die Anschrift des Zustellungsempfängers.
 die strafbare Handlung zu bezeichnen und eine kurze Darstellung des Sachverhalts
 zu enthalten.
 Art. 158
-1. Die in den Artikeln 3, 4 und 5 sowie die in Artikel 11 erwähnten Rechtshilfeersuchen werden vom Justizministerium des ersuchenden Staates dem Justizministerium
-des ersuchten Staates übermittelt und auf demselben Weg zurückgesandt.
+1. Die in den Artikeln 3, 4 und 5 sowie die in Artikel 11 erwähnten Rechtshilfeersuchen werden vom Justizministerium des ersuchenden Staates dem Justizministerium des ersuchten Staates übermittelt und auf demselben Weg zurückgesandt.
 2. In dringenden Fällen können diese Rechtshilfeersuchen von den Justizbehörden
 des ersuchenden Staates unmittelbar den Justizbehörden des ersuchten Staates übermittelt werden. Sie werden mit den Erledigungsakten auf dem in Absatz 1 vorgesehenen Weg zurückgesandt.
 
@@ -274,7 +280,7 @@ des ersuchenden Staates unmittelbar den Justizbehörden des ersuchten Staates ü
 
 6
 
-Siehe die V vom 1. Dez. 1999 über das automatisierte Strafregister (SR 331).
+Siehe die V vom 29. Sept. 2006 über das Strafregister (SR 331).
 Siehe jedoch Art. 4 des Zweiten Zusatzprotokolls vom 8. Nov. 2001 und die dazugehörige
 Erkl. der Schweiz (SR 0.351.12).
 
@@ -284,13 +290,14 @@ Europäisches Übereinkommen
 
 3. Die in Artikel 13 Ziffer 1 erwähnten Ersuchen können von den Justizbehörden
 unmittelbar der zuständigen Stelle des ersuchten Staates übermittelt und von dieser
-unmittelbar beantwortet werden. Die in Artikel 13 Ziffer 2 erwähnten Ersuchen werden vom Justizministerium des ersuchenden Staates dem Justizministerium des ersuchten Staates übermittelt.
+unmittelbar beantwortet werden. Die in Artikel 13 Ziffer 2 erwähnten Ersuchen werden vom Justizministerium des ersuchenden Staates dem Justizministerium des
+ersuchten Staates übermittelt.
 4. Andere als die in den Ziffern 1 und 3 erwähnten Rechtshilfeersuchen, insbesondere Ersuchen um der Strafverfolgung vorausgehende Erhebungen, können Gegenstand des unmittelbaren Verkehrs zwischen den Justizbehörden sein.
 5. In den Fällen, in denen die unmittelbare Übermittlung durch dieses Übereinkommen zugelassen ist, kann sie durch Vermittlung der Internationalen Kriminalpolizeilichen Organisation (Interpol) erfolgen.
 6. Jede Vertragspartei kann bei der Unterzeichnung dieses Übereinkommens oder
-der Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarates gerichtete Erklärung bekannt geben, dass ihr alle oder bestimmte Rechtshilfeersuchen auf einem anderen als dem in diesem Artikel vorgesehenen Weg zu übermitteln sind, oder verlangen, dass im Falle des Absatzes 2 eine
-Abschrift des Rechtshilfeersuchens gleichzeitig ihrem Justizministerium übermittelt
-wird.
+der Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarates gerichtete Erklärung bekannt geben, dass ihr alle oder
+bestimmte Rechtshilfeersuchen auf einem anderen als dem in diesem Artikel vorgesehenen Weg zu übermitteln sind, oder verlangen, dass im Falle des Absatzes 2
+eine Abschrift des Rechtshilfeersuchens gleichzeitig ihrem Justizministerium übermittelt wird.
 7. Dieser Artikel lässt Bestimmungen zweiseitiger, zwischen Vertragsparteien in
 Kraft stehender Abkommen oder Vereinbarungen unberührt, die die unmittelbare
 Übermittlung von Rechtshilfeersuchen zwischen ihren Behörden vorsehen.
@@ -331,10 +338,10 @@ und durch die Überstellung von Häftlingen nach Artikel 11 verursacht werden.
 Kapitel VI
 Anzeigen zum Zwecke der Strafverfolgung
 Art. 21
-1. Anzeigen einer Vertragspartei zum Zwecke der Strafverfolgung durch die Gerichte einer anderen Partei sind Gegenstand des Schriftverkehrs zwischen den
-Justizministerien. Die Vertragsparteien können jedoch von der in Artikel 15 Ziffer 6
+1. Anzeigen einer Vertragspartei zum Zwecke der Strafverfolgung durch die Gerichte einer anderen Partei sind Gegenstand des Schriftverkehrs zwischen den Justizministerien. Die Vertragsparteien können jedoch von der in Artikel 15 Ziffer 6
 vorgesehenen Befugnis Gebrauch machen.
-2. Der ersuchte Staat teilt dem ersuchenden Staat die auf Grund dieser Anzeige getroffenen Massnahmen mit und übermittelt ihm gegebenenfalls eine Abschrift der
+2. Der ersuchte Staat teilt dem ersuchenden Staat die auf Grund dieser Anzeige
+getroffenen Massnahmen mit und übermittelt ihm gegebenenfalls eine Abschrift der
 ergangenen Entscheidung.
 3. Die Bestimmungen des Artikels 16 werden auf die in Ziffer 1 erwähnten Anzeigen angewendet.
 
@@ -363,17 +370,19 @@ Art. 23
 1. Jede Vertragspartei kann bei der Unterzeichnung dieses Übereinkommens oder
 der Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde zu einer oder mehreren
 genau bezeichneten Bestimmungen des Übereinkommens einen Vorbehalt machen.
-2. Jede Vertragspartei, die einen Vorbehalt gemacht hat, wird ihn zurückziehen, sobald die Umstände es gestatten. Die Zurückziehung von Vorbehalten erfolgt durch
+2. Jede Vertragspartei, die einen Vorbehalt gemacht hat, wird ihn zurückziehen,
+sobald die Umstände es gestatten. Die Zurückziehung von Vorbehalten erfolgt durch
 Notifikation an den Generalsekretär des Europarates.
-3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung des Übereinkommens gemacht hat, kann deren Anwendung durch eine andere Vertragspartei nur insoweit beanspruchen, als sie selbst diese Bestimmung angenommen hat.
+3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung des Übereinkommens gemacht hat, kann deren Anwendung durch eine andere Vertragspartei nur
+insoweit beanspruchen, als sie selbst diese Bestimmung angenommen hat.
 Art. 2410
 Jede Vertragspartei kann bei der Unterzeichnung dieses Übereinkommens oder der
 Hinterlegung ihrer Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär des Europarates gerichtete Erklärung die Behörden bezeichnen, die sie als
 Justizbehörden im Sinne dieses Übereinkommens betrachtet.
 Art. 25
 1. Dieses Übereinkommen findet auf das Mutterland der Vertragsparteien Anwendung.
-2. Es findet hinsichtlich Frankreich auch auf Algerien11 und die überseeischen Departemente und hinsichtlich Italien auf das unter italienischer Verwaltung stehende
-Gebiet von Somaliland Anwendung.
+2. Es findet hinsichtlich Frankreich auch auf Algerien11 und die überseeischen
+Departemente und hinsichtlich Italien auf das unter italienischer Verwaltung stehende Gebiet von Somaliland Anwendung.
 3. Die Bundesrepublik Deutschland kann die Anwendung dieses Übereinkommens
 durch eine an den Generalsekretär des Europarates gerichtete Erklärung auf das
 Land Berlin ausdehnen.
@@ -424,16 +433,17 @@ Generalsekretär des Europarates hinterlegt.
 2. Das Übereinkommen tritt 90 Tage nach Hinterlegung der dritten Ratifikationsurkunde in Kraft.
 3. Für jeden Unterzeichnerstaat, der es später ratifiziert, tritt das Übereinkommen
 90 Tage nach Hinterlegung seiner Ratifikationsurkunde in Kraft.
-Art. 28
-1. Das Ministerkomitee des Europarates kann jeden Staat, der nicht Mitglied des Europarates ist, einladen, diesem Übereinkommen beizutreten. Die Entschliessung über
+
 10
 
 Europäisches Übereinkommen
 
 0.351.1
 
-diese Einladung bedarf der einstimmigen Billigung der Mitglieder des Europarates,
-die das Übereinkommen ratifiziert haben.
+Art. 28
+1. Das Ministerkomitee des Europarates kann jeden Staat, der nicht Mitglied des
+Europarates ist, einladen, diesem Übereinkommen beizutreten. Die Entschliessung
+über diese Einladung bedarf der einstimmigen Billigung der Mitglieder des Europarates, die das Übereinkommen ratifiziert haben.
 2. Der Beitritt erfolgt durch Hinterlegung einer Beitrittsurkunde bei dem Generalsekretär des Europarates und wird 90 Tage nach deren Hinterlegung wirksam.
 Art. 29
 Jede Vertragspartei kann für sich selbst dieses Übereinkommen durch Notifikation
@@ -474,7 +484,8 @@ Zu Urkund dessen haben die hiezu gehörig bevollmächtigten Unterzeichneten dies
 Übereinkommen unterschrieben.
 Geschehen zu Strassburg, am 20. April 1959, in französischer und englischer Sprache, wobei jeder Wortlaut in gleicher Weise massgebend ist, in einer Urschrift, die
 im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates
-übermittelt den unterzeichneten und den beitretenden Regierungen beglaubigte Abschriften.
+übermittelt den unterzeichneten und den beitretenden Regierungen beglaubigte
+Abschriften.
 (Es folgen die Unterschriften)
 
 11
@@ -483,13 +494,14 @@ im Archiv des Europarates hinterlegt wird. Der Generalsekretär des Europarates
 
 Rechtshilfe
 
-Geltungsbereich am 12. September 2005
+Geltungsbereich am 1. April 201012
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien*
 Andorra*
@@ -505,7 +517,7 @@ Finnland*
 Frankreich*
 Georgien*
 Griechenland*
-Irland* **
+Irland*
 Island*
 Israel*
 Italien*
@@ -517,6 +529,8 @@ Luxemburg*
 Malta*
 Mazedonien
 Moldau*
+Monaco*
+Montenegro*
 Niederlande*
 Aruba*
 Niederländische Antillen*
@@ -524,16 +538,6 @@ Norwegen*
 Österreich*
 Polen*
 Portugal*
-Rumänien*
-Russland*
-Schweden*
-Schweiz*
-Serbien und Montenegro*
-Slowakei*
-Slowenien*
-Spanien*
-Tschechische Republik*
-Türkei*
 
 4. April
 2000
@@ -565,7 +569,7 @@ Türkei*
 28. November 1996
 20. Juni
 1984
-27. September 1967
+27. September 1967 B
 23. August
 1961
 7. Mai
@@ -583,6 +587,10 @@ Türkei*
 1999
 4. Februar
 1998
+19. März
+2007
+6. Juni
+2006 N
 14. Februar
 1969
 21. Juli
@@ -596,23 +604,6 @@ Türkei*
 19. März
 1996
 27. September 1994
-17. März
-1999
-10. Dezember 1999
-1. Februar
-1968
-20. Dezember 1966
-30. September 2002 B
-15. April
-1992
-19. Juli
-2001
-18. August
-1982
-15. April
-1992
-24. Juni
-1969
 
 3. Juli
 2000
@@ -661,6 +652,10 @@ Türkei*
 1999
 5. Mai
 1998
+17. Juni
+2007
+6. Juni
+2006
 15. Mai
 1969
 21. Juli
@@ -673,10 +668,86 @@ Türkei*
 17. Juni
 1996
 26. Dezember 1994
+
+12
+
+12
+
+AS 1975 457 2271, 1976 1904, 1977 907, 1982 1309 2261, 1983 1193, 1985 490, 1986
+324, 1993 2059, 1995 3141, 1999 1354, 2003 636, 2005 4761 und 2010 2259. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+0.351.1
+
+Europäisches Übereinkommen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Rumänien*
+Russland*
+San Marino*
+Schweden*
+Schweiz*
+Serbien*
+Slowakei*
+Slowenien*
+Spanien*
+Tschechische Republik*
+Türkei*
+Ukraine*
+Ungarn*
+Vereinigtes Königreich*
+Guernsey
+Insel Man
+Jersey*
+Zypern*
+
+17. März
+1999
+10. Dezember 1999
+18. März
+2009
+1. Februar
+1968
+20. Dezember 1966
+30. September 2002 B
+15. April
+1992
+19. Juli
+2001
+18. August
+1982
+15. April
+1992
+24. Juni
+1969
+11. März
+1998
+13. Juli
+1993
+29. August
+1991
+27. September 2002
+27. Juni
+2003
+27. Juni
+2008
+24. Februar
+2000
+
 15. Juni
 1999
 9. März
 2000
+16. Juni
+2009
 1. Mai
 1968
 20. März
@@ -690,39 +761,6 @@ Türkei*
 1. Januar
 1993
 22. September 1969
-
-12
-
-0.351.1
-
-Europäisches Übereinkommen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Ukraine*
-Ungarn*
-Vereinigtes Königreich*
-Guernsey
-Insel Man
-Zypern*
-
-11. März
-1998
-13. Juli
-1993
-29. August
-1991
-27. September 2002
-27. Juni
-2003
-24. Februar
-2000
-
 9. Juni
 1998
 11. Oktober
@@ -732,6 +770,8 @@ Zypern*
 2003
 8. Oktober
 2003
+2. Oktober
+2008
 24. Mai
 2000
 
@@ -740,36 +780,27 @@ Zypern*
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
-Schweiz12
+Schweiz13
 Artikel 1. Der Schweizerische Bundesrat erklärt, dass als schweizerische Justizbehörden im Sinne des Übereinkommens zu betrachten sind:
-– die Gerichte, ihre Kammern oder Abteilungen;
-– die Schweizerische Bundesanwaltschaft;
-– das Bundesamt für Justiz13;
-– die nach kantonalem oder eidgenössischem Recht mit der Instruktion von Straffällen betrauten, zur Ausstellung von Strafbefehlen ermächtigten oder Entscheide
-in Verfahren strafrechtlicher Angelegenheiten fällenden Behörden. Im Hinblick
-auf die Unterschiede der Amtsbezeichnung dieser Behörden wird, soweit erforderlich, die zuständige Behörde bei der Übermittlung eines Rechtshilfeersuchens
-ausdrücklich bestätigen, dass sie eine Justizbehörde im Sinne dieses Übereinkommens ist.
-Artikel 2
 
-12
 13
+14
 
-a.
+–
 
-Die Schweiz behält sich das Recht vor, die Rechtshilfe auch dann abzulehnen, wenn wegen der dem Ersuchen zu Grunde liegenden Handlung gegen
-denselben Beschuldigten in der Schweiz ebenfalls ein Strafverfahren durchgeführt wird oder eine strafrechtliche Entscheidung ergangen ist, mit der
-diese Tat und seine Schuld materiell beurteilt worden sind.
+die Gerichte, ihre Kammern oder Abteilungen;
 
-b.
+–
 
-Die Schweiz behält sich ferner das Recht vor, Rechtshilfe auf Grund dieses
-Übereinkommens nur unter der ausdrücklichen Bedingung zu leisten, dass
+die Schweizerische Bundesanwaltschaft;
+
+–
+
+das Bundesamt für Justiz14;
 
 Art. 3 des BB vom 27. Sept. 1966 (AS 1967 805), des BB vom 4. Juni 1984
 (AS 1986 322) und Art. 1 des BB vom 21. März 1996 (AS 1999 1351).
@@ -780,34 +811,58 @@ wurde im ganzen Text vorgenommen.
 13
 
 0.351.1
+–
 
 Rechtshilfe
 
+die nach kantonalem oder eidgenössischem Recht mit der Instruktion von
+Straffällen betrauten, zur Ausstellung von Strafbefehlen ermächtigten oder
+Entscheide in Verfahren strafrechtlicher Angelegenheiten fällenden Behörden. Im Hinblick auf die Unterschiede der Amtsbezeichnung dieser Behörden wird, soweit erforderlich, die zuständige Behörde bei der Übermittlung
+eines Rechtshilfeersuchens ausdrücklich bestätigen, dass sie eine Justizbehörde im Sinne dieses Übereinkommens ist.
+
+Artikel 2
+a.
+
+Die Schweiz behält sich das Recht vor, die Rechtshilfe auch dann abzulehnen, wenn wegen der dem Ersuchen zu Grunde liegenden Handlung gegen
+denselben Beschuldigten in der Schweiz ebenfalls ein Strafverfahren durchgeführt wird oder eine strafrechtliche Entscheidung ergangen ist, mit der
+diese Tat und seine Schuld materiell beurteilt worden sind.
+
+b.
+
+Die Schweiz behält sich ferner das Recht vor, Rechtshilfe auf Grund dieses
+Übereinkommens nur unter der ausdrücklichen Bedingung zu leisten, dass
 die Ergebnisse der in der Schweiz durchgeführten Erhebungen und die in herausgegebenen Akten oder Schriftstücken enthaltenen Auskünfte ausschliesslich für die Aufklärung und Beurteilung derjenigen strafbaren Handlungen verwendet werden dürfen, für die die Rechtshilfe bewilligt wird.
+
 c.
 
 Der ersuchende Staat kann die Ergebnisse der in der Schweiz durchgeführten
-Erhebungen und die in herausgegebenen Akten oder Schriftstücken
-enthaltenen Auskünfte in Abweichung von der in Ziffer b enthaltenen Bedingung verwenden, wenn die Tat, auf die sich das Ersuchen bezieht, einen
-anderen Straftatbestand darstellt, für den Rechtshilfe zulässig wäre, oder
-wenn sich das ausländische Strafverfahren gegen andere Personen richtet,
-die an der strafbaren Handlung teilgenommen haben.
+Erhebungen und die in herausgegebenen Akten oder Schriftstücken enthaltenen Auskünfte in Abweichung von der in Ziffer b enthaltenen Bedingung
+verwenden, wenn die Tat, auf die sich das Ersuchen bezieht, einen anderen
+Straftatbestand darstellt, für den Rechtshilfe zulässig wäre, oder wenn sich
+das ausländische Strafverfahren gegen andere Personen richtet, die an der
+strafbaren Handlung teilgenommen haben.
 
 Artikel 5 Absatz 1. Der Schweizerische Bundesrat erklärt, dass die Schweiz die
 Vollziehung eines Rechtshilfeersuchens, das die Anwendung irgendeiner Zwangsmassnahme erfordert, der in Artikel 5 Absatz 1 Buchstabe a des Übereinkommens
 erwähnten Bedingung unterwerfen wird.
-Artikel 7 Absatz 3. Die Schweiz verlangt, dass Ersuchen um Zustellung von Vorladungen an einen Beschuldigten in der Schweiz bei der nach Artikel 15 Absatz 4 zuständigen schweizerischen Behörde spätestens 30 Tage vor dem für das Erscheinen
-festgesetzten Zeitpunkt einzutreffen haben.
+Artikel 7 Absatz 3. Die Schweiz verlangt, dass Ersuchen um Zustellung von Vorladungen an einen Beschuldigten in der Schweiz bei der nach Artikel 15 Absatz 4
+zuständigen schweizerischen Behörde spätestens 30 Tage vor dem für das Erscheinen festgesetzten Zeitpunkt einzutreffen haben.
 Artikel 11 Absatz 3, Artikel 13 Absatz 1 und Artikel 15 Absätze 1 und 3. Der Schweizerische Bundesrat erklärt, dass im Sinne der vorgenannten Bestimmungen in der
 Schweiz folgende Behörden zuständig sind:
 1. Das Bundesamt für Justiz des Eidgenössischen Justiz- und Polizeidepartementes
 in Bern
 a)
 
+14
+
 für den Erlass des Haftbefehls gegen Häftlinge, die den schweizerischen Behörden nach Artikel 11 Absatz 1 oder 2 des Übereinkommens übergeben
 werden, sowie
 
+Europäisches Übereinkommen
+
 b)
+
+0.351.1
 
 für die Entgegennahme aller Rechtshilfeersuchen des Auslands und für die
 Übermittlung aller schweizerischen Rechtshilfeersuchen, für die das Übereinkommen in Artikel 15 die Übermittlung durch das Justizministerium der
@@ -816,21 +871,10 @@ ersuchenden Vertragspartei an dasjenige der ersuchten Vertragspartei vorsieht.
 2. Das Bundesamt für Justiz in Bern für die Stellung und die Entgegennahme von
 Ersuchen um Abgabe von Strafregisterauszügen nach Artikel 15 Absatz 3 Satz 1.
 Artikel 12 Absatz 3. Der Schweizerische Bundesrat erklärt hiermit, dass nach Auffassung der schweizerischen Behörden die nach Artikel 12 Absatz 3 des Übereinkommens erforderliche Voraussetzung der Beendigung des Schutzes im Gegensatz
-zu Artikel 14 des Europäischen Auslieferungs-Übereinkommens14 nur erfüllt ist,
+zu Artikel 14 des Europäischen Auslieferungs-Übereinkommens15 nur erfüllt ist,
 wenn der freien Ausreise des Zeugen, Sachverständigen oder des auf freiem Fusse
 befindlichen Beschuldigten aus dem Hoheitsgebiet des ersuchenden Staats weder
 rechtliche noch tatsächliche Hindernisse entgegenstehen.
-
-14
-
-14
-
-SR 0.353.1
-
-Europäisches Übereinkommen
-
-0.351.1
-
 Artikel 13 Absatz 2. Die Schweiz behält sich das Recht vor, Ersuchen nach Artikel
 13 Absatz 2 nur stattzugeben, wenn darin die Notwendigkeit der Beschaffung des
 Strafregisterauszuges auf dem amtlichen Wege stichhaltig begründet ist, da jedermann das Recht hat, Auszüge aus dem Strafregister zu verlangen, die seine Person
@@ -843,6 +887,10 @@ Artikel 16 Absatz 2. Die Schweiz verlangt, dass an die schweizerischen Behörden
 gerichtete Rechtshilfeersuchen und deren Anlagen, mit Ausnahme der Ersuchen um
 Zustellung einer Vorladung, soweit sie nicht in deutscher, französischer oder italienischer Sprache abgefasst sind, mit einer Übersetzung in eine dieser Sprachen zu
 versehen sind.
+
+15
+
+SR 0.353.1
 
 15
 
