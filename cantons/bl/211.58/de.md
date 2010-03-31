@@ -3,19 +3,18 @@ jurisdiction: "BL"
 number: "211.58"
 title: "Verordnung über Geoinformation"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/10821/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/10823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2883"
 format: "pdf"
 ---
 
-211.58
-
-1
 Erlasstitel
 
 Verordnung
 über Geoinformation (GeoVO)
+
+1
 
 SGS-Nr.
 
@@ -24,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 36.0694
+
+Verordnung
+über Geoinformation (GeoVO)
 
 Erlass-Datum
 
@@ -36,19 +38,17 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
---
+1. April 2010
 
-Verordnung
-über Geoinformation (GeoVO)
+211.58
+
 Vom 17. Juni 2008
 
 GS 36.0694
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 19841 und § 176 Absatz 5 des Gesetzes über
-die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 2006 2 , beschliesst:
+Kantonsverfassung vom 17. Mai 1984 1 und § 176 Absatz 5 des Gesetzes über
+die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 20062 , beschliesst:
 A.
 
 Allgemeine Bestimmungen
@@ -65,29 +65,28 @@ Sie schafft die Voraussetzungen für die Zusammenarbeit zwischen Bund,
 Kantonen und Gemeinden.
 §2
 Zusammenarbeit Kanton / Gemeinden
+1
 Kanton und Gemeinden pflegen eine partnerschaftliche Zusammenarbeit im
 Bereich der Geoinformation und nutzen die Synergiemöglichkeiten.
 2
 Sie sorgen für einen einfachen gegenseitigen Zugang zu den Geobasisdaten
 und Geoinformationen und verständigen sich insbesondere auf gemeinsame
 Datenschnittstellen. Sie vernetzen ihre Geodienste.
-
-1
-
 §3
 Begriffe
 In dieser Verordnung bedeuten:
+
 1
 2
 
 GS 29.276, SGS 100
 GS 36.153, SGS 211
 
-81 - 1.9.2008
-
-211.58
+85 - 1.9.2010
 
 2
+
+211.58
 
 a. Geodaten: raumbezogene, digitale Daten, die mit einem bestimmten Zeitbezug die Ausdehnung und Eigenschaften bestimmter Räume und Objekte
 beschreiben, insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und
@@ -100,7 +99,7 @@ d. Georeferenzdaten: Geobasisdaten, die für weitere Geodaten als geometrische G
 Landeskarten und Orthofotos;
 e. Geometadaten: formale Beschreibungen der Merkmale von Geodaten, beispielsweise von Herkunft, Inhalt, Struktur, Gültigkeit, Aktualität, Genauigkeit,
 Nutzungsrechten, Zugriffsmöglichkeiten oder Bearbeitungsmethoden;
-f. Geodatenmodelle: Abbildungen der Wirklichkeit, welche Struktur und Inhalt
+f. Geodatenmodelle: Abbildungen der W irklichkeit, welche Struktur und Inhalt
 von Geodaten systemunabhängig festlegen;
 g. Geodienste: vernetzbare Anwendungen, welche die Nutzung von elektronischen Dienstleistungen im Bereich der Geodaten vereinfachen und Geodaten in strukturierter Form zugänglich machen;
 h. Geoinformationssystem (GIS): rechnergestütztes Informationssystem mit
@@ -126,18 +125,19 @@ Organe des GIS Basel-Landschaft
 Organe des GIS Basel-Landschaft sind:
 a. die GIS-Kommission;
 b. die GIS-Fachstelle;
+c. die GIS-Koordinationsgruppe Gemeinden-Kanton.
 
 3
 
 211.58
 
-c. die GIS-Koordinationsgruppe Gemeinden-Kanton.
 §6
 GIS-Kommission
 1
 Die GIS-Kommission besteht aus 5 bis 7 Mitgliedern, die vom Regierungsrat
 gewählt werden. Sie setzt sich zusammen aus Mitarbeiterinnen und Mitarbeitern
-der massgeblich am GIS beteiligten Direktionen. Das Vermessungs- und Meliorationsamt stellt die Vorsitzende oder den Vorsitzenden.
+der massgeblich am GIS beteiligten Direktionen. Das Amt für Geoinformation
+stellt die Vorsitzende oder den Vorsitzenden.1
 2
 Die GIS-Kommission
 a. berät den Regierungsrat in allen grundsätzlichen und strategischen Fragen,
@@ -151,7 +151,7 @@ GIS-Fachstelle
 Die GIS-Fachstelle
 a. plant und koordiniert den Auf- und Ausbau des kantonalen GIS;
 b. verwaltet die Geobasisdaten und Geoinformationen in der kantonalen Geodatenbank;
-c. sorgt für den Betrieb, die Pflege und die Weiterentwicklung der kantonalen
+c. sorgt für den Betrieb, die Pflege und die W eiterentwicklung der kantonalen
 Geodatenbank, der kantonalen Gebäudedatenbank, des kantonalen Geoportals, der Geodienste und Geoapplikationen;
 d. stellt die technische Infrastruktur im Bereich GIS bereit;
 e. beschafft die notwendigen Georeferenzdaten des Bundes, des Kantons und
@@ -167,18 +167,24 @@ i. pflegt Kontakte zu Dritten, insbesondere zum Bund, Kantonen, Gemeinden,
 Fach- und Benutzergruppen sowie Herstellerfirmen von Software.
 §8
 GIS-Koordinationsgruppe Gemeinden-Kanton
-1
 Die GIS-Koordinationsgruppe Gemeinden-Kanton setzt sich paritätisch aus
+Vertretern der Gemeinden und Mitgliedern der GIS-Kommission zusammen. Sie
+umfasst 6 bis 10 Mitglieder.
 
-81 - 1.9.2008
+1
 
-211.58
+1
+
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
+
+85 - 1.9.2010
 
 4
 
-Vertretern der Gemeinden und Mitgliedern der GIS-Kommission zusammen. Sie
-umfasst 6 bis 10 Mitglieder.
-2
+211.58
+
+5
+
 Der Regierungsrat wählt die Mitglieder, wobei den Gemeinden für ihre Vertretung ein Vorschlagsrecht zusteht.
 3
 Die GIS-Koordinationsgruppe Gemeinden-Kanton berät alle Fragen, die sich
@@ -186,6 +192,11 @@ aus der Zusammenarbeit zwischen Gemeinden und Kanton im Bereich GIS
 ergeben.
 4
 Sie stellt über die zuständige Direktion dem Regierungsrat Antrag.
+
+3
+
+2
+
 §9
 Direktionen und Dienststellen
 1
@@ -223,16 +234,12 @@ Geodatenmodelle
 Den Geobasisdaten ist ein Geodatenmodell zugeordnet.
 2
 Besteht für einen Sachbereich ein vom Bund festgelegtes minimales oder durch
-die Kantone harmonisiertes oder von Fachverbänden normiertes Geodatenmo-
-
-5
+die Kantone harmonisiertes oder von Fachverbänden normiertes Geodatenmodell, so ist dieses als Grundlage zu verwenden. Dieses Geodatenmodell kann
+erweitert werden, damit es die kantonalen und kommunalen Mehranforderungen
+erfüllt.
 
 211.58
 
-dell, so ist dieses als Grundlage zu verwenden. Dieses Geodatenmodell kann
-erweitert werden, damit es die kantonalen und kommunalen Mehranforderungen
-erfüllt.
-3
 Die Festlegung und Änderung der Geodatenmodelle der Geobasisdaten des
 Kantons, obliegt derjenigen Behörde, die für das Erheben, Nachführen und
 Verwalten der entsprechenden Geobasisdaten zuständig ist.
@@ -242,9 +249,10 @@ oder kantonalem Recht beruhen, werden gemeinsam durch die GIS-Koordinationsgrupp
 über den Sachbereich obliegt, festgelegt und geändert.
 5
 Die GIS-Fachstelle erlässt für die Festlegung der Geodatenmodelle technische
-Weisungen.
+W eisungen.
 6
 Geodatenmodelle müssen von der GIS-Fachstelle genehmigt werden.
+
 § 13
 Datenbeschreibungssprache und Datentransfermethode
 Die Datenmodelle der Geobasisdaten sind in INTERLIS gemäss Schweizer
@@ -253,7 +261,7 @@ Norm SN 612030 (Ausgabe 1998) oder SN 612031 (Ausgabe 2006) zu beschreiben.
 Geobasisdaten des Kantons und der Gemeinden müssen über INTERLIS
 austauschbar sein.
 3
-Werden Aufträge zur Erfassung und Nachführung von Geobasisdaten an Dritte
+W erden Aufträge zur Erfassung und Nachführung von Geobasisdaten an Dritte
 vergeben, so hat der Datentransfer in INTERLIS zu erfolgen.
 1
 
@@ -274,16 +282,16 @@ die für die Erhebung und Nachführung zuständig ist. Sie gewährleistet die Qu
 2
 Die Geobasisdaten werden in der kantonalen Geodatenbank zusammengeführt
 und zur Nutzung bereitgestellt.
+3
+Die GIS-Fachstelle gewährleistet die Sicherung und den Schutz der in der
+kantonalen Geodatenbank gespeicherten Geobasisdaten.
 
-81 - 1.9.2008
+85 - 1.9.2010
+
+6
 
 211.58
 
-6
-3
-
-Die GIS-Fachstelle gewährleistet die Sicherung und den Schutz der in der
-kantonalen Geodatenbank gespeicherten Geobasisdaten.
 § 16
 Transfer der Geobasisdaten
 1
@@ -307,6 +315,40 @@ Vernetzung der Geometadaten.
 Für die Geometadaten ist das Metadatenmodell GM03 gemäss Schweizer
 Norm SN 612050 verbindlich. Die GIS-Fachstelle legt die zwingend zu erfassenden Attribute fest. Vorbehalten bleiben abweichende Vorschriften des Bundes.
 
+7
+
+211.58
+
+c. die Beziehungen zwischen dem Bund und dem Kanton beeinträchtigt werden
+können;
+d. spezialgesetzliche Geheimhaltungspflichten verletzt werden könnten.
+3
+
+W ird der Zugang gewährt, bedarf es keiner Einwilligung zur Nutzung.1
+
+§ 20
+Zugang zu Geobasisdaten der Stufe B
+1
+Zu Geobasisdaten der Zugangsberechtigungsstufe B wird kein Zugang gewährt.
+2
+Der Zugang wird im Einzelfall oder generell ganz oder für Teile des Datensatzes gewährt, wenn:
+a. er den Geheimhaltungsinteressen nicht widerspricht; oder
+b. die Geheimhaltungsinteressen durch rechtliche, organisatorische oder technische Massnahmen gewahrt werden können.
+§ 21
+Zugang zu Geobasisdaten der Stufe C
+Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
+§ 22
+Zugang der kantonalen und kommunalen Behörden
+Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen
+Behörden frei zugänglich.
+2
+Für Geobasisdaten, der Zugangsberechtigungsstufe B und C, ist der Zugang
+auf Mitarbeiterinnen und Mitarbeiter zu beschränken, welche diese zur Erfüllung
+ihres gesetzlichen Auftrages benötigen.
+3
+W enn Geobasisdaten der Zugriffsberechtigungsstufe B keinen Geheimhaltungsinteressen widersprechen, dürfen sie im internen Datennetz allen Mitarbeiterinnen und Mitarbeitern zugänglich gemacht werden.
+1
+
 D.
 
 Zugang und Nutzung
@@ -321,47 +363,14 @@ c. nicht öffentlich zugängliche Geobasisdaten: Zugangsberechtigungsstufe C.
 2
 
 Die Zugangsberechtigungsstufen der Geobasisdaten sind im Anhang festgelegt.
-
 § 19
 Zugang zu Geobasisdaten der Stufe A
+1
 Zu Geobasisdaten der Zugangsberechtigungsstufe A wird Zugang gewährt.
 2
 Der Zugang wird im Einzelfall oder generell für Teile des Datensatzes eingeschränkt, aufgeschoben oder verweigert, wenn:
-1
-
-7
-
-211.58
-
 a. die zielkonforme Durchführung konkreter behördlicher Massnahmen beeinträchtigt würde;
 b. die innere oder äussere Sicherheit der Schweiz gefährdet werden könnte;
-c. die Beziehungen zwischen dem Bund und dem Kanton beeinträchtigt werden
-können;
-d. spezialgesetzliche Geheimhaltungspflichten verletzt werden könnten.
-§ 20
-Zugang zu Geobasisdaten der Stufe B
-Zu Geobasisdaten der Zugangsberechtigungsstufe B wird kein Zugang gewährt.
-2
-Der Zugang wird im Einzelfall oder generell ganz oder für Teile des Datensatzes gewährt, wenn:
-a. er den Geheimhaltungsinteressen nicht widerspricht; oder
-b. die Geheimhaltungsinteressen durch rechtliche, organisatorische oder technische Massnahmen gewahrt werden können.
-1
-
-§ 21
-Zugang zu Geobasisdaten der Stufe C
-Zu Geobasisdaten der Zugangsberechtigungsstufe C wird kein Zugang gewährt.
-§ 22
-Zugang der kantonalen und kommunalen Behörden
-Die Geobasisdaten sind in der Regel für alle kantonalen und kommunalen
-Behörden frei zugänglich.
-2
-Für Geobasisdaten, der Zugangsberechtigungsstufe B und C, ist der Zugang
-auf Mitarbeiterinnen und Mitarbeiter zu beschränken, welche diese zur Erfüllung
-ihres gesetzlichen Auftrages benötigen.
-3
-Wenn Geobasisdaten der Zugriffsberechtigungsstufe B keinen Geheimhaltungsinteressen widersprechen, dürfen sie im internen Datennetz allen Mitarbeiterinnen und Mitarbeitern zugänglich gemacht werden.
-
-1
 
 § 23
 Zugang über das öffentliche Datennetz
@@ -372,19 +381,23 @@ Gemeinden handeln oder ein berechtigtes Interesse nachweisen. Die für das
 Erheben, Nachführen und Verwalten der Geobasisdaten zuständige Stelle
 entscheidet, ob die GIS-Fachstelle den Zugang gewähren darf.
 3
-Ergeben sich durch den Zugang zu den Geobasisdaten im öffentlichen Datennetz unvorhergesehene Datenschutz-, Amtsgeheimnis- oder Sicherheitsproble1
+Ergeben sich durch den Zugang zu den Geobasisdaten im öffentlichen Datennetz unvorhergesehene Datenschutz-, Amtsgeheimnis- oder Sicherheitsprobleme, so ist die GIS-Fachstelle befugt, den Zugang teilweise oder ganz bis zu
+deren Behebung zu sperren.
 
-81 - 1.9.2008
+1
+
+1
+
+Ergänzung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
+
+85 - 1.9.2010
 
 8
 
 211.58
 
-me, so ist die GIS-Fachstelle befugt, den Zugang teilweise oder ganz bis zu
-deren Behebung zu sperren.
 § 24
 Geodienste
-1
 Die GIS-Fachstelle betreibt im öffentlichen Datennetz folgende Geodienste:
 a. Darstellungsdienst für die Abfrage und Anzeige von Geobasisdaten;
 b. Suchdienst für die Recherche nach Geobasisdaten auf der Grundlage von
@@ -392,11 +405,14 @@ Geometadaten;
 c. "Download-Dienst" für den Bezug von Geobasisdaten im Abrufverfahren;
 d. Geodienst für die Darstellung von Geobasisdaten als Bilddaten in anderen
 Informatiksystemen (Web Map Service).
+
+1
+
 2
+
 Für die Nachführung der Gebäudedatenbank durch die Gemeinden oder beauftragte Dritte bietet die GIS-Fachstelle besondere Geodienste an.
 3
-Weitere Geodienste können vom Kanton nach Bedarf angeboten werden.
-
+W eitere Geodienste können vom Kanton nach Bedarf angeboten werden.
 § 25
 Technische Zugangsmethoden
 Die GIS-Fachstelle regelt, mit welchen technischen Methoden und Applikationen
@@ -412,6 +428,7 @@ eingehalten werden.
 Die Geodienste des Kantons dürfen mit Zustimmung der GIS-Fachstelle mit
 Geoportalen und Geodiensten anderer staatlicher und privater Institutionen
 vernetzt werden.
+
 1
 
 § 27
@@ -421,40 +438,31 @@ Die Abgabe von Geobasisdaten erfolgt zentral durch die GIS-Fachstelle oder
 durch die für die Erhebung, Nachführung und Verwaltung der entsprechenden
 Geobasisdaten zuständigen Stellen.
 2
-Regelmässige Nutzerinnen und Nutzer können Geobasisdaten über das kantonale Geodatenportal im Abrufverfahren beziehen.
+Die Datenabgabe kann auch über das kantonale Geoportal im Abrufverfahren
+erfolgen.1
 3
 Abgabestelle für die Daten der amtlichen Vermessung ist für lokale Bezüge in
 der Regel die zuständige Nachführungsgeometerin oder der Nachführungsgeometer. Datenbezüge für die kantonale Verwaltung und deren Projektbeauftragte
 sowie über gemeindeübergreifende Gebiete oder in Kombination mit Geodaten
 anderer Sachbereiche erfolgen durch die GIS-Fachstelle.
 
-211.58
+1
+
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
 
 9
 
-§ 28
-Vertrag
-Die Abgabe von Geobasisdaten und die Einwilligung zur Nutzung werden in
-einem Vertrag zwischen der Abgabestelle und der Datenbezugsstelle geregelt.
-2
-Der Vertrag enthält insbesondere Angaben über:
-a. die Art und den Umfang der Geobasisdaten;
-b. die Deklaration, ob die Nutzung zum Eigengebrauch oder gewerblich erfolgt;
-c. den Verwendungszweck;
-d. die Nutzungsbedingungen;
-e. den Hinweis auf die Kostenpflicht gemäss Gebührenverordnung.
-1
+211.58
 
-3
-
-Ein entsprechender Vertrag ist auch abzuschliessen, wenn die Nutzung durch
-direkten Zugriff des Informatiksystems eines Dritten ermöglicht wird.
+§ 281
+Voraussetzungen für eine Datenabgabe
+Voraussetzung für eine Datenabgabe bildet das Akzeptieren der Nutzungsbedingungen durch die Datenbezügerin oder den Datenbezüger.
 § 29
 Weitergabe der Geobasisdaten
 1
 Die Datenbezugsstelle kann innerhalb eines Projektes die Daten an ihre Projektpartnerinnen und -partner weitergeben.
 2
-Bei der Weitergabe der Geobasisdaten gehen alle Verpflichtungen der Datenbezugsstelle zusätzlich auf die empfangenden Dritten über.
+Bei der W eitergabe der Geobasisdaten gehen alle Verpflichtungen der Datenbezugsstelle zusätzlich auf die empfangenden Dritten über.
 3
 Geobasisdaten dürfen nur mit der Angabe der Quelle weitergegeben werden.
 § 30
@@ -478,28 +486,38 @@ Finanzierung
 
 § 32
 Kostenträger der Basisinfrastruktur
-Das Vermessungs- und Meliorationsamt trägt vollumfänglich die Kosten der
-Basisinfrastruktur des kantonalen GIS.
+Das Amt für Geoinformation trägt vollumfänglich die Kosten der Basisinfrastruktur des kantonalen GIS.2
+2
+Zur Basisinfrastruktur zählen die kantonale Geodatenbank, die Gebäudedatenbank, das kantonale Geoportal, die grundlegenden Geodienste und Geoapplikationen einschliesslich ihrer technischen Infrastruktur.
+3
+Das Amt für Geoinformation trägt die Lizenzgebühren für die Nutzung von
+Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse sind.3
 1
 
-81 - 1.9.2008
+§ 33
+Kostenträger für GIS Desktop-Systeme und Fachapplikationen
+Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizen-
+
+1
+
+1
+2
+3
+
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
+
+85 - 1.9.2010
+
+10
 
 211.58
 
-10
+zen der GIS Desktop-Systeme, die von der GIS-Kommission als Standard definiert werden, sowie deren jährliche Wartungskosten, zu Lasten des Amtes für
+Geoinformation.1
 2
-
-Zur Basisinfrastruktur zählen die kantonale Geodatenbank, die Gebäudedatenbank, das kantonale Geoportal, die grundlegenden Geodienste und Geoapplikationen einschliesslich ihrer technischen Infrastruktur.
-3
-Das Vermessungs- und Meliorationsamt trägt die Lizenzgebühren für die Nutzung von Georeferenzdaten von Dritten, die von verwaltungsweitem Interesse
-sind.
-§ 33
-Kostenträger für GIS Desktop-Systeme und Fachapplikationen
-Innerhalb der kantonalen Verwaltung gehen die Beschaffungskosten der Lizenzen der GIS Desktop-Systeme, die von der GIS-Kommission als Standard definiert werden, sow ie deren jährliche Wartungskosten, zu Lasten des
-Vermessungs- und Meliorationsamtes.
-2
-Die Entwicklung, Beschaffung und Wartung von fachbezogenen Geoapplikationen und Geodiensten der Dienststellen gehen zu deren Lasten.
-1
+Die Entwicklung, Beschaffung und W artung von fachbezogenen Geoapplikationen und Geodiensten der Dienststellen gehen zu deren Lasten.
 
 F.
 
@@ -507,7 +525,7 @@ Schlussbestimmungen
 
 § 34
 Aufhebung bisherigen Rechts
-Die Verordnung vom 16. August 2005 1 über die Einsicht in Geodaten des Kantons mit Internet wird aufgehoben.
+Die Verordnung vom 16. August 2005 2 über die Einsicht in Geodaten des Kantons mit Internet wird aufgehoben.
 § 35
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
@@ -521,7 +539,9 @@ Der Anhang liegt im Internet unter http://www.baselland.ch/lex der PDF-Version
 dieses Erlasses bei.
 
 1
+2
 
+Fassung vom 12. Januar 2010 (GS 37.3), in Kraft seit 1. April 2010.
 GS 35.631, SGS 211.58
 
 Anhang I - Katalog der Geobasisdaten nach Bundesrecht
