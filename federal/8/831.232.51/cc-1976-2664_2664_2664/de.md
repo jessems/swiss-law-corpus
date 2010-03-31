@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Verordnung des EDI vom 29. November 1976 über die Abgabe von Hilfsmitteln durch die Invalidenversicherung (HVI)"
 short: "HVI"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ durch die Invalidenversicherung
 831.232.51
 
 (HVI)1
-vom 29. November 1976 (Stand am 1. Januar 2010)
+vom 29. November 1976 (Stand am 1. April 2010)
 
 Das Eidgenössische Departement des Innern,
 gestützt auf Artikel 14 der Verordnung vom 17. Januar 19612
@@ -50,7 +50,7 @@ soweit diese für die Ausübung einer Erwerbstätigkeit oder die Tätigkeit im A
 
 AS 1976 2664
 1
-Abkürzung gemäss Art. 8 der V des EDI vom 28. Aug. 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA), in Kraft seit 1. Jan. 1979 (SR 831.135.1).
+Abkürzung gemäss Art. 8 der V des EDI vom 28. Aug. 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA), in Kraft seit 1. Jan. 1979 (AS 1978 1387).
 2
 SR 831.201
 3
@@ -358,8 +358,9 @@ Bereinigt gemäss Ziff. I der V des EDI vom 21. Sept. 1982 (AS 1982 1931), vom
 (AS 1988 2236), vom 9. Okt. 1992 (AS 1992 2406), vom 8. Jan. 1996 (AS 1996 768),
 Ziff. II der V des EDI vom 19. Dez. 1996 (AS 1997 563), Ziff. I der V des EDI vom
 16. Dez. 1999 (AS 2000 616), vom 18. Dez. 2000 (AS 2000 3085), vom 17. Nov. 2003
-(AS 2003 4069), Ziff. II der V des EDI vom 22. Nov. 2007 (AS 2007 6039) und Ziff. I
-der V des EDI vom 24. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6555).
+(AS 2003 4069), Ziff. II der V des EDI vom 22. Nov. 2007 (AS 2007 6039), Ziff. I der
+V des EDI vom 24. Nov. 2009 (AS 2009 6555) und vom 17. März 2010, in Kraft seit
+1. April 2010 (AS 2010 1053).
 
 Abgabe von Hilfsmitteln
 
@@ -522,10 +523,8 @@ Hilfsmittel für Blinde und hochgradig Sehschwache
 sofern die Eignung der versicherten Person als Führhundehalterin erwiesen
 ist und sie sich dank dieser Hilfe ausserhalb des Hauses selbstständig fortbewegen kann. Die Versicherung übernimmt die Kosten gemäss Tarifvertrag
 mit den Führhundeschulen.
-Der Beitrag an die Futterkosten beträgt pro Monat 150 Franken, der Beitrag
-an die Tierarztkosten 40 Franken. Übersteigen die Tierarztkosten
-480 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der
-entsprechenden Belege zurückerstattet.
+Der Beitrag an die Futterkosten beträgt pro Monat 80 Franken, der Beitrag
+an die Tierarztkosten 30 Franken. Übersteigen die Tierarztkosten 360 Franken pro Jahr, so werden die Mehrkosten nur gegen Vorlage der entsprechenden Belege zurückerstattet.
 11.03 …
 11.04 Abspielgeräte für Tonträger:
 Für Blinde und hochgradig Sehbehinderte zum Abspielen von auf Tonträger
@@ -696,8 +695,8 @@ skelettaler Deformationen keine Serienkonfektion tragen kann.
 15.09 Ellbogen- und Knieschoner für Hämophile
 15.10 Spezielle Rehab-Kinder-Autositze für Kinder
 ohne Kopf- und Rumpfkontrolle:
-Die Kostenbeteiligung beträgt für Kinder bis zum vollendeten
-siebten Altersjahr 200 Franken.
+Die Kostenbeteiligung beträgt für Kinder bis zum vollendeten zwölften
+Altersjahr, die kleiner als 150 cm sind, 200 Franken.
 
 13
 
