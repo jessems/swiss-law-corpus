@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/26947/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/26949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -15,7 +15,10 @@ vom 31. März 2009
 
 über die Prämien der Sanima und die Höchstbeträge des
 Schätzungswerts der versicherten Tiergattungen für die
-jährliche Versicherungsperiode
+jährliche Versicherungsperiode 1)
+1) Gemäss der Verordnung vom 20.4.2010 (ASF 2010_052) werden die Prämien
+
+für die Versicherungsperiode 2010/11 auf dem gleichen Stand belassen.
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 26 Abs. 6, 27 und 31 Abs. 2 des Gesetzes vom 13.
@@ -46,13 +49,12 @@ a) Rindviehgattung
 b) Pferdegattung
 – alle Tiere
 2.–
-c) Schweinegattung
-– Mutterschweine (einschliesslich Saugferkel)
-2.–
 1
 
 Prämien der Sanima – V
 
+c) Schweinegattung
+– Mutterschweine (einschliesslich Saugferkel)
 – abgesetzte Ferkel (9–25 kg)
 – alle anderen Schweine
 d) Ziegen- und Schafgattung
@@ -66,6 +68,8 @@ e) Geflügel
 – Mastpoulets jeden Alters
 
 914.20.15
+
+2.–
 –.60
 –.80
 1.80
@@ -106,9 +110,6 @@ unter 3 Monaten, Schafe, Ziegen, Zuchtund Mastschweine)
 –.40
 – für jedes umgesetzte Ferkel oder Faselschwein
 –.20
-2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
-der Land- und Forstwirtschaft festgelegt und bei der Aushändigung des
-Viehhandelspatents einkassiert.
 
 2
 
@@ -116,8 +117,11 @@ Prämien der Sanima – V
 
 914.20.15
 
-3 Die Prämien für den üblichen Viehbestand der Viehhändler werden von
+2 Der Betrag dieser Prämien wird von der Direktion der Institutionen und
 
+der Land- und Forstwirtschaft festgelegt und bei der Aushändigung des
+Viehhandelspatents einkassiert.
+3 Die Prämien für den üblichen Viehbestand der Viehhändler werden von
 der Sanima gemäss Artikel 1 einkassiert.
 Art. 3
 
@@ -177,3 +181,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. April 2009 in Kraft.
 
 3
+
+Prämien der Sanima – V
+
+914.20.15
+
+4
