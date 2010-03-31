@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/19712/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/19713/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -50,13 +50,21 @@ laboratoire ;
 e) Néosporose (bovins, rarement ovins, caprins, équidés)
 En cas d’avortement, les frais de prélèvement et d’analyse en
 laboratoire ;
-f) …
+f) Charbon symptomatique
+Frais de prélèvement et d’analyse en laboratoire ;
 g) Artérite infectieuse des équidés
 Frais de prélèvement et d’analyse en laboratoire (seulement pour les
 étalons).
 2 En cas de paratuberculose, Sanima prend en charge les frais
 d’indemnisation pour les animaux péris et pour les excréteurs permanents
 (animaux cliniquement malades).
+3 Dans le cadre de la vaccination contre le charbon symptomatique, Sanima
+prend en charge les coûts du vaccin. Les frais vétérinaires sont à la charge
+du détenteur ou de la détentrice.
+4 Les animaux non vaccinés qui périssent à cause du charbon
+symptomatique sont indemnisés par Sanima uniquement si le sinistre s’est
+produit en dehors des zones à risque énumérées dans l’ordonnance fixant
+les conditions d’estivage.
 Art. 2
 
 Analyses effectuées dans le cadre de la lutte contre les
@@ -75,17 +83,6 @@ transport des animaux de l’espèce bovine péris ou abattus un montant
 forfaitaire de 100 francs. Dans des cas spéciaux, si les frais sont supérieurs
 à 300 francs, Sanima peut prendre en charge la part dépassant cette
 somme, mais au maximum 500 francs par cas.
-2 Est notamment considérée comme un cas spécial l’évacuation nécessaire
-d’un animal par hélicoptère.
-1
-
-Art. 4
-Organe de contrôle (art. 18 LAAR)
-Le Conseil d’Etat nomme un organe de contrôle externe.
-Art. 5
-Participation financière de l’Etat (art. 21 al. 2 LAAR)
-La participation financière de l’Etat aux frais de lutte contre les
-épizooties se calcule sur les indemnités dues aux détenteurs et détentrices,
 
 1
 
@@ -95,6 +92,16 @@ Assurance des animaux de rente – O
 
 914.20.11
 
+2 Est notamment considérée comme un cas spécial l’évacuation nécessaire
+
+d’un animal par hélicoptère.
+Art. 4
+Organe de contrôle (art. 18 LAAR)
+Le Conseil d’Etat nomme un organe de contrôle externe.
+Art. 5
+Participation financière de l’Etat (art. 21 al. 2 LAAR)
+La participation financière de l’Etat aux frais de lutte contre les
+épizooties se calcule sur les indemnités dues aux détenteurs et détentrices,
 aux vétérinaires, aux inspecteurs et inspectrices des ruchers et aux experts
 et expertes de taxation ainsi que sur les frais d’analyses, les achats de
 vaccins, de médicaments et de produits de désinfection et sur toutes les
@@ -103,38 +110,34 @@ autres charges liées à la lutte contre les épizooties.
 calcule sur les traitements et les charges sociales, les indemnités aux
 membres de commissions, les frais de bureau, de location et les autres
 charges administratives.
+1
+
 Art. 6
 
 Recensement (art. 24 LAAR)
 a) Détenteurs et détentrices soumis au recensement
-Sont soumis au recensement tous les détenteurs et détentrices qui
-détiennent au minimum :
-a) un animal des espèces bovine, chevaline, porcine, ovine ou caprine ;
-b) 50 volailles ;
-c) 100 kg de poissons en pisciculture ;
-d) une colonie d’abeilles.
+Tous les détenteurs et détentrices d'animaux des espèces bovine, chevaline,
+porcine, ovine ou caprine ainsi que de volaille domestique, de poissons en
+pisciculture et de colonies d’abeilles sont soumis au recensement.
 Art. 7
-b) Compétences
-Le recensement des animaux des espèces bovine, chevaline, porcine,
-ovine, caprine ainsi que de la volaille a lieu annuellement dans le cadre des
-relevés agricoles réalisés par la Direction des institutions, de l’agriculture
-et des forêts (ci-après : la Direction).
-2 Le recensement des colonies d’abeilles et des quantités de poissons
-élevés en pisciculture est assuré par Sanima.
-3 Si le détenteur ou la détentrice s’oppose au recensement, il y est procédé
-par le ou la préposé-e local-e ou par son adjoint ou adjointe.
-4 Le jour de référence et les modalités du recensement sont fixés par la
-Direction.
-5 Le Service de l’informatique et des télécommunications traite les
-résultats du recensement annuel et les transmet à Sanima.
-1
 
+b) Compétences
+
+1 Le recensement a lieu annuellement dans le cadre des relevés agricoles.
+
+La Direction des institutions, de l’agriculture et des forêts (ci-après : la
+Direction) fixe les modalités du recensement.
+2 Si le détenteur ou la détentrice s’oppose au recensement, il y est procédé
+par le ou la préposé-e local-e ou par son adjoint ou adjointe.
+3 Le Service de l’informatique et des télécommunications traite les
+résultats du recensement annuel et les transmet à Sanima.
 Art. 8
 c) Catégories d’animaux
 Les animaux recensés sont divisés selon les catégories suivantes :
 a) Pour l’espèce bovine :
 1. les animaux jusqu’à 4 mois ;
 2. les animaux de 4 mois à 2 ans ;
+
 3
 
 Assurance des animaux de rente – O

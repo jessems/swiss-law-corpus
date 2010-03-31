@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.11"
 title: "Ausführungsverordnung zum Gesetz über die Nutztierversicherung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/19712/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/19713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4557"
 format: "pdf"
 ---
@@ -51,13 +51,20 @@ Laboruntersuchungen;
 e) Neosporose (Rinder, selten Schafe, Ziegen, Pferde):
 Bei Aborten die Kosten für die Probeentnahmen und
 Laboruntersuchungen;
-f) …
+f) Rauschbrand
+Kosten für die Probeentnahmen und Laboruntersuchungen;
 g) Equine Arteritis (Pferde):
 Kosten für die Probeentnahmen und Laboruntersuchungen (nur bei
 Hengsten).
 2 In Fällen von Paratuberkulose übernimmt die Sanima die Entschädigung
 für umgestandene Tiere und für Dauerausscheider (klinisch erkrankte
 Tiere).
+3 Bei der Impfung gegen Rauschbrand übernimmt die Sanima die Kosten
+des Impfstoffs. Die Kosten für den Tierarzt gehen zu Lasten der
+Tierhalterin oder des Tierhalters.
+4 Nicht geimpfte Tiere, die infolge von Rauschbrand verenden, werden von
+der Sanima nur entschädigt, wenn der Schaden ausserhalb der Risikozonen
+nach der Verordnung über die Sömmerungsbedingungen entstanden ist.
 Art. 2
 Untersuchungen im Rahmen der Tierseuchenbekämpfung
 Die Laboruntersuchungen, die im Rahmen der Massnahmen zur
@@ -78,11 +85,6 @@ verenden oder geschlachtet werden, mit einem Pauschalbetrag von
 300 Franken, so kann die Sanima den darüber liegenden Teil übernehmen.
 Diese zusätzliche Beteiligung beträgt höchstens 500 Franken pro
 Schadensfall.
-2 Ein Sonderfall liegt insbesondere vor, wenn der Einsatz eines Helikopters
-zur Bergung des Tieres notwendig ist.
-Art. 4
-Kontrollorgan (Art. 18 NTVG)
-Der Staatsrat bezeichnet ein externes Kontrollorgan.
 
 2
 
@@ -90,9 +92,18 @@ Nutztierversicherung – V
 
 914.20.11
 
+2 Ein Sonderfall liegt insbesondere vor, wenn der Einsatz eines Helikopters
+
+zur Bergung des Tieres notwendig ist.
+Art. 4
+Kontrollorgan (Art. 18 NTVG)
+Der Staatsrat bezeichnet ein externes Kontrollorgan.
 Art. 5
+
 Finanzielle Beteiligung des Staates (Art. 21 Abs. 2 NTVG)
+
 1 Die finanzielle Beteiligung des Staates an den Kosten der Bekämpfung
+
 von Tierseuchen erstreckt sich auf die Entschädigungen an die
 Tierhalterinnen und Tierhalter, die Vergütungen an Tierärztinnen und
 Tierärzte,
@@ -118,56 +129,58 @@ Art. 6
 
 Zählung (Art. 24 NTVG)
 a) Tierhalterinnen und Tierhalter
-Der Zählung unterliegen alle Tierhalterinnen und Tierhalter, die
-mindestens:
-a) ein Tier der Rinder-, Pferde-, Schweine-, Schaf- oder Ziegengattung
-halten;
-b) 50 Stück Geflügel halten;
-c) 100 kg Fische in Fischzuchten halten;
-d) ein Bienenvolk halten.
+Der Zählung unterliegen alle Tierhalterinnen und Tierhalter, die Tiere der
+Rinder-, Pferde-, Schweine-, Schaf- oder Ziegengattung, Hausgeflügel,
+Fische in Fischzuchten oder Bienenvölker halten.
 Art. 7
 b) Zuständigkeit
-1 Die Tiere der Rinder-, Pferde-, Schweine-, Schaf- und Ziegengattung
-sowie das Geflügel werden jährlich im Rahmen der von der Direktion der
-Institutionen und der Land- und Forstwirtschaft (die Direktion)
-durchgeführten landwirtschaftlichen Erhebungen gezählt.
-2 Die Bienenvölker und die zu versichernden Fischmengen aus
-Fischzuchten werden von der Sanima gezählt.
-3 Widersetzen sich Tierhalterinnen oder Tierhalter der Zählung, so wird sie
+Die Zählung erfolgt jährlich im Rahmen der landwirtschaftlichen
+Erhebungen. Die Direktion der Institutionen und der Land- und
+Forstwirtschaft (die Direktion) legt die Einzelheiten der Zählung fest.
+2 Widersetzen sich Tierhalterinnen und Tierhalter der Zählung, so wird sie
 von den örtlichen Landwirtschaftsverantwortlichen oder ihren
 Stellvertreterinnen oder Stellvertretern durchgeführt.
-4 Der Stichtag der Zählung sowie die Einzelheiten der landwirtschaftlichen
-Erhebungen werden von der Direktion festgelegt.
-5 Die Resultate der jährlichen Zählung werden vom Amt für Informatik
+3 Die Resultate der jährlichen Zählung werden vom Amt für Informatik
 und Telekommunikation verarbeitet und an die Sanima weitergeleitet.
-
-3
-
-Nutztierversicherung – V
-
-914.20.11
+1
 
 Art. 8
 c) Tierkategorien
 Die gezählten Tiere werden in die folgenden Kategorien eingeteilt:
 a) Tiere der Rindergattung:
+3
+
+Nutztierversicherung – V
+
+b)
+c)
+
+d)
+e)
+
+f)
+g)
+
+914.20.11
+
 1. Tiere bis 4 Monate
 2. Tiere von 4 Monaten bis 2 Jahren
 3. Tiere von 2 Jahren und mehr
-b) alle Tiere der Pferdegattung
-c) Tiere der Schweinegattung:
+alle Tiere der Pferdegattung
+Tiere der Schweinegattung:
 1. Mutterschweine (einschliesslich Saugferkel)
 2. abgesetzte Ferkel (9 – 25 kg)
 3. die anderen Tiere der Schweinegattung
-d) alle Tiere der Ziegen- und Schafgattung
-e) Geflügel:
+alle Tiere der Ziegen- und Schafgattung
+Geflügel:
 1. Truten jeden Alters
 2. Junghennen, Junghähne und Küken (ohne Mastpoulets)
 3. Legehennen, Zuchthennen und -hähne (Lege- und Mastlinien)
 4. Mastpoulets jeden Alters
 5. Wachteln
-f) alle gezählten Fischmengen aus Fischzuchten
-g) alle Bienenvölker
+alle gezählten Fischmengen aus Fischzuchten
+alle Bienenvölker
+
 Art. 9
 Versicherungsperiode (Art. 25 NTVG)
 Die Versicherungsperiode beträgt ein Jahr und beginnt am Stichtag der
@@ -182,6 +195,8 @@ Prämie, die sich nach ihrem üblichen Viehbestand berechnet.
 durchschnittlichen jährlichen Viehhandel geschuldete Prämie wird durch
 die Direktion berechnet und erhoben und nach Abzug der in Rechnung
 gestellten Bearbeitungskosten der Sanima überwiesen.
+3 Die Sanima kann allen Tierhalterinnen und Tierhaltern eine
+Minimalprämie in Rechnung stellen.
 
 4
 
@@ -189,11 +204,9 @@ Nutztierversicherung – V
 
 914.20.11
 
-3
+4
 
-Die Sanima kann allen Tierhalterinnen und Tierhaltern eine
-Minimalprämie in Rechnung stellen.
-4 Die Sanima kann von den Tierhalterinnen und Tierhaltern, die die
+Die Sanima kann von den Tierhalterinnen und Tierhaltern, die die
 Prämien nicht innert der festgesetzten Frist bezahlen, Mahnkosten und
 Verzugszinsen von 5 % einfordern.
 2. Freiburgisches Agro-Lebensmittellabor, Veterinärmedizinische
