@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/70795/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/70797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -109,11 +109,11 @@ Bestimmungen für die Kommissionen sinngemäss.
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
 
 2.
+
+171.110
 
 Fraktionen
 
@@ -198,8 +198,7 @@ Der Rat ist darüber zu informieren.
 Nach Aufnahme der Kommissionstätigkeit können Kommissions7)
 mitglieder mit Zustimmung des Kantonsrates ausgewechselt werden.
 § 12
-7)
-Wird eine Kommission des Kantonsrates nicht geheim gewählt,
+Wird eine Kommission des Kantonsrates 7) nicht geheim gewählt,
 so bestimmt das Büro das erstgewählte Mitglied.
 2
 Bei geheimen Wahlen ist das Mitglied mit der höchsten Stimmenzahl das erstgewählte. Bei Stimmengleichheit entscheidet das vom
@@ -214,9 +213,10 @@ Stellvertretung in freier Wahl bestimmt.
 
 Schaffhauser Rechtsbuch 1997
 
+Geschäftsordnung des Kantonsrates Schaffhausen
+
 171.110
 
-Geschäftsordnung des Kantonsrates Schaffhausen
 2
 Ist das erstgewählte Mitglied an der ersten Sitzung verhindert,
 übernimmt das amtsälteste Kommissionsmitglied die Eröffnung der
@@ -317,11 +317,11 @@ des gedruckten Protokolls erfordert die Zustimmung des Büros.
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
 
 II.
+
+171.110
 
 Ratstätigkeit und Beziehungen zu Behörden
 
@@ -343,6 +343,7 @@ Bericht einzubringen.
 Ist die Ausarbeitung einer Vorlage durch Beschluss des Kantonsrates 7) einer Kommission übertragen worden, so legt sie nach Abschluss ihrer Arbeiten dem Rat einen Bericht und Antrag vor, der
 den Anforderungen an eine Vorlage des Regierungsrates entspricht. Sie überweist den Bericht und Antrag gleichzeitig dem Regierungsrat zur Stellungnahme.
 § 22
+1
 Die Staatskanzlei stellt die Verbindung zwischen dem Regie- Staatskanzlei
 rungsrat und dem Kantonsrat 7) sicher.
 2
@@ -352,9 +353,8 @@ Bedarf der Kommissionsvorsitzenden des Kantonsrates 7) .Er bzw.
 sie kann vom Präsidium des Kantonsrates 7) oder vom Regierungs7)
 rat zu den Verhandlungen des Kantonsrates beigezogen werden
 oder daran teilnehmen.
-1
-
 § 23
+1
 Die Kanzlei-, Weibel-, Archiv- und die weiteren administrativen Sekretariat,
 Aufgaben für den Kantonsrat 7) werden in gegenseitiger Absprache Archiv
 von der Staatskanzlei und der Verwaltung wahrgenommen.
@@ -363,7 +363,6 @@ Während der Sitzungen des Kantonsrates 7) ist der Weibeldienst
 gewährleistet.
 3
 Protokolle des Kantonsrates 7), seines Büros und seiner Kommissionen sowie alle weiteren Akten sind der Staatskanzlei zu übergeben, die für ihre zweckmässige Verwahrung verantwortlich ist.
-1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -431,11 +430,12 @@ und des ordentlichen Büros vor. Hernach folgen die andern ihm zustehenden Erneu
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
 
+171.110
+
 § 29
+1
 Beim Eintritt in den Kantonsrat 7) unterrichtet jedes Mitglied das Offenlegung der
 InteressenBüro über
 bindungen
@@ -451,7 +451,6 @@ Wesentliche Änderungen sind laufend zu melden.
 3
 Das Büro des Kantonsrates 7) wacht über die Einhaltung der Offenlegungspflichten. Es kann Ratsmitglieder auffordern, sich im
 Register der Interessenbindungen einzutragen.
-1
 
 IV. Sitzungen des Kantonsrates 4)
 § 30
@@ -541,12 +540,11 @@ Der Präsident bzw. die Präsidentin eröffnet die Sitzung mit der Bekanntgabe d
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
 
+171.110
+
 § 40
-1
 Aufgrund der Geschäftsliste setzt das Präsidium in Absprache mit Tagesordnung
 dem Regierungsrat für jede Sitzung die Tagesordnung fest. Diese
 kann durch den Kantonsrat 7) geändert werden.
@@ -556,6 +554,8 @@ müssen in die Tagesordnung der nächsten Sitzung aufgenommen
 werden.
 3
 Geschäfte, die nicht auf der Tagesordnung stehen, können aufgenommen werden, sofern eine Zweidrittelmehrheit der anwesenden Ratsmitglieder es beschliesst.
+1
+
 § 41
 1
 Jedes Ratsmitglied, das zu einem Geschäft sprechen oder einen Wortbegehren,
@@ -570,7 +570,6 @@ Das Wort kann jederzeit verlangt werden, um die Beachtung der
 Geschäftsordnung zu fordern oder Ordnungsanträge zu stellen.
 Ausserdem hat ein Ratsmitglied, das im Kantonsrat persönlich angegriffen worden ist, im Rahmen einer persönlichen Erklärung jederzeit das Recht auf eine kurze Erwiderung. 4)
 § 42
-1
 Zur gleichen Sache darf einem Ratsmitglied in der Regel das RedebeWort nicht mehr als zweimal erteilt werden. Einem Mitglied, das schränkung
 noch nicht gesprochen hat, muss das Wort vor andern Mitgliedern,
 die zur gleichen Sache schon gesprochen haben, erteilt werden.
@@ -582,6 +581,8 @@ ohne Diskussion sofort.
 3
 Durch Beschluss der Mehrheit der anwesenden Ratsmitglieder
 kann die Redezeit eingeschränkt werden.
+1
+
 § 43
 1
 Verletzt ein Ratsmitglied den Anstand oder äussert es sich belei- Ordnungsruf
@@ -633,9 +634,8 @@ Beschliesst der Rat Nichteintreten, so gilt das Geschäft als erledigt und wird 
 1
 Verfassungs- und Gesetzesbestimmungen unterliegen einer zweimaligen, die übrigen Geschäfte einer einmaligen Beratung, sofern
 nicht zweimalige Beratung beschlossen wird.
-7)
 2
-Der Kantonsrat kann beschliessen, dass in der ersten Lesung
+Der Kantonsrat 7) kann beschliessen, dass in der ersten Lesung
 die Verfassungs- und Gesetzesbestimmungen durch das Vizepräsidium vorgelesen werden.
 3
 ... 5)
@@ -649,9 +649,9 @@ nächsten Sitzung. Der Kantonsrat 7) kann jedoch mit einer Zweidrittelsmehrheit 
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
+
+171.110
 
 § 47
 7)
@@ -739,7 +739,8 @@ Abstimmungsverfahren
 
 § 53
 Wenn zu einem Antrag kein Gegenantrag gestellt wird, so gilt er
-ohne Abstimmung als Beschluss des Kantonsrates 7) .
+7)
+ohne Abstimmung als Beschluss des Kantonsrates .
 § 54
 Hauptanträge sind:
 a) Der Antrag der vorberatenden Kommission;
@@ -762,9 +763,10 @@ Ausnahmefällen können unbereinigte Hauptanträge in Grundsatzabstimmungen eina
 
 Schaffhauser Rechtsbuch 1997
 
+Geschäftsordnung des Kantonsrates Schaffhausen
+
 171.110
 
-Geschäftsordnung des Kantonsrates Schaffhausen
 3
 Sind auf einer Stufe mehrere Anträge eingereicht worden, werden
 sie einander in Eventualabstimmungen gegenübergestellt. Dabei
@@ -879,9 +881,9 @@ rechtzeitig ausgeschrieben werden. Die Bewerbungen erfolgen
 
 Schaffhauser Rechtsbuch 1997
 
-171.110
-
 Geschäftsordnung des Kantonsrates Schaffhausen
+
+171.110
 
 § 65
 Für die Durchführung der geheimen Wahlen gelten die entspre- Wahlverfahren
@@ -927,7 +929,8 @@ beschliesst.
 2
 Nach der Begründung durch den Motionär bzw. die Motionärin berät und entscheidet der Kantonsrat nach der Stellungnahme des
 Regierungsrates über die Erheblichkeit der Motion. Dem Regierungsrat steht es frei, die Stellungnahme schriftlich oder mündlich
-abzugeben. 4)
+4)
+abzugeben.
 Schaffhauser Rechtsbuch 1997
 
 1/2009
@@ -942,10 +945,6 @@ Im Einverständnis mit dem Motionär bzw. der Motionärin kann eine Motion geän
 
 Erledigung einer
 Motion
-
-Volksmotion
-
-18
 
 § 70
 Die erheblich erklärte Motion wird an den Regierungsrat oder an
@@ -974,7 +973,13 @@ Standesinitiative auf Bundesebene und zur Ergreifung eines Kantonsreferendums er
 durch den Regierungsrat. 6)
 1
 
-§ 70a 6)
+6)
+
+Volksmotion
+
+18
+
+§ 70a
 1
 Die von 100 Stimmberechtigten eigenhändig unterzeichnete Volksmotion ist unter Angabe von Name, Vorname, Wohnadresse und
 Geburtsdatum beim Ratssekretariat einzureichen. Sie ist schriftlich
@@ -990,58 +995,56 @@ noch umgewandelt werden.
 
 Schaffhauser Rechtsbuch 1997
 
+Geschäftsordnung des Kantonsrates Schaffhausen
+
 171.110
 
-Geschäftsordnung des Kantonsrates Schaffhausen
 4
 Im Übrigen gelten für die Anforderungen an eine Volksmotion sowie für deren Beratung und Erledigung die Bestimmungen über die
 Motionen.
 
-2.
-
-Postulat
-
-§ 71
-7)
+1a. WoV-Motion bei Dienststellen mit Globalbudget 18)
+§ 70b 18)
 1
-Mit einem erheblich erklärten Postulat kann der Kantonsrat dem Postulat
-Regierungsrat einen Auftrag erteilen.
+Jedem Ratsmitglied, dem Büro und den Kommissionen des Kan- WoV-Motion
+tonsrats steht das Recht zu, durch eine Motion bei einer Dienststelle mit Globalbudget die Änderung des Leistungsauftrages und/oder
+des Globalbudgets zu verlangen (WoV-Motion). Die WoV-Motion ist
+schriftlich einzureichen und hat einen Antrag samt Begründung zu
+enthalten, auf welche Weise der entsprechende Leistungsauftrag
+und gegebenenfalls die entsprechenden Rechtsgrundlagen oder
+das Globalbudget zu ändern sind.
 2
-Das Postulat verpflichtet den Regierungsrat, die Angelegenheit zu
-überprüfen und soweit möglich im Sinne des Auftrags tätig zu werden. Seine Entscheidungsbefugnis wird durch den Auftrag nicht
-beschränkt.
-§ 72
-Postulate sind entsprechend den Vorschriften über die Motionen Einreichung und
-Erledigung
-einzureichen und zu beraten.
-eines Postulats
-2
-Für die Erledigung eines Postulats gelten die Bestimmungen über
-die Motionen. Der Kantonsrat 7) kann im Einzelfall die Erledigungsfristen verkürzen.
+Unter Vorbehalt der nachfolgenden Bestimmungen gelten die Bestimmungen über die Motionen sinngemäss.
+18)
+
+§ 70c
 1
-
-3.
-
-Auftrag in Verwaltungsbereichen mit Globalbudget
-
-§ 73
-1
-Auf Antrag eines Ratsmitgliedes oder einer Kommission kann der Erteilung des
-Kantonsrat 7) dem Regierungsrat in einem mit Globalbudget verse- Auftrags
-henen Verwaltungsbereich einen Auftrag erteilen. Dieser kann traktandiert oder bei der Behandlung eines Geschäfts gestellt werden.
+Die eingegangene WoV-Motion ist auf die Tagesordnung der Beratung der
+nächsten Sitzung zu setzen, sofern der Motionär bzw. die Motionä- WoV-Motion
+rin die Beratung nicht im Zusammenhang mit dem Voranschlag
+oder dem Geschäftsbericht verlangt.
 2
-Der Auftrag verpflichtet den Regierungsrat, die Angelegenheit zu
-überprüfen und soweit möglich im Sinne des Auftrages tätig zu
-werden. Seine Entscheidungsbefugnis wird durch den Auftrag nicht
-beschränkt.
-§ 74
-Der Regierungsrat legt mit dem Globalbudget des folgenden Jah- Erledigung des
-Auftrags
-res dar, wie er die ihm erteilten Aufträge erfüllt hat.
+Nach der Begründung durch das erstunterzeichnende Ratsmitglied und nach der Stellungnahme des Regierungsrates entscheidet der Kantonsrat über die Erheblichkeit der WoV-Motion. Dem
+Regierungsrat steht es frei, seine Stellungnahme schriftlich oder
+mündlich abzugeben.
+3
+Die eingereichte WoV-Motion kann im Einverständnis mit dem
+erstunterzeichnenden Ratsmitglied geändert oder zurückgezogen
+werden.
+§ 70d 18)
+1
+Eine erheblich erklärte WoV-Motion verpflichtet den Regierungs- Wirkung und
+der
+rat, spätestens zusammen mit dem nächsten Voranschlag Bericht Erledigung
+WoV-Motion
+und Antrag zu unterbreiten.
+2
+Mit Vorliegen des regierungsrätlichen Berichtes und Antrages gilt
+die WoV-Motion als erledigt, es sei denn, der Kantonsrat beschliesst ausdrücklich deren ganze oder teilweise Aufrechterhaltung.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
+1/2011
 
 19
 
@@ -1049,11 +1052,47 @@ Schaffhauser Rechtsbuch 1997
 
 Geschäftsordnung des Kantonsrates Schaffhausen
 
+2.
+
+Postulat
+
+Einreichung und
+Erledigung
+eines Postulats
+
+Postulat
+
+§ 71
+1
+Mit einem erheblich erklärten Postulat kann der Kantonsrat 7) dem
+Regierungsrat einen Auftrag erteilen.
+2
+Das Postulat verpflichtet den Regierungsrat, die Angelegenheit zu
+überprüfen und soweit möglich im Sinne des Auftrags tätig zu werden. Seine Entscheidungsbefugnis wird durch den Auftrag nicht
+beschränkt.
+§ 72
+Postulate sind entsprechend den Vorschriften über die Motionen
+einzureichen und zu beraten.
+2
+Für die Erledigung eines Postulats gelten die Bestimmungen über
+die Motionen. Der Kantonsrat 7) kann im Einzelfall die Erledigungsfristen verkürzen.
+1
+
+3.
+
+… 19)
+
+§§ 73 - 74 19)
+
 4.
 
 Interpellation
 
 Beratung der
+Interpellation
+
+20
+
 Interpellation
 
 § 75
@@ -1075,6 +1114,12 @@ Zweidrittelmehrheit der anwesenden Ratsmitglieder die sofortige
 Beratung beschliesst.
 2
 Nach der Begründung durch den Interpellanten bzw. die Interpellantin erfolgt die mündliche oder schriftliche Beantwortung durch
+Schaffhauser Rechtsbuch 1997
+
+Geschäftsordnung des Kantonsrates Schaffhausen
+
+171.110
+
 den Regierungsrat. Auf sein Verlangen ist ihm eine angemessene
 Frist für die Beantwortung einzuräumen.
 3
@@ -1087,30 +1132,17 @@ statt.
 
 Kleine Anfrage
 
-Erledigung der
-Kleinen Anfrage
-
-20
-
-Interpellation
-
-Kleine Anfrage
-
 § 77
 1
-Jedes Ratsmitglied hat das Recht, durch eine Kleine Anfrage über
+Jedes Ratsmitglied hat das Recht, durch eine Kleine Anfrage über Kleine Anfrage
 Angelegenheiten der kantonalen Verwaltung oder von öffentlichem
 Interesse Auskunft vom Regierungsrat zu verlangen.
 2
 Eine Kleine Anfrage ist dem Regierungsrat schriftlich einzureichen. Die Staatskanzlei stellt über das Sekretariat des Kantonsrates 7) den Ratsmitgliedern den Wortlaut der Kleinen Anfrage zu.
 § 78
-Der Regierungsrat erteilt die Antwort schriftlich an die Ratsmitglieder. Eine Diskussion findet nicht statt.
-
-Schaffhauser Rechtsbuch 1997
-
-171.110
-
-Geschäftsordnung des Kantonsrates Schaffhausen
+Der Regierungsrat erteilt die Antwort schriftlich an die Ratsmitglie- Erledigung der
+Kleinen Anfrage
+der. Eine Diskussion findet nicht statt.
 
 6.
 
@@ -1121,8 +1153,7 @@ Petition und Beschwerde 4)
 Eine an den Kantonsrat gerichtete Petition oder Beschwerde ist Petition und
 an das Büro des Kantonsrates zu überweisen, sofern sie nicht in Beschwerde
 die Zuständigkeit einer der übrigen ständigen Kommissionen fällt
-15)
-oder der Kantonsrat nicht eine Spezialkommission dafür wählt.
+oder der Kantonsrat nicht eine Spezialkommission dafür wählt. 15)
 2
 Begehren, für welche die Zuständigkeit des Kantonsrates fehlt, offensichtlich abwegige oder undurchführbare Vorbringen sowie
 blosse Auskunftsbegehren beantwortet die zuständige Kommission
@@ -1133,12 +1164,27 @@ Der Entscheid wird den Petenten bzw. Beschwerdeführern, den Mitteilung über
 VerfahrensBehörden sowie andern davon Betroffenen schriftlich mitgeteilt.
 erledigung
 
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+21
+
+171.110
+
+Geschäftsordnung des Kantonsrates Schaffhausen
+
 VII. Sitzungsgeld und Entschädigungen
+
+Sitzungsgeld
+
+Entschädigungen
+
 § 81
 1
-Die Mitglieder des Kantonsrates 7), des Büros und der Kommissi- Sitzungsgeld
-onen beziehen für jede Sitzung, an der sie teilgenommen haben,
-ein Sitzungsgeld. Die Höhe des Sitzungsgeldes wird zu Beginn jeder Amtsperiode auf Antrag des Büros durch den Kantonsrat 7) festgesetzt.
+Die Mitglieder des Kantonsrates 7), des Büros und der Kommissionen beziehen für jede Sitzung, an der sie teilgenommen haben,
+ein Sitzungsgeld. Die Höhe des Sitzungsgeldes wird zu Beginn je7)
+der Amtsperiode auf Antrag des Büros durch den Kantonsrat festgesetzt.
 2
 Ratsmitglieder, die weniger als die halbe Sitzungsdauer anwesend sind, erhalten das halbe Sitzungsgeld.
 3
@@ -1147,25 +1193,13 @@ Kommissionen des Kantonsrates 7) beziehen für jede Sitzung, die
 sie leiten, das doppelte Sitzungsgeld.
 § 82
 1
-Die Ratsmitglieder erhalten eine Reiseentschädigung nach den Entschädigungen
+Die Ratsmitglieder erhalten eine Reiseentschädigung nach den
 gleichen Grundsätzen, wie sie für das kantonale Personal gelten.
 2
 Das Präsidium bezieht am Ende des Präsidialjahres für Repräsentationsverpflichtungen eine pauschale Entschädigung, deren
 Höhe vom Büro des Kantonsrates 7) festgelegt wird.
 3
-Die Besoldung des Sekretärs bzw. der Sekretärin des Kantonsra7)
-7)
-tes wird vom Büro des Kantonsrates in Absprache mit dem Regierungsrat bestimmt.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2009
-
-21
-
-171.110
-
-Geschäftsordnung des Kantonsrates Schaffhausen
+Die Besoldung des Sekretärs bzw. der Sekretärin des Kantonsrates 7) wird vom Büro des Kantonsrates 7) in Absprache mit dem Regierungsrat bestimmt.
 4
 Die Entschädigung für die Protokollführung in den Kommissionen
 beträgt ein Sitzungsgeld, sofern die Protokollführenden von der
@@ -1174,58 +1208,57 @@ ein Mitglied der Kommission oder durch eine aussenstehende Person besorgt wird, 
 5
 Den Mitgliedern der Geschäftsprüfungskommission wird zusätzlich zum Sitzungsgeld eine pauschale Vergütung ausgerichtet. Die
 Höhe wird zu Beginn jeder Amtsperiode auf Antrag des Büros
-9)
-durch den Kantonsrat festgesetzt.
+durch den Kantonsrat festgesetzt. 9)
 6
 Mitgliedern von ständigen Kommissionen werden Weiterbildungskosten nach Massgabe der für das kantonale Personal geltenden
-Regelung vergütet. Über die Höhe der Kostenbeteiligung entscheidet die zuständige Kommission. 10)
+Regelung vergütet. Über die Höhe der Kostenbeteiligung entschei10)
+det die zuständige Kommission.
+16)
 
 Fraktionsentschädigung
 
-Abrechnung
-und Auszahlung
-
-§ 82a 16)
-Die Fraktionen erhalten eine jährliche Fraktionsentschädigung im
-Umfang von sechs Sitzungsgeldern je Fraktionsmitglied.
-§ 83
-Die Sitzungsgelder und Entschädigungen werden durch das Sekretariat in Zusammenarbeit mit dem Personalamt semesterweise abgerechnet und überwiesen.
-
-VIII. Schlussbestimmungen
-
-Übermittlungen
-zum Vollzug
-
 22
 
+§ 82a
+Die Fraktionen erhalten eine jährliche Fraktionsentschädigung im
+Umfang von sechs Sitzungsgeldern je Fraktionsmitglied.
+
+Schaffhauser Rechtsbuch 1997
+
+Geschäftsordnung des Kantonsrates Schaffhausen
+
+171.110
+
+§ 83
+Die Sitzungsgelder und Entschädigungen werden durch das Sekre- Abrechnung
+tariat in Zusammenarbeit mit dem Personalamt semesterweise ab- und Auszahlung
+gerechnet und überwiesen.
+
+VIII. Schlussbestimmungen
 § 84
 1
-Alle vom Kantonsrat 7) erlassenen Gesetze, Dekrete und Beschlüsse sind dem Regierungsrat zur Veröffentlichung und zum
-Vollzug zu übermitteln. Sie sind in die kantonale Gesetzessamm4)
-lung aufzunehmen.
+Alle vom Kantonsrat 7) erlassenen Gesetze, Dekrete und Be- Übermittlungen
+schlüsse sind dem Regierungsrat zur Veröffentlichung und zum zum Vollzug
+Vollzug zu übermitteln. Sie sind in die kantonale Gesetzessammlung aufzunehmen. 4)
 2
-Werden in einem verabschiedeten Erlass nachträglich sinnstörende Versehen festgestellt, so nimmt das Büro des Kantonsrates 7)
+Werden in einem verabschiedeten Erlass nachträglich sinnstö7)
+rende Versehen festgestellt, so nimmt das Büro des Kantonsrates
 die gebotene Berichtigung vor. Diese ist im Amtsblatt zu veröffentlichen und in der kantonalen Gesetzessammlung kenntlich zu machen.
 3
 Die Staatskanzlei kann jederzeit Grammatik-, Rechtschreib- oder
 Darstellungsfehler, die inhaltlich bedeutungslos sind, korrigieren.
 Solche Korrekturen werden nicht kenntlich gemacht. 4)
-
-Schaffhauser Rechtsbuch 1997
-
-171.110
-
-Geschäftsordnung des Kantonsrates Schaffhausen
+§ 85
+Diese Geschäftsordnung tritt am 1. Januar 2000 in Kraft.
+Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale
+Gesetzessammlung aufzunehmen.
+3
+Sie ersetzt die Geschäftsordnung des Grossen Rates des Kantons Schaffhausen vom 5. Juni 1972.
 
 Schlussbestimmung
 
-§ 85
 1
-Diese Geschäftsordnung tritt am 1. Januar 2000 in Kraft.
 2
-Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-3
-Sie ersetzt die Geschäftsordnung des Grossen Rates des Kantons Schaffhausen vom 5. Juni 1972.
 
 Fussnoten:
 1) Berichtigung durch das Büro des Kantonsrates infolge eines sinnstörenden Versehens (§ 84 Abs. 2 der Geschäftsordnung des Kantonsrates)
@@ -1237,6 +1270,16 @@ September 2004 (Amtsblatt 2004, S. 695).
 5) Aufgehoben durch KRB vom 17. Mai 2004, in Kraft getreten am 1.
 September 2004 (Amtsblatt 2004, S. 695).
 6) Eingefügt durch KRB vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 695).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+23
+
+171.110
+
+Geschäftsordnung des Kantonsrates Schaffhausen
 7) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 9) Fassung gemäss KRB vom 24. Januar 2005, in Kraft getreten am 1.
 Januar 2005 (Amtsblatt 2005, S. 153).
@@ -1252,17 +1295,11 @@ September 2008 (Amtsblatt 2008, S. 747).
 1. Januar 2009 (Amtsblatt 2008, S. 1663).
 17) Aufgehoben durch KRB vom 10. November 2008, in Kraft getreten
 am 1. Januar 2009 (Amtsblatt 2008, S. 1663).
-
-Schaffhauser Rechtsbuch 1997
-
-1/2009
-
-23
-
-171.110
+18) Eingefügt durch KRB vom 17. August 2009, in Kraft getreten am 1.
+April 2010 (Amtsblatt 2010, S. 462, S. 463).
+19) Aufgehoben durch KRB vom 17. August 2009, in Kraft getreten am
+1. April 2010 (Amtsblatt 2010, S. 462, S. 463).
 
 24
-
-Geschäftsordnung des Kantonsrates Schaffhausen
 
 Schaffhauser Rechtsbuch 1997
