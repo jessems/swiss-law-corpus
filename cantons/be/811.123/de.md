@@ -1,247 +1,241 @@
 ---
 jurisdiction: "BE"
 number: "811.123"
-title: "Verordnung über die Anstellungsverhältnisse des ärztlichen Spitalpersonals"
+title: "Verordnung über die Anstellung der Assistenzärztinnen und Assistenzärzte sowie der Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/105767/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/105783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20174"
 format: "pdf"
 ---
 
+1
+
 811.123
-22. März 2000
 
 Verordnung
-über die Anstellungsverhältnisse des ärztlichen Spitalpersonals
+über die Anstellung der Assistenzärztinnen und Assistenzärzte sowie der
+Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen
+(AAOPV)
+vom 27.01.2010 (Stand 01.04.2010)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 Absatz 3 und 24 Absatz 2 des Gesetzes vom 5. November 1992 über das öffentliche
-Dienstrecht [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz, PG),
+gestützt auf Artikel 17 des Personalgesetzes vom 16. September 2004 (Personalgesetz, PG)1),
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-I. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
-Die vorliegende Verordnung findet Anwendung auf Assistenzärztinnen und Assistenzärzte sowie
-Oberärztinnen und Oberärzte, die an den kantonalen psychiatrischen Kliniken (im Folgenden "Spitäler")
-eine Funktion in einem Dienst mit 24-Stundenbetrieb ausüben.
+1
+Die vorliegende Verordnung regelt das Arbeitsverhältnis der Ärztinnen und
+Ärzte, die im Rahmen ihrer Weiterbildung an einer kantonalen Psychiatrieinstitution befristet angestellt sind und eine Funktion ausüben als
+a
+b
+
+Assistenzärztin oder Assistenzarzt,
+Oberärztin oder Oberarzt.
+
 Art. 2
-Begriffe
-Im Sinne dieser Verordnung sind
-Assistenzärztinnen Ärztinnen und Ärzte, die im Rahmen ihrer Weiterbildung zur Fachärztin oder zum
-und
-Facharzt in einem Spital tätig sind und eine Stelle als Assistenzarzt (-ärztin) I, als
-Assistenzärzte
-Stationsarzt (-ärztin) oder stellvertretende(r) Oberarzt (-ärztin) gemäss Anhang
-zur Gehaltsverordnung vom 26. Juni 1996 [Aufgehoben durch Personalgesetz vom
-16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5. 2005; BSG 153.011.1]
-
-(GehV) innehaben,
-Oberärztinnen und Ärztinnen und Ärzte, die in einem Spital mit der Leitung einer Station betraut und
-Oberärzte
-denen Assistenzärztinnen und Assistenzärzte direkt unterstellt sind
-(Oberärztinnen und Oberärzte I und II gemäss Anhang zur Gehaltsverordnung).
-Art. 3
 Massgebendes Recht
-1 Soweit diese Verordnung keine abweichenden Bestimmungen enthält, richten sich die
+1
+Soweit diese Verordnung keine abweichenden Bestimmungen enthält, richten
+sich die Anstellungsbedingungen nach der Personalgesetzgebung des
+Kantons.
+2
 
-Anstellungsbedingungen in den kantonalen Spitälern nach der Gesetzgebung über das öffentliche
-Dienstrecht.
-2 Für die privatärztliche Tätigkeit gelten die Bestimmungen der Spitalgesetzgebung.
+Die Bestimmungen des Bundesgesetzes vom 13. März 1964 über die Arbeit
+in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG 2)) und seiner Ausführungserlasse sind bei allen Arbeitsverhältnissen für die dieser Verordnung unterstellten Personen einzuhalten.
+3
 
-II. Anstellungsbedingungen
-Art. 4
-Anstellungsdauer
-1 Die Anstellungsdauer beträgt, bezogen auf einen Beschäftigungsgrad von 100%, in der Regel
+Für die privatärztliche Tätigkeit gelten die Bestimmungen der Spitalversorgungsgesetzgebung.
 
-höchstens:
+1)
+
+BSG 153.01
+SR 822.11
+* Änderungstabellen am Schluss des Erlasses
+10-22
+2)
+
+811.123
+
+2
+
+2 Anstellungsbedingungen
+Art. 3
+Anstellungsvoraussetzungen
+1
+Voraussetzung für eine Anstellung ist in der Regel
 a
-
-als Assistenzärztin oder Assistenzarzt acht Jahre (wovon höchstens vier Jahre an der selben
-Einheit oder dem selben Spital);
-
 b
-
-als Oberärztin oder Oberarzt II sechs Jahre.
-
-2 Freiwillige oder unfreiwillige Arbeitsunterbrüche, unbezahlte Urlaube sowie Anstellungen an Bezirks- und
-
-Regionalspitälern, an Privatspitälern und ausserkantonalen Spitälern werden für die Zahl der
-Anstellungsjahre gemäss Absatz 1 nicht berechnet.
-3 Der Regierungsrat kann, sofern es die Knappheit an Weiterbildungsstellen für Assistenzärztinnen und
-
-Assistenzärzte erfordert, für eine bestimmte Zeit eine zusätzliche generelle Verkürzung der in Absatz 1
-aufgeführten Anstellungsdauer beschliessen.
-4 Im Einzelfall kann eine befristete Verlängerung der Anstellungsdauer bewilligt werden, wenn es der
-
-Spitalbetrieb dringend erfordert oder wenn die Mitarbeiterin oder der Mitarbeiter die für den Erwerb des
-Facharzttitels vorgeschriebene Weiterbildungszeit noch vollenden muss. Entsprechende Gesuche sind
-mindestens sechs Monate vor Ablauf der jeweiligen Anstellungsdauer an die Gesundheits- und
-Fürsorgedirektion zu richten.
-Art. 5
-Erforderliches Diplom
-1 Für die Anstellung wird in der Regel ein schweizerisches Diplom vorausgesetzt.
-2 Die Anstellungsbehörde kann vom Erfordernis des schweizerischen Diploms absehen, falls trotz
-
-Ausschreibung keine entsprechend qualifizierte Person gefunden werden konnte oder die Anstellung
-ausländischer Ärztinnen und Ärzte die Weiterbildung schweizerischer Ärztinnen und Ärzte im Ausland
-ermöglicht.
-Art. 6
-Kündigungsfristen
-Das Anstellungsverhältnis kann beidseitig unter Wahrung folgender Fristen auf das Ende eines Monats
-gekündigt werden:
-a
-
-bei einer Dienstdauer bis zu
-einem Jahr
-
-1 Monat
-
-b
-
-bei einer Dienstdauer von einem 2 Monate
-bis drei Jahren
-
 c
 
-bei einer Dienstdauer von über
-drei Jahren
+ein eidgenössisches Diplom als Ärztin oder Arzt,
+ein ausländisches Diplom als Ärztin oder Arzt, das gemäss Artikel 15 des
+Bundesgesetzes vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG1)) anerkannt ist, oder
+ein ausländisches Diplom als Ärztin oder Arzt, für das eine Gleichwertigkeitsbescheinigung der eidgenössischen Medizinalberufekommission vorliegt.
 
-3 Monate.
+Art. 4
+Anstellungsdauer
+1
+Die Anstellungsdauer, bezogen auf einen Beschäftigungsgrad von 100 Prozent, ist in der Regel auf höchstens sechs Jahre beschränkt. Davon können
+höchstens vier Jahre in der gleichen Institution absolviert werden.
+2
 
-Art. 7
+Im Einzelfall kann das zuständige Organ der Institution die Anstellung verlän gern, wenn es der Betrieb dringend erfordert oder wenn die Mitarbeiterin oder
+der Mitarbeiter die für den Erwerb eines Facharzttitels vorgeschriebene Weiterbildungszeit noch vollenden muss.
+Art. 5
+Beendigung des Arbeitsverhältnisses
+1
+Das Arbeitsverhältnis kann beidseitig unter Wahrung folgender Fristen auf das
+Ende eines Monats gekündigt werden:
+a
+b
+c
+
+bei einer Anstellungsdauer bis zu einem Jahr: ein Monat,
+bei einer Anstellungsdauer von einem bis zu drei Jahren: zwei Monate,
+bei einer Anstellungsdauer von über drei Jahren: drei Monate.
+2
+Die Anstellungsbehörde hat für die Kündigung triftige Gründe gemäss Artikel
+25 Absatz 2 PG anzugeben.
+3
+
+Vorbehalten bleibt die fristlose Auflösung des Arbeitsverhältnisses aus wichtigen Gründen gemäss Artikel 26 PG.
+Art. 6
 Arbeitszeit
-1 Als Arbeitszeit gilt die Zeit, die gemäss Dienstplan oder auf Anordnung der Vorgesetzten am Arbeitsort
+1
+Die Normalarbeitszeit beträgt bei einem Beschäftigungsgrad von 100 Prozent
+50 Stunden. Darin eingeschlossen ist die für die Weiterbildung aufgewendete
+Zeit.
+1)
 
-verbracht werden muss.
-2 Die Zeit, während der sich die Mitarbeiterin oder der Mitarbeiter gemäss Dienstplan ausserhalb des
+SR 811.11
 
-Betriebsgeländes auf Abruf zum Einsatz bereit halten muss (Pikettdienst), gilt nicht als Arbeitszeit.
-Einsätze während dieses Dienstes gelten jedoch als Arbeitszeit.
+3
+
+811.123
+
+2
+
+Die Ärztinnen und Ärzte verfolgen ihre fachliche Weiterqualifizierung. Sie sind
+unter Vorbehalt der betrieblichen Bedürfnisse berechtigt, die für die fachliche
+Qualifikation notwendige Aus- und Weiterbildung im Rahmen ihrer Arbeitszeit
+zu absolvieren.
+3
+
+Die Leistung von Überzeit richtet sich nach den Bestimmungen des Arbeitsgesetzes und seiner Ausführungserlasse.
+Art. 7
+Abgeltung von Zeitguthaben
+1
+Ist ein Ausgleich eines positiven Jahresarbeitszeitsaldos durch Freizeit aus
+betrieblichen Gründen nicht möglich, kann das zuständige Organ der Institution
+die über die Normalarbeitszeit hinaus geleistete Arbeitszeit abgelten.
+2
+
+Die Abgeltung berechnet sich auf der Grundlage des Bruttogehalts ohne den
+Anteil am 13. Monatsgehalt und ohne Sozialzulagen zuzüglich des Lohnzuschlags gemäss Artikel 13 ArG.
 Art. 8
-Höchstarbeitszeit
-1 Die wöchentliche Arbeitszeit darf die für das Kantonspersonal geltende Normalarbeitszeit nicht
-
-unterschreiten.
-2 Die Höchstarbeitszeit darf
-
-–
-
-ab 1. Juni 2000 55 Stunden und
-
-–
-
-ab 1. Januar 2004 50 Stunden
-
-pro Woche nicht überschreiten.
-3 Für dringende Arbeiten, in Notfällen, sowie bei vorübergehendem zeitlich befristeten Mangel an
-
-Arbeitskräften, kann die Leistung von Überzeit angeordnet werden, soweit dies im Einzelfall zumutbar ist.
-Art. 9
 Dienstplangestaltung
-1 Die Gliederung der Arbeitszeit richtet sich nach den Bedürfnissen des Spitalbetriebes.
-2 Die Dauer der ununterbrochenen Präsenz im Spital darf mit Ausnahme dringender Notfälle in der Regel
+1
+Die Gliederung der Arbeitszeit richtet sich unter Vorbehalt von Artikel 2 Absatz
+2 nach den Bedürfnissen des Betriebs der Institution.
+2
 
-24 Stunden nicht übersteigen.
-3 Jede Ärztin und jeder Arzt hat Anspruch auf zwei arbeitsfreie Tage pro Woche. Diese sollen wenn
-
-möglich zusammenhängend gewährt werden. Die Dienstpläne sind so zu gestalten, dass pro Monat
-
-mindestens zwei Wochenende (Samstag und Sonntag) arbeitsfrei sind. Im Einvernehmen mit den
-betroffenen Mitarbeiterinnen und Mitarbeiter kann eine davon abweichende Lösung vereinbart werden,
-wenn sie den gleichen Erholungswert aufweist.
-4 Den Ärztinnen und Ärzten ist nach Möglichkeit Zeit für eigene wissenschaftliche Arbeiten, insbesondere
-
-im Hinblick auf eine eventuelle Promotion oder Habilitation, einzuräumen.
+Jede Ärztin und jeder Arzt hat Anspruch auf zwei arbeitsfreie Tage pro Woche.
+Diese sollen wenn möglich zusammenhängend gewährt werden. Die Dienstpläne sind so zu gestalten, dass pro Monat mindestens zwei Wochenenden
+(Samstag und Sonntag) arbeitsfrei sind. Im Einvernehmen mit den betroffenen
+Mitarbeiterinnen und Mitarbeitern kann eine davon abweichende Lösung vereinbart werden, wenn sie den gleichen Erholungswert aufweist.
+Art. 9
+Ferienanspruch
+1
+Der Ferienanspruch erhöht sich gegenüber dem Anspruch gemäss Artikel 144
+Personalverordnung vom 18. Mai 2005 (PV1)) um fünf Tage.
 Art. 10
-Überzeit
-1 Sofern die wöchentliche Arbeitszeit im Quartalsdurchschnitt mehr als 50 Stunden beträgt, wird die über
-
-die maximale wöchentliche Arbeitszeit von 55 Stunden hinaus geleistete Überzeit 1:1 durch Freizeit
-kompensiert, wobei 11 Stunden Überzeit einem zusätzlichen Ruhetag entsprechen.
-2 Eine finanzielle Abgeltung der Überzeit wird in der Regel nicht gewährt. Ist aus betrieblichen Gründen
-
-ein Ausgleich durch Freizeit nicht möglich, kann Assistenzärztinnen und Assistenzärzten die geleistete
-Überzeit ausnahmsweise durch eine Barvergütung entschädigt werden. Im Verlauf eines Dienstjahres
-dürfen einer Mitarbeiterin oder einem Mitarbeiter höchstens 150 Überstunden vergütet werden.
-3 Die Barvergütung für Überzeit entspricht dem bei einer wöchentlichen Höchstarbeitszeit von 55 Stunden
-
-auf eine Stunde umgerechneten Bruttogehalt ohne 13. Monatsgehalt und allfällige Sozialzulagen.
-Art. 11
-Kompensationswoche
-Beträgt die wöchentliche Arbeitszeit im Jahresdurchschnitt mehr als 50 Stunden, besteht Anspruch auf
-eine Kompensationswoche pro Jahr.
-Art. 12
-Ferien, Urlaub, dienstfreie Tage
-1 Für den Anspruch auf Ferien, Urlaub und dienstfreie Tage gilt, mit Ausnahme der Kompensationswoche
-
-nach Artikel 11, die Regelung wie für das Personal der Kantonsverwaltung.
-2 Der Bezug der Ferien richtet sich, unter Vorbehalt begründeter Ausnahmen, nach den Notwendigkeiten
-
-des Spitalbetriebes.
-Art. 13
-Gesundheitsvorsorge, Mutterschaft
-Für die Gesundheitsvorsorge und für die Beschäftigung von schwangeren und stillenden Ärztinnen sind
-die Bestimmungen des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und
-Handel [SR 822.11] (Arbeitsgesetz) und dessen Ausführungserlassen massgebend.
-Art. 14
 Verpflegung
-Das Spital verpflegt die Ärztinnen und Ärzte, die Bereitschaftsdienst leisten, in dieser Zeit kostenlos.
-III. Gehalt
-Art. 15
-Grundsatz
-Das Gehalt der Ärztinnen und Ärzte richtet sich nach dem Dekret vom 8. November 1995 über Gehalt und
-Zulagen des Personals der bernischen Kantonsverwaltung [Aufgehoben durch Personalgesetz vom 16. 9.
-2004; BSG 153.01].
-Art. 15a [Eingefügt am 18. 5. 2005]
-1 Die Assistenzärztinnen und -ärzte werden im ersten Jahr ihrer Weiterbildung zur Fachärztin oder zum
+1
+Die Institution verpflegt die für den Präsenzdienst verantwortlichen Ärztinnen
+und Ärzte im Tages- und Nachtdienst kostenlos.
+Art. 11
+Gehalt der Assistenzärztinnen und -ärzte
+1
+Die Assistenzärztinnen und Assistenzärzte sind im ersten Jahr ihrer Weiterbildung zur Fachärztin oder zum Facharzt in der Gehaltsklasse 21, Gehaltsstufe
+0, eingereiht.
+1)
 
-Facharzt in der Gehaltsklasse 21, Gehaltsstufe 0 eingereiht. Im zweiten bis und mit sechsten Jahr werden
-ihnen je vier Gehaltsstufen angerechnet. Es findet in diesen Jahren auch eine Mitarbeiterinnen- und
-Mitarbeiterbeurteilung statt. Diese ist jedoch nicht gehaltswirksam.
-2 Der Gehaltsaufstieg erfolgt nur, wenn Mittel zur Finanzierung des individuellen Gehaltsaufstiegs auch für
+BSG 153.011.1
 
-das übrige Kantonspersonal verfügbar sind.
-3 Im sechsten Jahr findet die erste lohnrelevante Leistungsbeurteilung statt. Ab dem siebten Jahr richtet
+811.123
 
-sich der Gehaltsaufstieg nach den gleichen Grundsätzen wie beim übrigen Kantonspersonal.
-4 Für die Berechnung der Praxisjahre im Hinblick auf die Anrechnung von Gehaltsstufen bei der
+4
 
-Festlegung des Anfangsgehalts fällt jede ärztlich-praktische oder medizinisch-theoretische Tätigkeit nach
-dem Staatsexamen an Spital-, Klinik-, Instituts- oder Forschungsbetrieben in Betracht. Dabei sind
-Praxisvertretungen und Praxisassistenz sowie der Sanitätsdienst in der Schweizer Armee und bei
-humanitären Institutionen an die berufliche Tätigkeit anzurechnen.
-Art. 16
-Akademische Auszeichnung
-Mit dem Erlangen der venia docendi ist für die Ärztinnen und Ärzte keine Einreihung in eine höhere
-Gehaltsklasse verbunden.
-IV. Übergangsbestimmungen
-Art. 17
-... [Aufgehoben am 18. 5. 2005]
-V. Schlussbestimmungen
-Art. 18
+2
+
+Im zweiten bis und mit sechsten Jahr werden ihnen je vier Gehaltsstufen angerechnet, unabhängig vom Ergebnis des jährlich stattfindenden Mitarbeitergesprächs.
+3
+
+Der Gehaltsaufstieg erfolgt nur, wenn Mittel zur Finanzierung des individuellen Gehaltsaufstiegs auch für das übrige Kantonspersonal verfügbar sind.
+4
+
+Für die Berechnung der Praxisjahre im Hinblick auf die Anrechnung von Gehaltsstufen bei der Festlegung des Anfangsgehalts fällt jede ärztlich-praktische
+oder medizinisch-theoretische Tätigkeit nach der eidgenössischen Prüfung an
+Spital-, Klinik-, Instituts- oder Forschungsbetrieben in Betracht. Dabei sind Praxisvertretungen und Praxisassistenz sowie der Sanitätsdienst in der Schweizer
+Armee und bei humanitären Institutionen an die berufliche Tätigkeit anzurechnen.
+
+3 Schlussbestimmungen
+Art. 12
 Aufhebung eines Erlasses
-1 Die Verordnung vom 21. September 1983 über die Anstellung und Besoldung der Assistenzärzte und
-
-Oberärzte an den Kliniken und Instituten der Universität sowie an den kantonalen Spitälern wird unter
-Vorbehalt von Absatz 2 aufgehoben.
-2 Artikel 7, 10 und 20 bleiben für die Assistenzärztinnen und -ärzte der Universität in Kraft. Der
-
-Regierungsrat beschliesst den Zeitpunkt der Ausserkraftsetzung.
-Art. 19
+1
+Die Verordnung vom 22. März 2000 über die Anstellungsverhältnisse des
+ärztlichen Spitalpersonals (BSG 811.123) wird aufgehoben.
+Art. 13
 Inkrafttreten
-Diese Verordnung tritt auf den 1. Juni 2000 in Kraft.
-Bern, 22. März 2000
+1
+Diese Verordnung tritt am 1. April 2010 in Kraft.
+
+Bern, 27. Januar 2010
+
 Im Namen des Regierungsrates
-Der Präsident: Bhend
+Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
-Anhang
-22.3.2000 V
-BAG 00–26, in Kraft am 1. 6. 2000
-Änderungen
-26.11.2003 V
-BAG 03–110, in Kraft am 1. 1. 2004
-27.10.2004 V
-BAG 04–89, in Kraft am 1. 1. 2005
-18.5.2005 V
-Personalverordnung, BAG 05–42 (Art. 224), in Kraft am 1. 7. 2005
+
+5
+
+811.123
+
+Änderungstabelle - nach Beschluss
+Beschluss
+27.01.2010
+
+Inkrafttreten
+01.04.2010
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-22
+
+811.123
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+27.01.2010
+
+Inkrafttreten
+01.04.2010
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-22
