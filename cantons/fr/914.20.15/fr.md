@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/26947/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/26949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ du 31 mars 2009
 
 fixant, pour la période annuelle d’assurance, les primes dues
 à Sanima et les montants maximaux de la valeur estimative
-des espèces assurées
+des espèces assurées 1)
+1) Les
+
+primes sont maintenues pour la période d’assurance 2010/11 selon
+l’ordonnance du 20.4.2010 (ROF 2010_052).
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur
@@ -41,8 +45,6 @@ a) Espèce bovine
 – animaux de 2 ans et plus
 b) Espèce équine
 – tous les animaux
-c) Espèce porcine
-– truies (y compris les porcelets non sevrés)
 
 Fr./animal
 
@@ -50,11 +52,12 @@ Fr./animal
 5.50
 7.50
 2.–
-2.–
 1
 
 Primes dues à Sanima – O
 
+c) Espèce porcine
+– truies (y compris les porcelets non sevrés)
 – porcelets sevrés (9 à 25 kg)
 – autres porcs
 d) Espèces caprine et ovine
@@ -68,6 +71,8 @@ e) Volaille
 – poulets de chair de tout âge
 
 914.20.15
+
+2.–
 –.60
 –.80
 1.80
@@ -110,8 +115,6 @@ et d’engrais)
 –.40
 – par porcelet ou jeune porc
 –.20
-2 Le montant de ces primes dues est arrêté et encaissé par la Direction des
-institutions, de l’agriculture et des forêts lors de la délivrance des patentes.
 
 2
 
@@ -119,6 +122,9 @@ Primes dues à Sanima – O
 
 914.20.15
 
+2 Le montant de ces primes dues est arrêté et encaissé par la Direction des
+
+institutions, de l’agriculture et des forêts lors de la délivrance des patentes.
 3 Les primes fondées sur l’effectif du bétail que les marchands de bétail
 
 possèdent habituellement, fixées selon les critères de l’article 1, sont
@@ -182,3 +188,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er avril 2009.
 
 3
+
+Primes dues à Sanima – O
+
+914.20.15
+
+4
