@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/181182/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/181184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -694,31 +694,26 @@ unberechtigte Einfuhr von Hieb- und Stichwaffen in leichten Fällen
 
 100.-
 
-Bundesgesetz über den Transport im öffentlichen Verkehr
-vom 4. Oktober 1985104
-6
-7
+Bundesgesetz über die Personenbeförderung vom 20. März
+2009104;105
+6 106
+7 107
 
-8
-9
-10
+8 108
+9 109
+10110
 
-Benützen eines Fahrzeugs ohne gültigen Fahrausweis (Art. 51 Abs. 1
-lit. a und b)
+Benützen eines Fahrzeugs ohne gültigen Fahrausweis (Art. 57 Abs. 1 60.Bst. a)
 Besteigen oder Verlassen des Fahrzeugs, Öffnen der Türe oder
-Hinauswerfen von Gegenständen während der Fahrt (Art. 51 Abs. 2
-lit. a)
-Unbefugtes Benützen des Wartsaals (Art. 51 Abs. 2 lit. b)
-Missbrauch der Sicherheitsvorrichtungen eines Fahrzeugs (Art. 51
-Abs. 2 lit. c)
-Verunreinigung von Anlagen oder Fahrzeugen (Art. 51 Abs. 2 lit. d)
-
-60.50.-
-
-30.100.50.-
+50.Hinauswerfen von Gegenständen während der Fahrt (Art. 57 Abs. 2
+Bst. a)
+Unbefugtes Benützen des Wartsaals (Art. 57 Abs. 2 Bst. b)
+30.Missbrauch der Sicherheitsvorrichtungen eines Fahrzeugs (Art. 57
+100.Abs. 2 Bst. c)
+Verunreinigung von Anlagen oder Fahrzeugen (Art. 57 Abs. 2 Bst. d) 50.-
 
 Verordnung über die Schiffahrt auf schweizerischen
-Gewässern vom 8. November 1978 (BSV)105/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO106)
+Gewässern vom 8. November 1978 (BSV)111/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO112)
 11
 12
 
@@ -731,8 +726,6 @@ Gewässern vom 8. November 1978 (BSV)105/BodenseeSchiffahrts-Ordnung vom 13. Jan
 16
 17
 18
-
-19
 
 Nichtmitführen der erforderlichen Ausweise oder Bewilligungen
 20.(Art. 8 BSV; Art. 1.06 BSO)
@@ -753,17 +746,14 @@ Wasserskifahren ohne geeignete Begleitperson (Art. 54 Abs. 3 BSV; 60.Art. 6.15 A
 Wasserskifahren bei Nacht oder unsichtigem Wetter (Art. 54 Abs. 1 100.BSV; Art. 6.15 Abs. 1 BSO)
 Fahren mit Wasserski oder ähnlichen Geräten innerhalb der Uferzone 100.ausserhalb behördlich bewilligter Startgassen (Art. 54 Abs. 2 BSV;
 Art. 6.15 Abs. 2 BSO)
-Nichtmelden von Tatsachen, die eine Änderung, eine Ergänzung oder 20.den Ersatz eines Führer- oder Schiffsausweises erfordern (Art. 85
-Abs. 2 und Art. 98 Abs. 2 BSV; Art. 14.07 Abs. 1 BSO)
 
-20
-
-Verwendung eines ausserkantonal oder im Ausland immatrikulierten 70.Schiffes ohne Bewilligung (Art. 105 Abs. 2 BSV)
-
-21
+19
 
 29.1
 
+Nichtmelden von Tatsachen, die eine Änderung, eine Ergänzung oder 20.den Ersatz eines Führer- oder Schiffsausweises erfordern (Art. 85
+Abs. 2 und Art. 98 Abs. 2 BSV; Art. 14.07 Abs. 1 BSO)
+Verwendung eines ausserkantonal oder im Ausland immatrikulierten 70.Schiffes ohne Bewilligung (Art. 105 Abs. 2 BSV)
 Nichtanbringen von Name und Adresse an nicht
 20.zulassungspflichtigen Schiffen (Art. 16 Abs. 2 und 3 BSV; Art. 2.01
 Abs. 1 BSO)
@@ -820,6 +810,9 @@ Landestellen (Art. 52 Abs. 3 BSV; Art. 6.10 Abs. 3 und 4 BSO)
 
 120.300.50.-
 
+20
+21
+
 22
 23
 24
@@ -846,9 +839,9 @@ Landestellen (Art. 52 Abs. 3 BSV; Art. 6.10 Abs. 3 und 4 BSO)
 50.-
 
 Bundesgesetz über den Umweltschutz vom 7. Oktober
-1983107
-36108
-37109
+1983113
+36114
+37115
 
 Vorschriftswidriges Verbrennen von Abfällen in leichten Fällen
 (Art. 30c Abs. 2 und Art. 61 Abs. 1 Bst. f)
@@ -858,7 +851,7 @@ Vorschriftswidrige Ablagerung von Abfällen in leichten Fällen
 300.300.-
 
 Bundesgesetz über die Betäubungsmittel und die
-psychotropen Stoffe vom 3. Oktober 1951110
+psychotropen Stoffe vom 3. Oktober 1951116
 38
 
 Konsum oder Besitz von Betäubungsmitteln zum Eigenkonsum in
@@ -867,8 +860,8 @@ einfachen Fällen (Art. 19a Abs. 1)
 50.-
 
 Bundesgesetz über den Wald vom 4. Oktober 1991
-(WG)111/Einführungsgesetz zur eidgenössischen
-Waldgesetzgebung (EGzWG)112
+(WG)117/Einführungsgesetz zur eidgenössischen
+Waldgesetzgebung (EGzWG)118
 39
 40
 41
@@ -881,48 +874,47 @@ Missachten eines allgemeinen Reitverbots (Art. 15 Abs. 3 lit. a und
 30.Art. 39 Abs. 1 lit. b EGzWG)
 
 Bundesgesetz über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 20. Juni 1986113
-41bis114
+Säugetiere und Vögel vom 20. Juni 1986119
+41bis120
 
 Missachtung von Massnahmen zum Schutz der Tiere vor Störung in 100.leichten Fällen, namentlich durch Nichtanleinen von Hunden (Art. 18
 Abs. 1 Bst. e und Abs. 2 und 3)
 
 Bundesgesetz über explosionsgefährliche Stoffe vom
-25. März 1977115/
+25. März 1977121/
 Verordnung über explosionsgefährliche Stoffe vom
-27. November 2000 116
-
-41ter117
+27. November 2000 122
+41ter123
 
 Einfuhr von bodenknallendem Feuerwerk für den Eigengebrauch in 100.leichten Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a
 der Verordnung)
 
-41quater118 Einfuhr von pyrotechnischen Gegenständen zu Vergnügungszwecken 200.mit einem Gesamtgewicht von mehr als 2,5 kg brutto in leichten
+41quater124 Einfuhr von pyrotechnischen Gegenständen zu Vergnügungszwecken 200.mit einem Gesamtgewicht von mehr als 2,5 kg brutto in leichten
 Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a der
 Verordnung)
 
 Bundesgesetz über das Gewerbe der Reisenden vom
-23. März 2001119 und eidgenössische Verordnung dazu vom
-4. September 2002120
+23. März 2001125 und eidgenössische Verordnung dazu vom
+4. September 2002126
 42
 
 Nichtmitführen der Ausweiskarte (Art. 14 Abs. 1 Bst. f des Gesetzes; 20.Art. 12 der Verordnung)
-Gesundheitsgesetz vom 28. Juni 1979 121
+Gesundheitsgesetz vom 28. Juni 1979 127
 
-42bis
+42bis128
 
 Rauchen in allgemein zugänglichen, geschlossenen Räumen
 (Art. 52quater und Art. 55 Bst. d)
 
-40.-
+100.-
 
 Verordnung über Niederlassung und Aufenthalt vom
-18. November 2008 122
+18. November 2008 129
 43
 43.1
 43.2
 43bis
-44123
+44130
 
 Versäumen der Melde-, Auskunfts-, Hinterlegungs- und
 Mitwirkungspflicht (Art. 3 bis 11):
@@ -931,13 +923,13 @@ bis 3 Monate
 Unwahre Angaben machen (Art. 3 bis 6, 8 und 9)
 
 Gesetz über Ruhetag und Ladenöffnung vom 29. Juni
-2004124
+2004131
 
 50.100.100.60.-
 
 Ruhestörung an öffentlichen Ruhetagen und Missachtung der
 Ladenöffnungszeiten in leichten Fällen
-Hundegesetz vom 5. Dezember 1985 125
+Hundegesetz vom 5. Dezember 1985 132
 45
 46
 47
@@ -952,7 +944,7 @@ Unberechtigtes Betreten von fremden Anlagen (Art. 7 Abs. 1 und
 Art. 14)
 Nichtbeseitigen des Hundekots (Art. 7 Abs. 2)
 Missachtung der Leinenpflicht (Art. 7 Abs. 3 und Art. 14)
-Gastwirtschaftsgesetz vom 26. November 1995126
+Gastwirtschaftsgesetz vom 26. November 1995133
 
 50.50.-
 
@@ -961,7 +953,7 @@ Bewirten von Gästen oder Duldung ihrer Anwesenheit während der
 Schliessungszeit (Art. 16 bis 19 und Art. 28 lit. b):
 bis 2 Stunden
 bis 4 Stunden
-Baugesetz vom 6. Juni 1972 127
+Baugesetz vom 6. Juni 1972 134
 
 200.-
 
@@ -974,7 +966,7 @@ Baugesetz vom 6. Juni 1972 127
 Erstellen, Verändern oder Abbrechen von unbedeutenden Bauten oder 200.Anlagen ohne Bewilligung der zuständigen Behörde, wenn die
 Bewilligung nachträglich erteilt werden kann, oder geringfügiges
 Abweichen vom bewilligten Projekt (Art. 78 und 132)
-Fischereiverordnung vom 11. November 1980 128
+Fischereiverordnung vom 11. November 1980 135
 
 52
 53
@@ -983,24 +975,24 @@ Fischereiverordnung vom 11. November 1980 128
 
 Fischen ohne Patent oder Fangermächtigung (Art. 4, 26 und 56)
 100.Fischen während der Nacht ohne Bewilligung (Art. 34 und 56)
-50.Fischen mit verbotenen Fanggeräten oder Ködern (Art. 35, 37 und 56) 100.Nichtmitführen oder Nichtvorweisen des Ausweises (Art. 54 und 56) 20.Gesetz über den Feuerschutz vom 18. Juni 1968 129
+50.Fischen mit verbotenen Fanggeräten oder Ködern (Art. 35, 37 und 56) 100.Nichtmitführen oder Nichtvorweisen des Ausweises (Art. 54 und 56) 20.Gesetz über den Feuerschutz vom 18. Juni 1968 136
 
 56
 
 Errichtung oder Änderung von Gebäuden oder Gebäudeteilen ohne
 Bewilligung des zuständigen Feuerschutzorgans, wenn die
 Bewilligung nachträglich erteilt werden kann (Art. 15 und 52)
-Übertretungsstrafgesetz vom 13. Dezember 1984 130
+Übertretungsstrafgesetz vom 13. Dezember 1984 137
 
 100.-
 
-56bis131
+56bis138
 
 Wegwerfen oder Zurücklassen von einzelnen Kleinabfällen
 
 50.-
 
-56ter132
+56ter139
 
 Wegwerfen oder Zurücklassen von mehreren Kleinabfällen
 
@@ -1016,10 +1008,6 @@ Parkieren innerhalb des signalisierten Parkverbots:
 bis 2 Stunden
 mehr als 2, nicht aber mehr als 4 Stunden
 mehr als 4, nicht aber mehr als 10 Stunden
-Überschreiten der zulässigen Parkzeit:
-um bis 2 Stunden
-um mehr als 2, nicht aber mehr als 4 Stunden
-um mehr als 4, nicht aber mehr als 10 Stunden
 
 60.-
 
@@ -1028,12 +1016,12 @@ um mehr als 4, nicht aber mehr als 10 Stunden
 62
 63
 64
+
+120.80.40.60.100.-
+
 65
 66
 67
-
-120.80.40.60.100.40.60.100.-
-
 68
 
 69
@@ -1050,7 +1038,11 @@ um mehr als 4, nicht aber mehr als 10 Stunden
 74.3
 75
 
-Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
+Überschreiten der zulässigen Parkzeit:
+um bis 2 Stunden
+40.um mehr als 2, nicht aber mehr als 4 Stunden
+60.um mehr als 4, nicht aber mehr als 10 Stunden
+100.Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz 40.für überschrittene Parkzeit
 Parkieren ausserhalb von Parkfeldern:
 bis 2 Stunden
 40.um mehr als 2, nicht aber mehr als 4 Stunden
@@ -1098,7 +1090,7 @@ Betteln
 50.50.50.50.50.100.40.-
 
 Widerhandlungen gegen Gemeindereglemente
-83133
+83140
 84
 85
 
@@ -1117,7 +1109,9 @@ Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3);
 IV. Nachtrag vom 11. März 2008, nGS 43-81; V. Nachtrag vom
 30. September 2008, nGS 43-160; VI. Nachtrag vom 18. November 2008,
 nGS 44-35; VII. Nachtrag vom 3. März 2009, nGS 44-56; VIII. Nachtrag vom
-6. Oktober 2009, nGS 44-125.
+6. Oktober 2009, nGS 44-125; Abschnitt IV, Art. 12 der V über den Schutz
+vor Passivrauchen vom 16. Februar 2010, nGS 45-45 (sGS 311.12); IX.
+Nachtrag vom 30. März 2010, nGS 45-63.
 2 sGS 962.1
 3 Fassung gemäss VII. Nachtrag.
 4 Fassung gemäss III. Nachtrag.
@@ -1135,13 +1129,13 @@ nGS 44-35; VII. Nachtrag vom 3. März 2009, nGS 44-56; VIII. Nachtrag vom
 14 Art. 27 ff. des eidg Tierschutzgesetzes vom 9. März 1978, SR 455;
 Art. 47 f. des eidg Tierseuchengesetzes vom 1. Juli 1966, SR 916.40.
 15 Art. 17 f. des BG über die Jagd und den Schutz wildlebender Säugetiere
+
 und Vögel vom 20. Juni 1986, SR 922.0; Art. 65 des Jagdgesetzes,
 sGS 853.1; Art. 16 f. des BG über die Fischerei vom 21. Juni 1991, SR 923.0;
 Art. 56 der Fischereiverordnung, sGS 854.11.
 16 Art. 24 ff. des BG über den Natur- und Heimatschutz vom 1. Juli 1966,
 SR 451; Art. 25 der Naturschutzverordnung, sGS 671.1; Art. 132 Abs. 1
 Bst. c und Abs. 2 des Baugesetzes, sGS 731.1.
-
 17 Art. 16 ff. des BG gegen den unlauteren Wettbewerb vom 19. Dezember
 1986, SR 241; Art. 11 des BG über das Messwesen vom 9. Juni 1977,
 SR 941.20; eidgV über die Bekanntgabe von Preisen vom 11. Dezember
@@ -1208,13 +1202,13 @@ Menschen vom 18. Dezember 1970, SR 818.101.
 46 eidg Ordnungsbussengesetz vom 24. Juni 1970, SR 741.03.
 47 Eingefügt durch VI. Nachtrag zum GeschR.
 48 Eingefügt durch VI. Nachtrag zum GeschR.
+
 49 Geändert durch VI. Nachtrag zum GeschR.
 50 Art. 18 der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz vom
 19. September 2006, SR 311.01.
 51 Geändert durch VI. Nachtrag zum GeschR.
 52 Art. 13 ff. der eidgV zum Strafgesetzbuch und zum Militärstrafgesetz
 vom 19. September 2006, SR 311.01.
-
 53 Geändert durch VI. Nachtrag zum GeschR.
 54 Geändert durch VI. Nachtrag zum GeschR.
 55 Eingefügt durch III. Nachtrag.
@@ -1278,13 +1272,13 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 101 SR 142.20.
 102 SR 514.54.
 103 Eingefügt durch II. Nachtrag.
-104 SR 742.40.
-105 SR 747.201.11.
-106 SR 747.223.1.
-107 SR 814.01.
-108 Fassung gemäss VIII. Nachtrag
-109 Fassung gemäss VIII. Nachtrag
 
+104
+105
+106
+107
+108
+109
 110
 111
 112
@@ -1309,7 +1303,26 @@ und zur Identifizierung von unbekannten oder vermissten Personen (DNAProfil-Vero
 131
 132
 133
+134
+135
+136
+137
+138
+139
+140
 
+SR 745.1.
+Fassung gemäss IX. Nachtrag.
+Fassung gemäss IX. Nachtrag.
+Fassung gemäss IX. Nachtrag.
+Fassung gemäss IX. Nachtrag.
+Fassung gemäss IX. Nachtrag.
+Fassung gemäss IX. Nachtrag.
+SR 747.201.11.
+SR 747.223.1.
+SR 814.01.
+Fassung gemäss VIII. Nachtrag
+Fassung gemäss VIII. Nachtrag
 SR 812.121.
 SR 921.0.
 sGS 651.1.
@@ -1322,6 +1335,7 @@ Eingefügt durch II. Nachtrag.
 SR 943.1.
 SR 943.11.
 sGS 311.1.
+Geändert durch V über den Schutz vor Passivrauchen.
 Fassung gemäss VI. Nachtrag.
 Fassung gemäss III. Nachtrag.
 sGS 552.1.
