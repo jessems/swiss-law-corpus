@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123085/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/123094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -306,10 +306,26 @@ Possibilité de repasser l’examen et retrait
 2 Quiconque se présente à l’examen de notaire pour la seconde fois peut requérir la présence d’un
 
 deuxième membre de la commission des examens de notaire aux épreuves orales.
-3 Toute personne qui, sans motifs impérieux, se retire en cours d’examen est considérée comme ayant
+3 Toute personne qui, sans motif important, interrompt un examen ou une partie d'examen au sens de
 
-échoué. Le président ou la présidente de la commission des examens de notaire statue sur l’existence de
-motifs impérieux.
+l'article 12, ou ne se présente pas à une épreuve, est considérée comme ayant échoué à l'examen de
+notaire. [Teneur du 13. 1. 2010]
+4 Les motifs importants sont notamment une maladie ou un accident d'une certaine gravité, ou encore le
+
+décès d'une personne proche. Le président ou la présidente de la commission des examens de notaire
+statue sur l'existence de motifs importants. [Introduit le 13. 1. 2010]
+5 Les motifs importants doivent être immédiatement annoncés, certificat médical ou autres pièces utiles à
+
+l'appui. Le président ou la présidente de la commission des examens de notaire peut recourir à un expert
+médical ou à une experte médicale. [Introduit le 13. 1. 2010]
+6 La commission des examens de notaire invite la personne qui a interrompu un examen ou une partie
+
+d'examen ou qui ne s'est pas présentée à une épreuve pour un motif important à passer un examen de
+rattrapage. Ce dernier n'est pas considéré comme une répétition au sens de l'alinéa 1. [Introduit le 13. 1.
+2010]
+7 L'examen de rattrapage au sens de l'article 6 ne donne pas lieu à la perception d'un nouvel émolument.
+
+Les émoluments d'examen déjà versés ne sont en aucun cas remboursés. [Introduit le 13. 1. 2010]
 5. Emoluments
 Art. 24
 1 L’émolument dû pour l’examen de notaire est de 1200 francs. L’émolument dû pour l’examen en vue de
@@ -332,6 +348,7 @@ Deux examens de notaire sont prévus au cours de l’année civile où la prése
 vigueur ainsi que lors de l’année civile suivante.
 Art. 28
 Abrogation d’un acte législatif
+
 L’ordonnance du 19 octobre 1994 sur l’examen de notaire (RSB 169.221) est abrogée.
 Art. 29
 Entrée en vigueur
@@ -341,10 +358,11 @@ Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
 Appendice
-
 25.10.2006 O
 ROB 06–119; en vigueur dès le 1. 1. 2007
-Modification
+Modifications
 29.10.2008 O
 ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+13.1.2010 O
+ROB 10–17; en vigueur dès le 1. 4. 2010
