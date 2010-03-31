@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2008-02-01"
-source: "https://www.lexfind.ch/tolv/16094/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/16096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "pdf"
 ---
@@ -93,7 +93,7 @@ Entzug der Betriebsbewilligung § 28 . . . . . . . . . . . . . . . . . . . . . .
 8
 
 1
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
@@ -105,7 +105,7 @@ Verbot des Alkoholausschanks § 30 . . . . . . . . . . . . . . . . . . . . . . .
 Schutz Jugendlicher § 31 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Animierverbot § 32 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Alkoholfreie Getränke § 33 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Angebot für Nichtrauchende § 34 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Rauchverbot in Innenräumen § 34 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Gästekontrolle § 35 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Allgemeine Öffnungszeiten § 36 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Verlängerte Öffnungszeiten § 37 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -200,7 +200,7 @@ sie einer umfassenden Kontrolle durch die Lebensmittelpolizei unterliegen.
 Das Nähere, insbesondere die maximale Grösse des Bereiches zum
 Konsum der erhältlichen Waren, wird durch Verordnung geregelt.
 3
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
@@ -294,7 +294,7 @@ den bau- und umweltschutzrechtlichen sowie den feuer-, gesundheits-,
 wirtschafts- und lebensmittelpolizeilichen Vorschriften zu genügen.
 
 5
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
@@ -372,7 +372,7 @@ Baubewilligung
 der Öffnungszeiten gemäss § 37 ein Baubewilligungsverfahren erfordern, entscheidet die dafür zuständige Behörde.
 
 7
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
@@ -450,29 +450,16 @@ mindestens ein ungesüsstes Mineralwasser, preisgünstiger anzubieten
 als das billigste alkoholhaltige Getränk in gleicher Menge.
 
 9
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
 Dienstleistungsgewerbe
 
-Angebot für Nichtrauchende1)
-§ 34.1) Soweit es die Betriebsverhältnisse zulassen, sind für Nichtraucherinnen und Nichtraucher Bereiche mit einer genügenden Anzahl
-von Plätzen in separaten Räumen oder Nichtraucherzonen zu reservieren.
-2
-Die Fachverbände sorgen für ein ausreichendes Angebot für Nichtrauchende in den diesem Gesetz unterstellten Betrieben.
-3
-Auf Angebote für Nichtrauchende soll am Eingang des jeweiligen
-Betriebs deutlich hingewiesen werden. Diese sollen insbesondere umfassen:
-a) bei mehr als einem Gastraum mindestens einer von diesen, welcher für Nichtrauchende eingerichtet ist;
-b) Zonen für Nichtrauchende, welche als solche bezeichnet und von
-Zonen für Rauchende baulich und technisch klar abgegrenzt und
-mit einer guten Lüftung mit Zu- und Abluft ausgerüstet sind.
-4
-Gasträume, in denen geraucht wird, sollen über eine Lüftung gemäss
-Abs. 3 verfügen.
-5
-Das Nähere wird durch Verordnung geregelt.
+Rauchverbot in Innenräumen1)
+§ 34.1) In öffentlich zugänglichen Räumen ist das Rauchen verboten.
+Zum Zweck des Rauchens eigens abgetrennte, unbediente und mit
+eigener Lüftung versehene Räume (sog. Fumoirs) sind vom Rauchverbot ausgenommen. Auf Rauchverbote ist deutlich hinzuweisen.
 Gästekontrolle
 § 35. Die Beherbergungsbetriebe sind verpflichtet, für ihre Gäste
 einen Meldeschein vollständig und wahrheitsgetreu auszufüllen oder
@@ -495,8 +482,8 @@ Für das Bewilligungsverfahren gelten §§ 22–26 sinngemäss.
 
 1)
 
-§ 34 samt Titel in der Fassung des GRB vom 18. 10. 2006 (wirksam seit 1. 2.
-2008; Ratschlag Nr. 06.1045.01, Kommissionsbericht Nr. 06.1045.02).
+§ 34 samt Titel in der Fassung der Volksabstimmung vom 28. 9. 2008 (wirksam
+seit 1. 4. 2010).
 
 10
 
@@ -535,7 +522,7 @@ oder Busse bestraft.
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht finden auf Zuwiderhandlungen nach diesem Gesetz sinngemäss Anwendung.
 
 11
-1. 5. 2008 79
+1. 5. 2010 84
 
 563.100
 
@@ -594,4 +581,4 @@ Wirksam seit. 1. 6. 2005.
 3)
 
 13
-1. 5. 2008 79
+1. 5. 2010 84
