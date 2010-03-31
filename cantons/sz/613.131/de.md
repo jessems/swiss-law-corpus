@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85414/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/85415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>3</sup> Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement gelten wegleitend.
 
-###### § 2 Arten und Umfang
+###### § 2[^5] Arten und Umfang
 
 <sup>1</sup> Die Arten und der Umfang des sonderpädagogischen Angebots werden in der Vollzugsverordnung zur Verordnung über die Volksschule festgelegt.
 
@@ -39,7 +39,9 @@ beschliesst:
 - b) Therapien;
 - c) besondere Klassen.
 
-<sup>3</sup> Schulträger, welche diese Angebote oder Teile davon nicht selber führen, stellen entsprechende Fördermöglichkeiten durch Vereinbarungen mit anderen Schulträgern bereit.
+<sup>3</sup> Schulträger, welche die Angebote gemäss Abs. 2 Bst. a und c oder Teile davon nicht selber führen, stellen entsprechende Fördermöglichkeiten durch Vereinbarungen mit anderen Schulträgern bereit.
+
+<sup>4</sup> Das Therapieangebot (Abs. 2 Bst. b) ist freiwillig. Die Schulträger können das Therapieangebot durch Vereinbarung mit anderen Schulträgern bereitstellen.
 
 # II. Integrative Förderung
 
@@ -64,7 +66,7 @@ beschliesst:
 
 <sup>3</sup> Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt. Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
 
-###### § 5[^5] Förderbedürfnis
+###### § 5[^6] Förderbedürfnis
 
 <sup>1</sup> Grundlage für die Ermittlung der besonderen Förderbedürfnisse einer Schülerin oder eines Schülers bildet die förderdiagnostische Planung durch die Klassenlehrperson und die Fachperson für integrative Förderung.
 
@@ -102,7 +104,7 @@ beschliesst:
 
 <sup>3</sup> Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine Kosten.
 
-###### § 8[^6] Abklärung
+###### § 8[^7] Abklärung
 
 <sup>1</sup> Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch die Erziehungsberechtigten, die Klassenlehrperson, die Abteilung Schulpsychologie oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
 
@@ -119,7 +121,7 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
 # IV. Besondere Klassen
 
-###### § 10[^7] Grundsätze
+###### § 10[^8] Grundsätze
 
 <sup>1</sup> Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
 
@@ -149,7 +151,7 @@ Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauf
 
 Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
 
-###### § 15[^8] d) Unterrichtszeit
+###### § 15[^9] d) Unterrichtszeit
 
 <sup>1</sup> Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse und Woche.
 
@@ -187,19 +189,20 @@ Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Sch�
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^9]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^10]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^10] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^11] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-84 mit Änderung vom 2. Juli 2008 (GS 22-23a).
+[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a) und vom 25. Februar 2010 (GS 22-98).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 611.211.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^5]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
-[^6]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^7]: Abs. 3 in der Fassung vom 2. Juli 2008.
-[^8]: Abs. 4 in der Fassung vom 2. Juli 2008.
-[^9]: 1. August 2006 (Abl 2006 1227); Änderung vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512).
-[^10]: GS 17-17.
+[^5]: Abs. 3 und 4 (neu) in der Fassung vom 25. Februar 2010.
+[^6]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+[^7]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^8]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^9]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^10]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754).
+[^11]: GS 17-17.
