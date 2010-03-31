@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les aliments spéciaux"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20090525-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur les aliments spéciaux
 
 817.022.104
 
-du 23 novembre 2005 (Etat le 25 mai 2009)
+du 23 novembre 2005 (Etat le 1er avril 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -73,7 +73,7 @@ i.
 les denrées alimentaires pouvant être consommées par les diabétiques
 (art. 13);
 
-ROS 2005 5953
+RO 2005 5953
 1
 RS 817.02
 2
@@ -1392,20 +1392,27 @@ RO 2006 4919
 Denrées alimentaires et objets usuels
 
 Disposition transitoire de la modification du 7 mars 200865
-Les denrées alimentaires non conformes aux prescriptions énoncées dans la modification du 7 mars 2008 de la présente ordonnance peuvent être importées, fabriquées
-et étiquetées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être remises
-au consommateur jusqu’à épuisement des stocks.
+1 Les denrées alimentaires non conformes aux prescriptions énoncées dans la modi-
 
-Disposition transitoire de la modification du 11 mai 200966
+fication du 7 mars 2008 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être
+remises au consommateur jusqu’à épuisement des stocks.
+2 En complément à l’al. 1, les produits possédant déjà, avant le 7 mars 2008, des
+
+marques de fabrique ou des noms commerciaux qui ne correspondent pas à la modification du 7 mars 2008 de la présente ordonnance peuvent être remis au consommateur jusqu’au 19 janvier 2022.66
+
+Disposition transitoire de la modification du 11 mai 200967
 Les denrées alimentaires non conformes aux dispositions de la modification du
 11 mai 2009 de la présente ordonnance peuvent être importées, fabriquées, étiquetées et remises selon l’ancien droit jusqu’au 31 octobre 2012.
 
 65
 66
+67
 
 20
 
 RO 2008 961
+Introduit par le ch. I de l’O du DFI du 17 mars 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 973).
 RO 2009 1997
 
 817.022.104
@@ -1453,9 +1460,9 @@ Les dispositions du ch. 21 se rapportent aux protéines dont l’indice chimique
 est égal à celui de la protéine de référence correspondante selon l’OAA/
 OMS (1985).
 
-67
+68
 
-Protéine de référence67
+Protéine de référence68
 
 g/100 g protéine
 
@@ -1555,7 +1562,7 @@ Vitamine B2 (Riboflavine)
 22
 
 (µg équivalent rétinol)
-(μg)
+(g)
 (mg équivalent tocophérol)
 (mg)
 (mg)
@@ -1592,9 +1599,9 @@ Manganèse
 
 (mg équivalent nicotinamide)
 (mg)
-(μg)
-(μg)
-(μg)
+(g)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1602,8 +1609,8 @@ Manganèse
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1632,7 +1639,7 @@ Manganèse
 
 Denrées alimentaires et objets usuels
 
-Annexe 268
+Annexe 269
 (art. 17, al. 3, let. a, ch. 1, let. b et c, al. 4, let. a et b, et art. 17a, al. 3, let. b)
 
 Exigences applicables à la composition des préparations
@@ -1682,7 +1689,7 @@ ait été démontrée par des études réalisées sur la base de recommandations
 reconnues, émises par des spécialistes en vue de la planification et de la
 conduite de telles études.
 
-68
+69
 
 24
 
@@ -2008,11 +2015,11 @@ Phosphore (mg)
 Magnésium (mg)
 Fer (mg)
 Zinc (mg)
-Cuivre (μg)
-Iode (μg)
-Sélénium (μg)
-Manganèse (μg)
-Fluor (μg)
+Cuivre (g)
+Iode (g)
+Sélénium (g)
+Manganèse (g)
+Fluor (g)
 
 par 100 kcal
 
@@ -2126,8 +2133,8 @@ Vitamines
 par 100 kJ
 Minimum
 
-Vitamine A (μg-ER)69
-Vitamine D (μg)70
+Vitamine A (g-ER)70
+Vitamine D (g)71
 
 par 100 kcal
 Maximum
@@ -2140,7 +2147,7 @@ Maximum
 Vitamine B1 (thiamine) (µg) 14
 Vitamine B2 (riboflavine) (µg) 19
 95
-Niacine (μg)71
+Niacine (g)72
 72
 375
 95
@@ -2164,7 +2171,7 @@ Vitamine C (mg)
 1
 6
 Vitamine K (µg)
-Vitamine E (mg-α-ET)72
+Vitamine E (mg--ET)73
 0,5/g
 1,2
 d’acides
@@ -2172,20 +2179,20 @@ polyinsaturés
 exprimés en
 acide linoléique corrigé
 des doubles
-liaisons73,
+liaisons74,
 mais en
 aucun cas
 inférieur à
 0,1 mg/100
 kJ disponibles
 
-69
 70
 71
 72
 73
-
 74
+
+75
 
 30
 
@@ -2224,7 +2231,7 @@ polyinsaturés
 exprimés en
 acide linoléique corrigé
 des doubles
-liaisons74,
+liaisons75,
 mais en
 aucun cas
 inférieur à
@@ -2234,7 +2241,7 @@ kcal disponibles
 ER = équivalent rétinol all-trans.
 Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI de vitamines D.
 Niacine préformée.
-α–ET= d–α–équivalent tocophérol.
+–ET= d––équivalent tocophérol.
 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
 (18:3 n-3); 1,0 mg α-ET/1 g acide arachidonique (20:4 n-6); 1,25 mg α-ET/1 g acide eicosapentaénoïque (20:5 n-3); 1,5 mg α-ET/1 g acide docosahexaénoïque (22:6 n-3).
 0,5 mg α-ET/1 g acide linoléique (18:2 n-6); 0,75 mg α-ET/1 g acide α-linolénique
@@ -2255,12 +2262,12 @@ Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
 
-75
 76
-
-Maximum75
+77
 
 Maximum76
+
+Maximum77
 
 (mg/100 kJ)
 
@@ -2287,7 +2294,7 @@ La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal)
 
 Denrées alimentaires et objets usuels
 
-Annexe 2a77
+Annexe 2a78
 (art. 17, al. 3, let. c)
 
 Spécifications concernant la teneur en protéines,
@@ -2346,7 +2353,7 @@ une dénaturation des protéines inférieure à 70 %, et
 
 une teneur en cendres maximale de 3,5 %.
 
-77
+78
 
 32
 
@@ -2419,7 +2426,7 @@ Pour 100 kcal
 
 Denrées alimentaires et objets usuels
 
-Annexe 378
+Annexe 379
 (art. 17, al. 3, let. e, 17a, al. 4, 18, al. 2, let. d, et 18a, al. 4)
 
 Nutriments admis dans les préparations pour nourrissons et
@@ -2494,7 +2501,7 @@ D-alpha-tocophérol
 DL-alpha-tocophérol
 Acétate de D-alpha-tocophérol
 
-78
+79
 
 34
 
@@ -2627,7 +2634,7 @@ Aliments spéciaux
 817.022.104
 
 3. Acides aminés et autres composés azotés
-L-arginine et son chlorhydrate79
+L-arginine et son chlorhydrate80
 L-cystine et ses chlorhydrates
 L-histidine et ses chlorhydrates
 L-isoleucine et ses chlorhydrates
@@ -2656,7 +2663,7 @@ Citrates de choline
 Tartrates de choline
 Inositol
 
-79
+80
 
 L-arginine et son chlorhydrate sont exclusivement utilisés pour la fabrication des
 préparations pour nourrissons visées à l’art. 17, al. 3, let. c.
@@ -2667,7 +2674,7 @@ préparations pour nourrissons visées à l’art. 17, al. 3, let. c.
 
 Denrées alimentaires et objets usuels
 
-Annexe 480
+Annexe 481
 (art. 17a, al. 5)
 
 Allégations nutritionnelles et de santé pour les préparations pour
@@ -2713,7 +2720,7 @@ et conformément aux conditions fixées à
 l’annexe 2.
 143 nucléotides
 
-80
+81
 
 38
 
@@ -2766,7 +2773,7 @@ bien-fondé des propriétés revendiquées.
 
 Denrées alimentaires et objets usuels
 
-Annexe 581
+Annexe 582
 (art. 18, al. 2, let. a, ch. 1, et b, art. 18a, al. 3, let. c)
 
 Exigences applicables à la composition des préparations de suite
@@ -2826,7 +2833,7 @@ selon annexe 2, ch. 26). Toutefois, pour ces calculs, les concentrations de
 méthionine et de cystine peuvent être comptées ensemble, pour autant que le
 rapport méthionine/cystine ne soit pas supérieur à 3. Les concentrations de
 
-81
+82
 
 40
 
@@ -3032,7 +3039,7 @@ Magnésium (mg)
 Fer (mg)
 Zinc (mg)
 Cuivre (μg)
-Iode (μg)
+Iode (g)
 
 par 100 kcal
 
@@ -3096,9 +3103,9 @@ Denrées alimentaires et objets usuels
 
 par 100 kJ
 
-Sélénium (μg)
-Manganèse (μg)
-Fluor (μg)
+Sélénium (g)
+Manganèse (g)
+Fluor (g)
 
 par 100 kcal
 
@@ -3173,17 +3180,17 @@ Minimum
 
 par 100 kcal
 
-Vitamine A (μg-ER)82
+Vitamine A (g-ER)83
 14
 43
-Vitamine D (μg)83
+Vitamine D (g)84
 0,25
 0,75
 72
 Vitamine B1 (thiamine) (µg) 14
 Vitamine B2 (riboflavine) (µg) 19
 95
-Niacine (μg)84
+Niacine (g)85
 72
 375
 95
@@ -3207,17 +3214,17 @@ Vitamine C (mg)
 1
 6
 Vitamine K (µg)
-Vitamine E (mg-α-ET)85
+Vitamine E (mg--ET)86
 0,5/g
 1,2
 d’acides
 polyinsaturés
 exprimés en
 acide linoléique corrigé
-82
 83
 84
 85
+86
 
 44
 
@@ -3257,7 +3264,7 @@ acide linoléique corrigé
 ER = équivalent rétinol all-trans.
 Sous forme de cholécalciférol ou ergocalciférol, dont 10 µg = 400 UI de vitamines D.
 Niacine préformée.
-α–ET= d–α–équivalent tocophérol.
+–ET= d––équivalent tocophérol.
 
 817.022.104
 
@@ -3270,7 +3277,7 @@ par 100 kcal
 Maximum
 
 des doubles
-liaisons86,
+liaisons87,
 mais en
 aucun cas
 inférieur à
@@ -3284,7 +3291,7 @@ Minimum
 Maximum
 
 des doubles
-liaisons87,
+liaisons88,
 mais en
 aucun cas
 inférieur à
@@ -3300,16 +3307,16 @@ Monophosphate 5’ d’adénosine
 Monophosphate 5’ de guanosine
 Monophosphate 5’ d’inosine
 
-86
-
 87
 
 88
-89
 
-Maximum88
+89
+90
 
 Maximum89
+
+Maximum90
 
 (mg/100 kJ)
 
@@ -3340,7 +3347,7 @@ La concentration en nucléotides ne peut dépasser 1,2 mg/100 kJ (5 mg/100 kcal)
 
 Denrées alimentaires et objets usuels
 
-Annexe 690
+Annexe 691
 (art. 18a, al. 5, et 19, al. 10)
 
 Valeurs de référence pour l’étiquetage nutritionnel des
@@ -3376,18 +3383,18 @@ Cuivre
 Magnésium
 Manganèse
 
-90
+91
 
 46
 
-(μg)
+(g)
 400
 7
-(μg)
+(g)
 (mg ET)
 5
 12
-(μg)
+(g)
 (mg)
 45
 (mg)
@@ -3398,14 +3405,14 @@ Manganèse
 7
 (mg)
 0,7
-(μg)
+(g)
 125
-(μg)
+(g)
 0,8
 (mg)
 3
 10
-(μg)
+(g)
 (mg)
 550
 (mg)
@@ -3421,8 +3428,8 @@ Manganèse
 (mg)
 5
 80
-(μg)
-(μg)
+(g)
+(g)
 20
 (mg)
 0,5
@@ -3834,7 +3841,7 @@ vitamine C du produit fini ne peut pas être inférieure à 6 mg/100 kJ
 
 Vitamine A
 Dans les jus de légumes, la teneur en vitamine A du produit fini ne peut pas
-être inférieure à 25 μg ER/100 kJ (100 μg ER/100 kcal)91. L’adjonction de
+être inférieure à 25 μg ER/100 kJ (100 μg ER/100 kcal)92. L’adjonction de
 vitamine A aux aliments autres que les préparations à base de céréales n’est
 pas admise.
 
@@ -3844,7 +3851,7 @@ Vitamine D
 L’adjonction de vitamine D aux aliments autres que les préparations à base
 de céréales n’est pas admise.
 
-91
+92
 
 52
 
@@ -4021,7 +4028,7 @@ Denrées alimentaires et objets usuels
 
 Aliments spéciaux
 
-Annexe 1092
+Annexe 1093
 (art. 19, al. 6)
 
 Teneurs maximales applicables aux vitamines,
@@ -4097,7 +4104,7 @@ Teneur maximale applicable aux préparations à base de céréales.
 Teneur maximale applicable aux produits visés à l’art. 19, al. 3, let. a et b.
 Teneur maximale applicable aux produits visés à l’art. 19, al. 3, let. d.
 
-92
+93
 
 Nouvelle teneur selon le ch. III al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 961).
 
@@ -4169,7 +4176,7 @@ compris les protéines absorbées avec la nourriture ordinaire
 
 58
 
-Annexe 1293
+Annexe 1294
 (art. 20, al. 7 et 13)
 
 817.022.104
@@ -4203,7 +4210,7 @@ max. 200 mg par 100 ml
 
 D-Ribose
 
-93
+94
 
 300 à 1000 mg/jour
 
@@ -4346,7 +4353,7 @@ Remarques
 
 Aliments spéciaux
 
-Annexe 1394
+Annexe 1395
 (art. 20, al. 7 et 8, 21, al. 4, 22, al. 3, 4 et 5, 22a, al. 4 et 22b, al. 5)
 
 Vitamines, sels minéraux et autres nutriments:
@@ -4357,7 +4364,7 @@ Apports journaliers admissibles pour les adultes
 
 Vitamines
 Vitamine A
-β-carotène (provitamine A)
+-carotène (provitamine A)
 Vitamine D
 Vitamine E
 Vitamine C
@@ -4371,19 +4378,19 @@ Vitamine B12
 Biotine
 Acide pantothénique
 
-800 μg
+800 g
 4,8 mg
-5 μg
+5 g
 12 mg
 80 mg
-75 μg
+75 g
 1,1 mg
 1,4 mg
 16 mg
 1,4 mg
-200 μg
-2,5 μg
-50 μg
+200 g
+2,5 g
+50 g
 6 mg
 
 Sels minéraux et oligo-éléments
@@ -4406,12 +4413,12 @@ Chlore
 14 mg
 375 mg
 10 mg
-150 μg
-55 μg
+150 g
+55 g
 1 mg
 2 mg
-40 μg
-50 μg
+40 g
+50 g
 2000 mg
 800 mg
 
@@ -4419,7 +4426,7 @@ Autres nutriments
 Coenzyme Q 10
 Isoflavones
 Caroténoïde lutéine
-94
+95
 
 30 mg
 50 mg
@@ -4462,7 +4469,7 @@ Aliments spéciaux
 
 817.022.104
 
-Annexe 1495
+Annexe 1496
 (art. 20, al. 7 et 9, 20a al. 4, 21, al. 5, 22, al. 6, 22a, al. 5, et 22b, al. 6)
 
 Complexes nutritifs admis
@@ -4495,7 +4502,7 @@ Acide nicotinique
 Nicotinamide
 Acide pantothénique
 D-pantothénate de calcium
-95
+96
 
 Nouvelle teneur selon le ch. II de l'O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1997).
@@ -4724,7 +4731,7 @@ Zéaxanthine (extrait de tagète)
 Aliments spéciaux
 
 817.022.104
-Annexe 14a96
+Annexe 14a97
 (art. 20a)
 
 Composition essentielle des aliments diététiques destinés à des
@@ -4732,7 +4739,7 @@ fins médicales spéciales
 Les spécifications portent sur les produits prêts à l’emploi qui sont commercialisés
 tels quels ou qui doivent être reconstitués selon les instructions du fabricant.
 
-96
+97
 
 1.
 

@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli alimenti speciali"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20090525-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sugli alimenti speciali
 
 817.022.104
 
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° aprile 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5, e 27 capoverso 3 dell’ordinanza
@@ -1358,12 +1358,18 @@ Le derrate alimentari oggetto delle modifiche di cui alle cifre I e II possono e
 importate, fabbricate e caratterizzate secondo il diritto previgente fino al 31 dicembre 2007. Possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 Disposizione transitoria della modifica del 7 marzo 200866
-Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+1 Le derrate alimentari non conformi alle modifiche del 7 marzo 2008 della presente
+
 ordinanza possono essere importate, fabbricate e caratterizzate sino al 31 marzo
 2010 secondo il diritto anteriore. Possono essere consegnate ai consumatori fino a
 esaurimento delle scorte.
+2 A complemento del capoverso 1, i prodotti con marchi commerciali o nomi di pro-
 
-Disposizione transitoria della modifica dell’11 maggio 200967
+duttori esistenti già prima del 7 marzo 2008, che non sono conformi alla modifica
+del 7 marzo 2008, possono essere consegnati ai consumatori sino al 19 gennaio
+2022.67
+
+Disposizione transitoria della modifica dell’11 maggio 200968
 Le derrate alimentari, che non corrispondono alle disposizioni della modifica
 dell’11 maggio 2009 della presente ordinanza, possono essere importate, fabbricate,
 caratterizzate e consegnate secondo il diritto anteriore sino al 31 ottobre 2012.
@@ -1371,9 +1377,12 @@ caratterizzate e consegnate secondo il diritto anteriore sino al 31 ottobre 2012
 65
 66
 67
+68
 
 RU 2006 4919
 RU 2008 961
+Introdotto dal n. I dell'O del DFI del 17 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 973
 RU 2009 1997
 
 19
@@ -1422,11 +1431,11 @@ Le prescrizioni al numero 21 si riferiscono a proteine il cui indice chimico
 corrisponde a quello delle seguenti proteine di riferimento della FAO/OMS
 (1985).
 
-68
+69
 
 20
 
-Proteina di riferimento68
+Proteina di riferimento69
 
 g/100 g di proteina
 
@@ -1545,17 +1554,17 @@ Manganese
 
 Derrate alimentari e oggetti d'uso
 
-(μg equivalente retinolo)
-(μg)
+(g equivalente retinolo)
+(g)
 (mg equivalente tocoferolo)
 (mg)
 (mg)
 (mg)
 (mg equivalente nicotinamide)
 (mg)
-(μg)
-(μg)
-(μg)
+(g)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1563,8 +1572,8 @@ Derrate alimentari e oggetti d'uso
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1597,7 +1606,7 @@ Derrate alimentari e oggetti d'uso
 
 Alimenti speciali
 
-Allegato 269
+Allegato 270
 (art. 17 cpv. 3 lett. a n. 1, b e c, cpv. 4 lett. a e b, art. 17a cpv. 3 lett. b)
 
 Requisiti della composizione di alimenti per lattanti
@@ -1619,7 +1628,7 @@ al massimo
 
 Proteine
 Definizioni
-Tenore di proteine = Tenore di azoto × 6,25.
+Tenore di proteine = Tenore di azoto  6,25.
 
 22
 
@@ -1645,7 +1654,7 @@ uguale a 3, a condizione che l’idoneità del prodotto per le particolari esige
 base alle raccomandazioni riconosciute emanate da cerchie specializzate
 relative alla pianificazione e all’esecuzione di questo genere di studi.
 
-69
+70
 
 Nuovo testo giusta il n. III cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 961).
 
@@ -1969,11 +1978,11 @@ Fosforo (mg)
 Magnesio (mg)
 Ferro (mg)
 Zinco (mg)
-Rame (μg)
-Iodio (μg)
-Selenio (μg)
-Manganese (μg)
-Fluoro (μg)
+Rame (g)
+Iodio (g)
+Selenio (g)
+Manganese (g)
+Fluoro (g)
 
 per 100 kcal
 
@@ -2081,17 +2090,17 @@ Vitamine
 per 100 kJ
 Minimo
 
-Vitamina A (μg-RE)70
+Vitamina A (g-RE)71
 14
-Vitamina D (μg)71
+Vitamina D (g)72
 0,25
-Vitamina B1 (tiamina) (μg) 14
-Vitamina B2 (riboflavina) (μg)19
-Niacina (μg)72
+Vitamina B1 (tiamina) (g) 14
+Vitamina B2 (riboflavina) (g)19
+Niacina (g)73
 72
-70
 71
 72
+73
 
 28
 
@@ -2121,7 +2130,7 @@ Massimo
 1500
 
 ER = equivalente retinolo, tutti trans
-Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 UI di vitamina D
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 g = 400 UI di vitamina D
 Niacina preformata
 
 817.022.104
@@ -2131,14 +2140,14 @@ Alimenti speciali
 per 100 kJ
 Minimo
 
-Acido pantotenico (μg)
-Vitamina B6 (μg)
-Biotina (μg)
-Acido folico (μg)
-Vitamina B12 (μg)
+Acido pantotenico (g)
+Vitamina B6 (g)
+Biotina (g)
+Acido folico (g)
+Vitamina B12 (g)
 Vitamina C (mg)
-Vitamina K (μg)
-Vitamina E (mg-α-TE)73
+Vitamina K (g)
+Vitamina E (mg--TE)74
 
 12
 
@@ -2168,7 +2177,7 @@ acido linoleico, corretto
 per tenere
 conto dei
 legami
-doppi74, ma
+doppi75, ma
 in nessun
 caso inferiore
 a 0,1 mg/
@@ -2202,7 +2211,7 @@ acido linoleico, corretto
 per tenere
 conto dei
 legami
-doppi75, ma
+doppi76, ma
 in nessun
 caso inferiore
 a 0,5 mg/
@@ -2218,17 +2227,17 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-73
 74
-
 75
 
 76
-77
 
-Valore massimo76
+77
+78
 
 Valore massimo77
+
+Valore massimo78
 
 (mg/100 kJ)
 
@@ -2246,7 +2255,7 @@ Valore massimo77
 0,50
 1,00
 
-α-TE = equivalente d-α-tocoferolo
+-TE = equivalente d--tocoferolo
 0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
 1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
 (20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
@@ -2264,7 +2273,7 @@ La concentrazione globale di nucleotidi non deve superare 1,2 mg/100 kJ
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 2a78
+Allegato 2a79
 (art. 17 cpv. 3 lett. c)
 
 Specificazione relativa al tenore di proteine, alla fonte proteica e
@@ -2275,7 +2284,7 @@ inferiore a 0,56 g/100 kJ (2,25 g/100 kcal)
 1
 
 Tenore di proteine
-Tenore di proteine = Tenore di azoto × 6,25.
+Tenore di proteine = Tenore di azoto  6,25.
 Almeno
 0,44 g/100 kJ
 (1,86 g/100 kcal)
@@ -2324,7 +2333,7 @@ una denaturazione delle proteine inferiore al 70 per cento; e
 
 un tenore massimo di ceneri del 3,5 per cento.
 
-78
+79
 
 30
 
@@ -2399,7 +2408,7 @@ Per 100 kcal
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 379
+Allegato 380
 (art. 17 cpv. 3 lett. e, 17a cpv. 4, 18 cpv. 2 lett. d e 18a cpv. 4)
 
 Sostanze nutritive ammesse negli alimenti per lattanti e negli
@@ -2475,7 +2484,7 @@ DL- alfa-Tocoferolo
 D-alfa-Tocoferilacetato
 DL-alfa-Tocoferilacetato
 
-79
+80
 
 32
 
@@ -2607,7 +2616,7 @@ Alimenti speciali
 817.022.104
 
 3. Aminoacidi e altri composti azotati
-L-Arginina e suo cloridrato80
+L-Arginina e suo cloridrato81
 L-Cistina e il suo cloridrato
 L-Istidina e il suo cloridrato
 L-Isoleucina e il suo cloridrato
@@ -2636,7 +2645,7 @@ Citrato di colina
 Tartrato di colina
 Inositolo
 
-80
+81
 
 La L-Arginina e il suo cloridrato sono impiegati unicamente nella fabbricazione
 di alimenti per lattanti di cui all’art. 17 cpv. 3 lett. c.
@@ -2647,7 +2656,7 @@ di alimenti per lattanti di cui all’art. 17 cpv. 3 lett. c.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 481
+Allegato 482
 (art. 17a cpv. 5)
 
 Indicazioni nutrizionali e sulla salute per gli alimenti per lattanti
@@ -2692,7 +2701,7 @@ alimentazione dei lattanti e conforme alle
 condizioni di cui all’allegato 2
 143 Nucleotidi
 
-81
+82
 
 36
 
@@ -2745,7 +2754,7 @@ vanno presentati dati oggettivi e scientificamente dimostrati.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 582
+Allegato 583
 (art. 18 cpv. 2 lett. a n. 1 e b nonché art. 18a cpv. 3 lett. c)
 
 Requisiti della composizione degli alimenti di proseguimento
@@ -2765,7 +2774,7 @@ al massimo
 (70 kcal/100 ml)
 
 Proteine
-Tenore di proteine = Tenore di azoto × 6,25.
+Tenore di proteine = Tenore di azoto  6,25.
 
 21
 
@@ -2802,7 +2811,7 @@ possibile sommare i tenori di metionina e cistina se il rapporto fra metionina
 e cistina non è superiore a 3. È possibile sommare i tenori di fenilanina e di
 tirosina se il rapporto fra tirosina e fenilanina non è superiore a 2.
 
-82
+83
 
 38
 
@@ -3005,11 +3014,11 @@ Fosforo (mg)
 Magnesio (mg)
 Ferro (mg)
 Zinco (mg)
-Rame (μg)
-Iodio (μg)
-Selenio (μg)
-Manganese (μg)
-Fluoro (μg)
+Rame (g)
+Iodio (g)
+Selenio (g)
+Manganese (g)
+Fluoro (g)
 
 per 100 kcal
 
@@ -3129,42 +3138,42 @@ Minimo
 
 per 100 kcal
 
-Vitamina A (μg-RE)83
+Vitamina A (g-RE)84
 14
 43
 0,25
 0,75
-Vitamina D (μg)84
-Vitamina B1 (Tiamina) (μg)
+Vitamina D (g)85
+Vitamina B1 (Tiamina) (g)
 14
 72
-Vitamina B2 (Riboflavina) (μg) 19
+Vitamina B2 (Riboflavina) (g) 19
 95
-Niacina (μg)85
+Niacina (g)86
 72
 375
-Acido pantotenico (μg)
+Acido pantotenico (g)
 95
 475
-Vitamina B6 (μg)
+Vitamina B6 (g)
 9
 42
 0,4
 1,8
-Biotina (μg)
-Acido folico (μg)
+Biotina (g)
+Acido folico (g)
 2,5
 12
-Vitamina B12 (μg)
+Vitamina B12 (g)
 0,025
 0,12
 2,5
 7,5
 Vitamina C (mg)
-Vitamina K (μg)
+Vitamina K (g)
 1
 6
-Vitamina E (mg-α-TE)86
+Vitamina E (mg--TE)87
 0,5/g
 1,2
 acidi grassi
@@ -3176,20 +3185,20 @@ corretto per
 tenere
 conto dei
 legami
-doppi87,ma
+doppi88,ma
 in nessun
 caso
 inferiore a
 0,1 mg/
 100 kJ
 disponibili
-83
 84
 85
 86
 87
-
 88
+
+89
 
 42
 
@@ -3228,7 +3237,7 @@ acido linoleico, corretto
 per tenere
 conto dei
 legami
-doppi88, ma
+doppi89, ma
 in nessun
 caso inferiore
 a 0,5 mg/
@@ -3236,9 +3245,9 @@ a 0,5 mg/
 disponibili
 
 ER = equivalente retinolo, tutti trans
-Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 μg = 400 UI di vitamina D
+Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 g = 400 UI di vitamina D
 Niacina preformata
-α-TE = equivalente d-α-tocoferolo
+-TE = equivalente d--tocoferolo
 0,5 mg α-TE/1 g acido linoleico (18:2n-6); 0,75 mg α-TE/1 g α-acido linoleico (18:3n-3);
 1,0 mg α-TE/1 g acido arachidonico (20:4n-6); 1,25 mg α-TE/1 g acido eicosapentaenoico
 (20:5n-3); 1,5 mg α-TE/1 g acido docosaesaenoico (22:6n-3)
@@ -3261,12 +3270,12 @@ adenosina-5’ monofosfato
 guanosina-5’ monofosfato
 inosina-5’ monofosfato
 
-89
 90
-
-Valore massimo89
+91
 
 Valore massimo90
+
+Valore massimo91
 
 (mg/100 kJ)
 
@@ -3293,7 +3302,7 @@ La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ (5 mg/100
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 691
+Allegato 692
 (art. 18a cpv. 5 e 19 cpv. 10)
 
 Valori di riferimento per la caratterizzazione del valore nutritivo
@@ -3326,34 +3335,34 @@ Rame
 Magnesio
 Manganese
 
-91
+92
 
 44
 
 Valore di riferimento
 
-(μg)
-(μg)
+(g)
+(g)
 (mg TE)
-(μg)
+(g)
 (mg)
 (mg)
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
-(μg)
-(mg)
-(mg)
+(g)
 (mg)
 (mg)
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(mg)
+(mg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -3578,7 +3587,7 @@ Vitamine
 61
 
 Gli alimenti per lo svezzamento a base di cereali devono presentare un
-tenore di tiamina pari almeno a 12,5 μg/100 kJ (50 μg/100 kcal).
+tenore di tiamina pari almeno a 12,5 g/100 kJ (50 g/100 kcal).
 
 62
 
@@ -3771,7 +3780,7 @@ vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ
 
 Vitamina A
 Nel succo di verdura il tenore di vitamina A del prodotto finito non deve
-essere inferiore a 25 μg ER/100 kJ (100 μg ER/100 kcal)92. La vitamina A
+essere inferiore a 25 g ER/100 kJ (100 g ER/100 kcal)93. La vitamina A
 non può essere aggiunta ad altre pappe di complemento.
 
 53
@@ -3779,7 +3788,7 @@ non può essere aggiunta ad altre pappe di complemento.
 Vitamina D
 La vitamina D non può essere aggiunta ad altre pappe di complemento.
 
-92
+93
 
 50
 
@@ -3957,7 +3966,7 @@ Derrate alimentari e oggetti d'uso
 
 Alimenti speciali
 
-Allegato 1093
+Allegato 1094
 (art. 19 cpv. 6)
 
 Quantità massime di vitamine, sali minerali e oligoelementi
@@ -4026,7 +4035,7 @@ Valore massimo applicabile alle derrate alimentari a base di cereali trasformate
 Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 3 lett. a e b
 Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 3 lett. d
 
-93
+94
 
 Nuovo testo giusta il n. III cpv. 2 dell’O del DFI del 7 mar. 2008 (RU 2008 961).
 
@@ -4114,7 +4123,7 @@ ambito anaerobico.
 
 Osservazioni
 
-Allegato 1294
+Allegato 1295
 (art. 20 cpv. 7 e 13)
 
 817.022.104
@@ -4145,7 +4154,7 @@ per 100 ml
 
 D-ribosio
 
-94
+95
 
 300–1000 mg/giorno
 
@@ -4303,7 +4312,7 @@ Osservazioni
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1395
+Allegato 1396
 (art. 20 cpv. 7 e 8, 21 cpv. 4, 22 cpv. 3, 4 e 5, 22a cpv. 4 e 22b cpv. 5)
 
 Vitamine, sali minerali e altre sostanze nutritive
@@ -4314,7 +4323,7 @@ Dose giornaliera ammessa per gli adulti
 
 Vitamine
 Vitamina A
-β-carotene (provitamina A)
+-carotene (provitamina A)
 Vitamina D
 Vitamina E
 Vitamina C
@@ -4328,9 +4337,9 @@ Vitamina B12
 Biotina
 Acido pantotenico
 
-800 μg
+800 g
 4,8 mg
-5 μg
+5 g
 12 mg
 80 mg
 75 μg
@@ -4338,9 +4347,9 @@ Acido pantotenico
 1,4 mg
 16 mg
 1,4 mg
-200 μg
-2,5 μg
-50 μg
+200 g
+2,5 g
+50 g
 6 mg
 
 Sali minerali e oligoelementi
@@ -4363,12 +4372,12 @@ Cloruro
 14 mg
 375 mg
 10 mg
-150 μg
-55 μg
+150 g
+55 g
 1 mg
 2 mg
-40 μg
-50 μg
+40 g
+50 g
 2000 mg
 800 mg
 
@@ -4376,7 +4385,7 @@ Altre sostanze nutritive
 Coenzima Q 10
 Isoflavoni
 Carotenoide luteina
-95
+96
 
 60
 
@@ -4419,7 +4428,7 @@ EPA: acido eicosapentaenoico; DHA: acido docosaesaenoico
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 1496
+Allegato 1497
 (art. 20 cpv. 7 e 9, 20a cpv. 4, 21 cpv. 5, 22 cpv. 6, 22a cpv. 5 e 22b cpv. 6)
 
 Composti autorizzati delle sostanze nutritive
@@ -4453,7 +4462,7 @@ Nicotinamide
 Acido pantotenico
 D-pantotenato di calcio
 D-pantotenato di sodio
-96
+97
 
 62
 
@@ -4674,7 +4683,7 @@ Zeaxantina da tagete
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 14a97
+Allegato 14a98
 (art. 20a)
 
 Composizione essenziale degli alimenti dietetici destinati
@@ -4682,7 +4691,7 @@ a fini medici speciali
 Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati in
 quanto tali o ricostituiti secondo le istruzioni del fabbricante.
 
-97
+98
 
 68
 
@@ -5203,19 +5212,12 @@ Potassio (mg)
 
 19
 
-Calcio (mg)
-Fosforo (mg)
-
 70
 a
 
-a
-
 80
-a
 
 295
-a
 
 8,4/12
 
@@ -5275,7 +5277,16 @@ Selenio (μg)
 
 0,6
 
+Calcio (mg)
+Fosforo (mg)
+
+a
+
+a
+
 125
+
+a
 
 60
 
