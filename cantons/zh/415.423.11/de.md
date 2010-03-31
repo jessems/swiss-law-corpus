@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.11"
 title: "Rahmenordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-10-01"
-source: "https://zh.odat.ch/cc/415.423.11-055.html"
+version: "2010-04-01"
+source: "https://zh.odat.ch/cc/415.423.11-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22275"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -140,7 +140,7 @@ Als Prüfung im Sinne dieser Rahmenordnung gilt jeder vorgeschriebene Bestandtei
 
 ###### § 17 Zuständigkeit und Folgen
 
-<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung auf Grund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
 
 <sup>2</sup> Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
 
@@ -160,7 +160,7 @@ Prüfungsergebnisse werden mit den Noten 6 bis 1 bewertet, wobei 6 die beste und
 
 ###### § 21 Betrug
 
-Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und sind allenfalls ausgestellte Ausweise und Datenabschriften für ungültig zu erklären. Wurde auf Grund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und sind allenfalls ausgestellte Ausweise und Datenabschriften für ungültig zu erklären. Wurde aufgrund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 # E. Die Assessmentstufe
 
@@ -170,7 +170,7 @@ Das erste Studienjahr des Bachelorstudiums ist eine so genannte Assessmentstufe.
 
 ###### § 23 Beginn und Dauer
 
-<sup>1</sup> Die Assessmentstufe beginnt im Wintersemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte aus folgenden Gebieten zu erwerben: Betriebswirtschaftslehre, Volkswirtschaftslehre, Informatik, Mathematik, Statistik sowie Formen und Methoden des wissenschaftlichen Arbeitens.
+<sup>1</sup> Die Assessmentstufe beginnt im Herbstsemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte zu erwerben.[^4]
 
 <sup>2</sup> Bis zum vollständigen oder bedingten Bestehen der Assessmentstufe (vgl. § 24) dürfen die Studierenden nur Punkte in Modulen der Assessmentstufe sowie in geeigneten Modulen anderer Studiengänge erwerben.
 
@@ -242,7 +242,7 @@ In begründeten Ausnahmefällen kann die oder der Prüfungsdelegierte eine Frist
 
 <sup>3</sup> Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen Punktzahl gewichteten Durchschnitt der Einzelnoten aller bestandenen benoteten Module der Bachelorstufe, die gemäss Abs. 1 und 2 anrechenbar sind. Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
 
-<sup>4</sup> Für besonders gute Abschlüsse werden auf Grund der erzielten Notendurchschnitte folgende Prädikate verliehen: 5,5 bis 6: summa cum laude (mit Auszeichnung) 5 bis unter 5,5: magna cum laude (sehr gut).
+<sup>4</sup> Für besonders gute Abschlüsse werden aufgrund der erzielten Notendurchschnitte folgende Prädikate verliehen: 5,5 bis 6: summa cum laude (mit Auszeichnung) 5 bis unter 5,5: magna cum laude (sehr gut).
 
 ###### § 32 Ausschluss
 
@@ -287,7 +287,7 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 ###### § 39 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Lizenziat nach der Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^4] noch wie folgt erwerben:
+<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Lizenziat nach der Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^5] noch wie folgt erwerben:
 
 <sup>2</sup> Die Teilprüfungen der Vorprüfung (einschliesslich möglicher Verschiebungen oder Wiederholungen) können noch wie folgt absolviert werden:
 
@@ -297,17 +297,18 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 <sup>3</sup> Das Lizenziat nach alter Ordnung muss bis spätestens 30. April 2010 abgeschlossen sein.
 
-<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001[^4] begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Rahmenordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
+<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001[^5] begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Rahmenordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
 
-<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001[^4] abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Lizenziatsabschluss nach alter Ordnung gemäss Abs. 3.
+<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001[^5] abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Lizenziatsabschluss nach alter Ordnung gemäss Abs. 3.
 
 ###### § 40 Inkraftsetzung
 
-<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^4] grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Lizenziat gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
+<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^5] grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Lizenziat gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
 
-<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Ökonomie gelten ferner die Bestimmungen der PPO 2001[^4] für das Doktorat in Ökonomie weiter.
+<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Ökonomie gelten ferner die Bestimmungen der PPO 2001[^5] für das Doktorat in Ökonomie weiter.
 
 [^1]: OS 59, 197.
 [^2]: Fassung gemäss URB vom 18. September 2006 (OS 61, 357). In Kraft seit 1. Oktober 2006.
 [^3]: LS 415.111.7.
-[^4]: LS 415.423.1.
+[^4]: Fassung gemäss URB vom 8. März 2010 (OS 65, 159). In Kraft seit 1. April 2010.
+[^5]: LS 415.423.1.
