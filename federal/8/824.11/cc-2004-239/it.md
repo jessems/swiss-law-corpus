@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20090401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20090401-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 1° aprile 2009)
+del 15 aprile 2004 (Stato 1° aprile 2010)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19961 sul servizio
@@ -24,7 +24,7 @@ ordina:
 Art. 1
 
 Importo per le piccole spese personali
-(art. 29 cpv. 1 lett. a della legge del 6 ott. 19952 sul servizio civile, LSC)
+(art. 29 cpv. 1 lett. a LSC2)
 
 L’istituto d’impiego versa per ogni giorno computabile un importo di 5 franchi per
 le piccole spese alla persona che presta servizio.
@@ -36,47 +36,51 @@ Abiti e scarpe da lavoro speciali necessari
 Se l’impiego richiede abiti e scarpe da lavoro speciali, l’istituto d’impiego versa alla
 persona che presta servizio un’indennità di 60 franchi per 26 giorni di servizio
 computabili, ma al massimo 240 franchi per impiego.
-Art. 3
+Art. 33
 
 Vitto
-(art. 29 cpv. 1 lett. c LSC, art. 53 cpv. 1 lett. a OSCi)
+(art. 29 cpv. 1 lett. c LSC)
 
-1 Se la persona che presta servizio consuma i pasti al proprio alloggio, l’istituto
-d’impiego le versa per ogni giorno di servizio computabile:
+1 Se
 
+la persona che presta servizio civile consuma i pasti al proprio alloggio,
+l’istituto d’impiego le versa per ogni giorno di servizio computabile:
 a.
 
-4 franchi per la colazione;
+3,50 franchi per la colazione;
 
 b.
 
-9 franchi per il pranzo;
+10 franchi per il pranzo;
 
 c.
 
-7 franchi per la cena.
+8 franchi per la cena.
 
-2 Se la persona che presta servizio non può consumare i pasti al proprio alloggio
+2 Se la persona che presta servizio civile non può consumare i pasti al proprio allog-
 
-durante i giorni di lavoro, l’istituto d’impiego le versa per ogni giorno di servizio
+gio durante i giorni di lavoro, l’istituto d’impiego le versa per ogni giorno di servizio
 computabile:
 a.
 
-9 franchi per la colazione;
+8 franchi per la colazione;
 
 b.
 
-17 franchi per il pranzo;
+19 franchi per il pranzo;
 
 c.
 
-13 franchi per la cena.
+15 franchi per la cena.
 
 RU 2004 2083
 1
 RS 824.01
 2
-RS 824.0
+LF del 6 ott. 1995 sul servizio civile (RS 824.0).
+3
+Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2009
+(RU 2009 1127).
 
 1
 
@@ -87,14 +91,14 @@ Prestazione di lavoro di pubblico interesse
 3 Per i corsi d’introduzione di un giorno predisposti dall’organo d’esecuzione del
 
 servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
-non versa alla persona che presta servizio civile altre indennità per il vitto.3
-Art. 4
+non versa alla persona che presta servizio civile altre indennità per il vitto.
+Art. 44
 
 Utilizzazione dell’alloggio privato
-(art. 29 cpv. 1 lett. d LSC, art. 66 cpv. 2 OSCi)
+(art. 29 cpv. 1 lett. d LSC e 66 cpv. 2 OSCi)
 
-L’istituto d’impiego versa per ogni giorno di servizio computabile 10 franchi per
-l’utilizzazione dell’alloggio privato alla persona che presta servizio.
+L’istituto d’impiego versa per ogni giorno di servizio computabile 11,50 franchi per
+l’utilizzazione dell’alloggio privato alla persona che presta servizio civile.
 Art. 5
 
 Tragitto quotidiano per recarsi al lavoro
@@ -104,11 +108,11 @@ Tragitto quotidiano per recarsi al lavoro
 
 la persona che presta servizio utilizza un abbonamento privato, l’istituto
 d’impiego rimborsa le spese in proporzione al costo dell’abbonamento (costo giornaliero dell’abbonamento moltiplicato per il numero di giorni computabili di impiego di servizio civile).
-2 Se la persona che presta servizio deve assolutamente utilizzare il proprio veicolo
+2 Se la persona che presta servizio civile deve assolutamente utilizzare il proprio
 
-privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica di
-50 centesimi.
-Art. 64
+veicolo privato per spostarsi, l’istituto d’impiego le versa un’indennità chilometrica
+di 65 centesimi.5
+Art. 66
 
 Importi relativi agli impieghi all’estero
 (art. 29 cpv. 1 lett. f LSC, art. 65 e 68 OSCi)
@@ -132,12 +136,15 @@ cena).
 tari che operano al suo interno e che si assumono parzialmente o totalmente i costi di
 vitto e altre spese, come anche ai volontari che non ricevono alcuna indennità.
 
-3
 4
+5
+6
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2009
+Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
+(RU 2009 1127).
+Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
 (RU 2009 1127).
 Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
 
@@ -149,7 +156,7 @@ Art. 7
 
 Diritto vigente: abrogazione
 
-L’ordinanza del DFE del 15 luglio 19925 sull’esecuzione della prestazione di lavoro
+L’ordinanza del DFE del 15 luglio 19927 sull’esecuzione della prestazione di lavoro
 degli obiettori di coscienza (OPL-DFE) è abrogata.
 Art. 8
 
@@ -157,7 +164,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-5
+7
 
 [RU 1992 1537]
 
