@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108120/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/108124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ BGS 111.1
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
 
 932.11
 §2
@@ -57,37 +57,46 @@ c) Versicherungsausweis;
 d) Erklärung über die Schiesspraxis.2)
 2
 Bei Bedarf können weitere sachdienliche Unterlagen eingefordert werden, wie Bescheinigungen betreffend Handlungsfähigkeit (Handlungsfähigkeitszeugnis) oder Niederlassung (Wohnsitzbescheinigung), Strafregisterauszug und Zeugnis des Kantonsarztes.
-§ 2bis 2)
+§ 2bis
 Anerkennung von Jagdprüfungen
 1
-Für die Erteilung eines Jagdpatents anerkannt werden alle in der
-Schweiz erworbenen kantonalen Jagdprüfungen. Im Ausland erworbene
-Jagdprüfungen können anerkannt werden, wenn die Anforderungen der abgelegten Prüfung einer schweizerischen Prüfung gleichwertig sind. Die Dokumentation der Gleichwertigkeit obliegt der gesuchstellenden Person.
+Für die Erteilung eines Jagdpatents anerkannt werden grundsätzlich
+alle in der Schweiz bestandenen kantonalen Jagdprüfungen. Eine im Ausland
+bestandene Jagdprüfung wird anerkannt, wenn die abgelegte Prüfung inhaltlich
+und im Umfang der Zuger Jagdausbildung und -prüfung gleichwertig ist und
+ein Kenntnisnachweis über die Zuger Jagd erfolgreich abgelegt wurde. Die Dokumentation der Gleichwertigkeit obliegt der gesuchstellenden Person.3)
 2
-Für die Erteilung einer Gastkarte anerkannt werden alle im In- und Ausland erworbenen Jagdprüfungen, die eine Schiessprüfung beinhaltet haben.
-Teilnehmerinnen und Teilnehmer am Zuger Jagdlehrgang mit bestandener
-Schiessprüfung sind während ihrer Lehrgangsausbildung ebenfalls berechtigt, Gastkarten mit der Waffe zu lösen.
+Für die Erteilung einer Gastkarte mit Waffe anerkannt werden alle im
+In- und Ausland bestandenen Jagdprüfungen. Teilnehmerinnen und Teilnehmer
+am Zuger Jagdlehrgang mit bestandener Schiessprüfung sind während ihrer
+Lehrgangsausbildung ebenfalls berechtigt, Gastkarten mit der Waffe zu lösen.3)
 3
 Die Gültigkeit einer anerkannten Jagdprüfung verfällt, wenn kein Nachweis erbracht werden kann, dass die gesuchstellende Person innerhalb den
-vergangenen zehn Jahren die Jagd aktiv ausgeübt hat.
+vergangenen zehn Jahren die Jagd aktiv ausgeübt hat.2)
+4
+Erfüllt eine von der gesuchstellenden Person bestandene Jagdprüfung
+die Anforderungen nach Abs. 1 nicht vollumfänglich, so können die fehlenden Teile ergänzt werden. Das Amt für Fischerei und Jagd legt Art und
+Umfang der Ergänzung im Einzelfall und unter Berücksichtigung der nach
+der Prüfung erworbenen Jagdpraxis fest.3)
 §3
 Dokumentierung
 1
 Jeder Jäger muss im Zeitpunkt der Patenterteilung im Besitze der folgenden Unterlagen sein:
-a) Jagdgesetzgebung des Bundes;
-b) Jagdgesetzgebung des Kantons;
-c) Jagdgebietskarte.
-2
-Das Amt für Fischerei und Jagd1) kann den Patentinhabern weitere sachdienliche Unterlagen abgeben.
+Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+3)
+Fassung gemäss Änderung vom 15. Dez. 2009 (GS 30, 395); in Kraft am 1. April 2010.
 1)
 2)
 
 2
 
-Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
-
 932.11
+a) Jagdgesetzgebung des Bundes;
+b) Jagdgesetzgebung des Kantons;
+c) Jagdgebietskarte.
+2
+Das Amt für Fischerei und Jagd1) kann den Patentinhabern weitere sachdienliche Unterlagen abgeben.
 § 41)
 Gastkarte mit und ohne Waffe
 1
@@ -123,19 +132,6 @@ Haupt, Geweih, aufgebrochen)
 b) Niederwildjagd
 Fr. 160.–2) zuzüglich Fr. 150.– je Berechtigung zum Abschuss
 eines Rehwildes
-c) Winterjagd auf Wasserwild
-Fr. 80.–
-d) Winterjagd auf Haarraubwild
-Fr. 60.–2)
-e) Gastkarten mit Waffe
-Fr. 40.– / Folgekarte Fr. 30.–1)
-f) Gastkarten ohne Waffe
-Fr. 20.–1)
-g) Saisonkarte ohne Waffe
-Fr. 40.– pro Patentart1)
-2
-Patentinhaber bezahlen nach Massgabe des bezogenen Patentes zusätzlich einen Hege- und Wildschadenbeitrag von Fr. 25.– bis Fr. 50.– pro Jahr.
-Die übrigen Gebühren werden in den Jagdbetriebsvorschriften festgelegt.
 1)
 2)
 
@@ -143,9 +139,23 @@ Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 20
 Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 771); in Kraft am 1. Jan. 2009.
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
 
 932.11
+c) Winterjagd auf Wasserwild
+Fr. 80.–
+d) Winterjagd auf Haarraubwild
+Fr. 60.–1)
+e) Gastkarten mit Waffe
+Fr. 40.– / Folgekarte Fr. 30.–2)
+f) Gastkarten ohne Waffe
+Fr. 20.–2)
+g) Saisonkarte ohne Waffe
+Fr. 40.– pro Patentart2)
+2
+Die Gebühren für Jagdpatente für ausserordentliche Hege- und Reduktionsabschüsse betragen maximal Fr. 50.–.3)
+3
+Die Gebühren nach Abs. 1 und 2 werden jährlich an die Teuerung angepasst.3)
 §7
 Rückerstattung
 Wer sein Jagdpatent vor Eröffnung der Jagd freiwillig der Ausgabestelle
@@ -157,39 +167,42 @@ Jagdausübung
 1
 In folgenden Gebieten ist die Jagd verboten:
 a) in den Schongebieten (§ 25);
-b) innerhalb der in der Jagdgebietskarte verzeichneten Siedlunsgebiete sowie im vorgelagerten Seegebiet von 200 m;1)
+b) innerhalb der in der Jagdgebietskarte verzeichneten Siedlunsgebiete sowie im vorgelagerten Seegebiet von 200 m;4)
 c) in bewohnten Gebäuden sowie in deren Umkreis von 100 m, sofern nicht
 eine Bewilligung des Berechtigten vorliegt;
 d) im Umkreis von 100 m um Kirchen und Friedhöfe;
 e) innerhalb eingefriedeter Anlagen sowie in Baumschulen, Park- und Gartenanlagen, sofern nicht eine Bewilligung des Berechtigten vorliegt.
 2
-… 2)
-§ 91)
+… 5)
+§ 94)
 Zeitliche Einschränkungen
 1
 Die Jagd darf an Jagdtagen zwischen dem Beginn der Morgendämmerung und dem Ende der Abenddämmerung ausgeübt werden.
-2
-In der Nacht ist die Jagd nur mit einer Ausnahmebewilligung der Direktion des Innern3) zulässig. Die Bewilligung kann erteilt werden zur Schadenabwehr sowie aus tierschützerischen oder seuchenpolizeilichen Gründen.
-3
-Die Schussabgabe ist verboten, wenn die Sicht nicht ausreicht, um ein
-Tier richtig anzusprechen.
-§ 10
-Ausnahmen
-Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung
-verendeten Wildes dürfen die zeitlichen und örtlichen Einschränkungen überschritten werden. Schongebiete dürfen jedoch mit der Schusswaffe nur nach
-Absprache mit dem Jagdaufsichtsorgan betreten werden.4)
-Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
-Aufgehoben durch Änderung vom 7. Sept. 1994 (GS 24, 473).
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-4)
+Fassung gemäss Änderung vom 3. Juni 2008 (GS 29, 771); in Kraft am 1. Jan. 2009.
 Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+3)
+Fassung gemäss Änderung vom 15. Dez. 2009 (GS 30, 395); in Kraft am 1. April 2010.
+4)
+Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
+5)
+Aufgehoben durch Änderung vom 7. Sept. 1994 (GS 24, 473).
 1)
 2)
-3)
 
 4
 
 932.11
+2
+In der Nacht ist die Jagd nur mit einer Ausnahmebewilligung der Direktion des Innern1) zulässig. Die Bewilligung kann erteilt werden zur Schadenabwehr sowie aus tierschützerischen oder seuchenpolizeilichen Gründen.
+3
+Die Schussabgabe ist verboten, wenn die Sicht nicht ausreicht, um ein
+Tier richtig anzusprechen.
+
+§ 10
+Ausnahmen
+Für die Nachsuche, die Abgabe des Fangschusses und die Behändigung
+verendeten Wildes dürfen die zeitlichen und örtlichen Einschränkungen überschritten werden. Schongebiete dürfen jedoch mit der Schusswaffe nur nach
+Absprache mit dem Jagdaufsichtsorgan betreten werden.2)
 § 11
 Jagdmethoden
 1
@@ -198,10 +211,10 @@ a) Für die Hirschjagd: die Pirsch und der Ansitz bzw. Anstand als Einzeljagden 
 b) für die Niederwildjagd: die Pirsch, der Ansitz bzw. Anstand und die Fallenjagd als Einzeljagden ohne Hund; die Stöberjagd (laute Jagd) und die
 Suchjagd auf offenem Feld als Einzeljagden mit Hund; die Drückjagd als
 Gruppenjagd ohne Hund; die laute Jagd (Stöbern) und Brackieren als
-Gruppenjagd mit Hund sowie die Baujagd als Einzel- oder Gruppenjagd;1)
+Gruppenjagd mit Hund sowie die Baujagd als Einzel- oder Gruppenjagd;2)
 c) für die Winterjagd auf Wasserwild: die Pirsch und der Ansitz bzw. Anstand;
 d) für die Winterjagd auf Haarraubwild: die Pirsch, der Ansitz bzw. Anstand
-und die Fallenjagd als Einzeljagden ohne Hund; die Baujagd als Einzeloder Gruppenjagd sowie die Drückjagd als Gruppenjagd ohne Hund.1)
+und die Fallenjagd als Einzeljagden ohne Hund; die Baujagd als Einzeloder Gruppenjagd sowie die Drückjagd als Gruppenjagd ohne Hund.2)
 2
 Die Verwendung akustischer, optischer oder geruchlicher Lockmittel ist
 im Rahmen der bundesrechtlichen Vorschriften zulässig.
@@ -213,9 +226,20 @@ jagende Gruppe höchstens sechs Jäger umfassen. Bis zu zwei Gastkarteninhaber w
 2
 Für die Drückjagd auf Hirsche kann die maximale Gruppengrösse nach
 Massgabe der ausgegebenen Patente und des Jagdgebiets durch die Direktion
-des Innern beschränkt werden.1)
+des Innern beschränkt werden.2)
+1)
+2)
+
+Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+
+5
+2. A. – 1. 4. 2010 – 10
+
+932.11
 3
 Die Direktion des Innern kann bei Bedarf die Übertragung von Abschusskontingenten einschränken.
+
 § 131)
 Munition und Schusswaffen
 1
@@ -225,14 +249,6 @@ werden.
 2
 Bei den übrigen mit Schusswaffen betriebenen Jagden dürfen nur Flinten mit Kaliber 12 und 16 verwendet werden. Der maximal erlaubte Schrotdurchmesser beträgt 4,1 mm; Postenschrote oder Flintenlaufgeschosse dürfen
 nur für die Bejagung von Wildschweinen verwendet werden.
-1)
-
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
-
-5
-2. A. – 1. 1. 2009 – 6
-
-932.11
 3
 Zur Abgabe des Fangschusses aus naher Distanz dürfen auch Faustfeuerwaffen sowie Fangschussgeber verwendet werden.
 4
@@ -241,8 +257,7 @@ beim Ansitz während der Haarraubwildjagd erlauben. Zugelassen werden
 darf nur der Schuss aus dem Schrotlauf.
 5
 Für die Funktionstüchtigkeit und Betriebssicherheit der auf der Jagd verwendeten Waffen ist die jagdausübende Person verantwortlich.
-
-§§ 14 und 151)
+§§ 14 und 152)
 § 16
 Fallen
 1
@@ -260,41 +275,40 @@ Jagdhunde
 1
 Folgende Jagdhunde sind zugelassen:
 a) spurlaute Jagdgebrauchshunde für die Niederwildjagd;
-b) auf Schweiss; erfolgreich geprüfte Hunde für die Nachsuche (Mindeststandard: TKJ 500-m-Übernachtfährte);2)
-c) apportiertüchtige Hunde für die Jagd auf Flugwild;2)
-d) Bodenhunde für die Winterjagd auf Haarraubwild.
-2
-Innerhalb einer Zone von 200 m entlang einer Schongebietsgrenze dürfen Jagdhunde nicht von der Leine gelassen werden. Während der Jagd sind
-Jagdhunde vor und nach ihrem jagdlichen Einsatz an der Leine zu führen.2)
-3
-Je Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am
-Bau darf gleichzeitig nur ein Hund zum Einsatz gelangen.2)
-4
-Das Amt für Fischerei und Jagd kann Jägern die Bewilligung erteilen,
-ihre Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen
-im Jagdgebiet nach Wild suchen zu lassen.3)
-Aufgehoben durch Änderung vom 18. Mai 2004 (GS 28, 155).
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
-3)
-Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
+b) auf Schweiss; erfolgreich geprüfte Hunde für die Nachsuche (Mindeststandard: TKJ 500-m-Übernachtfährte);1)
 1)
 2)
 
 6
 
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+Aufgehoben durch Änderung vom 18. Mai 2004 (GS 28, 155).
+
 932.11
-§ 181)
+c) apportiertüchtige Hunde für die Jagd auf Flugwild;1)
+d) Bodenhunde für die Winterjagd auf Haarraubwild.
+2
+Innerhalb einer Zone von 200 m entlang einer Schongebietsgrenze dürfen Jagdhunde nicht von der Leine gelassen werden. Während der Jagd sind
+Jagdhunde vor und nach ihrem jagdlichen Einsatz an der Leine zu führen.1)
+3
+Je Patentinhaber darf höchstens ein Jagdhund eingesetzt werden. Am
+Bau darf gleichzeitig nur ein Hund zum Einsatz gelangen.1)
+4
+Das Amt für Fischerei und Jagd kann Jägern die Bewilligung erteilen,
+ihre Hunde zwecks Anlernung oder Prüfung in den ersten drei Augustwochen
+im Jagdgebiet nach Wild suchen zu lassen.2)
+§ 183)
 § 19
 Jagd auf Wasserwild
 1
 Bei der Jagd auf Wasserwild muss durch die jagdausübende Person
 sichergestellt werden, dass das beschossene Wild sicher und möglichst rasch
-geborgen werden kann.2)
+geborgen werden kann.1)
 2
 Für die Fahrt ins Jagdgebiet dürfen Ruderboote mit Aussenbordmotor
 benützt werden. Der Motor ist während der Jagdausübung aufzuklappen.
 § 20
-Motorfahrzeuge2)
+Motorfahrzeuge1)
 1
 Motorfahrzeuge sind vor Aufnahme der Jagd zu parkieren.
 2
@@ -308,26 +322,27 @@ der Jagdausübung einen anderen Parkplatz aufzusuchen.
 Schussabgabe und Nachsuche
 1
 Das Wild ist weidgerecht zu erlegen.
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
+3)
+Aufgehoben durch Änderung vom 18. Mai 2004 (GS 28, 155).
+1)
+2)
+
+7
+2. A. – 1. 4. 2010 – 10
+
+932.11
 2
 Auf alles beschossene Wild ist eine zeitgerechte und fachgemässe Nachsuche durchzuführen; der Standplatz und die Schussrichtung sind vor dem
-Verlassen des Standes zu markieren.2)
+Verlassen des Standes zu markieren.1)
 3
-Bei Nachsuchen auf beschossene Säugetiere ist das Resultat der Nachsuche auf eine entsprechende Schussmeldekarte einzutragen.2)
+Bei Nachsuchen auf beschossene Säugetiere ist das Resultat der Nachsuche auf eine entsprechende Schussmeldekarte einzutragen.1)
+
 § 22
 Irrtumsabschüsse
 Wer ein nicht jagdbares Wild erlegt, hat dies unverzüglich der Wildhut
 oder der Polizei zu melden.
-
-1)
-2)
-
-Aufgehoben durch Änderung vom 18. Mai 2004 (GS 28, 155).
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
-
-7
-2. A. – 1. 1. 2009 – 6
-
-932.11
 § 23
 Vorweisung und Rückbehalt von Trophäen
 und anderen tierischen Teilen
@@ -355,24 +370,22 @@ Als Schongebiete werden bezeichnet:
 a) Reussspitz: zwischen Reuss und Lorze, südlich begrenzt durch die
 Strasse von Maschwanden über die Lorze (Pt. 390), über
 Pt. 389 und weiter bis zur Reuss;
+1)
+
+8
+
+Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
+
+932.11
 b) Hammer:
+
 südlich der Nationalstrasse 4 bis zum Siedlungsgebiet der
 Gemeinde Cham, zwischen Sinser- und Knonauerstrasse;
 c) Zugersee: Westliches Ufer,
 zwischen Zugersee (200 m östlich der Uferlinie) und der
 Strasse Fänn–Risch–Zwijeren–Dersbach–Cham, nördlich
 begrenzt durch den Dersbach, südlich begrenzt durch die
-Kantonsgrenze ZG/LU;2)
-
-1)
-2)
-
-8
-
-Fassung gemäss Änderung vom 18. Mai 2004 (GS 28, 155); in Kraft am 10. Juli 2004.
-Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
-
-932.11
+Kantonsgrenze ZG/LU;1)
 Nördliches Ufer,
 zwischen Zugersee (200 m südlich der Uferlinie) und der
 Bahnlinie Zug–Cham, westlich begrenzt durch den Lorzenauslauf, östlich begrenzt durch die Neue Lorze;1)
@@ -402,9 +415,6 @@ Die Direktion des Innern2) sorgt mittels entsprechender Festlegung der
 Jagdzeiten sowie durch Abschussbeschränkung für den Schutz der Mutterund Jungtiere.
 2
 Sie kann bei Bedarf weitere Schutzvorkehren treffen.
-§ 29
-Schalenwildfütterungen
-Schalenwildfütterungen dürfen nur in Absprache mit dem Amt für Fischerei und Jagd2) durchgeführt werden; sie sollen artgerecht und massvoll erfolgen.
 Fassung gemäss Änderung vom 7. Sept. 1994 (GS 24, 473).
 Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 3)
@@ -413,21 +423,24 @@ Aufgehoben durch Änderung vom 23. Febr. 1999 (GS 26, 327); in Kraft am 1. April
 2)
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
 
 932.11
+§ 29
+Schalenwildfütterungen
+Schalenwildfütterungen dürfen nur in Absprache mit dem Amt für Fischerei und Jagd1) durchgeführt werden; sie sollen artgerecht und massvoll erfolgen.
 § 30
 Halten und Aussetzen von Wildtieren
 1
-Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilligung des Amtes für Fischerei und Jagd1) gefangengehalten werden.
+Wildlebende einheimische Säugetiere und Vögel dürfen nur mit Bewilligung des Amtes für Fischerei und Jagd2) gefangengehalten werden.
 2
-Wildlebende Säugetiere und Vögel dürfen nur mit Bewilligung der Direktion des Innern2) ausgesetzt werden.
+Wildlebende Säugetiere und Vögel dürfen nur mit Bewilligung der Direktion des Innern1) ausgesetzt werden.
 3
 Das Aussetzen von Wildtieren zum blossen Zweck der Bejagung ist verboten.
 § 31
 Faunenfremde oder schädliche Tiere
 1
-Die Direktion des Innern2) trifft Massnahmen gegen die Ausbreitung und
+Die Direktion des Innern1) trifft Massnahmen gegen die Ausbreitung und
 Vermehrung von Tieren, die gemäss Art. 8 der Verordnung zum Bundesgesetz
 über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom
 29. Februar 1988 (Jagdverordnung, JSV)3) nicht ausgesetzt werden dürfen.
@@ -449,9 +462,8 @@ Schaden zu ersetzen.
 § 33
 Verwilderte Hauskatzen
 Verwilderte Hauskatzen dürfen innerhalb des Waldareals erlegt werden.
-
+Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 3)
 SR 922.01
 1)
@@ -504,7 +516,7 @@ Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 
 11
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
 
 932.11
 2
@@ -614,7 +626,7 @@ Fr. 200.–
 Fassung gemäss V über die Ämterzuteilung vom 9. Dez. 1998 (GS 26, 251).
 
 13
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
 
 932.11
 d) Wildschweine
@@ -687,4 +699,4 @@ Die Änderungen sind im Reglement aufgenommen; sie werden hier nicht mehr publiz
 2)
 
 15
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 4. 2010 – 10
