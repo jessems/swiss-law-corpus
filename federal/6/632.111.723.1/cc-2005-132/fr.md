@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100301-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er mars 2010)
+du 27 janvier 2005 (Etat le 1er avril 2010)
 
-Le Département fédéral des finances,
+Le Département fédéral des finances (DFF),
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
 sur les contributions à l’exportation1,
 ainsi que d’entente avec le Département fédéral de l’économie,
@@ -191,8 +191,8 @@ fr./100 kg
 656,90
 
 Mise à jour selon le ch. I des O du DFF du 26 fév. 2009 (RO 2009 861), du
-12 fév. 2010 (RO 2010 659) et du 16 mars 2010, en vigueur depuis le 1er mars 2010
-(RO 2010 1267).
+12 fév. 2010 (RO 2010 659), du 16 mars 2010 (RO 2010 1267) et du 13 avril 2010,
+en vigueur depuis le 1er avril 2010 (RO 2010 1599).
 RS 632.10 annexe
 Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
 de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
@@ -400,6 +400,7 @@ ex
 1103. 1199
 ex
 1919
+ex 1104. 1919
 ex
 
 8
@@ -410,6 +411,7 @@ ex
 82.95
 156.73
 43.23
+59.55b
 59.55b
 59.55b
 59.55b
@@ -427,6 +429,7 @@ Sous réserve de l’art. 2, al. 2.
 54.15
 54.15
 54.15
+54.15
 
 632.111.723.1
 
@@ -439,11 +442,11 @@ Pour les exportations vers les Pour les exportations
 Etats membres de l’UE
 vers les autres pays
 
-ex 1104. 1919
+ex
+ex
+
 2913
-ex
 2918
-ex
 3089
 1701. 1200
 9999
@@ -473,7 +476,6 @@ ex
 
 59.55b
 59.55b
-59.55b
 28.80
 0.00
 0.00
@@ -503,27 +505,26 @@ ex
 
 54.15
 54.15
-54.15
 28.80
 0.00
 0.00
 14.65c, d
 18.89c
 0.00
-0.99c
+0.22c
 61.61c
-1.21c
-2.86c
-5.83c
+0.30c
+0.66c
+5.61c
 61.61c
 53.55c
-2.86c
+0.66c
 18.89c
 53.55c
 0.00
 0.00
 0.00
-1.21c
+0.30c
 18.89c
 53.55c
 0.00

@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100301-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° marzo 2010)
+del 27 gennaio 2005 (Stato 1° aprile 2010)
 
-Il Dipartimento federale delle finanze,
+Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
 del 22 dicembre 20041 sui contributi all’esportazione,
 nonché d’intesa con il Dipartimento federale dell’economia,
@@ -153,6 +153,7 @@ BUT
 553.55
 
 4
+
 5
 6
 
@@ -194,7 +195,8 @@ Paesi + aiuto interno
 0.00
 
 Aggiornato dai n. I delle O del DFF del 26 feb. 2009 (RU 2009 861), del 12 feb. 2010
-(RU 2010 659) e del 16 marz. 2010, in vigore dal 1° mar. 2010 (RU 2010 1267).
+(RU 2010 659), del 16 marz. 2010 (RU 2010 1267) e del 13 apr. 2010, in vigore dal
+1° apr. 2010 (RU 2010 1599).
 RS 632.10 all.
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo
 per il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del
@@ -472,14 +474,14 @@ verso altri Paesi
 14.65c, d
 18.89c
 0.00
-0.99c
+0.22c
 61.61c
-1.21c
-2.86c
-5.83c
+0.30c
+0.66c
+5.61c
 61.61c
 53.55c
-2.86c
+0.66c
 
 632.111.723.1
 
@@ -491,7 +493,7 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-6010
+1702. 6010
 6021
 6028
 9019
@@ -533,7 +535,7 @@ verso altri Paesi
 0.00
 0.00
 0.00
-1.21c
+0.30c
 18.89c
 53.55c
 0.00
