@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2010)
+del 14 giugno 2002 (Stato 1° aprile 2010)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -466,8 +466,8 @@ Location Beacon (PLB)/
 art. 7 cpv. 4 lett. e OIT
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFCOM del 19 mag. 2005 (RU 2005 2219).
-Aggiornato giusta il n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2005 5139)
+Aggiornato dal n. I dell’O dell’UFCOM del 21 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2005 5139).
 GU n. L 46 del 17.2.1997. Il testo di questa direttiva è ottenibile presso l’UFCOM,
 rue de l’Avenir 44, casella postale, 2501 Bienne.
 
@@ -528,15 +528,15 @@ Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
 6
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-7
-5
+8
+6
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-10
+11
 Telefonia digitale cellulare
 7
 Telefoni senza filo
-3
+4
 Impianti di radiocomunicazione del servizio di emergenza
 5
 Impianti di ricerca di persona (Pager)
@@ -558,7 +558,7 @@ Wind-Profiler
 3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
 5
-6
+7
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi d’allarme
 6
@@ -569,7 +569,7 @@ Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
 8
 Applicazioni induttive
-6
+7
 5
 Applicazioni senza filo nel settore sanitario
 
@@ -582,12 +582,13 @@ Applicazioni senza filo nel settore sanitario
 Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
-Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229) e dal n. I
-dell'O dell'UFCOM del 30 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6543).
-Le prescrizioni relative alle interfacce sono ottenibili presso l'UFCOM, rue de l’Avenir
-44, casella postale, 2501 Bienne oppure sul sito Internet «www.ufcom.ch» alla rubrica
-«L’UFCOM», e in seguito «Basi legali», «Prassi d’esecuzione», «Apparecchi e impianti»,
-«Prescrizioni tecniche delle interfacce (RIR)».
+Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
+O dell'UFCOM del 30 nov. 2009 (RU 2009 6543) e del 15 mar. 2010, in vigore dal
+1° apr. 2010 (RU 2010 959).
+Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
+comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne, oppure sul sito Internet
+«www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
+d’esecuzione», «Apparecchi e impianti», «Prescrizioni tecniche delle interfacce (RIR)».
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -629,8 +630,8 @@ Radiolocalizzazione (civile)
 
 3
 8
-9
-6
+10
+7
 7
 5
 8
