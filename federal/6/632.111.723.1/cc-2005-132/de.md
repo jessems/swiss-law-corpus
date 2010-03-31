@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100301-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. März 2010)
+vom 27. Januar 2005 (Stand am 1. April 2010)
 
-Das Eidgenössische Finanzdepartement,
+Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
 sowie im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement,
 verordnet:
@@ -195,8 +195,8 @@ EU
 2
 
 Bereinigt gemäss Ziff. I der V des EFD vom 26. Febr. 2009 (AS 2009 861), vom
-12. Febr. 2010 (AS 2010 659) und vom 16. März 2010, in Kraft seit 1. März 2010
-(AS 2010 1267).
+12. Febr. 2010 (AS 2010 659), vom 16. März 2010 (AS 2010 1267) und vom 13. April
+2010, in Kraft seit 1. April 2010 (AS 2010 1599).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 vom 22. Juli 1972 über bestimmte
 landwirtschaftliche Verarbeitungserzeugnisse (SR 0.632.401.2).
@@ -404,6 +404,8 @@ ex 1104. 1919
 ex
 2918
 ex
+3089
+ex
 
 Ansatz in Fr. je 100 kg
 Für Ausfuhren
@@ -424,6 +426,7 @@ nach anderen Ländern
 59.55b
 59.55b
 59.55b
+28.80
 
 215.15
 82.95a
@@ -437,6 +440,7 @@ nach anderen Ländern
 54.15
 54.15
 54.15
+28.80
 
 ?
 
@@ -456,74 +460,6 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
-Für Ausfuhren
-nach anderen Ländern
-
-28.80
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
-28.80
-0.00
-0.00
-14.65c, d
-18.89c
-0.00
-0.99c
-61.61c
-1.21c
-2.86c
-5.83c
-61.61c
-53.55c
-2.86c
-18.89c
-53.55c
-0.00
-0.00
-0.00
-1.21c
-18.89c
-53.55c
-0.00
-0.00
-11.00c
-11.00c
-53.55c
-10.50c
-53.55c
-10.50c
-
-ex
-
-3089
 1701. 1200
 9999
 1702. 1100/1900
@@ -554,8 +490,76 @@ ex
 9010
 9099
 
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+Für Ausfuhren
+nach anderen Ländern
+
+0.00
+0.00
+14.65c, d
+18.89c
+0.00
+0.22c
+61.61c
+0.30c
+0.66c
+5.61c
+61.61c
+53.55c
+0.66c
+18.89c
+53.55c
+0.00
+0.00
+0.00
+0.30c
+18.89c
+53.55c
+0.00
+0.00
+11.00c
+11.00c
+53.55c
+10.50c
+53.55c
+10.50c
+Ansatz
+
 a
 b
+
+c
+
+d
 
 Zur Herstellung von Produkten der Tarifnummer 2103.9000
 1.05
@@ -567,12 +571,6 @@ worden sind, entspricht der Ausfuhrbeitragsansatz dem
 reduzierten Zollansatz.
 In Sirupform
 15.95
-
-Ansatz
-
-c
-
-d
 
 5
 
