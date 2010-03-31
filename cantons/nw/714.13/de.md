@@ -1,182 +1,104 @@
 ---
 jurisdiction: "NW"
 number: "714.13"
-title: "Verordnung über die Fonds des Kantonsspitals"
+title: "Verordnung über den Patientenfonds des Kantonsspitals"
 lang: "de"
-version: "1983-10-10"
-source: "https://www.lexfind.ch/tolv/64623/de"
+version: "2010-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/714.13/versions/753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12419"
-format: "pdf"
+format: "lexwork"
 ---
 
-714.13 Verordnung über die Fonds des Kantonsspitals
-vom 2. Oktober 1967 1
-Der Regierungsrat,
-gestützt auf § 23 der Spitalverordnung vom 3. Juni 1967 2 ,
+714.13
+
+Verordnung<br>über den Patientenfonds des Kantonsspitals
+
+vom 23.03.2010 (Stand 01.04.2010)
+
+Der Regierungsrat von Nidwalden,
+
+gestützt auf Art. 6 Ziff. 7 des Gesetzes vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz)[^1],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+###### § 1 Patientenfonds
 
-§ 1
-1
+<sup>1</sup> Das Kantonsspital führt einen Patientenfonds zur Unterstützung von im Kanton Nidwalden wohnhaften Patientinnen und Patienten des Kantonsspitals Nidwalden sowie der Psychiatrie Obwalden/Nidwalden am Kantonsspital Obwalden.
 
-Geltungsbereich
-Diese Verordnung regelt die Fonds des Kantonsspitals.
+###### § 2 Fondsmittel
 
-2 Die allgemeinen Bestimmungen finden Anwendung, soweit diese Verordnung für einzelne Fonds nicht eine
-abweichende Regelung trifft oder auf besondere Anordnung des Stifters verweist.
+<sup>1</sup> Der Patientenfonds hat ein unantastbares Kapital von Fr. 200'000.–.
 
-§ 2
+<sup>2</sup> Dem Patientenfonds werden zugewiesen:
 
-Fondsmittel
+- 1. die Erträge aus dem Fondsvermögen;
+- 2. Schenkungen, Vermächtnisse und andere Zuwendungen Dritter zugunsten der Patientinnen und Patienten, sofern deren Zweckbestimmung mit den Verwendungszwecken des Patientenfonds übereinstimmt.
 
-1
+###### § 3 Verwendung
 
-Die Fonds des Kantonsspitals umfassen einen unantastbaren und einen verfügbaren Teil.
+<sup>1</sup> Beiträge können ausgerichtet werden an Patientinnen und Patienten, die aufgrund ihrer wirtschaftlichen Lage die finanziellen Folgen einer Erkrankung, eines Unfalls oder einer Geburt nicht oder nur schwer aus eigenen Mitteln bewältigen können, insbesondere für:
 
-2
+- 1. ungedeckte Krankheitskosten wie Behandlungskosten, Selbstbehalte, Franchisen, Krankentransporte;
+- 2. Haushalthilfen, Kinderbetreuung;
+- 3. Kuraufenthalte.
 
-Unantastbar ist jener Teil des Fonds, der gemäss dem Stifterwillen nicht verbraucht werden darf.
+<sup>2</sup> Beiträge können für Aktivitäten zugunsten der Patientinnen und Patienten ausgerichtet werden, insbesondere für Patientenveranstaltungen oder Geschenke bei besonderen Anlässen.
 
-3
+<sup>3</sup> Kinder, die Weihnachten im Kantonsspital verbringen müssen, erhalten ein Geschenk.
 
-Der verfügbare Teil ist nach den Vorschriften dieser Verordnung für den Fondszweck zu verwenden.
+<sup>4</sup> Die Patientinnen und Patienten haben für Beiträge gemäss Abs. 1 der zuständigen Instanz die erforderlichen Auskünfte hinsichtlich ihrer finanziellen Verhältnisse zu erteilen. Beiträge können zusätzlich zu Leistungen der Sozialhilfe ausgerichtet und dürfen nicht als anrechenbares Einkommen berücksichtigt werden. Beiträge aus dem Fonds werden im Übrigen nur gewährt, wenn die Kosten nicht von einer anderen Institution übernommen werden. Zu Unrecht bezogene Beträge sind zurückzuerstatten.
 
-4
+<sup>5</sup> Für Abschreibungen von Spitalforderungen stehen die Fondsmittel nicht zur Verfügung, wenn die Patientin oder der Patient die obgenannten Bedingungen nicht erfüllt.
 
-Unantastbarer und verfügbarer Teil werden in der Spitalrechnung gesondert ausgewiesen.
+###### § 4 Verwaltung
 
-§ 3
+<sup>1</sup> Für die Gewährung von Beiträgen sind zuständig:
 
-Fondsverwaltung
+- 1. die Spitaldirektion für Beiträge bis höchstens Fr. 10'000.–; die Spitaldirektion kann den Sozialdienst ermächtigen, Beiträge bis höchstens Fr. 500.– in eigener Kompetenz zu gewähren;
+- 2. der Spitalrat für Beiträge über Fr. 10'000.–.
 
-1
+<sup>2</sup> Für die Anlage der Fondsmittel und die Rechnungsführung ist die Spitaldirektion zuständig.
 
-Für die Anlage der Fonds und die Verwendung der Mittel ist die Spitalkommission zuständig.
+<sup>3</sup> Die Aufwendungen für die Fondsverwaltung dürfen nicht dem Fonds belastet werden.
 
-2
+<sup>4</sup> Der Fonds ist in der Rechnung des Kantonsspitals gesondert auszuweisen.
 
-Die Rechnungsführung obliegt der Spitalverwaltung.
+<sup>5</sup> Die Spitaldirektion hat den Patientenfonds angemessen bekannt zu machen.
 
-3
+###### § 5 Mittel ausserhalb des Patientenfonds
 
-Für die Fondsverwaltung dürfen die Fonds nicht belastet werden.
+<sup>1</sup> Schenkungen, Vermächtnisse und andere Zuwendungen Dritter, die nicht mit dem Verwendungszweck des Patientenfonds übereinstimmen, werden vom Spitalrat entgegengenommen und als eigener Fonds sinngemäss nach den Bestimmungen dieser Verordnung geführt.
 
-§ 4
+###### § 6 Überführung bisheriger Fonds
 
-Leistungen zu Fürsorgezwecken
+<sup>1</sup> Die folgenden bisher bestehenden Fonds des Kantonsspitals werden aufgehoben und deren Mittel dem Patientenfonds zugewiesen:
 
-1 Gesuche um Leistungen zu Fürsorgezwecken sind in der Regel durch eine sachverständige Vertrauensperson, wie
-Mitglied einer Gemeindebehörde, Fürsorger, Arzt, Geistlicher zu begutachten.
-2 Die Unterstützungen dürfen nicht zur Entlastung von Versicherungen dienen und sollen nicht Personen, die von
-der öffentlichen Fürsorge unterstützt werden, zugutekommen.
-3 Hat der Empfänger oder sein Vertreter eine ihm nicht zukommende Unterstützung absichtlich oder grobfahrlässig
-veranlasst, ist der zu Unrecht bezogene Betrag zurückzuerstatten.
+- 1. der «Allgemeine Freibettenfonds» mit einem unantastbaren Kapital von bisher Fr. 100'000.–;
+- 2. der «Wöchnerinnenfonds» gemäss der Vergabung von Fr. 20'000.– von Elisabeth Lussi-Zumbach in Stans im Jahre 1938 mit einem unantastbaren Kapital von bisher Fr. 55'000.–;
+- 3. der «Pia-Bürgi-Fonds» gemäss der Vergabung von Fr. 2'000.– von Dr. Kuno Bürgi in Stans im Jahre 1954 mit einem unantastbaren Kapital von bisher Fr. 3'000.–;
+- 4. das Geschenkkonto des Kantonsspitals gemäss verschiedenen Spenden.
 
-§ 5
+###### § 7 Aufhebung bisherigen Rechts
 
-Vergabungen
+<sup>1</sup> Die Verordnung vom 2. Oktober 1967 über die Fonds des Kantonsspitals[^2] wird aufgehoben.
 
-1
+###### § 8 Inkrafttreten
 
-Für die Annahme von Vergabungen an bestehende Fonds und an neue Fonds ist die Spitalkommission zuständig.
+<sup>1</sup> Diese Verordnung tritt am 1. April 2010 in Kraft.
 
-2
+A 2010, 562
 
-Die Vergabungen sind im Amtsblatt zu veröffentlichen.
+# Änderungstabelle - Nach Beschluss
 
-II.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.03.2010 | 01.04.2010 | Erlass | Erstfassung | A 2010, 562 |
 
-FREIBETTENFONDS
+# Änderungstabelle - Nach Artikel
 
-§ 6
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.03.2010 | 01.04.2010 | Erstfassung | A 2010, 562 |
 
-Grundsätze
-
-1 Für das Kantonsspital bestehen ein Allgemeiner Freibettenfonds sowie allfällige besondere, mit dem Namen oder
-nach Anordnung des Stifters bezeichnete Freibettenfonds; der Allgemeine Freibettenfonds hat ein unantastbares Kapital
-von Fr. 100 000.-.
-2 Für die Errichtung neuer mit dem Namen oder nach Anordnung des Stifters bezeichneter Freibettenfonds ist eine
-Vergabung von mindestens Fr. 10 000.- erforderlich.
-3
-
-§ 7
-1
-
-1.
-
-Kleinere Vergabungen werden dem verfügbaren Teil des Allgemeinen Freibettenfonds zugewiesen.
-Unterstützungen
-Aus dem verfügbaren Teil der Freibettenfonds werden Unterstützungen an bedürftige Patienten ausgerichtet:
-für die teilweise oder volle Übernahme der Kosten der Allgemeinen Abteilung;
-
-2.
-
-für die teilweise oder volle Übernahme der Kosten einer ambulanten Spitalbehandlung;
-
-3.
-
-in besonderen Fällen für zusätzliche Leistungen, namentlich für die Übernahme der Kosten von Prothesen sowie
-zur Linderung von Notlagen, die sich in der Familie eines Patienten wegen dessen Aufnahme in das Kantonsspital
-ergeben.
-
-2 Besondere Anordnungen der Stifter bei Errichtung der von ihnen gestifteten Freibettenfonds in bezug auf den Kreis
-der Unterstützten und die Art der Unterstützungen bleiben vorbehalten.
-
-III.
-§ 8
-
-BESONDERE FONDS
-Freibettenfonds Beckenried 3
-
-...
-§ 9
-
-Wöchnerinnenfonds
-
-1 Unter der Bezeichnung «Wöchnerinnenfonds» besteht am Kantonsspital ein Fonds, der auf eine Vergabung von Fr.
-20 000.- von Elisabeth Lussi-Zumbach in Stans im Jahre 1938 zurückgeht.
-2
-
-Als unantastbarer Teil wird der Betrag von Fr. 55 000.- festgelegt.
-
-3
-
-Der verfügbare Teil dient dazu, bedürftigen Wöchnerinnen im Kantonsspital Unterstützungen zu gewähren.
-
-§ 10
-
-Pia-Bürgi-Fonds
-
-1 Unter der Bezeichnung «Pia-Bürgi-Fonds» besteht am Kantonsspital ein Fonds, der auf eine Vergabung von Fr.
-2000.- von Dr. Kuno Bürgi in Stans im Jahre 1954 zurückgeht.
-2
-
-Als unantastbarer Teil wird der Betrag von Fr. 3000.- festgelegt.
-
-3 Der verfügbare Teil dient der Weihnachtsbescherung von kranken Kindern im Kantonsspital; sollte der Fonds durch
-Äufnung beträchtlich anwachsen, können die verfügbaren Mittel ausnahmsweise auch für die Weihnachtsbescherung
-bedürftiger erwachsener Patienten verwendet werden.
-4
-
-IV.
-§ 11
-
-Über die Verwendung der Fondsmittel entscheidet der Verwalter nach Anhören der Oberschwester.
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Spitalarmenfonds
-
-Die aus dem bisherigen Spitalarmenfonds vom Kanton übernommenen Mittel werden in den Allgemeinen
-Freibettenfonds übergeführt.
-§ 12
-
-Rechtskraft
-
-1
-
-Diese Verordnung untersteht dem Referendum.
-
-2
-
-Sie tritt mit ihrer Rechtsgültigkeit gemäss Art. 46 des Organisationsgesetzes 4 in Kraft.
+[^1]: NG 714.1
+[^2]: A 1967, 1086, 1310
