@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "172.150"
-title: "Beschluss betreffend Globalbudgets"
+title: "Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/70654/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/70656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13997"
 format: "pdf"
 ---
@@ -12,36 +12,69 @@ format: "pdf"
 172.150
 
 Beschluss
-betreffend Globalbudgets
-vom 2. Dezember 1996
+betreffend die definitive Überführung von
+Dienststellen in die
+Wirkungsorientierte Verwaltungsführung
+sowie die Rückführung von Dienststellen
+in das konventionelle System
+vom 17. August 2009
 
-Der Grosse Rat des Kantons Schaffhausen,
-gestützt auf Art. 31a des Finanzhaushaltgesetzes 1),
+Der Kantonsrat Schaffhausen,
+gestützt auf Art. 31a des Finanzhaushaltsgesetzes vom 26. Juni
+1)
+1989 ,
 beschliesst:
-1.
-Für folgende Amtsstellen werden Globalbudgets gemäss Art. 31a
-des Finanzhaushaltgesetzes bewilligt 3):
- Material- und Drucksachenzentrale/Lehrmittelverlag
- Strassenverkehrs- und Schifffahrtsamt
- Kantonales Laboratorium für Lebensmittelkontrolle und Umweltschutz
- Steuerverwaltung
-2.
-Dieser Beschluss tritt mit der Änderung des Finanzhaushaltgesetzes vom 16. September 1996 in Kraft 2).
-2
-Er ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+
+I.
+Für folgende Dienststellen und Betriebe der kantonalen Verwaltung
+werden ab dem Jahr 2011 Leistungsaufträge und Globalbudgets
+gemäss Art. 31a des Finanzhaushaltsgesetzes bewilligt:
+– Schulzahnklinik
+– KSD Datenverarbeitung
+– Berufsbildung
+– Berufs-, Studien- und Laufbahnberatung
+– Kantonsforstamt
+– Strassenverkehrs- und Schifffahrtsamt
+– Tiefbauamt
+– Vermessungsamt
+– Steuerverwaltung
+– Feuerpolizei
+– Finanzkontrolle
+
+Amtsblatt 2010, S. 465
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
 1
+
+172.150
+
+B betreffend definitive Überführung von Dienststellen in WoV sowie
+Rückführung in das konventionelle System
+
+II.
+Folgende Dienststellen werden ab dem Jahr 2011 wieder nach
+dem konventionellen System in der Staatsrechnung geführt:
+– Ausländeramt
+– Drucksachen- und Materialzentrale/Lehrmittelverlag
+
+III.
+Das Amt für Lebensmittelkontrolle und Umweltschutz wird bis auf
+weiteres als WoV-Versuchsbetrieb weitergeführt und als Spezialverwaltung in der Staatsrechnung aufgeführt.
+
+IV.
+1
+Dieser Beschluss ersetzt die Beschlüsse des Grossen Rates vom
+2. Dezember 1996 und 8. Dezember 1997 betreffend Globalbudgets und tritt zusammen mit der Änderung des Finanzhaushaltsgesetzes vom 17. August 2009 in Kraft 2).
+2
+Er ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
 1) SHR 611.100.
-2) In Kraft getreten am 1. Januar 1997 (Amtsblatt 1996, S. 1854 und
-1867).
-3) Mit GRB vom 8. Dezember 1997 wurden zusätzlich Globalbudgets
-für das Ausländeramt, die Schulzahnklinik, das Amt für Berufsbildung, das Kantonsforstamt, das Meliorations- und Vermessungsamt
-sowie die KSD Kanton und Stadt Datenverarbeitung bewilligt (Protokoll des Grossen Rates 1997, S. 956).
+2) In Kraft getreten am 1. April 2010 (Amtsblatt 2010, S. 462).
+3) Amtsblatt 2010, S. 465.
 
-Amtsblatt 1996, S. 1867.
+2
+
 Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-1
