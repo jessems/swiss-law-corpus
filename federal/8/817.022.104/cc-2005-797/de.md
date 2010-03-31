@@ -4,8 +4,8 @@ sr: "817.022.104"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/797"
 title: "Verordnung des EDI vom 23. November 2005 über Speziallebensmittel"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20090525-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/797/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-797-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.104
 
-vom 23. November 2005 (Stand am 25. Mai 2009)
+vom 23. November 2005 (Stand am 1. April 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -411,8 +411,7 @@ Menge enthalten sind,
 e.
 
 bei Erzeugnissen zum Ersatz einer oder mehrerer Mahlzeiten der Hinweis,
-dass die Erzeugnisse nur im Rahmen einer kalorienarmen Ernährung den
-angestrebten Zweck erfüllen und andere Lebensmittel Teil dieser Ernährung
+dass die Erzeugnisse nur im Rahmen einer kalorienarmen Ernährung den angestrebten Zweck erfüllen und andere Lebensmittel Teil dieser Ernährung
 sein müssen.
 
 8 Verboten sind Hinweise darauf, innerhalb welcher Frist oder in welchem Ausmass
@@ -736,7 +735,8 @@ Teigwaren, die nach dem Kochen in siedendem Wasser oder anderen geeigneten Flüs
 
 d.
 
-Zwiebacks und Biscuits (Kekse), die entweder direkt oder nach dem Zerkleinern unter Zusatz von Wasser, Milch oder anderen geeigneten Flüssigkeiten verzehrt werden.
+Zwiebacks und Biscuits (Kekse), die entweder direkt oder nach dem Zerkleinern unter Zusatz von Wasser, Milch oder anderen geeigneten Flüssigkeiten
+verzehrt werden.
 
 4 Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder müssen aus
 
@@ -1310,8 +1310,7 @@ Frauen und coffeinempfindliche Personen ungeeignet sind;
 
 b.
 
-bei Getränken, die mehr als 2 g Kohlendioxid pro Liter enthalten: einen
-Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung;
+bei Getränken, die mehr als 2 g Kohlendioxid pro Liter enthalten: einen Hinweis wie «kohlensäurehaltig» in der Nähe der Sachbezeichnung;
 
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4919).
@@ -1354,20 +1353,12 @@ Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürf
 noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und
 gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-Schlussbestimmung der Änderungen vom 7. März 200866
-Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
-entsprechen, dürfen noch bis zum 31. März 2010 nach bisherigem Recht eingeführt,
-hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
-Bestände an Konsumentinnen und Konsumenten abgegeben werden.
-
 64
 65
-66
 
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4919).
 AS 2006 4919
-AS 2008 961
 
 19
 
@@ -1375,15 +1366,31 @@ AS 2008 961
 
 Lebensmittel und Gebrauchsgegenstände
 
-Übergangsbestimmung zur Änderung vom 11. Mai 200967
+Schlussbestimmung der Änderungen vom 7. März 200866
+1 Lebensmittel, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
+
+entsprechen, dürfen noch bis zum 31. März 2010 nach bisherigem Recht eingeführt,
+hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
+Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+2 In Ergänzung zu Absatz 1 dürfen Produkte mit bereits vor dem 7. März 2008 be-
+
+stehenden Handelsmarken oder Markennamen, die der Änderung vom 7. März 2008
+dieser Verordnung nicht entsprechen, noch bis zum 19. Januar 2022 an Konsumentinnen und Konsumenten abgegeben werden.67
+
+Übergangsbestimmung zur Änderung vom 11. Mai 200968
 Lebensmittel, die den Bestimmungen gemäss der Änderung vom 11. Mai 2009
 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Oktober 2012 nach
 bisherigem Recht eingeführt, hergestellt, gekennzeichnet und abgegeben werden.
 
+66
 67
+68
 
 20
 
+AS 2008 961
+Eingefügt durch Ziff. I der V des EDI vom 17. März 2010, in Kraft seit 1. April 2010
+(AS 2010 973).
 AS 2009 1997
 
 817.022.104
@@ -1427,9 +1434,9 @@ Der Energiewert eines Lebensmittels für eine gewichtskontrollierende Ernährung
 Die Vorschriften nach Ziffer 21 beziehen sich auf ein Protein, dessen chemischer Index demjenigen des nachfolgend genannten Referenzproteins der
 FAO/WHO (1985) entspricht.
 
-68
+69
 
-Referenzprotein68
+Referenzprotein69
 
 g/100 g Protein
 
@@ -1527,8 +1534,8 @@ Niacin
 
 22
 
-(μg Retinol-Äquivalent)
-(μg)
+(g Retinol-Äquivalent)
+(g)
 (mg Tocopherol-Äquivalent)
 (mg)
 (mg)
@@ -1565,9 +1572,9 @@ Magnesium
 Mangan
 
 (mg)
-(μg)
-(μg)
-(μg)
+(g)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1575,8 +1582,8 @@ Mangan
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -1604,7 +1611,7 @@ Mangan
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 269
+Anhang 270
 (Art. 17 Abs. 3 Bst. a Ziff. 1, b und c, Abs. 4 Bst. a und b, Art. 17a Abs. 3 Bst. b)
 
 Anforderungen an die Zusammensetzung von
@@ -1629,7 +1636,7 @@ Höchstens
 
 Proteine
 Definitionen
-Proteingehalt = Stickstoffgehalt × 6,25.
+Proteingehalt = Stickstoffgehalt  6,25.
 
 22
 
@@ -1644,15 +1651,14 @@ Höchstens
 
 Für Erzeugnisse mit einem Proteingehalt zwischen 0,45 g/100 kJ (1,8 g/100
 kcal) und 0,5 g/100 kJ (2 g/100 kcal) gelten die Anforderungen gemäss Artikel 17 Absatz 4 Buchstaben a.
-Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26). Bei dieser
-Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht
-grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht
-grösser als 2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2,
-jedoch höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die
-besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete
-Studien nachgewiesen, welche auf der Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und Durchführung solcher Studien
-durchgeführt wurden.
-69
+Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26). Bei dieser Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht grösser als
+2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet
+werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als
+2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2, jedoch
+höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien
+nachgewiesen, welche auf der Grundlage der anerkannten Empfehlungen
+von Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt wurden.
+70
 
 24
 
@@ -1676,13 +1682,14 @@ Höchstens
 Für Erzeugnisse mit einem Proteingehalt zwischen 0,45 g/100 kJ (1,8 g/100
 kcal) und 0,56 g/100 kJ (2,25 g/100 kcal) gelten die Anforderungen gemäss
 Artikel 17 Absatz 4 Buchstaben b.
-Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26). Bei dieser
-Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht
-grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht
-grösser als 2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2,
-jedoch höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die
-besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete
-Studien nachgewiesen, welche auf Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt wurden.
+Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge enthalten wie das Referenzprotein (Muttermilch nach Ziff. 26). Bei dieser Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht grösser als
+2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet
+werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als
+2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2, jedoch
+höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien
+nachgewiesen, welche auf Grundlage der anerkannten Empfehlungen von
+Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt
+wurden.
 Der L-Carnitingehalt muss mindestens 0,3 mg/100 kJ (1,2 mg/100 kcal)
 betragen.
 24
@@ -1700,13 +1707,14 @@ Höchstens
 Bei der Herstellung dieser Anfangsnahrung sind nur Proteinisolate aus Soja
 zu verwenden.
 Bei gleichem Brennwert muss die Fertignahrung jede essenzielle und halbessenzielle Aminosäure mindestens in der gleichen verfügbaren Menge wie
-das Referenzprotein enthalten (Muttermilch nach Ziff. 26). Bei dieser
-Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht
-grösser als 2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht
-grösser als 2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2,
-jedoch höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die
-besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete
-Studien nachgewiesen, welche auf Grundlage der anerkannten Empfehlungen von Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt wurden.
+das Referenzprotein enthalten (Muttermilch nach Ziff. 26). Bei dieser Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht grösser als
+2 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet
+werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht grösser als
+2 ist. Das Verhältnis von Methionin zu Cystin darf grösser als 2, jedoch
+höchstens 3 sein, vorausgesetzt, die Eignung des Erzeugnisses für die besonderen Ernährungsbedürfnisse von Säuglingen wurde durch geeignete Studien
+nachgewiesen, welche auf Grundlage der anerkannten Empfehlungen von
+Fachkreisen zur Planung und Durchführung solcher Studien durchgeführt
+wurden.
 
 25
 
@@ -1972,11 +1980,11 @@ Phosphor (mg)
 Magnesium (mg)
 Eisen (mg)
 Zink (mg)
-Kupfer (μg)
-Iod (μg)
-Selen (μg)
-Mangan (μg)
-Fluor (μg)
+Kupfer (g)
+Iod (g)
+Selen (g)
+Mangan (g)
+Fluor (g)
 
 je 100 kcal
 
@@ -2090,8 +2098,8 @@ Vitamine
 je 100 kJ
 Mindestens
 
-Vitamin A (μg-RE)70
-Vitamin D (μg)71
+Vitamin A (g-RE)71
+Vitamin D (g)72
 
 je 100 kcal
 Höchstens
@@ -2102,25 +2110,25 @@ Höchstens
 0,65
 14
 72
-Vitamin B1 (Thiamin) (μg)
-Vitamin B2 (Riboflavin) (μg) 19
+Vitamin B1 (Thiamin) (g)
+Vitamin B2 (Riboflavin) (g) 19
 95
-Niacin (μg)72
+Niacin (g)73
 72
 375
 95
 475
-Pantothensäure (μg)
-Vitamin B6 (μg)
+Pantothensäure (g)
+Vitamin B6 (g)
 9
 42
-Biotin (μg)
+Biotin (g)
 0,4
 1,8
 2,5
 12
-Folsäure (μg)
-Vitamin B12 (μg)
+Folsäure (g)
+Vitamin B12 (g)
 0,025
 0,12
 Vitamin C (mg)
@@ -2128,8 +2136,8 @@ Vitamin C (mg)
 7,5
 1
 6
-Vitamin K (μg)
-Vitamin E (mg-α-TE)73
+Vitamin K (g)
+Vitamin E (mg--TE)74
 0,5/g
 1.2
 mehrfach
@@ -2139,20 +2147,20 @@ Linolsäure
 ausgedrückt,
 korrigiert um
 die Zahl der
-Doppelbindungen74, auf
+Doppelbindungen75, auf
 keinen Fall
 jedoch
 weniger als
 0,1 mg/100
 verfügbare kJ
 
-70
 71
 72
 73
 74
-
 75
+
+76
 
 30
 
@@ -2193,7 +2201,7 @@ Linolsäure
 ausgedrückt,
 korrigiert um
 die Zahl der
-Doppelbindungen75, auf
+Doppelbindungen76, auf
 keinen Fall
 jedoch
 weniger als
@@ -2202,9 +2210,9 @@ verfügbare
 kcal
 
 RE = Retinoläquivalent, all-trans.
-In Form von Cholecalciferol oder Ergocalciferol, davon 10 μg = 400 IE Vitamin D.
+In Form von Cholecalciferol oder Ergocalciferol, davon 10 g = 400 IE Vitamin D.
 vorgebildetes Niacin.
-α-TE = d -α-Tocopheroläquivalent.
+-TE = d --Tocopheroläquivalent.
 0,5 mg α-TE/1 g Linolsäure (18:2 n-6); 0,75 mg α-TE/1 g α-Linolensäure (18:3 n-3);
 1,0 mg α-TE/1 g Arachidonsäure (20:4 n-6); 1,25 mg α-TE/1 g Eicosapentaensäure
 (20:5 n-3); 1,5 mg α-TE/1 g Docosahexaensäure (22:6 n-3).
@@ -2227,12 +2235,12 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-76
 77
-
-Höchstwert76
+78
 
 Höchstwert77
+
+Höchstwert78
 
 (mg/100 kJ)
 
@@ -2261,7 +2269,7 @@ Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 2a78
+Anhang 2a79
 (Art. 17 Abs. 3 Bst. c)
 
 Spezifikation für Proteingehalt und -quelle und Proteinverarbeitung bei der Herstellung von Säuglingsanfangsnahrung
@@ -2271,7 +2279,7 @@ und mit einem Proteingehalt von weniger als 0,56 g/100 kJ
 1
 
 Proteingehalt
-Proteingehalt = Stickstoffgehalt × 6,25.
+Proteingehalt = Stickstoffgehalt  6,25.
 Mindestens
 0,44 g/100 kJ
 (1,86 g/100 kcal)
@@ -2325,7 +2333,7 @@ Zweistufiges Hydrolyseverfahren unter Verwendung einer Trypsin-Zubereitung mit
 einem Wärmebehandlungsschritt (3–10 Minuten bei 80 bis 100 °C) zwischen den
 beiden Hydrolyseschritten.
 
-78
+79
 
 32
 
@@ -2393,7 +2401,7 @@ Je 100 kcal
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 379
+Anhang 380
 (Art. 17 Abs. 3 Bst. e, 17a Abs. 4, 18 Abs. 2 Bst. d und 18a Abs. 4)
 
 Zulässige Nährstoffe für Säuglingsanfangs- und Folgenahrung
@@ -2461,7 +2469,7 @@ Kalzium-L-ascorbat
 (L-Ascorbylpalmitat)
 Kaliumascorbat
 
-79
+80
 
 34
 
@@ -2600,7 +2608,7 @@ Speziallebensmittel
 817.022.104
 
 3. Aminosäuren und sonstige stickstoffhaltige Verbindungen
-L-Arginin und sein Hydrochlorid80
+L-Arginin und sein Hydrochlorid81
 L-Cystin und sein Hydrochlorid
 L-Histidin und sein Hydrochlorid
 L-Isoleucin und sein Hydrochlorid
@@ -2629,7 +2637,7 @@ Cholincitrate
 Cholintartrate
 Inositol
 
-80
+81
 
 L-Arginin und sein Hydrochlorid dürfen nur zur Herstellung von Säuglingsanfangsnahrung im Sinne von Art. 17 Abs. 3 Bst. c verwendet werden.
 
@@ -2639,7 +2647,7 @@ L-Arginin und sein Hydrochlorid dürfen nur zur Herstellung von Säuglingsanfang
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 481
+Anhang 482
 (Art. 17a Abs. 5)
 
 Nährwert- und gesundheitsbezogene Angaben für
@@ -2695,7 +2703,7 @@ Verwendung durch Säuglinge angemessen ist
 und den Bedingungen in Anhang 2
 entspricht.
 
-81
+82
 
 38
 
@@ -2715,12 +2723,12 @@ a. Die Säuglingsanfangsnahrung muss den
 21 Verringerung des Risikos von
 Bestimmungen von Anhang 2 Ziffer 22
 Allergien auf Milchproteine.
-genügen. Die Menge der ImmunIn dieser Behauptung können
-reaktionen hervorrufenden Proteine muss
-Begriffe verwendet werden,
-mit anerkannten Messmethoden nachdie sich auf reduzierten Antigengewiesen werden und darf höchstens
+genügen. Die Menge der ImmunreaktioIn dieser Behauptung können
+nen hervorrufenden Proteine muss mit anBegriffe verwendet werden,
+erkannten Messmethoden nachgewiesen
+die sich auf reduzierten Antigenwerden und darf höchstens 1 Prozent der
 oder reduzierten Allergengehalt
-1 Prozent der Stickstoff enthaltenden
+Stickstoff enthaltenden
 beziehen.
 Stoffe der Anfangsnahrung ausmachen.
 b. Auf der Kennzeichnung ist anzugeben,
@@ -2747,7 +2755,7 @@ schaften müssen objektive und wissenschaftlich nachgewiesene Angaben vorliegen.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 582
+Anhang 583
 (Art. 18 Abs. 2 Bst. a Ziff. 1 und b sowie Art. 18a Abs. 3 Bst. c)
 
 Anforderungen an die Zusammensetzung von Folgenahrung
@@ -2769,7 +2777,7 @@ Höchstens
 (70 kcal/100 ml)
 
 Proteine
-Proteingehalt = Stickstoffgehalt × 6,25.
+Proteingehalt = Stickstoffgehalt  6,25.
 
 21
 
@@ -2803,7 +2811,7 @@ das Referenzprotein enthalten (Muttermilch nach Anhang 2 Ziff. 26). Bei
 dieser Berechnung können jedoch der Methionin- und Cystingehalt zusammengerechnet werden, sofern das Verhältnis von Methionin zu Cystin nicht
 grösser als 3 ist. Der Phenylalanin- und Tyrosingehalt können zusammengerechnet werden, sofern das Verhältnis von Tyrosin zu Phenylalanin nicht
 grösser als 2 ist.
-82
+83
 
 40
 
@@ -3003,10 +3011,10 @@ Magnesium (mg)
 Eisen (mg)
 Zink (mg)
 Kupfer (μg)
-Iod (μg)
-Selen (μg)
-Mangan (μg)
-Fluor (μg)
+Iod (g)
+Selen (g)
+Mangan (g)
+Fluor (g)
 
 je 100 kcal
 
@@ -3119,22 +3127,22 @@ Höchstens
 Vitamine
 je 100 kJ
 
-Vitamin A (μg-RE)83
-Vitamin D (μg)84
-Vitamin B1 (Thiamin) (μg)
-Vitamin B2 (Riboflavin) (μg)
-Niacin (μg)85
-Pantothensäure (μg)
-Vitamin B6 (μg)
-Biotin (μg)
-Folsäure (μg)
-Vitamin B12 (μg)
+Vitamin A (g-RE)84
+Vitamin D (g)85
+Vitamin B1 (Thiamin) (g)
+Vitamin B2 (Riboflavin) (g)
+Niacin (g)86
+Pantothensäure (g)
+Vitamin B6 (g)
+Biotin (g)
+Folsäure (g)
+Vitamin B12 (g)
 Vitamin C (mg)
-Vitamin K (μg)
+Vitamin K (g)
 
-83
 84
 85
+86
 
 44
 
@@ -3201,7 +3209,7 @@ Höchstens
 25
 
 RE = Retinoläquivalent, all-trans.
-In Form von Cholecalciferol oder Ergocalciferol, davon 10 μg = 400 IE Vitamin D.
+In Form von Cholecalciferol oder Ergocalciferol, davon 10 g = 400 IE Vitamin D.
 Vorgebildetes Niacin
 
 817.022.104
@@ -3211,7 +3219,7 @@ Speziallebensmittel
 je 100 kJ
 Mindestens
 
-Vitamin E (mg-α-TE)86
+Vitamin E (mg--TE)87
 
 10
 
@@ -3223,7 +3231,7 @@ als Linolsäure
 ausgedrückt,
 korrigiert um
 die Zahl der
-Doppelbindungen87, auf
+Doppelbindungen88, auf
 keinen Fall
 jedoch
 weniger als
@@ -3247,7 +3255,7 @@ als Linolsäure
 ausgedrückt,
 korrigiert um
 die Zahl der
-Doppelbindungen88, auf
+Doppelbindungen89, auf
 keinen Fall
 jedoch
 weniger als
@@ -3266,17 +3274,17 @@ Adenosin-5’monophosphat
 Guanosin-5’monophosphat
 Inosin-5’monophosphat
 
-86
 87
-
 88
 
 89
-90
 
-Höchstwert89
+90
+91
 
 Höchstwert90
+
+Höchstwert91
 
 (mg/100 kJ)
 
@@ -3294,7 +3302,7 @@ Höchstwert90
 0,50
 1,00
 
-α-TE = d-α-Tocopheroläquivalent.
+-TE = d--Tocopheroläquivalent.
 0,5 mg α-TE/1 g Linolsäure (18:2 n-6); 0,75 mg α-TE/1 g α-Linolensäure (18:3 n-3);
 1,0 mg α-TE/1 g Arachidonsäure (20:4 n-6); 1,25 mg α-TE/1 g Eicosapentaensäure
 (20:5 n-3); 1,5 mg α-TE/1 g Docosahexaensäure (22:6 n-3).
@@ -3312,7 +3320,7 @@ Die Gesamtkonzentration an Nukleotiden darf 1,2 mg/100 kJ (5 mg/100 kcal) nicht
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 691
+Anhang 692
 (Art. 18a Abs. 5 und 19 Abs. 10)
 
 Referenzwerte für die Nährwertkennzeichnung
@@ -3346,34 +3354,34 @@ Kupfer
 Magnesium
 Mangan
 
-91
+92
 
 46
 
 Referenzwert
 
-(μg)
-(μg)
+(g)
+(g)
 (mg TE)
-(μg)
+(g)
 (mg)
 (mg)
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(g)
+(g)
 (mg)
-(μg)
-(mg)
-(mg)
+(g)
 (mg)
 (mg)
 (mg)
 (mg)
 (mg)
-(μg)
-(μg)
+(mg)
+(mg)
+(g)
+(g)
 (mg)
 (mg)
 (mg)
@@ -3600,8 +3608,7 @@ Getreidebeikost muss einen Thiamingehalt von mindestens 12,5 μg/100 kJ
 
 62
 
-Für die in Artikel 19 Absatz 3 Buchstabe b genannten Produkte gelten
-folgende Gehalte:
+Für die in Artikel 19 Absatz 3 Buchstabe b genannten Produkte gelten folgende Gehalte:
 je 100 kJ
 
 Vitamin A (μg RE)[1]
@@ -3711,8 +3718,8 @@ Mahlzeit aufgemacht ist oder nicht.
 15
 
 Wird das Erzeugnis auf dem Etikett als Mahlzeit bezeichnet, sind Fleisch,
-Geflügel, Fisch, Innereien oder sonstige herkömmliche Eiweissquellen jedoch in der Produktbezeichnung nicht erwähnt, so muss der Gesamtproteingehalt des Produkts aus allen Quellen mindestens 0,7 g/100 kJ
-(3 g/100 kcal) betragen.
+Geflügel, Fisch, Innereien oder sonstige herkömmliche Eiweissquellen jedoch in der Produktbezeichnung nicht erwähnt, so muss der Gesamtproteingehalt des Produkts aus allen Quellen mindestens 0,7 g/100 kJ (3 g/100 kcal)
+betragen.
 
 16
 
@@ -3726,9 +3733,8 @@ oder einzige Zutat angegeben sind, müssen mindestens 2,2 g Milchprotein/100 kca
 
 18
 
-Der Zusatz von Aminosäuren ist ausschliesslich zur Verbesserung des
-Nährwerts der vorhandenen Proteine und nur in der dafür erforderlichen
-Menge zulässig.
+Der Zusatz von Aminosäuren ist ausschliesslich zur Verbesserung des Nährwerts der vorhandenen Proteine und nur in der dafür erforderlichen Menge
+zulässig.
 
 2
 
@@ -3793,7 +3799,7 @@ des Fertigprodukts mindestens 6 mg/100 kJ (25 mg/100 kcal) bzw. 25 mg/
 52
 
 Vitamin A
-Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 μg RE/100 kJ (100 μg RE/100 kcal)92 betragen. Anderer Beikost
+Bei Gemüsesaft muss der Gehalt an Vitamin A des Fertigprodukts mindestens 25 g RE/100 kJ (100 g RE/100 kcal)93 betragen. Anderer Beikost
 darf Vitamin A nicht zugesetzt werden.
 
 53
@@ -3801,7 +3807,7 @@ darf Vitamin A nicht zugesetzt werden.
 Vitamin D
 Vitamin D darf anderer Beikost nicht zugesetzt werden.
 
-92
+93
 
 52
 
@@ -3978,7 +3984,7 @@ Lebensmittel und Gebrauchsgegenstände
 
 Speziallebensmittel
 
-Anhang 1093
+Anhang 1094
 (Art. 19 Abs. 6)
 
 Höchstmengen für Vitamine, Mineralstoffe und Spurenelemente,
@@ -4042,7 +4048,7 @@ Mangan (mg)
 [5]
 [6]
 
-93
+94
 
 Im Einklang mit den Bestimmungen der Anhänge 7 und 8.
 Dieser Höchstwert gilt für mit Eisen angereicherte Erzeugnisse.
@@ -4145,7 +4151,7 @@ Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 
 Inositol
 
-94
+95
 
 max 1 g pro Tag
 
@@ -4198,7 +4204,7 @@ Auflage
 
 AS 2006
 
-Anhang 1294
+Anhang 1295
 (Art. 20 Abs. 7 und 13)
 
 Es ist darauf hinzuweisen, dass eine
@@ -4301,7 +4307,7 @@ AS 2006
 
 Speziallebensmittel
 
-Anhang 1395
+Anhang 1396
 (Art. 20 Abs. 7 und 8, 21 Abs. 4, 22 Abs. 3, 4 und 5, 22a Abs. 4 und 22b Abs. 5)
 
 Vitamine, Mineralstoffe und andere Nährstoffe
@@ -4312,7 +4318,7 @@ für Erwachsene zugelassene Tagesdosen
 
 Vitamine
 Vitamin A
-β-Carotin (Provitamin A)
+-Carotin (Provitamin A)
 Vitamin D
 Vitamin E
 Vitamin C
@@ -4326,9 +4332,9 @@ Vitamin B12
 Biotin
 Pantothensäure
 
-800 μg
+800 g
 4,8 mg
-5 μg
+5 g
 12 mg
 80 mg
 75 μg
@@ -4336,9 +4342,9 @@ Pantothensäure
 1,4 mg
 16 mg
 1,4 mg
-200 μg
-2,5 μg
-50 μg
+200 g
+2,5 g
+50 g
 6 mg
 
 Mineralstoffe und Spurenelemente
@@ -4361,12 +4367,12 @@ Chlorid
 14 mg
 375 mg
 10 mg
-150 μg
-55 μg
+150 g
+55 g
 1 mg
 2 mg
-40 μg
-50 μg
+40 g
+50 g
 2000 mg
 800 mg
 
@@ -4374,7 +4380,7 @@ andere Nährstoffe
 Coenzym Q 10
 Isoflavone
 Carotinoid Lutein
-95
+96
 
 30 mg
 50 mg
@@ -4417,7 +4423,7 @@ Speziallebensmittel
 
 817.022.104
 
-Anhang 1496
+Anhang 1497
 (Art. 20 Abs. 7 und 9, 20a Abs. 4, 21 Abs. 5, 22 Abs. 6, 22a Abs. 5 und 22b Abs. 6)
 
 Zulässige Verbindungen der Nährstoffe
@@ -4449,7 +4455,7 @@ Niacin
 Nicotinsäure
 Nicotinamid
 
-96
+97
 
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1997).
@@ -4671,7 +4677,7 @@ Zeaxanthin aus Tagetes
 Speziallebensmittel
 
 817.022.104
-Anhang 14a97
+Anhang 14a98
 (Art. 20a)
 
 Wesentliche Zusammensetzung von diätetischen Lebensmitteln
@@ -4679,7 +4685,7 @@ für besondere medizinische Zwecke
 Die Spezifikationen beziehen sich auf das gebrauchsfertige Erzeugnis, sei es als
 solches im Handel oder nach den Anweisungen des Herstellers zubereitet.
 
-97
+98
 
 1.
 
