@@ -5,386 +5,238 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/321"
 title: "Regolamento del 21 febbraio 2008 sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale (TS-TAF)"
 short: "TS-TAF"
 lang: "it"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20080601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-321-20080601-it-pdf-a.pdf"
-format: "pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20100401/it/xml/fedlex-data-admin-ch-eli-cc-2008-321-20100401-it-xml-5.xml"
+format: "akn"
 ---
 
 173.320.2
-Regolamento
-sulle tasse e sulle spese ripetibili nelle cause dinanzi
-al Tribunale amministrativo federale
+
+Regolamento <br>sulle tasse e sulle spese ripetibili nelle cause dinanzi <br>al Tribunale amministrativo federale
+
 (TS-TAF)
-del 21 febbraio 2008 (Stato 1° giugno 2008)
+
+del 21 febbraio 2008 (Stato 1° aprile 2010)
 
 Il Tribunale amministrativo federale,
-visto l’articolo 16 capoverso 1 lettera a della legge federale del 17 giugno 20051
-sul Tribunale amministrativo federale (LTAF),
+
+visto l’articolo 16 capoverso 1 lettera a della legge federale del 17 giugno 2005[^1] <br>sul Tribunale amministrativo federale (LTAF),
+
 adotta il seguente regolamento:
 
-Capitolo 1: Tasse
-Art. 1
+# Capitolo 1: Tasse
 
-Spese processuali
+###### Art. 1 Spese processuali
 
-1 Le spese del procedimento dinanzi al Tribunale amministrativo federale (Tribu-
+<sup>1</sup> Le spese del procedimento dinanzi al Tribunale amministrativo federale (Tribunale) comprendono la tassa di giustizia e i disborsi.
 
-nale) comprendono la tassa di giustizia e i disborsi.
-2 La tassa di giustizia copre le spese per la fotocopiatura delle memorie delle parti e
+<sup>2</sup> La tassa di giustizia copre le spese per la fotocopiatura delle memorie delle parti e gli oneri amministrativi normalmente dovuti per i servizi corrispondenti, quali le spese di personale, di locazione e di materiale, le spese postali, telefoniche e di telefax.
 
-gli oneri amministrativi normalmente dovuti per i servizi corrispondenti, quali le
-spese di personale, di locazione e di materiale, le spese postali, telefoniche e di
-telefax.
-3 Sono disborsi, in particolare, le spese di traduzione e di assunzione delle prove. Le
+<sup>3</sup> Sono disborsi, in particolare, le spese di traduzione e di assunzione delle prove. Le spese di traduzione non vengono conteggiate se si tratta di traduzioni tra lingue ufficiali.
 
-spese di traduzione non vengono conteggiate se si tratta di traduzioni tra lingue
-ufficiali.
-Art. 2
+###### Art. 2 Calcolo della tassa di giustizia
 
-Calcolo della tassa di giustizia
+<sup>1</sup> La tassa di giustizia è calcolata in funzione dell’ampiezza e della difficoltà della causa, del modo di condotta processuale e della situazione finanziaria delle parti. Sono fatte salve le norme in materia di tasse e spese previste da leggi speciali.
 
-1 La tassa di giustizia è calcolata in funzione dell’ampiezza e della difficoltà della
+<sup>2</sup> Il Tribunale può aumentare la tassa di giustizia al di là degli importi massimi previsti dagli articoli 3 e 4 se particolari motivi, segnatamente un procedimento temerario o necessitante un lavoro fuori dall’ordinario, lo giustificano.[^2]
 
-causa, del modo di condotta processuale e della situazione finanziaria delle parti.
-Sono fatte salve le norme in materia di tasse e spese previste da leggi speciali.
-2 In
+<sup>3</sup> In caso di procedimenti che hanno causato un lavoro trascurabile, la tassa di giustizia può essere ridotta se si tratta di decisioni concernenti le misure provvisionali, la ricusazione, la restituzione di un termine, la revisione o l’interpretazione, come pure di ricorsi contro le decisioni incidentali. L’importo minimo previsto dall’articolo 3 o dall’articolo 4 deve essere rispettato.
 
-caso di procedimenti temerari, la tassa di giustizia può essere aumentata.
-L’importo massimo previsto dall’articolo 3 o dall’articolo 4 non può essere superato.
-
-3 In caso di procedimenti che hanno causato un lavoro trascurabile, la tassa di giusti-
-
-zia può essere ridotta se si tratta di decisioni concernenti le misure provvisionali, la
-ricusazione, la restituzione di un termine, la revisione o l’interpretazione, come pure
-di ricorsi contro le decisioni incidentali. L’importo minimo previsto dall’articolo 3 o
-dall’articolo 4 deve essere rispettato.
-
-RU 2008 2209
-1
-RS 173.32
-
-1
-
-173.320.2
-Art. 3
-
-Autorità giudiziarie federali
-
-Tassa di giustizia nelle cause senza interesse pecuniario
+###### Art. 3 Tassa di giustizia nelle cause senza interesse pecuniario
 
 Nelle cause senza interesse pecuniario, la tassa di giustizia varia:
-a.
 
-tra 200 e 3000 franchi se la causa è giudicata da un giudice unico;
+- a. tra 200 e 3000 franchi se la causa è giudicata da un giudice unico;
+- b. tra 200 e 5000 franchi negli altri casi.
 
-b.
-
-tra 200 e 5000 franchi negli altri casi.
-
-Art. 4
-
-Tassa di giustizia per le cause con interesse pecuniario
+###### Art. 4[^3] Tassa di giustizia per le cause con interesse pecuniario
 
 Nelle cause con interesse pecuniario, la tassa di giustizia ammonta a:
-Valore litigioso in franchi
 
-0 – 010 000
-10 000 – 020 000
-20 000 – 50 000
-50 000 – 100 000
-100 000 – 200 000
-200 000 – 500 000
-500 000 – 1 000 000
-1 000 000 – 5 000 000
-oltre 5 000 000
-Art. 5
+| Valore litigioso in franchi | Tassa in franchi |
+|---|---|
+| 0 – 10 000 | 200 – 5 000 |
+| 10 000 – 20 000 | 500 – 5 000 |
+| 20 000 – 50 000 | 1 000 – 5 000 |
+| 50 000 – 100 000 | 1 500 – 7 000 |
+| 100 000 – 200 000 | 2 000 – 10 000 |
+| 200 000 – 500 000 | 3 000 – 14 000 |
+| 500 000 – 1 000 000 | 5 000 – 20 000 |
+| 1 000 000 – 5 000 000 | 7 000 – 40 000 |
+| plus de 5 000 000 | 15 000 – 50 000 |
 
-Tassa in franchi
+###### Art. 5 Spese per le cause prive di oggetto
 
-200– 5 000
-500– 5 000
-1 000– 5 000
-1 500– 5 000
-2 000– 8 000
-3 000–12 000
-5 000–20 000
-7 000–40 000
-15 000–50 000
+Se una causa diviene priva d’oggetto, di regola le spese processuali sono addossate alla parte il cui comportamento rende priva d’oggetto la causa. Se una causa diviene priva d’oggetto senza che ciò sia imputabile ad una parte, le spese sono fissate tenuto conto dello stato delle cose prima del verificarsi del motivo che termina la lite.
 
-Spese per le cause prive di oggetto
+###### Art. 6 Rinuncia alle spese processuali
 
-Se una causa diviene priva d’oggetto, di regola le spese processuali sono addossate
-alla parte il cui comportamento rende priva d’oggetto la causa. Se una causa diviene
-priva d’oggetto senza che ciò sia imputabile ad una parte, le spese sono fissate
-tenuto conto dello stato delle cose prima del verificarsi del motivo che termina la
-lite.
-Art. 6
+Le spese processuali possono essere condonate totalmente o parzialmente alla parte che non beneficia del gratuito patrocinio previsto all’articolo 65 della legge federale del 20 dicembre 1968[^4] sulla procedura amministrativa, qualora:
 
-Rinuncia alle spese processuali
+- a.[^5] un ricorso sia liquidato in seguito a rinuncia o a transazione senza aver causato un lavoro considerevole al Tribunale;
+- b. per altri motivi inerenti al litigio o alla parte in causa, non risulti equo addossare le spese processuali alla parte.
 
-Le spese processuali possono essere condonate totalmente o parzialmente alla parte
-che non beneficia del gratuito patrocinio previsto all’articolo 65 della legge federale
-del 20 dicembre 19682 sulla procedura amministrativa, qualora:
+###### Art. 6a[^6] Pluralità delle parti
 
-2
+Salvo disposizione contraria, le spese processuali addossate congiuntamente a più persone sono da queste sostenute in parti uguali e con responsabilità solidale.
 
-2
+# Capitolo 2: Spese ripetibili e indennità
 
-a.
+## Sezione 1: Ripetibili accordate alle parti e indennità concesse ai patrocinatori d’ufficio
 
-un ricorso sia regolato da una rinuncia senza aver causato un lavoro considerevole al Tribunale;
+###### Art. 7 Principio
 
-b.
+<sup>1</sup> La parte vincente ha diritto alle ripetibili per le spese necessarie derivanti dalla causa.
 
-per altri motivi inerenti al litigio o alla parte in causa, non risulti equo addossare le spese processuali alla parte.
+<sup>2</sup> Se la parte vince solo parzialmente, le spese ripetibili sono ridotte in proporzione.
 
-RS 172.021
+<sup>3</sup> Le autorità federali e, di regola, le altre autorità con qualità di parte non hanno diritto a un’indennità a titolo di ripetibili.
 
-Tasse e spese ripetibili nelle cause dinanzi al TAF
+<sup>4</sup> Se le spese sono relativamente modeste, si può rinunciare a concedere alla parte un’indennità a titolo di ripetibili.
 
-173.320.2
+<sup>5</sup> L’articolo 6*a* è applicabile per analogia.[^7]
 
-Capitolo 2: Spese ripetibili e indennità
-Sezione 1:
-Ripetibili accordate alle parti e indennità concesse ai patrocinatori
-d’ufficio
-Art. 7
+###### Art. 8[^8] Spese ripetibili
 
-Principio
+<sup>1</sup> Le ripetibili comprendono le spese di rappresentanza o di patrocinio ed eventuali altri disborsi di parte.
 
-1 La parte vincente ha diritto alle ripetibili per le spese necessarie derivanti dalla
+<sup>2</sup> Per spese non necessarie non vengono corrisposte indennità.
 
-causa.
-2 Se la parte vince solo parzialmente, le spese ripetibili sono ridotte in proporzione.
-3 Le autorità federali e, di regola, le altre autorità con qualità di parte non hanno
+###### Art. 9 Spese di rappresentanza e di patrocinio
 
-diritto a un’indennità a titolo di ripetibili.
-4 Se le spese sono relativamente modeste, si può rinunciare a concedere alla parte
+<sup>1</sup>
 
-un’indennità a titolo di ripetibili.
-Art. 8
+Le spese di rappresentanza e di patrocinio comprendono:
 
-Spese ripetibili
+- a. l’onorario dell’avvocato o l’indennità dovuta ai mandatari professionali che non sono avvocati;
+- b.[^9] i disborsi quali, segnatamente, le spese di fotocopiatura, le spese di viaggio, di vitto e di alloggio, le spese di porto e le spese telefoniche;
+- c. l’imposta sul valore aggiunto eventualmente dovuta sulle indennità ai sensi delle lettere a e b, a meno che la stessa non sia già stata considerata.
 
-Le ripetibili comprendono le spese di rappresentanza o di patrocinio ed eventuali
-altri disborsi necessari di parte.
-Art. 9
+<sup>2</sup> Non è dovuta alcuna indennità se esiste un rapporto di lavoro tra il mandatario e la parte.
 
-Spese di rappresentanza e di patrocinio
+###### Art. 10 Onorario dell’avvocato ed indennità dei mandatari professionali che non sono avvocati
 
-1 Le spese di rappresentanza e di patrocinio comprendono:
+<sup>1</sup> L’onorario dell’avvocato e l’indennità dovuta ai mandatari professionali che non sono avvocati sono calcolati in funzione del tempo necessario alla rappresentanza della parte.
 
-a.
+<sup>2</sup> La tariffa oraria per gli avvocati oscilla tra un minimo di 200 e un massimo di 400 franchi, per i rappresentanti professionali che non sono avvocati tra un minimo di 100 e un massimo di 300 franchi. L’imposta sul valore aggiunto non è compresa in dette tariffe.
 
-l’onorario dell’avvocato o l’indennità dovuta ai mandatari professionali che
-non sono avvocati;
+<sup>3</sup> Nelle cause con interesse pecuniario, l’onorario dell’avvocato o l’indennità dovuta ai mandatari professionali che non sono avvocati possono essere adeguatamente aumentati.
 
-b.
+###### Art. 11[^10] Disborsi
 
-i disborsi quali, segnatamente, le spese di fotocopiatura, di viaggio e di vitto,
-le spese di porto e le spese telefoniche;
+<sup>1</sup>
 
-c.
+I disborsi sono rimborsati in funzione dei costi effettivamente sostenuti. Al massimo sono rimborsati:
 
-l’imposta sul valore aggiunto eventualmente dovuta sulle indennità ai sensi
-delle lettere a e b, a meno che la stessa non sia già stata considerata.
+- a. per i viaggi, le spese sostenute per l’utilizzazione dei trasporti pubblici in prima classe;
+- b. per i viaggi in aereo dall’estero, il biglietto del volo in classe economica a una tariffa vantaggiosa;
+- c. per il pranzo e per la cena, 25 franchi per pasto;
+- d. per il pernottamento, prima colazione compresa, 170 franchi.
 
-2 Non è dovuta alcuna indennità se esiste un rapporto di lavoro tra il mandatario e la
+<sup>2</sup> Invece del rimborso del biglietto ferroviario può essere accordata a titolo eccezionale, in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del veicolo privato. Tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 dell’ordinanza del DFF del 6 dicembre 2001<sup>[^11]</sup> concernente l’ordinanza sul personale federale.
 
-parte.
-Art. 10
+<sup>3</sup> Se circostanze particolari lo giustificano, invece delle spese effettive di cui ai capoversi 1 e 2 può essere rimborsato un adeguato importo forfettario.
 
-Onorario dell’avvocato ed indennità dei mandatari professionali che
-non sono avvocati
+<sup>4</sup> Per le fotocopie possono essere fatturati 50 centesimi a pagina.
 
-1 L’onorario dell’avvocato e l’indennità dovuta ai mandatari professionali che non
-sono avvocati sono calcolati in funzione del tempo necessario alla rappresentanza
-della parte.
-2 La tariffa oraria per gli avvocati oscilla tra un minimo di 200 e un massimo di
+###### Art. 12[^12] Avvocati d’ufficio
 
-400 franchi, per i rappresentanti professionali che non sono avvocati tra un minimo
-di 100 e un massimo di 300 franchi. L’imposta sul valore aggiunto non è compresa
-in dette tariffe.
+Gli articoli 8–11 sono applicabili per analogia agli avvocati d’ufficio.
 
-3
-
-173.320.2
-
-Autorità giudiziarie federali
-
-3 Nelle cause con interesse pecuniario, l’onorario dell’avvocato o l’indennità dovuta
-
-ai mandatari professionali che non sono avvocati possono essere adeguatamente
-aumentati.
-Art. 11
-
-Disborsi
-
-1 I disborsi sono rimborsati in funzione dei costi effettivamente sostenuti. Al massi-
-
-mo sono rimborsati:
-a.
-
-per i viaggi, le spese sostenute per l’utilizzazione dei trasporti pubblici in
-prima classe;
-
-b.
-
-per il pranzo e la cena, 25 franchi a pasto.
-
-2 Per le fotocopie si possono conteggiare 50 centesimi a pagina.
-
-Art. 12
-
-Avvocati d’ufficio
-
-Per quanto concerne gli avvocati d’ufficio, valgono le medesime tariffe previste per
-la rappresentanza contrattuale.
-Art. 13
-
-Altri disborsi necessari di parte
+###### Art. 13 Altri disborsi necessari di parte
 
 Gli altri disborsi necessari che danno diritto a rimborso sono:
-a.
 
-i disborsi di parte in quanto superino 100 franchi;
+- a.[^13] i disborsi di parte conformemente all’articolo 11 capoversi 1–4, in quanto superino 100 franchi;
+- b. la perdita di guadagno, in quanto superiore alla retribuzione di una giornata lavorativa e sempreché la parte abbia un tenore di vita finanziariamente modesto.
 
-b.
+###### Art. 14 Determinazione delle spese ripetibili
 
-la perdita di guadagno, in quanto superiore alla retribuzione di una giornata
-lavorativa e sempreché la parte abbia un tenore di vita finanziariamente
-modesto.
+<sup>1</sup> Le parti che chiedono la rifusione di ripetibili e gli avvocati d’ufficio devono presentare al Tribunale, prima della pronuncia della decisione, una nota particolareggiata delle spese.
 
-Art. 14
+<sup>2</sup> Il Tribunale fissa l’indennità dovuta alla parte e quella dovuta agli avvocati d’ufficio sulla base della nota particolareggiata delle spese. Se quest’ultima non è stata inoltrata, il Tribunale fissa l’indennità sulla base degli atti di causa.
 
-Determinazione delle spese ripetibili
-
-1 Le parti che chiedono la rifusione di ripetibili e gli avvocati d’ufficio devono
-
-presentare al Tribunale, prima della pronuncia della decisione, una nota particolareggiata delle spese.
-2 Il
-
-Tribunale fissa l’indennità dovuta alla parte e quella dovuta agli avvocati
-d’ufficio sulla base della nota particolareggiata delle spese. Se quest’ultima non è
-stata inoltrata, il Tribunale fissa l’indennità sulla base degli atti di causa.
-
-Art. 15
-
-Spese ripetibili nelle cause prive di oggetto
+###### Art. 15 Spese ripetibili nelle cause prive di oggetto
 
 Se una causa diviene priva d’oggetto, il Tribunale esamina se devono essere accordate alla parte delle spese ripetibili. L’articolo 5 si applica per analogia alla fissazione delle ripetibili.
 
-4
+## Sezione 2: Indennità per i testimoni e le persone informate sui fatti
 
-Tasse e spese ripetibili nelle cause dinanzi al TAF
-
-173.320.2
-
-Sezione 2:
-Indennità per i testimoni e le persone informate sui fatti
-Art. 16
-
-Principio
+###### Art. 16 Principio
 
 I testimoni hanno diritto a un’indennità e al rimborso delle spese necessarie e comprovate.
-Art. 17
 
-Indennità per i testimoni
+###### Art. 17 Indennità per i testimoni
 
-1 I testimoni ricevono un’indennità:
+<sup>1</sup>
 
-a.
+I testimoni ricevono un’indennità:
 
-tra 30 e 100 franchi se il tempo consacrato al processo, compreso quello
-necessario per la trasferta, non è superiore alla mezza giornata;
+- a. tra 30 e 100 franchi se il tempo consacrato al processo, compreso quello necessario per la trasferta, non è superiore alla mezza giornata;
+- b. tra 50 e 150 franchi al giorno se il tempo consacrato al processo è superiore alla mezza giornata.
 
-b.
+<sup>2</sup> L’indennità per la perdita di guadagno oscilla di regola fra i 25 ed i 150 franchi l’ora. Se circostanze particolari lo giustificano, l’indennità può corrispondere alla perdita di guadagno effettiva. Una perdita di guadagno straordinariamente elevata non sarà considerata.
 
-tra 50 e 150 franchi al giorno se il tempo consacrato al processo è superiore
-alla mezza giornata.
+###### Art. 18 Spese necessarie
 
-2 L’indennità per la perdita di guadagno oscilla di regola fra i 25 ed i 150 franchi
+<sup>1</sup> L’indennità per le spese necessarie è retta dall’articolo 11 capoversi 1–3.[^14]
 
-l’ora. Se circostanze particolari lo giustificano, l’indennità può corrispondere alla
-perdita di guadagno effettiva. Una perdita di guadagno straordinariamente elevata
-non sarà considerata.
-Art. 18
+<sup>2</sup> Un testimone che, a causa di malattia, d’infermità, dell’età o di altri motivi, deve servirsi di un mezzo di trasporto particolare, ha diritto al rimborso delle spese sostenute a tal fine.
 
-Spese necessarie
+<sup>3</sup> Se, a causa di circostanze particolari, un testimone necessita d’essere accompagnato, l’accompagnatore ha diritto all’indennità prevista per i testimoni.
 
-1 L’indennità per le spese necessarie sostenute dai testimoni è retta dall’articolo 11
+###### Art. 19 Indennità per le persone informate sui fatti
 
-capoverso 1.
-2 Un testimone che, a causa di malattia, d’infermità, dell’età o di altri motivi, deve
+Le persone informate sui fatti e le altre persone toccate da provvedimenti di natura probatoria hanno diritto all’indennità prevista per i testimoni.
 
-servirsi di un mezzo di trasporto particolare, ha diritto al rimborso delle spese sostenute a tal fine.
-3 Se, a causa di circostanze particolari, un testimone necessita d’essere accompagna-
+## Sezione 3: Indennità per i periti, gli interpreti e i traduttori
 
-to, l’accompagnatore ha diritto all’indennità prevista per i testimoni.
-Art. 19
+###### Art. 20 Indennità per i periti
 
-Indennità per le persone informate sui fatti
+<sup>1</sup> I periti incaricati dal Tribunale ricevono un’indennità in funzione del tempo impiegato.
 
-Le persone informate sui fatti e le altre persone toccate da provvedimenti di natura
-probatoria hanno diritto all’indennità prevista per i testimoni.
+<sup>2</sup> La tariffa dipende dalle conoscenze specialistiche necessarie e dalla difficoltà della prestazione richiesta; se il perito è un libero professionista, l’indennità corrisponde di regola alle tariffe in uso nel ramo oppure è stabilita secondo accordo.
 
-Sezione 3:
-Indennità per i periti, gli interpreti e i traduttori
-Art. 20
+<sup>3</sup> L’indennità è fissata sulla base della nota particolareggiata delle spese presentata dal perito.
 
-Indennità per i periti
+<sup>4</sup> In caso d’assoggettamento all’imposta sul valore aggiunto, l’ammontare dell’imposta dovuta dal perito è aggiunta all’indennità.
 
-1 I periti incaricati dal Tribunale ricevono un’indennità in funzione del tempo impie-
+<sup>5</sup> Prima di affidare un mandato peritale, il Tribunale può esigere un preventivo di spesa.
 
-gato.
-2 La tariffa dipende dalle conoscenze specialistiche necessarie e dalla difficoltà della
-prestazione richiesta; se il perito è un libero professionista, l’indennità corrisponde
-di regola alle tariffe in uso nel ramo oppure è stabilita secondo accordo.
+<sup>6</sup> Salvo diverso accordo, l’indennità per i disborsi e le spese è retta dall’articolo 11.
 
-5
+###### Art. 21 Indennità per gli interpreti e i traduttori
 
-173.320.2
+<sup>1</sup> Gli interpreti ricevono di regola un’indennità compresa tra 60 e 120 franchi l’ora. La tariffa dipende dalla formazione e dall’esperienza professionale.
 
-Autorità giudiziarie federali
+<sup>2</sup> I traduttori ricevono un’indennità corrispondente alle tariffe in uso nel ramo.
 
-3 L’indennità è fissata sulla base della nota particolareggiata delle spese presentata
+<sup>3</sup> In caso d’assoggettamento all’imposta sul valore aggiunto, l’ammontare dell’imposta dovuta dall’interprete o dal traduttore è aggiunta all’indennità.
 
-dal perito.
-4 In caso d’assoggettamento all’imposta sul valore aggiunto, l’ammontare dell’impo-
+<sup>4</sup> Salvo diverso accordo, l’indennità per i disborsi e le spese è retta dall’articolo 11.
 
-sta dovuta dal perito è aggiunta all’indennità.
-5 Prima di affidare un mandato peritale, il Tribunale può esigere un preventivo di
+# Capitolo 3: Disposizioni finali
 
-spesa.
-6 Salvo diverso accordo, l’indennità per i disborsi e le spese è retta dall’articolo 11.
+###### Art. 22 Diritto previgente: abrogazione
 
-Art. 21
+Il regolamento del Tribunale amministrativo federale dell’11 dicembre 2006[^15] sulle tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale è abrogato.
 
-Indennità per gli interpreti e i traduttori
-
-1 Gli interpreti ricevono di regola un’indennità compresa tra 60 e 120 franchi l’ora.
-
-La tariffa dipende dalla formazione e dall’esperienza professionale.
-2 I traduttori ricevono un’indennità corrispondente alle tariffe in uso nel ramo.
-3 In caso d’assoggettamento all’imposta sul valore aggiunto, l’ammontare dell’imposta dovuta dall’interprete o dal traduttore è aggiunta all’indennità.
-4 Salvo diverso accordo, l’indennità per i disborsi e le spese è retta dall’articolo 11.
-
-Capitolo 3: Disposizioni finali
-Art. 22
-
-Diritto previgente: abrogazione
-
-Il regolamento del Tribunale amministrativo federale dell’11 dicembre 20063 sulle
-tasse e sulle spese ripetibili nelle cause dinanzi al Tribunale amministrativo federale
-è abrogato.
-Art. 23
-
-Entrata in vigore
+###### Art. 23 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° giugno 2008.
 
-3
-
-6
-
-[RU 2006 5305]
+[^1]: RS 173.32
+[^2]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^3]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^4]: RS 172.021
+[^5]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^6]: Introdotto dal n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^7]: Introdotto dal n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^8]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^9]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^10]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^11]: RS 172.220.111.31
+[^12]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^13]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^14]: Nuovo testo giusta il n. I dell’O del TAF del 20 ago. 2010, in vigore dal 1° apr. 2010 (RU 2010 945).
+[^15]: [RU 2006 5305]

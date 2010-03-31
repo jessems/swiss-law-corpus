@@ -5,391 +5,239 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/321"
 title: "Règlement du 21 février 2008 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral (FITAF)"
 short: "FITAF"
 lang: "fr"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20080601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-321-20080601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20100401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-321-20100401-fr-xml-5.xml"
+format: "akn"
 ---
 
-Règlement
-concernant les frais, dépens et indemnités
-fixés par le Tribunal administratif fédéral
-
 173.320.2
+
+Règlement<br>concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral
 
 (FITAF)
-du 21 février 2008 (Etat le 1er juin 2008)
+
+du 21 février 2008 (État le 1<sup>er</sup> avril 2010)
 
 Le Tribunal administratif fédéral,
-vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral
-(LTAF)1,
+
+vu l’art. 16, al. 1, let. a, de la loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)[^1],
+
 édicte le règlement suivant:
 
-Chapitre 1
+# Chapitre 1 Frais
 
-Frais
+###### Art. 1 Frais de procédure
 
-Art. 1
+<sup>1</sup> Les frais de procédure devant le Tribunal administratif fédéral (tribunal) comprennent l’émolument judiciaire et les débours.
 
-Frais de procédure
+<sup>2</sup> L’émolument judiciaire couvre les frais de photocopie des mémoires et les frais administratifs normaux, tels que les frais pour le personnel, les locaux et le matériel ainsi que les frais postaux, téléphoniques et de télécopie.
 
-1 Les frais de procédure devant le Tribunal administratif fédéral (tribunal) compren-
+<sup>3</sup> Les débours comprennent notamment les frais de traduction et les frais occasionnés par l’administration des preuves. Les frais de traduction ne sont pas facturés lorsqu’il s’agit de la traduction d’une langue officielle à une autre.
 
-nent l’émolument judiciaire et les débours.
-2 L’émolument judiciaire couvre les frais de photocopie des mémoires et les frais
+###### Art. 2 Calcul de l’émolument judiciaire
 
-administratifs normaux, tels que les frais pour le personnel, les locaux et le matériel
-ainsi que les frais postaux, téléphoniques et de télécopie.
-3 Les débours comprennent notamment les frais de traduction et les frais occasionnés
+<sup>1</sup> L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur et de la difficulté de la cause, de la façon de procéder des parties et de leur situation financière. Les modes de calcul des frais prévus par des lois spéciales sont réservés.
 
-par l’administration des preuves. Les frais de traduction ne sont pas facturés lorsqu’il s’agit de la traduction d’une langue officielle à une autre.
-Art. 2
+<sup>2</sup> Le tribunal peut fixer un émolument judiciaire dépassant les montants maximaux visés aux art. 3 et 4, si des motifs particuliers le justifient, notamment une procédure téméraire ou nécessitant un travail exceptionnel.[^2]
 
-Calcul de l’émolument judiciaire
+<sup>3</sup> S’agissant de décisions relatives à des mesures provisionnelles, à la récusation, à la restitution d’un délai, à la révision ou à l’interprétation d’une décision, ainsi que de recours formés contre des décisions incidentes, les frais peuvent être revus à la baisse compte tenu du travail réduit qui en découle. Les montants minimaux mentionnés aux art. 3 et 4 doivent être respectés.
 
-1 L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur
+###### Art. 3 Emolument judiciaire dans les contestations non pécuniaires
 
-et de la difficulté de la cause, de la façon de procéder des parties et de leur situation
-financière. Les modes de calcul des frais prévus par des lois spéciales sont réservés.
-2 L’émolument judiciaire peut être revu à la hausse en cas de procédure téméraire.
-Les montants maximaux mentionnés aux art. 3 et 4 doivent être respectés.
-3 S’agissant de décisions relatives à des mesures provisionnelles, à la récusation, à la
-restitution d’un délai, à la révision ou à l’interprétation d’une décision, ainsi que de
-recours formés contre des décisions incidentes, les frais peuvent être revus à la
-baisse compte tenu du travail réduit qui en découle. Les montants minimaux mentionnés aux art. 3 et 4 doivent être respectés.
+Dans les contestations non pécuniaires, le montant de l’émolument judiciaire se situe entre:
 
-RO 2008 2209
-1
-RS 173.32
+- a. 200 et 3000 francs dans les contestations tranchées à juge unique;
+- b. 200 et 5000 francs dans les autres cas.
 
-1
-
-173.320.2
-Art. 3
-
-Autorités judiciaires fédérales
-
-Emolument judiciaire dans les contestations non pécuniaires
-
-Dans les contestations non pécuniaires, le montant de l’émolument judiciaire se situe
-entre:
-a.
-
-200 et 3000 francs dans les contestations tranchées à juge unique;
-
-b.
-
-200 et 5000 francs dans les autres cas.
-
-Art. 4
-
-Emolument judiciaire dans les contestations pécuniaires
+###### Art. 4[^3] Emolument judiciaire dans les contestations pécuniaires
 
 Dans les contestations pécuniaires, l’émolument judiciaire se monte à:
-Valeur litigieuse en francs
 
-Emolument en francs
+| Valeur litigieuse en francs | Emolument en francs |
+|---|---|
+| 0 – 10 000 | 200 – 5 000 |
+| 10 000 – 20 000 | 500 – 5 000 |
+| 20 000 – 50 000 | 1 000 – 5 000 |
+| 50 000 – 100 000 | 1 500 – 7 000 |
+| 100 000 – 200 000 | 2 000 – 10 000 |
+| 200 000 – 500 000 | 3 000 – 14 000 |
+| 500 000 – 1 000 000 | 5 000 – 20 000 |
+| 1 000 000 – 5 000 000 | 7 000 – 40 000 |
+| plus de 5 000 000 | 15 000 – 50 000 |
 
-0 – 010 000
-10 000 – 020 000
-20 000 – 50 000
-50 000 – 100 000
-100 000 – 200 000
-200 000 – 500 000
-500 000 – 1 000 000
-1 000 000 – 5 000 000
-plus de 5 000 000
+###### Art. 5 Frais en cas de procédure devenue sans objet
 
-200– 5 000
-500– 5 000
-1 000– 5 000
-1 500– 5 000
-2 000– 8 000
-3 000–12 000
-5 000–20 000
-7 000–40 000
-15 000–50 000
+Lorsqu’une procédure devient sans objet, les frais sont en règle générale mis à la charge de la partie dont le comportement a occasionné cette issue. Si la procédure est devenue sans objet, sans que cela soit imputable aux parties, les frais de procédure sont fixés au vu de l’état des faits avant la survenance du motif de liquidation.
 
-Art. 5
+###### Art. 6 Remise des frais de procédure
 
-Frais en cas de procédure devenue sans objet
+Les frais de procédure peuvent être remis totalement ou partiellement à une partie ne bénéficiant pas de l’assistance judiciaire prévue à l’art. 65 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^4] lorsque:
 
-Lorsqu’une procédure devient sans objet, les frais sont en règle générale mis à la
-charge de la partie dont le comportement a occasionné cette issue. Si la procédure
-est devenue sans objet, sans que cela soit imputable aux parties, les frais de procédure sont fixés au vu de l’état des faits avant la survenance du motif de liquidation.
-Art. 6
+- a.[^5] le recours est réglé par un désistement ou une transaction sans avoir causé un travail considérable;
+- b. pour d’autres motifs ayant trait au litige ou à la partie en cause, il ne paraît pas équitable de mettre les frais de procédure à la charge de celle-ci.
 
-Remise des frais de procédure
+###### Art. 6a[^6] Consorts
 
-Les frais de procédure peuvent être remis totalement ou partiellement à une partie ne
-bénéficiant pas de l’assistance judiciaire prévue à l’art. 65 de la loi fédérale du
-20 décembre 1968 sur la procédure administrative2 lorsque:
+Sauf disposition contraire, les frais judiciaires mis conjointement à la charge de plusieurs personnes sont supportés par elles à parts égales et solidairement.
 
-2
+# Chapitre 2 Dépens et indemnités
 
-2
+## Section 1 Dépens alloués aux parties et indemnités allouées aux mandataires d’office
 
-a.
+###### Art. 7 Principe
 
-le recours est réglé par un désistement sans avoir causé un travail considérable au tribunal;
+<sup>1</sup> La partie qui obtient gain de cause a droit aux dépens pour les frais nécessaires causés par le litige.
 
-b.
+<sup>2</sup> Lorsqu’une partie n’obtient que partiellement gain de cause, les dépens auxquels elle peut prétendre sont réduits en proportion.
 
-pour d’autres motifs ayant trait au litige ou à la partie en cause, il ne paraît
-pas équitable de mettre les frais de procédure à la charge de celle-ci.
+<sup>3</sup> Les autorités fédérales et, en règle générale, les autres autorités parties n’ont pas droit aux dépens.
 
-RS 172.021
+<sup>4</sup> Si les frais sont relativement peu élevés, le tribunal peut renoncer à allouer des dépens.
 
-Frais, dépens et indemnités fixés par le TAF
+<sup>5</sup> L’art. 6*a* s’applique par analogie.[^7]
 
-173.320.2
+###### Art. 8[^8] Dépens
 
-Chapitre 2 Dépens et indemnités
-Section 1
-Dépens alloués aux parties et indemnités allouées aux mandataires
-d’office
-Art. 7
+<sup>1</sup> Les dépens comprennent les frais de représentation et les éventuels autres frais de la partie.
 
-Principe
+<sup>2</sup> Les frais non nécessaires ne sont pas indemnisés.
 
-1 La partie qui obtient gain de cause a droit aux dépens pour les frais nécessaires
+###### Art. 9 Frais de représentation
 
-causés par le litige.
-2 Lorsqu’une partie n’obtient que partiellement gain de cause, les dépens auxquels
+<sup>1</sup>
 
-elle peut prétendre sont réduits en proportion.
-3 Les autorités fédérales et, en règle générale, les autres autorités parties n’ont pas
+Les frais de représentation comprennent:
 
-droit aux dépens.
-4 Si les frais sont relativement peu élevés, le tribunal peut renoncer à allouer des
+- a. les honoraires d’avocat ou l’indemnité du mandataire professionnel n’exerçant pas la profession d’avocat;
+- b.[^9] les débours, notamment les frais de photocopie de documents, les frais de déplacement, d’hébergement et de repas et les frais de port et de téléphone;
+- c.[^10] la TVA pour les indemnités mentionnées aux let. a et b, pour autant qu’elles soient soumises à l’impôt et que la TVA n’ait pas déjà été prise en compte.
 
-dépens.
-Art. 8
+<sup>2</sup> Aucune indemnité n’est due lorsqu’il existe un rapport de travail entre le représentant et la partie.
 
-Dépens
+###### Art. 10 Honoraires d’avocat et indemnité du mandataire professionnel n’exerçant pas la profession d’avocat
 
-Les dépens comprennent les frais de représentation et les éventuels autres frais
-nécessaires de la partie.
-Art. 9
+<sup>1</sup> Les honoraires d’avocat et l’indemnité du mandataire professionnel n’exerçant pas la profession d’avocat sont calculés en fonction du temps nécessaire à la défense de la partie représentée.
 
-Frais de représentation
+<sup>2</sup> Le tarif horaire des avocats est de 200 francs au moins et de 400 francs au plus, pour les mandataires professionnels n’exerçant pas la profession d’avocat, il est de 100 francs au moins et de 300 francs au plus. Ces tarifs s’entendent hors TVA.
 
-1 Les frais de représentation comprennent:
+<sup>3</sup> En cas de contestations pécuniaires, les honoraires d’avocat ou l’indemnité du mandataire professionnel n’exerçant pas la profession d’avocat peuvent être augmentés dans une mesure appropriée.
 
-a.
+###### Art. 11[^11] Frais du représentant
 
-les honoraires d’avocat ou l’indemnité du mandataire professionnel
-n’exerçant pas la profession d’avocat;
+<sup>1</sup>
 
-b.
+Les frais sont remboursés sur la base des coûts effectifs. Sont remboursés au plus:
 
-le remboursement des débours, notamment des frais de photocopie de documents, des frais de déplacement et de repas, des frais de port et de téléphone;
+- a. pour les déplacements: les frais d’utilisation des transports publics en première classe;
+- b. pour les voyages en avion depuis l’étranger: le prix du billet en classe économique, à un tarif avantageux;
+- c. pour le déjeuner et le dîner: 25 francs par repas;
+- d. pour la nuitée, y compris le petit déjeuner: 170 francs.
 
-c.
+<sup>2</sup> En lieu et place du remboursement des frais du voyage en train, une indemnité peut exceptionnellement être accordée pour l’usage d’un véhicule automobile privé, notamment s’il permet un gain de temps considérable. L’indemnité est fixée en fonction des kilomètres parcourus, conformément à l’art. 46 de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération<sup>[^12]</sup>.
 
-le remboursement de la TVA pour les indemnités mentionnées aux let. a et
-b, pour autant qu’elles soient soumises à l’impôt et que la TVA n’ait pas
-déjà été prise en compte.
+<sup>3</sup> Un montant forfaitaire peut être accordé en lieu et place du remboursement des frais effectifs prévus aux al. 1 et 2, si des circonstances particulières le justifient.
 
-2 Aucune indemnité n’est due lorsqu’il existe un rapport de travail entre le représen-
+<sup>4</sup> Les photocopies peuvent être facturées au prix de 50 centimes par page.
 
-tant et la partie.
-Art. 10
+###### Art. 12[^13] Avocats commis d’office
 
-Honoraires d’avocat et indemnité du mandataire professionnel
-n’exerçant pas la profession d’avocat
+Les art. 8 à 11 s’appliquent par analogie aux avocats commis d’office.
 
-1 Les honoraires d’avocat et l’indemnité du mandataire professionnel n’exerçant pas
-
-la profession d’avocat sont calculés en fonction du temps nécessaire à la défense de
-la partie représentée.
-2 Le tarif horaire des avocats est de 200 francs au moins et de 400 francs au plus,
-pour les mandataires professionnels n’exerçant pas la profession d’avocat, il est de
-100 francs au moins et de 300 francs au plus. Ces tarifs s’entendent hors TVA.
-
-3
-
-173.320.2
-
-Autorités judiciaires fédérales
-
-3 En cas de contestations pécuniaires, les honoraires d’avocat ou l’indemnité du
-
-mandataire professionnel n’exerçant pas la profession d’avocat peuvent être augmentés
-dans une mesure appropriée.
-Art. 11
-
-Frais du représentant
-
-1 Les frais sont remboursés sur la base des coûts effectifs. Sont remboursés au plus:
-
-a.
-
-pour les déplacements: les frais d’utilisation des transports publics en première classe;
-
-b.
-
-pour les repas de midi et du soir: 25 francs par repas.
-
-2 Les photocopies peuvent être facturées au prix de 50 centimes par page.
-
-Art. 12
-
-Avocats commis d’office
-
-L’indemnité des avocats commis d’office est la même que celle des représentants
-conventionnels.
-Art. 13
-
-Autres frais nécessaires des parties
+###### Art. 13 Autres frais nécessaires des parties
 
 Sont remboursés comme autres frais nécessaires des parties:
-a.
 
-les frais accessoires de la partie en tant qu’ils dépassent 100 francs;
+- a.[^14] les frais accessoires de la partie conformément à l’art. 11, al. 1 à 4, en tant qu’ils dépassent 100 francs;
+- b. la perte de gain en tant qu’elle dépasse le gain d’une journée et que la partie qui obtient gain de cause se trouve dans une situation financière modeste.
 
-b.
+###### Art. 14 Calcul des dépens
 
-la perte de gain en tant qu’elle dépasse le gain d’une journée et que la partie
-qui obtient gain de cause se trouve dans une situation financière modeste.
+<sup>1</sup> Les parties qui ont droit aux dépens et les avocats commis d’office doivent faire parvenir avant le prononcé un décompte de leurs prestations au tribunal.
 
-Art. 14
+<sup>2</sup> Le tribunal fixe les dépens et l’indemnité des avocats commis d’office sur la base du décompte. A défaut de décompte, le tribunal fixe l’indemnité sur la base du dossier.
 
-Calcul des dépens
+###### Art. 15 Dépens en cas de procédure devenue sans objet
 
-1 Les parties qui ont droit aux dépens et les avocats commis d’office doivent faire
+Lorsqu’une procédure devient sans objet, le tribunal examine s’il y a lieu d’allouer des dépens. L’art. 5 s’applique par analogie à la fixation des dépens.
 
-parvenir avant le prononcé un décompte de leurs prestations au tribunal.
-2 Le tribunal fixe les dépens et l’indemnité des avocats commis d’office sur la base
+## Section 2 Indemnité allouée aux témoins et aux personnes appelées à donner des renseignements
 
-du décompte. A défaut de décompte, le tribunal fixe l’indemnité sur la base du
-dossier.
-Art. 15
+###### Art. 16 Principe
 
-Dépens en cas de procédure devenue sans objet
+Les témoins ont droit à une indemnité et au remboursement des frais nécessaires et attestés par des justificatifs.
 
-Lorsqu’une procédure devient sans objet, le tribunal examine s’il y a lieu d’allouer
-des dépens. L’art. 5 s’applique par analogie à la fixation des dépens.
+###### Art. 17 Indemnité de témoin
 
-4
+<sup>1</sup>
 
-Frais, dépens et indemnités fixés par le TAF
+Les témoins reçoivent une indemnité:
 
-173.320.2
+- a. de 30 à 100 francs, lorsque le temps consacré au procès, y compris la durée nécessaire des déplacements, ne dépasse pas une demi-journée;
+- b. de 50 à 150 francs par jour, lorsque le temps consacré au procès dépasse une demi-journée.
 
-Section 2
-Indemnité allouée aux témoins et aux personnes appelées à donner
-des renseignements
-Art. 16
+<sup>2</sup> En cas de perte de gain, les témoins reçoivent une indemnité qui se situe, en règle générale, entre 25 et 150 francs l’heure. Si des circonstances particulières le justifient, le tribunal peut décider d’octroyer au témoin une indemnité couvrant son manque à gagner effectif. Celui-ci n’est pas pris en considération s’il est extraordinairement élevé.
 
-Principe
+###### Art. 18 Frais
 
-Les témoins ont droit à une indemnité et au remboursement des frais nécessaires et
-attestés par des justificatifs.
-Art. 17
+<sup>1</sup> L’indemnité pour les frais est calculée conformément à l’art. 11, al. 1 à 3.[^15]
 
-Indemnité de témoin
+<sup>2</sup> Le témoin qui, pour cause de maladie, d’infirmité ou de vieillesse ou pour d’autres raisons, doit emprunter un moyen de transport spécial, a droit au remboursement des frais qui en découlent.
 
-1 Les témoins reçoivent une indemnité:
+<sup>3</sup> Si des circonstances particulières exigent que le témoin soit accompagné, son accompagnateur a droit à la même indemnisation que les témoins.
 
-a.
+###### Art. 19 Indemnité allouée aux personnes appelées à donner des renseignements
 
-de 30 à 100 francs, lorsque le temps consacré au procès, y compris la durée
-nécessaire des déplacements, ne dépasse pas une demi-journée;
+Les personnes appelées à donner des renseignements ou d’autres tiers concernés par des mesures d’administration des preuves ont droit à la même indemnisation que les témoins.
 
-b.
+## Section 3 Indemnité allouée aux experts, interprètes et traducteurs
 
-de 50 à 150 francs par jour, lorsque le temps consacré au procès dépasse une
-demi-journée.
+###### Art. 20 Indemnité allouée aux experts
 
-2 En cas de perte de gain, les témoins reçoivent une indemnité qui se situe, en règle
+<sup>1</sup> Le tribunal indemnise les experts en fonction des prestations occasionnées par l’exécution de leur mandat.
 
-générale, entre 25 et 150 francs l’heure. Si des circonstances particulières le justifient, le tribunal peut décider d’octroyer au témoin une indemnité couvrant son
-manque à gagner effectif. Celui-ci n’est pas pris en considération s’il est extraordinairement élevé.
-Art. 18
+<sup>2</sup> Le tarif appliqué est fonction des connaissances nécessaires et de la difficulté du mandat; les experts qui exercent leur activité à titre indépendant sont généralement indemnisés selon les tarifs usuels de la branche ou selon convention.
 
-Frais
+<sup>3</sup> Le montant de l’indemnité est fixé sur la base de la note d’honoraires adressée par l’expert.
 
-1 L’indemnité pour les frais est calculée conformément à l’art. 11, al. 1.
-2 Le témoin qui, pour cause de maladie, d’infirmité ou de vieillesse ou pour d’autres
+<sup>4</sup> Les indemnités prévues aux al. 1 à 3 sont augmentées de la TVA, pour autant qu’elles y soient soumises.
 
-raisons, doit emprunter un moyen de transport spécial, a droit au remboursement des
-frais qui en découlent.
-3 Si des circonstances particulières exigent que le témoin soit accompagné, son
+<sup>5</sup> Avant de confier un mandat d’expertise, le tribunal peut demander un devis.
 
-accompagnateur a droit à la même indemnisation que les témoins.
-Art. 19
+<sup>6</sup> Sauf convention contraire, les frais et débours sont remboursés conformément à l’art. 11.
 
-Indemnité allouée aux personnes appelées
-à donner des renseignements
+###### Art. 21 Indemnité allouée aux interprètes et aux traducteurs
 
-Les personnes appelées à donner des renseignements ou d’autres tiers concernés par
-des mesures d’administration des preuves ont droit à la même indemnisation que les
-témoins.
+<sup>1</sup> En règle générale, les interprètes sont indemnisés à raison de 60 à 120 francs l’heure. Le tarif appliqué est fonction de leur formation et de leur expérience professionnelle.
 
-5
+<sup>2</sup> Les traducteurs sont indemnisés selon les tarifs usuels de la branche.
 
-173.320.2
+<sup>3</sup> Les indemnités prévues aux al. 1 et 2 sont augmentées de la TVA, pour autant qu’elles y soient soumises.
 
-Autorités judiciaires fédérales
+<sup>4</sup> Sauf convention contraire, les frais et débours sont remboursés conformément à l’art. 11.
 
-Section 3
+# Chapitre 3 Dispositions finales
 
-Indemnité allouée aux experts, interprètes et traducteurs
+###### Art. 22 Abrogation du droit en vigueur
 
-Art. 20
+Le règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés par le Tribunal administratif fédéral[^16] est abrogé.
 
-Indemnité allouée aux experts
+###### Art. 23 Entrée en vigueur
 
-1 Le tribunal indemnise les experts en fonction des prestations occasionnées par
+Le présent règlement entre en vigueur le 1<sup>er</sup> juin 2008.
 
-l’exécution de leur mandat.
-2 Le tarif appliqué est fonction des connaissances nécessaires et de la difficulté du
-
-mandat; les experts qui exercent leur activité à titre indépendant sont généralement
-indemnisés selon les tarifs usuels de la branche ou selon convention.
-3 Le montant de l’indemnité est fixé sur la base de la note d’honoraires adressée par
-
-l’expert.
-4 Les indemnités prévues aux al. 1 à 3 sont augmentées de la TVA, pour autant
-
-qu’elles y soient soumises.
-5 Avant de confier un mandat d’expertise, le tribunal peut demander un devis.
-6 Sauf convention contraire, les frais et débours sont remboursés conformément à
-
-l’art. 11.
-Art. 21
-
-Indemnité allouée aux interprètes et aux traducteurs
-
-1 En règle générale, les interprètes sont indemnisés à raison de 60 à 120 francs
-
-l’heure. Le tarif appliqué est fonction de leur formation et de leur expérience professionnelle.
-2 Les traducteurs sont indemnisés selon les tarifs usuels de la branche.
-3 Les indemnités prévues aux al. 1 et 2 sont augmentées de la TVA, pour autant
-
-qu’elles y soient soumises.
-4 Sauf convention contraire, les frais et débours sont remboursés conformément à
-
-l’art. 11.
-
-Chapitre 3
-
-Dispositions finales
-
-Art. 22
-
-Abrogation du droit en vigueur
-
-Le règlement du 11 décembre 2006 concernant les frais, dépens et indemnités fixés
-par le Tribunal administratif fédéral3 est abrogé.
-Art. 23
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er juin 2008.
-
-3
-
-6
-
-[RO 2006 5305]
+[^1]: RS 173.32
+[^2]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^3]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^4]: RS 172.021
+[^5]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^6]: Introduit par le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^7]: Introduit par le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^8]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^9]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^10]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^11]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^12]: RS 172.220.111.31
+[^13]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^14]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^15]: Nouvelle teneur selon le ch. I de l’O du TAF du 20 août 2009, en vigueur depuis le 1er avr. 2010 (RO 2010 945).
+[^16]: [RO 2006 5305]
