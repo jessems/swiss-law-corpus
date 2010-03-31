@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.51.1.1"
 title: "ARRÊTÉ concernant l'acquisition d'immeubles par des personnes à l'étranger sur le territoire de la Commune de Chardonne"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6bc16cb3-2709-48b8-9114-c62c48bccbbc/html"
+version: "2010-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e0dd8ef5-58ef-4b8c-b12a-02efbd4a647c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24210"
 format: "portal-html"
 ---
@@ -45,7 +45,7 @@ arrête
 
 ###### Art. 4[^3]
 
-<sup>1</sup> L'acquisition n'est autorisée qu'à concurrence d'une quote-part déterminée des locaux d'habitation (art. 13, al. 1, litt c LFAIE[^1] ) en limitant les autorisations comme suit :
+<sup>1</sup> L'acquisition n'est autorisée qu'à concurrence d'une quote-part déterminée des locaux d'habitation (art. 13, al. 1, litt. c, LFAIE[^1] ) en limitant les autorisations comme suit :
 
 - a. concernant les zones d'habitation moyenne densité, faible densité A et B ainsi que la zone de Beaumaroche
   - 1 autorisation pour les bâtiments de 2 à 4 logements ;
@@ -64,7 +64,9 @@ arrête
     - 4 autorisations pour le secteur 5 ;
     - 4 autorisations pour le secteur 2.
   - PPA Hôtel Le Mirador
-    - 4 autorisations pour l'aile est (bâtiment ECA No 1339a).
+    - 4 autorisations pour l'aile est (bâtiment ECA No1339a).
+  - PPA Résidences du Parc
+    - 8 autorisations pour l'ensemble du secteur.
 
 ###### Art. 5
 
