@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20080101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 974.01
 
-vom 12. Dezember 1977 (Stand am 1. Januar 2008)
+vom 12. Dezember 1977 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -78,7 +78,7 @@ Ausdruck gemäss Art. 21 Ziff. 23 der V vom 17. Nov. 1999, in Kraft seit 1. Juli
 
 974.01
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 2 Im Falle der Mitsprache ist das zuständige Bundesamt durch die Meinung des Mit-
 
@@ -146,7 +146,7 @@ Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 ü
 die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
 Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
@@ -210,7 +210,7 @@ Rahmenkredite.
 
 974.01
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 4 Der Bundesrat bestimmt, welches der beiden Bundesämter für jede einzelne inter-
 
@@ -259,6 +259,11 @@ obliegt dem für die Konferenz, Organisation oder das Gremium zuständigen Bunde
 2 Dieses Bundesamt vertritt die Schweiz an der Konferenz, in der Organisation oder
 
 dem Gremium; andere Bundesämter und -stellen nehmen wenn nötig an den Verhandlungen teil.
+Art. 14
+
+Massnahmen
+
+1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.8
 
 7
 
@@ -267,15 +272,10 @@ dem Gremium; andere Bundesämter und -stellen nehmen wenn nötig an den Verhandl
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
-
-Art. 14
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Massnahmen
-
-1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.8
 2 Für die operationelle humanitäre Hilfe verfügt die DEZA über das Schweizerische
 
 Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für
@@ -309,6 +309,7 @@ Franken kosten.13
 2 Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch
 
 Anhang 2 bestimmt.14
+
 8
 9
 10
@@ -346,7 +347,7 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 
 Art. 1715
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 Mehrkosten
 
@@ -390,8 +391,12 @@ privat- oder öffentlich-rechtliche sowie völkerrechtliche Vereinbarungen treff
 3 Völkerrechtliche Vereinbarungen, die allgemeine Grundsätze der Zusammenarbeit
 
 mit einem oder mehreren Staaten oder mit einer internationalen Organisation betreffen, sind von dieser Abschlusskompetenz ausgenommen.
+Art. 22
 
-15
+Personal
+
+Die zuständigen Bundesstellen können für die Durchführung von Massnahmen der
+Entwicklungszusammenarbeit und humanitären Hilfe geeignetes Personal privat15
 16
 17
 
@@ -404,16 +409,11 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
-
-Art. 22
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Personal
-
-Die zuständigen Bundesstellen können für die Durchführung von Massnahmen der
-Entwicklungszusammenarbeit und humanitären Hilfe geeignetes Personal privatrechtlich anstellen. Dieses wird persönlich und wenn nötig beruflich auf den Einsatz
+rechtlich anstellen. Dieses wird persönlich und wenn nötig beruflich auf den Einsatz
 vorbereitet.
 Art. 23
 
@@ -456,6 +456,16 @@ die Vorbereitung von Beschlüssen des Bundesrates über einzelne Fragen und
 Massnahmen im Bereich der internationalen Entwicklungszusammenarbeit,
 die von grundsätzlicher Bedeutung sind;
 
+c.
+
+Entscheidungen, in Zweifelsfällen, über die Durchführung der Verordnung,
+wobei wichtige Fragen dem Bundesrat unterbreitet werden;
+
+d.
+
+die Beratung des Finanzplanes für die «öffentliche Entwicklungshilfe» der
+Schweiz.
+
 [AS 1975 2373, 1988 1206, 1993 2525. AS 1996 518 Art. 71 Bst. b]. Siehe heute die V
 vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11).
 Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
@@ -469,17 +479,7 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 
 974.01
 
-Wirtschaftliche und technische Zusammenarbeit
-
-c.
-
-Entscheidungen, in Zweifelsfällen, über die Durchführung der Verordnung,
-wobei wichtige Fragen dem Bundesrat unterbreitet werden;
-
-d.
-
-die Beratung des Finanzplanes für die «öffentliche Entwicklungshilfe» der
-Schweiz.
+Internationale wirtschaftliche und technische Zusammenarbeit
 
 3 Die DEZA stellt den Präsidenten, koordiniert die Arbeiten und führt das Sekretariat. Jede Stelle, die im IKEZ vertreten ist, kann die Einberufung einer Sitzung verlangen.
 
@@ -516,6 +516,15 @@ Kommissionen verlangt, einberufen.
 Sitzungen.
 Art. 2625
 
+7. Abschnitt: Besondere Aufgaben
+Art. 27
+
+Information und Pflege der Beziehungen im Inland
+
+1 Die zuständigen Bundesämter informieren die Öffentlichkeit über die internatio-
+
+nale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
+über den schweizerischen Beitrag.26
 22
 23
 24
@@ -531,19 +540,10 @@ Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
 Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-7. Abschnitt: Besondere Aufgaben
-Art. 27
-
-Information und Pflege der Beziehungen im Inland
-
-1 Die zuständigen Bundesämter informieren die Öffentlichkeit über die internatio-
-
-nale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
-über den schweizerischen Beitrag.26
 2 Sie
 
 pflegen die Beziehungen zu den Kantonen, Gemeinden und Hochschulen
@@ -594,14 +594,56 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung 
 
 974.01
 
-Wirtschaftliche und technische Zusammenarbeit
+Internationale wirtschaftliche und technische Zusammenarbeit
+
+8a. Abschnitt:28
+Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen
+Zusammenarbeit in Entwicklungs- und Transitionsländern
+Art. 30a
+
+Zweck und Aufgaben
+
+1 Der
+
+Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel,
+namentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
+einer privatrechtlichen Aktiengesellschaft.
+
+2 Der Bund hält mindestens zwei Drittel der Stimmrechte und des Kapitals der
+
+Gesellschaft.
+Art. 30b
+
+Wahrnehmung der Aktionärsrechte
+
+1 Der Bundesrat übt die Rechte des Aktionärs aus.
+2 Das EVD bereitet die eignerpolitischen Geschäfte vor und koordiniert diese mit
+
+den Fachstellen des Bundes.
+Art. 30c
+
+Strategische Ziele
+
+1 Der Bundesrat legt jeweils für vier Jahre die strategischen Ziele fest. Er orientiert
+
+sich dabei an den anerkannten Prinzipien der Entwicklungszusammenarbeit und an
+den Grundsätzen der Subsidiarität und der Nachhaltigkeit.
+2 Der Verwaltungsrat der Gesellschaft erstattet dem Bundesrat jährlich Bericht über
+
+die Zielerreichung und stellt die notwendigen Informationen für die Überprüfung der
+Zielerreichung zur Verfügung.
+Art. 30d
+
+Finanzierung
+
+Die Gesellschaft finanziert sich durch eigene Geschäftstätigkeit.
 
 9. Abschnitt: Schlussbestimmungen
 Art. 31
 
 Aufhebung bisherigen Rechts
 
-Es wird insbesondere die Verordnung vom 13. September 197228 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
+Es wird insbesondere die Verordnung vom 13. September 197229 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
 Art. 32
 
 Inkrafttreten
@@ -609,14 +651,53 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
 28
+29
 
 10
 
+Eingefügt gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. April 2010
+(AS 2010 933).
 [AS 1972 2427]
+
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
+
+974.01
+
+Übergangsbestimmungen zur Änderung vom 5. März 201030
+1 Das EVD:
+
+a.
+
+bereitet das notwendige Vertragswerk für die Beteiligung des Bundes an der
+Gesellschaft vor und stellt dem Bundesrat Antrag; es stellt dabei sicher, dass
+die Pflichten der Gesellschaft (Art. 30c Abs. 2) vertraglich verankert werden;
+
+b.
+
+bereitet die Übertragung des Portfolios vom SECO auf die Gesellschaft vor
+und stellt dem Bundesrat Antrag;
+
+c.
+
+unterbreitet dem Bundesrat die weiteren eignerpolitischen Geschäfte (Wahl
+und Mandate der Bundesvertreter in Verwaltungsrat und der externen Revisionsstelle);
+
+d.
+
+trifft alle weiteren für die Umsetzung von Buchstabe a und b notwendigen
+Vorkehrungen.
+
+2 Buchstabe b erfolgt in Rücksprache mit der Eidgenössischen Finanzverwaltung.
+
+30
+
+AS 2010 933
 
 11
 
-29
+12
+
+31
 
 DEZA
 
@@ -652,10 +733,10 @@ Angelegenheiten und
 und des Eidgenös
 des Eidgenössischen
 und des Eidgenösdes Eidgenössischen
-sischen FinanzFinanzdepartementes
-sischen FinanzFinanzdepartementes
-departementes
-departementes
+sischen Finanzdeparte- Finanzdepartementes
+sischen Finanzdeparte- Finanzdepartementes
+mentes
+mentes
 
 Bundesrat
 
@@ -706,7 +787,7 @@ des Einsatzes privatwirt(Art. 8 Abs. 4)
 schaftlicher Mittel (Art. 9
 und 10)
 
-Anhang 129
+Anhang 131
 
 974.01
 
@@ -716,13 +797,13 @@ Verpflichtungsbetrag
 
 Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
 
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe – V
+Internationale wirtschaftliche und technische Zusammenarbeit
+
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Wirtschaftliche und technische Zusammenarbeit
-
-Anhang 230
+Anhang 232
 
 Finanzkompetenzen im Bereich der humanitären Hilfe
 (Art. 16)
@@ -744,10 +825,16 @@ bis 5 Mio Fr.
 
 DEZA
 
-30
-
-12
+32
 
 Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I
 13 der V vom 26. Juni 1996 über die Neuzuordnung von Entschiedungsbefugnissen in der
 Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+
+13
+
+974.01
+
+14
+
+Internationale wirtschaftliche und technische Zusammenarbeit
