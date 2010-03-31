@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.16"
 title: "Arrêté fixant la rémunération des personnes ayant l’obligation légale ou réglementaire d’effectuer un stage dans le cadre de leurs études"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/60170/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/60172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11385"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ fixant la rémunération des personnes
 ayant l’obligation légale ou réglementaire
 d’effectuer un stage dans le cadre de leurs études
 
+Etat au
+er
+1 avril 2010
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
 vu le règlement général d'application de la loi sur le statut de la fonction
@@ -29,17 +33,51 @@ sur la proposition du conseiller d'Etat, chef du Département de la justice, de 
 sécurité et des finances,
 arrête:
 
-Article premier La rémunération mensuelle (base 2006) des stagiaires de
+Article premier4) La rémunération mensuelle (base 2006) des stagiaires de
 l'administration cantonale est la suivante:
-Stagiaires préparant une maturité professionnelle commerciale .. Fr.1300.–
-Stagiaires des HES du domaine social ........................................ Fr.1400.–
-Stagiaires licenciés préparant un brevet d'avocat, un diplôme
-postgrade, etc. .............................................................................. Fr.1700.–
-Art. 2 Les stages préparatoires d'information ou de sensibilisation ne sont
-pas rémunérés.
+a) stagiaires préparant une maturité professionnelle ou un
+diplôme d’assistant en gestion ............................................
+
+Fr. 1'300.–
+
+b) stagiaires des HES du domaine social ou stagiaire titulaire
+d’un bachelor préparant un brevet d’avocat, etc. .................
+
+Fr. 1'400.–
+
+c) stagiaires titulaires d’un master préparant un brevet
+d’avocat, un diplôme postgrade, etc. ..................................
+
+Fr. 1'700.–
+
+Art. 25) 1Sauf exception mentionnée à l’article premier, seuls peuvent être
+rémunérés les stages obligatoires effectués dans le cadre d'une formation dont
+le titre est délivré par l'Etat.
+2
+
+Les stages préparatoires d'information ou de sensibilisation ne sont pas
+rémunérés.
 Art. 3 Les salaires seront adaptés à l'IPC lorsque le renchérissement
 mensuel net dépasse Fr. 50.–.
 Art. 4 Les stagiaires n'ont pas droit à un treizième salaire.
+
+o
+
+FO 2006 N 36
+1)
+RSN 152.510
+2)
+RSN 152.511
+3)
+RSN 152.511.10
+4)
+Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
+5)
+Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
+
+1
+
+152.511.16
 Art. 5
 
 1
@@ -50,19 +88,18 @@ Le présent arrêté entre en vigueur le 1er juillet 2006.
 
 Il abroge l'arrêté concernant la rémunération des personnes effectuant un
 stage auprès d'un magistrat ou dans l'administration après des études
-universitaires, du 13 mai 19984).
+universitaires, du 13 mai 19986).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-FO 2006 No 36
-1)
-RNS 152.510
-2)
-RSN 152.511
-3)
-RSN 152.511.10
-4)
-FO 1998 N° 37
+Disposition transitoire à la modification du 17 mars 2010
+La rémunération des stagiaires engagés avant l'entrée en vigueur de la
+modification du 17 mars 2010 est régie par l'ancien droit, sauf si le nouveau
+droit leur est plus favorable.
 
-1
+6)
+
+2
+
+FO 1998 N° 37
