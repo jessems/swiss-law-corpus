@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/178806/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/178807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ c) il nomme les membres des commissions instituées par la présente loi.
 3 Il pourvoit à l’exécution de la présente loi.
 4 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi.
 Art. 6 Département
-1 Le département en charge de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du
+1 Le département chargé de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du
 droit fédéral, des conventions intercantonales et de la législation cantonale dans le domaine de la santé.
 2 Il exerce la surveillance dans le domaine de la santé. Il peut procéder et faire procéder aux inspections et contrôles nécessaires.
 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux
@@ -76,7 +76,7 @@ Art. 7 Délégation de tâches d’exécution
 1 Le département peut déléguer, notamment sous forme de mandat de prestations, des tâches d’exécution de la présente loi à des organismes publics ou privés, son pouvoir de
 décision étant réservé.
 2 Le mandat de prestations précise les tâches d’exécution déléguées, leur mode de financement, compte tenu de la planification sanitaire cantonale, et les instruments de mesure
-permettant leur évaluation. Sa durée de validité, renouvelable, ne doit en principe pas dépasser quatre ans.
+permettant leur évaluation. Sa durée de validité, renouvelable, ne doit en principe pas dépasser 4 ans.
 3 L’organisme mandaté doit fournir au département un rapport périodique sur son activité ainsi que toutes les informations utiles permettant de contrôler le bon déroulement du mandat,
 notamment la qualité des prestations fournies et leur caractère efficace, adéquat et économique.
 4 Le département peut révoquer le mandat lorsque l’organisme mandaté ne remplit pas ses obligations. En cas de dol ou de négligence grave, il peut exiger le remboursement de tout
@@ -501,9 +501,9 @@ Art. 84 Compétences et responsabilité
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation et l’expérience nécessaires.
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
+
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
-
 Art. 85(4) Assurance responsabilité civile
 1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre responsabilité doivent être couverts par une assurance responsabilité civile
 professionnelle.
@@ -614,6 +614,8 @@ f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
 4 Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent
 notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail
 de cette matière.
+5 L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2, lettre b, est accordée par l'autorité compétente en vertu de la loi sur la
+gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.(5)
 Art. 102 Autorisation d’assistance pharmaceutique
 1 Les institutions de santé visées à l’article 100, alinéa 2, lettre a, doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des
 médicaments, adapté à ses besoins. Une autorisation particulière d’assistance pharmaceutique lui est alors délivrée par le département.
@@ -662,10 +664,10 @@ Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
+
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments, dans la mesure fixée par le droit fédéral, doivent posséder une autorisation délivrée par le département.
-
 2 Cette autorisation n’est accordée qu’aux personnes qui possèdent les titres, les qualifications et les connaissances nécessaires tels que fixés par le Conseil d’Etat, les compétences
 de l’autorité fédérale compétente étant réservées.
 3 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non
@@ -752,7 +754,6 @@ institutions de santé sont les suivantes :
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
 c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
-
 Pratiques complémentaires
 
 4 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques
@@ -838,11 +839,11 @@ recours préalable dans les 10 jours auprès de la commission de surveillance. (
 contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
 
 Chapitre XII Dispositions finales et transitoires
+
 Art. 136 Clause abrogatoire
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
-
 c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
@@ -883,6 +884,10 @@ Entrée en vigueur
 25.11.2008
 25.11.2008
 
+04.12.2009
+
+01.04.2010
+
 Modifications et commentaires :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
 1. n.t. : 16/1i
@@ -891,3 +896,4 @@ a. ad 59, 136/c : (autre date d’entrée en vigueur)
 4. n. : 71A, 72A, ( d. : 80 >> 80A) 80, 123/3, 124/4, 133A;
 n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
 a. : 75/1d, 76, 77
+5. n. : 101/5
