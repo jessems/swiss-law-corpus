@@ -1,1089 +1,1055 @@
 ---
 jurisdiction: "FR"
 number: "821.20.21"
-title: "Reglement über die Heilmittel"
+title: "Verordnung über die Heilmittel"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22533/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/22539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5139"
 format: "pdf"
 ---
 
 821.20.21
-Reglement
-vom 28. November 2000
+Verordnung
+vom 9. März 2010
 
-über die Heilmittel
+über die Heilmittel (HMV)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesundheitsgesetz vom 16. November 1999, insbesondere
-die Artikel 109-117;
-auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
+gestützt auf das Bundesgesetz vom 15. Dezember 2000 über die
+Arzneimittel und Medizinprodukte und dessen Ausführungsbestimmungen;
+gestützt auf das Gesundheitsgesetz vom 16. November 1999;
+auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-Zweck und Grundsätze
-1 Dieses Reglement bezweckt die Präzisierung und Ergänzung der
-Bestimmungen des Gesundheitsgesetzes über die Kontrolle und das
-Inverkehrbringen der Heilmittel, um die Gesundheit der Patientinnen und
-Patienten und der Bevölkerung zu schützen.
-2 Heilmittel dürfen nur in Verkehr gebracht werden, wenn sie den
-Bestimmungen der kantonalen, interkantonalen und eidgenössischen
-Gesetzgebung entsprechen.
+Zweck und Geltungsbereich
+1 Diese Verordnung soll die Bestimmungen des Gesundheitsgesetzes über
+die
+Heilmittel
+und
+die
+Bestimmungen
+der
+entsprechenden
+Bundesgesetzgebung ergänzen und näher regeln.
+2 Soweit der Bereich der Tierarzneimittel nicht ausdrücklich erwähnt wird,
+ist diese Verordnung nicht auf diesen Bereich anwendbar. Die Artikel 8–14
+und 21 gelten jedoch für die Tierarzneimittel sinngemäss.
 Art. 2
-Begriffsbestimmungen
-Nach diesem Reglement gelten als:
-a) Arzneimittel: Produkte chemischen oder biologischen Ursprungs, die
-zur medizinischen Einwirkung auf den menschlichen oder tierischen
-Organismus bestimmt sind oder angepriesen werden, insbesondere zur
-Erkennung, Verhütung oder Behandlung von Krankheiten,
-Verletzungen und Behinderungen; zu den Arzneimitteln gehören auch
-Blut und Blutprodukte;
-b) Pharmazeutische Spezialitäten: im Voraus hergestellte Arzneimittel in
-verwendungsfertiger Form, die sich durch ihre besondere Bezeichnung
+Behörden
+Die Kantonsapothekerin oder der Kantonsapotheker kümmert sich als
+Vollzugsbehörde der Direktion für Gesundheit und Soziales (die Direktion)
+im Heilmittelbereich um die Überwachung im Heilmittelbereich
+entsprechend den Zuständigkeiten nach Bundes- und Kantonsgesetzgebung.
+Diese Person hat namentlich folgende Aufgaben:
+a) Sie überwacht die Betriebe, die eine kantonale Bewilligung haben;
+b) Sie überwacht gemeinsam mit dem Heilmittelinspektorat der
+Westschweiz («Inspectorat de Suisse occidentale des produits
+thérapeutiques», ISOPTh) die Betriebe, die eine Bewilligung des
+Schweizerischen Heilmittelinstitutes (Swissmedic) haben;
+
 1
 
-Heilmittel – R
+1
 
-c)
-
-d)
-
-e)
-
-f)
-g)
-
-h)
-
-i)
+Heilmittel – V
 
 821.20.21
 
-(Marke, Phantasiename) oder durch ihre besondere Aufmachung (z.B.
-hinsichtlich Verpackung, medizinische Angaben, Gebrauchsanweisung
-usw.) von anderen Arzneimitteln unterscheiden;
-Hausspezialitäten: verwendungsfertige, vorgefertigte Arzneimittel, die
-die Apothekerin bzw. der Apotheker oder die Drogistin bzw. der
-Drogist selbst herstellt oder nach eigener Formel herstellen lässt und
-die ausschliesslich in der eigenen Apotheke oder Drogerie verkauft
-werden;
-Medizinprodukte: Produkte, einschliesslich Instrumente, Apparate, Invitro-Diagnostika, Software und anderer Gegenstände und Stoffe, die
-für die medizinische Verwendung bestimmt sind oder angepriesen
-werden und deren Hauptwirkung nicht durch ein Arzneimittel erreicht
-wird;
-Herstellung: sämtliche Arbeitsgänge der Heilmittelproduktion von der
-Beschaffung der Ausgangsmaterialien über die Verarbeitung bis zur
-Verpackung, Lagerung und Auslieferung des Endproduktes sowie die
-Qualitätskontrollen und die Freigaben;
-Vertrieb: das entgeltliche oder unentgeltliche Übertragen oder
-Überlassen eines Heilmittels mit Ausnahme der Abgabe;
-Grossvertrieb von Arzneimitteln: das Einführen, Ausführen, Lagern,
-Aufbewahren, Anbieten, Anpreisen, Liefern und Inverkehrbringen von
-Arzneimitteln zuhanden von Privaten oder Firmen, die ermächtigt sind,
-Arzneimittel berufsmässig zu lagern, abzugeben oder anzuwenden,
-sofern sie abgesehen von der Lagerung keinerlei Eingriff tätigen, der
-unter die Herstellung fällt;
-Abgabe: das entgeltliche oder unentgeltliche Übertragen oder
-Überlassen eines verwendungsfertigen Heilmittels, das für die
-Verwendung durch den Erwerber oder die Erwerberin sowie für die
-Anwendung an Drittpersonen oder am Tier bestimmt ist;
-Inverkehrbringen: die Herstellung, der Vertrieb und die Abgabe von
-Heilmitteln.
-
-2. KAPITEL
-Bestimmungen über die Herstellung und den Vertrieb
+c) Sie überwacht die Verschreibungen der Heilmittel in Zusammenarbeit
+mit der Kantonsärztin oder dem Kantonsarzt;
+d) trägt zur vernünftigen Verwendung der Heilmittel bei;
+e) unterstützt auf Anfrage hin die Kantonstierärztin oder den
+Kantonstierarzt in der Überwachung im Bereich Tierarzneimittel.
+2
+Zu diesem Zweck kann die Kantonsapothekerin oder der
+Kantonsapotheker namentlich:
+a) mit den anderen Dienststellen des Staates sowie mit den Behörden der
+anderen Kantone und des Bundes aus dem Heilmittelbereich
+zusammenarbeiten;
+b) zur Lösung besonderer Probleme in Zusammenhang mit ihrer oder
+seiner Tätigkeit eine Expertin oder einen Experten hinzuziehen;
+c) die technischen Anforderungen und die Anwendungsmodalitäten der
+Bestimmungen dieser Verordnung näher festlegen.
 Art. 3
-Herstellung von Arzneimitteln
-1 Wer Arzneimittel herstellt, bedarf einer Bewilligung der Direktion für
-Gesundheit und Soziales (die Direktion) und untersteht der Kontrolle
-dieser Behörde.
+
+Qualitätssicherungssystem
+
+1
+
+Wer Arzneimittel herstellt, vertreibt oder abgibt, muss über ein
+Qualitätssicherungssystem verfügen. Dieses muss dem Umfang der
+Tätigkeiten entsprechen und namentlich umfassen:
+a) die Pflichtenhefte der Mitarbeitenden, die unterzeichnet, datiert und
+aktualisiert werden müssen und in denen die Zuständigkeiten genau
+festlegt werden;
+b) die Beschreibung der spezifischen Grundkenntnisse, über die die
+Mitarbeitenden für ihre Tätigkeiten verfügen müssen, und die Liste der
+angemessenen und dokumentierten Fortbildung der Mitarbeitenden;
+c) die wichtigsten Arbeitsabläufe; diese müssen auf dem neusten Stand
+gehalten werden;
+d) Rückverfolgbarkeit wenn möglich aller Arzneimittel, mindestens
+jedoch der verschriebenen Arzneimittel;
+e) regelmässige, wenn nötig ausserordentliche dokumentierte Information
+der Mitarbeitenden;
+f) Überprüfung des Verständnisses und der Anwendung der Informationen
+und Verfahren.
+2 Es werden namentlich die Qualitätssicherungssysteme der Berufsverbände
+anerkannt.
+
 2
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-2 Die
-
-Bewilligung wird von der Direktion gemäss den Richtlinien des
-Schweizerischen Heilmittelinstituts (Swissmedic) über die Herstellung von
-Arzneimitteln erteilt.
-3 Bevor die Direktion die Bewilligung erteilt, vergewissert sie sich
-namentlich, dass die Herstellerin oder der Hersteller:
-a) über entsprechend ausgebildetes Personal, die nötigen Räumlichkeiten
-sowie die geeigneten Apparaturen und Einrichtungen verfügt, um die
-Erfüllung der Qualitäts-, Hygiene- und Sicherheitsbestimmungen zu
-gewährleisten;
-b) über ein Qualitätssicherungssystem verfügt, das der Art und dem
-Umfang der ausgeübten Tätigkeit entspricht;
-c) gemäss den anerkannten Regeln der Guten Herstellungspraxis und den
-Anforderungen der Gesetzgebung über die Herstellungskontrolle
-arbeitet.
-4 Die Herstellerin oder der Hersteller muss der Direktion alle nötigen
-Informationen erteilen, die belegen, dass er die Voraussetzungen für die
-Bewilligung erfüllt.
+2. KAPITEL
+Herstellung und Inverkehrbringen von Arzneimitteln
 Art. 4
-Grossvertrieb von Arzneimitteln
-1 Wer sich mit dem Grossvertrieb von Arzneimitteln befasst, bedarf einer
-Bewilligung der Direktion und ist der Kontrolle dieser Behörde unterstellt.
-2 Die Bewilligung wird von der Direktion gemäss den Richtlinien der
-Swissmedic über den Grosshandel mit Arzneimitteln erteilt.
-3 Bevor die Direktion die Bewilligung erteilt, muss sie sich namentlich
-vergewissern, dass die Grossistin oder der Grossist:
+Herstellungsbewilligung
+Die Bewilligung für die Herstellung von Arzneimitteln nach Formula
+officinalis oder nach eigener Formel (Hausspezialitäten) wird von der
+Direktion erteilt, wenn die Apotheke oder die Drogerie:
 a) über entsprechend ausgebildetes Personal, die nötigen Räumlichkeiten
-sowie die geeigneten Apparaturen und Einrichtungen verfügt, um die
-Erfüllung der Qualitäts-, Hygiene- und Sicherheitsvorschriften zu
-gewährleisten;
-b) gemäss den Anforderungen der Gesetzgebung über die Kontrolle der
-Arzneimittel und ihres Grossvertriebs arbeitet, die Bestimmungen über
-die Werbung inbegriffen.
-4 Die Grossisten oder der Grossist muss der Direktion alle nötigen
-Informationen erteilen, die belegen, dass die Voraussetzungen für die
-Bewilligung erfüllt werden.
-5 Die Anforderungen nach Artikel 11 Abs. 1–3 gelten sinngemäss für die
-Herstellung und den Grossvertrieb von Arzneimitteln.
+und die geeignete Einrichtung verfügt, sodass die Einhaltung der Guten
+Herstellungspraxis für Arzneimittel in kleinen Mengen gewährleistet
+ist, und zwar sowohl was die Qualität des Arzneimittels als auch was
+die Hygiene und die Sicherheit anbelangt;
+b) über ein entsprechendes Qualitätssicherungssystem verfügt.
+Art. 5
 
+Zulassung
+a) Arzneimittel nach Formula officinalis
+Für das Inverkehrbringen von Arzneimitteln, die nach Formula officinalis
+hergestellt wurden, bedarf es keiner spezifischen Bewilligung. Diese
+Tätigkeit fällt unter die Herstellungsbewilligung nach Artikel 4.
+Art. 6
+b) Hausspezialitäten
+1 Die Zulassung von Hausspezialitäten wird von der Direktion erteilt, wenn:
+a) das Zulassungsgesuch wissenschaftliche Angaben über die
+therapeutischen Indikationen der Hausspezialität enthält; das Gesuch
+muss an die Kantonsapothekerin oder den Kantonsapotheker gerichtet
+werden;
+b) die Bestandteile der Hausspezialität auf der Stoffliste von Swissmedic
+stehen;
+c) die Anwendung der Hausspezialität unter Einhaltung der empfohlenen
+Posologie keine Risiken birgt.
+2 Die Zulassungsbewilligung ist keine Garantie für die Wirksamkeit der
+Hausspezialität.
+3. KAPITEL
+Verschreibung und Abgabe von Arzneimitteln
+Art. 7
+Sorgfaltspflicht
+Wer Arzneimittel verschreibt oder abgibt, unterliegt einer Sorgfaltspflicht
+und muss zu deren zweckmässiger Verwendung beitragen.
 3
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-Art. 5
-Grundsatz
-Wer Heilmittel herstellt, vertreibt oder verteilt, darf nur Personen und
-Firmen beliefern, die eine Bewilligung zur Abgabe haben. Alle
-vertriebenen oder verkauften Arzneimittel müssen von der Swissmedic
-bewilligt sein. Heilmittel für klinische Versuche oder Heilmittel, für deren
-Verwendung im Einzelfall eine Sonderbewilligung erteilt wurde, sind
-ausgenommen.
-3. KAPITEL
-Bestimmungen über die Abgabe
-1. Allgemeines
-Art. 6
-Allgemeines
-1 Für die Verschreibung und die Abgabe von Heilmitteln gilt die
-Bundesgesetzgebung über Arzneimittel und Medizinprodukte.
-2 Die Direktion kann zur Bekämpfung des Arzneimittelmissbrauchs
-strengere Verkaufsbeschränkungen erlassen.
-3 Arzneimittel, deren Zusammensetzung weder bekannt noch veröffentlicht
-ist, sind verboten.
-Art. 7
-Pharmazeutische Spezialitäten
-1 Pharmazeutische Spezialitäten, die verschrieben, vertrieben oder
-abgegeben werden, müssen von der Swissmedic bewilligt sein.
-Ausgenommen sind Heilmittel der Kategorien nach den Artikeln 8 und 9.
-2 Die pharmazeutischen Spezialitäten müssen der Öffentlichkeit in ihrer
-Originalverpackung abgegeben werden; vorbehalten sind diejenigen, die
-auf Rezept mit dem Vermerk «sine confectione» oder «sine lit.»
-verschrieben wurden.
-3 Keine Bewilligung wird erteilt für pharmazeutische Spezialitäten nach
-den Artikeln 8 und 9, bei denen die Swissmedic die Bewilligung abgelehnt,
-den Kantonen ein Verkaufsverbot vorgeschlagen oder die Streichung aus
-der Liste verlangt hat. Diese Regel gilt auch, wenn eine solche Spezialität
-ärztlich verschrieben wird.
 Art. 8
-Hausspezialitäten
-1 Die von Apothekerinnen bzw. Apothekern oder Drogistinnen bzw.
-Drogisten
-selbst
-hergestellten
-Hausspezialitäten
-müssen
-der
-4
 
-Heilmittel – R
-
-821.20.21
-
-Kantonsapothekerin oder dem Kantonsapotheker gemeldet werden, die
-oder der ihre Herstellung und Abgabe gemäss den Weisungen der
-Direktion bewilligt.
-2 Die Hausspezialitäten müssen den Anforderungen der Interkantonalen
-Vereinbarung
-über
-die
-Kontrolle
-der
-Heilmittel,
-den
-Ausführungsbestimmungen zu dieser Vereinbarung und der einschlägigen
-Bundesgesetzgebung entsprechen und dürfen nur den Spezialitäten der
-Liste C, D oder E der Swissmedic entsprechen.
+Verschreibung
+a) Ausstellung der Rezepte
+1 Um die Rückverfolgbarkeit der Verschreibung zu gewährleisten, muss das
+Rezept leserlich geschrieben, datiert, abgestempelt und von der
+verschreibenden Person unterschrieben werden. Auf dem Rezept müssen
+aufgeführt werden:
+a) Name, Vorname und Geburtsjahr der Patientin oder des Patienten;
+b) Arzneimittel, Wirkstoffgehalt, galenische Form, Grösse, Anzahl
+Packungen und Posologie.
+2 Wird die übliche Dosierung oder die von Swissmedic erlaubte
+Höchstdosierung überschritten, so muss die verschriebene Dosierung in
+Worten ausgeschrieben wiederholt werden.
+3 Rezepte für Präparate nach Formula officinalis oder magistralis werden in
+der Regel gemäss Terminologie der Pharmakopöe verfasst.
+4 In Spitälern oder Pflegeheimen können Arzneimittel ohne formelles
+Rezept verschrieben werden, sofern die Rückverfolgbarkeit gewährleistet
+ist.
 Art. 9
-Sonderbewilligung für die Verwendung von Arzneimitteln
-1 Ausnahmsweise kann die Direktion die therapeutische Verwendung eines
-Arzneimittels bewilligen, das zwar der Bewilligung durch die Swissmedic
-unterstellt ist, jedoch von diesen nicht bewilligt wurde, vorausgesetzt, dass
-das Arzneimittel:
-a) für die Behandlung einer schweren Krankheit bestimmt ist, für die kein
-gleichwertiges Arzneimittel existiert;
-b) unter ärztlicher Verantwortung ganz bestimmten Patientinnen oder
-Patienten ausgehändigt wird.
-2 Die Sonderbewilligung wird persönlich der Ärztin oder dem Arzt erteilt,
-die oder der darum ersucht. Sie oder er meldet der Kantonsärztin oder dem
-Kantonsarzt die Namen der betroffenen Patientinnen oder Patienten und
-jede schwere oder neue unerwünschte Wirkung des Arzneimittels.
-3 Die Sonderbewilligung wird für höchstens ein Jahr erteilt.
-4 Nicht registrierte neue Heilmittel, die im Rahmen klinischer Versuche in
-Spitälern oder Arztpraxen verwendet werden, sind ausgenommen. Die
-klinischen Versuche müssen der Direktion gemeldet werden.
-5 Die Direktion kann die Swissmedic über die Sonderbewilligungen
-informieren, die sie für die Verwendung von Arzneimitteln erteilt.
-2. Öffentliche Apotheken
+
+b) Gültigkeit des Rezeptes
+
+Das Rezept ist höchstens ein Jahr gültig; die verschreibende Person kann
+eine kürzere Dauer festlegen.
 Art. 10
 
-Bewilligung zum Betrieb einer Apotheke
-a) Persönliche Voraussetzungen
-1 Die Direktion erteilt die Bewilligung zum Betrieb einer Apotheke, wenn
-die Person, die das Gesuch stellt, die folgenden Voraussetzungen erfüllt:
-a) Sie hat eine Bewilligung zur Ausübung des Apothekerberufs.
+Ausführung
+a) Validieren der Rezepte
+1 Die Apothekerin oder der Apotheker ist verpflichtet, Rezepte vor Abgabe
+der Arzneimittel persönlich zu validieren. Validiert werden folgende
+Punkte:
+a) Identität der Patientin oder des Patienten;
+b) Authentizität und Gültigkeit des Rezeptes;
+c) Dosierung und mögliche Einschränkungen;
+d) mögliche Interaktionen;
+e) wenn nötig Rücksprache mit der verschreibenden Person, insbesondere
+bei einer schwerwiegenden Kontraindikation.
+2 Die Apothekerin oder der Apotheker muss sich ausserdem vergewissern,
+dass die Patientin oder der Patient über die verschriebenen Arzneimittel,
+namentlich über die Posologie, ausreichend informiert ist.
+3 Sie oder er muss nach dem Validieren jedes Rezept unterschreiben.
+
+4
+
+Heilmittel – V
+
+Art. 11
+
+821.20.21
+
+b) Überprüfung
+
+1
+
+Wird die Maximaldosierung ohne ausdrücklichen Vermerk der
+verschreibenden Person überschritten (Art. 8 Abs. 2) oder besteht der
+Verdacht auf einen Fehler, so muss die Apothekerin oder der Apotheker
+diese sofort kontaktieren. In Notfällen oder wenn die verschreibende Person
+nicht erreicht werden kann, hält sich die Apothekerin oder der Apotheker
+an die Dosierung gemäss Arzneimittel-Kompendium der Schweiz und
+informiert schnellstmöglich die verschreibende Person.
+2 Stellt die Apothekerin oder der Apotheker eine schwerwiegende
+medikamentöse Interaktion, Unverträglichkeit oder Kontraindikation fest,
+so muss sie oder er die verschreibende Person kontaktieren. Das Gleiche
+gilt, wenn das Rezept nicht klar verfasst wurde. In Notfällen oder wenn die
+verschreibende Person nicht erreicht werden kann, passt die Apothekerin
+oder der Apotheker die Abgabe den Umständen an und informiert
+schnellstmöglich die verschreibende Person.
+3 Rezepte, bei denen ein Verdacht auf Fälschung besteht, dürfen nicht
+ausgeführt werden. Die vermeintliche Rezeptausstellerin oder der
+vermeintliche Rezeptaussteller muss sofort benachrichtigt werden, ebenso
+die Kantonsapothekerin oder der Kantonsapotheker. Solche Rezepte
+müssen der Kantonsapothekerin oder dem Kantonsapotheker zugestellt
+werden.
+Art. 12
+
+c) Abgabe der Arzneimittel
+
+1
+
+Pharmazeutische Spezialitäten müssen in ihrer Originalpackung
+abgegeben werden, ausser:
+a) bei besonderen Verschreibungen mit dem Ziel einer bestmöglichen
+Compliance, zum Beispiel bei Verwendung einer Dosierbox;
+b) wenn ausnahmsweise nur ein Teil der Packung verschrieben wurde,
+zum Beispiel bei der Suchtbehandlung.
+2 Verschriebene pharmazeutische Spezialitäten müssen in der Regel mit
+einem Etikett versehen sein, das Name und Vorname der Patientin oder des
+Patienten, Posologie, Abgabedatum und wenn nötig Angaben zur
+Aufbewahrung enthält.
+3 Magistralrezepturen müssen mit einem Etikett versehen sein, das den
+Namen der Apotheke, den Namen und Vornamen der Patientin oder des
+Patienten so wie sie auf dem Rezept erscheinen, Wirkstoffe,
+Gebrauchsanweisung, Registernummer und Ausführungsdatum enthält.
+Nach Möglichkeit wird auch das Verfallsdatum angegeben.
 
 5
 
-Heilmittel – R
+Heilmittel – V
+
+Art. 13
 
 821.20.21
 
-b) Sie hat – sofern ihr die Apotheke nicht gehört – einen Mietvertrag oder
-einen Geschäftsführungsvertrag, der ihr die nötige Selbständigkeit für
-die Ausübung ihres Berufs gewährleistet.
-c) Sie ist nicht schon für eine andere öffentliche Apotheke verantwortlich.
-2 Wenn mehrere Personen für die gleiche Apotheke verantwortlich sind,
-muss jede von ihnen die persönlichen Voraussetzungen für die
-Betriebsbewilligung erfüllen.
-3 Die Apotheke muss den Anforderungen nach den Artikeln 11–18
-entsprechen.
-Art. 11
-b) Materielle Voraussetzungen
-1 Für die Errichtung, die Übernahme, den Umbau oder die Verlegung einer
-öffentlichen Apotheke muss die verantwortliche Apothekerin oder der
-verantwortliche Apotheker mindestens einen Monat vor Beginn der
-Arbeiten oder vor der Übernahme ein Gesuch an die Direktion richten. Das
-Gesuch enthält namentlich die Pläne für die Ausführung und die
-Ausstattung. Die Raumplanungs- und Baugesetzgebung bleibt vorbehalten.
-2 Die Direktion lässt die Pläne von der Kantonsapothekerin oder dem
-Kantonsapotheker prüfen. Die Bewilligung für die Einrichtung der
-Apotheke und für die Aufnahme der Arbeiten wird von der Direktion
-aufgrund dieses Reglements erteilt.
-3 Nach Abschluss der Arbeiten wird die Kantonsapothekerin oder der
-Kantonsapotheker benachrichtigt, damit die neuen Einrichtungen besichtigt
-werden können. Werden die Einrichtungen und die Ausrüstung als
-vorschriftsmässig
-anerkannt,
-so
-erteilt
-die
-Direktion
-die
-Betriebsbewilligung. Der Betrieb darf nicht vor dieser Bewilligung
-aufgenommen werden.
-4 Die Apotheke muss eine Fläche von insgesamt mindestens 150 m2
-aufweisen. Die Räume müssen so konzipiert sein, dass eine optimale
-Überwachung möglich ist. Die Apotheke umfasst:
-a) eine Offizin, d.h. einen mindestens 30 m2 grossen Raum für die
-Abgabe der Heilmittel;
-b) einen separaten Platz, an dem Patientinnen und Patienten mit Rücksicht
-auf ihre Privatsphäre beraten werden können;
-c) einen oder mehrere Räume für die Lagerung der Arzneimittel, der für
-die Herstellung bestimmten Stoffe, von Verpackungsmaterial sowie
-von parapharmazeutischen und anderen Produkten;
+d) Ersatz und Substitution von Arzneimitteln
+
+1 Sollte die Apothekerin oder der Apotheker das verschriebene Arzneimittel
+
+nicht zur Hand haben, darf sie oder er dieses nicht ohne Einwilligung der
+verschreibenden Person durch ein anderes ersetzen, es sei denn, es bestehe
+ein Notfall und die verschreibende Person sei nicht zu erreichen. Die
+verschreibende Person muss aber schnellstmöglich benachrichtigt werden.
+2 Die Bestimmungen der Krankenversicherungsgesetzgebung über die
+Substitution von Arzneimitteln bleiben vorbehalten.
+Art. 14
+
+e) Registrierung der Rezepte und Rückverfolgbarkeit
+
+1
+
+Zur Gewährleistung der Rückverfolgbarkeit der Abgabe muss die
+Apothekerin oder der Apotheker ein Patientendossier führen, das alle
+rezeptpflichtigen Arzneimittel sowie die nachfolgenden Angaben enthält:
+a) Name, Vorname und Geburtsjahr der Patientin oder des Patienten;
+b) Abgabe- und Erneuerungsdatum;
+c) Name der verschreibenden Person;
+d) Bezeichnung der verschriebenen Arzneimittel, Wirkstoffgehalt,
+galenische Form;
+e) Anzahl Packungen und deren Grösse;
+f) Posologie;
+g) pharmazeutische Verrichtungen und Leistungen.
+2 Wird ein Arzneimittel an eine Gesundheitsfachperson oder eine Institution
+des Gesundheitswesens abgegeben, so sind folgende Angaben zu
+registrieren:
+a) Name, Vorname und Adresse des Empfängers;
+b) Abgabedatum;
+c) Bezeichnung der verschriebenen Arzneimittel, Wirkstoffgehalt,
+galenische Form;
+d) Anzahl Packungen und deren Grösse.
+Art. 15
+
+Abgabe von nicht rezeptpflichtigen Arzneimitteln
+a) Offen abgegebene Arzneimittel
+Arzneimittel oder Arzneistoffe, die von einer Apotheke, einer Drogerie
+oder einem anderen Fachgeschäft offen abgegeben werden, müssen mit
+einem Etikett versehen sein, auf dem der genaue Inhalt und das
+Verfallsdatum angegeben sind.
 
 6
 
-Heilmittel – R
-
-821.20.21
-
-d) ein 12 m2 grosses, klar abgegrenztes Laboratorium für Analysen und
-Zubereitungsarbeiten,
-das
-den
-Anforderungen
-der
-Guten
-Herstellungspraxis und der Sicherheit entspricht;
-e) einen Büroraum mit Sicht auf die Offizin;
-f) feuersichere Räume oder einen feuersicheren Schrank, die vom
-kantonalen Feuerinspektorat genehmigt wurden und die sich für die
-Lagerung feuergefährlicher Produkte eignen; andere Produkte dürfen
-darin nicht aufbewahrt werden;
-g) eine Garderobe und Toiletten für das Personal;
-h) einen kühlen Keller oder Raum;
-i) einen Kühlschrank;
-j) einen Panzerschrank für Betäubungsmittel;
-k) einen Giftschrank gemäss der Gesetzgebung über den Verkehr mit
-Giften;
-l) ein Apothekerschild mit dem grünen Kreuz;
-m) eine ausreichende Dokumentation zur Beantwortung medizinischer und
-paramedizinischer Fragen sowie die Gesetzgebung über die Ausübung
-des Berufs.
-5 Die öffentliche Apotheke muss einen direkten Zugang von der
-öffentlichen Strasse her aufweisen, und sämtliche Räume müssen sauber,
-kühl, hell und gut belüftet sein.
-Art. 12
-Bezeichnung
-1 Der Name «Apotheke» muss vor allen weiteren Bezeichnungen auf dem
-Firmenschild stehen. Nur der Name der verantwortlichen Apothekerinnen
-oder Apotheker darf am Apothekeneingang angeschrieben werden.
-2 Der Firmenstempel der Apotheke muss den Namen und die Anschrift der
-Offizin sowie die Namen der verantwortlichen Apothekerinnen und
-Apotheker angeben.
-3 Irreführende Begriffe oder solche, die zu Verwechslungen führen können,
-sind verboten.
-Art. 13
-Anwesenheit
-1 Die verantwortlichen Apothekerinnen oder Apotheker leiten die
-Apotheke persönlich. Zu diesem Zweck müssen sie zu den Öffnungszeiten
-anwesend sein.
-
-7
-
-Heilmittel – R
-
-821.20.21
-
-2 Ist die Apothekerin oder der Apotheker nicht immer anwesend, so muss
-
-eine Stellvertretung bezeichnet werden; diese Person muss die Bewilligung
-zur Ausübung des Apothekerberufs haben und während dieser Absenzen
-die Verantwortung für die Apotheke übernehmen.
-3 Der Name und der Berufstitel der Apothekerin oder des Apothekers oder
-der in der Apotheke anwesenden stellvertretenden Person muss am
-Apothekeneingang und auf dem Ladentisch klar ersichtlich angebracht
-werden.
-Art. 14
-Personal der Apotheke
-1 Das Personal der Apotheke arbeitet unter der Aufsicht der Apothekerin
-oder des Apothekers und darf nur mit Aufgaben betraut werden, die seiner
-Ausbildung entsprechen.
-2 Die für eine Apotheke verantwortlichen Apothekerinnen und Apotheker
-haften für alle Irrtümer und Fehler, die in der Apotheke vorkommen. Ihr
-Recht, Rückgriff auf die Personen zu nehmen, die tatsächlich den Fehler
-verschuldet haben, sowie die Bestimmungen der Strafgesetzgebung bleiben
-vorbehalten.
-Art. 15
-Verantwortung
-Die Apothekerinnen und Apotheker müssen, ihre Berufspflichten beachten.
-Namentlich müssen sie:
-a) sich der Qualität aller Heilmittel vergewissern, die sie der
-Öffentlichkeit aushändigen; festgestellte Mängel müssen sie
-unverzüglich der Kantonsapothekerin oder dem Kantonsapotheker und
-der Vertriebsfirma melden;
-b) sich an der Sammlung und Beseitigung abgelaufener oder in ihrem
-Zustand veränderter Heilmittel beteiligen;
-c) persönlich die Ausführung der ärztlichen Rezepte und die Rezeptur der
-Magistralpräparate validieren;
-d) sich der sachgemässen Verwendung der Arzneimittel, die sie in
-Verkehr bringen, vergewissern, namentlich indem sie die betroffene
-Person angemessen informieren;
-e) zur
-Bekämpfung
-des
-unsachgemässen
-und
-gefährlichen
-Arzneimittelgebrauchs beitragen, indem sie nötigenfalls und unter
-Vorbehalt der Bestimmungen über das Berufsgeheimnis die Direktion
-darüber informieren;
-f) zur Optimierung der Qualität und der Kosten pharmazeutischer
-Therapien beitragen.
-8
-
-Heilmittel – R
-
-821.20.21
+Heilmittel – V
 
 Art. 16
-Notfallhilfe
-Im Notfall kann die Apothekerin oder der Apotheker erste Hilfe leisten.
+
+821.20.21
+
+b) Personalisierte Arzneimittel
+
+1 Die Apothekerin oder der Apotheker oder die Drogistin oder der Drogist
+
+können im Rahmen ihrer Zuständigkeiten personalisierte Arzneimittel
+abgeben, die für eine bestimmte Patientin oder einen bestimmten Patienten
+hergestellt wurden.
+2 Personalisierte Arzneimittel müssen in einem Verzeichnis mit folgenden
+Angabe eingetragen werden: Name und Vorname der Patientin oder des
+Patienten, Zusammensetzung, Wirkstoffgehalt, Posologie, therapeutische
+Indikationen und nach Möglichkeit Verfallsdatum.
+3 Sie müssen mit einem Etikett versehen werden, auf dem der Name der
+Apotheke oder der Drogerie sowie die Angaben gemäss Verzeichnis
+aufgeführt sind.
 Art. 17
-Präsenz- und Bereitschaftsdienst
-Alle öffentlichen Apotheken, die sich am gleichen Präsenz- und
-Bereitschaftsdienst beteiligen, müssen auf einem Aushang den Namen und
-die Adresse der Dienstapotheke bekannt geben und darüber informieren,
-wie sie erreichbar ist.
+
+Versandhandel
+
+Die Direktion erteilt die Bewilligung für den Versandhandel, wenn die
+Bedingungen der Bundesgesetzgebung erfüllt sind.
 Art. 18
-Hauslieferungen
-Die Apothekerinnen und Apotheker können ein regelmässiges
-Hauslieferungs-System für Arzneimittel organisieren, das wenn möglich
-unentgeltlich ist. Zu diesem Zweck können sie sich für die Bedienung
-eines Sektors zusammenschliessen. Der Berufsverband wacht in diesem
-Fall darüber, dass keine Ortschaft ohne öffentliche Apotheke vergessen
-wird.
-3. Apotheken der Institutionen des Gesundheitswesens
+
+Selbstbedienung
+
+1
+
+Arzneimittel der Abgabekategorien A bis C dürfen nicht zur
+Selbstbedienung aufliegen.
+2 Arzneimittel der Abgabekategorie D dürfen in Selbstbedienung aufliegen,
+sofern die Beratung durch eine Apothekerin oder einen Apotheker
+beziehungsweise durch eine Drogistin oder einen Drogisten gewährleistet
+ist und sie keiner Werbeeinschränkung durch Swissmedic unterliegen.
 Art. 19
-Betriebsbewilligung
-Institutionen des Gesundheitswesens, die Arzneimittel für ihre
-Patientinnen und Patienten am Lager halten, bedürfen einer Bewilligung
-der Direktion zur Führung einer Institutionsapotheke. Die Bewilligung
-muss den Namen der verantwortlichen Apothekerin oder des
-verantwortlichen Apothekers aufführen.
+
+Missbrauch und Abhängigkeit
+
+1 Ärztinnen und Ärzte sowie Apothekerinnen und Apotheker müssen dem
+
+Arzneimittelmissbrauch besondere Aufmerksamkeit schenken; dies gilt,
+insbesondere bei Arzneimitteln, die eine Abhängigkeit erzeugen können.
+2 Arzneimittel, die zu Missbrauch oder Abhängigkeit führen können, dürfen
+bei Verdacht auf eine missbräuchliche Verwendung weder verschrieben
+noch abgegeben werden.
+3 Bei offensichtlichem Missbrauch ist umgehend die Kantonsapothekerin
+oder der Kantonsapotheker zu informieren.
+4 Die Direktion kann zur Bekämpfung des Arzneimittelmissbrauchs
+strengere Abgabebeschränkungen erlassen. Zum gleichen Zweck kann die
+Direktion die Apothekerinnen und Apotheker dazu verpflichten, der
+Kantonsapothekerin oder dem Kantonsapotheker systematisch eine Kopie
+aller Verschreibungen zuzusenden, bei denen die übliche Dosierung oder
+die Höchstdosierung eines jeweiligen Arzneimittels überschritten wird.
+7
+
+Heilmittel – V
+
+821.20.21
+
+4. KAPITEL
+Betrieb einer Apotheke oder einer Drogerie
+1. Allgemeines
 Art. 20
-Zweck
-Die Institutionsapotheke dient der Arzneimittelversorgung der Patientinnen
-und Patienten der Institution im Rahmen ihres Spital- oder
-Heimaufenthalts. Sie befasst sich mit dem Kauf, der Herstellung und der
-Lagerung von Arzneimitteln und kontrolliert den Arzneimittelverkehr in
-der Institution. Sie ist nicht öffentlich.
+Arzneimittelvorrat
+Auf Antrag der Kantonsapothekerin oder des Kantonsapothekers und der
+Kantonsärztin oder des Kantonsarztes kann die Direktion – im Interesse der
+öffentlichen Gesundheit – verlangen, dass bestimmte Arzneimittel ständig
+in einer angemessenen Menge in den Apotheken vorrätig sind.
 Art. 21
-Ausrüstung und Einrichtung der Spitalapotheken
-1 Eine Spitalapotheke muss so eingerichtet und ausgerüstet sein, dass sie
-den Bedarf des Spitals deckt, seine Unabhängigkeit gewährleistet, den
-Anforderungen der Swissmedic, den anerkannten Normen der
-Berufsorganisationen und so weit wie möglich den Zielen des
-Koordinierten Sanitätsdienstes (KSD) entspricht. Die Direktion kann je
+
+Entsorgung von Heilmitteln
+
+Die Apotheken und Drogerien beteiligen sich an der Sammlung und
+ordnungsgemässen Entsorgung abgelaufener oder beschädigter Heilmittel,
+ungeachtet des Ortes, an dem sie abgegeben wurden.
+2. Öffentliche Apotheken
+Art. 22
+
+Betriebsbewilligung
+a) Gesuch
+1 Das Bewilligungsgesuch für den Betrieb oder den Umbau einer
+öffentlichen Apotheke ist schriftlich an die Kantonsapothekerin oder den
+Kantonsapotheker zu richten. Beizulegen sind die folgenden Informationen
+und Dokumente:
+a) Name der Apotheke und gegebenenfalls Handelsregisterauszug;
+b) Namen der verantwortlichen Apothekerinnen und Apotheker;
+c) gegebenenfalls Mietvertrag und Geschäftsführungsvertrag; dieser muss
+den verantwortlichen Apothekerinnen und Apothekern die nötige
+Unabhängigkeit für die Ausübung des Berufs gewährleisten;
+d) Pläne der Apotheke sowie Beschrieb der Räumlichkeiten;
+e) Beschrieb der Einrichtungen und Geräte;
+f) Beschrieb des Qualitätssicherungssystems;
+g) eine Bestätigung über den Abschluss einer Haftpflichtversicherung.
+2 Werden die Räumlichkeiten umgebaut, so muss dem Gesuch nur der Plan
+mit den vorgesehenen Umbauarbeiten beigelegt werden.
+
+8
+
+Heilmittel – V
+
+Art. 23
+
+821.20.21
+
+b) Personal
+
+1 Für jede öffentliche Apotheke muss mindestens eine Apothekerin oder ein
+
+Apotheker verantwortlich sein.
+2 Es müssen so viele Apothekerinnen und Apotheker beschäftigt werden,
+
+dass die ganze Öffnungszeit der Apotheke abgedeckt wird.
+3 Eine zweite Apothekerin oder ein zweiter Apotheker muss anwesend sein,
+
+wenn mehr als sechs diplomierte Personen gleichzeitig in der Apotheke
+arbeiten.
+4 Die Anwesenheit der Apothekerinnen oder Apotheker in der Apotheke
+muss dokumentiert werden.
+Art. 24
+
+c) Räumlichkeiten und Ausrüstung
+
+1 Die Gesamtfläche der Apotheke muss mindestens 150 m2 betragen. Die
+
+Räume müssen so konzipiert sein, dass eine optimale Überwachung der
+Tätigkeiten möglich ist. Die Apotheke umfasst:
+a) die Offizin mit einer Fläche von mindestens 30 m2 für den Empfang der
+Patientinnen und Patienten und die Abgabe von Heilmitteln;
+b) einen separaten Raum, der an die Offizin angrenzt und in dem die
+Patientinnen und Patienten unter Wahrung ihrer Intim- und Privatsphäre
+beraten werden;
+c) ein Büro für die verantwortliche Apothekerin oder den verantwortlichen
+Apotheker mit Sicht auf die Offizin;
+d) Arbeitsplätze, die genügend gross sind, um Rezepturen und
+administrative Arbeiten auszuführen, und deren Fläche mindestens 30
+m2 beträgt; Lagerflächen können dabei nicht angerechnet werden;
+e) ein Labor, wo Arzneimittel nach den Regeln der Guten
+Herstellungspraxis der Schweizerischen Pharmakopöe für Arzneimittel
+in kleinen Mengen hergestellt und zubereitet werden können;
+f) einen oder mehrere Räume für die Lagerung der Arzneimittel, der für
+die Herstellung bestimmten Stoffe, des Verpackungsmaterials sowie
+anderer Produkte; werden Chemikalien gelagert, so ist deren
+Gefährlichkeit entsprechend den Anforderungen des eidgenössischen
+Chemikaliengesetzes Rechnung zu tragen;
+g) einen gesicherten Raum oder Schrank für entzündliche Stoffe, der der
+Gesetzgebung über die Feuerpolizei entspricht;
+h) einen Pausenraum, wenn die Personalpause in der Apotheke stattfindet.
+2 Die Ausrüstung der Apotheke umfasst:
 
 9
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-nach der Entwicklung des Berufs besondere Vorschriften für die
-Ausrüstung erlassen.
-2 Die Spitalapotheke muss mindestens umfassen:
-a) einen Schalter, der für das Spitalpersonal geöffnet ist;
-b) einen oder mehrere Lagerräume für pharmazeutische Spezialitäten; die
-Grösse muss dem Einkaufsvolumen und den im KSD-Konzept
-vorgesehenen Reserven entsprechen, und es muss gewährleistet sein,
-dass die Raumtemperatur 25°C nicht überschreitet;
-c) feuersichere Räume oder einen feuersicheren Schrank, die vom
-kantonalen Feuerinspektorat genehmigt wurden und die sich für die
-Lagerung feuergefährlicher Produkte eignen; andere Produkte dürfen
-darin nicht aufbewahrt werden;
-d) einen Raum, der die Vertraulichkeit erhaltener Informationen
-gewährleistet;
-e) ein von der übrigen Apotheke klar abgegrenztes Laboratorium für
-Analysen und Zubereitungsarbeiten, das den Anforderungen der Guten
-Herstellungspraxis und der Sicherheit entspricht;
-f) einen Raum für die kühl zu lagernden Produkte, der den Vorschriften
-der Pharmacopoea Helvetica entspricht;
-g) einen Kühlraum oder Kühlschränke sowie ein Tiefkühlgerät;
-h) einen Panzerschrank für Betäubungsmittel;
-i) einen Giftschrank gemäss der Gesetzgebung über den Verkehr mit
-Giften;
-j) eine ausreichende Dokumentation für die Beantwortung medizinischer
-und paramedizinischer Fragen sowie die Gesetzgebung über die
-Ausübung des Berufs.
-3 Die Apotheken der Pflegestationen innerhalb des Spitals müssen über
-Mobiliar verfügen, das eine klare Einreihung der Arzneimittel erlaubt. Die
-Spitalapothekerin oder der Spitalapotheker ist dafür verantwortlich.
-Art. 22
+a) eine ausreichende aktuelle Dokumentation zur Beantwortung
+medizinischer und paramedizinischer Fragen sowie die Gesetzgebung
+über die Ausübung des Berufes; grundlegende Werke wie die
+Pharmakopöe müssen leicht zugänglich sein;
+b) einen speziellen Kühlschrank zur Lagerung der Arzneimittel, die bei 2
+bis 8 Grad Celsius gelagert werden müssen;
+c) einen für die Patientinnen und Patienten unsichtbaren, abschliessbaren
+Sicherheitsschrank zur sicheren Lagerung der Betäubungsmittel;
+d) Grundmaterial und validierte Geräte für die Herstellung der
+Magistralrezepturen; Geräte und andere Mittel zur Identifikation von
+Ausgangstoffen können von mehreren Apotheken gemeinsam genutzt
+werden, sofern sie leicht zugänglich sind;
+e) wenn in der Apotheke Präparate nach Formula officinalis oder
+Hausspezialitäten zubereitet werden: das zusätzliche Material, das für
+die Durchführung dieser Tätigkeiten nötig ist.
+3 Die öffentliche Apotheke muss von der öffentlichen Strasse her
+zugänglich sein. Alle Räume müssen sauber, kühl und gut gelüftet, die
+Ausrüstung muss in einem guten Zustand sein.
+4 Das Briefmaterial und die Verpackungen müssen die Apotheke und die
+verantwortlichen Apothekerinnen und Apotheker eindeutig identifizieren.
+3. Spitalapotheken und Apotheken anderer Institutionen
+Art. 25
 
-Ausrüstung der Apotheken anderer Institutionen des
-Gesundheitswesens
-1 Die Apotheken der übrigen Institutionen des Gesundheitswesens müssen
-so eingerichtet und ausgestattet sein, dass sie dem Bedarf der Institution
-mit Ausnahme der galenischen Herstellung entspricht. Die Direktion kann
-je nach der Entwicklung des Berufs besondere Vorschriften für die
-Ausrüstung erlassen.
-2 Die Apotheke muss mindestens umfassen:
+Tätigkeitsfeld
+
+1
+
+Institutionsapotheken dienen der Versorgung mit Arzneimitteln zur
+Verabreichung an die Patientinnen und Patienten der Institution. Sie dürfen
+keine Arzneimittel abgeben und sind nicht öffentlich zugänglich.
+2 Spitalapotheken sowie Institutionsapotheken mit einer spezifischen
+Bewilligung der Direktion können ausnahmsweise Arzneimittel abgeben:
+a) an ambulante Patientinnen und Patienten, wenn die Abgabe durch das
+Spital unter strenger ärztlicher Aufsicht erforderlich ist;
+b) in kleinen Mengen, um Patientinnen und Patienten, die das Spital
+verlassen, zu ermöglichen, die Zeit bis zur üblichen Öffnung der
+öffentlichen Apotheken zu überbrücken;
+c) wenn die kleinste zugelassene Packung eines kostspieligen
+Arzneimittels zu gross ist für die vorgesehene ambulante Behandlung.
+
 10
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-a) einen genügend grossen, kühlen und hellen Lagerraum mit Mobiliar,
-das eine klare Einreihung der Arzneimittel erlaubt; zu berücksichtigen
-ist die Vorratshaltung nach dem KSD-Konzept;
-b) einen oder mehrere Kühlschränke;
-c) einen Panzerschrank für Betäubungsmittel;
-d) einen Giftschrank gemäss der Gesetzgebung über den Verkehr mit
-Giften.
-3 Die Apotheken der Pflegestationen innerhalb der Institution müssen über
-Mobiliar verfügen, das die klare Einreihung der Arzneimittel erlaubt. Die
-Apothekerin oder der Apotheker der Institution ist dafür verantwortlich.
-Art. 23
-Verantwortung der Apothekerin oder des Apothekers
-1 Jede Institutionsapotheke muss der Verantwortung einer Apothekerin
-oder eines Apothekers unterstellt sein, die oder der die pharmazeutische
-Betreuung sicherstellt. Der Beschäftigungsgrad hängt von der Bettenzahl
-und der Tätigkeit in den verschiedenen Abteilungen der Institution ab.
-2
-Wenn die Institutionsapotheke lediglich einen beschränkten
-Arzneimittelvorrat für den Eigenbedarf der Institution führt, kann die
-Arbeit
-von
-einer
-in
-Pharmakotherapie
-ausgebildeten
-Gesundheitsfachperson unter der Kontrolle und Verantwortung der
-verantwortlichen Apothekerin oder des verantwortlichen Apothekers
-ausgeführt werden. Diese Art Tätigkeit bedarf der Zustimmung der
-Direktion.
-Art. 24
-Betrieb
-Die Bestimmungen über den Betrieb öffentlicher Apotheken gelten auch
-für die Apotheken der Institutionen.
-4. Privatapotheke einer Ärztin oder eines Arztes
-Art. 25
-Bewilligung
-1 Die Direktion erteilt einer Ärztin oder einem Arzt die Bewilligung zur
-Führung einer Privatapotheke nur dann, wenn die folgenden
-Voraussetzungen erfüllt sind:
-a) In der Gemeinde, in der sich die Praxis der betreffenden Ärztin oder
-des betreffenden Arztes befindet, gibt es keine öffentliche Apotheke,
-und
+Art. 26
+
+Betriebsbewilligung
+a) Gesuch
+1 Das Bewilligungsgesuch für den Betrieb oder den Umbau einer
+Institutionsapotheke ist schriftlich an die Kantonsapothekerin oder den
+Kantonsapotheker zu richten. Beizulegen sind die folgenden Informationen
+und Dokumente:
+a) Name der Einrichtung und gegebenenfalls Handelsregisterauszug;
+b) Namen der verantwortlichen Apothekerinnen und Apotheker;
+c) gegebenenfalls eine Kopie des Vertrags über die pharmazeutische
+Betreuung durch die verantwortliche Apothekerin oder den
+verantwortlichen Apotheker sowie das Pflichtenheft;
+d) Pläne der Apotheke und Beschrieb der Räumlichkeiten;
+e) Beschrieb der Einrichtungen und Geräte;
+f) Beschrieb des Sicherheitsdispositivs;
+g) Beschrieb des Qualitätssicherungssystems;
+h) Bestätigung über den Abschluss einer Haftpflichtversicherung.
+2 Werden die Räumlichkeiten umgebaut, so muss dem Gesuch nur der Plan
+mit den vorgesehenen Umbauarbeiten beigelegt werden.
+Art. 27
+
+b) Personal
+
+1 Für jede Institutionsapotheke muss mindestens eine Apothekerin oder ein
+
+Apotheker verantwortlich sein, die oder der für die pharmazeutische
+Betreuung zuständig ist.
+2 Ziel der pharmazeutischen Betreuung ist es, dafür zu sorgen, dass die
+Arzneimittel vernünftig verwendet werden, die Sicherheit aller
+diesbezüglichen Tätigkeiten gewährleistet ist und die Arzneimittel bei
+sicheren Quellen auf wirtschaftliche Weise beschafft werden. Die Pflichten,
+Zuständigkeiten und Verantwortlichkeiten der Apothekerin oder des
+Apothekers und deren Zusammenarbeit mit den Ärztinnen und Ärzten und
+dem Pflegepersonal müssen im Pflichtenheft oder im Vertrag über die
+pharmazeutische Betreuung geregelt werden.
+3 Spitäler für somatische Pflege mit mehr als 100 Betten müssen
+mindestens eine vollzeitliche Apothekerstelle je 100 Betten vorsehen.
+Spitäler für psychiatrische Pflege mit mehr als 100 Betten müssen
+mindestens 0,25 Apothekerstellen je 100 Betten vorsehen. In Spitälern mit
+weniger als 100 Betten und in anderen Institutionen muss eine
+verantwortliche Apothekerin oder ein verantwortlicher Apotheker
+mindestens für zwei Stunden je Woche und 50 Betten angestellt werden.
 
 11
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-b) es gibt auch in keiner Nachbargemeinde eine öffentliche und mit
-öffentlichen Transportmitteln direkt und regelmässig erreichbare
-Apotheke.
-2 Die Bewilligung wird auf den Namen der Ärztin oder des Arztes
-ausgestellt, die oder der sie beantragt.
-3 Die Bewilligung muss alle fünf Jahre erneuert werden. Sie fällt von
-Rechts wegen dahin, wenn die Voraussetzung nach Absatz 1 Bst. a nicht
-mehr erfüllt ist. Die Direktion kann sie grundsätzlich entziehen, wenn eine
-öffentliche Apotheke in weniger als 5 Kilometer Entfernung erreichbar ist.
-4 Die betreffende Apotheke muss der Ärztin oder dem Arzt die in ihrem
-Zustand unveränderten Arzneimittel zu einem Preis abkaufen, der von
-Sachverständigen festgesetzt wird.
-Art. 26
-Anforderungen
-Die ärztliche Privatapotheke muss mindestens umfassen:
-a) einen ausreichend grossen, kühlen und hellen Raum mit Mobiliar, das
-die klare Einreihung der Arzneimittel erlaubt;
-b) ein Kühlgerät;
-c) einen Panzerschrank für Betäubungsmittel.
-Art. 27
-Arzneimittelvorrat
-Auf Stellungnahme der Kantonsapothekerin oder des Kantonsapothekers
-und des Kantonsarztamtes kann die Direktion verlangen, dass bestimmte
-Arzneimittel ständig in der ärztlichen Privatapotheke vorhanden sind.
+4
+
+Wenn eine Institutionsapotheke nur einen beschränkten Vorrat an
+Arzneimitteln führt, so kann sie von der Direktion von der Pflicht der
+pharmazeutischen Betreuung befreit werden, sofern die sichere
+Verwendung der Heilmittel durch eine Gesundheitsfachperson mit
+adäquater Pharmakotherapie-Ausbildung gewährleistet ist.
 Art. 28
-Vorräte nach dem KSD-Konzept
-Die ärztlichen Privatapotheken müssen wie die übrigen Partner des
-Kantons der Vorratshaltung nach dem KSD-Konzept Rechnung tragen.
-Art. 29
-Abgabe
-1 Nur die Ärztinnen und Ärzte dürfen Arzneimittel aus ihrer Privatapotheke
-an Patientinnen und Patienten abgeben.
-2 Die Verschreibung und die Abgabe von Heilmitteln unterliegen den
-gleichen allgemeinen Vorschriften, die für die öffentlichen Apotheken
-gelten.
+
+c) Räumlichkeiten und Ausrüstung
+
+1 Jede Apotheke in einem Spital oder einer Institution muss entsprechend
+
+ihren Aktivitäten eingerichtet und ausgestattet sein.
+2 Sie umfasst mindestens:
+
+a) einen genügend grossen, hellen Lagerraum, dessen Mobiliar eine
+sichere Aufbewahrung der Arzneimittel ermöglicht und dessen
+Temperatur 25 Grad Celsius nicht überschreitet;
+b) einen Kühlschrank, in dem die Arzneimittel bei 2 bis 8 Grad Celsius
+gelagert werden können;
+c) geeignetes Mobiliar für die Handhabung der Arzneimittel.
+3 Gegebenenfalls muss sie zudem erfassen:
+a) einen Sicherheitsschrank für die Betäubungsmittel;
+b) einen oder mehrere Räume für die Lagerung der Arzneimittel, der für
+die Herstellung bestimmten Stoffe, des Verpackungsmaterials sowie
+anderer Produkte; werden Chemikalien gelagert, so ist deren
+Gefährlichkeit entsprechend den Anforderungen des eidgenössischen
+Chemikaliengesetzes Rechnung zu tragen;
+c) einen gesicherten Raum oder Schrank für entzündliche Stoffe, der der
+Gesetzgebung über die Feuerpolizei entspricht;
+d) einen Raum, wo Arzneimittel nach den Regeln der Guten
+Herstellungspraxis der Schweizerischen Pharmakopöe für Arzneimittel
+in kleinen Mengen hergestellt und zubereitet werden können.
+4 Innerhalb der Institution müssen die Stationsapotheken Mobiliar
+(einschliesslich Kühlschrank) haben, das eine sichere Aufbewahrung der
+Arzneimittel ermöglicht, über Material verfügen, mit dem die Einzeldosen
+für die Patientinnen und Patienten oder die Bewohnerinnen und Bewohner
+verteilt werden können, und einen hellen Arbeitsplatz einrichten.
+5 Die Räumlichkeiten müssen sauber und ordentlich, die Ausrüstung in
+gutem Zustand sein.
 
 12
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
+4. Ärztliche Privatapotheke
+Art. 29
+Tätigkeitsfeld
+Ärztliche
+Privatapotheken
+dienen
+ausschliesslich
+der
+Arzneimittelversorgung der Patientinnen und Patienten der Ärztin oder des
+Arztes. Sie sind nicht öffentlich zugänglich.
 Art. 30
-Vorratsverwaltung
-1 Der Vorrat muss so verwaltet werden, dass jeder Irrtum bei der Abgabe
-ausgeschlossen ist.
-2 Die detaillierten Rechnungen über den Arzneimittelankauf müssen
-mindestens fünf Jahre, ihr Auszug mindestens zehn Jahre aufbewahrt
-werden. Auf Verlangen müssen sie der Person unterbreitet werden, die von
-der Direktion mit der Kontrolle betraut wird.
-3 Die in einer Privatapotheke verfügbaren Arzneimittel sind ausschliesslich
-für Patientinnen und Patienten bestimmt, die bei der Ärztin oder dem Arzt
-in Behandlung sind.
-Art. 31
-Betäubungsmittel
-Die Verwaltung der Betäubungsmittel erfolgt nach der einschlägigen
-Spezialgesetzgebung. Die ärztlichen Privatapotheken unterliegen den
-gleichen Anforderungen wie die öffentlichen Apotheken.
-Art. 32
-Betrieb
-Die Bestimmungen über den Betrieb öffentlicher Apotheken gelten auch
-für die ärztlichen Privatapotheken.
-5. Drogerien
-Art. 33
 
-Bewilligung
-a) Grundsatz
-b) Persönliche Voraussetzungen
-1 Für die Errichtung, die Übernahme, den Umbau oder die Verlegung einer
-Drogerie muss die verantwortliche Drogistin oder der verantwortliche
-Drogist ein Gesuch an die Direktion richten. Der Artikel 11 Abs. 1–3
-sowie die Artikel 12–15 gelten sinngemäss.
-2 Die Direktion erteilt die Bewilligung zum Betrieb einer Drogerie, wenn
-die Person, die das Gesuch stellt, die folgenden Voraussetzungen erfüllt:
-a) Sie hat eine Bewilligung zur Ausübung des Drogistenberufs.
-b) Sie hat – sofern ihr die Drogerie nicht gehört – einen Mietvertrag oder
-einen Geschäftsführungsvertrag, der ihr die nötige Selbständigkeit für
-die Ausübung ihres Berufs gewährleistet.
-c) Sie ist nicht bereits für eine andere Drogerie verantwortlich.
+Betriebsbewilligung
+a) Gesuch
+1 Das Bewilligungsgesuch für den Betrieb einer ärztlichen Privatapotheke
+ist schriftlich an die Kantonsapothekerin oder den Kantonsapotheker zu
+richten. Beizulegen sind die folgenden Informationen und Dokumente:
+a) kurzer Beschrieb der Anordnung der Räumlichkeiten und der
+Ausrüstung;
+b) Beschrieb der Funktionsweise und der Sicherheitsaspekte der Lagerung;
+c) Beschrieb des Qualitätssicherungssystems.
+Art. 31
+b) Besondere Bestimmungen
+Die Direktion erteilt einer Ärztin oder einem Arzt nur dann eine
+Bewilligung für den Betrieb einer Privatapotheke, wenn beide im
+Folgenden genannten Bedingungen erfüllt sind:
+a) In der Gemeinde, in der sich die betreffende Arztpraxis befindet, gibt es
+keine öffentliche Apotheke.
+b) Es gibt auch in keiner Nachbargemeinde eine öffentliche Apotheke, die
+mit einem öffentlichen Verkehrsmittel direkt und regelmässig erreicht
+werden kann.
+2 Die Bewilligung fällt von Rechts wegen dahin, wenn die Voraussetzung
+nach Absatz 1 Bst. a nicht mehr erfüllt ist. Die Direktion kann
+grundsätzlich eine Bewilligung entziehen, wenn eine öffentliche Apotheke
+in einer Distanz von weniger als 5 Kilometern zu erreichen ist.
+3 Die betreffende Apotheke muss der Ärztin oder dem Arzt die
+unbeschädigten Arzneimittel zu einem Preis abkaufen, der von
+Sachverständigen festgelegt wird.
+1
+
+Art. 32
+c) Personal
+Die Privatapotheke steht unter der Verantwortung der Ärztin oder des
+Arztes; diese geben die Arzneimittel persönlich an ihre Patientinnen und
+Patienten ab.
 
 13
 
-Heilmittel – R
+Heilmittel – V
+
+Art. 33
 
 821.20.21
 
-3 Wenn mehrere Personen für die gleiche Drogerie verantwortlich sind,
+c) Räumlichkeiten und Ausrüstung
 
-muss jede von ihnen die persönlichen Voraussetzungen für die
-Betriebsbewilligung erfüllen.
+1 Die ärztliche Privatapotheke muss mindestens umfassen:
+
+a) eine genügend grosse Lagerfläche und Mobiliar für eine geordnete
+Einreihung der Arzneimittel und einer Temperatur von höchstens 25
+Grad Celsius;
+b) einen Kühlschrank;
+c) einen für die Patientinnen und Patienten unsichtbaren, abschliessbaren
+Sicherheitsschrank zur sicheren Lagerung der Betäubungsmittel.
+2 Die Räumlichkeiten müssen sauber und ordentlich, die Ausrüstung in
+einem guten Zustand sein.
+5. Tierärztliche Privatapotheke
 Art. 34
-c) Materielle Voraussetzungen
-1 Jede Drogerie muss mindestens die folgenden Räume umfassen:
-a) einen Verkaufsraum;
-b) feuersichere Räume oder einen feuersicheren Schrank, die vom
-kantonalen Feuerinspektorat genehmigt wurden und die sich für die
-Lagerung feuergefährlicher Produkte eignen; andere Produkte dürfen
-darin nicht aufbewahrt werden;
-c) einen trockenen und kühlen Keller oder einen kühlen Raum;
-d) eine Garderobe und Toiletten für das Personal;
-e) eine Ausrüstung, die die Ausübung des Berufs ermöglicht; die
-Direktion
-für
-Gesundheit
-und
-Soziales
-kann
-weitere
-Spezialvorschriften über die Ausrüstung erlassen;
-f) ein Kühlgerät;
-g) einen Giftschrank gemäss der Gesetzgebung über den Verkehr mit
-Giften;
-h) einen Arbeitsplatz, der für die Herstellung von Arzneipräparaten,
-technisch-chemischen
-Zubereitungen
-und
-Kosmetikpräparaten
-ausgerüstet ist.
-2 Diese Räume müssen von den übrigen Geschäftsbereichen getrennt sein
-sowie genügend gross, hell, gut belüftet, sauber und trocken sein.
+
+Tätigkeitsfeld
+
+Tierärztliche
+Privatapotheken
+dienen
+ausschliesslich
+der
+Arzneimittelversorgung im Rahmen der Betreuung von Tieren der
+Kundschaft der Tierärztin oder des Tierarztes.
 Art. 35
-Hausspezialitäten
-Die Hausspezialitäten dürfen nur Spezialitäten mit den Wirkstoffen der
-Liste D oder E der Swissmedic entsprechen.
+
+Betriebsbewilligung
+a) Gesuch
+1
+Das Bewilligungsgesuch für den Betrieb einer tierärztlichen
+Privatapotheke muss schriftlich an die von der Direktion bezeichnete Stelle
+gerichtet werden. Beizulegen sind die folgenden Informationen und
+Dokumente:
+a) kurzer Beschrieb der Anordnung der Räumlichkeiten und der
+Ausrüstung;
+b) Beschrieb der Funktionsweise und der Sicherheitsaspekte der Lagerung;
+c) Beschrieb des Qualitätssicherungssystems.
 Art. 36
-Etiketten
-Die von der Drogistin oder dem Drogisten auf den Heilmitteln
-angebrachten Etiketten müssen den Namen der Drogerie, die Beschreibung
-des Heilmittels und das Abfülldatum aufführen. Ein Verfalldatum muss
-angegeben werden, wenn es bekannt ist. Die Etikettierung muss der
-einschlägigen
-kantonalen,
-eidgenössischen
-oder
-internationalen
-Gesetzgebung entsprechen.
+b) Personal
+Die tierärztliche Privatapotheke steht unter der Verantwortung der
+Tierärztin oder des Tierarztes; diese geben die Arzneimittel persönlich an
+die Tierhalterinnen und Tierhalter ab oder sorgen bei Abwesenheit aus
+beruflichen Gründen für die Überwachung der Abgabe.
+2 In Gemeinschaftspraxen von zwei oder mehr Tierärztinnen oder
+Tierärzten, in Tierkliniken oder in vergleichbaren Einrichtungen wird in der
+Bewilligung eine Tierärztin oder ein Tierarzt bezeichnet, die oder der als
+Bezugsperson für die Überwachungsbehörden und die Heilmittellieferanten
+für die Privatapotheke verantwortlich ist. Sie oder er achtet darauf, dass die
+1
 
 14
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
+gesetzlichen Bestimmungen über die Heilmittel von den anderen
+Tierärztinnen und Tierärzten, die dort arbeiten, eingehalten werden.
 Art. 37
-Arbeiten
-1 Die Drogerien können den Einzelhandel mit Drogen, Arzneistoffen und
-homöopathischen Stoffen oder mit pharmazeutischen Spezialitäten der
-Listen D und E der Swissmedic, mit Chemikalien und Giftstoffen für die
-Landwirtschaft, die Industrie, für wissenschaftliche Laboratorien und für
-Haushalte ausüben.
-2 Den Drogistinnen und Drogisten ist es untersagt:
-a) ärztliche, zahnärztliche oder tierärztliche Rezepte auszuführen, welcher
-Art das verschriebene Heilmittel auch sei;
-b) Produkte zuzubereiten, zu halten und zu verkaufen, deren Zubereitung,
-Haltung und Verkauf den Apothekerinnen und Apothekern vorbehalten
-ist;
-c) in ihrem Firmenschild, Briefkopf, ihren Rechnungen und Reklamen
-möglicherweise irreführende Bezeichnungen zu verwenden.
-6. Verschreibung und Abgabe
+
+c) Räumlichkeiten und Ausrüstung
+
+1 Die tierärztliche Privatapotheke muss mindestens umfassen:
+
+a) eine genügend grosse Lagerfläche und Mobiliar für eine geordnete
+Einreihung der Arzneimittel und einer Temperatur von höchstens 25
+Grad Celsius;
+b) einen Kühlschrank; werden Arzneimittel regelmässig in einem
+Berufsfahrzeug transportiert, darf ihre Qualität nicht unter dem
+Transport leiden;
+c) einen
+für
+die
+Kundschaft
+unsichtbaren,
+abschliessbaren
+Sicherheitsschrank zur sicheren Lagerung der Betäubungsmittel.
+2 Die Räumlichkeiten müssen sauber und ordentlich, die Ausrüstung in
+gutem Zustand sein.
+6. Drogerien
 Art. 38
+Tätigkeitsfeld
+Drogerien
+betreiben
+den
+Einzelhandel
+mit
+Arzneistoffen,
+phytotherapeutischen
+und
+homöopathischen
+Mitteln
+oder
+mit
+pharmazeutischen Spezialitäten der Abgabekategorie D Swissmedic sowie
+den Einzelhandel mit Chemikalien und Vorläuferchemikalien im Sinne der
+Bundesgesetzgebung über die Betäubungsmittel und über die giftigen
+Stoffe.
+Art. 39
 
-Verschreibung
-a) Grundsatz
-b) Hebammen
-1 Heilmittel verschreiben dürfen nur Ärztinnen und Ärzte, Zahnärztinnen
-und Zahnärzte, Tierärztinnen und Tierärzte sowie Chiropraktorinnen und
-Chiropraktoren in den Grenzen ihrer Zuständigkeit.
-2 Das Rezept muss auf einem Formular ausgestellt werden, dessen Kopf
-auf die verschreibende Person lautet. Lässt sich diese vorübergehend
-vertreten, so kann die stellvertretende Person das gleiche Formular
-verwenden, muss jedoch ihren Namen leserlich zu ihrer Unterschrift
-setzen.
-3 Ärztinnen und Ärzte, die ein Rezept auf einem Formular ausstellen,
-dessen Kopf auf ein Spital oder eine besondere Dienststelle lautet, müssen
-zu ihrer Unterschrift einen persönlichen Stempel setzen, der sie kenntlich
-macht.
-4 Die Direktion erstellt das Verzeichnis der Arzneimittel, die von
-Hebammen in Ausübung ihres Berufs angewendet und verschrieben
-werden können.
-
+Betriebsbewilligung
+a) Gesuch
+1 Das Bewilligungsgesuch für den Betrieb oder den Umbau einer Drogerie
+muss schriftlich an die Kantonsapothekerin oder den Kantonsapotheker
+gerichtet werden. Beizulegen sind die folgenden Informationen und
+Dokumente:
+a) Name der Drogerie und gegebenenfalls Handelsregisterauszug;
+b) Namen der verantwortlichen Drogistinnen und Drogisten;
+c) gegebenenfalls der Mietvertrag oder der Geschäftsführungsvertrag;
+diese müssen den verantwortlichen Drogistinnen und Drogisten die
+nötige Unabhängigkeit für die Ausübung des Berufs gewährleisten;
+d) Pläne der Drogerie und Beschrieb der Räumlichkeiten;
+e) Beschrieb der Einrichtungen und Geräte;
 15
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-Art. 39
-Ausstellung der Rezepte
-Das Rezept muss leserlich geschrieben und von der Person, die es ausstellt,
-unterschrieben sein. Es muss aufführen:
-a) den Namen der Patientin oder des Patienten sowie bei Kindern das
-Geburtsjahr;
-b) in einer tierärztlichen Verordnung den Namen der Tierhalterin oder des
-Tierhalters sowie den Namen des Tieres;
-c) das Arzneimittel, dessen Qualität und Menge sowie die Dosierung;
-d) das Datum der Verschreibung;
-e) die Unterschrift der Ärztin oder des Arztes nach den Vorschriften von
-Artikel 38; die Unterschrift kann nicht durch den Arztstempel ersetzt
-werden.
+f) Beschrieb des Qualitätssicherungssystems;
+g) Bestätigung über den Abschluss einer Haftpflichtversicherung.
+2 Werden die Räumlichkeiten umgebaut, so muss dem Gesuch nur der Plan
+mit den vorgesehenen Umbauarbeiten beigelegt werden.
 Art. 40
-Ausführung der Rezepte
-1 Nur Apothekerinnen und Apotheker sind zur Ausführung ärztlicher
-Rezepte ermächtigt. Sie müssen sich unter allen Umständen an die
-ärztlichen oder pharmazeutischen Vorschriften halten.
-2 Sie müssen sich vergewissern, dass das Rezept von einem zur
-Ausstellung befugten Mitglied der ärztlichen Berufe stammt, seine Echtheit
-überprüfen und seinen Inhalt validieren.
-3 Sie müssen zudem kontrollieren, ob die Person, die das Rezept vorlegt,
-zum Bezug der verschriebenen Arzneimittel berechtigt ist.
+
+b) Personal
+
+1 Die öffentliche Drogerie steht unter der Verantwortung von diplomierten
+
+Drogistinnen oder Drogisten.
+2 Es müssen so viele Drogistinnen und Drogisten angestellt werden, dass
+
+mindestens die ganze Öffnungszeit der Drogerie abgedeckt ist. Bei kurzer
+Abwesenheit kann ausnahmsweise eine erfahrene Drogistin oder ein
+erfahrener Drogist mit eidgenössischem Fähigkeitszeugnis die
+Verantwortung entsprechend den Anweisungen der Kantonsapothekerin
+oder des Kantonsapothekers übernehmen.
 Art. 41
-Validierung der Rezepte
-1 Wird die übliche Dosis ohne ausdrücklichen Vermerk der Ärztin oder des
-Arztes (Ausrufezeichen) überschritten oder besteht ein Verdacht auf einen
-Irrtum, so hält sich die Apothekerin oder der Apotheker an die
-Vorschriften der Pharmacopoea Helvetica oder der einschlägigen Literatur,
-indem sie oder er die kleinstmögliche Menge des Arzneimittels aushändigt.
-Sie oder er muss unverzüglich mit der Person Kontakt aufnehmen, die das
-Rezept ausgestellt hat.
-2 Stellt die Apothekerin oder der Apotheker eine Unverträglichkeit oder
-eine allgemein bekannte oder erhebliche Interaktion von Arzneimitteln
-beziehungsweise eine Gegenindikation fest, so informiert sie oder er die
-Person, die das Rezept ausgestellt hat, darüber. Das Gleiche gilt, wenn das
-Rezept unklar abgefasst ist oder etwas Ungewöhnliches enthält.
-3 Rezepte, die den Verdacht auf Fälschung wecken, dürfen nicht ausgeführt
-werden. Die Person, die das Rezept ausgestellt haben soll, muss
+
+c) Räumlichkeiten und Ausrüstung
+
+1 Die Räumlichkeiten der Drogerie umfassen:
+
+a) einen Verkaufsraum;
+b) einen oder mehrere Räume für die Lagerung der Arzneimittel, der für
+die Herstellung bestimmten Stoffe, des Verpackungsmaterials sowie
+anderer Produkte; werden Chemikalien gelagert, so ist deren
+Gefährlichkeit entsprechend den Anforderungen des eidgenössischen
+Chemikaliengesetzes Rechnung zu tragen;
+c) gegebenenfalls ein ausgerüstetes Labor, wo Arzneimittel nach den
+Regeln der Guten Herstellungspraxis der Schweizerischen
+Pharmakopöe für Arzneimittel in kleinen Mengen hergestellt und
+zubereitet werden können;
+d) einen gesicherten Raum oder Schrank für entzündliche Stoffe, der der
+Gesetzgebung über die Feuerpolizei entspricht;
+e) einen trockenen und kühlen Raum;
+f) einen Pausenraum, wenn die Personalpause in der Drogerie stattfindet.
+2 Die Ausrüstung der Drogerie umfasst:
+a) ausreichende aktuelle Dokumentation zur Beantwortung medizinischer
+und paramedizinischer Fragen sowie die Gesetzgebung über die
+Ausübung des Berufes; grundlegende Werke wie die Pharmakopöe
+müssen leicht zugänglich sein;
+b) einen speziellen Kühlschrank zur Lagerung der Arzneimittel, die bei 2
+bis 8 Grad Celsius gelagert werden müssen;
 
 16
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-unverzüglich kontaktiert werden. Strittige Rezepte sind aufzubewahren
-und der Kantonsapothekerin oder dem Kantonsapotheker zu senden.
+c) Grundmaterial und validierte Geräte für die Herstellung der
+personalisierten Rezepturen. Geräte und andere Mittel zur Identifikation
+von Ausgangstoffen können von mehreren Drogerien gemeinsam
+genutzt werden, sofern sie leicht zugänglich sind;
+d) gegebenenfalls Grundmaterial und validierte Geräte für die Herstellung
+der Hausspezialitäten. Geräte und andere Mittel zur Identifikation von
+Ausgangstoffen können von mehreren Drogerien gemeinsam genutzt
+werden, sofern sie leicht zugänglich sind.
+3 Das Briefmaterial und die Verpackungen müssen die Drogerie und die
+verantwortlichen Drogistinnen und Drogisten eindeutig identifizieren.
+4 Die Räumlichkeiten müssen sauber und ordentlich, die Ausrüstung in
+gutem Zustand sein.
+5. KAPITEL
+Besondere Bestimmungen
 Art. 42
-Wiederholung
-1 Rezepte für Arzneimittel, die nach dem Willen der verschreibenden
-Person nicht wiederholt abgegeben werden dürfen, ohne dass sie neu
-verschrieben werden, müssen bei der Ausstellung mit dem Vermerk «ne
-repetatur» oder«NR» versehen werden.
-2 Ausser bei klarer Spezifizierung durch die Ärztin oder den Arzt sind
-Rezepte drei Monate lang gültig.
-3 Arzneimittel, die in einer höheren Dosis als üblich verschrieben wurden,
-dürfen nur dann wiederholt abgegeben werden, wenn die Ärztin oder der
-Arzt dies mit einem Vermerk auf dem Rezept bewilligt. Das Gleiche gilt
-für die wiederholte Abgabe einer pharmazeutischen Spezialität der Liste A.
-4 Betäubungsmittel können nicht wiederholt, sondern nur auf ein neues
-Rezept abgegeben werden.
-5 Die Apothekerin oder der Apotheker muss in der Lage sein, den Namen
-der Arzneimittel ausfindig zu machen, die im Verlauf der letzten fünf Jahre
-auf ärztliches Rezept ausgehändigt und der Patientin oder dem Patienten
-bzw. der betreffenden Krankenkasse verrechnet wurden.
+
+Einfuhr von nicht zugelassenen,
+verwendungsfertigen Arzneimitteln
+Bei der Buchführung über die Einfuhren von nicht zugelassenen,
+verwendungsfertigen Arzneimitteln müssen folgende Angaben gemacht
+werden:
+a) Name der verschreibenden Person, falls bekannt;
+b) Verschreibungsdatum, falls bekannt;
+c) Identität der Patientin oder des Patienten;
+d) Abgabedatum;
+e) Name des eingeführten Arzneimittels und des Wirkstoffes;
+f) eingeführte Menge;
+g) Name der Lieferantin oder des Lieferanten.
 Art. 43
-Ersatz eines Arzneimittels
-1 Falls die Apothekerin oder der Apotheker ein verschriebenes Arzneimittel
-nicht zur Verfügung hat, darf es nicht ohne Einwilligung der
-verschreibenden Person durch ein anderes Arzneimittel ersetzt werden, es
-sei denn, diese Person könne nicht erreicht werden. Sie ist jedoch so
-schnell wie möglich darüber zu benachrichtigen.
-2 Hingegen darf ein Arzneimittel durch ein Generikum ersetzt werden.
-Art. 44
-Verschreibung von Betäubungsmittel
-In der Humanmedizin verwendete Betäubungsmittel werden auf
-Spezialformularen verschrieben, die ausschliesslich diesem Zweck
-vorbehalten sind. Diese Formulare werden den Ärztinnen und Ärzten vom
-Amt für Gesundheit geliefert. Die Rezepte werden nach den
-Bestimmungen der Bundesgesetzgebung behandelt. Die Abgabe von
-Betäubungsmitteln wird durch die Spezialgesetzgebung geregelt.
+
+Lagerung von Blut
+
+1 Die Bewilligung für die Lagerung von Blut und Blutprodukten wird von
+
+der Direktion erteilt, wenn die gesuchstellende Person:
+a) über entsprechend ausgebildetes Personal, die nötigen Räumlichkeiten
+und die geeignete Einrichtung verfügt;
+b) über ein Qualitätssicherungssystem verfügt.
 
 17
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-Art. 45
-Rezeptregister
-1 Die Apothekerin oder der Apotheker führt ein Rezeptregister oder ein
-anderes Mittel zur Registrierung der Rezepte. Darin einzutragen sind unter
-einer Ordnungsnummer sämtliche Rezepte für Magistralpräparate, für nicht
-registrierte Arzneimittel, für Betäubungsmittel sowie für «sine
-confectione» verschriebene Spezialitäten. Die Einträge müssen die
-folgenden Informationen enthalten:
-a) die Erkennungsnummer;
-b) das Abgabedatum;
-c) den Namen der Person, die das Rezept ausgestellt hat;
-d) die Zusammensetzung;
-e) die Gebrauchsanweisung;
-f) die Angaben zur persönlichen Identifizierung der Patientin oder des
-Patienten.
-2 Diese Daten müssen zehn Jahre aufbewahrt werden, auch von der Person,
-die allenfalls die Nachfolge der Apothekerin oder des Apothekers antritt.
-3 Die Kantonsapothekerin oder der Kantonsapotheker kann verlangen, dass
-bestimmte Spezialitäten in das Rezeptregister eingetragen werden, wenn
-die Gefahr einer missbräuchlichen Verwendung besteht.
-Art. 46
-Identifikation der Arzneimittel
-1
-Magistralpräparate
-und
-«sine
-confectione»
-verschriebene
-pharmazeutische Spezialitäten sind mit einer Etikette zu versehen, die den
-Namen der Apotheke, den Namen der Patientin oder des Patienten, die
-Dosierung, das Abgabedatum, die Erkennungsnummer im Rezeptregister
-sowie das allfällige Verfalldatum enthält. Diese Vorschriften gelten auch
-für Ärztinnen und Ärzte, die ihren Patientinnen und Patienten Arzneimittel
-verabreichen.
-2 Alle in loser Form ausgehändigten Arzneistoffe müssen mit einer Etikette
-versehen werden, die den Inhalt und das Abfülldatum angibt. Die Abgabe
-von Giften wird durch die einschlägige Spezialgesetzgebung geregelt.
-Art. 47
-Rückgabe der Rezepte
-Die Patientinnen und Patienten können verlangen, dass ihnen ihr Rezept
-zurückgegeben oder, wenn das Originalrezept in der Apotheke aufbewahrt
-werden muss, eine Kopie abgegeben wird. Das Rezept oder die Kopie
-muss mit dem Apothekenstempel, dem Ausführungsdatum und dem
-Nachweis für die Abgabe versehen werden.
+2 Das Bewilligungsgesuch muss zusammen mit folgenden Informationen
 
+und Dokumenten schriftlich an die Kantonsapothekerin oder den
+Kantonsapotheker gerichtet werden:
+a) Namen der verantwortlichen Personen;
+b) Beschrieb der Räumlichkeiten und der Einrichtung;
+c) Beschrieb des Qualitätssicherungssystems.
+Art. 44
+
+Abgabe von Mitteln und Gegenständen
+
+1 Die Betriebsbewilligung für eine Institution des Gesundheitswesens, eine
+
+Apotheke oder eine Drogerie sowie die Bewilligung zur Ausübung eines
+Gesundheitsberufes entspricht der kantonalen Zulassung als Abgabestelle
+für Mittel und Gegenstände im Sinne von Artikel 55 der Verordnung vom
+27. Juni 1995 über die Krankenversicherung.
+2 Ebenfalls als Abgabestelle für Mittel und Gegenstände zugelassen sind
+Orthopädisten mit eidgenössischem Fähigkeitszeugnis oder einem
+gleichwertigen Ausbildungsnachweis und weitere von der Direktion
+bezeichnete Fachpersonen und Betriebe.
+6. KAPITEL
+Marktüberwachung und Durchführung von Inspektionen
+Art. 45
+
+Bewilligungsdauer
+
+1 Die Bewilligungen nach dieser Verordnung werden in der Regel für eine
+
+Dauer von fünf Jahren erteilt. Die zuständige Behörde kann indes eine
+andere Geltungsdauer festlegen, wenn dies vom Standpunkt der
+Überwachung aus gerechtfertigt ist.
+2 Die Erneuerung einer Bewilligung muss schriftlich und mindestens zwei
+Monate im Voraus bei der zuständigen Behörde beantragt werden.
+Art. 46
+
+Inspektionen
+a) Allgemeines
+1 Ordentliche oder gezielte Inspektionen werden durchgeführt, um die
+Einhaltung der eidgenössischen und kantonalen Gesetzgebung im
+Heilmittelbereich zu gewährleisten.
+2
+Die Häufigkeit der ordentlichen Inspektionen wird von der
+Kantonsapothekerin oder dem Kantonsapotheker festgelegt, die oder der
+namentlich die Geltungsdauer der Bewilligungen berücksichtigt.
+3 Ergänzende Inspektionen können durchgeführt werden, wenn bei den
+ordentlichen Inspektionen Unzulänglichkeiten festgestellt wurden.
 18
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
+4 Die Kantonsapothekerin oder der Kantonsapotheker kann überall dort, wo
+
+ein Verstoss gegen die eidgenössische und kantonale Gesetzgebung über
+die Heilmittel vermutet wird, jederzeit eine gezielte Inspektion
+durchführen.
+Art. 47
+b) Inspektionsbericht
+Bei jeder Inspektion wird ein schriftlicher Bericht erstellt; darin enthalten
+sind namentlich die bei der Inspektion angestellten Beobachtungen, eine
+Liste der festgestellten Unzulänglichkeiten sowie Fristen, in denen diese
+behoben werden müssen.
 Art. 48
-Missbrauch und Abhängigkeit
-1 Die Apothekerinnen und Apotheker müssen sich bemühen, den
-Missbrauch von Arzneimitteln, insbesondere von solchen, die abhängig
-machen können, zu bekämpfen. Bei offensichtlichem Missbrauch sind sie
-verpflichtet, die Person, die das Rezept ausgestellt hat, die behandelnde
-Ärztin oder den behandelnden Arzt und gegebenenfalls die
-Kantonsapothekerin bzw. den Kantonsapotheker oder das Kantonsarztamt
-zu informieren.
-2 Die Anpreisung und die Förderung von Arzneimitteln, die zu Missbrauch
-und Abhängigkeit führen können, sind gemäss den Bestimmungen der
-Swissmedic untersagt.
-3 Die Abgabe von Arzneimitteln, die zu Missbrauch und Abhängigkeit
-führen können, kann verweigert werden, wenn Verdacht auf eine
-missbräuchliche Verwendung besteht.
-4 Mit Einwilligung der Patientin oder des Patienten kann die Ärztin oder
-der Arzt die nötige Hilfe verlangen, um bei offensichtlichem Missbrauch
-den Zugang der jeweiligen Person zu den betreffenden Arzneimitteln,
-namentlich zu psychotropen Arzneimitteln, zu beschränken.
+
+Zuständigkeiten der Kantonsapothekerin oder des
+Kantonsapothekers
+a) Allgemeines
+Im Rahmen der Überwachung kann die Kantonsapothekerin oder der
+Kantonsapotheker:
+a) mit oder ohne Vorankündigung in die Verkaufsräume und überall dort,
+wo ein Verstoss gegen die eidgenössische und kantonale Gesetzgebung
+über die Heilmittel vermutet wird, eintreten und die betreffenden
+Räumlichkeiten besichtigen;
+b) die notwendigen Beweise und Informationen verlangen, namentlich alle
+Dokumente betreffend Herstellung, Beschaffung, Verschreibung,
+Abgabe und Verwendung der Heilmittel; ausserdem kann sie oder er die
+Buchhaltung einsehen und allfällige Belege sicherstellen;
+c) ohne Entschädigung Warenproben entnehmen;
+d) spezifische Untersuchungen durchführen lassen;
+e) Informationen über die Anzahl Einheiten jeder Hausspezialität
+verlangen, die in einem bestimmten Zeitraum hergestellt wurden;
+f) wenn nötig entsprechende Sofortmassnahmen treffen.
 Art. 49
-Homöopathisches Labor
-1 Die Bezeichnung «Homöopathisches Labor» oder sinngemässe
-Bezeichnungen dürfen nur von Apotheken oder Drogerien verwendet
-werden, die:
-a) über einen von allen übrigen Geschäftsbereichen getrennten Raum
-verfügen, und
-b) zweckmässige Apparaturen und neue Behälter haben, die
-ausschliesslich für homöopathische Zubereitungen bestimmt sind.
-2 Stellt das homöopathische Labor Präparate her, die nicht den
-Hausspezialitäten der Kategorie Ia nach der Swissmedic-Definition
-gleichzustellen sind, braucht der Betrieb für die Heilmittelherstellung eine
-kantonale Bewilligung.
-Art. 50
-Einreihung und Aufbewahrung
-1 Arzneimittel und Chemikalien müssen nach den Vorschriften der
-Pharmacopoea Helvetica und der Bundesgesetzgebung über den Verkehr
-mit Giften eingereiht und aufbewahrt werden.
-2 Arzneistoffe, Drogen und Chemikalien müssen in Räumen aufbewahrt
-werden, die ihren Eigenschaften entsprechen, und es ist jede Veränderung
-des Produkts und der nahebei gelagerten Produkte zu vermeiden.
+
+b) Probenerhebung
+
+1
+
+Wird eine Warenprobe entnommen, so muss der Besitzerin oder dem
+Besitzer ein Beleg ausgehändigt werden. Es werden jeweils zwei identische
+Proben entnommen, von denen eine für eine allfällige Gegenexpertise
+aufbewahrt wird.
+2 Die Analyse der Proben wird von einem anerkannten spezialisierten
+Institut durchgeführt.
+3 Will die betroffene Person die Analyseergebnisse anfechten, so kann sie
+bei einem anerkannten Institut ihrer Wahl eine Gegenexpertise anordnen.
+Bestätigt die Gegenexpertise die Ergebnisse der ersten Analyse, so muss
 19
 
-Heilmittel – R
+Heilmittel – V
 
 821.20.21
 
-3 Die Etikette auf dem Behälter muss so
+die betroffene Person die Kosten für beide Analysen tragen. Andernfalls
+übernimmt der Staat die Kosten.
+Art. 50
 
-beschaffen sein, dass Zweifel
-ausgeschlossen sind. Die Etikettierung und die Klassifikation müssen der
-einschlägigen
-kantonalen,
-eidgenössischen
-oder
-internationalen
-Gesetzgebung entsprechen.
-4 Arzneimittel und andere Chemikalien, die abgelaufen oder in ihrem
-Zustand verändert sind, müssen nach den gesetzlichen Bestimmungen
-beseitigt werden.
+c) Administrative Sofortmassnahmen
+
+1 Die Kantonsapothekerin oder der Kantonsapotheker kann namentlich:
+
+a) die unverzügliche Entsorgung abgelaufener, beschädigter oder nicht
+zugelassener oder nicht konformer Arzneimittel anordnen;
+b) Substanzen und Gegenstände beschlagnahmen;
+c) die Tätigkeit einer Apotheke oder einer Drogerie einschränken oder
+diese vorübergehend schliessen, wenn kein qualifiziertes Personal
+anwesend ist.
+2 Die Kantonsapothekerin oder der Kantonsapotheker entscheidet, ob die
+beschlagnahmten Substanzen und Gegenstände weiterverwendet oder
+vernichtet werden. Vorbehalten bleiben die Massnahmen, die von den
+zuständigen Strafverfolgungsbehörden getroffen werden.
 Art. 51
-Selbstbedienung
-1 Arzneimittel der Listen A bis C dürfen nicht in Selbstbedienung
-angeboten werden. Das Gleiche gilt grundsätzlich für Arzneimittel der
-Liste D.
-2 Arzneimittel der Liste D dürfen nur dann in Selbstbedienung angeboten
-werden, wenn die Beratung durch eine kompetente Person möglich ist und
-sofern die Swissmedic die Werbung für diese Mittel wegen der Gefahr der
-Gewöhnung, der Abhängigkeit oder der missbräuchlichen Verwendung
-nicht einschränkt.
-4. KAPITEL
-Inspektionen und Kontrollen
-Art. 52
-Periodische Inspektionen
-1 Für die Inspektionen und Kontrollen ist das Amt für Gesundheit
-zuständig. Dieses überträgt seine Befugnisse der Kantonsapothekerin oder
-dem Kantonsapotheker oder in besonderen Fällen einer Inspektorin oder
-einem Inspektor, die oder der vom Amt für Gesundheit bezeichnet wird;
-die Befugnisse des Veterinäramtes bleiben vorbehalten.
-2 Die Inspektionen und Kontrollen erfolgen regelmässig im Abstand von
-höchstens fünf Jahren, um die einwandfreie Führung der Betriebe und die
-Einhaltung der geltenden eidgenössischen und kantonalen Gesetzgebung
-zu überprüfen.
-3 Eine zusätzliche Inspektion muss erfolgen, wenn die periodische
-Inspektion Mängel aufgedeckt und zu Beanstandungen geführt hat. Die
-Kosten der erneuten Kontrolle gehen zu Lasten der Person, der die
-Inspektion gilt.
-Art. 53
 Betäubungsmittel
-1 Die Kantonsapothekerin oder der Kantonsapotheker kontrolliert das
-Inverkehrbringen von Betäubungsmitteln in den Apotheken, Spitälern und
+Die Kantonsapothekerin oder der Kantonsapotheker kontrolliert die
+Verschreibung und die Betäubungsmittelabgabe gemäss den Bestimmungen
+der eidgenössischen und kantonalen Gesetzgebung über die
+Betäubungsmittel. Die Zuständigkeiten der Kantonstierärztin oder des
+Kantonstierarztes bleiben vorbehalten.
+2 Die Kantonsapothekerin oder der Kantonsapotheker arbeitet wenn nötig
+mit der Kantonsärztin oder dem Kantonsarzt oder der Kantonstierärztin
+oder dem Kantonstierarzt zusammen.
+1
+
+7. KAPITEL
+Schlussbestimmungen
+Art. 52
+
+Übergangsrecht
+a) Herstellungsbewilligung
+Apotheken und Drogerien, die beim Inkrafttreten dieser Verordnung bereits
+eine Betriebsbewilligung haben, müssen die Herstellungsbewilligung erst
+bei der Erneuerung der Betriebsbewilligung beantragen.
+Art. 53
+
+b) Betriebsbewilligung für eine öffentliche Apotheke
+
+Apotheken, die beim Inkrafttreten dieser Verordnung bereits eine
+Betriebsbewilligung haben, können die bisherige Fläche ihres Betriebes
+beibehalten, wenn die Anforderungen an die Qualität der Arzneimittel, an
+die Hygiene und an die Sicherheit erfüllt werden.
 20
 
-Heilmittel – R
+Heilmittel – V
+
+Art. 54
 
 821.20.21
 
-bei den Personen, die befugt sind, Betäubungsmittel gemäss den
-Bestimmungen der Betäubungsmittelgesetzgebung zu halten, zuzubereiten
-und zu verwenden.
-2 Das Kantonsarztamt kontrolliert die ärztliche Verwendung der
-Betäubungsmittel.
-Art. 54
-Probenentnahmen
-1 Bei der Inspektion können die Kantonsapothekerin oder der
-Kantonsapotheker oder die Kontrollorgane Proben von Ausgangsstoffen,
-halbfertigen und fertigen Produkten ohne Entschädigung entnehmen.
-2 Auf Verlangen wird der Eigentümerin oder dem Eigentümer der Ware
-eine Quittung ausgestellt, und es erfolgt für sie oder ihn eine zweite
-gleiche Probenentnahme im Hinblick auf eine Gegenexpertise.
-3 Mit der Prüfung der entnommenen Proben können das Kantonale
-Laboratorium oder anerkannte spezialisierte Institute betraut werden.
-4 Gibt die Prüfung der entnommenen Proben zu Beanstandungen Anlass, so
-kann innert zehn Tagen beim Amt für Gesundheit Einsprache erhoben und
-gegen Zahlung eines angemessenen Vorschusses eine Gegenexpertise
-verlangt werden.
-5 Das Einspracheverfahren wirkt sich nicht auf die notwendigen
-Sofortmassnahmen aus. Die Untersuchungskosten gehen zu Lasten des
-Staates, sofern sich die entnommenen Warenmuster als gesetzeskonform
-erweisen.
-6 Die Kantonsapothekerin oder der Kantonsapotheker ist ermächtigt,
-Rechnungen, Lieferscheine oder weitere Belege zu überprüfen, wenn sich
-die Kontrolle als nötig erweist. Der Zugang zu allen Räumlichkeiten muss
-gewährleistet sein. Es müssen alle von den Kontrollorganen verlangten
-Auskünfte erteilt werden.
-7 Abgelaufene, nicht bewilligte oder in ihrem Zustand veränderte Produkte
-können bei der Inspektion eingezogen werden. Es werden keinerlei Kosten
-vergütet. Sanktionen können ergriffen werden, wenn angemessene
-Kontrollen offensichtlich unterlassen wurden.
+c) Betriebsbewilligung für eine tierärztliche Privatapotheke
+
+Berufstätige Tierärztinnen und Tierärzte dürfen ihre Privatapotheke bis zur
+nächsten ordentlichen Inspektion durch die Kantonstierärztin oder den
+Kantonstierarzt weiter betreiben. Die formelle Betriebsbewilligung wird im
+Anschluss an die Inspektion ausgestellt, wenn die einschlägigen
+Bedingungen erfüllt sind. Bis zu diesem Zeitpunkt gilt die
+Berufsausübungsbewilligung als Detailhandelsbewilligung im Sinne der
+Bundesgesetzgebung.
 Art. 55
-Amtsgeheimnis
-Die Kontrollorgane sind an das Amtsgeheimnis gebunden.
+Aufhebung bisherigen Rechts
+Das Reglement vom 28. November 2000 über die Heilmittel (SGF
+821.20.21)wird aufgehoben.
+Art. 56
+Inkrafttreten
+Diese Verordnung tritt am 1. April 2010 in Kraft.
 
 21
-
-Heilmittel – R
-
-821.20.21
-
-Art. 56
-Beschlagnahmung und Vernichtung
-1 Die Kantonsapothekerin oder der Kantonsapotheker kann auf dem
-Verwaltungsweg Stoffe und Gegenstände beschlagnahmen, die zu
-Beanstandungen oder Klagen Anlass gegeben haben.
-2 Wenn keine Beschlagnahmung auf strafrechtlichem Weg erfolgt,
-entscheidet die Kantonsapothekerin oder der Kantonsapotheker über die
-spätere Verwendung oder Vernichtung der Stoffe oder Gegenstände.
-5. KAPITEL
-Verschiedenes und Schlussbestimmungen
-Art. 57
-Gebühren
-Für die Bewilligungen und weiteren Verfügungen, die in Anwendung des
-Gesundheitsgesetzes und dieses Reglements ausgestellt werden, ist eine
-Gebühr zu bezahlen, die nach dem Tarif der Verwaltungsgebühren vom
-9. Januar 1968 festgesetzt wird.
-Art. 58
-
-Übergangsbestimmungen
-a) Hausspezialitäten
-Für die Hausspezialitäten, die der Kantonsapothekerin oder dem
-Kantonsapotheker nach bisherigem Recht gemeldet wurden, muss innert
-einem Jahr nach Inkrafttreten des Gesundheitsgesetzes und dieses
-Reglements eine Bewilligung nach Artikel 8 eingeholt werden.
-Art. 59
-b) Arzneimittelablage
-Personen, die nach bisherigem Recht zur Haltung einer Arzneimittelablage
-ermächtigt waren, müssen innert einem Jahr ab dem Inkrafttreten des
-Gesundheitsgesetzes und dieses Reglements ihr Lager auflösen und ihre
-Tätigkeit einstellen. Es wird keine Bewilligung mehr erteilt.
-Art. 60
-c) Betriebsbewilligung
-1 Die Apotheken und Drogerien müssen sich innert drei Jahren ab dem
-Inkrafttreten des Gesundheitsgesetzes und dieses Reglements den für eine
-Betriebsbewilligung gestellten Anforderungen anpassen.
-2 Die Apotheken, die beim Inkrafttreten dieses Reglements eine
-Betriebsbewilligung haben, können die jetzige Fläche ihrer Räumlichkeiten
-beibehalten, sofern die Vorschriften bezüglich Arzneimittelqualität,
-Hygiene und Sicherheit eingehalten werden.
-
-22
-
-821.20.21
-
-Heilmittel – R
-
-Art. 61
-d) Stellvertretung
-1 Während einer Übergangszeit von drei Jahren nach dem Inkrafttreten
-dieses Reglements können die für eine Apotheke verantwortlichen
-Apothekerinnen und Apotheker ausnahmsweise und unter Vorbehalt der
-Anforderungen von Artikel 86 des Gesundheitsgesetzes beantragen, dass
-sie durch eine Apotheker-Assistentin oder einen Apotheker-Assistenten
-vertreten werden. Das Gesuch ist an die Direktion zu richten.
-2 Während einer Übergangszeit von drei Jahren nach dem Inkrafttreten
-dieses Reglements können die für eine Drogerie verantwortlichen
-Drogistinnen und Drogisten ausnahmsweise und unter Vorbehalt der
-Anforderungen von Artikel 86 des Gesundheitsgesetzes beantragen, dass
-sie durch eine Drogistin oder einen Drogisten mit eidgenössischem
-Fähigkeitszeugnis vertreten werden. Das Gesuch ist an die Direktion zu
-richten.
-Art. 61a e) Arzneimittelregistrierung
-Der Artikel 95 des Bundesgesetzes vom 15. Dezember 2000 über
-Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) regelt die
-Gültigkeit von Arzneimittelregistrierungen, die vor Errichtung der
-Swissmedic erfolgt sind.
-Art. 62
-Aufhebung bisherigen Rechts
-Die Verordnung vom 22. Juni 1995 über die Zuständigkeit für die
-Begutachtung von klinischen Versuchen (SGF 821.20.211) wird
-aufgehoben.
-Art. 63
-Inkrafttreten und Veröffentlichung
-1 Dieses Reglement tritt am 1. Januar 2001 in Kraft.
-2 Es
-wird im Amtsblatt veröffentlicht und
-Gesetzessammlung aufgenommen.
-
-in
-
-die
-
-Amtliche
-
-23

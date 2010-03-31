@@ -1,988 +1,1007 @@
 ---
 jurisdiction: "FR"
 number: "821.20.21"
-title: "Reglement über die Heilmittel"
+title: "Verordnung über die Heilmittel"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22533/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/22539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5139"
 format: "pdf"
 ---
 
 821.20.21
-Règlement
-du 28 novembre 2000
+Ordonnance
+du 9 mars 2010
 
-concernant les produits thérapeutiques
+sur les produits thérapeutiques (OPTh)
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 16 novembre 1999 sur la santé, en particulier les articles 109 à
-117 ;
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi fédérale du 15 décembre 2000 sur les médicaments et les
+dispositifs médicaux et ses dispositions d'exécution ;
+Vu la loi du 16 novembre 1999 sur la santé ;
+Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-Buts et principes
-1 Le présent règlement a pour but de préciser et de compléter les
-dispositions de la loi sur la santé concernant le contrôle et la mise dans le
-commerce des produits thérapeutiques afin de protéger la santé des patients
-et patientes et de la population.
-2 Les produits thérapeutiques ne peuvent être mis dans le commerce que
-s’ils respectent les dispositions des législations cantonale et fédérale.
+But et champ d'application
+1 La présente ordonnance a pour but de compléter et de préciser les
+dispositions de la loi sur la santé concernant les produits thérapeutiques
+ainsi que les dispositions de la législation fédérale en la matière.
+2 S'il n'est pas explicitement mentionné, le domaine des médicaments à
+usage vétérinaire n'est pas concerné par la présente ordonnance. Les articles
+8 à 14 et 21 sont toutefois applicables par analogie aux médicaments
+vétérinaires.
 Art. 2
-Définitions
-Au sens du présent règlement, on entend par :
-a) médicaments : les produits d’origine chimique ou biologique destinés à
-agir médicalement sur l’organisme humain ou animal, ou présentés
-comme tels, et servant notamment à diagnostiquer, à prévenir ou à
-traiter des maladies, des blessures et des handicaps ; le sang et les
-produits sanguins sont considérés comme des médicaments ;
-b) spécialités pharmaceutiques : les médicaments confectionnés d’avance,
-prêts à l’emploi et qui se distinguent des autres médicaments par leur
-dénomination particulière (marque, nom de fantaisie) ou leur
+
+Autorités
+
+1 En tant qu'autorité d'exécution de la Direction de la santé et des affaires
+
+sociales (ci-après : la Direction) dans le domaine des produits
+thérapeutiques, le pharmacien ou la pharmacienne cantonal-e assume la
+surveillance en matière de produits thérapeutiques conformément aux
+compétences fixées par les législations fédérale et cantonale. Il ou elle est
+notamment chargé-e :
+a) de surveiller les exploitations titulaires d'une autorisation cantonale ;
+
 1
 
-Produits thérapeutiques – R
-
-c)
-
-d)
-
-e)
-
-f)
-g)
-
-h)
-
-i)
+Produits thérapeutiques – O
 
 821.20.21
 
-conditionnement caractéristique (en ce qui concerne par exemple
-l’emballage, les données médicales, le mode d’emploi, etc.) ;
-spécialités de comptoir : les médicaments prêts à l’emploi,
-confectionnés d’avance, que le pharmacien ou la pharmacienne ou le
-ou la droguiste fabrique lui-même ou elle-même ou fait fabriquer selon
-sa propre formule et qu’il ou elle vend uniquement dans sa propre
-officine ;
-dispositifs médicaux : les produits, y compris les instruments, les
-appareils, les dispositifs de diagnostic in vitro, les logiciels et autres
-objets ou substances destinés à un usage médical, ou présentés comme
-tels, et dont l’action principale n’est pas obtenue par un médicament ;
-fabrication : toutes les étapes de la production des produits
-thérapeutiques, de l’acquisition des matériaux de base jusqu’au
-conditionnement du produit fini en passant par la préparation, le
-stockage et la livraison, ainsi que les contrôles de qualité et la
-libération des lots ;
-distribution : le transfert ou la mise à disposition, rémunérés ou non,
-d’un produit thérapeutique, à l’exclusion de la remise ;
-distribution en gros de médicaments : l’importation, l’exportation, le
-stockage, la consignation, l’offre, la réclame, la fourniture et la mise
-dans le commerce de médicaments, à l’intention de particuliers ou de
-firmes habilités à les détenir, délivrer ou utiliser à titre professionnel,
-pour autant qu’ils ne procèdent à aucune opération entrant dans la
-fabrication, à l’exception toutefois du stockage ;
-remise : le transfert ou la mise à disposition, rémunérés ou non, d’un
-produit thérapeutique prêt à l’emploi, destiné à être utilisé par
-l’acquéreur-e sur lui-même ou elle-même, sur autrui ou sur un animal ;
-mise dans le commerce : la fabrication, la distribution et la remise de
-produits thérapeutiques.
-
-CHAPITRE 2
-Dispositions concernant la fabrication et la distribution
+b) de surveiller, avec l'Inspectorat de Suisse occidentale des produits
+thérapeutiques (ISOPTh), les exploitations titulaires d'une autorisation
+de l'Institut suisse des produits thérapeutiques (ci-après : Swissmedic) ;
+c) de surveiller les prescriptions des produits thérapeutiques en
+collaboration avec le ou la médecin cantonal-e ;
+d) de contribuer à l'utilisation judicieuse des produits thérapeutiques ;
+e) de soutenir, sur demande, le ou la vétérinaire cantonal-e dans sa tâche
+de surveillance dans le domaine des médicaments à usage vétérinaire.
+2 A ces fins, le pharmacien ou la pharmacienne cantonal-e peut
+notamment :
+a) collaborer avec les autres services de l'Etat ainsi qu'avec les autorités
+des autres cantons et de la Confédération dans le domaine des produits
+thérapeutiques ;
+b) faire appel à un expert ou une experte pour résoudre des problèmes
+particuliers liés à son activité ;
+c) préciser les exigences techniques et les modalités d'application des
+dispositions de la présente ordonnance.
 Art. 3
-Fabrication des médicaments
-1 Quiconque fabrique des médicaments doit être au bénéfice d’une
-autorisation délivrée par la Direction de la santé et des affaires sociales (ciaprès : la Direction) et est soumis à son contrôle.
+
+Système d'assurance de qualité
+
+1 Un système d'assurance de qualité est requis de qui fabrique, distribue ou
+
+remet des médicaments. Ce système tient compte de l'ampleur des activités
+et comprend notamment :
+a) l'établissement de cahiers des charges signés, datés et mis à jour des
+collaborateurs ou collaboratrices, avec fixation claire de leurs
+compétences ;
+b) la fixation des connaissances de base spécifiques de leurs activités ainsi
+qu'une formation continue appropriée et documentée des collaborateurs
+et collaboratrices ;
+c) la fixation des procédures essentielles de travail, tenues à jour ;
+d) la traçabilité au moins des médicaments dispensés sur prescription
+médicale ;
+e) l'information documentée, régulière et, si nécessaire, extraordinaire du
+personnel ;
+f) la vérification de la compréhension et de l'application des informations
+et procédures.
+2 Sont notamment reconnus les systèmes d'assurance de qualité proposés
+par les associations professionnelles.
 
 2
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-2 L’autorisation est délivrée par la Direction conformément aux directives
-
-de Swissmedic, Institut suisse des produits thérapeutiques (ci-après :
-Swissmedic), concernant la fabrication de médicaments.
-3 Avant de délivrer l’autorisation, la Direction s’assure notamment que le
-fabricant :
-a) dispose du personnel compétent, des locaux nécessaires ainsi que de
-l’appareillage et des équipements adéquats afin de garantir le respect
-des règles de qualité du médicament, d’hygiène et de sécurité ;
-b) possède un système d’assurance de qualité correspondant au type et à
-l’ampleur des activités qu’il exerce ;
-c) travaille conformément aux règles reconnues des bonnes pratiques de
-fabrication et aux exigences de la législation concernant le contrôle de
-la fabrication.
-4 Le fabricant est tenu de fournir à la Direction toutes les informations
-nécessaires démontrant qu’il remplit les conditions d’autorisation.
+CHAPITRE 2
+Fabrication et mise sur le marché des médicaments
 Art. 4
-Distribution en gros de médicaments
-1 Quiconque se livre à la distribution en gros des médicaments doit
-disposer d’une autorisation de la Direction et est soumis à son contrôle.
-2 L’autorisation est délivrée par la Direction conformément aux directives
-de Swissmedic concernant le commerce de gros de médicaments.
-3 Avant de délivrer l’autorisation, la Direction doit notamment s’assurer
-que le grossiste :
+Autorisation de fabrication
+L'autorisation de fabriquer des médicaments selon une formule officinale
+ou selon une formule propre (spécialités de comptoir) est délivrée par la
+Direction si la pharmacie ou la droguerie :
 a) dispose du personnel compétent, des locaux nécessaires ainsi que de
-l’appareillage et des équipements adéquats afin de garantir le respect
-des règles de qualité du médicament, d’hygiène et de sécurité ;
-b) travaille conformément aux exigences de la législation sur le contrôle
-des médicaments et de leur distribution en gros, y compris les
-dispositions sur la publicité.
-4 Le grossiste est tenu de fournir à la Direction toutes les informations
-nécessaires démontrant qu’il remplit les conditions d’autorisation.
-5 Les exigences prévues à l’article 11 al. 1 à 3 s’appliquent par analogie à
-la fabrication et à la distribution en gros de médicaments.
+l'équipement adéquat afin de garantir le respect des règles des Bonnes
+Pratiques de Fabrication de médicaments en petites quantités de la
+Pharmacopée helvétique, en matière de qualité du médicament,
+d'hygiène et de sécurité ;
+b) a mis en place un système d'assurance de qualité adéquat.
 Art. 5
-Principe
-Les fabricants, distributeurs et répartiteurs fournissent les produits
-thérapeutiques uniquement aux personnes et aux maisons qui possèdent
-une autorisation de les délivrer. Tous les médicaments distribués ou vendus
-3
 
-Produits thérapeutiques – R
-
-821.20.21
-
-doivent être autorisés par Swissmedic. Les produits thérapeutiques pour les
-essais cliniques ou au bénéfice d’une autorisation spéciale pour usage dans
-un cas isolé font exception.
-CHAPITRE 3
-Dispositions concernant la remise
-1. Généralités
+Autorisation de mise sur le marché
+a) Médicaments fabriqués selon une formule officinale
+La mise sur le marché d'un médicament fabriqué selon une formule
+officinale ne nécessite pas d'autorisation spécifique. Cette activité fait
+partie de l'autorisation de fabrication délivrée conformément à l'article 4.
 Art. 6
-Généralités
-1 Pour la prescription et la remise des produits thérapeutiques, la législation
-fédérale sur les médicaments et les dispositifs médicaux est applicable.
-2 La Direction est habilitée à fixer des limitations de vente plus restrictives
-pour lutter contre les abus de consommation de médicaments.
-3 Les médicaments dont la composition n’est ni connue ni publiée sont
-interdits.
+b) Spécialités de comptoir
+1 L'autorisation de mise sur le marché d'une spécialité de comptoir est
+délivrée par la Direction si :
+a) la demande d'autorisation, adressée au pharmacien ou à la
+pharmacienne cantonal-e, comprend des références scientifiques sur les
+indications thérapeutiques de la spécialité de comptoir ;
+b) les composants de la spécialité de comptoir figurent dans les listes des
+substances publiées par Swissmedic ;
+c) l'utilisation de la spécialité de comptoir ne présente pas de risque à la
+posologie recommandée.
+2 L'autorisation ne constitue pas une garantie d'efficacité de la spécialité de
+comptoir.
+CHAPITRE 3
+Prescription et remise des médicaments
 Art. 7
-Spécialités pharmaceutiques
-1 Les spécialités pharmaceutiques qui sont prescrites, commercialisées ou
-remises doivent être autorisées par Swissmedic. Les produits
-thérapeutiques entrant dans les catégories définies aux articles 8 et 9 font
-exception.
-2 Les spécialités pharmaceutiques doivent être remises au public dans leur
-emballage original, sous réserve de celles qui sont prescrites sur
-ordonnance avec la mention « sine confectione » ou « sine lit. ».
+Devoir de diligence
+Qui prescrit ou dispense des médicaments est soumis à un devoir de
+diligence et doit contribuer à leur usage rationnel.
 3
-Aucune autorisation ne sera accordée pour les spécialités
-pharmaceutiques visées aux articles 8 et 9 dont Swissmedic a refusé
-l’autorisation, a proposé aux cantons d’interdire la vente ou a imposé la
-radiation. La prescription d’une telle spécialité par un ou une médecin
-n’échappe pas à cette règle.
-Art. 8
-Spécialités de comptoir
-1 Les spécialités de comptoir que le pharmacien ou la pharmacienne ou le
-ou la droguiste fabrique lui-même ou elle-même doivent être annoncées au
-pharmacien ou à la pharmacienne cantonal-e qui autorisera leurs
-fabrication et remise conformément aux directives de la Direction.
-2 Les spécialités de comptoir doivent satisfaire aux exigences de la
-Convention intercantonale sur le contrôle des médicaments, à ses
-4
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-dispositions d’exécution et à la législation fédérale en la matière et ne
-correspondre qu’à des spécialités de liste C, D ou E de Swissmedic.
+Art. 8
+
+Prescription
+a) Présentation de l'ordonnance
+1 Afin que la traçabilité de la prescription soit assurée, l'ordonnance doit
+être écrite lisiblement, datée, timbrée et signée par l'auteur-e de la
+prescription. Elle doit mentionner :
+a) le nom, le prénom et l'année de naissance du patient ou de la patiente ;
+b) le médicament, son dosage, sa forme galénique, la grandeur et le
+nombre d'emballages ainsi que la posologie.
+2 Lorsque le dosage usuel ou maximal admis par Swissmedic est dépassé, le
+dosage prescrit doit être répété en toutes lettres.
+3 Les ordonnances prescrivant des préparations officinales ou magistrales
+sont rédigées, dans la règle, selon la terminologie de la Pharmacopée.
+4 Dans les hôpitaux et établissements médico-sociaux, la prescription des
+médicaments peut se faire sans ordonnance formelle. Toutefois, la
+traçabilité de la prescription doit être garantie.
 Art. 9
-Autorisations spéciales pour l’utilisation de médicaments
-1 A titre exceptionnel, la Direction peut autoriser l’utilisation à des fins
-thérapeutiques d’un médicament qui, bien qu’étant soumis à autorisation
-par Swissmedic, ne l’a pas été, à condition que :
-a) ce médicament soit destiné au traitement d’une maladie grave pour
-lequel il n’existe pas de médicament analogue ;
-b) il soit délivré sous la responsabilité d’un ou d’une médecin à des
-patients ou patientes déterminés.
-2 L’autorisation spéciale est délivrée à titre personnel au ou à la médecin
-qui en fait la demande. Celui-ci ou celle-ci indique au pharmacien ou à la
-pharmacienne cantonal-e les patients ou patientes concernés et l’informe
-sur la survenance de tout effet, grave ou nouveau, indésirable du
-médicament.
-3 L’autorisation spéciale est délivrée pour une durée d’une année au plus.
-4 Les nouveaux produits thérapeutiques non enregistrés, utilisés dans le
-cadre d’essais cliniques en hôpitaux ou en cabinets font exception. Les
-essais cliniques doivent être annoncés à la Direction.
-5 La Direction peut informer Swissmedic des autorisations spéciales pour
-l’utilisation de médicaments qu’elle délivre.
-2. Pharmacies publiques
+
+b) Validité de l'ordonnance
+
+L'ordonnance a une durée de validité d'une année au plus, sous réserve
+d'une durée réduite fixée par son auteur-e.
 Art. 10
 
-Autorisation d’exploiter une pharmacie
-a) Conditions personnelles
-1 La Direction délivre l’autorisation d’exploiter une pharmacie lorsque les
-conditions suivantes sont remplies :
-a) le requérant ou la requérante possède une autorisation de pratique en
-tant que pharmacien ou pharmacienne ;
-b) le requérant ou la requérante qui n’est pas propriétaire de la pharmacie
-dispose d’un contrat de bail et/ou d’un contrat de gérance lui
-garantissant l’indépendance nécessaire à l’exercice de sa profession ;
-c) le requérant ou la requérante n’est pas déjà responsable d’une autre
-pharmacie publique.
+Exécution
+a) Validation des ordonnances
+1 Le pharmacien ou la pharmacienne est tenu-e de valider personnellement
+les ordonnances avant la remise des médicaments. La validation porte sur
+les éléments suivants :
+a) l'identité du patient ou de la patiente ;
+b) l'authenticité et la validité de l'ordonnance ;
+c) le dosage et les limitations éventuelles ;
+d) les interactions ;
+e) en cas de nécessité, la prise de contact avec l'auteur-e de l'ordonnance,
+notamment en cas de contre-indication majeure.
+2 Le pharmacien ou la pharmacienne doit en outre s'assurer que le patient
+ou la patiente est clairement informé-e sur les médicaments prescrits, et
+notamment sur la posologie.
+3 Il ou elle est tenu-e de signer chaque ordonnance après validation.
+
+4
+
+Produits thérapeutiques – O
+
+Art. 11
+
+821.20.21
+
+b) Vérification
+
+1 En cas de dépassement du dosage maximal sans remarque expresse de
+
+l'auteur-e de l'ordonnance (art. 8 al. 2) ou en cas de suspicion d'erreur, le
+pharmacien ou la pharmacienne doit prendre immédiatement contact avec
+l'auteur-e. En cas d'urgence et d'impossibilité de joindre cette personne, le
+pharmacien ou la pharmacienne s'en tiendra aux dosages figurant dans le
+Compendium suisse des médicaments et l'informera le plus rapidement
+possible.
+2 Le pharmacien ou la pharmacienne prend également contact avec
+l'auteur-e de l'ordonnance lorsqu'il ou elle constate une interaction
+médicamenteuse, une incompatibilité ou une contre-indication majeure. Il
+en est de même lorsque l'ordonnance n'est pas clairement rédigée. En cas
+d'urgence et d'impossibilité de joindre l'auteur-e de l'ordonnance, le
+pharmacien ou la pharmacienne adapte la remise en fonction des
+circonstances et l'informera le plus rapidement possible.
+3 Les ordonnances soupçonnées d'être des faux ne doivent pas être
+exécutées. L'auteur-e présumé-e de l'ordonnance doit être immédiatement
+averti-e, de même que le pharmacien ou la pharmacienne cantonal-e. Ces
+ordonnances doivent être adressées au pharmacien ou à la pharmacienne
+cantonal-e.
+Art. 12
+
+c) Remise de médicaments
+
+1 Les spécialités pharmaceutiques doivent être remises dans leur emballage
+
+original, sous réserve :
+a) de prescriptions particulières pour favoriser la meilleure compliance
+possible, par exemple l'utilisation de semainiers ;
+b) de prescription exceptionnelle d'emballage partiel, par exemple pour le
+traitement de personnes dépendantes.
+2 Les spécialités pharmaceutiques prescrites doivent dans la règle être
+munies d'une étiquette indiquant le nom et le prénom du patient ou de la
+patiente, la posologie, la date de remise et, le cas échéant, les conditions de
+conservation.
+3 Les préparations magistrales doivent être munies d'une étiquette portant le
+nom de la pharmacie, le nom et le prénom du patient ou de la patiente tels
+qu'ils sont indiqués sur l'ordonnance, les principes actifs, le mode d'emploi,
+le numéro de registre ainsi que la date d'exécution. Dans la mesure du
+possible, la date de péremption sera indiquée.
 
 5
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
+
+Art. 13
 
 821.20.21
 
-2 Lorsque plusieurs personnes sont responsables d’une même pharmacie,
+d) Remplacement et substitution de médicaments
 
-chacune d’elles doit satisfaire aux conditions personnelles liées à
-l’autorisation d’exploitation.
-3 La pharmacie doit répondre aux exigences des articles 11 à 18.
-Art. 11
-b) Conditions matérielles
-1 Toute création, reprise, transformation ou tout transfert d’une pharmacie
-publique exige du pharmacien ou de la pharmacienne responsable le dépôt
-d’une requête adressée à la Direction au minimum un mois avant le début
-des travaux ou de la reprise. Celle-ci comprendra notamment des plans
-d’exécution et d’aménagement. La législation sur l’aménagement du
-territoire et les constructions demeure réservée.
-2 La Direction fait procéder, par le pharmacien ou la pharmacienne
-cantonal-e, à l’examen des plans. L’autorisation d’installation et de
-commencer les travaux est accordée par la Direction, sur la base du présent
-règlement.
-3 Lorsque les travaux sont terminés, le pharmacien ou la pharmacienne
-cantonal-e en est avisé-e et procède à la visite des nouvelles installations.
-Si les installations et l’équipement sont reconnus conformes, l’autorisation
-d’exploiter est accordée par la Direction. L’exploitation ne peut débuter
-avant cette autorisation.
-4 L’ensemble des locaux de la pharmacie doit avoir une surface d’au moins
-150 m2. Les locaux doivent être conçus de manière à permettre une
-surveillance optimale. Elle comprend :
-a) une officine, soit un local pour la remise des produits thérapeutiques,
-d’une surface minimale de 30 m2 ;
-b) un espace isolé permettant de dispenser des conseils aux patients et
-patientes dans le respect de leur intimité et de leur sphère privée ;
-c) un ou plusieurs locaux d’entreposage pour les médicaments, les
-substances destinées à la fabrication, le matériel de conditionnement,
-les produits de parapharmacie et autres ;
-d) un laboratoire d’analyses et de travaux de préparation de 12 m2
-nettement délimité, qui respecte les exigences en matière de bonnes
-pratiques de fabrication et de sécurité ;
-e) un bureau avec vue sur l’officine ;
-f) des locaux ou une armoire antifeu agréés par l’Inspection cantonale du
-feu, appropriés pour le stockage de produits inflammables, la présence
-d’autres produits n’étant pas autorisée ;
-g) une garde-robe et des toilettes pour le personnel ;
+1
+
+Le pharmacien ou la pharmacienne qui ne disposerait pas d'un
+médicament prescrit ne peut le remplacer par un autre sans le consentement
+de l'auteur-e de l'ordonnance, sauf en cas d'urgence doublé de
+l'impossibilité de l'atteindre. L'auteur-e de l'ordonnance doit toutefois en
+être informé-e dans le plus bref délai.
+2 Demeurent réservées les dispositions de la législation fédérale sur
+l'assurance-maladie concernant la substitution de médicaments.
+Art. 14
+
+e) Enregistrement des ordonnances et traçabilité
+
+1
+
+En vue d'assurer la traçabilité de la remise, le pharmacien ou la
+pharmacienne doit tenir un dossier pharmaceutique de tous les
+médicaments soumis à ordonnance médicale avec les données suivantes :
+a) le nom, le prénom et l'année de naissance du patient ou de la patiente ;
+b) la date de remise et celle de renouvellement ;
+c) le nom de l'auteur-e de l'ordonnance ;
+d) la désignation des médicaments prescrits, leur dosage et leur forme
+galénique ;
+e) le nombre d'emballages ainsi que leur grandeur ;
+f) la posologie ;
+g) les actes et prestations pharmaceutiques.
+2 En cas de remise à un ou une professionnel-le de la santé ou à une
+institution de santé, les données suivantes doivent être enregistrées :
+a) le nom, le prénom et l'adresse du destinataire ;
+b) la date de remise ;
+c) la désignation des médicaments, leur dosage et leur forme galénique ;
+d) le nombre d'emballages ainsi que leur grandeur.
+Art. 15
+
+Remise de médicaments non soumis à ordonnance
+a) Médicaments délivrés en vrac
+Tout médicament, ou toute substance médicamenteuse, délivré en vrac par
+une pharmacie, une droguerie ou tout autre commerce spécialisé doit être
+muni d'une étiquette mentionnant le contenu précis et la date de
+péremption.
+
 6
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
+
+Art. 16
 
 821.20.21
 
-h)
-i)
-j)
-k)
+b) Médicaments personnalisés
 
-une cave ou un local frais ;
-un appareil frigorifique ;
-une armoire-forte pour les stupéfiants ;
-une armoire pour les toxiques, conforme à la législation sur les
-toxiques ;
-l) une enseigne à croix verte ;
-m) une documentation suffisante pour répondre aux questions médicales et
-paramédicales ainsi que la législation relative à l’exercice de la
-profession.
-5 La pharmacie publique doit avoir un accès direct sur la voie publique, et
-tous les locaux la composant doivent être propres, frais, éclairés et bien
-aérés.
-Art. 12
-Désignation
-1 Le terme « pharmacie » doit figurer sur l’enseigne de l’établissement et
-précéder d’autres appellations. Seul le nom du/de la ou des
-pharmacien-ne-s responsables doit être inscrit à l’entrée de la pharmacie.
-2 Le sceau de la pharmacie doit indiquer le nom et les coordonnées de
-l’officine ainsi que le nom du/de la ou des pharmacien-ne-s responsables.
-3 Les termes pouvant prêter à erreur ou à confusion sont interdits.
-Art. 13
-Présence
-1 Le/la ou les pharmacien-ne-s responsables assument personnellement la
-direction de la pharmacie. A cet effet, ils doivent être présents aux heures
-d’ouverture.
-2 Si un pharmacien ou une pharmacienne n’est pas toujours présent-e, il lui
-incombe de désigner un pharmacien remplaçant ou une pharmacienne
-remplaçante autorisé-e à pratiquer pour assumer la responsabilité de la
-pharmacie durant ses absences.
-3 Le nom et le titre du pharmacien ou de la pharmacienne ou de son
-remplaçant ou de sa remplaçante présent-e dans la pharmacie doivent être
-clairement affichés à l’entrée de la pharmacie ainsi que sur le comptoir.
-Art. 14
-Personnel de la pharmacie
-1 Le personnel de la pharmacie travaille sous la surveillance du pharmacien
-ou de la pharmacienne et ne doit être occupé qu’à des tâches correspondant
-à sa formation.
+1 Dans le cadre de leurs compétences, le pharmacien ou la pharmacienne et
+
+le ou la droguiste peuvent remettre des médicaments personnalisés préparés
+pour un patient particulier ou une patiente particulière.
+2 Les médicaments personnalisés doivent être consignés dans un registre
+avec l'indication du nom et du prénom du patient et de la patiente, la
+composition, le dosage et la posologie, les indications thérapeutiques ainsi
+que, dans la mesure du possible, la date de péremption.
+3 Ils doivent être munis d'une étiquette avec le nom de la pharmacie ou de
+la droguerie ainsi que les indications consignées dans le registre.
+Art. 17
+Vente par correspondance
+La Direction délivre l'autorisation de vente par correspondance si les
+conditions d'octroi fixées par la législation fédérale sont remplies.
+Art. 18
+
+Libre-service
+
+1 Les médicaments classés selon les catégories de remise A à C ne doivent
+
+pas être placés en libre-service.
+2 Les médicaments de liste D sont admis en libre-service à condition qu'un
+
+conseil puisse être assuré par un pharmacien ou une pharmacienne ou par
+un ou une droguiste et qu'ils ne fassent pas l'objet de restriction de publicité
+de la part de Swissmedic.
+Art. 19
+
+Abus et dépendance
+
+1 Le ou la médecin ainsi que le pharmacien ou la pharmacienne doivent être
+
+vigilants à l'égard de l'abus de médicaments, particulièrement de ceux qui
+peuvent engendrer une dépendance.
+2 La prescription et la remise de médicaments susceptibles d'abus et de
+dépendance doivent être refusées en cas de soupçon d'une utilisation
+abusive.
+3 En cas d'abus manifeste, le pharmacien ou la pharmacienne cantonal-e en
+est aussitôt informé-e.
+4 La Direction peut fixer des limitations de remise plus restrictives pour
+lutter contre les abus de consommation de médicaments. Dans le même but,
+elle peut obliger les pharmaciens ou pharmaciennes à transmettre
+systématiquement au pharmacien ou à la pharmacienne cantonal-e une
+copie de toute prescription dépassant le dosage usuel ou maximal d'un
+médicament spécifique.
 
 7
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-2 Le/la ou les pharmacien-ne-s responsables d’une pharmacie répondent de
+CHAPITRE 4
+Exploitation d'une pharmacie ou d'une droguerie
+1. Généralités
+Art. 20
+Stock de médicaments
+Sur le préavis du pharmacien ou de la pharmacienne cantonal-e et du ou de
+la médecin cantonal-e, la Direction peut exiger, pour des raisons de santé
+publique, que certains médicaments soient présents en permanence dans les
+pharmacies en quantité adéquate.
+Art. 21
 
-toutes les erreurs et fautes qui s’y commettent. Le droit du pharmacien ou
-de la pharmacienne responsable de se retourner contre les personnes
-effectivement en faute ainsi que les dispositions des lois pénales sont
-réservés.
-Art. 15
-Responsabilité
-Le pharmacien ou la pharmacienne est tenu-e de respecter ses obligations
-professionnelles. Il ou elle doit notamment :
-a) s’assurer de la qualité de tous les produits thérapeutiques qu’il ou elle
-délivre au public, les défauts constatés devant être annoncés sans délai
-au pharmacien ou à la pharmacienne cantonal-e et à l’entreprise qui les
-distribue ;
-b) participer à la collecte et à l’élimination des produits thérapeutiques
-périmés ou altérés ;
-c) valider personnellement l’exécution des ordonnances médicales et la
-récepture des préparations magistrales ;
-d) s’assurer de l’utilisation adéquate des médicaments qu’il ou elle met
-dans le commerce, notamment par une information appropriée des
-personnes concernées ;
-e) contribuer à la lutte contre l’usage inadéquat et dangereux des
-médicaments, au besoin en informant la Direction, les dispositions sur
-le secret professionnel étant réservées ;
-f) contribuer à l’optimalisation de la qualité et du coût des
-pharmacothérapies.
-Art. 16
-Soins d’urgence
-En cas d’urgence, le pharmacien ou la pharmacienne peut donner les
-premiers soins.
-Art. 17
-Service de garde et service de permanence
-Le nom, l’adresse et le moyen d’atteindre la pharmacie de service doivent
-être affichés par toutes les pharmacies publiques participant aux mêmes
-service de garde et service de permanence.
-Art. 18
-Livraisons à domicile
-Les pharmaciens et pharmaciennes peuvent organiser un système de
-livraison régulière, si possible gratuite, de médicaments à domicile. Ils
-peuvent à cet effet se regrouper pour desservir un secteur. L’association
+Elimination des produits thérapeutiques
+
+Les pharmacies et les drogueries participent à la collecte et à l'élimination
+dans les règles de l'art des produits thérapeutiques périmés ou altérés, sans
+égard au lieu de remise de ces derniers.
+2. Pharmacies publiques
+Art. 22
+
+Autorisation d'exploiter
+a) Demande
+1 La demande d'autorisation d'exploiter ou de transformer une pharmacie
+publique est adressée par écrit au pharmacien ou à la pharmacienne
+cantonal-e, accompagnée des informations et documents suivants :
+a) dénomination de la pharmacie et, le cas échéant, extrait du registre du
+commerce ;
+b) nom des pharmaciens ou pharmaciennes responsables ;
+c) le cas échéant, extrait du contrat de bail et/ou d'un contrat de gérance
+garantissant aux pharmaciens et pharmaciennes responsables
+l'indépendance nécessaire à l'exercice de la profession ;
+d) plans de la pharmacie, accompagnés d'un descriptif des locaux ;
+e) descriptif des installations et des appareils ;
+f) descriptif du système d'assurance de qualité ;
+g) attestation d'assurance en responsabilité civile.
+2 En cas de transformation des locaux, la demande est uniquement
+accompagnée du plan indiquant les travaux envisagés.
+
 8
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
+
+Art. 23
 
 821.20.21
 
-professionnelle veille alors à ce qu’aucune localité dépourvue d’une
-pharmacie publique ne soit oubliée.
-3. Pharmacies des institutions
-Art. 19
-Autorisation d’exploiter
-Les institutions de santé qui détiennent un stock de médicaments destinés à
-leurs patients et patientes doivent être au bénéfice d’une autorisation
-d’exploiter une pharmacie d’institution, délivrée par la Direction.
-L’autorisation doit mentionner le nom du pharmacien ou de la
-pharmacienne responsable.
-Art. 20
-But
-Une pharmacie d’institution sert à l’approvisionnement en médicaments
-des patients et patientes de l’institution dans le cadre de leur hospitalisation
-ou de leur séjour. Elle achète, fabrique et stocke des médicaments et en
-contrôle la circulation au sein de l’institution. Elle n’est pas accessible au
-public.
-Art. 21
-Equipement et aménagement des pharmacies des hôpitaux
-1 Une pharmacie d’hôpital doit être aménagée et équipée afin de satisfaire
-aux besoins de l’hôpital, de garantir son indépendance, de répondre aux
-exigences de Swissmedic, aux normes reconnues établies par des
-organismes professionnels et, dans la mesure du possible, aux buts fixés
-dans le concept du service sanitaire coordonné (SSC). La Direction peut
-édicter des prescriptions spéciales en ce qui concerne cet équipement en
-fonction de l’évolution de la profession.
-2 Elle doit comprendre au minimum :
-a) un guichet ouvert au personnel de l’établissement ;
-b) un ou des locaux de stockage des spécialités pharmaceutiques, de
-dimensions suffisantes en fonction du volume d’achat et des réserves
-nécessaires telles qu’elles sont prévues dans le concept du SSC,
-garantissant une température maximale de 25°C ;
-c) des locaux ou une armoire antifeu agréés par l’Inspection cantonale du
-feu, appropriés pour le stockage de produits inflammables, la présence
-d’autres produits n’étant pas autorisée ;
-d) un local garantissant la confidentialité des informations reçues ;
+b) Personnel
+
+1
+
+Toute pharmacie publique est placée sous la responsabilité de
+pharmaciens ou pharmaciennes.
+2 L'effectif de base des pharmaciens ou pharmaciennes doit au minimum
+couvrir la totalité des heures d'ouverture de la pharmacie.
+3 Au surplus, la présence d'un second pharmacien ou d'une seconde
+pharmacienne est requise, si plus de six personnes diplômées travaillent
+simultanément dans la pharmacie.
+4 La présence des pharmaciens ou pharmaciennes dans la pharmacie doit
+être documentée.
+Art. 24
+
+c) Locaux et équipement
+
+1 L'ensemble des locaux de la pharmacie doit avoir une surface d'au moins
+
+150 m2. Les locaux doivent être conçus de manière à permettre une
+surveillance optimale des activités. Ils comprennent :
+a) l'officine, d'une surface minimale de 30 m2, destinée à l'accueil des
+patients et patientes et à la remise de produits thérapeutiques ;
+b) un endroit isolé spécifique attenant à l'officine permettant de dispenser
+des conseils aux patients et patientes dans le respect de leur intimité et
+de leur sphère privée ;
+c) un bureau pour le pharmacien ou la pharmacienne avec vue directe sur
+l'officine ;
+d) des places de travail d'une grandeur suffisante pour l'exécution des
+ordonnances médicales et des travaux administratifs d'une surface
+minimale de 30 m2 hors stock ;
+e) un laboratoire permettant de fabriquer et de conditionner des
+médicaments conformément aux règles des Bonnes Pratiques de
+Fabrication de médicaments en petites quantités de la Pharmacopée
+helvétique ;
+f) un ou plusieurs locaux d'entreposage pour les médicaments, substances
+destinées à la fabrication, matériel de conditionnement et autres
+produits. L'entreposage des produits chimiques doit tenir compte de leur
+dangerosité conformément aux exigences de la législation fédérale en
+matière de produits chimiques ;
+g) un local sécurisé ou une armoire sécurisée pour les substances
+inflammables, conformément à la législation sur la police du feu ;
+h) si la pause du personnel se fait dans la pharmacie, un endroit approprié
+à cet effet.
 
 9
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-e) un laboratoire d’analyses et de travaux de préparation nettement
-délimité du reste de la pharmacie, qui respecte les exigences en matière
-de bonnes pratiques de fabrication et de sécurité ;
-f) un local suffisant pour les produits devant être tenus au frais, selon les
-normes de la Pharmacopoea Helvetica ;
-g) un local réfrigéré ou des armoires frigorifiques ainsi qu’un
-congélateur ;
-h) une armoire-forte pour les stupéfiants ;
-i) une armoire pour les toxiques, conforme à la législation sur les
-toxiques ;
-j) une documentation suffisante pour répondre aux questions médicales et
-paramédicales ainsi que la législation relative à l’exercice de la
-profession.
-3 A l’intérieur de l’hôpital, les pharmacies des unités de soins doivent
-disposer d’un mobilier permettant un classement clair des médicaments. Le
-pharmacien ou la pharmacienne de l’hôpital en est le ou la responsable.
-Art. 22
-Equipement des autres pharmacies des institutions
-1 Une pharmacie d’institution de santé doit être aménagée et équipée de
-façon à satisfaire aux besoins de l’institution, à l’exception de la
-fabrication galénique. La Direction peut édicter des prescriptions spéciales
-en ce qui concerne cet équipement en fonction de l’évolution de la
-profession.
-2 Elle doit comprendre au minimum :
-a) un local de stockage d’une surface suffisante et frais, bien éclairé et
-muni d’un mobilier permettant un classement clair des médicaments ; il
-doit être tenu compte des réserves telles qu’elles sont prévues dans le
-concept du SSC ;
-b) une ou des armoires frigorifiques ;
-c) une armoire-forte pour les stupéfiants ;
-d) une armoire pour les toxiques, conforme à la législation sur les
-toxiques.
-3 A l’intérieur de l’institution, les pharmacies des unités de soins doivent
-disposer d’un mobilier permettant un classement clair des médicaments. Le
-pharmacien ou la pharmacienne de l’institution en est le ou la responsable.
+2 L'équipement de la pharmacie doit comprendre :
+
+a) une documentation actuelle suffisante pour répondre aux questions
+médicales et paramédicales ainsi que la législation relative à l'exercice
+de la profession. Des ouvrages de base, telle la Pharmacopée, doivent
+être facilement accessibles ;
+b) un appareil frigorifique spécifique pour le stockage des médicaments
+devant être conservés entre 2 et 8 degrés Celsius ;
+c) une armoire de sécurité non visible des patients et patientes, fermant à
+clef et offrant une bonne protection pour le stockage des stupéfiants ;
+d) le matériel de base et les appareils validés pour effectuer des
+préparations magistrales. Les appareils et autres moyens permettant de
+procéder à l'identification des matières premières peuvent être partagés
+entre plusieurs pharmacies, s'ils sont facilement accessibles ;
+e) si des préparations selon des formules officinales ou des spécialités de
+comptoir sont fabriquées dans la pharmacie, le matériel supplémentaire
+pour effectuer ces activités.
+3 La pharmacie publique doit avoir un accès direct sur la voie publique.
+Tous les locaux doivent être propres, frais et bien aérés et l'équipement,
+dans un bon état d'entretien.
+4 Le matériel de correspondance et les emballages doivent permettre
+d'identifier clairement la pharmacie et les pharmaciens et pharmaciennes
+responsables.
+3. Pharmacies des hôpitaux et d'autres institutions
+Art. 25
+
+Champ d'activité
+
+1 La pharmacie d'institution sert à l'approvisionnement en médicaments en
+
+vue de leur administration aux patients et patientes de l'institution. Elle n'a
+pas le droit de remettre des médicaments et n'est pas accessible au public.
+2 Les pharmacies d'hôpitaux, ainsi que les pharmacies d'institution au
+bénéfice d'une autorisation spécifique de la Direction, peuvent
+exceptionnellement remettre des médicaments :
+a) aux patients et patientes ambulatoires pour lesquels la distribution, sous
+contrôle médical renforcé, est indispensable ;
+b) en petite quantité, afin de permettre aux patients et patientes quittant
+l'hôpital d'attendre jusqu'à l'ouverture normale des pharmacies
+publiques ;
 
 10
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-Art. 23
-Responsabilité du/de la pharmacien-ne
-1 Toute pharmacie d’institution doit être placée sous la responsabilité d’un
-pharmacien ou d’une pharmacienne qui assure une assistance
-pharmaceutique. Le taux d’occupation dépend du nombre de lits et des
-activités déployées dans les différents services de l’institution.
-2 Lorsque la pharmacie d’institution ne fait que gérer un stock restreint de
-médicaments et desservir l’institution, le travail peut être effectué par un
-ou une professionnel-le de la santé au bénéfice d’une formation en
-pharmacothérapie, sous le contrôle et la responsabilité du pharmacien ou
-de la pharmacienne responsable. La Direction donne son aval pour ce type
-d’activité.
-Art. 24
-Exploitation
-Les dispositions régissant l’exploitation des pharmacies publiques
-s’appliquent aux pharmacies des institutions.
-4. Pharmacie privée du ou de la médecin
-Art. 25
-Autorisation
-1 La Direction ne délivre à un ou une médecin l’autorisation d’exploiter
-une pharmacie privée que si les conditions suivantes sont remplies :
-a) il n’existe pas de pharmacie publique dans la commune où se trouve le
-cabinet du ou de la médecin concerné-e ; et
-b) il n’existe pas de pharmacie publique accessible de manière directe et
-régulière par un moyen de transport en commun dans une commune
-voisine.
-2 L’autorisation est établie au nom du ou de la médecin qui en fait la
-demande.
-3 L’autorisation doit être renouvelée tous les cinq ans. Elle tombe de plein
-droit lorsque l’exigence de l’alinéa 1 let. a n’est plus remplie. La Direction
-peut, en principe, la retirer lorsqu’une pharmacie publique est accessible à
-une distance de moins de 5 kilomètres.
-4 La pharmacie concernée doit acheter au ou à la médecin ses médicaments
-non altérés à un prix fixé par les experts ou expertes.
+c) lorsque le plus petit emballage d'un médicament onéreux mis sur le
+marché est trop grand pour le traitement envisagé d'un patient ou d'une
+patiente ambulatoire.
 Art. 26
-Exigences
-La pharmacie privée du ou de la médecin doit comprendre au minimum :
 
+Autorisation d'exploiter
+a) Demande
+1 La demande d'autorisation d'exploiter ou de transformer une pharmacie
+d'institution est adressée par écrit au pharmacien ou à la pharmacienne
+cantonal-e, accompagnée des informations et documents suivants :
+a) dénomination de l'institution et, le cas échéant, extrait du registre du
+commerce ;
+b) nom des pharmaciens ou pharmaciennes responsables ;
+c) le cas échéant, une copie du contrat d'assistance pharmaceutique des
+pharmaciens ou pharmaciennes responsables, comprenant leur cahier
+des charges ;
+d) plans de la pharmacie, accompagnés d'un descriptif des locaux ;
+e) descriptif des installations et des appareils ;
+f) descriptif du dispositif de sécurité ;
+g) descriptif du système d'assurance de qualité ;
+h) attestation d'assurance en responsabilité civile.
+2 En cas de transformation des locaux, la demande est accompagnée
+uniquement du plan indiquant les travaux envisagés.
+Art. 27
+
+b) Personnel
+
+1 Toute pharmacie d'institution doit être placée sous la responsabilité de
+
+pharmaciens ou pharmaciennes qui assument l'assistance pharmaceutique.
+2 L'assistance pharmaceutique a notamment pour but de veiller à l'usage
+
+rationnel des médicaments, à la sécurité de toutes les activités touchant aux
+médicaments ainsi qu'à leur approvisionnement économique auprès de
+sources sûres. Les devoirs, compétences et responsabilités du pharmacien
+ou de la pharmacienne, de même que sa collaboration avec les médecins et
+le personnel soignant doivent être fixés dans le cahier des charges ou le
+contrat d'assistance pharmaceutique.
+3 Les hôpitaux de soins somatiques de plus de 100 lits doivent engager des
+pharmaciens ou pharmaciennes selon la règle de proportionnalité d'au
+moins un équivalent plein-temps pour 100 lits. Les hôpitaux de soins
+psychiatriques de plus de 100 lits doivent engager des pharmaciens ou
+pharmaciennes selon la règle de proportionnalité d'au moins 0,25
+équivalent plein-temps pour 100 lits. Pour les hôpitaux de moins de 100 lits
 11
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-a) un local de stockage d’une surface suffisante et frais, bien éclairé et
-muni d’un mobilier permettant un classement clair des médicaments ;
-b) un appareil frigorifique ;
-c) une armoire-forte pour les stupéfiants.
-Art. 27
-Stock de médicaments
-Sur le préavis du pharmacien ou de la pharmacienne cantonal-e et du
-Service du médecin cantonal, la Direction peut demander que certains
-médicaments soient présents en permanence dans la pharmacie privée des
-médecins.
+et les autres institutions, le taux d'occupation du pharmacien répondant ou
+de la pharmacienne répondante est de deux heures au moins par semaine
+par tranche de 50 lits.
+4 Lorsqu'une pharmacie d'institution ne fait que gérer un stock restreint de
+médicaments, la Direction peut dispenser l'institution de l'assistance
+pharmaceutique à la condition que l'utilisation sûre des produits
+thérapeutiques soit assurée par un ou une professionnel-le de la santé au
+bénéfice d'une formation adéquate en pharmacothérapie.
 Art. 28
-Réserves selon le concept du SSC
-Les pharmacies privées des médecins doivent tenir compte, au même titre
-que les autres partenaires du canton, des réserves telles qu’elles sont
-prévues dans le concept du SSC.
-Art. 29
-Remise
-1 Seuls les médecins sont autorisés à remettre aux patients et patientes les
-médicaments contenus dans la pharmacie privée.
-2 La prescription et la remise de produits thérapeutiques sont soumises aux
-mêmes règles générales que celles qui sont appliquées aux pharmacies
-publiques.
-Art. 30
-Gestion du stock
-1 La gestion du stock doit être organisée pour éviter toute erreur de remise.
-2 Les factures détaillées d’achat de médicaments doivent être conservées au
-moins cinq ans et leur relevé au moins dix ans. Elles doivent être
-présentées, sur demande, au contrôleur ou à la contrôleuse mandaté-e par
-la Direction.
-3 Les médicaments à disposition dans une pharmacie privée sont destinés
-uniquement aux patients et patientes qui sont en traitement chez le ou la
-médecin.
-Art. 31
-Stupéfiants
-La gestion des stupéfiants se fait conformément à la législation spécifique
-en la matière. Les pharmacies privées des médecins sont soumises aux
-mêmes exigences que les pharmacies publiques.
+c) Locaux et équipement
+Chaque pharmacie d'hôpital ou d'autres institutions est aménagée et
+équipée de façon appropriée en fonction des activités effectuées.
+2 Elle doit comprendre au minimum :
+a) un local de stockage d'une surface suffisante, bien éclairé et muni d'un
+mobilier permettant un rangement sûr des médicaments ; la température
+du local de stockage ne doit pas excéder 25 degrés Celsius ;
+b) une armoire frigorifique permettant d'entreposer des médicaments entre
+2 et 8 degrés Celsius ;
+c) un mobilier adéquat pour la manipulation des médicaments.
+3 Le cas échéant, elle doit en outre comprendre :
+a) une armoire de sécurité pour les stupéfiants ;
+b) un ou plusieurs locaux d'entreposage pour les médicaments, substances
+destinées à la fabrication, matériel de conditionnement et autres
+produits. L'entreposage des produits chimiques doit tenir compte de leur
+dangerosité conformément aux exigences de la législation fédérale en
+matière de produits chimiques ;
+c) un local sécurisé ou une armoire sécurisée pour les substances
+inflammables, conformément à la législation sur la police du feu ;
+d) un local permettant de fabriquer et de conditionner des médicaments
+conformément aux règles des Bonnes Pratiques de Fabrication de
+médicaments en petites quantités de la Pharmacopée helvétique.
+4 A l'intérieur de l'institution, les pharmacies d'unités disposent d'un
+mobilier, y compris d'un réfrigérateur, permettant un rangement sûr des
+médicaments, du matériel adéquat pour la répartition des doses unitaires
+aux patients et patientes ou aux résidants et résidantes et d'une place de
+travail bien éclairée.
+5 Les locaux doivent être propres et ordonnés et l'équipement, dans un bon
+état d'entretien.
+1
 
 12
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
+4. Pharmacie privée du ou de la médecin
+Art. 29
+Champ d'activité
+La pharmacie privée du ou de la médecin sert à l'approvisionnement en
+médicaments des seuls patients et patientes du ou de la médecin. Elle n'est
+pas accessible au public.
+Art. 30
+
+Autorisation d'exploiter
+a) Demande
+La demande d'autorisation d'exploiter une pharmacie privée est adressée par
+écrit au pharmacien ou à la pharmacienne cantonal-e, accompagnée des
+informations et documents suivants :
+a) bref descriptif de la disposition des locaux et des installations ;
+b) descriptif du fonctionnement et des aspects de sécurité de stockage ;
+c) descriptif du système d'assurance de qualité.
+Art. 31
+
+b) Conditions particulières
+
+1 La Direction ne délivre à un ou une médecin l'autorisation d'exploiter une
+
+pharmacie privée que si les conditions suivantes sont remplies :
+a) il n'existe pas de pharmacie publique dans la commune où se trouve le
+cabinet du ou de la médecin concerné-e, et
+b) il n'existe pas de pharmacie publique accessible de manière directe et
+régulière par un moyen de transports en commun dans une commune
+voisine.
+2 L'autorisation tombe de plein droit lorsque l'exigence de l'alinéa 1 let. a
+n'est plus remplie. La Direction peut, en principe, la retirer lorsqu'une
+pharmacie publique est accessible à une distance de moins de 5 kilomètres.
+3 La pharmacie concernée doit acheter au ou à la médecin ses médicaments
+non altérés à un prix fixé par des experts ou expertes.
 Art. 32
-Exploitation
-Les dispositions régissant l’exploitation des pharmacies publiques
-s’appliquent aux pharmacies privées des médecins.
-5. Drogueries
+
+c) Personnel
+
+La pharmacie privée est placée sous la responsabilité du ou de la médecin,
+qui remet personnellement aux patients et patientes les médicaments.
 Art. 33
 
-Autorisation
-a) Principe
-b) Conditions personnelles
-1 Toute création, reprise, transformation ou tout transfert d’une droguerie
-exige, du ou de la droguiste responsable, le dépôt d’une requête adressée à
-la Direction. L’article 11 al. 1 à 3 ainsi que les articles 12 à 15 sont
-applicables par analogie.
-2 La Direction délivre l’autorisation d’exploiter une droguerie lorsque les
-conditions suivantes sont remplies :
-a) le requérant ou la requérante possède une autorisation de pratique en
-tant que droguiste ;
-b) le requérant ou la requérante qui n’est pas propriétaire de la droguerie
-dispose d’un contrat de bail et/ou d’un contrat de gérance lui
-garantissant l’indépendance nécessaire à l’exercice de sa profession ;
-c) le requérant ou la requérante n’est pas déjà responsable d’une autre
-droguerie.
-3 Lorsque plusieurs personnes sont responsables d’une même droguerie,
-chacune d’elles doit satisfaire aux conditions personnelles liées à
-l’autorisation d’exploitation.
-Art. 34
-c) Conditions matérielles
-1 Toute droguerie doit comprendre au moins les locaux suivants :
-a) un local de vente ;
-b) des locaux ou une armoire antifeu agréés par l’Inspection cantonale du
-feu, appropriés pour le stockage de produits inflammables, la présence
-d’autres produits n’étant pas autorisée ;
-c) une cave sèche et fraîche ou un local frais ;
-d) une garde-robe et des toilettes pour le personnel ;
-e) l’équipement permettant l’exercice de la profession ; la Direction de la
-santé et des affaires sociales peut édicter d’autres prescriptions
-particulières en ce qui concerne l’équipement ;
+d) Locaux et équipements
+
+1 La pharmacie privée du ou de la médecin doit comprendre au minimum :
+
+a) une surface de stockage d'une grandeur suffisante et équipée d'un
+mobilier permettant un classement ordonné des médicaments ; la
+température ne doit pas excéder 25 degrés Celsius ;
 13
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-f) un appareil frigorifique ;
-g) une armoire pour les toxiques, conforme à la législation sur les
-toxiques ;
-h) une place de travail équipée pour la fabrication de préparations
-médicamenteuses, technicochimiques et cosmétiques.
-2 Ces locaux doivent être séparés des autres secteurs d’activités,
-convenablement dimensionnés, éclairés, aérés, propres et secs.
+b) un appareil frigorifique ;
+c) une armoire de sécurité non visible des patients et patientes, fermant à
+clef et offrant une bonne protection pour le stockage des stupéfiants.
+2 Les locaux doivent être propres et ordonnés et l'équipement, dans un bon
+état d'entretien.
+5. Pharmacie vétérinaire privée
+Art. 34
+Champ d'activité
+La pharmacie privée du ou de la médecin vétérinaire sert à
+l'approvisionnement en médicaments dans le cadre de la prise en charge des
+animaux des seuls clients ou clientes du ou de la médecin vétérinaire.
 Art. 35
-Spécialités de comptoir
-Les spécialités de comptoir ne doivent correspondre qu’à des spécialités
-avec des principes actifs de liste D ou E de Swissmedic.
+
+Autorisation d'exploiter
+a) Demande
+La demande d'autorisation d'exploiter une pharmacie privée est adressée par
+écrit au service désigné par la Direction, accompagnée des informations et
+documents suivants :
+a) bref descriptif de la disposition des locaux et des installations ;
+b) descriptif du fonctionnement et des aspects de sécurité de stockage ;
+c) descriptif du système d'assurance de qualité.
 Art. 36
-Etiquettes
-Les étiquettes apposées par le ou la droguiste sur des produits
-thérapeutiques doivent mentionner le nom de la droguerie, la description
-du produit thérapeutique et la date du remplissage. Une date de péremption
-doit être indiquée lorsqu’elle est connue. L’étiquetage doit être conforme
-aux législations cantonale, fédérale ou internationale en la matière.
+
+b) Personnel
+
+1 La pharmacie privée est placée sous la responsabilité du ou de la médecin
+
+vétérinaire, qui remet personnellement aux détenteurs ou détentrices des
+animaux les médicaments ou, en cas d'absence pour des raisons
+professionnelles, en assure la surveillance.
+2 Dans les cabinets de groupe de deux médecins vétérinaires ou plus, dans
+les cliniques pour animaux ou autres établissements analogues,
+l'autorisation désigne un ou une médecin vétérinaire responsable de la
+pharmacie privée en tant que personne de référence pour les autorités de
+surveillance et les fournisseurs de produits thérapeutiques. Cette personne
+veille à l'application par les autres médecins vétérinaires qui y travaillent
+des dispositions légales concernant les produits thérapeutiques.
 Art. 37
-Travaux
-1 Les drogueries peuvent exercer le commerce de détail des drogues,
-substances médicamenteuses et homéopathiques, ou des spécialités
-pharmaceutiques des listes D et E de Swissmedic, des produits chimiques
-et substances toxiques pour l’agriculture, l’industrie, les laboratoires
-scientifiques et les ménages.
-2 Il est interdit aux droguistes :
-a) d’exécuter des ordonnances de médecins, de dentistes ou de
-vétérinaires, et cela quel que soit le produit thérapeutique prescrit ;
-b) de préparer, de détenir et de vendre tous les produits dont la
-préparation, la détention et la vente sont réservées aux pharmaciens et
-pharmaciennes ;
-c) d’employer, dans leur enseigne, leur en-tête de lettres, leurs factures et
-réclames, des désignations propres à induire en erreur.
+
+c) Locaux et équipement
+
+1 La pharmacie privée du ou de la médecin vétérinaire doit comprendre au
+
+minimum :
 
 14
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-6. Prescription et remise
+a) une surface de stockage d'une grandeur suffisante et équipée d'un
+mobilier permettant un classement ordonné des médicaments ; la
+température ne doit pas excéder 25 degrés Celsius ;
+b) un appareil frigorifique ; si des médicaments sont transportés
+régulièrement dans le véhicule professionnel, leur qualité doit être
+préservée durant le transport ;
+c) une armoire de sécurité non visible des clients et clientes, fermant à clef
+et offrant une bonne protection pour le stockage des stupéfiants.
+2 Les locaux doivent être propres et ordonnés et l'équipement, dans un bon
+état d'entretien.
+6. Drogueries
 Art. 38
-
-Prescription
-a) Principe
-b) Sage-femme
-1 Seuls sont autorisés à prescrire des produits thérapeutiques les
-chiropraticiens et chiropraticiennes, les médecins, les médecins dentistes et
-les vétérinaires, chacun ou chacune dans les limites de ses compétences.
-2 L’ordonnance doit être rédigée sur une formule à en-tête du/de la
-chiropraticien-ne ou du/de la médecin prescripteur/trice. Lorsque ce
-dernier ou cette dernière se fait temporairement remplacer, son remplaçant
-ou sa remplaçante peut utiliser la même formule et doit, en plus de sa
-signature, apposer son nom lisiblement.
-3 Le ou la médecin qui rédige une ordonnance sur une formule à en-tête
-d’un hôpital ou d’un service particulier doit, en plus de sa signature,
-apposer un sceau personnel l’identifiant.
-4 La Direction établit la liste des médicaments que les sages-femmes
-peuvent appliquer et prescrire dans le cadre de leur pratique.
+Champ d'activité
+Les drogueries exercent le commerce de détail des substances
+médicamenteuses, phytothérapeutiques et homéopathiques, ou des
+spécialités pharmaceutiques des listes D de Swissmedic, des produits
+chimiques et précurseurs au sens de la législation fédérale sur les
+stupéfiants et de celle sur les substances toxiques.
 Art. 39
-Présentation de l’ordonnance
-L’ordonnance doit être écrite lisiblement et signée par son auteur-e. Elle
-doit mentionner :
-a) le nom du patient ou de la patiente et, pour un enfant, son année de
-naissance ;
-b) dans une ordonnance vétérinaire, le nom du ou de la propriétaire de
-l’animal ainsi que le nom de ce dernier ;
-c) le médicament, qualitativement et quantitativement, ainsi que la
-posologie ;
-d) la date de la prescription ;
-e) la signature du ou de la médecin, conformément aux prescriptions de
-l’article 38 ; le timbre du ou de la médecin ne saurait remplacer sa
-signature.
-Art. 40
-Exécution des ordonnances
-1 Les pharmaciens et pharmaciennes sont seuls autorisés à exécuter les
-ordonnances médicales. Ils doivent en toute circonstance se conformer aux
-dispositions magistrales ou pharmaceutiques.
+
+Autorisation d'exploiter
+a) Demande
+1 La demande d'autorisation d'exploiter ou de transformer une droguerie est
+adressée par écrit au pharmacien ou à la pharmacienne cantonal-e,
+accompagnée des informations et documents suivants :
+a) dénomination de la droguerie et, le cas échéant, extrait du registre du
+commerce ;
+b) nom des droguistes responsables ;
+c) le cas échéant, extrait du contrat de bail et/ou d'un contrat de gérance
+garantissant aux droguistes responsables l'indépendance nécessaire à
+l'exercice de la profession ;
+d) plans de la droguerie, accompagnés d'un descriptif des locaux ;
+e) descriptif des installations et des appareils ;
+f) descriptif du système d'assurance de qualité ;
+g) attestation d'assurance en responsabilité civile.
+2 En cas de transformation des locaux, la demande est accompagnée
+uniquement du plan indiquant les travaux envisagés.
 
 15
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
+
+Art. 40
 
 821.20.21
 
+b) Personnel
+
+1 Les drogueries sont placées sous la responsabilité de droguistes diplômés.
 2
 
-Ils doivent s’assurer que l’ordonnance émane d’un membre des
-professions médicales habilité à la formuler, en vérifier l’authenticité et en
-valider le contenu.
-3 Ils doivent en outre contrôler si la personne qui présente l’ordonnance a
-le droit de recevoir les médicaments prescrits.
+L'effectif de base des droguistes diplômés doit en principe couvrir la
+totalité des heures d'ouverture de la droguerie. Pendant des absences de
+courte durée, la responsabilité de l'exploitation peut exceptionnellement
+être assurée par des droguistes expérimentés titulaires du certificat fédéral
+de capacité, conformément aux directives du pharmacien ou de la
+pharmacienne cantonal-e.
 Art. 41
-Validation des ordonnances
-1 En cas de dépassement de la dose usuelle sans remarque expresse du ou
-de la médecin (point d’exclamation) ou de suspicion d’erreur, le
-pharmacien ou la pharmacienne s’en tient aux prescriptions de la
-Pharmacopoea Helvetica ou de la littérature ad hoc en ne délivrant que la
-plus petite quantité du médicament. Il ou elle doit prendre immédiatement
-contact avec l’auteur-e de l’ordonnance.
-2 Lorsque le pharmacien ou la pharmacienne relève une incompatibilité ou
-une interaction médicamenteuse notoire ou importante, voire une contreindication, il ou elle en informe l’auteur-e de l’ordonnance. Il en est de
-même lorsque l’ordonnance n’est pas clairement rédigée ou contient une
-anomalie.
-3 Les ordonnances soupçonnées d’être des faux ne doivent pas être
-exécutées. L’auteur-e présumé-e de l’ordonnance doit être immédiatement
-contacté-e. Les ordonnances litigieuses doivent être conservées et
-adressées au pharmacien ou à la pharmacienne cantonal-e.
-Art. 42
-Renouvellement
-1 Si le ou la médecin ne veut pas qu’une ordonnance soit renouvelée sans
-nouvelle prescription, il ou elle doit le mentionner par l’inscription « ne
-repetatur » ou « NR ».
-2 Sauf si le ou la médecin le spécifie clairement, les ordonnances ont une
-validité de trois mois.
-3 Le renouvellement d’un médicament dont la dose prescrite par le ou la
-médecin dépasse la dose usuelle ne peut se faire que s’il ou si elle
-l’autorise en le mentionnant sur l’ordonnance. Le ou la médecin doit
-pratiquer d’une manière identique pour le renouvellement d’une spécialité
-pharmaceutique de la liste A.
-4 Les ordonnances de stupéfiants ne peuvent être renouvelées sans une
-nouvelle ordonnance.
-5 Le pharmacien ou la pharmacienne doit être en mesure de retrouver le
-nom des médicaments délivrés sur ordonnance médicale et facturés au
-patient ou à la patiente ou à sa caisse-maladie durant les cinq années
-précédentes.
+
+c) Locaux et équipement
+
+1 Les locaux de la droguerie comprennent :
+
+a) un local de vente ;
+b) un ou plusieurs locaux d'entreposage pour les médicaments, substances
+destinées à la fabrication, matériel de conditionnement et autres
+produits. L'entreposage des produits chimiques doit tenir compte de leur
+dangerosité conformément aux exigences de la législation fédérale en
+matière de produits chimiques ;
+
 16
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-Art. 43
-Remplacement d’un médicament
-1 Dans le cas où le pharmacien ou la pharmacienne n’aurait pas à
-disposition un médicament prescrit, il ou elle ne peut, sauf s’il est
-impossible d’atteindre l’auteur-e de la prescription, lui en substituer un
-autre sans le consentement du ou de la médecin. Il ou elle en avertira ce
-dernier ou cette dernière dès que possible.
-2 Est réservé le droit de substitution d’un médicament par un générique.
-Art. 44
-Prescription de stupéfiants
-Les stupéfiants utilisés en médecine humaine sont prescrits par le ou la
-médecin sur des formules spéciales réservées uniquement à cet usage. Ces
-formules sont fournies aux médecins par le Service de la santé publique.
-Les ordonnances sont traitées conformément aux dispositions de la
-législation fédérale. La délivrance de stupéfiants est régie par la législation
-spéciale.
-Art. 45
-Registre des ordonnances
-1 Le pharmacien ou la pharmacienne tient un registre des ordonnances ou
-un autre moyen permettant de les enregistrer, où il ou elle inscrit sous un
-numéro d’ordre toutes les ordonnances de préparations magistrales, de
-médicaments non enregistrés, de stupéfiants ainsi que celles qui
-prescrivent des spécialités « sine confectione ». Les informations suivantes
-doivent y figurer :
-a) le numéro d’identification ;
-b) la date de la remise ;
-c) l’auteur-e de la prescription ;
-d) la composition ;
-e) le mode d’emploi ;
-f) l’identification du patient ou de la patiente.
-2 Ces données doivent être conservées pendant dix ans, même par un
-pharmacien ou une pharmacienne successeur-e.
-3 Le pharmacien ou la pharmacienne cantonal-e peut exiger que certaines
-spécialités, en raison du risque d’abus qu’elles peuvent engendrer, soient
-inscrites sur le registre des ordonnances.
-Art. 46
-Identification des médicaments
-1 Les préparations magistrales et les spécialités pharmaceutiques prescrites
-« sine confectione » doivent être munies d’une étiquette mentionnant le
+c) le cas échéant, un laboratoire équipé permettant de fabriquer et de
+conditionner des médicaments conformément aux règles des Bonnes
+Pratiques de Fabrication de médicaments en petites quantités de la
+Pharmacopée helvétique ;
+d) un local sécurisé ou une armoire sécurisée pour les substances
+inflammables, conformément à la législation sur la police du feu ;
+e) un local sec et frais ;
+f) si la pause du personnel se fait dans la droguerie, un endroit approprié à
+cet effet.
+2 L'équipement de la droguerie doit comprendre :
+a) une documentation actuelle suffisante pour répondre aux questions
+médicales et paramédicales ainsi que la législation relative à l'exercice
+de la profession. Des ouvrages de base, telle la Pharmacopée, doivent
+être facilement accessibles ;
+b) un appareil frigorifique spécifique pour le stockage des médicaments
+devant être conservés entre 2 et 8 degrés Celsius ;
+c) le matériel de base et des appareils validés pour effectuer des
+préparations personnalisées. Les appareils et autres moyens permettant
+de procéder à l'identification des matières premières peuvent être
+partagés entre plusieurs drogueries, s'ils sont facilement accessibles ;
+d) le cas échéant, le matériel de base et des appareils validés pour la
+fabrication des spécialités de comptoir. Les appareils et autres moyens
+permettant de procéder à l'identification des matières premières peuvent
+être partagés entre plusieurs drogueries, s'ils sont facilement
+accessibles.
+3 Le matériel de correspondance et les emballages doivent permettre
+d'identifier clairement la droguerie et les droguistes responsables.
+4 Les locaux doivent être propres et ordonnés et l'équipement, dans un bon
+état d'entretien.
+CHAPITRE 5
+Dispositions particulières
+Art. 42
+Importation de médicaments prêts à l'emploi non autorisés
+Le registre ad hoc destiné à consigner les importations de médicaments
+prêts à l'emploi non autorisés doit contenir les informations suivantes :
+a) le nom de l'auteur-e de la prescription, s'il y a lieu ;
+b) la date de la prescription, s'il y a lieu ;
 17
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
+
+c)
+d)
+e)
+f)
+g)
 
 821.20.21
 
-nom de la pharmacie et du patient ou de la patiente, la posologie, la date de
-délivrance, le numéro d’identification du registre des ordonnances ainsi
-que la date de péremption s’il en existe une. Ces prescriptions sont
-applicables aux médecins qui dispensent des médicaments à leurs patients
-ou patientes.
-2 Toute substance médicamenteuse délivrée en vrac doit être munie d’une
-étiquette mentionnant le contenu et la date du remplissage. La délivrance
-des toxiques est régie par la législation spéciale en la matière.
-Art. 47
-Restitution des ordonnances
-Tout patient ou toute patiente est en droit de demander la restitution de son
-ordonnance ou copie de celle-ci lorsque le pharmacien ou la pharmacienne
-est tenu-e de conserver l’ordonnance originale. Le timbre de la pharmacie
-doit être apposé sur l’ordonnance ou sa copie, avec la date de l’exécution
-et la preuve de la remise.
-Art. 48
-Abus et dépendance
-1 Le pharmacien ou la pharmacienne doit s’efforcer de lutter contre l’abus
-de médicaments, particulièrement de ceux qui peuvent engendrer une
-dépendance. En cas d’abus manifeste, il est de son devoir d’informer
-l’auteur-e de l’ordonnance, le ou la médecin traitant-e et, le cas échéant, le
-pharmacien ou la pharmacienne cantonal-e ou le Service du médecin
-cantonal.
-2 La publicité et la promotion de médicaments susceptibles d’abus et de
-dépendance sont interdites, conformément aux dispositions fixées par
-Swissmedic.
-3 La remise de médicaments susceptibles d’abus et de dépendance peut être
-refusée si l’on soupçonne une utilisation abusive de ces derniers.
-4 Avec le consentement du patient ou de la patiente, le ou la médecin peut
-requérir l’aide nécessaire pour limiter, en cas d’abus manifeste, l’accès de
-la personne concernée aux médicaments en cause, notamment les
-psychotropes.
-Art. 49
-Laboratoire homéopathique
-1 L’appellation « laboratoire homéopathique » ou une appellation analogue
-ne peut être utilisée que par une pharmacie ou une droguerie qui dispose à
-cet effet :
-a) d’un local séparé de tout autre secteur d’activité ;
+l'identité du patient ou de la patiente ;
+la date de remise ;
+le nom du médicament importé avec mention du nom du principe actif ;
+la quantité importée ;
+le nom du fournisseur.
+
+Art. 43
+Stockage du sang
+1 L'autorisation de stocker du sang et des produits sanguins est délivrée par
+la Direction si la personne qui en fait la demande :
+a) dispose du personnel compétent, des locaux nécessaires ainsi que de
+l'équipement adéquat ;
+b) a mis en place un système d'assurance de qualité.
+2 La demande d'autorisation est adressée par écrit au pharmacien ou à la
+pharmacienne cantonal-e, accompagnée des informations et documents
+suivants :
+a) nom de la ou des personnes responsables ;
+b) descriptif des locaux et de l'équipement ;
+c) descriptif du système d'assurance de qualité.
+Art. 44
+
+Remise de moyens et appareils
+
+1 L'autorisation d'exploiter une institution de santé, une pharmacie ou une
+
+droguerie, ou l'autorisation de pratiquer une profession de la santé, a valeur
+d'admission cantonale en tant que centre de remise de moyens et appareils
+au sens de l'article 55 de l'ordonnance fédérale du 27 juin 1995 sur
+l'assurance-maladie.
+2 Sont également admis comme centres de remise de moyens et appareils
+les orthopédistes titulaires du certificat fédéral de capacité ou d'un titre de
+formation jugé équivalent ainsi que d'autres professionnel-le-s ou
+établissements désignés par la Direction.
+CHAPITRE 6
+Surveillance du marché et inspections
+Art. 45
+
+Durée des autorisations
+
+1 Les autorisations prévues par la présente ordonnance sont en principe
+
+octroyées pour cinq ans. L'autorité compétente peut toutefois fixer d'autres
+durées, si la situation le justifie sous l'angle de la surveillance.
 
 18
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-b) d’un appareillage adéquat et de récipients neufs réservés uniquement
-aux préparations homéopathiques.
-2 Si le laboratoire homéopathique fabrique des préparations qui ne sont pas
-assimilables aux spécialités de comptoir de la catégorie Ia selon la
-définition de Swissmedic, l’exploitation doit être soumise à une
-autorisation cantonale de fabriquer des produits thérapeutiques.
-Art. 50
-Classement
-1 Les médicaments et produits chimiques doivent être classés et conservés
-selon les normes de la Pharmacopoea Helvetica et de la législation fédérale
-sur les toxiques.
-2 Les substances médicamenteuses, drogues et produits chimiques doivent
-être conservés dans des locaux qui répondent à leurs propriétés, en évitant
-toute altération des produits stockés à proximité.
-3 L’étiquette figurant sur le récipient doit permettre d’exclure le doute.
-L’étiquetage et la classification doivent être conformes aux législations
-cantonale, fédérale ou internationale en la matière.
-4 Les médicaments et autres produits chimiques périmés ou altérés doivent
-être éliminés conformément aux dispositions légales.
-Art. 51
-Libre service
-1 Les médicaments des listes A à C ne doivent pas être mis en libre service.
-Il en est de même, en principe, pour les médicaments de liste D.
-2 Les médicaments de liste D ne peuvent être présentés en libre service que
-si le conseil par une personne compétente est possible et s’ils ne font pas
-l’objet de restriction de publicité par Swissmedic en raison d’un risque
-d’accoutumance, de dépendance ou d’usage abusif.
-CHAPITRE 4
-Inspections et contrôles
-Art. 52
-Inspections périodiques
-1 Les inspections et les contrôles sont du ressort du Service de la santé
-publique. Celui-ci délègue ses pouvoirs au pharmacien ou à la
-pharmacienne cantonal-e ou, dans des situations particulières, à un
-inspecteur ou une inspectrice désigné-e par lui, les compétences du Service
-vétérinaire en matière de contrôle des aliments médicamenteux étant
-réservées.
+2 Le renouvellement des autorisations doit faire l'objet d'une demande écrite
+
+préalable auprès de l'autorité compétente au moins deux mois à l'avance.
+Art. 46
+
+Inspections
+a) En général
+1 Les inspections ordinaires ou ciblées sont faites dans le but de s'assurer du
+respect des législations fédérale et cantonale en matière de produits
+thérapeutiques.
+2 La fréquence des inspections ordinaires est fixée par le pharmacien ou la
+pharmacienne cantonal-e, compte tenu notamment de la durée de validité
+des autorisations.
+3 Des inspections complémentaires sont faites si des écarts ont été constatés
+lors d'inspections ordinaires.
+4 Le pharmacien ou la pharmacienne cantonal-e peut, en tout temps,
+procéder à une inspection ciblée chez quiconque est soupçonné d'enfreindre
+les dispositions fédérales et cantonales en matière de produits
+thérapeutiques.
+Art. 47
+b) Rapport d'inspection
+Chaque inspection fait l'objet d'un rapport écrit qui contient notamment les
+observations faites durant la visite, une liste des écarts constatés ainsi que
+des délais pour y remédier.
+Art. 48
+
+Compétences du pharmacien ou de la pharmacienne cantonal-e
+a) En général
+Dans le cadre de ses activités de surveillance, le pharmacien ou la
+pharmacienne cantonal-e peut :
+a) pénétrer, avec ou sans préavis, dans les locaux commerciaux ou chez
+quiconque est soupçonné d'enfreindre les dispositions fédérales et
+cantonales en matière de produits thérapeutiques et visiter les lieux ;
+b) exiger les preuves et les informations nécessaires ; il ou elle peut
+notamment consulter tous les documents concernant la fabrication,
+l'acquisition, la prescription, la remise et l'utilisation des produits
+thérapeutiques, ainsi que les comptabilités, et mettre en sûreté les
+pièces justificatives ;
+c) prélever des échantillons de marchandise à titre gratuit ;
+d) faire procéder à des examens spécifiques ;
+e) demander le nombre d'unités de chaque spécialité de comptoir produite
+durant une période déterminée ;
 
 19
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-2 Les inspections et contrôles sont effectués périodiquement, tous les cinq
+f) prendre, au besoin, les mesures immédiates qui s'imposent.
+Art. 49
+b) Prélèvements d'échantillons
+1 Lorsque des prélèvements d'échantillons de marchandise sont effectués,
+une quittance est délivrée à son ou sa propriétaire. Le prélèvement
+comprend deux exemplaires identiques, dont l'un est conservé en vue d'une
+contre-expertise.
+2 L'analyse des prélèvements est confiée à un institut spécialisé reconnu.
+3 En cas de contestation des résultats de l'analyse, l'intéressé-e peut
+demander une contre-expertise à un institut reconnu de son choix. Si la
+contre-expertise confirme les conclusions de la première analyse, les deux
+analyses sont à la charge de l'intéressé-e. Dans le cas contraire, elles
+incombent à l'Etat.
+Art. 50
 
-ans au plus, dans le but de s’assurer de la bonne tenue des entreprises et du
-respect des législations fédérale et cantonale en vigueur.
-3 Une inspection complémentaire doit être effectuée si des insuffisances et
-des contestations émanent d’une inspection périodique. Les frais inhérents
-à ce nouveau contrôle sont à la charge de la personne inspectée.
-Art. 53
+c) Mesures administratives immédiates
+
+1 Le pharmacien ou la pharmacienne cantonal-e peut notamment :
+
+a) ordonner l'élimination immédiate des produits thérapeutiques périmés,
+altérés, non autorisés ou non conformes ;
+b) confisquer des substances et objets ;
+c) limiter l'activité d'une pharmacie ou d'une droguerie ou la fermer
+momentanément en cas d'absence de personnel qualifié.
+2 Sous réserve de mesures prises par les autorités compétentes en matière
+de poursuite pénale, le pharmacien ou la pharmacienne cantonal-e décide
+de l'utilisation ultérieure ou de la destruction des substances ou objets
+confisqués.
+Art. 51
+
 Stupéfiants
-1 Le pharmacien ou la pharmacienne cantonal-e procède au contrôle de la
-mise dans le commerce des stupéfiants dans les pharmacies, les hôpitaux et
-chez les personnes autorisées à détenir, préparer et utiliser des stupéfiants,
-conformément aux dispositions de la législation sur les stupéfiants.
-2 Le Service du médecin cantonal procède au contrôle de l’utilisation
-médicale des stupéfiants.
-Art. 54
-Prélèvements
-1 Lors d’inspection, le pharmacien ou la pharmacienne cantonal-e ou les
-organes de contrôle sont habilités à effectuer des prélèvements de matières
-premières, de semi-produits et de produits finis, sans verser d’indemnités.
-2 Une quittance est délivrée sur demande au ou à la propriétaire de la
-marchandise, et un second prélèvement similaire est effectué à son
-intention en vue d’une contre-expertise.
-3 L’examen de prélèvements peut être confié au Laboratoire cantonal ou à
-des instituts spécialisés reconnus.
-4 Dans le cas où l’examen des prélèvements donnerait lieu à des
-contestations, opposition peut être formée devant le Service de la santé
-publique dans un délai de dix jours et une contre-expertise demandée
-moyennant paiement d’une avance raisonnable.
-5 La procédure d’opposition n’a pas d’effet sur les mesures immédiates
-nécessaires. Les frais d’examens sont à la charge de l’Etat, pour autant que
-les échantillons prélevés se révèlent conformes.
-6 Le pharmacien ou la pharmacienne cantonal-e est autorisé-e à vérifier les
-factures, bulletins de livraison ou autres pièces justificatives lorsque le
-contrôle s’avère nécessaire. L’accès à tous les locaux doit être garanti.
-Tous les renseignements demandés par les organes de contrôle doivent être
-fournis.
-7 Les produits périmés, non autorisés ou altérés peuvent être séquestrés lors
-de l’inspection. Aucuns frais ne sont remboursés. Des sanctions peuvent
+
+1
+
+Sous réserve des compétences du ou de la vétérinaire cantonal-e, le
+pharmacien ou la pharmacienne cantonal-e procède au contrôle de la
+prescription et de la remise des stupéfiants conformément aux dispositions
+de la législation fédérale et cantonale sur les stupéfiants.
+2 Le pharmacien ou la pharmacienne cantonal-e collabore si nécessaire avec
+le ou la médecin cantonal-e et avec le ou la vétérinaire cantonal-e.
 
 20
 
-Produits thérapeutiques – R
+Produits thérapeutiques – O
 
 821.20.21
 
-être prises lorsque des contrôles adéquats n’ont manifestement pas été
-effectués.
+CHAPITRE 7
+Dispositions finales
+Art. 52
+
+Droit transitoire
+a) Autorisation de fabrication
+Les pharmacies et drogueries au bénéfice d'une autorisation d'exploitation
+lors de l'entrée en vigueur de la présente ordonnance ne doivent demander
+l'autorisation de fabrication que lors du renouvellement de l'autorisation
+d'exploiter.
+Art. 53
+
+b) Autorisation d'exploiter une pharmacie publique
+
+Les pharmacies au bénéfice d'une autorisation d'exploitation lors de l'entrée
+en vigueur de la présente ordonnance peuvent maintenir la surface actuelle
+de leurs locaux dans la mesure où les règles concernant la qualité des
+médicaments, l'hygiène et la sécurité sont respectées.
+Art. 54
+
+c) Autorisation d'exploiter une pharmacie vétérinaire privée
+
+Les médecins vétérinaires en exercice peuvent continuer d'exploiter leur
+pharmacie privée jusqu'à la prochaine inspection par le ou la vétérinaire
+cantonal-e. Si les conditions sont remplies, l'autorisation formelle est alors
+délivrée. Entre-temps, l'autorisation de pratiquer la profession de médecin
+vétérinaire a valeur d'autorisation du commerce de détail au sens de la
+législation fédérale.
 Art. 55
-Secret de fonction
-Les organes de contrôle sont tenus au secret de fonction.
-Art. 56
-Confiscation et destruction
-1 Le pharmacien ou la pharmacienne cantonal-e peut confisquer par voie
-administrative les substances et objets qui ont donné lieu à contestation ou
-à plainte.
-2 Si aucune confiscation n’a lieu par voie pénale, le pharmacien ou la
-pharmacienne cantonal-e décide de l’utilisation ultérieure ou de la
-destruction des substances ou objets.
-CHAPITRE 5
-Dispositions diverses et finales
-Art. 57
-Emoluments
-Les autorisations et autres décisions prises en application de la loi sur la
-santé et du présent règlement sont délivrées contre un émolument fixé
-conformément au tarif du 9 janvier 1968 des émoluments administratifs.
-Art. 58
 
-Dispositions transitoires
-a) Spécialités de comptoir
-Les spécialités de comptoir qui ont été annoncées au pharmacien ou à la
-pharmacienne cantonal-e en vertu de l’ancien droit doivent faire l’objet
-d’une demande d’autorisation au sens de l’article 8 dans un délai d’une
-année dès l’entrée en vigueur de la loi sur la santé et du présent règlement.
-Art. 59
-b) Dépôt de médicaments
-Les personnes autorisées à exploiter un dépôt de médicaments en vertu de
-l’ancien droit disposent d’un délai d’une année dès l’entrée en vigueur de
-la loi sur la santé et du présent règlement pour écouler leur stock et mettre
-un terme à leur activité. Il ne sera plus délivré d’autorisation.
-Art. 60
-c) Autorisation d’exploitation
-1 Les pharmacies et les drogueries disposent d’un délai de trois ans dès
-l’entrée en vigueur de la loi sur la santé et du présent règlement pour se
-conformer aux exigences en matière d’autorisation d’exploitation.
-21
-
-Produits thérapeutiques – R
-
-821.20.21
-
-2 Les pharmacies au bénéfice d’une autorisation d’exploitation au moment
-
-de l’entrée en vigueur du présent règlement peuvent maintenir la surface
-actuelle de leurs locaux dans la mesure où les règles concernant la qualité
-des médicaments, l’hygiène et la sécurité sont respectées.
-Art. 61
-d) Remplacement
-1 Pendant une période transitoire de trois ans passé la date d’entrée en
-vigueur du présent règlement, le pharmacien ou la pharmacienne
-responsable d’une pharmacie peut demander à titre exceptionnel à être
-remplacé-e, sous sa responsabilité, par un assistant pharmacien ou une
-assistante pharmacienne, les exigences de l’article 86 de la loi sur la santé
-étant réservées. La demande doit être adressée à la Direction.
-2 Pendant une période transitoire de trois ans passé la date d’entrée en
-vigueur du présent règlement, le ou la droguiste responsable d’une
-droguerie peut demander à titre exceptionnel à être remplacé-e, sous sa
-responsabilité, par un ou une droguiste au bénéfice d’un certificat fédéral
-de capacité, les exigences de l’article 86 de la loi sur la santé étant
-réservées. La demande doit être adressée à la Direction.
-Art. 61a e) Enregistrements de médicaments
-L’article 95 de la loi fédérale du 15 décembre 2000 sur les médicaments et
-les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh) règle
-la validité des enregistrements de médicaments effectués avant la création
-de Swissmedic.
-Art. 62
 Abrogation
-L’ordonnance du 22 juin 1995 désignant une instance appelée à donner son
-avis sur les protocoles d’études cliniques (RSF 821.20.211) est abrogée
-dès l’entrée en vigueur du présent règlement.
-Art. 63
-Entrée en vigueur et publication
-1 Le présent règlement entre en vigueur le 1er janvier 2001.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
-22
+Le règlement du 28 novembre 2000 concernant les produits thérapeutiques
+(RSF 821.20.21) est abrogé.
+Art. 56
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er avril 2010.
+
+21
