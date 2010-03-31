@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/57248/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/57249/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10831"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Rechtstext
 
 HTML
 
-PDF (99KB)
+PDF (100KB)
 
 Anhang (51KB)
 
@@ -80,22 +80,29 @@ G 2003 1
 G 2008 472
 
 3.
+4.
 
+Änderung
 Änderung
 
 15. 12. 09
+30. 3. 10
 
+—
 —
 
 G 2009 460
+G 2010 63
 
 § 1, Anhang
 §4
 Ingress, §§ 6, 7, Anhang
 Anhang
+§7
 
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -212,7 +219,8 @@ e.
 f.
 
 g.
-h.
+
+10
 
 Transport der Messmittel zur Eichung von Wiegegeräten
 bis
@@ -306,10 +314,6 @@ Eichung von Abgasprüfgeräten
 – Prüfgase
 – Graufiltermessgerät
 Messmittelbenützung zur Eichung von Kehrichtwaagen
-Eichungen nach Aufwand
-– Einsatz von Motorfahrzeugen, pro km
-– Einsatz von Fahrzeugen und Anhänger, pro km
-– Zeitaufwand, pro Stunde
 
 3
 
@@ -344,18 +348,18 @@ Fr.
 Fr.
 Fr.
 
-90.–
-120.–
-160.–
-200.–
-260.–
-320.–
-370.–
-400.–
+110.–
+145.–
+190.–
+240.–
+310.–
+380.–
 440.–
-510.–
-580.–
-35.–
+480.–
+525.–
+600.–
+680.–
+35.–10
 
 Fr.
 Fr.
@@ -391,17 +395,13 @@ Fr.
 40.–
 100.–
 
-Fr.
-Fr.
-Fr.
-
-2.–
-2.50
-112.–
+Fassung gemäss Änderung vom 30. März 2010, in Kraft seit dem 1. April 2010 (G 2010 63).
 
 4
 
 Nr. 950
+
+h.
 
 i.
 j.
@@ -410,6 +410,10 @@ l.
 
 m.
 
+Eichungen nach Aufwand
+– Einsatz von Motorfahrzeugen, pro km
+– Einsatz von Fahrzeugen und Anhänger, pro km
+– Zeitaufwand, pro Stunde
 Eichbestätigungen an Drittkantone
 Eich- und Prüfzertifikate, je Seite
 Erledigung von Mängeln ohne Nachkontrolle
@@ -432,7 +436,13 @@ Messvorschriften für Lebensmittelzähler
 Fr.
 Fr.
 Fr.
+Fr.
+Fr.
+Fr.
 
+2.–
+2.50
+112.–
 15.–
 30.–
 20.–
@@ -474,21 +484,26 @@ IV. Schlussbestimmungen
 §8
 
 Aufhebung bisherigen Rechts
-Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 198710 wird
+Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 198711 wird
 aufgehoben.
+
+11
+
+G 1987 304 (SRL Nr. 950)
+
+Nr. 950
 
 §9
 
+5
 Inkrafttreten
+
 Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 11. Dezember 2001
 Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
-10
-
-G 1987 304 (SRL Nr. 950)
 
 Anhang1
 Die vier Eichkreise umfassen folgende Gebiete:
@@ -496,15 +511,16 @@ Eichkreis LU+1:
 Amt Sursee:
 Amt Willisau:
 
-Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch,
-Nottwil, Ruswil und Wolhusen
+Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen
 alle Gemeinden
 
 Eichkreis LU+2:
 Amt Sursee:
 
-ohne die Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen
-Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
+ohne die Gemeinden Buttisholz, Grosswangen, Mauensee,
+Neuenkirch, Nottwil, Ruswil und Wolhusen
+Eichung der Durchlaufzähler für Lebensmittel im ganzen
+Kanton
 
 Eichkreis LU+3:2
 Amt Entlebuch:
@@ -512,8 +528,8 @@ Amt Luzern:
 Amt Hochdorf:
 
 alle Gemeinden
-Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie
-Ortsteil Littau der Gemeinde Luzern
+Gemeinden Horw, Kriens, Malters und Schwarzenberg
+sowie Ortsteil Littau der Gemeinde Luzern
 Gemeinde Emmen
 
 Eichkreis LU+4:3
@@ -521,15 +537,15 @@ Amt Hochdorf:
 Amt Luzern:
 
 ohne die Gemeinde Emmen
-ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg
-und ohne den Ortsteil Littau der Gemeinde Luzern
-Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im
-ganzen Kanton
+ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg und ohne den Ortsteil Littau der Gemeinde Luzern
+Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
 1
-
-Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
-3
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009
+(G 2008 472).
 2
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
+(G 2009 460).
+3
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
+(G 2009 460).
