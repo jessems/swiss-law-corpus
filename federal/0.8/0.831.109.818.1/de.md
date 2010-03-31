@@ -4,14 +4,15 @@ sr: "0.831.109.818.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1964/161_157_157"
 title: "Abkommen vom 8. Juni 1962 zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über Sozialversicherung (mit Schlussprotokoll)"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/161_157_157/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-161_157_157-20020101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/161_157_157/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1964-161_157_157-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.831.109.818.1
+
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft
 und der Föderativen Volksrepublik Jugoslawien über
@@ -20,7 +21,7 @@ Abgeschlossen in Bern am 8. Juni 1962
 Von der Bundesversammlung genehmigt am 18. September 19633
 Datum des Inkrafttretens: 1. März 1964
 
-(Stand am 26. November 2002)
+(Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat
 und
@@ -33,27 +34,28 @@ zu schliessen, und haben zu diesem Zweck zu ihren Bevollmächtigten ernannt:
 Erster Abschnitt
 Allgemeine Bestimmungen
 Art. 1
-1. Dieses Abkommen findet Anwendung:
+1 Dieses Abkommen findet Anwendung:
+
 a.
 
 In der Schweiz:
 i) auf die Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung;
 ii) auf die Bundesgesetzgebung über die Invalidenversicherung;
-iii) auf die Bundesgesetzgebung über die Versicherung gegen Betriebsund Nichtbetriebsunfälle sowie gegen Berufskrankheiten;
+iii) auf die Bundesgesetzgebung über die Versicherung gegen Betriebs- und
+Nichtbetriebsunfälle sowie gegen Berufskrankheiten;
 iv) auf die Bundesgesetzgebung über die Familienzulagen.
-
-b.) In Jugoslawien:
-i) auf die Gesetzgebung über die Pensionsversicherung (Alters- und Hinterlassenenversicherung);
 
 AS 1964 161; BBl 1963 I 660
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Dieses Abk. ist in den Beziehungen zu Kroatien (siehe Art. 40 des Abk. vom 9. April
-1996 – SR 0.831.109.291.1), Slowenien (siehe Art. 39 des Abk. vom 10. April 1996 –
-SR 0.831.109.691.1) und Mazedonien (siehe Art. 41 des Abk. vom 9. Dez. 1999 –
-SR 0.831.109.520.1) ausser Kraft getreten.
+Dieses Abk. gilt noch in den Beziehungen zu Serbien und Montenegro
+(siehe AS 2008 1751). Dieses Abk. ist in den Beziehungen zu Kroatien (siehe Art. 40 des
+Abk. vom 9. April 1996 – AS 1998 2157; BBl 1996 IV 913), Slowenien (siehe Art. 39
+des Abk. vom 10. April 1996 – AS 1998 2237; BBl 1996 IV 946), Mazedonien
+(siehe Art. 41 des Abk. vom 9. Dez. 1999 – AS 2002 3686; BBl 2001 2133) und Kosovo
+(siehe AS 2010 1203) ausser Kraft getreten.
 3
 AS 1964 160
 
@@ -63,15 +65,15 @@ AS 1964 160
 
 Alters- und Hinterlassenenversicherung
 
-ii)
-
-auf die Gesetzgebung über die Invalidenversicherung, einschliesslich
+b.) In Jugoslawien:
+i) auf die Gesetzgebung über die Pensionsversicherung (Alters- und Hinterlassenenversicherung);
+ii) auf die Gesetzgebung über die Invalidenversicherung, einschliesslich
 der Versicherung gegen Arbeitsunfälle und Berufskrankheiten;
 iii) auf die Gesetzgebung über die Gesundheitsversicherung, soweit sie sich
 auf die Deckung der Betriebs- und Nichtbetriebsunfälle sowie die Berufskrankheiten bezieht;
 iv) auf die Gesetzgebung über die Familienzulagen.
+2 Dieses Abkommen findet auch Anwendung auf alle Gesetze und Verordnungen,
 
-2. Dieses Abkommen findet auch Anwendung auf alle Gesetze und Verordnungen,
 welche die in Absatz 1 dieses Artikels aufgeführten Gesetzgebungen kodifizieren,
 ändern oder ergänzen.
 Es findet ebenfalls Anwendung auf Gesetze und Verordnungen, die einen neuen
@@ -80,10 +82,11 @@ auf neue Kategorien von Personen ausdehnen.
 Art. 2
 Die schweizerischen und jugoslawischen Staatsangehörigen sind in den Rechten und
 Pflichten aus den in Artikel 1 genannten Gesetzgebungen einander gleichgestellt,
-soweit in diesem Abkommen und seinem Schlussprotokoll nichts Abweichendes bestimmt ist.
+soweit in diesem Abkommen und seinem Schlussprotokoll nichts Abweichendes
+bestimmt ist.
 Art. 3
-Unter Vorbehalt der Bestimmungen dieses Abkommens und seines Schlussprotokolls erhalten schweizerische und jugoslawische Staatsangehörige, die auf Grund
-der in Artikel 1 genannten Gesetzgebungen Leistungen beanspruchen können, diese
+Unter Vorbehalt der Bestimmungen dieses Abkommens und seines Schlussprotokolls erhalten schweizerische und jugoslawische Staatsangehörige, die auf Grund der
+in Artikel 1 genannten Gesetzgebungen Leistungen beanspruchen können, diese
 Leistungen in vollem Umfange und ohne jede Einschränkung, solange sie im
 Gebiete eines der beiden Vertragsstaaten wohnen. Unter dem gleichen Vorbehalt
 werden die genannten Leistungen vom einen Vertragsstaat den Angehörigen des
@@ -95,21 +98,22 @@ Bewilligung abhängen, keine Anwendung auf die Zahlung jugoslawischer Leistungen
 Zweiter Abschnitt
 Anwendbare Gesetzgebung
 Art. 4
-Anwendbar ist grundsätzlich die Gesetzgebung desjenigen Vertragsstaates, auf dessen Gebiete die für die Versicherung massgebende Beschäftigung ausgeübt wird.
-
+Anwendbar ist grundsätzlich die Gesetzgebung desjenigen Vertragsstaates, auf
+dessen Gebiete die für die Versicherung massgebende Beschäftigung ausgeübt wird.
 2
 
-Sozialversicherung – Abk. mit Jugoslawien
+Sozialversicherung. Abk. mit Jugoslawien
 
 0.831.109.818.1
 
 Art. 5
 Von dem in Artikel 4 genannten Grundsatz gelten folgende Ausnahmen:
 a.4 Arbeitnehmer eines Unternehmens oder Selbstverwaltungsbetriebes mit Sitz
-im Gebiet des einen Vertragsstaates, die für eine beschränkte Zeit zur Arbeitsleitung in das Gebiet des anderen Vertragsstaates entsandt werden, bleiben für die Dauer von 36 Monaten, einschliesslich Urlaub, der Gesetzgebung des ersten Vertragsstaates unterstellt, als wären sie an dem Ort
-beschäftigt, an dem das entsendende Unternehmen oder der Selbstverwaltungsbetrieb seinen Sitz hat. Überschreitet die Entsendung diese Frist, so
-kann ausnahmsweise die Unterstellung unter die Gesetzgebung des ersten
-Vertragsstaates für eine von den zuständigen Behörden der beiden Vertragsstaaten im gegenseitigen Einvernehmen zu vereinbarende weitere Dauer aufrechterhalten werden.
+im Gebiet des einen Vertragsstaates, die für eine beschränkte Zeit zur Arbeitsleitung in das Gebiet des anderen Vertragsstaates entsandt werden, bleiben für die Dauer von 36 Monaten, einschliesslich Urlaub, der Gesetzgebung
+des ersten Vertragsstaates unterstellt, als wären sie an dem Ort beschäftigt,
+an dem das entsendende Unternehmen oder der Selbstverwaltungsbetrieb
+seinen Sitz hat. Überschreitet die Entsendung diese Frist, so kann ausnahmsweise die Unterstellung unter die Gesetzgebung des ersten Vertragsstaates für eine von den zuständigen Behörden der beiden Vertragsstaaten im
+gegenseitigen Einvernehmen zu vereinbarende weitere Dauer aufrechterhalten werden.
 b.
 
 Arbeitnehmer von privaten oder öffentlichen Transportunternehmen des einen Vertragsstaates, die vorübergehend im Gebiete des anderen Staates beschäftigt werden, unterstehen der Gesetzgebung des Staates, in dessen Gebiet das Unternehmen seinen Sitz hat, sofern sie ihren ständigen Wohnsitz
@@ -123,7 +127,9 @@ Dienste solcher Personen stehenden Arbeitnehmer, sofern sie die Staatsangehörig
 im Empfangsstaat haben.
 
 Art. 6
-Die zuständigen Behörden der beiden Vertragsstaaten können im gegenseitigen Einvernehmen hinsichtlich der anwendbaren Gesetzgebung Ausnahmen von den Bestimmungen der Artikel 4 und 5 vorsehen.
+Die zuständigen Behörden der beiden Vertragsstaaten können im gegenseitigen
+Einvernehmen hinsichtlich der anwendbaren Gesetzgebung Ausnahmen von den
+Bestimmungen der Artikel 4 und 5 vorsehen.
 
 Dritter Abschnitt
 Besondere Bestimmungen
@@ -137,7 +143,7 @@ Alters- und Hinterlassenenversicherung:
 4
 
 Fassung gemäss Art. 1 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
 3
 
@@ -146,24 +152,27 @@ Fassung gemäss Art. 1 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt 
 Alters- und Hinterlassenenversicherung
 
 a.5 Hat ein Staatsangehöriger der Sozialistischen Föderativen Republik Jugoslawien, der sich nicht in der Schweiz aufhält, Anspruch auf eine ordentliche
-Teilrente, die höchstens ein Zehntel der entsprechenden ordentlichen Vollrente beträgt, so wird ihm an Stelle der Teilrente eine Abfindung in der Höhe des Barwertes der geschuldeten Rente gewährt. Verlässt ein jugoslawischer Staatsangehöriger, der eine solche Teilrente bezogen hat, die Schweiz
-endgültig, so wird ihm ebenfalls eine entsprechende Abfindung gewährt.
-Beträgt die ordentliche Teilrente mehr als ein Zehntel, aber höchstens ein
-Fünftel der entsprechenden ordentlichen Vollrente, so kann der Staatsangehörige der Sozialistischen Föderativen Republik Jugoslawien, der sich nicht
-in der Schweiz aufhält oder diese endgültig verlässt, zwischen der Ausrichtung der Rente oder einer Abfindung wählen. Diese Wahl ist bei der Anmeldung zum Rentenbezug zu treffen, falls der Berechtigte sich ausserhalb der
-Schweiz aufhält, oder bei Verlassen des Landes, falls er in der Schweiz bereits eine Rente bezogen hat.
+Teilrente, die höchstens ein Zehntel der entsprechenden ordentlichen Vollrente beträgt, so wird ihm an Stelle der Teilrente eine Abfindung in der Höhe
+des Barwertes der geschuldeten Rente gewährt. Verlässt ein jugoslawischer
+Staatsangehöriger, der eine solche Teilrente bezogen hat, die Schweiz endgültig, so wird ihm ebenfalls eine entsprechende Abfindung gewährt. Beträgt
+die ordentliche Teilrente mehr als ein Zehntel, aber höchstens ein Fünftel der
+entsprechenden ordentlichen Vollrente, so kann der Staatsangehörige der
+Sozialistischen Föderativen Republik Jugoslawien, der sich nicht in der
+Schweiz aufhält oder diese endgültig verlässt, zwischen der Ausrichtung der
+Rente oder einer Abfindung wählen. Diese Wahl ist bei der Anmeldung zum
+Rentenbezug zu treffen, falls der Berechtigte sich ausserhalb der Schweiz
+aufhält, oder bei Verlassen des Landes, falls er in der Schweiz bereits eine
+Rente bezogen hat.
 Nach Auszahlung der Abfindung durch die schweizerische Versicherung
 können weder der Berechtigte noch seine Hinterlassenen gegenüber dieser
 Versicherung irgendwelche Ansprüche aus den durch die Abfindung abgegoltenen Beiträgen mehr geltend machen.
 b.
 
 Jugoslawischen Staatsangehörigen steht ein Anspruch auf ausserordentliche
-Renten nur zu, solange sie in der Schweiz Wohnsitz haben und wenn sie
-sich unmittelbar vor dem Zeitpunkt, von welchem an die Rente verlangt
-wird, im Falle einer Altersrente ununterbrochen während mindestens zehn
-voller Jahre und im Falle einer Hinterlassenenrente oder einer sie ablösenden
-Altersrente ununterbrochen während mindestens fünf voller Jahre in der
-Schweiz aufgehalten haben.
+Renten nur zu, solange sie in der Schweiz Wohnsitz haben und wenn sie sich
+unmittelbar vor dem Zeitpunkt, von welchem an die Rente verlangt wird, im
+Falle einer Altersrente ununterbrochen während mindestens zehn voller Jahre und im Falle einer Hinterlassenenrente oder einer sie ablösenden Altersrente ununterbrochen während mindestens fünf voller Jahre in der Schweiz
+aufgehalten haben.
 
 Art. 8
 Für jugoslawische Staatsangehörige gelten die folgenden besonderen Bestimmungen
@@ -185,9 +194,9 @@ der Geburt ununterbrochen aufgehalten haben.
 4
 
 Fassung gemäss Art. 2 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
-Sozialversicherung – Abk. mit Jugoslawien
+Sozialversicherung. Abk. mit Jugoslawien
 
 0.831.109.818.1
 
@@ -227,14 +236,18 @@ steht ein Anspruch auf die Sachleistungen der jugoslawischen Invalidenversicheru
 sowie auf den Lohnzuschuss im Falle invaliditätsbedingter Lohnverminderung nur
 zu, solange sie ihren Wohnsitz in Jugoslawien haben.
 Art. 10
-1. Hat ein Versicherter auf Grund allein der nach jugoslawischer Gesetzgebung zurückgelegten Versicherungszeiten und gleichgestellten Zeiten gemäss den Vorschriften dieser Gesetzgebung im Falle von Invalidität, Alter oder Tod keinen Anspruch auf Leistungen, so werden für den Erwerb des Anspruchs auf solche
+1 Hat
+
+ein Versicherter auf Grund allein der nach jugoslawischer Gesetzgebung
+zurückgelegten Versicherungszeiten und gleichgestellten Zeiten gemäss den Vorschriften dieser Gesetzgebung im Falle von Invalidität, Alter oder Tod keinen An-
+
 6
 7
 
 Eingefügt durch Art. 3 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 Eingefügt durch Art. 4 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
 5
 
@@ -242,10 +255,12 @@ Eingefügt durch Art. 4 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt
 
 Alters- und Hinterlassenenversicherung
 
-Leistungen die in der schweizerischen Alters- und Hinterlassenenversicherung zurückgelegten Versicherungszeiten (Beitragszeiten und gleichgestellte Zeiten) mit
-den in der jugoslawischen Versicherung zurückgelegten Zeiten zusammengerechnet,
-soweit sie sich nicht überschneiden.
-2. Wird in Anwendung von Absatz 1 unter Berücksichtigung schweizerischer Versicherungszeiten eine Leistung der jugoslawischen Sozialversicherung gewährt, so
+spruch auf Leistungen, so werden für den Erwerb des Anspruchs auf solche Leistungen die in der schweizerischen Alters- und Hinterlassenenversicherung zurückgelegten Versicherungszeiten (Beitragszeiten und gleichgestellte Zeiten) mit den in der
+jugoslawischen Versicherung zurückgelegten Zeiten zusammengerechnet, soweit sie
+sich nicht überschneiden.
+2 Wird in Anwendung von Absatz 1 unter Berücksichtigung schweizerischer Versi-
+
+cherungszeiten eine Leistung der jugoslawischen Sozialversicherung gewährt, so
 berechnet sich diese wie folgt.
 a.
 
@@ -272,23 +287,25 @@ verlangen. In diesen Fällen hat der Versicherungsträger, der der betreffende V
 gewährt hat, zu erstatten.
 Art. 12
 Sieht die Gesetzgebung eines Vertragsstaates ausdrücklich oder stillschweigend vor,
-dass bei der Bemessung des Grades der Erwerbsunfähigkeit infolge eines Arbeitsunfalles oder einer Berufskrankheit im Sinne dieser Gesetzgebung früher eingetretene Arbeitsunfälle oder Berufskrankheiten zu berücksichtigen sind, so gilt dies auch
-für früher eingetretene, unter die Gesetzgebung des anderen Vertragsstaates fallende
+dass bei der Bemessung des Grades der Erwerbsunfähigkeit infolge eines Arbeitsunfalles oder einer Berufskrankheit im Sinne dieser Gesetzgebung früher eingetretene
+Arbeitsunfälle oder Berufskrankheiten zu berücksichtigen sind, so gilt dies auch für
+früher eingetretene, unter die Gesetzgebung des anderen Vertragsstaates fallende
 Arbeitsunfälle und Berufskrankheiten, als ob sie unter die Gesetzgebung des ersten
 Vertragsstaates gefallen wären.
 
 6
 
-Sozialversicherung – Abk. mit Jugoslawien
+Sozialversicherung. Abk. mit Jugoslawien
 
 0.831.109.818.1
 
 Art. 13
-Kann eine Berufskrankheit nach der Gesetzgebung beider Vertragsstaaten entschädigt werden, so sind Leistungen nur nach der Gesetzgebung des Staates zu gewähren, in dessen Gebiet die Beschäftigung zuletzt ausgeübt wurde, die geeignet ist, eine solche Berufskrankheit zu verursachen, und sofern der Betroffene die
-Voraussetzungen dieser Gesetzgebung erfüllt.
+Kann eine Berufskrankheit nach der Gesetzgebung beider Vertragsstaaten entschädigt werden, so sind Leistungen nur nach der Gesetzgebung des Staates zu gewähren, in dessen Gebiet die Beschäftigung zuletzt ausgeübt wurde, die geeignet ist,
+eine solche Berufskrankheit zu verursachen, und sofern der Betroffene die Voraussetzungen dieser Gesetzgebung erfüllt.
 Art. 14
-1. Erhebt bei Verschlimmerung einer Berufskrankheit ein Arbeitnehmer, der nach
-der Gesetzgebung eines der beiden Vertragsstaaten eine Entschädigung für eine Berufskrankheit erhalten hat oder erhält, wegen einer Berufskrankheit gleicher Art Anspruch auf Leistungen nach der Gesetzgebung des anderen Staates, so gelten folgende Regeln:
+1 Erhebt bei Verschlimmerung einer Berufskrankheit ein Arbeitnehmer, der nach der
+
+Gesetzgebung eines der beiden Vertragsstaaten eine Entschädigung für eine Berufskrankheit erhalten hat oder erhält, wegen einer Berufskrankheit gleicher Art Anspruch auf Leistungen nach der Gesetzgebung des anderen Staates, so gelten folgende Regeln:
 a.
 
 Hat der Arbeitnehmer im Gebiet des Letztgenannten Staates keine Beschäftigung ausgeübt, die geeignet war, die Berufskrankheit zu verursachen oder
@@ -297,16 +314,17 @@ zu verschlimmern, so bleibt der Versicherungsträger des ersten Staates verpflic
 b.
 
 Hat der Arbeitnehmer im Gebiet des zweiten Vertragsstaates eine solche Beschäftigung ausgeübt, so bleibt der Versicherungsträger des ersten Staates
-verpflichtet, die Leistungen nach seiner Gesetzgebung ohne Berücksichtigung der Verschlimmerung zu übernehmen; der Versicherungsträger des
-andern Vertragsstaates gewährt dem Arbeitnehmer eine Zulage, deren Höhe
+verpflichtet, die Leistungen nach seiner Gesetzgebung ohne Berücksichtigung der Verschlimmerung zu übernehmen; der Versicherungsträger des andern Vertragsstaates gewährt dem Arbeitnehmer eine Zulage, deren Höhe
 sich nach der Gesetzgebung dieses Staates bestimmt und dem Differenzbetrag zwischen der nach der Verschlimmerung geschuldeten Leistung und
 dem Betrag entspricht, der geschuldet gewesen wäre, wenn die Krankheit
 vor der Verschlimmerung in seinem Gebiet eingetreten wäre.
 
-2. In den Fällen von Absatz 1 muss der Arbeitnehmer dem Versicherungsträger des
+2 In den Fällen von Absatz 1 muss der Arbeitnehmer dem Versicherungsträger des
+
 Vertragsstaates, nach dessen Gesetzgebung er Leistungsansprüche geltend macht,
 die erforderlichen Auskünfte über die Leistungen erteilen, die früher als Entschädigung für die betreffende Berufskrankheit festgesetzt worden sind. Hält dieser Träger
-es für notwendig, so kann er den Versicherungsträger, welcher dem Betroffenen früher Leistungen gewährt hat, um Unterlagen über diese Leistungen ersuchen.
+es für notwendig, so kann er den Versicherungsträger, welcher dem Betroffenen
+früher Leistungen gewährt hat, um Unterlagen über diese Leistungen ersuchen.
 
 3. Kapitel
 Familienzulagen
@@ -320,16 +338,18 @@ Die Staatsangehörigen der beiden Vertragsstaaten haben Anspruch auf die Kinderz
 Alters- und Hinterlassenenversicherung
 
 Art. 16
-Wenn für ein Kind sowohl auf Grund der schweizerischen wie auch der jugoslawischen Gesetzgebung Anspruch auf Zulagen besteht, so sind nur die Zulagen nach
-der Gesetzgebung am Arbeitsort des Vaters geschuldet.
+Wenn für ein Kind sowohl auf Grund der schweizerischen wie auch der jugoslawischen Gesetzgebung Anspruch auf Zulagen besteht, so sind nur die Zulagen nach der
+Gesetzgebung am Arbeitsort des Vaters geschuldet.
 
 Vierter Abschnitt
 Durchführungsbestimmungen
 Art. 17
-1. Bei der Durchführung dieses Abkommens leisten sich die Behörden und Stellen
+1 Bei der Durchführung dieses Abkommens leisten sich die Behörden und Stellen
+
 der beiden Vertragsstaaten gegenseitig Hilfe, wie wenn es sich um die Anwendung
 ihrer eigenen Gesetzgebung über Sozialversicherung handelte.
-2. Die zuständigen Behörden:
+2 Die zuständigen Behörden:
+
 a.
 
 vereinbaren die notwendigen Durchführungsbestimmungen für die Anwendung dieses Abkommens. Sie regeln insbesondere die Einzelheiten der gegenseitigen Hilfe sowie die Kostentragung für die medizinische oder administrative Abklärung von Fällen, in denen sich Personen im Gebiet des einen
@@ -350,7 +370,8 @@ d.
 unterrichten sich gegenseitig sobald als möglich über alle Änderungen ihrer
 Gesetzgebung.
 
-3. Als «zuständige Behörden» für die Durchführung dieses Abkommens gelten:
+3 Als «zuständige Behörden» für die Durchführung dieses Abkommens gelten:
+
 –
 
 In der Schweiz:
@@ -362,46 +383,58 @@ In Jugoslawien:
 das Sekretariat für Arbeit des Bundes-Vollzugsrates.
 
 Art. 18
-1. Die Versicherungsträger, die nach diesem Abkommen Zahlungen zu leisten haben, werden durch Zahlung in der Währung ihres Landes von ihrer Verpflichtung
-befreit.
-2. Überweisungen, die in Anwendung dieses Abkommens vorzunehmen sind, erfolgen nach dem im Zeitpunkt der Überweisung zwischen den Vertragsstaaten geltenden Zahlungsabkommen.
+1 Die Versicherungsträger, die nach diesem Abkommen Zahlungen zu leisten haben,
+
+werden durch Zahlung in der Währung ihres Landes von ihrer Verpflichtung befreit.
+2 Überweisungen, die in Anwendung dieses Abkommens vorzunehmen sind, erfol-
+
+gen nach dem im Zeitpunkt der Überweisung zwischen den Vertragsstaaten geltenden Zahlungsabkommen.
 
 8
 
-Sozialversicherung – Abk. mit Jugoslawien
+Sozialversicherung. Abk. mit Jugoslawien
 
 0.831.109.818.1
 
-3. Falls im einen oder andern Vertragsstaat Vorschriften über die Einschränkung
-des Devisenverkehrs erlassen werden sollten, treffen die beiden Vertragsstaaten im
-gegenseitigen Einvernehmen unverzüglich Massnahmen, um auf Grund der Bestimmungen dieses Abkommens die Überweisung der beiderseits geschuldeten Beträge
-sicherzustellen.
-4. Die Staatsangehörigen des einen Vertragsstaates, die sich im Gebiet des andern
+3 Falls im einen oder andern Vertragsstaat Vorschriften über die Einschränkung des
+
+Devisenverkehrs erlassen werden sollten, treffen die beiden Vertragsstaaten im
+gegenseitigen Einvernehmen unverzüglich Massnahmen, um auf Grund der Bestimmungen dieses Abkommens die Überweisung der beiderseits geschuldeten
+Beträge sicherzustellen.
+4 Die Staatsangehörigen des einen Vertragsstaates, die sich im Gebiet des andern
+
 aufhalten, haben die uneingeschränkte Möglichkeit der freiwilligen Versicherung
 gemäss der Gesetzgebung ihres Heimatstaates, insbesondere auch in bezug auf die
 Überweisung der Beiträge an diese Versicherung sowie der daraus erworbenen
 Renten.
 Art. 19
-1. Die durch die Gesetzgebung des einen Vertragsstaates vorgesehene Stempel- und
+1 Die durch die Gesetzgebung des einen Vertragsstaates vorgesehene Stempel- und
+
 Gebührenbefreiung oder -ermässigung für Urkunden, die gemäss dieser Gesetzgebung beizubringen sind, gelten auch für Urkunden, die nach der Gesetzgebung des
 andern Staates beizubringen sind.
-2. Die Behörden und Stellen der beiden Vertragsstaaten verzichten auf die diplomatische oder konsularische Legalisation der Urkunden, Bescheinigungen und Unterlagen, welche bei der Durchführung dieses Abkommens vorgelegt werden müssen.
+2 Die Behörden und Stellen der beiden Vertragsstaaten verzichten auf die diplomati-
+
+sche oder konsularische Legalisation der Urkunden, Bescheinigungen und Unterlagen, welche bei der Durchführung dieses Abkommens vorgelegt werden müssen.
 Art. 20
-Gesuche, Erklärungen und Rechtsmittel, die innerhalb einer bestimmten Frist bei einer Stelle eines der beiden Vertragsstaaten einzureichen sind, gelten als fristgerecht
-eingereicht, wenn sie innert dieser Frist bei einer entsprechenden Stelle des andern
-Staates eingereicht werden. In diesem Fall leitet diese Stelle die Gesuche, Erklärungen und Rechtsmittel unverzüglich an die zuständige Stelle des ersten Staates weiter.
+Gesuche, Erklärungen und Rechtsmittel, die innerhalb einer bestimmten Frist bei
+einer Stelle eines der beiden Vertragsstaaten einzureichen sind, gelten als fristgerecht eingereicht, wenn sie innert dieser Frist bei einer entsprechenden Stelle des
+andern Staates eingereicht werden. In diesem Fall leitet diese Stelle die Gesuche,
+Erklärungen und Rechtsmittel unverzüglich an die zuständige Stelle des ersten
+Staates weiter.
 Art. 20bis 8
-Die zuständigen Behörden, Gerichte und Träger eines Vertragsstaates dürfen die Bearbeitung von Gesuchen und die Berücksichtigung von anderen Schriftstücken nicht
-deshalb verweigern, weil diese in einer Sprache der Völkerschaften der Sozialistischen Föderativen Republik Jugoslawien oder in einer Amtssprache der Schweiz
+Die zuständigen Behörden, Gerichte und Träger eines Vertragsstaates dürfen die
+Bearbeitung von Gesuchen und die Berücksichtigung von anderen Schriftstücken
+nicht deshalb verweigern, weil diese in einer Sprache der Völkerschaften der Sozialistischen Föderativen Republik Jugoslawien oder in einer Amtssprache der Schweiz
 abgefasst sind.
 Art. 21
-1. Alle sich aus der Durchführung dieses Abkommens ergebenden Schwierigkeiten
+1 Alle sich aus der Durchführung dieses Abkommens ergebenden Schwierigkeiten
+
 werden durch die zuständigen Behörden der beiden Vertragsstaaten im gegenseitigem Einvernehmen geregelt.
 
 8
 
 Eingefügt durch Art. 5 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
 9
 
@@ -409,27 +442,37 @@ Eingefügt durch Art. 5 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt
 
 Alters- und Hinterlassenenversicherung
 
-2. Kann auf diesem Wege innert einer Frist von sechs Monaten keine Lösung gefunden werden, so ist der Streitfall einem Schiedsgericht zu unterbreiten, dessen Zusammensetzung und Verfahren durch die Regierungen der beiden Vertragsstaaten in
+2 Kann auf diesem Wege innert einer Frist von sechs Monaten keine Lösung gefun-
+
+den werden, so ist der Streitfall einem Schiedsgericht zu unterbreiten, dessen Zusammensetzung und Verfahren durch die Regierungen der beiden Vertragsstaaten in
 gegenseitigem Einvernehmen bestimmt wird. Das Schiedsgericht entscheidet im
 Sinn und Geist des Abkommens.
 
 Fünfter Abschnitt
 Schluss- und Übergangsbestimmungen
 Art. 22
-1. Die Bestimmungen dieses Abkommens gelten vorbehältlich des Artikels 23 auch
+1 Die Bestimmungen dieses Abkommens gelten vorbehältlich des Artikels 23 auch
+
 für Versicherungsfälle, die vor seinem Inkrafttreten eingetreten sind. Für die Zeit vor
 dem Inkrafttreten des Abkommens können jedoch keine Leistungen auf Grund der in
 ihm enthaltenen Bestimmungen gewährt werden.
-2. Bei Anwendung dieses Abkommens werden auch Versicherungs- oder Beschäftigungszeiten berücksichtigt, die vor seinem Inkrafttreten zurückgelegt worden sind.
+2 Bei Anwendung dieses Abkommens werden auch Versicherungs- oder Beschäfti-
+
+gungszeiten berücksichtigt, die vor seinem Inkrafttreten zurückgelegt worden sind.
 Dasselbe gilt von den in der Schweiz zurückgelegten Aufenthaltszeiten im Sinne der
 Artikel 7, Buchstabe b, und 8, Buchstabe d.
-3. Die durch die Gesetzgebung der beiden Vertragsstaaten für die Geltendmachung
+3 Die durch die Gesetzgebung der beiden Vertragsstaaten für die Geltendmachung
+
 von Ansprüchen vorgesehenen Fristen beginnen frühestens vom Inkrafttreten dieses
 Abkommens an zu laufen.
 Art. 23
-1. Die ordentlichen Renten der schweizerischen Alters- und Hinterlassenenversicherung werden nur dann nach den Bestimmungen dieses Abkommens gewährt, wenn
+1 Die ordentlichen Renten der schweizerischen Alters- und Hinterlassenenversiche-
+
+rung werden nur dann nach den Bestimmungen dieses Abkommens gewährt, wenn
 der Versicherungsfall nach dem 31. Dezember 1959 eingetreten ist.
-2. Ist der Versicherungsfall vor dem 1. Januar 1960 eingetreten, so können jugoslawische Staatsangehörige Anspruch auf die ordentlichen Renten der schweizerischen
+2 Ist der Versicherungsfall vor dem 1. Januar 1960 eingetreten, so können jugoslawi-
+
+sche Staatsangehörige Anspruch auf die ordentlichen Renten der schweizerischen
 Alters- und Hinterlassenenversicherung erheben, wenn sie
 a.
 
@@ -442,32 +485,46 @@ insgesamt mindestens zehn Jahre – wovon fünf Jahre unmittelbar und ununterbro
 bezahlt haben.
 
 Jugoslawische Staatsangehörige, welche die Bedingungen der Buchstaben a und b
-nicht erfüllen, haben Anspruch auf Rückerstattung ihrer Beiträge gemäss den Bestimmungen der Verordnung des Bundesamtes vom 14. März 19529 über die Rückvergütung der von Ausländern und Staatenlosen an die Alters- und Hinterlassenenversicherung bezahlten Beiträge.
+nicht erfüllen, haben Anspruch auf Rückerstattung ihrer Beiträge gemäss den Bestimmungen der Verordnung des Bundesamtes vom 14. März 19529 über die Rück-
+
 9
 
 10
 
 [AS 1952 281, 1957 406, 1972 2483 Ziff. IV, 1978 420 Ziff. II 5, 1996 208 Art. 2 Bst. o.
-AS 1996 688 Art. 9]. Siehe heute die V vom 29 Nov. 1995 (SR 831.131.12).
-
-Sozialversicherung – Abk. mit Jugoslawien
+AS 1996 688 Art. 9]. Siehe heute die V vom 29. Nov. 1995 (SR 831.131.12).
 
 0.831.109.818.1
 
-3. Sind in Fällen, in denen der Versicherungsfall vor dem 1. Januar 1960 eingetreten ist, die Beiträge in Anwendung der in Absatz 2 dieses Artikels genannten Verordnung vor Inkrafttreten dieses Abkommens zurückerstattet worden, so steht jugoslawischen Staatsangehörigen sowie ihren Hinterlassenen ein Anspruch auf
-ordentliche Renten der schweizerischen Alters- und Hinterlassenenversicherung nur
-zu, wenn sie die Voraussetzung von Absatz 2, Buchstabe a nach Ablauf der Periode,
-für welche die Beiträge zurückerstattet worden sind, erfüllen.
-4. In den Fällen von Absatz 1 und 2 dieses Artikels kann eine Rente erst vom Inkrafttreten des Abkommens an gewährt werden.
+Sozialversicherung. Abk. mit Jugoslawien
+
+vergütung der von Ausländern und Staatenlosen an die Alters- und Hinterlassenenversicherung bezahlten Beiträge.
+3 Sind in Fällen, in denen der Versicherungsfall vor dem 1. Januar 1960 eingetreten
+
+ist, die Beiträge in Anwendung der in Absatz 2 dieses Artikels genannten Verordnung vor Inkrafttreten dieses Abkommens zurückerstattet worden, so steht jugoslawischen Staatsangehörigen sowie ihren Hinterlassenen ein Anspruch auf ordentliche
+Renten der schweizerischen Alters- und Hinterlassenenversicherung nur zu, wenn
+sie die Voraussetzung von Absatz 2, Buchstabe a nach Ablauf der Periode, für
+welche die Beiträge zurückerstattet worden sind, erfüllen.
+4 In den Fällen von Absatz 1 und 2 dieses Artikels kann eine Rente erst vom Inkraft-
+
+treten des Abkommens an gewährt werden.
 Art. 24
-1. Dieses Abkommen bedarf der Ratifikation. Die Ratifikationsurkunden werden
+1 Dieses
+
+Abkommen bedarf der Ratifikation. Die Ratifikationsurkunden werden
 sobald als möglich in Belgrad ausgetauscht.
-2. Dieses Abkommen tritt am ersten Tag des zweiten auf den Austausch der Ratifikationsurkunden folgenden Monats in Kraft.
+
+2 Dieses Abkommen tritt am ersten Tag des zweiten auf den Austausch der Ratifika-
+
+tionsurkunden folgenden Monats in Kraft.
 Art. 25
-1. Dieses Abkommen wird für die Dauer eines Jahres geschlossen. Es gilt von Jahr
-zu Jahr als stillschweigend erneuert, sofern es nicht von einem der beiden Vertragsstaaten drei Monate vor Ablauf der Jahresfrist gekündigt wird.
-2. Wird das Abkommen gekündigt, so bleiben die gemäss seinen Bestimmungen
-erworbenen Rechte erhalten. Die auf Grund seiner Bestimmungen erworbenen Anwartschaften werden durch Vereinbarungen geregelt werden.
+1 Dieses Abkommen wird für die Dauer eines Jahres geschlossen. Es gilt von Jahr zu
+
+Jahr als stillschweigend erneuert, sofern es nicht von einem der beiden Vertragsstaaten drei Monate vor Ablauf der Jahresfrist gekündigt wird.
+2 Wird das Abkommen gekündigt, so bleiben die gemäss seinen Bestimmungen
+
+erworbenen Rechte erhalten. Die auf Grund seiner Bestimmungen erworbenen
+Anwartschaften werden durch Vereinbarungen geregelt werden.
 Zu Urkund dessen haben die Bevollmächtigten der beiden Vertragsstaaten dieses
 Abkommen unterzeichnet und mit ihren Siegeln versehen.
 So geschehen am 8. Juni 1962, in Bern, in zweifacher Ausfertigung in französischer
@@ -476,9 +533,8 @@ Sprache.
 Für den
 Schweizerischen Bundesrat:
 
-Für die
-Regierung der Föderativen
-Volksrepublik Jugoslawien:
+Für die Regierung
+der Föderativen Volksrepublik Jugoslawien:
 
 Saxer
 
@@ -491,8 +547,8 @@ Dr. Sloven Smodlaka
 Alters- und Hinterlassenenversicherung
 
 Schlussprotokoll
-Anlässlich der heutigen Unterzeichnung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über Sozialversicherung (nachstehend «Abkommen» genannt) haben die Bevollmächtigten
-der beiden Vertragsstaaten folgende Erklärungen vereinbart:
+Anlässlich der heutigen Unterzeichnung des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Föderativen Volksrepublik Jugoslawien über
+Sozialversicherung (nachstehend «Abkommen» genannt) haben die Bevollmächtigten der beiden Vertragsstaaten folgende Erklärungen vereinbart:
 
 10
 
@@ -542,19 +598,19 @@ Die Regelung von Artikel 5 des Abkommens findet, unter Vorbehalt von
 Buchstabe c des genannten Artikels, auf alle Arbeitnehmer Anwendung,
 gleichgültig welches ihre Staatsangehörigkeit sei.
 
-SR 832.10. Heute: BG über die Krankenversicherung. Art. 90 ist inzwischen aufgehoben.
-
-Sozialversicherung – Abk. mit Jugoslawien
-
-0.831.109.818.1
-
 7.
 
 Untersteht ein Arbeitnehmer in Anwendung von Artikel 5 des Abkommens
-der schweizerischen Gesetzgebung, so bedeutet dies, dass er bezüglich seiner Stellung in der schweizerischen Versicherung behandelt wird, wie wenn
-er in der Schweiz erwerbstätig wäre. Ausgenommen hievon sind die in der
-Seeschiffahrt beschäftigten Arbeitnehmer.
+der schweizerischen Gesetzgebung, so bedeutet dies, dass er bezüglich seiner
+Stellung in der schweizerischen Versicherung behandelt wird, wie wenn er
 
+SR 832.10. Heute: BG über die Krankenversicherung. Art. 90 ist inzwischen aufgehoben.
+
+Sozialversicherung. Abk. mit Jugoslawien
+
+0.831.109.818.1
+
+in der Schweiz erwerbstätig wäre. Ausgenommen hievon sind die in der Seeschifffahrt beschäftigten Arbeitnehmer.
 8.
 
 Die in den Artikeln 7, Buchstabe a, und 8, Buchstabe c des Abkommens
@@ -568,18 +624,19 @@ oder bei Verlassen der Schweiz.
 
 In bezug auf die Voraussetzungen für den Anspruch auf ausserordentliche
 Renten gilt der Aufenthalt in der Schweiz im Sinne von Artikel 7, Buchstabe
-b, und 8, Buchstabe d des Abkommens als ununterbrochen, wenn ein jugoslawischer Staatsangehöriger die Schweiz im Kalenderjahr während einer
-drei Monate nicht übersteigenden Dauer verlässt. In Ausnahmefällen, wie
-höhere Gewalt, kann die Dreimonatsfrist erstreckt werden. Diese Regelung
-findet sinngemäss Anwendung auf die nach Artikel 23, Absatz 2, Buchstabe
-b, für den Anspruch auf ordentliche Renten erforderliche Wohndauer. Anderseits wird ein Zeitraum , während welchem ein in der Schweiz wohnhafter jugoslawischer Staatsangehöriger von der schweizerischen Alters- und
-Hinterlassenenversicherung befreit war, für die in den Artikeln 7, Buchstabe
-b, 8, Buchstabe d, und 23, Absatz 2, Buchstabe b des Abkommens vorgesehenen Fristen nicht mitgerechnet.
+b, und 8, Buchstabe d des Abkommens als ununterbrochen, wenn ein jugoslawischer Staatsangehöriger die Schweiz im Kalenderjahr während einer drei
+Monate nicht übersteigenden Dauer verlässt. In Ausnahmefällen, wie höhere
+Gewalt, kann die Dreimonatsfrist erstreckt werden. Diese Regelung findet
+sinngemäss Anwendung auf die nach Artikel 23, Absatz 2, Buchstabe b, für
+den Anspruch auf ordentliche Renten erforderliche Wohndauer. Anderseits
+wird ein Zeitraum , während welchem ein in der Schweiz wohnhafter jugoslawischer Staatsangehöriger von der schweizerischen Alters- und Hinterlassenenversicherung befreit war, für die in den Artikeln 7, Buchstabe b, 8,
+Buchstabe d, und 23, Absatz 2, Buchstabe b des Abkommens vorgesehenen
+Fristen nicht mitgerechnet.
 
 10. Vor Inkrafttreten des Abkommens erfolgte Rückerstattungen der an die
 schweizerische Alters- und Hinterlassenenversicherung bezahlten Beiträge
-stehen der Gewährung von ausserordentlichen Renten gemäss den Artikeln
-7, Buchstabe b, und 8, Buchstabe d des Abkommens nicht entgegen; in diesen Fällen werden jedoch die zurückerstatteten Beiträge mit den zu gewährenden Renten verrechnet.
+stehen der Gewährung von ausserordentlichen Renten gemäss den Artikeln 7, Buchstabe b, und 8, Buchstabe d des Abkommens nicht entgegen; in
+diesen Fällen werden jedoch die zurückerstatteten Beiträge mit den zu gewährenden Renten verrechnet.
 11. An die schweizerische Alters- und Hinterlassenenversicherung entrichtete,
 jugoslawischen Staatsangehörigen zurückerstattete Beiträge können nicht
 mehr an die schweizerische Versicherung rücküberwiesen werden. Aus diesen Beiträgen können keine Rechte mehr gegenüber der schweizerischen
@@ -587,6 +644,12 @@ Versicherung abgeleitet werden.
 12. Die zuständige Behörde des einen Vertragsstaates wird jedes Begehren der
 zuständigen Behörde des anderen Vertragsstaates um sinngemässe Anwendung des Artikels 18, Absatz 4 auf Personen, welche die doppelte, schweizerische und jugoslawische, Staatsangehörigkeit besitzen, in wohlwollendem
 Sinne prüfen.
+12bis.11 Soweit die jugoslawischen Arbeitnehmer nicht bereits im Genusse einer
+Krankenpflegeversicherung im Sinne des Bundesgesetzes vom 13. Juni 1911
+über die Kranken- und Unfallversicherung stehen, hat ihr Arbeitgeber dar11
+
+Eingefügt durch Art. 6 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
 13
 
@@ -594,9 +657,7 @@ Sinne prüfen.
 
 Alters- und Hinterlassenenversicherung
 
-12bis.11 Soweit die jugoslawischen Arbeitnehmer nicht bereits im Genusse einer
-Krankenpflegeversicherung im Sinne des Bundesgesetzes vom 13. Juni 1911
-über die Kranken- und Unfallversicherung stehen, hat ihr Arbeitgeber darüber zu wachen, dass sie eine solche Versicherung eingehen und, falls sie es
+über zu wachen, dass sie eine solche Versicherung eingehen und, falls sie es
 unterlassen, die Versicherung für sie abzuschliessen. Er kann dabei die an
 diese Versicherung zu entrichtenden Beiträge von ihrem Lohn abziehen, anderslautende Vereinbarungen unter den Parteien bleiben vorbehalten.
 13.a.12
@@ -625,28 +686,25 @@ werden sie in der dortigen Krankenversicherung versichert, so erhalten
 sie ebenso wie ihre in Jugoslawien wohnenden Familienangehörigen
 Leistungen der jugoslawischen Krankenversicherung, sofern sie die
 Voraussetzungen nach der jugoslawischen Gesetzgebung erfüllen. Die
+in der schweizerischen Krankenversicherung zurückgelegten Versicherungszeiten werden nötigenfalls berücksichtigt, soweit die Dauer zwischen dem Ausscheiden aus der schweizerischen und dem Eintritt in die
+jugoslawische Krankenversicherung drei Monate nicht überschreitet.
+Für Familienangehörige solcher Staatsangehöriger beschränkt sich das
+vorerwähnte Recht auf die Versicherung für Sachleistungen.
 
-11
 12
 13
 
 14
 
-Eingefügt durch Art. 6 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
 Fassung gemäss Art. 7 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
-6. Juni 1983 und in Kraft seit 1. Jan 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
-Fassung gemäss Art. 7 des Zusatzabk. vom 9. Juli 1982, von BVers genehmigt am 6. Juni
-1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606 1605; BB1 1982 III 1053).
-
-Sozialversicherung – Abk. mit Jugoslawien
+6. Juni 1983 und in Kraft seit 1. Jan 1984 (AS 1983 1606; BBl 1982 III 1053).
+Fassung gemäss Art. 7 des Zusatzabk. vom 9. Juli 1982, von der BVers genehmigt am
+6. Juni 1983 und in Kraft seit 1. Jan. 1984 (AS 1983 1606; BBl 1982 III 1053).
 
 0.831.109.818.1
 
-in der schweizerischen Krankenversicherung zurückgelegten Versicherungszeiten werden nötigenfalls berücksichtigt, soweit die Dauer zwischen dem Ausscheiden aus der schweizerischen und dem Eintritt in die
-jugoslawische Krankenversicherung drei Monate nicht überschreitet.
-Für Familienangehörige solcher Staatsangehöriger beschränkt sich das
-vorerwähnte Recht auf die Versicherung für Sachleistungen.
+Sozialversicherung. Abk. mit Jugoslawien
+
 14. In bezug auf die Arbeitslosenversicherung wendet jeder Vertragsstaat ausschliesslich die eigenen gesetzlichen Bestimmungen an. In Übereinstimmung mit Artikel 3 des Internationalen Übereinkommens Nr. 2 vom 28. November 191914 über Arbeitslosigkeit, das von beiden Vertragsstaaten
 ratifiziert worden ist, haben die Staatsangehörigen des einen Vertragsstaates,
 die im andern Vertragsstaat erwerbstätig und dort gegen Arbeitslosigkeit
@@ -660,9 +718,8 @@ Sprache.
 Für den
 Schweizerischen Bundesrat:
 
-Für die
-Regierung der Föderativen
-Volksrepublik Jugoslawien:
+Für die Regierung
+der Föderativen Volksrepublik Jugoslawien:
 
 Saxer
 
