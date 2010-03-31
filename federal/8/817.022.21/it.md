@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordinanza del DFI del 23 novembre 2005 sulla caratterizzazione e la pubblicità delle derrate alimentari (OCDerr)"
 short: "OCDerr"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20090525-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle derrate alimentari
 817.022.21
 
 (OCDerr)
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° aprile 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -516,8 +516,8 @@ prodotto finale. È fatto salvo l’articolo 8.
 14
 15
 
-Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1029). Vedi anche la disp.
-fin. della modifica del 7 mar. 2008 alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1029). Vedi anche
+la disp. fin. di detta modifica alla fine del presente testo.
 Introdotto dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1029).
 
 7
@@ -584,8 +584,7 @@ Caratterizzazione e pubblicità
 817.022.21
 
 d.17 nel caso degli oli e grassi vegetali contenenti olio d’arachidi completamente
-raffinato: 1 g di olio di arachidi per chilogrammo o litro di derrata alimentare
-pronta al consumo.
+raffinato: 10 g di olio di arachidi per chilogrammo o litro di derrata alimentare pronta al consumo.
 4 Il responsabile deve essere in grado di provare che sono state applicate tutte le
 
 misure previste nell’ambito della «Buona prassi di fabbricazione» allo scopo di
@@ -646,8 +645,8 @@ c.
 casi nei quali, in base ad altre prescrizioni della presente ordinanza, occorre
 indicare la presenza di edulcoranti, alcol, caffeina, chinina, anidride carboni-
 
-Introdotta dal n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
-(RU 2009 2025).
+Introdotta dal n. I dell'O del DFI dell'11 mag. 2009 (RU 2009 2025). Nuovo testo giusta
+il n. I dell'O del DFI del 17 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 975).
 Introdotto dal n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 2025).
 
@@ -1384,7 +1383,7 @@ l’acqua potabile, l’acqua sorgiva e l’acqua minerale secondo l’ordinanza
 DFI del 23 novembre 200536 sull’acqua potabile, l’acqua sorgiva e l’acqua
 minerale.
 
-Intrdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1029). Per gli art. 29c–29e,
+Introdotta dal n. I dell’O del DFI del 7 mar. 2008 (RU 2008 1029). Per gli art. 29c–29e,
 vedi anche la disp. fin. della modifica del 7 mar. 2008 alla fine del presente testo.
 RS 817.022.104
 RS 817.022.102
@@ -1449,8 +1448,8 @@ esperti esterni ed esigere ulteriori basi sulle quali fondare la propria valutaz
 
 Nuovo testo giusta il n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 2025).
-Introdotta dal n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009 (RU 2009
-2025).
+Introdotta dal n. I dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 2025).
 
 Caratterizzazione e pubblicità
 
@@ -2104,6 +2103,7 @@ zate e pubblicizzate secondo il diritto anteriore sino al 31 marzo 2010. Possono
 essere consegnate ai consumatori fino a esaurimento delle scorte.
 2 Le derrate alimentari non conformi agli articoli 29c–29i possono essere caratterizzate e pubblicizzate secondo il diritto anteriore sino al 31 marzo 2010. Possono
 essere consegnate ai consumatori fino a esaurimento delle scorte.
+2bis La durata di validità del capoverso 2 è prorogata fino al 31 dicembre 2010.61
 3 I prodotti con marchi commerciali o nomi di produttori esistenti già prima del
 
 1° gennaio 2005, che non sono conformi alle modifiche del 7 marzo 2008 della
@@ -2114,7 +2114,7 @@ anteriore sino al 19 gennaio 2022.
 fiche del 7 marzo 2008 della presente ordinanza si applica un termine transitorio
 sino al 31 marzo 2009.
 
-Disposizione transitoria della modifica dell’11 maggio 200961
+Disposizione transitoria della modifica dell’11 maggio 200962
 Le derrate alimentari che non soddisfano le modifiche della presente ordinanza
 dell’11 maggio 2009, possono essere importate, fabbricate e caratterizzate secondo il
 diritto previgente fino al 31 ottobre 2011. Possono essere consegnate ai consumatori
@@ -2122,16 +2122,19 @@ fino ad esaurimento delle scorte.
 
 60
 61
+62
 
 30
 
 RU 2008 1029
+Introdotto dal n. II dell'O del DFI del 17 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 975).
 RU 2009 2025
 
 Caratterizzazione e pubblicità
 
 817.022.21
-Allegato 162
+Allegato 163
 (art. 8 cpv. 1 e 8)
 
 Ingredienti che possono provocare allergie
@@ -2191,7 +2194,7 @@ E prodotti derivati, purché il processo subito non aumenti il livello di allerg
 valutato dalla European Food Safety Authority (EFSA) per il prodotto di base dal quale
 sono derivati.
 
-62
+63
 
 Nuovo testo giusta il n. II dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 2025).
@@ -2228,7 +2231,7 @@ espressi come SO2;
 
 Caratterizzazione e pubblicità
 
-Allegato 263
+Allegato 264
 (art. 6 cpv. 2)
 
 Classi di ingredienti che è consentito indicare mediante la
@@ -2291,7 +2294,7 @@ alimentare
 «Erbe aromatiche» o «Miscela di erbe
 aromatiche »
 
-63
+64
 
 Nuovo testo giusta il n. II dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 2025).
@@ -2571,7 +2574,7 @@ caffé, miele e frutta;
 Caratterizzazione e pubblicità
 
 817.022.21
-Allegato 464
+Allegato 465
 (art. 28)
 
 Fattori di conversione per il calcolo del valore energetico
@@ -2620,7 +2623,7 @@ Eritritolo
 
 0 kJ/g corrispondono a 0 kcal/g
 
-64
+65
 
 Nuovo testo giusta il n. II dell'O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 2025).
@@ -2672,7 +2675,7 @@ Nome e indirizzo del destinatario:
 
 Caratterizzazione e pubblicità
 
-Allegato 665
+Allegato 666
 (art. 35a)
 
 Caratterizzazione di derrate alimentari contenenti liquirizia o
@@ -2727,7 +2730,7 @@ Il tenore di acido glicirrizinico, ingrediente naturale della liquirizia, si rif
 pronto al consumo oppure alla composizione del prodotto fornita dal fabbricante nelle
 indicazioni.
 
-65
+66
 
 Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4981).
@@ -2738,7 +2741,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI del 15 nov. 2006, in vigore dal 1°
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 766
+Allegato 767
 (art. 29c cpv. 2 e 29d cpv. 1)
 
 Indicazioni nutrizionali e condizioni per la loro applicazione
@@ -2775,7 +2778,7 @@ L’indicazione che una derrata alimentare è a basso contenuto di grassi e ogni
 indicazione che può avere lo stesso significato per il consumatore sono ammesse
 solo se il prodotto contiene non più di:
 
-66
+67
 
 42
 
@@ -2986,7 +2989,7 @@ prodotto simile.
 2 Per quanto concerne i micronutrienti è accettabile una differenza del 10 per cento
 
 rispetto alla dose giornaliera raccomandata secondo l’allegato 1 dell’ordinanza del
-DFI del 23 novembre 200567 sull’aggiunta di sostanze essenziali o fisiologicamente
+DFI del 23 novembre 200568 sull’aggiunta di sostanze essenziali o fisiologicamente
 utili a derrate alimentari.
 3 Per quanto concerne il sodio o il valore equivalente di sale è accettabile una diffe-
 
@@ -2996,7 +2999,7 @@ Leggero/Light
 
 può avere lo stesso significato per il consumatore sono soggette alle stesse condizioni fissate per il termine «ridotto».
 
-67
+68
 
 46
 
@@ -3020,7 +3023,7 @@ naturale» può essere inserito all’inizio dell’indicazione.
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 868
+Allegato 869
 (art. 29f cpv. 2, 29g cpv. 1 e 29h cpv. 2)
 
 Indicazioni sulla salute ammesse per vitamine e sali minerali,
@@ -3032,7 +3035,7 @@ nutritiva
 
 Indicazioni ammesse se la razione quotidiana contiene almeno il
 30 per cento del fabbisogno giornaliero (all. 1 e 3 dell’O del DFI
-del 23 nov. 200569 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari)
+del 23 nov. 200570 sull’aggiunta di sostanze essenziali o fisiologicamente utili a derrate alimentari)
 
 Vitamina A
 
@@ -3082,8 +3085,8 @@ Acido folico /Folacina Necessario per la formazione del sangue. Serve allo svilu
 del tubo neurale nel nascituro.
 Vitamina C
 
-68
 69
+70
 
 48
 

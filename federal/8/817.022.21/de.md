@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln (LKV)"
 short: "LKV"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20090525-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Lebensmitteln
 817.022.21
 
 (LKV)
-vom 23. November 2005 (Stand am 25. Mai 2009)
+vom 23. November 2005 (Stand am 1. April 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -561,8 +561,7 @@ c.
 
 in den übrigen Fällen: 1 g pro Kilogramm oder Liter genussfertiges Lebensmittel;
 
-d.17 im Falle von pflanzlichen Ölen und Fetten mit vollständig raffiniertem
-Erdnussöl: 1 g Erdnussöl pro Kilogramm oder Liter genussfertiges Lebensmittel.
+d.17 im Falle von pflanzlichen Ölen und Fetten mit vollständig raffiniertem Erdnussöl: 10 g Erdnussöl pro Kilogramm oder Liter genussfertiges Lebensmittel.
 4 Die verantwortliche Person muss belegen können, dass alle im Rahmen der Guten
 
 Herstellungspraxis gebotenen Massnahmen ergriffen wurden, um die unbeabsichtigten Vermischungen nach Absatz 3 zu vermeiden oder möglichst gering zu halten.
@@ -588,6 +587,10 @@ Grundsatz und Ausnahmen
 
 1 Die Menge einer Zutat muss angegeben werden, wenn die Zutat:
 
+17
+
+18
+
 a.
 
 in der Sachbezeichnung genannt ist (z.B. «Erdbeer-Joghurt», «Früchtesorbet», «Pizza mit Schinken»);
@@ -602,13 +605,9 @@ auf der Etikette, der Verpackung oder Umhüllung durch Worte, Bilder oder
 grafische Darstellungen hervorgehoben wird (z.B. «mit Butter zubereitet»,
 «mit Erdnüssen»).
 
-2 Absatz 1 gilt nicht:
-
-17
-18
-
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 2025).
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009 (AS 2009 2025).
+Fassung gemäss Ziff. I der V des EDI vom 17. März 2010, in Kraft seit 1. April 2010
+(AS 2010 975).
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2025).
 
@@ -617,6 +616,8 @@ Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
+
+2 Absatz 1 gilt nicht:
 
 a.
 
@@ -748,10 +749,6 @@ g.
 
 … 22
 
-h.
-
-Kaugummi und ähnlichen Erzeugnissen zum Kauen;
-
 SR 817.024.1
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4981).
@@ -765,6 +762,10 @@ Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 817.022.21
 
 Lebensmittel und Gebrauchsgegenstände
+
+h.
+
+Kaugummi und ähnlichen Erzeugnissen zum Kauen;
 
 i.
 
@@ -2064,6 +2065,7 @@ Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 2 Lebensmittel, die den Artikeln 29c–29i nicht entsprechen, dürfen noch bis zum
 31. März 2010 nach bisherigem Recht gekennzeichnet und angepriesen werden. Sie
 dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+2bis Die Geltungsdauer von Absatz 2 wird bis zum 31. Dezember 2010 verlängert.60
 3 Produkte mit bereits vor dem 1. Januar 2005 bestehenden Handelsmarken oder
 
 Markennamen, die den Änderungen vom 7. März 2008 dieser Verordnung nicht
@@ -2072,25 +2074,27 @@ entsprechen, dürfen noch bis zum 19. Januar 2022 nach bisherigem Recht an Konsu
 
 betroffenen Lebensmittel nach Anhang 1 gilt eine Übergangsfrist bis zum 31. März
 2009.
-
 58
 59
+60
 
 30
 
 AS 2006 4981
 AS 2008 1029
+Eingefügt durch Ziff. II der V des EDI vom 17. März 2010, in Kraft seit 1. April 2010
+(AS 2010 975).
 
 Kennzeichnung und Anpreisung
 
 817.022.21
 
-Übergangsbestimmung zur Änderung vom 11. Mai 200960
+Übergangsbestimmung zur Änderung vom 11. Mai 200961
 Lebensmittel, die den Änderungen vom 11. Mai 2009 dieser Verordnung nicht
 entsprechen, dürfen noch bis zum 31. Oktober 2011 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung
 der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-60
+61
 
 AS 2009 2025
 
@@ -2100,7 +2104,7 @@ AS 2009 2025
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 161
+Anhang 162
 (Art. 8 Abs. 1 und 8)
 
 Zutaten, die Allergien oder andere unerwünschte Reaktionen
@@ -2109,7 +2113,7 @@ Die folgenden Zutaten und die daraus hergestellten Erzeugnisse können Allergien
 oder andere unerwünschte Reaktionen auslösen und sind deshalb bei der Kennzeichnung immer anzugeben; vorbehalten bleibt Artikel 8 Absatz 7:
 1.
 
-61
+62
 
 32
 
@@ -2196,7 +2200,7 @@ Sellerie und daraus gewonnene Erzeugnisse;
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 262
+Anhang 263
 (Art. 6 Abs. 2)
 
 Klassen von Zutaten, die statt mit der Sachbezeichnung
@@ -2260,11 +2264,7 @@ ausmachen
 
 «Kräuter» oder «Kräutermischung»
 
-Grundstoffe jeder Art, die für die Herstellung der Kaumasse von Kaugummi
-
-«Kaumasse»
-
-62
+63
 
 34
 
@@ -2279,7 +2279,11 @@ Definition der Klasse
 
 Bezeichnung
 
+Grundstoffe jeder Art, die für die Herstellung der Kaumasse von Kaugummi
 verwendet werden
+
+«Kaumasse»
+
 Paniermehl jeglichen Ursprungs
 
 «Paniermehl»
@@ -2521,7 +2525,7 @@ Stoffe mit ausschliesslich süssem, saurem oder salzigem Geschmack.
 Kennzeichnung und Anpreisung
 
 817.022.21
-Anhang 463
+Anhang 464
 (Art. 28)
 
 Umrechnungsfaktoren zur Berechnung des Energiewerts
@@ -2570,7 +2574,7 @@ Erythrit
 
 0 kJ/g entspricht 0 kcal/g
 
-63
+64
 
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2025).
@@ -2621,7 +2625,7 @@ Name und Adresse des Empfängers:
 
 Kennzeichnung und Anpreisung
 
-Anhang 664
+Anhang 665
 (Art. 35a)
 
 Kennzeichnung von Lebensmitteln, die Süssholz (Lakritze)
@@ -2693,7 +2697,7 @@ Der Gehalt an Glycyrrhizinsäure, einem natürlichen Bestandteil von Süssholz o
 Lakritze, bezieht sich auf das konsumfertige oder gemäss Anweisungen des Herstellers
 rekonstituierte Erzeugnis.
 
-64
+65
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 15. Nov. 2006 (AS 2006 4981).
 Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
@@ -2705,7 +2709,7 @@ Fassung gemäss Ziff. II der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 765
+Anhang 766
 (Art. 29c Abs. 2 und 29d Abs. 1)
 
 Nährwertbezogene Angaben und Voraussetzungen
@@ -2747,7 +2751,7 @@ Fettarm
 Die Angabe, ein Lebensmittel sei fettarm, sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur
 zulässig, wenn das Produkt:
 
-65
+66
 
 42
 
@@ -2821,6 +2825,7 @@ hat, ist nur zulässig, wenn die Summe der gesättigten Fettsäuren und der Tran
 Cholesterinarm
 Die Angabe, ein Lebensmittel sei cholesterinarm, sowie jegliche Angabe, die für die
 Konsumentinnen und Konsumenten voraussichtlich dieselbe Bedeutung hat, ist nur
+
 43
 
 817.022.21
@@ -2965,10 +2970,10 @@ sowie jegliche Angabe, die für die Konsumentinnen und Konsumenten voraussichtli
 mindestens 30 % gegenüber einem vergleichbaren Produkt ausmacht.
 2 Für Mikronährstoffe ist ein 10-prozentiger Unterschied der empfohlenen Tages-
 
-dosen gemäss Anhang 1 der Verordnung des EDI vom 23. November 200566 über
+dosen gemäss Anhang 1 der Verordnung des EDI vom 23. November 200567 über
 den Zusatz essenzieller oder physiologisch nützlicher Stoffe zu Lebensmitteln zulässig.
 
-66
+67
 
 46
 
@@ -2999,7 +3004,7 @@ dieser Angabe der Ausdruck «von Natur aus/natürlich» vorangestellt werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 867
+Anhang 868
 (Art. 29f Abs. 2, 29g Abs. 1 und 29h Abs. 2)
 
 Zulässige gesundheitsbezogene Angaben für Vitamine
@@ -3010,7 +3015,7 @@ Nährstoff
 
 Zulässige Angaben, falls mindestens 30 % der empfohlenen
 Tagesdosen für Erwachsene in der Tagesration enthalten sind
-(Anhänge 1 und 3 der V des EDI vom 23. Nov. 200568 über den
+(Anhänge 1 und 3 der V des EDI vom 23. Nov. 200569 über den
 Zusatz essenzieller oder physiologisch nützlicher Stoffe zu
 Lebensmitteln)
 
@@ -3064,8 +3069,8 @@ Folsäure/Folacin
 Ist notwendig für die Blutbildung. Ist notwendig für die
 Entwicklung des Neuralrohres des ungeborenen Kindes.
 
-67
 68
+69
 
 48
 
