@@ -4,8 +4,8 @@ sr: "0.351.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/831_871_866"
 title: "Convenzione europea di assistenza giudiziaria in materia penale, del 20 aprile 1959"
 lang: "it"
-version: "2005-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20050912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20050912-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/831_871_866/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-831_871_866-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 27 settembre 19662
 Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966
 Entrata in vigore per la Svizzera il 20 marzo 1967
 
-(Stato 18 ottobre 2005)
+(Stato 1° aprile 2010)
 
 Preambolo
 I Governi firmatari, Membri del Consiglio d’Europa,
@@ -37,9 +37,8 @@ Titolo I
 Disposizioni generali
 
 Art. 14
-1. Le Parti Contraenti si obbligano ad accordarsi reciprocamente, secondo le
-disposizioni della presente Convenzione, l’assistenza giudiziaria più ampia possibile
-in qualsiasi procedura concernente reati, la cui repressione, al momento in cui l’assistenza giudiziaria è domandata, è di competenza delle autorità giudiziarie della Parte
+1. Le Parti Contraenti si obbligano ad accordarsi reciprocamente, secondo le disposizioni della presente Convenzione, l’assistenza giudiziaria più ampia possibile in
+qualsiasi procedura concernente reati, la cui repressione, al momento in cui l’assistenza giudiziaria è domandata, è di competenza delle autorità giudiziarie della Parte
 richiedente.
 2. La presente Convenzione non si applica all’esecuzione delle decisioni di arresto e
 di condanna nè ai reati militari che non costituiscono reati di diritto comune.
@@ -69,8 +68,8 @@ b.
 Assistenza giudiziaria
 
 se la Parte richiesta ritiene che l’esecuzione della domanda è di natura tale da
-nuocere alla sovranità, alla sicurezza, all’ordine pubblico o ad altri
-interessi essenziali del suo paese.
+nuocere alla sovranità, alla sicurezza, all’ordine pubblico o ad altri interessi
+essenziali del suo paese.
 
 Titolo II
 
@@ -81,9 +80,8 @@ Art. 3
 commissioni rogatorie relative a un affare penale che le saranno trasmesse dalle
 autorità giudiziarie della Parte richiedente e che hanno per oggetto di compiere atti
 istruttori o di comunicare mezzi di prova, inserti o documenti.
-2. Se la Parte richiedente desidera che i testimoni o i periti depongano sotto
-giuramento, essa ne farà espressa domanda e la Parte richiesta vi darà seguito se la
-legge del suo paese non vi si oppone.
+2. Se la Parte richiedente desidera che i testimoni o i periti depongano sotto giuramento, essa ne farà espressa domanda e la Parte richiesta vi darà seguito se la legge
+del suo paese non vi si oppone.
 3. La Parte richiesta potrà trasmettere soltanto copie o fotocopie certificate conformi
 degli inserti o dei documenti richiesti. Tuttavia, se la Parte richiedente domanda
 espressamente la trasmissione degli originali, sarà dato seguito alla domanda in tutta
@@ -120,17 +118,16 @@ reciprocità.
 
 Vedi tuttavia l’art. 2 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
 
-Convenzione europea
+Conv. europea
 
 0.351.1
 
 Art. 6
-1. La Parte richiedente potrà soprassedere alla consegna di oggetti, inserti o
-documenti, di cui è stata chiesta la trasmissione, se le sono necessari per una procedura penale in corso.
+1. La Parte richiedente potrà soprassedere alla consegna di oggetti, inserti o documenti, di cui è stata chiesta la trasmissione, se le sono necessari per una procedura
+penale in corso.
 2. Gli oggetti, come anche gli originali degli inserti e dei documenti, che saranno
 stati trasmessi in esecuzione di una commissione rogatoria, saranno restituiti il più
-presto possibile dalla Parte richiedente alla Parte richiesta, salvo che questa vi
-rinunci.
+presto possibile dalla Parte richiedente alla Parte richiesta, salvo che questa vi rinunci.
 
 Titolo III
 Consegna di atti procedurali e di decisioni giudiziarie comparsa di testi,
@@ -138,8 +135,7 @@ periti e persone perseguite
 Art. 7
 1. La Parte richiesta provvederà alla consegna degli atti procedurali e delle decisioni
 giudiziarie che le saranno trasmesse a questo scopo dalla Parte richiedente.
-La consegna potrà essere effettuata per semplice trasmissione dell’atto o della decisione al destinatario. Se la Parte richiedente ne fa espressa domanda, la Parte richiesta effettuerà la consegna in una delle forme previste nella sua legislazione per
-trasmissioni analoghe o in una forma speciale compatibile con la sua legislazione.
+La consegna potrà essere effettuata per semplice trasmissione dell’atto o della decisione al destinatario. Se la Parte richiedente ne fa espressa domanda, la Parte richiesta effettuerà la consegna in una delle forme previste nella sua legislazione per trasmissioni analoghe o in una forma speciale compatibile con la sua legislazione.
 2. La prova della consegna avverrà mediante una ricevuta datata e firmata dal destinatario o una dichiarazione della Parte richiesta accertante il fatto, la forma e la data
 della consegna. L’uno o l’altro di questi documenti sarà immediatamente trasmesso
 alla Parte richiedente. Su domanda di questa, la Parte richiesta preciserà se la consegna è stata effettuata conformemente alla sua legge. Se la consegna non ha avuto
@@ -150,13 +146,13 @@ che la citazione a comparire per una persona perseguita trovantesi sul suo terri
 sia trasmessa alle sue autorità entro un determinato termine prima della data stabilita
 per la comparsa. Tale termine sarà precisato nella detta dichiarazione e non potrà
 superare 50 giorni.
-Stabilendo la data di comparsa e trasmettendo la citazione, si terrà conto di tale
-termine.
+Stabilendo la data di comparsa e trasmettendo la citazione, si terrà conto di tale termine.
 Art. 8
 Il teste o il perito che non avrà ottemperato a una citazione a comparire, di cui è stata
 chiesta la trasmissione, non potrà essere sottoposto ad alcuna sanzione o misura di
-coercizione anche qualora la citazione contenesse comminatorie, salvo che si
-rechi poi spontaneamente sul territorio della Parte richiedente e che ivi sia regolarmente citato di nuovo.
+coercizione anche qualora la citazione contenesse comminatorie, salvo che si rechi
+poi spontaneamente sul territorio della Parte richiedente e che ivi sia regolarmente
+citato di nuovo.
 3
 
 0.351.1
@@ -170,9 +166,8 @@ saranno accordate secondo aliquote almeno uguali a quelle previste nelle tariffe
 regolamenti in vigore nel paese ove l’audizione deve aver luogo.
 Art. 10
 1. Se la Parte richiedente reputa che la comparsa personale di un teste o di un perito
-davanti alle sue autorità giudiziarie è particolarmente necessaria, essa ne farà
-menzione nella domanda di consegna della citazione e la Parte richiesta inviterà il
-teste o il perito a comparire.
+davanti alle sue autorità giudiziarie è particolarmente necessaria, essa ne farà menzione nella domanda di consegna della citazione e la Parte richiesta inviterà il teste o
+il perito a comparire.
 La Parte richiesta farà conoscere la risposta del teste o del perito alla Parte richiedente.
 2. Nel caso previsto al paragrafo 1 del presente articolo, la domanda o la citazione
 dovrà menzionare l’importo approssimativo delle indennità da versare e delle spese
@@ -181,10 +176,7 @@ di viaggio e di soggiorno da rimborsare.
 domanda le è presentata in tal senso. L’anticipo sarà menzionato sulla citazione e
 rimborsato dalla Parte richiedente.
 Art. 116
-1. Qualsiasi persona detenuta, di cui la Parte richiedente domanda la comparsa
-personale in qualità di teste o per un confronto, sarà trasferita temporaneamente sul
-territorio, ove l’audizione deve aver luogo, a condizione che sia riconsegnata nel
-termine indicato dalla Parte richiesta e riservate le disposizioni dell’articolo 12 nella
+1. Qualsiasi persona detenuta, di cui la Parte richiedente domanda la comparsa personale in qualità di teste o per un confronto, sarà trasferita temporaneamente sul territorio, ove l’audizione deve aver luogo, a condizione che sia riconsegnata nel termine indicato dalla Parte richiesta e riservate le disposizioni dell’articolo 12 nella
 misura in cui possano essere applicate.
 Il trasferimento potrà essere rifiutato:
 a.
@@ -202,8 +194,7 @@ se il suo trasferimento è suscettibile di prolungare la sua detenzione o
 
 d.
 
-se altre considerazioni imperative si oppongono al suo trasferimento nel
-territorio della Parte richiedente.
+se altre considerazioni imperative si oppongono al suo trasferimento nel territorio della Parte richiedente.
 
 2. Nel caso previsto al paragrafo precedente e riservate le disposizioni dell’articolo 2, il transito della persona detenuta attraverso il territorio di uno Stato terzo,
 Parte della presente Convenzione, sarà concesso su domanda corredata di tutti i
@@ -217,9 +208,9 @@ potrà rifiutare di accordare il transito ai suoi cittadini.
 
 Vedi tuttavia l’art. 3 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
 
-Convenzione europea
-
 0.351.1
+
+Conv. europea
 
 3. La persona trasferita dovrà restare in detenzione sul territorio della Parte richiedente e, dato il caso, sul territorio della Parte richiesta del transito, salvo che la Parte
 richiesta del trasferimento ne domandi la sua liberazione.
@@ -233,7 +224,8 @@ giudiziarie della Parte richiedente affinché risponda di fatti, per i quali è 
 perseguimento, non potrà essere perseguita, nè detenuta nè sottoposta ad alcun’altra
 limitazione della sua libertà personale per fatti o condanne anteriori alla sua partenza
 dal territorio della Parte richiesta e non indicati nella citazione.
-3. L’immunità prevista nel presente articolo cesserà quando il teste, il perito o la persona perseguita, avendo avuto la possibilità di lasciare il territorio della Parte
+3. L’immunità prevista nel presente articolo cesserà quando il teste, il perito o la
+persona perseguita, avendo avuto la possibilità di lasciare il territorio della Parte
 richiedente durante quindici giorni consecutivi dopo che la sua presenza non era più
 domandata dalle autorità giudiziarie, sarà nondimeno rimasto su questo territorio o
 vi sarà ritornato dopo averlo lasciato.
@@ -267,7 +259,7 @@ b.
 
 l’oggetto e il motivo della domanda;
 
-Vedi l’O del 1° dic. 1999 sul casellario giudiziale informatizzato (RS 331).
+Vedi l’O del 29 set. 2006 sul casellario giudiziale (RS 331).
 
 5
 
@@ -299,8 +291,8 @@ previste nel paragrafo 2 dell’articolo 13 saranno trasmesse dal Ministero di G
 della Parte richiedente al Ministero di Giustizia della Parte richiesta.
 4. Le domande d’assistenza giudiziaria, oltre quelle previste nei paragrafi 1 e 3 del
 presente articolo e segnatamente le domande d’inchiesta preliminare al perseguimento, potranno essere oggetto di trasmissione diretta fra le autorità giudiziarie.
-5. Nei casi in cui la trasmissione diretta è ammessa dalla presente Convenzione, essa
-potrà essere effettuata attraverso l’Organizzazione internazionale di Polizia
+5. Nei casi in cui la trasmissione diretta è ammessa dalla presente Convenzione,
+essa potrà essere effettuata attraverso l’Organizzazione internazionale di Polizia
 criminale (Interpol).
 6. Qualsiasi Parte Contraente potrà, al momento della firma della presente Convenzione o del deposito del suo strumento di ratificazione o di adesione, far sapere,
 mediante dichiarazione trasmessa al Segretario Generale del Consiglio d’Europa,
@@ -321,9 +313,9 @@ domande e degli atti allegati non sarà richiesta.
 Vedi tuttavia l’art. 4 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della
 Svizzera alla fine di detto Prot. (RS 0.351.12).
 
-Convenzione europea
-
 0.351.1
+
+Conv. europea
 
 2. Qualsiasi Parte Contraente potrà, al momento della firma o del deposito del suo
 strumento di ratificazione o di adesione, riservarsi, mediante dichiarazione trasmessa
@@ -338,16 +330,14 @@ Art. 17
 Gli atti e i documenti trasmessi in applicazione della presente Convenzione saranno
 esenti da qualsiasi formalità di legalizzazione.
 Art. 18
-Se l’autorità cui è diretta una domanda di assistenza è incompetente per darvi
-seguito, essa trasmetterà, d’ufficio, la domanda all’autorità competente del suo paese
-e, qualora la domanda sia stata trasmessa per la via diretta, ne informerà per la stessa
+Se l’autorità cui è diretta una domanda di assistenza è incompetente per darvi seguito, essa trasmetterà, d’ufficio, la domanda all’autorità competente del suo paese e,
+qualora la domanda sia stata trasmessa per la via diretta, ne informerà per la stessa
 via la Parte richiedente.
 Art. 19
 Qualsiasi rifiuto di assistenza giudiziaria sarà motivato.
 Art. 209
 Riservate le disposizioni dell’articolo 10, l’esecuzione delle domande di assistenza
-non darà luogo al rimborso di alcuna spesa, eccettuate quelle cagionate dall’intervento di periti sul territorio della Parte richiesta e dal trasferimento di persone
-detenute effettuato in applicazione dell’articolo 11.
+non darà luogo al rimborso di alcuna spesa, eccettuate quelle cagionate dall’intervento di periti sul territorio della Parte richiesta e dal trasferimento di persone detenute effettuato in applicazione dell’articolo 11.
 
 Titolo VI
 
@@ -357,8 +347,7 @@ Art. 21
 1. Qualsiasi denuncia trasmessa da una Parte Contraente in vista di perseguimenti
 davanti ai tribunali di un’altra Parte farà oggetto di comunicazioni fra i Ministeri di
 Giustizia. Tuttavia, le Parti Contraenti potranno usare della facoltà prevista nel paragrafo 6 dell’articolo 15.
-2. La Parte richiesta farà conoscere il seguito dato alla denuncia e, ove occorra,
-trasmetterà una copia della decisione presa.
+2. La Parte richiesta farà conoscere il seguito dato alla denuncia e, ove occorra, trasmetterà una copia della decisione presa.
 9
 
 Vedi tuttavia l’art. 5 del secondo Prot. add. dell’8 nov. 2001 (RS 0.351.12).
@@ -388,8 +377,8 @@ Titolo VIII Disposizioni finali
 Art. 23
 1. Qualsiasi Parte Contraente potrà, al momento della firma della presente Convenzione o del deposito del suo strumento di ratificazione o di adesione, esprimere una
 riserva circa una o più determinate disposizioni della Convenzione.
-2. Qualsiasi Parte Contraente, che avrà espresso una riserva, la ritirerà non appena le
-circostanze glielo permetteranno. Il ritiro delle riserve avverrà mediante notificazione al Segretario Generale del Consiglio d’Europa.
+2. Qualsiasi Parte Contraente, che avrà espresso una riserva, la ritirerà non appena
+le circostanze glielo permetteranno. Il ritiro delle riserve avverrà mediante notificazione al Segretario Generale del Consiglio d’Europa.
 3. Una Parte Contraente che avesse espresso una riserva su una disposizione della
 Convenzione potrà pretendere l’applicazione della stessa disposizione da un’altra
 Parte soltanto nella misura in cui l’ha accettata.
@@ -407,7 +396,7 @@ Contraenti.
 Vedi tuttavia l’art. 6 del secondo Prot. add. dell’8 nov. 2001 e le dichiarazioni della
 Svizzera alla fine di detto prot. (RS 0.351.12).
 
-Convenzione europea
+Conv. europea
 
 0.351.1
 
@@ -425,24 +414,22 @@ d’Europa.
 5. Mediante accordo diretto fra due o più Parti Contraenti, il campo d’applicazione
 della presente Convenzione potrà, alle condizioni stipulate in tale accordo, essere
 esteso a qualsiasi territorio d’una di queste Parti altro che quelli indicati nei paragrafi
-1, 2, 3 e 4 del presente articolo e di cui una delle Parti assicura le relazioni
-internazionali.
+1, 2, 3 e 4 del presente articolo e di cui una delle Parti assicura le relazioni internazionali.
 Art. 26
-1. Riservate le disposizioni del paragrafo 7 dell’articolo 15 e del paragrafo 3
-dell’articolo 16, la presente Convenzione abroga, per quanto concerne i territori cui è
+1. Riservate le disposizioni del paragrafo 7 dell’articolo 15 e del paragrafo 3 dell’articolo 16, la presente Convenzione abroga, per quanto concerne i territori cui è
 applicabile, le disposizioni dei trattati, convenzioni e accordi bilaterali che, fra le due
 Parti Contraenti, reggono l’assistenza giudiziaria in materia penale.
-2. Tuttavia, la presente Convenzione non concernerà gli obblighi derivanti dalle disposizioni di qualsiasi altra convenzione internazionale di natura bilaterale o multilaterale, di cui talune clausole reggono o reggeranno, in un settore determinato,
-l’assistenza giudiziaria su singoli punti.
+2. Tuttavia, la presente Convenzione non concernerà gli obblighi derivanti dalle
+disposizioni di qualsiasi altra convenzione internazionale di natura bilaterale o multilaterale, di cui talune clausole reggono o reggeranno, in un settore determinato, l’assistenza giudiziaria su singoli punti.
 3. Le Parti Contraenti potranno concludere fra esse accordi bilaterali o multilaterali
 relativi all’assistenza giudiziaria in materia penale soltanto per completare le disposizioni della presente Convenzione e per agevolare l’applicazione dei principi contenuti nella medesima.
-4. Quando, fra due o più Parti Contraenti, l’assistenza giudiziaria in materia penale si
-pratica sulla base di una legislazione uniforme o di un ordinamento particolare che
-prevede l’applicazione reciproca delle misure di assistenza giudiziaria sui loro
-territori rispettivi, queste Parti avranno la facoltà di regolare i loro rapporti reciproci
-in tale settore, fondandosi esclusivamente su questi sistemi, nonostante le disposizioni della presente Convenzione. Le Parti Contraenti, che escludono o escluderanno dai loro rapporti reciproci l’applicazione della presente convenzione,
-conformemente alle disposizioni di questo paragrafo, dovranno, a tale scopo,
-trasmettere una notificazione al Segretario Generale del Consiglio d’Europa.
+4. Quando, fra due o più Parti Contraenti, l’assistenza giudiziaria in materia penale
+si pratica sulla base di una legislazione uniforme o di un ordinamento particolare che
+prevede l’applicazione reciproca delle misure di assistenza giudiziaria sui loro territori rispettivi, queste Parti avranno la facoltà di regolare i loro rapporti reciproci in
+tale settore, fondandosi esclusivamente su questi sistemi, nonostante le disposizioni
+della presente Convenzione. Le Parti Contraenti, che escludono o escluderanno dai
+loro rapporti reciproci l’applicazione della presente convenzione, conformemente
+alle disposizioni di questo paragrafo, dovranno, a tale scopo, trasmettere una notificazione al Segretario Generale del Consiglio d’Europa.
 11
 
 La presente Conv. non è applicabile all’Algeria, avendo quest’ultima conseguito l’indipendenza (vf. la dichiarazione della Francia, che può essere consultare sul Sito Internet
@@ -467,12 +454,10 @@ Art. 28
 1. Il Comitato dei Ministri del Consiglio d’Europa potrà invitare qualsiasi Stato non
 membro del Consiglio ad aderire alla presente Convenzione. La risoluzione concernente tale invito dovrà essere approvata all’unanimità dei Membri del Consiglio
 aventi ratificato la Convenzione.
-2. L’adesione avverrà mediante il deposito, presso il Segretario Generale del
-Consiglio, di uno strumento di adesione, che esplicherà effetto 90 giorni dopo il suo
+2. L’adesione avverrà mediante il deposito, presso il Segretario Generale del Consiglio, di uno strumento di adesione, che esplicherà effetto 90 giorni dopo il suo
 deposito.
 Art. 29
-Qualsiasi Parte Contraente potrà, per quanto la concerne, disdire la presente
-Convenzione mediante notificazione trasmessa al Segretario Generale del Consiglio
+Qualsiasi Parte Contraente potrà, per quanto la concerne, disdire la presente Convenzione mediante notificazione trasmessa al Segretario Generale del Consiglio
 d’Europa. La notificazione esplicherà effetto sei mesi dopo la data del suo ricevimento da parte del Segretario Generale del Consiglio.
 Art. 30
 Il Segretario Generale del Consiglio d’Europa notificherà ai Membri del Consiglio e
@@ -482,8 +467,7 @@ al Governo di ciascuno Stato avente aderito alla presente Convenzione:
 
 a.
 
-i nomi dei firmatari e il deposito di ogni strumento di ratificazione o di
-adesione;
+i nomi dei firmatari e il deposito di ogni strumento di ratificazione o di adesione;
 
 b.
 
@@ -491,9 +475,8 @@ la data dell’entrata in vigore;
 
 c.
 
-qualsiasi notificazione ricevuta in applicazione delle disposizioni del paragrafo 1 dell’articolo 5, del paragrafo 3 dell’articolo 7, del paragrafo 6
-dell’articolo 15, del paragrafo 2 dell’articolo 16, dell’articolo 24, dei
-paragrafi 3 e 4 dell’articolo 25 e del paragrafo 4 dell’articolo 26;
+qualsiasi notificazione ricevuta in applicazione delle disposizioni del paragrafo 1 dell’articolo 5, del paragrafo 3 dell’articolo 7, del paragrafo 6 dell’articolo 15, del paragrafo 2 dell’articolo 16, dell’articolo 24, dei paragrafi 3
+e 4 dell’articolo 25 e del paragrafo 4 dell’articolo 26;
 
 d.
 
@@ -510,7 +493,7 @@ f.
 qualsiasi notificazione di disdetta ricevuta in applicazione delle disposizioni
 dell’articolo 29 e la data dalla quale essa esplica effetto.
 
-Convenzione europea
+Conv. europea
 
 0.351.1
 
@@ -528,7 +511,7 @@ firmatari e aderenti.
 
 Assistenza giudiziaria
 
-Campo d'applicazione il 12 settembre 2005
+Campo d'applicazione il 4 aprile 201012
 Stati partecipanti
 
 Ratifica
@@ -537,11 +520,12 @@ Adesione (A)
 Albania*
 Andorra*
 Armenia*
-Austria*
+Austria
 Azerbaigian*
-Belgio*
+Belgio
 Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica*
 Cipro*
 Croazia*
 Danimarca*
@@ -551,7 +535,7 @@ Francia*
 Georgia*
 Germania*
 Grecia*
-Irlanda* **
+Irlanda*
 Islanda*
 Israele*
 Italia*
@@ -562,21 +546,14 @@ Lussemburgo*
 Macedonia
 Malta*
 Moldova*
+Monaco*
+Montenegro*
 Norvegia*
 Paesi Bassi*
 Antille olandesi*
 Aruba*
 Polonia*
 Portogallo*
-Regno Unito*
-Guernesey
-Isola di Man
-Repubblica Ceca*
-Romania*
-Russia*
-Serbia e Montenegro*
-Slovacchia*
-Slovenia*
 
 4 aprile
 26 aprile
@@ -586,6 +563,7 @@ Slovenia*
 13 agosto
 25 aprile
 17 giugno
+15 aprile
 24 febbraio
 7 maggio
 13 settembre
@@ -606,21 +584,16 @@ Slovenia*
 28 luglio
 3 marzo
 4 febbraio
+19 marzo
+6 giugno
 14 marzo
 14 febbraio
 21 luglio
 21 luglio
 19 marzo
 27 settembre
-29 agosto
-27 settembre
-27 giugno
-15 aprile
-17 marzo
-10 dicembre
-30 settembre
-15 aprile
-19 luglio
+
+12
 
 12
 
@@ -634,6 +607,7 @@ Entrata in vigore
 1975
 2005
 1994
+1992
 2000
 1999
 1962
@@ -654,21 +628,14 @@ Entrata in vigore
 1999
 1994
 1998
+2007
+2006 S
 1962
 1969
 1993
 1993
 1996
 1994
-1991
-2002
-2003
-1992
-1999
-1999
-2002 A
-1992
-2001
 
 3 luglio
 25 luglio
@@ -678,6 +645,7 @@ Entrata in vigore
 11 novembre
 24 luglio
 14 settembre
+1° gennaio
 24 maggio
 5 agosto
 12 dicembre
@@ -698,21 +666,20 @@ Entrata in vigore
 26 ottobre
 1° giugno
 5 maggio
+17 giugno
+6 giugno
 12 giugno
 15 maggio
 21 luglio
 21 luglio
 17 giugno
 26 dicembre
-27 novembre
-20 gennaio
-8 ottobre
-1° gennaio
-15 giugno
-9 marzo
-29 dicembre
-1° gennaio
-17 ottobre
+
+Completa quelli in RU 1975 456 2271, 1976 1904, 1977 907, 1982 1309 2261,
+1983 1193, 1985 490, 1986 324, 1993 2059, 1995 3141, 1999 1354, 2003 636,
+2005 4761 e 2010 2259.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2000
 2005
@@ -722,6 +689,7 @@ Entrata in vigore
 1975
 2005
 1994
+1993
 2000
 1999
 1962
@@ -742,31 +710,34 @@ Entrata in vigore
 1999
 1994
 1998
+2007
+2006
 1962
 1969
 1993
 1993
 1996
 1994
-1991
-2003
-2003
-1993
-1999
-2000
-2002
-1993
-2001
 
 0.351.1
 
-Convenzione europea
+Conv. europea
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Regno Unito*
+Guernesey
+Isola di Man
+Jersey *
+Romania*
+Russia*
+San Marino*
+Serbia*
+Slovacchia*
+Slovenia*
 Spagna*
 Svezia*
 Svizzera*
@@ -774,6 +745,16 @@ Turchia
 Ucraina*
 Ungheria*
 
+29 agosto
+27 settembre
+27 giugno
+27 giugno
+17 marzo
+10 dicembre
+18 marzo
+30 settembre
+15 aprile
+19 luglio
 18 agosto
 1° febbraio
 20 dicembre
@@ -782,10 +763,19 @@ Ungheria*
 13 luglio
 
 *
-**
 
 Entrata in vigore
 
+1991
+2002
+2003
+2008
+1999
+1999
+2009
+2002 A
+1992
+2001
 1982
 1968
 1966
@@ -793,6 +783,16 @@ Entrata in vigore
 1998
 1993
 
+27 novembre
+20 gennaio
+8 ottobre
+2 ottobre
+15 giugno
+9 marzo
+16 giugno
+29 dicembre
+1° gennaio
+17 ottobre
 16 novembre
 1° maggio
 20 marzo
@@ -800,6 +800,16 @@ Entrata in vigore
 9 giugno
 11 ottobre
 
+1991
+2003
+2003
+2008
+1999
+2000
+2009
+2002
+1993
+2001
 1982
 1968
 1967
@@ -808,17 +818,19 @@ Entrata in vigore
 1993
 
 Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni e obiezioni, ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del
-Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera12
+Svizzera13
 Articolo 1.
 Il Consiglio federale svizzero dichiara che le autorità seguenti devono essere considerate autorità giudiziarie svizzere ai fini della convenzione:
 –
+
+13
+14
 
 i tribunali, le loro corti, camere o sezioni;
 
@@ -828,7 +840,7 @@ il Ministero pubblico della Confederazione;
 
 –
 
-l’Ufficio federale di giustizia13;
+l’Ufficio federale di giustizia14;
 
 –
 
@@ -836,23 +848,11 @@ le autorità abilitate dal diritto cantonale o federale a istruire cause penali,
 emettere decreti d’accusa e a prendere decisioni in un procedimento connesso a una causa penale. Per le considerevoli differenze di denominazione
 delle funzioni attribuite alle dette autorità, l’autorità competente confermerà
 espressamente, ogniqualvolta sia necessario, al momento di trasmettere una
-domanda di assistenza giudiziaria, che essa è un’autorità giudiziaria nel senso della convenzione.
-
-Articolo 2.
-a)
-
-12
-13
-
-La Svizzera si riserva il diritto di parimenti rifiutare l’assistenza giudiziaria
-quando l’atto motivante la domanda è oggetto, in Svizzera, di una procedura
-penale diretta contro lo stesso prevenuto o una decisione penale vi è stata
-
 Art. 3 del DF del 27 set. 1966 (RU 1967 866), del 4 giu. 1984 (RU 1986 322) e art. 1 del
 DF del 21 mar. 1996 (RU 1999 1351).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell'O del
-17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modificazione è stato tenuto
-conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto conto in
+tutto il presente testo.
 
 13
 
@@ -860,8 +860,16 @@ conto in tutto il presente testo.
 
 Assistenza giudiziaria
 
+domanda di assistenza giudiziaria, che essa è un’autorità giudiziaria nel senso della convenzione.
+Articolo 2.
+a)
+
+La Svizzera si riserva il diritto di parimenti rifiutare l’assistenza giudiziaria
+quando l’atto motivante la domanda è oggetto, in Svizzera, di una procedura
+penale diretta contro lo stesso prevenuto o una decisione penale vi è stata
 pronunciata, con la quale questo atto e questa colpa sono stati materialmente
 giudicati.
+
 b)
 
 La Svizzera si riserva inoltre il diritto di accordare l’assistenza giudiziaria, in
@@ -883,40 +891,36 @@ convenzione l’esecuzione di ogni commissione rogatoria esigente l’applicazio
 una qualsiasi misura coercitiva.
 Articolo 7 paragrafo 3. La Svizzera chiede che ogni domanda intesa alla consegna di
 una citazione per comparsa a un prevenuto trovantesi in Svizzera pervenga
-all’autorità svizzera, competente secondo l’articolo 15 paragrafo 4, al più tardi 30
-giorni prima della data stabilita per la comparsa.
+all’autorità svizzera, competente secondo l’articolo 15 paragrafo 4, al più tardi
+30 giorni prima della data stabilita per la comparsa.
 Articolo 11 paragrafo 3, articolo 13 paragrafo 1 e articolo 15 paragrafi 1 e 3. Il
 Consiglio federale svizzero dichiara che, nel senso di queste disposizioni, le autorità
 competenti in Svizzera sono le seguenti:
-1.
+1. L’Ufficio federale di giustizia del Dipartimento federale di giustizia e polizia, a
+Berna,
+a)
 
-L’Ufficio federale di giustizia del Dipartimento federale di giustizia e polizia, a Berna,
-a) per emettere il mandato d’arresto contro le persone detenute, che sono
-consegnate alle autorità svizzere in virtù dell’articolo 11 paragrafi 1 e 2
-della convenzione;
-b) per ricevere o trasmettere tutte le domande di assistenza giudiziaria
-emananti rispettivamente dall’estero o dalla Svizzera, di cui la convenzione prevede nell’articolo 15 la trasmissione da parte del ministero di
-giustizia della parte richiedente a quello della parte richiesta;
+per emettere il mandato d’arresto contro le persone detenute, che sono consegnate alle autorità svizzere in virtù dell’articolo 11 paragrafi 1 e 2 della
+convenzione;
 
-2.
+b)
 
-L’Ufficio federale di giustizia, a Berna,
+per ricevere o trasmettere tutte le domande di assistenza giudiziaria emananti
+rispettivamente dall’estero o dalla Svizzera, di cui la convenzione prevede
+nell’articolo 15 la trasmissione da parte del ministero di giustizia della parte
+richiedente a quello della parte richiesta;
+
+2. L’Ufficio federale di giustizia, a Berna,
 per presentare e ricevere le domande intese al rilascio di estratti del casellario giudiziale, secondo l’articolo 15 paragrafo 3 primo periodo.
-
-Articolo 12 paragrafo 3. Il Consiglio federale svizzero dichiara che, secondo l’opinione delle autorità svizzere, la condizione prescritta nell’articolo 12 paragrafo 3
-della convenzione per la fine dell’immunità è adempiuta – contrariamente a quella
-sancita nell’articolo 14 della convenzione europea di estradizione14 – soltanto se il
-
 14
 
-14
-
-RS 0.353.1
-
-Convenzione europea
+Conv. europea
 
 0.351.1
 
+Articolo 12 paragrafo 3. Il Consiglio federale svizzero dichiara che, secondo l’opinione delle autorità svizzere, la condizione prescritta nell’articolo 12 paragrafo 3
+della convenzione per la fine dell’immunità è adempiuta – contrariamente a quella
+sancita nell’articolo 14 della convenzione europea di estradizione15 – soltanto se il
 teste, il perito o il prevenuto in libertà non è impedito da alcun ostacolo giuridico o
 pratico di lasciare liberamente il territorio dello Stato richiedente.
 Articolo 13 paragrafo 2. Inteso che ogni persona può farsi rilasciare estratti del suo
@@ -931,6 +935,10 @@ Articolo 16 paragrafo 2. La Svizzera chiede che tutte le domande di assistenza
 giudiziaria trasmesse alle sue autorità e i loro allegati, eccettuate le domande intese
 alla consegna di citazioni per comparsa, siano corredate di una traduzione in lingua
 tedesca, francese o italiana, se esse non sono redatte in una di queste lingue.
+
+15
+
+RS 0.353.1
 
 15
 
