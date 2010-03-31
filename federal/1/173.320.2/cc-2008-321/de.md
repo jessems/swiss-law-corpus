@@ -5,402 +5,239 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/321"
 title: "Reglement vom 21. Februar 2008 über die Kosten und Entschädigungen vor dem Bundesverwaltungsgericht (VGKE)"
 short: "VGKE"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-321-20080601-de-pdf-a.pdf"
-format: "pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/321/20100401/de/xml/fedlex-data-admin-ch-eli-cc-2008-321-20100401-de-xml-5.xml"
+format: "akn"
 ---
 
-Reglement
-über die Kosten und Entschädigungen
-vor dem Bundesverwaltungsgericht
-
 173.320.2
+
+Reglement <br>über die Kosten und Entschädigungen <br>vor dem Bundesverwaltungsgericht
 
 (VGKE)
-vom 21. Februar 2008 (Stand am 1. Juni 2008)
 
-Das Bundesverwaltungsgericht,
-gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
-17. Juni 20051 (VGG),
+vom 21. Februar 2008 (Stand am 1. April 2010)
+
+Das Bundesverwaltungsgericht (BVGer),
+
+gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^1] (VGG),
+
 erlässt folgendes Reglement:
 
-1. Kapitel: Kosten
-Art. 1
+# 1. Kapitel: Kosten
 
-Verfahrenskosten
+###### Art. 1 Verfahrenskosten
 
-1 Die Kosten der Verfahren vor dem Bundesverwaltungsgericht (Gericht) setzen sich
+<sup>1</sup> Die Kosten der Verfahren vor dem Bundesverwaltungsgericht (Gericht) setzen sich zusammen aus der Gerichtsgebühr und den Auslagen.
 
-zusammen aus der Gerichtsgebühr und den Auslagen.
-2 Mit der Gerichtsgebühr sind die Kosten für das Kopieren von Rechtsschriften und
+<sup>2</sup> Mit der Gerichtsgebühr sind die Kosten für das Kopieren von Rechtsschriften und der für Dienstleistungen normalerweise anfallende Verwaltungsaufwand wie Personal-, Raum- und Materialkosten sowie Post-, Telefon- und Telefaxspesen abgegolten.
 
-der für Dienstleistungen normalerweise anfallende Verwaltungsaufwand wie Personal-, Raum- und Materialkosten sowie Post-, Telefon- und Telefaxspesen abgegolten.
-3 Auslagen sind insbesondere die Kosten für Übersetzungen und für die Beweis-
+<sup>3</sup> Auslagen sind insbesondere die Kosten für Übersetzungen und für die Beweiserhebung. Die Kosten für Übersetzungen werden nicht verrechnet, wenn es sich um Übersetzungen zwischen Amtssprachen handelt.
 
-erhebung. Die Kosten für Übersetzungen werden nicht verrechnet, wenn es sich um
-Übersetzungen zwischen Amtssprachen handelt.
-Art. 2
+###### Art. 2 Bemessung der Gerichtsgebühr
 
-Bemessung der Gerichtsgebühr
+<sup>1</sup> Die Gerichtsgebühr bemisst sich nach Umfang und Schwierigkeit der Streitsache, Art der Prozessführung und finanzieller Lage der Parteien. Vorbehalten bleiben spezialgesetzliche Kostenregelungen.
 
-1 Die Gerichtsgebühr bemisst sich nach Umfang und Schwierigkeit der Streitsache,
+<sup>2</sup> Das Gericht kann bei der Bestimmung der Gerichtsgebühr über die Höchstbeträge nach den Artikeln 3 und 4 hinausgehen, wenn besondere Gründe, namentlich mutwillige Prozessführung oder ausserordentlicher Aufwand, es rechtfertigen.[^2]
 
-Art der Prozessführung und finanzieller Lage der Parteien. Vorbehalten bleiben
-spezialgesetzliche Kostenregelungen.
-2 Bei
+<sup>3</sup> Bei wenig aufwändigen Entscheiden über vorsorgliche Massnahmen, Ausstand, Wiederherstellung der Frist, Revision oder Erläuterung sowie bei Beschwerden gegen Zwischenentscheide kann die Gerichtsgebühr herabgesetzt werden. Der Mindestbetrag nach Artikel 3 oder 4 darf nicht unterschritten werden.
 
-mutwilliger Prozessführung kann die Gerichtsgebühr erhöht werden. Der
-Höchstbetrag nach Artikel 3 oder 4 darf nicht überschritten werden.
-
-3 Bei wenig aufwändigen Entscheiden über vorsorgliche Massnahmen, Ausstand,
-
-Wiederherstellung der Frist, Revision oder Erläuterung sowie bei Beschwerden
-gegen Zwischenentscheide kann die Gerichtsgebühr herabgesetzt werden. Der
-Mindestbetrag nach Artikel 3 oder 4 darf nicht unterschritten werden.
-
-AS 2008 2209
-1
-SR 173.32
-
-1
-
-173.320.2
-Art. 3
-
-Eidgenössische richterliche Behörden
-
-Gerichtsgebühr in Streitigkeiten ohne Vermögensinteresse
+###### Art. 3 Gerichtsgebühr in Streitigkeiten ohne Vermögensinteresse
 
 In Streitigkeiten ohne Vermögensinteresse beträgt die Gerichtsgebühr:
-a.
 
-bei einzelrichterlicher Streiterledigung: 200–3000 Franken;
+- a. bei einzelrichterlicher Streiterledigung: 200–3000 Franken;
+- b. in den übrigen Fällen: 200–5000 Franken.
 
-b.
-
-in den übrigen Fällen: 200–5000 Franken.
-
-Art. 4
-
-Gerichtsgebühr in Streitigkeiten mit Vermögensinteresse
+###### Art. 4[^3] Gerichtsgebühr in Streitigkeiten mit Vermögensinteresse
 
 In Streitigkeiten mit Vermögensinteresse beträgt die Gerichtsgebühr:
-Streitwert in Franken
 
-Gebühr in Franken
+| Streitwert in Franken | Gebühr in Franken |  |  |  |
+|---|---|---|---|---|
+| 0 | – | 010 000 |  | 200– 5 000 |
+| 10 000 | – | 020 000 |  | 500– 5 000 |
+| 20 000 | – | 50 000 |  | 1 000– 5 000 |
+| 50 000 | – | 100 000 |  | 1 500– 7 000 |
+| 100 000 | – | 200 000 |  | 2 000–10 000 |
+| 200 000 | – | 500 000 |  | 3 000–14 000 |
+| 500 000 | – | 1 000 000 |  | 5 000–20 000 |
+| 1 000 000 | – | 5 000 000 |  | 7 000–40 000 |
+| über 5 000 000 |  | 15 000–50 000 |  |  |
 
-0 – 010 000
-10 000 – 020 000
-20 000 – 50 000
-50 000 – 100 000
-100 000 – 200 000
-200 000 – 500 000
-500 000 – 1 000 000
-1 000 000 – 5 000 000
-über 5 000 000
+###### Art. 5 Kosten bei gegenstandslosen Verfahren
 
-Art. 5
+Wird ein Verfahren gegenstandslos, so werden die Verfahrenskosten in der Regel jener Partei auferlegt, deren Verhalten die Gegenstandslosigkeit bewirkt hat. Ist das Verfahren ohne Zutun der Parteien gegenstandslos geworden, so werden die Kosten auf Grund der Sachlage vor Eintritt des Erledigungsgrunds festgelegt.
 
-200– 5 000
-500– 5 000
-1 000– 5 000
-1 500– 5 000
-2 000– 8 000
-3 000–12 000
-5 000–20 000
-7 000–40 000
-15 000–50 000
+###### Art. 6 Verzicht auf Verfahrenskosten
 
-Kosten bei gegenstandslosen Verfahren
+Die Verfahrenskosten können einer Partei, der keine unentgeltliche Rechtspflege im Sinne von Artikel 65 des Bundesgesetzes vom 20. Dezember 1968[^4] über das Verwaltungsverfahren gewährt wird, ganz oder teilweise erlassen werden, wenn:
 
-Wird ein Verfahren gegenstandslos, so werden die Verfahrenskosten in der Regel
-jener Partei auferlegt, deren Verhalten die Gegenstandslosigkeit bewirkt hat. Ist das
-Verfahren ohne Zutun der Parteien gegenstandslos geworden, so werden die Kosten
-auf Grund der Sachlage vor Eintritt des Erledigungsgrunds festgelegt.
-Art. 6
+- a.[^5] ein Rechtsmittel ohne erheblichen Aufwand für das Gericht durch Rückzug oder Vergleich erledigt wird;
+- b. andere Gründe in der Sache oder in der Person der Partei es als unverhältnismässig erscheinen lassen, sie ihr aufzuerlegen.
 
-Verzicht auf Verfahrenskosten
+###### Art. 6a[^6] Parteienmehrheit
 
-Die Verfahrenskosten können einer Partei, der keine unentgeltliche Rechtspflege im
-Sinne von Artikel 65 des Bundesgesetzes vom 20. Dezember 19682 über das Verwaltungsverfahren gewährt wird, ganz oder teilweise erlassen werden, wenn:
+Mehrere Personen haben die ihnen gemeinsam auferlegten Verfahrenskosten, wenn nichts anderes bestimmt ist, zu gleichen Teilen und unter solidarischer Haftung zu tragen.
 
-2
+# 2. Kapitel: Entschädigungen
 
-2
+## 1. Abschnitt: Entschädigungen an Parteien und amtliche Vertreter und Vertreterinnen
 
-a.
+###### Art. 7 Grundsatz
 
-ein Rechtsmittel ohne erheblichen Aufwand für das Gericht durch Rückzug
-erledigt wird;
+<sup>1</sup> Obsiegende Parteien haben Anspruch auf eine Parteientschädigung für die ihnen erwachsenen notwendigen Kosten.
 
-b.
+<sup>2</sup> Obsiegt die Partei nur teilweise, so ist die Parteientschädigung entsprechend zu kürzen.
 
-andere Gründe in der Sache oder in der Person der Partei es als unverhältnismässig erscheinen lassen, sie ihr aufzuerlegen.
+<sup>3</sup> Keinen Anspruch auf Parteientschädigung haben Bundesbehörden und, in der Regel, andere Behörden, die als Parteien auftreten.
 
-SR 172.021
+<sup>4</sup> Sind die Kosten verhältnismässig gering, so kann von einer Parteientschädigung abgesehen werden.
 
-Kosten und Entschädigungen vor dem BVGer
+<sup>5</sup> Artikel 6*a* ist sinngemäss anwendbar.[^7]
 
-173.320.2
+###### Art. 8[^8] Parteientschädigung
 
-2. Kapitel: Entschädigungen
-1. Abschnitt:
-Entschädigungen an Parteien und amtliche Vertreter und
-Vertreterinnen
-Art. 7
+<sup>1</sup> Die Parteientschädigung umfasst die Kosten der Vertretung sowie allfällige weitere Auslagen der Partei.
 
-Grundsatz
+<sup>2</sup> Unnötiger Aufwand wird nicht entschädigt.
 
-1 Obsiegende Parteien haben Anspruch auf eine Parteientschädigung für die ihnen
+###### Art. 9 Kosten der Vertretung
 
-erwachsenen notwendigen Kosten.
-2 Obsiegt die Partei nur teilweise, so ist die Parteientschädigung entsprechend zu
+<sup>1</sup>
 
-kürzen.
-3 Keinen
+Die Kosten der Vertretung umfassen:
 
-Anspruch auf Parteientschädigung haben Bundesbehörden und, in der
-Regel, andere Behörden, die als Parteien auftreten.
+- a. das Anwaltshonorar oder die Entschädigung für eine nichtanwaltliche berufsmässige Vertretung;
+- b.[^9] die Auslagen, namentlich die Kosten für das Kopieren von Schriftstücken, die Reise-, Verpflegungs- und Unterkunftskosten, die Porti und die Telefonspesen;
+- c.[^10] die Mehrwertsteuer für die Entschädigungen nach den Buchstaben a und b, soweit eine Steuerpflicht besteht und die Mehrwertsteuer nicht bereits berücksichtigt wurde.
 
-4 Sind die Kosten verhältnismässig gering, so kann von einer Parteientschädigung
+<sup>2</sup> Keine Entschädigung ist geschuldet, wenn der Vertreter oder die Vertreterin in einem Arbeitsverhältnis zur Partei steht.
 
-abgesehen werden.
-Art. 8
+###### Art. 10 Anwaltshonorar und Entschädigung für nichtanwaltliche <br>berufsmässige Vertretung
 
-Parteientschädigung
+<sup>1</sup> Das Anwaltshonorar und die Entschädigung für eine nichtanwaltliche berufsmässige Vertretung werden nach dem notwendigen Zeitaufwand des Vertreters oder der Vertreterin bemessen.
 
-Die Parteientschädigung umfasst die Kosten der Vertretung sowie allfällige weitere
-notwendige Auslagen der Partei.
-Art. 9
+<sup>2</sup> Der Stundenansatz beträgt für Anwälte und Anwältinnen mindestens 200 und höchstens 400 Franken, für nichtanwaltliche Vertreter und Vertreterinnen mindestens 100 und höchstens 300 Franken. In diesen Stundenansätzen ist die Mehrwertsteuer nicht enthalten.
 
-Kosten der Vertretung
+<sup>3</sup> Bei Streitigkeiten mit Vermögensinteresse kann das Anwaltshonorar oder die Entschädigung für eine nichtanwaltliche berufsmässige Vertretung angemessen erhöht werden.
 
-1 Die Kosten der Vertretung umfassen:
+###### Art. 11[^11] Auslagen der Vertretung
 
-a.
+<sup>1</sup>
 
-das Anwaltshonorar oder die Entschädigung für eine nichtanwaltliche
-berufsmässige Vertretung;
+Die Spesen werden aufgrund der tatsächlichen Kosten ausbezahlt. Dabei werden höchstens vergütet:
 
-b.
+- a. für Reisen: die Kosten für die Benützung der öffentlichen Verkehrsmittel in der ersten Klasse;
+- b. für Flugreisen aus dem Ausland: ein kostengünstiges Arrangement der Economy-Klasse;
+- c. für Mittag- und Nachtessen: je 25 Franken;
+- d. für Übernachtungen einschliesslich Frühstück: 170 Franken pro Nacht.
 
-den Ersatz von Auslagen, namentlich der Kosten für das Kopieren von
-Schriftstücken, der Reise- und Verpflegungskosten, Porti und Telefonspesen;
+<sup>2</sup> Anstelle der Bahnkosten kann ausnahmsweise, insbesondere bei erheblicher Zeitersparnis, für die Benutzung des privaten Motorfahrzeuges eine Entschädigung ausgerichtet werden. Der Kilometeransatz richtet sich nach Artikel 46 der Verordnung des EFD vom 6. Dezember 2001<sup>[^12]</sup> zur Bundespersonalverordnung.
 
-c.
+<sup>3</sup> Anstelle der tatsächlichen Kosten nach den Absätzen 1 und 2 kann ein angemessener Pauschalbetrag vergütet werden, wenn besondere Verhältnisse es rechtfertigen.
 
-den Ersatz der Mehrwertsteuer für die Entschädigungen nach den Buchstaben a und b, soweit eine Steuerpflicht besteht und die Mehrwertsteuer
-nicht bereits berücksichtigt wurde.
+<sup>4</sup> Für Kopien können 50 Rappen pro Seite berechnet werden.
 
-2 Keine Entschädigung ist geschuldet, wenn der Vertreter oder die Vertreterin in
+###### Art. 12[^13] Amtlich bestellte Anwältinnen und Anwälte
 
-einem Arbeitsverhältnis zur Partei steht.
-Art. 10
+Für amtlich bestellte Anwältinnen und Anwälte sind die Artikel 8‒11 sinngemäss anwendbar.
 
-Anwaltshonorar und Entschädigung für nichtanwaltliche
-berufsmässige Vertretung
-
-1 Das Anwaltshonorar und die Entschädigung für eine nichtanwaltliche berufsmäs-
-
-sige Vertretung werden nach dem notwendigen Zeitaufwand des Vertreters oder der
-Vertreterin bemessen.
-2 Der
-
-Stundenansatz beträgt für Anwälte und Anwältinnen mindestens 200 und
-höchstens 400 Franken, für nichtanwaltliche Vertreter und Vertreterinnen mindestens 100 und höchstens 300 Franken. In diesen Stundenansätzen ist die Mehrwertsteuer nicht enthalten.
-3
-
-173.320.2
-
-Eidgenössische richterliche Behörden
-
-3 Bei
-
-Streitigkeiten mit Vermögensinteresse kann das Anwaltshonorar oder die
-Entschädigung für eine nichtanwaltliche berufsmässige Vertretung angemessen
-erhöht werden.
-Art. 11
-
-Auslagen der Vertretung
-
-1 Die Spesen werden auf Grund der tatsächlichen Kosten ausbezahlt. Dabei werden
-
-höchstens vergütet:
-a.
-
-für Reisen: die Kosten für die Benützung der öffentlichen Verkehrsmittel in
-der ersten Klasse;
-
-b.
-
-für Mittag- und Nachtessen: je 25 Franken.
-
-2 Für Kopien können 50 Rappen pro Seite berechnet werden.
-
-Art. 12
-
-Amtlich bestellte Anwälte und Anwältinnen
-
-Für amtlich bestellte Anwälte und Anwältinnen gelten die gleichen Ansätze wie für
-die vertragliche Vertretung.
-Art. 13
-
-Weitere notwendige Auslagen der Partei
+###### Art. 13 Weitere notwendige Auslagen der Partei
 
 Als weitere notwendige Auslagen der Partei werden ersetzt:
-a.
 
-die Spesen der Partei, soweit sie 100 Franken übersteigen;
+- a.[^14] die Spesen der Partei im Umfang von Artikel 11 Absätze 1–4, soweit sie 100 Franken übersteigen;
+- b. der Verdienstausfall der Partei, soweit er einen Tagesverdienst übersteigt und die Partei in bescheidenen finanziellen Verhältnissen lebt.
 
-b.
+###### Art. 14 Festsetzung der Parteientschädigung
 
-der Verdienstausfall der Partei, soweit er einen Tagesverdienst übersteigt
-und die Partei in bescheidenen finanziellen Verhältnissen lebt.
+<sup>1</sup> Die Parteien, die Anspruch auf Parteientschädigung erheben, und die amtlich bestellten Anwälte und Anwältinnen haben dem Gericht vor dem Entscheid eine detaillierte Kostennote einzureichen.
 
-Art. 14
+<sup>2</sup> Das Gericht setzt die Parteientschädigung und die Entschädigung für die amtlich bestellten Anwälte und Anwältinnen auf Grund der Kostennote fest. Wird keine Kostennote eingereicht, so setzt das Gericht die Entschädigung auf Grund der Akten fest.
 
-Festsetzung der Parteientschädigung
+###### Art. 15 Parteientschädigung bei gegenstandslosen Verfahren
 
-1 Die
+Wird ein Verfahren gegenstandslos, so prüft das Gericht, ob eine Parteientschädigung zuzusprechen ist. Für die Festsetzung der Parteientschädigung gilt Artikel 5 sinngemäss.
 
-Parteien, die Anspruch auf Parteientschädigung erheben, und die amtlich
-bestellten Anwälte und Anwältinnen haben dem Gericht vor dem Entscheid eine
-detaillierte Kostennote einzureichen.
+## 2. Abschnitt: Entschädigungen an Zeugen und Zeuginnen sowie Auskunftspersonen
 
-2 Das Gericht setzt die Parteientschädigung und die Entschädigung für die amtlich
+###### Art. 16 Grundsatz
 
-bestellten Anwälte und Anwältinnen auf Grund der Kostennote fest. Wird keine
-Kostennote eingereicht, so setzt das Gericht die Entschädigung auf Grund der Akten
-fest.
-Art. 15
+Zeugen und Zeuginnen haben Anspruch auf ein Zeugengeld und auf Ersatz der belegten notwendigen Auslagen.
 
-Parteientschädigung bei gegenstandslosen Verfahren
+###### Art. 17 Zeugengeld
 
-Wird ein Verfahren gegenstandslos, so prüft das Gericht, ob eine Parteientschädigung zuzusprechen ist. Für die Festsetzung der Parteientschädigung gilt Artikel 5
-sinngemäss.
+<sup>1</sup>
 
-4
+Zeugen und Zeuginnen erhalten ein Zeugengeld von:
 
-Kosten und Entschädigungen vor dem BVGer
+- a. 30–100 Franken, wenn die Inanspruchnahme einschliesslich der notwendigen Reisezeit nicht länger als einen halben Tag dauert;
+- b. 50–150 Franken pro Tag, wenn die Inanspruchnahme länger dauert.
 
-173.320.2
+<sup>2</sup> Für Erwerbsausfall beträgt die Entschädigung in der Regel 25–150 Franken pro Stunde. Wenn besondere Verhältnisse es rechtfertigen, kann der tatsächliche Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erwerbsausfall wird nicht berücksichtigt.
 
-2. Abschnitt:
-Entschädigungen an Zeugen und Zeuginnen sowie Auskunftspersonen
-Art. 16
+###### Art. 18 Auslagen
 
-Grundsatz
+<sup>1</sup> Die Entschädigung für Spesen richtet sich nach Artikel 11 Absätze 1–3.[^15]
 
-Zeugen und Zeuginnen haben Anspruch auf ein Zeugengeld und auf Ersatz der
-belegten notwendigen Auslagen.
-Art. 17
+<sup>2</sup> Muss ein Zeuge oder eine Zeugin wegen Krankheit, Gebrechens, Alters oder anderer Gründe ein besonderes Transportmittel in Anspruch nehmen, so sind die dafür erforderlichen Auslagen zu ersetzen.
 
-Zeugengeld
+<sup>3</sup> Muss ein Zeuge oder eine Zeugin wegen besonderer Umstände begleitet werden, so hat die Begleitung Anspruch auf die gleiche Entschädigung wie Zeugen und Zeuginnen.
 
-1 Zeugen und Zeuginnen erhalten ein Zeugengeld von:
+###### Art. 19 Entschädigung an Auskunftspersonen
 
-a.
+Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind, werden wie Zeugen und Zeuginnen entschädigt.
 
-30–100 Franken, wenn die Inanspruchnahme einschliesslich der notwendigen Reisezeit nicht länger als einen halben Tag dauert;
+## 3. Abschnitt: Entschädigung an Sachverständige, Dolmetscher und Dolmetscherinnen sowie Übersetzer und Übersetzerinnen
 
-b.
+###### Art. 20 Entschädigung an Sachverständige
 
-50–150 Franken pro Tag, wenn die Inanspruchnahme länger dauert.
+<sup>1</sup> Vom Gericht beauftragte Sachverständige werden nach Aufwand entschädigt.
 
-2 Für Erwerbsausfall beträgt die Entschädigung in der Regel 25–150 Franken pro
+<sup>2</sup> Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Leistung, bei freiberuflich tätigen Sachverständigen in der Regel nach den branchenüblichen Ansätzen oder nach Vereinbarung.
 
-Stunde. Wenn besondere Verhältnisse es rechtfertigen, kann der tatsächliche
-Erwerbsausfall entschädigt werden. Ausserordentlich hoher Erwerbsausfall wird
-nicht berücksichtigt.
-Art. 18
+<sup>3</sup> Die Entschädigung wird auf Grund der von der sachverständigen Person eingereichten Kostennote festgesetzt.
 
-Auslagen
+<sup>4</sup> Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschädigungen vergütet.
 
-1 Die Entschädigung für Spesen richtet sich nach Artikel 11 Absatz 1.
-2 Muss
+<sup>5</sup> Das Gericht kann vor Erteilung des Gutachterauftrags einen Kostenvoranschlag verlangen.
 
-ein Zeuge oder eine Zeugin wegen Krankheit, Gebrechens, Alters oder
-anderer Gründe ein besonderes Transportmittel in Anspruch nehmen, so sind die
-dafür erforderlichen Auslagen zu ersetzen.
+<sup>6</sup> Ist nichts anderes vereinbart, so richtet sich die Entschädigung für Auslagen und Spesen nach Artikel 11.
 
-3 Muss ein Zeuge oder eine Zeugin wegen besonderer Umstände begleitet werden,
+###### Art. 21 Entschädigung an Dolmetscher und Dolmetscherinnen <br>sowie Übersetzer und Übersetzerinnen
 
-so hat die Begleitung Anspruch auf die gleiche Entschädigung wie Zeugen und
-Zeuginnen.
-Art. 19
+<sup>1</sup> Dolmetscher und Dolmetscherinnen werden in der Regel mit 60–120 Franken pro Stunde entschädigt. Der Ansatz richtet sich nach der Ausbildung und der beruflichen Erfahrung.
 
-Entschädigung an Auskunftspersonen
+<sup>2</sup> Übersetzer und Übersetzerinnen werden nach den branchenüblichen Ansätzen entschädigt.
 
-Auskunftspersonen oder andere Dritte, die von Beweismassnahmen betroffen sind,
-werden wie Zeugen und Zeuginnen entschädigt.
+<sup>3</sup> Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschädigungen vergütet.
 
-3. Abschnitt:
-Entschädigung an Sachverständige, Dolmetscher und
-Dolmetscherinnen sowie Übersetzer und Übersetzerinnen
-Art. 20
+<sup>4</sup> Ist nichts anderes vereinbart, so richtet sich die Entschädigung für Auslagen und Spesen nach Artikel 11.
 
-Entschädigung an Sachverständige
+# 3. Kapitel: Schlussbestimmungen
 
-1 Vom Gericht beauftragte Sachverständige werden nach Aufwand entschädigt.
-2 Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwie-
+###### Art. 22 Aufhebung bisherigen Rechts
 
-rigkeit der Leistung, bei freiberuflich tätigen Sachverständigen in der Regel nach
-den branchenüblichen Ansätzen oder nach Vereinbarung.
+Das Reglement vom 11. Dezember 2006[^16] über Kosten und Entschädigungen vor dem Bundesverwaltungsgericht wird aufgehoben.
 
-5
-
-173.320.2
-
-Eidgenössische richterliche Behörden
-
-3 Die Entschädigung wird auf Grund der von der sachverständigen Person einge-
-
-reichten Kostennote festgesetzt.
-4 Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschä-
-
-digungen vergütet.
-5 Das Gericht kann vor Erteilung des Gutachterauftrags einen Kostenvoranschlag
-
-verlangen.
-6 Ist nichts anderes vereinbart, so richtet sich die Entschädigung für Auslagen und
-
-Spesen nach Artikel 11.
-Art. 21
-
-Entschädigung an Dolmetscher und Dolmetscherinnen
-sowie Übersetzer und Übersetzerinnen
-
-1 Dolmetscher und Dolmetscherinnen werden in der Regel mit 60–120 Franken pro
-
-Stunde entschädigt. Der Ansatz richtet sich nach der Ausbildung und der beruflichen
-Erfahrung.
-2 Übersetzer
-
-und Übersetzerinnen werden nach den branchenüblichen Ansätzen
-
-entschädigt.
-3 Besteht eine Steuerpflicht, so wird die Mehrwertsteuer zusätzlich zu den Entschä-
-
-digungen vergütet.
-4 Ist nichts anderes vereinbart, so richtet sich die Entschädigung für Auslagen und
-
-Spesen nach Artikel 11.
-
-3. Kapitel: Schlussbestimmungen
-Art. 22
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 11. Dezember 20063 über Kosten und Entschädigungen vor
-dem Bundesverwaltungsgericht wird aufgehoben.
-Art. 23
-
-Inkrafttreten
+###### Art. 23 Inkrafttreten
 
 Dieses Reglement tritt am 1. Juni 2008 in Kraft.
 
-3
-
-6
-
-[AS 2006 5305]
+[^1]: SR 173.32
+[^2]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^3]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^4]: SR 172.021
+[^5]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^6]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^7]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^8]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^9]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^10]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^11]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^12]: SR 172.220.111.31
+[^13]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^14]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^15]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 20. Aug. 2009, in Kraft seit 1. April 2010 (AS 2010 945).
+[^16]: [AS 2006 5305]
