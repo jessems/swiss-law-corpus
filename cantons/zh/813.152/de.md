@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.152"
 title: "Personalreglement des Universitätsspitals Zürich"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/813.152-064.html"
+version: "2010-04-01"
+source: "https://zh.odat.ch/cc/813.152-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23617"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -53,9 +53,16 @@ Der Spitalrat ist zuständig für:
 
 <sup>3</sup> Wo gemäss Personalrecht für das Staatspersonal das Einvernehmen des Personalamtes vorgesehen ist, entscheidet die Spitaldirektion in alleiniger Kompetenz.
 
-###### § 4 c. Delegation
+###### § 4[^4] c. Delegation
 
-Der Spitalrat und die Spitaldirektion können nachgeordnete Stellen oder einzelne Personen ermächtigen, über einzelne Aufgaben im Namen des Spitalrates bzw. der Spitaldirektion zu entscheiden.
+<sup>1</sup> Der Spitalrat kann:
+
+- a. Aufgaben gemäss Personalreglement an Spitalratsmitglieder oder Ausschüsse des Spitalrates delegieren,
+- b. einzelne Geschäfte aus seinem Zuständigkeitsbereich an ihm nachgeordnete Stellen oder einzelne Personen delegieren.
+
+<sup>2</sup> Die Spitaldirektion kann Teilaufgaben gemäss Personalreglement an einzelne Spitaldirektionsmitglieder sowie an ihr nachgeordnete Stellen oder einzelne Personen delegieren.
+
+<sup>3</sup> Vorbehalten bleiben die dem Spitalrat und der Spitaldirektion vom Gesetz übertragenen Aufgaben.
 
 # B. Arbeitsverhältnis
 
@@ -94,7 +101,7 @@ Der Spitalrat und die Spitaldirektion können nachgeordnete Stellen oder einzeln
 
 <sup>2</sup> Es wird dazu ein neues Arbeitsverhältnis begründet. Die Kündigungsfrist beträgt in der Regel zwei Monate.
 
-<sup>3</sup> Vorbehalten bleiben die zwingenden Bestimmungen über die Versicherungskasse für das Staatspersonal.
+<sup>3</sup> Vorbehalten bleiben die zwingenden Bestimmungen über die Versicherungskasse für das Staatspersonal[^5].
 
 # C. Rechte und Pflichten des Personals
 
@@ -126,7 +133,7 @@ Der Spitalrat und die Spitaldirektion können nachgeordnete Stellen oder einzeln
 
 ###### § 12 Pikettdienst
 
-Die Spitaldirektion regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^4] abweichen.
+Die Spitaldirektion regelt die Entschädigung für die Leistung von Pikettdienst. Die Ansätze können von den Vorgaben nach § 133 Abs. 3 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^6] abweichen.
 
 ###### § 13 Stufenanstiege und Beförderungen
 
@@ -168,7 +175,7 @@ Die Vorschriften dieses Reglements über Nebenbeschäftigungen gelten nicht für
 - b. mit der Stellung der oder des Angestellten am Universitätsspital vereinbar sind,
 - c. das Universitätsspital nicht konkurrenzieren,
 - d. die Aufgabenerfüllung und die Interessen des Universitätsspitals und seine Rechte als Arbeitgeber nicht beeinträchtigen,
-- e. die Interessen der andern Angestellten des Universitätsspitals nicht beeinträchtigen,
+- e. die Interessen der anderen Angestellten des Universitätsspitals nicht beeinträchtigen,
 - f. im Jahresmittel einen Tag je Kalenderwoche nicht überschreiten.
 
 <sup>2</sup> Die Spitaldirektion kann in begründeten Fällen Ausnahmen bewilligen.
@@ -185,7 +192,7 @@ Die Vorschriften dieses Reglements über Nebenbeschäftigungen gelten nicht für
 
 <sup>2</sup> Beanspruchen sie Infrastruktur oder Personal des Universitätsspitals, holen sie eine Bewilligung der Spitaldirektion ein. Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
 
-<sup>3</sup> Die Spitaldirektion kann die Deklarationen und die Bewilligungen gemäss §§ 43 und 48 der Personalverordnung der Universität Zürich vom 5. November 1999[^5] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+<sup>3</sup> Die Spitaldirektion kann die Deklarationen und die Bewilligungen gemäss §§ 43 und 48 der Personalverordnung der Universität Zürich vom 5. November 1999[^7] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 
 <sup>4</sup> Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach Abs. 2 unter Auflagen erteilen.
 
@@ -203,7 +210,7 @@ Das Universitätsspital unterstützt die Entwicklung und Verwertung von Erfindun
 
 ###### § 24 Erfindungen
 
-<sup>1</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^6].
+<sup>1</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^8].
 
 <sup>2</sup> Die übrigen Erfindungen, die Angestellte des Universitätsspitals bei Ausübung ihrer dienstlichen Tätigkeit machen oder an denen sie mitwirken, stehen im Eigentum des Universitätsspitals, soweit keine anderslautenden Vereinbarungen getroffen wurden.
 
@@ -223,12 +230,15 @@ Die Spitaldirektion passt Bewilligungen, Auflagen und andere, im Zeitpunkt des I
 
 ###### § 27 Inkrafttreten
 
-Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat in Kraft[^7].
+Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^9] in Kraft[^10].
 
-[^1]: OS 64, 23; Begründung siehe ABl 2009, 52. Vom Regierungsrat genehmigt am 3. Dezember 2008.
+[^1]: OS 64, 23; Begründung siehe ABl 2009, 52.
 [^2]: LS 813.15.
 [^3]: LS 177.10.
-[^4]: LS 177.111.
-[^5]: LS 415.21.
-[^6]: LS 415.16.
-[^7]: Inkrafttreten: 1. Februar 2009.
+[^4]: Fassung gemäss B des Spitalrates vom 10. Februar 2010 (OS 65, 143; ABl 2010, 321). In Kraft seit 1. April 2010.
+[^5]: Heute: BVK Personalvorsorge des Kantons Zürich.
+[^6]: LS 177.111.
+[^7]: LS 415.21.
+[^8]: LS 415.16.
+[^9]: Vom Regierungsrat genehmigt am 3. Dezember 2008.
+[^10]: Inkrafttreten: 1. Februar 2009.
