@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83552/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/83554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ b) Nutzungspläne
 Nutzungspläne ordnen die zulässige Nutzung des Bodens.
 Nutzungspläne sind für jedermann verbindlich.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -192,7 +192,7 @@ diese statutengemäss zur Hauptsache dem Natur- und Heimatschutz oder verwandten
 Das zuständige Departement kann bis zum Erlass oder während der Änderung
 von kantonalen Nutzungsplänen Planungszonen festlegen, in denen nichts unternommen werden darf, was die Nutzungsplanung erschweren könnte.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -313,7 +313,7 @@ Camping- und Zeltplätze, Sport- und Reithallen.
 3
 Die einzelnen Zonen können weiter unterteilt werden. Es können auch gemischte Zonen vorgesehen werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -335,6 +335,7 @@ Immissionen aus der üblichen landwirtschaftlichen oder gartenbaulichen Nutzung 
 
 d) Schutz- und Gefahrenzonen
 
+1
 Schutzzonen können ausgeschieden werden für historische Stätten, Natur- und
 Kulturdenkmäler, Ortsbilder, besonders schöne Landschaften, Fluss- und Seeufer sowie für Lebensräume für schutzwürdige Tiere und Pflanzen.
 2
@@ -343,12 +344,12 @@ und Abgeltungen auszurichten.
 3
 Gefahrenzonen werden nach den vom Kanton erstellten Gefahrenkarten für
 jene Gebiete ausgeschieden, die durch Naturgewalten gefährdet sind.
-1
 
 § 21 18
 
 5. Baureglement
 
+1
 Das Baureglement enthält Bestimmungen, die den Zonenplan näher umschreiben.
 2
 Mindestens muss es Vorschriften enthalten über:
@@ -357,14 +358,12 @@ b) den Schutz des Orts- und Landschaftsbildes;
 c) das Mass der in den einzelnen Zonen zulässigen Immissionen;
 d) die Pflicht zur Anlage von Kinderspielplätzen und von Abstellplätzen für
 Motorfahrzeuge sowie über die Höhe von Ersatzabgaben.
-1
 
 § 22
 
 6. Erschliessungsplan
 a) Grundsatz
 
-1
 Die Gemeinden ordnen die Erschliessung der Bauzonen durch Pläne über die
 Verkehrsanlagen, die Wasser- und Energieversorgung und die Abwasserbeseitigung. Sie erlassen, soweit sie selbst Träger der Versorgungswerke sind, die erforderlichen Reglemente.
 2
@@ -374,6 +373,7 @@ einzubeziehen.
 3
 Die Gemeinde berücksichtigt die Bedürfnisse der Landwirtschaftszonen und
 verhindert eine unnötige Belastung dieser Zone mit Erschliessungswerken.
+1
 
 6
 
@@ -412,20 +412,19 @@ Der Gestaltungsplan enthält für eine zusammenhängende Baulandfläche von
 mindestens 3000 m2 Sonderbestimmungen, welche in der Regel auf einem Plan
 und in Vorschriften festgehalten werden. Für die Kernzone können die Gemeinden die Mindestfläche auf 1500 m2 herabsetzen.
 2
-Sofern der Gestaltungsplan mehrere, wesentliche Vorteile gegenüber der Normalbauweise beinhaltet, können darin Ausnahmen von den kantonalen und
-kommunalen Bauvorschriften festgelegt werden. Ferner kann die Durchmischung
-der Nutzung zugelassen werden, sofern Zweck und Charakter der betreffenden
-Zone grundsätzlich gewahrt bleiben.
+Sofern die Sonderbestimmungen mindestens die Einhaltung des Minergiestandards für Wohnbauten vorschreiben und der Gestaltungsplan mehrere, wesentliche Vorteile gegenüber der Normalbauweise beinhaltet, können darin Ausnahmen von den kantonalen und kommunalen Vorschriften festgelegt werden.
+Ferner kann die Durchmischung der Nutzung zugelassen werden, sofern Zweck
+und Charakter der betreffenden Zone grundsätzlich gewahrt bleiben.
 3
 Vorteile im Sinne von Abs. 2 liegen namentlich vor, wenn eine besonders
-grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, bedeutende Massnahmen zur Steigerung der Energieeffizienz getroffen werden, preisgünstiger Wohnraum für Familien geschaffen wird, die
-Bauten sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank
-verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen
+grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, preisgünstiger Wohnraum für Familien geschaffen wird, die Bauten
+sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders
+auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen
 ausgewiesen werden.
 4
 Die Gemeinden können im Zonenplan oder Baureglement für bestimmte Gebiete oder für grössere Bauten und Anlagen die Gestaltungsplanpflicht einführen.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
 
@@ -542,7 +541,7 @@ des Gemeinderates aufgehoben werden, wenn innert fünfzehn Jahren seit Inkrafttr
 Die Gemeindeversammlung kann beim Erlass oder bei der Änderung des Zonenplanes die Aufhebung von Gestaltungsplänen beschliessen, sofern dadurch
 der Grundsatz von Treu und Glauben nicht verletzt wird.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 9
 
@@ -657,7 +656,7 @@ Versorgungswerk durch Konzession zu regeln. Die Konzession muss mindestens
 Bestimmungen enthalten über die Rechte zur Inanspruchnahme von Grundeigentum der Gemeinde für die Durchführung von Leitungen und die Erstellung
 von Anlagen, über das Tätigkeitsgebiet, die Leistungspflichten und die Grundsätze der Abgabenordnung des Konzessionärs sowie über die Dauer der Konzession oder das Kündigungsrecht.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 11
 
@@ -767,7 +766,7 @@ die einzelnen Verkehrsanlagen fest oder bestimmt in einem Reglement, wie sich
 ihr Kostenanteil bemisst.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 13
 
@@ -882,7 +881,7 @@ Die Gemeinden können grössere Masse als in den kantonalen Mindestvorschriften 
 Vorschriften geringere Masse festlegen:
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 15
 
@@ -999,7 +998,7 @@ Grad geneigten Dach ergäbe, zur Gebäudehöhe gerechnet.
 Bei in der Höhe gestaffelten Bauten wird die Gebäudehöhe jedes Baukörpers
 gesondert bestimmt.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 17
 
@@ -1129,7 +1128,7 @@ Die Bewilligungsbehörde legt in der Baubewilligung namentlich die Erschliessung
 Wohnwagen, Mobilheime und dergleichen dürfen zur Benützung für mehr als
 48 Stunden nur auf bewilligten Campingplätzen aufgestellt werden.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 19
 
@@ -1240,7 +1239,7 @@ der zuständigen Bewilligungsbehörde gemeldetes Bauvorhaben innert 20 Tagen
 seit Eingang ohne Widerspruch, so gilt es als bewilligt. Die Bewilligungsbehörde
 kann die Zuständigkeit zum Widerspruch an die Bauverwaltung delegieren.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 21
 
@@ -1350,7 +1349,7 @@ f) Beschwerde; Missbräuchliche Einsprachen und Rechtsmittel
 Gegen die kommunale und kantonale Baubewilligung sowie den Einspracheentscheid kann nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erhoben werden.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 23
 
@@ -1483,7 +1482,7 @@ insbesondere für die Anforderungen an die Baugesuchsunterlagen sowie das
 kommunale und kantonale Bewilligungsverfahren einheitliche Vorschriften erlassen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 25
 
@@ -1584,7 +1583,7 @@ h) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober
 1
 Ist in einem Nutzungsplan- oder Baubewilligungsverfahren ein Waldfeststellungs- oder Rodungsgesuch erforderlich, so erfolgt die öffentliche Auflage
 gleichzeitig mit dem Nutzungsplanentwurf oder dem Baugesuch.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 27
 
@@ -1688,7 +1687,7 @@ Die beim Inkrafttreten dieser Änderung bei den zuständigen Departementen
 hängigen Genehmigungsverfahren für Ausnahmen von kantonalen Bauvorschriften sind durch die Departemente zu Ende zu führen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 29
 
@@ -1711,7 +1710,8 @@ Baugesuche sind durch diese zu Ende zu führen.
 1
 GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16.
 September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März
-2007 (Umsetzung NFA, GS 21-121b) und vom 19. September 2007 (GS 21-146).
+2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146) und vom 16.
+September 2009 (Energiegesetz, GS 22-77b).
 2
 Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113
 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember
@@ -1754,7 +1754,7 @@ Abs. Bst. a in der Fassung vom 19. September 2007.
 19
 Fassung vom 8. Mai 1996.
 20
-Abs. 3 in der Fassung vom 19. September 2007.
+Abs. 2 und 3 in der Fassung vom 16. September 2009.
 21
 Abs. 1 in der Fassung vom 8. Mai 1996.
 22
@@ -1856,7 +1856,7 @@ Abs. 1 in der Fassung vom 8. Mai 1996 und Abs. 2 in der Fassung vom 19. Septembe
 65
 GS 16-59.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 31
 
@@ -1888,7 +1888,8 @@ Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 
 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730),
 vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76),
 vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar
-2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
+2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom
+16. September 2009 am 1. April 2010 (Abl 2010 450).
 67
 
 32
