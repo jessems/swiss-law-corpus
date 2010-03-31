@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Verordnung vom 19. Juni 1995 über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger (TAFV 2)"
 short: "TAFV 2"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20070701-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ landwirtschaftliche Traktoren und deren Anhänger
 741.413
 
 (TAFV 2)1
-vom 19. Juni 1995 (Stand am 1. Juli 2007)
+vom 19. Juni 1995 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 9 Absatz 1, 25 und 106 des Strassenverkehrsgesetzes vom
@@ -47,7 +47,7 @@ und Mitfahrern ausgerüstet sein.
 
 1.1.1.2
 
-...5
+…5
 
 1.1.2
 
@@ -88,11 +88,10 @@ Strassenverkehr
 
 1.1.2.18
 
-Landwirtschaftliche Traktoren und deren Anhänger, für die keine
-EG-Gesamtgenehmigung oder EG-Übereinstimmungsbescheinigung
-vorliegt, und diejenigen, für die die Übereinstimmung mit dem schweizerischen Recht nicht mit allen erforderlichen EG-Teilgenehmigungen,
-gleichwertigen internationalen Genehmigungen oder entsprechenden
-Konformitätserklärungen des Herstellers oder der Herstellerin nachgewiesen werden kann.
+Landwirtschaftliche Traktoren und deren Anhänger, für die keine EGGesamtgenehmigung oder EG-Übereinstimmungsbescheinigung vorliegt,
+und diejenigen, für die die Übereinstimmung mit dem schweizerischen
+Recht nicht mit allen erforderlichen EG-Teilgenehmigungen, gleichwertigen internationalen Genehmigungen oder entsprechenden Konformitätserklärungen des Herstellers oder der Herstellerin nachgewiesen werden
+kann.
 
 1.1.2.29
 
@@ -119,36 +118,10 @@ Wirtschaftskommission für Europa (ECE-Reglemente) oder der Organisation für wi
 
 1.2.1.111 Die technischen Anforderungen nach Ziffer 1.2.1 sind erfüllt, wenn eine
 EG-Gesamtgenehmigung oder eine EG-Übereinstimmungsbescheinigung
-gemäss Anhang III der Richtlinie Nr. 74/150/EWG des Rates vom
-4. März 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Betriebserlaubnis für land- oder forstwirtschaftliche Zugmaschinen auf Rädern bzw. Anhang III der Richtlinie Nr. 2003/37/EG des
-Europäischen Parlamentes und des Rates vom 26. Mai 2003 über die
-Typgenehmigung für land- oder forstwirtschaftliche Zugmaschinen, ihre
-Anhänger und die von ihnen gezogenen auswechselbaren Maschinen
-sowie für Systeme, Bauteile und selbstständige technische Einheiten
-dieser Fahrzeuge und zur Aufhebung der Richtlinie 74/150/EWG beigebracht wird. Andernfalls kann die Übereinstimmung mit den technischen Anforderungen durch das Vorlegen von EG-Teilgenehmigungen,
-gleichwertigen internationalen Genehmigungen oder Konformitätserklärungen nachgewiesen werden.
-
-8
-9
-10
-11
-
-2
-
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-
-Technische Anforderungen an landwirtschaftliche Traktoren
-
-741.413
-
+nach Anhang III der Richtlinie 2003/37/EG beigebracht wird. Andernfalls
+kann die Übereinstimmung mit den technischen Anforderungen durch das
+Vorlegen von EG-Teilgenehmigungen, gleichwertigen internationalen
+Genehmigungen oder Konformitätserklärungen nachgewiesen werden.
 1.2.1.2
 
 Soweit in dieser Verordnung keine technischen Anforderungen definiert
@@ -159,29 +132,50 @@ sind, gilt die VTS.
 Die Typengenehmigung von Fahrzeugen, für die in dieser Verordnung
 technische Anforderungen definiert sind, richtet sich nach der Verordnung vom 19. Juni 199512 über die Typengenehmigung von Strassenfahrzeugen (TGV).
 
-1.2.3
+8
+9
+10
+11
+12
 
-Die in der Richtlinie Nr. 74/151 des Rates vom 4. März 1974 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über bestimmte
-Bestandteile und Merkmale von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern festgelegten Abmessungen und Gewichte sind als
-technische Parameter massgebend, auch wenn sie von den schweizerischen Vorschriften abweichen.
+2
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+SR 741.511
+
+Technische Anforderungen an landwirtschaftliche Traktoren
+
+741.413
+
+1.2.313
+
+Die in der Richtlinie 2009/63/EG festgelegten Abmessungen und Gewichte sind als technische Parameter massgebend, auch wenn sie von den
+schweizerischen Vorschriften abweichen.
 
 1.3
 
-...13
+…14
 
 1.4
 
 Verbindlicherklärung internationaler Vorschriften durch das
-UVEK14
+UVEK15
 
 1.4.1
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation15 (UVEK) wird ermächtigt:
+Kommunikation16 (UVEK) wird ermächtigt:
 
 1.4.1.1
 
-...16
+…17
 
 1.4.1.2
 
@@ -193,7 +187,7 @@ verbindlich zu erklären.
 
 Die mitinteressierten Behörden sind anzuhören. Bei Meinungsverschiedenheiten zwischen Bundesbehörden entscheidet der Bundesrat.
 
-1.517
+1.518
 
 Klasseneinteilung nach EG-Recht
 
@@ -204,19 +198,29 @@ Traktoren auf Rädern:
 
 1.5.1.1
 
-12
-13
-14
-15
-16
-17
-
 Klasse T1
 Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h,
 einer Spurweite der dem Fahrer am nächsten liegenden Achse von mindestens 1150 mm, einem Leergewicht in fahrbereitem Zustand von mehr
 als 600 kg und einer Bodenfreiheit bis 1000 mm;
 
-SR 741.511
+1.5.1.2
+
+Klasse T2
+Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h,
+einer Mindestspurweite von weniger als 1150 mm, einem Leergewicht in
+fahrbereitem Zustand von mehr als 600 kg und einer Bodenfreiheit bis
+600 mm. Beträgt der Quotient aus der Höhe des Schwerpunkts der Zugmaschine über dem Boden und der mittleren Mindestspurweite der Achsen mehr als 0,90, so ist die bauartbedingte Höchstgeschwindigkeit auf
+30 km/h begrenzt;
+
+13
+14
+15
+16
+17
+18
+
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
 Aufgehoben durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2475).
 Ausdruck gemäss Art. 1 Ziff. 9 der V vom 22. Juni 1998, in Kraft seit 1. Jan. 1998
 (AS 1998 1796). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -231,15 +235,6 @@ Eingefügt durch Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 741.413
 
 Strassenverkehr
-
-1.5.1.2
-
-Klasse T2
-Traktoren mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h,
-einer Mindestspurweite von weniger als 1150 mm, einem Leergewicht in
-fahrbereitem Zustand von mehr als 600 kg und einer Bodenfreiheit bis
-600 mm. Beträgt der Quotient aus der Höhe des Schwerpunkts der Zugmaschine über dem Boden und der mittleren Mindestspurweite der Achsen mehr als 0,90, so ist die bauartbedingte Höchstgeschwindigkeit auf
-30 km/h begrenzt;
 
 1.5.1.3
 
@@ -302,19 +297,12 @@ Anhänger mit einem Garantiegewicht von über 21 000 kg.
 1.5.4
 
 Klasse S
-Gezogene auswechselbare Maschinen:
 
 1.5.4.1
-
-4
 
 Klasse S1
 Gezogene auswechselbare Maschinen für den Einsatz in der Land- oder
 Forstwirtschaft, mit einem Garantiegewicht von höchstens 3500 kg;
-
-Technische Anforderungen an landwirtschaftliche Traktoren
-
-741.413
 
 1.5.4.2
 
@@ -328,6 +316,14 @@ Höchstgeschwindigkeiten der Klassen R und S
 Bei jedem Anhänger wird die zulässige Höchstgeschwindigkeit mit dem
 Buchstaben a oder b gekennzeichnet:
 
+Gezogene auswechselbare Maschinen:
+
+4
+
+Technische Anforderungen an landwirtschaftliche Traktoren
+
+741.413
+
 1.5.5.1
 
 Buchstabe a für Anhänger mit einer bauartbedingten Höchstgeschwindigkeit bis 40 km/h;
@@ -340,12 +336,12 @@ Buchstabe b für Anhänger mit einer bauartbedingten Höchstgeschwindigkeit von 
 
 Technische Anforderungen
 
-2.118
+2.119
 
 Für die einzelnen technischen Anforderungen an die landwirtschaftlichen
 Traktoren und deren Anhänger gelten die in den Ziffern 2.4–2.15 aufgeführten Vorschriften der EG (EG-Richtlinien), der Wirtschaftskommission für Europa (ECE-Reglemente) oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD-Normen).
 
-2.1a19
+2.1a20
 
 Wo in ECE-Reglementen abweichende Anforderungen oder Übergangsfristen vorgesehen sind, gelten die Anforderungen oder die Übergangsfristen der entsprechenden EG-Richtlinien.
 
@@ -354,16 +350,16 @@ Wo in ECE-Reglementen abweichende Anforderungen oder Übergangsfristen vorgesehe
 Die Texte der zitierten EG-Richtlinien, ECE-Reglemente und OECDNormen sind weder in der Amtlichen Sammlung (AS) noch in der Systematischen Sammlung (SR) des Bundesrechtes veröffentlicht. Sie können
 beim BAP eingesehen werden. Textausgaben der EG-Richtlinien können
 beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, und der ECE-Reglemente beim
-Bundesamt für Strassen, 3003 Bern, gegen Bezahlung bezogen werden.20
+Bundesamt für Strassen, 3003 Bern, gegen Bezahlung bezogen werden.21
 
 2.3
 
-Publikations- und Änderungsdaten von EG-Richtlinien und ECE-Reglementen sind dem Anhang 2 VTS zu entnehmen.21
+Publikations- und Änderungsdaten von EG-Richtlinien und ECE-Reglementen sind dem Anhang 2 VTS zu entnehmen.22
 
-18
 19
 20
 21
+22
 
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4181).
@@ -378,55 +374,69 @@ Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 
 741.413
 
-2.422
+2.423
 
 Strassenverkehr
 
 Abmessungen/Gewichte/Kennzeichnung
-EG-GrundRichtlinie
+EG/EWGGrunderlass24
 
 Anzuwenden auf Fahrzeugklasse
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.4.1
+2.4.125
 
 Gesamtgewicht
 
-2.4.2
-
-Belastungsgewichte (Ballast)
+2.4.226 Belastungsgewichte (Ballast)
+2.4.3
 Abmessungen
 und Anhängelast
-Herstellerschild
-
-2.4.3
 2.4.4
+Herstellerschild
+2.4.527 Hinteres
+Kontrollschild
 
-74/151/EWG
+2.528
+
+2009/63/EG
 Anhang I
-74/151/EWG
+2009/63/EG
 Anhang IV
 89/173/EWG
 Anhang I
 89/173/EWG
 Anhang V
-74/151/EWG
+2009/63/EG
 Anhang II
-
-2.4.5
-
-Hinteres
-Kontrollschild
-
-2.523
-
-Antrieb/Abgase/Geräusche
-
-ECERegl. Nr.
-C4.1 R
 
 x x x x x x x x x
 x x
+
+89/173/EWG
+Anhang II
+2.5.229 Geräusche Aus- 2009/63/EG
+puffvorrichtung Anhang VI
+2009/76/EG
+2.5.330 Geräusch in
+oder
+Ohrenhöhe des
+Fahrzeugführers Norm Nr. V
+2.5.431 Treibstoffbehälter 2009/63/EG
+Anhang III
+
+24
+25
+26
+27
+28
+29
+30
+31
+
+6
+
+S
 
 x x
 
@@ -441,107 +451,142 @@ x x x x x x x x x
 
 x x
 
-EG-GrundRichtlinie oder
-OECD-Norm
-
 Anzuwenden auf Fahrzeugklasse
-
-89/173/EWG
-Anhang II
-74/151/EWG
-Anhang VI
-77/311/EWG
-oder
-Norm Nr. V
-74/151/EWG
-Anhang III
-2000/25/EG
-
-x x x x x x x x x
-
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+23
+
+C4.1 R
+
+Antrieb/Abgase/Geräusche
+EG/EWGGrunderlass
+
+2.5.1
+
+ECERegl. Nr.
+
+Drehzahlregler
 
 ECERegl. Nr.
 C4.1 R
 
-2.5.1
-
-Drehzahlregler
-
-2.5.2
-
-Geräusche Ausx x x x x x x x x
-puffvorrichtung
-Geräusch in
-x x x x x x x x x
-Ohrenhöhe des
-Fahrzeugführers
-Treibstoffx x x x x x x x x
-behälter
-Emissionen
-x x x x x x x x x
-Diesel
-*
-Nur für die in der entsprechenden Richtlinie genannten Phasen.
-
-2.5.3
-2.5.4
-2.5.5
-
-22
-23
-
-6
-
 S
 
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-
-S
+x x x x x x x x x
+x x x x x x x x x
 
 ECE-R 51
 
+x x x x x x x x x
+x x x x x x x x x
+
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Ausdruck gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+
 ECE-R 96
-ECE-R 49*
-ECE-R 96*
 
 741.413
 
 Technische Anforderungen an landwirtschaftliche Traktoren
 
-2.624
-
-Kraftübertragung
-EG-GrundRichtlinie
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.6.1
+ECERegl. Nr.
+C4.1 R
 
-2.6.3
+2.5.5
 
-2.725
+Emissionen
+2000/25/EG x x x x x x x x x
+Diesel
+*
+Nur für die in der entsprechenden Richtlinie genannten Phasen.
+
+2.632
+
+Kraftübertragung
+EG/EWGGrunderlass
+
+S
+
+ECE-R 49*
+ECE-R 96*
 
 Anzuwenden auf Fahrzeugklasse
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+ECERegl. Nr.
+C4.1 R
+
+S
+
+74/152/EWG x x x x x x x x x
+Messung der
+Höchstgeschwindigkeit
+86/297/EWG x x x x x x x x x
+2.6.2
+Zapfwelle und
+ihre Schutzvorrichtungen
+2009/58/EG x x x x x x x x x
+2.6.333 Abschleppvorrichtung und
+Rückwärtsgang
+2.6.1
+
+2.734
+
+Achsen/Radaufhängung
+EG/EWGGrunderlass
+
+Anzuwenden auf Fahrzeugklasse
+
+2009/63/EG
+Anhang I
+
+x x x x x x x x x
+
+EG/EWGGrunderlass
+
+Anzuwenden auf Fahrzeugklasse
+
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.7.1
 
 Achslasten
 
-2.826
+2.835
 
 Räder/Reifen
 
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.8.1
+
+32
+33
+34
+35
+
 Reifen
-
-2.927
-
-Lenkung
 
 …/…/EG
 
@@ -549,61 +594,6 @@ x x x
 
 x
 
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-26
-27
-
-Lenkanlage
-
-C4.1 R
-
-S
-
-x x
-
-Anzuwenden auf Fahrzeugklasse
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.8.1
-
-ECERegl. Nr.
-
-74/151/EWG x x x x x x x x x
-Anhang I
-
-EG-GrundRichtlinie
-
-25
-
-S
-
-Achsen/Radaufhängung
-EG-GrundRichtlinie
-
-24
-
-C4.1 R
-
-Messung der
-74/152/EWG x x x x x x x x x
-Höchstgeschwindigkeit
-Zapfwelle und
-86/297/EWG x x x x x x x x x
-ihre Schutzvorrichtungen
-Abschleppvor79/533/EWG x x x x x x x x x
-richtung und
-Rückwärtsgang
-
-2.6.2
-
-2.9.1
-
-ECERegl. Nr.
-
 ECERegl. Nr.
 C4.1 R
 
@@ -614,18 +604,16 @@ x x
 ECERegl. Nr.
 C4.1 R
 
-75/321/EWG x x x x x x x x
-
 S
 
-ECE-R 79
+x x
 
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4181).
 
@@ -633,18 +621,44 @@ Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 
 741.413
 
+2.936
+
 Strassenverkehr
 
-2.1028 Bremsen
-EG-GrundRichtlinie
+Lenkung
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.9.1
+
+Lenkanlage
+
+ECERegl. Nr.
+C4.1 R
+
+S
+
+2009/66/EG
+
+x x x x x x x x
+
+ECE-R 79
+
+EG/EWGGrunderlass
+
+Anzuwenden auf Fahrzeugklasse
+
+ECERegl. Nr.
+
+2.1037 Bremsen
+
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.10.1
 2.10.2
 
-ECERegl. Nr.
 C4.1 R
 
 Bremsanlage
@@ -654,8 +668,8 @@ x x
 71/320/EWG
 x
 Bremsverbindung 89/173/EWG x x x x x x x x x
-zum Anhänger
 Anhang VI
+zum Anhänger
 
 S
 
@@ -663,52 +677,83 @@ x x ECE-R 13
 ECE-R 13
 x x
 
-2.1129 Aufbau
-EG-GrundRichtlinie
+2.1138 Aufbau
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.11.1
-
-Ladebrücke
-
-2.11.2
-
+2.11.139 Ladebrücke
+2.11.2 Scheiben
 Scheiben
+2.11.340 Sichtfeld/
+Scheibenwischer
+2.11.3a41
+2.11.4 Schutz von
+Antriebselementen
 
-2.11.3
-2.11.4
-2.11.5
-2.11.6
-2.11.7
-
-28
-29
+36
+37
+38
+39
+40
+41
 
 8
 
 ECERegl. Nr.
 C4.1 R
 
-74/152/EWG x x x x x x x x x
-Anhang
-Nummer 2
-89/173/EWG x x x x x x
+S
+
+2009/60/EG x x x x x x x x x
 x x
+89/173/EWG x x x x x x
 Anhang III
 92/22/EWG
 x
 74/347/EWG x x x x x x x x x
-
-Scheiben
-Sichtfeld/
-Scheibenwischer
-Schutz von
+2008/2/EG** x x x x x x
 89/173/EWG x x x x x x x x x
-AntriebsAnhang II
-elementen
+Anhang II
 Nummer 2
+
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Eingefügt durch Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+
+ECE-R 43*
+ECE-R 43*
+ECE-R 71
+ECE-R 71
+
+741.413
+
+Technische Anforderungen an landwirtschaftliche Traktoren
+
+EG/EWGGrunderlass
+
+Anzuwenden auf Fahrzeugklasse
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.11.5
+2.11.6
+2.11.7
+
+ECERegl. Nr.
+C4.1 R
+
+S
+
 Spritzschutz
 91/226/EWG
 x
@@ -717,31 +762,17 @@ Hinterer
 …/…/EG
 x
 Unterfahrschutz
-Seitliche
 89/297/EWG
 x
 x
+Seitliche
 Schutzvorrichtung
 *
 Mit Ausnahme von Windschutzscheiben aus gehärtetem Glas
+** Ersetzt ab 1. Mai 2008 die Richtlinie 74/347/EWG für die bezeichneten Fahrzeugklassen.
 
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
-
-S
-
-ECE-R 43*
-ECE-R 43*
-ECE-R 71
-
-741.413
-
-Technische Anforderungen an landwirtschaftliche Traktoren
-
-2.1230 Innenraum
-EG-GrundRichtlinie
+2.1242 Innenraum
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
@@ -754,6 +785,8 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 2.12.6
 2.12.7
 2.12.8
+
+42
 
 Betätigungsraum
 und Zugang zum
@@ -796,44 +829,6 @@ x
 
 x
 
-2.1331 Beleuchtung
-EG-GrundRichtlinie
-
-Anzuwenden auf Fahrzeugklasse
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.13.1
-2.13.2
-
-Anbau der
-Beleuchtungsvorrichtungen
-Bauartgenehmigung der
-Beleuchtungsvorrichtungen
-*
-
-30
-31
-
-ECERegl. Nr.
-C4.1 R
-
-78/933/EWG x x x x x x x x x
-
-S
-
-x x ECE-R 86*
-
-79/532/EWG x x x x x x x x x
-
-x x ECE-R 1,
-3, 4, 6, 7,
-8, 19, 20,
-23, 38 und
-98
-Nur für die von der entsprechenden Richtlinie erfassten Beleuchtungseinrichtungen.
-
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
 Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4181).
 
@@ -843,26 +838,66 @@ Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
 
 Strassenverkehr
 
-2.1432 Weitere Anforderungen und Zusatzausrüstungen
-EG-GrundRichtlinie
+2.1343 Beleuchtung
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.14.1
-2.14.2
-2.14.3
-2.14.4
+2.13.1
+2.13.2
 
-Funkentstörung
-75/322/EWG
-Rückspiegel
-74/346/EWG
-Akustische Warn- 74/151/EWG
-vorrichtung
+2009/61/EG
+Anbau der
+Beleuchtungsvorrichtungen
+Bauartgenehmi- 2009/68/EG
+gung der
+Beleuchtungsvorrichtungen
+*
+
+ECERegl. Nr.
+C4.1 R
+
+x x x x x x x x x
+
+S
+
+x x ECE-R 86*
+
+x x x x x x x x x
+
+x x ECE-R 1,
+3, 4, 6, 7,
+8, 19, 20,
+23, 38 und
+98
+Nur für die von der entsprechenden Richtlinie erfassten Beleuchtungseinrichtungen.
+
+2.1444 Weitere Anforderungen und Zusatzausrüstungen
+EG/EWGGrunderlass
+
+Anzuwenden auf Fahrzeugklasse
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.14.145 Funkentstörung
+2.14.246 Rückspiegel
+2.14.347 Akustische
+Warnvorrichtung
+2.14.4 Anhängerkupplung/Stützlast
+
+43
+44
+45
+46
+47
+
+10
+
+2009/64/EG
+2009/59/EG
+2009/63/EG
 Anhang V
-Anhängerkupp89/173/EWG
-lung/Stützlast
+89/173/EWG
 Anhang IV
 
 ECERegl. Nr.
@@ -871,8 +906,7 @@ C4.1 R
 S
 
 x x x x x x x x x
-x x
-x x x x x x
+x x x x x x x x x
 x x x x x x x x x
 x x x x x x x x x
 
@@ -880,71 +914,81 @@ ECE-R 10
 ECE-R 28
 x x
 
-2.1533 Fahrerschutzeinrichtungen
-EG-GrundRichtlinie oder
-OECD-Norm
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
+(AS 2005 4181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+
+741.413
+
+Technische Anforderungen an landwirtschaftliche Traktoren
+
+2.1548 Fahrerschutzeinrichtungen
+EG/EWGGrunderlass
 
 Anzuwenden auf Fahrzeugklasse
-
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.15.1
-2.15.2
-2.15.3
-2.15.4
-2.15.5
-
-2.15.6
-
-32
-33
-
-10
 
 ECERegl. Nr.
 C4.1 R
 
-Dynamische
-Prüfung
+S
 
-77/536/EWG* x
+2.15.149 Dynamische
+
 x x x x
+2009/57/EG* x
 oder OECDNorm Nr. III*
-Statische
-79/622/EWG* x
 x x x x
+2.15.250 Statische
+2009/75/EG* x
 Prüfung
 oder OECDNorm Nr. IV*
-Hinten ange86/298/EWG*
 x
 x x
-brachte Schutzoder OECDeinrichtung
-Norm Nr. VII*
-Vorne ange87/402/EWG*
+2.15.3 Hinten ange86/298/EWG*
+brachte Schutzoder OECDNorm Nr. VII*
+einrichtung
 x
 x x
-brachte Schutzoder OECDeinrichtung
-Norm Nr. VI*
-Schutzeinrichtung …/…/EG*
+2.15.4 Vorne ange87/402/EWG*
+brachte Schutzoder OECDNorm Nr. VI*
+einrichtung
 x x
+2.15.5 Schutzeinrichtung …/…/EG*
 für Traktoren auf oder
 Raupen
 OECD-Norm
 (Gleisketten)
 Nr. VIII*
-Kippsicherheit
+2.15.6 Kippsicherheit
 …/…/EG
 x
 * In Verbindung mit Richtlinie Nr. 76/115/EWG
+Prüfung
 
-Fassung gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4181).
+48
+49
+50
+
 Fassung gemäss Ziff. 1 der V vom 28. März 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2181).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
+Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
+(AS 2009 5797).
 
-S
+11
 
-Technische Anforderungen an landwirtschaftliche Traktoren
+741.413
+
+Strassenverkehr
 
 3
 
@@ -953,10 +997,8 @@ Straf- und Schlussbestimmungen
 3.1
 
 Strafbestimmungen
-
-741.413
-
 Es gelten die Strafbestimmungen des Artikels 219 VTS.
+
 3.2
 
 Vollzug
@@ -970,7 +1012,7 @@ Es gelten die Vollzugsbestimmungen der Artikel 220 und 221 VTS.
 
 Die vor dem 1. Oktober 1995 in Verkehr gesetzten Fahrzeuge müssen den
 Anforderungen des bisherigen Rechts genügen. Die durch diese Verordnung eingeführten Erleichterungen werden gewährt, wenn diese Fahrzeuge die damit allenfalls verbundenen Bedingungen und Auflagen
-erfüllen. Für die Anwendung der im Anhang 2 VTS34 35 aufgeführten
+erfüllen. Für die Anwendung der im Anhang 2 VTS51 52 aufgeführten
 internationalen Regelungen gelten indessen die in diesen Regelungen
 enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den
 Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt
@@ -979,11 +1021,11 @@ wird.
 3.3.2
 
 EG-Gesamtgenehmigungen, EG-Teilgenehmigungen, andere Genehmigungen und Konformitätszeichen, die von ausländischen Staaten nach
-internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f36
+internationalem Recht, das im Anhang 2 VTS aufgeführt ist, erteilt wurden sowie Konformitätserklärungen nach den Artikeln 2 Buchstabe f53
 und 14 TGV werden im Rahmen des Typengenehmigungsverfahrens
 bereits ab dem 1. Juli 1995 anerkannt.
 
-3.3.337
+3.3.354
 
 Für die Anwendung der im Anhang 2 VTS aufgeführten internationalen
 Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der
@@ -994,10 +1036,12 @@ Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-34
-35
-36
-37
+51
+52
+53
+54
+
+12
 
 SR 741.41
 Ausdruck gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
@@ -1005,16 +1049,19 @@ Ausdruck gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 Ausdruck gemäss Ziff. I der V vom 2. Sept. 1998 (AS 1998 2475).
 Eingefügt durch Ziff. I der V vom 2. Sept. 1998 (AS 1998 2475).
 
-11
+Technische Anforderungen an landwirtschaftliche Traktoren
+
+741.413
+Anhang55
+
+55
+
+Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3182).
+
+13
 
 741.413
 
+14
+
 Strassenverkehr
-
-Anhang38
-
-38
-
-12
-
-Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3182).
