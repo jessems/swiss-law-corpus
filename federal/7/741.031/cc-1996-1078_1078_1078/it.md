@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20061101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 741.031
 
 (OMD)
-del 4 marzo 1996 (Stato 9 maggio 2006)
+del 4 marzo 1996 (Stato 1° aprile 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 3a e 12 della legge del 24 giugno 19701
@@ -101,7 +101,7 @@ RU 2001 1372
 
 741.031
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 Allegato 17
 (art. 1)
@@ -155,8 +155,8 @@ Omissione di recare seco
 il disco del giorno precedente (art. 14c cpv. 1 e 3 OLR 111)
 la copia stampata del giorno precedente (art. 14c cpv. 3 OLR 1)
 gli altri dischi da recare seco (art. 14c cpv. 1 e 3 OLR 1); forfait
-le altre copie stampate da recare seco
-(art. 14c cpv. 3 OLR 1); forfait
+le altre copie stampate da recare seco (art. 14c cpv. 3 OLR 1);
+forfait
 la carta del conducente (art. 14c cpv. 1 e 3 OLR 1)
 la riserva di dischi risp. la riserva di blocchetti settimanali per
 l’odocronografo (art. 14a cpv. 5 OLR 1 e art. 16 cpv. 1 OLR 212)
@@ -186,11 +186,12 @@ forfait
 40
 
 Aggiornato giusta il n. II 1 dell’O del 22 ott. 1997 (RU 1997 2404), il n. III dell’O del
-1° apr. 1998 (RU 1998 1440), l’art. 1 n. 2 dell’O del 22 giu. 1998 (RU 1998 1796), il n. I
-dell’O del 15 nov. 2000 (RU 2000 2880), il n. II dell’O dell’11 apr. 2001 (RU 2001
-1372), i n. I dell’O del 15 mag. 2002 (RS 741.621), del 3 lug. 2002 (RU 2002 3210), del
-30 giu. 2004 (RU 2004 3517) e del 17 ago. 2005 (RU 2005 4481) e del 29 mar. 2006,
-in vigore dal 1° nov. 2006 (RU 2006 1669).
+1° apr. 1998 (RU 1998 1440), l’art. 1 n. 2 dell’O del 22 giu. 1998 (RU 1998 1796), il
+n. I dell’O del 15 nov. 2000 (RU 2000 2880), il n. II dell’O dell’11 apr. 2001 (RU 2001
+1372), i n. I delle O del 15 mag. 2002 (RU 2002 1928), del 3 lug. 2002 (RU 2002 3210),
+l'art 29 cpv. 2 dell'O del 29 nov. 2002 (RU 2002 4212), il n. I delle O del 30 giu. 2004
+(RU 2004 3517), del 17 ago. 2005 (RU 2005 4481), del 29 mar. 2006, (RU 2006 1669)
+e del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5699).
 LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01)
 O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
 O del 5 sett. 1979 sulla segnaletica stradale (RS 741.21).
@@ -324,7 +325,7 @@ RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 concernente il tra
 merci pericolose su strada (RS 741.621).
 O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
@@ -542,7 +543,7 @@ trasversale (art. 18 cpv. 2 lett. d ONC)
 
 80
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
@@ -746,7 +747,7 @@ Fermata su una corsia riservata ai bus (art. 34 cpv. 1 OSStr)
 120
 80
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
@@ -771,7 +772,8 @@ Fr.
 239. 1.
 2.
 3.
-240.
+240. 1.
+2.
 
 Parcheggio su una «Piazzuola» (art. 47 cpv. 4 OSStr)
 fino a 60 minuti
@@ -812,8 +814,10 @@ per lasciare salire o scendere passeggeri (art. 79 cpv. 3 OSStr)
 Fermata su una linea a zig-zag per caricare o scaricare merci
 (art. 79 cpv. 3 OSStr)
 Parcheggio di un veicolo non autorizzato su un posto di
-parcheggio riservato agli invalidi (art. 65 cpv. 5 e art. 79 cpv. 4
-OSStr) fino a 60 minuti
+parcheggio riservato alle persone disabili (art. 65 cpv. 5 e 79
+cpv. 4 OSStr) fino a 60 minuti
+Uso illegittimo del «Contrassegno di parcheggio per persone
+disabili» (art. 20a ONC)
 
 120
 80
@@ -838,7 +842,7 @@ OSStr) fino a 60 minuti
 80
 
 120
-
+120
 9
 
 741.031
@@ -847,7 +851,7 @@ Circolazione stradale
 
 Fr.
 
-240. 1.
+241. 1.
 2.
 242.
 
@@ -867,13 +871,12 @@ Fr.
 
 10
 
-Parcheggio di un veicolo non autorizzato su un posto di
-parcheggio riservato alle persone disabili (art. 65 cpv. 5 e 79
-cpv. 4 OSStr) fino a 60 minuti
-Uso illegittimo del «Contrassegno di parcheggio per persone
-disabili» (art. 20a ONC)
+Parcheggio su una linea vietante la fermata (art. 79 cpv. 6 OSStr e
+art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
+Fermata su una linea vietante la fermata (art. 79 cpv. 6 OSStr)
 
 120
+80
 
 Parcheggio su una strada principale fuori delle località
 (art. 19 cpv. 2 lett. b ONC)
@@ -948,17 +951,18 @@ c. più di 4 ore, ma non più di 10 ore
 Parcheggio sul marciapiede, se segnali o demarcazioni non lo
 autorizzano espressamente, lasciando libero un passaggio di
 almeno 1,50 m per i pedoni (art. 41 cpv. 1bis ONC)
+a. fino a 2 ore
+b. più di 2 ore, ma non più di 4 ore
 
-120
+40
+60
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
 Fr.
 
-a.
-b.
 c.
 250.
 
@@ -980,15 +984,11 @@ c.
 
 256.
 
-fino a 2 ore
-più di 2 ore, ma non più di 4 ore
 più di 4 ore, ma non più di 10 ore
 
 durante più di 2 ore, ma non più di 4 ore
 durante più di 4 ore, ma non più di 10 ore
 
-40
-60
 100
 
 40
@@ -1053,6 +1053,11 @@ c. più di 4 ore, ma non più di 10 ore
 
 Parcheggio su uno spazio ove il parcheggio è vietato
 (art. 79 cpv. 4 OSStr)
+a. fino a 2 ore
+b. durante più di 2 ore, ma non più di 4 ore
+
+40
+60
 11
 
 741.031
@@ -1061,12 +1066,8 @@ Circolazione stradale
 
 Fr.
 
-a.
-b.
 c.
 
-fino a 2 ore
-durante più di 2 ore, ma non più di 4 ore
 durante più di 4 ore, ma non più di 10 ore
 
 257. 1. Ostacolare la circolazione parcheggiando su una ciclopista con un
@@ -1082,8 +1083,6 @@ LCStr, art. 33 cpv. 2 OSStr) fino a 60 minuti
 un veicolo non ammesso alla medesima (2.61; art. 37 cpv. 2
 LCStr, art. 33 cpv. 2 OSStr)
 
-40
-60
 100
 
 120
@@ -1120,19 +1119,16 @@ con peso totale o peso totale del convoglio superiore a
 
 .2.
 
-301.
-
 12
 
 Superare i carichi massimi per asse autorizzati, dopo la detrazione
 del margine di incertezza dovuto alla misura e agli apparecchi
-definito dall’USTRA (art. 9 cpv. 2 e 30 cpv. 2 LCStr, art. 67
-cpv. 2 e 3 ONC)
+definito dall’USTRA, quando il peso autorizzato del veicolo o
+della combinazione di veicoli non è rispettato
+(art. 9 cpv. 2 e 30 cpv. 2 LCStr, art. 67 cpv. 2 e 3 ONC)
 a. di non oltre 100 kg
-b. di oltre 100 kg, ma di non oltre il 2 per cento per veicoli
+b. di oltre 100 kg ma di non oltre il 2 per cento per veicoli
 con peso totale superiore a 3500 kg
-Circolare sul marciapiede con un motoveicolo senza scendere
-dallo stesso (art. 43 cpv. 2 LCStr)
 
 120
 80
@@ -1147,33 +1143,41 @@ dallo stesso (art. 43 cpv. 2 LCStr)
 
 100
 250
-100
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
 Fr.
 
+.3.
+
+Superare i carichi massimi per asse autorizzati, dopo la detrazione
+del margine di incertezza dovuto alla misura e agli apparecchi
+definito dall’USTRA, quando il peso autorizzato del veicolo e
+della combinazione di veicoli è rispettato
+(art. 9 cpv. 2 e 30 cpv. 2 LCStr, art. 67 cpv. 2 e 3 ONC)
+a. di oltre il 2 per cento ma di non oltre il 5 per cento
+b. di oltre il 5 per cento
+
+40
+100
+
+301.
+
+Circolare sul marciapiede con un motoveicolo senza scendere
+dallo stesso (art. 43 cpv. 2 LCStr)
+
+100
+
 302.
-303. 1.
-
-2.
-
-3.
-
-304.
-1.
-2.
-3.
-4.
-5.
-6.
 
 Non conservare il posto nella colonna circolando con motoveicoli
 quando la circolazione è ferma (art. 47 cpv. 2 LCStr)
 
 60
+
+303. 1.
 
 Superamento, nelle località, della velocità massima consentita,
 fissata a titolo generale o per taluni generi di veicoli, dopo la
@@ -1224,23 +1228,15 @@ e. da 21 a 25 km/h
 Inosservanza di un segnale di prescrizione
 «Divieto generale di circolazione nelle due direzioni»
 (2.01; art. 27 cpv. 1 LCStr e art. 18 cpv. 1 OSStr)
-«Divieto di accesso» (2.02; art. 27 cpv. 1 LCStr e art. 18 cpv. 3
-OSStr)
-«Divieto di circolazione per gli autoveicoli» (2.03; art. 27 cpv. 1
-LCStr e art. 19 cpv. 1 lett. a OSStr)
-«Divieto di circolazione per i motoveicoli» (2.04; art. 27 cpv. 1
-LCStr e art. 19 cpv. 1 lett. b OSStr)
-«Divieto di circolazione per gli autocarri» (2.07; art. 27 cpv. 1
-LCStr e art. 19 cpv. 1 lett. d OSStr)
-«Divieto di circolazione per gli autobus» (2.08; art. 27 cpv. 1
-LCStr e art. 19 cpv. 1 lett. e OSStr)
 
 100
-100
-100
-100
-100
-100
+
+2.
+
+3.
+
+304.
+1.
 
 13
 
@@ -1250,6 +1246,11 @@ Circolazione stradale
 
 Fr.
 
+2.
+3.
+4.
+5.
+6.
 7.
 8.
 9.
@@ -1269,16 +1270,18 @@ Fr.
 23.
 24.
 
-305.
-
-Circolare sul tracciato di una tranvia (art. 27 cpv. 1 e 43 cpv. 1
-LCStr)
-
-306. 1.
-2.
-
 14
 
+«Divieto di accesso» (2.02; art. 27 cpv. 1 LCStr e art. 18 cpv. 3
+OSStr)
+«Divieto di circolazione per gli autoveicoli» (2.03; art. 27 cpv. 1
+LCStr e art. 19 cpv. 1 lett. a OSStr)
+«Divieto di circolazione per i motoveicoli» (2.04; art. 27 cpv. 1
+LCStr e art. 19 cpv. 1 lett. b OSStr)
+«Divieto di circolazione per gli autocarri» (2.07; art. 27 cpv. 1
+LCStr e art. 19 cpv. 1 lett. d OSStr)
+«Divieto di circolazione per gli autobus» (2.08; art. 27 cpv. 1
+LCStr e art. 19 cpv. 1 lett. e OSStr)
 «Divieto di circolazione per i rimorchi» (2.09; art. 27 cpv. 1
 LCStr e art. 19 cpv. 1 lett. f OSStr)
 «Direzione obbligatoria a destra» (2.32; art. 27 cpv. 1 LCStr e
@@ -1316,13 +1319,6 @@ cpv. 2 LCStr)
 i rimorchi a un asse» (2.09.1; art. 27 cpv. 1 LCStr e art. 19 cpv. 1
 lett. fbis OSStr)
 
-Inosservanza dell’ordine di preselezione non rispettando la
-freccia di direzione demarcata sulla carreggiata (art. 27 cpv. 1
-LCStr e art. 74 cpv. 2 OSStr)
-Inosservanza dell’ordine di preselezione non rispettando la
-freccia con i contorni dei segnali luminosi (art. 27 cpv. 1 LCStr e
-art. 68 cpv. 1 OSStr)
-
 100
 100
 100
@@ -1341,17 +1337,25 @@ art. 68 cpv. 1 OSStr)
 100
 100
 100
-60
-
+100
+100
+100
 100
 100
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 741.031
 
 Fr.
 
+305.
+
+Circolare sul tracciato di una tranvia (art. 27 cpv. 1 e 43 cpv. 1
+LCStr)
+
+306. 1.
+2.
 3.
 
 307.
@@ -1359,10 +1363,21 @@ Fr.
 309. 1.
 2.
 
+Inosservanza dell’ordine di preselezione non rispettando la
+freccia di direzione demarcata sulla carreggiata (art. 27 cpv. 1
+LCStr e art. 74 cpv. 2 OSStr)
+Inosservanza dell’ordine di preselezione non rispettando la
+freccia con i contorni dei segnali luminosi (art. 27 cpv. 1 LCStr e
+art. 68 cpv. 1 OSStr)
 Non seguire la corsia nella direzione indicata dalla freccia
 (incluso eventuale oltrepassare una linea di sicurezza che delimita
 le corsie nella medesima direzione [6.01]; art. 27 cpv. 1 LCStr,
 art. 73 cpv. 6 lett. a e art. 74 cpv. 1 e 2 OSStr)
+
+60
+
+100
+100
 
 100
 
@@ -1407,18 +1422,42 @@ conducente di veicoli (art. 3a ONC)
 
 2.
 3.
+313.
 
-Trasporto di fanciulli fino a 12 anni non assicurati (art. 3a cpv. 4
-ONC)
+1.
+
+2.
+
+Trasporto di fanciulli non assicurati di età inferiore ai 12 anni
+(art. 3a cpv. 1 ONC)
 ...
 
 60
 
-313.
+Omissione di portare il casco di protezione quale conducente di
+motoveicoli, di quadricicli leggeri a motore, di quadricicli a
+motore e di tricicli a motore (art. 3b ONC)
+
+60
 
 Omissione di portare il casco di protezione quale conducente di
 motoveicoli, di quadricicli leggeri a motore, di quadricicli a
 motore e di tricicli a motore (art. 3b ONC)
+
+60
+
+Trasporto di fanciulli di età inferiore ai 12 anni senza casco di
+protezione su motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (art. 3b cpv. 1 ONC)
+
+60
+
+15
+
+741.031
+
+Circolazione stradale
+
+Fr.
 
 314. 1.
 
@@ -1430,10 +1469,14 @@ nelle località (art. 8 cpv. 3 ONC)
 
 140
 
+315.
+
 Cambiare corsia, per sorpassare, su un tratto di strada che serve
 alla preselezione (art. 13 cpv. 3 ONC)
 
 100
+
+316.
 
 Fermata o parcheggio sul margine sinistro della carreggiata
 sebbene a destra non vi siano rotaie di una tranvia o di una
@@ -1442,48 +1485,33 @@ fermata e la strada sia larga (art. 18 cpv. 1 e 19 cpv. 2 lett. a ONC)
 
 60
 
+317.
+
 Lasciare il veicolo senza togliere le chiavi di contatto
 (art. 22 cpv. 1 ONC)
 
 60
 
-2.
-315.
-316.
-
-317.
 318. 1.
 2.
 
 Non collocare il segnale di veicolo fermo (art. 23 cpv. 2 ONC)
 Collocare il segnale di veicolo fermo non conformemente alle
 prescrizioni (art. 23 cpv. 2 ONC)
-
-60
-
-60
-
-60
-40
-15
-
-741.031
-
-Circolazione stradale
-
-Fr.
-
-3.
-4.
-5.
-319.
-
 Impiego abusivo delle luci di avvertimento lampeggianti sul
 veicolo fermo (art. 23 cpv. 3 lett. a ONC)
 Impiego abusivo delle luci di avvertimento lampeggianti sul
 veicolo in marcia (art. 23 cpv. 3 lett. b ONC)
 Non collocare il segnale di veicolo fermo sulla parte posteriore di
 un veicolo rimorchiato (art. 23 cpv. 6 ONC)
+
+2.
+
+3.
+4.
+5.
+319.
+
 Fermata di autoveicoli pesanti a meno di 100 m da un passaggio a
 livello chiuso fuori delle località (art. 24 cpv. 1 ONC)
 
@@ -1504,6 +1532,10 @@ dopo un cambiamento di direzione (art. 28 cpv. 2 ONC)
 Omissione di recare la paletta indicatrice di direzione,
 se necessaria (art. 28 cpv. 4 ONC)
 
+60
+
+60
+40
 40
 40
 40
@@ -1542,35 +1574,37 @@ in galleria illuminata
 40
 40
 
+324.
+
+16
+
+Multe disciplinari. OMD
+
+741.031
+
+Fr.
+
+325.
 1.
 2.
 3.
 4.
-
-Abuso (art. 32 ONC)
-dei fari fendinebbia
-dei fari fendinebbia di coda
-delle luci orientabili
-delle luci per illuminare i lavori
-
-40
-40
-40
-40
-
-324.
-
-325.
-
 326. 1.
 2.
 327. 1.
 2.
 3.
 4.
+328. 1.
+2.
 
-16
+329.
 
+Abuso (art. 32 ONC)
+dei fari fendinebbia
+dei fari fendinebbia di coda
+delle luci orientabili
+delle luci per illuminare i lavori
 Far riscaldare inutilmente il motore di un veicolo fermo
 (art. 33 lett. a ONC)
 Far girare inutilmente il motore di un veicolo fermo
@@ -1583,31 +1617,22 @@ Circolare su autostrada o semiautostrada con pneumatici chiodati
 (art. 35 cpv. 2 ONC)
 Rimorchiare un veicolo oltre la prossima uscita di un’autostrada o
 semiautostrada (art. 35 cpv. 3 ONC)
-
-60
-60
-60
-140
-60
-140
-
-Multe disciplinari - OMD
-
-741.031
-
-Fr.
-
-328. 1.
-2.
-
 Circolare sulla corsia d’emergenza di un’autostrada o semiautostrada (art. 36 cpv. 3 ONC)
 Utilizzare la corsia esterna di sinistra su un’autostrada di almeno 3
 corsie nello stesso senso con un veicolo a motore che non è autorizzato a circolare a oltre 80 km/h (art. 36 cpv. 6 ONC)
 
+40
+40
+40
+40
+60
+60
+60
 140
 60
-
-329.
+140
+140
+60
 
 Ostacolare la circolazione dei pedoni usando una corsia
 longitudinale (art. 41 cpv. 3 ONC)
@@ -1626,6 +1651,8 @@ Trasporto di una persona in più rispetto al numero di posti
 consentiti (art. 60 cpv. 2 e 63 cpv. 2 ONC)
 
 60
+
+332.
 
 Inosservanza del divieto di circolare la notte (art. 91 cpv. 2 e 3
 ONC)
@@ -1662,58 +1689,16 @@ attrezzature di lavoro e oggetti analoghi
 60
 60
 
-335.
-
 Fermata su un passaggio pedonale in caso di arresto della
 circolazione (art. 12 cpv. 3 ONC)
 
 60
 
-336.
-
-Fermata, in caso di arresto della circolazione, all’intersezione
-sulla carreggiata usata dai veicoli che circolano in senso
-trasversale (art. 12 cpv. 3 ONC)
-
-60
-
-Inosservanza dell’obbligo di dare la precedenza sui passaggi
-pedonali (art. 33 LCStr, art. 6 cpv. 1–2 ONC)
-
-140
-
-Trasporto non ammesso di una persona su veicoli adibiti al
-trasporto di cose e su veicoli agricoli (art. 61 ONC)
-
-60
-
-332.
-
 333.
 
 334.
 
-337.
-338.
-4.
-
-Conducenti di veicoli a motore: prescrizioni sulla costruzione
-e l’equipaggiamento
-
-400.
-1.
-2.
-
-15
-
-Mancanza a bordo
-del segnale di veicolo fermo (art. 90 cpv. 2 OETV15)
-del cuneo sugli autoveicoli pesanti (art. 114 OETV)
-
-40
-40
-
-O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
+335.
 
 17
 
@@ -1723,11 +1708,44 @@ Circolazione stradale
 
 Fr.
 
+336.
+
+Fermata, in caso di arresto della circolazione, all’intersezione
+sulla carreggiata usata dai veicoli che circolano in senso
+trasversale (art. 12 cpv. 3 ONC)
+
+60
+
+337.
+
+Inosservanza dell’obbligo di dare la precedenza sui passaggi
+pedonali (art. 33 LCStr, art. 6 cpv. 1–2 ONC)
+
+140
+
+338.
+
+Trasporto non ammesso di una persona su veicoli adibiti al
+trasporto di cose e su veicoli agricoli (art. 61 ONC)
+
+60
+
+4.
+
+Conducenti di veicoli a motore: prescrizioni sulla costruzione
+e l’equipaggiamento
+
+400.
+1.
+2.
 3.
 4.
 5.
 401.
 
+Mancanza a bordo
+del segnale di veicolo fermo (art. 90 cpv. 2 OETV15)
+del cuneo sugli autoveicoli pesanti (art. 114 OETV)
 della farmacia di bordo richiesta sugli autobus (art. 123 cpv. 4
 OETV)
 di un estintore prescritto (art. 114 cpv. 2 OETV)
@@ -1755,6 +1773,8 @@ Impiego di pneumatici spikes trascorso il periodo autorizzato
 Circolare con il disco indicante la velocità massima se il veicolo
 non è equipaggiato con pneumatici spikes (art. 62 cpv. 3 OETV)
 
+40
+40
 40
 40
 40
@@ -1787,6 +1807,19 @@ Circolare senza contrassegno che indichi la velocità massima
 20
 
 405.
+
+15
+
+18
+
+O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
+
+Multe disciplinari. OMD
+
+741.031
+
+Fr.
+
 5.
 
 Detentori di veicoli
@@ -1814,8 +1847,11 @@ c. durante più di 3 mesi, ma non più di 6 mesi
 502. 1.
 2.
 503. 1.
+2.
+3.
 
-18
+504. 1.
+2.
 
 Mettere in circolazione un veicolo a motore con uno pneumatico
 in stato difettoso (art. 58 cpv. 4 OETV)
@@ -1824,24 +1860,6 @@ difettoso (art. 58 cpv. 4 OETV)
 Omissione di apporre il disco indicante la velocità massima
 circolando con un veicolo equipaggiato con pneumatici spikes
 (art. 62 cpv. 2 OETV)
-
-100
-100
-
-20
-
-Multe disciplinari - OMD
-
-741.031
-
-Fr.
-
-2.
-3.
-
-504. 1.
-2.
-
 Apporre non conformemente alle prescrizioni il disco indicante la
 velocità massima utilizzando un veicolo equipaggiato con
 pneumatici spikes (art. 62 cpv. 2 OETV)
@@ -1854,6 +1872,10 @@ cpv. 1, 136 cpv. 4, 162 cpv. 1, 167 e 185 OETV)
 Apporre le targhe non conformemente alle prescrizioni (art. 45
 cpv. 2, 96, 124 cpv. 1, 136 cpv. 4, 162 cpv. 1, 167 e 185 OETV)
 
+100
+100
+
+20
 20
 20
 
@@ -1907,35 +1929,34 @@ Fare funzionare inutilmente il motore di un ciclomotore fermo
 
 20
 
+19
+
+741.031
+
+Circolazione stradale
+
+Fr.
+
 604.
-
-Circolare a luci spente (art. 30 cpv. 1 e 39 cpv. 2 ONC)
-su una strada illuminata, di notte
-su una strada non illuminata, di notte
-in una galleria illuminata
-
-40
-60
-20
-
 1.
 2.
 3.
 605. 1.
 2.
 606. 1.
-2.
-3.
-607.
-1.
-2.
-3.
 
+Circolare a luci spente (art. 30 cpv. 1 e 39 cpv. 2 ONC)
+su una strada illuminata, di notte
+su una strada non illuminata, di notte
+in una galleria illuminata
 Circolazione non autorizzata sul marciapiede
 (art. 43 cpv. 2 LCStr e 41 cpv. 2 ONC)
 Circolare sulle corsie pedonali longitudinali ostacolando il
 traffico pedonale (art. 41 cpv. 3 ONC)
 
+40
+60
+20
 40
 40
 
@@ -1956,17 +1977,6 @@ Fra ciclisti e ciclomotoristi
 20
 20
 20
-
-20
-20
-
-19
-
-741.031
-
-Circolazione stradale
-
-Fr.
 
 608. 1.
 2.
@@ -1989,6 +1999,13 @@ di un fanciullo di 7 anni al massimo (art. 63 cpv. 3–5 ONC)
 20
 40
 
+2.
+3.
+607.
+1.
+2.
+3.
+
 1.
 2.
 610. 1.
@@ -2001,16 +2018,6 @@ di un fanciullo di 7 anni al massimo (art. 63 cpv. 3–5 ONC)
 4.
 5.
 6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
 
 20
 
@@ -2033,6 +2040,41 @@ LCStr e art. 19 cpv. 1 lett. c OSStr)
 art. 24 cpv. 1 lett. a OSStr)
 «Direzione obbligatoria a sinistra» (2.33; art. 27 cpv. 1 LCStr e
 art. 24 cpv. 1 lett. a OSStr)
+
+20
+20
+
+20
+20
+20
+
+30
+30
+30
+30
+30
+30
+
+Multe disciplinari. OMD
+
+741.031
+
+Fr.
+
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+612. 1.
+
 «Ostacolo da scansare a destra» (2.34; art. 27 cpv. 1 LCStr e
 art. 24 cpv. 1 lett. b OSStr)
 «Ostacolo da scansare a sinistra» (2.35; art. 27 cpv. 1 LCStr e
@@ -2052,43 +2094,21 @@ art. 25 cpv. 1 OSStr)
 «Divieto d’inversione» (2.46; art. 27 cpv. 1 LCStr e art. 27 cpv. 1
 OSStr)
 «Ciclopista» (2.60; art. 27 cpv. 1 LCStr e art. 33 cpv. 1 OSStr)
-
-20
-20
-20
-
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-30
-
-Multe disciplinari - OMD
-
-741.031
-
-Fr.
-
-17.
-18.
-612. 1.
-
 «Zona d’incontro» (2.59.5; art. 27 cpv. 1 LCStr e art. 22b cpv. 1
 OSStr)
 «Zona pedonale» (2.59.3; art. 27 cpv. 1 LCStr e art. 22c cpv. 1
 OSStr)
 
+30
+30
+30
+30
+30
+30
+30
+30
+30
+30
 30
 30
 
@@ -2098,6 +2118,8 @@ Utilizzare la ciclopista in senso contrario (art. 33 e 74 cpv. 7
 OSStr)
 
 30
+
+613.
 
 Utilizzare la pista ciclabile in senso contrario (art. 33 e 74 cpv. 7
 OSStr)
@@ -2112,23 +2134,19 @@ OSStr)
 
 30
 
-615. 1.
-
-Inosservanza di segnali luminosi (art. 27 cpv. 1 LCStr, art. 68 e
-art. 69 cpv. 3 OSStr)
-Inosservanza di un «Segnale con luci lampeggianti alternativamente» (3.20) o di un «Segnale semplice a luci intermittenti»
-(3.21; art. 28 LCStr, art. 68 cpv. 1bis e 93 cpv. 2 e 3 OSStr)
-
 2.
-613.
 
+615. 1.
 2.
 
 616. 1.
 
 2.
-617. 1.
 
+Inosservanza di segnali luminosi (art. 27 cpv. 1 LCStr, art. 68 e
+art. 69 cpv. 3 OSStr)
+Inosservanza di un «Segnale con luci lampeggianti alternativamente» (3.20) o di un «Segnale semplice a luci intermittenti»
+(3.21; art. 28 LCStr, art. 68 cpv. 1bis e 93 cpv. 2 e 3 OSStr)
 Inosservanza dell’ordine di preselezione non osservando né la
 freccia di direzione demarcata sulla carreggiata né la freccia con i
 contorni neri di segnalazione luminosa (art. 27 cpv. 1, 36 cpv. 1
@@ -2143,6 +2161,16 @@ Non proseguire la corsa nella direzione indicata dalla freccia
 
 30
 30
+
+21
+
+741.031
+
+Circolazione stradale
+
+Fr.
+
+617. 1.
 
 Omissione di segnalare il cambiamento di direzione svoltando a
 destra (art. 39 cpv. 1 LCStr e art. 28 cpv. 1 ONC)
@@ -2187,25 +2215,16 @@ sulla pista ciclabile
 1.
 2.
 622.
+1.
+2.
+3.
+623.
 
 20
 30
 
 Parcheggiare un velocipede o un ciclomotore dove è vietata la
 fermata o dove è vietato il parcheggio per motivi concernenti
-21
-
-741.031
-
-Circolazione stradale
-
-Fr.
-
-1.
-2.
-3.
-623.
-
 le norme generali della circolazione (art. 37 cpv. 2 LCStr; art. 18
 cpv. 2 lett. a–f e cpv. 3, 19 cpv. 2, 25 cpv. 5 e 41 cpv. 1 ONC)
 la segnaletica (art. 19 cpv. 2 lett. a ONC e art. 30 OSStr)
@@ -2218,6 +2237,11 @@ Inosservanza dell’obbligo di dare la precedenza sui passaggi
 pedonali (art. 33 LCStr, art. 6 cpv. 1–2 ONC)
 
 40
+
+20
+20
+
+.
 
 7.
 
@@ -2237,18 +2261,36 @@ Uso di un ciclomotore senza targa valida o contrassegno valido
 (art. 90 cpv. 2 e 94 cpv. 6 OAC; art. 175 cpv. 5 OETV e
 Istruzioni DFGP del 14 marzo 1977)
 
+120
+
+Lasciar usare ad altri – segnatamente a un fanciullo – un velocipede sprovvisto di contrassegno valido (art. 18 cpv. 1 e 99 n. 4
+LCStr)
+
+40
+
 2.
 3.
 4.
 
 701. 1.
+
+22
+
+40
+60
+80
+
+Multe disciplinari. OMD
+
+741.031
+
+Fr.
+
 2.
 
 3.
 4.
 
-Lasciar usare ad altri – segnatamente a un fanciullo – un velocipede sprovvisto di contrassegno valido (art. 18 cpv. 1 e 99 n. 4
-LCStr)
 Lasciar usare ad altri un ciclomotore senza targa o senza contrassegno benché sia stata stipulata l’assicurazione (art. 90 cpv. 2 e 94
 cpv. 6 OAC; art. 175 cpv. 5 OETV e Istruzioni DFGP del
 14 marzo 1977)
@@ -2279,53 +2321,25 @@ OETV)
 4.
 704.
 
-22
-
 Pneumatico difettoso (art. 175 cpv. 1 e 214 cpv. 1 OETV) multa
 per ruota
 
-20
-20
-
-.
-
-40
-60
-80
-120
-
-40
-
-60
-80
-120
-
-20
-20
-20
-40
-20
-20
-
-Multe disciplinari - OMD
-
-741.031
-
-Fr.
-
 8.
+
+60
+80
+120
+
+20
+20
+20
+40
+20
+20
 
 Passeggeri
 
 800.
-
-Omissione di
-allacciarsi con la cintura di sicurezza quale passeggero (art. 3a
-cpv. 1 ONC)
-portare il casco di protezione quale passeggero di motoveicoli, di
-quadricicli leggeri a motore, di quadricicli a motore e di tricicli a
-motore (art. 3b ONC)
-
 1.
 2.
 
@@ -2333,6 +2347,12 @@ motore (art. 3b ONC)
 2.
 3.
 
+Omissione di
+allacciarsi con la cintura di sicurezza quale passeggero (art. 3a
+cpv. 1 ONC)
+portare il casco di protezione quale passeggero di motoveicoli, di
+quadricicli leggeri a motore, di quadricicli a motore e di tricicli a
+motore (art. 3b ONC)
 Passeggero che spinge un veicolo o un oggetto (art. 71 cpv. 1
 ONC)
 Passeggero che tira un veicolo o un oggetto (art. 71 cpv. 1 ONC)
@@ -2356,6 +2376,7 @@ Omissione di servirsi del marciapiede (art. 49 cpv. 1 LCStr)
 
 10
 
+901.
 1.
 2.
 3.
@@ -2370,19 +2391,23 @@ di un sottopassaggio che disti meno di 50 m
 10
 
 1.
-2.
 
 Inosservanza del segnale
 «Accesso vietato ai pedoni» (2.15; art. 19 cpv. 3 OSStr)
-«Strada pedonale» (2.61; art. 33 cpv. 2 OSStr)
 
 20
-10
-
-901.
 
 902.
 
+23
+
+741.031
+
+Circolazione stradale
+
+Fr.
+
+2.
 903.
 1.
 2.
@@ -2391,6 +2416,7 @@ Inosservanza del segnale
 1.
 2.
 
+«Strada pedonale» (2.61; art. 33 cpv. 2 OSStr)
 Inosservanza di
 un segnale luminoso (art. 27 cpv. 1 LCStr, art. 47 cpv. 6 e 50a
 cpv. 1 ONC e art. 68 OSStr)
@@ -2402,6 +2428,8 @@ un’autostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
 cpv. 1 ONC)
 una semiautostrada (art. 43 cpv. 3 LCStr, art. 36 cpv. 3 e 50a
 cpv. 1 ONC)
+
+10
 
 20
 
@@ -2430,21 +2458,6 @@ se è a disposizione una strada pedonale (art. 40 cpv. 2 ONC)
 2.
 907. 1.
 2.
-
-Circolare a luci spente (art. 50a cpv. 4 ONC)
-Circolare ostacolando le aree destinate ai pedoni
-(art. 50 cpv. 2 ONC)
-
-20
-20
-23
-
-741.031
-
-Circolazione stradale
-
-Fr.
-
 3.
 4.
 5.
@@ -2452,6 +2465,9 @@ Fr.
 
 24
 
+Circolare a luci spente (art. 50a cpv. 4 ONC)
+Circolare ostacolando le aree destinate ai pedoni
+(art. 50 cpv. 2 ONC)
 Circolare ostacolando la carreggiata di strade secondarie con
 poco traffico (art. 50 cpv. 2 ONC)
 Inosservanza del segnale «Divieto di circolazione per mezzi simili
@@ -2463,11 +2479,13 @@ Inosservanza della precedenza ai pedoni (art. 50a cpv. 2 ONC)
 20
 20
 20
+20
+20
 30
 
 741.031
 
-Multe disciplinari - OMD
+Multe disciplinari. OMD
 
 Allegato 216
 (art. 3)
