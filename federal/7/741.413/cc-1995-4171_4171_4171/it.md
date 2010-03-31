@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per i trattori agricoli e i loro rimorchi (OETV 2)"
 short: "OETV 2"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20070701-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ agricoli e i loro rimorchi1
 741.413
 
 (OETV 2)
-del 19 giugno 1995 (Stato 1° luglio 2007)
+del 19 giugno 1995 (Stato 1° aprile 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 9 capoverso 1, 25 e 106 della legge del 19 dicembre 19582
@@ -117,14 +117,10 @@ sviluppo economici (norme OCSE).
 
 1.2.1.111 Le esigenze tecniche menzionate al numero 1.2.1 sono adempiute se è
 presentata un’approvazione generale CE o un certificato di conformità
-della CE secondo l’allegato III della direttiva n. 74/150 del Consiglio, del
-4 marzo 1974, concernente il ravvicinamento delle legislazioni degli Stati
-membri relative all’omologazione dei trattori agricoli o forestali a ruote o
-secondo l’allegato III della direttiva n. 2003/37 del Parlamento europeo e
-del Consiglio, 26 maggio 2003, relativa all’omologazione dei trattori
-agricoli o forestali, dei loro rimorchi e delle loro macchine intercambiabili trainate, nonché dei sistemi, componenti ed entità tecniche di tali veicoli e abroga la direttiva n. 74/150/CEE. Altrimenti la conformità alle
-esigenze tecniche può essere provata presentando approvazioni parziali
-CE, approvazioni internazionali equivalenti o dichiarazioni di conformità.
+della CE secondo l’allegato III della direttiva 2003/37/CE. In subordine,
+la conformità alle esigenze tecniche può essere provata presentando
+approvazioni parziali CE, approvazioni internazionali equivalenti o
+dichiarazioni di conformità.
 1.2.1.2
 
 Nella misura in cui nella presente ordinanza non sia definita nessuna esigenza tecnica, si applica l’OETV.
@@ -135,11 +131,21 @@ L’approvazione del tipo di veicoli per i quali sono definite le esigenze
 tecniche nella presente ordinanza si fonda sull’ordinanza del 19 giugno
 199512 concernente l’approvazione del tipo di veicoli stradali (OATV).
 
+1.2.313
+
+Le dimensioni e i pesi fissati nella direttiva 2009/63/CE sono determinanti come parametri tecnici anche se divergono dalle prescrizioni svizzere.
+
+1.3
+
+...14
+
 8
 9
 10
 11
 12
+13
+14
 
 2
 
@@ -149,42 +155,34 @@ Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 200
 (RU 2005 4181).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 RS 741.511
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2475).
 
 Esigenze tecniche per i trattori agricoli
 
+1.4
+1.4.1
+1.4.1.1
+1.4.1.2
+1.4.2
+
 741.413
 
-1.2.3
-
-Le dimensioni e i pesi fissati nella direttiva 74/151 del Consiglio, del
-4 marzo 1974, concernente il ravvicinamento delle legislazioni degli Stati
-membri relative a taluni elementi e caratteristiche dei trattori agricoli o
-forestali a ruote sono determinanti come parametri tecnici anche se divergono dalle prescrizioni svizzere.
-
-1.3
-
-...13
-
-1.4
-
-Dichiarazione del DATEC14 che attribuisce forza vincolante a
+Dichiarazione del DATEC15 che attribuisce forza vincolante a
 prescrizioni internazionali
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
-comunicazioni15 (DATEC) è autorizzato a:
-...16
+comunicazioni16 (DATEC) è autorizzato a:
+...17
 dichiarare vincolanti in Svizzera nuove prescrizioni internazionali concernenti la costruzione e l’equipaggiamento, che concernono particolari
 tecnici d’importanza secondaria.
 Sono sentite le autorità interessate. In caso di divergenze d’opinione tra
 autorità federali decide il Consiglio federale.
 
-1.4.1
-1.4.1.1
-1.4.1.2
-1.4.2
-1.517
+1.518
 
 Classificazione secondo il diritto CE
 
@@ -211,28 +209,6 @@ uguale a 600 mm. Tuttavia, quando il quoziente tra l’altezza del baricentro de
 minime di ciascun asse è superiore a 0,90, la velocità massima per
 costruzione è limitata a 30 km/h;
 
-Trattori a ruote:
-
-13
-14
-15
-16
-17
-
-Abrogato dal n. I dell’O del 2 set. 1998 (RU 1998 2475).
-Nuova espressione giusta l’art. 1 n. 9 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
-(RU 1998 1796). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuova espressione giusta l’art. 1 n. 9 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
-(RU 1998 1796).
-Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 3182).
-Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4181).
-
-3
-
-741.413
-
-Circolazione stradale
-
 1.5.1.3
 
 Classe T3
@@ -250,6 +226,26 @@ n. 2003/37/CE);
 
 Classe T5
 Trattori la cui velocità massima per costruzione è superiore a 40 km/h;
+
+Trattori a ruote:
+
+15
+16
+17
+18
+
+Nuova espr. giusta l’art. 1 n. 9 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
+(RU 1998 1796). Di detta modifica è tenuto conto in tutto il presente testo.
+Nuova espr. giusta l’art. 1 n. 9 dell’O del 22 giu. 1998, in vigore dal 1° gen. 1998
+(RU 1998 1796).
+Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 3182).
+Introdotto dal n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4181).
+
+3
+
+741.413
+
+Circolazione stradale
 
 1.5.2
 
@@ -310,12 +306,6 @@ Macchine intercambiabili trainate destinate ad usi agricoli o forestali, la
 cui somma delle masse tecnicamente ammissibili per asse è superiore a
 3500 kg.
 
-4
-
-Esigenze tecniche per i trattori agricoli
-
-741.413
-
 1.5.5
 
 Velocità massima per le classi R e S
@@ -331,11 +321,17 @@ Lettera a per i rimorchi, progettati per velocità inferiori o uguali a
 
 Lettera b per i rimorchi, progettati per velocità superiori a 40 km/h.
 
+4
+
+741.413
+
+Esigenze tecniche per i trattori agricoli
+
 2
 
 Esigenze tecniche
 
-2.118
+2.119
 
 Le prescrizioni della CE (direttive CE), della Commissione economica
 per l’Europa (regolamenti ECE) o dell’Organizzazione di cooperazione e
@@ -343,31 +339,68 @@ di sviluppo economici (norme OCSE), menzionate ai numeri 2.4–2.15, si
 applicano alle singole esigenze tecniche per i trattori agricoli e i loro
 rimorchi.
 
-2.1a19
+2.1a20
 
 Laddove nei regolamenti ECE sono previste esigenze o termini transitori
 divergenti, si applicano le esigenze o i termini transitori delle direttive CE
 pertinenti.
 
-2.220
+2.221
 
 I testi delle direttive CE, dei regolamenti ECE e delle norme OCSE menzionati non sono pubblicati né nella Raccolta Ufficiale (RU), né nella
 Raccolta sistematica del diritto federale (RS). Possono essere esaminati
 presso l’UFP. I testi delle direttive CE possono essere ottenuti, contro
 pagamento, presso il Centro svizzero d’informazioni sulle norme tecniche
 (switec), Bürglistrasse 29, 8400 Winterthur, e i regolamenti ECE presso
-l’Ufficio federale delle strade, 3003 Berna.21
+l’Ufficio federale delle strade, 3003 Berna.22
 
 2.3
 
 Le date di pubblicazione e modifica di direttive CE e di regolamenti ECE
-sono indicate nell’allegato 2 OETV.22
+sono indicate nell’allegato 2 OETV.23
 
-18
+2.424
+
+Dimensioni/Pesi/Contrassegni
+Atto legislativo diApplicabile alle classi di veicoli
+base CE/CEE25
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.4.126
+
+Peso totale
+
+2.4.227 Pesi di carico
+(zavorratura)
+2.4.3
+Dimensioni
+e peso
+rimorchiabile
 19
 20
 21
 22
+23
+24
+25
+26
+27
+
+Reg.
+ECE n.
+C4.1 R
+
+2009/63/CE, x x x x x x x x x
+allegato I
+x x x x x x
+2009/63/CE, x x
+allegato IV
+89/173/CEE, x x x x x x x x x
+allegato V
+
+S
+
+x x
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
@@ -377,162 +410,155 @@ Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1°
 (RU 2002 3182).
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3182).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4181).
+Nuova espr. giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 
 5
 
 741.413
 
-2.423
-
 Circolazione stradale
 
-Dimensioni/Pesi/Contrassegni
-Direttiva di
+Atto legislativo diApplicabile alle classi di veicoli
 base CE/CEE
-
-Applicabile alle classi di veicoli
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.4.1
+2.4.4
 
-Peso totale
-
-2.4.2
-
-2.4.5
-
-Pesi di carico
-(zavorratura)
-Dimensioni
-e peso
-rimorchiabile
 Targhetta
 del fabbricante
-Targa posteriore
+2.4.528 Targa posteriore
 
-2.524
-
-Propulsione/Gas di scarico/Livello sonoro
-
-2.4.3
-2.4.4
+2.529
 
 Reg.
 ECE n.
 C4.1 R
 
-S
-
-74/151/CEE; x x x x x x x x x
-allegato I
-74/151/CEE, x x
-x x x x x x
-allegato IV
 89/173/CEE, x x x x x x x x x
 allegato V
-
-x x
-
-89/173/CEE, x x x x x x x x x
-allegato V
-74/151/CEE, x x x x x x x x x
+2009/63/CE, x x x x x x x x x
 allegato II
 
+S
+
 x x
 x x
 
-Direttiva di
-Applicabile alle classi di veicoli
+Propulsione/Gas di scarico/Livello sonoro
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE o
-Norma OCSE n.
+norma OCSE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.5.1
-2.5.2
-2.5.3
-
-2.5.4
-2.5.5
 
 Regolatore del
 regime
-Livello sonoro/
+2.5.230 Livello sonoro/
 Dispositivo di
 scappamento
-Livello sonoro
+2.5.331 Livello sonoro
 all’altezza
 dell’orecchio
 del conducente
-Serbatoio per
+2.5.432 Serbatoio per
 carburante
+2.5.5
 Emissioni diesel
 *
 
-23
-24
+28
+29
+30
+31
+32
 
 6
+
+89/173/CEE,
+allegato II
+2009/63/CE,
+allegato VI
 
 Reg.
 ECE n.
 C4.1 R
 
-89/173/CEE, x x x x x x x x x
-allegato II
-74/151/CEE, x x x x x x x x x
-allegato VI
-
 S
+
+x x x x x x x x x
+x x x x x x x x x
 
 ECE-R 51
 
-77/311/CEE, x x x x x x x x x
-o Norma n. V
-74/151/CEE, x x x x x x x x x
+2009/76/CE
+x x x x x x x x x
+o norma OCSE
+n. V
+2009/63/CE,
 allegato III
-2000/25/CE x x x x x x x x x
+2000/25/CE
+
+x x x x x x x x x
+
+ECE-R 96
+
+x x x x x x x x x
+
+ECE-R 49*
+ECE-R 96*
 
 Solo in riferimento alle fasi citate nella direttiva corrispondente.
 
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-
-ECE-R 96
-ECE-R 49*
-ECE-R 96*
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 
 741.413
 
 Esigenze tecniche per i trattori agricoli
 
-2.625
+2.633
 
 Trasmissione
-Direttiva di
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
-
-Applicabile alle classi di veicoli
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.6.1
 
-2.6.3
-
 Misurazione
 della velocità
 massima
+2.6.2
 Prese di forza
 e relative
 protezioni
-Retromarcia
+2.6.334 Dispositivo di
+rimorchio e
+retromarcia
 
-2.726
+2.735
 
-Assi/Sospensione
+Reg.
+ECE n.
+C4.1 R
 
-2.6.2
+74/152/CEE
 
 x x x x x x x x x
 
@@ -540,108 +566,68 @@ x x x x x x x x x
 
 x x x x x x x x x
 
-79/533/CEE
+2009/58/CE
 
 x x x x x x x x x
 
-Carichi
-sull’asse
-
-2.827
-
-Ruote/Pneumatici
-
-Sterzo
-
-25
-26
-27
-28
-
-Dispositivi
-di sterzo
-
-C4.1 R
-
-x x x x x x x x x
-
-Direttiva di
-base CE/CEE
-
-Applicabile alle classi di veicoli
-
-75/321/CEE
-
 S
 
-x x
-
-Reg.
-ECE n.
-
-…/…/CE
-
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.9.1
-
-C4.1 R
-
-Applicabile alle classi di veicoli
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.928
-
-Reg.
-ECE n.
-
-74/151/CEE, x x x x x x x x x
-allegato I
-
-Direttiva di
+Assi/Sospensione
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
-
-S
-
-Applicabile alle classi di veicoli
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.7.1
 
-Pneumatici
+Carichi
+sull’asse
 
-C4.1 R
+2.836
 
-74/152/CEE
-
-Direttiva di
-base CE/CEE
-
-2.8.1
+Ruote/Pneumatici
 
 Reg.
 ECE n.
+C4.1 R
 
-x x x
+2009/63/CE, x x x x x x x x x
+allegato I
 
 S
 
 x x
 
+Atto legislativo di Applicabile alle classi di veicoli
+base CE/CEE
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.8.1
+
+33
+34
+35
+36
+
+Pneumatici
+
+…/…/CE
+
 Reg.
 ECE n.
 C4.1 R
 
+x x x x x x x x x
+
 S
 
-x
+x x
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
 
@@ -649,13 +635,37 @@ Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 200
 
 741.413
 
+2.937
+
 Circolazione stradale
 
-2.1029 Freni
-Direttiva di
+Sterzo
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
 
-Applicabile alle classi di veicoli
+Reg.
+ECE n.
+
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.9.1
+
+Dispositivi
+di sterzo
+
+2009/66/CE
+
+x x x
+
+C4.1 R
+
+S
+
+x
+
+2.1038 Freni
+Atto legislativo di Applicabile alle classi di veicoli
+base CE/CEE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.10.1
@@ -690,96 +700,108 @@ x x ECE-R 13
 ECE-R 13
 x x
 
-2.1130 Carrozzeria
-Direttiva di
+2.1139 Carrozzeria
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
-
-Applicabile alle classi di veicoli
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.11.1
+2.11.140
+2.11.2
+
+2.11.3
 
 Piattaforme
 di carico
-
-2.11.2
-
 Vetri
-
-2.11.3
-2.11.4
-2.11.5
-2.11.6
-2.11.7
-
-29
-30
-
-8
-
 Vetri
 Campo di
 visibilità/
 tergicristalli
-Protezione degli
-elementi motore
+
+2009/60/CE
 
 Reg.
 ECE n.
 C4.1 R
 
-74/152/CEE, x x x x x x x x x
-allegato,
-numero 2
 89/173/CEE, x x x x x x
 x x
 allegato III
 92/22/CEE
 x
 74/347/CEE x x x x x x x x x
-89/173/CEE, x x x x x x x x x
-allegato II,
+
+2.11.3a41
+2008/2/CE** x x x x x x
+2.11.4
+Protezione degli 89/173/CEE, x x x x x x x x x
+elementi motore allegato II,
 numero 2
+2.11.5
+Antispruzzi
 91/226/CEE
 x
-…/…/CE
+37
+38
+39
+40
+41
 
-Antispruzzi
-Dispositivo di
-protezione
-posteriore
-Dispositivo di
-89/297/CEE
-protezione laterale
-*
-Eccetto i parabrezza in vetro temperato.
-
-x
+8
 
 S
 
+x x x x x x x x x
 ECE-R 43*
 ECE-R 43*
 ECE-R 71
+ECE-R 71
 
 x
-x
-x
 
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4181).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Introdotto dal n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5797).
 
 741.413
 
 Esigenze tecniche per i trattori agricoli
 
-2.1231 Abitacolo
-Direttiva di
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-Applicabile alle classi di veicoli
+2.11.6
+2.11.7
+
+Reg.
+ECE n.
+C4.1 R
+
+S
+
+Dispositivo di …/…/CE
+x
+protezione
+posteriore
+Dispositivo di 89/297/CEE
+x
+x
+protezione
+laterale
+* Eccetto i parabrezza in vetro temperato.
+** Dal 1° mag. 2008 questa direttiva sostituisce la direttiva 74/347/CEE per le
+categorie di veicoli indicate.
+
+2.1242 Abitacolo
+Atto legislativo di Applicabile alle classi di veicoli
+base CE/CEE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.12.1
@@ -791,11 +813,13 @@ T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 2.12.7
 2.12.8
 
+42
+
 Spazio di manovra 80/720/CEE
 e accesso al posto
 di guida
-Sedile del
 78/764/CEE
+Sedile del
 conducente
 Sedili dei
 76/763/CEE
@@ -834,11 +858,18 @@ x
 x
 x
 
-2.1332 Dispositivo d’illuminazione
-Direttiva di
-base CE/CEE
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4181).
 
-Applicabile alle classi di veicoli
+9
+
+741.413
+
+Circolazione stradale
+
+2.1343 Dispositivo d’illuminazione
+Atto legislativo di Applicabile alle classi di veicoli
+base CE/CEE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.13.1
@@ -852,22 +883,19 @@ dei dispositivi
 d’illuminazione
 *
 
-31
-32
-
 Reg.
 ECE n.
 C4.1 R
 
 S
 
-78/933/CEE
+2009/61/CE
 
 x x x x x x x x x
 
 x x ECE-R 86*
 
-79/532/CEE
+2009/68/CE
 
 x x x x x x x x x
 
@@ -878,44 +906,34 @@ x x ECE-R 1,
 
 Solo per i dispositivi citati nella direttiva corrispondente.
 
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
-
-9
-
-741.413
-
-Circolazione stradale
-
-2.1433 Altre esigenze ed equipaggiamenti supplementari
-Direttiva di
+2.1444 Altre esigenze ed equipaggiamenti supplementari
+Atto legislativo di Applicabile alle classi di veicoli
 base CE/CEE
-
-Applicabile alle classi di veicoli
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.14.1
-2.14.2
-2.14.3
-2.14.4
-
-Soppressione
-75/322/CEE
+2.14.145 Soppressione
+2009/64/CE
 delle perturbazioni
 radioelettriche
-Specchio
-74/346/CEE
+2.14.246 Specchio
+2009/59/CE
 retrovisore
-Avvisatore
 74/151/CEE,
+2.14.347 Avvisatore
 acustico
 allegato V
-Agganciamento 89/173/CEE
+2.14.4 Agganciamento 2009/63/CE,
 di rimorchi/
-allegato IV
+allegato V
 Peso sul timone
+
+43
+44
+45
+46
+47
+
+10
 
 Reg.
 ECE n.
@@ -934,58 +952,63 @@ x x x x x x x x x
 ECE-R 28
 x x
 
-2.1534 Dispositivi di protezione del conducente
-Direttiva di base Applicabile alle classi di veicoli
-CE/CEE o norma
-OCSE
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4181).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+
+741.413
+
+Esigenze tecniche per i trattori agricoli
+
+2.1548 Dispositivi di protezione del conducente
+Atto legislativo di Applicabile alle classi di veicoli
+base CE/CEE49 o
+norma OCSE
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.15.1
-2.15.2
-2.15.3
-2.15.4
-2.15.5
-2.15.6
+2.15.150 Prova dinamica
 
-33
-34
-
-10
-
-Prova dinamica
-
-77/536/CEE* x
-x x x
+2009/57/CE* x
+x x
 o norma
-OCSE n. III *
-Prova statica
-79/622/CEE* x
-x x x
+OCSE n. III*
+2.15.251 Prova statica
+2009/75/CE* x
+x x
 o norma
 OCSE n. IV*
-Dispositivo di
 86/298/CEE*
 x
-x
+2.15.3 Dispositivo di
 protezione fissato o norma
 posteriormente
 OCSE n. VII*
-Dispositivo di
 87/402/CEE*
 x
-x
+2.15.4 Dispositivo di
 protezione fissato o norma
 anteriormente
 OCSE n. VI*
-Dispositivo di
 …/…/CE*
+2.15.5 Dispositivo di
 protezione per i
 o norma
 trattori a cingoli OCSE n. VIII*
-Stabilità
+2.15.6 Stabilità
 …/…/CE
-x
-* In combinato disposto con la direttiva n. 76/115/CEE
+* In combinato disposto con la direttiva 76/115/CEE
+
+48
+49
+50
+51
 
 Reg.
 ECE n.
@@ -993,20 +1016,27 @@ C4.1 R
 
 S
 
-x
-x
-x
-x
 x x
+x x
+x x
+x x
+x x
+x
 
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4181).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2181).
+Nuova espr. giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
+Nuovo testo giusta il n. I dell'O del 14 ott. 2009, in vigore dal 1° apr. 2010
+(RU 2009 5797).
 
-Esigenze tecniche per i trattori agricoli
+11
 
 741.413
+
+Circolazione stradale
 
 3
 
@@ -1030,17 +1060,17 @@ Disposizioni transitorie
 
 I veicoli messi in circolazione innanzi il 1° ottobre 1995 devono essere
 conformi alle esigenze del diritto previgente. Essi beneficiano delle facilitazioni accordate dalla presente ordinanza se soddisfano le condizioni e
-gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV35 36 vigono le disposizioni transitorie di detti
+gli obblighi che potrebbero accompagnare queste facilitazioni. Conseguentemente, per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV52 53 vigono le disposizioni transitorie di detti
 regolamenti; tuttavia, la data dell’importazione o della costruzione in
 Svizzera è determinante per l’immatricolazione.
 
 3.3.2
 
 Le approvazioni generali CE, le approvazioni parziali CE, altre approvazioni e i marchi di conformità, rilasciati dagli Stati esteri secondo il diritto
-internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f37 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
+internazionale, menzionato in Allegato 2 OETV, come anche le dichiarazioni di conformità giusta gli articoli 2 lettera f54 e 14 OATV sono riconosciuti già dal 1° luglio 1995 nel quadro della procedura d’approvazione
 del tipo.
 
-3.3.338
+3.3.355
 
 Per l’applicazione dei regolamenti internazionali menzionati in Allegato 2 OETV vigono le disposizioni transitorie dei rispettivi regolamenti;
 tuttavia la data dell’importazione o della costruzione in Svizzera è determinante per l’immatricolazione.
@@ -1050,28 +1080,33 @@ tuttavia la data dell’importazione o della costruzione in Svizzera è determin
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1995.
 
-35
-36
+52
+53
 
 RS 741.41
 Nuovo termine giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
-(RU 2002 3182). Di tale modificazione è tenuto conto in tutto il presente testo.
-Nuova espressione giusta il n. I dell’O del 2 set. 1998 (RU 1998 2475).
+(RU 2002 3182). Di tale modifica è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 2 set. 1998 (RU 1998 2475).
 Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2475).
 
-37
-38
-
-11
-
-741.413
-
-Circolazione stradale
-
-Allegato39
-
-39
+54
+55
 
 12
 
+Esigenze tecniche per i trattori agricoli
+
+741.413
+Allegato56
+
+56
+
 Abrogato dal n. II dell’O del 21 ago. 2002 (RU 2002 3182).
+
+13
+
+741.413
+
+14
+
+Circolazione stradale
