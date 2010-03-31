@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.100"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83552/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/83554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16917"
 format: "pdf-layout"
 ---
@@ -242,9 +242,9 @@ Die davon betroffenen Grundeigentümer sind in geeigneter Weise in das Verfahren
 
 <sup>1</sup> Der Gestaltungsplan enthält für eine zusammenhängende Baulandfläche von mindestens 3000 m<sup>2</sup> Sonderbestimmungen, welche in der Regel auf einem Plan und in Vorschriften festgehalten werden. Für die Kernzone können die Gemeinden die Mindestfläche auf 1500 m<sup>2</sup> herabsetzen.
 
-<sup>2</sup> Sofern der Gestaltungsplan mehrere, wesentliche Vorteile gegenüber der Normalbauweise beinhaltet, können darin Ausnahmen von den kantonalen und kommunalen Bauvorschriften festgelegt werden. Ferner kann die Durchmischung der Nutzung zugelassen werden, sofern Zweck und Charakter der betreffenden Zone grundsätzlich gewahrt bleiben.
+<sup>2</sup> Sofern die Sonderbestimmungen mindestens die Einhaltung des Minergiestandards für Wohnbauten vorschreiben und der Gestaltungsplan mehrere, wesentliche Vorteile gegenüber der Normalbauweise beinhaltet, können darin Ausnahmen von den kantonalen und kommunalen Vorschriften festgelegt werden. Ferner kann die Durchmischung der Nutzung zugelassen werden, sofern Zweck und Charakter der betreffenden Zone grundsätzlich gewahrt bleiben.
 
-<sup>3</sup> Vorteile im Sinne von Abs. 2 liegen namentlich vor, wenn eine besonders grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, bedeutende Massnahmen zur Steigerung der Energieeffizienz getroffen werden, preisgünstiger Wohnraum für Familien geschaffen wird, die Bauten sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen ausgewiesen werden.
+<sup>3</sup> Vorteile im Sinne von Abs. 2 liegen namentlich vor, wenn eine besonders grosszügige und zweckmässige Anlage der Frei-, Spiel- und Abstellflächen vorgesehen ist, preisgünstiger Wohnraum für Familien geschaffen wird, die Bauten sich gut in die Umgebung einfügen, ein gutes Gesamtbild ergeben, dank verdichtetem Bauen wenig Land verbrauchen und sich architektonisch besonders auszeichnen oder andere im öffentlichen Interesse liegende Mehrleistungen ausgewiesen werden.
 
 <sup>4</sup> Die Gemeinden können im Zonenplan oder Baureglement für bestimmte Gebiete oder für grössere Bauten und Anlagen die Gestaltungsplanpflicht einführen.
 
@@ -936,7 +936,7 @@ Mai 2000:[^67]
 
 <sup>3</sup> Die beim Inkrafttreten dieser Änderung bei kantonalen Amtsstellen hängigen Baugesuche sind durch diese zu Ende zu führen.
 
-[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b) und vom 19. September 2007 (GS 21-146).
+[^1]: GS 17-685 mit Änderungen vom 26. Oktober 1994 (GS 19-10); vom 6. März 1996 (Verordnung über die amtliche Vermessung, GS 19-115); vom 8. Mai 1996 (GS 19-120), vom 16. September 1998 (Geschäftsordnung KR, GS 19-324), vom 15. September 1999 (Strassenverordnung, GS 19-434), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61k), vom 28. März 2007 (Umsetzung NFA, GS 21-121b), vom 19. September 2007 (GS 21-146) und vom 16. September 2009 (Energiegesetz, GS 22-77b).
 [^2]: Angenommen in der Volksabstimmung vom 6. Dezember 1987 mit 18 900 Ja gegen 15 113 Nein (Abl 1987 1193); Änderungen vom 8. Mai 1996 in der Volksabstimmung vom 1. Dezember 1996 mit 20 121 Ja gegen 10 108 Nein (Abl 1996 1671), vom 28. März 2007 in der Volksabstimmung vom 17. Juni 2007 mit 22 723 Ja gegen 7282 Nein (Abl 2007 1085) und vom 19. September 2007 in der Volksabstimmung vom 25. November 2007 mit 22 244 Ja gegen 4 429 Nein (Abl 2007 2188).
 [^3]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^4]: Abs. 3 in der Fassung vom 19. September 2007.
@@ -955,7 +955,7 @@ Mai 2000:[^67]
 [^17]: Überschrift, Abs. 1 und 3 (neu) in der Fassung vom 19. September 2007.
 [^18]: Abs. Bst. a in der Fassung vom 19. September 2007.
 [^19]: Fassung vom 8. Mai 1996.
-[^20]: Abs. 3 in der Fassung vom 19. September 2007.
+[^20]: Abs. 2 und 3 in der Fassung vom 16. September 2009.
 [^21]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^22]: Abs. 1 in der Fassung vom 8. Mai 1996.
 [^23]: Abs. 2 in der Fassung vom 19. September 2007.
@@ -1012,4 +1012,4 @@ Mai 2000:[^67]
 [^74]: SRSZ 451.100; GS 16-313.
 [^75]: SRSZ 420.110; GS 18-363.
 [^76]: SRSZ 213.421; GS 17-376.
-[^77]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398) und vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314).
+[^77]: Am 1. September 1988 in Kraft getreten (GS 17-706); Änderungen vom 26. Oktober 1994 am 1. November 1995 (Abl 1995 1525), vom 6. März 1996 am 1. Juni 1996 (Abl 1996 730), vom 8. Mai 1996 am 1. Januar 1997 (Abl 1996 1738), vom 16. September 1998 am 1. Dezember 1998 (Abl 1998 1332), vom 15. September 1999 am 1. Januar 2000 (Abl 2000 76), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 16. September 2009 am 1. April 2010 (Abl 2010 450).
