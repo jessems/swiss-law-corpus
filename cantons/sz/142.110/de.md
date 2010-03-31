@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/84463/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/84465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ Einberufung
 Nach der verfassungsmässigen Gesamterneuerung lädt der Alterspräsident den
 Kantonsrat auf einen Zeitpunkt zwischen dem 20. und dem 30. Juni des Wahljahres zur konstituierenden Sitzung ein.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
@@ -197,7 +197,7 @@ Aufgaben
 
 Die Ratsleitung hat namentlich folgende Aufgaben:
 a) Sie gibt dem Rat bekannt, welche Geschäfte ständigen Kommissionen zugewiesen werden.
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -307,7 +307,7 @@ Mitwirkung und Aufsicht bei Konkordaten
 Der Regierungsrat informiert die Konkordatskommission rechtzeitig über die
 Aufnahme, den Gegenstand und den Verlauf von Konkordatsverhandlungen.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 5
 
@@ -433,7 +433,7 @@ dieses nur bestimmten Berechtigten abgeben.
 1
 2
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 7
 
@@ -558,7 +558,7 @@ Die Fraktionen umfassen die Mitglieder des Kantonsrates gleicher Parteizugehöri
 bilden. Ein Ratsmitglied kann nicht mehr als einer Fraktion angehören.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 9
 
@@ -675,7 +675,7 @@ Geschäfte mindestens zwanzig Tage vorher zu den Sitzungen ein und gibt die
 Einladung im Amtsblatt bekannt.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 11
 
@@ -801,7 +801,7 @@ Sammlung beizulegen.
 2
 Alle Beschlüsse sind im endgültigen Wortlaut ins Protokoll aufzunehmen.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 13
 
@@ -920,7 +920,7 @@ eine allgemeine Anregung mit einer kurzen Begründung dem Sekretariat zuhanden d
 Die Einzelinitiative wird einer Kommission überwiesen. Diese holt die Stellungnahme des Regierungsrates ein und unterbreitet dem Kantonsrat Bericht
 und Antrag.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 15
 
@@ -1053,7 +1053,7 @@ Petitionen gegen Entscheide richterlicher Instanzen sind an die zuständigen
 Gerichte zur beförderlichen Stellungnahme weiterzuleiten.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 17
 
@@ -1189,7 +1189,7 @@ Der Kantonsratspräsident kann die Beschränkung der Redezeit beantragen.
 Kein Mitglied darf während seines Vortrages unterbrochen werden, ausser vom
 Präsidenten, wenn dieser es zur Handhabung der Geschäftsordnung als angezeigt erachtet.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 19
 
@@ -1311,27 +1311,27 @@ Los.
 1
 2
 
-§ 77
+§ 77 71
 
 Geheime Wahlen
 
 Durch geheime Wahlen werden gewählt:
 a) der Landammann und der Landesstatthalter;
 b) die Präsidenten und die Mitglieder des Kantonsgerichtes, des Verwaltungsgerichtes und des kantonalen Strafgerichtes;
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 21
 
 142.110
 c) der Bankrat, die Bankkommission nebst zwei Ersatzmännern sowie der Präsident des Bankrates und der Bankkommission;
 d) die Mitglieder des Erziehungsrates;
-e) der Staatsschreiber und der Staatsanwalt.
+e) der Staatsschreiber sowie der Oberstaatsanwalt und die Stellvertretung.
 § 78
 
 Offene Wahlen
 
 Durch offenes Handmehr oder Erheben von den Sitzen werden alle Kommissionen bestellt und alle übrigen Wahlen vorgenommen.
-§ 79 71
+§ 79 72
 § 80
 
 Verfahren bei geheimen Wahlen
@@ -1361,12 +1361,12 @@ Vernichtung der Stimmzettel
 Am Schluss der Wahlen oder Sitzungen sind die eingesammelten Stimmzettel
 durch den Standesweibel zu vernichten.
 VII. Schlussbestimmungen
-§ 82 72
+§ 82 73
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:73
+a) Gesetz über die Wahlen und Abstimmungen vom 15. Oktober 1970:74
 
 § 53 Abs.2
 Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kantonsrat Bericht und Antrag erstattet.
@@ -1374,23 +1374,23 @@ Der Regierungsrat übermittelt sie an die zuständige Kommission, die dem Kanton
 
 142.110
 b) Verordnung über die Organisation des Regierungsrates und der kantonalen
-Verwaltung vom 27. November 1986:74
+Verwaltung vom 27. November 1986:75
 
 § 3 Abs. 3 (neu)
 Der Regierungsrat informiert den Kantonsrat periodisch, mindestens einmal pro
 Legislaturperiode, über seine Beurteilung der Entwicklung und die wesentlichen
 Ziele und Mittel des staatlichen Handelns.
 c) Verordnungen über die Besoldung der Behörden und das Dienstverhältnis des
-Staatspersonals vom 20. November 1968:75
+Staatspersonals vom 20. November 1968:76
 
 § 16
 wird aufgehoben.
-d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:76
+d) Verordnung über den Strafprozess im Kanton Schwyz vom 28. August 1974:77
 
 § 172 Bst. b
 (Das Recht der Begnadigung wird ausgeübt:)
 b) in den übrigen Fällen von der zuständigen Kommission des Kantonsrates.
-e) Planungs- und Baugesetz vom 14. Mai 1987:77
+e) Planungs- und Baugesetz vom 14. Mai 1987:78
 
 § 8 Abs. 3
 Die zuständige Kommission des Kantonsrates begleitet die Richtplanung, gibt
@@ -1415,9 +1415,9 @@ dem fakultativen Referendum unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.78
+Das Büro des Kantonsrates bezeichnet den Zeitpunkt des lnkrafttretens.79
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 23
 
@@ -1434,7 +1434,7 @@ Sinne von § 56a eine Frist von fünf Jahren. § 56a Abs. 2 bleibt vorbehalten.
 Die im Zeitpunkt des Inkrafttretens dieser Änderung gewählten Mitglieder von
 Interkantonalen Geschäftsprüfungskommissionen bleiben bis zu einem allfälligen Rücktritt, längstens bis zum Ablauf der Amtsdauer 2004 – 2008 im Amt.
 
-Anhang: 79
+Anhang: 80
 
 Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 
@@ -1451,7 +1451,7 @@ Rechts- und Justizkommission
 -
 
 Oberaufsicht über die Rechtspflege (exklusive verwaltungsinterne Verwaltungsrechtspflege) sowie über die beauftragte Person für Öffentlichkeit und
-Datenschutz 80
+Datenschutz 81
 Prüfung der vom Kantonsrat zu validierenden Wahlen
 Vorberatung von neuen oder zu revidierenden Rechtspflegeerlassen
 Vorberatung oder Entscheid von Begnadigungsgesuchen nach Massgabe der
@@ -1487,7 +1487,7 @@ Vorberatung von Vorlagen, welche die Bereiche Gesundheit, Heime und
 Spitäler, Sozialhilfe und Sozialversicherung sowie Lebensmittel- und Seuchenpolizei betreffen
 Vorberatung von Bürgerrechtsvorlagen
 
-Konkordatskommission 81
+Konkordatskommission 82
 -
 
 Information über Aufnahme, Gegenstand und Verlauf von Konkordatsverhandlungen
@@ -1499,13 +1499,13 @@ Regelung der Berichterstattung über die Tätigkeit Interkantonaler Geschäftspr
 Aufsichtskommission für die Kantonalbank
 -
 
-vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank82
+vgl. § 16 des Gesetzes über die Schwyzer Kantonalbank83
 
 1
 GS 16-841 mit Änderungen vom 27. Januar 1988 (GS 17-738), vom 27. Januar 1993 (GS 18325), vom 16. September 1998 (GS 19-317), vom 26. Juni 2003 (GS 20-416), vom 25. Mai
 2005 (GS 21-26), vom 15. Februar 2006 (GS 21-60), vom 28. März 2007 (GS 21-117c), vom
-25. April 2007 (GS 21-126) und vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS
-21-153d).
+25. April 2007 (GS 21-126), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS
+21-153d) und vom 18. November 2009 (Justizverordnung, GS 22-82n).
 2
 Neu eingefügt am 16. September 1998.
 3
@@ -1522,7 +1522,7 @@ Fassung vom 16. September 1998.
 Die früheren Abs. 2-4 wurden in der Fassung vom 27. Januar 1988 zu Abs. 3-5; Abs. 1, 2, 5
 und 6 sowie Randtitel in der Fassung vom 16. September 1998.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 25
 
@@ -1665,38 +1665,40 @@ Abs. 2 und 4 in der Fassung vom 27. Januar 1988.
 Abs. 1 und 3 in der Fassung vom 27. Januar 1988, wo die früheren Abs. 2 und 3 zu Abs. 4
 und 5 wurden; Abs. 2 in der Fassung vom 16. September 1998.
 71
-Aufgehoben am 16. September 1998.
+Bst. e in der Fassung vom 18. November 2009.
 72
-Fassung vom 16. September 1998.
+Aufgehoben am 16. September 1998.
 73
-SRSZ 120.100.
+Fassung vom 16. September 1998.
 74
-SRSZ 143.110.
+SRSZ 120.100.
 75
-SRSZ 140.510.
+SRSZ 143.110.
 76
-SRSZ 233.110.
+SRSZ 140.510.
 77
-SRSZ 400.100.
+SRSZ 233.110.
 78
+SRSZ 400.100.
+79
 Auf den 1. August 1977 in Kraft getreten (GS 16-856); Änderungen vom 27. Januar 1988
 sind am 1. Juni 1988 (GS 17-742), vom 27. Januar 1993 am 1. Juni 1993 (GS 18-326), vom
 16. September 1998 am 1. Dezember 1998 (§§ 29a bis 29c am 1. Januar 1999, Abl 1998
 1332), vom 26. Juni 2003 am 1. September 2003 (Abl 2003 1284), vom 25. Mai 2005 am 18.
 November 2005 (Abl 2005 1850), vom 15. Februar 2006 am 1. April 2006 (Abl 2006 548),
 vom 28. März 2007 am 1. Januar 2007 (Abl 2007 925), vom 25. April 2007 am 1. Januar
-2008 (Abl 2007 2001) und vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) in Kraft
-getreten.
-79
-Neu angefügt am 16. September 1998.
+2008 (Abl 2007 2001), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) und vom
+18. November 2009 am 1. April 2010 (§ 77 Bst. e, Abl 2010 643) in Kraft getreten.
 80
-Fassung vom 23. Mai 2007.
+Neu angefügt am 16. September 1998.
 81
-Neu eingefügt am 15. Februar 2006.
+Fassung vom 23. Mai 2007.
 82
+Neu eingefügt am 15. Februar 2006.
+83
 SRSZ 321.100.
 53
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 27
