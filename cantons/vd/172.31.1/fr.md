@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2008-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ba304986-19a5-4d33-a279-cd9e8170d78f/html"
+version: "2010-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/82c1a3e6-537a-4743-8b2f-77e3ab8b13b5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -319,7 +319,7 @@ arrête
 <sup>1</sup> Lorsque le cahier des charges du collaborateur est modifié au point qu'il implique un changement de fonction :
 
 - a. le salaire nominal du collaborateur est maintenu si la nouvelle fonction est inférieure à la précédente et que le changement n'est pas imputable au collaborateur ;
-- b. en cas de promotion, le nouveau salaire initial est au moins égal à l'ancien, majoré d'une augmentation annuelle ordinaire.
+- b. ...
 
 <sup>2</sup> L'article 15 est réservé.
 
@@ -369,19 +369,13 @@ arrête
 
 <sup>3</sup> Une indemnité de déménagement peut être accordée au collaborateur transféré.
 
-###### Art. 54 Indemnité pour travaux spéciaux (Lpers, art 28)[^16]
+###### Art. 54 Indemnité pour service de piquet (Lpers, art 28)[^16]
 
-<sup>1</sup> Lorsque le collaborateur est appelé à effectuer des travaux spéciaux imposés par une modification de l'organisation du travail, qui implique notamment un effort particulier ou un désagrément, il perçoit une indemnité dont le montant est fixé par l'autorité d'engagement sur préavis du SPEV.
+<sup>1</sup> …
 
 <sup>2</sup> Une indemnité pour service de piquet est versée selon des modalités fixées par le Conseil d'Etat.
 
-###### Art. 55 Indemnité pour remplacement dans une fonction supérieure (Lpers, art 28)[^17]
-
-<sup>1</sup> Lorsque le collaborateur est appelé à remplacer le titulaire d'une fonction supérieure pour un délai équivalent ou supérieur à trois mois, il perçoit une indemnité dès le premier jour du remplacement.
-
-<sup>2</sup> En règle générale, le montant de l'indemnité est égal à la moitié de la différence entre le minimum du salaire prévu pour sa fonction habituelle et le minimum du salaire de la fonction dans laquelle se fait le remplacement.
-
-<sup>3</sup> Lorsque le remplacement est inférieur à trois mois, l'article 54, alinéa 1 s'applique.
+###### Art. 55 …[^17]
 
 ## Section V Prestations diverses
 
