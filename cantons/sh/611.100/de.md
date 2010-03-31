@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.100"
 title: "Gesetz über den Finanzhaushalt des Kantons und der Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73555/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/73556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14556"
 format: "pdf"
 ---
@@ -14,13 +14,11 @@ format: "pdf"
 Gesetz
 über den Finanzhaushalt
 des Kantons und der Gemeinden
-(Finanzhaushaltgesetz)
+(Finanzhaushaltsgesetz)
 vom 26. Juni 1989
 
 Der Grosse Rat des Kantons Schaffhausen,
-1)
-
-in Ausführung von Art. 70 und Art. 105 der Kantonsverfassung ,
+in Ausführung von Art. 70 und Art. 105 der Kantonsverfassung 1),
 beschliesst als Gesetz:
 
 I.
@@ -30,8 +28,7 @@ Haushaltführung
 
 Art. 1
 1
-Dieses Gesetz regelt die Haushaltführung von Kanton und Ge- Geltungsbereic
-h
+Dieses Gesetz regelt die Haushaltführung von Kanton und Ge- Geltungsbereich
 meinden.
 2
 Es gilt für die kantonale Verwaltung, einschliesslich der unselbständigen Anstalten sowie für die Rechtspflege und, mit Ausnahme
@@ -46,13 +43,14 @@ Jede Ausgabe bedarf einer gesetzlichen Grundlage. Eine gesetzli- Gesetzmässigch
 Amtsblatt 1989, S. 977; Rechtsbuch 1964, Nr. 34a.
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2011
 
 1
 
 611.100
 
-Finanzhaushaltgesetz
+Finanzhaushaltsgesetz
+
 voraussehbare Folge von Gesetzen und gleichgestellten Beschlüssen ist.
 
 Wirtschaftlichkeit
@@ -104,17 +102,16 @@ Die Rechnungsführung ist nach den Grundsätzen der Bruttoverbuchung sowie der q
 
 Schaffhauser Rechtsbuch 1997
 
+Finanzhaushaltsgesetz
+
 611.100
 
-Finanzhaushaltgesetz
-
 Art. 9
+1
 Die Bestandesrechnung enthält die Vermögenswerte und die Ver- Bestandesrechnung
 pflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
 2
 Die Bilanz erfasst die Aktiven und Passiven beim Jahresschluss.
-1
-
 Art. 10
 1
 Die Aktiven setzen sich zusammen aus dem Finanz- und dem Aktiven
@@ -153,7 +150,7 @@ mehr benötigt werden, sind ins Finanzvermögen zu übertragen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2011
 
 3
 
@@ -165,8 +162,7 @@ Verwaltungsrechnung
 
 Einnahmenbegriff
 
-Ausgabenbegrif
-f
+Ausgabenbegriff
 
 Laufende
 Rechnung
@@ -175,7 +171,8 @@ Investitionsrechnung
 
 4
 
-Finanzhaushaltgesetz
+Finanzhaushaltsgesetz
+
 Art. 13
 Eventualverpflichtungen, wie Bürgschaften und Garantien, werden
 in einem Zusatz zur Bilanz aufgeführt.
@@ -210,11 +207,12 @@ sowie den Finanzierungsfehlbetrag oder -überschuss aus.
 
 Schaffhauser Rechtsbuch 1997
 
+Finanzhaushaltsgesetz
+
 611.100
 
-Finanzhaushaltgesetz
-
 Art. 19
+1
 Das Verwaltungsvermögen wird nach dem Grundsatz einer fi- Abschreibungen
 nanz- und volkswirtschaftlich angemessenen Selbstfinanzierung
 der Investitionsausgaben abgeschrieben.
@@ -231,8 +229,6 @@ werden. Dabei ist vorerst ein allfälliger Bilanzfehlbetrag abzuschreiben.
 Für Abschreibungen von unselbständigen Anstalten gelten Sonderbestimmungen.
 6
 Einzelheiten regelt der Kantonsrat 8) durch Dekret 2).
-1
-
 Art. 20
 Auf die Geltendmachung von Forderungen und die Schuldbetrei- Forderungsbung darf nur verzichtet werden, wenn anzunehmen ist, dass die verzicht
 Betreibung erfolglos sein wird oder der Aufwand bzw. das Prozessrisiko zur ausstehenden Summe in einem offensichtlichen Missverhältnis steht.
@@ -244,8 +240,7 @@ schen Amtsstellen.
 2
 Interne Verrechnungen sind vorzunehmen, wenn sie für die genauere Rechnungsstellung gegenüber Dritten und Spezialfinanzierungen, für die Sicherstellung der wirtschaftlicheren Aufgabenerfüllung oder die Vergleichbarkeit von Rechnungen erforderlich sind.
 Art. 22
-Zur Ermittlung der Leistungsentgelte oder für die wirtschaftliche Be- Kostenrechnun
-g
+Zur Ermittlung der Leistungsentgelte oder für die wirtschaftliche Be- Kostenrechnung
 triebsführung kann eine Kostenrechnung geführt werden.
 Art. 23
 Fonds sind formell ausgeschiedene, rechtlich nicht verselbständigte Fonds
@@ -254,7 +249,7 @@ Zweckbestimmung.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2011
 
 5
 
@@ -262,7 +257,8 @@ Schaffhauser Rechtsbuch 1997
 
 Spezialfinanzierungen
 
-Finanzhaushaltgesetz
+Finanzhaushaltsgesetz
+
 Art. 24
 1
 Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur
@@ -304,20 +300,21 @@ Zeigt sich vor oder während der Ausführung eines Projektes, dass
 der bewilligte Kredit nicht ausreicht, ist vor dem Eingehen neuer
 Verpflichtungen ein Zusatzkredit einzuholen.
 Art. 27
+1
 Mit der Genehmigung des Voranschlags ermächtigt der Kantonsrat 8) den Regierungsrat, einen bestimmten Kredit, den sogenannten Voranschlagskredit, auszugeben.
 2
 Werden Ausgaben in den Voranschlag aufgenommen, denen die
 Rechtsgrundlage auch nach der Genehmigung des Voranschlags
 noch fehlt, so gelten sie erst als bewilligt, wenn die Rechtsgrundlage geschaffen ist.
-1
 
 Schaffhauser Rechtsbuch 1997
 
+Finanzhaushaltsgesetz
+
 611.100
 
-Finanzhaushaltgesetz
-
 Art. 28
+1
 Reicht ein Voranschlagskredit nicht aus, um die vorgesehenen Nachtragskredit
 Aufgaben zu erfüllen, so ist, sofern es sich nicht um unbedeutende
 Abweichungen vom Kreditbetrag handelt, ein Nachtragskredit einzuholen.
@@ -330,8 +327,6 @@ Mehrausgaben
 a) sich auf Grund von Erlassen als gebunden erweisen oder sich
 als gesetzliche Anteile Dritter an bestimmten Erträgen ergeben;
 b) durch vermehrte, den gleichen Gegenstand betreffende Einnahmen gedeckt sind.
-1
-
 Art. 28a 10)
 1
 Objektkredite oder Rahmenkredite können in Form von Verpflich- Verpflichtungskredit
@@ -361,7 +356,7 @@ ihnen zustehenden Kredite nicht überschritten werden.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 7
 
@@ -369,7 +364,7 @@ Schaffhauser Rechtsbuch 1997
 
 Programmvereinbarungen
 
-Finanzhaushaltgesetz
+Finanzhaushaltsgesetz
 Art. 30a 10)
 1
 Der Kanton kann in den vom Bundesrecht bezeichneten Sachgebieten Programmvereinbarungen mit dem Bund abschliessen. Diese legen die zu erreichenden Ziele fest und regeln die Beitragsleistung des Bundes.
@@ -382,7 +377,8 @@ IV.
 
 Voranschlag
 
-Globalbudget
+Globalbudgets
+und Leistungsaufträge
 
 8
 
@@ -403,32 +399,75 @@ der Regierungsrat ermächtigt, die für die Verwaltungstätigkeit unerlässliche
 vorgesehenen Kredite pro Monat in Anspruch zu nehmen.
 4
 Erfordert es die Wirtschaftslage, ist ein Eventualbudget auszuarbeiten. Der Regierungsrat kann jederzeit dessen Genehmigung beantragen.
-Art. 31a 3)
+Art. 31a 11)
 1
-Für bestimmte Amtsstellen, Anstalten und Betriebe können Globalbudgets beschlossen werden. Die zu bewilligenden Aufwendungen und Erträge oder deren Saldos sind gesamthaft oder für einzelne Bereiche festzusetzen und die zu erbringenden Leistungen
-zu umschreiben. Der Kantonsrat 8) bezeichnet die entsprechenden
-Amtsstellen, Anstalten und Betriebe.
+Es können für einzelne Dienststellen Globalbudgets mit entsprechenden Leistungsaufträgen beschlossen werden. Der Kantonsrat
+bezeichnet die entsprechenden Dienststellen.
 2
-Die Rechnung zu den Globalbudgets umfasst auch einen Rechenschaftsbericht über die erbrachten Leistungen.
+Das Globalbudget wird als Saldo zwischen Aufwand und Ertrag
+der einzelnen Dienststelle festgesetzt. Das Globalbudget gibt entweder die Berechtigung, bis zum beschlossenen Betrag einen Aufwandüberschuss zu verursachen, oder die Verpflichtung, einen Ertragsüberschuss zu erzielen.
+3
+Bei einer Änderung des Leistungsauftrages oder der Leistungen
+ist das Globalbudget entsprechend anzupassen. Soweit bei den
 
 Schaffhauser Rechtsbuch 1997
 
+Finanzhaushaltsgesetz
+
 611.100
 
-Finanzhaushaltgesetz
-3
-Die Differenz zwischen dem Voranschlag und der Rechnung kann
-ganz oder teilweise zurückgestellt oder mit Rückstellungen gedeckt
-werden.
+Beratungen des Voranschlages Änderungen des Leistungsauftrages oder des Globalbudgets beantragt werden, hat der Regierungsrat die Auswirkungen des Antrages aufzuzeigen.
 4
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-
+Die Rechnung zu den Globalbudgets umfasst auch einen Rechenschaftsbericht über die erbrachten Leistungen und wird in einem Geschäftsbericht dargestellt.
+Art. 31b 12)
+1
+Ein Globalbudget verfällt am Ende des Rechnungsjahres. Kann Verfall des
+ein Vorhaben innerhalb der Rechnungsperiode nicht abgeschlos- Globalbudgets
+sen werden, können die im Globalbudget dafür eingestellten, aber
+noch nicht beanspruchten Mittel auf die neue Rechnung übertragen
+werden. Wird das Vorhaben nicht weiterverfolgt, verfällt die Kreditübertragung.
+2
+Bestand und Veränderungen von Kreditübertragungen werden mit
+entsprechender Begründung dem Kantonsrat im Geschäftsbericht
+zur Kenntnis gebracht.
+Art. 31c 12)
+1
+In den Dienststellen mit Globalbudgets und Leistungsaufträgen Kostenwird Aufwand und Ertrag in einer Kosten-Leistungs-Rechnung er- LeistungsRechnung
+fasst und den Leistungen zugeordnet.
+2
+Der Regierungsrat regelt das Nähere. Er kann Ausnahmen vom
+Grundsatz in Absatz 1 vorsehen.
+Art. 31d 12)
+1
+Die Gemeinden regeln die unbefristete Einführung von Global- Globalbudgets
+budgets und Leistungsaufträgen in einem allgemeinverbindlichen und Leistungsin den
+Erlass, welcher der Genehmigung des für die Gemeindeangele- aufträge
+Gemeinden
+genheiten zuständigen Departementes bedarf.
+2
+Massgebend für die Gemeinderechnung sind die Bestimmungen
+des Finanzhaushaltsgesetzes und des Gemeindegesetzes. Die
+Gemeinden können für den Voranschlag beziehungsweise für die
+Rechnungslegung für einzelne Amtsstellen, Anstalten und Betriebe
+mit Globalbudgets und Leistungsaufträgen vom Kontenplan (Art. 80
+Gemeindegesetz) abweichen.
 Art. 32
 1
 Die Verwaltungsrechnung ist gleich aufgebaut wie der Voran- Rechnung
 schlag und wird nach den gleichen Grundsätzen geführt.
 2
 Die Verwaltungsrechnung ist zu ergänzen durch:
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+9
+
+611.100
+
+Finanzhaushaltsgesetz
+
 a) die Bilanz mit dem Vermögens- und Schuldenausweis;
 b) die Rechnungen der unselbständigen Anstalten;
 c) die Rechnungen der Fonds;
@@ -440,8 +479,10 @@ f) die Gliederung der Ausgaben nach Aufgaben und nach Kostenarten.
 Die Staatsrechnung und, soweit ausdrücklich vorbehalten, die
 Rechnungen der selbständigen Anstalten sind dem Kantonsrat 8)
 zur Genehmigung zu unterbreiten. Die Rechnungen der selbständigen Anstalten werden dem Kantonsrat 8) separat vorgelegt.
-Art. 33
+
 Finanzplan
+
+Art. 33
 Der Regierungsrat erstellt periodisch einen Finanzplan.
 2
 Der Finanzplan enthält namentlich:
@@ -450,31 +491,15 @@ b) einen Überblick über die mutmassliche Entwicklung des Personalbestandes;
 c) einen Überblick über die laufenden und zukünftigen Investitionen;
 d) eine Schätzung des Finanzbedarfs und die Angabe der Finanzierungsmöglichkeiten;
 e) die geschätzte Entwicklung des Vermögens und der Verschuldung.
-8)
 3
-Der Regierungsrat leitet den Finanzplan dem Kantonsrat
-zur
+Der Regierungsrat leitet den Finanzplan dem Kantonsrat 8) zur
 Kenntnisnahme zu. Mit dem Entwurf zum Voranschlag unterrichtet
 der Regierungsrat den Kantonsrat 8) über bedeutende Abweichungen gegenüber dem Finanzplan.
 1
 
-Schaffhauser Rechtsbuch 1997
-
-1/2008
-
-9
-
-611.100
-
-Finanzhaushaltgesetz
-
 V.
 
 Regierungsrat
-
-Departemente
-
-Finanzdepartement
 
 10
 
@@ -486,11 +511,19 @@ a) den Entwurf des Voranschlags, der übrigen Kreditvorlagen und
 der Jahresrechnung zuhanden des Kantonsrates 8) ;
 b) den Finanzplan;
 c) die einzugehenden Verpflichtungen für die im Voranschlag vorgesehenen Ausgaben, soweit hiezu nicht die Departemente ermächtigt sind;
+
+Schaffhauser Rechtsbuch 1997
+
+Finanzhaushaltsgesetz
+
+611.100
+
 d) die Zweckänderungen von Verwaltungsvermögen, sofern damit
 keine baulichen Massnahmen verknüpft sind;
 e) die Umwandlung nicht mehr benötigten Verwaltungsvermögens
 in Finanzvermögen.
 Art. 35
+Departemente
 Den Departementen obliegt:
 a) die wirtschaftliche und sparsame Verwendung ihrer Kredite und
 der ihnen anvertrauten Vermögenswerte;
@@ -511,17 +544,11 @@ Die Funktionen des Anweisungsberechtigten und des mit der Zahlung Beauftragten s
 
 Art. 36
 Dem Finanzdepartement obliegt namentlich:
-a) die Organisation des gesamten Rechnungswesens und der Belegsaufbewahrung;
+a) die Organisation des gesamten Rechnungswesens und der Be- Finanzdepartement
+legsaufbewahrung;
 b) der Erlass von Weisungen zum Rechnungswesen;
 c) die Antragstellung für den Voranschlag, die Jahresrechnung,
 die Nachtragskredite und den Finanzplan;
-
-Schaffhauser Rechtsbuch 1997
-
-Finanzhaushaltgesetz
-
-611.100
-
 d) die Stellungnahme zu allen Anträgen, die finanzielle Auswirkungen zeitigen;
 e) die Führung der Buchhaltung und der Kasse, inklusive die Einforderung finanzieller Ansprüche gegenüber Dritten, soweit hiefür nicht andere Organe zuständig sind;
 f) die Führung von Prozessen über finanzielle Ansprüche, soweit
@@ -530,6 +557,16 @@ g) die Beschaffung der finanziellen Mittel;
 h) die Verwaltung des Finanzvermögens mit Ausnahme von Kauf,
 Verkauf und Tausch von Liegenschaften;
 i) die Oberaufsicht über das Rechnungswesen der unselbständigen Anstalten des Kantons;
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+11
+
+611.100
+
+Finanzhaushaltsgesetz
+
 k) Festlegung der Zeichnungsberechtigung für den Geld- und Zahlungsverkehr im Einvernehmen mit den einzelnen Departementen;
 l) die Verwaltung des Versicherungswesens einschliesslich der
 Versicherungen für das Personal des Kantons und seiner unselbständigen Anstalten;
@@ -539,11 +576,21 @@ o) die Beratung der übrigen Departemente in Finanzfragen.
 
 VI.
 
+Zuständigkeit
+
+Stellung
+
+Revisionsgrundsätze
+
+Aufgaben
+
+12
+
 Finanzkontrolle
 
 Art. 37
 1
-Die Finanzkontrolle prüft die Finanzen der kantonalen Verwaltung, Zuständigkeit
+Die Finanzkontrolle prüft die Finanzen der kantonalen Verwaltung,
 der Rechtspflege und der unselbständigen kantonalen Anstalten.
 2
 Das Finanzdepartement kann die Prüfung der Finanzen von unselbständigen kantonalen Anstalten auch qualifizierten Revisionsfirmen übertragen.
@@ -551,42 +598,29 @@ Das Finanzdepartement kann die Prüfung der Finanzen von unselbständigen kanton
 Mit Zustimmung des Finanzdepartements kann der Finanzkontrolle auch die Prüfung der Rechnungen Dritter übertragen werden, die öffentliche Aufgaben wahrnehmen oder vom Kanton wesentliche Finanzhilfe erhalten.
 Art. 37a 6)
 1
-Die Finanzkontrolle ist als unabhängiges Organ im Auftrag des Stellung
+Die Finanzkontrolle ist als unabhängiges Organ im Auftrag des
 Regierungsrates und des Kantonsrates tätig.
 2
 Administrativ ist die Finanzkontrolle dem Finanzdepartement zugeordnet.
-
-Schaffhauser Rechtsbuch 1997
-
-11
-
-611.100
-
-Finanzhaushaltgesetz
+3
 Sie verkehrt direkt mit der zuständigen Aufsichtskommission des
 Kantonsrates.
-
-3
-
-Revisionsgrundsätze
-
-Aufgaben
-
-Verantwortlichkeit
-
-12
-
 Art. 38
+1
 Für die Prüfungstätigkeit sind die Bestimmungen dieses Gesetzes
 und die anerkannten Grundsätze der Kontroll- und Revisionstechnik massgebend.
 2
 Erfordert ein Kontrollauftrag besondere Fachkenntnisse, kann die
 Finanzkontrolle Sachverständige beiziehen.
-1
-
 Art. 39
 1
 Der Finanzkontrolle obliegt namentlich:
+Schaffhauser Rechtsbuch 1997
+
+Finanzhaushaltsgesetz
+
+611.100
+
 a) die laufende Prüfung der Buchführung unter rechtlichen, buchhalterischen und wirtschaftlichen Gesichtspunkten;
 b) die Prüfung der Bücher, welche durch die Amtsstellen geführt
 werden;
@@ -606,17 +640,10 @@ Der Regierungsrat und die zuständige Aufsichtskommission des
 Kantonsrates können der Finanzkontrolle weitere Aufgaben übertragen, jedoch nicht solche des Vollzugs. In besonderen Fällen
 können ihr auch Prüfungsaufträge für selbstständige öffentlichrechtliche Anstalten erteilt werden. 7)
 Art. 40
-Die Verantwortlichkeit der Mitarbeiter 9) sowie ihrer Vorgesetzten
-bleibt trotz der Verantwortung der Finanzkontrolle für ihre Prüfungstätigkeit bestehen.
-
-Schaffhauser Rechtsbuch 1997
-1/2008
-
-Finanzhaushaltgesetz
-
-611.100
-
+Die Verantwortlichkeit der Mitarbeiter 9) sowie ihrer Vorgesetzten Verantwortlichbleibt trotz der Verantwortung der Finanzkontrolle für ihre Prüfungs- keit
+tätigkeit bestehen.
 Art. 41
+1
 Die Beschlüsse des Kantonsrates 8) , des Regierungsrates und Informationsder richterlichen Behörden sowie die Verfügungen der Departemen- pflicht
 te und Amtsstellen, welche die Rechnungsführung betreffen, sind
 der Finanzkontrolle zuzustellen.
@@ -624,22 +651,34 @@ der Finanzkontrolle zuzustellen.
 Die der Aufsicht der Finanzkontrolle unterstellten Organe legen
 dieser auf Verlangen die notwendigen Unterlagen vor und erteilen
 die erforderlichen Auskünfte.
-1
-
 Art. 41a 6)
 1
 Die Finanzkontrolle erstattet dem Regierungsrat und der zuständi- Berichtgen Aufsichtskommission des Kantonsrates jährlich einen Bericht, erstattung
 in dem sie über den Umfang und die Schwerpunkte ihrer Revisionstätigkeit, über wichtige Feststellungen und Beurteilungen sowie über wesentliche Revisionspendenzen und deren Gründe informiert.
-2
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+13
+
+611.100
+
+Finanzhaushaltsgesetz
+
 Der Regierungsrat und die zuständige Aufsichtskommission des
 Kantonsrates können ausserdem jederzeit in die detaillierten Revisionsunterlagen Einsicht nehmen.
 3
 Der Regierungsrat und die zuständige Aufsichtskommission des
 Kantonsrates können den Leiter oder die Leiterin der Finanzkontrolle jederzeit zu ihren Sitzungen einladen und Auskunft von ihm bzw.
 ihr verlangen.
+2
+
+Revisionsbemerkungen
+
+Vollzug
+
 Art. 42
-Die Finanzkontrolle teilt der geprüften Stelle ihren Befund schrift- Revisionslich mit. Bei besonderen Vorkommnissen oder Mängeln von grund- bemerkungen
-sätzlicher oder erheblicher finanzieller Bedeutung unterrichtet die
+Die Finanzkontrolle teilt der geprüften Stelle ihren Befund schriftlich mit. Bei besonderen Vorkommnissen oder Mängeln von grundsätzlicher oder erheblicher finanzieller Bedeutung unterrichtet die
 Finanzkontrolle den Regierungsrat und die zuständige Aufsichtskommission des Kantonsrats. Die Finanzkontrolle kann in ihrem
 Bericht Anträge stellen. 7)
 2
@@ -653,25 +692,18 @@ Der Regierungsrat entscheidet auf Antrag des Finanzdepartements oder des zustän
 strittige Revisionsbemerkungen.
 1
 
-Schaffhauser Rechtsbuch 1997
-
-13
-
-611.100
-
-Finanzhaushaltgesetz
-
-Vollzug
-
 Art. 42a 6)
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
 
 VII.
 
-Aufhebung bisherigen
+Aufhebung
+bisherigen
 Rechts
 
 Inkrafttreten
+
+14
 
 Übergangs- und Schlussbestimmungen
 
@@ -683,14 +715,18 @@ Dieses Gesetz tritt nach der Annahme durch das Volk für den
 Kanton auf den 1. Januar 1990 in Kraft. Für die Gemeinden wird es
 durch den Regierungsrat spätestens innerhalb von vier Jahren in
 Kraft gesetzt 4).
-2
+Schaffhauser Rechtsbuch 1997
+
+Finanzhaushaltsgesetz
+
+611.100
+
 Es ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
+2
 
 Fussnoten:
 1) SHR 101.000.
 2) SHR 611.110.
-3) Eingefügt durch G vom 16. September 1996, in Kraft getreten am 1.
-Januar 1997 (Amtsblatt 1996, S. 1287 und 1854).
 4) Für die Gemeinden auf den 1. Januar 1994 in Kraft getreten (RRB
 vom 23. November 1993, Amtsblatt 1993, S. 1276).
 5) Amtsblatt 1989, S. 977.
@@ -701,8 +737,21 @@ vom 23. November 1993, Amtsblatt 1993, S. 1276).
 2005 (Amtsblatt 2004, S. 1825, S. 1875).
 10) Eingefügt durch G vom 4. Juni 2007, in Kraft getreten am 1. Januar
 2008 (Amtsblatt 2007, S. 817, S. 1800).
-
-14
+11) Fassung gemäss G vom 17. August 2009, in Kraft getreten am 1.
+April 2010 (Amtsblatt 2010, S. 459, S. 462).
+12) Eingefügt durch G vom 17. August 2009, in Kraft getreten am 1.
+April 2010 (Amtsblatt 2010, S. 459, S. 462).
 
 Schaffhauser Rechtsbuch 1997
-1/2008
+
+1/2011
+
+15
+
+611.100
+
+16
+
+Finanzhaushaltsgesetz
+
+Schaffhauser Rechtsbuch 1997
