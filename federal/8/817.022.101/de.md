@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Verordnung des EDI vom 23. November 2005 über Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20090525-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Kakaoerzeugnisse
 
 817.022.101
 
-vom 23. November 2005 (Stand am 25. Mai 2009)
+vom 23. November 2005 (Stand am 1. April 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -78,13 +78,13 @@ Art. 35
 
 Lebensmittel und Gebrauchsgegenstände
 
-Zucker und Rohzucker
+Erzeugnisse aus Zuckerarten6
 
 Als Erzeugnisse aus Zuckerarten gelten Lebensmittel gemäss Anhang 1a Ziffern 1–3.
-Art. 4–76
-Art. 7a7
-Art. 8 und 98
-Art. 109
+Art. 4–77
+Art. 7a8
+Art. 8 und 99
+Art. 1010
 
 Gelierzucker
 
@@ -96,35 +96,38 @@ Vanillezucker, Vanillinzucker
 
 1 Vanillezucker ist eine Mischung von Zucker mit getrockneter Vanillefrucht oder
 
-der entsprechenden Menge an Vanilleextrakt.10
-2 Vanillinzucker ist eine Mischung von Zucker mit Vanillin.11
+der entsprechenden Menge an Vanilleextrakt.11
+2 Vanillinzucker ist eine Mischung von Zucker mit Vanillin.12
 3 Mischungen von Vanillezucker mit Vanillinzucker oder Vanillin sind als «Vanil-
 
 linzucker» zu bezeichnen.
 4 Vanillezucker und Vanillinzucker müssen die Anforderungen nach Anhang 1a
 
-erfüllen.12
+erfüllen.13
 Art. 12
 
 Karamelisierter Zucker (Caramelzucker)
 
 Karamelisierter Zucker (Caramelzucker) ist das Erzeugnis, das ausschliesslich durch
 kontrolliertes Erhitzen von Saccharose, allenfalls mit Zusatz anderer Zuckerarten,
-ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird.
+
 5
 6
 7
-
 8
+
 9
 10
 11
 12
+13
 
 2
 
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 1. März 2010, in Kraft seit 1. April 2010
+(AS 2010 885).
 Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit 25. Mai
 2009 (AS 2009 1977).
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006 (AS 2006 4913). Aufgehoben
@@ -141,17 +144,18 @@ Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 20
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
-Art. 1313
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
 817.022.101
+
+ohne Zusatz von Basen, Mineralsäuren oder anderen chemischen Zusatzstoffen gewonnen wird.
+Art. 1314
 
 Zuckerarten in tablettierter Form
 
 Zuckerarten in tablettierter Form dürfen Kakaobutter und Stärke enthalten. Sie
 müssen die Anforderungen nach Anhang 1a erfüllen.
-Art. 13a14
+Art. 13a15
 
 Sachbezeichnung
 
@@ -169,7 +173,7 @@ Bezeichnung «Stärkezucker» verwendet werden.
 Fruktose, bezogen auf die Trockenmasse, so ist er je nachdem, ob der Glukose- oder
 der Fruktosebestandteil den grösseren Anteil ausmacht, als Glukose-Fruktosesirup
 oder als Fruktose-Glukosesirup beziehungsweise als getrockneter Glukose-Fruktosesirup oder als getrockneter Fruktose-Glukosesirup zu bezeichnen.
-Art. 1415
+Art. 1416
 
 Übrige Kennzeichnung
 
@@ -187,9 +191,9 @@ der Zusatz «kristallisiert» anzugeben.
 
 Fussnoten anzubringen:
 
-13
 14
 15
+16
 
 a.
 
@@ -198,11 +202,6 @@ zu «Trehalose»: die Fussnote mit der Angabe «Trehalose ist eine Glukosequelle
 b.
 
 zu «Isomaltulose»: die Fussnote mit der Angabe «Isomaltulose ist eine Glukose- und Fruktosequelle»;
-
-c.
-
-zu «D-Tagatose»: die Fussnote mit der Angabe «kann bei übermässigem
-Verzehr abführend wirken», wenn mehr als 15 g D-Tagatose und bei Getränken mehr als 1 % D-Tagatose vorhanden sind.
 
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
@@ -214,14 +213,18 @@ Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 20
 3
 
 817.022.101
+c.
 
 Lebensmittel und Gebrauchsgegenstände
+
+zu «D-Tagatose»: die Fussnote mit der Angabe «kann bei übermässigem
+Verzehr abführend wirken», wenn mehr als 15 g D-Tagatose und bei Getränken mehr als 1 % D-Tagatose vorhanden sind.
 
 5 Die Fussnoten nach Absatz 4 müssen deutlich erkennbar und in einer Schriftgrösse
 
 gesetzt sein, die mindestens die Grösse des Verzeichnisses der Zutaten erreicht.
 
-3. Kapitel:16 Melasse und Fruchtsüsse
+3. Kapitel:17 Melasse und Fruchtsüsse
 Art. 15
 
 Definitionen
@@ -259,6 +262,17 @@ werden.
 ckenmasse handelsüblich verwendet, die geringer ist als in Anhang 1a festgelegt, so
 ist der Gehalt an der Trockenmasse zu deklarieren.
 
+17
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
+817.022.101
+
 4. Kapitel: Konditorei- und Zuckerwaren
 Art. 17
 
@@ -267,22 +281,14 @@ Allgemeine Bestimmungen
 1 Konditorei- und Zuckerwaren sind süss schmeckende Lebensmittel, die zum we-
 
 sentlichen Teil Zuckerarten enthalten.
-
-16
-
-4
-
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
-817.022.101
-
 2 Konditorei- und Zuckerwaren darf Coffein zugesetzt werden bis zu einem Höchst-
 
 gehalt nach Anhang 2.
-3 …17
+3 …18
+4 Coffeinhaltige Produkte, deren Coffeingehalt 30 mg pro Tagesration überschreitet,
+sind zusätzlich zu den Angaben nach Artikel 2 der Verordnung des EDI vom 23.
+November 200519 über die Kennzeichnung und Anpreisung von Lebensmitteln
+(LKV) mit einem Hinweis wie «coffeinhaltig» zu kennzeichnen.
 
 Art. 18
 
@@ -320,6 +326,19 @@ Milchbonbon und Rahmbonbon
 Milch- und Rahmbonbons sind Bonbons, die die Anforderungen nach Anhang 2
 erfüllen.
 
+18
+19
+
+Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
+25. Mai 2009 (AS 2009 1977).
+SR 817.022.21
+
+5
+
+817.022.101
+
+Lebensmittel und Gebrauchsgegenstände
+
 5. Kapitel: Speiseeis
 Art. 22
 
@@ -335,24 +354,12 @@ oder alkoholische Getränke sind erlaubt.
 
 dem Einfrieren pasteurisiert werden. Ausgenommen sind Erzeugnisse nach Artikel 30.
 4 Das Gewicht des Speiseeises darf 450 g je Liter Fertigprodukt nicht unterschreiten.
-
-17
-
-Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
-25. Mai 2009 (AS 2009 1977).
-
-5
-
-817.022.101
-
-Lebensmittel und Gebrauchsgegenstände
-
 5 Anstelle der Sachbezeichnung «Speiseeis» können auch die entsprechenden Sach-
 
 bezeichnungen nach den Artikeln 23–29 verwendet werden.
 6 Bei überwiegender Verwendung von fermentierten Milchprodukten anstelle von
 
-Milch kann in der Sachbezeichnung darauf hingewiesen werden.18
+Milch kann in der Sachbezeichnung darauf hingewiesen werden.20
 Art. 23
 
 Rahmeis
@@ -365,7 +372,7 @@ andere Milchprodukte zugegeben werden.
 2 Rahmeis muss die Anforderungen nach Anhang 3 erfüllen.
 3 Im Rahmeis dürfen nur Fette aus Zutaten enthalten sein, die nach den Artikeln 22
 
-Absatz 2 und 23 Absatz 1 erlaubt sind.19
+Absatz 2 und 23 Absatz 1 erlaubt sind.21
 Art. 24
 
 Doppelrahmeis
@@ -382,7 +389,21 @@ Art. 26
 Sorbet
 
 Sorbet ist Speiseeis, das die Anforderungen nach Anhang 3 erfüllt.
+20
+21
+
+6
+
+Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
 Art. 27
+
+817.022.101
 
 Wassereis
 
@@ -397,22 +418,7 @@ Art. 29
 Softeis
 
 Softeis (Soft Ice) ist halbgefrorenes Speiseeis, das zum unmittelbaren Genuss bestimmt ist.
-
-18
-19
-
-6
-
-Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4913).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
 Art. 30
-
-817.022.101
 
 Speiseeispulver, flüssige Zubereitungen zur Herstellung
 von Speiseeis
@@ -452,38 +458,35 @@ bohnen.
 Kakaokernen gewonnen wird, denen keine natürlichen Fette entzogen worden sind.
 4 Kakaobutter ist das Fett, das aus Kakaobohnen oder deren Teilen gewonnen wird.
 
-Er muss die Anforderungen nach Anhang 4 erfüllen.20
-Art. 32
+Er muss die Anforderungen nach Anhang 4 erfüllen.22
 
-Kakaopulver
+22
 
-1 Kakaopulver (Kakao) ist ein Erzeugnis aus zu Pulver verarbeiteten, gereinigten,
-
-geschälten und gerösteten Kakaobohnen. Es muss die Anforderungen nach Anhang 4 erfüllen.21
-2 Fettarmes
-
-Kakaopulver (mageres Kakaopulver, fettarmer oder magerer Kakao,
-stark entöltes Kakaopulver, stark entölter Kakao) muss die Anforderungen nach
-Anhang 4 erfüllen.
-
-20
-21
-
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 
 7
 
 817.022.101
+Art. 32
 
 Lebensmittel und Gebrauchsgegenstände
+
+Kakaopulver
+
+1 Kakaopulver (Kakao) ist ein Erzeugnis aus zu Pulver verarbeiteten, gereinigten,
+
+geschälten und gerösteten Kakaobohnen. Es muss die Anforderungen nach Anhang 4 erfüllen.23
+2 Fettarmes
+
+Kakaopulver (mageres Kakaopulver, fettarmer oder magerer Kakao,
+stark entöltes Kakaopulver, stark entölter Kakao) muss die Anforderungen nach
+Anhang 4 erfüllen.
 
 3 Trinkschokoladenpulver (gezuckertes Kakaopulver, gezuckerter Kakao), Schoko-
 
 ladenpulver und gezuckertes Haushaltskakaopulver (gezuckerter Haushaltskakao,
-Haushaltsschokoladenpulver) sind durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse. Sie müssen die Anforderungen nach Anhang 4 erfüllen.22
+Haushaltsschokoladenpulver) sind durch Mischung von Kakaopulver und Zuckerarten gewonnene Erzeugnisse. Sie müssen die Anforderungen nach Anhang 4 erfüllen.24
 4 Fettarmes oder mageres Trinkschokoladenpulver (fettarmes oder mageres, gezu-
 
 ckertes Kakaopulver, fettarmer oder magerer, gezuckerter Kakao, stark entöltes
@@ -491,11 +494,11 @@ gezuckertes Kakaopulver, stark entölter gezuckerter Kakao, stark entöltes Trin
 (fettarmer oder magerer gezuckerter Haushaltskakao, stark entöltes gezuckertes
 Haushaltskakaopulver, stark entölter gezuckerter Haushaltskakao) sind Mischungen
 von fettarmem Kakaopulver mit Zuckerarten. Sie müssen die Anforderungen nach
-Anhang 4 erfüllen.23
-Art. 3324
+Anhang 4 erfüllen.25
+Art. 3326
 
 2. Abschnitt:
-Schokolade und andere Erzeugnisse aus Schokolade oder Kakao25
+Schokolade und andere Erzeugnisse aus Schokolade oder Kakao27
 Art. 34
 
 Schokolade
@@ -503,7 +506,31 @@ Schokolade
 Schokolade ist ein Lebensmittel aus Kakaokernen, Kakaomasse, Kakaopulver oder
 fettarmem Kakaopulver und Zuckerarten mit oder ohne Zugabe von Kakaobutter. Es
 muss die Anforderungen nach Anhang 5 erfüllen.
+
+23
+24
+25
+26
+27
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
+25. Mai 2009 (AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
 Art. 35
+
+817.022.101
 
 Haushaltsschokolade
 
@@ -514,28 +541,7 @@ Art. 36
 Milchschokolade und Haushaltsmilchschokolade
 
 Milchschokolade und Haushaltsmilchschokolade sind Lebensmittel aus Kakaoerzeugnissen, Zuckerarten und Milch oder Milcherzeugnissen. Sie müssen die Anforderungen nach Anhang 5 erfüllen.
-
-22
-23
-24
-25
-
-8
-
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Aufgehoben durch Ziff. I der V des EDI vom 11. Mai 2009, mit Wirkung seit
-25. Mai 2009 (AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
-Art. 3726
-
-817.022.101
+Art. 3728
 
 Magermilchschokolade
 
@@ -570,14 +576,28 @@ gemahlenen Haselnüssen. Sie muss die Anforderungen nach Anhang 5 erfüllen.
 
 2 Erlaubt ist die Zugabe von:
 
-a.27 Milch oder aus verdampfter Milch stammender Milchtrockenmasse; das
+a.29 Milch oder aus verdampfter Milch stammender Milchtrockenmasse; das
 Enderzeugnis darf nicht mehr als 5 Massenprozent Gesamtmilchtrockenmasse enthalten;
 b.
 
-Art. 42
+28
+29
 
 Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken; das Gewicht dieser Zutaten, einschliesslich der fein gemahlenen Haselnüsse, darf
 60 Massenprozent des Gewichtes des Erzeugnisses nicht übersteigen.
+
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+
+9
+
+817.022.101
+Art. 42
+
+Lebensmittel und Gebrauchsgegenstände
+
 Gianduja-Haselnussmilchschokolade
 
 1 Gianduja-Haselnussmilchschokolade
@@ -589,27 +609,13 @@ erfüllen.
 2 Die Zugabe von Mandeln, Haselnüssen und anderen Nüssen, ganz oder in Stücken,
 
 ist erlaubt. Das Gewicht dieser Zutaten, einschliesslich der fein gemahlenen Haselnüsse, darf 60 Massenprozent des Gewichtes des Erzeugnisses nicht übersteigen.
-
-26
-27
-
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-
-9
-
-817.022.101
-Art. 4328
-
-Lebensmittel und Gebrauchsgegenstände
+Art. 4330
 
 Weisse Schokolade
 
 Weisse Schokolade ist ein Lebensmittel aus Kakaobutter, Zuckerarten, Milch oder
 Milcherzeugnissen. Sie muss die Anforderungen nach Anhang 5 erfüllen.
-Art. 43a29
+Art. 43a31
 
 Chocolate a la taza und Chocolate familiar a la taza
 
@@ -623,7 +629,7 @@ Schokoladeüberzugsmasse
 
 (Schokolade-Couverture, Couverture) ist Schokolade
 mit einem Mindestgehalt an Gesamtkakaotrockenmasse, an Kakaobutter und an
-entölter Kakaotrockenmasse nach Anhang 5.30
+entölter Kakaotrockenmasse nach Anhang 5.32
 
 2 Dunkle Schokoladeüberzugsmasse muss die Mindestgehalte nach Anhang 5 auf-
 
@@ -635,7 +641,7 @@ weisen.
 4 Weisse Schokoladeüberzugsmasse (weisse Couverture) ist weisse Schokolade mit
 
 einem Mindestfettgehalt nach Anhang 5.
-Art. 4531
+Art. 4533
 
 Gefüllte Schokolade
 
@@ -644,30 +650,12 @@ Gefüllte Schokolade
 Schokolade (Schokolade mit …füllung) ist ein Lebensmittel, dessen
 Aussenschicht aus einer der Schokoladen nach den Artikeln 34–38 und 41–44 besteht. Sie muss den in Anhang 5 festgelegten Mindestgehalt an verwendeter Schokolade enthalten.
 
-2 Backwaren, feine Backwaren (Feinbackwaren) oder Speiseeis, welche eine Aus-
-
-senschicht im Sinne von Absatz 1 aufweisen, fallen nicht unter diese Bestimmung.
-Art. 4632
-
-Pralinés, Pralinen
-
-Pralinés oder Pralinen sind Lebensmittel in mundgerechter Grösse aus:
-
-28
-29
 30
 31
 32
+33
 
 10
-
-a.
-
-gefüllter Schokolade;
-
-b.
-
-einer einzigen Schokoladenart nach den Artikeln 34–38 und 41–44;
 
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
@@ -677,17 +665,31 @@ Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 20
 (AS 2009 1977).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4913).
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
 817.022.101
 
-c.33 zusammengesetzten Schichten von Schokoladen nach den Artikeln 34–38
+2 Backwaren, feine Backwaren (Feinbackwaren) oder Speiseeis, welche eine Aus-
+
+senschicht im Sinne von Absatz 1 aufweisen, fallen nicht unter diese Bestimmung.
+Art. 4634
+
+Pralinés, Pralinen
+
+Pralinés oder Pralinen sind Lebensmittel in mundgerechter Grösse aus:
+a.
+
+gefüllter Schokolade;
+
+b.
+
+einer einzigen Schokoladenart nach den Artikeln 34–38 und 41–44;
+
+c.35 zusammengesetzten Schichten von Schokoladen nach den Artikeln 34–38
 und 41–44 und Schichten aus anderen Lebensmitteln; der Anteil der verwendeten Schokoladen muss den in Anhang 5 festgelegten Mindestgehalt
 aufweisen; oder
-d.34 einem Gemisch aus Schokoladen nach den Artikeln 34–38 und 43–44 und
+d.36 einem Gemisch aus Schokoladen nach den Artikeln 34–38 und 43–44 und
 anderen Lebensmitteln; der Anteil der verwendeten Schokoladen muss den
 in Anhang 5 festgelegten Mindestgehalt aufweisen.
 Art. 47
@@ -698,7 +700,7 @@ Schokolade-Konfiseriewaren, mit Ausnahme von Pralinés, sind Lebensmittel wie
 Bouchées, Branches oder kleine Stengel, denen Schokolade (Art. 34–38 sowie 43)
 oder Kakaobutter zugesetzt sind oder mit Schokoladenüberzugsmasse überzogen
 sind. Die Mindestgehalte an Schokolade, Kakaobutter oder Schokoladeüberzugsmasse richtet sich nach Anhang 5.
-Art. 4835
+Art. 4837
 
 Berechnung der Anteile
 
@@ -724,23 +726,13 @@ Gewichts der Zutaten gemäss Artikel 51 Absatz 2 sowie des Gewichts der Füllung
 berechnet.
 3 Bei gefüllten Schokoladen und Pralinés wird der Schokoladeanteil in Bezug auf
 das Gesamtgewicht des Enderzeugnisses einschliesslich der Füllung berechnet.
-
-Art. 49
-
-Produkte zur Herstellung von Kakaogetränken
-
-Produkte zur Herstellung von Kakaogetränken sind Mischungen aus Kakaopulver
-oder fettarmem Kakaopulver in Form von Pulver, Granulat oder Lösung (Konzentrat) mit Zutaten wie Zuckerarten, Milch oder Milchbestandteilen.
-Art. 50
-
-Wasser- und Fettglasuren
-
-1 Wasserglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Wasser.
-
-33
 34
 35
+36
+37
 
+Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4913).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
@@ -751,9 +743,19 @@ Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 20
 11
 
 817.022.101
+Art. 49
 
 Lebensmittel und Gebrauchsgegenstände
 
+Produkte zur Herstellung von Kakaogetränken
+
+Produkte zur Herstellung von Kakaogetränken sind Mischungen aus Kakaopulver
+oder fettarmem Kakaopulver in Form von Pulver, Granulat oder Lösung (Konzentrat) mit Zutaten wie Zuckerarten, Milch oder Milchbestandteilen.
+Art. 50
+
+Wasser- und Fettglasuren
+
+1 Wasserglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Wasser.
 2 Fettglasuren sind Mischungen aus Kakao oder Schokolade, Zucker und Pflanzen-
 
 oder Milchfett.
@@ -767,13 +769,13 @@ die pflanzlichen Fette nach Anhang 6 zugesetzt werden. Der Zusatz darf höchsten
 5 Massenprozent des fertigen Erzeugnisses nach Abzug des Anteils der weiteren
 Zutaten nach Artikel 51 Absatz 2 betragen. Der vorgeschriebene Mindestgehalt für
 Kakaobutter und für die Gesamtkakaotrockenmasse darf dabei nicht herabgesetzt
-werden.36
+werden.38
 2 Die Zugabe von weiteren Zutaten zu Schokoladen nach den Artikeln 34–38 und
 
 43–44 ist gestattet. Diese Zutaten dürfen gesamthaft nicht mehr als 40 Massenprozent des Gesamtgewichtes betragen.
 3 Die Zugabe von Getreidemehl, Stärke sowie von tierischen Fetten und Ölen, mit
 
-Ausnahme von Milchfett, ist nicht gestattet, es sei den sie sei ausdrücklich zugelassen.37
+Ausnahme von Milchfett, ist nicht gestattet, es sei den sie sei ausdrücklich zugelassen.39
 
 3. Abschnitt: Kennzeichnung
 Art. 52
@@ -792,6 +794,11 @@ der Zutaten nach Artikel 51 Absatz 2.
 
 2 Ein Hinweis nach Absatz 1 Buchstabe b ist untersagt bei der Zugabe von:
 
+38
+39
+
+12
+
 a.
 
 Milch und Milcherzeugnissen zu Schokoladen nach den Artikeln 34, 35
@@ -801,44 +808,35 @@ b.
 
 Kaffee und Spirituosen, wenn die Menge der Zutat weniger als 1 Massenprozent des fertigen Erzeugnisses ausmacht;
 
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
 c.
+
+817.022.101
 
 anderen Zutaten, die in praktisch nicht erkennbarer Weise mitverarbeitet
 wurden, wenn die Menge der Zutat weniger als 5 Massenprozent des Fertigerzeugnisses ausmacht.
 
 3 Die Sachbezeichnungen dürfen ergänzend zur Bezeichnung anderer Erzeugnisse
 
-verwendet werden, wenn diese nicht mit den umschriebenen Erzeugnissen verwechselt werden können.38
-
-36
-37
-38
-
-12
-
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
-817.022.101
-
+verwendet werden, wenn diese nicht mit den umschriebenen Erzeugnissen verwechselt werden können.40
 4 Bei den Erzeugnissen nach den Artikeln 34–43 und 44–46, welche als Mischungen
 
 in Verkehr gebracht werden, können die Sachbezeichnungen ersetzt werden durch
 die Bezeichnungen «Schokolademischung/Pralinemischung» oder «Mischung von
-gefüllter Schokolade/Mischung gefüllter Pralinés» oder eine ähnliche Bezeichnung.39
+gefüllter Schokolade/Mischung gefüllter Pralinés» oder eine ähnliche Bezeichnung.41
 Art. 53
 
 Übrige Kennzeichnung
 
-1 Zusätzlich zu den Angaben nach Artikel 2 LKV40 ist der Mindestgehalt an Kakao-
+1 Zusätzlich zu den Angaben nach Artikel 2 LKV42 ist der Mindestgehalt an Kaka-
 
-trockenmasse in Massenprozent als «Kakao: … % mindestens» anzugeben bei:41
+otrockenmasse in Massenprozent als «Kakao: … % mindestens» anzugeben bei:43
 a.
 
 gezuckertem Kakaopulver;
@@ -871,14 +869,11 @@ h.
 
 Haushaltsmilchschokolade;
 
-i.42 Schokoladenpulver;
-j.43 Schokoladestreusel und Schokoladeflocken;
-k.44 Schokoladeüberzugsmasse;
-l.45 Gianduja-Haselnussschokolade;
-m.46 Milchschokoladestreusel, Milchschokoladeflocken;
-n.47 Milchschokoladeüberzugsmasse;
-o.48 Gianduja- Haselnussmilchschokolade;
-39
+i.44 Schokoladenpulver;
+j.45 Schokoladestreusel und Schokoladeflocken;
+k.46 Schokoladeüberzugsmasse;
+l.47 Gianduja-Haselnussschokolade;
+
 40
 41
 42
@@ -887,20 +882,15 @@ o.48 Gianduja- Haselnussmilchschokolade;
 45
 46
 47
-48
 
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 SR 817.022.21
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
-(AS 2009 1977).
-Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
@@ -915,25 +905,28 @@ Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-p.49 Rahmschokolade;
-q.50 Magermilchschokolade;
-r.51 Chocolate a la taza und Chocolate familiar a la taza.
+m.48 Milchschokoladestreusel, Milchschokoladeflocken;
+n.49 Milchschokoladeüberzugsmasse;
+o.50 Gianduja- Haselnussmilchschokolade;
+p.51 Rahmschokolade;
+q.52 Magermilchschokolade;
+r.53 Chocolate a la taza und Chocolate familiar a la taza.
 1bis Zusätzlich zu den Angaben nach Artikel 2 LKV ist der Gehalt an Kakaobutter
-anzugeben bei:
 
+anzugeben bei:
 a.
 
 fettarmem Kakaopulver;
 
 b.
 
-fettarmem oder magerem, gezuckertem Kakaopulver.52
+fettarmem oder magerem, gezuckertem Kakaopulver.54
 
 2 Bei stückweise verkauften Schokoladeerzeugnissen in Form von Eiern, Hasen,
 
-Maikäfern usw., bei losen Pralinen und bei stückweise verkauften SchokoladeKonfiseriewaren, deren Einzelgewicht weniger als 50 g beträgt, sind die Angaben
-nach Absatz 1 mindestens auf einem gut sichtbaren, in unmittelbarer Nähe der
-betreffenden Erzeugnisse angebrachten Schild aufzuführen.
+Maikäfern usw. und bei stückweise verkauften Schokolade-Konfiseriewaren, deren
+Einzelgewicht weniger als 50 g beträgt, sind die Angaben nach Absatz 1 mindestens
+auf einem gut sichtbaren, in unmittelbarer Nähe der betreffenden Erzeugnisse angebrachten Schild aufzuführen.55
 3 In Abweichung von Artikel 15 Absatz 3 LKV gilt:
 
 a.
@@ -956,16 +949,16 @@ Land angegeben werden, aus dem diese Schokolade stammt.
 4 Schokoladeerzeugnisse,
 
 die neben Kakaobutter auch andere pflanzliche Fette
-enthalten, müssen auf dem Etikett zusätzlich den Hinweis «enthält neben Kakaobutter auch andere pflanzliche Fette» tragen. Dieser Hinweis muss im selben Blickfeld
-wie die Liste der Zutaten stehen, deutlich abgesetzt von dieser Liste sein, in der
-Nähe der Sachbezeichnung stehen und in mindestens genauso grosser Schrift und in
-Fettdruck gehalten sein.53
+enthalten, müssen auf dem Etikett zusätzlich den Hinweis «enthält neben Kakao-
 
+48
 49
 50
 51
 52
 53
+54
+55
 
 14
 
@@ -977,12 +970,22 @@ Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2
 (AS 2009 1977).
 Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
-Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 1977).
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Eingefügt durch Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
+Fassung gemäss Ziff. I der V des EDI vom 1. März 2010, in Kraft seit 1. April 2010
+(AS 2010 885).
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
 817.022.101
+
+butter auch andere pflanzliche Fette» tragen. Dieser Hinweis muss im selben Blickfeld wie die Liste der Zutaten stehen, deutlich abgesetzt von dieser Liste sein, in der
+Nähe der Sachbezeichnung stehen und in mindestens genauso grosser Schrift und in
+Fettdruck gehalten sein.56
 
 7. Kapitel: Anpassung der Anhänge
 Art. 54
@@ -993,21 +996,26 @@ dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspa
 Art. 55
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Schlussbestimmung der Änderungen vom 15. Nov. 200654
+Schlussbestimmung der Änderungen vom 15. Nov. 200657
 Die von den Änderungen nach den Ziffern I und II betroffenen Lebensmittel dürfen
 noch bis zum 31. Dezember 2007 nach bisherigem Recht eingeführt, hergestellt und
 gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-Übergangsbestimmung zur Änderung vom 11. Mai 200955
+Übergangsbestimmung zur Änderung vom 11. Mai 200958
 Lebensmittel, die den Bestimmungen gemäss der Änderung vom 11. Mai 2009
 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. April 2010 nach
-bisherigem Recht eingeführt, hergestellt, gekennzeichnet und abgegeben werden.
+bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen
+noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten
+abgegeben werden.
 
-54
-55
+56
+57
+58
 
+Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
+(AS 2009 1977).
 AS 2006 4913
-AS 2009 1977 2565
+AS 2009 1977, 2010 885
 
 15
 
@@ -1015,7 +1023,7 @@ AS 2009 1977 2565
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 156
+Anhang 159
 (Art. 2, 13a und 14)
 
 Zuckerarten
@@ -1072,8 +1080,8 @@ aufweist:
 a. Trockenmasse
 b. Gehalt an Invertzucker (Verhältnis
 von Fruktose zu Glukose: 1,0 ± 0,1)
-c. Leitfähigkeitsasche
-56
+
+59
 
 16
 
@@ -1082,17 +1090,21 @@ min. 62
 Massenprozent
 
 min. 3
-Massenprozenta
 max. 50
+
 Massenprozenta
-max. 0,4 Massenprozenta
+Massenprozenta
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai
 2009 (AS 2009 1977).
 
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
+c. Leitfähigkeitsasche
+
 817.022.101
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+max. 0,4 Massenprozenta
 
 6. Invertzuckersirup
 Wässrige, auch kristallisierte Lösung von teilweise durch Hydrolyse invertierter
@@ -1243,9 +1255,9 @@ max. 6,5
 Massenprozenta
 Massenprozent
 
-817.022.101
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+817.022.101
 
 16. D-Tagatose
 D-Tagatose (Synonym: D-lyxo-Hexulose) ist eine Ketohexose, ein Epimer von
@@ -1270,7 +1282,7 @@ bezogen auf Trockenmasse
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 1a57
+Anhang 1a60
 (Art. 3, 11 Abs. 4, 13 und 15 Abs. 2)
 
 Erzeugnisse aus Zuckerarten, Fruchtsüsse
@@ -1300,7 +1312,7 @@ Gehalt an Vanillin
 a. Trockenmasse
 b. Asche
 
-57
+60
 
 20
 
@@ -1311,11 +1323,11 @@ max. 0,18 Massenprozent
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 11. Mai 2009, in Kraft seit
 25. Mai 2009 (AS 2009 1977).
 
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
+
 817.022.101
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
-
-Anhang 258
+Anhang 261
 (Art. 17 Abs. 2, 18 Abs. 2, 19 Abs. 2 und 21)
 
 Anforderungen an Konditorei- und Zuckerwaren
@@ -1359,7 +1371,7 @@ min.
 5. Rahmbonbon
 Gehalt an Milchfett
 
-58
+61
 
 Massenprozent
 
@@ -1438,9 +1450,9 @@ min. 30 Massenprozent
 
 817.022.101
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
-Anhang 459
+Anhang 462
 (Art. 31 Abs. 4 und 32)
 
 Anforderungen an Kakaopulver, Schokoladenpulver
@@ -1496,13 +1508,13 @@ a. Gehalt an freien Fettsäuren (in Ölsäure ausgedrückt) max. 1,75 Massenproz
 b. Gehalt an unverseifbaren Stoffen
 mittels Petroläther bestimmt)
 max. 0,5 Massenprozent
-c. Gehalt an unverseifbaren Stoffen bei Kakaopressmax. 0,35 Massenprozent
+c. Gehalt an unverseifbaren Stoffen bei Kakaopress- max. 0,35 Massenprozent
 butter (mittels Petroläther bestimmt)
 a
 
 bezogen auf Trockenmasse
 
-59
+62
 
 Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 11. Mai 2009, in Kraft seit
 25. Mai 2009 (AS 2009 1977).
@@ -1513,7 +1525,7 @@ Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 11. Mai 2009, in Kraft seit
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 560
+Anhang 563
 (Art. 34–47)
 
 Anforderungen an Schokolade
@@ -1570,7 +1582,7 @@ mindestens 25 Massenprozent
 5. Magermilchschokolade (Berechnung nach Art. 48)
 Milchfett
 
-60
+63
 
 24
 
@@ -1579,7 +1591,7 @@ höchstens 1 Massenprozent
 Eingefügt durch Ziff. II Abs. 1 der V des EDI vom 11. Mai 2009, in Kraft seit
 25. Mai 2009 (AS 2009 1977).
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
 817.022.101
 
@@ -1718,7 +1730,7 @@ mindestens 18 Massenprozent
 mindestens 12 Massenprozent
 höchstens 18 Massenprozent
 
-Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse
+Zuckerarten, süsse Lebensmittel und Kakaoerzeugnisse. V des EDI
 
 817.022.101
 
@@ -1746,7 +1758,7 @@ mindestens 20 Massenprozent
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 661
+Anhang 664
 (Art. 51 Abs. 1)
 
 In Schokoladen zulässige pflanzliche Fette ausser Kakaobutter
@@ -1755,7 +1767,7 @@ In Schokoladen zulässige pflanzliche Fette ausser Kakaobutter
 und entsprechen folgenden Kriterien:
 a.
 
-Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt62
+Es sind nicht-laurinsäurehaltige pflanzliche Fette, die reich an symmetrischen, einfach ungesättigten Triglyceriden vom Typ POP, POSt und StOSt65
 sind.
 
 b.
@@ -1802,8 +1814,8 @@ Mangifera indica
 
 Erzeugnissen verwendet wird, ist die Verwendung von Kokosnussöl zulässig.
 
-61
-62
+64
+65
 
 28
 

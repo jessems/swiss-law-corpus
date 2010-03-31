@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les sucres, les denrées alimentaires sucrées et les produits à base de cacao"
 lang: "fr"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20090525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20090525-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et les produits à base de cacao
 
 817.022.101
 
-du 23 novembre 2005 (Etat le 25 mai 2009)
+du 23 novembre 2005 (Etat le 1er avril 2010)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 4, al. 2, 26, al. 2 et 5, et 27, al. 3, de l’ordonnance du 23 novembre 2005
@@ -957,9 +957,10 @@ le cacao pauvre en graisse ou maigre en poudre, sucré. 58
 
 2 Dans le cas des produits au chocolat vendus à la pièce sous forme d’œufs, de
 
-lapins, de coccinelles, etc., des pralinés vendus en vrac et des articles de confiserie
-au chocolat vendus à la pièce, dont le poids par unité est inférieur à 50 g, les indications prescrites à l’al. 1 doivent figurer au moins sur un écriteau bien visible, placé à
-proximité immédiate du produit correspondant.
+lapins, de coccinelles, etc. et des articles de confiserie au chocolat vendus à la pièce,
+dont le poids par unité est inférieur à 50 g, les indications prescrites à l’al. 1 doivent
+figurer au moins sur un écriteau bien visible, placé à proximité immédiate du produit
+correspondant.59
 3 En dérogation à l’art. 15, al. 3, OEDAl:
 
 51
@@ -970,6 +971,7 @@ proximité immédiate du produit correspondant.
 56
 57
 58
+59
 
 14
 
@@ -984,11 +986,6 @@ b.
 les chocolats blancs visés aux art. 43 et 44, al. 4, sont réputés produits en
 Suisse pour autant que toutes les étapes de fabrication à partir du beurre de
 cacao aient été réalisées en Suisse;
-
-c.
-
-pour les produits visés aux art. 45 à 47 qui ne sont pas entièrement fabriqués
-à partir de chocolat défini à la let. a, on indiquera en plus le pays d’où provient ce chocolat.
 
 Introduite par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).
@@ -1006,17 +1003,24 @@ Introduite par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).
 Introduit par le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).
+Nouvelle teneur selon le ch. I de l'O du DFI du 1er mars 2010, en vigueur depuis le
+1er avril 2010 (RO 2010 885).
 
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
+c.
+
 817.022.101
+
+pour les produits visés aux art. 45 à 47 qui ne sont pas entièrement fabriqués
+à partir de chocolat défini à la let. a, on indiquera en plus le pays d’où provient ce chocolat.
 
 4 L’étiquette des produits de chocolat qui contiennent des matières grasses végétales
 
 autres que le beurre de cacao doit être complétée par la mention «contient des matières grasses végétales en plus du beurre de cacao». Cette mention doit apparaître dans
 le même champ visuel que la liste des ingrédients, de manière bien distincte par
 rapport à cette liste, à proximité de la dénomination spécifique et en caractères gras
-au moins aussi grands. 59
+au moins aussi grands. 60
 
 Chapitre 7
 
@@ -1034,25 +1038,25 @@ Entrée en vigueur
 Art. 55
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-Disposition transitoire de la modification du 15 novembre 200660
+Disposition transitoire de la modification du 15 novembre 200661
 Les denrées alimentaires concernées par les modifications visées aux ch. I et II
 peuvent encore être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
 31 décembre 2007. Elles peuvent encore être remises aux consommateurs jusqu’à
 épuisement des stocks.
 
-Disposition transitoire de la modification du 11 mai 200961
-Les denrées alimentaires non conformes à la modification du 11 mai 2009 de la
-présente ordonnance peuvent être importées, fabriquées, étiquetées et remises au
-consommateur selon l’ancien droit jusqu’au 30 avril 2010.
+Disposition transitoire de la modification du 11 mai 200962
+Les denrées alimentaires non conformes aux dispositions de la modification du
+11 mai 2009 de la présente ordonnance peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au 30 avril 2010. Elles peuvent être remises au
+consommateur jusqu’à épuisement des stocks.
 
-59
 60
 61
+62
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).
 RO 2006 4913
-RO 2009 1977, 2565
+RO 2009 1977, 2010 885
 
 15
 
@@ -1060,7 +1064,7 @@ RO 2009 1977, 2565
 
 Denrées alimentaires et objets usuels
 
-Annexe 162
+Annexe 163
 (art. 2, 13a et 14)
 
 Sucres
@@ -1120,7 +1124,7 @@ a. Matière sèche
 b. Teneur en sucre inverti (quotient du
 fructose par le glucose: 1,0 ± 0,1
 c. Cendres conductimétriques
-62
+63
 
 16
 
@@ -1310,7 +1314,7 @@ Sucres, denrées alimentaires sucrées et produits à base de cacao
 
 817.022.101
 
-Annexe 1a63
+Annexe 1a64
 (art. 3, 11, al. 4, 13 et 15, al. 2)
 
 Produits à base de sucre, sucre dérivé de fruits
@@ -1342,7 +1346,7 @@ Teneur en vanilline
 a. Matière sèche
 b. Cendres
 
-63
+64
 
 min. 70
 % masse
@@ -1357,7 +1361,7 @@ Introduite par le ch. II al. 2 de l’O du DFI du 11 mai 2009, en vigueur depuis
 
 Denrées alimentaires et objets usuels
 
-Annexe 264
+Annexe 265
 (art. 17, al. 2, 18, al. 2, 19, al. 2, et 21)
 
 Exigences s’appliquant aux articles de pâtisserie et de confiserie
@@ -1393,7 +1397,7 @@ min. 2,5 % masse
 5. Bonbons à la crème
 Teneur en matière grasse lactique
 
-64
+65
 
 20
 
@@ -1477,7 +1481,7 @@ min. 30 % masse
 
 Denrées alimentaires et objets usuels
 
-Annexe 465
+Annexe 466
 (art. 31, al. 4, et 32)
 
 Exigences s’appliquant au cacao en poudre, chocolat en poudre
@@ -1545,7 +1549,7 @@ a
 
 rapporté à la matière sèche
 
-65
+66
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).
@@ -1555,7 +1559,7 @@ Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 11 mai 2009, en vigueur
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
 817.022.101
-Annexe 566
+Annexe 567
 (art. 34 à 47)
 
 Exigences s’appliquant au chocolat
@@ -1605,7 +1609,7 @@ d. Matière grasse lactique
 e. Matière grasse totale (beurre de cacao
 et matière grasse lactique)
 
-66
+67
 
 min. 20 % masse
 min. 20 % masse de lait entier partiellement ou entièrement déshydraté,
@@ -1799,7 +1803,7 @@ min. 20 % masse
 Sucres, denrées alimentaires sucrées et produits à base de cacao
 
 817.022.101
-Annexe 667
+Annexe 668
 (art. 51, al. 1)
 
 Matières grasses végétales autres que le beurre de cacao admises
@@ -1810,7 +1814,7 @@ beurre de cacao et doivent répondre aux critères suivants:
 a.
 
 être des matières grasses végétales non lauriques riches en triglycérides
-symétriques mono-insaturés du type POP, POSt et StOSt68;
+symétriques mono-insaturés du type POP, POSt et StOSt69;
 
 b.
 
@@ -1859,8 +1863,8 @@ Mangifera indica
 
 fabrication de glaces et de produits glacés similaires.
 
-67
 68
+69
 
 Introduite par le ch. II al. 2 de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 1977).

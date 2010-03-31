@@ -4,8 +4,8 @@ sr: "817.022.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/794"
 title: "Ordinanza del DFI del 23 novembre 2005 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20090525-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/794/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-794-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 sulle sorte di zuccheri, le derrate alimentari dolci
 e i prodotti di cacao
-del 23 novembre 2005 (Stato 25 maggio 2009)
+del 23 novembre 2005 (Stato 1° aprile 2010)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza
@@ -911,10 +911,10 @@ cacao in polvere zuccherato povero di grasso o magro.52
 
 2 Per gli articoli di cioccolato, venduti in pezzi sotto forma di uova, coniglietti,
 
-maggiolini, ecc., per i pralinés e gli articoli di confetteria di cioccolato, il cui peso
+maggiolini ecc., e gli articoli di confetteria di cioccolato venduti in pezzi, il cui peso
 singolo è inferiore a 50 g, le indicazioni secondo il capoverso 1 devono almeno
 figurare su una targhetta ben visibile, posta in vicinanza immediata dei prodotti
-corrispondenti.
+corrispondenti.53
 3 In deroga all’articolo 15 capoverso 3 OCDerr:
 
 a.
@@ -935,8 +935,6 @@ da cioccolato secondo la lettera a, occorre inoltre indicare il Paese di proveni
 
 burro di cacao deve recare la menzione: «contiene altri grassi vegetali oltre al burro
 di cacao». Tale menzione deve apparire nello stesso campo visivo dell’elenco degli
-ingredienti, ben distinta da questo, accanto alla denominazione specifica e deve
-avere caratteri di dimensioni almeno pari a detto elenco e in grassetto.53
 
 47
 48
@@ -960,12 +958,15 @@ Introdotta dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 20
 (RU 2009 1977).
 Introdotto dal n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 1977).
-Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
-(RU 2009 1977).
+Nuovo testo giusta il n. I dell'O del DFI dell'1° mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 885).
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
+
+ingredienti, ben distinta da questo, accanto alla denominazione specifica e deve
+avere caratteri di dimensioni almeno pari a detto elenco e in grassetto.54
 
 Capitolo 7: Adeguamento degli allegati
 Art. 54
@@ -976,20 +977,25 @@ Capitolo 8: Entrata in vigore
 Art. 55
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizione finale della modifica del 15 novembre 200654
+Disposizione finale della modifica del 15 novembre 200655
 Le derrate alimentari interessate dalle modifiche di cui alle cifre I e II possono
 essere importate, fabbricate e caratterizzate secondo il diritto anteriore ancora fino al
 31 dicembre 2007. Esse possono essere consegnate ai consumatori fino ad esaurimento delle scorte.
 
-Disposizione transitoria della modifica dell’11 maggio 200955
+Disposizione transitoria della modifica dell’11 maggio 200956
 Le derrate alimentari che non sono conformi alla modifica dell’11 maggio 2009
-della presente ordinanza possono essere importate, fabbricate, caratterizzate e consegnate ai consumatori sino al 30 aprile 2010.
+della presente ordinanza possono essere importate, fabbricate e caratterizzate
+secondo il diritto anteriore sino al 30 aprile 2010. Possono essere consegnate ai
+consumatori fino all’esaurimento delle scorte.
 
 54
 55
+56
 
+Nuovo testo giusta il n. I dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
+(RU 2009 1977).
 RU 2006 4913
-RU 2009 1977 2565
+RU 2009 1977, 2010 885
 
 15
 
@@ -997,7 +1003,7 @@ RU 2009 1977 2565
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 156
+Allegato 157
 (art. 2, 13a e 14)
 
 Sorte di zuccheri
@@ -1051,7 +1057,7 @@ b. Tenore di zucchero invertito (quoziente
 tra fruttosio e glucosio: 1,0 ± 0,1)
 c. Ceneri conduttimetriche
 
-56
+57
 
 16
 
@@ -1065,8 +1071,8 @@ max. 50
 per cento in massaa
 max. 0,4 per cento in massaa
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
-2009 (RU 2009 1977).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
 
 817.022.101
 
@@ -1241,7 +1247,7 @@ max. 0,5 per cento in massa
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
-Allegato 1a57
+Allegato 1a58
 (art. 3, 11 cpv. 4, 13 e 15 cpv. 2)
 
 Prodotti di sorte di zuccheri e di dolcificanti alla frutta
@@ -1273,7 +1279,7 @@ Tenore di vanillina
 a. Massa secca
 b. Ceneri
 
-57
+58
 
 min. 70
 per cento in massa
@@ -1288,7 +1294,7 @@ Introdotto dal n. II cpv. 2 dell’O del DFI dell'11 mag. 2009, in vigore dal 25
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 258
+Allegato 259
 (art. 17 cpv. 2, 18 cpv. 2, 19 cpv. 2 e 21)
 
 Requisiti degli articoli di confetteria e dei dolciumi
@@ -1338,7 +1344,7 @@ Tenore di grasso di latte
 5. Caramelle alla panna
 Tenore di grasso di latte
 
-58
+59
 
 20
 
@@ -1414,7 +1420,7 @@ min. 30 per cento in massa
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 459
+Allegato 460
 (art. 31 cpv. 4 e 32)
 
 Requisiti del cacao in polvere, del cioccolato in polvere
@@ -1482,17 +1488,17 @@ a
 
 riferito alla massa secca
 
-59
+60
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
-2009 (RU 2009 1977).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
 
 22
 
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
-Allegato 560
+Allegato 561
 (art. 34–47)
 
 Requisiti del cioccolato
@@ -1541,7 +1547,7 @@ d. Grasso di latte
 e. Tenore totale di grasso
 (burro di cacao e grasso di latte)
 
-60
+61
 
 almeno 20 per cento in massa
 almeno 20 per cento in massa di
@@ -1552,8 +1558,8 @@ almeno 2,5 per cento in massa
 almeno 3,5 per cento in massa
 almeno 25 per cento in massa
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag.
-2009 (RU 2009 1977).
+Nuovo testo giusta il n. II cpv. 1 dell’O del DFI dell'11 mag. 2009, in vigore dal
+25 mag. 2009 (RU 2009 1977).
 
 23
 
@@ -1736,7 +1742,7 @@ almeno 20 per cento in massa
 Sorte di zuccheri, derrate alimentari dolci e prodotti di cacao
 
 817.022.101
-Allegato 661
+Allegato 662
 (art. 51 cpv. 1)
 
 Grassi vegetali diversi dal burro di cacao ammessi nei cioccolati
@@ -1745,7 +1751,7 @@ Grassi vegetali diversi dal burro di cacao ammessi nei cioccolati
 rispondono ai seguenti criteri:
 a.
 
-sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt, StOSt62.
+sono grassi vegetali non contenenti acido laurico, ricchi di trigliceridi monoinsaturi simmetrici di tipo POP, POSt, StOSt63.
 
 b.
 
@@ -1793,8 +1799,8 @@ Mangifera indica
 
 per la preparazione di gelati o di prodotti congelati analoghi.
 
-61
 62
+63
 
 Introdotto dal n. II cpv. 2 dell’O del DFI dell'11 mag. 2009, in vigore dal 25 mag. 2009
 (RU 2009 1977).
