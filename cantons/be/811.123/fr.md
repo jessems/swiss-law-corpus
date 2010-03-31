@@ -1,248 +1,273 @@
 ---
 jurisdiction: "BE"
 number: "811.123"
-title: "Verordnung über die Anstellungsverhältnisse des ärztlichen Spitalpersonals"
+title: "Verordnung über die Anstellung der Assistenzärztinnen und Assistenzärzte sowie der Oberärztinnen und Oberärzte an den kantonalen Psychiatrieinstitutionen"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/105767/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/105783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20174"
 format: "pdf"
 ---
 
+1
+
 811.123
-22 mars 2000
 
 Ordonnance
-sur les conditions d'engagement des médecins d'hôpitaux
+sur les rapports de travail des médecins-assistants et médecinsassistantes ainsi que des chefs et cheffes de clinique dans les
+institutions psychiatriques cantonales (OTACP)
+du 27.01.2010 (état au 01.04.2010)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 2, 3e alinéa et l'article 24, 2e alinéa de la loi du 5 novembre 1992 sur le statut général de la
-fonction publique (loi sur le personnel, LPers) [Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB
-153.01],
+vu l’article 17 de la loi du 16 septembre 2004 sur le personnel (LPers) 1),
+sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
-I. Dispositions générales
-Article premier
-Champ d'application
-La présente ordonnance est applicable aux médecins-assistants et médecins-assistantes ainsi qu'aux
-chefs et cheffes de clinique exerçant leur activité dans les cliniques psychiatriques cantonales (ci-après
-«hôpitaux») requérant la présence de médecins 24 heures sur 24.
+
+1 Dispositions générales
+Art. 1
+Champ d’application
+1
+La présente ordonnance règle les rapports de travail des médecins d’hôpitaux
+engagés pour une durée déterminée dans les institutions psychiatriques
+cantonales dans le cadre de leur formation postgrade en qualité de
+a
+b
+
+médecins-assistants ou médecins-assistantes,
+chefs ou cheffes de clinique.
+
 Art. 2
-Définitions
-Au sens de la présente ordonnance, sont réputés
-a
-
-médecins-assistants et médecins-assistantes les médecins qui, dans le cadre de leur formation
-postgrade, exercent leur activité dans un hôpital comme médecin-assistant ou médecinassistante I, comme médecin d'unité ou comme suppléant ou suppléante du chef ou de la cheffe
-de clinique, conformément à l'annexe de l'ordonnance du 26 juin 1996 sur les traitements (OTr)
-[Abrogée par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01] ;
-
-b
-
-chefs et cheffes de clinique les médecins dirigeant une unité d'un hôpital auxquels sont
-directement subordonnés des médecins-assistants et des médecins-assistantes (chefs et cheffes
-de clinique I et II conformément à l'annexe de l'OTr).
-
-Art. 3
 Droit déterminant
-1 Pour autant que la présente ordonnance n'en dispose pas autrement, les conditions d'engagement
+1
+Pour autant que la présente ordonnance n’en dispose pas autrement, les
+conditions d’engagement des médecins d’hôpitaux sont régies par la législation
+cantonale sur le personnel.
+2
 
-prévues par la législation sur le statut général de la fonction publique sont applicables aux médecins
-d'hôpitaux cantonaux.
-2 Les activités exercées par les médecins à titre privé sont soumises à la législation sur les hôpitaux.
+Les prescriptions de la loi fédérale du 13 mars 1964 sur le travail dans
+l’industrie, l’artisanat et le commerce (loi sur le travail, LTr) 2) et de ses textes
+d’exécution s’appliquent à tous les rapports de travail sur lesquels porte la
+présente ordonnance.
+3
 
-II. Conditions d'engagement
-Art. 4
-Durée de l'engagement
-1 Rapportées à un taux d'occupation de 100 pour cent, les durées d'engagement maximales sont
+Les activités exercées par les médecins à titre privé sont soumises à la
+législation sur les soins hospitaliers.
 
-généralement les suivantes:
+1)
+
+RSB 153.01
+RS 822.11
+* Tableaux des modifications à la fin du document
+10-22
+2)
+
+811.123
+
+2
+
+2 Conditions d’engagement
+Art. 3
+Prérequis
+1
+En règle générale, l’engagement est subordonné à la possession
 a
-
-médecins-assistants et médecins-assistantes: huit ans (dont quatre ans au maximum dans la
-même unité ou le même hôpital);
-
 b
-
-chefs et cheffes de clinique II: six ans.
-
-2 Les interruptions de travail, volontaires ou non, les congés non payés ainsi que les engagements dans
-
-des hôpitaux de district ou des hôpitaux régionaux, dans des cliniques privées ou dans des hôpitaux
-d'autres cantons, ne sont pas pris en compte pour le calcul des années d'engagement au sens du premier
-alinéa.
-3 En cas de pénurie de postes de formation postgrade pour des médecins-assistants et médecins-
-
-assistantes, le Conseil-exécutif peut décider de réduire pour un temps déterminé les durées d'engagement
-définies au premier alinéa.
-4 Une prolongation temporaire de la durée d'engagement peut être autorisée à titre exceptionnel
-
-lorsqu'elle est indispensable à la bonne marche d'un hôpital ou lorsque le médecin doit terminer la
-formation postgrade prescrite pour l'obtention du titre de spécialiste. Les requêtes doivent être transmises
-à la Direction de la santé publique et de la prévoyance sociale au moins six mois avant l'expiration de la
-durée d'engagement.
-Art. 5
-Diplôme requis
-1 Les personnes se portant candidates à un poste de médecin d'hôpital doivent en règle générale être
-
-titulaires d'un diplôme suisse.
-2 Les autorités chargées de l'engagement peuvent renoncer à exiger un diplôme suisse si, malgré une
-
-mise au concours, aucune personne qualifiée n'a pu être trouvée ou si l'engagement de médecins
-étrangers permet à des médecins suisses d'être formés à l'étranger.
-Art. 6
-Délais de résiliation
-L'engagement de droit public peut être dénoncé par l'une ou l'autre partie pour la fin d'un mois,
-moyennant l'observation des délais de résiliation suivants:
-a
-
-pour une durée de fonction d'une 1 mois
-année au maximum:
-
-b
-
-pour une durée de fonction d'un
-an à trois ans:
-
-2 mois
-
 c
 
-pour une durée de fonction
-supérieure à trois ans:
+d’un diplôme fédéral de médecine,
+d’un diplôme étranger de médecine reconnu conformément à l’article 15
+de la loi fédérale du 23 juin 2006 sur les professions médicales
+universitaires (loi sur les professions médicales, LPMéd)1) ou
+d’un diplôme étranger de médecine pour lequel la Commission fédérale
+des professions médicales a délivré une attestation d’équivalence.
 
-3 mois
+Art. 4
+Durée de l’engagement
+1
+Pour un degré d’occupation de 100 pour cent, la durée des rapports de travail
+est généralement limitée à six ans, dont quatre au maximum dans la même
+institution.
+2
 
+L’organe compétent de l’institution peut autoriser à titre exceptionnel une
+prolongation de la durée d’engagement lorsque l’intérêt du service l’exige ou
+que le médecin doit achever la formation postgrade prescrite pour l’obtention
+d’un titre de spécialiste.
+Art. 5
+Résiliation
+1
+Chacune des parties peut résilier les rapports de travail pour la fin d’un mois à
+condition de respecter les préavis suivants:
+a
+b
+c
+
+pour un engagement de moins d’un an: un mois,
+pour un engagement d’un an à trois ans: deux mois,
+pour un engagement de plus de trois ans: trois mois.
+2
+L’autorité d’engagement doit invoquer des motifs pertinents pour la résiliation,
+conformément à l’article 25, alinéa 2 LPers.
+3
+
+La résiliation des rapports de travail avec effet immédiat au sens de l’article
+26 LPers est réservée.
+Art. 6
+Horaire de travail
+1
+Pour un degré d’occupation de 100 pour cent, l’horaire hebdomadaire de
+travail ordinaire est de 50 heures, y compris la formation.
+
+1)
+
+RS 811.11
+
+3
+
+811.123
+
+2
+
+Les médecins poursuivent leur spécialisation. Ils sont autorisés à suivre la
+formation ou la formation postgrade nécessaire pendant leur temps de travail,
+sous réserve des besoins du service.
+3
+
+L’accomplissement d’heures supplémentaires est régi par la LTr et ses textes
+d’exécution.
 Art. 7
-Temps de travail
-1 Sont considérées comme temps de travail les heures effectuées sur le lieu de travail conformément aux
+Indemnisation des soldes horaires positifs
+1
+Si, pour des raisons inhérentes au service, il est impossible de compenser un
+solde annuel d’heures de travail positif sous forme de congé, l’organe
+compétent de l’institution peut indemniser les heures de travail accomplies audelà de l’horaire de travail ordinaire par une prestation financière.
+2
 
-grilles horaires ou sur ordre des supérieurs hiérarchiques.
-2 Le temps durant lequel les grilles horaires prévoient qu'un collaborateur ou une collaboratrice ne se
-
-trouve pas sur place mais doit être prêt à intervenir sur appel (service de piquet) n'est pas considéré
-comme temps de travail. Comptent en revanche comme heures de travail les interventions effectuées
-durant ce service.
+Cette indemnité est fixée sur la base du traitement brut, déduction faite du
+treizième salaire et des allocations sociales, mais compte tenu de l’indemnité
+pour travail supplémentaire visée à l’article 13 LTr.
 Art. 8
-Temps de travail maximum
-1 Les heures de travail hebdomadaires ne peuvent pas être inférieures au temps de travail normal fixé
+Grille horaire
+1
+La répartition des heures de travail s’effectue selon les besoins de l’institution,
+sous réserve de l’article 2, alinéa 2.
+2
 
-pour le personnel de l'Etat.
-2 Le temps de travail hebdomadaire maximum ne doit pas dépasser
-
-— 55 heures à partir du 1er juin 2000 et
-— 50 heures à partir du 1er janvier 2004.
-3 En cas de travaux ou de cas d'urgence, de même qu'en cas de pénurie passagère de personnel, les
-
-médecins peuvent être appelés à effectuer des heures supplémentaires, pour autant qu'elles restent dans
-des proportions raisonnables.
+Les médecins d’hôpitaux ont droit à un repos hebdomadaire de deux jours, si
+possible consécutifs. La grille horaire doit être conçue de manière qu’ils
+bénéficient au moins deux fois par mois d’un congé en fin de semaine (samedi
+et dimanche). Une autre solution peut être choisie pour autant que les
+collaborateurs et collaboratrices concernés soient d’accord et que la qualité du
+repos soit équivalente.
 Art. 9
-Grilles horaires
-1 Les heures de travail sont fixées selon les besoins de l'établissement.
-2 Sauf cas d'urgence exceptionnels, le temps de présence à l'hôpital ne doit en règle générale pas
-
-excéder 24 heures consécutives.
-
-3 Les médecins ont droit à deux jours de congé par semaine, si possible consécutifs. Les grilles horaires
-
-doivent être élaborées de manière qu'ils bénéficient au minimum deux fois par mois d'un congé en fin de
-semaine (samedi et dimanche). Une autre solution peut être choisie pour autant que les collaborateurs et
-collaboratrices concernés soient d'accord et que la qualité du repos soit équivalente.
-4 Dans la mesure du possible, il convient de laisser aux médecins le temps nécessaire à la préparation de
-
-leurs travaux scientifiques, notamment dans la perspective d'une promotion ou d'une habilitation.
+Vacances
+1
+Les médecins d’hôpitaux ont droit à cinq jours de vacances de plus que la
+durée fixée à l’article 144 de l’ordonnance du 18 mai 2005 sur le personnel
+(OPers)1).
 Art. 10
-Heures supplémentaires
-1 Si la moyenne trimestrielle dépasse 50 heures de travail hebdomadaire, les heures excédant le temps
-
-de travail maximum de 55 heures seront compensées dans un rapport 1:1, onze heures supplémentaires
-donnant droit à un jour de repos.
-2 En règle générale, les heures supplémentaires ne sont pas rétribuées. Toutefois, si la bonne marche de
-
-l'établissement ne permet pas de les compenser, une indemnité en espèces peut exceptionnellement être
-octroyée aux médecins-assistants et médecins-assistantes jusqu'à concurrence de 150 heures par année
-de service.
-3 Le montant de l'indemnité en espèces correspond au traitement brut équivalant à un temps de travail
-
-maximum de 55 heures converti en salaire horaire, déduction faite du 13e salaire et des prestations
-sociales éventuelles.
-Art. 11
-Semaine de compensation
-Si la moyenne annuelle dépasse 50 heures de travail hebdomadaire, une semaine de compensation peut
-être accordée.
-Art. 12
-Vacances, congés, jours fériés
-1 Sous réserve de la semaine de compensation au sens de l'article 11, le droit aux vacances, congés et
-
-jours fériés est régi par la réglementation en vigueur pour le personnel de l'Etat.
-2 A l'exception de cas motivés, les vacances doivent être prises de manière à ne pas compromettre la
-
-bonne marche de l'hôpital.
-Art. 13
-Prévention de la santé, maternité
-La prévention de la santé et l'occupation des femmes enceintes et des mères qui allaitent sont régies par
-les dispositions de la loi du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le commerce (loi sur le
-travail) [RS 822.11] et de ses textes d'exécution.
-Art. 14
 Repas
-Les repas pris par les médecins pendant leur service de garde sont gratuits.
-III. Traitement
-Art. 15
+1
+Les médecins d’hôpitaux qui accomplissent le service de garde sous forme
+d’heures de présence de jour ou de nuit sont nourris gratuitement par
+l’institution.
+
+1)
+
+RSB 153.011.1
+
+811.123
+
+4
+
+Art. 11
 Traitement
-Les traitements des médecins d'hôpitaux sont déterminés conformément au décret du 8 novembre 1995
-sur les traitements et les allocations versés au personnel de l'administration cantonale bernoise [Abrogé
-par L du 16. 9. 2004 sur le personnel (LPers); RSB 153.01].
-Art. 15a [Introduit le 18. 5. 2005]
-1 Durant leur première année de formation postgrade en vue de l’obtention du titre de spécialiste, les
+1
+Durant leur première année de formation postgrade en vue de l’obtention d’un
+titre de spécialiste, les médecins-assistants et médecins-assistantes sont
+affectés à la classe de traitement 21, échelon de traitement 0.
+2
 
-médecins-assistants et médecins-assistantes sont affectés à la classe de traitement 21, échelon de
-traitement 0. A partir de la deuxième année et jusqu’à la sixième année incluse, ils se voient octroyer
-quatre échelons par année. L’évaluation annuelle réalisée durant ces années n’a aucune incidence sur le
-traitement.
+A partir de la deuxième année et jusqu’à la sixième année incluse, ils se
+voient octroyer quatre échelons de traitement par année, et ce
+indépendamment des résultats de leur entretien d’évaluation annuel.
+3
 
-2 Le traitement progresse uniquement lorsque des moyens sont également disponibles pour financer la
+Le traitement augmente uniquement si la progression individuelle des
+traitements du reste du personnel cantonal peut également être financée.
+4
 
-progression individuelle des traitements du reste du personnel cantonal.
-3 La première évaluation des performances permettant l’octroi d’échelons de traitement supplémentaires
+Le calcul des années de pratique requis pour déterminer le nombre
+d’échelons du traitement de départ est effectué sur la base des activités
+professionnelles exercées après l’examen fédéral dans un hôpital, une
+clinique, un institut ou un centre de recherche, qu’elles soient d’ordre pratique
+ou théorique. Sont également considérés comme activités professionnelles les
+remplacements et assistanats effectués dans des cabinets privés, ainsi que le
+service sanitaire accompli dans l’armée suisse ou dans une organisation à but
+humanitaire.
 
-a lieu durant la sixième année. A partir de la septième année, le traitement progresse selon les principes
-applicables aux autres agents et agentes du canton.
-4 Le calcul des années de pratique requis pour déterminer le nombre d’échelons du traitement de départ
-
-est effectué sur la base des activités professionnelles exercées après l’examen d’Etat dans un hôpital, une
-clinique, un institut ou un centre de recherche, qu’elles soient d’ordre pratique ou théorique. Sont
-également considérés comme activités professionnelles les remplacements et assistanats effectués dans
-des cabinets privés, ainsi que le service sanitaire accompli dans l’armée suisse ou dans une institution à
-but humanitaire.
-Art. 16
-Distinction universitaire
-L'obtention par les médecins d'hôpitaux de la venia docendi n'entraîne pas de promotion dans une classe
-de traitement supérieure.
-IV. Dispositions transitoires
-Art. 17
-... [Abrogé le 18. 5. 2005]
-V. Dispositions finales
-Art. 18
-Abrogation d'un acte législatif
-1 L'ordonnance du 21 septembre 1983 concernant l'engagement et la rétribution des médecins-assistants
-
-et des médecins-chefs des cliniques et instituts de l'Université ainsi que des hôpitaux cantonaux est
-abrogée, sous réserve du 2e alinéa.
-2 Les articles 7, 10 et 20 restent en vigueur pour les médecins-assistants et médecins-assistantes de
-
-l'Université. Le Conseil-exécutif arrête la date de leur abrogation.
-Art. 19
+3 Dispositions finales
+Art. 12
+Abrogation
+1
+L’ordonnance du 22 mars 2000 sur les conditions d’engagement des
+médecins d’hôpitaux (RSB 811.123) est abrogée.
+Art. 13
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er juin 2000.
-Berne, 22 mars 2000
+1
+La présente ordonnance entre en vigueur le 1er avril 2010.
+
+Berne, le 27 janvier 2010
+
 Au nom du Conseil-exécutif,
-le président: Bhend
+le président: Käser
 le chancelier: Nuspliger
-Appendice
-22.3.2000 O
-ROB 00–26; en vigueur dès le 1. 6. 2000
-Modifications
-26.11.2003 O
-ROB 03–110; en vigueur dès le 1. 1. 2004
-27.10.2004 O
-ROB 04–89; en vigueur dès le 1. 1. 2005
-18.5.2005 O
-ROB 05–42 (art. 224); O sur le personnel (OPers); en vigueur dès le 1. 7. 2005
+
+5
+
+811.123
+
+Tableau des modifications par date de décision
+Décision
+27.01.2010
+
+Entrée en
+vigueur
+01.04.2010
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+10-22
+
+811.123
+
+6
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+27.01.2010
+
+Entrée en
+vigueur
+01.04.2010
+
+Modification
+
+Référence ROB
+
+première version
+
+10-22
