@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’assurance-invalidité
 831.232.51
 
 (OMAI1)
-du 29 novembre 1976 (Etat le 1er janvier 2010)
+du 29 novembre 1976 (Etat le 1er avril 2010)
 
 Le Département fédéral de l’intérieur,
 vu l’art. 14 du règlement du 17 janvier 19612 sur l’assurance-invalidité (RAI),
@@ -57,7 +57,7 @@ RO 1976 2664
 1
 Nouvelle abréviation selon l’art. 8 de l’O du DFI du 28 août 1978 concernant la remise de
 moyens auxiliaires par l’assurance-vieillesse, en vigueur depuis le 1er janv. 1979
-(RS 831.135.1).
+(RO 1978 1387).
 2
 RS 831.201
 3
@@ -380,8 +380,8 @@ Mise à jour selon le ch. I des O du DFI du 21 sept. 1982 (RO 1982 1931), du 2 a
 du 9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O du DFI
 du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du
 18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
-du 22 nov. 2007 (RO 2007 6039) et le ch. I de l'O du DFI du 24 nov. 2009, en vigueur
-depuis le 1er janv. 2010 (RO 2009 6555).
+du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555)
+et du 17 mars 2010, en vigueur depuis le 1er avril 2010 (RO 2010 1053).
 
 Remise de moyens auxiliaires
 
@@ -576,14 +576,13 @@ Cannes longues d’aveugles
 11.02
 
 Chiens-guides pour aveugles,
-s’il est établi que l’assuré saura s’occuper d’un chien-guide et que, grâce à
-celui-ci, elle sera capable de se déplacer seule hors de son domicile.
+lorsqu’il est établi que l’assuré saura s’occuper d’un chien-guide et que,
+grâce à celui-ci, il sera capable de se déplacer seul hors de son domicile.
 L’assurance prend en charge les frais selon la convention tarifaire avec les
 écoles de chiens-guides.
-La contribution mensuelle s’élève à 150 francs pour les frais de nourriture
-et à 40 francs pour les frais de vétérinaire. Si les frais de vétérinaire
-excèdent 480 francs par année, le dépassement n’est remboursé que sur
-présentation des justificatifs correspondants.
+La contribution mensuelle s’élève à 80 francs pour les frais de nourriture et
+à 30 francs pour les frais de vétérinaire. Si ces derniers excèdent 360 francs
+par année, le dépassement n’est remboursé que sur présentation des justificatifs correspondants.
 
 11.03
 
@@ -602,6 +601,7 @@ Appareils d’écoute pour supports sonores
 destinés aux aveugles et aux personnes gravement handicapées de la vue
 qui, sans ces appareils, ne pourraient exercer une activité lucrative ou
 accomplir leurs travaux habituels. La remise a lieu sous forme de prêt.
+
 9
 
 831.232.51
@@ -851,10 +851,10 @@ Coudières et genouillères de protection pour hémophiles
 
 15.10
 
-Sièges spéciaux (reha) d’enfant pour la voiture pour les assurés qui ne
-peuvent pas contrôler la tête et le tronc:
+Sièges spéciaux (reha) d’enfant pour la voiture pour les enfants
+qui ne peuvent pas contrôler la tête et le tronc:
 la participation aux frais se monte à 200 francs pour les enfants jusqu’à
-l’âge de sept ans.
+l’âge de douze ans mesurant moins de 150 cm.
 
 13
 

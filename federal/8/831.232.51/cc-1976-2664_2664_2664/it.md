@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordinanza del DFI del 29 novembre 1976 sulla consegna di mezzi ausiliari da parte dell'assicurazione per l'invalidità (OMAI)"
 short: "OMAI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’assicurazione per l’invalidità
 831.232.51
 
 (OMAI)1
-del 29 novembre 1976 (Stato 1° gennaio 2010)
+del 29 novembre 1976 (Stato 1° aprile 2010)
 
 Il Dipartimento federale dell’interno,
 visto l’articolo 14 dell’ordinanza del 17 gennaio 19612 sull’assicurazione per
@@ -52,7 +52,7 @@ RU 1976 2664
 1
 Nuova abbreviazione giusta l’art. 8 dell’O del DFI del 28 ago. 1978 sulla consegna di
 mezzi ausiliari da parte dell’assicurazione per la vecchiaia, in vigore dal 1° gen. 1979
-(RS 831.135.1).
+(RU 1978 1387).
 2
 RS 831.201
 3
@@ -357,13 +357,13 @@ Ortesi cervicali
 
 6
 
-Aggiornato giusta dai n. I delle O del DFI del 21 set. 1982 (RU 1982 1931), del
-2 ago. 1983 (RU 1983 1165), del 13 nov. 1985 (RU 1985 2010), del 24 nov. 1988
-(RU 1988 2236), del 9 ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), il n. II
-dell’O del DFI del 19 dic. 1996 (RU 1997 563), il n. I dell’O del DFI del 16 dic. 1999
-(RU 2000 616), del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal
-n. II dell’O del DFI del 22 nov. 2007 (RU 2007 6039) e dal n. I dell’O del DFI del
-24 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6555).
+Aggiornato dai n. I delle O del DFI del 21 set. 1982 (RU 1982 1931), del 2 ago. 1983
+(RU 1983 1165), del 13 nov. 1985 (RU 1985 2010), del 24 nov. 1988 (RU 1988 2236),
+del 9 ott. 1992 (RU 1992 2406), dell’8 gen. 1996 (RU 1996 768), dal n. II dell’O del DFI
+del 19 dic. 1996 (RU 1997 563), dai n. I delle O del DFI del 16 dic. 1999 (RU 2000 616),
+del 18 dic. 2000 (RU 2000 3085), del 17 nov. 2003 (RU 2003 4069), dal n. II dell’O del
+DFI del 22 nov. 2007 (RU 2007 6039), dai n. I delle O del DFI del 24 nov. 2009
+(RU 2009 6555) e del 17 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 1053).
 
 Consegna di mezzi ausiliari
 
@@ -529,13 +529,13 @@ Mezzi ausiliari per ciechi e grandi invalidi della vista
 
 11.01 Bastoni lunghi per ciechi
 11.02 Cani da guida per ciechi
-se è comprovato che l’assicurato sa occuparsi di un cane da guida e grazie a
-quest’ultimo può spostarsi da solo fuori di casa sua. L’assicurazione
-assume le spese secondo la convenzione tariffale conclusa con le scuole di
-addestramento di cani da guida.
+Se è comprovato che l’assicurato sa occuparsi di un cane da guida e grazie a
+quest’ultimo può spostarsi da solo fuori di casa sua. L’assicurazione assume
+le spese secondo la convenzione tariffale con le scuole di addestramento di
+cani da guida.
 Il sussidio per le spese per il cibo e il veterinario ammonta, rispettivamente,
-a 150 e a 40 franchi al mese. Se le spese annue per il veterinario superano i
-480 franchi, la differenza è rimborsata soltanto dietro presentazione dei
+a 80 e a 30 franchi al mese. Se le spese annue per il veterinario superano i
+360 franchi, la differenza è rimborsata soltanto dietro presentazione dei
 documenti giustificativi.
 11.03 …
 11.04 Apparecchi per la riproduzione di supporti sonori
@@ -713,10 +713,10 @@ se un assicurato non può indossare vestiti confezionati in serie purché affett
 da nanismo, gigantismo o da altre deformazioni dello scheletro.
 15.08 Caschi di protezione per epilettici ed emofiliaci
 15.09 Protezioni per i gomiti e per le ginocchia per emofiliaci
-15.10 Seggiolini speciali (reha) da bambino per l’auto per bambini che non
-possono sostenere la testa e il busto
-la partecipazione alle spese per bambini fino a 7 anni compiuti ammonta a
-200 franchi.
+15.10 Seggiolini speciali (reha) da bambino per l’auto per bambini
+che non possono sostenere la testa e il busto
+la partecipazione alle spese per bambini fino a 12 anni compiuti e di altezza
+inferiore a 150 cm ammonta a 200 franchi.
 
 13
 
