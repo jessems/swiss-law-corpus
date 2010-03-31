@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100301-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. März 2010)
+vom 4. April 2007 (Stand am 1. April 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -733,10 +733,10 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
-28. Aug. 2009 (AS 2009 4551), vom 30. Sept. 2009 (AS 2009 5175), vom 29. Okt. 2009
-(AS 2009 5691), vom 25. Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67),
-vom 29. Jan. 2010 (AS 2010 531) und vom 23. Febr. 2010, in Kraft seit 1. März 2010
-(AS 2010 881).
+28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25. Nov. 2009
+(AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
+vom 23. Febr. 2010 (AS 2010 881) und vom 30. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1497).
 SR 632.10 Anhang
 
 631.012
@@ -1266,7 +1266,7 @@ brutto
 2.50
 frei
 4.––
-8.50
+6.50
 6.50
 20.—
 20.—
@@ -1518,7 +1518,7 @@ Fr. je 100 kg
 brutto
 
 10.—
-12.––
+12.60
 —.60
 
 10.—
@@ -1529,7 +1529,7 @@ brutto
 40.—
 1.—
 10.—
-13.20
+12.—
 10.—
 10.—
 10.—
@@ -3028,7 +3028,7 @@ frei
 zu technischen
 Zwecken
 
-––.50
+––.10
 
 als Nährstoff für
 Bakterien bei der
@@ -3037,7 +3037,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-––.10
+frei
 
 6.—
 
