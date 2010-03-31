@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27765/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/27766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -91,6 +91,7 @@ Uhr gewährleistet sein.
 2 Auf begründetes Gesuch des Heims können Abweichungen von dieser
 Vorschrift bewilligt werden. Das Ausführungsreglement nennt die
 Voraussetzungen, unter denen solche Abweichungen erlaubt werden.
+
 2
 
 Pflegeheime für Betagte – G
@@ -108,10 +109,9 @@ Art. 8
 Beratende Kommission
 1 Der Staatsrat ernennt eine aus neun Mitgliedern bestehende beratende
 Kommission, die sich mit den Pflegeheimen befasst.
-2 Die Kommission hat zur Pflegeheimplanung Stellung zu nehmen und den
-Staatsrat und die Direktion in allen Fragen zu beraten, die mit der Tätigkeit
-und der Finanzierung der Heime und mit der Betreuung betagter Personen
-verbunden sind.
+2 Die Kommission berät den Staatsrat und die Direktion in allen Fragen,
+die mit der Tätigkeit und der Finanzierung der Heime und mit der
+Betreuung betagter Personen verbunden sind.
 3 In der Kommission vertreten sind die interessierten Kreise, namentlich
 die Gemeinden, die Krankenversicherer, die Heime und die Betagten. Für
 die Vertreterinnen und Vertreter der Betagten gilt die Altersgrenze nach
@@ -339,6 +339,7 @@ ihr Einkommen und ihr Vermögen erteilen.
 3 Die Beteiligung kann nur Personen gewährt werden, die in einem Heim
 wohnen, das in der Liste der nach Artikel 5 anerkannten Pflegeheime
 aufgeführt ist.
+
 7
 
 Pflegeheime für Betagte – G

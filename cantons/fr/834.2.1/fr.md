@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.1"
 title: "Gesetz über Pflegeheime für Betagte"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27765/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/27766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5947"
 format: "pdf"
 ---
@@ -108,10 +108,9 @@ Art. 8
 Commission consultative
 1 Le Conseil d’Etat nomme une commission consultative de neuf membres
 en matière d’EMS.
-2 Cette commission a pour tâche d’émettre un préavis sur la planification
-des EMS et de conseiller le Conseil d’Etat et la Direction dans toutes les
-questions liées aux activités et au financement des institutions et à la prise
-en charge des personnes âgées.
+2 Cette commission a pour tâche de conseiller le Conseil d'Etat et la
+Direction dans toutes les questions liées aux activités et au financement
+des institutions et à la prise en charge des personnes âgées.
 3 Elle représente tous les milieux intéressés, notamment les communes, les
 assureurs-maladie, les institutions et les personnes âgées. Pour les
 membres représentant les personnes âgées, la limite d’âge prévue dans la
@@ -132,19 +131,18 @@ propriétaires d’un EMS constituent une ou des associations conformément
 à la loi sur les communes.
 2 Seules ou en association, les communes peuvent passer des conventions
 avec des établissements publics ou privés.
-
-3
-
-Etablissements médico-sociaux pour personnes âgées – L
-
-834.2.1
-
 CHAPITRE 2
 Frais d’investissements et frais financiers
 Art. 11
 Libre choix du lieu de séjour
 La personne âgée choisit librement l’EMS du canton de Fribourg dans
 lequel elle désire séjourner.
+3
+
+Etablissements médico-sociaux pour personnes âgées – L
+
+834.2.1
+
 Art. 12
 Frais d’investissements
 Les frais d’investissements des immeubles et les frais financiers des EMS
@@ -176,22 +174,24 @@ d) elle émet un préavis à l’intention du Conseil d’Etat sur la planificat
 des EMS du district.
 2 Les établissements mentionnés dans la liste des EMS doivent fournir
 toutes les informations nécessaires à la commission.
-
-4
-
-Etablissements médico-sociaux pour personnes âgées – L
-
-834.2.1
-
 Art. 15
+
 Prise en compte des frais financiers
+
 1 Les frais financiers d’un établissement ne peuvent être mis à la charge
+
 des résidants.
 2 Pour les résidants séjournant dans un EMS en dehors de leur district de
 domicile, les frais financiers sont facturés à la commune de domicile ou, le
 cas échéant, au pot commun constitué à cet effet, jusqu’à concurrence de la
 moyenne cantonale par résidant, déterminée par la Direction, sur la base
 des chiffres communiqués par les commissions de district. La décision de
+4
+
+Etablissements médico-sociaux pour personnes âgées – L
+
+834.2.1
+
 la Direction est communiquée aux établissements, aux communes et à
 chaque commission de district.
 3 Le domicile de la personne âgée est celui qui précède l’entrée dans
@@ -222,6 +222,11 @@ b) la prise en charge par les assureurs-maladie des frais de soins ;
 c) les participations des pouvoirs publics octroyées aux résidants pour les
 frais relatifs à l’accompagnement ;
 d) les autres revenus de l’établissement.
+2 Les charges d’exploitation non couvertes par les ressources prévues à
+l’alinéa 1 sont prises en charge par les communes liées à l’établissement
+par convention ou par les statuts d’une association.
+3 Les communes règlent entre elles et les établissements les modalités de
+prise en compte des charges d’exploitation non couvertes.
 
 5
 
@@ -229,12 +234,6 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-2 Les charges d’exploitation non couvertes par les ressources prévues à
-
-l’alinéa 1 sont prises en charge par les communes liées à l’établissement
-par convention ou par les statuts d’une association.
-3 Les communes règlent entre elles et les établissements les modalités de
-prise en compte des charges d’exploitation non couvertes.
 Art. 19
 Participation des résidants
 1 Les résidants participent aux charges d’exploitation par leurs ressources
@@ -255,7 +254,6 @@ Prix de pension
 1 Le prix de pension sert à couvrir les équipements et les frais hôteliers et
 
 administratifs de l’établissement.
-
 2 Le règlement d’exécution peut fixer le prix de pension maximal pris en
 
 compte dans le calcul des prestations complémentaires à l’AVS/AI.
@@ -274,26 +272,25 @@ soins, après avoir consulté les milieux concernés.
 auprès de la commission d’experts cantonale, nommée par le Conseil
 d’Etat. La décision de cette commission est sujette à recours auprès du
 Tribunal cantonal.
-2 Le
-
-6
-
-Etablissements médico-sociaux pour personnes âgées – L
-
-834.2.1
-
-4
-
-Les associations faîtières des EMS et des assureurs-maladie sont
+4 Les associations faîtières des EMS et des assureurs-maladie sont
 représentées dans cette commission. Le règlement d’exécution en fixe la
 composition et le mode de fonctionnement.
+2 Le
+
 Art. 22
 
 Prix de l’accompagnement
 a) En général
 1 Les frais occasionnés par l’accompagnement sont à la charge des
 résidants. L’Etat et les communes participent à ces frais.
+6
+
+Etablissements médico-sociaux pour personnes âgées – L
+
+834.2.1
+
 2 Pour chaque établissement et sur la base du budget qu’elle approuve, la
+
 Direction fixe le prix de l’accompagnement en fonction du prix des soins.
 Les excédents entre le coût estimé et le coût réel de l’accompagnement
 font l’objet de correctifs annuels. En outre, le prix de l’accompagnement
@@ -323,6 +320,11 @@ exceptionnellement, sur l’AI pour le droit à une rente ;
 e) elle est au bénéfice d’une prestation complémentaire maximale.
 2 Les résidants doivent fournir tous les renseignements relatifs à leur
 revenu et à leur fortune.
+3 La participation ne peut être accordée qu’en faveur des personnes
+séjournant dans un établissement reconnu selon l’article 5.
+4 La participation ne peut être accordée qu’en faveur de personnes qui sont
+domiciliées dans le canton depuis deux ans au moins avant le dépôt d’une
+demande pour cette participation.
 
 7
 
@@ -330,16 +332,9 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-3
-
-La participation ne peut être accordée qu’en faveur des personnes
-séjournant dans un établissement reconnu selon l’article 5.
-4 La participation ne peut être accordée qu’en faveur de personnes qui sont
-domiciliées dans le canton depuis deux ans au moins avant le dépôt d’une
-demande pour cette participation.
 Art. 24
 c) Procédure de subventionnement
-participation fait l’objet d’une décision de la Caisse cantonale de
+1 La participation fait l’objet d’une décision de la Caisse cantonale de
 compensation AVS. Elle est allouée pour chaque journée de présence dans
 l’EMS.
 2 La participation est versée à l’établissement dans lequel séjourne la
@@ -352,8 +347,6 @@ sur l’assurance-vieillesse et survivants sont applicables par analogie à la
 restitution et à la libération de l’obligation de restituer.
 5 Le règlement d’exécution fixe la procédure de la demande de
 participation.
-1 La
-
 Art. 25
 d) Part de l’Etat et des communes
 1 Les participations des pouvoirs publics sont prises en charge à raison de
@@ -371,6 +364,12 @@ Modes de séjour
 a) Définitions
 1 Le séjour dans un EMS est prévu pour des personnes nécessitant des
 soins infirmiers et un accompagnement continu et pour une longue durée.
+2 La planification veille à ce qu’il y ait dans toutes les régions des
+possibilités d’accueil durant la journée et pour de courts séjours.
+3 Les EMS peuvent accueillir des personnes en foyers de jour ou pour de
+courts séjours. Les foyers de jour accueillent des personnes durant la
+journée, sans les héberger pour la nuit. Les courts séjours sont ceux dont la
+durée est limitée à trois mois au maximum.
 
 8
 
@@ -378,14 +377,6 @@ Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-2
-
-La planification veille à ce qu’il y ait dans toutes les régions des
-possibilités d’accueil durant la journée et pour de courts séjours.
-3 Les EMS peuvent accueillir des personnes en foyers de jour ou pour de
-courts séjours. Les foyers de jour accueillent des personnes durant la
-journée, sans les héberger pour la nuit. Les courts séjours sont ceux dont la
-durée est limitée à trois mois au maximum.
 Art. 27
 b) Financement
 1 Les courts séjours sont assimilés aux séjours de longue durée en ce qui
@@ -414,22 +405,19 @@ Remboursement de la subvention
 loi du 15 septembre 1983 sur les établissements pour personnes âgées
 doivent être remboursées par le propriétaire de l’établissement si, dans les
 vingt-cinq ans qui suivent leur octroi, le bâtiment change d’affectation.
-
+2 Le montant à rembourser est celui de la subvention, réduit chaque année
+d’un amortissement de 4 %.
+Art. 30
+Abrogation
+Sont abrogées :
+a) la loi du 15 septembre 1983 sur les établissements pour personnes
+âgées (RSF 834.2.1) ;
 9
 
 Etablissements médico-sociaux pour personnes âgées – L
 
 834.2.1
 
-2 Le montant à rembourser est celui de la subvention, réduit chaque année
-
-d’un amortissement de 4 %.
-
-Art. 30
-Abrogation
-Sont abrogées :
-a) la loi du 15 septembre 1983 sur les établissements pour personnes
-âgées (RSF 834.2.1) ;
 b) la loi du 21 février 1980 sur le subventionnement des soins spéciaux
 dans les établissements pour personnes âgées (RSF 834.2.2).
 Art. 31
