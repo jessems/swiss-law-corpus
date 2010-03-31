@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2010)
+vom 14. Juni 2002 (Stand am 1. April 2010)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -474,8 +474,8 @@ Bst. e FAV
 
 Lawinenverschüttetensuchgeräte/Art. 7 Abs. 4 Bst. e
 FAV
-Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7
-Abs. 4 Bst. e FAV
+Funkanlagen des automatischen Schiffsidentifizierungssystems (AIS)/Art. 7 Abs. 4
+Bst. e FAV
 Cospas-Sarsat-Ortungsbaken,
 Personal Location Beacon
 (PLB)/Art. 7 Abs. 4 Bst. e
@@ -534,7 +534,6 @@ RIR1003
 RIR1004
 RIR1005
 RIR1006
-RIR1007
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -565,7 +564,6 @@ Suchen, Verfolgen und Erfassen von Daten
 Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
-Modell-Fernsteuerungen
 
 4
 5
@@ -573,11 +571,11 @@ Modell-Fernsteuerungen
 4
 1
 6
+8
+6
+11
 7
-5
-10
-7
-3
+4
 5
 3
 6
@@ -589,14 +587,13 @@ Modell-Fernsteuerungen
 4
 3
 5
-6
+7
 6
 6
 5
 8
-6
+7
 5
-3
 
 25
 
@@ -605,8 +602,9 @@ Modell-Fernsteuerungen
 8
 
 Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinigt
-gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229) und Ziff. I der V
-des BAKOM vom 30. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6543).
+gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
+BAKOM vom 30. Nov. 2009 (AS 2009 6543) und vom 15. März 2010, in Kraft seit 1.
+April 2010 (AS 2010 959).
 Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel oder unter der Adresse www.bakom.ch,
 «Das BAKOM», «Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen»,
@@ -622,6 +620,7 @@ Titel der technischen Anforderung
 
 Ausgabe
 
+RIR1007
 RIR1008
 RIR1009
 RIR1010
@@ -630,6 +629,7 @@ RIR1012
 RIR1013
 RIR1021
 
+Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
 Breitband-Datenübertragungssysteme
@@ -644,9 +644,10 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+3
 8
-9
-6
+10
+7
 7
 5
 8

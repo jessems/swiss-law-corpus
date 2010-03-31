@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100101-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2010)
+du 14 juin 2002 (Etat le 1er avril 2010)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -554,11 +554,11 @@ Applications sans fil dans le domaine de la santé
 4
 1
 6
+8
+6
+11
 7
-5
-10
-7
-3
+4
 5
 3
 6
@@ -570,12 +570,12 @@ Applications sans fil dans le domaine de la santé
 4
 3
 5
-6
+7
 6
 6
 5
 8
-6
+7
 5
 
 25
@@ -585,8 +585,9 @@ Applications sans fil dans le domaine de la santé
 8
 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 6471). Mise
-à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229) et le ch. I de
-l’O de l’OFCOM du 30 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6543).
+à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229), le ch. I des
+O de l’OFCOM du 30 nov. 2009 (RO 2009 6543) et du 15 mars 2010, en vigueur depuis
+le 1er avril 2010 (RO 2010 959).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis «Pratique en
@@ -618,32 +619,30 @@ RIR1102
 RIR1108
 
 Télécommandes de modèles réduits
+3
 Applications à courte portée non spécifiques
+8
 Microphones sans fil
+10
+7
 Systèmes de transmission de données à large bande
 Identification par fréquence radio (RFID)
-Télématique des transports et du trafic routiers
-Applications audio sans fil
-Télécommande, transmission de données et télémétrie à puissance élevée
-Applications de biotélémétrie
-Applications à bande ultra-large (UWB)
-Equipements radioamateurs
-Equipements radio CB
-Radiolocalisation (civil)
-
-3
-8
-9
-6
 7
+Télématique des transports et du trafic routiers
 5
 8
-5
+Applications audio sans fil
+Télécommande, transmission de données et télémétrie à puissance élevée 5
+Applications de biotélémétrie
 3
 4
+Applications à bande ultra-large (UWB)
+Equipements radioamateurs
 7
+Equipements radio CB
 3
 3
+Radiolocalisation (civil)
 
 9
 
