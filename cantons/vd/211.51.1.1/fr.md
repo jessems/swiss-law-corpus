@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.51.1.1"
 title: "ARRÊTÉ concernant l'acquisition d'immeubles par des personnes à l'étranger sur le territoire de la Commune de Chardonne"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/135428/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/135429/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24210"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Art. 4
 
 1
 
-L'acquisition n'est autorisée qu'à concurrence d'une quote-part déterminée des locaux d'habitation (art. 13, al. 1, litt c
+L'acquisition n'est autorisée qu'à concurrence d'une quote-part déterminée des locaux d'habitation (art. 13, al. 1, litt. c,
 A
 LFAIE ) en limitant les autorisations comme suit :
 
@@ -86,11 +86,16 @@ concernant les PPA et PPE existants
  4 autorisations pour le secteur 5 ;
  4 autorisations pour le secteur 2.
  PPA Hôtel Le Mirador
- 4 autorisations pour l'aile est (bâtiment ECA No 1339a).
+ 4 autorisations pour l'aile est (bâtiment ECA No1339a).
+ PPA Résidences du Parc
 
 211.51.1.1
 
 A. acquisition d'immeubles
+
+
+
+8 autorisations pour l'ensemble du secteur.
 
 Art. 5
 1
