@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.44.4"
 title: "Gesetz über den Fonds für die Bekämpfung der Drogenabhängigkeit"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/21127/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/21130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4820"
 format: "pdf"
 ---
@@ -23,17 +23,20 @@ Sur la proposition de cette autorité,
 Décrète :
 Art. 1
 Objet
-1 Il est institué un fonds destiné à la lutte contre les toxicomanies (ciaprès : le fonds).
+1 Il est institué un fonds destiné à la lutte contre les toxicomanies (ci-après :
+le fonds).
 2 Le fonds est alimenté par les valeurs patrimoniales confisquées et par le
-produit des créances compensatrices fixées par le juge pénal en cas de
-trafic illicite de stupéfiants.
+produit des créances compensatrices fixées par le juge pénal en cas de trafic
+illicite de stupéfiants.
 3 La restitution, au lésé ou à des tiers, des valeurs confisquées ou des
 créances compensatrices demeure réservée.
 4 Le partage, entre le canton, la Confédération et les Etats étrangers, des
 objets et valeurs patrimoniales confisqués et des créances compensatrices
 est régi par la législation spéciale.
 Art. 2
+
 Utilisation des montants disponibles
+
 Le fonds a pour but de renforcer le financement, dans la mesure des
 montants disponibles,
 a) de l’information et des mesures de prévention en matière de
@@ -42,12 +45,16 @@ b) des moyens policiers et judiciaires affectés à la lutte contre la drogue ;
 c) de la prise en charge médico-sociale des toxicomanes ;
 d) des programmes de production et d’activités alternatives dans les pays
 où l’on cultive et/ou transforme des plantes à drogues.
+
 1
 
 821.44.4
 Art. 3
+
 Gestion
+
 1 Le fonds est géré par l’Administration des finances pour le compte de la
+
 Direction en charge des relations avec le Pouvoir judiciaire 1),
 conformément aux dispositions de la loi sur les finances de l’Etat.
 2…
@@ -56,8 +63,8 @@ conformément aux dispositions de la loi sur les finances de l’Etat.
 Art. 4
 Affectation
 1 Le Conseil d’Etat décide de l’affectation des montants disponibles, après
-avoir pris l’avis de la Commission pour la lutte contre l’alcoolisme et les
-toxicomanies.
+avoir pris l’avis de la Commission de promotion de la santé et de
+prévention.
 2 L’affectation des montants disponibles a lieu en principe chaque année.
 Le Conseil d’Etat peut cependant reporter sa décision si les sommes
 confisquées sont insuffisantes pour être affectées efficacement.
