@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100101-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la taxe sur le CO2
 641.712
 
 (Ordonnance sur le CO2)
-du 8 juin 2007 (Etat le 1er janvier 2010)
+du 8 juin 2007 (Etat le 1er avril 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 6, 7, al. 3, 10, 11 15 et 15bis, al. 1, de la loi fédérale du 8 octobre 1999 sur
@@ -489,69 +489,101 @@ Procédure
 
 La perception de la taxe est régie par les dispositions de la législation sur l’imposition des huiles minérales.
 
-Section 5
-
-Redistribution du produit de la taxe à la population
-
-Art. 25
-1 Les assureurs redistribuent à la population la part du produit de la taxe qui leur
-
-revient, sur mandat et sous surveillance de l’OFEV. Le montant est redistribué
-chaque année comme produit annuel correspondant aux recettes au 31 décembre,
-intérêts compris. La redistribution a lieu deux ans après (année de redistribution).
-
 7
 
 641.712
 
 Impôts
 
-2 On entend par assureurs ceux qui pratiquent l’assurance-maladie obligatoire selon
+Section 511
+Redistribution de la part du produit de la taxe revenant à la population
+Art. 25
+1 Les assureurs redistribuent à la population la part du produit de la taxe qui lui
 
-la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)11 et l’assurance
-militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)12.
+revient (part de la population), sur mandat et sous surveillance de l’OFEV. Cette part
+correspond à la part du produit annuel estimé revenant à la population, corrigée de la
+part estimée deux ans plus tôt.
+2 La redistribution a lieu l’année de prélèvement de la taxe (année de prélèvement),
 
-3 Les assureurs redistribuent le produit annuel en le déduisant des primes des assurés
+sur la base d’une estimation du produit annuel. La différence entre le montant estimé
+et le montant effectif est compensée lors de la redistribution du produit de la taxe
+deux ans plus tard.
+3 L’estimation
 
-exigibles durant l’année de redistribution. Ils en informent les assurés en même
-temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de
-redistribution.
-4 Ils redistribuent le produit annuel de manière égale entre toutes les personnes qui
+du produit annuel se fonde sur une projection des recettes au
+31 décembre, y compris les intérêts positifs et négatifs.
 
-au 1er janvier de l’année de redistribution:
+4 On entend par assureurs ceux qui pratiquent l’assurance-maladie obligatoire selon
+
+la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)12 et l’assurance
+militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)13.
+5 Les assureurs redistribuent la part de la population en la déduisant des primes des
+
+assurés exigibles durant l’année de prélèvement. Ils en informent les assurés en
+même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année
+de prélèvement.
+6 Ils redistribuent la part de la population de manière égale entre toutes les personnes
+
+qui, au 1er janvier de l’année de prélèvement:
 a.
 
 sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2,
-de la LAM; et
+LAM; et
 
 b.
 
 sont domiciliées ou résident habituellement en Suisse.
 
-5 Ils informent l’Office fédéral de la santé publique du nombre de personnes rem-
+7 Ils informent l’Office fédéral de la santé publique du nombre de personnes rem-
 
-plissant les conditions fixées à l’al. 4, avant le 20 mars de l’année de redistribution.
-6 Le produit de la taxe est versé aux assureurs de manière proportionnelle, avant le
+plissant les conditions fixées à l’al. 6, au plus tard le 20 mars de l’année de prélèvement.
+8 La part de la population est versée proportionnellement aux assureurs au plus tard
+le 31 mai de l’année de prélèvement. Les assureurs sont indemnisés de leurs dépenses par les intérêts qu’ils tirent du versement anticipé.
 
-30 avril de l’année de redistribution. Les assureurs sont indemnisés de leurs dépenses par les intérêts dont ils bénéficient du fait du versement anticipé de leur part du
-produit de la taxe.
+11
+12
+13
+
+8
+
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 2167).
+RS 832.10
+RS 833.1
+
+Ordonnance sur le CO2
+
+641.712
 
 Section 6
-Redistribution du produit de la taxe aux entreprises
-Art. 26
+Redistribution de la part du produit de la taxe revenant aux
+entreprises14
+Art. 2615
 
 Part des entreprises
 
 1 Les caisses de compensation AVS (caisses de compensation) redistribuent aux
 
 employeurs, sur mandat et sous surveillance de l’OFEV et selon les instructions de
-l’Office fédéral des assurances sociales, la part revenant aux entreprises proportionnellement au salaire déterminant versé aux employés. La masse salariale corrigée
-après un contrôle des employeurs n’est pas prise en compte.
-2 Le produit de la taxe est redistribué comme produit annuel correspondant aux
+l’Office fédéral des assurances sociales, la part du produit de la taxe qui revient aux
+entreprises (part des entreprises). Cette part correspond à la part du produit annuel
+estimé revenant aux entreprises, corrigée de la part estimée deux ans plus tôt.
+2 La redistribution a lieu l’année de prélèvement, sur la base d’une estimation du
 
-recettes au 31 décembre, intérêts compris. La redistribution se fait chaque année sur
-la base du salaire déterminant versé pendant l’année correspondant au produit de la
-taxe. Elle a lieu deux ans plus tard, avant le 30 juin (année de redistribution).
+produit annuel. La différence entre le montant estimé et le montant effectif est
+compensée lors de la redistribution du produit de la taxe deux ans plus tard.
+3 L’estimation
+
+du produit annuel se fonde sur une projection des recettes au
+31 décembre, y compris les intérêts positifs et négatifs.
+
+4 Les caisses de compensation redistribuent la part des entreprises au plus tard le
+
+30 juin de l’année de prélèvement.
+5 Elles redistribuent la part des entreprises proportionnellement au salaire détermi-
+
+nant versé aux employés deux ans avant l’année de prélèvement. La masse salariale
+corrigée après un contrôle des employeurs n’est pas prise en compte.
 Art. 27
 
 Organisation
@@ -562,21 +594,9 @@ pensation.
 2 Les caisses de compensation versent la part des entreprises sous forme de verse-
 
 ment ou de déduction.
-11
-12
+3 Elles communiquent chaque année aux employeurs ayant droit au remboursement
 
-8
-
-RS 832.10
-RS 833.1
-
-Ordonnance sur le CO2
-
-641.712
-
-3 Elles communiquent chaque année aux employeurs ayant droit le facteur de répar-
-
-tition et la part versée.
+de la taxe le facteur de répartition et la somme versée. 16
 Art. 28
 
 Indemnisation des caisses de compensation
@@ -589,12 +609,29 @@ l’Office fédéral des assurances sociales.
 est déterminée d’après une clé qui tient compte du nombre
 d’employeurs tenus de remettre un décompte des caisses de compensation concernées.
 
+14
+15
+16
+
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 2167).
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 2167).
+Nouvelle teneur selon le ch. I de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 2167).
+
+9
+
+641.712
+
+Impôts
+
 3 Les caisses de compensation et la Centrale de compensation (CdC) sont indemni-
 
 sées forfaitairement et séparément des frais découlant de la nouvelle organisation de
 la répartition du produit de la taxe.
 
-Section 6a13
+Section 6a17
 Aides financières globales pour des mesures visant à réduire
 les émissions de CO2 dans les bâtiments
 Art. 28a
@@ -613,18 +650,7 @@ butions. Les bâtiments non chauffés jusqu’ici n’ont pas droit aux contribu
 
 tion de plusieurs cantons, dans la mesure où cette représentation a été valablement
 autorisée par ces cantons.
-
-13
-
-Introduite par le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
-(RO 2010 953).
-
-9
-
-641.712
 Art. 28b
-
-Impôts
 
 Indications fournies par le canton
 
@@ -670,6 +696,17 @@ e.
 la communication.
 
 3 La durée de la convention-programme est de cinq ans au plus.
+17
+
+10
+
+Introduite par le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+
+Ordonnance sur le CO2
+
+641.712
+
 4 L’OFEV, l’OFEN et les cantons fixent les critères d’utilisation des aides financiè-
 
 res de manière uniforme dans toutes les conventions-programmes.
@@ -701,14 +738,7 @@ frais d’exécution.
 2 A partir des mêmes montants, l’OFEV perçoit, pour la communication relative au
 
 programme, une indemnité d’un million de francs par an au maximum.
-
-10
-
-Ordonnance sur le CO2
-
 Art. 28g
-
-641.712
 
 Compte rendu et contrôle
 
@@ -749,7 +779,13 @@ Art. 28h
 Restitution des montants non engagés
 
 Au terme de la durée de la convention-programme, le canton restitue à la Confédération les montants qu’il ne s’est pas encore engagé à verser.
+
+11
+
+641.712
 Art. 28i
+
+Impôts
 
 Exécution imparfaite
 
@@ -771,7 +807,7 @@ insuffisante, l’OFEV en exige l’exécution correcte. Il fixe un délai raiso
 canton.
 3 Si le canton ne remédie pas aux insuffisances, la restitution est régie par l’art. 28 de
 
-la loi du 5 octobre 1990 sur les subventions14.
+la loi du 5 octobre 1990 sur les subventions18.
 Art. 28j
 
 Collaboration
@@ -779,21 +815,11 @@ Collaboration
 La Confédération et les cantons travaillent en étroite collaboration à la mise en
 œuvre du programme.
 
-14
-
-RS 616.1
-
-11
-
-641.712
-
-Impôts
-
 Section 7
 
 Exécution
 
-Art. 2915
+Art. 2919
 
 Autorités d’exécution
 
@@ -805,17 +831,36 @@ vés les al. 2 à 4.
 aux art. 4 à 12 et 18, ainsi que les dispositions sur la répartition du produit de la taxe.
 3 L’OFEN et les agences privées mandatées par lui en vertu des art. 16 et 18 de la loi
 
-du 26 juin 1998 sur l’énergie16 soutiennent l’OFEV dans l’application des dispositions concernant l’exemption de la taxe, notamment pour l’établissement des valeurs
+du 26 juin 1998 sur l’énergie20 soutiennent l’OFEV dans l’application des dispositions concernant l’exemption de la taxe, notamment pour l’établissement des valeurs
 cibles selon l’art. 8 et le monitoring selon l’art. 11.
 4 L’OFEV et l’OFEN exécutent les dispositions concernant les aides financières
 
 globales pour des mesures visant à réduire les émissions de CO2 dans les bâtiments.
-Art. 3017
+Art. 3021
 
 Indemnisation des frais
 
 Les autorités d’exécution reçoivent ensemble chaque année 1,4 % du total des recettes (produit brut) à titre d’indemnisation de leurs frais.
+
+18
+19
+20
+21
+
+12
+
+RS 616.1
+Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+(RO 2010 953).
+RS 730.0
+Nouvelle teneur selon le ch. I de l'O du 26 août 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 4783).
+
+Ordonnance sur le CO2
+
 Art. 31
+
+641.712
 
 Contrôles des autorités d’exécution
 
@@ -838,20 +883,6 @@ la taxe appliqué sur les factures destinées aux acquéreurs.
 
 à l’art. 4 doit indiquer sur les factures destinées aux acquéreurs le genre et la quantité de combustibles fossiles et le taux de la taxe appliqué.
 
-15
-16
-17
-
-12
-
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
-(RO 2010 953).
-RS 730.0
-Nouvelle teneur selon le ch. I de l'O du 26 août 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 4783).
-
-Ordonnance sur le CO2
-
 Section 8
 
 Dispositions finales
@@ -860,18 +891,32 @@ Art. 33
 
 Modification du droit en vigueur
 
-641.712
-
-...18
+...22
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-18
+Disposition transitoire de la modification du 12 mai 201023
+1 Le produit de la taxe de l’année 2008 est redistribué en vertu de l’ancien droit.
+2 Le produit estimé de la taxe de l’année 2009 est redistribué en même temps que le
+
+produit estimé de la taxe de l’année 2010. La différence entre le montant estimé et le
+montant effectif pour l’année 2009 est compensée en 2011. La part des entreprises
+est répartie en fonction du salaire déterminant versé aux employés en 2008.
+3 Le produit estimé de la taxe de l’année 2010 est redistribué en vertu du nouveau
+
+droit.
+4 La part de la population pour les années 2008 à 2010 est versée aux assureurs au
+
+plus tard le 30 avril 2010.
+
+22
+23
 
 La modification peut être consultée au RO 2007 2915.
+RO 2010 2167
 
 13
 
@@ -879,13 +924,13 @@ La modification peut être consultée au RO 2007 2915.
 
 Impôts
 
-Annexe19
+Annexe24
 (art. 3, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 36 francs par tonne de CO2
 N° du tarif
-des douanes20
+des douanes25
 
 Désignation de la marchandise
 
@@ -966,9 +1011,9 @@ huiles constituent l’élément de base, autres que les déchets
 par 1000 kg
 
 1999
+24
 
-19
-20
+25
 
 14
 
@@ -977,8 +1022,9 @@ par 1000 kg
 
 114.20
 
-Nouvelle teneur selon le ch. I de l'O du DETEC du 19 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5945).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 19 nov. 2009 (RO 2009 5945). Mise à
+jour selon le ch. II de l'O du 12 mai 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 2167).
 RS 632.10 annexe
 
 Ordonnance sur le CO2
@@ -1061,7 +1107,7 @@ de pétrole ou d’huiles de minéraux bitumineux:
 – – calcinés
 
 92.10
-114.20
+104.20
 
 118.40
 118.40
