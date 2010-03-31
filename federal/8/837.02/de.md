@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100301-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. März 2010)
+vom 31. August 1983 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -701,8 +701,7 @@ Abklärung der Vermittlungsfähigkeit von Behinderten45
 
 1 Bei der Abklärung der Vermittlungsfähigkeit von Behinderten wirken die kantona-
 
-len Amtsstellen und die Kassen mit den zuständigen Organen der Invalidenversicherung zusammen. Einzelheiten regelt das Eidgenössische Volkswirtschaftsdepartement (EVD) im Einvernehmen mit dem Eidgenössischen Departement des
-Innern.47
+len Amtsstellen und die Kassen mit den zuständigen Organen der Invalidenversicherung zusammen. Einzelheiten regelt das Eidgenössische Volkswirtschaftsdepartement (EVD) im Einvernehmen mit dem Eidgenössischen Departement des Innern.47
 2 Absatz 1 gilt ebenfalls, wenn Stellen der obligatorischen Unfallversicherung, der
 
 Krankenversicherung, der Militärversicherung oder der beruflichen Vorsorge bei der
@@ -896,8 +895,7 @@ Anmeldung bei der zuständigen Amtsstelle
 1 Die versicherte Person muss bei der Anmeldung bei der zuständigen Amtsstelle
 
 vorlegen:59
-a.60 das Formular «Meldung bei der Wohngemeinde», sofern sie sich bei der
-Gemeinde gemeldet hat;
+a.60 das Formular «Meldung bei der Wohngemeinde», sofern sie sich bei der Gemeinde gemeldet hat;
 b.61 die Wohnsitzbescheinigung der Gemeinde oder, wenn er Ausländer ist, den
 Ausländerausweis;
 c.62 den Versicherungsausweis der AHV/IV;
@@ -1455,8 +1453,7 @@ Personen, die:119
 a.
 
 eine Invalidenrente der Invalidenversicherung, der obligatorischen Unfallversicherung, der Militärversicherung oder Leistungen bei Invalidität nach
-den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft oder nach den Rechtsvorschriften eines der EFTA-Mitgliedstaaten
-Norwegen, Island oder Liechtenstein beziehen; oder
+den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft oder nach den Rechtsvorschriften eines der EFTA-Mitgliedstaaten Norwegen, Island oder Liechtenstein beziehen; oder
 
 b.
 
@@ -1468,9 +1465,9 @@ Art. 34
 Zuschlag für Kinder- und Ausbildungszulagen
 (Art. 22 Abs. 1 AVIG)
 
-1 Der Zuschlag für die Kinder- und Ausbildungszulagen richtet sich nach dem Fami-
+1 Der Zuschlag für die Kinder- und Ausbildungszulagen richtet sich nach dem Fa-
 
-lienzulagengesetz des Kantons, in dem der Versicherte wohnt. Im Übrigen gilt
+milienzulagengesetz des Kantons, in dem der Versicherte wohnt. Im Übrigen gilt
 Artikel 76 der Verordnung (EWG) 574/72121.122
 
 112
@@ -1531,8 +1528,8 @@ Konten der AHV einzutragenden Einkommen sowie die Deckung der daraus entstehende
 Kontrollen (Art. 109 und 110) die AHV-Beitrags-Abzüge der Kasse und die Meldungen an das Arbeitsloseninformationssystem. Sie veranlasst die nötigen Berichtigungen und gibt dem Bundesamt für Sozialversicherungen ihre Revisionsbemerkungen bekannt.
 4 Die Eidgenössische Finanzkontrolle überprüft die von der Ausgleichsstelle der
 
-Arbeitslosenversicherung zuhanden der Zentralen Ausgleichsstelle der AHV erstellte AHV-Abrechnung sowie die Beitragsüberweisungen. Sie kontrolliert ausserdem
-die Meldungen, welche die Ausgleichsstelle der Arbeitslosenversicherung der Zentralen Ausgleichsstelle der AHV zur Führung der individuellen Konten liefert.
+Arbeitslosenversicherung zuhanden der Zentralen Ausgleichsstelle der AHV erstellte AHV-Abrechnung sowie die Beitragsüberweisungen. Sie kontrolliert ausserdem die Meldungen, welche die Ausgleichsstelle der Arbeitslosenversicherung der
+Zentralen Ausgleichsstelle der AHV zur Führung der individuellen Konten liefert.
 Art. 36126
 
 Obligatorische Versicherung der Nichtberufsunfälle
@@ -1565,7 +1562,7 @@ wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 Aufgehoben durch Art. 6 Abs. 3 der V vom 24. März 1993 zum BB über Massnahmen in
-der Arbeitslosenversicherung [AS 1993 1268]. Fassung gemäss Ziff. I der V vom
+der Arbeitslosenversicherung (AS 1993 1268). Fassung gemäss Ziff. I der V vom
 11. Dez. 1995 (AS 1996 295).
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
@@ -2231,7 +2228,7 @@ Art. 50183
 Karenzzeit
 (Art. 32 Abs. 2 AVIG)
 
-1 Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammen gezählt
+1 Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammengezählt
 
 werden, für die eine Kurzarbeits- oder Schlechtwetterentschädigung bezogen wurde.
 2 Der
@@ -2321,7 +2318,7 @@ nachweislich in drei von fünf Vorjahren geöffnet war.
 184
 
 Eingefügt durch Ziff. I der V vom 19. Sept. 2003 (AS 2003 3491). Fassung gemäss Ziff. I
-der V vom 11. Febr. 2009, in Kraft vom 1. April 2009 bis 31. März 2011 (AS 2009 1027).
+der V vom 5. März 2010, in Kraft vom 1. April 2010 bis 31. Dez. 2011 (AS 2010 887).
 185 Eingefügt durch Ziff. I der V vom 28. Aug. 1991, in Kraft seit 1. Jan. 1992
 (AS 1991 2132). Laut Ziff. II kann die Karenzfrist von zwei Wochen nach Abs. 4 bereits
 vor dem Inkrafttreten dieser Änd. zu laufen beginnen, sofern die Kurzarbeit
@@ -2471,7 +2468,7 @@ Art. 57b189
 Höchstdauer der Kurzarbeitsentschädigung
 (Art. 35 Abs. 2 AVIG)
 
-Die Höchstdauer der Kurzarbeitsentschädigung wird um sechs Abrechnungsperioden verlängert.
+Die Höchstdauer der Kurzarbeitsentschädigung wird um zwölf Abrechnungsperioden verlängert.
 Art. 58
 
 Anmeldefrist
@@ -2520,8 +2517,8 @@ c.
 alle weiteren von der kantonalen Amtsstelle verlangten Unterlagen.
 
 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295).
-Eingefügt durch Ziff. I der V vom 11. Febr. 2009, in Kraft vom 1. April 2009
-bis 31. März 2011 (AS 2009 1027).
+Eingefügt durch Ziff. I der V vom 11. Febr. 2009 (AS 2009 1027). Fassung gemäss Ziff. I
+der V vom 5. März 2010, in Kraft vom 1. April 2010 bis 31. Dez. 2011 (AS 2010 887).
 
 37
 
@@ -2703,9 +2700,8 @@ Normale und verkürzte Arbeitszeit
 höchstens die ortsübliche Arbeitszeit im betreffenden Wirtschaftszweig. Für Arbeitnehmer mit flexiblem Arbeitszeitsystem gilt die vertraglich vereinbarte jahresdurchschnittliche Arbeitszeit als normale Arbeitszeit.
 2 Als verkürzt gilt die Arbeitszeit nur, wenn sie zusammen mit geleisteten Mehr-
 
-stunden die normale Arbeitszeit nicht erreicht. Als Mehrstunden gelten alle ausbezahlten oder nicht ausbezahlten Stunden, welche die vertraglich vereinbarte Arbeitszeit übersteigen. Nicht als Mehrstunden gelten Zeitsaldi bis zu 20
-Arbeitsstunden aus betrieblichen Gleitzeitregelungen sowie betrieblich festgelegte
-Vor- oder Nachholstunden zum Überbrücken von Feiertagen.
+stunden die normale Arbeitszeit nicht erreicht. Als Mehrstunden gelten alle ausbezahlten oder nicht ausbezahlten Stunden, welche die vertraglich vereinbarte Arbeitszeit übersteigen. Nicht als Mehrstunden gelten Zeitsaldi bis zu 20 Arbeitsstunden aus betrieblichen Gleitzeitregelungen sowie betrieblich festgelegte Vor- oder
+Nachholstunden zum Überbrücken von Feiertagen.
 3 Mit dem ersten Tag der ersten Abrechnungsperiode, für die Kurzarbeits- oder
 
 Schlechtwetterentschädigung ausgerichtet wird, beginnt eine zweijährige Rahmenfrist für den Leistungsbezug.
@@ -2757,7 +2753,7 @@ Art. 67a200
 Karenzzeit
 (Art. 43 Abs. 3 AVIG)
 
-1 Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammen gezählt
+1 Die Karenzzeit wird bestimmt, indem die Abrechnungsperioden zusammengezählt
 
 werden, für die eine Kurzarbeits- oder Schlechtwetterentschädigung bezogen wurde.
 2 Der
@@ -3882,7 +3878,7 @@ Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch
 Art. 13 der V vom 19. Nov. 2003 über die Finanzierung der Arbeitslosenversicherung,
-mit Wirkung seit 1. Juli 2003 (SR 837.141).
+mit Wirkung seit 1. Juli 2003 (AS 2003 4863).
 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097).
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Aufgehoben durch
 Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097).
@@ -4329,7 +4325,8 @@ c.
 
 für die Schlechtwetterentschädigung nach dem Arbeitsort;
 
-d.306 für die Insolvenzentschädigung nach dem Ort des zuständigen Betreibungsund Konkursamtes. Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so richtet sich die Zuständigkeit nach dem früheren Arbeitsort des Versicherten;
+d.306 für die Insolvenzentschädigung nach dem Ort des zuständigen Betreibungsund Konkursamtes. Unterliegt der Arbeitgeber nicht der Zwangsvollstreckung in der Schweiz, so richtet sich die Zuständigkeit nach dem früheren
+Arbeitsort des Versicherten;
 e.307 für die Beiträge an Umschulungs- und Weiterbildungseinrichtungen sowie
 an Programme zur vorübergehenden Beschäftigung nach dem Sitz der gesuchstellenden Institution;
 f.308 für Personen nach Artikel 20a nach dem Kanton, in dem der Stellensuchende
@@ -4344,7 +4341,7 @@ Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 307 Fassung gemäss Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 2000 174).
 308 Fassung gemäss Art. 35 Ziff. 4 der V vom 22. Mai 2002 über die Einführung des freien
-Personenverkehrs (SR 142.203).
+Personenverkehrs (AS 2002 1741).
 309 Eingefügt durch Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Juni 2002
 (AS 2002 1094).
 
@@ -4929,9 +4926,9 @@ Zuständigkeit des kantonalen Versicherungsgerichts
 1 Die Zuständigkeit des kantonalen Versicherungsgerichts für die Beurteilung von
 
 Beschwerden gegen Kassenverfügungen richtet sich sinngemäss nach Artikel 119.
-2 Zuständig für die Beurteilung von Beschwerden gegen Verfügungen einer kantona-
+2 Zuständig für die Beurteilung von Beschwerden gegen Verfügungen einer kanto-
 
-len Amtsstelle ist das Versicherungsgericht desselben Kantons.
+nalen Amtsstelle ist das Versicherungsgericht desselben Kantons.
 Art. 128a343
 
 Übriges Verfahren
@@ -5113,6 +5110,16 @@ Erhöhung
 
 Geltungsdauer
 
+Kanton Bern
+Region Moutier
+
+30 Jahre und älter
+
+120
+
+1. April 2010–
+30. September 2010
+
 Kanton Jura
 
 30 Jahre und älter
@@ -5144,6 +5151,7 @@ Kanton Waadt
 
 76
 
-Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss Ziff. I
-der V vom 14. Okt. 2009 (AS 2009 5267), vom 11. Nov. 2009 (AS 2009 5859) und vom
-17. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 669).
+Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss
+Ziff. I der V vom 14. Okt. 2009 (AS 2009 5267), vom 11. Nov. 2009 (AS 2009 5859),
+vom 17. Febr. 2010 (AS 2010 669) und vom 5. März 2010, in Kraft seit 1. April 2010
+(AS 2010 1055).
