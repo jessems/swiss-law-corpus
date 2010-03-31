@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 10.01"
 title: "Règlement d’application de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/170290/fr"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/170291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30928"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ L'inspection cantonale des finances est chargée de la révision du service des 
 [Art. 2, 3] (7)
 Art. 4 (7) Séjour dans un home ou dans un établissement médico-social
 1 La taxe journalière maximale à prendre en considération en raison du séjour dans un établissement médico-social ou dans un établissement pour personnes handicapées correspond
-au prix de pension agréé par l'autorité cantonale, conformément à la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, et à la loi sur
-l'intégration des personnes handicapées, du 16 mai 2003.
+au prix de pension agréé par l'autorité cantonale, conformément à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, et à la loi sur l'intégration des
+personnes handicapées, du 16 mai 2003.(11)
 2 Le forfait pour dépenses personnelles s'élève à 3 600 F par an pour les personnes âgées et à 5 400 F par an pour les personnes invalides. Il est versé par mensualités avec la
 prestation. Il est de 120 F par an lorsque la personne dispose d'un montant capitalisé de 1 200 F pour les personnes âgées, respectivement 1 800 F pour les personnes invalides. (10)
 Art. 5 (7) Frais de maladie et d'invalidité
@@ -161,10 +161,12 @@ survivants et à l’assurance-invalidité
 11.11.2008
 26.11.2008
 17.06.2009
+16.03.2010
 
 11.11.2008
 01.01.2009
 01.07.2009
+01.04.2010
 
 Modifications :
 1. n.t. : 2, 3/1, 4/2, 11
@@ -181,3 +183,4 @@ a. : 2, 3
 8. n.t. : rectification selon 7C/1, B 2 05 (1, 6/1, 7/1, 7/4, 8/2, 12/1, 12/3, 12/4, 13/1, 13/2, 13/3, 14/2, 15/1, 15/2)
 9. a. : 2°cons.
 10. n.t. : 4/2
+11. n.t. : 4/1
