@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -36,13 +36,13 @@ a.
 Pharmacopoea Europaea, 6a edizione (Ph. Eur. 6), del marzo 20067, il
 supplemento 6.1 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.2 alla Pharmacopoea Europaea del marzo 20077, il supplemento
 6.3 alla Pharmacopoea Europaea del marzo 20077, il supplemento 6.4 alla
-Pharmacopoea Europaea del marzo 20087, il supplemento 6.5 alla Pharmacopoea Europaea del marzo 20087 e il supplemento 6.6 alla Pharmacopoea
-Europaea del marzo 20087;
+Pharmacopoea Europaea del marzo 20087, il supplemento 6.5 alla Pharmacopoea Europaea del marzo 20087, il supplemento 6.6 alla Pharmacopoea
+Europaea del marzo 20087 e il supplemento 6.7 alla Pharmacopoea Europaea del marzo 20097;
 
 RU 2001 3008
 1
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
-e fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
+e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 2
 RS 812.21
 3
@@ -51,10 +51,10 @@ RS 812.212.1
 RS 812.216
 5
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
-e fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
+e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O dell’Istituto del 3 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 4563).
+Nuovo testo giusta il n. I dell’O dell’Istituto dell'11 dic. 2009, in vigore dal 1° apr. 2010
+(RU 2009 7091).
 7
 Edita in versione originale dal Consiglio d’Europa. L’edizione originale francese può
 essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle
@@ -94,7 +94,7 @@ Edita da Swissmedic, Istituto svizzero per gli agenti terapeutici, può essere o
 presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, alle condizioni previste
 dall’O del 23 nov. 2005 sugli emolumenti per le pubblicazioni (RS 172.041.11).
 Introdotto dal n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
-fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
+fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 
 Emanazione della farmacopea e riconoscimento di altre farmacopee
 
@@ -129,7 +129,7 @@ dalla Gran Bretagna: British Homoeopathic Pharmacopoeia 1999
 prescrizioni di fabbricazione Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 e 1213.
 
 Introdotto dal n. II dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari e
-fitoterapeutici, in vigore dal 1° ott. 2006 (RS 812.212.24).
+fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 Questa farmacopea può essere ottenuta presso «Deutscher Apotheker Verlag Stuttgart»
 all’indirizzo Internet http://www.dav-buchhandlung.de o presso Govi-Verlag –
 Pharmazeutischer Verlag GmbH Eschborn all’indirizzo Internet http://www.govi.de.
