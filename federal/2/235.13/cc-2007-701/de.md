@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/701"
 title: "Verordnung vom 28. September 2007 über die Datenschutzzertifizierungen (VDSZ)"
 short: "VDSZ"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20080101-de-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20100401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 235.13
 
 (VDSZ)
-vom 28. September 2007 (Stand am 1. Januar 2008)
+vom 28. September 2007 (Stand am 1. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 Absatz 2 des Bundesgesetzes vom 19. Juni 19921
@@ -49,9 +49,7 @@ festgelegtes Zertifizierungsverfahren (Kontrollprogramm) verfügen. Darin müsse
 insbesondere geregelt sein:
 a.
 
-die Begutachtungs- oder Prüfkriterien und die sich daraus ergebenden
-Anforderungen, welche die zu zertifizierenden Stellen oder Produkte zu
-erfüllen haben (Begutachtungs- bzw. Prüfungsraster); und
+die Begutachtungs- oder Prüfkriterien und die sich daraus ergebenden Anforderungen, welche die zu zertifizierenden Stellen oder Produkte zu erfüllen haben (Begutachtungs- bzw. Prüfungsraster); und
 
 b.
 
@@ -75,10 +73,9 @@ SR 946.512
 1
 
 235.13
+Art. 2
 
 Datenschutz
-
-Art. 2
 
 Akkreditierungsverfahren
 
@@ -118,10 +115,9 @@ b.
 
 einzelne, abgrenzbare Datenbearbeitungsverfahren.
 
-2 Gegenstand
+2 Gegenstand der Begutachtung ist das Datenschutzmanagementsystem. Dieses um-
 
-der Begutachtung ist das Datenschutzmanagementsystem. Dieses
-umfasst namentlich:
+fasst namentlich:
 a.
 
 die Datenschutzpolitik;
@@ -142,7 +138,7 @@ Behebung festgestellter Mängel.
 Datenschutzmanagementsystem. Er oder sie berücksichtigt dabei internationale
 Normen und Standards für die Errichtung, den Betrieb, die Überwachung und die
 Verbesserung von Managementsystemen, insbesondere die Normen ISO 9001:2000
-und ISO 27001: 2005.
+und ISO 27001:2005.
 
 2
 
@@ -182,20 +178,18 @@ d.
 von technischen Massnahmen zur Unterstützung des Anwenders oder der
 Anwenderin bei der Einhaltung weiterer Datenschutzgrundsätze und datenschutzrechtlicher Pflichten.
 
-3 Der oder die Beauftragte erlässt bis spätestens am 1. Januar 2010 Richtlinien
+3 Der oder die Beauftragte erlässt Richtlinien darüber, welche datenschutzspezifischen Kriterien im Rahmen der Zertifizierung eines Produkts mindestens zu prüfen
+sind.3
 
-darüber, welche datenschutzspezifischen Kriterien im Rahmen der Zertifizierung
-eines Produkts mindestens zu prüfen sind.
 Art. 6
 
 Erteilung und Gültigkeit der Datenschutzzertifizierung
 
 1 Die Zertifizierung wird erteilt, wenn das Zertifizierungsverfahren aufgrund der von
 
-der Zertifizierungsstelle angewandten Begutachtungs- oder Prüfkriterien zum
-Ergebnis führt, dass die datenschutzrechtlichen Anforderungen sowie die Anforderungen, die sich aus dieser Verordnung und den von dem oder der Beauftragten
-erlassenen Richtlinien (Art. 4 Abs. 3 und 5 Abs. 3) oder anderen gleichwertigen
-Normen und Standards ergeben, erfüllt werden. Die Zertifizierung kann mit Bedingungen oder Auflagen verbunden werden.
+der Zertifizierungsstelle angewandten Begutachtungs- oder Prüfkriterien zum Ergebnis führt, dass die datenschutzrechtlichen Anforderungen sowie die Anforderungen, die sich aus dieser Verordnung und den von dem oder der Beauftragten erlassenen Richtlinien (Art. 4 Abs. 3 und 5 Abs. 3) oder anderen gleichwertigen Normen
+und Standards ergeben, erfüllt werden. Die Zertifizierung kann mit Bedingungen
+oder Auflagen verbunden werden.
 2 Die Zertifizierung eines Datenschutzmanagementsystems ist während drei Jahren
 
 gültig. Die Zertifizierungsstelle hat jährlich summarisch zu überprüfen, ob die
@@ -203,6 +197,11 @@ Voraussetzungen für die Zertifizierung weiterhin erfüllt sind.
 3 Die Zertifizierung eines Produktes ist während zwei Jahren gültig. Ein Produkt
 
 muss erneut zertifiziert werden, sobald daran wesentliche Veränderungen vorgenommen wurden.
+
+3
+
+Fassung gemäss Ziff. I der V vom 12. März 2010, in Kraft seit 1. April 2010
+(AS 2010 949).
 
 3
 
@@ -224,8 +223,7 @@ Mitteilung des Ergebnisses des Zertifizierungsverfahrens
 1 Teilt die Stelle, die eine Zertifizierung erhalten hat,
 
 dem oder der Beauftragten die
-erfolgreich absolvierte Zertifizierung nach Artikel 4 mit, um nach Artikel 11a
-Absatz 5 Buchstabe f DSG von der Pflicht zur Anmeldung ihrer Datensammlungen
+erfolgreich absolvierte Zertifizierung nach Artikel 4 mit, um nach Artikel 11a Absatz 5 Buchstabe f DSG von der Pflicht zur Anmeldung ihrer Datensammlungen
 befreit zu werden, so hat sie auf Anfrage folgende Unterlagen einzureichen:
 a.
 
@@ -242,7 +240,7 @@ Erfüllung von Bedingungen oder Auflagen, so ist der oder die Beauftragte von de
 Stelle, die die Zertifizierung erhalten hat, darüber zu informieren.
 3 Der oder die Beauftragte veröffentlicht ein Verzeichnis der Stellen, die eine Zerti-
 
-fizierung erhalten haben und von der Pflicht zur Registrierung ihrer Datensammlungen befreit sind (Art. 28 Abs. 3 der V vom 14. Juni 19933 zum Datenschutzgesetz).
+fizierung erhalten haben und von der Pflicht zur Registrierung ihrer Datensammlungen befreit sind (Art. 28 Abs. 3 der V vom 14. Juni 19934 zum Datenschutzgesetz).
 Dieses Verzeichnis gibt namentlich über die Gültigkeitsdauer der Zertifizierung
 Auskunft.
 
@@ -257,8 +255,7 @@ lich wenn sie im Rahmen der Überprüfung (Art. 6 Abs. 2) schwere Mängel festst
 Ein schwerer Mangel liegt insbesondere vor, wenn:
 a.
 
-wesentliche Voraussetzungen der Datenschutzzertifizierung nicht mehr
-erfüllt sind; oder
+wesentliche Voraussetzungen der Datenschutzzertifizierung nicht mehr erfüllt sind; oder
 
 b.
 
@@ -273,7 +270,7 @@ hat, anwendbar sind.
 
 Sistierung oder den Entzug der Datenschutzzertifizierung, wenn ihm oder ihr die
 Zertifizierung nach Artikel 8 Absatz 1 mitgeteilt wurde.
-3
+4
 
 4
 
