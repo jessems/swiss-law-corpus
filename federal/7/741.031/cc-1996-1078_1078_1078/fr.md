@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20061101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20061101-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 741.031
 
 (OAO)
-du 4 mars 1996 (Etat le 9 mai 2006)
+du 4 mars 1996 (Etat le 1er avril 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3, 3a et 12 de la loi du 24 juin 1970 sur les amendes d’ordre (LAO)1,
@@ -40,23 +40,22 @@ b.3 est responsable des faits, tant en qualité de détenteur que de conducteur 
 véhicule selon l’annexe 1, chap. 4 et 5;
 c.
 
-Enfreint deux ou plusieurs règles générales de la circulation, signaux ou
-marques routières visant le même effet protecteur.
-
 Art. 3
 
+Enfreint deux ou plusieurs règles générales de la circulation, signaux ou
+marques routières visant le même effet protecteur.
 Formules
 
 Les formules servant à la procédure relative aux amendes d’ordre contiendront au
 moins les indications figurant à l’annexe 2.
 
+RO 1996 1078
 1
-2
-3
-
 RS 741.03
+2
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 1372).
+3
 Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 1372).
 
@@ -185,9 +184,9 @@ Mise à jour selon le ch. II 1 de l’O du 22 oct. 1997 (RO 1997 2404), le ch. I
 le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), le ch. II de l’O du 11 avril 2001
 (RO 2001 1372), le ch. I des O du 15 mai 2002 (RO 2002 1928), l’art. 29 al. 2 ch. 1 de
 l’O du 29 nov. 2002 relative au transport des marchandises dangereuses par route
-(RS 741.621), le ch. I des O du 3 juillet 2002 (RO 2002 3210), du 30 juin 2004,
-(RO 2004 3517), du 17 août 2005 (RO 2005 4481) et du 29 mars 2006, en vigueur depuis
-le 1er nov. 2006 (RO 2006 1669).
+(RO 2002 4212), le ch. I des O du 3 juillet 2002 (RO 2002 3210), du 30 juin 2004,
+(RO 2004 3517), du 17 août 2005 (RO 2005 4481), du 29 mars 2006 (RO 2006 1669) et
+du 14 oct. 2009, en vigueur depuis le 1er avril 2010 (RO 2009 5699).
 LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
 O du 13 nov. 1962 sur les règles de la circulation routière (RS 741.11).
 O du 5 sept. 1979 sur la signalisation routière (RS 741.21).
@@ -337,9 +336,11 @@ applicables aux véhicules en stationnement
 200.
 
 Dépasser la durée du stationnement autorisée (art. 48, al. 8, OSR)
-a. de deux heures au plus
+a.
+de deux heures au plus
 b. de plus de deux heures, mais pas plus de quatre heures
-c. de plus de quatre heures, mais pas plus de dix heures
+c.
+de plus de quatre heures, mais pas plus de dix heures
 
 201.
 1.
@@ -880,25 +881,31 @@ art. 19, al. 2, let. a, OCR) jusqu’à 60 minutes
 S’arrêter sur une ligne interdisant l’arrêt (art. 79, al. 6, OSR)
 Stationner sur une route principale hors des localités
 (art. 19, al. 2, let. b, OCR)
-a. jusqu’à deux heures
+a.
+jusqu’à deux heures
 b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c. pendant plus de quatre heures, mais pas plus de
+c.
+pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner sur une route principale dans une localité, lorsque deux
 voitures automobiles n’auraient plus assez de place pour croiser
 (art. 19, al. 2, let. c, OCR)
-a. jusqu’à deux heures
+a.
+jusqu’à deux heures
 b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c. pendant plus de quatre heures, mais pas plus de
+c.
+pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner à moins de 50 m d’un passage à niveau hors d’une
 localité (art. 19, al. 2, let. e, OCR)
-a. jusqu’à deux heures
+a.
+jusqu’à deux heures
 b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c. pendant plus de quatre heures, mais pas plus de
+c.
+pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner à moins de 20 m d’un passage à niveau dans une
 localité (art. 19, al. 2, let. e, OCR)
@@ -954,8 +961,8 @@ pendant plus de quatre heures, mais pas plus de
 dix heures
 
 Stationner sur un pont (art. 19, al. 2, let. f, OCR)
-a.
 jusqu’à deux heures
+a.
 b.
 pendant plus de deux heures, mais pas plus de
 quatre heures
@@ -964,10 +971,12 @@ pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner devant l’accès à un bâtiment d’autrui
 (art. 19, al. 2, let. g, OCR)
-a. jusqu’à deux heures
+a.
+jusqu’à deux heures
 b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c. pendant plus de quatre heures, mais pas plus de
+c.
+pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner devant l’accès à un terrain d’autrui (art. 19, al. 2, let. g,
 OCR)
@@ -1048,10 +1057,12 @@ pendant plus de quatre heures, mais pas plus de
 dix heures
 
 Stationner hors des cases ou en dehors d’un revêtement clairement indiqué (art. 79, al. 1 et 1bis, OSR)
-a. jusqu’à deux heures
+a.
+jusqu’à deux heures
 b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c. pendant plus de quatre heures, mais pas plus de
+c.
+pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner un véhicule sur une case de stationnement ou sur un
 revêtement clairement indiqué si cette aire de stationnement, par
@@ -1066,13 +1077,10 @@ Stationner un véhicule sur une case de stationnement ou sur un
 revêtement clairement indiqué si cette aire de stationnement,
 compte tenu de la signalisation, n’est pas destinée à cette
 catégorie de véhicule (art. 79, al. 1bis et 1ter, OSR)
-a.
-jusqu’à deux heures
-b.
-pendant plus de deux heures, mais pas plus de
+a. jusqu’à deux heures
+b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c.
-pendant plus de quatre heures, mais pas plus de
+c. pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner sur une ligne interdisant le parcage (art. 79, al. 4, OSR)
 a. jusqu’à deux heures
@@ -1081,13 +1089,10 @@ quatre heures
 c. pendant plus de quatre heures, mais pas plus de
 dix heures
 Stationner sur une case interdite au parcage (art. 79, al. 4, OSR)
-a.
-jusqu’à deux heures
-b.
-pendant plus de deux heures, mais pas plus de
+a. jusqu’à deux heures
+b. pendant plus de deux heures, mais pas plus de
 quatre heures
-c.
-pendant plus de quatre heures, mais pas plus de
+c. pendant plus de quatre heures, mais pas plus de
 dix heures
 
 40
@@ -1140,12 +1145,9 @@ autorisé à l’emprunter, en gênant la circulation (2.61; art. 37,
 al. 2, LCR et art. 33, al. 2, OSR)
 Stationner dans une zone piétonne, à un endroit non désigné
 à cet effet (art. 22c, al. 2, OSR)
-a.
-jusqu’à 2 heures
-b.
-pendant plus de 2 heures, mais pas plus de 4 heures
-c.
-pendant plus de 4 heures, mais pas plus de 10 heures
+a. jusqu’à 2 heures
+b. pendant plus de 2 heures, mais pas plus de 4 heures
+c. pendant plus de 4 heures, mais pas plus de 10 heures
 
 3.
 
@@ -1158,27 +1160,26 @@ Dépasser le poids maximal autorisé, après déduction de la marge
 d’erreur fixée par l’Office fédéral des routes (OFROU) pour les
 appareils et les mesures (art. 9, al. 1, et 30, al. 2, LCR, art. 67,
 al. 1 et 3, OCR)
-a.
-de au plus 100 kg
-b.
-pour les véhicules et les ensembles de véhicules dont le
+a. de au plus 100 kg
+b. pour les véhicules et les ensembles de véhicules dont le
 poids total ou le poids de l’ensemble n’excède pas
 3500 kg, de plus de 100 kg, mais de 5 % au maximum
-c.
-pour les véhicules et les ensembles de véhicules dont le
+c. pour les véhicules et les ensembles de véhicules dont le
 poids total ou le poids de l’ensemble excède 3500 kg, de
 plus de 100 kg, jusqu’à 5 %, mais de pas plus de 1000 kg
-Dépasser la charge maximale autorisée par essieu, après
-déduction de la marge d’erreur fixée par l’OFROU pour les
-appareils et les mesures (art. 9, al. 2, et 30, al. 2, LCR, art. 67,
-al. 2 et 3, OCR)
-a.
-de au plus 100 kg
-b.
-pour les véhicules dont le poids total excède 3500 kg, de
-plus de 100 kg, mais de 2 % au maximum
 
 2.
+
+3.
+
+Dépasser la charge maximale autorisée par essieu, après
+déduction de la marge d’erreur fixée par l’OFROU pour les
+appareils et les mesures, lorsque le poids autorisé du véhicule ou
+de l’ensemble de véhicules n’est pas respecté
+(art. 9, al. 2, et 30, al. 2, LCR, art. 67, al. 2 et 3, OCR)
+a. de au plus 100 kg
+b. pour les véhicules dont le poids total excède 3500 kg, de
+plus de 100 kg, mais de 2 % au maximum
 
 120
 80
@@ -1197,6 +1198,28 @@ plus de 100 kg, mais de 2 % au maximum
 100
 250
 
+Dépasser la charge maximale autorisée par essieu, après
+déduction de la marge d’erreur fixée par l’OFROU pour les
+appareils et les mesures, lorsque le poids autorisé du véhicule et
+de l’ensemble de véhicules est respecté
+(art. 9, al. 2, et 30, al. 2, LCR, art. 67, al. 2 et 3, OCR)
+13
+
+741.031
+
+Circulation routière
+
+Fr.
+
+a.
+b.
+
+de plus de 2 %, mais de 5 % au maximum
+de plus de 5 %
+
+40
+100
+
 301.
 
 Circuler sur le trottoir avec un motocycle (art. 43, al. 2, LCR)
@@ -1210,15 +1233,36 @@ véhicules lorsque la circulation est arrêtée (art. 47, al. 2, LCR)
 
 60
 
-13
-
-741.031
-
-Circulation routière
-
-Fr.
-
 303. 1.
+
+Dépasser, à l’intérieur d’une localité, la vitesse maximale
+signalée, fixée à titre général ou pour certains genres de
+véhicules, après déduction de la marge d’erreur inhérente aux
+appareils et aux mesures, fixée par l’OFROU (art. 27, al. 1, LCR;
+art. 4a, al. 1 et 5, OCR; art. 22, al. 1, 22a, 22b, al. 2, et 22c, al. 1,
+OSR)
+a. de 1 à 5 km/h
+b. de 6 à 10 km/h
+c. de 11 à 15 km/h
+Dépasser, hors des localités ou sur une semi-autoroute, la vitesse
+maximale signalée, fixée à titre général ou pour certains genres de
+véhicules, après déduction de la marge d’erreur inhérente aux
+appareils et aux mesures, fixée par l’OFROU (art. 27, al. 1, LCR;
+art. 4a, al. 1, et art. 5, OCR; art. 22, al. 1, OSR)
+a. de 1 à 5 km/h
+b. de 6 à 10 km/h
+c. de 11 à 15 km/h
+d. de 16 à 20 km/h
+Dépasser, sur une autoroute, la vitesse maximale signalée, fixée
+à titre général ou pour certains genres de véhicules, après
+déduction de la marge d’erreur inhérente aux appareils et aux
+mesures, fixée par l’OFROU (art. 27, al. 1, LCR; art. 4a, al. 1,
+et art. 5, OCR; art. 22, al. 1, OSR)
+a. de 1 à 5 km/h
+b. de 6 à 10 km/h
+c. de 11 à 15 km/h
+d. de 16 à 20 km/h
+e. de 21 à 25 km/h
 
 2.
 
@@ -1231,51 +1275,9 @@ Fr.
 4.
 5.
 6.
-7.
-8.
 
 14
 
-Dépasser, à l’intérieur d’une localité, la vitesse maximale
-signalée, fixée à titre général ou pour certains genres de
-véhicules, après déduction de la marge d’erreur inhérente aux
-appareils et aux mesures, fixée par l’OFROU (art. 27, al. 1, LCR;
-art. 4a, al. 1 et 5, OCR; art. 22, al. 1, 22a, 22b, al. 2, et 22c, al. 1,
-OSR)
-a.
-de 1 à 5 km/h
-b.
-de 6 à 10 km/h
-c.
-de 11 à 15 km/h
-Dépasser, hors des localités ou sur une semi-autoroute, la vitesse
-maximale signalée, fixée à titre général ou pour certains genres de
-véhicules, après déduction de la marge d’erreur inhérente aux
-appareils et aux mesures, fixée par l’OFROU (art. 27, al. 1, LCR;
-art. 4a, al. 1, et art. 5, OCR; art. 22, al. 1, OSR)
-a.
-de 1 à 5 km/h
-b.
-de 6 à 10 km/h
-c.
-de 11 à 15 km/h
-d.
-de 16 à 20 km/h
-Dépasser, sur une autoroute, la vitesse maximale signalée, fixée
-à titre général ou pour certains genres de véhicules, après
-déduction de la marge d’erreur inhérente aux appareils et aux
-mesures, fixée par l’OFROU (art. 27, al. 1, LCR; art. 4a, al. 1,
-et art. 5, OCR; art. 22, al. 1, OSR)
-a.
-de 1 à 5 km/h
-b.
-de 6 à 10 km/h
-c.
-de 11 à 15 km/h
-d.
-de 16 à 20 km/h
-e.
-de 21 à 25 km/h
 Ne pas observer le signal de prescription
 «Interdiction générale de circuler dans les deux sens»
 (2.01; art. 27, al. 1, LCR et art. 18, al. 1, OSR)
@@ -1288,10 +1290,6 @@ et art. 19, al. 1, let. b, OSR)
 art. 19, al. 1, let. d, OSR)
 «Circulation interdite aux autocars» (2.08; art. 27, al. 1, LCR et
 art. 19, al. 1, let. e, OSR)
-«Circulation interdite aux remorques » (2.09; art. 27, al. 1, LCR et
-art. 19, al. 1, let. f, OSR)
-«Sens obligatoire à droite» (2.32; art. 27, al. 1, LCR et
-art. 24, al. 1, let. a, OSR)
 
 40
 120
@@ -1314,8 +1312,6 @@ art. 24, al. 1, let. a, OSR)
 100
 100
 100
-100
-100
 
 Amendes d’ordre
 
@@ -1323,6 +1319,8 @@ Amendes d’ordre
 
 Fr.
 
+7.
+8.
 9.
 10.
 11.
@@ -1342,6 +1340,10 @@ Fr.
 
 305.
 
+«Circulation interdite aux remorques » (2.09; art. 27, al. 1, LCR et
+art. 19, al. 1, let. f, OSR)
+«Sens obligatoire à droite» (2.32; art. 27, al. 1, LCR et
+art. 24, al. 1, let. a, OSR)
 «Sens obligatoire à gauche» (2.33; art. 27, al. 1, LCR et
 art. 24, al. 1, let. a, OSR)
 «Obstacle à contourner par la droite» (2.34; art. 27, al. 1, LCR et
@@ -1379,7 +1381,6 @@ art. 43, al. 1, LCR)
 
 306. 1.
 2.
-3.
 
 Enfreindre l’ordre de présélection en n’observant pas la flèche de
 direction marquée sur la chaussée (art. 27, al. 1, LCR et art. 74,
@@ -1387,12 +1388,9 @@ al. 2, OSR)
 Enfreindre l’ordre de présélection en n’observant pas la flèche de
 la signalisation lumineuse (art. 27, al. 1, LCR et art. 68, al. 1,
 OSR)
-Ne pas poursuivre sa route dans la direction indiquée par la
-flèche( y compris en franchissant le cas échéant une ligne de
-sécurité délimitant deux voies de circulation destinées aux
-véhicules empruntant la même direction [6.01]; art. 27, al. 1,
-LCR, art. 73, al. 6, let. a, et art. 74, al. 1 et 2, OSR)
 
+100
+100
 100
 100
 100
@@ -1414,7 +1412,6 @@ LCR, art. 73, al. 6, let. a, et art. 74, al. 1 et 2, OSR)
 100
 100
 
-100
 15
 
 741.031
@@ -1423,25 +1420,31 @@ Circulation routière
 
 Fr.
 
-307.
-308.
-309. 1.
-2.
-
-310.
-
-311.
-312. 1.
-2.
 3.
-313.
+
+Ne pas poursuivre sa route dans la direction indiquée par la
+flèche( y compris en franchissant le cas échéant une ligne de
+sécurité délimitant deux voies de circulation destinées aux
+véhicules empruntant la même direction [6.01]; art. 27, al. 1,
+LCR, art. 73, al. 6, let. a, et art. 74, al. 1 et 2, OSR)
+
+100
+
+307.
+
+Circuler sur une voie réservée aux bus (art. 27, al. 1, LCR,
+art. 34, al. 1 et art. 74, al. 4, OSR)
 
 60
+
+308.
 
 Ne pas s’arrêter complètement au signal «Stop» («stop coulé»)
 (3.01, art. 27, al. 1, LCR et art. 36, al. 1, OSR)
 
 60
+
+309. 1.
 
 Ne pas observer un signal lumineux (art. 27, al. 1, LCR, art. 68 et
 art. 69, al. 3, OSR)
@@ -1450,16 +1453,11 @@ Ne pas observer un «Feu clignotant alternativement» (3.20) ou un
 al. 2 et 3, OSR)
 
 2.
-315.
-316.
-
-317.
-318. 1.
-2.
-3.
 
 250
 250
+
+310.
 
 Empiéter sur une bande cyclable ou la franchir, lorsqu’elle est
 délimitée par une ligne continue (art. 27, al. 1, LCR et
@@ -1467,31 +1465,49 @@ art. 74, al. 5, OSR)
 
 60
 
+311.
+
 Utiliser un téléphone sans dispositif «mains libres» pendant la
 course (art. 3, al. 1, OCR)
 
 100
 
+312. 1.
+
 Conducteurs de voitures automobiles ne portant pas la ceinture de
 sécurité (art. 3a OCR)
-Transporter un enfant jusqu’à douze ans non attaché par un
-système de retenue (art. 3a, al. 4, OCR)
+Transporter un enfant de moins de douze ans non attaché
+(art. 3a, al. 1, OCR)
 ...
+
+2.
+3.
+
+60
+60
+
+313. 1.
+
 Conducteurs de motocycles, de quadricycles légers à moteur,
 de quadricycles à moteur ou de tricycles à moteur ne portant pas
 le casque (art. 3b OCR)
 
+60
+
+2.
+
+Transporter un enfant de moins de douze ans sans casque sur un
+motocycle, un quadricycle léger à moteur, un quadricycle à moteur ou un tricycle à moteur (art. 3b, al. 1, OCR)
+
+60
+
 314. 1.
 
+2.
+315.
+316.
+
 16
-
-Circuler sur une voie réservée aux bus (art. 27, al. 1, LCR,
-art. 34, al. 1 et art. 74, al. 4, OSR)
-
-60
-60
-
-60
 
 Ne pas utiliser la voie extérieure de droite d’une route à plusieurs
 voies, à moins de dépasser, de se mettre en ordre de présélection,
@@ -1514,22 +1530,7 @@ interdiction de parquer ou de s’arrêter et que la route soit large
 
 60
 
-Quitter le véhicule sans enlever la clé de contact (art. 22, al. 1,
-OCR)
-
 60
-
-Ne pas placer le signal de panne (art. 23, al. 2, OCR)
-Placer le signal de panne contrairement aux prescriptions
-(art. 23, al. 2, OCR)
-Utilisation abusive des feux clignotants sur le véhicule à l’arrêt
-(art. 23, al. 3, let. a, OCR)
-
-60
-
-60
-40
-40
 
 Amendes d’ordre
 
@@ -1537,31 +1538,45 @@ Amendes d’ordre
 
 Fr.
 
-4.
-5.
-319.
-320. 1.
-2.
-321. 1.
+317.
+
+Quitter le véhicule sans enlever la clé de contact (art. 22, al. 1,
+OCR)
+
+318. 1.
 2.
 3.
+4.
+5.
 
+Ne pas placer le signal de panne (art. 23, al. 2, OCR)
+Placer le signal de panne contrairement aux prescriptions
+(art. 23, al. 2, OCR)
+Utilisation abusive des feux clignotants sur le véhicule à l’arrêt
+(art. 23, al. 3, let. a, OCR)
 Utilisation abusive des feux clignotants sur le véhicule en marche
 (art. 23, al. 3, let. b, OCR)
 Ne pas placer de signal de panne à l’arrière d’un véhicule
 remorqué (art. 23, al. 6, OCR)
 
-40
+319.
 
 Arrêter une voiture automobile lourde à moins de 100 m d’un
 passage à niveau fermé, hors d’une localité (art. 24, al. 1, OCR)
 
-60
+320. 1.
 
 Faire des courses d’apprentissage avec un véhicule dépourvu de la
 plaque L (art. 27, al. 1, OCR)
 Ne pas ôter la plaque L lorsqu’il ne s’agit pas d’une course
 d’apprentissage (art. 27, al. 1, OCR)
+
+2.
+321. 1.
+2.
+3.
+322.
+
 Ne pas annoncer un changement de direction
 (art. 28, al. 1, OCR)
 Ne pas interrompre le signe donné, après un changement de
@@ -1569,21 +1584,23 @@ direction (art. 28, al. 2, OCR)
 Ne pas être porteur de la palette de direction lorsqu’elle est exigée
 (art. 28, al. 4, OCR)
 
+60
+60
 40
-
+40
+40
+40
+60
 20
 20
 100
 100
 40
-
-322.
 
 Utilisation abusive des signaux avertisseurs (art. 29, al. 1, OCR)
 
 40
 
-323.
 1.
 2.
 
@@ -1621,6 +1638,8 @@ des lampes de travail
 40
 40
 
+323.
+
 324.
 
 325.
@@ -1628,29 +1647,16 @@ des lampes de travail
 326. 1.
 2.
 327. 1.
-2.
-3.
-4.
 
 Faire chauffer inutilement le moteur d’un véhicule à l’arrêt
 (art. 33, let. a, OCR)
 Faire tourner inutilement le moteur d’un véhicule à l’arrêt
 (art. 33, let. a, OCR)
 Circuler sur une autoroute ou une semi-autoroute avec un motocycle d’une cylindrée n’excédant pas 50 cm3 (art. 35, al. 2, OCR)
-Circuler sur une autoroute ou une semi-autoroute avec un autre
-véhicule automobile qui n’y est pas admis
-(art. 35, al. 1, 2 et 4, OCR)
-Circuler avec des pneus à clous sur une autoroute ou une semiautoroute (art. 35, al. 2, OCR)
-Remorquer un véhicule plus loin que la prochaine sortie d’une
-autoroute ou d’une semi-autoroute (art. 35, al. 3, OCR)
 
 60
 60
 60
-140
-60
-140
-
 17
 
 741.031
@@ -1659,14 +1665,18 @@ Circulation routière
 
 Fr.
 
+2.
+3.
+4.
 328. 1.
 2.
 
-329.
-330.
-331.
-332.
-
+Circuler sur une autoroute ou une semi-autoroute avec un autre
+véhicule automobile qui n’y est pas admis
+(art. 35, al. 1, 2 et 4, OCR)
+Circuler avec des pneus à clous sur une autoroute ou une semiautoroute (art. 35, al. 2, OCR)
+Remorquer un véhicule plus loin que la prochaine sortie d’une
+autoroute ou d’une semi-autoroute (art. 35, al. 3, OCR)
 Circuler sur la bande d’arrêt d’urgence d’une autoroute ou d’une
 semi-autoroute (art. 36, al. 3, OCR)
 Utiliser la voie extérieure de gauche sur une autoroute ayant au
@@ -1675,23 +1685,34 @@ lequel il n’est pas permis de rouler à plus de 80 km/h
 (art. 36, al. 6, OCR)
 
 140
+60
+140
+140
 
 60
+
+329.
 
 Gêner la circulation des piétons en empruntant une bande
 longitudinale pour piétons (art. 41, al. 3, OCR)
 
 60
 
+330.
+
 Circuler avec des plaques de contrôle pas bien lisibles
 (art. 57, al. 2, OCR)
 
 60
 
+331.
+
 Transporter une personne de plus que le nombre des places
 autorisées (art. 60, al. 2 et 63, al. 2, OCR)
 
 60
+
+332.
 
 1.
 2.
@@ -1721,6 +1742,8 @@ des engins de travail et objets similaires
 60
 60
 
+335.
+
 S’arrêter sur un passage pour piétons lors d’un arrêt de la
 circulation (art. 12, al. 3, OCR)
 
@@ -1734,14 +1757,10 @@ barrer ainsi la voie aux véhicules circulant dans le sens transversal
 
 60
 
-337
-
 Ne pas accorder la priorité à un passage pour piétons
 (art. 33 LCR, art. 6, al. 1 et 2, OCR)
 
 140
-
-338.
 
 Transporter une personne sans autorisation sur un véhicule affecté
 au transport de choses ou sur un véhicule agricole (art. 61 OCR)
@@ -1752,7 +1771,8 @@ au transport de choses ou sur un véhicule agricole (art. 61 OCR)
 
 334.
 
-335.
+337
+338.
 
 18
 
@@ -2255,7 +2275,6 @@ Fr.
 1.
 2.
 3.
-623.
 
 Garer un cycle ou un cyclomoteur à un endroit où l’arrêt ou le
 parcage est interdit sur la base
@@ -2267,6 +2286,7 @@ OCR; art. 34, al. 1, 78, 79, al. 1, 1bis, 1ter, 3, 4 et 6, OSR)
 Ne pas accorder la priorité à un passage pour piétons (art. 33
 LCR, art. 6, al. 1 et 2, OCR)
 
+623.
 7.
 
 Cyclistes, cyclomotoristes; prescriptions sur la construction et
@@ -2384,9 +2404,6 @@ OCR)
 Passager d’un motocycle, d’un quadricycle léger, d’un quadricycle ou d’un tricycle à moteur ne portant pas le casque (art. 3b
 OCR)
 
-2.
-
-60
 60
 
 801. 1.
@@ -2396,6 +2413,10 @@ OCR)
 Passager poussant un véhicule ou un objet (art. 71, al. 1, OCR)
 Passager tirant un véhicule ou un objet (art. 71, al. 1, OCR)
 Passager remorquant un véhicule ou un objet (art. 71, al. 1, OCR)
+
+20
+20
+20
 
 9.
 
@@ -2416,6 +2437,8 @@ un passage souterrain se trouvant à une distance de moins de
 
 10
 10
+
+2.
 
 901.
 1.
@@ -2451,9 +2474,7 @@ OCR)
 une semi-autoroute (art. 43, al. 3, LCR, art. 36, al. 3, et 50a, al. 1,
 OCR)
 
-20
-20
-20
+60
 
 10
 20
