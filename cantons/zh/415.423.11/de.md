@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.11"
 title: "Rahmenordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-10-01"
-source: "https://www.lexfind.ch/tolv/123844/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/123847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22275"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ dere die Anforderungen für die einzelnen Studienrichtungen gemäss
 Lehrbereich eine Prüfungsdelegierte oder einen Prüfungsdelegierten. Prüfungsdelegierter
 2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die notwendigen Entscheidungsbefugnisse.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 1
 
@@ -113,13 +113,13 @@ kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht
 bestandenen Modul.
 2 Eine nicht genügende Bachelorarbeit kann abweichend von Abs. 1
 nur einmal wiederholt werden, wobei ein neues Thema gestellt wird.
-§ 9. Wurde ein Modul bestanden, so können für das gleiche oder Modulein inhaltlich ähnliches Modul keine weiteren Punkte erworben ähnlichkeit
-werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren
-solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen
+§ 9. Wurde ein Modul bestanden, so können für das gleiche oder Modulein inhaltlich ähnliches Modul keine weiteren Punkte erworben wer- ähnlichkeit
+den. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen
 entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von
 Modulen, insbesondere im Zusammenhang mit § 11.
 § 10. 1 Nach Ende jedes Semesters wird den Studierenden eine Datenabschrift
-Datenabschrift («Transcript of Records») ihrer bisherigen Studienleistungen bereitgestellt. Diese enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und
+Datenabschrift («Transcript of Records») ihrer bisherigen Studienleistungen bereitgestellt. Diese enthält eine Aufstellung über alle
+bisher absolvierten Module mit den dafür vergebenen Punkten und
 Noten. Sie weist sowohl die bestandenen als auch die nicht bestandenen Module aus.
 2 Die Studierenden sind verpflichtet, allfällige Unstimmigkeiten
 innerhalb von 30 Tagen dem Dekanat schriftlich anzuzeigen.
@@ -127,7 +127,7 @@ innerhalb von 30 Tagen dem Dekanat schriftlich anzuzeigen.
 und Verfahren der Rekurskommission der Zürcher Hochschulen vom
 19. Oktober 19982.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 3
 
@@ -200,7 +200,7 @@ Zeugnis vorzulegen. Im Zweifelsfall kann der Lehrbereich einen Arzt
 seines Vertrauens heranziehen.
 § 17. 1 Über die Genehmigung einer Abmeldung oder eines Prü- Zuständigkeit
 fungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein und Folgen
-Nichtbestehen der Prüfung auf Grund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
 2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund
 einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
 § 18. Wer an der Wirtschaftswissenschaftlichen Fakultät oder an Endgültige
@@ -208,7 +208,7 @@ einer anderen universitären Hochschule in einem gleichartigen Stu- Abweisung
 dienfach wegen Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist,
 wird zu keiner Prüfung mehr zugelassen.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 5
 
@@ -237,10 +237,9 @@ Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit
 Dritten kommuniziert, die Bachelorarbeit nicht selbstständig verfasst
 hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die
 Prüfung für nicht bestanden und sind allenfalls ausgestellte Ausweise
-und Datenabschriften für ungültig zu erklären. Wurde auf Grund der
-für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist
-dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden
-sind einzuziehen.
+und Datenabschriften für ungültig zu erklären. Wurde aufgrund der
+für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind
+einzuziehen.
 
 E. Die Assessmentstufe
 Zweck
@@ -253,8 +252,7 @@ dass sie sich für das Studium der Wirtschaftswissenschaften eignen.
 Beginn und
 Dauer
 
-§ 23. 1 Die Assessmentstufe beginnt im Wintersemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte aus folgenden Gebieten zu erwerben: Betriebswirtschaftslehre, Volkswirtschaftslehre, Informatik, Mathematik, Statistik sowie Formen und Methoden
-des wissenschaftlichen Arbeitens.
+§ 23. 1 Die Assessmentstufe beginnt im Herbstsemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte zu erwerben.5
 2 Bis zum vollständigen oder bedingten Bestehen der Assessmentstufe (vgl. § 24) dürfen die Studierenden nur Punkte in Modulen der
 Assessmentstufe sowie in geeigneten Modulen anderer Studiengänge
 erwerben.
@@ -295,7 +293,7 @@ Vorlesungsverzeichnis entsprechend gekennzeichneten Vertiefungsmodulen der Maste
 Allfällige nicht bestandene Leistungsnachweise zu solchen Modulen
 werden auf die Summe der Fehlversuche in der Bachelorstufe übertragen.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 7
 
@@ -305,17 +303,12 @@ Rahmenordnung für den Bachelor of Arts (BA)
 
 Punkteanzahl
 
-§ 28. 1 Die Bachelorstufe umfasst überwiegend Module aus
-Gebieten der Wirtschaftswissenschaften.
-2 Unabhängig von der Studienrichtung müssen insgesamt 120
-Punkte erworben werden.
-3 Zur Bachelorstufe gehört ein für alle Studienrichtungen gemeinsames Pflichtprogramm aus Fächern der Betriebswirtschaftslehre,
-Volkswirtschaftslehre, Informatik und Statistik im Umfang von 30
-Punkten.
-4 Zum Pflichtprogramm gehört ferner die Anfertigung einer
-Bachelorarbeit im Umfang von 18 Punkten.
-5 Von den verbleibenden 72 Punkten sind mindestens 54 im
-Bereich der Wirtschaftswissenschaften zu erwerben.
+§ 28. 1 Die Bachelorstufe umfasst überwiegend Module aus Gebieten der Wirtschaftswissenschaften.
+2 Unabhängig von der Studienrichtung müssen insgesamt 120 Punkte
+erworben werden.
+3 Zur Bachelorstufe gehört ein für alle Studienrichtungen gemeinsames Pflichtprogramm aus Fächern der Betriebswirtschaftslehre, Volkswirtschaftslehre, Informatik und Statistik im Umfang von 30 Punkten.
+4 Zum Pflichtprogramm gehört ferner die Anfertigung einer Bachelorarbeit im Umfang von 18 Punkten.
+5 Von den verbleibenden 72 Punkten sind mindestens 54 im Bereich der Wirtschaftswissenschaften zu erwerben.
 6 Die Studienordnung regelt die Einzelheiten, insbesondere legt sie
 inhaltliche Bedingungen für den Erwerb von Punkten in bestimmten
 Gebieten und Veranstaltungsformen fest.
@@ -361,13 +354,12 @@ haltung der in der Studienordnung genannten Bedingungen insgesamt Notenmindesten
 und Prädikate
 mentstufe) und zudem die zeitlichen Restriktionen gemäss § 30 Abs. 2
 eingehalten worden sind.
-2 Darüber hinaus können bis zu 30 weitere Punkte für den
-Bachelorabschluss angerechnet werden, sofern die in dieser Rahmenordnung und der Studienordnung genannten Bedingungen erfüllt sind.
+2 Darüber hinaus können bis zu 30 weitere Punkte für den Bachelorabschluss angerechnet werden, sofern die in dieser Rahmenordnung und der Studienordnung genannten Bedingungen erfüllt sind.
 3 Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen
 Punktzahl gewichteten Durchschnitt der Einzelnoten aller bestandenen
 benoteten Module der Bachelorstufe, die gemäss Abs. 1 und 2 anrechenbar sind. Die Berechnung des Notendurchschnitts erfolgt exakt,
 das Ergebnis wird auf zwei Nachkommastellen gerundet.
-4 Für besonders gute Abschlüsse werden auf Grund der erzielten
+4 Für besonders gute Abschlüsse werden aufgrund der erzielten
 Notendurchschnitte folgende Prädikate verliehen:
 5,5 bis 6: summa cum laude (mit Auszeichnung)
 5 bis unter 5,5: magna cum laude (sehr gut).
@@ -388,7 +380,7 @@ Punkte für die Bachelorarbeit können nicht auf die gemäss lit. a
 erforderlichen Punkte angerechnet werden. Die Studienordnung
 regelt weitere Einzelheiten.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 9
 
@@ -451,8 +443,8 @@ Rahmenordnung für den Bachelor of Arts (BA)
 
 2 Die Teilprüfungen der Vorprüfung (einschliesslich möglicher Verschiebungen oder Wiederholungen) können noch wie folgt absolviert
 werden:
-– Mathematik I, Statistik und Volkswirtschaftslehre I bis zum
-31. März 2006,
+– Mathematik I, Statistik und Volkswirtschaftslehre I bis zum 31. März
+2006,
 – Betriebswirtschaftslehre, Rechnungswesen, Informatik Grundstufe
 sowie die Wahlpflichtfächer Recht, Volkswirtschaft der Schweiz,
 Mathematik II und Grundlagen des Operations Research bis zum
@@ -474,7 +466,7 @@ Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Lizenziatsstudium u
 (PPO 2001)3 grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Lizenziat gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens
 30. April 2010 weiter.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 11
 
@@ -493,6 +485,8 @@ LS 415.111.7.
 3 LS 415.423.1.
 4 Fassung gemäss URB vom 18. September 2006 (OS 61, 357). In Kraft seit
 1. Oktober 2006.
+5 Fassung gemäss URB vom 8. März 2010 (OS 65, 159). In Kraft seit 1. April
+2010.
 2
 
 12
