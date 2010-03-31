@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "54"
 title: "Verordnung über die Massnahmen bei einem grösseren Stellenabbau"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/52669/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/52670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9895"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ G 2004 47
 
 Änderungen
 
-Tabelle (18KB)
+Tabelle (34KB)
 
 Rechtstext
 
@@ -64,26 +64,31 @@ Art der
 
 1.
 2.
+3.
 
+Änderung
 Änderung
 Änderung
 
 8. 6. 04
 20. 11. 07
+9. 3. 10
 
+—
 —
 —
 
 G 2004 329
 G 2007 376
+G 2010 55
 
 §§ 8, 14–16
 §§ 2, 12, 16
+§§ 13, 14
 
 geändert
 geändert
-
-1
+geändert
 
 SRL Nr. 54
 Verordnung
@@ -293,19 +298,16 @@ für das Staatspersonal vom 24. September 20029.
 1
 
 2
-Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 62. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.
+Angestellte, die im Zeitpunkt der Beendigung des Arbeitsverhältnisses das 63. Altersjahr vollendet haben, haben keinen Anspruch auf eine Abfindung.10
 
-§ 1410
+§ 1411
 
 Vorzeitige Pensionierung
 Für Angestellte, die zum Zeitpunkt der Beendigung des Arbeitsverhältnisses das
-58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 2
-der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999 11. Diese soll die
-Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen,
-welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er
-oder sie bis zum 62. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung
-darf die Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des
-Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden.
+58. Altersjahr vollendet haben und sich vorzeitig pensionieren lassen, bezahlt der Kanton der Luzerner Pensionskasse eine freiwillige Eintrittsleistung gemäss § 45 Absatz 5
+der Verordnung über die Luzerner Pensionskasse vom 11. Mai 199912. Diese soll die Altersrente bei der vorzeitigen Pensionierung höchstens bis zu jenem Betrag erhöhen, welcher der Altersrente entspricht, die der oder die Angestellte erhalten hätte, wenn er oder
+sie bis zum 63. Altersjahr weitergearbeitet hätte. Die freiwillige Eintrittsleistung darf die
+Summe von zwölf Monatslöhnen nicht übersteigen. Auf Wunsch der oder des Angestellten kann diese Leistung auch als Abfindung gemäss § 13 ausgerichtet werden. 13
 1
 
 2
@@ -328,16 +330,20 @@ werden kann, erhalten bis zum Antritt der neuen Stelle während längstens sechs
 
 2
 
-…12
+…14
 
 8
 
 SRL Nr. 51. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 73a
-Fassung gemäss Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
+Fassung gemäss Änderung vom 9. März 2010, in Kraft seit dem 1. April 2010 (G 2010 55).
 11
-SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+Fassung gemäss Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
 12
+SRL Nr. 131. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+13
+Fassung gemäss Änderung vom 9. März 2010, in Kraft seit dem 1. April 2010 (G 2010 55).
+14
 Aufgehoben durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
 9
 
@@ -352,10 +358,10 @@ Nr. 54
 Kompensationszahlungen
 
 1Angestellte, die nach der Beendigung des Arbeitsverhältnisses bei der internen oder externen Stellensuche eine neue Arbeitsstelle finden, die zu einer Besoldungseinbusse
-führt, erhalten während sechs Monaten Kompensationszahlungen bis zur Höhe der bisherigen Besoldung.13
+führt, erhalten während sechs Monaten Kompensationszahlungen bis zur Höhe der bisherigen Besoldung.15
 2
 
-…14
+…16
 
 § 17
 
@@ -392,28 +398,26 @@ Begutachtungsgremium
 1
 
 Zur Sicherstellung einer rechtsgleichen Anwendung des Sozialplans wird ein Begutachtungsgremium eingesetzt.
-2
 
-Das Gremium setzt sich wie folgt zusammen:
-
-13
-14
+15
+16
 
 Fassung gemäss Änderung vom 20. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 376).
 Aufgehoben durch Änderung vom 8. Juni 2004, in Kraft seit dem 1. März 2004 (G 2004 329).
 
 Nr. 54
-–
 
 7
 
+2
+
+Das Gremium setzt sich wie folgt zusammen:
 zwei Vertreterinnen oder Vertreter der betroffenen Departemente, der Staatskanzlei
 oder der betroffenen Gerichte,
-zwei Vertreterinnen oder Vertreter der Personalorganisationen,
-Vorsteherin oder Vorsteher der Dienststelle Personal.
+– zwei Vertreterinnen oder Vertreter der Personalorganisationen,
+– Vorsteherin oder Vorsteher der Dienststelle Personal.
+–
 
-–
-–
 3
 
 Den Vorsitz des Begutachtungsgremiums hat die Vorsteherin oder der Vorsteher der
@@ -444,22 +448,18 @@ Finanzierung
 Die Kosten für die Massnahmen des Sozialplans sind durch die Dienststelle Personal
 zu budgetieren.
 2
-Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss Finanzhaushaltgesetz vom 13. September 1977 15 anzubegehren. Zuständigkeit und Verfahren richten sich nach den §§ 12 und 13 des Finanzhaushaltgesetzes.
+
+Für nicht budgetierte Massnahmen des Sozialplans sind Nachtragskredite gemäss Finanzhaushaltgesetz vom 13. September 1977 17 anzubegehren. Zuständigkeit und Verfahren richten sich nach den §§ 12 und 13 des Finanzhaushaltgesetzes.
 
 § 24
 
 Inkrafttreten
-
 Die Verordnung tritt am 1. März 2004 in Kraft. Sie ist zu veröffentlichen.
-
 Luzern, 10. Februar 2004
 Im Namen des Regierungsrates
-15
-
-SRL Nr. 600
-
-8
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
 
-Nr. 54
+17
+
+SRL Nr. 600
