@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20090401-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 1er avril 2009)
+du 15 avril 2004 (Etat le 1er avril 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)1,
@@ -23,7 +23,7 @@ arrête:
 Art. 1
 
 Argent de poche
-(art. 29, al. 1, let. a, LSC du 6 oct. 19952)
+(art. 29, al. 1, let. a, LSC2)
 
 L’établissement d’affectation verse à la personne en service une somme de 5 francs
 par jour de service pris en compte.
@@ -35,10 +35,10 @@ Chaussures et vêtements de travail spéciaux
 Si la personne en service a besoin de chaussures et de vêtements de travail spéciaux,
 l’établissement d’affectation lui verse une indemnité de 60 francs pour 26 jours de
 service pris en compte, mais au maximum 240 francs par affectation.
-Art. 3
+Art. 33
 
 Nourriture
-(art. 29, al. 1, let. c, LSC, et art. 53, al. 1, let. a, OSCi)
+(art. 29, al. 1, let. c, LSC)
 
 1 Si
 
@@ -46,15 +46,15 @@ la personne en service prend ses repas dans son logement, l’établissement
 d’affectation lui verse par jour de service pris en compte:
 a.
 
-4 francs pour le petit déjeuner;
+3 fr. 50 pour le petit déjeuner;
 
 b.
 
-9 francs pour le repas de midi;
+10 francs pour le repas de midi;
 
 c.
 
-7 francs pour le souper.
+8 francs pour le souper.
 
 2 Si la personne en service ne peut prendre ses repas dans son logement pendant les
 
@@ -62,21 +62,24 @@ jours de travail, l’établissement d’affectation lui verse par jour de servi
 compte:
 a.
 
-9 francs pour le petit déjeuner;
+8 francs pour le petit déjeuner;
 
 b.
 
-17 francs pour le repas de midi;
+19 francs pour le repas de midi;
 
 c.
 
-13 francs pour le souper.
+15 francs pour le souper.
 
 RO 2004 2083
 1
 RS 824.01
 2
-RS 824.0
+LF du 6 oct. 1995 sur le service civil (RS 824.0).
+3
+Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
+1er avril 2010, à l’exception de l’al. 3 en vigueur depuis le 1er avril 2009 (RO 2009 1127).
 
 1
 
@@ -87,14 +90,14 @@ Travail d'intérêt général
 3 Les jours où ont lieu des cours d’introduction d’un jour, l’organe d’exécution du
 
 service civil prend en charge les frais du repas de midi. Il ne verse pas d’autres
-indemnités de repas à la personne en service ces jours-là.3
-Art. 4
+indemnités de repas à la personne en service ces jours-là.
+Art. 44
 
 Utilisation du logement privé
 (art. 29, al. 1, let. d, LSC, et art. 66, al. 2, OSCi)
 
 Pour chaque jour de service pris en compte, l’établissement d’affectation verse
-10 francs à la personne en service qui utilise son logement privé.
+11 fr. 50 à la personne en service qui utilise son logement privé.
 Art. 5
 
 Déplacements quotidiens
@@ -106,9 +109,9 @@ lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de
 l’abonnement (prix de revient de l’abonnement par jour multiplié par le nombre de
 jours de service pris en compte de l’affectation au service civil).
 2 Si la personne en service doit utiliser son véhicule à moteur pour se déplacer,
-l’établissement d’affectation lui verse une indemnité kilométrique de 50 centimes.
+l’établissement d’affectation lui verse une indemnité kilométrique de 65 centimes. 5
 
-Art. 64
+Art. 66
 
 Taux en corrélation avec des affectations à l’étranger
 (art. 29, al. 1, let. f, LSC, et art. 65 et 68 OSCi)
@@ -131,13 +134,16 @@ volontaire œuvrant au sein de son établissement et prenant lui-même en charge
 partiellement ou totalement ses frais de nourriture et autres dépenses ou encore à un
 volontaire ne recevant aucune indemnisation.
 
-3
 4
+5
+6
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 6 mars 2009, en vigueur depuis le
-1er avril 2009 (RO 2009 1127).
+Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
+1er avril 2010 (RO 2009 1127).
+Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
+1er avril 2010 (RO 2009 1127).
 Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
 
 Prestations en espèces en faveur des personnes effectuant le service civil
@@ -149,14 +155,14 @@ Art. 7
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 15 juillet 1992 sur l’exécution de l’astreinte au travail
-pour les objecteurs de conscience5 est abrogée.
+pour les objecteurs de conscience7 est abrogée.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-5
+7
 
 [RO 1992 1537]
 
