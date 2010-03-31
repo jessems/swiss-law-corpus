@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/701"
 title: "Ordonnance du 28 septembre 2007 sur les certifications en matière de protection des données (OCPD)"
 short: "OCPD"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20080101-fr-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20100401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les certifications en matière de protection des données
 (OCPD)
-du 28 septembre 2007 (Etat le 1er janvier 2008)
+du 28 septembre 2007 (Etat le 1er avril 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 11, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données
@@ -186,36 +186,31 @@ d.
 la mise en place de mesures techniques permettant à l’utilisateur de respecter
 d’autres principes et obligations en matière de protection de données.
 
-3 Le préposé édicte d’ici au 1er janvier 2010 des directives fixant les critères spécifi-
+3 Le préposé édicte des directives fixant les critères spécifiques en matière de protec-
 
-ques en matière de protection des données qu’un produit doit remplir dans le cadre
-d’une certification.
+tion des données qu’un produit doit remplir dans le cadre d’une certification.3
 Art. 6
 
 Octroi et durée de validité de la certification
 
-1 La
+1 La certification est octroyée lorsque la procédure de certification permet de conclu-
 
-certification est octroyée lorsque la procédure de certification permet de
-conclure, sur la base des critères d’évaluation ou d’essai appliqués par l’organisme
-de certification, que les exigences prévues par le droit de la protection des données
-et celles qui résultent de la présente ordonnance et des directives du préposé (art. 4,
-al. 3, et art. 5, al. 3) ou de toute autre norme équivalente sont respectées. L’octroi de
-la certification peut être assorti de conditions ou de charges.
-
+re, sur la base des critères d’évaluation ou d’essai appliqués par l’organisme de
+certification, que les exigences prévues par le droit de la protection des données et
+celles qui résultent de la présente ordonnance et des directives du préposé (art. 4, al.
+3, et art. 5, al. 3) ou de toute autre norme équivalente sont respectées. L’octroi de la
+certification peut être assorti de conditions ou de charges.
 2 La durée de validité de la certification d’un système de gestion de la protection des
 
 données est de trois ans. Chaque année, l’organisme de certification vérifie sommairement que les conditions de la certification sont remplies.
 3 La durée de validité de la certification d’un produit est de deux ans. Le produit est
 
 soumis à une nouvelle certification si des modifications essentielles y sont apportées.
-Art. 7
 
-Reconnaissance des certifications étrangères
+3
 
-Après avoir consulté le Service d’accréditation suisse, le préposé reconnaît les
-certifications étrangères, pour autant que le respect des exigences de la législation
-suisse soit garanti.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 1er avril 2010
+(RO 2010 949).
 
 3
 
@@ -223,6 +218,13 @@ suisse soit garanti.
 
 Protection des données
 
+Art. 7
+
+Reconnaissance des certifications étrangères
+
+Après avoir consulté le Service d’accréditation suisse, le préposé reconnaît les
+certifications étrangères, pour autant que le respect des exigences de la législation
+suisse soit garanti.
 Art. 8
 
 Communication du résultat de la procédure de certification
@@ -247,7 +249,7 @@ l’organisme au bénéfice d’une certification en informe le préposé.
 3 Le préposé publie une liste des organismes au bénéfice d’une certification et qui
 
 sont déliés de leur obligation de déclarer leurs fichiers (art. 28, al. 3, de l’O du
-14 juin 1993 relative à la LF sur la protection des données3). La liste indique
+14 juin 1993 relative à la LF sur la protection des données4). La liste indique
 notamment la durée de validité de la certification.
 
 Section 3
@@ -278,6 +280,17 @@ l’organisme au bénéfice d’une certification.
 
 tion, pour autant que la certification ait été communiquée à ce dernier conformément
 à l’art. 8, al. 1.
+
+4
+
+4
+
+RS 235.11
+
+235.13
+
+Certification
+
 Art. 10
 
 Procédure applicable aux mesures de surveillance du préposé
@@ -289,19 +302,8 @@ auprès d’un organisme au bénéfice d’une certification.
 2 L’organisme de certification invite immédiatement l’organisme au bénéfice d’une
 certification à remédier, dans un délai de 30 jours à compter de la réception de la
 communication du préposé, aux manquements constatés.
-3
-
-4
-
-RS 235.11
-
-235.13
-
-Certification
-
 3 Si l’organisme au bénéfice d’une certification ne remédie pas à la situation dans le
-délai fixé, l’organisme de certification suspend la certification. Il révoque la certification s’il n’existe aucune perspective d’obtenir ou de rétablir une situation
-conforme à la loi dans un délai convenable.
+délai fixé, l’organisme de certification suspend la certification. Il révoque la certification s’il n’existe aucune perspective d’obtenir ou de rétablir une situation conforme à la loi dans un délai convenable.
 4 Si l’organisme au bénéfice d’une certification ne remédie pas à la situation dans le
 délai prévu à l’al. 2 et si l’organisme de certification ne suspend ni ne révoque la
 certification, le préposé émet une recommandation au sens de l’art. 27, al. 4, ou 29,

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/701"
 title: "Ordinanza del 28 settembre 2007 sulle certificazioni in materia di protezione dei dati (OCPD)"
 short: "OCPD"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20080101-it-pdf-a.pdf"
+version: "2010-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/701/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-701-20100401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle certificazioni in materia di protezione dei dati
 235.13
 
 (OCPD)
-del 28 settembre 2007 (Stato 1° gennaio 2008)
+del 28 settembre 2007 (Stato 1° aprile 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 capoverso 2 della legge federale del 19 giugno 19921
@@ -177,9 +177,9 @@ d.
 le misure tecniche indispensabili che permettono all’utente di rispettare altri
 principi o obblighi in materia di protezione dei dati.
 
-3 L’Incaricato emana, entro il 1° gennaio 2010, direttive sui criteri specifici in mate-
+3 L’incaricato emana direttive sui criteri specifici in materia di protezione dei dati da
 
-ria di protezione dei dati da esaminare nell’ambito della certificazione di un prodotto.
+esaminare nell’ambito della certificazione di un prodotto.3
 Art. 6
 
 Rilascio e validità della certificazione
@@ -210,6 +210,17 @@ Comunicazione dell’esito della procedura di certificazione
 
 zione secondo l’articolo 4, per essere esonerato dall’obbligo di notifica della collezione di dati secondo l’articolo 11a capoverso 5 lettera f LPD, deve presentare su
 richiesta i seguenti documenti:
+3
+
+Nuovo testo giusta il n. I dell'O del 12 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 949).
+
+3
+
+235.13
+
+Protezione dei dati
+
 a.
 
 rapporto di valutazione;
@@ -217,11 +228,6 @@ rapporto di valutazione;
 b.
 
 documenti di certificazione.
-3
-
-235.13
-
-Protezione dei dati
 
 2 Se
 
@@ -232,7 +238,7 @@ informa l’Incaricato.
 
 3 L’Incaricato pubblica un elenco degli organismi certificati esonerati dall’obbligo di
 
-notificare le loro collezioni di dati (art. 28 cpv. 3 dell’O del 14 giu. 19933 relativa
+notificare le loro collezioni di dati (art. 28 cpv. 3 dell’O del 14 giu. 19934 relativa
 alla legge federale sulla protezione dei dati). Tale documento indica segnatamente la
 durata di validità della certificazione.
 
@@ -278,8 +284,7 @@ improbabile che venga a crearsi o venga ripristinata una situazione conforme al
 diritto entro un periodo di tempo ragionevole.
 4 Se l’organismo certificato non ha eliminato le lacune entro il termine previsto dal
 
-capoverso 2 e l’organismo di certificazione non ha sospeso o revocato la certificazione, l’Incaricato formula una raccomandazione secondo l’articolo 27 capoverso 4
-o l’articolo 29 capoverso 3 LPD all’indirizzo dell’organismo certificato o dell’orga3
+capoverso 2 e l’organismo di certificazione non ha sospeso o revocato la certifica4
 
 4
 
@@ -289,7 +294,8 @@ Certificazioni
 
 235.13
 
-nismo di certificazione. Può segnatamente raccomandare all’organismo di certificazione di sospendere o revocare la certificazione. Se indirizza la raccomandazione
+zione, l’Incaricato formula una raccomandazione secondo l’articolo 27 capoverso 4
+o l’articolo 29 capoverso 3 LPD all’indirizzo dell’organismo certificato o dell’organismo di certificazione. Può segnatamente raccomandare all’organismo di certificazione di sospendere o revocare la certificazione. Se indirizza la raccomandazione
 all’organismo di certificazione, ne informa il Servizio d’accreditamento svizzero.
 
 Sezione 4: Entrata in vigore
