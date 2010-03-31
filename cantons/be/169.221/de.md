@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.221"
 title: "Verordnung über die Notariatsprüfung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123085/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/123094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22162"
 format: "pdf"
 ---
@@ -306,10 +306,25 @@ Wiederholung und Prüfungsabbruch
 2 Wer die Notariatsprüfung zum zweiten Mal ablegt, kann für die mündlichen Prüfungen den Beizug eines
 
 zweiten Mitglieds der Notariatsprüfungskommission verlangen.
-3 Der Abbruch der Prüfung ohne zwingende Gründe wird dem Nichtbestehen gleichgestellt. Über das
+3 Der Abbruch oder das Fernbleiben von einer Prüfung oder einer Teilprüfung gemäss Artikel 12 ohne
 
-Vorliegen zwingender Gründe entscheidet die Präsidentin oder der Präsident der
-Notariatsprüfungskommission.
+wichtigen Grund wird dem Nichtbestehen der Notariatsprüfung gleichgestellt. [Fassung vom 13. 1. 2010]
+4 Wichtige Gründe stellen namentlich eine Krankheit oder ein Unfall von einer gewissen Schwere sowie
+
+der Todesfall einer nahe stehenden Person dar. Über das Vorliegen eines wichtigen Grundes entscheidet
+die Präsidentin oder der Präsident der Notariatsprüfungskommission. [Eingefügt am 13. 1. 2010]
+5 Wichtige Gründe müssen unverzüglich gemeldet und durch ein Arztzeugnis oder andere sachdienliche
+
+Unterlagen belegt werden. Die Präsidentin oder der Präsident der Notariatsprüfungskommission kann eine
+medizinische Sachverständige oder einen medizinischen Sachverständigen beiziehen. [Eingefügt am 13. 1.
+2010]
+6 Bei begründetem Abbruch oder Fernbleiben von Teilprüfungen oder der ganzen Prüfung bietet die
+
+Notariatsprüfungskommission zur entsprechenden Nachprüfung auf. Diese gilt nicht als Wiederholung
+gemäss Absatz 1. [Eingefügt am 13. 1. 2010]
+7 Für die Nachprüfung gemäss Absatz 6 werden keine neuen Gebühren verlangt. Bereits geleistete
+
+Prüfungsgebühren werden in keinem Fall zurückerstattet. [Eingefügt am 13. 1. 2010]
 5. Gebühren
 Art. 24
 1 Die Gebühr für die Notariatsprüfung beträgt 1200 Franken. Die Gebühr für die Zulassungsprüfung zur
@@ -335,6 +350,7 @@ Notariatsprüfungen durchgeführt.
 Art. 28
 Aufhebung eines Erlasses
 Die Verordnung vom 19. Oktober 1994 über die Notariatsprüfung (BSG 169.221) wird aufgehoben,
+
 Art. 29
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
@@ -344,8 +360,9 @@ Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
 Anhang
 25.10.2006 V
-
 BAG 06–119, in Kraft am 1. 1. 2007
 Änderungen
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+13.1.2010 V
+BAG 10–17, in Kraft am 1. 4. 2010
