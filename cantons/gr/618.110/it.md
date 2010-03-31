@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/51889/it"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/51890/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ per il ritorno
 1) CSC 110.100
 2) CSC 618.100
 
-1.1.2010
+1.7.2010
 
 1
 
@@ -144,7 +144,7 @@ svolgimento di un compito di diritto pubblico.
 Le spese di diritto privato, che non si fondano su un mandato legislativo,
 non possono essere rimborsate.
 
-1.1.2010
+1.7.2010
 
 Ordinanza relativa alla LAdLSA
 
@@ -161,8 +161,8 @@ Art. 12
 Su richiesta, i datori di lavoro sono tenuti ad accordare l'esame dei con- Esame degli atti e
 di infortratti di lavoro e della contabilità degli stipendi degli stranieri, e, se richie- obbligo
 mazione
-sto, sono tenuti a fornire informazioni.
 1. Datore di
+sto, sono tenuti a fornire informazioni.
 lavoro
 
 Art.
@@ -191,25 +191,27 @@ Art. 15
 1
 Per la determinazione dell'orientamento strategico della promozione del- Gestione
 Commissione
-l'integrazione cantonale, il Governo istituisce una Commissione di 1.
-di integrazione
-integrazione presieduta dall'Ufficio.
+l'integrazione cantonale, il Governo istituisce una Commissione per 1.
+per l'integrazione
+l'integrazione presieduta dall'Ufficio.
 2
 Essa si compone di rappresentanti dei servizi interessati nel loro settore
 di competenza da questioni relative alla migrazione e di rappresentanti dei
 comuni, nonché di altri istituti attivi nel campo dell'integrazione.
 3
-Essa è composta da otto a dodici membri.
+... 1)
 Art. 16
-1
-La Commissione di integrazione elabora all'attenzione del Governo un 2. Programma
+La Commissione per l'integrazione elabora all'attenzione del Governo un 2. Programma
 programma di integrazione per la popolazione residente permanente stra- di integrazione
 niera. Al riguardo considera l'orientamento strategico della Confederazione, nonché le caratteristiche e le necessità cantonali.
 2
 Essa verifica regolarmente la strategia di integrazione cantonale in base
 alle necessità esistenti, alla fattibilità e al raggiungimento degli obiettivi.
+1
 
-1.1.2010
+1) Abrogazione giusta DG del 23 marzo 2010; entrata in vigore il 1° aprile 2010
+
+1.7.2010
 
 3
 
@@ -276,7 +278,7 @@ da questioni relative alla migrazione.
 L'Ufficio può costituire dei gruppi di lavoro per l'attuazione dei compiti
 di integrazione che gli sono stati affidati.
 
-1.1.2010
+1.7.2010
 
 Ordinanza relativa alla LAdLSA
 
@@ -333,7 +335,7 @@ impiego appropriato allo scopo.
 
 1) RS 142.20
 
-1.1.2010
+1.7.2010
 
 5
 
@@ -404,7 +406,7 @@ integrazione, nell'ambito della sua competenza di spesa.
 I progetti che superano la competenza di spesa dell'Ufficio vengono presentati al Dipartimento per l'approvazione.
 1
 
-1.1.2010
+1.7.2010
 
 Ordinanza relativa alla LAdLSA
 
@@ -459,7 +461,7 @@ L'Ufficio deve impiegare a destinazione vincolata la somma forfetaria a Somma fo
 favore dell'intefavore dell'integrazione conformemente al programma d'integrazione per agrazione
 rifugiati riconosciuti e persone ammesse provvisoriamente emanato dal
 Governo.
-1.1.2010
+1.7.2010
 
 7
 
@@ -517,7 +519,7 @@ centri di partenza, se soddisfano i presupposti per l'aiuto immediato. Nei
 centri di partenza viene garantito unicamente l'aiuto immediato definito
 dalla legge.
 
-1.1.2010
+1.7.2010
 
 Ordinanza relativa alla LAdLSA
 
@@ -569,7 +571,7 @@ cento delle somme forfetarie globali ricevute dalla Confederazione.
 Le spese per l'assicurazione malattie collettiva vengono assunte dal Cantone.
 1
 
-1.1.2010
+1.7.2010
 
 9
 
@@ -640,7 +642,7 @@ L'Ufficio decide liberamente l'assegnazione dell'aiuto al ritorno.
 Il procedimento per la concessione e l'assegnazione dell'aiuto cantonale
 al ritorno si conforma per analogia alle direttive della Confederazione sull'aiuto al ritorno.
 
-1.1.2010
+1.7.2010
 
 Ordinanza relativa alla LAdLSA
 
@@ -694,7 +696,7 @@ dei ricongiungimenti familiari di persone di Stati
 terzi
 visto l'art. 45 cpv. 1 della Costituzione cantonale
 
-1.1.2010
+1.7.2010
 
 11
 
@@ -737,4 +739,4 @@ Entrata in vigore
 Art. 50
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
-1.1.2010
+1.7.2010

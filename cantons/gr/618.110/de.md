@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/51889/de"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/51890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -29,13 +29,12 @@ und Asylgesetzgebung des Bundes
 die Aufgaben nicht ausdrücklich einer anderen Dienststelle zugewiesen
 werden.
 Art. 2
+1
 Das Amt ist die kantonale Ansprechstelle für Integrations- und Rassis- 2. Ansprechstelle
 für Integrationsmusfragen gegenüber dem Bund, den Kantonen und den Gemeinden.
 und Rassismus2
 Es setzt die Informationspflicht gegenüber dem zuständigen Bundes- fragen
 amt um.
-1
-
 Art. 3
 1
 3. Fachstelle
@@ -58,7 +57,7 @@ c) Antrag um finanzielle Rückkehrhilfe des Bundes stellt.
 1) BR 110.100
 2) BR 618.100
 
-1.01.2010
+1.07.2010
 
 1
 
@@ -133,18 +132,17 @@ sämtliche Aufwendungen von kantonalen und kommunalen Behörden sowie privatrech
 2
 Privatrechtliche Kosten, die nicht auf einem gesetzlichen Auftrag beruhen, können nicht eingefordert werden.
 
-1.01.2010
+1.07.2010
 
 Verordnung zum EGzAAG
 
 618.110
 
 Art. 11
+1
 Gläubiger können beim Amt das Inkasso von Forderungen beantragen. 2. Inkasso
 2
 Eine Auszahlung an die Gläubiger erfolgt erst nach Eingang des verfügten Forderungsbetrages.
-1
-
 Art. 12
 Die Arbeitgeber sind verpflichtet, auf Begehren hin Einsicht in die Ar- Akteneinsicht
 d Auskunftsbeitsverträge und die Lohnbuchhaltung von ausländischen Personen zu un
@@ -174,26 +172,36 @@ AUFGABEN DES KANTONS UND DER GEMEINDEN
 Art. 15
 1
 Die Regierung setzt zur Bestimmung der strategischen Ausrichtung der Steuerung
-Integrationskantonalen Integrationsförderung unter dem Vorsitz des Amtes eine In- 1.
+Integrationskantonalen Integrationsförderung unter dem Vorsitz des Amtes eine 1.
 kommission
-tegrationskommission ein.
+Integrationskommission ein.
 2
 Diese setzt sich zusammen aus Vertreterinnen und Vertretern von Dienststellen, die in ihrem Aufgabenbereich von Migrationsfragen betroffen
-sind, Vertreterinnen und Vertretern von Gemeinden sowie anderen im Integrationsbereich tätigen Institutionen.
+sind, Vertreterinnen und Vertretern von Gemeinden sowie anderen im
+Integrationsbereich tätigen Institutionen.
 3
-Sie besteht aus acht bis zwölf Mitgliedern.
+... 1)
 Art. 16
 1
-Die Integrationskommission erstellt zuhanden der Regierung ein Integ- 2. Integrationsrationskonzept für die ständige ausländische Wohnbevölkerung. Sie be- konzept
-rücksichtigt dabei die strategische Ausrichtung des Bundes sowie die kantonalen Besonderheiten und Bedürfnisse.
-2
-Sie überprüft die kantonale Integrationsstrategie regelmässig in Bezug
-auf die bestehenden Bedürfnisse, die Machbarkeit und Zielerreichung.
-1.01.2010
+Die Integrationskommission erstellt zuhanden der Regierung ein 2. IntegrationsIntegrationskonzept für die ständige ausländische Wohnbevölkerung. Sie konzept
+
+1) Aufgehoben
+
+gemäss RB vom 23. März 2010; am 1. April 2010 in Kraft
+
+getreten.
+1.07.2010
 
 3
 
 618.110
+
+Verordnung zum EGzAAG
+berücksichtigt dabei die strategische Ausrichtung des Bundes sowie die
+kantonalen Besonderheiten und Bedürfnisse.
+2
+Sie überprüft die kantonale Integrationsstrategie regelmässig in Bezug
+auf die bestehenden Bedürfnisse, die Machbarkeit und Zielerreichung.
 
 Koordination
 1. Primäre Integrationsförderung
@@ -203,16 +211,6 @@ Integrationsförderung
 
 Information
 1. Allgemeines
-
-2. Öffentlichkeitsarbeit
-
-3. Informationsaustausch
-
-Zusammenarbeit
-
-4
-
-Verordnung zum EGzAAG
 
 Art. 17
 1
@@ -231,14 +229,26 @@ den damit verbundenen Rechten und Pflichten.
 2
 Das Amt informiert über bestehende Integrationsprojekte und -massnahmen ausserhalb der Regelstrukturen.
 Art. 20
-Das Amt informiert die Bevölkerung über die Migrationspolitik, die besondere Situation der Ausländerinnen und Ausländer, die Integrationsziele
-und die kantonale Integrationspolitik.
+Das Amt informiert die Bevölkerung über die Migrationspolitik, die
+besondere Situation der Ausländerinnen und Ausländer, die Integrationsziele und die kantonale Integrationspolitik.
 2
 Kantonale Behörden und Gemeinden sind verpflichtet, dem Amt die dafür erforderlichen Auskünfte zu erteilen.
+
+2. Öffentlichkeitsarbeit
+
 1
 
-Art. 21
+3. Informationsaustausch
+
 1
+
+Zusammenarbeit
+
+1
+
+4
+
+Art. 21
 Das Amt organisiert bei Bedarf Fachkonferenzen zwecks Informationsund Erfahrungsaustausch.
 2
 Kantonale Behörden und Gemeinden können bei fachspezifischen Ausund Weiterbildungsveranstaltungen das Amt um Unterstützung ersuchen.
@@ -248,15 +258,14 @@ kantonalen Behörden zusammen, die gleichartige Aufgaben wahrnehmen
 oder die in ihrem Aufgabenbereich von Migrationsfragen betroffen sind.
 2
 Das Amt kann für die Umsetzung der ihm zugewiesenen Integrationsaufgaben Arbeitsgruppen einsetzen.
-1
-
-1.01.2010
+1.07.2010
 
 Verordnung zum EGzAAG
 
 618.110
 
 Art. 23
+1
 Das Amt kann Integrationsvereinbarungen gemäss dem Bundesgesetz Integrationsvereinbarungen
 über Ausländerinnen und Ausländer 1) abschliessen.
 2
@@ -265,7 +274,6 @@ weiterführenden Vereinbarungen zur Integration über gesetzliche Verpflichtunge
 einem Ausländer die Fachstelle Integration beratend beiziehen.
 3
 Das Amt ist über abgeschlossene weiterführende Vereinbarungen zur Integration in Kenntnis zu setzen.
-1
 
 2.
 
@@ -277,7 +285,8 @@ Art. 24
 Die kantonalen Behörden und die Gemeinden fördern die Integration Förderung
 Primäre Inteüber die Regelstrukturen, insbesondere in den Bereichen Bildung, Arbeit 1.
 grationsförderung
-und soziale Sicherheit. Sie stellen Angebote bereit, um allen Anspruchsberechtigten ungeachtet ihrer Herkunft chancengleichen Zugang zum gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu ermöglichen.
+und soziale Sicherheit. Sie stellen Angebote bereit, um allen Anspruchsberechtigten ungeachtet ihrer Herkunft chancengleichen Zugang zum
+gesellschaftlichen, wirtschaftlichen und kulturellen Leben zu ermöglichen.
 2
 Gemeinden, welche die erforderlichen Integrationsmassnahmen zur
 sprachlichen Förderung von Kindern und Jugendlichen im Rahmen der
@@ -298,7 +307,7 @@ zweckbestimmte Verwendung zu bilden.
 
 1) SR 142.20
 
-1.01.2010
+1.07.2010
 
 5
 
@@ -310,18 +319,14 @@ Beiträge
 
 2. Förderungsbereiche
 
-3. Zusicherungsund Auszahlungskompetenzen
-
-4. Verfahren
-
-6
-
 Verordnung zum EGzAAG
 
 Art. 26
 1
 Das Amt erstellt unter Berücksichtigung der Bundesvorgaben und der
-kantonalen Bedürfnisse ein Integrationsprogramm. Dieses beinhaltet insbesondere die Ausrichtung und Zielsetzung der Integrationsförderung sowie die Indikatoren für die Messung der Zielerreichung.
+kantonalen Bedürfnisse ein Integrationsprogramm. Dieses beinhaltet
+insbesondere die Ausrichtung und Zielsetzung der Integrationsförderung
+sowie die Indikatoren für die Messung der Zielerreichung.
 2
 Basierend auf dem Integrationsprogramm schliesst das Departement für
 Justiz, Sicherheit und Gesundheit (Departement) mit dem zuständigen
@@ -348,23 +353,32 @@ Beiträgen richtet sich nach Artikel 51 Finanzverordnung.
 3
 Bei einmaligen oder wiederkehrenden finanziellen Beiträgen über
 30 000 Franken bedarf es einer Leistungsvereinbarung. Bei tieferen finanziellen Beiträgen können nach Ermessen des Amtes Leistungsvereinbarungen abgeschlossen werden.
+
+3. Zusicherungsund Auszahlungskompetenzen
+
 1
 
-Art. 29
+4. Verfahren
+
 1
+
+6
+
+Art. 29
 Gesuche um finanzielle Beiträge für Integrationsprojekte oder -massnahmen sind gemäss den Vorgaben beim Amt einzureichen.
 2
 Das Amt entscheidet im Rahmen seiner Ausgabenkompetenz über die finanzielle Unterstützung einzelner Integrationsprojekte oder -massnahmen.
 3
 Projekteingaben, welche die Ausgabenkompetenz des Amtes übersteigen, werden dem Departement zur Genehmigung unterbreitet.
 
-1.01.2010
+1.07.2010
 
 Verordnung zum EGzAAG
 
 618.110
 
 Art. 30
+1
 Nach Abschluss des Integrationsprojektes oder -massnahme sind dem 5. Evaluation
 Amt entsprechend den Vorgaben ein Schlussbericht sowie die Schlussabrechnung einzureichen.
 2
@@ -374,8 +388,6 @@ jährlich Zwischenberichte nach Vorgaben des Amtes sowie die Jahresschlussabrech
 Das Amt überprüft die Integrationsprojekte oder
 -massnahmen hinsichtlich der Zweckgebundenheit und Zielerreichung.
 Bei Nichterfüllen der Vorgaben können Kürzungen der bewilligten finanziellen Mittel vorgenommen werden.
-1
-
 Art. 31
 1
 Finanzielle Beiträge bis 5 000 Franken werden im Zeitpunkt der Ge- 6. Modalitäten
@@ -412,7 +424,7 @@ Art. 33
 1
 Das Amt hat die Integrationspauschale gemäss dem von der Regierung Integrationspauschale
 
-1.01.2010
+1.07.2010
 
 7
 
@@ -462,7 +474,8 @@ c. Ausreisezentren
 d. Minimalzentren
 3
 Asylsuchende mit hängigem Verfahren, vorläufig aufgenommene Personen, die sich weniger als sieben Jahre in der Schweiz aufhalten, sowie
-Schutzbedürftige werden in der Regel in Erstaufnahmezentren, Transitzentren oder Minimalzentren untergebracht, sofern sie wirtschaftlich unselbständig sind.
+Schutzbedürftige werden in der Regel in Erstaufnahmezentren, Transitzentren oder Minimalzentren untergebracht, sofern sie wirtschaftlich
+unselbständig sind.
 4
 Personen des Asylbereichs, die ihren Ausreisepflichten nicht nachkommen und nicht ausgeschafft werden können, werden in Ausreisezentren
 untergebracht, sofern sie die Voraussetzungen für Nothilfe erfüllen. In den
@@ -470,13 +483,14 @@ Ausreisezentren wird einzig die gesetzliche Nothilfe gewährt.
 Art. 36
 Der Kanton finanziert die Kosten für den Betrieb der Kollektivzentren
 und die Betreuung in den Kollektivzentren.
-1.01.2010
+1.07.2010
 
 Verordnung zum EGzAAG
 
 618.110
 
 Art. 37
+1
 Ein finanzieller Ausgleich wird der Gemeinde nur gewährt, wenn die 3. Finanzieller
 durch ein Kollektivzentrum entstehenden übermässigen finanziellen Be- Ausgleich
 lastungen nicht auf andere Weise refinanziert werden können.
@@ -490,8 +504,6 @@ ausgeglichen.
 4
 Gesuche um einen finanziellen Ausgleich sind mit den erforderlichen
 Unterlagen beim Amt einzureichen.
-1
-
 Art. 38
 Können die während des Jahres vom Bund ausgerichteten Globalpau- Pauschalen des
 schalen für Unterbringung und Betreuung sowie die Nothilfepauschalen Bundes
@@ -532,7 +544,7 @@ Die Ausreise- und Vollzugskosten werden ausreisepflichtigen Personen Ausreise- u
 Vollzugskosten
 vollständig auferlegt.
 
-1.01.2010
+1.07.2010
 
 9
 
@@ -600,19 +612,19 @@ Ausländische Personen, die nach der Ausrichtung von Rückkehrhilfe nicht
 ausreisen oder wieder in die Schweiz einreisen, haben die ausgerichteten
 Leistungen zurückzuerstatten.
 
-1.01.2010
+1.07.2010
 
 Verordnung zum EGzAAG
 
 618.110
 
 Art. 48
+1
 Liegen die Voraussetzungen für die Ausrichtung der bundesrechtlichen Bundesrechtliche
 Rückkehrhilfe
 Rückkehrhilfe vor, stellt das Amt einen Antrag beim Bund.
 2
 Die ausländischen Personen haben keinen Anspruch auf eine Antragstellung für die Ausrichtung einer bundesrechtlichen Rückkehrhilfe.
-1
 
 VII.
 
@@ -651,7 +663,7 @@ Rahmen des Familiennachzuges gestützt auf das Bundesgesetz
 über die Ausländerinnen und Ausländer werden die nachfolgenden
 Bestimmungen erlassen.
 
-1.01.2010
+1.07.2010
 
 11
 
@@ -681,4 +693,4 @@ Inkraftsetzung
 Art. 50
 Diese Verordnung tritt auf den 1. August 2009 in Kraft.
 
-1.01.2010
+1.07.2010

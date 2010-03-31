@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "618.110"
 title: "Verordnung zum Einführungsgesetz zur Ausländer- und Asylgesetzgebung"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/51889/rm"
+version: "2010-04-01"
+source: "https://www.lexfind.ch/tolv/51890/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9804"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ terzas persunas.
 1) DG 110.100
 2) DG 618.100
 
-1-1-2010
+1-7-2010
 
 1
 
@@ -148,7 +148,7 @@ Art. 10
 Sco custs ch'èn resultads per il maun public tenor l'artitgel 7 da la lescha
 valan tut las expensas d'autoritads chantunalas e communalas sco er
 
-1-1-2010
+1-7-2010
 
 Ordinaziun tar la LItLEA
 
@@ -214,14 +214,16 @@ da posts da servetsch ch'èn pertutgads en lur champ d'incumbensas da
 dumondas da migraziun, da represchentantas e da represchentants da
 vischnancas sco er d'autras instituziuns ch'èn activas en il sectur
 d'integraziun.
-3
-Ella sa cumpona dad 8 fin 12 commembras e commembers.
 
-1-1-2010
+1-7-2010
 
 3
 
 618.110
+
+Ordinaziun tar la LItLEA
+
+3
 
 2. concept
 d'integraziun
@@ -244,12 +246,9 @@ publicitad
 3. barat
 d'infurmaziuns
 
-4
-
-Ordinaziun tar la LItLEA
+... 1)
 
 Art. 16
-1
 La cumissiun d'integraziun elavura per mauns da la regenza in concept
 per l'integraziun da la populaziun estra residenta permanenta. Ella
 resguarda en quest connex la direcziun strategica da la confederaziun sco
@@ -258,6 +257,8 @@ er las particularitads ed ils basegns chantunals.
 Ella examinescha regularmain la strategia chantunala d'integraziun
 areguard ils basegns existents, areguard la realisabladad ed areguard la
 cuntanschibladad da las finamiras.
+1
+
 Art. 17
 Las autoritads chantunalas cumpetentas e las vischnancas coordineschan
 lur mesiras d'integraziun en il rom da las structuras regularas, en spezial
@@ -295,7 +296,11 @@ sustegn en connex cun occurrenzas da scolaziun e da furmaziun
 supplementara specifica.
 1
 
-1-1-2010
+1) abolì tenor CR dals 23 da mars 2010; entrà en vigur il 1. d'avrigl 2010
+
+4
+
+1-7-2010
 
 Ordinaziun tar la LItLEA
 
@@ -358,7 +363,7 @@ En il senn d'ina finanziaziun da partenza pon vegnir concedidas
 contribuziuns finanzialas temporaras a mesiras d'integraziun, uschenavant
 1) CS 142.20
 
-1-1-2010
+1-7-2010
 
 5
 
@@ -433,7 +438,7 @@ En cas da contribuziuns finanzialas unicas u periodicas da passa
 finanzialas pli bassas pon vegnir fatgas cunvegnas da prestaziun tenor
 l'appreziar da l'uffizi.
 
-1-1-2010
+1-7-2010
 
 Ordinaziun tar la LItLEA
 
@@ -491,7 +496,7 @@ Per determinar il dumber da las abitantas e dals abitants è decisiva la
 statistica annuala davart la populaziun residenta permanenta da l'uffizi
 federal da statistica per ils 31 da december.
 
-1-1-2010
+1-7-2010
 
 7
 
@@ -563,7 +568,7 @@ minimals, sch'ellas e sch'els èn economicamain dependents.
 4
 Persunas dal sectur d'asil che n'adempleschan betg lur obligaziuns da
 partir da la Svizra e che na pon betg vegnir expulsadas, vegnan collocadas
-1-1-2010
+1-7-2010
 
 Ordinaziun tar la LItLEA
 
@@ -617,7 +622,7 @@ Per la collocaziun e per l'assistenza paja il chantun a la vischnanca da 3. cust
 collocaziun 60 pertschient da las pauschalas globalas che la confederaziun
 ha prestà.
 
-1-1-2010
+1-7-2010
 
 9
 
@@ -691,7 +696,7 @@ L'agid per il return garantì scada, sche la persuna estra na parta betg da la
 Svizra confurm a l'obligaziun, e quai senza motivs perstgisabels. Mintga
 ulteriur agid per il return è exclus.
 
-1-1-2010
+1-7-2010
 
 Ordinaziun tar la LItLEA
 
@@ -739,7 +744,7 @@ polizia da persunas estras
 integraziun
 fatgs d'asil
 
-1-1-2010
+1-7-2010
 
 11
 
@@ -788,4 +793,4 @@ Entrada en vigur
 Art. 50
 Questa ordinaziun entra en vigur il 1. d'avust 2009.
 
-1-1-2010
+1-7-2010
