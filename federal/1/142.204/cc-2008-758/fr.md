@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/758"
 title: "Ordonnance du 22 octobre 2008 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2010-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20100218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20100218-fr-pdf-a.pdf"
+version: "2010-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/758/20100405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-758-20100405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’entrée et l’octroi de visas
 142.204
 
 (OEV)
-du 22 octobre 2008 (Etat le 18 février 2010)
+du 22 octobre 2008 (Etat le 5 avril 2010)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -41,16 +41,36 @@ Art. 2
 
 Conditions d’entrée
 
-1 Les conditions d’entrée pour un séjour n’excédant pas trois mois sont régies par
+1 Les conditions d’entrée pour un séjour n’excédant pas trois mois ou à des fins de
 
-l’art. 5, al. 1, du Règlement (CE) n° 562/2006 du Parlement européen et du Conseil
-du 15 mars 20062 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (code frontières Schengen).
+transit sont régies par l’art. 5 du Règlement (CE) no 562/2006 du Parlement européen et du Conseil du 15 mars 2006 établissant un code communautaire relatif au
+régime de franchissement des frontières par les personnes (code frontières Schengen)2. 3
 2 Les moyens financiers visés à l’art. 5, al. 1, let. c, du code frontières Schengen sont
 
-réputés suffisants s’il est garanti que l’étranger ne fera pas appel à l’aide sociale
-pendant son séjour en Suisse. Peuvent être acceptés comme preuves de moyens
-financiers suffisants de l’argent en espèces ou des avoirs bancaires, une déclaration
-de prise en charge, une assurance-voyage ou une autre garantie (art. 7 à 11).
+notamment réputés suffisants s’il est garanti que l’étranger ne fera pas appel à l’aide
+sociale pendant son séjour en Suisse. Peuvent être acceptés comme preuves de
+moyens financiers suffisants de l’argent en espèces ou des avoirs bancaires, une
+déclaration de prise en charge, une assurance médicale de voyage ou une autre
+garantie (art. 7 à 11). 4
+RO 2008 5441
+1
+RS 142.20
+2
+JO L 105 du 13.4.2006, p. 1; règlement modifié en dernier lieu par le règlement (UE)
+no 265/2010, JO L 85 du 31.3.2010, p. 1
+3
+Nouvelle teneur selon le ch. I de l'O du 31 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1449).
+4
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+1
+
+142.204
+
+Droit de cité. Etablissement. Séjour
+
 3 Pour un séjour supérieur à trois mois, l’étranger doit remplir, outre les conditions
 
 requises à l’art. 5, al. 1, let. a, d et e, du code frontières Schengen, les conditions
@@ -63,32 +83,23 @@ b.
 
 il doit remplir les conditions d’admission pour le but du séjour envisagé.
 
-RO 2008 5441
-1
-RS 142.20
-2
-JO L 105 du 13.4.2006, p. 1
-
-1
-
-142.204
-
-Droit de cité. Etablissement. Séjour
-
 4 L’Office fédéral des migrations (ODM) peut, dans certains cas, accorder l’entrée
 
 pour un séjour n’excédant pas trois mois, pour des motifs humanitaires ou d’intérêt
 national ou en raison d’obligations internationales (art. 5, al. 4, let. c, du code frontières Schengen).
-Art. 3
+Art. 35
 
 Document de voyage
 
-1 L’obligation de posséder un document de voyage est régie par l’art. 5, al. 1, let. a,
+1 A leur entrée en Suisse, les étrangers doivent être munis d’un document de voyage
 
-du code frontières Schengen3 et par l’annexe 11 des Instructions consulaires communes du 28 avril 1999 adressées aux représentations diplomatiques et consulaires
-de carrière (ICC)4. Les dispositions contraires contenues dans des accords bilatéraux
-ou multilatéraux sont réservées.
-2 L’ODM peut, dans des cas dûment justifiés, autoriser des exceptions à l’obligation
+valable et reconnu. Demeurent réservées les dispositions contraires figurant dans des
+accords bilatéraux ou multilatéraux.
+2 Sont reconnues comme documents de voyage les pièces de légitimation énumérées
+
+à l’art. 8, al. 1, de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour
+et à l’exercice d’une activité lucrative6.
+3 L’ODM peut, dans des cas dûment justifiés, autoriser des exceptions à l’obligation
 
 du document de voyage.
 Art. 4
@@ -97,7 +108,7 @@ Visa
 
 1 L’obligation et la libération du visa pour l’entrée en vue d’un séjour d’une durée
 
-n’excédant pas trois mois sont régies par le Règlement (CE) no 539/20015.
+n’excédant pas trois mois sont régies par le Règlement (CE) no 539/20017.
 2 En application de l’art. 4, al. 3 du Règlement (CE) no 539/2001, un visa est néces-
 
 saire pour l’entrée en Suisse en vue d’exercer une activité lucrative.
@@ -106,31 +117,15 @@ saire pour l’entrée en Suisse en vue d’exercer une activité lucrative.
 visa national est nécessaire.
 4 Les art. 5 et 6 sont réservés.
 
-Art. 5
-
-Libération de l’obligation de visa
-
-1 Sont libérés de l’obligation de visa au sens de l’art. 4, al. 1:
-
-a.
-
-3
-4
-
 5
-
 6
+7
 
 2
 
-les personnes exemptées de l’obligation de visa en vertu des dispositions des
-annexes 1 à 4 ICC6;
-
-JO L 105 du 13.4.2006, p. 5
-JO L 239 du 22.9.2000, p. 318; dernière version consolidée JO C 326 du 22.12.2005, p. 1,
-modifications ultérieures:
-– décision 2006/40/CE du 1er juin 2006 (JO L 167 du 29.6.2006, p. 1)
-– décision 2006/684/CE du 5 oct. 2006 (JO L 280 du 12.10.2006, p. 29)
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+RS 142.201
 Règlement (CE) no 539/2001 du Conseil du 15 mars 2001 fixant la liste des pays tiers
 dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières
 extérieures des Etats membres et la liste de ceux dont les ressortissants sont exemptés de
@@ -140,12 +135,21 @@ cette obligation (JO L 81 du 21.3.2001, p. 1) modifié par les règlements:
 – (CE) no 851/2005 du 2 juin 2005 (JO L 141 du 4.6.2005, p. 3)
 – (CE) no 1932/2006 du 21 déc. 2006 (JO L 405 du 30.12.2006, p. 23)
 et l’annexe 1 ICC (JO C 326 du 22.12.2005, p. 22)
-JO C 326 du 22.12.2005, p. 22
 
 Entrée et octroi de visas
 
+Art. 5
+
 142.204
 
+Libération de l’obligation de visa
+
+1 Sont libérés de l’obligation de visa au sens de l’art. 4, al. 1:
+
+a.8 les personnes exemptées de l’obligation de visa en vertu de l’art. 3, al. 5,
+ainsi que des annexes IV et V du règlement (CE) no 810/2009 du Parlement
+européen et du Conseil du 13 juillet 2009 établissant un code communautaire
+des visas9 (code des visas CE);
 b.
 
 les titulaires d’un passeport officiel valable, notamment d’un passeport diplomatique, de service ou spécial de la Bolivie, de la Colombie, de la République dominicaine, de l’Equateur, du Maroc, du Pérou, de la Tunisie et des
@@ -154,11 +158,11 @@ autres Etats avec lesquels la Suisse a conclu des accords bilatéraux ou multila
 c.
 
 les pilotes d’aéronefs et les autres membres d’équipage conformément à
-l’annexe VII, ch. 2, du code frontières Schengen7;
+l’annexe VII, ch. 2, du code frontières Schengen10;
 
 d.
 
-les titulaires d’un laissez-passer des Nations Unies. 8
+les titulaires d’un laissez-passer des Nations Unies. 11
 
 2 Sont libérés de l’obligation de visa de l’art. 4, al. 2:
 
@@ -178,6 +182,11 @@ l’accord.
 
 3 Sont libérés de l’obligation du visa de l’art. 4, al. 3:
 
+8
+9
+10
+11
+
 a.
 
 les ressortissants des Etats avec lesquels la Suisse a conclu des accords bilatéraux ou multilatéraux en la matière;
@@ -187,7 +196,19 @@ b.
 les étrangers titulaires d’une autorisation de séjour, d’une autorisation d’établissement ou d’une autorisation frontalière en cours de validité ou d’une
 carte de légitimation délivrée par le Département fédéral des affaires étrangères (DFAE).
 
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Dans sa version conforme au JO L 243 du 15.9.2009, p. 1.
+JO L 105 du 13.4.2006, p. 30
+Nouvelle teneur selon le ch. III de l'O du 4 déc. 2009, en vigueur depuis le 1er janv. 2010
+(RO 2009 6413).
+
+3
+
+142.204
 Art. 6
+
+Droit de cité. Etablissement. Séjour
 
 Dispositions en matière de visas pour les passagers d’aéronefs
 en transit
@@ -196,10 +217,6 @@ en transit
 
 Suisse, qui sont titulaires d’un document de voyage valable et voyagent en transit,
 sont libérés de l’obligation de visa:
-
-7
-8
-
 a.
 
 s’ils ne quittent pas la zone de transit;
@@ -213,16 +230,6 @@ c.
 s’ils ont les documents de voyage et les visas nécessaires à l’entrée dans leur
 pays de destination;
 
-JO L 105 du 13.4.2006, p. 30
-Nouvelle teneur selon le ch. III de l'O du 4 déc. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 6413).
-
-3
-
-142.204
-
-Droit de cité. Etablissement. Séjour
-
 d.
 
 s’ils ont un billet d’avion leur permettant de poursuivre leur voyage jusqu’à
@@ -233,36 +240,79 @@ e.
 s’ils ont procédé aux réservations nécessaires à cet effet avant leur arrivée en
 Suisse.
 
-2 En dérogation à l’al. 1, sont soumis à l’obligation de visa:
+2 En dérogation à l’al. 1, sont soumis à l’obligation de visa conformément à l’art. 3,
+al. 1, et à l’annexe IV du code des visas CE12, les ressortissants de l’Afghanistan, du
+Bangladesh, de la République démocratique du Congo, de l’Erythrée, de l’Ethiopie,
+du Ghana, de l’Irak, de l’Iran, du Nigeria, du Pakistan, de la Somalie et du Sri
+Lanka. 13
+2bis Si un grand nombre de ressortissants de certains pays entrent clandestinement en
+Suisse comme passagers d’aéronefs en transit, le Département fédéral de justice et
+police (DFJP) peut introduire une obligation de visa au sens de l’art. 3, al. 2, du code
+des visas CE. 14
+3 Sont exemptés de l’obligation de visa prévue aux al. 2 et 2bis, conformément à
+
+l’art. 3, al. 5, du code des visas CE:
+
+12
+13
+14
+15
+
+4
 
 a.
 
-conformément aux dispositions de l’annexe 3, partie I, ICC9, les ressortissants d’Afghanistan, du Bangladesh, de la République démocratique du
-Congo, d’Erythrée, d’Ethiopie, du Ghana, d’Irak, d’Iran, du Nigeria, du Pakistan, de Somalie et du Sri Lanka.
+les titulaires:
+1. d’un titre de séjour valide délivré par un Etat membre de l’UE ou par un
+Etat lié par l’un des accords d’association à Schengen15 (Etat Schengen),
+2. d’un visa national valide, délivré pour un séjour de plus de trois mois,
+ou
+3. d’un visa valide, valable sur le territoire des Etats Schengen (visa
+Schengen);
 
 b.
 
-conformément aux dispositions de l’annexe 3, partie II, ICC, les ressortissants d’Angola, de Guinée, d’Inde, du Cameroun, du Liban, de la Sierra
-Leone et de la Turquie10.
+les ressortissants d’un pays qui n’est ni membre de l’UE, ni un Etat Schengen, titulaires d’un titre de séjour valide, délivré par Andorre, le Canada, les
+Etats-Unis d’Amérique, le Japon, Monaco ou Saint-Marin, garantissant à son
+titulaire un droit de réadmission absolu (annexe V du code des visas CE);
 
-3 Font exception à l’obligation de visa de l’al. 2:
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Introduit par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Ces accords sont énumérés à l’annexe 1.
 
-a.
+Entrée et octroi de visas
 
-les titulaires d’un passeport officiel, soit notamment d’un passeport diplomatique, de service ou spécial valable délivré par les Etats mentionnés à l’al. 2;
+142.204
 
-b.
+c.
 
-les ressortissants des Etats mentionnés à l’al. 2, qui sont titulaires d’un document de voyage valable et d’une autorisation de séjour valable mentionnée
-à l’annexe 3, partie III des ICC11, délivrés par Andorre, le Canada, les EtatsUnis d’Amérique, le Japon, Monaco, Saint-Marin, un Etat membre de
-l’AELE ou de l’UE;
+les ressortissants des Etats mentionnés à l’al. 2 et titulaires d’un visa valide
+pour un Etat Schengen, un Etat membre de l’EEE, le Canada, les Etats-Unis
+d’Amérique ou le Japon; si, après expiration dudit visa, ces ressortissants
+effectuent leur voyage de retour non pas à partir de l’un de ces pays, mais
+d’un autre Etat tiers, la dérogation à l’obligation de visa de transit aéroportuaire n’est pas applicable;
 
-c.12 les ressortissants des Etats mentionnés à l’al. 2, qui sont titulaires d’un visa
-valide pour un Etat Schengen, un Etat membre de l’EEE ou le Japon, le Canada ou les Etats-Unis d’Amérique; si, après expiration dudit visa, ces ressortissants effectuent leur voyage de retour à partir d’un autre Etat tiers au
-lieu de l’un de ces pays, la dérogation à l’obligation de visa n’est pas applicable.
+d.
+
+les membres de la famille de ressortissants d’un pays membre de l’UE visés
+à l’art. 1, al. 2, let a, du code des visas CE;
+
+e.
+
+les titulaires d’un passeport diplomatique valide délivré par l’un des Etats
+mentionnés à l’al. 2;
+
+f.
+
+les membres d’équipage des avions qui sont ressortissants d’un Etat partie à
+la Convention du 7 décembre 1944 relative à l’aviation civile internationale16.17
 
 Section 3
-Déclaration de prise en charge, assurance-voyage et autres garanties
+Déclaration de prise en charge, assurance médicale de voyage et
+autres garanties18
 Art. 7
 
 Déclaration de prise en charge
@@ -271,24 +321,6 @@ Déclaration de prise en charge
 
 qu’il présente, comme preuve de l’existence de moyens financiers suffisants (art. 2,
 al. 2), une déclaration de prise en charge signée par une personne physique ou morale solvable qui a son domicile ou son siège en Suisse.
-
-9
-10
-11
-12
-
-4
-
-JO C 326 du 22.12.2005, p. 32
-JO 326 C du 22.12.2005, p. 33
-JO C 326 du 22.12.2005, p. 35
-Nouvelle teneur selon le ch. I de l'O du 17 fév. 2010, en vigueur depuis le 18 fév. 2010
-(RO 2010 605).
-
-Entrée et octroi de visas
-
-142.204
-
 2 Lorsqu’un étranger n’est pas soumis à l’obligation de visa et qu’il provient d’un
 
 Etat avec lequel il n’existe pas d’accord sur la libre circulation des personnes, les
@@ -308,17 +340,39 @@ c.
 
 les personnes morales inscrites au registre du commerce.
 
-4 L’ODM établit les formulaires requis selon l’annexe 15 ICC13.
+4 L’ODM tient à disposition les formulaires exigés en vertu de l’art. 14, al. 4, du
 
+code des visas CE19.20
+
+16
+17
+18
+19
+20
+
+RS 0.748.0
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+5
+
+142.204
 Art. 8
+
+Droit de cité. Etablissement. Séjour
 
 Etendue de la prise en charge
 
 1 La déclaration de prise en charge englobe les frais non couverts à la charge de la
 
-collectivité ou de fournisseurs privés de prestations médicales pendant le séjour de
-l’étranger, soit les frais de subsistance, frais de maladie et d’accident compris, ainsi
-que les frais de retour.
+collectivité ou de fournisseurs privés de prestations médicales pendant le séjour en
+Suisse de l’étranger, soit les frais de subsistance, frais de maladie et d’accident
+compris, ainsi que les frais de retour. 21
 2 La déclaration de prise en charge est irrévocable.
 3 L’engagement commence à courir dès la date de l’octroi du visa et prend fin lors-
 
@@ -340,43 +394,28 @@ charge.
 
 nant la déclaration de prise en charge aux autorités concernées notamment aux
 autorités compétentes en matière d’aide sociale.
-Art. 10
+Art. 1022
 
-Assurance-voyage
+Assurance médicale de voyage
 
-1 Le
+1 Le demandeur de visa doit prouver qu’il a souscrit une assurance médicale de
 
-demandeur de visa doit prouver qu’il est titulaire d’une assurance-voyage
-adéquate et valide au sens de la partie V, ch. 1.4 ICC14.
-
-2 Sont exemptés de l’obligation de souscrire une assurance-voyage les demandeurs
-
-de visa au nom desquels l’hôte ou le garant en Suisse a conclu une assurance-voyage
-adéquate.
-
-13
-14
-
-JO C 326 du 22.12.2005, p. 111
-JO L 5 du 9.1.2004, p. 80; JO C 326 du 22.12.2005, p. 11
-
-5
-
-142.204
-
-Droit de cité. Etablissement. Séjour
-
-3 L’autorité peut exempter de l’obligation de souscrire une assurance-voyage:
+voyage adéquate et valide au sens de l’art. 15 du code des visas CE23.
+2 Sont libérés de l’obligation de souscrire une assurance médicale de voyage:
 
 a.
 
-les titulaires d’un passeport officiel, notamment diplomatique, de service ou
-spécial;
+les personnes au nom desquelles l’hôte ou le garant ayant son siège ou son
+domicile en Suisse a souscrit une assurance médicale de voyage adéquate;
 
 b.
 
-d’autres catégories de personnes définies dans le cadre de la coopération
-consulaire locale au sens de la partie VIII ICC15.
+les personnes déjà couvertes par une assurance médicale de voyage souscrite
+dans le cadre professionnel;
+
+c.
+
+les titulaires d’un passeport officiel, notamment d’un passeport diplomatique, de service ou spécial.
 
 Art. 11
 
@@ -384,14 +423,35 @@ Autres garanties
 
 L’étranger peut, avec l’assentiment des autorités compétentes en matière d’autorisation, apporter la preuve qu’il dispose des moyens financiers suffisants (art. 2, al. 2)
 au moyen d’une garantie bancaire établie par une banque suisse ou d’autres garanties similaires.
+21
+22
+23
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+
+Entrée et octroi de visas
 
 Section 4
 
-Délivrance et révocation de visas
+Octroi et révocation de visas24
 
+Art. 11a25
+
+Demande de visa
+
+142.204
+
+Il n’est entré en matière sur une demande de visa que si les conditions prévues à
+l’art. 19, al. 1, du code des visas CE26 sont remplies.
 Art. 12
 
-Conditions
+Conditions d'octroi du visa27
 
 1 Un visa peut être délivré à tout étranger qui satisfait aux conditions d’entrée pré-
 
@@ -400,7 +460,7 @@ vues à l’art. 2.
 
 a.
 
-l’étranger ne présente pas les documents requis pour l’examen de la demande de visa;
+... 28
 
 b.
 
@@ -412,47 +472,66 @@ c.
 il existe des doutes fondés quant à l’identité du requérant ou le but de son
 séjour;
 
-d.
+d.29 la durée de validité du document de voyage est inférieure à celle du séjour
+prévu, y compris le temps nécessaire au voyage de retour; demeure réservé
+le visa exceptionnel délivré au titre de l’art. 2, al. 4;
+e.30 dans le cadre de la procédure de consultation prévue à l’art. 22 du code des
+visas CE31, un Etat Schengen s’oppose à l’octroi du visa;
+f.32 un document de voyage est présenté qui n’est pas reconnu pour l’entrée dans
+tous les Etats de l’espace Schengen;
+g.33 le motif du séjour n’est pas fourni;
+h.34 le demandeur a déjà séjourné pendant trois mois dans un Etat Schengen,
+avec un visa Schengen ou un visa à validité territoriale limitée, sur une
+période de six mois;
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
 
-la durée de validité du document de voyage est inférieure à celle du séjour
-prévu, y compris le temps nécessaire au voyage de retour (art. 13, al. 2, de la
-conv. d’application de l’ac. de Schengen du 19 juin 1990, CAAS16); demeure réservé le visa exceptionnel délivré au titre de l’art. 2, al. 4;
-
-e.17 dans le cadre de la procédure de consultation prévue à l’art. 17, al. 2, CAAS,
-un ou plusieurs Etats de l’espace Schengen s’opposent à la délivrance du visa;
-f.18 un document de voyage est présenté qui n’est pas reconnu pour l’entrée dans
-tous les Etats de l’espace Schengen.
-
-15
-16
-17
-18
-
-6
-
-JO C 326 du 22.12.2005, p. 10 et 11
-JO L 239 du 22.9.2000, p. 19
-Introduite par le ch. III de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6273).
+Anciennement avant l'art. 12. Nouvelle teneur selon le ch. I de l'O du 12 mars 2010,
+en vigueur depuis le 5 avril 2010 (RO 2010 1205).
+Introduit par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Abrogée par le ch. I de l'O du 12 mars 2010, avec effet au 5 avril 2010 (RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Introduite par le ch. III de l'O du 12 déc. 2008 (RO 2008 6273). Nouvelle teneur selon le
+ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010 (RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
 Introduite par le ch. III de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
+Introduite par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Introduite par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
 
-Entrée et octroi de visas
+7
 
 142.204
 
-3 La représentation à l’étranger communique le refus du visa de manière informelle
+Droit de cité. Etablissement. Séjour
 
-au requérant en précisant qu’une décision susceptible de recours peut être exigée de
-l’ODM (art. 54, al. 1).
+i.35 la preuve qu’une assurance médicale de voyage valide a été souscrite n’est
+pas fournie.
+3 En cas de refus du visa, la représentation à l’étranger rend une décision. 36
 4 L’ODM peut, dans les cas mentionnés par l’al. 2 let. e autoriser, dans un cas
 
 d’espèce, l’entrée pour un séjour en Suisse, d’une durée de trois mois au plus, pour
 des raisons humanitaires, pour la sauvegarde d’intérêts nationaux ou en vertu
-d’engagements internationaux.19
+d’engagements internationaux.37
 Art. 13
 
-Forme du visa
+Catégorie et forme du visa38
 
 1 On distingue les catégories de visa suivantes:
 
@@ -462,86 +541,79 @@ visa de transit aéroportuaire (catégorie A);
 
 b.
 
-visa de transit (catégorie B);
+visa Schengen de court séjour n’excédant pas trois mois (catégorie C);
 
 c.
 
-visa de court séjour n’excédant pas 3 mois (catégorie C);
+visa à validité territoriale limitée, de catégorie A ou C;
 
 d.
 
-visa à validité territoriale limitée des catégories B ou C;
+visa délivré à la frontière, de catégorie A ou C;
 
 e.
 
-visa délivré à la frontière des catégories B ou C;
+visa national pour un séjour supérieur à trois mois (catégorie D). 39
 
-f.
+2 L’art. 27 et l’annexe VII du code des visas CE40 fixent la manière de remplir la
 
-visa collectif des catégories A, B ou C;
-
-g.
-
-visas nationaux de séjour supérieur à trois mois (catégorie D).
-
-2 L’établissement du visa est régi par les dispositions de la partie VI et des annexes 8
-
-et 13 ICC20.
+vignette-visa. 41
 3 L’ODM
 
 met à disposition les feuillets requis selon le Règlement (CE)
-n° 333/200221.
+n° 333/200242.
 Art. 14
 
 Procédure d’octroi des visas
 
 La procédure d’octroi des visas et la détermination de la compétence pour établir le
 visa sont régies par:
+a.43 les art. 18 et 25 de la convention d’application de l’accord de Schengen entre
+les gouvernements des Etats de l’Union économique Benelux, de la République fédérale d’Allemagne et de la République française relatif à la
 
-19
-20
-21
-22
-23
-24
-25
+35
+36
+37
+38
+39
+40
+41
+42
+43
 
-a.
+8
 
-les art. 12 à 18 CAAS22;
-
-b.
-
-les dispositions pertinentes des ICC23;
-
-c.
-
-l’art. 5, al. 4, let. b, du code frontières Schengen24;
-
-d.
-
-le Règlement (CE) n° 415/200325;
-
-e.
-
-les dispositions pertinentes de la présente ordonnance.
-
+Introduite par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
 Introduit par le ch. III de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6273).
-JO C 326 du 22.12.2005, pp. 15, 69 et 90
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
 Règlement (CE) no 333/2002 du Conseil du 18 fév. 2002 (JO L 53 du 23.2.2002, p. 4)
-JO L 239 du 22.9.2000, p. 19
-JO C 326 du 22.12.2005, p. 1
-JO L 105 du 13.4.2006, p. 6
-Règlement (CE) no 415/2003 du Conseil du 27 fév. 2003 relatif à l’octroi de visas à la
-frontière, y compris aux marins en transit (JO L 64 du 7.3.2003, p. 1)
+Nouvelle teneur selon le ch. I de l'O du 31 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1449).
 
-7
+Entrée et octroi de visas
 
 142.204
-Art. 15
 
-Droit de cité. Etablissement. Séjour
+suppression graduelle des contrôles aux frontières communes, signée le
+19 juin 199044;
+b.45 les art. 4 à 36 du code des visas CE46;
+c.47 l’art. 5, al. 4, let. b, du code frontière Schengen48;
+d.
+
+... 49
+
+e.50 les art. 12 à 19 et 27 à 35 de la présente ordonnance.
+Art. 15
 
 Octroi du visa
 
@@ -549,6 +621,15 @@ Octroi du visa
 
 délivrer des visas de leur propre chef pour des séjours non soumis à autorisation, de
 trois mois au plus, effectués aux fins suivantes:
+
+44
+45
+46
+47
+48
+49
+50
+
 a.
 
 tourisme;
@@ -593,6 +674,24 @@ j.
 
 un ou plusieurs transits et transit aéroportuaire.
 
+JO L 239 du 22.9.2000, p. 19; convention modifiée en dernier lieu par le règlement (UE)
+no 265/2010, JO L 85 du 31.3.2010, p. 1
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 2, al. 1.
+Abrogée par le ch. I de l'O du 12 mars 2010, avec effet au 5 avril 2010 (RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+9
+
+142.204
+
+Droit de cité. Etablissement. Séjour
+
 2 Les cantons peuvent donner un avis préalable concernant les demandes de visa
 
 relevant de l’al. 1. L’ODM détermine dans quels cas la représentation à l’étranger
@@ -610,21 +709,10 @@ si le but du séjour est autre que ceux énoncés à l’al. 1, et ceci indépen
 
 4 La représentation à l’étranger ne délivre un visa exceptionnel au titre de l’art. 2,
 
-al. 4, qu’avec l’autorisation de l’ODM. Celui-ci fait en sorte que les autres Etats liés
-par un des accords d’association à Schengen (Etats Schengen) en soient avertis
-(art. 16 CAAS26).
-
-26
-
-8
-
-JO L 239 du 22.9.2000, p. 19
-
-Entrée et octroi de visas
-
+al. 4, qu’avec l’autorisation de l’ODM ou du DFAE. L’une ou l’autre de ces deux
+autorités fait en sorte que les autres Etats Schengen en soient avertis (art. 25, al. 4,
+du code des visas CE51).52
 Art. 16
-
-142.204
 
 Caractère contraignant du but du séjour
 
@@ -637,20 +725,42 @@ Durée de validité et durée du séjour
 1 La durée de validité du visa est fixée en fonction des besoins du requérant et de la
 
 durée de validité de son document de voyage.
-2 La durée de validité des visas valables sur le territoire des Etats Schengen (visas
+2 La durée de validité des visas Schengen est fixée conformément aux art. 24 et 26,
 
-Schengen) est fixée selon les dispositions de la partie V, ch. 2, ICC27; elle est de
-cinq ans au plus. Lorsque le visa est octroyé pour la première fois, sa durée de
-validité est de six mois au plus, sauf dans les cas particuliers dûment motivés. Durant la période de validité du visa, le demandeur peut, conformément à l’art. 11
-CAAS28, séjourner dans l’espace Schengen au maximum trois mois, à compter de la
-première entrée, sur une période de six mois.
+al. 2 et 3, du code des visas CE53; elle est de cinq ans au plus. Lorsque le visa est
+délivré pour la première fois, sa durée de validité est de six mois au plus, sauf dans
+les cas particuliers dûment motivés. Le visa peut être délivré en vue d’une ou plusieurs entrées. 54
+3 Pour le titulaire d’un visa Schengen, la durée de séjour est de trois mois au plus,
+
+sur une période de six mois à compter de la première entrée dans un Etat Schengen.55
 Art. 18
 
 Visa de retour
 
 L’ODM et, sur ses directives, les autorités cantonales compétentes en matière
 d’étrangers peuvent, dans des cas particuliers, octroyer un visa de retour à des étrangers dont les conditions de résidence en Suisse ne sont pas réglées par une autorisation de séjour ou d’établissement.
+51
+52
+53
+54
+55
+
+10
+
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Introduit par le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+Entrée et octroi de visas
+
 Art. 19
+
+142.204
 
 Révocation du visa
 
@@ -673,28 +783,12 @@ lorsque le titulaire du visa est inscrit aux fins de non-admission dans le syst�
 soit titulaire d’un visa ou d’un visa de retour octroyé par un Etat Schengen et
 ne transite par la Suisse pour se rendre sur le territoire de cet Etat.
 
-2 L’autorité compétente pour le contrôle des conditions d’entrée à la frontière infor-
+2 En cas de révocation du visa, l’autorité compétente pour le contrôle des conditions
 
-me la personne concernée de la révocation du visa de manière informelle. Elle
-signale à l’intéressé qu’une décision susceptible de recours peut être exigée auprès
-de l’ODM (art. 54, al. 1).
-3 Si
+d’entrée rend sa décision. 56
+3 Si le visa révoqué n’a pas été délivré par la Suisse, l’ODM informe l’Etat Schen-
 
-le visa révoqué n’a pas été délivré par la Suisse, l’ODM informe l’EtatSchengen qui l’a délivré de la révocation (annexe 14 ICC)29.
-
-27
-28
-29
-
-JO C 326 du 22.12.2005, p. 1
-JO L 239 du 22.9.2000, p. 19
-JO C 326 du 22.12.2005, p. 109
-
-9
-
-142.204
-
-Droit de cité. Etablissement. Séjour
+gen qui l’a délivré de la révocation (art. 34, al. 1, du code des visas CE57).58
 
 Section 5
 
@@ -704,7 +798,7 @@ Art. 20
 
 Franchissement de la frontière
 
-L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen30. Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes31 et
+L’entrée en Suisse et la sortie de Suisse sont régies par le code frontières Schengen59. Sont réservées les dispositions de la loi du 18 mars 2005 sur les douanes60 et
 les dispositions d’exécution y relatives.
 Art. 21
 
@@ -717,23 +811,45 @@ l’Office fédéral de l’aviation civile, les frontières extérieures Scheng
 2 Les contrôles d’identité aux frontières extérieures Schengen lors de l’entrée et la
 
 sortie de Suisse par les voies terrestre et aérienne sont régis par l’annexe VI, ch. 1 et
-2, du code frontières Schengen32.
+2, du code frontières Schengen61.
 3 L’entrée
 
 par un aérodrome, qui n’est pas désigné comme frontière extérieure
 Schengen, nécessite l’obtention préalable d’une autorisation délivrée par l’autorité
 habilitée à effectuer les vérifications sur les personnes à l’aérodrome concerné.
+
+56
+57
+58
+59
+60
+61
+
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+JO L 105 du 13.4.2006, p. 5
+RS 631.0
+JO L 105 du 13.4.2006, p. 24
+
+11
+
+142.204
 Art. 22
+
+Droit de cité. Etablissement. Séjour
 
 Réintroduction des contrôles aux frontières intérieures
 
-1 Lorsque les conditions prévues à l’art. 23, al. 1, du code frontières Schengen33 sont
+1 Lorsque les conditions prévues à l’art. 23, al. 1, du code frontières Schengen62 sont
 
 remplies, le Conseil fédéral décide de la réintroduction des contrôles aux frontières
 intérieures.
-2 En cas d’urgence, le Département fédéral de justice et police (DFJP) ordonne les
-mesures immédiates nécessaires en vue de réintroduire les contrôles aux frontières.
-Il en informe aussitôt le Conseil fédéral.
+2 En cas d’urgence, le DFJP ordonne les mesures immédiates nécessaires en vue de
+
+réintroduire les contrôles aux frontières. Il en informe aussitôt le Conseil fédéral. 63
 3 Les contrôles aux frontières intérieures sont exécutés par le Corps des gardes-
 
 frontière en accord avec les cantons frontaliers.
@@ -748,28 +864,10 @@ intérieures.
 
 dans le cadre de ses tâches ordinaires, soit en application des accords conclus entre
 le Département fédéral des finances et les cantons (art. 9, al. 2, LEtr et art. 97 de la
-loi du 18 mars 2005 sur les douanes34).
+loi du 18 mars 2005 sur les douanes64).
 3 L’ODM peut habiliter les organes de contrôle à la frontière à établir et à notifier la
 
 décision de refus d’entrée visée à l’art. 65, al. 2, LEtr.
-30
-31
-32
-33
-34
-
-10
-
-JO L 105 du 13.4.2006, p. 5
-RS 631.0
-JO L 105 du 13.4.2006, p. 24
-JO L 105 du 13.4.2006, p. 12
-RS 631.0
-
-Entrée et octroi de visas
-
-142.204
-
 4 Les cantons peuvent habiliter le Corps des gardes-frontière à établir et à notifier la
 
 décision de renvoi informel visée à l’art. 64, al. 2, LEtr.
@@ -792,6 +890,22 @@ Etendue du devoir de diligence
 1 Sont réputées mesures que l’on peut attendre des entreprises de transport aérien,
 
 routier, fluvial ou lacustre (entreprises de transport) en vertu de l’art. 92, al. 2, LEtr:
+
+62
+63
+64
+
+12
+
+JO L 105 du 13.4.2006, p. 12
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+RS 631.0
+
+Entrée et octroi de visas
+
+142.204
+
 a.
 
 le contrôle de la validité des documents de voyage et du visa avant le départ;
@@ -843,11 +957,6 @@ e.
 
 l’introduction de forfaits couvrant les frais de procédure en lieu et place des
 frais d’assistance et de subsistance selon l’art. 93 LEtr;
-11
-
-142.204
-
-Droit de cité. Etablissement. Séjour
 
 f.
 
@@ -865,6 +974,12 @@ sa charge les frais d’assistance et de subsistance des passagers selon l’art
 En cas de violation de peu de gravité du devoir de diligence par l’entreprise de
 transport, l’amende visées à l’art. 120a LEtr est comprise dans le forfait selon l’al. 1,
 let. e.
+
+13
+
+142.204
+
+Droit de cité. Etablissement. Séjour
 
 Section 7
 
@@ -898,31 +1013,40 @@ Représentations suisses à l’étranger
 1 Les représentations à l’étranger sont compétentes pour l’établissement des visas
 
 conformément à l’art. 15.
-2 Dans les cas prévus à l’art. 17, al. 2, CAAS35, en relation avec l’annexe V ICC36,
+2 Afin de coordonner la pratique dans la procédure d’octroi des visas et, en particu-
 
-ou par les directives de l’ODM (art. 15, al. 2), la représentation à l’étranger soumet
-la demande de visa selon l’art. 15, al. 1, à l’ODM pour décision.
-
-35
-36
-
-12
-
-JO L 239 du 22.9.2000, p. 19
-JO C 326 du 22.12.2005, p. 60
-
-Entrée et octroi de visas
-
-Art. 29
-
-142.204
+lier, de préserver la sécurité et l’ordre publics et de sauvegarder la sûreté intérieure
+et extérieure de la Suisse, l’ODM peut édicter des directives fixant quelles demandes
+de visa les représentations suisses à l’étranger doivent soumettre aux autorités compétentes pour décision. 65
+Art. 2966
 
 Autorités compétentes pour l’examen des conditions d’entrée
 
-Les autorités compétentes pour l’examen des conditions d’entrée peuvent, à titre
-exceptionnel, et conformément aux directives ODM, délivrer des visas de leur
-propre compétence en application du Règlement (CE) N° 415/200337.
+1 Les autorités compétentes pour l’examen des conditions d’entrée peuvent, à titre
+
+exceptionnel, délivrer des visas de leur propre compétence conformément aux directives de l’ODM et en vertu des art. 35 et 36 ainsi que de l’Annexe IX du code des
+visas CE67.
+2 En cas de refus d’une demande de visa déposée lors de l’entrée en vertu de l’al. 1,
+
+l’autorité compétente pour l’examen des conditions d’entrée rend une décision.
+
+65
+66
+67
+
+14
+
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+
+Entrée et octroi de visas
+
 Art. 30
+
+142.204
 
 DFAE
 
@@ -941,7 +1065,7 @@ c.
 
 les personnes qui jouissent de privilèges, d’immunités et de facilités en vertu
 du droit international ou conformément à l’art. 2, al. 2, de la loi du 22 juin
-2007 sur l’Etat hôte38.
+2007 sur l’Etat hôte68.
 
 Art. 31
 
@@ -977,52 +1101,55 @@ d.
 
 les autorités cantonales compétentes en matière d’étrangers;
 
-e.39 le Service de renseignement de la Confédération.
+e.69 le Service de renseignement de la Confédération.
+2 Lorsqu’un Etat lié par l’un des accords d’association à Schengen demande une
 
-37
-38
-39
+consultation (art. 22 du code des visas CE70), la représentation à l’étranger compétente envoie la demande de visa à l’ODM. Celui-ci la transmet à l’autorité étrangère
+compétente. La procédure est régie par l’art. 22 du code des visas CE. 71
+3 Dans les cas prévus aux art. 31 et 34 du code des visas CE, l’ODM informe les
 
-Règlement (CE) no 415/2003 Conseil du 27 fév. 2003 relatif à l’octroi de visas à la
-frontière, y compris aux marins en transit (JO L 64 du 07.3.2003, p. 1)
+autres Etats Schengen. 72
+
+68
+69
+70
+71
+72
+
 RS 192.12
-Introduite par le ch. II 6 de l'annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Introduite par le ch. II 6 de l'annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
 
-13
+15
 
 142.204
+Art. 33
 
 Droit de cité. Etablissement. Séjour
 
-2 Lorsqu’un Etat lié par un des accords d’association à Schengen demande une
-
-consultation (art. 17, al. 2, CAAS40 en relation avec l’annexe V ICC41, et art. 25
-CAAS), la représentation à l’étranger compétente envoie la demande de visa à
-l’ODM. Celui-ci la transmet à l’autorité étrangère compétente. La procédure est
-régie par la partie V, ch. 2.3, ICC42.
-3 Dans les cas prévus dans l’annexe 14 ICC43, l’ODM informe les autres Etats liés
-par un des accords d’association à Schengen.
-
-Art. 33
-
 Représentation dans le cadre de la procédure d’octroi du visa
 
-1 La représentation dans le cadre de la procédure d’octroi du visa entre les représen-
+1 La représentation dans le cadre de la procédure d’octroi des visas entre les repré-
 
-tations à l’étranger des parties contractantes de l’accord d’association à Schengen est
-régie par l’art. 12, al. 2 et 3 CAAS44 et par la partie II, ch. 1.2 et 2.3 ICC45. Sont
-réservés les accords bilatéraux particuliers.
+sentations à l’étranger des parties contractantes de l’accord d’association à Schengen
+est régie par les art. 5, al. 4, et 8 du code des visas CE73. Sont réservés les accords
+bilatéraux particuliers. 74
 2 Le DFAE peut, en accord avec le DFJP, conclure avec les Etats-Schengen des
 
 accords portant sur la représentation réciproque dans le cadre de la procédure
 d’octroi de visas. Il tient compte des obligations découlant du droit international
-ainsi que de l’ensemble des relations que la Suisse entretient avec les Etats concernés.46
-Art. 34
+ainsi que de l’ensemble des relations que la Suisse entretient avec les Etats concernés.75
+Art. 3476
 
 Coopération consulaire sur place
 
-Dans le cadre de la procédure d’octroi du visa, la coopération consulaire entre les
-représentations à l’étranger des Etats-Schengen est régie par la partie VIII ICC47.
+Dans le cadre de la procédure d’octroi des visas, la coopération consulaire entre les
+représentations à l’étranger des Etats Schengen est régie par l’art. 48 du code des
+visas CE77.
 Art. 35
 
 Coopération entre les autorités suisses compétentes
@@ -1040,46 +1167,42 @@ Contrôle automatisé à la frontière
 
 l’aéroport, les autorités responsables du contrôle à la frontière peuvent procéder à un
 contrôle automatisé à la frontière.
-40
-41
-42
-43
-44
-45
-46
-47
-
-14
-
-JO L 239 du 22.9.2000, p. 19
-JO C 326 du 22.12.2005, p. 60
-JO C 326 du 22.12.2005, p. 12
-JO C 326 du 22.12.2005, p. 108
-JO L 239 du 22.9.2000, p. 19
-JO C 326 du 22.12.2005, pp. 7 et 8
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er déc. 2009
-(RO 2009 5097).
-JO C 326 du 22.12.2005, p. 19
-
-Entrée et octroi de visas
-
-142.204
-
 2 En cas de contrôle automatisé à la frontière:
 
 a.
+
+73
+74
+75
+76
+77
+
+16
 
 les données biométriques des participants enregistrées dans le passeport
 biométrique ou sur une carte de participant sont comparées aux caractéristiques biométriques du voyageur lors de l’entrée en Suisse et de la sortie de
 Suisse;
 
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er déc. 2009
+(RO 2009 5097).
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+
+Entrée et octroi de visas
+
 b.
+
+142.204
 
 les données personnelles des participants sont contrôlées au moyen du système de recherches informatisées de police (RIPOL) visé à l’art. 1, de
 l’ordonnance du 15 octobre 2008 sur le système de recherches informatisées
-de police48 et du Système d’Information Schengen (SIS) conformément à
+de police78 et du Système d’Information Schengen (SIS) conformément à
 l’ordonnance du 7 mai 2008 sur la partie nationale du Système d’information
-Schengen (N-SIS) et sur le bureau SIRENE49.
+Schengen (N-SIS) et sur le bureau SIRENE79.
 
 3 Si la personne concernée fait l’objet d’un signalement dans le RIPOL ou le SIS,
 
@@ -1094,8 +1217,8 @@ Participation au contrôle automatisé à la frontière
 a.
 
 ont la nationalité suisse ou peuvent se prévaloir des droits découlant de l’
-Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes50 ou de la Convention du 4 janvier 1960 instituant
-l’Association européenne de Libre-Echange51;
+Accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes80 ou de la Convention du 4 janvier 1960 instituant
+l’Association européenne de Libre-Echange81;
 
 b.
 
@@ -1127,25 +1250,26 @@ Carte de participant
 1 Les personnes enregistrées dans le système d’information visé à l’art. 39 reçoivent
 
 une carte de participant au contrôle automatisé à la frontière.
-48
-49
-50
-51
+2 Afin d’établir la carte de participant au contrôle automatisé à la frontière, les
+
+autorités compétentes en matière de contrôle peuvent relever les données biométriques suivantes:
+
+78
+79
+80
+81
 
 RS 361.0
 RS 362.0
 RS 0.142.112.681
 RS 0.632.31
 
-15
+17
 
 142.204
 
 Droit de cité. Etablissement. Séjour
 
-2 Afin d’établir la carte de participant au contrôle automatisé à la frontière, les
-
-autorités compétentes en matière de contrôle peuvent relever les données biométriques suivantes:
 a.
 
 empreintes digitales;
@@ -1231,18 +1355,18 @@ Communication de données
 
 faisant l’objet d’un signalement ou dont le passeport est signalé dans le RIPOL ou le
 SIS peuvent être communiquées à l’autorité qui a diffusé le signalement.
-
-16
-
-Entrée et octroi de visas
-
-142.204
-
 2 L’autorité responsable du contrôle à la frontière peut informer l’exploitant de
 
 l’aéroport ou un tiers mandaté par lui quelles sont les personnes enregistrées dans le
 système d’information en vertu de l’art. 39.
+
+18
+
+Entrée et octroi de visas
+
 Art. 41
+
+142.204
 
 Responsabilité et effacement des données
 
@@ -1275,7 +1399,7 @@ protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la loi fédérale du 19 juin 1992 sur la protection des données
-(LPD)52 est applicable.
+(LPD)82 est applicable.
 3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
 
 identité et présenter une demande écrite à l’autorité responsable du contrôle à la
@@ -1291,28 +1415,27 @@ l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
 de protection adéquat, la sécurité des données est régie par l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données53, la section consacrée à
+1993 relative à la loi fédérale sur la protection des données83, la section consacrée à
 la sécurité informatique de l’ordonnance du 26 septembre 2003 sur l’informatique et
-la télécommunication dans l’administration fédérale54, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
+la télécommunication dans l’administration fédérale84, ainsi que par les recommandations de l’Unité de stratégie informatique de la Confédération.
+3 Les autorités compétentes prennent, dans leurs domaines respectifs, les mesures
 
-52
-53
-54
+organisationnelles et techniques propres à assurer la sécurité des données personnelles.
+
+82
+83
+84
 
 RS 235.1
 RS 235.11
 RS 172.010.58
 
-17
+19
 
 142.204
+Art. 44
 
 Droit de cité. Etablissement. Séjour
-
-3 Les autorités compétentes prennent, dans leurs domaines respectifs, les mesures
-
-organisationnelles et techniques propres à assurer la sécurité des données personnelles.
-Art. 44
 
 Statistique et analyse des données
 
@@ -1322,7 +1445,7 @@ données contenues dans le système d’information est régi par la loi cantona
 protection des données applicable à l’aéroport.
 2 Si les dispositions cantonales de protection des données n’assurent pas un niveau
 
-de protection adéquat, la LPD55 est applicable.
+de protection adéquat, la LPD85 est applicable.
 3 Les données doivent être traitées de manière à exclure toute identification de la
 
 personne concernée.
@@ -1381,21 +1504,21 @@ le lieu, la date et l’heure de la saisie.
 2 Le système de reconnaissance mesure des éléments du visage à partir de la photo-
 
 graphie faciale et enregistre les données biométriques recueillies.
+3 Les données visées à l’al. 1, let. a à f, sont extraites des documents de voyage et de
 
-55
+vol. Lorsqu’elles ne peuvent être tirées de ces documents, on se référera aux déclarations de la personne concernée.
 
-18
+85
+
+20
 
 RS 235.1
 
 Entrée et octroi de visas
 
-142.204
-
-3 Les données visées à l’al. 1, let. a à f, sont extraites des documents de voyage et de
-
-vol. Lorsqu’elles ne peuvent être tirées de ces documents, on se référera aux déclarations de la personne concernée.
 Art. 47
+
+142.204
 
 Conditions de la saisie des données
 
@@ -1451,12 +1574,7 @@ c.
 
 les représentations suisses à l’étranger.
 
-19
-
-142.204
 Art. 51
-
-Droit de cité. Etablissement. Séjour
 
 Effacement des données
 
@@ -1471,7 +1589,12 @@ effacées dès l’entrée en force de la décision ou dès la suspension de la 
 
 raison avec la photographie initiale, et les données biométriques y relatives doivent
 être détruites immédiatement après la consultation des données.
+21
+
+142.204
 Art. 52
+
+Droit de cité. Etablissement. Séjour
 
 Responsabilité
 
@@ -1491,9 +1614,10 @@ Section 11
 Voies de droit
 
 Art. 54
-1 Sur demande du requérant, l’ODM rend une décision soumise au prélèvement d’un
+1 Les décisions visées aux art. 12, al. 3, 19, al. 2, et 29, al. 2, sont rendues au nom de
 
-émolument en cas de refus ou d’annulation du visa.
+l’ODM (art. 27) ou du DFAE (art. 30) au moyen du formulaire type prévu à
+l’annexe VI du code des visa CE86.87
 2 Lorsque l’entrée en Suisse est refusée à l’aéroport dans le cadre de l’examen des
 
 conditions d’entrée, l’ODM rend une décision susceptible de recours conformément
@@ -1510,26 +1634,31 @@ Art. 55
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa56 est abrogée.
-
-56
-
-20
-
-[RO 2007 5537 6657 annexe ch. 3]
-
-Entrée et octroi de visas
-
+L’ordonnance du 24 octobre 2007 sur la procédure d’entrée et de visa88 est abrogée.
 Art. 56
-
-142.204
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté intérieure57 est modifiée comme suit:
-Annexe 1, ch. 4, let. b, 2e tiret
-…
+…89
+
+86
+87
+88
+89
+
+22
+
+Cf. note de bas de page relative à l’art. 5, al. 1, let. a.
+Nouvelle teneur selon le ch. I de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+[RO 2007 5537 6657 annexe ch. 3]
+La modification peut être consultée au RO 2008 5441.
+
+Entrée et octroi de visas
+
 Art. 57
+
+142.204
 
 Disposition transitoire
 
@@ -1541,13 +1670,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 décembre 2008.
 
-57
-
-[RO 2001 1829, 2003 3971 art. 20, 2004 4813 annexe ch. 1, 2005 5601, 2006 919 3711,
-2008 4943 ch. I 1 5747 annexe ch. 1 6305 annexe ch. 2, 2009 5093 . RO 2009 6937
-annexe 4 ch. I let. a]
-
-21
+23
 
 142.204
 
@@ -1559,25 +1682,25 @@ Annexe 1
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-58
-59
-60
-61
-62
+90
+91
+92
+93
+94
 
-22
+24
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
 suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)58;
+Schengen (AAS)90;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs59;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs91;
 
 c.
 
@@ -1585,19 +1708,19 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège60;
+d’asile introduite en Suisse, en Islande ou en Norvège92;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne61;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne93;
 
 e.
 
 Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Confédération suisse et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen62.
+au développement de l’acquis de Schengen94.
 
 RS 0.362.31
 RS 0.362.1
