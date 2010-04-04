@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20081212-fr-pdf-a.pdf"
+version: "2010-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20100405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20100405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la loi sur les étrangers
 142.209
 
 (Tarif des émoluments LEtr, Oem-LEtr)
-du 24 octobre 2007 (Etat le 12 décembre 2008)
+du 24 octobre 2007 (Etat le 5 avril 2010)
 
 Le Conseil fédéral,
 vu l’art. 123, al. 2, de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -316,8 +316,6 @@ Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), 
 depuis le 12 déc. 2008 (RO 2008 5421).
 RS 142.201
 
-142.209
-
 Tarif des émoluments LEtr
 
 Section 4
@@ -328,54 +326,53 @@ Art. 1212
 
 Emoluments
 
+142.209
+
 1 Le montant des émoluments est fixé en francs suisses et correspond aux montants
 
 en euros suivants:
 a.
 
-Euro
-
-pour une demande de visa de catégorie A, B ou C (art. 13, al. 1 de
-l’O du 22 oct. 2008 sur l’entrée et l’octroi de visas, OEV13) traitée
-par une représentation diplomatique ou consulaire suisse, indépendamment de la durée de validité
-
-60
-
-pour un visa exceptionnel de catégorie B ou C délivré par un poste
-frontière suisse
-
-60
-
-pour un visa national de catégorie D ou des catégories D et C délivré par une représentation diplomatique ou consulaire
-
-60
-
-d.
-
-pour un visa de catégorie D ou des catégories D et C délivré en
-Suisse par l’ODM ou les autorités cantonales compétentes en
-matière d’étrangers
-
-60
-
-e.
-
-pour un visa collectif
-
 b.
 c.
+d.
+
+Euro
+
+pour une demande de visa de catégorie A, C ou D (art. 13, al. 1, de
+l’ordonnance du 22 octobre 2008 sur l’entrée et l’octroi de visas13),
+traitée par une représentation diplomatique ou consulaire suisse, indépendamment de la durée de validité
 
 60
-plus 1 par
-personne
+
+pour un visa de catégorie A ou C délivré par un poste frontière suisse à une frontière extérieure
+
+60
+
+pour un visa de catégorie C ou D délivré en Suisse par l’ODM ou
+par les autorités cantonales compétentes en matière d’étrangers
+
+60
+
+pour un visa pour enfant de 6 ans et plus mais de moins de 12 ans
+
+35
+14
 
 2 L’ODM ou le DFAE, dans le cadre de sa compétence en matière de visa, peut,
 
-dans certains cas, réduire ou supprimer les émoluments lorsque des intérêts nationaux ou la réciprocité le justifient.
-3 L’ODM peut prélever un émolument lorsqu’il refuse un visa en rendant une déci-
+dans certains cas, réduire ou supprimer les émoluments:
+a.
 
-sion formelle. L’émolument est calculé en fonction du travail effectué. Les montants
-maximums prévus à l’al. 1 ne doivent pas être dépassés.
+afin de protéger des intérêts culturels ou sportifs, des intérêts en matière de
+politique extérieure, de politique du développement ou d’autres domaines
+d’intérêt public essentiels pour la Suisse, ou
+
+b.
+
+pour des raisons humanitaires. 15
+
+3 ... 16
 4 Sont réservés les émoluments prévus dans les accords internationaux.
 5 Lorsqu’un visa est délivré par une autorité cantonale, la moitié de l’émolument est
 
@@ -386,29 +383,35 @@ Visas délivrés gratuitement
 
 1 Les visas sont délivrés gratuitement aux étrangers suivants:
 
+a.
+
 12
 13
 14
-
-a.
+15
+16
 
 enfants de moins de 6 ans;
-
-b.
-
-personnes qui se rendent en mission officielle en Suisse, y compris les personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
-l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte14;
 
 Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
 RS 142.204
-RS 192.12
+Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Abrogé par le ch. II de l'O du 12 mars 2010, avec effet au 5 avril 2010 (RO 2010 1205).
 
 5
 
 142.209
 
 Droit de cité. Etablissement. Séjour
+
+b.
+
+personnes qui se rendent en mission officielle en Suisse, y compris les personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
+l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte17;
 
 c.
 
@@ -423,8 +426,10 @@ pour un voyage à des fins d’études ou de formation;
 e.
 
 chercheurs ressortissants de pays tiers pour lesquels la recommandation
-2005/761/CE15 est applicable;
+2005/761/CE18 est applicable;
 
+ebis. 19 représentants d’organisations à but non lucratif âgés de 25 ans au plus participant à des manifestations organisées par des organisations à but non
+lucratif;
 f.
 
 boursiers des Ecoles polytechniques fédérales, de la Commission fédérale
@@ -461,7 +466,30 @@ m. les membres de la famille d'un ressortissant de l’Union européenne ou de
 l’AELE suivants:
 1. son conjoint et leurs descendants de moins de 21 ans ou à charge,
 2. ses ascendants et ceux de son conjoint qui sont à charge,
-3. dans le cas d'un étudiant, son conjoint et leurs enfants à charge.16
+3. dans le cas d'un étudiant, son conjoint et leurs enfants à charge.20
+
+17
+18
+
+19
+20
+
+6
+
+RS 192.12
+Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
+la délivrance par les Etats membres de visas uniformes de court séjour pour les
+chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans
+la Communauté (JO L 289 du 3.11.2005, p. 23).
+Introduite par le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+
+Tarif des émoluments LEtr
+
+142.209
+
 2 Après entente avec le DFAE, l’ODM peut assujettir à l’émolument les titulaires de
 passeports officiels lorsque ces derniers ont été:
 
@@ -476,24 +504,7 @@ gens, ne correspondent pas à ce type de passeports.
 
 3 La libération des émoluments qui est prévue dans des accords internationaux est
 
-réservée.17
-15
-
-16
-17
-
-6
-
-Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
-la délivrance par les Etats membres de visas uniformes de court séjour pour les
-chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans
-la Communauté (JO L 289 du 3.11.2005, p. 23).
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
-
-Tarif des émoluments LEtr
+réservée.21
 
 Section 5
 
@@ -503,18 +514,19 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-142.209
-
 L’ordonnance du 20 mai 1987 sur les émoluments perçus en application de la loi
-fédérale sur le séjour et l’établissement des étrangers18 est abrogée.
+fédérale sur le séjour et l’établissement des étrangers22 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-18
+21
+22
 
+Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5421).
 [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2, 2004 1569
 ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
 
@@ -524,32 +536,31 @@ ch. II 4, 2006 1945 annexe 3 ch. 3 3363 4869 ch. I 1]
 
 Droit de cité. Etablissement. Séjour
 
-Annexe19
+Annexe23
 (art. 1, al. 2)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-19
-20
-21
-22
 23
 24
+25
+26
+27
+28
 
 8
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)20;
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Schengen (AAS)24;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs21;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs25;
 
 c.
 
@@ -557,13 +568,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège22;
+d’asile introduite en Suisse, en Islande ou en Norvège26;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne23;
+instituant la Communauté européenne27;
 
 e.
 
@@ -571,12 +582,12 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Confédération suisse et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre l’Union européenne, la Communauté européenne et la Confédération suisse sur
 l’association de la Confédération suisse à la mise en œuvre, à l’application et
-au développement de l’acquis de Schengen24.
+au développement de l’acquis de Schengen28.
 
 Introduite par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1; pas encore publié.
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311; pas encore publié.
