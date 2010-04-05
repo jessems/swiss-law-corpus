@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Secondo Protocollo addizionale dell' 8 novembre 2001 alla Convenzione europea di assistenza giudiziaria in materia penale"
 lang: "it"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20070307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20070307-it-pdf-a.pdf"
+version: "2010-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20100406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20100406-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 19 marzo 20042
 Strumento di ratifica depositato dalla Svizzera il 4 ottobre 2004
 Entrato in vigore per la Svizzera il 1° febbraio 2005
 
-(Stato 1° maggio 2007)
+(Stato 6 aprile 2010)
 
 Gli Stati membri del Consiglio d’Europa,
 firmatari del presente Protocollo,
@@ -110,7 +110,7 @@ Il trasferimento può essere rifiutato:
 
 2
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -200,7 +200,7 @@ presente Convenzione o dell’articolo 11 della presente Convenzione;
 
 4
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -292,7 +292,7 @@ svolta l’audizione. Questo documento è trasmesso dall’autorità competente 
 Parte richiesta all’autorità competente della Parte richiedente.
 6
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -385,7 +385,7 @@ termine entro il quale deve essere ritrasferita nel territorio della Parte richi
 
 8
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -480,7 +480,7 @@ se l’autorizzazione non è stata ottenuta entro cinque ore dall’attraversame
 confine.
 10
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -608,7 +608,7 @@ falsa identità.
 4. Ogni Parte, al momento della firma o del deposito dello strumento di ratificazione, accettazione, approvazione o adesione, indica, mediante dichiarazione trasmessa
 12
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -697,7 +697,7 @@ altrimenti.
 
 14
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 Art. 21
 
@@ -803,7 +803,7 @@ dell’articolo 26 paragrafo 3 della Convenzione.
 
 16
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 Art. 29
 
@@ -901,7 +901,7 @@ adesione;
 
 18
 
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
 
 0.351.12
 
@@ -922,36 +922,49 @@ d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmette copia c
 
 Assistenza giudiziaria
 
-Campo d'applicazione il 1° maggio 20078
+Campo d'applicazione il 6 aprile 20108
 Stati partecipanti
 
 Ratifica
+Adesione (A)
 
 Albania
+Belgio*
+Bosnia ed Erzegovina*
 Bulgaria*
 Ceca, Repubblica*
+Croazia*
 Danimarca*
 Estonia*
 Israele*
 Lettonia*
 Lituania*
+Macedonia*
+Montenegro*
 Polonia*
 Portogallo*
 Romania*
+Serbia*
 Slovacchia*
 Svizzera*
 
 20 giugno
+9 marzo
+7 novembre
 11 maggio
 1° marzo
+28 marzo
 15 gennaio
 9 settembre
 20 marzo
 30 marzo
 6 aprile
+16 dicembre
+20 ottobre
 9 ottobre
 16 gennaio
 29 novembre
+26 aprile
 11 gennaio
 4 ottobre
 
@@ -960,52 +973,70 @@ Svizzera*
 Entrata in vigore
 
 2002
+2009
+2007
 2004
 2006
+2007
 2003
 2004
 2006 A
 2004
 2004
+2008
+2008
 2003
 2007
 2004
+2007
 2005
 2004
 
 1° febbraio
+1° luglio
+1° marzo
 1° settembre
+1° luglio
 1° luglio
 1° febbraio
 1° gennaio
 1° luglio
 1° luglio
 1° agosto
+1° aprile
+1° febbraio
 1° febbraio
 1° maggio
 1° marzo
+1° agosto
 1° maggio
 1° febbraio
 
 2004
+2009
+2008
 2004
 2006
+2007
 2004
 2005
 2006
 2004
 2004
+2009
+2009
 2004
 2007
 2005
+2007
 2005
 2005
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Dichiarazioni
 Svizzera
@@ -1015,8 +1046,20 @@ giustizia e polizia, a Berna, è l’autorità centrale competente, ai sensi del
 (e 15 della Convenzione), per trasmettere e ricevere:
 –
 
+8
+
+20
+
 le domande di assistenza giudiziaria, salvo nei casi in cui la domanda è presentata direttamente all’autorità competente dello Stato richiesto secondo
 l’articolo 4 paragrafi 1, 3 e 4;
+
+RU 2005 352, 2007 1377, 2010 3119.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+Assistenza giudiziaria in materia penale. Secondo Prot. addizionale
+
+0.351.12
 
 –
 
@@ -1029,18 +1072,6 @@ le domande di estratti del casellario giudiziale, secondo l’articolo 4 paragra
 
 Se, in casi urgenti, una domanda di assistenza giudiziaria è presentata direttamente
 all’autorità competente dello Stato richiesto, una copia della domanda e della risposta dev’essere comunicata all’Ufficio federale di giustizia.
-
-8
-
-20
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
-
-Assistenza giudiziaria in materia penale - Secondo protocollo addizionale
-
-0.351.12
-
 Per ottenere le coordinate dell’Ufficio federale di giustizia e per determinare
 l’autorità giudiziaria svizzera territorialmente competente alla quale possono essere
 indirizzate direttamente le domande di assistenza giudiziaria, la banca dati delle
@@ -1098,6 +1129,13 @@ territorio il passaggio di frontiera deve preferibilmente avvenire.
 In caso di dubbio, le domante presentate secondo l’articolo 17 paragrafo 1 possono
 essere indirizzate all’Ufficio federale di giustizia, a Berna, e quelle presentate
 secondo l’articolo 17 paragrafo 2, all’Ufficio federale di polizia, a Berna.
+
+21
+
+0.351.12
+
+Assistenza giudiziaria
+
 Art. 18 par. 4 (Consegna sorvegliata)
 La Svizzera dichiara che le autorità seguenti sono competenti a dar seguito alle
 domande secondo l’articolo 18:
@@ -1109,12 +1147,6 @@ le autorità preposte al perseguimento penale della Confederazione;
 
 le autorità preposte al perseguimento penale del Cantone sul cui territorio
 inizia il trasporto.
-
-21
-
-0.351.12
-
-Assistenza giudiziaria
 
 Art. 19 par. 4 (Operazioni di infiltrazione)
 La Svizzera dichiara che le autorità seguenti sono competenti a dar seguito alle
