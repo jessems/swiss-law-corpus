@@ -4,8 +4,8 @@ sr: "0.351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/46"
 title: "Deuxième Protocole additionnel du 8 novembre 2001 à la Convention européenne d'entraide judiciaire en matière pénale"
 lang: "fr"
-version: "2007-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20070307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20070307-fr-pdf-a.pdf"
+version: "2010-04-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/46/20100406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-46-20100406-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 19 mars 20041
 Instrument de ratification déposé par la Suisse le 4 octobre 2004
 Entré en vigueur pour la Suisse le 1er février 2005
 
-(Etat le 1er mai 2007)
+(Etat le 6 avril 2010)
 
 Les Etats membres du Conseil de l’Europe,
 signataires du présent Protocole,
@@ -903,37 +903,49 @@ ainsi qu’à tout Etat non membre ayant adhéré à la Convention.
 
 Entraide judiciaire
 
-Champ d’application le 1er mai 20077
+Champ d’application le 6 avril 20107
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Albanie
+Belgique*
+Bosnie et Herzégovine*
 Bulgarie*
+Croatie*
 Danemark*
 Estonie*
 Israël*
 Lettonie*
 Lituanie*
+Macédoine*
+Monténégro*
 Pologne*
 Portugal*
 République tchèque*
 Roumanie*
+Serbie*
 Slovaquie*
 Suisse*
 
 20 juin
+9 mars
+7 novembre
 11 mai
+28 mars
 15 janvier
 9 septembre
 20 mars
 30 mars
 6 avril
+16 décembre
+20 octobre
 9 octobre
 16 janvier
 1er mars
 29 novembre
+26 avril
 11 janvier
 4 octobre
 
@@ -942,40 +954,58 @@ Suisse*
 Entrée en vigueur
 
 2002
+2009
+2007
 2004
+2007
 2003
 2004
 2006 A
 2004
 2004
+2008
+2008
 2003
 2007
 2006
 2004
+2007
 2005
 2004
 
 1er février
 2004
+1er juillet
+2009
+1er mars
+2008
 1er septembre 2004
+1er juillet
+2007
 1er février
 2004
 1er janvier
 2005
-2006
 1er juillet
+2006
 1er juillet
 2004
 1er août
 2004
-2004
+1er avril
+2009
 1er février
+2009
+1er février
+2004
 1er mai
 2007
 1er juillet
 2006
-2005
 1er mars
+2005
+1er août
+2007
 1er mai
 2005
 1er février
@@ -993,6 +1023,11 @@ Art. 4 (Voies de communication)
 La Suisse déclare que l’Office fédéral de la justice du Département fédéral de justice
 et police, à Berne, est l’autorité centrale compétente, au sens de l’art. 4 (et 15 de la
 Convention), pour adresser et recevoir:
+
+7
+
+20
+
 –
 
 les demandes d’entraide judiciaire, sauf si la demande est présentée directement à l’autorité compétente de l’Etat requis selon l’art. 4, par. 1, 3 et 4;
@@ -1001,8 +1036,15 @@ les demandes d’entraide judiciaire, sauf si la demande est présentée directe
 
 les demandes de transfèrement temporaire de personnes détenues selon
 l’art. 4, par. 2;
+RO 2005 352, 2007 1377, 2010 3119.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
 
 –
+
+0.351.12
 
 les demandes d’extraits du casier judiciaire, selon l’art. 4, par. 5.
 
@@ -1010,17 +1052,6 @@ Lorsqu’en cas d’urgence, une demande d’entraide judiciaire est présentée
 réponse doit être communiquée à l’Office fédéral de la justice.
 Pour obtenir les coordonnées de l’Office fédéral de la justice et pour déterminer
 l’autorité judiciaire suisse compétente à raison du lieu à laquelle les demandes
-7
-
-20
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-Convention européenne d'entraide judiciaire en matière pénale - Prot. add.
-
-0.351.12
-
 d’entraide judiciaire peuvent être adressées directement, la banque de données des
 localités et tribunaux suisses peut être consultée en ligne à l’adresse suivante:
 http://www.elorge.admin.ch
@@ -1078,6 +1109,13 @@ l’art. 17, par. 2, à l’Office fédéral de la police, à Berne.
 Art. 18, par. 4 (Livraison surveillée)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 18:
+
+21
+
+0.351.12
+
+Entraide judiciaire
+
 –
 
 les autorités de poursuite pénale de la Confédération;
@@ -1090,12 +1128,6 @@ commence.
 Art. 19, par. 4 (Enquêtes discrètes)
 La Suisse déclare que les autorités suivantes sont compétentes pour exécuter les
 demandes au titre de l’art. 19:
-21
-
-0.351.12
-
-Entraide judiciaire
-
 –
 
 le Ministère public (Procureur général) de la Confédération et les juges
