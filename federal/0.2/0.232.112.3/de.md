@@ -4,8 +4,8 @@ sr: "0.232.112.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693"
 title: "Madrider Abkommen über die internationale Registrierung von Marken revidiert in Stockholm am 14. Juli 1967"
 lang: "de"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20060920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20060920-de-pdf-a.pdf"
+version: "2010-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20100407/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20100407-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 19. September 1970
 
-(Stand am 14. November 2006)
+(Stand am 7. April 2010)
 
 Art. 1
 
@@ -44,14 +44,7 @@ des besonderen Verbandes nicht hat, das Land des besonderen Verbandes, in dem er
 seinen Wohnsitz hat; wenn er keinen Wohnsitz innerhalb des besonderen Verbandes
 hat, das Land seiner Staatsangehörigkeit, sofern er Angehöriger eines Landes des
 besonderen Verbandes ist.
-Art. 2
 
-[Verweisung auf Artikel 3 der Pariser Verbandsübereinkunft
-(Gleichstellung gewisser Personengruppen mit den Angehörigen
-der Verbandsländer)]
-
-Den Angehörigen der Vertragsländer sind gleichgestellt die Angehörigen der diesem
-Abkommen nicht beigetretenen Länder, die im Gebiet des durch dieses Abkommen
 AS 1970 1689; BBl 1968 II 897
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -65,9 +58,16 @@ SR 0.230
 1
 
 0.232.112.3
+Art. 2
 
 Gewerblicher Rechtsschutz
 
+[Verweisung auf Artikel 3 der Pariser Verbandsübereinkunft
+(Gleichstellung gewisser Personengruppen mit den Angehörigen
+der Verbandsländer)]
+
+Den Angehörigen der Vertragsländer sind gleichgestellt die Angehörigen der diesem
+Abkommen nicht beigetretenen Länder, die im Gebiet des durch dieses Abkommen
 gebildeten besonderen Verbandes den durch Artikel 3 der Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums4 festgesetzten Bedingungen genügen.
 Art. 3
 
@@ -101,25 +101,24 @@ innerhalb von zwei Monaten nach diesem Zeitpunkt eingegangen ist. Ist das Gesuch
 nicht innerhalb dieser Frist eingegangen, so trägt das Internationale Büro es mit dem
 Datum ein, an dem es bei ihm eingegangen ist. Das Internationale Büro zeigt diese
 Registrierung unverzüglich den beteiligten Behörden an. Die registrierten Marken
-werden in einem regelmässig erscheinenden, vom Internationalen Büro herausgegebenen Blatt unter Verwendung der in dem Registrierungsgesuch enthaltenen Angaben veröffentlicht. Hinsichtlich der Marken, die einen bildlichen Bestandteil oder
-eine besondere Schriftform enthalten, bestimmt die Ausführungsordnung, ob der
-Hinterleger einen Druckstock einzureichen hat.
-
-4
+werden in einem regelmässig erscheinenden, vom Internationalen Büro herausgege4
 5
 6
 
 2
 
-SR 0.232.0l/.04
+SR 0.232.01/.04
 SR 0.232.112.21
 SR 0.232.112.7/.9
 
-Registrierung von Fabrik- oder Handelsmarken –
+Registrierung von Fabrik- oder Handelsmarken.
 Madrider Abkommen, revidiert in Stockholm
 
 0.232.112.3
 
+benen Blatt unter Verwendung der in dem Registrierungsgesuch enthaltenen Angaben veröffentlicht. Hinsichtlich der Marken, die einen bildlichen Bestandteil oder
+eine besondere Schriftform enthalten, bestimmt die Ausführungsordnung, ob der
+Hinterleger einen Druckstock einzureichen hat.
 5) Um die registrierten Marken in den Vertragsländern zur allgemeinen Kenntnis zu
 bringen, erhält jede Behörde vom Internationalen Büro eine Anzahl von Stücken der
 genannten Veröffentlichung unentgeltlich sowie eine Anzahl von Stücken zu ermässigtem Preis im Verhältnis zur Zahl der in Artikel 16 Absatz 4) Buchstabe a) der
@@ -135,7 +134,7 @@ Art. 3bis
 folgenden als «der Generaldirektor» bezeichnet) schriftlich notifizieren, dass sich
 der Schutz aus der internationalen Registrierung auf dieses Land nur dann erstreckt,
 wenn der Inhaber der Marke es ausdrücklich beantragt.
-2)Diese Notifikation wird erst sechs Monate nach dem Zeitpunkt ihrer Mitteilung
+2) Diese Notifikation wird erst sechs Monate nach dem Zeitpunkt ihrer Mitteilung
 durch den Generaldirektor an die anderen Vertragsländer wirksam.
 Art. 3ter
 
@@ -156,16 +155,12 @@ Art. 4
 
 [Wirkung der internationalen Registrierung]
 
-1) Vom Zeitpunkt der im Internationalen Büro nach den Bestimmungen der Artikel
-3 und 3ter vollzogenen Registrierung an ist die Marke in jedem der beteiligten Vertragsländer ebenso geschützt, wie wenn sie dort unmittelbar hinterlegt worden wäre.
-Die in Artikel 3 vorgesehene Einordnung der Waren oder Dienstleistungen bindet
-die Vertragsländer nicht hinsichtlich der Beurteilung des Schutzumfangs der Marke.
-2) Jede Marke, die Gegenstand einer internationalen Registrierung gewesen ist,
-geniesst das durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des
+1) Vom Zeitpunkt der im Internationalen Büro nach den Bestimmungen der Artikel 3 und 3ter vollzogenen Registrierung an ist die Marke in jedem der beteiligten
+Vertragsländer ebenso geschützt, wie wenn sie dort unmittelbar hinterlegt worden
 7
 8
 
-SR 0.232.04 und 0.232.0l/.03 Art. 13 Abs. 8
+SR 0.232.04 und 0.232.01/.03 Art. 13 Abs. 8
 SR 0.232.112.21
 
 3
@@ -174,6 +169,11 @@ SR 0.232.112.21
 
 Gewerblicher Rechtsschutz
 
+wäre. Die in Artikel 3 vorgesehene Einordnung der Waren oder Dienstleistungen
+bindet die Vertragsländer nicht hinsichtlich der Beurteilung des Schutzumfangs der
+Marke.
+2) Jede Marke, die Gegenstand einer internationalen Registrierung gewesen ist,
+geniesst das durch Artikel 4 der Pariser Verbandsübereinkunft zum Schutz des
 gewerblichen Eigentums9 festgelegte Prioritätsrecht, ohne dass es erforderlich ist,
 die unter Buchstabe D jenes Artikels vorgesehenen Förmlichkeiten zu erfüllen.
 Art. 4bis
@@ -211,23 +211,23 @@ und dem Inhaber der Marke oder seinem Vertreter, falls dieser dem Büro von der
 genannten Behörde angegeben worden ist. Der Beteiligte hat dieselben Rechtsmittel,
 wie wenn er die Marke unmittelbar in dem Land hinterlegt hätte, in dem der Schutz
 verweigert wird.
-4) Das Internationale Büro hat den Beteiligten auf Antrag die Gründe der Schutzverweigerung mitzuteilen.
-5) Die Behörden, die innerhalb der genannten Höchstfrist von einem Jahr dem
-Internationalen Büro hinsichtlich der Registrierung einer Marke oder eines Gesuchs
-um Ausdehnung des Schutzes keine vorläufige oder endgültige Schutzverweigerung
 9
 10
 
 4
 
-SR 0.232.0l/.04
-SR 0.232.0l/.04
+SR 0.232.01/.04
+SR 0.232.01/.04
 
-Registrierung von Fabrik- oder Handelsmarken –
+Registrierung von Fabrik- oder Handelsmarken.
 Madrider Abkommen, revidiert in Stockholm
 
 0.232.112.3
 
+4) Das Internationale Büro hat den Beteiligten auf Antrag die Gründe der Schutzverweigerung mitzuteilen.
+5) Die Behörden, die innerhalb der genannten Höchstfrist von einem Jahr dem
+Internationalen Büro hinsichtlich der Registrierung einer Marke oder eines Gesuchs
+um Ausdehnung des Schutzes keine vorläufige oder endgültige Schutzverweigerung
 mitgeteilt haben, verlieren hinsichtlich der betreffenden Marke die Vergünstigung
 der in Absatz 1) vorgesehenen Befugnis.
 6) Die zuständigen Behörden dürfen eine internationale Marke nicht für ungültig
@@ -263,13 +263,8 @@ Schutzes im Ursprungsland]
 
 1) Die Registrierung einer Marke beim Internationalen Büro erfolgt für zwanzig
 Jahre mit der Möglichkeit der Erneuerung unter den in Artikel 7 festgesetzten Bedingungen.
-2) Mit dem Ablauf einer Frist von fünf Jahren vom Zeitpunkt der internationalen
-Registrierung an wird diese, vorbehaltlich der folgenden Bestimmungen, von der
-vorher im Ursprungsland eingetragenen nationalen Marke unabhängig.
-3) Der durch die internationale Registrierung erlangte Schutz, gleichgültig ob die
-Registrierung Gegenstand einer Übertragung gewesen ist oder nicht, kann, ganz oder
-teilweise, nicht mehr in Anspruch genommen werden, wenn innerhalb von fünf
-Jahren vom Zeitpunkt der internationalen Registrierung an die vorher im Ursprungs11
+
+11
 
 SR 0.232.112.21
 
@@ -279,14 +274,19 @@ SR 0.232.112.21
 
 Gewerblicher Rechtsschutz
 
-land im Sinn des Artikels 1 eingetragene nationale Marke in diesem Land den gesetzlichen Schutz ganz oder teilweise nicht mehr geniesst. Das gleiche gilt, wenn
+2) Mit dem Ablauf einer Frist von fünf Jahren vom Zeitpunkt der internationalen
+Registrierung an wird diese, vorbehaltlich der folgenden Bestimmungen, von der
+vorher im Ursprungsland eingetragenen nationalen Marke unabhängig.
+3) Der durch die internationale Registrierung erlangte Schutz, gleichgültig ob die
+Registrierung Gegenstand einer Übertragung gewesen ist oder nicht, kann, ganz oder
+teilweise, nicht mehr in Anspruch genommen werden, wenn innerhalb von fünf
+Jahren vom Zeitpunkt der internationalen Registrierung an die vorher im Ursprungsland im Sinn des Artikels 1 eingetragene nationale Marke in diesem Land den gesetzlichen Schutz ganz oder teilweise nicht mehr geniesst. Das gleiche gilt, wenn
 dieser gesetzliche Schutz später infolge einer vor Ablauf der Frist von fünf Jahren
 erhobenen Klage erlischt.
 4) Wird die Marke freiwillig oder von Amts wegen gelöscht, so ersucht die Behörde
 des Ursprungslandes das Internationale Büro um die Löschung der Marke, das
 daraufhin die Löschung vornimmt. Im Fall eines gerichtlichen Verfahrens übermittelt die genannte Behörde von Amts wegen oder auf Verlangen des Klägers dem
-Internationalen Büro eine Abschrift der Klageschrift oder einer anderen die Klageerhebung nachweisenden Urkunde, ebenso eine Abschrift des rechtskräftigen Urteils;
-das Büro vermerkt dies im internationalen Register.
+Internationalen Büro eine Abschrift der Klageschrift oder einer anderen die Klageerhebung nachweisenden Urkunde, ebenso eine Abschrift des rechtskräftigen Urteils; das Büro vermerkt dies im internationalen Register.
 Art. 7
 
 [Erneuerung der internationalen Registrierung]
@@ -301,9 +301,22 @@ der internationalen Klassifikation anzugeben, auf die sich die Registrierung bez
 4) Sechs Monate vor Ablauf der Schutzfrist erinnert das Internationale Büro den
 Inhaber der Marke und seinen Vertreter durch Zusendung einer offiziösen Mitteilung
 an den genauen Zeitpunkt dieses Ablaufs.
-5) Gegen Zahlung einer von der Ausführungsordnung13 festgesetzten Zuschlagsgebühr wird eine Nachfrist von sechs Monaten für die Erneuerung der internationalen
-Registrierung gewährt.
+5) Gegen Zahlung einer von der Ausführungsordnung13 festgesetzten Zuschlagsgebühr wird eine Nachfrist von sechs Monaten für die Erneuerung der internationalen Registrierung gewährt.
+
+12
+13
+
+6
+
+SR 0.232.112.2
+SR 0.232.112.21
+
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
 Art. 8
+
+0.232.112.3
 
 [Nationale Gebühr – Internationale Gebühr – Verteilung
 des Einnahmenüberschusses, der Zusatzgebühren und der
@@ -314,20 +327,7 @@ Gebühr festzusetzen und zu ihren Gunsten vom Inhaber der Marke, deren internati
 2) Vor der Registrierung einer Marke beim Internationalen Büro ist eine internationale Gebühr zu entrichten, die sich zusammensetzt aus:
 a)
 
-12
-13
-
-6
-
 einer Grundgebühr;
-
-SR 0.232.112.2
-SR 0.232.112.21
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
 
 b)
 
@@ -359,15 +359,6 @@ Zahl der Marken verteilt, für die während des abgelaufenen Jahres in jedem die
 Länder der Schutz beantragt worden ist; soweit es sich um Länder mit Vorprüfung
 handelt, wird diese Zahl mit einem Koeffizienten vervielfacht, der in der Ausführungsordnung festgesetzt wird. Wenn ein Land im Zeitpunkt des Inkrafttretens
 dieser Fassung des Abkommens diese noch nicht ratifiziert hat oder ihr noch nicht
-beigetreten ist, hat es bis zu dem Zeitpunkt, zu dem seine Ratifikation oder sein
-Beitritt wirksam wird, Anspruch auf eine Verteilung der auf der Grundlage der
-Nizzaer Fassung errechneten Beträge.
-6) Die sich aus den Ergänzungsgebühren gemäss Absatz 2) Buchstabe c) ergebenden Beträge werden nach den Regeln des Absatzes 5) unter die Länder verteilt, die
-von der in Artikel 3bis vorgesehenen Befugnis Gebrauch gemacht haben. Wenn ein
-Land im Zeitpunkt des Inkrafttretens dieser Fassung des Abkommens diese noch
-nicht ratifiziert hat oder ihr noch nicht beigetreten ist, hat es bis zu dem Zeitpunkt,
-zu dem seine Ratifikation oder sein Beitritt wirksam wird, Anspruch auf eine Verteilung der auf der Grundlage der Nizzaer Fassung errechneten Beträge.
-
 14
 15
 
@@ -377,9 +368,18 @@ SR 0.232.112.2
 7
 
 0.232.112.3
-Art. 8bis
 
 Gewerblicher Rechtsschutz
+
+beigetreten ist, hat es bis zu dem Zeitpunkt, zu dem seine Ratifikation oder sein
+Beitritt wirksam wird, Anspruch auf eine Verteilung der auf der Grundlage der
+Nizzaer Fassung errechneten Beträge.
+6) Die sich aus den Ergänzungsgebühren gemäss Absatz 2) Buchstabe c) ergebenden Beträge werden nach den Regeln des Absatzes 5) unter die Länder verteilt, die
+von der in Artikel 3bis vorgesehenen Befugnis Gebrauch gemacht haben. Wenn ein
+Land im Zeitpunkt des Inkrafttretens dieser Fassung des Abkommens diese noch
+nicht ratifiziert hat oder ihr noch nicht beigetreten ist, hat es bis zu dem Zeitpunkt,
+zu dem seine Ratifikation oder sein Beitritt wirksam wird, Anspruch auf eine Verteilung der auf der Grundlage der Nizzaer Fassung errechneten Beträge.
+Art. 8bis
 
 [Schutzverzicht für ein oder mehrere Vertragsländer]
 
@@ -409,7 +409,19 @@ Dienstleistung kann nur durch eine neue Hinterlegung nach den Bestimmungen des
 Artikels 3 vorgenommen werden.
 6) Der Erweiterung steht der Austausch einer Ware oder Dienstleistung durch eine
 andere gleich.
+
+16
+
+8
+
+SR 0.232.112.21
+
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
 Art. 9bis
+
+0.232.112.3
 
 [Übertragung der internationalen Marke mit Wechsel des Landes
 des Markeninhabers]
@@ -421,18 +433,6 @@ seit der internationalen Registrierung vorgenommen, so holt das Internationale B
 die Zustimmung der Behörde des Landes des neuen Inhabers ein und veröffentlicht,
 wenn möglich, das Datum und die Nummern der Registrierung der Marke in dem
 Land des neuen Inhabers.
-
-16
-
-8
-
-SR 0.232.112.21
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
-
 2) Die Übertragung einer im internationalen Register eingetragenen Marke auf eine
 Person, die zur Hinterlegung einer internationalen Marke nicht berechtigt ist, wird
 im Register nicht eingetragen.
@@ -460,16 +460,22 @@ fünf Jahren seit der internationalen Registrierung übertragen worden ist.
 4) Die Bestimmungen der vorhergehenden Absätze finden nur unter dem Vorbehalt
 des Artikels 6quater der Pariser Verbandsübereinkunft zum Schutz des gewerblichen
 Eigentums17 Anwendung.
+17
+
+SR 0.232.01/.04
+
+9
+
+0.232.112.3
 Art. 9quater
+
+Gewerblicher Rechtsschutz
 
 [Gemeinsame Behörde mehrerer Vertragsländer –
 Behandlung mehrerer Vertragsländer als ein Land]
 
 1) Kommen mehrere Länder des besonderen Verbandes überein, ihre Landesgesetze
 auf dem Gebiet des Markenrechts zu vereinheitlichen, so können sie dem Generaldirektor notifizieren:
-
-17
-
 a)
 
 dass eine gemeinsame Behörde an die Stelle der nationalen Behörde jedes
@@ -480,14 +486,6 @@ b)
 dass die Gesamtheit ihrer Hoheitsgebiete für die vollständige oder teilweise
 Anwendung der diesem Artikel vorhergehenden Bestimmungen als ein Land
 anzusehen ist.
-
-SR 0.232.0l/.04
-
-9
-
-0.232.112.3
-
-Gewerblicher Rechtsschutz
 
 2) Diese Notifikation wird erst wirksam sechs Monate nach dem Zeitpunkt der
 Mitteilung, welche der Generaldirektor den anderen Vertragsländern darüber zugehen lässt.
@@ -526,6 +524,18 @@ betreffend den besonderen Verband und erteilt ihm alle zweckdienlichen Weisungen
 Verbandes fallen;
 v) legt das Programm fest, beschliesst den Zweijahres-Haushaltsplan19 des
 besonderen Verbandes und billigt seine Rechnungsabschlüsse;
+
+18
+
+10
+
+SR 0.232.112.21
+
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
+0.232.112.3
+
 vi) beschliesst die Finanzvorschriften des besonderen Verbandes;
 vii) bildet die Sachverständigenausschüsse und Arbeitsgruppen, die sie zur
 Verwirklichung der Ziele des besonderen Verbandes für zweckdienlich
@@ -534,25 +544,12 @@ viii) bestimmt, welche Nichtmitgliedländer des besonderen Verbandes, welche zwi
 Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 ix) beschliesst Änderungen der Artikel 10 bis 13;
 x) nimmt jede andere Handlung vor, die zur Erreichung der Ziele des besonderen Verbandes geeignet ist;
-
-18
-19
-
-10
-
-SR 0.232.112.21
-Fassung dieser Worte geändert am 2. Okt. 1979, in Kraft für die Schweiz seit 23. Okt.
-1983 (AS 1984 44).
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
-
 xi) nimmt alle anderen Aufgaben wahr, die sich aus diesem Abkommen ergeben.
 b)
 
 3) a)
+
+19
 
 Über Fragen, die auch für andere von der Organisation verwaltete Verbände
 von Interesse sind, entscheidet die Versammlung nach Anhörung des Koordinierungsausschusses der Organisation.
@@ -592,6 +589,15 @@ g)
 Die Länder des besonderen Verbandes, die nicht Mitglied der Versammlung
 sind, werden zu den Sitzungen der Versammlung als Beobachter zugelassen.
 
+Fassung dieser Worte geändert am 2. Okt. 1979, in Kraft für die Schweiz seit
+23. Okt. 1983 (AS 1984 44).
+
+11
+
+0.232.112.3
+
+Gewerblicher Rechtsschutz
+
 4) a)
 
 Die Versammlung tritt nach Einberufung durch den Generaldirektor alle
@@ -608,18 +614,7 @@ c)
 Die Tagesordnung jeder Tagung wird vom Generaldirektor vorbereitet.
 
 5) Die Versammlung gibt sich eine Geschäftsordnung.
-
-20
-
-Fassung dieser Worte geändert am 2. Okt. 1979, in Kraft für die Schweiz seit 23. Okt.
-1983 (AS 1984 44).
-
-11
-
-0.232.112.3
 Art. 11
-
-Gewerblicher Rechtsschutz
 
 [Internationales Büro]
 
@@ -631,7 +626,7 @@ b)
 
 Das Internationale Büro bereitet insbesondere die Sitzungen der Versammlung sowie der etwa von ihr gebildeten Sachverständigenausschüsse und Arbeitsgruppen vor und besorgt das Sekretariat dieser Organe.
 
-e)
+c)
 
 Der Generaldirektor ist der höchste Beamte des besonderen Verbandes und
 vertritt diesen Verband.
@@ -648,7 +643,7 @@ b)
 Das Internationale Büro kann bei der Vorbereitung der Revisionskonferenzen zwischenstaatliche sowie internationale nichtstaatliche Organisationen
 konsultieren.
 
-e)
+c)
 
 Der Generaldirektor und die von ihm bestimmten Personen nehmen ohne
 Stimmrecht an den Beratungen dieser Konferenzen teil.
@@ -657,16 +652,26 @@ Stimmrecht an den Beratungen dieser Konferenzen teil.
 werden.
 Art. 12
 1) a)
+b)
+20
+
+12
 
 [Finanzen]
 Der besondere Verband hat einen Haushaltsplan.
+Der Haushaltsplan des besonderen Verbandes umfasst die eigenen Einnahmen und Ausgaben des besonderen Verbandes, dessen Beitrag zum Haus-
 
-b)
+Fassung dieser Worte geändert am 2. Okt. 1979, in Kraft für die Schweiz seit
+23. Okt. 1983 (AS 1984 44).
 
-Der Haushaltsplan des besonderen Verbandes umfasst die eigenen Einnahmen und Ausgaben des besonderen Verbandes, dessen Beitrag zum Haushaltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
+0.232.112.3
+
+haltsplan der gemeinsamen Ausgaben der Verbände sowie gegebenenfalls
 den dem Haushaltsplan der Konferenz der Organisation zur Verfügung gestellten Betrag.
-
-e)
+c)
 
 Als gemeinsame Ausgaben der Verbände gelten die Ausgaben, die nicht
 ausschliesslich dem besonderen Verband, sondern auch einem oder mehreren anderen von der Organisation verwalteten Verbänden zuzurechnen sind.
@@ -677,17 +682,7 @@ entspricht dem Interesse, das der besondere Verband an ihnen hat.
 Notwendigkeit seiner Abstimmung mit den Haushaltsplänen der anderen von der
 Organisation verwalteten Verbände aufgestellt.
 3) Der Haushaltsplan des besonderen Verbandes umfasst folgende Einnahmen:
-
-12
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
-
-i)
-
-Gebühren für die internationale Registrierung sowie Gebühren und Beträge für andere Dienstleistungen des Internationalen Büros im Rahmen
+i) Gebühren für die internationale Registrierung sowie Gebühren und Beträge für andere Dienstleistungen des Internationalen Büros im Rahmen
 des besonderen Verbandes;
 ii) Verkaufserlöse und andere Einkünfte aus Veröffentlichungen des Internationalen Büros, die den besonderen Verband betreffen;
 iii) Schenkungen, Vermächtnisse und Zuwendungen;
@@ -704,7 +699,7 @@ Diese Höhe wird in der Weise festgesetzt, dass die Einnahmen des besonderen Ver
 Absatz 2) Buchstaben b) und e) bezeichneten Zusatz- und Ergänzungsgebühren handelt, sowie aus den anderen Einkünften mindestens zur Deckung der
 Ausgaben des Internationalen Büros für den besonderen Verband ausreichen.
 
-e)
+c)
 
 Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
 
@@ -716,6 +711,12 @@ darüber berichtet.
 
 Der besondere Verband hat einen Betriebsmittelfonds, der durch eine einmalige Zahlung jedes Landes des besonderen Verbandes gebildet wird. Reicht
 der Fonds nicht mehr aus, so beschliesst die Versammlung seine Erhöhung.
+
+13
+
+0.232.112.3
+
+Gewerblicher Rechtsschutz
 
 b)
 
@@ -740,16 +741,9 @@ Anwendung der Bestimmungen der Buchstaben a), b) und c) aussetzen.
 Das Abkommen über den Sitz, das mit dem Land geschlossen wird, in
 dessen Hoheitsgebiet die Organisation ihren Sitz hat, sieht vor, dass dieses
 Land Vorschüsse gewährt, wenn der Betriebsmittelfonds nicht ausreicht. Die
-Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt wer-
-
-13
-
-0.232.112.3
-
-Gewerblicher Rechtsschutz
-
-den, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
+Höhe dieser Vorschüsse und die Bedingungen, unter denen sie gewährt werden, sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
 diesem Land und der Organisation.
+
 b)
 
 Das unter Buchstabe a) bezeichnete Land und die Organisation sind berechtigt, die Verpflichtung zur Gewährung von Vorschüssen durch schriftliche
@@ -778,7 +772,14 @@ Länder, die im Zeitpunkt der Beschlussfassung über die Änderung Mitglied der
 Versammlung waren, beim Generaldirektor eingegangen sind. Jede auf diese Weise
 angenommene Änderung der genannten Artikel bindet alle Länder, die im Zeitpunkt
 des Inkrafttretens der Änderung Mitglied der Versammlung sind oder später Mitglied werden.
+14
+
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
 Art. 14
+
+0.232.112.3
 
 [Ratifikation und Beitritt – Inkrafttreten – Beitritt zu
 früheren Fassungen – Verweisung auf Artikel 24 der Pariser
@@ -789,20 +790,9 @@ ratifizieren, wenn es sie unterzeichnet hat, oder ihr beitreten, wenn es sie nic
 unterzeichnet hat.
 2) a)
 
-21
-
-14
-
 Jedes dem besonderen Verband nichtangehörende Vertragsland der Pariser
 Verbandsübereinkunft zum Schutz des gewerblichen Eigentums21 kann dieser Fassung des Abkommens beitreten und dadurch Mitglied des besonderen
 Verbandes werden.
-
-SR 0.232.0l/.04
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
 
 b)
 
@@ -838,11 +828,19 @@ sie von der in Artikel 3bis vorgesehenen Befugnis Gebrauch machen. Diese
 Länder können ausserdem gleichzeitig erklären, dass die Anwendung dieser
 Fassung des Abkommens auf diejenigen Marken beschränkt wird, die von
 dem Tag an registriert werden, an dem ihr Beitritt wirksam wird; diese Einschränkung gilt jedoch nicht für die internationalen Marken, die in diesen
-Ländern schon vorher Gegenstand einer gleichen nationalen Eintragung waren und die Anlass zu gemäss Artikel 3ter und Artikel 8 Absatz 2) Buchstabe
-c) gestellten und mitgeteilten Gesuchen um Ausdehnung des Schutzes geben
-können.
+Ländern schon vorher Gegenstand einer gleichen nationalen Eintragung waren und die Anlass zu gemäss Artikel 3ter und Artikel 8 Absatz 2) Buchstabe c) gestellten und mitgeteilten Gesuchen um Ausdehnung des Schutzes
+geben können.
 
+21
+
+SR 0.232.01/.04
+
+15
+
+0.232.112.3
 g)
+
+Gewerblicher Rechtsschutz
 
 Die Markenregistrierungen, die den Gegenstand einer der in diesem Absatz
 vorgesehenen Anzeige gebildet haben, gelten als an die Stelle der Eintragungen getreten, die in dem neuen Vertragsland vor dem Zeitpunkt des Wirksamwerdens seines Beitritts unmittelbar bewirkt worden sind.
@@ -858,13 +856,8 @@ b)
 Für jedes andere Land tritt diese Fassung des Abkommens drei Monate nach
 dem Zeitpunkt der Notifizierung seiner Ratifikation oder seines Beitritts
 durch den Generaldirektor in Kraft, sofern in der Ratifikations- oder Beitrittsurkunde nicht ein späterer Zeitpunkt angegeben ist. In diesem Fall tritt
-15
-
-0.232.112.3
-
-Gewerblicher Rechtsschutz
-
 diese Fassung des Abkommens für dieses Land zu dem angegebenen Zeitpunkt in Kraft.
+
 5) Die Ratifikation oder der Beitritt bewirkt von Rechts wegen die Annahme aller
 Bestimmungen und die Zulassung zu allen Vorteilen dieser Fassung des Abkommens.
 6) Nach dem Inkrafttreten dieser Fassung des Abkommens kann ein Land der
@@ -885,6 +878,20 @@ und wirksam.
 beim Generaldirektor eingegangen ist.
 4) Das in diesem Artikel vorgesehene Kündigungsrecht kann von einem Land nicht
 vor Ablauf von fünf Jahren nach dem Zeitpunkt ausgeübt werden, zu dem es Mitglied des besonderen Verbandes geworden ist.
+
+22
+23
+
+16
+
+SR 0.232.112.2
+SR 0.232.04 und 0.232.01/.03 Art. 16bis
+
+Registrierung von Fabrik- oder Handelsmarken.
+Madrider Abkommen, revidiert in Stockholm
+
+0.232.112.3
+
 5) Die vor dem Zeitpunkt, an dem die Kündigung wirksam wird, international
 registrierten Marken, denen innerhalb der in Artikel 5 vorgesehenen Jahresfrist der
 Schutz nicht verweigert worden ist, geniessen während der Dauer des internationalen Schutzes weiter denselben Schutz, wie wenn sie unmittelbar in diesem Land
@@ -904,23 +911,8 @@ b)
 Jedoch bleibt jedes Land des besonderen Verbandes, das diese Fassung des
 Abkommens ratifiziert hat oder ihr beigetreten ist, in seinen Beziehungen zu
 den Ländern, die diese Fassung weder ratifiziert haben noch ihr beigetreten
-
-22
-23
-24
-
-16
-
-SR 0.232.112.2
-SR 0.232.04 und 0.232.0l/.03 Art. 16bis
-[AS 12 1015, 19 233; BS 11 1017 1023 1030; SR 0.232.112.2]
-
-Registrierung von Fabrik- oder Handelsmarken –
-Madrider Abkommen, revidiert in Stockholm
-
-0.232.112.3
-
 sind, an die früheren Fassungen gebunden, sofern es diese nicht gemäss Artikel 12 Absatz 4) der Nizzaer Fassung vom 15. Juni 195725 vorher gekündigt hat.
+
 2) Die dem besonderen Verband nicht angehörenden Länder, die Vertragspartei
 dieser Fassung des Abkommens werden, wenden sie auch auf die internationalen
 Registrierungen an, die beim Internationalen Büro durch Vermittlung der nationalen
@@ -931,7 +923,8 @@ Land hinsichtlich der durch Vermittlung ihrer nationalen Behörden beim Internat
 Vorschriften der jüngsten Fassung dieses Abkommens, der es angehört, verlangt.
 Art. 17
 
-[Unterzeichnung – Sprachen – Wahrnehmung der Verwahreraufgaben]
+[Unterzeichnung – Sprachen – Wahrnehmung der
+Verwahreraufgaben]
 
 1) a)
 
@@ -945,22 +938,11 @@ bestimmen kann.
 
 2) Diese Fassung des Abkommens liegt bis zum 13. Januar 1968 in Stockholm zur
 Unterzeichnung auf.
-3) Der Generaldirektor übermittelt zwei von der schwedischen Regierung beglaubigte Abschriften des unterzeichneten Textes dieser Fassung des Abkommens den
-Regierungen aller Länder des besonderen Verbandes und der Regierung jedes anderen Landes, die es verlangt.
-4) Der Generaldirektor lässt diese Fassung des Abkommens beim Sekretariat der
-Vereinten Nationen registrieren.
-5) Der Generaldirektor notifiziert den Regierungen aller Länder des besonderen
-Verbandes die Unterzeichnungen, die Hinterlegungen von Ratifikations- oder Beitrittsurkunden sowie die in diesen Urkunden enthaltenen Erklärungen, das Inkrafttreten aller Bestimmungen dieser Fassung des Abkommens, die Notifikationen von
-Kündigungen und die Notifikationen gemäss den Artikeln 3bis, 9quater, 13, 14 Absatz
-7) und Artikel 15 Absatz 2).
-Art. 18
 
-[Übergangsbestimmungen]
-
-1) Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen
-in dieser Fassung des Abkommens auf das Internationale Büro der Organisation oder
+24
 25
 
+[AS 12 1015, 19 233; BS 11 1017 1023 1030; SR 0.232.112.2]
 SR 0.232.112.2
 
 17
@@ -969,6 +951,19 @@ SR 0.232.112.2
 
 Gewerblicher Rechtsschutz
 
+3) Der Generaldirektor übermittelt zwei von der schwedischen Regierung beglaubigte Abschriften des unterzeichneten Textes dieser Fassung des Abkommens den
+Regierungen aller Länder des besonderen Verbandes und der Regierung jedes anderen Landes, die es verlangt.
+4) Der Generaldirektor lässt diese Fassung des Abkommens beim Sekretariat der
+Vereinten Nationen registrieren.
+5) Der Generaldirektor notifiziert den Regierungen aller Länder des besonderen
+Verbandes die Unterzeichnungen, die Hinterlegungen von Ratifikations- oder Beitrittsurkunden sowie die in diesen Urkunden enthaltenen Erklärungen, das Inkrafttreten aller Bestimmungen dieser Fassung des Abkommens, die Notifikationen von
+Kündigungen und die Notifikationen gemäss den Artikeln 3bis, 9quater, 13, 14 Absatz 7) und Artikel 15 Absatz 2).
+Art. 18
+
+[Übergangsbestimmungen]
+
+1) Bis zur Amtsübernahme durch den ersten Generaldirektor gelten Bezugnahmen
+in dieser Fassung des Abkommens auf das Internationale Büro der Organisation oder
 den Generaldirektor als Bezugnahmen auf das Büro des durch die Pariser Verbandsübereinkunft zum Schutz des gewerblichen Eigentums errichteten Verbandes oder
 seinen Direktor.
 2) Die Länder des besonderen Verbandes, die diese Fassung des Abkommens weder
@@ -993,15 +988,17 @@ SR 0.230
 
 0.232.112.3
 
-Registrierung von Fabrik- oder Handelsmarken –
+Registrierung von Fabrik- oder Handelsmarken.
 Madrider Abkommen, revidiert in Stockholm
 
-Geltungsbereich am 20. September 200627
+Geltungsbereich am 7. April 201027
 Vertragsstaatena
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -1039,171 +1036,138 @@ Lettland
 Liberia
 Liechtenstein
 Luxemburg
-Marokko
-Mazedonien
 
-3. Dezember
+3. Dezember 1974 B
 4. Juli
+1995 B
 24. März
-17. Mai
-25. September
-14. April
-31. Oktober
-4. Mai
-2. Juni
-25. April
-4. Juli
-19. Juni
-2. Mai
-2. Mai
-2. Mai
-
-1974 B
-1995 B
 1972 B
+17. Mai
 1994 N
-1995 B
+25. September 1995 B
+14. April
 1993 N
+31. Oktober
 1974
+4. Mai
 2000 B
+2. Juni
 1993 N
+25. April
 1985 B
+4. Juli
 1989 B
+19. Juni
 1970
+2. Mai
 1975
+2. Mai
 1975
+2. Mai
 1975
 
 6. März
+1975
 4. Oktober
+1995
 5. Juli
-25. Dezember
-25. Dezember
-25. Dezember
+1972
+25. Dezember 1991
+25. Dezember 1995
+25. Dezember 1991
 12. Februar
+1975
 4. August
-1. März
-1. August
-4. Oktober
-19. September
-12. August
-12. August
-12. August
-
-1975
-1995
-1972
-1991
-1995
-1991
-1975
 2000
+1. März
 1992
+1. August
 1985
+4. Oktober
 1989
-1970
+19. September 1970
+12. August
 1975
+12. August
 1975
+12. August
 1975
 
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
+1975
 2. Mai
-25. September
+1975
+25. September 2003 B
 20. Januar
+1977
 16. Februar
+1993 N
 26. März
+1998 B
 14. Februar
-7. März
-28. Juli
-6 September
-12. November
-29. September
-25. September
-21. Februar
-19. Dezember
-16. Oktober
-23. Juli
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-2003 B
-1977
-1993 N
-1998 B
 1994 N
+7. März
 1980 B
+28. Juli
 1992 N
-1998 B
-1998 B
-1994 B
-1995 B
+6 September 1998 B
+12. November 1998 B
+29. September 1994 B
+25. September 1995 B
+21. Februar
 1972
-1974
-1975
-1993 N
+19. Dezember 1974
 
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
+1975
 12. August
-25. Dezember
+1975
+25. Dezember 2003
 24. April
-25. Dezember
-26. Juni
-25. Dezember
-10. Juni
-8. Oktober
-6 Dezember
-12. Februar
-1. Januar
-25. Dezember
-25. Mai
-24. März
-24. Januar
-8. September
-
-1975
-1975
-1975
-1975
-1975
-1975
-1975
-2003
 1977
-1991
+25. Dezember 1991
+26. Juni
 1998
-1991
+25. Dezember 1991
+10. Juni
 1980
+8. Oktober
 1991
-1998
+6 Dezember 1998
+12. Februar
 1999
+1. Januar
 1995
-1995
+25. Dezember 1995
+25. Mai
 1972
+24. März
 1975
-1976
-1991
 
 27
 
-Inkrafttreten
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 19
 
@@ -1217,9 +1181,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Marokko
+Mazedonien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Namibia
 Niederlande
@@ -1242,131 +1211,121 @@ Tadschikistan
 Tschechische Republik
 Ukraine
 Ungarn
-Usbekistan
 Vietnam
 Zypern
 
+16. Oktober
+1975
+23. Juli
+1993 N
 14. Februar
+1994 N
 27. Juni
+1975
 16. Januar
+1985 B
+4. Dezember 2006 N
 7. Juli
+1998 B
 31. März
-4. Dezember
+2004 B
+4. Dezember 1974
 11. Mai
-14. Dezember
+1973
+14. Dezember 1990 B
 22. August
+1988
 28. Februar
+1969
 15. März
+1976 B
 26. März
+1991 B
 26. Januar
+1970
 14. Juni
+2001 N
 17. März
-30. Dezember
+1997 B
+30. Dezember 1992 N
 12. Juni
+1992 N
 6. März
+1979
 15. Februar
-14. September
+1984 B
+14. September 1998 B
 5. Mai
+2004 B
 14. Februar
-18. Dezember
-21. September
-18. Dezember
-18. August
+1994 N
+18. Dezember 1992 N
+21. September 1992 N
+18. Dezember 1969
 7. April
-04. August
+1981
+4. August
+2003 B
+
+24. Januar
+1976
+8. September 1991
+25. Dezember 1991
+4. Oktober
+1975
+21. April
+1985
+3. Juni
+2006
+7. Oktober
+1998
+30. Juni
+2004
+6. März
+1975
+18. August
+1973
+18. März
+1991
+22. November 1988
+19. September 1970
+1. Juli
+1976
+26. Juni
+1991
+19. September 1970
+27. April
+1992
+17. Juni
+1997
+1. Januar
+1993
+25. Juni
+1991
+8. Juni
+1979
+16. Mai
+1984
+14. Dezember 1998
+5. August
+2004
+25. Dezember 1991
+1. Januar
+1993
+25. Dezember 1991
+19. September 1970
+2. Juli
+1976
+4. November 2003
+
+*
 
 a
 
 20
 
-Inkrafttreten
-
-1994 N
-1975
-1985 B
-1998 B
-2004 B
-1974
-1973
-1990 B
-1988
-1969
-1976 B
-1991 B
-1970
-2001 N
-1997 B
-1992 N
-1992 N
-1979
-1984 B
-1998 B
-2004 B
-1994 N
-1992 N
-1992 N
-1969
-1993 N
-1981
-2003 B
-
-25. Dezember
-4. Oktober
-21. April
-7. Oktober
-30. Juni
-6. März
-18. August
-18. März
-22. November
-19. September
-1. Juli
-26. Juni
-19. September
-27. April
-17. Juni
-1. Januar
-25. Juni
-8. Juni
-16. Mai
-14. Dezember
-5. August
-25. Dezember
-1. Januar
-25. Dezember
-19. September
-25. Dezember
-2. Juli
-04. November
-
-1991
-1975
-1985
-1998
-2004
-1975
-1973
-1991
-1988
-1970
-1976
-1991
-1970
-1992
-1997
-1993
-1991
-1979
-1984
-1998
-2004
-1991
-1993
-1991
-1970
-1991
-1976
-2003
-
-Alle in dieser Liste aufgeführten Vertragsstaaten haben von der Befugnis nach Artikel 3bis
-Gebrauch gemacht.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Alle in dieser Liste aufgeführten Vertragsstaaten haben von der Befugnis nach Artikel
+3bis Gebrauch gemacht.
