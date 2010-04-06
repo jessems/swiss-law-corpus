@@ -4,8 +4,8 @@ sr: "0.232.112.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693"
 title: "Accordo di Madrid per la registrazione internazionale dei marchi riveduto a Stoccolma il 14 luglio 1967"
 lang: "it"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20060920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20060920-it-pdf-a.pdf"
+version: "2010-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20100407/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20100407-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,22 +21,21 @@ Approvato dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrato in vigore per la Svizzera il 19 settembre 1970
 
-(Stato 14 novembre 2006)
+(Stato 7 aprile 2010)
 
 Art. 1
 
-[Istituzione d’una Unione particolare - Deposito di marchi presso
-l’Ufficio internazionale - Definizione del Paese d’origine]
+[Istituzione d’una Unione partic– Deposito di marchi presso
+l’Ufficio internazionale – Definizione del Paese d’origine]
 
-1) I paesi ai quali si applica il presente Accordo sono costituiti in Unione particolare
-per la registrazione internazionale dei marchi.
+1) I paesi ai quali si applica il presente Accordo sono olare
+costituiti in Unione particolare per la registrazione internazionale dei marchi.
 2) I cittadini di ciascuno dei paesi contraenti potranno assicurarsi, in tutti gli altri
 paesi partecipi del presente Accordo, la protezione dei loro marchi, applicabili a
 prodotti o servizi registrati nel paese di origine, depositando detti marchi, tramite
 l’Amministrazione di questo paese, presso l’Ufficio internazionale per la protezione
-della proprietà intellettuale (denominato in seguito: «Ufficio internazionale»),
-contemplato nella Convenzione istitutiva dell’Organizzazione Mondiale della
-Proprietà Intellettuale3 (denominata in seguito: «Organizzazione»).
+della proprietà intellettuale (denominato in seguito: «Ufficio internazionale»), contemplato nella Convenzione istitutiva dell’Organizzazione Mondiale della Proprietà
+Intellettuale3 (denominata in seguito: «Organizzazione»).
 3) Sarà considerato come paese d’origine il paese dell’Unione particolare dove il
 depositante abbia uno stabilimento industriale o commerciale effettivo e serio; se
 egli non ha un tale stabilimento in un paese dell’Unione particolare, il paese
@@ -45,13 +44,11 @@ particolare, il paese della sua nazionalità qualora egli sia cittadino di un pa
 dell’Unione particolare.
 Art. 2
 
-[Rinvio all’articolo 3 della Convenzione di Parigi - (Assimilazione di
-talune categorie di persone ai cittadini dei paesi dell’Unione)]
+[Rinvio all’articolo 3 della Convenzione di Parigi – (Assimilazione
+di talune categorie di persone ai cittadini dei paesi dell’Unione)]
 
 Sono assimilati ai cittadini dei paesi contraenti i cittadini dei paesi non partecipi del
 presente Accordo, i quali, sul territorio dell’Unione particolare costituita da
-quest’ultimo, soddisfino le condizioni stabilite nell’articolo 3 della Convenzione di
-Parigi per la protezione della proprietà industriale4.
 
 RU 1970 1693; FF 1968 II 905
 1
@@ -63,15 +60,16 @@ agli articoli al fine di facilitarne l’identificazione. Il testo francese firm
 Art. 1 n. 5 del DF del 2 dic. 1969 (RU 1970 601).
 3
 RS 0.230
-4
-RS 0.232.01/.04
 
 1
 
 0.232.112.3
-Art. 3
 
 Proprietà industriale
+
+quest’ultimo, soddisfino le condizioni stabilite nell’articolo 3 della Convenzione di
+Parigi per la protezione della proprietà industriale4.
+Art. 3
 
 [Contenuto della domanda di registrazione internazionale]
 
@@ -90,47 +88,42 @@ classificazione indicata dal depositante sarà sottoposta al controllo dell’Uf
 internazionale, che lo eseguirà insieme con la Amministrazione nazionale. In caso di
 disaccordo tra l’Amministrazione nazionale e l’Ufficio internazionale, il parere di
 quest’ultimo sarà decisivo.
-3) Se il depositante rivendica il colore a titolo di elemento distintivo del suo
-marchio, egli dovrà:
-1°
+3) Se il depositante rivendica il colore a titolo di elemento distintivo del suo marchio, egli dovrà:
+1.
 
-fare una dichiarazione in tal senso e integrare il suo deposito con
-l’indicazione del colore o della combinazione di colori rivendicata;
+fare una dichiarazione in tal senso e integrare il suo deposito con l’indicazione del colore o della combinazione di colori rivendicata;
 
-2°
+2.
 
 unire alla sua domanda esemplari a colore di detto marchio, che saranno
-allegati alle notificazioni fatte dall’Ufficio internazionale. Il numero di esemplari sarà stabilito dal Regolamento di esecuzione.
+allegati alle notificazioni fatte dall’Ufficio internazionale. Il numero di
+esemplari sarà stabilito dal Regolamento di esecuzione.
 
-4) L’Ufficio internazionale registrerà immediatamente i marchi depositati in
-conformità dell’articolo 1. La registrazione porterà la data della domanda di registrazione internazionale al paese d’origine, a condizione che la domanda sia stata ricevuta dall’Ufficio internazionale entro due mesi da tale data. Se la domanda non è
-stata ricevuta entro tale termine, l’Ufficio internazionale la iscriverà alla data di
-ricezione. L’Ufficio internazionale notificherà senza ritardo tale registrazione alle
-Amministrazioni interessate. I marchi registrati saranno pubblicati in un periodico
-edito dall’Ufficio internazionale, secondo le indicazioni contenute nella domanda di
-registrazione. Per quanto riguarda i marchi comprendenti un elemento figurativo o
-una grafia speciale, il Regolamento d’esecuzione stabilirà se il depositante debba
-fornire uno stampo tipografico.
+4) L’Ufficio internazionale registrerà immediatamente i marchi depositati in conformità dell’articolo 1. La registrazione porterà la data della domanda di registrazione internazionale al paese d’origine, a condizione che la domanda sia stata ricevuta
+dall’Ufficio internazionale entro due mesi da tale data. Se la domanda non è stata
+ricevuta entro tale termine, l’Ufficio internazionale la iscriverà alla data di ricezione.
+L’Ufficio internazionale notificherà senza ritardo tale registrazione alle Amministrazioni interessate. I marchi registrati saranno pubblicati in un periodico edito dall’Ufficio internazionale, secondo le indicazioni contenute nella domanda di registrazione. Per quanto riguarda i marchi comprendenti un elemento figurativo o una
+grafia speciale, il Regolamento d’esecuzione stabilirà se il depositante debba fornire
+uno stampo tipografico.
 5) Ai fini della pubblicità da dare nei paesi contraenti ai marchi registrati, ciascuna
 Amministrazione riceverà dall’Ufficio internazionale un certo numero di esemplari
-gratuiti ed altri a prezzo ridotto della suddetta pubblicazione in proporzione al numero di unità, di cui all’articolo 16.4) a) della Convenzione di Parigi per la protezione
-della proprietà industriale7, nelle condizioni fissate dal Regolamento di esecuzione.
-
+gratuiti ed altri a prezzo ridotto della suddetta pubblicazione in proporzione al nume4
 5
 6
-7
 
 2
 
+RS 0.232.01/.04
 RS 0.232.112.21
 RS 0.232.112.7/.9
-RS 0.232.04 e 0.232.01/.03 art. 13 cpv. 8
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
 
+ro di unità, di cui all’articolo 16.4) a) della Convenzione di Parigi per la protezione
+della proprietà industriale7, nelle condizioni fissate dal Regolamento di esecuzione.
 Tale pubblicità sarà considerata in tutti i paesi contraenti come del tutto sufficiente e
 al depositante non potrà esserne richiesta nessun’altra.
 Art. 3bis
@@ -170,9 +163,11 @@ godrà dei diritto di priorità, stabilito dall’articolo 4 della Convenzione d
 la protezione della proprietà industriale9, senza che sia necessario adempiere le
 formalità previste nella lettera D di tale articolo.
 
+7
 8
 9
 
+RS 0.232.04 e 0.232.01/.03 art. 13 cpv. 8
 RS 0.232.112.21
 RS 0.232.01/.04
 
@@ -200,8 +195,7 @@ Art. 5
 internazionale notificherà la registrazione di un marchio o la domanda di estensione
 della protezione formulata in conformità dell’articolo 3ter, avranno la facoltà di
 dichiarare che a detto marchio non può essere accordata la protezione sul loro territorio. Un tale rifiuto non potrà essere opposto se non alle condizioni che, in virtù
-della Convenzione di Parigi per la protezione della proprietà industriale10,
-s’applicherebbero a un marchio depositato per la registrazione nazionale. Tuttavia, la
+della Convenzione di Parigi per la protezione della proprietà industriale10, s’applicherebbero a un marchio depositato per la registrazione nazionale. Tuttavia, la
 protezione non potrà essere rifiutata, nemmeno parzialmente, per il solo motivo che
 la legislazione nazionale non autorizzerebbe la registrazione che per un numero
 limitato di classi o per un numero limitato di prodotti o di servizi.
@@ -213,8 +207,7 @@ protezione formulata in conformità dell’articolo 3ter.
 3) L’Ufficio internazionale trasmetterà al più presto all’Amministrazione del paese
 d’origine e al titolare del marchio o al suo mandatario, se questi è stato indicato
 all’Ufficio dalla detta Amministrazione, uno degli esemplari della dichiarazione di
-rifiuto così notificata. L’interessato avrà gli stessi mezzi di ricorso come se il
-marchio fosse stato depositato direttamente da lui nel paese dov’è rifiutata la protezione.
+rifiuto così notificata. L’interessato avrà gli stessi mezzi di ricorso come se il marchio fosse stato depositato direttamente da lui nel paese dov’è rifiutata la protezione.
 4) I motivi di rifiuto di un marchio dovranno essere comunicati dall’Ufficio internazionale agli interessati che gliene facessero domanda.
 5) Le Amministrazioni che, nel termine massimo sopraindicato di un anno, non
 avranno comunicato, riguardo alla registrazione di un marchio o di una domanda di
@@ -224,13 +217,14 @@ all’Ufficio internazionale, perderanno il beneficio della facoltà prevista da
 6) L’invalidazione di un marchio internazionale non potrà essere pronunciata dalle
 autorità competenti senza che il titolare del marchio sia stato messo in grado di far
 valere in tempo utile i suoi diritti. Essa sarà notificata all’Ufficio internazionale.
+
 10
 
 4
 
 RS 0.232.01/.04
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 Art. 5bis
@@ -248,18 +242,20 @@ da qualsiasi legalizzazione, come pure da qualsiasi altra certificazione oltre q
 dell’Amministrazione del paese di origine.
 Art. 5ter
 
-[Copia delle indicazioni iscritte nel Registro internazionale Ricerche di anteriorità - Estratti del Registro internazionale]
+[Copia delle indicazioni iscritte nel Registro internazionale –
+Ricerche di anteriorità – Estratti del Registro internazionale]
 
 1) L’Ufficio internazionale rilascerà, a chiunque ne faccia domanda, mediante il
 pagamento di una tassa fissata dal Regolamento d’esecuzione11, una copia delle
 indicazioni iscritte nel registro per un marchio determinato.
-2) L’Ufficio internazionale potrà anche, mediante remunerazione, assumersi
-l’incarico di fare ricerche di anteriorità tra i marchi internazionali.
+2) L’Ufficio internazionale potrà anche, mediante remunerazione, assumersi l’incarico di fare ricerche di anteriorità tra i marchi internazionali.
 3) Gli estratti del Registro internazionale, richiesti per essere esibiti in uno dei paesi
 contraenti, saranno esenti da qualsiasi legalizzazione.
 Art. 6
 
-[Durata della validità della registrazione internazionale Indipendenza della registrazione internazionale Cessazione della protezione nel paese d’origine]
+[Durata della validità della registrazione internazionale –
+Indipendenza della registrazione internazionale –
+Cessazione della protezione nel paese d’origine]
 
 1) La registrazione di un marchio all’Ufficio internazionale dura venti anni con
 possibilità di rinnovazione alle condizioni fissate nell’articolo 7.
@@ -305,12 +301,12 @@ classi della classificazione internazionale cui la registrazione si riferisce.
 4) Sei mesi prima della scadenza del termine di protezione, l’Ufficio internazionale
 richiamerà l’attenzione del titolare del marchio e del suo mandatario, mediante un
 avviso ufficioso, sulla data esatta di tale scadenza.
-5) Mediante il pagamento di una soprattassa, stabilita dal Regolamento
-d’esecuzione13, un periodo di grazia di sei mesi sarà concesso per la rinnovazione
-della registrazione internazionale.
+5) Mediante il pagamento di una soprattassa, stabilita dal Regolamento d’esecuzione13, un periodo di grazia di sei mesi sarà concesso per la rinnovazione della
+registrazione internazionale.
 Art. 8
 
-[Tassa nazionale - Emolumento internazionale Ripartizione della eccedenza di proventi, degli emolumenti
+[Tassa nazionale – Emolumento internazionale –
+Ripartizione della eccedenza di proventi, degli emolumenti
 suppletivi e degli emolumenti complementari]
 
 1) L’Amministrazione del paese d’origine avrà la facoltà di fissare, a suo criterio, e
@@ -324,8 +320,8 @@ un emolumento base;
 
 b)
 
-un emolumento suppletivo per ogni classe della classificazione internazionale, oltre la terza, nella quale fossero inclusi i prodotti o servizi cui s’applica il
-marchio;
+un emolumento suppletivo per ogni classe della classificazione internazionale, oltre la terza, nella quale fossero inclusi i prodotti o servizi cui
+s’applica il marchio;
 
 c)
 
@@ -346,7 +342,7 @@ RS 0.232.112.2
 RS 0.232.112.21
 RS 0.232.112.21
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
@@ -360,15 +356,14 @@ che, al momento dell’entrata in vigore del presente Atto, non l’abbia ancora
 ratifica o l’adesione, ad una ripartizione dell’eccedenza delle entrate, calcolata in
 base all’Atto anteriore che gli è applicabile.
 5) Le somme ricavate dagli emolumenti suppletivi previsti nel comma 2) lettera b),
-saranno ripartite, alla scadenza di ciascun anno, tra i paesi che partecipano al
-presente Atto o all’Atto di Nizza dei 15 giugno 195715 proporzionalmente al numero
-dei marchi per i quali la protezione sarà stata richiesta in ciascuno di essi durante
-l’anno trascorso, detto numero, per quanto riguarda i paesi a esame preventivo,
-essendo affetto da un coefficiente che sarà determinato dal Regolamento
-d’esecuzione. Il paese che, al momento dell’entrata in vigore del presente Atto, non
-l’abbia ancora ratificato o non vi abbia ancora aderito, avrà diritto, sino alla data in
-cui prende effetto la ratifica o l’adesione, ad una ripartizione delle somme calcolate
-in base all’Atto di Nizza.
+saranno ripartite, alla scadenza di ciascun anno, tra i paesi che partecipano al presente Atto o all’Atto di Nizza dei 15 giugno 195715 proporzionalmente al numero dei
+marchi per i quali la protezione sarà stata richiesta in ciascuno di essi durante l’anno
+trascorso, detto numero, per quanto riguarda i paesi a esame preventivo, essendo
+affetto da un coefficiente che sarà determinato dal Regolamento d’esecuzione. Il
+paese che, al momento dell’entrata in vigore del presente Atto, non l’abbia ancora
+ratificato o non vi abbia ancora aderito, avrà diritto, sino alla data in cui prende
+effetto la ratifica o l’adesione, ad una ripartizione delle somme calcolate in base
+all’Atto di Nizza.
 6) Le somme ricavate dagli emolumenti complementari previsti nel comma 2)
 lettera c), saranno ripartite secondo le disposizioni del comma 5) tra i paesi che si
 sono avvalsi della facoltà prevista nell’articolo 3bis. Il paese che, al momento
@@ -385,7 +380,10 @@ una dichiarazione da comunicare all’Ufficio internazionale, il quale la notifi
 paesi cui tale rinunzia si riferisce. La rinunzia è esente da tassa.
 Art. 9
 
-[Mutamenti nei Registri nazionali che riguardano anche la registrazione internazionale - Riduzione della lista dei prodotti e servizi indicati nella registrazione internazionale - Aggiunte a questa lista Sostituzioni in questa lista]
+[Mutamenti nei Registri nazionali che riguardano anche
+la registrazione internazionale – Riduzione della lista dei prodotti e
+servizi indicati nella registrazione – Aggiunte a questa lista –
+Sostituzioni in questa lista]
 
 1) L’Amministrazione dei paese del titolare notificherà parimente all’Ufficio internazionale gli annullamenti, le radiazioni, le rinunzie, i trasferimenti e gli altri mutamenti apportati all’iscrizione del marchio nel registro nazionale, qualora questi
 mutamenti riguardino anche la registrazione internazionale.
@@ -407,8 +405,7 @@ riferisce.
 4) Queste operazioni possono essere assoggettate a una tassa che sarà stabilita dal
 Regolamento d’esecuzione16.
 5) L’ulteriore aggiunta di un nuovo prodotto o servizio alla lista può essere ottenuta
-solo mediante un nuovo deposito effettuato in conformità delle disposizioni
-dell’articolo 3.
+solo mediante un nuovo deposito effettuato in conformità delle disposizioni dell’articolo 3.
 6) La sostituzione di un prodotto o servizio a un altro è parificata all’aggiunta.
 Art. 9bis
 
@@ -432,12 +429,12 @@ suo Registro.
 Art. 9ter
 
 [Cessione d’un marchio internazionale per una parte soltanto dei
-prodotti o servizi registrati o per taluni dei paesi contraenti Rinvio all’articolo 6quater della Convenzione di Parigi
+prodotti o servizi registrati o per taluni dei paesi contraenti –
+Rinvio all’articolo 6quater della Convenzione di Parigi
 (Trasferimento del marchio)]
 
-1) Quando la cessione di un marchio internazionale per una parte soltanto dei
-prodotti o servizi registrati è notificata all’Ufficio internazionale, questo lo iscriverà
-nel suo Registro. Ciascuno dei paesi contraenti avrà la facoltà di non riconoscere la
+1) Quando la cessione di un marchio internazionale per una parte soltanto dei prodotti o servizi registrati è notificata all’Ufficio internazionale, questo lo iscriverà nel
+suo Registro. Ciascuno dei paesi contraenti avrà la facoltà di non riconoscere la
 
 16
 
@@ -445,7 +442,7 @@ nel suo Registro. Ciascuno dei paesi contraenti avrà la facoltà di non riconos
 
 RS 0.232.112.21
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
@@ -461,7 +458,8 @@ dell’articolo 6quater della Convenzione di Parigi per la protezione della prop
 industriale17.
 Art. 9quater
 
-[Amministrazione comune a più paesi contraenti Più paesi contraenti chiedono di essere trattati come un solo Paese]
+[Amministrazione comune a più paesi contraenti –
+Più paesi contraenti chiedono di essere trattati come un solo Paese]
 
 1) Se più paesi dell’Unione particolare convengono di realizzare l’unificazione delle
 loro leggi nazionali in materia di marchi, essi potranno notificare al Direttore generale:
@@ -488,8 +486,7 @@ hanno ratificato il presente Atto o vi hanno aderito.
 
 b)
 
-Il Governo di ogni paese è rappresentato da un delegato, che può essere
-assistito da supplenti, consiglieri ed esperti.
+Il Governo di ogni paese è rappresentato da un delegato, che può essere assistito da supplenti, consiglieri ed esperti.
 
 c)
 
@@ -499,7 +496,8 @@ delegato di ciascun paese membro, le quali sono a carico dell’Unione particola
 2) a)
 
 L’Assemblea:
-i) tratta le questioni concernenti il mantenimento e lo sviluppo della Unione particolare e l’applicazione del presente Accordo;
+i) tratta le questioni concernenti il mantenimento e lo sviluppo della
+Unione particolare e l’applicazione del presente Accordo;
 
 17
 
@@ -513,8 +511,7 @@ Proprietà industriale
 
 ii)
 
-impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei paesi dell’Unione particolare che non hanno ratificato il
-presente Atto o non vi hanno aderito;
+impartisce all’Ufficio internazionale le direttive concernenti la preparazione delle conferenze di revisione, tenuto debito conto delle osservazioni dei paesi dell’Unione particolare che non hanno ratificato il presente Atto o non vi hanno aderito;
 iii) modifica il Regolamento d’esecuzione18 e stabilisce l’ammontare degli
 emolumenti indicati nell’articolo 8.2) e le altre tasse relative alla registrazione internazionale;
 iv) esamina e approva le relazioni e le attività del Direttore generale
@@ -549,9 +546,12 @@ La metà dei paesi membri dell’Assemblea costituisce il quorum.
 
 c)
 
-Nonostante le disposizioni del comma b), qualora il numero dei paesi
-rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura, divengono esecutorie solo quando siano soddisfatte le condizioni
-seguenti: L’Ufficio internazionale comunica dette risoluzioni ai paesi membri dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
+Nonostante le disposizioni del comma b), qualora il numero dei paesi rappresentati in una sessione risulti inferiore alla metà, ma uguale o superiore a
+un terzo dei paesi membri dell’Assemblea, questa può deliberare; tuttavia, le
+risoluzioni dell’Assemblea, eccettuate quelle concernenti la procedura,
+divengono esecutorie solo quando siano soddisfatte le condizioni seguenti:
+L’Ufficio internazionale comunica dette risoluzioni ai paesi membri
+dell’Assemblea che non erano rappresentati, invitandoli a esprimere per
 iscritto, entro tre mesi dalla data della comunicazione, il loro voto o la loro
 astensione. Se, allo scadere dei termine, il numero dei paesi che hanno espresso il loro voto o la loro astensione risulta almeno uguale al numero dei
 paesi mancanti per il conseguimento del quorum durante la sessione, le dette
@@ -560,17 +560,15 @@ RS 0.232.112.21
 Nuovo testo giusta l’emendamento del 2 ott. 1979, in vigore per la Svizzera dal
 23 ott. 1983 (RU 1984 44).
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
 
-risoluzioni divengono esecutorie, purché nel contempo sia acquisita la
-maggioranza necessaria.
+risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
 d)
 
-Riservate le disposizioni dell’articolo 13.2), l’Assemblea decide con la
-maggioranza dei due terzi dei voti espressi.
+Riservate le disposizioni dell’articolo 13.2), l’Assemblea decide con la maggioranza dei due terzi dei voti espressi.
 
 e)
 
@@ -612,9 +610,8 @@ I compiti relativi alla registrazione internazionale e gli altri compiti amminis
 
 b)
 
-L’Ufficio internazionale, in particolare, prepara le riunioni e funge da
-segreteria dell’Assemblea, come anche dei comitati di esperti e gruppi di
-lavoro da essa creati.
+L’Ufficio internazionale, in particolare, prepara le riunioni e funge da segreteria dell’Assemblea, come anche dei comitati di esperti e gruppi di lavoro
+da essa creati.
 
 c)
 
@@ -660,10 +657,8 @@ L’Unione particolare ha un bilancio preventivo.
 
 b)
 
-Il bilancio preventivo dell’Unione particolare comprende gli introiti e le
-spese proprie dell’Unione particolare, il suo contributo al bilancio delle
-spese comuni alle Unioni e, se è il caso, la somma messa a disposizione del
-bilancio della Conferenza dell’Organizzazione.
+Il bilancio preventivo dell’Unione particolare comprende gli introiti e le spese proprie dell’Unione particolare, il suo contributo al bilancio delle spese
+comuni alle Unioni e, se è il caso, la somma messa a disposizione del bilancio della Conferenza dell’Organizzazione.
 
 c)
 
@@ -703,9 +698,7 @@ c)
 Qualora il bilancio non sia stato ancora adottato all’inizio di un nuovo esercizio, il bilancio dell’anno precedente va ripreso secondo le modalità del
 regolamento finanziario.
 
-5) Riservate le disposizioni dell’alinea 4 a), l’ammontare delle tasse e somme
-dovute per gli altri servizi resi dall’Ufficio internazionale in relazione all’Unione
-particolare è stabilito dal Direttore generale, che ne fa rapporto all’Assemblea.
+5) Riservate le disposizioni dell’alinea 4 a), l’ammontare delle tasse e somme dovute per gli altri servizi resi dall’Ufficio internazionale in relazione all’Unione particolare è stabilito dal Direttore generale, che ne fa rapporto all’Assemblea.
 6) a)
 
 12
@@ -714,7 +707,7 @@ L’Unione particolare possiede un fondo di cassa costituito mediante un
 pagamento unico effettuato da ciascun paese dell’Unione particolare. Se il
 fondo diviene insufficiente, l’Assemblea ne decide l’aumento.
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
@@ -760,13 +753,11 @@ Art. 13
 
 1) Proposte di modificazione degli articoli 10, 11 e 12 e del presente articolo possono essere presentate da ciascun paese membro dell’Assemblea o dal Direttore generale. Quest’ultimo comunica le proposte ai paesi membri della Assemblea almeno
 sei mesi prima che vengano sottoposte all’esame della medesima.
-2) Qualsiasi modificazione degli articoli elencati nell’alinea 1 va adottata
-dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; tuttavia,
-le modificazioni dell’articolo 10 e del presente alinea esigono la maggioranza dei
+2) Qualsiasi modificazione degli articoli elencati nell’alinea 1 va adottata dall’Assemblea. La maggioranza richiesta è dei tre quarti dei voti espressi; tuttavia, le
+modificazioni dell’articolo 10 e del presente alinea esigono la maggioranza dei
 quattro quinti dei voti espressi.
 3) Ogni modificazione degli articoli elencati nell’alinea 1) entra in vigore un mese
-dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni
-d’accettazione, effettuate conformemente alle loro regole costituzionali rispettive, da
+dopo che il Direttore generale ha ricevuto, per iscritto, le notificazioni d’accettazione, effettuate conformemente alle loro regole costituzionali rispettive, da
 parte di tre quarti dei paesi che erano membri dell’Assemblea al momento in cui la
 modificazione è stata adottata. Una modificazione degli articoli in tal modo accettata
 vincola tutti i paesi che sono membri dell’Assemblea nel momento in cui la modificazione stessa entra in vigore o che ne divengono membri più tardi.
@@ -778,25 +769,25 @@ Art. 14
 
 Proprietà industriale
 
-[Ratifica e adesione - Entrata in vigore - Adesione ad Atti anteriori Rinvio all’articolo 24 della Convenzione di Parigi (Territori)]
+[Ratifica e adesione – Entrata in vigore – Adesione ad Atti anteriori
+– Rinvio all’articolo 24 della Convenzione di Parigi (Territori)]
 
 1) Ciascuno dei paesi dell’Unione particolare può ratificare il presente Atto se lo ha
 firmato, oppure aderirvi.
 2) a)
 
 Qualsiasi paese estraneo all’Unione particolare, partecipe della Convenzione
-di Parigi per la protezione della proprietà industriale21, può aderire al
-presente Atto e divenire così membro dell’Unione particolare.
+di Parigi per la protezione della proprietà industriale21, può aderire al presente Atto e divenire così membro dell’Unione particolare.
 
 b)
 
-L’Ufficio internazionale, non appena è informato che un tale paese ha
-aderito al presente Atto, invia all’Amministrazione di detto paese, conformemente all’articolo 3, una notificazione collettiva dei marchi che, a quel
-momento, fruiscono della protezione internazionale.
+L’Ufficio internazionale, non appena è informato che un tale paese ha aderito al presente Atto, invia all’Amministrazione di detto paese, conformemente all’articolo 3, una notificazione collettiva dei marchi che, a quel momento,
+fruiscono della protezione internazionale.
 
 c)
 
-Tale notificazione assicura, di per sé, ai sopraindicati marchi il beneficio delle disposizioni precedenti sul territorio di detto paese e fa decorrere il termine di un anno, durante il quale l’Amministrazione interessata può fare la dichiarazione prevista all’articolo 5.
+Tale notificazione assicura, di per sé, ai sopraindicati marchi il beneficio delle disposizioni precedenti sul territorio di detto paese e fa decorrere il termine di un anno, durante il quale l’Amministrazione interessata può fare la
+dichiarazione prevista all’articolo 5.
 
 d)
 
@@ -806,10 +797,9 @@ interessati, d’un immediato riconoscimento.
 
 e)
 
-Tale dichiarazione esonera l’Ufficio internazionale dalla notificazione
-collettiva suindicata. Esso si limita pertanto a notificare i marchi, per i quali
-la richiesta di beneficiare dell’eccezione, di cui al comma d), gli pervenga,
-con le dovute precisioni, entro un anno a decorrere dall’accessione del nuovo
+Tale dichiarazione esonera l’Ufficio internazionale dalla notificazione collettiva suindicata. Esso si limita pertanto a notificare i marchi, per i quali la
+richiesta di beneficiare dell’eccezione, di cui al comma d), gli pervenga, con
+le dovute precisioni, entro un anno a decorrere dall’accessione del nuovo
 paese.
 
 f)
@@ -838,7 +828,7 @@ effettiva della sua adesione.
 
 RS 0.232.01/.04
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
@@ -863,8 +853,7 @@ a tutti i benefici riconosciuti nel presente Atto.
 del 15 giugno 195722 solo se, contemporaneamente, ratifica il presente Atto o vi
 aderisce. L’adesione ad Atti anteriori a quello di Nizza non è ammessa, anche se
 fatta congiuntamente con la ratifica del presente Atto o con l’adesione ad esso.
-7) Sono applicabili al presente Accordo le disposizioni dell’articolo 24 della
-Convenzione di Parigi per la protezione della proprietà industriale23.
+7) Sono applicabili al presente Accordo le disposizioni dell’articolo 24 della Convenzione di Parigi per la protezione della proprietà industriale23.
 Art. 15
 
 [Denuncia]
@@ -957,7 +946,7 @@ hanno aderito possono, durante cinque anni dall’entrata in vigore della Conven
 
 RS 0.232.112.2
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
 0.232.112.3
@@ -981,13 +970,10 @@ RS 0.230
 
 Proprietà industriale
 
-Campo d’applicazione il 20 settembre 200627
-Stati partecipantia
+Campo d'applicazione il 7 aprile 201027
+Stati partecipanti
 
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
+a
 
 Albania
 Algeria
@@ -1000,8 +986,7 @@ Bhutan
 Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
-Cecoslovacchia
-Cina
+Cina*
 Cipro
 Corea (Nord)
 Croazia
@@ -1021,12 +1006,24 @@ Francesi
 Germania
 Iran
 Italia
-Jugoslavia
 Kazakstan
 Kenya
 Kirghizistan
 Lesotho
 Lettonia
+Liberia
+Liechtenstein
+Lussemburgo
+27
+
+18
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 4 luglio
 24 marzo
@@ -1039,7 +1036,6 @@ Lettonia
 2 giugno
 25 aprile
 18 dicembre
-22 settembre
 4 luglio
 4 agosto
 7 marzo
@@ -1067,7 +1063,6 @@ Lettonia
 1993 S
 1985 A
 1992 S
-1970 A
 1989 A
 2003 A
 1980 A
@@ -1095,7 +1090,6 @@ Lettonia
 1° marzo
 1° agosto
 1° gennaio
-22 dicembre
 4 ottobre
 4 novembre
 10 giugno
@@ -1123,7 +1117,6 @@ Lettonia
 1992
 1985
 1993
-1970
 1989
 2003
 1980
@@ -1144,80 +1137,82 @@ Lettonia
 19 giugno
 25 settembre
 20 gennaio
-11 luglio
 16 febbraio
 26 marzo
 14 febbraio
 12 novembre
 29 settembre
+25 settembre
+21 febbraio
+19 dicembre
 
 1975
 1970
 2003 A
 1977
-1973
 1993 S
 1998 A
 1994 S
 1998 A
 1994 A
+1995 A
+1972
+1974
 
 12 agosto
 19 settembre
 25 dicembre
 24 aprile
-16 ottobre
 25 dicembre
 26 giugno
 25 dicembre
 12 febbraio
 1° gennaio
+25 dicembre
+25 maggio
+24 marzo
 
 1975
 1970
 2003
 1977
-1973
 1991
 1998
 1991
 1999
 1995
+1995
+1972
+1975
 
-27
-
-18
-
-Entrata in vigore
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.232.112.3
 
-Registrazione dei marchi di fabbrica o di commercio –
+Registrazione dei marchi di fabbrica o di commercio.
 Acc. di Madrid riveduto a Stoccolma
 
-Stati partecipantia
+a
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Liberia
-Liechtenstein
-Lussemburgo
 Macedonia
 Marocco
 Moldova
 Monaco
+Mongolia
+Montenegro
 Mozambico
 Namibia
 Paesi Bassi
 Polonia
 Portogallo
 Romania
+Russia
 San Marino
 Serbia
 Sierra Leone
@@ -1231,22 +1226,21 @@ Swaziland
 Tagikistan
 Ucraina
 Ungheria
-Uzbekistan
 Vietnam
 
-25 settembre
-21 febbraio
-19 dicembre
 23 luglio
 16 ottobre
 14 febbraio
 27 giugno
+16 gennaio
+4 dicembre
 7 luglio
 31 marzo
 4 dicembre
 14 dicembre
 22 agosto
 28 febbraio
+15 marzo
 26 marzo
 14 giugno
 17 marzo
@@ -1260,24 +1254,29 @@ Vietnam
 14 febbraio
 21 settembre
 18 dicembre
-18 agosto
 7 aprile
+
+Stati partecipanti
+
+*
+
+a
 
 Entrata in vigore
 
-1995 A
-1972
-1974
 1993 S
 1975
 1994 S
 1975
+1985
+2006 S
 1998 A
 2004 A
 1974
 1990 A
 1988
 1969
+1976
 1991 A
 2001 S
 1997 A
@@ -1291,22 +1290,21 @@ Entrata in vigore
 1994 S
 1992 S
 1969
-1993 S
 1981
 
-25 dicembre
-25 maggio
-24 marzo
 8 settembre
 24 gennaio
 25 dicembre
 4 ottobre
+21 aprile
+3 giugno
 7 ottobre
 30 giugno
 6 marzo
 18 marzo
 22 novembre
 19 settembre
+1° luglio
 26 giugno
 27 aprile
 17 giugno
@@ -1320,22 +1318,21 @@ Entrata in vigore
 25 dicembre
 25 dicembre
 19 settembre
-25 dicembre
 2 luglio
 
-1995
-1972
-1975
 1991
 1976
 1991
 1975
+1985
+2006
 1998
 2004
 1975
 1991
 1988
 1970
+1976
 1991
 1992
 1997
@@ -1349,10 +1346,15 @@ Entrata in vigore
 1991
 1991
 1970
-1991
 1976
 
-a Tutti gli Stati partecipanti hanno invocato il beneficio dell’articolo 3bis.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/ oppure ottenuto
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Tutti gli Stati partecipanti hanno invocato il beneficio dell'articolo 3bis.
 
 19
 

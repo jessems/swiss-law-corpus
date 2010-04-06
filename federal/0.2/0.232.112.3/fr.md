@@ -4,8 +4,8 @@ sr: "0.232.112.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693"
 title: "Arrangement de Madrid concernant l'enregistrement international des marques révisé à Stockholm le 14 juillet 1967"
 lang: "fr"
-version: "2006-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20060920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20060920-fr-pdf-a.pdf"
+version: "2010-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1689_1694_1693/20100407/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1689_1694_1693-20100407-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 décembre 19692
 Instrument de ratification déposé par la Suisse le 26 janvier 1970
 Entré en vigueur pour la Suisse le 19 septembre 1970
 
-(Etat le 14 novembre 2006)
+(Etat le 7 avril 2010)
 
 Art. 1
 
@@ -31,28 +31,30 @@ du Bureau international – Définition du pays d’origine]
 1) Les pays auxquels s’applique le présent Arrangement sont constitués à l’état
 d’Union particulière pour l’enregistrement international des marques.
 2) Les ressortissants de chacun des pays contractants pourront s’assurer, dans tous
-les autres pays parties au présent Arrangement, la protection de leurs marques applicables aux produits ou services enregistrés dans le pays d’origine, moyennant le dépôt desdites marques au Bureau international de la propriété intellectuelle (ci-après
-dénommé «Le Bureau international») visé dans la Convention instituant l’Organisation Mondiale de la Propriété Intellectuelle3 (ci-après dénommé «l’Organisation»),
-fait par l’entremise de l’Administration dudit pays d’origine.
+les autres pays parties au présent Arrangement, la protection de leurs marques applicables aux produits ou services enregistrés dans le pays d’origine, moyennant le
+dépôt desdites marques au Bureau international de la propriété intellectuelle
+(ci-après dénommé «Le Bureau international») visé dans la Convention instituant
+l’Organisation Mondiale de la Propriété Intellectuelle3 (ci-après dénommé
+«l’Organisation»), fait par l’entremise de l’Administration dudit pays d’origine.
 3) Sera considéré comme pays d’origine le pays de l’Union particulière où le déposant a un établissement industriel ou commercial effectif et sérieux; s’il n’a pas un
 tel établissement dans un pays de l’Union particulière, le pays de l’Union particulière où il a son domicile; s’il n’a pas de domicile dans l’Union particulière, le pays
 de sa nationalité s’il est ressortissant d’un pays de l’Union particulière.
 Art. 2
 
-[Renvoi à l’article 3 de la Convention de Paris (Assimilation
+[Renvoi à l’art. 3 de la Convention de Paris (Assimilation
 de certaines catégories de personnes aux ressortissants des pays
 de l’Union)]
 
 Sont assimilés aux ressortissants des pays contractants les ressortissants des pays
-n’ayant pas adhéré au présent Arrangement qui, sur le territoire de l’Union particulière constituée par ce dernier, satisfont aux conditions établies par l’article 3 de la
+n’ayant pas adhéré au présent Arrangement qui, sur le territoire de l’Union particulière constituée par ce dernier, satisfont aux conditions établies par l’art. 3 de la
 Convention de Paris pour la protection de la propriété industrielle4.
 
-RO 1970 1694; FF 1968 II 917
+RO 1970 1694
 1
 Des titres ont été ajoutés aux articles de l’arrangement afin d’en faciliter la lecture;
 le texte original ne contient pas de titres.
 2
-Art. 1er ch. 5 de l’AF du 2 déc. 1969 (RO 1970 601)
+Art. 1 ch. 5 de l’AF du 2 déc. 1969 (RO 1970 601)
 3
 RS 0.230
 4
@@ -79,43 +81,41 @@ Le classement indiqué par le déposant sera soumis au contrôle du Bureau inter
 entre l’Administration nationale et le Bureau international, l’avis de ce dernier sera
 déterminant.
 3) Si le déposant revendique la couleur à titre d’élément de sa marque, il sera tenu:
-1°
+1.
 
 de le déclarer et d’accompagner son dépôt d’une mention indiquant la couleur ou la combinaison de couleurs revendiquée;
 
-2°
+2.
 
-de joindre à sa demande des exemplaires en couleur de ladite marque, qui seront annexées aux notifications faites par le Bureau international. Le nombre
-de ces exemplaires sera fixé par le Règlement d’exécution.
+de joindre à sa demande des exemplaires en couleur de ladite marque, qui
+seront annexées aux notifications faites par le Bureau international. Le nombre de ces exemplaires sera fixé par le Règlement d’exécution.
 
 4) Le Bureau international enregistrera immédiatement les marques déposées
-conformément à l’article 1er. L’enregistrement portera la date de la demande d’enregistrement international au pays d’origine pourvu que la demande ait été reçue par le
+conformément à l’art. 1. L’enregistrement portera la date de la demande d’enregistrement international au pays d’origine pourvu que la demande ait été reçue par le
 Bureau international dans le délai de deux mois à compter de cette date. Si la demande n’a pas été reçue dans ce délai, le Bureau international l’inscrira à la date à
 laquelle il l’a reçue. Le Bureau international notifiera cet enregistrement sans retard
 aux Administrations intéressées. Les marques enregistrées seront publiées dans une
 feuille périodique éditée par le Bureau international, au moyen des indications
-contenues dans la demande d’enregistrement. En ce qui concerne les marques comportant un élément figuratif ou un graphisme spécial, le Règlement d’exécution déterminera si un cliché doit être fourni par le déposant.
-5) En vue de la publicité à donner dans les pays contractants aux marques enregistrées, chaque Administration recevra du Bureau international un nombre
-d’exemplaires gratuits et un nombre d’exemplaires à prix réduit de la susdite publication proportionnels au nombre d’unités mentionnés à l’article 16.4)a) de la
-Convention de Paris pour la protection de la propriété industrielle7 dans les conditions fixées par le Règlement d’exécution. Cette publicité sera considérée dans tous
+contenues dans la demande d’enregistrement. En ce qui concerne les marques comportant un élément figuratif ou un graphisme spécial, le Règlement d’exécution
+déterminera si un cliché doit être fourni par le déposant.
+5) En vue de la publicité à donner dans les pays contractants aux marques enregistrées, chaque Administration recevra du Bureau international un nombre d’exemplaires gratuits et un nombre d’exemplaires à prix réduit de la susdite publication
+proportionnels au nombre d’unités mentionnés à l’art. 16.4)a) de la Convention de
 
 5
 6
-7
 
 2
 
 RS 0.232.112.21
 RS 0.232.112.7/.9
-RS 0.232.04 et 0.232.01/.03 art. 13 al. 8
 
 Enregistrement des marques de fabrique ou de commerce –
 Ar. de Madrid revisé à Stockholm
 
 0.232.112.3
 
-les pays contractants comme pleinement suffisante et aucune autre ne pourra être
-exigée du déposant.
+Paris pour la protection de la propriété industrielle7 dans les conditions fixées par le
+Règlement d’exécution. Cette publicité sera considérée dans tous les pays contractants comme pleinement suffisante et aucune autre ne pourra être exigée du déposant.
 Art. 3bis
 
 [«Limitation territoriale»]
@@ -129,10 +129,10 @@ Art. 3ter
 [Demande «d’extension territoriale»]
 
 1) La demande d’extension à un pays ayant fait usage de la faculté ouverte par
-l’article 3bis de la protection résultant de l’enregistrement international devra faire
-l’objet d’une mention spéciale dans la demande visée à l’article 3, alinéa 1).
+l’art. 3bis de la protection résultant de l’enregistrement international devra faire
+l’objet d’une mention spéciale dans la demande visée à l’art. 3, al. 1).
 2) La demande d’extension territoriale formulée postérieurement à l’enregistrement
-international devra être présentée par l’entremise de ]’Administration du pays
+international devra être présentée par l’entremise de l’Administration du pays
 d’origine sur un formulaire prescrit par le Règlement d’exécution8. Elle sera immédiatement enregistrée par le Bureau international qui la notifiera sans retard à la ou
 aux Administrations intéressées. Elle sera publiée dans la feuille périodique éditée
 par le Bureau international. Cette extension territoriale produira ses effets à partir de
@@ -143,17 +143,18 @@ Art. 4
 
 [Effets de l’enregistrement international]
 
-1) A partir de l’enregistrement ainsi fait au Bureau international selon les dispositions des articles 3 et 3ter, la protection de la marque dans chacun des pays contractants intéressés sera la même que si cette marque y avait été directement déposée. Le
-classement des produits ou des services prévu à l’article 3 ne lie pas les pays
-contractants quant à l’appréciation de l’étendue de la protection de la marque.
+1) A partir de l’enregistrement ainsi fait au Bureau international selon les dispositions des art. 3 et 3ter, la protection de la marque dans chacun des pays contractants
+intéressés sera la même que si cette marque y avait été directement déposée. Le
+classement des produits ou des services prévu à l’art. 3 ne lie pas les pays contractants quant à l’appréciation de l’étendue de la protection de la marque.
 2) Toute marque qui a été l’objet d’un enregistrement international jouira du droit
-de priorité établi par l’article 4 de la Convention de Paris pour la protection de la
-propriété industrielle9 sans qu’il soit nécessaire d’accomplir les formalités prévues
-dans la lettre D de cet article.
+de priorité établi par l’art. 4 de la Convention de Paris pour la protection de la propriété industrielle9 sans qu’il soit nécessaire d’accomplir les formalités prévues dans
+la lettre D de cet article.
 
+7
 8
 9
 
+RS 0.232.04 et 0.232.01/.03 art. 13 al. 8
 RS 0.232.112.21
 RS 0.232.01/.04
 
@@ -172,14 +173,15 @@ nationaux antérieurs]
 ou de son ayant cause, l’enregistrement international sera considéré comme substitué
 aux enregistrements nationaux antérieurs, sans préjudice des droits acquis par le fait
 de ces derniers.
-2) L’Administration nationale est, sur demande, tenue de prendre acte, dans ses registres, de l’enregistrement international.
+2) L’Administration nationale est, sur demande, tenue de prendre acte, dans ses
+registres, de l’enregistrement international.
 Art. 5
 
 [Refus par les Administrations nationales]
 
 1) Dans les pays où leur législation les y autorise, les Administrations auxquelles le
 Bureau international notifiera l’enregistrement d’une marque, ou la demande
-d’extension de protection formulée conformément à l’article 3ter, auront la faculté de
+d’extension de protection formulée conformément à l’art. 3ter, auront la faculté de
 déclarer que la protection ne peut être accordée à cette marque sur leur territoire. Un
 tel refus ne pourra être opposé que dans les conditions qui s’appliqueraient, en vertu
 de la Convention de Paris pour la protection de la propriété industrielle10, à une marque déposée à l’enregistrement national. Toutefois, la protection ne pourra être refusée, même partiellement, pour le seul motif que la législation nationale n’autoriserait
@@ -188,7 +190,7 @@ produits ou de services.
 2) Les Administrations qui voudront exercer cette faculté devront notifier leur refus
 avec indication de tous les motifs, au Bureau international, dans le délai prévu par
 leur loi nationale, et au plus tard, avant la fin d’une année comptée à partir de
-l’enregistrement international de la marque ou de la demande d’extension de protection formulée conformément à l’article 3ter.
+l’enregistrement international de la marque ou de la demande d’extension de protection formulée conformément à l’art. 3ter.
 3) Le Bureau international transmettra sans retard à l’Administration du pays
 d’origine et au titulaire de la marque ou à son mandataire, si celui-ci a été indiqué au
 Bureau par ladite Administration, un des exemplaires de la déclaration de refus ainsi
@@ -197,7 +199,8 @@ par lui directement déposée dans le pays où la protection est refusée.
 4) Les motifs de refus d’une marque devront être communiqués par le Bureau international aux intéressés qui lui en feront la demande.
 5) Les Administrations qui, dans le délai maximum susindiqué d’un an, n’auront
 communiqué au sujet d’un enregistrement de marque ou d’une demande d’extension
-de protection aucune décision de refus provisoire ou définitif au Bureau international, perdront le bénéfice de la faculté prévue à l’alinéa 1) du présent article concernant la marque en cause.
+de protection aucune décision de refus provisoire ou définitif au Bureau international, perdront le bénéfice de la faculté prévue à l’al. 1) du présent article concernant
+la marque en cause.
 6) L’invalidation d’une marque internationale ne pourra être prononcée par les autorités compétentes sans que le titulaire de la marque ait été mis en mesure de faire
 valoir ses droits en temps utile. Elle sera notifiée au Bureau international.
 
@@ -240,15 +243,16 @@ de l’enregistrement international – Cessation de la protection au pays
 d’origine]
 
 1) L’enregistrement d’une marque au Bureau international est effectué pour vingt
-ans, avec possibilité de renouvellement dans les conditions fixées à l’article 7.
+ans, avec possibilité de renouvellement dans les conditions fixées à l’art. 7.
 2) A l’expiration d’un délai de cinq ans à dater de l’enregistrement international,
 celui-ci devient indépendant de la marque nationale préalablement enregistrée au
 pays d’origine, sous réserve des dispositions suivantes.
 3) La protection résultant de l’enregistrement international, ayant ou non fait l’objet
 d’une transmission, ne pourra plus être invoquée en tout ou partie lorsque, dans les
-cinq ans de la date de l’enregistrement international, la marque nationale, préalablement enregistrée au pays d’origine selon l’article 1er ne jouira plus en tout ou partie
-de la protection légale dans ce pays. Il en sera de même lorsque cette protection légale aura cessé ultérieurement par suite d’une action introduite avant l’expiration du
-délai de cinq ans.
+cinq ans de la date de l’enregistrement international, la marque nationale, préalablement enregistrée au pays d’origine selon l’art. 1 ne jouira plus en tout ou partie de la
+protection légale dans ce pays. Il en sera de même lorsque cette protection légale
+aura cessé ultérieurement par suite d’une action introduite avant l’expiration du délai
+de cinq ans.
 4) En cas de radiation volontaire ou d’office, l’Administration du pays d’origine
 demandera la radiation de la marque au Bureau international, lequel procédera à
 cette opération. En cas d’action judiciaire, l’Administration susdite communiquera
@@ -268,10 +272,10 @@ Propriété industrielle
 
 [Renouvellement de l’enregistrement international]
 
-1) L’enregistrement pourra toujours être renouvelé pour une période de vingt ans,
-à compter de l’expiration de la période précédente, par le simple versement de
+1) L’enregistrement pourra toujours être renouvelé pour une période de vingt ans, à
+compter de l’expiration de la période précédente, par le simple versement de
 l’émolument de base et, le cas échéant, des émoluments supplémentaires et des
-compléments d’émoluments prévus par l’article 8, alinéa 2).
+compléments d’émoluments prévus par l’art. 8, al. 2).
 2) Le renouvellement ne pourra comporter aucune modification par rapport au précédent enregistrement en son dernier état.
 3) Le premier renouvellement effectué conformément aux dispositions de l’Acte de
 Nice du 15 juin 195712 ou du présent Acte devra comporter l’indication des classes
@@ -297,16 +301,17 @@ un émolument de base;
 
 b)
 
-un émolument supplémentaire pour toute classe de la classification internationale en sus de la troisième dans laquelle seront rangés les produits ou services auxquels s’applique la marque;
+un émolument supplémentaire pour toute classe de la classification internationale en sus de la troisième dans laquelle seront rangés les produits ou
+services auxquels s’applique la marque;
 
 c)
 
 un complément d’émolument pour toute demande d’extension de protection
-conformément à l’article 3ter.
+conformément à l’art. 3ter.
 
-3) Toutefois, l’émolument supplémentaire spécifié à l’alinéa 2), lettre b), pourra être
-réglé dans un délai à fixer par le Règlement d’exécution14, si le nombre des classes
-de produits ou services a été fixé ou contesté par le Bureau international et sans qu’il
+3) Toutefois, l’émolument supplémentaire spécifié à l’al. 2), let. b), pourra être réglé
+dans un délai à fixer par le Règlement d’exécution14, si le nombre des classes de
+produits ou services a été fixé ou contesté par le Bureau international et sans qu’il
 soit porté préjudice à la date de l’enregistrement. Si, à l’expiration du délai susdit,
 l’émolument supplémentaire n’a pas été payé ou si la liste des produits ou services
 n’a pas été réduite par le déposant dans la mesure nécessaire, la demande
@@ -328,22 +333,25 @@ Ar. de Madrid revisé à Stockholm
 0.232.112.3
 
 4) Le produit annuel des diverses recettes de l’enregistrement international, à
-l’exception de celles prévues sous b) et c) de l’alinéa 2), sera réparti par parts égales
+l’exception de celles prévues sous b) et c) de l’al. 2), sera réparti par parts égales
 entres les pays parties au présent Acte par les soins du Bureau international, après
 déduction des frais et charges nécessités par l’exécution dudit Acte. Si, au moment
 de l’entrée en vigueur du présent Acte, un pays ne l’a pas encore ratifié ou n’y a pas
 encore adhéré, il aura droit, jusqu’à la date d’effet de sa ratification ou de son adhésion, à une répartition de l’excédent de recettes calculé sur la base de l’Acte antérieur qui lui est applicable.
-5) Les sommes provenant des émoluments supplémentaires visés à l’alinéa 2), lettre
-b), seront réparties à l’expiration de chaque année entre les pays parties au présent
-Acte ou à l’Acte de Nice du 15 juin 195715 proportionnellement au nombre de marques pour lesquelles la protection aura été demandée dans chacun d’eux durant
-l’année écoulée, ce nombre étant affecté, en ce qui concerne les pays à examen préalable, d’un coefficient qui sera déterminé par le Règlement d’exécution. Si, au moment de l’entrée en vigueur du présent Acte, un pays ne l’a pas encore ratifié ou n’y
-a pas encore adhéré, il aura droit, jusqu’à la date d’effet de sa ratification ou de son
-adhésion, à une répartition des sommes calculées sur la base de l’Acte de Nice.
-6) Les sommes provenant des compléments d’émoluments visés à l’alinéa 2), lettre
-c), seront réparties selon les règles de l’alinéa 5) entre les pays ayant fait usage de la
-faculté prévue à l’article 3bis. Si, au moment de l’entrée en vigueur du présent Acte,
-un pays ne l’a pas encore ratifié ou n’y a pas encore adhéré, il aura droit, jusqu’à la
-date d’effet de sa ratification ou de son adhésion, à une répartition des sommes calculées sur la base de l’Acte de Nice.
+5) Les sommes provenant des émoluments supplémentaires visés à l’al. 2), let. b),
+seront réparties à l’expiration de chaque année entre les pays parties au présent Acte
+ou à l’Acte de Nice du 15 juin 195715 proportionnellement au nombre de marques
+pour lesquelles la protection aura été demandée dans chacun d’eux durant l’année
+écoulée, ce nombre étant affecté, en ce qui concerne les pays à examen préalable,
+d’un coefficient qui sera déterminé par le Règlement d’exécution. Si, au moment de
+l’entrée en vigueur du présent Acte, un pays ne l’a pas encore ratifié ou n’y a pas
+encore adhéré, il aura droit, jusqu’à la date d’effet de sa ratification ou de son adhésion, à une répartition des sommes calculées sur la base de l’Acte de Nice.
+6) Les sommes provenant des compléments d’émoluments visés à l’al. 2), let. c),
+seront réparties selon les règles de l’al. 5) entre les pays ayant fait usage de la faculté
+prévue à l’art. 3bis. Si, au moment de l’entrée en vigueur du présent Acte, un pays ne
+l’a pas encore ratifié ou n’y a pas encore adhéré, il aura droit, jusqu’à la date d’effet
+de sa ratification ou de son adhésion, à une répartition des sommes calculées sur la
+base de l’Acte de Nice.
 Art. 8bis
 
 [Renonciation pour un ou plusieurs pays]
@@ -361,7 +369,9 @@ et services mentionnés dans l’enregistrement international –
 Additions à cette liste – Substitutions dans cette liste]
 
 1) L’Administration du pays du titulaire notifiera également au Bureau international
-les annulations, radiations, renonciations, transmissions et autres changements apportés à l’inscription de la marque dans le registre national, si ces changements affectent aussi l’enregistrement international.
+les annulations, radiations, renonciations, transmissions et autres changements
+apportés à l’inscription de la marque dans le registre national, si ces changements
+affectent aussi l’enregistrement international.
 2) Le Bureau inscrira ces changements dans le Registre international, les notifiera à
 son tour aux Administrations des pays contractants et les publiera dans son journal.
 
@@ -375,10 +385,11 @@ RS 0.232.112.2
 
 Propriété industrielle
 
-3) On procédera de même lorsque le titulaire de l’enregistrement international demandera à réduire la liste des produits ou services auxquels il s’applique.
+3) On procédera de même lorsque le titulaire de l’enregistrement international
+demandera à réduire la liste des produits ou services auxquels il s’applique.
 4) Ces opérations peuvent être soumises à une taxe qui sera fixée par le Règlement
 d’exécution16.
-5) L’addition ultérieure d’un nouveau produit ou service à la liste ne peut être obtenue que par un nouveau dépôt effectué conformément aux prescriptions de l’article 3.
+5) L’addition ultérieure d’un nouveau produit ou service à la liste ne peut être obtenue que par un nouveau dépôt effectué conformément aux prescriptions de l’art. 3.
 6) A l’addition est assimilée la substitution d’un produit ou service à un autre.
 Art. 9bis
 
@@ -403,12 +414,13 @@ Art. 9ter
 
 [Cession d’une marque internationale pour une partie seulement
 des produits ou services enregistrés ou pour certains
-des pays contractants – Renvoi à l’article 6quater de la Convention
+des pays contractants – Renvoi à l’art. 6quater de la Convention
 de Paris (Transfert de la marque)]
 
 1) Si la cession d’une marque internationale pour une partie seulement des produits
 ou services enregistrés est notifiée au Bureau international, celui-ci l’inscrira dans
-son Registre. Chacun des pays contractants aura la faculté de ne pas admettre la validité de cette cession si les produits ou services compris dans la partie ainsi cédée
+son Registre. Chacun des pays contractants aura la faculté de ne pas admettre la
+validité de cette cession si les produits ou services compris dans la partie ainsi cédée
 sont similaires à ceux pour lesquels la marque reste enregistrée au profit du cédant.
 2) Le Bureau international inscrira également une cession de la marque internationale pour un ou plusieurs des pays contractants seulement.
 
@@ -424,11 +436,9 @@ Ar. de Madrid revisé à Stockholm
 0.232.112.3
 
 3) Si, dans les cas précédents, il intervient un changement du pays du titulaire,
-l’Administration à laquelle ressortit le nouveau titulaire devra, si la marque internationale a été transmise avant l’expiration du délai de cinq ans à compter de
-l’enregistrement international, donner l’assentiment requis conformément à l’article
-9bis.
+l’Administration à laquelle ressortit le nouveau titulaire devra, si la marque internationale a été transmise avant l’expiration du délai de cinq ans à compter de l’enregistrement international, donner l’assentiment requis conformément à l’art. 9bis.
 4) Les dispositions des alinéas précédents ne sont applicables que sous la réserve de
-l’article 6quater de la Convention de Paris pour la protection de la propriété industrielle17.
+l’art. 6quater de la Convention de Paris pour la protection de la propriété industrielle17.
 Art. 9quater
 
 [Administration commune de plusieurs pays contractants – Plusieurs
@@ -488,7 +498,8 @@ RS 0.232.01/.04
 Propriété industrielle
 
 iii) modifie le Règlement d’exécution18 et fixe le montant des émoluments
-mentionnés à l’article 8.2) et des autres taxes relatives à l’enregistrement international;
+mentionnés à l’art. 8.2) et des autres taxes relatives à l’enregistrement
+international;
 iv) examine et approuve les rapports et les activités du Directeur général
 relatifs à l’Union particulière et lui donne toutes directives utiles
 concernant les questions de la compétence de l’Union particulière;
@@ -500,7 +511,7 @@ réalisation des objets de l’Union particulière;
 viii) décide quels sont les pays non membres de l’Union particulière et quelles sont les organisations intergouvernementales et internationales non
 gouvernementales qui peuvent être admis à ses réunions en qualité
 d’observateurs;
-ix) adopte les modifications des articles 10 à 13;
+ix) adopte les modifications des art. 10 à 13;
 x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
 de l’Union particulière;
 xi) s’acquitte de toutes autres tâches qu’implique le présent Arrangement.
@@ -527,7 +538,7 @@ c)
 Nonobstant les dispositions du sous-alinéa b), si, lors d’une session, le nombre des pays représentés est inférieur à la moitié mais égal ou supérieur au
 tiers des pays membres de l’Assemblée, celle-ci peut prendre des décisions;
 toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent sa procédure, ne deviennent exécutoires que lorsque les conditions
-énoncées ci-après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les invitant a exprimer par écrit, dans un délai de trois mois à
+énoncées ci-après sont remplies. Le Bureau international communique lesdites décisions aux pays membres de l’Assemblée qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à
 compter de la date de ladite communication, leur vote ou leur abstention. Si,
 à l’expiration de ce délai, le nombre des pays ayant ainsi exprimé leur vote
 ou leur abstention est au moins égal au nombre de pays qui faisait défaut
@@ -535,7 +546,7 @@ pour que le quorum fût atteint lors de la session, lesdites décisions devienne
 
 d)
 
-Sous réserve des dispositions de l’article 13.2), les décisions de l’Assemblée
+Sous réserve des dispositions de l’art. 13.2), les décisions de l’Assemblée
 sont prises à la majorité des deux tiers des votes exprimés.
 
 RS 0.232.112.21
@@ -564,8 +575,7 @@ sont admis à ses réunions en qualité d’observateurs.
 4) a)
 
 L’Assemblée se réunit une fois tous les deux ans20 en session ordinaire sur
-convocation du Directeur général et, sauf cas exceptionnels, pendant la
-même période et au même lieu que l’Assemblée générale de l’Organisation.
+convocation du Directeur général et, sauf cas exceptionnels, pendant la même période et au même lieu que l’Assemblée générale de l’Organisation.
 
 b)
 
@@ -584,7 +594,8 @@ Art. 11
 
 1) a)
 
-Les tâches relatives à l’enregistrement international ainsi que les autres tâches administratives incombant à l’Union particulière sont assurées par le
+Les tâches relatives à l’enregistrement international ainsi que les autres
+tâches administratives incombant à l’Union particulière sont assurées par le
 Bureau international.
 
 b)
@@ -603,7 +614,8 @@ ou groupe de travail qu’elle peut créer. Le Directeur général ou un membre 
 3) a)
 
 Le Bureau international, selon les directives de l’Assemblée, prépare les
-conférences de revision des dispositions de l’Arrangement autres que les articles 10 à 13.
+conférences de revision des dispositions de l’Arrangement autres que les
+art. 10 à 13.
 
 b)
 
@@ -661,22 +673,23 @@ iii) les dons, legs et subventions;
 iv) les loyers, intérêts et autres revenus divers.
 4) a)
 
-Le montant des émoluments mentionnés à l’article 8.2) et des autres taxes
+Le montant des émoluments mentionnés à l’art. 8.2) et des autres taxes
 relatives à l’enregistrement international est fixé par l’Assemblée, sur proposition du Directeur général.
 
 b)
 
 Ce montant est fixé de manière à ce que les recettes de l’Union particulière
 provenant des émoluments, autres que les émoluments supplémentaires et les
-compléments d’émoluments visés à l’article 8.2)b) et c), des taxes et des autres sources de revenus permettent au moins de couvrir les dépenses du Bureau international intéressant l’Union particulière.
+compléments d’émoluments visés à l’art. 8.2)b) et c), des taxes et des autres
+sources de revenus permettent au moins de couvrir les dépenses du Bureau
+international intéressant l’Union particulière.
 
 c)
 
 Dans le cas où le budget n’est pas adopté avant le début d’un nouvel exercice, le budget de l’année précédente est reconduit selon les modalités prévues par le règlement financier.
 
-5) Sous réserve des dispositions de l’alinéa 4)a), le montant des taxes et sommes
-dues pour les autres services rendus par le Bureau international au titre de l’Union
-particulière est fixé par le Directeur général, qui fait rapport à l’Assemblée.
+5) Sous réserve des dispositions de l’al. 4)a), le montant des taxes et sommes dues
+pour les autres services rendus par le Bureau international au titre de l’Union particulière est fixé par le Directeur général, qui fait rapport à l’Assemblée.
 6) a)
 
 L’Union particulière possède un fonds de roulement constitué par un versement unique effectué par chaque pays de l’Union particulière. Si le fonds
@@ -723,15 +736,17 @@ laquelle elle a été notifiée.
 8) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs pays de l’Union particulière ou par des contrôleurs extérieurs, qui sont, avec leur consentement, désignés par l’Assemblée.
 Art. 13
 
-[Modification des articles 10 à 13]
+[Modification des art. 10 à 13]
 
-1) Des propositions de modification des articles 10, 11, 12 et du présent article peuvent être présentées par tout pays membre de l’Assemblée ou par le Directeur général. Ces propositions sont communiquées par ce dernier aux pays membres de
+1) Des propositions de modification des art. 10, 11, 12 et du présent article peuvent
+être présentées par tout pays membre de l’Assemblée ou par le Directeur général.
+Ces propositions sont communiquées par ce dernier aux pays membres de
 l’Assemblée six mois au moins avant d’être soumises à l’examen de l’Assemblée.
-2) Toute modification des articles visés à l’alinéa 1) est adoptée par l’Assemblée.
+2) Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 L’adoption requiert les trois quarts des votes exprimés; toutefois, toute modification
-de l’article 10 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
-3) Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois après
-la réception par le Directeur général des notifications écrites d’acceptation, effectuée
+de l’art. 10 et du présent alinéa requiert les quatre cinquièmes des votes exprimés.
+3) Toute modification des articles visés à l’al. 1) entre en vigueur un mois après la
+réception par le Directeur général des notifications écrites d’acceptation, effectuée
 en conformité avec leurs règles constitutionnelles respectives, de la part des trois
 quarts des pays qui étaient membres de l’Assemblée au moment où la modification a
 été adoptée. Toute modification desdits articles ainsi acceptée lie tous les pays qui
@@ -740,7 +755,7 @@ en deviennent membres à une date ultérieure.
 Art. 14
 
 [Ratification et adhésion - Entrée en vigueur – Adhésion
-à des Actes antérieurs – Renvoi à l’article 24 de la Convention
+à des Actes antérieurs – Renvoi à l’art. 24 de la Convention
 de Paris (Territoires)]
 
 1) Chacun des pays de l’Union particulière qui a signé le présent Acte peut le rectifier et, s’il ne l’a pas signé, peut y adhérer.
@@ -758,8 +773,8 @@ et devenir, de ce fait, membre de l’Union particulier.
 
 b)
 
-Dès que le Bureau international est informé qu’un tel pays a adhéré au présent Acte, il adresse à l’Administration de ce pays, conformément à l’article
-3, une notification collective des marques qui, à ce moment, jouissent de la
+Dès que le Bureau international est informé qu’un tel pays a adhéré au présent Acte, il adresse à l’Administration de ce pays, conformément à l’art. 3,
+une notification collective des marques qui, à ce moment, jouissent de la
 protection internationale.
 
 c)
@@ -767,7 +782,7 @@ c)
 Cette notification assure, par elle-même, auxdites marques, le bénéfice des
 précédentes dispositions sur le territoire dudit pays et fait courir le délai d’un
 an pendant lequel l’Administration intéressée peut faire la déclaration prévue
-par l’article 5.
+par l’art. 5.
 
 d)
 
@@ -787,11 +802,11 @@ f)
 
 Le Bureau international ne fait pas de notification collective à de tels pays
 qui, en adhérant au présent Acte, déclarent user de la faculté prévue à
-l’article 3bis. Ces pays peuvent en outre déclarer simultanément que
-l’application de cet Acte est limitée aux marques qui sont enregistrées à partir du jour où leur adhésion devient effective; cette limitation n’atteint toutefois pas les marques internationales ayant déjà fait antérieurement, dans ce
-pays, l’objet d’un enregistrement national identique et qui peuvent donner
-lieu à des demandes d’extension de protection formulées et notifiées
-conformément aux articles 3ter et 8.2)c).
+l’art. 3bis. Ces pays peuvent en outre déclarer simultanément que l’application de cet Acte est limitée aux marques qui sont enregistrées à partir du jour
+où leur adhésion devient effective; cette limitation n’atteint toutefois pas les
+marques internationales ayant déjà fait antérieurement, dans ce pays, l’objet
+d’un enregistrement national identique et qui peuvent donner lieu à des demandes d’extension de protection formulées et notifiées conformément aux
+art. 3ter et 8.2)c).
 
 g)
 
@@ -833,7 +848,7 @@ Nice du 15 juin 195722 que conjointement avec la ratification du présent Acte o
 l’adhésion à celui-ci. L’adhésion à des Actes antérieurs à l’Acte de Nice n’est pas
 admise, même conjointement avec la ratification du présent Acte ou l’adhésion à
 celui-ci.
-7) Les dispositions de l’article 24 de la Convention de Paris pour la protection de la
+7) Les dispositions de l’art. 24 de la Convention de Paris pour la protection de la
 propriété industrielle23 s’appliquent au présent Arrangement.
 Art. 15
 
@@ -850,8 +865,9 @@ notification.
 un pays avant l’expiration d’un délai de cinq ans à compter de la date à laquelle il est
 devenu membre de l’Union particulière.
 5) Les marques internationales enregistrées avant la date à laquelle la dénonciation
-devient effective, et non refusées dans l’année prévue à l’article 5, continuent, pendant la durée de la protection internationale, à bénéficier de la même protection que
-si elles avaient été directement déposées dans ce pays.
+devient effective, et non refusées dans l’année prévue à l’art. 5, continuent, pendant
+la durée de la protection internationale, à bénéficier de la même protection que si
+elles avaient été directement déposées dans ce pays.
 Art. 16
 
 [Application d’Actes antérieurs]
@@ -865,15 +881,17 @@ textes antérieurs au présent Acte.
 b)
 
 Toutefois, chaque pays de l’Union particulière qui a ratifié le présent Acte
-ou qui y a adhéré, reste soumis aux textes antérieurs qu’il n’a pas antérieurement dénoncés en vertu de l’article 12.4) de l’Acte de Nice du 15 juin
+ou qui y a adhéré, reste soumis aux textes antérieurs qu’il n’a pas antérieurement dénoncés en vertu de l’art. 12.4) de l’Acte de Nice du 15 juin 195725
 
 22
 23
 24
+25
 
 RS 0.232.112.2
 RS 0.232.04 et 0.232.01/.03 art. 16bis
 [RO 12 847, 19 227; RS 11 963 968 975; RS 0.232.112.2]
+RS 0.232.112.2
 
 15
 
@@ -881,8 +899,8 @@ RS 0.232.04 et 0.232.01/.03 art. 16bis
 
 Propriété industrielle
 
-195725 dans ses rapports avec les pays qui n’ont pas ratifié le présent Acte
-ou qui n’y ont pas adhéré.
+dans ses rapports avec les pays qui n’ont pas ratifié le présent Acte ou qui
+n’y ont pas adhéré.
 2) Les pays étrangers à l’Union particulière qui deviennent parties au présent Acte
 l’appliquent aux enregistrements internationaux effectués au Bureau international
 par l’entremise de l’Administration nationale de tout pays de l’Union particulière qui
@@ -913,7 +931,7 @@ pays de l’Union particulière et, sur demande, au Gouvernement de tout autre p
 l’Organisation des Nations Unies.
 5) Le Directeur général notifie aux Gouvernements de tous les pays de l’Union particulière les signatures, les dépôts d’instruments de ratification ou d’adhésion et de
 déclarations comprises dans ces instruments, l’entrée en vigueur de toutes dispositions du présent Acte, les notifications de dénonciation et les notifications faites en
-application des articles 3bis, 9quater, 13, 14.7) et 15.2).
+application des art. 3bis, 9quater, 13, 14.7) et 15.2).
 Art. 18
 
 [Dispositions transitoires]
@@ -924,28 +942,24 @@ considérées comme se rapportant respectivement au Bureau de l’Union établie
 Convention de Paris pour la protection de la propriété industrielle ou à son Directeur.
 2) Les pays de l’Union particulière qui n’ont pas ratifié le présent Acte ou n’y ont
 pas adhéré peuvent, pendant cinq ans après l’entrée en vigueur de la Convention
-
-25
+instituant l’Organisation26, exercer, s’ils le désirent, les droits prévus par les art. 10 à
+26
 
 16
 
-RS 0.232.112.2
+RS 0.230
 
 Enregistrement des marques de fabrique ou de commerce –
 Ar. de Madrid revisé à Stockholm
 
 0.232.112.3
 
-instituant l’Organisation26, exercer, s’ils le désirent, les droits prévus par les articles
-10 à 13 du présent Acte, comme s’ils étaient liés par ces articles. Tout pays qui désire exercer lesdits droits dépose à cette fin auprès du Directeur général une notification écrite qui prend effet à la date de sa réception. De tels pays sont réputés être
-membres de l’Assemblée jusqu’à l’expiration de ladite période.
+13 du présent Acte, comme s’ils étaient liés par ces articles. Tout pays qui désire
+exercer lesdits droits dépose à cette fin auprès du Directeur général une notification
+écrite qui prend effet à la date de sa réception. De tels pays sont réputés être membres de l’Assemblée jusqu’à l’expiration de ladite période.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent Acte.
 Fait à Stockholm, le 14 juillet 1967
 (Suivent les signatures)
-
-26
-
-RS 0.230
 
 17
 
@@ -953,8 +967,8 @@ RS 0.230
 
 Propriété industrielle
 
-Champ d'application le 20 septembre 200627
-Etats parties a
+Champ d’application le 7 avril 201027
+Etats partiesa
 
 Ratification
 Adhésion (A)
@@ -972,7 +986,7 @@ Belgique
 Bhoutan
 Bosnie et Herzégovine
 Bulgarie
-Chine
+Chine*
 Chypre
 Corée (Nord)
 Croatie
@@ -999,6 +1013,7 @@ Kirghizistan
 Lesotho
 Lettonie
 Libéria
+Liechtenstein
 
 4 juillet
 24 mars
@@ -1122,6 +1137,7 @@ Libéria
 12 novembre
 29 septembre
 25 septembre
+21 février
 
 1975
 1969
@@ -1133,6 +1149,7 @@ Libéria
 1998 A
 1994 A
 1995 A
+1972
 
 12 août
 19 septembre
@@ -1144,6 +1161,7 @@ Libéria
 12 février
 1er janvier
 25 décembre
+25 mai
 
 1975
 1970
@@ -1155,6 +1173,7 @@ Libéria
 1999
 1995
 1995
+1972
 
 27
 
@@ -1163,30 +1182,29 @@ Libéria
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 0.232.112.3
 
 Enregistrement des marques de fabrique ou de commerce –
 Ar. de Madrid revisé à Stockholm
 
-Etats parties a
+Etats partiesa
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Liechtenstein
 Luxembourg
 Macédoine
 Maroc
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Namibie
-Ouzbékistan
 Pays-Bas
 Pologne
 Portugal
@@ -1206,16 +1224,15 @@ Tadjikistan
 Ukraine
 Vietnam
 
-21 février
 19 décembre
 23 juillet
 16 octobre
 14 février
 27 juin
 16 janvier
+4 décembre
 7 juillet
 31 mars
-18 août
 4 décembre
 14 décembre
 22 août
@@ -1235,20 +1252,21 @@ Vietnam
 21 septembre
 7 avril
 
+*
+
 a
 
 Entrée en vigueur
 
-1972
 1974
 1993 S
 1975
 1994 S
 1975
 1985 A
+2006 S
 1998 A
 2004 A
-1993 S
 1974
 1990 A
 1988
@@ -1268,16 +1286,15 @@ Entrée en vigueur
 1992 S
 1981
 
-25 mai
 24 mars
 8 septembre
 24 janvier
 25 décembre
 4 octobre
 21 avril
+3 juin
 7 octobre
 30 juin
-25 décembre
 6 mars
 18 mars
 22 novembre
@@ -1297,16 +1314,15 @@ Entrée en vigueur
 25 décembre
 2 juillet
 
-1972
 1975
 1991
 1976
 1991
 1975
 1985
+2006
 1998
 2004
-1991
 1975
 1991
 1988
@@ -1326,6 +1342,11 @@ Entrée en vigueur
 1991
 1976
 
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
+la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Tous les Etats parties ont invoqué le bénéfice de l’art. 3bis.
 
 19
