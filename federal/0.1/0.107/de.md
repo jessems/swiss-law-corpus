@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-de-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19962
 Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997
 In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 1. Mai 2007)
+(Stand am 8. April 2010)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens –
@@ -28,8 +28,7 @@ in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündet
 Grundsätzen die Anerkennung der allen Mitgliedern der menschlichen Gesellschaft
 innewohnenden Würde und der Gleichheit und Unveräusserlichkeit ihrer Rechte die
 Grundlage von Freiheit, Gerechtigkeit und Frieden in der Welt bildet,
-eingedenk dessen, dass die Völker der Vereinten Nationen in der Charta ihren Glauben an die Grundrechte und an Würde und Wert des Menschen bekräftigt und
-beschlossen haben, den sozialen Fortschritt und bessere Lebensbedingungen in grösserer Freiheit zu fördern,
+eingedenk dessen, dass die Völker der Vereinten Nationen in der Charta ihren Glauben an die Grundrechte und an Würde und Wert des Menschen bekräftigt und beschlossen haben, den sozialen Fortschritt und bessere Lebensbedingungen in grösserer Freiheit zu fördern,
 in der Erkenntnis, dass die Vereinten Nationen in der Allgemeinen Erklärung der
 Menschenrechte und in den Internationalen Menschenrechtspakten verkündet haben
 und übereingekommen sind, dass jeder Mensch Anspruch hat auf alle darin verkündeten Rechte und Freiheiten ohne Unterscheidung, etwa nach der Rasse, der Hautfarbe, dem Geschlecht, der Sprache, der Religion, der politischen oder sonstigen
@@ -38,9 +37,7 @@ oder dem sonstigen Status,
 unter Hinweis darauf, dass die Vereinten Nationen in der Allgemeinen Erklärung der
 Menschenrechte verkündet haben, dass Kinder Anspruch auf besondere Fürsorge
 und Unterstützung haben,
-überzeugt, dass der Familie als Grundeinheit der Gesellschaft und natürlicher
-Umgebung für das Wachsen und Gedeihen aller ihrer Mitglieder, insbesondere der
-Kinder, der erforderliche Schutz und Beistand gewährt werden sollte, damit sie ihre
+überzeugt, dass der Familie als Grundeinheit der Gesellschaft und natürlicher Umgebung für das Wachsen und Gedeihen aller ihrer Mitglieder, insbesondere der Kinder, der erforderliche Schutz und Beistand gewährt werden sollte, damit sie ihre
 Aufgaben innerhalb der Gemeinschaft voll erfüllen kann,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner Persönlichkeit in einer Familie und umgeben von Glück, Liebe und Verständnis aufwachsen sollte,
 
@@ -59,9 +56,8 @@ SR 0.120
 
 Menschenrechte und Grundfreiheiten
 
-in der Erwägung, dass das Kind umfassend auf ein individuelles Leben in der
-Gesellschaft vorbereitet und im Geist der in der Charta der Vereinten Nationen
-verkündeten Ideale und insbesondere im Geist des Friedens, der Würde, der Toleranz, der Freiheit, der Gleichheit und der Solidarität erzogen werden sollte,
+in der Erwägung, dass das Kind umfassend auf ein individuelles Leben in der Gesellschaft vorbereitet und im Geist der in der Charta der Vereinten Nationen verkündeten Ideale und insbesondere im Geist des Friedens, der Würde, der Toleranz, der
+Freiheit, der Gleichheit und der Solidarität erzogen werden sollte,
 eingedenk dessen, dass die Notwendigkeit, dem Kind besonderen Schutz zu gewähren, in der Genfer Erklärung von 1924 über die Rechte des Kindes und in der von
 der Generalversammlung am 20. November 1959 angenommenen Erklärung der
 Rechte des Kindes ausgesprochen und in der Allgemeinen Erklärung der Menschenrechte, im Internationalen Pakt über bürgerliche und politische Rechte4 (insbesondere in den Artikeln 23 und 24), im Internationalen Pakt über wirtschaftliche, soziale
@@ -113,8 +109,7 @@ Eltern, seines Vormunds oder seiner Familienangehörigen geschützt wird.
 Art. 3
 (1) Bei allen Massnahmen, die Kinder betreffen, gleichviel ob sie von öffentlichen
 oder privaten Einrichtungen der sozialen Fürsorge, Gerichten, Verwaltungsbehörden
-oder Gesetzgebungsorganen getroffen werden, ist das Wohl des Kindes ein
-Gesichtspunkt, der vorrangig zu berücksichtigen ist.
+oder Gesetzgebungsorganen getroffen werden, ist das Wohl des Kindes ein Gesichtspunkt, der vorrangig zu berücksichtigen ist.
 (2) Die Vertragsstaaten verpflichten sich, dem Kind unter Berücksichtigung der
 Rechte und Pflichten seiner Eltern, seines Vormunds oder anderer für das Kind
 gesetzlich verantwortlicher Personen den Schutz und die Fürsorge zu gewährleisten,
@@ -181,11 +176,9 @@ Elternteilen getrennt ist, regelmässige persönliche Beziehungen und unmittelba
 Kontakte zu beiden Elternteilen zu pflegen, soweit dies nicht dem Wohl des Kindes
 widerspricht.
 (4) Ist die Trennung Folge einer von einem Vertragsstaat eingeleiteten Massnahme,
-wie etwa einer Freiheitsentziehung, Freiheitsstrafe, Landesverweisung oder
-Abschiebung oder des Todes eines oder beider Elternteile oder des Kindes (auch
-eines Todes, der aus irgendeinem Grund eintritt, während der Betreffende sich in
-staatlichem Gewahrsam befindet), so erteilt der Vertragsstaat auf Antrag den Eltern,
-dem Kind oder gegebenenfalls einem anderen Familienangehörigen die wesentlichen
+wie etwa einer Freiheitsentziehung, Freiheitsstrafe, Landesverweisung oder Abschiebung oder des Todes eines oder beider Elternteile oder des Kindes (auch eines
+Todes, der aus irgendeinem Grund eintritt, während der Betreffende sich in staatlichem Gewahrsam befindet), so erteilt der Vertragsstaat auf Antrag den Eltern, dem
+Kind oder gegebenenfalls einem anderen Familienangehörigen die wesentlichen
 Auskünfte über den Verbleib des oder der abwesenden Familienangehörigen, sofern
 dies nicht dem Wohl des Kindes abträglich wäre. Die Vertragsstaaten stellen ferner
 sicher, dass allein die Stellung eines solchen Antrags keine nachteiligen Folgen für
@@ -258,8 +251,7 @@ Rechte des Kindes
 
 Art. 16
 (1) Kein Kind darf willkürlichen oder rechtswidrigen Eingriffen in sein Privatleben,
-seine Familie, seine Wohnung oder seinen Schriftverkehr oder rechtswidrigen
-Beeinträchtigungen seiner Ehre und seines Rufes ausgesetzt werden.
+seine Familie, seine Wohnung oder seinen Schriftverkehr oder rechtswidrigen Beeinträchtigungen seiner Ehre und seines Rufes ausgesetzt werden.
 (2) Das Kind hat Anspruch auf rechtlichen Schutz gegen solche Eingriffe oder
 Beeinträchtigungen.
 Art. 17
@@ -319,9 +311,8 @@ Eltern oder eines Elternteils, eines Vormunds oder anderen gesetzlichen Vertrete
 oder einer anderen Person befindet, die das Kind betreut.
 (2) Diese Schutzmassnahmen sollen je nach den Gegebenheiten wirksame Verfahren zur Aufstellung von Sozialprogrammen enthalten, die dem Kind und denen, die
 es betreuen, die erforderliche Unterstützung gewähren und andere Formen der
-Vorbeugung vorsehen sowie Massnahmen zur Aufdeckung, Meldung, Weiterverweisung, Untersuchung, Behandlung und Nachbetreuung in den in Absatz 1
-beschriebenen Fällen schlechter Behandlung von Kindern und gegebenenfalls für
-das Einschreiten der Gerichte.
+Vorbeugung vorsehen sowie Massnahmen zur Aufdeckung, Meldung, Weiterverweisung, Untersuchung, Behandlung und Nachbetreuung in den in Absatz 1 beschriebenen Fällen schlechter Behandlung von Kindern und gegebenenfalls für das
+Einschreiten der Gerichte.
 Art. 20
 (1) Ein Kind, das vorübergehend oder dauernd aus seiner familiären Umgebung
 herausgelöst wird oder dem der Verbleib in dieser Umgebung im eigenen Interesse
@@ -330,23 +321,21 @@ des Staates.
 (2) Die Vertragsstaaten stellen nach Massgabe ihres innerstaatlichen Rechts andere
 Formen der Betreuung eines solchen Kindes sicher.
 (3) Als andere Form der Betreuung kommt unter anderem die Aufnahme in eine
-Pflegefamilie, die Kafala nach islamischem Recht, die Adoption oder, falls erforderlich, die Unterbringung in einer geeigneten Kinderbetreuungseinrichtung in
-Betracht. Bei der Wahl zwischen diesen Lösungen sind die erwünschte Kontinuität
-in der Erziehung des Kindes sowie die ethnische, religiöse, kulturelle und sprachliche Herkunft des Kindes gebührend zu berücksichtigen.
+Pflegefamilie, die Kafala nach islamischem Recht, die Adoption oder, falls erforderlich, die Unterbringung in einer geeigneten Kinderbetreuungseinrichtung in Betracht. Bei der Wahl zwischen diesen Lösungen sind die erwünschte Kontinuität in
+der Erziehung des Kindes sowie die ethnische, religiöse, kulturelle und sprachliche
+Herkunft des Kindes gebührend zu berücksichtigen.
 Art. 21
-Die Vertragsstaaten, die das System der Adoption anerkennen oder zulassen,
-gewährleisten, dass dem Wohl des Kindes bei der Adoption die höchste Bedeutung
+Die Vertragsstaaten, die das System der Adoption anerkennen oder zulassen, gewährleisten, dass dem Wohl des Kindes bei der Adoption die höchste Bedeutung
 zugemessen wird; die Vertragsstaaten
 a)
 
 8
 
-stellen sicher, dass die Adoption eines Kindes nur durch die zuständigen
-Behörden bewilligt wird, die nach den anzuwendenden Rechtsvorschriften
-und Verfahren und auf der Grundlage aller verlässlichen einschlägigen
-Informationen entscheiden, dass die Adoption angesichts des Status des Kindes in Bezug auf Eltern, Verwandte und einen Vormund zulässig ist und
-dass, soweit dies erforderlich ist, die betroffenen Personen in Kenntnis der
-Sachlage und auf der Grundlage einer gegebenenfalls erforderlichen Beratung der Adoption zugestimmt haben;
+stellen sicher, dass die Adoption eines Kindes nur durch die zuständigen Behörden bewilligt wird, die nach den anzuwendenden Rechtsvorschriften und
+Verfahren und auf der Grundlage aller verlässlichen einschlägigen Informationen entscheiden, dass die Adoption angesichts des Status des Kindes in
+Bezug auf Eltern, Verwandte und einen Vormund zulässig ist und dass, soweit dies erforderlich ist, die betroffenen Personen in Kenntnis der Sachlage
+und auf der Grundlage einer gegebenenfalls erforderlichen Beratung der
+Adoption zugestimmt haben;
 
 Rechte des Kindes
 
@@ -371,8 +360,7 @@ entstehen;
 
 e)
 
-fördern die Ziele dieses Artikels gegebenenfalls durch den Abschluss zweioder mehrseitiger Übereinkünfte und bemühen sich in diesem Rahmen
-sicherzustellen, dass die Unterbringung des Kindes in einem anderen Land
+fördern die Ziele dieses Artikels gegebenenfalls durch den Abschluss zweioder mehrseitiger Übereinkünfte und bemühen sich in diesem Rahmen sicherzustellen, dass die Unterbringung des Kindes in einem anderen Land
 durch die zuständigen Behörden oder Stellen durchgeführt wird.
 
 Art. 22
@@ -405,8 +393,7 @@ Betreuung an und treten dafür ein und stellen sicher, dass dem behinderten Kind
 Menschenrechte und Grundfreiheiten
 
 den für seine Betreuung Verantwortlichen im Rahmen der verfügbaren Mittel auf
-Antrag die Unterstützung zuteil wird, die dem Zustand des Kindes sowie den
-Lebensumständen der Eltern oder anderer Personen, die das Kind betreuen, angemessen ist.
+Antrag die Unterstützung zuteil wird, die dem Zustand des Kindes sowie den Lebensumständen der Eltern oder anderer Personen, die das Kind betreuen, angemessen ist.
 (3) In Anerkennung der besonderen Bedürfnisse eines behinderten Kindes ist die
 nach Absatz 2 gewährte Unterstützung soweit irgend möglich und unter Berücksichtigung der finanziellen Mittel der Eltern oder anderer Personen, die das Kind
 betreuen, unentgeltlich zu leisten und so zu gestalten, dass sichergestellt ist, dass
@@ -433,8 +420,7 @@ die Säuglings- und Kindersterblichkeit zu verringern;
 
 b)
 
-sicherzustellen, dass alle Kinder die notwendige ärztliche Hilfe und Gesundheitsfürsorge erhalten, wobei besonderer Nachdruck auf den Ausbau der
-gesundheitlichen Grundversorgung gelegt wird;
+sicherzustellen, dass alle Kinder die notwendige ärztliche Hilfe und Gesundheitsfürsorge erhalten, wobei besonderer Nachdruck auf den Ausbau der gesundheitlichen Grundversorgung gelegt wird;
 
 c)
 
@@ -509,8 +495,7 @@ b)
 
 die Entwicklung verschiedener Formen der weiterführenden Schulen allgemein bildender und berufsbildender Art fördern, sie allen Kindern verfügbar
 und zugänglich machen und geeignete Massnahmen wie die Einführung der
-Unentgeltlichkeit und die Bereitstellung finanzieller Unterstützung bei
-Bedürftigkeit treffen;
+Unentgeltlichkeit und die Bereitstellung finanzieller Unterstützung bei Bedürftigkeit treffen;
 
 c)
 
@@ -519,8 +504,7 @@ allen geeigneten Mitteln ermöglichen;
 
 d)
 
-Bildungs- und Berufsberatung allen Kindern verfügbar und zugänglich
-machen;
+Bildungs- und Berufsberatung allen Kindern verfügbar und zugänglich machen;
 
 e)
 
@@ -620,8 +604,7 @@ Die Vertragsstaaten verpflichten sich, das Kind vor allen Formen sexueller Ausbe
 Massnahmen, um zu verhindern, dass Kinder
 a)
 
-zur Beteiligung an rechtswidrigen sexuellen Handlungen verleitet oder
-gezwungen werden;
+zur Beteiligung an rechtswidrigen sexuellen Handlungen verleitet oder gezwungen werden;
 
 b)
 
@@ -662,10 +645,9 @@ c)
 dass jedes Kind, dem die Freiheit entzogen ist, menschlich und mit Achtung
 vor der dem Menschen innewohnenden Würde und unter Berücksichtigung
 der Bedürfnisse von Personen seines Alters behandelt wird. Insbesondere ist
-jedes Kind, dem die Freiheit entzogen ist, von Erwachsenen zu trennen,
-sofern nicht ein anderes Vorgehen als dem Wohl des Kindes dienlich erachtet wird; jedes Kind hat das Recht, mit seiner Familie durch Briefwechsel
-und Besuche in Verbindung zu bleiben, sofern nicht aussergewöhnliche
-Umstände vorliegen;
+jedes Kind, dem die Freiheit entzogen ist, von Erwachsenen zu trennen, sofern nicht ein anderes Vorgehen als dem Wohl des Kindes dienlich erachtet
+wird; jedes Kind hat das Recht, mit seiner Familie durch Briefwechsel und
+Besuche in Verbindung zu bleiben, sofern nicht aussergewöhnliche Umstände vorliegen;
 
 d)
 
@@ -716,33 +698,23 @@ Wiedereingliederung sowie die Übernahme einer konstruktiven Rolle in der Gesell
 a)
 
 dass kein Kind wegen Handlungen oder Unterlassungen, die zur Zeit ihrer
-Begehung nach innerstaatlichem Recht oder Völkerrecht nicht verboten
-waren, der Verletzung der Strafgesetze verdächtigt, beschuldigt oder überführt wird;
+Begehung nach innerstaatlichem Recht oder Völkerrecht nicht verboten waren, der Verletzung der Strafgesetze verdächtigt, beschuldigt oder überführt
+wird;
 
 b)
 
-dass jedes Kind, das einer Verletzung der Strafgesetze verdächtigt oder
-beschuldigt wird, Anspruch auf folgende Mindestgarantien hat:
+dass jedes Kind, das einer Verletzung der Strafgesetze verdächtigt oder beschuldigt wird, Anspruch auf folgende Mindestgarantien hat:
 i) bis zum gesetzlichen Nachweis der Schuld als unschuldig zu gelten,
-ii) unverzüglich und unmittelbar über die gegen das Kind erhobenen
-Beschuldigungen unterrichtet zu werden, gegebenenfalls durch seine
-Eltern oder seinen Vormund, und einen rechtskundigen oder anderen
-geeigneten Beistand zur Vorbereitung und Wahrnehmung seiner Verteidigung zu erhalten,
-iii) seine Sache unverzüglich durch eine zuständige Behörde oder ein
-zuständiges Gericht, die unabhängig und unparteiisch sind, in einem
-fairen Verfahren entsprechend dem Gesetz entscheiden zu lassen, und
+ii) unverzüglich und unmittelbar über die gegen das Kind erhobenen Beschuldigungen unterrichtet zu werden, gegebenenfalls durch seine Eltern oder seinen Vormund, und einen rechtskundigen oder anderen geeigneten Beistand zur Vorbereitung und Wahrnehmung seiner Verteidigung zu erhalten,
+iii) seine Sache unverzüglich durch eine zuständige Behörde oder ein zuständiges Gericht, die unabhängig und unparteiisch sind, in einem fairen Verfahren entsprechend dem Gesetz entscheiden zu lassen, und
 zwar in Anwesenheit eines rechtskundigen oder anderen geeigneten
-Beistands sowie – sofern dies nicht insbesondere in Anbetracht des
-Alters oder der Lage des Kindes als seinem Wohl widersprechend
-angesehen wird – in Anwesenheit seiner Eltern oder seines Vormunds,
+Beistands sowie – sofern dies nicht insbesondere in Anbetracht des Alters oder der Lage des Kindes als seinem Wohl widersprechend angesehen wird – in Anwesenheit seiner Eltern oder seines Vormunds,
 iv) nicht gezwungen zu werden, als Zeuge auszusagen oder sich schuldig
 zu bekennen, sowie die Belastungszeugen zu befragen oder befragen zu
 lassen und das Erscheinen und die Vernehmung der Entlastungszeugen
 unter gleichen Bedingungen zu erwirken,
-v) wenn es einer Verletzung der Strafgesetze überführt ist, diese Entscheidung und alle als Folge davon verhängten Massnahmen durch eine
-zuständige übergeordnete Behörde oder ein zuständiges höheres
-Gericht, die unabhängig und unparteiisch sind, entsprechend dem
-Gesetz nachprüfen zu lassen,
+v) wenn es einer Verletzung der Strafgesetze überführt ist, diese Entscheidung und alle als Folge davon verhängten Massnahmen durch eine zuständige übergeordnete Behörde oder ein zuständiges höheres Gericht,
+die unabhängig und unparteiisch sind, entsprechend dem Gesetz nachprüfen zu lassen,
 vi) die unentgeltliche Hinzuziehung eines Dolmetschers zu verlangen,
 wenn das Kind die Verhandlungssprache nicht versteht oder spricht,
 vii) sein Privatleben in allen Verfahrensabschnitten voll geachtet zu sehen.
@@ -791,11 +763,9 @@ Art. 43
 diesem Übereinkommen eingegangenen Verpflichtungen gemacht haben, wird ein
 Ausschuss für die Rechte des Kindes eingesetzt, der die nachstehend festgelegten
 Aufgaben wahrnimmt.
-(2) Der Ausschuss besteht aus zehn Sachverständigen von hohem sittlichen Ansehen und anerkannter Sachkenntnis auf dem von diesem Übereinkommen erfassten
-Gebiet. Die Mitglieder des Ausschusses werden von den Vertragsstaaten unter ihren
-Staatsangehörigen ausgewählt und sind in persönlicher Eigenschaft tätig, wobei auf
-eine gerechte geographische Verteilung zu achten ist sowie die hauptsächlichen
-Rechtssysteme zu berücksichtigen sind.
+(2) Der Ausschuss besteht aus achtzehn Sachverständigen von hohem sittlichen
+Ansehen und anerkannter Sachkenntnis auf dem von diesem Übereinkommen erfassten Gebiet. Die Mitglieder des Ausschusses werden von den Vertragsstaaten unter
+ihren Staatsangehörigen ausgewählt und sind in persönlicher Eigenschaft tätig,
 
 17
 
@@ -803,6 +773,7 @@ Rechtssysteme zu berücksichtigen sind.
 
 Menschenrechte und Grundfreiheiten
 
+wobei auf eine gerechte geographische Verteilung zu achten ist sowie die hauptsächlichen Rechtssysteme zu berücksichtigen sind.6
 (3) Die Mitglieder des Ausschusses werden in geheimer Wahl aus einer Liste von
 Personen gewählt, die von den Vertragsstaaten vorgeschlagen worden sind. Jeder
 Vertragsstaat kann einen seiner eigenen Staatsangehörigen vorschlagen.
@@ -812,8 +783,7 @@ vier Monate vor jeder Wahl fordert der Generalsekretär der Vereinten Nationen d
 Vertragsstaaten schriftlich auf, ihre Vorschläge innerhalb von zwei Monaten einzureichen. Der Generalsekretär fertigt sodann eine alphabetische Liste aller auf diese
 Weise vorgeschlagenen Personen an unter Angabe der Vertragsstaaten, die sie vorgeschlagen haben, und übermittelt sie den Vertragsstaaten.
 (5) Die Wahlen finden auf vom Generalsekretär am Sitz der Vereinten Nationen
-einberufenen Tagungen der Vertragsstaaten statt. Auf diesen Tagungen, die
-beschlussfähig sind, wenn zwei Drittel der Vertragsstaaten vertreten sind, gelten die
+einberufenen Tagungen der Vertragsstaaten statt. Auf diesen Tagungen, die beschlussfähig sind, wenn zwei Drittel der Vertragsstaaten vertreten sind, gelten die
 Kandidaten als in den Ausschuss gewählt, welche die höchste Stimmenzahl und die
 absolute Stimmenmehrheit der anwesenden und abstimmenden Vertreter der Vertragsstaaten auf sich vereinigen.
 (6) Die Ausschussmitglieder werden für vier Jahre gewählt. Auf erneuten Vorschlag
@@ -835,8 +805,12 @@ Generalversammlung festgelegt und wenn nötig geändert.
 und die Einrichtungen zur Verfügung, die dieser zur wirksamen Wahrnehmung seiner Aufgaben nach diesem Übereinkommen benötigt.
 (12) Die Mitglieder des nach diesem Übereinkommen eingesetzten Ausschusses
 erhalten mit Zustimmung der Generalversammlung Bezüge aus Mitteln der Vereinten Nationen zu den von der Generalversammlung zu beschliessenden Bedingungen.
+6
 
 18
+
+Fassung gemäss der Änd. vom 12. Dez. 1995, in Kraft seit 18. Nov. 2002
+(AS 2007 4095).
 
 Rechte des Kindes
 
@@ -856,13 +830,11 @@ b)
 
 danach alle fünf Jahre.
 
-(2) In den nach diesem Artikel erstatteten Berichten ist auf etwa bestehende
-Umstände und Schwierigkeiten hinzuweisen, welche die Vertragsstaaten daran
-hindern, die in diesem Übereinkommen vorgesehenen Verpflichtungen voll zu
-erfüllen. Die Berichte müssen auch ausreichende Angaben enthalten, die dem Ausschuss ein umfassendes Bild von der Durchführung des Übereinkommens in dem
-betreffenden Land vermitteln.
-(3) Ein Vertragsstaat, der dem Ausschuss einen ersten umfassenden Bericht vorgelegt hat, braucht in seinen nach Absatz 1 Buchstabe b vorgelegten späteren
-Berichten die früher mitgeteilten grundlegenden Angaben nicht zu wiederholen.
+(2) In den nach diesem Artikel erstatteten Berichten ist auf etwa bestehende Umstände und Schwierigkeiten hinzuweisen, welche die Vertragsstaaten daran hindern,
+die in diesem Übereinkommen vorgesehenen Verpflichtungen voll zu erfüllen. Die
+Berichte müssen auch ausreichende Angaben enthalten, die dem Ausschuss ein umfassendes Bild von der Durchführung des Übereinkommens in dem betreffenden
+Land vermitteln.
+(3) Ein Vertragsstaat, der dem Ausschuss einen ersten umfassenden Bericht vorgelegt hat, braucht in seinen nach Absatz 1 Buchstabe b vorgelegten späteren Berichten die früher mitgeteilten grundlegenden Angaben nicht zu wiederholen.
 (4) Der Ausschuss kann die Vertragsstaaten um weitere Angaben über die Durchführung des Übereinkommens ersuchen.
 (5) Der Ausschuss legt der Generalversammlung über den Wirtschafts- und Sozialrat alle zwei Jahre einen Tätigkeitsbericht vor.
 (6) Die Vertragsstaaten sorgen für eine weite Verbreitung ihrer Berichte im eigenen
@@ -876,8 +848,7 @@ haben die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und a
 wenn er dies für angebracht hält, die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere zuständige Stellen einladen,
 sachkundige Stellungnahmen zur Durchführung des Übereinkommens auf
 Gebieten abzugeben, die in ihren jeweiligen Aufgabenbereich fallen. Der
-Ausschuss kann die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere Organe der Vereinten Nationen einladen, ihm
-Berichte über die Durchführung des Übereinkommens auf Gebieten vorzulegen, die in ihren Tätigkeitsbereich fallen;
+Ausschuss kann die Sonderorganisationen, das Kinderhilfswerk der Vereinten Nationen und andere Organe der Vereinten Nationen einladen, ihm Berichte über die Durchführung des Übereinkommens auf Gebieten vorzulegen, die in ihren Tätigkeitsbereich fallen;
 
 19
 
@@ -894,16 +865,14 @@ des Ausschusses zu diesen Ersuchen oder Hinweisen werden beigefügt;
 
 c)
 
-kann der Ausschuss der Generalversammlung empfehlen, den Generalsekretär zu ersuchen, für den Ausschuss Untersuchungen über Fragen im
-Zusammenhang mit den Rechten des Kindes durchzuführen;
+kann der Ausschuss der Generalversammlung empfehlen, den Generalsekretär zu ersuchen, für den Ausschuss Untersuchungen über Fragen im Zusammenhang mit den Rechten des Kindes durchzuführen;
 
 d)
 
 kann der Ausschuss aufgrund der Angaben, die er nach den Artikeln 44 und
 45 erhalten hat, Vorschläge und allgemeine Empfehlungen unterbreiten.
 Diese Vorschläge und allgemeinen Empfehlungen werden den betroffenen
-Vertragsstaaten übermittelt und der Generalversammlung zusammen mit
-etwaigen Bemerkungen der Vertragsstaaten vorgelegt.
+Vertragsstaaten übermittelt und der Generalversammlung zusammen mit etwaigen Bemerkungen der Vertragsstaaten vorgelegt.
 
 Teil III
 Art. 46
@@ -973,13 +942,12 @@ Abgeschlossen in New York am 20. November 1989
 
 Rechte des Kindes
 
-Geltungsbereich des Übereinkommens am 24. Januar 20076
+Geltungsbereich des Übereinkommens am 8. April 20107
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1006,7 +974,7 @@ Belize
 Benin
 Bhutan
 Bolivien
-Bosnien und Herzegowina*
+Bosnien und Herzegowina
 Botsuana*
 Brasilien
 Brunei*
@@ -1158,10 +1126,10 @@ Deutschland* **
 5. April
 1992
 
-6
+7
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 23
 
@@ -1173,8 +1141,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1383,8 +1350,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1415,7 +1381,7 @@ Malta
 Marokko*
 Marshallinseln
 Mauretanien
-Mauritius*
+Mauritius
 Mazedonien
 Mexiko
 Mikronesien
@@ -1592,8 +1558,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1603,7 +1568,7 @@ Niederländische Antillen*
 Niger
 Nigeria
 Niue
-Norwegen* **
+Norwegen**
 Oman*
 Österreich* **
 Pakistan
@@ -1797,8 +1762,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1966,8 +1930,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Zentralafrikanische Republik
 Zypern
@@ -1977,8 +1940,6 @@ Zypern
 
 *
 **
-
-28
 
 Inkrafttreten
 
@@ -1995,21 +1956,17 @@ Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
 Die Vorbehalte, Erklärungen und Einwendungen werden, mit Ausnahme der Schweiz,
 in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-Rechte des Kindes
-
-0.107
+Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 Vorbehalte und Erklärungen
-Schweiz7
+Schweiz8
 Die Schweiz weist ausdrücklich auf die Pflicht eines jeden Staates hin, die Normen
 des humanitären Völkerrechts und des innerstaatlichen Rechts anzuwenden, soweit
 diese für das Kind einen besseren Schutz und Beistand in bewaffneten Konflikten
 gewährleisten.
-Artikel 58
-Artikel 79
+Artikel 59
+Artikel 710
 Artikel 10 Absatz 1
 Die schweizerische Gesetzgebung, die bestimmten Kategorien von Ausländerinnen
 und Ausländern keinen Familiennachzug gewährt, bleibt vorbehalten.
@@ -2017,17 +1974,17 @@ Artikel 37 Buchstabe c
 Die Trennung zwischen Jugendlichen und Erwachsenen im Freiheitsentzug wird
 nicht ausnahmslos gewährleistet.
 Artikel 40
-Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen
-Anspruch auf einen Beistand noch die organisatorische und personelle Trennung
-zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
-...10
+Das schweizerische Jugendstrafverfahren, das weder einen bedingungslosen Anspruch auf einen Beistand noch die organisatorische und personelle Trennung zwischen untersuchenden und urteilenden Behörden sicherstellt, bleibt vorbehalten.
 ...11
+...12
 
-7
 8
 9
 10
 11
+12
+
+28
 
 Art. 1 Abs. 1 des BB vom 13. Dez. 1996 (AS 1998 2053)
 AS 2004 3877
@@ -2035,10 +1992,601 @@ AS 2007 3839
 AS 2007 3839
 AS 2004 339 813
 
+0.107
+
+Rechte des Kindes
+
+Geltungsbereich der Änderung am 20. März 2007
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Ägypten
+Algerien
+Andorra
+Argentinien
+Äthiopien
+Bahamas
+Bahrain
+Bangladesch
+Belarus
+Belgien
+Belize
+Bhutan
+Bolivien
+Botsuana
+Brasilien
+Brunei
+Bulgarien
+Burkina Faso
+Chile
+China
+Costa Rica
+Côte d'Ivoire
+Dänemark
+Deutschland
+Dominica
+Dschibuti
+Ecuador
+Estland
+Fidschi
+Finnland
+Frankreich
+Georgien
+Grenada
+Griechenland
+Guatemala
+Guinea
+Guyana
+Haiti
+Heiliger Stuhl
+Indonesien
+Irak
+Iran
+Irland
+
+28. Dezember 1998
+21. Januar
+1998
+17. Januar
+1997
+2. März
+1999
+15. April
+1998
+23. Oktober
+2001
+13. Juni
+2000
+23. April
+1997
+23. September 2003
+29. Juni
+2004
+15. Dezember 2000
+17. März
+1999
+15. März
+1999
+6. März
+2002
+26. Februar
+1998
+28. Juni
+2000
+25. Juni
+1999
+26. Juli
+1999
+19. August
+1997
+10. Juli
+2002
+12. Februar
+1997
+25. September 2001
+10. September 1996
+25. Juni
+1997
+5. Juli
+2001
+21. September 2001
+25. Februar
+1998
+6. Dezember 2000
+20. August
+1997
+3. Januar
+1997
+20. Juni
+1997
+11. April
+2000
+20. Mai
+1999
+23. September 1997
+26. Dezember 2002
+14. Mai
+1999
+15. September 1998
+20. Dezember 2000
+15. August
+1996
+17. Dezember 1998
+31. Dezember 2001
+13. November 2001
+18. November 2002
+
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+23. September 2003
+29. Juni
+2004
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+26. Dezember 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
 29
 
 0.107
 
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Island
+Israel
+Italien
+Jamaika
+Japan
+Jemen
+Jordanien
+Kambodscha
+Kamerun
+Kanada
+Katar
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Kongo (Brazzaville)
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Laos
+Lesotho
+Libanon
+Liberia
+Liechtenstein
+Litauen
+Luxemburg
+Malaysia
+Malediven
+Mali
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Myanmar
+Namibia
+
+14. Januar
+2000
+27. Dezember 1999
+14. September 1999
+6. April
+1998
+12. Juni
+2003
+3. April
+1997
+24. September 2002
+12. August
+1997
+5. Oktober
+2001
+17. September 1997
+5. Mai
+1999
+12. Februar
+2003
+31. Mai
+2000
+9. September 2002
+31. Januar
+1997
+28. Februar
+2000
+23. Februar
+2000
+3. Februar
+1999
+26. Mai
+1998
+23. Oktober
+1996
+9. Mai
+2003
+22. September 1997
+12. November 2001
+14. Juli
+2000
+16. September 2005
+21. Januar
+2000
+27. März
+2002
+11. Juli
+2000
+19. August
+2002
+2. November 1998
+4. März
+1999
+1. Mai
+1997
+27. Januar
+1997
+20. August
+1999
+25. August
+1999
+16. Oktober
+1996
+22. September 1997
+30. Januar
+1998
+26. Mai
+1999
+19. Dezember 1997
+23. Oktober
+2006 N
+4. März
+1999
+9. Juni
+2000
+11. Dezember 2001
+
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+12. Juni
+2003
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+12. Februar
+2003
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+9. Mai
+2003
+18. November 2002
+18. November 2002
+18. November 2002
+16. September 2005
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+3. Juni
+2006
+18. November 2002
+18. November 2002
+18. November 2002
+
 30
 
+0.107
+
+Rechte des Kindes
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Neuseelanda
+Nicaragua
+Niederlande
+Aruba
+Niederländische Antillen
+Niger
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+
+16. Juni
+2000
+23. Januar
+2003
+4. Dezember 1996
+18. Dezember 2000
+4. Dezember 1996
+24. Oktober
+2001
+24. Februar
+2000
+16. Oktober
+2002
+1. Februar
+2002
+19. Januar
+2000
+26. April
+2002
+5. November 1996
+12. Dezember 2003
+26. Januar
+2000
+14. Januar
+1998
+2. September 1999
+29. Juni
+1998
+19. September 2001
+3. Oktober
+2002
+1. Mai
+1998
+9. August
+2000
+22. März
+2002
+10. Oktober
+2000
+30. Juni
+1997
+17. Oktober
+1996
+2. Dezember 1997
+5. November 2003
+4. Oktober
+2001
+27. November 2001
+27. August
+2002
+29. März
+2000
+29. Juli
+1999
+13. Januar
+1998
+29. Februar
+2000
+5. August
+1997
+9. April
+2001
+23. Mai
+2002
+17. Januar
+2002
+16. Juni
+2000
+30. April
+1998
+19. Juni
+1996
+1. November 1996
+16. Mai
+2002
+23. Mai
+2000
+
+18. November 2002
+23. Januar
+2003
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+12. Dezember 2003
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+5. November 2003
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+31
+
+0.107
+
 Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Tunesien
+Türkei
+Uganda
+Ukraine
+Uruguay
+Usbekistan
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+29. März
+2001
+9. Dezember 1999
+27. Juni
+1997
+3. Juli
+2003
+17. Februar
+1999
+25. April
+1997
+2. November 1998
+11. November 1997
+17. Juli
+1997
+11. Januar
+2000
+20. September 2001
+
+18. November 2002
+18. November 2002
+18. November 2002
+
+a
+
+32
+
+Die Änderung gilt nicht für Tokelau.
+
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
+18. November 2002
