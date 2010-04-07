@@ -4,12 +4,13 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convenzione di Vienna del 24 aprile 1963 sulle relazioni consolari"
 lang: "it"
-version: "2006-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20060531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20060531-it-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20100408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.191.02
+
 Traduzione1
 
 Convenzione di Vienna sulle relazioni consolari
@@ -18,7 +19,7 @@ Approvata dall’Assemblea federale il 18 dicembre 19642
 Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
 Entrata in vigore per la Svizzera il 19 marzo 1967
 
-(Stato 22 agosto 2006)
+(Stato 8 aprile 2010)
 
 Gli Stati parti alla presente Convenzione,
 memori che, da un tempo remoto, si sono stabilite relazioni consolari tra i popoli,
@@ -51,6 +52,10 @@ b.
 «circoscrizione consolare», il territorio assegnato a un posto consolare per
 l’esercizio delle funzioni consolari;
 
+c.
+
+«capo d’un posto consolare», la persona incaricata d’agire in tale qualità;
+
 RU 1968 843; FF 1964 II 1849
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -67,10 +72,6 @@ RS 0.191.01
 0.191.02
 
 Relazioni consolari
-
-c.
-
-«capo d’un posto consolare», la persona incaricata d’agire in tale qualità;
 
 d.
 
@@ -242,7 +243,8 @@ come anche sui loro equipaggi;
 l.
 
 prestare assistenza ai navigli, battelli e aeromobili menzionati nel capoverso k, e ai loro equipaggi, ricevere le dichiarazioni sul viaggio di questi navigli e battelli, esaminare e vistare le carte di bordo e, senza pregiudizio dei
-poteri delle autorità dello Stato di residenza, fare inchieste sugli infortuni occorsi nella traversata e comporre, in quanto l’autorizzino le leggi e i regolamenti dello Stato d’invio, le controversie di qualsiasi natura tra il capitano,
+poteri delle autorità dello Stato di residenza, fare inchieste sugli infortuni
+occorsi nella traversata e comporre, in quanto l’autorizzino le leggi e i regolamenti dello Stato d’invio, le controversie di qualsiasi natura tra il capitano,
 gli ufficiali e i marinai;
 
 m. esercitare tutte le altre funzioni affidate a un posto consolare dallo Stato di
@@ -312,9 +314,9 @@ Art. 11
 
 Lettera patente o notificazione della nomina
 
-I. Il capo d’un posto consolare è provveduto, dallo Stato d’invio, d’un documento, in
-forma di lettera patente o d’atto simile, steso per ciascuna nomina, attestante la sua
-qualità e indicante, di regola, i suoi nomi e cognome, la sua categoria e classe, la
+1. Il capo d’un posto consolare è provveduto, dallo Stato d’invio, d’un documento,
+in forma di lettera patente o d’atto simile, steso per ciascuna nomina, attestante la
+sua qualità e indicante, di regola, i suoi nomi e cognome, la sua categoria e classe, la
 circoscrizione consolare e la sede del posto consolare.
 2. Lo Stato d’invio trasmette la lettera patente o un atto simile, per il tramite diplomatico o per qualsiasi altro mezzo appropriato, al governo dello Stato sul cui territorio il capo d’un posto consolare deve esercitare le sue funzioni.
 3. Se lo Stato di residenza consente, lo Stato d’invio può sostituire alla lettera patente o a un atto simile una notificazione contenente le indicazioni previste nel paragrafo 1 del presente articolo.
@@ -369,14 +371,15 @@ protezione al gerente interinale. Durante la sua gestione, le disposizioni della
 del quale si tratta. Tuttavia, lo Stato di residenza non è tenuto ad accordare al gerente
 interinale le agevolezze, i privilegi e le immunità il cui godimento da parte del capo
 del posto consolare è subordinato a condizioni che il gerente interinale non adempie.
-4. Il membro del personale diplomatico della rappresentanza diplomatica dello Stato
-d’invio nello Stato di residenza, che sia nominato gerente interinale dallo Stato
+
 6
 
 Convenzione di Vienna
 
 0.191.02
 
+4. Il membro del personale diplomatico della rappresentanza diplomatica dello Stato
+d’invio nello Stato di residenza, che sia nominato gerente interinale dallo Stato
 d’invio nelle condizioni previste dal paragrafo 1 del presente articolo, continua a
 godere dei privilegi e delle immunità diplomatiche, se lo Stato di residenza non vi si
 oppone.
@@ -387,7 +390,8 @@ Precedenza tra i capi di posti consolari
 1. I capi di posti consolari prendono posto in ciascuna classe secondo il giorno della
 concessione dell’exequatur.
 2. Se, per altro, il capo d’un posto consolare, prima d’ottenere l’exequatur, è
-ammesso provvisoriamente all’esercizio delle sue funzioni, il giorno di questa ammissione provvisoria determina l’ordine di precedenza; quest’ordine è mantenuto
+ammesso provvisoriamente all’esercizio delle sue funzioni, il giorno di questa
+ammissione provvisoria determina l’ordine di precedenza; quest’ordine è mantenuto
 dopo la concessione dell’exequatur.
 3. L’ordine di precedenza tra due o più capi di posti consolari, che hanno ottenuto
 l’exequatur o l’ammissione provvisoria in uno stesso giorno, è determinato dal
@@ -403,8 +407,7 @@ Art. 17
 
 Compimento d’atti diplomatici da funzionari consolari
 
-1. Nello Stato dove lo Stato d’invio non ha una missione diplomatica o non è
-rappresentato dalla missione diplomatica d’uno Stato terzo, un funzionario consolare
+1. Nello Stato dove lo Stato d’invio non ha una missione diplomatica o non è rappresentato dalla missione diplomatica d’uno Stato terzo, un funzionario consolare
 può, con il consenso dello Stato di residenza e senza che ne sia toccato il suo stato
 consolare, essere incaricato di compiere atti diplomatici. Il compimento di questi atti
 da un funzionario consolare non gli conferiscono alcun diritto ai privilegi e alle
@@ -464,7 +467,8 @@ Cittadinanza dei funzionari consolari
 
 1. I funzionari consolari avranno, di regola, la cittadinanza dello Stato di invio.
 2. I funzionari consolari possono essere scelti tra i cittadini dello Stato di residenza,
-solamente con il consenso espresso di questo Stato, che può revocarlo in ogni momento.
+solamente con il consenso espresso di questo Stato, che può revocarlo in ogni
+momento.
 3. Lo Stato di residenza può riservarsi il medesimo diritto rispetto ai cittadini d’uno
 Stato terzo, che non siano anche cittadini dello Stato d’invio.
 
@@ -512,7 +516,8 @@ il fatto che una persona divenga o cessi d’essere membro della famiglia;
 
 c.
 
-l’arrivo e la partenza definitiva di membri del personale privato e, se è il caso, la cessazione del loro servizio in tale qualità;
+l’arrivo e la partenza definitiva di membri del personale privato e, se è il
+caso, la cessazione del loro servizio in tale qualità;
 
 d.
 
@@ -699,8 +704,7 @@ consolare per ogni fine ufficiale. Comunicando con il governo, le missioni diplo
 diplomatici o consolari, la valigia diplomatica o consolare e i messaggi crittografici.
 Nondimeno, il posto consolare non può, senza il consenso dello Stato di residenza,
 impiantare e adoperare un posto radiofonico emittente.
-2. La corrispondenza ufficiale del posto consolare è inviolabile. La locuzione
-«corrispondenza ufficiale» si riferisce a tutta la corrispondenza concernente il posto
+2. La corrispondenza ufficiale del posto consolare è inviolabile. La locuzione «corrispondenza ufficiale» si riferisce a tutta la corrispondenza concernente il posto
 consolare e le sue funzioni.
 
 12
@@ -712,8 +716,7 @@ Convenzione di Vienna
 3. La valigia consolare non dev’essere aperta né trattenuta. Nondimeno, se le autorità competenti dello Stato di residenza hanno seri motivi di credere che la valigia
 contenga cose diverse dalla corrispondenza, dal documenti e dagli oggetti di cui al
 paragrafo 4 del presente articolo, possono domandare che essa sia aperta in loro
-presenza da un rappresentante autorizzato dello Stato d’invio. Se le autorità di
-questo Stato respingono la domanda, la valigia è rinviata al suo luogo di origine.
+presenza da un rappresentante autorizzato dello Stato d’invio. Se le autorità di questo Stato respingono la domanda, la valigia è rinviata al suo luogo di origine.
 4. I colli componenti la valigia consolare devono recare all’esterno i contrassegni
 visibili della loro natura e possono contenere soltanto la corrispondenza ufficiale e i
 documenti od oggetti destinati esclusivamente a un uso ufficiale.
@@ -752,9 +755,8 @@ b.
 
 a domanda dell’interessato, le autorità competenti dello Stato di residenza
 devono avvertire senza indugio il posto consolare dello Stato d’invio allorché, nella sua circoscrizione consolare, un cittadino di questo Stato è arrestato, incarcerato o messo in stato di detenzione preventiva o d’ogni altra forma
-di detenzione. Ogni comunicazione indirizzata al posto consolare dalla
-persona arrestata, incarcerata o messa in stato di detenzione preventiva o
-d’ogni altra forma di detenzione deve parimente essere trasmessa senza
+di detenzione. Ogni comunicazione indirizzata al posto consolare dalla persona arrestata, incarcerata o messa in stato di detenzione preventiva o d’ogni
+altra forma di detenzione deve parimente essere trasmessa senza indugio da
 
 13
 
@@ -762,22 +764,20 @@ d’ogni altra forma di detenzione deve parimente essere trasmessa senza
 
 Relazioni consolari
 
-indugio da tali autorità. Queste devono informare senza indugio l’interessato
-dei suoi diritti in conformità del presente capoverso;
+tali autorità. Queste devono informare senza indugio l’interessato dei suoi
+diritti in conformità del presente capoverso;
 c.
 
 i funzionari consolari hanno il diritto di recarsi dal cittadino dello Stato di
 invio, che sia incarcerato, in stato di detenzione preventiva o d’ogni altra
 forma di detenzione, d’intrattenersi e corrispondere con lui e di provvedere
 alla sua rappresentanza in giudizio. Essi hanno parimente il diritto di recarsi
-da un cittadino dello Stato d’invio, che sia incarcerato o detenuto in esecuzione d’un giudizio nella loro circoscrizione. Nondimeno, i funzionari
-consolari devono astenersi dall’intervenire in favore d’un cittadino incarcerato oppure in stato di detenzione preventiva o di qualsiasi altra forma di
-detenzione, qualora l’interessato s’opponga espressamente.
+da un cittadino dello Stato d’invio, che sia incarcerato o detenuto in esecuzione d’un giudizio nella loro circoscrizione. Nondimeno, i funzionari consolari devono astenersi dall’intervenire in favore d’un cittadino incarcerato
+oppure in stato di detenzione preventiva o di qualsiasi altra forma di detenzione, qualora l’interessato s’opponga espressamente.
 
-2. I diritti di cui al paragrafo 1 del presente articolo devono essere esercitati
-nell’ambito delle leggi e di regolamenti dello Stato di residenza, ma è inteso che
-queste leggi e regolamenti devono permettere la piena attuazione degli scopi per i
-quali i diritti sono accordati in virtù del presente articolo.
+2. I diritti di cui al paragrafo 1 del presente articolo devono essere esercitati nell’ambito delle leggi e di regolamenti dello Stato di residenza, ma è inteso che queste
+leggi e regolamenti devono permettere la piena attuazione degli scopi per i quali i
+diritti sono accordati in virtù del presente articolo.
 Art. 37
 
 Informazioni in caso di morte, di tutela o curatela,
@@ -793,8 +793,7 @@ il posto consolare nella cui circoscrizione è avvenuta la morte;
 b.
 
 notificare senza indugio al posto consolare competente tutti i casi in cui
-dovrebbe essere provveduto alla nomina d’un tutore o d’un curatore a un
-cittadino minorenne o incapace dello Stato d’invio. E’ tuttavia riservata, per
+dovrebbe essere provveduto alla nomina d’un tutore o d’un curatore a un cittadino minorenne o incapace dello Stato d’invio. E’ tuttavia riservata, per
 quanto concerne la nomina del tutore e del curatore, l’applicazione delle leggi e dei regolamenti dello Stato di residenza;
 
 c.
@@ -819,7 +818,8 @@ alle autorità locali competenti della loro circoscrizione consolare;
 b.
 
 alle autorità centrali competenti dello Stato di residenza se e nella misura in
-cui sia ammesso dalle leggi, dai regolamenti e dagli usi di questo Stato o dagli accordi internazionali in materia.
+cui sia ammesso dalle leggi, dai regolamenti e dagli usi di questo Stato o
+dagli accordi internazionali in materia.
 
 Convenzione di Vienna
 
@@ -1043,9 +1043,7 @@ gli oggetti destinati all’uso ufficiale del posto consolare;
 b.
 
 gli oggetti destinati all’uso personale del funzionario consolare e dei membri
-della sua famiglia viventi nella sua comunione domestica, comprese le
-masserizie destinate al suo stabilimento. Le merci di consumo non devono
-superare le quantità necessarie all’uso diretto da parte degli interessati.
+della sua famiglia viventi nella sua comunione domestica, comprese le masserizie destinate al suo stabilimento. Le merci di consumo non devono superare le quantità necessarie all’uso diretto da parte degli interessati.
 
 2. Gli impiegati consolari godono dei privilegi e delle esenzioni previste nel paragrafo 1 del presente articolo per gli oggetti importati in occasione del loro primo
 impianto.
@@ -1099,10 +1097,11 @@ residenza per arrivare al suo posto o, se già si trova su questo territorio, da
 in funzione nel posto consolare.
 2. I membri della famiglia d’un membro d’un posto consolare, viventi nella sua
 comunione domestica, e i membri del suo personale privato, godono dei privilegi e
-delle immunità previsti nella presente Convenzione, a contare dall’ultimo dei momenti seguenti: quello a contare dal quale il detto membro del corpo consolare gode
-dei privilegi e delle immunità secondo il paragrafo 1 dei presente articolo, quello
-della loro entrata sul territorio dello Stato di residenza o quello in cui sono divenuti
-membri della detta famiglia o del detto personale privato.
+delle immunità previsti nella presente Convenzione, a contare dall’ultimo dei
+momenti seguenti: quello a contare dal quale il detto membro del corpo consolare
+gode dei privilegi e delle immunità secondo il paragrafo 1 dei presente articolo,
+quello della loro entrata sul territorio dello Stato di residenza o quello in cui sono
+divenuti membri della detta famiglia o del detto personale privato.
 3. Cessando le funzioni d’un membro del posto consolare, i suoi privilegi e le sue
 immunità, come anche quelli dei membri della sua famiglia viventi nella sua comunione domestica o dei membri del suo personale privato, cessano ordinariamente al
 primo dei momenti seguenti: al momento in cui la persona considerata lascia il
@@ -1139,8 +1138,7 @@ ritorno. Lo Stato terzo farà lo stesso per i membri della sua famiglia, viventi
 sua comunione domestica e fruenti dei privilegi e delle immunità, che accompagnano il funzionario consolare o viaggiano separatamente per giungere a lui e per rientrare nello Stato d’invio.
 2. In condizioni simili a quelle previste nel paragrafo 1 del presente articolo, gli
 Stati terzi non devono intralciare il passaggio, sul loro territorio, dei membri del
-posto consolare e dei membri della loro famiglia viventi nella loro comunione
-domestica.
+posto consolare e dei membri della loro famiglia viventi nella loro comunione domestica.
 3. Gli Stati terzi accorderanno alla corrispondenza ufficiale e alle altre comunicazioni ufficiali in transito, compresi i messaggi crittografici, la medesima libertà e
 protezione che lo Stato di residenza è tenuto ad accordare in virtù della presente
 convenzione. Essi accorderanno ai corrieri consolari, cui è stato concesso un visto,
@@ -1489,7 +1487,7 @@ Fatto a Vienna, il ventiquattro aprile milienovecentosessantatre.
 
 Convenzione di Vienna
 
-Campo d'applicazione il 31 maggio 20066
+Campo d’applicazione l'8 maggio 20106
 Stati partecipanti
 
 Ratifica
@@ -1519,6 +1517,7 @@ Benin
 Bhutan
 Bolivia
 Bosnia e Erzegovina
+Botswana
 Brasile
 Bulgaria*
 Burkina Faso
@@ -1526,14 +1525,13 @@ Cambogia
 Camerun
 Canada
 Capo Verde
+Ceca Repubblica*
 Cile
 Cina
 Cipro
 Colombia
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
 
 4 ottobre
 14 aprile
@@ -1557,6 +1555,7 @@ Costa Rica
 28 luglio
 22 settembre
 1° settembre
+26 marzo
 11 maggio
 11 luglio
 11 agosto
@@ -1564,14 +1563,13 @@ Costa Rica
 22 maggio
 18 luglio
 30 luglio
+22 febbraio
 9 gennaio
 2 luglio
 14 aprile
 6 settembre
 15 luglio
 8 agosto
-7 marzo
-29 dicembre
 
 6
 
@@ -1599,6 +1597,7 @@ Entrata in vigore
 1981 A
 1970
 1993 S
+2008 A
 1967
 1989 A
 1964
@@ -1606,14 +1605,13 @@ Entrata in vigore
 1967
 1974 A
 1979 A
+1993 S
 1968
 1979 A
 1976 A
 1972
 1976
 1984 A
-1977 A
-1966
 
 3 novembre 1991
 19 marzo
@@ -1654,6 +1652,8 @@ Entrata in vigore
 1970
 6 marzo
 1992
+25 aprile
+2008
 10 giugno
 1967
 10 agosto
@@ -1668,6 +1668,7 @@ Entrata in vigore
 1974
 29 agosto
 1979
+1° gennaio 1993
 8 febbraio
 1968
 1° agosto
@@ -1679,13 +1680,9 @@ Entrata in vigore
 14 agosto
 1976
 7 settembre 1984
-6 aprile
-1977
-19 marzo
-1967
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 27
 
@@ -1700,6 +1697,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarca* **
@@ -1743,6 +1742,8 @@ Kenya
 Kirghizistan
 Kiribati
 
+7 marzo
+29 dicembre
 12 ottobre
 15 ottobre
 15 novembre
@@ -1790,6 +1791,8 @@ Kiribati
 
 Entrata in vigore
 
+1977 A
+1966
 1992 S
 1965
 1972
@@ -1833,6 +1836,8 @@ Entrata in vigore
 1994 A
 1982 S
 
+6 aprile
+19 marzo
 8 ottobre
 19 marzo
 15 dicembre
@@ -1876,6 +1881,8 @@ Entrata in vigore
 6 novembre
 12 luglio
 
+1977
+1967
 1991
 1967
 1972
@@ -1955,6 +1962,7 @@ Micronesia
 Moldova
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar*
 Namibia
@@ -1963,15 +1971,16 @@ Nicaragua
 Niger
 Nigeria
 Norvegia*
-Nuova Zelanda
+Nuova Zelandaa
 Oman
-Paesi Bassi* **
+Paesi Bassi* ** b
 Antille olandesi
 Aruba
 Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
+Perù
 
 31 luglio
 9 agosto
@@ -1998,6 +2007,7 @@ Paraguay
 26 gennaio
 4 ottobre
 14 marzo
+23 ottobre
 18 aprile
 2 gennaio
 14 settembre
@@ -2015,6 +2025,7 @@ Paraguay
 28 agosto
 4 dicembre
 23 dicembre
+17 febbraio
 
 Entrata in vigore
 
@@ -2043,6 +2054,7 @@ Entrata in vigore
 1993 A
 2005 A
 1989 A
+2006 S
 1983 A
 1997 A
 1992 A
@@ -2060,6 +2072,7 @@ Entrata in vigore
 1967
 1975 S
 1969 A
+1978
 
 30 agosto
 8 settembre
@@ -2071,7 +2084,7 @@ Entrata in vigore
 19 marzo
 14 febbraio
 7 aprile
-8 settembre
+17 novembre
 19 marzo
 29 maggio
 31 ottobre
@@ -2086,6 +2099,7 @@ Entrata in vigore
 25 febbraio
 3 novembre
 13 aprile
+3 giugno
 18 maggio
 1° febbraio
 14 ottobre
@@ -2103,6 +2117,7 @@ Entrata in vigore
 27 settembre
 16 settembre
 22 gennaio
+19 marzo
 
 1975
 1973
@@ -2129,6 +2144,7 @@ Entrata in vigore
 1993
 2005
 1989
+2006
 1983
 1997
 1992
@@ -2146,134 +2162,118 @@ Entrata in vigore
 1967
 1975
 1970
-
+1978
 29
 
 0.191.02
 
-Stati partecipanti
-
 Relazioni consolari
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Perù
-17 febbraio
 Polonia
-13 ottobre
 Portogallo*
-13 settembre
-4 novembre
 Qatar*
 Regno Unito*
-9 maggio
-Anguilla
-9 maggio
-San Cristoforo e Nevis (SaintKitts e Nevis)
-9 maggio
-Territori sotto la sovranità territoriale del Regno Unito
-9 maggio
-Repubblica Ceca*
-22 febbraio
 Repubblica Dominicana
-4 marzo
 Romania
-24 febbraio
 Ruanda
-31 maggio
 Russia
-15 marzo
 Saint Lucia
-27 agosto
 Saint Vincent e Grenadine
-27 aprile
 Samoa
-26 ottobre
 Santa Sede
-8 ottobre
 São Tomé e Príncipe
-3 maggio
 Seicelle
-29 maggio
 Senegal
-29 aprile
 Serbia
-12 marzo
 Singapore
-1° aprile
 Siria*
-13 ottobre
 Slovacchia*
-28 maggio
 Slovenia
-6 luglio
 Somalia
-29 marzo
 Spagna
-3 febbraio
 Sri Lanka
-4 maggio
 Stati Uniti**
-24 novembre
 Sudafrica
-21 agosto
 Sudan
-23 marzo
 Suriname
-11 settembre
 Svezia* **
-19 marzo
 Svizzera
-3 maggio
 Tagikistan
-6 maggio
 Tanzania
-18 aprile
 Thailandia*
-15 aprile
 Timor-Leste
-30 gennaio
 Togo
-26 settembre
 Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Ungheria
+Uruguay
+Uzbekistan
+
+13 ottobre
+13 settembre
+4 novembre
+9 maggio
+4 marzo
+24 febbraio
+31 maggio
+15 marzo
+27 agosto
+27 aprile
+26 ottobre
+8 ottobre
+3 maggio
+29 maggio
+29 aprile
+12 marzo
+1° aprile
+13 ottobre
+28 maggio
+6 luglio
+29 marzo
+3 febbraio
+4 maggio
+24 novembre
+21 agosto
+23 marzo
+11 settembre
+19 marzo
+3 maggio
+6 maggio
+18 aprile
+15 aprile
+30 gennaio
+26 settembre
 7 gennaio
+19 ottobre
+8 luglio
+19 febbraio
+25 settembre
+15 settembre
+27 aprile
+19 giugno
+10 marzo
+2 marzo
 
 30
 
 Entrata in vigore
 
-1978
 1981
 1972 A
 1998 A
 1972
-1972
-
-19 marzo
-12 novembre
-13 ottobre
-4 dicembre
-8 giugno
-8 giugno
-
-1978
-1981
-1972
-1998
-1972
-1972
-
-1972
-
-8 giugno
-
-1972
-
-1972
-1993 S
 1964
 1972 A
 1974 A
@@ -2305,9 +2305,20 @@ Entrata in vigore
 2004 A
 1983 A
 1972 A
+1965 A
+1964 A
+1976 A
+1996 A
+1982 S
+1989 A
+1987 A
+1970
+1992 A
 
+12 novembre
+13 ottobre
+4 dicembre
 8 giugno
-1° gennaio
 19 marzo
 25 marzo
 30 giugno
@@ -2339,9 +2350,20 @@ Entrata in vigore
 29 febbraio
 26 ottobre
 6 febbraio
+19 marzo
+19 marzo
+20 marzo
+25 ottobre
+23 ottobre
+27 maggio
+19 luglio
+9 aprile
+1° aprile
 
+1981
 1972
-1993
+1998
+1972
 1967
 1972
 1974
@@ -2373,6 +2395,15 @@ Entrata in vigore
 2004
 1983
 1972
+1967
+1967
+1976
+1996
+1978
+1989
+1987
+1970
+1992
 
 0.191.02
 
@@ -2385,88 +2416,51 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
 Vanuatu
 Venezuela
 Vietnam*
 Yemen*
 Zimbabwe
 
-19 ottobre
-8 luglio
-19 febbraio
-25 settembre
-15 settembre
-27 aprile
-19 giugno
-10 marzo
-2 marzo
 18 agosto
 27 ottobre
 8 settembre
 10 aprile
 13 maggio
 
+*
+**
+
+a
+b
+
 Entrata in vigore
 
-1965 A
-1964 A
-1976 A
-1996 A
-1982 S
-1989 A
-1987 A
-1970
-1992 A
 1987 A
 1965
 1992 A
 1986 A
 1991 A
 
-19 marzo
-19 marzo
-20 marzo
-25 ottobre
-23 ottobre
-27 maggio
-19 luglio
-9 aprile
-1° aprile
 17 settembre
 19 marzo
 8 ottobre
 10 maggio
 12 giugno
 
-1967
-1967
-1976
-1996
-1978
-1989
-1987
-1970
-1992
 1987
 1967
 1992
 1986
 1991
 
-* Riserve e dichiarazioni.
-** Obiezioni.
+Riserve e dichiarazioni.
+Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
 possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
 Sezione trattati internazionali, 3003 Berna.
+La Conv. non s'applica alle Tokelau.
+Al Regno in Europa.
 
 31
 

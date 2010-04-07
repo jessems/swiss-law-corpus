@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convention de Vienne du 24 avril 1963 sur les relations consulaires"
 lang: "fr"
-version: "2006-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20060531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20060531-fr-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20100408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 décembre 19641
 Instrument de ratification déposé par la Suisse le 3 mai 1965
 Entrée en vigueur pour la Suisse le 19 mars 1967
 
-(Etat le 22 août 2006)
+(Etat le 8 avril 2010)
 
 Les Etats parties à la présente Convention,
 Rappelant que, depuis une époque reculée, des relations consulaires se sont établies
@@ -28,8 +28,9 @@ entre les peuples,
 Conscients des Buts et des Principes de la Charte des Nations Unies2 concernant
 l’égalité souveraine des Etats, le maintien de la paix et de la sécurité internationales
 et le développement de relations amicales entre les nations,
-Considérant que la Conférence des Nations Unies sur les relations et immunités diplomatiques a adopté la Convention de Vienne sur les relations diplomatique3 qui a
-été ouverte à la signature le 18 avril 1961,
+Considérant que la Conférence des Nations Unies sur les relations et immunités
+diplomatiques a adopté la Convention de Vienne sur les relations diplomatique3 qui
+a été ouverte à la signature le 18 avril 1961,
 Persuadés qu’une convention internationale sur les relations, privilèges et immunités
 consulaires contribuerait elle aussi à favoriser les relations d’amitié entre les pays,
 quelle que soit la diversité de leurs régimes constitutionnels et sociaux,
@@ -56,7 +57,7 @@ b.
 L’expression «circonscription consulaire» s’entend du territoire attribué à un
 poste consulaire pour l’exercice des fonctions consulaires;
 
-RO 1968 927; FF 1964 II 477
+RO 1968 927
 1
 RO 1968 925
 2
@@ -101,7 +102,8 @@ L’expression «membres du personnel consulaire» s’entend des fonctionnaires
 
 i.
 
-L’expression «membre du personnel privé» s’entend d’une personne employée exclusivement au service privé d’un membre du poste consulaire;
+L’expression «membre du personnel privé» s’entend d’une personne
+employée exclusivement au service privé d’un membre du poste consulaire;
 
 j.
 
@@ -127,7 +129,8 @@ Art. 2
 
 Etablissement de relations consulaires
 
-1. L’établissement de relations consulaires entre Etats se fait par consentement mutuel.
+1. L’établissement de relations consulaires entre Etats se fait par consentement
+mutuel.
 
 2
 
@@ -199,8 +202,9 @@ Prêter secours et assistance aux ressortissants, personnes physiques et morales
 
 f.
 
-Agir en qualité de notaire et d’officier d’état civil et exercer des fonctions similaires, ainsi que certaines fonctions d’ordre administratif, pour autant que
-les lois et règlements de l’Etat de résidence ne s’y opposent pas;
+Agir en qualité de notaire et d’officier d’état civil et exercer des fonctions
+similaires, ainsi que certaines fonctions d’ordre administratif, pour autant
+que les lois et règlements de l’Etat de résidence ne s’y opposent pas;
 
 g.
 
@@ -237,11 +241,10 @@ Etat, ainsi que sur leurs équipages;
 
 l.
 
-Prêter assistance aux navires, bateaux et avions mentionnés à l’al. k du présent article, ainsi qu’à leurs équipages, recevoir les déclarations sur le
-voyage de ces navires et bateaux, examiner et viser les papiers de bord et,
-sans préjudice des pouvoirs des autorités de l’Etat de résidence, faire des enquêtes concernant les incidents survenus au cours de la traversée et régler,
-pour autant que les lois et règlements de l’Etat d’envoi l’autorisent, les
-contestations de toute nature entre le capitaine, les officiers et les marins;
+Prêter assistance aux navires, bateaux et avions mentionnés à l’al. k du présent article, ainsi qu’à leurs équipages, recevoir les déclarations sur le voyage de ces navires et bateaux, examiner et viser les papiers de bord et, sans
+préjudice des pouvoirs des autorités de l’Etat de résidence, faire des enquêtes
+concernant les incidents survenus au cours de la traversée et régler, pour autant que les lois et règlements de l’Etat d’envoi l’autorisent, les contestations
+de toute nature entre le capitaine, les officiers et les marins;
 
 m. Exercer toutes autres fonctions confiées à un poste consulaire par l’Etat
 d’envoi que n’interdisent pas les lois et règlements de l’Etat de résidence ou
@@ -272,7 +275,8 @@ Art. 8
 
 Exercice de fonctions consulaires pour le compte d’un Etat tiers
 
-Après notification appropriée à l’Etat de résidence et à moins que celui-ci ne s’y oppose, un poste consulaire de l’Etat d’envoi peut exercer des fonctions consulaires
+Après notification appropriée à l’Etat de résidence et à moins que celui-ci ne s’y
+oppose, un poste consulaire de l’Etat d’envoi peut exercer des fonctions consulaires
 dans l’Etat de résidence pour le compte d’un Etat tiers.
 Art. 9
 
@@ -295,16 +299,17 @@ d.
 
 Agents consulaires.
 
-2. Le paragraphe 1 du présent article ne limite en rien le droit de l’une quelconque
-des Parties Contractantes de fixer la dénomination des fonctionnaires consulaires
-autres que les chefs de poste consulaire.
+2. Le par. 1 du présent article ne limite en rien le droit de l’une quelconque des
+Parties Contractantes de fixer la dénomination des fonctionnaires consulaires autres
+que les chefs de poste consulaire.
 Art. 10
 
 Nomination et admission des chefs de poste consulaire
 
 1. Les chefs de poste consulaire sont nommés par l’Etat d’envoi et sont admis à
 l’exercice de leurs fonctions par l’Etat de résidence.
-2. Sous réserve des dispositions de la présente Convention, les modalités de la nomination et de l’admission du chef de poste consulaire sont fixées respectivement
+2. Sous réserve des dispositions de la présente Convention, les modalités de la
+nomination et de l’admission du chef de poste consulaire sont fixées respectivement
 par les lois, règlements et usages de l’Etat d’envoi et de l’Etat de résidence.
 Art. 11
 
@@ -356,7 +361,8 @@ Exercice à titre temporaire des fonctions de chef de poste consulaire
 1. Si le chef de poste consulaire est empêché d’exercer ses fonctions ou si son poste
 est vacant, un gérant intérimaire peut agir à titre provisoire comme un chef de poste
 consulaire.
-2. Les nom et prénoms du gérant intérimaire sont notifiés, soit par la mission diplomatique de l’Etat d’envoi, soit, à défaut d’une mission diplomatique de cet Etat
+2. Les nom et prénoms du gérant intérimaire sont notifiés, soit par la mission
+diplomatique de l’Etat d’envoi, soit, à défaut d’une mission diplomatique de cet Etat
 dans l’Etat de résidence, par le chef du poste consulaire, soit, au cas où celui-ci est
 empêché de le faire, par toute autorité compétente de l’Etat d’envoi, au ministère des
 affaires étrangères de l’Etat de résidence ou à l’autorité désignée par ce ministère.
@@ -376,9 +382,8 @@ s’agit. Toutefois, l’Etat de résidence n’est pas tenu d’accorder à un 
 consulaire est subordonnée à des conditions que ne remplit pas le gérant intérimaire.
 4. Lorsqu’un membre du personnel diplomatique de la représentation diplomatique
 de l’Etat d’envoi dans l’Etat de résidence est nommé gérant intérimaire par l’Etat
-d’envoi dans les conditions prévues au paragraphe 1 du présent article, il continue à
-jouir des privilèges et immunités diplomatiques si l’Etat de résidence ne s’y oppose
-pas.
+d’envoi dans les conditions prévues au par. 1 du présent article, il continue à jouir
+des privilèges et immunités diplomatiques si l’Etat de résidence ne s’y oppose pas.
 Art. 16
 
 Préséance entre les chefs de poste consulaire
@@ -406,22 +411,21 @@ Art. 17
 Accomplissement d’actes diplomatiques par des fonctionnaires
 consulaires
 
-1. Dans un Etat où l’Etat d’envoi n’a pas de mission diplomatique et n’est pas représenté par la mission diplomatique d’un Etat tiers un fonctionnaire consulaire peut,
-avec le consentement de l’Etat de résidence, et sans que son statut consulaire en soit
-affecté, être chargé d’accomplir des actes diplomatiques. L’accomplissement de ces
-actes par un fonctionnaire consulaire ne lui confère aucun droit aux privilèges et
-immunités diplomatiques.
+1. Dans un Etat où l’Etat d’envoi n’a pas de mission diplomatique et n’est pas
+représenté par la mission diplomatique d’un Etat tiers un fonctionnaire consulaire
+peut, avec le consentement de l’Etat de résidence, et sans que son statut consulaire
+en soit affecté, être chargé d’accomplir des actes diplomatiques. L’accomplissement
+de ces actes par un fonctionnaire consulaire ne lui confère aucun droit aux privilèges
+et immunités diplomatiques.
 2. Un fonctionnaire consulaire peut, après notification à l’Etat de résidence, être
-chargé de représenter l’Etat d’envoi auprès de toute organisation intergouverne7
+chargé de représenter l’Etat d’envoi auprès de toute organisation intergouvernementale. Agissant en cette qualité, il a droit à tous les privilèges et immunités accor7
 
 0.191.02
 
 Relations consulaires
 
-mentale. Agissant en cette qualité, il a droit à tous les privilèges et immunités accordés par le droit international coutumier ou par des accords internationaux à un représentant auprès d’une organisation intergouvernementale; toutefois, en ce qui
-concerne toute fonction consulaire exercée par lui, il n’a pas droit à une immunité de
-juridiction plus étendue que celle dont un fonctionnaire consulaire bénéficie en vertu
-de la présente Convention.
+dés par le droit international coutumier ou par des accords internationaux à un représentant auprès d’une organisation intergouvernementale; toutefois, en ce qui concerne toute fonction consulaire exercée par lui, il n’a pas droit à une immunité de juridiction plus étendue que celle dont un fonctionnaire consulaire bénéficie en vertu de
+la présente Convention.
 Art. 18
 
 Nomination de la même personne comme fonctionnaire consulaire
@@ -432,8 +436,8 @@ Art. 19
 
 Nomination des membres du personnel consulaire
 
-1. Sous réserve des dispositions des art. 20, 22 et 23, l’Etat d’envoi nomme à son gré
-les membres du personnel consulaire.
+1. Sous réserve des dispositions des art. 20, 22 et 23, l’Etat d’envoi nomme à son
+gré les membres du personnel consulaire.
 2. L’Etat d’envoi notifie à l’Etat de résidence les nom et prénoms, la catégorie et la
 classe de tous les fonctionnaires consulaires autres que le chef de poste consulaire
 assez à l’avance pour que l’Etat de résidence puisse, s’il le désire, exercer les droits
@@ -483,17 +487,18 @@ Personne déclarée non grata
 1. L’Etat de résidence peut à tout moment informer l’Etat d’envoi qu’un fonctionnaire consulaire est persona non grata ou que tout autre membre du personnel consulaire n’est pas acceptable. L’Etat d’envoi rappellera alors la personne en cause ou
 mettra fin à ses fonctions dans ce poste consulaire, selon le cas.
 2. Si l’Etat d’envoi refuse d’exécuter ou n’exécute pas dans un délai raisonnable les
-obligations qui lui incombent aux termes du paragraphe 1 du présent article, l’Etat
-de résidence peut, selon le cas, retirer l’exequatur à la personne en cause ou cesser
-de la considérer comme membre du personnel consulaire.
-3. Une personne nommée membre d’un poste consulaire peut être déclarée non acceptable avant d’arriver sur le territoire de l’Etat de résidence ou, si elle s’y trouve
+obligations qui lui incombent aux termes du par. 1 du présent article, l’Etat de résidence peut, selon le cas, retirer l’exequatur à la personne en cause ou cesser de la
+considérer comme membre du personnel consulaire.
+3. Une personne nommée membre d’un poste consulaire peut être déclarée non
+acceptable avant d’arriver sur le territoire de l’Etat de résidence ou, si elle s’y trouve
 déjà, avant d’entrer en fonctions au poste consulaire. L’Etat d’envoi doit, dans un tel
 cas, retirer la nomination.
 4. Dans les cas mentionnés aux par. 1 et 3 du présent article, l’Etat de résidence
 n’est pas tenu de communiquer à l’Etat d’envoi les raisons de sa décision.
 Art. 24
 
-Notification à l’Etat de résidence des nominations, arrivées et départs
+Notification à l’Etat de résidence des nominations,
+arrivées et départs
 
 1. Sont notifiées au ministère des affaires étrangères de l’Etat de résidence ou à
 l’autorité désignée par ce ministère:
@@ -664,9 +669,10 @@ Exemption fiscale des locaux consulaires
 l’Etat d’envoi ou toute personne agissant pour le compte de cet Etat est propriétaire
 ou locataire sont exempts de tous impôts et taxes de toute nature, nationaux, régionaux ou communaux, pourvu qu’il ne s’agisse pas de taxes perçues en rémunération
 de services particuliers rendus.
-2. L’exemption fiscale prévue au paragraphe 1 du présent article ne s’applique pas à
-ces impôts et taxes lorsque, d’après les lois et règlements de l’Etat de résidence, ils
-sont à la charge de la personne qui a contracté avec l’Etat d’envoi ou avec la personne agissant pour le compte de cet Etat.
+2. L’exemption fiscale prévue au par. 1 du présent article ne s’applique pas à ces
+impôts et taxes lorsque, d’après les lois et règlements de l’Etat de résidence, ils sont
+à la charge de la personne qui a contracté avec l’Etat d’envoi ou avec la personne
+agissant pour le compte de cet Etat.
 Art. 33
 
 Inviolabilité des archives et documents consulaires
@@ -748,7 +754,8 @@ b.
 Si l’intéressé en fait la demande, les autorités compétentes de l’Etat de résidence doivent avertir sans retard le poste consulaire de l’Etat d’envoi lorsque, dans sa circonscription consulaire, un ressortissant de cet Etat est arrêté,
 incarcéré ou mis en état de détention préventive ou toute autre forme de détention. Toute communication adressée au poste consulaire par la personne
 arrêtée, incarcérée ou mise en état de détention préventive ou toute autre
-forme de détention doit également être transmise sans retard par lesdites autorités. Celles-ci doivent sans retard informer l’intéressé de ses droits aux
+forme de détention doit également être transmise sans retard par lesdites
+autorités. Celles-ci doivent sans retard informer l’intéressé de ses droits aux
 termes du présent alinéa;
 
 c.
@@ -760,8 +767,8 @@ rendre auprès d’un ressortissant de l’Etat d’envoi qui, dans leur circons
 fonctionnaires consulaires doivent s’abstenir d’intervenir en faveur d’un ressortissant incarcéré ou mis en état de détention préventive ou toute autre
 forme de détention lorsque l’intéressé s’y oppose expressément.
 
-2. Les droits visés au paragraphe 1 du présent article doivent s’exercer dans le cadre
-des lois et règlements de l’Etat de résidence, étant entendu, toutefois, que ces lois et
+2. Les droits visés au par. 1 du présent article doivent s’exercer dans le cadre des
+lois et règlements de l’Etat de résidence, étant entendu, toutefois, que ces lois et
 règlements doivent permettre la pleine réalisation des fins pour lesquelles les droits
 sont accordés en vertu du présent article.
 Art. 37
@@ -771,6 +778,9 @@ de naufrage et d’accident aérien
 
 Si les autorités compétentes de l’Etat de résidence possèdent les renseignements
 correspondants, elles sont tenues:
+
+14
+
 a.
 
 En cas de décès d’un ressortissant de l’Etat d’envoi, d’informer sans retard
@@ -778,7 +788,8 @@ le poste consulaire dans la circonscription duquel le décès a eu lieu;
 
 b.
 
-De notifier sans retard au poste consulaire compétent tous les cas où il y aurait lieu de pourvoir à la nomination d’un tuteur ou d’un curateur pour un
+De notifier sans retard au poste consulaire compétent tous les cas où il y
+aurait lieu de pourvoir à la nomination d’un tuteur ou d’un curateur pour un
 ressortissant mineur ou incapable de l’Etat d’envoi. L’application des lois et
 règlements de l’Etat de résidence demeure toutefois réservée en ce qui
 concerne la nomination de ce tuteur ou de ce curateur;
@@ -789,6 +800,10 @@ Lorsqu’un navire ou un bateau ayant la nationalité de l’Etat d’envoi fait
 résidence ou lorsqu’un avion immatriculé dans l’Etat d’envoi subit un accident sur le territoire de l’Etat de résidence, d’informer sans retard le poste
 consulaire le plus proche de l’endroit où l’accident a eu lieu.
 
+0.191.02
+
+Conv. de Vienne
+
 Art. 38
 
 Communication avec les autorités de l’Etat de résidence
@@ -796,19 +811,15 @@ Communication avec les autorités de l’Etat de résidence
 Dans l’exercice de leurs fonctions, les fonctionnaires consulaires peuvent s’adresser:
 a.
 
-14
-
 Aux autorités locales compétentes de leur circonscription consulaire;
-
-0.191.02
-
-Conv. de Vienne
 
 b.
 
+Aux autorités centrales compétentes de l’Etat de résidence si et dans la
+mesure où cela est admis par les lois, règlements et usages de l’Etat de résidence ou par les accords internationaux en la matière.
+
 Art. 39
 
-Aux autorités centrales compétentes de l’Etat de résidence si et dans la mesure où cela est admis par les lois, règlements et usages de l’Etat de résidence ou par les accords internationaux en la matière.
 Droits et taxes consulaires
 
 1. Le poste consulaire peut percevoir sur le territoire de l’Etat de résidence les droits
@@ -831,8 +842,8 @@ Inviolabilité personnelle des fonctionnaires consulaires
 
 1. Les fonctionnaires consulaires ne peuvent être mis en état d’arrestation ou de
 détention préventive qu’en cas de crime grave et à la suite d’une décision de l’autorité judiciaire compétente.
-2. A l’exception du cas prévu au paragraphe 1 du présent article, les fonctionnaires
-consulaires ne peuvent pas être incarcérés ni soumis à aucune autre forme de limitation de leur liberté personnelle, sauf en exécution d’une décision judiciaire définitive.
+2. A l’exception du cas prévu au par. 1 du présent article, les fonctionnaires consulaires ne peuvent pas être incarcérés ni soumis à aucune autre forme de limitation de
+leur liberté personnelle, sauf en exécution d’une décision judiciaire définitive.
 3. Lorsqu’une procédure pénale est engagée contre un fonctionnaire consulaire,
 celui-ci est tenu de se présenter devant les autorités compétentes. Toutefois, la
 procédure doit être conduite avec les égards qui sont dus au fonctionnaire consulaire
@@ -840,20 +851,19 @@ en raison de sa position officielle et, à l’exception du cas prévu au par. 1
 article, de manière à gêner le moins possible l’exercice des fonctions consulaires.
 Lorsque, dans les circonstances mentionnées au par. 1 du présent article, il est devenu nécessaire de mettre un fonctionnaire consulaire en état de détention préventive,
 la procédure dirigée contre lui doit être ouverte dans le délai le plus bref.
+
+15
+
+0.191.02
 Art. 42
+
+Relations consulaires
 
 Notification des cas d’arrestation, de détention ou de poursuite
 
 En cas d’arrestation, de détention préventive d’un membre du personnel consulaire
 ou de poursuite pénale engagée contre lui, l’Etat de résidence est tenu d’en prévenir
 au plus tôt le chef de poste consulaire. Si ce dernier est lui-même visé par l’une de
-
-15
-
-0.191.02
-
-Relations consulaires
-
 ces mesures, l’Etat de résidence doit en informer l’Etat d’envoi par la voie diplomatique.
 Art. 43
 
@@ -898,9 +908,6 @@ Renonciation aux privilèges et immunités
 privilèges et immunités prévus aux art. 41, 43 et 44.
 2. La renonciation doit toujours être expresse, sous réserve des dispositions du
 par. 3 du présent article, et doit être communiquée par écrit à l’Etat de résidence.
-3. Si un fonctionnaire consulaire ou un employé consulaire, dans une matière où il
-bénéficierait de l’immunité de juridiction en vertu de l’art. 43, engage une procédure, il n’est pas recevable à invoquer l’immunité de juridiction à l’égard de toute
-demande reconventionnelle directement liée à la demande principale.
 
 16
 
@@ -908,6 +915,9 @@ demande reconventionnelle directement liée à la demande principale.
 
 Conv. de Vienne
 
+3. Si un fonctionnaire consulaire ou un employé consulaire, dans une matière où il
+bénéficierait de l’immunité de juridiction en vertu de l’art. 43, engage une procédure, il n’est pas recevable à invoquer l’immunité de juridiction à l’égard de toute
+demande reconventionnelle directement liée à la demande principale.
 4. La renonciation à l’immunité de juridiction pour une action civile ou administrative n’est pas censée impliquer la renonciation à l’immunité quant aux mesures
 d’exécution du jugement, pour lesquelles une renonciation distincte est nécessaire.
 Art. 46
@@ -950,16 +960,15 @@ b.
 Qu’ils soient soumis aux dispositions de sécurité sociale qui sont en vigueur
 dans l’Etat d’envoi ou dans un Etat tiers.
 
-3. Les membres du poste consulaire qui ont à leur service des personnes auxquelles
-l’exemption prévue au par. 2 du présent article ne s’applique pas doivent observer
-les obligations que les dispositions de sécurité sociale de l’Etat de résidence imposent à l’employeur.
-
 17
 
 0.191.02
 
 Relations consulaires
 
+3. Les membres du poste consulaire qui ont à leur service des personnes auxquelles
+l’exemption prévue au par. 2 du présent article ne s’applique pas doivent observer
+les obligations que les dispositions de sécurité sociale de l’Etat de résidence imposent à l’employeur.
 4. L’exemption prévue aux par. 1 et 2 du présent article n’exclut pas la participation
 volontaire au régime de sécurité sociale de l’Etat de résidence, pour autant qu’elle
 est admise par cet Etat.
@@ -983,13 +992,14 @@ l’Etat de résidence, sous réserve des dispositions de l’art. 32;
 c.
 
 Des droits de succession et de mutation perçus par l’Etat de résidence, sous
-réserve des dispositions de l’alinéa b de l’art. 51;
+réserve des dispositions de l’al. b de l’art. 51;
 
 d.
 
 Des impôts et taxes sur les revenus privés, y compris les gains en capital, qui
 ont leur source dans l’Etat de résidence, et des impôts sur le capital prélevés
-sur les investissements effectués dans des entreprises commerciales ou financières situées dans l’Etat de résidence;
+sur les investissements effectués dans des entreprises commerciales ou
+financières situées dans l’Etat de résidence;
 
 e.
 
@@ -997,7 +1007,8 @@ Des impôts et taxes perçus en rémunération de services particuliers rendus;
 
 f.
 
-Des droits d’enregistrement, de greffe, d’hypothèque et de timbre, sous réserve des dispositions de l’art. 32.
+Des droits d’enregistrement, de greffe, d’hypothèque et de timbre, sous
+réserve des dispositions de l’art. 32.
 
 2. Les membres du personnel de service sont exempts des impôts et taxes sur les
 salaires qu’ils reçoivent du fait de leurs services.
@@ -1011,6 +1022,13 @@ Exemption des droits de douane et de la visite douanière
 résidence autorise l’entrée et accorde l’exemption de tous droits de douane, taxes et
 autres redevances connexes autres que frais d’entrepôt, de transport et frais afférents
 à des services analogues, pour:
+
+18
+
+0.191.02
+
+Conv. de Vienne
+
 a.
 
 Les objets destinés à l’usage officiel du poste consulaire;
@@ -1025,13 +1043,6 @@ quantités nécessaires pour leur utilisation directe par les intéressés.
 2. Les employés consulaires bénéficient des privilèges et exemptions prévus au
 par. 1 du présent article pour ce qui est des objets importés lors de leur première
 installation.
-
-18
-
-0.191.02
-
-Conv. de Vienne
-
 3. Les bagages personnels accompagnés des fonctionnaires consulaires et des membres de leur famille vivant à leur foyer sont exemptés de la visite douanière. Ils ne
 peuvent être soumis à la visite que s’il y a de sérieuses raisons de supposer qu’ils
 contiennent des objets autres que ceux mentionnés à l’al. b du par. 1 du présent
@@ -1053,7 +1064,8 @@ ceux qui ont été acquis dans l’Etat de résidence et qui font l’objet d’
 
 b.
 
-De ne pas prélever de droits nationaux, régionaux ou communaux de succession ni de mutation sur les biens meubles dont la présence dans l’Etat de résidence était due uniquement à la présence dans cet Etat du défunt en tant
+De ne pas prélever de droits nationaux, régionaux ou communaux de succession ni de mutation sur les biens meubles dont la présence dans l’Etat de
+résidence était due uniquement à la présence dans cet Etat du défunt en tant
 que membre du poste consulaire ou membre de la famille d’un membre du
 poste consulaire.
 
@@ -1074,20 +1086,19 @@ par la présente Convention dès son entrée sur le territoire de l’Etat de r�
 gagner son poste ou, s’il se trouve déjà sur ce territoire, dès son entrée en fonctions
 au poste consulaire.
 2. Les membres de la famille d’un membre du poste consulaire vivant à son foyer,
-ainsi que les membres de son personnel privé, bénéficient des privilèges et immunités prévus dans la présente Convention à partir de la dernière des dates suivantes:
-celle à partir de laquelle ledit membre du poste consulaire jouit des privilèges et
-immunités conformément au paragraphe 1 du présent article, celle de leur entrée sur
-le territoire de l’Etat de résidence ou celle à laquelle ils sont devenus membres de
-ladite famille ou dudit personnel privé.
-3. Lorsque les fonctions d’un membre du poste consulaire prennent fin, ses privilèges et immunités, ainsi que ceux des membres de sa famille vivant à son foyer ou
-des membres de son personnel privé, cessent normalement à la première des dates
-
-19
+ainsi que les membres de son personnel privé, bénéficient des privilèges et immuni19
 
 0.191.02
 
 Relations consulaires
 
+tés prévus dans la présente Convention à partir de la dernière des dates suivantes:
+celle à partir de laquelle ledit membre du poste consulaire jouit des privilèges et
+immunités conformément au par. 1 du présent article, celle de leur entrée sur le
+territoire de l’Etat de résidence ou celle à laquelle ils sont devenus membres de
+ladite famille ou dudit personnel privé.
+3. Lorsque les fonctions d’un membre du poste consulaire prennent fin, ses privilèges et immunités, ainsi que ceux des membres de sa famille vivant à son foyer ou
+des membres de son personnel privé, cessent normalement à la première des dates
 suivantes: au moment où la personne en question quitte le territoire de l’Etat de
 résidence, ou à l’expiration d’un délai raisonnable qui lui aura été accordé à cette fin,
 mais ils subsistent jusqu’à ce moment, même en cas de conflit armé. Quant aux
@@ -1122,6 +1133,13 @@ liberté et la même protection que l’Etat de résidence est tenu d’accorder
 la présente Convention. Ils accorderont aux courriers consulaires, auxquels un visa a
 été accordé s’il était requis, et aux valises consulaires en transit, la même inviolabilité et la même protection que l’Etat de résidence est tenu d’accorder en vertu de la
 présente Convention.
+
+20
+
+0.191.02
+
+Conv. de Vienne
+
 4. Les obligations des Etats tiers en vertu des par. 1, 2 et 3 du présent article
 s’appliquent également aux personnes mentionnées respectivement dans ces paragraphes, ainsi qu’aux communications officielles et aux valises consulaires, lorsque
 leur présence sur le territoire de l’Etat tiers est due à un cas de force majeure.
@@ -1130,12 +1148,6 @@ Art. 55
 Respect des lois et règlements de l’Etat de résidence
 
 1. Sans préjudice de leurs privilèges et immunités, toutes les personnes qui bénéficient de ces privilèges et immunités ont le devoir de respecter les lois et règlements
-20
-
-0.191.02
-
-Conv. de Vienne
-
 de l’Etat de résidence. Elles ont également le devoir de ne pas s’immiscer dans les
 affaires intérieures de cet Etat.
 2. Les locaux consulaires ne seront pas utilisés d’une manière incompatible avec
@@ -1167,12 +1179,20 @@ Aux employés consulaires et aux membres du personnel de service qui exercent da
 
 b.
 
-Aux membres de la famille d’une personne mentionnée à l’alinéa a du présent paragraphe et aux membres de son personnel privé;
+Aux membres de la famille d’une personne mentionnée à l’al. a du présent
+paragraphe et aux membres de son personnel privé;
 
 c.
 
 Aux membres de la famille d’un membre du poste consulaire qui exercent
-eux-mêmes dans l’Etat de résidence une occupation privée de caractère lucratif.
+eux-mêmes dans l’Etat de résidence une occupation privée de caractère
+lucratif.
+
+21
+
+0.191.02
+
+Relations consulaires
 
 Chapitre III
 Régime applicable aux fonctionnaires consulaires honoraires
@@ -1183,15 +1203,10 @@ Dispositions générales concernant les facilités, privilèges
 et immunités
 
 1. Les art. 28, 29, 30, 34, 35, 36, 37, 38 et 39, le par. 3 de l’art. 54 et les par. 2 et 3
-de l’art. 55 s’appliquent aux postes consulaires dirigés par un fonctionnaire consulaire honoraire. En outre, les facilités, privilèges et immunités de ces postes consulaires sont réglés par les art. 59, 60, 61 et 62.
+de l’art. 55 s’appliquent aux postes consulaires dirigés par un fonctionnaire consulaire honoraire. En outre, les facilités, privilèges et immunités de ces postes consulaires
+sont réglés par les art. 59, 60, 61 et 62.
 2. Les art. 42 et 43, le par. 3 de l’art. 44, les art. 45 et 53 et le par. 1 de l’art. 55
-s’appliquent aux fonctionnaires consulaires honoraires. En outre, les facilités, privi21
-
-0.191.02
-
-Relations consulaires
-
-lèges et immunités de ces fonctionnaires consulaires sont réglés par les art. 63, 64,
+s’appliquent aux fonctionnaires consulaires honoraires. En outre, les facilités, privilèges et immunités de ces fonctionnaires consulaires sont réglés par les art. 63, 64,
 65, 66 et 67.
 3. Les privilèges et immunités prévus dans la présente Convention ne sont pas
 accordés aux membres de la famille d’un fonctionnaire consulaire honoraire ou d’un
@@ -1212,8 +1227,9 @@ Exemption fiscale des locaux consulaires
 1. Les locaux consulaires d’un poste consulaire dirigé par un fonctionnaire consulaire honoraire, dont l’Etat d’envoi est propriétaire ou locataire, sont exempts de tous
 impôts et taxes de toute nature, nationaux, régionaux ou communaux, pourvu qu’il
 ne s’agisse pas de taxes perçues en rémunération de services particuliers rendus.
-2. L’exemption fiscale prévue dans le paragraphe 1 du présent article ne s’applique
-pas à ces impôts et taxes lorsque, d’après les lois et règlements de l’Etat de résidence, ils sont à la charge de la personne qui a contracté avec l’Etat d’envoi.
+2. L’exemption fiscale prévue dans le par. 1 du présent article ne s’applique pas à
+ces impôts et taxes lorsque, d’après les lois et règlements de l’Etat de résidence, ils
+sont à la charge de la personne qui a contracté avec l’Etat d’envoi.
 Art. 61
 
 Inviolabilité des archives et documents consulaires
@@ -1221,6 +1237,13 @@ Inviolabilité des archives et documents consulaires
 Les archives et documents consulaires d’un poste consulaire dirigé par un fonctionnaire consulaire honoraire sont inviolables à tout moment et en quelque lieu qu’ils se
 trouvent, à condition qu’ils soient séparés des autres papiers et documents et, en
 particulier, de la correspondance privée du chef de poste consulaire et de toute
+
+22
+
+0.191.02
+
+Conv. de Vienne
+
 personne travaillant avec lui, ainsi que des biens, livres ou documents se rapportant à
 leur profession ou à leur commerce.
 Art. 62
@@ -1235,13 +1258,6 @@ exclusivement à l’usage officiel d’un poste consulaire dirigé par un fonct
 consulaire honoraire: les écussons, pavillons, enseignes, sceaux et cachets, livres,
 imprimés officiels, le mobilier de bureau, le matériel et les fournitures de bureau, et
 les objets analogues fournis au poste consulaire par l’Etat d’envoi sur sa demande.
-
-22
-
-0.191.02
-
-Conv. de Vienne
-
 Art. 63
 
 Procédure pénale
@@ -1275,7 +1291,13 @@ Exemption fiscale
 Le fonctionnaire consulaire honoraire est exempt de tous impôts et taxes sur les
 indemnités et les émoluments qu’il reçoit de l’Etat d’envoi en raison de l’exercice
 des fonctions consulaires.
+
+23
+
+0.191.02
 Art. 67
+
+Relations consulaires
 
 Exemption des prestations personnelles
 
@@ -1289,12 +1311,6 @@ Caractère facultatif de l’institution des fonctionnaires consulaires
 honoraires
 
 Chaque Etat est libre de décider s’il nommera ou recevra des fonctionnaires consulaires honoraires.
-
-23
-
-0.191.02
-
-Relations consulaires
 
 Chapitre IV
 Dispositions générales
@@ -1312,8 +1328,8 @@ Art. 70
 
 Exercice de fonctions consulaires par une mission diplomatique
 
-1. Les dispositions de la présente Convention s’appliquent également, dans la mesure où le contexte le permet, à l’exercice de fonctions consulaires par une mission
-diplomatique.
+1. Les dispositions de la présente Convention s’appliquent également, dans la
+mesure où le contexte le permet, à l’exercice de fonctions consulaires par une mission diplomatique.
 2. Les noms des membres de la mission diplomatique attachés à la section consulaire ou autrement chargés de l’exercice des fonctions consulaires de la mission sont
 notifiés au ministère des affaires étrangères de l’Etat de résidence ou à l’autorité
 désignée par ce ministère.
@@ -1329,6 +1345,13 @@ de l’Etat de résidence ou les accords internationaux en la matière le permet
 
 4. Les privilèges et immunités des membres de la mission diplomatique, mentionnés
 au par. 2 du présent article, demeurent déterminés par les règles du droit international concernant les relations diplomatiques.
+
+24
+
+0.191.02
+
+Conv. de Vienne
+
 Art. 71
 
 Ressortissants ou résidents permanents de l’Etat de résidence
@@ -1344,12 +1367,6 @@ si l’intéressé est en état d’arrestation ou de détention, de manière à
 possible l’exercice des fonctions consulaires.
 2. Les autres membres du poste consulaire qui sont ressortissants ou résidents
 permanents de l’Etat de résidence et les membres de leur famille, ainsi que les
-24
-
-0.191.02
-
-Conv. de Vienne
-
 membres de la famille des fonctionnaires consulaires visés au par. 1 du présent
 article, ne bénéficient des facilités, privilèges et immunités que dans la mesure où
 cet Etat les leur reconnaît. Les membres de la famille d’un membre du poste consulaire et les membres du personnel privé qui sont eux-mêmes ressortissants ou résidents permanents de l’Etat de résidence ne bénéficient également des facilités,
@@ -1386,6 +1403,12 @@ accords.
 conclure des accords internationaux confirmant, complétant ou développant ses
 dispositions, ou étendant leur champ d’application.
 
+25
+
+0.191.02
+
+Relations consulaires
+
 Chapitre V
 Dispositions finales
 Art. 74
@@ -1399,16 +1422,7 @@ par l’Assemblée générale de l’Organisation des Nations Unies à devenir P
 Convention, de la manière suivante: jusqu’au 31 octobre 1963, au Ministère fédéral
 des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au 31 mars
 1964, au Siège de l’Organisation des Nations Unies à New York.
-4
-
-RS 0.193.501
-
-25
-
-0.191.02
 Art. 75
-
-Relations consulaires
 
 Ratification
 
@@ -1437,6 +1451,11 @@ Notifications par le Secrétaire général
 
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
 appartenant à l’une des quatre catégories mentionnées à l’art. 74:
+
+4
+
+26
+
 a.
 
 Les signatures apposées à la présente Convention et le dépôt des instruments
@@ -1446,6 +1465,12 @@ b.
 
 La date à laquelle la présente Convention entrera en vigueur, conformément
 à l’art. 77.
+
+RS 0.193.501
+
+0.191.02
+
+Conv. de Vienne
 
 Art. 79
 
@@ -1459,13 +1484,13 @@ En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs
 Fait à Vienne, le vingt-quatre avril mil neuf cent soixante-trois.
 (Suivent les signatures)
 
-26
+27
 
 0.191.02
 
-Conv. de Vienne
+Relations consulaires
 
-Champ d’application le 31 mai 20065
+Champ d’application le 8 avril 20105
 Etats parties
 
 Ratification
@@ -1497,6 +1522,7 @@ Bénin
 Bhoutan
 Bolivie
 Bosnie et Herzégovine
+Botswana
 Brésil
 Bulgarie*
 Burkina Faso
@@ -1536,6 +1562,7 @@ Corée (Sud)
 28 juillet
 22 septembre
 1er septembre
+26 mars
 11 mai
 11 juillet
 11 août
@@ -1552,6 +1579,8 @@ Corée (Sud)
 7 mars
 
 5
+
+28
 
 Entrée en vigueur
 
@@ -1579,6 +1608,7 @@ Entrée en vigueur
 1981 A
 1970
 1993 S
+2008 A
 1967
 1989 A
 1964
@@ -1618,6 +1648,7 @@ Entrée en vigueur
 27 août
 22 octobre
 6 mars
+25 avril
 10 juin
 10 août
 19 mars
@@ -1657,6 +1688,7 @@ Entrée en vigueur
 1981
 1970
 1992
+2008
 1967
 1989
 1967
@@ -1673,13 +1705,11 @@ Entrée en vigueur
 1977
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-27
+(http://www.dfae.admin.ch/traites).
 
 0.191.02
 
-Relations consulaires
+Conv. de Vienne
 
 Etats parties
 
@@ -1777,8 +1807,6 @@ Koweït
 7 octobre
 2 avril
 31 juillet
-
-28
 
 Entrée en vigueur
 
@@ -1916,10 +1944,11 @@ Entrée en vigueur
 1994
 1979
 1975
+29
 
 0.191.02
 
-Conv. de Vienne
+Relations consulaires
 
 Etats parties
 
@@ -1953,6 +1982,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar*
 Namibie
@@ -1971,7 +2001,6 @@ Paraguay
 Pays-Bas* **
 Antilles néerlandaises
 Aruba
-Pérou
 
 9 août
 26 juillet
@@ -1998,6 +2027,7 @@ Pérou
 26 janvier
 4 octobre
 14 mars
+23 octobre
 18 avril
 2 janvier
 14 septembre
@@ -2016,7 +2046,8 @@ Pérou
 17 décembre
 17 février
 17 février
-17 février
+
+30
 
 Entrée en vigueur
 
@@ -2045,6 +2076,7 @@ Entrée en vigueur
 1993 A
 2005 A
 1989 A
+2006 S
 1983 A
 1997 A
 1992 A
@@ -2063,7 +2095,6 @@ Entrée en vigueur
 1985 A
 1985 A
 1985 A
-1978
 
 8 septembre
 25 août
@@ -2074,7 +2105,7 @@ Entrée en vigueur
 19 mars
 14 février
 7 avril
-8 septembre
+17 novembre
 19 mars
 31 octobre
 29 mai
@@ -2090,6 +2121,7 @@ Entrée en vigueur
 25 février
 3 novembre
 13 avril
+3 juin
 18 mai
 1er février
 14 octobre
@@ -2108,7 +2140,6 @@ Entrée en vigueur
 16 janvier
 16 janvier
 16 janvier
-19 mars
 
 1973
 1972
@@ -2135,6 +2166,7 @@ Entrée en vigueur
 1993
 2005
 1989
+2006
 1983
 1997
 1992
@@ -2153,43 +2185,42 @@ Entrée en vigueur
 1986
 1986
 1986
-1978
-29
 
 0.191.02
 
-Etats parties
+Conv. de Vienne
 
-Relations consulaires
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Pérou
+17 février
 Philippines
 15 novembre
 Pologne
 13 octobre
 Portugal*
 13 septembre
-4 novembre
 Qatar*
+4 novembre
 République dominicaine
 4 mars
 République tchèque*
 22 février
 Roumanie
 24 février
-9 mai
 Royaume-Uni*
+9 mai
 Anguilla
 9 mai
-Saint-Christophe-et-Nevis
-(Saint-Kitts et Nevis)
+Saint-Christophe-et-Nevis (SaintKitts et Nevis)
 9 mai
-Territoires sous la souveraineté territoriale du
-Royaume-Uni
+Territoires sous la souveraineté
+territoriale du Royaume-Uni
 9 mai
 Russie
 15 mars
@@ -2197,7 +2228,7 @@ Rwanda
 31 mai
 Saint-Siège
 8 octobre
-Saint-Vincent-etles Grenadines
+Saint-Vincent-et-les Grenadines
 27 avril
 Sainte-Lucie
 27 août
@@ -2249,10 +2280,12 @@ Tunisie
 8 juillet
 Turkménistan
 25 septembre
-30
+Turquie
+19 février
 
 Entrée en vigueur
 
+1978
 1965
 1981
 1972 A
@@ -2264,6 +2297,7 @@ Entrée en vigueur
 1972
 
 19 mars
+19 mars
 12 novembre
 13 octobre
 4 décembre
@@ -2273,6 +2307,7 @@ Entrée en vigueur
 8 juin
 8 juin
 
+1978
 1967
 1981
 1972
@@ -2293,17 +2328,6 @@ Entrée en vigueur
 1989 A
 1974 A
 1970
-
-8 juin
-14 avril
-30 juin
-7 novembre
-
-1972
-1989
-1974
-1970
-
 1999 S
 1986 S
 1987 A
@@ -2330,7 +2354,12 @@ Entrée en vigueur
 1965 A
 1964 A
 1996 A
+1976 A
 
+8 juin
+14 avril
+30 juin
+7 novembre
 27 octobre
 22 février
 25 novembre
@@ -2357,7 +2386,12 @@ Entrée en vigueur
 19 mars
 19 mars
 25 octobre
+20 mars
 
+1972
+1989
+1974
+1970
 1979
 1979
 1987
@@ -2384,10 +2418,12 @@ Entrée en vigueur
 1967
 1967
 1996
+1976
+31
 
 0.191.02
 
-Conv. de Vienne
+Relations consulaires
 
 Etats parties
 
@@ -2396,7 +2432,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Turquie
 Tuvalu
 Ukraine
 Uruguay
@@ -2406,7 +2441,6 @@ Vietnam*
 Yémen*
 Zimbabwe
 
-19 février
 15 septembre
 27 avril
 10 mars
@@ -2419,9 +2453,10 @@ Zimbabwe
 *
 **
 
+32
+
 Entrée en vigueur
 
-1976 A
 1982 S
 1989 A
 1970
@@ -2431,7 +2466,6 @@ Entrée en vigueur
 1986 A
 1991 A
 
-20 mars
 23 octobre
 27 mai
 9 avril
@@ -2441,7 +2475,6 @@ Entrée en vigueur
 10 mai
 12 juin
 
-1976
 1978
 1989
 1970
@@ -2457,11 +2490,3 @@ Les réserves, déclarations et objections ne sont pas publiées au RO. Les text
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-
-31
-
-0.191.02
-
-32
-
-Relations consulaires
