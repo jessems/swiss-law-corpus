@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-fr-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 décembre 19961
 Instrument de ratification déposé par la Suisse le 24 février 1997
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(Etat le 1er mai 2007)
+(Etat le 8 avril 2010)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -29,8 +29,7 @@ Unies2, la reconnaissance de la dignité inhérente à tous les membres de la fa
 humaine ainsi que l’égalité et le caractère inaliénable de leurs droits sont le fondement de la liberté, de la justice et de la paix dans le monde,
 Ayant présent à l’esprit le fait que les peuples des Nations Unies ont, dans la Charte,
 proclamé à nouveau leur foi dans les droits fondamentaux de l’homme et dans la
-dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus
-grande,
+dignité et la valeur de la personne humaine, et qu’ils ont résolu de favoriser le progrès social et d’instaurer de meilleures conditions de vie dans une liberté plus grande,
 Reconnaissant que les Nations Unies, dans la Déclaration universelle des droits de
 l’homme et dans les Pactes internationaux relatifs aux droits de l’homme, ont proclamé et sont convenues que chacun peut se prévaloir de tous les droits et de toutes
 les libertés qui y sont énoncés, sans distinction aucune, notamment de race, de couleur, de sexe, de langue, de religion, d’opinion politique ou de toute autre opinion,
@@ -671,10 +670,8 @@ c)
 Tout enfant privé de liberté soit traité avec humanité et avec le respect dû à
 la dignité de la personne humaine, et d’une manière tenant compte des
 besoins des personnes de son âge. En particulier, tout enfant privé de liberté
-sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le
-faire dans l’intérêt supérieur de l’enfant, et il a le droit de rester en contact
-avec sa famille par la correspondance et par des visites, sauf circonstances
-exceptionnelles;
+sera séparé des adultes, à moins que l’on n’estime préférable de ne pas le faire dans l’intérêt supérieur de l’enfant, et il a le droit de rester en contact avec
+sa famille par la correspondance et par des visites, sauf circonstances exceptionnelles;
 
 Droits de l’enfant - conv.
 
@@ -735,9 +732,8 @@ moins le droit aux garanties suivantes:
 i) Etre présumé innocent jusqu’à ce que sa culpabilité ait été légalement
 établie;
 ii) Etre informé dans le plus court délai et directement des accusations portées contre lui, ou, le cas échéant, par l’intermédiaire de ses parents ou
-représentants légaux, et bénéficier d’une assistance juridique ou de
-toute autre assistance appropriée pour la préparation et la présentation
-de sa défense;
+représentants légaux, et bénéficier d’une assistance juridique ou de toute autre assistance appropriée pour la préparation et la présentation de
+sa défense;
 iii) Que sa cause soit entendue sans retard par une autorité ou une instance
 judiciaire compétentes, indépendantes et impartiales, selon une procédure équitable aux termes de la loi, en présence de son conseil juridique
 ou autre et, à moins que cela ne soit jugé contraire à l’intérêt supérieur
@@ -794,10 +790,9 @@ Art. 43
 1. Aux fins d’examiner les progrès accomplis par les Etats parties dans l’exécution
 des obligations contractées par eux en vertu de la présente Convention, il est institué
 un Comité des droits de l’enfant qui s’acquitte des fonctions définies ci-après.
-2. Le Comité se compose de dix experts de haute moralité et possédant une compétence reconnue dans le domaine visé par la présente Convention. Ses membres sont
-élus par les Etats parties parmi leurs ressortissants et siègent à titre personnel,
-compte tenu de la nécessité d’assurer une répartition géographique équitable et eu
-égard aux principaux systèmes juridiques.
+2. Le Comité se compose de dix-huit experts de haute moralité et possédant une
+compétence reconnue dans le domaine visé par la présente Convention. Ses membres sont élus par les Etats parties parmi leurs ressortissants et siègent à titre personnel, compte tenu de la nécessité d’assurer une répartition géographique équitable et
+eu égard aux principaux systèmes juridiques.5
 3. Les membres du Comité sont élus au scrutin secret sur une liste de personnes
 désignées par les Etats parties. Chaque Etat partie peut désigner un candidat parmi
 ses ressortissants.
@@ -812,16 +807,22 @@ désignés, et la communiquera aux Etats parties à la présente Convention.
 Secrétaire général au Siège de l’Organisation des Nations Unies. A ces réunions,
 pour lesquelles le quorum est constitué par les deux tiers des Etats parties, les candidats élus au Comité sont ceux qui obtiennent le plus grand nombre de voix et la
 majorité absolue des voix des représentants des Etats parties présents et votants.
-6. Les membres du Comité sont élus pour quatre ans. Ils sont rééligibles si leur candidature est présentée à nouveau. La mandat de cinq des membres élus lors de la
-première élection prend fin au bout de deux ans. Les noms de ces cinq membres
-seront tirés au sort par le président de la réunion immédiatement après la première
-élection.
+
+5
+
+Nouvelle teneur selon la D du 12 déc. 1995, en vigueur depuis le 18 nov. 2002
+(RO 2007 4095).
+
 17
 
 0.107
 
 Droits de l’homme et libertés fondamentales
 
+6. Les membres du Comité sont élus pour quatre ans. Ils sont rééligibles si leur candidature est présentée à nouveau. La mandat de cinq des membres élus lors de la
+première élection prend fin au bout de deux ans. Les noms de ces cinq membres
+seront tirés au sort par le président de la réunion immédiatement après la première
+élection.
 7. En cas de décès ou de démission d’un membre du Comité, ou si, pour toute autre
 raison, un membre déclare ne plus pouvoir exercer ses fonctions au sein du Comité,
 l’Etat partie qui avait présenté sa candidature nomme un autre expert parmi ses ressortissants pour pourvoir le poste ainsi vacant jusqu’à l’expiration du mandat correspondant, sous réserve de l’approbation du Comité.
@@ -856,18 +857,19 @@ l’application de la Convention dans le pays considéré.
 3. Les Etats parties ayant présenté au Comité un rapport initial complet n’ont pas,
 dans les rapports qu’ils lui présentent ensuite conformément à l’al. b) du par. 1 du
 présent article, à répéter les renseignements de base antérieurement communiqués.
-4. Le Comité peut demander aux Etats parties tous renseignements complémentaires
-relatifs à l’application de la Convention.
-5. Le Comité soumet tous les deux ans à l’Assemblée générale, par l’entremise du
-Conseil économique et social, un rapport sur ses activités.
-6. Les Etats parties assurent à leurs rapports une large diffusion dans leur propre
-pays.
+
 18
 
 Droits de l’enfant - conv.
 
 0.107
 
+4. Le Comité peut demander aux Etats parties tous renseignements complémentaires
+relatifs à l’application de la Convention.
+5. Le Comité soumet tous les deux ans à l’Assemblée générale, par l’entremise du
+Conseil économique et social, un rapport sur ses activités.
+6. Les Etats parties assurent à leurs rapports une large diffusion dans leur propre
+pays.
 Art. 45
 Pour promouvoir l’application effective de la Convention et encourager la coopération internationale dans le domaine visé par la Convention:
 a)
@@ -906,9 +908,6 @@ Etats parties.
 Troisième Partie
 Art. 46
 La présente Convention est ouverte à la signature de tous les Etats.
-Art. 47
-La présente Convention est sujette à ratification. Les instruments de ratification
-seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 19
 
@@ -916,6 +915,9 @@ seront déposés auprès du Secrétaire général de l’Organisation des Nation
 
 Droits de l’homme et libertés fondamentales
 
+Art. 47
+La présente Convention est sujette à ratification. Les instruments de ratification
+seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 Art. 48
 La présente Convention restera ouverte à l’adhésion de tout Etat. Les instruments
 d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des
@@ -945,17 +947,16 @@ Art. 51
 1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats le texte des réserves qui auront été faites par les Etats au moment de la ratification ou de l’adhésion.
 2. Aucune réserve incompatible avec l’objet et le but de la présente Convention
 n’est autorisée.
-3. Les réserves peuvent être retirées à tout moment par notification adressée au
-Secrétaire général de l’Organisation des Nations Unies, lequel en informe tous les
-Etats parties à la Convention. La notification prend effet à la date à laquelle elle est
-reçue par le Secrétaire général.
-
 20
 
 Droits de l’enfant - conv.
 
 0.107
 
+3. Les réserves peuvent être retirées à tout moment par notification adressée au
+Secrétaire général de l’Organisation des Nations Unies, lequel en informe tous les
+Etats parties à la Convention. La notification prend effet à la date à laquelle elle est
+reçue par le Secrétaire général.
 Art. 52
 Tout Etat partie peut dénoncer la présente Convention par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies. La dénonciation
 prend effet un an après la date à laquelle la notification a été reçue par le Secrétaire
@@ -975,7 +976,7 @@ Fait à New York, le 20 novembre 1989.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 24 janvier 20075
+Champ d’application de la convention le 8 avril 20106
 Etats parties
 
 Ratification
@@ -1007,7 +1008,7 @@ Belize
 Bénin
 Bhoutan
 Bolivie
-Bosnie et Herzégovine*
+Bosnie et Herzégovine
 Botswana*
 Brésil
 Brunéi*
@@ -1063,7 +1064,7 @@ Macao
 7 septembre
 19 octobre
 
-5
+6
 
 22
 
@@ -1190,7 +1191,7 @@ Entrée en vigueur
 1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.107
 
@@ -1472,7 +1473,7 @@ Maldives*
 Mali*
 Malte
 Maroc*
-Maurice*
+Maurice
 Mauritanie
 Mexique
 Micronésie
@@ -1603,7 +1604,7 @@ Entrée en vigueur
 21 janvier
 1er mars
 6 avril
-17 septembre
+17 novembre
 18 avril
 19 mars
 1er février
@@ -1687,7 +1688,7 @@ Entrée en vigueur
 Niger
 Nigéria
 Nioué
-Norvège* **
+Norvège**
 Nouvelle-Zélande*
 Oman*
 Ouganda
@@ -2161,11 +2162,11 @@ populaire de Chine demeurent applicables à la RAS.
 Droits de l’homme et libertés fondamentales
 
 Réserves et déclarations
-Suisse6
+Suisse7
 La Suisse renvoie expressément au devoir de tout Etat d’appliquer les normes du
 droit international humanitaire et du droit national, dans la mesure où celles-ci assurent mieux à l’enfant protection et assistance dans les conflits armés.
-Art. 57
-Art. 78
+Art. 58
+Art. 79
 Art. 10, par. 1
 Est réservée la législation suisse, qui ne garantit pas le regroupement familial à certaines catégories d’étrangers.
 Art. 37, let. c
@@ -2175,14 +2176,14 @@ Art. 40
 Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le droit
 inconditionnel à une assistance ni la séparation, au niveau personnel et de
 l’organisation, entre l’autorité d’instruction et l’autorité de jugement.
-...9
 ...10
+...11
 
-6
 7
 8
 9
 10
+11
 
 28
 
@@ -2191,3 +2192,792 @@ RO 2004 3877
 RO 2007 3839
 RO 2007 3839
 RO 2004 339 813
+
+0.107
+
+Droits de l’enfant - conv.
+
+Champ d’application de l’amendement le 20 mars 2007
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Afrique du Sud
+Algérie
+Allemagne
+Andorre
+Arabie Saoudite
+Argentine
+Autriche
+Bahamas
+Bahreïn
+Bangladesh
+Bélarus
+Belgique
+Belize
+Bhoutan
+Bolivie
+Botswana
+Brésil
+Brunéi
+Bulgarie
+Burkina Faso
+Cambodge
+Cameroun
+Canada
+Chili
+Chine
+Chypre
+Colombie
+Congo (Brazzaville)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark
+Djibouti
+Dominique
+Egypte
+Emirats arabes unis
+Equateur
+Espagne
+Estonie
+Ethiopie
+
+5 août
+21 janvier
+25 juin
+17 janvier
+30 juin
+2 mars
+1er février
+23 octobre
+13 juin
+23 avril
+23 septembre
+29 juin
+15 décembre
+17 mars
+15 mars
+6 mars
+26 février
+28 juin
+25 juin
+26 juillet
+12 août
+5 octobre
+17 septembre
+19 août
+10 juillet
+20 septembre
+31 janvier
+28 février
+23 février
+3 février
+12 février
+25 septembre
+26 mai
+23 octobre
+10 septembre
+21 septembre
+5 juillet
+28 décembre
+11 novembre
+25 février
+13 janvier
+6 décembre
+15 avril
+
+Entrée en vigueur
+
+1997
+1998
+1997
+1997
+1997
+1999
+2002
+2001
+2000
+1997
+2003
+2004
+2000
+1999
+1999
+2002
+1998
+2000
+1999
+1999
+1997
+2001
+1997
+1997
+2002
+2001
+1997
+2000
+2000
+1999
+1997
+2001
+1998
+1996
+1996
+2001
+2001
+1998
+1997
+1998
+1998
+2000
+1998
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+23 septembre
+29 juin
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2004
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+29
+
+0.107
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Fidji
+Finlande
+France
+Géorgie
+Grèce
+Grenade
+Guatemala
+Guinée
+Guyana
+Haïti
+Indonésie
+Iran
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kenya
+Kirghizistan
+Kiribati
+Koweït
+Laos
+Lesotho
+Liban
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Malaisie
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Moldova
+Monaco
+Mongolie
+Monténégro
+
+20 août
+3 janvier
+20 juin
+11 avril
+23 septembre
+20 mai
+26 décembre
+14 mai
+15 septembre
+20 décembre
+17 décembre
+13 novembre
+31 décembre
+18 novembre
+14 janvier
+27 décembre
+14 septembre
+6 avril
+12 juin
+24 septembre
+12 février
+31 mai
+9 septembre
+9 mai
+22 septembre
+12 novembre
+14 juillet
+16 septembre
+21 janvier
+27 mars
+11 juillet
+16 octobre
+19 août
+2 novembre
+4 mars
+1er mai
+27 janvier
+25 août
+20 août
+22 septembre
+30 janvier
+26 mai
+19 décembre
+23 octobre
+
+30
+
+Entrée en vigueur
+
+1997
+1997
+1997
+2000
+1997
+1999
+2002
+1999
+1998
+2000
+1998
+2001
+2001
+2002
+2000
+1999
+1999
+1998
+2003
+2002
+2003
+2000
+2002
+2003
+1997
+2001
+2000
+2005
+2000
+2002
+2000
+1996
+2002
+1998
+1999
+1997
+1997
+1999
+1999
+1997
+1998
+1999
+1997
+2006 S
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+26 décembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 juin
+18 novembre
+12 février
+18 novembre
+18 novembre
+9 mai
+18 novembre
+18 novembre
+18 novembre
+16 septembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+3 juin
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2003
+2002
+2002
+2003
+2002
+2002
+2002
+2005
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2006
+
+0.107
+
+Droits de l’enfant - conv.
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Mozambique
+Myanmar
+Namibie
+Nicaragua
+Niger
+Norvège
+Nouvelle-Zélandea
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Saint-Marin
+Saint-Siège
+Samoa
+Sénégal
+Serbie
+Sierra Leone
+Singapour
+Slovaquie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tchad
+Thaïlande
+
+4 mars
+9 juin
+11 décembre
+23 janvier
+24 octobre
+24 février
+16 juin
+16 octobre
+27 juin
+25 avril
+19 janvier
+26 avril
+5 novembre
+12 décembre
+4 décembre
+4 décembre
+18 décembre
+26 janvier
+14 janvier
+2 septembre
+29 juin
+5 mai
+23 mai
+3 octobre
+17 juillet
+1er mai
+19 septembre
+10 octobre
+15 août
+22 mars
+5 novembre
+4 octobre
+27 novembre
+29 mars
+29 juillet
+9 avril
+29 février
+17 octobre
+2 décembre
+23 mai
+17 janvier
+16 juin
+16 mai
+30 avril
+
+Entrée en vigueur
+
+1999
+2000
+2001
+2003
+2001
+2000
+2000
+2002
+1997
+1997
+2000
+2002
+1996
+2003
+1996
+1996
+2000
+2000
+1998
+1999
+1998
+1999
+2000
+2002
+1997
+1998
+2001
+2000
+1996
+2002
+2003
+2001
+2001
+2000
+1999
+2001
+2000
+1996
+1997
+2002
+2002
+2000
+2002
+1998
+
+18 novembre
+18 novembre
+18 novembre
+23 janvier
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 décembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+5 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+31
+
+0.107
+
+Droits de l’homme et libertés fondamentales
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
+Togo
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
+Uruguay
+Venezuela
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+19 juin
+1er novembre
+29 mars
+9 décembre
+3 juillet
+17 février
+2 novembre
+11 janvier
+3 avril
+9 août
+27 août
+
+a
+
+32
+
+L’amendement ne vaut pas pour Tokélaou.
+
+Entrée en vigueur
+
+1996
+1996
+2001
+1999
+2003
+1999
+1998
+2000
+1997
+2000
+2002
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2002

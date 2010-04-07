@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20070501-it-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20100408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 dicembre 19962
 Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997
 Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 1° maggio 2007)
+(Stato 8 aprile 2010)
 
 Preambolo
 Gli Stati parti alla presente Convenzione
@@ -99,7 +99,7 @@ Hanno convenuto quanto segue:
 RS 0.103.2
 RS 0.103.1
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -175,7 +175,7 @@ opinioni.
 
 4
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -260,7 +260,7 @@ di affronti illegali al suo onore e alla sua reputazione.
 affronti.
 6
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -364,7 +364,7 @@ d)
 adottano ogni adeguata misura per vigilare affinché, in caso di adozione
 all’estero, il collocamento del fanciullo non diventi fonte di profitto materiale indebito per le persone che ne sono responsabili;
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 e)
 
@@ -463,7 +463,7 @@ necessità dei Paesi in via di sviluppo.
 
 10
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -566,7 +566,7 @@ presente articolo siano rispettati e che l’educazione impartita in tali istitu
 conforme alle norme minime prescritte dallo Stato.
 12
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -669,7 +669,7 @@ di contestare la legalità della loro privazione di libertà dinanzi un Tribunal
 o altra autorità competente, indipendente ed imparziale, ed una decisione
 sollecita sia adottata in materia.
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
@@ -756,7 +756,7 @@ propizie all’attuazione dei diritti del fanciullo che possono figurare:
 
 16
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 a)
 
@@ -776,10 +776,10 @@ Art. 43
 1. Al fine di esaminare i progressi compiuti dagli Stati parti nell’esecuzione degli
 obblighi da essi contratti in base alla presente Convenzione, è istituito un Comitato
 dei Diritti del Fanciullo che adempie alle funzioni definite in appresso.
-2. Il Comitato si compone di dieci esperti di alta moralità ed in possesso di una
+2. Il Comitato si compone di diciotto esperti di alta moralità ed in possesso di una
 competenza riconosciuta nel settore oggetto della presente Convenzione. I suoi
 membri sono eletti dagli Stati parti tra i loro cittadini e partecipano a titolo personale, secondo il criterio di un’equa ripartizione geografica ed in considerazione dei
-principali ordinamenti giuridici.
+principali ordinamenti giuridici.6
 3. I membri del Comitato sono eletti a scrutinio segreto su una lista di persone designate dagli Stati parti. Ciascuno Stato parte può designare un candidato tra i suoi
 cittadini.
 4. La prima elezione avrà luogo entro sei mesi a decorrere dalla data di entrata in
@@ -799,14 +799,18 @@ loro candidatura è ripresentata. Il mandato di cinque dei membri eletti nella p
 elezione scade alla fine di un periodo di due anni; i nomi di tali cinque membri
 saranno estratti a sorte dal presidente della riunione immediatamente dopo la prima
 elezione.
-7. In caso di decesso o di dimissioni di un membro del Comitato oppure se, per
-qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue fun17
+6
+
+Nuovo testo giusta la Dec. del 12 dic. 1995, in vigore il 18 nov. 2002 (RU 2007 4095).
+
+17
 
 0.107
 
 Diritto dell’uomo e libertà fondamentali
 
-zioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
+7. In caso di decesso o di dimissioni di un membro del Comitato oppure se, per
+qualsiasi altro motivo, un membro dichiara di non poter più esercitare le sue funzioni in seno al Comitato, lo Stato parte che aveva presentato la sua candidatura
 nomina un altro esperto tra i suoi cittadini per coprire il seggio resosi vacante, fino
 alla scadenza del mandato corrispondente, sotto riserva dell’approvazione del
 Comitato.
@@ -842,14 +846,14 @@ base in precedenza fornite.
 4. Il Comitato può chiedere agli Stati parti ogni informazione complementare relativa all’applicazione della Convenzione.
 5. Il Comitato sottopone ogni due anni all’Assemblea Generale, tramite il Consiglio
 economico e sociale, un rapporto sulle attività del Comitato.
-6. Gli Stati parti fanno in modo che i loro rapporti abbiano una vasta diffusione nei
-loro Paesi.
 18
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
+6. Gli Stati parti fanno in modo che i loro rapporti abbiano una vasta diffusione nei
+loro Paesi.
 Art. 45
 Al fine di promuovere l’attuazione effettiva della Convenzione ed incoraggiare la
 cooperazione internazionale nel settore oggetto della Convenzione:
@@ -889,16 +893,17 @@ La presente Convenzione è aperta alla firma di tutti gli Stati.
 Art. 47
 La presente Convenzione è soggetta a ratifica. Gli strumenti di ratifica saranno
 depositati presso il Segretario Generale dell’Organizzazione delle Nazioni Unite.
-Art. 48
-La presente Convenzione rimarrà aperta all’adesione di ogni Stato. Gli strumenti di
-adesione saranno depositati presso il Segretario Generale dell’Organizzazione delle
-Nazioni Unite.
+
 19
 
 0.107
 
 Diritto dell’uomo e libertà fondamentali
 
+Art. 48
+La presente Convenzione rimarrà aperta all’adesione di ogni Stato. Gli strumenti di
+adesione saranno depositati presso il Segretario Generale dell’Organizzazione delle
+Nazioni Unite.
 Art. 49
 1. La presente Convenzione entrerà in vigore il trentesimo giorno successivo alla
 data del deposito presso il Segretario Generale dell’Organizzazione delle Nazioni
@@ -927,15 +932,15 @@ all’atto della ratifica o dell’adesione.
 2. Non sono autorizzate riserve incompatibili con l’oggetto e le finalità della presente Convenzione.
 3. Le riserve possono essere ritirate in ogni tempo per mezzo di notifica indirizzata
 in tal senso al Segretario Generale delle Nazioni Unite il quale ne informerà quindi
-tutti gli Stati. Tale notifica avrà effetto alla data in cui è ricevuta dal Segretario
-Generale.
 
 20
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 0.107
 
+tutti gli Stati. Tale notifica avrà effetto alla data in cui è ricevuta dal Segretario
+Generale.
 Art. 52
 Ogni Stato parte può denunciare la presente Convenzione per mezzo di notifica
 scritta indirizzata al Segretario Generale dell’Organizzazione delle Nazioni Unite.
@@ -959,7 +964,7 @@ Fatto a New York, il 20 novembre 1989.
 
 Diritto dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 24 gennaio 20076
+Campo d’applicazione della Convenzione l'8 aprile 20107
 Stati partecipanti
 
 Ratifica
@@ -989,7 +994,7 @@ Belize
 Benin
 Bhutan
 Bolivia
-Bosnia e Erzegovina*
+Bosnia ed Erzegovin
 Botswana*
 Brasile
 Brunei*
@@ -1003,9 +1008,6 @@ Capo Verde
 Ceca, Repubblica*
 Ciad
 Cile
-Cina*
-Hong Konga
-Macao
 
 28 marzo
 27 febbraio
@@ -1043,11 +1045,8 @@ Macao
 22 febbraio
 2 ottobre
 13 agosto
-2 marzo
-7 settembre
-19 ottobre
 
-6
+7
 
 22
 
@@ -1089,9 +1088,6 @@ Entrata in vigore
 1993 S
 1990
 1990
-1992
-1994
-1999
 
 27 aprile
 1994
@@ -1149,17 +1145,13 @@ Entrata in vigore
 1° gennaio 1993
 1° novembre 1990
 12 settembre 1990
-1° aprile
-1992
-7 settembre 1994
-20 dicembre 1999
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.107
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 Stati partecipanti
 
@@ -1168,6 +1160,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina*
+Hong Konga
+Macao
 Cipro
 Colombia*
 Comore
@@ -1206,12 +1201,10 @@ Grecia
 Grenada
 Guatemala
 Guinea
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
 
+2 marzo
+7 settembre
+19 ottobre
 7 febbraio
 28 gennaio
 22 giugno
@@ -1250,14 +1243,12 @@ Honduras
 5 novembre
 6 giugno
 13 luglio
-15 giugno
-20 agosto
-14 gennaio
-8 giugno
-10 agosto
 
 Entrata in vigore
 
+1992
+1994
+1999
 1991
 1991
 1993
@@ -1296,12 +1287,10 @@ Entrata in vigore
 1990
 1990
 1990 A
-1992 A
-1990
-1991
-1995
-1990
 
+1° aprile
+7 settembre
+20 dicembre
 9 marzo
 27 febbraio
 22 luglio
@@ -1340,12 +1329,10 @@ Entrata in vigore
 5 dicembre
 2 settembre
 2 settembre
-15 luglio
-19 settembre
-13 febbraio
-8 luglio
-9 settembre
 
+1992
+1994
+1999
 1991
 1991
 1993
@@ -1384,11 +1371,6 @@ Entrata in vigore
 1990
 1990
 1990
-1992
-1990
-1991
-1995
-1990
 
 23
 
@@ -1403,6 +1385,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
 India*
 Indonesia
 Iran*
@@ -1436,17 +1423,15 @@ Mali*
 Malta
 Marocco*
 Mauritania
-Maurizio*
+Maurizio
 Messico
 Micronesia
-Moldova
-Monaco*
-Mongolia
-Montenegro
-Mozambico
-Myanmar
-Namibia
 
+15 giugno
+20 agosto
+14 gennaio
+8 giugno
+10 agosto
 11 dicembre
 5 settembre
 13 luglio
@@ -1483,18 +1468,16 @@ Namibia
 26 luglio
 21 settembre
 5 maggio
-26 gennaio
-21 giugno
-5 luglio
-23 ottobre
-26 aprile
-15 luglio
-30 settembre
 
 24
 
 Entrata in vigore
 
+1992 A
+1990
+1991
+1995
+1990
 1992 A
 1990
 1994
@@ -1531,14 +1514,12 @@ Entrata in vigore
 1990 A
 1990
 1993 A
-1993 A
-1993 A
-1990
-2006 S
-1994
-1991 A
-1990
 
+15 luglio
+19 settembre
+13 febbraio
+8 luglio
+9 settembre
 10 gennaio
 5 ottobre
 12 agosto
@@ -1563,7 +1544,7 @@ Entrata in vigore
 21 gennaio
 1° marzo
 6 aprile
-17 settembre
+17 novembre
 18 aprile
 1° febbraio
 19 marzo
@@ -1575,14 +1556,12 @@ Entrata in vigore
 2 settembre
 21 ottobre
 4 giugno
-25 febbraio
-21 luglio
-2 settembre
-3 giugno
-26 maggio
-14 agosto
-30 ottobre
 
+1992
+1990
+1991
+1995
+1990
 1993
 1990
 1994
@@ -1619,17 +1598,10 @@ Entrata in vigore
 1990
 1990
 1993
-1993
-1993
-1990
-2006
-1994
-1991
-1990
 
 0.107
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 Stati partecipanti
 
@@ -1640,13 +1612,20 @@ successione (S)
 
 Entrata in vigore
 
+Moldova
+Monaco*
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
 Nauru
 Nepal
 Nicaragua
 Niger
 Nigeria
 Niue
-Norvegia* **
+Norvegia**
 Nuova Zelanda*
 Oman*
 Paesi Bassi* **
@@ -1675,15 +1654,14 @@ Sant’Elena e dipendenze
 Cunha)*
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)*
-Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
 
+26 gennaio
+21 giugno
+5 luglio
+23 ottobre
+26 aprile
+15 luglio
+30 settembre
 27 luglio
 14 settembre
 5 ottobre
@@ -1715,6 +1693,13 @@ Salomone, Isole
 7 settembre
 7 settembre
 
+1993 A
+1993 A
+1990
+2006 S
+1994
+1991 A
+1990
 1994 A
 1990
 1990
@@ -1746,6 +1731,13 @@ Salomone, Isole
 1994
 1994
 
+25 febbraio
+21 luglio
+2 settembre
+3 giugno
+26 maggio
+14 agosto
+30 ottobre
 26 agosto
 14 ottobre
 4 novembre
@@ -1777,6 +1769,13 @@ Salomone, Isole
 7 settembre
 7 settembre
 
+1993
+1993
+1990
+2006
+1994
+1991
+1990
 1994
 1990
 1990
@@ -1817,44 +1816,12 @@ Salomone, Isole
 1994
 
 7 settembre
-23 aprile
-28 settembre
-24 gennaio
-16 agosto
-24 luglio
-16 giugno
-26 ottobre
-10 aprile
 
 1994
-1992
-1990
-1991
-1990
-1990
-1993
-1993
-1995 A
 
 7 settembre
-23 maggio
-28 ottobre
-23 febbraio
-15 settembre
-2 settembre
-16 luglio
-25 novembre
-10 maggio
 
 1994
-1992
-1990
-1991
-1990
-1990
-1993
-1993
-1995
 
 25
 
@@ -1869,6 +1836,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Rep. Centrafricana
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa*
 San Marino
 Santa Sede*
@@ -1902,13 +1877,15 @@ Turkmenistan
 Tuvalu
 Ucraina
 Uganda
-Ungheria
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela*
-Vietnam
 
+23 aprile
+28 settembre
+24 gennaio
+16 agosto
+24 luglio
+16 giugno
+26 ottobre
+10 aprile
 29 novembre
 25 novembre
 20 aprile
@@ -1942,17 +1919,19 @@ Vietnam
 22 settembre
 28 agosto
 17 agosto
-7 ottobre
-20 novembre
-29 giugno
-7 luglio
-13 settembre
-28 febbraio
 
 26
 
 Entrata in vigore
 
+1992
+1990
+1991
+1990
+1990
+1993
+1993
+1995 A
 1994
 1991 A
 1990
@@ -1986,13 +1965,15 @@ Entrata in vigore
 1995 A
 1991
 1990
-1991
-1990
-1994 A
-1993
-1990
-1990
 
+23 maggio
+28 ottobre
+23 febbraio
+15 settembre
+2 settembre
+16 luglio
+25 novembre
+10 maggio
 29 dicembre
 25 dicembre
 2 settembre
@@ -2026,13 +2007,15 @@ Entrata in vigore
 22 ottobre
 27 settembre
 16 settembre
-6 novembre
-20 dicembre
-29 luglio
-6 agosto
-13 ottobre
-2 settembre
 
+1992
+1990
+1991
+1990
+1990
+1993
+1993
+1995
 1994
 1991
 1990
@@ -2066,16 +2049,10 @@ Entrata in vigore
 1995
 1991
 1990
-1991
-1990
-1994
-1993
-1990
-1990
 
 0.107
 
-Diritti del fanciullo – Conv.
+Diritti del fanciullo. Conv.
 
 Stati partecipanti
 
@@ -2084,10 +2061,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria
+Uruguay*
+Uzbekistan
+Vanuatu
+Venezuela*
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+7 ottobre
+20 novembre
+29 giugno
+7 luglio
+13 settembre
+28 febbraio
 1° maggio
 6 dicembre
 11 settembre
@@ -2100,21 +2089,40 @@ a
 Entrata in vigore
 
 1991
+1990
+1994 A
+1993
+1990
+1990
+1991
 1991
 1990
 
+6 novembre
+20 dicembre
+29 luglio
+6 agosto
+13 ottobre
+2 settembre
 31 maggio
 5 gennaio
 11 ottobre
 
+1991
+1990
+1994
+1993
+1990
+1990
 1991
 1992
 1990
 
 Riserve e dichiarazioni, vedi qui appresso.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, ad ecc. di quelle della Svizzera, non sono pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od ottenere
-presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, ad eccezione di quelle della Svizzera, non sono
+pubblicate nella RU. I testi originali si possono consultare sotto: www.untreaty.un.org/ od
+ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
 Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione
 d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è
 divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
@@ -2122,39 +2130,831 @@ In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi appli
 a Hong Kong prima dell’annessione alla Repubblica popolare di Cina rimangono
 applicabili alla RAS.
 
+Riserve e dichiarazioni
+Svizzera8
+La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del
+diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
+Articolo 59
+Articolo 710
+Articolo 10 paragrafo 1:
+È fatta salva la legislazione svizzera, al quale non garantisce il ricongiungimento
+familiare a certe categorie di stranieri.
+Articolo 37 lettera c:
+La separazione dei giovani dagli adulti privati di libertà non è garantita senza eccezione.
+
+8
+9
+10
+
+Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
+RU 2004 3877
+RU 2007 3839
+
 27
 
 0.107
 
 Diritto dell’uomo e libertà fondamentali
 
-Riserve e dichiarazioni
-Svizzera7
-La Svizzera rinvia espressamente al dovere di ogni Stato di applicare le norme del
-diritto internazionale umanitario e del diritto nazionale, nella misura in cui garantiscano maggiore protezione ed assistenza al fanciullo nei conflitti armati.
-Articolo 58
-Articolo 79
-Articolo 10 paragrafo 1:
-È fatta salva la legislazione svizzera, al quale non garantisce il ricongiungimento
-familiare a certe categorie di stranieri.
-Articolo 37 lettera c:
-La separazione dei giovani dagli adulti privati di libertà non è garantita senza eccezione.
 Articolo 40:
 È fatta salva la procedura penale minorile svizzera, la quale non garantisce né il
 diritto incondizionato a un’assistenza né la separazione, a livello personale e organizzativo, fra l’autorità istruttoria e l’autorità giudicante.
-...10
 ...11
+...12
 
-7
-8
-9
-10
 11
+12
 
 28
 
-Art. 1 cpv. 1 del DF del 13 dic. 1996 (RU 1998 2053).
-RU 2004 3877
-RU 2007 3839
 RU 2007 3839
 RU 2004 339 813
+
+0.107
+
+Diritti del fanciullo. Conv.
+
+Campo d’applicazione dell’emendamento il 20 marzo 2007
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Algeria
+Andorra
+Arabia Saudita
+Argentina
+Austria
+Bahama
+Bahrein
+Bangladesh
+Bielorussia
+Belgio
+Belize
+Bhutan
+Bolivia
+Botswana
+Brasile
+Brunei
+Bulgaria
+Burkina Faso
+Cambogia
+Camerun
+Canada
+Ceca, Repubblica
+Ciad
+Cile
+Cina
+Cipro
+Colombia
+Congo (Brazzaville)
+Corea del Nord
+Corea del Sud
+Costa Rica
+Costa d’Avorio
+Croazia
+Cuba
+Danimarca
+Dominica
+Ecuador
+Egitto
+Emirati Arabi Uniti
+Estonia
+Etiopia
+Figi
+Filippine
+
+21 gennaio
+17 gennaio
+30 giugno
+2 marzo
+1° febbraio
+23 ottobre
+13 giugno
+23 aprile
+23 settembre
+29 giugno
+15 dicembre
+17 marzo
+15 marzo
+6 marzo
+26 febbraio
+28 giugno
+25 giugno
+26 luglio
+12 agosto
+5 ottobre
+17 settembre
+23 maggio
+16 maggio
+19 agosto
+10 luglio
+20 settembre
+31 gennaio
+28 febbraio
+23 febbraio
+3 febbraio
+12 febbraio
+25 settembre
+26 maggio
+23 ottobre
+10 settembre
+5 luglio
+25 febbraio
+28 dicembre
+11 novembre
+6 dicembre
+15 aprile
+20 agosto
+14 gennaio
+
+Entrata in vigore
+
+1998
+1997
+1997
+1999
+2002
+2001
+2000
+1997
+2003
+2004
+2000
+1999
+1999
+2002
+1998
+2000
+1999
+1999
+1997
+2001
+1997
+2000
+2002
+1997
+2002
+2001
+1997
+2000
+2000
+1999
+1997
+2001
+1998
+1996
+1996
+2001
+1998
+1998
+1997
+2000
+1998
+1997
+1998
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+23 settembre
+29 giugno
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2004
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+29
+
+0.107
+
+Diritto dell’uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Finlandia
+Francia
+Georgia
+Germania
+Giamaica
+Giappone
+Gibuti
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea
+Guyana
+Haiti
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Israele
+Italia
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
+Laos
+Lesotho
+Libano
+Liberia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Malaysia
+Maldive
+Mali
+Malta
+Marocco
+Mauritania
+Maurizio
+Messico
+Moldova
+Monaco
+Mongolia
+
+3 gennaio
+20 giugno
+11 aprile
+25 giugno
+6 aprile
+12 giugno
+21 settembre
+24 settembre
+23 settembre
+20 maggio
+26 dicembre
+14 maggio
+15 settembre
+20 dicembre
+17 dicembre
+13 novembre
+31 dicembre
+18 novembre
+14 gennaio
+27 dicembre
+14 settembre
+12 febbraio
+31 maggio
+9 settembre
+9 maggio
+22 settembre
+12 novembre
+14 luglio
+16 settembre
+21 gennaio
+27 marzo
+11 luglio
+16 ottobre
+19 agosto
+2 novembre
+4 marzo
+1° maggio
+27 gennaio
+20 agosto
+25 agosto
+22 settembre
+30 gennaio
+26 maggio
+19 dicembre
+
+30
+
+Entrata in vigore
+
+1997
+1997
+2000
+1997
+1998
+2003
+2001
+2002
+1997
+1999
+2002
+1999
+1998
+2000
+1998
+2001
+2001
+2002
+2000
+1999
+1999
+2003
+2000
+2002
+2003
+1997
+2001
+2000
+2005
+2000
+2002
+2000
+1996
+2002
+1998
+1999
+1997
+1997
+1999
+1999
+1997
+1998
+1999
+1997
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 giugno
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+26 dicembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 febbraio
+18 novembre
+18 novembre
+9 maggio
+18 novembre
+18 novembre
+18 novembre
+16 settembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2003
+2002
+2002
+2002
+2005
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+
+0.107
+
+Diritti del fanciullo. Conv.
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nicaragua
+Niger
+Norvegia
+Nuova Zelandaa
+Oman
+Paesi Bassi
+Antille Olandesi
+Aruba
+Pakistan
+Palau
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Russia
+Samoa
+San Marino
+Santa Sede
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Thailandia
+Togo
+Trinidad e Tobago
+
+23 ottobre
+4 marzo
+9 giugno
+11 dicembre
+23 gennaio
+24 ottobre
+24 febbraio
+16 giugno
+16 ottobre
+4 dicembre
+4 dicembre
+18 dicembre
+19 gennaio
+26 aprile
+5 novembre
+12 dicembre
+26 gennaio
+2 settembre
+29 giugno
+5 maggio
+17 luglio
+3 ottobre
+19 settembre
+1° maggio
+22 marzo
+10 ottobre
+15 agosto
+5 novembre
+4 ottobre
+27 novembre
+29 marzo
+16 giugno
+29 luglio
+13 gennaio
+29 febbraio
+5 agosto
+9 aprile
+23 maggio
+17 ottobre
+2 dicembre
+17 gennaio
+30 aprile
+19 giugno
+1° novembre
+
+Entrata in vigore
+
+2006 S
+1999
+2000
+2001
+2003
+2001
+2000
+2000
+2002
+1996
+1996
+2000
+2000
+2002
+1996
+2003
+2000
+1999
+1998
+1999
+1997
+2002
+2001
+1998
+2002
+2000
+1996
+2003
+2001
+2001
+2000
+2000
+1999
+1998
+2000
+1997
+2001
+2002
+1996
+1997
+2002
+1998
+1996
+1996
+
+3 giugno
+18 novembre
+18 novembre
+18 novembre
+23 gennaio
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+12 dicembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+5 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2006
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+31
+
+0.107
+
+Diritto dell’uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Tunisia
+Turchia
+Ucraina
+Uganda
+Uruguay
+Uzbekistan
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+29 marzo
+9 dicembre
+3 luglio
+27 giugno
+17 febbraio
+25 aprile
+2 novembre
+11 gennaio
+3 aprile
+9 agosto
+27 agosto
+
+a
+
+32
+
+L’emendamento non vale per il Tokelau.
+
+Entrata in vigore
+
+2001
+1999
+2003
+1997
+1999
+1997
+1998
+2000
+1997
+2000
+2002
+
+18 novembre
+18 novembre
+
+2002
+2002
+
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+18 novembre
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
