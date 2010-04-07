@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20080820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20080820-fr-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 1er octobre 2008)
+(Etat le 8 avril 2010)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -389,10 +389,9 @@ xviii) le fait d’employer des gaz asphyxiants, toxiques ou similaires, ainsi
 que tous liquides, matières ou procédés analogues;
 xix) le fait d’utiliser des balles qui s’épanouissent ou s’aplatissent facilement dans le corps humain, telles que des balles dont l’enveloppe dure
 ne recouvre pas entièrement le centre ou est percée d’entailles;
-xx) le fait d’employer les armes, projectiles, matières et méthodes de
-guerre de nature à causer des maux superflus ou des souffrances inutiles ou à frapper sans discrimination en violation du droit international
-des conflits armés, à condition que ces armes, projectiles, matières et
-méthodes de guerre fassent l’objet d’une interdiction générale et qu’ils
+xx) le fait d’employer les armes, projectiles, matières et méthodes de guerre de nature à causer des maux superflus ou des souffrances inutiles ou
+à frapper sans discrimination en violation du droit international des
+conflits armés, à condition que ces armes, projectiles, matières et méthodes de guerre fassent l’objet d’une interdiction générale et qu’ils
 soient inscrits dans une annexe au présent Statut, par voie d’amendement adopté selon les dispositions des art. 121 et 123;
 xxi) les atteintes à la dignité de la personne, notamment les traitements humiliants et dégradants;
 xxii) le viol, l’esclavage sexuel, la prostitution forcée, la grossesse forcée,
@@ -420,8 +419,7 @@ c)
 
 en cas de conflit armé ne présentant pas un caractère international, les violations graves de l’art. 3 commun aux quatre Conventions de Genève du
 12 août 1949, à savoir l’un quelconque des actes ci-après commis à l’encontre de personnes qui ne participent pas directement aux hostilités, y compris les membres de forces armées qui ont déposé les armes et les personnes
-qui ont été mises hors de combat par maladie, blessure, détention ou par
-toute autre cause:
+qui ont été mises hors de combat par maladie, blessure, détention ou par toute autre cause:
 i)
 les atteintes à la vie et à l’intégrité corporelle, notamment le meurtre
 sous toutes ses formes, les mutilations, les traitements cruels et la torture;
@@ -936,8 +934,7 @@ s’agissant du crime de génocide, elle incite directement et publiquement autr
 f)
 
 elle tente de commettre un tel crime par des actes qui, par leur caractère
-substantiel, constituent un commencement d’exécution mais sans que le
-crime soit accompli en raison de circonstances indépendantes de sa volonté.
+substantiel, constituent un commencement d’exécution mais sans que le crime soit accompli en raison de circonstances indépendantes de sa volonté.
 Toutefois, la personne qui abandonne l’effort tendant à commettre le crime
 ou en empêche de quelque autre façon l’achèvement ne peut être punie en
 vertu du présent Statut pour sa tentative si elle a complètement et volontairement renoncé au dessein criminel.
@@ -990,8 +987,7 @@ non décrites au par. a), le supérieur hiérarchique est pénalement responsabl
 des crimes relevant de la compétence de la Cour commis par des subordonnés placés sous son autorité et son contrôle effectifs, lorsqu’il ou elle n’a pas
 exercé le contrôle qui convenait sur ces subordonnés dans les cas où:
 i) le supérieur hiérarchique savait que ces subordonnés commettaient ou
-allaient commettre ces crimes ou a délibérément négligé de tenir
-compte d’informations qui l’indiquaient clairement;
+allaient commettre ces crimes ou a délibérément négligé de tenir compte d’informations qui l’indiquaient clairement;
 ii) ces crimes étaient liés à des activités relevant de sa responsabilité et de
 son contrôle effectifs; et
 iii) le supérieur hiérarchique n’a pas pris toutes les mesures nécessaires et
@@ -1348,14 +1344,15 @@ Art. 39
 
 Les Chambres
 
-1. Dès que possible après l’élection des juges, la Cour s’organise en sections
-comme le prévoit l’art. 34, par. b). La Section des appels est composée du Président
-et de quatre autres juges; la Section de première instance et la Section préliminaire
-sont composées chacune de six juges au moins. L’affectation des juges aux sections
-est fondée sur la nature des fonctions assignées à chacune d’elles et sur les compétences et l’expérience des juges élus à la Cour, de telle sorte que chaque section
-comporte la proportion voulue de spécialistes du droit pénal et de la procédure pénale et de spécialistes du droit international. La Section préliminaire et la Section de
-première instance sont principalement composées de juges ayant l’expérience des
-procès pénaux.
+1. Dès que possible après l’élection des juges, la Cour s’organise en sections comme le prévoit l’art. 34, par. b). La Section des appels est composée du Président et de
+quatre autres juges; la Section de première instance et la Section préliminaire sont
+composées chacune de six juges au moins. L’affectation des juges aux sections est
+fondée sur la nature des fonctions assignées à chacune d’elles et sur les compétences
+et l’expérience des juges élus à la Cour, de telle sorte que chaque section comporte
+la proportion voulue de spécialistes du droit pénal et de la procédure pénale et de
+spécialistes du droit international. La Section préliminaire et la Section de première
+instance sont principalement composées de juges ayant l’expérience des procès
+pénaux.
 2. a)
 
 Les fonctions judiciaires de la Cour sont exercées dans chaque section par
@@ -1380,9 +1377,8 @@ lorsque le travail de la Cour l’exige.
 
 3. a)
 
-Les juges affectés à la Section préliminaire et à la Section de première instance y siègent pendant trois ans; ils continuent d’y siéger au-delà de ce
-terme, jusqu’au règlement de toute affaire dont ils ont eu à connaître dans
-ces sections.
+Les juges affectés à la Section préliminaire et à la Section de première instance y siègent pendant trois ans; ils continuent d’y siéger au-delà de ce terme, jusqu’au règlement de toute affaire dont ils ont eu à connaître dans ces
+sections.
 
 b)
 
@@ -3132,8 +3128,7 @@ La Cour est habilitée à adresser des demandes de coopération aux Etats Partie
 voie appropriée que chaque Etat Partie choisit au moment de la ratification,
 de l’acceptation ou de l’approbation du présent Statut ou de l’adhésion à celui-ci.
 Toute modification ultérieure du choix de la voie de transmission est faite
-par chaque Etat Partie conformément au Règlement de procédure et de
-preuve.
+par chaque Etat Partie conformément au Règlement de procédure et de preuve.
 
 b)
 
@@ -4298,7 +4293,7 @@ En foi de quoi, les soussignés, à ce dûment autorisés par leur gouvernement 
 Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
 (Suivent les signatures)
 
-Champ d’application le 1er octobre 20084
+Champ d’application le 8 avril 20104
 Etats parties
 
 Ratification
@@ -4313,6 +4308,7 @@ Antigua-et-Barbuda
 Argentine*
 Australie*
 Autriche*
+Bangladesh
 Barbade
 Belgique*
 Belize*
@@ -4326,12 +4322,11 @@ Burkina Faso
 Burundi
 Cambodge
 Canada
+Chili*
 Chypre*
 Colombie*
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa) *
-Corée (Sud)
 
 10 février
 27 novembre
@@ -4342,6 +4337,7 @@ Corée (Sud)
 8 février
 1er juillet
 28 décembre
+23 mars
 10 décembre
 28 juin
 5 avril
@@ -4355,12 +4351,11 @@ Corée (Sud)
 21 septembre
 11 avril
 7 juillet
+29 juin
 7 mars
 5 août
 18 août
 3 mai
-11 avril
-13 novembre
 
 4
 
@@ -4377,6 +4372,7 @@ Entrée en vigueur
 2001
 2002
 2000
+2010
 2002
 2000
 2000
@@ -4390,63 +4386,69 @@ Entrée en vigueur
 2004
 2002
 2000
+2009
 2002
 2002
 2006
 2004
-2002
-2002
 
 1er mai
-2003
-2002
 1er juillet
 1er mai
-2003
 1er juillet
-2002
 1er juillet
-2002
 1er juillet
-2002
 1er juillet
-2002
-1er septembre 2002
+1er septembre
 1er juillet
-2002
+1er juin
 1er mars
-2003
-2002
 1er juillet
 1er juillet
-2002
 1er juillet
-2002
-1er septembre 2002
+1er septembre
 1er juillet
-2002
 1er juillet
-2002
-1er septembre 2002
+1er septembre
 1er juillet
-2002
 1er juillet
-2004
-1er décembre 2004
+1er décembre
 1er juillet
-2002
 1er juillet
-2002
+1er septembre
 1er juillet
-2002
-1er novembre 2002
-1er novembre 2006
+1er novembre
+1er novembre
 1er août
-2004
-1er juillet
-2002
-1er février
+
 2003
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2010
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2004
+2002
+2002
+2009
+2002
+2002
+2006
+2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -4460,6 +4462,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Kinshasa) *
+Corée (Sud)
 Costa Rica
 Croatie*
 Danemark*
@@ -4503,9 +4507,9 @@ Mali*
 Malte*
 Maurice
 Mexique*
-Mongolie
-Monténégro
 
+11 avril
+13 novembre
 7 juin
 21 mai
 21 juin
@@ -4549,11 +4553,11 @@ Monténégro
 29 novembre
 5 mars
 28 octobre
-11 avril
-23 octobre
 
 Entrée en vigueur
 
+2002
+2002
 2001
 2001
 2001
@@ -4597,89 +4601,97 @@ Entrée en vigueur
 2002
 2002
 2005
-2002
-2006 S
 
 1er juillet
-2002
-2002
-1er juillet
-1er juillet
-2002
-20 novembre 2006
-1er octobre
-2004
 1er février
-2003
-1er juillet
-2002
-2002
 1er juillet
 1er juillet
-2002
 1er juillet
-2002
-2002
+20 novembre
+1er octobre
+1er février
 1er juillet
 1er juillet
-2002
 1er juillet
-2002
-2002
 1er juillet
-1er septembre 2002
-1er décembre 2003
-2002
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er septembre
+1er décembre
 1er juillet
 1er août
-2002
-1er octobre 2003
-1er décembre 2004
-1er septembre 2002
+1er octobre
+1er décembre
+1er septembre
 1er juillet
-2002
-2008
 1er octobre
 1er juillet
-2002
 1er juillet
-2002
 1er juillet
-2002
 1er juillet
-2002
 1er octobre
-2007
 1er juillet
-2002
 1er juin
-2005
 1er juillet
-2002
-1er septembre 2002
-1er décembre 2004
+1er septembre
+1er décembre
 1er juillet
-2002
 1er août
-2003
 1er juillet
-2002
 1er juillet
-2002
-2008
 1er juin
-1er décembre 2002
+1er décembre
 1er juillet
-2002
 1er février
-2003
 1er juillet
-2002
 1er janvier
-2006
-1er juillet
+
 2002
-3 juin
+2003
+2002
+2002
+2002
+2006
+2004
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2003
+2002
+2002
+2003
+2004
+2002
+2002
+2008
+2002
+2002
+2002
+2002
+2007
+2002
+2005
+2002
+2002
+2004
+2002
+2003
+2002
+2002
+2008
+2002
+2002
+2003
+2002
 2006
 75
 
@@ -4692,6 +4704,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie
+Monténégro
 Namibie*
 Nauru
 Niger
@@ -4709,8 +4723,22 @@ Pologne*
 Portugal*
 République centrafricaine
 République dominicaine
+République tchèque*
 Roumanie*
 Royaume-Uni*
+Akrotiri et Dhekelia
+Anguilla
+Bermudes
+Iles Cayman
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+Iles Turques et Caïques
+Iles Vierges britanniques
+Montserrat
+Sainte-Hélène et dépendances
+(Ascension et
+Tristan da Cunha)
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
@@ -4721,15 +4749,9 @@ Sierra Leone*
 Slovaquie*
 Slovénie*
 Suède* **
-Suisse*
-Suriname
-Tadjikistan
-Tanzanie
-Tchad
-Timor-Leste*
-Trinité-et-Tobago
-Uruguay*
 
+11 avril
+23 octobre
 25 juin
 12 novembre
 11 avril
@@ -4747,8 +4769,120 @@ Uruguay*
 5 février
 3 octobre
 12 mai
+21 juillet
 11 avril
 4 octobre
+11 mars
+11 mars
+11 mars
+11 mars
+11 mars
+
+2002
+2006 S
+2002
+2001
+2002
+2001
+2000
+2000
+2002
+2002
+2001
+2001
+2001
+2001
+2001
+2001
+2002
+2001
+2005
+2009
+2002
+2001
+2010
+2010
+2010
+2010
+2010
+
+1er juillet
+3 juin
+1er septembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er septembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er août
+1er octobre
+1er juillet
+1er juillet
+11 mars
+11 mars
+11 mars
+11 mars
+11 mars
+
+2002
+2006
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2005
+2009
+2002
+2002
+2010
+2010
+2010
+2010
+2010
+
+11 mars
+11 mars
+11 mars
+11 mars
+
+2010
+2010
+2010
+2010
+
+11 mars
+11 mars
+11 mars
+11 mars
+
+2010
+2010
+2010
+2010
+
+11 mars
 22 août
 13 mai
 3 décembre
@@ -4759,38 +4893,8 @@ Uruguay*
 11 avril
 31 décembre
 28 juin
-12 octobre
-15 juillet
-5 mai
-20 août
-1er novembre
-6 septembre
-6 avril
-28 juin
 
-76
-
-Entrée en vigueur
-
-2002
-2001
-2002
-2001
-2000
-2000
-2002
-2002
-2001
-2001
-2001
-2001
-2001
-2001
-2002
-2001
-2005
-2002
-2001
+2010
 2006 A
 1999
 2002 A
@@ -4801,82 +4905,34 @@ Entrée en vigueur
 2002
 2001
 2001
-2001
-2008 A
-2000
-2002
+
+11 mars
+1er novembre
+1er juillet
+1er mars
+1er décembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+
+2010
 2006
-2002 A
-1999
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
 2002
 
-1er septembre 2002
-2002
-1er juillet
-1er juillet
-2002
-1er juillet
-2002
-2002
-1er juillet
-1er juillet
-2002
-1er septembre 2002
-2002
-1er juillet
-1er juillet
-2002
-1er juillet
-2002
-2002
-1er juillet
-1er juillet
-2002
-1er juillet
-2002
-2002
-1er juillet
-1er juillet
-2002
-1er juillet
-2002
-2005
-1er août
-1er juillet
-2002
-1er juillet
-2002
-1er novembre 2006
-1er juillet
-2002
-1er mars
-2003
-1er décembre 2002
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er juillet
-2002
-1er octobre
-2008
-1er juillet
-2002
-1er novembre 2002
-1er janvier
-2007
-1er décembre 2002
-1er juillet
-2002
-1er septembre 2002
+76
+
+Entrée en vigueur
 
 0.312.1
 
@@ -4887,9 +4943,25 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suisse*
+Suriname
+Tadjikistan
+Tanzanie
+Tchad
+Timor-Leste*
+Trinité-et-Tobago
+Uruguay*
 Venezuela
 Zambie
 
+12 octobre
+15 juillet
+5 mai
+20 août
+1er novembre
+6 septembre
+6 avril
+28 juin
 7 juin
 13 novembre
 
@@ -4902,12 +4974,36 @@ b
 
 Entrée en vigueur
 
+2001
+2008 A
+2000
+2002
+2006
+2002 A
+1999
+2002
 2000
 2002
 
 1er juillet
+1er octobre
+1er juillet
+1er novembre
+1er janvier
+1er décembre
+1er juillet
+1er septembre
+1er juillet
 1er février
 
+2002
+2008
+2002
+2002
+2007
+2002
+2002
+2002
 2002
 2003
 
@@ -4915,14 +5011,15 @@ Réserves et déclarations.
 Objections.
 Les réserves et déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement
 néo-zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite
 d’une consultation appropriée avec ce territoire.
 Pour le Royaume en Europe.
 
-Déclarations suisse5
+Réserves et déclarations
+Suisse5
 Déclarations en vertu des par. 1 et 2 de l’art. 87
 Les demandes de coopération émanant de la Cour en vertu de l’art. 87, par. 1, al. a)
 du Statut sont transmises au Service central de coopération avec la Cour de l’Office
@@ -4930,9 +5027,6 @@ fédéral de la justice.
 Les langues officielles au sens de l’art. 87, par. 2 du Statut sont l’allemand, le français et l’italien.
 La Cour peut notifier ses décisions et autres actes de procédure ou documents directement à leur destinataire en Suisse par voie postale. La citation à comparaître devant la Cour en qualité de témoin ou d’expert doit être accompagnée de la disposition du Règlement de procédure et de preuve de la Cour concernant l’auto-incrimination; cette disposition doit être remise à la personne concernée dans une langue
 qu’elle est à même de comprendre.
-Déclarations en vertu de l’art. 103, par. 1
-Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
-charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
 
 5
 
@@ -4942,6 +5036,10 @@ Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
 
 0.312.1
 
-78
-
 Répression de certains délits
+
+Déclarations en vertu de l’art. 103, par. 1
+Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
+charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
+
+78
