@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20080820/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20080820-it-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 22 giugno 20012
 Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
 Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 1° ottobre 2008)
+(Stato 8 aprile 2010)
 
 Preambolo
 Gli Stati Parti del presente Statuto,
@@ -1917,7 +1917,8 @@ convocare ed interrogare persone indagate, vittime e testimoni;
 c)
 
 chiedere la cooperazione di qualsiasi Stato od organizzazione o accordo
-intergovernativi in conformità alle loro competenze o al loro rispettivo mandato;
+intergovernativi in conformità alle loro competenze o al loro rispettivo
+mandato;
 
 31
 
@@ -4588,11 +4589,15 @@ Fatto a Roma, il diciassette luglio millenovecentonovantotto.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 1° ottobre 20085
+Campo di applicazione l'8 aprile 20105
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
 
 Afghanistan
 Albania*
@@ -4601,6 +4606,7 @@ Antigua e Barbuda
 Argentina*
 Australia*
 Austria*
+Bangladesh
 Barbados
 Belgio*
 Belize*
@@ -4614,199 +4620,171 @@ Burkina Faso
 Burundi
 Cambogia
 Canada
+Ceca, Repubblica*
 Ciad
+Cile*
 Cipro*
 Colombia*
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)*
-Cook, Isole
 Corea (Sud)
 Costa Rica
 Croazia*
 Danimarca*
 Groenlandia
-Isole Faeröer
+Faeröer
 Dominica
-Dominicana Repubblica
+Dominicana, Repubblica
 Ecuador
 Estonia*
-Figi
-Finlandia* **
-Francia*
 
 10 febbraio
+2003 A
 31 gennaio
+2003
 30 aprile
+2001
 18 giugno
+2001
 8 febbraio
+2001
 1° luglio
-28 dicembre
-10 dicembre
+2002
+28 dicembre 2000
+23 marzo
+2010
+10 dicembre 2002
 28 giugno
+2000
 5 aprile
+2000
 22 gennaio
+2002
 27 giugno
+2002
 11 aprile
-8 settembre
+2002
+8 settembre 2000
 20 giugno
+2002
 11 aprile
+2002
 16 aprile
-21 settembre
+2004
+21 settembre 2004
 11 aprile
+2002
 7 luglio
-1° novembre
+2000
+21 luglio
+2009
+1° novembre 2006
+29 giugno
+2009
 7 marzo
+2002
 5 agosto
+2002
 18 agosto
+2006
 3 maggio
+2004
 11 aprile
-18 luglio
-13 novembre
+2002
+13 novembre 2002
 7 giugno
+2001
 21 maggio
+2001
 21 giugno
-17 novembre
-20 novembre
+2001
+17 novembre 2004
+20 novembre 2006
 12 febbraio
+2001 A
 12 maggio
+2005
 5 febbraio
+2002
 30 gennaio
-29 novembre
-29 dicembre
-9 giugno
+2002
+
+1° maggio
+2003
+1° maggio
+2003
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° settembre 2002
+1° luglio
+2002
+1° giugno
+2010
+1° marzo
+2003
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° settembre 2002
+1° luglio
+2002
+1° luglio
+2002
+1° settembre 2002
+1° luglio
+2002
+1° luglio
+2004
+1° dicembre 2004
+1° luglio
+2002
+1° luglio
+2002
+1° ottobre
+2009
+1° gennaio 2007
+1° settembre 2009
+1° luglio
+2002
+1° novembre 2002
+1° novembre 2006
+1° agosto
+2004
+1° luglio
+2002
+1° febbraio 2003
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° ottobre
+2004
+20 novembre 2006
+1° luglio
+2002
+1° agosto
+2005
+1° luglio
+2002
+1° luglio
+2002
 
 5
 
 74
 
-Entrata in vigore
-
-2003 A
-2003
-2001
-2001
-2001
-2002
-2000
-2002
-2000
-2000
-2002
-2002
-2002
-2000
-2002
-2002
-2004
-2004
-2002
-2000
-2006
-2002
-2002
-2006
-2004
-2002
-2008 A
-2002
-2001
-2001
-2001
-2004
-2006
-2001 A
-2005
-2002
-2002
-1999
-2000
-2000
-
-1° maggio
-1° maggio
-1° luglio
-1° luglio
-1° luglio
-1° settembre
-1° luglio
-1° marzo
-1° luglio
-1° luglio
-1° luglio
-1° settembre
-1° luglio
-1° luglio
-1° settembre
-1° luglio
-1° luglio
-1° dicembre
-1° luglio
-1° luglio
-1° gennaio
-1° luglio
-1° novembre
-1° novembre
-1° agosto
-1° luglio
-1° ottobre
-1° febbraio
-1° luglio
-1° luglio
-1° luglio
-1° ottobre
-20 novembre
-1° luglio
-1° agosto
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-
-2003
-2003
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2004
-2004
-2002
-2002
-2007
-2002
-2002
-2006
-2004
-2002
-2008
-2003
-2002
-2002
-2002
-2004
-2006
-2002
-2005
-2002
-2002
-2002
-2002
-2002
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.312.1
 
@@ -4816,7 +4794,12 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Figi
+Finlandia* **
+Francia*
 Gabon
 Gambia*
 Georgia*
@@ -4831,6 +4814,7 @@ Guyana
 Honduras*
 Irlanda
 Islanda*
+Isole Cook
 Isole Marshall*
 Italia*
 Kenya
@@ -4856,13 +4840,10 @@ Nigeria
 Norvegia*
 Nuova Zelanda* a
 Paesi Bassi* ** b
-Antille olandesi
-Aruba
-Panama*
-Paraguay
-Perù*
-Polonia*
 
+29 novembre
+29 dicembre
+9 giugno
 20 settembre
 28 giugno
 5 settembre
@@ -4877,6 +4858,7 @@ Polonia*
 1° luglio
 11 aprile
 25 maggio
+18 luglio
 7 dicembre
 26 luglio
 15 marzo
@@ -4902,15 +4884,12 @@ Polonia*
 16 febbraio
 7 settembre
 17 luglio
-17 luglio
-17 luglio
-21 marzo
-14 maggio
-10 novembre
-12 novembre
 
 Entrata in vigore
 
+1999
+2000
+2000
 2000
 2002
 2003
@@ -4925,6 +4904,7 @@ Entrata in vigore
 2002
 2002
 2000
+2008 A
 2000
 1999
 2005
@@ -4950,13 +4930,10 @@ Entrata in vigore
 2000
 2000
 2001
-2001
-2001
-2002
-2001
-2001
-2001
 
+1° luglio
+1° luglio
+1° luglio
 1° luglio
 1° settembre
 1° dicembre
@@ -4971,6 +4948,7 @@ Entrata in vigore
 1° settembre
 1° luglio
 1° luglio
+1° ottobre
 1° luglio
 1° luglio
 1° giugno
@@ -4996,13 +4974,10 @@ Entrata in vigore
 1° luglio
 1° luglio
 1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
 
+2002
+2002
+2002
 2002
 2002
 2003
@@ -5017,6 +4992,7 @@ Entrata in vigore
 2002
 2002
 2002
+2008
 2002
 2002
 2005
@@ -5042,12 +5018,7 @@ Entrata in vigore
 2002
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
+
 75
 
 0.312.1
@@ -5058,9 +5029,30 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Antille olandesi
+Aruba
+Panama*
+Paraguay
+Perù*
+Polonia*
 Portogallo*
 Regno Unito*
+Akrotiri e Dhekelia
+Anguilla
+Bermuda
+Cayman, Isole
+Falkland, Isole
+Montserrat
+Pitcairn, Isole (Ducie, Oeno,
+Henderson e Pitcairn)
+Sant’Elena e dipendenze
+(Ascension e
+Tristan da Cunha)
+Turks e Caicos, Isole
+Vergini Britanniche, Isole
 Rep. Centrafricana
 Romania*
 Saint Kitts e Nevis
@@ -5074,7 +5066,7 @@ Slovacchia*
 Slovenia*
 Spagna*
 Sudafrica
-Suriname
+Suriname*
 Svezia* **
 Svizzera*
 Tagikistan
@@ -5083,12 +5075,78 @@ Timor-Leste*
 Trinidad e Tobago
 Uganda
 Ungheria*
-Uruguay*
-Venezuela
-Zambia
 
+17 luglio
+17 luglio
+21 marzo
+14 maggio
+10 novembre
+12 novembre
 5 febbraio
 4 ottobre
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+
+2001
+2001
+2002
+2001
+2001
+2001
+2002
+2001
+2010
+2010
+2010
+2010
+2010
+2010
+
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+11 marzo
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2010
+2010
+2010
+2010
+2010
+2010
+
+11 marzo
+
+2010
+
+11 marzo
+
+2010
+
+11 marzo
+11 marzo
+11 marzo
 3 ottobre
 11 aprile
 22 agosto
@@ -5111,22 +5169,10 @@ Zambia
 6 aprile
 14 giugno
 30 novembre
-28 giugno
-7 giugno
-13 novembre
 
-*
-**
-
-a
-b
-
-76
-
-Entrata in vigore
-
-2002
-2001
+2010
+2010
+2010
 2001
 2002
 2006 A
@@ -5149,83 +5195,102 @@ Entrata in vigore
 1999
 2002
 2001
+
+11 marzo
+2010
+11 marzo
+2010
+11 marzo
+2010
+1° luglio
+2002
+1° luglio
+2002
+1° novembre 2006
+1° marzo
+2003
+1° dicembre 2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° ottobre
+2008
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° novembre 2002
+1° dicembre 2002
+1° luglio
+2002
+1° settembre 2002
+1° luglio
+2002
+
+76
+
+Entrata in vigore
+
+0.312.1
+
+Statuto di Roma della Corte penale internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Uruguay*
+Venezuela
+Zambia
+
+28 giugno
+7 giugno
+13 novembre
+
+Entrata in vigore
+
 2002
 2000
 2002
 
+1° settembre 2002
 1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° novembre
-1° marzo
-1° dicembre
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° ottobre
-1° luglio
-1° luglio
-1° luglio
-1° novembre
-1° dicembre
-1° luglio
-1° settembre
-1° luglio
-1° settembre
-1° luglio
-1° febbraio
+2002
+1° febbraio 2003
 
-2002
-2002
-2002
-2002
-2006
-2003
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2008
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2003
+* Riserve e dichiarazioni.
+** Obiezioni
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
+a
+Lo Statuto non vale per Tokelau.
+b
+Al Regno in Europa.
 
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione di quelle
-della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
-La presente ratifica si applicherà ai Tokélau soltanto qualora il Governo della Nuova
-Zelanda avrà depositato presso il depositario una dichiarazione al loro riguardo.
-Nel Regno in Europa.
-
-Statuto di Roma della Corte penale internazionale
-
-0.312.1
-
-Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
+Riserve e dichiarazioni
 Svizzera6
+Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
 Le richieste di cooperazione presentate dalla Corte in virtù dell’articolo 87 paragrafo 1 comma a) dello Statuto devono essere trasmesse al Servizio centrale di cooperazione con la Corte presso l’Ufficio federale di giustizia.
 Le lingue ufficiali, ai sensi dell’articolo 87 paragrafo 2 dello Statuto, sono il tedesco,
 il francese e l’italiano.
@@ -5234,18 +5299,14 @@ decisioni e altri atti di procedura o documenti. La citazione a comparire dinanz
 Corte in qualità di testimone o di perito deve essere accompagnata dalla disposizione
 del Regolamento di procedura e di prova della Corte concernente l’autoincriminazione; tale disposizione deve essere consegnata alla persona interessata in una
 lingua che quest’ultima comprende.
-
 Dichiarazione in virtù dell’articolo 103 paragrafo 1
-Svizzera7
 Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di
 essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà
 inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale
 in Svizzera.
 
 6
-7
 
-Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
 Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
 
 77
