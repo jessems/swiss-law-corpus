@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20080820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20080820-de-pdf-a.pdf"
+version: "2010-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 1. Oktober 2008)
+(Stand am 8. April 2010)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -49,7 +49,9 @@ Der Originaltext findet sich unter der gleichen Nummer in der französischen Aus
 dieser Sammlung.
 2
 Der Titel der abgestimmten deutschen Übersetzung dieses Vertrags lautet: «Römisches
-Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung «Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
+Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den
+Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung
+«Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
 3
 Art. 1 Abs. 1 des BRB vom 22. Juni 2001 (AS 2002 3741)
 4
@@ -162,7 +164,7 @@ b)
 Verursachung6 von schwerem körperlichem oder seelischem Schaden an
 Mitgliedern der Gruppe;
 
-Österreich (A): Zufügung
+Deutschland (D), Österreich (A): zerstören
 A: Zufügung
 
 3
@@ -255,7 +257,7 @@ eine Zivilbevölkerung verbunden ist, in Ausführung oder zur Unterstützung
 der Politik eines Staates oder einer Organisation, die einen solchen Angriff
 zum Ziel hat;
 
-Deutschland (D), A: Zerstörung
+D, A: Zerstörung
 A: vorsätzliche Unterwerfung der Gruppe unter Lebensbedingungen mit dem Ziel,
 ihre körperliche Zerstörung ganz oder teilweise herbeizuführen
 
@@ -307,7 +309,8 @@ i)
 
 bedeutet «zwangsweises Verschwindenlassen von Personen» die Festnahme,
 den Entzug der Freiheit oder die Entführung von Personen durch einen Staat
-oder eine politische Organisation oder mit Ermächtigung, Unterstützung oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
+oder eine politische Organisation oder mit Ermächtigung, Unterstützung
+oder Duldung des Staates oder der Organisation, gefolgt von der Weigerung,
 diese Freiheitsberaubung anzuerkennen oder Auskunft über das Schicksal
 oder den Verbleib dieser Personen zu erteilen, in der Absicht, sie für längere
 Zeit dem Schutz des Gesetzes zu entziehen.
@@ -370,8 +373,6 @@ nicht militärische Ziele sind;
 iii) vorsätzliche Angriffe auf Personal, Einrichtungen, Material, Einheiten
 oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz
 haben, der Zivilpersonen oder zivilen Objekten nach dem internationalen Recht des bewaffneten Konflikts gewährt wird;
-iv) vorsätzliches Führen eines Angriffs in der Kenntnis, dass dieser auch
-Verluste an Menschenleben, die Verwundung von Zivilpersonen, die
 
 SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
 D, A: Eigentum
@@ -381,6 +382,10 @@ Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
+iv)
+
+vorsätzliches Führen eines Angriffs in der Kenntnis, dass dieser auch
+Verluste an Menschenleben, die Verwundung von Zivilpersonen, die
 Beschädigung ziviler Objekte oder weit reichende, langfristige und
 schwere Schäden an der natürlichen Umwelt verursachen wird, die
 eindeutig in keinem Verhältnis zu dem insgesamt erwarteten konkreten und unmittelbaren militärischen Vorteil stehen;
@@ -412,10 +417,7 @@ xiii) die Zerstörung oder Beschlagnahme feindlichen Guts14, sofern diese
 nicht durch die Erfordernisse des Krieges zwingend geboten ist;
 xiv) die Erklärung, dass Rechte und Forderungen von Angehörigen der Gegenpartei aufgehoben, zeitweilig ausgesetzt oder vor Gericht nicht
 einklagbar sind;
-xv) der Zwang gegen Angehörige der Gegenpartei, an den Kriegshandlungen gegen ihr eigenes Land teilzunehmen, selbst wenn sie bereits vor
-Ausbruch des Krieges im Dienst des Kriegführenden standen;
-xvi) die Plünderung einer Stadt oder Ansiedlung, selbst wenn sie im Sturm
-genommen wurde;
+
 14
 
 D, A: Eigentums
@@ -426,6 +428,12 @@ D, A: Eigentums
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+xv)
+
+der Zwang gegen Angehörige der Gegenpartei, an den Kriegshandlungen gegen ihr eigenes Land teilzunehmen, selbst wenn sie bereits vor
+Ausbruch des Krieges im Dienst des Kriegführenden standen;
+xvi) die Plünderung einer Stadt oder Ansiedlung, selbst wenn sie im Sturm
+genommen wurde;
 xvii) die Verwendung von Gift oder vergifteten Waffen;
 xviii) die Verwendung erstickender, giftiger oder gleichartiger Gase sowie
 aller ähnlichen Flüssigkeiten, Stoffe oder Vorrichtungen;
@@ -450,20 +458,19 @@ Hilfslieferungen, wie sie nach den Genfer Abkommen vorgesehen
 sind;
 xxvi) die Zwangsverpflichtung oder Eingliederung von Kindern unter fünfzehn Jahren in die nationalen Streitkräfte oder ihre Verwendung zur
 aktiven Teilnahme an Feindseligkeiten;
-c)
 
 8
-
-im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter
-hat, schwere Verstösse gegen den gemeinsamen Artikel 3 der vier Genfer
-Abkommen vom 12. August 1949, nämlich die Verübung jeder der folgenden Handlungen gegen Personen, die nicht unmittelbar an den Feindseligkeiten teilnehmen, einschliesslich der Angehörigen der Streitkräfte, welche
-die Waffen gestreckt haben, und der Personen, die durch Krankheit, Ver-
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-wundung, Gefangennahme oder eine andere Ursache ausser Gefecht befindlich sind:
+c)
+
+im Fall eines bewaffneten Konflikts, der keinen internationalen Charakter
+hat, schwere Verstösse gegen den gemeinsamen Artikel 3 der vier Genfer
+Abkommen vom 12. August 1949, nämlich die Verübung jeder der folgenden Handlungen gegen Personen, die nicht unmittelbar an den Feindseligkeiten teilnehmen, einschliesslich der Angehörigen der Streitkräfte, welche
+die Waffen gestreckt haben, und der Personen, die durch Krankheit, Verwundung, Gefangennahme oder eine andere Ursache ausser Gefecht befindlich sind:
 i)
 Angriffe auf Leib und Leben, insbesondere vorsätzliche Tötung jeder
 Art, Verstümmelung, grausame Behandlung und Folter;
@@ -472,6 +479,7 @@ die Beeinträchtigung der persönlichen Würde, insbesondere entwürdigende und 
 iii) Geiselnahme;
 iv) Verurteilungen und Hinrichtungen ohne vorhergehendes Urteil eines
 ordentlich bestellten Gerichts, das die allgemein als unerlässlich anerkannten Rechtsgarantien bietet;
+
 d)
 
 Absatz 2 Buchstabe c findet Anwendung auf bewaffnete Konflikte, die keinen internationalen Charakter haben, und somit nicht auf Fälle innerer Unruhen und Spannungen wie Tumulte, vereinzelt auftretende Gewalttaten oder
@@ -498,8 +506,6 @@ für Kranke und Verwundete, sofern es nicht militärische Ziele sind;
 v)
 die Plünderung einer Stadt oder Ansiedlung, selbst wenn sie im Sturm
 genommen wurde;
-vi) Vergewaltigung, sexuelle Sklaverei, Nötigung zur Prostitution, erzwungene Schwangerschaft im Sinne des Artikels 7 Absatz 2 Buchstabe f, Zwangssterilisation und jede andere Form sexueller Gewalt,
-die ebenfalls einen schweren Verstoss gegen den gemeinsamen Artikel 3 der vier Genfer Abkommen darstellt;
 
 9
 
@@ -507,9 +513,11 @@ die ebenfalls einen schweren Verstoss gegen den gemeinsamen Artikel 3 der vier G
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-vii)
+vi)
 
-die Zwangsverpflichtung oder Eingliederung von Kindern unter fünfzehn Jahren in Streitkräfte oder bewaffnete Gruppen oder ihre Verwendung zur aktiven Teilnahme an Feindseligkeiten;
+Vergewaltigung, sexuelle Sklaverei, Nötigung zur Prostitution, erzwungene Schwangerschaft im Sinne des Artikels 7 Absatz 2 Buchstabe f, Zwangssterilisation und jede andere Form sexueller Gewalt,
+die ebenfalls einen schweren Verstoss gegen den gemeinsamen Artikel 3 der vier Genfer Abkommen darstellt;
+vii) die Zwangsverpflichtung oder Eingliederung von Kindern unter fünfzehn Jahren in Streitkräfte oder bewaffnete Gruppen oder ihre Verwendung zur aktiven Teilnahme an Feindseligkeiten;
 viii) die Anordnung der Verlegung der Zivilbevölkerung aus Gründen im
 Zusammenhang mit dem Konflikt, sofern dies nicht im Hinblick auf
 die Sicherheit der betreffenden Zivilpersonen oder aus zwingenden
@@ -540,6 +548,17 @@ Art. 9
 
 1. Die «Verbrechenselemente» helfen dem Gerichtshof bei der Auslegung und
 Anwendung der Artikel 6, 7 und 8. Sie werden von den Mitgliedern der Versammlung der Vertragsstaaten mit Zweidrittelmehrheit angenommen.
+
+15
+
+10
+
+D, A: Eigentums
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 2. Änderungen der «Verbrechenselemente» können vorgeschlagen werden von
 a)
 
@@ -554,16 +573,6 @@ c)
 dem Ankläger.
 
 Diese Änderungen werden von den Mitgliedern der Versammlung der Vertragsstaaten mit Zweidrittelmehrheit angenommen.
-15
-
-10
-
-D, A: Eigentums
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 3. Die «Verbrechenselemente» und ihre Änderungen müssen mit dem Statut vereinbar sein.
 Art. 10
 Dieser Teil ist nicht so auszulegen, als beschränke oder berühre er bestehende oder
@@ -599,7 +608,13 @@ der Staat, dessen Staatsangehörigkeit die des Verbrechens beschuldigte Person b
 3. Ist nach Absatz 2 die Anerkennung der Gerichtsbarkeit durch einen Staat erforderlich, der nicht Vertragspartei dieses Statuts ist, so kann dieser Staat durch Hinterlegung einer Erklärung beim Kanzler die Ausübung der Gerichtsbarkeit durch den
 Gerichtshof in Bezug auf das fragliche Verbrechen anerkennen. Der anerkennende
 Staat arbeitet mit dem Gerichtshof ohne Verzögerung oder Ausnahme in Übereinstimmung mit Teil 9 zusammen.
+
+11
+
+0.312.1
 Art. 13
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Ausübung der Gerichtsbarkeit
 
@@ -610,12 +625,6 @@ a)
 eine Situation, in der es den Anschein hat, dass eines oder mehrere dieser
 Verbrechen begangen wurden, von einem Vertragsstaat nach Artikel 14 dem
 Ankläger unterbreitet wird,
-
-11
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 b)
 
@@ -658,17 +667,17 @@ seiner Begründung der Auffassung, dass eine hinreichende Grundlage für die Auf
 Gerichtshofs zu fallen scheint, so erteilt sie die Genehmigung zur Einleitung der
 Ermittlungen, unbeschadet späterer Entscheidungen des Gerichtshofs betreffend die
 Gerichtsbarkeit für eine Sache und ihre Zulässigkeit.
-5. Verweigert die Vorverfahrenskammer die Genehmigung zur Aufnahme von
-Ermittlungen, so schliesst dies einen auf neue Tatsachen oder Beweismittel gestützten späteren Antrag des Anklägers in Bezug auf dieselbe Situation nicht aus.
-6. Gelangt der Ankläger nach der in den Absätzen 1 und 2 genannten Vorprüfung
-zu dem Schluss, dass die zur Verfügung gestellten Informationen keine hinreichende
-Grundlage für Ermittlungen darstellen, so teilt er dies den Informanten mit. Dies
 12
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
+5. Verweigert die Vorverfahrenskammer die Genehmigung zur Aufnahme von
+Ermittlungen, so schliesst dies einen auf neue Tatsachen oder Beweismittel gestützten späteren Antrag des Anklägers in Bezug auf dieselbe Situation nicht aus.
+6. Gelangt der Ankläger nach der in den Absätzen 1 und 2 genannten Vorprüfung
+zu dem Schluss, dass die zur Verfügung gestellten Informationen keine hinreichende
+Grundlage für Ermittlungen darstellen, so teilt er dies den Informanten mit. Dies
 schliesst nicht aus, dass der Ankläger im Licht neuer Tatsachen oder Beweismittel
 weitere Informationen prüft, die ihm in Bezug auf dieselbe Situation zur Verfügung
 gestellt werden.
@@ -714,6 +723,12 @@ a)
 Das Verfahren wurde oder wird geführt oder die staatliche Entscheidung
 wurde getroffen, um die betreffende Person vor strafrechtlicher Verantwortlichkeit für die in Artikel 5 bezeichneten, der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen zu schützen;
 
+13
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 b)
 
 in dem Verfahren gab es eine nicht gerechtfertigte Verzögerung, die unter
@@ -725,12 +740,6 @@ c)
 das Verfahren war oder ist nicht unabhängig oder unparteiisch und wurde
 oder wird in einer Weise geführt, die unter den gegebenen Umständen mit
 der Absicht unvereinbar ist, die betreffende Person vor Gericht zu stellen.
-
-13
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 3. Zur Feststellung des Unvermögens in einem bestimmten Fall prüft der Gerichtshof, ob der Staat wegen des völligen oder weit gehenden Zusammenbruchs oder der
 mangelnden Verfügbarkeit seines innerstaatlichen Justizsystems nicht in der Lage
@@ -757,16 +766,16 @@ Zurückstellung oder jederzeit überprüft werden, wenn sich auf Grund des mange
 4. Der betreffende Staat oder der Ankläger kann nach Artikel 82 gegen eine Entscheidung der Vorverfahrenskammer bei der Berufungskammer Beschwerde einlegen. Die Beschwerde kann beschleunigt behandelt werden.
 5. Hat der Ankläger nach Absatz 2 Ermittlungen zurückgestellt, so kann er den
 betreffenden Staat ersuchen, ihn regelmässig über den Fortgang seiner Ermittlungen
-und jede anschliessende Strafverfolgung zu unterrichten. Die Vertragsstaaten kommen einem solchen Ersuchen ohne unangemessene Verzögerung nach.
-6. Bis zu einer Entscheidung der Vorverfahrenskammer oder jederzeit, nachdem der
-Ankläger nach diesem Artikel Ermittlungen zurückgestellt hat, kann er ausnahmsweise die Vorverfahrenskammer um die Ermächtigung zu notwendigen Ermittlungsmassnahmen zum Zweck der Sicherung von Beweismitteln ersuchen, wenn
-eine einmalige Gelegenheit zur Beschaffung wichtiger Beweismittel oder eine
 14
 
 Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
+und jede anschliessende Strafverfolgung zu unterrichten. Die Vertragsstaaten kommen einem solchen Ersuchen ohne unangemessene Verzögerung nach.
+6. Bis zu einer Entscheidung der Vorverfahrenskammer oder jederzeit, nachdem der
+Ankläger nach diesem Artikel Ermittlungen zurückgestellt hat, kann er ausnahmsweise die Vorverfahrenskammer um die Ermächtigung zu notwendigen Ermittlungsmassnahmen zum Zweck der Sicherung von Beweismitteln ersuchen, wenn
+eine einmalige Gelegenheit zur Beschaffung wichtiger Beweismittel oder eine
 erhebliche Gefahr besteht, dass diese Beweismittel später nicht verfügbar sein werden.
 7. Ein Staat, der eine Entscheidung der Vorverfahrenskammer nach diesem Artikel
 angefochten hat, kann die Zulässigkeit einer Sache nach Artikel 19 auf Grund zusätzlicher wesentlicher Tatsachen oder einer wesentlichen Änderung der Sachlage
@@ -806,11 +815,6 @@ eine Anfechtung mehr als einmal oder erst nach Eröffnung des Hauptverfahrens
 vorzubringen. Anfechtungen der Zulässigkeit einer Sache, die bei oder, sofern der
 Gerichtshof dies gestattet, nach Eröffnung des Hauptverfahrens vorgebracht werden,
 können nur auf Artikel 17 Absatz 1 Buchstabe c gestützt werden.
-5. Ein in Absatz 2 Buchstaben b und c bezeichneter Staat bringt eine Anfechtung
-bei frühestmöglicher Gelegenheit vor.
-6. Vor Bestätigung der Anklage werden Anfechtungen der Zulässigkeit einer Sache
-oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt
-werden.
 
 16
 
@@ -822,6 +826,11 @@ D, A: Ladung
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+5. Ein in Absatz 2 Buchstaben b und c bezeichneter Staat bringt eine Anfechtung
+bei frühestmöglicher Gelegenheit vor.
+6. Vor Bestätigung der Anklage werden Anfechtungen der Zulässigkeit einer Sache
+oder Anfechtungen der Gerichtsbarkeit des Gerichtshofs an die Vorverfahrenskammer verwiesen. Nach Bestätigung der Anklage werden sie an die Hauptverfahrenskammer verwiesen. Gegen Entscheidungen über die Gerichtsbarkeit oder die Zulässigkeit kann nach Artikel 82 bei der Berufungskammer Beschwerde eingelegt
+werden.
 7. Bringt ein in Absatz 2 Buchstabe b oder c bezeichneter Staat eine Anfechtung
 vor, so setzt der Ankläger die Ermittlungen so lange aus, bis der Gerichtshof eine
 Entscheidung nach Artikel 17 getroffen hat.
@@ -864,12 +873,16 @@ erfüllt, derentwegen er bereits vom Gerichtshof verurteilt oder freigesprochen 
 2. Niemand darf wegen eines in Artikel 5 bezeichneten Verbrechens, dessentwegen
 er vom Gerichtshof bereits verurteilt oder freigesprochen wurde, vor ein anderes
 Gericht gestellt werden.
-3. Niemand, der wegen eines auch nach Artikel 6, 7 oder 8 verbotenen Verhaltens
-vor ein anderes Gericht gestellt wurde, darf vom Gerichtshof für dasselbe Verhalten
-belangt werden, es sei denn, das Verfahren vor dem anderen Gericht
 
 16
 
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
+3. Niemand, der wegen eines auch nach Artikel 6, 7 oder 8 verbotenen Verhaltens
+vor ein anderes Gericht gestellt wurde, darf vom Gerichtshof für dasselbe Verhalten
+belangt werden, es sei denn, das Verfahren vor dem anderen Gericht
 a)
 
 diente dem Zweck, ihn vor strafrechtlicher Verantwortlichkeit für der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen zu schützen, oder
@@ -877,13 +890,8 @@ diente dem Zweck, ihn vor strafrechtlicher Verantwortlichkeit für der Gerichtsb
 b)
 
 war in sonstiger Hinsicht nicht unabhängig oder unparteiisch entsprechend
-den völkerrechtlich anerkannten Grundsätzen eines ordnungsgemässen Verfahrens und wurde in einer Weise geführt, die unter den gegebenen Umstän-
+den völkerrechtlich anerkannten Grundsätzen eines ordnungsgemässen Verfahrens und wurde in einer Weise geführt, die unter den gegebenen Umständen mit der Absicht, die betreffende Person vor Gericht zu stellen, unvereinbar war.
 
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-den mit der Absicht, die betreffende Person vor Gericht zu stellen, unvereinbar war.
 Art. 21
 
 Anwendbares Recht
@@ -912,6 +920,12 @@ Absatz 3, des Alters, der Rasse, der Hautfarbe, der Sprache, der Religion oder W
 oder sozialen Herkunft, des Vermögens, der Geburt oder des sonstigen Status
 machen.
 
+17
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Teil 3: Allgemeine Grundsätze des Strafrechts
 Art. 22
 
@@ -925,13 +939,7 @@ durch Analogie erweitert werden. Im Zweifelsfall ist die Begriffsbestimmung zu
 Gunsten der Person auszulegen, gegen die sich die Ermittlungen, die Strafverfolgung oder das Urteil richten.
 3. Dieser Artikel bedeutet nicht, dass ein Verhalten nicht unabhängig von diesem
 Statut als nach dem Völkerrecht strafbar beurteilt werden kann.
-
-17
-
-0.312.1
 Art. 23
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Nulla poena sine lege
 
@@ -971,6 +979,10 @@ c)
 
 zur Erleichterung eines solchen Verbrechens Beihilfe oder sonstige Unterstützung bei seiner Begehung oder versuchten Begehung leistet, einschliesslich der Bereitstellung der Mittel für die Begehung;
 
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 d)
 
 auf sonstige Weise zur Begehung oder versuchten Begehung eines solchen
@@ -988,15 +1000,11 @@ in Bezug auf das Verbrechen des Völkermords andere unmittelbar und öffentlich 
 f)
 
 versucht, ein solches Verbrechen zu begehen, indem er eine Handlung vornimmt, die einen wesentlichen Schritt zum Beginn seiner Ausführung darstellt, wobei es jedoch auf Grund von Umständen, die vom Willen des Täters
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 unabhängig sind, nicht zur Tatausführung kommt. Wer jedoch die weitere
 Ausführung des Verbrechens aufgibt oder dessen Vollendung auf andere
 Weise verhindert, ist auf Grund dieses Statuts für den Versuch des Verbrechens nicht strafbar, wenn er das strafbare Ziel vollständig und freiwillig
 aufgegeben hat.
+
 4. Die Bestimmungen dieses Statuts betreffend die individuelle strafrechtliche
 Verantwortlichkeit berühren nicht die Verantwortung der Staaten nach dem Völkerrecht.
 Art. 26
@@ -1016,7 +1024,13 @@ keinen Strafmilderungsgrund dar.
 oder nach dem Völkerrecht mit der amtlichen Eigenschaft einer Person verbunden
 sind, hindern den Gerichtshof nicht an der Ausübung seiner Gerichtsbarkeit über
 eine solche Person.
+
+19
+
+0.312.1
 Art. 28
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Verantwortlichkeit militärischer Befehlshaber
 und anderer Vorgesetzter
@@ -1032,18 +1046,11 @@ wenn
 i) der betreffende militärische Befehlshaber oder die betreffende Person
 wusste oder auf Grund der zu der Zeit gegebenen Umstände hätte wissen müssen, dass die Truppen diese Verbrechen begingen oder zu begehen im Begriff waren, und
 ii) der betreffende militärische Befehlshaber oder die betreffende Person
-nicht alle in seiner oder ihrer Macht stehenden erforderlichen und an19
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-gemessenen Massnahmen ergriff, um ihre Begehung zu verhindern oder
+nicht alle in seiner oder ihrer Macht stehenden erforderlichen und angemessenen Massnahmen ergriff, um ihre Begehung zu verhindern oder
 zu unterbinden oder die Angelegenheit den zuständigen Behörden zur
 Untersuchung und Strafverfolgung vorzulegen.
-b)
 
-Art. 29
+b)
 
 In Bezug auf unter Buchstabe a nicht beschriebene Vorgesetzten- und Untergebenenverhältnisse ist ein Vorgesetzter strafrechtlich verantwortlich für
 der Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen, die von Untergebenen unter seiner tatsächlichen Führungsgewalt und Kontrolle als Folge seines Versäumnisses begangen wurden, eine ordnungsgemässe Kontrolle
@@ -1056,10 +1063,20 @@ iii) der Vorgesetzte nicht alle in seiner Macht stehenden erforderlichen und
 angemessenen Massnahmen ergriff, um ihre Begehung zu verhindern
 oder zu unterbinden oder die Angelegenheit den zuständigen Behörden
 zur Untersuchung und Strafverfolgung vorzulegen.
+
+Art. 29
+
 Nichtanwendbarkeit von Verjährungsvorschriften
 
 Die der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechen verjähren nicht.
+
+20
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 30
+
+0.312.1
 
 Subjektive Tatbestandsmerkmale
 
@@ -1087,16 +1104,14 @@ Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit
 1. Neben anderen in diesem Statut vorgesehenen Gründen für den Ausschluss der
 strafrechtlichen Verantwortlichkeit ist strafrechtlich nicht verantwortlich, wer zur
 Zeit des fraglichen Verhaltens
-a)
 
-20
+17
+18
+
+a)
 
 wegen einer seelischen Krankheit oder Störung unfähig ist, die Rechtswidrigkeit oder Art seines Verhaltens zu erkennen oder dieses so zu steuern,
 dass es den gesetzlichen Anforderungen entspricht;
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 b)
 
@@ -1117,13 +1132,23 @@ d)
 
 wegen einer ihm selbst oder einem anderen unmittelbar drohenden Gefahr
 für das Leben oder einer dauernden oder unmittelbar drohenden Gefahr
-schweren körperlichen Schadens zu einem Verhalten genötigt ist, das angeblich den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens erfüllt, und in notwendiger und angemessener Weise
+schweren körperlichen Schadens zu einem Verhalten genötigt ist, das angeblich den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterlie-
+
+D: Eigentum
+D: Eigentum
+
+21
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+genden Verbrechens erfüllt, und in notwendiger und angemessener Weise
 handelt, um diese Gefahr abzuwenden, sofern er nicht grösseren Schaden
 zuzufügen beabsichtigt als den, den er abzuwenden trachtet. Eine solche Gefahr kann entweder
 i) von anderen Personen ausgehen oder
 ii) durch andere Umstände bedingt sein, die von ihm nicht zu vertreten
 sind.
-
 2. Der Gerichtshof entscheidet über die Anwendbarkeit der in diesem Statut vorgesehenen Gründe für den Ausschluss der strafrechtlichen Verantwortlichkeit auf die
 anhängige Sache.
 3. Bei der Verhandlung kann der Gerichtshof einen anderen als die in Absatz 1
@@ -1136,19 +1161,6 @@ Tat- oder Rechtsirrtum
 
 1. Ein Tatirrtum ist nur dann ein Grund für den Ausschluss der strafrechtlichen
 Verantwortlichkeit, wenn er die für den Verbrechenstatbestand erforderlichen subjektiven Tatbestandsmerkmale aufhebt.
-
-17
-18
-
-D: Eigentum
-D: Eigentum
-
-21
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 2. Ein Rechtsirrtum im Hinblick auf die Frage, ob ein bestimmtes Verhalten den
 Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens
 erfüllt, ist kein Grund für den Ausschluss der strafrechtlichen Verantwortlichkeit.
@@ -1178,6 +1190,12 @@ die Anordnung war nicht offensichtlich rechtswidrig.
 
 2. Anordnungen zur Begehung von Völkermord oder von Verbrechen gegen die
 Menschlichkeit sind im Sinne dieses Artikels offensichtlich rechtswidrig.
+
+22
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 Teil 4: Zusammensetzung und Verwaltung des Gerichtshofs
 Art. 34
@@ -1213,13 +1231,6 @@ gewählt worden sind.
 Gerichtshofs und nach Rücksprache mit seinen Mitgliedern entscheiden, inwieweit
 die übrigen Richter ihr Amt hauptamtlich auszuüben haben. Eine solche Regelung
 erfolgt unbeschadet des Artikels 40.
-
-22
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 4. Die finanziellen Regelungen für Richter, die ihr Amt nicht hauptamtlich auszuüben brauchen, werden nach Artikel 49 getroffen.
 Art. 36
 
@@ -1242,10 +1253,17 @@ c)
 
 i)
 
-ii)
-
 Ist ein Vorschlag auf Erhöhung der Anzahl der Richter nach Buchstabe b angenommen worden, so findet die Wahl der zusätzlichen Richter nach den Absätzen 3 bis 8 sowie nach Artikel 37 Absatz 2 auf der
 darauf folgenden Sitzung der Versammlung der Vertragsstaaten statt.
+
+23
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+ii)
+
 Ist ein Vorschlag auf Erhöhung der Anzahl der Richter nach den Buchstaben b und c Ziffer i angenommen worden und wirksam geworden, so
 steht es dem Präsidium jederzeit danach frei, wenn der Arbeitsanfall
 des Gerichtshofs dies rechtfertigt, eine Verringerung der Anzahl der
@@ -1268,12 +1286,6 @@ Strafverfahren oder
 ii) über nachweisliche Fachkenntnisse in einschlägigen Bereichen des Völkerrechts, wie etwa des humanitären Völkerrechts und der Menschenrechte, sowie über weit reichende Erfahrung in einem Rechtsberuf, der
 für die richterliche Arbeit des Gerichtshofs von Bedeutung ist, verfügen.
 
-23
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 c)
 
 Jeder Kandidat für die Wahl zum Gerichtshof muss über ausgezeichnete
@@ -1290,6 +1302,8 @@ Den Benennungen ist eine hinreichend ausführliche Erklärung beizufügen,
 aus der hervorgeht, inwiefern der Kandidat die Anforderungen in Absatz 3
 erfüllt.
 
+24
+
 b)
 
 Jeder Vertragsstaat kann für jede Wahl einen Kandidaten aufstellen, der
@@ -1302,6 +1316,10 @@ Die Versammlung der Vertragsstaaten kann beschliessen, gegebenenfalls
 einen Beratenden Ausschuss für Benennungen einzusetzen. In diesem Fall
 bestimmt die Versammlung der Vertragsstaaten die Zusammensetzung und
 das Mandat des Ausschusses.
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 5. Für die Zwecke der Wahl werden zwei Kandidatenlisten aufgestellt:
 –
@@ -1335,12 +1353,6 @@ Buchstabe a statt, bis die verbleibenden Sitze besetzt sind.
 Hinblick auf die Mitgliedschaft beim Gerichtshof als Staatsangehöriger mehr als
 eines Staates angesehen werden kann, gilt als Staatsangehöriger des Staates, in dem
 er gewöhnlich seine bürgerlichen und politischen Rechte ausübt.
-24
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 8. a)
 
 Bei der Auswahl der Richter berücksichtigen die Vertragsstaaten die Notwendigkeit, in der Mitgliedschaft des Gerichtshofs Folgendes zu gewährleisten:
@@ -1369,6 +1381,11 @@ c)
 
 Ein Richter, dessen Amtszeit nach Buchstabe b auf drei Jahre festgelegt
 wurde, kann für eine volle Amtszeit wieder gewählt werden.
+25
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 10. Ungeachtet des Absatzes 9 bleibt ein Richter, der nach Artikel 39 einer Hauptverfahrens- oder einer Berufungskammer zugeteilt wurde, so lange im Amt, bis alle
 Haupt- oder Rechtsmittelverfahren abgeschlossen sind, deren Verhandlung vor
@@ -1395,13 +1412,6 @@ ist oder ausgeschlossen wurde. Der Zweite Vizepräsident tritt an die Stelle des
 Präsidenten, wenn sowohl der Präsident als auch der Erste Vizepräsident verhindert
 sind oder ausgeschlossen wurden.
 3. Der Präsident sowie der Erste und der Zweite Vizepräsident bilden das Präsidium, dem Folgendes obliegt:
-
-25
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 a)
 
 die ordnungsgemässe Verwaltung des Gerichtshofs mit Ausnahme der Anklagebehörde und
@@ -1425,7 +1435,14 @@ Richtern zusammen. Die Zuteilung der Richter zu den Abteilungen richtet sich nac
 der Art der von jeder Abteilung wahrzunehmenden Aufgaben sowie nach der Befähigung und der Erfahrung der in den Gerichtshof gewählten Richter, sodass in jeder
 Abteilung eine angemessene Mischung von Fachwissen auf dem Gebiet des Strafund des Strafverfahrensrechts sowie des Völkerrechts vorhanden ist. Die Hauptverfahrensabteilung und die Vorverfahrensabteilung sollen überwiegend aus Richtern
 mit Erfahrung auf dem Gebiet der Verhandlung von Strafsachen bestehen.
+
+26
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 2. a)
+
+0.312.1
 
 Die richterlichen Aufgaben des Gerichtshofs werden in jeder Abteilung von
 Kammern wahrgenommen.
@@ -1458,12 +1475,6 @@ dieser Abteilung aus. Dieser Artikel schliesst jedoch die zeitweilige Zuteilung 
 Richtern der Hauptverfahrensabteilung zur Vorverfahrensabteilung oder umgekehrt
 nicht aus, wenn das Präsidium dies im Interesse der wirksamen Erledigung der beim
 Gerichtshof anfallenden Arbeit für erforderlich hält; allerdings darf ein Richter, der
-26
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 am Vorverfahren in einer Sache mitgewirkt hat, unter keinen Umständen der Hauptverfahrenskammer angehören, die in dieser Sache verhandelt.
 Art. 40
 
@@ -1481,6 +1492,13 @@ Freistellung und Ausschluss von Richtern
 1. Das Präsidium kann einen Richter auf dessen Ersuchen in Übereinstimmung mit
 der Verfahrens- und Beweisordnung von der Wahrnehmung einer Aufgabe nach
 diesem Statut freistellen.
+
+27
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. a)
 
 Ein Richter nimmt an einer Sache nicht teil, wenn aus irgendeinem Grund
@@ -1511,13 +1529,6 @@ Anklagebehörde
 Gerichtsbarkeit des Gerichtshofs unterliegende Verbrechen entgegenzunehmen und
 zu prüfen sowie die Ermittlungen durchzuführen und vor dem Gerichtshof die Anklage zu vertreten. Ein Mitglied der Anklagebehörde darf Weisungen von einer
 Stelle ausserhalb des Gerichtshofs weder einholen noch befolgen.
-
-27
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 2. Der Ankläger ist Leiter der Anklagebehörde. Er besitzt die volle Dienstaufsicht
 über Führung und Verwaltung der Behörde einschliesslich ihres Personals, ihrer
 Einrichtungen und sonstigen Mittel. Dem Ankläger stehen ein oder mehrere Stellvertretende Ankläger zur Seite, die zur Ausführung aller Handlungen befugt sind,
@@ -1531,6 +1542,13 @@ Ankläger werden in derselben Weise aus einer vom Ankläger vorgelegten Kandidat
 Stelle eines Stellvertretenden Anklägers. Sofern nicht zum Zeitpunkt ihrer Wahl eine
 kürzere Amtszeit beschlossen wird, werden der Ankläger und die Stellvertretenden
 Ankläger für die Dauer von neun Jahren gewählt; ihre Wiederwahl ist nicht zulässig.
+
+28
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 5. Weder der Ankläger noch die Stellvertretenden Ankläger dürfen eine Tätigkeit
 ausüben, die sich auf ihre Aufgaben bei der Strafverfolgung auswirken oder das
 Vertrauen in ihre Unabhängigkeit beeinträchtigen könnte. Sie dürfen sich keiner
@@ -1556,14 +1574,7 @@ darauf, zu der Angelegenheit Stellung zu nehmen.
 9. Der Ankläger ernennt Berater mit juristischen Fachkenntnissen auf bestimmten
 Gebieten, insbesondere, jedoch nicht ausschliesslich, auf dem Gebiet der sexuellen
 und geschlechtsspezifischen Gewalt sowie der Gewalt gegen Kinder.
-
-28
-
-Römer Statut des Internationalen Strafgerichtshofs
-
 Art. 43
-
-0.312.1
 
 Kanzlei
 
@@ -1576,6 +1587,13 @@ fliessend sprechen.
 4. Die Richter wählen den Kanzler in geheimer Abstimmung mit absoluter Mehrheit
 unter Berücksichtigung etwaiger Empfehlungen der Versammlung der Vertragsstaaten. Bei Bedarf wählen die Richter auf Empfehlung des Kanzlers in derselben
 Weise einen Stellvertretenden Kanzler.
+
+29
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 5. Der Kanzler wird für die Dauer von fünf Jahren gewählt; seine einmalige Wiederwahl ist zulässig; er übt sein Amt hauptamtlich aus. Der Stellvertretende Kanzler
 wird für die Dauer von fünf Jahren oder für eine von den Richtern mit absoluter
 Mehrheit beschlossene kürzere Zeit gewählt; er kann auch mit der Massgabe gewählt werden, dass er sein Amt nach Bedarf ausübt.
@@ -1598,12 +1616,6 @@ und berücksichtigen sinngemäss die in Artikel 36 Absatz 8 enthaltenen Kriterie
 Personalstatut vor, das die Bedingungen für die Ernennung, Besoldung und Entlassung des Personals des Gerichtshofs enthält. Das Personalstatut wird von der Versammlung der Vertragsstaaten genehmigt.
 4. In Ausnahmefällen kann der Gerichtshof die Fachkenntnisse von Personal heranziehen, das ihm von Vertragsstaaten, von zwischenstaatlichen oder nichtstaatlichen
 Organisationen unentgeltlich zur Verfügung gestellt wird, um ein Organ des Gerichtshofs bei seiner Arbeit zu unterstützen. Der Ankläger kann ein solches Angebot
-29
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 im Namen der Anklagebehörde annehmen. Dieses Personal wird in Übereinstimmung mit Richtlinien beschäftigt, die von der Versammlung der Vertragsstaaten
 aufzustellen sind.
 Art. 45
@@ -1620,6 +1632,13 @@ Amtsenthebung
 1. Ein Richter, der Ankläger, ein Stellvertretender Ankläger, der Kanzler oder der
 Stellvertretende Kanzler wird durch einen entsprechenden Beschluss nach Absatz 2
 seines Amtes enthoben, wenn er
+
+30
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 a)
 
 wie in der Verfahrens- und Beweisordnung festgelegt, nachweislich eine
@@ -1657,15 +1676,7 @@ Art. 47
 
 Disziplinarmassnahmen
 
-Gegen einen Richter, Ankläger, Stellvertretenden Ankläger, Kanzler oder Stellvertretenden Kanzler, der eine weniger schwere Verfehlung als die in Artikel 46 Ab-
-
-30
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-satz 1 genannte begangen hat, werden in Übereinstimmung mit der Verfahrens- und
+Gegen einen Richter, Ankläger, Stellvertretenden Ankläger, Kanzler oder Stellvertretenden Kanzler, der eine weniger schwere Verfehlung als die in Artikel 46 Absatz 1 genannte begangen hat, werden in Übereinstimmung mit der Verfahrens- und
 Beweisordnung Disziplinarmassnahmen ergriffen.
 Art. 48
 
@@ -1676,6 +1687,13 @@ Vorrechte und Immunitäten
 diese die gleichen Vorrechte und Immunitäten wie Chefs diplomatischer Missionen;
 nach Ablauf ihrer Amtszeit wird ihnen weiterhin Immunität von der Gerichtsbarkeit
 in Bezug auf ihre in amtlicher Eigenschaft vorgenommenen Handlungen, einschliesslich ihrer mündlichen oder schriftlichen Äusserungen, gewährt.
+
+31
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 3. Der Stellvertretende Kanzler, das Personal der Anklagebehörde und das Personal
 der Kanzlei geniessen in Übereinstimmung mit dem Übereinkommen über die
 Vorrechte und Immunitäten des Gerichtshofs die zur Erfüllung ihrer Aufgaben
@@ -1716,13 +1734,6 @@ Amts- und Arbeitssprachen
 
 1. Die Amtssprachen des Gerichtshofs sind Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch. Die Urteile des Gerichtshofs sowie sonstige Entscheidungen zur Regelung grundlegender Fragen, die beim Gerichtshof anhängig sind,
 werden in den Amtssprachen veröffentlicht. Das Präsidium entscheidet in Übereinstimmung mit den durch die Verfahrens- und Beweisordnung festgelegten Kriterien,
-
-31
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 welche Entscheidungen als Entscheidungen zur Regelung grundlegender Fragen im
 Sinne dieses Absatzes angesehen werden können.
 2. Die Arbeitssprachen des Gerichtshofs sind Englisch und Französisch. Die Verfahrens- und Beweisordnung bestimmt die Fälle, in denen andere Amtssprachen als
@@ -1736,6 +1747,12 @@ Verfahrens- und Beweisordnung
 
 1. Die Verfahrens- und Beweisordnung tritt nach ihrer Annahme durch zwei Drittel
 der Mitglieder der Versammlung der Vertragsstaaten in Kraft.
+32
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 2. Änderungen der Verfahrens- und Beweisordnung können
 a)
 
@@ -1769,15 +1786,15 @@ Geschäftsordnung des Gerichtshofs
 und aller Änderungen zu konsultieren.
 3. Sofern die Richter nichts anderes beschliessen, treten die Geschäftsordnung und
 alle Änderungen mit ihrer jeweiligen Annahme in Kraft. Unmittelbar nach ihrer
-32
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 Annahme werden sie den Vertragsstaaten zur Stellungnahme zugeleitet. Liegen
 binnen sechs Monaten keine Einwände seitens der Mehrheit der Vertragsstaaten vor,
 so bleiben sie in Kraft.
+
+33
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Teil 5: Ermittlungen und Strafverfolgung
 Art. 53
@@ -1833,19 +1850,19 @@ b)
 
 Darüber hinaus kann die Vorverfahrenskammer aus eigener Initiative eine
 Entscheidung des Anklägers, nicht weiter vorzugehen, nachprüfen, wenn
+diese ausschliesslich auf Absatz 1 Buchstabe c oder Absatz 2 Buchstabe c
+beruht. In diesem Fall wird die Entscheidung des Anklägers nur dann wirksam, wenn sie von der Vorverfahrenskammer bestätigt wird.
 
 19
 
+34
+
 D, A: Ladung
 
-33
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-diese ausschliesslich auf Absatz 1 Buchstabe c oder Absatz 2 Buchstabe c
-beruht. In diesem Fall wird die Entscheidung des Anklägers nur dann wirksam, wenn sie von der Vorverfahrenskammer bestätigt wird.
 4. Der Ankläger kann eine Entscheidung über die Einleitung der Ermittlungen oder
 der Strafverfolgung auf der Grundlage neuer Tatsachen oder Informationen jederzeit
 überprüfen.
@@ -1885,8 +1902,6 @@ Absatz 3 Buchstabe d.
 
 20
 
-34
-
 a)
 
 Beweismittel sammeln und prüfen,
@@ -1908,17 +1923,17 @@ alle diesem Statut nicht entgegenstehenden Abmachungen und Übereinkünfte einge
 e)
 
 einwilligen, in keiner Phase des Verfahrens Dokumente oder Informationen
-offen zu legen, die er unter der Bedingung der Vertraulichkeit und aus-
+offen zu legen, die er unter der Bedingung der Vertraulichkeit und ausschliesslich zum Zweck der Erlangung neuer Beweismittel erhält, sofern
+nicht der Informant sein Einverständnis erklärt, und
 
 D, A: vernehmen
 
-Römer Statut des Internationalen Strafgerichtshofs
+35
 
 0.312.1
-
-schliesslich zum Zweck der Erlangung neuer Beweismittel erhält, sofern
-nicht der Informant sein Einverständnis erklärt, und
 f)
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 die notwendigen Massnahmen zur Gewährleistung der Vertraulichkeit von
 Informationen, des Schutzes einer Person oder der Beweissicherung treffen
@@ -1936,7 +1951,8 @@ schuldig zu bekennen;
 
 b)
 
-darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden;
+darf eine Person nicht Zwang, Nötigung oder Drohung, Folter oder einer anderen Form grausamer, unmenschlicher oder erniedrigender Behandlung
+oder Strafe unterworfen werden;
 
 c)
 
@@ -1956,6 +1972,9 @@ einem Ersuchen nach Teil 9 unmittelbar bevor, so hat sie ausserdem folgende Rech
 22
 23
 24
+25
+
+36
 
 a)
 
@@ -1969,10 +1988,10 @@ von Schuld oder Unschuld in Betracht gezogen wird;
 
 c)
 
-das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers, wenn
-dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel zur
-Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger
-unentgeltlich zu bestellen, und
+das Recht, sich durch einen Verteidiger ihrer Wahl verteidigen zu lassen
+oder, falls sie keinen Verteidiger hat, auf Bestellung eines Verteidigers,
+wenn dies im Interesse der Rechtspflege erforderlich ist; fehlen ihr die Mittel
+zur Bezahlung eines Verteidigers, so ist ihr in einem solchen Fall ein Verteidiger unentgeltlich zu bestellen, und
 
 d)
 
@@ -1983,13 +2002,13 @@ D, A: Vernehmung
 D, A: Vernehmung
 D, A: Vernehmung
 D, A: Vernehmung
+D, A: vernommen
 
-35
+Römer Statut des Internationalen Strafgerichtshofs
 
-0.312.1
 Art. 56
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+0.312.1
 
 Rolle der Vorverfahrenskammer bei einer einmaligen Gelegenheit
 zu Ermittlungsmassnahmen
@@ -2015,6 +2034,11 @@ sachdienlichen Informationen zur Verfügung, damit sie in der Angelegenheit
 gehört werden kann.
 
 2. Die in Absatz 1 Buchstabe b genannten Massnahmen können Folgendes umfassen:
+
+26
+27
+28
+
 a)
 
 die Abgabe von Empfehlungen oder Anordnungen betreffend die anzuwendenden Verfahren;
@@ -2045,33 +2069,26 @@ f)
 
 das Ergreifen etwaiger anderer zur Sammlung oder Sicherung von Beweismitteln erforderlicher Massnahmen.
 
-3. a)
-
-Hat der Ankläger keine Massnahmen nach diesem Artikel beantragt, ist die
-Vorverfahrenskammer jedoch der Auffassung, dass es solcher Massnahmen
-bedarf, um Beweismittel zu sichern, die sie für die Verteidigung im Haupt-
-
-25
-26
-27
-28
-
-36
-
-D, A: vernommen
 D, A: Ladung
 D, A: Ladung
 D, A: Vernehmung
 
-Römer Statut des Internationalen Strafgerichtshofs
+37
 
 0.312.1
 
-verfahren als wesentlich erachtet, so konsultiert sie den Ankläger bezüglich
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+3. a)
+
+Hat der Ankläger keine Massnahmen nach diesem Artikel beantragt, ist die
+Vorverfahrenskammer jedoch der Auffassung, dass es solcher Massnahmen
+bedarf, um Beweismittel zu sichern, die sie für die Verteidigung im Hauptverfahren als wesentlich erachtet, so konsultiert sie den Ankläger bezüglich
 der Frage, ob er diese Massnahmen aus gutem Grund nicht beantragt hat.
 Gelangt die Vorverfahrenskammer auf Grund der Konsultation zu dem
 Schluss, dass die Nichtbeantragung dieser Massnahmen durch den Ankläger
 nicht gerechtfertigt ist, so kann die Vorverfahrenskammer diese Massnahmen aus eigener Initiative ergreifen.
+
 b)
 
 Der Ankläger kann gegen die Entscheidung der Vorverfahrenskammer, nach
@@ -2102,6 +2119,8 @@ Verfahrens- und Beweisordnung oder durch Stimmenmehrheit der Vorverfahrenskammer
 29
 30
 
+38
+
 a)
 
 auf Antrag des Anklägers die für die Zwecke der Ermittlungen erforderlichen Anordnungen und Befehle erlassen;
@@ -2120,23 +2139,21 @@ ihrer Privatsphäre, die Sicherung von Beweismitteln, den Schutz der festgenomme
 den Schutz von Informationen, welche die nationale Sicherheit betreffen,
 Sorge tragen;
 
-d)
-
-den Ankläger ermächtigen, bestimmte Ermittlungsmassnahmen im Hoheitsgebiet eines Vertragsstaats vorzunehmen, ohne sich der Zusammenarbeit
-
 D, A: Ladung
 D, A: Ladung
 
-37
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+d)
 
+den Ankläger ermächtigen, bestimmte Ermittlungsmassnahmen im Hoheitsgebiet eines Vertragsstaats vorzunehmen, ohne sich der Zusammenarbeit
 dieses Staates nach Teil 9 versichert zu haben, wenn die Vorverfahrenskammer, nach Möglichkeit unter Berücksichtigung der Auffassungen
 des betreffenden Staates, in dieser Sache entschieden hat, dass der Staat eindeutig nicht in der Lage ist, ein Ersuchen um Zusammenarbeit nach Teil 9
 zu erledigen, weil keine zuständige Behörde beziehungsweise kein zuständiger Teil seines Justizsystems für die Erledigung eines solchen Ersuchens zur
 Verfügung steht;
+
 e)
 
 die Staaten nach Artikel 93 Absatz 1 Buchstabe k um ihre Zusammenarbeit
@@ -2172,8 +2189,6 @@ gleichen Umständen ergibt.
 31
 32
 
-38
-
 a)
 
 den Namen der Person und alle anderen sachdienlichen Angaben zu ihrer
@@ -2190,9 +2205,11 @@ eine knappe Darstellung des Sachverhalts, der angeblich die Tatbestandsmerkmale 
 D, A: Ladung
 D, A: Ladung
 
-Römer Statut des Internationalen Strafgerichtshofs
+39
 
 0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 d)
 
@@ -2256,18 +2273,19 @@ Die Vorladung37 ist der Person zuzustellen.
 36
 37
 
+40
+
 D, A: lädt
 D, A: Ladung
 D, A: Ladung
 D, A: Ladung
 D, A: Ladung
 
-39
+Römer Statut des Internationalen Strafgerichtshofs
 
-0.312.1
 Art. 59
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+0.312.1
 
 Festnahmeverfahren im Gewahrsamsstaat
 
@@ -2316,13 +2334,13 @@ zu beantragen.
 
 38
 
-40
-
 D, A: Ladung
 
-Römer Statut des Internationalen Strafgerichtshofs
+41
 
 0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 2. Eine Person, gegen die ein Haftbefehl ergangen ist, kann ihre vorläufige Haftentlassung bis zum Hauptverfahren beantragen. Liegen nach Überzeugung der
 Vorverfahrenskammer die in Artikel 58 Absatz 1 genannten Voraussetzungen vor,
@@ -2370,6 +2388,8 @@ liegt.
 44
 45
 
+42
+
 A: Anwendung gelinderer Mittel
 A: Anwendung gelinderer Mittel
 A: Anwendung gelinderer Mittel
@@ -2378,11 +2398,9 @@ A: Beschuldigten
 A: Beschuldigte
 A. Beschuldigte
 
-41
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 3. Innerhalb einer angemessenen Frist vor der mündlichen Verhandlung
 a)
@@ -2433,8 +2451,6 @@ Grundlage ihrer Feststellungen
 51
 52
 
-42
-
 a)
 
 bestätigt die Vorverfahrenskammer diejenigen Anklagepunkte, bezüglich
@@ -2455,11 +2471,12 @@ A: Beschuldigte
 A: Beschuldigte
 A: Beschuldigte
 
-Römer Statut des Internationalen Strafgerichtshofs
-
-c)
+43
 
 0.312.1
+c)
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 vertagt die Vorverfahrenskammer die mündliche Verhandlung und ersucht
 den Ankläger zu erwägen,
@@ -2498,16 +2515,15 @@ Verhandlung in Anwesenheit des Angeklagten
 Verhandlung, so kann die Hauptverfahrenskammer ihn entfernen lassen und sorgt
 dann dafür, dass er von ausserhalb des Gerichtssaals die Verhandlung verfolgen und
 seinem Rechtsbeistand Weisungen erteilen kann, bei Bedarf mit Hilfe von Kommunikationstechnologie. Diese Massnahmen werden nur in Ausnahmefällen, nachdem
-
-43
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 sich andere vertretbare Alternativen als unzulänglich erwiesen haben, und nur für
 die unbedingt notwendige Dauer getroffen.
+44
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 64
+
+0.312.1
 
 Aufgaben und Befugnisse der Hauptverfahrenskammer
 
@@ -2537,9 +2553,6 @@ Hauptverfahrenskammer Vorfragen an die Vorverfahrenskammer oder, im Bedarfsfall,
 5. Nach Benachrichtigung der Parteien kann die Hauptverfahrenskammer gegebenenfalls verfügen, dass Verhandlungen über Anklagen, die gegen mehrere Angeklagte erhoben worden sind, verbunden oder getrennt werden.
 6. In Wahrnehmung ihrer Aufgaben vor oder während der Hauptverhandlung kann
 die Hauptverfahrenskammer, soweit erforderlich,
-
-44
-
 a)
 
 alle in Artikel 61 Absatz 11 genannten Aufgaben der Vorverfahrenskammer
@@ -2566,9 +2579,11 @@ f)
 
 alle sonstigen Angelegenheiten entscheiden, die von Belang sind.
 
-Römer Statut des Internationalen Strafgerichtshofs
+45
 
 0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 7. Die Verhandlung ist öffentlich. Die Hauptverfahrenskammer kann jedoch feststellen, dass auf Grund besonderer Umstände bestimmte Teile der Verhandlung für
 die in Artikel 68 genannten Zwecke oder zum Schutz vertraulicher oder schutzwürdiger Informationen, die im Zuge der Beweiserhebung vorgelegt werden, unter
@@ -2624,11 +2639,11 @@ Ankläger oder vom Angeklagten beigebracht werden.
 2. Ist die Hauptverfahrenskammer davon überzeugt, dass die in Absatz 1 genannten
 Umstände erwiesen sind, so erachtet sie den gesamten Tatbestand des Verbrechens,
 auf das sich das Geständnis bezieht, als durch das Geständnis und etwaige zusätzlich
-45
+46
+
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 beigebrachte Beweismittel erwiesen; sie kann den Angeklagten wegen dieses
 Verbrechens verurteilen.
@@ -2664,9 +2679,6 @@ Rechte des Angeklagten
 
 1. Der Angeklagte hat Anspruch darauf, dass über die gegen ihn erhobene Anklage
 öffentlich nach Massgabe dieses Statuts und in billiger Weise unparteiisch verhandelt wird; ausserdem hat er in gleicher Weise Anspruch auf folgende Mindestgarantien:
-
-46
-
 a)
 
 Er ist unverzüglich und im Einzelnen in einer Sprache, die er vollständig
@@ -2682,19 +2694,21 @@ c)
 
 es muss ohne unangemessene Verzögerung ein Urteil gegen ihn ergehen,
 
-d)
-
-vorbehaltlich des Artikels 63 Absatz 2 muss er bei der Verhandlung anwesend sein und sich selbst verteidigen dürfen oder durch einen Verteidiger
-
-Römer Statut des Internationalen Strafgerichtshofs
+47
 
 0.312.1
 
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+d)
+
+vorbehaltlich des Artikels 63 Absatz 2 muss er bei der Verhandlung anwesend sein und sich selbst verteidigen dürfen oder durch einen Verteidiger
 seiner Wahl verteidigen lassen; falls er keinen Verteidiger hat, ist er über das
 Recht, einen Verteidiger in Anspruch zu nehmen, zu unterrichten; ihm ist
 vom Gerichtshof ein Verteidiger beizuordnen, wenn dies im Interesse der
 Rechtspflege erforderlich ist, und zwar unentgeltlich, wenn ihm die Mittel
 zur Bezahlung eines Verteidigers fehlen,
+
 e)
 
 er darf Fragen an die Belastungszeugen stellen oder stellen lassen und das
@@ -2736,19 +2750,20 @@ körperlichen und seelischen Wohles, der Würde und der Privatsphäre der Opfer 
 Zeugen. Dabei zieht der Gerichtshof alle massgeblichen Umstände in Betracht,
 namentlich Alter, Geschlecht im Sinne des Artikels 7 Absatz 3 und Gesundheitszustand sowie die Art des Verbrechens, insbesondere, jedoch nicht ausschliesslich,
 soweit es mit sexueller oder geschlechtsspezifischer Gewalt oder Gewalt gegen
-Kinder zusammenhängt. Der Ankläger trifft diese Massnahmen insbesondere während der Ermittlungen und der Strafverfolgung solcher Verbrechen. Diese Massnahmen dürfen die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit
-des Verfahrens nicht beeinträchtigen oder damit unvereinbar sein.
+Kinder zusammenhängt. Der Ankläger trifft diese Massnahmen insbesondere während der Ermittlungen und der Strafverfolgung solcher Verbrechen. Diese Mass-
 
 53
 
+48
+
 D, A: Vernehmung
 
-47
+Römer Statut des Internationalen Strafgerichtshofs
 
 0.312.1
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
+nahmen dürfen die Rechte des Angeklagten sowie die Fairness und Unparteilichkeit
+des Verfahrens nicht beeinträchtigen oder damit unvereinbar sein.
 2. Als Ausnahme vom Grundsatz der öffentlichen Verhandlung nach Artikel 67
 können die Kammern des Gerichtshofs zum Schutz der Opfer und Zeugen oder des
 Angeklagten einen Teil des Verfahrens unter Ausschluss der Öffentlichkeit führen
@@ -2787,15 +2802,14 @@ Video- oder Audiotechnik direkt übertragene (mündliche) oder aufgezeichnete
 Zeugnis eines Zeugen sowie die Vorlage von Schriftstücken oder schriftlichen
 Wortprotokollen gestatten. Diese Massnahmen dürfen die Rechte des Angeklagten
 nicht beeinträchtigen oder mit ihnen unvereinbar sein.
-3. Die Parteien können in Übereinstimmung mit Artikel 64 die Beweismittel beibringen, die für die Sache erheblich sind. Der Gerichtshof ist befugt, die Beibrin-
 
-48
-
-Römer Statut des Internationalen Strafgerichtshofs
+49
 
 0.312.1
 
-gung sämtlicher Beweismittel zu verlangen, die er für die Wahrheitsfindung für
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+3. Die Parteien können in Übereinstimmung mit Artikel 64 die Beweismittel beibringen, die für die Sache erheblich sind. Der Gerichtshof ist befugt, die Beibringung sämtlicher Beweismittel zu verlangen, die er für die Wahrheitsfindung für
 erforderlich hält.
 4. Der Gerichtshof kann in Übereinstimmung mit der Verfahrens- und Beweisordnung über die Erheblichkeit oder Zulässigkeit jedes Beweismittels entscheiden,
 wobei er unter anderem die Beweiskraft des Beweismittels und alle Nachteile in
@@ -2827,6 +2841,8 @@ Straftaten gegen die Rechtspflege
 
 54
 
+50
+
 a)
 
 Falschaussage54, wenn nach Artikel 69 Absatz 1 die Verpflichtung bestand,
@@ -2848,19 +2864,18 @@ Behinderung oder Einschüchterung eines Bediensteten des Gerichtshofs oder
 Beeinflussung desselben durch Vorteilsgewährung mit dem Ziel, ihn zu
 zwingen oder zu veranlassen, seine Pflichten gar nicht oder nicht ordnungsgemäss wahrzunehmen;
 
+A: falsche Beweisaussage
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 e)
 
 Vergeltungsmassnahmen gegen einen Bediensteten des Gerichtshofs wegen
 von ihm oder einem anderen Bediensteten wahrgenommener Pflichten;
 
-A: falsche Beweisaussage
-
-49
-
-0.312.1
 f)
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Forderung oder Annahme einer Bestechung durch einen Bediensteten des
 Gerichtshofs im Zusammenhang mit seinen Dienstpflichten.
@@ -2905,16 +2920,17 @@ in den Geltungsbereich des Artikels 56 Absätze 2 und 3, des Artikels 61 Absatz 
 des Artikels 64 Absatz 3, des Artikels 67 Absatz 2, des Artikels 68 Absatz 6, des
 Artikels 87 Absatz 6 und des Artikels 93 fallen, sowie die Fälle, die in einem sonstigen Verfahrensabschnitt auftreten, in dem sich die Frage einer solchen Offenlegung
 stellen kann.
+
+51
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Dieser Artikel findet auch Anwendung, wenn eine Person, die zur Beibringung
 von Informationen oder Beweismitteln aufgefordert wurde, diese verweigert oder
 die Angelegenheit aus dem Grund an den Staat verwiesen hat, dass eine Offenlegung
 die nationalen Sicherheitsinteressen dieses Staates beeinträchtigen würde, und der
-50
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 betreffende Staat bestätigt, dass eine Offenlegung seiner Auffassung nach seine
 nationalen Sicherheitsinteressen beeinträchtigen würde.
 3. Dieser Artikel lässt die Erfordernisse der Vertraulichkeit nach Artikel 54 Absatz 3 Buchstaben e und f und die Anwendung des Artikels 73 unberührt.
@@ -2940,7 +2956,8 @@ Staat erlangt werden könnten oder wurden,
 
 c)
 
-Erlangung der Informationen oder Beweismittel von einer anderen Stelle oder in anderer Form oder
+Erlangung der Informationen oder Beweismittel von einer anderen Stelle
+oder in anderer Form oder
 
 d)
 
@@ -2957,17 +2974,18 @@ beeinträchtigt werden, so teilt er dem Ankläger oder dem Gerichtshof die konkr
 Gründe für seine Entscheidung mit, sofern nicht die konkrete Darlegung der Gründe
 selbst zwangsläufig zu einer Beeinträchtigung der nationalen Sicherheitsinteressen
 dieses Staates führen würde.
+
+52
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 7. Danach kann der Gerichtshof, sofern er entscheidet, dass die Beweismittel erheblich und für den Nachweis der Schuld oder Unschuld des Angeklagten erforderlich
 sind, folgende Massnahmen ergreifen:
 a)
 
 Wird die Offenlegung der Informationen oder der Unterlage auf Grund eines Ersuchens um Zusammenarbeit nach Teil 9 oder unter den in Absatz 2 beschriebenen Umständen verlangt und hat der Staat den in Artikel 93
-51
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Absatz 4 genannten Ablehnungsgrund geltend gemacht, so kann der Gerichtshof,
 i) bevor er zu einem in Absatz 7 Buchstabe a Ziffer ii genannten Schluss
 gelangt, um weitere Konsultationen zur Prüfung der Darlegungen des
@@ -2978,14 +2996,16 @@ der Gründe für seinen Schluss in Übereinstimmung mit Artikel 87 Absatz 7 verw
 iii) im Verfahren gegen den Angeklagten hinsichtlich des Erwiesenseins
 oder Nichterwiesenseins einer Tatsache die Schlüsse ziehen, die unter
 den Umständen angebracht erscheinen, oder
-b)
 
-Art. 73
+b)
 
 unter allen anderen Umständen
 i) die Offenlegung anordnen oder,
 ii) soweit er die Offenlegung nicht anordnet, im Verfahren gegen den Angeklagten hinsichtlich des Erwiesenseins oder Nichterwiesenseins einer
 Tatsache die Schlüsse ziehen, die unter den Umständen angebracht erscheinen.
+
+Art. 73
+
 Informationen oder Unterlagen von Dritten
 
 Wird ein Vertragsstaat vom Gerichtshof ersucht, Unterlagen oder Informationen zur
@@ -2997,7 +3017,13 @@ zu regeln. Ist der Urheber kein Vertragsstaat und verweigert er die Zustimmung z
 Offenlegung, so teilt der ersuchte Staat dem Gerichtshof mit, dass er wegen einer
 gegenüber dem Urheber zuvor eingegangenen Verpflichtung zur Geheimhaltung
 nicht in der Lage ist, die Unterlagen oder Informationen zur Verfügung zu stellen.
+
+53
+
+0.312.1
 Art. 74
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Anforderungen an das Urteil
 
@@ -3006,13 +3032,6 @@ und während der gesamten Dauer ihrer Beratungen anwesend. Das Präsidium kann
 fallweise, soweit verfügbar, einen oder mehrere Ersatzrichter bestimmen, die der
 Verhandlung in jeder Phase beiwohnen und an die Stelle eines Mitglieds der Hauptverfahrenskammer treten, wenn dieses nicht in der Lage ist, weiter anwesend zu
 sein.
-
-52
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 2. Das Urteil der Hauptverfahrenskammer gründet sich auf ihre Beweiswürdigung
 und das gesamte Verfahren. Das Urteil darf nicht über die in der Anklage dargestellten Tatsachen und Umstände und etwaige Änderungen der Anklage hinausgehen. Der Gerichtshof darf seinem Urteil lediglich die Beweismittel zu Grunde
 legen, die während der Verhandlung beigebracht und vor ihm erörtert wurden.
@@ -3040,18 +3059,20 @@ Gegebenenfalls kann der Gerichtshof anordnen, dass die zuerkannte Wiedergutmachu
 3. Vor Erlass einer Anordnung nach diesem Artikel kann der Gerichtshof zu Eingaben seitens oder zu Gunsten des Verurteilten, der Opfer, anderer interessierter
 Personen oder interessierter Staaten auffordern, die er berücksichtigt.
 4. In Wahrnehmung seiner Befugnis nach diesem Artikel kann der Gerichtshof,
-nachdem eine Person wegen eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens verurteilt worden ist, entscheiden, ob es notwendig ist, Massnahmen nach Artikel 93 Absatz 1 treffen zu lassen, um eine von ihm nach dem vorliegenden Artikel erlassene Anordnung in Kraft zu setzen.
+nachdem eine Person wegen eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens verurteilt worden ist, entscheiden, ob es notwendig ist, Massnah-
+
+54
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
+men nach Artikel 93 Absatz 1 treffen zu lassen, um eine von ihm nach dem vorliegenden Artikel erlassene Anordnung in Kraft zu setzen.
 5. Ein Vertragsstaat setzt eine nach diesem Artikel ergangene Entscheidung in
 Kraft, als fände Artikel 109 auf diesen Artikel Anwendung.
 6. Dieser Artikel ist nicht so auszulegen, als beeinträchtige er die Rechte der Opfer
 nach einzelstaatlichem Recht oder nach dem Völkerrecht.
-
-53
-
-0.312.1
 Art. 76
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Strafspruch
 
@@ -3099,7 +3120,12 @@ die Einziehung des Erlöses, des Eigentums und der Vermögensgegenstände,
 die unmittelbar oder mittelbar aus diesem Verbrechen stammen, unbeschadet
 der Rechte gutgläubiger Dritter.
 
+55
+
+0.312.1
 Art. 78
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Festsetzung der Strafe
 
@@ -3107,13 +3133,6 @@ Festsetzung der Strafe
 Verbrechens und die persönlichen Verhältnisse des Verurteilten.
 2. Bei der Verhängung einer Freiheitsstrafe rechnet der Gerichtshof die auf Grund
 seiner Anordnung zuvor in Haft verbrachte Zeit an. Der Gerichtshof kann alle sonst
-
-54
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 im Zusammenhang mit dem Verhalten, das dem Verbrechen zu Grunde liegt, in Haft
 verbrachten Zeiten anrechnen.
 3. Ist eine Person mehr als eines Verbrechens für schuldig befunden worden, so
@@ -3148,10 +3167,16 @@ Berufung gegen Frei- oder Schuldspruch oder gegen den Strafspruch
 1. Gegen ein Urteil nach Artikel 74 kann in Übereinstimmung mit der Verfahrensund Beweisordnung wie folgt Berufung eingelegt werden:
 a)
 
+56
+
 Der Ankläger kann aus einem der folgenden Gründe Berufung einlegen:
 i) Verfahrensfehler,
 ii) fehlerhafte Tatsachenfeststellung oder
 iii) fehlerhafte Rechtsanwendung.
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
 
 b)
 
@@ -3160,14 +3185,8 @@ folgenden Gründe Berufung einlegen:
 i) Verfahrensfehler,
 ii) fehlerhafte Tatsachenfeststellung,
 iii) fehlerhafte Rechtsanwendung oder
-
-55
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 iv) jeder andere Grund, der die Fairness oder Verlässlichkeit des Verfahrens oder des Urteils beeinträchtigt.
+
 2. a)
 
 Gegen den Strafspruch kann der Ankläger oder der Verurteilte in Übereinstimmung mit der Verfahrens- und Beweisordnung wegen der Unverhältnismässigkeit zwischen Verbrechen und Strafmass Berufung einlegen.
@@ -3209,14 +3228,17 @@ ii) gegen eine Entscheidung der Hauptverfahrenskammer nach Buchstabe c Ziffer i 
 4. Vorbehaltlich des Absatzes 3 Buchstaben a und b wird die Vollstreckung des
 Urteils beziehungsweise der Strafe während der zulässigen Berufungsfrist und für
 die Dauer des Berufungsverfahrens ausgesetzt.
+
+57
+
+0.312.1
 Art. 82
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Beschwerde gegen sonstige Entscheidungen
 
 1. Jede der Parteien kann in Übereinstimmung mit der Verfahrens- und Beweisordnung gegen jede der nachstehenden Entscheidungen Beschwerde einlegen:
-
-56
-
 a)
 
 eine Entscheidung betreffend die Gerichtsbarkeit oder Zulässigkeit;
@@ -3225,10 +3247,6 @@ b)
 
 eine Entscheidung, mit der die Haftentlassung der Person, gegen die sich die
 Ermittlungen oder die Strafverfolgung richten, gewährt beziehungsweise abgelehnt wird;
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 c)
 
@@ -3267,6 +3285,13 @@ b)
 eine neue Verhandlung vor einer anderen Hauptverfahrenskammer anordnen.
 
 Zu diesem Zweck kann die Berufungskammer eine Tatsachenfrage an die ursprüngliche Hauptverfahrenskammer zur Entscheidung und entsprechenden Berichterstattung zurückverweisen, oder sie kann selbst Beweis erheben, um die Frage zu entscheiden. Wenn nur der Verurteilte oder zu seinen Gunsten der Ankläger Berufung
+
+58
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 gegen das Urteil oder den Strafspruch eingelegt hat, kann das Urteil oder der Strafspruch nicht zum Nachteil des Verurteilten abgeändert werden.
 3. Stellt die Berufungskammer bei einer Berufung gegen den Strafspruch fest, dass
 das Strafmass in keinem Verhältnis zum Verbrechen steht, so kann sie das Strafmass
@@ -3274,13 +3299,6 @@ in Übereinstimmung mit Teil 7 abändern.
 4. Das Urteil der Berufungskammer ergeht mit der Stimmenmehrheit der Richter; es
 wird in öffentlicher Sitzung verkündet. Das Urteil enthält eine Urteilsbegründung.
 Besteht keine Einstimmigkeit, so enthält das Urteil die Auffassungen der Mehrheit
-
-57
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 und die der Minderheit, doch können die Richter auch persönliche oder abweichende
 Meinungen zu Rechtsfragen abgeben.
 5. Die Berufungskammer kann ihr Urteil in Abwesenheit des Freigesprochenen oder
@@ -3329,7 +3347,12 @@ c)
 selbst die Zuständigkeit für die Angelegenheit behalten,
 
 mit dem Ziel, nach Anhörung der Parteien in einer der Verfahrens- und Beweisordnung entsprechenden Weise zu entscheiden, ob das Urteil revidiert werden soll.
+59
+
+0.312.1
 Art. 85
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Entschädigung an Festgenommene oder Verurteilte
 
@@ -3337,12 +3360,6 @@ Entschädigung an Festgenommene oder Verurteilte
 einen Anspruch auf Entschädigung.
 2. Ist jemand wegen einer strafbaren Handlung rechtskräftig verurteilt und ist das
 Urteil später aufgehoben worden, weil eine neue oder neu bekannt gewordene Tatsache schlüssig beweist, dass ein Fehlurteil vorlag, so ist derjenige, der auf Grund
-58
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 eines solchen Urteils eine Strafe verbüsst hat, nach rechtlichen Vorschriften zu
 entschädigen, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekannt
 werden der betreffenden Tatsache ganz oder teilweise ihm zuzuschreiben ist.
@@ -3371,7 +3388,8 @@ Der Gerichtshof ist befugt, die Vertragsstaaten um Zusammenarbeit zu
 ersuchen. Diese Ersuchen werden auf diplomatischem oder jedem sonstigen
 geeigneten Weg übermittelt, den die Vertragsstaaten bei der Ratifikation,
 Annahme oder Genehmigung des Statuts oder dem Beitritt dazu festlegen.
-Spätere Änderungen der Festlegung werden von jedem Vertragsstaat in Übereinstimmung mit der Verfahrens- und Beweisordnung vorgenommen.
+Spätere Änderungen der Festlegung werden von jedem Vertragsstaat in
+Übereinstimmung mit der Verfahrens- und Beweisordnung vorgenommen.
 
 b)
 
@@ -3382,18 +3400,19 @@ Gegebenenfalls können unbeschadet des Buchstabens a die Ersuchen auch
 dieser Sprachen begleitet, entsprechend der Wahl, die der Staat bei der Ratifikation,
 Annahme oder Genehmigung des Statuts oder dem Beitritt dazu getroffen hat.
 Spätere Änderungen dieser Wahl werden in Übereinstimmung mit der Verfahrensund Beweisordnung vorgenommen.
+
+60
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 3. Der ersuchte Staat behandelt ein Ersuchen um Zusammenarbeit und alle zu seiner
 Begründung beigefügten Unterlagen vertraulich, soweit eine Offenlegung nicht für
 die Erledigung des Ersuchens erforderlich ist.
 4. In Bezug auf die nach diesem Teil gestellten Rechtshilfeersuchen kann der Gerichtshof alle notwendigen Massnahmen treffen, einschliesslich Massnahmen zum
 Schutz von Informationen, um die Sicherheit oder das körperliche oder seelische
 Wohl der Opfer, möglichen Zeugen und deren Angehörigen zu gewährleisten. Der
-59
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Gerichtshof kann darum ersuchen, dass alle nach diesem Teil zur Verfügung gestellten Informationen in einer Weise bereitgestellt und gehandhabt werden, welche
 die Sicherheit und das körperliche oder seelische Wohl der Opfer, möglicher Zeugen
 und deren Angehöriger schützt.
@@ -3431,18 +3450,19 @@ Art. 89
 vermutlich befindet, ein Ersuchen um Festnahme und Überstellung dieser Person
 samt den in Artikel 91 genannten zu seiner Begründung beigefügten Unterlagen
 übermitteln und diesen Staat um Zusammenarbeit bei der Festnahme und Überstellung der Person ersuchen. Die Vertragsstaaten leisten Ersuchen um Festnahme und
+
+61
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Überstellung in Übereinstimmung mit diesem Teil und den in ihrem innerstaatlichen
 Recht vorgesehenen Verfahren Folge.
 2. Ficht die Person, um deren Überstellung ersucht wurde, vor einem innerstaatlichen Gericht auf der Grundlage des in Artikel 20 festgelegten Grundsatzes ne bis in
 idem die Überstellung an, so konsultiert der ersuchte Staat sofort den Gerichtshof,
 um festzustellen, ob eine entsprechende Entscheidung über die Zulässigkeit ergangen ist. Ist die Sache zulässig, so fährt der ersuchte Staat mit der Erledigung des
 Ersuchens fort. Steht eine Zulässigkeitsentscheidung noch aus, so kann der ersuchte
-60
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 Staat die Erledigung des Ersuchens um Überstellung so lange aufschieben, bis der
 Gerichtshof eine Entscheidung über die Zulässigkeit fällt.
 3. a)
@@ -3486,19 +3506,21 @@ Konkurrierende Ersuchen
 
 1. Ein Vertragsstaat, der ein Ersuchen des Gerichtshofs um Überstellung einer
 Person nach Artikel 89 und ausserdem von einem anderen Staat ein Ersuchen um
-Auslieferung derselben Person wegen desselben Verhaltens erhält, das die Grundlage für das Verbrechen bildet, dessentwegen der Gerichtshof um die Überstellung
+Auslieferung derselben Person wegen desselben Verhaltens erhält, das die Grund62
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
+lage für das Verbrechen bildet, dessentwegen der Gerichtshof um die Überstellung
 der Person ersucht, teilt dies dem Gerichtshof und dem ersuchenden Staat mit.
 2. Ist der ersuchende Staat ein Vertragsstaat, so räumt der ersuchte Staat dem Ersuchen des Gerichtshofs Vorrang ein, wenn
 a)
 
 der Gerichtshof nach Artikel 18 oder 19 entschieden hat, dass die Sache,
 derentwegen die Überstellung verlangt wird, zulässig ist, und bei seiner Entscheidung die Ermittlungen oder die Strafverfolgung des ersuchenden Staates in Bezug auf dessen Auslieferungsersuchen berücksichtigt hat, oder
-61
 
-0.312.1
 b)
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 der Gerichtshof die unter Buchstabe a beschriebene Entscheidung auf Grund
 der Mitteilung des ersuchten Staates nach Absatz 1 trifft.
@@ -3536,7 +3558,11 @@ Person wegen eines anderen Verhaltens als desjenigen, das den Tatbestand des
 Verbrechens erfüllt, dessentwegen der Gerichtshof die Überstellung der Person
 verlangt,
 
-62
+63
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 a)
 
@@ -3551,10 +3577,6 @@ Gerichtshof überstellt oder an den ersuchenden Staat ausliefert. Bei seiner
 Entscheidung berücksichtigt der ersuchte Staat alle massgeblichen Umstände, insbesondere, jedoch nicht ausschliesslich, die in Absatz 6 genannten
 Umstände; besondere Berücksichtigung finden dabei jedoch das Wesen und
 die Schwere des fraglichen Verhaltens im jeweiligen Fall.
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 8. Hat der Gerichtshof auf Grund einer Mitteilung nach diesem Artikel entschieden,
 dass eine Sache unzulässig ist, und wird später die Auslieferung an den ersuchenden
@@ -3587,6 +3609,9 @@ darstellen; sie sollen vielmehr unter Berücksichtigung des besonderen Charakter
 
 3. Ein Ersuchen um Festnahme und Überstellung eines bereits Verurteilten enthält
 beziehungsweise wird begleitet durch
+
+64
+
 a)
 
 eine Abschrift jedes Haftbefehls gegen diese Person,
@@ -3606,6 +3631,10 @@ wenn ein Strafspruch gegen die gesuchte Person ergangen ist, eine Abschrift
 des Strafspruchs, und im Fall einer Freiheitsstrafe eine Erklärung über die
 bereits verbüsste und die noch zu verbüssende Freiheitsstrafe.
 
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 4. Auf Ersuchen des Gerichtshofs konsultiert ein Vertragsstaat den Gerichtshof
 entweder allgemein oder in Bezug auf eine bestimmte Angelegenheit hinsichtlich
 aller Vorschriften seines innerstaatlichen Rechts, die nach Absatz 2 Buchstabe c
@@ -3617,13 +3646,6 @@ Vorläufige Festnahme
 
 1. In dringenden Fällen kann der Gerichtshof bis zur Vorlage des Überstellungsersuchens und der in Artikel 91 genannten Unterlagen um vorläufige Festnahme der
 gesuchten Person ersuchen.
-
-63
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 2. Das Ersuchen um vorläufige Festnahme kann über jedes Medium erfolgen, das in
 der Lage ist, eine schriftliche Aufzeichnung zu hinterlassen; es enthält
 a)
@@ -3658,11 +3680,6 @@ Andere Formen der Zusammenarbeit
 
 1. Die Vertragsstaaten entsprechen in Übereinstimmung mit diesem Teil und nach
 den im innerstaatlichen Recht vorgesehenen Verfahren den Ersuchen des Gerichtshofs um die nachstehenden Formen der Rechtshilfe im Zusammenhang mit Ermittlungen oder Strafverfolgungen:
-
-55
-
-64
-
 a)
 
 Identifizierung und Feststellung des Verbleibs von Personen oder Lokalisierung von Gegenständen,
@@ -3670,6 +3687,11 @@ Identifizierung und Feststellung des Verbleibs von Personen oder Lokalisierung v
 b)
 
 Beweisaufnahme, einschliesslich beeideter Zeugenaussagen, und Beibringung von Beweismitteln, einschliesslich Sachverständigengutachten und Berichten, die der Gerichtshof benötigt,
+65
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 c)
 
@@ -3688,12 +3710,6 @@ Sachverständige vor dem Gerichtshof,
 f)
 
 zeitweilige Übergabe von Personen nach Absatz 7,
-
-D, A: Vernehmung
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 g)
 
@@ -3742,31 +3758,27 @@ ersuchte Staat, ob die Rechtshilfe unter bestimmten Bedingungen oder zu einem
 späteren Zeitpunkt oder auf andere Art und Weise geleistet werden kann; nimmt der
 Gerichtshof oder der Ankläger jedoch die Rechtshilfe unter diesen Bedingungen an,
 so muss sich der Gerichtshof oder der Ankläger an diese Bedingungen halten.
+55
+
+66
+
+D, A: Vernehmung
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 6. Wird ein Rechtshilfeersuchen abgelehnt, so setzt der ersuchte Vertragsstaat den
 Gerichtshof oder den Ankläger umgehend von den Gründen für die Ablehnung in
 Kenntnis.
 7. a)
 
-56
-
 Der Gerichtshof kann um zeitweilige Übergabe eines Häftlings zum Zweck
 der Identifizierung, der Einvernahme56 oder einer sonstigen Form der
 Rechtshilfe ersuchen. Der Häftling kann unter den folgenden Bedingungen
 übergeben werden:
-
-D, A: Vernehmung
-
-65
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
-i)
-ii)
-
-er gibt aus freien Stücken in Kenntnis sämtlicher Umstände seine Zustimmung zur Übergabe, und
-der ersuchte Staat stimmt der Übergabe unter den zwischen ihm und
+i) er gibt aus freien Stücken in Kenntnis sämtlicher Umstände seine Zustimmung zur Übergabe, und
+ii) der ersuchte Staat stimmt der Übergabe unter den zwischen ihm und
 dem Gerichtshof vereinbarten Bedingungen zu.
 
 b)
@@ -3808,30 +3820,32 @@ Personen, die auf Grund einer internationalen Übereinkunft der Verfügungsgewal
 so setzt der ersuchte Staat den Gerichtshof davon in Kenntnis; der Gerichtshof richtet sein Ersuchen dann an den Drittstaat oder die internationale Organisation.
 
 10. a) Der Gerichtshof kann auf entsprechendes Ersuchen mit einem Vertragsstaat
-zusammenarbeiten und ihm Rechtshilfe leisten, wenn dieser Staat Ermittlungen oder ein Verfahren durchführt wegen eines Verhaltens, das den Tatbestand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens
-oder eines schweren Verbrechens nach dem innerstaatlichen Recht des ersuchenden Staates erfüllt.
-b)
+zusammenarbeiten und ihm Rechtshilfe leisten, wenn dieser Staat Ermittlungen oder ein Verfahren durchführt wegen eines Verhaltens, das den Tatbe56
 
-66
+D, A: Vernehmung
 
-i)
-
-Die nach Buchstabe a geleistete Rechtshilfe umfasst unter anderem
-a. die Übermittlung von Erklärungen, Unterlagen oder sonstigen Beweismitteln, die im Lauf der Ermittlungen oder des Verfahrens erlangt worden sind, welche der Gerichtshof durchgeführt hat, und
-
-Römer Statut des Internationalen Strafgerichtshofs
+67
 
 0.312.1
 
-die Einvernahme57 einer auf Anordnung des Gerichtshofs inhaftierten Person;
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+stand eines der Gerichtsbarkeit des Gerichtshofs unterliegenden Verbrechens
+oder eines schweren Verbrechens nach dem innerstaatlichen Recht des ersuchenden Staates erfüllt.
+b)
+
+i)
+
+ii)
+
+Die nach Buchstabe a geleistete Rechtshilfe umfasst unter anderem
+a. die Übermittlung von Erklärungen, Unterlagen oder sonstigen Beweismitteln, die im Lauf der Ermittlungen oder des Verfahrens erlangt worden sind, welche der Gerichtshof durchgeführt hat, und
+b. die Einvernahme57 einer auf Anordnung des Gerichtshofs inhaftierten Person;
 im Fall der Rechtshilfe nach Ziffer i Unterabsatz a gilt Folgendes:
 a. Wurden die Unterlagen oder sonstigen Beweismittel mit Hilfe eines Staates erlangt, so bedarf die Übermittlung seiner Zustimmung;
 b. wurden die Erklärungen, Unterlagen oder sonstigen Beweismittel
 durch einen Zeugen oder Sachverständigen beigebracht, so erfolgt
 die Übermittlung vorbehaltlich des Artikels 68.
-b.
-
-ii)
 
 c)
 
@@ -3862,7 +3876,18 @@ Prüft der Gerichtshof eine Anfechtung der Zulässigkeit nach Artikel 18 oder 19
 kann der ersuchte Staat die Erledigung eines Ersuchens nach diesem Teil bis zu
 einer Entscheidung durch den Gerichtshof aufschieben, sofern der Gerichtshof nicht
 ausdrücklich angeordnet hat, dass der Ankläger die Beweisaufnahme nach Artikel 18 oder 19 fortsetzen kann.
+
+57
+
+68
+
+D, A: Vernehmung
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 96
+
+0.312.1
 
 Inhalt eines Ersuchens um andere Formen der Rechtshilfe
 nach Artikel 93
@@ -3871,16 +3896,6 @@ nach Artikel 93
 erfolgt schriftlich. In dringenden Fällen kann ein Ersuchen über jedes Medium
 erfolgen, das in der Lage ist, eine schriftliche Aufzeichnung zu hinterlassen; allerdings muss das Ersuchen auf dem in Artikel 87 Absatz 1 Buchstabe a vorgesehenen
 Weg bestätigt werden.
-57
-
-D, A: Vernehmung
-
-67
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 2. Das Ersuchen enthält beziehungsweise wird begleitet durch, soweit anwendbar,
 a)
 
@@ -3925,9 +3940,6 @@ Konsultationen
 Erhält ein Vertragsstaat ein Ersuchen auf Grund dieses Teiles, in dessen Zusammenhang er Probleme feststellt, welche die Erledigung des Ersuchens be- oder verhindern können, so konsultiert der Vertragsstaat unverzüglich den Gerichtshof, um die
 Angelegenheit zu regeln. Bei diesen Problemen kann es sich unter anderem um
 Folgendes handeln:
-
-68
-
 a)
 
 unzureichende Informationen für die Erledigung des Ersuchens,
@@ -3938,17 +3950,19 @@ im Fall eines Überstellungsersuchens der Umstand, dass die gesuchte Person
 trotz aller Anstrengungen nicht ausfindig gemacht werden kann oder dass
 die Ermittlungen ergeben haben, dass die im ersuchten Staat befindliche Person eindeutig nicht die im Haftbefehl genannte Person ist, oder
 
+69
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 c)
 
 der Umstand, dass die Erledigung des Ersuchens in seiner derzeitigen Form
 vom ersuchten Staat verlangen würde, eine gegenüber einem anderen Staat
 bereits bestehende vertragliche Verpflichtung zu verletzen.
 
-Römer Statut des Internationalen Strafgerichtshofs
-
 Art. 98
-
-0.312.1
 
 Zusammenarbeit im Hinblick auf den Verzicht auf Immunität
 und die Zustimmung zur Überstellung
@@ -3980,26 +3994,26 @@ eines sonstigen öffentlichen Ortes –, dieses Ersuchen wie folgt unmittelbar i
 Hoheitsgebiet eines Staates erledigen:
 a)
 
+70
+
 Wenn der ersuchte Vertragsstaat der Staat ist, in dessen Hoheitsgebiet das
 Verbrechen begangen worden sein soll, und nach Artikel 18 oder 19 eine
 Entscheidung ergangen ist, dass die Sache zulässig ist, kann der Ankläger
 das Ersuchen nach sämtlichen möglichen Konsultationen mit dem ersuchten
 Vertragsstaat unmittelbar erledigen;
 
+Römer Statut des Internationalen Strafgerichtshofs
+
 b)
+
+0.312.1
 
 in anderen Fällen kann der Ankläger das Ersuchen nach Konsultationen mit
 dem ersuchten Vertragsstaat und unter allen sinnvollen Bedingungen oder
 Anliegen dieses Vertragsstaats erledigen. Stellt der ersuchte Vertragsstaat
 Probleme bei der Erledigung eines Ersuchens nach diesem Buchstaben fest,
-
-69
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 so konsultiert er unverzüglich den Gerichtshof, um die Angelegenheit zu regeln.
+
 5. Die Bestimmungen, auf Grund deren es einer vom Gerichtshof angehörten oder
 einvernommenen58 Person nach Artikel 72 gestattet ist, Einschränkungen geltend zu
 machen, um die Offenlegung vertraulicher Informationen im Zusammenhang mit
@@ -4047,21 +4061,21 @@ Grundsatz der Spezialität
 1. Eine Person, die auf Grund dieses Statuts an den Gerichtshof überstellt wird, darf
 nicht wegen eines anderen vor der Überstellung begangenen Verhaltens strafrechtlich verfolgt, bestraft oder in Haft genommen werden als desjenigen Verhaltens oder
 derjenigen Verhaltensweise, welche die Grundlage der Verbrechen bildet, derentwegen sie überstellt wird.
-2. Der Gerichtshof kann den Staat, der die Person an den Gerichtshof überstellt hat,
-darum ersuchen, ihn von den Anforderungen des Absatzes 1 zu befreien; der Gerichtshof bringt bei Bedarf zusätzliche Informationen nach Artikel 91 bei. Die Vertragsstaaten sind befugt und sollen sich bemühen, dem Gerichtshof diese Befreiung
-zu gewähren.
 
 58
 
-70
-
 D, A: vernommenen
 
-Römer Statut des Internationalen Strafgerichtshofs
-
-Art. 102
+71
 
 0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+2. Der Gerichtshof kann den Staat, der die Person an den Gerichtshof überstellt hat,
+darum ersuchen, ihn von den Anforderungen des Absatzes 1 zu befreien; der Gerichtshof bringt bei Bedarf zusätzliche Informationen nach Artikel 91 bei. Die Vertragsstaaten sind befugt und sollen sich bemühen, dem Gerichtshof diese Befreiung
+zu gewähren.
+Art. 102
 
 Begriffsbestimmungen
 
@@ -4090,7 +4104,8 @@ anhand einer Liste von Staaten bestimmt wird, die dem Gerichtshof ihre Bereitsch
 b)
 
 Zu dem Zeitpunkt, zu dem ein Staat seine Bereitschaft zur Übernahme von
-Verurteilten bekundet, kann er mit Zustimmung des Gerichtshofs und in Übereinstimmung mit diesem Teil Bedingungen an die Übernahme knüpfen.
+Verurteilten bekundet, kann er mit Zustimmung des Gerichtshofs und in
+Übereinstimmung mit diesem Teil Bedingungen an die Übernahme knüpfen.
 
 c)
 
@@ -4113,6 +4128,13 @@ verfährt in Übereinstimmung mit Artikel 104 Absatz 1.
 
 3. In Ausübung seines Ermessens bei der Bestimmung eines Vollstreckungsstaats
 nach Absatz 1 berücksichtigt der Gerichtshof
+
+72
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 a)
 
 den Grundsatz, dass die Vertragsstaaten sich in Übereinstimmung mit den in
@@ -4131,12 +4153,7 @@ d)
 
 die Staatsangehörigkeit des Verurteilten und
 
-71
-
-0.312.1
 e)
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 sonstige Faktoren im Zusammenhang mit den Umständen des Verbrechens,
 dem Verurteilten oder der wirksamen Strafvollstreckung, die für die Bestimmung des Vollstreckungsstaats in Betracht kommen.
@@ -4172,7 +4189,12 @@ Verträge betreffend die Behandlung von Strafgefangenen; sie dürfen keinesfalls
 günstiger oder ungünstiger sein als diejenigen für Strafgefangene, die im Vollstreckungsstaat wegen ähnlicher Straftaten verurteilt wurden.
 3. Der Verkehr zwischen einem Verurteilten und dem Gerichtshof ist ungehindert
 und vertraulich.
+73
+
+0.312.1
 Art. 107
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Verbringung einer Person nach verbüsster Strafe
 
@@ -4181,13 +4203,6 @@ verbüsster Strafe, sofern der Vollstreckungsstaat der Person nicht den Verbleib
 seinem Hoheitsgebiet gestattet, in Übereinstimmung mit dem Recht des Vollstreckungsstaats in einen Staat verbracht werden, der zu ihrer Aufnahme verpflichtet ist,
 oder in einen anderen Staat, der in ihre Aufnahme einwilligt, wobei die Wünsche der
 in diesen Staat zu verbringenden Person mit berücksichtigt werden.
-
-72
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 2. Werden die aus der Verbringung der Person in einen anderen Staat nach Absatz 1
 entstehenden Kosten nicht von einem Staat getragen, so trägt sie der Gerichtshof.
 3. Vorbehaltlich des Artikels 108 kann der Vollstreckungsstaat in Übereinstimmung
@@ -4218,7 +4233,14 @@ und in Übereinstimmung mit dem Verfahren ihres innerstaatlichen Rechts.
 2. Ist ein Vertragsstaat nicht in der Lage, eine angeordnete Einziehung zu vollstrecken, so trifft er Massnahmen zur Eintreibung des Gegenwerts der Erlöse, des Eigentums oder der Vermögensgegenstände, deren Einziehung der Gerichtshof angeordnet hatte, unbeschadet der Rechte gutgläubiger Dritter.
 3. Eigentum oder die Erlöse aus dem Verkauf von Grundeigentum oder gegebenenfalls dem Verkauf anderen Eigentums, die ein Vertragsstaat durch die Vollstreckung
 eines Urteils des Gerichtshofs erlangt, werden auf den Gerichtshof übertragen.
+
+74
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 110
+
+0.312.1
 
 Überprüfung einer Herabsetzung des Strafmasses
 durch den Gerichtshof
@@ -4230,13 +4252,6 @@ entscheiden; er trifft seine Entscheidung in der Angelegenheit nach Anhörung de
 Verurteilten.
 3. Hat der Verurteilte zwei Drittel seiner Strafe oder bei lebenslanger Freiheitsstrafe
 25 Jahre verbüsst, so überprüft der Gerichtshof die Strafe, um zu entscheiden, ob sie
-
-73
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 herabgesetzt werden soll. Diese Überprüfung findet nicht vor dem genannten Zeitpunkt statt.
 4. Bei seiner Überprüfung nach Absatz 3 kann der Gerichtshof das Strafmass herabsetzen, wenn er feststellt, dass einer oder mehrere der nachstehenden Faktoren
 gegeben sind:
@@ -4271,6 +4286,12 @@ Flüchtige aufhält, auf Grund bestehender zweiseitiger oder mehrseitiger Übere
 kann verfügen, dass der Flüchtige in den Staat, in dem er die Strafe verbüsste, oder
 in einen anderen vom Gerichtshof bestimmten Staat verbracht wird.
 
+75
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 Teil 11: Versammlung der Vertragsstaaten
 Art. 112
 
@@ -4283,13 +4304,7 @@ unterzeichnet haben, können als Beobachter an der Versammlung teilnehmen.
 2. Die Versammlung
 a)
 
-74
-
 erörtert Empfehlungen der Vorbereitungskommission und nimmt sie gegebenenfalls an;
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
 
 b)
 
@@ -4341,6 +4356,12 @@ Wirtschaftlichkeit zu erhöhen.
 Vereinten Nationen zusammen; wenn die Umstände es erfordern, hält sie ausserordentliche Tagungen ab. Soweit dieses Statut nichts anderes bestimmt, beruft das
 Büro die ausserordentlichen Tagungen entweder von sich aus oder auf Ersuchen
 eines Drittels der Vertragsstaaten ein.
+76
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+0.312.1
+
 7. Jeder Vertragsstaat hat eine Stimme. Es werden alle Anstrengungen unternommen, um Entscheidungen in der Versammlung und im Büro durch Konsens zu
 treffen. Wenn kein Konsens erzielt werden kann und das Statut nichts anderes bestimmt,
 a)
@@ -4353,12 +4374,6 @@ b)
 
 werden Beschlüsse über Verfahrensfragen von der einfachen Mehrheit der
 anwesenden und abstimmenden Vertragsstaaten gefasst.
-
-75
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 8. Ein Vertragsstaat, der mit der Zahlung seiner finanziellen Beiträge zur Deckung
 der Kosten des Gerichtshofs im Rückstand ist, hat in der Versammlung und im Büro
@@ -4392,6 +4407,13 @@ der Vertragsstaaten
 Die Kosten des Gerichtshofs und der Versammlung der Vertragsstaaten einschliesslich ihres Büros und ihrer Nebenorgane, die in dem von der Versammlung der
 Vertragsstaaten beschlossenen Haushalt vorgesehen sind, werden aus folgenden
 Quellen bestritten:
+
+77
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 a)
 
 den berechneten Beiträgen der Vertragsstaaten;
@@ -4405,13 +4427,7 @@ Art. 116
 Freiwillige Beiträge
 
 Unbeschadet des Artikels 115 kann der Gerichtshof von Regierungen, internationalen Organisationen, Einzelpersonen, Unternehmen und anderen Rechtsträgern in
-Übereinstimmung mit den von der Versammlung der Vertragsstaaten angenomme76
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
-nen diesbezüglichen Kriterien freiwillige Beiträge als zusätzliche finanzielle Mittel
+Übereinstimmung mit den von der Versammlung der Vertragsstaaten angenommenen diesbezüglichen Kriterien freiwillige Beiträge als zusätzliche finanzielle Mittel
 entgegennehmen und verwenden.
 Art. 117
 
@@ -4442,7 +4458,14 @@ Art. 120
 Vorbehalte
 
 Vorbehalte zu diesem Statut sind nicht zulässig.
+
+78
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 121
+
+0.312.1
 
 Änderungen
 
@@ -4456,12 +4479,6 @@ Die Versammlung kann sich mit dem Vorschlag unmittelbar befassen oder eine
 3. Die Annahme einer Änderung, über die auf einer Sitzung der Versammlung der
 Vertragsstaaten oder auf einer Überprüfungskonferenz kein Konsens erzielt werden
 kann, bedarf der Zweidrittelmehrheit der Vertragsstaaten.
-77
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 4. Soweit in Absatz 5 nichts anderes vorgesehen ist, tritt eine Änderung für alle
 Vertragsstaaten ein Jahr nach dem Zeitpunkt in Kraft, zu dem sieben Achtel der
 Vertragsstaaten ihre Ratifikations- oder Annahmeurkunden beim Generalsekretär
@@ -4490,6 +4507,13 @@ Artikel 39 Absätze 1 (Sätze 1 und 2), 2 und 4, Artikel 42 Absätze 4 bis 9, Ar
 Absätze 2 und 3 und die Artikel 44, 46, 47 und 49 können ungeachtet des Artikels 121 Absatz 1 jederzeit von einem Vertragsstaat vorgeschlagen werden. Der
 Wortlaut eines Änderungsvorschlags wird dem Generalsekretär der Vereinten Nationen oder einer von der Versammlung der Vertragsstaaten bestimmten anderen
 Person unterbreitet; diese oder der Generalsekretär leitet sie umgehend an alle Vertragsstaaten und die anderen Teilnehmer der Versammlung weiter.
+
+79
+
+0.312.1
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 2. Änderungen auf Grund dieses Artikels, über die kein Konsens erzielt werden
 kann, werden von der Versammlung der Vertragsstaaten oder von einer Überprüfungskonferenz mit Zweidrittelmehrheit der Vertragsstaaten angenommen. Die
 Änderungen treten für alle Vertragsstaaten sechs Monate nach ihrer Annahme durch
@@ -4502,13 +4526,6 @@ Art. 123
 Vereinten Nationen eine Überprüfungskonferenz zur Prüfung etwaiger Änderungen
 des Statuts ein. Eine solche Überprüfung kann insbesondere, jedoch nicht ausschliesslich, die in Artikel 5 enthaltene Liste der Verbrechen umfassen. Die Konferenz steht allen Teilnehmern der Versammlung der Vertragsstaaten zu denselben
 Bedingungen offen.
-
-78
-
-Römer Statut des Internationalen Strafgerichtshofs
-
-0.312.1
-
 2. Jederzeit danach beruft der Generalsekretär der Vereinten Nationen auf Ersuchen
 eines Vertragsstaats und für den in Absatz 1 genannten Zweck nach Genehmigung
 der Mehrheit der Vertragsstaaten eine Überprüfungskonferenz ein.
@@ -4537,7 +4554,14 @@ Unterzeichnerstaaten. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
 werden beim Generalsekretär der Vereinten Nationen hinterlegt.
 3. Dieses Statut steht allen Staaten zum Beitritt offen. Die Beitrittsurkunden werden
 beim Generalsekretär der Vereinten Nationen hinterlegt.
+
+80
+
+Römer Statut des Internationalen Strafgerichtshofs
+
 Art. 126
+
+0.312.1
 
 Inkrafttreten
 
@@ -4555,13 +4579,6 @@ Rücktritt
 
 1. Ein Vertragsstaat kann durch eine an den Generalsekretär der Vereinten Nationen
 gerichtete schriftliche Notifikation von diesem Statut zurücktreten. Der Rücktritt
-
-79
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 wird ein Jahr nach Eingang der Notifikation wirksam, sofern in der Notifikation
 nicht ein späterer Zeitpunkt angegeben ist.
 2. Der Rücktritt entbindet einen Staat nicht von den Verpflichtungen, einschliesslich
@@ -4581,13 +4598,13 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 Geschehen zu Rom am 17. Juli 1998.
 (Es folgen die Unterschriften)
 
-80
+81
 
 0.312.1
 
-Römer Statut des Internationalen Strafgerichtshofs
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 1. Oktober 200859
+Geltungsbereich am 8. April 201059
 Vertragsstaaten
 
 Ratifikation
@@ -4601,6 +4618,7 @@ Andorra*
 Antigua und Barbuda
 Argentinien*
 Australien*
+Bangladesch
 Barbados
 Belgien*
 Belize*
@@ -4612,6 +4630,7 @@ Brasilien*
 Bulgarien
 Burkina Faso
 Burundi
+Chile*
 Cook-Inseln
 Costa Rica
 Dänemark*
@@ -4633,7 +4652,6 @@ Ghana
 Griechenland*
 Guinea
 Guyana
-Honduras*
 
 10. Februar
 2003 B
@@ -4647,6 +4665,8 @@ Honduras*
 2001
 1. Juli
 2002
+23. März
+2010
 10. Dezember 2002
 28. Juni
 2000
@@ -4666,6 +4686,8 @@ Honduras*
 16. April
 2004
 21. September 2004
+29. Juni
+2009
 18. Juli
 2008 B
 7. Juni
@@ -4698,8 +4720,6 @@ Honduras*
 14. Juli
 2003
 24. September 2004
-1. Juli
-2002
 
 1. Mai
 2003
@@ -4712,6 +4732,8 @@ Honduras*
 1. Juli
 2002
 1. September 2002
+1. Juni
+2010
 1. März
 2003
 1. Juli
@@ -4731,6 +4753,7 @@ Honduras*
 1. Juli
 2004
 1. Dezember 2004
+1. September 2009
 1. Oktober 2008
 1. Juli
 2002
@@ -4766,18 +4789,17 @@ Honduras*
 2002
 1. Oktober 2003
 1. Dezember 2004
-1. September 2002
 
 59
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+82
 
-81
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 0.312.1
 
-Unterdrückung von bestimmten Verbrechen und Vergehen
+Römer Statut des Internationalen Strafgerichtshofs
 
 Vertragsstaaten
 
@@ -4786,6 +4808,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Honduras*
 Irland
 Island*
 Italien*
@@ -4829,8 +4852,9 @@ Norwegen*
 Panama*
 Paraguay
 Peru*
-Polen*
 
+1. Juli
+2002
 11. April
 2002
 25. Mai
@@ -4905,8 +4929,8 @@ Polen*
 14. Mai
 2001
 10. November 2001
-12. November 2001
 
+1. September 2002
 1. Juli
 2002
 1. Juli
@@ -4986,14 +5010,12 @@ Polen*
 2002
 1. Juli
 2002
-1. Juli
-2002
 
-82
+83
 
 0.312.1
 
-Römer Statut des Internationalen Strafgerichtshofs
+Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Vertragsstaaten
 
@@ -5002,9 +5024,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen*
 Portugal*
 Rumänien*
-St. Vincent und die Grenadinen
 Sambia
 Samoa*
 San Marino
@@ -5017,26 +5039,39 @@ Slowakei*
 Slowenien*
 Spanien*
 St. Kitts und Nevis
+St. Vincent und die Grenadinen
 Südafrika
-Suriname
+Suriname*
 Tadschikistan
 Tansania
 Timor-Leste*
 Trinidad und Tobago
 Tschad
+Tschechische Republik*
 Uganda
 Ungarn*
 Uruguay*
 Venezuela
 Vereinigtes Königreich*
-Zentralafrikanische Republik
-Zypern*
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und
+Tristan da Cunha)
+Turks- und Caicosinseln
 
+12. November 2001
 5. Februar
 2002
 11. April
 2002
-3. Dezember 2002 B
 13. November 2002
 16. September 2002
 13. Mai
@@ -5056,6 +5091,7 @@ Zypern*
 2000
 22. August
 2006 B
+3. Dezember 2002 B
 27. November 2000
 15. Juli
 2008 B
@@ -5067,6 +5103,8 @@ Zypern*
 6. April
 1999
 1. November 2006
+21. Juli
+2009
 14. Juni
 2002
 30. November 2001
@@ -5076,17 +5114,27 @@ Zypern*
 2000
 4. Oktober
 2001
-3. Oktober
-2001
-7. März
-2002
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
 
 1. Juli
 2002
 1. Juli
 2002
-1. März
-2003
+1. Juli
+2002
 1. Februar
 2003
 1. Dezember 2002
@@ -5109,6 +5157,8 @@ Zypern*
 1. Juli
 2002
 1. November 2006
+1. März
+2003
 1. Juli
 2002
 1. Oktober 2008
@@ -5120,6 +5170,7 @@ Zypern*
 2002
 1. Januar
 2007
+1. Oktober 2009
 1. September 2002
 1. Juli
 2002
@@ -5128,16 +5179,74 @@ Zypern*
 2002
 1. Juli
 2002
-1. Juli
-2002
-1. Juli
-2002
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+
+11. März
+
+2010
+
+11. März
+
+2010
+
+11. März
+11. März
+
+2010
+2010
+
+11. März
+11. März
+
+2010
+2010
+
+84
+
+0.312.1
+
+Römer Statut des Internationalen Strafgerichtshofs
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zentralafrikanische Republik
+Zypern*
+
+3. Oktober
+7. März
 
 *
 **
 
 a
 b
+
+Inkrafttreten
+
+2001
+2002
+
+1. Juli
+1. Juli
+
+2002
+2002
 
 Vorbehalte und Erklärungen siehe hiernach.
 Einwendungen siehe hiernach.
@@ -5147,12 +5256,6 @@ Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder be
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Statut gilt nicht für Tokelau.
 Für das Königreich in Europa.
-
-83
-
-0.312.1
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 260
 Die Ersuchen des Gerichtshofs nach Artikel 87 Absatz 1 Buchstabe a des Statuts
@@ -5173,7 +5276,13 @@ sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
 60
 61
 
-84
+Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
+Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
 
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
+85
+
+0.312.1
+
+86
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
