@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.200"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/16520/de"
+version: "2010-04-09"
+source: "https://www.lexfind.ch/tolv/16521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3829"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Jetzt gilt das G über die Verwaltungsgebühren vom 9. 3. 1972.
 § 3 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 1
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -150,7 +150,7 @@ Jetzt: Art. 107 Abs. 6 der Signalisationsverordnung vom 5. 9. 1979.
 § 9 in der Fassung von § 3 Ziff. 125 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 3
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -241,7 +241,7 @@ Für diese Bewilligungen ist eine Gebühr zu erheben.
 § 15 Abs. 1 und 2 in der Fassung der V vom 19. 12. 1972.
 
 5
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -256,29 +256,25 @@ Störung des Verkehrs durch Fussgänger
 § 19. Verkehrshemmende Ansammlungen von Personen sind auf
 Allmend verboten. Die Polizeiorgane können Veranstaltungen und
 Ankündigungen, welche Ansammlungen hervorrufen, verbieten.
-Umhertragen von Reklametafeln und Verteilen von Drucksachen
-§ 20. Das Umhertragen von Reklametafeln und dergleichen auf Allmend bedarf einer Bewilligung. Sie ist mit den nötigen Auflagen zu verbinden und wird gegen Entrichten einer Gebühr von der Abteilung
-Administrative Dienste des Sicherheitsdepartements im Einvernehmen mit der Verkehrsabteilung der Kantonspolizei erteilt.14)
-2
+Verteilen von Drucksachen14)
+§ 20.14)
 Das Verteilen von Drucksachen auf Allmend ist verboten; ausgenommen hiervon sind Drucksachen, mit denen ausschliesslich gemeinnützige, wohltätige, wissenschaftliche, politische oder religiöse Zwecke
 verfolgt werden.
-3
-Das Anstecken von Drucksachen an Fahrzeugen bedarf einer Bewilligung der Verkehrsabteilung der Kantonspolizei.15)
+2
+
 Reservate für Fussgänger
 § 21. Es ist verboten, auf Trottoiren, Schutzinseln, Schutzzonen,
 Fusswegen, Promenaden zu reiten, zu fahren oder Vieh zu treiben.
 2
 Müssen aus zwingenden Gründen Trottoirs, Schutzinseln oder
 Schutzzonen beansprucht werden, so dass Fussgänger die Fahrbahn begehen müssen, sind zu ihrem Schutze entsprechende Massnahmen zu
-treffen.16)
+treffen.15)
 
 14)
 
-§ 20 Abs. 1 in der Fassung des RRB vom 15. 10. 1985 (wirksam seit 24. 10.
-1985).
+§ 20: Titel in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 9. 4. 2010);
+Abs. 1 und 3 aufgehoben durch denselben RRB.
 15)
-§ 20 Abs. 3 in der Fassung der V vom 19. 12. 1972.
-16)
 § 21 Abs. 2 in der Fassung der V vom 19. 12. 1972.
 
 6
@@ -292,7 +288,7 @@ Strassenverkehr: V
 Fahrzeugen nur dann überquert und zu diesem Zwecke Auffahrten und
 Überfahrten angelegt werden, wenn der Verkehr durch die Überquerung nicht gehindert, gestört oder gefährdet wird (§ 44 Abs. 2 des G
 über die Anlegung und Korrektion von Strassen vom 14. Januar
-193717)). Radfahrer haben bei jedem Überqueren abzusteigen.
+193716)). Radfahrer haben bei jedem Überqueren abzusteigen.
 2
 Unzulässig sind Trottoirüberfahrten zu Tankstellen, Servicestationen, Garagen und anderen verkehrsintensiven Betrieben, deren Lage
 und Gestaltung den verkehrstechnischen Anforderungen nicht entsprechen; namentlich dürfen derartige Überfahrten nicht im Bereiche
@@ -323,12 +319,12 @@ müssen mit einer deutlichen und unverwischbaren Aufschrift versehen
 sein, die den Namen und den Wohnort des Halters angibt. Hat der Eigentümer oder Halter mehrere derartige Fahrzeuge im Betrieb, so sind
 sie überdies fortlaufend zu numerieren.
 
-17)
+16)
 
 § 22 Abs. 1: Dieses G ist aufgehoben. Massgebend ist jetzt das Bau- und Planungsgesetz vom 17. 11. 1999 (SG 730.100).
 
 7
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -343,14 +339,7 @@ Fahren mit aneinandergehängten Wagen
 das Fahren mit aneinandergehängten zweiachsigen oder mit mehr als
 zwei einachsigen von Tieren gezogenen Wagen verboten.
 Tierbespannte Fahrzeuge im Stadtverkehr
-§ 28. Das Befahren der Strassenzüge mit tierbespannten Fahrzeugen
-ist in Grossbasel verboten innerhalb der äusseren Stadtgräben St. Alban-Anlage – Aeschengraben – Centralbahnplatz – Viaduktstrasse –
-Steinentorberg – Auberg – Steinengraben – St. Johanns-Vorstadt –
-Klingelbergstrasse – Schanzenstrasse und in Kleinbasel innerhalb der
-Strassenzüge Feldbergstrasse – Klybeckstrasse – Claraplatz – Rebgasse
-– Lindenberg – Wettsteinplatz.
-2
-In besonderen Fällen kann die Verkehrsabteilung der Kantonspolizei Ausnahmen bewilligen.
+§ 28.17)
 Leitung und Peitschengebrauch
 § 29. Ein Fahrzeug darf nur dann vom Wagen aus geleitet werden,
 wenn die Bespannung mit doppeltem Leitseil oder bei zwei und mehr
@@ -371,7 +360,11 @@ Handwagen
 nicht gestossen, sondern müssen gezogen werden. Das Spurhalten auf
 den Tramgeleisen mit Handwagen ist verboten.
 
+17)
+
 8
+
+§ 28 aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 9. 4. 2010).
 
 Strassenverkehr: V
 
@@ -413,7 +406,7 @@ Ersatz verlorener Kennzeichen und Ausweise
 § 34 gestrichen durch RRB vom 18. 12. 1984 (wirksam seit 1. 1. 1985).
 
 9
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -475,8 +468,8 @@ gehen zu Lasten des Ausweisbewerbers oder -inhabers.
 40.–
 30.–
 
-§§ 38 und 39 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4. 2003,
-publiziert am 16. 8. 2003).
+§ 38 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4. 2003, publiziert
+am 16. 8. 2003).
 
 952.200
 
@@ -499,102 +492,74 @@ Ergänzungen) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 Einzelbewilligung
 
+Ausnahme- und Sonderbewilligungen
+1. a) Grundgebühr für Ausnahmefahrzeuge Fr.
+und Ausnahmetransporte (Art. 78 und 79
+VRV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
+b) Zuschlag für Eilbehandlung bei Antragstellung innert weniger als zwei Arbeitstagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+50.–
+c) Zuschlag für Zustellung der Bewilligung
+durch die Polizei an die Zollstellen . . . . . . 50.–
+2. Gebühr für Übermasse:
+a) Länge:
+– bis 30,00 m . . . . . . . . . . . . . . . . . . . . . . . . 30.–
+– über 30,00 m . . . . . . . . . . . . . . . . . . . . . . 50.–
+– vorderer Überhang über 3,00 m . . . . . . 50.–
+– hinterer Überhang über 5,00 m . . . . . . . 50.–
+b) Breite:
+– bis 3,50 m . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
+– 3,51 bis 4,00 m . . . . . . . . . . . . . . . . . . . . . 80.–
+– über 4,00 m . . . . . . . . . . . . . . . . . . . . . . . 100.–
+c) Höhe:
+– bis 4,20 m . . . . . . . . . . . . . . . . . . . . . . . . . 50.–
+– 4,21 bis 4,50 m . . . . . . . . . . . . . . . . . . . . . 80.–
+– über 4,50 m . . . . . . . . . . . . . . . . . . . . . . . 100.–
+3. Gewichtsgebühren:
+a) Beim Überschreiten der zulässigen Gesamtgewichte gemäss Art. 9 SVG und
+Art. 67 VRV:
+– bis 40 t Gesamtgewicht . . . . . . . . . . . .
+50.–
+– für alle weiteren angebrochenen 10 t je 25.–
+b) Beim Überschreiten der zulässigen Achslast gemäss Art. 67 Abs. 3 VRV, pro angebrochene Tonne je 50% Zuschlag zur in
+lit. a genannten Gewichtsgebühr.
+
+21)
+
 Dauerbewilligung gemäss
 Art. 78 Abs. 2
 VRV
 
 Fr.
-
-Fr.
-
 50.–
-
-50.–
-
-50.–
-
 –
-
-50.–
-
 –
-
-30.–
-50.–
-50.–
-50.–
-
 300.–
 –
 500.–
 500.–
-
-50.–
-80.–
-100.–
-
+500.–
+–
+–
 500.–
 –
 –
 
-50.–
-80.–
-100.–
-
-500.–
-–
-–
-
-50.–
-25.–
-
 500.–
 –
 
-Ausnahme- und Sonderbewilligungen
-1. a) Grundgebühr für Ausnahmefahrzeuge
-und Ausnahmetransporte (Art. 78 und 79
-VRV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Zuschlag für Eilbehandlung bei Antragstellung innert weniger als zwei Arbeitstagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-c) Zuschlag für Zustellung der Bewilligung
-durch die Polizei an die Zollstellen . . . . . .
-2. Gebühr für Übermasse:
-a) Länge:
-– bis 30,00 m . . . . . . . . . . . . . . . . . . . . . . . .
-– über 30,00 m . . . . . . . . . . . . . . . . . . . . . .
-– vorderer Überhang über 3,00 m . . . . . .
-– hinterer Überhang über 5,00 m . . . . . . .
-b) Breite:
-– bis 3,50 m . . . . . . . . . . . . . . . . . . . . . . . . .
-– 3,51 bis 4,00 m . . . . . . . . . . . . . . . . . . . . .
-– über 4,00 m . . . . . . . . . . . . . . . . . . . . . . .
-c) Höhe:
-– bis 4,20 m . . . . . . . . . . . . . . . . . . . . . . . . .
-– 4,21 bis 4,50 m . . . . . . . . . . . . . . . . . . . . .
-– über 4,50 m . . . . . . . . . . . . . . . . . . . . . . .
-3. Gewichtsgebühren:
-a) Beim Überschreiten der zulässigen Gesamtgewichte gemäss Art. 9 SVG und
-Art. 67 VRV:
-– bis 40 t Gesamtgewicht . . . . . . . . . . . .
-– für alle weiteren angebrochenen 10 t je
-b) Beim Überschreiten der zulässigen Achslast gemäss Art. 67 Abs. 3 VRV, pro angebrochene Tonne je 50% Zuschlag zur in
-lit. a genannten Gewichtsgebühr.
-c) Dauerbewilligungen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und Arbeitsmaschinentransporte
-auf Sachentransportanhängern . . . . . . . .
-21)
-
-10facher Betrag der
-Einzelbewilligung
-
-§ 39: Siehe Fussnote 20.
+§ 39 in der Fassung des RRB vom 12. 8. 2003 (wirksam seit 1. 4. 2003, publiziert
+am 16. 8. 2003); Ziff. 9 lit. g und h aufgehoben durch RRB vom 23. 3. 2010
+(wirksam seit 9. 4. 2010).
 
 11
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
 Strassenverkehr
 
+c) Dauerbewilligungen für Ausnahmefahrzeuge, Arbeitsmotorwagen, Arbeitsanhänger und Arbeitsmaschinentransporte 10facher Betrag der
+auf Sachentransportanhängern . . . . . . . . Einzelbewilligung
 4. Streckendauerbewilligungen für Transporte
 gemäss Art. 78 Abs. 2 VRV (bis maximal 10facher Betrag der
 6 Monate) . . . . . . . . . . . . . . . . . . . . . . . . . . . . Einzelbewilligung
@@ -677,12 +642,8 @@ f) Gewerbeparkkarte für die blaue Zone:
 20.–
 – Jahresbewilligung . . . . . . . . . . . . . . . . .
 240.–
-g) Kutschenfahrten in der Innerstadt (§ 28):
-– Tagesbewilligung . . . . . . . . . . . . . . . . .
-20.–
-– Jahresbewilligung . . . . . . . . . . . . . . . . . 150.–
-h) Bewilligung für das Umhertragen von Reklametafeln, pro Fussgänger und Tag . . . .
-40.–
+g)
+h)
 i) übrige Bewilligungen . . . . . . . . . . . . . . . . .
 30.– bis 500.–
 10. Werkinterner Verkehr auf öffentlichen
@@ -695,14 +656,6 @@ leichte Motorwagen und Traktoren:
 – Jahresbewilligung (ohne periodische
 Nachprüfung gemäss Art. 33 VTS) . . .
 50.–
-
-13
-1. 1. 2009 81
-
-952.200
-
-Strassenverkehr
-
 b) schwere Arbeitskarren/-maschinen und
 Motorkarren, inkl. Anhänger, sowie
 schwere Motorwagen und Traktoren:
@@ -712,6 +665,14 @@ schwere Motorwagen und Traktoren:
 inkl. Anhänger (ohne periodische
 Nachprüfung gemäss Art. 33 VTS) . . .
 100.–
+
+13
+1. 5. 2010 84
+
+952.200
+
+Strassenverkehr
+
 – Jahresbewilligung für schwere Motorwagen und Traktoren (ohne periodische Nachprüfung gemäss Art. 33 VTS)
 200.–
 c) für die Fahrzeugprüfung werden die Ansätze gemäss Ziff. 7 erhoben.
@@ -812,7 +773,7 @@ dem Ansatz gemäss § 39 Ziff. 7 lit. c erhoben.
 2.–
 
 15
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 9. Überführen, Abschleppen und Sicherstellen von
@@ -949,7 +910,7 @@ ab 200.–
 60.–
 
 17
-1. 1. 2009 81
+1. 5. 2010 84
 
 952.200
 
@@ -1028,4 +989,4 @@ Anstelle des aufgehobenen Polizeistrafgesetzes von 1872 gilt jetzt das Kantonale
 25)
 
 19
-1. 1. 2009 81
+1. 5. 2010 84
