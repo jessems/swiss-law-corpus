@@ -1,167 +1,235 @@
 ---
 jurisdiction: "BS"
 number: "561.150"
-title: "Verordnung über die Durchführung von Lottoveranstaltungen im Kanton Basel-Stadt"
+title: "Verordnung über die Durchführung von Tombolas und Lottos im Kanton Basel-Stadt"
 lang: "de"
-version: "2006-12-14"
-source: "https://www.lexfind.ch/tolv/18669/de"
+version: "2010-04-09"
+source: "https://www.lexfind.ch/tolv/187173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4357"
 format: "pdf"
 ---
 
+561.150
+
 Lottoverordnung
 
-561.150
+Verordnung über die Durchführung von Tombolas und Lottos im Kanton
+Basel-Stadt
+(Lottoverordnung)
+Vom 23. März 2010 (Stand 9. April 2010)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf das Einführungsgesetz vom 9. Oktober 1924 1) zum Bundesgesetz betreffend dieLotterien und die gewerbsmässigen Wetten vom 8. Juni 1923,
+beschliesst:
+§ 1
 
-Verordnung über die Durchführung von Lottoveranstaltungen
-im Kanton Basel-Stadt (Lottoverordnung)
-Vom 21. August 1979
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten1) und § 1 des Einführungsgesetzes vom 9. Oktober
-19242) zum erwähnten Bundesgesetz, erlässt folgende Verordnung:
-Bewilligungspflicht
-§ 1. Sämtliche Lottoveranstaltungen, ob öffentlich oder in geschlossenen Gesellschaften durchgeführt, bedürfen einer Bewilligung der zuständigen Behörde. Gesuche um derartige Bewilligungen sind spätestens einen Monat vor der Veranstaltung mit dem amtlichen Antragsformular und den Vereinsstatuten einzureichen. Lottobewilligungen
-werden nur Vereinen bewilligt, die ihren Sitz im Kanton Basel-Stadt
-haben und deren Vereinszweck darauf schliessen lässt, dass der Erlös
-aus der Lottoveranstaltung nicht privaten Interessen dient, sondern zur
-Unterstützung von Tätigkeiten eingesetzt wird, die in der Regel in Vereinsform ausgeübt werden.3)
+Geltungsbereich
+
+Diese Verordnung regelt die Durchführung der gemäss Art. 2 des Bundesgesetzes vom 8. Juni 1923
+betreffend die Lotterien und die gewerbsmässigen Wetten dem kantonalen Recht unterstehenden Lotterien (Tombolas und Lottos).
+1
+
+§ 2
+
+Begriffe
+
+Tombolas und Lottos sind Veranstaltungen, die bei einem Unterhaltungsanlass durchgeführt werden,
+deren Gewinne nicht in Geldbeträgen bestehen und bei denen die Ausgabe der Lose bzw. der Einsatz karten, die Ziehung der Lose bzw. der Nummern und die Ausrichtung der Gewinne in unmittelbarem
+Zusammenhang mit dem Unterhaltungsanlass erfolgen.
+1
+
+§ 3
+
+Zugelassene Veranstalterinnen und Veranstalter
+
+Tombolas und Lottos dürfen nur von Vereinen und anderen Körperschaften mit Sitz im Kanton Ba sel-Stadt durchgeführt werden.
 2
-Die Erteilung einer Lottobewilligung wird verweigert:
-– wenn der Gesuchsteller mit der Organisation und Durchführung des
-Lottos Personen beauftragt, welche diese Tätigkeit berufs- oder gewerbsmässig ausüben;
-– wenn der verantwortliche Vertreter des Veranstalters oder der
-durchführende Verein keine Gewähr für die korrekte Durchführung
-der Lottoveranstaltung bietet;
-– wenn der Veranstalter im laufenden Jahr bereits eine Lotterie oder
-ein Gartenfest mit Tombola durchgeführt hat;
-– wenn der Veranstalter eine Lottobewilligung unter falschem Namen
-erschlichen oder seinen Namen für einen anderen Organisator zur
-Verfügung gestellt hat.
+Personenvereinigungen, die einen geschlossenen Charakter aufweisen oder die im öffentlichen Leben
+nicht in Erscheinung treten, und Erwerbsunternehmungen dürfen keine Tombolas oder Lottos durchführen.
+1
+
+§ 4
+
+Anzahl der Veranstaltungen pro Jahr
+
+Jede Veranstalterin oder jeder Veranstalter darf pro Jahr zwei Tombolas und ein Lotto durchführen.
+Eine mehrtägige Tombola gilt als ein Anlass, wenn sie an einer mehrtägigen Veranstaltung durchgeführt wird.
+3
+Ein zweitägiges Lotto gilt als ein Anlass, wenn es an zwei aufeinanderfolgenden Tagen durchgeführt
+wird.
+1
+2
+
+§ 5
+
+Meldepflicht
+
+Die Veranstalterin oder der Veranstalter einer Tombola oder eines Lottos hat den geplanten Anlass
+mindestens zwei Wochen vor dem Anlass dem Bauinspektorat 2) zu melden.
+2
+Der Anlass darf nur durchgeführt werden, wenn eine Bestätigung des Bauinspektorats 3) vorliegt, dass
+dem Vorhaben nichts entgegensteht.
+3
+Von der Meldepflicht ausgenommen sind Tombolas und Lottos in geschlossenen Gesellschaften. Die
+Befreiung von der Meldepflicht entbindet nicht von der Pflicht, die Vorschriften des materiellen
+Rechts einzuhalten.
+1
 
 1)
-
-SR 935.51.
-SG 561.100.
-3)
-§§ 1 Abs. 1, 2 Abs. 1, 3 und 4 Abs. 4 in der Fassung des RRB vom 25. 7. 1989
-(wirksam seit 30. 7. 1989).
 2)
+3)
+
+SG 561.100.
+§ 5 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 5 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 
 1
-1. 10. 2008 80
 
 561.150
 
-Lotterien / Kollekten
+Lottoverordnung
 
-Zulässige Plansumme
-§ 2. Die Plansumme (Gesamtwert der zum Verkauf gelangenden
-Einsatzkarten) darf den Betrag von Fr. 15 000.– nicht übersteigen.4)
-2
-Die Gaben müssen eine Stunde vor Spielbeginn zur Kontrolle aufgelegt und mit dem Marktwert bezeichnet sein. Gleichzeitig ist für sämtliche Gänge eine Liste zu erstellen, aus der die Preise für jeden Durchgang und deren Marktwert kontrollierbar und ersichtlich ist.
+§ 6
+1
+
+Inhalt der Meldung
+
+Die Meldung hat insbesondere folgende Informationen zu enthalten:
+a)
+Angaben zur Veranstalterin oder zum Veranstalter (Name, Sitz, Zweck usw.);
+b) eine innerhalb des Vereins oder der Körperschaft für die Veranstaltung verantwortliche Person;
+c)
+die Angabe des Zwecks, für den der Ertrag verwendet werden soll;
+d) den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem die Tombola oder das Lotto durchgeführt werden soll;
+e)
+die Plansumme und den Gesamtwert der Gewinne;
+f)
+für Tombolas zusätzlich zu den in lit. a–e genannten Informationen die Anzahl Lose und die
+Anzahl Treffer.
+
+§ 7
+
+Ankündigung
+
+Aus allen Publikationen, die auf eine Tombola oder ein Lotto hinweisen, muss deutlich hervorgehen,
+wer den Anlass durchführt.
+1
+
+§ 8
+
+Verkauf der Lose und Karten
+
+Tombolalose und Lottokarten dürfen nur am Anlass verkauft werden. Jeder Vorverkauf ist untersagt.
+Der Verkauf von Tombolalosen und Lottokarten darf nicht verknüpft werden mit dem Verkauf von
+Eintrittskarten und dem Verkauf von Produkten oder Dienstleistungen.
 3
-Der Naturalwert der Preise muss im Durchschnitt mindestens 40%
-des Ertrages aus dem Einsatzkartenverkauf betragen und darf pro Lottogang den Wert von Fr. 500.– nicht übersteigen. Pro Durchgang müssen mindestens drei Preise abgegeben werden.
-Art der Gewinne
-§ 3.5) Als Preise dürfen nur Naturalgaben (ohne Edelmetalle und Spirituosen) abgegeben werden; Bargeld darf nicht ausbezahlt werden.
-Für die Abgabe von Lebensmitteln, insbesondere Fleischwaren, gelten
-die Vorschriften des Lebensmittelgesetzes bzw. der Fleischschauverordnung.6)
+Der Preis der einzelnen Lottokarten darf höchstens CHF 5 betragen. Die Abgabe von Dauerkarten ist
+verboten.
+1
 2
-Der Rückkauf der Preise durch den Veranstalter ist nicht gestattet.
+
+§ 9
+
+Gewinne
+
+Die Ausrichtung der Gewinne hat am Anlass zu erfolgen.
+Als Gewinne sind ausschliesslich Waren sowie Gutscheine für nach Art und Wert genau bezeichnete
+Waren und Dienstleistungen zugelassen. Die Abgabe von Warengewinnen in Form von Gutscheinen
+darf nicht von Bedingungen und Auflagen abhängig gemacht werden. Eine angemessene Beschränkung ihrer Gültigkeitsdauer ist hingegen möglich.
 3
-Den Naturalgaben gleichgestellt sind die Gutscheine für nach Art
-und Wert genau bezeichnete Dienstleistungen.
-Einsatzkarten und Ausrichtung der Gewinne
-§ 4. Der Verkauf der Einsatzkarten, die Ermittlung der Gewinner
-und die Ausrichtung der Gewinne darf nur während und am Ort des
-Anlasses erfolgen.
-2
-Die Einsatzkarten müssen für sich herausgegeben werden; sie dürfen
-nicht mit anderen Verbindlichkeiten, z. B. mit Eintrittskarten, verbunden werden.
-3
-Der Preis der einzelnen Lottokarten darf höchstens Fr. 2.– betragen.
-Die Abgabe von Dauerkarten ist verboten.
+Bargeld, Edelmetalle, Spirituosen sowie in Geld einlösbare Gutscheine dürfen nicht als Gewinne ab gegeben werden.
 4
-Einsatzkarten dürfen nur bis zum Betrag von Fr. 15 000.– verkauft
-werden. Der Veranstalter hat daher die geleisteten Einsätze laufend zu
-addieren.7)
-Bewilligungsgebühr
-§ 5. Die Bewilligungsgebühr beträgt 10% der verkauften Einsatzkarten.
+Der Rückkauf der Preise durch die Veranstalterin oder den Veranstalter ist nicht gestattet.
+1
 2
-Der Veranstalter kann verpflichtet werden, die Gebühr im voraus zu
-entrichten oder Sicherstellung zu leisten.
+
+§ 10
+1
+2
+
+Gewinnsumme
+
+Die Gewinnsumme hat mindestens 40% der Plansumme zu betragen.
+Der Wert der Gewinne bemisst sich nach ihrem Marktpreis.
+
+§ 11
+
+Durchführung der Veranstaltungen
+
+Die Veranstalterinnen oder Veranstalter dürfen mit der Organisation und Durchführung der Veranstaltungen keine Personen beauftragen, die diese Tätigkeit gewerbsmässig ausüben.
+1
+
+§ 12
+
+Zweckgebundenheit der Beträge
+
+Die Erträge dürfen nur im Rahmen des statutarischen Zwecks der Veranstalterin oder des Veranstalters und für die Deckung der Kosten des Unterhaltungsanlasses verwendet werden; ausgenommen
+bleiben Zuwendungen an gemeinnützige oder wohltätige Institutionen.
+1
+
+2
+
+561.150
+
+Lottoverordnung
+
+§ 13
+
+Sperre
+
+Hat die Veranstalterin oder der Veranstalter bei der Vorbereitung oder Durchführung einer Tombola
+oder eines Lottos Vorschriften oder Auflagen missachtet, so kann die Veranstalterin oder der Veranstalter für mindestens ein Jahr und höchstens fünf Jahre von der Durchführung von Tombolas und Lottos ausgeschlossen werden.
+2
+Die Verfolgung strafrechtlicher Tatbestände bleibt vorbehalten.
+1
+
+§ 14
+1
+
+Zuständigkeit
+
+Der Vollzug dieser Verordnung obliegt dem Bauinspektorat 4).
+
+§ 15
+
+Bearbeitungsgebühr
+
+Für Verfügungen wird je nach Aufwand eine Bearbeitungsgebühr von CHF 100 bis CHF 1'000 erhoben.
+2
+Die Zahlungsfrist für die Gebühr beträgt 30 Tage.
+3
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+4
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+a)
+erste Mahnung
+gratis
+b) Mahngebühren ab zweiter Mahnung
+je CHF 40
+c)
+Umtriebsgebühr für Inkassomassnahmen
+CHF 50
+1
+
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+5
+
+§ 16
+
+Rechtspflege
+
+Gegen Verfügungen des Bauinspektorats 5) kann nach den allgemeinen Bestimmungen Rekurs erhoben werden.
+1
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 6) Auf den gleichen Zeitpunkt hin wird
+die Verordnung über die Durchführungvon Lottoveranstaltungen im Kanton Basel-Stadt (Lottoverordnung) vom 21. August 1979 aufgehoben.
 
 4)
-
-§ 2 Abs. 1: Siehe Fussnote 3.
-§ 3: Siehe Fussnote 3.
-§ 3 Abs. 1: Die Kantonale Fleischschauverordnung ist aufgehoben. Massgebend ist jetzt die VV zum BG über Lebensmittel und Gebrauchsgegenstände
-vom 8. 7. 2008 (SG 351.100).
-7)
-§ 4 Abs. 4: Siehe Fussnote 3.
 5)
 6)
 
-2
-
-Lottoverordnung
-
-561.150
-
-Abrechnung
-§ 6. Innert zehn Tagen nach Abschluss der Lottoveranstaltung hat
-der Veranstalter eine vollständige Abrechnung mit den amtlichen Abrechnungsformularen und sämtlichen Belegen vorzulegen. Gleichzeitig ist die Bewilligungsgebühr zu entrichten.
-2
-Wird die Gebühr nach erfolgter Mahnung innert zehn Tagen nicht
-bezahlt, so wird dem Veranstalter in den darauffolgenden zwei Jahren
-keine Bewilligung mehr erteilt.
-3
-Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
-in § 14 b der Verordnung zum Verwaltungsgebührengesetz8).
-Durchführung von Lottoveranstaltungen
-§ 7. Die Durchführung von Lottoveranstaltungen ist nur in der Zeit
-vom 1. Oktober bis 31. März gestattet, und zwar innerhalb der gesetzlichen Öffnungszeiten der Wirtschaften. An den Weihnachtstagen, an
-Silvester und während der Fasnacht (Freitag, Samstag und Sonntag vor
-dem Morgenstraich und in der Fasnachtswoche) sowie in der Karwoche
-werden keine Bewilligungen erteilt.
-2
-Dem gleichen Verein wird pro Jahr höchstens eine Lottobewilligung
-erteilt. Diese berechtigt, an maximal zwei Tagen zu spielen.
-3
-Es ist nicht gestattet, dass ein Verein seinen Namen für einen anderen
-Veranstalter hergibt oder den Erlös für andere als Vereinszwecke verwendet; ausgenommen bleiben Zuwendungen an gemeinnützige oder
-wohltätige Institutionen.
-4
-Der Veranstalter hat auf Verlangen den polizeilichen Kontrollorganen vor, während und nach der Lottoveranstaltung Einsicht in sämtliche Unterlagen, Aufstellungen usw. zu gewähren. Bei Widerhandlung
-oder Nichtbefolgung dieser Vorschriften kann die Veranstaltung unterbrochen oder aufgehoben werden.
-Ankündigung einer Lottoveranstaltung
-§ 8. Aus allen Publikationen, die auf eine Lottoveranstaltung hinweisen, muss deutlich hervorgehen, wer den Anlass durchführt.
-Lärmimmissionen
-§ 9. Durch den Veranstalter und den Wirt sind geeignete Massnahmen zu treffen, um Lärmimmissionen vor, während und nach dem Anlass in einem zumutbaren Rahmen zu halten. Bei Eingang berechtigter
-Klagen können weitere Bewilligungen verweigert werden.
-
-8)
-
-§ 6 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 14: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 16: Jetzt: Bau- und Gastgewerbeinspektorat.
+Wirksam seit 9. 4. 2010.
 
 3
-1. 10. 2008 80
-
-561.150
-
-Lotterien / Kollekten
-
-Strafbestimmungen
-§ 10. Die für die Durchführung verantwortlichen Funktionäre, welche die Bestimmungen des Bundesgesetzes vom 8. Juni 1923 betreffend
-die Lotterien und die gewerbsmässigen Wetten und die Vorschriften
-dieses Reglements oder allfällige weitere Bewilligungsauflagen verletzen, werden, gestützt auf Art. 292 StGB, mit Haft oder Busse bestraft.
-Zuständige Behörde
-§ 11. Der Vollzug dieser Verordnung obliegt dem Sicherheitsdepartement9).
-Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
-Wirksamkeit.
-
-9)
-
-4
-
-§ 11: Umbenennung «Polizei- und Militärdepartement des Kantons BaselStadt» in «Sicherheitsdepartement des Kantons Basel-Stadt» durch RRB vom
-14. 9. 2004 (wirksam seit 1. 1. 2005).
