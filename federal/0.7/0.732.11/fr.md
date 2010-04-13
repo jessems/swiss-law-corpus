@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20070329/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20070329-fr-pdf-a.pdf"
+version: "2010-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20100414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20100414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19991
 Instrument de ratification déposé par la Suisse le 5 avril 2000
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 3 juillet 2007)
+(Etat le 14
+
+avril 2010)
 
 Préambule
 Les Parties contractantes –
@@ -174,8 +176,9 @@ de stockage définitif. Ces étapes comprennent les opérations de décontaminat
 e)
 
 «Durée de vie utile» s’entend de la période au cours de laquelle une installation de gestion de combustible usé ou de déchets radioactifs est utilisée aux
-fins prévues. Dans le cas d’une installation de stockage définitif, cette période commence au moment où du combustible usé ou des déchets radioactifs sont mis en place pour la première fois dans l’installation et se termine
-avec la fermeture de celle-ci;
+fins prévues. Dans le cas d’une installation de stockage définitif, cette période commence au moment où du combustible usé ou des déchets radioactifs
+sont mis en place pour la première fois dans l’installation et se termine avec
+la fermeture de celle-ci;
 3
 
 0.732.11
@@ -1287,13 +1290,7 @@ En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présen
 Fait à Vienne, le 5 septembre 1997.
 (Suivent les signatures)
 
-23
-
-0.732.11
-
-Energie
-
-Champ d'application le 3 juillet 20078
+Champ d'application le 14 avril 20108
 Etats parties
 
 Ratification
@@ -1310,35 +1307,20 @@ Brésil
 Bulgarie
 Canada
 Chine* a
+Chypre
 Communauté européenne
 de l'énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Croatie
 Danemarkb
+Emirats arabes unis
 Espagne
 Estonie
 Etats-Unis
 Finlande
 France
-Grèce
-Hongrie
-Irlande
-Islande
-Italie
-Japon*
-Kirghizistan
-Lettonie
-Lituanie
-Luxembourg
-Maroc
-Nigéria
-Norvège
-Pays-Basc
-Pologne
-République tchèque
-Roumanie
-Royaume-Uni
+Géorgie
 
 15 novembre
 13 octobre
@@ -1351,6 +1333,7 @@ Royaume-Uni
 21 juin
 7 mai
 13 septembre
+21 octobre
 
 2006 A
 1998
@@ -1363,6 +1346,7 @@ Royaume-Uni
 2000
 1998
 2006 A
+2009 A
 
 13 février
 18 juin
@@ -1375,6 +1359,7 @@ Royaume-Uni
 18 juin
 18 juin
 12 décembre
+19 janvier
 
 2007
 2001
@@ -1387,16 +1372,106 @@ Royaume-Uni
 2001
 2001
 2006
+2010
 
 4 octobre
 16 novembre
 10 mai
 3 septembre
+31 juillet
 11 mai
 3 février
 15 avril
 10 février
 27 avril
+22 juillet
+
+2005 A
+2002
+1999
+1999
+2009 A
+1999
+2006
+2003
+2000
+2000
+2009 A
+
+2 janvier
+15 décembre
+18 juin
+18 juin
+29 octobre
+18 juin
+4 mai
+14 juillet
+18 juin
+18 juin
+20 octobre
+
+2006
+2002
+2001
+2001
+2009
+2001
+2006
+2003
+2001
+2001
+2009
+
+8
+
+Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+23
+
+0.732.11
+
+Energie
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Grèce
+Hongrie
+Irlande
+Islande
+Italie
+Japon*
+Kirghizistan
+Lettonie
+Lituanie
+Luxembourg
+Macédoine
+Maroc
+Moldova*
+Nigéria
+Norvège
+Ouzbékistan
+Pays-Basc
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Russie
+Sénégal
+Slovaquie
+Slovénie
+Suède
+Suisse
+Tadjikistan
+Ukraine
+Uruguay
+
 18 juillet
 2 juin
 20 mars
@@ -1407,130 +1482,25 @@ Royaume-Uni
 27 mars
 16 mars
 21 août
+31 décembre
 23 juillet
+23 février
 4 avril
 12 janvier
+19 juillet
 26 avril
 5 mai
+15 mai
 25 mars
 6 septembre
 12 mars
-
-2005 A
-2002
-1999
-1999
-1999
-2006
-2003
-2000
-2000
-2000
-1998
-2001
-2006 A
-2006
-2003 A
-2006 A
-2000
-2004
-2001
-1999
-2007 A
-1998
-2000
-2000
-1999
-1999
-2001
-
-2 janvier
-15 décembre
-18 juin
-18 juin
-18 juin
-4 mai
-14 juillet
-18 juin
-18 juin
-18 juin
-18 juin
-18 juin
-27 avril
-9 mai
-24 novembre
-18 mars
-18 juin
-14 juin
-19 novembre
-18 juin
-3 juillet
-18 juin
-18 juin
-18 juin
-18 juin
-18 juin
-18 juin
-
-2006
-2002
-2001
-2001
-2001
-2006
-2003
-2001
-2001
-2001
-2001
-2001
-2006
-2006
-2003
-2007
-2001
-2004
-2001
-2001
-2007
-2001
-2001
-2001
-2001
-2001
-2001
-
-8
-
-24
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-0.732.11
-
-Sûreté de la gestion du combustible usé et des déchets radioactifs
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Russie
-Slovaquie
-Slovénie
-Suède
-Suisse
-Ukraine
-Uruguay
-
 19 janvier
+24 décembre
 6 octobre
 25 février
 29 juillet
 5 avril
+12 décembre
 24 juillet
 28 décembre
 
@@ -1541,46 +1511,113 @@ a
 b
 c
 
+24
+
 Entrée en vigueur
 
+2000
+1998
+2001
+2006 A
 2006
+2003 A
+2006 A
+2000
+2004
+2001
+2009 A
+1999
+2010 A
+2007 A
+1998
+2009 A
+2000
+2000
+2009 A
+1999
+1999
+2001
+2006
+2008 A
 1998
 1999
 1999
 2000
+2007 A
 2000
 2005 A
 
+18 juin
+18 juin
+18 juin
+27 avril
+9 mai
+24 novembre
+18 mars
+18 juin
+14 juin
+19 novembre
+31 mars
+18 juin
+24 mai
+3 juillet
+18 juin
 19 avril
 18 juin
 18 juin
+13 août
 18 juin
 18 juin
+18 juin
+19 avril
+24 mars
+18 juin
+18 juin
+18 juin
+18 juin
+11 mars
 18 juin
 28 mars
 
+2001
+2001
+2001
 2006
+2006
+2003
+2007
+2001
+2004
+2001
+2010
+2001
+2010
+2007
+2001
+2009
+2001
+2001
+2009
+2001
+2001
+2001
+2006
+2009
 2001
 2001
 2001
 2001
+2008
 2001
 2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
 consulté à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA): www.iaea.org ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+(AIEA): www.iaea.org (http://ola.iaea.org/OLA/treaties/multi.asp) ou obtenus
+à la Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la
 République populaire de Chine.
 La Convention ne s'applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
-
-25
-
-0.732.11
-
-26
-
-Energie
