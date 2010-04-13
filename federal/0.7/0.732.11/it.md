@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2007-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20070329/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20070329-it-pdf-a.pdf"
+version: "2010-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20100414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20100414-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19992
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 3 luglio 2007)
+(Stato 14 aprile 2010)
 
 Preambolo
 Le Parti contraenti,
@@ -1206,7 +1206,8 @@ Firma, ratifica, accettazione, approvazione, adesione
 1. La presente Convenzione è aperta alla firma di tutti gli Stati presso la Sede
 dell’Agenzia, a Vienna, a partire dal 29 settembre 1997 e fino alla sua entrata in
 vigore.
-2. La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione degli Stati firmatari.
+2. La presente Convenzione è sottoposta alla ratifica, all’accettazione o
+all’approvazione degli Stati firmatari.
 3. Dopo la sua entrata in vigore, la presente Convenzione sarà aperta all’adesione di
 tutti gli Stati.
 4. i)
@@ -1339,89 +1340,64 @@ Fatto a Vienna il 5 settembre 1997.
 Sicurezza dello smaltimento
 di combustibile esaurito e dei rifiuti radioattivi
 
-Campo d’applicazione della convenzione il 3 luglio 20079
+Campo di applicazione il 14 aprile 20109
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Argentina
-14 novembre
 Australia
-5 ottobre
 Austria
-13 giugno
 Belarus
-26 novembre
 Belgio
-5 novembre
 Brasile
-17 febbraio
 Bulgaria
-21 giugno
 Canada
-7 maggio
+Ceca, Repubblica
 Cina* a
-13 settembre
+Cipro
+Comunità Europea dell'Energia
+Atomica (CEEA/EURATOM)*
 Corea (Sud)
-16 novembre
 Croazia
-10 maggio
-Danimarcab
-3 settembre
+Danimarca* b
+Emirati Arabi Uniti
 Estonia
-3 febbraio
-Comunità europea dell’energia 4 ottobre
-atomica (EURATOM)*
 Finlandia
-10 febbraio
 Francia
-27 aprile
+Georgia
 Germania
-13 ottobre
 Giappone*
-26 agosto
 Grecia
-18 luglio
-Islanda
-27 gennaio
 Irlanda
-20 marzo
+Islanda
 Italia
-8 febbraio
 Kirghizistan
-18 dicembre
 Lettonia
-27 marzo
 Lituania
-16 marzo
 Lussemburgo
-21 agosto
+Macedonia
 Marocco
-23 luglio
+Moldova*
 Nigeria
-4 aprile
 Norvegia
-12 gennaio
 Paesi Bassic
-26 aprile
 Polonia
-5 maggio
-Regno Unito
-12 marzo
-Repubblica Ceca
-25 marzo
-Romania
-6 settembre
-Russia
-19 gennaio
-Slovacchia
-6 ottobre
-Slovenia
-25 febbraio
-9
+Portogallo
 
-Entrata in vigore
+14 novembre
+5 ottobre
+13 giugno
+26 novembre
+5 novembre
+17 febbraio
+21 giugno
+7 maggio
+25 marzo
+13 settembre
+21 ottobre
+4 ottobre
 
 2000
 2003
@@ -1431,11 +1407,9 @@ Entrata in vigore
 2006
 2000
 1998
+1999
 2006 A
-2002
-1999
-1999
-2006
+2009 A
 2005 A
 
 18 giugno
@@ -1446,11 +1420,9 @@ Entrata in vigore
 18 maggio
 18 giugno
 18 giugno
+18 giugno
 12 dicembre
-15 dicembre
-18 giugno
-18 giugno
-4 maggio
+19 gennaio
 2 gennaio
 
 2001
@@ -1461,88 +1433,125 @@ Entrata in vigore
 2006
 2001
 2001
-2006
-2002
-2001
 2001
 2006
+2010
 2006
 
+16 novembre
+10 maggio
+3 settembre
+31 luglio
+3 febbraio
+10 febbraio
+27 aprile
+22 luglio
+13 ottobre
+26 agosto
+18 luglio
+20 marzo
+27 gennaio
+8 febbraio
+18 dicembre
+27 marzo
+16 marzo
+21 agosto
+31 dicembre
+23 luglio
+23 febbraio
+4 aprile
+12 gennaio
+26 aprile
+5 maggio
+15 maggio
+
+2002
+1999
+1999
+2009 A
+2006
 2000
 2000
+2009 A
 1998
 2003 A
 2000
-2006 A
 2001
+2006 A
 2006
 2006 A
 2000
 2004
 2001
+2009 A
 1999
+2010 A
 2007 A
 1998
 2000
 2000
-2001
-1999
-1999
-2006
-1998
-1999
+2009 A
 
+15 dicembre
 18 giugno
 18 giugno
+29 ottobre
+4 maggio
+18 giugno
+18 giugno
+20 ottobre
 18 giugno
 24 novembre
 18 giugno
-27 aprile
 18 giugno
+27 aprile
 9 maggio
 18 marzo
 18 giugno
 14 giugno
 19 novembre
+31 marzo
 18 giugno
+24 maggio
 3 luglio
 18 giugno
 18 giugno
 18 giugno
-18 giugno
-18 giugno
-18 giugno
-19 aprile
-18 giugno
-18 giugno
+13 agosto
 
+2002
 2001
 2001
+2009
+2006
+2001
+2001
+2009
 2001
 2003
 2001
-2006
 2001
+2006
 2006
 2007
 2001
 2004
 2001
+2010
 2001
+2010
 2007
 2001
 2001
 2001
-2001
-2001
-2001
-2006
-2001
-2001
+2009
 
-Completa quello in RU 2005 56.
+9
+
+Entrata in vigore
+
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/trattati).
 
 23
 
@@ -1555,67 +1564,101 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Regno Unito
+Romania
+Russia
+Senegal
+Slovacchia
+Slovenia
 Spagna
 Stati Uniti
 Sudafrica
 Svezia
 Svizzera
+Tagikistan
 Ucraina
 Ungheria
 Uruguay
+Uzbekistan
 
+12 marzo
+6 settembre
+19 gennaio
+24 dicembre
+6 ottobre
+25 febbraio
 11 maggio
 15 aprile
 15 novembre
 29 luglio
 5 aprile
+12 dicembre
 24 luglio
 2 giugno
 28 dicembre
-
-*
-
-a
-b
-c
-
-24
+19 luglio
 
 Entrata in vigore
 
+2001
+1999
+2006
+2008 A
+1998
+1999
 1999
 2003
 2006 A
 1999
 2000
+2007 A
 2000
 1998
 2005 A
+2009 A
 
+18 giugno
+18 giugno
+19 aprile
+24 marzo
+18 giugno
+18 giugno
 18 giugno
 14 luglio
 13 febbraio
 18 giugno
 18 giugno
+11 marzo
 18 giugno
 18 giugno
 28 marzo
+19 aprile
 
+2001
+2001
+2006
+2009
+2001
+2001
 2001
 2003
 2007
 2001
 2001
+2008
 2001
 2001
 2006
+2009
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, non sono pubblicate nella RU. Il testo, in inglese, può essere
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
 consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
-www.iaea.org oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non è applicabile alla Regione amministrativa speciale (RAS) di Macao della
-Repubblica Popolare Cinese.
-La Conv. non è applicabile alle isole Färöer e Groenlandia.
-Per il Regno in Europa
+www.iaea.org (http://ola.iaea.org/OLA) oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Per il Regno in Europa.
+b Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare
+Cinese.
+c Non vale per le Isole Färöer e Groenland.
+
+24
