@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2007-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20070607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20070607-de-pdf-a.pdf"
+version: "2010-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20100414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20100414-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 7. Juni 2007)
+(Stand am 14. April 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt
@@ -286,23 +286,23 @@ b)
 Bei Angelegenheiten, die in ihren Zuständigkeitsbereich fallen, handeln diese Organisationen bei Ausübung der Rechte und Erfüllung der Pflichten, die
 dieses Übereinkommen den Vertragsstaaten zuweist, in eigenem Namen.
 
-c)
-
-Bei der Hinterlegung ihrer Beitrittsurkunde übermittelt eine solche Organisation dem Depositar eine Erklärung, in der sie den Umfang ihrer Zuständig-
-
 5
 
 0.732.321.1
 
 Energie
 
-keit betreffend die durch dieses Übereinkommen erfassten Angelegenheiten
+c)
+
+Bei der Hinterlegung ihrer Beitrittsurkunde übermittelt eine solche Organisation dem Depositar eine Erklärung, in der sie den Umfang ihrer Zuständigkeit betreffend die durch dieses Übereinkommen erfassten Angelegenheiten
 angibt.
+
 d)
+
+Eine solche Organisation besitzt keine zusätzliche Stimme neben den Stimmen ihrer Mitgliedstaaten.
 
 Art. 13
 
-Eine solche Organisation besitzt keine zusätzliche Stimme neben den Stimmen ihrer Mitgliedstaaten.
 Vorläufige Anwendung
 
 Ein Staat kann bei der Unterzeichnung oder zu einem späteren Zeitpunkt, bevor
@@ -339,20 +339,19 @@ Depositar
 (1) Der Generaldirektor der Organisation ist der Depositar dieses Übereinkommens.
 (2) Der Generaldirektor der Organisation notifiziert den Vertragsstaaten und allen
 anderen Staaten umgehend
+a)
 
 6
 
-a)
-
 jede Unterzeichnung dieses Übereinkommens oder eines Änderungsprotokolls;
-
-b)
-
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen oder einem Änderungsprotokoll;
 
 Frühzeitige Benachrichtigung bei nuklearen Unfällen
 
 0.732.321.1
+
+b)
+
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu diesem Übereinkommen oder einem Änderungsprotokoll;
 
 c)
 
@@ -390,7 +389,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 7. Juni 20074
+Geltungsbereich am 14. April 2010, Nachtrag4
 Vertragsstaaten
 
 Ratifikation
@@ -411,20 +410,20 @@ Argentinien*
 17. Januar
 Armenien
 24. August
-22. September
 Australien*
+22. September
 Bangladesch*
 7. Januar
-26. Januar
 Belarus*
+26. Januar
 Belgien
 4. Januar
 Bolivien*
 22. August
 Bosnien und Herzegowina
 30. Juni
-4. Dezember
 Brasilien*
+4. Dezember
 Bulgarien
 24. Februar
 Chile
@@ -442,14 +441,16 @@ El Salvador*
 Estland
 9. Mai
 Europäische Atomgemeinschaft
-14. November
 (EURATOM)*
+14. November
 Finnland
 11. Dezember
-Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO)*
-19. Oktober
+Ernährungs- und Landwirtschaftsorganisation der
+Vereinten Nationen (FAO)* 19. Oktober
 Frankreich*
 6. März
+Gabun
+19. Februar
 Griechenland
 6. Juni
 Guatemala
@@ -460,16 +461,14 @@ Indonesien*
 12. November
 Irak*
 21. Juli
-9. Oktober
 Iran*
-Irland*
+9. Oktober
+Irland
 13. September
 Island
 27. September
 Israel*
 25. Mai
-Italien*
-8. Februar
 4
 
 8
@@ -547,6 +546,7 @@ Inkrafttreten
 
 1990 B
 1989
+2008 B
 1991
 1988
 1988
@@ -556,11 +556,12 @@ Inkrafttreten
 1991
 1989
 1989
-1990
 
 19. November 1990
 6. April
 1989
+20. März
+2008
 7. Juli
 1991
 8. September 1988
@@ -576,11 +577,9 @@ Inkrafttreten
 1989
 25. Juni
 1989
-11. März
-1990
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/vertraege).
 
 0.732.321.1
 
@@ -594,6 +593,7 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Italien*
 Japan
 Jordanien
 Kamerun
@@ -606,10 +606,12 @@ Kuba*
 Kuwait
 Lettland
 Libanon
+Libyen
 Liechtenstein
 Litauen
 Luxemburg
 Malaysia*
+Mali
 Marokko
 Mauritius*
 Mazedonien
@@ -618,12 +620,14 @@ Moldau
 Monaco*
 Mongolei
 Montenegro
+Mosambik
 Myanmar*
 Neuseeland
 Nicaragua*
 Niederlande
 Nigeria
 Norwegen
+Oman
 Österreich
 Pakistan*
 Panama
@@ -632,12 +636,8 @@ Philippinen
 Polen
 Portugal
 Rumänien*
-Russland*
-Saudi-Arabien*
-Schweden
-Schweiz
-Serbien
 
+8. Februar
 9. Juni
 11. Dezember
 17. Januar
@@ -650,10 +650,12 @@ Serbien
 13. Mai
 28. Dezember
 17. April
+13. August
 19. April
 16. November
 26. September
 1. September
+1. Oktober
 7. Oktober
 17. August
 20. September
@@ -662,12 +664,14 @@ Serbien
 19. Juli
 11. Juni
 21. März
+30. Oktober
 18. Dezember
 11. März
 11. November
 23. September
 10. August
 26. September
+9. Juli
 18. Februar
 11. September
 1. April
@@ -676,14 +680,10 @@ Serbien
 24. März
 30. April
 12. Juni
-23. Dezember
-3. November
-27. Februar
-31. Mai
-5. Februar
 
 Inkrafttreten
 
+1990
 1987
 1987
 2006
@@ -696,10 +696,12 @@ Inkrafttreten
 2003 B
 1992 B
 1997
+2009 B
 1994
 1994 B
 2000
 1987 U
+2007
 1993
 1992 B
 1996 N
@@ -708,12 +710,14 @@ Inkrafttreten
 1989
 1987
 2007 N
+2009 B
 1997 B
 1987 B
 1993 B
 1991
 1990
 1986 U
+2009 B
 1988
 1989 B
 1999
@@ -722,12 +726,9 @@ Inkrafttreten
 1988
 1993
 1990 B
-1968
-1989 B
-1987
-1988
-2002 N
 
+11. März
+1990
 10. Juli
 1987
 11. Januar
@@ -751,6 +752,7 @@ Inkrafttreten
 1993
 18. Mai
 1997
+12. September 2009
 20. Mai
 1994
 17. Dezember 1994
@@ -758,6 +760,8 @@ Inkrafttreten
 2000
 2. Oktober
 1987
+30. Oktober
+2007
 7. November 1993
 17. September 1992
 17. September 1991
@@ -771,6 +775,7 @@ Inkrafttreten
 1987
 3. Juni
 2006
+29. November 2009
 18. Januar
 1998
 11. April
@@ -781,6 +786,8 @@ Inkrafttreten
 10. September 1990
 27. Oktober
 1986
+8. August
+2009
 20. März
 1988
 12. Oktober
@@ -797,15 +804,6 @@ Inkrafttreten
 1993
 13. Juli
 1990
-24. Januar
-1987
-4. Dezember 1989
-30. März
-1987
-1. Juli
-1988
-27. April
-1992
 9
 
 0.732.321.1
@@ -820,6 +818,12 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Russland*
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
+Serbien
 Singapur
 Slowakei*
 Slowenien
@@ -845,6 +849,12 @@ Weltorganisation für
 Meteorologie (WMO)*
 Zypern
 
+23. Dezember
+3. November
+27. Februar
+31. Mai
+24. Dezember
+5. Februar
 15. Dezember
 10. Februar
 7. Juli
@@ -865,6 +875,12 @@ Zypern
 9. Februar
 29. September
 
+1968
+1989 B
+1987
+1988
+2008
+2002 N
 1997 B
 1993 N
 1992 N
@@ -885,6 +901,17 @@ Zypern
 1990
 1987 B
 
+24. Januar
+1987
+4. Dezember 1989
+30. März
+1987
+1. Juli
+1988
+23. Januar
+2009
+27. April
+1992
 15. Januar
 1998
 1. Januar
@@ -946,6 +973,7 @@ Inkrafttreten
 1990
 1989
 
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die englischen Texte können auf der Internet-Seite der International Atomic
-Energy Agency (IAEA) http://www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
+Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
+www.iaea.org (http://ola.iaea.org/OLA) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
