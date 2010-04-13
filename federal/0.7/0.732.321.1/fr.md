@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convention du 26 septembre 1986 sur la notification rapide d'un accident nucléaire"
 lang: "fr"
-version: "2007-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20070607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20070607-fr-pdf-a.pdf"
+version: "2010-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20100414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20100414-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 7 juin 2007)
+(Etat le 14
+
+avril 2010)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -59,10 +61,9 @@ d)
 
 Le transport et le stockage de combustibles nucléaires ou de déchets radioactifs,
 
-RO 1988 1360; FF 1987 III 105
-RO 1988 1359
-
+RO 1988 1360
 1
+RO 1988 1359
 
 1
 
@@ -301,7 +302,8 @@ Art. 13
 
 Application provisoire
 
-Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente Convention à titre provisoire.
+Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente
+Convention à titre provisoire.
 Art. 14
 
 Amendements
@@ -392,7 +394,7 @@ quatre-vingt-six.
 
 Energie
 
-Champ d’application le 7 juin 20073
+Champ d’application le 14 avril 20103
 Etats parties
 
 Ratification
@@ -420,8 +422,8 @@ Bolivie*
 Bosnie et Herzégovine
 Brésil*
 Bulgarie
-Canada
 Cameroun
+Canada
 Chili
 Chine*
 Chypre
@@ -457,8 +459,8 @@ Estonie
 30 juin
 4 décembre
 24 février
-18 janvier
 17 janvier
+18 janvier
 15 novembre
 10 septembre
 4 janvier
@@ -481,8 +483,8 @@ Estonie
 1998 S
 1990
 1988
-1990
 2006
+1990
 2005
 1987
 1989 A
@@ -505,8 +507,8 @@ Estonie
 1er mars
 4 janvier
 26 mars
-18 février
 16 février
+18 février
 15 décembre
 11 octobre
 4 février
@@ -529,8 +531,8 @@ Estonie
 1992
 1991
 1988
-1990
 2006
+1990
 2005
 1987
 1989
@@ -591,11 +593,11 @@ Estonie
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-0.732.321.1
+(http://www.dfae.admin.ch/traites).
 
 Notification rapide d’un accident nucléaire
+
+0.732.321.1
 
 Etats parties
 
@@ -612,6 +614,7 @@ Entrée en vigueur
 Etats-Unis*
 Finlande
 France*
+Gabon
 Grèce
 Guatemala
 Hongrie
@@ -628,11 +631,13 @@ Jordanie
 Koweït
 Lettonie
 Liban
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
 Malaisie*
+Mali
 Maroc
 Maurice*
 Mexique
@@ -640,21 +645,20 @@ Moldova
 Monaco*
 Mongolie
 Monténégro
+Mozambique
 Myanmar*
 Nicaragua*
 Nigéria
 Norvège
 Nouvelle-Zélande
-Organisation des Nations Unies
-pour l’alimentation et
-l’agriculture (FAO)*
-Organisation mondiale de la santé
-(OMS) *
+Oman
 
 19 septembre 1988
 11 décembre 1986
 6 mars
 1989
+19 février
+2008 A
 6 juin
 1991
 8 août
@@ -682,12 +686,16 @@ Organisation mondiale de la santé
 28 décembre 1992 A
 17 avril
 1997
+13 août
+2009 A
 19 avril
 1994
 16 novembre 1994 A
 26 septembre 2000
 20 septembre 1996 S
 1er septembre 1987 Si
+1er octobre
+2007
 7 octobre
 1993
 17 août
@@ -702,6 +710,8 @@ Organisation mondiale de la santé
 1987
 21 mars
 2007 S
+30 octobre
+2009 A
 18 décembre 1997 A
 11 novembre 1993 A
 10 août
@@ -709,10 +719,13 @@ Organisation mondiale de la santé
 26 septembre 1986 Si
 11 mars
 1987 A
+9 juillet
+2009 A
 
 20 octobre
 11 janvier
 6 avril
+20 mars
 7 juillet
 8 septembre
 10 avril
@@ -729,11 +742,13 @@ Organisation mondiale de la santé
 13 juin
 28 janvier
 18 mai
+12 septembre
 20 mai
 17 décembre
 27 octobre
 17 septembre
 2 octobre
+30 octobre
 7 novembre
 17 septembre
 10 juin
@@ -741,15 +756,18 @@ Organisation mondiale de la santé
 19 août
 12 juillet
 3 juin
+29 novembre
 18 janvier
 12 décembre
 10 septembre
 27 octobre
 11 avril
+8 août
 
 1988
 1987
 1989
+2008
 1991
 1988
 1987
@@ -766,11 +784,13 @@ Organisation mondiale de la santé
 2003
 1993
 1997
+2009
 1994
 1994
 2000
 1991
 1987
+2007
 1993
 1992
 1988
@@ -778,25 +798,13 @@ Organisation mondiale de la santé
 1989
 1987
 2006
+2009
 1998
 1993
 1990
 1986
 1987
-
-19 octobre
-
-1990 A
-
-19 novembre
-
-1990
-
-10 août
-
-1988 A
-
-10 septembre 1988
+2009
 
 9
 
@@ -804,10 +812,15 @@ Organisation mondiale de la santé
 
 Etats parties
 
+Organisation des Nations Unies
+pour l’alimentation et
+l’agriculture (FAO)*
 Organisation météorologique
 mondiale (OMM) *
-Panama
+Organisation mondiale de la santé
+(OMS) *
 Pakistan*
+Panama
 Pays-Bas
 Pérou*
 Philippines
@@ -819,6 +832,7 @@ Roumanie*
 Royaume-Uni*
 Russie*
 Saint-Vincent-et-les Grenadines
+Sénégal
 Serbie
 Singapour
 Slovaquie*
@@ -831,9 +845,6 @@ Thaïlande*
 Tunisie
 Turquie*
 Ukraine*
-Uruguay
-Vietnam*
-*
 
 10
 
@@ -847,9 +858,27 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
+19 octobre
+
+1990 A
+
+19 novembre
+
+1990
+
 17 avril
-1er avril
+
+1990 A
+
+18 mai
+
+1990
+
+10 août
 11 septembre
+1er avril
 23 septembre
 17 juillet
 5 mai
@@ -861,6 +890,7 @@ réserve de ratification
 9 février
 23 décembre
 18 septembre
+24 décembre
 5 février
 15 décembre
 10 février
@@ -873,14 +903,10 @@ réserve de ratification
 24 février
 3 janvier
 26 janvier
-21 décembre
-29 septembre
 
-Entrée en vigueur
-
-1990 A
-1999
+1988 A
 1989 A
+1999
 1991
 1995 A
 1997 A
@@ -892,6 +918,7 @@ Entrée en vigueur
 1990
 1986
 2001 A
+2008
 2002 S
 1997 A
 1993 S
@@ -904,12 +931,10 @@ Entrée en vigueur
 1989
 1991
 1987
-1989 A
-1987 A
 
-18 mai
-2 mai
+10 septembre
 12 octobre
+2 mai
 24 octobre
 17 août
 5 juin
@@ -921,6 +946,7 @@ Entrée en vigueur
 12 mars
 24 janvier
 19 octobre
+23 janvier
 27 avril
 15 janvier
 1er janvier
@@ -933,12 +959,10 @@ Entrée en vigueur
 27 mars
 3 février
 26 février
-21 janvier
-30 octobre
 
-1990
-1999
+1988
 1989
+1999
 1991
 1995
 1997
@@ -950,6 +974,7 @@ Entrée en vigueur
 1990
 1987
 2001
+2009
 1992
 1998
 1993
@@ -962,12 +987,51 @@ Entrée en vigueur
 1989
 1991
 1987
+
+0.732.321.1
+
+Notification rapide d’un accident nucléaire
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Uruguay
+Vietnam*
+
+21 décembre
+29 septembre
+
+*
+
+Entrée en vigueur
+
+1989 A
+1987 A
+
+21 janvier
+30 octobre
+
 1990
 1987
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) http://www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux, 3003
-Berne.
+(AIEA): www.iaea.org (http://ola.iaea.org/OLA/treaties/multi.asp) ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
+
+11
+
+0.732.321.1
+
+12
+
+Energie
