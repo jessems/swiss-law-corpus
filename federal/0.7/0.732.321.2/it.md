@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convenzione del 26 settembre 1986 relativa all'assistenza in caso di incidente nucleare o di situazione di emergenza radiologica"
 lang: "it"
-version: "2007-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20070606/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20070606-it-pdf-a.pdf"
+version: "2010-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 6 giugno 2007)
+(Stato 15 aprile 2010)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività
@@ -100,7 +100,7 @@ a)
 mettendo a sua disposizione le adeguate risorse a tal fine stanziate;
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 0.732.321.2
 
@@ -222,7 +222,7 @@ concordata.
 4
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 0.732.321.2
 
@@ -338,7 +338,7 @@ destinazione e provenienza dallo Stato che richiede l’assistenza, del personal
 6
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 0.732.321.2
 
@@ -451,7 +451,7 @@ dell’Agenzia Internazionale dell’Energia Atomica a Vienna, e presso la sede
 8
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 0.732.321.2
 
@@ -569,7 +569,7 @@ copie autenticate agli Stati Parte ed a tutti gli altri Stati.
 10
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 0.732.321.2
 
@@ -584,7 +584,7 @@ Adottata dalla Conferenza generale dell’Agenzia Internazionale dell’Energia 
 
 Energia
 
-Campo d’applicazione il 6 giugno 20073
+Campo d'applicazione il 15 aprile 20103
 Stati partecipanti
 
 Ratifica
@@ -615,13 +615,13 @@ Cile
 Cina*
 Cipro
 Colombia
-Comunità Europea
-dell’Energia Atomica
-(CEEA/EURATOM)*
+Comunità Europea dell'Energia
+Atomica (CEEA/EURATOM)*
 Corea (Sud)*
 Costa Rica
 Croazia
 Cuba*
+Danimarca
 Egitto*
 El Salvador*
 Emirati Arabi Uniti*
@@ -629,8 +629,6 @@ Estonia
 Filippine
 Finlandia*
 Francia*
-Germania*
-Giappone*
 
 30 aprile
 15 gennaio
@@ -653,6 +651,7 @@ Giappone*
 10 settembre
 4 gennaio
 23 giugno
+14 novembre
 
 2003 A
 2004
@@ -675,6 +674,7 @@ Giappone*
 1987
 1989 A
 2005 A
+2006 A
 
 31 maggio
 15 febbraio
@@ -697,6 +697,7 @@ Giappone*
 11 ottobre
 4 febbraio
 23 luglio
+14 dicembre
 
 2003
 2004
@@ -719,12 +720,13 @@ Giappone*
 1987
 1989
 2005
+2006
 
-14 novembre
 8 giugno
 16 settembre
 29 settembre
 8 gennaio
+26 settembre
 17 ottobre
 28 luglio
 2 ottobre
@@ -732,14 +734,12 @@ Giappone*
 5 maggio
 27 novembre
 6 marzo
-14 settembre
-9 giugno
 
-2006 A
 1990 A
 1991
 1992 S
 1991
+2008
 1988
 2005 A
 1987 A
@@ -747,14 +747,12 @@ Giappone*
 1997 A
 1990
 1989
-1989
-1987
 
-14 dicembre
 9 luglio
 17 ottobre
 8 ottobre
 8 febbraio
+26 ottobre
 17 novembre
 27 agosto
 2 novembre
@@ -762,14 +760,12 @@ Giappone*
 5 giugno
 28 dicembre
 6 aprile
-15 ottobre
-10 luglio
 
-2006
 1990
 1991
 1991
 1991
+2008
 1988
 2005
 1987
@@ -777,8 +773,6 @@ Giappone*
 1997
 1990
 1989
-1989
-1987
 
 3
 
@@ -786,13 +780,13 @@ Giappone*
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.732.321.2
 
 Assistenza in caso di incidente nucleare o di situazione
-di emergenza radiologica – Conv.
+di emergenza radiologica. Conv.
 
 Stati partecipanti
 
@@ -803,6 +797,12 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Gabon
+19 febbraio
+Germania*
+14 settembre
+Giappone*
+9 giugno
 Giordania
 11 dicembre
 Grecia
@@ -813,16 +813,16 @@ India*
 28 gennaio
 Indonesia*
 12 novembre
-9 ottobre
 Iran*
+9 ottobre
 Iraq*
 21 luglio
 Irlanda*
 13 settembre
 Islanda
 27 gennaio
-25 maggio
 Israele*
+25 maggio
 Italia*
 25 ottobre
 Kuwait
@@ -843,6 +843,8 @@ Macedonia
 20 settembre
 Malaysia*
 1° settembre
+Mali
+1° ottobre
 Marocco
 7 ottobre
 Maurizio*
@@ -857,6 +859,8 @@ Mongolia
 11 giugno
 Montenegro
 21 marzo
+Mozambico
+30 ottobre
 Nicaragua*
 11 novembre
 Nigeria
@@ -865,25 +869,16 @@ Norvegia*
 26 settembre
 Nuova Zelanda*
 11 marzo
-Organizzazione delle Nazioni Unite
-per l’alimentazione e l’agricoltura
-(FAO)*
-19 ottobre
-Organizzazione Meteorologica
-Mondiale (OMM)*
-17 aprile
-Organizzazione Mondiale della
-10 agosto
-Sanità (OMS)*
-Paesi Bassi
-23 settembre
-Pakistan*
-11 settembre
-Panama
-1° aprile
+Oman*
+9 luglio
+Organizzazione delle Nazioni Unite 19 ottobre
+per l'Alimentazione e l'Agricoltura (FAO)*
 
 Entrata in vigore
 
+2008 A
+1989
+1987
 1987
 1991
 1988
@@ -904,6 +899,7 @@ Entrata in vigore
 2000 A
 1996 S
 1987 F
+2007
 1993
 1992 A
 1988
@@ -911,11 +907,17 @@ Entrata in vigore
 1989
 1987
 2007 S
+2009 A
 1993 A
 1990
 1986 F
 1987 A
+2009 A
+1990 A
 
+20 marzo
+15 ottobre
+10 luglio
 11 gennaio
 7 luglio
 8 settembre
@@ -936,6 +938,7 @@ Entrata in vigore
 27 ottobre
 17 novembre
 2 ottobre
+31 ottobre
 7 novembre
 17 settembre
 10 giugno
@@ -943,11 +946,17 @@ Entrata in vigore
 19 agosto
 12 luglio
 3 giugno
+29 novembre
 12 dicembre
 10 settembre
 26 febbraio
 11 aprile
+8 agosto
+19 novembre
 
+2008
+1989
+1987
 1988
 1991
 1988
@@ -968,6 +977,7 @@ Entrata in vigore
 2000
 1991
 1987
+2007
 1993
 1992
 1988
@@ -975,37 +985,14 @@ Entrata in vigore
 1989
 1987
 2006
+2009
 1993
 1990
 1987
 1987
-
-1990 A
-
-19 novembre
-
+2009
 1990
 
-1990 A
-
-18 maggio
-
-1990
-
-1988 A
-1991
-1989 A
-1999
-
-10 settembre
-24 ottobre
-12 ottobre
-2 maggio
-
-1988
-1991
-1989
-1999
 13
 
 0.732.321.2
@@ -1021,6 +1008,13 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Organizzazione Meteorologica
+Mondiale (OMM)*
+Organizzazione mondiale della
+sanità (OMS)*
+Paesi Bassi
+Pakistan*
+Panama
 Perù*
 Polonia
 Portogallo
@@ -1029,6 +1023,7 @@ Regno Unito*
 Romania*
 Russia*
 Saint Vincent e Grenadine
+Senegal
 Serbia
 Singapore
 Slovacchia*
@@ -1048,14 +1043,34 @@ Ungheria
 Uruguay
 Vietnam*
 
+17 aprile
+
+1990 A
+
+18 maggio
+
+1990
+
+10 agosto
+
+1988 A
+
+10 settembre
+
+1988
+
+23 settembre
+11 settembre
+1° aprile
 17 luglio
 24 marzo
 23 ottobre
 4 novembre
 9 febbraio
 12 giugno
-23 dicembre
+23 dicembree
 18 settembre
+24 dicembre
 5 febbraio
 15 dicembre
 10 febbraio
@@ -1075,12 +1090,9 @@ Vietnam*
 21 dicembre
 29 settembre
 
-*
-
-14
-
-Entrata in vigore
-
+1991
+1989 A
+1999
 1995 A
 1988
 2003
@@ -1089,6 +1101,7 @@ Entrata in vigore
 1990 A
 1986
 2001 A
+2008
 2002 S
 1997 A
 1993 S
@@ -1108,6 +1121,9 @@ Entrata in vigore
 1989 A
 1987 A
 
+24 ottobre
+12 ottobre
+2 maggio
 17 agosto
 24 aprile
 23 novembre
@@ -1116,6 +1132,7 @@ Entrata in vigore
 13 luglio
 26 febbraio
 19 ottobre
+23 gennaio
 27 aprile
 15 gennaio
 1° gennaio
@@ -1135,6 +1152,9 @@ Entrata in vigore
 21 gennaio
 30 ottobre
 
+1991
+1989
+1999
 1995
 1988
 2003
@@ -1143,6 +1163,7 @@ Entrata in vigore
 1990
 1987
 2001
+2009
 1992
 1998
 1993
@@ -1162,8 +1183,14 @@ Entrata in vigore
 1990
 1987
 
+*
+
+14
+
+Entrata in vigore
+
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito Internet dell’Agenzia internazionale per l’energia atomica (AIEA)
-http://www.iaea.org oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
+consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
+www.iaea.org (http://ola.iaea.org/OLA) oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
