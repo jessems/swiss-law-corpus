@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/516"
 title: "Ordinanza del 17 ottobre 2001 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20090701-it-pdf-a.pdf"
+version: "2010-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/516/20100415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-516-20100415-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui medicamenti
 812.212.21
 
 (OM)
-del 17 ottobre 2001 (Stato 1° luglio 2009)
+del 17 ottobre 2001 (Stato 15 aprile 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
@@ -133,9 +133,9 @@ incomplete o lacunose.
 
 RS 810.21
 Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 RS 812.212.1
 
 Ordinanza sui medicamenti
@@ -207,11 +207,11 @@ umana. Esso consulta l’Ufficio federale della sanità pubblica nel caso in cui
 
 RS 814.911
 Nuovo testo giusta il n. 1 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Nuovo testo giusta il n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
 RS 814.911
 Nuovo testo giusta il n. 1 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 3
 
@@ -407,10 +407,9 @@ b.
 sono trascorsi dieci anni dall’omologazione del preparato originale.
 
 [RU 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303 n. I 8 1848,
-2002 573, 2003 4793 n. I 4 4915 n. II, 2004 457 3035 3065 n. II 1 3533, 2005 1057 1063
-2695 n. II 15. RU 2005 5451 all. 2 n. I 1]. Vedi ora l’art. 7 dell’O del DFI del 23 nov.
-2005 concernente le derrate alimentari geneticamente modificate
-(RS 817.022.51).
+2002 573, 2003 4793 n. I 4 4915 n. II, 2004 457 3035 3065 n. II 1 3533, 2005 1057 2695
+n. II 15. RU 2005 5451 all. 2 n. I 1]. Vedi ora l’art. 7 dell’O del DFI del 23 nov. 2005
+concernente le derrate alimentari geneticamente modificate (RS 817.022.51).
 Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
 
 Ordinanza sui medicamenti
@@ -468,9 +467,9 @@ Procedimento per gli espianti non standardizzabili
 
 Abrogata dal n. I dell'O del 29 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2643).
 Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 
 7
 
@@ -658,14 +657,14 @@ Estensione del diritto di dispensazione per i droghieri
 
 1 I Cantoni in cui, al 1° gennaio 2002, i droghieri titolari del diploma federale erano
 
-autorizzati a dispensare medicamenti della categoria di vendita C, possono continuare a permettere ai droghieri che esercitano in località prive di una farmacia di
-dispensare medicamenti della categoria di vendita C, se la farmacia pubblica più
-vicina non è raggiungibile con i mezzi pubblici in un tempo ragionevole.
+autorizzati a dispensare medicamenti della categoria di vendita C, possono continuare a permettere ai droghieri di dispensare medicamenti della categoria di vendita C, sempre che sia adempiuta la condizione secondo l’articolo 25 capoverso 4
+LATer.27
 2 L’autorizzazione è limitata a due anni. Può essere rinnovata su richiesta.
-3 Se le condizioni secondo il capoverso 1 non sono più adempite, l’autorizzazione è
+3 Se la condizione secondo l’articolo 25 capoverso 4 LATer non è più adempiuta,
 
-revocata. Agli interessati è concesso un adeguato lasso di tempo per adeguarsi.
-Art. 25c27
+l’autorizzazione è revocata.28 Agli interessati è concesso un adeguato lasso di tempo
+per adeguarsi.
+Art. 25c29
 
 Centri di pianificazione famigliare
 
@@ -680,6 +679,14 @@ Dispensazione previa consulenza specialistica
 
 1 Un medicamento è classificato nella categoria di vendita D se:
 
+25
+26
+27
+28
+29
+
+10
+
 a.
 
 contiene un principio attivo che figura sulla lista delle sostanze D;
@@ -691,27 +698,23 @@ non rientra nelle categorie A–C;
 c.
 
 il suo impiego richiede una consulenza specialistica.
+Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
+Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1295).
+Nuovo testo giusta il n. I dell'O del 24 mar. 2010, in vigore dal 15 apr. 2010
+(RU 2010 1295).
+Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
+
+Ordinanza sui medicamenti
+
+812.212.21
 
 2 Tali medicamenti possono essere dispensati senza prescrizione medica o veterina-
 
 ria dalle persone autorizzate conformemente all’articolo 25 capoverso 1 lettere a, b
 e d LATer.
-
-25
-26
-27
-
-10
-
-Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
-Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
-Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
-
-Ordinanza sui medicamenti
-
 Art. 27
-
-812.212.21
 
 Dispensazione senza consulenza specialistica
 
@@ -734,7 +737,7 @@ il suo impiego non richiede alcuna consulenza specialistica.
 
 o veterinaria.
 
-Capitolo 3a:28
+Capitolo 3a:30
 Utilizzazione di medicamenti soggetti a prescrizione medica
 Art. 27a
 
@@ -780,7 +783,7 @@ Dentisti titolari di un’abilitazione cantonale
 Il Cantone può autorizzare i dentisti titolari di un’abilitazione cantonale a impiegare
 medicamenti soggetti a prescrizione medica necessari per l’esercizio della loro professione.
 
-28
+30
 
 Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
 
@@ -844,16 +847,16 @@ un professionista sia stato incaricato di prestare una corretta consulenza.
 
 3 I requisiti validi in materia di prescrizione, dispensazione e utilizzazione di medi-
 
-camenti veterinari conformemente all’ordinanza del 18 agosto 200429 sui medicamenti veterinari devono essere rispettati.30
+camenti veterinari conformemente all’ordinanza del 18 agosto 200431 sui medicamenti veterinari devono essere rispettati.32
 
-29
-30
+31
+32
 
 12
 
 RS 812.212.27
 Introdotto dal n. 1 dell’all. 3 all’O del 18 ago. 2004 sui medicamenti veterinari
-(RS 812.212.27).
+(RU 2004 4057).
 
 Ordinanza sui medicamenti
 
@@ -890,7 +893,7 @@ sono osservate le prescrizioni relative alla pubblicità dei medicamenti;
 
 c.
 
-i medicamenti sono caratterizzati correttamente.31
+i medicamenti sono caratterizzati correttamente.33
 
 3 Se dal controllo risulta che sono violate disposizioni del capoverso 2 lettera a, il
 
@@ -921,7 +924,7 @@ sono osservati gli oneri e le condizioni ordinati dall’Istituto.
 se i medicamenti omologati sono conformi all’omologazione, in particolare per quanto
 riguarda:
 
-31
+33
 
 a.
 
@@ -968,7 +971,7 @@ lora lo ritenga necessario.
 2 L’esecuzione di ispezioni all’estero, come pure le mansioni degli ispettori sono
 
 disciplinate conformemente agli articoli 42 capoversi 2 e 3 e 43 dell’ordinanza del
-17 ottobre 200132 sulle autorizzazioni nel settore dei medicamenti.
+17 ottobre 200134 sulle autorizzazioni nel settore dei medicamenti.
 
 Sezione 2: Rapporto periodico sulla sicurezza dei medicamenti
 Art. 34
@@ -986,7 +989,7 @@ dell’omologazione
 
 rischi relativi a un medicamento riscontrati in Svizzera:
 
-32
+34
 
 14
 
@@ -1023,7 +1026,7 @@ disponibili e in particolare indicare se l’effetto indesiderato del medicament
 nonché se sono previste misure per la riduzione del rischio.
 3 La notificazione di vizi di qualità (art. 35 cpv. 1 lett. d) è disciplinata, per i derivati
 
-labili del sangue, conformemente all’articolo 25 dell’ordinanza del 17 ottobre 200133
+labili del sangue, conformemente all’articolo 25 dell’ordinanza del 17 ottobre 200135
 sulle autorizzazioni nel settore dei medicamenti.
 4 Il
 
@@ -1085,7 +1088,7 @@ sufficienti.
 
 titolare dell’omologazione ha preso conoscenza attraverso il suo sistema di registrazione internazionale devono essere notificati all’Istituto entro i seguenti termini:
 
-33
+35
 
 RS 812.212.1
 
@@ -1140,9 +1143,8 @@ devono contenere tutte le informazioni rilevanti disponibili.
 3 I decessi e gli effetti indesiderati di un medicamento che potrebbero avere esito
 
 letale, come pure il sospetto di vizi di qualità con potenziale di rischio devono essere
-notificati senza indugio e in alcun caso oltre 15 cinque giorni dalla constatazione.
-Per gli ulteriori gravi effetti indesiderati di un medicamento si applica un termine di
-notificazione di 15 giorni. Ogni ulteriore evento soggetto all’obbligo di notificazione
+notificati senza indugio e in alcun caso oltre 15 giorni dalla constatazione. Per gli
+ulteriori gravi effetti indesiderati di un medicamento si applica un termine di notificazione di 15 giorni. Ogni ulteriore evento soggetto all’obbligo di notificazione
 dev’essere notificato entro 60 giorni.
 Art. 38
 
@@ -1175,7 +1177,7 @@ Ordinanza sui medicamenti
 
 lificato, incaricato di adempiere l’obbligo di notificazione degli effetti indesiderati di
 medicamenti. Quest’ultimo può delegare tale compito a una terza persona competente. I requisiti posti a tale terza persona competente sono stabiliti dall’articolo 7
-capoverso 3 lettera f dell’ordinanza del 17 ottobre 200134 sulle autorizzazioni nel
+capoverso 3 lettera f dell’ordinanza del 17 ottobre 200136 sulle autorizzazioni nel
 settore dei medicamenti.
 4 Gli stabilimenti che utilizzano derivati labili del sangue istituiscono un sistema di
 
@@ -1186,14 +1188,14 @@ compete l’adempimento dell’obbligo di notificazione.
 Capitolo 7: Principi della buona prassi di laboratorio
 Art. 40
 
-…35
+…37
 
 1 Il richiedente deve garantire che le metodiche degli esami, lo svolgimento dei sin-
 
 goli esami e i metodi applicati come pure la valutazione dei risultati degli esami corrispondano allo stato attuale della scienza e della tecnica.
 2 Gli esami non clinici volti a determinare la proprietà o la sicurezza degli oggetti
 
-esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 200536 sulla buona prassi di laboratorio.37
+esaminati devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio secondo l’ordinanza del 18 maggio 200538 sulla buona prassi di laboratorio.39
 3 Il capoverso 2 non si applica alle ricerche relative all’efficacia (farmacodinamica
 primaria e secondaria).
 4 Il richiedente che non può adempiere interamente o in parte le condizioni di cui al
@@ -1201,15 +1203,15 @@ primaria e secondaria).
 capoverso 2 per determinati esami ne dà giustificazione all’Istituto. In casi giustificati, l’Istituto valuta la qualità e l’affidabilità dell’esame, come pure l’osservanza
 delle condizioni di cui al capoverso 1 e decide sulla presa in considerazione di tali
 esami non clinici ai fini della perizia.
-Art. 41 e 4238
-
-34
-35
+Art. 41 e 4240
 
 36
 37
 
 38
+39
+
+40
 
 RS 812.212.1
 Abrogata dal n. II 6 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di ordinanze
@@ -1252,7 +1254,7 @@ b.
 rilascia la liberazione ufficiale delle partite per medicamenti immunologici
 per uso veterinario di cui all’articolo 17 LATer.
 
-Art. 44a39
+Art. 44a41
 
 Collaborazione dell’Ufficio federale dell’ambiente (UFAM)
 
@@ -1264,7 +1266,7 @@ rilevanza ambientale o su sua richiesta.
 2 Prima di omologare per la prima volta un principio attivo quale componente di un
 
 medicamento per uso umano occorre valutare i rischi ambientali. La valutazione si
-basa sulle linee guida del 1° giugno 200640 per la valutazione del rischio ambientale
+basa sulle linee guida del 1° giugno 200642 per la valutazione del rischio ambientale
 dei farmaci per uso umano elaborate dall’Agenzia europea dei medicinali (EMEA).
 L’UFAM è consultato nei casi che hanno una particolare rilevanza ambientale o su
 sua richiesta.
@@ -1272,9 +1274,9 @@ sua richiesta.
 
 l’esecuzione di disposizioni relative a medicamenti contenenti organismi
 geneticamente modificati la collaborazione è retta dall’ordinanza del 10 settembre
-200841 sull’emissione deliberata nell’ambiente.
+200843 sull’emissione deliberata nell’ambiente.
 
-Art. 44b42
+Art. 44b44
 
 Trattamento di dati personali
 
@@ -1284,11 +1286,11 @@ cui necessitano per adempiere tutti i compiti loro attribuiti dalla presente ord
 Possono trattare anche:
 a.
 
-39
-
-40
 41
+
 42
+43
+44
 
 18
 
@@ -1296,7 +1298,7 @@ i dati concernenti lo stato di salute rilevati in relazione con la sorveglianza
 del mercato da parte delle autorità (art. 58 e 59 LATer); oppure
 Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037). Nuovo testo giusta il
 n. 1 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata nell'ambiente, in vigore
-dal 1° ott. 2008 (RS 814.911).
+dal 1° ott. 2008 (RU 2008 4377).
 Rif. EMEA/CHMP/SWP/4447/00, 1° giu. 2006. Le linee guida possono essere
 consultate al seguente sito: http://www.emea.europa.eu.
 RS 814.911
@@ -1312,10 +1314,10 @@ i dati relativi a procedimenti e sanzioni amministrativi e penali essenziali per
 esaminare domande di autorizzazione, segnatamente quando si tratta di
 valutare se un responsabile tecnico è adatto a questo compito specifico.
 
-2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199243 sulla protezione dei dati.
+2 Tutti i trattamenti sottostanno alla legge federale del 19 giugno 199245 sulla protezione dei dati.
 
-Capitolo 9: Disposizioni finali44
-Art. 44c45
+Capitolo 9: Disposizioni finali46
+Art. 44c47
 
 Droghieri senza diploma federale
 
@@ -1340,33 +1342,33 @@ un esame sulla farmacoterapia.
 
 termine transitorio legale (art. 95 cpv. 6 LATer) può dispensare medicamenti secondo l’articolo 26 soltanto se ha assolto un perfezionamento professionale stabilito dal
 Cantone e superato un esame sulla farmacoterapia.
-Art. 44d46
+Art. 44d48
 
 Disposizione transitoria concernente gli espianti standardizzati
 
 Chi immette già in commercio espianti standardizzati deve presentare all’Istituto una
 domanda di omologazione entro il 31 dicembre 2007. Può continuare a mettere in
 commercio gli espianti standardizzati fino alla decisione dell’Istituto.
-Art. 44e47
+Art. 44e49
 
 Disposizione transitoria della modifica del 29 maggio 2009
 
-Le domande di cui all’articolo 18 depositate prima dell’entrata in vigore della modifica del 29 maggio 200948 della presente ordinanza sono trattate secondo il diritto
+Le domande di cui all’articolo 18 depositate prima dell’entrata in vigore della modifica del 29 maggio 200950 della presente ordinanza sono trattate secondo il diritto
 anteriore.
 
-43
-44
 45
 46
 47
 48
+49
+50
 
 RS 235.1
 Originario tit. avanti l’art. 45. Nuovo testo giusta il n. I 3 dell’O del 18 ago. 2004
 (RU 2004 4037).
 Introdotto dal n. I 3 dell’O del 18 ago. 2004 (RU 2004 4037).
 Introdotto dal n. 2 dell’all. 7 all’O del 16 mar. 2007 sui trapianti, in vigore dal
-1° lug. 2007 (RS 810.211).
+1° lug. 2007 (RU 2007 1961).
 Introdotto dal n. I dell'O del 29 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2643).
 RU 2001 3420
 
@@ -1377,11 +1379,11 @@ Art. 45
 
 Sostanze terapeutiche
 
-Entrata in vigore49
+Entrata in vigore51
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-49
+51
 
 20
 
