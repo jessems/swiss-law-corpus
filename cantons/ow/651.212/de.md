@@ -3,210 +3,179 @@ jurisdiction: "OW"
 number: "651.212"
 title: "Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg"
 lang: "de"
-version: "2009-04-15"
-source: "https://www.lexfind.ch/tolv/67926/de"
+version: "2010-04-15"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.212/versions/537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13240"
-format: "pdf"
+format: "lexwork"
 ---
 
 651.212
-Ausführungsbestimmungen
-über die Fischerei im Eugenisee in Engelberg
-vom 30. März 19991
+
+Ausführungsbestimmungen<br>über die Fischerei im Eugenisee in Engelberg
+
+vom 30.03.1999 (Stand 15.04.2010)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 12 der Fischereiverordnung vom 18. Dezember 19972
-sowie in Ausführung der Vereinbarung mit der ewl Kraftwerke AG vom
-5. September 2003,3
+
+gestützt auf Artikel 12 der Fischereiverordnung vom 18. Dezember 1997[^1] sowie in Ausführung der Vereinbarung mit der ewl Kraftwerke AG vom 5. September 2003, \*
+
 beschliesst:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Vorschriften regeln das Fischen im Eugenisee in Engelberg. Das
-Fischen im Eugenisee ist patentpflichtig und darf nur mit besonderem Patent
-ausgeübt werden.
-Art. 24
+<sup>1</sup> Diese Vorschriften regeln das Fischen im Eugenisee in Engelberg. Das Fischen im Eugenisee ist patentpflichtig und darf nur mit besonderem Patent ausgeübt werden.
 
-Anzahl Patente
+###### Art. 2 \* Anzahl Patente
 
-1
+<sup>1</sup> Je Tag werden höchstens abgegeben:
 
-Je Tag werden höchstens abgegeben:
-a. Samstage, Sonntage und allgemeine Feiertage vom 15. April bis zum
-14. Mai: 60 Patente;
-b. übrige Wochentage vom 15. April bis zum 14. Mai: 40 Patente;
-c. 15. Mai bis 31. Oktober: 30 Patente.
-2
+- a. Samstage, Sonntage und allgemeine Feiertage vom 15. April bis zum 14. Mai: 60 Patente;
+- b. übrige Wochentage vom 15. April bis zum 14. Mai: 40 Patente;
+- c. 15. Mai bis 31. Oktober: 30 Patente.
 
-Die Patente können persönlich am Vortag und am Tag der Gültigkeit
-während der Öffnungszeiten am Bahnhof zb in Engelberg sowie bei der
-Fischereiverwaltung in Sarnen gegen Barzahlung gelöst werden. Diese und
-allenfalls weitere Ausgabestellen werden jeweils anfangs April im Amtsblatt
-veröffentlicht. Die Patente für Sonntag und/oder Montag können bereits am
-Freitag zuvor gelöst werden.5
-3
+<sup>2</sup> Eine Person darf je Tag nur ein Patent lösen. \*
 
-Berechtigt zum Bezug der Patente sind Erwachsene und Jugendliche ab
-dem Kalenderjahr, in welchem sie das 10. Altersjahr erreichen.
-4
-Jugendlichen wird ab dem Kalenderjahr, in welchem sie das 10. Altersjahr
-erreichen, bis zum Kalenderjahr, in welchem sie das 16. Altersjahr
-erreichen, ein Jugendpatent erteilt.6
-5
+<sup>3</sup> Die Patente können persönlich am Vortag und am Tag der Gültigkeit während der Öffnungszeiten am Bahnhof zb in Engelberg sowie bei der Fischereiverwaltung in Sarnen gegen Barzahlung gelöst werden. Diese und allenfalls weitere Ausgabestellen werden jeweils anfangs April im Amtsblatt veröffentlicht. Die Patente für Sonntag und/oder Montag können bereits am Freitag zuvor gelöst werden. \*
 
-Kinder unter 10 Jahren erhalten ein ordentliches Patent nach Art. 4, wenn
-sie von einer erwachsenen Person begleitet und beaufsichtigt werden. Wenn
-die erwachsene Begleitperson ein eigenes Patent besitzt, dürfen sie auch
-ohne Patent fischen. Die Fänge sind im Patent der erwachsenen Person
-einzutragen.7
-6
+<sup>4</sup> Berechtigt zum Bezug der Patente sind Erwachsene und Jugendliche ab dem Kalenderjahr, in welchem sie das 10. Altersjahr erreichen. \*
 
-Fischereiberechtigte haben das Patent und die persönliche Identitätskarte
-oder einen gleichwertigen amtlichen Ausweis bei der Ausübung der
-Fischerei auf sich zu tragen und den Kontrollorganen vorzuweisen.8
-Art. 3
-1
+<sup>5</sup> Jugendlichen wird ab dem Kalenderjahr, in welchem sie das 10. Altersjahr erreichen, bis zum Kalenderjahr, in welchem sie das 16. Altersjahr erreichen, ein Jugendpatent erteilt. \*
 
-Fanggeräte
+<sup>6</sup> Kinder unter 10 Jahren erhalten ein ordentliches Patent nach Art. 4, wenn sie von einer erwachsenen Person begleitet und beaufsichtigt werden. Wenn die erwachsene Begleitperson ein eigenes Patent besitzt, dürfen sie auch ohne Patent fischen. Die Fänge sind im Patent der erwachsenen Person einzutragen. \*
 
-Das Fischen vom Ufer aus ist mit einer Rute gestattet mit:
-a. einem Angel und natürlichem Köder; tote und lebende Fische dürfen
-nicht als Köder verwendet werden;
-b. dem Spinner/Löffel;9
-c. der Fliege mit einer künstlichen oder natürlichen Mücke, Nymphe oder
-eines Streamers.
+<sup>7</sup> Fischereiberechtigte haben das Patent und die persönliche Identitätskarte oder einen gleichwertigen amtlichen Ausweis bei der Ausübung der Fischerei auf sich zu tragen und den Kontrollorganen vorzuweisen. \*
 
-AB über die Fischerei im Eugenisee in Engelberg
+###### Art. 3 Fanggeräte
 
-651.212
+<sup>1</sup> Das Fischen vom Ufer aus ist mit einer Rute gestattet mit:
 
-2
+- a. einem Angel und natürlichem Köder; tote und lebende Fische dürfen nicht als Köder verwendet werden;
+- b. \* dem Spinner/Löffel;
+- c. der Fliege mit einer künstlichen oder natürlichen Mücke, Nymphe oder eines Streamers.
 
-Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler,
-welche über einen Sachkunde-Nachweis nach Art. 2 der Ausführungsbestimmungen über die Fischerei10 verfügen, zugelassen.11
-Art. 412
+<sup>2</sup> Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkunde-Nachweis nach Art. 2 der Ausführungsbestimmungen über die Fischerei[^2] verfügen, zugelassen. \*
 
-Anzahl und Masse
+<sup>3</sup> Gehakte Fische sind sicher und schonend zu landen und sofort zu töten. Das Hältern und das Zurücksetzen von Fischen ist verboten. \*
 
-Mit dem ordentlichen Patent dürfen fünf Fische, mit einem Jugendpatent drei
-Fische gefangen werden. Da ausschliesslich fangfähige Fische eingesetzt
-werden, dürfen diese nach dem Fang nicht wieder zurückversetzt werden.
-Art. 513
+###### Art. 4 \* Tagesfangbeschränkung
 
-Verbotene Zeit
+<sup>1</sup> Mit dem ordentlichen Patent dürfen je Tag fünf Fische, mit einem Jugendpatent drei Fische gefangen werden.
 
-Das Fischen im Eugenisee ist verboten:
-a. ab 1. November bis und mit 14. April;
-b. zur Nachtzeit von 22.00 bis 05.00 Uhr.
-Art. 614
+###### Art. 5 \* Verbotene Zeit
 
-Verbotener Ort und Haftung
+<sup>1</sup> Das Fischen im Eugenisee ist verboten:
 
-Entlang des Eisengeländers der Kantonsstrasse ist das Fischen verboten.
-Für Schäden, welche die Fischer durch die Werkanlagen erleiden, haften
-der Kanton und die ewl Kraftwerke AG nicht.
-Art. 7
+- a. ab 1. November bis und mit 14. April;
+- b. zur Nachtzeit von 22.00 bis 05.00 Uhr.
 
-Wasserfahrzeuge
+<sup>2</sup> Nach einem Fischbesatz ist das Fischen bis zum darauffolgenden Tag verboten.
 
-Zum Fischen dürfen keine Wasserfahrzeuge verwendet werden.
-Art. 815
+###### Art. 6 \* Verbotener Ort und Haftung
 
-Zufahrt
+<sup>1</sup> Entlang des Eisengeländers der Kantonsstrasse ist das Fischen verboten. Für Schäden, welche die Fischer durch die Werkanlagen erleiden, haften der Kanton und die ewl Kraftwerke AG nicht.
 
-Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der
-Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg sind
-verboten.
-Art. 916
+###### Art. 7 Wasserfahrzeuge
 
-Patentgebühren
+<sup>1</sup> Zum Fischen dürfen keine Wasserfahrzeuge verwendet werden.
 
-Die Gebühr für ein ordentliches Patent beträgt Fr. 25.–, für ein Jugendpatent
-Fr. 15.–.
-Art. 10
+###### Art. 8 \* Zufahrt
 
-Statistik
+<sup>1</sup> Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg sind verboten.
 
-1
+###### Art. 9 \* Patentgebühren
 
-Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der
-Statistik verpflichtet. Keine, unwahre oder unvollständige Angaben haben
-den sofortigen Entzug oder die Verweigerung weiterer Patente zur Folge.
-Die behändigten Fische müssen sofort nach dem Fang, mit Kugelschreiber
-oder Filzstift in die Statistik übertragen werden.
-2
+<sup>1</sup> Die Gebühr für ein ordentliches Patent beträgt Fr. 25.–, für ein Jugendpatent Fr. 15.–.
 
-Die Fangstatistik ist nach dem Fischen bei den Ausgabestellen oder bei der
-örtlichen Rückgabestelle abzugeben (Briefkasten beim See).
-Art. 11
+###### Art. 10 Statistik
 
-Administrativmassnahmen
+<sup>1</sup> Jede patentinhabende Person ist zur wahrheitsgetreuen Führung der Statistik verpflichtet. Keine, unwahre oder unvollständige Angaben haben den sofortigen Entzug oder die Verweigerung weiterer Patente zur Folge. Die behändigten Fische müssen sofort nach dem Fang mit Kugelschreiber oder Filzstift in die Statistik übertragen werden.
 
-Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann die
-Fischereiverwaltung das Patent entziehen. In leichten Fällen kann sie eine
-Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für den
-Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben.
+<sup>2</sup> Die Fangstatistik ist nach dem Fischen bei den Ausgabestellen oder bei der örtlichen Rückgabestelle abzugeben (Briefkasten beim See).
 
-AB über die Fischerei im Eugenisee in Engelberg
+###### Art. 11 Administrativmassnahmen
 
-Art. 12
+<sup>1</sup> Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann die Fischereiverwaltung das Patent entziehen. In leichten Fällen kann sie eine Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für den Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben.
 
-651.212
+###### Art. 12 Aufhebung bisherigen Rechts
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg vom 10. Februar 1998[^3] aufgehoben.
 
-Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die
-Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg
-vom 10. Februar 199817 aufgehoben.
-Art. 13
+###### Art. 13 Inkrafttreten
 
-Inkrafttreten
+<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^4], am 15. April 1999 in Kraft.
 
-Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung
-durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation18, am 15. April 1999 in Kraft.
+**Informationen zum Erlass**
 
-1
+Ursprüngliche Fundstelle: OGS 1999, 71
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
+geändert durch
 
-LB XXV, 224; geändert durch Nachtrag vom 9. März 2004, in Kraft seit 1. April 2004
-(ABl 2004, 311), Nachtrag vom 28. März 2006, in Kraft seit 1. Mai 2006 (ABl 2006,
-503), und Nachtrag vom 31. März 2009, vom Eidgenössischen Departement für
-Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Mai 2009, in
-Kraft seit 15. April 2009 (ABl 2009, 508)
-GDB 651.21
-Ingress geändert durch Nachtrag vom 9. März 2004
-Fassung gemäss Nachtrag vom 9. März 2004
-Geändert durch Nachtrag vom 28. März 2006
-Eingefügt durch Nachtrag vom 28. März 2006
-Geändert durch Nachtrag vom 28. März 2006
-Geändert durch Nachtrag vom 28. März 2006
-Geändert durch Nachtrag vom 9. März 2004
-GDB 651.211
-Eingefügt durch Nachtrag vom 31. März 2009
-Fassung gemäss Nachtrag vom 28. März 2006
-Fassung gemäss Nachtrag vom 9. März 2004
-Fassung gemäss Nachtrag vom 9. März 2004
-Fassung gemäss Nachtrag vom 9. März 2004
-Fassung gemäss Nachtrag vom 28. März 2006
-LB XXV, 49
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation
-genehmigt am 31. Mai 1999
+- Nachtrag vom 9. März 2004, in Kraft seit 1. April 2004 (OGS 2004, 27),
+- Nachtrag vom 28. März 2006, in Kraft seit 1. Mai 2006 (OGS 2006, 26),
+- Nachtrag vom 31. März 2009, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Mai 2009, in Kraft seit 15. April 2009 (OGS 2009, 17)
+- Nachtrag vom 2. März 2010, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 10. Juni 2010, in Kraft seit 15. April 2010 (OGS 2010, 12)
+
+OGS 1999, 71
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.03.1999 | 15.04.1999 | Erlass | Erstfassung | OGS 1999, 71 |
+| 09.03.2004 | 01.04.2004 | Ingress | geändert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 2 | totalrevidiert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 3 Abs. 1, b. | geändert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 5 | totalrevidiert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 6 | totalrevidiert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 8 | totalrevidiert | OGS 2004, 27 |
+| 09.03.2004 | 01.04.2004 | Art. 9 | totalrevidiert | OGS 2004, 27 |
+| 28.03.2006 | 01.05.2006 | Art. 2 Abs. 3 | geändert | OGS 2006, 26 |
+| 28.03.2006 | 01.05.1006 | Art. 2 Abs. 5 | geändert | OGS 2006, 26 |
+| 28.03.2006 | 01.05.2006 | Art. 2 Abs. 6 | geändert | OGS 2006, 26 |
+| 28.03.2006 | 01.05.2006 | Art. 2 Abs. 7 | geändert | OGS 2006, 26 |
+| 28.03.2006 | 01.05.2006 | Art. 4 | totalrevidiert | OGS 2006, 26 |
+| 28.03.2006 | 01.05.2006 | Art. 9 | totalrevidiert | OGS 2006, 26 |
+| 31.03.2009 | 15.04.2009 | Art. 3 Abs. 2 | eingefügt | OGS 2009, 17 |
+| 03.02.2010 | 15.04.2010 | Art. 2 Abs. 3 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 2 Abs. 2 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 2 Abs. 4 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 2 Abs. 5 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 2 Abs. 6 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 2 Abs. 7 | geändert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 3 Abs. 3 | eingefügt | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 4 | totalrevidiert | OGS 2010, 12 |
+| 02.03.2010 | 15.04.2010 | Art. 5 | totalrevidiert | OGS 2010, 12 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.03.1999 | 15.04.1999 | Erstfassung | OGS 1999, 71 |
+| Ingress | 09.03.2004 | 01.04.2004 | geändert | OGS 2004, 27 |
+| Art. 2 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
+| Art. 2 Abs. 2 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 3 | 28.03.2006 | 01.05.2006 | geändert | OGS 2006, 26 |
+| Art. 2 Abs. 3 | 03.02.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 4 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 5 | 28.03.2006 | 01.05.1006 | geändert | OGS 2006, 26 |
+| Art. 2 Abs. 5 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 6 | 28.03.2006 | 01.05.2006 | geändert | OGS 2006, 26 |
+| Art. 2 Abs. 6 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 7 | 28.03.2006 | 01.05.2006 | geändert | OGS 2006, 26 |
+| Art. 2 Abs. 7 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 3 Abs. 1, b. | 09.03.2004 | 01.04.2004 | geändert | OGS 2004, 27 |
+| Art. 3 Abs. 2 | 31.03.2009 | 15.04.2009 | eingefügt | OGS 2009, 17 |
+| Art. 3 Abs. 3 | 02.03.2010 | 15.04.2010 | eingefügt | OGS 2010, 12 |
+| Art. 4 | 28.03.2006 | 01.05.2006 | totalrevidiert | OGS 2006, 26 |
+| Art. 4 | 02.03.2010 | 15.04.2010 | totalrevidiert | OGS 2010, 12 |
+| Art. 5 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
+| Art. 5 | 02.03.2010 | 15.04.2010 | totalrevidiert | OGS 2010, 12 |
+| Art. 6 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
+| Art. 8 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
+| Art. 9 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
+| Art. 9 | 28.03.2006 | 01.05.2006 | totalrevidiert | OGS 2006, 26 |
+
+[^1]: GDB 651.21
+[^2]: GDB 651.211
+[^3]: OGS 1999, 10
+[^4]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 31. Mai 1999
