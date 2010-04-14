@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV)"
 short: "FIV"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20091001-de-pdf-a.pdf"
+version: "2010-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20100415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20100415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.021.23
 
 (Fremd- und Inhaltsstoffverordnung, FIV)
-vom 26. Juni 1995 (Stand am 1. Oktober 2009)
+vom 26. Juni 1995 (Stand am 15. April 2010)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 14, 16 Absatz 2 und 48 Absatz 1 Buchstabe e der
@@ -254,10 +254,9 @@ Kohlrabi
 des Krauts und anhaftender Erde
 (falls vorhanden)
 
-Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 793). Bereinigt
-ge-mäss Ziff. II der V der EDI vom 26. Nov. 2008 (AS 2008 6027), Ziff. I der V des
-BAG vom 27. April 2009 (AS 2009 1855) und 15. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4741). Siehe auch die UeB dieser Änd. hiervor.
+Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 793). Bereinigt gemäss Ziff. II der V der EDI vom 26. Nov. 2008 (AS 2008 6027), Ziff. I der V des BAG
+vom 27. April 2009 (AS 2009 1855), vom 15. Sept. 2009 (AS 2009 4741) und vom 25.
+März 2010, in Kraft seit 15. April 2010 (AS 2010 1315). Siehe auch die UeB hiervor.
 
 Fremd- und Inhaltsstoffverordnung
 
@@ -354,10 +353,15 @@ S = Synergist/Safener
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -377,6 +381,24 @@ A/I
 A/I
 A/I
 A/I
+
+Küchenkräuter frisch
+Brombeeren
+Erdbeeren
+Himbeeren
+Salat
+Gemüsepaprika
+(Peperoni)
+Papayas
+Stangensellerie
+Auberginen
+Cucurbitaceae mit
+geniessbarer Schale
+Hartschalenobst
+Ölsaaten
+Tee
+Tomaten
+Gemüse
 
 1
 0.1
@@ -408,28 +430,6 @@ A/I
 A/I
 A/I
 A/I
-
-3
-
-Küchenkräuter frisch
-Brombeeren
-Erdbeeren
-Himbeeren
-Salat
-Gemüsepaprika
-(Peperoni)
-Papayas
-Stangensellerie
-Auberginen
-Cucurbitaceae mit
-geniessbarer Schale
-Hartschalenobst
-Ölsaaten
-Tee
-Tomaten
-Gemüse
-
-4
 
 5
 
@@ -457,16 +457,15 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
 
-5
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -478,14 +477,20 @@ Bemerkungen
 
 geniessbarer Schale,
 Gemüsepaprika,
-Küchenkräuter
-frisch, Salat,
-Stangensellerie,
+Küchenkräuter frisch,
+Salat, Stangensellerie,
 Tomaten
 
 Abamectin
+
 "
 "
+
+A/I
+A/I
+
+0.01
+0.01
 
 A/I
 
@@ -493,6 +498,8 @@ Getreide
 Hülsenfrüchte
 getrocknet
 Obst
+
+"
 
 Acephat
 
@@ -534,29 +541,6 @@ Hülsenfrüchte
 getrocknet
 Knollengemüse
 Obst
-Speisepilze
-Wurzelgemüse
-Kernobst
-Salat
-Zitrusfrüchte
-Einlegegurken
-Gemüsepaprika
-(Peperoni)
-Gurken
-Zucchini und Zucchetti
-Kirschen
-Auberginen
-Erbsen
-Kernobst
-Lauch
-
-0.02
-0.02
-0.1
-5
-1
-0.3
-0.3
 
 "
 "
@@ -565,16 +549,8 @@ Acetamiprid
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
 
-A/I
-A/I
+5
 
 I
 I
@@ -583,6 +559,22 @@ I
 I
 I
 I
+
+0.01
+
+0.02
+0.02
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
 I
 I
 I
@@ -591,15 +583,46 @@ I
 I
 I
 
-0.01
-0.01
-0.01
+Speisepilze
+0.02
+Wurzelgemüse
+0.02
+Kernobst
+0.1
+Salat
+5
+Zitrusfrüchte
+1
+Einlegegurken
+0.3
+Gemüsepaprika
+0.3
+(Peperoni)
+Gurken
+0.3
+Zucchini und Zucchetti 0.3
+Kirschen
+0.2
+Auberginen
+0.1
+Erbsen
+0.1
+Kernobst
+0.1
+Lauch
+0.1
+Steinobst
+0.1
 
-0.02
-0.02
+"
+
+I
+
+Tee
 
 ausgenommen
-Brombeeren, Erdbeeren, Hartschalenobst, Himbeeren, Papayas
+Brombeeren, Erdbeeren, Hartschalenobst,
+Himbeeren, Papayas
 ausgenommen
 Knollengemüse,
 Speisepilze,
@@ -608,12 +631,9 @@ Wurzelgemüse
 ausgenommen
 Trauben
 
-0.3
-0.3
-0.2
-0.1
-0.1
-0.1
+ausgenommen
+Kirschen
+
 0.1
 
 7
@@ -626,35 +646,28 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-I
-
-Steinobst
-
-0.1
-
-ausgenommen
-Kirschen
-
-"
-"
-"
-"
 Acetamiprid
 "
 "
 "
+"
+"
+"
 
 I
 I
@@ -663,9 +676,7 @@ I
 I
 I
 I
-I
 
-Tee
 Tomaten
 Kartoffeln
 Zwiebeln
@@ -675,33 +686,12 @@ Melonen
 Ölsaaten
 
 0.1
-0.1
 0.05
 0.05
 0.02
 0.01
 0.01
 0.01
-
-Acetochlor
-Acibenzolar-S-methyl
-"
-"
-"
-"
-"
-"
-"
-
-H
-F
-F
-F
-F
-F
-F
-F
-F
 
 Mais
 Tomaten
@@ -757,6 +747,12 @@ Getreide
 0.02
 0.02
 
+"
+"
+"
+"
+
+I/N
 I/N
 I/N
 I/N
@@ -764,13 +760,44 @@ I/N
 Ölsaaten
 Tee
 Zwiebelgemüse
+Gemüse
 
 0.05
 0.05
 0.05
+0.02
 
 "
 
+I/N
+
+0.02
+
+"
+
+I/N
+
+Hülsenfrüchte
+getrocknet
+Obst
+
+Acetochlor
+H
+Acibenzolar-S-methyl F
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
 "
 
 Aclonifen
@@ -782,21 +809,17 @@ Alachlor
 "
 Alanycarb
 Aldicarb
-"
-"
-"
 
 8
 
-3
-
-4
-
 0.05
+
+0.02
 
 5
 
 6
+Bemerkungen
 
 ausgenommen
 Baumwollsamen
@@ -811,14 +834,21 @@ ausgenommen Salat,
 Spinat, Tomaten;
 inkl. freie Säure
 ausgenommen
-Bananen, Haselnüsse, Mangos; inkl.
-freie Säure
+Bananen, Haselnüsse,
+Mangos; inkl. freie
+Säure
 
 s. Methomyl
 inkl. Sulfoxid und
 Sulfon
 "
 "
+"
+ausgenommen
+Zwiebelgemüse; inkl.
+Sulfoxid und Sulfon
+inkl. Sulfoxid und
+Sulfon
 "
 
 817.021.23
@@ -829,52 +859,32 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
+5
 
+Aldicarb
+Amidosulfuron
 "
+"
+Amisulbrom
+"
+Amitraz
 
 I/N
-
-Gemüse
-
-0.02
-
-"
-
-I/N
-
-0.02
-
-"
-"
-
-I/N
-I/N
-
-Hülsenfrüchte
-getrocknet
-Obst
-Zuckerrüben
-
-ausgenommen
-Zwiebelgemüse;
-inkl. Sulfoxid und
-Sulfon
-inkl. Sulfoxid und
-Sulfon
-"
-"
-
 H
 H
 H
@@ -882,6 +892,7 @@ F
 F
 A
 
+Zuckerrüben
 Getreide
 Kartoffeln
 Leinsamen
@@ -889,6 +900,7 @@ Trauben
 Kartoffeln
 Baumwollsamen
 
+0.02
 0.05
 0.05
 0.01
@@ -933,75 +945,6 @@ A
 
 0.05
 
-Amidosulfuron
-"
-"
-Amisulbrom
-"
-Amitraz
-
-3
-
-4
-
-5
-
-6
-
-0.02
-0.02
-
-0.5
-
-0.05
-
-Summe von
-Amitraz und allen
-Metaboliten, die die
-2,4-Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
-"
-"
-"
-"
-"
-ausgenommen
-Kernobst; Summe
-von Amitraz und
-allen Metaboliten,
-die die 2,4Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
-ausgenommen
-Baumwollsamen;
-Summe von
-Amitraz und allen
-Metaboliten, die die
-2,4-Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
-
-9
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Amitrol
 "
 "
@@ -1024,7 +967,13 @@ H
 0.01
 
 "
+Anilazin
+Asulam
+"
 
+H
+F
+H
 H
 
 Oliven
@@ -1035,37 +984,92 @@ Getreide
 Hülsenfrüchte
 getrocknet
 Obst
+Getreide
+Beerenobst
+Kernobst
 
-Anilazin
+0.01
+0.1
+0.1
+0.1
+
+Bemerkungen
+
+"
+
+0.5
+
+0.05
+
+6
+
+Summe von Amitraz
+und allen Metaboliten, die die 2,4Dimethylanilingruppe
+enthalten, berechnet
+als Amitraz
+"
+"
+"
+"
+"
+ausgenommen
+Kernobst; Summe
+von Amitraz und
+allen Metaboliten, die
+die 2,4-Dimethylanilingruppe enthalten, berechnet als
+Amitraz
+ausgenommen
+Baumwollsamen;
+Summe von Amitraz
+und allen Metaboliten, die die 2,4Dimethylanilingruppe
+enthalten, berechnet
+als Amitraz
+
+ausgenommen Oliven
+
+9
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 Asulam
-"
-"
 Atrazin
 "
 "
 "
 
-F
-H
-H
 H
 H
 H
 H
 H
 
-Getreide
-Beerenobst
-Kernobst
 Steinobst
 Getreide
 Tee
 Zuckermais
 Gemüse
 
-0.1
-0.1
-0.1
 0.1
 0.1
 0.1
@@ -1098,6 +1102,17 @@ pflanzliche Lebensmittel
 Brombeeren
 Erdbeeren
 Hartschalenobst
+Himbeeren
+Johannisbeeren (rot,
+schwarz und weiss)
+Kernobst
+Stachelbeeren
+Steinobst
+Baumwollsamen
+Gurken
+Preiselbeeren
+Tee
+Beerenobst
 
 0.05
 
@@ -1140,26 +1155,39 @@ I
 Azinphos-methyl
 "
 "
+"
+"
 
 I
 I
 I
+I
+I
+
+"
+"
+"
+"
+"
+"
+"
+"
 
 10
 
-3
-
-4
-
-0.01
+I
+I
+I
+I
+I
+I
+I
+I
 
 5
 
 6
 Bemerkungen
-
-ausgenommen
-Oliven
 
 ausgenommen
 Zuckermais
@@ -1180,12 +1208,25 @@ Zuckermais
 0.05
 0.05
 0.02
-0.5
-0.5
-0.5
 
 ausgenommen
 Getreide, Tee
+
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.2
+0.2
+0.1
+0.1
+0.05
+
+übriges
 
 817.021.23
 
@@ -1195,80 +1236,44 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-I
-I
+Bemerkungen
 
-0.5
-0.5
-
-"
-"
-"
-"
-"
-"
-"
-"
 Azinphos-methyl
-"
-"
 
 I
-I
-I
-I
-I
-I
-I
-I
-I
 
-"
-"
-
-I
-I
-
-"
-
-3
-
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Kernobst
-Stachelbeeren
-Steinobst
-Baumwollsamen
-Gurken
-Preiselbeeren
-Tee
-Beerenobst
 Gemüse
 
-4
+0.05
 
-0.5
-0.5
-0.5
-0.2
-0.2
-0.1
-0.1
+ausgenommen
+Gurken
+
+"
+"
+
+I
+I
+
 0.05
 0.05
-0.05
-0.05
+
+"
 
 I
 
@@ -1335,23 +1340,66 @@ F
 F
 F
 F
+F
+F
+F
 
 Blattkohle
 Fenchel
 Reis
 Stangensellerie
 Brombeeren
+Himbeeren
+Küchenkräuter frisch
+Salat
 
 5
 5
 5
 5
 3
+3
+3
+3
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+2
+2
+2
+2
+2
+
+"
+
+F
+
+Auberginen
+Bananen
+Erdbeeren
+Frühlingszwiebeln
+Gemüsepaprika
+(Peperoni)
+Johannisbeeren (rot,
+schwarz und weiss)
 
 "
 Azocyclotin
 
 Azoxystrobin
+"
+"
+"
 "
 "
 "
@@ -1362,15 +1410,11 @@ Azoxystrobin
 5
 
 6
-Bemerkungen
-
-übriges
-ausgenommen
-Gurken
 
 ausgenommen
 Baumwollsamen
-allein oder zusammen mit Cyhexatin,
+allein oder zusammen
+mit Cyhexatin,
 berechnet als
 Cyhexatin
 "
@@ -1382,10 +1426,15 @@ Cyhexatin
 "
 übriges; allein oder
 zusammen mit
-Cyhexatin, berechnet als Cyhexatin
-allein oder zusammen mit Cyhexatin,
-berechnet als
-Cyhexatin
+Cyhexatin, berechnet
+als Cyhexatin
+allein oder zusammen
+mit Cyhexatin, berechnet als Cyhexatin
+
+ausgenommen
+Treibzichorien
+
+2
 
 11
 
@@ -1397,32 +1446,24 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Azoxystrobin
 "
 "
-"
-
-F
-F
-F
-
-Himbeeren
-Küchenkräuter frisch
-Salat
-
-3
-3
-3
-
 "
 "
 "
@@ -1432,23 +1473,10 @@ F
 F
 F
 F
-
-Auberginen
-Bananen
-Erdbeeren
-Frühlingszwiebeln
-
-2
-2
-2
-2
-
+F
+F
 F
 
-Gemüsepaprika
-(Peperoni)
-Johannisbeeren (rot,
-schwarz und weiss)
 Kirschen
 Lauch
 Stachelbeeren
@@ -1457,35 +1485,23 @@ Trauben
 Artischocken
 Bohnen frisch, mit
 Hülsen
+Brokkoli
 Cucurbitaceae mit
 geniessbarer Schale
 Steinobst
 
 2
+2
+2
+2
+2
+1
+1
 
-Azoxystrobin
-"
-
-F
-
-"
-"
-"
-"
-"
 "
 "
 
 F
-F
-F
-F
-F
-F
-F
-
-"
-
 F
 
 "
@@ -1495,9 +1511,7 @@ F
 "
 "
 "
-"
 
-F
 F
 F
 F
@@ -1515,6 +1529,34 @@ F
 "
 "
 
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
 F
 F
 F
@@ -1526,62 +1568,69 @@ F
 
 12
 
-3
-
-Zitrusfrüchte
-Blumenkohl
-Brokkoli
-Cucurbitaceae mit
-ungeniessbarer Schale
-Erbsen frisch, mit
-Hülsen
-Rapssaat
-Sojabohnen
-Wein
-Getreide
-Knollensellerie
-Kopfkohl
-Rosenkohl
-Bohnen frisch, ohne
-Hülsen
-
-4
-
 5
 
 6
 Bemerkungen
 
-ausgenommen
-Treibzichorien
+1
+1
+1
 
-2
-2
-2
-2
-2
-2
+Zitrusfrüchte
 1
-1
-1
-1
+Blumenkohl
+0.5
+Cucurbitaceae mit
+0.5
+ungeniessbarer Schale
+Erbsen frisch, mit
+0.5
+Hülsen
+Rapssaat
+0.5
+Sojabohnen
+0.5
+Wein
+0.5
+Getreide
+0.3
+Knollensellerie
+0.3
+Kopfkohl
+0.3
+Rosenkohl
+0.3
+Bohnen frisch, ohne 0.2
+Hülsen
+Erbsen frisch, ohne
+0.2
+Hülsen
+Karotten
+0.2
+Kohlrabi
+0.2
+Kohlrüben
+0.2
+Mangos
+0.2
+Meerrettich
+0.2
+Papayas
+0.2
+Pastinaken
+0.2
+Petersilienwurzel
+0.2
+Radieschen
+0.2
+Rettich
+0.2
+Schwarzwurzeln
+0.2
 
 ausgenommen
 Kirschen
-
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
 
 ausgenommen Reis
 
@@ -1593,25 +1642,35 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Azoxystrobin
+"
+"
+"
+
+F
+F
+F
 F
 
+0.2
 0.2
-
-"
-
-3
-
-4
+0.1
+0.1
 
 "
 "
@@ -1621,19 +1680,6 @@ F
 F
 F
 
-Erbsen frisch, ohne
-Hülsen
-Karotten
-Kohlrabi
-Kohlrüben
-Mangos
-Meerrettich
-Papayas
-Pastinaken
-Petersilienwurzel
-Radieschen
-Rettich
-Schwarzwurzeln
 Speiserüben
 Treibzichorien
 Hartschalenobst
@@ -1680,6 +1726,10 @@ Melonen
 Tee
 Wassermelonen
 Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
 
 0.05
 0.05
@@ -1687,22 +1737,6 @@ Gemüse
 0.5
 0.2
 0.2
-
-"
-"
-"
-"
-"
-"
-"
-"
-Azoxystrobin
-"
-"
-"
-"
-"
-"
 
 "
 Beflubutamid
@@ -1717,6 +1751,8 @@ Benalaxyl
 "
 "
 "
+"
+"
 
 F
 F
@@ -1727,41 +1763,29 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
+
+"
 
 F
-F
-F
-F
-F
-F
-F
 
-5
+"
+Benazolin
+Bendiocarb
 
-6
-Bemerkungen
+F
+H
+I/V
 
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
+"
+"
+"
+Benfuracarb
+
+I
+I
+I
+I
+
 0.1
 0.1
 0.1
@@ -1773,6 +1797,14 @@ Bemerkungen
 0.1
 0.1
 0.05
+0.05
+0.05
+0.05
+
+5
+
+6
+Bemerkungen
 
 ausgenommen
 Frühlingszwiebeln
@@ -1784,6 +1816,24 @@ ausgenommen Mais
 
 übriges
 
+ausgenommen
+Trauben
+
+Ölsaaten
+0.05
+Rapssaat
+0.05
+nicht näher bezeichnete 0.2
+Lebensmittel
+Mais
+0.05
+Zuckerrüben
+0.05
+Milch
+0.005
+Tee
+0.1
+
 13
 
 817.021.23
@@ -1794,72 +1844,42 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
+Bemerkungen
 
-F
-F
+Benfuracarb
 
-0.05
-0.05
+I
 
-"
-
-F
-
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Rapssaat
-nicht näher bezeichnete
-Lebensmittel
-Mais
-Zuckerrüben
-Milch
-Tee
 pflanzliche Lebensmittel
 
 0.05
-0.05
-0.2
 
-"
-Benazolin
-Bendiocarb
-
-F
-H
-I/V
-
-"
-Bendiocarb
-"
-Benfuracarb
-"
-
-I
-I
-I
-I
-I
+ausgenommen Tee
 
 Benomyl
 Bensultap
 
 F
 M
+
+Gemüse
+
+0.02
 
 "
 "
@@ -1871,19 +1891,37 @@ M
 M
 H
 
+0.02
+0.02
+0.02
+0.5
+
 "
 
 H
 
 "
-
-H
-
 "
 "
 
 H
 H
+H
+
+Getreide
+Obst
+Rapssaat
+Erbsen frisch, mit
+Hülsen
+Erbsen frisch, ohne
+Hülsen
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Salat
 
 "
 "
@@ -1896,65 +1934,45 @@ Benzoximat
 "
 "
 Benzthiazuron
+Benzyladenin, 6Bifenazat
+"
+
+H
+H
+F
+F
+F
+F
+F
+A
+A
+A
+H
+R
+A
+A
+
+"
+"
+"
+
+A
+A
+A
+
+"
+"
+"
+"
+"
+
+A
+A
+A
+A
+A
 
 14
-
-3
-
-4
-
-0.05
-
-0.05
-0.05
-0.005
-0.1
-0.05
-
-Gemüse
-
-0.02
-
-Getreide
-Obst
-Rapssaat
-Erbsen frisch, mit
-Hülsen
-Erbsen frisch, ohne
-Hülsen
-Gemüse
-
-0.02
-0.02
-0.02
-0.5
-
-0.1
-0.1
-
-H
-H
-F
-
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Salat
-
-0.1
-0.1
-0.2
-
-F
-F
-F
-F
-A
-A
-A
-H
 
 Trauben
 Karotten
@@ -1964,139 +1982,6 @@ Beerenobst
 Kernobst
 Steinobst
 Gemüse
-
-0.2
-0.02
-0.02
-0.01
-0.5
-0.5
-0.5
-0.05
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Trauben
-
-ausgenommen Tee
-s. Carbendazim
-als Nereistoxin
-bestimmt
-"
-"
-"
-
-0.2
-0.1
-
-ausgenommen
-Erbsen
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Benzyladenin, 6Bifenazat
-"
-
-R
-A
-A
-
-0.01
-2
-2
-
-"
-"
-"
-"
-"
-Bifenazat
-"
-"
-"
-Bifenox
-Bifenthrin
-"
-"
-"
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-H
-I
-I
-I
-I
-
-"
-"
-"
-"
-
-I
-I
-I
-I
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-"
-"
-
-I
-I
-
-3
-
 Äpfel
 Erdbeeren
 Gemüsepaprika
@@ -2111,7 +1996,98 @@ Gemüse
 Getreide
 Hülsenfrüchte
 getrocknet
+
+5
+
+6
+
+s. Carbendazim
+als Nereistoxin
+bestimmt
+"
+"
+"
+
+0.2
+0.1
+0.1
+0.1
+
+ausgenommen Erbsen
+
+0.1
+0.1
+0.2
+0.2
+0.02
+0.02
+0.01
+0.5
+0.5
+0.5
+0.05
+0.01
+2
+2
+0.5
+0.5
+0.3
+0.02
+0.02
+0.01
+0.01
+0.01
+
+übriges
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Bifenazat
+
+A
+
 Obst
+
+0.01
+
+ausgenommen
+Erdbeeren
+
+Bifenox
+Bifenthrin
+"
+"
+"
+
+H
+I
+I
+I
+I
+
 Getreide
 Tee
 Salat
@@ -2137,32 +2113,90 @@ Gemüsepaprika
 (Peperoni)
 Steinobst
 Tomaten
+Trauben
+Bananen
+Beerenobst
 
-4
+0.01
+5
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
+"
+
+I
+
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+
+Erbsen frisch, mit
+Hülsen
+Fleisch
+Gemüse
+Ölsaaten
+Zitrusfrüchte
+Getreide
+Hartschalenobst
 
 5
 
 6
-Bemerkungen
 
-0.5
-0.5
-0.3
-0.02
-0.02
-0.01
-0.01
-0.01
-
-übriges
-
-0.01
-
-ausgenommen
-Erdbeeren
-
-0.01
-5
 2
 1
 0.5
@@ -2183,6 +2217,25 @@ Erdbeeren
 0.2
 0.2
 0.2
+0.2
+0.1
+0.1
+
+ausgenommen Brombeeren, Erdbeeren,
+Himbeeren, Johannisbeeren, Trauben
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+
+auf Fett bezogen
+übriges
+
+übriges
 
 15
 
@@ -2194,77 +2247,22 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-
-I
-I
-I
-
-Trauben
-Bananen
-Beerenobst
-
-0.2
-0.1
-0.1
-
-"
-
-I
-
-Erbsen frisch, mit
-Hülsen
-Fleisch
-Gemüse
-Ölsaaten
-Zitrusfrüchte
-Getreide
-Hartschalenobst
-Kartoffeln
-Zuckerrüben
-Eier
-Milch
-Getreide
-Zitrusfrüchte
-Bananen
-Tomaten
-Kernobst
-Pflaumen (inkl.
-Zwetschgen)
-Aprikosen
-Kirschen
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Einlegegurken
-Gurken
-Zucchini und Zucchetti
-Hartschalenobst
-Ölsaaten
-Tee
-Gemüse
-
-0.1
-
-"
-"
 Bifenthrin
-"
-"
-"
-"
 "
 "
 "
@@ -2279,12 +2277,6 @@ I
 I
 I
 I
-I
-I
-I
-I
-I
-I
 F/A
 F/V
 F
@@ -2292,6 +2284,43 @@ F
 F
 F
 
+Kartoffeln
+0.05
+Zuckerrüben
+0.05
+Eier
+0.01
+Milch
+0.01
+Getreide
+Zitrusfrüchte
+Bananen
+Tomaten
+Kernobst
+Pflaumen (inkl.
+Zwetschgen)
+Aprikosen
+1
+Kirschen
+1
+Pfirsiche (inkl.
+1
+Nektarinen und andere
+Hybriden)
+0.5
+Einlegegurken
+Gurken
+0.5
+Zucchini und Zucchetti 0.5
+Hartschalenobst
+0.1
+Ölsaaten
+0.1
+Tee
+0.1
+Gemüse
+0.05
+
 "
 "
 "
@@ -2310,6 +2339,38 @@ F
 
 F
 F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+Boscalid
+"
+"
+
+F
+F
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+
 F
 F
 F
@@ -2318,35 +2379,36 @@ F
 
 16
 
-3
-
-4
+Getreide
+0.05
+Hülsenfrüchte
+0.05
+getrocknet
+Obst
+0.05
+Nüsslisalat
+40
+Himbeeren
+10
+Johannisbeeren (rot, 10
+schwarz und weiss)
+Kopfsalat und andere 10
+Salatarten einschliesslich Brassicaceen
+Lauch
+5
+Trauben
+5
+Kernobst
+2
+Auberginen
+1
+Brokkoli
+1
 
 5
 
 6
 Bemerkungen
-
-ausgenommen
-Brombeeren, Erdbeeren, Himbeeren,
-Johannisbeeren,
-Trauben
-
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.01
-0.01
-
-auf Fett bezogen
-übriges
-
-übriges
 
 0.01
 70
@@ -2354,22 +2416,15 @@ auf Fett bezogen
 3
 2
 2
-1
-1
-1
-0.5
-0.5
-0.5
-0.1
-0.1
-0.1
-0.05
+
+ausgenommen Einlegegurken, Gurken,
+Tomaten, Zucchini
+und Zucchetti
+
+übriges
 
 ausgenommen
-Einlegegurken,
-Gurken, Tomaten,
-Zucchini und
-Zucchetti
+Nüsslisalat
 
 817.021.23
 
@@ -2379,32 +2434,30 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-F
-F
-
-0.05
-0.05
-
-"
-"
-"
 Boscalid
 "
 "
 "
+"
+"
 Bromid-Ion
 "
-Bromid-Ion
+"
 "
 "
 
@@ -2413,72 +2466,17 @@ F
 F
 F
 F
+F
 V
 V
 V
 V
 V
 
-"
-"
-"
-"
-"
-
-V
-V
-V
-V
-V
-
-"
-"
-"
-
-V
-V
-V
-
-"
-"
-"
-"
-"
-"
-"
-"
-Bromophos
-Bromoxynil
-"
-"
-"
-"
-"
-
-V
-V
-V
-V
-V
-V
-V
-V
-I
-H
-H
-H
-H
-H
-H
-
-3
-
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Trauben
+Karotten
 Wein
+Artischocken
+Treibzichorien
 Getreide
 Rapssaat
 Steinpilze
@@ -2487,11 +2485,10 @@ Gewürze
 Kräutertee
 Trockengemüse
 
-4
-
-0.05
-5
 1
+1
+0.5
+0.5
 0.1
 0.05
 400
@@ -2499,6 +2496,32 @@ Trockengemüse
 100
 100
 100
+
+"
+"
+"
+"
+"
+
+V
+V
+V
+V
+V
+
+50
+50
+50
+50
+50
+
+"
+"
+"
+
+V
+V
+V
 
 Eipulver
 Getreide
@@ -2509,13 +2532,6 @@ getrocknet
 Kaffeebohnen
 Kakaobohnen
 Knollengemüse
-
-50
-50
-50
-50
-50
-
 Ölsaaten
 Tee
 Trockenobst
@@ -2532,6 +2548,7 @@ Gemüse
 Getreide
 Hülsenfrüchte
 getrocknet
+Obst
 
 50
 50
@@ -2549,6 +2566,40 @@ getrocknet
 0.05
 0.05
 
+"
+"
+"
+"
+"
+"
+"
+"
+Bromophos
+Bromoxynil
+"
+"
+"
+"
+"
+"
+
+V
+V
+V
+V
+V
+V
+V
+V
+I
+H
+H
+H
+H
+H
+H
+H
+
 50
 50
 50
@@ -2557,8 +2608,6 @@ getrocknet
 
 6
 Bemerkungen
-
-übriges
 
 getrocknet
 200
@@ -2575,6 +2624,8 @@ Kartoffeln
 
 ausgenommen Mais
 
+0.05
+
 17
 
 817.021.23
@@ -2585,27 +2636,53 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
+Bemerkungen
+
 Brompropylat
 
-H
 A
 
-Obst
 Beerenobst
 
-0.05
 2
+
+ausgenommen
+Wildbeeren
+
+"
+"
+"
+"
+
+A
+A
+A
+A
+
+2
+2
+2
+1
+
+"
+"
+"
+"
 
 A
 A
@@ -2622,26 +2699,9 @@ Tomaten
 Tee
 Gemüse
 
-2
-2
-2
-1
-
-"
-"
-"
-"
-"
-"
-"
-Brompropylat
 "
 "
 
-A
-A
-A
-A
 A
 A
 
@@ -2691,48 +2751,20 @@ I
 
 I
 
-3
-
 Getreide
 Hülsenfrüchte
 getrocknet
 Obst
 Stachelbeeren
-Äpfel
-Erdbeeren
-Auberginen
-Cucurbitaceae
-Gemüsepaprika
-(Peperoni)
-Tomaten
-Brombeeren
-Himbeeren
-Trauben
-Wein
-Kernobst
-Steinobst
-Trauben
-Bohnen
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-
-4
 
 5
-
-6
-Bemerkungen
-
-ausgenommen
-Wildbeeren
 
 1
 0.1
 0.1
 0.05
+
+6
 
 ausgenommen
 Bohnen mit Hülsen,
@@ -2743,31 +2775,52 @@ Tomaten
 0.05
 2
 
+Äpfel
+1
+Erdbeeren
+0.5
+Auberginen
+0.3
+Cucurbitaceae
+0.3
+Gemüsepaprika
+0.3
+(Peperoni)
+Tomaten
+0.3
+Brombeeren
+0.1
+Himbeeren
+0.1
+Trauben
+0.1
+Wein
+0.05
+Kernobst
+0.02
+Steinobst
+0.02
+Trauben
+0.02
+Bohnen
+0.02
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+
 übriges
 inkl. Ethirimol,
-berechnet als
-Bupirimate
+berechnet als Bupirimate
 "
 "
 
-1
-0.5
-0.3
-0.3
-0.3
-0.3
-0.1
-0.1
-0.1
-0.05
-0.02
-0.02
-0.02
-0.02
-
-0.006 bezogen auf essfertige Zubereitung
 0.006
 
+0.006
+
+bezogen auf essfertige Zubereitung
 "
 
 817.021.23
@@ -2778,18 +2831,22 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
 
-5
+Wirkstoff
 
-6
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
 
 Camphechlor
 
@@ -2924,32 +2981,33 @@ Getreide
 Tomaten
 Tee
 
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
+6
 Bemerkungen
 
 chloriertes Camphen
-mit einem Chloranteil von 67 bis 69 %
+mit einem Chloranteil
+von 67 bis 69 %
 ausgenommen
-Fleisch von Geflügel; auf Fett bezogen; Summe der
-drei Indikatorverbindungen Parlar
-Nr. 26, 50 und 62
+Fleisch von Geflügel;
+auf Fett bezogen;
 Summe der drei
-Indikatorverbindungen Parlar
-Nr. 26, 50 und 62
+Indikatorverbindungen Parlar Nr. 26,
+50 und 62
+Summe der drei
+Indikatorverbindungen Parlar Nr. 26,
+50 und 62
 
 ausgenommen
 Wildbeeren; allein
 oder zusammen mit
 Folpet
-allein oder zusammen mit Folpet
+allein oder zusammen
+mit Folpet
 "
 "
 
-allein oder zusammen mit Folpet
+allein oder zusammen
+mit Folpet
 ausgenommen
 Aprikosen, Kirschen
 übriges
@@ -2974,17 +3032,22 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
+Carbaryl
 "
 "
 
@@ -3004,25 +3067,27 @@ Gemüse
 
 I
 
-0.05
-
-"
-"
-
-I
-I
-
 Hülsenfrüchte
 getrocknet
 Milch
 Obst
-
-I
-F
-
 Ölsaaten
 Gerste
 
+0.05
+
+"
+"
+"
+Carbendazim
+
+I
+I
+I
+F
+
+0.05
+0.05
 0.05
 2
 
@@ -3043,15 +3108,6 @@ F
 F
 F
 F
-
-2
-2
-1
-1
-0.5
-0.5
-0.5
-0.5
 
 "
 "
@@ -3086,42 +3142,60 @@ F
 F
 
 Hafer
+2
 Okra
+2
 Salat
+1
 Zuchtpilze
+1
 Auberginen
+0.5
 Erdbeeren
+0.5
 Kirschen
+0.5
 Pflaumen (inkl.
+0.5
 Zwetschgen)
 Rosenkohl
+0.5
 Tomaten
+0.5
 Trauben
+0.5
 Zitrusfrüchte
+0.5
 Aprikosen
+0.2
 Bohnen frisch, mit
+0.2
 Hülsen
 Erbsen frisch, mit
+0.2
 Hülsen
 Kernobst
+0.2
 Papayas
+0.2
+0.2
 Pfirsiche (inkl.
 Nektarinen und andere
 Hybriden)
+0.2
 Sojabohnen
 Gemüse
+0.1
 
 "
-Carbendazim
+
+F
+
+Obst
 
 20
 
-3
-
-4
-
-0.05
-0.05
+0.1
 
 5
 
@@ -3132,10 +3206,10 @@ auf Fett bezogen
 ausgenommen
 Tomaten
 
-ausgenommen
-Oliven
-Summe von Benomyl und Carbendazim, berechnet als
-Carbendazim
+ausgenommen Oliven
+Summe von Benomyl
+und Carbendazim,
+berechnet als Carbendazim
 "
 "
 "
@@ -3144,42 +3218,21 @@ Carbendazim
 "
 "
 "
-
-0.5
-0.5
-0.5
-0.5
-0.2
-0.2
-
 "
 "
 "
 "
 "
 "
-
-0.2
-
-"
-
-0.2
-0.2
-0.2
-
 "
 "
 "
-
-0.2
-0.1
-
+"
 "
 übriges; Summe von
-Benomyl und
-Carbendazim,
-berechnet als
-Carbendazim
+Benomyl und Carbendazim, berechnet
+als Carbendazim
+"
 
 817.021.23
 
@@ -3189,10 +3242,15 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -3201,19 +3259,13 @@ mg/kg
 
 Bemerkungen
 
-"
-"
+Carbendazim
 
 F
-F
 
-Obst
 Ölsaaten
 
 0.1
-0.1
-
-"
 
 F
 
@@ -3241,15 +3293,14 @@ Champignons
 0.05
 0.02
 
-"
 ausgenommen
 Sojabohnen; Summe
 von Benomyl und
 Carbendazim,
-berechnet als
-Carbendazim
-Summe von Benomyl und Carbendazim, berechnet als
-Carbendazim
+berechnet als Carbendazim
+Summe von Benomyl
+und Carbendazim,
+berechnet als Carbendazim
 "
 "
 
@@ -3306,52 +3357,65 @@ getrocknet
 0.02
 
 "
+"
 
+I
 I
 
 Kartoffeln
+Obst
 
 0.02
+0.02
 
-Carbendazim
+I
+I
+
+Karotten
+Pastinaken
+
+0.1
+0.1
+
+"
+
+"
 "
 Carbetamid
 "
 "
 Carbofuran
 
-3
-
-4
+Carbosulfan
+"
 
 5
-
-6
 
 0.8
 0.3
 
-inkl. 3-Hydroxycarbofuran, berechnet
-als Carbofuran
+6
+
+inkl. 3-Hydroxycarbofuran, berechnet als
+Carbofuran
 "
 "
 "
 ausgenommen
-Champignons,
-Kartoffeln,
-Zwiebeln; inkl. 3Hydroxycarbofuran,
-berechnet als
+Champignons, Kartoffeln, Zwiebeln;
+inkl. 3-Hydroxycarbofuran, berechnet als
 Carbofuran
-inkl. 3-Hydroxycarbofuran, berechnet
-als Carbofuran
+inkl. 3-Hydroxycarbofuran, berechnet als
+Carbofuran
 "
 "
 ausgenommen Mais;
-inkl. 3-Hydroxycarbofuran, berechnet
-als Carbofuran
-inkl. 3-Hydroxycarbofuran, berechnet
-als Carbofuran
+inkl. 3-Hydroxycarbofuran, berechnet als
+Carbofuran
+inkl. 3-Hydroxycarbofuran, berechnet als
+Carbofuran
 "
+ausgenommen Zitrusfrüchte; inkl. 3-Hydroxycarbofuran, berechnet als Carbofuran
 
 21
 
@@ -3363,41 +3427,29 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-I
-
-Obst
-
-0.02
-
-ausgenommen
-Zitrusfrüchte; inkl.
-3-Hydroxycarbofuran, berechnet als
-Carbofuran
+5
 
 Carbosulfan
 "
-"
-"
 
 I
 I
-I
-I
 
-0.1
-0.1
 0.1
 0.05
 
@@ -3405,7 +3457,7 @@ Carboxin
 Carfentrazone-ethyl
 "
 "
-Carfentrazone-ethyl
+"
 "
 
 F
@@ -3422,8 +3474,6 @@ H
 V/H
 F
 
-Karotten
-Pastinaken
 Tee
 pflanzliche Lebensmittel
 Getreide
@@ -3438,10 +3488,14 @@ Kartoffeln
 Gemüse
 
 "
+Chlorantraniliprol
+"
 Chlorbenside
 "
 
 F
+I
+I
 A
 A
 
@@ -3461,19 +3515,8 @@ I
 
 "
 
-"
-
-"
-
-22
-
-3
-
-4
-
-5
-
 6
+Bemerkungen
 
 übrige
 
@@ -3491,6 +3534,8 @@ ausgenommen
 Kartoffeln
 
 Obst
+Kernobst
+Kartoffeln
 Tee
 pflanzliche Lebensmittel
 Tee
@@ -3498,6 +3543,8 @@ pflanzliche Lebensmittel
 Fleisch
 
 0.3
+0.5
+0.01
 0.1
 0.01
 
@@ -3517,30 +3564,57 @@ Getreide
 
 0.02
 
+"
+
 I
 
 Ölsaaten
 
 0.02
 
+"
+"
+"
+
+I
+I
+I
+
+0.02
+0.01
+0.01
+
+"
+
+I
+
+Tee
+Gemüse
+Hülsenfrüchte
+getrocknet
+Obst
+
+22
+
 0.05
+
+0.01
 
 auf Fett bezogen;
 Summe der cis- und
 trans-Isomere und
-Oxychlordan,
-berechnet als
-Chlordan
+Oxychlordan, berechnet als Chlordan
 "
 Summe der cis- und
 trans-Isomere und
-Oxychlordan,
-berechnet als
-Chlordan
+Oxychlordan, berechnet als Chlordan
 Summe der cis- und
 trans-Isomere,
-berechnet als
-Chlordan
+berechnet als Chlordan
+"
+"
+"
+"
 
 817.021.23
 
@@ -3550,61 +3624,46 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-3
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-
-I
-I
-I
-
-0.02
-0.01
-0.01
-
-"
-"
-
-I
-I
-
-Tee
-Gemüse
-Hülsenfrüchte
-getrocknet
-Obst
-Eier
-
-4
-
 5
 
 6
+Bemerkungen
 
-"
-"
-"
+Chlordan
 
-0.01
+I
+
+Eier
+
 0.005
+
+Summe der cis- und
+trans-Isomere und
+Oxychlordan, berechnet als Chlordan
 
 Chlorfenson
 "
 
 A
 A
+
+0.1
+0.01
 
 Chlorfenvinphos
 
@@ -3678,94 +3737,16 @@ I
 I
 
 Lauch
+0.1
 Nüsslisalat
+0.1
 Spargel
+0.1
 Spinat
-Zucchini und Zucchetti
+0.1
+Zucchini und Zucchetti 0.1
 Zwiebelgemüse
-
 0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-
-Bemerkungen
-
-"
-Summe der cis- und
-trans-Isomere und
-Oxychlordan,
-berechnet als
-Chlordan
-
-0.1
-0.01
-
-ausgenommen Tee
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-
-Summe der E- und
-Z-Isomere
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-ausgenommen
-Kohlrabi, Kohlrüben, Kopfkohl;
-Summe der E- und
-Z-Isomere
-Summe der E- und
-Z-Isomere
-"
-"
-"
-"
-"
-ausgenommen
-Knoblauch, Schalotten; Summe der
-E- und Z-Isomere
-
-23
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
 
 "
 
@@ -3795,71 +3776,47 @@ Getreide
 
 0.02
 
+ausgenommen Tee
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+
+Summe der E- und
+Z-Isomere
 "
-
-I
-I
-I
-H
-H
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-
-0.02
-Hülsenfrüchte
-getrocknet
-Obst
-0.02
-Ölsaaten
-0.02
-Randen
-0.1
-Zuckerrüben
-0.1
-Zuchtpilze
-Hafer
-Dinkel (Triticum spelta) 2
-Gerste
-2
-Roggen
-2
-Triticale
-2
-Weizen
-2
-Birnen
-0.2
-Niere vom Rind
-0.2
-Hartschalenobst
-0.1
-Leber vom Rind
-0.1
-Oliven
-0.1
-Ölsaaten
-0.1
-Tee
-0.1
-Eier
-0.05
-Fleisch
-0.05
-
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen
+Kohlrabi, Kohlrüben,
+Kopfkohl; Summe
+der E- und Z-Isomere
+Summe der E- und
+Z-Isomere
+"
+"
+"
+"
+"
+ausgenommen
+Knoblauch, Schalotten; Summe der
+E- und Z-Isomere
 Summe der E- und
 Z-Isomere
 "
@@ -3868,7 +3825,115 @@ Summe der E- und
 Z-Isomere
 Summe der E- und
 Z-Isomere
+
+23
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Chlorfenvinphos
+
+I
+
+0.02
+
 "
+
+"
+"
+Chloridazon
+"
+Chlormequat
+"
+"
+
+I
+I
+H
+H
+R
+R
+R
+
+0.02
+0.02
+0.1
+0.1
+
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+R
+
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Randen
+Zuckerrüben
+Zuchtpilze
+Hafer
+Dinkel (Triticum
+spelta)
+Gerste
+Roggen
+Triticale
+Weizen
+Birnen
+Niere vom Rind
+Hartschalenobst
+Leber vom Rind
+Oliven
+Ölsaaten
+Tee
+Eier
+Fleisch
 
 "
 
@@ -3898,56 +3963,76 @@ Hülsenfrüchte
 getrocknet
 Milch
 Obst
+Tee
+pflanzliche Lebensmittel
+Papayas
+Johannisbeeren (rot,
+schwarz und weiss)
+Lauch
+Stachelbeeren
 
+0.1
+0.02
+
+Chlorobenzilate
 "
+
+A
+A
+
+Chlorothalonil
 "
-Chloridazon
-"
-Chlormequat
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+F
+F
+
 "
 "
 
 24
 
-3
-
-4
-
-0.05
-0.05
+F
+F
 
 5
 
 6
-
-"
-"
+Bemerkungen
 
 10
 5
+2
+2
+2
+2
+2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
 
-ausgenommen
-Leber vom Rind,
-Niere vom Rind
+ausgenommen Leber
+vom Rind, Niere vom
+Rind
 ausgenommen
 Zuchtpilze
 übriges
 
+0.05
+0.05
+
 ausgenommen
 Birnen, Hartschalenobst, Oliven
+ausgenommen Tee
+20
+10
+10
+10
 
 817.021.23
 
@@ -3957,204 +4042,143 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Chlorobenzilate
-"
-
-A
-A
-
-0.1
-0.02
-
-Chlorothalonil
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-Chlorothalonil
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
 3
-
-Tee
-pflanzliche Lebensmittel
-Papayas
-Johannisbeeren (rot,
-schwarz und weiss)
-Lauch
-Stachelbeeren
-Stangensellerie
-Bohnen frisch, mit
-Hülsen
-Einlegegurken
-Frühlingszwiebeln
-Küchenkräuter frisch
-Blumenkohl
-Brokkoli
-Erdbeeren
-Keltertrauben
-Kopfkohle
-Rosenkohl
-Auberginen
-Bohnen frisch, ohne
-Hülsen
-Erbsen frisch, mit
-Hülsen
-Gemüsepaprika
-(Peperoni)
-Preiselbeeren
-Tomaten
-Zuchtpilze
-Aprikosen
-Cucurbitaceae mit
-ungeniessbarer Schale
-Gurken
-Karotten
-Kernobst
-Knollensellerie
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Trauben
 
 4
 
-5
-
-6
-Bemerkungen
-
-ausgenommen Tee
-20
-10
-10
-10
-10
-
-5
-5
-5
-5
-3
-3
-3
-3
-3
-3
-2
-2
-2
-2
-2
-2
-2
-1
-1
-1
-1
-1
-1
-1
-1
-
-ausgenommen
-Keltertrauben
-
-25
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
+
+Chlorothalonil
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+
+F
+
+Stangensellerie
+Bohnen frisch, mit
+5
+Hülsen
+Einlegegurken
+5
+Frühlingszwiebeln
+5
+Küchenkräuter frisch 5
+Blumenkohl
+3
+Brokkoli
+3
+Erdbeeren
+3
+Keltertrauben
+3
+Kopfkohle
+3
+Rosenkohl
+3
+Auberginen
+2
+Bohnen frisch, ohne 2
+Hülsen
+Erbsen frisch, mit
+2
+Hülsen
+Gemüsepaprika
+2
+(Peperoni)
+Preiselbeeren
+2
+Tomaten
+2
+Zuchtpilze
+2
+Aprikosen
+1
+1
+Cucurbitaceae mit
+ungeniessbarer Schale
+Gurken
+1
+Karotten
+1
+Kernobst
+1
+Knollensellerie
+1
+Pfirsiche (inkl.
+1
+Nektarinen und andere
+Hybriden)
+Trauben
+1
 
 "
 "
@@ -4176,10 +4200,78 @@ Zwiebeln
 
 F
 
+0.3
+
+"
+"
+
+F
+F
+
 Erbsen frisch, ohne
 Hülsen
 Bananen
 Getreide
+
+0.2
+0.1
+
+5
+
+6
+Bemerkungen
+
+10
+
+ausgenommen
+Keltertrauben
+
+ausgenommen
+Frühlingszwiebeln
+
+ausgenommen Mais
+
+25
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Chlorothalonil
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
 Tee
 Erdnüsse
 Kartoffeln
@@ -4191,36 +4283,23 @@ getrocknet
 Obst
 Ölsaaten
 
-0.3
+0.1
+0.05
+0.05
+0.05
+0.05
+0.01
+0.01
+
+0.1
+0.1
+0.05
 
 "
 "
-"
-"
-"
-"
-"
-Chlorothalonil
-"
-"
-"
 
 F
 F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-Chlorotoluron
-Chloroxuron
-"
-
 H
 H
 H
@@ -4228,12 +4307,14 @@ H
 Chlorpropham
 "
 
-3
-
-4
-
 H/V
 H
+
+Getreide
+Tee
+pflanzliche Lebensmittel
+Kartoffeln
+Ölsaaten
 
 "
 "
@@ -4262,6 +4343,7 @@ I
 I
 I
 I
+I
 
 Obst
 Getreide
@@ -4269,16 +4351,46 @@ Bananen
 Kiwi-Früchte
 Mandarinen
 Artischocken
+Johannisbeeren (rot,
+schwarz und weiss)
+Kopfkohle
+Stachelbeeren
+Auberginen
+Brombeeren
+Chinakohl
+Gemüsepaprika
+(Peperoni)
 
 0.05
 0.02
 
+"
+"
+"
+"
+"
+"
+
+26
+
+I
+I
+I
+I
+I
+I
+
 10
 0.1
 
-ausgenommen Mais
+1
+1
+0.5
+0.5
+0.5
+0.5
 
-übriges
+Bemerkungen
 
 übriges
 ausgenommen
@@ -4291,7 +4403,9 @@ ausgedrückt als
 Chlorpropham
 "
 ausgenommen
-Kartoffeln; inkl. 3Chloranilin, ausgedrückt als
+Kartoffeln; inkl.
+3-Chloranilin,
+ausgedrückt als
 Chlorpropham
 inkl. 3-Chloranilin,
 ausgedrückt als
@@ -4303,41 +4417,23 @@ Chlorpropham
 2
 
 1
-
-Bemerkungen
-
-ausgenommen
-Frühlingszwiebeln
-
-0.01
-0.01
-0.1
-0.1
-0.05
-
-26
+1
 
 6
 
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
+übriges
+
 0.01
 0.01
 
-Getreide
-Tee
-pflanzliche Lebensmittel
-Kartoffeln
-Ölsaaten
+Chlorotoluron
+Chloroxuron
+"
 
 "
 "
 Chlorpyrifos
+"
 "
 "
 "
@@ -4352,27 +4448,22 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-
-I
-
-1
-
-"
+Chlorpyrifos
 "
 "
 "
@@ -4385,22 +4476,7 @@ I
 I
 I
 I
-I
-I
-I
-I
-I
-I
 
-Johannisbeeren (rot,
-schwarz und weiss)
-Kopfkohle
-Stachelbeeren
-Auberginen
-Brombeeren
-Chinakohl
-Gemüsepaprika
-(Peperoni)
 Himbeeren
 Kernobst
 Tomaten
@@ -4450,37 +4526,57 @@ I
 I/V
 
 Zitronen
+0.2
 Zwiebeln
+0.2
 Karotten
+0.1
 Tee
+0.1
 Gemüse
-nicht näher bezeichnete
+0.05
+nicht näher bezeichnete 0.05
 Lebensmittel
 Obst
+0.05
 Milch
+0.01
 Getreide
+3
 Mandarinen
+1
 Weizenkeimöl
+1
 Auberginen
+0.5
 Erdbeeren
+0.5
 Gemüsepaprika
+0.5
 (Peperoni)
 Kernobst
+0.5
 Orangen
-
+0.5
+0.5
+Pfirsiche (inkl.
+Nektarinen und andere
+Hybriden)
+Tomaten
+0.5
+Getreideprodukte
+0.3
+Zitronen
+0.3
+Trauben
 0.2
-0.2
+Tee
 0.1
-0.1
+Gemüse
 0.05
 0.05
-
-"
-"
-"
-"
-"
-Chlorpyrifos
+Hülsenfrüchte
+getrocknet
 
 "
 "
@@ -4490,12 +4586,32 @@ Chlorpyrifos-methyl
 "
 "
 "
+
+I
+I
+I/V
+I
+I/V
+I
+I
+I
+
+"
 "
 "
 
 I
 I
-I/V
+I
+
+"
+"
+"
+"
+"
+"
+"
+
 I
 I/V
 I
@@ -4509,25 +4625,7 @@ I
 6
 Bemerkungen
 
-1
-1
-0.5
-0.5
-0.5
-0.5
-
-0.05
-0.01
-3
-1
-1
-0.5
-0.5
-0.5
-
-ausgenommen
-Mandarinen,
-Zitronen
+ausgenommen Mandarinen, Zitronen
 
 ausgenommen
 Kirschen
@@ -4536,8 +4634,7 @@ Kirschen
 
 übriges
 
-0.5
-0.5
+übriges
 
 27
 
@@ -4549,58 +4646,35 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Bemerkungen
+
+Chlorpyrifos-methyl
+"
+Chlorthal-dimethyl
+Chlozolinate
 "
 
-I
-
-0.5
-
-"
-"
-"
-"
-"
-"
-"
-
-I
-I/V
-I
-I
-I
-I
-I
 I
 I
 H
 F
 F
 
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Tomaten
-Getreideprodukte
-Zitronen
-Trauben
-Tee
-Gemüse
-Hülsenfrüchte
-getrocknet
 Obst
 Ölsaaten
 Zwiebeln
@@ -4613,6 +4687,8 @@ Beerenobst
 1
 0.1
 
+übriges
+
 "
 
 F
@@ -4631,6 +4707,25 @@ F
 F
 F
 
+Kernobst
+Steinobst
+Tee
+pflanzliche Lebensmittel
+Getreide
+Ölsaaten
+Tee
+Gemüse
+Hülsenfrüchte
+getrocknet
+Obst
+Erbsen
+Erdbeeren
+Kopfkohle
+Sojabohnen
+Leinsamen
+Sonnenblumenkerne
+Gemüse
+
 0.1
 0.1
 0.1
@@ -4644,14 +4739,46 @@ F
 0.2
 0.2
 0.1
-0.1
-0.05
 
 "
+H
 "
-Chlorthal-dimethyl
-Chlozolinate
+H
 "
+H
+"
+H
+Clodinafop-propargyl H
+
+Rapssaat
+Kernobst
+Trauben
+Zuckerrüben
+Getreide
+
+0.1
+0.05
+0.05
+0.05
+0.05
+
+Clofentezin
+"
+"
+"
+
+Brombeeren
+Himbeeren
+Erdbeeren
+Johannisbeeren (rot,
+schwarz und weiss)
+Kernobst
+Zitrusfrüchte
+
+3
+3
+2
+0.5
 
 Cinidon-ethyl
 "
@@ -4683,52 +4810,21 @@ H
 H
 H
 
-Kernobst
-Steinobst
-Tee
-pflanzliche Lebensmittel
-Getreide
-Ölsaaten
-Tee
-Gemüse
-Hülsenfrüchte
-getrocknet
-Obst
-Erbsen
-Erdbeeren
-Kopfkohle
-Sojabohnen
-Leinsamen
-Sonnenblumenkerne
-Gemüse
-
-H
-H
-
-Rapssaat
-Kernobst
-
 "
 "
 
 28
 
-0.5
-0.3
-0.3
-0.2
-0.1
-0.05
-0.05
+A
+A
+A
+A
+A
+A
 
 5
 
 6
-Bemerkungen
-
-übriges
-
-übriges
 
 ausgenommen
 Erdbeeren
@@ -4743,8 +4839,14 @@ Kartoffeln
 0.05
 0.05
 
+0.5
+0.5
+
 ausgenommen
 Erbsen, Kopfkohle
+
+als freie Säure
+bestimmt
 
 817.021.23
 
@@ -4754,14 +4856,15 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -4770,43 +4873,13 @@ mg/kg
 
 5
 
-"
-"
-Clodinafop-propargyl
-
-H
-H
-H
-
-Trauben
-Zuckerrüben
-Getreide
-
-0.05
-0.05
-0.05
+6
+Bemerkungen
 
 Clofentezin
 "
 "
 "
-
-A
-A
-A
-A
-
-3
-3
-2
-0.5
-
-"
-"
-"
-"
-"
-Clofentezin
 "
 "
 "
@@ -4818,16 +4891,7 @@ A
 A
 A
 A
-A
-A
 
-Brombeeren
-Himbeeren
-Erdbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Kernobst
-Zitrusfrüchte
 Beerenobst
 Gurken
 Tomaten
@@ -4836,8 +4900,6 @@ Melonen
 Trauben
 Gemüse
 
-0.5
-0.5
 0.3
 0.3
 0.3
@@ -4845,6 +4907,8 @@ Gemüse
 0.1
 0.1
 0.02
+
+übriges
 
 "
 "
@@ -4858,9 +4922,6 @@ Clomazone
 Clopyralid
 "
 Clothianidin
-"
-"
-Cumaron-Indenharz
 
 A
 A
@@ -4873,70 +4934,90 @@ H
 H
 H
 H
+I
+
+"
+"
+"
+"
+"
+Cumaron-Indenharz
+
+I
+I
 I
 I
 I/B
 V
 
 Getreide
+0.02
 Obst
+0.02
 Erbsen
+0.01
 Erdbeeren
+0.01
 Kartoffeln
+0.01
 Kürbiskerne
+0.01
 Rapssaat
+0.01
 Sojabohnen
-Sonnenblumenkerne
+0.01
+Sonnenblumenkerne 0.01
 Zuckerrüben
-Rapssaat
-Getreide
-Rapssaat
-Zuckerrüben
-Zitrusfrüchte
-
-0.02
-0.02
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
 0.5
+Rapssaat
 0.1
+Kopfsalat und andere 0.1
+Salatarten einschliesslich Brassicaceen
+Brunnenkresse
+0.02
+Treibzichorien
+0.02
+Getreide
 0.01
+Rapssaat
 0.01
+Zuckerrüben
 0.01
+Zitrusfrüchte
 140
 
 Cyanamid (H2NCN)
 "
 Cyanazin
 "
+Cyazofamid
+"
+"
+"
+"
+"
 
 H/R
 H/R
 H
 H
+F
+F
+F
+F
+F
+F
 
 Trauben
 Zwiebelgemüse
 Erbsen
 Sojabohnen
-
-0.05
-0.05
-0.02
-0.02
-
-6
-Bemerkungen
-
-als freie Säure
-bestimmt
-
-übriges
+Trauben
+Auberginen
+Tomaten
+Cucurbitaceae
+Getreide
+Ölsaaten
 
 ausgenommen
 Gurken, Melonen,
@@ -4944,6 +5025,17 @@ Tomaten
 übriges
 
 Oberflächenbehandlung
+
+0.05
+0.05
+0.02
+0.02
+0.5
+0.2
+0.2
+0.1
+0.02
+0.02
 
 29
 
@@ -4955,10 +5047,15 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -4968,36 +5065,19 @@ mg/kg
 Cyazofamid
 "
 "
-"
-"
-"
-"
-"
-"
 
 F
 F
 F
-F
-F
-F
-F
-F
-F
 
-0.5
-0.2
-0.2
-0.1
-0.02
-0.02
 0.02
 0.01
 0.01
 
 "
 Cyclanilid
-Cyclopropene, 1Methyl"
+Cyclopropene,
+1-Methyl"
 "
 "
 "
@@ -5006,12 +5086,6 @@ F
 R
 R
 
-Trauben
-Auberginen
-Tomaten
-Cucurbitaceae
-Getreide
-Ölsaaten
 Tee
 Gemüse
 Hülsenfrüchte
@@ -5019,11 +5093,6 @@ getrocknet
 Obst
 Getreide
 Ölsaaten
-
-0.02
-0.01
-0.01
-0.01
 
 "
 Cycloxydim
@@ -5043,9 +5112,11 @@ Cyflufenamid
 "
 "
 "
+"
 Cyfluthrin
 "
 "
+"
 
 R
 H
@@ -5065,72 +5136,92 @@ F
 F
 F
 F
+F
+I
 I
 I
 I
 
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ackerbohnen
-Rapssaat
-Sojabohnen
-Salat
-Gemüse
-Mais
-Beerenobst
-Kernobst
-Steinobst
-Zuckerrüben
-Gemüse
-Getreide
-Gerste
-Roggen
-Triticale
-Weizen
-Kernobst
-Salat
-Aprikosen
-Blattkohle
+R
+R
+R
+R
+
+"
+
+I
+
+"
+
+I
 
 30
 
-R
-R
-R
-R
-
-3
-
-4
-
 0.01
 0.05
 0.02
 
+Tee
+0.02
+Gemüse
 0.01
+Getreide
+0.01
+Hülsenfrüchte
+0.01
+getrocknet
+Obst
+0.01
+Ackerbohnen
 5
 0.5
+Rapssaat
+Sojabohnen
 0.3
+Salat
 0.2
+Gemüse
 0.1
+Mais
 0.1
+Beerenobst
 0.05
+Kernobst
 0.05
+Steinobst
 0.05
+Zuckerrüben
 0.05
+Gemüse
 0.05
+Getreide
 0.05
+Trauben
+0.2
+Gerste
 0.1
+Roggen
 0.05
+Triticale
 0.05
+Weizen
 0.05
+Kernobst
 0.02
+Salat
 0.5
 0.3
+Aprikosen
+Blattkohle
+0.3
+Gemüsepaprika
+0.3
+(Peperoni)
+0.3
+Pfirsiche (inkl.
+Nektarinen und andere
+Hybriden)
+Trauben
 0.3
 
 5
@@ -5152,58 +5243,136 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-
-I
-
-0.3
-
-"
-
-I
-
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-
-"
-"
 Cyfluthrin
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
+I
+I
+I
+I
+
 "
 "
 "
 Cyhalofop-butyl
+"
+"
+"
+"
+
+I
+I
+I
+H
+H
+H
+H
+H
+
+"
+Cyhexatin
+
+H
+A
+
+Kernobst
+0.2
+Kirschen
+0.2
+Kopfkohle
+0.2
+0.2
+Pflaumen (inkl.
+Zwetschgen)
+Rosenkohl
+0.2
+Gurken
+0.1
+Tee
+0.1
+Blumenkohl
+0.05
+Bohnen
+0.05
+Brokkoli
+0.05
+Erbsen
+0.05
+Fleisch
+0.05
+Mais
+0.05
+nicht näher bezeichnete 0.05
+Lebensmittel
+Rapssaat
+0.05
+Tomaten
+0.05
+Eier
+0.02
+Gemüse
+0.02
+Getreide
+0.02
+0.02
+Hülsenfrüchte
+getrocknet
+Milch
+0.02
+Obst
+0.02
+Zuckerrüben
+0.02
+Ölsaaten
+0.05
+Tee
+0.05
+Gemüse
+0.02
+Getreide
+0.02
+Hülsenfrüchte
+0.02
+getrocknet
+Obst
+0.02
+Kernobst
+0.2
+
+A
+A
+A
+A
+A
+
+Steinobst
+Trauben
+Zitrusfrüchte
+Hartschalenobst
+Tee
+
+"
+"
+"
+"
+"
 "
 "
 "
@@ -5220,108 +5389,50 @@ I
 I
 I
 I/V
-I
-I
-I
-I
-I
-I
-I
-I
-I
-H
-H
-H
-H
-H
-H
 
-3
+"
+"
+"
+"
+"
+"
 
-Gemüsepaprika
-(Peperoni)
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Trauben
-Kernobst
-Kirschen
-Kopfkohle
-Pflaumen (inkl.
-Zwetschgen)
-Rosenkohl
-Gurken
-Tee
-Blumenkohl
-Bohnen
-Brokkoli
-Erbsen
-Fleisch
-Mais
-nicht näher bezeichnete
-Lebensmittel
-Rapssaat
-Tomaten
-Eier
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Milch
-Obst
-Zuckerrüben
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
+I
+I
+I
+I
+I
+I
 
-4
+"
+"
+"
+"
+"
+
+0.2
+0.2
+0.2
+0.1
+0.1
 
 5
 
 6
 Bemerkungen
 
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.05
-0.05
-0.02
-0.02
-0.02
-
 übriges, frisch
 ausgenommen Mais
 
 übriges, frisch
 
-0.02
+allein oder zusammen
+mit Azocyclotin, berechnet als Cyhexatin
+"
+"
+"
+"
+"
 
 31
 
@@ -5333,10 +5444,15 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -5346,41 +5462,20 @@ mg/kg
 Bemerkungen
 
 Cyhexatin
-
-A
-
-Kernobst
-
-0.2
+"
+"
 
 A
 A
 A
-A
-A
-A
-A
-A
 
-Steinobst
-Trauben
-Zitrusfrüchte
-Hartschalenobst
-Tee
 Gemüse
 Getreide
 Obst
 
-0.2
-0.2
-0.2
-0.1
-0.1
 0.05
 0.05
 0.05
-
-Cyhexatin
 
 A
 
@@ -5388,37 +5483,15 @@ A
 
 0.05
 
-allein oder zusammen mit Azocyclotin, berechnet als
-Cyhexatin
-"
-"
-"
-"
-"
 "
 "
 übriges; allein oder
 zusammen mit
-Azocyclotin,
-berechnet als
-Cyhexatin
-allein oder zusammen mit Azocyclotin, berechnet als
-Cyhexatin
+Azocyclotin, berechnet als Cyhexatin
+allein oder zusammen
+mit Azocyclotin, berechnet als Cyhexatin
 
-Cymoxanil
-"
-"
-"
-"
-"
-"
-"
-"
-Cypermethrin
-"
-"
-"
-
+F
 F
 F
 F
@@ -5434,85 +5507,114 @@ I
 I
 
 Zwiebeln
+0.5
 Tomaten
+0.2
 Erbsen
+0.05
 Kartoffeln
+0.05
 Pepino
+0.05
 Salat
+0.05
 Schalotten
+0.05
+Spargel
+0.05
 Spinat
+0.05
 Trauben
+0.05
 Aprikosen
+2
 Artischocken
-Küchenkräuter frisch
+2
+Küchenkräuter frisch 2
 Pfirsiche (inkl.
+2
 Nektarinen und andere
 Hybriden)
 Salat
+2
 Wildfrüchte
+2
 Zitrusfrüchte
+2
 Blattkohle
+1
 Kernobst
+1
 Kirschen
+1
 Pflaumen (inkl.
+1
 Zwetschgen)
-
+1
+Speisepilze wildwachsend
+Zuckerrüben
+1
+Beerenobst
 0.5
-0.2
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-2
-2
-2
-2
+
+"
+Cymoxanil
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Cypermethrin
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+
+"
+
+I
 
 "
 "
-"
-"
-"
-"
-"
-"
+
+I
+I
 
 "
-"
-"
-"
-"
-"
-"
+
+I
 
 32
 
-I
-I
-I
-I
-I
-I
-I
+Bohnen frisch, mit
+Hülsen
 
-3
-
-4
-
-2
-2
-2
-1
-1
-1
-1
+0.5
 
 5
 
 6
+
+ausgenommen Erdbeeren, Heidelbeeren,
+Johannisbeeren, Preiselbeeren, Stachelbeeren, Wildfrüchte
 
 817.021.23
 
@@ -5522,30 +5624,22 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-
-I
-
-1
-
-"
-
-I
-
-Speisepilze wildwachsend
-Beerenobst
-
-"
+Cypermethrin
 
 I
 
@@ -5555,12 +5649,6 @@ I
 
 I
 
-"
-
-I
-
-Bohnen frisch, mit
-Hülsen
 Erbsen frisch, mit
 Hülsen
 Fruchtgemüse
@@ -5572,6 +5660,17 @@ I
 Kohlarten
 
 0.5
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 I
 I
@@ -5652,35 +5751,57 @@ Obst
 Senfkörner
 Sojabohnen
 Lauch
+Getreide
+Kaffeebohnen
+Kaffee-Extrakt
+Kernobst
+Steinobst
+Zuckerrüben
+Getreide
+Randen
 
 0.05
-
-Cypermethrin
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 "
 "
 "
 Cyproconazol
+"
+"
+"
+"
+"
+"
+"
+"
 
 I
 I
 I
 F
-
-3
-
-4
+F
+F
+F
+F
+F
+F
+F
+F
 
 0.5
+
+0.05
+0.05
+0.05
+0.5
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
 
 5
 
@@ -5688,30 +5809,17 @@ F
 Bemerkungen
 
 ausgenommen
-Erdbeeren, Heidelbeeren, Johannisbeeren, Preiselbeeren, Stachelbeeren, Wildfrüchte
-
-0.5
-0.5
-
-0.05
-0.05
-0.05
-0.5
-
-ausgenommen
 Cucurbitaceae
-ausgenommen
-Blattkohle, Kohlrabi
+ausgenommen Blattkohle, Kohlrabi
 
-ausgenommen
-Erdnüsse, Senfkörner, Sojabohnen
+ausgenommen Erdnüsse, Senfkörner,
+Sojabohnen
 
-ausgenommen
-Frühlingszwiebeln
+ausgenommen Frühlingszwiebeln
 
 übriges
-ausgenommen
-Gerste, Hafer
+ausgenommen Gerste,
+Hafer
 
 übriges
 
@@ -5725,24 +5833,22 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-"
-"
-"
-"
-"
+Cyproconazol
 "
 "
 "
@@ -5755,25 +5861,11 @@ F
 F
 F
 F
-F
-F
-F
-F
-F
-F
-F
 
-0.1
-0.1
-0.1
-0.1
 0.05
 0.05
 0.05
 0.05
-0.05
-0.02
-0.02
 0.02
 5
 
@@ -5817,36 +5909,11 @@ I
 I
 I
 
-"
-
-I
-
-"
-"
-"
-"
-
-I
-I
-I
-I
-
-34
-
-3
-
-Kaffeebohnen
-Kaffee-Extrakt
-Kernobst
-Steinobst
-Getreide
 Rapssaat
 Sonnenblumenkerne
 Tomaten
 Treibzichorien
-Randen
 Trauben
-Zuckerrüben
 Johannisbeeren (rot,
 schwarz und weiss)
 Stachelbeeren
@@ -5875,12 +5942,45 @@ Mangold
 Spinat
 Zuchtpilze
 Artischocken
+Stangensellerie
+Auberginen
+Einlegegurken
+Gemüsepaprika
+(Peperoni)
+Gurken
+Karotten
 
-4
+"
+
+I
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+I
+
+"
+"
+
+I
+I
+
+34
 
 5
-
-6
 
 5
 3
@@ -5899,18 +5999,27 @@ Artischocken
 0.05
 0.01
 
-ausgenommen Mais
-
-15
-15
-5
 5
 5
 5
 5
 2
+2
+1
+1
+1
+1
+1
 
 Bemerkungen
+
+ausgenommen Mais
+
+15
+15
+5
+
+6
 
 817.021.23
 
@@ -5920,69 +6029,27 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-I
-I
-I
-I
-
-Stangensellerie
-Auberginen
-Einlegegurken
-Gemüsepaprika
-(Peperoni)
-Gurken
-Karotten
-Kartoffeln
-Tomaten
-Zucchini und Zucchetti
-Melonen
-Wassermelonen
-Eier
-Fleisch
-Gemüse
-Getreide
-Obst
-Milch
-Zitrusfrüchte
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Obst
-
-2
-1
-1
-1
-
-0.1
-0.02
-
-"
-"
-"
-"
-
-3
-
-"
-"
-"
-"
-"
-"
-"
 Cyromazin
+"
+"
+"
+"
+"
 "
 "
 "
@@ -6005,14 +6072,46 @@ I
 I
 I
 I
-I
-I
 H
 H
 H
 H
 H
 H
+
+Kartoffeln
+1
+Tomaten
+1
+Zucchini und Zucchetti 1
+Melonen
+0.3
+Wassermelonen
+0.3
+Eier
+0.2
+Fleisch
+0.05
+Gemüse
+0.05
+Getreide
+0.05
+Obst
+0.05
+Milch
+0.02
+Zitrusfrüchte
+1
+Ölsaaten
+0.1
+Tee
+0.1
+Gemüse
+0.05
+Getreide
+0.05
+Obst
+0.05
 
 Daminozid
 "
@@ -6056,40 +6155,45 @@ Krebstiere
 
 I
 
-Milch und Milchprodukte
+"
 
-4
+I
+
+Milch und Milchprodukte
+Stachelhäuter
+
+"
+"
+"
+
+I
+I
+I
+
+"
+"
+
+I
+I
+
+Weichtiere
+Gewürze
+Speisepilze wildwachsend
+Kakaobutter
+Kakaomasse
 
 5
 
 6
-
-1
-1
-1
-1
-1
-0.3
-0.3
-0.2
-0.05
-0.05
-0.05
-0.05
-0.02
-1
-0.1
-0.1
-0.05
-0.05
-0.05
-
 Bemerkungen
 
 übriges
 
-ausgenommen
-Zitrusfrüchte
+ausgenommen Zitrusfrüchte
+
+0.1
+0.02
+
 ausgenommen Tee
 
 0.05
@@ -6107,10 +6211,24 @@ auf Fett bezogen
 0.125
 
 1
+1
+1
+
+0.5
+0.5
+0.25
+0.25
 
 bezogen auf den
 essbaren Anteil
 auf Fett bezogen
+bezogen auf den
+essbaren Anteil
+"
+bezogen auf
+Trockenmasse
+auf Fett bezogen
+"
 
 35
 
@@ -6122,92 +6240,58 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
 
-"
+Wirkstoff
 
-I
+Anwendungszweck
 
-Stachelhäuter
+Lebensmittel
 
-"
-"
-"
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
-I
-I
-I
-
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-
-Weichtiere
-Gewürze
-Speisepilze wildwachsend
-Kakaobutter
-Kakaomasse
 Tee
+
+0.2
+
 Eier
 Gemüse
 
-I
-
-Getreide
-
+0.05
 0.05
 
-I
-
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Getreideprodukte
-Säuglingsanfangs- und
-Folgenahrung
-Tee
-Getreide
-Hülsenfrüchte
-getrocknet
-Oliven
-Blattkohle
-Brombeeren
-Fleisch
-
-0.05
-
-DDT (Summe aller
+DDT (Summe aller I
 Isomere und DDE +
 TDE)
 "
+I
+"
+I
+"
+"
+
+I
+I
+
 "
 "
 "
 "
+
+I
+I
+I
+I
+
 Deltamethrin
 "
 "
 
-I
-I
-I
-I
 I/V
 I/V
 I/V
@@ -6234,15 +6318,55 @@ I
 "
 "
 "
-
-I
-I
-I
-I
-I
-I
+"
+"
+"
+"
+"
+"
+"
 
 36
+
+Getreide
+0.05
+Hülsenfrüchte
+0.05
+getrocknet
+Obst
+0.05
+Ölsaaten
+0.05
+Getreideprodukte
+0.01
+Säuglingsanfangs- und 0.005
+Folgenahrung
+Tee
+5
+Getreide
+Hülsenfrüchte
+1
+getrocknet
+Oliven
+1
+Blattkohle
+0.5
+Brombeeren
+0.5
+Fleisch
+0.5
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
 
 Himbeeren
 Johannisbeeren (rot,
@@ -6253,70 +6377,57 @@ Spinat
 Auberginen
 Okra
 Tomaten
+Äpfel
+Bohnen
+Erbsen
+Erdbeeren
+Fruchtgemüse
+
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.2
+0.2
+0.2
+0.2
+0.2
+
+I
+I
+
+Kirschen
+Kiwi-Früchte
+
+0.2
+0.2
 
 5
 
 6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-1
-1
-0.5
-0.5
-
-bezogen auf den
-essbaren Anteil
-"
-bezogen auf
-Trockenmasse
-auf Fett bezogen
-"
-
-0.25
-0.25
-0.2
-0.05
-0.05
-
-0.05
-0.05
-0.01
-0.005
-
 Bemerkungen
 
-ausgenommen
-Speisepilze wildwachsend
+ausgenommen Speisepilze wildwachsend
 
 0.01
 
-bezogen auf essfertige Zubereitung
+bezogen auf essfertige
+Zubereitung
 
-5
 2
-1
-1
-0.5
-0.5
-0.5
+
+ausgenommen Fleisch
+von Geflügel; auf Fett
+bezogen
 
 0.5
 0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
 
 ausgenommen
-Fleisch von
-Geflügel; auf Fett
-bezogen
+Auberginen, Okra,
+Tomaten
 
 817.021.23
 
@@ -6326,33 +6437,34 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-I
-I
-I
-I
-I
-
-Äpfel
-Bohnen
-Erbsen
-Erdbeeren
-Fruchtgemüse
-
-0.2
-0.2
-0.2
-0.2
-0.2
+Deltamethrin
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 I
 I
@@ -6367,11 +6479,7 @@ I
 I
 I
 I
-I
-I
 
-Kirschen
-Kiwi-Früchte
 Lauch
 Stachelbeeren
 Trauben
@@ -6386,8 +6494,6 @@ Rosenkohl
 Senfkörner
 Steinobst
 
-0.2
-0.2
 0.2
 0.2
 0.2
@@ -6446,99 +6552,11 @@ H
 
 "
 Diafenthiuron
+"
 
 H
 A/I
-
-Ölsaaten
-Tee
-Zuckerrüben
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Auberginen
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Deltamethrin
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Auberginen, Okra,
-Tomaten
-
-auf Fett bezogen
-ausgenommen Äpfel
-
-ausgenommen
-Kirschen
-
-übriges
-übriges
-ausgenommen
-Rapssaat, Senfkörner
-
-0.05
-0.6
-
-37
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-"
-
 A/I
-
-0.6
 
 "
 "
@@ -6556,62 +6574,15 @@ I
 H
 H
 
-Diazinon
-"
-
-I
-I
-
-Diazinon
-
-I
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-38
-
-3
-
+Ölsaaten
+Tee
+Zuckerrüben
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Auberginen
 Gemüsepaprika
 (Peperoni)
 Tomaten
@@ -6621,13 +6592,32 @@ Kartoffeln
 Rapssaat
 Tee
 pflanzliche Lebensmittel
-Auberginen
-Gemüsepaprika
-(Peperoni)
-Kohlarten
 
-4
+"
+"
+"
+"
+"
+"
 
+5
+
+6
+Bemerkungen
+
+auf Fett bezogen
+ausgenommen Äpfel
+
+ausgenommen
+Kirschen
+
+übriges
+übriges
+ausgenommen Rapssaat, Senfkörner
+
+0.05
+0.6
+0.6
 0.6
 0.3
 0.2
@@ -6636,16 +6626,83 @@ Kohlarten
 0.1
 0.05
 
-5
-
-6
-Bemerkungen
-
 ausgenommen Tee
 
+37
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Diazinon
+"
+
+I
+I
+
 0.5
 0.5
-0.5
+
+"
+
+I
+
+Auberginen
+Gemüsepaprika
+(Peperoni)
+Kohlarten
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
 0.5
 0.5
 0.5
@@ -6661,6 +6718,15 @@ ausgenommen Tee
 0.2
 0.2
 0.2
+
+"
+"
+"
+"
+"
+"
+"
+"
 
 I
 I
@@ -6696,11 +6762,43 @@ Stachelbeeren
 Stangensellerie
 Steinobst
 
+"
+"
+
+I
 I
 
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+
+38
+
 Brombeeren
+Cucurbitaceae mit
+geniessbarer Schale
+Erdbeeren
+Radieschen
+Rettich
+Spargel
+Tee
+Gemüse
+Hülsenfrüchte
+getrocknet
 
-0.1
+0.5
 
 0.2
 0.2
@@ -6711,11 +6809,27 @@ Brombeeren
 0.2
 0.2
 
-ausgenommen
-Kohlrabi
+5
+
+6
+Bemerkungen
+
+ausgenommen Kohlrabi
 
 ausgenommen
 Kirschen
+
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+
+übriges
 
 817.021.23
 
@@ -6725,45 +6839,24 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-
-I
-
-0.1
-
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-
-"
-"
 Diazinon
+"
+"
 "
 "
 
@@ -6782,28 +6875,22 @@ I
 H
 H
 
-Cucurbitaceae mit
-geniessbarer Schale
-Erdbeeren
-Radieschen
-Rettich
-Spargel
-Tee
-Gemüse
-Hülsenfrüchte
-getrocknet
 Obst
+0.05
 Ölsaaten
+0.05
 Getreide
+0.02
 Kartoffeln
-nicht näher bezeichnete
+0.02
+nicht näher bezeichnete 0.02
 Lebensmittel
 Milch
+0.01
 Getreide
 Getreide
-Trauben
-
 0.05
+Trauben
 1.5
 
 H
@@ -6847,12 +6934,43 @@ Traubensaft
 1
 
 "
+Dichlorethan, 1,2"
+"
+"
+"
+"
+"
 
 F
-
-Wein
+I
+I
+I
+I
+I
+I
+I
 
 1
+
+"Dichlorprop
+"
+
+I
+I
+I
+
+Wein
+Eier
+Fleisch
+Ölsaaten
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Tee
+pflanzliche Lebensmittel
 
 "
 Dichlofluanid
@@ -6860,49 +6978,41 @@ Dichlofluanid
 5
 
 6
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-
 Bemerkungen
 
 übriges
 
-0.05
-0.05
-0.02
-0.02
-0.02
-
-übriges
-
-0.01
 0.01
 inkl. Dichlorbenzamid
-ausgenommen
-Trauben; inkl.
-Dichlorbenzamid
-inkl. Dimethylaminosulfanilid,
-berechnet als
-Dichlofluanid
+ausgenommen Trauben; inkl. Dichlorbenzamid
+inkl. Dimethylaminosulfanilid, berechnet
+als Dichlofluanid
 "
 ausgenommen Salat;
-inkl. Dimethylaminosulfanilid,
-berechnet als
-Dichlofluanid
+inkl. Dimethylaminosulfanilid, berechnet
+als Dichlofluanid
 ausgenommen
 Beerenobst; inkl.
 Dimethylaminosulfanilid, berechnet
 als Dichlofluanid
-inkl. Dimethylaminosulfanilid,
-berechnet als
-Dichlofluanid
+inkl. Dimethylaminosulfanilid, berechnet
+als Dichlofluanid
 "
+0.1
+0.1
+0.02
+0.02
+0.01
+0.01
+0.01
+
+auf Fett bezogen
+
+0.01
+0.1
+0.05
+
+ausgenommen Tee
 
 39
 
@@ -6914,33 +7024,20 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-Dichlorethan, 1,2"
-"
-"
-"
-"
-"
+Lebensmittel
 
-I
-I
-I
-I
-I
-I
-I
-
-"
-Dichlorprop
-"
-
-I
-I
-I
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 Dichlorvos
 "
@@ -6998,29 +7095,20 @@ A
 A
 A
 
-40
-
-3
-
-Eier
-Fleisch
-Ölsaaten
-Tee
-Gemüse
 Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Tee
-pflanzliche Lebensmittel
-Getreide
+2
 Kakaobohnen
+2
 Getreideprodukte
+0.3
 Gemüse
-nicht näher bezeichnete
+0.1
+nicht näher bezeichnete 0.1
 Lebensmittel
 Obst
+0.1
 Milch
+0.01
 Tee
 Trauben
 Zitrusfrüchte
@@ -7029,99 +7117,25 @@ Leber vom Schaf
 Leber von der Ziege
 Tomaten
 Cucurbitaceae mit
+0.5
 ungeniessbarer Schale
 Fleisch vom Rind
+0.5
 Fleisch vom Schaf
-Fleisch von der Ziege
+0.5
+Fleisch von der Ziege 0.5
 Einlegegurken
+0.2
 Gurken
-Zucchini und Zucchetti
+0.2
+Zucchini und Zucchetti 0.2
 Baumwollsamen
-Fleisch von Geflügel
+0.1
+Fleisch von Geflügel 0.1
 Hartschalenobst
+0.05
 Gemüse
-
-4
-
-5
-
-6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.1
-0.1
 0.02
-0.02
-0.01
-0.01
-0.01
-
-Bemerkungen
-
-auf Fett bezogen
-
-0.01
-0.1
-0.05
-
-ausgenommen Tee
-
-2
-2
-0.3
-0.1
-0.1
-0.1
-0.01
-20
-2
-2
-1
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.2
-0.2
-0.2
-0.1
-0.1
-0.05
-0.02
-
-auf Fett bezogen
-"
-"
-
-auf Fett bezogen
-ausgenommen
-Cucurbitaceae,
-Tomaten
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
 
 "
 "
@@ -7129,11 +7143,18 @@ mg/kg
 A
 A
 
-0.02
-0.02
+"
+"
+"
+Dieldrin (Summe
+Aldrin/Dieldrin, als
+Dieldrin berechnet)
+"
 
-"
-"
+40
+
+0.02
+0.02
 
 A
 A
@@ -7143,8 +7164,6 @@ Hülsenfrüchte
 getrocknet
 Milch
 Obst
-
-"
 
 A
 
@@ -7159,10 +7178,63 @@ Kürbiskernöl
 0.05
 
 I
-I
-I
-I
-I
+
+Fischleber
+
+5
+
+6
+Bemerkungen
+
+20
+2
+2
+1
+1
+1
+1
+
+auf Fett bezogen
+"
+"
+
+auf Fett bezogen
+ausgenommen
+Cucurbitaceae,
+Tomaten
+
+0.02
+0.02
+
+ausgenommen Hartschalenobst, Trauben,
+Zitrusfrüchte
+ausgenommen
+Baumwollsamen
+0.25
+0.2
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 Dieldrin (Summe
 Aldrin/Dieldrin, als
@@ -7170,30 +7242,18 @@ Dieldrin berechnet)
 "
 "
 "
-"
-"
 
-3
+I
 
-4
+Fischrogen
 
-5
-
-6
-
-0.02
-0.02
+I
+I
+I
 
 "
 
 I
-
-Fischleber
-Fischrogen
-Fleisch
-Kürbiskerne
-Milch und Milchprodukte
-Fische
 
 "
 "
@@ -7228,11 +7288,10 @@ Weichtiere
 Cucurbitaceae mit
 ungeniessbarer Schale
 Eier
+0.02
 Gurken
+0.02
 Ölsaaten
-
-0.02
-0.02
 0.02
 
 "
@@ -7246,13 +7305,11 @@ I
 I
 
 Pastinaken
+0.02
 Tee
-Zucchini und Zucchetti
+0.02
+Zucchini und Zucchetti 0.02
 Gemüse
-
-0.02
-0.02
-0.02
 0.01
 
 "
@@ -7261,34 +7318,85 @@ Gemüse
 I
 I
 
-0.01
-0.01
+"
+"
+
+I
+I
 
 "
 
 I
 
 Getreide
+0.01
 Hülsenfrüchte
+0.01
 getrocknet
 Obst
+0.01
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Tomaten
+0.5
+Trauben
+0.5
+Wein
+0.5
+Erdbeeren
+0.2
+Bohnen
+0.1
+Salat
+0.1
 
-0.03
+F
+F
+F
+F
+F
+F
 
+6
 Bemerkungen
 
-ausgenommen
-Hartschalenobst,
-Trauben, Zitrusfrüchte
-ausgenommen
-Baumwollsamen
-0.25
 0.2
-0.2
+
+Fleisch
+Kürbiskerne
+Milch und Milchprodukte
+Fische
+
+Diethofencarb
+"
+"
+"
+"
+"
+
+5
+
+0.03
+
 0.2
 0.15
 0.15
+
+auf Fett bezogen
+
 0.05
+
+bezogen auf den
+essbaren Anteil
+auf Fett bezogen
+"
+bezogen auf den
+essbaren Anteil
+"
+"
 
 0.05
 0.05
@@ -7298,15 +7406,6 @@ Baumwollsamen
 0.03
 
 auf Fett bezogen
-auf Fett bezogen
-bezogen auf den
-essbaren Anteil
-auf Fett bezogen
-"
-bezogen auf den
-essbaren Anteil
-"
-"
 
 ausgenommen
 Kürbiskerne
@@ -7315,7 +7414,13 @@ ausgenommen
 Cucurbitaceae,
 Pastinaken
 
-0.01
+0.003
+
+0.003
+
+bezogen auf essfertige
+Zubereitung
+"
 
 41
 
@@ -7327,75 +7432,86 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-
-I
-
-"
-
-I
-
 3
 
-"
-"
-"
-"
-"
-"
-"
+4
 
-F
-F
-F
-F
-F
-F
-F
+Wirkstoff
 
-"
-"
-"
-"
-"
-"
-"
+Anwendungszweck
 
-F
-F
-F
-F
-F
-F
-F
+Lebensmittel
 
-"
-"
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Diethofencarb
+Difenoconazol
 "
 
 F
 F
 F
 
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Tomaten
-Trauben
-Wein
-Erdbeeren
-Bohnen
-Salat
 Zwiebeln
 Petersilie
 Salat
+
+0.1
+1
+1
+
+"
+"
+
+F
+F
+
+1
+1
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
 Schnittlauch
 Sellerieblätter (Suppensellerie)
 Kohlarten
@@ -7418,73 +7534,65 @@ Kartoffeln
 Stachelbeeren
 Steinobst
 
-"
-"
-"
-
 F
 F
 F
+F
+F
+F
+I
 
 Zuckerrüben
 Zwiebelgemüse
 Getreide
+Rapssaat
+Sonnenblumenkerne
+Spargel
+Champignons
 
-Diethofencarb
+0.1
+0.1
+0.05
+0.05
+0.05
+0.02
+1
+
+I
+I
+I
+I
+
+Himbeeren
+Kernobst
+Steinobst
+Kohlarten
+
+1
+1
+1
+0.5
+
 "
 "
 "
-Diethofencarb
 "
 "
-Difenoconazol
+"
+Diflubenzuron
+
+"
 "
 "
 "
 
 42
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-4
-
 5
 
 6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Bemerkungen
 
-0.003 bezogen auf essfertige Zubereitung
-0.003
-
-"
-
-0.5
-0.5
-0.5
-0.2
-0.1
-0.1
-0.1
-1
-1
-1
-1
 0.5
 0.5
 0.5
@@ -7502,12 +7610,16 @@ Bemerkungen
 0.1
 0.1
 0.1
-0.1
-0.1
-0.05
 
 ausgenommen
 Kirschen
+
+inkl. 4Chlorphenylharnstoff
+und 2,6-Difluorobenzoesäure
+"
+"
+"
+"
 
 817.021.23
 
@@ -7517,14 +7629,15 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -7533,33 +7646,7 @@ mg/kg
 
 5
 
-6
-
-"
-"
-"
 Diflubenzuron
-
-F
-F
-F
-I
-
-Rapssaat
-Sonnenblumenkerne
-Spargel
-Champignons
-
-0.05
-0.05
-0.02
-1
-
-"
-"
-Diflubenzuron
-"
-"
 "
 Diflufenican
 Diflufenzopyr
@@ -7574,10 +7661,6 @@ Dimethenamid
 
 I
 I
-I
-I
-I
-I
 H
 H
 H
@@ -7589,10 +7672,6 @@ H
 H
 H
 
-1
-1
-1
-0.5
 0.05
 0.05
 0.02
@@ -7620,10 +7699,6 @@ I
 I
 I
 
-Himbeeren
-Kernobst
-Steinobst
-Kohlarten
 Getreide
 Milch
 Getreide
@@ -7640,13 +7715,9 @@ getrocknet
 Obst
 Zuckerrüben
 
+6
 Bemerkungen
 
-inkl. 4Chlorphenylharnstoff und 2,6Difluorobenzoesäure
-"
-"
-"
-"
 "
 "
 
@@ -7670,6 +7741,10 @@ Kirschen
 Kopfkohle
 Obst
 
+2
+2
+1
+
 "
 "
 
@@ -7684,49 +7759,17 @@ Kohlarten
 
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
 
 I
 I
-
-Lauch
-Roggen
-
-0.3
-0.3
-
-2
-2
-1
-1
-1
-0.5
-
-ausgenommen
-Hartschalenobst,
-Kirschen, Oliven
-ausgenommen
-Kopfkohle
-
-43
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 I
 I
 I
@@ -7736,6 +7779,8 @@ I
 I
 I
 
+Lauch
+Roggen
 Triticale
 Weizen
 Hartschalenobst
@@ -7747,12 +7792,53 @@ Zwiebeln
 
 0.3
 0.3
+0.3
+0.3
 0.05
 0.05
 0.05
 0.05
 0.05
 0.05
+
+1
+1
+0.5
+
+ausgenommen Hartschalenobst,
+Kirschen, Oliven
+ausgenommen Kopfkohle
+
+ausgenommen Frühlingszwiebeln
+
+43
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Dimethoat
 
 I
 
@@ -7767,6 +7853,11 @@ I
 Getreide
 
 0.02
+
+ausgenommen Erbsen
+mit Hülsen, Frühlingszwiebeln, Kohlarten, Lauch, Salat,
+Zwiebeln
+ausgenommen Roggen, Triticale, Weizen
 
 "
 
@@ -7794,16 +7885,6 @@ Obst
 pflanzliche Lebensmittel
 
 0.02
-
-"
-"
-"
-"
-"
-"
-"
-"
-Dimethoat
 
 "
 Dimethomorph
@@ -7847,29 +7928,46 @@ Dinoterb
 
 H
 
-44
-
-3
-
 pflanzliche Lebensmittel
 
-4
+Dioxacarb
+
+I/V
+
+"
+Dioxathion
+"
+
+I
+I
+I
+
+Diphenylamin
+"
+"
+
+F
+F
+F
+
+nicht näher bezeichnete 0.05
+Lebensmittel
+Milch
+0.01
+Tee
+0.1
+pflanzliche Lebens0.05
+mittel
+Birnen
+Äpfel
+pflanzliche Lebens0.05
+mittel
+
+44
 
 5
 
 6
-Bemerkungen
-
-ausgenommen
-Frühlingszwiebeln
-ausgenommen
-Erbsen mit Hülsen,
-Frühlingszwiebeln,
-Kohlarten, Lauch,
-Salat, Zwiebeln
-ausgenommen
-Roggen, Triticale,
-Weizen
 
 0.005
 2
@@ -7891,10 +7989,18 @@ Weizen
 0.05
 0.05
 
-allein oder zusammen mit DNOC und
+allein oder zusammen
+mit DNOC und
 Dinoterb
-allein oder zusammen mit DNOC und
+allein oder zusammen
+mit DNOC und
 Dinoseb
+
+ausgenommen Tee
+10
+5
+ausgenommen Äpfel,
+Birnen
 
 817.021.23
 
@@ -7904,50 +8010,25 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Dioxacarb
-
-I/V
-
-0.05
-
-"
-Dioxathion
-"
-
-I
-I
-I
-
-Diphenylamin
-"
-"
-
-F
-F
-F
-
 Diquat
 
 H
 
-nicht näher bezeichnete
-Lebensmittel
-Milch
-Tee
-pflanzliche Lebensmittel
-Birnen
-Äpfel
-pflanzliche Lebensmittel
 Leinsamen
 
 "
@@ -7982,9 +8063,6 @@ Hülsenfrüchte
 getrocknet
 Sojabohnen
 Ölsaaten
-
-0.2
-0.1
 
 "
 
@@ -8030,13 +8108,27 @@ Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
 
+0.003
+
 "
 
 A/I
 
 Säuglingsanfangs- und
 Folgenahrung
+Johannisbeeren (rot,
+schwarz und weiss)
 Kirschen
+3
+Zwetschgen
+3
+Trauben
+1.5
+Kernobst
+0.6
+Erdbeeren
+
+0.003
 
 "
 Disulfoton
@@ -8045,80 +8137,7 @@ Dithianon
 
 F
 
-3
-
-4
-
-5
-
-6
-
-0.01
-0.1
-0.05
-
-Bemerkungen
-
-ausgenommen Tee
-10
-5
-
-0.05
-5
-
-ausgenommen
-Äpfel, Birnen
-als Diquat-Kation
-angegeben
 "
-"
-"
-"
-"
-
-"
-übrige; als DiquatKation angegeben
-als Diquat-Kation
-angegeben
-"
-0.2
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Disulfoton
-"
-"
-"
-übrige; inkl. OAnalog, Sulfoxid
-und Sulfon, berechnet als Disulfoton
-0.003 bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Disulfoton
-0.003
-"
-
-3
-
-45
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 "
 "
 "
@@ -8131,148 +8150,54 @@ F
 F
 F
 F
-
-Zwetschgen
-Trauben
-Kernobst
-Erdbeeren
-
-3
-1.5
-0.6
-
 F
 F
-
 F
 
 Papayas
 Gemüsepaprika
 (Peperoni)
-Johannisbeeren (rot,
-schwarz und weiss)
-Kernobst
-
-F
-F
-F
-
-Küchenkräuter frisch
-Oliven
-Salat
 
 5
-5
-5
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
 
 5
-5
-5
-3
-3
-3
-3
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0.2
+0.1
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-Stachelbeeren
-Trauben
-Zitrusfrüchte
-Auberginen
-Kopfkohl
-Lauch
-Tomaten
-Bananen
-Cucurbitaceae mit
-geniessbarer Schale
-Gerste
-Grünkohl
-Hafer
-Mangos
-Radieschen
-Rettich
-Rosenkohl
-Spinat
-Steinobst
-Blumenkohl
-Bohnen frisch, mit
-Hülsen
-
-"
-Dithiocarbamate
-(Dimethyl-, Ethylenbis-, Propylen-bis-)
-"
-"
-"
-
-46
-
-F
-
-3
-
-4
-
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-2
-1
-1
-
-5
+0.2
 
 6
 Bemerkungen
+
+als Diquat-Kation
+angegeben
+"
+"
+"
+"
+"
+"
+übrige; als DiquatKation angegeben
+als Diquat-Kation
+angegeben
+"
+inkl. O-Analog,
+Sulfoxid und Sulfon,
+berechnet als Disulfoton
+"
+"
+"
+übrige; inkl. OAnalog, Sulfoxid und
+Sulfon, berechnet als
+Disulfoton
+bezogen auf essfertige
+Zubereitung; inkl. OAnalog, Sulfoxid und
+Sulfon, berechnet als
+Disulfoton
+"
+
+3
 
 10
 
@@ -8284,38 +8209,232 @@ als CS2
 "
 "
 
+45
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Dithiocarbamate
+(Dimethyl-, Ethylenbis-, Propylen-bis-)
+"
+"
+"
+"
+
+F
+
+Johannisbeeren (rot,
+schwarz und weiss)
+
+5
+
+F
+F
+F
+F
+
+Kernobst
+Küchenkräuter frisch
+Oliven
+Salat
+
+5
+5
+5
 5
 
 "
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+5
+5
+5
+3
+3
+3
+3
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+Stachelbeeren
+Trauben
+Zitrusfrüchte
+Auberginen
+Kopfkohl
+Lauch
+Tomaten
+Bananen
+2
+Cucurbitaceae mit
+2
+geniessbarer Schale
+Gerste
+2
+Grünkohl
+2
+Hafer
+2
+Mangos
+2
+Radieschen
+2
+Rettich
+2
+Rosenkohl
+2
+Spinat
+2
+Steinobst
+2
+Blumenkohl
+1
+Bohnen frisch, mit
+1
+Hülsen
+Brokkoli
+1
+Cucurbitaceae mit
+1
+ungeniessbarer Schale
+
+"
+
+F
+
+"
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+46
+
+Dinkel (Triticum
+spelta)
+Erbsen frisch, mit
+Hülsen
+Kohlarten
+Kohlrabi
+Roggen
 
 5
 
+6
+Bemerkungen
+
 "
 "
 "
-ausgenommen
-Brunnenkresse,
-Treibzichorien;
+"
+ausgenommen Brunnenkresse, Treibzichorien; als CS2
 als CS2
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+1
+
+"
+
+1
+
+"
+
+1
+1
+1
+
+übrige; als CS2
 als CS2
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 
 817.021.23
@@ -8326,62 +8445,46 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
 3
 
 4
 
-F
-F
-F
-F
-F
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Dithiocarbamate
+(Dimethyl-, Ethylenbis-, Propylen-bis-)
+"
+"
+"
+"
+
 F
 
-Brokkoli
-1
-Cucurbitaceae mit
-1
-ungeniessbarer Schale
-Dinkel (Triticum spelta) 1
-Erbsen frisch, mit
-1
-Hülsen
-Kohlarten
-1
-Kohlrabi
-1
-Roggen
-1
 Schalotten
+
 1
+
+F
+F
+F
+F
+
 Triticale
-1
 Weizen
-1
-
-F
-F
-
 Zwiebeln
 Blattkohle
 
+1
+1
 1
 0.5
 
@@ -8480,22 +8583,47 @@ Erbsen getrocknet
 "
 "
 "
-Dithiocarbamate
-(Dimethyl-, Ethylenbis-, Propylen-bis-)
+
+F
+F
+F
+F
+F
+
+0.1
+0.1
+0.05
+0.05
+0.05
+
 "
+Diuron
 "
+
+F
+H
+H
+
+Tee
+Walnüsse
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Spargel
+Beerenobst
+
+0.1
+0.1
+0.1
+0.1
+
+0.05
+1
+0.05
 
 5
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.1
-0.1
-0.1
-0.1
 
 6
 Bemerkungen
@@ -8504,37 +8632,34 @@ Bemerkungen
 "
 "
 "
+ausgenommen Grünkohl; als CS2
+als CS2
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen Rapssaat; als CS2
+als CS2
+"
+übriges; als CS2
+"
 übrige; als CS2
-als CS2
-"
-"
-"
-"
-"
-ausgenommen
-Grünkohl; als CS2
-als CS2
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-ausgenommen
-Rapssaat; als CS2
+übriges; als CS2
 
 47
 
@@ -8546,85 +8671,43 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-0.1
-0.1
-0.05
-0.05
-0.05
-
-als CS2
-"
-übriges; als CS2
-"
-übrige; als CS2
-
-"
 Diuron
-"
-"
 "
 DNOC
 
-F
-H
-H
 H
 H
 H
 
-0.05
-1
-0.05
-0.05
-0.05
+Kernobst
+Steinobst
+pflanzliche Lebensmittel
 
-übriges; als CS2
-
-Dodecadienol, (E,E)8,10Dodecadienylacetat,
-E-7,Z-9Dodecenylacetat, Z-9Dodin
-"
-"
-
-P
+0.05
+0.05
 
 Äpfel
 
 0.05
 
-P
-
 Trauben
 
 0.01
-
-P
-F
-F
-F
 
 Trauben
 Kernobst
@@ -8652,29 +8735,20 @@ I
 0.3
 0.1
 
+P
+Dodecadienol,
+(E,E)-8,10Dodecadienylacetat, P
+E-7,Z-9Dodecenylacetat, Z-9- P
+Dodin
+F
+"
+F
+"
+F
 "
 Endosulfan
 "
 "
-
-3
-
-Tee
-Walnüsse
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Spargel
-Beerenobst
-Kernobst
-Steinobst
-pflanzliche Lebensmittel
-
-4
-
-6
 
 0.05
 
@@ -8702,87 +8776,31 @@ Beerenobst
 
 "
 "
+"
 
+I
 I
 I
 
 Hartschalenobst
 Kernobst
-
-0.1
-0.1
-
-"
-
-I
-
 Ölsaaten
 
 0.1
+0.1
+0.1
 
 "
+"
 
+I
 I
 
 Steinobst
-
-0.1
-
-48
-
-5
-
-allein oder zusammen mit Dinoseb
-und Dinoterb
-
-ausgenommen
-Kartoffeln
-ausgenommen
-Kernobst, Steinobst
-30
-5
-
-1
-
-ausgenommen
-Trauben
-ausgenommen
-Birnen
-ausgenommen
-Baumwollsamen,
-Sojabohnen
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-"
-
-I
-
 Gemüse
 
+0.1
 0.05
-
-ausgenommen
-Gemüsepaprika,
-Tomaten
 
 "
 "
@@ -8802,55 +8820,151 @@ Hülsenfrüchte
 getrocknet
 Obst
 
-Endrin
-"
-
-I
-I
-
 0.05
-0.02
 
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-
-"
+Endrin
 
 I
 
 Fleisch
-Milch und Milchprodukte
+
+0.05
+
+48
+
+5
+
+6
+Bemerkungen
+
+allein oder zusammen
+mit Dinoseb und
+Dinoterb
+
+ausgenommen Kartoffeln
+ausgenommen Kernobst, Steinobst
+30
+5
+
+1
+
+ausgenommen Trauben
+ausgenommen Birnen
+ausgenommen
+Baumwollsamen,
+Sojabohnen
+ausgenommen Gemüsepaprika, Tomaten
+
+ausgenommen Beerenobst, Hartschalenobst, Kernobst,
+Steinobst
+auf Fett bezogen
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Endrin
+
+I
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
+"
+
+I
+
+Milch und Milch0.02
+produkte
 Gemüse
+0.01
 Getreide
+0.01
 Obst
+0.01
 Eier
+0.005
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
 Säuglingsanfangs- und
 Folgenahrung
-Getreide
-Randen
-Zuckerrüben
 Gerste
+1
 Hafer
-Beerenobst
-Gemüse
-Kernobst
-Ölsaaten
-Steinobst
+1
+Dinkel (Triticum
+0.2
+spelta)
+0.2
+Roggen
+Triticale
+0.2
+Weizen
+0.2
 Getreide
+0.1
+Randen
+0.05
+Zuckerrüben
+0.05
+Gerste
+0.2
+Hafer
+0.2
+Beerenobst
+0.1
+Gemüse
+0.1
+Kernobst
+0.1
+Ölsaaten
+0.1
+Steinobst
+0.1
+Getreide
+0.05
 
 Epoxiconazol
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
 "
 "
 Esfenvalerat
@@ -8862,6 +8976,9 @@ Esfenvalerat
 "
 "
 
+F
+F
+F
 F
 F
 F
@@ -8886,13 +9003,17 @@ R
 "
 "
 "
+"
+"
+"
 
 R
 R
 R
 R
-
-3
+R
+R
+R
 
 Johannisbeeren (rot,
 schwarz und weiss)
@@ -8902,42 +9023,29 @@ Kirschen
 Ananas
 Baumwollsamen
 Tomaten
-
-4
+Trauben
+Äpfel
+Gerste
 
 5
 
 6
+Bemerkungen
 
-0.05
-
-ausgenommen
-Beerenobst, Hartschalenobst, Kernobst, Steinobst
-auf Fett bezogen
 "
 
-0.01
-0.01
-0.01
-0.005
-0.003 bezogen auf essfertige Zubereitung
 0.003
-0.1
-0.05
-0.05
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
 
+0.003
+
+bezogen auf essfertige
+Zubereitung
 "
 
-ausgenommen
-Gerste, Hafer
+übriges
+
+ausgenommen Gerste,
+Hafer
 
 5
 3
@@ -8945,6 +9053,9 @@ Gerste, Hafer
 2
 2
 1
+1
+0.5
+0.5
 
 49
 
@@ -8956,42 +9067,47 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-R
-R
-R
+Ethephon
+"
+"
+"
+"
+
 R
 R
 R
 R
 R
 
-Trauben
-Äpfel
-Gerste
 Roggen
 Triticale
 Weizen
 Hartschalenobst
 Ölsaaten
 
-1
-0.5
-0.5
 0.5
 0.2
 0.2
 0.1
 0.1
+
+"
+"
 
 R
 R
@@ -9072,27 +9188,26 @@ Gemüse
 I
 I
 
+0.01
+0.01
+
+I
+F
+H
+
 Getreide
 Hülsenfrüchte
 getrocknet
 Obst
-
-0.01
-
 Küchenkräuter frisch
 
 1
 
-"
-"
-"
-"
-"
-"
-"
-"
-Ethephon
-"
+H
+
+Gewürze
+
+0.5
 
 "
 Ethiofencarb
@@ -9101,15 +9216,9 @@ Ethiofencarb
 Ethirimol
 Ethofumesat
 
+"
+
 50
-
-I
-F
-H
-
-3
-
-4
 
 5
 
@@ -9121,13 +9230,14 @@ Baumwollsamen
 ausgenommen
 Gemüsepaprika,
 Tomaten
-ausgenommen
-Gerste, Roggen,
-Triticale, Weizen
+ausgenommen Gerste,
+Roggen, Triticale,
+Weizen
 
 übriges
-ausgenommen
-Spinat; inkl. Sulfoxid und Sulfon
+ausgenommen Spinat;
+inkl. Sulfoxid und
+Sulfon
 inkl. Sulfoxid und
 Sulfon
 "
@@ -9144,10 +9254,11 @@ ausgenommen
 Petersilie, Stangensellerie
 
 0.01
-0.01
-
 s. Bupirimat
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxo-
+Summe von Ethofumesat und 2,3-dihydro-3,3-dimethyl-2oxo-benzofuran-5-ylMethan-sulphonat,
+ausgedrückt als
+Ethofumesat
+"
 
 817.021.23
 
@@ -9157,24 +9268,30 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-"
-"
-"
-"
-"
-Ethofumesat
-
 3
 
 4
 
-H
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Ethofumesat
+"
+"
+"
+"
+"
+
 H
 H
 H
@@ -9182,7 +9299,6 @@ H
 H
 H
 
-Gewürze
 Ölsaaten
 Randen
 Spinat
@@ -9190,7 +9306,6 @@ Tee
 Zuckerrüben
 Gemüse
 
-0.5
 0.1
 0.1
 0.1
@@ -9210,18 +9325,33 @@ Getreide
 
 H
 
+0.05
 Hülsenfrüchte
 getrocknet
 Obst
+0.05
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
 Säuglingsanfangs- und
 Folgenahrung
 Kernobst
+0.05
 Ölsaaten
 
-0.05
+"
+"
+"
+"
+"
+ausgenommen Küchenkräuter, Randen,
+Spinat; Summe von
+Ethofumesat und 2,3dihydro-3,3-dimethyl-2-oxo-benzofuran-5-yl-Methansulphonat, ausgedrückt
+als Ethofumesat
+Summe von Ethofumesat und 2,3-dihydro-3,3-dimethyl2-oxo-benzofuran-5yl-Methan-sulphonat,
+ausgedrückt als
+Ethofumesat
+"
 
 "
 Ethoprophos
@@ -9232,6 +9362,12 @@ Ethylenoxid
 
 "
 "
+"
+"
+"
+Etofenprox
+"
+Etoxazol
 "
 
 H
@@ -9244,63 +9380,55 @@ I
 I
 I
 I
+I
+I
+I
+I
+A
+A
 
 Tee
 Gemüse
 Hülsenfrüchte
 getrocknet
+Obst
+Getreide
+Kopfkohl
+Rapssaat
+Erdbeeren
+Aprikosen
 
 5
 
-6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.05
-
-Bemerkungen
-
-benzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-"
-"
-"
-"
-"
-"
-ausgenommen
-Küchenkräuter,
-Randen, Spinat;
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-"
-"
-0.008 bezogen auf essfertige Zubereitung
 0.008
 
-"
+0.008
 
-0.05
 0.2
 
 0.2
 0.1
 0.1
+0.1
+0.02
 
-Summe von Ethylenoxid und 2Chlorethanol,
-ausgedrückt als
-Ethylenoxid
+6
+
+"
+bezogen auf essfertige Zubereitung
+"
+
+Summe von Ethylenoxid und 2Chlorethanol, ausgedrückt als Ethylenoxid
 "
 "
 "
+"
+"
+
+2
+0.01
+0.2
+0.1
 
 51
 
@@ -9312,73 +9440,141 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-"
-"
-Etofenprox
-"
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 Etoxazol
 "
+
+A
+A
+
+"
+"
 "
 
-I
-I
-I
-I
 A
 A
 A
 
-Obst
-Getreide
-Kopfkohl
-Rapssaat
-Erdbeeren
-Aprikosen
+"
+"
+"
+
+A
+A
+A
+
 Auberginen
-
-Etoxazol
-
-A
-
-"
-"
-"
-
-A
-A
-A
-
-"
-"
-"
-
-A
-A
-A
-
+0.1
 Pfirsiche (inkl.
+0.1
 Nektarinen und andere
 Hybriden)
 Tomaten
+0.1
 Zitrusfrüchte
+0.1
 Cucurbitaceae mit
+0.05
 ungeniessbarer Schale
+Ölsaaten
+0.05
+Tee
+0.05
+Gemüse
+0.02
+
+"
+"
+
+A
+A
+
+"
+
+A
+
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+Trauben
+2
+Tomaten
+1
+Melonen
+0.3
+Auberginen
+0.2
+Einlegegurken
+0.2
+Gerste
+0.2
+Gurken
+0.2
+Zucchini und Zucchetti 0.2
+Getreide
+0.1
+
+F
+F
+F
+F
+F
+
 Ölsaaten
 Tee
 Gemüse
+Mais
+Obst
 
-"
-"
+0.05
+0.05
+0.02
+0.02
+0.02
 
-A
-A
+F
+F
+F
+F
+F
 
-"
+Reis
+Salat
+Auberginen
+Frühlingszwiebeln
+Tomaten
+
+0.02
+2
+0.5
+0.5
+0.5
 
 Famoxadon
 "
@@ -9392,109 +9588,38 @@ Famoxadon
 "
 "
 "
+"
+"
+"
+Fenamidon
+"
+"
+"
 
 52
-
-3
-
-4
 
 5
 
 6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.1
-0.02
-
 Bemerkungen
 
-"
-"
-
-2
-0.01
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-
-0.02
-0.02
-
-A
-
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-Trauben
-Tomaten
-Melonen
-Auberginen
-Einlegegurken
-Gerste
-Gurken
-Zucchini und Zucchetti
-Getreide
-
-2
-1
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-
-F
-F
-F
-
-Ölsaaten
-Tee
-Gemüse
-
-0.05
-0.05
-0.02
-
-0.02
-
 ausgenommen
-Auberginen, Cucurbitaceae mit ungeniessbarer Schale,
-Tomaten
+Auberginen, Cucurbitaceae mit ungeniessbarer Schale, Tomaten
+
+0.02
+0.02
+0.02
 
 ausgenommen
 Aprikosen, Erdbeeren, Pfirsiche,
 Zitrusfrüchte
 
-ausgenommen
-Gerste, Mais, Reis
+ausgenommen Gerste,
+Mais, Reis
 
 übriges
+ausgenommen
+Trauben
 
 817.021.23
 
@@ -9504,43 +9629,30 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-F
-F
-
-Mais
-Obst
-
-0.02
-0.02
+Fenamidon
+"
 
 F
 F
-F
-F
-F
-F
 
-Reis
-Salat
-Frühlingszwiebeln
-Tomaten
 Trauben
 Wein
 
-0.02
-2
-0.5
-0.5
 0.5
 0.5
 
@@ -9579,41 +9691,12 @@ Zwiebelgemüse
 
 F
 
-Cucurbitaceae mit
-ungeniessbarer Schale
-Kartoffeln
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Bananen
-Gurken
-Karotten
-Kopfkohl
-Melonen
-Ölsaaten
-Rosenkohl
-Tee
-Tomaten
-Wassermelonen
-Zucchini und Zucchetti
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-
-0.02
-
-"
-"
-"
-Fenamidon
-"
-"
-"
-Fenamidon
-
 "
 Fenamiphos
+
+F
+I
+
 "
 "
 "
@@ -9626,44 +9709,95 @@ Fenamiphos
 "
 "
 "
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+"
+
+I
+
+Fenarimol
 "
 "
 "
 
 F
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-3
-
-4
+F
+F
+F
 
 0.2
 0.1
 0.1
 0.1
 
+0.02
+Cucurbitaceae mit
+ungeniessbarer Schale
+Kartoffeln
+0.02
+Gemüsepaprika
+0.1
+(Peperoni)
+0.05
+Auberginen
+Bananen
+0.05
+Gurken
+0.05
+Karotten
+0.05
+Kopfkohl
+0.05
+Melonen
+0.05
+Ölsaaten
+0.05
+Rosenkohl
+0.05
+Tee
+0.05
+Tomaten
+0.05
+Wassermelonen
+0.05
+Zucchini und Zucchetti 0.05
+Gemüse
+0.02
+Getreide
+0.02
+Hülsenfrüchte
+0.02
+getrocknet
+Obst
+0.02
+Johannisbeeren (rot,
+schwarz und weiss)
+Kirschen
+Stachelbeeren
+Aprikosen
+
 5
 
 6
 Bemerkungen
-
-ausgenommen
-Trauben
 
 inkl. 5-Methyl-5phenyl-3-phenylaminoimidazolidin2,4-dion
 
@@ -9672,25 +9806,15 @@ Frühlingszwiebeln
 ausgenommen
 Melonen
 
-0.02
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-
 übriges
+
+ausgenommen
+Bananen
+
+1
+1
+1
+0.5
 
 53
 
@@ -9702,75 +9826,69 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-I
-
-Obst
-
-0.02
-
-ausgenommen
-Bananen
-
 Fenarimol
 
 F
 
-1
-
-"
-"
-"
-Fenarimol
-
-F
-F
-F
-F
-
-Johannisbeeren (rot,
-schwarz und weiss)
-Kirschen
-Stachelbeeren
-Aprikosen
 Gemüsepaprika
+0.5
 (Peperoni)
 Pfirsiche (inkl.
+0.5
 Nektarinen und andere
 Hybriden)
 Tomaten
+0.5
 Bananen
+0.3
 Erdbeeren
+0.3
 Kernobst
+0.3
 Trauben
+0.3
 Einlegegurken
+0.2
 Gurken
-Zucchini und Zucchetti
+0.2
+Zucchini und Zucchetti 0.2
 Himbeeren
+0.1
 Cucurbitaceae mit
+0.05
 ungeniessbarer Schale
 Tee
+0.05
 Gemüse
+0.02
 Getreide
+0.02
 Hülsenfrüchte
+0.02
 getrocknet
 Obst
+0.02
 Ölsaaten
+0.02
 Erdbeeren
+0.5
 Beerenobst
-
-"
+0.2
 
 "
 
@@ -9820,6 +9938,11 @@ Fenbutatin Oxid
 "
 "
 "
+"
+"
+"
+"
+"
 
 54
 
@@ -9835,8 +9958,11 @@ A
 A
 A
 A
-
-3
+A
+A
+A
+A
+A
 
 Kernobst
 Pflaumen (inkl.
@@ -9847,36 +9973,13 @@ Himbeeren
 Zitrusfrüchte
 Bananen
 Kernobst
+Trauben
+Auberginen
+Erdbeeren
+Gemüsepaprika
+(Peperoni)
+Tomaten
 
-4
-
-5
-
-6
-
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.1
-0.05
-0.05
-0.02
-0.02
-0.02
-0.02
-0.02
-0.5
-0.2
 0.2
 0.2
 0.2
@@ -9885,6 +9988,16 @@ Kernobst
 5
 3
 2
+2
+1
+1
+1
+1
+
+5
+
+6
+Bemerkungen
 
 übriges
 
@@ -9901,31 +10014,21 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-A
-A
-A
-A
-
-2
-1
-1
-1
-
-"
-"
-"
-"
-"
 Fenbutatin Oxid
 "
 "
@@ -9935,46 +10038,32 @@ A
 A
 A
 A
-A
 
-"
-"
-
-A
-A
-
-"
-
-A
-
-3
-
-Trauben
-Auberginen
-Erdbeeren
-Gemüsepaprika
-(Peperoni)
-Tomaten
 Gurken
-Zucchini und Zucchetti
+0.5
+Zucchini und Zucchetti 0.5
 Tee
-Gemüse
-
-4
-
-1
-0.5
-0.5
 0.1
+Gemüse
 0.05
+
+"
+"
+
+A
+A
+
+0.05
+0.05
+
+"
+
+A
 
 Getreide
 Hülsenfrüchte
 getrocknet
 Obst
-
-0.05
-0.05
 
 0.05
 0.1
@@ -10037,21 +10126,45 @@ Steinobst
 
 F
 
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
 2
-
-"
-"
-"
-
-F
-F
-F
-
 Gemüsepaprika
 (Peperoni)
 Wein
+1.5
 Auberginen
+1
 Einlegegurken
+1
+Gurken
+1
+Pepino
+1
+Pflaumen (inkl.
+1
+Zwetschgen)
+Tomaten
+1
+Zucchini und Zucchetti 1
 
 0.05
 30
@@ -10069,8 +10182,8 @@ und Zucchetti
 
 ausgenommen
 Bananen, Brombeeren, Erdbeeren,
-Himbeeren, Kernobst, Trauben,
-Zitrusfrüchte
+Himbeeren, Kernobst,
+Trauben, Zitrusfrüchte
 
 ausgenommen Tee
 
@@ -10082,10 +10195,6 @@ Brombeeren, Himbeeren
 ausgenommen
 Pflaumen
 
-1.5
-1
-1
-
 55
 
 817.021.23
@@ -10096,29 +10205,21 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-F
-F
-F
-
-1
-1
-1
-
-"
-"
-"
-"
-"
 Fenhexamid
 "
 "
@@ -10128,8 +10229,6 @@ Fenitrothion
 "
 "
 
-F
-F
 F
 F
 F
@@ -10152,6 +10251,35 @@ H
 H
 H
 H
+
+Ölsaaten
+0.1
+Tee
+0.1
+Gemüse
+0.05
+Getreide
+0.05
+Obst
+0.05
+Getreide
+2
+Tee
+0.5
+nicht näher bezeichnete 0.1
+Lebensmittel
+Obst
+0.1
+Milch
+0.005
+Kartoffeln
+0.05
+Getreide
+0.02
+Rapssaat
+0.02
+Gemüse
+0.01
 
 "
 Fenoxycarb
@@ -10178,6 +10306,11 @@ Fenpropathrin
 Fenpropidin
 "
 "
+"
+"
+"
+Fenpropimorph
+"
 
 B
 B
@@ -10187,89 +10320,61 @@ I
 I
 I
 I
+F
+F
+F
+F
+F
 F
 F
 F
 
 56
 
-3
-
-Gurken
-Pepino
-Pflaumen (inkl.
-Zwetschgen)
-Tomaten
-Zucchini und Zucchetti
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Obst
-Getreide
-Tee
-nicht näher bezeichnete
-Lebensmittel
-Obst
-Milch
-Kartoffeln
-Getreide
-Rapssaat
-Gemüse
 Zuckerrüben
+0.01
 Kernobst
+0.3
 Steinobst
+0.3
 Trauben
+0.3
 Zitrusfrüchte
-nicht näher bezeichnete
+0.3
+nicht näher bezeichnete 0.05
 Lebensmittel
 Getreide
+0.02
 Kartoffeln
+0.02
 Bohnen
+0.5
 Kohlarten
+0.5
 Beerenobst
+0.02
 Gurken
+0.02
 Kernobst
+0.02
 Steinobst
+0.02
 Trauben
+1
 Gerste
+0.5
 Roggen
-
-4
-
-1
-1
-0.1
-0.1
-0.05
-0.05
-0.05
-2
-0.5
-0.1
-0.1
-0.005
-0.05
-0.02
-0.02
-0.01
-0.01
-0.3
-0.3
-0.3
-0.3
-0.05
-0.02
-0.02
-0.5
-0.5
-0.02
-0.02
-0.02
-0.02
-1
-0.5
 0.2
+Triticale
+0.2
+Weizen
+0.2
+Wein
+0.1
+Bananen
+2
+Beerenobst
+1
 
 5
 
@@ -10282,6 +10387,9 @@ Bemerkungen
 ausgenommen
 Kartoffeln
 
+ausgenommen
+Trauben, Wildbeeren
+
 817.021.23
 
 Fremd- und Inhaltsstoffverordnung
@@ -10290,41 +10398,22 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
 Fenpropimorph
-"
-
-F
-F
-F
-F
-F
-
-Triticale
-Weizen
-Wein
-Bananen
-Beerenobst
-
-0.2
-0.2
-0.1
-2
-1
-
-"
 "
 "
 "
@@ -10364,9 +10453,6 @@ Gemüse
 0.1
 0.05
 
-"
-"
-
 F
 F
 
@@ -10392,6 +10478,8 @@ Säuglinge und Kleinkinder
 0.05
 0.05
 
+"
+"
 "
 "
 "
@@ -10424,32 +10512,30 @@ I
 
 I
 
-3
+Fenthion
 
-Säuglingsanfangs- und
-Folgenahrung
-
-4
-
-0.05
-0.05
-0.05
-0.2
-0.2
-0.2
-0.2
+"
+"
+"
+"
+"
 
 5
 
 6
 Bemerkungen
 
-ausgenommen
-Trauben, Wildbeeren
-
-ausgenommen
-Lauch, Rosenkohl
+ausgenommen Lauch,
+Rosenkohl
 übriges
+
+0.05
+0.05
+0.05
+0.2
+0.2
+0.2
+0.2
 
 übriges
 
@@ -10457,11 +10543,47 @@ Lauch, Rosenkohl
 0.2
 0.2
 0.1
-0.003 bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Fensulfothion
 0.003
+
+0.003
+
+I
+
+Säuglingsanfangs- und
+Folgenahrung
+Zitrusfrüchte
+
+I
+I
+I
+I
+I
+
+Kirschen
+Oliven
+Olivenöl, nativ
+Tee
+Ölsaaten
+
+2
+1
+
+3
+
+0.3
+0.1
+0.02
+
+bezogen auf essfertige Zubereitung;
+inkl. O-Analog, Sulfoxid und Sulfon, berechnet als Fensulfothion
+"
+inkl. O-Analog,
+Sulfoxide und Sulfone, ausgedrückt als
+Fenthion
+"
+"
+"
+"
 "
 
 57
@@ -10474,40 +10596,27 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Fenthion
-
-I
-
-Zitrusfrüchte
-
 3
 
-"
-"
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 Fenthion
 "
-"
-"
-"
 
 I
 I
-I
-I
-I
-I
-I
 
-2
-1
-0.3
-0.1
-0.02
 0.01
 0.01
 
@@ -10515,34 +10624,24 @@ I
 
 I
 
-Kirschen
-Oliven
-Olivenöl, nativ
-Tee
-Ölsaaten
 Gemüse
 Hülsenfrüchte
 getrocknet
 Obst
 
-F
-
 Ölsaaten
 
 0.1
+0.1
+0.05
 
-"
-"
-
+Fentin-Verbindungen F
 F
 F
 
 Tee
 pflanzliche Lebensmittel
 
-0.1
-0.05
-
 "
 
 F
@@ -10550,18 +10649,6 @@ F
 "
 
 F
-
-Fentin-Verbindungen
-
-3
-
-4
-
-0.01
-
-"
-
-I
 
 Getreidebeikost und
 andere Beikost für
@@ -10573,111 +10660,28 @@ Lebensmittel
 Fleisch
 0.25
 
+I/V
+
+"
+
+I
+
 "
 "
 "
 Fipronil
+"
 
 I
 I
 I
+I/B
 I/B
 
 Eier
 Fleisch von Geflügel
 Milch
 Mais
-
-Fenvalerat
-
-58
-
-I/V
-
-5
-
-6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.05
-0.05
-0.05
-0.01
-
-Bemerkungen
-
-inkl. O-Analog,
-Sulfoxide und
-Sulfone, ausgedrückt als Fenthion
-"
-"
-"
-"
-"
-"
-"
-
-ausgenommen
-Kirschen, Oliven,
-Zitrusfrüchte; inkl.
-O-Analog, Sulfoxide und Sulfone,
-ausgedrückt als
-Fenthion
-Summe, berechnet
-als Fentinhydroxid
-"
-ausgenommen
-Ölsaaten, Tee;
-Summe, berechnet
-als Fentinhydroxid
-0.003 bezogen auf essfertige Zubereitung;
-Summe, berechnet
-als Fentinhydroxid
-0.003
-"
-
-ausgenommen
-Fleisch von
-Geflügel; auf Fett
-bezogen
-auf Fett bezogen
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-4
-
-5
-
-6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-"
-
-I/B
-
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
@@ -10689,40 +10693,17 @@ I/B
 Säuglingsanfangs- und
 Folgenahrung
 Getreide
-Getreide
-Oliven
-Ölsaaten
-Tee
-Trauben
-Zitrusfrüchte
-Gemüse
-Hülsenfrüchte
-getrocknet
-Obst
-
 0.002
+Getreide
 0.02
+Oliven
 0.02
+Ölsaaten
 0.02
+Tee
 0.02
+Trauben
 0.02
-0.02
-0.01
-0.01
-
-ausgenommen Mais
-
-0.01
-
-ausgenommen
-Oliven, Trauben,
-Zitrusfrüchte
-Summe von Flonicamid und seiner
-Metaboliten 4trifluoromethylNicotinoylglycin
-und 4trifluoromethylNicotinsäure, als
-Flonicamid bestimmt
-"
-"
 
 "
 Flazasulfuron
@@ -10730,10 +10711,8 @@ Flazasulfuron
 "
 "
 "
-"
-"
-"
-"
+
+58
 
 I/B
 H
@@ -10741,16 +10720,106 @@ H
 H
 H
 H
-H
+
+6
+Bemerkungen
+
+"
+"
+
+0.01
+
+"
+"
+
+Fenvalerat
+
+5
+
+0.003
+
+0.003
+
+ausgenommen Kirschen, Oliven, Zitrusfrüchte; inkl.O-Analog, Sulfoxide und
+Sulfone, ausgedrückt
+als Fenthion
+Summe, berechnet als
+Fentinhydroxid
+"
+ausgenommen Ölsaaten, Tee; Summe,
+berechnet als Fentinhydroxid
+bezogen auf essfertige Zubereitung;
+Summe, berechnet als
+Fentinhydroxid
+"
+
+ausgenommen
+Fleisch von Geflügel;
+auf Fett bezogen
+
+0.05
+0.05
+0.05
+0.01
+
+auf Fett bezogen
+
+0.004
+
+0.004
+
+bezogen auf essfertige Zubereitung;
+Summe von Fipronil
+und Fipronildesulfinyl, ausgedrückt als Fipronil
+"
+ausgenommen Mais
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Flazasulfuron
+"
+"
+
 H
 H
 H
 
-0.004 bezogen auf essfertige Zubereitung;
-Summe von Fipronil
-und Fipronildesulfinyl, ausgedrückt als Fipronil
-0.004
+Zitrusfrüchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Obst
+
+0.02
+0.01
+0.01
+
 "
+
+H
+
+0.01
 
 Flonicamid
 
@@ -10804,73 +10873,23 @@ Obst
 H
 H
 H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
 
 Rapssaat
 Spinat
 Erbsen
-
-1
-0.5
-0.3
-
-"
-Fluazifop-butyl
-"
-"
-
-0.01
-
-ausgenommen
-Hartschalenobst
-
-59
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-"
-"
-"
-"
-"
-"
-"
-Fluazifop-butyl
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-
 Karotten
 Kartoffeln
 Knollensellerie
@@ -10885,6 +10904,9 @@ Tomaten
 Zwiebeln
 Beerenobst
 
+1
+0.5
+0.3
 0.3
 0.3
 0.3
@@ -10900,6 +10922,72 @@ Beerenobst
 0.02
 
 "
+Fluazifop-butyl
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0.01
+
+5
+
+6
+Bemerkungen
+
+ausgenommen
+Oliven, Trauben,
+Zitrusfrüchte
+Summe von Flonicamid und seiner
+Metaboliten 4trifluoromethylNicotinoylglycin und
+4-trifluoromethylNicotinsäure, als
+Flonicamid bestimmt
+"
+"
+
+ausgenommen
+Hartschalenobst
+
+ausgenommen
+Erdbeeren
+
+59
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Fluazifop-butyl
 Fluazinam
 "
 "
@@ -10934,6 +11022,44 @@ I
 I
 F
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Flufenacet
+"
+
+F
+F
+F
+F
+F
+F
+F/B
+F
+F
+F/B
+F
+F
+F
+F
+F
+F/B
+H
+H
+
 Kernobst
 Trauben
 Kartoffeln
@@ -10960,40 +11086,34 @@ Steinobst
 Tomaten
 Wein
 Bohnen
+Erbsen
+Zwiebeln
+Getreide
+Kartoffeln
+Gemüse
 
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
+Flumioxazin
 "
 "
 
 60
 
-F
-F
-F
-F
-F
-F
-F/B
-F
-F
-F/B
-F
-F
-F
+H
+H
+H
+H
+H
+H
+H
 
-3
+5
 
-4
+6
+Bemerkungen
 
 0.05
 0.05
@@ -11011,14 +11131,29 @@ F
 0.5
 0.5
 0.1
+0.05
+0.05
+0.02
+0.1
+0.05
 
-5
-
-6
-Bemerkungen
+Getreide
+0.05
+Hülsenfrüchte getrock- 0.05
+net
+Obst
+0.05
+Ölsaaten
+0.05
+Ölsaaten
+0.1
+Tee
+0.1
+Gemüse
+0.05
 
 ausgenommen
-Erdbeeren
+Kartoffeln
 
 817.021.23
 
@@ -11028,70 +11163,29 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-5
-
-"
-"
-"
-Flufenacet
-"
-
-F
-F
-F/B
-H
-H
-
-Erbsen
-Zwiebeln
-Getreide
-Kartoffeln
-Gemüse
-
-0.05
-0.05
-0.02
-0.1
-0.05
-
-"
-Flufenacet
-
-H
-H
-
-0.05
-0.05
-
-"
-"
 Flumioxazin
 "
-"
-"
-"
 
 H
 H
-H
-H
-H
-H
-H
+
+0.05
+0.05
 
 "
 Fluopicolid
@@ -11104,19 +11198,17 @@ F
 V
 
 Getreide
-Hülsenfrüchte getrocknet
-Obst
-Ölsaaten
-Ölsaaten
-Tee
-Gemüse
-Getreide
 Hülsenfrüchte
 getrocknet
 Obst
 Keltertrauben
 Kartoffeln
 Hartschalenobst
+
+0.05
+2
+0.02
+25
 
 "
 Fluoroglycofen
@@ -11125,7 +11217,7 @@ Fluoxastrobin
 "
 "
 "
-Flupyrsulfuron-methyl
+Flupyrsulfuronmethyl
 "
 Fluquinconazole
 "
@@ -11142,13 +11234,6 @@ F/B
 F/B
 F
 H
-H
-F
-F
-F
-F
-F
-F
 
 Trockenobst
 Getreide
@@ -11158,13 +11243,6 @@ Triticale
 Weizen
 Zwiebelgemüse
 Ölsaaten
-Getreide
-Kernobst
-Gerste
-Roggen
-Triticale
-Weizen
-Getreide
 
 5
 0.005
@@ -11174,6 +11252,23 @@ Getreide
 0.05
 0.05
 0.05
+
+H
+F
+F
+F
+F
+F
+F
+
+Getreide
+Kernobst
+Gerste
+Roggen
+Triticale
+Weizen
+Getreide
+
 0.02
 0.2
 0.1
@@ -11183,60 +11278,6 @@ Getreide
 0.05
 
 Flurenol
-
-H
-
-Getreide
-
-0.05
-
-6
-Bemerkungen
-
-ausgenommen
-Kartoffeln
-
-0.05
-0.05
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-2
-0.02
-25
-
-zum Zeitpunkt der
-Abgabe an den
-Konsumenten
-"
-
-ausgenommen
-Gerste, Roggen,
-Triticale, Weizen
-
-61
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Flurochloridon
 "
 Fluroxypyr
@@ -11244,21 +11285,17 @@ Fluroxypyr
 H
 H
 H
+H
 
+Getreide
 Kartoffeln
 Sonnenblumenkerne
 Gerste
 
 0.05
 0.05
+0.05
 0.1
-
-"
-"
-Fluroxypyr
-"
-"
-"
 
 H
 H
@@ -11280,6 +11317,68 @@ Getreide
 0.1
 0.05
 0.05
+
+"
+"
+"
+"
+"
+"
+
+5
+
+6
+Bemerkungen
+
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+"
+
+ausgenommen Gerste,
+Roggen, Triticale,
+Weizen
+
+inkl. seine Ester,
+ausgedrückt als
+Fluroxypyr
+"
+"
+"
+"
+"
+übriges; inkl. seine
+Ester, ausgedrückt als
+Fluroxypyr
+
+61
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Fluroxypyr
 
 H
 
@@ -11356,6 +11455,12 @@ Zuckerrüben
 Spinat
 Beerenobst
 
+inkl. seine Ester,
+ausgedrückt als
+Fluroxypyr
+"
+"
+
 0.02
 0.1
 0.1
@@ -11378,82 +11483,20 @@ Kernobst
 
 "
 "
+"
+"
+"
+"
 
+F
+F
+F
+F
 F
 F
 
 Auberginen
 Bohnen
-
-2
-2
-
-"
-
-62
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-inkl. seine Ester,
-ausgedrückt als
-Fluroxypyr
-"
-"
-"
-"
-"
-übriges; inkl. seine
-Ester, ausgedrückt
-als Fluroxypyr
-inkl. seine Ester,
-ausgedrückt als
-Fluroxypyr
-"
-"
-
-ausgenommen
-Wildbeeren; allein
-oder zusammen mit
-Captan
-allein oder zusammen mit Captan
-"
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
 Gerste
 Kirschen
 Kopfsalat
@@ -11463,15 +11506,14 @@ Tomaten
 2
 2
 2
+2
+2
 
 "
-Folpet
+"
 
 F
 F
-
-2
-1
 
 "
 "
@@ -11480,29 +11522,83 @@ F
 F
 
 Weizen
+2
 Cucurbitaceae mit
+1
 ungeniessbarer Schale
 Stangensellerie
+1
 Steinobst
+1
 
 "
 "
-"
-"
-"
-"
-"
 
-F
-F
-F
-F
-F
 F
 F
 
 Kartoffeln
 Knollensellerie
+
+62
+
+0.1
+0.1
+
+5
+
+6
+
+ausgenommen
+Wildbeeren; allein
+oder zusammen mit
+Captan
+allein oder zusammen
+mit Captan
+"
+"
+
+allein oder zusammen
+mit Captan
+
+ausgenommen
+Kirschen
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Folpet
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
 Zwiebeln
 Kohlrabi
 Tee
@@ -11510,8 +11606,6 @@ Gemüse
 Getreide
 
 0.1
-0.1
-0.1
 0.05
 0.05
 0.02
@@ -11520,6 +11614,10 @@ Getreide
 "
 
 F
+
+0.02
+
+I
 
 Hülsenfrüchte
 getrocknet
@@ -11540,17 +11638,33 @@ Hülsenfrüchte
 getrocknet
 Obst
 
-0.02
+F
 
 Erdbeeren
 
-1.5
+75
 
 Fruchtgemüse
+
+1.5
+
 Salat
+Spinat
+Trauben
+Zitrusfrüchte
+Kohlarten
+Birnen
+Himbeeren
+Radieschen
 
 1.5
 1.5
+1.5
+1.5
+1
+0.2
+0.2
+0.2
 
 "
 "
@@ -11583,22 +11697,26 @@ I
 I
 
 "
+Fosetyl-Al
 
-I
-
-Fosetyl-Aluminium als F
-O-Ethylphosphonsäure
+Fosetyl-Aluminium F
+als O-Ethylphosphonsäure
 "
 F
 "
 F
-
-3
-
-4
-
-1
-1
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
 
 0.02
 0.02
@@ -11611,14 +11729,9 @@ F
 6
 Bemerkungen
 
-allein oder zusammen mit Captan
-
-ausgenommen
-Kirschen
-
 übriges
-ausgenommen
-Gerste, Weizen
+ausgenommen Gerste,
+Weizen
 
 übriges
 
@@ -11634,6 +11747,11 @@ Gerste, Weizen
 
 ausgenommen
 Hartschalenobst
+Summe aus Fosetyl
+und Phosphonsäure
+und deren Salze,
+ausgedrückt als
+Fosetyl
 
 63
 
@@ -11645,27 +11763,25 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-"
-"
-Fosetyl-Aluminium als
-O-Ethylphosphonsäure
-"
-Fosetyl-Aluminium als
-Phosphonsäure
-"
+Bemerkungen
+
+Fosetyl-Aluminium
+als Phosphonsäure
 "
 "
 "
@@ -11682,36 +11798,13 @@ Fosthiazat
 "
 
 F
-F
-F
-F
-F
-F
 
-Spinat
-Trauben
-Zitrusfrüchte
-Kohlarten
-Birnen
-Himbeeren
-
-1.5
-1.5
-1.5
-1
-0.2
-0.2
-
-F
-F
-
-Radieschen
 Trauben
 
-0.2
 50
 
-F
+s. auch Phosphonsäure
+
 F
 F
 F
@@ -11728,7 +11821,6 @@ N
 N
 
 Zitrusfrüchte
-Erdbeeren
 Fruchtgemüse
 Salat
 Spinat
@@ -11746,7 +11838,6 @@ getrocknet
 Obst
 
 50
-25
 25
 25
 25
@@ -11802,62 +11893,14 @@ Gibberellinsäure
 R
 
 "
+
+R
+
 Glufosinat
 "
 
-64
-
-R
 H
 H
-
-3
-
-4
-
-0.02
-
-1
-
-0.5
-0.05
-
-5
-
-6
-Bemerkungen
-
-s. auch Phosphonsäure
-
-ausgenommen
-Bananen
-
-übrige
-Summe aller Gibberellinsäuren
-"
-
-ausgenommen
-Kartoffeln
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
 
 "
 "
@@ -11871,11 +11914,15 @@ H
 H
 H
 
-0.05
-0.05
-0.05
-0.05
-50
+"
+"
+"
+
+64
+
+H
+H
+H
 
 Mais
 Obst
@@ -11885,6 +11932,104 @@ Speisepilze wildwachsend
 Gerste
 Hafer
 Sojabohnen
+
+0.02
+
+1
+
+0.5
+0.05
+
+5
+
+6
+
+ausgenommen
+Bananen
+
+übrige
+Summe aller Gibberellinsäuren
+"
+
+ausgenommen
+Kartoffeln
+
+0.05
+0.05
+0.05
+0.05
+50
+20
+20
+20
+
+getrocknet
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Glyphosat
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+
 Sonnenblumenkerne
 Sorghum
 Baumwollsamen
@@ -11906,55 +12051,26 @@ Orangen
 Trauben
 Gemüse
 
-4
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
-H
+20
+20
+10
+10
+10
+10
+10
+10
+10
+10
+10
+2
+2
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.1
 
 "
 "
@@ -11980,49 +12096,52 @@ Obst
 H
 F
 H
+H
+H
+H
+H
+H
+H
+H
 
 Ölsaaten
 Getreide
 Rapsöl
+Zuckerrüben
+Gemüse
+Rapssaat
+Beerenobst
+Kernobst
+Steinobst
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
 
 0.1
 0.05
 0.2
+0.2
+0.1
+0.1
+0.02
+0.02
+0.02
 
 "
 Guazatine
 Haloxyfop
-
-20
-20
-20
-20
-20
-10
-10
-10
-10
-10
-10
-10
-10
-10
-2
-2
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.1
+"
+"
+"
+"
+Haloxyfop
+"
+"
 
 5
 
 6
 Bemerkungen
-
-getrocknet
 
 getrocknet
 
@@ -12037,6 +12156,10 @@ Mandarinen, Oliven,
 Orangen, Trauben
 übrige
 
+0.003
+
+bezogen auf essfertige Zubereitung
+
 65
 
 817.021.23
@@ -12047,61 +12170,25 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-"
 Haloxyfop
-"
-"
 
 H
-H
-H
-H
-H
-H
-H
 
-Zuckerrüben
-Gemüse
-Rapssaat
-Beerenobst
-Kernobst
-Steinobst
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Fleisch von Geflügel
-
-0.2
-0.1
-0.1
-0.02
-0.02
-0.02
-
-0.25
-0.25
-0.1
-0.1
-0.1
-0.05
-0.025
-
-"
 HCH (nur gammaIsomer, Lindan)
 "
 "
@@ -12111,21 +12198,33 @@ HCH (nur gammaIsomer, Lindan)
 "
 "
 
-H
 I
 
-4
-
-5
-
-6
+Säuglingsanfangs- und
+Folgenahrung
+Fleisch von Geflügel
 
 0.003
 0.7
 
+6
+Bemerkungen
+
+"
+auf Fett bezogen
+
 "
 
 I
+
+Kakaobutter
+Kakaomasse
+Eier
+Kräutertee
+Weizenkeimöl
+Tee
+Milch und Milchprodukte
+Fleisch
 
 "
 
@@ -12164,36 +12263,54 @@ Fische
 0.5
 0.1
 
+"
+"
+"
+"
+
 I
+I
+I
+I
+
+0.1
+0.1
+0.1
+0.01
+
+"
+
 I
 I
 
 Krebstiere
 Stachelhäuter
 Weichtiere
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Morcheln
 
-0.1
-0.1
-0.1
+1
 
-"
-"
-"
+bezogen auf
+Trockenmasse
 
-66
+I
+I
+I
 
-Bemerkungen
-
-0.003 bezogen auf essfertige Zubereitung
-
-Kakaobutter
-Kakaomasse
-Eier
-Kräutertee
-Weizenkeimöl
-Tee
-Milch und Milchprodukte
+Gewürze
 Fleisch
+Kräutertee
+
+0.5
+0.3
+0.2
+
+auf Fett bezogen
 
 "
 "
@@ -12202,18 +12319,33 @@ Isomere)
 "
 "
 
-I
-I
-I
-I
-I
-I
-I
-
-3
-
+HCH (Summe der
+Isomere ausser
+gamma-Isomer)
 "
-auf Fett bezogen
+"
+"
+
+66
+
+I
+I
+I
+I
+I
+I
+I
+
+5
+
+0.25
+0.25
+0.1
+0.1
+0.1
+0.05
+0.025
+
 "
 "
 
@@ -12232,10 +12364,14 @@ Speisepilze wildwachsend
 0.01
 0.5
 
+0.005
+
 bezogen auf den
 essbaren Anteil
 "
 "
+"
+bezogen auf essfertige Zubereitung
 "
 
 817.021.23
@@ -12246,77 +12382,36 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-
-I
-
-"
-
-I
-
 3
 
 4
 
-5
+Wirkstoff
 
-6
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Morcheln
-
-0.01
+HCH (Summe der
+Isomere ausser
+gamma-Isomer)
+"
 
 I
-I
-I
-I
 
-Gewürze
-Fleisch
-Kräutertee
 Speisepilze wildwachsend
 
-0.5
-0.3
-0.2
 0.2
 
-"
-
 I
 
-"
-"
-"
-"
-"
-"
-"
-"
+0.175
 
-I
-I
-I
-I
-I
-I
-I
-I
 I
 I
 
@@ -12364,98 +12459,16 @@ Kakaobutter
 0.05
 
 "
+"
 
+I
 I
 
 Kakaomasse
+Krebstiere
 
 0.05
 
-HCH (Summe der
-Isomere ausser gammaIsomer)
-"
-"
-"
-"
-
-"
-Heptachlor/Heptachlorepoxid
-"
-"
-
-I
-
-0.005
-1
-
-Bemerkungen
-
-bezogen auf essfertige Zubereitung
-"
-bezogen auf
-Trockenmasse
-
-auf Fett bezogen
-
-ausgenommen
-Morcheln; bezogen
-auf Trockenmasse
-0.175 auf Fett bezogen
-0.1
-0.1
-0.03
-0.02
-
-"
-"
-
-0.02
-0.02
-0.01
-0.01
-0.01
-0.2
-
-0.05
-
-berechnet als
-Heptachlor
-"
-auf Fett bezogen;
-berechnet als
-Heptachlor
-"
-bezogen auf den
-essbaren Anteil;
-berechnet als
-Heptachlor
-auf Fett bezogen;
-berechnet als
-Heptachlor
-"
-
-67
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-
-"
-"
-Heptachlor/Heptachlorepoxid
-"
-"
 "
 "
 "
@@ -12468,7 +12481,11 @@ Stachelhäuter
 Weichtiere
 Eier
 
-I
+"
+"
+"
+"
+
 I
 I
 I
@@ -12478,26 +12495,18 @@ Tee
 Gemüse
 Getreide
 Obst
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Getreideprodukte
 
-0.02
-0.01
-0.01
-0.01
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Heptachlor/Heptachlorepoxid
+"
 "
 
 I
@@ -12508,11 +12517,118 @@ I
 I
 I
 I
-F
-F
-F
-F
 
+5
+
+0.1
+0.1
+0.03
+0.02
+
+6
+Bemerkungen
+
+ausgenommen
+Morcheln; bezogen
+auf Trockenmasse
+auf Fett bezogen
+"
+"
+
+0.02
+0.02
+0.01
+0.01
+0.01
+0.2
+
+0.05
+
+0.05
+0.05
+0.05
+0.02
+0.02
+0.01
+0.01
+0.01
+
+berechnet als Heptachlor
+"
+auf Fett bezogen;
+berechnet als Heptachlor
+"
+bezogen auf den
+essbaren Anteil;
+berechnet als Heptachlor
+auf Fett bezogen;
+berechnet als Heptachlor
+"
+bezogen auf den essbaren Anteil; berechnet als Heptachlor
+"
+"
+berechnet als Heptachlor
+"
+"
+"
+"
+
+67
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Heptachlor/Heptachlorepoxid
+
+I
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Getreideprodukte
+0.002
+
+"
+
+I
+
+"
+
+I
+
+Heptenophos
+"
+"
+"
+"
+"
+"
+Hexachlorbenzol
+"
+"
+"
 "
 "
 
@@ -12540,7 +12656,11 @@ Fische
 "
 "
 "
+"
+"
 
+F
+F
 F
 F
 F
@@ -12556,72 +12676,69 @@ Kräutertee
 Kürbiskerne
 Kakaobutter
 Kakaomasse
+Eier
+Ölsaaten
 
-5
+"
+"
+"
+"
+"
 
-6
+F
+F
+F
+F
+F
 
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
+"
 
-Krebstiere
+F
 
-I
+Tee
+Gemüse
+Getreide
+Getreideprodukte
+Hülsenfrüchte
+getrocknet
+Obst
 
 68
 
-4
-
 I
+I
+I
+I
+I
+I
+I
+F
+F
+F
+F
 
-"
+5
 
-Heptenophos
-"
-"
-"
-"
-"
-"
-Hexachlorbenzol
-"
-"
-"
+0.003
 
-3
+0.003
 
+6
 Bemerkungen
 
-0.05
+bezogen auf essfertige Zubereitung; berechnet als Heptachlor
+"
+berechnet als Heptachlor
 
-bezogen auf den
-essbaren Anteil;
-berechnet als
-Heptachlor
 0.05
-"
 0.05
-"
-0.02 berechnet als
-Heptachlor
-"
-"
-"
-"
-0.003 bezogen auf essfertige Zubereitung;
-berechnet als
-Heptachlor
-0.003
-"
-
-0.002
+0.05
+0.05
+0.05
+0.05
+0.05
 
 0.1
-
-berechnet als
-Heptachlor
 
 0.5
 0.5
@@ -12645,9 +12762,19 @@ essbaren Anteil
 0.05
 0.03
 0.03
+0.02
+0.02
+0.02
+0.01
+0.01
+0.01
+0.01
+0.01
 
 auf Fett bezogen
 "
+ausgenommen
+Kürbiskerne
 
 817.021.23
 
@@ -12657,47 +12784,24 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-"
-"
-
 3
 
 4
 
-5
+Wirkstoff
 
-6
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-F
-F
-
-Eier
-Ölsaaten
-
-0.02
-0.02
+Hexachlorbenzol
 
 F
-F
-F
-F
-F
-
-0.02
-0.01
-0.01
-0.01
-0.01
 
 F
 F
@@ -12713,44 +12817,36 @@ F
 F
 F
 
-Tee
-Gemüse
-Getreide
-Getreideprodukte
-Hülsenfrüchte
-getrocknet
-Obst
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
 Säuglingsanfangs- und
 Folgenahrung
 Erdbeeren
-Äpfel
-Bananen
-Birnen
-Gerste
-Tomaten
-Trauben
-Weizen
-Zwiebelgemüse
-Hartschalenobst
-Ölsaaten
-Tee
-Gemüse
-
 0.2
+Äpfel
 0.1
+Bananen
 0.1
+Birnen
 0.1
+Gerste
 0.1
+Tomaten
 0.1
+Trauben
 0.1
+Weizen
 0.1
+Zwiebelgemüse
 0.1
+Hartschalenobst
 0.05
+Ölsaaten
 0.05
+Tee
 0.05
+Gemüse
 0.02
 
 "
@@ -12778,30 +12874,39 @@ Obst
 I
 I
 A
+A
+A
+V
+V
+F
+F
+F
+F
+F
+F
 
 Kernobst
 Kartoffeln
 Beerenobst
+Kernobst
+Steinobst
+Getreide
+Getreidemehl
+Kartoffeln
+Kernobst
+Zitrusfrüchte
+Bananen
+Melonen
+Tomaten
 
 0.5
 0.02
 0.05
+0.05
+0.05
+15
 
 "
-"
-"
-Hexachlorbenzol
-"
-"
-"
-
-F
-F
-
-"
-
-F
-
 Hexaconazole
 "
 "
@@ -12819,30 +12924,52 @@ Hexaconazole
 Hexaflumuron
 "
 Hexythiazox
+"
+"
+Hydrogencyanid
+"
+Imazalil
+"
+"
+"
+"
+"
+
+F
+
+5
+
+0.003
+
+0.003
 
 Bemerkungen
 
-ausgenommen
-Kürbiskerne
-
-0.01
-0.003 bezogen auf essfertige Zubereitung
-0.003
-
-0.02
-
+bezogen auf essfertige Zubereitung
 "
 
 ausgenommen
 Tomaten, Zwiebelgemüse
-ausgenommen
-Gerste, Weizen
+ausgenommen Gerste,
+Weizen
 
-ausgenommen
-Äpfel, Bananen,
-Birnen, Erdbeeren,
-Hartschalenobst,
-Trauben
+0.02
+
+0.02
+5
+5
+2
+2
+0.5
+
+6
+
+ausgenommen Äpfel,
+Bananen, Birnen,
+Erdbeeren, Hartschalenobst, Trauben
+
+6
+5
 
 69
 
@@ -12854,55 +12981,38 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-Hydrogencyanid
-"
-Imazalil
-"
-Imazalil
-"
-"
-"
-"
+Bemerkungen
 
-A
-A
-V
-V
-F
-F
-F
-F
-F
-F
+Imazalil
+
 F
 
-Kernobst
-Steinobst
-Getreide
-Getreidemehl
-Kartoffeln
-Kernobst
-Zitrusfrüchte
-Bananen
-Melonen
-Tomaten
 Cucurbitaceae
 
-0.05
-0.05
-15
+0.2
+
+ausgenommen
+Melonen
+
+"
+"
+"
+"
 
 F
 F
@@ -12916,25 +13026,11 @@ F
 
 0.01
 0.01
-0.05
-0.05
-
-"
-"
-"
-"
-
-3
-
-4
-
-0.02
-5
-5
-2
-2
-0.5
 0.2
+0.1
+0.05
+0.05
+0.05
 
 "
 "
@@ -12966,9 +13062,15 @@ H
 "
 Imidacloprid
 "
+"
+"
+"
 
 H
 H
+I
+I
+I
 I
 I/B
 
@@ -12992,11 +13094,11 @@ Hülsenfrüchte
 getrocknet
 Obst
 Ölsaaten
+Frühlingszwiebeln
+Zwiebeln
 Kernobst
+Knoblauch
 Kohlarten
-
-"
-"
 
 I
 I/B
@@ -13007,21 +13109,50 @@ Salat
 0.05
 0.05
 
-"
-"
-"
-
 I
 I/B
 I/B
+I/B
+I
 
-Zwiebeln
+Schalotten
 Mais
 Rapssaat
+Zuckerrüben
+Kopfkohl
 
 0.05
 0.01
 0.01
+0.01
+3
+
+I
+I
+I
+I
+
+Endivien
+Kopfsalat
+Küchenkräuter frisch
+Trauben
+
+2
+2
+2
+2
+
+"
+"
+"
+"
+"
+"
+Indoxacarb
+"
+"
+"
+"
 
 70
 
@@ -13034,13 +13165,7 @@ Rapssaat
 5
 
 6
-Bemerkungen
 
-6
-5
-
-ausgenommen
-Melonen
 übriges
 
 übriges
@@ -13057,6 +13182,13 @@ als Saatbeizmittel
 aus der Anwendung
 als Saatbeizmittel
 
+Summe der
+Isomeren S und R
+"
+"
+"
+"
+
 817.021.23
 
 Fremd- und Inhaltsstoffverordnung
@@ -13065,44 +13197,25 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
 Indoxacarb
 
-I/B
 I
 
-Zuckerrüben
-Kopfkohl
-
-0.01
-3
-
-"
-"
-Indoxacarb
-"
-"
-
-I
-I
-I
-I
-I
-
-Endivien
-Kopfsalat
-Küchenkräuter frisch
-Trauben
 Johannisbeeren (rot,
 schwarz und weiss)
 Stachelbeeren
@@ -13117,49 +13230,9 @@ Gemüsepaprika
 (Peperoni)
 Kernobst
 
-2
-2
-2
-2
 1
 
 "
-"
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-"
-
-I
-
-"
-
-I
-
-"
-
-I
-
-"
-
-3
-
-4
 
 1
 0.5
@@ -13170,18 +13243,62 @@ I
 0.3
 0.3
 0.3
-0.3
-0.3
-0.2
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
+
+"
 
 I
 
+"
+
+I
+
+"
+
+I
+
+"
+
+I
+
+0.3
 Pfirsiche (inkl.
 Nektarinen und andere
 Hybriden)
+0.2
 Cucurbitaceae mit
 geniessbarer Schale
 Kohlarten
+0.2
 
 "
 
@@ -13189,101 +13306,30 @@ I
 
 Artischocken
 
+"
+
+I
+
+"
+
+I
+
+"
+"
+
+I
+I
+
 0.1
-
-"
-
-I
-
-0.1
-
-"
-
-I
-
-"
-"
-
-I
-I
-
 Cucurbitaceae mit
 ungeniessbarer Schale
 Pflaumen (inkl.
+0.1
 Zwetschgen)
 Hartschalenobst
+0.05
 Ölsaaten
-
-0.2
-
-0.1
 0.05
-0.05
-
-5
-
-6
-Bemerkungen
-
-Summe der
-Isomeren S und R
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-ausgenommen
-Äpfel; Summe der
-Isomeren S und R
-Summe der
-Isomeren S und R
-"
-ausgenommen
-Blumenkohle,
-Brokkoli, Kohlrabi,
-Kopfkohl; Summe
-der Isomeren S und
-R
-Summe der
-Isomeren S und R
-"
-"
-"
-ausgenommen
-Sojabohnen; Summe
-der Isomeren S und
-R
-
-71
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
 
 "
 
@@ -13309,25 +13355,11 @@ Getreide
 
 0.02
 
+"
+
 I
 
 0.02
-
-Summe der
-Isomeren S und R
-übriges; Summe der
-Isomeren S und R
-Summe der
-Isomeren S und R
-"
-
-0.02
-
-Indoxacarb
-
-3
-
-4
 
 "
 
@@ -13337,7 +13369,73 @@ Hülsenfrüchte
 getrocknet
 Obst
 
+0.3
+
+0.1
+
+0.02
+
+5
+
+6
+Bemerkungen
+
+ausgenommen Äpfel;
+Summe der Isomeren
+S und R
+Summe der
+Isomeren S und R
 "
+ausgenommen
+Blumenkohle, Brokkoli, Kohlrabi,
+Kopfkohl; Summe
+der Isomeren S und R
+Summe der
+Isomeren S und R
+"
+"
+"
+ausgenommen
+Sojabohnen; Summe
+der Isomeren S und R
+Summe der
+Isomeren S und R
+übriges; Summe der
+Isomeren S und R
+Summe der
+Isomeren S und R
+"
+übriges; Summe der
+Isomeren S und R
+
+71
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Indoxacarb
 
 I
 
@@ -13345,25 +13443,38 @@ Zuckermais
 
 0.02
 
-Iodosulfuron-methylNatrium
-"
-"
-"
-
-H
+Summe der
+Isomeren S und R
 
 Tee
 
 0.05
 
-H
-H
-H
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Frühlingszwiebeln
+Karotten
+Knoblauch
+Pastinaken
+Schalotten
+Zwiebeln
 
 0.02
 0.02
 0.02
 
+Iodosulfuron-methyl- H
+Natrium
+"
+H
+"
+H
+"
+H
 "
 "
 Ioxynil
@@ -13381,19 +13492,6 @@ H
 H
 H
 H
-
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Frühlingszwiebeln
-Karotten
-Knoblauch
-Pastinaken
-Schalotten
-Zwiebeln
 
 "
 "
@@ -13435,21 +13533,41 @@ Küchenkräuter frisch
 Salat
 
 "
+"
 
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
 F
 
 Auberginen
+Bohnen frisch, mit
+Hülsen
+Chinakohl
+Gemüsepaprika
+(Peperoni)
+Kernobst
+Kiwi-Früchte
+Kopfkohle
+Tomaten
 
 72
 
 5
-
-6
-
-übriges; Summe der
-Isomeren S und R
-Summe der
-Isomeren S und R
 
 0.02
 0.02
@@ -13459,6 +13577,8 @@ Isomeren S und R
 0.2
 0.2
 0.2
+
+6
 
 ausgenommen
 Frühlingszwiebeln
@@ -13477,6 +13597,13 @@ Frühlingszwiebeln
 10
 10
 5
+5
+5
+5
+5
+5
+5
+5
 
 ausgenommen
 Erdbeeren, Wildbeeren
@@ -13491,44 +13618,29 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-3
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-
-F
-
 5
 
-"
-"
-
-F
-F
-
-"
 Iprodion
 "
 "
 "
 "
-"
-"
-"
 
-F
-F
-F
-F
 F
 F
 F
@@ -13587,88 +13699,108 @@ F
 F
 F
 
-Bohnen frisch, mit
-Hülsen
-Chinakohl
-Gemüsepaprika
-(Peperoni)
-Kernobst
-Kiwi-Früchte
-Kopfkohle
-Tomaten
+"
+"
+"
+"
+
+F
+F
+F
+F
+
 Zitronen
+5
 Frühlingszwiebeln
+3
 Reis
+3
 Steinobst
+3
 Cucurbitaceae mit
+2
 geniessbarer Schale
 Erbsen frisch, mit
+2
 Hülsen
 Treibzichorien
+2
 Wein
+2
 Cucurbitaceae mit
+1
 ungeniessbarer Schale
 Mandarinen
+1
 Gerste
+0.5
 Hafer
+0.5
 Karotten
+0.5
 Leinsamen
+0.5
 Meerrettich
+0.5
 Pastinaken
+0.5
 Petersilienwurzel
+0.5
 Rapssaat
+0.5
 Rosenkohl
-Sonnenblumenkerne
+0.5
+Sonnenblumenkerne 0.5
 Weizen
+0.5
 Erbsen frisch, ohne
+0.3
 Hülsen
 Knollensellerie
+0.3
 Radieschen
+0.3
 Rettich
+0.3
 Haselnüsse
+0.2
 Hülsenfrüchte
+0.2
 getrocknet
+Knoblauch
+0.2
+Rhabarber
+0.2
+Schalotten
+0.2
+Zwiebeln
+0.2
 
-4
+"
+"
+"
+"
 
-5
+F
+F
+F
+F
+
+Blumenkohl
+Brokkoli
+Kohlrabi
+Tee
 
 6
 Bemerkungen
 
-5
-5
-5
-5
-5
-5
-5
-3
-3
-3
-2
-2
-2
-2
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
+ausgenommen
+Frühlingszwiebeln
+
+0.1
+0.1
+0.1
+0.1
 
 73
 
@@ -13680,61 +13812,32 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-"
-"
-"
-"
+Bemerkungen
 
-F
-F
-F
-F
-
-Knoblauch
-Rhabarber
-Schalotten
-Zwiebeln
-
-0.2
-0.2
-0.2
-0.2
-
-"
 Iprodion
 "
-"
-"
-"
 
 F
 F
-F
-F
-F
-F
 
-Blumenkohl
-Brokkoli
-Kohlrabi
-Tee
 Gemüse
 Getreide
 
-0.1
-0.1
-0.1
-0.1
 0.02
 0.02
 
@@ -13749,6 +13852,14 @@ Obst
 
 0.02
 0.02
+
+übriges
+ausgenommen Gerste,
+Hafer, Reis, Weizen
+übriges
+ausgenommen
+Leinsamen, Rapssaat,
+Sonnenblumenkerne
 
 F
 F
@@ -13811,19 +13922,30 @@ Getreide
 Hülsenfrüchte
 getrocknet
 Obst
-
-H
-H
-H
-H
-
 Ölsaaten
 Tee
 Gemüse
 Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
 
 0.1
 0.1
+0.05
+0.05
+0.05
+
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+
+0.1
+0.05
 0.05
 0.05
 
@@ -13839,41 +13961,63 @@ Isoproturon
 "
 "
 "
+"
+
+H
+H
+H
+H
+H
+
+"
+Isoxaflutol
+
+H
+H
+
+"
+"
+"
+"
+
+H
+H
+H
+H
+
+"
+
+H
 
 74
 
-3
+0.05
 
-4
+0.05
+0.1
 
 0.05
 
 5
 
 6
-Bemerkungen
+
+ausgenommen Melonen, Wassermelonen
 
 ausgenommen
-Frühlingszwiebeln
-
-übriges
-ausgenommen
-Gerste, Hafer, Reis,
-Weizen
-übriges
-ausgenommen
-Leinsamen, Rapssaat, Sonnenblumenkerne
-
-ausgenommen
-Melonen, Wassermelonen
-
-ausgenommen
-Cucurbitaceae,
-Salat, Tomaten,
-Zwiebeln
+Cucurbitaceae, Salat,
+Tomaten, Zwiebeln
 
 ausgenommen
 Trauben
+
+Summe von Isoxaflutol, RPA 202248 und
+RPA 203328, ausgedrückt als Isoxaflutol
+"
+"
+"
+"
+"
 
 817.021.23
 
@@ -13883,84 +14027,24 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-H
-
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-
-0.05
-
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Milch
-nicht näher bezeichnete
-Lebensmittel
-Lauch
-Beerenobst
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Cucurbitaceae
-
-0.1
-0.05
-0.05
-0.05
-
-Summe von Isoxaflutol, RPA
-202248 und RPA
-203328, ausgedrückt als Isoxaflutol
-"
-"
-"
-"
-
-0.05
-0.05
-0.05
-
-"
-inkl. O-Analog
-"
-
-"
-"
-Isoxaflutol
-
-H
-H
-
-Isoxaflutol
-"
-"
-"
-
-H
-H
-H
-H
-
-"
 Jodfenphos
 "
 
-H
 I
 I/V
 
@@ -13972,6 +14056,22 @@ F
 F
 F
 
+Milch
+0.05
+nicht näher bezeichnete 0.05
+Lebensmittel
+Lauch
+5
+Beerenobst
+1
+Gemüsepaprika
+1
+(Peperoni)
+0.5
+Auberginen
+Cucurbitaceae
+0.5
+
 "
 "
 
@@ -13985,94 +14085,130 @@ F
 F
 
 "
+F
+"
+F
+"
+F
+"
+F
+"
+F
+"
+F
+Kupferverbindungen F
+"
+F
+"
+F
+"
+F
+"
+F
+Lambda-Cyhalothrin I
+"
+I
+"
+I
 "
 "
 "
 "
 "
-Kupferverbindungen
 "
-"
-"
-"
-Lambda-Cyhalothrin
 "
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
 I
 I
+I
+I
+I
+I
+I
 
-3
+"
+"
+"
+
+I
+I
+I
 
 Tomaten
+0.5
 Cucurbitaceae mit
+0.2
 ungeniessbarer Schale
 Kernobst
+0.2
 Oliven
+0.2
 Getreide
-Randen
-Spargel
-Zuckerrüben
-Beerenobst
-Gemüse
-Kernobst
-Steinobst
-Zuckerrüben
-Blattkohle
-Küchenkräuter frisch
-
-4
-
 0.05
-0.1
+Randen
+0.05
+Spargel
+0.05
+Zuckerrüben
+0.05
+Beerenobst
+15
+Gemüse
+15
+Kernobst
+15
+Steinobst
+15
+Zuckerrüben
+15
+Blattkohle
+1
+Küchenkräuter frisch 1
+Salat
+1
+Tee
+Auberginen
+Erdbeeren
+Kopfsalat
+Mangold
+Oliven
+Speisepilze wildwachsend
+Spinat
+Fenchel
+Lauch
 
 5
 
 6
 Bemerkungen
 
-5
-1
-1
-0.5
-0.5
+inkl. O-Analog
+"
 
 ausgenommen
 Cucurbitaceae mit
 ungeniessbarer
 Schale
 
-0.5
-0.2
-0.2
-0.2
-0.05
-0.05
-0.05
-0.05
-15
-15
-15
-15
-15
-1
-1
-
 als Cu
 "
 "
 "
 "
+
+ausgenommen
+Kopfsalat
+
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.3
 
 75
 
@@ -14084,70 +14220,26 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-I
-
-Salat
-
-1
-
-ausgenommen
-Kopfsalat
-
-I
-I
-I
-I
-I
-I
-I
-
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-
+Lambda-Cyhalothrin I
 "
-"
-Lambda-Cyhalothrin
-"
-"
-"
-"
-"
-
-3
-
-4
-
-"
-"
-"
-"
-"
-"
-
 I
+"
 I
-I
-I
-I
-I
-
 "
 "
 "
@@ -14166,29 +14258,29 @@ I
 I
 I
 
-Tee
-Auberginen
-Erdbeeren
-Kopfsalat
-Mangold
-Oliven
-Speisepilze wildwachsend
-Spinat
-Fenchel
-Lauch
 Stangensellerie
+0.3
 Aprikosen
+0.2
 Bohnen frisch, mit
+0.2
 Hülsen
 Erbsen
+0.2
 Himbeeren
+0.2
 Kopfkohl
+0.2
 Pfirsiche (inkl.
+0.2
 Nektarinen und andere
 Hybriden)
 Trauben
+0.2
 Wildfrüchte
+0.2
 Zitrusfrüchte
+0.2
 
 "
 
@@ -14217,7 +14309,9 @@ Fruchtgemüse
 "
 "
 "
+"
 
+I
 I
 I
 I
@@ -14225,72 +14319,19 @@ I
 Grapefruits
 Kernobst
 Knollensellerie
-
-0.1
-0.1
-0.1
-
-76
-
-5
-
-6
-
-0.5
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-
-ausgenommen
-Grapefruits,
-Orangen, Pomelos
-ausgenommen
-Erdbeeren, Himbeeren, Trauben,
-Wildfrüchte
-ausgenommen
-Blattkohle, Küchenkräuter frisch, Salat,
-Spinat
-ausgenommen
-Auberginen, Cucurbitaceae mit ungeniessbarer Schale,
-Zuckermais
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-I
-
 Kohlarten
 
 0.1
+0.1
+0.1
+0.1
 
-ausgenommen
-Blattkohle, Kopfkohl
+"
+"
+"
+"
+"
+"
 
 I
 I
@@ -14326,27 +14367,91 @@ Steinobst
 I
 
 0.05
-
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-
-"
-
-I
-
 Cucurbitaceae mit
 ungeniessbarer Schale
+
+76
+
+5
+
+6
+Bemerkungen
+
+ausgenommen
+Grapefruits,
+Orangen, Pomelos
+ausgenommen
+Erdbeeren, Himbeeren, Trauben,
+Wildfrüchte
+ausgenommen Blattkohle, Küchenkräuter
+frisch, Salat, Spinat
+ausgenommen
+Auberginen, Cucurbitaceae mit ungeniessbarer Schale,
+Zuckermais
+
+ausgenommen
+Blattkohle, Kopfkohl
+
+ausgenommen
+Fenchel, Lauch,
+Stangensellerie
+ausgenommen
+Aprikosen, Pfirsiche
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Lambda-Cyhalothrin
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+
+"
+"
+
+I
+I
+
+"
+
+I
+
 Frühlingszwiebeln
 Gerste
 Hartschalenobst
@@ -14355,17 +14460,6 @@ Zuckermais
 Bohnen frisch, ohne
 Hülsen
 Getreide
-
-"
-
-I
-
-0.02
-
-"
-
-I
-
 Hülsenfrüchte
 getrocknet
 Knollengemüse
@@ -14402,6 +14496,15 @@ Linuron
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 H
 H
@@ -14411,15 +14514,15 @@ H
 H
 H
 H
-
-Erdbeeren
-Gemüse
-Zuckerrüben
-Küchenkräuter frisch
-Knollensellerie
-Karotten
-Pastinaken
-Petersilienwurzel
+H
+H
+H
+H
+H
+H
+H
+H
+H
 
 0.1
 0.1
@@ -14429,90 +14532,6 @@ Petersilienwurzel
 0.2
 0.2
 0.2
-
-"
-Lambda-Cyhalothrin
-"
-"
-"
-"
-"
-
-3
-
-4
-
-5
-
-6
-
-ausgenommen
-Fenchel, Lauch,
-Stangensellerie
-ausgenommen
-Aprikosen, Pfirsiche
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.02
-
-0.02
-
-ausgenommen
-Gerste
-
-ausgenommen
-Knollensellerie
-ausgenommen
-Radieschen, Rettich
-
-ausgenommen
-Frühlingszwiebeln
-
-77
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-"
-"
-"
-Linuron
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-H
-H
-H
-
 0.1
 0.1
 0.1
@@ -14526,63 +14545,19 @@ H
 "
 Lufenuron
 Malathion
-"
 
 H
 I
 I/V
-I
 
-"
-"
-"
-"
-"
-
-I/V
-I/V
-I
-I
-I/V
-
-"
-
-I
-
-"
-"
-Maleinsäurehydrazid
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-78
-
-I
-I
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-R
-
-3
-
+Erdbeeren
+Gemüse
+Zuckerrüben
+Küchenkräuter frisch
+Knollensellerie
+Karotten
+Pastinaken
+Petersilienwurzel
 Bohnen
 Erbsen
 Fenchel
@@ -14596,35 +14571,144 @@ getrocknet
 Obst
 Kernobst
 Getreide
-Gemüse
-
-4
 
 5
 
 6
 Bemerkungen
 
+0.02
+0.02
+
+ausgenommen Gerste
+
+0.02
+
+ausgenommen
+Knollensellerie
+ausgenommen
+Radieschen, Rettich
+
+ausgenommen
+Frühlingszwiebeln
+
 übriges
 
 0.05
 0.05
 8
+
+inkl. Malaoxon
+
+77
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
 3
 
-Rohmaisgriess
-Weizenkeimöl
-Zitrusfrüchte
-Kräutertee
-nicht näher bezeichnete
+4
+
+Wirkstoff
+
+Anwendungszweck
+
 Lebensmittel
-Obst
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Malathion
+
+I
+
+Gemüse
+
+3
+
+"
+"
+"
+"
+"
+
+I/V
+I/V
+I
+I
+I/V
+
+"
+
+I
 
 2
+Rohmaisgriess
+Weizenkeimöl
 2
+Zitrusfrüchte
 2
+Kräutertee
 0.5
+nicht näher bezeichnete 0.5
+Lebensmittel
+Obst
 0.5
+
+ausgenommen Kartoffeln, Wurzelgemüse; inkl. Malaoxon
+inkl. Malaoxon
+"
+"
+"
+"
+
+"
+I
+"
+I
+Maleinsäurehydrazid R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+R
+"
+Mancozeb
+Mandipropamid
+"
+Maneb
+"
+"
+MCPA
+
+"
+"
+
+78
 
 Tee
 Wurzelgemüse
@@ -14642,26 +14726,18 @@ Hülsenfrüchte
 getrocknet
 Obst
 
-0.5
-0.5
+5
 
-0.5
+6
 
-inkl. Malaoxon
-ausgenommen
-Kartoffeln, Wurzelgemüse; inkl.
-Malaoxon
-inkl. Malaoxon
-"
-"
-"
-"
 ausgenommen
 Zitrusfrüchte; inkl.
 Malaoxon
 inkl. Malaoxon
 "
 
+0.5
+0.5
 50
 30
 30
@@ -14673,33 +14749,8 @@ inkl. Malaoxon
 0.2
 0.2
 0.2
-0.2
 
-übriges
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-Mancozeb
-Mandipropamid
-"
-Maneb
-"
-"
-MCPA
-
+R
 F
 F
 F
@@ -14708,12 +14759,6 @@ F
 F
 H
 
-4
-
-6
-Bemerkungen
-
-s. Dithiocarbamate
 Salat
 Trauben
 Zwiebeln
@@ -14729,32 +14774,68 @@ Hülsen
 
 0.1
 
-0.1
-0.1
-
-"
-"
-
-H
-H
-
-"
-
-H
-
-"
-"
-"
-"
-
-H
-H
 H
 H
 
 Bohnen getrocknet
 Erbsen frisch, mit
 Hülsen
+
+0.1
+0.1
+
+übriges
+
+0.2
+s. Dithiocarbamate
+
+s. Dithiocarbamate
+MCPA und MCPB
+einschliesslich ihrer
+Salze, Ester und
+Konjugate, ausgedrückt als MCPA
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+MCPA
+
+H
+
+0.1
+
+"
+"
+"
+"
+
+H
+H
+H
+H
+
 Erbsen frisch, ohne
 Hülsen
 Erbsen getrocknet
@@ -14768,6 +14849,11 @@ H
 
 Getreide
 
+0.05
+
+0.1
+0.1
+0.1
 0.05
 
 "
@@ -14787,45 +14873,74 @@ Obst
 
 0.05
 
+"
+Mecarbam
+"
+
 H
 I
+I
+
+Mecoprop
+"
+"
+"
+
+H
+H
+H
+H
+
+"
+"
+Mepanipyrim
+"
+"
+"
+
+H
+H
+F
+F
+F
+F
 
 Tee
-
 0.1
-
-MCPB
-Mecarbam
+pflanzliche Lebens0.05
+mittel
+Tee
+0.1
+Gemüse
+0.05
+Getreide
+0.05
+Hülsenfrüchte getrock- 0.05
+net
+Obst
+0.05
+Ölsaaten
+0.05
+Trauben
+3
+Erdbeeren
+2
+Tomaten
+1
+Brombeeren
+0.5
 
 5
 
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
+6
+Bemerkungen
 
-0.1
-0.1
-0.1
-0.1
-0.05
-
-s. Dithiocarbamate
-MCPA und MCPB
-einschliesslich ihrer
-Salze, Ester und
-Konjugate, ausgedrückt als MCPA
 "
 "
 "
 "
-"
-"
-ausgenommen
-Bohnen frisch ohne
-Hülsen, Erbsen;
-MCPA und MCPB
-einschliesslich ihrer
+ausgenommen Bohnen frisch ohne Hülsen, Erbsen; MCPA
+und MCPB einschliesslich ihrer
 Salze, Ester und
 Konjugate, ausgedrückt als MCPA
 MCPA und MCPB
@@ -14843,6 +14958,7 @@ einschliesslich ihrer
 Salze, Ester und
 Konjugate, ausgedrückt als MCPA
 s. MCPA
+ausgenommen Tee
 
 79
 
@@ -14854,37 +14970,21 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-I
-
-0.05
-
-ausgenommen Tee
-
-"
-Mecoprop
-"
-"
-"
-
-H
-H
-H
-H
-
-Mecoprop
-"
 Mepanipyrim
 "
 "
@@ -14896,17 +14996,7 @@ Mepanipyrim
 "
 "
 "
-"
-"
-"
-"
 
-H
-H
-F
-F
-F
-F
 F
 F
 F
@@ -14919,45 +15009,6 @@ F
 F
 F
 
-"
-Mepiquat chlorid
-Mepronil
-Mesosulfuron-methyl
-
-F
-R
-B
-H
-
-"
-"
-"
-"
-"
-Mesotrion
-
-"
-
-80
-
-H
-H
-H
-H
-
-3
-
-pflanzliche Lebensmittel
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte getrocknet
-Obst
-Ölsaaten
-Trauben
-Erdbeeren
-Tomaten
-Brombeeren
 Himbeeren
 Kernobst
 Salat
@@ -14975,22 +15026,6 @@ Getreide
 Kartoffeln
 Ölsaaten
 
-4
-
-5
-
-6
-
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-3
-2
-1
-0.5
 0.5
 0.5
 0.5
@@ -15002,13 +15037,6 @@ Kartoffeln
 0.01
 0.01
 0.01
-0.01
-1
-0.05
-0.02
-
-H
-H
 
 Tee
 Gemüse
@@ -15022,70 +15050,44 @@ Tee
 0.01
 0.01
 0.01
-0.01
-0.1
 
-H
-
-Gemüse
-
-0.05
-
-übriges
-
-übriges
-ausgenommen Mais
-ausgedrückt als
-Mesosulfuron
+"
+F
+Mepiquat chlorid
+R
+Mepronil
+B
+Mesosulfuron-methyl H
 "
 "
 "
 "
-"
-Summe von
-Mesotrion und
-MNBA, ausgedrückt als Mesotrion
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-4
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 "
 Mesotrion
 
+"
+"
+"
+
+H
+H
+H
+H
 H
 H
 
-0.05
-0.05
+0.01
+0.1
 
-"
-"
-Metalaxyl
+0.05
+0.05
+0.05
 
 H
 H
 F
 
+Gemüse
 Getreide
 Hülsenfrüchte
 getrocknet
@@ -15110,24 +15112,102 @@ Trauben
 2
 
 "
-"
-"
-"
-"
 
-F
-F
-F
-F
 F
 
 Endivien
+
+1
+
+"
+"
+Metalaxyl
+
+80
+
+H
+H
+H
+
+0.01
+1
+0.05
+0.02
+
+0.05
+0.05
+2
+
+5
+
+6
+Bemerkungen
+
+übriges
+
+übriges
+ausgenommen Mais
+ausgedrückt als
+Mesosulfuron
+"
+"
+"
+"
+"
+Summe von Mesotrion und MNBA, ausgedrückt als Mesotrion
+"
+"
+"
+"
+"
+Summe aller
+Isomere
+ausgenommen Endivien, Treibzichorien; Summe aller
+Isomere
+Summe aller
+Isomere
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Metalaxyl
+"
+"
+"
+
+F
+F
+F
+F
+
 Kernobst
 Kopfkohl
 Wein
 Beerenobst
 
-1
 1
 1
 0.6
@@ -15154,6 +15234,14 @@ Zitrusfrüchte
 Zwiebelgemüse
 
 "
+"
+"
+ausgenommen
+Trauben; Summe
+aller Isomere
+Summe aller Isomere
+
+"
 
 F
 
@@ -15174,7 +15262,17 @@ Spinat
 "
 "
 "
+"
+"
+"
+"
+"
 
+F
+F
+F
+F
+F
 F
 F
 F
@@ -15202,6 +15300,11 @@ Wassermelonen
 Karotten
 Meerrettich
 Ölsaaten
+Pastinaken
+Radieschen
+Rettich
+Tee
+Gemüse
 
 0.3
 0.2
@@ -15216,101 +15319,6 @@ Meerrettich
 0.1
 0.1
 0.1
-
-0.05
-0.05
-2
-
-0.5
-0.5
-0.5
-
-5
-
-6
-Bemerkungen
-
-"
-"
-"
-"
-Summe aller
-Isomere
-ausgenommen
-Endivien, Treibzichorien; Summe
-aller Isomere
-Summe aller
-Isomere
-"
-"
-"
-"
-ausgenommen
-Trauben; Summe
-aller Isomere
-Summe aller Isomere
-"
-"
-ausgenommen
-Frühlingszwiebeln;
-Summe aller
-Isomere
-Summe aller
-Isomere
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-81
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-"
-Metalaxyl
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-Pastinaken
-Radieschen
-Rettich
-Tee
-Gemüse
-
 0.1
 0.1
 0.1
@@ -15339,66 +15347,77 @@ Hülsenfrüchte
 getrocknet
 Obst
 
+0.5
+0.5
+0.5
+
+0.05
+
+5
+
+6
+
 "
 "
-"
-"
-übriges; Summe
-aller Isomere
+ausgenommen Frühlingszwiebeln; Summe aller Isomere
 Summe aller
 Isomere
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+übriges; Summe aller
+Isomere
+Summe aller
+Isomere
+"
+ausgenommen Beerenobst, Kernobst,
+Trauben, Zitrusfrüchte; Summe aller
+Isomere
 
-Erdbeeren
-Randen
-Zuckerrüben
-Bohnen
-Erdbeeren
-Kartoffeln
-Kohlarten
-Rapssaat
-Rapssaat
-Getreide
-Sonnenblumenkerne
-Ackerbohnen
-Beerenobst
-Erbsen
-Getreide
-Kernobst
-Steinobst
-Tee
-pflanzliche Lebensmittel
-Lebensmittel tierischen
-Ursprungs
-Bohnen frisch, mit
-Hülsen
-Erbsen frisch, mit
-Hülsen
+81
 
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.1
-0.02
-0.02
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.1
-0.05
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 Metamitron
 "
 "
 Metazachlor
+"
 "
 "
 "
@@ -15414,57 +15433,145 @@ Methabenzthiazuron
 "
 Methacrifos
 "
+
+H
+H
+H
+H
+H
+H
+H
+H
+H
+F
+F
+F
+H
+H
+H
+H
+H
+H
+A/I
+A/I
+
+Erdbeeren
+0.05
+Randen
+0.05
+Zuckerrüben
+0.05
+Rettich
+0.3
+Bohnen
+0.05
+Erdbeeren
+0.05
+Kartoffeln
+0.05
+Kohlarten
+0.05
+Rapssaat
+0.05
+0.1
+Rapssaat
+Getreide
+0.02
+Sonnenblumenkerne 0.02
+Ackerbohnen
+0.05
+Beerenobst
+0.05
+Erbsen
+0.05
+Getreide
+0.05
+Kernobst
+0.05
+Steinobst
+0.05
+Tee
+0.1
+pflanzliche Lebens0.05
+mittel
+Lebensmittel tierischen 0.01
+Ursprungs
+Bohnen frisch, mit
+Hülsen
+Erbsen frisch, mit
+Hülsen
+Baumwollsamen
+0.2
+Sojabohnen
+0.2
+Aprikosen
+0.1
+Gemüse
+0.1
+
 "
 Methamidophos
+
+A/I
+I
+
 "
+
+I
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+"
+"
+
+I
+I
+
+"
+"
+
+I
+I
+
+"
+
+I
 
 82
 
-H
-H
-H
-H
-H
-H
-H
-H
-F
-F
-F
-H
-H
-H
-H
-H
-H
-A/I
-A/I
-A/I
-I
-I
-
-3
-
-4
+Trauben
+0.1
+Pfirsiche (inkl.
+0.05
+Nektarinen und andere
+Hybriden)
+Tee
+0.02
+0.01
+Hülsenfrüchte
+getrocknet
+Knollengemüse
+0.01
 
 5
 
 6
-
-0.05
-
-ausgenommen
-Beerenobst,
-Kernobst, Trauben,
-Zitrusfrüchte;
-Summe aller
-Isomere
+Bemerkungen
 
 ausgenommen Tee
 
-0.01
 0.5
 0.5
+
+ausgenommen Bohnen, Erbsen, Knollengemüse, Speisepilze,Wurzelgemüse
 
 817.021.23
 
@@ -15474,71 +15581,30 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Bemerkungen
+
 Methamidophos
-"
-"
-"
 
 I
-I
-I
-I
 
-Baumwollsamen
-Sojabohnen
-Aprikosen
-Gemüse
-
-0.2
-0.2
-0.1
-0.1
-
-"
-"
-
-I
-I
-
-0.1
-0.05
-
-"
-"
-
-I
-I
-
-0.02
-0.01
-
-"
-"
-
-I
-I
-
-Trauben
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Tee
-Hülsenfrüchte
-getrocknet
-Knollengemüse
 Obst
 
-"
+0.01
 
 I
 
@@ -15546,6 +15612,10 @@ I
 
 0.01
 
+ausgenommen Aprikosen, Pfirsiche,
+Trauben
+ausgenommen Baumwollsamen, Sojabohnen
+
 I
 I
 I
@@ -15557,6 +15627,7 @@ I
 0.01
 0.01
 
+"
 "
 "
 Methidathion
@@ -15564,24 +15635,6 @@ Methidathion
 "
 "
 "
-
-3
-
-4
-
-5
-
-6
-
-ausgenommen
-Bohnen, Erbsen,
-Knollengemüse,
-Speisepilze,
-Wurzelgemüse
-
-0.01
-0.01
-
 "
 
 I
@@ -15627,7 +15680,9 @@ I
 0.02
 
 "
+"
 
+I
 I
 
 Hartschalenobst
@@ -15637,15 +15692,13 @@ Getreide
 Hülsenfrüchte
 getrocknet
 Kartoffeln
+Ölsaaten
 
-Bemerkungen
+0.05
 
-ausgenommen
-Aprikosen,
-Pfirsiche, Trauben
-ausgenommen
-Baumwollsamen,
-Sojabohnen
+5
+
+6
 
 2
 1
@@ -15654,14 +15707,58 @@ Sojabohnen
 0.2
 0.1
 
-ausgenommen
-Hartschalenobst,
-Oliven, Pflaumen,
-Zitrusfrüchte
+ausgenommen Hartschalenobst, Oliven,
+Pflaumen, Zitrusfrüchte
 ausgenommen
 Kartoffeln
 
 0.02
+0.02
+
+Methiocarb
+
+M
+
+pflanzliche Lebensmittel
+
+Methomyl
+
+I
+
+Keltertrauben
+
+1
+
+I
+
+Zitrusfrüchte
+
+1
+
+I
+
+Grapefruits
+
+0.5
+
+ausgenommen
+Rapssaat
+inkl. Sulfoxid und
+Sulfon, berechnet als
+Methiocarb
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+
+"
+
+Methomyl
+
+ausgenommen
+Grapefruits, Orangen;
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
 
 83
 
@@ -15673,66 +15770,30 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-Methidathion
-
-I
-
-Ölsaaten
-
-0.02
-
-Methiocarb
-
-M
-
-pflanzliche Lebensmittel
-
-0.05
-
 Methomyl
-
-I
-
-Keltertrauben
-
-1
-
-"
-
-I
-
-Zitrusfrüchte
-
-1
-
-"
-
-I
-
-Grapefruits
-
-0.5
-
-"
 "
 
 I
 I
 
-0.5
-0.5
+0.3
+0.3
+0.2
 
 "
 "
@@ -15755,28 +15816,6 @@ Kopfsalat
 Küchenkräuter frisch
 Gemüse
 
-ausgenommen
-Rapssaat
-inkl. Sulfoxid und
-Sulfon, berechnet
-als Methiocarb
-Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-ausgenommen
-Grapefruits, Orangen; Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-"
-"
-
-0.3
-0.3
-0.2
-
 "
 
 I
@@ -15793,65 +15832,7 @@ Baumwollsamen
 
 0.1
 
-84
-
-3
-
-4
-
-5
-
-6
-
-0.5
-0.5
-
 "
-"
-"
-"
-ausgenommen
-Knollengemüse,
-Kopfsalat, Küchenkräuter frisch,
-Radieschen, Rettich,
-Wurzelgemüse;
-Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-ausgenommen
-Hartschalenobst,
-Keltertrauben,
-Kirschen, Pflaumen,
-Zitrusfrüchte;
-Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von Methomyl und Thiodicarb, berechnet als
-Methomyl
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-4
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Methomyl
 "
 "
 "
@@ -15900,6 +15881,82 @@ Wurzelgemüse
 
 0.05
 
+5
+
+0.5
+0.5
+0.5
+0.5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+ausgenommen Knollengemüse, Kopfsalat, Küchenkräuter
+frisch, Radieschen,
+Rettich, Wurzelgemüse; Summe von
+Methomyl und
+Thiodicarb, berechnet
+als Methomyl
+ausgenommen Hartschalenobst, Keltertrauben, Kirschen,
+Pflaumen, Zitrusfrüchte; Summe von
+Methomyl und
+Thiodicarb, berechnet
+als Methomyl
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+
+0.05
+0.05
+
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen Baumwollsamen, Erdnüsse,
+Sojabohnen; Summe
+von Methomyl und
+Thiodicarb, berechnet
+als Methomyl
+ausgenommen
+Radieschen, Rettich;
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+
+84
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 Methoxychlor
 "
 "
@@ -15911,12 +15968,6 @@ I
 I
 I
 I
-
-0.1
-0.01
-0.01
-0.01
-0.01
 
 Methoxyfenozid
 "
@@ -15931,121 +15982,81 @@ I
 I
 
 Tee
+0.1
 Eier
+0.01
 Fleisch
+0.01
 Milch
-pflanzliche Lebensmittel
+0.01
+pflanzliche Lebens0.01
+mittel
 Baumwollsamen
+2
 Kernobst
+2
 Sojabohnen
+2
 Tomaten
+2
 Gemüsepaprika
+1
 (Peperoni)
 Kiwi-Früchte
+1
 Trauben
+1
 Zitrusfrüchte
+1
 Auberginen
+0.5
 Wein
+0.5
 Aprikosen
+0.3
+0.3
 Pfirsiche (inkl.
 Nektarinen und andere
 Hybriden)
-
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-
-0.05
-0.05
-
-5
-
-6
-Bemerkungen
-
-"
-"
-"
-"
-"
-"
-"
-"
-ausgenommen
-Baumwollsamen,
-Erdnüsse, Sojabohnen; Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-ausgenommen
-Radieschen, Rettich;
-Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-
-auf Fett bezogen
-ausgenommen Tee
-
-2
-2
-2
-2
-1
-1
-1
-1
-0.5
-0.5
-0.3
-0.3
-
-85
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Methoxyfenozid
-"
-Methylbromid
-
-I
-I
-V
-
 Bohnen
-Getreide
-Eipulver
-
 0.2
+Getreide
 0.05
+Eipulver
 0.01
 
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Methylbromid
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Metiram
+Metobromuron
+
+I
+I
+I
+I
+I
+I
+I
+I
+I
 V
 V
 V
@@ -16056,6 +16067,9 @@ V
 V
 V
 V
+V
+F
+H
 
 Getreide
 Gewürze
@@ -16071,83 +16085,28 @@ bestimmte Getreideprodukte
 
 0.01
 0.01
+0.01
+0.01
+0.01
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Metiram
-Metobromuron
-Metolachlor
-"
-"
-"
-"
+Gemüse
 
-F
-H
-H
-H
-H
-H
-H
-
-"
-Metosulam
-Metoxuron
-"
-"
-"
-Metrafenone
-Metribuzin
-"
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-F
-H
-H
-H
-H
-H
-H
-H
-
-86
-
-3
-
-4
+0.1
 
 5
 
 6
-
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-
 Bemerkungen
+
+auf Fett bezogen
+ausgenommen Tee
+
+0.01
+0.01
+0.01
+
+0.01
+0.01
 
 zum Zeitpunkt der
 Abgabe an den
@@ -16164,7 +16123,121 @@ Konsumenten
 "
 s. Dithiocarbamate
 
-Gemüse
+85
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Metolachlor
+"
+"
+"
+"
+
+H
+H
+H
+H
+H
+
+0.1
+0.1
+0.05
+0.05
+0.05
+
+inkl. S-Metolachlor
+"
+"
+"
+"
+
+"
+Metosulam
+Metoxuron
+"
+"
+"
+Metrafenone
+
+H
+H
+H
+H
+H
+H
+F
+
+"
+"
+"
+"
+"
+"
+"
+Metribuzin
+"
+"
+"
+"
+"
+"
+Metsulfuron-methyl
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+H
+
+"
+Mevinphos
+"
+
+H
+I
+I
+
 Ölsaaten
 Tee
 Gemüse
@@ -16177,7 +16250,15 @@ Getreide
 Karotten
 Trauben
 Wein
+Dinkel (Triticum
+spelta)
+Gerste
+Hafer
 Trauben
+Triticale
+Weizen
+Roggen
+Getreide
 Karotten
 Kartoffeln
 Tomaten
@@ -16185,13 +16266,34 @@ Getreide
 Ackerbohnen
 Erbsen
 Sojabohnen
+Ölsaaten
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Beerenobst
+Gemüse
+
+0.05
+0.1
+0.1
+
+I
+I
+
+Kernobst
+Steinobst
 
 0.1
 0.1
-0.1
-0.05
-0.05
-0.05
+
+"
+"
+
+86
+
 0.05
 0.01
 0.05
@@ -16199,6 +16301,13 @@ Sojabohnen
 0.05
 0.05
 0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.1
+0.05
 0.1
 0.1
 0.1
@@ -16206,15 +16315,24 @@ Sojabohnen
 0.02
 0.02
 0.02
+0.1
+0.1
+0.05
+0.05
+0.05
 
-inkl. S-Metolachlor
+5
+
+6
+
 "
-"
-"
-"
-"
+
+übriges
 
 ausgenommen Mais
+
+ausgenommen
+Kartoffeln
 
 817.021.23
 
@@ -16224,47 +16342,33 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Metsulfuron-methyl
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-
-0.1
-0.1
-0.05
-0.05
-0.05
-
-"
 Mevinphos
 "
+"
 
-H
 I
 I
+I
 
-"
-"
-"
-"
-"
+0.02
+0.01
+0.01
+
 "
 "
 "
@@ -16273,12 +16377,29 @@ Milbemectin
 I
 I
 I
-I
-I
-I
-I
-I
 I/A
+
+Tee
+Getreide
+Hülsenfrüchte
+getrocknet
+Kartoffeln
+Obst
+Ölsaaten
+Hartschalenobst
+Ölsaaten
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+
+0.1
+0.1
+0.05
+0.05
+0.05
 
 "
 "
@@ -16311,61 +16432,36 @@ H
 Myclobutanil
 "
 "
+"
+
+F
+F
+F
+F
+
+"
+"
+"
 
 F
 F
 F
 
-3
+"
+"
 
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Beerenobst
-Gemüse
+F
+F
 
-4
+"
 
-6
+F
 
-0.05
-0.1
-0.1
+"
+"
 
-Kernobst
-Steinobst
-Tee
-Getreide
-Hülsenfrüchte
-getrocknet
-Kartoffeln
-Obst
-Ölsaaten
-Hartschalenobst
-
-0.1
-0.1
-0.02
-0.01
-0.01
-
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-
-0.1
-0.1
-0.05
-0.05
-0.05
+F
+F
 
 Getreide
 Zitrusfrüchte
@@ -16375,21 +16471,20 @@ pflanzliche Lebensmittel
 Nüsslisalat
 Zitrusfrüchte
 Bananen
+Beerenobst
 
 5
-
-Bemerkungen
-
-ausgenommen
-Kartoffeln
 
 0.01
 0.01
 0.01
 0.1
 
+6
+Bemerkungen
+
 übriges
-Summe Milbemycin-A4 und 8,9ZMilbemycin-A4
+Summe MilbemycinA4 und 8,9ZMilbemycin-A4
 "
 "
 "
@@ -16400,19 +16495,43 @@ Summe Milbemycin-A4 und 8,9ZMilbemycin-A4
 
 übriges; Summe
 Milbemycin-A4 und
-8,9Z-MilbemycinA4
+8,9Z-Milbemycin-A4
 
 0.05
 0.2
 0.1
 0.1
 0.05
-
-ausgenommen Tee
-
 5
 3
 2
+1
+
+ausgenommen Tee
+
+ausgenommen
+Wildbeeren
+
+Kirschen
+1
+Artischocken
+0.5
+Gemüsepaprika
+0.5
+(Peperoni)
+Kernobst
+0.5
+Pfirsiche (inkl.
+0.5
+Nektarinen und andere
+Hybriden)
+0.5
+Pflaumen (inkl.
+Zwetschgen)
+0.3
+Aprikosen
+Auberginen
+0.3
 
 87
 
@@ -16424,206 +16543,152 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-3
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
-
-Bemerkungen
 
 Myclobutanil
 
 F
 
-Beerenobst
+F
+R
 
-1
-
-ausgenommen
-Wildbeeren
-
-"
-"
-"
-
-F
-F
-F
-
-1
-0.5
-0.5
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
+Bohnen frisch, mit
+0.3
+Hülsen
+Tomaten
+0.3
+Cucurbitaceae mit
+0.2
+ungeniessbarer Schale
+Karotten
+0.2
+Meerrettich
+0.2
+Pastinaken
+0.2
+Petersilienwurzel
+0.2
+Einlegegurken
+0.1
+Gurken
+0.1
+Zucchini und Zucchetti 0.1
+Hartschalenobst
+0.05
+Ölsaaten
+0.05
+Tee
+0.05
+Gemüse
 0.02
+Getreide
+0.02
+Hülsenfrüchte
+0.02
+getrocknet
+Obst
+0.02
+Kernobst
 0.1
+
+R
+R
+
+Kirschen
+Kernobst
+
+H
+H
+H
+H
+H
+H
+H
+I
+I
+I
+I
+H
+H
+H
+
+Bohnen
 0.1
+Erdbeeren
 0.1
+Kohlarten
+0.1
+Rapssaat
+0.1
+Getreide
+0.05
+Kartoffeln
+0.05
+Mais
+0.01
+Beerenobst
+0.5
+Gemüse
+0.5
+Kernobst
+0.5
+Steinobst
+0.5
+Ölsaaten
+Tee
+Lebensmittel allgemein
+
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 
 "
 Naphthylacetamid,
-alpha-
-
-F
-R
-
-Kirschen
-Artischocken
-Gemüsepaprika
-(Peperoni)
-Kernobst
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Pflaumen (inkl.
-Zwetschgen)
-Aprikosen
-Auberginen
-Bohnen frisch, mit
-Hülsen
-Tomaten
-Cucurbitaceae mit
-ungeniessbarer Schale
-Karotten
-Meerrettich
-Pastinaken
-Petersilienwurzel
-Einlegegurken
-Gurken
-Zucchini und Zucchetti
-Hartschalenobst
-Ölsaaten
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Kernobst
-
+alpha"
 "
-Naphthylessigsäure,
-alpha-
-
-R
-R
-
-Kirschen
-Kernobst
-
-88
-
-4
-
-5
-
-6
-
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-
-übriges
-
-übriges
-allein oder zusammen mit alphaNaphthylessigsäure
-"
-allein oder zusammen mit alphaNaphthylacetamid
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Napropamid
 "
 "
@@ -16638,37 +16703,155 @@ Nikotin
 Nitrofen
 "
 "
+
+88
+
+5
+
+6
+Bemerkungen
+
+übriges
+
+übriges
+allein oder zusammen
+mit alpha-Naphthylessigsäure
 "
-
-H
-H
-H
-H
-H
-H
-H
-I
-I
-I
-I
-H
-H
-H
-H
+allein oder zusammen
+mit alpha-Naphthylacetamid
 
 0.1
 0.1
-0.1
-0.1
-0.05
-0.05
+
+0.02
+0.02
 0.01
-0.5
-0.5
-0.5
-0.5
+
+übrige
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Nitrofen
+
+H
 
 "
+
+H
+F
+I
+I
+I
+I
+I
+F
+F
+F
+I
+I
+I
+I
+I
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Kernobst
+0.3
+Blumenkohl
+0.5
+Brokkoli
+0.5
+Kopfkohle
+0.5
+Kernobst
+0.3
+Kartoffeln
+0.01
+Trauben
+0.3
+Wein
+0.3
+Kartoffeln
+0.05
+Artischocken
+Kirschen
+Spinat
+Treibzichorien
+Gemüse
+
+0.4
+0.4
+0.4
+0.4
+0.2
+
+I
+
+Obst
+
+0.2
+
+I
+I
+I
+I
+I
+I
+I
+I
+
+Beerenobst
+0.1
+Lauch
+0.1
+Tee
+0.1
+Wurzelgemüse
+0.1
+Zwiebeln
+0.1
+Olivenöl, nativ
+0.05
+Zuckerrüben
+0.05
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Zitrusfrüchte
+12
+Getreide
+0.05
+Ackerbohnen
+0.01
+Erbsen
+0.01
+
 Nitrothal-isopropyl
 Novaluron
 "
@@ -16685,103 +16868,49 @@ Omethoat
 "
 
 "
+"
+"
+"
+"
+"
+Omethoat
+"
+"
 
-3
-
-F
-I
-I
-I
-I
-I
-F
-F
-F
-I
-I
-I
-I
-I
-
-Bohnen
-Erdbeeren
-Kohlarten
-Rapssaat
-Getreide
-Kartoffeln
-Mais
-Beerenobst
-Gemüse
-Kernobst
-Steinobst
-Ölsaaten
-Tee
-Lebensmittel allgemein
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Kernobst
-Blumenkohl
-Brokkoli
-Kopfkohle
-Kernobst
-Kartoffeln
-Trauben
-Wein
-Kartoffeln
-Artischocken
-Kirschen
-Spinat
-Treibzichorien
-Gemüse
+"
+o-Phenylphenol
+Orbencarb
+"
+"
 
 I
-
-Obst
-
+F/V
+H
+H
 H
 
-4
-
 5
+
+0.003
+
+0.003
+
+0.003
+
+0.003
 
 6
 Bemerkungen
 
-0.02
-0.02
-0.01 übrige
-0.003 bezogen auf essfertige Zubereitung
-0.003
-
+bezogen auf essfertige Zubereitung
 "
 
-0.3
-0.5
-0.5
-0.5
-0.3
-0.01
-0.3
-0.3
-0.05
-0.4
-0.4
-0.4
-0.4
-0.2
+ausgenommen Artischocken, Kartoffeln,
+Lauch, Spinat, Treibzichorien, Wurzelgemüse, Zwiebeln
+ausgenommen Beerenobst, Kirschen
 
-0.2
-
-ausgenommen
-Artischocken,
-Kartoffeln, Lauch,
-Spinat, Treibzichorien, Wurzelgemüse, Zwiebeln
-ausgenommen
-Beerenobst,
-Kirschen
+bezogen auf essfertige Zubereitung
+"
 
 89
 
@@ -16793,48 +16922,22 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Omethoat
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-
-"
-o-Phenylphenol
 Orbencarb
-"
-"
-"
 "
 "
 Oryzalin
@@ -16854,109 +16957,152 @@ Oxamyl
 "
 "
 "
+
+H
+H
+H
+H
+H
+H
+H
+H
+F
+F
+F
+F
+F
+F
+F
+F
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+
+Karotten
+0.01
+Kartoffeln
+0.01
+Sojabohnen
+0.01
+Beerenobst
+0.01
+Grünspargel
+0.01
+Kernobst
+0.01
+Steinobst
+0.01
+Sonnenblumenkerne 0.01
+Trauben
+1
+Wein
+0.75
+Salat
+0.5
+Spinat
+0.1
+Tomaten
+0.1
+Zwiebeln
+0.1
+Himbeeren
+0.05
+Kartoffeln
+0.05
+Zucchini und Zucchetti 0.03
+Auberginen
+0.02
+0.02
+Einlegegurken
+Gemüsepaprika
+0.02
+(Peperoni)
+Gurken
+0.02
+Mandarinen
+0.02
+Ölsaaten
+0.02
+Tee
+0.02
+Tomaten
+0.02
+Gemüse
+0.01
+Getreide
+0.01
+Hülsenfrüchte
+0.01
+getrocknet
+Obst
+0.01
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+I/A/N
+
+"
+
+I/A/N
+
+Oxasulfuron
+H
+Oxydemeton-methyl I
+
+"
 "
 "
 
 90
 
-3
-
-Beerenobst
-Lauch
-Tee
-Wurzelgemüse
-Zwiebeln
-Olivenöl, nativ
-Zuckerrüben
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
 I
-Säuglingsanfangs- und
-Folgenahrung
-F/V Zitrusfrüchte
-H
-Getreide
-H
-Ackerbohnen
-H
-Erbsen
-H
-Karotten
-H
-Kartoffeln
-H
-Sojabohnen
-H
-Beerenobst
-H
-Grünspargel
-H
-Kernobst
-H
-Steinobst
-H
-Sonnenblumenkerne
-F
-Trauben
-F
-Wein
-F
-Salat
-F
-Spinat
-F
-Tomaten
-F
-Zwiebeln
-F
-Himbeeren
-F
-Kartoffeln
-I/A/N Zucchini und Zucchetti
-I/A/N Auberginen
-I/A/N Einlegegurken
-I/A/N Gemüsepaprika
-(Peperoni)
-I/A/N Gurken
-I/A/N Mandarinen
+I
+I
 
-4
+Sojabohnen
+Gerste
+
+Hafer
+Kohlrabi
+Kopfkohle
 
 5
 
 6
 Bemerkungen
 
-0.003 bezogen auf essfertige Zubereitung
-0.003
-12
-0.05
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-1
-0.75
-0.5
-0.1
-0.1
-0.1
-0.05
-0.05
-0.03
-0.02
-0.02
-0.02
-0.02
-0.02
+übriges
 
+ausgenommen
+Mandarinen
+
+0.02
+0.1
+
+0.1
+0.05
+0.05
+
+Summe von Oxydemeton-methyl und
+Demeton-S-methylsulfon, berechnet als
+Oxydemeton-methyl
+"
+"
 "
 
 817.021.23
@@ -16967,65 +17113,24 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Oxamyl
-"
-"
-"
-"
-"
+Bemerkungen
 
-I/A/N Ölsaaten
-I/A/N Tee
-I/A/N Tomaten
-I/A/N Gemüse
-I/A/N Getreide
-I/A/N Hülsenfrüchte
-getrocknet
-I/A/N Obst
-
-0.02
-0.02
-0.02
-0.01
-0.01
-0.01
-
-"
-Oxasulfuron
 Oxydemeton-methyl
-
-3
-
-4
-
-5
-
-6
-
-übriges
-
-0.01
-
-H
-I
-
-Sojabohnen
-Gerste
-
-"
-"
-"
-"
 "
 "
 "
@@ -17036,13 +17141,7 @@ I
 I
 I
 I
-I
-I
-I
 
-Hafer
-Kohlrabi
-Kopfkohle
 Ölsaaten
 Rosenkohl
 Salat
@@ -17053,8 +17152,6 @@ Gemüse
 0.05
 0.05
 0.05
-0.05
-0.05
 0.02
 
 "
@@ -17075,96 +17172,68 @@ getrocknet
 0.02
 
 "
+"
 
+I
 I
 
 Obst
-
 0.02
-
-Bemerkungen
-
-ausgenommen
-Mandarinen
-
-0.02
-0.1
-
-0.1
-
-Summe von Oxydemeton-methyl und
-Demeton-S-methylsulfon, berechnet als
-Oxydemeton-methyl
-"
-"
-"
-"
-"
-"
-"
-ausgenommen
-Kohlrabi, Kopfkohle, Rosenkohl,
-Salat; Summe von
-Oxydemeton-methyl
-und Demeton-Smethyl-sulfon,
-berechnet als
-Oxydemeton-methyl
-ausgenommen
-Gerste, Hafer;
-Summe von Oxydemeton-methyl und
-Demeton-S-methylsulfon, berechnet als
-Oxydemeton-methyl
-Summe von Oxydemeton-methyl und
-Demeton-S-methylsulfon, berechnet als
-Oxydemeton-methyl
-"
-
-91
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Oxydemeton-methyl
-
-I
-
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
+
+"
 
 I
 
 Säuglingsanfangs- und
 Folgenahrung
 Obst
+0.01
 Zwiebeln
+0.01
 Äpfel
+0.3
 Tee
+0.05
 Gemüse
+0.02
 Hülsenfrüchte
+0.02
 getrocknet
 Obst
+0.02
 Ölsaaten
+0.02
 Tee
+0.1
 Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Erbsen getrocknet
+0.05
 
 "
+"
+"
+"
+ausgenommen
+Kohlrabi, Kopfkohle,
+Rosenkohl, Salat;
+Summe von Oxydemeton-methyl und
+Demeton-S-methylsulfon, berechnet als
+Oxydemeton-methyl
+ausgenommen Gerste,
+Hafer; Summe von
+Oxydemeton-methyl
+und Demeton-Smethyl-sulfon,
+berechnet als Oxydemeton-methyl
+Summe von Oxydemeton-methyl und
+Demeton-S-methylsulfon, berechnet als
+Oxydemeton-methyl
+"
+bezogen auf essfertige Zubereitung; Summe von Oxydemetonmethyl, Demeton-SMethyl und DemetonS-methylsulfon;
+berechnet als Demeton-S-methyl
+"
+
 Oxyfluorfen
 "
 Paclobutrazol
@@ -17183,15 +17252,56 @@ H
 "
 Parathion
 "
-"
-"
 
 H
 H
 I
 I
+
+5
+
+0.006
+
+0.006
+
+6
+
+inkl. Paraoxon
+"
+
+91
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Parathion
+"
+
 I
 I
+
+0.05
+0.05
 
 "
 "
@@ -17201,19 +17311,28 @@ I
 I
 I
 
-3
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Erbsen getrocknet
 
-4
-
-0.02
-0.02
-0.1
-0.05
-0.05
-0.05
 0.05
 0.05
 0.2
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
 
 Trauben
 Ölsaaten
@@ -17239,160 +17358,37 @@ Obst
 F
 F
 
+0.5
+0.5
+
+Penconazol
+"
+"
+"
+
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
 Erdbeeren
 Johannisbeeren (rot,
 schwarz und weiss)
 Artischocken
-
-0.5
-0.5
-
-92
-
-F
-
-Bemerkungen
-
-0.01
-0.01
-0.3
-0.05
-0.02
-0.02
-
-I
-I
-I
-I
-I
-
-"
-
-6
-
-0.006 bezogen auf essfertige Zubereitung;
-Summe von Oxydemeton-methyl,
-Demeton-S-Methyl
-und Demeton-Smethylsulfon;
-berechnet als
-Demeton-S-methyl
-0.006
-"
-
-"
-"
-"
-"
-"
-
-Penconazol
-"
-
-5
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.2
-
-inkl. Paraoxon
-"
-"
-"
-"
-"
-inkl. Paraoxonmethyl
-"
-"
-"
-"
-ausgenommen
-Erbsen; inkl. Paraoxon-methyl
-ausgenommen
-Trauben; inkl.
-Paraoxon-methyl
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Penconazol
-
-F
-
-0.2
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Pencycuron
-Pendimethalin
-"
-"
-"
-"
-"
-"
-"
-"
-Permethrin
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-3
-
-4
-
-F
-F
-F
-F
-
 Gemüsepaprika
 (Peperoni)
 Kernobst
 Trauben
 Auberginen
 Beerenobst
-
-0.2
-0.2
-0.1
-0.1
 
 F
 F
@@ -17427,35 +17423,112 @@ Knollengemüse
 H
 H
 H
-H
 
 Wurzelgemüse
 Gemüse
 Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Getreide
-Küchenkräuter frisch
-Rhabarber
-Salat
-Stangensellerie
-Tee
-Erdbeeren
-Kernobst
-Kiwi-Früchte
-Kohlarten
-Spargel
-Spinat
-Steinobst
-Trauben
-Auberginen
 
 0.2
 0.05
 0.05
-0.05
+
+"
+"
+"
+"
+"
+Pencycuron
+Pendimethalin
+"
+"
+"
+"
+"
+
+92
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+inkl. Paraoxonmethyl
+"
+"
+"
+"
+ausgenommen
+Erbsen; inkl. Paraoxon-methyl
+ausgenommen
+Trauben; inkl. Paraoxon-methyl
+
+0.2
+0.2
+0.2
+0.2
+0.1
+0.1
+
+ausgenommen
+Erdbeeren, Johannisbeeren, Trauben
+
+übriges
+
+ausgenommen
+Kartoffeln
+übriges
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Pendimethalin
+
+H
+
+"
+"
+Permethrin
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
 H
 H
@@ -17474,38 +17547,117 @@ I
 I
 I
 I
+I
+I
+I
 
+Hülsenfrüchte
 0.05
+getrocknet
+Obst
 0.05
+Ölsaaten
+0.05
+Getreide
 2
+Küchenkräuter frisch 2
+Rhabarber
 2
+Salat
 2
+Stangensellerie
 2
+Tee
 2
-2
+Erdbeeren
+1
+Kernobst
+1
+Kiwi-Früchte
+1
+Kohlarten
+1
+Spargel
 1
 1
+Spinat
+Steinobst
 1
+Trauben
 1
-1
-1
-1
-1
+Auberginen
 0.5
+Bohnen
+0.5
+Cucurbitaceae
+0.5
+Gemüsepaprika
+0.5
+(Peperoni)
+Lauch
+0.5
+nicht näher bezeichnete 0.5
+Lebensmittel
+Tomaten
+0.5
+Zitrusfrüchte
+0.5
+Mais
+0.2
+Eier
+0.05
+Kartoffeln
+0.05
+Milch
+0.05
+Tee
+0.02
+Gemüse
+0.01
+Getreide
+0.01
+Hülsenfrüchte
+0.01
+getrocknet
+Obst
+0.01
+Ölsaaten
+0.01
+
+"
+"
+"
+"
+"
+"
+"
+"
+Pethoxamid
+"
+"
+"
+"
+"
+
+I
+I/V
+I
+I
+I
+I
+I
+I
+H
+H
+H
+H
+H
+H
 
 5
 
 6
 Bemerkungen
-
-ausgenommen
-Erdbeeren, Johannisbeeren, Trauben
-
-übriges
-
-ausgenommen
-Kartoffeln
-übriges
 
 ausgenommen Mais
 
@@ -17519,58 +17671,21 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Permethrin
-"
-"
-
-I
-I
-I
-
-0.5
-0.5
-0.5
-
-"
-"
-
-I
-I/V
-
-"
-"
-"
-"
-"
-"
-Pethoxamid
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-H
-H
-H
-H
-
-"
-"
 Phenmedipham
 "
 "
@@ -17592,42 +17707,7 @@ H
 H
 H
 H
-H
-H
 
-"
-"
-
-H
-H
-
-"
-Phenthoat
-
-94
-
-3
-
-Bohnen
-Cucurbitaceae
-Gemüsepaprika
-(Peperoni)
-Lauch
-nicht näher bezeichnete
-Lebensmittel
-Tomaten
-Zitrusfrüchte
-Mais
-Eier
-Kartoffeln
-Milch
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
 Küchenkräuter frisch
 Spinat
 Stielmangold
@@ -17639,27 +17719,6 @@ Tee
 Zuckerrüben
 Gemüse
 
-4
-
-5
-
-6
-Bemerkungen
-
-0.5
-0.5
-0.5
-0.5
-0.2
-0.05
-0.05
-0.05
-0.02
-0.01
-0.01
-0.01
-0.01
-0.01
 7
 0.5
 0.5
@@ -17671,8 +17730,16 @@ Bemerkungen
 0.1
 0.05
 
+"
+"
+
+H
+H
+
 0.05
 0.05
+
+"
 
 H
 
@@ -17682,48 +17749,12 @@ getrocknet
 Obst
 
 I
-
-Milch
-
-0.05
-
-0.05
-
-ausgenommen
-Artischocken,
-Küchenkräuter
-frisch, Randen,
-Spinat, Stielmangold
-
-ausgenommen
-Erdbeeren
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Phorat
-
 I
 
+Milch
 Erdnüsse
 
+0.05
 0.1
 
 "
@@ -17737,15 +17768,6 @@ pflanzliche Lebensmittel
 
 0.1
 0.05
-
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Phorat
-"
-ausgenommen
-Erdnüsse, Tee; inkl.
-O-Analog, Sulfoxid
-und Sulfon, berechnet als Phorat
 
 Phosalon
 "
@@ -17779,40 +17801,94 @@ Obst
 "
 "
 "
-"
-"
-"
 
 I
 I
 I
 I
 I
-I
-I
-I/V
 
 Getreide
 Kartoffeln
 Oliven
 Rapssaat
 Speisepilze
-Wurzelgemüse
-Milch
-nicht näher bezeichnete
+
+Phenthoat
+Phorat
+
+94
+
+5
+
+Bemerkungen
+
+ausgenommen
+Artischocken,
+Küchenkräuter frisch,
+Randen, Spinat,
+Stielmangold
+
+0.05
+
+ausgenommen
+Erdbeeren
+inkl. O-Analog,
+Sulfoxid und Sulfon,
+berechnet als Phorat
+"
+ausgenommen
+Erdnüsse, Tee; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet
+als Phorat
+
+1
+
+0.1
+0.1
+0.1
+0.1
+0.1
+
+6
+
+ausgenommen
+Kartoffeln, Speisepilze, Wurzelgemüse
+ausgenommen
+Kernobst, Oliven,
+Pfirsiche
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
 Lebensmittel
-Zitrusfrüchte
-Kernobst
-Erbsen
-Kartoffeln
-Tee
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Phosalon
+"
+"
+
+I
+I
+I/V
 
 Phosmet
 "
@@ -17837,44 +17913,54 @@ I
 "
 "
 Phosphit
+Phosphonsäure
+"
+"
 
 I
 I
 F
+F
+F
+F
 
-3
+Wurzelgemüse
+0.1
+Milch
+0.03
+nicht näher bezeichnete 0.03
+Lebensmittel
+Zitrusfrüchte
+Kernobst
+1
+Erbsen
+0.1
+Kartoffeln
+0.1
+Tee
+0.1
+Tee
+0.02
+Gemüse
+0.01
+Getreide
+0.01
+Hülsenfrüchte
+0.01
+getrocknet
+Obst
+0.01
+Ölsaaten
+0.01
 
-4
+Phosphorwasserstoff V
 
 5
 
-6
-
-1
-
-ausgenommen
-Kartoffeln, Speisepilze, Wurzelgemüse
-ausgenommen
-Kernobst, Oliven,
-Pfirsiche
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.03
-0.03
 3
-1
-0.1
-0.1
-0.1
-0.02
-0.01
-0.01
-0.01
+
+6
+Bemerkungen
 
 inkl. O-Analog
 "
@@ -17882,47 +17968,12 @@ inkl. O-Analog
 "
 "
 
-0.01
-0.01
 s. Phosphonsäure
-
-95
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Phosphonsäure
-"
-"
-
-F
-F
-F
-
 Wein
 Trauben
 
 100
 50
-
-Phosphorwasserstoff
-
-V
 
 Getreide
 
@@ -17992,6 +18043,53 @@ Getreide
 
 0.05
 
+s. auch FosetylAluminium
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+"
+"
+"
+"
+"
+getrocknet; zum
+Zeitpunkt der Abgabe
+an den Konsumenten
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+"
+
+ausgenommen Gerste,
+Hafer
+als Metabolit M2
+bestimmt
+
+95
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 Piperonylbutoxid
 "
 "
@@ -18018,106 +18116,47 @@ S
 S
 S/V
 
-Getreide
-Hartschalenobst
-Ölsaaten
-Trockengemüse
-Trockenobst
-Kräutertee
-Tee
-Getreideprodukte
-Beerenobst
-Gemüse
-Kernobst
-nicht näher bezeichnete
-Lebensmittel
-Steinobst
-Milch
-
-20
-8
-8
-8
-8
-3
-3
-2
-0.5
-0.5
-0.5
-0.5
-
 "
 "
-
-96
-
-S
-S
-
-3
-
-4
-
-0.5
-0.02
-
-5
-
-6
-Bemerkungen
-
-s. auch FosetylAluminium
-zum Zeitpunkt der
-Abgabe an den
-Konsumenten
-"
-"
-"
-"
-"
-getrocknet; zum
-Zeitpunkt der
-Abgabe an den
-Konsumenten
-zum Zeitpunkt der
-Abgabe an den
-Konsumenten
-"
-
-ausgenommen
-Gerste, Hafer
-als Metabolit M2
-bestimmt
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Pirimicarb
 "
 
+S
+S
 I
 I
 
+Getreide
+20
+Hartschalenobst
+8
+Ölsaaten
+8
+Trockengemüse
+8
+Trockenobst
+8
+Kräutertee
+3
+Tee
+3
+Getreideprodukte
+2
 Beerenobst
+0.5
 Gemüse
-
+0.5
+Kernobst
+0.5
+nicht näher bezeichnete 0.5
+Lebensmittel
+Steinobst
+0.5
+Milch
+0.02
+Beerenobst
 1
+Gemüse
 1
 
 "
@@ -18154,6 +18193,18 @@ I/V
 I/V
 I
 
+"
+"
+"
+"
+
+96
+
+I/V
+I
+I
+I/V
+
 Kernobst
 Steinobst
 Ackerbohnen
@@ -18176,6 +18227,14 @@ Melonen
 Tomaten
 Zitrusfrüchte
 
+5
+
+6
+Bemerkungen
+
+ausgenommen
+Erbsen, Speisepilze
+
 1
 1
 0.01
@@ -18192,21 +18251,50 @@ Zitrusfrüchte
 1
 1
 1
+1
+1
+1
+1
 
-Getreideprodukte
-Gurken
-Fleisch
-Gemüse
-Hülsenfrüchte
-getrocknet
-Milch
-Obst
-Ölsaaten
-Tee
-Zitrusfrüchte
-Ananas
-Avocados
-Küchenkräuter frisch
+ausgenommen
+Mandarinen
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Pirimiphos-methyl
+"
+"
+"
+"
+
+I/V
+I
+I/V
+I
+I/V
 
 0.5
 0.1
@@ -18218,97 +18306,11 @@ Küchenkräuter frisch
 "
 "
 "
-
-I/V
-I
-I
-I/V
-
-"
-"
-"
-"
-"
-
-I/V
-I
-I/V
-I
-I/V
-
-"
-"
-"
-"
 Prochloraz
 "
 "
 "
-
-I/V
-I
-I
-I/V
-F
-F
-F
-F
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Erbsen, Speisepilze
-
-1
-1
-1
-1
-
-ausgenommen
-Mandarinen
-
-übriges
-
-0.05
-0.05
-0.05
-0.05
-
-übriges
-
-10
-5
-5
-5
-
-97
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Prochloraz
+"
 "
 "
 "
@@ -18333,8 +18335,14 @@ Prochloraz
 Procymidon
 "
 "
-"
 
+I/V
+I
+I
+I/V
+F
+F
+F
 F
 F
 F
@@ -18362,6 +18370,20 @@ F
 F
 F
 
+Getreideprodukte
+Gurken
+Fleisch
+Gemüse
+Hülsenfrüchte
+getrocknet
+Milch
+Obst
+Ölsaaten
+Tee
+Zitrusfrüchte
+Ananas
+Avocados
+Küchenkräuter frisch
 Mangos
 Papayas
 Salat
@@ -18387,9 +18409,84 @@ Obst
 Himbeeren
 Erdbeeren
 Kiwi-Früchte
+
+6
+Bemerkungen
+
+übriges
+
+0.05
+0.05
+0.05
+0.05
+
+übriges
+
+10
+5
+5
+5
+5
+5
+5
+5
+2
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
+0.3
+0.2
+0.2
+0.1
+0.05
+0.05
+0.05
+
+übriges
+"
+"
+10
+5
+5
+
+97
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Procymidon
+
+F
+
 Salat
 
-5
 5
 
 "
@@ -18424,95 +18521,13 @@ Steinobst
 "
 "
 "
-
-F
-F
-F
-F
-
-Tomaten
-Treibzichorien
-Birnen
-Cucurbitaceae
-
-2
-2
-
-98
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-5
-5
-2
-1
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.2
-0.2
-0.1
-0.05
-0.05
-0.05
-
-übriges
 "
-"
-10
-5
-5
-5
-
-ausgenommen
-Treibzichorien
-
-2
-2
-
-1
-1
-
-ausgenommen
-Kirschen
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Procymidon
 
 F
-
-1
+F
+F
+F
+F
 
 "
 "
@@ -18552,44 +18567,20 @@ Prohexadion
 F
 R
 
-Prohexadion-Calcium
+Prohexadion-Calcium R
 Propachlor
-Propamocarb
-"
-"
-"
-"
-"
-"
-"
-
-R
 H
+Propamocarb
 F
-F
-F
-F
-F
-F
-F
-F
-
 "
-"
-"
-
-F
-F
 F
 
-"
-"
+98
 
-F
-F
-
-3
-
+Tomaten
+Treibzichorien
+Birnen
+Cucurbitaceae
 Erbsen frisch, mit
 Hülsen
 Rapssaat
@@ -18604,33 +18595,25 @@ Tee
 Hartschalenobst
 Ölsaaten
 
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Kernobst
+5
 
-Getreide
-Gemüse
-Spinat
-Salat
-Rettich
-Frühlingszwiebeln
-Lauch
-Blumenkohl
-Brokkoli
-Cucurbitaceae mit
-ungeniessbarer Schale
-Kopfkohl
-Tomaten
-Cucurbitaceae mit
-geniessbarer Schale
-Radieschen
-Gemüse
+6
+Bemerkungen
 
-4
+ausgenommen
+Treibzichorien
 
+2
+2
+
+ausgenommen
+Kirschen
+
+2
+2
+1
+1
+1
 1
 1
 1
@@ -18642,86 +18625,143 @@ Gemüse
 0.05
 0.05
 
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Kernobst
+
 0.02
 0.02
 0.02
 0.02
 0.05
 
-5
+Getreide
+Gemüse
+Küchenkräuter frisch
+Spinat
 
-6
-Bemerkungen
+0.2
+0.05
+30
+30
 
 mit Schale
 
 ausgenommen
 Rapssaat, Sojabohnen, Sonnenblumenkerne
 übriges
-ausgenommen
-Erbsen
+ausgenommen Erbsen
 übriges
 Prohexadion und
 seine Salze, ausgedrückt als Prohexadion
 
-0.2
-0.05
-30
-15
-10
-5
-5
-2
-2
-2
-2
-2
-1.5
-1
-0.2
-
-übriges
-
-99
-
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
 2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
 
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Propamocarb
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+Salat
+15
+Auberginen
+10
+Rettich
+10
+Frühlingszwiebeln
+5
+Lauch
+5
+Blumenkohl
+2
+Brokkoli
+2
+Cucurbitaceae mit
+2
+ungeniessbarer Schale
+2
+Kopfkohl
+Tomaten
+2
+Cucurbitaceae mit
+1.5
+geniessbarer Schale
+Radieschen
+1
+Gemüse
+0.2
+Spinat
+0.2
+Beerenobst
+0.05
+Gemüse
+0.05
+Kernobst
+0.05
+Rapssaat
+0.05
+Sonnenblumenkerne 0.05
+Steinobst
+0.05
+Zuckerrüben
+0.05
+Tee
+5
+Trauben
+3
+Beerenobst
+1.5
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
 Propaquizafop
 "
 "
-
-H
-H
-H
-
-Spinat
-Beerenobst
-Gemüse
-
-0.2
-0.05
-0.05
-
 "
 "
 "
@@ -18731,6 +18771,11 @@ Propargit
 "
 "
 
+F
+F
+H
+H
+H
 H
 H
 H
@@ -18739,24 +18784,6 @@ H
 A
 A
 A
-
-Kernobst
-Rapssaat
-Sonnenblumenkerne
-Steinobst
-Zuckerrüben
-Tee
-Trauben
-Beerenobst
-
-0.05
-0.05
-0.05
-0.05
-0.05
-5
-3
-1.5
 
 "
 "
@@ -18767,10 +18794,6 @@ A
 A
 A
 I/V
-
-1.5
-1.5
-0.5
 
 "
 Propham
@@ -18784,58 +18807,117 @@ Propiconazol
 "
 "
 "
-"
 
 F
-F
-F
-F
-F
-
-"
-"
-"
-
 F
 F
 F
 
 Kernobst
+1.5
 Steinobst
+1.5
 Gemüse
+0.5
 nicht näher bezeichnete
 Lebensmittel
 Milch
+0.005
 Tee
-pflanzliche Lebensmittel
+0.1
+pflanzliche Lebens0.05
+mittel
 Aprikosen
+0.2
 Erdnüsse
+0.2
 Gerste
+0.2
 Hafer
-Pfirsiche (inkl.
-Nektarinen und andere
+0.2
+
+5
+
+6
+Bemerkungen
+
+übriges
+
+ausgenommen Spinat
+
+ausgenommen
+Trauben
+
+0.1
+
+ausgenommen Tee
+
+99
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Propiconazol
+
+F
+
+"
+"
+"
+
+F
+F
+F
+
+Pfirsiche (inkl. Nekta- 0.2
+rinen und andere
 Hybriden)
 Bananen
+0.1
 Lauch
+0.1
 Ölsaaten
+0.1
 
 "
 "
+"
 
+F
 F
 F
 
 Tee
 Gemüse
+Getreide
 
 0.1
+0.05
 0.05
 
 "
 
 F
-
-Getreide
 
 0.05
 
@@ -18845,80 +18927,7 @@ F
 
 Hülsenfrüchte
 getrocknet
-
-0.05
-
-100
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Spinat
-
-ausgenommen
-Trauben
-
-0.1
-0.005
-0.1
-0.05
-
-ausgenommen Tee
-
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-
-ausgenommen
-Erdnüsse
-ausgenommen
-Lauch
-ausgenommen
-Gerste, Hafer
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-4
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Propiconazol
-
-F
-
 Obst
-
-0.05
-
-ausgenommen
-Aprikosen,
-Bananen, Pfirsiche
 
 "
 Propineb
@@ -18980,18 +18989,6 @@ Kartoffeln
 Tee
 Gemüse
 
-1
-1
-1
-0.3
-0.3
-0.3
-0.3
-0.2
-0.1
-0.1
-0.05
-
 "
 
 F
@@ -19014,13 +19011,94 @@ Hülsenfrüchte
 getrocknet
 Obst
 
+100
+
+0.05
+
+1
+1
+1
+0.3
+0.3
+0.3
+0.3
+0.2
+0.1
+0.1
+0.05
+
+0.05
+
+5
+
+6
+Bemerkungen
+
+ausgenommen
+Erdnüsse
+ausgenommen Lauch
+ausgenommen Gerste,
+Hafer
+
+ausgenommen
+Aprikosen,
+Bananen, Pfirsiche
+ausgedrückt als
+Propilendiamin
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+übriges; ausgedrückt
+als Propilendiamin
+ausgedrückt als
+Propilendiamin
+"
+übriges; ausgedrückt
+als Propilendiamin
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Propineb
 
 F
 
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
+
+0.006
 
 "
 
@@ -19029,8 +19107,11 @@ F
 Säuglingsanfangs- und
 Folgenahrung
 
+0.006
+
 "
 Propoxur
+"
 "
 "
 "
@@ -19046,81 +19127,7 @@ I
 I
 I
 I
-
-0.05
-
-5
-
-6
-
-ausgedrückt als
-Propilendiamin
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-übriges; ausgedrückt
-als Propilendiamin
-ausgedrückt als
-Propilendiamin
-"
-übriges; ausgedrückt
-als Propilendiamin
-0.006 bezogen auf essfertige Zubereitung;
-Summe von Propineb und Propylenthioharnstoff
-0.006
-"
-s. Dithiocarbamate
-
-Lauch
-Blumenkohl
-Brokkoli
-Kopfkohle
-Limonen
-Mandarinen
-Zitronen
-
-1
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-
-101
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Propoxur
-
 I
-
-0.2
 
 "
 "
@@ -19172,9 +19179,7 @@ Propyzamid
 "
 "
 "
-"
 
-H
 H
 H
 H
@@ -19192,70 +19197,40 @@ Küchenkräuter frisch
 Salat
 Ölsaaten
 Tee
-Gemüse
 
-"
-"
-"
-Proquinazid
-"
-Prosulfocarb
-"
-"
-Prosulfuron
-"
+6
+Bemerkungen
 
-102
+bezogen auf essfertige Zubereitung;
+Summe von Propineb
+und Propylenthioharnstoff
+"
+s. Dithiocarbamate
 
-H
-H
-H
-F
-F
-H
-H
-H
-H
-H
-
-3
-
+Lauch
+Blumenkohl
+Brokkoli
+Kopfkohle
+Limonen
+Mandarinen
+Zitronen
 Johannisbeeren (rot,
 schwarz und weiss)
 Stachelbeeren
 Tee
 Gemüse
 
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Trauben
-Getreide
-Getreide
-Kartoffeln
-Zwiebelgemüse
-Ölsaaten
-Tee
-
-4
-
+1
+0.5
+0.5
+0.5
+0.3
+0.3
+0.3
+0.2
 0.2
 0.1
 0.05
-
-0.02
-0.02
-1
-1
-0.05
-0.05
-0.02
-
-5
-
-6
-Bemerkungen
 
 ausgenommen
 Blumenkohl, Brokkoli, Kopfkohle,
@@ -19268,46 +19243,100 @@ Mandarinen,
 Stachelbeeren,
 Zitronen
 
-ausgenommen
-Küchenkräuter
-frisch, Salat
+0.02
+0.02
+1
+1
+0.05
+0.05
 
-0.02
-0.02
-0.02
-0.3
-0.02
-0.05
-0.05
-0.05
-0.1
-0.1
-
-ausgenommen Mais
+101
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Prosulfuron
+Bemerkungen
+
+Propyzamid
 
 H
 
-0.05
+Gemüse
+
+0.02
+
+ausgenommen
+Küchenkräuter frisch,
+Salat
+
+H
+H
+
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Trauben
+Erdbeeren
+Getreide
+Getreide
+Kartoffeln
+Zwiebelgemüse
+Ölsaaten
+Tee
+Hülsenfrüchte
+getrocknet
+Gemüse
+Getreide
+Obst
+Gerste
+
+0.02
+0.02
+
+"
+"
+"
+Proquinazid
+"
+"
+Prosulfocarb
+"
+"
+Prosulfuron
+"
+"
+
+H
+F
+F
+F
+H
+H
+H
+H
+H
+H
 
 "
 "
@@ -19356,43 +19385,11 @@ I
 I
 
 "
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-
-"
 
 I
 
-"
-"
-"
-"
-"
+102
 
-I
-I
-I
-I
-I
-
-3
-
-Hülsenfrüchte
-getrocknet
-Gemüse
-Getreide
-Obst
-Gerste
 Kartoffeln
 Rapssaat
 Zuckerrüben
@@ -19412,24 +19409,17 @@ Auberginen
 Cucurbitaceae mit
 geniessbarer Schale
 Erdbeeren
-Pepino
-Tomaten
-Zitrusfrüchte
-Blattkohle
-Cucurbitaceae mit
-ungeniessbarer Schale
-Johannisbeeren (rot,
-schwarz und weiss)
-Tee
-Aprikosen
-Baumwollsamen
-Kopfkohl
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
 
-4
-
+0.02
+0.3
+0.02
+0.02
+0.05
+0.05
+0.05
+0.1
+0.1
+0.05
 0.02
 0.02
 0.02
@@ -19447,11 +19437,16 @@ Hybriden)
 1
 1
 1
+1
+0.5
+0.5
+0.5
 
 5
 
 6
-Bemerkungen
+
+ausgenommen Mais
 
 als Prothioconazoldesthio bestimmt
 "
@@ -19462,148 +19457,154 @@ als Prothioconazoldesthio bestimmt
 "
 "
 
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.2
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-
-103
-
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
 Pymetrozin
 "
+"
+"
+"
 
 I
 I
+I
+I
+I
 
-0.02
-0.02
-
-übriges
-
-0.02
-0.02
-
-übriges
-ausgenommen
+Pepino
+0.5
+Tomaten
+0.5
+Zitrusfrüchte
+0.3
+Blattkohle
+0.2
+Cucurbitaceae mit
+0.2
+ungeniessbarer Schale
+Johannisbeeren (rot, 0.1
+schwarz und weiss)
+Tee
+0.1
+Aprikosen
+0.05
 Baumwollsamen
-
-"
-"
-Pyraclostrobin
-"
-"
-"
-"
-"
-"
-
-I
-I
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-
-F
-F
-F
-
-104
-
-3
-
+0.05
+Kopfkohl
+0.05
+0.05
+Pfirsiche (inkl.
+Nektarinen und andere
+Hybriden)
 Gemüse
+0.02
 Hülsenfrüchte
+0.02
 getrocknet
 Obst
+0.02
 Ölsaaten
+0.02
+
+"
+
+I
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
+"
+"
+
+I
+I
+
+"
+"
+
+I
+I
+
+Pyraclostrobin
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+Johannisbeeren (rot,
+schwarz und weiss)
 Küchenkräuter frisch
 Salat
 Trauben
+Himbeeren
 Pistazien
 Zitrusfrüchte
 Erdbeeren
@@ -19619,35 +19620,25 @@ Meerrettich
 Pastinaken
 Aprikosen
 Auberginen
-Kirschen
-Knoblauch
-Kopfkohl
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Rosenkohl
-Schalotten
-Tomaten
-Zwiebeln
-Blumenkohl
-Brokkoli
-Pflaumen (inkl.
-Zwetschgen)
-Roggen
-Triticale
-Weizen
-
-4
 
 5
 
 6
+Bemerkungen
 
+übriges
+
+übriges
+ausgenommen
+Baumwollsamen
 2
 2
 2
+2
+
 1
 1
+1
 0.5
 0.5
 0.5
@@ -19659,33 +19650,26 @@ Weizen
 0.3
 0.2
 0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
+
+103
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -19696,53 +19680,72 @@ Pyraclostrobin
 "
 "
 "
-"
-Pyraflufen-ethyl
-"
-"
-"
-"
-"
 
 F
 F
 F
 F
-F
-H
-H
-H
-H
-H
+
 H
 
-0.05
-0.02
-0.02
-0.02
-0.02
+Kirschen
+0.2
+Knoblauch
+0.2
+Kopfkohl
+0.2
+0.2
+Pfirsiche (inkl.
+Nektarinen und andere
+Hybriden)
+Rosenkohl
+0.2
+Schalotten
+0.2
+Tomaten
+0.2
+Zwiebeln
+0.2
+Blumenkohl
 0.1
-0.05
-0.05
-0.02
-0.02
-0.02
-
-H
-
+Brokkoli
+0.1
+Karotten
+0.1
+Pflaumen (inkl.
+0.1
+Zwetschgen)
+0.1
+Roggen
+Triticale
+0.1
+Weizen
+0.1
 Zuckerrüben
+0.05
 Gemüse
+0.02
 Getreide
+0.02
 Obst
+0.02
 Ölsaaten
+0.02
 Hartschalenobst
+0.1
 Ölsaaten
+0.05
 Tee
+0.05
 Gemüse
+0.02
 Getreide
+0.02
 Hülsenfrüchte
+0.02
 getrocknet
 Obst
+0.02
 
 F
 F
@@ -19768,82 +19771,34 @@ Gemüse
 3
 1
 
-"
-"
-"
-"
-"
-
 I
-I/V
-I/V
-I/V
-I/V
-
-1
-1
-1
-1
-0.5
-
-"
-"
-"
-Pyridate
-"
-"
-
-I/V
-I
-I
-H
-H
-H
 
 Obst
-Ölsaaten
-Trockengemüse
-Trockenobst
-nicht näher bezeichnete
-Lebensmittel
-Getreideprodukte
-Speisepilze
-Milch
-Lauch
-Grünkohl
-Kohlarten
 
-0.3
-0.1
-0.02
 1
-0.2
-0.1
 
 "
 "
-
-H
-H
-
-Tee
-Gemüse
-
-0.1
-0.05
-
 "
 "
-
-H
-H
-
-Getreide
-Hülsenfrüchte getrocknet
-
-0.05
-0.05
-
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Pyraflufen-ethyl
+"
+"
+"
+"
+"
 "
 Pyrazophos
 "
@@ -19852,12 +19807,32 @@ Pyrethrine
 "
 "
 "
+"
 
-3
+104
 
-4
-
-0.02
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+H
+H
+H
+H
+H
+H
 
 5
 
@@ -19874,46 +19849,107 @@ Hartschalenobst
 ausgenommen
 Speisepilze
 
-ausgenommen
-Grünkohl
-ausgenommen
-Kohlarten, Lauch
-
-105
-
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Pyrethrine
+"
+"
+"
+
+I/V
+I/V
+I/V
+I/V
+
+"
+"
+"
 Pyridate
+"
+"
+
+I/V
+I
+I
+H
+H
+H
+
+Ölsaaten
+1
+Trockengemüse
+1
+Trockenobst
+1
+nicht näher bezeichnete 0.5
+Lebensmittel
+Getreideprodukte
+0.3
+0.1
+Speisepilze
+Milch
+0.02
+Lauch
+1
+Grünkohl
+0.2
+Kohlarten
+0.1
+
+"
+"
+
+H
+H
+
+Tee
+Gemüse
+
+"
+"
+
+H
+H
+
+Getreide
+0.05
+Hülsenfrüchte getrock- 0.05
+net
+Obst
+0.05
+Ölsaaten
+0.05
+Beerenobst
+0.2
+
+"
 "
 Pyrifenox
 
 H
 H
 F
-
-Obst
-Ölsaaten
-Beerenobst
-
-0.05
-0.05
-0.2
 
 "
 "
@@ -19929,25 +19965,114 @@ F
 F
 F
 
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+
+0.1
+0.05
+
 Kernobst
+0.2
 Steinobst
+0.2
 Trauben
+0.05
 Brombeeren
+10
 Himbeeren
+10
 Pfirsiche (inkl.
+10
 Nektarinen und andere
 Hybriden)
 Salat
+10
 Zitrusfrüchte
+10
 Heidelbeeren
-Johannisbeeren (rot,
+5
+Johannisbeeren (rot, 5
 schwarz und weiss)
 Kernobst
+5
 Preiselbeeren
+5
 Stachelbeeren
+5
 Trauben
+5
 Aprikosen
+3
 Beerenobst
+3
+
+5
+
+6
+Bemerkungen
+
+ausgenommen
+Grünkohl
+ausgenommen
+Kohlarten, Lauch
+
+ausgenommen
+Trauben
+
+übriges
+
+105
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Pyrimethanil
+"
+
+F
+F
+
 Küchenkräuter frisch
 Pflaumen (inkl.
 Zwetschgen)
@@ -19967,132 +20092,64 @@ Hülsenfrüchte
 getrocknet
 Erbsen frisch, ohne
 Hülsen
+Mandeln
+Pistazien
+Bananen
+Ölsaaten
+Tee
+Zwiebeln
+Gemüse
+Getreide
+Obst
+Dinkel (Triticum
+spelta)
+Roggen
+Triticale
+Weizen
+Gemüse
+Kernobst
+Pflaumen (inkl.
+Zwetschgen)
+Tee
+pflanzliche Lebensmittel
+Heidelbeeren
 
-0.2
-0.2
-0.05
-10
-10
-10
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-
-F
-
-106
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Trauben
-
-10
-10
-5
-5
-5
-5
-5
-5
-3
-3
 3
 3
 
-übriges
+"
+"
 
-2
-2
-2
-2
-2
-1
-1
-1
-1
-0.5
-0.2
+F
+F
 
-ausgenommen
-Gruken
+"
 
-817.021.23
+F
 
-Fremd- und Inhaltsstoffverordnung
+"
+"
+"
 
-1
+F
+F
+F
 
-2
+"
+"
+"
+"
 
-Wirkstoff
+F
+F
+F
+F
 
-Anwen- Lebensmittel
-dungszweck
+"
 
-Pyrimethanil
+F
+
+"
 "
 "
 "
@@ -20102,12 +20159,6 @@ Pyrimethanil
 "
 "
 Pyroxsulam
-"
-"
-"
-Quassin
-"
-"
 
 F
 F
@@ -20119,6 +20170,14 @@ F
 F/B
 F
 H
+
+"
+"
+"
+Quassin
+"
+"
+
 H
 H
 H
@@ -20133,96 +20192,121 @@ I/A
 I/A
 
 Quinoxyfen
-"
 
 F
-F
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+106
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
+5
 
-"
-"
+6
+Bemerkungen
 
-F
-F
+2
+2
+2
+2
+2
+1
 
-"
+ausgenommen
+Gruken
 
-F
+1
+1
+1
+0.5
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.01
+
+übriges
+übriges
+
+0.01
+0.01
+0.01
+0.05
+0.02
+0.02
+0.1
+0.05
+2
+
+ausgenommen Tee
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
 
 3
 
 4
 
-5
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Mandeln
-0.2
-Pistazien
-0.2
-Bananen
-0.1
-Ölsaaten
-0.1
-Tee
-0.1
-Zwiebeln
-0.1
-Gemüse
-0.05
-Getreide
-0.05
-Obst
-0.05
-Dinkel (Triticum spelta) 0.01
-Roggen
-0.01
-Triticale
-0.01
-Weizen
-0.01
-Gemüse
-0.05
-Kernobst
-0.02
-Pflaumen (inkl.
-0.02
-Zwetschgen)
-Tee
-0.1
-pflanzliche Lebens0.05
-mittel
-Heidelbeeren
-2
-2
-Johannisbeeren (rot,
+Quinoxyfen
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+Johannisbeeren (rot, 2
 schwarz und weiss)
 Preiselbeeren
 2
@@ -20255,43 +20339,7 @@ Nektarinen und andere
 Hybriden)
 Tee
 0.05
-
-6
-Bemerkungen
-
-übriges
-übriges
-
-ausgenommen Tee
-
-107
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Quinoxyfen
-
-F
-
 Gemüse
-
 0.02
 
 "
@@ -20301,13 +20349,6 @@ F
 Getreide
 
 0.02
-
-ausgenommen
-Cucurbitaceae mit
-ungeniessbarer
-Schale
-ausgenommen
-Gerste, Hafer
 
 "
 
@@ -20339,18 +20380,6 @@ F
 "
 "
 
-3
-
-4
-
-0.02
-0.05
-
-0.05
-0.02
-0.02
-0.02
-
 F
 F
 
@@ -20362,89 +20391,31 @@ getrocknet
 Obst
 Ölsaaten
 
-H
-H
-H
-H
-H
-H
-I
-
-Erdbeeren
-Gemüse
-Leinsamen
-Rapssaat
-Sonnenblumenkerne
-Zuckerrüben
-Hartschalenobst
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.2
-
-"
-"
-"
-"
-
-I
-I
-I
-I
-
-Ölsaaten
-Tee
-Gemüse
-Obst
-
-0.2
-0.2
-0.1
-0.1
-
-"
-
-I
-
-Getreide
-
+0.02
 0.05
 
-H
-H
-
-Tee
-Gemüse
-
-0.1
 0.05
-
-Quizalofop-ethyl
-"
-"
-"
-"
-"
-Resmethrin
-
-Rimsulfuron
-"
-
-108
-
+0.02
+0.02
+0.02
 0.02
 0.02
 
 5
 
 6
+Bemerkungen
+
+ausgenommen
+Cucurbitaceae mit
+ungeniessbarer
+Schale
+ausgenommen Gerste,
+Hafer
 
 übriges
-Summe von Quintozen und Pentachloroanilin, ausgedrückt als Quintozen
+Summe von Quintozen und Pentachloroanilin, ausgedrückt
+als Quintozen
 "
 "
 "
@@ -20457,39 +20428,94 @@ Pentachloroanilin,
 ausgedrückt als
 Quintozen
 
-Summe aller Isomere
-"
-"
-"
-ausgenommen
-Hartschalenobst;
-Summe aller Isomere
-Summe aller Isomere
+107
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Rimsulfuron
+Quizalofop-ethyl
+"
+"
+"
+"
+"
+Resmethrin
+"
+"
+"
 "
 
 H
 H
+H
+H
+H
+H
+I
+I
+I
+I
+I
 
+Erdbeeren
+Gemüse
+Leinsamen
+Rapssaat
+Sonnenblumenkerne
+Zuckerrüben
+Hartschalenobst
+Ölsaaten
+Tee
+Gemüse
+Obst
+
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.2
+0.2
+0.2
+0.1
+0.1
+
+"
+Rimsulfuron
+"
+"
+"
+
+I
+H
+H
+H
+H
+
+0.05
+0.1
+0.05
 0.05
 0.05
 
@@ -20511,6 +20537,9 @@ I
 F
 F
 
+Getreide
+Tee
+Gemüse
 Getreide
 Hülsenfrüchte
 getrocknet
@@ -20550,9 +20579,6 @@ Simazin
 "
 "
 "
-"
-Spinosad
-"
 
 H
 H
@@ -20561,9 +20587,6 @@ H
 H
 H
 H
-H
-I
-I
 
 Kartoffeln
 Zuckerrüben
@@ -20572,22 +20595,6 @@ Getreide
 Spargel
 Beerenobst
 Kernobst
-Rhabarber
-Spinat
-Gemüsepaprika
-(Peperoni)
-Kohlarten
-Mais
-Auberginen
-Tomaten
-Erdbeeren
-Himbeeren
-Cucurbitaceae
-Lauch
-Schnittlauch
-Kernobst
-Knoblauch
-Trauben
 
 0.05
 0.05
@@ -20596,52 +20603,31 @@ Trauben
 0.1
 0.05
 0.05
+
+108
+
 0.05
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-I
-
-3
-
-4
+0.05
+0.04
+0.04
+0.04
+0.04
+50
+50
 
 5
 
 6
-
-0.05
-0.05
-0.04
-0.04
-0.04
-0.04
-50
-50
-
 Bemerkungen
+
+Summe aller Isomere
+"
+"
+"
+ausgenommen
+Hartschalenobst;
+Summe aller Isomere
+Summe aller Isomere
 
 ausgenommen
 Wurzelgemüse
@@ -20649,20 +20635,204 @@ Wurzelgemüse
 ausgenommen
 Kartoffeln
 
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Simazin
+Spinosad
+
+H
+I
+
+Rhabarber
+Küchenkräuter frisch
+
+0.05
 10
+
+"
+"
+
+I
+I
+
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+Spinat
+10
+Gemüsepaprika
+2
+(Peperoni)
+2
+Kohlgemüse
+Äpfel
 1
 1
+Auberginen
+Birnen
 1
+Cucurbitaceae mit
+1
+ungeniessbarer Schale
+Getreide
+1
+Gurken
+1
+Tomaten
+1
+Kernobst
 0.5
+
+"
+
+I
+
+Lauch
+
+0.5
+
+"
+"
+"
+"
+
+I
+I
+I
+I
+
+Trauben
+Erdbeeren
+Himbeeren
+Cucurbitaceae mit
+geniessbarer Schale
+
 0.5
 0.3
 0.3
 0.2
+
+"
+
+I
+
+Zwiebeln
+
 0.2
-0.2
+
+I
+I
+I
+I
+A
+A
+A
+I
+
+Knoblauch
 0.1
+Kartoffeln
+0.02
+Rapssamen
+0.02
+Zuckermais
+0.02
+Erdbeeren
+0.3
+Kernobst
 0.1
+Trauben
 0.1
+Salat, Lactuca sativa L. 5
+
+"
+"
+"
+"
+Spirodiclofen
+"
+"
+Spirotetramat
+
+5
+
+6
+Bemerkungen
+
+Summe aus Spinosyn
+A und D, ausgedrückt
+als Spinosad
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+übriges; Summe aus
+Spinosyn A und D,
+ausgedrückt als
+Spinosad
+Summe aus Spinosyn
+A und D, ausgedrückt
+als Spinosad
+"
+"
+"
+ausgenommen Gurken; Summe aus Spinosyn A und D, ausgedrückt als Spinosad
+Summe aus Spinosyn
+A und D, ausgedrückt
+als Spinosad
+"
+"
+"
+"
+
+Summe aus Spirotetramat und BYI08330enol, ausgedrückt als
+Spirotetramat
 
 109
 
@@ -20674,26 +20844,35 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Spinosad
+Spirotetramat
 "
 "
+
+I
+I
+I
+
 "
 "
-"
-Spirodiclofen
-"
-"
-Spiroxamine
+
+I
+I
+
 "
 "
 "
@@ -20703,39 +20882,49 @@ I
 I
 I
 I
-I
-I
-A
-A
-A
-F
-F
-F
-F
-F
 
-Zwiebeln
-Kartoffeln
-Rapssaat
-Roggen
-Triticale
-Weizen
-Erdbeeren
+Auberginen
+1
+Blattkohle
+1
+Gemüsepaprika (Pepe- 1
+roni)
+Kirschen
+1
+Pflaumen (inkl.
+1
+Zwetschgen)
+Tomaten
+1
+Blumenkohle
+0.5
 Kernobst
-Trauben
+0.5
+Kopfkohl
+0.5
+
+I
+I
+I
+I
+F
+F
+F
+F
+F
+
+Rosenkohl
+Zwiebelgemüse
+Gurken
+Zucchini
 Trauben
 Wein
 Gerste
 Hafer
 Getreide
 
-0.1
-0.02
-0.02
-0.02
-0.02
-0.02
 0.3
+0.2
 0.1
 0.1
 1
@@ -20743,6 +20932,14 @@ Getreide
 0.3
 0.3
 0.05
+
+Streptomycin
+"
+"
+Sulcotrione
+H
+Sulfosate (Glyphosa- H
+te-trimesium)
 
 Äpfel
 Birnen
@@ -20753,15 +20950,6 @@ Mais
 0.01
 0.01
 0.05
-
-Streptomycin
-"
-"
-Sulcotrione
-Sulfosate (Glyphosatetrimesium)
-
-H
-H
 
 Sulfosulfuron
 "
@@ -20778,35 +20966,6 @@ H
 "
 Sulfotep
 Sulfuryl fluorid
-"
-"
-"
-Tebuconazol
-"
-"
-"
-
-110
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Gerste, Hafer
-
-s. TrimethylsulfonKation und
-Glyphosat
-0.1
-0.1
-0.05
-0.05
-0.05
 
 H
 I
@@ -20822,26 +20981,48 @@ Obst
 Gemüse
 Hartschalenobst
 
-V
-V
-V
-F
-F
-F
-F
+"
+"
+"
+"
+Spiroxamine
+"
+"
+"
+"
 
-Trockenobst
-Getreide
-Getreideprodukte
-Bohnen
-Blattkohle
-Lauch
-Trauben
+110
 
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+Summe aus Spirotetramat und BYI08330enol, ausgedrückt als
+Spirotetramat
+"
+"
+"
+"
+
+ausgenommen Gerste,
+Hafer
+
+s. TrimethylsulfonKation und
+Glyphosat
+0.1
+0.1
 0.05
-0.01
-0.01
-
+0.05
+0.05
 0.05
 0.2
 10
@@ -20849,14 +21030,6 @@ Trauben
 zum Zeitpunkt der
 Abgabe an den
 Konsumenten
-"
-"
-"
-2
-
-1
-1
-1
 
 817.021.23
 
@@ -20866,19 +21039,51 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Sulfuryl fluorid
+"
+"
 Tebuconazol
 "
+"
+"
+"
+"
+"
 
+V
+V
+V
 F
 F
+F
+F
+F
+F
+F
 
+Trockenobst
+Getreide
+Getreideprodukte
+Bohnen
+Gerste
+Blattkohle
+Lauch
+Trauben
 Auberginen
 Gemüsepaprika
 (Peperoni)
@@ -20887,6 +21092,10 @@ Karotten
 Kirschen
 Kohlarten
 
+0.05
+0.01
+0.01
+
 "
 "
 "
@@ -20914,9 +21123,7 @@ F
 "
 "
 "
-"
 
-F
 F
 F
 F
@@ -20928,8 +21135,45 @@ F
 F
 
 "
+"
+"
+"
+"
+"
+Tebufenozid
+"
+"
 
 F
+F
+F
+F
+F
+F
+I
+I
+I
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+2
+
+2
+1
+1
+1
+0.5
+0.5
+0.5
+0.5
+0.5
+0.5
 
 Tomaten
 Aprikosen
@@ -20937,81 +21181,39 @@ Pfirsiche (inkl.
 Nektarinen und andere
 Hybriden)
 Traubensaft
+0.3
 Wein
-Gerste
+0.3
 Kürbisse
+0.2
 Melonen
+0.2
 Wassermelonen
 Zucchini und Zucchetti
 Erbsen
+0.1
 Brombeeren
+0.05
 Cucurbitaceae mit
+0.05
 ungeniessbarer Schale
 Getreide
-
-F
-F
-F
-I
-I
-I
-I
-I
-I
-A
-A
-A
-A
-A
-
+0.05
 Himbeeren
+0.05
 Leinsamen
+0.05
 Rapssaat
+0.05
+Spargel
+0.05
+Treibzichorien
+0.05
 Salat
+1
 Spinat
+1
 Kohlarten
-Kernobst
-Trauben
-Wein
-Erdbeeren
-Kernobst
-Steinobst
-Trauben
-Beerenobst
-
-"
-"
-"
-Tebufenozid
-"
-"
-"
-"
-"
-Tebufenpyrad
-"
-"
-"
-"
-
-4
-
-5
-
-6
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-0.5
-0.5
-0.5
-0.5
-0.5
 0.5
 
 ausgenommen
@@ -21020,38 +21222,11 @@ Blattkohle
 0.3
 0.3
 
-0.3
-0.3
 0.2
 0.2
-0.2
-0.2
-0.2
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-1
-1
-0.5
-0.3
-0.3
-0.1
-0.2
-0.2
-0.2
-0.2
-0.1
 
 übrige
-ausgenommen
-Gerste
-
-ausgenommen
-Erdbeeren, Trauben
+ausgenommen Gerste
 
 111
 
@@ -21063,15 +21238,56 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
+
+Tebufenozid
+"
+"
+Tebufenpyrad
+"
+"
+"
+"
+
+I
+I
+I
+A
+A
+A
+A
+A
+
+Kernobst
+Trauben
+Wein
+Erdbeeren
+Kernobst
+Steinobst
+Trauben
+Beerenobst
+
+0.3
+0.3
+0.1
+0.2
+0.2
+0.2
+0.2
+0.1
 
 Tecnazen
 "
@@ -21121,28 +21337,60 @@ Getreide
 Kartoffeln
 Kohlarten
 Zuckerrüben
+Zuckermais
+
+1
+1
+0.3
+0.3
+0.3
+0.3
+0.05
+0.05
+0.05
+0.05
+0.05
+
+H
+
 Mais
 
-1
-1
-0.3
-0.3
-0.3
-0.3
-0.05
-0.05
-0.05
-0.05
 0.02
 
+H
+H
+H
+H
+H
+
+3
+1
+1
+0.5
+0.5
+
+0.5
+0.5
+
+"
 Tepraloxydim
 "
 "
 "
 "
 
-H
-H
+6
+Bemerkungen
+
+ausgenommen
+Erdbeeren, Trauben
+ausgenommen Tee
+s. Dithiocarbamate
+
+"
+"
+"
+
 H
 H
 H
@@ -21157,97 +21405,27 @@ Karotten
 Kartoffeln
 Kohlarten
 
-3
-1
-1
-0.5
-0.5
-
-"
 "
 "
 
 H
 H
-H
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-H
-H
-H
-H
-H
-H
-H
-H
-
-"
-"
-Terbacil
-"
-"
-
-H
-H
-H
-H
-H
-
-112
-
-3
-
-4
-
-5
-
-6
-Bemerkungen
-
-ausgenommen Tee
-s. Dithiocarbamate
 
 Pastinaken
 Schwarzwurzeln
-Topinambur
-Knollensellerie
-Lauch
-Stangensellerie
-Zwiebelgemüse
-Erbsen frisch, ohne
-Hülsen
-Spargel
-Zuckerrüben
-Beerenobst
-Kernobst
-Spargel
+
+112
+
+5
 
 0.5
 0.5
 0.5
-0.5
-0.5
-0.5
-0.2
-0.2
-0.2
-0.2
-0.1
-0.1
-0.1
-0.02
-0.02
-0.02
 
-Summe von Tembotrion und Metabolit M5
+Summe von Tembotrion und Metabolit
+M5
+Summe von Tembotrion und Metabolit
+M5
 
 ausgenommen
 Blattkohle
@@ -21260,29 +21438,74 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-3
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+5
+
+Tepraloxydim
+"
+"
+"
+"
+"
+
+H
+H
+H
+H
+H
+H
+
+0.5
+0.2
+0.2
+0.2
+0.2
+0.1
+
+"
+"
 Terbacil
+"
+"
+"
 Terbufos
 
 H
+H
+H
+H
+H
+H
 I
 
+Topinambur
+Knollensellerie
+Lauch
+Stangensellerie
+Zwiebelgemüse
+Erbsen frisch, ohne
+Hülsen
+Spargel
+Zuckerrüben
+Beerenobst
+Kernobst
+Spargel
 Steinobst
 Mais
-
-0.02
-0.05
 
 "
 "
@@ -21291,28 +21514,22 @@ I
 I
 
 Zuckerrüben
+0.05
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
-
-0.05
 
 "
 
 I
 
-Säuglingsanfangs- und
-Folgenahrung
-Ackerbohnen
-Getreide
-Kartoffeln
-Kernobst
-Trauben
-Mais
-Ackerbohnen
-Getreide
-Kartoffeln
-Beerenobst
+0.1
+0.1
+0.02
+0.02
+0.02
+0.02
+0.05
 
 Terbuthylazin
 "
@@ -21336,6 +21553,29 @@ H
 H
 I
 
+Säuglingsanfangs- und
+Folgenahrung
+Ackerbohnen
+0.1
+Getreide
+0.1
+Kartoffeln
+0.1
+Kernobst
+0.1
+Trauben
+0.1
+Mais
+0.05
+Ackerbohnen
+0.05
+Getreide
+0.05
+Kartoffeln
+0.05
+Beerenobst
+1
+
 "
 "
 "
@@ -21343,9 +21583,6 @@ I
 "
 Tetradifon
 "
-"
-"
-Tetramethrin
 
 I
 I
@@ -21354,17 +21591,6 @@ I
 I
 A
 A
-A
-A
-I/V
-
-"
-Thiabendazol
-"
-
-I
-F/V
-F/V
 
 Kernobst
 Steinobst
@@ -21373,51 +21599,21 @@ Kohlarten
 Milch
 Beerenobst
 Kernobst
-Steinobst
-Gurken
-nicht näher bezeichnete
-Lebensmittel
-Milch
-Avocados
-Kartoffeln
 
-F/V
-F/V
+0.003
 
-Kassava (Maniok)
-Süsskartoffeln
-
-"
-"
-
-4
-
-5
+0.003
 
 6
 Bemerkungen
 
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Terbufos
+inkl. O-Analog, Sulfoxid und Sulfon, berechnet als Terbufos
 "
-0.003 bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon, berechnet als
-Terbufos
-0.003
+bezogen auf essfertige Zubereitung; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet
+als Terbufos
 "
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-1
 
 ausgenommen Mais
 
@@ -21431,18 +21627,6 @@ Trauben
 0.03
 3
 3
-3
-0.2
-0.2
-0.02
-15
-15
-
-ausgenommen
-Frühkartoffeln
-
-15
-15
 
 113
 
@@ -21454,18 +21638,53 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Tetradifon
+"
+Tetramethrin
+
+A
+A
+I/V
+
+"
 Thiabendazol
 "
+
+I
+F/V
+F/V
+
+Steinobst
+3
+Gurken
+0.2
+nicht näher bezeichnete 0.2
+Lebensmittel
+Milch
+0.02
+Avocados
+15
+Kartoffeln
+
+"
+"
+"
+"
 "
 "
 "
@@ -21493,7 +21712,11 @@ F/V
 F/V
 F/V
 F/V
+F/V
+F/V
 
+Kassava (Maniok)
+Süsskartoffeln
 Yamswurzel
 Papayas
 Zuchtpilze
@@ -21510,6 +21733,8 @@ Beerenobst
 Gemüse
 
 15
+15
+15
 10
 10
 5
@@ -21523,6 +21748,9 @@ Gemüse
 0.1
 0.05
 0.05
+
+"
+"
 
 F/V
 F/V
@@ -21541,8 +21769,6 @@ Beerenobst
 
 "
 "
-"
-"
 Thiacloprid
 "
 "
@@ -21560,79 +21786,41 @@ I
 I
 
 "
-"
-"
-"
-"
 
-I
-I
-I
-I
-I
-
-"
-"
-"
-
-I
-I
 I
 
 114
-
-3
 
 Bohnen
 Gemüsepaprika
 (Peperoni)
 Auberginen
-Blattkohle
-Erdbeeren
-Tomaten
-Cucurbitaceae mit
-geniessbarer Schale
-Kernobst
-Rapssaat
-Steinobst
-
-4
 
 5
+
+15
 
 6
 Bemerkungen
 
 ausgenommen
-Brokkoli,
-Kartoffeln, Maniok,
-Treibzichorien,
-Yamswurzel,
-Zuchtpilze
+Frühkartoffeln
+
+ausgenommen Brokkoli, Kartoffeln, Maniok, Treibzichorien,
+Yamswurzel, Zuchtpilze
 
 0.05
 0.05
 3
 2
 1
+1
+1
+0.5
 
 ausgenommen
 Erdbeeren, Trauben,
 Wildbeeren
-
-1
-1
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-
-ausgenommen
-Pflaumen
 
 817.021.23
 
@@ -21642,10 +21830,15 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
@@ -21656,15 +21849,25 @@ Thiacloprid
 "
 "
 "
-"
-"
 
 I
 I
 I
 I
-I
-I
+
+Blattkohle
+Erdbeeren
+Tomaten
+Cucurbitaceae mit
+geniessbarer Schale
+Kernobst
+Rapssaat
+Steinobst
+
+0.5
+0.5
+0.5
+0.3
 
 Kopfkohl
 Melonen
@@ -21683,11 +21886,27 @@ Kohlrabi
 0.1
 0.1
 
-0.05
-0.05
-0.02
-0.02
-0.02
+"
+"
+"
+
+I
+I
+I
+
+"
+"
+"
+"
+"
+"
+
+I
+I
+I
+I
+I
+I
 
 "
 "
@@ -21706,11 +21925,13 @@ I
 I
 I
 I
-
-3
 
 "
 Thiamethoxam
+
+I
+I
+
 "
 "
 "
@@ -21718,9 +21939,9 @@ Thiamethoxam
 "
 "
 "
-Thifensulfuron-methyl
 "
 "
+Thiencarbazonemethyl
 
 I
 I
@@ -21732,108 +21953,69 @@ I
 I
 I
 H
-H
-H
-
-"
-"
-"
-Thiocyclamhydrogenoxalat
-
-H
-H
-H
-I
-
-Rosenkohl
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Trauben
-Kirschen
-Salat
-Zitrusfrüchte
-Kernobst
-Getreide
-Kartoffeln
-Zuckerrüben
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Tee
-Blattgemüse
-
-I
-I
-I
-I
-I
-
-Gurken
-Kohlarten
-Lauch
-Tomaten
-Beerenobst
-
-"
-"
-"
-"
-"
-
-4
-
-0.05
-0.05
-
-0.02
-0.5
-0.3
-0.2
-0.2
-0.1
-0.02
-0.02
-0.02
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.3
 
 0.3
 0.3
 0.3
-0.3
-0.02
-
-5
 
 6
 Bemerkungen
+
+ausgenommen
+Pflaumen
+
+0.05
+0.05
+
+Rosenkohl
+0.05
+Tee
+0.05
+Gemüse
+0.02
+Getreide
+0.02
+Hülsenfrüchte
+0.02
+getrocknet
+Obst
+0.02
+Kopfsalat und andere
+Salatarten einschliesslich Brassicaceen
+Trauben
+Kirschen
+Zitrusfrüchte
+Kernobst
+Brunnenkresse
+Treibzichorien
+Getreide
+Kartoffeln
+Zuckerrüben
+Mais
+
+5
 
 ausgenommen
 Rapssaat
 
 übriges
 
-übriges
+5
 
-Summe von Thiocyclamhydrogenoxalat und
-Nereistoxin
-"
-"
-"
-"
-"
+übriges
+Summe aus Thiamethoxam und Clothianidin, ausgedrückt als
+Thiamethoxam
+
+0.5
+0.3
+0.2
+0.1
+0.05
+0.05
+0.02
+0.02
+0.02
+0.01
 
 115
 
@@ -21845,19 +22027,81 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
 
-3
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Thiocyclamhydrogenoxalat
+Thifensulfuronmethyl
+"
+"
+
+H
+
+Gemüse
+
+0.05
+
+H
+H
+
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Tee
+Blattgemüse
+
+0.05
+0.05
+
+Gurken
+Kohlarten
+Lauch
+Tomaten
+Beerenobst
+Getreide
+Kartoffeln
+Kernobst
+Rapssaat
+Steinobst
+
+0.3
+0.3
+0.3
+0.3
+0.02
+0.02
+0.02
+0.02
+0.02
+0.02
+
+"
+H
+"
+H
+"
+H
+Thiocyclamhydrogen- I
+oxalat
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -21869,11 +22113,11 @@ Thiophanat-methyl
 "
 
 I
-
-Getreide
-
-0.02
-
+I
+I
+I
+I
+I
 I
 I
 I
@@ -21884,20 +22128,6 @@ F
 F
 F
 
-Kartoffeln
-Kernobst
-Rapssaat
-Steinobst
-
-0.02
-0.02
-0.02
-0.02
-3
-2
-2
-2
-
 "
 "
 "
@@ -21923,120 +22153,68 @@ F
 F
 
 "
-"
-"
-"
 
 F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-Keltertrauben
-Aprikosen
-Auberginen
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Tomaten
-Okra
-Papayas
-Rosenkohl
-Kernobst
-Cucurbitaceae mit
-ungeniessbarer Schale
-Gerste
-Hafer
-Kirschen
-Pflaumen (inkl.
-Zwetschgen)
-Sojabohnen
-Hartschalenobst
-Gemüse
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-
-"
-"
-"
-Thiram
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-Roggen
-Triticale
-Weizen
-Erdbeeren
-Äpfel
-Birnen
-Aprikosen
-Keltertrauben
 
 116
 
-4
+0.05
+0.05
+0.05
+0.3
+
+Keltertrauben
+3
+Aprikosen
+2
+2
+Auberginen
+Pfirsiche (inkl.Nekta- 2
+rinen und andere
+Hybriden)
+Tomaten
+2
+Okra
+1
+Papayas
+1
+Rosenkohl
+1
+Kernobst
+0.5
+Cucurbitaceae mit
+0.3
+ungeniessbarer Schale
+Gerste
+0.3
+Hafer
+0.3
+Kirschen
+0.3
+Pflaumen (inkl.
+0.3
+Zwetschgen)
+0.3
+Sojabohnen
 
 5
 
 6
 Bemerkungen
 
+Summe von Thiocyclamhydrogenoxalat
+und Nereistoxin
+"
+"
+"
+"
+"
 "
 "
 "
 "
 "
 s. Methomyl
-
-2
-1
-1
-1
-0.5
-0.3
-0.3
-0.3
-0.3
-0.3
-0.3
-0.2
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-10
-5
-5
-3
-3
-
-übriges
-
-übriges
-ausgenommen
-Sojabohnen
 
 817.021.23
 
@@ -22046,26 +22224,22 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Thiram
-"
-
-F
-F
-
-3
-3
-
-"
+Thiophanat-methyl
 "
 "
 
@@ -22073,51 +22247,138 @@ F
 F
 F
 
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-"
-Tolylfluanid
-
-3
-
-Kirschen
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Endivien
-Kopfsalat
-Pflaumen (inkl.
-Zwetschgen)
-Tee
+Hartschalenobst
 Gemüse
-Getreide
 Hülsenfrüchte
 getrocknet
 Obst
 Ölsaaten
 
-4
-
 0.2
 0.1
 0.1
+
+übriges
+
+0.1
 0.1
 
-Beerenobst
+übriges
+ausgenommen
+Sojabohnen
 
-5
+"
+"
 
 F
+F
+
+"
+"
+"
+Thiram
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
+F
+
+"
+"
+"
+Tolclofos-methyl
+Tolylfluanid
+"
+"
+"
+"
+"
+"
+
+Roggen
+0.05
+Triticale
+0.05
+Weizen
+0.05
+Erdbeeren
+10
+Äpfel
+5
+Birnen
+5
+Aprikosen
+3
+Keltertrauben
+3
+Kirschen
+3
+Pfirsiche (inkl. Nekta- 3
+rinen und andere
+Hybriden)
+Endivien
+2
+Kopfsalat
+2
+2
+Pflaumen (inkl.
+Zwetschgen)
+Tee
+0.2
+Gemüse
+0.1
+Getreide
+0.1
+Hülsenfrüchte
+0.1
+getrocknet
+Obst
+0.1
+Ölsaaten
+0.1
+
+F
+F
+F
+F
+F
+
+Kartoffeln
+Beerenobst
+
+0.2
+5
+
 F
 F
 F
@@ -22131,7 +22392,6 @@ Kernobst
 Kirschen
 Tomaten
 Salat
-Wein
 
 3
 2
@@ -22139,7 +22399,61 @@ Wein
 2
 2
 1
+
+5
+
+6
+Bemerkungen
+
+übriges
+
+übriges
+s. Dithiocarbamate
+ausgenommen
+Erdbeeren
+
+117
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
 1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+Tolylfluanid
+
+F
+
+Wein
+
+1
+
+inkl. N,N-DimethylN’-p-tolylsulfamid
+(DMST)
+
+Topramezon
+Tralkoxydim
+Triadimefon
+Triadimenol
 
 H
 H
@@ -22177,8 +22491,16 @@ F
 "
 "
 "
+"
 
 F
+F
+F
+F
+
+"
+"
+
 F
 F
 
@@ -22191,98 +22513,6 @@ schwarz und weiss)
 Preiselbeeren
 Stachelbeeren
 Erdbeeren
-
-Topramezon
-Tralkoxydim
-Triadimefon
-Triadimenol
-
-6
-Bemerkungen
-
-2
-2
-2
-
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-
-5
-
-0.1
-0.1
-
-1
-1
-0.5
-
-übriges
-
-übriges
-s. Dithiocarbamate
-ausgenommen
-Erdbeeren
-
-inkl. N,N-DimethylN’-p-tolylsulfamid
-(DMST)
-
-s. Triadimenol
-Summe von Triadimefon und Triadimenol
-"
-"
-"
-"
-"
-"
-"
-"
-
-117
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-4
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Triadimenol
-
-F
-
-0.5
-
-"
-"
-
-F
-F
-
 Gemüsepaprika
 (Peperoni)
 Wein
@@ -22357,13 +22587,89 @@ getrocknet
 0.1
 0.1
 
+118
+
+1
+1
+0.5
+0.5
+0.5
+0.5
+
+5
+
+6
+
+s. Triadimenol
+Summe von Triadmefon und Triadimenol
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen Frühlingszwiebeln; Summe von Triadimefon
+und Triadimenol
+Summe von Triadmefon und Triadimenol
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+übriges; Summe von
+Triadimefon und
+Triadimenol
+"
+Summe von Triadime
+fon und Triadimenol
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Bemerkungen
+
+Triadimenol
 
 F
 
 Obst
 
 0.1
+
+übriges; Summe von
+Triadimefon und
+Triadimenol
 
 Triasulfuron
 "
@@ -22387,111 +22693,22 @@ Triazamate
 "
 "
 "
-
-H
-H
-I
-I
-I
-I
-I
-
-Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
-Ölsaaten
-Kopfkohle
-Erbsen
-Kernobst
-Sonnenblumenkerne
-Zuckerrüben
-
-118
-
-0.5
-0.5
-
-0.05
-0.05
-0.5
-0.1
-0.05
-0.05
-0.05
-
-5
-
-6
-Bemerkungen
-
-"
-"
-ausgenommen
-Frühlingszwiebeln;
-Summe von Triadimefon und Triadimenol
-Summe von Triadimefon und Triadimenol
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-übriges; Summe von
-Triadimefon und
-Triadimenol
-"
-Summe von Triadimefon und Triadimenol
-übriges; Summe von
-Triadimefon und
-Triadimenol
-
-inkl. freie Säure
-"
-"
-"
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-3
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
 Triazophos
 "
 "
 "
 
+H
+H
 I
 I
 I
 I
-
-0.02
-0.02
-0.01
-0.01
+I
+I
+I
+I
+I
 
 "
 "
@@ -22517,6 +22734,35 @@ H
 H
 I
 
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Kopfkohle
+Erbsen
+Kernobst
+Sonnenblumenkerne
+Zuckerrüben
+Getreide
+Tee
+Gemüse
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Getreide
+Tee
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+Ölsaaten
+Gemüse
+
 "
 "
 "
@@ -22526,9 +22772,6 @@ Tridemorph
 "
 "
 "
-"
-"
-"
 
 I
 I
@@ -22539,30 +22782,116 @@ F
 F
 F
 F
-F
-F
-F
 
-Getreide
-Tee
-Gemüse
-Hülsenfrüchte
-getrocknet
 Obst
-Ölsaaten
 Getreide
+Milch
+Zuckerrüben
 Tee
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
+Gerste
+Hafer
+Hartschalenobst
 Ölsaaten
-Gemüse
+
+0.05
+0.05
+0.5
+0.1
+0.05
+0.05
+0.05
+0.02
+0.02
+0.01
+0.01
+
+6
+
+inkl. freie Säure
+"
+"
+"
+"
+
+0.01
+0.01
+0.02
+0.02
+0.01
+0.01
+0.01
+
+ausgenommen Mais
+
+0.01
+0.01
+0.5
+
+ausgenommen
+Kartoffeln
+
+0.5
+0.1
+0.05
+0.05
+20
+0.2
+0.2
+0.1
+0.1
+
+119
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
 
 4
 
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Tridemorph
+"
+"
+
 F
+F
+F
+
+0.05
+0.05
+0.05
+
+übriges
+
+F
+
+Gemüse
+Getreide
+Hülsenfrüchte
+getrocknet
+Obst
+
+0.05
+
+ausgenommen
+Hartschalenobst
+
 F
 F
 
@@ -22580,272 +22909,129 @@ F
 F
 F
 
-2
-1
-1
-
+"
+"
 "
 
+F
+F
+F
+
+"
+"
+"
+
+F
+F
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
 F
 
 Salat
+2
 Aprikosen
-Johannisbeeren (rot,
+1
+Johannisbeeren (rot, 1
 schwarz und weiss)
 Kirschen
-
-Bemerkungen
-
-ausgenommen Mais
-
-0.01
-0.01
+1
+Papayas
+1
+Pfirsiche (inkl.
+1
+Nektarinen und andere
+Hybriden)
+Stachelbeeren
+1
 0.5
+Auberginen
+Bohnen frisch, mit
 0.5
-0.1
-0.05
-0.05
-
-Trifloxystrobin
-"
-
-6
-
-0.01
-0.01
-0.02
-0.02
-0.01
-0.01
-0.01
-
-Obst
-Getreide
-Milch
-Zuckerrüben
-Tee
+Hülsen
+Erdbeeren
+0.5
+Kernobst
+0.5
+Kohlarten
+0.5
+Lauch
+0.5
+Stangensellerie
+0.5
+Steinobst
+0.5
+Tomaten
+0.5
+Gemüsepaprika
+0.3
+(Peperoni)
 Gerste
-Hafer
-Hartschalenobst
-Ölsaaten
-Gemüse
-Getreide
-Hülsenfrüchte
-getrocknet
-Obst
+0.3
+Melonen
+0.3
+Wein
+0.3
+Zitrusfrüchte
+0.3
+Cucurbitaceae
+0.2
 
 "
 
-5
+F
 
-ausgenommen
-Kartoffeln
+"
 
-20
-0.2
-0.2
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
+F
 
-übriges
-
-ausgenommen
-Hartschalenobst
-ausgenommen
-Erdbeeren, Johannisbeeren, Stachelbeeren, Trauben
-
-1
-
-119
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
+"
 Trifloxystrobin
-"
-
-F
-F
-
-1
-1
-
-"
-"
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Triflumizole
-"
 "
 
 120
 
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-F
-
-3
-
-Papayas
-Pfirsiche (inkl.
-Nektarinen und andere
-Hybriden)
-Stachelbeeren
-Auberginen
-Bohnen frisch, mit
-Hülsen
-Erdbeeren
-Kernobst
-Kohlarten
-Lauch
-Stangensellerie
-Steinobst
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Gerste
-Melonen
-Wein
-Zitrusfrüchte
-Cucurbitaceae
 Pflaumen (inkl.
 Zwetschgen)
 Karotten
-Knollensellerie
-Treibzichorien
-Bananen
-Ölsaaten
-Roggen
-Tee
-Triticale
-Weizen
-Randen
-Zuckerrüben
-Zwiebeln
-Trauben
-Kernobst
-Steinobst
 
-4
+0.2
+0.1
 
 5
 
 6
 Bemerkungen
 
-1
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-0.3
-0.3
-0.3
-0.3
-0.3
-0.2
-0.2
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.02
-0.02
-0.1
-0.05
-0.05
+ausgenommen Erdbeeren, Johannisbeeren, Stachelbeeren,
+Trauben
 
 übriges
 
@@ -22860,16 +23046,36 @@ Fremd- und Inhaltsstoffverordnung
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
+Trifloxystrobin
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Triflumizole
+"
+"
 Triflumuron
 "
 "
@@ -22882,6 +23088,21 @@ Triflusulfuron
 "
 Triforin
 
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
+F
 I
 I
 I
@@ -22894,6 +23115,21 @@ H
 H
 F
 
+Knollensellerie
+Treibzichorien
+Bananen
+Ölsaaten
+Roggen
+Tee
+Triticale
+Weizen
+Randen
+Spargel
+Zuckerrüben
+Zwiebeln
+Trauben
+Kernobst
+Steinobst
 Eier
 Fleisch
 Milch
@@ -22910,6 +23146,21 @@ Kernobst
 Stachelbeeren
 Steinobst
 
+0.1
+0.1
+0.05
+0.05
+0.05
+0.05
+0.05
+0.05
+0.02
+0.02
+0.02
+0.02
+0.1
+0.05
+0.05
 0.01
 0.01
 0.01
@@ -22922,31 +23173,6 @@ Steinobst
 0.01
 2
 
-Pflaumen (inkl.
-Zwetschgen)
-Einlegegurken
-Gurken
-Zucchini und Zucchetti
-Schwarzwurzeln
-Getreide
-Tee
-Tomaten
-Gemüse
-Hülsenfrüchte getrocknet
-Obst
-Ölsaaten
-Speisepilze wildwachsend
-Gerste
-Hafer
-Sojabohnen
-Roggen
-Triticale
-Weizen
-Mandarinen
-Orangen
-
-1
-
 "
 "
 "
@@ -22966,8 +23192,6 @@ F
 "
 "
 "
-"
-"
 
 F
 F
@@ -22976,62 +23200,10 @@ F
 F
 F
 F
-F
-F
-
-"
-"
-Trimethylsulfon,
-Kation
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-H
-H
-H
-H
-H
-H
-H
-H
-H
-
-3
-
-4
 
 2
 2
 2
-
-0.5
-0.5
-0.5
-0.3
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-20
-10
-10
-10
-5
-5
-5
-0.5
-0.5
 
 5
 
@@ -23041,19 +23213,22 @@ Bemerkungen
 ausgenommen
 Pflaumen
 
-übriges
-
-übriges
-aus der Anwendung
-von Glyphosat
-"
-"
-"
-"
-"
-"
-"
-"
+Pflaumen (inkl.
+1
+Zwetschgen)
+0.5
+Einlegegurken
+Gurken
+0.5
+Zucchini und Zucchetti 0.5
+Schwarzwurzeln
+0.3
+Getreide
+0.1
+Tee
+0.1
+Tomaten
+0.1
 
 121
 
@@ -23065,32 +23240,81 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
 3
 
 4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-5
+Triforin
+"
 
-6
-Bemerkungen
+F
+F
 
+"
+"
 Trimethylsulfon,
 Kation
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
+F
+F
+H
+H
+H
+H
+H
+H
+H
+H
+H
 H
 
 Gemüse
-
+0.05
+Hülsenfrüchte getrock- 0.05
+net
+Obst
+0.05
+Ölsaaten
+0.05
+Speisepilze wild20
+wachsend
+Gerste
+10
+Hafer
+10
+10
+Sojabohnen
+Roggen
+5
+Triticale
+5
+Weizen
+5
+Mandarinen
+0.5
+Orangen
+0.5
+Gemüse
 0.05
 
 "
@@ -23115,6 +23339,8 @@ Hülsenfrüchte
 getrocknet
 Obst
 
+0.05
+
 "
 
 H
@@ -23122,25 +23348,6 @@ H
 Ölsaaten
 
 0.05
-
-ausgenommen
-Speisepilze wildwachsend; aus der
-Anwendung von
-Glyphosat
-übriges; aus der
-Anwendung von
-Glyphosat
-aus der Anwendung
-von Glyphosat
-ausgenommen
-Mandarinen,
-Orangen; aus der
-Anwendung von
-Glyphosat
-ausgenommen
-Sojabohnen; aus der
-Anwendung von
-Glyphosat
 
 Trinexapac-ethyl
 Triticonazol
@@ -23167,11 +23374,9 @@ F
 Tritosulfuron
 Vamidothion
 "
-"
 
 F
 H
-I
 I
 I
 
@@ -23186,25 +23391,89 @@ Obst
 Getreide
 Kernobst
 Gemüse
-Obst
 
-Vinclozolin
-
-F
-
-0.05
+122
 
 0.01
 0.01
 0.5
 0.05
-0.05
+
+5
+
+6
+Bemerkungen
+
+übriges
+
+übriges
+aus der Anwendung
+von Glyphosat
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen Speisepilze wildwachsend; aus der Anwendung von Glyphosat
+übriges; aus der
+Anwendung von
+Glyphosat
+aus der Anwendung
+von Glyphosat
+ausgenommen Mandarinen, Orangen; aus
+der Anwendung von
+Glyphosat
+ausgenommen Sojabohnen; aus der Anwendung von
+Glyphosat
 
 inkl. Sulfoxid
 "
-ausgenommen
-Kernobst; inkl.
-Sulfoxid
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+Anwendungszweck
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Bemerkungen
+
+Vamidothion
+
+I
+
+Obst
+
+0.05
+
+ausgenommen Kernobst; inkl. Sulfoxid
+
+Vinclozolin
+
+F
+
+10
 
 "
 "
@@ -23226,127 +23495,71 @@ Salat
 5
 
 "
+"
 
+F
+F
+
+3
+3
+
+"
+"
+
+F
+F
+
+"
+"
+
+F
+F
+
+"
+
+F
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
+
+"
+"
+"
+"
+
+F
+F
+F
 F
 
 Auberginen
-
-3
-
-122
-
-10
-10
-5
-
-ausgenommen
-Heidelbeeren,
-Johannisbeeren,
-Preiselbeeren,
-Stachelbeeren,
-Wildbeeren
-ausgenommen
-Treibzichorien
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-Wirkstoff
-
-Anwen- Lebensmittel
-dungszweck
-
-Vinclozolin
-
-F
-
-"
-"
-
-F
-F
-
-"
-"
-
-F
-F
-
-"
-
-F
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-"
-
-F
-F
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-"
-"
-
-F
-F
-
-Zineb
-Ziram
-"
-
-F
-F
-F
-
-"
-"
-"
-"
-
-F
-F
-F
-F
-
-3
-
 Gemüsepaprika
 (Peperoni)
 Aprikosen
@@ -23377,31 +23590,18 @@ Gemüse
 Getreide
 Hülsenfrüchte
 getrocknet
-Obst
-Ölsaaten
 
-Kirschen
-Pflaumen (inkl.
-Zwetschgen)
-Birnen
-Tee
-Gemüse
-Getreide
-
-4
-
+10
 5
 
 6
 
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
+ausgenommen
+Heidelbeeren, Johannisbeeren, Preiselbeeren, Stachelbeeren,
+Wildbeeren
+ausgenommen
+Treibzichorien
 
-Bemerkungen
-
-3
 2
 2
 2
@@ -23424,25 +23624,10 @@ Bemerkungen
 0.05
 0.05
 0.05
-0.05
-0.05
 
 übriges
 ausgenommen
 Bohnen, Erbsen
-übriges
-ausgenommen
-Rapssaat
-s. Dithiocarbamate
-
-5
-2
-1
-0.2
-0.1
-0.1
-
-übriges
 
 123
 
@@ -23454,21 +23639,59 @@ Lebensmittel und Gebrauchsgegenstände
 
 2
 
+3
+
+4
+
 Wirkstoff
 
-Anwen- Lebensmittel
-dungszweck
+Anwendungszweck
+
+Lebensmittel
 
 Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
 
-Ziram
+Bemerkungen
+
+Vinclozolin
+"
 
 F
+F
 
-0.1
+Obst
+Ölsaaten
+
+0.05
+0.05
+
+Zineb
+Ziram
+"
+
+F
+F
+F
+
+übriges
+ausgenommen
+Rapssaat
+s. Dithiocarbamate
+
+"
+"
+"
+"
+"
+
+F
+F
+F
+F
+F
 
 "
 "
@@ -23484,9 +23707,6 @@ F
 F
 F
 
-Hülsenfrüchte getrocknet
-Obst
-Ölsaaten
 Trauben
 Tomaten
 Wein
@@ -23531,25 +23751,38 @@ Obst
 
 124
 
-3
-
-4
-
+Kirschen
+5
+Pflaumen (inkl.
+2
+Zwetschgen)
+Birnen
+1
+Tee
+0.2
+Gemüse
 0.1
+Getreide
+0.1
+Hülsenfrüchte getrock- 0.1
+net
+Obst
+0.1
+Ölsaaten
 0.1
 
 5
 
 6
-Bemerkungen
+
+übriges
 
 übriges
 s. Dithiocarbamate
 
 0.02
 
-inkl. RH 150’721
-(3-Amino-3-methyl2-oxopentyl-3,5dichloro-p-toluat)
+inkl. RH 150’721 (3Amino-3-methyl-2oxopentyl-3,5dichloro-p-toluat)
 
 ausgenommen
 Tomaten
@@ -24517,7 +24750,6 @@ pretiosus
 "
 "
 "
-Quecksilber
 
 4
 
@@ -24572,7 +24804,7 @@ wert
 mg/kg
 mg/kg
 
-"
+Quecksilber
 "
 "
 "
@@ -24779,6 +25011,14 @@ Folgenahrung
 
 "
 "
+"
+"
+"
+
+Wermut und Bitter,
+alkoholfrei
+Bier
+Bier, alkoholfrei
 
 4
 
@@ -24792,19 +25032,7 @@ Bemerkungen
 2
 200
 
-"
-
-Wermut und Bitter,
-alkoholfrei
-
 50
-
-Zinn
-"
-
-Bier
-Bier, alkoholfrei
-
 0.1
 0.1
 
@@ -24843,7 +25071,6 @@ Konserven in Dosen, die
 Zinn abgeben; bezogen auf
 essfertige Zubereitung
 übrige
-
 "
 "
 
@@ -28170,8 +28397,8 @@ Bedeutung
 Lebensmittel allgemein
 "
 Säuglingsanfangs- und Folgenahrung
-Plutoniumisotope
 Lebensmittel von geringer
+Plutoniumisotope
 und Transplutonium- Bedeutung
 elemente
 "
