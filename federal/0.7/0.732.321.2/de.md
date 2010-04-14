@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Übereinkommen vom 26. September 1986 über Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen"
 lang: "de"
-version: "2007-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20070606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20070606-de-pdf-a.pdf"
+version: "2010-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 6. Juni 2007)
+(Stand am 15. April 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in dem Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt werden,
@@ -276,17 +276,16 @@ Zivil- und Verwaltungsgerichtsbarkeit, im ersuchenden Staat in bezug auf
 Handlungen oder Unterlassungen bei der Wahrnehmung seiner Aufgaben
 und
 
-b)
-
-Befreiung von Steuern, Zöllen oder sonstigen Abgaben mit Ausnahme derjenigen, die normalerweise im Preis von Waren enthalten sind oder für
-
 5
 
 0.732.321.2
+b)
 
 Energie
 
+Befreiung von Steuern, Zöllen oder sonstigen Abgaben mit Ausnahme derjenigen, die normalerweise im Preis von Waren enthalten sind oder für
 Dienstleistungen gezahlt werden, in bezug auf die Durchführung seiner Hilfeleistungsaufgaben.
+
 (3) Der ersuchende Staat
 a)
 
@@ -348,8 +347,8 @@ für sie tätigen natürlichen Personen oder anderen Rechtsträger einleiten;
 b)
 
 die Verantwortung im Zusammenhang mit gerichtlichen Verfahren und mit
-Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger
-geltend gemacht werden;
+Ansprüchen übernehmen, die von Dritten gegen die hilfeleistende Partei
+oder gegen die für sie tätigen natürlichen Personen oder anderen Rechtsträger geltend gemacht werden;
 
 c)
 
@@ -476,19 +475,19 @@ Vorläufige Anwendung
 Ein Staat kann bei der Unterzeichnung oder zu einem späteren Zeitpunkt, bevor
 dieses Übereinkommen für ihn in Kraft tritt, erklären, dass er das Übereinkommen
 vorläufig anwenden wird.
+
+9
+
+0.732.321.2
 Art. 16
+
+Energie
 
 Änderungen
 
 (1) Ein Vertragsstaat kann Änderungen dieses Übereinkommens vorschlagen. Der
 Änderungsvorschlag wird dem Depositar vorgelegt, der ihn sofort an alle anderen
 Vertragsstaaten weiterleitet.
-9
-
-0.732.321.2
-
-Energie
-
 (2) Ersucht die Mehrheit der Vertragsstaaten den Depositar um Einberufung einer
 Konferenz zur Prüfung der Änderungsvorschläge, so lädt der Depositar alle Vertragsstaaten zur Teilnahme an dieser Konferenz ein, die frühestens 30 Tage nach
 Versenden der Einladungen beginnt. Jede auf der Konferenz mit Zweidrittelmehrheit
@@ -513,6 +512,9 @@ Depositar
 (1) Der Generaldirektor der Organisation ist der Depositar dieses Übereinkommens.
 (2) Der Generaldirektor der Organisation notifiziert den Vertragsstaaten und allen
 anderen Staaten umgehend
+
+10
+
 a)
 
 jede Unterzeichnung dieses Übereinkommens oder eines Änderungsprotokolls;
@@ -539,7 +541,11 @@ f)
 
 jede Kündigung nach Artikel 17.
 
+Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
+
 Art. 19
+
+0.732.321.2
 
 Verbindliche Wortlaute und beglaubigte Abschriften
 
@@ -547,13 +553,6 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 französischer, russischer und spanischer Wortlaut gleichermassen verbindlich sind,
 wird beim Generaldirektor der Internationalen Atomenergie-Organisation hinterlegt;
 dieser übermittelt den Vertragsstaaten und allen anderen Staaten beglaubigte Abschriften.
-
-10
-
-Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
-
-0.732.321.2
-
 Zu Urkund dessen haben die gehörig befugten Unterzeichneten dieses Übereinkommen, das nach Artikel 14 Absatz 1 zur Unterzeichnung aufliegt, unterschrieben.
 Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation auf einer Sondertagung in Wien am 26. September 1986.
 (Es folgen die Unterschriften)
@@ -564,7 +563,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 6. Juni 20073
+Geltungsbereich am 15. April 20103
 Vertragsstaaten
 
 Ratifikation
@@ -591,8 +590,8 @@ Belarus*
 26. Januar
 Belgien
 4. Januar
-22. August
 Bolivien*
+22. August
 Bosnien und Herzegowina
 30. Juni
 Brasilien
@@ -605,10 +604,12 @@ China*
 10. September
 Costa Rica
 16. September
+Dänemark
+26. September
 Deutschland*
 14. September
-28. Juli
 El Salvador*
+28. Juli
 Estland
 9. Mai
 Europäische Atomgemeinschaft
@@ -620,6 +621,8 @@ Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO)*
 19. Oktober
 Frankreich*
 6. März
+Gabun
+19. Februar
 Griechenland
 6. Juni
 Guatemala
@@ -636,14 +639,6 @@ Irland*
 13. September
 Island
 27. Januar
-Israel*
-25. Mai
-Italien*
-25. Oktober
-Japan*
-9. Juni
-Jordanien
-11. Dezember
 3
 
 12
@@ -666,6 +661,7 @@ Inkrafttreten
 2004
 1987
 1991
+2008
 1989
 2005 B
 1994 B
@@ -699,6 +695,8 @@ Inkrafttreten
 1987
 17. Oktober
 1991
+26. Oktober
+2008
 15. Oktober
 1989
 27. August
@@ -714,6 +712,7 @@ Inkrafttreten
 
 1990 B
 1989
+2008 B
 1991
 1988
 1988
@@ -722,14 +721,12 @@ Inkrafttreten
 2000
 1991
 2006
-1989
-1990
-1987
-1987
 
 19. November 1990
 6. April
 1989
+20. März
+2008
 7. Juli
 1991
 8. September 1988
@@ -743,16 +740,9 @@ Inkrafttreten
 1991
 26. Februar
 2006
-25. Juni
-1989
-25. November 1990
-10. Juli
-1987
-11. Januar
-1988
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen
 
@@ -764,6 +754,10 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Israel*
+Italien*
+Japan*
+Jordanien
 Kamerun
 Kanada*
 Katar
@@ -779,6 +773,7 @@ Liechtenstein
 Litauen
 Luxemburg
 Malaysia*
+Mali
 Marokko
 Mauritius*
 Mazedonien
@@ -787,11 +782,13 @@ Moldau
 Monaco*
 Mongolei
 Montenegro
+Mosambik
 Neuseeland*
 Nicaragua*
 Niederlande
 Nigeria
 Norwegen*
+Oman*
 Österreich*
 Pakistan*
 Panama
@@ -800,14 +797,11 @@ Philippinen
 Polen
 Portugal
 Rumänien*
-Russland*
-Saudi-Arabien*
-Schweden*
-Schweiz
-Serbien
-Singapur
-Slowakei*
 
+25. Mai
+25. Oktober
+9. Juni
+11. Dezember
 17. Januar
 12. August
 4. November
@@ -823,6 +817,7 @@ Slowakei*
 21. September
 26. September
 1. September
+1. Oktober
 7. Oktober
 17. August
 20. September
@@ -831,11 +826,13 @@ Slowakei*
 19. Juli
 11. Juni
 21. März
+30. Oktober
 11. März
 11. November
 23. September
 10. August
 26. September
+9. Juli
 21. November
 11. September
 1. April
@@ -844,18 +841,15 @@ Slowakei*
 24. März
 23. Oktober
 12. Juni
-23. Dezember
-3. November
-24. Juni
-31. Mai
-5. Februar
-15. Dezember
-10. Februar
 
 0.732.321.2
 
 Inkrafttreten
 
+1989
+1990
+1987
+1987
 2006
 2002
 2005 B
@@ -871,6 +865,7 @@ Inkrafttreten
 2000 B
 2000 B
 1987 U
+2007
 1993
 1992 B
 1996 N
@@ -879,11 +874,13 @@ Inkrafttreten
 1989
 1987
 2007 N
+2009 B
 1987 B
 1993 B
 1991
 1990
 1986 U
+2009 B
 1989
 1989 B
 1999
@@ -892,14 +889,14 @@ Inkrafttreten
 1988
 2003
 1990 B
-1986
-1989 B
-1992
-1988
-2002 N
-1997 B
-1993 N
 
+25. Juni
+1989
+25. November 1990
+10. Juli
+1987
+11. Januar
+1988
 16. Februar
 2006
 12. September 2002
@@ -927,6 +924,8 @@ Inkrafttreten
 2000
 2. Oktober
 1987
+31. Oktober
+2007
 7. November 1993
 17. September 1992
 17. November 1991
@@ -940,6 +939,7 @@ Inkrafttreten
 1987
 3. Juni
 2006
+29. November 2009
 11. April
 1987
 12. Dezember 1993
@@ -948,6 +948,8 @@ Inkrafttreten
 10. September 1990
 26. Februar
 1987
+8. August
+2009
 22. Dezember 1989
 12. Oktober
 1989
@@ -962,19 +964,6 @@ Inkrafttreten
 23. November 2003
 13. Juli
 1990
-26. Februar
-1987
-4. Dezember 1989
-25. Juli
-1992
-1. Juli
-1988
-27. April
-1992
-15. Januar
-1998
-1. Januar
-1993
 13
 
 0.732.321.2
@@ -989,6 +978,14 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Russland*
+Saudi-Arabien*
+Schweden*
+Schweiz
+Senegal
+Serbien
+Singapur
+Slowakei*
 Slowenien
 Spanien*
 Sri Lanka*
@@ -1012,6 +1009,14 @@ Weltorganisation für
 Meteorologie (WMO)*
 Zypern
 
+23. Dezember
+3. November
+24. Juni
+31. Mai
+24. Dezember
+5. Februar
+15. Dezember
+10. Februar
 7. Juli
 13. September
 11. Januar
@@ -1030,6 +1035,14 @@ Zypern
 9. Februar
 29. September
 
+1986
+1989 B
+1992
+1988
+2008
+2002 N
+1997 B
+1993 N
 1992 N
 1989
 1991 B
@@ -1048,6 +1061,21 @@ Zypern
 1990
 1987 B
 
+26. Februar
+1987
+4. Dezember 1989
+25. Juli
+1992
+1. Juli
+1988
+23. Januar
+2009
+27. April
+1992
+15. Januar
+1998
+1. Januar
+1993
 28. Juni
 1991
 14. Oktober
@@ -1106,6 +1134,6 @@ Inkrafttreten
 1989
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die englischen Texte können auf der Internet-Seite der International Atomic
-Energy Agency (IAEA) http://www.iaea.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
+Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
+www.iaea.org (http://ola.iaea.org/OLA) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.

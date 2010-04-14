@@ -4,8 +4,8 @@ sr: "0.732.321.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371"
 title: "Convention du 26 septembre 1986 sur l'assistance en cas d'accident nucléaire ou de situation d'urgence radiologique"
 lang: "fr"
-version: "2007-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20070606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20070606-fr-pdf-a.pdf"
+version: "2010-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1371_1371_1371/20100415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1371_1371_1371-20100415-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 3 mars 19881
 Instrument de ratification déposé par la Suisse le 31 mai 1988
 Entrée en vigueur pour la Suisse le 1er juillet 1988
 
-(Etat le 6 juin 2007)
+(Etat le 15
+
+avril 2010)
 
 Les Etats Parties à la présente Convention,
 sachant que des activités nucléaires sont menées dans un certain nombre d’Etats,
@@ -48,7 +50,7 @@ nucléaire ou d’une situation d’urgence radiologique afin d’en limiter le 
 les conséquences et de protéger la vie, les biens et l’environnement des effets des
 rejets radioactifs.
 
-RO 1988 1371; FF 1987 III 105
+RO 1988 1371
 1
 RO 1988 1370
 
@@ -481,7 +483,8 @@ Art. 15
 
 Application provisoire
 
-Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente Convention à titre provisoire.
+Un Etat peut, lors de la signature ou à une date ultérieure précédant l’entrée en vigueur de la présente Convention pour lui, déclarer qu’il appliquera la présente
+Convention à titre provisoire.
 Art. 16
 
 Amendements
@@ -572,7 +575,7 @@ quatre-vingt-six.
 
 Energie
 
-Champ d’application le 6 juin 20072
+Champ d’application le 15 avril 20102
 Etats parties
 
 Ratification
@@ -593,12 +596,12 @@ Arménie
 Australie*
 Autriche*
 Bangladesh
+Bélarus*
 Belgique
 Bolivie*
 Bosnie et Herzégovine
 Brésil
 Bulgarie
-Bélarus*
 Cameroun
 Canada*
 Chili
@@ -612,13 +615,13 @@ Corée (Sud)*
 Costa Rica
 Croatie
 Cuba*
+Danemark
 Egypte*
 El Salvador*
 Emirats arabes unis*
 Espagne*
 Estonie
 Etats-Unis*
-Finlande*
 
 10 août
 30 avril
@@ -630,18 +633,24 @@ Finlande*
 22 septembre
 21 novembre
 7 janvier
+26 janvier
 4 janvier
 22 août
 30 juin
 4 décembre
 24 février
-26 janvier
 17 janvier
 12 août
 22 septembre
 10 septembre
 4 janvier
 23 juin
+
+2
+
+12
+
+Entrée en vigueur
 
 1987
 2003 A
@@ -653,12 +662,12 @@ Finlande*
 1987
 1989
 1988 A
+1987
 1999
 2003 A
 1998 S
 1990
 1988
-1987
 2006
 2002
 2004
@@ -676,12 +685,12 @@ Finlande*
 23 octobre
 22 décembre
 7 février
+26 février
 4 février
 21 septembre
 1er mars
 4 janvier
 26 mars
-26 février
 16 février
 12 septembre
 23 octobre
@@ -699,12 +708,12 @@ Finlande*
 1987
 1989
 1988
+1987
 1999
 2003
 1992
 1991
 1988
-1987
 2006
 2002
 2004
@@ -712,71 +721,58 @@ Finlande*
 1989
 2005
 
-14 novembre
+14 novembre 2006 A
 8 juin
-16 septembre
-29 septembre
-8 janvier
-17 octobre
-28 juillet
-2 octobre
-13 septembre
-9 mai
-19 septembre
-27 novembre
-
-2006 A
 1990 A
+16 septembre 1991
+29 septembre 1992 S
+8 janvier
 1991
-1992 S
-1991
+26 septembre 2008
+17 octobre
 1988
+28 juillet
 2005 A
+2 octobre
 1987 A
-1989
+13 septembre 1989
+9 mai
 1994 A
-1988
-1990
+19 septembre 1988
 
 14 décembre
 9 juillet
 17 octobre
 8 octobre
 8 février
+26 octobre
 17 novembre
 27 août
 2 novembre
 14 octobre
 9 juin
 20 octobre
-28 décembre
 
 2006
 1990
 1991
 1991
 1991
+2008
 1988
 2005
 1987
 1989
 1994
 1988
-1990
-
-2
-
-12
-
-Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-0.732.321.2
+(http://www.dfae.admin.ch/traites).
 
 Assistance en cas d’accident nucléaire
 ou de situation d’urgence radiologique – conv.
+
+0.732.321.2
 
 Etats parties
 
@@ -790,7 +786,9 @@ réserve de ratification
 
 Entrée en vigueur
 
+Finlande*
 France*
+Gabon
 Grèce
 Guatemala
 Hongrie
@@ -813,6 +811,7 @@ Lituanie
 Luxembourg
 Macédoine
 Malaisie*
+Mali
 Maroc
 Maurice*
 Mexique
@@ -820,20 +819,18 @@ Moldova
 Monaco*
 Mongolie
 Monténégro
+Mozambique
 Nicaragua*
 Nigéria
 Norvège*
 Nouvelle-Zélande*
-Organisation des Nations Unies
-pour l’alimentation et
-l’agriculture (FAO)*
-Organisation mondiale de la santé
-(OMS)*
-Organisation météorologique
-mondiale (OMM)*
+Oman*
 
+27 novembre 1990
 6 mars
 1989
+19 février
+2008 A
 6 juin
 1991
 8 août
@@ -870,6 +867,8 @@ mondiale (OMM)*
 26 septembre 2000 A
 20 septembre 1996 S
 1er septembre 1987 Si
+1er octobre
+2007
 7 octobre
 1993
 17 août
@@ -884,14 +883,20 @@ mondiale (OMM)*
 1987
 21 mars
 2007 S
+30 octobre
+2009 A
 11 novembre 1993 A
 10 août
 1990
 26 septembre 1986 Si
 11 mars
 1987 A
+9 juillet
+2009 A
 
+28 décembre
 6 avril
+20 mars
 7 juillet
 8 septembre
 10 avril
@@ -914,6 +919,7 @@ mondiale (OMM)*
 27 octobre
 17 novembre
 2 octobre
+31 octobre
 7 novembre
 17 septembre
 10 juin
@@ -921,12 +927,16 @@ mondiale (OMM)*
 19 août
 12 juillet
 3 juin
+29 novembre
 12 décembre
 10 septembre
 26 février
 11 avril
+8 août
 
+1990
 1989
+2008
 1991
 1988
 1987
@@ -949,6 +959,7 @@ mondiale (OMM)*
 2000
 1991
 1987
+2007
 1993
 1992
 1988
@@ -956,48 +967,26 @@ mondiale (OMM)*
 1989
 1987
 2006
+2009
 1993
 1990
 1987
 1987
+2009
 
-19 octobre
-
-1990 A
-
-19 novembre
-
-1990
-
-10 août
-
-1988 A
-
-10 septembre 1988
-
-17 avril
-
-1990 A
-
-18 mai
-
-1990
 13
 
 0.732.321.2
 
-Energie
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-Signature sans
-réserve de ratification
-(Si)
-
+Organisation des Nations Unies
+pour l’alimentation et
+l’agriculture (FAO)*
+Organisation météorologique
+mondiale (OMM)*
+Organisation mondiale de la santé
+(OMS)*
 Pakistan*
 Panama
 Pays-Bas
@@ -1011,6 +1000,7 @@ Roumanie*
 Royaume-Uni*
 Russie*
 Saint-Vincent-et-les Grenadines
+Sénégal
 Serbie
 Singapour
 Slovaquie*
@@ -1025,7 +1015,39 @@ Turquie*
 Ukraine*
 Uruguay
 Vietnam*
+*
 
+14
+
+Energie
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
+
+19 octobre
+
+1990 A
+
+19 novembre
+
+1990
+
+17 avril
+
+1990 A
+
+18 mai
+
+1990
+
+10 août
 11 septembre
 1er avril
 23 septembre
@@ -1039,6 +1061,7 @@ Vietnam*
 9 février
 23 décembre
 18 septembre
+24 décembre
 5 février
 15 décembre
 10 février
@@ -1054,12 +1077,7 @@ Vietnam*
 21 décembre
 29 septembre
 
-*
-
-14
-
-Entrée en vigueur
-
+1988 A
 1989 A
 1999
 1991
@@ -1073,6 +1091,7 @@ Entrée en vigueur
 1990
 1986
 2001 A
+2008
 2002 S
 1997 A
 1993 S
@@ -1088,6 +1107,7 @@ Entrée en vigueur
 1989 A
 1987 A
 
+10 septembre
 12 octobre
 2 mai
 24 octobre
@@ -1101,6 +1121,7 @@ Entrée en vigueur
 12 mars
 26 février
 19 octobre
+23 janvier
 27 avril
 15 janvier
 1er janvier
@@ -1116,6 +1137,7 @@ Entrée en vigueur
 21 janvier
 30 octobre
 
+1988
 1989
 1999
 1991
@@ -1129,6 +1151,7 @@ Entrée en vigueur
 1990
 1987
 2001
+2009
 1992
 1998
 1993
@@ -1147,4 +1170,6 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations, ne sont pas publiées au RO. Les textes en anglais pourront être
 consultés à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA) http://www.iaea.org/Publications/Documents/Conventions/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+(AIEA) http://www.iaea.org (http://ola.iaea.org/OLA/treaties/multi.asp) ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
