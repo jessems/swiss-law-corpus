@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2009-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-de-pdf-a.pdf"
+version: "2010-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 11. Dezember 2009)
+(Stand am 16. April 2010)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -135,8 +135,8 @@ Teil III
 Art. 6
 (1) Jeder Mensch hat ein angeborenes Recht auf Leben. Dieses Recht ist gesetzlich
 zu schützen. Niemand darf willkürlich seines Lebens beraubt werden.
-(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden,
-die zur Zeit der Begehung der Tat in Kraft waren und die den Bestimmungen dieses
+(2) In Staaten, in denen die Todesstrafe nicht abgeschafft worden ist, darf ein Todesurteil nur für schwerste Verbrechen auf Grund von Gesetzen verhängt werden, die
+zur Zeit der Begehung der Tat in Kraft waren und die den Bestimmungen dieses
 Paktes und der Konvention über die Verhütung und Bestrafung des Völkermordes
 nicht widersprechen. Diese Strafe darf nur auf Grund eines von einem zuständigen
 Gericht erlassenen rechtskräftigen Urteils vollstreckt werden.
@@ -183,8 +183,7 @@ rechtmässigen Gerichtsentscheidung die Freiheit entzogen oder die aus
 einem solchen Freiheitsentzug bedingt entlassen worden ist;
 ii) jede Dienstleistung militärischer Art sowie in Staaten, in denen die
 Wehrdienstverweigerung aus Gewissensgründen anerkannt wird, jede
-für Wehrdienstverweigerer gesetzlich vorgeschriebene nationale
-Dienstleistung;
+für Wehrdienstverweigerer gesetzlich vorgeschriebene nationale Dienstleistung;
 iii) jede Dienstleistung im Falle von Notständen oder Katastrophen, die das
 Leben oder das Wohl der Gemeinschaft bedrohen;
 iv) jede Arbeit oder Dienstleistung, die zu den normalen Bürgerpflichten
@@ -696,8 +695,8 @@ Menschenrechte und Grundfreiheiten
 
 Art. 42
 (1) a) Wird eine nach Artikel 41 dem Ausschuss unterbreitete Sache nicht zur
-Zufriedenheit der beteiligten Vertragsstaaten geregelt, so kann der Ausschuss mit vorheriger Zustimmung der beteiligten Vertragsstaaten eine ad
-hoc-Vergleichskommission (im folgenden als «Kommission» bezeichnet)
+Zufriedenheit der beteiligten Vertragsstaaten geregelt, so kann der Ausschuss mit vorheriger Zustimmung der beteiligten Vertragsstaaten eine
+ad hoc-Vergleichskommission (im folgenden als «Kommission» bezeichnet)
 einsetzen. Die Kommission stellt den beteiligten Vertragsstaaten ihre guten
 Dienste zur Verfügung, um auf der Grundlage der Achtung dieses Paktes eine gütliche Regelung der Sache herbeizuführen.
 b)
@@ -1776,14 +1775,14 @@ Erklärung betreffend Anerkennung der Zuständigkeit
 des Ausschusses für Menschenrechte auf Grund des Artikels 41
 Schweiz
 Die Schweiz erklärt auf Grund des Artikels 41, dass sie für einen Zeitraum von fünf
-Jahren (ab dem 15. Juni 2005)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
+Jahren (ab dem 16. April 2010)7 die Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen anerkennt, in denen ein
 Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen aus dem Pakt nicht nach.
 
 7
 
 24
 
-AS 2005 2615
+AS 2010 2987
 
 Bürgerliche und politische Rechte
 
