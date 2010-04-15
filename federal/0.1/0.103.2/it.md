@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2009-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-it-pdf-a.pdf"
+version: "2010-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 11 dicembre 2009)
+(Stato 16 aprile 2010)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -1907,7 +1907,7 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, eccetto quelle della
 Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
@@ -1917,7 +1917,7 @@ Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
 Svizzera
 La Svizzera dichiara, in virtù dell’articolo 41, di riconoscere, per una durata di
-cinque anni (a decorrere dal 15 giugno 2005)7, la competenza del Comitato dei diritti
+cinque anni (a decorrere dal 16 aprile 2010)7, la competenza del Comitato dei diritti
 dell’uomo di accogliere e esaminare comunicazioni nelle quali uno Stato parte
 afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Patto.
 
@@ -1925,7 +1925,7 @@ afferma che un altro Stato parte non adempie i suoi obblighi derivantigli dal Pa
 
 24
 
-RU 2005 2615
+RU 2010 2987
 
 Diritti civili e politici
 
