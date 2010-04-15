@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2009-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20091211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20091211-fr-pdf-a.pdf"
+version: "2010-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 11
+(Etat le 16
 
-décembre 2009)
+avril 2010)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -1914,7 +1914,7 @@ Déclaration reconnaissant la compétence du Comité des droits
 de l’homme en vertu de l’art. 41
 Suisse
 La Suisse déclare, en vertu de l’art. 41, qu’elle reconnaît, pour une durée de cinq ans
-(à partir du 15 juin 2005),6 la compétence du Comité des droits de l’homme pour
+(à partir du 16 avril 2010),6 la compétence du Comité des droits de l’homme pour
 recevoir et examiner des communications dans lesquelles un Etat partie prétend
 qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre du Pacte.
 
@@ -1929,7 +1929,7 @@ Art. 10, par. 2, let. b:
 
 24
 
-RO 2005 2615
+RO 2010 2987
 Art. 1 al. 1 de l’AF du 13 déc. 1991 (RO 1993 747)
 RO 2007 3837
 
