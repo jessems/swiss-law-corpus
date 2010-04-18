@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "542"
 title: "Reglement der Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/52520/de"
+version: "2010-04-19"
+source: "https://www.lexfind.ch/tolv/52522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9876"
 format: "pdf"
 ---
@@ -32,11 +32,50 @@ Fundstelle
 G 2007 237
 
 Änderungen
+
+Tabelle (34KB)
+
 Rechtstext
 
 HTML
 
-PDF (121KB)
+PDF (122KB)
+
+Tabelle der Änderungen des Reglements der Fakultät II für Kultur- und Sozialwissenschaften der
+Universität Luzern (Fakultätsreglement ) vom 19. März 2007 (G 2007 237)
+Nr. der
+Änderung
+
+Ändernder Erlass
+
+Datum
+
+Kantonsblatt
+Jahrgang
+Seite
+
+Gesetzessammlung
+Jahrgang
+Seite
+
+Geänderte Stellen
+
+Art der
+Änderung
+
+1.
+
+Änderung
+
+19. 4. 10
+
+—
+
+G 2010 123
+
+§ 13
+
+geändert
 
 SRL Nr. 542
 Reglement
@@ -289,8 +328,8 @@ In der Fakultätsversammlung sind folgende Gruppierungen und Vertretungen stimmb
 a. alle hauptamtlichen, das heisst ordentlichen und ausserordentlichen Professorinnen
 und Professoren,
 b. vier Vertreterinnen oder Vertreter der Assistenzprofessorinnen und -professoren sowie der SNF-Förderprofessorinnen und -professoren,
-c. eine Vertreterin oder ein Vertreter der Assistierenden und der Oberassistierenden,
-d. eine Vertreterin oder ein Vertreter der Studierenden,
+c. zwei Vertreterinnen oder Vertreter der Assistierenden und Oberassistierenden,4
+d. zwei Vertreterinnen oder Vertreter der Studierenden,5
 e. eine Vertreterin oder ein Vertreter des administrativen und des technischen Personals.
 2
 Die Stimmen der in Absatz 1c bis e genannten Gruppierungen sowie weiterer Stimmberechtigter gemäss Absatz 6 dürfen die Stimmen der in Absatz 1a und b genannten
@@ -312,18 +351,25 @@ Die Fakultätsversammlung kann weiteren Personen das Stimmrecht ad personam zuer
 Die Fakultätsversammlung kann weitere Personen zu den Sitzungen oder zu einzelnen
 Traktanden beiziehen. Diese geniessen kein Stimmrecht.
 
-§ 14
-1
+4
+5
 
-Beschlussfassung
-
-Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder an der Sitzung anwesend ist. § 13 Absatz 2 gilt analog.
+Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).
+Fassung gemäss Änderung vom 19. April 2010, in Kraft seit dem 19. April 2010 (G 2010 123).
 
 6
 
 Nr. 542
 
+§ 14
+
+Beschlussfassung
+
+1
+
+Die Fakultätsversammlung ist beschlussfähig, wenn mindestens die Hälfte der stimmberechtigten Mitglieder an der Sitzung anwesend ist. § 13 Absatz 2 gilt analog.
 2
+
 Die Fakultätsversammlung beschliesst mit einfacher Mehrheit der abgegebenen Stimmen. Enthaltungen werden nicht mitgezählt.
 3
 
@@ -334,9 +380,11 @@ Die Fakultätsversammlung kann in dringlichen Fällen Zirkulationsbeschlüsse fa
 Für Anträge auf Berufung, Beförderung und Entlassung von Professorinnen und Professoren bedarf es zusätzlich zur Mehrheit aller abgegebenen Stimmen der einfachen
 Mehrheit der Stimmen aller stimmberechtigten ordentlichen und ausserordentlichen Professorinnen und Professoren.
 5
+
 Bei Abstimmungen über Promotionen und Habilitationen dürfen nur diejenigen
 Stimmberechtigten mitwirken, die den entsprechenden akademischen Grad erreicht haben.
 6
+
 Abstimmungen erfolgen durch Handerheben, wenn nicht ein Viertel der anwesenden
 Mitglieder eine geheime Abstimmung verlangt.
 7
@@ -353,7 +401,6 @@ Eine Wahl bedarf in den ersten beiden Wahlgängen der Stimmen der Mehrheit aller
 stimmberechtigten Mitglieder. Ab dem dritten Wahlgang genügt die einfache Mehrheit
 der abgegebenen Stimmen, wobei Enthaltungen nicht mitgezählt werden.
 2
-
 Wahlen erfolgen durch Handerheben, wenn nicht ein Viertel der anwesenden Mitglieder eine geheime Wahl verlangt.
 3
 
@@ -372,21 +419,21 @@ das Dekanatssekretariat bilden das Dekanat.
 
 Die Dekanin oder der Dekan leitet das Dekanat.
 
-§ 17
-
-Dekanin oder Dekan
-Die Dekanin oder der Dekan führt die Geschäfte der Fakultät und vertritt sie nach aussen. Sie oder er ist der Fakultätsversammlung rechenschaftspflichtig.
-1
-
 Nr. 542
 
-7
+§ 17
 
+7
+Dekanin oder Dekan
+
+1
+
+Die Dekanin oder der Dekan führt die Geschäfte der Fakultät und vertritt sie nach aussen. Sie oder er ist der Fakultätsversammlung rechenschaftspflichtig.
 2
+
 In zeitlich dringenden Fällen ist die Dekanin oder der Dekan berechtigt, Geschäfte der
 Fakultätsversammlung zu erledigen – vorbehältlich deren nachträglicher Zustimmung.
 3
-
 Die Dekanin oder der Dekan wird von der Fakultätsversammlung aus der Gruppe der
 ordentlichen und ausserordentlichen Professorinnen und Professoren in der Regel auf
 eine Amtsperiode von zwei Jahren gewählt. Eine Wiederwahl ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
@@ -431,13 +478,13 @@ ist möglich. Die Gesamtamtsdauer beträgt maximal sechs Jahre.
 Prodekaninnen oder Prodekane können die Dekanin oder den Dekan im Falle einer
 Verhinderung oder in ihrem oder seinem Auftrag in allen Angelegenheiten vertreten.
 
-3
-Den Prodekanninen und Prodekanen können spezifische Zuständigkeiten zugewiesen
-werden.
-
 8
 
 Nr. 542
+
+3
+Den Prodekaninnen und Prodekanen können spezifische Zuständigkeiten zugewiesen
+werden.
 
 § 19
 
@@ -465,7 +512,6 @@ den Kommissionen zu.
 
 Im Falle von Abstimmungen beschliessen Kommissionen jeweils mit einfacher Mehrheit der abgegebenen Stimmen.
 4
-
 Die Fakultätsversammlung weist den Kommissionen Aufgaben zu und nimmt Anträge
 und Tätigkeitsberichte entgegen. Sie kann für die Kommissionen Geschäftsordnungen
 erlassen.
@@ -485,6 +531,10 @@ Er tagt unter dem Vorsitz einer Person, die von den Mitgliedern des Prüfungsaus
 
 Er gibt sich ein Reglement, das der Genehmigung durch die Fakultätsversammlung unterliegt.
 
+Nr. 542
+
+9
+
 VI. Schlussbestimmungen
 § 22
 
@@ -492,19 +542,14 @@ Wegleitung
 
 Die Fakultätsversammlung kann eine Wegleitung zu diesem Reglement formulieren.
 
-Nr. 542
-
 § 23
 
-9
 Aufhebung bisherigen Rechts
-
-Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 20024 wird aufgehoben.
+Das Reglement der Fakultät II für Geisteswissenschaften der Universität Luzern (Fakultätsreglement) vom 21. Oktober 20026 wird aufgehoben.
 
 § 24
 
 Übergangsbestimmungen
-
 Die bis zum Inkrafttreten dieses Reglements erteilten Stimmrechte bleiben bis zum Austritt der Personen erhalten.
 
 § 25
@@ -518,6 +563,6 @@ Im Namen der Fakultätsversammlung
 Der Dekan: Prof. Dr. Gaetano Romano
 Der Protokollführer: Rayk Meckel M.A.
 
-4
+6
 
 G 2002 585 (SRL Nr. 542)
