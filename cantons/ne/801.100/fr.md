@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/62795/fr"
+version: "2010-04-20"
+source: "https://www.lexfind.ch/tolv/62796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'exercice des professions médicales
 universitaires et des autres professions de la santé1)
 
 Etat au
-er
-1 mars 2010
+20 avril 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -402,6 +401,17 @@ réservées
 Art. 18 Sont réservées les dispositions spéciales concernant les pharmacies
 et les drogueries, ainsi que celles concernant les dispositifs médicaux.
 
+Promotion et
+soutien aux
+professions de la
+santé
+
+Art. 18a18) Conformément à l'article 74 de la loi de santé (LS), du 6 février
+1995, le département soutient financièrement, sous forme d'indemnités au
+sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1er
+février 199919), l'organisation neuchâteloise du monde du travail santé-social
+(OrTra santé-social), en vue de promouvoir et de soutenir les professions de la
+santé.
 14)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
@@ -411,6 +421,11 @@ Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 17)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A du
 22 février 2010 (FO 2010 N° 8)
+18)
+er
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
+19)
+RSN 601.8
 15)
 
 5
@@ -420,7 +435,7 @@ CHAPITRE 2
 Dispositions spéciales
 PREMIERE
 PARTIE:
-UNIVERSITAIRES18)
+UNIVERSITAIRES20)
 Médecin
 
 PROFESSIONS
@@ -468,7 +483,7 @@ Les dispositions concernant l'exploitation de pharmacies font l'objet d'un
 règlement spécial.
 Chiropraticien
 
-Art. 22a19) 1L'autorisation de pratiquer dans le canton en qualité de
+Art. 22a21) 1L'autorisation de pratiquer dans le canton en qualité de
 chiropraticien confère à son titulaire le droit d'examiner, diagnostiquer,
 prescrire des agents thérapeutiques et ordonner des traitements particuliers
 ainsi qu'évaluer et traiter les troubles fonctionnels et les états douloureux dus à
@@ -481,8 +496,8 @@ diagnostic, notamment d'examens radiologiques ainsi que la prescription
 d'agents thérapeutiques, sont autorisés dans la mesure où ils s'appuient sur
 une formation spécifique et sur la pratique de la profession.
 
-18)
-19)
+20)
+21)
 
 6
 
@@ -549,9 +564,9 @@ autre titre jugé équivalent par le département.
 Section 3: Chiropraticien
 Activité autorisée
 
-Art. 2820)
+Art. 2822)
 
-20)
+22)
 
 Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
 
@@ -560,7 +575,7 @@ Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
 801.100
 Titre requis
 
-Art. 2921)
+Art. 2923)
 
 Section 4: Diététicien
 Activité autorisée
@@ -620,7 +635,7 @@ Art. 35 L'autorisation de pratiquer dans le canton en qualité d'ergothérapeute
 confère à son titulaire le droit de participer à l'ensemble des mesures médicothérapeutiques visant à permettre au patient de retrouver ou de conserver une
 autonomie personnelle optimale dans les actes de la vie quotidienne en
 stimulant sa capacité de les accomplir.
-21)
+23)
 
 8
 
@@ -672,7 +687,7 @@ d'un autre titre jugé équivalent par le département.
 Section 9: Logopédiste-orthophoniste
 Activité autorisée
 
-Art. 4122) 1L'autorisation de pratiquer dans le canton en qualité de
+Art. 4124) 1L'autorisation de pratiquer dans le canton en qualité de
 logopédiste-orthophoniste confère à son titulaire le droit de s'occuper de la
 prévention, de l'évaluation, de la correction et du traitement des troubles du
 langage et de la phonation consécutifs à des problèmes organiques ou
@@ -684,9 +699,9 @@ s'agit de défauts importants pris en charge par le canton conformément au
 règlement transitoire d’exécution de la loi fédérale concernant l’adoption et la
 modification d’actes dans le cadre de la réforme de la péréquation financière et
 de la répartition des tâches entre la Confédération et les cantons (RPT) en
-matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200723).
-22)
-23)
+matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200725).
+24)
+25)
 
 Teneur selon R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 RSN 410.131.6
@@ -944,16 +959,16 @@ antérieur
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant la réclame dans les professions médicales, médicales
-auxiliaires et paramédicales, du 9 juin 196124);
+auxiliaires et paramédicales, du 9 juin 196126);
 b) l'arrêté sur le service de garde dans les professions médicales, du 17 mars
-198625);
+198627);
 c) le règlement sur l'exercice de la chiropratique et des professions médicales
-auxiliaires, du 3 septembre 195226);
+auxiliaires, du 3 septembre 195228);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
-juin 196127);
-e) le règlement concernant les techniciens dentistes, du 21 octobre 195228);
+juin 196129);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 195230);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
-31 janvier 199629).
+31 janvier 199631).
 Entrée en vigueur
 
 Art. 64
@@ -967,19 +982,19 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
+26)
 
 RLN III 40
 RLN XI 379
-26)
-RLN II 394
-27)
-RLN III 43
 28)
-RLN II 426
+RLN II 394
 29)
+RLN III 43
+30)
+RLN II 426
+31)
 RSN 800.100
-25)
+27)
 
 13
 
