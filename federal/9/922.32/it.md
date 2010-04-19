@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20090701-it-pdf-a.pdf"
+version: "2010-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-it-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20090701-de-pdf-a.pdf"
+version: "2010-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von internationaler und nationaler Bedeutung
 922.32
 
 (WZVV)
-vom 21. Januar 1991 (Stand am 1. Juli 2009)
+vom 21. Januar 1991 (Stand am 20. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 20. Juni 19861
@@ -77,9 +77,9 @@ d.
 
 allenfalls einen Perimeter ausserhalb des Schutzgebietes, in welchem Wildschäden vergütet werden.
 
-3 Das Inventar ist Bestandteil dieser Verordnung, wird aber ausschliesslich in elekt-
+3 Das Inventar ist Bestandteil dieser Verordnung, wird aber ausschliesslich in elek-
 
-ronischer Form auf der Internetseite des Bundesamtes für Umwelt (Bundesamt)5
+tronischer Form auf der Internetseite des Bundesamtes für Umwelt (Bundesamt)5
 ausserhalb der Amtlichen Sammlung des Bundesrechtes (AS) veröffentlicht (Art. 5
 des Publikationsgesetzes vom 18. Juni 20046).7
 Art. 38
@@ -134,10 +134,10 @@ werden.
 
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
-www.bafu.admin.ch/jagd_wildtiere/00483/00789/index.html?lang=de
+www.bafu.admin.ch/schutzgebiete-inventare/07853/index.html?lang=de
 SR 170.512
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
-(AS 2009 2525).
+(AS 2009 2525, 2010 1567).
 Fassung gemäss Ziff. II der V vom 18. Febr. 2004 (AS 2004 1265).
 
 Wasser- und Zugvogelreservate
@@ -264,9 +264,8 @@ das Bundesamt.18
 4
 
 SR 172.010
-Eingefügt durch Ziff. II 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die
-Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703). Fassung gemäss
-Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
+Eingefügt durch Ziff. II 21 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703). Fassung gemäss Ziff. I
+der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2525).
 SR 451
 Fassung gemäss Ziff. I der V vom 13. Mai 2009, in Kraft seit 1. Juli 2009
 (AS 2009 2525).
@@ -465,7 +464,6 @@ ausnahmsweise nach dem Umfang von überdurchschnittlich hohen Schäden.
 Abgeltungen gewährt.
 Art. 16
 Aufgehoben
-
 Art. 16a
 
 Zuständigkeit und Verfahren
