@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20070315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20070315-fr-pdf-a.pdf"
+version: "2010-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20100420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20100420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 20 juin 19961
 Instrument de ratification déposé par la Suisse le 12 septembre 1996
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 15 mars 2007)
+(Etat le 20
+
+avril 2010)
 
 Préambule
 Les Parties contractantes,
@@ -679,7 +681,7 @@ Fait à Vienne, le 17 juin 1994.
 
 Energie
 
-Champ d’application le 15 mars 20075
+Champ d’application le 20 avril 20105
 Etats parties
 
 Ratification
@@ -687,6 +689,7 @@ Adhésion (A)
 
 Afrique du Sud
 Allemagne
+Arabie Saoudite
 Argentine
 Arménie
 Australie
@@ -706,6 +709,7 @@ de l’énergie atomique
 Corée (Sud)
 Croatie
 Danemark*
+Emirats arabes unis
 Espagne
 Estonie
 Etats-Unis
@@ -716,18 +720,17 @@ Hongrie
 Inde
 Indonésie
 Irlande
+Islande
 Italie
 Japon
+Jordanie
 Koweït
 Lettonie
 Liban
-Lituanie
-Luxembourg
-Macédoine
-Mali
 
 24 décembre
 20 janvier
+18 mars
 17 avril
 21 septembre
 24 décembre
@@ -744,6 +747,7 @@ Mali
 
 1996
 1997
+2010 A
 1997
 1998
 1996
@@ -760,6 +764,7 @@ Mali
 
 24 mars
 20 avril
+16 juin
 16 juillet
 20 décembre
 24 mars
@@ -776,6 +781,7 @@ Mali
 
 1997
 1997
+2010
 1997
 1998
 1997
@@ -794,6 +800,7 @@ Mali
 19 septembre
 18 avril
 13 novembre
+31 juillet
 4 juillet
 3 février
 11 avril
@@ -804,20 +811,19 @@ Mali
 31 mars
 12 avril
 11 juillet
+4 juin
 15 avril
 12 mai
+12 juin
 11 mai
 25 octobre
 5 juin
-12 juin
-7 avril
-15 mars
-13 mai
 
 2000 A
 1995
 1996
 1998
+2009 A
 1995
 2006 A
 1999
@@ -828,20 +834,19 @@ Mali
 2005
 2002
 1996
+2008
 1998
 1995
+2009
 2006 A
 1996 A
-1996
-1996
-1997
-2006 A
 1996
 
 30 avril
 24 octobre
 24 octobre
 11 février
+29 octobre
 24 octobre
 4 mai
 10 juillet
@@ -852,20 +857,19 @@ Mali
 29 juin
 11 juillet
 24 octobre
+2 septembre
 14 juillet
 24 octobre
+10 septembre
 9 août
 23 janvier
-24 octobre
-24 octobre
-6 juillet
-13 juin
 24 octobre
 
 2000
 1996
 1996
 1999
+2009
 1996
 2006
 1999
@@ -876,14 +880,12 @@ Mali
 2005
 2002
 1996
+2008
 1998
 1996
+2009
 2006
 1997
-1996
-1996
-1997
-2006
 1996
 
 5
@@ -893,7 +895,7 @@ Mali
 Entrée en vigueur
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.732.020
 
@@ -904,8 +906,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Libye
+Lituanie
+Luxembourg
+Macédoine
+Mali
+Malte
 Mexique
 Moldova
+Nigéria
 Norvège
 Pakistan
 Pays-Bas*
@@ -919,6 +928,7 @@ Guernesey
 Ile de Man
 Jersey
 Russie
+Sénégal
 Singapour
 Slovaquie
 Slovénie
@@ -929,8 +939,15 @@ Turquie
 Ukraine*
 Uruguay
 
+13 août
+12 juin
+7 avril
+15 mars
+13 mai
+15 novembre
 26 juillet
 7 mai
+4 avril
 29 septembre
 30 septembre
 15 octobre
@@ -944,6 +961,7 @@ Uruguay
 17 janvier
 17 janvier
 12 juillet
+24 décembre
 15 décembre
 7 mars
 20 novembre
@@ -959,8 +977,15 @@ Uruguay
 
 Entrée en vigueur
 
+2009 A
+1996
+1997
+2006 A
+1996
+2007 A
 1996
 1998 A
+2007
 1994
 1997
 1996
@@ -974,6 +999,7 @@ Entrée en vigueur
 1996
 1996
 1996
+2008 A
 1997 A
 1995
 1996
@@ -984,8 +1010,15 @@ Entrée en vigueur
 1998
 2003
 
+11 novembre
+24 octobre
+6 juillet
+13 juin
+24 octobre
+13 février
 24 octobre
 5 août
+3 juillet
 24 octobre
 29 décembre
 13 janvier
@@ -999,6 +1032,7 @@ Entrée en vigueur
 24 octobre
 24 octobre
 24 octobre
+24 mars
 15 mars
 24 octobre
 18 février
@@ -1009,21 +1043,29 @@ Entrée en vigueur
 7 juillet
 2 décembre
 
+2009
+1996
+1997
+2006
+1996
+2008
+1996
+1998
+2007
+1996
+1997
+1997
+1997
 1996
 1998
 1996
-1997
-1997
-1997
-1996
-1998
 1996
 1996
 1996
 1996
 1996
 1996
-1996
+2009
 1998
 1996
 1997
