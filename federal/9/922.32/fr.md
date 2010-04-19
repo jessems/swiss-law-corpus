@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordonnance du 21 janvier 1991 sur les réserves d'oiseaux d'eau et de migrateurs d'importance internationale et nationale (OROEM)"
 short: "OROEM"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20090701-fr-pdf-a.pdf"
+version: "2010-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20100420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20100420-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importance internationale et nationale
 922.32
 
 (OROEM)
-du 21 janvier 1991 (Etat le 1er juillet 2009)
+du 21 janvier 1991 (Etat le 20 avril 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 11 de la loi fédérale du 20 juin 19861 sur la chasse et la protection des
@@ -146,9 +146,9 @@ les chiens doivent être tenus en laisse; les dispositions particulières prises
 vertu de l’art. 2, al. 2, sont réservées;
 
 RS 170.512
-www.bafu.admin.ch/jagd_wildtiere/00483/00789/index.html?lang=fr
+www.bafu.admin.ch/schutzgebiete-inventare/07853/index.html?lang=fr
 Nouvelle teneur selon le ch. I de l’O du 13 mai 2009, en vigueur depuis le 1er juillet 2009
-(RO 2009 2525).
+(RO 2009 2525, 2010 1567).
 Nouvelle teneur selon le ch. II de l’O du 18 fév. 2004 (RO 2004 1265).
 
 Réserves d’oiseaux d’eau et de migrateurs
