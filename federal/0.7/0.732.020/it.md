@@ -4,14 +4,13 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2007-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20070315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20070315-it-pdf-a.pdf"
+version: "2010-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20100420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20100420-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.732.020
+Traduzione1
 
 Convenzione
 sulla sicurezza nucleare
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 20 giugno 19962
 Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 15 marzo 2007)
+(Stato 20 aprile 2010)
 
 Preambolo
 Le Parti contraenti,
@@ -52,7 +51,6 @@ principi fondamentali di sicurezza per gli impianti nucleari piuttosto che
 norme di sicurezza dettagliate e che esistono in materia di sicurezza orientamenti definiti a livello internazionale che vengono aggiornati periodicamente
 e che possono dunque fornire indicazioni sui mezzi più recenti per ottenere
 un elevato livello di sicurezza;
-
 RU 1997 2380; FF 1995 IV 1224
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -679,12 +677,13 @@ Fatto a Vienna, il 17 giugno 1994.
 
 Energia
 
-Campo d’applicazione il 15 marzo 20076
+Campo d’applicazione il 20 aprile 20106
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Arabia Saudita
 Argentina
 Armenia
 Australia
@@ -704,28 +703,28 @@ Atomica (EURATOM)
 Corea (Sud)
 Croazia
 Danimarca*
+Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
 Germania
 Giappone
+Giordania
 Grecia
 India
 Indonesia
 Irlanda
+Islanda
 Italia
 Kuwait
 Lettonia
 Libano
+Libia
 Lituania
 Lussemburgo
 Macedonia
-Mali
-Messico
-Moldova
-Norvegia
-Paesi Bassi*
 
+18 marzo
 17 aprile
 21 settembre
 24 dicembre
@@ -742,6 +741,7 @@ Paesi Bassi*
 17 marzo
 31 gennaio
 
+2010 A
 1997
 1998
 1996
@@ -758,6 +758,7 @@ Paesi Bassi*
 1999 A
 2000 A
 
+16 giugno
 16 luglio
 20 dicembre
 24 marzo
@@ -774,6 +775,7 @@ Paesi Bassi*
 15 giugno
 30 aprile
 
+2010
 1997
 1998
 1997
@@ -793,102 +795,98 @@ Paesi Bassi*
 19 settembre
 18 aprile
 13 novembre
+31 luglio
 3 febbraio
 22 gennaio
 13 settembre
 20 gennaio
 12 maggio
+12 giugno
 20 giugno
 31 marzo
 12 aprile
 11 luglio
+4 giugno
 15 aprile
 11 maggio
 25 ottobre
 5 giugno
+13 agosto
 12 giugno
 7 aprile
 15 marzo
-13 maggio
-26 luglio
-7 maggio
-29 settembre
-15 ottobre
 
 1995
 1996
 1998
+2009 A
 2006 A
 1996
 1995
 1997
 1995
+2009
 1997
 2005
 2002
 1996
+2008
 1998
 2006 A
 1996 A
 1996
+2009 A
 1996
 1997
 2006 A
-1996
-1996
-1998 A
-1994
-1996
 
 24 ottobre
 24 ottobre
 11 febbraio
+29 ottobre
 4 maggio
 24 ottobre
 24 ottobre
 20 aprile
 24 ottobre
+10 settembre
 18 settembre
 29 giugno
 11 luglio
 24 ottobre
+2 settembre
 14 luglio
 9 agosto
 23 gennaio
 24 ottobre
+11 novembre
 24 ottobre
 6 luglio
 13 giugno
-24 ottobre
-24 ottobre
-5 agosto
-24 ottobre
-13 gennaio
 
 1996
 1996
 1999
+2009
 2006
 1996
 1996
 1997
 1996
+2009
 1997
 2005
 2002
 1996
+2008
 1998
 2006
 1997
 1996
+2009
 1996
 1997
 2006
-1996
-1996
-1998
-1996
-1997
 
 6
 
@@ -897,7 +895,7 @@ Paesi Bassi*
 Entrata in vigore
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.732.020
 
@@ -908,6 +906,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mali
+Malta
+Messico
+Moldova
+Nigeria
+Norvegia
+Paesi Bassi*
 Pakistan
 Perù
 Polonia
@@ -918,6 +923,7 @@ Isola di Man
 Jersey
 Romania
 Russia
+Senegal
 Singapore
 Slovacchia
 Slovenia
@@ -932,6 +938,13 @@ Ucraina*
 Ungheria
 Uruguay
 
+13 maggio
+15 novembre
+26 luglio
+7 maggio
+4 aprile
+29 settembre
+15 ottobre
 30 settembre
 1° luglio
 14 giugno
@@ -942,6 +955,7 @@ Uruguay
 17 gennaio
 1° giugno
 12 luglio
+24 dicembre
 15 dicembre
 7 marzo
 20 novembre
@@ -961,6 +975,13 @@ Uruguay
 
 Entrata in vigore
 
+1996
+2007 A
+1996
+1998 A
+2007
+1994
+1996
 1997
 1997
 1995
@@ -971,6 +992,7 @@ Entrata in vigore
 1996
 1995
 1996
+2008 A
 1997 A
 1995
 1996
@@ -985,6 +1007,13 @@ Entrata in vigore
 1996
 2003
 
+24 ottobre
+13 febbraio
+24 ottobre
+5 agosto
+3 luglio
+24 ottobre
+13 gennaio
 29 dicembre
 29 settembre
 24 ottobre
@@ -995,6 +1024,7 @@ Entrata in vigore
 24 ottobre
 24 ottobre
 24 ottobre
+24 marzo
 15 marzo
 24 ottobre
 18 febbraio
@@ -1009,6 +1039,13 @@ Entrata in vigore
 24 ottobre
 2 dicembre
 
+1996
+2008
+1996
+1998
+2007
+1996
+1997
 1997
 1997
 1996
@@ -1019,6 +1056,7 @@ Entrata in vigore
 1996
 1996
 1996
+2009
 1998
 1996
 1997
@@ -1036,7 +1074,8 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Obiezioni.
 Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati internazionali, 3003 Berna.
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 
 15
 
