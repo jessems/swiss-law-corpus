@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/74716/de"
+version: "2010-04-20"
+source: "https://www.lexfind.ch/tolv/74717/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -131,8 +131,17 @@ b) ein vom Kantonsrat mit dem Voranschlag festgelegter Kantonsbeitrag.
 an die politischen Gemeinden für Prämien und Verzugszinsen nach Art.
 14bis dieses Erlasses betragen im Jahr 2008 zusammen wenigstens 152 und
 höchstens 162 Mio. Franken. Diese Grenzwerte verändern sich in den
-folgenden Jahren im gleichen prozentualen Umfang wie sich der
+folgenden Jahren im gleichen prozentualen Umfang, wie sich der
 Bundesbeitrag gegenüber dem jeweiligen Vorjahr verändert.
+3
+Unterschreitungen des unteren Grenzwerts werden in den Folgejahren im
+Ausmass von je einem Fünftel zum oberen und unteren Grenzwert
+hinzugezählt. Überschreitungen des oberen Grenzwerts werden in den
+Folgejahren im Ausmass von je einem Fünftel vom oberen und unteren
+Grenzwert abgezogen.
+4 Über- und Unterschreitungen werden unter Einbezug der Anpassungen nach
+Abs. 3 dieser Bestimmung jährlich ermittelt.
+
 Ersatzleistungen
 Art. 14bis.10
 1
@@ -141,23 +150,21 @@ die versicherungspflichtige Person fällige Prämien oder Kostenbeteiligungen
 nicht bezahlt hat, übernimmt die politische Gemeinde Prämien und
 Kostenbeteiligungen sowie Betreibungskosten und Verzugszinsen, wenn:
 a) die Mittel der versicherungspflichtigen Person für den eigenen
-
 Lebensunterhalt und denjenigen ihrer Familienangehörigen nicht
 ausreichen;
 b) die Zahlungsunfähigkeit der versicherungspflichtigen Person
 nachgewiesen ist.
 2 Der Kanton vergütet der politischen Gemeinde die Kosten.
-
 Mitwirkung
 Art. 15.
-1
-Die Regierung regelt die Mitwirkung der politischen Gemeinden durch
+1 Die Regierung regelt die Mitwirkung der politischen Gemeinden durch
 Verordnung.
 2
 Sie kann die Versicherer zur Mitwirkung heranziehen.
 Einsprache
 Art. 16.11
-1 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig
+1
+Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig
 Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen
 werden die Verfahrensbestimmungen der Bundesgesetzgebung über den
 Allgemeinen Teil des Sozialversicherungsrechts12 sachgemäss angewendet.
@@ -165,17 +172,16 @@ Allgemeinen Teil des Sozialversicherungsrechts12 sachgemäss angewendet.
 IIbis. Mammographie-Screening-Programm 13
 Mammographie-Screening-Programm
 Art. 16bis.14
-1
-Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach
+1 Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach
 der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen
 zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni
 199915.
-2 Die Regierung kann die Durchführung des Programms mit
+2
+Die Regierung kann die Durchführung des Programms mit
 Leistungsvereinbarung einer privaten Organisation übertragen.
 Datenherausgabe
 Art. 16ter.16
-1
-Die politischen Gemeinden liefern dem Kanton oder der von ihm
+1 Die politischen Gemeinden liefern dem Kanton oder der von ihm
 bezeichneten privaten Organisation die zur Durchführung des Programms
 erforderlichen Personendaten.
 
@@ -204,22 +210,21 @@ Art. 20.22
 1
 Kantonsbeiträge zur Ermässigung der Kinderprämien werden den nach
 bisherigem Recht beitragsberechtigten Krankenkassen letztmals im Jahr 1995
+
 ausgerichtet.
+
 b) Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege
 Art. 21.23
 1
 Kantonsbeiträge für Leistungen an die spitalexterne Krankenpflege werden
 den nach bisherigem Recht beitragsberechtigten Krankenkassen letztmals im
 Jahr 1996 ausgerichtet.
-
 2
-
 Grundlage bilden die anrechenbaren Leistungen des Jahres 1995.
+3
 Soweit Krankenkassen die bisherigen Leistungen ohne Verpflichtung durch
 die Bundesgesetzgebung erbringen, erhalten sie für weitere zwei Jahre
 Kantonsbeiträge nach bisherigem Recht.
-3
-
 Vollzugsbeginn
 Art. 22.
 1
@@ -231,6 +236,12 @@ Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses. Danach wird
 der Erlass solange angewendet, als die Krankenversicherer nach Bundesrecht
 verpflichtet sind, die Kosten der Screening-Mammographie zu übernehmen.25
 
+Schlussbestimmungen des III. Nachtrags vom 20. April 201026
+II.
+Die Grenzwerte werden erstmals auf der Grundlage der für das Jahr 2009
+ausgerichteten Prämienverbilligung nach Art. 14 Abs. 3 dieses Erlasses
+angepasst.
+
 1 nGS 30-121. Vom Grossen Rat erlassen am 28. September 1995; nach
 unbenützter Referendumsfrist rechtsgültig geworden am 9. November 1995;
 in Vollzug ab 1. Januar 1996. Geändert durch Abschnitt II Ziff. 9 des
@@ -238,7 +249,8 @@ V. Nachtrags zur VRP vom 23. Januar 2007, nGS 42-55 (sGS 951.1);
 Nachtrag vom 29. November 2006, nGS 42-66; Art. 4 des G über die
 Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung
 zwischen Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS
-813.6); II. Nachtrag vom 29. Juli 2008, nGS 43-130.
+813.6); II. Nachtrag vom 29. Juli 2008, nGS 43-130; III. Nachtrag vom
+20. April 2010, nGS 45-49.
 2 ABl 1995, 1511.
 3 eidgKVG und eidgenössische Vollzugserlasse dazu.
 4 Art. 39 Abs. 1 lit. d des BG über die Krankenversicherung vom 18. März
@@ -249,8 +261,7 @@ zwischen Bund und Kantonen vom 23. September 2007, nGS 43-40 (sGS
 7 Art. 89 des BG über die Krankenversicherung vom 18. März 1994
 (Referendumsvorlage BBl 1994 II, 236).
 8 Fassung gemäss Nachtrag.
-9 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+9 Fassung gemäss III. Nachtrag.
 10 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 11 Geändert durch V. Nachtrag zur VRP.
@@ -268,6 +279,13 @@ Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR
 20 sGS 311.1.
 21 sGS 381.1.
 22 Fassung gemäss Nachtrag.
-23 Fassung gemäss Nachtrag.
-24 nGS 43-130.
-25 Art. 12e Bst. c KLV, SR 832.112.31.
+
+23
+24
+25
+26
+
+Fassung gemäss Nachtrag.
+nGS 43-130.
+Art. 12e Bst. c KLV, SR 832.112.31.
+nGS 45-49.
