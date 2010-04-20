@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2009-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20090703/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20090703-it-pdf-a.pdf"
+version: "2010-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 3 luglio 2009)
+(Stato 21 aprile 2010)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -1481,8 +1481,8 @@ Solvente nei pesticidi
 Prodotto intermedio in sistemi chiusi limitati a
 un sito
 
-Produzione
 Mirex*
+Produzione
 N. CAS: 2385-85-5 Uso
 
 Come ammessa per le Parti iscritte nel registro
@@ -2435,7 +2435,7 @@ ne fornisce un estratto finale alle.
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 3 luglio 20097
+Campo d’applicazione il 21 aprile 20107
 Stati partecipanti
 
 Ratifica
@@ -2456,8 +2456,10 @@ Bangladesh*
 Barbados
 Belarus
 Belgio*
+Belize
 Benin
 Bolivia
+Bosnia ed Erzegovina
 Botswana*
 Brasile
 Bulgaria
@@ -2475,12 +2477,6 @@ Cina*
 Hong Kong
 Macao
 Cipro
-Colombia
-Comore
-Comunità europea (CE/UE/CEE)*
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
 
 4 ottobre
 22 settembre
@@ -2497,8 +2493,10 @@ Corea (Nord)
 7 giugno
 3 febbraio
 25 maggio
+25 gennaio
 5 gennaio
 3 giugno
+30 marzo
 28 ottobre
 16 giugno
 20 dicembre
@@ -2516,12 +2514,6 @@ Corea (Nord)
 13 agosto
 13 agosto
 7 marzo
-22 ottobre
-23 febbraio
-16 novembre
-12 febbraio
-23 marzo
-26 agosto
 
 7
 
@@ -2544,8 +2536,10 @@ Entrata in vigore
 2004 A
 2004 A
 2006
+2010
 2004
 2003
+2010
 2002 A
 2004
 2004
@@ -2563,12 +2557,6 @@ Entrata in vigore
 2004
 2004
 2005 A
-2008
-2007
-2004
-2007
-2005 A
-2002 A
 
 2 gennaio
 21 dicembre
@@ -2585,8 +2573,10 @@ Entrata in vigore
 5 settembre
 17 maggio
 23 agosto
+25 aprile
 17 maggio
 17 maggio
+28 giugno
 17 maggio
 14 settembre
 20 marzo
@@ -2604,13 +2594,9 @@ Entrata in vigore
 11 novembre
 11 novembre
 5 giugno
-20 gennaio
-24 maggio
-14 febbraio
-13 maggio
-21 giugno
-17 maggio
 
+Completa quelli in RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089,
+2009 3725 e 2010 2299.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -2629,8 +2615,10 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2004
 2006
+2010
 2004
 2004
+2010
 2004
 2004
 2005
@@ -2648,12 +2636,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2004
 2005
-2009
-2007
-2005
-2007
-2005
-2004
 
 0.814.03
 
@@ -2664,6 +2646,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)*
 Costa Rica
 Côte d’Ivoire
@@ -2699,17 +2686,15 @@ Guinea-Bissau
 Guyana
 Honduras
 India*
+Indonesia
 Iran
 Islanda
-Isole Cook
-Isole Marshall
-Kazakistan
-Kenya
-Kirghizistan
-Kiribati
-Kuwait
-Laos
 
+22 ottobre
+23 febbraio
+12 febbraio
+23 marzo
+26 agosto
 25 gennaio
 6 febbraio
 20 gennaio
@@ -2745,19 +2730,17 @@ Laos
 12 settembre
 23 maggio
 13 gennaio
+28 settembre
 6 febbraio
 29 maggio
-29 giugno
-27 gennaio
-9 novembre
-24 settembre
-12 dicembre
-7 settembre
-12 giugno
-28 giugno
 
 Entrata in vigore
 
+2008
+2007
+2007
+2005 A
+2002 A
 2007
 2007
 2004
@@ -2793,17 +2776,15 @@ Entrata in vigore
 2007 A
 2005
 2006
+2009
 2006
 2002
-2004 A
-2003 A
-2007
-2004
-2006
-2004
-2006
-2006
 
+20 gennaio
+24 maggio
+13 maggio
+21 giugno
+17 maggio
 25 aprile
 7 maggio
 17 maggio
@@ -2839,17 +2820,15 @@ Entrata in vigore
 11 dicembre
 21 agosto
 13 aprile
+27 dicembre
 7 maggio
 17 maggio
-27 settembre
-17 maggio
-7 febbraio
-23 dicembre
-12 marzo
-6 dicembre
-10 settembre
-26 settembre
 
+2009
+2007
+2007
+2005
+2004
 2007
 2007
 2004
@@ -2885,16 +2864,10 @@ Entrata in vigore
 2007
 2005
 2006
+2009
 2006
 2004
-2004
-2004
-2008
-2004
-2007
-2004
-2006
-2006
+
 47
 
 0.814.03
@@ -2906,6 +2879,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Isole Cook
+Isole Marshall
+Kazakistan
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
+Laos
 Lesotho
 Lettonia
 Libano
@@ -2939,19 +2920,17 @@ Niue
 Norvegia
 Nuova Zelandab
 Oman
-Paesi Bassic
+Paesi Bassi* c
 Pakistan
-Panama
-Papua Nuova Guinea
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
 
+29 giugno
+27 gennaio
+9 novembre
+24 settembre
+12 dicembre
+7 settembre
+12 giugno
+28 giugno
 23 gennaio
 28 ottobre
 3 gennaio
@@ -2987,21 +2966,19 @@ Ruanda
 19 gennaio
 28 gennaio
 17 aprile
-5 marzo
-7 ottobre
-1° aprile
-14 settembre
-23 ottobre
-15 luglio
-10 dicembre
-17 gennaio
-28 ottobre
-5 giugno
 
 48
 
 Entrata in vigore
 
+2004 A
+2003 A
+2007
+2004
+2006
+2004
+2006
+2006
 2002
 2004
 2003
@@ -3037,17 +3014,15 @@ Entrata in vigore
 2005
 2002
 2008
-2003
-2003
-2004
-2005
-2008
-2004
-2004 A
-2005
-2004
-2002 A
 
+27 settembre
+17 maggio
+7 febbraio
+23 dicembre
+12 marzo
+6 dicembre
+10 settembre
+26 settembre
 17 maggio
 26 gennaio
 17 maggio
@@ -3083,17 +3058,15 @@ Entrata in vigore
 19 aprile
 17 maggio
 16 luglio
-17 maggio
-17 maggio
-30 giugno
-13 dicembre
-21 gennaio
-13 ottobre
-10 marzo
-17 aprile
-26 gennaio
-17 maggio
 
+2004
+2004
+2008
+2004
+2007
+2004
+2006
+2006
 2004
 2005
 2004
@@ -3129,16 +3102,6 @@ Entrata in vigore
 2005
 2004
 2008
-2004
-2004
-2004
-2005
-2009
-2004
-2005
-2005
-2005
-2004
 
 0.814.03
 
@@ -3149,6 +3112,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Panama
+Papua Nuova Guinea
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
@@ -3157,6 +3130,7 @@ Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia*
 Sierra Leone
 Singapore
 Siria
@@ -3173,19 +3147,25 @@ Tagikistan
 Tanzania
 Thailandia
 Togo
+Tonga
 Trinidad e Tobago
 Tunisia
+Turchia
 Tuvalu
 Ucraina
 Uganda
 Ungheria
-Uruguay
-Vanuatu*
-Venezuela*
-Vietnam
-Yemen
-Zambia
 
+5 marzo
+7 ottobre
+1° aprile
+14 settembre
+23 ottobre
+15 luglio
+10 dicembre
+17 gennaio
+28 ottobre
+5 giugno
 21 maggio
 4 ottobre
 15 settembre
@@ -3194,6 +3174,7 @@ Zambia
 12 aprile
 3 giugno
 8 ottobre
+31 luglio
 26 settembre
 24 maggio
 5 agosto
@@ -3210,21 +3191,27 @@ Zambia
 30 aprile
 31 gennaio
 22 luglio
+23 ottobre
 13 dicembre
 17 giugno
+14 ottobre
 19 gennaio
 25 settembre
 20 luglio
 14 marzo
-9 febbraio
-16 settembre
-19 aprile
-22 luglio
-9 gennaio
-7 luglio
 
 Entrata in vigore
 
+2003
+2003
+2004
+2005
+2008
+2004
+2004 A
+2005
+2004
+2002 A
 2004 A
 2002 A
 2005 A
@@ -3233,6 +3220,7 @@ Entrata in vigore
 2006
 2008
 2003
+2009
 2003 A
 2005
 2005
@@ -3249,19 +3237,25 @@ Entrata in vigore
 2004
 2005
 2004
+2009
 2002 A
 2004
+2009
 2004 A
 2007
 2004 A
 2008
-2004
-2005
-2005
-2002
-2004
-2006
 
+17 maggio
+17 maggio
+30 giugno
+13 dicembre
+21 gennaio
+13 ottobre
+10 marzo
+17 aprile
+26 gennaio
+17 maggio
 19 agosto
 17 maggio
 14 dicembre
@@ -3270,6 +3264,7 @@ Entrata in vigore
 11 luglio
 1° settembre
 17 maggio
+29 ottobre
 17 maggio
 22 agosto
 3 novembre
@@ -3286,12 +3281,97 @@ Entrata in vigore
 29 luglio
 1° maggio
 20 ottobre
+21 gennaio
 17 maggio
 15 settembre
+12 gennaio
 17 maggio
 24 dicembre
 18 ottobre
 12 giugno
+
+2004
+2004
+2004
+2005
+2009
+2004
+2005
+2005
+2005
+2004
+2004
+2004
+2005
+2004
+2004
+2006
+2008
+2004
+2009
+2004
+2005
+2005
+2004
+2004
+2004
+2006
+2004
+2006
+2004
+2004
+2006
+2007
+2004
+2005
+2004
+2010
+2004
+2004
+2010
+2004
+2007
+2004
+2008
+
+49
+
+0.814.03
+
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Unione Europea*
+Uruguay
+Vanuatu*
+Venezuela*
+Vietnam
+Yemen
+Zambia
+
+16 novembre
+9 febbraio
+16 settembre
+19 aprile
+22 luglio
+9 gennaio
+7 luglio
+
+Entrata in vigore
+
+2004
+2004
+2005
+2005
+2002
+2004
+2006
+
+14 febbraio
 17 maggio
 15 dicembre
 18 luglio
@@ -3299,36 +3379,7 @@ Entrata in vigore
 17 maggio
 5 ottobre
 
-2004
-2004
 2005
-2004
-2004
-2006
-2008
-2004
-2004
-2005
-2005
-2004
-2004
-2004
-2006
-2004
-2006
-2004
-2004
-2006
-2007
-2004
-2005
-2004
-2004
-2004
-2004
-2007
-2004
-2008
 2004
 2005
 2005
@@ -3339,16 +3390,10 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non vale per le Isole Färoer e la Groenlandia.
 b La Conv. non vale per Tokelau.
 c Al Regno in Europa.
 
-49
-
-0.814.03
-
 50
-
-Protezione dell'equilibrio ecologico

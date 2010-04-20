@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2009-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20090703/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20090703-fr-pdf-a.pdf"
+version: "2010-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 3 juillet 2009)
+(Etat le 21 avril 2010)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -2434,7 +2434,7 @@ et en fournit un état final aux parties.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 3 juillet 20096
+Champ d’application le 21 avril 20106
 Etats parties
 
 Ratification
@@ -2457,8 +2457,10 @@ Bangladesh*
 Barbade
 Bélarus
 Belgique*
+Belize
 Bénin
 Bolivie
+Bosnie et Herzégovine
 Botswana*
 Brésil
 Bulgarie
@@ -2474,12 +2476,7 @@ Hong Kong
 Macao
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
 Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
 
 4 septembre
 4 octobre
@@ -2498,8 +2495,10 @@ Corée (Nord)
 7 juin
 3 février
 25 mai
+25 janvier
 5 janvier
 3 juin
+30 mars
 28 octobre
 16 juin
 20 décembre
@@ -2515,6 +2514,13 @@ Corée (Nord)
 13 août
 7 mars
 22 octobre
+23 février
+
+6
+
+46
+
+Entrée en vigueur
 
 2002
 2004
@@ -2533,8 +2539,10 @@ Corée (Nord)
 2004 A
 2004 A
 2006
+2010
 2004
 2003
+2010
 2002 A
 2004
 2004
@@ -2550,6 +2558,7 @@ Corée (Nord)
 2004
 2005 A
 2008
+2007
 
 17 mai
 2 janvier
@@ -2568,8 +2577,10 @@ Corée (Nord)
 5 septembre
 17 mai
 23 août
+25 avril
 17 mai
 17 mai
+28 juin
 17 mai
 14 septembre
 20 mars
@@ -2585,72 +2596,47 @@ Corée (Nord)
 11 novembre
 5 juin
 20 janvier
-
-2004
-2005
-2006
-2004
-2007
-2004
-2005
-2004
-2004
-2004
-2004
-2006
-2006
-2007
-2004
-2004
-2006
-2004
-2004
-2004
-2004
-2005
-2005
-2005
-2006
-2009
-2004
-2006
-2005
-2004
-2004
-2004
-2005
-2009
-
-16 novembre
-23 février
-12 février
-23 mars
-26 août
-
-2004
-2007
-2007
-2005 A
-2002 A
-
-14 février
 24 mai
-13 mai
-21 juin
-17 mai
 
+2004
 2005
+2006
+2004
 2007
-2007
+2004
 2005
 2004
+2004
+2004
+2004
+2006
+2006
+2007
+2004
+2004
+2006
+2010
+2004
+2004
+2010
+2004
+2004
+2005
+2005
+2005
+2006
+2009
+2004
+2006
+2005
+2004
+2004
+2004
+2005
+2009
+2007
 
-6
-
-46
-
-Entrée en vigueur
-
+RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725 et 2010 2299.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -2663,6 +2649,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
@@ -2697,18 +2686,16 @@ Iles Cook
 Iles Marshall
 Iles Salomon
 Inde*
+Indonésie
 Iran
 Islande
 Jamaïque
 Japon
 Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
-Kiribati
-Koweït
-Laos
 
+12 février
+23 mars
+26 août
 25 janvier
 6 février
 20 janvier
@@ -2743,20 +2730,18 @@ Laos
 27 janvier
 28 juillet
 13 janvier
+28 septembre
 6 février
 29 mai
 1er juin
 30 août
 8 novembre
-9 novembre
-24 septembre
-12 décembre
-7 septembre
-12 juin
-28 juin
 
 Entrée en vigueur
 
+2007
+2005 A
+2002 A
 2007
 2007
 2004
@@ -2791,18 +2776,16 @@ Entrée en vigueur
 2003 A
 2004 A
 2006
+2009
 2006
 2002
 2007
 2002 A
 2004
-2007
-2004
-2006
-2004
-2006
-2006
 
+13 mai
+21 juin
+17 mai
 25 avril
 7 mai
 17 mai
@@ -2837,18 +2820,16 @@ Entrée en vigueur
 17 mai
 26 octobre
 13 avril
+27 décembre
 7 mai
 17 mai
 30 août
 17 mai
 6 février
-7 février
-23 décembre
-12 mars
-6 décembre
-10 septembre
-26 septembre
 
+2007
+2005
+2004
 2007
 2007
 2004
@@ -2883,17 +2864,13 @@ Entrée en vigueur
 2004
 2004
 2006
+2009
 2006
 2004
 2007
 2004
 2005
-2008
-2004
-2007
-2004
-2006
-2006
+
 47
 
 0.814.03
@@ -2905,6 +2882,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kazakhstan
+Kenya
+Kirghizistan
+Kiribati
+Koweït
+Laos
 Lesotho
 Lettonie
 Liban
@@ -2942,15 +2925,13 @@ Ouganda
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
-Paraguay
-Pays-Basc
-Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
 
+9 novembre
+24 septembre
+12 décembre
+7 septembre
+12 juin
+28 juin
 23 janvier
 28 octobre
 3 janvier
@@ -2988,19 +2969,17 @@ République centrafricaine
 17 avril
 5 mars
 7 octobre
-1er avril
-28 janvier
-14 septembre
-27 février
-23 octobre
-15 juillet
-10 décembre
-12 février
 
 48
 
 Entrée en vigueur
 
+2007
+2004
+2006
+2004
+2006
+2006
 2002
 2004
 2003
@@ -3038,15 +3017,13 @@ Entrée en vigueur
 2008
 2003
 2003
-2004
-2002
-2005
-2004
-2008
-2004
-2004 A
-2008
 
+7 février
+23 décembre
+12 mars
+6 décembre
+10 septembre
+26 septembre
 17 mai
 26 janvier
 17 mai
@@ -3084,15 +3061,13 @@ Entrée en vigueur
 16 juillet
 17 mai
 17 mai
-30 juin
-17 mai
-13 décembre
-27 mai
-21 janvier
-13 octobre
-10 mars
-12 mai
 
+2008
+2004
+2007
+2004
+2006
+2006
 2004
 2005
 2004
@@ -3130,14 +3105,6 @@ Entrée en vigueur
 2008
 2004
 2004
-2004
-2004
-2005
-2004
-2009
-2004
-2005
-2008
 
 0.814.03
 
@@ -3148,6 +3115,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Paraguay
+Pays-Bas* c
+Pérou
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
@@ -3159,6 +3134,7 @@ Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie*
 Seychelles
 Sierra Leone
 Singapour
@@ -3175,17 +3151,24 @@ Tanzanie
 Tchad
 Thaïlande
 Togo
+Tonga
 Trinité-et-Tobago
 Tunisie
+Turquie
 Tuvalu
 Ukraine
+Union européenne (UE)*
 Uruguay
 Vanuatu*
-Venezuela*
-Vietnam
-Yémen
-Zambie
 
+1er avril
+28 janvier
+14 septembre
+27 février
+23 octobre
+15 juillet
+10 décembre
+12 février
 4 mai
 6 août
 28 octobre
@@ -3197,6 +3180,7 @@ Zambie
 4 février
 12 avril
 8 octobre
+31 juillet
 3 juin
 26 septembre
 24 mai
@@ -3213,25 +3197,26 @@ Zambie
 10 mars
 31 janvier
 22 juillet
+23 octobre
 13 décembre
 17 juin
+14 octobre
 19 janvier
 25 septembre
+16 novembre
 9 février
 16 septembre
-19 avril
-22 juillet
-9 janvier
-7 juillet
-
-*
-
-a
-b
-c
 
 Entrée en vigueur
 
+2004
+2002
+2005
+2004
+2008
+2004
+2004 A
+2008
 2007
 2002
 2004
@@ -3243,6 +3228,7 @@ Entrée en vigueur
 2002
 2006
 2003
+2009
 2008
 2003 A
 2005
@@ -3259,17 +3245,24 @@ Entrée en vigueur
 2004
 2005
 2004
+2009
 2002 A
 2004
+2009
 2004 A
 2007
 2004
-2005
-2005
-2002
 2004
-2006
+2005
 
+30 juin
+17 mai
+13 décembre
+27 mai
+21 janvier
+13 octobre
+10 mars
+12 mai
 2 août
 17 mai
 26 janvier
@@ -3281,6 +3274,7 @@ Entrée en vigueur
 17 mai
 11 juillet
 17 mai
+29 octobre
 1er septembre
 17 mai
 22 août
@@ -3297,17 +3291,24 @@ Entrée en vigueur
 8 juin
 1er mai
 20 octobre
+21 janvier
 17 mai
 15 septembre
+12 janvier
 17 mai
 24 décembre
+14 février
 17 mai
 15 décembre
-18 juillet
-17 mai
-17 mai
-5 octobre
 
+2004
+2004
+2005
+2004
+2009
+2004
+2005
+2008
 2007
 2004
 2005
@@ -3319,6 +3320,7 @@ Entrée en vigueur
 2004
 2006
 2004
+2009
 2008
 2004
 2005
@@ -3335,16 +3337,55 @@ Entrée en vigueur
 2004
 2005
 2004
+2010
 2004
 2004
+2010
 2004
 2007
-2004
-2005
 2005
 2004
+2005
+49
+
+0.814.03
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Venezuela*
+Vietnam
+Yémen
+Zambie
+
+19 avril
+22 juillet
+9 janvier
+7 juillet
+
+*
+
+a
+b
+c
+
+50
+
+Entrée en vigueur
+
+2005
+2002
 2004
 2006
+
+18 juillet
+17 mai
+17 mai
+5 octobre
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -3355,10 +3396,7 @@ La Convention ne s’applique pas aux îles Féroés et au Groenland.
 La Convention ne s’applique pas aux Tokélaou.
 Pour le Royaume en Europe.
 
-49
-
-0.814.03
-
-50
-
-Protection de l'équilibre écologique
+2005
+2004
+2004
+2006
