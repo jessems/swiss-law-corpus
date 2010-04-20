@@ -4,8 +4,8 @@ sr: "0.812.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/744_745_745"
 title: "Convenzione del 22 luglio 1964 concernente l'elaborazione d'una Farmacopea europea"
 lang: "it"
-version: "2006-10-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20061010/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20061010-it-pdf-a.pdf"
+version: "2010-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/744_745_745/20100421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-744_745_745-20100421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,27 +14,26 @@ Traduzione1
 0.812.21
 
 Convenzione
-concernente l’elaborazione d’una Farmacopea europea
+concernente l’elaborazione d’una Farmacopea europea2
 Conchiusa a Strasburgo il 22 luglio 1964
-Approvata dall’Assemblea federale il 17 dicembre 19642
+Approvata dall’Assemblea federale il 17 dicembre 19643
 Ratificata dalla Svizzera con strumento depositato il 6 ottobre 1965
-Entrata in vigore per la Svizzera l’8 maggio 19743
+Entrata in vigore per la Svizzera l’8 maggio 19744
 
-(Stato 31 ottobre 2006)
+(Stato 21 aprile 2010)
 
 I Governi del Regno del Belgio, della Repubblica Francese, della Repubblica Federale di Germania, della Repubblica Italiana, del Gran Ducato del Lussemburgo, del
 Regno dei Paesi Bassi, della Confederazione Svizzera, del Regno Unito di Gran
 Bretagna e d’Irlanda del Nord,
-considerato che le Parti al Trattato di Bruxelles del 17 marzo 1948, emendato il 23
-ottobre 19544, si sono dichiarate pronte a rafforzare i vincoli sociali che già le legano
-nonché ad unire i loro sforzi, mediante consultazioni dirette nelle istituzioni specializzate, per elevare il livello di vita dei loro popoli e far progredire, armonizzandole,
-le singole attività nazionali esplicate nel settore sociale;
+considerato che le Parti al Trattato di Bruxelles del 17 marzo 1948, emendato il
+23 ottobre 19545, si sono dichiarate pronte a rafforzare i vincoli sociali che già le
+legano nonché ad unire i loro sforzi, mediante consultazioni dirette nelle istituzioni
+specializzate, per elevare il livello di vita dei loro popoli e far progredire, armonizzandole, le singole attività nazionali esplicate nel settore sociale;
 considerato che le attività sociali regolate dal Trattato di Bruxelles, ed esercitate sino
 al 1959 sotto gli auspici dell’«Organizzazione del Trattato di Bruxelles» e
 dell’«Unione dell’Europa Occidentale», continuano ora nel quadro del Consiglio
-d’Europa, in virtù della decisione presa, il 21 ottobre 1959, dal Consiglio
-dell’Unione dell’Europa Occidentale nonché della risoluzione (59) 23 emanata, il 16
-novembre 1959, dal Comitato dei ministri del Consiglio d’Europa;
+d’Europa, in virtù della decisione presa, il 21 ottobre 1959, dal Consiglio dell’Unione dell’Europa Occidentale nonché della risoluzione (59) 23 emanata, il
+16 novembre 1959, dal Comitato dei ministri del Consiglio d’Europa;
 considerato che la Confederazione Svizzera partecipa, a contare dal 6 maggio 1964,
 alle opere di pubblica sanità, svolte giusta la predetta risoluzione;
 considerato che il Consiglio d’Europa intende attuare un’unione più stretta dei suoi
@@ -44,17 +43,19 @@ culturale, scientifico, giuridico ed amministrativo;
 considerato che essi stessi si son sforzati d’agevolare al possibile il progresso non
 solo nel campo sociale ma anche nel campo affine della sanità pubblica e che conseguentemente hanno impreso ad armonizzare le loro pertinenti legislazioni;
 considerato che tutte queste misure appaiono oggi più che mai necessarie per quanto
-concerne la fabbricazione, la circolazione e la distribuzione dei medicinali in Europa;
-
+concerne la fabbricazione, la circolazione e la distribuzione dei medicinali in
+Europa;
 RU 1974 745; FF 1964 2033
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-RU 1974 744
+Vedi anche il Prot. del 16 nov. 1989 (RS 0.812.211).
 3
-E stata applicata provvisoriamente a contare dal 1o mar. 1966.
+RU 1974 744
 4
+È stata applicata provvisoriamente a contare dal 1° mar. 1966.
+5
 La Svizzera non partecipa a questo trattato.
 
 1
@@ -81,7 +82,7 @@ Le Parti si obbligano:
 da intitolare «Farmacopea europea»;
 (b) a provvedere affinché le monografie, redatte giusta gli articoli 6 e 7 della
 presente convenzione e costituenti assieme la Farmacopea europea, abbiano
-a divenire norme ufficiali applicabili sui loro rispettivi territori5.
+a divenire norme ufficiali applicabili sui loro rispettivi territori6.
 Art. 2
 
 Organi della Farmacopea europea
@@ -96,31 +97,27 @@ Art. 3
 
 Composizione del Comitato di sanità
 
-Ai fini della presente convenzione, il Comitato di sanità sarà composto di delegazioni6 nominate dalle Parti.
+Ai fini della presente convenzione, il Comitato di sanità sarà composto di delegazioni nazionali nominate dalle Parti.
 Art. 4
 
 Competenze del Comitato di sanità
 
 1. Il Comitato di sanità assumerà la vigilanza generale sull’operato della Commissione, la quale pertanto dovrà presentargli un rapporto su ciascuna delle proprie
 sessioni.
-
-5
+2. Ogni decisione commissionale non tecnica né procedurale dovrà essere approvata
+dal Comitato di sanità, il quale, ove non l’approvasse, del tutto o in parte, la rinvierà
+per riesame alla Commissione.
 6
 
 2
 
-La Farmacopea europea non é pubblicata nella RU. Può essere consultata presso l’Ufficio
-federale della sanità pubblica, laboratorio di farmacopea.
-Nuova espressione giusta l’art. 1 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
-1° nov. 1992 (RU 1993 1046).
+La Farmacopea europea non é pubblicata nella RU. Può essere consultata a Swissmedic,
+Istituto svizzero dei prodotti terapeutici, Divisione farmacopea.
 
-L’elaborazione d’una Farmacopea europea – Conv.
+Elaborazione d’una Farmacopea europea – Conv.
 
 0.812.21
 
-2. Ogni decisione commissionale non tecnica né procedurale dovrà essere approvata
-dal Comitato di sanità, il quale, ove non l’approvasse, del tutto o in parte, la rinvierà
-per riesame alla Commissione.
 3. Il Comitato di sanità, fondandosi sulle raccomandazioni commissionali di cui
 all’articolo 6 (d), stabilirà i termini per la messa in vigore, sui territori delle Parti,
 delle decisioni tecniche concernenti la Farmacopea europea.
@@ -128,14 +125,14 @@ Art. 5
 
 Composizione della Commissione
 
-1. La Commissione consterà di delegazioni7 nominate dalle Parti. Ogni delegazione
-sarà formata di tre membri, al massimo, da scegliere in base alla loro competenza
-nelle questioni trattate dalla Commissione. Ogni Parte potrà nominare un egual
-numero di supplenti d’analoghe competenze.
+1. La Commissione consterà di delegazioni nazionali nominate dalle Parti. Ogni
+delegazione sarà formata di tre membri, al massimo, da scegliere in base alla loro
+competenza nelle questioni trattate dalla Commissione. Ogni Parte potrà nominare
+un egual numero di supplenti d’analoghe competenze.
 2. La Commissione si darà un proprio regolamento interno.
-3.8 La Commissione, a voto segreto, elegge dai propri membri un Presidente con la
-maggioranza dei due terzi dei voti delle delegazioni. Il mandato presidenziale e le
-condizioni del suo rinnovo sono disciplinati nel regolamento interno della Commissione. Durante il suo mandato, il Presidente non potrà essere membro di una delegazione.
+3. La Commissione, a voto segreto, elegge dai propri membri un Presidente. Il
+mandato presidenziale e le condizioni del suo rinnovo saranno disciplinati nel regolamento interno rimanendo tuttavia inteso che la prima presidenza sarà triennale.
+Durante il mandato il Presidente non potrà essere membro d'una delegazione nazionale.
 Art. 6
 
 Competenze della Commissione
@@ -146,41 +143,17 @@ Riservato l’articolo 4, la Commissione avrà il compito di:
 (c) provvedere a preparare le monografie della Farmacopea e poi adottarle;
 (d) raccomandare i termini per l’applicazione, sul territorio delle Parti, delle
 proprie decisioni tecniche concernenti la Farmacopea Europea.
-Art. 79
+Art. 7
 
 Decisioni della Commissione
 
-1. Ogni delegazione nazionale disporrà di un voto.
-2. In tutte le materie tecniche, fra le quali va incluso l’ordine di preparazione delle
-monografie giusta l’articolo 6, la Commissione deciderà all’unanimità dei votanti e
-con la maggioranza delle delegazioni nazionali che hanno diritto a un seggio nella
-Commissione.
-3. Tutte le altre decisioni della Commissione saranno prese con la maggioranza dei
-tre quarti dei votanti. Per queste decisioni, a partire dall’entrata in vigore della
-7
-8
-9
-
-Nuova espressione giusta l’art. 1 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
-1o nov. 1992 (RU 1993 1046).
-Nuovo testo giusta l’art. 2 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
-1o nov. 1992 (RU 1993 1046).
-Nuovo testo giusta l’art. 2 del prot. del 16 nov. 1989, in vigore per la Svizzera dal
-1o nov. 1992 (RU 1993 1046).
-
-3
-
-0.812.21
-
-Sostanze terapeutiche
-
-Convenzione per la Comunità economica europea, la delegazione della Comunità
-parteciperà al voto al posto delle delegazioni dei suoi Stati membri e disporrà di un
-numero di voti uguale a quello delle delegazioni dei suoi Stati membri.
-Ciò nonostante, se una Parte contraente detiene da sola la maggioranza richiesta, le
-Parti contraenti si impegneranno a rinegoziare le modalità di voto al più presto
-cinque anni dopo l’entrata in vigore del protocollo, nel caso in cui una di esse
-presenti la domanda presso il Segretario generale del Consiglio d’Europa.
+1. Ogni delegazione nazionale, di cui al paragrafo 1 dell’articolo 5, disporrà d’un
+voto.
+2. Nelle materie tecniche, fra le quali va incluso l’ordine di preparazione delle
+monografie (art. 6), la Commissione deciderà all’unanimità dei votanti, purché
+questi rappresentino la maggioranza semplice delle delegazioni con diritto di voto.
+3. Le altre decisioni della Commissione saranno prese alla maggioranza dei due
+terzi dei votanti, purché questi rappresentino la maggioranza semplice delle delegazioni con diritto di voto.
 Art. 8
 
 Sede ed adunanze della Commissione
@@ -190,6 +163,12 @@ Sede ed adunanze della Commissione
 almeno due volte l’anno.
 3. Delibererà a porte chiuse impiegando l’una o l’altra delle lingue ufficiali del
 Consiglio d’Europa.
+3
+
+0.812.21
+
+Sostanze terapeutiche
+
 4. Il Comitato di sanità potrà delegare un osservatore alle sessioni della Commissione.
 Art. 9
 
@@ -212,20 +191,7 @@ finanziari delle operazioni, attuate in virtù della presente convenzione, saran
 regolati conformemente alle norme che reggono il preventivo dell’Accordo parziale
 nel settore sociale relativo alle attività contemplate dalla risoluzione (59) 23, citata
 nel preambolo della presente convenzione.
-3.10 Le modalità concernenti un’eventuale partecipazione finanziaria della Comunità economica europea saranno determinate mediante accordo tra le Parti contraenti.
-
-10
-
-4
-
-Introdotto dall art. 4 del prot. del 16 nov. 1989, in vigore per la Svizzera dal 1o nov. 1992
-(RU 1993 1046).
-
-L’elaborazione d’una Farmacopea europea – Conv.
-
 Art. 11
-
-0.812.21
 
 Entrata in vigore
 
@@ -245,11 +211,17 @@ aderire alla Convenzione.
 2. Esso, sei anni dopo l’entrata in vigore, potrà parimente invitare, nei modi che
 riterrà adeguati, altri Stati europei non membri del Consiglio d’Europa ad aderire
 alla convenzione.
-3.11 La Comunità economica europea potrà aderire alla presente Convenzione.
-4. L’adesione si effettuerà mediante il deposito, presso il Segretario generale del
+3. L’adesione si effettuerà mediante il deposito, presso il Segretario generale del
 Consiglio d’Europa, di uno strumento d’adesione, che esplicherà i suoi effetti tre
 mesi dopo.
+
+4
+
+Elaborazione d’una Farmacopea europea – Conv.
+
 Art. 13
+
+0.812.21
 
 Applicazione territoriale
 
@@ -262,25 +234,8 @@ dichiarazione al Segretario generale del Consiglio d’Europa, l’applicazione 
 presente convenzione ad ogni altro territorio, menzionato nella dichiarazione, di cui
 curi le relazioni internazionali o per il quale sia legittimato a stipulare.
 3. La dichiarazione, di cui al precedente paragrafo, potrà essere ritirata, per quanto
-concerne ogni territorio menzionatovi, osservando le condizioni stabilite
-nell’articolo 14.
-4.12 I paragrafi 1, 2 e 3 si applicheranno mutatis mutandis alla Comunità economica
-europea.
-
-11
-12
-
-Introdotto dall art. 5 del prot. del 16 nov. 1989, in vigore per la Svizzera dal 1o nov. 1992
-(RU 1993 1046).
-Introdotto dall art. 6 del prot. 16 nov. 1989, in vigore per la Svizzera dal 1o nov. 1992
-(RU 1993 1046).
-
-5
-
-0.812.21
+concerne ogni territorio menzionatovi, osservando le condizioni stabilite nell’articolo 14.
 Art. 14
-
-Sostanze terapeutiche
 
 Durata
 
@@ -313,6 +268,13 @@ Nell’attesa dell’entrata in vigore della convenzione conformemente all’art
 gli Stati firmatari, per evitare ogni ritardo d’attuazione, convengono di applicarla, a
 titolo provvisorio, giusta le loro norme costituzionali, già a contare dal momento
 della firma.
+
+5
+
+0.812.21
+
+Sostanze terapeutiche
+
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente convenzione.
 Fatto a Strasburgo, il 22 luglio 1964, in francese ed inglese, i due testi facendo
 ugualmente fede, e in un solo esemplare da depositare negli archivi del Consiglio
@@ -323,20 +285,21 @@ d’Europa. Il Segretario generale del Consiglio d’Europa ne trasmetterà copi
 
 0.812.21
 
-L’elaborazione d’una Farmacopea europea – Conv.
+Elaborazione d’una Farmacopea europea – Conv.
 
-Campo d'applicazione il 10 ottobre 200613
+Campo d’applicazione il 21 aprile 20107
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Austria
 Belgio
 Bosnia e Erzegovina
 Bulgaria
 Cipro
-Comunità europea (CE/UE/CEE)
 Croazia
 Danimarca*
 Estonia
@@ -375,7 +338,6 @@ Svizzera
 29 dicembre
 22 settembre
 7 dicembre
-21 giugno
 14 settembre
 18 aprile
 16 gennaio
@@ -391,7 +353,7 @@ Svizzera
 25 maggio
 30 marzo
 4 ottobre
-28 febbraio
+6 giugno
 21 agosto
 3 febbraio
 3 febbraio
@@ -409,7 +371,7 @@ Svizzera
 6 febbraio
 6 ottobre
 
-13
+7
 
 Entrata in vigore
 
@@ -418,7 +380,6 @@ Entrata in vigore
 1994 A
 2004 A
 1976 A
-1994 A
 1994 A
 1975 A
 2002 A
@@ -434,7 +395,7 @@ Entrata in vigore
 1967
 1994 A
 2004 A
-2001 A
+2006 S
 1975 A
 1967
 1967
@@ -457,7 +418,6 @@ Entrata in vigore
 30 marzo
 23 dicembre
 8 marzo
-22 settembre
 15 dicembre
 19 luglio
 17 aprile
@@ -497,7 +457,6 @@ Entrata in vigore
 2004
 1977
 1994
-1994
 1975
 2002
 1982
@@ -530,8 +489,8 @@ Entrata in vigore
 1975
 1974
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -543,12 +502,16 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Turchia
 Ungheria
+Unione europea (CE/UE/CEE)
 
 22 novembre
 9 settembre
+21 giugno
 
 *
 a
@@ -557,12 +520,15 @@ Entrata in vigore
 
 1993 A
 1999 A
+1994 A
 
 23 febbraio
 10 settembre
+22 settembre
 
 1994
 1999
+1994
 
 Dichiarazione, vedi qui appresso.
 Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
@@ -572,6 +538,6 @@ unicamente sulle relazioni di diritto costituzionale interne al Regno.
 Dichiarazione
 Danimarca
 Il Governo danese dichiara che, fino a decisione ulteriore, la convenzione non si
-applica alle isole Faeröer.
+applica alle Isole Faeröer.
 
 8
