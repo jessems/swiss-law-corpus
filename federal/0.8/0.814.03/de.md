@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2009-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20090703/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20090703-de-pdf-a.pdf"
+version: "2010-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 3. Juli 2009)
+(Stand am 21. April 2010)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -2502,7 +2502,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 POP-Konvention
 
-Geltungsbereich am 3. Juli 20097
+Geltungsbereich am 21. April 20107
 Vertragsstaaten
 
 Ratifikation
@@ -2526,8 +2526,10 @@ Bangladesch*
 Barbados
 Belarus
 Belgien*
+Belize
 Benin
 Bolivien
+Bosnien und Herzegowina
 Botsuana*
 Brasilien
 Bulgarien
@@ -2547,7 +2549,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
-Eritrea
 
 2. Mai
 2003
@@ -2578,10 +2579,14 @@ Eritrea
 2004 B
 25. Mai
 2006
+25. Januar
+2010
 5. Januar
 2004
 3. Juni
 2003
+30. März
+2010
 28. Oktober
 2002 B
 16. Juni
@@ -2617,8 +2622,6 @@ Eritrea
 2004
 27. Mai
 2008
-10. März
-2005 B
 
 17. Mai
 2004
@@ -2650,10 +2653,14 @@ Eritrea
 2004
 23. August
 2006
+25. April
+2010
 17. Mai
 2004
 17. Mai
 2004
+28. Juni
+2010
 17. Mai
 2004
 14. September 2004
@@ -2686,11 +2693,10 @@ Eritrea
 5. September 2004
 25. August
 2008
-8. Juni
-2005
 
 7
 
+AS 2004 2842 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725 und 2010 2299.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -2707,9 +2713,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Eritrea
 Estland*
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -2724,6 +2730,7 @@ Guinea-Bissau
 Guyana
 Honduras
 Indien*
+Indonesien
 Iran
 Island
 Jamaika
@@ -2749,13 +2756,10 @@ Kroatien
 Kuba
 Kuwait
 Laos
-Lesotho
-Lettland
 
+10. März
+2005 B
 7. November 2008 B
-
-5. Februar
-
 16. November 2004
 20. Juni
 2001
@@ -2782,6 +2786,7 @@ Lettland
 2005
 13. Januar
 2006
+28. September 2009
 6. Februar
 2006
 29. Mai
@@ -2825,11 +2830,11 @@ Lettland
 2006
 28. Juni
 2006
-23. Januar
-2002
-28. Oktober
-2004
 
+8. Juni
+2005
+5. Februar
+2009
 14. Februar
 2005
 17. Mai
@@ -2858,6 +2863,7 @@ Lettland
 2005
 13. April
 2006
+27. Dezember 2009
 7. Mai
 2006
 17. Mai
@@ -2903,14 +2909,8 @@ Lettland
 2008
 10. September 2006
 26. September 2006
-17. Mai
-2004
-26. Januar
-2005
 
 52
-
-2009
 
 0.814.03
 
@@ -2923,6 +2923,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lesotho
+Lettland
 Libanon
 Liberia
 Libyen
@@ -2950,7 +2952,7 @@ Nauru
 Nepal
 Neuseelandb
 Nicaragua
-Niederlandec
+Niederlande* c
 Niger
 Nigeria
 Niue
@@ -2963,11 +2965,11 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
 
+23. Januar
+2002
+28. Oktober
+2004
 3. Januar
 2003
 23. Mai
@@ -3040,15 +3042,11 @@ Rumänien
 14. September 2005
 27. Februar
 2004
-23. Oktober
-2008
-15. Juli
-2004
-5. Juni
-2002 B
-28. Oktober
-2004
 
+17. Mai
+2004
+26. Januar
+2005
 17. Mai
 2004
 17. Mai
@@ -3123,14 +3121,6 @@ Rumänien
 13. Dezember 2005
 27. Mai
 2004
-21. Januar
-2009
-13. Oktober
-2004
-17. Mai
-2004
-26. Januar
-2005
 
 53
 
@@ -3145,6 +3135,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Polen
+Portugal
+Ruanda
+Rumänien
 Salomoninseln
 São-Tomé und Principe
 Sambia
@@ -3152,6 +3146,7 @@ Samoa
 Schweden
 Schweiz
 Senegal
+Serbien*
 Seychellen
 Sierra Leone
 Singapur
@@ -3170,21 +3165,27 @@ Tadschikistan
 Tansania
 Thailand
 Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
+Türkei
 Tuvalu
 Uganda
 Ukraine
 Ungarn
 Uruguay
 Vanuatu*
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
-Vietnam
 
+23. Oktober
+2008
+15. Juli
+2004
+5. Juni
+2002 B
+28. Oktober
+2004
 28. Juli
 2004 B
 12. April
@@ -3199,6 +3200,8 @@ Vietnam
 2003
 8. Oktober
 2003
+31. Juli
+2009
 3. Juni
 2008
 26. September 2003 B
@@ -3231,6 +3234,8 @@ Vietnam
 2005
 22. Juli
 2004
+23. Oktober
+2009
 13. Dezember 2002 B
 10. März
 2004
@@ -3238,6 +3243,8 @@ Vietnam
 2002
 17. Juni
 2004
+14. Oktober
+2009
 19. Januar
 2004 B
 20. Juli
@@ -3248,15 +3255,15 @@ Vietnam
 9. Februar
 2004
 16. September 2005
-19. April
-2005
-11. Juli
-2002
-17. Januar
-2005
-22. Juli
-2002
 
+21. Januar
+2009
+13. Oktober
+2004
+17. Mai
+2004
+26. Januar
+2005
 26. Oktober
 2004
 11. Juli
@@ -3271,6 +3278,8 @@ Vietnam
 2004
 17. Mai
 2004
+29. Oktober
+2009
 1. September 2008
 17. Mai
 2004
@@ -3303,6 +3312,8 @@ Vietnam
 2005
 20. Oktober
 2004
+21. Januar
+2010
 17. Mai
 2004
 8. Juni
@@ -3310,6 +3321,8 @@ Vietnam
 17. Mai
 2004
 15. September 2004
+12. Januar
+2010
 17. Mai
 2004
 18. Oktober
@@ -3320,14 +3333,6 @@ Vietnam
 17. Mai
 2004
 15. Dezember 2005
-18. Juli
-2005
-17. Mai
-2004
-17. April
-2005
-17. Mai
-2004
 
 54
 
@@ -3340,9 +3345,17 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+19. April
+11. Juli
+17. Januar
+22. Juli
 12. Februar
 7. März
 
@@ -3354,19 +3367,31 @@ c
 
 Inkrafttreten
 
+2005
+2002
+2005
+2002
 2008
 2005 B
 
+18. Juli
+17. Mai
+17. April
+17. Mai
 12. Mai
 5. Juni
 
+2005
+2004
+2005
+2004
 2008
 2005
 
 Vorbehalte und Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden
+Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 Das Übereink. ist nicht auf die Färöer-Inseln und Grönland anwendbar.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.
