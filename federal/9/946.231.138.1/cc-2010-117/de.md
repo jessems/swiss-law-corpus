@@ -4,8 +4,8 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Verordnung vom 24. Februar 2010 über Massnahmen gegenüber Guinea"
 lang: "de"
-version: "2010-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20100225/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20100225-de-pdf-a.pdf"
+version: "2010-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20100422/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20100422-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.138.1
 
-vom 24. Februar 2010 (Stand am 25. Februar 2010)
+vom 24. Februar 2010 (Stand am 22. April 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -389,7 +389,7 @@ in dieser Liste aufgeführten Güter.
 
 Aussenhandel
 
-Anhang 2
+Anhang 27
 (Art. 2 und 4)
 
 Natürliche Personen, Unternehmen und
@@ -413,70 +413,28 @@ Reisepass-Nr.: R0001318
 
 2.
 
-Mamadouba Toto
-(alias Mamadou)
-CAMARA
-
-Geburtsdatum: 1.1.1946
-Reisepass-Nr.: R00009392
-
-3.
-
-Sékouba KONATÉ
-
-4.
-
 Mathurin
 BANGOURA
 
-Geburtsdatum: 1.1.1964
-Reisepass-Nr.: R0003405/
-R0002505
 Geburtsdatum: 15.11.1962
 Reisepass-Nr.: R0003491
 
-Hauptmann
-Präsident des Conseil National
-pour la Démocratie et le Développement (CNDD)
-Generalmajor
-Minister für Sicherheit und Bevölkerungsschutz
-General
-Minister für nationale Verteidigung
-
-5.
+3.
 
 Aboubacar Sidiki
 (alias Idi Amin)
 CAMARA
 
-6.
-
-Oumar BALDÉ
-
 Geburtsdatum: 22.10.1979
 Reisepass-Nr.: R0017873
 
-Geburtsdatum: 26.12.1964
-Reisepass-Nr.: R0003076
-7. Mamadi (alias
-Geburtsdatum: 1.1.1954
-Mamady) MARA
-Reisepass-Nr.: R0001343
-8. Almamy CAMARA Geburtsdatum: 17.10.1975
-Reisepass-Nr.: R0023013
-9. Mamadou Bhoye
-Geburtsdatum: 1.1.1956
-DIALLO
-Reisepass-Nr.: R0001855
-10. Koulako
-BÉAVOGUI
-11. Kandia (alias
-Kandja) MARA
+4.
 
-8
+Oumar BALDÉ
 
-Reisepass-Nr.: R0178636
-
+Hauptmann
+Präsident des Conseil National
+pour la Démocratie et le Développement (CNDD)
 Oberst
 Minister für Telekommunikation
 und neue Informationstechnologien
@@ -499,6 +457,45 @@ Oberstleutnant der Polizei
 Mitglied des CNDD
 Sicherheitsdirektor für die Region
 Labé
+Oberst
+Mitglied des CNDD
+Stellvertretender Leiter der obersten Polizeibehörde
+
+5.
+6.
+7.
+8.
+9.
+
+Geburtsdatum: 26.12.1964
+Reisepass-Nr.: R0003076
+Mamadi (alias
+Geburtsdatum: 1.1.1954
+Mamady) MARA
+Reisepass-Nr.: R0001343
+Almamy CAMARA Geburtsdatum: 17.10.1975
+Reisepass-Nr.: R0023013
+Mamadou Bhoye
+Geburtsdatum: 1.1.1956
+DIALLO
+Reisepass-Nr.: R0001855
+Koulako
+BÉAVOGUI
+Kandia (alias
+Kandja) MARA
+
+10. Sékou MARA
+
+7
+
+8
+
+Reisepass-Nr.: R0178636
+
+Geburtsdatum: 1957
+
+Fassung gemäss Ziff. I der V des EVD vom 15. April 2010, in Kraft seit 22. April 2010
+(AS 2010 1611).
 
 946.231.138.1
 
@@ -507,67 +504,61 @@ Massnahmen gegenüber Guinea
 Name
 (und ggf. Aliasname)
 
+11. Morciré CAMARA
+
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
-12. Sékou MARA
-
-Geburtsdatum: 1957
-
-13. Morciré CAMARA
-
 Geburtsdatum: 1.1.1949
 Reisepass-Nr.: R0003216
 
-Oberst
-Mitglied des CNDD
-Stellvertretender Leiter der obersten Polizeibehörde
 Mitglied des CNDD
 
-14. Alpha Yaya
+12. Alpha Yaya
 DIALLO
-15. Mamadou Korka
+13. Mamadou Korka
 DIALLO
 
 Geburtsdatum: 19.2.1962
 
-16. Kelitigui FARO
-
-Geburtsdatum: 3.8.1972
-Reisepass-Nr.: R0003410
-
-17. Fodeba TOURÉ
+14. Fodeba TOURÉ
 
 Geburtsdatum: 7.6.1961
 Reisepass-Nr.: R0003417/
 R0002132
 
-18. Cheick Sékou
+15. Cheick Sékou
 (alias Ahmed)
 Tidiane CAMARA
-19. Sékou (alias Sékouba) SAKO
+16. Sékou (alias Sékouba) SAKO
 
 Geburtsdatum: 12.5.1966
 
-20. Jean-Claude PIVI
+17. Jean-Claude PIVI
 (alias COPLAN
 PIVI)
 
 Geburtsdatum: 1.1.1960
 
-21. Saa Alphonse
+18. Saa Alphonse
 TOURÉ
 
 Geburtsdatum: 3.6.1970
 
-22. Moussa KEITA
+19. Moussa KEITA
 
 Geburtsdatum: 1.1.1966
 
-23. Aïdor (alias Aëdor)
+20. Aïdor (alias Aëdor)
 BAH
-24. Bamou LAMA
+21. Bamou LAMA
+22. Mohamed Lamine
+KABA
+23. Daman (alias
+Dama) CONDÉ
+24. Aboubacar Amadou
+DOUMBOUYA
 
 Mitglied des CNDD
 Direktor des nationalen Zolldienstes
@@ -575,9 +566,6 @@ Oberst
 Mitglied des CNDD
 Minister für Handel, Industrie
 sowie kleine und mittlere Unternehmen
-Major
-Minister, Generalsekretär im
-Präsidialamt der Republik
 Oberst
 Gouverneur von Kindia (ehemaliger Minister für Jugend, als solcher
 abgesetzt am 7.5.2009)
@@ -601,6 +589,11 @@ Oberstleutnant
 Mitglied des CNDD
 Major
 Mitglied des CNDD
+Mitglied des CNDD
+Hauptmann
+Mitglied des CNDD
+Major
+Mitglied des CNDD
 
 9
 
@@ -613,74 +606,29 @@ Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
-25. Mohamed Lamine
-KABA
-26. Daman (alias
-Dama) CONDÉ
+Funktion bzw. Gründe
 
-Mitglied des CNDD
-
-27. Aboubacar Amadou
-DOUMBOUYA
-28. Moussa Tiégboro
+25. Moussa Tiégboro
 CAMARA
 
 Geburtsdatum: 1.1.1968
 Reisepass-Nr.: 7190
 
-29. Issa CAMARA
+26. Issa CAMARA
 
 Geburtsdatum: 1954
 
-30. Dr. Abdoulaye
+27. Dr. Abdoulaye
 Chérif DIABY
 
 Geburtsdatum: 26.2.1957
 Reisepass-Nr.: 13683
 
-31. Mamady CONDÉ
+28. Mamady CONDÉ
 
 Geburtsdatum: 28.11.1952
 Reisepass-Nr.: R0003212
 
-32. Cheikh Ahmed
-TOURÉ
-33. Aboubacar Biro
-CONDÉ
-34. Bouna KEITA
-35. Idrissa CHERIF
-
-Geburtsdatum: 15.10.1962
-Reisepass-Nr.: 2443/
-R0004700
-Geburtsdatum: 13.11.1967
-Reisepass-Nr.: R0105758
-
-36. Mamoudou (alias
-Mamadou) CONDÉ
-
-Geburtsdatum: 9.12.1960
-Reisepass-Nr.: R0020803
-
-37. Aboubacar Chérif
-(alias Toumba)
-DIAKITÉ
-38. Ibrahima Khalil
-DIAWARA
-
-Geburtsdatum: 1.1.1976
-Reisepass-Nr.: R0000968
-
-39. Marcel KOIVOGUI
-
-10
-
-Funktion bzw. Gründe
-
-Hauptmann
-Mitglied des CNDD
-Major
-Mitglied des CNDD
 Major
 Mitglied des CNDD
 Minister im Präsidialamt mit
@@ -694,6 +642,49 @@ Mitglied des CNDD
 Minister für Gesundheit und
 Hygiene
 Mitglied des CNDD
+
+29. Cheikh Ahmed
+TOURÉ
+30. Aboubacar Biro
+CONDÉ
+31. Bouna KEITA
+32. Idrissa CHERIF
+
+Geburtsdatum: 15.10.1962
+Reisepass-Nr.: 2443/
+R0004700
+Geburtsdatum: 13.11.1967
+Reisepass-Nr.: R0105758
+
+33. Mamoudou (alias
+Mamadou) CONDÉ
+
+Geburtsdatum: 9.12.1960
+Reisepass-Nr.: R0020803
+
+34. Aboubacar Chérif
+(alias Toumba)
+DIAKITÉ
+35. Ibrahima Khalil
+DIAWARA
+
+Geburtsdatum: 1.1.1976
+Reisepass-Nr.: R0000968
+
+36. Marcel KOIVOGUI
+
+37. Papa Koly
+KOUROUMA
+38. Nouhou THIAM
+
+10
+
+Geburtsdatum: 3.11.1962
+Reisepass-Nr.: R11914/
+R001534
+Geburtsdatum: 1960
+Reisepass-Nr.: 5180
+
 Leutnant
 Mitglied des CNDD
 Oberstleutnant
@@ -712,6 +703,10 @@ Chérif «Toumba» Diakité
 Leutnant
 Stellvertreter von Aboubacar
 Chérif «Toumba» Diakité
+Minister für Umwelt und nachhaltige Entwicklung
+Major
+Generalinspekteur der Streitkräfte
+Sprecher des CNDD
 
 946.231.138.1
 
@@ -720,18 +715,12 @@ Massnahmen gegenüber Guinea
 Name
 (und ggf. Aliasname)
 
-40. Papa Koly
-KOUROUMA
-41. Nouhou THIAM
-
-42. Théodore (alias
+39. Théodore (alias
 Siba)
 KOUROUMA
-43. Kabinet (alias
-Kabiné) KOMARA
-44. Mamadou SANDÉ
+40. Mamadou SANDÉ
 
-45. Alhassane (alias
+41. Alhassane (alias
 Al-Hassane) Siba
 ONIPOGUI
 
@@ -739,47 +728,48 @@ Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
-Geburtsdatum: 3.11.1962
-Reisepass-Nr.: R11914/
-R001534
-Geburtsdatum: 1960
-Reisepass-Nr.: 5180
-
-Minister für Umwelt und nachhaltige Entwicklung
-
 Geburtsdatum: 13.5.1971
 Reisepass-Nr.: R0001204
-Geburtsdatum: 8.3.1950
-Reisepass-Nr.: R0001747
+
+Polizeihauptmann
+Kabinettsattaché im Präsidialamt
+
 Geburtsdatum: 12.12.1969
 Reisepass-Nr.: R0003465
+
+Hauptmann
+Minister im Präsidialamt mit
+Zuständigkeit für Wirtschaft und
+Finanzen
+Minister im Präsidialamt mit
+Zuständigkeit für die staatliche
+Kontrolle
+
 Geburtsdatum: 31.12.1961
 Reisepass-Nr.: 5938/
 R00003488
 
-46. Joseph KANDUNO
+42. Joseph KANDUNO
 
-47. Fodéba (alias Isto)
+43. Fodéba (alias Isto)
 KÉIRA
 
 Geburtsdatum: 4.6.1961
 Reisepass-Nr.: R0001767
 
-48. Siba
+44. Siba
 LOHALAMOU
 
 Geburtsdatum: 1.8.1962
 Reisepass-Nr.: R0001376
-49. Dr. Frédéric KOLIÉ Geburtsdatum: 1.1.1960
+45. Dr. Frédéric KOLIÉ Geburtsdatum: 1.1.1960
 Reisepass-Nr. : R0001714
-50. Alexandre Cécé
+46. Alexandre Cécé
 LOUA
 
-51. Mamoudou (alias
+47. Mamoudou (alias
 Mahmoud) THIAM
-52. Boubacar BARRY
-
-53. Demba FADIGA
+48. Boubacar BARRY
 
 Geburtsdatum: 1.1.1956
 Reisepass-Nr.: R0001757
@@ -789,23 +779,26 @@ Geburtsdatum: 4.10.1968
 Reisepass-Nr.: R0001758
 Geburtsdatum: 28.5.1964
 Reisepass-Nr.: R0003408
+
+49. Demba FADIGA
+
 Geburtsdatum: 1.1.1952
 Aufenthaltstitel
 FR365845/ 365857
 
-Major
-Generalinspekteur der Streitkräfte
-Sprecher des CNDD
-Polizeihauptmann
-Kabinettsattaché im Präsidialamt
-Premierminister
-Hauptmann
-Minister im Präsidialamt mit
-Zuständigkeit für Wirtschaft und
-Finanzen
-Minister im Präsidialamt mit
-Zuständigkeit für die staatliche
-Kontrolle
+50. Mohamed DIOP
+
+Geburtsdatum: 1.1.1963
+Reisepass-Nr.: R0001798
+
+51. Mohamed (alias
+Tigre) CAMARA
+
+52. Habib HANN
+
+Geburtsdatum: 15.12.1950
+Reisepass-Nr.: 341442
+
 Minister mit Zuständigkeit für
 Rechnungsprüfung, Transparenz
 und verantwortliches Regierungshandeln
@@ -828,25 +821,6 @@ Mitglied des CNDD
 Ausserordentlicher und bevollmächtigter Botschafter, zuständig
 für die Beziehungen zwischen
 CNDD und der Regierung
-
-11
-
-946.231.138.1
-
-Aussenhandel
-
-Name
-(und ggf. Aliasname)
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-54. Mohamed DIOP
-
-Geburtsdatum: 1.1.1963
-Reisepass-Nr.: R0001798
-
 Mitglied des CNDD
 Gouverneur von Conakry
 Feldweibel
@@ -855,6 +829,65 @@ Mitglied der zur Präsidialgarde
 Ausschuss zur Überprüfung und
 Überwachung der strategischen
 Sektoren des Staates
+
+11
+
+946.231.138.1
+
+Name
+(und ggf. Aliasname)
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+53. Ousmane KABA
+54. Alfred MATHOS
+55. Mandiou
+DIOUBATÉ
+
+Geburtsdatum: 1.1.1960
+Reisepass-Nr.: R0003622
+
+56. Cheik Sydia
+DIABATÉ
+
+Geburtsdatum: 23.4.1968
+Reisepass-Nr.: R0004490
+
+57. Ibrahima Ahmed
+BARRY
+
+Geburtsdatum: 11.11.1961
+Reisepass-Nr.: R0048243
+Geburtsdatum: 15.11.1962
+Reisepass-Nr.: R0003484
+Geburtsdatum: 6.7.1947
+Reisepass-Nr.: R0001977
+
+58. Alhassane BARRY
+59. Roda Namatala
+FAWAZ
+60. Dioulde DIALLO
+61. Kerfalla CAMARA
+KPC
+
+62. Dr. Moustapha
+ZABATT
+63. Aly MANET
+64. Louis M’bemba
+SOUMAH
+65. Cheik Fantamady
+CONDÉ
+66. Boureima CONDÉ
+67. Mariame SYLLA
+
+12
+
+Geburtsdatum: 6.2.1965
+
+Funktion bzw. Gründe
+
 Ausschuss zur Überprüfung und
 Überwachung der strategischen
 Sektoren des Staates
@@ -870,56 +903,6 @@ Direktor des Nachrichten- und
 Ermittlungsdienstes des Verteidigungsministeriums
 Generaldirektor des nationalen
 Fernseh- und Rundfunkdienstes
-
-55. Mohamed (alias
-Tigre) CAMARA
-
-56. Habib HANN
-
-Geburtsdatum: 15.12.1950
-Reisepass-Nr.: 341442
-
-57. Ousmane KABA
-58. Alfred MATHOS
-59. Mandiou
-DIOUBATÉ
-
-Geburtsdatum: 1.1.1960
-Reisepass-Nr.: R0003622
-
-60. Cheik Sydia
-DIABATÉ
-
-Geburtsdatum: 23.4.1968
-Reisepass-Nr.: R0004490
-
-61. Ibrahima Ahmed
-BARRY
-
-Geburtsdatum: 11.11.1961
-Reisepass-Nr.: R0048243
-Geburtsdatum: 15.11.1962
-Reisepass-Nr.: R0003484
-Geburtsdatum: 6.7.1947
-Reisepass-Nr.: R0001977
-
-62. Alhassane BARRY
-63. Roda Namatala
-FAWAZ
-64. Dioulde DIALLO
-65. Kerfalla CAMARA
-KPC
-
-66. Dr. Moustapha
-ZABATT
-67. Aly MANET
-68. Louis M’bemba
-SOUMAH
-
-12
-
-Geburtsdatum: 6.2.1965
-
 Gouverneur der Zentralbank
 Geschäftsmann mit Verbindungen
 zum CNDD, hat den CNDD
@@ -936,34 +919,9 @@ Präsidenten
 Bewegung «Dadis Doit Rester»
 («Dadis muss bleiben»)
 Minister für Beschäftigung, Verwaltungsreform und den öffentlichen Dienst
-
-946.231.138.1
-
-Massnahmen gegenüber Guinea
-
-Name
-(und ggf. Aliasname)
-
-69. Cheik Fantamady
-CONDÉ
-70. Boureima CONDÉ
-71. Mariame SYLLA
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
 Minister für Information und
 Kultur
 Minister für Landwirtschaft und
 Tierzucht
 Minister für Dezentralisierung und
 örtliche Entwicklung
-
-13
-
-946.231.138.1
-
-14
-
-Aussenhandel
