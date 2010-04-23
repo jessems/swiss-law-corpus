@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2010-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100409/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100409-de-pdf-a.pdf"
+version: "2010-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 9. April 2010)
+vom 16. Mai 2007 (Stand am 24. April 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -236,8 +236,9 @@ vom 21. Okt. 2008 (AS 2008 4795), vom 13. Jan. 2009 (AS 2009 161), vom
 vom 10. Sept. 2009 (AS 2009 4767), vom 7. Okt. 2009 (AS 2009 5193), vom
 20. Okt. 2009 (AS 2009 5271), vom 5. Nov. 2009 (AS 2009 5659), vom 18. Nov. 2009
 (AS 2009 6095), vom 11. Dez. 2009 (AS 2009 6851), vom 10. Dez. 2009
-(AS 2009 6853), vom 21. Dez. 2009 (AS 2009 7095), vom 16. Febr. 2010 (AS 2010 671)
-und vom 30. März 2010, in Kraft seit 9. April 2010 (AS 2010 1441).
+(AS 2009 6853), vom 21. Dez. 2009 (AS 2009 7095), vom 16. Febr. 2010 (AS 2010 671),
+vom 30. März 2010 (AS 2010 1441) und vom 22. April 2010, in Kraft seit 24. April 2010
+(AS 2010 1683).
 
 916.443.106
 
@@ -1625,15 +1626,6 @@ Kategorie
 
 EU-Erlass
 
-Entscheidung 2006/236/EG der Kommission vom
-21. März 2006 über Sondervorschriften für die Einfuhr von
-zum Verzehr bestimmten Fischereierzeugnissen aus Indonesien
-(ABl. L 83 vom 22.3.2006, S. 16)
-geändert durch Entscheidung 2008/660/EG der Kommission
-vom 31. Juli 2008 zur Änderung der Entscheidung
-2006/236/EG über Sondervorschriften für die Einfuhr von zum
-Verzehr bestimmten Fischereierzeugnissen aus Indonesien
-(ABl. L 215 vom 12.8.2008, S. 6)
 Entscheidung 2007/642/EG der Kommission vom
 4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Albanien
@@ -1652,6 +1644,9 @@ Entscheidung 2009/727/EG der Kommission vom
 eingeführte, zum menschlichen Verzehr oder zur Verwendung
 als Futtermittel bestimmte Krustentiere
 (ABl. L 258 vom 1.10.2009, S. 31)
+Beschluss 2010/220/EU der Kommission vom 16. April 2010
+über Sofortmassnahmen für aus Indonesien eingeführte Sendungen mit zum menschlichen Verzehr bestimmten Zuchtfischereierzeugnissen
+(ABl. L 97 vom 17.4.2010, S. 17)
 5. lebende Fische und
 Aquakulturerzeugnisse
 

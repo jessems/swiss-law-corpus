@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2010-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100409/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100409-fr-pdf-a.pdf"
+version: "2010-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 9 avril 2010)
+du 16 mai 2007 (Etat le 24 avril 2010)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -245,8 +245,9 @@ du 17 avril 2009 (RO 2009 1615, 2010 797), du 6 juillet 2009 (RO 2009 3533),
 du 3 sept. 2009 (RO 2009 4565), du 10 sept. 2009 (RO 2009 4767), du 7 oct. 2009
 (RO 2009 5193), du 20 oct. 2009 (RO 2009 5271), du 5 nov. 2009 (RO 2009 5659),
 du 18 nov. 2009 (RO 2009 6095), du 11 déc. 2009 (RO 2009 6851), du 10 déc. 2009
-(RO 2009 6853), du 21 déc. 2009 (RO 2009 7095), du 16 fév. 2010 (RO 2010 671) et du
-30 mars 2010, en vigueur depuis le 9 avril 2010 (RO 2010 1441).
+(RO 2009 6853), du 21 déc. 2009 (RO 2009 7095), du 16 fév. 2010 (RO 2010 671),
+du 30 mars 2010 (RO 2010 1441) et du 22 avril 2010, en vigueur depuis le 24 avril 2010
+(RO 2010 1683).
 
 Ordonnance sur les contrôles OITE
 
@@ -1776,6 +1777,7 @@ base de viandes qui en sont
 issues; aliments crus pour
 animaux de compagnie et
 matières premières non
+transformées pour aliments
 
 Décision 2005/692/CE de la Commission du 6 octobre 2005
 concernant certaines mesures de protection contre l’influenza
@@ -1786,26 +1788,23 @@ Commission du 6 novembre 2009 modifiant les décisions
 2005/692/CE, 2005/731/CE, 2005/734/CE et 2007/25/CE
 relatives à l’influenza aviaire en ce qui concerne leur période
 d’application
+(JO L 291 du 7.11.2009, p. 27)
 
 27
 
 916.443.106
 
-Agriculture
-
 Catégorie
+
+Agriculture
 
 Texte législatif communautaire
 
-transformées pour aliments
 des animaux qui en sont
 issus; œufs destinés à la
 consommation humaine;
 trophées de chasse de tous
 oiseaux
-
-(JO L 291 du 7.11.2009, p. 27)
-
 3. mollusques bivalves
 vivants
 
@@ -1824,19 +1823,8 @@ de l’aquaculture
 
 Décision 2002/249/CEE de la Commission du 27 mars 2002
 relative à certaines mesures de protection à l’égard de certains
-produits de la pêche et de l’aquaculture destinés à la
-consommation humaine et importés du Myanmar
+produits de la pêche et de l’aquaculture destinés à la consommation humaine et importés du Myanmar
 (JO L 84 du 28.3.2002, p. 73)
-Décision 2006/236/CEE de la Commission du 21 mars 2006
-relative aux conditions spéciales régissant les produits de la
-pêche importés d’Indonésie et destinés à la consommation
-humaine
-(JO L 83 du 22.3.2006, p. 16)
-modifiée par la décision 2008/660/CE de la Commission du
-31 juillet 2008 modifiant la décision 2006/236/CE relative aux
-conditions spéciales régissant les produits de la pêche importés
-d’Indonésie et destinés à la consommation humaine
-(JO L 215 du 12.8.2008, p. 6)
 Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
 la pêche importés d’Albanie et destinés à la consommation
@@ -1852,24 +1840,29 @@ relative à des mesures d’urgence applicables aux crustacés
 importés du Bangladesh et destinés à la consommation
 humaine
 (JO L 205 du 1.8.2008, p. 49)
-
-28
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-5. poissons vivants et produits d’aquaculture
-
-916.443.106
-
-Texte législatif communautaire
-
 Décision 2009/727/CE de la Commission du
 30 septembre 2009 sur les mesures d’urgence applicables aux
 crustacés importés de l’Inde et destinés à la consommation
 humaine ou à l’alimentation animale
 (JO L 258 du 1.10.2009, p. 31)
+Décision 2010/220/UE de la Commission du 16 avril 2010 sur
+les mesures d’urgence applicables aux lots de produits de la
+pêche issus de l’aquaculture, importés d’Indonésie et destinés à
+la consommation humaine
+(JO L 97 du 17.4.2010, p. 17)
+
+28
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif communautaire
+
+5. poissons vivants et produits d’aquaculture
+
 Règlement (CE) No 1252/2008 de la Commission du
 12 décembre 2008 dérogeant au règlement (CE) no 1251/2008
 et suspendant les importations dans la Communauté de lots de

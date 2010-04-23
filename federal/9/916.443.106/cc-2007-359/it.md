@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100409/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100409-it-pdf-a.pdf"
+version: "2010-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 9 aprile 2010)
+del 16 maggio 2007 (Stato 24 aprile 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -236,8 +236,6 @@ dell’allegato della decisione 2007/453/CE per quanto concerne
 la qualifica sanitaria del Cile, della Colombia e del Giappone
 con riguardo alla BSE
 (GU L 295 del 12.11.2009, pag. 11)
-Decisione 2004/432/CE della Commissione, del
-29 aprile 2004, relativa all’approvazione dei piani di
 
 15
 
@@ -252,8 +250,8 @@ Aggiornato dai n. I delle O del DFE del 19 dic. 2007 (RU 2008 83), del 10 mar. 2
 10 set. 2009 (RU 2009 4767), del 7 ott. 2009 (RU 2009 5193), del 20 ott. 2009
 (RU 2009 5271), del 5 nov. 2009 (RU 2009 5659), del 18 nov. 2009 (RU 2009 6095,
 2010 797), dell’11 dic. 2009 (RU 2009 6851), del 10 dic. 2009 (RU 2009 6853),
-del 21 dic. 2009 (RU 2009 7095), del 16 feb. 2010, in vigore dal 1° mar. 2010
-(RU 2010 671) e del 30 mar. 2010, in vigore dal 9 apr. 2010 (RU 2010 1441).
+del 21 dic. 2009 (RU 2009 7095), del 16 feb. 2010 (RU 2010 671), del 30 mar. 2010
+(RU 2010 1441) e del 22 apr. 2010, in vigore dal 24 apr. 2010 (RU 2010 1683).
 
 916.443.106
 
@@ -263,6 +261,8 @@ Categoria
 
 Testo normativo comunitario
 
+Decisione 2004/432/CE della Commissione, del
+29 aprile 2004, relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi
 conformemente alla direttiva 96/23/CE del Consiglio
 (GU L 154 del 30.4.2004, pag. 42)
@@ -513,6 +513,12 @@ quali gli Stati membri autorizzano l’importazione di
 determinati prodotti destinati al consumo umano disciplinati
 dalla direttiva 92/118/CEE del Consiglio
 (GU L 305 del 22.11.2003 pag. 17)
+modificata in ultimo dalla decisione 2006/696/CE della
+Commissione, del 28 agosto 2006, che istituisce un elenco di
+Paesi terzi da cui sono consentiti le importazioni e il transito
+nella Comunità di pollame, uova da cova, pulcini di un giorno,
+carni di pollame, ratiti e selvaggina da penna selvatica, uova e
+ovoprodotti e uova esenti da organismi patogeni specifici,
 
 8
 
@@ -524,12 +530,6 @@ Categoria
 
 Testo normativo comunitario
 
-modificata in ultimo dalla decisione 2006/696/CE della
-Commissione, del 28 agosto 2006, che istituisce un elenco di
-Paesi terzi da cui sono consentiti le importazioni e il transito
-nella Comunità di pollame, uova da cova, pulcini di un giorno,
-carni di pollame, ratiti e selvaggina da penna selvatica, uova e
-ovoprodotti e uova esenti da organismi patogeni specifici,
 definisce le condizioni di certificazione veterinaria applicabili e
 modifica le decisioni 93/342/CEE, 2000/585/CE e
 2003/812/CE
@@ -573,17 +573,6 @@ riguardo alla BSE
 (GU L 295 del 12.11.2009, pag. 11)
 
 13. ...
-
-9
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 14. api e bombi
 
 Decisione 2003/881/CE della Commissione,
@@ -592,13 +581,23 @@ certificazione sanitaria per le importazioni di api (Apis
 mellifera e Bombus spp.) in provenienza da paesi terzi e che
 abroga la decisione 2000/462/CE
 (GU L 328 del 17.12.2003, pag. 26)
+
+9
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 modificata in ultimo dalla decisione 2005/60/CE della
 Commissione, del 20 gennaio 2005, che modifica la decisione
 2003/881/CE relativa alle condizioni di polizia e di certificazione sanitaria per le importazioni di api (Apis mellifera e
 Bombus spp.) in provenienza da paesi terzi per quanto riguarda
 gli Stati Uniti d’America
 (GU L 25 del 28.1.2005, pag. 64)
-
 15. latte
 
 Decisione 2004/438/CE della Commissione, del
@@ -642,6 +641,12 @@ Commissione, del 6 agosto 2009, che modifica il regolamento
 territori da cui sono autorizzate le importazioni di crostacei e
 animali acquatici ornamentali nella Comunità
 (GU L 205 del 7.8.2009, pag. 10)
+Decisione 2008/946/CE della Commissione, del
+12 dicembre 2008, recante modalità di applicazione della
+direttiva 2006/88/CE del Consiglio per quanto riguarda le
+prescrizioni in materia di quarantena degli animali
+d’acquacoltura
+(GU L 337 del 16.12.2008, pag. 94)
 
 10
 
@@ -653,12 +658,6 @@ Categoria
 
 Testo normativo comunitario
 
-Decisione 2008/946/CE della Commissione, del
-12 dicembre 2008, recante modalità di applicazione della
-direttiva 2006/88/CE del Consiglio per quanto riguarda le
-prescrizioni in materia di quarantena degli animali
-d’acquacoltura
-(GU L 337 del 16.12.2008, pag. 94)
 Decisione 2004/432/CE della Commissione, del
 29 aprile 2004, relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi
@@ -709,16 +708,6 @@ gruppi di prelievo e di produzione di embrioni riconosciuti ai
 fini dell’importazione di embrioni di bovini nella Comunità
 (GU L 315 del 2.12.2009, pag. 22)
 
-11
-
-916.443.106
-
-Agricoltura
-
-Categoria
-
-Testo normativo comunitario
-
 2. sperma equino
 
 Decisione 2004/616/CE della Commissione, del
@@ -726,6 +715,17 @@ Decisione 2004/616/CE della Commissione, del
 dello sperma riconosciuti per l’importazione di sperma equino
 in provenienza da paesi terzi
 (GU L 278 del 27.08.2004, pag. 64)
+
+11
+
+916.443.106
+
+Categoria
+
+Agricoltura
+
+Testo normativo comunitario
+
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
 numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
@@ -734,7 +734,6 @@ pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
 e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
-
 3. ...
 4. gelatine
 
@@ -1742,38 +1741,33 @@ dell’acquacoltura
 
 Decisione 2002/249/CEE della Commissione,
 del 27 marzo 2002, recante misure di protezione nei confronti
-di alcuni prodotti della pesca e dell’acquacoltura destinati al
-consumo umano e importati dal Myanmar
+di alcuni prodotti della pesca e dell’acquacoltura destinati
+al consumo umano e importati dal Myanmar
 (GU L 84 del 28.3.2002, pag. 73)
-Decisione 2006/236/CEE della Commissione, del
-21 marzo 2006, sulle condizioni particolari in merito ai prodotti
-della pesca importati dall’Indonesia e destinati al consumo
-umano
-(GU L 83 del 22.3.2006, pag. 16)
-modificata dalla Decisione 2008/660/CE della Commissione
-del 31 luglio 2008, che modifica la decisione 2006/236/CE
-sulle condizioni particolari in merito ai prodotti della pesca
-importati dall’Indonesia e destinati al consumo umano
-(GU L 215 del 12.8.2008, pag. 6)
 Decisione 2007/642/CE della Commissione,
-del 4 ottobre 2007, relativa a misure d’emergenza che si
-applicano ai prodotti della pesca importati dall’Albania e
+del 4 ottobre 2007, relativa a misure d’emergenza che
+si applicano ai prodotti della pesca importati dall’Albania e
 destinati al consumo umano
 (GU L 260 del 5.10.2007, pag. 21)
-Regolamento (CE) n. 601/2008 della Commissione, del
-25 giugno 2008, relativo a misure di protezione che si
+Regolamento (CE) n. 601/2008 della Commissione,
+del 25 giugno 2008, relativo a misure di protezione che si
 applicano ad alcuni prodotti della pesca importati dal Gabon e
 destinati al consumo umano
 (GU L 165 del 26.6.2008, pag. 3)
-Decisione 2008/630/CE della Commissione, del
-24 luglio 2008, relativa a misure urgenti da applicare ai
+Decisione 2008/630/CE della Commissione,
+del 24 luglio 2008, relativa a misure urgenti da applicare ai
 crostacei importati dal Bangladesh destinati al consumo umano
 (GU L 205 del 1.8.2008, pag. 49)
-Decisione 2009/727/CE della Commissione, del
-30 settembre 2009, relativa a misure urgenti da applicare ai
-crostacei importati dall’India e destinati al consumo umano o
+Decisione 2009/727/CE della Commissione,
+del 30 settembre 2009, relativa a misure urgenti da applicare
+ai crostacei importati dall’India e destinati al consumo umano o
 all’alimentazione animale
 (GU L 258 del 1.10.2009, pag. 31)
+Decisione 2010/220/UE della Commissione,
+del 16 aprile 2010, relativa a misure d’emergenza che si
+applicano alle partite di prodotti della pesca d’allevamento
+importati dall’Indonesia e destinati al consumo umano
+(GU L 97 del 17.4.2010, pag. 17)
 
 5. pesci vivi e prodotti
 dell’acquacoltura
