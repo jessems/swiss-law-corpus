@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2009-02-22"
-source: "https://www.lexfind.ch/tolv/16808/de"
+version: "2010-04-25"
+source: "https://www.lexfind.ch/tolv/16810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ XVII
 Basel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 XVII
 Bettingen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . XXXIII
-Riehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . XXXIV
+Riehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . XXXV
 Erlasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1ff.
 Vorbemerkung
@@ -46,7 +46,7 @@ Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens nicht oh
 sowie Bau- und Strassenlinien im Plan einzutragen sind.
 
 I
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -117,7 +117,7 @@ Redaktion der
 Systematischen Gesetzessammlung
 
 III
-1. 7. 2009 82
+1. 5. 2010 84
 
 leere Seite
 
@@ -202,7 +202,7 @@ Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan). Vom 13. August 19
 15
 
 V
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -354,7 +354,7 @@ Seite
 45
 
 VII
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -489,7 +489,7 @@ Seite
 72
 
 IX
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -657,7 +657,7 @@ Bahnareal (spezielle Bauvorschriften Binninger-, Gartenstrasse). Vom 17. Dezembe
 Titel gekürzt.
 
 XI
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -826,7 +826,7 @@ Schwarzpark. Vom 5. Juni 1996 . . . . . . . . . . . . . . . . . . . . . .
 134
 XIII
 
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1001,7 +1001,7 @@ Vom 25. Oktober 2006 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 186
 
 XV
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1140,7 +1140,7 @@ Nr.
 160
 XVII
 
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1283,7 +1283,7 @@ Elftausendjungferngässlein / Martinskirchplatz / Eisengasse . .
 124
 XIX
 
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1422,7 +1422,7 @@ Gellertstrasse / St. Alban-Ring / Gellertfeld / Karl Jaspers-Allee
 57
 
 XXI
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1563,7 +1563,7 @@ Umbenennung «Kantonsspital» in «Universitätsspital» durch RRB vom 1. 6.
 2004 (wirksam seit 24. 6. 2004).
 
 XXIII
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1714,7 +1714,7 @@ Meret Oppenheim-Strasse / Bahnhof SBB Süd (Areal Gundeldingen) / Margarethenstr
 160
 XXV
 
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1855,7 +1855,7 @@ Picassoplatz (Liegenschaft Nr. 8) / Dufourstrasse / Brunngässlein . . . . . . .
 Siehe Fussnote 5.
 
 XXVII
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -1997,7 +1997,7 @@ Hauensteinstrasse / Im Sesselacker . . . . . . . . . . . . . . . . . . . . . .
 96
 
 XXIX
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -2148,7 +2148,7 @@ SNCF Eilgut / Bahnhof SBB Masterplan, Konzept 86 . . . . . . .
 Siehe Fussnote 5.
 
 XXXI
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
@@ -2227,74 +2227,122 @@ Bettingen
 
 Nr.
 
-Baiergasse / Mennweg / Hauptstrasse . . . . . . . . . . . . . . . . . . . . . .
-Baiergasse (südlich) / Wyhlenweg / Fünfeichenweg / Lenzenweg
-Biräckerweg / Lenzenweg / Buchweg / Buchholzweg / Rainweg
-Brohegasse / Im Wenkenberg . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Buchgasse (westliche Seite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Buchholzweg / Rainweg / Biräckerweg / Lenzenweg / Buchweg
-Buchweg / Buchholzweg / Rainweg / Biräckerweg / Lenzenweg
-Chrischonarain / Hohe Strasse / St. Chrischona (Gebiet) . . . . . .
-Chrischonarain / Totenweg / Fünfeichenweg (Areal) . . . . . . . . .
-Fünfeichenweg (Areal) / Chrischonarain / Totenweg . . . . . . . . .
-Fünfeichenweg / Lenzenweg / Baiergasse (südlich) / Wyhlenweg
-Girenhaldenweg / Talweg / Im Speckler . . . . . . . . . . . . . . . . . . . .
-Habermarkweg / Talmattstrasse . . . . . . . . . . . . . . . . . . . . . . . . . .
-Hauptstrasse / Baiergasse / Mennweg . . . . . . . . . . . . . . . . . . . . . .
-Hinterm Linsberg / Linsbergweg (nordwestliche Seite) / Vormbergweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Hohe Strasse / St. Chrischona (Gebiet) / Chrischonarain . . . . . .
-Im Speckler / Girenhaldenweg / Talweg . . . . . . . . . . . . . . . . . . . .
-Im Wenkenberg / Brohegasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Lenzenweg / Baiergasse (südlich) / Wyhlenweg / Fünfeichenweg
-Lenzenweg / Buchweg / Buchholzweg / Rainweg / Biräckerweg
-Linsbergweg (nordwestliche Seite) / Vormbergweg / Hinterm
-Linsberg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Mennweg / Hauptstrasse / Baiergasse . . . . . . . . . . . . . . . . . . . . . .
-Rainweg / Biräckerweg / Lenzenweg / Buchweg / Buchholzweg
-St. Chrischona (Gebiet) / Chrischonarain / Hohe Strasse . . . . . .
-Talmattstrasse / Habermarkweg . . . . . . . . . . . . . . . . . . . . . . . . . .
-Talweg / Im Speckler / Girenhaldenweg . . . . . . . . . . . . . . . . . . . .
-Totenweg / Fünfeichenweg (Areal) / Chrischonarain . . . . . . . . .
-Vormbergweg / Hinterm Linsberg / Linsbergweg (nordwestliche
-Seite) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Wyhlenweg / Fünfeichenweg / Lenzenweg / Baiergasse (südlich)
+Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg /
+Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg /
+Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
+Linsbergweg / Bündtenweg . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Brohegasse / Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In
+der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg /
+Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg /
+Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg /
+Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg /
+Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg /
+Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im
+Wenkenberg / Brohegasse / Linsbergweg . . . . . . . . . . . . . . . . .
+Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im
+Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg /
+Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg /
+Fünfeichenweg / In der Leimgrube . . . . . . . . . . . . . . . . . . . . . .
+Chrischonarain / Hohe Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg /
+Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
+Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg . . . . . . . . . . . . . . . . . . . . . . . . .
+Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg / Baiergasse /
+Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg . . . . . . . . . . . . . . . . . . . . . . . . .
+Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
+Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg /
+Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg /
+Girenhaldenweg / Im Speckler . . . . . . . . . . . . . . . . . . . . . . . . .
+Hohe Strasse / Chrischonarain . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
+Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg /
+Bückenweg / Girenhaldenweg . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-75
-66
-66a
-71
-113
-66a
-66a
-155
-121
-121
-66
-82
-110
-75
-116
-155
-82
-71
-66
-66a
-116
-75
-66a
-155
-110
-82
-121
-116
-66
+188
+
+188
+
+188
+
+188
+
+188
+189
+
+188
+
+188
+
+188
+189
+
+188
 
 XXXIII
-1. 7. 2009 82
+1. 5. 2010 84
 
 730.150
 
 Hochbauten
+
+Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg /
+Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg /
+Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg /
+Im Speckler / Habermarkweg . . . . . . . . . . . . . . . . . . . . . . . . . .
+In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg /
+Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
+Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg /
+Wyhlenweg / Fünfeichenweg . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube /
+Chrischonarain / Hauptstrasse / Talmattweg / Talweg /
+Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg
+/ Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg /
+Baiergasse / Mennweg / Rainweg . . . . . . . . . . . . . . . . . . . . . . .
+Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg /
+Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube
+/ Chrischonarain / Hauptstrasse / Talmattweg / Talweg /
+Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg
+/ Im Wenkenberg / Brohegasse . . . . . . . . . . . . . . . . . . . . . . . . .
+Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg
+/ In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg / Girenhaldenweg / Im Speckler /
+Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg
+/ Bündtenweg / Baiergasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der
+Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg /
+Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
+Bündtenweg / Baiergasse / Mennweg . . . . . . . . . . . . . . . . . . . .
+Talmattweg / Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg /
+Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube
+/ Chrischonarain / Hauptstrasse . . . . . . . . . . . . . . . . . . . . . . . . .
+Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg /
+Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg /
+Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg . . . . . . . . . . . . . . . . . . . . . . . .
+Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain / Hauptstrasse / Talmattweg / Talweg / Bückenweg /
+Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg . . . . . . . . . . . . . . . . .
+
+XXXIV
+
+188
+
+188
+
+188
+
+188
+
+188
+
+188
+
+188
+
+188
+
+188
+
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
 
 Riehen
 Am Ausserberg / Lamperstalweg / Lärchenweg / Finsterbodenweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -2323,8 +2371,7 @@ Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere
 Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf WackernagelStrasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im
 Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg . . . . . . . . . . . . . . . . . . . . . . . . .
 
-XXXIV
-
+730.150
 Nr.
 
 76
@@ -2343,7 +2390,12 @@ Nr.
 
 117
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
+XXXV
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
 
 Bannwegli / Bettingerstrasse / Haldenweg / Talmattstrasse / Habermarkweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Baselstrasse / Inzlingerstrasse / Im Singeisenhof / Gartengasse /
@@ -2379,7 +2431,8 @@ Chrischonaweg / Schlossgasse / Im Moos / Mooswegli / Moosweg / Rheintalweg / Din
 Dinkelbergstrasse / Mohrhaldenstrasse / Chrischonaweg /
 Schlossgasse / Im Moos / Mooswegli / Moosweg / Rheintalweg
 
-730.150
+XXXVI
+
 Nr.
 
 110
@@ -2405,12 +2458,7 @@ Nr.
 86
 86
 
-XXXV
-1. 7. 2009 82
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
 
 Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring /
 Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg
@@ -2443,8 +2491,7 @@ Wenkenhofstrasse / Sonneggstrasse . . . . . . . . . . . . . . . . . . . . .
 Hackbergstrasse / Rudolf Wackernagel-Strasse: Nordwestliche
 Seite / Oberer Kreuzenweg . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-XXXVI
-
+730.150
 Nr.
 
 117
@@ -2465,7 +2512,12 @@ Nr.
 117
 59
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
+XXXVII
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
 
 Haldenweg / Talmattstrasse / Habermarkweg / Bannwegli / Bettingerstrasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Heissensteinweg / Petrisweg / Im Schlipf / Weilstrasse / Eglingerweg / Lampiweg / Schlipfweg / Ritterweg / Nägeliweg . . . . . . .
@@ -2497,7 +2549,8 @@ Im Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem
 / Hirzenstrasse / Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere
 Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-730.150
+XXXVIII
+
 Nr.
 
 110
@@ -2517,12 +2570,7 @@ Nr.
 
 117
 
-XXXVII
-1. 7. 2009 82
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
 
 Im Bischoff / Bischoffweg / Auf der Bischoffhöhe / Hungerbachhalde / Hungerbachweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg /
@@ -2557,8 +2605,7 @@ Lamperstalweg / Lärchenweg / Finsterbodenweg / Am Ausserberg . . . . . . . . . 
 Lampiweg / Schlipfweg / Ritterweg / Nägeliweg / Heissensteinweg / Petrisweg / Im Schlipf / Weilstrasse / Eglingerweg . . . . .
 Landesgrenze BRD / Lörracherstrasse / Wiesentalbahn . . . . . .
 
-XXXVIII
-
+730.150
 Nr.
 
 70
@@ -2586,7 +2633,12 @@ Nr.
 82a
 32
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
+XXXIX
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
 
 Lärchenweg / Finsterbodenweg / Am Ausserberg / Lamperstalweg . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Leimgrubenweg / Chrischonaweg / Auf dem Rücken . . . . . . . . .
@@ -2617,7 +2669,8 @@ Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wen
 Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrasse /
 Mühlestiegstrasse / Hirzenstrasse . . . . . . . . . . . . . . . . . . . . . . .
 
-730.150
+XL
+
 Nr.
 
 76
@@ -2639,12 +2692,7 @@ Nr.
 
 117
 
-XXXIX
-1. 7. 2009 82
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
 
 Mühlestiegstrasse / Hirzenstrasse / Mühlestiegrain / Martinsrain
 / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse /
@@ -2680,8 +2728,7 @@ Gartengasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 Rüchligweg / Hupfer-Areal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Rudolf Wackernagel-Strasse . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-XL
-
+730.150
 Nr.
 
 117
@@ -2704,7 +2751,12 @@ Nr.
 163
 166
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
+XLI
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
 
 Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang / Im Baumgarten / Waltersgrabenweg / Im
 finsteren Boden / Bettingertäli / Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg /
@@ -2734,7 +2786,8 @@ Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / D
 Baumgarten / Waltersgrabenweg / Im finsteren Boden / Bettingertäli / Auf dem Mühlestieg / Äusserer Hackberg / Mohrhaldenstrasse / Wenkenhaldenweg . . . . . . . . . . . . . . . . . . . . . .
 Schwarzwaldallee / Erlenstrasse / Riehenring / Wiese / Erlenmatt (ehemaliges DB-Güterbahnhofareal) . . . . . . . . . . . . . . .
 
-730.150
+XLII
+
 Nr.
 
 117
@@ -2753,12 +2806,7 @@ Nr.
 117
 172
 
-XLI
-1. 7. 2009 82
-
-730.150
-
-Hochbauten
+Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
 
 Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse / Am Hang /
 Im Baumgarten / Waltersgrabenweg / Im finsteren Boden /
@@ -2795,8 +2843,7 @@ Wenkenhaldenweg / Schnitterweg / Sandreuterweg / Wenkenstrasse / Bettingerstrass
 Mühlestiegrain / Martinsrain / Unterm Schellenberg / Grenzacherweg / Untere Wenkenhofstrasse / Obere Wenkenhofstrasse / Sonneggstrasse / Hackbergstrasse / Dörnliweg / Rudolf Wackernagel-Strasse / Hellring / Rütiring / Höhenstrasse
 / Am Hang / Im Baumgarten . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-XLII
-
+730.150
 Nr.
 
 117
@@ -2814,7 +2861,12 @@ Nr.
 
 117
 
-Spezielle Bauvorschriften / Bebauungspläne: Alphabet. Register Riehen
+XLIII
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
 
 Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg / Roggenstrasse / Morystrasse . . . . . . . . . . . . . . . . . . . . . .
 Weilmattweg / Wiesendammpromenade / In den Weilmatten /
@@ -2839,7 +2891,8 @@ Wiesendammpromenade / In den Weilmatten / In den Mühlematten / Mühlemattweg / 
 Wiesentalbahn / Landesgrenze BRD / Lörracherstrasse . . . . . .
 Zur Hoffnung (Areal) / Wenkenstrasse / Sandreuterweg / Gehrhalde . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-730.150
+XLIV
+
 Nr.
 
 127
@@ -2855,9 +2908,6 @@ Nr.
 69
 32
 153
-
-XLIII
-1. 7. 2009 82
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -2897,7 +2947,7 @@ Ziff. V: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam
 seit 30. 8. 1990).
 
 1
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -2952,7 +3002,7 @@ Jetzt: SNCF.
 Ziff. 2 lit. c in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 3
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3024,7 +3074,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 5
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3104,7 +3154,7 @@ Durch Neuparzellierung entstanden aus der Parzelle 15436 die Parzellen 1948,
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 7
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3158,7 +3208,7 @@ Ziff. 5 dahingefallen durch die Revision der §§ 3 (in der Fassung des G vom
 20. 10. 1977), 3a (in der Fassung des GRB vom 17. 10 1985) und 4 (in der Fassung des GRB vom 17. 10 1985) des Anhangs zum Hochbautengesetz.
 
 9
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3243,7 +3293,7 @@ Ziff. 3 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 11
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3307,7 +3357,7 @@ Bd. 48, 1966–1968, S. 918).
 Ziff. 3 lit. d in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 13
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3374,7 +3424,7 @@ und der einheitlichen breiten Vorgärten gewährleistet bleibt.
 Dieser Beschluss ist zu publizieren.
 
 15
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3431,7 +3481,7 @@ Heute: Bollwerk-Promenade.
 2)
 
 17
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3482,7 +3532,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 19
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3540,7 +3590,7 @@ Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 21
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3625,7 +3675,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 23
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3702,7 +3752,7 @@ vom 29. 4. 2003).
 Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 25
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3770,7 +3820,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 1 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 27
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3838,7 +3888,7 @@ Abs. 2 Ziff. 2: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksa
 Abs. 2 Ziff. 5 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 29
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3909,7 +3959,7 @@ Ziff. 1 lit. e in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 2 in der Fassung des GRB vom 22. 10. 1986.
 
 31
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3933,37 +3983,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 Bettingen
 Wyhlenweg / Fünfeichenweg / Lenzenweg / südlich der Baiergasse
 GRB vom 17. Januar 1957
-1
-2
-
-Der Grosse Rat erlässt ferner, gestützt auf § 8 des Hochbautengesetzes, für das in der Bauzone gelegene Gebiet am Wyhlenweg, zwischen
-dem Fünfeichenweg und dem Lenzenweg, südlich der Baiergasse, die
-folgenden speziellen Bauvorschriften:
-1. Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden.
-2. Die überbaute Fläche darf bei zweigeschossiger Bauweise maximal
-17%, bei eingeschossiger Bauweise maximal 25% der Grundstücksfläche betragen.
-3. Die sichtbare Wandhöhe darf 7,0 m nicht überschreiten, wobei der
-Erdgeschossfussboden bei zweigeschossiger Bauweise nicht höher
-als 1,0 m über dem Terrain liegen darf.
-4. Es sind nur Giebeldächer zugelassen, mit einer Neigung zwischen
-25° und 40° a.T.1)
-5. Für jede Wohnung ist ein Autoabstellplatz vorzusehen; Garagen
-werden bis zu einer Grundfläche von 20 m2 nicht zur überbauten Fläche gerechnet.2)
-6. Zufahrtsrampen für Kellergaragen sind nicht gestattet.
-7. Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.3)
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
-1)
-
-Abs. 2 Ziff. 4 in der Fassung des GRB vom 3. 3. 1960.
-Abs. 2 Ziff. 5 neu eingefügt durch GRB vom 11. 2. 1988.
-3)
-Abs. 2 Ziff. 7 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-2)
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 33
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -3973,34 +3996,7 @@ Hochbauten
 Bettingen
 Lenzenweg / Buchweg / Buchholzweg / Rainweg / Biräckerweg
 V vom 12. August 1958
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 1761) des
-Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911, erlässt zum Schutze des Aussichts- und
-Landschaftsbildes am Lenzenweg in Bettingen folgende Verordnung:
-§ 1. In der im Plan Nr. 7657 des Amtes für Kantons- und Stadtplanung vom 20. August 1957 grün schraffierten Fläche dürfen keine Bauten und Einfriedigungen errichtet und keine Wohnwagen, Zelte und
-dergleichen aufgestellt werden.
-2
-Die Bepflanzung sowie Anschüttungen, Abgrabungen und sonstige
-Veränderungen des natürlichen Terrains dürfen das Landschafts- und
-Aussichtsbild nicht beeinträchtigen.
-§ 2. In der im Plan Nr. 7657 des Amtes für Kantons- und Stadtplanung vom 20. August 1957 blau schraffierten Fläche können gemäss
-Ziff. 3 des Verzeichnisses betreffend Bebaubarkeit der Strassen und
-Allmendwege in der Gemeinde Bettingen2) erdgeschossige landwirtschaftliche Bauten im Ausmass von maximal 2×3 m provisorisch bewilligt werden.
-2
-Einfriedigungen dürfen das Landschaftsbild nicht beeinträchtigen;
-ihre maximale Höhe darf 1,20 m nicht übersteigen.
-3
-Die Bepflanzung sowie Anschüttungen, Abgrabungen und sonstige
-Veränderungen des natürlichen Terrains dürfen das Landschaftsbild
-nicht beeinträchtigen.
-§ 3. Der Regierungsrat kann Ausnahmen von den §§ 1 und 2 bewilligen, sofern eine Beeinträchtigung des Landschafts- und Aussichtsbildes ausgeschlossen ist.
-Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
-
-1)
-
-Ingress: Diese Bestimmung ist aufgehoben. Massgebend ist jetzt das G über
-den Natur- und Landschaftsschutz vom 25. 1. 1995 (SG 789.100).
-2)
-§ 2 Abs. 1: Das hier zitierte Verzeichnis kann im Bedarfsfall auf dem Baulinienbüro eingesehen werden.
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 34
 
@@ -4036,7 +4032,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 4 in der Fassung der V vom 21. 8. 1990 (wirksam seit 20. 8. 1990).
 
 35
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4124,7 +4120,7 @@ vom 30. 3. 1972 beziehen (CG 50, 1972–1974, S. 149).
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 37
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4146,11 +4142,11 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-71
+711)
 Riehen/Bettingen
-Mohrhaldenstrasse / Im Wenkenberg / Brohegasse1)
+Mohrhaldenstrasse / Im Wenkenberg / Brohegasse2)
 GRB vom 3. Juli 1958
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, erlässt die folgenden speziellen Bauvorschriften:1)
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, erlässt die folgenden speziellen Bauvorschriften:2)
 1. Für das im Plan Nr. 7655 des Amtes für Kantons- und Stadtplanung
 vom 15. August 1957 blau schraffierte Gebiet:
 a) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden.
@@ -4163,8 +4159,8 @@ e) Längs der westlichen Seite (Talseite) der Brohegasse dürfen Einfriedigungen
 f) Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen offenen Bebauung und die Aussicht
 über das Bettingertäli ins Rheintal hinunter nicht beeinträchtigt
-werden.2)
-2)
+werden.3)
+3)
 2. Für das im Plan Nr. 7655 des Amtes für Kantons- und Stadtplanung
 vom 15. August 1957 blau gestrichelt schraffierte Gebiet:
 a) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden, die gegen die Strasse erdgeschossig, gegen
@@ -4180,13 +4176,16 @@ e) Längs der westlichen Seite (Talseite) der Strasse «Im Wenkenberg» dürfen 
 
 1)
 
+Der Bebauungsplan Nr. 71 wurde für das Gemeindegebiet Bettingen durch
+Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009 aufgehoben.
 Gebietsreduktion anlässlich der Zonenplanrevision (GRB vom 26. 3. 1987,
 KtBl 1987 I 425).
-2)
+3)
 Ziff. 1 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
+2)
 
 39
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4195,9 +4194,10 @@ Hochbauten
 f) Das zuständige Departement wird ermächtigt, Abweichungen von
 den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen offenen Bebauung und die Aussicht
 über das Bettingertäli ins Rheintal hinunter nicht beeinträchtigt
-werden.3)
-3) 4)
-3. Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet:
+werden.4)
+4) 5)
+3.
+Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet:
 a) Die Wandhöhen der Bauten dürfen bei eingeschossiger Bauweise
 höchstens 4,5 m, bei zweigeschossiger Bauweise höchstens 6,5 m,
 die Firsthöhen bei eingeschossiger Bauweise höchstens 9,0 m, bei
@@ -4216,8 +4216,8 @@ den Bauvorschriften zuzulassen, sofern dadurch das Siedlungsbild
 nicht beeinträchtigt wird.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
-3)
 4)
+5)
 
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 neu eingefügt durch GRB vom 26. 3. 1987.
@@ -4248,7 +4248,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 41
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4271,66 +4271,16 @@ Spezielle Bauvorschriften / Bebauungspläne
 Bettingen
 Hauptstrasse / Baiergasse / Mennweg
 GRB vom 3. März 1960
-1)2)3)
-
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, erlässt für das
-Gebiet zwischen der Hauptstrasse und der Baiergasse die folgenden
-speziellen Bauvorschriften:
-1. Für das im Plan Nr. 8010 des Amtes für Kantons- und Stadtplanung
-vom 8. Dezember 1959 blau schraffierte Gebiet:
-a) Es dürfen nur Ein- und Zweifamilienhäuser erstellt werden, wobei
-eine Gebäudegruppe auf ein Doppelhaus beschränkt wird.
-b) Die Bauten sind innerhalb der rot bandierten Fläche zu erstellen.
-c) Es sind nur Giebeldächer zugelassen mit einer Neigung zwischen
-25° und 40° a.T. Die Firste müssen parallel zur Baiergasse verlaufen.
-d) Die sichtbare Wandhöhe darf 7,00 m nicht überschreiten, wobei
-der Erdgeschossfussboden nicht höher als das Niveau der Baiergasse liegen darf.
-e) Für jede Wohnung ist ein Autoabstellplatz vorzusehen; Garagen
-werden bis zu einer Grundfläche von 20 m2 nicht zur überbauten
-Fläche gerechnet.1)
-f) Zufahrtsrampen für Kellergaragen sind nicht gestattet.
-g) Es sind nur durchsichtige Einfriedigungen oder Lebhäge gestattet;
-die maximal zulässige Höhe beträgt 1,20 m.
-h) Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen Bebauung nicht beeinträchtigt wird.2)
-2. Für das im Plan Nr. 8010 des Amtes für Kantons- und Stadtplanung
-vom 8. Dezember 1959 blau gekreuzte Gebiet:
-a) Die Bauten sind längs des Mennweges zu erstellen.
-b) Es sind nur Giebeldächer zugelassen mit einer Neigung zwischen
-25° und 40° a.T.
-c) Die sichtbare Wandhöhe darf 7,00 m nicht überschreiten, wobei
-der Erdgeschossfussboden nicht höher als 1,00 m über der Strassenhöhe liegen darf.
-d) Für jede Wohnung ist ein Autoabstellplatz vorzusehen; Garagen
-werden bis zu einer Grundfläche von 20 m2 nicht zur überbauten
-Fläche gerechnet.3)
-e) Zufahrtsrampen für Kellergaragen sind strassenseitig nicht gestattet.
-
-1)
-
-Ziff. 1 lit. e neu eingefügt durch GRB vom 11. 2. 1988.
-Ziff. 1. lit. h in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-3)
-Ziff. 2 lit. d neu eingefügt durch GRB vom 11. 2. 1988.
-2)
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 43
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
-Hochbauten
-
-f) Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen Bebauung nicht beeinträchtigt wird.4)
-4)
-
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
-4)
-
-Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-
 44
+
+Hochbauten
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -4372,7 +4322,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 45
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4448,7 +4398,7 @@ Ziff. 6 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
 
 47
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4456,49 +4406,9 @@ Hochbauten
 
 82
 Bettingen
-Talweg / Im Speckler / Girenhaldenweg1)
+Talweg / Im Speckler / Girenhaldenweg
 GRB vom 8. November 1962
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
-1.
-2. Für das im Plan Nr. 8475 blau schraffierte Gebiet sowie für das im
-Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom
-15. Februar 1982 mit Nr. «82 neu» bezeichnete Gebiet2) werden folgende spezielle Bauvorschriften erlassen:
-a) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden. Für jedes Haus ist der Nachweis zu erbringen, dass eine bzw. zwei Garagen plaziert werden können.
-b) Die überbaute Fläche darf bei zweigeschossiger Bauweise max.
-17%, bei eingeschossiger Bauweise max. 25% der Grundstücksfläche betragen.
-c) Der Erdgeschossfussboden darf Mitte Haus bei zweigeschossiger
-Bauweise nicht mehr als 1,20 m über dem Terrain liegen.
-d) Es sind nur Satteldächer ohne Rückstaffelungen zugelassen mit
-einer Neigung zwischen 25° und 40° a.T.
-e) Zufahrtsrampen für Kellergaragen sind nicht gestattet.
-f) Eine spätere Parzellierung darf nur vorgenommen werden, wenn
-die prozentuale Überbauung (oben lit. b) eingehalten wird.
-g) Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der vorgesehenen offenen Bebauung nicht beeinträchtigt
-wird.3)
-3) 4)
-3. Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet werden folgende spezielle Bauvorschriften erlassen:
-a) Die Wandhöhen der Bauten dürfen bei eingeschossiger Bauweise
-höchstens 4,5 m, bei zweigeschossiger Bauweise höchstens 6,5 m,
-die Firsthöhen bei eingeschossiger Bauweise höchstens 9,0 m, bei
-zweigeschossiger Bauweise höchstens 11,0 m, ab bestehendem
-Terrain gemessen, betragen.
-b) Flachdächer sind nicht zulässig. Für kleinere erdgeschossige Bauten kann das Bauinspektorat Ausnahmen zulassen.
-2
-Die Dachneigung muss mindestens 25° a.T. betragen.
-3
-Rückstaffelungen sind nicht zugelassen.
-1)
-
-Gebietsreduktion anlässlich der Zonenplanrevision (vgl. GRB vom 13. 3. 1986;
-KtBl 1986 I 386).
-Ziff. 2 lit. a–g: Erweiterung des Geltungsbereichs für das im Plan Nr. 11 010 des
-Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit Nr. «82 neu» bezeichnete Gebiet durch GRB vom 13. 3. 1986 (CG 1986 S. 66).
-3)
-Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-4)
-Ziff. 3 neu eingefügt durch GRB vom 26. 3. 1987.
-2)
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 48
 
@@ -4506,20 +4416,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-c) Die Materialien sind im Einvernehmen mit der Stadtbildkommission zu bestimmen.
-d) Die maximale Höhe von Stützmauern, Auffüllungen und Abgrabungen beträgt, ab dem bestehenden Terrain gemessen, 1,2 m. Die
-Neigung von Böschungen darf nicht grösser sein als 66%.
-e) Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch das Siedlungsbild
-nicht beeinträchtigt wird.
-4. Das im Plan Nr. 8475 blau schraffierte Gebiet darf erst überbaut werden, nachdem die Parzellenverhältnisse durch eine Landumlegung
-bereinigt worden sind.
-2
-Das Bauinspektorat kann ausnahmsweise nach Anhörung des Vermessungsamtes eine Überbauung ohne Durchführung eines Umlegungsverfahrens zulassen, sofern eine diesen Vorschriften entsprechende, geordnete Überbauung sichergestellt ist.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
 49
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4596,7 +4494,7 @@ Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
 § 12 eingefügt durch V vom 26. 4. 1969.
 
 51
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4647,7 +4545,7 @@ Titel und Abs. 1 in der Fassung des GRB vom 22. 10. 1987.
 Abs. 2 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 53
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4736,7 +4634,7 @@ Ziff. 3 lit. f eingefügt durch GRB vom 21. 12. 1972.
 Ziff. 3 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 55
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4819,7 +4717,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 2 lit. g in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 57
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4905,7 +4803,7 @@ Amtes für Kantons- und Stadtplanung vom 15. 2. 1982 mit «Nr. 91 neu» bezeichn
 Ziff. 2 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 59
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -4977,7 +4875,7 @@ KtBl 1987 I 425).
 Ziff. 3 lit. f in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 61
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5041,7 +4939,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Abs. 2 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 63
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5093,7 +4991,7 @@ Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8.
 1990).
 
 65
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5158,7 +5056,7 @@ Ziff. 2 Abs. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 Ziff. 3 Abs. 2 redaktionell ergänzt.
 
 67
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5215,7 +5113,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 69
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5287,7 +5185,7 @@ Ziff. 3: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 71
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5337,7 +5235,7 @@ GRB vom 10. April 1969
 Aufgehoben durch Ziff. 1 des GRB Nr. 149 vom 17. 4. 1996.
 
 73
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5353,26 +5251,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 Basel
 Schoren (Areal) / Schorenweg / Fasanenstrasse
 GRB vom 26. Juni 1969
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
-1. Gestützt auf § 8 des Hochbautengesetzes wird der Überbauungsplan
-Nr. 9521 des Amtes für Kantons- und Stadtplanung vom 14. Februar
-1969 als verbindlich erklärt. Das zuständige Departement wird ermächtigt, Abweichungen von diesem Plan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt
-wird.1)
-2.
-3.
-4. Gestützt auf § 16 Abs. 2 des Allmendgesetzes wird der Regierungsrat
-ermächtigt, der J. R. Geigy AG das Recht zu verleihen, die Allmend
-des Schorenweges für die Erstellung einer Personenunterführung in
-Anspruch zu nehmen.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
-1)
-
-Ziff. 1: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
-30. 8. 1990).
+Aufgehoben durch Ziff. III des GRB Nr. 190 vom 10. 3. 2010.
 
 75
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5435,7 +5317,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 Ziff. 3 in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 77
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5470,7 +5352,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-110
+1101)
 Riehen/Bettingen
 Gebiet beidseits der Talmattstrasse und des Habermarkweges /
 Bannwegli / Bettingerstrasse / Haldenweg
@@ -5499,9 +5381,13 @@ h) Sämtliche Gebäude und deren Firste müssen parallel oder rechtwinklig zur B
 i) Sämtliche Gebäude sind an eine Gemeinschaftsantenne anzuschliessen.
 k) Einfriedigungen und Hecken dürfen das Landschaftsbild nicht beeinträchtigen; ihre Höhe darf längs des Bannweglis 1,20 m nicht
 übersteigen.
+1)
+
+Der Bebauungsplan Nr. 110 wurde für das Gemeindegebiet Bettingen durch
+Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009 aufgehoben.
 
 79
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5545,17 +5431,17 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 5. Das zuständige Departement wird ermächtigt, Abweichungen von
-diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und der Gemeinderat Riehen zustimmt.1) Lehnt der Gemeinderat die Erteilung einer
+diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und der Gemeinderat Riehen zustimmt.2) Lehnt der Gemeinderat die Erteilung einer
 Ausnahmebewilligung ab, so hat das Bauinspektorat den ablehnenden Entscheid unter Vorbehalt des Rekursrechtes an die Baurekurskommission zu eröffnen.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
-1)
+2)
 
 Ziff. 5: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit
 30. 8. 1990).
 
 81
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5606,7 +5492,7 @@ GRB vom 18. Mai 1972
 Aufgehoben durch Ziff. 4 des GRB Nr. 144 vom 15. 12. 1994.
 
 83
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5616,18 +5502,7 @@ Hochbauten
 Bettingen
 Buchgasse (westliche Seite)
 V vom 31. Oktober 1972
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 1761) des
-Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911, erlässt zum Schutze des Aussichtsbildes auf
-der Westseite der Buchgasse in Bettingen folgende Verordnung:
-§ 1. Auf der im Plan Nr. 9873 des Amtes für Kantons- und Stadtplanung vom 19. Juni 1972 hellgrün angelegten, schwarz schraffierten Fläche westlich der Buchgasse darf das Aussichtsbild gegen die Rheinebene und den Tüllingerhügel weder durch Bauten noch durch Pflanzen beeinträchtigt werden.
-§ 2. Hecken und Einfriedigungen dürfen die Höhe von 1,20 m nicht
-übersteigen.
-Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
-
-1)
-
-Ingress: Diese Bestimmung ist aufgehoben. Massgebend ist jetzt das G über
-den Natur- und Landschaftsschutz vom 25. 1. 1995 (SG 789.100).
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 84
 
@@ -5669,7 +5544,7 @@ acht Geschosse festgesetzt (CG Bd. 52, 1978–1980, S. 440).
 Ziff. 1 lit. b: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 
 85
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5678,44 +5553,8 @@ Hochbauten
 116
 Bettingen
 Hinterm Linsberg / Linsbergweg (nordwestliche Seite) / Vormbergweg
-GRB vom 15. Februar 19731)2)3)
-1. Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, erlässt für
-die im Plan Nr. 9826 des Amtes für Kantons- und Stadtplanung vom
-19. Januar 1972 blau schraffierte Fläche folgende speziellen Bauvorschriften:
-a) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden.
-b) Die überbaute Fläche darf bei zweigeschossiger Bauweise maximal 17%, bei eingeschossiger Bauweise maximal 25% der Grundstücksfläche betragen.
-c) Der Erdgeschossfussboden darf bei zweigeschossiger Bauweise
-nicht mehr als 1,20 m über dem Terrain liegen.
-d) Auch an Halden und Böschungen dürfen die Gebäude nach allen
-Richtungen nur zweigeschossig in Erscheinung treten.
-e) Eine spätere Parzellierung darf nur vorgenommen werden, wenn
-die Überbauungsprozente gemäss lit. b eingehalten werden.
-f) Einfriedigungen und Hecken längs der nordwestlichen Seite des
-Linsbergweges dürfen die Höhe von 1,20 m nicht übersteigen.
-g) Für jede Wohnung ist ein Autoabstellplatz vorzusehen; Garagen
-werden bis zu einer Grundfläche von 20 m2 nicht zur überbauten
-Fläche gerechnet.2)
-h) Das zuständige Departement wird ermächtigt, Abweichungen von
-diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und der Gemeinderat Bettingen zustimmt3) Lehnt der Gemeinderat die Erteilung einer Ausnahmebewilligung ab, so hat das Bauinspektorat
-den ablehnenden Entscheid unter Vorbehalt des Rekursrechtes an
-die Baurekurskommission zu eröffnen.
-2.4) Für das im Plan Nr. 11 010 des Amtes für Kantons- und Stadtplanung vom 15. Februar 1982 schraffierte Gebiet werden folgende speziellen Bauvorschriften erlassen:
-a) Die Wandhöhen der Bauten dürfen bei eingeschossiger Bauweise
-höchstens 4,5 m, bei zweigeschossiger Bauweise höchstens 6,5 m,
-die Firsthöhen bei eingeschossiger Bauweise höchstens 9,0 m, bei
-zweigeschossiger Bauweise höchstens 11,0 m, ab bestehendem
-Terrain gemessen, betragen.
-
-1)
-
-Reduktion des Geltungsbereiches anlässlich der Zonenplanrevision (GRB
-vom 13. 3. 1986, KtBl 1986 I S. 386).
-Ziff. 1 lit. g eingefügt durch GRB vom 11. 2. 1988.
-3)
-Ziff. 1 lit. h: Vorausgehender Satz in der Fassung der V vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
-4)
-Ziff. 2 neu eingefügt durch GRB vom 26. 3. 1987.
-2)
+GRB vom 15. Februar 1973
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 86
 
@@ -5723,21 +5562,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-b) Flachdächer sind nicht zulässig. Für kleinere erdgeschossige Bauten kann das Bauinspektorat Ausnahmen zulassen.
-2
-Die Dachneigung muss mindestens 25° a.T. betragen.
-3
-Rückstaffelungen sind nicht zugelassen.
-c) Die Materialien sind im Einvernehmen mit der Stadtbildkommission zu bestimmen.
-d) Die maximale Höhe von Stützmauern, Auffüllungen und Abgrabungen beträgt, ab dem bestehenden Terrain gemessen, 1,2 m. Die
-Neigung von Böschungen darf nicht grösser sein als 66%.
-e) Das zuständige Departement wird ermächtigt, Abweichungen von
-den Bauvorschriften zuzulassen, sofern dadurch das Siedlungsbild
-nicht beeinträchtigt wird.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
 87
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5820,7 +5646,7 @@ nicht für die Gebiete zwischen Grenzacherweg / Unterm Schellenberg und
 Mühlestieg inklusive Fortsetzung bis Wenkenstrasse.
 
 89
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5876,7 +5702,7 @@ SG 724.100.
 2)
 
 91
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5886,34 +5712,7 @@ Hochbauten
 Bettingen
 Fünfeichenweg (Areal) / Chrischonarain / Totenweg
 GRB vom 20. Dezember 1979
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, erlässt die folgenden speziellen Bauvorschriften:
-1. Für das im Plan Nr. 10 654 des Amtes für Kantons- und Stadtplanung
-vom 27. März 1979 einfach und kreuzweise schraffierte Gebiet gelten
-folgende Bestimmungen:
-a) Es dürfen nur freistehende Einzelhäuser (Ein- und Zweifamilienhäuser) erstellt werden.
-b) Die überbaute Fläche der einzelnen Parzellen darf bei zweigeschossiger Bauweise höchstens 17%, bei eingeschossiger Bauweise höchstens 25% der Parzellenfläche betragen.
-c) Es sind nur Giebeldächer oder Walmdächer mit einer Neigung
-zwischen 25° und 45° a.T. zugelassen.
-d) Die Erschliessung darf nicht vom Chrischonarain her erfolgen.
-e) Jedes Haus muss über wenigstens einen, ein Zweifamilienhaus
-über wenigstens zwei Autoabstellplätze verfügen. Die hiefür benötigte Fläche wird nicht in die bebaubare Fläche eingerechnet.
-2. Für das im Plan Nr. 10 654 des Amtes für Kantons- und Stadtplanung
-vom 27. März 1979 einfach schraffierte Gebiet darf die Firsthöhe an
-keiner Stelle mehr als 11,0 m, die Wandhöhe an keiner Stelle mehr
-als 6,0 m ab gewachsenem Terrain messen.
-3. Für das im Plan Nr. 10 654 des Amtes für Kantons- und Stadtplanung
-vom 27. März 1979 kreuzweise schraffierte Gebiet gelten zusätzlich
-folgende Bestimmungen:
-a) Es sind nur eingeschossige Bauten (Ein- und Zweifamilienhäuser)
-zugelassen.
-b) Die Firsthöhe darf an keiner Stelle mehr als 9,25 m, die Wandhöhe
-an keiner Stelle mehr als 4,0 m ab gewachsenem Terrain messen.
-c) Bei Giebeldächern muss die Firstrichtung parallel zum Chrischonarain verlaufen.
-2
-Bei Walmdächern kann die Firstrichtung senkrecht zum Chrischonarain angeordnet werden, doch sind allseitig nur Dachflächen mit einer Neigung zwischen 25° und 45° a.T. zugelassen.
-Krüppelwalmdächer sind nicht zugelassen.
-3
-Dachaufbauten gegen den Chrischonarain sind nicht zugelassen.
+Aufgehoben durch Ziff. III des GB Nr. 188 vom 2. 12. 2008 / 1. 12. 2009.
 
 92
 
@@ -5921,13 +5720,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-4. Das zuständige Departement kann Ausnahmen von diesen Vorschriften bewilligen, sofern die Gesamtkonzeption der vorgesehenen Bebauung nicht beeinträchtigt wird und der Gemeinderat Bettingen zustimmt.
-2
-Die bereits erstellten zwei Gruppen von aneinandergebauten Einfamilienhäusern am Fünfeichenweg sind zulässig.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
-
 93
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -5980,7 +5774,7 @@ Durchführung einer Landumlegung überbaut werden. Ausnahmsweise kann das Bauins
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
 95
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6012,7 +5806,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 97
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6078,7 +5872,7 @@ Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
 und wird mit seiner Rechtskraft wirksam.
 
 99
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6149,7 +5943,7 @@ Dabei sind die Grundsätze des «Konzeptes 86» streng anzuwenden. Die günstige
 nördliche und die südliche Zonengrenze sowie die Bau- und Strassenlinien in geringem Umfang anzupassen.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 101
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6218,7 +6012,7 @@ der Viaduktstrasse und der Margarethenbrücke eine Änderung der Zonengrenzen be
 17. 12. 1987 den neuen Zonengrenzen angepasst (KtBl 1989 I 742).
 
 103
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6302,7 +6096,7 @@ SG 724.100.
 2)
 
 105
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6339,7 +6133,7 @@ GRB vom 20. April 1988
 Aufgehoben durch Ziff. III des GRB Nr. 182 vom 12. 3. 2008.
 
 107
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6406,7 +6200,7 @@ nicht übersteigen; sie ist dauernd dem Gemeingebrauch offenzuhalten. Das zustä
 wird.
 
 109
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6473,7 +6267,7 @@ Wirksam seit 8. 12. 1991.
 2)
 
 111
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6531,7 +6325,7 @@ Ziff. 5: Gemeint ist die eidgenössische Lärmschutzverordnung (SR 814.4).
 Wirksam seit 26. 1. 1992.
 
 113
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6625,7 +6419,7 @@ Dieser Beschluss ist zu publizieren; er wird sofort wirksam.2)
 Wirksam seit 19. 1. 1992.
 
 115
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6679,7 +6473,7 @@ SG 730.100.
 Wirksam seit 21. 2. 1993.
 
 117
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6767,7 +6561,7 @@ einzureichen.
 SG 730.100.
 
 119
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6831,7 +6625,7 @@ SG 730.100.
 Wirksam seit 14. 8. 1994.
 
 121
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6924,7 +6718,7 @@ maximale Gebäudehöhe wird auf Kote 333,50 m ü. M. festgesetzt
 287,00 m ü. M. festgesetzt.
 
 123
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -6982,7 +6776,7 @@ SG 730.100.
 Wirksam seit 30. 4. 1995.
 
 125
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7002,7 +6796,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 127
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7087,7 +6881,7 @@ Ziff. 2.3.: Siehe Fussnote 5.
 3)
 
 129
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7176,7 +6970,7 @@ SG 730.100.
 GRB Nr. 105.
 
 131
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7229,7 +7023,7 @@ SG 730.100.
 Wirksam seit 3. 6. 1996.
 
 133
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7298,7 +7092,7 @@ seit 1. 1. 2009; Ratschlag Nr. 08.1209.01).
 Wirksam seit 21. 7. 1996.
 
 135
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7378,7 +7172,7 @@ SG 730.100.
 Wirksam seit 27. 4. 1997.
 
 137
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7421,39 +7215,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 Bettingen
 St. Chrischona (Gebiet), Chrischonarain, Hohe Strasse
 GRB vom 23. April 1998
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai
-19391), beschliesst:
-Für das im Plan Nr. 12 222 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom 31. Oktober 1997 mit Schraffuren versehene
-Gebiet gelten folgende spezielle Bauvorschriften:
-1. Auf das Ortsbild um die Chrischonakirche ist besonders Rücksicht
-zu nehmen. Bei allen Bauten ist hinsichtlich ihrer Lage, Grösse
-und Gestaltung mit grösster Sorgfalt vorzugehen.
-2. Diagonal schraffierter Bereich:
-Für betriebsnotwendige Bauten der Pilgermission St. Chrischona
-sowie des Diakonissen-Mutterhauses kann ausnahmsweise von
-den Zonenvorschriften, namentlich vom Zonenzweck sowie der
-zulässigen Wandhöhe, Geschosszahl und Gebäudelänge, abgewichen werden. Die Bestimmungen betreffend Einhaltung einer
-Freiflächenziffer von mindestens 50% sowie betreffend Einhaltung der Ausnützungsziffer sind nicht anzuwenden; die Verringerung des zonengemässen Gebäudeabstandes zwischen Bauten auf
-der gleichen Parzelle ist zulässig bis auf das Mass, das durch die
-Neigung der Linien des Lichtraumprofils von 60° a. T. bestimmt
-wird.
-3. Kreuzweise schraffierter Bereich:
-In diesem Bereich dürfen keine oberirdischen Bauten erstellt und
-keine Terrainveränderungen vorgenommen werden.
-4. Das zuständige Departement ist ermächtigt, Abweichungen von
-diesen Bauvorschriften zuzulassen, sofern das Siedlungs- und
-Landschaftsbild nicht beeinträchtigt wird.
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft wirksam.2)
-
-1)
-2)
-
-SG 730.100.
-Wirksam seit 7. 6. 1998.
+Aufgehoben durch Ziff. III des GB Nr. 189 vom 2. 12. 2008 / 1. 12. 2009.
 
 139
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7523,7 +7288,7 @@ Wirksam seit 3. 2. 2000.
 3)
 
 141
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7593,7 +7358,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 25. 6. 2000.
 
 143
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7668,7 +7433,7 @@ SG 730.100.
 GRB Nr. 146.
 
 145
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7710,7 +7475,6 @@ für die Öffentlichkeit dauernd zugänglich zu halten.
 3.7 Am nördlichen Rand entlang der Meret Oppenheim-Strasse ist,
 wo dies nicht durch bestehende Bauten verhindert wird, eine
 Baumreihe anzupflanzen. Die Bäume unterstehen dem Baumschutz gemäss § 12 des Baumgesetzes2a), dürfen jedoch im öffentlichen Interesse eines Vollausbaus des Geleisefeldes wieder entfernt werden.
-
 2a)
 
 Ziff. 3.7: Titel neu: Baumschutzgesetz (BSchG).
@@ -7746,7 +7510,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 4. 3. 2001.
 
 147
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7811,7 +7575,7 @@ Referendum.2)
 Wirksam seit 26. 11. 2001.
 
 149
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7901,7 +7665,7 @@ Nahwärmeverbundes ein Gesamtenergiekonzept einzureichen.
 SG 730.100.
 
 151
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -7958,7 +7722,7 @@ SG 730.100.
 SG 780.100.
 
 153
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8023,7 +7787,7 @@ der mindestens ihrer Tiefe entspricht.
 SG 730.100.
 
 155
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8101,7 +7865,7 @@ des zuständigen Departements nicht gelöscht werden darf, im
 Grundbuch einzutragen.
 
 157
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8160,7 +7924,7 @@ brückenartigen Rampen zu erschliessen. Die Rampen dürfen maximal die Breite de
 SG 730.150.
 
 159
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8226,7 +7990,7 @@ SG 730.100.
 Wirksam seit 9. 9. 2004.
 
 161
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8314,7 +8078,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 5. 12. 2004.
 
 163
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8381,7 +8145,7 @@ Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 23. 1. 2005.
 
 165
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8439,7 +8203,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 6. 3. 2005.
 
 167
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8515,7 +8279,7 @@ SG 730.100.
 SG 780.100.
 
 169
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8580,9 +8344,8 @@ einer zwingend einzuhaltenden Gebäudehöhe von 16 m zu erstellen.
 Im Baubereich J2 sind Bauten mit 4 Vollgeschossen und 13 m Gebäudehöhe zulässig. Im Bereich J3 sind Bauten bis zu 3 Vollgeschossen
 und 10 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des
 BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
-
 171
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8653,7 +8416,7 @@ Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang
 vom Stadtterminal zum Stadtpark anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 
 173
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8727,7 +8490,7 @@ Hochbau» sind einzuhalten.
 dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren
 und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 175
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8781,7 +8544,7 @@ Angenommen in der Volksabstimmung vom 27. Februar 2005.
 Wirksam seit 28. 2. 2005.
 
 177
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8838,7 +8601,7 @@ unterliegt dem fakultativen Referendum.3)
 Wirksam seit 26. 6. 2005.
 
 179
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8899,7 +8662,7 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 25. 12. 2005.
 
 181
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -8980,7 +8743,7 @@ Angenommen in der Volksabstimmung vom 24. 9. 2006; wirksam seit 25. 9.
 2006.
 
 183
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9038,7 +8801,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren.2)
 Wirksam seit 4. 6. 2006.
 
 185
-1. 1. 2010 83
+1. 5. 2010 84
 
 177
 Basel
@@ -9115,7 +8878,7 @@ SG 730.100.
 Wirksam seit 4. 3. 2007.
 
 187
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9195,7 +8958,7 @@ nur nach Absprache mit den zuständigen Stellen und unter Einbezug einer entspre
 SG 730.100.
 
 189
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9259,7 +9022,7 @@ zu berücksichtigen.
 SG 730.100.
 
 191
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9312,7 +9075,7 @@ Angenommen in der Volksabstimmung vom 23. 9. 2007.
 Wirksam seit 24. 9. 2007.
 
 193
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9387,7 +9150,7 @@ eingehalten werden. Auf dem Dach ist eine Photovoltaik-Anlage
 vorzusehen.
 
 195
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9428,7 +9191,6 @@ vi.
 vii.
 
 viii.
-
 196
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -9450,7 +9212,7 @@ Angenommen in der Volksabstimmung vom 1. 6. 2008.
 Wirksam seit 1. 10. 2008.
 
 197
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9512,7 +9274,7 @@ und wird nach Eintritt der Rechtskraft wirksam.2)
 Wirksam seit 29. 6. 2008.
 
 199
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9594,7 +9356,7 @@ d) Die Höhendifferenz zwischen dem Firmengelände und der Wettsteinallee ist du
 dem Areal auszugleichen.
 
 201
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9665,7 +9427,7 @@ SG 730.100.
 SG 610.100.
 
 203
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9730,7 +9492,7 @@ SG 730.100.
 Wirksam seit 7. 9. 2008.
 
 205
-1. 1. 2010 83
+1. 5. 2010 84
 
 730.150
 
@@ -9790,4 +9552,282 @@ und wird nach Eintritt der Rechtskraft wirksam.3)
 Wirksam seit 22. 2. 2009.
 
 207
-1. 1. 2010 83
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
+
+188
+Bettingen
+Bebauungsplan Dorf (Gebiet)
+Hauptstrasse / Talmattstrasse / Talweg / Bückenweg / Girenhaldenweg /
+Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse /
+Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg /
+Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube /
+Chrischonarain
+Gemeindeversammlungsbeschluss vom 2. Dezember 2008 / 1. Dezember 2009
+Vom Bau- und Verkehrsdepartement genehmigt am 1. Juli 2009 / 14. Januar 2010
+Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103
+des Bau- und Planungsgesetzes vom 17. November 19991), beschliesst:
+I.
+Der Bebauungsplan Nr. 730.150.001 der Gemeinde Bettingen vom
+30. September 2008 wird für verbindlich erklärt.
+II.
+Für das im Bebauungsplan Nr. 730.150.001 als Geltungsbereich bezeichnete Gebiet werden folgende Bauvorschriften erlassen:
+1. Innerhalb der Zone 2a gelten nachstehende Regelungen:
+a) Der minimale Wohnanteil beträgt 70% der realisierten Bruttogeschossfläche.
+b) Im schraffierten Bereich darf die überbaute Fläche bei zweigeschossiger Bauweise maximal 22%, bei eingeschossiger Bauweise maximal 25% der Grundstücksfläche betragen.
+c) Für jede Wohnung ist ein Autoabstellplatz vorzusehen. Überdeckte Abstellplätze werden bis zu einer Grundfläche von 20 m2
+nicht an die Bruttogeschossfläche angerechnet.
+d) Die maximale Höhe von Stützmauern, Auffüllungen und Abgrabungen darf, gemessen ab dem massgeblichen Terrain, maximal 1,50 m betragen, sofern eine gute Einpassung in die Umgebung gewährleistet ist.
+e) Zur Wahrung der Aussicht dürfen Einfriedungen entlang der
+westlichen Seite der Brohegasse, der nordwestlichen Seite des
+Linsbergweges und der nordöstlichen Seite des Bannweglis die
+Höhe von 1,20 m ab Strassenniveau nicht überschreiten.
+
+1)
+
+SG 730.100.
+
+208
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+2. Der Nutzungszweck der Grundstücke in der Zone Nöl wird wie
+folgt festgelegt:
+– Gebiet A Bildungseinrichtungen
+– Gebiet B Schwimmbad
+– Gebiet C Friedhof
+– Gebiet D Lagerplatz
+3. Zur Förderung der Energieeffizienz gelten in den Zonen 2a und
+Nöl folgende zusätzliche Regeln:
+a) Bei Neubauten ist der MINERGIE- oder ein gleichwertiger
+Standard einzuhalten.
+b) Dem MINERGIE-Standard entsprechende Umbauten sowie
+dem MINERGIE-P- oder MINERGIE-ECO-Standard entsprechende Neubauten in der Zone 2a dürfen die zulässige
+Bruttogeschossfläche um bis zu 10% überschreiten, sofern die
+seitlichen Grenzabstände gemäss BPG § 30 Abs. 2f. eingehalten
+werden.
+4. Innerhalb der Zone Grünanlagen gelten nachstehende Regelungen:
+a) Entlang der westlichen Seite der Buchgasse dürfen Einfriedungen die Höhe von 1,20 m ab Strassenniveau nicht übersteigen;
+auch Bauten und Pflanzen dürfen die Aussicht nicht beeinträchtigen.
+b) Bei Pflanzgärten dürfen Einfriedungen nicht höher als 1,50 m
+sein. Geräteschuppen sind bis zu einer überbauten Fläche von
+maximal 9,00 m2 und einer Gebäudehöhe von 3,00 m zulässig,
+wenn sie nicht beheizbar und nicht unterkellert sind.
+5. In der Landwirtschaftszone sind aus Gründen des Landschafts-,
+Ortsbild- und Aussichtsschutzes jegliche Bauten, Anlagen und
+Terrainveränderungen untersagt.
+6. Der Gemeinderat ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern das Siedlungs- und Landschaftsbild nicht beeinträchtigt wird.
+
+III.
+Die speziellen Bauvorschriften Nr. 66 vom 17. Januar 1957, Nr. 66a
+vom 12. August 1958, Nr. 71 vom 3. Juli 1958 für das Gemeindegebiet
+Bettingen, Nr. 75 vom 3. März 1960, Nr. 82 vom 8. November 1962, Nr.
+110 vom 9. Dezember 1971 für das Gemeindegebiet Bettingen, Nr. 113
+vom 31. Oktober 1972, Nr. 116 vom 15. Februar 1973 sowie Nr. 121 vom
+20. Dezember 1979 werden aufgehoben.
+Dieser Beschluss ist zu publizieren. Er wird sofort nach der Genehmigung durch das Bau- und Verkehrsdepartement des Kantons BaselStadt wirksam.2)
+
+2)
+
+Wirksam, mit Ausnahme von Ziff. 3 lit. b, seit 2. 7. 2009; Ziff. 3 lit. b wirksam
+seit 15. 1. 2010.
+
+209
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
+
+189
+Bettingen
+Bebauungsplan St. Chrischona (Gebiet)
+Chrischonarain / Hohe Strasse
+Gemeindeversammlungsbeschluss vom 2. Dezember 2008 / 1. Dezember 2009
+Vom Bau- und Verkehrsdepartement genehmigt am 1. Juli 2009 / 14. Januar 2010
+Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103
+des Bau- und Planungsgesetzes vom 17. November 19991), beschliesst:
+I.
+Der Bebauungsplan Nr. 730.150.002 der Gemeinde Bettingen vom
+30. September 2008 wird für verbindlich erklärt.
+II.
+Für das im Bebauungsplan Nr. 730.150.002 als Geltungsbereich bezeichnete Gebiet werden folgende Bauvorschriften erlassen:
+1. Auf das Ortsbild um die Chrischonakirche ist besondere Rücksicht zu nehmen. Bei allen Bauten, Anlagen und Aussenräumen ist
+hinsichtlich ihrer Lage, Grösse und Gestaltung mit grösster Sorgfalt vorzugehen.
+2. Innerhalb der Zone 2a gelten nachstehende Regelungen:
+a) Die Bestimmungen betreffend Ausnutzungs- und Freiflächenziffer sind nicht anwendbar.
+b) Zwischen Bauten auf der gleichen Parzelle darf der zonengemässe Gebäudeabstand bis zu einem minimalen Lichteinfallwinkel von 60° reduziert werden.
+c) Für betriebsnotwendige Bauten und Anlagen der Pilgermission
+St. Chrischona und des Diakonissen-Mutterhauses kann ausnahmsweise von der zulässigen Gebäudehöhe, Geschosszahl
+und Gebäudelänge abgewichen werden.
+d) Gegenüber den Allmendparzellen Nr. 9051 und 9100 (Chrischonarain) ist ein Grenzabstand von 10 Metern einzuhalten.
+3. Der Nutzungszweck der Grundstücke in der Zone Nöl wird wie
+folgt festgelegt:
+– Gebiet E Klinik
+– Gebiet F Sendeanlagen
+– Gebiet G Wasserversorgung
+
+1)
+
+SG 730.100.
+
+210
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+4. Zur Förderung der Energieeffizienz gelten in den Zonen 2a und
+Nöl folgende zusätzliche Regeln:
+a) Bei Neubauten ist der MINERGIE- oder ein gleichwertiger
+Standard einzuhalten.
+b) Dem MINERGIE-Standard entsprechende Umbauten sowie
+dem MINERGIE-P- oder MINERGIE-ECO-Standard entsprechende Neubauten in der Zone 2a dürfen die zulässige
+Bruttogeschossfläche um bis zu 10% überschreiten, sofern die
+seitlichen Grenzabstände gemäss BPG § 30 Abs. 2f. eingehalten
+werden.
+5. In der Zone Grünanlagen dürfen keine das Landschaftsbild störenden Bauten, Anlagen und Terrainveränderungen erstellt werden.
+6. In der Landwirtschaftszone sind aus Gründen des Landschafts-,
+Ortsbild- und Aussichtsschutzes jegliche Bauten, Anlagen und
+Terrainveränderungen untersagt.
+7. Der Gemeinderat ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern das Siedlungs- und Landschaftsbild nicht beeinträchtigt wird.
+III.
+Die speziellen Bauvorschriften Nr. 155 vom 23. April 1998 werden
+aufgehoben.
+Dieser Beschluss ist zu publizieren. Er wird sofort nach der Genehmigung durch das Bau- und Verkehrsdepartement des Kantons BaselStadt wirksam.2)
+
+2)
+
+Wirksam, mit Ausnahme von Ziff. 4 lit. b, seit 2. 7. 2009; Ziff. 4 lit. b wirksam
+seit 15. 1. 2010.
+
+211
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
+
+190
+Basel
+Fasanenstrasse / Schorenweg / Egliseeweglein /
+In den Schorenmatten (Areal Schoren)
+GRB vom 10. März 2010
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und
+105 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991)
+sowie auf § 11 des Umweltschutzgesetzes (USG) vom 7. Oktober
+19832), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+09.0047.01 vom 4. August 2009 sowie in den Bericht der Bau- und
+Raumplanungskommission Nr. 09.0047.02 vom 18. Januar 2010, beschliesst:
+
+I. Bebauungsplan
+1.
+
+Der Bebauungsplan Nr. 13'329 des Hochbau- und Planungsamts
+vom 25. April 2008 wird verbindlich erklärt.
+2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
+2.1 Innerhalb der im Plan dargestellten Teilgebiete sind folgende
+Bruttogeschossflächen (BGF), Gebäudewandhöhen und Anzahl
+Geschosse zulässig. Unbeachtliche Bauteile bleiben vorbehalten.
+a) Im Teilgebiet A ist eine BGF von 10'900 m2 bei zwei Voll- und
+einem Dachgeschoss zulässig. Gebäudewände dürfen die Höhe
+von 8 m erreichen. Dachgeschosse dürfen 60% der Grundfläche des darunter liegenden Vollgeschosses nicht überschreiten,
+müssen aber nicht hinter das oberste Vollgeschoss zurückgesetzt werden. Gegen die Fasanenstrasse sowie gegen das Teilgebiet B sind Gebäude mit drei Vollgeschossen ohne Dachgeschoss, bei einer maximalen Höhe der Gebäudewände von 11 m
+zulässig.
+b) Im Teilgebiet B ist eine BGF von 16'900 m2 bei drei Voll- und
+einem Dachgeschoss zulässig. Gebäudewände dürfen die Höhe
+von 11 m erreichen. Dachgeschosse müssen auf 10% der gesamten Fassadenlänge nicht hinter das oberste Vollgeschoss zurückgesetzt werden.
+c) Im Teilgebiet B ist alternativ zu einer Neuüberbauung auch
+eine Umnutzung des bestehenden Gebäudes zulässig. Die zulässige Bruttogeschossfläche ergibt sich aus dem Bestand.
+d) Im Teilgebiet C ist eine BGF von 14'800 m2 innerhalb der im
+Plan dargestellten Profile (Schnitt A-A) bei 19 (C1) beziehungsweise 17 (C2) Vollgeschossen zulässig. Es sind keine
+Dachgeschosse zulässig. Der massgebliche Lichteinfallswinkel
+zu den Nachbargrundstücken beträgt 60°.
+1)
+2)
+
+SG 730.100.
+SG 780.100.
+
+212
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+2.2
+2.3
+
+2.4
+
+2.5
+
+2.6
+
+2.7
+
+2.8
+
+2.9
+
+730.150
+
+e) Im Teilgebiet D sind drei Baukörper mit je neun Vollgeschossen und einer BGF von insgesamt 11'700 m2 zulässig. Es sind
+keine Dachgeschosse zulässig. Eine neue Bebauung hat sich bezüglich Gebäudetiefen und Gebäudestellung nach dem im Plan
+dargestellten Bestand zu richten.
+Die Bebauung hat in allen Teilgebieten A, B und C hohen städtebaulichen und architektonischen Qualitäten zu genügen.
+Es ist in jedem der Teilgebiete A, B, C und D ein Mindestwohnanteil von 90% einzuhalten. Der Transfer von Wohnanteilen zwischen einzelnen Teilgebieten ist möglich. Im Teilgebiet B sind zusätzlich wohnnahe und quartierdienliche Nutzungen und Schulgebäude zulässig. Andere als Wohnnutzungen sind, wenn keine
+wichtigen Gründe dagegen sprechen, im Erdgeschoss anzuordnen.
+In den Teilgebieten A und B ist von «In den Schorenmatten» zur
+«An der hohlen Gasse» und von «In den Schorenmatten» zum
+Schorenweg sowie in Teilgebiet C vom Schorenweg zum Egliseeweglein jeweils mindestens ein öffentlich nutzbarer, durch Servitute gesicherter Fuss- und Veloweg durchs Areal auf unbestimmte
+Zeit zu dulden. Das öffentliche Wegrecht darf ohne Zustimmung
+der Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
+Innerhalb der Teilgebiete sind die Verkehrsflächen auf ein notwendiges Minimum zu beschränken und dem Langsamverkehr
+sowie dem Aufenthalt der Bewohner und Bewohnerinnen vorbehalten. Notzufahrten sowie Fahrten zur Ver- und Entsorgung sind
+erlaubt.
+Die zulässige Anzahl Parkplätze richtet sich nach der Parkplatzgesetzgebung und wird für jedes der vier Teilgebiete A, B, C und D
+unabhängig von einander berechnet. Für die bestehenden unterirdischen Parkplätze im Teilgebiet C gilt gemäss Parkplatzverordnung die Bestandesgarantie. Alle Parkplätze sind unterirdisch anzuordnen.
+Die Erschliessung der unterirdischen Einstellhallen hat über die
+bestehenden Zufahrten in den Teilgebieten C und D sowie über
+eine neue Einfahrt von der Fasanenstrasse im Teilgebiet A zu erfolgen.
+Die Bebauung soll sich an energieeffizienten Vorgaben orientieren und hat aus diesem Grund den Minergie-Standard oder einen
+vergleichbaren Standard einzuhalten. Die Einhaltung wird im
+Rahmen des Baubewilligungsverfahrens überprüft.
+Die Gestaltung des privaten wie öffentlichen Aussenraums hat erhöhten Ansprüchen zu genügen. Im Sinne der Grün- und Freiraumvernetzung und des ökologischen Ausgleichs sind die Aussenflächen gemäss einem ökologischen Konzept standortheimisch zu begrünen. Dabei sind auch die durch Servitute gesicherten Wegflächen mit einzubeziehen.
+
+213
+1. 5. 2010 84
+
+730.150
+
+Hochbauten
+
+2.10 Auf dem Areal wachsen grosse Bäume, insbesondere in den Teilgebieten B und C. Der gemäss Baumschutzgesetzgebung geschützte Baumbestand ist bei der Projektierung der einzelnen
+Teilgebiete zu berücksichtigen. In den Teilgebieten A–C sind dazu
+jeweils entsprechende Flächen für Ersatzpflanzungen vorzusehen. Dabei sind auch die durch Servitute gesicherten Wegflächen
+als mögliche Standorte mit einzubeziehen.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+
+II. Lärmempfindlichkeitsstufenplan
+
+III. Aufhebung bisherigen Rechts
+Mit Wirksamwerden dieses Grossratsbeschlusses wird der Grossratsbeschluss betreffend Festsetzung eines Überbauungsplanes für das
+Areal «Schoren», Änderung der Zoneneinteilung, Festsetzung neuer
+Strassenlinien am Schorenweg und an der Fasanenstrasse sowie Delegation der Verleihungsbefugnis für die Benützung der Allmend des
+Schorenwegs für eine Fussgängerunterführung vom 26. Juni 1969 aufgehoben.
+
+IV. Abweisung der Einsprachen
+
+V. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum
+und wird nach Eintritt der Rechtskraft wirksam.3)
+
+3)
+
+Wirksam seit 25. 4. 2010.
+
+214
