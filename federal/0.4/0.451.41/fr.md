@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel"
 lang: "fr"
-version: "2006-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-fr-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 19 juin 19751
 Instrument de ratification déposé par la Suisse le 17 septembre 1975
 Entrée en vigueur pour la Suisse le 17 décembre 1975
 
-(Etat le 15 août 2006)
+(Etat le 26
+
+avril 2010)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, réunie à Paris du 17 octobre au 21 novembre 1972, en sa
@@ -35,7 +37,8 @@ naturel constitue un appauvrissement néfaste du patrimoine de tous les peuples 
 monde,
 Considérant que la protection de ce patrimoine à l’échelon national reste souvent
 incomplète en raison de l’ampleur des moyens qu’elle nécessite et de l’insuffisance
-des ressources économiques, scientifiques et techniques du pays sur le territoire duquel se trouve le bien à sauvegarder,
+des ressources économiques, scientifiques et techniques du pays sur le territoire
+duquel se trouve le bien à sauvegarder,
 Rappelant que l’Actif constitutif de l’Organisation prévoit qu’elle aidera au maintien, à l’avancement et à la diffusion du savoir en veillant à la conservation et protection du patrimoine universel et en recommandant aux peuples intéressés des
 conventions internationales à cet effet,
 Considérant que les conventions, recommandations et résolutions internationales
@@ -80,7 +83,9 @@ ou de la science,
 
 –
 
-les sites: œuvres de l’homme ou œuvres conjuguées de l’homme et de la nature, ainsi que les zones y compris les sites archéologiques qui ont une valeur universelle exceptionnelle du point de vue historique, esthétique, ethnologique ou anthropologique.
+les sites: œuvres de l’homme ou œuvres conjuguées de l’homme et de la
+nature, ainsi que les zones y compris les sites archéologiques qui ont une
+valeur universelle exceptionnelle du point de vue historique, esthétique, ethnologique ou anthropologique.
 
 Art. 2
 Aux fins de la présente Convention sont considérés comme «patrimoine naturel»:
@@ -94,9 +99,10 @@ exceptionnelle du point de vue esthétique ou scientifique,
 
 –
 
-les formations géologiques et physiographiques et les zones strictement délimitées constituant l’habitat d’espèces animales et végétales menacées, qui
-ont une valeur universelle exceptionnelle du point de vue de la science ou de
-la conservation,
+les formations géologiques et physiographiques et les zones strictement
+délimitées constituant l’habitat d’espèces animales et végétales menacées,
+qui ont une valeur universelle exceptionnelle du point de vue de la science
+ou de la conservation,
 
 –
 
@@ -109,23 +115,25 @@ Protection du patrimoine mondial culturel et naturel
 
 Art. 3
 Il appartient à chaque Etat partie à la présente Convention d’identifier et de délimiter
-les différents biens situés sur son territoire et visés aux articles 1 et 2 ci-dessus.
+les différents biens situés sur son territoire et visés aux art. 1 et 2 ci-dessus.
 
 II. Protection nationale et protection internationale
 du patrimoine culturel et naturel
 Art. 4
 Chacun des Etats parties à la présente Convention reconnaît que l’obligation
 d’assurer l’identification, la protection, la conservation, la mise en valeur et la
-transmission aux générations futures du patrimoine culturel et naturel visé aux articles 1 et 2 et situé sur son territoire, lui incombe en premier chef. Il s’efforce d’agir à
-cet effet tant par son propre effort au maximum de ses ressources disponibles que, le
-cas échéant, au moyen de l’assistance et de la coopération internationales dont il
-pourra bénéficier, notamment aux plans financier, artistique, scientifique et technique.
+transmission aux générations futures du patrimoine culturel et naturel visé aux art. 1
+et 2 et situé sur son territoire, lui incombe en premier chef. Il s’efforce d’agir à cet
+effet tant par son propre effort au maximum de ses ressources disponibles que, le cas
+échéant, au moyen de l’assistance et de la coopération internationales dont il pourra
+bénéficier, notamment aux plans financier, artistique, scientifique et technique.
 Art. 5
-Afin d’assurer une protection et une conservation aussi efficaces et une mise en valeur aussi active que possible du patrimoine culturel et naturel situé sur leur territoire
-et dans les conditions appropriées à chaque pays, les Etats parties à la présente
+Afin d’assurer une protection et une conservation aussi efficaces et une mise en
+valeur aussi active que possible du patrimoine culturel et naturel situé sur leur territoire et dans les conditions appropriées à chaque pays, les Etats parties à la présente
 Convention s’efforceront dans la mesure du possible:
 (a) d’adopter une politique générale visant à assigner une fonction au patrimoine
-culturel et naturel dans la vie collective, et à intégrer la protection de ce patrimoine dans les programmes de planification générale;
+culturel et naturel dans la vie collective, et à intégrer la protection de ce
+patrimoine dans les programmes de planification générale;
 (b) d’instituer sur leur territoire, dans la mesure où ils n’existent pas, un ou plusieurs services de protection, de conservation et de mise en valeur du patrimoine culturel et naturel, dotés d’un personnel approprié, et disposant des
 moyens lui permettant d’accomplir les tâches qui lui incombent;
 (c) de développer les études et les recherches scientifiques et techniques et perfectionner les méthodes d’intervention qui permettent à un Etat de faire face
@@ -144,16 +152,17 @@ Protection de la nature et du paysage
 
 Art. 6
 1. En respectant pleinement la souveraineté des Etats sur le territoire desquels est
-situé le patrimoine culturel et naturel visé aux articles 1 et 2, et sans préjudice des
-droits réels prévus par la législation nationale sur ledit patrimoine, les Etats parties à
-la présente Convention reconnaissent qu’il constitue un patrimoine universel pour la
+situé le patrimoine culturel et naturel visé aux art. 1 et 2, et sans préjudice des droits
+réels prévus par la législation nationale sur ledit patrimoine, les Etats parties à la
+présente Convention reconnaissent qu’il constitue un patrimoine universel pour la
 protection duquel la communauté internationale tout entière a le devoir de coopérer.
 2. Les Etats parties s’engagent en conséquence, et conformément aux dispositions
 de la présente Convention, à apporter leur concours à l’identification, à la protection,
-à la conservation et à la mise en valeur du patrimoine culturel et naturel visé aux paragraphes 2 et 4 de l’article 11 si l’Etat sur le territoire duquel il est situé le demande.
+à la conservation et à la mise en valeur du patrimoine culturel et naturel visé aux
+par. 2 et 4 de l’art. 11 si l’Etat sur le territoire duquel il est situé le demande.
 3. Chacun des Etats parties à la présente Convention s’engage à ne prendre délibérément aucune mesure susceptible d’endommager directement ou indirectement le
-patrimoine culturel et naturel visé aux articles 1 et 2 qui est situé sur le territoire
-d’autres Etats parties à cette Convention.
+patrimoine culturel et naturel visé aux art. 1 et 2 qui est situé sur le territoire d’autres
+Etats parties à cette Convention.
 Art. 7
 Aux fins de la présente Convention, il faut entendre par protection internationale du
 patrimoine mondial culturel et naturel la mise en place d’un système de coopération
@@ -165,8 +174,10 @@ du patrimoine mondial culturel et naturel
 Art. 8
 1. Il est institué auprès de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, un Comité intergouvernemental de la protection du patrimoine
-culturel et naturel de valeur universelle exceptionnelle dénommé «le Comité du patrimoine mondial». Il est composé de 15 Etats parties à la Convention, élus par les
-Etats parties à la Convention réunis en assemblée générale au cours de sessions ordinaires de la Conférence générale de l’Organisation des Nations Unies pour
+culturel et naturel de valeur universelle exceptionnelle dénommé «le Comité du
+patrimoine mondial». Il est composé de 15 Etats parties à la Convention, élus par les
+Etats parties à la Convention réunis en assemblée générale au cours de sessions
+ordinaires de la Conférence générale de l’Organisation des Nations Unies pour
 l’éducation, la science et la culture. Le nombre des Etats membres du Comité sera
 porté à 21 à compter de la session ordinaire de la Conférence générale qui suivra
 l’entrée en vigueur de la présente Convention pour au moins 40 Etats.
@@ -177,22 +188,24 @@ différentes régions et cultures du monde.
 sites (ICOMOS), et un représentant de l’Union internationale pour la conservation
 de la nature et de ses ressources (UICN), auxquels peuvent s’ajouter, à la demande
 des Etats parties réunis en assemblée générale au cours des sessions ordinaires de la
-4
+Conférence générale de l’Organisation des Nations Unies pour l’éducation, la scien4
 
 Protection du patrimoine mondial culturel et naturel
 
 0.451.41
 
-Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture, des représentants d’autres organisations intergouvernementales
-ou non gouvernementales ayant des objectifs similaires.
+ce et la culture, des représentants d’autres organisations intergouvernementales ou
+non gouvernementales ayant des objectifs similaires.
 Art. 9
-1. Les Etats membres du Comité du patrimoine mondial exercent leur mandat depuis la fin de la session ordinaire de la Conférence générale au cours de laquelle ils
-ont été élus jusqu’à la fin de sa troisième session ordinaire subséquente.
+1. Les Etats membres du Comité du patrimoine mondial exercent leur mandat
+depuis la fin de la session ordinaire de la Conférence générale au cours de laquelle
+ils ont été élus jusqu’à la fin de sa troisième session ordinaire subséquente.
 2. Toutefois, le mandat d’un tiers des membres désignés lors de la première élection
 se terminera à la fin de la première session ordinaire de la Conférence générale suivant celle au cours de laquelle ils ont été élus et le, mandat d’un second tiers des
-membres désignés en même temps, se terminera à la fin de la deuxième session ordinaire de la Conférence générale suivant celle au cours de laquelle ils ont été élus.
-Les noms de ces membres seront tirés au sort par le Président de la Conférence générale après la première élection.
+membres désignés en même temps, se terminera à la fin de la deuxième session
+ordinaire de la Conférence générale suivant celle au cours de laquelle ils ont été élus.
+Les noms de ces membres seront tirés au sort par le Président de la Conférence
+générale après la première élection.
 3. Les Etats membres du Comité choisissent pour les représenter des personnes
 qualifiées dans le domaine du patrimoine culturel ou du patrimoine naturel.
 Art. 10
@@ -204,16 +217,18 @@ Art. 11
 1. Chacun des Etats parties à la présente Convention soumet, dans toute la mesure
 du possible, au Comité du patrimoine mondial un inventaire des biens du patrimoine
 culturel et naturel situés sur son territoire et susceptibles d’être inscrits sur la liste
-prévue au paragraphe 2 du présent article. Cet inventaire, qui n’est pas considéré
-comme exhaustif, doit comporter une documentation sur le lieu des biens en question et sur l’intérêt qu’ils présentent.
-2. Sur la base des inventaires soumis par les Etats en exécution du paragraphe 1
-ci-dessus, le Comité établit, met à jour et diffuse, sous le nom de «liste du patrimoine mondial», une liste des biens du patrimoine culturel et du patrimoine naturel,
-tels qu’ils sont définis aux articles 1 et 2 de la présente Convention, qu’il considère
-comme ayant une valeur universelle exceptionnelle en application des critères qu’il
-aura établis. Une mise à jour de la liste doit être diffusée au moins tous les deux ans.
+prévue au par. 2 du présent article. Cet inventaire, qui n’est pas considéré comme
+exhaustif, doit comporter une documentation sur le lieu des biens en question et sur
+l’intérêt qu’ils présentent.
+2. Sur la base des inventaires soumis par les Etats en exécution du par. 1 ci-dessus,
+le Comité établit, met à jour et diffuse, sous le nom de «liste du patrimoine mondial», une liste des biens du patrimoine culturel et du patrimoine naturel, tels qu’ils
+sont définis aux art. 1 et 2 de la présente Convention, qu’il considère comme ayant
+une valeur universelle exceptionnelle en application des critères qu’il aura établis.
+Une mise à jour de la liste doit être diffusée au moins tous les deux ans.
 3. L’inscription d’un bien sur la liste du patrimoine mondial ne peut se faire qu’avec
 le consentement de l’Etat intéressé. L’inscription d’un bien situé sur un territoire
 faisant l’objet de revendication de souveraineté ou de juridiction de la part de plusieurs Etats ne préjuge en rien les droits des parties au différend.
+
 5
 
 0.451.41
@@ -234,26 +249,29 @@ cataclysmes, grands incendies, séismes, glissements de terrain, éruptions volc
 tout moment, en cas d’urgence, procéder à une nouvelle inscription sur la liste du
 patrimoine .mondial en péril et donner à cette inscription une diffusion immédiate.
 5. Le Comité définit les critères sur la base desquels un bien du patrimoine culturel
-et naturel peut être inscrit dans l’une ou l’autre des listes visées aux paragraphes 2 et
-4 du présent article.
+et naturel peut être inscrit dans l’une ou l’autre des listes visées aux par. 2 et 4 du
+présent article.
 6. Avant de refuser une demande d’inscription sur l’une des deux listes visées aux
-paragraphes 2 et 4 du présent article, le Comité consulte l’Etat partie sur le territoire
-duquel est situé le bien du patrimoine culturel ou naturel dont il s’agit.
+par. 2 et 4 du présent article, le Comité consulte l’Etat partie sur le territoire duquel
+est situé le bien du patrimoine culturel ou naturel dont il s’agit.
 7. Le Comité, avec l’accord des Etats intéressés, coordonne et encourage les études
-et les recherches nécessaires à la constitution des listes visées aux paragraphes 2 et 4
-du présent article.
+et les recherches nécessaires à la constitution des listes visées aux par. 2 et 4 du
+présent article.
 Art. 12
 Le fait qu’un bien du patrimoine culturel et naturel n’ait pas été inscrit sur l’une ou
-l’autre des deux listes visées aux paragraphes 2 et 4 de l’article 11 ne saurait en aucune manière signifier qu’il n’a pas une valeur universelle exceptionnelle à des fins
-autres que celles résultant de l’inscription sur ces listes.
+l’autre des deux listes visées aux par. 2 et 4 de l’art. 11 ne saurait en aucune manière
+signifier qu’il n’a pas une valeur universelle exceptionnelle à des fins autres que
+celles résultant de l’inscription sur ces listes.
 Art. 13
-1. Le Comité du patrimoine mondial reçoit et étudie les demandes d’assistance internationale formulées par les Etats partie à la présente Convention en ce qui
-concerne les biens du patrimoine culturel et naturel situés sur leur territoire, qui figurent ou sont susceptibles de figurer sur les listes visées aux paragraphes 2 et 4 de
-l’article 11. Ces demandes peuvent avoir pour objet la protection, la conservation, la
-mise en valeur ou la réanimation de ces biens.
-2. Les demandes d’assistance internationale en application du paragraphe 1 du présent article peuvent aussi avoir pour objet l’identification de biens du patrimoine
-culturel et naturel défini aux articles 1 et 2, lorsque des recherches préliminaires ont
-permis d’établir que ces dernières méritaient d’être poursuivies.
+1. Le Comité du patrimoine mondial reçoit et étudie les demandes d’assistance
+internationale formulées par les Etats partie à la présente Convention en ce qui
+concerne les biens du patrimoine culturel et naturel situés sur leur territoire, qui figurent ou sont susceptibles de figurer sur les listes visées aux par. 2 et 4 de l’art. 11.
+Ces demandes peuvent avoir pour objet la protection, la conservation, la mise en
+valeur ou la réanimation de ces biens.
+2. Les demandes d’assistance internationale en application du par. 1 du présent
+article peuvent aussi avoir pour objet l’identification de biens du patrimoine culturel
+et naturel défini aux art. 1 et 2, lorsque des recherches préliminaires ont permis
+d’établir que ces dernières méritaient d’être poursuivies.
 
 6
 
@@ -262,7 +280,8 @@ Protection du patrimoine mondial culturel et naturel
 0.451.41
 
 3. Le Comité décide de la suite à donner à ces demandes, détermine, le cas échéant,
-la nature et l’importance de son aide et autorise la conclusion, en son nom, des arrangements nécessaires avec le gouvernement intéressé.
+la nature et l’importance de son aide et autorise la conclusion, en son nom, des
+arrangements nécessaires avec le gouvernement intéressé.
 4. Le Comité fixe un ordre de priorité pour ses interventions. Il le fait en tenant
 compte de l’importance respective des biens à sauvegarder pour le patrimoine mondial culturel et naturel, de la nécessité d’assurer l’assistance internationale aux biens
 les plus représentatifs de la nature ou du génie et de l’histoire des peuples du monde
@@ -270,9 +289,10 @@ et de l’urgence des travaux à entreprendre, de l’importance des ressources 
 sur le territoire desquels se trouvent les biens menacés et en particulier de la mesure
 dans laquelle ils pourraient assurer la sauvegarde de ces biens par leurs propres
 moyens.
-5. Le Comité établit, met à jour et diffuse une liste des biens pour lesquels une assistance internationale a été fournie.
+5. Le Comité établit, met à jour et diffuse une liste des biens pour lesquels une
+assistance internationale a été fournie.
 6. Le Comité décide de l’utilisation des ressources du Fonds créé aux termes de
-l’article 15 de la présente Convention. Il recherche les moyens d’en augmenter les
+l’art. 15 de la présente Convention. Il recherche les moyens d’en augmenter les
 ressources et prend toutes mesures utiles à cet effet.
 7. Le Comité coopère avec les organisations internationales et nationales, gouvernementales et non gouvernementales, ayant des objectifs similaires à ceux de la présente Convention. Pour la mise en œuvre de ses programmes et l’exécution de ses
 projets, le Comité peut faire appel à ces organisations, en particulier au Centre international d’études pour la conservation et la restauration des biens culturels (Centre
@@ -281,8 +301,9 @@ l’Union internationale pour la conservation de la nature et de ses ressources 
 ainsi qu’à d’autres organismes publics ou privés et à des personnes privées.
 8. Les décisions du Comité sont prises à la majorité des deux tiers des membres présents et votants. Le quorum est constitué par la majorité des membres du Comité.
 Art. 14
-1. Le Comité du patrimoine mondial est assisté par un secrétariat nommé par le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la
-culture.
+1. Le Comité du patrimoine mondial est assisté par un secrétariat nommé par le
+Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et
+la culture.
 2. Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, utilisant le plus possible les services du Centre international
 d’études pour la conservation et la restauration des biens culturels (Centre de Rome),
@@ -300,8 +321,9 @@ IV. Fonds pour la protection du patrimoine mondial culturel et naturel
 Art. 15
 1. Il est créé un fonds pour la protection du patrimoine mondial culturel et naturel
 de valeur universelle exceptionnelle, dénommé «Le Fonds du patrimoine mondial».
-2. Le Fonds est constitué en fonds de dépôt, conformément aux dispositions du règlement financier de l’Organisation des Nations Unies pour l’éducation, la science et
-la culture.
+2. Le Fonds est constitué en fonds de dépôt, conformément aux dispositions du
+règlement financier de l’Organisation des Nations Unies pour l’éducation, la science
+et la culture.
 3. Les ressources du Fonds sont constituées par:
 (a) les contributions obligatoires et les contributions volontaires des Etats parties à la présente Convention;
 (b) les versements, dons ou legs que pourront faire:
@@ -318,7 +340,8 @@ du patrimoine mondial.
 4. Les contributions au Fonds et les autres formes d’assistance fournies au Comité
 ne peuvent être affectées qu’aux fins définies par lui. Le Comité peut accepter des
 contributions ne devant être affectées qu’à un certain programme ou à un projet particulier, à la condition que la mise en œuvre de ce programme ou l’exécution de ce
-projet ait été décidée par le Comité. Les contributions au Fonds ne peuvent être assorties d’aucune condition politique.
+projet ait été décidée par le Comité. Les contributions au Fonds ne peuvent être
+assorties d’aucune condition politique.
 Art. 16
 1. Sans préjudice de toute contribution volontaire complémentaire, les Etats parties
 à la présente Convention s’engagent à verser régulièrement, tous les deux ans, au
@@ -326,39 +349,43 @@ Fonds du patrimoine mondial des contributions dont le montant, calculé selon un
 pourcentage uniforme applicable à tous les Etats, sera décidée par l’assemblée générale des Etats parties à la Convention, réunis au cours de sessions de la Conférence
 générale de l’Organisation des Nations Unies pour l’éducation, la science et la
 culture. Cette décision de l’assemblée générale requiert la majorité des Etats parties
-présents et votants qui n’ont pas fait la déclaration visée au paragraphe 2 du présent
-article. En aucun cas, la contribution obligatoire des Etats parties à la convention ne
-pourra dépasser 1 % de sa contribution au budget ordinaire de l’Organisation des
-Nations Unies pour l’éducation, la science et la culture.
+présents et votants qui n’ont pas fait la déclaration visée au par. 2 du présent article.
+En aucun cas, la contribution obligatoire des Etats parties à la convention ne pourra
+dépasser 1 % de sa contribution au budget ordinaire de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture.
 8
 
 Protection du patrimoine mondial culturel et naturel
 
 0.451.41
 
-2. Toutefois, tout Etat visé à l’article 31 ou à l’article 32 de la présente Convention
-peut, au moment du dépôt de ses instruments de ratification, d’acceptation ou
-d’adhésion, déclarer qu’il ne sera pas lié par les dispositions du paragraphe 1 du présent article.
-3. Un Etat partie à la Convention ayant fait la déclaration visée au paragraphe 2 du
-présent article, peut à tout moment retirer ladite déclaration moyennant notification
-au Directeur général de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture. Toutefois, le retrait de la déclaration n’aura d’effet sur la
-contribution obligatoire due par cet Etat qu’à partir de la date de l’assemblée générale des Etats parties qui suivra.
-4. Afin que le Comité soit en mesure de prévoir ses opérations d’une manière efficace, les contributions des Etats parties à la présente Convention ayant fait la déclaration visée au paragraphe 2 du présent article, doivent être versées sur une base régulière, au moins tous les deux ans, et ne devraient pas être inférieures aux
-contributions qu’ils auraient dû verser s’ils avaient été liés par les dispositions du
-paragraphe 1 du présent article.
+2. Toutefois, tout Etat visé à l’art. 31 ou à l’art. 32 de la présente Convention peut,
+au moment du dépôt de ses instruments de ratification, d’acceptation ou d’adhésion,
+déclarer qu’il ne sera pas lié par les dispositions du par. 1 du présent article.
+3. Un Etat partie à la Convention ayant fait la déclaration visée au par. 2 du présent
+article, peut à tout moment retirer ladite déclaration moyennant notification au
+Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et
+la culture. Toutefois, le retrait de la déclaration n’aura d’effet sur la contribution
+obligatoire due par cet Etat qu’à partir de la date de l’assemblée générale des Etats
+parties qui suivra.
+4. Afin que le Comité soit en mesure de prévoir ses opérations d’une manière efficace, les contributions des Etats parties à la présente Convention ayant fait la déclaration visée au par. 2 du présent article, doivent être versées sur une base régulière,
+au moins tous les deux ans, et ne devraient pas être inférieures aux contributions
+qu’ils auraient dû verser s’ils avaient été liés par les dispositions du par. 1 du présent
+article.
 5. Tout Etat partie à la Convention qui est en retard dans le paiement de sa contribution obligatoire ou volontaire en ce qui concerne l’année en cours et l’année civile
 qui l’a immédiatement précédée, n’est pas éligible au Comité du patrimoine mondial, cette disposition ne s’appliquant pas lors de la première élection. Le mandat
 d’un tel Etat qui est déjà membre du Comité prendra fin au moment de toute élection
-prévue à l’article 8, paragraphe 1, de la présente Convention.
+prévue à l’art. 8, par. 1, de la présente Convention.
 Art. 17
 Les Etats parties à la présente Convention envisagent ou favorisent la création de
 fondations ou d’associations nationales publiques et privées ayant pour but
-d’encourager les libéralités en faveur de la protection du patrimoine culturel et naturel défini aux articles 1 et 2 de la présente Convention.
+d’encourager les libéralités en faveur de la protection du patrimoine culturel et naturel défini aux art. 1 et 2 de la présente Convention.
 Art. 18
-Les Etats parties à la présente Convention prêtent leur concours aux campagnes internationales de collecte qui sont organisées au profit du Fonds du patrimoine mondial sous les auspices de l’Organisation des Nations Unies pour l’éducation, la
+Les Etats parties à la présente Convention prêtent leur concours aux campagnes
+internationales de collecte qui sont organisées au profit du Fonds du patrimoine
+mondial sous les auspices de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture. Ils facilitent les collectes faites à ces fins par des organismes
-mentionnés au paragraphe 3, article 15.
+mentionnés au par. 3, art. 15.
 
 9
 
@@ -368,23 +395,25 @@ Protection de la nature et du paysage
 
 V. Conditions et modalités de l’assistance internationale
 Art. 19
-Tout Etat partie à la présente Convention peut demander une assistance internationale en faveur de biens du patrimoine culturel ou naturel de valeur universelle exceptionnelle situés sur son territoire. Il doit joindre à sa demande les éléments
-d’information et les documents prévus à l’article 21 dont il dispose et dont le Comité
-a besoin pour prendre sa décision.
+Tout Etat partie à la présente Convention peut demander une assistance internationale en faveur de biens du patrimoine culturel ou naturel de valeur universelle
+exceptionnelle situés sur son territoire. Il doit joindre à sa demande les éléments
+d’information et les documents prévus à l’art. 21 dont il dispose et dont le Comité a
+besoin pour prendre sa décision.
 Art. 20
-Sous réserve des dispositions du paragraphe 2 de l’article 13, de l’alinéa (c) de
-l’article 22, et de l’article 23, l’assistance internationale prévue par la présente
-Convention ne peut être accordée qu’à des biens du patrimoine culturel et naturel
-que le Comité du patrimoine mondial a décidé ou décide de faire figurer sur l’une
-des listes visées aux paragraphes 2 et 4 de l’article 11.
+Sous réserve des dispositions du par. 2 de l’art. 13, de l’al. (c) de l’art. 22, et de l’art.
+23, l’assistance internationale prévue par la présente Convention ne peut être accordée qu’à des biens du patrimoine culturel et naturel que le Comité du patrimoine
+mondial a décidé ou décide de faire figurer sur l’une des listes visées aux par. 2 et 4
+de l’art. 11.
 Art. 21
 1. Le Comité du patrimoine mondial définit la procédure d’examen des demandes
 d’assistance internationale qu’il est appelé à fournir et précise notamment les éléments qui doivent figurer dans la demande, laquelle doit décrire l’opération envisagée, les travaux nécessaires, une estimation de leur coût, leur urgence et les raisons
 pour lesquelles les ressources de l’Etat demandeur ne lui permettent pas de faire face
 à la totalité de la dépense. Les demandes doivent, chaque fois que possible,
 s’appuyer sur l’avis d’experts.
-2. En raison des travaux qu’il peut y avoir lieu d’entreprendre sans délai, les demandes fondées sur des calamités naturelles ou des catastrophes doivent être examinées d’urgence et en priorité par le Comité, qui doit disposer d’un fonds de réserve
-servant à de telles éventualités.
+2. En raison des travaux qu’il peut y avoir lieu d’entreprendre sans délai, les
+demandes fondées sur des calamités naturelles ou des catastrophes doivent être
+examinées d’urgence et en priorité par le Comité, qui doit disposer d’un fonds de
+réserve servant à de telles éventualités.
 3. Avant de prendre une décision, le Comité procède aux études et aux consultations
 qu’il juge nécessaires.
 Art. 22
@@ -392,8 +421,7 @@ L’assistance accordée par le Comité du patrimoine mondial peut prendre les f
 suivantes:
 (a) études sur les problèmes artistiques, scientifiques et techniques que posent la
 protection, la conservation, la mise en valeur et la réanimation du patrimoine
-culturel et naturel, tel qu’il est défini aux paragraphes 2 et 4 de l’article 11 de
-la présente Convention;
+culturel et naturel, tel qu’il est défini aux par. 2 et 4 de l’art. 11 de la présente Convention;
 (b) mise à la disposition d’experts, de techniciens et de main-d’œuvre qualifiée
 pour veiller à la bonne exécution du projet approuvé;
 
@@ -413,8 +441,9 @@ terme;
 (f) octroi, dans des cas exceptionnels et spécialement motivés, de subventions
 non remboursables.
 Art. 23
-Le Comité du patrimoine mondial peut également fournir une assistance internationale à des centres nationaux ou régionaux de formation de spécialistes de tous niveaux dans le domaine de l’identification, de la protection, de la conservation, de la
-mise en valeur et de la réanimation du patrimoine culturel et naturel.
+Le Comité du patrimoine mondial peut également fournir une assistance internationale à des centres nationaux ou régionaux de formation de spécialistes de tous
+niveaux dans le domaine de l’identification, de la protection, de la conservation, de
+la mise en valeur et de la réanimation du patrimoine culturel et naturel.
 Art. 24
 Une assistance internationale très importante ne peut être accordée qu’après une
 étude scientifique, économique et technique détaillée. Cette étude doit faire appel
@@ -423,8 +452,7 @@ de réanimation du patrimoine culturel et naturel et correspondre aux objectifs 
 présente Convention., L’étude doit aussi rechercher les moyens d’employer rationnellement les ressources disponibles dans l’Etat intéressé.
 Art. 25
 Le financement des travaux nécessaires ne doit, en principe, incomber que partiellement à la communauté internationale. La participation de l’Etat qui bénéficie de
-l’assistance internationale doit constituer une part substantielle des ressources apportées à chaque programme ou projet, sauf si ses ressources ne le lui permettent
-pas.
+l’assistance internationale doit constituer une part substantielle des ressources apportées à chaque programme ou projet, sauf si ses ressources ne le lui permettent pas.
 Art. 26
 Le Comité du patrimoine mondial et l’Etat bénéficiaire définissent dans l’accord
 qu’ils concluent les conditions dans lesquelles sera exécuté un programme ou projet
@@ -441,8 +469,9 @@ VI. Programmes éducatifs
 Art. 27
 1. Les Etats parties à la présente Convention s’efforcent par tous les moyens appropriés, notamment par des programmes d’éducation et d’information, de renforcer le
 respect et l’attachement de leurs peuples au patrimoine culturel et naturel défini aux
-articles 1 et 2 de la Convention.
-2. Ils s’engagent à informer largement le publie des menaces qui pèsent sur ce patrimoine et des activités entreprises en application de la présente Convention.
+art. 1 et 2 de la Convention.
+2. Ils s’engagent à informer largement le publie des menaces qui pèsent sur ce
+patrimoine et des activités entreprises en application de la présente Convention.
 Art. 28
 Les Etats parties à la présente Convention qui reçoivent une assistance internationale
 en application de la Convention prennent les mesures nécessaires pour faire connaître l’importance des biens qui ont fait l’objet de cette assistance et le rôle que cette
@@ -495,8 +524,10 @@ ayant un système constitutionnel fédératif ou non unitaire:
 (a) en ce qui concerne les dispositions de cette Convention dont la mise en œuvre relève de l’action législative du pouvoir législatif fédéral ou central, les
 obligations du gouvernement fédéral ou central seront les mêmes que celles
 des Etats parties qui ne sont pas des Etats fédératifs;
-(b) en ce qui concerne les dispositions de cette Convention dont l’application relève de l’action législative de chacun des Etats, pays, provinces ou cantons
-constituants, qui ne sont pas en vertu du système constitutionnel de la fédération tenus à prendre des mesures législatives, le gouvernement fédéral portera, avec son avis favorable, lesdites dispositions à la connaissance des autorités compétentes des Etats, pays, provinces ou cantons.
+(b) en ce qui concerne les dispositions de cette Convention dont l’application
+relève de l’action législative de chacun des Etats, pays, provinces ou cantons
+constituants, qui ne sont pas en vertu du système constitutionnel de la fédération tenus à prendre des mesures législatives, le gouvernement fédéral portera, avec son avis favorable, lesdites dispositions à la connaissance des
+autorités compétentes des Etats, pays, provinces ou cantons.
 Art. 35
 1. Chacun des Etats parties à la présente Convention aura la faculté de dénoncer la
 Convention.
@@ -509,28 +540,31 @@ général de l’Organisation des Nations Unies pour l’éducation, la science 
 
 Protection de la nature et du paysage
 
-3. La dénonciation prendra effet 12 mois après réception de l’instrument de dénonciation. Elle ne modifiera en rien les obligations financières à assumer par l’Etat dénonciateur jusqu’à la date à laquelle le retrait prendra effet.
+3. La dénonciation prendra effet 12 mois après réception de l’instrument de dénonciation. Elle ne modifiera en rien les obligations financières à assumer par l’Etat
+dénonciateur jusqu’à la date à laquelle le retrait prendra effet.
 Art. 36
-Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture informera les Etats membres de l’Organisation, les Etats non
-membres visés à l’article 32, ainsi que l’Organisation des Nations Unies, du dépôt de
-tous les instruments de, ratification, d’acceptation ou d’adhésion mentionnés aux
-articles 31 et 32, de même que des dénonciations prévues à l’article 35.
+Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture informera les Etats membres de l’Organisation, les Etats non membres visés à l’art. 32, ainsi que l’Organisation des Nations Unies, du dépôt de tous
+les instruments de, ratification, d’acceptation ou d’adhésion mentionnés aux art. 31
+et 32, de même que des dénonciations prévues à l’art. 35.
 Art. 37
 1. La présente Convention pourra être revisée par la Conférence générale de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture. La révision ne liera cependant que les Etats qui deviendront parties à la Convention portant
 révision.
-2. Au cas où la Conférence générale adopterait une nouvelle convention portant révision totale ou partielle de la présente Convention et à moins que la nouvelle convention n’en dispose autrement, la présente Convention cesserait d’être ouverte à la
-ratification, à l’acceptation ou à l’adhésion, à partir de la date d’entrée en vigueur de
-la nouvelle convention portant révision.
+2. Au cas où la Conférence générale adopterait une nouvelle convention portant
+révision totale ou partielle de la présente Convention et à moins que la nouvelle
+convention n’en dispose autrement, la présente Convention cesserait d’être ouverte à
+la ratification, à l’acceptation ou à l’adhésion, à partir de la date d’entrée en vigueur
+de la nouvelle convention portant révision.
 Art. 38
-Conformément à l’article 102 de la Charte des Nations Unies2, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
+Conformément à l’art. 102 de la Charte des Nations Unies2, la présente Convention
+sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de
+l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 Fait à Paris, ce vingt-troisième jour de novembre 1972, en deux exemplaires authentiques portant la signature du Président de la Conférence générale, réunie en sa
 dix-septième session, et du Directeur général de l’Organisation des Nations Unies
 pour l’éducation, la science et la culture, qui seront déposés dans les archives de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture, et dont
-les copies certifiées conformes seront remises à tous les Etats visés aux articles 31 et
-32 ainsi qu’à l’Organisation des Nations Unies.
+les copies certifiées conformes seront remises à tous les Etats visés aux art. 31 et 32
+ainsi qu’à l’Organisation des Nations Unies.
 
 Le Président de la Conférence générale:
 
@@ -550,7 +584,7 @@ RS 0.120
 
 Protection du patrimoine mondial culturel et naturel
 
-Champ d’application le 21 juin 20063
+Champ d’application le 26 avril 20103
 Etats parties
 
 Ratification
@@ -563,6 +597,7 @@ Afrique du Suda
 Albanie
 Algérie
 Allemagnea
+Andorre
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -582,7 +617,7 @@ Bhoutan
 Bolivie
 Bosnie et Herzégovine
 Botswana
-Brésil
+Brésila
 Bulgariea
 Burkina Faso
 Burundi
@@ -600,6 +635,7 @@ Macaoc
 10 juillet
 24 juin
 23 août
+3 janvier
 7 novembre
 1er novembre
 7 août
@@ -641,6 +677,7 @@ Entrée en vigueur
 1989
 1974
 1976
+1997
 1991
 1983
 1978
@@ -678,6 +715,7 @@ Entrée en vigueur
 10 octobre
 17 décembre
 23 novembre
+3 avril
 7 février
 1er février
 7 novembre
@@ -715,6 +753,7 @@ Entrée en vigueur
 1989
 1975
 1976
+1997
 1992
 1984
 1978
@@ -748,7 +787,7 @@ Entrée en vigueur
 1999
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+(http://www.dfae.admin.ch/traites).
 
 15
 
@@ -768,12 +807,14 @@ Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
 Danemarka
+Djibouti
 Dominique
 Egypte
 El Salvador
@@ -795,29 +836,30 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée équatoriale
 Guinée-Bissau
 Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
 Iles Marshall
 Inde
 Indonésie
-Iran
-Iraq
-Irlande
 
 13 août
 24 mai
 27 septembre
 10 décembre
 23 septembre
+21 juillet
 14 septembre
 23 août
 9 janvier
 6 juillet
 24 mars
 25 juillet
+30 août
 4 avril
 7 février
 8 octobre
@@ -839,17 +881,16 @@ Irlande
 13 août
 16 janvier
 18 mars
+10 mars
 28 janvier
 20 juin
 18 janvier
 8 juin
 15 juillet
+16 janvier
 24 avril
 14 novembre
 6 juillet
-26 février
-5 mars
-16 septembre
 
 16
 
@@ -860,12 +901,14 @@ Entrée en vigueur
 2000
 1987
 1974
+1998
 1988
 1977
 1981
 1992 S
 1981
 1979
+2007
 1995
 1974
 1991
@@ -887,29 +930,30 @@ Entrée en vigueur
 1998
 1979
 1979
-2006
+2010
+2006 A
 1977
 1980
 1979
 1985
+2009
 2002
 1977
 1989
-1975
-1974
-1991
 
 17 décembre
 24 août
 27 décembre
 10 mars
 17 décembre
+21 octobre
 14 décembre
 23 novembre
 9 avril
 8 octobre
 24 juin
 25 octobre
+30 novembre
 4 juillet
 17 décembre
 8 janvier
@@ -931,29 +975,30 @@ Entrée en vigueur
 13 novembre
 16 avril
 18 juin
+10 juin
 28 avril
 20 septembre
 18 avril
 8 septembre
 15 octobre
+16 avril
 24 juillet
 14 février
 6 octobre
-17 décembre
-17 décembre
-16 décembre
 
 1975
 1983
 2000
 1988
 1975
+1998
 1988
 1977
 1981
 1991
 1981
 1979
+2007
 1995
 1975
 1992
@@ -975,17 +1020,16 @@ Entrée en vigueur
 1998
 1979
 1979
+2010
 2006
 1977
 1980
 1979
 1985
+2009
 2002
 1978
 1989
-1975
-1975
-1991
 
 0.451.41
 
@@ -998,6 +1042,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iran
+Iraq
+Irlande
 Islande
 Israël
 Italie
@@ -1007,6 +1054,7 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
+Kiribati
 Koweït
 Laos
 Lesotho
@@ -1031,15 +1079,17 @@ Micronésie
 Moldovaa
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
 Népal
 Nicaragua
 Niger
-Nigéria
-Nioué
 
+26 février
+5 mars
+16 septembre
 19 décembre
 6 octobre
 23 juin
@@ -1049,6 +1099,7 @@ Nioué
 29 avril
 5 juin
 3 juillet
+12 mai
 6 juin
 20 mars
 25 novembre
@@ -1073,17 +1124,19 @@ Nioué
 23 septembre
 7 novembre
 2 février
+26 avril
 27 novembre
 29 avril
 6 avril
 20 juin
 17 décembre
 23 décembre
-23 octobre
-23 janvier
 
 Entrée en vigueur
 
+1975
+1974
+1991
 1995
 1999
 1978
@@ -1093,6 +1146,7 @@ Entrée en vigueur
 1994
 1991
 1995
+2000
 2002
 1987
 2003 A
@@ -1117,15 +1171,17 @@ Entrée en vigueur
 2002
 1978
 1990
+2007 S
 1982
 1994
 2000
 1978
 1979
 1974
-1974
-2001
 
+17 décembre
+17 décembre
+16 décembre
 19 mars
 6 janvier
 23 septembre
@@ -1135,6 +1191,7 @@ Entrée en vigueur
 29 juillet
 5 septembre
 3 octobre
+12 août
 6 septembre
 20 juin
 25 février
@@ -1159,15 +1216,17 @@ Entrée en vigueur
 23 décembre
 7 février
 2 mai
+3 juin
 27 février
 29 juillet
 6 juillet
 20 septembre
 17 mars
 17 décembre
-17 décembre
-23 avril
 
+1975
+1975
+1991
 1996
 2000
 1978
@@ -1177,6 +1236,7 @@ Entrée en vigueur
 1994
 1991
 1995
+2000
 2002
 1987
 2004
@@ -1201,112 +1261,86 @@ Entrée en vigueur
 2002
 1979
 1990
+2006
 1983
 1994
 2000
 1978
 1980
 1975
-1975
-2001
-
 17
 
 0.451.41
 
-Etats parties
-
 Protection de la nature et du paysage
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Norvège
-12 mai
+Nigéria
+Nioué
+Norvègea
 Nouvelle-Zélande
-22 novembre
-Iles Cook
-22 novembre
 Omana
-6 octobre
 Ouganda
-20 novembre
 Ouzbékistan
-13 janvier
 Pakistan
-23 juillet
 Palaos
-11 juin
 Panama
-3 mars
 Papouasie-Nouvelle-Guinée
-28 juillet
 Paraguay
-27 avril
 Pays-Bas
 Antilles néerlandaises
-26 août
 Aruba
-22 mars
 Pérou
-24 février
 Philippines
-19 septembre
 Pologne
-29 juin
 Portugal
-30 septembre
 Qatar
-12 septembre
 République centrafricaine
-22 décembre
 République dominicaine
-12 février
 République tchèque
-26 mars
 Roumanie
-16 mai
 Royaume-Uni
-29 mai
 Akrotiri et Dhekelia
-29 mai
 Anguilla
-29 mai
 Bermudes
-29 mai
 Gibraltar
-29 mai
 Ile de Man
-29 mai
 Iles Cayman
-29 mai
 Iles Falkland et dépendances
 (Géorgie du Sud et îles
 Sandwich du Sud)
-29 mai
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
-29 mai
 Iles Turques et Caïques
-29 mai
 Iles Vierges britanniques
-29 mai
-Jerseyd
-29 février
+Jersey
 Montserrat
-29 mai
-Sainte-Hélène et dépendances (Ascension et Tristan
-da Cunha)
-29 mai
+Sainte-Hélène et dépendances
+(Ascension et Tristan da
+Cunha)
 
-18
+23 octobre
+23 janvier
+12 mai
+22 novembre
+6 octobre
+20 novembre
+13 janvier
+23 juillet
+11 juin
+3 mars
+28 juillet
+27 avril
 
-Entrée en vigueur
-
+1974
+2001
 1977
-1984
 1984
 1981
 1987
@@ -1317,8 +1351,9 @@ Entrée en vigueur
 1997
 1988
 
+17 décembre
+23 avril
 12 août
-22 février
 22 février
 6 janvier
 20 février
@@ -1329,8 +1364,9 @@ Entrée en vigueur
 28 octobre
 27 juillet
 
+1975
+2001
 1977
-1985
 1985
 1982
 1988
@@ -1340,6 +1376,25 @@ Entrée en vigueur
 1978
 1997
 1988
+
+26 août
+22 mars
+24 février
+19 septembre
+29 juin
+30 septembre
+12 septembre
+22 décembre
+12 février
+26 mars
+16 mai
+29 mai
+29 mai
+29 mai
+29 mai
+29 mai
+29 mai
+29 mai
 
 1992
 1993
@@ -1398,11 +1453,19 @@ Entrée en vigueur
 1984
 1984
 
+29 mai
+
 1984
 
 29 août
 
 1984
+
+29 mai
+29 mai
+29 mai
+29 février
+29 mai
 
 1984
 1984
@@ -1422,11 +1485,17 @@ Entrée en vigueur
 1996
 1984
 
+29 mai
+
 1984
 
 29 août
 
 1984
+
+18
+
+Entrée en vigueur
 
 0.451.41
 
@@ -1440,77 +1509,81 @@ Déclaration de
 succession (S)
 
 Russie
-12 octobre
 Rwanda
-28 décembre
 Saint-Kitts-et-Nevis
-10 juillet
 Sainte-Lucie
-14 octobre
 Saint-Marin
-18 octobre
 Saint-Siègea
-7 octobre
-Saint-Vincent-et-les Grenadines 3 février
+Saint-Vincent-et-les Grenadines
 Salomon, Iles
-10 juin
 Samoa
-28 août
+Sao Tomé-et-Principe
 Sénégal
-13 février
-Serbie-et-Monténégro
-11 septembre
+Serbie
 Seychelles
-9 avril
 Sierra Leone
-7 janvier
 Slovaquie
-31 mars
 Slovénie
-5 novembre
 Soudan
-6 juin
 Sri Lanka
-6 juin
 Suède
-22 janvier
 Suisse
-17 septembre
 Suriname
-23 octobre
 Swaziland
-30 novembre
 Syrie
-14 août
 Tadjikistan
-28 août
 Tanzanie
-2 août
 Tchad
-23 juin
 Thaïlande
-17 septembre
 Togo
-15 avril
 Tonga
-3 juin
 Trinité-et-Tobago
-16 février
 Tunisie
-10 mars
 Turkménistan
-30 septembre
 Turquie
-16 mars
 Ukraine
-12 octobre
 Uruguay
-9 mars
 Vanuatu
-13 juin
 Venezuela
-30 octobre
 Vietnam
+
+12 octobre
+28 décembre
+10 juillet
+14 octobre
+18 octobre
+7 octobre
+3 février
+10 juin
+28 août
+25 juillet
+13 février
+11 septembre
+9 avril
+7 janvier
+31 mars
+5 novembre
+6 juin
+6 juin
+22 janvier
+17 septembre
+23 octobre
+30 novembre
+14 août
+28 août
+2 août
+23 juin
+17 septembre
+15 avril
+3 juin
+16 février
+10 mars
+30 septembre
+16 mars
+12 octobre
+9 mars
+13 juin
+30 octobre
 19 octobre
 
 Entrée en vigueur
@@ -1524,6 +1597,7 @@ Entrée en vigueur
 2003
 1992
 2001 A
+2006
 1976
 2001 S
 1980
@@ -1562,6 +1636,7 @@ Entrée en vigueur
 3 mai
 10 septembre
 28 novembre
+25 octobre
 13 mai
 27 avril
 9 juillet
@@ -1600,6 +1675,7 @@ Entrée en vigueur
 2003
 1992
 2001
+2006
 1976
 1992
 1980
@@ -1655,8 +1731,6 @@ b
 
 c
 
-d
-
 20
 
 Entrée en vigueur
@@ -1666,12 +1740,9 @@ Entrée en vigueur
 1982
 
 7 janvier
-4 septembre
-16 novembre
-
 1981
-1984
-1982
+4 septembre 1984
+16 novembre 1982
 
 Cet Etat partie ne se considère pas lié par les dispositions de l’art. 16 par. 1
 de la Convention.
@@ -1685,6 +1756,3 @@ d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 En vertu de la déclaration chinoise du 11 oct. 1999, la Convention est également
 applicable à la RAS Macao à partir du 20 déc. 1999.
-Le 8 fév. 1996, le Royaume-Uni déclare au directeur général de l’UNESCO que la
-convention s’applique également au Bailliage de Jersey. Selon l’art. 33 de la convention
-elle entre en vigueur pour le Bailliage de Jersey le 29 mai 1996.

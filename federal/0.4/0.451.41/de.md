@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt"
 lang: "de"
-version: "2006-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-de-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19752
 Schweizerische Ratifikationsurkunde hinterlegt am 17. September 1975
 In Kraft getreten für die Schweiz am 17. Dezember 1975
 
-(Stand am 15. August 2006)
+(Stand am 26. April 2010)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, die vom 17. Oktober bis 21. November 1972 in Paris zu
@@ -45,11 +45,10 @@ Bedeutung sind und daher als Bestandteil des Welterbes der ganzen Menschheit
 erhalten werden müssen;
 
 AS 1975 2223; BBl 1974 II 549
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 19. Juni 1975 (SR 451.41)
-1
 
 1
 
@@ -220,8 +219,8 @@ Kosten für derartige Massnahmen zu enthalten. In die Liste darf nur solches Kul
 bedroht ist, z. B. Gefahr des Untergangs durch beschleunigten Verfall, öffentliche
 oder private Grossvorhaben oder rasch vorangetriebene städtebauliche oder touristische Entwicklungsvorhaben; Zerstörung durch einen Wechsel in der Nutzung des
 Grundbesitzes oder im Eigentum daran; grössere Veränderungen aufgrund unbekannter Ursachen; Eigentumsaufgabe aus irgendwelchen Gründen; Ausbruch oder
-Gefahr eines bewaffneten Konflikts; Natur- und sonstige Katastrophen; Feuersbrünste, Erdbeben, Erdrutsche; Vulkanausbrüche, Veränderungen des Wasserspiegels,
-Überschwemmungen und Flutwellen. Das Komitee kann, wenn dies dringend notwendig ist, jederzeit eine neue Eintragung in die Liste des gefährdeten Erbes der
+Gefahr eines bewaffneten Konflikts; Natur- und sonstige Katastrophen; Feuersbrünste, Erdbeben, Erdrutsche; Vulkanausbrüche, Veränderungen des Wasserspiegels, Überschwemmungen und Flutwellen. Das Komitee kann, wenn dies dringend
+notwendig ist, jederzeit eine neue Eintragung in die Liste des gefährdeten Erbes der
 Welt vornehmen und diese Eintragung sofort bekannt machen.
 5. Das Komitee bestimmt die Massstäbe, nach denen Kultur- und Naturgut in eine
 der in den Absätzen 2 und 4 dieses Artikels bezeichneten Listen aufgenommen
@@ -536,10 +535,13 @@ Generalkonferenz und des Generaldirektors der Organisation der Vereinten Natione
 für Erziehung, Wissenschaft und Kultur versehen sind und im Archiv der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur hinterlegt
 werden; allen in den Artikeln 3 1 und 3 2 bezeichneten Staaten sowie den Vereinten
 Nationen werden beglaubigte Abschriften übermittelt.
+
 Der Präsident der Generalkonferenz:
-Toru Haguiwara
 
 Der Generaldirektor:
+
+Toru Haguiwara
+
 René Maheu
 
 15
@@ -548,13 +550,12 @@ René Maheu
 
 Natur- und Heimatschutz
 
-Geltungsbereich am 21. Juni 20064
+Geltungsbereich am 26. April 20104
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -562,8 +563,10 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Angola
 Antigua und Barbuda
+Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
@@ -580,7 +583,7 @@ Bhutan
 Bolivien
 Bosnien und Herzegowina
 Botsuana
-Brasilien
+Brasiliena
 Bulgariena
 Burkina Faso
 Burundi
@@ -588,13 +591,11 @@ Chile
 China
 Hongkongb
 Macauc
+Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemarka
 Deutschlanda
-Dominica
-Dominikanische Republik
-Ecuador
 
 20. März
 1979
@@ -604,8 +605,12 @@ Ecuador
 1989
 24. Juni
 1974
+3. Januar
+1997
 7. November 1991
 1. November 1983
+10. März
+2010
 23. August
 1978
 5. September 1993 N
@@ -620,13 +625,15 @@ Ecuador
 1983
 9. April
 2002
-12. Oktober 1988
+12. Oktober
+1988
 24. Juli
 1996
 6. November 1990
 14. Juni
 1982
-17. Oktober 2001
+17. Oktober
+2001
 4. Oktober
 1976
 12. Juli
@@ -646,6 +653,8 @@ Ecuador
 1997
 11. Oktober
 1999
+16. Januar
+2009
 23. August
 1977
 9. Januar
@@ -654,12 +663,6 @@ Ecuador
 1979
 23. August
 1976
-4. April
-1995
-12. Februar
-1985
-16. Juni
-1975
 
 20. Juni
 1979
@@ -667,10 +670,14 @@ Ecuador
 10. Oktober
 1989
 17. Dezember 1975
+3. April
+1997
 7. Februar
 1992
 1. Februar
 1984
+10. Juni
+2010
 23. November 1978
 21. Dezember 1991
 16. März
@@ -711,24 +718,21 @@ Ecuador
 1. Juli
 1997
 20. Dezember 1999
+16. April
+2009
 23. November 1977
 9. April
 1981
 25. Oktober
 1979
 23. November 1976
-4. Juli
-1995
-12. Mai
-1985
-17. Dezember 1975
 
 4
 
 16
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.451.41
 
@@ -738,11 +742,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -781,11 +788,15 @@ Kap Verdea
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+4. April
+1995
+12. Februar
+1985
+30. August
+2007
+16. Juni
+1975
 8. Oktober
 1991
 24. Oktober
@@ -817,7 +828,8 @@ Kongo (Brazzaville)
 1977
 18. Januar
 1980
-7. Oktober 1982 B
+7. Oktober
+1982 B
 8. Juni
 1979
 14. November 1977
@@ -829,14 +841,16 @@ Kongo (Brazzaville)
 1975
 16. September 1991
 19. Dezember 1995
-6. Oktober 1999
+6. Oktober
+1999
 23. Juni
 1978
 14. Juni
 1983
 30. Juni
 1992
-7. Oktober 1980
+7. Oktober
+1980
 5. Mai
 1975
 28. November 1991
@@ -850,98 +864,74 @@ Kongo (Brazzaville)
 12. September 1984 B
 5. Juni
 1991
-3. Juli
-1995
-24. Mai
-1983
-27. September 2000
-10. Dezember 1987
 
+4. Juli
+1995
+12. Mai
+1985
+30. November 2007
+17. Dezember 1975
 8. Januar
+1992
 24. Januar
-27. Januar
-21. Februar
-4. Juni
-17. Dezember
-30. März
-1. Oktober
-21. Dezember
-17. Dezember
-13. November
-17. Oktober
-16. April
-18. Juni
-28. April
-20. September
-18. April
-7. Januar
-8. September
-14. Februar
-6. Oktober
-17. Dezember
-17. Dezember
-16. Dezember
-19. März
-6. Januar
-23. September
-14. September
-30. September
-7. Januar
-17. Dezember
-28. Februar
-7. März
-23. Oktober
-28. Juli
-29. Juli
-12. Dezember
-5. September
-3. Oktober
-24. August
-27. Dezember
-10. März
-
-1992
 2002
+27. Januar
 1996
+21. Februar
 1991
+4. Juni
 1987
-1975
+17. Dezember 1975
+30. März
 1987
+1. Oktober
 1987
-1991
-1975
-1998
+21. Dezember 1991
+17. Dezember 1975
+13. November 1998
+17. Oktober
 1981
+16. April
 1979
+18. Juni
 1979
+28. April
 2006
-1977
+20. September 1977
+18. April
 1980
+7. Januar
 1983
-1979
+8. September 1979
+14. Februar
 1978
+6. Oktober
 1989
-1975
-1975
-1991
+17. Dezember 1975
+17. Dezember 1975
+16. Dezember 1991
+19. März
 1996
+6. Januar
 2000
-1978
-1983
-1992
+23. September 1978
+14. September 1983
+30. September 1992
+7. Januar
 1981
-1975
+17. Dezember 1975
+28. Februar
 1992
+7. März
 1983
+23. Oktober
 1976
+28. Juli
 1988
+29. Juli
 1994
-1984
-1991
-1995
-1983
-2000
-1988
+12. Dezember 1984
+5. September 1991
 
 17
 
@@ -953,12 +943,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -987,21 +982,25 @@ Mikronesien
 Moldaua
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
 Nepal
 Neuseelanda
-Cook-Inselna
 Nicaragua
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Niue
 
+3. Juli
+1995
+12. Mai
+2000
+24. Mai
+1983
+27. September 2000
+10. Dezember 1987
 23. September 1974
+21. Juli
+1998
 14. September 1988
 6. Juli
 1992 N
@@ -1018,7 +1017,8 @@ Niue
 1983
 28. März
 2002
-13. Oktober 1978
+13. Oktober
+1978
 31. März
 1992
 28. September 1983
@@ -1050,6 +1050,8 @@ Niue
 7. November 1978
 2. Februar
 1990
+26. April
+2007 N
 27. November 1982
 29. April
 1994
@@ -1058,107 +1060,85 @@ Niue
 20. Juni
 1978
 22. November 1984
-22. November 1984
 17. Dezember 1979
-26. August
-1992
-22. März
-1993
-26. August
-1992
-23. Dezember 1974
-23. Oktober
-1974
-23. Januar
-2001
 
-17. Dezember
-14. Dezember
+3. Oktober
+1995
+12. August
+2000
+24. August
+1983
+27. Dezember 2000
+10. März
+1988
+17. Dezember 1975
+21. Oktober
+1998
+14. Dezember 1988
 8. Oktober
+1991
 24. Juni
-6. September
+1981
+6. September 2002
 20. Juni
+1987
 25. Februar
+2004
 10. April
+1995
 3. Mai
+1983
 28. Juni
+2002
 13. Januar
+1979
 30. Juni
-28. Dezember
+1992
+28. Dezember 1983
 19. Oktober
+1983
 5. April
+1982
 7. März
+1989
 22. August
+1986
 5. Juli
+1977
 14. Januar
+1979
 28. Januar
+1976
 24. Juli
+2002
 2. Juni
-19. Dezember
-17. November
+1981
+19. Dezember 1995
+17. November 1991
 23. Mai
+1984
 22. Oktober
-23. Dezember
+2002
+23. Dezember 2002
 7. Februar
+1979
 2. Mai
+1990
+3. Juni
+2006
 27. Februar
+1983
 29. Juli
+1994
 6. Juli
-20. September
+2000
+20. September 1978
 22. Februar
-22. Februar
+1985
 17. März
-26. November
-16. Dezember
-26. November
-17. Dezember
-17. Dezember
-23. April
+1980
 
 18
-
-1975
-1988
-1991
-1981
-2002
-1987
-2004
-1995
-1983
-2002
-1979
-1992
-1983
-1983
-1982
-1989
-1986
-1977
-1979
-1976
-2002
-1981
-1995
-1991
-1984
-2002
-2002
-1979
-1990
-1983
-1994
-2000
-1978
-1985
-1985
-1980
-1992
-1992
-1992
-1975
-1975
-2001
 
 0.451.41
 
@@ -1168,12 +1148,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Norwegen
+Niederlande
+Aruba
+Niederländische Antillen
+Niger
+Nigeria
+Niue
+Norwegena
 Omana
 Österreich
 Pakistan
@@ -1188,13 +1173,11 @@ Portugal
 Ruanda
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
 San Marino
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1207,15 +1190,23 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrikaa
 Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
 
+26. August
+1992
+22. März
+1993
+26. August
+1992
+23. Dezember 1974
+23. Oktober
+1974
+23. Januar
+2001
 12. Mai
 1977
 6. Oktober
@@ -1242,12 +1233,6 @@ Thailand
 1990
 12. Oktober
 1988
-10. Juli
-1986
-14. Oktober
-1991
-3. Februar
-2003
 10. Juni
 1992
 4. Juni
@@ -1256,6 +1241,8 @@ Thailand
 2001 B
 18. Oktober
 1991
+25. Juli
+2006
 7. August
 1978
 22. Januar
@@ -1278,20 +1265,23 @@ Thailand
 6. Juni
 1980
 10. Juli
+1986
+14. Oktober
+1991
+3. Februar
+2003
+10. Juli
 1997
 6. Juni
 1974
-23. Oktober
-1997
-30. November 2005 B
-14. August
-1975
-28. August
-1992 N
-2. August
-1977
-17. September 1987
 
+26. November 1992
+16. Dezember 1992
+26. November 1992
+17. Dezember 1975
+17. Dezember 1975
+23. April
+2001
 12. August
 1977
 6. Januar
@@ -1318,17 +1308,13 @@ Thailand
 1990
 12. Januar
 1989
-10. Oktober
-1986
-14. Januar
-1992
-3. Mai
-2003
 10. September 1992
 4. September 1984
 28. November 2001
 18. Januar
 1992
+25. Oktober
+2006
 7. November 1978
 22. April
 1985
@@ -1350,16 +1336,14 @@ Thailand
 1982
 6. September 1980
 10. Oktober
+1986
+14. Januar
+1992
+3. Mai
+2003
+10. Oktober
 1997
 17. Dezember 1975
-23. Januar
-1998
-28. Februar
-2006
-17. Dezember 1975
-21. Dezember 1991
-2. November 1977
-17. Dezember 1987
 
 19
 
@@ -1371,11 +1355,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
 Togo
 Tonga
 Trinidad und Tobago
@@ -1412,8 +1401,17 @@ St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
 Turks- und Caicosinseln
-Vietnam
 
+23. Oktober
+1997
+30. November 2005 B
+14. August
+1975
+28. August
+1992 N
+2. August
+1977
+17. September 1987
 15. April
 1998
 3. Juni
@@ -1456,6 +1454,14 @@ Vietnam
 29. Mai
 1984
 
+23. Januar
+1998
+28. Februar
+2006
+17. Dezember 1975
+21. Dezember 1991
+2. November 1977
+17. Dezember 1987
 15. Juli
 1998
 3. September 2004
@@ -1532,19 +1538,15 @@ Vietnam
 
 29. Mai
 29. Mai
-19. Oktober
 
 1984
 1984
-1987
 
 29. August
 29. August
-19. Januar
 
 1984
 1984
-1988
 
 20
 
@@ -1556,18 +1558,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+19. Oktober
+1987
 22. Dezember 1980
 13. August
 1975
 
+19. Januar
+1988
 22. März
 1981
 17. Dezember 1975
@@ -1576,8 +1582,6 @@ a
 b
 
 c
-
-d
 
 Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des
 Übereink. nicht als gebunden.
@@ -1591,9 +1595,6 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bilde
 Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
 der chinesischen Erklärung vom 11. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
 auch in der SAR Macau anwendbar.
-Am 8. Febr. 1996 erklärt das Vereinigte Königreich dem Generaldirektor der UNESCO,
-dass das Übereink. auch für die Vogtei Jersey gilt. Gemäss Art. 33 des Übereink. tritt es
-am 29. Mai 1996 für die Vogtei Jersey in Kraft.
 
 21
 
