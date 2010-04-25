@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (avec prot. I à IV)"
 lang: "fr"
-version: "2009-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20090706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20090706-fr-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20100426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20100426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 19 mars 19821
 Instrument de ratification déposé par la Suisse le 20 août 1982
 Entrée en vigueur pour la Suisse le 2 décembre 1983
 
-(Etat le 6 juillet 2009)
+(Etat le 26
+
+avril 2010)
 
 Les Hautes Parties contractantes,
 Rappelant que tout Etat a le devoir, conformément à la Charte des Nations Unies2,
@@ -798,8 +800,7 @@ Voir RS 0.515.091.1
 
 Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
-Champ d’application de la convention et des protocoles
-le 6 juillet 20099
+Champ d’application le 26 avril 20109
 Etats parties
 
 Ratification
@@ -809,14 +810,14 @@ succession (S)
 
 Afrique du Sud
 Albanie
-Allemagne
+Allemagne**
 Arabie Saouditea
 Argentine*
 Australie
-Autriche
+Autriche**
 Bangladesh
 Bélarus
-Belgique
+Belgique**
 Bénina
 Bolivie
 Bosnie et Herzégovine
@@ -829,22 +830,21 @@ Canada*
 Cap-Vert
 Chilia
 Chine*
-Chypre*
+Chypre* **
 Colombie
 Corée (Sud)a b
 Costa Rica
 Croatie
 Cuba
-Danemark
+Danemark**
 Djibouti
 El Salvador
 Emirats arabes unisa
 Equateur
-Espagne
+Espagne**
 Etats-Unis* c
 Estoniea
-Finlande
-France*
+Finlande**
 
 13 septembre
 28 août
@@ -883,7 +883,6 @@ France*
 24 mars
 20 avril
 8 avril
-4 mars
 
 9
 
@@ -928,7 +927,6 @@ Entrée en vigueur
 1995
 2000 A
 1982
-1988
 
 13 mars
 28 février
@@ -967,7 +965,6 @@ Entrée en vigueur
 24 septembre
 20 octobre
 2 décembre
-4 septembre
 
 1996
 2003
@@ -1006,8 +1003,9 @@ Entrée en vigueur
 1995
 2000
 1983
-1988
 
+RO 1983 1515, 1986 827, 1989 291, 1990 1195, 2003 4419, 2005 4783, 2009 3875 et
+2010 2265.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1020,21 +1018,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+France* **
 Gabona
 Géorgie
-Grèce
+Grèce**
 Guatemala
 Guinée-Bissau
 Honduras
 Hongrie
 Inde
-Irlande
+Irlande**
 Islande
 Israël* b
 Italie*
 Jamaïquea
 Japon
 Jordaniea
+Kazakhstana
 Laos
 Lesotho
 Lettonie
@@ -1047,7 +1047,7 @@ Madagascar
 Maldivesa
 Mali
 Malte
-Marocd b
+Marocb d
 Maurice
 Mexique
 Moldova
@@ -1057,14 +1057,13 @@ Monténégro
 Nauru
 Nicaraguaa
 Niger
-Norvège
+Norvège**
 Nouvelle-Zélande
 Ouganda
 Ouzbékistan
 Pakistan
-Panama
-Paraguay
 
+4 mars
 1er octobre
 29 avril
 28 janvier
@@ -1080,6 +1079,7 @@ Paraguay
 25 septembre
 9 juin
 19 octobre
+8 juillet
 3 janvier
 6 septembre
 4 janvier
@@ -1107,13 +1107,12 @@ Paraguay
 14 novembre
 29 septembre
 1er avril
-26 mars
-22 septembre
 
 0.515.091
 
 Entrée en vigueur
 
+1988
 2007 A
 1996 A
 1992
@@ -1129,6 +1128,7 @@ Entrée en vigueur
 2008 A
 1982
 1995 A
+2009 A
 1983 A
 2000 A
 1993 A
@@ -1156,9 +1156,8 @@ Entrée en vigueur
 1995 A
 1997 A
 1985
-1997 A
-2004 A
 
+4 septembre
 1er avril
 29 octobre
 28 juillet
@@ -1174,6 +1173,7 @@ Entrée en vigueur
 25 mars
 2 décembre
 19 avril
+8 janvier
 2 décembre
 6 mars
 4 juillet
@@ -1201,9 +1201,8 @@ Entrée en vigueur
 14 mai
 29 mars
 1er octobre
-26 septembre
-22 mars
 
+1988
 2008
 1996
 1992
@@ -1219,6 +1218,7 @@ Entrée en vigueur
 2009
 1983
 1996
+2010
 1983
 2001
 1993
@@ -1246,8 +1246,6 @@ Entrée en vigueur
 1996
 1998
 1985
-1997
-2005
 19
 
 0.515.091
@@ -1261,25 +1259,28 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Pays-Bas*
+Panama
+Paraguay
+Pays-Bas* ** e
 Péroua
 Philippines
-Pologne
-Portugal
+Pologne**
+Portugal**
+Qatara
 République tchèque
 Roumanie*
-Royaume-Uni*
+Royaume-Uni* **
 Russie
 Saint-Siège*
-Sénégald a
+Sénégala d
 Serbie
 Seychelles
 Sierra Leonea
 Slovaquie
 Slovénie
-Sri Lankad a
-Suède
-Suisse
+Sri Lankaa d
+Suède**
+Suisse**
 Tadjikistan
 Togo
 Tunisie
@@ -1289,11 +1290,14 @@ Ukraine
 Uruguay
 Venezuela
 
+26 mars
+22 septembre
 18 juin
 3 juillet
 15 juillet
 2 juin
 4 avril
+16 novembre
 22 février
 26 juillet
 13 février
@@ -1318,21 +1322,26 @@ Venezuela
 19 avril
 
 *
+**
 
 a
 b
 c
 d
+e
 
 20
 
 Entrée en vigueur
 
+1997 A
+2004 A
 1987
 1997 A
 1996
 1983
 1997
+2009 A
 1993 S
 1995
 1995
@@ -1356,11 +1365,14 @@ Entrée en vigueur
 1994 A
 2005 A
 
+26 septembre
+22 mars
 18 décembre
 3 janvier
 15 janvier
 2 décembre
 4 octobre
+16 mai
 1er janvier
 26 janvier
 13 août
@@ -1384,11 +1396,14 @@ Entrée en vigueur
 6 avril
 19 octobre
 
+1997
+2005
 1987
 1998
 1997
 1983
 1997
+2010
 1993
 1996
 1995
@@ -1413,11 +1428,13 @@ Entrée en vigueur
 2005
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Cet Etat n’a pas consenti à être lié par le Protocole II.
 Cet Etat n’a pas consenti à être lié par le Protocole III.
 Cet Etat a accepté le Protocole III avec effet le 21 juillet 2009.
 Cet Etat n’a pas consenti à être lié par le Protocole I.
+Pour le Royaume en Europe.
