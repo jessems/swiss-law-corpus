@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (con Protocolli I-IV)"
 lang: "it"
-version: "2009-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20090706/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20090706-it-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20100426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20100426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 19 marzo 19822
 Istrumenti di ratificazione depositati dalla Svizzera il 20 agosto 1982
 Entrata in vigore per la Svizzera il 2 dicembre 1983
 
-(Stato 6 luglio 2009)
+(Stato 26 aprile 2010)
 
 Le Alte Parti contraenti,
 Ricordando che ogni Stato ha il dovere, in conformità della Carta delle Nazioni
@@ -49,13 +49,13 @@ Riconoscendo l’importanza di continuare a fare ogni sforzo sulla via del disar
 generale e completo, sotto controllo internazionale stretto ed efficace.
 Riaffermando la necessità di continuare la codificazione e lo sviluppo progressivo
 delle regole del diritto internazionale applicabili nei conflitti armati,
+RU 1983 1499; FF 1981 III 253
 1
-2
-3
-
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
+2
 RU 1983 1497
+3
 RS 0.120
 
 1
@@ -786,8 +786,7 @@ Il Prot. IV è pubblicato nella presente Raccolta con il numero RS 0.515.091.1.
 
 Prevenzione della guerra – Diritto e consuetudini della guerra – Neutralità
 
-Campo d’applicazione della convenzione e dei protocolli
-il 6 luglio 200910
+Campo d’applicazione il 26 aprile 201010
 Stati partecipanti
 
 Ratifica
@@ -799,10 +798,10 @@ Albania
 Arabia Sauditaa
 Argentina*
 Australia
-Austria
+Austria**
 Bangladesh
 Belarus
-Belgio
+Belgio**
 Benina
 Bolivia
 Bosnia e Erzegovina
@@ -816,20 +815,20 @@ Capo Verde
 Ceca, Repubblica
 Cilea
 Cina*
-Cipro*
+Cipro* **
 Colombia
 Corea (Sud) a b
 Costa Rica
 Croazia
 Cuba
-Danimarca
+Danimarca**
 Ecuador
 El Salvador
 Emirati Arabi Unitia
 Estoniaa
 Filippine
-Finlandia
-Francia*
+Finlandia**
+Francia* **
 Gabona
 Georgia
 
@@ -953,6 +952,8 @@ Entrata in vigore
 1° aprile
 29 ottobre
 
+Completa quelli in RU 1983 1515, 1986 827, 1989 291, 1990 1195, 2003 4419,
+2005 4783, 2009 3875 e 2010 2265.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1003,20 +1004,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Germania
+Germania**
 Giamaicaa
 Giappone
 Gibuti
 Giordaniaa
-Grecia
+Grecia**
 Guatemala
 Guinea-Bissau
 Honduras
 India
-Irlanda
+Irlanda**
 Islanda
 Israele*b
 Italia*
+Kazakistana
 Laos
 Lesotho
 Lettonia
@@ -1039,14 +1041,13 @@ Montenegro
 Nauru
 Nicaraguaa
 Niger
-Norvegia
+Norvegia**
 Nuova Zelanda
-Paesi Bassi*d
+Paesi Bassi* ** d
 Pakistan
 Panama
 Paraguay
 Perùa
-Polonia
 
 25 novembre
 25 settembre
@@ -1062,6 +1063,7 @@ Polonia
 22 agosto
 22 marzo
 20 gennaio
+8 luglio
 3 gennaio
 6 settembre
 4 gennaio
@@ -1091,7 +1093,6 @@ Polonia
 26 marzo
 22 settembre
 3 luglio
-2 giugno
 
 0.515.091
 
@@ -1111,6 +1112,7 @@ Entrata in vigore
 2008
 1995 A
 1995
+2009 A
 1983 A
 2000 A
 1993 A
@@ -1140,7 +1142,6 @@ Entrata in vigore
 1997 A
 2004 A
 1997 A
-1983
 
 25 maggio
 25 marzo
@@ -1156,6 +1157,7 @@ Entrata in vigore
 22 febbraio
 22 settembre
 20 luglio
+8 gennaio
 2 dicembre
 6 marzo
 4 luglio
@@ -1185,7 +1187,6 @@ Entrata in vigore
 26 settembre
 22 marzo
 3 gennaio
-2 dicembre
 
 1993
 2009
@@ -1201,6 +1202,7 @@ Entrata in vigore
 2009
 1995
 1995
+2010
 1983
 2001
 1993
@@ -1230,7 +1232,6 @@ Entrata in vigore
 1997
 2005
 1998
-1983
 19
 
 0.515.091
@@ -1244,8 +1245,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Portogallo
-Regno Unito*
+Polonia**
+Portogallo**
+Qatara
+Regno Unito* **
 Romania*
 Russia
 Santa Sede*
@@ -1255,12 +1258,12 @@ Serbia
 Sierra Leonea
 Slovacchia
 Slovenia
-Spagna
+Spagna**
 Sri Lankaa c
-Stati Uniti*
+Stati Uniti* b
 Sudafrica
-Svezia
-Svizzera
+Svezia**
+Svizzera**
 Tagikistan
 Togo
 Tunisia
@@ -1273,7 +1276,9 @@ Uruguay
 Uzbekistan
 Venezuela
 
+2 giugno
 4 aprile
+16 novembre
 13 febbraio
 26 luglio
 10 giugno
@@ -1303,17 +1308,21 @@ Venezuela
 19 aprile
 
 *
+**
 
 a
 b
 c
 d
+e
 
 20
 
 Entrata in vigore
 
+1983
 1997
+2009 A
 1995
 1995
 1982 A
@@ -1342,7 +1351,9 @@ Entrata in vigore
 1997 A
 2005 A
 
+2 dicembre
 4 ottobre
+16 maggio
 13 agosto
 26 gennaio
 2 dicembre
@@ -1371,7 +1382,21 @@ Entrata in vigore
 29 marzo
 19 ottobre
 
+Riserve e dichiarazioni
+Obiezioni
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in
+francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Questo Stato non si ritiene legato dal Prot. II.
+Questo Stato non si ritiene legato dal Prot. III.
+Questo Stato non si ritiene legato dal Prot. I.
+Al Regno in Europa.
+Questo Stato ha accettato il Prot. III con effetto dal 21 lug. 2009.
+
+1983
 1997
+2010
 1995
 1996
 1983
@@ -1399,12 +1424,3 @@ Entrata in vigore
 1995
 1998
 2005
-
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Questo Stato non si ritiene legato dal Protocollo II.
-Questo Stato non si ritiene legato dal Protocollo III.
-Questo Stato non si ritiene legato dal Protocollo I.
-Al Regno in Europa.
