@@ -4,8 +4,8 @@ sr: "0.515.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499"
 title: "Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (mit Prot. I-IV)"
 lang: "de"
-version: "2009-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20090706/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20090706-de-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1499_1499_1499/20100426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1499_1499_1499-20100426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. März 19822
 Schweizerische Ratifikationsurkunde hinterlegt am 20. August 1982
 In Kraft getreten für die Schweiz am 2. Dezember 1983
 
-(Stand am 6. Juli 2009)
+(Stand am 26. April 2010)
 
 Die Hohen Vertragsparteien,
 eingedenk dessen, dass jeder Staat im Einklang mit der Charta der Vereinten Nationen3 die Pflicht hat, in seinen internationalen Beziehungen jede gegen die Souveränität, die territoriale Unversehrtheit oder die politische Unabhängigkeit eines Staates
@@ -113,7 +113,7 @@ SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
 SR 0.518.521
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 Art. 4
 
@@ -210,7 +210,7 @@ Die Hohe Vertragspartei und das Organ können auch vereinbaren, die Verpflichtun
 SR 0.518.521
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 Art. 8
 
@@ -314,7 +314,7 @@ b)
 von jeder Hinterlegung einer Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde zu diesem Übereinkommen nach Artikel 4;
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
@@ -356,7 +356,7 @@ entdeckt werden können.
 8
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
@@ -410,10 +410,6 @@ Neutralisierung unter den zu dem betreffenden Zeitpunkt gegebenen Umständen ein
 
 bedeutet «zivile Objekte» alle Objekte, die keine militärischen Ziele im Sinne der Nummer 4 sind;
 
-6.
-
-bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
-
 Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
 
 9
@@ -422,8 +418,12 @@ Siehe jedoch die Fassung vom 3. Mai 1996 (SR 0.515.091.2).
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+6.
+
+bedeutet «Aufzeichnung» eine physische, verwaltungsmässige und technische Massnahme, die dazu bestimmt ist, zum Zweck der Registrierung in
 den amtlichen Unterlagen alle verfügbaren Informationen zur Erleichterung
 der Auffindung von Minenfeldern, Minen und Sprengfallen zu erlangen.
+
 Art. 3
 
 Allgemeine Beschränkungen des Einsatzes von Minen, Sprengfallen
@@ -472,6 +472,9 @@ Minen sind, von Sprengfallen und anderen Vorrichtungen
 in bevölkerten Gebieten
 
 1. Dieser Artikel findet Anwendung auf
+
+10
+
 a)
 
 Minen, die keine fernverlegten Minen sind,
@@ -484,17 +487,13 @@ c)
 
 andere Vorrichtungen.
 
-2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
-Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich kon-
-
-10
-
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
-zentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
+2. Es ist verboten, die Waffen, auf die dieser Artikel Anwendung findet, in einer
+Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen ähnlich konzentriert sind, einzusetzen, in denen eine Kampfhandlung zwischen Landstreitkräften nicht stattfindet oder nicht unmittelbar bevorzustehen scheint, es sei denn,
 a)
 
 sie werden an oder in unmittelbarer Nähe von militärischen Zielen, die einer
@@ -548,14 +547,13 @@ verbunden sind mit
 i) international anerkannten Schutz verleihenden Kennzeichen, Abzeichen
 oder Signalen;
 ii) Kranken, Verwundeten oder Toten;
-iii) Beerdigungsstätten, Krematorien oder Gräbern;
-
 11
 
 0.515.091
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
+iii) Beerdigungsstätten, Krematorien oder Gräbern;
 iv) Sanitätseinrichtungen, medizinischem Gerät, medizinischen Versorgungsgütern oder Sanitätstransporten;
 v) Kinderspielzeug oder anderen beweglichen Gegenständen oder Erzeugnissen, die eigens für die Ernährung, Gesundheit, Hygiene, Bekleidung
 oder Erziehung von Kindern bestimmt sind;
@@ -603,7 +601,7 @@ Minen und Sprengfallen im Hoheitsgebiet der gegnerischen Partei zur
 Verfügung zu stellen;
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
@@ -690,7 +688,7 @@ Sprengfallen enthalten, festgestellt werden können.
 14
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
@@ -768,7 +766,7 @@ zu decken, zu verbergen oder zu tarnen, oder dass sie selbst militärische Ziele
 16
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 0.515.091
 
@@ -785,8 +783,7 @@ Siehe SR 0.515.091.1
 
 Kriegsverhütung. Gesetze und Gebräuche des Krieges. Neutralität
 
-Geltungsbereich des Übereinkommens und der Protokolle
-am 6. Juli 200910
+Geltungsbereich am 26. April 201010
 Vertragsstaaten
 
 Ratifikation
@@ -800,7 +797,7 @@ Argentinien*
 Australien
 Bangladesch
 Belarus
-Belgien
+Belgien**
 Beninb
 Bolivien
 Bosnien und Herzegowina
@@ -810,23 +807,23 @@ Burkina Faso
 Chileb
 China*
 Costa Rica
-Dänemark
-Deutschland
+Dänemark**
+Deutschland**
 Dschibuti
 Ecuador
 El Salvador
 Estlandb
-Finnland
-Frankreich*
+Finnland**
+Frankreich* **
 Gabunb
 Georgien
-Griechenland
+Griechenland**
 Guatemala
 Guinea-Bissau
 Heiliger Stuhl*
 Honduras
 Indien
-Irland
+Irland**
 Island
 Israel* c
 Italien*
@@ -972,13 +969,13 @@ Jordanienb
 
 18
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1983 1515, 1986 827, 1989 291, 1990 1195, 2003 4419, 2005 4783, 2009 3875 und
+2010 2265. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.515.091
 
 Verbot oder Beschränkung des Einsatzes bestimmter
-konventioneller Waffen – Übereink.
+konventioneller Waffen. Übereink.
 
 Vertragsstaaten
 
@@ -992,6 +989,8 @@ Kambodscha
 Kamerun
 Kanada*
 Kap Verde
+Kasachstanb
+Katarb
 Kolumbien
 Korea (Süd-)b c
 Kroatien
@@ -1018,19 +1017,17 @@ Montenegro
 Nauru
 Neuseeland
 Nicaraguab
-Niederlande* d
+Niederlande* ** d
 Niger
-Norwegen
-Österreich
+Norwegen**
+Österreich**
 Pakistan
 Panama
 Paraguay
 Perub
 Philippinen
-Polen
-Portugal
-Rumänien*
-Russland
+Polen**
+Portugal**
 
 25. März
 1997 B
@@ -1038,6 +1035,9 @@ Russland
 24. Juni
 1994
 16. September 1997 B
+8. Juli
+2009 B
+16. November 2009 B
 6. März
 2000 B
 9. Mai
@@ -1050,7 +1050,7 @@ Russland
 6. September 2000 B
 4. Januar
 1993 B
-16. September 2005
+16. September 2005 B
 16. August
 1989
 3. Juni
@@ -1102,10 +1102,6 @@ Russland
 1983
 4. April
 1997
-26. Juli
-1995
-10. Juni
-1982
 
 25. September 1997
 7. Juni
@@ -1113,6 +1109,10 @@ Russland
 24. Dezember 1994
 16. März
 1998
+8. Januar
+2010
+16. Mai
+2010
 6. September 2000
 9. November 2001
 8. Oktober
@@ -1169,9 +1169,6 @@ Russland
 2. Dezember 1983
 4. Oktober
 1997
-26. Januar
-1996
-2. Dezember 1983
 19
 
 0.515.091
@@ -1186,16 +1183,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Rumänien*
+Russland
 Saudi-Arabienb
-Schweden
-Schweiz
+Schweden**
+Schweiz**
 Senegala b
 Serbien
 Seychellen
 Sierra Leoneb
 Slowakei
 Slowenien
-Spanien
+Spanien**
 Sri Lankaa b
 Südafrika
 Tadschikistan
@@ -1211,10 +1210,14 @@ Uruguay
 Usbekistan
 Venezuela
 Vereinigte Arabische Emirateb
-Vereinigte Staaten*
-Vereinigtes Königreich*
-Zypern*
+Vereinigte Staaten* e
+Vereinigtes Königreich* **
+Zypern* **
 
+26. Juli
+1995
+10. Juni
+1982
 7. Dezember 2007 B
 7. Juli
 1982
@@ -1262,6 +1265,9 @@ Zypern*
 1995
 12. Dezember 1988 B
 
+26. Januar
+1996
+2. Dezember 1983
 7. Juni
 2008
 2. Dezember 1983
@@ -1311,23 +1317,27 @@ Zypern*
 1989
 
 *
+**
 
 a
 b
 c
 d
+e
 
 20
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll I gebunden zu sein,
 nicht gegeben.
 Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll II gebunden zu sein,
 nicht gegeben.
 Dieser Vertragsstaat hat seine Zustimmung, durch Protokoll III gebunden zu sein,
 nicht gegeben.
-Für das Königreich in Europa
+Für das Königreich in Europa.
+Dieser Staat hat das Protokoll III mit Wirkung am 21. Juli 2009 angenommen.
