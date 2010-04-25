@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale"
 lang: "it"
-version: "2006-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-it-pdf-a.pdf"
+version: "2010-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20100426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20100426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato il 17 settembre 1975
 Entrata in vigore per la Svizzera il 17 dicembre 1975
 
-(Stato 15 agosto 2006)
+(Stato 26 aprile 2010)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, riunita a Parigi dal 17 ottobre al 21 novembre 1972 in diciassettesima sessione,
@@ -52,7 +52,7 @@ RU 1975 2223; FF 1974 II 541
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Art. 1 cpv. 1 del DF del 19 giu. 1975 (RS 451.41).
+Art. 1 cpv. 1 del DF del 19 giu. 1975 (RU 1975 2221).
 
 1
 
@@ -164,14 +164,15 @@ Art. 6
 culturale e naturale di cui agli articoli 1 e 2 e impregiudicati i diritti reali previsti dalla
 legislazione nazionale su detto patrimonio, gli Stati partecipi della presente Convenzione riconoscono che esso costituisce un patrimonio universale alla cui protezione
 l’intera comunità internazionale ha il dovere di cooperare.
-2. Conseguentemente, gli Stati partecipi della presente Convenzione, conformemente
-alle disposizioni della medesima, s’impegnano a prestare il proprio concorso
+
 3
 
 0.451.41
 
 Protezione della natura e del paesaggio
 
+2. Conseguentemente, gli Stati partecipi della presente Convenzione, conformemente
+alle disposizioni della medesima, s’impegnano a prestare il proprio concorso
 all’identificazione, protezione, conservazione e valorizzazione del patrimonio culturale e naturale di cui ai paragrafi 2 e 4 dell’articolo 11 sempre che lo Stato sul cui
 territorio è situato questo patrimonio lo richieda.
 3. Ciascuno Stato partecipe alla presente Convenzione si impegna ad astenersi deliberatamente da ogni provvedimento atto a danneggiare direttamente o indirettamente
@@ -189,11 +190,10 @@ Art. 8
 cultura è istituito un Comitato intergovernativo per la protezione del patrimonio
 culturale e naturale di valore universale eccezionale denominato «Comitato del
 patrimonio mondiale». Esso è composto di 15 Stati partecipi della presente Convenzione, eletti dagli Stati partecipi della presente Convenzione riuniti in assemblea
-generale nel corso di sessioni ordinarie della Conferenza generale
-dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura. Il
-numero degli Stati membri del Comitato sarà portato a 21 a contare dalla sessione
-ordinaria della Conferenza generale successiva all’entrata in vigore della presente
-Convenzione per almeno 40 Stati.
+generale nel corso di sessioni ordinarie della Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura. Il numero
+degli Stati membri del Comitato sarà portato a 21 a contare dalla sessione ordinaria
+della Conferenza generale successiva all’entrata in vigore della presente Convenzione
+per almeno 40 Stati.
 2. L’elezione dei membri del Comitato deve garantire una rappresentanza equa delle
 differenti regioni e culture del mondo.
 3. Assistono alle sedute del Comitato con voce consultiva un rappresentante del
@@ -289,8 +289,6 @@ permesso d’accertare che quest’ultime meritano d’essere proseguite.
 3. Il Comitato decide circa il seguito da dare a queste domande, determina
 all’occorrenza la natura e l’entità del suo aiuto e autorizza la conclusione in suo nome
 degli accordi necessari con il governo interessato.
-4. Il Comitato stabilisce un ordine di priorità d’intervento. Esso lo fa tenendo conto
-dell’importanza rispettiva dei beni da tutelare per il patrimonio mondiale, culturale e
 
 6
 
@@ -298,6 +296,8 @@ Protezione del patrimonio mondiale culturale e naturale
 
 0.451.41
 
+4. Il Comitato stabilisce un ordine di priorità d’intervento. Esso lo fa tenendo conto
+dell’importanza rispettiva dei beni da tutelare per il patrimonio mondiale, culturale e
 naturale, della necessità di garantire l’assistenza internazionale ai beni più rappresentativi della natura o del genio e della storia dei popoli del mondo e dell’urgenza dei
 lavori da intraprendere, dell’importanza delle risorse degli Stati sul cui territorio si
 trovano i beni minacciati e in particolare della misura in cui essi potrebbero garantire
@@ -310,8 +310,9 @@ tutti i provvedimenti utili a tal fine.
 7. Il Comitato coopera con le organizzazioni internazionali e nazionali, governative e
 non governative, con scopi. analoghi a quelli della presente Convenzione. Per l’attuazione dei suoi programmi e l’esecuzione dei suoi progetti, il Comitato può fare
 appello a queste organizzazioni, segnatamente al Centro internazionale di studi per la
-conservazione e il restauro dei beni culturali (Centro di Roma), al Consiglio internazionale dei monumenti e dei siti (ICOMOS) e all’Unione internazionale per la conservazione della natura e delle risorse naturali (UICN), come anche ad altri organismi
-pubblici o privati e a persone private.
+conservazione e il restauro dei beni culturali (Centro di Roma), al Consiglio internazionale dei monumenti e dei siti (ICOMOS) e all’Unione internazionale per la
+conservazione della natura e delle risorse naturali (UICN), come anche ad altri
+organismi pubblici o privati e a persone private.
 8. Le decisioni del Comitato sono prese alla maggioranza dei due terzi dei membri
 presenti e votanti. Il quorum è costituito dalla maggioranza dei membri del Comitato.
 Art. 14
@@ -321,29 +322,29 @@ scienza e la cultura.
 2. Il Direttore generale dell’Organizzazione delle Nazione Unite per l’educazione, la
 scienza e la cultura, impiegando il più possibile i servizi del Centro internazionale di
 studi per la conservazione e il restauro dei beni culturali (Centro di Roma), del
-Consiglio internazionale dei monumenti dei siti (ICOMOS) e dell’Unione internazionale per la protezione della natura e delle risorse naturali (UICN), nei campi delle
-loro competenze e possibilità rispettive, prepara la documentazione e l’ordine del
-giorno delle riunioni del Comitato e garantisce l’esecuzione delle costei decisioni.
+Consiglio internazionale dei monumenti dei siti (ICOMOS) e dell’Unione internazionale per la protezione della natura e delle risorse naturali (UICN), nei campi
+delle loro competenze e possibilità rispettive, prepara la documentazione e l’ordine
+del giorno delle riunioni del Comitato e garantisce l’esecuzione delle costei decisioni.
 
 IV. Fondo per la protezione del patrimonio
 mondiale, culturale e naturale
 Art. 15
 1. È istituito un fondo per la protezione del patrimonio mondiale, culturale e naturale
 di valore universale eccezionale, denominato «Fondo del patrimonio mondiale».
-2. Il Fondo è costituito di fondi di deposito, conformemente alle disposizioni del
-regolamento finanziario dell’Organizzazione delle Nazioni Unite per l’educazione, la
-scienza e la cultura.
+
 7
 
 0.451.41
 
 Protezione della natura e del paesaggio
 
+2. Il Fondo è costituito di fondi di deposito, conformemente alle disposizioni del
+regolamento finanziario dell’Organizzazione delle Nazioni Unite per l’educazione, la
+scienza e la cultura.
 3. Le risorse del Fondo sono costituite da:
 a.
 
-i contributi obbligatori e i contributi volontari degli Stati partecipi della
-presente Convenzione;
+i contributi obbligatori e i contributi volontari degli Stati partecipi della presente Convenzione;
 
 b.
 
@@ -387,10 +388,6 @@ cultura.
 2. Tuttavia, ogni Stato di cui all’articolo 31 o all’articolo 32 della presente Convenzione può, al momento del deposito degli strumenti di ratificazione, accettazione o
 adesione, dichiarare che non sarà vincolato dalle disposizioni del paragrafo 1 del
 presente articolo.
-3. Lo Stato partecipe della Convenzione che ha fatto la dichiarazione prevista nel
-paragrafo 2 del presente articolo può in ogni momento ritirarla mediante notificazione
-al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
-scienza e la cultura. Tuttavia, il ritiro della dichiarazione ha effetto sul contributo
 
 8
 
@@ -398,13 +395,18 @@ Protezione del patrimonio mondiale culturale e naturale
 
 0.451.41
 
+3. Lo Stato partecipe della Convenzione che ha fatto la dichiarazione prevista nel
+paragrafo 2 del presente articolo può in ogni momento ritirarla mediante notificazione
+al Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
+scienza e la cultura. Tuttavia, il ritiro della dichiarazione ha effetto sul contributo
 obbligatorio di questo Stato soltanto a contare dalla data dell’assemblea generale
 successiva degli Stati partecipi della Convenzione.
 4. Affinché il Comitato sia in grado di prevedere efficacemente le proprie operazioni,
 i contributi degli Stati partecipi della presente Convenzione che hanno fatto la
 dichiarazione prevista nel paragrafo 2 del presente articolo devono essere pagati
 periodicamente, almeno ogni due anni, e non dovrebbero essere inferiori ai contributi
-ch’essi avrebbero dovuto pagare se fossero stati vincolati dalle disposizioni del paragrafo 1 del presente articolo.
+ch’essi avrebbero dovuto pagare se fossero stati vincolati dalle disposizioni del
+paragrafo 1 del presente articolo.
 5. Ogni Stato partecipe della Convenzione in mora nel pagamento del proprio contributo obbligatorio o volontario per quanto concerne l’anno in corso e l’anno civile
 immediatamente precedente non è eleggibile al Comitato del patrimonio mondiale,
 fermo restando che questa disposizione non s’applica alla prima elezione. Il mandato
@@ -426,10 +428,6 @@ Ogni Stato partecipe della presente Convenzione può domandare un’assistenza
 internazionale in favore di beni del patrimonio culturale o naturale di valore universale eccezionale situati sul suo territorio. Deve allegare alla domanda gli elementi
 d’informazione e i documenti previsti nell’articolo 21 di cui dispone e di cui il
 Comitato ha bisogno per decidere.
-Art. 20
-Riservate le disposizioni del paragrafo 2 dell’articolo 13, del capoverso c dell’articolo
-22 e dell’articolo 23, l’assistenza internazionale prevista dalla presente Convenzione
-può essere connessa soltanto a beni del patrimonio culturale e naturale che il Comitato
 
 9
 
@@ -437,6 +435,10 @@ può essere connessa soltanto a beni del patrimonio culturale e naturale che il 
 
 Protezione della natura e del paesaggio
 
+Art. 20
+Riservate le disposizioni del paragrafo 2 dell’articolo 13, del capoverso c dell’articolo
+22 e dell’articolo 23, l’assistenza internazionale prevista dalla presente Convenzione
+può essere connessa soltanto a beni del patrimonio culturale e naturale che il Comitato
 del patrimonio mondiale ha deciso o decide di far iscrivere in un elenco di cui ai
 paragrafi 2 e 4 dell’articolo 11.
 Art. 21
@@ -453,6 +455,9 @@ necessari.
 Art. 22
 L’assistenza accordata dal Comitato del patrimonio mondiale può assumere le forme
 seguenti:
+
+10
+
 a.
 
 studi sui problemi artistici, scientifici e tecnici posti dalla protezione, conservazione, valorizzazione e rianimazione del patrimonio culturale e naturale,
@@ -482,17 +487,14 @@ f.
 
 concessione, in casi eccezionali e specialmente motivati, di sussidi non rimborsabili.
 
-Art. 23
-Il Comitato del patrimonio mondiale può parimente prestare un’assistenza internazionale a centri nazionali o regionali di formazione di specialisti di tutti i livelli nel
-campo dell’identificazione, protezione, conservazione, valorizzazione e rianimazione
-del patrimonio culturale e naturale.
-
-10
-
 Protezione del patrimonio mondiale culturale e naturale
 
 0.451.41
 
+Art. 23
+Il Comitato del patrimonio mondiale può parimente prestare un’assistenza internazionale a centri nazionali o regionali di formazione di specialisti di tutti i livelli nel
+campo dell’identificazione, protezione, conservazione, valorizzazione e rianimazione
+del patrimonio culturale e naturale.
 Art. 24
 Un’assistenza internazionale assai importante può essere concessa soltanto dopo uno
 studio scientifico, economico e tecnico particolareggiato. Questo studio deve fare
@@ -518,15 +520,17 @@ il rispetto e l’attaccamento dei loro popoli al patrimonio culturale e natural
 negli articoli 1 e 2 della Convenzione.
 2. Essi si impegnano a informare ampiamente il pubblico sulle minacce incombenti
 su questo patrimonio e sulle attività intraprese in applicazione della presente Convenzione.
-Art. 28
-Gli Stati partecipi della presente Convenzione che ricevono una assistenza internazionale in applicazione della Convenzione prendono i provvedimenti necessari per far
-conoscere l’importanza dei beni oggetto di questa assistenza e la portata di quest’ultima.
 
 11
 
 0.451.41
 
 Protezione della natura e del paesaggio
+
+Art. 28
+Gli Stati partecipi della presente Convenzione che ricevono una assistenza internazionale in applicazione della Convenzione prendono i provvedimenti necessari per
+far conoscere l’importanza dei beni oggetto di questa assistenza e la portata di
+quest’ultima.
 
 VII. Rapporti
 Art. 29
@@ -553,17 +557,16 @@ invitato ad aderirvi dalla Conferenza generale dell’Organizzazione.
 2. L’adesione avviene mediante il deposito di uno strumento d’adesione presso il
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura.
-Art. 33
-La presente Convenzione entra in vigore 3 mesi dopo la data del deposito del ventesimo strumento di ratificazione, accettazione o adesione ma soltanto riguardo agli
-Stati che avranno depositato i propri strumenti rispettivi di ratificazione, accettazione
-o adesione à questa data o anteriormente. Per ogni altro Stato, essa entra in vigore 3
-
 12
 
 Protezione del patrimonio mondiale culturale e naturale
 
 0.451.41
 
+Art. 33
+La presente Convenzione entra in vigore 3 mesi dopo la data del deposito del ventesimo strumento di ratificazione, accettazione o adesione ma soltanto riguardo agli
+Stati che avranno depositato i propri strumenti rispettivi di ratificazione, accettazione
+o adesione à questa data o anteriormente. Per ogni altro Stato, essa entra in vigore 3
 mesi dopo il deposito del rispettivo strumento di ratificazione, accettazione o adesione.
 Art. 34
 Le seguenti disposizioni si applicano agli Stati partecipi della presente Convenzione a
@@ -595,13 +598,6 @@ scienza e la cultura informa gli Stati membri dell’Organizzazione, gli Stati n
 membri di cui all’articolo 32, come anche l’Organizzazione delle Nazioni Unite del
 deposito di tutti gli strumenti di ratificazione, accettazione o adesione menzionati
 negli articoli 31 e 32, come anche delle disdette previste nell’articolo 35.
-Art. 37
-1. La presente Convenzione può essere riveduta dalla Conferenza generale
-dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
-Tuttavia, la revisione vincolerà soltanto gli Stati che diverranno partecipi della
-Convenzione di revisione.
-2. Nel caso in cui la Conferenza generale accettasse una nuova convenzione di revisione totale o parziale della presente Convenzione e salvo che la nuova convenzione
-non disponga altrimenti, la presente Convenzione cesserebbe d’essere aperta alla
 
 13
 
@@ -609,6 +605,13 @@ non disponga altrimenti, la presente Convenzione cesserebbe d’essere aperta al
 
 Protezione della natura e del paesaggio
 
+Art. 37
+1. La presente Convenzione può essere riveduta dalla Conferenza generale
+dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura.
+Tuttavia, la revisione vincolerà soltanto gli Stati che diverranno partecipi della
+Convenzione di revisione.
+2. Nel caso in cui la Conferenza generale accettasse una nuova convenzione di revisione totale o parziale della presente Convenzione e salvo che la nuova convenzione
+non disponga altrimenti, la presente Convenzione cesserebbe d’essere aperta alla
 ratificazione, accettazione o adesione a contare dalla data dell’entrata in vigore della
 nuova convenzione di revisione.
 Art. 38
@@ -641,7 +644,7 @@ RS 0.120
 
 Protezione del patrimonio mondiale culturale e naturale
 
-Campo d'applicazione il 21 giugno 20064
+Campo d’applicazione il 26 aprile 20104
 Stati partecipanti
 
 Ratifica
@@ -652,6 +655,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria
+Andorra
 Angola
 Antigua e Barbuda
 Arabia Saudita
@@ -671,7 +675,7 @@ Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
-Brasile
+Brasilea
 Bulgariaa
 Burkina Faso
 Burundi
@@ -679,15 +683,17 @@ Cambogia
 Camerun
 Canada
 Capo Verdea
+Ceca, Repubblica
 Ciad
 Cile
-Cina
+Cina*
 Hong Kongb
 Macaoc
 
 20 marzo
 10 luglio
 24 giugno
+3 gennaio
 7 novembre
 1° novembre
 7 agosto
@@ -715,6 +721,7 @@ Macaoc
 7 dicembre
 23 luglio
 28 aprile
+26 marzo
 23 giugno
 20 febbraio
 12 dicembre
@@ -728,6 +735,7 @@ Entrata in vigore
 1979
 1989
 1974
+1997
 1991
 1983
 1978
@@ -755,6 +763,7 @@ Entrata in vigore
 1982
 1976
 1988
+1993 S
 1999
 1980
 1985
@@ -764,6 +773,7 @@ Entrata in vigore
 20 giugno
 10 ottobre
 17 dicembre
+3 aprile
 7 febbraio
 1° febbraio
 7 novembre
@@ -791,6 +801,7 @@ Entrata in vigore
 7 marzo
 23 ottobre
 28 luglio
+1° gennaio
 23 settembre
 20 maggio
 12 marzo
@@ -800,6 +811,7 @@ Entrata in vigore
 1979
 1989
 1975
+1997
 1992
 1984
 1978
@@ -827,14 +839,15 @@ Entrata in vigore
 1983
 1976
 1988
+1993
 1999
 1980
 1986
 1997
 1999
 
-Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 15
 
@@ -854,6 +867,7 @@ Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
+Corea (Nord)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
@@ -861,6 +875,7 @@ Croazia
 Cuba
 Danimarcaa
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -879,23 +894,24 @@ Germaniaa
 Ghana
 Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
 Guinea
+Guinea equatoriale
 Guinea-Bissau
 Guyana
 Haiti
 Honduras
-India
-Indonesia
 
 13 agosto
 24 maggio
 27 settembre
 10 dicembre
 23 settembre
+21 luglio
 14 settembre
 23 agosto
 9 gennaio
@@ -903,6 +919,7 @@ Indonesia
 24 marzo
 25 luglio
 4 aprile
+12 febbraio
 16 giugno
 7 febbraio
 8 ottobre
@@ -921,17 +938,17 @@ Indonesia
 4 luglio
 14 giugno
 30 giugno
+30 agosto
 5 maggio
 17 luglio
 13 agosto
 16 gennaio
 18 marzo
+10 marzo
 28 gennaio
 20 giugno
 18 gennaio
 8 giugno
-14 novembre
-6 luglio
 
 16
 
@@ -942,6 +959,7 @@ Entrata in vigore
 2000
 1987
 1974
+1998
 1988
 1977
 1981
@@ -949,6 +967,7 @@ Entrata in vigore
 1981
 1979
 1995
+1985
 1975
 1974
 1991
@@ -967,23 +986,24 @@ Entrata in vigore
 1975
 1983
 1992
+2007
 1975
 1981
 1998
 1979
 1979
+2010
 2006 A
 1977
 1980
 1979
-1977
-1989
 
 17 dicembre
 24 agosto
 27 dicembre
 10 marzo
 17 dicembre
+21 ottobre
 14 dicembre
 23 novembre
 9 aprile
@@ -991,6 +1011,7 @@ Entrata in vigore
 24 giugno
 25 ottobre
 4 luglio
+12 maggio
 17 dicembre
 17 dicembre
 8 gennaio
@@ -1009,23 +1030,24 @@ Entrata in vigore
 17 dicembre
 14 settembre
 30 settembre
+30 novembre
 17 dicembre
 17 ottobre
 13 novembre
 16 aprile
 18 giugno
+10 giugno
 28 aprile
 20 settembre
 18 aprile
 8 settembre
-14 febbraio
-6 ottobre
 
 1975
 1983
 2000
 1988
 1975
+1998
 1988
 1977
 1981
@@ -1033,6 +1055,7 @@ Entrata in vigore
 1981
 1979
 1995
+1985
 1975
 1975
 1992
@@ -1051,17 +1074,17 @@ Entrata in vigore
 1975
 1983
 1992
+2007
 1975
 1981
 1998
 1979
 1979
+2010
 2006
 1977
 1980
 1979
-1978
-1989
 
 0.451.41
 
@@ -1074,16 +1097,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+India
+Indonesia
 Iran
 Iraq
 Irlanda
 Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia
-Kazakistan
+Kazakstan
 Kenya
 Kirghizistan
+Kiribati
 Kuwait
 Laos
 Lesotho
@@ -1108,24 +1135,24 @@ Micronesia
 Moldovaa
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
-Namibia
-Nepal
-Nicaragua
-Niger
-Nigeria
 
+14 novembre
+6 luglio
 26 febbraio
 5 marzo
 16 settembre
 19 dicembre
+16 gennaio
 24 aprile
 6 ottobre
 23 giugno
 29 aprile
 5 giugno
 3 luglio
+12 maggio
 6 giugno
 20 marzo
 25 novembre
@@ -1150,26 +1177,26 @@ Nigeria
 23 settembre
 7 novembre
 2 febbraio
+26 aprile
 27 novembre
 29 aprile
-6 aprile
-20 giugno
-17 dicembre
-23 dicembre
-23 ottobre
 
 Entrata in vigore
 
+1977
+1989
 1975
 1974
 1991
 1995
+2009
 2002
 1999
 1978
 1994
 1991
 1995
+2000
 2002
 1987
 2003 A
@@ -1194,24 +1221,24 @@ Entrata in vigore
 2002
 1978
 1990
+2007 S
 1982
 1994
-2000
-1978
-1979
-1974
-1974
 
+14 febbraio
+6 ottobre
 17 dicembre
 17 dicembre
 16 dicembre
 19 marzo
+16 aprile
 24 luglio
 6 gennaio
 23 settembre
 29 luglio
 5 settembre
 3 ottobre
+12 agosto
 6 settembre
 20 giugno
 25 febbraio
@@ -1236,24 +1263,24 @@ Entrata in vigore
 23 dicembre
 7 febbraio
 2 maggio
+3 giugno
 27 febbraio
 29 luglio
-6 luglio
-20 settembre
-17 marzo
-17 dicembre
-17 dicembre
 
+1978
+1989
 1975
 1975
 1991
 1996
+2009
 2002
 2000
 1978
 1994
 1991
 1995
+2000
 2002
 1987
 2004
@@ -1278,13 +1305,9 @@ Entrata in vigore
 2002
 1979
 1990
+2006
 1983
 1994
-2000
-1978
-1980
-1975
-1975
 
 17
 
@@ -1299,13 +1322,21 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Namibia
+6 aprile
+Nepal
+20 giugno
+Nicaragua
+17 dicembre
+Niger
+23 dicembre
+Nigeria
+23 ottobre
 Niue
 23 gennaio
-Norvegia
+Norvegiaa
 12 maggio
 Nuova Zelanda
-22 novembre
-Isole Cook
 22 novembre
 Omana
 6 ottobre
@@ -1355,33 +1386,35 @@ Isole Turche e Caicos
 29 maggio
 Isole Vergini britanniche
 29 maggio
-Jerseyd
+Jersey
 29 febbraio
 Montserrat
 29 maggio
 Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)
+(Ascension e Tristan da Cunha)29 maggio
+gruppo Pitcairn (Ducie, Oeno,
+Henderson e Pitcairn)
 29 maggio
-gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) 29 maggio
 Rep. Centrafricana
 22 dicembre
-Repubblica Ceca
-26 marzo
-Repubblica Dominicana
-12 febbraio
 Romania
 16 maggio
 Ruanda
 28 dicembre
+Russia
+12 ottobre
 
 18
 
 Entrata in vigore
 
+2000
+1978
+1979
+1974
+1974
 2001
 1977
-1984
 1984
 1981
 1992
@@ -1404,9 +1437,13 @@ Entrata in vigore
 1984
 1984
 
+6 luglio
+20 settembre
+17 marzo
+17 dicembre
+17 dicembre
 23 aprile
 12 agosto
-22 febbraio
 22 febbraio
 6 gennaio
 26 novembre
@@ -1429,9 +1466,13 @@ Entrata in vigore
 29 agosto
 29 agosto
 
+2000
+1978
+1980
+1975
+1975
 2001
 1977
-1985
 1985
 1982
 1992
@@ -1480,24 +1521,21 @@ Entrata in vigore
 
 1984
 1980
-1993 S
-1985
 1990
 2000
+1988
 
 29 agosto
 22 marzo
-1° gennaio
-12 maggio
 16 agosto
 28 marzo
+12 gennaio
 
 1984
 1981
-1993
-1985
 1990
 2001
+1989
 
 0.451.41
 
@@ -1510,7 +1548,6 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
@@ -1518,6 +1555,7 @@ Salomone, Isole
 Samoa
 San Marino
 Santa Sedea
+São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
@@ -1551,8 +1589,8 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
+Yemen
 
-12 ottobre
 10 luglio
 14 ottobre
 3 febbraio
@@ -1560,6 +1598,7 @@ Vietnam
 28 agosto
 18 ottobre
 7 ottobre
+25 luglio
 9 aprile
 13 febbraio
 11 settembre
@@ -1593,10 +1632,10 @@ Vietnam
 13 giugno
 30 ottobre
 19 ottobre
+7 ottobre
 
 Entrata in vigore
 
-1988
 1986
 1991
 2003
@@ -1604,6 +1643,7 @@ Entrata in vigore
 2001 A
 1991
 1982 A
+2006
 1980
 1976
 2001 S
@@ -1637,8 +1677,8 @@ Entrata in vigore
 2002
 1990
 1987
+1980
 
-12 gennaio
 10 ottobre
 14 gennaio
 3 maggio
@@ -1646,6 +1686,7 @@ Entrata in vigore
 28 novembre
 18 gennaio
 7 gennaio
+25 ottobre
 9 luglio
 13 maggio
 27 aprile
@@ -1679,8 +1720,8 @@ Entrata in vigore
 13 settembre
 30 gennaio
 19 gennaio
+7 gennaio
 
-1989
 1986
 1992
 2003
@@ -1688,6 +1729,7 @@ Entrata in vigore
 2001
 1992
 1983
+2006
 1980
 1976
 1992
@@ -1721,6 +1763,7 @@ Entrata in vigore
 2002
 1991
 1988
+1981
 
 19
 
@@ -1735,43 +1778,39 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Yemen
 Zambia
 Zimbabwe
 
-7 ottobre
 4 giugno
 16 agosto
 
 a
+b
+
+c
+
+20
 
 Entrata in vigore
 
-1980
 1984
 1982
 
-7 gennaio
 4 settembre
 16 novembre
 
-1981
 1984
 1982
 
-Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1 della
-Conv.
-b Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1
+della Conv.
+Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong
-Kong dal 1° lug. 1997.
-c Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-d L’8 feb. 1996 il Regno Unito dichiara al direttore generale dell’UNESCO che la Conv. è
-applicabile anche al Baliaggio di Jersey. Conformemente all’art. 33 la Conv. entra in vigore
-per il Baliaggio di Jersey il 29 mag. 1996.
-
-20
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+In virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
