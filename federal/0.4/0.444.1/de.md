@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Übereinkommen vom 14. November 1970 über die Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr, Ausfuhr und Übereignung von Kulturgut"
 lang: "de"
-version: "2008-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-de-pdf-a.pdf"
+version: "2010-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. Oktober 2003
 In Kraft getreten für die Schweiz am 3. Januar 2004
 
-(Stand am 29. Februar 2008)
+(Stand am 27. April 2010)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -114,7 +114,7 @@ iv) Originale von künstlerischen Zusammenstellungen und Montagen in
 irgendeinem Material;
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
@@ -239,7 +239,7 @@ Sie verbieten die Ausfuhr von Kulturgut aus ihrem Hoheitsgebiet, sofern die
 oben genannte Ausfuhrbescheinigung nicht beiliegt.
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 c)
 
@@ -328,7 +328,7 @@ verhüten.
 6
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
@@ -421,7 +421,7 @@ Kultur.
 8
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
@@ -487,11 +487,11 @@ ordnungsgemäss angenommen wurde.
 SR 0.120
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 0.444.1
 
-Geltungsbereich am 29. Februar 20084
+Geltungsbereich am 27. April 20104
 Vertragsstaaten
 
 Ratifikation
@@ -506,11 +506,12 @@ Angola
 Argentinien
 Armenien
 Aserbaidschan
-Australien
+Australien*
 Bahamas
 Bangladesch
 Barbados
 Belarus
+Belgien*
 Belize
 Bhutan
 Bolivien
@@ -521,21 +522,18 @@ Burkina Faso
 China
 Costa Rica
 Côte d’Ivoire
-Dänemarka
+Dänemark*
+Färöer
 Grönland
 Deutschland
 Dominikanische Republik
 Ecuador
 El Salvador
 Estland
-Finnland
-Frankreich
+Finnland*
+Frankreich*
 Gabun
 Georgien
-Grenada
-Griechenland
-Guatemala
-Guinea
 
 8. September
 5. April
@@ -550,6 +548,7 @@ Guinea
 9. Dezember
 10. April
 28. April
+31. März
 26. Januar
 26. September
 4. Oktober
@@ -561,6 +560,7 @@ Guinea
 6. März
 30. Oktober
 26. März
+17. April
 27. Mai
 30. November
 7. März
@@ -571,10 +571,6 @@ Guinea
 7. Januar
 29. August
 4. November
-10. September
-5. Juni
-14. Januar
-18. März
 
 4
 
@@ -593,6 +589,7 @@ Inkrafttreten
 1987
 2002
 1988
+2009
 1990
 2002 B
 1976
@@ -604,6 +601,7 @@ Inkrafttreten
 1996
 1990
 2003
+2008
 2004
 2007
 1973
@@ -614,10 +612,6 @@ Inkrafttreten
 1997
 2003
 1992 N
-1992
-1981
-1985
-1979
 
 8. Dezember
 5. Juli
@@ -632,6 +626,7 @@ Inkrafttreten
 9. März
 10. Juli
 28. Juli
+30. Juni
 26. April
 26. Dezember
 4. Januar
@@ -643,6 +638,7 @@ Inkrafttreten
 6. Juni
 30. Januar
 26. Juni
+17. April
 27. Mai
 29. Februar
 7. Juni
@@ -653,10 +649,6 @@ Inkrafttreten
 7. April
 29. November
 9. April
-10. Dezember
-5. September
-14. April
-18. Juni
 
 2005
 1973
@@ -671,6 +663,7 @@ Inkrafttreten
 1988
 2002
 1988
+2009
 1990
 2002
 1977
@@ -682,6 +675,7 @@ Inkrafttreten
 1996
 1991
 2003
+2008
 2004
 2008
 1973
@@ -692,13 +686,9 @@ Inkrafttreten
 1997
 2003
 1991
-1992
-1981
-1985
-1979
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
@@ -712,6 +702,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Grenada
+Griechenland
+Guatemala*
+Guinea
+Haiti
 Honduras
 Indien
 Irak
@@ -730,7 +725,7 @@ Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
-Kuba
+Kuba*
 Kuwait
 Libanon
 Libyen
@@ -741,22 +736,20 @@ Marokko
 Mauretanien
 Mauritius
 Mazedonien
-Mexiko
-Moldau
+Mexiko*
+Moldau*
 Mongolei
 Montenegro
 Nepal
-Neuseelandb
+Neuseelanda *
 Nicaragua
-Niger
-Nigeria
-Norwegen
-Oman
-Pakistan
-Panama
-Paraguay
-Peru
+Niederlande
 
+10. September
+5. Juni
+14. Januar
+18. März
+8. Februar
 19. März
 24. Januar
 12. Februar
@@ -793,19 +786,17 @@ Peru
 23. Juni
 1. Februar
 19. April
-16. Oktober
-24. Januar
-16. Februar
-2. Juni
-30. April
-13. August
-9. November
-24. Oktober
+17. Juli
 
 12
 
 Inkrafttreten
 
+1992
+1981
+1985
+1979
+2010
 1979
 1977
 1973
@@ -842,15 +833,13 @@ Inkrafttreten
 1976
 2007 B
 1977
-1972
-1972
-2007
-1978
-1981
-1973
-2004 B
-1979
+2009
 
+10. Dezember
+5. September
+14. April
+18. Juni
+8. Mai
 19. Juni
 24. April
 12. Mai
@@ -883,19 +872,17 @@ Inkrafttreten
 4. Januar
 14. Dezember
 23. August
-26. April
+3. Juni
 23. September
 1. Mai
 19. Juli
-16. Januar
-24. April
-16. Mai
-2. September
-30. Juli
-13. November
-9. Februar
-24. Januar
+17. Oktober
 
+1992
+1981
+1985
+1979
+2010
 1979
 1977
 1973
@@ -928,21 +915,14 @@ Inkrafttreten
 1973
 2007
 1991
-2007
+2006
 1976
 2007
 1977
-1973
-1972
-2007
-1978
-1981
-1973
-2005
-1980
+2009
 
 Massnahmen zum Verbot und zur Verhütung der rechtswidrigen Einfuhr,
-Ausfuhr und Übereignung von Kulturgut - Übereink.
+Ausfuhr und Übereignung von Kulturgut. Übereink.
 
 Vertragsstaaten
 
@@ -950,11 +930,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Niger
+Nigeria
+Norwegen
+Oman
+Pakistan
+Panama
+Paraguay
+Peru
 Polen
 Portugal
 Ruanda
 Rumänien
-Russland
+Russland*
 Sambia
 Saudi-Arabien
 Schweden*
@@ -971,20 +959,27 @@ Südafrika
 Syrien
 Tadschikistan
 Tansania
+Tschad
 Tschechische Republik
 Tunesien
 Türkei
-Ukraine
-Ungarn
+Ukraine*
+Ungarn*
 Uruguay
 Usbekistan
 Venezuela
-Vereinigte Staaten
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Vietnam
-Zentralafrikanische Republik
-Zypern
 
+16. Oktober
+24. Januar
+16. Februar
+2. Juni
+30. April
+13. August
+9. November
+24. Oktober
 31. Januar
 9. Dezember
 25. September
@@ -1006,6 +1001,7 @@ Zypern
 21. Februar
 28. August
 2. August
+17. Juni
 26. März
 10. März
 21. April
@@ -1017,18 +1013,19 @@ Zypern
 2. September
 1. August
 20. September
-1. Februar
-19. Oktober
-
-*
-
-a
-b
 
 0.444.1
 
 Inkrafttreten
 
+1972
+1972
+2007
+1978
+1981
+1973
+2004 B
+1979
 1974
 1985
 2001
@@ -1050,6 +1047,7 @@ Inkrafttreten
 1975
 1992 N
 1977
+2008
 1993 N
 1975
 1981
@@ -1061,9 +1059,15 @@ Inkrafttreten
 1983
 2002
 2005 B
-1972
-1979
 
+16. Januar
+24. April
+16. Mai
+2. September
+30. Juli
+13. November
+9. Februar
+24. Januar
 30. April
 9. März
 25. Dezember
@@ -1085,6 +1089,7 @@ Inkrafttreten
 21. Mai
 9. September
 2. November
+17. September
 1. Januar
 10. Juni
 21. Juli
@@ -1096,9 +1101,15 @@ Inkrafttreten
 2. Dezember
 1. November
 20. Dezember
-1. Mai
-19. Januar
 
+1973
+1972
+2007
+1978
+1981
+1973
+2005
+1980
 1974
 1986
 2001
@@ -1120,6 +1131,7 @@ Inkrafttreten
 1975
 1991
 1977
+2008
 1993
 1975
 1981
@@ -1131,22 +1143,45 @@ Inkrafttreten
 1983
 2002
 2005
-1972
-1980
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-und französischen Texte können auf der Internet-Seite der Organisation der Vereinten
-Nationen für Erziehung, Wissenschaft und Kultur ((UNESCO):
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen gilt nicht für die Färöer.
-Das Übereinkommen gilt nicht für Tokelau.
 
 13
 
 0.444.1
 
+Kunst. Kultur
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+1. Februar
+19. Oktober
+
+*
+
+a
+
 14
 
-Kunst. Kultur
+Inkrafttreten
+
+1972
+1979
+
+1. Mai
+19. Januar
+
+1972
+1980
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Organisation der Vereinten
+Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
+(siehe conventions & recommandations) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereinkommen gilt nicht für Tokelau.
