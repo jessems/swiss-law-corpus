@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convenzione del 14 novembre 1970 concernente le misure da adottare per interdire e impedire l'illecita importazione, esportazione e trasferimento di proprietà dei beni culturali"
 lang: "it"
-version: "2008-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-it-pdf-a.pdf"
+version: "2010-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 12 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 3 ottobre 2003
 Entrata in vigore per la Svizzera il 3 gennaio 2004
 
-(Stato 29 febbraio 2008)
+(Stato 27 aprile 2010)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -518,7 +518,7 @@ l’illecita importazione, esportazione e trasferimento di proprietà dei beni c
 
 0.444.1
 
-Campo d’applicazione il 29 febbraio 20084
+Campo d’applicazione il 27 aprile 20104
 Stati partecipanti
 
 Ratifica
@@ -533,12 +533,13 @@ Angola
 Arabia Saudita
 Argentina
 Armenia
-Australia
+Australia*
 Azerbaigian
 Bahamas
 Bangladesh
 Barbados
 Belarus
+Belgio*
 Belize
 Bhutan
 Bolivia
@@ -550,6 +551,7 @@ Cambogia
 Camerun
 Canada
 Ceca, Repubblica
+Ciad
 Cina
 Cipro
 Colombia
@@ -559,7 +561,7 @@ Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
-Cuba
+Cuba*
 
 8 settembre
 13 giugno
@@ -574,6 +576,7 @@ Cuba
 9 dicembre
 10 aprile
 28 aprile
+31 marzo
 26 gennaio
 26 settembre
 4 ottobre
@@ -585,6 +588,7 @@ Cuba
 24 maggio
 28 marzo
 26 marzo
+17 giugno
 28 novembre
 19 ottobre
 24 maggio
@@ -613,6 +617,7 @@ Entrata in vigore
 1987
 2002
 1988
+2009
 1990
 2002 A
 1976
@@ -624,6 +629,7 @@ Entrata in vigore
 1972
 1978
 1993 S
+2008
 1989
 1979
 1988
@@ -648,6 +654,7 @@ Entrata in vigore
 9 marzo
 10 luglio
 28 luglio
+30 giugno
 26 aprile
 26 dicembre
 4 gennaio
@@ -659,6 +666,7 @@ Entrata in vigore
 24 agosto
 28 giugno
 1° gennaio
+17 settembre
 28 febbraio
 19 gennaio
 24 agosto
@@ -683,6 +691,7 @@ Entrata in vigore
 1988
 2002
 1988
+2009
 1990
 2002
 1977
@@ -694,6 +703,7 @@ Entrata in vigore
 1972
 1978
 1993
+2008
 1990
 1980
 1988
@@ -706,7 +716,7 @@ Entrata in vigore
 1980
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 11
 
@@ -721,15 +731,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Danimarcaa
+Danimarca*
+Faeröer, Isole
 Groenlandia
 Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
 Estonia
-Finlandia
-Francia
+Finlandia*
+Francia*
 Gabon
 Georgia
 Germania
@@ -737,8 +748,9 @@ Giappone
 Giordania
 Grecia
 Grenada
-Guatemala
+Guatemala*
 Guinea
+Haiti
 Honduras
 India
 Iran
@@ -756,12 +768,15 @@ Mali
 Marocco
 Mauritania
 Maurizio
-Messico
-Moldova
+Messico*
+Moldova*
 Mongolia
 Montenegro
+Nepal
+Nicaragua
 
 26 marzo
+17 aprile
 27 maggio
 7 marzo
 24 marzo
@@ -779,6 +794,7 @@ Montenegro
 10 settembre
 14 gennaio
 18 marzo
+8 febbraio
 19 marzo
 24 gennaio
 27 gennaio
@@ -800,12 +816,15 @@ Montenegro
 14 settembre
 23 maggio
 26 aprile
+23 giugno
+19 aprile
 
 12
 
 Entrata in vigore
 
 2003
+2008
 2004
 1973
 1971
@@ -823,6 +842,7 @@ Entrata in vigore
 1992
 1985
 1979
+2010
 1979
 1977
 1975
@@ -844,8 +864,11 @@ Entrata in vigore
 2007
 1991
 2007 S
+1976
+1977
 
 26 giugno
+17 aprile
 27 maggio
 7 giugno
 24 aprile
@@ -863,6 +886,7 @@ Entrata in vigore
 10 dicembre
 14 aprile
 18 giugno
+8 maggio
 19 giugno
 24 aprile
 27 aprile
@@ -883,9 +907,12 @@ Entrata in vigore
 4 gennaio
 14 dicembre
 23 agosto
-26 aprile
+3 giugno
+23 settembre
+19 luglio
 
 2003
+2008
 2004
 1973
 1972
@@ -903,6 +930,7 @@ Entrata in vigore
 1992
 1985
 1979
+2010
 1979
 1977
 1975
@@ -923,7 +951,9 @@ Entrata in vigore
 1973
 2007
 1991
-2007
+2006
+1976
+1977
 
 Misure da adottare per interdire e impedire
 l’illecita importazione, esportazione e trasferimento di proprietà dei beni culturali
@@ -935,14 +965,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Nepal
-Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelandab
+Nuova Zelandaa*
 Oman
 Pakistan
+Paesi Bassi
 Panama
 Paraguay
 Perù
@@ -953,7 +982,7 @@ Regno Unito*
 Rep. Centrafricana
 Romania
 Ruanda
-Russia
+Russia*
 Seicelle
 Senegal
 Serbia
@@ -962,7 +991,7 @@ Slovacchia
 Slovenia
 Spagna
 Sri Lanka
-Stati Uniti
+Stati Uniti*
 Sudafrica
 Svezia*
 Svizzera
@@ -970,20 +999,19 @@ Tagikistan
 Tanzania
 Tunisia
 Turchia
-Ucraina
-Ungheria
+Ucraina*
+Ungheria*
 Uruguay
 Uzbekistan
 Venezuela
 
-23 giugno
-19 aprile
 16 ottobre
 24 gennaio
 16 febbraio
 1° febbraio
 2 giugno
 30 aprile
+17 luglio
 13 agosto
 9 novembre
 24 ottobre
@@ -1021,14 +1049,13 @@ Venezuela
 
 Entrata in vigore
 
-1976
-1977
 1972
 1972
 2007
 2007 A
 1978
 1981
+2009
 1973
 2004 A
 1979
@@ -1062,14 +1089,13 @@ Entrata in vigore
 1996
 2005
 
-23 settembre
-19 luglio
 16 gennaio
 24 aprile
 16 maggio
 1° maggio
 2 settembre
 30 luglio
+17 ottobre
 13 novembre
 9 febbraio
 24 gennaio
@@ -1103,14 +1129,13 @@ Entrata in vigore
 15 giugno
 21 giugno
 
-1976
-1977
 1973
 1972
 2007
 2007
 1978
 1981
+2009
 1973
 2005
 1980
@@ -1180,14 +1205,12 @@ Entrata in vigore
 2006
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
-essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO):
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
-3003 Berna.
-a La Conv. non s'applica alle Isole Faeröer.
-b La Conv. non vale per Tokelau.
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
+Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
+(vedi «conventions et recommandations») oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La convenzione non si applica a Tokelau.
 *
 
 14

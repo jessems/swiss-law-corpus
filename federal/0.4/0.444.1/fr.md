@@ -4,8 +4,8 @@ sr: "0.444.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/357"
 title: "Convention du 14 novembre 1970 concernant les mesures à prendre pour interdire et empêcher l'importation, l'exportation et le transfert de propriété illicites des biens culturels"
 lang: "fr"
-version: "2008-02-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20080206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20080206-fr-pdf-a.pdf"
+version: "2010-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/357/20100427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-357-20100427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 12 juin 20031
 Instrument de ratification déposé par la Suisse le 3 octobre 2003
 Entrée en vigueur pour la Suisse le 3 janvier 2004
 
-(Etat le 29 février 2008)
+(Etat le 27
+
+avril 2010)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -359,9 +361,9 @@ Convention devra, dans la mesure de ses moyens, doter les services nationaux de
 protection du patrimoine culturel d’un budget suffisant et, si nécessaire, pourra créer
 un fonds à cette fin.
 Art. 15
-Rien, dans la présente Convention, n’empêche les Etats qui y sont parties de
-conclure entre eux des accords particuliers ou de poursuivre la mise à exécution des
-accords déjà conclus concernant la restitution de biens culturels sortis de leur territoire d’origine, pour quelque raison que ce soit, avant l’entrée en vigueur de la présente Convention pour les Etats intéressés.
+Rien, dans la présente Convention, n’empêche les Etats qui y sont parties de conclure entre eux des accords particuliers ou de poursuivre la mise à exécution des accords déjà conclus concernant la restitution de biens culturels sortis de leur territoire
+d’origine, pour quelque raison que ce soit, avant l’entrée en vigueur de la présente
+Convention pour les Etats intéressés.
 Art. 16
 Les Etats parties à la présente Convention indiqueront dans des rapports périodiques
 qu’ils présenteront à la Conférence générale de l’Organisation des Nations Unies
@@ -411,8 +413,7 @@ Art. 20
 l’Organisation des Nations Unies pour l’éducation, la science et la culture, invité à y
 adhérer par le Conseil exécutif de l’Organisation.
 2. L’adhésion se fera par le dépôt d’un instrument d’adhésion auprès du Directeur
-général de l’Organisation des Nations Unies pour l’éducation, la science et la
-culture.
+général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 Art. 21
 La présente Convention entrera en vigueur trois mois après la date de dépôt du troisième instrument de ratification, d’acceptation ou d’adhésion, mais uniquement à
 l’égard des Etats qui auront déposés leurs instruments respectifs de ratification,
@@ -440,16 +441,13 @@ Art. 23
 présente Convention en son nom propre ou au nom de tout territoire dont il assure
 les relations internationales.
 2. La dénonciation sera notifiée par un instrument écrit déposé auprès du Directeur
-général de l’Organisation des Nations Unies pour l’éducation, la science et la
-culture.
+général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 3. La dénonciation prendra effet douze mois après réception de l’instrument de dénonciation.
 Art. 24
-Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture informera les Etats membres de l’Organisation, les Etats non
-membres visés à l’art. 20, ainsi que l’Organisation des Nations Unies, du dépôt de
-tous les instruments de ratification, d’acceptation ou d’adhésion mentionnés aux
-art. 19 et 20, de même que des notifications et dénonciations respectivement prévues
-aux art. 22 et 23.
+Le Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture informera les Etats membres de l’Organisation, les Etats non membres visés à l’art. 20, ainsi que l’Organisation des Nations Unies, du dépôt de tous
+les instruments de ratification, d’acceptation ou d’adhésion mentionnés aux art. 19 et
+20, de même que des notifications et dénonciations respectivement prévues aux art.
+22 et 23.
 Art. 25
 1. La présente Convention pourra être révisée par la Conférence générale de
 l’Organisation des Nations Unies pour l’éducation, la science et la culture. La révision ne liera cependant que les Etats qui deviendront parties à la Convention portant
@@ -476,8 +474,7 @@ l’Organisation des Nations Unies pour l’éducation, la science et la culture
 des copies certifiées conformes seront remises à tous les Etats visés aux art. 19 et 20
 ainsi qu’à l’Organisation des Nations Unies.
 Le texte qui précède est le texte authentique de la Convention dûment adoptée par la
-Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
-science et la culture à sa seizième session, qui s’est tenue à Paris et qui a été déclarée
+Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture à sa seizième session, qui s’est tenue à Paris et qui a été déclarée
 close le quatorzième jour de novembre 1970.
 (Suivent les signatures)
 
@@ -492,7 +489,7 @@ et le transfert de propriété illicites des biens culturels
 
 0.444.1
 
-Champ d'application le 29 février 20083
+Champ d'application le 27 avril 20103
 Etats parties
 
 Ratification
@@ -509,12 +506,13 @@ Angola
 Arabie Saoudite
 Argentine
 Arménie
-Australie
+Australie*
 Azerbaïdjan
 Bahamas
 Bangladesh
 Barbade
 Bélarus
+Belgique*
 Belize
 Bhoutan
 Bolivie
@@ -534,9 +532,7 @@ Corée (Sud)
 Costa Rica
 Côte d'Ivoire
 Croatie
-Cuba
-Danemarka
-Groenland
+Cuba*
 
 8 septembre
 18 décembre
@@ -553,6 +549,7 @@ Groenland
 9 décembre
 10 avril
 28 avril
+31 mars
 26 janvier
 26 septembre
 4 octobre
@@ -573,8 +570,6 @@ Groenland
 30 octobre
 6 juillet
 30 janvier
-26 mars
-27 mai
 
 3
 
@@ -595,6 +590,7 @@ Entrée en vigueur
 1987
 2002
 1988
+2009
 1990
 2002 A
 1976
@@ -615,8 +611,6 @@ Entrée en vigueur
 1990
 1992 S
 1980
-2003
-2004
 
 8 décembre
 18 mars
@@ -633,6 +627,7 @@ Entrée en vigueur
 9 mars
 10 juillet
 28 juillet
+30 juin
 26 avril
 26 décembre
 4 janvier
@@ -653,8 +648,6 @@ Entrée en vigueur
 30 janvier
 25 juin
 30 avril
-26 juin
-27 mai
 
 2005
 2004
@@ -671,6 +664,7 @@ Entrée en vigueur
 1988
 2002
 1988
+2009
 1990
 2002
 1977
@@ -691,11 +685,9 @@ Entrée en vigueur
 1991
 1991
 1980
-2003
-2004
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 11
 
@@ -710,22 +702,26 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark*
+Groenland
+Iles Féroé
 Egypte
 El Salvador
 Equateur
 Espagne
 Estonie
-Etats-Unis
-Finlande
-France
+Etats-Unis*
+Finlande*
+France*
 Gabon
 Géorgie
 Grèce
 Grenade
-Guatemala
+Guatemala*
 Guinée
+Haïti
 Honduras
-Hongrie
+Hongrie*
 Inde
 Iran
 Iraq
@@ -744,16 +740,14 @@ Mali
 Maroc
 Maurice
 Mauritanie
-Mexique
-Moldova
+Mexique*
+Moldova*
 Mongolie
 Monténégro
-Népal
-Nicaragua
-Niger
-Nigéria
-Norvège
 
+26 mars
+27 mai
+17 avril
 5 avril
 20 février
 24 mars
@@ -768,6 +762,7 @@ Norvège
 10 septembre
 14 janvier
 18 mars
+8 février
 19 mars
 23 octobre
 24 janvier
@@ -792,16 +787,14 @@ Norvège
 14 septembre
 23 mai
 26 avril
-23 juin
-19 avril
-16 octobre
-24 janvier
-16 février
 
 12
 
 Entrée en vigueur
 
+2003
+2004
+2008
 1973
 1978
 1971
@@ -816,6 +809,7 @@ Entrée en vigueur
 1992
 1985
 1979
+2010
 1979
 1978
 1977
@@ -840,12 +834,10 @@ Entrée en vigueur
 2007
 1991
 2007 S
-1976
-1977
-1972
-1972
-2007
 
+26 juin
+27 mai
+17 avril
 5 juillet
 20 mai
 24 avril
@@ -860,6 +852,7 @@ Entrée en vigueur
 10 décembre
 14 avril
 18 juin
+8 mai
 19 juin
 23 janvier
 24 avril
@@ -883,13 +876,11 @@ Entrée en vigueur
 4 janvier
 14 décembre
 23 août
-26 avril
-23 septembre
-19 juillet
-16 janvier
-24 avril
-16 mai
+3 juin
 
+2003
+2004
+2008
 1973
 1978
 1972
@@ -904,6 +895,7 @@ Entrée en vigueur
 1992
 1985
 1979
+2010
 1979
 1979
 1977
@@ -927,12 +919,7 @@ Entrée en vigueur
 1973
 2007
 1991
-2007
-1976
-1977
-1973
-1972
-2007
+2006
 
 Mesures à prendre pour interdire et empêcher l'importation, l'exportation
 et le transfert de propriété illicites des biens culturels
@@ -944,12 +931,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Nouvelle-Zélandea
+Népal
+Nicaragua
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande* a
 Oman
 Ouzbékistan
 Pakistan
 Panama
 Paraguay
+Pays-Bas
 Pérou
 Pologne
 Portugal
@@ -959,7 +952,7 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni*
-Russie
+Russie*
 Rwanda
 Sénégal
 Serbie
@@ -972,19 +965,26 @@ Suisse
 Syrie
 Tadjikistan
 Tanzanie
+Tchad
 Tunisie
 Turquie
-Ukraine
+Ukraine*
 Uruguay
 Venezuela
 Vietnam
 
+23 juin
+19 avril
+16 octobre
+24 janvier
+16 février
 1er février
 2 juin
 15 mars
 30 avril
 13 août
 9 novembre
+17 juillet
 24 octobre
 31 janvier
 9 décembre
@@ -1007,6 +1007,7 @@ Vietnam
 21 février
 28 août
 2 août
+17 juin
 10 mars
 21 avril
 28 avril
@@ -1018,12 +1019,18 @@ Vietnam
 
 Entrée en vigueur
 
+1976
+1977
+1972
+1972
+2007
 2007 A
 1978
 1996
 1981
 1973
 2004 A
+2009
 1979
 1974
 1985
@@ -1046,6 +1053,7 @@ Entrée en vigueur
 1975
 1992 S
 1977
+2008
 1975
 1981
 1988
@@ -1053,6 +1061,15 @@ Entrée en vigueur
 2005
 2005 A
 
+23 septembre 1976
+19 juillet
+1977
+16 janvier
+1973
+24 avril
+1972
+16 mai
+2007
 1er mai
 2007
 2 septembre 1978
@@ -1063,6 +1080,8 @@ Entrée en vigueur
 13 novembre 1973
 9 février
 2005
+17 octobre
+2009
 24 janvier
 1980
 30 avril
@@ -1103,6 +1122,7 @@ Entrée en vigueur
 1975
 9 septembre 1991
 2 novembre 1977
+17 septembre 2008
 10 juin
 1975
 21 juillet
@@ -1136,7 +1156,6 @@ Zimbabwe
 *
 
 a
-b
 
 14
 
@@ -1150,11 +1169,9 @@ Entrée en vigueur
 2006
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais
-et en français pourront être consultés à l’adresse du site Internet de l’Organisation des
-Nations Unies pour l’éducation, la science et la culture (UNESCO):
-http://www.unesco.org/culture/laws/1970/html_fr/page1.shtml ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-La convention ne s’applique pas aux Iles Féroé.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
+Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
+«conventions et recommandations») ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Tokélaou.
