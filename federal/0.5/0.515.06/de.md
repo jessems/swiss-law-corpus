@@ -4,8 +4,8 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Übereinkommen vom 10. Dezember 1976 über das Verbot der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken (mit Anhang und Absprachen)"
 lang: "de"
-version: "2005-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20051003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20051003-de-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20100428/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20100428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. März 19882
 Schweizerische Beitrittsurkunde hinterlegt am 5. August 1988
 In Kraft getreten für die Schweiz am 5. August 1988
 
-(Stand am 15. November 2005)
+(Stand am 28. April 2010)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bestreben, den Frieden zu festigen, und vom Wunsch geleitet, einen Beitrag zur
@@ -42,11 +42,10 @@ in dem Wunsch, die militärische oder eine sonstige feindselige Nutzung umweltve
 sowie in dem Wunsch, im Einklang mit den Zielen und Grundsätzen der Charta der
 Vereinten Nationen3 zur Festigung des Vertrauens zwischen den Völkern und zur
 weiteren Verbesserung der internationalen Lage beizutragen,
-sind wie folgt übereingekommen:
+
 AS 1988 1888; BBl 1987 III 797
 1
-Der französische Originaltext findet sich unter der gleichen Nummer
-in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1988 1887
 3
@@ -58,6 +57,7 @@ SR 0.120
 
 Kriegsverhütung
 
+sind wie folgt übereingekommen:
 Art. I
 1. Jeder Vertragsstaat verpflichtet sich, umweltverändernde Techniken, die weiträumige, lange andauernde oder schwerwiegende Auswirkungen haben, nicht zu
 militärischen Zwecken oder in sonstiger feindlicher Absicht als Mittel zur Zerstörung, Schädigung oder Verletzung eines anderen Vertragsstaats zu nutzen.
@@ -81,10 +81,6 @@ Art. IV
 Jeder Vertragsstaat verpflichtet sich, alle ihm erforderlich erscheinenden Massnahmen nach Massgabe seiner verfassungsmässigen Verfahren zu treffen, um an jedem
 seiner Hoheitsgewalt oder Kontrolle unterstehenden Ort jede Tätigkeit zu verbieten
 und zu verhindern, welche die Bestimmungen dieses Übereinkommens verletzt.
-Art. V
-1. Die Vertragsstaaten verpflichten sich zu gegenseitiger Konsultation und Zusammenarbeit bei der Lösung aller Probleme, die sich in Bezug auf die Ziele des Übereinkommens oder bei der Anwendung seiner Bestimmungen ergeben können. Konsultation und Zusammenarbeit aufgrund dieses Artikels können auch durch
-geeignete internationale Verfahren im Rahmen der Vereinten Nationen und im
-Einklang mit ihrer Charta erfolgen. Zu diesen internationalen Verfahren kann die
 
 2
 
@@ -93,8 +89,13 @@ feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
-Inanspruchnahme entsprechender internationaler Organisationen sowie eines in
-Absatz 2 vorgesehenen Beratenden Sachverständigenausschusses gehören.
+Art. V
+1. Die Vertragsstaaten verpflichten sich zu gegenseitiger Konsultation und Zusammenarbeit bei der Lösung aller Probleme, die sich in Bezug auf die Ziele des
+Übereinkommens oder bei der Anwendung seiner Bestimmungen ergeben können.
+Konsultation und Zusammenarbeit aufgrund dieses Artikels können auch durch
+geeignete internationale Verfahren im Rahmen der Vereinten Nationen und im
+Einklang mit ihrer Charta erfolgen. Zu diesen internationalen Verfahren kann die
+Inanspruchnahme entsprechender internationaler Organisationen sowie eines in Absatz 2 vorgesehenen Beratenden Sachverständigenausschusses gehören.
 2. Für die in Absatz 1 genannten Zwecke beruft der Depositar innerhalb eines
 Monats nach Eingang des Ersuchens eines Vertragsstaats einen Beratenden Sachverständigenausschuss ein. Jeder Vertragsstaat kann einen Sachverständigen für diesen
 Ausschuss benennen, dessen Aufgaben und Verfahrensordnung in der Anlage festgelegt sind, die Bestandteil dieses Übereinkommens ist. Der Ausschuss übermittelt
@@ -117,18 +118,19 @@ Wortlaut jedes Änderungsvorschlags wird dem Depositar übermittelt, der ihn umg
 2. Eine Änderung tritt für alle Vertragsstaaten, die sie angenommen haben, in Kraft,
 sobald die Mehrheit der Vertragsstaaten Annahmeurkunden beim Depositar hinterlegt hat. Danach tritt sie für jeden weiteren Vertragsstaat am Tag der Hinterlegung
 seiner Annahmeurkunde in Kraft.
-Art. VII
-Dieses Übereinkommen wird auf unbegrenzte Zeit geschlossen.
-Art. VIII
-1. Fünf Jahre nach Inkrafttreten dieses Übereinkommens beruft der Depositar eine
-Konferenz der Vertragsstaaten in Genf, Schweiz, ein. Die Konferenz überprüft die
-Wirkungsweise des Übereinkommens, um sicherzustellen, dass seine Ziele und
+
 3
 
 0.515.06
 
 Kriegsverhütung
 
+Art. VII
+Dieses Übereinkommen wird auf unbegrenzte Zeit geschlossen.
+Art. VIII
+1. Fünf Jahre nach Inkrafttreten dieses Übereinkommens beruft der Depositar eine
+Konferenz der Vertragsstaaten in Genf, Schweiz, ein. Die Konferenz überprüft die
+Wirkungsweise des Übereinkommens, um sicherzustellen, dass seine Ziele und
 Bestimmungen verwirklicht werden; sie prüft insbesondere die Wirksamkeit des
 Artikels I Absatz 1 hinsichtlich der Beseitigung der Gefahren der militärischen oder
 einer sonstigen feindseligen Nutzung umweltverändernder Techniken.
@@ -157,10 +159,6 @@ dieses Übereinkommens und aller seiner Änderungen sowie vom Eingang sonstiger
 Mitteilungen.
 6. Dieses Übereinkommen wird vom Depositar nach Artikel 102 der Charta der
 Vereinten Nationen registriert.
-Art. X
-Dieses Übereinkommen, dessen arabischer, chinesischer, englischer, französischer,
-russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt den Regierungen
-der Unterzeichnerstaaten und der beitretenden Staaten gehörig beglaubigte Abschriften.
 
 4
 
@@ -169,6 +167,10 @@ feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
+Art. X
+Dieses Übereinkommen, dessen arabischer, chinesischer, englischer, französischer,
+russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt den Regierungen
+der Unterzeichnerstaaten und der beitretenden Staaten gehörig beglaubigte Abschriften.
 Zu Urkund dessen haben die hierzu von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben, das am 18. Mai 1977 in Genf zur
 Unterzeichnung aufgelegt worden ist.
 (Es folgen die Unterschriften)
@@ -219,17 +221,18 @@ sonstiger Güter mit sich bringend.
 Es wird ferner davon ausgegangen, dass die obige Auslegung ausschliesslich für
 dieses Übereinkommen bestimmt ist und nicht die Auslegung gleicher oder ähnlicher Begriffe präjudizieren soll, wenn diese im Zusammenhang mit einer anderen
 internationalen Übereinkunft verwendet werden.
-Absprache zu Art. II
-Der Ausschuss geht davon aus, dass die folgenden Beispiele Erscheinungen veranschaulichen, die durch Nutzung der in Artikel II des Übereinkommens definierten
-umweltverändernden Techniken verursacht werden könnten: Erdbeben; Flutwellen,
-Störung des ökologischen Gleichgewichts einer Region; Änderungen von Wetter6
+
+6
 
 Verbot der militärischen oder einer sonstigen
 feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
-strukturen (Wolken, Niederschläge, Wirbelstürme verschiedener Art und Tornados);
+Absprache zu Art. II
+Der Ausschuss geht davon aus, dass die folgenden Beispiele Erscheinungen veranschaulichen, die durch Nutzung der in Artikel II des Übereinkommens definierten
+umweltverändernden Techniken verursacht werden könnten: Erdbeben; Flutwellen,
+Störung des ökologischen Gleichgewichts einer Region; Änderungen von Wetterstrukturen (Wolken, Niederschläge, Wirbelstürme verschiedener Art und Tornados);
 Änderungen von Klimastrukturen; Änderungen von Meeresströmungen; Änderungen des Zustands der Ozonschicht sowie Änderungen des Zustands der Ionosphäre.
 Es wird ferner davon ausgegangen, dass alle vorstehend aufgeführten Erscheinungen, sobald sie durch die militärische oder eine sonstige feindselige Nutzung umweltverändernder Techniken hervorgerufen werden, zu weiträumigen, lange andauernden oder schwerwiegenden Zerstörungen, Schäden oder Verletzungen führen
 würden oder aller Voraussicht nach führen können. Die in Artikel II definierte
@@ -253,15 +256,14 @@ geprüft werden kann. Es wird ferner davon ausgegangen, dass jeder für eine der
 
 Kriegsverhütung
 
-Geltungsbereich am 3. Oktober 2005
+Geltungsbereich am 28. April 20104
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -298,13 +300,6 @@ Kap Verde
 Kasachstan
 Korea (Nord-)
 Korea (Süd-)*
-Kuba
-Kuwait*
-Laos
-Litauen
-Malawi
-Mauritius
-Mongolei
 
 22. Oktober
 1985 B
@@ -368,19 +363,6 @@ Mongolei
 2005 B
 8. November 1984 B
 2. Dezember 1986 B
-10. April
-1978
-2. Januar
-1980 B
-5. Oktober
-1978
-16. April
-2002 B
-5. Oktober
-1978 B
-9. Dezember 1992 B
-19. Mai
-1978
 
 22. Oktober
 1985
@@ -443,6 +425,147 @@ Mongolei
 2005
 8. November 1984
 2. Dezember 1986
+
+4
+
+8
+
+AS 1988 1896, 1990 1304, 2004 2989, 2005 4995 und 2010 2263. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+0.515.06
+
+Verbot der militärischen oder einer sonstigen
+feindseligen Nutzung umweltverändernder Techniken
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Kuba
+Kuwait*
+Laos
+Litauen
+Malawi
+Mauritius
+Mongolei
+Neuseeland*
+Cook-Inseln
+Niue
+Nicaragua
+Niederlande* a
+Aruba
+Niederländische Antillen
+Niger
+Norwegen
+Österreich*
+Pakistan
+Panama
+Papua-Neuguinea
+Polen
+Rumänien
+Russland
+Salomoninseln
+São Tomé und Príncipe
+Schweden
+Schweiz*
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Tadschikistan
+Tschechische Republik
+Tunesien
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vereinigte Staaten
+
+10. April
+1978
+2. Januar
+1980 B
+5. Oktober
+1978
+16. April
+2002 B
+5. Oktober
+1978 B
+9. Dezember 1992 B
+19. Mai
+1978
+7. September 1984 B
+7. September 1984 B
+7. September 1984 B
+6. September 2007
+15. April
+1983
+1. Januar
+1986
+15. April
+1983
+17. Februar
+1993 B
+15. Februar
+1979
+17. Januar
+1990 B
+27. Februar
+1986 B
+13. Mai
+2003 B
+28. Oktober
+1980 B
+8. Juni
+1978
+6. Mai
+1983
+30. Mai
+1978
+19. Juni
+1981 N
+5. Oktober
+1979 B
+27. April
+1984 B
+5. August
+1988 B
+28. Mai
+1993 N
+20. April
+2005 B
+19. Juli
+1978
+25. April
+1978
+27. Mai
+1993 N
+27. April
+1999 N
+12. Oktober
+1999 B
+22. Februar
+1993 N
+11. Mai
+1978
+13. Juni
+1978
+19. April
+1978
+16. September 1993 B
+26. Mai
+1993 B
+17. Januar
+1980
+
 5. Oktober
 1978
 2. Januar
@@ -456,142 +579,10 @@ Mongolei
 9. Dezember 1992
 5. Oktober
 1978
-
-8
-
-0.515.06
-
-Verbot der militärischen oder einer sonstigen
-feindseligen Nutzung umweltverändernder Techniken
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Neuseeland*
-7. September 1984 B
-Cook-Inseln
-7. September 1984 B
-Niue
-7. September 1984 B
-Niederlande*
-15. April
-1983
-Aruba
-1. Januar
-1986
-Niederländische Antillen
-15. April
-1983
-Niger
-17. Februar
-1993 B
-Norwegen
-15. Februar
-1979
-Österreich*
-17. Januar
-1990 B
-Pakistan
-27. Februar
-1986 B
-Panama
-13. Mai
-2003 B
-Papua-Neuguinea
-28. Oktober
-1980 B
-Polen
-8. Juni
-1978
-Rumänien
-6. Mai
-1983
-Russland
-30. Mai
-1978
-St. Vincent und die Grenadinen
-27. April
-1999 N
-Salomoninseln
-19. Juni
-1981 N
-São Tomé und Príncipe
-5. Oktober
-1979 B
-Schweden
-27. April
-1984 B
-Schweiz*
-5. August
-1988 B
-Slowakei
-28. Mai
-1993 N
-Slowenien
-20. April
-2005 B
-Spanien
-19. Juli
-1978
-Sri Lanka
-25. April
-1978
-Tadschikistan
-12. Oktober
-1999 B
-Tschechische Republik
-22. Februar
-1993 N
-Tunesien
-11. Mai
-1978
-Ukraine
-13. Juni
-1978
-Ungarn
-19. April
-1978
-Uruguay
-16. September 1993 B
-Usbekistan
-26. Mai
-1993 B
-Vereinigte Staaten
-17. Januar
-1980
-Vereinigtes Königreich
-16. Mai
-1978
-Akrotiri und Dhekelia
-16. Mai
-1978 B
-Anguilla
-16. Mai
-1978 B
-Brunei
-16. Mai
-1978 B
-Gebiete unter territorialer Souveränität des Vereinigten
-Königreichs
-16. Mai
-1978 B
-St. Christoph und Nevis (St. Kitts
-und Nevis)
-16. Mai
-1978 B
-St. Lucia
-16. Mai
-1978 B
-
-In-Kraft-Treten
-
 7. September 1984
 7. September 1984
 7. September 1984
+6. September 2007
 15. April
 1983
 1. Januar
@@ -616,8 +607,6 @@ In-Kraft-Treten
 1983
 5. Oktober
 1978
-27. Oktober
-1979
 7. Juli
 1978
 5. Oktober
@@ -634,6 +623,10 @@ In-Kraft-Treten
 1978
 5. Oktober
 1978
+22. Februar
+1979
+27. Oktober
+1979
 12. Oktober
 1999
 1. Januar
@@ -649,57 +642,73 @@ In-Kraft-Treten
 1993
 17. Januar
 1980
-5. Oktober
-1978
-5. Oktober
-1978
-5. Oktober
-1978
-5. Oktober
-1978
-5. Oktober
-
-1978
-
-5. Oktober
-5. Oktober
-
-1978
-1978
 
 9
 
 0.515.06
 
-Kriegsverhütung
-
 Vertragsstaaten
+
+Kriegsverhütung
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Vereinigtes Königreich
+16. Mai
+Akrotiri und Dhekelia
+16. Mai
+Anguilla
+16. Mai
+Gebiete unter territorialer
+Souveränität des Vereinigten
+Königreichs
+16. Mai
+St. Christoph und Nevis (St. Kitts
+und Nevis)
+16. Mai
 Vietnam
-Zypern
-
 26. August
+Zypern
 12. April
-
 *
+a
 
-In-Kraft-Treten
+Inkrafttreten
 
+1978
+1978 B
+1978 B
+
+5. Oktober
+5. Oktober
+5. Oktober
+
+1978
+1978
+1978
+
+1978 B
+
+5. Oktober
+
+1978
+
+1978 B
 1980 B
 1978
 
+5. Oktober
 26. August
 5. Oktober
 
+1978
 1980
 1978
 
 Vorbehalte und Erklärungen siehe hiernach.
+Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Argentinien
@@ -719,12 +728,6 @@ Die Regierung der Republik Korea geht davon aus, dass jede Technik zur bewussten
 Änderung des natürlichen Zustands von Flüssen unter den Begriff «umweltverändernde Techniken» im Sinne des Artikels II des Übereinkommens fällt.
 Ferner wird davon ausgegangen, dass die militärische oder eine sonstige feindselige
 Nutzung derartiger Techniken, die eine Überflutung, Überschwemmung, Senkung
-des Wasserstands, Austrocknung, Zerstörung hydrotechnischer Anlagen oder andere
-schädliche Auswirkungen verursachen könnte, in den Geltungsbereich des Übereinkommens fällt, sofern sie die in Artikel I genannten Kriterien erfüllt.
-Kuwait
-Dieses Übereinkommen bindet den Staat Kuwait nur gegenüber den Vertragsstaaten
-des Übereinkommens. Seine Verbindlichkeit endet ohne weiteres in Bezug auf jeden
-feindseligen Staat, der das in dem Übereinkommen enthaltene Verbot nicht beachtet.
 10
 
 Verbot der militärischen oder einer sonstigen
@@ -732,6 +735,12 @@ feindseligen Nutzung umweltverändernder Techniken
 
 0.515.06
 
+des Wasserstands, Austrocknung, Zerstörung hydrotechnischer Anlagen oder andere
+schädliche Auswirkungen verursachen könnte, in den Geltungsbereich des Übereinkommens fällt, sofern sie die in Artikel I genannten Kriterien erfüllt.
+Kuwait
+Dieses Übereinkommen bindet den Staat Kuwait nur gegenüber den Vertragsstaaten
+des Übereinkommens. Seine Verbindlichkeit endet ohne weiteres in Bezug auf jeden
+feindseligen Staat, der das in dem Übereinkommen enthaltene Verbot nicht beachtet.
 Neuseeland
 Die Regierung von Neuseeland erklärt hiermit, dass sie das Übereinkommen dahingehend auslegt, dass das Übereinkommen nicht die Verpflichtungen der Staaten
 beeinträchtigt oder einschränkt, sich der militärischen oder einer sonstigen feindseligen Nutzung umweltverändernder Techniken, die dem Völkerrecht widersprechen,
