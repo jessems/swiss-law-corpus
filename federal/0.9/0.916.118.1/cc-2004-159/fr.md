@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Accord international de 2001 sur le cacao du 2 mars 2001 (avec annexes)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20081001-fr-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20100428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20100428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Instrument de ratification déposé par la Suisse le 3 juin 2003
 Entré en vigueur provisoire pour la Suisse le 1er octobre 2003
 Entré en vigueur définitive pour la Suisse le 2 novembre 20052
 
-(Etat le 1er octobre 2008)
+(Etat le 28
+
+avril 2010)
 
 Chapitre I
 Objectifs
@@ -88,7 +90,8 @@ Le terme cacao désigne le cacao en fèves et les produits dérivés du cacao;
 
 L’expression produits dérivés du cacao désigne les produits fabriqués exclusivement à partir de cacao en fèves, tels que pâte/liqueur de cacao, beurre de
 cacao, poudre de cacao sans addition de sucre, pâte débeurrée et amandes
-décortiquées, ainsi que tous autres produits contenant du cacao que le Conseil peut désigner au besoin;
+décortiquées, ainsi que tous autres produits contenant du cacao que le
+Conseil peut désigner au besoin;
 
 3.
 
@@ -278,7 +281,8 @@ Approbation du budget administratif et fixation des contributions conformément 
 
 c)
 
-Révision de la liste des producteurs de cacao fin («fine» ou «flavour») conformément à l’art. 46;
+Révision de la liste des producteurs de cacao fin («fine» ou «flavour»)
+conformément à l’art. 46;
 
 d)
 
@@ -552,11 +556,11 @@ représenter ses intérêts et à utiliser ses voix au Comité exécutif.
 3. Pendant une année cacaoyère quelconque, un Membre peut, après consultation
 avec le Membre du Comité exécutif pour lequel il a voté conformément à l’art. 16,
 retirer ses voix à ce Membre. Les voix ainsi retirées peuvent être alors attribuées à
-un autre Membre exportateur ou importateur du Comité exécutif, selon qu’il convient, mais ne peuvent lui être retirées pendant le reste de cette année cacaoyère. Le
-Membre du Comité exécutif auquel les voix ont été retirées conserve néanmoins son
-siège au Comité exécutif pendant le reste de cette année cacaoyère. Toute décision
-prise en application des dispositions du présent paragraphe devient effective après
-que le Président en a été informé par écrit.
+un autre Membre exportateur ou importateur du Comité exécutif, selon qu’il
+convient, mais ne peuvent lui être retirées pendant le reste de cette année cacaoyère.
+Le Membre du Comité exécutif auquel les voix ont été retirées conserve néanmoins
+son siège au Comité exécutif pendant le reste de cette année cacaoyère. Toute décision prise en application des dispositions du présent paragraphe devient effective
+après que le Président en a été informé par écrit.
 4. Toute décision prise par le Comité exécutif requiert la même majorité que si elle
 était prise par le Conseil.
 5. Tout Membre a le droit d’en appeler au Conseil de toute décision du Comité exécutif. Le Conseil, dans son règlement intérieur, prescrit les conditions auxquelles cet
@@ -601,7 +605,8 @@ fonctionnaires de l’Organisation;
 f)
 
 Approuve les projets destinés à être financés par le Fonds commun pour les
-produits de base et d’autres organismes donateurs entre les sessions du Conseil.
+produits de base et d’autres organismes donateurs entre les sessions du
+Conseil.
 
 Art. 19
 
@@ -616,8 +621,7 @@ le quorum pour la séance d’ouverture est réputé constitué par la présence
 catégorie.
 3. Le quorum exigé pour les séances qui suivent la séance d’ouverture d’une session
 conformément au par. 1 du présent article est celui qui est prescrit au par. 2 du présent article.
-4. Tout Membre représenté conformément au par. 2 de l’art. 11 est considéré
-comme présent.
+4. Tout Membre représenté conformément au par. 2 de l’art. 11 est considéré comme présent.
 5. Le quorum exigé pour la séance d’ouverture de toute réunion du Comité exécutif
 est constitué par la présence d’au moins quatre Membres exportateurs et quatre
 Membres importateurs, à condition que ces Membres détiennent ensemble, dans
@@ -660,9 +664,9 @@ Art. 21
 
 Programme de travail
 
-1. A la dernière réunion qu’il tient avant la fin de chaque année cacaoyère, le Conseil, sur la recommandation du Comité exécutif, adopte le programme de travail de
-l’Organisation pour l’année suivante, établi par le Directeur exécutif. Le programme
-de travail comprend les projets et activités qui doivent être exécutés par
+1. A la dernière réunion qu’il tient avant la fin de chaque année cacaoyère, le
+Conseil, sur la recommandation du Comité exécutif, adopte le programme de travail
+de l’Organisation pour l’année suivante, établi par le Directeur exécutif. Le programme de travail comprend les projets et activités qui doivent être exécutés par
 l’Organisation pendant la nouvelle année cacaoyère. Il est mis en œuvre par le
 Directeur exécutif.
 2. A la dernière réunion qu’il tient avant la fin de chaque année cacaoyère, le Comité exécutif évalue l’application du programme de travail de l’année en cours, en se
@@ -751,8 +755,9 @@ Responsabilités des Membres
 
 Les responsabilités d’un Membre à l’égard du Conseil et des autres Membres se
 limitent à ses obligations concernant les contributions expressément prévues dans le
-présent Accord. Les tierces parties traitant avec le Conseil sont censées avoir connaissance des dispositions du présent Accord relatives aux pouvoirs du Conseil et
-aux obligations des Membres, en particulier du par. 2 de l’art. 7 de la première
+présent Accord. Les tierces parties traitant avec le Conseil sont censées avoir
+connaissance des dispositions du présent Accord relatives aux pouvoirs du Conseil
+et aux obligations des Membres, en particulier du par. 2 de l’art. 7 de la première
 phrase du présent article.
 Art. 25
 
@@ -865,8 +870,7 @@ Art. 30
 Etablissement de la Commission consultative sur l’économie
 cacaoyère mondiale
 
-1. Le Conseil établit la Commission consultative sur l’économie cacaoyère mondiale en vue d’encourager les experts du secteur privé, tel que défini à l’art. 2 du
-présent Accord, à s’impliquer activement dans les travaux de l’Organisation et de
+1. Le Conseil établit la Commission consultative sur l’économie cacaoyère mondiale en vue d’encourager les experts du secteur privé, tel que défini à l’art. 2 du présent Accord, à s’impliquer activement dans les travaux de l’Organisation et de
 promouvoir un dialogue suivi entre experts du secteur public et experts du secteur
 privé.
 
@@ -1174,7 +1178,8 @@ importations, la consommation et les stocks de cacao dans le monde;
 b)
 
 Si elle le juge approprié, des renseignements techniques sur la culture, la
-commercialisation, le transport, la transformation, l’utilisation et la consommation du cacao;
+commercialisation, le transport, la transformation, l’utilisation et la
+consommation du cacao;
 
 c)
 
@@ -1551,12 +1556,12 @@ partie, pour deux périodes n’excédant pas deux années cacaoyères chacune. 
 Conseil notifie cette prorogation au dépositaire.7
 4. Le Conseil peut à tout moment, par un vote spécial, décider de mettre fin au présent Accord, lequel prend alors fin à la date fixée par le Conseil, étant entendu que
 les obligations assumées par les Membres en vertu de l’art. 26 subsistent jusqu’à ce
-que les engagements financiers relatifs au fonctionnement du présent Accord aient
-été remplis. Le Conseil notifie cette décision au dépositaire.
+
 7
 
 Prorogé jusqu’au 30 sept. 2010 par la D du Conseil international du cacao des
-16/17 janv. 2008 (RO 2008 4019).
+16/17 janv. 2008 (RO 2008 4019) et jusqu'au 30 sept. 2012 par la D du Conseil
+international du cacao des 23/26 janv. 2010 (RO 2010 2303).
 
 29
 
@@ -1564,6 +1569,8 @@ Prorogé jusqu’au 30 sept. 2010 par la D du Conseil international du cacao des
 
 Agriculture
 
+que les engagements financiers relatifs au fonctionnement du présent Accord aient
+été remplis. Le Conseil notifie cette décision au dépositaire.
 5. Nonobstant la fin du présent Accord de quelque façon que ce soit, le Conseil
 continue d’exister aussi longtemps qu’il le faut pour liquider l’Organisation, en apurer les comptes et en répartir les avoirs. Le Conseil a pendant cette période les pouvoirs nécessaires pour mener à bien toutes les questions administratives et financières.
 6. Nonobstant les dispositions du par. 2 de l’art. 60, un Membre qui ne désire pas
@@ -2651,7 +2658,7 @@ Venezuela
 
 Agriculture
 
-Champ d’application le 9 mars 200612
+Champ d’application le 28 avril 201012
 Etats parties
 
 Ratification
@@ -2665,8 +2672,6 @@ Belgiquea b
 Brésilc
 Camerounc
 Chypre
-Communauté européenne
-(CE/UE/CEE)a
 Côte d’Ivoirec
 Danemarka b
 Equateurc
@@ -2685,6 +2690,7 @@ Lituaniea b
 Luxembourga b
 Malaisiec d
 Maltea b
+Nicaraguac
 Nigériac
 Papouasie-Nouvelle-Guinéec
 Pays-Basa b
@@ -2697,36 +2703,12 @@ Russiea
 Slovaquiea b
 Slovéniea b
 Suèdea b
-Suissea
 
 12 décembre
 12 décembre
 12 décembre
 24 septembre
 30 juin
-12 décembre
-
-2002
-2002
-2002
-2004
-2003
-2002
-
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-
-2005
-2005
-2005
-2005
-2005
-2005
-
 12 décembre
 14 novembre
 12 décembre
@@ -2746,6 +2728,7 @@ Suissea
 12 décembre
 16 mai
 12 décembre
+3 août
 11 mars
 27 septembre
 12 décembre
@@ -2758,8 +2741,18 @@ Suissea
 28 mars
 12 décembre
 12 décembre
-3 juin
 
+12
+
+38
+
+Entrée en vigueur
+
+2002
+2002
+2002
+2004
+2003
 2002
 2002
 2002
@@ -2779,6 +2772,7 @@ Suissea
 2002
 2002 p
 2002
+2009 A
 2003 A
 2004
 2002
@@ -2791,7 +2785,6 @@ Suissea
 2003
 2002
 2002
-2003
 
 2 novembre
 2 novembre
@@ -2801,34 +2794,6 @@ Suissea
 2 novembre
 2 novembre
 2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
 2 novembre
 2 novembre
 2 novembre
@@ -2858,15 +2823,48 @@ Suissea
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 
-12
+2 novembre
+3 août
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
 
-38
+2005
+2009
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
 
-Entrée en vigueur
-
+RO 2004 1348, 2006 2169 et 2010 2303.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
+(http://www.dfae.admin.ch/traites).
 
 0.916.118.1
 
@@ -2879,12 +2877,16 @@ Adhésion (A)
 Application à titre
 provisoire (p)
 
+Suissea
 Togoc d
 Trinité-et-Tobago
+Union européennea
 Venezuelac
 
+3 juin
 26 octobre
 17 février
+12 décembre
 20 avril
 
 a
@@ -2894,13 +2896,21 @@ d
 
 Entrée en vigueur
 
+2003
 2001 p
 2004 A
+2002
 2005 A
 
 2 novembre
+
+2005
+
+2 novembre
+2 novembre
 2 novembre
 
+2005
 2005
 2005
 

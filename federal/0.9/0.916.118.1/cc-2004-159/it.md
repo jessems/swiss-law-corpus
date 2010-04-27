@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Accordo internazionale del 2001 sul cacao del 2 marzo 2001 (con allegati)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20081001-it-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20100428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Ratificato dalla Svizzera con strumento depositato il 3 giugno 2003
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° ottobre 2003
 Entrato in vigore per la Svizzera a titolo definitivo il 2 novembre 20053
 
-(Stato 1° ottobre 2008)
+(Stato 28 aprile 2010)
 
 Capitolo I
 Obiettivi
@@ -353,7 +353,8 @@ d)
 
 dal Direttore esecutivo, ai fini degli articoli 23 e 60.
 
-3. Le sessioni del Consiglio vengono annunciate con un anticipo di almeno 30 giorni civili, salvo nei casi urgenti.
+3. Le sessioni del Consiglio vengono annunciate con un anticipo di almeno
+30 giorni civili, salvo nei casi urgenti.
 4. Le sessioni si svolgono presso la sede dell’Organizzazione, a meno che il Consiglio non decida diversamente con votazione speciale. Se il Consiglio si riunisce, su
 invito di un membro, in un luogo diverso dalla sede dell’Organizzazione, le spese
 supplementari che ne derivano sono a carico del membro suddetto.
@@ -1528,7 +1529,8 @@ l’entrata in vigore della modifica.
 8
 
 Prorogato fino al 30 set. 2010 dalla Dec. del Consiglio internazionale del cacao
-dei 16/17 gen. 2008 (RU 2008 4019).
+dei 16/17 gen. 2008 (RU 2008 4019) e fino al 30 set. 2012 dalla Dec. del Consiglio
+internazionale del cacao dei 23/26 mar. 2010 (RU 2010 2303).
 
 29
 
@@ -2623,24 +2625,24 @@ Venezuela
 
 Cacao. Acc. del 2001
 
-Campo d’applicazione il 9 marzo 200613
+Campo di applicazione il 28 aprile 201013
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-Applicazione a titolo
-provvisorio (ap)
+Firmato senza riserva
+di ratificazione (F)
 
 Austriaa b
 Belgioa b
 Brasilec
 Camerunc
+Ceca, Repubblicaa b
 Cipro
-Comunità europea
-(CE/UE/CEE)a
-Côte d’Ivoirec
+Côte d'Ivoirec
 Danimarcaa b
-Equadorc
+Dominicana, Repubblicac
+Ecuadorc
 Estoniaa b
 Finlandiaa b
 Franciaa b
@@ -2655,14 +2657,13 @@ Lituaniaa b
 Lussemburgoa b
 Malaysiac d
 Maltaa b
+Nicaraguac
 Nigeriac
 Paesi Bassia b
 Papua Nuova Guineac
 Poloniaa b
 Portogalloa b
 Regno Unitoa b
-Repubblica Cecaa b
-Repubblica Dominicanac
 Russiaa
 Slovacchiaa b
 Sloveniaa b
@@ -2676,28 +2677,10 @@ Togoc d
 24 settembre
 30 giugno
 12 dicembre
-
-2002
-2002
-2004
-2003
-2002
-
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-
-2005
-2005
-2005
-2005
-2005
-
 12 dicembre
 14 novembre
 12 dicembre
+2 novembre
 13 ottobre
 12 dicembre
 12 dicembre
@@ -2713,14 +2696,13 @@ Togoc d
 12 dicembre
 16 maggio
 12 dicembre
+3 agosto
 11 marzo
 12 dicembre
 27 settembre
 12 dicembre
 12 dicembre
 12 dicembre
-12 dicembre
-2 novembre
 24 dicembre
 28 marzo
 12 dicembre
@@ -2729,9 +2711,19 @@ Togoc d
 3 giugno
 26 ottobre
 
+13
+
+Entrata in vigore
+
+2002
+2002
+2004
+2003
 2002
 2002
 2002
+2002
+2005
 2003 A
 2002
 2002
@@ -2745,23 +2737,22 @@ Togoc d
 2002
 2002
 2002
-2002 ap
+2002 F
 2002
+2009 A
 2003 A
 2002
 2004
 2002
 2002
 2002
-2002
-2005
 2002 A
 2003
 2002
 2002
 2002
 2003
-2001 ap
+2001 F
 
 2 novembre
 2 novembre
@@ -2779,6 +2770,28 @@ Togoc d
 2 novembre
 2 novembre
 2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+1° ottobre
+2 novembre
+3 agosto
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+1° ottobre
 
 2005
 2005
@@ -2796,45 +2809,32 @@ Togoc d
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2003
+2005
+2009
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2003
 
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-2 novembre
-
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-
-13
-
-Entrata in vigore
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Completa quelli in RU 2004 1348, 2006 2169 e 2010 2303.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 37
 
@@ -2846,14 +2846,16 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
-Applicazione a titolo
-provvisorio (ap)
+Firmato senza riserva
+di ratificazione (F)
 
 Trinidad e Tobago
 Ungheriaa b
+Unione europeaa
 Venezuelac
 
 17 febbraio
+12 dicembre
 12 dicembre
 20 aprile
 
@@ -2868,8 +2870,10 @@ Entrata in vigore
 
 2004 A
 2002
+2002
 2005 A
 
+2 novembre
 2 novembre
 2 novembre
 2 novembre
@@ -2880,6 +2884,7 @@ In qualità di membro esportatore.
 Questo Stato Parte applica l’Acc. a titolo provvisorio a partire dal 1° ott. 2003
 (RU 2004 1348).
 
+2005
 2005
 2005
 2005
