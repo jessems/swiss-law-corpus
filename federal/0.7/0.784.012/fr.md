@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Instrument d'amendement du 24 novembre 2006 à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998 et de Marrakech 2002 (avec annexe)"
 lang: "fr"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20090716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20090716-fr-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Adopté à Antalya le 24 novembre 2006
 Instrument de ratification déposé par la Suisse le 13 mai 2008
 Entré en vigueur pour la Suisse le 13 mai 2008
 
-(Etat le 16
-
-juillet 2009)
+(Etat le 28 avril 2010)
 
 (Version consolidée)2
 Préambule
@@ -951,8 +949,8 @@ révision partielle ou, exceptionnellement, totale du Règlement des radiocommun
 relevant de sa compétence et se rapportant à son ordre du jour. Les autres
 fonctions de cette conférence sont énoncées dans la Convention.
 
-90
 2. Les conférences mondiales des radiocommunications sont convoquées
+90
 PP-98 normalement tous les trois ans à quatre ans; cependant, conformément aux
 PP-06 dispositions pertinentes de la Convention, une telle conférence peut ne pas
 être convoquée ou une conférence additionnelle peut être convoquée.
@@ -2602,29 +2600,39 @@ service.
 Télégraphie: Forme de télécommunication dans laquelle les informations
 transmises sont destinées à être enregistrées à l’arrivée sous forme d’un
 document graphique; ces informations peuvent dans certains cas être présentées sous une autre forme ou enregistrées pour un usage ultérieur.
-Note: Un document graphique est un support d’information sur lequel est
-enregistré de façon permanente un texte écrit ou imprimé ou une image fixe,
-et qui est susceptible d’être classé et consulté.
+
 35
 
 0.784.012
 
+Télécommunications
+
+Note: Un document graphique est un support d’information sur lequel est
+enregistré de façon permanente un texte écrit ou imprimé ou une image fixe,
+et qui est susceptible d’être classé et consulté.
 1017
 
-Télécommunications
+36
 
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Champ d’application le 16 juillet 20096
+Constitution modifiée de l’Union internationale des télécommunications.
+Antalya 2006
+
+0.784.012
+
+Champ d’application le 28 avril 20106
 Etats parties
 
 Ratification
 
+Arabie Saoudite*
 Australie
 Bahreïn*
 Bélarus*
 Bulgarie*
+Cité du Vatican*
 Congo (Kinshasa)
 Danemark* **
 Espagne*
@@ -2635,17 +2643,24 @@ Japon
 Koweït*
 Liban*
 Libéria
+Liechtenstein* **
+Malte* **
 Myanmar*
+Nouvelle-Zélande* **
+Oman
 Qatar
 Roumanie* **
 Slovaquie
+Slovénie*
 Suisse*
 Vietnam*
 
+5 août
 17 avril
 7 mai
 28 juin
 7 juillet
+22 juillet
 25 mars
 5 novembre
 5 mai
@@ -2656,19 +2671,26 @@ Vietnam*
 4 octobre
 3 mars
 8 octobre
+20 novembre
+4 août
 25 mars
+17 août
+3 juillet
 4 octobre
 17 juillet
 11 mars
+26 août
 13 mai
 16 août
 
 Entrée en vigueur
 
+2009
 2008
 2009
 2007
 2008
+2009
 2009 A
 2008
 2009
@@ -2680,16 +2702,23 @@ Entrée en vigueur
 2009
 2008
 2009
+2009
+2009
+2009
+2009
 2007
 2008
 2008
+2009
 2008
 2007
 
+5 août
 17 avril
 7 mai
 1er janvier
 7 juillet
+22 juillet
 25 mars
 5 novembre
 5 mai
@@ -2700,31 +2729,43 @@ Entrée en vigueur
 1er janvier
 3 mars
 8 octobre
+20 novembre
+4 août
 25 mars
+17 août
+3 juillet
 1er janvier
 17 juillet
 11 mars
+26 août
 13 mai
 1er janvier
 
-2008
-2009
-2008
-2008
-2009
-2008
-2009
-2009
-2009
-2008
-2008
-2008
 2009
 2008
 2009
 2008
 2008
+2009
+2009
 2008
+2009
+2009
+2009
+2008
+2008
+2008
+2009
+2008
+2009
+2009
+2009
+2009
+2009
+2008
+2008
+2008
+2009
 2008
 2008
 
@@ -2733,15 +2774,20 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections faites à la fin de la Conférence de
-plénipotentiaires additionnelle de l’Union internationale des télécommunications font
-partie des Actes finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en
-français, en allemand et en anglais pourront être obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections faites à la fin de la Conférence de plénipotentiaires additionnelle de l’Union internationale des télécommunications font partie des Actes
+finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français, en
+allemand et en anglais pourront être obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 6
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-36
+37
+
+0.784.012
+
+38
+
+Télécommunications

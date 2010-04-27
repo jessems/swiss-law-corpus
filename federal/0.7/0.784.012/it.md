@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Strumento di emendamento del 24 novembre 2006 alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994, di Minneapolis 1998 e di Marrakech 2002 (con annesso)"
 lang: "it"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20090716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20090716-it-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adottato ad Antalya il 24 novembre 2006
 Ratificato con strumenti depositati dalla Svizzera il 13 maggio 2008
 Entrato in vigore per la Svizzera il 13 maggio 2008
 
-(Stato 16 luglio 2009)
+(Stato 28 aprile 2010)
 
 (Versione consolidata)3
 Preambolo
@@ -2544,12 +2544,13 @@ Telecomunicazioni
 
 Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di informazioni sotto forma di parole.
 
-Campo d'applicazione il 16 luglio 20097
+Campo d’applicazione il 28 aprile 20107
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Arabia Saudita*
 Australia
 Bahrein*
 Belarus*
@@ -2562,15 +2563,22 @@ Giappone
 Kuwait*
 Libano*
 Liberia
+Liechtenstein* **
+Malta* **
 Myanmar*
+Nuova Zelanda* **
+Oman
 Qatar
 Romania* **
 Slovacchia
+Slovenia*
 Spagna*
 Stati Uniti*
 Svizzera*
+Vaticano, Città del*
 Vietnam*
 
+5 agosto
 17 aprile
 7 maggio
 28 giugno
@@ -2583,17 +2591,24 @@ Vietnam*
 4 ottobre
 3 marzo
 8 ottobre
+20 novembre
+4 agosto
 25 marzo
+17 agosto
+3 luglio
 4 ottobre
 17 luglio
 11 marzo
+26 agosto
 5 maggio
 16 gennaio
 13 maggio
+22 luglio
 16 agosto
 
 Entrata in vigore
 
+2009
 2008
 2009
 2007
@@ -2607,14 +2622,21 @@ Entrata in vigore
 2009
 2008
 2009
+2009
+2009
+2009
+2009
 2007
 2008
 2008
 2009
 2009
+2009
 2008
+2009
 2007
 
+5 agosto
 17 aprile
 7 maggio
 1° gennaio
@@ -2627,23 +2649,24 @@ Entrata in vigore
 1° gennaio
 3 marzo
 8 ottobre
+20 novembre
+4 agosto
 25 marzo
+17 agosto
+3 luglio
 1° gennaio
 17 luglio
 11 marzo
+26 agosto
 5 maggio
 16 gennaio
 13 maggio
+22 luglio
 1° gennaio
 
-2008
-2009
-2008
-2008
 2009
 2008
 2009
-2008
 2008
 2008
 2009
@@ -2653,8 +2676,20 @@ Entrata in vigore
 2008
 2008
 2009
+2008
+2009
+2009
+2009
+2009
 2009
 2008
+2008
+2008
+2009
+2009
+2009
+2008
+2009
 2008
 
 *
@@ -2662,9 +2697,11 @@ Entrata in vigore
 
 Riserve e dichiarazioni .
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni fatte al termine della Conferenza addizionale dei
+plenipotenziari dell’Unione internazionale delle telecomunicazioni sono parte integrante
+degli Atti finali della Conferenza. Esse non sono pubblicate nella RU. Il testo, in francese,
+tedesco o inglese, può essere ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 7
 
