@@ -4,8 +4,8 @@ sr: "0.784.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/442"
 title: "Änderungsurkunde vom 24. November 2006 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 und Marrakesch 2002 geänderten Konstitution der Internationalen Fernmeldeunion (mit Anlage)"
 lang: "de"
-version: "2009-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20090716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20090716-de-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/442/20100428/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-442-20100428-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Antalya am 24. November 2006
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Mai 2008
 Für die Schweiz in Kraft getreten am 13. Mai 2008
 
-(Stand am 16. Juli 2009)
+(Stand am 28. April 2010)
 
 (Konsolidierte Fassung)3
 Präambel
@@ -147,7 +147,7 @@ verbessern;
 
 2
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -306,7 +306,7 @@ stimmberechtigt.
 
 4
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -478,7 +478,7 @@ das Generalsekretariat.
 
 6
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 Art. 8
@@ -572,20 +572,21 @@ prüft die von den Mitgliedstaaten formulierten Änderungsvorschläge
 zu dieser Konstitution und zur Konvention und nimmt sie gegebenenfalls an, wobei sie nach Artikel 55 dieser Konstitution bzw. nach
 den einschlägigen Bestimmungen der Konvention vorgeht;
 
-58
-
-j)
-
-schliesst oder revidiert gegebenenfalls die Abkommen zwischen der
 7
 
 0.784.012
 
 Fernmeldeverkehr
 
+58
+
+j)
+
+schliesst oder revidiert gegebenenfalls die Abkommen zwischen der
 Union und anderen internationalen Organisationen, prüft jedes vom
 Rat im Namen der Union mit solchen Organisationen geschlossene
 vorläufige Abkommen und entscheidet darüber nach ihrem Ermessen;
+
 58A
 PP-98
 PP-02
@@ -655,23 +656,21 @@ dass bei ihrer Wahl eine ausgewogene geographische Verteilung auf
 die Regionen der Welt gebührend berücksichtigt wird; darüber hinaus sollten die in Nummer 154 dieser Konstitution dargelegten
 Grundsätze gebührend berücksichtigt werden;
 
-63
-
-c)
-
-dass die Mitglieder des Funkregulierungsausschusses aufgrund ihrer
-
 8
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
+63
 PP-94
 PP-98
 PP-02
 
+c)
+
 0.784.012
 
+dass die Mitglieder des Funkregulierungsausschusses aufgrund ihrer
 persönlichen Qualifikation und aus dem Kreise der von den Mitgliedstaaten als Staatsangehörige ihres Landes vorgeschlagenen
 Kandidaten gewählt werden. Jeder Mitgliedstaat darf nur einen einzigen Kandidaten vorschlagen. Die Mitglieder des Funkregulierungsausschusses dürfen nicht dieselbe Staatsangehörigkeit besitzen
 wie der Direktor des Funkbüros; bei ihrer Wahl sind der Grundsatz
@@ -727,31 +726,32 @@ PP-02
 (2bis) Der Rat erstellt einen Bericht über seine Empfehlungen für die Politik und die strategische Planung der Union und deren finanzielle
 Auswirkungen; zu diesem Zweck bedient er sich der nach Nummer
 74A vom Generalsekretär vorbereiteten Unterlagen.
-
-71
-
-(3) Er sorgt für eine erfolgreiche Koordinierung der Tätigkeiten der
 9
 
 0.784.012
 
 Fernmeldeverkehr
 
+71
+
+(3) Er sorgt für eine erfolgreiche Koordinierung der Tätigkeiten der
 Union und übt eine wirksame Finanzkontrolle über das Generalsekretariat und die drei Sektoren aus.
+
 72
 
 (4) Er trägt, entsprechend dem Zweck der Union, zur Entwicklung des
 Fernmeldewesens in den Entwicklungsländern mit allen ihm zur
 Verfügung stehenden Mitteln bei, einschliesslich der Teilnahme der
 Union an den entsprechenden Programmen der Vereinten Nationen.
-Art. 11
 
 73
 
-Generalsekretariat
-
 1. (1) Das Generalsekretariat wird von einem Generalsekretär geleitet, der
 von einem Vizegeneralsekretär unterstützt wird.
+
+Art. 11
+
+Generalsekretariat
 
 73bis
 PP-06
@@ -782,8 +782,8 @@ für alle administrativen und finanziellen Aspekte der Tätigkeiten der Union ve
 75
 PP-98
 
-Aufgehoben
 76
+Aufgehoben
 PP-98
 PP-06
 76A
@@ -797,7 +797,7 @@ PP-98
 unterstützt den Generalsekretär bei der Ausübung seines Amtes und übernimmt die besonderen Aufgaben, die ihm der Generalsekretär überträgt. Er
 übt das Amt des Generalsekretärs während dessen Abwesenheit aus.
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -940,7 +940,7 @@ grösser ist.
 
 12
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 94
@@ -1080,7 +1080,7 @@ c)
 
 das von einem gewählten Direktor geleitete Büro für die Standardisierung im Fernmeldewesen.
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 110
@@ -1196,7 +1196,7 @@ wobei er den Fortgang der in sein Entwicklungsprogramm vorgesehenen Projekte üb
 
 16
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -1358,7 +1358,7 @@ Büro für die Entwicklung des Fernmeldewesens
 
 Die Aufgaben des Direktors des Büros für die Entwicklung des Fernmeldewesens sind in der Konvention enthalten.
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -1481,7 +1481,7 @@ PP-98
 
 20
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -1632,7 +1632,7 @@ PP-98
 
 22
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -1722,8 +1722,8 @@ PP-02 Art. 32
 Geschäftsordnung der Konferenzen, Versammlungen und
 Tagungen der Union
 
-177
 1. Die von der Konferenz der Regierungsbevollmächtigten angenommene
+177
 PP-98 Geschäftsordnung der Konferenzen, Versammlungen und Tagungen der
 PP-02 Union gelten für die Vorbereitung von Konferenzen und Versammlungen,
 für die Organisation der Arbeiten und die Leitung der Beratungen bei den
@@ -1741,7 +1741,7 @@ als Dokument dieser Konferenzen oder Versammlungen veröffentlicht.
 
 24
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -1845,7 +1845,7 @@ Bestimmungen dieser Konstitution, der Konvention und der Vollzugsordnungen zu un
 
 26
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 Art. 40
@@ -1948,7 +1948,7 @@ Notrufe und Notmeldungen
 Die Funkstellen sind verpflichtet, Notrufe und Notmeldungen, woher sie
 auch kommen mögen, mit unbedingtem Vorrang aufzunehmen, diese Meldungen ebenso zu beantworten und das Erforderliche sofort zu veranlassen.
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 Art. 47
@@ -2053,7 +2053,7 @@ wirksam.
 
 30
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 Art. 53
@@ -2132,7 +2132,7 @@ Eine solche vorläufige Anwendung wird nur dann wirksam, wenn der Mitgliedstaat 
 4. Diese vorläufige Anwendung dauert für einen Mitgliedstaat so lange, bis
 PP-98 er dem Generalsekretär seine Entscheidung hinsichtlich der Anerkennung
 der Verbindlichkeit einer solchen Revision notifiziert.
-219− Aufgehoben
+219 Aufgehoben
 221
 PP-98
 221A 5bis. Wenn ein Mitgliedstaat dem Generalsekretär seine Entscheidung hinPP-98 sichtlich der Anerkennung der Verbindlichkeit nach Nummer 218 nicht
@@ -2148,15 +2148,15 @@ Mitgliedstaat bei der Unterzeichnung der Vollzugsordnungen oder jeglicher
 
 32
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
 
 Revisionen der Vollzugsordnungen möglicherweise formuliert hat, vorausgesetzt, dass dieser Mitgliedstaat den Vorbehalt aufrechterhält, wenn er dem
 Generalsekretär seine Anerkennung der Verbindlichkeit notifiziert.
-Aufgehoben
 222
+Aufgehoben
 PP-98
 223
 7. Der Generalsekretär unterrichtet die Mitgliedstaaten umgehend über jede
@@ -2194,8 +2194,8 @@ Dritteln der bei der Konferenz der Regierungsbevollmächtigten akkreditierten st
 228
 5. Sofern in den vorhergehenden Absätzen dieses Artikels, die massgebend
 PP-98 sind, nichts anderes bestimmt ist, gilt die Geschäftsordnung der KonferenPP-02 zen, Versammlungen und Tagungen der Union.
-6. Alle von einer Konferenz der Regierungsbevollmächtigten angenomme229
-PP-98 nen Änderungen dieser Konstitution treten insgesamt und in Form einer
+229
+6. Alle von einer Konferenz der Regierungsbevollmächtigten angenommePP-98 nen Änderungen dieser Konstitution treten insgesamt und in Form einer
 einzigen Änderungsurkunde zu einem von der Konferenz festgelegten Zeitpunkt zwischen den Mitgliedstaaten in Kraft, die bis zu diesem Zeitpunkt
 ihre Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu
 dieser Konstitution und zur Änderungsurkunde hinterlegt haben. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt zu nur einem Teil
@@ -2261,7 +2261,7 @@ Zeitpunkt des Eingangs der Notifikation beim Generalsekretär an gerechnet.
 
 SR 0.120
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 Art. 58
@@ -2358,7 +2358,7 @@ Betriebsunternehmen: Jede Privatperson, jede Gesellschaft, jedes Unternehmen ode
 betreibt, welche für die Wahrnehmung eines internationalen Fernmeldedienstes bestimmt ist oder bei einem solchen Dienst schädliche Störungen
 verursachen kann.
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
 0.784.012
@@ -2453,10 +2453,10 @@ Telefonie: Form des Fernmeldeverkehrs, die im Wesentlichen für den Austausch vo
 
 0.784.012
 
-Konstitution der Internationalen Fernmeldeunion - Änderungsurkunde
+Konstitution der Internationalen Fernmeldeunion. Änderungsurkunde
 Antalya 2006
 
-Geltungsbereich am 16. Juli 20097
+Geltungsbereich am 28. April 20107
 Vertragsstaaten
 
 Ratifikation
@@ -2476,11 +2476,18 @@ Kongo (Kinshasa)
 Kuwait*
 Libanon*
 Liberia
+Liechtenstein* **
+Malta* **
 Myanmar*
+Neuseeland* **
+Oman
 Rumänien* **
+Saudi-Arabien*
 Schweiz*
 Slowakei
+Slowenien*
 Spanien*
+Vatikanstadt*
 Vereinigte Staaten*
 Vietnam*
 
@@ -2509,15 +2516,28 @@ Vietnam*
 2009
 8. Oktober
 2008
+20. November 2009
+4. August
+2009
 25. März
+2009
+17. August
+2009
+3. Juli
 2009
 17. Juli
 2008
+5. August
+2009
 13. Mai
 2008
 11. März
 2008
+26. August
+2009
 5. Mai
+2009
+22. Juli
 2009
 16. Januar
 2009
@@ -2549,15 +2569,28 @@ Vietnam*
 2009
 8. Oktober
 2008
+20. November 2009
+4. August
+2009
 25. März
+2009
+17. August
+2009
+3. Juli
 2009
 17. Juli
 2008
+5. August
+2009
 13. Mai
 2008
 11. März
 2008
+26. August
+2009
 5. Mai
+2009
+22. Juli
 2009
 16. Januar
 2009
@@ -2567,13 +2600,13 @@ Vietnam*
 *
 **
 
-Vorbehalte und Erklärungen.
-Einwendungen.
+Vorbehalte und Erklärungen
+Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen zum Abschluss der Zusätzlichen
 Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind
 Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht.
 Die französischen, deutschen und englischen Texte können bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 7
 
