@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Strumento di emendamento alla Costituzione dell'Unione internazionale delle telecomunicazioni così come emendata dalle Conferenze di plenipotenziari di Kyoto 1994 e di Minneapolis 1998, del 18 ottobre 2002 (con annesso)"
 lang: "it"
-version: "2008-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20080110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20080110-it-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20100428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Adottato a Marrakech il 18 ottobre 2002
 Ratificato con strumenti depositati dalla Svizzera il 17 gennaio 2006
 Entrato in vigore per la Svizzera il 17 gennaio 2006
 
-(Stato 10 gennaio 2008)
+(Stato 28 aprile 2010)
 
 (Versione consolidata)
 Preambolo
@@ -1414,8 +1414,6 @@ di plenipotenziari.
 
 Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
-0.784.011
-
 154
 
 2. Il criterio prevalente nel reclutare e stabilire le condizioni d’impiego del
@@ -1423,14 +1421,15 @@ personale deve essere la necessità di garantire all’Unione i servizi di perso
 in possesso delle massime qualità di efficacia, di competenza e d’integrità.
 Va debitamente presa in considerazione l’importanza di un reclutamento
 effettuato su una base geografica la più ampia possibile.
+Art. 28
 
 155
 
-1. Le spese dell’Unione comprendono le spese inerenti:
-
-Art. 28
+0.784.011
 
 Finanze dell’Unione
+
+1. Le spese dell’Unione comprendono le spese inerenti:
 
 156
 
@@ -2500,7 +2499,7 @@ Telefonia: Mezzo di telecomunicazione essenzialmente destinato allo scambio di i
 
 Telecomunicazioni
 
-Campo d’applicazione il 10 gennaio 20087
+Campo di applicazione il 28 aprile 20107
 Stati partecipanti
 
 Ratifica
@@ -2516,10 +2515,13 @@ Austria*
 Bahrein
 Belarus
 Botswana
+Brasile
 Bulgaria
 Cambogia
 Canada
 Ceca, Repubblica
+Cipro
+Congo (Kinshasa)
 Corea (Sud)
 Danimarca
 Ecuador
@@ -2527,25 +2529,22 @@ Egitto
 Emirati Arabi Uniti
 Estonia
 Finlandia
+Francia
 Gabon
 Germania
 Giappone
 Indonesia
+Iran
 Iraq
 Kiribati
 Kuwait
 Lettonia
+Libano
+Liberia
 Libia
 Liechtenstein
 Lituania
 Lussemburgo
-Malaysia
-Malta
-Messico
-Moldova
-Monaco
-Montenegro
-Nuova Zelanda
 
 5 novembre
 24 giugno
@@ -2557,10 +2556,13 @@ Nuova Zelanda
 20 settembre
 9 agosto
 14 novembre
+10 febbraio
 3 agosto
 18 dicembre
 26 aprile
 18 dicembre
+30 maggio
+25 marzo
 5 maggio
 20 giugno
 16 giugno
@@ -2568,25 +2570,22 @@ Nuova Zelanda
 6 gennaio
 12 gennaio
 19 ottobre
+23 aprile
 21 luglio
 6 dicembre
 2 luglio
 3 febbraio
+22 giugno
 8 febbraio
 10 gennaio
 10 settembre
 25 novembre
+3 marzo
+8 ottobre
 10 luglio
 13 aprile
 7 dicembre
 27 aprile
-24 dicembre
-6 aprile
-18 ottobre
-15 settembre
-29 luglio
-21 luglio
-20 giugno
 
 7
 
@@ -2604,10 +2603,13 @@ Entrata in vigore
 2004
 2006
 2006
+2010
 2004
 2003
 2004
 2003
+2008
+2009 A
 2004
 2003
 2004
@@ -2615,25 +2617,22 @@ Entrata in vigore
 2005
 2005
 2004
+2008
 2004
 2006
 2004
 2005
+2009
 2006 A
 2007 A
 2007
 2005
+2009 A
+2008 A
 2007
 2006
 2006
 2007
-2004
-2004
-2005
-2004
-2004 A
-2006 A
-2006
 
 5 novembre
 24 giugno
@@ -2645,10 +2644,13 @@ Entrata in vigore
 20 settembre
 9 agosto
 14 novembre
+10 febbraio
 3 agosto
 1° gennaio
 26 aprile
 1° gennaio
+30 maggio
+25 marzo
 5 maggio
 1° gennaio
 16 giugno
@@ -2656,25 +2658,22 @@ Entrata in vigore
 6 gennaio
 12 gennaio
 19 ottobre
+23 aprile
 27 luglio
 6 dicembre
 2 luglio
 3 febbraio
+22 giugno
 8 febbraio
 10 gennaio
 10 settembre
 25 novembre
+3 marzo
+8 ottobre
 10 luglio
 13 aprile
 7 dicembre
 27 aprile
-24 dicembre
-6 aprile
-18 ottobre
-15 settembre
-29 luglio
-21 luglio
-20 giugno
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
@@ -2689,10 +2688,13 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2004
 2006
 2006
+2010
 2004
 2004
 2004
 2004
+2008
+2009
 2004
 2004
 2004
@@ -2700,25 +2702,22 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2005
 2005
 2004
+2008
 2004
 2006
 2004
 2006
+2009
 2006
 2007
 2007
 2005
+2009
+2008
 2007
 2006
 2006
 2007
-2004
-2004
-2005
-2004
-2004
-2006
-2006
 
 Unione internazionale delle telecomunicazioni – Emendamento alla Cost.
 
@@ -2727,11 +2726,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Malaysia
+Malta
+Messico
+Moldova
+Monaco
+Montenegro
+Myanmar
+Nuova Zelanda
 Oman
+Paesi Bassi*
+Antille olandesi
+Aruba
 Pakistan
 Panama
+Paraguay
 Perù
 Qatar
+Romania*
 Ruanda
 Saint Kitts e Nevis
 San Marino
@@ -2741,19 +2753,35 @@ Slovacchia
 Slovenia
 Somalia
 Spagna*
+Stati Uniti d’America*
 Sudafrica
+Sudan
 Svezia
 Svizzera*
 Trinidad e Tobago
 Turchia
 Uzbekistan
+Vaticano, Città del
 Vietnam
 
+24 dicembre
+6 aprile
+18 ottobre
+15 settembre
+29 luglio
+21 luglio
+25 marzo
+20 giugno
 25 ottobre
+21 novembre
+21 novembre
+21 novembre
 10 gennaio
 27 agosto
+9 gennaio
 18 ottobre
 22 dicembre
+17 luglio
 5 ottobre
 15 marzo
 14 febbraio
@@ -2763,12 +2791,15 @@ Vietnam
 13 settembre
 24 giugno
 16 maggio
+16 gennaio
 18 ottobre
+23 giugno
 22 dicembre
 17 gennaio
 16 febbraio
 3 marzo
 19 gennaio
+22 luglio
 12 novembre
 
 *
@@ -2778,10 +2809,23 @@ Vietnam
 Entrata in vigore
 
 2004
-2007
 2004
+2005
+2004
+2004 A
+2006 A
+2009
 2006
 2004
+2008
+2008
+2008
+2007
+2004
+2009
+2006
+2004
+2008
 2006
 2006 A
 2006
@@ -2791,19 +2835,35 @@ Entrata in vigore
 2007
 2005 A
 2006
+2009
+2006
 2006
 2003
 2006
 2004 A
 2006
 2007 A
+2009
 2003
 
+24 dicembre
+6 aprile
+18 ottobre
+15 settembre
+29 luglio
+21 luglio
+25 marzo
+20 giugno
 25 ottobre
+21 novembre
+21 novembre
+21 novembre
 10 gennaio
 27 agosto
+9 gennaio
 18 ottobre
 22 dicembre
+17 luglio
 5 ottobre
 15 marzo
 14 febbraio
@@ -2813,19 +2873,35 @@ Entrata in vigore
 13 settembre
 24 giugno
 16 maggio
+16 gennaio
 18 ottobre
+23 giugno
 22 dicembre
 17 gennaio
 16 febbraio
 3 marzo
 19 gennaio
+22 luglio
 12 novembre
 
 2004
-2007
+2004
+2005
+2004
 2004
 2006
+2009
+2006
 2004
+2008
+2008
+2008
+2007
+2004
+2009
+2006
+2004
+2008
 2006
 2006
 2006
@@ -2835,12 +2911,15 @@ Entrata in vigore
 2007
 2005
 2006
+2009
+2006
 2006
 2003
 2006
 2004
 2006
 2007
+2009
 2003
 
 Riserve e dichiarazioni.
