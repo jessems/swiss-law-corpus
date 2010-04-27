@@ -4,14 +4,13 @@ sr: "0.515.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888"
 title: "Convenzione del 10 dicembre 1976 sul divieto dell'uso di tecnica di modifica dell'ambiente a fini militari e ad ogni altro scopo ostile (con All. e Acc. interpretativi)"
 lang: "it"
-version: "2005-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20051003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20051003-it-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1888_1888_1888/20100428/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1888_1888_1888-20100428-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.515.06
+Traduzione1
 
 Convenzione
 sul divieto dell’uso di tecniche di modifica
@@ -22,11 +21,13 @@ Approvata dall’Assemblea federale il 18 marzo 19882
 Istrumento d’adesione depositato dalla Svizzera il 5 agosto 1988
 Entrata in vigore per la Svizzera il 5 agosto 1988
 
-(Stato 15 novembre 2005)
+(Stato 28 aprile 2010)
 
 Gli Stati parti della presente Convenzione,
-guidati dall’interesse del rafforzamento della pace e desiderosi di contribuire ad arrestare la corsa agli armamenti, a realizzare un disarmo generale e completo sotto un
-controllo internazionale rigoroso ed efficace, nonché a preservare l’umanità dal pericolo di veder utilizzati nuovi metodi di guerra,
+guidati dall’interesse del rafforzamento della pace e desiderosi di contribuire ad
+arrestare la corsa agli armamenti, a realizzare un disarmo generale e completo sotto
+un controllo internazionale rigoroso ed efficace, nonché a preservare l’umanità dal
+pericolo di veder utilizzati nuovi metodi di guerra,
 risoluti a proseguire negoziati al fine di realizzare degli effettivi progressi verso
 nuove misure nel campo del disarmo,
 riconoscendo che il progresso della scienza e della tecnica può aprire delle nuove
@@ -45,7 +46,6 @@ desiderosi inoltre di contribuire al rafforzamento della fiducia tra le nazioni 
 nuovo miglioramento della situazione internazionale, conformemente agli scopi ed
 ai principi della Carta delle Nazioni Unite3,
 hanno convenuto quanto segue:
-
 RU 1988 1888; FF 1987 III 685
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -99,13 +99,14 @@ a fini militari e ad ogni altro scopo ostile
 0.515.06
 
 internazionali nel quadro dell’Organizzazione delle Nazioni Unite ed in conformità
-della sua Carta. Tali procedure internazionali possono comprendere i servizi di organizzazioni internazionali appropriate, nonché quelli di un comitato consultivo di
+della sua Carta. Tali procedure internazionali possono comprendere i servizi di
+organizzazioni internazionali appropriate, nonché quelli di un comitato consultivo di
 esperti, come previsto dal paragrafo 2 del presente articolo.
 2. Ai fini enunciati nel paragrafo 1 del presente articolo, il Depositario, nel mese
 che seguirà la ricezione di una domanda proveniente da uno Stato parte, convocherà
 un comitato consultivo di esperti. Ogni Stato parte può designare un esperto in seno
-a detto comitato, le cui funzioni ed il cui regolamento interno sono enunciati
-nell’allegato che costituisce parte integrante della Convenzione. Il comitato consultivo comunicherà al Depositario un riassunto delle proprie constatazioni di fatto ove
+a detto comitato, le cui funzioni ed il cui regolamento interno sono enunciati nell’allegato che costituisce parte integrante della Convenzione. Il comitato consultivo
+comunicherà al Depositario un riassunto delle proprie constatazioni di fatto ove
 figureranno tutti i giudizi ed informazioni presentati al comitato nel corso delle sue
 deliberazioni. Il Depositario distribuirà il riassunto a tutti gli Stati parti.
 3. Ogni Stato parte della presente Convenzione che abbia motivi di ritenere che un
@@ -137,7 +138,8 @@ Prevenzione della guerra
 
 Art. VIII
 1. Cinque anni dopo l’entrata in vigore della presente Convenzione, il Depositario
-convocherà una conferenza degli Stati parti della Convenzione, a Ginevra (Svizzera). Tale Conferenza esaminerà il funzionamento della Convenzione al fine di assicurarsi che i suoi obiettivi e le sue disposizioni sono in via di realizzazione; essa
+convocherà una conferenza degli Stati parti della Convenzione, a Ginevra (Svizzera). Tale Conferenza esaminerà il funzionamento della Convenzione al fine di
+assicurarsi che i suoi obiettivi e le sue disposizioni sono in via di realizzazione; essa
 esaminerà in particolare l’efficacia delle disposizioni del paragrafo 1 dell’articolo 1
 per eliminare i pericoli di un’utilizzazione di tecniche di modifica dell’ambiente a
 fini militari o ad ogni altro scopo ostile.
@@ -152,8 +154,7 @@ dieci di essi, con prevalenza del numero minore tra i due, risponda affermativam
 Art. IX
 1. La presente Convenzione è aperta alla firma di tutti gli Stati. Ogni Stato che non
 avrà firmato la presente Convenzione prima della sua entrata in vigore conformemente al paragrafo 3 del presente articolo potrà aderirvi in ogni momento.
-2. La presente Convenzione sarà soggetta alla ratifica degli Stati firmatari. Gli strumenti di ratifica o di adesione saranno depositati presso il Segretario generale
-dell’Organizzazione delle Nazioni Unite.
+2. La presente Convenzione sarà soggetta alla ratifica degli Stati firmatari. Gli strumenti di ratifica o di adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. La presente Convenzione entrerà in vigore successivamente al deposito degli
 strumenti di ratifica da parte di venti Governi, conformemente al paragrafo 2 del
 presente articolo.
@@ -163,8 +164,7 @@ vigore alla data del deposito dei loro strumenti di ratifica o di adesione.
 deposito di ogni strumento di ratifica o di adesione, della data di entrata in vigore
 della presente Convenzione, di tutti gli emendamenti ad essa relativi nonché della
 ricezione di ogni altra comunicazione.
-6. La presente Convenzione sarà registrata dal Depositario conformemente
-all’articolo 102 della Carta delle Nazioni Unite.
+6. La presente Convenzione sarà registrata dal Depositario conformemente all’articolo 102 della Carta delle Nazioni Unite.
 
 4
 
@@ -177,9 +177,8 @@ Art. X
 La presente Convenzione i cui testi francese, inglese, arabo, cinese, spagnolo e russo
 fanno ugualmente fede, sarà depositata presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne invierà copie debitamente certificate conformi ai
 Governi degli Stati che avranno firmato la Convenzione o che vi avranno aderito.
-In fede di che i sottoscritti, debitamente autorizzati a tale scopo dai rispettivi
-Governi, hanno firmato la presente Convenzione, aperta alla firma a Ginevra il
-diciotto maggio millenovecentosettantasette.
+In fede di che i sottoscritti, debitamente autorizzati a tale scopo dai rispettivi Governi, hanno firmato la presente Convenzione, aperta alla firma a Ginevra il diciotto
+maggio millenovecentosettantasette.
 (Seguono le firme)
 
 5
@@ -266,7 +265,7 @@ dell’inizio della conferenza.
 
 Prevenzione della guerra
 
-Campo d’applicazione il 3 ottobre 2005
+Campo di applicazione il 28 aprile 20104
 Stati partecipanti
 
 Ratifica
@@ -289,6 +288,7 @@ Brasile
 Bulgaria
 Canada
 Capo Verde
+Ceca, Repubblica
 Cile
 Cina
 Hong Kong
@@ -310,11 +310,7 @@ Guatemala*
 India
 Irlanda
 Italia
-Kazakistan
-Kuwait*
-Laos
-Lituania
-Malawi
+Kazakstan
 
 22 ottobre
 19 dicembre
@@ -331,6 +327,7 @@ Malawi
 31 maggio
 11 giugno
 3 ottobre
+22 febbraio
 26 aprile
 8 giugno
 8 giugno
@@ -353,10 +350,8 @@ Malawi
 16 dicembre
 27 novembre
 25 aprile
-2 gennaio
-5 ottobre
-16 aprile
-5 ottobre
+
+4
 
 8
 
@@ -377,6 +372,7 @@ Entrata in vigore
 1978
 1981
 1979 A
+1993 S
 1994 A
 2005 A
 2005 A
@@ -399,94 +395,77 @@ Entrata in vigore
 1982
 1981
 2005 A
-1980 A
-1978
-2002 A
-1978 A
 
 22 ottobre
-19 dicembre
-1° novembre
-20 marzo
-15 maggio
-7 settembre
-17 gennaio
-3 ottobre
-5 ottobre
-12 luglio
-30 giugno
-12 ottobre
-5 ottobre
-11 giugno
-3 ottobre
-26 aprile
-8 giugno
-8 giugno
-8 giugno
-5 ottobre
-8 novembre
-2 dicembre
-7 febbraio
-5 ottobre
-5 ottobre
-3 novembre
-1° aprile
-5 ottobre
-24 maggio
-5 ottobre
-9 giugno
-23 agosto
-21 marzo
-15 dicembre
-16 dicembre
-27 novembre
-25 aprile
-2 gennaio
-5 ottobre
-16 aprile
-5 ottobre
-
 1985
-1991
-1981
+19 dicembre 1991
+1° novembre 1981
+20 marzo
 1987
+15 maggio
 2002
-1984
+7 settembre 1984
+17 gennaio
 1990
+3 ottobre
 1979
+5 ottobre
 1978
+12 luglio
 1982
+30 giugno
 1986
+12 ottobre
 1984
+5 ottobre
 1978
+11 giugno
 1981
+3 ottobre
 1979
+1° gennaio 1993
+26 aprile
 1994
+8 giugno
 2005
+8 giugno
 2005
+8 giugno
 2005
+5 ottobre
 1978
-1984
-1986
+8 novembre 1984
+2 dicembre 1986
+7 febbraio
 1996
+5 ottobre
 1978
+5 ottobre
 1978
-1978
+3 novembre 1978
+1° aprile
 1982
+5 ottobre
 1978
+24 maggio
 1983
+5 ottobre
 1978
+9 giugno
 1982
+23 agosto
 1983
+21 marzo
 1988
-1978
-1982
-1981
+15 dicembre 1978
+16 dicembre 1982
+27 novembre 1981
+25 aprile
 2005
-1980
-1978
-2002
-1978
+
+Completa quelli in RU 1988 1896, 1990 1304, 2004 2989, 2005 4995 e 2010 2263.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 0.515.06
 
@@ -500,73 +479,98 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait*
+2 gennaio
+Laos
+5 ottobre
+Lituania
+16 aprile
+Malawi
+5 ottobre
+Maurizio
+9 dicembre
+Mongolia
+19 maggio
+Nicaragua
+6 settembre
+Niger
+17 febbraio
+Norvegia
+15 febbraio
+Nuova Zelanda*
+7 settembre
+Isole Cook
+7 settembre
+Niue
+7 settembre
+Paesi Bassi* a
+15 aprile
+Antille olandesi
+15 aprile
+Aruba
+1° gennaio
+Pakistan
+27 febbraio
+Panama
+13 maggio
+Papua Nuova Guinea
+28 ottobre
+Polonia
+8 giugno
+Regno Unito
+16 maggio
+Akrotiri e Dhekelia
+16 maggio
+Anguilla
+16 maggio
+San Cristoforo e Nevis (SaintKitts e Nevis)
+16 maggio
+Territori sotto la sovranità territoriale del Regno Unito
+16 maggio
+Romania
+6 maggio
+Russia
+30 maggio
+Saint Vincent e Grenadine
+27 aprile
+Salomone, Isole
+19 giugno
+Santa Lucia
+27 maggio
+São Tomé e Príncipe
+5 ottobre
+Slovacchia
+28 maggio
+Slovenia
+20 aprile
+Spagna
+19 luglio
+Sri Lanka
+25 aprile
+Stati Uniti
+17 gennaio
+Svezia
+27 aprile
+Svizzera*
+5 agosto
+Tagikistan
+12 ottobre
+Tunisia
+11 maggio
+Ucraina
+13 giugno
+Ungheria
+19 aprile
+
 Entrata in vigore
 
-Maurizio
-Mongolia
-Niger
-Norvegia
-Nuova Zelanda*
-Isole Cook
-Niue
-Paesi Bassi*
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Papua Nuova Guinea
-Polonia
-Regno Unito
-Akrotiri e Dhekelia
-Anguilla
-Brunei
-San Cristoforo e Nevis
-(Saint-Kitts e Nevis)
-Santa-Lucia
-Territori sotto la sovranità
-territoriale del Regno
-Unito
-Repubblica Ceca
-Romania
-Russia
-Saint Vincent e Grenadine
-Salomone, Isole
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Svezia
-Svizzera*
-São Tomé e Príncipe
-Tagikistan
-Tunisia
-Ucraina
-Ungheria
-Uruguay
-Uzbekistan
-
-9 dicembre
-19 maggio
-17 febbraio
-15 febbraio
-7 settembre
-7 settembre
-7 settembre
-15 aprile
-15 aprile
-1° gennaio
-27 febbraio
-13 maggio
-28 ottobre
-8 giugno
-16 maggio
-16 maggio
-16 maggio
-16 maggio
-
+1980 A
+1978
+2002 A
+1978 A
 1992 A
 1978
+2007
 1993 A
 1979
 1984 A
@@ -582,10 +586,14 @@ Uzbekistan
 1978
 1978 A
 1978 A
-1978 A
 
+2 gennaio
+5 ottobre
+16 aprile
+5 ottobre
 9 dicembre
 5 ottobre
+6 settembre
 17 febbraio
 15 febbraio
 7 settembre
@@ -601,10 +609,14 @@ Uzbekistan
 5 ottobre
 5 ottobre
 5 ottobre
-5 ottobre
 
+1980
+1978
+2002
+1978
 1992
 1978
+2007
 1993
 1979
 1984
@@ -620,47 +632,20 @@ Uzbekistan
 1978
 1978
 1978
-1978
 
-16 maggio
-16 maggio
-
-1978 A
 1978 A
 
 5 ottobre
-5 ottobre
 
 1978
-1978
-
-16 maggio
-22 febbraio
-6 maggio
-30 maggio
-27 aprile
-19 giugno
-28 maggio
-20 aprile
-19 luglio
-25 aprile
-17 gennaio
-27 aprile
-5 agosto
-5 ottobre
-12 ottobre
-11 maggio
-13 giugno
-19 aprile
-16 settembre
-26 maggio
 
 1978 A
-1993 S
 1983
 1978
 1999 S
 1981 S
+1993 S
+1979 A
 1993 S
 2005 A
 1978
@@ -668,20 +653,18 @@ Uzbekistan
 1980
 1984 A
 1988 A
-1979 A
 1999 A
 1978
 1978
 1978
-1993 A
-1993 A
 
 5 ottobre
-1° gennaio
 6 maggio
 5 ottobre
 27 ottobre
 7 luglio
+22 febbraio
+5 ottobre
 1° gennaio
 20 aprile
 5 ottobre
@@ -689,20 +672,18 @@ Uzbekistan
 17 gennaio
 27 aprile
 5 agosto
-5 ottobre
 12 ottobre
 5 ottobre
 5 ottobre
 5 ottobre
-16 settembre
-26 maggio
 
 1978
-1993
 1983
 1978
 1979
 1978
+1979
+1979
 1993
 2005
 1978
@@ -710,13 +691,10 @@ Uzbekistan
 1980
 1984
 1988
-1979
 1999
 1978
 1978
 1978
-1993
-1993
 9
 
 0.515.06
@@ -730,26 +708,35 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay
+Uzbekistan
 Vietnam
 Yemen
 
+16 settembre
+26 maggio
 26 agosto
 12 giugno
-
-*
 
 Entrata in vigore
 
+1993 A
+1993 A
 1980 A
 1979 A
 
+16 settembre
+26 maggio
 26 agosto
 12 giugno
 
+1993
+1993
 1980
 1979
 
-Riserve e dichiarazioni, vedi qui appresso.
+* Riserve e dichiarazioni, vedi qui appresso.
+a Al Regno in Europa.
 
 Riserve e dichiarazioni
 Argentina
@@ -770,13 +757,9 @@ Corea (Sud)
 Il Governo della Repubblica di Corea ritiene che qualsiasi tecnica intesa a modificare deliberatamente lo stato naturale dei corsi d’acqua è compresa nell’espressione
 «tecniche di modifica dell’ambiente» di cui all’articolo Il della Convenzione.
 Detto Governo ritiene inoltre che l’utilizzazione di queste tecniche a fini militari o
-ad ogni altro scopo ostile in grado di provocare inondazioni, abbassamento del livello d’acqua, prosciugamento dei corsi d’acqua, distruzione degli impianti idraulici
-o causare altri danni, rientra nel campo d’applicazione della Convenzione, se detta
-utilizzazione risponde ai criteri enunciati nell’articolo I di quest’ultima.
-Guatemala
-Il Guatemala accetta il testo dell’articolo III con la riserva che l’utilizzazione delle
-tecniche di modifica dell’ambiente a fini pacifici non rechi pregiudizio al proprio
-territorio o all’utilizzazione delle proprie risorse naturali.
+ad ogni altro scopo ostile in grado di provocare inondazioni, abbassamento del
+livello d’acqua, prosciugamento dei corsi d’acqua, distruzione degli impianti idraulici o causare altri danni, rientra nel campo d’applicazione della Convenzione, se
+detta utilizzazione risponde ai criteri enunciati nell’articolo I di quest’ultima.
 
 10
 
@@ -785,12 +768,17 @@ a fini militari e ad ogni altro scopo ostile
 
 0.515.06
 
+Guatemala
+Il Guatemala accetta il testo dell’articolo III con la riserva che l’utilizzazione delle
+tecniche di modifica dell’ambiente a fini pacifici non rechi pregiudizio al proprio
+territorio o all’utilizzazione delle proprie risorse naturali.
 Kuweit
 La Convenzione vincola lo Stato del Kuweit solamente nei confronti degli Stati che
 ne sono partecipi. Il suo carattere vincolante decadrà ipso facto nei confronti di
 qualsiasi Stato ostile che non rispetti l’interdizione di cui è menzione.
 Nuova Zelanda
-Il Governo della Nuova Zelanda dichiara con le presenti che, a suo giudizio, le disposizioni della Convenzione non pregiudicano o limitano gli obblighi degli Stati
+Il Governo della Nuova Zelanda dichiara con le presenti che, a suo giudizio, le
+disposizioni della Convenzione non pregiudicano o limitano gli obblighi degli Stati
 dall’astenersi di utilizzare, a fini militari o ad altri scopi ostili, tecniche di modifica
 dell’ambiente contrarie al diritto internazionale.
 Paesi Bassi
@@ -800,9 +788,7 @@ Svizzera
 A motivo degli obblighi derivanti dal suo statuto di neutralità perpetua, la Svizzera è
 costretta a formulare una riserva generale precisando che la sua cooperazione nel
 quadro della presente Convenzione non può andare oltre i limiti stabiliti dal detto
-statuto. Tale riserva si riferisce in particolare all’articolo V paragrafo 5 della
-Convenzione come anche a tutte le clausole analoghe che potrebbero sostituire o
-completare questa disposizione nella Convenzione (o in un altro accordo).
+statuto. Tale riserva si riferisce in particolare all’articolo V paragrafo 5 della Convenzione come anche a tutte le clausole analoghe che potrebbero sostituire o completare questa disposizione nella Convenzione (o in un altro accordo).
 
 11
 
