@@ -4,8 +4,8 @@ sr: "0.784.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/597"
 title: "Instrument d'amendement à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2008-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20080110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20080110-fr-pdf-a.pdf"
+version: "2010-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/597/20100428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-597-20100428-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 10 janvier 2008)
+(Etat le 28
+
+avril 2010)
 
 (Version consolidée)
 Préambule
@@ -1027,21 +1029,20 @@ leurs fonctions au sein du Comité.
 4. Les méthodes de travail du Comité du Règlement des radiocommunications sont définies dans la Convention.
 Art. 15
 
-Commissions d’études et Groupe consultatif
-des radiocommunications
-
 102
 
 Les fonctions respectives des commissions d’études et du Groupe consultatif
 des radiocommunications sont énoncées dans la Convention.
+Art. 16
 
 103
 
-Les fonctions du directeur du Bureau des radiocommunications sont énoncées dans la Convention.
-
-Art. 16
+Commissions d’études et Groupe consultatif
+des radiocommunications
 
 Bureau des radiocommunications
+
+Les fonctions du directeur du Bureau des radiocommunications sont énoncées dans la Convention.
 
 Chapitre III
 Secteur de la normalisation des télécommunications
@@ -1935,25 +1936,7 @@ Union internationale des télécommunications - Amendement à la Constitution
 Art. 40
 191
 
-0.784.011
-
-Priorité des télécommunications relatives à la sécurité
-de la vie humaine
-
-Les services internationaux de télécommunication doivent accorder la priorité absolue à toutes les télécommunications relatives à la sécurité de la vie
-humaine en mer, sur terre, dans les airs et dans l’espace extra-atmosphérique, ainsi qu’aux télécommunications épidémiologiques d’urgence exceptionnelle de l’Organisation mondiale de la santé.
-Art. 41
-
-Priorité des télécommunications d’Etat
-
-192
-
-Sous réserve des dispositions des art. 40 et 46 de la présente Constitution, les
-télécommunications d’Etat (voir l’annexe à la présente Constitution, numéro 1014) jouissent d’un droit de priorité sur les autres télécommunications,
-dans la mesure du possible, lorsque la demande en est faite spécifiquement
-par l’intéressé.
-
-193
+Arrangements particuliers
 
 Les Etats Membres se réservent, pour eux-mêmes, pour les exploitations
 reconnues par eux et pour d’autres exploitations dûment autorisées à cet
@@ -1964,13 +1947,30 @@ application serait susceptible de causer aux services de radiocommunication
 d’autres Etats Membres, et en général en ce qui concerne les préjudices
 techniques que cette application pourrait causer à l’exploitation d’autres
 services de télécommunication d’autres Etats Membres.
-
-Art. 42
-
 Art. 43
+
 194
 
-Arrangements particuliers
+Priorité des télécommunications d’Etat
+
+Sous réserve des dispositions des art. 40 et 46 de la présente Constitution, les
+télécommunications d’Etat (voir l’annexe à la présente Constitution, numéro 1014) jouissent d’un droit de priorité sur les autres télécommunications,
+dans la mesure du possible, lorsque la demande en est faite spécifiquement
+par l’intéressé.
+Art. 42
+
+193
+
+Priorité des télécommunications relatives à la sécurité
+de la vie humaine
+
+Les services internationaux de télécommunication doivent accorder la priorité absolue à toutes les télécommunications relatives à la sécurité de la vie
+humaine en mer, sur terre, dans les airs et dans l’espace extra-atmosphérique, ainsi qu’aux télécommunications épidémiologiques d’urgence exceptionnelle de l’Organisation mondiale de la santé.
+Art. 41
+
+192
+
+0.784.011
 
 Conférences régionales, arrangements régionaux,
 organisations régionales
@@ -2093,8 +2093,8 @@ Art. 49
 
 Relations avec l’Organisation des Nations Unies
 
-Les relations entre l’Organisation des Nations Unies et l’Union internationale des télécommunications sont définies dans l’Accord conclu entre ces
-deux organisations.
+Les relations entre l’Organisation des Nations Unies et l’Union internationale des télécommunications sont définies dans l’Accord conclu entre ces deux
+organisations.
 Art. 50
 
 Relations avec les autres organisations internationales
@@ -2624,7 +2624,7 @@ Télécommunications
 Téléphonie: Forme de télécommunication essentiellement destinée à
 l’échange d’informations sous la forme de parole.
 
-Champ d’application le 10 janvier 20086
+Champ d’application le 28 avril 20106
 Etats parties
 
 Ratification
@@ -2642,9 +2642,13 @@ Autriche*
 Bahreïn
 Bélarus
 Botswana
+Brésil
 Bulgarie
 Cambodge
 Canada
+Chypre
+Cité du Vatican
+Congo (Kinshasa)
 Corée (Sud)
 Danemark
 Egypte
@@ -2652,18 +2656,14 @@ Emirats arabes unis
 Equateur
 Espagne*
 Estonie
+Etats-Unis*
 Finlande
+France
 Gabon
 Indonésie
+Iran
 Iraq
 Japon
-Kiribati
-Koweït
-Lettonie
-Libye
-Liechtenstein
-Lituanie
-Luxembourg
 
 5 novembre
 18 octobre
@@ -2677,9 +2677,13 @@ Luxembourg
 20 septembre
 9 août
 14 novembre
+10 février
 3 août
 18 décembre
 26 avril
+30 mai
+22 juillet
+25 mars
 5 mai
 20 juin
 8 juillet
@@ -2687,18 +2691,14 @@ Luxembourg
 16 juin
 16 mai
 12 janvier
+16 janvier
 19 octobre
+23 avril
 21 juillet
 3 février
+22 juin
 8 février
 2 juillet
-10 janvier
-10 septembre
-25 novembre
-10 juillet
-13 avril
-7 décembre
-27 avril
 
 6
 
@@ -2718,9 +2718,13 @@ Entrée en vigueur
 2004
 2006
 2006
+2010
 2004
 2003
 2004
+2008
+2009
+2009 A
 2004
 2003
 2004
@@ -2728,18 +2732,14 @@ Entrée en vigueur
 2004
 2006
 2005
+2009
 2004
+2008
 2004
 2005
+2009
 2006 A
 2004
-2007 A
-2007
-2005
-2007
-2006
-2006
-2007
 
 5 novembre
 18 octobre
@@ -2753,9 +2753,13 @@ Entrée en vigueur
 20 septembre
 9 août
 14 novembre
+10 février
 3 août
 1er janvier
 26 avril
+30 mai
+22 juillet
+25 mars
 5 mai
 1er janvier
 8 juillet
@@ -2763,18 +2767,14 @@ Entrée en vigueur
 16 juin
 16 mai
 12 janvier
+16 janvier
 19 octobre
+23 avril
 27 juillet
 3 février
+22 juin
 8 février
 2 juillet
-10 janvier
-10 septembre
-25 novembre
-10 juillet
-13 avril
-7 décembre
-27 avril
 
 2006
 2006
@@ -2788,9 +2788,13 @@ Entrée en vigueur
 2004
 2006
 2006
+2010
 2004
 2004
 2004
+2008
+2009
+2009
 2004
 2004
 2004
@@ -2798,18 +2802,14 @@ Entrée en vigueur
 2004
 2006
 2005
+2009
 2004
+2008
 2004
 2006
+2009
 2006
 2004
-2007
-2007
-2005
-2007
-2006
-2006
-2007
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -2821,20 +2821,35 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Kiribati
+Koweït
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
 Malaisie
 Malte
 Mexique
 Moldova
 Monaco
 Monténégro
+Myanmar
 Nouvelle-Zélande
 Oman
 Ouzbékistan
 Pakistan
 Panama
+Paraguay
+Pays-Bas*
+Antilles néerlandaises
+Aruba
 Pérou
 Qatar
 République tchèque
+Roumanie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
@@ -2842,27 +2857,41 @@ Singapour
 Slovaquie
 Slovénie
 Somalie
+Soudan
 Suède
 Suisse*
 Syrie
 Trinité-et-Tobago
-Turquie
-Vietnam
 
+10 janvier
+10 septembre
+25 novembre
+3 mars
+8 octobre
+10 juillet
+13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
 15 septembre
 29 juillet
 21 juillet
+25 mars
 20 juin
 25 octobre
 19 janvier
 10 janvier
 27 août
+9 janvier
+21 novembre
+21 novembre
+21 novembre
 18 octobre
 22 décembre
 18 décembre
+17 juillet
 5 octobre
 15 mars
 14 février
@@ -2870,33 +2899,45 @@ Vietnam
 15 mars
 13 septembre
 24 juin
+23 juin
 22 décembre
 17 janvier
 14 février
 16 février
-3 mars
-12 novembre
-
-*
 
 0.784.011
 
 Entrée en vigueur
 
+2007 A
+2007
+2005
+2009 A
+2008 A
+2007
+2006
+2006
+2007
 2004
 2004
 2005
 2004
 2004 A
 2006 A
+2009
 2006
 2004
 2007 A
 2007
 2004
+2009
+2008
+2008
+2008
 2006
 2004
 2003
+2008
 2006
 2006 A
 2006
@@ -2904,27 +2945,41 @@ Entrée en vigueur
 2004
 2007
 2005 A
+2006
 2003
 2006
 2007
 2004 A
-2006
-2003
 
+10 janvier
+10 septembre
+25 novembre
+3 mars
+8 octobre
+10 juillet
+13 avril
+7 décembre
+27 avril
 24 décembre
 6 avril
 18 octobre
 15 septembre
 29 juillet
 21 juillet
+25 mars
 20 juin
 25 octobre
 19 janvier
 10 janvier
 27 août
+9 janvier
+21 novembre
+21 novembre
+21 novembre
 18 octobre
 22 décembre
 1er janvier
+17 juillet
 5 octobre
 15 mars
 14 février
@@ -2932,27 +2987,41 @@ Entrée en vigueur
 15 mars
 13 septembre
 24 juin
+23 juin
 22 décembre
 17 janvier
 14 février
 16 février
-3 mars
-12 novembre
 
+2007
+2007
+2005
+2009
+2008
+2007
+2006
+2006
+2007
 2004
 2004
 2005
 2004
 2004
 2006
+2009
 2006
 2004
 2007
 2007
 2004
+2009
+2008
+2008
+2008
 2006
 2004
 2004
+2008
 2006
 2006
 2006
@@ -2960,10 +3029,41 @@ Entrée en vigueur
 2004
 2007
 2005
+2006
 2003
 2006
 2007
 2004
+
+37
+
+0.784.011
+
+Télécommunications
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Turquie
+Vietnam
+
+3 mars
+12 novembre
+
+*
+
+38
+
+Entrée en vigueur
+
+2006
+2003
+
+3 mars
+12 novembre
+
 2006
 2003
 
@@ -2973,11 +3073,3 @@ additionnelle de l’Union internationale des télécommunications font partie d
 finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français,
 en allemand et en anglais pourront être obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-
-37
-
-0.784.011
-
-38
-
-Télécommunications
