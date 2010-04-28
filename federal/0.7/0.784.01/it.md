@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Costituzione dell'Unione internazionale delle telecomunicazioni del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20080513-it-pdf-a.pdf"
+version: "2010-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20100429/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20100429-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 13 maggio 2008)
+(Stato 29 aprile 2010)
 
 Preambolo
 1
@@ -539,15 +539,15 @@ per quanto concerne i funzionari eletti, occorrerebbe inoltre tener debitamente 
 
 c)
 
-i membri dei Comitato dei Regolamento delle radiocomunicazioni siano eletti a titolo individuale, tra i candidati proposti dai Membri dell’Unione;
-ciascun Membro può proporre un solo candidato che deve essere uno dei
-suoi cittadini.
+i membri dei Comitato dei Regolamento delle radiocomunicazioni siano e-
 
 6
 
 7
 
 8
+
+9
 
 6
 
@@ -560,12 +560,18 @@ inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
 Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
 inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
+Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
+inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
-64
-
 0.784.01
+
+letti a titolo individuale, tra i candidati proposti dai Membri dell’Unione;
+ciascun Membro può proporre un solo candidato che deve essere uno dei
+suoi cittadini.
+64
 
 2. Le procedure da seguire per queste elezioni sono stabilite dalla Conferenza di
 plenipotenziari. Le disposizioni relative all’entrata in funzione, ai posti vacanti ed
@@ -616,9 +622,6 @@ effettivo controllo finanziario sul Segretariato generale ed i tre settori.
 
 (4) Contribuisce, in conformità con lo scopo dell’Unione, allo sviluppo delle
 telecomunicazioni nei Paesi in via di sviluppo con tutti i mezzi a sua disposizione, ivi compreso con la partecipazione dell’Unione ai programmi pertinenti delle Nazioni Unite.
-Art. 11
-
-Segretariato generale
 
 73
 
@@ -629,11 +632,9 @@ Vice-Segretario generale.
 
 (2) Il Segretario generale elabora, con la partecipazione del Comitato di coordinamento, le politiche ed i piani strategici dell’Unione e coordina le sue attività.
 
-9
+Art. 11
 
-Emendato a Kyoto il 14 ott. 1994; entrato in vigore per la Svizzera il 14 mar. 1996.
-Il testo emendato non è pubblicato nella RU; può essere ottenuto, in lingua francese o
-inglese, presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne.
+Segretariato generale
 
 7
 
@@ -2157,7 +2158,7 @@ informazioni sotto forma di parole.
 
 Unione internazionale delle telecomunicazioni - Costituzione
 
-Campo d’applicazione 10 luglio 200714
+Campo d’applicazione il 29 aprile 201014
 Stati partecipanti
 
 Ratifica
@@ -2362,8 +2363,9 @@ Entrata in vigore
 1997
 1999
 
+Completa quelli in RU 2005 1617 e 2007 4213.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 29
 
@@ -2383,6 +2385,7 @@ Città del Vaticano
 Colombia*
 Comore
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
@@ -2431,6 +2434,8 @@ India*
 1998
 9 agosto
 1994 A
+25 marzo
+2009 A
 9 agosto
 1994
 5 agosto
@@ -2511,6 +2516,8 @@ India*
 1998
 9 agosto
 1994
+25 marzo
+2009
 9 agosto
 1994
 5 agosto
@@ -2610,6 +2617,7 @@ Laos
 Lesotho*
 Lettonia*
 Libano*
+Liberia
 Libia
 Liechtenstein*
 Lituania*
@@ -2654,6 +2662,7 @@ Niger*
 22 marzo
 1° giugno
 3 agosto
+8 ottobre
 10 luglio
 2 gennaio
 28 marzo
@@ -2700,6 +2709,7 @@ Entrata in vigore
 2002
 2001
 1998
+2008
 2007 A
 1995
 2000
@@ -2744,6 +2754,7 @@ Entrata in vigore
 22 marzo
 1° giugno
 3 agosto
+8 ottobre
 10 luglio
 2 gennaio
 28 marzo
@@ -2788,6 +2799,7 @@ Entrata in vigore
 2002
 2001
 1998
+2008
 2007
 1995
 2000
@@ -2851,7 +2863,6 @@ Saint Lucia
 Saint Vincent e Grenadine
 Samoa
 San Marino
-Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal*
@@ -2869,6 +2880,9 @@ Sudan*
 Suriname*
 Svezia*
 Svizzera*
+Swaziland*
+Tagikistan
+Tanzania
 
 24 dicembre
 15 luglio
@@ -2895,7 +2909,6 @@ Svizzera*
 20 settembre
 29 agosto
 31 agosto
-3 maggio
 15 luglio
 17 settembre
 18 novembre
@@ -2913,6 +2926,9 @@ Svizzera*
 27 ottobre
 15 settembre
 15 settembre
+5 ottobre
+19 luglio
+16 settembre
 
 32
 
@@ -2943,7 +2959,6 @@ Entrata in vigore
 1994 A
 1994 A
 1994
-1996
 1996 A
 1999 A
 1994
@@ -2961,6 +2976,9 @@ Entrata in vigore
 1997
 1994
 1994
+1998
+1994 A
+1998
 
 24 dicembre
 15 luglio
@@ -2987,7 +3005,6 @@ Entrata in vigore
 20 settembre
 29 agosto
 31 agosto
-3 maggio
 15 luglio
 17 settembre
 18 novembre
@@ -3005,6 +3022,9 @@ Entrata in vigore
 27 ottobre
 15 settembre
 15 settembre
+5 ottobre
+19 luglio
+16 settembre
 
 1999
 1994
@@ -3032,7 +3052,6 @@ Entrata in vigore
 1994
 1994
 1996
-1996
 1999
 1994
 2001
@@ -3049,6 +3068,9 @@ Entrata in vigore
 1997
 1994
 1994
+1998
+1994
+1998
 
 0.784.01
 
@@ -3059,9 +3081,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Swaziland*
-Tagikistan
-Tanzania
 Thailandia*
 Togo
 Tonga
@@ -3082,9 +3101,6 @@ Yemen*
 Zambia*
 Zimbabwe
 
-5 ottobre
-19 luglio
-16 settembre
 3 aprile
 19 settembre
 9 settembre
@@ -3109,9 +3125,6 @@ Zimbabwe
 
 Entrata in vigore
 
-1998
-1994 A
-1998
 1996
 1994 A
 1994 A
@@ -3132,9 +3145,6 @@ Entrata in vigore
 1998
 1994
 
-5 ottobre
-19 luglio
-16 settembre
 3 aprile
 19 settembre
 9 settembre
@@ -3155,9 +3165,6 @@ Entrata in vigore
 12 ottobre
 5 dicembre
 
-1998
-1994
-1998
 1996
 1994
 1994
