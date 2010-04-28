@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convention de l'Union internationale des télécommunications, du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-fr-pdf-a.pdf"
+version: "2010-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 13 mai 2008)
+(Etat le 29 avril 2010)
 
 Chapitre I
 Fonctionnement de l’Union
@@ -129,10 +129,10 @@ par la Conférence de plénipotentiaires suivante et ne sont rééligibles qu’
 
 14
 
-2. Si l’emploi de Secrétaire général devient vacant, le Vice-Secrétaire général succède au Secrétaire général dans son emploi, qu’il conserve jusqu’à la date fixée par
-la Conférence de plénipotentiaires au cours de sa réunion suivante. Lorsque, dans
-ces conditions, le Vice-Secrétaire général succède au Secrétaire général dans son
-emploi, le poste de Vice-Secrétaire général est considéré comme étant devenu vacant à la même date et les dispositions du numéro 15 ci-dessous s’appliquent.
+2. Si l’emploi de Secrétaire général devient vacant, le Vice-Secrétaire général succède au Secrétaire général dans son emploi, qu’il conserve jusqu’à la date fixée par la
+Conférence de plénipotentiaires au cours de sa réunion suivante. Lorsque, dans ces
+conditions, le Vice-Secrétaire général succède au Secrétaire général dans son emploi, le poste de Vice-Secrétaire général est considéré comme étant devenu vacant à
+la même date et les dispositions du numéro 15 ci-dessous s’appliquent.
 
 15
 
@@ -279,7 +279,8 @@ sur décision d’une Conférence de plénipotentiaires;
 
 b)
 
-sur recommandation de la conférence mondiale précédente du Secteur concerné, sous réserve d’approbation par le Conseil;
+sur recommandation de la conférence mondiale précédente du Secteur
+concerné, sous réserve d’approbation par le Conseil;
 
 34
 
@@ -747,7 +748,8 @@ o)
 
 prend les dispositions nécessaires pour assurer la publication et la distribution en temps opportun des documents de service, des bulletins d’information ainsi que des autres documents et dossiers qui ont été établis par le
 Secrétariat général et les Secteurs ou qui ont été communiqués à l’Union, ou
-dont la publication est demandée par les conférences ou le Conseil. Le Conseil tient à jouer la liste des documents à publier, après avoir consulté la
+dont la publication est demandée par les conférences ou le Conseil. Le
+Conseil tient à jouer la liste des documents à publier, après avoir consulté la
 conférence concernée au sujet des documents de service et des autres documents dont la publication est demandée par les conférences;
 
 99
@@ -762,13 +764,11 @@ télécommunications;
 q)
 
 après consultation du Comité de coordination et après avoir réalisé toutes les
-économies possibles, prépare et soumet au Conseil un projet de budget biennal couvrant les dépenses de l’Union dans les limites fixées par la Conférence de plénipotentiaires. Ce projet de budget se compose d’un budget global regroupant les budgets fondés sur les coûts de chacun des trois Secteurs,
-établis conformément aux directives budgétaires émanant du Secrétaire général et comprenant deux versions. Une version correspond à une croissance
-zéro pour l’unité contributive, l’autre à une croissance inférieure ou égale à
-toute limite fixée par la Conférence de plénipotentiaires après prélèvement
-éventuel sur le compte de provision. La résolution relative au budget, après
-approbation par le Conseil, est transmise à titre d’information à tous les
-Membres de l’Union;
+économies possibles, prépare et soumet au Conseil un projet de budget biennal couvrant les dépenses de l’Union dans les limites fixées par la Conférence de plénipotentiaires. Ce projet de budget se compose d’un budget global
+regroupant les budgets fondés sur les coûts de chacun des trois Secteurs, établis conformément aux directives budgétaires émanant du Secrétaire général
+et comprenant deux versions. Une version correspond à une croissance zéro
+pour l’unité contributive, l’autre à une croissance inférieure ou égale à toute
+limite fixée par la Conférence de plénipotentiaires après prélèvement éventuel sur le compte de provision. La résolution relative au budget, après approbation par le Conseil, est transmise à titre d’information à tous les Membres de l’Union;
 
 101
 
@@ -1212,12 +1212,14 @@ par les fonctions spécifiées dans des dispositions du Règlement des radiocomm
 
 (1) s’agissant des conférences des radiocommunications:
 a) coordonne les travaux préparatoires des commissions d’études et du
-Bureau, communique aux Membres les résultats de ces travaux, recueille leurs commentaires et soumet un rapport de synthèse à la conférence, qui peut inclure des propositions d’ordre réglementaire;
+Bureau, communique aux Membres les résultats de ces travaux, recueille leurs commentaires et soumet un rapport de synthèse à la conférence,
+qui peut inclure des propositions d’ordre réglementaire;
 b) participe de droit mais, à titre consultatif, aux délibérations de l’assemblée des radiocommunications et des commissions d’études des radiocommunications. Le directeur prend toutes les mesures qui s’imposent
 pour la préparation des conférences des radiocommunications et des
-réunions du Secteur des radiocommunications en consultant le Secrétaire général conformément aux dispositions du numéro 94 de la présente Convention et, si nécessaire, les autres Secteurs de l’Union, et en
-tenant dûment compte des directives du Conseil relatives à l’exécution
-de cette préparation;
+réunions du Secteur des radiocommunications en consultant le Secrétaire général conformément aux dispositions du numéro 94 de la présente
+Convention et, si nécessaire, les autres Secteurs de l’Union, et en tenant
+dûment compte des directives du Conseil relatives à l’exécution de cette
+préparation;
 c) apporte son assistance aux pays en développement dans les travaux
 préparatoires des conférences des radiocommunications;
 
@@ -1774,8 +1776,9 @@ est adressée par ce Membre au Secrétaire général.
 234
 
 4. Toute demande d’une entité mentionnée au numéro 230 ci-dessus présentée par le
-Membre intéressé est traitée suivant une procédure établie par le Conseil. La conformité d’une demande de ce type avec cette procédure fait l’objet d’un examen de
-la part du Conseil.
+Membre intéressé est traitée suivant une procédure établie par le Conseil. La
+conformité d’une demande de ce type avec cette procédure fait l’objet d’un examen
+de la part du Conseil.
 
 235
 
@@ -1821,7 +1824,8 @@ année à partir du jour de réception de la notification par le Secrétaire gé
 241
 
 11. Le Secrétaire général supprime de la liste des entités et organisations le nom de
-celles qui ne sont plus autorisées à participer aux travaux d’un Secteur, en se conformant aux critères et aux procédures définis par le Conseil.
+celles qui ne sont plus autorisées à participer aux travaux d’un Secteur, en se
+conformant aux critères et aux procédures définis par le Conseil.
 
 242
 
@@ -2154,7 +2158,8 @@ un gouvernement invitant
 283
 
 1. Le lieu précis et les dates exactes de chaque assemblée ou conférence sont fixés
-conformément aux dispositions de l’article 3 de la présente Convention, après consultation du gouvernement invitant.
+conformément aux dispositions de l’article 3 de la présente Convention, après
+consultation du gouvernement invitant.
 
 284
 
@@ -2171,7 +2176,8 @@ a)
 
 b)
 
-aux entités et organisations admises à participer aux travaux du Secteur concerné conformément aux dispositions de l’article 19 de la présente Convention;
+aux entités et organisations admises à participer aux travaux du Secteur
+concerné conformément aux dispositions de l’article 19 de la présente Convention;
 
 287
 
@@ -2309,8 +2315,7 @@ Union internationale des télécommunications
 
 306
 
-3. (1) Tout Membre de l’Union qui souhaite qu’une deuxième conférence mondiale des radiocommunications ou qu’une deuxième assemblée des radiocommunications soit annulée en informe le Secrétaire général. Le Secrétaire
-général, au reçu de requêtes concordantes provenant d’au moins un quart des
+3. (1) Tout Membre de l’Union qui souhaite qu’une deuxième conférence mondiale des radiocommunications ou qu’une deuxième assemblée des radiocommunications soit annulée en informe le Secrétaire général. Le Secrétaire général, au reçu de requêtes concordantes provenant d’au moins un quart des
 Membres, en informe immédiatement tous les Membres par les moyens de
 télécommunication les plus appropriés en les priant de lui indiquer, dans un
 délai de six semaines, s’ils acceptent ou non la proposition formulée.
@@ -2373,10 +2378,9 @@ Changement du lieu ou des dates d’une conférence
 312
 
 1. Les dispositions des articles 26 et 27 de la présente Convention relatives à la
-convocation d’une conférence s’appliquent par analogie lorsqu’il s’agit, à la demande de Membres de l’Union ou sur proposition du Conseil, de changer le lieu
-précis ou les dates exactes d’une conférence. Toutefois, de tels changements ne
-peuvent être opérés que si la majorité des Membres intéressés, déterminée selon les
-dispositions du numéro 47 de la présente Convention, s’est prononcée en leur faveur.
+convocation d’une conférence s’appliquent par analogie lorsqu’il s’agit, à la demande de Membres de l’Union ou sur proposition du Conseil, de changer le lieu précis
+ou les dates exactes d’une conférence. Toutefois, de tels changements ne peuvent
+être opérés que si la majorité des Membres intéressés, déterminée selon les dispositions du numéro 47 de la présente Convention, s’est prononcée en leur faveur.
 
 313
 
@@ -2436,7 +2440,8 @@ Union internationale des télécommunications
 
 321
 
-7. Le Secrétaire général réunit également les rapports reçus des Membres, du Conseil et des Secteurs de l’Union ainsi que les recommandations formulées par les
+7. Le Secrétaire général réunit également les rapports reçus des Membres, du
+Conseil et des Secteurs de l’Union ainsi que les recommandations formulées par les
 conférences et les transmet aux Membres, avec tout rapport du Secrétaire général,
 quatre mois au moins avant l’ouverture de la conférence.
 
@@ -2507,8 +2512,8 @@ donner à la délégation ou à certains de ses membres le droit de signer les A
 
 332
 
-4. (1) Une délégation dont les pouvoirs sont reconnus en règle par la séance plénière est habilitée à exercer le droit de vote du Membre intéressé, sous réserve des dispositions des numéros 169 et 210 de la Constitution, et à signer
-les Actes finals.
+4. (1) Une délégation dont les pouvoirs sont reconnus en règle par la séance plénière est habilitée à exercer le droit de vote du Membre intéressé, sous réserve des dispositions des numéros 169 et 210 de la Constitution, et à signer les
+Actes finals.
 
 33
 
@@ -2646,9 +2651,8 @@ personnel fourni par l’administration du gouvernement invitant.
 352
 
 1. En plus de l’exercice de toutes les autres prérogatives qui lui sont conférées dans
-le présent règlement, le président prononce l’ouverture et la clôture de chaque
-séance plénière, dirige les débats, veille à l’application du règlement intérieur, donne
-la parole, met les questions aux voix et proclame les décisions adoptées.
+le présent règlement, le président prononce l’ouverture et la clôture de chaque séance plénière, dirige les débats, veille à l’application du règlement intérieur, donne la
+parole, met les questions aux voix et proclame les décisions adoptées.
 
 353
 
@@ -2759,8 +2763,8 @@ séance plénière en tient compte, afin de décider si les progrès réalisés 
 
 c)
 
-A la fin de chaque conférence, la commission de contrôle budgétaire présente à la séance plénière un rapport indiquant, aussi exactement que possible, le montant estimé des dépenses de la conférence, ainsi que de celles que
-risque d’entraîner l’exécution des décisions prises par cette conférence.
+A la fin de chaque conférence, la commission de contrôle budgétaire présente à la séance plénière un rapport indiquant, aussi exactement que possible,
+le montant estimé des dépenses de la conférence, ainsi que de celles que risque d’entraîner l’exécution des décisions prises par cette conférence.
 
 367
 
@@ -3289,8 +3293,7 @@ b)
 
 Télécommunications
 
-la demande de répétition du vote est faite au moins un jour franc après le
-vote.
+la demande de répétition du vote est faite au moins un jour franc après le vote.
 
 15. Conduite des débats et procédure de vote en commissions
 et sous-commissions
@@ -3357,8 +3360,7 @@ Union internationale des télécommunications
 (2) Néanmoins, toute délégation a le droit de demander l’insertion analytique ou
 in extenso de toute déclaration formulée par elle au cours des débats. Dans
 ce cas, elle doit en règle générale l’annoncer au début de son intervention, en
-vue de faciliter la tâche des rapporteurs. Elle doit, en outre, en fournir
-elle-même le texte au secrétariat de la conférence dans les deux heures qui
+vue de faciliter la tâche des rapporteurs. Elle doit, en outre, en fournir elle-même le texte au secrétariat de la conférence dans les deux heures qui
 suivent la fin de la séance.
 
 451
@@ -3665,7 +3667,8 @@ l’emploi de ces contributions volontaires.
 
 487
 
-(2) Le Secrétaire général rend compte de ces contributions volontaires au Conseil dans le rapport de gestion financière et dans un document indiquant
+(2) Le Secrétaire général rend compte de ces contributions volontaires au
+Conseil dans le rapport de gestion financière et dans un document indiquant
 brièvement l’origine et l’utilisation proposée de chacune de ces contributions
 et la suite qui leur a été donnée.
 
@@ -3679,7 +3682,8 @@ dépenses supérieures aux crédits que le Conseil est habilité à autoriser.
 489
 
 2. Il n’est donné suite à aucune décision d’une conférence ayant pour conséquence
-une augmentation directe ou indirecte des dépenses au-delà des crédits que le Conseil est habilité à autoriser.
+une augmentation directe ou indirecte des dépenses au-delà des crédits que le
+Conseil est habilité à autoriser.
 
 Art. 34
 
@@ -3871,7 +3875,8 @@ la demande d’arbitrage, chacune des deux parties en cause désigne un arbitre.
 
 512
 
-6. Si plus de deux parties sont impliquées dans le différend, chacun des deux groupes de parties ayant des intérêts communs dans le différend désigne un arbitre conformément à la procédure prévue aux numéros 510 et 511 ci-dessus.
+6. Si plus de deux parties sont impliquées dans le différend, chacun des deux groupes de parties ayant des intérêts communs dans le différend désigne un arbitre
+conformément à la procédure prévue aux numéros 510 et 511 ci-dessus.
 
 513
 
@@ -4032,7 +4037,8 @@ Secteur,
 
 –
 
-une organisation internationale, pour participer à titre consultatif à une conférence ou à une réunion d’un Secteur,
+une organisation internationale, pour participer à titre consultatif à une
+conférence ou à une réunion d’un Secteur,
 
 –
 
@@ -4097,7 +4103,7 @@ l’Union.
 
 Télécommunications
 
-Champ d’application le 10 juillet 200717
+Champ d’application le 29 avril 201017
 Etats parties
 
 Ratification
@@ -4116,7 +4122,7 @@ Arabie Saoudite*
 Argentine*
 Arménie
 Australie*
-Autriche
+Autriche*
 Azerbaïdjan
 Bahamas
 Bahreïn*
@@ -4143,8 +4149,8 @@ Chili*
 Chine*
 Hong Kong
 Macao
-Chypre
-Cité du Vatican
+Chypre*
+Cité du Vatican*
 
 5 novembre 2006
 30 juin
@@ -4223,8 +4229,8 @@ Cité du Vatican
 1996
 8 octobre
 1996
-1994
 1er juillet
+1994
 10 novembre 2006
 8 octobre
 1997
@@ -4288,7 +4294,7 @@ Cité du Vatican
 56
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.784.02
 
@@ -4299,11 +4305,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Colombie
+Colombie*
 Comores
 Congo (Brazzaville)
-Corée (Nord)
-Corée (Sud)
+Congo (Kinshasa)
+Corée (Nord) *
+Corée (Sud) *
 Costa Rica
 Côte d’Ivoire*
 Croatie
@@ -4319,7 +4326,7 @@ Erythrée
 Espagne*
 Estonie*
 Etats-Unis*
-Ethiopie
+Ethiopie*
 Fidji*
 Finlande*
 France*
@@ -4343,11 +4350,11 @@ Iran*
 Iraq
 Irlande*
 Islande*
-Israël*
 
 2 avril
 11 août
 9 août
+25 mars
 9 août
 5 août
 20 août
@@ -4389,13 +4396,13 @@ Israël*
 8 février
 16 octobre
 17 novembre
-25 août
 
 Entrée en vigueur
 
 1997
 1998
 1994 A
+2009 A
 1994
 1994
 2002 A
@@ -4437,11 +4444,11 @@ Entrée en vigueur
 2006 A
 1996
 1997
-1994
 
 2 avril
 11 août
 9 août
+25 mars
 9 août
 5 août
 20 août
@@ -4483,11 +4490,11 @@ Entrée en vigueur
 8 février
 16 octobre
 17 novembre
-25 août
 
 1997
 1998
 1994
+2009
 1994
 1994
 2002
@@ -4529,7 +4536,6 @@ Entrée en vigueur
 2006
 1996
 1997
-1994
 57
 
 0.784.02
@@ -4541,10 +4547,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Israël*
 Italie*
 Jamaïque
 Japon*
-Jordanie
+Jordanie*
 Kazakhstan
 Kenya*
 Kirghizistan
@@ -4552,16 +4559,17 @@ Kiribati
 Koweït*
 Laos
 Lesotho*
-Lettonie
-Liban
+Lettonie*
+Liban*
+Libéria
 Libye
 Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine
 Madagascar
-Malaisie
-Malawi
+Malaisie*
+Malawi*
 Maldives
 Mali
 Malte*
@@ -4584,9 +4592,8 @@ Nigéria*
 Norvège*
 Nouvelle-Zélande*
 Oman*
-Ouganda
-Ouzbékistan
 
+25 août
 3 mai
 20 octobre
 18 janvier
@@ -4600,6 +4607,7 @@ Ouzbékistan
 22 mars
 1er juin
 3 août
+8 octobre
 10 juillet
 2 janvier
 28 mars
@@ -4630,13 +4638,12 @@ Ouzbékistan
 15 juillet
 6 décembre
 18 mai
-27 juillet
-22 septembre
 
 58
 
 Entrée en vigueur
 
+1994
 1996
 1998
 1995
@@ -4650,6 +4657,7 @@ Entrée en vigueur
 2002
 2001
 1998
+2008
 2007 A
 1995
 2000
@@ -4680,9 +4688,8 @@ Entrée en vigueur
 1994
 1994
 1994
-1994 A
-1994 A
 
+25 août
 3 mai
 20 octobre
 18 janvier
@@ -4696,6 +4703,7 @@ Entrée en vigueur
 22 mars
 1er juin
 3 août
+8 octobre
 10 juillet
 2 janvier
 28 mars
@@ -4726,9 +4734,8 @@ Entrée en vigueur
 15 juillet
 6 décembre
 1er juillet
-27 juillet
-22 septembre
 
+1994
 1996
 1998
 1995
@@ -4742,6 +4749,7 @@ Entrée en vigueur
 2002
 2001
 1998
+2008
 2007
 1995
 2000
@@ -4772,8 +4780,6 @@ Entrée en vigueur
 1994
 1994
 1994
-1994
-1994
 
 0.784.02
 
@@ -4784,6 +4790,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ouganda
+Ouzbékistan
 Pakistan*
 Panama*
 Papouasie-Nouvelle-Guinée*
@@ -4792,7 +4800,7 @@ Pays-Bas*
 Antilles néerlandaises
 Aruba
 Pérou*
-Philippines
+Philippines*
 Pologne
 Portugal*
 Qatar
@@ -4806,18 +4814,17 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
-Sénégal
+Sénégal*
 Serbie
-Seychelles*
-Singapour
+Seychelles
+Singapour*
 Slovaquie
 Slovénie*
 Soudan*
-Sri Lanka
+Sri Lanka*
 Suède*
 Suisse*
 Suriname*
@@ -4828,8 +4835,9 @@ Tanzanie
 Tchad
 Thaïlande*
 Togo
-Tonga
 
+27 juillet
+22 septembre
 4 novembre
 13 juillet
 10 mai
@@ -4852,7 +4860,6 @@ Tonga
 5 septembre
 15 mars
 31 août
-3 mai
 20 septembre
 29 août
 15 juillet
@@ -4874,10 +4881,11 @@ Tonga
 25 août
 3 avril
 19 septembre
-9 septembre
 
 Entrée en vigueur
 
+1994 A
+1994 A
 1997
 1998
 1996
@@ -4900,7 +4908,6 @@ Entrée en vigueur
 1997 A
 2006 A
 1994
-1996
 1994 A
 1994 A
 1996 A
@@ -4922,8 +4929,9 @@ Entrée en vigueur
 1997
 1996
 1994 A
-1994 A
 
+27 juillet
+22 septembre
 4 novembre
 13 juillet
 10 mai
@@ -4946,7 +4954,6 @@ Entrée en vigueur
 5 septembre
 15 mars
 31 août
-3 mai
 20 septembre
 29 août
 15 juillet
@@ -4968,8 +4975,9 @@ Entrée en vigueur
 25 août
 3 avril
 19 septembre
-9 septembre
 
+1994
+1994
 1997
 1998
 1996
@@ -4992,7 +5000,6 @@ Entrée en vigueur
 1997
 2006
 1994
-1996
 1994
 1994
 1996
@@ -5014,7 +5021,6 @@ Entrée en vigueur
 1997
 1996
 1994
-1994
 59
 
 0.784.02
@@ -5026,6 +5032,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tonga
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
@@ -5035,11 +5042,12 @@ Ukraine*
 Uruguay*
 Vanuatu
 Venezuela*
-Vietnam
+Vietnam*
 Yémen*
-Zambie
+Zambie*
 Zimbabwe
 
+9 septembre
 20 septembre
 27 octobre
 27 avril
@@ -5061,6 +5069,7 @@ Zimbabwe
 Entrée en vigueur
 
 1994 A
+1994 A
 1997
 1994 A
 2000
@@ -5074,6 +5083,7 @@ Entrée en vigueur
 1998
 1994
 
+9 septembre
 20 septembre
 27 octobre
 1er juillet
@@ -5088,6 +5098,7 @@ Entrée en vigueur
 12 octobre
 5 décembre
 
+1994
 1994
 1997
 1994

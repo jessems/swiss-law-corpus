@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Convenzione dell'Unione internazionale delle telecomunicazioni, del 22 dicembre 1992 (con All.)"
 lang: "it"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-it-pdf-a.pdf"
+version: "2010-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 14 giugno 19943
 Ratificata dalla Svizzera con strumento depositato il 15 settembre 1994
 Entrata in vigore per la Svizzera il 15 settembre 1994
 
-(Stato 13 maggio 2008)
+(Stato 29 aprile 2010)
 
 Capitolo I
 Funzionamento dell’Unione
@@ -3455,30 +3455,30 @@ Finanze
 468
 
 1. (1) La scala secondo la quale ciascun Membro sceglie la sua classe di contribuzione, in conformità con le disposizioni pertinenti dell’articolo 28 della Costituzione, è la seguente:
-– classe di 4 unità,
 – classe di 40 unità,
-– classe di 3 unità,
+– classe di 4 unità,
 – classe di 35 unità,
-– classe di 2 unità,
+– classe di 3 unità,
 – classe di 30 unità,
-– classe di 1½ unità,
+– classe di 2 unità,
 – classe di 28 unità,
-– classe di 1 unità,
+– classe di 1½ unità,
 – classe di 25 unità,
-– classe di ½ unità,
+– classe di 1 unità,
 – classe di 23 unità,
-– classe di ¼ unità,
+– classe di ½ unità,
 – classe di 20 unità,
-– classe di 1/8 unità*,
+– classe di ¼ unità,
 – classe di 18 unità,
+– classe di 1/8 unità*,
 – classe di 15 unità,
 – classe di 1/16 unità*.
-– classe di 13 unità,
 * Per i Paesi meno avanzati come recensiti
-– classe di 10 unità,
+– classe di 13 unità,
 dall’Organizzazione delle Nazioni Unite e da
-– classe di 8 unità,
+– classe di 10 unità,
 altri Membri determinati dal Consiglio.
+– classe di 8 unità,
 – classe di 5 unità,
 
 469
@@ -3856,7 +3856,7 @@ degli arbitri è definitiva e vincola le parti.
 52
 
 Questo cpv. è stato modificato mediante il prot. facoltativo del 22 dic. 1992, al quale non
-tutti gli stati della convenzione hanno aderito (vedi RS 0.193.271 Art. 1).
+tutti gli stati della convenzione hanno aderito (vedi RS 0.193.271 art. 1).
 
 Unione internazionale delle telecomunicazioni – Conv.
 
@@ -4051,7 +4051,7 @@ dell’Unione.
 
 Unione internazionale delle telecomunicazioni – Conv.
 
-Campo d’applicazione il 10 luglio 200717
+Campo d’applicazione il 29 aprile 201017
 Stati partecipanti
 
 Ratifica
@@ -4240,7 +4240,7 @@ Città del Vaticano
 17
 
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 57
 
@@ -4256,6 +4256,7 @@ Adesione (A)
 Colombia*
 Comore
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
@@ -4297,11 +4298,11 @@ India*
 Indonesia*
 Iran*
 Iraq
-Irlanda*
 
 2 aprile
 11 agosto
 9 agosto
+25 marzo
 9 agosto
 5 agosto
 20 agosto
@@ -4343,7 +4344,6 @@ Irlanda*
 16 aprile
 11 luglio
 8 febbraio
-16 ottobre
 
 58
 
@@ -4352,6 +4352,7 @@ Entrata in vigore
 1997
 1998
 1994 A
+2009 A
 1994
 1994
 2002 A
@@ -4393,11 +4394,11 @@ Entrata in vigore
 1996
 1996
 2006 A
-1996
 
 2 aprile
 11 agosto
 9 agosto
+25 marzo
 9 agosto
 5 agosto
 20 agosto
@@ -4439,11 +4440,11 @@ Entrata in vigore
 16 aprile
 11 luglio
 8 febbraio
-16 ottobre
 
 1997
 1998
 1994
+2009
 1994
 1994
 2002
@@ -4485,7 +4486,6 @@ Entrata in vigore
 1996
 1996
 2006
-1996
 
 0.784.02
 
@@ -4496,6 +4496,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda*
 Islanda*
 Isole Marshall
 Israele*
@@ -4509,6 +4510,7 @@ Laos
 Lesotho*
 Lettonia*
 Libano*
+Liberia
 Libia
 Liechtenstein*
 Lituania*
@@ -4539,9 +4541,8 @@ Nigeria*
 Norvegia*
 Nuova Zelanda*
 Oman*
-Paesi Bassi*
-Antille olandesi
 
+16 ottobre
 17 novembre
 22 febbraio
 25 agosto
@@ -4555,6 +4556,7 @@ Antille olandesi
 22 marzo
 1° giugno
 3 agosto
+8 ottobre
 10 luglio
 2 gennaio
 28 marzo
@@ -4585,11 +4587,10 @@ Antille olandesi
 15 luglio
 6 dicembre
 18 maggio
-13 giugno
-13 giugno
 
 Entrata in vigore
 
+1996
 1997
 1996 A
 1994
@@ -4603,7 +4604,8 @@ Entrata in vigore
 2002
 2001
 1998
-2007
+2008
+2007 A
 1995
 2000
 1997
@@ -4633,9 +4635,8 @@ Entrata in vigore
 1994
 1994
 1994
-1996
-1996
 
+16 ottobre
 17 novembre
 22 febbraio
 25 agosto
@@ -4649,7 +4650,8 @@ Entrata in vigore
 22 marzo
 1° giugno
 3 agosto
-10 luiglio
+8 ottobre
+10 luglio
 2 gennaio
 28 marzo
 5 febbraio
@@ -4679,9 +4681,8 @@ Entrata in vigore
 15 luglio
 6 dicembre
 1° luglio
-13 giugno
-13 giugno
 
+1996
 1997
 1996
 1994
@@ -4695,6 +4696,7 @@ Entrata in vigore
 2002
 2001
 1998
+2008
 2007
 1995
 2000
@@ -4725,8 +4727,6 @@ Entrata in vigore
 1994
 1994
 1994
-1996
-1996
 59
 
 0.784.02
@@ -4738,6 +4738,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassi*
+Antille olandesi
 Aruba
 Pakistan*
 Panama*
@@ -4757,7 +4759,6 @@ Saint Lucia
 Saint Vincent e Grenadine
 Samoa
 San Marino
-Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal*
@@ -4782,8 +4783,9 @@ Togo
 Tonga
 Trinidad e Tobago
 Tunisia*
-Turchia*
 
+13 giugno
+13 giugno
 13 giugno
 4 novembre
 13 luglio
@@ -4803,7 +4805,6 @@ Turchia*
 20 settembre
 29 agosto
 31 agosto
-3 maggio
 15 luglio
 17 settembre
 18 novembre
@@ -4828,12 +4829,13 @@ Turchia*
 9 settembre
 20 settembre
 27 ottobre
-3 maggio
 
 60
 
 Entrata in vigore
 
+1996
+1996
 1996
 1997
 1998
@@ -4853,7 +4855,6 @@ Entrata in vigore
 1994 A
 1994 A
 1994
-1996
 1996 A
 1999 A
 1994
@@ -4878,8 +4879,9 @@ Entrata in vigore
 1994 A
 1994 A
 1997
-2000
 
+13 giugno
+13 giugno
 13 giugno
 4 novembre
 13 luglio
@@ -4899,7 +4901,6 @@ Entrata in vigore
 20 settembre
 29 agosto
 31 agosto
-3 maggio
 15 luglio
 17 settembre
 18 novembre
@@ -4924,8 +4925,9 @@ Entrata in vigore
 9 settembre
 20 settembre
 27 ottobre
-3 maggio
 
+1996
+1996
 1996
 1997
 1998
@@ -4945,7 +4947,6 @@ Entrata in vigore
 1994
 1994
 1994
-1996
 1996
 1999
 1994
@@ -4970,7 +4971,6 @@ Entrata in vigore
 1994
 1994
 1997
-2000
 
 0.784.02
 
@@ -4981,6 +4981,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turchia*
 Turkmenistan
 Tuvalu
 Ucraina*
@@ -4995,6 +4996,7 @@ Yemen*
 Zambia*
 Zimbabwe
 
+3 maggio
 27 aprile
 15 agosto
 4 agosto
@@ -5013,6 +5015,7 @@ Zimbabwe
 
 Entrata in vigore
 
+2000
 1994 A
 1996 A
 1994
@@ -5027,6 +5030,7 @@ Entrata in vigore
 1998
 1994
 
+3 maggio
 1° luglio
 15 agosto
 4 agosto
@@ -5041,6 +5045,7 @@ Entrata in vigore
 12 ottobre
 5 dicembre
 
+2000
 1994
 1996
 1994
