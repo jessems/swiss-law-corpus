@@ -4,8 +4,8 @@ sr: "0.784.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255"
 title: "Constitution de l'Union internationale des télécommunications du 22 décembre 1992 (avec annexe)"
 lang: "fr"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20080513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20080513-fr-pdf-a.pdf"
+version: "2010-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1255_1255_1255/20100429/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1255_1255_1255-20100429-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 14 juin 19942
 Instrument de ratification déposé par la Suisse le 15 septembre 1994
 Entrée en vigueur pour la Suisse le 15 septembre 1994
 
-(Etat le 13 mai 2008)
+(Etat le 29
+
+avril 2010)
 
 Préambule
 1
@@ -248,7 +250,8 @@ b)
 tout Membre a, sous réserve des dispositions des numéros 169 et 210 de la
 présente Constitution, également droit à une voix à toutes les Conférences de
 plénipotentiaires, à toutes les conférences mondiales, et à toutes les assemblées des radiocommunications ainsi qu’à toutes les réunions des commissions d’études et, s’il fait partie du Conseil, à toutes les sessions de ce
-Conseil. Aux conférences régionales, seuls les Membres de la région concernée ont le droit de vote;
+Conseil. Aux conférences régionales, seuls les Membres de la région
+concernée ont le droit de vote;
 
 3
 
@@ -484,15 +487,14 @@ h)
 
 i)
 
-examine et adopte, s’il y a lieu, les propositions d’amendements à la présente Constitution et à la Convention conformément, respectivement, aux
-dispositions de l’article 55 de la présente Constitution et des dispositions
-pertinentes de la Convention;
+examine et adopte, s’il y a lieu, les propositions d’amendements à la présente Constitution et à la Convention conformément, respectivement, aux dispositions de l’article 55 de la présente Constitution et des dispositions pertinentes de la Convention;
 
 58
 
 j)
 
-conclut ou révise, le cas échéant, les accords entre l’Union et d’autres organisations internationales, examine tout accord provisoire conclu par le Conseil au nom de l’Union avec de telles organisations et lui donne la suite
+conclut ou révise, le cas échéant, les accords entre l’Union et d’autres organisations internationales, examine tout accord provisoire conclu par le
+Conseil au nom de l’Union avec de telles organisations et lui donne la suite
 qu’elle juge appropriée;
 
 596
@@ -588,12 +590,13 @@ de plénipotentiaires dans les limites des pouvoirs délégués par celle-ci.
 
 4. (1) Le Conseil est chargé de prendre toutes mesures propres à faciliter la mise à
 exécution, par les Membres, des dispositions de la présente Constitution, de
-la Convention, des Règlements administratifs, des décisions de la Conférence de plénipotentiaires et, le cas échéant, des décisions des autres conférences et réunions de l’Union, ainsi que d’accomplir toutes les autres tâches
-qui lui sont assignées par la Conférence de plénipotentiaires.
+la Convention, des Règlements administratifs, des décisions de la Conférence de plénipotentiaires et, le cas échéant, des décisions des autres conférences et réunions de l’Union, ainsi que d’accomplir toutes les autres tâches qui
+lui sont assignées par la Conférence de plénipotentiaires.
 
 70
 
-(2) Il examine les grandes questions de politique des télécommunications conformément aux directives générales de la Conférence de plénipotentiaires
+(2) Il examine les grandes questions de politique des télécommunications
+conformément aux directives générales de la Conférence de plénipotentiaires
 afin que les orientations politiques et la stratégie de l’Union soient parfaitement adaptées à l’évolution constante de l’environnement des télécommunications.
 7
 
@@ -629,8 +632,7 @@ Secrétariat général
 
 73
 
-1. (1) Le Secrétariat général est dirigé par un Secrétaire général assisté d’un
-Vice-Secrétaire général.
+1. (1) Le Secrétariat général est dirigé par un Secrétaire général assisté d’un Vice-Secrétaire général.
 
 74
 
@@ -1616,10 +1618,12 @@ les moindres délais les derniers perfectionnements de la technique.
 196
 
 2. Lors de l’utilisation de bandes de fréquences pour les radiocommunications, les
-Membres tiennent compte du fait que les fréquences et l’orbite des satellites géostationnaires sont des ressources naturelles limitées qui doivent être utilisées de manière rationnelle, efficace et économique, conformément aux dispositions du Règlement des radiocommunications, afin de permettre un accès équitable à cette orbite et
-à ces fréquences aux différents pays, ou groupes de pays, compte tenu des besoins
-spéciaux des pays en développement et de la situation géographique de certains
-pays.
+Membres tiennent compte du fait que les fréquences et l’orbite des satellites géostationnaires sont des ressources naturelles limitées qui doivent être utilisées de manière rationnelle, efficace et économique, conformément aux dispositions du Règlement
+des radiocommunications, afin de permettre un accès équitable à cette orbite et à ces
+fréquences aux différents pays, ou groupes de pays, compte tenu des besoins spéciaux des pays en développement et de la situation géographique de certains pays.
+Art. 45
+
+Brouillages préjudiciables
 
 197
 
@@ -1639,21 +1643,20 @@ numéro 197 ci-dessus.
 3. De plus, les Membres reconnaissent la nécessité de prendre les mesures pratiquement possibles pour empêcher que le fonctionnement des appareils et installations
 électriques de toutes sortes ne cause des brouillages préjudiciables aux communications ou services radioélectriques visés au numéro 197 ci-dessus.
 
-Art. 45
+200
 
-Brouillages préjudiciables
+Les stations de radiocommunication sont obligées d’accepter en priorité absolue les
+
+Art. 46
+
+Appels et messages de détresse
 
 21
 
 0.784.01
-Art. 46
-200
 
 Télécommunications
 
-Appels et messages de détresse
-
-Les stations de radiocommunication sont obligées d’accepter en priorité absolue les
 appels et messages de détresse quelle qu’en soit la provenance, de répondre de
 même à ces messages et d’y donner immédiatement la suite qu’ils requièrent.
 Art. 47
@@ -1696,31 +1699,35 @@ organisations internationales et les Etats non-Membres
 Art. 49
 205
 
+Relations avec l’Organisation des Nations Unies
+
 Les relations entre l’Organisation des Nations Unies et l’Union internationale des
 télécommunications sont définies dans l’Accord conclu entre ces deux organisations.
 Art. 50
 
-206
-
-Relations avec l’Organisation des Nations Unies
-
 Relations avec les autres organisations internationales
 
-Afin d’aider à la réalisation d’une entière coordination internationale dans le domaine des télécommunications, l’Union collabore avec les organisations internationales qui ont des intérêts et des activités connexes.
+206
+
+Afin d’aider à la réalisation d’une entière coordination internationale dans le domaine des télécommunications, l’Union collabore avec les organisations internationales
+qui ont des intérêts et des activités connexes.
+
+207
+
+Tous les Membres se réservent, pour eux-mêmes et pour les exploitations reconnues,
+la faculté de fixer les conditions dans lesquelles ils admettent les télécommunica-
+
+Art. 51
 
 22
 
-Union internationale des télécommunications - Constitution
+Relations avec des Etats non-Membres
 
-Art. 51
-207
+Union internationale des télécommunications - Constitution
 
 0.784.01
 
-Relations avec des Etats non-Membres
-
-Tous les Membres se réservent, pour eux-mêmes et pour les exploitations reconnues,
-la faculté de fixer les conditions dans lesquelles ils admettent les télécommunications échangées avec un Etat qui n’est pas Membre de l’Union. Si une télécommunication originaire d’un tel Etat est acceptée par un Membre, elle doit être transmise
+tions échangées avec un Etat qui n’est pas Membre de l’Union. Si une télécommunication originaire d’un tel Etat est acceptée par un Membre, elle doit être transmise
 et, pour autant qu’elle emprunte les voies de télécommunication d’un Membre, les
 dispositions obligatoires de la présente Constitution, de la Convention et des Règlements administratifs ainsi que les taxes normales lui sont appliquées.
 
@@ -1759,22 +1766,21 @@ affectés.
 d’acceptation ou d’approbation prend effet à la date de dépôt auprès du Secrétaire
 général.
 
-23
-
-0.784.01
 Art. 53
-
-Télécommunications
+212
 
 Adhésion
-
-212
 
 1. Un Membre qui n’a pas signé la présente Constitution et la Convention ou, sous
 réserve des dispositions de l’article 2 de la présente Constitution, tout autre Etat
 mentionné dans ledit article, peut adhérer en tout temps à la présente Constitution et
-à la Convention. Cette adhésion s’effectue simultanément sous la forme d’un instrument unique couvrant à la fois la Constitution et la Convention.
+23
 
+0.784.01
+
+Télécommunications
+
+à la Convention. Cette adhésion s’effectue simultanément sous la forme d’un instrument unique couvrant à la fois la Constitution et la Convention.
 213
 
 2. L’instrument d’adhésion est déposé auprès du Secrétaire général qui notifie aux
@@ -1833,21 +1839,21 @@ b)
 
 pendant soixante jours après réception par le Secrétaire général de la notification du Membre l’informant qu’il ne consent pas à être lié par une telle révision.
 
-24
-
-Union internationale des télécommunications - Constitution
-
-0.784.01
-
 221
 
 5. Si le Secrétaire général n’a reçu, en vertu des numéros 219 ou 220 ci-dessus,
 aucune notification d’un Membre ayant signé une telle révision, avant l’expiration
 d’un délai de trente-six mois à compter de la date ou des dates qui y sont indiquées
 pour le commencement de l’application provisoire, ce Membre est considéré comme
+
+24
+
+Union internationale des télécommunications - Constitution
+
+0.784.01
+
 ayant consenti à être lié par la révision, compte tenu de toute réserve qu’il pourrait
 avoir faite à propos de cette révision, lors de la signature de celle-ci.
-
 222
 
 6. Tout Membre de l’Union qui n’a pas signé une telle révision des Règlements
@@ -1904,15 +1910,16 @@ Art. 55
 
 Dispositions pour amender la présente Constitution
 
+qui auront déposé avant cette date leur instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion à la présente Constitution et à l’instrument d’amendement. La ratification, l’acceptation, l’approbation ou l’adhésion à une partie
+seulement de cet instrument d’amendement est exclue.
+
 25
 
 0.784.01
 
 Télécommunications
 
-qui auront déposé avant cette date leur instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion à la présente Constitution et à l’instrument d’amendement. La ratification, l’acceptation, l’approbation ou l’adhésion à une partie
-seulement de cet instrument d’amendement est exclue.
 230
 
 7. Le Secrétaire général notifie à tous les Membres le dépôt de chaque instrument de
@@ -1968,6 +1975,15 @@ de cette notification, le Secrétaire général en avise les autres Membres.
 2. Une telle dénonciation produit son effet à l’expiration d’une période d’une année
 à partir de la date à laquelle le Secrétaire général en a reçu notification.
 
+Art. 58
+238
+
+Entrée en vigueur et questions connexes
+
+1. La présente Constitution et la Convention entreront en vigueur le 1er juillet 1994
+entre les Membres qui auront déposé avant cette date leur instrument de ratification,
+d’acceptation, d’approbation ou d’adhésion.
+
 10
 
 26
@@ -1976,22 +1992,13 @@ RS 0.120
 
 Union internationale des télécommunications - Constitution
 
-Art. 58
-
 0.784.01
-
-Entrée en vigueur et questions connexes
-
-238
-
-1. La présente Constitution et la Convention entreront en vigueur le 1er juillet 1994
-entre les Membres qui auront déposé avant cette date leur instrument de ratification,
-d’acceptation, d’approbation ou d’adhésion.
 
 239
 
 2. A la date d’entrée en vigueur spécifiée au numéro 238 ci-dessus, la présente
-Constitution et la Convention abrogeront et remplaceront, entre les parties, la Convention internationale des télécommunications de Nairobi (1982)11.
+Constitution et la Convention abrogeront et remplaceront, entre les parties, la
+Convention internationale des télécommunications de Nairobi (1982)11.
 
 240
 
@@ -2112,7 +2119,8 @@ radioélectricité, optique ou autres systèmes électromagnétiques.
 1013
 
 Télégramme: Ecrit destiné à être transmis par télégraphie en vue de sa remise au
-destinataire. Ce terme comprend aussi le radiotélégramme, sauf spécification contraire.
+destinataire. Ce terme comprend aussi le radiotélégramme, sauf spécification
+contraire.
 
 1014
 
@@ -2151,7 +2159,7 @@ d’informations sous la forme de parole.
 
 Télécommunications
 
-Champ d’application le 10 juillet 200713
+Champ d’application le 29 avril 201013
 Etats parties
 
 Ratification
@@ -2198,7 +2206,7 @@ Chine*
 Hong Kong
 Macao
 Chypre*
-Cité du Vatican
+Cité du Vatican*
 
 5 novembre 2006
 30 juin
@@ -2277,8 +2285,8 @@ Cité du Vatican
 1996
 8 octobre
 1996
-1994
 1er juillet
+1994
 10 novembre 2006
 8 octobre
 1997
@@ -2342,7 +2350,7 @@ Cité du Vatican
 30
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 Union internationale des télécommunications - Constitution
 
@@ -2354,6 +2362,7 @@ Adhésion (A)
 Colombie*
 Comores
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Nord)*
 Corée (Sud)*
 Costa Rica
@@ -2395,11 +2404,11 @@ Iran*
 Iraq
 Irlande*
 Islande*
-Israël*
 
 2 avril
 11 août
 9 août
+25 mars
 9 août
 5 août
 20 août
@@ -2441,7 +2450,6 @@ Israël*
 8 février
 16 octobre
 17 novembre
-25 août
 
 0.784.01
 
@@ -2450,6 +2458,7 @@ Entrée en vigueur
 1997
 1998
 1994 A
+2009 A
 1994
 1994
 2002 A
@@ -2491,11 +2500,11 @@ Entrée en vigueur
 2006 A
 1996
 1997
-1994
 
 2 avril
 11 août
 9 août
+25 mars
 9 août
 5 août
 20 août
@@ -2537,11 +2546,11 @@ Entrée en vigueur
 8 février
 16 octobre
 17 novembre
-25 août
 
 1997
 1998
 1994
+2009
 1994
 1994
 2002
@@ -2583,7 +2592,6 @@ Entrée en vigueur
 2006
 1996
 1997
-1994
 31
 
 0.784.01
@@ -2595,6 +2603,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Israël*
 Italie*
 Jamaïque
 Japon*
@@ -2608,6 +2617,7 @@ Laos
 Lesotho*
 Lettonie*
 Liban*
+Libéria
 Libye
 Liechtenstein*
 Lituanie*
@@ -2638,9 +2648,8 @@ Nigéria*
 Norvège*
 Nouvelle-Zélande*
 Oman*
-Ouganda
-Ouzbékistan
 
+25 août
 3 mai
 20 octobre
 18 janvier
@@ -2654,6 +2663,7 @@ Ouzbékistan
 22 mars
 1er juin
 3 août
+8 octobre
 10 juillet
 2 janvier
 28 mars
@@ -2684,13 +2694,12 @@ Ouzbékistan
 15 juillet
 6 décembre
 18 mai
-27 juillet
-22 septembre
 
 32
 
 Entrée en vigueur
 
+1994
 1996
 1998
 1995
@@ -2704,6 +2713,7 @@ Entrée en vigueur
 2002
 2001
 1998
+2008
 2007 A
 1995
 2000
@@ -2734,9 +2744,8 @@ Entrée en vigueur
 1994
 1994
 1994
-1994 A
-1994 A
 
+25 août
 3 mai
 20 octobre
 18 janvier
@@ -2750,6 +2759,7 @@ Entrée en vigueur
 22 mars
 1er juin
 3 août
+8 octobre
 10 juillet
 2 janvier
 28 mars
@@ -2780,9 +2790,8 @@ Entrée en vigueur
 15 juillet
 6 décembre
 1er juillet
-27 juillet
-22 septembre
 
+1994
 1996
 1998
 1995
@@ -2796,6 +2805,7 @@ Entrée en vigueur
 2002
 2001
 1998
+2008
 2007
 1995
 2000
@@ -2826,8 +2836,6 @@ Entrée en vigueur
 1994
 1994
 1994
-1994
-1994
 
 Union internationale des télécommunications - Constitution
 
@@ -2836,6 +2844,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Ouganda
+Ouzbékistan
 Pakistan*
 Panama*
 Papouasie-Nouvelle-Guinée*
@@ -2858,7 +2868,6 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
-Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
@@ -2880,8 +2889,9 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande*
-Togo
 
+27 juillet
+22 septembre
 4 novembre
 13 juillet
 10 mai
@@ -2904,7 +2914,6 @@ Togo
 4 septembre
 15 mars
 31 août
-3 mai
 20 septembre
 29 août
 15 juillet
@@ -2926,12 +2935,13 @@ Togo
 16 septembre
 25 août
 3 avril
-19 septembre
 
 0.784.01
 
 Entrée en vigueur
 
+1994 A
+1994 A
 1997
 1998
 1996
@@ -2954,7 +2964,6 @@ Entrée en vigueur
 1997 A
 2006 A
 1994
-1996
 1994 A
 1994 A
 1996 A
@@ -2976,8 +2985,9 @@ Entrée en vigueur
 1998
 1997
 1996
-1994 A
 
+27 juillet
+22 septembre
 4 novembre
 13 juillet
 10 mai
@@ -3000,7 +3010,6 @@ Entrée en vigueur
 4 septembre
 15 mars
 31 août
-3 mai
 20 septembre
 29 août
 15 juillet
@@ -3022,8 +3031,9 @@ Entrée en vigueur
 16 septembre
 25 août
 3 avril
-19 septembre
 
+1994
+1994
 1997
 1998
 1996
@@ -3046,7 +3056,6 @@ Entrée en vigueur
 1997
 2006
 1994
-1996
 1994
 1994
 1996
@@ -3068,7 +3077,6 @@ Entrée en vigueur
 1998
 1997
 1996
-1994
 33
 
 0.784.01
@@ -3080,6 +3088,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Togo
 Tonga
 Trinité-et-Tobago
 Tunisie*
@@ -3095,6 +3104,7 @@ Yémen*
 Zambie*
 Zimbabwe
 
+19 septembre
 9 septembre
 20 septembre
 27 octobre
@@ -3118,6 +3128,7 @@ Entrée en vigueur
 
 1994 A
 1994 A
+1994 A
 1997
 1994 A
 2000
@@ -3131,6 +3142,7 @@ Entrée en vigueur
 1998
 1994
 
+19 septembre
 9 septembre
 20 septembre
 27 octobre
@@ -3146,6 +3158,7 @@ Entrée en vigueur
 12 octobre
 5 décembre
 
+1994
 1994
 1994
 1997
