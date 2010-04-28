@@ -4,8 +4,8 @@ sr: "0.784.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284"
 title: "Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992 (mit Anlage)"
 lang: "de"
-version: "2008-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20080513/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20080513-de-pdf-a.pdf"
+version: "2010-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1284_1284_1284/20100429/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1284_1284_1284-20100429-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19943
 Schweizerische Ratifikationsurkunde hinterlegt am 15. September 1994
 In Kraft getreten für die Schweiz am 15. September 1994
 
-(Stand am 13. Mai 2008)
+(Stand am 29. April 2010)
 
 Kapitel I
 Arbeitsweise der Union
@@ -60,9 +60,8 @@ AS 1996 1284; BBl 1994 I 1171
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
-Angepasst durch die Änderungsurkunden, angenommen am 18. Okt. 2002, für die
-Schweiz in Kraft getreten am 17. Jan. 2006 (SR 0.784.021) und am 24. Nov. 2006, für die
-Schweiz in Kraft getreten am 13. Mai 2008 (SR 0.784.022).
+Angepasst durch die Änderungsurkunden, angenommen am 18. Okt. 2002 (SR 0.784.021)
+und 24. Nov. 2006, für die Schweiz in Kraft getreten am 13. Mai 2008 (SR 0.784.022).
 3
 AS 1996 1254
 4
@@ -71,7 +70,6 @@ SR 0.784.01
 1
 
 0.784.02
-
 Art. 2
 
 Fernmeldeverkehr
@@ -141,13 +139,14 @@ diesem Zeitpunkt an als unbesetzt, wobei Nummer 15 zur Anwendung kommt.
 
 3. Wenn die Stelle des Vizegeneralsekretärs mehr als 180 Tage vor dem Zeitpunkt
 frei wird, der für den Beginn der nächsten Konferenz der Regierungsbevollmächtigten festgesetzt worden ist, ernennt der Rat für die verbleibende Amtszeit einen
+Nachfolger.
+
 2
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
-Nachfolger.
 16
 
 4. Werden die Stelle des Generalsekretärs und die des Vizegeneralsekretärs gleichzeitig frei, so übernimmt der dienstälteste Direktor das Amt des Generalsekretärs für
@@ -201,13 +200,11 @@ Tagen, einen anderen Staatsangehörigen zum Ersatzmann, der je nach Fall bis zum
 Amtsantritt des vom Rat gewählten neuen Mitglieds oder bis zum Amtsantritt der
 von der nächsten Konferenz der Regierungsbevollmächtigten gewählten neuen
 Mitglieder des Ausschusses im Amt bleibt. Der Ersatzmann kann je nach Fall als
+Kandidat für die Wahl durch den Rat oder durch die Konferenz der Regierungsbevollmächtigten aufgestellt werden.
 3
 
 0.784.02
 
-Fernmeldeverkehr
-
-Kandidat für die Wahl durch den Rat oder durch die Konferenz der Regierungsbevollmächtigten aufgestellt werden.
 22
 
 3. Ein Mitglied des Funkregulierungsausschusses gilt als nicht mehr in der Lage,
@@ -217,6 +214,8 @@ ist, und verfährt nach Nummer 21.
 Art. 3
 
 23
+
+Fernmeldeverkehr
 
 Andere Konferenzen
 
@@ -318,17 +317,17 @@ c)
 auf Antrag von mindestens einem Viertel der zu der betreffenden Region
 gehörenden Mitglieder der Union; diese Anträge sind einzeln an den Generalsekretär zu richten;
 
-4
-
-Internationale Fernmeldeunion – Konv.
-
 40
 
 d)
 
-0.784.02
-
 auf Vorschlag des Rats.
+
+4
+
+Internationale Fernmeldeunion. Konv.
+
+0.784.02
 
 41
 
@@ -393,10 +392,7 @@ Art. 4
 
 Der Rat
 
-505
-
-1. Der Rat besteht aus 43 Mitgliedern der Union, die von der Konferenz der Regierungsbevollmächtigten gewählt werden.
-
+505 1. Der Rat besteht aus 43 Mitgliedern der Union, die von der Konferenz der Regierungsbevollmächtigten gewählt werden.
 51
 
 2. (1) Der Rat tritt einmal im Jahr zu einer ordentlichen Tagung am Sitz der Union
@@ -453,6 +449,8 @@ allen Tagungen der Sektoren der Union teilzunehmen.
 9. Der Generalsekretär, der Vizegeneralsekretär und die Direktoren der Büros sind
 kraft ihres Amtes berechtigt, an den Beratungen des Rats teilzunehmen, jedoch ohne
 Stimmrecht. Der Rat darf aber auch Sitzungen abhalten, die den Vertretern seiner
+Mitglieder vorbehalten sind.
+
 5
 
 6
@@ -462,11 +460,10 @@ Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts nich
 veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
 Postfach, 2501 Biel, erhältlich.
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
-Mitglieder vorbehalten sind.
 61
 
 10. Der Rat prüft jedes Jahr den Bericht des Generalsekretärs über die strategische
@@ -525,13 +522,14 @@ Generalsekretär vorgelegt;
 Personal sowie für die Programme zur Entwicklung der personellen Ressourcen der Union und gibt Leitlinien für die Personalausstattung der Union,
 und zwar sowohl für die Einstufung des Personals als auch für die Personalstruktur, wobei er die von der Konferenz der Regierungsbevollmächtigten
 gegebenen allgemeinen Richtlinien und die einschlägigen Bestimmungen
+des Artikels 27 der Konstitution berücksichtigt;
+
 7
 
 0.784.02
 
 Fernmeldeverkehr
 
-des Artikels 27 der Konstitution berücksichtigt;
 72
 
 (6) er berichtigt, wenn nötig, die Beiträge der Union und des Personals für die
@@ -583,7 +581,7 @@ zuständigen Konferenz gewartet werden kann;
 
 8
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -728,10 +726,16 @@ erste Sitzung der Delegationschefs vor, wobei er die Ergebnisse etwaiger regiona
 
 n)
 
+10
+
 übernimmt, gegebenenfalls in Zusammenarbeit mit der einladenden Regierung, das Sekretariat für die Konferenzen der Union und stellt, gegebenenfalls in Zusammenarbeit mit dem betreffenden Direktor, die für die Tagungen der Union notwendigen Dienste zur Verfügung, wobei er, soweit er es
 für notwendig hält, nach Nummer 93 auf das Personal der Union zurückgreift. Der Generalsekretär kann ferner auf Antrag und auf vertraglicher
 Grundlage das Sekretariat für alle anderen Tagungen auf dem Gebiet des
 Fernmeldewesens übernehmen;
+
+Internationale Fernmeldeunion. Konv.
+
+0.784.02
 
 98
 
@@ -739,17 +743,11 @@ o)
 
 trifft die notwendigen Massnahmen für die rechtzeitige Veröffentlichung
 und Verteilung der Dienstunterlagen, Informationsbulletins und anderen Unterlagen und Dokumente, die vom Generalsekretariat und den Sektoren erstellt oder der Union bekannt gegeben wurden oder deren Veröffentlichung
-
-10
-
-Internationale Fernmeldeunion – Konv.
-
-0.784.02
-
 von den Konferenzen oder vom Rat verlangt wird. Der Rat bringt die Liste
 der für die Veröffentlichung vorgesehenen Unterlagen laufend auf den neuesten Stand, wobei er sich mit den betreffenden Konferenzen hinsichtlich der
 Dienstunterlagen und anderen Dokumente berät, deren Veröffentlichung von
 diesen Konferenzen verlangt wird;
+
 99
 
 p)
@@ -874,7 +872,7 @@ enthalten:
 
 12
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 114
 
@@ -991,7 +989,8 @@ ihrer Untersuchung ab und legt die Frist fest, binnen deren die Studien abgeschl
 
 133
 
-(3) sie entscheidet aufgrund des in Nummer 132 erwähnten genehmigten Arbeits-Programms, ob die Studienkommissionen weiter bestehen oder aufgelöst oder aber ob neue Studienkommissionen gebildet werden sollen, und
+(3) sie entscheidet aufgrund des in Nummer 132 erwähnten genehmigten
+Arbeits-Programms, ob die Studienkommissionen weiter bestehen oder aufgelöst oder aber ob neue Studienkommissionen gebildet werden sollen, und
 weist ihnen die zu untersuchenden Fragen zu;
 
 134
@@ -1031,7 +1030,7 @@ solchen Konferenz dürfen nur die Fragen erörtert werden, die auf ihrer Tagesor
 
 14
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -1157,7 +1156,7 @@ Aufteilung erzielen können. Kann keine Einigung erzielt werden, so kann die Ang
 
 16
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -1289,7 +1288,7 @@ c) er bringt die erforderlichen Unterlagen laufend auf den neuesten Stand;
 
 18
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 180
 
@@ -1428,7 +1427,7 @@ des Rats der Konferenz der Regierungsbevollmächtigten zur Beschlussfassung
 vorgelegt werden.
 20
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -1488,21 +1487,22 @@ oder der Beschlüsse der weltweiten Konferenz für die Standardisierung im
 Fernmeldewesen mitgeteilten Angaben und bereitet sie gegebenenfalls in
 geeigneter Form zur Veröffentlichung vor;
 
-203
-
-d)
-
-er tauscht mit den Mitgliedern Daten in maschinenlesbarer Form und in anderen Formen aus, erstellt die Dokumente und Datenbanken des Sektors für
 21
 
 0.784.02
 
 Fernmeldeverkehr
 
+203
+
+d)
+
+er tauscht mit den Mitgliedern Daten in maschinenlesbarer Form und in anderen Formen aus, erstellt die Dokumente und Datenbanken des Sektors für
 die Standardisierung im Fernmeldewesen, aktualisiert sie bei Bedarf und
 sorgt erforderlichenfalls im Einvernehmen mit dem Generalsekretär für die
 Veröffentlichung der Unterlagen in den Arbeitssprachen der Union nach
 Nummer 172 der Konstitution;
+
 204
 
 e)
@@ -1518,7 +1518,8 @@ Jahre nach der letzten Konferenz vor, es sei denn, es wird eine zweite Konferenz
 f)
 
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der dem Bedarf
-des Sektors für die Standardisierung im Fernmeldewesen entspricht, und übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss
+des Sektors für die Standardisierung im Fernmeldewesen entspricht, und
+übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss
 geprüft und in das Budget der Union übernommen wird.
 
 206
@@ -1546,7 +1547,8 @@ Konferenzen für die Entwicklung des Fernmeldewesens
 
 a)
 
-Die weltweiten Konferenzen für die Entwicklung des Fernmeldewesens erstellen Arbeitsprogramme und Richtlinien für die Erarbeitung von Fragen
+Die weltweiten Konferenzen für die Entwicklung des Fernmeldewesens
+erstellen Arbeitsprogramme und Richtlinien für die Erarbeitung von Fragen
 und Prioritäten im Zusammenhang mit der Entwicklung des Fernmeldewesens und geben dem Sektor für die Entwicklung des Fernmeldewesens Leitlinien für sein Arbeitsprogramm. Sie können je nach Bedarf Studienkommissionen bilden;
 
 210
@@ -1554,12 +1556,13 @@ und Prioritäten im Zusammenhang mit der Entwicklung des Fernmeldewesens und geb
 b)
 
 die regionalen Konferenzen für die Entwicklung des Fernmeldewesens dürfen das Büro für die Entwicklung des Fernmeldewesens in Bezug auf die
-speziellen Erfordernisse und Besonderheiten des Fernmeldewesens der betreffenden Region beraten; sie dürfen auch den weltweiten Konferenzen für
-die Entwicklung des Fernmeldewesens Empfehlungen vorlegen;
+speziellen Erfordernisse und Besonderheiten des Fernmeldewesens der
+betreffenden Region beraten; sie dürfen auch den weltweiten Konferenzen
+für die Entwicklung des Fernmeldewesens Empfehlungen vorlegen;
 
 22
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -1687,7 +1690,7 @@ betreffenden Büros die erforderlichen Vorkehrungen zur Einberufung von Tagungen
 
 24
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -1819,7 +1822,7 @@ Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts nich
 veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
 Postfach, 2501 Biel, erhältlich.
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 241
 
@@ -1938,7 +1941,7 @@ Eigenschaft sicherzustellen.
 
 28
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -2118,7 +2121,7 @@ Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts nich
 veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
 Postfach, 2501 Biel, erhältlich.
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -2270,7 +2273,8 @@ nicht.
 
 (3) Wenn sich die nach Nummer 47 dieser Konvention ermittelte Mehrheit der
 Mitglieder zugunsten des gesamten Vorschlags ausspricht, d. h. wenn sie
-zugleich Ort und Zeitpunkt wie vorgeschlagen annimmt, teilt der Generalsekretär dies allen Mitgliedern unverzüglich mit Hilfe der geeignetsten Fernmeldedienste mit.
+zugleich Ort und Zeitpunkt wie vorgeschlagen annimmt, teilt der Generalsekretär dies allen Mitgliedern unverzüglich mit Hilfe der geeignetsten
+Fernmeldedienste mit.
 
 303
 
@@ -2298,7 +2302,7 @@ dem Generalsekretär mit. Wenn der Generalsekretär von mindestens einem
 Viertel der Mitglieder übereinstimmende Anträge erhalten hat, unterrichtet
 32
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -2425,7 +2429,7 @@ Sektoren der Union erhaltenen Berichte sowie die von den Konferenzen ausgearbeit
 
 34
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -2497,18 +2501,19 @@ und die Schlussakten zu unterzeichnen,
 anerkannt worden sind, ist nicht berechtigt, das Stimmrecht auszuüben oder
 die Schlussakten zu unterzeichnen, solange dieser Zustand andauert.
 
-334
-
-5. Die Vollmachten müssen so bald wie möglich beim Sekretariat der Konferenz
-hinterlegt werden. Der in Nummer 361 dieser Konvention vorgesehene Ausschuss
 35
 
 0.784.02
 
 Fernmeldeverkehr
 
+334
+
+5. Die Vollmachten müssen so bald wie möglich beim Sekretariat der Konferenz
+hinterlegt werden. Der in Nummer 361 dieser Konvention vorgesehene Ausschuss
 wird beauftragt, sie zu prüfen; er legt dem Plenum innerhalb der von diesem festgesetzten Frist einen Bericht über seine Schlussfolgerungen vor. Bis zur Entscheidung
 des Plenums in dieser Frage ist jede Delegation berechtigt, an den Konferenzarbeiten teilzunehmen und das Stimmrecht des betreffenden Mitglieds auszuüben.
+
 335
 
 6. Im Allgemeinen müssen die Mitglieder der Union bestrebt sein, ihre eigenen
@@ -2555,18 +2560,20 @@ Artikel 42 dieser Konvention enthaltenen Bestimmungen über das Änderungsverfah
 
 In den Sitzungen der Konferenz richtet sich die Sitzordnung der Delegationen nach
 der alphabetischen Reihenfolge der französischen Namen der vertretenen Mitglieder.
-2. Eröffnung der Konferenz
 
-342
+36
 
-1. (1) Der Eröffnungssitzung der Konferenz geht eine Sitzung der Delegationschefs voraus, in der die Tagesordnung für die erste Plenarsitzung vorbereitet
-wird und Vorschläge für die Organisation sowie für die Ernennung der Präsidenten und der Vizepräsidenten der Konferenz und ihrer Ausschüsse ein36
-
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
-gereicht werden; dabei werden die Grundsätze der turnusmässigen Besetzung und der geographischen Verteilung sowie die erforderliche Qualifikation und die Bestimmungen der Nummer 346 berücksichtigt.
+2. Eröffnung der Konferenz
+342
+
+1. (1) Der Eröffnungssitzung der Konferenz geht eine Sitzung der Delegationschefs voraus, in der die Tagesordnung für die erste Plenarsitzung vorbereitet
+wird und Vorschläge für die Organisation sowie für die Ernennung der Präsidenten und der Vizepräsidenten der Konferenz und ihrer Ausschüsse eingereicht werden; dabei werden die Grundsätze der turnusmässigen Besetzung und der geographischen Verteilung sowie die erforderliche
+Qualifikation und die Bestimmungen der Nummer 346 berücksichtigt.
+
 343
 
 (2) Der Präsident der Sitzung der Delegationschefs wird nach den Bestimmungen der Nummern 344 und 345 benannt.
@@ -2633,19 +2640,19 @@ Einberufung einer Plenarsitzung verschoben wird.
 3. Er schützt das Recht aller Delegationen, ihre Meinung über die zur Diskussion
 stehende Angelegenheit frei und vollständig darzulegen.
 
-355
-
-4. Er sorgt dafür, dass die Debatten auf den Gegenstand der Diskussion beschränkt
-bleiben, und er darf jeden Redner, der von der behandelten Frage abweicht, unterbrechen, um ihn aufzufordern, seine Ausführungen auf die zur Diskussion stehende
-Angelegenheit zu beschränken.
-
 37
 
 0.784.02
 
+355
+
 Fernmeldeverkehr
 
+4. Er sorgt dafür, dass die Debatten auf den Gegenstand der Diskussion beschränkt
+bleiben, und er darf jeden Redner, der von der behandelten Frage abweicht, unterbrechen, um ihn aufzufordern, seine Ausführungen auf die zur Diskussion stehende
+Angelegenheit zu beschränken.
 4. Bildung von Ausschüssen
+
 356
 
 1. Das Plenum kann zur Behandlung der Fragen, die der Konferenz zur Beratung
@@ -2710,14 +2717,15 @@ a)
 
 Bei der Eröffnung jeder Konferenz setzt das Plenum einen Ausschuss zur
 Kontrolle des Konferenzbudgets ein, welcher die Aufgabe hat, die Organisation und die den Delegierten zur Verfügung stehenden technischen und organisatorischen Hilfsmittel zu begutachten sowie die Rechnungen für die
-während der Konferenz anfallenden Ausgaben zu prüfen und zu genehmigen. Zu diesem Ausschuss gehören ausser den Mitgliedern der Delegationen,
-die an seiner Arbeit teilnehmen wollen, ein Vertreter des Generalsekretärs
-und ein Vertreter des Direktors des betreffenden Büros und, falls eine Regierung eingeladen hat, ein Vertreter dieser Regierung.
+während der Konferenz anfallenden Ausgaben zu prüfen und zu genehmi-
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
+gen. Zu diesem Ausschuss gehören ausser den Mitgliedern der Delegationen,
+die an seiner Arbeit teilnehmen wollen, ein Vertreter des Generalsekretärs
+und ein Vertreter des Direktors des betreffenden Büros und, falls eine Regierung eingeladen hat, ein Vertreter dieser Regierung.
 365
 
 b)
@@ -2774,18 +2782,18 @@ Entwicklung des Fernmeldewesens teilnehmen.
 Vorschläge für die Wahl der Präsidenten und Vizepräsidenten der Unterausschüsse
 werden jeweils vom Präsidenten desjenigen Ausschusses gemacht, welcher die
 Unterausschüsse bildet.
-7. Einberufung zu den Sitzungen
-
-372
-
-Die Plenarsitzungen und die Sitzungen der Ausschüsse, Unterausschüsse und Arbeitsgruppen werden rechtzeitig am Tagungsort der Konferenz angekündigt.
 39
 
 0.784.02
 
 Fernmeldeverkehr
 
+7. Einberufung zu den Sitzungen
+372
+
+Die Plenarsitzungen und die Sitzungen der Ausschüsse, Unterausschüsse und Arbeitsgruppen werden rechtzeitig am Tagungsort der Konferenz angekündigt.
 8. Vorschläge, die vor Eröffnung der Konferenz eingereicht werden
+
 373
 
 Die vor Eröffnung der Konferenz eingereichten Vorschläge werden vom Plenum auf
@@ -2836,7 +2844,6 @@ zuständigen Ausschüssen oder dem Plenum zu.
 6. Jede berechtigte Person darf jeden von ihr während der Konferenz eingereichten
 Vorschlag oder Änderungsvorschlag in der Plenarsitzung vorlesen oder verlangen,
 dass er vorgelesen wird, und darf ihn begründen.
-
 13
 
 40
@@ -2846,7 +2853,7 @@ Der Text dieser Änderungen wird in der Amtlichen Sammlung des Bundesrechts nich
 veröffentlicht. Er ist in Französisch und Englisch beim BAKOM, Zukunftstrasse 44,
 Postfach, 2501 Biel, erhältlich.
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3003,7 +3010,7 @@ und kann hierauf mit Zustimmung der Versammlung die Liste für geschlossen
 erklären. Der Präsident darf jedoch, wenn er es für angebracht hält, ausnahmsweise
 42
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3098,15 +3105,15 @@ gegen, Enthaltungen) übersteigt, wird die Behandlung der zur Diskussion stehend
 Angelegenheit auf eine spätere Sitzung verschoben, in der die Stimmenthaltungen
 nicht mehr berücksichtigt werden.
 
-417
-
-(1) Es wird wie folgt abgestimmt:
-
 14.3 Qualifizierte Mehrheit
 
 14.4 Stimmenthaltungen von mehr als fünfzig vom Hundert
 
 14.5 Abstimmungsverfahren
+417
+
+(1) Es wird wie folgt abgestimmt:
+
 418
 
 a)
@@ -3152,7 +3159,7 @@ werden, wenn ein geeignetes System verfügbar ist und die Konferenz dies beschli
 
 44
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3299,7 +3306,7 @@ Delegationen nicht geteilt wird, nach Möglichkeit bemühen, sich der Ansicht de
 Mehrheit anzuschliessen.
 46
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 446
 
@@ -3360,19 +3367,19 @@ gesamten Debatte ergeben, klar herausgestellt.
 
 (3) Von der in Nummer 453 eingeräumten Möglichkeit soll indessen nur sparsam Gebrauch gemacht werden.
 
-455
-
-2. Die Ausschüsse und Unterausschüsse können, wenn sie es für erforderlich halten,
-Teilberichte fertigen und, wenn die Umstände es erlauben, am Ende ihrer Arbeiten
 47
 
 0.784.02
 
 Fernmeldeverkehr
 
+455
+
+2. Die Ausschüsse und Unterausschüsse können, wenn sie es für erforderlich halten,
+Teilberichte fertigen und, wenn die Umstände es erlauben, am Ende ihrer Arbeiten
 einen Schlussbericht vorlegen, in dem sie die Vorschläge und Beschlüsse, die sich
 aus den ihnen übertragenen Untersuchungen ergeben haben, kurz zusammenfassen.
-19. Genehmigung der Sitzungsprotokolle und Berichte
+
 456
 
 1. (1) Im Allgemeinen fragt der Präsident zu Beginn jeder Plenarsitzung oder jeder
@@ -3409,6 +3416,8 @@ Die hinzugefügten Textteile erhalten vorläufig die Nummer des letzten vorangeh
 Artikel und Absätze ist in der Regel Aufgabe des Redaktionsausschusses, kann
 jedoch auf Beschluss des Plenums dem Generalsekretär übertragen werden.
 
+19. Genehmigung der Sitzungsprotokolle und Berichte
+
 20. Nummerierung
 
 21. Endgültige Genehmigung
@@ -3430,7 +3439,7 @@ Mitglieder.
 
 48
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3576,7 +3585,7 @@ Es wurde lediglich die Nummerierung der Absätze der Nummern 476-486 der Konvent
 Bundesrechts nicht veröffentlicht. Er ist in Französisch und Englisch beim BAKOM,
 Zukunftstrasse 44, Postfach, 2501 Biel, erhältlich.
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3711,7 +3720,7 @@ Die Bestimmungen über die Fernmeldegebühren und die verschiedenen Fälle, in
 denen Gebührenfreiheit gewährt wird, sind in den Vollzugsordnungen niedergelegt.
 52
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 Art. 37
 
@@ -3847,7 +3856,7 @@ einen Schiedsrichter nach dem in den Nummern 510 und 511 vorgesehenen Verfahren.
 Dieser Absatz wurde durch das fakultative Prot. vom 22. Dez. 1992 geändert, dem aber
 nicht alle Vertragsstaaten der Konv. beigetreten sind (siehe SR 0.193.271 Art. 1).
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 
@@ -3965,7 +3974,7 @@ auch für jede Änderungsurkunde.
 
 SR 0.120
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 0.784.02
 Anlage
@@ -4066,9 +4075,9 @@ oder sonstigen Vertretern oder beauftragten Beamten der Union einschliesslich de
 
 0.784.02
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
-Geltungsbereich am 10. Juli 200719
+Geltungsbereich am 29. April 201019
 Vertragsstaaten
 
 Ratifikation
@@ -4083,7 +4092,7 @@ Algerien*
 Andorra
 Angola
 Äquatorialguinea
-Argentinien
+Argentinien*
 Armenien
 Aserbaidschan
 Äthiopien*
@@ -4257,7 +4266,7 @@ Dschibuti
 19
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (http://www.eda.admin.ch/vertraege).
 
 59
 
@@ -4289,7 +4298,6 @@ Guinea*
 Guinea-Bissau
 Guyana
 Haiti
-Heiliger Stuhl*
 Honduras
 Indien*
 Indonesien*
@@ -4315,8 +4323,9 @@ Kiribati
 Kolumbien*
 Komoren
 Kongo (Brazzaville)
-Korea (Nord-)
-Korea (Süd-)
+Kongo (Kinshasa)
+Korea (Nord-)*
+Korea (Süd-)*
 
 1. August
 1994 B
@@ -4349,8 +4358,6 @@ Korea (Süd-)
 19. September 1994 B
 22. Mai
 1995 B
-3. Mai
-1996
 23. Juni
 2000
 3. November 1995
@@ -4398,6 +4405,8 @@ Korea (Süd-)
 1998
 9. August
 1994 B
+25. März
+2009 B
 9. August
 1994
 5. August
@@ -4434,8 +4443,6 @@ Korea (Süd-)
 19. September 1994
 22. Mai
 1995
-3. Mai
-1996
 23. Juni
 2000
 3. November 1995
@@ -4483,6 +4490,8 @@ Korea (Süd-)
 1998
 9. August
 1994
+25. März
+2009
 9. August
 1994
 5. August
@@ -4492,7 +4501,7 @@ Korea (Süd-)
 
 0.784.02
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 Vertragsstaaten
 
@@ -4506,8 +4515,9 @@ Kuba*
 Kuwait*
 Laos
 Lesotho*
-Lettland
+Lettland*
 Libanon*
+Liberia
 Libyen
 Liechtenstein*
 Litauen*
@@ -4545,7 +4555,6 @@ Oman*
 Österreich*
 Pakistan*
 Panama*
-Papua-Neuguinea*
 
 3. Juni
 1994
@@ -4560,6 +4569,8 @@ Papua-Neuguinea*
 2001
 3. August
 1998
+8. Oktober
+2008
 10. Juli
 2007 B
 2. Januar
@@ -4626,8 +4637,6 @@ Papua-Neuguinea*
 4. November 1997
 13. Juli
 1998
-10. Mai
-1996
 
 1. Juli
 1994
@@ -4642,6 +4651,8 @@ Papua-Neuguinea*
 2001
 3. August
 1998
+8. Oktober
+2008
 10. Juli
 2007
 2. Januar
@@ -4710,8 +4721,6 @@ Papua-Neuguinea*
 4. November 1997
 13. Juli
 1998
-10. Mai
-1996
 61
 
 0.784.02
@@ -4725,6 +4734,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Papua-Neuguinea*
 Paraguay
 Peru*
 Philippinen*
@@ -4769,8 +4779,9 @@ Tunesien*
 Türkei*
 Turkmenistan
 Tuvalu
-Uganda
 
+10. Mai
+1996
 26. September 1994 B
 30. September 1994 B
 23. Mai
@@ -4842,9 +4853,9 @@ Uganda
 1994 B
 15. August
 1996 B
-27. Juli
-1994 B
 
+10. Mai
+1996
 26. September 1994
 30. September 1994
 23. Mai
@@ -4918,14 +4929,12 @@ Uganda
 1994
 15. August
 1996
-27. Juli
-1994
 
 62
 
 0.784.02
 
-Internationale Fernmeldeunion – Konv.
+Internationale Fernmeldeunion. Konv.
 
 Vertragsstaaten
 
@@ -4934,12 +4943,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Uganda
 Ukraine*
 Ungarn*
 Uruguay*
 Usbekistan
 Vanuatu
-Vatikanstadt
+Vatikanstadt*
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
@@ -4948,6 +4958,8 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+27. Juli
+1994 B
 4. August
 1994
 14. November 1997
@@ -4971,6 +4983,8 @@ Zypern*
 1995
 1. November 1995
 
+27. Juli
+1994
 4. August
 1994
 14. November 1997
@@ -4999,9 +5013,9 @@ Zypern*
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen zum Abschluss der Zusätzlichen Konferenz
 der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der
-Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen und
+englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
+Bern, bezogen werden.
 
 63
 
