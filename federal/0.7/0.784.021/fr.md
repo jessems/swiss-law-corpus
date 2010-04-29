@@ -4,8 +4,8 @@ sr: "0.784.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/598"
 title: "Instrument d'amendement à la Convention de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994 et de Minneapolis 1998, du 18 octobre 2002 (avec annexe)"
 lang: "fr"
-version: "2008-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20080110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20080110-fr-pdf-a.pdf"
+version: "2010-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20100430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20100430-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adopté à Marrakech le 18 octobre 2002
 Instrument de ratification déposé par la Suisse le 17 janvier 2006
 Entré en vigueur pour la Suisse le 17 janvier 2006
 
-(Etat le 10 janvier 2008)
+(Etat le 30 avril 2010)
 
 (Version consolidée)
 
@@ -157,8 +157,9 @@ Union internationale des télécommunications - Amendement à la Convention
 
 15
 
-3. Si l’emploi de Vice-Secrétaire général devient vacant à une date antérieure de plus de 180 jours à celle qui a été fixée pour le commencement de
-la prochaine Conférence de plénipotentiaires, le Conseil nomme un successeur pour la durée du mandat restant à courir.
+3. Si l’emploi de Vice-Secrétaire général devient vacant à une date antérieure de plus de 180 jours à celle qui a été fixée pour le commencement de la
+prochaine Conférence de plénipotentiaires, le Conseil nomme un successeur
+pour la durée du mandat restant à courir.
 
 16
 
@@ -621,15 +622,15 @@ Caisse d’assurance du personnel de l’Union, selon la pratique de celle-ci;
 (7) examine et arrête le budget biennal de l’Union et examine le budget
 prévisionnel (inclus dans le rapport de gestion financière élaboré par
 le Secrétaire général conformément au numéro 101 de la présente
-Convention) pour le cycle de deux ans suivant un exercice budgétaire donné, compte tenu des décisions de la Conférence de plénipotentiaires concernant le numéro 50 de la Constitution et des limites
-financières fixées par ladite Conférence conformément aux dispositions du numéro 51 de la Constitution; il réalise toutes les économies
-possibles, mais garde à l’esprit l’obligation faite à l’Union d’obtenir
-des résultats satisfaisants aussi rapidement que possible. Ce faisant,
-le Conseil tient compte des priorités fixées par la Conférence de plénipotentiaires, telles qu’elles sont exposées dans le plan stratégique
-de l’Union, des vues du Comité de coordination exposées dans le
-rapport du Secrétaire général dont il est question au numéro 86 de la
-présente Convention, et du rapport de gestion financière mentionné
-au numéro 101 de la présente Convention;
+Convention) pour le cycle de deux ans suivant un exercice budgétaire donné, compte tenu des décisions de la Conférence de plénipotentiaires concernant le numéro 50 de la Constitution et des limites financières fixées par ladite Conférence conformément aux
+dispositions du numéro 51 de la Constitution; il réalise toutes les
+économies possibles, mais garde à l’esprit l’obligation faite à
+l’Union d’obtenir des résultats satisfaisants aussi rapidement que
+possible. Ce faisant, le Conseil tient compte des priorités fixées par
+la Conférence de plénipotentiaires, telles qu’elles sont exposées dans
+le plan stratégique de l’Union, des vues du Comité de coordination
+exposées dans le rapport du Secrétaire général dont il est question au
+numéro 86 de la présente Convention, et du rapport de gestion financière mentionné au numéro 101 de la présente Convention;
 
 74
 
@@ -744,8 +745,8 @@ ce Secrétariat, en se conformant aux directives données par la Conférence de 
 dbis) établit chaque année un plan opérationnel glissant de quatre ans des
 activités que doit entreprendre le personnel du Secrétariat général
 conformément au Plan stratégique, couvrant l’année suivante et les
-trois années d’après, assorti des incidences financières, compte dûment tenu du Plan financier tel qu’il a été approuvé par la Conférence de plénipotentiaires; ce plan opérationnel de quatre ans est
-examiné par les groupes consultatifs des trois Secteurs et est examiné et approuvé, chaque année, par le Conseil;
+trois années d’après, assorti des incidences financières, compte dûment tenu du Plan financier tel qu’il a été approuvé par la Conférence de plénipotentiaires; ce plan opérationnel de quatre ans est examiné par les groupes consultatifs des trois Secteurs et est examiné et
+approuvé, chaque année, par le Conseil;
 
 88
 
@@ -972,8 +973,9 @@ Conférences mondiales des radiocommunications
 
 112
 
-1. Conformément au numéro 90 de la Constitution, une conférence mondiale des radiocommunications est convoquée pour examiner des questions
-de radiocommunication particulières. Une conférence mondiale des radiocommunications traite des points inscrits à l’ordre du jour adopté conformément aux dispositions pertinentes du présent article.
+1. Conformément au numéro 90 de la Constitution, une conférence mondiale des radiocommunications est convoquée pour examiner des questions de
+radiocommunication particulières. Une conférence mondiale des radiocommunications traite des points inscrits à l’ordre du jour adopté conformément
+aux dispositions pertinentes du présent article.
 
 113
 
@@ -1222,6 +1224,9 @@ par procuration est interdit.
 
 (4) Le Comité peut adopter les dispositions internes qu’il juge nécessaires, conformes aux dispositions de la Constitution, de la présente
 Convention et du Règlement des radiocommunications. Ces dispositions sont publiées en tant que partie des Règles de procédure.
+Art. 11
+
+Commissions d’études des radiocommunications
 
 148
 
@@ -1252,8 +1257,6 @@ c) le fonctionnement des stations de radiocommunication;
 d) les aspects «radiocommunication» des questions relatives à la
 détresse et à la sécurité.
 
-Art. 11
-
 151
 
 152
@@ -1261,8 +1264,6 @@ Art. 11
 154
 
 18
-
-Commissions d’études des radiocommunications
 
 Union internationale des télécommunications - Amendement à la Convention
 
@@ -1462,7 +1463,8 @@ méthodiques des assignations de fréquence et, le cas échéant,
 des caractéristiques orbitales associées et tient à jour le Fichier
 de référence international des fréquences; révise les inscriptions
 contenues dans ce Fichier, en vue de modifier ou d’éliminer, selon le cas, les inscriptions qui ne reflètent pas l’utilisation réelle
-du spectre des fréquences, en accord avec l’administration concernée;
+du spectre des fréquences, en accord avec l’administration
+concernée;
 aide la ou les administrations intéressées qui en font la demande
 à résoudre les cas de brouillages préjudiciables et, au besoin,
 procède à des études et établit un rapport, pour examen par le
@@ -1594,9 +1596,8 @@ a)
 
 examine les rapports établis par les commissions d’études conformément aux dispositions du numéro 194 de la présente Convention,
 approuve, modifie ou rejette les projets de recommandation que
-contiennent ces rapports et examine les rapports établis par le
-Groupe consultatif de la normalisation des télécommunications
-conformément aux dispositions des numéros 197H et 197I de la présente Convention;
+contiennent ces rapports et examine les rapports établis par le Groupe consultatif de la normalisation des télécommunications conformément aux dispositions des numéros 197H et 197I de la présente
+Convention;
 
 188
 
@@ -1783,7 +1784,8 @@ l’assemblée mondiale de normalisation des télécommunications;
 
 197H
 
-(6) élabore un rapport à l’intention du directeur du Bureau de la normalisation des télécommunications en indiquant les mesures prises concernant les points ci-dessus;
+(6) élabore un rapport à l’intention du directeur du Bureau de la normalisation des télécommunications en indiquant les mesures prises
+concernant les points ci-dessus;
 
 197I
 
@@ -2110,8 +2112,8 @@ compte des directives du Conseil relatives à cette préparation;
 
 b)
 
-traite les informations communiquées par les administrations en application des résolutions et des décisions pertinentes de la Conférence de plénipotentiaires et des conférences de développement des
-télécommunications et les prépare, le cas échéant, aux fins de publication sous une forme appropriée;
+traite les informations communiquées par les administrations en application des résolutions et des décisions pertinentes de la Conférence de plénipotentiaires et des conférences de développement des télécommunications et les prépare, le cas échéant, aux fins de
+publication sous une forme appropriée;
 
 220
 
@@ -2168,7 +2170,8 @@ couvre l’année suivante et les trois années d’après, assorti des incidenc
 aider le Secteur dans son ensemble; ce plan opérationnel de quatre
 ans est examiné par le Groupe consultatif pour le développement des
 télécommunications conformément à l’art. 17A de la présente
-Convention et est examiné et approuvé, chaque année, par le Conseil;
+Convention et est examiné et approuvé, chaque année, par le
+Conseil;
 
 223B
 
@@ -2493,8 +2496,9 @@ prendre part au processus de décision ou aux activités de liaison de cette
 commission d’études.
 249
 
-8. Le directeur du Bureau concerné envoie les rapports finals des commissions d’études, y compris une liste des recommandations approuvées conformément au numéro 247 ci-dessus, aux administrations, organisations et
-entités participant aux travaux du Secteur. Ces rapports sont envoyés dans
+8. Le directeur du Bureau concerné envoie les rapports finals des commissions d’études, y compris une liste des recommandations approuvées
+conformément au numéro 247 ci-dessus, aux administrations, organisations
+et entités participant aux travaux du Secteur. Ces rapports sont envoyés dans
 les meilleurs délais et, en tout cas, assez tôt pour qu’ils parviennent à leurs
 destinataires au moins un mois avant la date de la conférence compétente
 suivante.
@@ -2652,8 +2656,8 @@ Abrogé
 
 e)
 
-les observateurs des Etats Membres qui participent, sans droit de
-vote, à la conférence régionale des radiocommunications d’une région autre que celle à laquelle appartiennent lesdits Etats Membres;
+les observateurs des Etats Membres qui participent, sans droit de vote, à la conférence régionale des radiocommunications d’une région
+autre que celle à laquelle appartiennent lesdits Etats Membres;
 
 282A
 
@@ -2687,8 +2691,8 @@ b)
 
 les observateurs des organisations et des institutions suivantes:
 
-298
 Abrogé
+298
 298A
 i)
 
@@ -3278,9 +3282,9 @@ cette catégorie de correspondance.
 
 506
 
-3. Les Etats Membres qui n’admettent pas les télégrammes privés en langage secret en provenance ou à destination de leur propre territoire doivent
-les accepter en transit, sauf dans le cas de suspension de service prévu à
-l’art. 35 de la Constitution.
+3. Les Etats Membres qui n’admettent pas les télégrammes privés en langage secret en provenance ou à destination de leur propre territoire doivent les
+accepter en transit, sauf dans le cas de suspension de service prévu à l’art. 35
+de la Constitution.
 
 Chapitre VI
 Arbitrage et amendement
@@ -3419,7 +3423,8 @@ article, qui prévalent, n’en disposent autrement.
 524
 
 6. Tous les amendements à la présente Convention adoptés par une Conférence de plénipotentiaires entrent en vigueur, à une date fixée par la Conférence, dans leur totalité et sous la forme d’un instrument d’amendement
-unique, entre les Etats Membres qui ont déposé avant cette date leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention et à l’instrument d’amendement. La ratification, l’acceptation, l’approbation ou l’adhésion à une partie seulement de cet instrument
+unique, entre les Etats Membres qui ont déposé avant cette date leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion à la présente Convention et à l’instrument d’amendement. La ratification, l’acceptation,
+l’approbation ou l’adhésion à une partie seulement de cet instrument
 d’amendement est exclue.
 
 525
@@ -3496,8 +3501,7 @@ une conférence ou à une réunion d’un Secteur,
 
 –
 
-le gouvernement d’un Etat Membre, pour participer sans droit de
-vote à une conférence régionale,
+le gouvernement d’un Etat Membre, pour participer sans droit de vote à une conférence régionale,
 
 –
 
@@ -3556,7 +3560,7 @@ officielles hors du siège de l’Union.
 
 Télécommunications
 
-Champ d’application le 10 janvier 20087
+Champ d’application le 30 avril 20107
 Etats parties
 
 Ratification
@@ -3574,9 +3578,13 @@ Autriche*
 Bahreïn*
 Bélarus
 Botswana
+Brésil
 Bulgarie
 Cambodge
 Canada*
+Chypre
+Cité du Vatican
+Congo (Kinshasa)
 Corée (Sud)
 Danemark
 Egypte
@@ -3584,24 +3592,20 @@ Emirats arabes unis
 Equateur
 Espagne*
 Estonie
+Etats-Unis*
 Finlande*
+France
 Gabon
 Indonésie*
+Iran
 Iraq
 Japon
 Kiribati
 Koweït
 Lettonie
+Liban
+Libéria
 Libye
-Liechtenstein*
-Lituanie
-Luxembourg
-Malaisie
-Malte
-Mexique*
-Moldova
-Monaco
-Monténégro
 
 5 novembre
 18 octobre
@@ -3615,9 +3619,13 @@ Monténégro
 20 septembre
 9 août
 14 novembre
+10 février
 3 août
 18 décembre
 26 avril
+30 mai
+22 juillet
+25 mars
 5 mai
 20 juin
 8 juillet
@@ -3625,24 +3633,20 @@ Monténégro
 16 juin
 16 mai
 12 janvier
+16 janvier
 19 octobre
+23 avril
 21 juillet
 3 février
+22 juin
 8 février
 2 juillet
 10 janvier
 10 septembre
 25 novembre
+3 mars
+8 octobre
 10 juillet
-13 avril
-7 décembre
-27 avril
-24 décembre
-6 avril
-18 octobre
-15 septembre
-29 juillet
-21 juillet
 
 7
 
@@ -3662,9 +3666,13 @@ Entrée en vigueur
 2004
 2006
 2006
+2010
 2004
 2003
 2004
+2008
+2009
+2009 A
 2004
 2003
 2004
@@ -3672,24 +3680,20 @@ Entrée en vigueur
 2004
 2006
 2005
+2009
 2004
+2008
 2004
 2005
+2009
 2006 A
 2004
 2007 A
 2007
 2005
+2009 A
+2008 A
 2007
-2006
-2006
-2007
-2004
-2004
-2005
-2004
-2004 A
-2006 A
 
 5 novembre
 18 octobre
@@ -3703,9 +3707,13 @@ Entrée en vigueur
 20 septembre
 9 août
 14 novembre
+10 février
 3 août
 1er janvier
 26 avril
+30 mai
+22 juillet
+25 mars
 5 mai
 1er janvier
 8 juillet
@@ -3713,24 +3721,20 @@ Entrée en vigueur
 16 juin
 16 mai
 12 janvier
+16 janvier
 19 octobre
+23 avril
 21 juillet
 3 février
+22 juin
 8 février
 2 juillet
 10 janvier
 10 septembre
 24 novembre
+3 mars
+8 octobre
 10 juillet
-13 avril
-7 décembre
-27 avril
-24 décembre
-6 avril
-18 octobre
-15 septembre
-29 juillet
-21 juillet
 
 2006
 2006
@@ -3744,9 +3748,13 @@ Entrée en vigueur
 2004
 2006
 2006
+2010
 2004
 2004
 2004
+2008
+2009
+2009
 2004
 2004
 2004
@@ -3754,24 +3762,20 @@ Entrée en vigueur
 2004
 2006
 2005
+2009
 2004
+2008
 2004
 2005
+2009
 2006
 2004
 2007
 2007
 2005
+2009
+2008
 2007
-2006
-2006
-2007
-2004
-2004
-2005
-2004
-2004
-2006
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
@@ -3783,14 +3787,29 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Liechtenstein*
+Lituanie
+Luxembourg
+Malaisie
+Malte
+Mexique*
+Moldova
+Monaco
+Monténégro
+Myanmar
 Nouvelle-Zélande
 Oman
 Ouzbékistan
 Pakistan
 Panama
+Paraguay
+Pays-Bas*
+Antilles néerlandaises*
+Aruba*
 Pérou
 Qatar
 République tchèque
+Roumanie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
@@ -3798,6 +3817,7 @@ Singapour
 Slovaquie
 Slovénie
 Somalie
+Soudan
 Suède
 Suisse*
 Syrie
@@ -3805,14 +3825,29 @@ Trinité-et-Tobago
 Turquie
 Vietnam
 
+13 avril
+7 décembre
+27 avril
+24 décembre
+6 avril
+18 octobre
+15 septembre
+29 juillet
+21 juillet
+25 mars
 20 juin
 25 octobre
 19 janvier
 10 janvier
 27 août
+9 janvier
+21 novembre
+21 novembre
+21 novembre
 18 octobre
 22 décembre
 18 décembre
+17 juillet
 5 octobre
 15 mars
 14 février
@@ -3820,6 +3855,7 @@ Vietnam
 15 mars
 13 septembre
 24 juin
+23 juin
 22 décembre
 17 janvier
 14 février
@@ -3834,13 +3870,28 @@ Vietnam
 Entrée en vigueur
 
 2006
+2006
+2007
+2004
+2004
+2005
+2004
+2004 A
+2006 A
+2009
+2006
 2004
 2007 A
 2007
 2004
+2009
+2008
+2008
+2008
 2006
 2004
 2003
+2008
 2006
 2006 A
 2006
@@ -3848,6 +3899,7 @@ Entrée en vigueur
 2004
 2007
 2005 A
+2006
 2003
 2006
 2007
@@ -3855,14 +3907,29 @@ Entrée en vigueur
 2006
 2003
 
+13 avril
+7 décembre
+27 avril
+24 décembre
+6 avril
+18 octobre
+15 septembre
+29 juillet
+21 juillet
+25 mars
 20 juin
 25 octobre
 19 janvier
 10 janvier
 27 août
+9 janvier
+21 novembre
+21 novembre
+21 novembre
 18 octobre
 22 décembre
 1er janvier
+17 juillet
 5 octobre
 15 mars
 14 février
@@ -3870,6 +3937,7 @@ Entrée en vigueur
 15 mars
 13 septembre
 24 juin
+23 juin
 1er janvier
 17 janvier
 14 février
@@ -3878,13 +3946,28 @@ Entrée en vigueur
 1er janvier
 
 2006
+2006
+2007
+2004
+2004
+2005
+2004
+2004
+2006
+2009
+2006
 2004
 2007
 2007
 2004
+2009
+2008
+2008
+2008
 2006
 2004
 2004
+2008
 2006
 2006
 2006
@@ -3892,6 +3975,7 @@ Entrée en vigueur
 2004
 2007
 2005
+2006
 2004
 2006
 2007
@@ -3900,10 +3984,11 @@ Entrée en vigueur
 2004
 
 Réserves et déclarations.
-Les déclarations et les réserves faites à la fin de la Conférence de plénipotentiaires additionnelle de l’Union internationale des télécommunications font partie des Actes finaux
-de la Conférence. Elles ne sont pas publiées au RO. Les textes en français en allemand et
-en anglais pourront être obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les déclarations et les réserves faites à la fin de la Conférence de plénipotentiaires
+additionnelle de l’Union internationale des télécommunications font partie des Actes
+finaux de la Conférence. Elles ne sont pas publiées au RO. Les textes en français en
+allemand et en anglais pourront être obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 55
 

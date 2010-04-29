@@ -4,8 +4,8 @@ sr: "0.784.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/598"
 title: "Änderungsurkunde vom 18. Oktober 2002 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998 geänderten Konvention der Internationalen Fernmeldeunion (mit Anlagen)"
 lang: "de"
-version: "2008-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20080110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20080110-de-pdf-a.pdf"
+version: "2010-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/598/20100430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-598-20100430-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Marrakesch am 18. Oktober 2002
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Januar 2006
 In Kraft getreten für die Schweiz am 17. Januar 2006
 
-(Stand am 10. Januar 2008)
+(Stand am 30. April 2010)
 
 (Konsolidierte Fassung)
 
@@ -33,13 +33,11 @@ Konferenz der Regierungsbevollmächtigten3
 
 1
 
-1. (1) Die Konferenz der Regierungsbevollmächtigten tritt nach den einschlägigen Bestimmungen des Artikels 8 der Konstitution der Internationalen Fernmeldeunion4 (nachstehend «die Konstitution»
-genannt) zusammen.
+1. (1) Die Konferenz der Regierungsbevollmächtigten tritt nach den einschlägigen Bestimmungen des Artikels 8 der Konstitution der Internationalen Fernmeldeunion4 (nachstehend «die Konstitution» genannt) zusammen.
 
 2
 
-(2) Der präzise Ort und der genaue Zeitpunkt einer Konferenz der
-Regierungsbevollmächtigten werden, wenn irgend möglich, von der
+(2) Der präzise Ort und der genaue Zeitpunkt einer Konferenz der Regierungsbevollmächtigten werden, wenn irgend möglich, von der
 vorhergehenden Konferenz der Regierungsbevollmächtigten festgelegt; geschieht dies nicht, so bestimmt der Rat mit Zustimmung
 der Mehrheit der Mitgliedstaaten Ort und Zeitpunkt der nächsten
 Konferenz der Regierungsbevollmächtigten.
@@ -86,7 +84,7 @@ Rat
 7
 
 1. Mit Ausnahme der Fälle, in denen Sitze unter den in den Nummern
-10−12 aufgeführten Bedingungen frei werden, üben die in den Rat gewählten Mitgliedstaaten ihr Amt bis zu dem Zeitpunkt aus, zu dem ein neuer Rat
+1012 aufgeführten Bedingungen frei werden, üben die in den Rat gewählten Mitgliedstaaten ihr Amt bis zu dem Zeitpunkt aus, zu dem ein neuer Rat
 gewählt wird. Sie können wieder gewählt werden.
 
 8
@@ -117,8 +115,7 @@ im Amt.
 
 a)
 
-wenn ein Mitgliedstaat des Rates zu zwei aufeinander folgenden
-ordentlichen Tagungen des Rates keinen Vertreter entsandt hat;
+wenn ein Mitgliedstaat des Rates zu zwei aufeinander folgenden ordentlichen Tagungen des Rates keinen Vertreter entsandt hat;
 
 12
 
@@ -142,7 +139,7 @@ Generalsekretärs unter diesen Voraussetzungen als Nachfolger antritt, gilt
 
 2
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -181,10 +178,9 @@ hat.
 
 19
 
-7. Die Amtszeit eines Beamten, der unter den in den Nummern 14−18
-genannten Bedingungen in das Amt eines gewählten Beamten ernannt
-wurde, stellt keinen Hinderungsgrund für diesen Beamten dar, bei der Wahl
-oder der Wiederwahl für dieses Amt zu kandidieren.
+7. Die Amtszeit eines Beamten, der unter den in den Nummern 1418
+genannten Bedingungen in das Amt eines gewählten Beamten ernannt wurde, stellt keinen Hinderungsgrund für diesen Beamten dar, bei der Wahl oder
+der Wiederwahl für dieses Amt zu kandidieren.
 Mitglieder des Funkregulierungsausschusses
 
 20
@@ -292,7 +288,7 @@ Versammlung des betreffenden Sektors, vorbehaltlich der Genehmigung durch den Ra
 
 4
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 34
 35
@@ -379,18 +375,19 @@ angenommen, vorbehaltlich der Nummer 47.
 47
 
 7. Wenn ein Mitgliedstaat bei den in den Nummern 42, 46, 118, 123 und
-138 dieser Konvention und den Nummern 26, 28, 29, 31 und 36 der
-Geschäftsordnung der Konferenzen, Versammlungen und Tagungen der
-Union genannten Befragungen nicht binnen der vom Rat festgesetzten Frist
-5
+138 dieser Konvention und den Nummern 26, 28, 29, 31 und 36 der Geschäftsordnung der Konferenzen, Versammlungen und Tagungen der Union
+genannten Befragungen nicht binnen der vom Rat festgesetzten Frist geant5
 
 0.784.021
 
 Fernmeldeverkehr
 
-geantwortet hat, wird so verfahren, als habe er sich an diesen Befragungen
-nicht beteiligt, und er wird bei der Berechnung der Mehrheit nicht berücksichtigt. Übersteigt die Zahl der eingegangenen Antworten nicht die Hälfte
-der Zahl der befragten Mitgliedstaaten, so kommt es zu einer zweiten Befragung, deren Ergebnis entscheidend ist, unabhängig von der Zahl der abgegebenen Stimmen.
+wortet hat, wird so verfahren, als habe er sich an diesen Befragungen nicht
+beteiligt, und er wird bei der Berechnung der Mehrheit nicht berücksichtigt.
+Übersteigt die Zahl der eingegangenen Antworten nicht die Hälfte der Zahl
+der befragten Mitgliedstaaten, so kommt es zu einer zweiten Befragung,
+deren Ergebnis entscheidend ist, unabhängig von der Zahl der abgegebenen
+Stimmen.
 48
 
 8. (1) Weltweite Konferenzen für internationale Fernmeldedienste werden
@@ -447,7 +444,7 @@ Tagung im Amt und können nicht wieder gewählt werden. Der Vizepräsident vertr
 
 6
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -499,8 +496,7 @@ Umsetzung des von der Konferenz der Regierungsbevollmächtigten angenommenen str
 
 61A
 
-10bis. Solange der Rat zu jeder Zeit den von der Konferenz der Regierungsbevollmächtigten verabschiedeten Finanzrahmen einhält, kann er im
-Bedarfsfalle den strategischen Plan, der die Grundlage der entsprechenden
+10bis. Solange der Rat zu jeder Zeit den von der Konferenz der Regierungsbevollmächtigten verabschiedeten Finanzrahmen einhält, kann er im Bedarfsfalle den strategischen Plan, der die Grundlage der entsprechenden
 operativen Pläne bildet, überprüfen und aktualisieren und die Mitgliedstaaten und Sektormitglieder davon entsprechend in Kenntnis setzen.
 
 61B
@@ -524,8 +520,7 @@ Fernmeldeverkehr
 entgegen, prüft sie und leitet bei der vorletzten ordentlichen Tagung
 des Rates vor der nächsten Konferenz der Regierungsbevollmächtigten die Erarbeitung eines Entwurfs für einen neuen strategischen
 Plan für die Union ein, wobei er sich auf die Beiträge der Mitgliedstaaten und der Sektormitglieder wie auch auf die Beiträge der beratenden Gruppen für die Sektoren stützt, und erstellt bis spätestens
-vier Monate vor der Konferenz der Regierungsbevollmächtigten
-einen koordinierten Entwurf eines neuen strategischen Plans;
+vier Monate vor der Konferenz der Regierungsbevollmächtigten einen koordinierten Entwurf eines neuen strategischen Plans;
 
 62B
 
@@ -574,7 +569,7 @@ der Vereinten Nationen angenommenen Änderungen;
 (3) er fasst die notwendigen Beschlüsse, um die ausgewogene geographische Verteilung des Personals der Union sowie die Repräsentation der Frauen in der Gruppe der Fachbeamten und in den darüber
 liegenden Gruppen zu gewährleisten, und überwacht die Durchführung dieser Beschlüsse;
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -597,8 +592,7 @@ Konstitution berücksichtigt;
 72
 
 (6) er berichtigt, wenn nötig, die Beiträge der Union und des Personals
-für die Gemeinsame Pensionskasse des Personals der Vereinten
-Nationen, in Übereinstimmung mit dem Statut und den Vorschriften
+für die Gemeinsame Pensionskasse des Personals der Vereinten Nationen, in Übereinstimmung mit dem Statut und den Vorschriften
 dieser Kasse, sowie die Teuerungszulagen, die den Empfängern von
 Zahlungen aus der Versicherungskasse für das Personal der Union
 zu gewähren sind, wobei entsprechend der von dieser Kasse geübten
@@ -620,14 +614,12 @@ Bericht des Generalsekretärs dargelegt werden, sowie den in Nummer 101 dieser K
 74
 
 (8) er trifft alle notwendigen Anordnungen für die jährliche Prüfung der
-vom Generalsekretär aufgestellten Rechnungen der Union und
-genehmigt diese Rechnungen gegebenenfalls, um sie der nächsten
+vom Generalsekretär aufgestellten Rechnungen der Union und genehmigt diese Rechnungen gegebenenfalls, um sie der nächsten
 Konferenz der Regierungsbevollmächtigten vorzulegen;
 
 75
 
-(9) er trifft die für die Einberufung der Konferenzen oder Versammlungen der Union erforderlichen Vorkehrungen und gibt dem Generalsekretariat und den Sektoren der Union geeignete Richtlinien in
-Bezug auf ihre fachliche und sonstige Unterstützung bei der Vorbereitung und Durchführung der Konferenzen oder Versammlungen,
+(9) er trifft die für die Einberufung der Konferenzen oder Versammlungen der Union erforderlichen Vorkehrungen und gibt dem Generalsekretariat und den Sektoren der Union geeignete Richtlinien in Bezug auf ihre fachliche und sonstige Unterstützung bei der Vorbereitung und Durchführung der Konferenzen oder Versammlungen,
 9
 
 0.784.021
@@ -677,12 +669,11 @@ ihm nützlich erscheinen;
 82
 
 (16) er legt der Konferenz der Regierungsbevollmächtigten einen Bericht
-über die Tätigkeit der Union seit der letzten Konferenz der Regierungsbevollmächtigten vor sowie die Empfehlungen, die er für
-geeignet hält.
+über die Tätigkeit der Union seit der letzten Konferenz der Regierungsbevollmächtigten vor sowie die Empfehlungen, die er für geeignet hält.
 
 10
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -712,8 +703,7 @@ Verwendung der Mittel der Union zu gewährleisten;
 
 c)
 
-erstellt, mit Unterstützung des Koordinierungsausschusses, einen
-Bericht über die Entwicklung des Telekommunikationsumfeldes seit
+erstellt, mit Unterstützung des Koordinierungsausschusses, einen Bericht über die Entwicklung des Telekommunikationsumfeldes seit
 der letzten Konferenz der Regierungsbevollmächtigten, in dem er
 auch Empfehlungen zur zukünftigen Politik und Strategie der Union
 sowie eine Einschätzung ihrer finanziellen Auswirkungen gibt, und
@@ -785,8 +775,7 @@ zu gewährleisten und um die Arbeitsbedingungen des gemeinsamen
 Systems auf dieses Personal anzuwenden. Das für die unmittelbare
 Unterstützung der Direktoren der Büros ernannte Personal untersteht
 verwaltungsmässig dem Generalsekretär und arbeitet unmittelbar
-nach den Weisungen der betreffenden Direktoren, hat sich aber
-immer an die allgemeinen Verwaltungsrichtlinien des Rates zu halten;
+nach den Weisungen der betreffenden Direktoren, hat sich aber immer an die allgemeinen Verwaltungsrichtlinien des Rates zu halten;
 
 93
 
@@ -802,8 +791,7 @@ Sitz der Union gerecht zu werden;
 k)
 
 trifft im Einvernehmen mit dem Direktor des betreffenden Büros alle
-für die Konferenzen und Tagungen der Sektoren erforderlichen
-administrativen und finanziellen Vorkehrungen;
+für die Konferenzen und Tagungen der Sektoren erforderlichen administrativen und finanziellen Vorkehrungen;
 
 95
 
@@ -815,8 +803,7 @@ Konferenzen der Union, wobei er die Zuständigkeiten jedes einzelnen Sektors ber
 96
 
 m) bereitet Empfehlungen für die in Nummer 342 dieser Konvention5
-genannte erste Sitzung der Delegationschefs vor, wobei er die
-Ergebnisse etwaiger regionaler Befragungen berücksichtigt;
+genannte erste Sitzung der Delegationschefs vor, wobei er die Ergebnisse etwaiger regionaler Befragungen berücksichtigt;
 
 97
 
@@ -835,7 +822,7 @@ anderen Tagungen auf dem Gebiet des Fernmeldewesens übernehmen;
 
 o)
 
-trifft die notwendigen Massnahmen für die rechtzeitige Veröffentlichung und Verteilung der Dienstunterlagen, Informationsbulletins
+trifft die notwendigen Massnahmen für die rechtzeitige Veröffent-
 
 5
 
@@ -845,10 +832,11 @@ Anmerkung des Generalsekretariats: Statt «Nummer 342 dieser Konvention» muss e
 «Nummer 49 der Geschäftsordnung der Konferenzen, Versammlungen und anderen
 Tagungen der Union» heissen.
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
+lichung und Verteilung der Dienstunterlagen, Informationsbulletins
 und anderen Unterlagen und Dokumente, die vom Generalsekretariat
 und von den Sektoren erstellt oder der Union bekannt gegeben wurden oder deren Veröffentlichung von den Konferenzen oder vom Rat
 verlangt wird. Der Rat bringt die Liste der für die Veröffentlichung
@@ -860,9 +848,7 @@ diesen Konferenzen verlangt wird;
 p)
 
 gibt regelmässig anhand von gesammelten oder ihm zur Verfügung
-gestellten Informationen, einschliesslich solcher, die er etwa von
-anderen internationalen Organisationen erhält, eine Zeitschrift mit
-allgemeinen Nachrichten und Veröffentlichungen über das Fernmeldewesen heraus;
+gestellten Informationen, einschliesslich solcher, die er etwa von anderen internationalen Organisationen erhält, eine Zeitschrift mit allgemeinen Nachrichten und Veröffentlichungen über das Fernmeldewesen heraus;
 
 100
 
@@ -905,19 +891,18 @@ t)
 
 übernimmt alle übrigen Sekretariatsgeschäfte der Union;
 
-104
-
-u)
-
-übt alle sonstigen Tätigkeiten aus, die ihm der Rat überträgt.
-
 13
 
 0.784.021
 
+104
 105
 
 Fernmeldeverkehr
+
+u)
+
+übt alle sonstigen Tätigkeiten aus, die ihm der Rat überträgt.
 
 2. Der Generalsekretär oder der Vizegeneralsekretär darf an den Konferenzen der Union in beratender Eigenschaft teilnehmen; der Generalsekretär
 oder sein Vertreter darf an allen anderen Tagungen der Union in beratender
@@ -941,8 +926,7 @@ Konvention erwähnten Fragen.
 
 108
 
-(3) Der Ausschuss prüft die Ergebnisse der Tätigkeit der Union und
-unterstützt den Generalsekretär bei der Erstellung des in Nummer 86
+(3) Der Ausschuss prüft die Ergebnisse der Tätigkeit der Union und unterstützt den Generalsekretär bei der Erstellung des in Nummer 86
 dieser Konvention genannten Berichts, der dann dem Rat vorgelegt
 wird.
 
@@ -973,7 +957,7 @@ der auf Verlangen den Mitgliedstaaten des Rates übermittelt wird.
 
 14
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -998,9 +982,7 @@ der in Artikel 4 der Konstitution genannten Vollzugsordnung
 für den Funkdienst;
 b) jede andere Frage von weltweitem Interesse, für welche die
 Konferenz zuständig ist;
-c) einen Punkt, der sich auf Anweisungen bezieht, die dem Funkregulierungsausschuss und dem Büro für das Funkwesen in
-Bezug auf ihre Tätigkeit zu geben sind, und die Prüfung dieser
-Tätigkeit;
+c) einen Punkt, der sich auf Anweisungen bezieht, die dem Funkregulierungsausschuss und dem Büro für das Funkwesen in Bezug auf ihre Tätigkeit zu geben sind, und die Prüfung dieser Tätigkeit;
 d) die Festlegung der Themen, welche die Funkversammlung und
 die Studienkommissionen für das Funkwesen behandeln sollen,
 sowie die Fragen, welche die Versammlung in Bezug auf die
@@ -1016,8 +998,7 @@ zukünftigen Funkkonferenzen untersuchen soll.
 
 (2) Der allgemeine Rahmen dieser Tagesordnung sollte vier bis sechs
 Jahre im Voraus festgesetzt werden; die endgültige Tagesordnung
-wird vorzugsweise zwei Jahre vor der Konferenz vom Rat, mit
-Zustimmung der Mehrheit der Mitgliedstaaten, festgesetzt, vorbehaltlich der Nummer 47 dieser Konvention. Diese beiden Fassungen der Tagesordnung werden auf der Grundlage der Empfehlungen
+wird vorzugsweise zwei Jahre vor der Konferenz vom Rat, mit Zustimmung der Mehrheit der Mitgliedstaaten, festgesetzt, vorbehaltlich der Nummer 47 dieser Konvention. Diese beiden Fassungen der Tagesordnung werden auf der Grundlage der Empfehlungen
 der weltweiten Funkkonferenz in Anwendung der Nummer 126 dieser Konvention erstellt.
 
 119
@@ -1089,16 +1070,15 @@ zu diesen Fragen Empfehlungen heraus.
 
 131
 
-(1) Sie prüft die nach Nummer 157 dieser Konvention erstellten
-Berichte der Studienkommissionen und genehmigt, ändert oder verwirft die in diesen Berichten enthaltenen Empfehlungsentwürfe, und
-sie prüft die nach Nummer 160H dieser Konvention erstellten
-Berichte der Beratenden Gruppe für das Funkwesen;
+(1) Sie prüft die nach Nummer 157 dieser Konvention erstellten Berichte der Studienkommissionen und genehmigt, ändert oder verwirft die
+in diesen Berichten enthaltenen Empfehlungsentwürfe, und sie prüft
+die nach Nummer 160H dieser Konvention erstellten Berichte der
+Beratenden Gruppe für das Funkwesen;
 
 132
 
 (2) sie genehmigt das aufgrund der Prüfung der in Untersuchung befindlichen und der neuen Fragen erstellte Arbeitsprogramm, bestimmt
-die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die
-finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
+die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
 fest, binnen deren die Studien abgeschlossen sein müssen, wobei sie
 darauf achten muss, dass die Anforderungen an die Ressourcen der
 Union auf ein Mindestmass begrenzt werden;
@@ -1112,14 +1092,13 @@ werden sollen, und weist ihnen die zu untersuchenden Fragen zu;
 
 16
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
 134
 
-(4) sie fasst so weit wie möglich die Fragen zusammen, die für die Entwicklungsländer von Interesse sind, um ihre Beteiligung an der
-Untersuchung dieser Fragen zu erleichtern;
+(4) sie fasst so weit wie möglich die Fragen zusammen, die für die Entwicklungsländer von Interesse sind, um ihre Beteiligung an der Untersuchung dieser Fragen zu erleichtern;
 
 135
 
@@ -1165,7 +1144,7 @@ der Richtlinien, die dem Funkregulierungsausschuss und dem Büro für das
 Funkwesen für ihre Tätigkeit in Bezug auf die betreffende Region gegeben
 werden sollen, vorausgesetzt, dass diese Richtlinien den Interessen anderer
 Regionen nicht zuwiderlaufen. Von einer solchen Konferenz dürfen nur die
-Fragen erörtert werden, die auf ihrer Tagesordnung stehen. Die Bestimmungen der Nummern 118−123 dieser Konvention gelten auch für die regionalen Funkkonferenzen, aber nur in Bezug auf die Mitgliedstaaten der betreffenden Region.
+Fragen erörtert werden, die auf ihrer Tagesordnung stehen. Die Bestimmungen der Nummern 118123 dieser Konvention gelten auch für die regionalen Funkkonferenzen, aber nur in Bezug auf die Mitgliedstaaten der betreffenden Region.
 Art. 10
 
 Funkregulierungsausschuss
@@ -1185,11 +1164,10 @@ prüft der Ausschuss:
 
 Fernmeldeverkehr
 
-(1) die Berichte des Direktors des Büros für das Funkwesen über auf
-Ersuchen einer oder mehrerer betroffener Verwaltungen durchgeführte Untersuchungen von Fällen schädlicher Störungen und
-arbeitet die notwendigen Empfehlungen aus;
-(2) ferner unabhängig vom Büro auf Ersuchen einer oder mehrerer
-betroffener Verwaltungen die Einsprüche gegen die Entscheidungen
+(1) die Berichte des Direktors des Büros für das Funkwesen über auf Ersuchen einer oder mehrerer betroffener Verwaltungen durchgeführte
+Untersuchungen von Fällen schädlicher Störungen und arbeitet die
+notwendigen Empfehlungen aus;
+(2) ferner unabhängig vom Büro auf Ersuchen einer oder mehrerer betroffener Verwaltungen die Einsprüche gegen die Entscheidungen
 des Büros für das Funkwesen in Bezug auf Frequenzzuteilungen.
 141
 
@@ -1233,13 +1211,12 @@ müssen. Er darf sich zur Erledigung seiner Aufgaben auch moderner
 
 18
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
 Kommunikationsmittel bedienen. Sofern er es für erforderlich hält
-und je nach den anstehenden Fragen, kann er weitere Sitzungen
-anberaumen, und die Sitzungen dürfen im Ausnahmefall bis zu zwei
+und je nach den anstehenden Fragen, kann er weitere Sitzungen anberaumen, und die Sitzungen dürfen im Ausnahmefall bis zu zwei
 Wochen dauern.
 146
 
@@ -1265,7 +1242,7 @@ Studienkommissionen für das Funkwesen
 
 2. (1) Die Studienkommissionen für das Funkwesen behandeln Fragen, die
 nach einem von der Funkversammlung festgelegten Verfahren angenommen wurden, und arbeiten diesbezügliche Empfehlungsentwürfe
-aus, die nach dem in den Nummern 246A−247 dieser Konvention
+aus, die nach dem in den Nummern 246A247 dieser Konvention
 dargelegten Verfahren angenommen werden müssen.
 
 149A
@@ -1319,7 +1296,7 @@ Befragungsverfahren nach Nummer 149 angenommenen Empfehlungen und
 
 5. Der Sektor für das Funkwesen und der Sektor für die Standardisierung im
 Fernmeldewesen überprüfen ständig, unter Berücksichtigung der Nummer
-79 der Konstitution, die Arbeiten, die in den Nummern 151−154 und, was
+79 der Konstitution, die Arbeiten, die in den Nummern 151154 und, was
 den Sektor für die Standardisierung im Fernmeldewesen angeht, in Nummer
 193 dieser Konvention aufgeführt sind, um Änderungen, die bei der Aufteilung der von den beiden Sektoren behandelten Fragen vorzunehmen sind,
 einvernehmlich festzulegen. Die beiden Sektoren arbeiten eng zusammen
@@ -1349,7 +1326,7 @@ Durchführung solcher Massnahmen fest.
 
 20
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 Art. 11A
 
@@ -1388,8 +1365,7 @@ dieser Konvention aufgestellten Arbeitsprogramms;
 
 160F
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit anderen Standardisierungsgremien, mit dem Sektor für die Standardisierung im Fernmeldewesen, dem Sektor für die Entwicklung des Fernmeldewesens und
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit anderen Standardisierungsgremien, mit dem Sektor für die Standardisierung im Fernmeldewesen, dem Sektor für die Entwicklung des Fernmeldewesens und
 mit dem Generalsekretariat zu fördern;
 
 160G
@@ -1444,21 +1420,18 @@ Fernmeldeverkehr
 
 2. Der Direktor hat insbesondere folgende Aufgaben:
 (1) in Bezug auf die Funkkonferenzen:
-a) Er koordiniert die vorbereitenden Arbeiten der Studienkommissionen, der anderen Gruppen und des Büros, teilt den Mitgliedstaaten und den Sektorenmitgliedern die Ergebnisse dieser
-Arbeiten mit, sammelt ihre Stellungnahmen dazu und legt der
+a) Er koordiniert die vorbereitenden Arbeiten der Studienkommissionen, der anderen Gruppen und des Büros, teilt den Mitgliedstaaten und den Sektorenmitgliedern die Ergebnisse dieser Arbeiten mit, sammelt ihre Stellungnahmen dazu und legt der
 Konferenz einen zusammenfassenden Bericht vor, der auch
 Vorschläge mit Regelungscharakter enthalten kann;
 b) er nimmt kraft seines Amtes an den Beratungen der Funkkonferenzen, der Funkversammlung sowie der Studienkommissionen
-für das Funkwesen und anderer Gruppen teil, jedoch nur in
-beratender Eigenschaft. Der Direktor trifft alle für die Vorbereitung der Funkkonferenzen und der Tagungen des Sektors für
+für das Funkwesen und anderer Gruppen teil, jedoch nur in beratender Eigenschaft. Der Direktor trifft alle für die Vorbereitung der Funkkonferenzen und der Tagungen des Sektors für
 das Funkwesen notwendigen Massnahmen, wobei er das Generalsekretariat nach Nummer 94 dieser Konvention sowie erforderlichenfalls die anderen Sektoren der Union befragt und die
 Richtlinien des Rates für die Durchführung dieser Vorbereitung
 gebührend berücksichtigt;
 c) er unterstützt die Entwicklungsländer bei den Vorbereitungsarbeiten zu den Funkkonferenzen;
 (2) in Bezug auf den Funkregulierungsausschuss:
 a) Er arbeitet Entwürfe für Verfahrensregeln aus und legt sie dem
-Funkregulierungsausschuss zur Genehmigung vor; diese Entwürfe müssen unter anderem die für die Anwendung der
-Bestimmungen der Vollzugsordnung für den Funkdienst notwendigen Berechnungsverfahren und Daten enthalten;
+Funkregulierungsausschuss zur Genehmigung vor; diese Entwürfe müssen unter anderem die für die Anwendung der Bestimmungen der Vollzugsordnung für den Funkdienst notwendigen Berechnungsverfahren und Daten enthalten;
 b) er übermittelt allen Mitgliedstaaten die Verfahrensregeln des
 Ausschusses, sammelt die dazu von den Verwaltungen eingegangenen Stellungnahmen und legt sie dem Ausschuss vor;
 c) er bearbeitet in Anwendung der einschlägigen Bestimmungen
@@ -1474,7 +1447,7 @@ Frequenzzuteilungen und gegebenenfalls der zugehörigen
 Merkmale der Umlaufbahnen nach den einschlägigen Bestimmungen der Vollzugsordnung für den Funkdienst vor und bringt
 die Internationale Frequenzhauptkartei laufend auf den neuesten
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 173
 
@@ -1487,8 +1460,7 @@ g)
 0.784.021
 
 Stand; er überprüft die Eintragungen in dieser Frequenzhauptkartei, um diejenigen Eintragungen, die nicht die tatsächliche
-Benutzung des Funkfrequenzspektrums wiedergeben, im Einvernehmen mit der betreffenden Verwaltung je nach Fall zu
-berichtigen oder zu streichen;
+Benutzung des Funkfrequenzspektrums wiedergeben, im Einvernehmen mit der betreffenden Verwaltung je nach Fall zu berichtigen oder zu streichen;
 er hilft auf Antrag einer oder mehrerer beteiligter Verwaltungen
 bei der Lösung von Fällen schädlicher Störungen, führt erforderlichenfalls Untersuchungen durch und erstellt einen Bericht
 mit Empfehlungsentwürfen für die betreffenden Verwaltungen,
@@ -1497,8 +1469,7 @@ er handelt als leitender Sekretär des Ausschusses;
 
 175
 
-(3) er koordiniert die Arbeiten der Studienkommissionen für das Funkwesen und anderer Gruppen und ist für die Organisation dieser
-Arbeiten verantwortlich;
+(3) er koordiniert die Arbeiten der Studienkommissionen für das Funkwesen und anderer Gruppen und ist für die Organisation dieser Arbeiten verantwortlich;
 
 175A
 
@@ -1516,12 +1487,11 @@ Funkwesen und anderer Gruppen zu erleichtern.
 
 (4) Der Direktor hat ausserdem folgende Aufgaben:
 a) er führt Untersuchungen durch, um unter Berücksichtigung der
-Bedürfnisse der um Hilfe ersuchenden Mitgliedstaaten, der
-besonderen Bedürfnisse der Entwicklungsländer sowie der
-besonderen geographischen Lage bestimmter Länder Ratschläge zu erteilen, die darauf abzielen, dass der Betrieb einer
-möglichst grossen Anzahl von Funkkanälen in denjenigen Teilen des Funkfrequenzspektrums, in denen schädliche Störungen
-auftreten können, sowie die gerechte, wirksame und wirtschaftliche Nutzung der Umlaufbahn der geostationären Satelliten
-und anderer Umlaufbahnen gewährleistet sind;
+Bedürfnisse der um Hilfe ersuchenden Mitgliedstaaten, der besonderen Bedürfnisse der Entwicklungsländer sowie der besonderen geographischen Lage bestimmter Länder Ratschläge zu
+erteilen, die darauf abzielen, dass der Betrieb einer möglichst
+grossen Anzahl von Funkkanälen in denjenigen Teilen des
+Funkfrequenzspektrums, in denen schädliche Störungen auftreten können, sowie die gerechte, wirksame und wirtschaftliche
+Nutzung der Umlaufbahn der geostationären Satelliten und anderer Umlaufbahnen gewährleistet sind;
 b) er tauscht mit den Mitgliedstaaten und den Sektormitgliedern
 Daten in maschinenlesbarer Form und in anderen Formen aus,
 erstellt und aktualisiert laufend die Dokumente und Datenbanken des Sektors für das Funkwesen und sorgt erforderlichenfalls
@@ -1552,11 +1522,10 @@ e)
 
 f)
 
-er gibt in einem der weltweiten Funkkonferenz vorgelegten
-Bericht Rechenschaft über die Tätigkeit des Sektors seit der
-letzten Konferenz; ist keine weltweite Funkkonferenz geplant,
-so wird dem Rat und – zur Information – auch den Mitgliedstaaten und den Sektormitgliedern ein Bericht über die Tätigkeit
-des Sektors seit der letzten Konferenz vorgelegt;
+er gibt in einem der weltweiten Funkkonferenz vorgelegten Bericht Rechenschaft über die Tätigkeit des Sektors seit der letzten Konferenz; ist keine weltweite Funkkonferenz geplant, so
+wird dem Rat und – zur Information – auch den Mitgliedstaaten
+und den Sektormitgliedern ein Bericht über die Tätigkeit des
+Sektors seit der letzten Konferenz vorgelegt;
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der
 dem Bedarf des Sektors für das Funkwesen entspricht, und
 übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
@@ -1594,7 +1563,7 @@ zu verabschieden;
 
 24
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -1623,8 +1592,7 @@ Berichte der Beratenden Gruppe für die Standardisierung im Fernmeldewesen;
 b)
 
 sie genehmigt das aufgrund der Prüfung der in Untersuchung befindlichen und der neuen Fragen erstellte Arbeitsprogramm, bestimmt
-die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die
-finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
+die Reihenfolge und die Dringlichkeit dieser Fragen, schätzt die finanziellen Auswirkungen ihrer Untersuchung ab und legt die Frist
 fest, binnen deren die Studien abgeschlossen sein müssen, wobei sie
 darauf achten muss, dass die Anforderungen an die Ressourcen der
 Union auf ein Mindestmass begrenzt werden;
@@ -1687,7 +1655,7 @@ im Fernmeldewesen
 192
 
 1. (1) Die Studienkommissionen für die Standardisierung im Fernmeldewesen behandeln Fragen, die nach einem von der weltweiten Versammlung für die Standardisierung im Fernmeldewesen festgelegten
-Verfahren angenommen wurden, und arbeiten diesbezügliche Empfehlungsentwürfe aus, die nach dem in den Nummern 246A−247
+Verfahren angenommen wurden, und arbeiten diesbezügliche Empfehlungsentwürfe aus, die nach dem in den Nummern 246A247
 dieser Konvention dargelegten Verfahren angenommen werden müssen.
 
 193
@@ -1697,7 +1665,7 @@ technische, betriebliche und tarifliche Fragen und geben im Hinblick
 auf die weltweite Standardisierung im Fernmeldewesen Empfehlungen zu diesen Fragen heraus, insbesondere Empfehlungen über die
 Verbindung von Funksystemen in den öffentlichen Fernmeldenetzen
 und über die Leistungsanforderungen an solche Verbindungen. Für
-die technischen oder betrieblichen Fragen, die speziell das Funkwesen betreffen und die in den Nummern 151−154 dieser Konvention aufgeführt sind, ist der Sektor für das Funkwesen zuständig.
+die technischen oder betrieblichen Fragen, die speziell das Funkwesen betreffen und die in den Nummern 151154 dieser Konvention aufgeführt sind, ist der Sektor für das Funkwesen zuständig.
 
 194
 
@@ -1712,7 +1680,7 @@ von der Versammlung geprüft werden müssen.
 2. Der Sektor für die Standardisierung im Fernmeldewesen und der Sektor
 für das Funkwesen überprüfen ständig, unter Berücksichtigung der Nummer
 105 der Konstitution, die Arbeiten, die in Nummer 193 und, was den Sektor
-für das Funkwesen angeht, in den Nummern 151−154 dieser Konvention
+für das Funkwesen angeht, in den Nummern 151154 dieser Konvention
 aufgeführt sind, um Änderungen, die bei der Aufteilung der von den beiden
 Sektoren behandelten Fragen vorzunehmen sind, einvernehmlich festzulegen. Die beiden Sektoren arbeiten eng zusammen und nehmen geeignete
 Verfahren an, damit sie rechtzeitig und wirkungsvoll die Arbeiten überprüfen und eine Einigung über die Aufteilung erzielen können. Kann keine
@@ -1729,7 +1697,7 @@ gebührende Aufmerksamkeit schenken. Unter Berücksichtigung dessen, dass
 
 26
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
@@ -1781,10 +1749,8 @@ dieser Konvention aufgestellten Arbeitsprogramms;
 
 197F
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit anderen zuständigen
-Einrichtungen sowie mit dem Sektor für das Funkwesen, dem Sektor
-für die Entwicklung des Fernmeldewesens und mit dem Generalsekretariat zu fördern;
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit anderen zuständigen Einrichtungen sowie mit dem Sektor für das Funkwesen, dem Sektor für
+die Entwicklung des Fernmeldewesens und mit dem Generalsekretariat zu fördern;
 
 197G
 
@@ -1842,8 +1808,7 @@ Studienkommissionen und anderen Gruppen teil, jedoch nur in beratender Eigenscha
 Versammlungen und Tagungen des Sektors für die Standardisierung
 im Fernmeldewesen erforderlichen Massnahmen, wobei er nach
 Nummer 94 dieser Konvention das Generalsekretariat und erforderlichenfalls die andern Sektoren der Union befragt und die Richtlinien
-des Rates für die Durchführung dieser Vorbereitung gebührend
-berücksichtigt;
+des Rates für die Durchführung dieser Vorbereitung gebührend berücksichtigt;
 
 202
 
@@ -1864,29 +1829,28 @@ Dokumente und Datenbanken des Sektors für die Standardisierung
 im Fernmeldewesen, aktualisiert sie bei Bedarf und sorgt erforderlichenfalls im Einvernehmen mit dem Generalsekretär für ihre Veröffentlichung in den Arbeitssprachen der Union nach Nummer 172
 der Konstitution;
 
+28
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 204
 
 e)
 
 er gibt in einem der weltweiten Versammlung für die Standardisierung im Fernmeldewesen vorgelegten Bericht Rechenschaft über die
-
-28
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
-
 Tätigkeit des Sektors seit der letzten Versammlung und legt dem Rat
 sowie den Mitgliedstaaten und den Sektormitgliedern einen Bericht
 über die Tätigkeit des Sektors während der zwei Jahre nach der letzten Versammlung vor, es sei denn, es wird eine zweite Versammlung
 einberufen;
+
 205
 
 f)
 
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der dem
-Bedarf des Sektors für die Standardisierung im Fernmeldewesen entspricht, und übermittelt ihn dem Generalsekretär, damit er vom
-Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
+Bedarf des Sektors für die Standardisierung im Fernmeldewesen entspricht, und übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
 
 205A
 
@@ -1894,8 +1858,8 @@ g)
 
 er erstellt jedes Jahr einen gleitenden operativen Vierjahresplan für
 das darauf folgende Jahr und die drei weiteren Jahre, in dem auch
-die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur
-Unterstützung des Sektors ausführen muss, dargestellt werden; dieser operative Vierjahresplan wird von der Beratenden Gruppe für die
+die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur Unterstützung des Sektors ausführen muss, dargestellt werden; dieser
+operative Vierjahresplan wird von der Beratenden Gruppe für die
 Standardisierung im Fernmeldewesen nach Artikel 14A dieser Konvention geprüft und jedes Jahr vom Rat geprüft und verabschiedet;
 
 205B
@@ -1933,16 +1897,17 @@ Konferenzen für die Entwicklung des Fernmeldewesens
 
 207A 1. Die weltweite Konferenz zur Entwicklung des Fernmeldewesens ist
 befugt, die Arbeitsmethoden und Verfahren für die Abwicklung der Tätigkeiten ihres Sektors gemäss Nummer 145A der Konstitution festzulegen.
-208
-
-1bis. Die Konferenzen für die Entwicklung des Fernmeldewesens haben
-nach Nummer 118 der Konstitution folgende Aufgaben:
 
 29
 
 0.784.021
 
+208
+
 Fernmeldeverkehr
+
+1bis. Die Konferenzen für die Entwicklung des Fernmeldewesens haben
+nach Nummer 118 der Konstitution folgende Aufgaben:
 
 209
 
@@ -1962,11 +1927,8 @@ ater) bestimmt das Mandat der Gruppen aus Nummer 209A; diese verabschieden weder
 
 b)
 
-die regionalen Konferenzen für die Entwicklung des Fernmeldewesens prüfen die Fragen und Prioritäten mit Bezug auf die
-Entwicklung des Fernmeldewesens unter Berücksichtigung der
-Erfordernisse und Besonderheiten des Fernmeldewesens in der
-betroffenen Region; sie dürfen auch den weltweiten Konferenzen für
-die Entwicklung des Fernmeldewesens Empfehlungen vorlegen;
+die regionalen Konferenzen für die Entwicklung des Fernmeldewesens prüfen die Fragen und Prioritäten mit Bezug auf die Entwicklung des Fernmeldewesens unter Berücksichtigung der Erfordernisse und Besonderheiten des Fernmeldewesens in der betroffenen Region; sie dürfen auch den weltweiten Konferenzen für die
+Entwicklung des Fernmeldewesens Empfehlungen vorlegen;
 
 211
 
@@ -1977,8 +1939,7 @@ Ziele und Strategien für eine ausgewogene Entwicklung des weltweiten und des re
 dem Ausbau und der Modernisierung der Netze und Dienste in den
 Entwicklungsländern sowie der Mobilisierung der hierfür erforderlichen Ressourcen besondere Aufmerksamkeit schenken. Auf diesen
 Konferenzen sollen allgemeinpolitische, organisatorische, betriebliche, ordnungspolitische, technische und finanzielle Fragen und
-damit verbundene Aspekte behandelt werden, einschliesslich der
-Erschliessung neuer Finanzierungsquellen und ihrer Nutzung;
+damit verbundene Aspekte behandelt werden, einschliesslich der Erschliessung neuer Finanzierungsquellen und ihrer Nutzung;
 
 212
 
@@ -1991,6 +1952,8 @@ Fernmeldewesens behandeln, die mit der Tätigkeit der anderen Sektoren der Union
 
 213
 
+30
+
 Die weltweiten Konferenzen für die Entwicklung des Fernmeldewesens erstellen Arbeitsprogramme und Richtlinien für die Erarbeitung von Fragen und Prioritäten in Zusammenhang mit der Entwicklung des Fernmeldewesens und geben dem Sektor für die
 Entwicklung des Fernmeldewesens Leitlinien für sein Arbeitsprogramm. Sie können je nach Bedarf Studienkommissionen bilden;
 
@@ -2001,17 +1964,15 @@ Konferenz mit Zustimmung der Mehrheit der Mitgliedstaaten, für eine
 regionale Konferenz mit Zustimmung der Mehrheit der zu der betreffenden
 Region gehörenden Mitgliedstaaten dem Rat zur Genehmigung vor, vorbehaltlich der Nummer 47 dieser Konvention.
 
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 213A 3. Eine Konferenz für die Entwicklung des Fernmeldewesens kann spezielle
 Fragen, die in ihre Zuständigkeit fallen, der Beratenden Gruppe für die
 Entwicklung des Fernmeldewesens übertragen und auf die in Bezug auf
 diese Fragen empfohlenen Massnahmen hinweisen.
-30
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
 Art. 17
-
-0.784.021
 
 Studienkommissionen für die Entwicklung
 des Fernmeldewesens
@@ -2040,7 +2001,7 @@ erstellt für die weltweite Konferenz für die Entwicklung des Fernmeldewesens e
 werden müssen.
 215B 4. Die Studienkommissionen für die Entwicklung des Fernmeldewesens
 behandeln Fragen und arbeiten Empfehlungsentwürfe aus, die nach den in
-den Nummern 246A−247 dieser Konvention dargelegten Verfahren angenommen werden müssen.
+den Nummern 246A247 dieser Konvention dargelegten Verfahren angenommen werden müssen.
 Art. 17A
 
 Beratende Gruppe für die Entwicklung des Fernmeldewesens
@@ -2055,6 +2016,12 @@ beteiligen.
 Strategien für die Tätigkeiten des Sektors für die Entwicklung des
 Fernmeldewesens;
 
+31
+
+0.784.021
+
+Fernmeldeverkehr
+
 215EA
 
 (1bis) prüft die Durchführung des operativen Plans im vorausgegangenen
@@ -2062,11 +2029,6 @@ Bezugszeitraum, um festzustellen, in welchen Bereichen das Büro
 die in diesem Plan angegebenen Ziele nicht erreicht hat oder nicht
 erreichen konnte, und berät den Direktor hinsichtlich der zur Abhilfe
 notwendigen Massnahmen;
-31
-
-0.784.021
-
-Fernmeldeverkehr
 
 215F
 
@@ -2079,9 +2041,8 @@ dieser Konvention aufgestellten Arbeitsprogramms;
 
 215H
 
-(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die
-Zusammenarbeit und die Koordinierung mit dem Sektor für das
-Funkwesen, dem Sektor für die Standardisierung im Fernmeldewesen und mit dem Generalsekretariat sowie mit anderen zuständigen Entwicklungs- und Finanzierungseinrichtungen zu fördern;
+(4) empfiehlt Massnahmen, die insbesondere darauf abzielen, die Zusammenarbeit und die Koordinierung mit dem Sektor für das Funkwesen, dem Sektor für die Standardisierung im Fernmeldewesen und
+mit dem Generalsekretariat sowie mit anderen zuständigen Entwicklungs- und Finanzierungseinrichtungen zu fördern;
 
 215I
 
@@ -2115,6 +2076,8 @@ Fernmeldewesens.
 
 218
 
+32
+
 a)
 
 Er nimmt kraft seines Amtes an den Beratungen der Konferenzen für
@@ -2126,19 +2089,16 @@ Massnahmen, wobei er das Generalsekretariat nach Nummer 94 dieser Konvention sow
 Union befragt und die Richtlinien des Rates für diese Vorbereitung
 gebührend berücksichtigt;
 
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 219
 
 b)
 
-er bearbeitet die von den Verwaltungen in Anwendung der einschlägigen Entschliessungen und Entscheidungen der Konferenz der
-Regierungsbevollmächtigten und der Konferenzen für die Entwicklung des Fernmeldewesens mitgeteilten Angaben und bereitet sie
-gegebenenfalls in geeigneter Form zur Veröffentlichung vor;
-
-32
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
+er bearbeitet die von den Verwaltungen in Anwendung der einschlägigen Entschliessungen und Entscheidungen der Konferenz der Regierungsbevollmächtigten und der Konferenzen für die Entwicklung
+des Fernmeldewesens mitgeteilten Angaben und bereitet sie gegebenenfalls in geeigneter Form zur Veröffentlichung vor;
 
 220
 
@@ -2155,11 +2115,10 @@ Konstitution;
 d)
 
 er sammelt die Nachrichten technischer und administrativer Art, die
-besonders für die Entwicklungsländer nützlich sein könnten, um
-ihnen bei der Verbesserung ihrer Fernmeldenetze zu helfen, und
-bereitet sie zur Veröffentlichung vor, wobei er mit dem Generalsekretariat und den anderen Sektoren der Union zusammenarbeitet. Die
-Entwicklungsländer werden auch auf die Möglichkeiten hingewiesen, welche sich durch die unter der Schirmherrschaft der Organisation der Vereinten Nationen stehenden internationalen Programme
-bieten;
+besonders für die Entwicklungsländer nützlich sein könnten, um ihnen bei der Verbesserung ihrer Fernmeldenetze zu helfen, und bereitet sie zur Veröffentlichung vor, wobei er mit dem Generalsekretariat
+und den anderen Sektoren der Union zusammenarbeitet. Die Entwicklungsländer werden auch auf die Möglichkeiten hingewiesen,
+welche sich durch die unter der Schirmherrschaft der Organisation
+der Vereinten Nationen stehenden internationalen Programme bieten;
 
 222
 
@@ -2176,8 +2135,7 @@ Konferenz vor;
 f)
 
 er erstellt einen auf den Kosten beruhenden Budgetansatz, der dem
-Bedarf des Sektors für die Entwicklung des Fernmeldewesens entspricht, und übermittelt ihn dem Generalsekretär, damit er vom
-Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
+Bedarf des Sektors für die Entwicklung des Fernmeldewesens entspricht, und übermittelt ihn dem Generalsekretär, damit er vom Koordinierungsausschuss geprüft und in das Budget der Union übernommen wird;
 
 223A
 
@@ -2185,8 +2143,8 @@ g)
 
 er erstellt jedes Jahr einen gleitenden operativen Vierjahresplan für
 das darauf folgende Jahr und die drei weiteren Jahre, in dem auch
-die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur
-Unterstützung des Sektors ausführen muss, dargestellt werden; dieser operative Vierjahresplan wird von der Beratenden Gruppe für das
+die finanziellen Auswirkungen der Tätigkeiten, die das Büro zur Unterstützung des Sektors ausführen muss, dargestellt werden; dieser
+operative Vierjahresplan wird von der Beratenden Gruppe für das
 Funkwesen nach Artikel 17A dieser Konvention geprüft und jedes
 Jahr vom Rat geprüft und verabschiedet;
 
@@ -2198,6 +2156,12 @@ er lässt der Beratenden Gruppe für die Entwicklung des Fernmeldewesens die erf
 Mitgliedstaaten und den Sektormitgliedern sowie dem Rat jährlich
 Bericht über die Ergebnisse ihrer Arbeiten.
 
+33
+
+0.784.021
+
+Fernmeldeverkehr
+
 224
 
 3. Der Direktor arbeitet mit den anderen gewählten Beamten zusammen und
@@ -2206,12 +2170,6 @@ Entwicklung des Fernmeldewesens zu stärken; er trifft in Zusammenarbeit
 mit dem Direktor des betreffenden Büros die erforderlichen Vorkehrungen
 für geeignete Massnahmen, indem er zum Beispiel Tagungen einberuft, die
 über die Tätigkeit des betreffenden Sektors informieren sollen.
-
-33
-
-0.784.021
-
-Fernmeldeverkehr
 
 225
 
@@ -2267,8 +2225,14 @@ Finanzierungs- oder Entwicklungsorganisationen.
 
 232
 
+34
+
 2. Die Direktoren der Büros arbeiten eng mit den Gremien und Organisationen zusammen, die zur Teilnahme an den Arbeiten eines oder mehrerer
 Sektoren der Union zugelassen sind.
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
 
 233
 
@@ -2284,12 +2248,6 @@ gerichtet werden.
 betreffenden Mitgliedstaat vorgelegt wird, wird nach einem vom Rat festgelegten Verfahren behandelt. Ein solcher Antrag wird vom Rat auf seine
 Übereinstimmung mit diesem Verfahren hin geprüft.
 
-34
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
-
 234A 4bis. Ein Antrag eines der in Nummer 229 oder 230 genannten Gremien auf
 Aufnahme als Sektormitglied darf auch unmittelbar an den Generalsekretär
 gesandt werden. Mitgliedstaaten, die diese Gremien ermächtigen, einen
@@ -2300,13 +2258,12 @@ Gremien ermächtigt haben, sich unmittelbar an ihn zu wenden, regelmässig
 aktualisieren und veröffentlichen.
 234B 4ter. Erhält der Generalsekretär unmittelbar von einem Gremium einen
 Antrag nach Nummer 234A, so achtet er unter Berücksichtigung der vom
-Rat definierten Kriterien darauf, dass Funktion und Zielsetzungen des
-Bewerbers mit dem Zweck der Union in Einklang stehen. Der Generalsekretär unterrichtet dann unverzüglich den Mitgliedstaat über diesen Antrag und
+Rat definierten Kriterien darauf, dass Funktion und Zielsetzungen des Bewerbers mit dem Zweck der Union in Einklang stehen. Der Generalsekretär
+unterrichtet dann unverzüglich den Mitgliedstaat über diesen Antrag und
 fordert ihn auf, ihn zu genehmigen. Geht dem Generalsekretär binnen vier
 Monaten kein Einspruch des Mitgliedstaates zu, so schickt er ihm ein Erinnerungstelegramm. Geht dem Generalsekretär binnen vier Monaten nach
-Absendung des Erinnerungstelegramms kein Einspruch zu, so gilt der
-Antrag als genehmigt. Geht dem Generalsekretär ein Einspruch des Mitgliedstaates zu, so fordert der Generalsekretär den Antragsteller auf, sich mit
-dem betreffenden Mitgliedstaat in Verbindung zusetzen.
+Absendung des Erinnerungstelegramms kein Einspruch zu, so gilt der Antrag als genehmigt. Geht dem Generalsekretär ein Einspruch des Mitgliedstaates zu, so fordert der Generalsekretär den Antragsteller auf, sich mit dem
+betreffenden Mitgliedstaat in Verbindung zusetzen.
 234C 4quater. Erteilt ein Mitgliedstaat die Ermächtigung zur unmittelbaren Zusendung von Anträgen an den Generalsekretär, so kann er diesen darüber unterrichten, dass er ihm die Vollmacht überträgt, jeden Antrag zu genehmigen,
 den ein seiner Zuständigkeit oder seiner Souveränität unterliegendes Gremium gestellt hat.
 235
@@ -2318,20 +2275,10 @@ auf Teilnahme an den Arbeiten eines Sektors wird dem Generalsekretär
 
 236
 
-6. Jeder Antrag einer der in den Nummern 260−262 dieser Konvention
+6. Jeder Antrag einer der in den Nummern 260262 dieser Konvention
 genannten Organisationen auf Teilnahme an den Arbeiten eines Sektors wird
 dem Generalsekretär übermittelt, und die betreffende Organisation wird in
 die in Nummer 237 erwähnten Listen eingetragen.
-
-237
-
-7. Der Generalsekretär erstellt für jeden Sektor Listen mit allen in den
-Nummern 229−231 sowie 260−262 dieser Konvention erwähnten Gremien
-und Organisationen, die zur Teilnahme an den Arbeiten der Sektoren zugelassen sind, und bringt diese Listen laufend auf den neuesten Stand. Er
-veröffentlicht diese Listen in angemessenen Zeitabständen und übermittelt
-sie allen Mitgliedstaaten und den betreffenden Sektormitgliedern sowie dem
-Direktor des betreffenden Büros. Der jeweilige Direktor teilt den betreffenden Gremien und Organisationen mit, wie über ihren Antrag entschieden
-worden ist, und unterrichtet die betroffenen Mitgliedstaaten entsprechend.
 
 35
 
@@ -2339,11 +2286,21 @@ worden ist, und unterrichtet die betroffenen Mitgliedstaaten entsprechend.
 
 Fernmeldeverkehr
 
+237
+
+7. Der Generalsekretär erstellt für jeden Sektor Listen mit allen in den
+Nummern 229231 sowie 260262 dieser Konvention erwähnten Gremien
+und Organisationen, die zur Teilnahme an den Arbeiten der Sektoren zugelassen sind, und bringt diese Listen laufend auf den neuesten Stand. Er
+veröffentlicht diese Listen in angemessenen Zeitabständen und übermittelt
+sie allen Mitgliedstaaten und den betreffenden Sektormitgliedern sowie dem
+Direktor des betreffenden Büros. Der jeweilige Direktor teilt den betreffenden Gremien und Organisationen mit, wie über ihren Antrag entschieden
+worden ist, und unterrichtet die betroffenen Mitgliedstaaten entsprechend.
+
 238
 
 8. Die Bedingungen für die Teilnahme der Gremien und Organisationen, die
-auf den in Nummer 237 erwähnten Listen stehen, an den Arbeiten der Sektoren sind in diesem Artikel, in Artikel 33 und in anderen einschlägigen
-Bestimmungen dieser Konvention enthalten. Die Bestimmungen der Nummern 25−28 der Konstitution finden keine Anwendung auf sie.
+auf den in Nummer 237 erwähnten Listen stehen, an den Arbeiten der Sektoren sind in diesem Artikel, in Artikel 33 und in anderen einschlägigen Bestimmungen dieser Konvention enthalten. Die Bestimmungen der Nummern
+2528 der Konstitution finden keine Anwendung auf sie.
 
 239
 
@@ -2371,7 +2328,7 @@ einer bestimmten Studienkommission oder der ihr untergeordneten Gruppen
 zuzulassen, wobei die folgenden Grundsätze zu beachten sind:
 241B
 
-(1) Ein Gremium oder eine Organisation nach den Nummern 229−231
+(1) Ein Gremium oder eine Organisation nach den Nummern 229231
 kann den Antrag stellen, den Arbeiten einer bestimmten Studienkommission als assoziierter Teilnehmer beizuwohnen.
 
 241C
@@ -2379,37 +2336,33 @@ kann den Antrag stellen, den Arbeiten einer bestimmten Studienkommission als ass
 (2) Hat ein Sektor beschlossen, assoziierte Teilnehmer zuzulassen, so
 wendet der Generalsekretär die einschlägigen Bestimmungen dieses
 Artikels auf die Antragsteller an, wobei er die Grösse des Gremiums
-oder der Organisation und alle anderen sachdienlichen Kriterien
-berücksichtigt.
+oder der Organisation und alle anderen sachdienlichen Kriterien berücksichtigt.
+
+36
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
 
 241D
 
-(3) Die zu den Arbeiten einer bestimmten Studienkommission zugelassenen assoziierten Teilnehmer werden in die in Nummer 237
-genannte Liste nicht aufgenommen.
+(3) Die zu den Arbeiten einer bestimmten Studienkommission zugelassenen assoziierten Teilnehmer werden in die in Nummer 237 genannte Liste nicht aufgenommen.
 
 241E
 
 (4) Die Bedingungen für die Teilnahme an den Arbeiten einer Studienkommission sind in den Nummern 248B und 483A dieser Konvention aufgeführt.
+Art. 20
+
+Arbeitsweise der Studienkommissionen
 
 242
 
 1. Die Funkversammlung, die weltweite Versammlung für die Standardisierung im Fernmeldewesen und die weltweite Konferenz für die Entwicklung
-des Fernmeldewesens ernennen für jede Studienkommission den Vorsitzenden und einen oder mehrere Vizevorsitzende. Bei der Ernennung der Vorsit-
-
-Art. 20
-
-36
-
-Arbeitsweise der Studienkommissionen
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
-
-zenden und der Vizevorsitzenden sind ganz besonders die Sachkenntnis,
+des Fernmeldewesens ernennen für jede Studienkommission den Vorsitzenden und einen oder mehrere Vizevorsitzende. Bei der Ernennung der Vorsitzenden und der Vizevorsitzenden sind ganz besonders die Sachkenntnis,
 eine ausgewogene geographische Verteilung sowie die Notwendigkeit zu
 berücksichtigen, eine wirksamere Beteiligung der Entwicklungsländer zu
 fördern.
+
 243
 
 2. Wenn es der Umfang der Arbeiten der Studienkommissionen erfordert,
@@ -2442,6 +2395,13 @@ Konferenz oder Versammlung berücksichtigt.
 246A 5bis. (1) Die Mitgliedstaaten und die Sektormitglieder nehmen Fragen an, die
 nach den von der zuständigen Konferenz oder Versammlung festgelegten Verfahren untersucht werden müssen, wobei insbesondere
 anzugeben ist, ob eine daraus sich ergebende Empfehlung Gegenstand einer offiziellen Befragung der Mitgliedstaaten werden muss.
+
+37
+
+0.784.021
+
+Fernmeldeverkehr
+
 246B
 
 (2) Die aus der Untersuchung der genannten Fragen sich ergebenden
@@ -2456,38 +2416,20 @@ zuständigen Konferenz oder Versammlung zugeleitet.
 246D
 
 (4) Die Nummern 246A und 246B sind nicht auf Fragen und Empfehlungen mit allgemein- oder ordnungspolitischer Tragweite anzuwenden, zum Beispiel:
-
-37
-
-0.784.021
-
-Fernmeldeverkehr
+a) vom Sektor für das Funkwesen genehmigte Fragen und Empfehlungen, die sich auf die Arbeiten der Funkkonferenzen beziehen, sowie andere Kategorien von Fragen und Empfehlungen, die von der Funkversammlung festgelegt werden können;
+b) vom Sektor für die Standardisierung im Fernmeldewesen genehmigte Fragen und Empfehlungen, die mit Tarifierungs- und
+Abrechnungsfragen sowie mit bestimmten Nummerierungsund Adressierungsplänen zusammenhängen;
+c) vom Sektor für die Entwicklung des Fernmeldewesens genehmigte Fragen und Empfehlungen, die sich auf ordnungs- oder
+allgemeinpolitische oder auf finanzielle Fragen beziehen;
+d) Fragen und Empfehlungen, bei denen hinsichtlich ihres Anwendungsbereichs Zweifel bestehen.
 
 246E
 
-a)
-
 246F
 
-b)
-
 246G
-
-c)
-
 246H
-
-d)
-
 247
-
-vom Sektor für das Funkwesen genehmigte Fragen und Empfehlungen, die sich auf die Arbeiten der Funkkonferenzen
-beziehen, sowie andere Kategorien von Fragen und Empfehlungen, die von der Funkversammlung festgelegt werden können;
-vom Sektor für die Standardisierung im Fernmeldewesen genehmigte Fragen und Empfehlungen, die mit Tarifierungs- und
-Abrechnungsfragen sowie mit bestimmten Nummerierungsund Adressierungsplänen zusammenhängen;
-vom Sektor für die Entwicklung des Fernmeldewesens genehmigte Fragen und Empfehlungen, die sich auf ordnungs- oder
-allgemeinpolitische oder auf finanzielle Fragen beziehen;
-Fragen und Empfehlungen, bei denen hinsichtlich ihres Anwendungsbereichs Zweifel bestehen.
 
 6. Die Studienkommissionen dürfen Massnahmen einleiten, um für Empfehlungen, die in der Zeit zwischen zwei Versammlungen oder Konferenzen
 erstellt werden, bei den Mitgliedstaaten die Genehmigung einzuholen. Die
@@ -2497,18 +2439,22 @@ zuständigen Versammlung oder Konferenz genehmigten.
 247A 6bis. Die in Anwendung der Nummer 246B oder 247 genehmigten Empfehlungen haben den gleichen Status wie die von der Konferenz oder der Versammlung selbst genehmigten.
 248
 
-7. Bei Bedarf können für die Untersuchung von Fragen, welche die Beteiligung von Sachverständigen mehrerer Studienkommissionen erfordert,
-gemischte Arbeitsgruppen gebildet werden.
+7. Bei Bedarf können für die Untersuchung von Fragen, welche die Beteiligung von Sachverständigen mehrerer Studienkommissionen erfordert, gemischte Arbeitsgruppen gebildet werden.
 
 248A 7bis. Der Direktor eines Büros kann, nach Beratung mit dem Vorsitzenden
 der betreffenden Studienkommission und gemäss einem von dem betreffenden Sektor entwickelten Verfahren, eine Organisation, die nicht an den
 Arbeiten des Sektors teilnimmt, einladen, Vertreter zur Teilnahme an der
 Untersuchung einer bestimmten Frage in der betreffenden Studienkommission oder in einer der ihr untergeordneten Gruppen zu entsenden.
+
+38
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 248B 7ter. Ein assoziierter Teilnehmer im Sinne der Nummer 241A dieser Konvention ist zu den Arbeiten einer bestimmten Studienkommission zugelassen, wobei er sich jedoch weder an den Entscheidungsprozessen noch an den
 Verbindungstätigkeiten dieser Studienkommission beteiligen darf.
 249
-
-38
 
 8. Der Direktor des betreffenden Büros schickt die Schlussberichte der
 Studienkommissionen einschliesslich einer Liste der nach Nummer 247
@@ -2516,14 +2462,6 @@ angenommenen Empfehlungen an die Verwaltungen, Organisationen und
 Gremien, die an den Arbeiten des Sektors teilnehmen. Diese Berichte werden so bald wie möglich, auf jeden Fall aber so rechtzeitig versandt, dass sie
 den Empfängern mindestens einen Monat vor der nächsten zuständigen
 Konferenz zugehen.
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-Art. 21
-
-0.784.021
-
-Empfehlungen einer Konferenz an eine andere
 
 250
 
@@ -2533,7 +2471,12 @@ vorlegen, die in ihre Zuständigkeit fallen.
 251
 
 2. Diese Empfehlungen sind dem Generalsekretär so rechtzeitig zu übermitteln, dass er sie nach Nummer 320 dieser Konvention sammeln, koordinieren und bekannt geben kann.
+
+Art. 21
+
 Art. 22
+
+Empfehlungen einer Konferenz an eine andere
 
 Beziehungen der Sektoren untereinander und
 zu internationalen Organisationen
@@ -2541,12 +2484,9 @@ zu internationalen Organisationen
 252
 
 1. Die Direktoren der Büros können nach entsprechender Beratung und
-Koordinierung, wie in der Konstitution, der Konvention und in den
-Beschlüssen der zuständigen Konferenzen oder Versammlungen vorgeschrieben, beschliessen, gemeinsame Tagungen von Studienkommissionen
-von zwei oder drei Sektoren zu veranstalten, bei denen zu Fragen von
-gemeinsamem Interesse Studien durchgeführt und Entwürfe für Empfehlungen vorbereitet werden sollen. Diese Empfehlungsentwürfe werden den
-zuständigen Konferenzen oder Versammlungen der betreffenden Sektoren
-vorgelegt.
+Koordinierung, wie in der Konstitution, der Konvention und in den Beschlüssen der zuständigen Konferenzen oder Versammlungen vorgeschrieben, beschliessen, gemeinsame Tagungen von Studienkommissionen von
+zwei oder drei Sektoren zu veranstalten, bei denen zu Fragen von gemeinsamem Interesse Studien durchgeführt und Entwürfe für Empfehlungen
+vorbereitet werden sollen. Diese Empfehlungsentwürfe werden den zuständigen Konferenzen oder Versammlungen der betreffenden Sektoren vorgelegt.
 
 253
 
@@ -2560,6 +2500,12 @@ entsenden, einladen, in beratender Eigenschaft an ihren Sitzungen teilzunehmen.
 
 3. Wird ein Sektor eingeladen, an einer Tagung einer internationalen Organisation teilzunehmen, so ist sein Direktor berechtigt, unter Berücksichtigung der Nummer 107 dieser Konvention die Teilnahme eines Vertreters des
 Sektors in beratender Eigenschaft sicherzustellen.
+
+39
+
+0.784.021
+
+Fernmeldeverkehr
 
 Kapitel II
 Besondere Bestimmungen für die Konferenzen und
@@ -2577,12 +2523,6 @@ Aufgehoben
 267
 
 1. Zu den Konferenzen der Regierungsbevollmächtigten sind zugelassen:
-
-39
-
-0.784.021
-
-Fernmeldeverkehr
 
 268
 
@@ -2611,8 +2551,7 @@ i) die Organisation der Vereinten Nationen;
 ii) die in Artikel 43 der Konstitution erwähnten regionalen Fernmeldeorganisationen;
 iii) die zwischenstaatlichen Organisationen, die Satellitensysteme
 betreiben;
-iv) die Sonderorganisationen der Vereinten Nationen sowie die
-Internationale Atomenergie-Organisation;
+iv) die Sonderorganisationen der Vereinten Nationen sowie die Internationale Atomenergie-Organisation;
 v) die in den Nummern 229 und 231 dieser Konvention erwähnten
 Sektormitglieder und die Organisationen mit internationalem
 Charakter, die diese Mitglieder vertreten.
@@ -2627,6 +2566,9 @@ Charakter, die diese Mitglieder vertreten.
 
 2. Das Generalsekretariat und die drei Büros der Union sind in beratender
 Eigenschaft bei der Konferenz vertreten.
+Art. 24
+
+Zulassung zu den Funkkonferenzen
 
 270–
 275
@@ -2636,10 +2578,6 @@ Aufgehoben
 276
 
 1. Zu den Funkkonferenzen sind zugelassen:
-
-Art. 24
-
-Zulassung zu den Funkkonferenzen
 
 277
 
@@ -2651,7 +2589,7 @@ die Delegationen;
 
 b)
 
-die Beobachter der in den Nummern 269A−269D dieser Konvention
+die Beobachter der in den Nummern 269A269D dieser Konvention
 genannten Organisationen;
 
 279
@@ -2663,14 +2601,20 @@ einschlägigen Bestimmungen aus Kapitel I der Geschäftsordnung
 der Konferenzen, Versammlungen und Tagungen der Union von den
 Regierungen eingeladen und von der Konferenz zugelassen wurden;
 
+40
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
 280
+
+281
 
 d)
 
+0.784.021
+
 die Beobachter, welche von dem betreffenden Mitgliedstaat ordnungsgemäss ermächtigte Sektormitglieder des Sektors für das
 Funkwesen vertreten;
-
-281
 
 Aufgehoben
 
@@ -2678,9 +2622,8 @@ Aufgehoben
 
 e)
 
-die Beobachter der Mitgliedstaaten, die ohne Stimmrecht an der
-regionalen Funkkonferenz einer anderen Region als derjenigen, der
-sie angehören, teilnehmen;
+die Beobachter der Mitgliedstaaten, die ohne Stimmrecht an der regionalen Funkkonferenz einer anderen Region als derjenigen, der sie
+angehören, teilnehmen;
 
 282A
 
@@ -2689,13 +2632,7 @@ f)
 in beratender Eigenschaft die gewählten Beamten, wenn die Konferenz Angelegenheiten behandelt, die in ihre Zuständigkeit fallen, und
 die Mitglieder des Funkregulierungsausschusses.
 
-40
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
 Art. 25
-
-0.784.021
 
 Zulassung zu den Funkversammlungen, den weltweiten
 Versammlungen für die Standardisierung im
@@ -2749,20 +2686,6 @@ die Büros der Union bei der Versammlung oder der Konferenz in beratender
 Eigenschaft vertreten. An den Funkversammlungen müssen zwei Mitglieder
 des Funkregulierungsausschusses, die von diesem zu benennen sind, in
 beratender Eigenschaft teilnehmen.
-Art. 26−30 Aufgehoben
-Art. 31
-
-Vollmachten bei den Konferenzen
-
-324
-
-1. Die von einem Mitgliedstaat zu einer Konferenz der Regierungsbevollmächtigten, einer Funkkonferenz oder einer weltweiten Konferenz für internationale Fernmeldedienste entsandte Delegation muss entsprechend den
-Bestimmungen der Nummern 325−331 ordnungsgemäss akkreditiert sein.
-
-325
-
-2. (1) Die Delegationen bei den Konferenzen der Regierungsbevollmächtigten werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef oder vom Aussenminister unterzeichnet
-sind.
 
 41
 
@@ -2770,10 +2693,24 @@ sind.
 
 Fernmeldeverkehr
 
+Art. 2630 Aufgehoben
+Art. 31
+
+Vollmachten bei den Konferenzen
+
+324
+
+1. Die von einem Mitgliedstaat zu einer Konferenz der Regierungsbevollmächtigten, einer Funkkonferenz oder einer weltweiten Konferenz für internationale Fernmeldedienste entsandte Delegation muss entsprechend den
+Bestimmungen der Nummern 325331 ordnungsgemäss akkreditiert sein.
+
+325
+
+2. (1) Die Delegationen bei den Konferenzen der Regierungsbevollmächtigten werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef oder vom Aussenminister unterzeichnet
+sind.
+
 326
 
-(2) Die Delegationen bei den anderen in Nummer 324 genannten Konferenzen werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef, vom Aussenminister oder von dem
-Minister, in dessen Zuständigkeit die auf der betreffenden Konferenz
+(2) Die Delegationen bei den anderen in Nummer 324 genannten Konferenzen werden durch Urkunden akkreditiert, die vom Staatsoberhaupt, vom Regierungschef, vom Aussenminister oder von dem Minister, in dessen Zuständigkeit die auf der betreffenden Konferenz
 behandelten Fragen fallen, unterzeichnet sind.
 
 327
@@ -2786,7 +2723,7 @@ Mitgliedstaates beim Büro der Vereinten Nationen in Genf.
 
 328
 
-3. Die Vollmachten werden anerkannt, wenn sie von einer der in den Nummern 325−327 genannten zuständigen Amtspersonen unterzeichnet sind und
+3. Die Vollmachten werden anerkannt, wenn sie von einer der in den Nummern 325327 genannten zuständigen Amtspersonen unterzeichnet sind und
 eine der folgenden Bedingungen erfüllen:
 
 329
@@ -2799,8 +2736,7 @@ Erteilung der uneingeschränkten Vollmachten an die Delegation;
 
 –
 
-Ermächtigung der Delegation zur uneingeschränkten Vertretung
-ihrer Regierung;
+Ermächtigung der Delegation zur uneingeschränkten Vertretung ihrer Regierung;
 
 331
 
@@ -2820,6 +2756,12 @@ betreffenden Mitgliedstaates vorbehaltlich der Nummern 169 und
 (2) Eine Delegation, deren Vollmachten vom Plenum nicht als ordnungsgemäss anerkannt worden sind, ist nicht berechtigt, das Stimmrecht auszuüben oder die Schlussakten zu unterzeichnen, solange
 dieser Zustand andauert.
 
+42
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 334
 
 5. Die Vollmachten müssen so bald wie möglich beim Sekretariat der Konferenz hinterlegt werden. Daher sollten die Mitgliedstaaten ihre Vollmachten vor
@@ -2835,16 +2777,10 @@ das Stimmrecht des betreffenden Staates auszuüben.
 6. Im Allgemeinen müssen die Mitgliedstaaten bestrebt sein, ihre eigenen
 Delegationen zu den Konferenzen der Union zu entsenden. Wenn jedoch ein
 Mitgliedstaat aus besonderen Gründen keine eigene Delegation entsenden
-
-42
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
-
 kann, darf er der Delegation eines anderen Mitgliedstaates die Vollmacht
 erteilen, in seinem Namen abzustimmen und zu unterzeichnen. Diese Vollmachtsübertragung muss in einer Urkunde niedergelegt sein, die von einer
 der in Nummer 325 oder 326 genannten Amtspersonen unterzeichnet ist.
+
 336
 
 7. Eine stimmberechtigte Delegation darf eine andere stimmberechtigte
@@ -2871,6 +2807,12 @@ entsenden, teilen dies dem Direktor des Büros des betreffenden Sektors unter
 Angabe des Namens und der Funktion der Mitglieder der Delegation oder
 der Vertreter mit.
 
+43
+
+0.784.021
+
+Fernmeldeverkehr
+
 Kapitel III Aufgehoben
 Art. 32
 
@@ -2894,19 +2836,13 @@ Stimmrecht
 an einer Konferenz, einer Versammlung oder einer anderen Tagung ordnungsgemäss akkreditiert ist, hat nach Artikel 3 der Konstitution in allen
 Sitzungen der Konferenz, Versammlung oder anderen Tagung das Recht auf
 eine Stimme.
-43
-
-0.784.021
-
-Fernmeldeverkehr
-
 340B 2. Die Delegation eines Mitgliedstaates übt ihr Stimmrecht unter den in
 Artikel 31 dieser Konvention festgelegten Bedingungen aus.
 340C 3. Wird ein Mitgliedstaat bei einer Funkversammlung, einer weltweiten
 Versammlung für die Standardisierung im Fernmeldewesen oder einer
 Konferenz für die Entwicklung des Fernmeldewesens nicht durch eine
 Verwaltung vertreten, so haben, vorbehaltlich der Nummer 239 dieser Konvention, die Vertreter der anerkannten Betriebsunternehmen des betreffenden Mitgliedstaates ungeachtet ihrer Zahl insgesamt Anspruch auf nur eine
-Stimme. Die Bestimmungen der Nummern 335−338 dieser Konvention über
+Stimme. Die Bestimmungen der Nummern 335338 dieser Konvention über
 die Vollmachtsübertragungen gelten auch für die vorgenannten Konferenzen
 und Versammlungen.
 Art. 32B
@@ -2918,13 +2854,18 @@ Vorbehalte
 Ansicht der Mehrheit anzuschliessen.
 340E
 
+44
+
 2. Jeder Mitgliedstaat, der sich bei einer Konferenz der Regierungsbevollmächtigten das Recht vorbehält, Vorbehalte zu formulieren, indem er
 eine entsprechende Erklärung bei der Unterzeichnung der Schlussakten
 abgibt, darf zu einer Änderung der Konstitution und dieser Konvention so
-lange Vorbehalte formulieren, bis er seine Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunde zu dieser Änderung beim Generalsekretär hinterlegt hat.
+lange Vorbehalte formulieren, bis er seine Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Änderung beim Generalsekretär hinterlegt hat.
+
+Internationale Fernmeldeunion. Änderung der Konvention
 
 340F
+
+0.784.021
 
 3. Wenn eine Delegation glaubt, dass irgendein Beschluss ihre Regierung
 daran hindern könnte, die Verbindlichkeit der revidierten Vollzugsordnungen anzuerkennen, kann sie bei Abschluss der Konferenz, welche die betreffende Revision annimmt, vorläufige oder endgültige Vorbehalte gegen
@@ -2940,19 +2881,11 @@ angenommen wurde.
 341–
 467
 
-44
-
 Aufgehoben
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
 
 Kapitel IV Andere Bestimmungen
 Art. 33
 468
-
-468A
 
 Finanzen
 
@@ -3003,6 +2936,14 @@ Klasse von 10 Einheiten
 
 Klasse von 1/16 Einheit
 
+45
+
+0.784.021
+
+Fernmeldeverkehr
+
+468A
+
 (1bis) Nur diejenigen Mitgliedstaaten, die von der Organisation der Vereinten Nationen als die am wenigsten entwickelten Länder eingestuft
 werden, sowie die vom Rat bestimmten Länder dürfen die Beitragsklassen von 1/8 und 1/16 Einheit wählen.
 
@@ -3030,12 +2971,6 @@ entschieden hat.
 
 Aufgehoben
 
-45
-
-0.784.021
-
-Fernmeldeverkehr
-
 472
 
 2. (1) Jeder neue Mitgliedstaat und jedes neue Sektormitglied entrichtet für
@@ -3046,8 +2981,7 @@ Beitrag.
 473
 
 (2) Kündigt ein Mitgliedstaat die Konstitution und diese Konvention
-oder kündigt ein Sektormitglied seine Teilnahme an den Arbeiten
-eines Sektors, so muss er bzw. es seinen Beitrag bis zum letzten Tag
+oder kündigt ein Sektormitglied seine Teilnahme an den Arbeiten eines Sektors, so muss er bzw. es seinen Beitrag bis zum letzten Tag
 des Monats, in dem die Kündigung nach Nummer 237 der Konstitution oder nach Nummer 240 dieser Konvention wirksam wird, entrichten.
 
 474
@@ -3063,28 +2997,33 @@ Aufgehoben
 
 476
 
-4. (1) Die in den Nummern 269A−269E dieser Konvention erwähnten
+4. (1) Die in den Nummern 269A269E dieser Konvention erwähnten
 Organisationen sowie andere internationale Organisationen (es sei
 denn, sie sind unter Vorbehalt der Gegenseitigkeit vom Rat befreit
 worden) und die Sektormitglieder, die gemäss den Bestimmungen
 dieser Konvention an einer Konferenz der Regierungsbevollmächtigten, an einer Konferenz, Versammlung oder Tagung eines Sektors
 der Union oder an einer weltweiten Konferenz für internationale
 Fernmeldedienste teilnehmen, beteiligen sich an den Ausgaben der
+
+46
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 Konferenzen, Versammlungen und Tagungen, an denen sie teilnehmen, entsprechend den Kosten dieser Konferenzen und Tagungen
 und gemäss den Finanzvorschriften. Die Sektormitglieder beteiligen
 sich hingegen nicht in besonderer Weise an den mit ihrer Teilnahme
 an einer Konferenz, Versammlung oder Tagung ihres Sektors verbundenen Ausgaben, ausser im Falle regionaler Funkkonferenzen.
-
 477
-
-(2) Ein Sektormitglied, das auf den in Nummer 237 dieser Konvention
-erwähnten Listen steht, beteiligt sich nach den Nummern 480 und
-480A an den Ausgaben des Sektors.
 
 478
 und
 479
 
+(2) Ein Sektormitglied, das auf den in Nummer 237 dieser Konvention
+erwähnten Listen steht, beteiligt sich nach den Nummern 480 und
+480A an den Ausgaben des Sektors.
 Aufgehoben
 
 480
@@ -3099,14 +3038,8 @@ werden nach Nummer 474 verzinst.
 an den Ausgaben der Union, so sollte der Sektor, für den der Beitrag
 gezahlt wird, angegeben werden.
 
-46
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
 481–
 483
-
-0.784.021
 
 Aufgehoben
 
@@ -3120,10 +3053,10 @@ Dienste Kostendeckung erreicht werden soll.
 
 485
 
-6. Die Union unterhält einen Reservefonds als Betriebskapital, der es
-ermöglicht, die unerlässlichen Ausgaben zu decken und ausreichende Bargeldreserven zu halten, damit die Aufnahme von Darlehen möglichst vermieden wird. Der Rat setzt jährlich den Betrag des Reservefonds entsprechend dem voraussichtlichen Bedarf fest. Am Ende jedes Budgetzeitraums
-von zwei Jahren werden alle Budgetmittel, die nicht ausgegeben oder investiert worden sind, im Reservefonds angelegt. Weitere Einzelheiten über
-diesen Reservefonds sind in den Finanzvorschriften enthalten.
+6. Die Union unterhält einen Reservefonds als Betriebskapital, der es ermöglicht, die unerlässlichen Ausgaben zu decken und ausreichende Bargeldreserven zu halten, damit die Aufnahme von Darlehen möglichst vermieden
+wird. Der Rat setzt jährlich den Betrag des Reservefonds entsprechend dem
+voraussichtlichen Bedarf fest. Am Ende jedes Budgetzeitraums von zwei
+Jahren werden alle Budgetmittel, die nicht ausgegeben oder investiert worden sind, im Reservefonds angelegt. Weitere Einzelheiten über diesen Reservefonds sind in den Finanzvorschriften enthalten.
 
 486
 
@@ -3132,7 +3065,13 @@ geknüpften Bedingungen gegebenenfalls mit dem Zweck und den
 Programmen der Union sowie mit den Finanzvorschriften in Einklang stehen, wobei in den Finanzvorschriften besondere Bestimmungen über die Annahme und die Verwendung dieser freiwilligen
 Beiträge enthalten sein müssen.
 
+47
+
+0.784.021
+
 487
+
+Fernmeldeverkehr
 
 (2) Der Generalsekretär gibt dem Rat Rechenschaft über diese freiwilligen Beiträge im Finanzbericht und in einem Dokument, in dem kurz
 über die Herkunft und die vorgeschlagene Verwendung jedes einzelnen dieser Beiträge sowie über die getroffenen Massnahmen berichtet wird.
@@ -3144,22 +3083,15 @@ im finanziellen Bereich
 488
 
 1. Bevor die Konferenzen der Union Vorschläge annehmen oder Beschlüsse
-fassen, die finanzielle Auswirkungen haben, berücksichtigen sie alle Budgetansätze der Union, um sicherzustellen, dass diese Vorschläge oder
-Beschlüsse keine Ausgaben nach sich ziehen, welche die Mittel übersteigen,
+fassen, die finanzielle Auswirkungen haben, berücksichtigen sie alle Budgetansätze der Union, um sicherzustellen, dass diese Vorschläge oder Beschlüsse keine Ausgaben nach sich ziehen, welche die Mittel übersteigen,
 die der Rat genehmigen darf.
 
 489
 
 2. Beschlüsse einer Konferenz werden dann nicht wirksam, wenn sie unmittelbar oder mittelbar dazu führen, dass die Ausgaben höher sind als die
 Mittel, die der Rat genehmigen darf.
-
-47
-
-0.784.021
-
-Fernmeldeverkehr
-
 Art. 35
+
 490
 491
 
@@ -3176,8 +3108,7 @@ zusätzlichen Kosten von den Mitgliedstaaten getragen werden,
 die diesen Antrag gestellt oder unterstützt haben;
 b) wenn eine Delegation bei Konferenzen oder Tagungen der Union, nach entsprechender Unterrichtung des Generalsekretärs
 oder des Direktors des betreffenden Büros, auf eigene Kosten
-für die mündliche Übersetzung aus ihrer eigenen Sprache in
-irgendeine der in der einschlägigen Bestimmung des Artikels 29
+für die mündliche Übersetzung aus ihrer eigenen Sprache in irgendeine der in der einschlägigen Bestimmung des Artikels 29
 der Konstitution angegebenen Sprachen sorgt.
 
 493
@@ -3188,13 +3119,17 @@ der Union die entstehenden Kosten ordnungsgemäss erstatten.
 
 494
 
-(3) In dem in Nummer 492 vorgesehenen Fall kann die betreffende
-Delegation ausserdem, wenn sie es wünscht, auf eigene Kosten für
-die mündliche Übersetzung aus einer der in der einschlägigen
-Bestimmung des Artikels 29 der Konstitution angegebenen Sprachen
-in ihre eigene Sprache sorgen.
+(3) In dem in Nummer 492 vorgesehenen Fall kann die betreffende Delegation ausserdem, wenn sie es wünscht, auf eigene Kosten für die
+mündliche Übersetzung aus einer der in der einschlägigen Bestimmung des Artikels 29 der Konstitution angegebenen Sprachen in ihre
+eigene Sprache sorgen.
+
+48
+
+Internationale Fernmeldeunion. Änderung der Konvention
 
 495
+
+0.784.021
 
 2. Alle in den einschlägigen Bestimmungen des Artikels 29 der Konstitution
 erwähnten Dokumente dürfen in einer anderen als den dort vorgesehenen
@@ -3207,18 +3142,11 @@ der Fernmeldedienste
 Art. 36
 496
 
-48
-
 Gebühren und Gebührenfreiheit
 
 Die Bestimmungen über die Fernmeldegebühren und die verschiedenen
 Fälle, in denen Gebührenfreiheit gewährt wird, sind in den Vollzugsordnungen niedergelegt.
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
 Art. 37
-
-0.784.021
 
 Aufstellung und Begleichung von Rechnungen
 
@@ -3258,7 +3186,13 @@ oder der Goldfranken
 verwendet, wie sie in den Vollzugsordnungen näher bestimmt sind. Die
 Durchführungsbestimmungen sind in Anhang 1 der Vollzugsordnung für
 internationale Fernmeldedienste enthalten.
+49
+
+0.784.021
+
 Art. 39
+
+Fernmeldeverkehr
 
 Gegenseitiger Verkehr
 
@@ -3281,15 +3215,6 @@ Zweck eine Verhinderung des gegenseitigen Verkehrs ist.
 einem eingeschränkten internationalen Fernmeldedienst zugeordnet werden,
 wenn der Zweck dieses Dienstes oder andere von dem benutzten System
 unabhängige Umstände es verlangen.
-49
-
-0.784.021
-
-Art. 40
-
-Fernmeldeverkehr
-
-Geheime Sprache
 
 504
 
@@ -3310,6 +3235,10 @@ in geheimer Sprache für ihr eigenes Hoheitsgebiet nicht zulassen, müssen
 solche Telegramme im Durchgang zulassen, es sei denn, der Dienst wäre
 nach Artikel 35 der Konstitution eingestellt worden.
 
+Art. 40
+
+Geheime Sprache
+
 Kapitel VI
 Schiedsgerichtsbarkeit und Änderung der Konvention
 Art. 41
@@ -3328,9 +3257,19 @@ Verfahren ein, indem sie dies der anderen Partei mitteilt.
 Schiedsrichteramt Personen, Verwaltungen oder Regierungen zu übertragen
 ist. Das Schiedsrichteramt wird Regierungen übertragen, wenn sich die
 Parteien nicht binnen eines Monats, von dem Tag an gerechnet, an dem die
+
+6
+
+50
+
+SR 0.784.01
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 Absicht, ein Schiedsgericht in Anspruch zu nehmen, mitgeteilt worden ist,
 über diesen Punkt geeinigt haben.
-
 509
 
 3. Wenn das Schiedsrichteramt Personen übertragen wird, dürfen die
@@ -3347,16 +3286,6 @@ Regierungen übertragen wird, müssen diese unter den Mitgliedstaaten ausgewähl
 5. Jede der beiden streitenden Parteien benennt einen Schiedsrichter binnen
 drei Monaten nach Eingang der Mitteilung darüber, dass die Absicht besteht,
 ein Schiedsgericht in Anspruch zu nehmen.
-
-6
-
-50
-
-SR 0.784.01
-
-Internationale Fernmeldeunion - Änderung der Konvention
-
-0.784.021
 
 512
 
@@ -3400,11 +3329,20 @@ für die streitenden Parteien. Wenn das Schiedsgericht aus mehreren Schiedsricht
 Einberufung des Schiedsgerichts entstanden sind. Die nicht von den Parteien
 selbst verursachten Kosten des Schiedsgerichtsverfahrens werden gleichmässig auf die streitenden Parteien verteilt.
 
+51
+
+0.784.021
+
 518
+
+Fernmeldeverkehr
 
 12. Die Union erteilt alle den Streitfall betreffenden Auskünfte, welche der
 oder die Schiedsrichter etwa benötigen. Wenn die streitenden Parteien dies
 vereinbaren, wird die Entscheidung des Schiedsrichters oder der Schiedsrichter dem Generalsekretär für künftige Referenzzwecke mitgeteilt.
+Art. 42
+
+Bestimmungen zur Änderung dieser Konvention
 
 519
 
@@ -3415,16 +3353,6 @@ der Regierungsbevollmächtigten festgelegten Zeitpunkt eingehen. Der
 Generalsekretär übermittelt einen solchen Vorschlag allen Mitgliedstaaten so
 bald wie möglich, jedoch spätestens sechs Monate vor dem letztgenannten
 Zeitpunkt.
-
-Art. 42
-
-Bestimmungen zur Änderung dieser Konvention
-
-51
-
-0.784.021
-
-Fernmeldeverkehr
 
 520
 
@@ -3468,6 +3396,12 @@ ist, damit eine Änderung der Konstitution richtig durchgeführt werden kann.
 In diesem Fall tritt die Änderung der Konvention nicht vor dem Inkrafttreten
 der Änderung der Konstitution in Kraft.
 
+52
+
+Internationale Fernmeldeunion. Änderung der Konvention
+
+0.784.021
+
 526
 
 8. Der Generalsekretär notifiziert allen Mitgliedstaaten die Hinterlegung
@@ -3486,13 +3420,14 @@ der Konstitution gilt auch für jede Änderungsurkunde.
 
 7
 
-52
-
 SR 0.120
 
-Internationale Fernmeldeunion - Änderung der Konvention
+53
 
 0.784.021
+
+Fernmeldeverkehr
+
 Anlage
 
 Definition einiger in dieser Konvention und in den
@@ -3509,9 +3444,7 @@ der Regierung oder der Verwaltung ihres Landes oder
 
 b)
 
-einem Gremium oder einer Organisation, das bzw. die nach den
-Bestimmungen des Artikels 19 dieser Konvention zugelassen ist;
-oder
+einem Gremium oder einer Organisation, das bzw. die nach den Bestimmungen des Artikels 19 dieser Konvention zugelassen ist; oder
 
 c)
 
@@ -3553,25 +3486,24 @@ Wissenschaftliche Institution oder industrielles Unternehmen: Jede Institution o
 Stelle ist und sich mit der Untersuchung von Fernmeldeproblemen und der
 Planung oder Herstellung von Einrichtungen für Fernmeldedienste beschäftigt.
 
-53
+1005
+
+Funkverkehr: Fernmeldeverkehr mit Hilfe von Funkwellen.
+
+54
+
+Internationale Fernmeldeunion. Änderung der Konvention
 
 0.784.021
 
-1005
-
-Fernmeldeverkehr
-
-Funkverkehr: Fernmeldeverkehr mit Hilfe von Funkwellen.
 Anmerkung 1: Vereinbarungsgemäss sind Funkwellen elektromagnetische Wellen,
 deren Frequenzen unterhalb 3000 GHz liegen und die sich ohne künstliche Führung
 im freien Raum ausbreiten.
-Anmerkung 2: Für die Zwecke der Nummern 149−154 dieser Konvention umfasst der
+Anmerkung 2: Für die Zwecke der Nummern 149154 dieser Konvention umfasst der
 Begriff «Funkverkehr» auch den Fernmeldeverkehr, der mit Hilfe von elektromagnetischen Wellen abgewickelt wird, deren Frequenzen oberhalb 3000 GHz liegen und die
 sich ohne künstliche Führung im freien Raum ausbreiten
 
 1006
-
-54
 
 Dienstfernmeldeverbindung: Fernmeldeverbindung, die sich auf die internationalen öffentlichen Fernmeldedienste bezieht und hergestellt wird zwischen:
 –
@@ -3584,15 +3516,16 @@ anerkannten Betriebsunternehmen;
 
 –
 
-dem Präsidenten des Rates, dem Generalsekretär, dem Vizegeneralsekretär, den Direktoren der Büros, den Mitgliedern des Funkregulierungsausschusses oder sonstigen Vertretern oder beauftragten
-Beamten der Union einschliesslich derjenigen, die einen offiziellen
+dem Präsidenten des Rates, dem Generalsekretär, dem Vizegeneralsekretär, den Direktoren der Büros, den Mitgliedern des Funkregulierungsausschusses oder sonstigen Vertretern oder beauftragten Beamten der Union einschliesslich derjenigen, die einen offiziellen
 Auftrag der Union im Aussendienst erfüllen.
+
+55
 
 0.784.021
 
-Internationale Fernmeldeunion - Änderung der Konvention
+Fernmeldeverkehr
 
-Geltungsbereich am 10. Januar 20088
+Geltungsbereich am 30. April 20108
 Vertragsstaaten
 
 Ratifikation
@@ -3609,23 +3542,29 @@ Australien
 Bahrain*
 Belarus
 Botsuana
+Brasilien
 Bulgarien
 Dänemark
 Deutschland
 Ecuador
 Estland
 Finnland*
+Frankreich
 Gabun
 Indonesien*
 Irak
+Iran
 Japan
 Kambodscha
 Kanada*
 Katar
 Kiribati
+Kongo (Kinshasa)
 Korea (Süd-)
 Kuwait
 Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein*
 Litauen
@@ -3634,12 +3573,6 @@ Malaysia
 Malta
 Mexiko*
 Moldau
-Monaco
-Montenegro
-Neuseeland
-Oman
-Österreich*
-Pakistan
 
 5. November 2006
 8. Juli
@@ -3655,6 +3588,8 @@ Pakistan
 9. August
 2006
 14. November 2006
+10. Februar
+2010
 3. August
 2004
 20. Juni
@@ -3666,12 +3601,16 @@ Pakistan
 2005
 19. Oktober
 2004
+23. April
+2008
 21. Juli
 2004
 3. Februar
 2005
 8. Februar
 2006 B
+22. Juni
+2009
 2. Juli
 2004
 18. Dezember 2003
@@ -3680,10 +3619,16 @@ Pakistan
 22. Dezember 2004
 10. Januar
 2007 B
+25. März
+2009 B
 5. Mai
 2004
 10. September 2007
 25. November 2005
+3. März
+2009 B
+8. Oktober
+2008 B
 10. Juli
 2007
 13. April
@@ -3697,18 +3642,6 @@ Pakistan
 18. Oktober
 2005
 15. September 2004
-29. Juli
-2004 B
-21. Juli
-2006 B
-20. Juni
-2006
-25. Oktober
-2004
-27. Januar
-2006
-10. Januar
-2007
 
 5. November 2006
 8. Juli
@@ -3724,6 +3657,8 @@ Pakistan
 9. August
 2006
 14. November 2006
+10. Februar
+2010
 3. August
 2004
 1. Januar
@@ -3735,12 +3670,16 @@ Pakistan
 2005
 19. Oktober
 2004
+23. April
+2008
 21. Juli
 2004
 3. Februar
 2005
 8. Februar
 2006
+22. Juni
+2009
 2. Juli
 2004
 1. Januar
@@ -3750,10 +3689,16 @@ Pakistan
 22. Dezember 2004
 10. Januar
 2007
+25. März
+2009
 5. Mai
 2004
 10. September 2007
 24. November 2005
+3. März
+2009
+8. Oktober
+2008
 10. Juli
 2007
 13. April
@@ -3767,29 +3712,17 @@ Pakistan
 18. Oktober
 2005
 15. September 2004
-29. Juli
-2004
-21. Juli
-2006
-20. Juni
-2006
-25. Oktober
-2004
-27. Januar
-2006
-10. Januar
-2007
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+56
 
-55
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.784.021
 
-Fernmeldeverkehr
+Internationale Fernmeldeunion. Änderung der Konvention
 
 Vertragsstaaten
 
@@ -3798,9 +3731,21 @@ Beitritt (B)
 
 Inkrafttreten
 
+Monaco
+Montenegro
+Myanmar
+Neuseeland
+Niederlande*
+Aruba*
+Niederländische Antillen*
+Oman
+Österreich*
+Pakistan
 Panama
+Paraguay
 Peru
 Ruanda
+Rumänien*
 San Marino
 Saudi-Arabien*
 Schweden
@@ -3812,20 +3757,45 @@ Somalia
 Spanien*
 St. Kitts und Nevis
 Südafrika
+Sudan
 Syrien
 Trinidad und Tobago
 Tschechische Republik
 Türkei
 Usbekistan
+Vatikanstadt
 Vereinigte Arabische Emirate
+Vereinigte Staaten*
 Vietnam
+Zypern
 
+29. Juli
+2004 B
+21. Juli
+2006 B
+25. März
+2009
+20. Juni
+2006
+21. November 2008
+21. November 2008
+21. November 2008
+25. Oktober
+2004
+27. Januar
+2006
+10. Januar
+2007
 27. August
 2004
+9. Januar
+2009
 18. Oktober
 2006
 5. Oktober
 2006
+17. Juli
+2008
 14. Februar
 2006
 20. September 2005
@@ -3845,6 +3815,8 @@ Vietnam
 2006 B
 18. Oktober
 2006
+23. Juni
+2006
 14. Februar
 2007
 16. Februar
@@ -3854,16 +3826,43 @@ Vietnam
 2006
 19. Januar
 2007 B
+22. Juli
+2009
 6. Januar
 2005
+16. Januar
+2009
 12. November 2003
+30. Mai
+2008
 
+29. Juli
+2004
+21. Juli
+2006
+25. März
+2009
+20. Juni
+2006
+21. November 2008
+21. November 2008
+21. November 2008
+25. Oktober
+2004
+27. Januar
+2006
+10. Januar
+2007
 27. August
 2004
+9. Januar
+2009
 18. Oktober
 2006
 5. Oktober
 2006
+17. Juli
+2008
 14. Februar
 2006
 20. September 2005
@@ -3884,6 +3883,8 @@ Vietnam
 2006
 18. Oktober
 2006
+23. Juni
+2006
 14. Februar
 2007
 16. Februar
@@ -3894,18 +3895,30 @@ Vietnam
 2006
 19. Januar
 2007
+22. Juli
+2009
 6. Januar
 2005
+16. Januar
+2009
 1. Januar
 2004
+30. Mai
+2008
 
 *
 
-56
-
-Vorbehalte und Erklärungen.
+Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen zum Abschluss der Zusätzlichen Konferenz der
 Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der
-Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen
-und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen und
+englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
+Bern, bezogen werden.
+
+57
+
+0.784.021
+
+58
+
+Fernmeldeverkehr
