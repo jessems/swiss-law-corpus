@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "180.41"
 title: "LOI sur la Communauté israélite de Lausanne et du Canton de Vaud"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9d223fec-6cf1-4cc1-9c35-94f3711626c1/html"
+version: "2010-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/180.41?id=5fbcab07-bdbd-43c6-9395-671a9c6d6351"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24155"
 format: "portal-html"
 ---
@@ -51,21 +51,17 @@ décrète
 
 ###### Art. 6 Contrôle des habitants[^5]
 
-<sup>1</sup> Sur demande de la CILV, le contrôle des habitants concerné communique l'arrivée ou le départ de toute personne ayant déclaré appartenir à la religion israélite et autorisant la communication de ces données.
+<sup>1</sup> La CILV reçoit des contrôles des habitants des communes ou du Registre cantonal des personnes, des extractions de données des personnes ayant déclaré appartenir à la religion israélite, et autorisant la transmission de ces données, conformément aux modalités prévues par la loi vaudoise d'application de la loi fédérale sur l'harmonisation des registres[^6] et la loi sur le contrôle des habitants[^7] .
 
-<sup>2</sup> Cette transmission est limitée aux informations suivantes :
+<sup>2</sup> …
 
-- nom, prénom, date de naissance, état civil et adresse des adultes, filiation ;
-- nationalité et origine ;
-- nom, prénom, sexe, date de naissance des enfants.
+<sup>3</sup> …
 
-<sup>3</sup> Ces données sont destinées uniquement aux fichiers de la CILV et ne sauraient être utilisées à d'autres fins. La loi sur le contrôle des habitants est réservée.
-
-<sup>4</sup> La législation sur les fichiers informatiques et la protection des données personnelles est également réservée.
+<sup>4</sup> La CILV est tenue de mettre régulièrement ses fichiers en conformité avec les données qui lui sont communiquées selon l'alinéa 1 ci-dessus.
 
 ###### Art. 7 Fichiers informatiques
 
-<sup>1</sup> La CILV peut exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^6] est applicable par analogie.
+<sup>1</sup> La CILV peut exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^8] est applicable par analogie.
 
 ###### Art. 8 Consultation
 
@@ -108,7 +104,7 @@ décrète
 
 <sup>1</sup> L'avertissement à la communauté contient la menace du retrait d'une ou de plusieurs prérogatives.
 
-<sup>2</sup> Le règlement[^7] précise les modalités et la procédure.
+<sup>2</sup> Le règlement[^9] précise les modalités et la procédure.
 
 ###### Art. 16 Retrait de prérogatives
 
@@ -118,7 +114,7 @@ décrète
 
 ###### Art. 17 Mise à jour des statuts
 
-<sup>1</sup> La CILV devra adapter ses statuts à la loi sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses[^8] reconnues d'ici au 30 juin 2007.
+<sup>1</sup> La CILV devra adapter ses statuts à la loi sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses[^10] reconnues d'ici au 30 juin 2007.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -133,8 +129,8 @@ décrète
 [^3]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
 [^4]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^5]: Historique: Modif. 1 du 02.02.2010 (Modification Al. 1,4; entrée en vigueur au 01.05.2010; Abrogation Al. 2,3; entrée en vigueur au 01.05.2010)
-[^6]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^7]: Pas encore adopté par le Conseil d'Etat
-[^8]: Loi du 09.01.2007 sur la reconnaissance des communautés religieuses et sur les relations entre l’Etat et les communautés religieuses reconnues d’intérêt public (BLV 180.51)
-[^9]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
-[^10]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^6]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^7]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^8]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^9]: Pas encore adopté par le Conseil d'Etat
+[^10]: Loi du 09.01.2007 sur la reconnaissance des communautés religieuses et sur les relations entre l’Etat et les communautés religieuses reconnues d’intérêt public (BLV 180.51)
