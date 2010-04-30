@@ -1,280 +1,525 @@
 ---
 jurisdiction: "NW"
 number: "641.1"
-title: "Gesetz über das Energiewesen"
+title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65023/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "pdf"
 ---
 
-641.1 Gesetz über das Energiewesen (Energiegesetz)
-vom 28. April 1996 1
-Die Aktivbürger von Nidwalden,
-gestützt auf Art. 21, 30 und 50 der Kantonsverfassung,
-beschliessen:
+641.1 Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer
+Energien (Kantonales Energiegesetz, kEnG)
+vom 16. Dezember 2009 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 21 und 60 der Kantonsverfassung, in Ausführung von Art. 6, 9, 15 und 19 des eidgenössischen
+Energiegesetzes vom 26. Juni 1998 (EnG) 2 ,
+beschliesst:
 I.
 
-ALLGEMEINE BESTIMMUNGEN
+ALLGEMEINE BESTIMMUNG
 
 Art. 1
 
 Zweck
 
-1 Dieses Gesetz bezweckt eine sparsame, wirtschaftliche und umweltgerechte Energieverwendung und ergänzt das
-Bundesrecht.
-2 Es fördert die Sicherung der Energieversorgung und die Nutzung der einheimischen und erneuerbaren Energien im
-Rahmen der vorhandenen natürlichen Ressourcen.
+Dieses Gesetz:
+1.
 
-Art. 2
+legt die Grundlagen für eine kantonale Energiepolitik fest;
 
-Begriffe
+2.
 
-Die Begriffe werden im Sinne des Bundesrechtes verwendet.
+schafft günstige Rahmenbedingungen für eine sparsame und rationelle Energienutzung sowie die Nutzung
+erneuerbarer Energien;
+
+3.
+
+fördert die Sicherstellung einer umweltverträglichen Energieversorgung;
+
+4.
+
+dient dem Vollzug der Energiegesetzgebung des Bundes.
+
 II.
 
 ORGANISATION
 
-Art. 3
+Art. 2
 
 Regierungsrat
 
-Der Regierungsrat ist zuständig für:
-1.
+1 Der Regierungsrat legt die kantonale Energiepolitik fest und koordiniert sie mit der Energiepolitik des Bundes.
+2 Er bezeichnet durch Verordnung die Vollzugsorgane und legt deren Zuständigkeiten und Aufgaben fest.
 
-die Festlegung der kantonalen Energiepolitik sowie deren Koordination mit der Energiepolitik des Bundes;
-
-2.
-
-die Genehmigung eines Programms zur Förderung der sparsamen und rationellen Energienutzung sowie der
-Nutzung von erneuerbaren Energien und Abwärme;
-
-3.
-
-die Festsetzung der Anschlussbedingungen gemäss Art. 13 Abs. 3.
-
-Art. 4
+Art. 3
 
 Direktion
 
-Der zuständigen Direktion obliegt die Aufsicht über die Energiefachstelle sowie die Erfüllung der weiteren ihr durch die
-Gesetzgebung zugewiesenen Aufgaben.
-Art. 5
+Die Direktion erfüllt die ihr durch die Gesetzgebung zugewiesenen Aufgaben.
+Art. 4
 
 Energiefachstelle
 
 1 Der Kanton führt eine Energiefachstelle.
-2 Die Energiefachstelle berät Private und Behörden über die Möglichkeiten einer sparsamen und rationellen
-Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen und erfüllt die weiteren ihr durch
-die Gesetzgebung zugewiesenen Aufgaben. Sie kann zu diesem Zweck gemäss den Weisungen der zuständigen
-Direktion private Fachleute zur Mitarbeit beiziehen.
+2 Die Energiefachstelle berät Private und öffentlich-rechtliche Körperschaften über die Möglichkeiten einer sparsamen
+und rationellen Energienutzung, über die Nutzung erneuerbarer Energien sowie über Vollzugsfragen.
 
-Art. 6
+Art. 5
 
 Gemeinderat
 
-1 Dem Gemeinderat obliegt der Vollzug der Energiebestimmungen, soweit nicht eine andere Instanz zuständig ist; der
-Vollzug erfolgt in der Regel im Rahmen des Baubewilligungsverfahrens.
-2 Der Gemeinderat ist insbesondere zuständig für die Anordnung von Massnahmen gemäss Art. 7 und Bewilligungen
-gemäss Art. 10 Abs. 1.
+Der Gemeinderat vollzieht die Energiegesetzgebung, soweit die Gesetzgebung dafür keine andere Instanz bezeichnet.
+Art. 6
 
-III.
+Übertragung von Vollzugsaufgaben an Private
 
-ENERGIESPARMASSNAHMEN
+1 Die Vollzugsbehörden können für die Prüfung der Erfüllung sowie die Kontrolle der Einhaltung der energierechtlichen
+Vorschriften aussenstehende Fachleute beiziehen.
+2 Sie schliessen mit den zum Vollzug beigezogenen Privaten Leistungsaufträge ab und überprüfen periodisch deren
+Tätigkeit.
+3 Die Namen und Adressen der zum Vollzug beigezogenen Dritten sind von den Behörden periodisch zu
+veröffentlichen.
 
 Art. 7
 
-Gebäude
+Interkantonale Vereinbarungen
 
-1 Gebäude, die geheizt oder gekühlt werden, sind gemäss dem Stand der Energietechnik zu erstellen und ihre Anlagen
-sind derart zu betreiben und zu unterhalten, dass der Wärme- und Kältebedarf sowie die Emissionen von Schadstoffen
-möglichst gering sind.
-2 Bei bestehenden Gebäuden und haustechnischen Anlagen sind diejenigen Teile den Anforderungen von Abs. 1
-anzupassen, die wesentlich geändert, umgenutzt oder erneuert werden.
-3 Massnahmen können nur soweit angeordnet werden, als sie technisch und betrieblich möglich und wirtschaftlich
-tragbar sind. Überwiegende öffentliche Interessen sind zu wahren.
+Der Regierungsrat kann mit anderen Kantonen die gemeinsame Erfüllung oder die Übertragung von Vollzugsaufgaben
+gemäss Art. 6 vereinbaren.
+III.
+
+ENERGIESPARMASSNAHMEN BEI BAUTEN UND ANLAGEN
+
+A.
+
+Allgemein
 
 Art. 8
 
-Bauten und Anlagen öffentlichrechtlicher Körperschaften
+Grundsatz
 
-Die Vollzugsorgane der öffentlichrechtlichen Körperschaften fördern die sparsame, wirtschaftliche und umweltgerechte
-Verwendung von Energie in ihren Bauten und Anlagen.
+1 Bauten und Anlagen sowie damit zusammenhängende Ausstattungen und Ausrüstungen sind so zu planen,
+auszuführen und zu betreiben, dass die Energie sparsam und rationell genutzt wird.
+2 Der Gebäudeenergieausweis der Kantone (GEAK) gilt als offizieller Ausweis des Kantons. Der Ausweis ist für die
+Hauseigentümer freiwillig.
+
 Art. 9
 
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+Bauten und Anlagen öffentlich-rechtlicher Körperschaften
 
-1 Zentral beheizte Neubauten mit mindestens fünf Wärmebezügern sind mit den nötigen Geräten zur Erfassung des
-Wärmeverbrauchs (Heizenergie und Warmwasser) auszurüsten.
-2 Der Landrat kann dies auf dem Verordnungsweg auch für bestehende Bauten mit mindestens fünf Wärmebezügern
-vorschreiben, soweit es technisch möglich und wirtschaftlich tragbar ist.
-3 Wo Erfassungsgeräte installiert sind, müssen die Kosten des Wärmeverbrauchs überwiegend nach dem
-tatsächlichen Verbrauch abgerechnet werden.
-
+Die öffentlich-rechtlichen Körperschaften fördern die sparsame, wirtschaftliche und umweltgerechte Verwendung von
+Energie in ihren Bauten und Anlagen.
 Art. 10
 
-Bewilligungspflicht
+Stand der Technik
 
-1 Beheizte Freiluft- und Hallenbäder bedürfen einer Bewilligung durch den Gemeinderat.
-2 Ortsfeste elektrische Widerstandsheizungen sowie weitere gemäss Bundesrecht bewilligungspflichtige Anlagen
-bedürfen einer Bewilligung durch die Energiefachstelle.
-3 Der Landrat kann bestimmte Anlagetypen von der Bewilligungspflicht gemäss Abs. 1 und 2 befreien.
+1 Die energierelevanten Massnahmen sind nach dem Stand der Technik zu planen und auszuführen.
+2 Der Regierungsrat kann Normen und Empfehlungen anerkannter Fachorganisationen verbindlich erklären.
 
 Art. 11
 
-Förderungsbeiträge
+Geltungsbereich, Energienachweis
 
-Der Kanton kann Projekte zur Förderung und Sicherstellung der Energieversorgung, insbesondere solche alternativer
-oder innovativer Natur, im Rahmen des Voranschlages unterstützen.
-IV.
-
-LEITUNGSGEBUNDENE ENERGIE
-
-Art. 12
-
-Verteilung
-
-Die Verteilung leitungsgebundener Energie richtet sich nach den Bestimmungen der kantonalen Gesetzgebung 2 .
-Art. 13
-
-Übernahme von Energie
-
-1 Die Unternehmen der Energieversorgung sind zur Abnahme der von Eigenproduzenten umweltverträglich erzeugten
-Energie verpflichtet, sofern diese in einer für das Netz geeigneten Form angeboten wird.
-2 Die Anschlussbedingungen richten sich nach Bundesrecht.
-3 Können sich Unternehmungen der Energieversorgung und Eigenproduzenten über die Anschlussbedingungen nicht
-einigen, setzt der Regierungsrat diese fest.
-
-V.
-
-RECHTSSCHUTZ
-
-Art. 14
-
-Verfügungen der Energiefachstelle
-
-1 Gegen Verfügungen der Energiefachstelle kann binnen 20 Tagen nach erfolgter Zustellung bei der zuständigen
-Direktion Beschwerde erhoben werden.
-2 Entscheide der zuständigen Direktion können gemäss den Bestimmungen der Verwaltungsrechtspflegeverordnung
-
-3 beim Verwaltungsgericht mit Beschwerde angefochten werden.
-
-Art. 15
-
-Verfügungen und Entscheide des Regierungsrates
-
-Die Verfügungen und Entscheide des Regierungsrates können gemäss den Bestimmungen der
-Verwaltungsrechtspflegeverordnung beim Verwaltungsgericht mit Beschwerde angefochten werden.
-VI.
-
-VOLLZUG
-
-Art. 16
-
-Vollzug
-
-1 Der Landrat erlässt eine Vollziehungsverordnung.
-2 Er bestimmt insbesondere:
+1 Die Anforderungen gemäss Art. 13 – 22 sind einzuhalten bei:
 
 1.
 
-den Geltungsbereich der energietechnischen Anforderungen an Bauten und Anlagen;
+Neubauten, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
 
 2.
 
-die Anforderungen an technische Anlagen für den Wärmehaushalt in Berücksichtigung der Normen und
+Umbauten und Umnutzungen von bestehenden Bauten, welche beheizt, belüftet, gekühlt oder befeuchtet werden;
 
-Empfehlungen der Fachverbände;
 3.
 
-die Anforderungen an Projekte für die Zusprechung von Förderungsbeiträgen;
+Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und
+Raumluft;
 
 4.
 
-die Bewilligungsverfahren und die Voraussetzungen für die Erteilung von Bewilligungen gemäss diesem Gesetz;
+Erneuerung, Umbau oder Änderung haustechnischer Anlagen.
+2 Für energierelevante Massnahmen gemäss Art. 13 – 22, die der Baubewilligungspflicht gemäss Baugesetz 3
+
+unterstehen, ist der Nachweis zu erbringen, dass die Vorschriften dieses Gesetzes eingehalten werden
+(Energienachweis).
+Art. 12
+
+Ausnahmen
+
+1 Die Bewilligungsbehörde kann Ausnahmen oder Erleichterungen von den in diesem Gesetz oder in den
+Ausführungsbestimmungen verlangten Anforderungen bewilligen, wenn:
+
+1.
+
+ausserordentliche Umstände vorliegen, namentlich Art, Zweckbestimmung oder Dauer der Bauten und Anlagen
+eine Abweichung nahelegt;
+
+2
+
+sonst eine unverhältnismässige Härte einträte; und
+
+3.
+
+dadurch keine überwiegenden öffentlichen Interessen verletzt werden.
+2 Die Ausnahmebewilligung kann mit Bedingungen und Auflagen verknüpft und befristet werden.
+
+B.
+
+Energierelevante Massnahmen
+
+Art. 13
+
+Wärmeschutz
+
+1 Die Anforderungen an den winterlichen und sommerlichen Wärmeschutz der Gebäudehülle sind einzuhalten.
+2 Der Regierungsrat legt die Anforderungen an den Wärmeschutz und die Befreiung und Erleichterungen davon fest.
+
+Art. 14
+
+Haustechnische Anlagen
+1. ortsfeste elektrische Widerstandsheizungen
+
+1 Die Neuinstallation ortsfester elektrischer Widerstandsheizungen zur Gebäudeheizung ist nicht zulässig.
+2 Der Ersatz von ortsfesten elektrischen Widerstandsheizungen mit Wasserverteilsystem durch eine ortsfeste
+elektrische Widerstandsheizung ist nicht zulässig.
+3 Notheizungen sind in begrenztem Umfang zulässig.
+
+Art. 15
+
+2. Abwärmenutzung
+
+Die im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen und industriellen
+Prozessen, ist zu nutzen, soweit dies technisch und betrieblich möglich und wirtschaftlich tragbar ist.
+Art. 16
+
+3. Anforderungen an weitere Anlagen
+
+Der Regierungsrat legt die Anforderungen fest an:
+1.
+
+Wärmeerzeugungsanlagen bei Neubauten sowie bei deren Ersatz;
+
+2.
+
+Wasserwärmer, Warmwasser- und Wärmespeicher;
+
+3.
+
+Wärmeverteilung und –abgabe;
+
+4.
+
+lüftungstechnische Anlagen;
 
 5.
 
-den Gebührentarif.
+Anlagen für Kühlung, Be- und Entfeuchtung.
 
 Art. 17
 
-Auskunftspflicht
+Heizungen im Freien
 
-Jede Person und die Organe der öffentlichrechtlichen Körperschaften sind verpflichtet, den Behörden die für den Vollzug
-dieses Gesetzes nötigen Auskünfte zu erteilen und die erforderlichen Abklärungen durchzuführen oder deren
-Durchführung zu dulden.
+1 Ortsfeste Heizungen im Freien sind mit erneuerbaren Energien oder nicht anders nutzbarer Abwärme zu betreiben.
+2 Ausnahmen können bewilligt werden, wenn:
+
+1.
+
+die Sicherheit von Personen und Sachen oder der Schutz technischer Einrichtungen den Betrieb einer
+Aussenheizung zwingend erfordert;
+
+2.
+
+bauliche, technische und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind; und
+
+3.
+
+die Aussenheizung mit einer temperatur- und feuchtigkeitsabhängigen Regelung ausgerüstet ist.
+
 Art. 18
+
+Beheizte Freiluftbäder
+
+Der Bau und die Sanierung beheizter Freiluftbäder mit einem Fassungsvermögen von mehr als 8 m3 sowie der Ersatz
+und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung ist nur zulässig, wenn sie
+ausschliesslich mit erneuerbaren Energien oder nicht anderweitig nutzbarer Abwärme betrieben werden.
+Art. 19
+
+Nichterneuerbare Energie bei Neubauten
+
+1 Neubauten sind so zu bauen und auszurüsten, dass höchstens 80 Prozent des zulässigen Wärmebedarfs für
+Heizung und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
+2 Der Regierungsrat legt die Berechnungsregeln für den zulässigen Wärmebedarf und die Ausnahmen des zulässigen
+Höchstanteils an nichterneuerbaren Energien fest.
+
+Art. 20
+
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+1 Mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizungen und Warmwasser
+auszurüsten sind:
+
+1.
+
+neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung mit mehr als vier Nutzeinheiten;
+
+2.
+
+bestehende Bauten mit zentraler Wärmeversorgung mit mehr als vier Nutzeinheiten bei einer Gesamterneuerung
+des Heizungs- oder des Warmwassersystems.
+
+2 Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den nötigen Geräten zur Erfassung des
+individuellen Wärmeverbrauchs für Heizung je Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die
+Gebäudehülle zu über 75 Prozent saniert wird.
+3 Der Regierungsrat regelt das Abrechnungsverfahren und die Ausnahmen von der Ausrüstungs- und
+Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer installierter Wärmeerzeugerleistung oder niedrigem
+spezifischem Energieverbrauch.
+
+Art. 21
+
+Wärmenutzung bei Elektrizitätserzeugungsanlagen
+
+1 Die Erstellung von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen ist nur zulässig, wenn die dabei
+entstehende Wärme fachgerecht und vollständig genutzt wird. Ausgenommen sind Anlagen, die keine Verbindung zum
+öffentlichen Elektrizitätsnetz haben.
+2 Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren gasförmigen Brennstoffen ist nur zulässig, wenn
+die im Betrieb entstehende Wärme fachgerecht und weitgehend genutzt wird. Diese Anforderung gilt nicht, wenn nur ein
+beschränkter Anteil nicht-landwirtschaftliches Grüngut verwertet wird sowie keine Verbindung zum öffentlichen
+Gasverteilnetz besteht und diese auch nicht mit verhältnismässigem Aufwand hergestellt werden kann.
+3 Die Erstellung von Elektrizitätserzeugungsanlagen mit erneuerbaren festen oder flüssigen Brennstoffen ist nur
+zulässig, wenn die dabei entstehende Wärme fachgerecht und weitgehend genutzt wird.
+
+4 Die Erstellung von Elektrizitätserzeugungsanlagen zur Notstromversorgung sowie für Probeläufe von höchstens 50
+Stunden je Jahr ist ohne Nutzung der im Betrieb entstehenden Wärme zulässig.
+
+Art. 22
+
+Grenzwert für den Elektrizitätsbedarf
+
+1 Bei Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche (EBF) von mehr als 1000 m2 sind die
+Grenzwerte für den jährlichen Elektrizitätsbedarf für Beleuchtung, Lüftung oder Lüftung/Klimatisierung einzuhalten.
+Davon ausgenommen sind Wohnbauten oder Teile davon.
+2 Der Regierungsrat legt die Grenzwerte fest.
+
+C.
+
+Grossverbraucher
+
+Art. 23
+
+Energieverbrauch, Zielvereinbarung
+
+1 Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5 GWh oder einem jährlichen
+Elektrizitätsverbrauch von mehr als 0.5 GWh können von der Direktion verpflichtet werden, ihren Energieverbrauch zu
+analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren. Ausgenommen sind
+Grossverbraucher, die sich im Rahmen von Zielvereinbarungen verpflichten, individuell oder in einer Gruppe die von der
+Direktion vorgegebenen Ziele für die Entwicklung des Energieverbrauchs einzuhalten.
+2 Grossverbraucher, die Zielvereinbarungen abschliessen, können für deren Dauer von der Einhaltung der Art. 14, 15,
+Art. 16 Ziff. 2–5, Art. 17–19 sowie Art. 21 und 22 entbunden werden. Die Direktion kann die Vereinbarung fristlos
+kündigen, wenn die Verbrauchsziele nicht eingehalten werden.
+
+D.
+
+Verfahren
+
+Art. 24
+
+Energienachweis im Baubewilligungsverfahren
+
+1 Der Energienachweis bildet eine Voraussetzung für die Erteilung der Baubewilligung. Er ist spätestens bis zum
+Baubeginn zu erbringen.
+2 Das Verfahren richtet sich nach den Bestimmungen der Baugesetzgebung 3 .
+
+Art. 25
 
 Gebühren
 
-Für die Erteilung von Bewilligungen wird eine Gebühr erhoben.
-Art. 19
+1 Die Gebühren richten sich nach den Bestimmungen der Baugesetzgebung 3 .
+2 Die Beratung und weitere Dienstleistungen der Energiefachstelle erfolgen grundsätzlich unentgeltlich.
+
+IV.
+
+FÖRDERMASSNAHMEN
+
+Art. 26
+
+Beratung, Weiterbildung
+
+Der Kanton unterstützt die Zielsetzung dieses Gesetzes, indem er insbesondere:
+1.
+
+die Bevölkerung über den umweltschonenden, sparsamen und rationellen Einsatz von Energie sowie über die
+Nutzung erneuerbarer Energien informiert und berät;
+
+2.
+
+mit den Gemeinden zusammenarbeitet;
+
+3.
+
+Bemühungen privater Organisationen fördern kann;
+
+4.
+
+die Weiterbildung in Energiefragen fördert.
+
+Art. 27
+
+Förderprogramm
+
+1 Der Kanton fördert Massnahmen zur sparsamen und rationellen Energienutzung sowie zur Nutzung
+umweltschonender, erneuerbarer Energien und Abwärme.
+2 Der Regierungsrat legt das kantonale Förderprogramm fest.
+
+Art. 28
+
+Förderbeiträge
+
+1 Der Kanton kann Förderbeiträge zusichern, wenn:
+
+1.
+
+der Beitrag der Förderung der Entwicklung oder der praktischen Anwendung von neuen, im Kanton noch wenig
+eingeführten Techniken, Produkten oder Verfahren dient;
+
+2.
+
+der Umfang an eingesparter Energie oder eingesetzter erneuerbarer Energien gross ist;
+
+3.
+
+Immissionen vermindert werden;
+
+4.
+
+ein allgemeines Interesse besteht.
+2 Die Zusicherung von Förderbeiträgen kann mit Bedingungen und Auflagen verbunden werden.
+
+3 Förderbeiträge sind zurückzuerstatten, wenn sie zu Unrecht bezogen wurden oder wichtige Bedingungen und
+Auflagen nicht eingehalten werden.
+
+Art. 29
+
+Wirksamkeitskontrolle
+
+1 Der Kanton führt zur Kontrolle der Wirksamkeit der Fördermassnahmen eine Statistik.
+2 Er kann bei den Empfängern von Beiträgen gemäss Art. 28 zu statistischen Zwecken die notwendigen Informationen
+zur Wirksamkeit der Massnahmen einfordern.
+
+V.
+
+RECHTSSCHUTZ, STRAFBESTIMMUNGEN
+
+Art. 30
+
+Beschwerde
+
+1 Gegen Verfügungen kann binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat Beschwerde erhoben
+werden.
+2 Gegen Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung beim
+Verwaltungsgericht Beschwerde erhoben werden.
+3 Im Rahmen eines Baubewilligungsverfahrens sind die Rechtsschutzbestimmungen der Baugesetzgebung 3
+
+anwendbar.
+Art. 31
 
 Strafbestimmungen
 
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf erlassene
-Ausführungsbestimmungen oder Verfügungen werden mit Busse 5 bestraft.
-2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40000.– erkannt werden.
-3 Versuch und Gehilfenschaft sind strafbar.
-4 Anstelle einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft sind die natürlichen Personen
+Vorschriften oder Verfügungen werden mit Busse bis zu Fr. 40‘000.– bestraft. Strafbar macht sich insbesondere, wer:
+
+1.
+
+bewilligungspflichtige Bauten oder Anlagen ohne Einholen des erforderlichen Energienachweises erstellt oder
+verändert;
+
+2.
+
+von den bewilligten Plänen abweicht;
+
+3.
+
+Auflagen und Bedingungen der Bewilligung verletzt.
+2 Versuch und Gehilfenschaft sind strafbar.
+
+3 Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen
 strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die
 juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
-5 Die Strafverfolgung verjährt nach drei Jahren.
+4 Die Strafverfolgung verjährt nach drei Jahren.
+5 Das Recht zur Ersatzvornahme bleibt vorbehalten.
 
-VII.
+Art. 32
+
+Anzeigepflicht
+
+Der Gemeinderat und die Energiefachstelle sind verpflichtet Strafanzeige einzureichen, wenn die Widerhandlung nicht
+geringfügig ist.
+VI.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
-Art. 20
+Art. 33
 
-Anpassung an das revidierte Bundesrecht
+Vollzug
 
-Der Landrat wird ermächtigt, Änderungen dieses Gesetzes vorzunehmen, die sich nach Inkrafttreten des neuen
-Energiegesetzes des Bundes zwingend ergeben.
-Art. 21
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
+Art. 34
 
-Anpassung bestehender Anlagen
+Aufhebung bisherigen Rechts
 
-1 Die Anpassung bestehender Anlagen und Gebäude richtet sich nach Bundesrecht.
-2 Soweit die Fristen nicht durch Bundesrecht festgelegt sind, haben die erforderlichen Anpassungen bis spätestens 31.
-Dezember 2001 zu erfolgen.
-3 Die Energiefachstelle kann in den bundesrechtlich vorgesehenen Fällen Fristerstreckungen und Ausnahmen
-bewilligen.
+Das Gesetz vom 28. April 1996 über das Energiewesen (Energiegesetz) 4 sowie die Vollziehungsverordnung zum
+Gesetz 23. Oktober 1996 über das Energiewesen vom (Energieverordnung) 5 werden aufgehoben.
+Art. 35
 
-Art. 22
+Hängige Verfahren
+
+1 Die beim Inkrafttreten dieses Gesetzes hängigen Bewilligungsverfahren sind nach dem bisherigen Recht zu
+entscheiden.
+
+2 Die beim Inkrafttreten dieses Gesetzes hängigen Rechtsmittelverfahren sind nach dem bisherigen Recht zu
+entscheiden.
+
+Art. 36
 
 Änderung des Baugesetzes
 
-Art. 50 Abs. 2 Ziff. 10 sowie Art. 183-192 des Gesetzes vom 24. April 1988 über die Raumplanung und das öffentliche
-Baurecht (Baugesetz) 4 werden aufgehoben.
-Art. 23
+Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz) 3 wird wie folgt
+geändert: …
+Art. 37
 
-Rechtskraft
+Änderung der Bauverordnung
 
-1 Dieses Gesetz tritt nach erfolgter Annahme durch die Aktivbürger und nach dem Inkrafttreten der zugehörigen
-Vollziehungsverordnung in Kraft.
-2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
+Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die Raumplanung und das öffentliche Baurecht
+(Bauverordnung) 6 wird wie folgt geändert: …
+Art. 38
+
+Inkrafttreten
+
+1 Dieses Gesetz unterliegt dem fakultativen Referendum.
+2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
 
 Endnoten
 1
 
-A 1996, 536; in Kraft seit 1. Januar 1997
+A 2009, 2237, A 2010, 739; Datum des Inkrafttretens: 1. Mai 2010
 
 2
 
-NG 642.1
+SR 730.0
 
 3
 
-NG 265.1
+NG 611.1
 
 4
 
-NG 611.1
+A 1996, 536; A 2006, 1705; A 2007, 5
 
 5
 
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+A 1996, 2061; A 1997, 51; A 2004, 811, 2035
+
+6
+
+NG 611.11
