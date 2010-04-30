@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/416.1-055.html"
+version: "2010-05-01"
+source: "https://zh.odat.ch/cc/416.1-069.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,12 +33,12 @@ Der Regierungsrat beschliesst:
 <sup>1</sup> Mündige Personen begründen einen stipendienrechtlichen Wohnsitz im Kanton, wenn sie nach abgeschlossener Erstausbildung während zweier Jahre
 
 - a. ununterbrochen im Kanton zivilrechtlichen Wohnsitz hatten,
-- b. dabei auf Grund eigener Erwerbstätigkeit finanziell unabhängig waren und
+- b. dabei aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren und
 - c. nicht in Ausbildung standen.
 
 <sup>2</sup> Einer Erstausbildung werden gleichgesetzt
 
-- a. die Absolvierung einer berufsbezogenen, nicht staatlich anerkannten Ausbildung mit anschliessender Erwerbstätigkeit im entsprechenden Berufsfeld ohne gleichzeitige Ausbildung von zusammen mindestens drei Jahren;
+- a. die Absolvierung einer berufsbezogenen, nicht staatlich anerkannten Ausbildung mit anschliessender Erwerbstätigkeit im entsprechenden Berufsfeld ohne gleichzeitige Ausbildung von zusammen mindestens drei Jahren,
 - b. eine vierjährige Erwerbstätigkeit nach erfüllter Schulpflicht ohne gleichzeitige Ausbildung.
 
 <sup>3</sup> Das Führen eines eigenen Haushalts mit Kindern und das Leisten von Militärdienst gelten als Erwerbstätigkeit.
@@ -76,8 +76,8 @@ Beiträge werden längstens bis zum Ende des Ausbildungsjahres ausgerichtet, in 
 
 <sup>1</sup> Für die Mittelschulbildung oder berufliche Grundbildung werden Beiträge ausgerichtet
 
-- a. an Schulen des Bundes, der Kantone oder Gemeinden oder an Schulen, denen das Gesetz einen Anspruch auf Staatsbeiträge für die betreffende Ausbildung einräumt;
-- b. an andern Schulen, sofern der von ihnen für die betreffende Ausbildung angebotene Ausbildungsabschluss vom Bund oder Kanton anerkannt ist;
+- a. an Schulen des Bundes, der Kantone oder Gemeinden oder an Schulen, denen das Gesetz einen Anspruch auf Staatsbeiträge für die betreffende Ausbildung einräumt,
+- b. an andern Schulen, sofern der von ihnen für die betreffende Ausbildung angebotene Ausbildungsabschluss vom Bund oder Kanton anerkannt ist,
 - c. im Rahmen von Berufslehren und anderen Formen betrieblicher Ausbildungen, die vom Bund oder einem Kanton geregelt und beaufsichtigt sind.
 
 <sup>2</sup> Personen in Ausbildung mit einem ersten ordentlichen Abschluss auf der Tertiärstufe haben keinen Anspruch auf Beiträge für die Mittelschulbildung oder berufliche Grundbildung.
@@ -102,7 +102,7 @@ Für die Mittelschulbildung oder berufliche Grundbildung im Ausland werden Beitr
 
 Für die Ausbildung auf der Tertiärstufe und die Weiterbildung werden Beiträge ausgerichtet an
 
-- a. Schulen des Bundes, der Kantone oder Gemeinden oder an Schulen, denen das Gesetz einen Anspruch auf Staatsbeiträge für die betreffende Ausbildung einräumt;
+- a. Schulen des Bundes, der Kantone oder Gemeinden oder an Schulen, denen das Gesetz einen Anspruch auf Staatsbeiträge für die betreffende Ausbildung einräumt,
 - b. anderen Schulen, sofern der von ihnen für die betreffende Ausbildung angebotene Ausbildungsabschluss vom Bund oder Kanton anerkannt ist.
 
 ###### § 12 b. Aus- und Weiterbildung im Ausland
@@ -139,8 +139,8 @@ Für die berufliche Weiterbildung auf der Tertiärstufe im Ausland werden Beitr�
 
 <sup>1</sup> Beiträge werden ausgerichtet
 
-- a. für ausbildungsspezifische Vorkurse, die für eine Ausbildung gemäss § 8 Abs. 1 lit. a oder c oder § 11 lit. a notwendig sind und an einer der dort genannten Schulen erfolgen;
-- b. an Erwachsene für das Nachholen des Sekundarschulabschlusses an einer Schule gemäss § 8 Abs. 1 lit. a;
+- a. für ausbildungsspezifische Vorkurse, die für eine Ausbildung gemäss § 8 Abs. 1 lit. a oder c oder § 11 lit. a notwendig sind und an einer der dort genannten Schulen erfolgen,
+- b. an Erwachsene für das Nachholen des Sekundarschulabschlusses an einer Schule gemäss § 8 Abs. 1 lit. a,
 - c. an Personen, die sich erst seit kurzer Zeit in der Schweiz aufhalten, für Kurse, die der schulischen oder beruflichen Integration dienen, sofern die Ausbildung an einer Schule gemäss § 8 Abs. 1 lit. a oder § 11 lit. a erfolgt.
 
 <sup>2</sup> Fehlt in Fällen gemäss Abs. 1 lit. c ein geeignetes Angebot, so können Beiträge für Kurse an andern Schulen ausgerichtet werden, sofern die Qualität der Ausbildung gewährleistet ist.
@@ -168,7 +168,7 @@ Beiträge werden ausgerichtet, wenn
 
 <sup>1</sup> Als erster ordentlicher Abschluss im Sinne von § 16 Abs. 2 des Bildungsgesetzes[^3] gelten:
 
-- a. das Lizenziat oder das reguläre Abschlussdiplom einer höheren Fachschule, einer Fachhochschule oder einer universitären Hochschule;
+- a. das Lizenziat oder das reguläre Abschlussdiplom einer höheren Fachschule, einer Fachhochschule oder einer universitären Hochschule,
 - b. der Master bei gestuften Ausbildungsgängen, die in einen Bachelor und einen Master aufgeteilt sind, wobei der Master auch in einem anderen Studienfach erworben werden kann als der Bachelor.
 
 <sup>2</sup> Führt eine Ausbildung nach dem Abschluss einer höheren Fachschule oder einem ersten Abschluss einer Fachhochschule direkt zum Master eines gestuften Ausbildungsganges, so gilt der Master als erster ordentlicher Abschluss.
@@ -264,13 +264,13 @@ Darlehen werden für höchstens drei Jahre ausgerichtet.
 
 ###### § 29 Massgebende Verhältnisse
 
-<sup>1</sup> Die anerkannten Ausgaben, Beiträge der Eltern und Ehepartner sowie die eigenen anrechenbaren Einnahmen werden auf Grund der Verhältnisse zu Beginn der Bemessungsperiode ermittelt. Vorbehalten bleiben Abs. 2, 3 und 4 sowie § 42 Abs. 2 und die §§ 56, 57, 59, 61 und 62 Abs. 3.
+<sup>1</sup> Die anerkannten Ausgaben, Beiträge der Eltern und Ehepartner sowie die eigenen anrechenbaren Einnahmen werden aufgrund der Verhältnisse zu Beginn der Bemessungsperiode ermittelt. Vorbehalten bleiben Abs. 2, 3 und 4 sowie § 42 Abs. 2 und die §§ 56, 57, 59, 61 und 62 Abs. 3.
 
 <sup>2</sup> Für die Berechnung des Elternbeitrages sind die definitiven elterlichen Steuerzahlen des Jahres, das dem Beginn der Bemessungsperiode vorangeht, massgebend. Für Bemessungsperioden, die vor dem 31. März beginnen, sind die Steuerzahlen des vorletzten Jahres massgebend.
 
 <sup>3</sup> Auf Antrag der gesuchstellenden Person können Änderungen berücksichtigt werden, wenn sie dauerhaft sind und aus ihnen ein um mindestens Fr. 2400 höherer Ausbildungsbeitrag resultiert.
 
-<sup>4</sup> Änderungen, die sich auf Grund des Alters der Person in Ausbildung ergeben, werden von Amtes wegen und unabhängig des Änderungsbetrages, der daraus resultiert, berücksichtigt. § 30 bleibt vorbehalten.
+<sup>4</sup> Änderungen, die sich aufgrund des Alters der Person in Ausbildung ergeben, werden von Amtes wegen und unabhängig des Änderungsbetrages, der daraus resultiert, berücksichtigt. § 30 bleibt vorbehalten.
 
 <sup>5</sup> Wird eine Änderung berücksichtigt, so wird der Ausbildungsbeitrag nach den neuen Verhältnissen ab dem Ersten des Monats, welcher der Änderung folgt, berechnet.
 
@@ -278,8 +278,8 @@ Darlehen werden für höchstens drei Jahre ausgerichtet.
 
 <sup>1</sup> Personen in Ausbildung werden folgende jährliche Höchstbeiträge ausgerichtet:
 
-- a. Fr. 18 000 an Unmündige;
-- b. Fr. 33 000 an Mündige ohne Unterhaltspflichten;
+- a. Fr. 18 000 an Unmündige,
+- b. Fr. 33 000 an Mündige ohne Unterhaltspflichten,
 - c. Fr. 43 000 an Mündige mit Unterhaltspflichten.
 
 <sup>2</sup> Einer Person in Ausbildung werden nicht mehr als insgesamt Fr. 50 000 als Darlehen gewährt.
@@ -364,19 +364,19 @@ Das anrechenbare Einkommen der Eltern wird auf der Grundlage ihres steuerrechtli
 
 <sup>1</sup> Zum steuerrechtlichen Reineinkommen hinzugerechnet werden folgende steuerlich geltend gemachte Abzüge:
 
-- a. Verluste aus selbstständiger Erwerbstätigkeit (negative Einkünfte);
-- b. Schuldzinsen, Unterhalts- und Verwaltungskosten infolge Liegenschaftenbesitz, soweit sie den Ertrag der Liegenschaft übersteigen;
-- c. freiwillige Beiträge von unselbstständig Erwerbenden an anerkannte Formen der gebundenen Selbstvorsorge (3. Säule) sowie freiwillige Einkaufsbeiträge an Einrichtungen der berufliche Vorsorge (2. Säule);
-- d. Beiträge an politische Parteien;
+- a. Verluste aus selbstständiger Erwerbstätigkeit (negative Einkünfte),
+- b. Schuldzinsen, Unterhalts- und Verwaltungskosten infolge Liegenschaftenbesitz, soweit sie den Ertrag der Liegenschaft übersteigen,
+- c. freiwillige Beiträge von unselbstständig Erwerbenden an anerkannte Formen der gebundenen Selbstvorsorge (3. Säule) sowie freiwillige Einkaufsbeiträge an Einrichtungen der berufliche Vorsorge (2. Säule),
+- d. Beiträge an politische Parteien,
 - e. gemeinnützige Zuwendungen, soweit sie Fr. 300 übersteigen.
 
 <sup>2</sup> Zum steuerrechtlichen Reineinkommen werden ausserdem die Zusatzleistungen zur AHV und IV hinzugerechnet, welche die Eltern während der Bemessungsperiode für sich und die mit ihnen zusammenlebenden Kinder beziehen.
 
 ###### § 43 c. Anrechenbares Elternvermögen
 
-<sup>1</sup> Das anrechenbare Vermögen der Eltern wird auf Grund ihres steuerrechtlichen Reinvermögens ermittelt.
+<sup>1</sup> Das anrechenbare Vermögen der Eltern wird aufgrund ihres steuerrechtlichen Reinvermögens ermittelt.
 
-<sup>2</sup> Besitzen Eltern Liegenschaften, werden die Hypothekarschulden zum Reinvermögen hinzugerechnet, soweit sie den amtlichen Wert der Liegenschaften übersteigen. Ausserkantonale Liegenschaften werden auf Grund der Repartitionswerte auf zürcherische Werte umgerechnet.
+<sup>2</sup> Besitzen Eltern Liegenschaften, werden die Hypothekarschulden zum Reinvermögen hinzugerechnet, soweit sie den amtlichen Wert der Liegenschaften übersteigen. Ausserkantonale Liegenschaften werden aufgrund der Repartitionswerte auf zürcherische Werte umgerechnet.
 
 <sup>3</sup> Vom anrechenbaren Vermögen wird ein Freibetrag abgezogen (Ziff. 2.10 Anhang). Verbleibt ein Überschuss, so wird er im Umfang von 10% zum Reineinkommen hinzugerechnet.
 
@@ -405,7 +405,7 @@ Der Elternbeitrag wird für jeden Elternteil separat ermittelt, wenn die Eltern 
 
 Einkommen und Vermögen der Eltern werden zusammengezählt bei
 
-- a. unverheirateten Eltern mit gemeinsamem Haushalt;
+- a. unverheirateten Eltern mit gemeinsamem Haushalt,
 - b. verheirateten Eltern mit separater Steuereinschätzung, sofern sie weder gerichtlich, noch nach Einleitung eines Verfahrens auf Scheidung oder Trennung getrennt leben.
 
 ###### § 48 Stiefeltern
@@ -420,8 +420,8 @@ Auf Antrag der gesuchstellenden Person werden die finanziellen Verhältnisse des
 
 Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 
-- a. den Unterhalt und die Wohnkosten der Eltern (Ziff. 2.1 Anhang);
-- b. den Unterhalt von unmündigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang);
+- a. den Unterhalt und die Wohnkosten der Eltern (Ziff. 2.1 Anhang),
+- b. den Unterhalt von unmündigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang),
 - c. die Wohnkosten unmündiger und in Ausbildung stehender mündiger Geschwister sowie der Person in Ausbildung, sofern sie im elterlichen Haushalt leben (Ziff. 2.4 und 2.5 Anhang).
 
 ###### § 50 b. Bei separater Ermittlung des Elternbeitrags
@@ -445,7 +445,7 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 <sup>2</sup> Nach einer Erstausbildung hat eine Person in Ausbildung Anspruch auf den Abzug der erhöhten Freibeträge, wenn sie
 
 - a. das 25. Altersjahr vollendet hat oder
-- b. während mindestens zweier Jahre auf Grund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
+- b. während mindestens zweier Jahre aufgrund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
 
 <sup>3</sup> § 2 Abs. 2 und 3 gelten sinngemäss.
 
@@ -462,9 +462,9 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 <sup>1</sup> Auf die Anrechnung von Elternbeiträgen kann auf Antrag der gesuchstellenden Person ausnahmsweise ganz oder teilweise verzichtet werden, wenn
 
 - a. die Eltern rechtlich nicht mehr zum Unterhalt verpflichtet sind und
-- b. die gesuchstellende Person nachweist, dass eine Finanzierung durch die Eltern auf Grund aussergewöhnlicher Umstände offensichtlich unzumutbar ist.
+- b. die gesuchstellende Person nachweist, dass eine Finanzierung durch die Eltern aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist.
 
-<sup>2</sup> Weist die gesuchstellende Person nach, dass es ihr auf Grund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB[^5] mit allen Rechten auf den Kanton über.
+<sup>2</sup> Weist die gesuchstellende Person nach, dass es ihr aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB[^5] mit allen Rechten auf den Kanton über.
 
 ## D. Anrechenbare eigene Einnahmen
 
@@ -480,10 +480,10 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 
 <sup>1</sup> Folgende während der Bemessungsperiode erzielte Einkünfte der Person in Ausbildung werden nach Abzug eines Freibetrages (Ziff. 3.2–3.5 Anhang) zu 80% als Einnahmen angerechnet:
 
-- a. Nettoeinkommen aus unselbstständiger oder selbstständiger Nebenerwerbstätigkeit;
-- b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum);
-- c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder);
-- d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zu Gunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung;
+- a. Nettoeinkommen aus unselbstständiger oder selbstständiger Nebenerwerbstätigkeit,
+- b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum),
+- c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder),
+- d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung,
 - e. Kleinkinderbetreuungsbeiträge gemäss kantonalem Gesetz. Leben die Eltern zusammen, erfolgt die Anrechnung je zur Hälfte.
 
 <sup>2</sup> Als Nettoeinkommen gilt der Bruttolohn nach Abzug von AHV/ IV/EO- und ALV-Prämien, der laufenden Beiträge an Personalvorsorgeeinrichtungen sowie der Prämien an die obligatorische Nichtberufsunfallversicherung (Nettolohn II).
@@ -525,9 +525,9 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 
 <sup>2</sup> Von der Summe werden abgezogen
 
-- a. ein Freibetrag für den eigenen Unterhalt und die eigenen Wohnkosten (Ziff. 4.1 Anhang);
-- b. ein Freibetrag für den Unterhalt und die Wohnkosten gemeinsamer Kinder (Ziff. 4.2 Anhang);
-- c. Unterhaltsbeiträge, welche sie oder er auf Grund eines behördlichen Entscheides an Dritte leistet.
+- a. ein Freibetrag für den eigenen Unterhalt und die eigenen Wohnkosten (Ziff. 4.1 Anhang),
+- b. ein Freibetrag für den Unterhalt und die Wohnkosten gemeinsamer Kinder (Ziff. 4.2 Anhang),
+- c. Unterhaltsbeiträge, welche sie oder er aufgrund eines behördlichen Entscheides an Dritte leistet.
 
 <sup>3</sup> Ein Überschuss wird zu 80% als Beitrag der Ehepartnerin oder des Ehepartners angerechnet.
 
@@ -660,7 +660,7 @@ Zahlt eine Darlehensnehmerin oder ein Darlehensnehmer die Schuld freiwillig vorz
 
 ###### § 79 Gesuch
 
-<sup>1</sup> Ausbildungsbeiträge werden auf Grund eines schriftlichen Gesuches zugesprochen.
+<sup>1</sup> Ausbildungsbeiträge werden aufgrund eines schriftlichen Gesuches zugesprochen.
 
 <sup>2</sup> Die gesuchstellende Person ist verpflichtet, sämtliche für die Gewährung von Ausbildungsbeiträgen erheblichen Umstände wahrheitsgetreu mitzuteilen und die nötigen Belege zur Verfügung zu stellen.
 
@@ -754,7 +754,7 @@ Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Pa
 
 Fr./Jahr
 
-## Anerkannte Ausgaben der Person in Ausbildung
+# Anerkannte Ausgaben der Person in Ausbildung
 
 (§§ 34–40)
 
@@ -769,12 +769,12 @@ Fr./Jahr
 - 1.9 Unterhaltsbeiträge je Kind gemäss Behördenentscheid Höchstbetrag 7 200
 - 1.10 Alleinerziehende 8 400
 
-## Elternbeiträge
+# Elternbeiträge
 
 (§§ 41–54)
 
-- 2.1 Freibetrag Eltern 40 200
-- 2.2 Freibetrag je Elternteil bei separater Ermittlung 33 600
+- 2.1 [^8] Freibetrag Eltern 50 000
+- 2.2 [^8] Freibetrag je Elternteil bei separater Ermittlung 36 000
 - 2.3 Freibetrag je Geschwister 6 000
 - 2.4 Freibetrag Wohnkosten je Kind im elterlichen Haushalt 3 000
 - 2.5 Maximaler Freibetrag Wohnkosten bei mehr als vier Kindern im elterlichen Haushalt 12 000
@@ -784,14 +784,12 @@ Fr./Jahr
 - 2.9 Erhöhter Freibetrag wegen Alter/Ausbildungsstand der Person in Ausbildung Eltern-mit Stiefelternteil 101 400
 - 2.10 Freibetrag Vermögen Eltern 150 000
 - 2.11 Freibetrag Vermögen je Elternteil bei separater Ermittlung 100 000
-- 2.12 Freibetrag Vermögen Eltern-mit Stiefelternteil 200 000 Fr./Jahr
+- 2.12 Freibetrag Vermögen Eltern-mit Stiefelternteil 200 000
 
-## Anrechenbare eigene Einnahmen
-
-(§§ 55–60)
-
-| 3.1 | Eigenleistung | 3 000 |
+|  |  | Fr./Jahr |
 |---|---|---|
+| Anrechenbare eigene Einnahmen (§§ 55–60) |  |  |
+| 3.1 | Eigenleistung | 3 000 |
 | Erhöhte Eigenleistung | 7 200 |  |
 | 3.2 | Freibetrag Nebenerwerb Sekundarstufe erster Bildungsweg | 4 800 |
 | 3.3 | Freibetrag Nebenerwerb Tertiärstufe oder Sekundarstufe zweiter Bildungsweg | 11 000 |
@@ -802,7 +800,7 @@ Fr./Jahr
 | 3.6 | Freibetrag Vermögen | 20 000 |
 | 3.7 | Freibetrag Vermögen je Kind, für welches eine Unterhaltspflicht besteht | 10 000 |
 
-## Ehepartnerbeitrag
+# Ehepartnerbeitrag
 
 (§§ 61–64)
 
@@ -818,4 +816,5 @@ Fr./Jahr
 [^4]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^5]: SR 210.
 [^6]: SR 220.
-[^7]: LS 231.1.
+[^7]: In Kraft bis 1. Januar 2010.
+[^8]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
