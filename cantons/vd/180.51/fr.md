@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "180.51"
 title: "LOI sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses reconnues d'intérêt public"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/213dab12-78c1-433a-aa7c-bd1d1e3f5324/html"
+version: "2010-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee79ba12-c6c8-452f-90c5-d9b96672c12f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24156"
 format: "portal-html"
 ---
@@ -105,22 +105,17 @@ décrète
 
 ###### Art. 14 Contrôle des habitants[^8]
 
-<sup>1</sup> Sur demande de la communauté reconnue, le contrôle des habitants concerné communique l'arrivée ou le départ de toute personne ayant déclaré appartenir à la religion de la communauté en cause et autorisant la communication de ces données.
+<sup>1</sup> La communauté reconnue reçoit des contrôles des habitants des communes ou du Registre cantonal des personnes, des extractions de données des personnes ayant déclaré appartenir à la religion de la communauté en cause, et autorisant la transmission de ces données, conformément aux modalités prévues par la loi vaudoise d'application de la loi fédérale sur l'harmonisation des registres[^9] et le loi sur le contrôle des habitants[^10] .
 
-<sup>2</sup> Cette transmission est limitée aux informations suivantes :
+<sup>2</sup> …
 
-- nom, prénom, date de naissance, état civil et adresse des adultes, filiation ;
-- nationalité et origine ;
-- religion ;
-- nom, prénom, sexe, date de naissance des enfants.
+<sup>3</sup> …
 
-<sup>3</sup> Ces données sont destinées uniquement aux fichiers de la communauté reconnue et ne sauraient être utilisées à d'autres fins. La loi sur le contrôle des habitants est réservée.
-
-<sup>4</sup> La législation sur les fichiers informatiques et la protection des données personnelles est également réservée.
+<sup>4</sup> La communauté reconnue est tenue de mettre régulièrement ses fichiers en conformité avec les données qui lui sont communiquées selon l'alinéa 1 ci-dessus.
 
 ###### Art. 15 Fichiers informatiques
 
-<sup>1</sup> Les communautés reconnues peuvent exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^9] est applicable par analogie.
+<sup>1</sup> Les communautés reconnues peuvent exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^11] est applicable par analogie.
 
 ###### Art. 16 Consultation
 
@@ -144,15 +139,15 @@ décrète
 
 <sup>2</sup> Il peut procéder à des mesures d'instruction complémentaire, et notamment s'adjoindre le concours d'experts, et/ou de membres de communautés religieuses déjà reconnues, et/ou solliciter des renseignements auprès de la communauté requérante.
 
-###### Art. 20 Préavis à l'intention du Conseil d'Etat[^10]
+###### Art. 20 Préavis à l'intention du Conseil d'Etat[^12]
 
 <sup>1</sup> Si le département estime que les conditions de la reconnaissance sont remplies, il propose au Conseil d'Etat un projet de loi reconnaissant la communauté et fixant ses relations avec l'Etat.
 
 <sup>2</sup> La communauté est informée du suivi donné à la procédure avant toute communication publique.
 
-###### Art. 21 Procédure législative[^11]
+###### Art. 21 Procédure législative[^13]
 
-<sup>1</sup> Une fois le projet de loi adopté par le Conseil d'Etat, la procédure législative se poursuit conformément à la loi sur le Grand Conseil[^12] .
+<sup>1</sup> Une fois le projet de loi adopté par le Conseil d'Etat, la procédure législative se poursuit conformément à la loi sur le Grand Conseil[^14] .
 
 # Chapitre V Suivi et contrôle des conditions d'octroi
 
@@ -220,13 +215,13 @@ décrète
 [^6]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
 [^7]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^8]: Historique: Modif. 2 du 02.02.2010 (Modification Al. 1,4; entrée en vigueur au 01.05.2010; Abrogation Al. 2,3; entrée en vigueur au 01.05.2010)
-[^9]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^10]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 1bis; entrée en vigueur au 01.01.2011; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
-[^11]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Introduction Art. 20, Al. 1bis; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
-[^12]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^13]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
-[^14]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^15]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^16]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^9]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^10]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^11]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^12]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 1bis; entrée en vigueur au 01.01.2011; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
+[^13]: Historique: Modif. 3 du 12.10.2010 (Introduction Art. 19a; entrée en vigueur au 01.01.2011; Introduction Art. 20, Al. 1bis; entrée en vigueur au 01.01.2011; Modification Al. 1; entrée en vigueur au 01.01.2011; Introduction Al. 2; entrée en vigueur au 01.01.2011; Introduction Art. 30a; entrée en vigueur au 01.01.2011; Introduction Art. 30b; entrée en vigueur au 01.01.2011)
+[^14]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
+[^15]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^16]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
 [^17]: Code des obligations du 30 mars 1911, RS 220
 [^18]: Voir l'organigramme de l'Etat de Vaud
