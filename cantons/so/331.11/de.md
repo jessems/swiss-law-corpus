@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.11"
 title: "Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/76907/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/76908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz über den Vollzug von
 Freiheitsstrafen, Ersatzfreiheitsstrafen,
 gemeinnütziger Arbeit, therapeutischen
 Massnahmen und Verwahrung1)
-Vom 3. März 1991 (Stand 1. Januar 2007)
+Vom 3. März 1991 (Stand 1. Mai 2010)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 21, 72 Absatz 1 und 97 der Kantonsverfassung vom
@@ -242,6 +242,15 @@ SR 172.213.61.
 3
 
 331.11
+bis 1
+
+§ 9 . ) Mitteilungspflichten
+1
+Die Behörden gemäss §§ 8 und 9 teilen der Kantonspolizei schriftlich das
+Eintrittsdatum in den Straf- und Massnahmenvollzug sowie das Austrittsdatum mit. Ebenso ist der Kantonspolizei zu melden, wenn Betroffene
+zum Vollzug nicht angetreten oder aus einer Anstalt entwichen sind.
+2
+Absatz 1 gilt sinngemäss für den vorzeitigen Straf- und Massnahmenvollzug.
 § 10. 3. Besondere Vollzugsformen
 1
 Freiheitsstrafen, die tageweise oder in der Form der Halbgefangenschaft
@@ -251,12 +260,12 @@ vollziehen.
 Der Regierungsrat regelt die Einzelheiten.
 § 11. 4. Verschiebung und Unterbruch des Vollzugs
 1
-1
+2
 Das Amt für öffentliche Sicherheit ) verschiebt oder unterbricht den
 Vollzug, wenn er wegen Krankheit der verurteilten Person für sie mit einer
 Gefahr verbunden wäre.
 2
-2
+3
 Das Amt für öffentliche Sicherheit ) kann den Vollzug auch aus andern
 wichtigen Gründen verschieben oder unterbrechen.
 
@@ -281,26 +290,31 @@ Beschränkungen müssen in einem angemessenen Verhältnis zu ihrem
 Zweck stehen.
 3
 Schädlichen Folgen des Freiheitsentzuges ist entgegenzuwirken.
-§ 14. 3. Stufenweiser Vollzug
-1
-Den Verurteilten können bei längeren Freiheitsstrafen stufenweise Erleichterungen gewährt und mehr Verantwortung übertragen werden.
-2
-Der Regierungsrat regelt die Einzelheiten.
 
 ________________
 1
 
 )
 )
-
+3
+)
 2
 
 4
 
+bis
+
+§ 9 eingefügt am 3. November 2009.
 Bezeichnung Fassung vom 13. Dezember 2006.
 Bezeichnung Fassung vom 13. Dezember 2006.
 
 331.11
+§ 14. 3. Stufenweiser Vollzug
+Den Verurteilten können bei längeren Freiheitsstrafen stufenweise Erleichterungen gewährt und mehr Verantwortung übertragen werden.
+2
+Der Regierungsrat regelt die Einzelheiten.
+1
+
 V. Rechte und Pflichten der Insassen
 § 15. 1. Allgemein
 1
@@ -344,13 +358,6 @@ Sie haben das Recht, mit dem Seelsorger zu sprechen.
 § 20. d) Unterkunft
 1
 Insassen der Strafanstalt Oberschöngrün verbringen die Ruhezeit in Einzelzellen.
-2
-Insassen der Untersuchungs- und Bezirksgefängnisse halten sich in der
-Regel in einer Einzelzelle auf. Die Hausordnung regelt die Ausnahmen.
-3
-Die Hausordnung bestimmt, in welchem Umfang die Insassen ihre Unterkunft selbst einrichten und welche persönlichen Gegenstände sie bei sich
-behalten dürfen.
-
 ________________
 1
 
@@ -361,6 +368,13 @@ Bezeichnung Fassung vom 13. Dezember 2006.
 5
 
 331.11
+2
+
+Insassen der Untersuchungs- und Bezirksgefängnisse halten sich in der
+Regel in einer Einzelzelle auf. Die Hausordnung regelt die Ausnahmen.
+3
+Die Hausordnung bestimmt, in welchem Umfang die Insassen ihre Unterkunft selbst einrichten und welche persönlichen Gegenstände sie bei sich
+behalten dürfen.
 § 21. e) Arbeitsplatz
 1
 Die Arbeitszuteilung richtet sich nach den Fähigkeiten und Neigungen
@@ -400,22 +414,22 @@ Freizeitgestaltung.
 
 4. Kontakte mit der Aussenwelt
 a) Grundsatz
-1
 Die Beziehungen der Insassen zur Aussenwelt sind zu fördern, soweit es
 sich um aufbauende Kontakte handelt.
 2
 Die Kontakte können beschränkt werden, wenn sie den Anstaltsbetrieb
 stören, die Insassen negativ beeinflussen oder wenn sie missbraucht werden.
+1
+
+6
+
+331.11
 § 29.
 
 b) Urlaub,
 Ausgang
 Die Strafanstalt Oberschöngrün bewilligt im Rahmen der Richtlinien des
 Konkordats Urlaub und Ausgang.
-
-6
-
-331.11
 § 30. c) Besuche
 Im Rahmen der Hausordnung dürfen die Insassen Besuche empfangen.
 § 31. d) Telefongespräche
@@ -460,32 +474,25 @@ Der Insasse ist anzuhören.
 3
 Der Disziplinarentscheid wird dem Insassen schriftlich und mit einer
 Rechtsmittelbelehrung eröffnet.
+
+7
+
+331.11
 § 36. 4. Disziplinarstrafen
 1
 Die Disziplinarstrafen richten sich nach Artikel 91 StGB. Unter Vorbehalt
 1
 einer konkordatlichen Regelung beträgt der Arrest höchstens zehn Tage. )
-________________
-1
-
-)
-
-§ 36 Absatz 1 Fassung vom 13. Dezember 2006.
-
-7
-
-331.11
 2
-
 Disziplinarstrafen nach Artikel 91 Absatz 2 Buchstabe d StGB können
 bedingt auf eine Probezeit von höchstens sechs Monaten oder unbedingt
-1
+2
 ausgesprochen werden. )
 3
 Von einer Disziplinarstrafe kann abgesehen werden, wenn eine Rüge
 oder eine intensivere Betreuung des Insassen genügt.
 4
-2
+3
 Halbgefangene können disziplinarisch in den Normalvollzug ) versetzt
 werden.
 § 37. 5. Kontrollen
@@ -495,7 +502,7 @@ Verwaltung Kontrollen, Durchsuchungen oder Urinproben anordnen.
 VII. Aufsicht
 § 38. 1. Allgemein
 Der Regierungsrat beaufsichtigt den Straf- und Massnahmenvollzug.
-3
+4
 
 § 39. ) Kommissionen
 Der Regierungsrat wählt eine Aufsichtskommission für die Anstalten des
@@ -507,20 +514,13 @@ VIII. Schlussbestimmungen
 § 40. 1. Rechtsmittel
 1
 Gegen Verfügungen einer Anstaltsverwaltung und gegen Verfügungen
-4
-des Amtes für öffentliche Sicherheit ) kann innert 10 Tagen beim Depar5
+5
+des Amtes für öffentliche Sicherheit ) kann innert 10 Tagen beim Depar6
 tement ) Beschwerde eingereicht werden.
 2
 Gegen Verfügungen des Jugendanwalts kann innert 10 Tagen bei der
-6
+7
 Beschwerdekammer ) des Obergerichts Beschwerde eingereicht werden.
-§ 41. 2. Kosten
-1
-Die Übernahme der Kosten des Straf- und Massnahmenvollzugs richtet
-sich nach dem Konkordat.
-2
-Der Regierungsrat regelt die innerkantonale Übernahme der Kosten des
-Vollzugs.
 
 ________________
 1
@@ -534,11 +534,14 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
 8
 
+§ 36 Absatz 1 Fassung vom 13. Dezember 2006.
 § 36 Absatz 2 Fassung vom 13. Dezember 2006.
 Bezeichnung Fassung vom 13. Dezember 2006.
 § 39 Fassung vom 13. Dezember 2006.
@@ -547,15 +550,22 @@ Bezeichnung Fassung vom 13. Dezember 2006.
 Bezeichnung Fassung vom 13. Dezember 2006.
 
 331.11
+§ 41. 2. Kosten
+Die Übernahme der Kosten des Straf- und Massnahmenvollzugs richtet
+sich nach dem Konkordat.
+2
+Der Regierungsrat regelt die innerkantonale Übernahme der Kosten des
+Vollzugs.
+1
+
 § 42. 3. Förderung
+1
 Der Regierungsrat fördert die Weiterentwicklung des Straf- und Massnahmenvollzugs.
 2
 Er kann mit Privatanstalten Vereinbarungen treffen.
 3
 1
 ... )
-1
-
 § 43. 4. Vollzugsrecht
 Der Regierungsrat erlässt die Vollzugsbestimmungen.
 2
@@ -628,5 +638,6 @@ ________________
 10
 
 Inkrafttreten der Änderungen vom:
-- 13. November 2002 am 1. Januar 2003:
-- 13. Dezember 2006 am 1. Januar 2007.
+- 13. November 2002 am 1. Januar 2003;
+- 13. Dezember 2006 am 1. Januar 2007;
+- 3. November 2009 am 1. Mai 2010.
