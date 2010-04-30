@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.42"
 title: "LOI d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/135261/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/135264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24195"
 format: "pdf"
 ---
 
-Adopté le 13.09.1993, entrée en vigueur le 01.01.1994 - Etat au 01.01.2009 (en vigueur)
+Adopté le 13.09.1993, entrée en vigueur le 01.01.1994 - Etat au 01.05.2010 (en vigueur)
 
 LOI
 d'application de la loi fédérale du 4 octobre 1991 sur le droit foncier rural
@@ -45,26 +45,35 @@ Art. 2
 
 Les droits de jouissance et de participation aux alpages, forêts et pâturages qui appartiennent aux corporations d'alpage, de
 forêts et autres collectivités semblables sont exclus du champ d'application de la présente loi (art. 5, litt. b, LDFR A).
+Art. 2a
+Droit de préemption des communes 5
+1
+Les communes ont un droit de préemption sur les biens-fonds comprenant un alpage ou un pâturage d'estivage sis dans la
+région d'estivage de leur territoire, conformément à l'article 56, alinéa 1, lettre b) LDFR A.
+2
+
+La situation du centre d'exploitation ou de la plus grande surface est déterminante en cas de concours.
+
+3
+
+Les droits de préemption légaux selon le droit fédéral et l'acquisition par un exploitant à titre personnel sont prioritaires.
 
 Chapitre III
 
 Morcellement d'immeubles (art. 58 LDFR)
 
 Art. 3
-Morcellement
+Morcellement 5
 1
-Sous réserve des articles 59 et 60 LDFR Ales immeubles agricoles ne peuvent être partagés en parcelles de moins de 25
-ares. Cette surface minimale est de 10 ares pour les vignes.
+Sous réserve des articles 59 et 60 LDFR Ales immeubles agricoles ne peuvent être partagés en parcelles de moins
+de 25 ares. Cette surface minimale est de 15 ares pour les vignes.
 2
 
 L'application de la loi cantonale du 29 novembre 1961 sur les améliorations foncières Best réservée.
 
-Art. 4
-Démantèlement d'alpages
-1
-Les immeubles agricoles constituant des exploitations d'estivage, définies à l'article 2 LVBFA A, ne peuvent être morcelés
-à moins que de justes motifs ne l'autorisent, notamment lorsque la division n'entraîne pas le démantèlement de l'exploitation
-d'estivage.
+Art. 4 5
+
+…
 
 Chapitre IV
 
@@ -101,20 +110,20 @@ maximale;
 b. estimer ou approuver la valeur de rendement (art. 87 LDFR).
 
 Art. 7
-Composition
+Composition 5
 1
-La commission se compose de cinq membres et de deux membres suppléants, nommés pour quatre ans par le Conseil
-d'Etat; elle s'adjoint un secrétaire-juriste et un secrétaire-juriste suppléant pour la rédaction de ses décisions.
+La commission se compose de cinq à sept membres, nommés par le Conseil d'Etat pour la durée d'une législature ; elle
+s'adjoint un secrétaire-juriste et un secrétaire-juriste suppléant pour la rédaction des décisions.
 2
 
 La commission délibère valablement dès que trois de ses membres sont présents.
 
 Art. 8
-Département AIC
+Département en charge de l'agriculture 5
 1
-Le Département de l'agriculture, de l'industrie et du commerce Aest l'autorité de surveillance selon l'article 90, lettre b, de
-la LDFR B; il peut interjeter recours auprès de l'autorité cantonale de recours contre l'octroi d'autorisation par la commission
-relevant de la procédure d'autorisation (art. 83, al. 3, LDFR) et en vertu des articles 5 et 6, lettre a, de la présente loi.
+Le département en charge de l'agriculture Aest l'autorité de surveillance selon l'article 90, lettre b) de la LDFR B ; il peut
+interjeter recours auprès de l'autorité cantonale de recours contre l'octroi d'autorisation par la commission relevant de la
+procédure d'autorisation (art. 83, al. 3, LDFR) et en vertu des articles 5 et 6, lettre a) de la présente loi.
 Art. 9
 Autorités de recours 2, 3
 1
@@ -124,7 +133,7 @@ Art. 10
 Registre foncier
 1
 Le Conseil d'Etat, par voie de règlement A, désigne l'autorité compétente pour requérir les mentions prévues à
-l'article 86 LDFR B et définit la procédure de réquisition.
+l'article 86 LDFR Bet définit la procédure de réquisition.
 Art. 11
 Président du tribunal
 1
@@ -181,18 +190,17 @@ police. L'article 12, alinéa 5, de la présente loi est applicable.
 La loi sur la procédure administrative Best applicable.
 
 Art. 14
-Devant l'autorité judiciaire 1
+Devant l'autorité judiciaire 1, 4
 1
-Le président du tribunal d'arrondissement Ainstruit en la forme de la procédure accélérée prévue aux articles 336 ss. CPC
-B
-. Il a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office d'arbitres.
+Le président du tribunal d'arrondissement instruit en la forme de la procédure accélérée prévue aux articles 336 ss. CPC. Il
+a la faculté, par une décision prise à l'audience préliminaire, de s'adjoindre des experts faisant office d'arbitres.
 
 211.42
 
 Droit foncier rural
 2
 
-Si le propriétaire ne peut obtenir le consentement du conjoint ou du partenaire enregistré (art. 40, al. 2, LDFR C) ou si ce
+Si le propriétaire ne peut obtenir le consentement du conjoint ou du partenaire enregistré (art. 40, al. 2, LDFR A) ou si ce
 consentement lui est refusé, il saisit le président selon la procédure sommaire prévue aux articles 346 ss. CPC.
 3
 
@@ -237,7 +245,7 @@ Tableau des modifications ( LVLDFR )
 211.42
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.05.2010
 
 Loi d'application de la loi fédérale du 4 octobre 1991 sur le droit
 foncier rural (LVLDFR)
@@ -335,16 +343,80 @@ Art.
 13
 
 Alinéa(s)
+
+En vigueur le
+
 4
 1-2
 
-En vigueur le
+211.42-04
+
+modif. en
 
 Etat
 Modification
 Modification
 Abrogation
 
+(RA/FAO 26.01.2010)
+
+historique
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 16.12.2009
+Actes liés
+Art.
+14
+
+Alinéa(s)
+1,2
+
+211.42-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 16.03.2010)
+
+historique
+
+ev le 01.05.2010
+
+(RA/FAO 11.05.2010)
+
+bloc le 02.03.2010
+Actes liés
+Art.
+2a
+3
+4
+7
+8
+
+Alinéa(s)
+1
+1
+
+En vigueur le
+
+Etat
+Introduction
+Modification
+Abrogation
+Modification
+Modification
+
+historique
+historique
 historique
 historique
 historique
@@ -376,19 +448,18 @@ lien vers article
 
 Comm. A : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
 
+Art. 2a
+
+lien vers article
+
+Comm. A : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+
 Art. 3
 
 lien vers article
 
 Comm. A : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
 Comm. B : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Loi du 10.09.1986 d'application de la loi fédérale du 04.10.1985 sur le bail à ferme agricole (
-RSV 221.313)
 
 Art. 5
 
@@ -453,7 +524,4 @@ Art. 14
 
 lien vers article
 
-Comm. A : Modiﬁé par loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise ensuite
-de la réforme de l'organisation judiciaire (R 1999, p.159)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. C : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+Comm. A : Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
