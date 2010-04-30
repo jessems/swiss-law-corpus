@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/321.2-067.html"
+version: "2010-05-01"
+source: "https://zh.odat.ch/cc/321.2-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -58,15 +58,19 @@ Fr. 50
 
 # 7.[^12] Gastgewerbegesetz vom 1. Dezember 1996[^13]:
 
-- a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) Fr. 80
-- b. Unterlassen der Pflicht zur Bekanntgabe der Preise (§ 21) Fr. 80
+| a. Vernachlässigen von Ordnung und guter Sitte im Gastwirtschaftsbetrieb (§ 17 Abs. 1) | Fr. 80 |
+|---|---|
+| b. Unterlassen der Pflicht zur Bekanntgabe der Preise (§ 21) | Fr. 80 |
+| c.<sup>[^14]</sup> Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch den Wirt (§ 22 Abs. 1) | Fr. 80 |
 
-# 8.[^12] Gastgewerbeverordnung vom 16. Juli 1997[^14]:
+- d. [^14] Verstoss gegen das Rauchverbot in Innenräumen von Gastwirtschaftsbetrieben durch den Gast (§ 22 Abs. 1) Fr. 80
+
+# 8.[^12] Gastgewerbeverordnung vom 16. Juli 1997[^15]:
 
 - a. Nichtbefolgen der Schliessungsvorschriften durch den Wirt (§ 8 Abs. 1) Fr. 80
 - b. Nichtbefolgen der Schliessungsvorschriften durch den Gast (§ 8 Abs. 2) Fr. 20
 
-# 9.–13.[^15] 14.[^16] Gemeindegesetz vom 6. Juni 1926[^17]:
+# 9.–13.[^16] 14.[^17] Gemeindegesetz vom 6. Juni 1926[^18]:
 
 Nichtführen der Gästekontrolle (§ 32 Abs. 3)
 
@@ -77,9 +81,9 @@ Fr. 80
 Zur Erhebung von kantonalrechtlichen Ordnungsbussen werden neben der Polizei ermächtigt:
 
 - a. die Hilfspolizeiorgane der Gemeinden, die zur Erhebung von bundesrechtlichen Ordnungsbussen im Strassenverkehr ermächtigt sind;
-- b. [^18] die haupt- und nebenamtlichen Fischereiaufseher im Bereich des Fischereiwesens;
+- b. [^19] die haupt- und nebenamtlichen Fischereiaufseher im Bereich des Fischereiwesens;
 - c. die kommunalen Polizeistundenkontrolleure für die Befolgung der Schliessungsvorschriften.
-- d. [^15]
+- d. [^16]
 
 ###### § 3
 
@@ -102,8 +106,9 @@ Diese Verordnung tritt am 1. Januar 1993 in Kraft.
 [^11]: LS 923.1.
 [^12]: Fassung gemäss RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
 [^13]: LS 935.11.
-[^14]: LS 935.12.
-[^15]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 131). In Kraft seit 1. August 2003.
-[^16]: Eingefügt durch RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
-[^17]: LS 131.1.
-[^18]: Fassung gemäss RRB vom 8. Oktober 1997 (OS 54, 340). In Kraft seit 1. Januar 1998.
+[^14]: Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 21; ABl 2010, 1). In Kraft seit 1. Mai 2010.
+[^15]: LS 935.12.
+[^16]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 131). In Kraft seit 1. August 2003.
+[^17]: Eingefügt durch RRB vom 17. Dezember 1997 (OS 54, 458). In Kraft seit 1. Januar 1998.
+[^18]: LS 131.1.
+[^19]: Fassung gemäss RRB vom 8. Oktober 1997 (OS 54, 340). In Kraft seit 1. Januar 1998.
