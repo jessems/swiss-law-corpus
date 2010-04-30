@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1105"
 title: "REGLEMENT über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/90472/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/90473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18216"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 70.1105
 REGLEMENT
 über die Berufs- und Weiterbildung (BWR)
-(vom 18. Dezember 2007 1 ; Stand am 1. Januar 2008)
+(vom 18. Dezember 2007 1 ; Stand am 1. Mai 2010)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 38 Absatz 2 der Verordnung vom 20. Dezember 2006
@@ -171,7 +171,7 @@ e) überwacht die Validierung von Prüfungsaufgaben;
 f) ernennt mit Ausnahme jener an der Kantonalen Berufsfachschule die
 Chef- und Prüfungsexpertinnen und -experten;
 g) überwacht den ordnungsgemässen Prüfungsablauf;
-h) erlässt die notwendigen Prüfungsvorschriften und Weisungen;
+h) verfügt das Resultat des Qualifikationsverfahrens und erlässt die notwendigen Prüfungsvorschriften und Weisungen; 4
 i) stellt die Ausweise und Titel aus;
 j) erstattet der Berufsbildungskommission jährlich Bericht über Ablauf und
 Ergebnis der Qualifikationsverfahren.
@@ -187,21 +187,24 @@ Benutzung von Infrastrukturen
 Bei Bedarf und wenn die Kapazitäten dies zulassen, sind die Räume und
 Einrichtungen von überbetrieblichen Kursen und Berufsfachschulen gebührenfrei für Qualifikationsverfahren zur Verfügung zu stellen.
 Artikel 11
-1 Die
 
 Entschädigungen
 
+1 Die
+
 Entschädigung der Prüfungsexpertinnen und Prüfungsexperten beträgt 30 Franken pro Arbeitsstunde. Die Spesenentschädigung richtet sich
-nach den Bestimmungen der Personalverordnung 4 .
+nach den Bestimmungen der Personalverordnung 5 .
 2 Das Amt für Berufsbildung und Mittelschulen legt Grundsätze für das Festlegen der entschädigungsberechtigten Arbeitsstunden fest. In diesem Rahmen bestimmen die schulischen Prüfungsleitungen und die Chefexpertinnen
 und -experten den entschädigungsberechtigten Umfang im Einzelfall.
-
 ___________
 3
-4
 
 RB 70.1103
+Fassung gemäss RRB vom 23. März 2010, in Kraft gesetzt auf den 1. Mai 2010
+(AB vom 1. April 2010).
+5
 RB 2.4211
+4
 
 4
 
@@ -290,14 +293,14 @@ Artikel 18
 Voraussetzungen
 
 Beiträge an überbetriebliche Kurse werden ausgerichtet, wenn:
-a) die Qualitätsentwicklung nach Artikel 8 des Berufsbildungsgesetzes 5
+a) die Qualitätsentwicklung nach Artikel 8 des Berufsbildungsgesetzes 6
 sichergestellt ist;
 b) die Anbieter von überbetrieblichen Kursen mit den Berufsfachschulen
 und den Lehrbetrieben zusammenarbeiten;
 c) allfällige Vorgaben des Amts für Berufsbildung und Mittelschulen eingehalten werden;
 d) die Inhalte der Kurse den gesetzlichen Voraussetzungen der massgebenden Verordnungen über die berufliche Grundbildung des Bundesamts und den entsprechenden Bildungsplänen genügen.
 ___________
-5
+6
 
 SR 412.10
 
@@ -336,7 +339,7 @@ Beiträge an die allgemeine Weiterbildung
 1 Das Amt für Berufsbildung und Mittelschulen kann im Rahmen des Bud-
 
 gets Beiträge an Angebote gewähren, welche die Voraussetzungen nach
-Artikel 26 BWV 6 erfüllen.
+Artikel 26 BWV 7 erfüllen.
 2 Der gewährte Beitrag darf 50 Prozent der ausgewiesenen Kurskosten und
 10 000 Franken nicht übersteigen.
 3 Von einer Beitragsgewährung ausgeschlossen sind Angebote, die mit anderweitigen kantonalen Beiträgen unterstützt werden.
@@ -360,7 +363,7 @@ Der Rechtsschutz richtet sich nach der Verordnung über die Berufs- und
 Weiterbildung.
 
 ___________
-6
+7
 
 RB 70.1103
 
