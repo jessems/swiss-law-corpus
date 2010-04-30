@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.111"
 title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81759/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/81761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf"
 ---
@@ -66,7 +66,7 @@ c) Budget und Finanzplan.
 1
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -188,7 +188,7 @@ haben.
 3
 Die Beitragsvoraussetzungen nach Art. 35 DZV müssen erfüllt sein.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
 
@@ -306,7 +306,7 @@ Fr. 80 000.-- zu;
 b) gewährt landwirtschaftliche Investitionskredite (§ 20 LG);
 c) leistet Betriebshilfe (§ 15 LG);
 d) ordnet die Rückerstattung von Beiträgen, Investitionskrediten und Betriebshilfen (§ 34 LG) an.
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 5
 
@@ -345,7 +345,7 @@ sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 197918 geregelt.
 1
 2
 
-§ 31
+§ 31 19
 
 Beitragsberechtigte Massnahmen und Beitragshöhe
 
@@ -372,13 +372,17 @@ Erhaltung und Verbesserung des Wasserhaushaltes und Wasserversorgungen:
 
 312.111
 Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)
-vom 26. November 200319 pauschale Beiträge auf Grund des anrechenbaren
+vom 26. November 200320 pauschale Beiträge auf Grund des anrechenbaren
 Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale
 Beitragssatz beträgt 25 %.
 4
 Für gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung
 und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz
 25 %.
+5
+Für Projekte zur regionalen Entwicklung und zur Förderung von einheimischen
+und regionalen Produkten, an denen die Landwirtschaft vorwiegend beteiligt ist
+(Art. 93 Abs. 1 Bst. c des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft21 LwG) beträgt der maximale Beitragssatz 32 %.
 3
 
 § 32
@@ -387,6 +391,7 @@ Mindestbeträge
 
 Beiträge (Bund, Kanton und Bezirk) unter Fr. 10 000.-- sowie Investitionskredite
 und Betriebshilfedarlehen unter Fr. 20 000.-- werden nicht gewährt.
+
 XII. Bäuerliches Bodenrecht
 § 33
 
@@ -395,11 +400,11 @@ Regierungsrat
 1
 Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3
 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober
-199120).
+199122).
 2
 Er erlässt Weisungen über die Aufsicht.
 
-§ 34 21
+§ 34 23
 
 Amt für Landwirtschaft
 
@@ -421,13 +426,13 @@ a) schätzt den Ertragswert (Art. 87 BGBB);
 b) setzt die Belastungsgrenze fest (Art. 73 BGBB);
 c) bestimmt den Durchschnittpreis pro m2 landwirtschaftlicher Nutzfläche
 sowie den Zeitwert der Gebäude (Art. 66 BGBB).
-§ 36 22
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 7
 
 312.111
-§ 37 23
+§ 36 24
+§ 37 25
 
 Zivilstandsamt
 
@@ -445,16 +450,15 @@ Amtsblatt unter Androhung des Rechtsverlusts auf die Kaufs- und Vorkaufsrechte n
 Gemeinden
 
 Die Gemeinden können Grundbuchanmerkungen nach Art. 86 BGBB verlangen.
-
 XIII. Landwirtschaftliches Pachtrecht
-§ 40 24
+§ 40 26
 
 Volkswirtschaftsdepartement
 
 Das Volkswirtschaftsdepartement ist zur Einsprache gegen die Zupacht (Art. 33
-des Bundesgesetzes über die landwirtschaftliche Pacht [LPG]25) sowie den
+des Bundesgesetzes über die landwirtschaftliche Pacht [LPG]27) sowie den
 Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
-§ 41 26
+§ 41 28
 
 Amt für Landwirtschaft
 
@@ -466,13 +470,12 @@ d) bewilligt den Pachtzins für landwirtschaftliche Gewerbe (Art. 42 und 44
 LPG);
 e) entscheidet über Einsprachen gegen den Pachtzins für landwirtschaftliche
 Grundstücke (Art. 43 und 44 LPG).
-
 XIV. Schlussbestimmungen
 § 42
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)27
+Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)29
 wird aufgehoben.
 8
 
@@ -481,14 +484,14 @@ wird aufgehoben.
 
 Inkrafttreten
 
-Die Verordnung tritt am 1. Januar 2005 in Kraft.28
+Die Verordnung tritt am 1. Januar 2005 in Kraft.30
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
-GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159) und vom
-17. Juni 2008 (GS 22-22j).
+GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17.
+Juni 2008 (GS 22-22j) und vom 20. April 2010 (GS 22-100).
 2
 SRSZ 312.100.
 3
@@ -524,27 +527,32 @@ SR 913.1.
 18
 SRSZ 312.310.
 19
-SR 913.211.
+Abs. 5 neu eingefügt am 20. April 2010.
 20
-SR 211.412.11.
+SR 913.211.
 21
-Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
+SR 910.1.
 22
-Aufgehoben am 17. Juni 2008.
+SR 211.412.11.
 23
-Fassung vom 17. Juni 2008.
+Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
 24
-Fassung vom 17. Juni 2008.
+Aufgehoben am 17. Juni 2008.
 25
-SR 221.213.2.
+Fassung vom 17. Juni 2008.
 26
 Fassung vom 17. Juni 2008.
 27
-SRSZ 312.220.
+SR 221.213.2.
 28
+Fassung vom 17. Juni 2008.
+29
+SRSZ 312.220.
+30
 Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
-2402) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 20. April 2010 am 1.
+Mai 2010 (Abl 2010 064) in Kraft getreten.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 9
