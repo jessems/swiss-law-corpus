@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.61"
 title: "Verordnung über den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/30515/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/30518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6336"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ vom 17. März 2009
 Bekämpfung der Spielsucht
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 18 der interkantonalen Vereinbarung vom 7.
-Januar 2005 über die Aufsicht sowie die Bewilligung und die
-Ertragsverwendung von interkantonal oder gesamtschweizerisch
-durchgeführten Lotterien und Wetten;
+gestützt auf den Artikel 18 der interkantonalen Vereinbarung vom 7. Januar
+2005 über die Aufsicht sowie die Bewilligung und die Ertragsverwendung
+von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und
+Wetten;
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
@@ -43,18 +43,22 @@ Wetten geschuldet werden;
 b) Legate und Schenkungen;
 c) den Ertrag aus dem Vermögen des Fonds;
 d) alle weiteren Mittel, die ihm zugeteilt werden können.
+
 1
 
 Fonds für die Prävention und Bekämpfung der Spielsucht – V
 
+Art. 4
+
 831.0.61
 
-Art. 4
 Kommission
+
 1 Es wird eine Kommission für die Verwendung des Fonds eingesetzt (die
+
 Kommission); diese prüft die Beitragsgesuche und nimmt Stellung zu
-ihnen. Sie kann auch Projekte erarbeiten und vorschlagen. Sie sorgt für
-eine zweckmässige Verwendung der Mittel.
+ihnen. Sie kann auch Projekte erarbeiten und vorschlagen. Sie sorgt für eine
+zweckmässige Verwendung der Mittel.
 2 Die Kommission besteht aus fünf bis sieben Mitgliedern, die vom
 Staatsrat ernannt werden.
 3 Sie ist administrativ der Direktion für Gesundheit und Soziales
@@ -70,17 +74,17 @@ Verwendung des Fonds, namentlich über die Gewährung und die Höhe von
 Beiträgen an Projekte zur Prävention und Bekämpfung der Spielsucht
 sowie über die Beteiligung an interkantonaler Zusammenarbeit.
 2 Entscheide über die Gewährung von Beiträgen in Höhe von mehr als
-20 000 Franken unterbreitet sie dem Staatsrat zur Genehmigung.
+50 000 Franken unterbreitet sie dem Staatsrat zur Genehmigung.
 Art. 6
 
 Verwaltung des Fonds und Aufsicht
 
-1 Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die
+1
 
+Der Fonds wird vom Kantonalen Sozialamt verwaltet. Er wird in die
 Bilanz des Staates aufgenommen.
 2 Die Verwendung des Fonds wird von der Direktion beaufsichtigt.
 3 Das Finanzinspektorat kontrolliert die Rechnung des Fonds.
-
 Art. 7
 
 Begünstigte
@@ -113,7 +117,9 @@ Die Kommission prüft das Dossier und fordert alle nötigen
 Zusatzinformationen oder Belege bei der Einrichtung an, die das Gesuch
 gestellt hat.
 Art. 9
+
 Inhalt des Beitragsgesuchs
+
 Das Gesuch muss namentlich Auskunft geben über:
 a) den Zweck der Einrichtung und deren spezifische Fachkenntnisse;
 b) die Entstehungsgeschichte des Projekts, dem das Beitragsgesuch gilt;
@@ -128,7 +134,9 @@ h) die Höhe des beantragten Beitrags;
 i) die geplante Dauer und gegebenenfalls die Massnahmen für den
 Fortbestand des Projekts.
 Art. 10
+
 Entscheid der Direktion
+
 Der Entscheid der Direktion wird der Einrichtung schriftlich mitgeteilt.
 Art. 11
 Inkrafttreten
