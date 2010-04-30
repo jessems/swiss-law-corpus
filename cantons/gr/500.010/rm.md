@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45830/rm"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/45832/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ c) la purschida da products a stans da fiera u da vendita;
 d) l'inscripziun da vehichels che appartegnan a la firma cun il num da la
 firma u dals products.
 
-1-1-2009
+1-7-2010
 
 1
 
@@ -67,39 +67,40 @@ dals nunfimaders
 fimadras e per
 fimaders
 
-2. procedura da
+2. cumpetenza
+
+3. procedura da
 multas
 disciplinaras
-a) premissas
+a) premissas 3 )
 
 b) procedura
 
-2
-
 Ordinaziun tar la lescha da sanadad
 
-Art. 4
+Art. 4 1)
 1
-La surfatscha da las localitads per fimadras e per fimaders dastga importar maximalmain in terz da la surfatscha da las localitads serradas ch'èn
-accessiblas al public, e quai durant l'entir temp ch'il manaschi è avert. Tar
-manaschis da restauraziun è decisiva la surfatscha ch'è destinada a la consumaziun da spaisas u da bavrondas. Er dancings, discotecas, bars (cun
-excepziun da las bars dals hotels) e nightclubs ston garantir per la protecziun da las nunfimadras e dals nunfimaders.
-2
 Localitads, da las qualas duas u dapli da las varts che las cunfineschan èn
 avertas cumplettamain, na valan betg sco localitads serradas.
+2
+Las localitads per fimadras e per fimaders ston esser ventiladas uschia,
+ch'il fim na disturba betg las persunas en las ulteriuras localitads.
 3
-Las localitads per fimadras e per fimaders ston vegnir marcadas sco talas
-cun in pictogram.
+...
 4
-Las localitads per fimadras e per fimaders ston esser separadas uschia
-che las nunfimadras e ch'ils nunfimaders na vegnan betg mulestads dal
-fim.
+...
 5
-L'access a las localitads per nunfimadras e per nunfimaders na dastga
-betg manar tras las localitads per fimadras e per fimaders.
+...
 6
-Igl è chaussa da las vischnancas da controllar che questas prescripziuns
-vegnian observadas.
+...
+Art. 4a 2)
+1
+La controlla, sche las directivas areguard las localitads per fimadras e per
+fimaders en ils edifizis ch'èn accessibels al public vegnan observadas, è
+chaussa da las vischnancas.
+La controlla da las disposiziuns davart la protecziun da las lavurantas e
+dals lavurants en localitads che n'èn betg accessiblas al public è chaussa
+da l'uffizi per industria, mastergn e lavur.
 Art. 5
 1
 La commembra u il commember da la suprastanza communala ch'è cumpetent per il sectur da la polizia respectivamain las terzas persunas ch'èn
@@ -119,23 +120,32 @@ quittanza. Cun pajar la multa va quella en vigur legala.
 3
 Sch'ina persuna fallibla na paja betg immediatamain la multa, survegn
 ella in formular da multa. Sch'ella paja la multa entaifer il termin, vegn il
-formular destruì. Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala cumpetenta ed i vegn exequida la procedura penala administrativa
-ordinaria cun adossar ils custs a la persuna fallibla.
 1
 
-1-1-2009
+1) versiun dals al. 1 e 2 sco er aboliziun dals al. 3 fin 6 tenor CR dals 13 d'avrigl
+
+2010; entrà en vigur il 1. da matg 2010
+2) integraziun tenor CR dals 13 d'avrigl 2010; entrà en vigur il 1. da matg 2010
+3) nova numeraziun da la marginala tenor CR dals 13 d'avrigl 2010; entrada en
+
+vigur il 1. da matg 2010
+
+2
+
+1-7-2010
 
 Ordinaziun tar la lescha da sanadad
 
 500.010
 
+formular destruì. Cas cuntrari vegn fatga ina denunzia tar l'autoritad communala cumpetenta ed i vegn exequida la procedura penala administrativa
+ordinaria cun adossar ils custs a la persuna fallibla.
+4
 Sch'ina persuna fallibla che ha ses domicil ordaifer la Svizra na paja betg
 immediatamain la multa, sto ella deponer l'import u prestar in'autra garanzia adequata.
 5
 En cas da cuntravenziuns d'uffants e da giuvenils che n'han betg anc
 cumplenì il 15avel onn da vegliadetgna il mument ch'il fatg vegn commess, na vegn betg applitgada la procedura da multas disciplinaras.
-4
-
 Art. 7
 1
 La quittanza conferma mo che l'import da la multa disciplinara è vegnì c) cuntegn da la
@@ -174,16 +184,15 @@ Art. 10
 1
 Persunas che cultiveschan diesch e dapli plantas da chonv han d'annun- 3. obligaziun
 ziar quai a l'uffizi da sanadad. Questa annunzia sto vegnir fatga avant che d'annunzia
-las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
-dal cumenzament da la ragisch fin al piz da la planta.
-
-1-1-2009
+1-7-2010
 
 3
 
 500.010
 
 Ordinaziun tar la lescha da sanadad
+las plantas cultivadas han cuntanschì in'autezza da 10 centimeters, mesirà
+dal cumenzament da la ragisch fin al piz da la planta.
 2
 L'annunzia sto cumpigliar las suandantas indicaziuns u ils suandants
 documents:
@@ -242,14 +251,14 @@ tgirunza u tgirunz cun ina scolaziun tenor CQ CCS, spezialista u spezialist
 da sanadad ESS, tgirunza u tgirunz DN I, tgirunza u tgirunz diplomà DN
 II (TPsi, TGM), tgirunza u tgirunz diplomà SPS, spezialista u spezialist
 d'assistenza ESA, assistenta u assistent da persunas attempadas (AFQ u
-cun ina renconuschientscha da la CDAS) sco er tgirunza u tgirunz da
-chasa AFQ ubain tgirunza u tgirunz da chasa qualifitgà che ha ina
-1-1-2009
+1-7-2010
 
 Ordinaziun tar la lescha da sanadad
 
 500.010
 
+cun ina renconuschientscha da la CDAS) sco er tgirunza u tgirunz da
+chasa AFQ ubain tgirunza u tgirunz da chasa qualifitgà che ha ina
 renconuschientscha chantunala e che ha absolvì ina furmaziun supplementara, ch'è renconuschida da l'uffizi da sanadad, en tractament da tgira
 ed en farmacologia e persunas che han in diplom ester ch'è renconuschì da
 la crusch cotschna svizra (CCS) u che han ina scolaziun equivalenta.
@@ -294,8 +303,7 @@ e) han in'apotecra conciliara u in apotecher conciliar;
 f) han persunal spezialisà per la tgira e per l'assistenza durant 24 uras;
 g) han ils indrizs, ils apparats ed ils meds auxiliars ch'èn necessaris per
 la tgira e per l'assistenza da las abitantas e dals abitants.
-
-1-1-2009
+1-7-2010
 
 5
 
@@ -360,7 +368,7 @@ suandants supplements:
 a) 15 pertschient per prestaziuns che n'èn betg suttamessas a la LAM;
 b) in temp da 10 minutas per di e per abitanta u per abitant dal stgalim
 SCRA 0.
-1-1-2009
+1-7-2010
 
 Ordinaziun tar la lescha da sanadad
 
@@ -415,7 +423,7 @@ d) ina tgirunza u in tgirunz diplomà stat a disposiziun per instruir e per
 assister il persunal che lavura en la tgira durant ils temps da tgira
 usitads.
 
-1-1-2009
+1-7-2010
 
 7
 
@@ -477,7 +485,7 @@ realisads;
 b) las collavuraturas ed ils collavuraturs absolvan furmaziuns
 supplementaras internas u externas en la dimensiun d'almain 1 pertschient da las uras da lavur che vegnan prestadas;
 
-1-1-2009
+1-7-2010
 
 Ordinaziun tar la lescha da sanadad
 c)
@@ -539,7 +547,7 @@ Diagnosas extraordinarias tar la mamma e tar l'uffant sto ella u el annunziar im
 3
 En cas da naschientschas d'in uffant mort è la spendrera u il spendrer
 obligà d'infurmar la media districtuala u il medi districtual.
-1-1-2009
+1-7-2010
 
 9
 
@@ -604,7 +612,7 @@ A la naturopata u al naturopat èsi scumandà:
 a) da prender giu sang e da far injecziuns u d'applitgar autras praticas
 che pon avair per consequenza blessuras corporalas u perditas da
 
-1-1-2009
+1-7-2010
 
 Ordinaziun tar la lescha da sanadad
 
@@ -665,7 +673,7 @@ Per lavurar sco osteopata u sco osteopat basegni ina permissiun.
 La permissiun per lavurar sco osteopata u sco osteopat vegn concedida,
 sche la petenta u sch'il petent posseda il diplom interchantunal ed ademplescha las ulteriuras premissas tenor l'artitgel 30 da la lescha da sanadad.
 
-1-1-2009
+1-7-2010
 
 11
 
@@ -741,4 +749,4 @@ Art. 39
 L'ordinaziun tar la lescha da sanadad dals 28 da mars 2006 vegn abolida.
 2
 Questa ordinaziun entra en vigur il 1. da schaner 2009.
-1-1-2009
+1-7-2010

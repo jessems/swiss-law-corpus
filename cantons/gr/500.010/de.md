@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45830/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/45832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Produktenamen.
 
 1) BR 110.100
 
-1.01.2009
+1.07.2010
 
 1
 
@@ -59,35 +59,42 @@ Produktenamen.
 Nichtraucherschutz
 1. Raucherräume
 
-2. Ordnungsbussenverfahren
-a) Voraussetzungen
+Verordnung zum Gesundheitsgesetz
+
+Art. 4 1)
+1
+Räume, bei denen zwei oder mehr der sie begrenzenden Flächen
+vollstän¬dig offen sind, gelten nicht als geschlossene Räume.
+2
+Die Räume für Raucherinnen und Raucher sind so zu belüften, dass
+Personen in den übrigen Räumen nicht durch Rauch belästigt wer-den.
+3
+...
+4
+...
+5
+...
+6
+...
+Art. 4a 2)
+Die Überprüfung der Einhaltung der Vorgaben bezüglich Raucherräume
+in öffentlich zugänglichen Gebäuden obliegt den Gemeinden.
+2
+Die Überprüfung der Bestimmungen zum Schutz der Arbeitnehmerinnen
+und Arbeitnehmer in nicht öffentlich zugänglichen Räumen obliegt dem
+Amt für Industrie, Gewerbe und Arbeit.
+
+2. Zuständigkeit
+
+1
+
+3. Ordnungsbussenverfahren
+a) Voraussetzungen 3)
+
+1
 
 b) Verfahren
 
-2
-
-Verordnung zum Gesundheitsgesetz
-
-Art. 4
-1
-Die Fläche der Räume für Raucherinnen und Raucher darf während der
-gesamten Dauer der Öffnungszeiten des Betriebes höchstens einen Drittel
-der Fläche der öffentlich zugänglichen geschlossenen Räume betragen.
-Bei Gastwirtschaftsbetrieben ist die der Konsumation von Speisen oder
-Getränken dienende Fläche massgebend. Dancings, Discotheken, Bars
-(ausgenommen Hotelbars) und Nachtclubs haben den Nichtraucherschutz
-ebenfalls zu gewährleisten.
-2
-Räume, bei denen zwei oder mehr der sie begrenzenden Flächen vollständig offen sind, gelten nicht als geschlossene Räume.
-3
-Die Räume für Raucherinnen und Raucher müssen mit einem Piktogramm als solche gekennzeichnet werden.
-4
-Die Räume für Raucherinnen und Raucher müssen so abgetrennt sein,
-dass die Nichtrauchenden durch den Rauch nicht beeinträchtigt werden.
-5
-Der Zugang zu den Räumlichkeiten für Nichtraucherinnen und Nichtraucher darf nicht durch die Räume für Raucherinnen und Raucher führen.
-6
-Die Überprüfung der Einhaltung dieser Vorgaben obliegt den Gemeinden.
 Art. 5
 Das für den Polizeibereich zuständige Mitglied des Gemeindevorstandes
 beziehungsweise die von der Gemeinde mit den polizeilichen Aufgaben
@@ -98,8 +105,6 @@ mit einer Ordnungsbusse von 50 Franken zu ahnden.
 Auf der Stelle darf die Ordnungsbusse nur erhoben werden, wenn die
 Widerhandlung vom Polizeiorgan selber beobachtet wurde, der Sachverhalt rechtlich und tatsächlich eindeutig ist sowie die fehlbare Person den
 ihr zur Last gelegten Sachverhalt anerkennt und sich schuldig bekennt.
-1
-
 Art. 6
 1
 Die fehlbare Person kann den Betrag sofort oder innert 30 Tagen bezahlen.
@@ -108,22 +113,31 @@ Bezahlt eine fehlbare Person die Busse sofort, erhält sie eine Quittung.
 Mit der Bezahlung wird die Busse rechtskräftig.
 3
 Bezahlt eine fehlbare Person die Busse nicht sofort, erhält sie ein Bussenformular. Bezahlt sie innert Frist, wird das Formular vernichtet. Andernfalls erfolgt die Verzeigung bei der zuständigen kommunalen Behörde
-und es wird das kostenpflichtige ordentliche Verwaltungsstrafverfahren
-durchgeführt.
-4
-Bezahlt eine fehlbare Person mit Wohnsitz ausserhalb der Schweiz die
-Busse nicht sofort, hat sie den Betrag zu hinterlegen oder eine andere angemessene Sicherheit zu leisten.
 
-1.01.2009
+1) Fassung der Absätze 1 und 2 sowie Aufhebung der Absätze 3 - 6 gemäss RB
+
+vom 13. April 2010; am 1. Mai 2010 in Kraft getreten.
+2) Einfügung gemäss RB vom 13. April 2010; am 1. Mai 2010 in Kraft getreten.
+3) Neue Nummerierung der Marginalie gemäss RB vom 13. April 2010; am 1. Mai
+
+2010 in Kraft getreten.
+
+2
+
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
+und es wird das kostenpflichtige ordentliche Verwaltungsstrafverfahren
+durchgeführt.
+4
+Bezahlt eine fehlbare Person mit Wohnsitz ausserhalb der Schweiz die
+Busse nicht sofort, hat sie den Betrag zu hinterlegen oder eine andere angemessene Sicherheit zu leisten.
 5
 Bei Widerhandlungen von Kindern und Jugendlichen, die zum Zeitpunkt
 der Tat das 15. Altersjahr noch nicht vollendet haben, findet das Ordnungsbussenverfahren keine Anwendung.
-
 Art. 7
 1
 Die Quittung bestätigt lediglich den Empfang des bezahlten Ordnungs- c) Inhalt der
@@ -157,20 +171,20 @@ Art. 10
 1
 Personen, die zehn und mehr Hanfpflanzen anbauen, haben dies dem 3. Meldepflicht
 Gesundheitsamt zu melden. Die Meldung hat zu erfolgen, bevor die
-angebauten Pflanzen eine Höhe von zehn Zentimeter, berechnet vom
-Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
-2
-Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
-a) die anzubauende Sorte;
 1) BR 500.000
 
-1.01.2009
+1.07.2010
 
 3
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
+angebauten Pflanzen eine Höhe von zehn Zentimeter, berechnet vom
+Wurzelansatz bis zum Pflanzenspitz, erreicht haben.
+2
+Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
+a) die anzubauende Sorte;
 b) die Herkunft des Saatgutes;
 c) die genaue Örtlichkeit und Grösse der Anbaufläche;
 d) die verantwortlichen Produzenten;
@@ -221,20 +235,19 @@ Fachmann Gesundheit FaGe, Pflegefachfrau oder Pflegefachmann DN I,
 dipl. Pflegefachfrau oder dipl. Pflegefachmann DN II (PsyKP, AKP), dipl.
 Pflegefachfrau HF oder dipl. Pflegefachmann HF; Fachfrau oder Fachmann Betreuung FaBe, Betagtenbetreuerin oder Betagtenbetreuer (EFZ
 oder SODK-Anerkennung) sowie Hauspflegerin oder Hauspfleger EFZ
-oder gelernte Hauspflegerin mit kantonaler Anerkennung und einer vom
-Gesundheitsamt anerkannten Weiterbildung in Behandlungspflege und
-Medikamentenlehre und Personen mit SRK-anerkanntem ausländischem
-Diplom oder gleichwertiger Ausbildung.
-
-1.01.2009
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
+oder gelernte Hauspflegerin mit kantonaler Anerkennung und einer vom
+Gesundheitsamt anerkannten Weiterbildung in Behandlungspflege und
+Medikamentenlehre und Personen mit SRK-anerkanntem ausländischem
+Diplom oder gleichwertiger Ausbildung.
+3
 Als Assistenzpersonal des Fachbereichs Pflege und Betreuung gelten:
 Pflegehelferin oder Pflegehelfer SRK, Pflegeassistentin oder Pflegeassistent, Betagtenbetreuerin oder Betagtenbetreuer (EFZ oder SODK-Anerkennung) sowie Hauspflegerin oder Hauspfleger EFZ oder gelernte Hauspflegerin mit kantonaler Anerkennung oder gleichwertige Ausbildung.
-3
 
 2.
 
@@ -259,20 +272,28 @@ d) die psychiatrische Betreuung der Bewohnerinnen und Bewohner gewährleisten;
 e) über eine Konsiliarapothekerin oder Konsiliarapotheker verfügen;
 f) in der Pflege und Betreuung rund um die Uhr Fachpersonal einsetzen;
 g) über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen.
-Art. 16
-1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen 3. Personell
-a) Qualitativ
-die qualitativen Anforderungen in personeller Hinsicht, wenn:
-a) die Leiterin oder der Leiter des Angebotes über ein vom Gesundheitsamt anerkanntes Diplom als Heimleiterin oder Heimleiter oder eine
-gleichwertige Ausbildung verfügt;
-1.01.2009
+
+1.07.2010
 
 5
 
 500.010
 
+3. Personell
+a) Qualitativ
+
+b) Quantitativ
+
+6
+
 Verordnung zum Gesundheitsgesetz
+
+Art. 16
+1
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen
+die qualitativen Anforderungen in personeller Hinsicht, wenn:
+a) die Leiterin oder der Leiter des Angebotes über ein vom Gesundheitsamt anerkanntes Diplom als Heimleiterin oder Heimleiter oder eine
+gleichwertige Ausbildung verfügt;
 b) die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung
 über ein eidgenössisches Diplom als Pflegefachperson oder ein gleichwertiges Diplom, eine vom Gesundheitsamt anerkannte Weiterbildung
 im Führungsbereich und eine vom Gesundheitsamt anerkannte Weiterbildung in der Pflege und Begleitung von Menschen mit psychischen
@@ -289,11 +310,6 @@ in Pflege und Betreuung verfügen.
 Das Gesundheitsamt kann befristete Ausnahmen gewähren, sofern der
 Betrieb nachweist, dass er nicht oder nicht ausreichend den Anforderungen entsprechendes Personal rekrutieren konnte. 85 Prozent des gemäss
 Artikel 17 notwendigen Personalbestandes dürfen dabei nicht unterschritten werden.
-
-b) Quantitativ
-
-6
-
 Art. 17
 1
 Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen
@@ -312,21 +328,17 @@ Zuschläge vorzunehmen:
 a) 15 Prozent für nicht KVG-pflichtige Leistungen;
 b) zehn Minuten Zeitaufwand pro Tag und Bewohnerin oder Bewohner
 der BESA-Stufe 0.
-4
-Auf dem sich aus Absatz 3 ergebenden Personalbestand sind folgende
-Zuschläge vorzunehmen:
-a) zehn Prozent für die nichtproduktive Zeit;
-b) zehn Prozent für die Gewährung von Zeitgutschriften für den Nachtdienst (23.00 Uhr bis 06.00 Uhr);
-
-1.01.2009
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-c)
-
-vier Prozent pro Stelle für die Qualitätssicherung und die Personalführung auf Stationsebene;
+Auf dem sich aus Absatz 3 ergebenden Personalbestand sind folgende
+Zuschläge vorzunehmen:
+a) zehn Prozent für die nichtproduktive Zeit;
+b) zehn Prozent für die Gewährung von Zeitgutschriften für den Nachtdienst (23.00 Uhr bis 06.00 Uhr);
+c) vier Prozent pro Stelle für die Qualitätssicherung und die Personalführung auf Stationsebene;
 d) 0.1 Stelle pro Lernende der Ausbildungsgänge Pflege und Betreuung;
 e) 0.2 Stellen pro Bewohnerin oder Bewohner von anerkannten Angeboten für Demenzkranke.
 5
@@ -334,6 +346,8 @@ Die Arbeitsleistungen von Lernenden der Ausbildungsgänge Pflege und
 Betreuung wird zu 30 Prozent angerechnet.
 6
 Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
+4
+
 Art. 18
 Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen haben fol- 4. Qualitätsvorgaben
 gende Qualitätsvorgaben zu erfüllen:
@@ -359,23 +373,30 @@ Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst
 rund um die Uhr bereitgestellt werden kann;
 d) eine diplomierte Pflegefachperson während den ordentlichen Pflegezeiten dem zur Pflege eingesetzten Personal für die Anleitung und
 Begleitung zur Verfügung steht.
-Art. 20
-1
-Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforde- 2. Personell
-a) Qualitativ
-rungen in personeller Hinsicht, wenn:
-a) die Geschäftsleiterin oder der Geschäftsleiter über eine abgeschlossene vom Gesundheitsamt anerkannte betriebswirtschaftliche oder
-eine gleichwertige Ausbildung verfügt;
-1.01.2009
+
+1.07.2010
 
 7
 
 500.010
 
-Verordnung zum Gesundheitsgesetz
-b)
+2. Personell
+a) Qualitativ
 
-die Leiterin oder der Leiter des Fachbereiches Pflege und Betreuung
+b) Quantitativ
+
+3. Strukturqualität
+
+8
+
+Verordnung zum Gesundheitsgesetz
+
+Art. 20
+1
+Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in personeller Hinsicht, wenn:
+a) die Geschäftsleiterin oder der Geschäftsleiter über eine abgeschlossene vom Gesundheitsamt anerkannte betriebswirtschaftliche oder
+eine gleichwertige Ausbildung verfügt;
+b) die Leiterin oder der Leiter des Fachbereiches Pflege und Betreuung
 über ein eidgenössisches Diplom als Pflegefachperson sowie über ein
 vom Gesundheitsamt anerkanntes Nachdiplom in Pflege oder eine
 gleichwertige Weiterbildung verfügt;
@@ -387,13 +408,6 @@ den Pflegehelferinnenkurs des Schweizerischen Roten Kreuzes absolviert hat.
 2
 Das Gesundheitsamt kann befristete Ausnahmen bei den Weiterbildungserfordernissen von litera b und c gewähren, sofern der Dienst nachweist,
 dass er nicht diese Anforderungen erfüllendes Personal rekrutieren konnte.
-
-b) Quantitativ
-
-3. Strukturqualität
-
-8
-
 Art. 21
 Die Dienste der häuslichen Pflege und Betreuung erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn
 a) die Personalstruktur gemäss Artikel 22 litera c und d gegeben ist;
@@ -410,13 +424,17 @@ Prozent der geleisteten Stunden interne oder externe Weiterbildungen;
 c) die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
 gemäss Artikel 7 Absatz 2 litera b der Krankenpflege-Leistungsverordnung zu maximal 15 Prozent von pflegerischem Assistenzpersonal
 verrichtet werden;
-d) die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
-gemäss Artikel 7 Absatz 2 litera c der Krankenpflege-Leistungsverordnung zu maximal 75 Prozent von pflegerischem Assistenzpersonal
-verrichtet werden.
 
-1.01.2009
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
+d)
+
+500.010
+
+die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
+gemäss Artikel 7 Absatz 2 litera c der Krankenpflege-Leistungsverordnung zu maximal 75 Prozent von pflegerischem Assistenzpersonal
+verrichtet werden.
 
 III.
 
@@ -425,8 +443,6 @@ Berufsausübungsbewilligungen
 1.
 
 ALLGEMEINE BESTIMMUNGEN
-
-500.010
 
 Art. 23
 1
@@ -462,23 +478,15 @@ verpflichtet, eine Ärztin beziehungsweise einen Arzt beizuziehen.
 Aussergewöhnliche Befunde bei Mutter und Kind hat sie beziehungsweise er unverzüglich einer Ärztin beziehungsweise einem Arzt zu melden.
 3
 Bei Totgeburten ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, den Bezirksarzt beziehungsweise die Bezirksärztin zu benachrichtigen.
-Art. 27
-Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungs- Naturheilpraktikerin/Naturheilweise als Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
-praktiker
-a) für den Fachbereich Homöopathie: über eine Registrierung beim Er- 1. Bewilligungsfahrungsmedizinischen Register, die erfolgreiche Absolvierung der voraussetzungen
-Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den
 
-1.01.2009
+1.07.2010
 
 9
 
 500.010
 
-Verordnung zum Gesundheitsgesetz
-
-b)
-
-c)
+Naturheilpraktikerin/Naturheilpraktiker
+1. Bewilligungsvoraussetzungen
 
 2. Bewilligungserteilung
 
@@ -489,14 +497,19 @@ von Arzneimitteln
 
 10
 
+Verordnung zum Gesundheitsgesetz
+
+Art. 27
+Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
+a) für den Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register, die erfolgreiche Absolvierung der
+Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den
 Weiterbildungstitel der Foederatio Pharmaceutica Helvetiae in
 Klassischer Homöopathie;
-für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
-für den Fachbereich Traditionelle Europäische Naturheilkunde: über
+b) für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
+c) für den Fachbereich Traditionelle Europäische Naturheilkunde: über
 eine Registrierung beim Erfahrungsmedizinischen Register oder die
 erfolgreiche Absolvierung der Prüfung bei der Schulprüfungs- und
 Anerkennungskommission der Naturärztevereinigung der Schweiz.
-
 Art. 28
 Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als Naturheilpraktiker wird im Umfang der Registrierung beim erfahrungsmedizinischen Register beziehungsweise der durch Experten der
 betreffenden Berufsorganisation geprüften Methode oder Methodengruppe erteilt.
@@ -519,14 +532,13 @@ der Abgabekategorien C bis E als "Arzneimittelempfehlung" zu kennzeichnen.
 Art. 30
 Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es
 untersagt:
-a) Blutentnahmen und Injektionen vorzunehmen oder anderweitige
-Praktiken anzuwenden, die Körperverletzungen und Blutungen zur
-Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das Ansetzen von Blutegeln;
-b) Substanzen und physikalische Mittel anzuwenden, welche die Gesundheit gefährden;
 
-1.01.2009
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
+a)
+
+b)
 c)
 d)
 e)
@@ -534,6 +546,10 @@ f)
 
 500.010
 
+Blutentnahmen und Injektionen vorzunehmen oder anderweitige
+Praktiken anzuwenden, die Körperverletzungen und Blutungen zur
+Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das Ansetzen von Blutegeln;
+Substanzen und physikalische Mittel anzuwenden, welche die Gesundheit gefährden;
 medizinische Interventionen sowie chirurgische und geburtshilfliche
 Verrichtungen vorzunehmen;
 übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
@@ -566,18 +582,17 @@ Art. 33
 1
 Die Tätigkeit als Osteopathin oder als Osteopath bedarf einer Bewilli- Ostheopatie
 gung.
-2
-Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
-
-1.01.2009
+1.07.2010
 
 11
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
+Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
 interkantonale Diplom besitzt und die weiteren Voraussetzungen nach
 Artikel 30 des Gesundheitsgesetzes 1) erfüllt.
+2
 
 3.
 Dauer
@@ -596,8 +611,6 @@ Arzneimittelabgabe durch
 Ärzte
 Notfalldienst der
 Apotheken
-
-2. Naturheilkunde
 
 RECHTE UND PFLICHTEN
 
@@ -625,20 +638,20 @@ Angebote zur stationären Pflege und Betreuung von Langzeitpatienten
 und von betagten Personen sowie von Diensten der häuslichen Pflege und
 Betreuung haben bis spätestens 31. Dezember 2010 die Bewilligungsvoraussetzungen gemäss Artikel 14 ff. beziehungsweise Artikel 19 ff. zu
 erfüllen.
-Art. 38
-Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wur-
 
 1) BR 500.000
 
 12
 
-1.01.2009
+1.07.2010
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-den, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
+Art. 38
+Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Sta- 2. Naturheilkunde
+tuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
 Art. 39
 Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 1) wird auf- Aufhebung
 bisherigen
@@ -651,6 +664,6 @@ Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 1) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
 
-1.01.2009
+1.07.2010
 
 13

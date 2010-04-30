@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45830/it"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/45832/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ d) l'iscrizione su veicoli di proprietà della ditta di nomi di ditte o di prodo
 
 1) CSC 110.100
 
-1.1.2009
+1.7.2010
 
 1
 
@@ -63,33 +63,44 @@ non fumatori
 1. Spazi per
 fumatori
 
+2. Competenza
+
 Ordinanza relativa alla legge sull'igiene pubblica
 
-Art. 4
+Art. 4 1)
 1
-Sull'arco dell'intero orario d'apertura dell'esercizio, la superficie degli
-spazi per fumatori può occupare al massimo un terzo della superficie degli
-spazi chiusi accessibili al pubblico. Per gli esercizi pubblici è determinante la superficie destinata al consumo di pasti o bevande. Anche dancing, discoteche, bar (ad eccezione dei bar di alberghi) e night club
-devono garantire la protezione dei non fumatori.
-2
 Gli spazi delimitati da due o più superfici completamente aperte non
 sono considerati spazi chiusi.
+2
+La ventilazione degli spazi separati per fumatori deve essere tale per cui
+le persone che si trovano negli altri spazi non vengano infastidite dal
+fumo.
 3
-Gli spazi per i fumatori devono essere contrassegnati come tali con un
-pittogramma.
+...
 4
-Gli spazi per fumatori devono essere separati in modo tale che il fumo
-non rechi fastidio ai non fumatori.
+...
 5
-L'accesso agli spazi per non fumatori non deve passare attraverso gli
-spazi destinati ai fumatori.
+...
 6
-Il controllo del rispetto di queste prescrizioni spetta ai comuni.
+...
+Art. 4a 2)
+1
+Il controllo del rispetto delle prescrizioni concernenti gli spazi per fumatori in edifici accessibili al pubblico compete ai comuni.
+2
+Il controllo delle disposizioni concernenti la protezione dei lavoratori in
+spazi non accessibili al pubblico compete all'Ufficio per l'industria, arti e
+mestieri e lavoro.
+Art.
 
-Art. 5
-2. Procedura di
-Il membro della Sovrastanza comunale competente per i compiti di polimulta disciplinare zia, rispettivamente terzi ai quali il comune ha affidato tali compiti sono
-a) Presupposti
+3. Procedura di
+multa disciplinare
+a) Presupposti 3)
+
+b) Procedura
+
+5
+
+Il membro della Sovrastanza comunale competente per i compiti di polizia, rispettivamente terzi ai quali il comune ha affidato tali compiti sono
 autorizzati a punire con una multa disciplinare di 50 franchi le
 contravvenzioni alle disposizioni per la protezione dei non fumatori
 conformemente all'articolo 15a capoverso 1 della legge.
@@ -97,10 +108,6 @@ conformemente all'articolo 15a capoverso 1 della legge.
 La multa disciplinare può essere riscossa sul posto soltanto se l'infrazione è stata osservata direttamente dall'organo di polizia, se la fattispecie
 è giuridicamente e materialmente inequivocabile, nonché se il contravventore riconosce la fattispecie imputatagli e si dichiara colpevole.
 1
-
-b) Procedura
-
-2
 
 Art. 6
 1
@@ -111,24 +118,32 @@ Se il contravventore paga immediatamente la multa, gli viene rilasciata
 una ricevuta. Con il pagamento, la multa passa in giudicato.
 3
 Se il contravventore non paga immediatamente la multa, gli viene rilasciato un modulo della multa. Se paga entro il termine, il modulo viene
+1) Testo dei capoversi 1 e 2, nonché abrogazione dei capoversi 3 - 6 giusta DG del
+
+13 aprile 2010; entrati in vigore il 1° maggio 2010
+2) Introduzione giusta DG del 13 aprile 2010; entrata in vigore il 1° maggio 2010
+3) Nuova numerazione del titolo marginale giusta DG del 13 aprile 2010; entrata
+
+in vigore il 1° maggio 2010
+
+2
+
+1.7.2010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
 distrutto. In caso contrario si procede alla denuncia presso la competente
 autorità comunale e viene avviata la procedura penale amministrativa
 ordinaria, soggetta a spese.
 4
 Se il contravventore domiciliato all'estero non paga immediatamente la
 multa, deve depositarne l'importo oppure fornire un'altra garanzia adeguata.
-
-1.1.2009
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
+5
 La procedura di multa disciplinare non trova applicazione in caso di
 infrazioni commesse da bambini e adolescenti che al momento del fatto
 non avevano ancora compiuto il 15° anno d'età.
-5
-
 Art. 7
 1
 La ricevuta conferma unicamente la ricezione dell'importo della multa c) Contenuto
@@ -163,35 +178,17 @@ prestano al consumo quale sostanza stupefacente, se la persona o la ditta
 richiedente dispone di una relativa autorizzazione d'eccezione dell'Ufficio
 federale della sanità pubblica e se la sostanza adatta al consumo quale
 stupefacente ottenuta dalla canapa viene utilizzata sotto controllo medico.
-Art. 10
-1
-Le persone che coltivano dieci e più piante di canapa devono notificarlo 3. Obbligo di
-all'Ufficio dell'igiene pubblica. La notifica deve avvenire prima che le notifica
-piante coltivate abbiano raggiunto un'altezza di dieci centimetri, misurata
-dall'inserzione delle radici alla punta.
-2
-La notifica deve includere le seguenti indicazioni, rispettivamente la
-seguente documentazione:
-a) la varietà coltivata;
+
 1) CSC 500.000
 
-1.1.2009
+1.7.2010
 
 3
 
 500.010
 
-Ordinanza relativa alla legge sull'igiene pubblica
-b) la provenienza della semente;
-c) il luogo preciso e le dimensioni esatte della superficie coltivata;
-d) i produttori responsabili;
-e) il previsto scopo di utilizzo;
-f) il contratto di acquisto.
-3
-L'obbligo di notifica decade se nell'ambito del rilevamento dei dati
-strutturali ha avuto luogo una notifica preventiva della coltivazione
-all'Ufficio per l'agricoltura e la geoinformazione, con le indicazioni e la
-documentazione secondo il capoverso 2.
+3. Obbligo di
+notifica
 
 Inoltro della
 domanda
@@ -203,6 +200,29 @@ Personale di cura
 e di assistenza
 
 4
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+Art. 10
+1
+Le persone che coltivano dieci e più piante di canapa devono notificarlo
+all'Ufficio dell'igiene pubblica. La notifica deve avvenire prima che le
+piante coltivate abbiano raggiunto un'altezza di dieci centimetri, misurata
+dall'inserzione delle radici alla punta.
+2
+La notifica deve includere le seguenti indicazioni, rispettivamente la
+seguente documentazione:
+a) la varietà coltivata;
+b) la provenienza della semente;
+c) il luogo preciso e le dimensioni esatte della superficie coltivata;
+d) i produttori responsabili;
+e) il previsto scopo di utilizzo;
+f) il contratto di acquisto.
+3
+L'obbligo di notifica decade se nell'ambito del rilevamento dei dati
+strutturali ha avuto luogo una notifica preventiva della coltivazione
+all'Ufficio per l'agricoltura e la geoinformazione, con le indicazioni e la
+documentazione secondo il capoverso 2.
 
 II.
 
@@ -230,7 +250,13 @@ Le cure infermieristiche possono essere fornite soltanto da personale
 specialistico e ausiliario del settore cura e assistenza.
 2
 È considerato personale specialistico del settore cura e assistenza: infermiere con formazione CC CRS, operatore sociosanitario, infermiere LD I,
-infermiere LD II (infermiere psichiatrico, CIG), infermiere dipl. SSS, operatore socioassistenziale, assistente alle persone anziane (riconoscimento
+infermiere LD II (infermiere psichiatrico, CIG), infermiere dipl. SSS, ope1.7.2010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
+ratore socioassistenziale, assistente alle persone anziane (riconoscimento
 AFC o CDOS), nonché infermiere di cure a domicilio AFC o aiuto familiare qualificato con riconoscimento cantonale e con un perfezionamento
 professionale in cure mediche e farmacologia riconosciuto dall'Ufficio
 dell'igiene pubblica e personale con un diploma estero riconosciuto CRS o
@@ -238,12 +264,6 @@ una formazione equivalente.
 3
 È considerato personale ausiliario del settore cura e assistenza: aiuto
 infermiere CRS, assistente di cura, assistente alle persone anziane (AFC o
-1.1.2009
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
 riconoscimento CDOS), nonché aiuto familiare AFC o aiuto familiare
 qualificato con riconoscimento cantonale o formazione equivalente.
 
@@ -281,20 +301,19 @@ Art. 16
 Case per anziani e di cura, unità di cura e appartamenti protetti soddi- 3. Personale
 a) Qualità
 sfano le esigenze di qualità relative al personale se:
-a) il responsabile dell'offerta dispone di un diploma di direttore di casa di
-cura riconosciuto dall'Ufficio dell'igiene pubblica o di una formazione
-equivalente;
-b) il responsabile del settore cura e assistenza dispone di un diploma
-federale di infermiere o di un diploma equivalente, di un perfezionamento professionale nel settore della gestione riconosciuto dall'Ufficio
-dell'igiene pubblica e di un perfezionamento professionale nella cura e
-
-1.1.2009
+1.7.2010
 
 5
 
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
+a) il responsabile dell'offerta dispone di un diploma di direttore di casa di
+cura riconosciuto dall'Ufficio dell'igiene pubblica o di una formazione
+equivalente;
+b) il responsabile del settore cura e assistenza dispone di un diploma
+federale di infermiere o di un diploma equivalente, di un perfezionamento professionale nel settore della gestione riconosciuto dall'Ufficio
+dell'igiene pubblica e di un perfezionamento professionale nella cura e
 nell'accompagnamento di persone con malattie psichiche riconosciuto
 dall'Ufficio dell'igiene pubblica.
 c) il responsabile del reparto o della struttura diurna per persone affette
@@ -336,7 +355,16 @@ All'effettivo di personale che risulta dal capoverso 3 vanno aggiunti i
 seguenti supplementi:
 a) il dieci percento per il tempo improduttivo;
 b) il dieci percento per la concessione di accrediti di tempo per il servizio notturno (dalle ore 23:00 alle ore 6:00);
-c) il quattro percento per impiego per garantire la qualità e per la
+
+1.7.2010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
+c)
+
+il quattro percento per impiego per garantire la qualità e per la
 gestione del personale a livello di reparto;
 d) 0,1 impieghi per apprendista dei cicli di formazione cura e assistenza;
 e) 0,2 impieghi per ospite di offerte riconosciute per persone affette da
@@ -344,16 +372,8 @@ demenza.
 5
 Le prestazioni lavorative di apprendisti dei cicli di formazione cura e
 assistenza vengono riconosciute in misura del 30 percento.
-
-1.1.2009
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
 6
 In singoli casi l'Ufficio dell'igiene pubblica può prevedere delle eccezioni.
-
 Art. 18
 Le case per anziani e di cura, le unità di cura e gli appartamenti protetti 4. Direttive sulla
 qualità
@@ -387,7 +407,17 @@ I servizi di cura e assistenza a domicilio soddisfano i requisiti dal punto 2. P
 a) Qualità
 di vista del personale se:
 a) il direttore dispone di una formazione in economia aziendale riconosciuta dall'Ufficio dell'igiene pubblica o di una formazione equivalente;
-b) il responsabile del settore cura e assistenza dispone di un diploma
+
+1.7.2010
+
+7
+
+500.010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+b)
+
+il responsabile del settore cura e assistenza dispone di un diploma
 federale di infermiere, nonché di un postdiploma in cure riconosciuto
 dall'Ufficio dell'igiene pubblica o di una formazione equivalente;
 c) il capointervento è in possesso di un diploma federale di infermiere,
@@ -395,26 +425,15 @@ di un attestato di un perfezionamento professionale quale capointervento riconos
 formazione per la verifica del bisogno di cura e assistenza.
 d) il personale ausiliario di cura e assistenza ha seguito perlomeno il
 corso per aiuto infermiere della Croce Rossa Svizzera.
-
-1.1.2009
-
-7
-
-500.010
-
-Ordinanza relativa alla legge sull'igiene pubblica
+2
 L'Ufficio dell'igiene pubblica può concedere eccezioni limitate nel tempo
 riguardo ai requisiti di perfezionamento professionale di cui alle lettere b e
 c se il servizio dimostra di non aver potuto reclutare personale corrispondente a questi requisiti.
-
-2
 
 b) Quantità
 
 3. Qualità della
 struttura
-
-Campo di attività
 
 8
 
@@ -436,6 +455,10 @@ misura pari almeno all'uno percento delle ore prestate;
 c) la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera b dell'ordinanza sulle prestazioni vengono fornite in misura del 15 percento al massimo da personale di cura ausiliario;
 d) la struttura del personale è tale che prestazioni di cura conformemente all'articolo 7 capoverso 2 lettera c dell'ordinanza sulle prestazioni vengono fornite in misura del 75 percento al massimo da personale di cura ausiliario.
 
+1.7.2010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
 III.
 
 Autorizzazioni all'esercizio della professione
@@ -444,22 +467,17 @@ Autorizzazioni all'esercizio della professione
 
 DISPOSIZIONI GENERALI
 
+500.010
+
 Art. 23
 1
-Le persone che sono in possesso di un'autorizzazione all'esercizio della
+Le persone che sono in possesso di un'autorizzazione all'esercizio della Campo di attività
 professione devono limitarsi, nell'esercizio della loro professione, al
 campo di attività corrispondente alla formazione e al perfezionamento
 professionale specifici per la professione.
 2
 Se il trattamento dello stato di una persona supera le loro conoscenze e
 capacità professionali specifiche, sono tenute a chiamare a consulto una
-
-1.1.2009
-
-Ordinanza relativa alla legge sull'igiene pubblica
-
-500.010
-
 persona che dispone delle rispettive conoscenze e capacità professionali
 specifiche.
 
@@ -499,27 +517,20 @@ a) per il settore omeopatia: una registrazione presso il Registro di medi- l'aut
 cina empirica, il superamento dell'esame presso l'Associazione esame
 svizzero di omeopatia o il titolo di formazione in omeopatia classica
 della Foederatio Pharmaceutica Helvetiae;
-b) per il settore medicina tradizionale cinese: una registrazione presso il
-Registro di medicina empirica o il superamento dell'esame presso
-l'Organizzazione professionale svizzera della medicina tradizionale
-cinese;
-c) per il settore naturopatia tradizionale europea: una registrazione
-presso il Registro di medicina empirica o il superamento dell'esame
-presso la Commissione d'esame e di certificazione dell'Associazione
-svizzera dei naturopati.
-Art. 28
-L'autorizzazione all'esercizio della professione di terapeuta naturalista 2. Rilascio
-viene rilasciata secondo la registrazione presso il Registro di medicina dell'autorizzazione
 
-1.1.2009
+1.7.2010
 
 9
 
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
-empirica, rispettivamente secondo il metodo esaminato da esperti
-dell'organizzazione professionale in questione.
+b)
+
+c)
+
+2. Rilascio
+dell'autorizzazione
 
 3. Utilizzo di
 medicamenti
@@ -527,12 +538,22 @@ medicamenti
 4. Obblighi
 professionali
 
-Psicoterapeuta;
-requisito per
-l'ammissione
-
 10
 
+per il settore medicina tradizionale cinese: una registrazione presso il
+Registro di medicina empirica o il superamento dell'esame presso
+l'Organizzazione professionale svizzera della medicina tradizionale
+cinese;
+per il settore naturopatia tradizionale europea: una registrazione
+presso il Registro di medicina empirica o il superamento dell'esame
+presso la Commissione d'esame e di certificazione dell'Associazione
+svizzera dei naturopati.
+
+Art. 28
+L'autorizzazione all'esercizio della professione di terapeuta naturalista
+viene rilasciata secondo la registrazione presso il Registro di medicina
+empirica, rispettivamente secondo il metodo esaminato da esperti
+dell'organizzazione professionale in questione.
 Art. 29
 1
 Al terapeuta naturalista è permesso l'utilizzo di medicamenti ammessi
@@ -555,9 +576,18 @@ le malattie veneree;
 e) procedere a manipolazioni alla colonna vertebrale e all'apparato
 motorio;
 f) stilare perizie ufficiali, rilasciare certificati e attestazioni ufficiali.
+
+1.7.2010
+
+Ordinanza relativa alla legge sull'igiene pubblica
+
+500.010
+
 Art. 31
-L'autorizzazione all'attività psicoterapeutica viene rilasciata ai candidati
+L'autorizzazione all'attività psicoterapeutica viene rilasciata ai candidati Psicoterapeuta;
+requisito per
 senza diploma federale di medico che comprovano:
+l'ammissione
 a) un titolo di studio in psicologia quale materia principale o una
 combinazione di materie corrispondente presso un'università
 svizzera. In casi motivati l'Ufficio dell'igiene pubblica può
@@ -566,22 +596,12 @@ b) una formazione basata su un metodo psicoterapeutico scientificamente riconosc
 applicazione;
 c) l'applicazione approfondita del metodo psicoterapeutico scelto sulla
 propria persona e su altre persone sotto controllo specialistico;
-1.1.2009
-
-Ordinanza relativa alla legge sull'igiene pubblica
-d)
-e)
-f)
-
-500.010
-
-conoscenze teoriche sufficienti relative all'insieme dello sviluppo
+d) conoscenze teoriche sufficienti relative all'insieme dello sviluppo
 della personalità e ai suoi disturbi (inclusi quelli nell'infanzia e nell'adolescenza), su basi scientificamente riconosciute;
-un'attività pratica che includa l'insieme degli stati psicopatologici
+e) un'attività pratica che includa l'insieme degli stati psicopatologici
 dell'età adulta e/o dell'infanzia e dell'adolescenza. Essa può essere
 parte della formazione psicoterapeutica;
-400 sedute di terapia.
-
+f) 400 sedute di terapia.
 Art. 32
 La direzione medica del servizio di salvataggio e il medico presente sul Soccorritore
 luogo dell'emergenza possono autorizzare il soccorritore professionale a professionale;
@@ -609,31 +629,33 @@ deceduta viene concessa per un massimo di un anno.
 3
 L'autorizzazione può essere prolungata.
 
-4.
-
-DIRITTI E DOVERI
-
-Art. 35
-La confezione originale più piccola è determinata dal Compendio svizzero Consegna di
-medicamenti da
-dei medicamenti®.
-parte di medici
-Art. 36
-Il servizio di pronto soccorso continuato è garantito se un titolare di un Servizio di pronto
-delle
-diploma federale di farmacista o di un diploma di farmacista riconosciuto soccorso
-farmacie
-in tutta la Svizzera è raggiungibile telefonicamente 24 ore su 24 e se la
-dispensazione di medicamenti è assicurata entro 30 minuti.
 1) CSC 500.000
 
-1.1.2009
+1.7.2010
 
 11
 
 500.010
 
 Ordinanza relativa alla legge sull'igiene pubblica
+
+4.
+Consegna di
+medicamenti da
+parte di medici
+
+Servizio di pronto
+soccorso delle
+farmacie
+
+Art. 35
+La confezione originale più piccola è determinata dal Compendio svizzero
+dei medicamenti®.
+Art. 36
+Il servizio di pronto soccorso continuato è garantito se un titolare di un
+diploma federale di farmacista o di un diploma di farmacista riconosciuto
+in tutta la Svizzera è raggiungibile telefonicamente 24 ore su 24 e se la
+dispensazione di medicamenti è assicurata entro 30 minuti.
 
 IV.
 Disposizioni
@@ -647,6 +669,8 @@ diritto previgente,
 entrata in vigore
 
 12
+
+DIRITTI E DOVERI
 
 Disposizioni finali
 
@@ -673,4 +697,4 @@ viene abrogata.
 2
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-1.1.2009
+1.7.2010
