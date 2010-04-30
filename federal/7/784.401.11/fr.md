@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordonnance du DETEC du 5 octobre 2007 sur la radio et la télévision"
 lang: "fr"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la radio et la télévision
 
 784.401.11
 
-du 5 octobre 2007 (Etat le 1er octobre 2009)
+du 5 octobre 2007 (Etat le 1er mai 2010)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -90,7 +90,7 @@ Exigences en matière de comptes annuels
 
 1 Les diffuseurs concessionnaires établissent les comptes annuels selon les disposi-
 
-tions du code des obligations (CO)3 relatives à la comptabilité commerciale qui sont
+tions du code des obligations 3 relatives à la comptabilité commerciale qui sont
 applicables aux sociétés anonymes. L’OFCOM peut édicter des directives complémentaires, notamment pour garantir l’intégralité des données ainsi que pour évaluer le
 patrimoine et les transactions commerciales.
 2 L’OFCOM établit un plan comptable obligatoire pour la présentation des comptes
@@ -125,12 +125,14 @@ Rapport de l’organe de révision
 (art. 27, al. 6, ORTV)
 
 La révision des comptes annuels doit être conforme aux dispositions du code des
-obligations.
+obligations4.
 
 3
+4
 
 2
 
+RS 220
 RS 220
 
 Radio et télévision - O du DETEC
@@ -205,7 +207,7 @@ ni à la diffusion de communications nécessaires à l’exploitation, ni aux co
 émanant des autorités visés à l’art. 8, al. 3, LRTV.
 3 La qualité de l’image et du son d’un programme à accès garanti doit atteindre au
 
-moins la valeur 4 résultant de l’évaluation subjective effectuée selon les recommandations4 ITU-R-BT.500-11 (image) et ITU-R-BS.1116-1 (son).
+moins la valeur 4 résultant de l’évaluation subjective effectuée selon les recommandations5 ITU-R-BT.500-11 (image) et ITU-R-BS.1116-1 (son).
 4 S’il
 
 suspecte que la condition de qualité énoncée à l’al. 3 n’est pas remplie,
@@ -239,6 +241,10 @@ b.
 à la diffusion analogique sur des lignes de programmes de radio ayant été
 diffusés originellement en mode numérique.
 
+2bis Sur demande, l’OFCOM peut dispenser un fournisseur de services de télécommunication de l’obligation de diffuser des services associés lorsque, pour des raisons
+techniques, cela nécessite un investissement disproportionné. Le fournisseur de
+services de télécommunication dispensé de l’obligation de transmettre informe
+annuellement l’OFCOM de l’état de la technique.6
 3 Un fournisseur de services de télécommunication ne doit satisfaire aux obligations
 
 énoncées dans le présent article que dans la mesure où il possède une réelle influence
@@ -252,9 +258,18 @@ Lorsqu’un fournisseur de services de télécommunication détermine l’occupa
 canaux dans les appareils de réception en vue d’une diffusion analogique, il doit
 diffuser sur les premiers canaux:
 
-4
+5
+6
 
 4
+
+Union internationale des télécommunications (www.itu.int)
+Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+
+Radio et télévision - O du DETEC
+
+784.401.11
 
 a.
 
@@ -266,13 +281,7 @@ b.
 les programmes mentionnés à l’art. 59, al. 1, let. b, LRTV qui disposent d’une
 concession assortie d’un mandat de prestations, dans leur zone de desserte.
 
-Union internationale des télécommunications (www.itu.int)
-
-Radio et télévision - O du DETEC
-
 Section 2
-
-784.401.11
 
 Soutien à la diffusion de programmes de radio
 
@@ -281,7 +290,7 @@ Art. 10
 1 Un diffuseur a droit à une contribution visée à l’art. 57, al. 1, LRTV lorsque la
 
 diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts
-d’exploitation annuels supérieurs à 0,57 franc par personne desservie.5
+d’exploitation annuels supérieurs à 0,57 franc par personne desservie.7
 2 Les coûts d’exploitation comprennent les coûts assumés par le diffuseur pour:
 
 a.
@@ -305,6 +314,9 @@ Technologies de transmission soutenues
 (art. 50, al. 2, ORTV)
 
 Les diffuseurs de programmes avec un accès garanti peuvent recevoir une contribution aux investissements, prévue à l’art. 58 LRTV, pour les technologies de diffusion hertziennes terrestres suivantes:
+
+7
+
 a.
 
 Terrestrial Digital Audio Broadcasting (T-DAB);
@@ -317,14 +329,20 @@ c.
 
 Digital Video Broadcasting for Handheld Terminals (DVB-H).
 
-Art. 12
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4737).
 
-Amortissements imputables des investissements
+5
+
+784.401.11
+Art. 128
+
+Télécommunications
+
+Investissements imputables
 (art. 51, al. 2, ORTV)
 
-1 Au titre de l’amortissement des investissements, sont prises en compte les dépenses
-
-consenties pour:
+Au titre de l’investissement, sont prises en compte les dépenses consenties pour:
 a.
 
 les installations destinées à la diffusion, au conditionnement technique et au
@@ -334,21 +352,20 @@ b.
 
 la planification et la construction des réseaux de diffusion.
 
-2 L’OFCOM détermine les dépenses imputables pour chaque installation et chaque
+Art. 12a9
 
-prestation.
+Participations aux investissements d’un tiers
 
-5
+Lorsqu’un diffuseur participe aux investissements d’un tiers qui établit un réseau
+d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d’un prêt.
+Art. 12b10
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
-1er oct. 2009 (RO 2009 4737).
+Utilisation de la contribution d’investissement conformément
+au but prévu
 
-5
-
-784.401.11
+Les diffuseurs concernés sont tenus de prouver que la contribution d’investissement a
+été utilisée de manière conforme au but prévu.
 Art. 13
-
-Télécommunications
 
 Procédure
 (art. 51 ORTV)
@@ -375,6 +392,24 @@ desserte donnée et donc à quel moment le droit du diffuseur de recevoir une co
 la zone de desserte, disposent d’un appareil de réception adéquat.
 3 La contribution est versée la dernière fois dans l’année où la valeur limite fixée dans
 la décision d’allocation a été atteinte.
+
+8
+9
+10
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1505).
+Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+
+Radio et télévision - O du DETEC
+
+784.401.11
+
 4 Le nombre de personnes disposant d’un appareil adéquat est déterminé sur la base
 
 des données collectées par la Fondation pour les études d’audience.
@@ -385,11 +420,9 @@ par le diffuseur ou au moment du premier versement d’une indemnité du diffuse
 des tiers. La date la plus précoce est déterminante.
 
 Chapitre 4
-
-Publication des résultats des études d’audience
-
 Art. 15
 
+Publication des résultats des études d’audience
 Données relatives à la réception
 (art. 74, al. 2, let. a, ORTV)
 
@@ -412,12 +445,6 @@ Fondation pour les études d’audience doit publier les données relatives à
 l’utilisation des programmes de radio et de télévision pour chacune des trois régions
 des langues officielles.
 
-6
-
-Radio et télévision - O du DETEC
-
-784.401.11
-
 2 Les données publiées doivent être exprimées dans les unités de mesure en termes de
 
 pénétration, en valeur absolue et en valeur relative, et en termes de durée d’utilisation
@@ -434,7 +461,13 @@ pour quelles combinaisons d’unités de mesures et de caractéristiques.
 
 télévision doit également être indiquée.
 
+7
+
+784.401.11
+
 Chapitre 5
+
+Télécommunications
 
 Evénements d’importance majeure pour la société
 
@@ -452,24 +485,23 @@ Entrée en vigueur
 Art. 18
 La présente ordonnance entre en vigueur le 1er novembre 2007.
 
-Disposition transitoire de la modification du 16 septembre 20096
+Disposition transitoire de la modification du 16 septembre 200911
 Un diffuseur titulaire d’une concession selon l’art. 10, al. 1 et 3, de la loi fédérale du
-21 juin 1991 sur la radio et la télévision7 a droit à une contribution visée à l’art. 57, al.
-1, LRTV lorsque la diffusion du programme et le transport du signal vers l’émetteur
-engendrent des coûts d’exploitation annuels supérieurs à 0,75 franc par personne
+21 juin 1991 sur la radio et la télévision12 a droit à une contribution visée à l’art. 57,
+al. 1, LRTV lorsque la diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts d’exploitation annuels supérieurs à 0,75 franc par personne
 desservie, âgée de 15 ans au moins.
 
-6
-7
+11
+12
+
+8
 
 RO 2009 4737
 RO 1992 601
 
-7
-
 784.401.11
 
-Télécommunications
+Radio et télévision - O du DETEC
 
 Annexe 1
 (art. 16, al. 4)
@@ -531,17 +563,17 @@ Pénétration quotidienne en %
 Utilisation
 en minutes
 
-8
-
 Jours de la semai- Total personnes/sexe/âge (5 groupes)/
 ne: détail/
 formation terminée (4 groupes)/total
 lun–ven/sam–dim/ foyers
 lun–dim
 
+9
+
 784.401.11
 
-Radio et télévision - O du DETEC
+Télécommunications
 
 3. Radio (mesure)
 Unité de mesure
@@ -576,20 +608,18 @@ Pénétration quotidienne en %
 Utilisation
 en minutes
 
-Jours de la
-Total personnes/sexe/âge (5 groupes)/
-semaine: détail/
+10
+
+Jours de la semai- Total personnes/sexe/âge (5 groupes)/
+ne: détail/
 formation terminée (4 groupes)/total
 lun–ven/
 ménages
 sam–dim/lun–dim
 
-9
+Radio et télévision - O du DETEC
 
 784.401.11
-
-Télécommunications
-
 Annexe 2
 (art. 17, al. 1)
 
@@ -618,7 +648,7 @@ Finale de la Coupe suisse de football
 –
 
 Matchs de la finale des championnats européens des clubs (Champions
-League, Coupe UEFA)8 en cas de participation de clubs suisses
+League, Coupe UEFA)13 en cas de participation de clubs suisses
 
 3. Hockey sur glace
 –
@@ -653,6 +683,9 @@ de la Suisse)
 Fed Cup (finale en cas de participation de la Suisse)
 
 6. Ski alpin
+
+13
+
 –
 
 Courses de coupe du monde en Suisse
@@ -661,14 +694,18 @@ Courses de coupe du monde en Suisse
 
 Championnat du monde de ski alpin
 
+Actuellement «UEFA Europa League».
+
+11
+
+784.401.11
 7. Cyclisme
 –
 
 Tour de Suisse
 
 8. Fête fédérale de lutte et de jeux alpestres
-8
 
-10
+12
 
-Actuellement «UEFA Europa League».
+Télécommunications
