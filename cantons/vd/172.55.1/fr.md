@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/103694/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/103698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.01.2009 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.05.2010 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -282,73 +282,69 @@ R. émoluments en matière administrative
 
 Département de la formation et de la jeunesse
 
-6, 9, 19, 23
+6, 9, 19, 23, 27
 
-Le Département de la formation et de la jeunesse perçoit les émoluments suivants :
+Le Département de la formation, de la jeunesse et de la culture perçoit les émoluments suivants :
 1. Direction d'un établissement privé
 Fr. 230.2. Autorisation d'enseigner
-Fr. 50.3. Lorsqu'un directeur transfère son établissement
-Fr. 110.dans une autre localité
+Fr. 50.3. Lorsqu'un directeur transfère son établissement dans
+Fr. 110.une autre localité
 4. Etablissement de duplicata
 Fr. 25.5. Etablissement d'attestation qu'une école privée est
-Fr. 25.autorisée par le Département de la formation et de
-la jeunesse
-6. a) autorisation d'ouverture ou d'agrandissement Fr. 50.à Fr. 3500.d'établissements et pensions pour mineurs
-(autorisation nominative pour une durée de
-dix ans)
-b) renouvellement pour dix ans de l'autorisation le 50 % de la première
-prévue sous lettre a
+Fr. 25.autorisée par le Département de la formation, de la
+jeunesse et de la culture
+6. a) autorisation nominative d'exploiter une école
+Fr. 100.à Fr. 5000.privée avec internat
+(selon le nombre de places
+autorisées)
+b) renouvellement à l'échéance de l'autorisation
+le 50 % de la première
+prévue sous lettre a)
 taxe perçue, mais au
-maximum Fr. 1750.c) en cas de modification ou d'agrandissement Fr. 50.à Fr. 1750.des locaux
-d) autorisation d'accueillir un enfant en vue de Fr. 80.à Fr. 1000.son adoption, suivi de l'enfant, enquête 268a
-CC
-e) inscription préalable à une demande
-Fr. 50.à Fr. 500.d'autorisation d'ouverture d'un établissement
-pour mineurs
-f) frais de chancellerie pour renseignements
-Fr. 20.à Fr. 100.divers, liste d'établissements, homes, colonies,
-jardins d'enfants, etc.
-7. Examen d'une demande d'équivalence de titre
-Fr. 200.pour l'enseignement dans les écoles publiques
-8. Mesures prises en application du mandat
-Fr. 100.- à Fr. 1000.d'évaluation dans le cadre d'une procédure en
+maximum Fr. 2500.c) Renouvellement de l'autorisation prévue sous
+Fr. 50.à Fr. 3500.lettre a) en cas de changement de la personne
+(selon le nombre de places
+chargée de la direction ou de l'exploitant
+autorisées)
+d) Modification de l'autorisation prévue sous lettre a)Fr. 50.à Fr. 1750.en cas de modification ou d'agrandissement des (selon le nombre de places
+locaux
+autorisées)
+e) ...
+f) Frais de chancellerie pour renseignements divers Fr. 20.à Fr. 100.et fourniture de documents officiels (directives,
+listes, formules)
+7. Examen d'une demande d'équivalence de titre pour
+Fr. 200.l'enseignement dans les écoles publiques
+8. Mesures prises en application du mandat d'évaluation Fr. 100.à Fr. 1000.dans le cadre d'une procédure en divorce (art. 20,
 A
-divorce (art. 20, al. 3 LProMin et
 B
-art. 23 RLProMin )
-9. Mesures prises en application du mandat de
-Fr. 500.- à Fr. 1500.curatelle de surveillance des relations
-personnelles (art. 22, al. 3 LProMin et
-art. 26 RLProMin)
-10. Fixation de l'âge d'admission à une
-Fr. 200.repré-sentation cinématographique (avec
-visionnage du film)
-11. Dérogation à l'âge d'admission à une
-représentation cinématographique dans le cadre
-scolaire, parascolaire ou éducatif, ou lors d'une
-manifestation, pour une avant-première ou pour
-la diffusion de films anciens (sur
-documentation) :
+al. 3 LProMin et art. 23 RLProMin )
+9. Mesures prises en application du mandat de curatelle Fr. 500.à Fr. 1500.de surveillance des relations personnelles (art. 22,
+al. 3 LProMin et art. 26 RLProMin)
+9bis Autorisation d'accueillir un enfant en vue de son
+Fr. 80.à Fr. 1000.C
+adoption, suivi de l'enfant, enquête 268a CC
+10. Fixation de l'âge d'admission à une repré-sentation
+Fr. 200.cinématographique (avec visionnage du film)
+11. Dérogation à l'âge d'admission à une représentation
+cinématographique dans le cadre scolaire,
+parascolaire ou éducatif, ou lors d'une manifestation,
+pour une avant-première ou pour la diffusion de
+films anciens (sur documentation) :
 a) un titre
 Fr. 30.b) de deux à vingt titres
 Fr. 50.c) de vingt-et-un à cent titres
 Fr. 150.d) dès 101 titres
-de Fr.200.- à Fr.500.12. Détermination de l'âge de location et de vente
-Fr. 50.d'un vidéogramme ou d'un logiciel de loisirs
+de Fr.200.- à Fr.500.12. Détermination de l'âge de location et de vente d'un
+Fr. 50.vidéogramme ou d'un logiciel de loisirs
 13. Décision sur opposition en matière de fixation de
 Fr. 400.l'âge d'admission à une représentation
 cinématographique
 
 Administration : procédure et émoluments
 
-172.55.1
-
-172.55.1
 Chapitre III
 Art. 3
 1
-
-R. émoluments en matière administrative
 
 Département des institutions et des relations extérieures
 
@@ -425,8 +421,7 @@ Fr. 300.-
 
 172.55.1
 
-Administration : procédure et émoluments
-
+172.55.1
 avec un enfant ou plus)
 27. Naturalisation de Confédérés
 a)
@@ -448,6 +443,8 @@ moins
 32. Examen des cas douteux de droit de cité (art. 47 de la loi sur le droit de
 cité vaudois )
 33. Etablissement de déclaration relative aux données personnelles
+
+R. émoluments en matière administrative
 
 Fr. 100.- à Fr. 300.Fr. 200.- à Fr. 400.-
 
@@ -506,17 +503,18 @@ le temps requis)
 o)
 Frais liés à des demandes de renseignements, de liste de Fr. 50.- à Fr. 500.-
 
-172.55.1
-
-R. émoluments en matière administrative
+Administration : procédure et émoluments
 
 fondations ou de copies de pièces
 
-Administration : procédure et émoluments
+172.55.1
 
+172.55.1
 Chapitre IV
 Art. 4
 1
+
+R. émoluments en matière administrative
 
 Département de la santé et de l'action sociale
 
@@ -578,9 +576,8 @@ Fr. 700.e) pharmacie, renouvellement ou changement
 Fr. 345.de pharmacien responsable (pour 10 ans)
 f) fabrique de produits pharmaceutiques et/ou Fr. 190.- à Fr. 1250.-
 
-172.55.1
+Administration : procédure et émoluments
 
-172.55.1
 commerce de gros (pour 5 ans)
 inspection des fabriques de produits
 Fr. 625.- à Fr. 4400.pharmaceutiques et/ou commerces de gros
@@ -622,13 +619,14 @@ Fr. 565.médicalement assistée
 Fr. 200.- à Fr. 1000.législation fédérale
 g)
 
-R. émoluments en matière administrative
+172.55.1
 
-Administration : procédure et émoluments
-
+172.55.1
 Chapitre V
 Art. 5
 1
+
+R. émoluments en matière administrative
 
 Département de l'économie
 
@@ -688,11 +686,9 @@ Fr. 100.à Fr. 500.exotiques ou sauvages
 33. Autorisation pour détention d'animaux sauvages par des particuliers
 Fr. 50.-à Fr. 300.34. a) Autorisation pour exhibition ou exposition d'animaux dans des locaux Fr. 50.-à Fr. 500.publics (magasins, vitrines, etc.) ou sur la voie publique (épizooties et
 
-172.55.1
+Administration : procédure et émoluments
 
 172.55.1
-
-R. émoluments en matière administrative
 
 protection des animaux)
 b) Idem, mais autorisation valable une année
@@ -724,11 +720,12 @@ Pour toute demande relative à l'octroi d'autorisations visant à l'engagement d
 allant jusqu'au double des montants maximaux indiqués aux chiffres 11 à 23b ci-dessus peut être prélevé lorsque le service
 compétent se heurte à des difficultés particulières.
 
-Administration : procédure et émoluments
-
+172.55.1
 Chapitre VI
 Art. 6
 1
+
+R. émoluments en matière administrative
 
 Département des infrastructures
 
@@ -794,9 +791,7 @@ Fr. 2500.-
 
 172.55.1
 
-172.55.1
-
-R. émoluments en matière administrative
+Administration : procédure et émoluments
 
 l'adaptation des réservoirs et conduites
 17. Déplacements pour visions locales, inspections Fr. 120.- par heure et
@@ -863,11 +858,10 @@ Pour toute décision sur recours prise par le Conseil d'Etat il est mis à la ch
 L'article 13 ci-dessous est réservé.
 
 172.55.1
-
-Administration : procédure et émoluments
-
 Chapitre IX
 Art. 10
+
+R. émoluments en matière administrative
 
 Dispositions communes à tous les départements
 
@@ -942,9 +936,9 @@ Art. 14
 Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais
 spéciaux et débours, qui peuvent être perçus en application du présent règlement.
 
-172.55.1
+Administration : procédure et émoluments
 
-R. émoluments en matière administrative
+172.55.1
 
 Art. 15
 1
@@ -975,7 +969,7 @@ Tableau des modifications ( RE-Adm )
 172.55.1
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.05.2010
 
 Règlement fixant les émoluments en matière administrative (REAdm)
 
