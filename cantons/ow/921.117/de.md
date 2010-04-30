@@ -3,212 +3,123 @@ jurisdiction: "OW"
 number: "921.117"
 title: "Ausführungsbestimmungen über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/69772/de"
+version: "2010-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.117/versions/956/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13684"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.117
-Ausführungsbestimmungen
-über die kontrollierte Ursprungsbezeichnung
-für Weine
-vom 4. März 20081
+
+Ausführungsbestimmungen<br>über die kontrollierte Ursprungsbezeichnung für Weine
+
+vom 04.03.2008 (Stand 01.05.2010)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 178 des Landwirtschaftsgesetzes vom 29. April
-19982 sowie Artikel 21 der Weinverordnung vom 14. November 20073,
-gestützt
-auf
-Artikel 3
-Absatz 1
-Buchstabe h
-Landwirtschaftsgesetzes vom 25. Januar 20084,
 
-des
+in Ausführung von Artikel 178 des Landwirtschaftsgesetzes vom 29. April 1998[^1] sowie Artikel 21 der Weinverordnung vom 14. November 2007[^2],
 
-kantonalen
+gestützt auf Artikel 3 Absatz 1 Buchstabe h des kantonalen Landwirtschaftsgesetzes vom 25. Januar 2008[^3],
 
 beschliesst:
-Art. 1
 
-Kontrollierte Ursprungsbezeichnung
+###### Art. 1 Kontrollierte Ursprungsbezeichnung
 
-Weinproduzierende Betriebe beziehungsweise Kelterungsbetriebe, die für
-ihre Weine die „Kontrollierte Ursprungsbezeichnung“ (KUB) oder
-„Appellation d’Origine Contrôllée“ (AOC) verwenden, müssen die
-Vorschriften dieser Ausführungsbestimmungen und des AOC-Reglements
-des Zentralschweizer Weinbauvereins5 erfüllen.
-Art. 2
+<sup>1</sup> Weinproduzierende Betriebe beziehungsweise Kelterungsbetriebe, die für ihre Weine die „Kontrollierte Ursprungsbezeichnung“ (KUB) oder „Appellation d’Origine Contrôllée“ (AOC) verwenden, müssen die Vorschriften dieser Ausführungsbestimmungen und des AOC-Reglements des Zentralschweizer Weinbauvereins[^4] erfüllen.
 
-Produktionsgebiet und Lagen
+###### Art. 2 Produktionsgebiet und Lagen
 
-1
-Produktionsgebiete
-Gemeindegebiet.
+<sup>1</sup> Produktionsgebiete umfassen das Kantons- beziehungsweise das Gemeindegebiet.
 
-umfassen
+<sup>2</sup> Lagen umfassen begrenzte Gebiete wie Rebberge, Weingüter, Halden mit ortsbekannten Flur-, Hof- oder anderen geografischen Bezeichnungen.
 
-das
+<sup>3</sup> Produktionsgebiete und Lagen müssen im kantonalen Rebbaukataster enthalten sein.
 
-Kantons-
+###### Art. 3 Bezeichnungen
 
-beziehungsweise
+<sup>1</sup> Weine aus Traubengut, das vollumfänglich aus Obwalden stammt, dürfen die Bezeichnung „Obwalden AOC“ beziehungsweise „AOC Obwalden“ tragen. Vorbehalten bleiben die Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische Getränke[^5]. \*
 
-das
+<sup>2</sup> Weine aus Traubengut, das vollumfänglich aus einer Gemeinde oder Lage stammt, darf zusätzlich mit der Bezeichnung der jeweiligen Gemeinde beziehungsweise Lage gekennzeichnet werden. Vorbehalten bleiben die Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische Getränke.
 
-2
-Lagen umfassen begrenzte Gebiete wie Rebberge, Weingüter, Halden mit
-ortsbekannten Flur-, Hof- oder anderen geografischen Bezeichnungen.
-3
+<sup>3</sup> Die AOC-Bezeichnung muss auf der Hauptetikette zusammen mit den anderen vom Gesetzgeber vorgesehenen Daten aufgeführt werden.
 
-Produktionsgebiete und Lagen müssen im kantonalen Rebbaukataster
-enthalten sein.
-Art. 3
+<sup>4</sup> Die Zusatzbezeichnungen nach Absatz 2 sowie allenfalls der Kanton als Zusatzbezeichnung sind oberhalb der AOC-Bezeichnung aufzuführen. \*
 
-Bezeichnungen
+<sup>5</sup> Als Auslese/Sélection/Selezione kann ein AOC-Wein bezeichnet werden, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde. Je Sorte, Jahrgang und Ursprungsbezeichnung darf nur ein Los als Auslese/Sélection/Selezione bezeichnet werden. Es muss nach nachvollziehbaren und rückverfolgbaren Kriterien von anderen unterschieden werden können. Die Qualitätskriterien sind schriftlich festzuhalten und die Einhaltung ist von den Produzierenden zu dokumentieren. Sie unterliegen der Zustimmung des Amtes für Landwirtschaft und Umwelt. \*
 
-1
-Weine aus Traubengut, das vollumfänglich aus Obwalden stammt, dürfen
-die Bezeichnung „Obwalden AOC“ tragen. Vorbehalten bleiben die
-Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische
-Getränke6.
-2
+###### Art. 4 Rebsorten
 
-Weine aus Traubengut, das vollumfänglich aus einer Gemeinde oder Lage
-stammt, darf zusätzlich mit der Bezeichnung der jeweiligen Gemeinde
-beziehungsweise Lage gekennzeichnet werden. Vorbehalten bleiben die
-Bestimmungen von Art. 13 der Verordnung des EDI über alkoholische
-Getränke.
-3
+<sup>1</sup> AOC-Weine müssen aus den Rebsorten, welche in der Verordnung des Bundesamtes für Landwirtschaft über die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial und das Rebsortenverzeichnis (Rebsortenverordnung)[^6] aufgeführt sind, sowie aus deren Mischungen hergestellt werden.
 
-Die AOC-Bezeichnung muss auf der Hauptetikette zusammen mit den
-anderen vom Gesetzgeber vorgesehenen Daten aufgeführt werden.
-4
+###### Art. 5 \* Anbaumethoden
 
-Die Bezeichnung „AOC“ muss der Kantons- beziehungsweise der
-Gemeinde- oder Lagebezeichnung nachgestellt werden.
-5
+<sup>1</sup> Traubengut, das für die Herstellung von AOC-Weinen verwendet wird, muss aus Rebflächen stammen, die nach einer der folgenden Anbaumethoden bewirtschaftet werden: Stickelbau, Drahtbau im Direktzug, Drahtbau in Querterrassenlagen.
 
-Als „Auslese“ oder „Réserve“ kann ein Wein bezeichnet werden, den die
-Produzierenden mit besonderen Qualitätsmerkmalen hergestellt haben. Je
-Sorte, Jahrgang und Ursprungsbezeichnung darf nur ein Los als Auslese
-bezeichnet werden. Es muss nach nachvollziehbaren und rückverfolgbaren
-Kriterien von anderen unterschieden werden können. Die Qualitätskriterien
-sind schriftlich festzuhalten und die Einhaltung ist von den Produzierenden
-zu dokumentieren. Sie unterliegen der Zustimmung des Amtes für
-Landwirtschaft und Umwelt.
+###### Art. 6 Natürlicher Mindestzuckergehalt
 
-AB über die kontrollierte Ursprungsbezeichnung für Weine
+<sup>1</sup> Für AOC-Weine gilt der vom Volkswirtschaftsdepartement in Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte Mindestzuckergehalt, welcher den bundesrechtlichen Mindestwert der AOC-Weine gemäss Art. 21 Abs. 5 der Weinverordnung übersteigt.
 
-Art. 4
+###### Art. 7 Höchstertrag pro Flächeneinheit
 
-921.117
+<sup>1</sup> Für AOC-Weine gilt der vom Volkswirtschaftsdepartement in Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte maximale Flächenertrag, welcher den bundesrechtlichen Höchstwert der AOC-Weine gemäss Art. 21 Abs. 6 der Weinverordnung unterschreitet.
 
-Rebsorten
+<sup>2</sup> Als Flächeneinheit gilt die tatsächliche bestockte Fläche. Unbestockte Flächen, die zur Bewirtschaftung nötig sind, können bis höchstens 10 Prozent der bestockten Fläche angerechnet werden.
 
-AOC-Weine müssen aus den Rebsorten, welche in der Verordnung des
-Bundesamtes für Landwirtschaft über die Liste von Rebsorten zur
-Anerkennung und zur Produktion von Standardmaterial und das
-Rebsortenverzeichnis (Rebsortenverordnung)7 aufgeführt sind, sowie aus
-deren Mischungen hergestellt werden.
-Art. 5
+###### Art. 8 Methoden der Weinbereitung
 
-Anbaumethoden
+<sup>1</sup> Die Weine mit kontrollierter Ursprungsbezeichnung müssen nach den anerkannten Methoden der guten önologischen Herstellungspraxis gemäss Anhang 1 der Verordnung des EDI über alkoholische Getränke hergestellt werden.
 
-Traubengut, das für die Herstellung von AOC-Weinen verwendet wird, muss
-aus Rebflächen stammen, die nach anerkannter rebbaulicher Praxis
-bewirtschaftet werden.
-Art. 6
+###### Art. 9 Analyse und sensorische Prüfung
 
-Natürlicher Mindestzuckergehalt
+<sup>1</sup> Das Volkswirtschaftsdepartement kann die Durchführung der Analyse und sensorischen Prüfung für Weine mit kontrollierter Ursprungsbezeichnung dem Zentralschweizer Weinbauverein übertragen und eine entsprechende Vereinbarung abschliessen.
 
-Für
-AOC-Weine
-gilt
-der
-vom
-Volkswirtschaftsdepartement
-in
-Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte
-Mindestzuckergehalt, welcher den bundesrechtlichen Mindestwert der AOCWeine gemäss Art. 21 Abs. 5 der Weinverordnung übersteigt.
-Art. 7
+<sup>2</sup> Die Weinproduzierenden sind verpflichtet, Stichproben ihrer AOC-Weine kostenlos für die Analyse und sensorische Prüfung zur Verfügung zu stellen. Die Weine müssen verkaufsfertig abgefüllt sein.
 
-Höchstertrag pro Flächeneinheit
+<sup>3</sup> Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt und gesamte schweflige Säure.
 
-1
+<sup>4</sup> Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und Gesamteindruck.
 
-Für AOC-Weine gilt der vom Volkswirtschaftsdepartement in
-Übereinstimmung mit den Zentralschweizer Kantonen jährlich festgelegte
-maximale Flächenertrag, welcher den bundesrechtlichen Höchstwert der
-AOC-Weine gemäss Art. 21 Abs. 6 der Weinverordnung unterschreitet.
-2
+###### Art. 10 Kosten
 
-Als Flächeneinheit gilt die tatsächliche bestockte Fläche. Unbestockte
-Flächen, die zur Bewirtschaftung nötig sind, können bis höchstens
-10 Prozent der bestockten Fläche angerechnet werden.
-Art. 8
+<sup>1</sup> Die Kosten für die Kontrolle der „kontrollierten Ursprungsbezeichnung“, insbesondere die analytische und die sensorische Prüfung, gehen zulasten der Produzentinnen und Produzenten.
 
-Methoden der Weinbereitung
+###### Art. 11 Inkrafttreten
 
-Die Weine mit kontrollierter Ursprungsbezeichnung müssen nach den
-anerkannten Methoden der guten önologischen Herstellungspraxis gemäss
-Anhang 1 der Verordnung des EDI über alkoholische Getränke hergestellt
-werden.
-Art. 9
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. März 2008 in Kraft.
 
-Analyse und sensorische Prüfung
+**Informationen zum Erlass**
 
-1
+Ursprüngliche Fundstelle: OGS 2008, 27
 
-Das Volkswirtschaftsdepartement kann die Durchführung der Analyse und
-sensorischen Prüfung für Weine mit kontrollierter Ursprungsbezeichnung
-dem Zentralschweizer Weinbauverein übertragen und eine entsprechende
-Vereinbarung abschliessen.
-2
+geändert durch
 
-Die Weinproduzierenden sind verpflichtet, Stichproben ihrer AOC-Weine
-kostenlos für die Analyse und sensorische Prüfung zur Verfügung zu stellen.
-Die Weine müssen verkaufsfertig abgefüllt sein.
-3
+- Nachtrag vom 27. April 2010, in Kraft seit 1. Mai 2010 (OGS 2010, 27)
 
-Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt
-und gesamte schweflige Säure.
-4
+OGS 2008, 27
 
-Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch,
-Geschmack und Gesamteindruck.
-Art. 10
+# Änderungstabelle - Nach Beschluss
 
-Kosten
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.03.2008 | 01.03.2008 | Erlass | Erstfassung | OGS 2008, 27 |
+| 27.04.2010 | 01.05.2010 | Art. 3 Abs. 1 | geändert | OGS 2010, 27 |
+| 27.04.2010 | 01.05.2010 | Art. 3 Abs. 4 | geändert | OGS 2010, 27 |
+| 27.04.2010 | 01.05.2010 | Art. 3 Abs. 5 | geändert | OGS 2010, 27 |
+| 27.04.2010 | 01.05.2010 | Art. 5 | totalrevidiert | OGS 2010, 27 |
 
-Die Kosten für die Kontrolle der „kontrollierten Ursprungsbezeichnung“,
-insbesondere die analytische und die sensorische Prüfung, gehen zulasten
-der Produzentinnen und Produzenten.
+# Änderungstabelle - Nach Artikel
 
-AB über die kontrollierte Ursprungsbezeichnung für Weine
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.03.2008 | 01.03.2008 | Erstfassung | OGS 2008, 27 |
+| Art. 3 Abs. 1 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 3 Abs. 4 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 3 Abs. 5 | 27.04.2010 | 01.05.2010 | geändert | OGS 2010, 27 |
+| Art. 5 | 27.04.2010 | 01.05.2010 | totalrevidiert | OGS 2010, 27 |
 
-Art. 11
-
-921.117
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. März 2008
-in Kraft.
-
-1
-2
-3
-4
-5
-6
-7
-
-ABl 2008, 380
-SR 910.1
-SR 916.140
-GDB 921.1
-Bezugsquelle: Zentralschweizer Weinbauverein, Rosenau, 6047 Kastanienbaum
-SR 817.022.110
-SR 916.151.7
+[^1]: SR 910.1
+[^2]: SR 916.140
+[^3]: GDB 921.1
+[^4]: Bezugsquelle: Zentralschweizer Weinbauverein, Tellenstrasse 41, 6056 Kägiswil
+[^5]: SR 817.022.110
+[^6]: SR 916.151.7
