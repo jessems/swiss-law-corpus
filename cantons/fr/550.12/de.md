@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/28197/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/28199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "pdf"
 ---
@@ -33,17 +33,25 @@ Sache der Sicherheits- und Justizdirektion.
 2 Die Direktion ist das kantonale Kontrollorgan im Sinne von Artikel 23
 VWIS.
 Art. 2
-1 Die Kantonspolizei ist im Bereich der inneren Sicherheit das
+1
+
+Die Kantonspolizei ist im Bereich der inneren Sicherheit das
 Vollzugsorgan der Direktion.
 2 Als solches übt sie namentlich alle Aufgaben aus, die das Bundesrecht
 dem kantonalen Sicherheitsorgan überträgt.
+3 Sie ist zuständig für die Anordnung der Sicherstellung von
+Propagandamaterial.
+
+1
+
+550.12
 Art. 3
 Die Beamten der Kantonspolizei, die bei Aufgaben zur Wahrung der
 inneren Sicherheit mitwirken, können durch die Direktion einer
 Sicherheitsprüfung unterzogen werden.
-1
-
-550.12
+Art. 3a
+Die Massnahmen gegen Gewalt bei Sportveranstaltungen sind in einer
+Spezialverordnung geregelt.
 Art. 4
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
