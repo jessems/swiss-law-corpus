@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/211_211_211"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 8 novembre 1996 sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes (Ordonnance de Swissmedic sur les précurseurs, OPrec-Swissmedic)"
 short: "OPrec-Swissmedic"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20060101-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ des produits thérapeutiques sur les précurseurs
 et autres produits chimiques utilisés pour la fabrication
 de stupéfiants et de substances psychotropes
 (Ordonnance de Swissmedic sur les précurseurs, O Prec-Swissmedic)1
-du 8 novembre 1996 (Etat le 1er novembre 2005)
+du 8 novembre 1996 (Etat le 1er mai 2010)
 
 L’Institut suisse des produits thérapeutiques (institut),2
-vu l’art. 4 de l’ordonnance du 29 mai 19963 sur les précurseurs (OPrec),4
+vu l’art. 4 de l’ordonnance du 29 mai 1996 sur les précurseurs (OPrec)3,4
 arrête:
 Art. 1
 
@@ -43,16 +43,16 @@ let. b, de l’OPrec, les substances qui figurent à l’appendice 2.
 
 RO 1997 211
 1
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janvier 2002 (RO 2001 3159).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janvier 2002 (RO 2001 3159).
 2
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janvier 2002 (RO 2001 3159).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janvier 2002 (RO 2001 3159).
 3
 RS 812.121.3
 4
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janvier 2002 (RO 2001 3159).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janvier 2002 (RO 2001 3159).
 5
 RS 812.121
 6
@@ -89,8 +89,8 @@ La présente ordonnance entre en vigueur le 1er février 1997.
 
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 nov. 2001, en vigueur depuis le
 31 déc. 2001 (RO 2001 3160).
-Abrogé par le ch. I de l’O de l’institut du 22 sept. 2005, avec effet au 1er janv. 2006
-(RO 2005 4839).
+Abrogé par le ch. I de l’O du Conseil de l’institut du 22 sept. 2005, avec effet au
+1er janv. 2006 (RO 2005 4839).
 
 Précurseurs - O de l’OFSP
 
@@ -153,16 +153,19 @@ Appendice 311
 Pays cibles
 Substances: acétone, diéthyléther, méthyléthylcétone et toluène
 Les pays cibles sont:
-Antigua et Barbuda
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Bénin
 Bolivie
 Brésil
+Canada
 Chili
 Colombie
+Corée (Sud)
 Costa Rica
 Egypte
+El Salvador
 Emirats arabes unis
 Equateur
 Ethiopie
@@ -170,27 +173,27 @@ Ethiopie
 Guatemala
 Haïti
 Honduras
-Iles Caïmans
+Iles Cayman
 Inde
 Jordanie
-Kazakhastan
+Kazakhstan
 Liban
 Madagascar
 Malaisie
+Maldives
+Moldova
 Nigéria
+Oman
 Pakistan
 Panama
 
 Paraguay
 Pérou
 Philippines
-République Dominicaine
-République de Moldavie
-République de Tanzanie
-Roumanie
+République dominicaine
 Russie
-Salvador
 Tadjikistan
+Tanzanie
 Turquie
 Uruguay
 Venezuela
@@ -214,8 +217,8 @@ tous les pays
 
 11
 
-Nouvelle teneur selon le ch. II de l’O de l’institut du 22 sept. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2006 4839).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 12 mars 2010, en vigueur
+depuis le 1er mai 2010 (RO 2010 1293).
 
 5
 
