@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Ordinanza del 24 giugno 2009 sul Servizio di trasporto aereo della Confederazione (O-STAC)"
 short: "O-STAC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100101-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sul Servizio di trasporto aereo della Confederazione
 (O-STAC)
-del 24 giugno 2009 (Stato 1° gennaio 2010)
+del 24 giugno 2009 (Stato 1° maggio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -60,11 +60,8 @@ d.
 
 il presidente del Tribunale federale;
 
-e.
-
-gli ospiti di Stato invitati dal Consiglio federale nonché i mandatari, gli
-ospiti e le delegazioni svizzere e straniere da esso designati caso per caso.
-
+e.2 gli ospiti di Stato invitati dal Consiglio federale nonché i mandatari, gli
+ospiti e le delegazioni svizzeri e stranieri designati caso per caso dal Consiglio federale o dall’Assemblea federale.
 2 Altre
 
 persone possono beneficiare delle prestazioni dello STAC sulla base di
@@ -78,6 +75,9 @@ svizzere e straniere da essi designati caso per caso;
 RU 2009 3439
 1
 RS 172.010
+2
+Nuovo testo giusta il n. I dell'O del 21 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1571).
 
 1
 
@@ -85,12 +85,8 @@ RS 172.010
 
 Organizzazione dell’Amministrazione federale
 
-b.
-
-la Delegazione amministrativa dell’Assemblea federale, per i membri del
-Consiglio nazionale e del Consiglio degli Stati nonché per i collaboratori dei
-Servizi del Parlamento;
-
+b.3 l’Assemblea federale, per i membri del Consiglio nazionale e del Consiglio
+degli Stati nonché per i collaboratori dei Servizi del Parlamento;
 c.
 
 il Tribunale federale, per i propri membri.
@@ -145,17 +141,22 @@ Accordi quadro e ordinazione
 ricorrono regolarmente alle prestazioni dello STAC accordi quadro sui principi per
 l’ottenimento delle prestazioni.
 2 Gli accordi quadro sono regolarmente adeguati alle circostanze del momento.
-3 Le singole prestazioni sono ottenute mediante ordinazione, sulla base di una corri-
 
-spondente offerta di trasporto.
+3
 
 2
 
+Nuovo testo giusta il n. I dell'O del 21 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1571).
+
 Servizi di trasporto aereo della Confederazione
 
-Art. 5
-
 172.010.331
+
+3 Le singole prestazioni sono ottenute mediante ordinazione, sulla base di una corri-
+
+spondente offerta di trasporto.
+Art. 5
 
 Organizzazione, pianificazione ed esecuzione
 
@@ -178,7 +179,7 @@ Costi
 1 I costi delle prestazioni del servizio di volo sono computati alle unità amministra-
 
 tive richiedenti ai costi integrali risultanti dall’impiego civile dello STAC (art. 41
-dell’ordinanza del 5 aprile 20062 sulle finanze della Confederazione).
+dell’O del 5 apr. 20064 sulle finanze della Confederazione).
 2I
 
 costi supplementari sono computati separatamente alle unità amministrative
@@ -194,7 +195,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 19 dicembre 20013 sui servizi di trasporto aereo della Confederazione
+L’ordinanza del 19 dicembre 20015 sui servizi di trasporto aereo della Confederazione
 è abrogata.
 Art. 9
 
@@ -202,8 +203,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-2
-3
+4
+5
 
 RS 611.01
 [RU 2002 215]
