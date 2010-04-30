@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.2"
 title: "Kantonale Ordnungsbussenverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124272/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/124276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22325"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ Gebäuden, an verkehrsreichen Strassen, in öffentlichen Verkehrsmitteln, an Bah
 entsprechend signalisiert wurden (§ 11 Abs. 1)
 d. Unterlassen des Anleinens von läufigen Hunden im
 öffentlich zugänglichen Raum (§ 11 Abs. 2 lit. a)
-1. 1. 10 - 67
+1. 4. 10 - 68
 
 Fr. 60
 
@@ -93,14 +93,30 @@ Fr. 20
 Fr. 20
 
 7.13 Gastgewerbegesetz vom 1. Dezember 19969:
-a. Vernachlässigen von Ordnung und guter Sitte im
-Gastwirtschaftsbetrieb (§ 17 Abs. 1)
-b. Unterlassen der Pflicht zur Bekanntgabe der Preise
-(§ 21)
+a.
+b.
+c.19
+
+d.19
 
 2
 
+Vernachlässigen von Ordnung und guter Sitte im
+Gastwirtschaftsbetrieb (§ 17 Abs. 1)
+Unterlassen der Pflicht zur Bekanntgabe der Preise
+(§ 21)
+Verstoss gegen das Rauchverbot in Innenräumen
+von Gastwirtschaftsbetrieben durch den Wirt (§ 22
+Abs. 1)
+Verstoss gegen das Rauchverbot in Innenräumen
+von Gastwirtschaftsbetrieben durch den Gast (§ 22
+Abs. 1)
+
 Fr. 80
+Fr. 80
+
+Fr. 80
+
 Fr. 80
 
 Verordnung über das kantonalrechtliche Ordnungsbussenverfahren
@@ -144,7 +160,7 @@ LS 131.1.
 4 LS 331.
 2
 
-1. 1. 10 - 67
+1. 4. 10 - 68
 
 3
 
@@ -176,6 +192,8 @@ In Kraft seit 1. Januar 2008.
 In Kraft seit 1. Januar 2010.
 18 Fassung gemäss RRB vom 25. November 2009 (OS 64, 687; ABl 2009, 2337).
 In Kraft seit 1. Januar 2010.
+19 Eingefügt durch RRB vom 23. Dezember 2009 (OS 65, 21; ABl 2010, 1). In
+Kraft seit 1. Mai 2010.
 6
 
 4
