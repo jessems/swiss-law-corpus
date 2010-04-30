@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/18744/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/18745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -218,6 +218,7 @@ Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
 umfasst:
 a) die Raumplanung;
 abis) die nachhaltige Entwicklung;
+ater) die Umsetzung der Agglomerationspolitik des Bundes;
 b) den Umweltschutz;
 c) den Gewässerschutz;
 d) den Natur- und Landschaftsschutz;
@@ -245,13 +246,13 @@ d) die amtlichen Veröffentlichungen;
 e) den Sprachendienst;
 f) die Koordination der Aussenbeziehungen;
 g) die Materialbeschaffung und die Drucksachen;
-h) die Wahlen und Abstimmungen;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+h) die Wahlen und Abstimmungen;
 i) die Beglaubigungen;
 j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
 k) den Weibeldienst und den internen Postdienst,
