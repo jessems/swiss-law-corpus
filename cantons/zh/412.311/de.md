@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2009-08-16"
-source: "https://www.lexfind.ch/tolv/127482/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/127488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ festgelegt:
 a. Höhe der Arbeitslosigkeit in der Gemeinde,
 b. Ausländeranteil der Gemeinde,
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 1
 
@@ -125,7 +125,7 @@ und der Schulleiterinnen und Schulleiter auswirken sowie die Anstellung und die 
 und Schulleitungen.16
 2 Sie verwendet dafür die von der Bildungsdirektion zur Verfügung
 gestellten Formulare.
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 3
 
@@ -210,7 +210,7 @@ der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
 Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 2 Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 der Vollzugsverordnung zum Personalgesetz3 sind nicht anwendbar.16
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 5
 
@@ -267,13 +267,14 @@ Lehrpersonalverordnung (LPVO)
 412.311
 
 2 Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden
-ab dem 22. (Kindergartenstufe), dem 23. (Primarstufe) oder dem
-24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt
-angerechnet:
-a. Unterrichtstätigkeiten entsprechend dem tatsächlichen Beschäftigungsgrad in Klassen und als Förderlehrperson sowie Schulleitungstätigkeiten an der Volksschule, an Privatschulen gemäss § 68
-VSG4, an Sonderschulen oder in Sonderschulheimen.
-b. zu 50% anderweitige Berufstätigkeit, Aus- und Weiterbildungen
-sowie Haus-, Erziehungs- und Betreuungsarbeit.
+ab dem 22. (Kindergartenstufe), dem 23. (Primarstufe) oder dem 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt angerechnet:27
+a. zu 100% entsprechend dem tatsächlichen Beschäftigungsgrad: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie
+Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss
+§ 68 VSG4, an Sonderschulen oder in Sonderschulheimen;
+b. zu 75% entsprechend dem tatsächlichen Beschäftigungsgrad: anderweitige Unterrichtstätigkeiten oder schulische Therapietätigkeiten
+mit Schülerinnen und Schülern der Volksschulstufe oder der Sekundarstufe II sowie die Unterrichtstätigkeit in der Lehrerbildung;
+c. zu 50%: anderweitige Berufstätigkeit, Aus- und Weiterbildung sowie
+Haus-, Erziehungs- und Betreuungsarbeit.
 3 Bei Fachlehrpersonen beginnt die Anrechnung von Tätigkeiten
 gemäss Abs. 2 lit. a und b nach Ablauf der ordentlichen Dauer der
 Ausbildung.
@@ -296,17 +297,20 @@ Ende eines Schuljahres wird der Lohn bis 15. August ausgerichtet.
 2 Bei Anstellung oder Auflösung des Arbeitsverhältnisses im Verlaufe des Schuljahres beginnt oder endet das Anstellungsverhältnis mit
 dem ersten oder letzten Schultag. Der Lohn wird unter Anrechnung
 des Schulferienanteils gemäss § 18 ausgerichtet.
-§ 18. Zur Abgeltung der Schulferien und der Ruhetage werden Schulferiendie Schultage in Kalendertage umgerechnet. Die Erfüllung des Voll- anteil
-pensums während einer Schulwoche entspricht einem Wert von
-9,69 Kalendertagen. Die Grundlage der Berechnung bilden 39 Schulwochen pro Jahr.
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 7
 
 412.311
 
 Lehrpersonalverordnung (LPVO)
+
+Schulferienanteil
+
+§ 18. Zur Abgeltung der Schulferien und der Ruhetage werden
+die Schultage in Kalendertage umgerechnet. Die Erfüllung des Vollpensums während einer Schulwoche entspricht einem Wert von
+9,69 Kalendertagen. Die Grundlage der Berechnung bilden 39 Schulwochen pro Jahr.
 
 Zulagen
 
@@ -384,7 +388,7 @@ Lehrpersonen sowie Schulleiterinnen und Schulleiter den Stufenaufstieg und die B
 der gesetzlich vorgeschriebene mittelfristige Ausgleich der Laufenden
 Rechnung dies gebietet.
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 9
 
@@ -478,7 +482,7 @@ Stufe in die Kategorie V und von dort betragsmässig in die Lohnklasse
 ein, wird sie oder er gemäss § 16 eingestuft und gemäss Abs. 2 dieser
 Bestimmung in die Lohnklasse 21 übergeführt.
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 11
 
@@ -568,7 +572,7 @@ treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit
 Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.20
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 13
 
@@ -586,6 +590,14 @@ nach der am 1. Januar 2005 geltenden Rechtslage.
 § 6 der Übergangsordnung zum Volksschulgesetz vom 28. Juni 2006
 (LS 412.100.2) ab dem Schuljahr 2008/09, für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
 
+Übergangsbestimmung zur Änderung vom 24. März 2010 (OS 65, 187)
+1 Lehrpersonen, die gestützt auf § 16 Abs. 2 in der Fassung vom
+24. März 2010 eine Änderung ihrer Einstufung begehren, haben bis
+spätestens 30. April 2011 beim Volksschulamt ein entsprechendes
+Gesuch einzureichen. Die geleisteten Berufstätigkeiten sind nachzuweisen.
+2 Sind die Voraussetzungen für eine höhere Einstufung erfüllt, wird
+diese auf Beginn des Monats gewährt, der dem Monat des Gesuchseingangs folgt.
+
 1
 
 OS 56, 309.
@@ -600,7 +612,17 @@ LS 177.11.
 1. Oktober 2000.
 10 Vom Kantonsrat genehmigt am 25. September 2000.
 11 Wortlaut siehe Anhang.
-12 Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August
+2
+
+14
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
+12
+
+Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August
 2001.
 13 Eingefügt durch RRB vom 23. Juli 2003 (OS 58, 184). In Kraft seit 16. August
 2004.
@@ -614,17 +636,7 @@ seit 16. August 2007.
 Kraft seit 31. Dezember 2007.
 18 Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
-2
-
-14
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
-19
-
-Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
+19 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
 20 Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft
 seit 1. Mai 2008.
@@ -640,7 +652,9 @@ Kraft seit 16. August 2008.
 Kraft seit 16. August 2009.
 26 Fassung gemäss RRB vom 9. Dezember 2008 (OS 63, 672; ABl 2008, 2340). In
 Kraft seit 16. August 2009.
-1. 10. 09 - 66
+27 Fassung gemäss RRB vom 24. März 2010 (OS 65, 187; ABl 2010, 489). In Kraft
+seit 1. Mai 2010.
+1. 7. 10 - 69
 
 15
 
@@ -813,7 +827,7 @@ Anlaufstufen
 78 143
 75 029
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 17
 
@@ -991,7 +1005,7 @@ Anlaufstufen
 91 840
 88 279
 
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 19
 
@@ -1128,7 +1142,7 @@ Fr. 76.95
 h. Förderlehrperson und Lehrperson an Einschulungsund Kleinklassen der Primarstufe mit Lehrdiplom
 in Schulischer Heilpädagogik
 Fr. 84.86
-1. 10. 09 - 66
+1. 7. 10 - 69
 
 21
 
