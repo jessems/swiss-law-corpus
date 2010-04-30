@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/125324/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/125326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22460"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ ken im Klein- und Mittelverkauf unterstehen der Aufsicht des Staates.
 § 2. 1 Eines Patents bedarf:
 Patentpflicht
 a. wer an allgemein zugänglichen Örtlichkeiten mit Erwerbsabsichten, die nicht gewinnstrebend sein müssen, Speisen oder Getränke
-zum Genuss an Ort und Stelle verabreicht;
+zum Genuss an Ort und Stelle verabreicht,
 b. wer den Handel mit alkoholhaltigen Getränken im Klein- und
 Mittelverkauf betreibt.
 2 Die Erteilung des Patents kann an Bedingungen geknüpft und mit
@@ -29,13 +29,13 @@ Auflagen verbunden werden.
 § 3. Von der Patentpflicht sind ausgenommen:
 Ausnahmen
 von der
-Pensionen mit höchstens zehn Gästen;
+Pensionen mit höchstens zehn Gästen,
 Patentpflicht
-Automaten für Speisen und alkoholfreie Getränke;
-alkoholfreie Jugendherbergen und Jugendhäuser;
+Automaten für Speisen und alkoholfreie Getränke,
+alkoholfreie Jugendherbergen und Jugendhäuser,
 der Handel mit Wein und Obstwein durch den Produzenten aus
-seinem Eigenbau;
-e. alkoholfreie Kleinbetriebe mit höchstens zehn Steh- oder Sitzplätzen;
+seinem Eigenbau,
+e. alkoholfreie Kleinbetriebe mit höchstens zehn Steh- oder Sitzplätzen,
 f. gemeinnützige alkoholfreie Gelegenheitswirtschaften.
 a.
 b.
@@ -45,10 +45,10 @@ d.
 § 4. Die Direktion ist zuständig für die:
 Zuständiga. Aufsicht über die Gemeinden sowie den Erlass von Weisungen und keiten
 a. Direktion
-Richtlinien;
+Richtlinien,
 b. Beurteilung von Rekursen.
 § 5. Die Gemeindebehörde ist zuständig für:
-a. die Erteilung und den Entzug von Patenten und Bewilligungen;
+a. die Erteilung und den Entzug von Patenten und Bewilligungen,
 b. den Vollzug dieses Gesetzes.
 
 b. Gemeindebehörde
@@ -56,7 +56,7 @@ b. Gemeindebehörde
 B. Patent
 § 6. 1 Das Patent wird erteilt, wenn die gesetzlichen Vorausset- Erteilung
 zungen erfüllt sind.
-1. 1. 07 - 55
+1. 4. 10 - 68
 
 1
 
@@ -155,7 +155,7 @@ gestellt.
 § 21. Art und Endpreise der Speisen und Getränke sowie anderer Preisanschrift
 Leistungen sind den Gästen in geeigneter Weise bekanntzugeben.
 
-1. 1. 07 - 55
+1. 4. 10 - 68
 
 3
 
@@ -163,12 +163,11 @@ Leistungen sind den Gästen in geeigneter Weise bekanntzugeben.
 
 Gastgewerbegesetz
 
-Plätze für
-nichtrauchende
-Gäste
+Rauchen in
+Innenräumen
 
-§ 22. Für rauchende und nichtrauchende Gäste sind getrennte
-Plätze anzubieten, soweit es die Betriebsverhältnisse zulassen.
+§ 22.6 1 Das Rauchen in Innenräumen von Gastwirtschaftsbetrieben ist verboten.
+2 Es besteht die Möglichkeit, zum Rauchen abgetrennte Räumlichkeiten zur Verfügung zu stellen.
 
 Alkoholfreie
 Getränke
@@ -202,8 +201,8 @@ begleitet sind, dürfen in den Gastwirtschaften nach 21 Uhr nicht geduldet werde
 2 Jugendliche unter 12 Jahren dürfen nur in Begleitung von Erwachsenen oder mit Bewilligung der Eltern oder der Lehrkräfte in
 Gastwirtschaften geduldet werden. Davon ausgenommen sind Gastwirtschaften bei Sportanlagen und in Jugendzentren.
 
-Lärm
-oder Unfug
+Lärm oder
+Unfug
 
 § 28. Für Gastwirtschaften, die wegen Lärm oder Unfug wiederholt Anlass zum Einschreiten gegeben haben, können betriebliche
 Auflagen angeordnet werden.
@@ -257,7 +256,7 @@ Neufestsetzung
 herabgesetzt werden, wenn sich die Verhältnisse im allgemeinen oder
 im einzelnen Betrieb geändert haben.
 
-1. 1. 07 - 55
+1. 4. 10 - 68
 
 5
 
@@ -279,9 +278,9 @@ Strafbestimmungen
 
 § 39. 1 Mit Busse wird bestraft:5
 a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder
-den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf ohne Patent ausübt;
+den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf ohne Patent ausübt,
 b. wer als verantwortliche Person die Patentbefugnisse überschreitet,
-die Schliessungsstunde nicht beachtet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
+die Schliessungsstunde nicht beachtet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt,
 c. wer als Gast den Anordnungen der verantwortlichen Person zur
 Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet
 oder sich als nicht beherbergter Gast während der Schliessungszeit
@@ -325,9 +324,8 @@ Gastgewerbegesetz
 935.11
 
 4 Der Regierungsrat wird ermächtigt, die Bestimmungen des Gastgewerbegesetzes vom 9. Juni 1985 betreffend Betriebsbewilligungen
-für Gastwirtschaften und Kleinverkaufsbetriebe sowie betreffend
-fachliche Voraussetzungen vor Inkrafttreten des Gesetzes ausser Kraft
-zu setzen.
+für Gastwirtschaften und Kleinverkaufsbetriebe sowie betreffend fachliche Voraussetzungen vor Inkrafttreten des Gesetzes ausser Kraft zu
+setzen.
 
 1
 
@@ -339,8 +337,10 @@ LS 131.1.
 5 Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil
 des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+6 Fassung gemäss G vom 28. September 2008 (OS 65, 19; ABl 2007, 1298). In
+Kraft seit 1. Mai 2010.
 2
 
-1. 1. 07 - 55
+1. 4. 10 - 68
 
 7
