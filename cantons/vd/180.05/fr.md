@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "180.05"
 title: "LOI sur les relations entre l'Etat et les Eglises reconnues de droit public"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2d47d62c-0b54-48a4-9581-3840907e3d87/html"
+version: "2010-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/180.05?id=4bc24f26-9c31-4741-8575-b62f269c01e2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24154"
 format: "portal-html"
 ---
@@ -82,26 +82,21 @@ décrète
 
 ###### Art. 10 Contrôle des habitants[^3]
 
-<sup>1</sup> Le contrôle des habitants de chaque commune communique tant aux paroisses de l'EERV qu'à celles de la FEDEC-VD concernées l'arrivée ou le départ de toute personne ayant déclaré appartenir à la confession réformée ou catholique romaine et autorisant la communication de ces données.
+<sup>1</sup> L'EERV et la FEDEC-VD, respectivement leurs paroisses, reçoivent des contrôles des habitants des communes ou du Registre cantonal des personnes, des extractions de données des personnes ayant déclaré appartenir à la confession protestante respectivement à la confession catholique romaine, et autorisant la transmission de ces données, conformément aux modalités prévues par la loi vaudoise d'application de la loi fédérale sur l'harmonisation des registres[^4] et la loi sur le contrôle des habitants[^5] .
 
-<sup>2</sup> Cette transmission est limitée aux informations suivantes :
+<sup>2</sup> …
 
-- nom, prénom, date de naissance, état civil et adresse des adultes, filiation ;
-- nationalité et origine ;
-- confession ;
-- nom, prénom, sexe, date de naissance des enfants et confession.
+<sup>3</sup> …
 
-<sup>3</sup> Ces données sont destinées uniquement aux fichiers des Eglises et ne sauraient être utilisées à d'autres fins. La loi sur le contrôle des habitants est réservée.
-
-<sup>4</sup> La législation sur les fichiers informatiques et la protection des données personnelles est réservée.
+<sup>4</sup> L'EERV, la FEDEC-VD, respectivement leurs paroisses, sont tenues de mettre régulièrement leurs fichiers en conformité avec les données qui leur sont communiquées selon l'alinéa 1 ci-dessus.
 
 ###### Art. 11 Fichiers informatiques
 
-<sup>1</sup> Les Eglises peuvent exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^4] est applicable par analogie.
+<sup>1</sup> Les Eglises peuvent exploiter des fichiers informatiques. La législation sur les fichiers informatiques et la protection des données personnelles[^6] est applicable par analogie.
 
 ###### Art. 12 Exonération fiscale
 
-<sup>1</sup> L'exonération fiscale des Eglises est régie par les législations fiscales cantonale[^5] et fédérale[^6] . Bénéficient des mêmes exemptions les paroisses et les personnes juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement de leurs tâches.
+<sup>1</sup> L'exonération fiscale des Eglises est régie par les législations fiscales cantonale[^7] et fédérale[^8] . Bénéficient des mêmes exemptions les paroisses et les personnes juridiques à but non lucratif qui, à des fins désintéressées, aident les Eglises dans l'accomplissement de leurs tâches.
 
 # Chapitre V Régime financier
 
@@ -154,7 +149,7 @@ décrète
 
 <sup>1</sup> L'Etat met les cures dont il est propriétaire prioritairement à disposition de l'EERV. Elles peuvent subsidiairement être mises à disposition de la FEDEC-VD.
 
-<sup>2</sup> Un règlement[^7] fixe les conditions d'utilisation des cures.
+<sup>2</sup> Un règlement[^9] fixe les conditions d'utilisation des cures.
 
 <sup>3</sup> La renonciation à la mise à disposition de cures n'entraîne aucune contrepartie financière de la part de l'Etat.
 
@@ -164,7 +159,7 @@ décrète
 
 <sup>2</sup> Il met également les lieux de culte dont il est propriétaire à disposition de la FEDEC-VD dans les communes citées à l'article 179, chiffre 8 Cst-VD[^1] .
 
-<sup>3</sup> Des règlements[^8] fixent les conditions d'utilisation de ces lieux de culte.
+<sup>3</sup> Des règlements fixent les conditions d'utilisation de ces lieux de culte.
 
 ### Sous-section II Par les communes
 
@@ -204,7 +199,7 @@ décrète
 
 ###### Art. 25 Autorité compétente
 
-<sup>1</sup> Le département en charge des affaires religieuses (ci-après : le département) s'assure du suivi et du contrôle de l'application de la convention de subventionnement.
+<sup>1</sup> Le département en charge des affaires religieuses (ci-après : le département)[^10] s'assure du suivi et du contrôle de l'application de la convention de subventionnement.
 
 ###### Art. 26 Comptes et rapport
 
@@ -224,7 +219,7 @@ décrète
 - c. les conditions ou charges auxquelles la subvention est subordonnée ne sont pas respectées ;
 - d. la subvention a été accordée indûment, que ce soit sur la base de déclarations inexactes ou incomplètes ou en violation du droit.
 
-<sup>2</sup> Les modifications de la loi sur les subventions[^9] en matière de réduction de la subvention au sens de son article 29 ne s'appliquent pas pour la durée de la convention en vigueur.
+<sup>2</sup> Les modifications de la loi sur les subventions[^11] en matière de réduction de la subvention au sens de son article 29 ne s'appliquent pas pour la durée de la convention en vigueur.
 
 ###### Art. 28 Statistiques
 
@@ -253,12 +248,12 @@ décrète
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Voir loi du 09.01.2007 sur l’Eglise évangélique réformée du Canton de Vaud (BLV 180.11), loi du 09.01.2007 sur la Fédération ecclésiastique catholique romaine du Canton de Vaud (BLV 180.21) et loi du 09.01.2007 sur la Communauté israélite de Lausanne et du Canton de Vaud (BLV 180.41)
 [^3]: Historique: Modif. 1 du 02.02.2010 (Modification Al. 1,4; entrée en vigueur au 01.05.2010; Abrogation Al. 2-3; entrée en vigueur au 01.05.2010)
-[^4]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^5]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^6]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
-[^7]: Règlement du 27.11.2000 sur les conditions de logement dans les cures propriété de l'Etat (BLV 180.11.3)
-[^8]: Pas encore adopté par le Conseil d'Etat
-[^9]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^4]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^5]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
+[^6]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^7]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^8]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
+[^9]: Règlement du 27.11.2000 sur les conditions de logement dans les cures propriété de l'Etat (BLV 180.11.3)
 [^10]: Voir l'organigramme de l'Etat de Vaud
-[^11]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
-[^12]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^11]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^12]: Pas encore adopté par le Conseil d'Etat
