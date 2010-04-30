@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Verordnung 3 vom 18. August 1993 zum Arbeitsgesetz (ArGV 3) (Gesundheitsschutz)"
 short: "ArGV 3"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20080101-de-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20100501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.113
 
 (Gesundheitsvorsorge, ArGV 3)
-vom 18. August 1993 (Stand am 1. Januar 2008)
+vom 18. August 1993 (Stand am 1. Mai 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 4 und 40 des Arbeitsgesetzes vom 13. März 19641
@@ -329,12 +329,7 @@ nötigenfalls ausreichend zu erwärmen und zu befeuchten.
 3 Abgesaugte Luft darf nur in die Räume zurückgeführt werden, wenn dadurch keine
 
 Gesundheitsbeeinträchtigung der Arbeitnehmer entsteht.
-Art. 19
-
-Nichtraucherschutz
-
-Der Arbeitgeber hat im Rahmen der betrieblichen Möglichkeiten dafür zu sorgen,
-dass die Nichtraucher nicht durch das Rauchen anderer Personen belästigt werden.
+Art. 194
 Art. 20
 
 Sonneneinwirkung und Wärmestrahlung
@@ -381,7 +376,12 @@ Allgemeine Anforderungen
 Arbeitsplätze, Arbeitsgeräte und Hilfsmittel sind nach ergonomischen Gesichtspunkten zu gestalten und einzurichten. Arbeitgeber und Arbeitnehmer sorgen für
 ihre sachgerechte Benutzung.
 
+4
+
 6
+
+Aufgehoben gemäss Art. 8 der V vom 28. Okt. 2009 zum Schutz vor Passivrauchen, mit
+Wirkung seit 1. Mai 2010 (AS 2009 6289).
 
 Gesundheitsvorsorge
 
@@ -627,7 +627,7 @@ Art. 38
 
 Richtlinien
 
-1 Das Staatssekretariat für Wirtschaft (SECO)4 kann Richtlinien über die Anforde-
+1 Das Staatssekretariat für Wirtschaft (SECO)5 kann Richtlinien über die Anforde-
 
 rungen der Gesundheitsvorsorge aufstellen.
 2 Vor Erlass der Richtlinien sind die Eidgenössische Arbeitskommission, die kanto-
@@ -659,19 +659,19 @@ würde und die Ausnahme mit dem Schutz der Arbeitnehmer vereinbar ist.
 
 oder deren Vertretung im Betrieb Gelegenheit geben, sich dazu zu äussern und der
 Behörde das Ergebnis dieser Anhörung mitteilen.
-Art. 405
+Art. 406
 Art. 41
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-1 Die Verordnung III vom 26. März 19696 zum Arbeitsgesetz (Gesundheitsvorsorge
+1 Die Verordnung III vom 26. März 19697 zum Arbeitsgesetz (Gesundheitsvorsorge
 
 und Unfallverhütung in industriellen Betrieben) wird aufgehoben.
 2 Diese Verordnung tritt am 1. Oktober 1993 in Kraft.
 
-4
 5
 6
+7
 
 Ausdruck gemäss Art. 22 Abs. 1 Ziff. 9 der V vom 17. Nov. 1999, in Kraft seit
 1. Juli 1999 (AS 2000 187).
