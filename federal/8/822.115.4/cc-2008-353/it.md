@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordinanza del DFE del 29 maggio 2008 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 29 maggio 2008 (Stato 1° marzo 2010)
+del 29 maggio 2008 (Stato 1° maggio 2010)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20071 sulla protezione dei giovani
@@ -57,10 +57,7 @@ f.
 
 impiegato di ristorazione/impiegata di ristorazione AFC;
 
-g.
-
-cuoco qualificato/cuoca qualificata;
-
+g.2 cuoco/cuoca AFC;
 h.
 
 addetto di cucina/addetta di cucina CFP;
@@ -77,6 +74,9 @@ limiti:
 RU 2008 2473
 1
 RS 822.115
+2
+Nuvo testo giusta il n. I dell’O del DFE del 9 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1507).
 
 1
 
@@ -151,9 +151,9 @@ Al massimo una domenica al mese.
 Dai 17 anni
 compiuti
 
-Al massimo due domeniche al mese.2
+Al massimo due domeniche al mese.3
 
-2
+3
 
 2
 
@@ -163,7 +163,7 @@ Nuovo testo giusta il n. I dell’O del DFE del 9 apr. 2009, in vigore dal 1° m
 Deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
 
-Art. 3a3
+Art. 3a4
 
 822.115.4
 
@@ -239,7 +239,7 @@ addetto alimentarista/addetta alimentarista CFP.
 
 panetteria sono autorizzate a lavorare di notte entro i seguenti limiti:
 
-3
+4
 
 Introdotto dal n. I dell’O del DFE del 9 apr. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1613).
@@ -297,7 +297,7 @@ Un periodo di lavoro notturno può durare al massimo sei settimane
 consecutive. Deve essere seguito da un periodo di lavoro diurno di
 durata almeno equivalente.
 
-Art. 5a4
+Art. 5a5
 
 Operatore di linee di produzione/Operatrice di linee
 di produzione AFC
@@ -310,7 +310,7 @@ Operatore di linee di produzione/Operatrice di linee di produzione AFC.
 limiti:
 Dai 16 anni
 compiuti
-4
+5
 
 4
 
@@ -373,10 +373,7 @@ b.
 
 custode di cavalli CFP;
 
-c.
-
-guardiano d’animali qualificato/guardiana d’animali qualificata.
-
+c.6 guardiano di animali/guardiana di animali AFC.
 2 Le persone in formazione sono autorizzate a lavorare di domenica e nei giorni
 
 festivi equiparabili alla domenica entro i seguenti limiti:
@@ -392,9 +389,10 @@ Professioni della sanità
 
 1 Le disposizioni si applicano alle seguenti professioni:
 
-a.
+a.7 operatore sociosanitario/operatrice sociosanitaria AFC;
 
-operatore sociosanitario/operatrice sociosanitaria;
+6
+7
 
 b.
 
@@ -404,16 +402,19 @@ c.
 
 assistente di cura;
 
+Nuvo testo giusta il n. I dell’O del DFE del 9 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1507).
+Nuvo testo giusta il n. I dell’O del DFE del 9 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1507).
+
 5
 
 822.115.4
-d.
 
 Tutela dei lavoratori
 
-assistente di studio medico qualificato/assistente di studio medico qualificata;
-
-e.5 assistente di studio veterinario AFC.
+d.8 assistente di studio medico AFC;
+e.9 assistente di studio veterinario AFC.
 2 Le persone in formazione sono autorizzate a lavorare di notte entro i seguenti
 
 limiti:
@@ -461,18 +462,22 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 4 dicembre 20076 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DFE del 4 dicembre 200710 sulle deroghe al divieto del lavoro
+notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 giugno 2008.
 
-5
-6
+8
+9
+10
 
 6
 
+Nuvo testo giusta il n. I dell’O del DFE del 9 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1507).
 Introdotta dal n. I dell’O del DFE del 27 gen. 2010, in vigore dal 1° mar. 2010
 (RU 2010 533).
 [RU 2007 6833]
