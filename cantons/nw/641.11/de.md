@@ -1,396 +1,617 @@
 ---
 jurisdiction: "NW"
 number: "641.11"
-title: "Vollziehungsverordnung zum Gesetz über das Energiewesen"
+title: "Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/65005/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12573"
 format: "pdf"
 ---
 
-641.11 Vollziehungsverordnung zum Gesetz über das Energiewesen
-(Energieverordnung)
-vom 23. Oktober 1996 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 16 des Gesetzes vom 28. April 1996 über das
-Energiewesen (Energiegesetz) 2 ,
+641.11 Vollzugsverordnung zum Gesetz über die sparsame Energienutzung und die
+Förderung erneuerbarer Energien (Kantonale Energieverordnung, kEnV)
+vom 20. April 2010 1
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 33 des Gesetzes vom 16. Dezember 2009 über die
+sparsame Energienutzung und die Förderung erneuerbarer Energien (Kantonales Energiegesetz, kEnG) 2 ,
 beschliesst:
 I.
 
-ALLGEMEINE BESTIMMUNGEN
+ORGANISATION
 
 § 1
 
-Geltungsbereich
+Regierungsrat
 
-1 Die energietechnischen Anforderungen an Bauten und Anlagen gelten für:
-
-1.
-
-baubewilligungspflichtige Neubauten, welche geheizt oder gekühlt werden;
-
-2.
-
-Neuinstallationen haustechnischer Anlagen zur Aufbereitung und Verteilung von Wärme, Kälte, Warmwasser und
-Raumluft;
-
-3.
-
-baubewilligungspflichtige Änderungen und nutzungsmässige Zweckänderungen von bestehenden Bauten, welche
-geheizt oder gekühlt werden, sofern die voraussichtlichen Baukosten 30% des Zeitbauwertes gemäss amtlicher
-Schatzung überschreiten;
-
-4.
-
-Änderungen oder Erneuerungen haustechnischer Anlagen, wenn damit eine Erhöhung oder Absenkung der
-Raumlufttemperatur verbunden ist und dadurch ein höherer Energieverbrauch entsteht.
-2 ... 8
-3 Diese Vorschriften gelten nicht für:
-
-1.
-
-Bauten und Anlagen, die aufgrund ihrer Zweckbestimmung und Benutzungsintensität nur in untergeordneter Art und
-Weise geheizt oder gekühlt werden;
-
-2.
-
-blosse Oberflächen, Auffrischungs- oder Reparaturarbeiten.
-
+Der Regierungsrat genehmigt das Programm zur Förderung von Massnahmen zur sparsamen Energienutzung sowie zur
+Nutzung umweltschonender, erneuerbarer Energien und Abwärme (Förderprogramm).
 § 2
-
-Definitionen
-
-1 Die Definition von baubewilligungspflichtigen Neubauten, Änderungen und nutzungsmässigen Zweckänderungen
-bestimmt sich nach der Baugesetzgebung 3 .
-2 Als haustechnische Anlagen gelten insbesondere:
-
-1.
-
-Heizungsanlagen (Wärmeerzeuger, Wärmespeicher, Wärmeverteilung);
-
-2.
-
-Lüftungs, Klima und Kühlanlagen;
-
-3.
-
-Anlagen für die Wassererwärmung.
-
-§ 3
-
-Stand der Energietechnik
-
-1 Technische Massnahmen sind, soweit diese Verordnung nichts besonderes bestimmt, nach den anerkannten Regeln
-der Energietechnik auszuführen.
-2 Der Regierungsrat kann die Normen von anerkannten Normenorganisationen und Fachverbänden ganz oder
-
-teilweise als verbindlich erklären. 8
-Energetischer Nachweis im Baubewilligungsverfahren 8
-
-§ 4
-
-1 Die Bauherrschaft hat bei baubewilligungspflichtigen Neubauten, Änderungen und nutzungsmässigen
-Zweckänderungen die Einhaltung der energiegesetzlichen Bestimmungen anhand eines Energiedossiers vor Baubeginn
-nachzuweisen.
-2 ... 8
-
-II.
-
-ORGANISATION
-
-§ 5
 
 Direktion
 
-Die zuständige Direktion hat folgende Aufgaben:
-1.
-
-die jährliche Berichterstattung an das Bundesamt für Energiewirtschaft über die Wirksamkeit und Auswirkungen
-über das durchgeführte Programm und die Verwendung der zur Verfügung stehenden finanziellen Mittel;
-
-2. 8
-3.
-
-die Bestimmung des Inhaltes des Energiedossiers gemäss § 4;
-die Gewährung von Förderungsbeiträgen gemäss Art. 11 des Energiegesetzes.
-
-§ 6
+Die Direktion sichert die Förderbeiträge gemäss Art. 28 kEnG 2 zu.
+§ 3
 
 Energiefachstelle
 
-Die Energiefachstelle hat folgende Aufgaben:
+Die Energiefachstelle hat insbesondere folgende Aufgaben:
 1.
 
-die Erstellung eines Programms zur Förderung der Nutzung von erneuerbaren Energien und von Abwärme;
+die Erstellung des Förderprogramms;
 
 2.
 
-die Erteilung von Fristerstreckungen und Ausnahmebewilligungen gemäss Art. 21 des Energiegesetzes;
+die Kontrolle der Wirksamkeit der Fördermassnahmen und die Einforderung der dafür notwendigen Informationen;
 
 3.
 
-die Erteilung von Bewilligungen gemäss Art. 10 des Energiegesetzes;
+die Einreichung von Gesuchen um Globalbeiträge beim Bundesamt;
 
 4.
 
-die Leistung von Öffentlichkeitsarbeit, soweit dies die Beratung von Privaten und Behörden erfordert.
+die jährliche Berichterstattung gemäss Art. 15 Abs. 4 des Energiegesetzes (EnG) 3 an das Bundesamt.
 
-§ 7
+§ 4
 
 Gemeinderat
 
-1 Der Gemeinderat hat folgende Aufgaben:
-
-1. 8
-
-die Überprüfung des energetischen Nachweises;
-
-2. 8
-
-die Überprüfung der Umsetzung des erbrachten energetischen Nachweises im Rahmen der Baukontrollen;
-
-3. 8
-
-die stichprobeweise Überprüfung der haustechnischen Anlagen hinsichtlich der Einhaltung der gesetzlichen
-Anforderungen;
-
-4.
-
-die Bewilligung von Erleichterungen beim Wärmeschutz gemäss § 12.
-
-2 Der Gemeinderat kann für die Kontrollen private Fachleute beiziehen. Die Bestimmungen der Baugesetzgebung sind
-sinngemäss anwendbar.
-
-III.
-
-TECHNISCHE ANFORDERUNGEN AN DEN WÄRMESCHUTZ VON GEBÄUDEN
-
-§ 8 -11
-§ 12
-
-... 8
-Erleichterungen
-
-1 Erleichterungen bei den Anforderungen an den Wärmeschutz können zugelassen werden bei:
-
+Der Gemeinderat hat insbesondere folgende Aufgaben:
 1.
 
-Gebäuden, die auf weniger als 10°C geheizt werden;
+die Genehmigung des Energienachweises im Rahmen des Baubewilligungsverfahrens;
 
 2.
 
-gemäss Heimatschutzgesetz 4 inventarisierte oder unter Schutz gestellte Gebäude;
+die Kontrolle der Bauten oder Anlagen auf deren Übereinstimmung mit dem im Rahmen des
+Baubewilligungsverfahrens genehmigten Energienachweis.
+
+II.
+
+ENERGIESPARMASSNAHMEN BEI BAUTEN UND ANLAGEN
+
+A.
+
+Allgemein
+
+§ 5
+
+Stand der Technik
+
+1 Soweit diese Verordnung nichts anderes bestimmt, gelten als Stand der Technik die Anforderungen und
+Rechenmethoden der im Anhang 1 verbindlich erklärten Normen und Merkblätter der Fachorganisationen.
+2 Die Normen und Merkblätter können bei der Energiefachstelle zum Selbstkostenpreis bezogen werden.
+
+§ 6
+
+Begriffe
+1. Baubewilligungspflicht
+
+Die Baubewilligungspflicht für Bauten und Anlagen sowie für Vorgänge richtet sich nach der Baugesetzgebung 4 .
+§ 7
+
+2. Neubau, Umbau, Umnutzung
+
+1 Anbauten und neubauartige Umbauten, wie Auskernungen gelten ausser in Bagatellfällen als Neubauten im Sinne
+
+von Art. 11 Abs. 1 Ziff. 1 kEnG 2 . Sie haben die Anforderungen für Neubauten zu erfüllen.
+2 Als vom Umbau im Sinne von Art. 11 Abs. 1 Ziff. 2 kEnG 2 betroffen gilt ein Bauteil, wenn an ihm mehr als bloss
+Oberflächen-, Auffrischungs- oder Reparaturarbeiten vorgenommen werden.
+3 Als von der Umnutzung im Sinne von Art. 11 Abs. 1 Ziff. 2 kEnG 2 betroffen gilt ein Bauteil, wenn daran durch die
+
+Umnutzung die Temperaturdifferenz aufgrund der Standardnutzung verändert wird.
+
+§ 8
+
+3. haustechnische Anlagen
+
+Als haustechnische Anlagen gelten energierelevante Installationen, die in Zusammenhang mit einer Baute oder Anlage
+stehen.
+§ 9
+
+4. erneuerbare und fossile Energie
+
+1 Als erneuerbare Energie gilt Energie aus Quellen, die nach menschlichem Ermessen nicht verbraucht werden
+können oder sich immer wieder erneuern, insbesondere Wasserkraft, Sonnenenergie, Geothermie, Umgebungswärme,
+Windenergie sowie Energie aus Biomasse und aus Abfällen aus Biomasse.
+2 Als fossile Energie gilt nicht erneuerbare Energie, die aus organischen Stoffen im Boden gebildet wurde und in der
+Erdkruste gespeichert ist, insbesondere Erdöl, Erdgas, Kohle sowie Kohlenwasserstoffe.
+3 Kernenergie gilt als nicht erneuerbare Energie.
+
+§ 10
+
+5. technische Begriffe
+
+Die folgenden Begriffe bedeuten:
+1.
+
+Energiebezugsfläche: Summe aller ober- und unterirdischen Geschossflächen, die innerhalb der thermischen
+Gebäudehülle liegen und für deren Nutzung ein Beheizen und Klimatisieren notwendig ist. Geschossflächen mit
+einer lichten Raumhöhe unter 1.0 m zählen nicht zur Energiebezugsfläche;
+
+2.
+
+Einzelanforderungen: Anforderungen an einzelne Teile der thermischen Gebäudehülle;
 
 3.
 
-Umbauten, wenn zwingende bauphysikalische Gründe vorliegen oder die Einhaltung der Anforderungen mit
-unverhältnismässigem Aufwand verbunden wäre;
+g-Wert: Bezeichnung für die Gesamtdurchlässigkeit bei Fenstern mittels Angabe des prozentualen Anteils des
+Sonnenlichts, das durch die Verglasung dringt;
 
 4.
 
-Gebäuden und Räumen, in welchen beträchtliche, anderweitig nicht nutzbare Abwärmemengen anfallen und
-deshalb die Einhaltung der Anforderungen zu einem sinnwidrigen Ergebnis führen würde;
+Heizwärmebedarf: die Wärme, die dem beheizten Raum während eines Jahres zugefügt werden muss, um den
+Sollwert der Raumtemperatur einzuhalten, bezogen auf die Energiebezugsfläche, ohne Einrechnung der Energie
+für die Wasseraufbereitung;
 
 5.
 
-Gebäuden, die höchstens während dreier Jahren geheizt oder gekühlt werden (provisorische Bauten).
+Systemanforderungen: Anforderungen an das Gebäude als Ganzes;
 
-2 Gesuche für Erleichterungen gemäss Abs. 1 haben einen bauteilbezogenen Nachweis der Problemlage sowie einen
-objektbezogenen Vorschlag für angemessene Wärmeschutzmassnahmen zu enthalten.
+6.
 
-IV.
+Wärmedurchgangskoeffizient: Verhältnis der Dichte des Wärmestroms, der im stationären Zustand durch das
+Bauelement fliesst, zur Differenz der angrenzenden Umgebungstemperatur. Der Wärmedurchgangskoeffizient
+kann flächen-, längen- oder punktbezogen sein (U, c, Y);
 
-ANFORDERUNGEN AN HAUSTECHNISCHE ANLAGEN
+7.
 
-§ 13 und 14
+l-Wert: Wärmeleitfähigkeit eines Stoffes.
+
+§ 11
+
+Verzicht auf Energienachweis
+
+Im Rahmen des Baubewilligungsverfahrens kann bei Erfüllung des MINERGIE-Standards auf die Einholung eines
+Energienachweises verzichtet werden. Die Einreichung des provisorischen Zertifikats über die Erfüllung des MINERGIEStandards genügt.
+B.
+§ 12
+
+Energierelevante Massnahmen
+Wärmeschutz
+1. winterlicher Wärmeschutz
+
+1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich nach den Grenzwerten der Norm SIA 380/1
+«Thermische Energie im Hochbau», Ausgabe 2009. Vorbehalten bleiben § 14 und 15.
+2 Das Nachweisverfahren für die Anforderungen an den Wärmeschutz von Gebäuden richtet sich nach der Norm SIA
+380/1 «Thermische Energie im Hochbau», Ausgabe 2009.
+3 Die Einzelanforderungen an die Wärmedämmung der einzelnen Teile der Gebäudehülle bestimmen sich für
+Neubauten sowie für neue Bauteile bei Umbauten und Umnutzungen gemäss Ziff. 1 des Anhangs 2, für alle vom Umbau
+oder von der Umnutzung betroffenen Bauteile nach Ziff. 2 des Anhangs 2. Die Systemanforderung in Form eines
+spezifischen Heizwärmebedarfs richtet sich nach Ziff. 3 des Anhangs 2.
+4 Beim Systemnachweis sind die Daten der Klimastation Luzern zu verwenden.
+
+§ 13
+
+2. sommerlicher Wärmeschutz
+
+1 Bei gekühlten Räumen oder bei Räumen, bei denen eine Kühlung notwendig oder erwünscht ist, sind die
+Anforderungen an den g-Wert, die Steuerung und die Windfestigkeit des Sonnenschutzes nach dem Stand der Technik
+einzuhalten.
+
+2 Bei den anderen Räumen sind die Anforderungen an den g-Wert des Sonnenschutzes nach dem Stand der Technik
+einzuhalten.
+
+§ 14
+
+3. Kühlräume
+
+1 Bei Kühlräumen, die auf weniger als 8°C gekühlt werden, darf der mittlere Wärmezufluss durch die umschliessenden
+Bauteile je Temperaturzone 5 W/m2 nicht überschreiten.
+2 Für die Berechnung ist einerseits von der Auslegungstemperatur des Kühlraums und andererseits von den folgenden
+Umgebungstemperaturen auszugehen:
+
+1.
+
+in beheizten Räumen: Auslegungstemperatur für die Beheizung;
+
+2.
+
+gegen das Aussenklima: 20°C;
+
+3.
+
+gegen das Erdreich oder unbeheizte Räume: 10°C.
+3 Für Kühlräume mit weniger als 30 m3 Nutzvolumen sind die Anforderungen erfüllt, wenn die umschliessenden
+
+Bauteile einen mittleren U-Wert von nicht mehr als 0.15 W/m2K aufweisen.
 § 15
 
-... 8
+4. Gewächshäuser, beheizte Traglufthallen
 
-Steuerung und Regelung
+1 Für gewerbliche und landwirtschaftliche Gewächshäuser, in denen vorgegebene Wachstumsbedingungen für die
+Aufzucht, Produktion oder Vermarktung von Pflanzen aufrecht erhalten werden müssen, gelten die Anforderungen
+gemäss der Empfehlung "Beheizte Gewächshäuser", Ausgabe 2003, der Konferenz Kantonaler Energiefachstellen
+(EnFK).
+2 Für beheizte Traglufthallen gelten die Anforderungen gemäss der Empfehlung "Beheizte Traglufthallen", Ausgabe
+2007, der EnFK.
 
-1 Die haustechnischen Anlagen sind so zu steuern und zu regeln, dass die Energieverluste möglichst klein sind.
+§ 16
 
-2 Für geheizte Räume sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln
-einzustellen und selbständig zu regeln.
-3 Begleitheizungen und Pumpen von Zirkulationssystemen bei Warmwasseranlagen müssen zeitabhängig gesteuert
-werden.
+5. Erleichterungen, Befreiung
 
-§ 16 und 17
+1 Erleichterungen von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle gemäss § 12 können
+gewährt werden bei:
+
+1.
+
+Gebäuden, die auf weniger als 10°C aktiv beheizt werden. Ausgenommen sind Kühlräume;
+
+2.
+
+Kühlräumen, die nicht unter 8°C aktiv gekühlt werden;
+
+3.
+
+Gebäuden, die gemäss Baubewilligung für eine Dauer von höchstens 3 Jahren erstellt werden.
+
+2 Umnutzungen werden von den Anforderungen an den winterlichen Wärmeschutz der Gebäudehülle gemäss § 12
+befreit, wenn damit keine Erhöhung oder Absenkung der Raumlufttemperaturen verbunden ist und somit keine höhere
+Temperaturdifferenz bei der thermischen Gebäudehülle entsteht.
+3 Von den Anforderungen an den sommerlichen Wärmeschutz der Gebäudehülle gemäss § 13 werden befreit:
+
+1.
+
+Gebäude, die gemäss Baubewilligung für eine Dauer von höchstens 3 Jahren erstellt werden;
+
+2.
+
+Umnutzungen, wenn damit keine Räume neu unter § 13 fallen;
+
+3.
+
+Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter
+Energieverbrauch auftreten wird.
+
+§ 17
+
+Haustechnische Anlagen
+1. Wärmeerzeugung
+
+1 Bei Neubauten haben mit fossilen Brennstoffen betriebene Heizkessel mit einer Absicherungstemperatur von weniger
+als 110°C die Kondensationswärme auszunützen.
+2 Beim Ersatz des Wärmeerzeugers gilt die Anforderung gemäss Absatz 1, soweit es technisch möglich und
+wirtschaftlich zumutbar ist.
+
 § 18
 
-... 8
+2. ortsfeste Widerstandsheizung
 
-Betrieb und Unterhalt
+1 Die Neuinstallation einer elektrischen Widerstandsheizung als Zusatzheizung ist nicht zulässig. Eine Heizung gilt als
+Zusatzheizung, wenn die Hauptheizung bei der Norm-Aussentemperatur gemäss Norm SIA 384.201 den
+Leistungsbedarf nicht decken kann.
+2 Bei Wärmepumpen dürfen ortsfeste Widerstandsheizungen als Notheizungen eingesetzt werden, wenn die
+Aussentemperatur unter der Norm-Aussentemperatur liegt.
 
-Haustechnische Anlagen sind fachgerecht in Betrieb zu setzen, einzuregeln und zu unterhalten.
-V.
+3 Bei handbeschickten Holzheizungen sind Notheizungen bis zu einer Leistung von 50 Prozent des Leistungsbedarfs
+zulässig.
 
-INDIVIDUELLE HEIZ- UND WARMWASSERKOSTENABRECHNUNG
+§ 19
 
-§ 19 -21
-VI.
+3. Wassererwärmer, Warmwasserspeicher
+
+1 Neue und als Ersatz eingesetzte Wassererwärmer, Warmwasserspeicher oder Wärmespeicher, für die nach
+Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich der allseitigen Wärmedämmung die
+Dämmstärken gemäss Anhang 3 nicht unterschreiten.
+2 Neue und als Ersatz eingesetzte Wassererwärmer sind für eine Betriebstemperatur von höchstens 60°C auszulegen.
+Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein
+muss.
+3 Als Neueinbau ist die Installation einer direkt-elektrischen Erwärmung des Brauchwarmwassers in Wohnbauten nur
+zulässig, wenn:
+
+1.
+
+das Brauchwarmwasser während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder
+vorgewärmt wird; oder
+
+2.
+
+das Brauchwarmwasser primär mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme erwärmt wird.
+
+§ 20
+
+4. Wärmeverteilung und -abgabe
+
+1 Die Vorlauftemperaturen für neue oder als Ersatz eingesetzte Wärmeabgabesysteme dürfen bei der NormAussentemperatur höchstens 50°C, bei Fussbodenheizungen höchstens 35°C betragen. Ausgenommen sind
+Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und vergleichbare Gebäude, sofern
+diese zwingend eine höhere Vorlauftemperatur benötigen.
+2 Folgende neue oder als Ersatz eingesetzte Installationen, wie Armaturen und Pumpen, sind durchgehend
+mindestens mit den Dämmstärken gemäss Anhang 4 gegen Wärmeverluste zu dämmen:
+
+1.
+
+Verteilleitungen der Heizung in unbeheizten Räumen und im Freien;
+
+2.
+
+Warmwasserleitungen in unbeheizten Räumen und im Freien, ausgenommen Stichleitungen ohne
+Begleitheizungen zu einzelnen Zapfstellen;
+
+3.
+
+Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten
+Räumen;
+
+4.
+
+Warmwasserleitungen vom Speicher bis und mit Verteiler.
+
+3 Bei Neubauten des Wärmeerzeugers sind beheizte Räume mit Einrichtungen zu versehen, die es ermöglichen, die
+Raumlufttemperatur einzustellen und selbsttätig zu regeln. Ausgenommen sind Räume, die überwiegend mit trägen
+Flächenheizungen, mit einer Vorlauftemperatur von höchstens 30°C, beheizt werden.
+4 In begründeten Fällen, beispielsweise bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen
+Vorlauftemperaturen von 30°C und bei Armaturen, Pumpen und dergleichen, können die Dämmstärken reduziert
+werden. Die angegebenen Dämmstärken gelten für Betriebstemperaturen bis 90°C. Bei höheren Betriebstemperaturen
+sind die Dämmstärken angemessen zu erhöhen.
+5 Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 5 nicht überschritten werden.
+6 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderungen gemäss Absatz 2
+anzupassen, soweit es die örtlichen Platzverhältnisse erlauben.
+
+§ 21
+
+5. lüftungstechnische Anlagen
+
+1 Neue und als Ersatz eingesetzte lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer
+Wärmerückgewinnung auszurüsten, die einen Temperatur-Änderungsgrad nach dem Stand der Technik enthält.
+2 Neue und als Ersatz eingesetzte einfache Abluftanlagen beheizter Räume sind entweder mit einer kontrollierten
+Zuführung der Ersatzluft und einer Wärmerückgewinnung oder mit einer Nutzung der Abluftwärme auszurüsten, sofern
+der Abluftvolumenstrom mehr als 1'000 m3/h und die Betriebsdauer mehr als 500 h/a beträgt. Mehrere getrennte
+einfache Abluftanlagen im gleichen Gebäude gelten als eine Anlage.
+3 Die Luftgeschwindigkeit hat in Apparaten, bezogen auf die Nettofläche, höchstens 2 m/s zu betragen. Zudem darf sie
+im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
+
+bis
+
+1‘000
+
+m3/h
+
+3
+
+m/s
+
+bis
+
+2‘000
+
+m3/h
+
+4
+
+m/s
+
+bis
+
+4‘000
+
+m3/h
+
+5
+
+m/s
+
+bis
+
+10‘000
+
+m3/h
+
+6
+
+m/s
+
+über
+
+10‘000
+
+m3/h
+
+7
+
+m/s
+
+4 Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung
+nachgewiesen wird, dass:
+
+1.
+
+kein erhöhter Energieverbrauch auftritt;
+
+2.
+
+mit weniger als 1‘000 Jahresbetriebsstunden zu rechnen ist; oder
+
+3.
+
+sie wegen einzelner räumlicher Hindernisse nicht vermeidbar sind.
+
+5 Bei neuen oder als Ersatz eingesetzten lüftungstechnischen Anlagen für Räume oder Raumgruppen mit wesentlich
+abweichenden Nutzungen oder Betriebszeiten sind Einrichtungen zu installieren, die einen individuellen Betrieb
+ermöglichen.
+
 § 22
 
-... 8
+6. Wärmedämmung von lüftungstechnischen Anlagen
 
-BEWILLIGUNGEN
-Freibäder und Hallenbäder
-1. Begriff
+1 Neue und als Ersatz eingesetzte Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen sind je nach
+Temperaturdifferenz im Auslegungsfall und l-Wert des Dämmmaterials gemäss Anhang 6 gegen Wärmeübertragung
+(Wärmeverlust und Wärmeaufnahme) zu schützen.
+2 In begründeten Fällen, beispielsweise bei Kreuzungen, Wand- und Deckendurchbrüchen, bei wenig benutzten
+Leitungen mit Klappen im Bereich der thermischen Hülle oder bei Platzproblemen bei Ersatz oder Erneuerungen,
+können die Dämmstärken reduziert werden.
+3 Leitungen gelten als wenig benutzt, wenn sie eine Betriebszeit von 500 Stunden pro Jahr nicht überschreiten.
 
-Als Freibäder und Hallenbäder gelten Wasserbecken mit einem Wasserinhalt von mehr als 20 m3.
 § 23
 
-2. Bewilligung
+7. Kühlung, Be- und Entfeuchtung
 
-1 Heizungen von Hallenbädern dürfen nur eingebaut oder ersetzt werden, wenn die Nutzung der Abwärme und der
-Wärmeschutz der Gebäudehülle fachgerecht sind und den anerkannten Regeln der Energietechnik entsprechen.
-2 Soweit die Beheizung von Freibädern und Hallenbädern mit erneuerbarer Energie oder mit nicht anders nutzbarer
-Abwärme möglich ist, dürfen Öl, Gas und elektrische Energie nicht zu Heizzwecken verwendet werden. Elektrisch
-betriebene Wärmepumpen sind dagegen zulässig.
+1 Die Installation neuer Anlagen sowie der Ersatz bestehender Anlagen für Kühlung, Be- und Entfeuchtung sind
+zulässig, wenn der elektrische Leistungsbedarf für die Medienförderung und die Medienaufbereitung inklusiver Kühlung,
+Befeuchtung, Entfeuchtung und Wasseraufbereitung höchstens 7 W/m2 in Neubauten und höchstens 12 W/m2 in
+bestehenden Bauten beträgt.
+2 Bei Anlagen für die Komfortlüftung, die nicht unter Absatz 1 fallen, sind die Kaltwassertemperaturen und die
+Leistungszahlen nach dem Stand der Technik auszulegen und zu betreiben.
+3 Bei Anlagen, die nicht unter Absatz 1 fallen, müssen die Auslegung und der Betrieb einer allfälligen
+Befeuchtungsanlage nach dem Stand der Technik erfolgen.
 
 § 24
 
-3. Gebühren
+Höchstanteil an nichterneuerbaren Energien
+1. Nachweis
 
-Für die Bewilligung setzt der Gemeinderat die Gebühr nach Aufwand im Rahmen von Fr. 100.- bis Fr. 1000.- fest.
+Der Nachweis gemäss Art. 19 kEnG 2 kann mittels individueller Berechnung oder mittels fachgerechter Ausführung von
+Standardlösungen gemäss Anhang 7 erbracht werden.
 § 25
 
-Ortsfeste elektrische Widerstandsheizungen
-1. Ausnahmen
+2. Ausnahmen
 
-Von der Bewilligungspflicht gemäss Art. 10 Abs. 2 des Energiegesetzes ausgenommen sind ortsfeste elektrische
-Widerstandsheizungen:
+Erweiterungen bestehender Bauten sind von den Anforderungen gemäss Art. 19 kEnG 2 befreit, wenn die neu
+geschaffene Energiebezugsfläche:
 1.
 
-mit einer Gesamtanschlussleistung von weniger als 6 kW; Gesamtanschlussleistung bedeutet, dass die Leistungen
-mehrerer ortsfester elektrischer Widerstandsheizungen eines Strombezügers zusammenzuzählen sind;
+weniger als 50 m2 beträgt; oder
 
 2.
 
-die in Schutzbauten des Zivilschutzes für die Zwecke des Zivilschutzes erforderlich sind;
-
-3.
-
-die mit Strom betrieben werden, der vom Strombezüger selber aus erneuerbaren Energien produziert wird.
+höchstens 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteiles und nicht mehr als 1‘000 m2
+beträgt.
 
 § 26
 
-2. Bewilligung
+3. Berechnungsregeln
 
-1 Die Bewilligung wird erteilt, wenn:
+1 Der zulässige Wärmebedarf ergibt sich aus dem Grenzwert für den winterlichen Wärmeschutz gemäss § 12, und
+dem Wärmebedarf für Warmwasser entsprechend der Standardnutzung gemäss der Norm SIA 380/1 "Thermische
+Energie im Hochbau", Ausgabe 2009.
+2 Elektrizität wird mit dem Faktor 2 gewichtet.
 
-1.
-
-keine Anschlussmöglichkeit an Gas oder Fernwärme besteht;
-
-2.
-
-der Einsatz einer elektrisch betriebenen Wärmepumpe nicht möglich oder unverhältnismässig ist;
-
-3.
-
-die technischen Anforderungen an den Wärmeschutz von Gebäuden erfüllt sind;
-
-4.
-
-und die örtliche Elektrizitätsverteilungsunternehmung die erforderliche Elektrizität liefern kann.
-2 Ohne dass vorgenannte Voraussetzungen erfüllt sein müssen, können bewilligt werden:
-
-1.
-
-elektrische Widerstandsheizungen, die zeitlich befristet installiert werden, jedoch längstens für drei Jahre;
-
-2.
-
-elektrische Widerstandsheizungen, die zur Sicherheit von Sachen oder zum Schutze von technischen Einrichtungen
-notwendig sind, sofern andere bauliche oder betriebliche Massnahmen nicht durchführbar oder unverhältnismässig
-sind.
-
-VII.
-
-FÖRDERUNGSBEITRÄGE
+3 Bei Gebäuden mit mechanischen Lüftungsanlagen kann zur Berechnung des Heizwärmebedarfs der effektive
+Energiebedarf für Lüftung, inklusive Energiebedarf für Luftförderung, eingesetzt werden. Die Zuführung der hygienisch
+notwendigen Aussenluft ist dabei zu gewährleisten.
 
 § 27
 
-Arten
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+1. Ausrüstungspflicht
 
-§ 27
+1 Bei Flächenheizungen von neuen Bauten und Gebäudegruppen, die gemäss Art. 20 Abs. 1 Ziff. 1 kEnG 2 der
 
-Arten
-
-1 Förderungsbeiträge können insbesondere erfolgen als:
-
-1.
-
-Investitionsbeiträge;
-
-2.
-
-rückzahlbare Darlehen oder Garantien;
-
-3.
-
-Betriebsbeiträge.
-2 Die rückwirkende Unterstützung ist ausgeschlossen.
+verbrauchsabhängigen Heiz- und Warmwasserkostenabrechnungspflicht unterstehen, ist für den beheizten Bauteil
+zwischen der Wärmeabgabe und der angrenzenden Nutzeinheit ein U-Wert von höchstens 0.7 W/m2K einzuhalten.
+2 Geräte zur Erfassung des Heiz- und Warmwasserverbrauchs müssen von der Prüfstelle des Bundes zugelassen
+sein. Sie sind nach den Richtlinien der Fachorganisationen einzubauen, in Betrieb zu nehmen und zu unterhalten.
 
 § 28
 
-Voraussetzungen zur Gewährung
+2. Abrechnung
 
-1 Der Kanton kann Beiträge an Vorhaben zum Sparen von Energie und Ersetzen nicht erneuerbarer durch erneuerbare
-Energie zusichern, wenn mindestens eine der folgenden Voraussetzungen erfüllt ist:
+1 Die Kosten für den Wärmeverbrauch für Heizenergie und Warmwasser sind in Bauten und Gebäudegruppen, für die
 
-1.
-
-damit die praktische Anwendung von neuen, im Kanton noch wenig eingeführten Techniken, Produkten oder
-Verfahren gefördert wird;
-
-2.
-
-der Umfang an eingesparter Energie oder eingesetzter erneuerbarer Energie gross ist;
-
-3.
-
-dadurch Immissionen vermindert werden;
-
-4.
-
-dafür ein allgemeines Interesse besteht.
-2 Die Zusicherung von Förderungsbeiträgen kann mit Bedingungen und Auflagen verbunden werden.
+eine Ausrüstungspflicht gemäss Art. 20 kEnG 2 besteht, zum überwiegenden Teil anhand des gemessenen Verbrauchs
+der einzelnen Nutzeinheiten abzurechnen.
+2 Die Abrechnung erfolgt nach den Grundsätzen des Abrechnungsmodells des Bundesamtes für Energie. Die
+Abrechnung muss für den einzelnen Verbraucher verständlich dargestellt werden.
 
 § 29
 
-Bemessung
+3. Ausnahmen
 
-Die Förderungsbeiträge dürfen 50 Prozent der anrechenbaren Kosten nicht übersteigen. Als anrechenbare Kosten
-gelten die nicht amortisierbaren Mehrkosten gegenüber den Kosten für konventionelle Techniken.
-§ 30
-
-Gesuche
-
-Die Gesuche um Förderungsbeiträge haben alle Angaben und Unterlagen zu enthalten, die für die Überprüfung der
-gesetzlichen, technischen, betrieblichen und wirtschaftlichen Voraussetzungen erforderlich sind, insbesondere:
+Eine verbrauchsabhängige Heizkostenabrechnung ist nicht erforderlich für Gebäude und Gebäudegruppen:
 1.
 
-Detailpläne zum Projekt;
+deren installierte Wärmeerzeugungsleistungen, inklusive Warmwasser, weniger als 20 W/m2 Energiebezugsfläche
+beträgt;
 
 2.
 
-kurzer Projektbeschrieb;
+die den MINERGIE-Standard einhalten.
 
-3.
+§ 30
 
-voraussichtliche Kosten unter Angabe allfälliger Beiträge Dritter.
+Grenzwerte für den Elektrizitätsbedarf
 
+1 Für den Nachweis gemäss Art. 22 kEnG 2 ist die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf
+gemäss SIA 380/4 "Elektrische Energie im Hochbau", Ausgabe 2006, für Beleuchtung E’Li und entweder Lüftung E’V oder
+Lüftung/Klimatisierung E’VCH nachzuweisen.
+2 Der Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf Beleuchtung ist nicht
+erforderlich, wenn nachgewiesen wird, dass der Zielwert der spezifischen Leistung für die Beleuchtung pLi eingehalten
+wird.
+3 Der Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf Lüftung ist nicht erforderlich,
+wenn nachgewiesen wird, dass der Grenzwert der spezifischen Leistung für die Lüftung pV eingehalten wird oder wenn
+die mechanisch belüftete Nettofläche weniger als 500 m2 beträgt.
+4 Der Nachweis der Einhaltung des Grenzwertes für den jährlichen Elektrizitätsbedarf der Lüftung/Klimatisierung ist
+nicht erforderlich, wenn nachgewiesen wird, dass der elektrische Leistungsbedarf für Lüftung/Klimatisierung für eine
+neue Anlage 7 W/m2 oder für eine bestehende und sanierte Anlage 12 W/m2 oder weniger beträgt.
+
+C.
 § 31
 
-Beitragszahlung
+Grossverbraucher
+Zumutbare Massnahmen
 
-1 Zugesicherte Beiträge werden auf Anordnung der zuständigen Direktion ausbezahlt, sofern folgende
-Voraussetzungen erfüllt sind:
+Die aufgrund einer Verbraucheranalyse notwendigen Massnahmen gemäss Art. 23 Abs. 1 kEnG 2 sind für
+Grossverbraucher zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der
+Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
+§ 32
 
+Zielvereinbarungen, Gruppen
+
+1 Grossverbraucher, die Zielvereinbarungen gemäss Art. 23 kEnG 2 abschliessen, können sich zu Gruppen
+
+zusammenschliessen.
+2 Sie organisieren sich selber und regeln die Aufnahme und den Ausschluss von Mitgliedern.
+
+D.
+§ 33
+
+Verfahren
+Einreichung des Energienachweises
+
+1 Der Energienachweis ist mit den durch die Energiefachstelle zur Verfügung gestellten Formularen einzureichen.
+
+2 Er ist sowohl vom Bauherrn als auch vom Projektverantwortlichen zu unterzeichnen.
+
+§ 34
+
+Erleichterungen, Befreiungen, Ausnahmebewilligung
+
+Im Gesuch um Erleichterung, beziehungsweise Befreiung von energierechtlichen Anforderungen oder um Erteilung einer
+Ausnahmenbewilligung gemäss Art. 12 kEnG 2 ist der Grund dafür nachzuweisen und wenn möglich eine
+angemessene Ersatzmassnahme vorzuschlagen.
+E.
+
+Erhöhter Qualitätsstandard
+
+§ 35
+
+MINERGIE-Standard
+
+Der MINERGIE-Standard gilt als erhöhter und zertifizierter Qualitätsstandard im Sinne von Art. 184 des Gesetzes über
+die Raumplanung und das öffentliche Baurecht (BauG) 4 .
+III.
+
+FÖRDERBEITRÄGE
+
+§ 36
+
+Grundsatz
+
+1 Die Förderbedingungen, die Bemessung der Förderbeiträge sowie die Anforderungen an die entsprechenden
+Gesuche stützen sich auf das harmonisierte Fördermodell der Kantone.
+2 Anlagen in Gebäuden des Kantons und der Gemeinden sowie in Gebäuden die mehrheitlich durch die öffentliche
+Hand finanziert sind, erhalten keine Förderbeiträge.
+
+§ 37
+
+Gesuche
+
+Gesuche sind vor Baubeginn zusammen mit den notwendigen Unterlagen der Energiefachstelle einzureichen. Auf
+Gesuche, welche erst später eingereicht werden, wird nicht eingetreten.
+§ 38
+
+Auszahlung
+
+Zugesicherte Beiträge werden ausbezahlt, wenn:
 1.
 
 die Arbeiten abgeschlossen sind;
@@ -401,54 +622,32 @@ die Abrechnungsunterlagen vollständig vorliegen;
 
 3.
 
-die Anlage abgenommen ist;
+die Anlage abgenommen ist; und
 
 4.
 
 die mit der Beitragszusicherung verbundenen Auflagen und Bedingungen erfüllt sind, soweit dies bereits möglich
 ist.
-2 In begründeten Fällen sind Teilzahlungen möglich
 
-§ 32
-
-Rückerstattung von Beiträgen
-
-Beiträge sind zurückzuerstatten, wenn:
-1.
-
-sie zu Unrecht bezogen wurden;
-
-2.
-
-wichtige Bedingungen und Auflagen nicht eingehalten werden.
-
-VIII.
-§ 33
+IV.
 
 SCHLUSSBESTIMMUNGEN
-Änderung der Bauverordnung
 
-Die Paragraphen 152-181 der Vollziehungsverordnung vom 19. April 1990 zum Gesetz über die Raumplanung und
+§ 39
 
-das öffentliche Baurecht (Bauverordnung) 5 werden aufgehoben.
-§ 34
+Aufhebung bisherigen Rechts
 
-Änderung der Verwaltungsgebührenverordnung
+Der Regierungsratsbeschluss vom 14. Dezember 2004 über die Verbindlicherklärung von Normen in der Energietechnik
+5 wird aufgehoben.
+§ 40
 
-Der Gebührentarif im Anhang zur Verordnung vom 20. Mai 1987 über die amtlichen Kosten der kantonalen Verwaltung
-(Verwaltungsgebührenverordnung) 6 wird wie folgt ergänzt: ...
-§ 35
+Inkrafttreten
 
-Rechtskraft
-
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 7 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben.
-
+Diese Verordnung tritt am 1. Mai 2010 in Kraft.
 Endnoten
 1
 
-A 1996, 2061, A 1997, 51
+A 2010, 747
 
 2
 
@@ -456,24 +655,12 @@ NG 641.1
 
 3
 
-NG 611.1 / NG 611.11
+SR 730.0
 
 4
 
-NG 331.1 (heute Denkmalschutzgesetz NG 322.2)
+NG 611.1
 
 5
 
-NG 611.11
-
-6
-
-NG 265.11 (heute NG 265.51)
-
-7
-
-NG 151.1 (aufgehoben)
-
-8
-
-Fassung gemäss Landratsbeschluss vom 5. Mai 2004, A 2004, 811, 2035; in Kraft seit 1. Januar 2005
+A 2004, 2153
