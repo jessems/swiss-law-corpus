@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100401-de-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. April 2010)
+vom 31. August 1983 (Stand am 1. Mai 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -1566,7 +1566,7 @@ der Arbeitslosenversicherung (AS 1993 1268). Fassung gemäss Ziff. I der V vom
 11. Dez. 1995 (AS 1996 295).
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-SR 837.171
+SR
 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 
@@ -4542,21 +4542,20 @@ stellt der Ausgleichsstelle der Arbeitslosenversicherung jeweils bis am
 30. April des folgenden Jahres eine Abrechnung zu, in der die Beitragseinnahmen
 des Rechnungsjahres nach den einzelnen AHV-Ausgleichskassen aufgegliedert sind.
 
-5. Abschnitt: Aufsichtskommission
-Art. 121321
-
 320
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-321 Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097).
 
 67
 
 837.02
-Art. 121a322
 
 Arbeitslosenversicherung
+
+5. Abschnitt: Aufsichtskommission
+Art. 121321
+Art. 121a322
 
 Ausschuss der Aufsichtskommission
 (Art. 89 AVIG)
@@ -4593,22 +4592,15 @@ fest.
 4 AHV-Ausgleichskassen, die nachweisen, dass die Entschädigung die Kosten des
 
 Beitragsbezuges offensichtlich nicht deckt, können beim Bundesamt für Sozialversicherungen eine angemessene zusätzliche Entschädigung verlangen. Dieses Amt entscheidet im Einvernehmen mit dem SECO.
-Art. 122a324
 
-Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen
-Amtsstelle
-(Art. 92 Abs. 7 AVIG)
-
-1 Anrechenbar sind die Betriebskosten und Investitionskosten.
-
+321
 322
 
+Aufgehoben durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097).
 Eingefügt durch Ziff. I der V vom 28. Aug. 1991 (AS 1991 2132). Fassung gemäss Ziff. I
 der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
 323 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
-324 Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
-der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
 
 68
 
@@ -4616,6 +4608,13 @@ der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
 
 Verordnung
 
+Art. 122a324
+
+Anrechenbare Kosten der RAV, der LAM-Stelle und der kantonalen
+Amtsstelle
+(Art. 92 Abs. 7 AVIG)
+
+1 Anrechenbar sind die Betriebskosten und Investitionskosten.
 2 Das EVD kann eine Pauschalentschädigung vorsehen oder für gewisse Aufwen-
 
 dungen Höchstansätze festlegen. Die Ausgleichsstelle entscheidet bei Zweifelsfällen
@@ -4653,6 +4652,23 @@ Vereinbarung mit den Trägern der Arbeitslosenkassen
 1 Die Vereinbarung nach Artikel 92 Absatz 6 AVIG regelt die Zusammenarbeit
 
 zwischen dem Bund und dem Träger der Kasse beim Vollzug von Artikel 81 AVIG.
+
+324
+
+Eingefügt durch Ziff. I der V vom 11. Dez. 1995 (AS 1996 295). Fassung gemäss Ziff. I
+der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+325 SR 837.023.3
+326 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1828).
+327 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
+der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+
+69
+
+837.02
+
+Arbeitslosenversicherung
+
 Sie gibt dem Träger leistungsorientierte Anreize für einen effizienten Vollzug. Sie
 regelt insbesondere:
 a.
@@ -4670,21 +4686,6 @@ die Rahmenbedingungen für den Betrieb der Arbeitslosenkassen;
 d.
 
 die Leistungen der Ausgleichsstelle und der Arbeitslosenkassen;
-
-325
-326
-
-SR 837.023.3
-Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1828).
-327 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss Ziff. I
-der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-
-69
-
-837.02
-
-Arbeitslosenversicherung
 
 e.
 
@@ -4723,6 +4724,12 @@ Vereinbarung mit RAV, LAM-Stelle und kantonaler Amtsstelle
 
 zwischen dem Bund und dem Kanton beim Vollzug der Artikel 85 Absatz 1 und 85b
 AVIG. Sie gibt dem Kanton Anreize für einen wirkungsvollen und effizienten Vollzug. Sie regelt insbesondere:
+
+328
+329
+
+70
+
 a.
 
 die Umsetzung der Ziele des AVIG-Vollzuges;
@@ -4739,6 +4746,14 @@ d.
 
 die Leistungen der Ausgleichsstelle und der Kantone;
 
+SR 837.12
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
+der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
+
+837.02
+
+Verordnung
+
 e.
 
 das Reporting;
@@ -4753,20 +4768,9 @@ reichten Wirkungen einer durch die Ausgleichsstelle geleiteten Kommission übert
 3 Um einen Vergleich der von den Kantonen erzielten Wirkungen zu ermöglichen,
 
 kann die Vereinbarung die Anwendung eines ökonometrischen Modells vorsehen.
-328
-329
+4 Der Kanton und das EVD regeln in der Vereinbarung die Einzelheiten des Anreiz-
 
-70
-
-SR 837.12
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
-der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-
-837.02
-
-Verordnung
-
-4 Der Kanton und das EVD regeln in der Vereinbarung die Einzelheiten des Anreizsystems in Abhängigkeit von den erzielten Wirkungen.
+systems in Abhängigkeit von den erzielten Wirkungen.
 5 Hat ein Kanton die vorgeschlagene Vereinbarung nicht unterzeichnet, so bestimmt
 
 das EVD per Verfügung darüber, in welchem Umfang diese angewendet wird.
@@ -4793,13 +4797,6 @@ originalgetreu wiedergeben.
 Organe treffen die notwendigen Massnahmen, um die Personendaten gegen Verlust,
 unbefugte Bearbeitung oder Kenntnisnahme und gegen unbefugte Aneignung angemessen zu schützen. Die Aufzeichnungen müssen jederzeit lesbar gemacht werden
 können.
-4 Bei Auflösung der Kasse ist deren Träger für die ordnungsgemässe Aufbewahrung
-
-verantwortlich. Gibt es keinen Träger, so bezeichnet die Kasse mit dem Liquidationsbeschluss eine Person oder Stelle, die für die ordnungsgemässe Aufbewahrung
-verantwortlich ist.
-5 Akten und Aufzeichnungen auf Bild- oder Datenträgern, die personenbezogene
-
-Daten enthalten, müssen spätestens nach zehn Jahren vernichtet werden. Vorbehalten bleibt die Pflicht zur Ablieferung von Akten an die staatlichen Archive.
 
 330
 331
@@ -4820,6 +4817,13 @@ Ziff. I der V vom 11. Sept. 2002 (AS 2002 3945).
 
 Arbeitslosenversicherung
 
+4 Bei Auflösung der Kasse ist deren Träger für die ordnungsgemässe Aufbewahrung
+
+verantwortlich. Gibt es keinen Träger, so bezeichnet die Kasse mit dem Liquidationsbeschluss eine Person oder Stelle, die für die ordnungsgemässe Aufbewahrung
+verantwortlich ist.
+5 Akten und Aufzeichnungen auf Bild- oder Datenträgern, die personenbezogene
+
+Daten enthalten, müssen spätestens nach zehn Jahren vernichtet werden. Vorbehalten bleibt die Pflicht zur Ablieferung von Akten an die staatlichen Archive.
 6 Die Kassen sind für die Aufzeichnung der aufzubewahrenden Akten auf Bild- oder
 
 Datenträger verantwortlich. Wenn sie diese Aufgabe einem zentralen Dienst übertragen, ist eine Kasse zu bezeichnen, die insgesamt die Verantwortung trägt. Diese
@@ -4869,6 +4873,22 @@ Daten weitergegeben wurden.
 5 Beteiligen sich mehrere Durchführungsstellen an einem gemeinsamen Informa-
 
 tionssystem, so ist eine zu bezeichnen, die insgesamt die Verantwortung trägt.338
+335
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+336 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2921).
+337 Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2921).
+338 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2921).
+
+72
+
+837.02
+
+Verordnung
+
 Art. 126a339
 
 Kosten der Bekanntgabe und Publikation von Daten
@@ -4877,28 +4897,6 @@ Kosten der Bekanntgabe und Publikation von Daten
 1 In den Fällen nach Artikel 97a Absatz 4 AVIG wird eine Gebühr erhoben, wenn
 
 die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-335
-336
-337
-338
-339
-
-72
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2921).
-Aufgehoben durch Ziff. I der V vom 22. Nov. 2000 (AS 2000 2921).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2921).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2921).
-
-837.02
-
-Verordnung
-
 Artikeln 14 und 16 der Verordnung vom 10. September 1969340 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 97a Absatz 3 AVIG wird eine kostendeckende
@@ -4939,6 +4937,31 @@ Art. 128a343
 der kantonalen Amtsstelle und dem SECO zu eröffnen.
 2 Dem SECO sind überdies zu eröffnen:
 
+339
+340
+341
+342
+343
+344
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2921).
+SR
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1828).
+
+73
+
+837.02
+
+Arbeitslosenversicherung
+
 a.
 
 Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstaben c und d
@@ -4949,25 +4972,6 @@ b.
 
 Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstabe e AVIG, sofern die Auskunftspflicht gegenüber der kantonalen Amtsstelle oder dem
 Arbeitsamt verletzt wurde und die Verfügungen nicht durch die RAV erlassen werden (Art. 85b Abs. 1 AVIG);
-
-340
-341
-
-SR 172.041.0
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-342 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-343 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-344 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1828).
-
-73
-
-837.02
-
-Arbeitslosenversicherung
 
 c.
 
@@ -5012,6 +5016,22 @@ AVIG sowie Artikel 11 Absatz 5, 20a, 25a, 33 Absatz 3 Buchstabe a und 37 Absatz 
 21. Juni 1999348 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
 Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit gilt.
 
+345
+346
+
+Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828).
+Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an
+die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+347 Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. Mai 2004
+(AS 2004 1715).
+348 SR 0.142.112.681
+
+74
+
+837.02
+
+Verordnung
+
 Fünfter Titel: Schlussbestimmungen
 Art. 130349
 
@@ -5019,30 +5039,6 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 25. Februar 1986350 über die Verwaltungskostenbeschwerden
 der Arbeitslosenkassen wird aufgehoben
-
-345
-346
-347
-348
-349
-350
-
-74
-
-Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828).
-Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an
-die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. Mai 2004
-(AS 2004 1715).
-SR 0.142.112.681
-Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 3097).
-[AS 1986 507]
-
-837.02
-
-Verordnung
-
 Art. 131
 
 Übergangsbestimmungen
@@ -5076,26 +5072,41 @@ Inkrafttreten
 am 1. Januar 1984 in Kraft.
 2 Artikel 76 Absätze 1 Buchstabe c und 2 tritt am 1. Januar 1985 in Kraft.
 
-Schlussbestimmung der Änderung vom 25. April 1985354
-Schlussbestimmungen der Änderung vom 6. November 1996355
-
+349
+350
 351
 352
+353
 
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3097).
+[AS 1986 507]
 [AS 1977 208, 1982 166 1894. AS 1982 2184 Art. 118 Bst. a]
 Eingefügt durch Ziff. I der V vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 3591).
-353 AS 2005 3591
-354 AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-355 AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2005 3591
 
 75
 
 837.02
 
 Arbeitslosenversicherung
+
+Schlussbestimmung der Änderung vom 25. April 1985354
+Schlussbestimmungen der Änderung vom 6. November 1996355
+
+354
+
+AS 1985 648. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+355 AS 1996 3071. Aufgehoben durch Ziff. IV 55 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+
+76
+
+837.02
+
+Verordnung
 
 Anhang356
 (Art. 41c Abs. 9)
@@ -5126,8 +5137,17 @@ Kanton Jura
 
 120
 
-1. November 2009–
-30. April 2010
+1. Mai 2010–
+31. Oktober 2010
+
+Kanton Genf
+
+30 Jahre und älter
+
+120
+
+1. Mai 2010–
+31. Oktober 2010
 
 Kanton Neuenburg
 
@@ -5149,9 +5169,15 @@ Kanton Waadt
 
 356
 
-76
-
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss
-Ziff. I der V vom 14. Okt. 2009 (AS 2009 5267), vom 11. Nov. 2009 (AS 2009 5859),
-vom 17. Febr. 2010 (AS 2010 669) und vom 5. März 2010, in Kraft seit 1. April 2010
-(AS 2010 1055).
+Ziff. I der V vom 11. Nov. 2009 (AS 2009 5859), vom 17. Febr. 2010 (AS 2010 669),
+vom 5. März 2010 (AS 2010 1055) und vom 31. März 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1509).
+
+77
+
+837.02
+
+78
+
+Arbeitslosenversicherung
