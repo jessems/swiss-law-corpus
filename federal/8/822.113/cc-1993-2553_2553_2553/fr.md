@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Ordonnance 3 du 18 août 1993 relative à la loi sur le travail (OLT 3) (Protection de la santé)"
 short: "OLT 3"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20080101-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à la loi sur le travail
 822.113
 
 (Hygiène, OLT 3)
-du 18 août 1993 (Etat le 1er janvier 2008)
+du 18 août 1993 (Etat le 1er mai 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 6, al. 4, et 40 de la loi du 13 mars 19641 sur le travail (loi),
@@ -120,10 +120,13 @@ Consultation des travailleurs
 
 1 Les travailleurs, ou leurs représentants au sein de l’entreprise, doivent être consul-
 
-tés suffisamment tôt et de manière globale sur toutes les questions concernant l’hygiène. Ils ont le droit de faire des propositions.
+tés suffisamment tôt et de manière globale sur toutes les questions concernant
+l’hygiène. Ils ont le droit de faire des propositions.
 2 A leur demande, les travailleurs, ou leurs représentants au sein de l’entreprise, doi-
 
-vent être associés d’une manière appropriée aux investigations et aux visites de l’entreprise faites par les autorités. L’employeur doit les informer des exigences formulées par ces dernières.
+vent être associés d’une manière appropriée aux investigations et aux visites de
+l’entreprise faites par les autorités. L’employeur doit les informer des exigences
+formulées par ces dernières.
 Art. 7
 
 Compétences en matière d’hygiène
@@ -131,7 +134,8 @@ Compétences en matière d’hygiène
 1 L’employeur règle les compétences en matière d’hygiène dans son entreprise. Il
 
 confie, si nécessaire, des tâches spécifiques en matière d’hygiène à des travailleurs
-capables. Ces travailleurs ne doivent pas subir de préjudices dus aux activités concernées.
+capables. Ces travailleurs ne doivent pas subir de préjudices dus aux activités
+concernées.
 2 Lorsque l’employeur confie à un travailleur certaines tâches en matière d’hygiène,
 
 il doit le former de manière appropriée, assurer son perfectionnement, lui attribuer
@@ -180,7 +184,9 @@ Art. 9
 
 Location de services
 
-Lorsque l’employeur occupe dans son entreprise des travailleurs dont il loue les services à un autre employeur, il a envers eux les mêmes obligations en matière d’hygiène qu’envers ses propres travailleurs.
+Lorsque l’employeur occupe dans son entreprise des travailleurs dont il loue les
+services à un autre employeur, il a envers eux les mêmes obligations en matière
+d’hygiène qu’envers ses propres travailleurs.
 Art. 10
 
 Obligations des travailleurs
@@ -253,7 +259,8 @@ seuls certains postes de travail sont occupés en permanence, ce type de revête
 ne doit être installé qu’à ces endroits.
 3 Le sol devra être isolé thermiquement lorsque la température régnant au-dessous
 
-du local de travail peut être sensiblement plus basse ou plus élevée que dans ce local.
+du local de travail peut être sensiblement plus basse ou plus élevée que dans ce
+local.
 
 Section 2
 
@@ -266,16 +273,17 @@ Eclairage
 1 Tous les locaux, postes de travail et passages à l’intérieur et à l’extérieur des bâti-
 
 ments doivent avoir un éclairage naturel ou artificiel suffisant, adapté à leur utilisation.
-
 4
 
 822.113
 
 Hygiène – OLT 3
 
-2 Les locaux de travail doivent être éclairés naturellement et être dotés d’un éclairage
-artificiel garantissant des conditions de visibilité (uniformité, éblouissement, couleur
-de la lumière, spectre de couleurs) adaptées à la nature et aux exigences du travail.
+2 Les locaux de travail doivent être éclairés naturellement et être dotés d’un éclai-
+
+rage artificiel garantissant des conditions de visibilité (uniformité, éblouissement,
+couleur de la lumière, spectre de couleurs) adaptées à la nature et aux exigences du
+travail.
 3 Les locaux sans éclairage naturel ne peuvent être utilisés comme locaux de travail
 
 que si des mesures de construction ou d’organisation particulières assurent, dans
@@ -284,7 +292,8 @@ Art. 16
 
 Climat des locaux
 
-Tous les locaux doivent être suffisamment ventilés, naturellement ou artificiellement, en fonction de leur utilisation. La température des locaux, la vitesse et l’humidité relative de l’air doivent être calculées et réglées les unes par rapport aux
+Tous les locaux doivent être suffisamment ventilés, naturellement ou artificiellement, en fonction de leur utilisation. La température des locaux, la vitesse et
+l’humidité relative de l’air doivent être calculées et réglées les unes par rapport aux
 autres de telle façon que le climat des locaux soit adapté à la nature du travail et ne
 soit pas préjudiciable à la santé.
 Art. 17
@@ -300,7 +309,6 @@ qu’un renouvellement rapide de l’air.
 être réglées l’une par rapport à l’autre et adaptées à la nature du travail et au genre
 d’exploitation. Il importera d’éviter les courants d’air incommodants.
 3 Lorsque la santé des travailleurs l’exige, les installations de ventilation doivent être
-
 munies d’un système d’alarme signalant toute panne.
 4 Tout dépôt ou toute souillure provoquant une pollution de l’air susceptible de met-
 
@@ -329,14 +337,10 @@ ration n’est pas préjudiciable à la santé des travailleurs.
 5
 
 822.113
-Art. 19
 
 Protection des travailleurs
 
-Protection des travailleurs non-fumeurs
-
-L’employeur doit veiller, dans le cadre des possibilités de l’exploitation, à ce que les
-travailleurs non-fumeurs ne soient pas incommodés par la fumée d’autres personnes.
+Art. 194
 Art. 20
 
 Ensoleillement et rayonnement calorifique
@@ -396,7 +400,12 @@ travailleurs de se mouvoir librement durant leurs activités.
 
 vailleurs d’adopter une position naturelle du corps. Les sièges doivent être confortables et adaptés au travail à effectuer ainsi qu’au travailleur. Au besoin, des accoudoirs et des repose-pieds seront installés.
 
+4
+
 6
+
+Abrogé par l’art. 8 de l’O du 28 oct. 2009 concernant le tabagisme passif, avec effet au
+1er mai 2010 (RO 2009 6289).
 
 822.113
 
@@ -407,9 +416,8 @@ Hygiène – OLT 3
 de travailler, si possible, assis ou alternativement assis et debout. Les personnes
 devant travailler debout disposeront de sièges qu’elles pourront utiliser de temps à
 autre.
-4 Les postes de travail doivent être aménagés de façon à ce que les installations d’ex-
-
-ploitation ou les dépôts voisins ne soient pas préjudiciables à la santé des travailleurs; à cet effet, il conviendra de prendre des mesures appropriées telles que
+4 Les postes de travail doivent être aménagés de façon à ce que les installations
+d’exploitation ou les dépôts voisins ne soient pas préjudiciables à la santé des travailleurs; à cet effet, il conviendra de prendre des mesures appropriées telles que
 l’installation de parois de protection ou l’aménagement des postes de travail dans
 des locaux séparés.
 5 Les travailleurs doivent pouvoir bénéficier de la vue sur l’extérieur depuis leur
@@ -468,6 +476,7 @@ Equipements individuels de protection
 
 partiellement, d’éviter toute atteinte à la santé, l’employeur doit mettre à la disposition des travailleurs des équipements individuels de protection qui doivent être efficaces et dont le port peut être raisonnablement exigé des travailleurs.
 2 Les équipements individuels de protection sont en principe destinés à un usage
+
 personnel. Si les circonstances exigent l’utilisation d’un équipement individuel de
 protection par plusieurs personnes, l’employeur doit prendre les mesures nécessaires
 afin d’assurer le maintien de l’hygiène.
@@ -492,9 +501,9 @@ Exigences générales
 
 le sont aussi, par analogie, aux vestiaires, aux douches, aux lavabos, aux toilettes,
 aux réfectoires, aux locaux de séjour et aux infirmeries.
-2 Toutes les installations mentionnées à l’al. 1 doivent être maintenues dans des con-
+2 Toutes les installations mentionnées à l’al. 1 doivent être maintenues dans des
 
-ditions d’hygiène irréprochables.
+conditions d’hygiène irréprochables.
 3 Les vestiaires, les lavabos, les douches et les toilettes seront aménagés séparément
 
 pour les hommes et pour les femmes. A tout le moins, une utilisation séparée de ces
@@ -580,12 +589,11 @@ Protection des travailleurs
 
 Eau potable et autres boissons
 
-1 De l’eau potable sera disponible à proximité des postes de travail. Lorsque les con-
+1 De l’eau potable sera disponible à proximité des postes de travail. Lorsque les
 
-ditions de travail l’exigent, les travailleurs doivent en outre pouvoir se procurer
+conditions de travail l’exigent, les travailleurs doivent en outre pouvoir se procurer
 d’autres boissons sans alcool.
 2 L’eau potable et les autres boissons seront distribuées conformément aux règles de
-
 l’hygiène.
 3 L’employeur peut limiter ou interdire la consommation de boissons alcoolisées.
 
@@ -599,7 +607,9 @@ nence, compte tenu des dangers résultant de l’exploitation, de l’importance
 l’emplacement de l’entreprise. Le matériel de premiers secours doit être facilement
 accessible et être disponible dans tous les endroits où les conditions de travail le
 requièrent.
-2 Au besoin, des infirmeries convenablement situées et équipées seront mises à disposition, ainsi que du personnel ayant reçu une formation sanitaire. Les locaux destinés à l’infirmerie doivent être facilement accessibles avec des brancards.
+2 Au besoin, des infirmeries convenablement situées et équipées seront mises à dis-
+
+position, ainsi que du personnel ayant reçu une formation sanitaire. Les locaux destinés à l’infirmerie doivent être facilement accessibles avec des brancards.
 3 L’infirmerie et les emplacements où se trouve le matériel de premiers secours doi-
 
 vent être clairement signalés.
@@ -617,6 +627,12 @@ d’aspiration et de ventilation, les postes de travail, les installations d’e
 
 toyage et à l’entretien doivent être disponibles.
 
+10
+
+822.113
+
+Hygiène – OLT 3
+
 Chapitre 3
 
 Dispositions finales
@@ -625,21 +641,9 @@ Art. 38
 
 Directives
 
-1 Le Secrétariat d’Etat à l’économie4 peut élaborer des directives concernant les exi-
+1 Le Secrétariat d’Etat à l’économie5 peut élaborer des directives concernant les exi-
 
 gences en matière d’hygiène.
-
-4
-
-10
-
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 9 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187).
-
-822.113
-
-Hygiène – OLT 3
-
 2 Avant d’édicter des directives, il consultera la Commission fédérale du travail, les
 
 autorités cantonales, la Commission fédérale de coordination pour la sécurité au travail ainsi que d’autres organisations intéressées.
@@ -667,22 +671,25 @@ dérogation ne compromet pas la protection des travailleurs.
 
 vailleurs concernés ou à leurs représentants au sein de l’entreprise de s’exprimer sur
 ce sujet. Il doit communiquer le résultat de cette consultation à l’autorité.
-Art. 405
+Art. 406
 Art. 41
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance III du 26 mars 19696 concernant l’exécution de la loi fédérale sur le
+1 L’ordonnance III du 26 mars 19697 concernant l’exécution de la loi fédérale sur le
 
 travail dans l’industrie, l’artisanat et le commerce (Hygiène et prévention des accidents dans les entreprises industrielles) est abrogée.
 2 La présente ordonnance entre en vigueur le 1er octobre 1993.
 
 5
 6
+7
 
+Nouvelle dénomination selon l’art. 22, al. 1, ch. 9, de l’O du 17 nov. 1999, en vigueur
+depuis le 1er juil. 1999 (RO 2000 187).
 Abrogé par le ch. IV 39 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[RO 1969 569, 1983 1968 art. 107 let. a]
+[RO 1969 569, 1983 1968, art. 107, let. a]
 
 11
 
