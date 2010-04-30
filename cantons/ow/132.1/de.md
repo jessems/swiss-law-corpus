@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "132.1"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/69472/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/69474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13595"
 format: "pdf"
 ---
@@ -525,8 +525,9 @@ Regelungen:
 a. übt die Oberaufsicht über die Rechtspflege (Gerichtsbehörden,
 Strafuntersuchungsbehörden, Betreibungs- und Konkursamt) und den
 Datenschutz, eingeschlossen Voranschlag und Rechnung, aus;7
-b. bereitet die Wahlen im Bereich der Rechtspflege (ohne Betreibungs- und
-Konkursamt) vor;
+b. berät die Anträge zur Wahl der Staatsanwaltschaft, Jugendanwaltschaft
+sowie der Verhörrichterinnen und Verhörrichter vor und bereitet die Wahl
+der Gerichtspräsidien vor;8
 c. berät die Erlasse der Gerichtsorganisation und der Rechtspflege vor;
 d. berät vor oder entscheidet über Begnadigungsgesuche;
 e. berät vor oder beantwortet Petitionen;
@@ -618,7 +619,6 @@ Die Ratsleitung umschreibt mit der Bestellung den besonderen Auftrag und
 die erweiterten Informationsrechte der Fachkommissionen, soweit sich diese
 nicht aus den allgemeinen Vorschriften dieses Gesetzes oder der
 Geschäftsordnung ergeben.
-
 4. Parlamentarische Untersuchungskommission
 Art. 35
 
@@ -653,8 +653,8 @@ Ermittlung
 2
 
 Für die Ermittlung des Sachverhalts und die Beweiserhebung gelten
-sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren8. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
-Strafgesetzbuchs9. Die Untersuchungskommission kann insbesondere:
+sachgemäss die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren9. Anwendbar ist ebenfalls Art. 292 des Schweizerischen
+Strafgesetzbuchs10. Die Untersuchungskommission kann insbesondere:
 a. Zeuginnen oder Zeugen einvernehmen und von ihnen Akten edieren;
 b. Auskunftspersonen befragen;
 c. von Amtsstellen, Behördenmitgliedern, Personen aus der Staatsverwaltung und Privatpersonen mündliche oder schriftliche Auskünfte
@@ -869,6 +869,7 @@ dessen Auftrag Berichte, Anträge und Entwürfe.
 
 Er hat das Recht, zu Vorlagen und Anträgen aus dem Kantonsrat Stellung
 zu nehmen.
+
 3
 
 Das Obergericht kann dem Kantonsrat in Bezug auf die Gerichtsorganisation Antrag stellen, einen rechtsetzenden Erlass oder einen
@@ -898,7 +899,7 @@ Zuständiges Departement und Gerichtsverwaltung
 Das zuständige Departement bzw. die Gerichtsverwaltung stellt für die
 vorberatenden Kommissionen die Sekretärin oder den Sekretär zur
 Verfügung, soweit das Sekretariat nicht durch das Ratssekretariat
-wahrgenommen wird.10
+wahrgenommen wird.11
 2
 
 Es oder sie beschafft für die Kommission die verlangten Unterlagen und ist
@@ -912,7 +913,7 @@ Kantonsratsgesetz
 132.1
 
 V. Ratsdienste
-Art. 5011
+Art. 5012
 
 Ratssekretariat
 
@@ -948,7 +949,7 @@ Ratsorganen verantwortlich.
 Vom Kantonsrat oder von der Ratsleitung ausgehende Schriftstücke
 werden neben dem Ratspräsidium oder in dessen Auftrag von der
 Ratssekretärin oder vom Ratssekretär unterzeichnet.
-Art. 5112
+Art. 5113
 
 Landschreiberin oder Landschreiber
 
@@ -987,14 +988,14 @@ Die Finanzkontrolle führt das Sekretariat der Geschäfts- und Rechnungsprüfung
 2
 Das Ratssekretariat führt das Sekretariat der Rechtspflegekommission, der
 Kommission für strategische Planungen und Aussenbeziehungen sowie der
-Redaktionskommission.13
+Redaktionskommission.14
 3
 
-...14
+...15
 
 4
 
-...15
+...16
 
 Kantonsratsgesetz
 
@@ -1014,7 +1015,6 @@ Massnahme zu treffen.
 
 Soweit der Kantonsrat entscheiden kann, kommt der Motion der Charakter
 einer verbindlichen Weisung zu.
-
 3
 
 Soweit der Regierungsrat abschliessend zu entscheiden hat, kommt der
@@ -1061,7 +1061,6 @@ in der Regel innert zwei Jahren.
 
 Wird eine Motion als ausgearbeitete Vorlage angenommen, so kann der
 Regierungsrat einen Gegenvorschlag ausarbeiten.
-
 3
 
 Der Regierungsrat erstattet im Geschäftsbericht über den Stand der
@@ -1128,6 +1127,7 @@ von der Petition ohne weitere Folgen Kenntnis zu nehmen.
 
 Die Urheberin oder der Urheber einer Petition wird nach Abschluss der
 Behandlung über die Art der Erledigung informiert.
+
 Art. 60
 
 Volksmotionen
@@ -1180,6 +1180,7 @@ Die zuständige Behörde informiert in der Regel im nächsten Geschäftsbericht 
 
 Wird ein Bericht an den Regierungsrat zurückgewiesen, so ist anzugeben,
 in welchem Sinne eine Überarbeitung erfolgen soll.
+
 Art. 63
 
 Erlasse
@@ -1206,7 +1207,7 @@ Art. 66
 
 Änderung bisherigen Rechts
 
-Das Staatsverwaltungsgesetz vom 8. Juni 199716 wird wie folgt geändert:
+Das Staatsverwaltungsgesetz vom 8. Juni 199717 wird wie folgt geändert:
 a. Art. 6 Abs. 2 und 3
 Aufgehoben
 b. Art. 7 Abs. 1
@@ -1220,20 +1221,19 @@ Art. 67
 
 Aufhebung bisherigen Rechts
 
-Die Geschäftsordnung für den Kantonsrat vom 12. März 197117 wird
+Die Geschäftsordnung für den Kantonsrat vom 12. März 197118 wird
 aufgehoben.
 Art. 68
 
 Inkrafttreten und Referendum
 
-Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft.18
+Das Gesetz tritt auf Beginn der kantonsrätlichen Amtsdauer 2006 in Kraft.19
 Es unterliegt dem fakultativen Referendum.
 
 1
 
 ABl 2005, 516 und 710; geändert durch das Gesetz über den Datenschutz
 (Datenschutzgesetz) vom 25. Januar 2008, in Kraft seit 1. November 2008 (ABl 2008,
-146), und Nachtrag vom 26. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1078)
 
 Kantonsratsgesetz
 
@@ -1254,13 +1254,19 @@ Kantonsratsgesetz
 16
 17
 18
+19
 
+132.1
+
+146), Nachtrag vom 26. Juni 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1078), und
+Nachtrag vom 11. März 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 534)
 GDB 101
 GDB 134.1
 GDB 130.4
 GDB 101
 Bst. d eingefügt durch Nachtrag vom 26. Juni 2009
 Geändert durch Anhang zum Datenschutzgesetz (Ziff. 2.)
+Geändert durch Nachtrag vom 11. März 2010
 GDB 134.14
 SR 311.0
 Geändert durch Nachtrag vom 26. Juni 2009
@@ -1272,5 +1278,3 @@ Aufgehoben durch Nachtrag vom 26. Juni 2009
 GDB 130.1
 LB XIII, 305; XVII, 265; XIX, 349; XX, 14; XXII, 116, und XXV, 205
 Vom Regierungsrat auf 30. Juni 2006 in Kraft gesetzt
-
-132.1
