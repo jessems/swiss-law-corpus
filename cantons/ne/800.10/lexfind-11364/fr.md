@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.10"
 title: "Règlement d'application de la protection contre la fumée passive"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/60059/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/60060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11364"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Règlement
 d'application de la protection contre la fumée passive
+
+Etat au
+er
+1 mai 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -61,32 +65,40 @@ une heure.
 Critères
 techniques
 
-Art. 4
+Art. 42)
 
 1
 
 Le fumoir doit répondre aux critères suivants:
 
-a) il doit être équipé d'un système de ventilation séparée de celui du reste du
-bâtiment et permettant un renouvellement d'air minimal de dix fois le volume
-de l'emplacement par heure;
+a) il doit être équipé d'un système de ventilation adéquat et permettant un
+renouvellement d'air minimal de dix fois le volume de l'emplacement par
+heure;
 b) il doit être maintenu en dépression continue d'au moins cinq pascals par
 rapport aux pièces communicantes;
 c) sa superficie ne peut dépasser un tiers de la surface de l'établissement
 dédiée au service, mais au maximum 35 mètres carrés;
-d) il doit être doté de portes à fermeture automatique, sans possibilité
-d'ouverture non intentionnelle;
+
 o
 
 FO 2009 N 9
 1)
 RSN 800.1
+2)
+Teneur selon A du 24 mars 2010 (FO 2010 N° 12)
 
 1
 
 800.10
+d) il doit être doté de portes à fermeture autonome, sans possibilité d'ouverture
+non intentionnelle;
 e) il ne doit pas constituer un lieu de passage;
-f) il doit être désigné comme tel par la pose d'affiches bien visibles à l'entrée.
+f) il doit être désigné comme tel par la pose d'affiches bien visibles à l'entrée;
+g) à l'exception des articles et accessoires pour fumeurs, il est interdit d'y
+proposer des prestations qui ne sont pas offertes dans le reste de
+l'établissement;
+h) les heures d'ouverture ne peuvent dépasser celles du reste de
+l'établissement.
 2
 
 La législation en matière d'aménagement du territoire ainsi qu'en matière de
@@ -113,17 +125,17 @@ CHAPITRE 3
 Autorités compétentes
 Surveillance
 
-Art. 6 1La surveillance de l'interdiction de fumer est exercée en particulier par
-les autorités cantonales suivantes, dans leur domaine de compétence:
+Art. 63) 1La surveillance de l'interdiction de fumer est exercée en particulier
+par les autorités cantonales suivantes, dans leur domaine de compétence:
 a) le service cantonal de la santé publique (SCSP);
 b) le service de la consommation et des affaires vétérinaires (SCAV);
-c) l'office du commerce;
-d) l'office de surveillance, d'inspection et santé au travail (OSIS).
+c) le service de l'énergie et de l'environnement (SENE);
+d) le service de surveillance et des relations du travail (SSRT).
 2
 
 Les autorités visées à l'alinéa 1 peuvent requérir la police neuchâteloise au
 sens de l'article 18, alinéa 2 de la loi sur la police neuchâteloise (LPol), du 20
-février 20072), pour les assister dans leur mission de surveillance.
+février 20074), pour les assister dans leur mission de surveillance.
 
 3
 
@@ -144,6 +156,15 @@ Elles se transmettent les informations nécessaires à l'accomplissement de
 leurs tâches légales et se communiquent les infractions au sens de l'article 50b
 LS qu'elles constatent.
 
+3)
+4)
+
+2
+
+Teneur selon A du 24 mars 2010 (FO 2010 N° 12)
+RSN 561.1
+
+800.10
 3
 
 La police neuchâteloise communique au SCSP dans les meilleurs délais une
@@ -156,13 +177,6 @@ Art. 8 Les autorités de surveillance et la police neuchâteloise ont le droit
 d'inspecter, en tout temps et sans avertissement préalable, les lieux assujettis
 à l'interdiction de fumer ainsi que les fumoirs.
 
-2)
-
-2
-
-RSN 561.1
-
-800.10
 CHAPITRE 4
 Dispositions finales
 Disposition
