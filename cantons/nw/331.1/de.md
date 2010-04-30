@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "331.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65871/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12770"
 format: "pdf"
 ---
@@ -265,7 +265,7 @@ Art. 13
 Schutzzonen der Gemeinden
 
 Der Erlass von Schutzzonen im Zonenplan und von Vorschriften im Bau- und Zonenreglement der Gemeinde richtet sich
-nach der Bauge-setzgebung 4 .
+nach der Baugesetzgebung 4 .
 Art. 14
 
 Schutzverordnungen des Kantons
@@ -419,6 +419,68 @@ bestmöglichen Schutz, für Wiederherstellung oder sonst für angemessenen Ersat
 2 Ist ein gleichwertiger Ersatz nicht oder nur in ungenügendem Ausmasse möglich, ist eine zweckgebundene
 Abgeltung zu leisten.
 
+D.
+
+Pärke von nationaler Bedeutung 13
+
+Art. 26a
+
+Grundsatz 13
+
+1 Der Kanton unterstützt regionale Bestrebungen zur Errichtung und zum Betrieb von Pärken von nationaler
+Bedeutung.
+2 Bei kantonsübergreifenden Pärken arbeiten die Behörden mit den anderen betroffenen Kantonen zusammen.
+
+Art. 26b
+
+Verfahren 13
+
+1 Die Entstehung eines Parks von nationaler Bedeutung erfolgt in drei Phasen:
+
+1.
+
+Abklärung der Machbarkeit;
+
+2.
+
+Projektierung;
+
+3.
+
+Errichtung.
+
+2 Die Direktion und die Parkträgerschaft sorgen dafür, dass die Gemeinden, die Bevölkerung und die interessierten
+Unternehmen sowie Organisationen der Region während des gesamten Verfahrens miteinbezogen werden und in
+geeigneter Form mitwirken können.
+3 Die an der Errichtung eines Parks interessierten Kreise klären im Rahmen einer Machbarkeitsstudie namentlich ab:
+
+1.
+
+Eignung des Gebiets für einen Park von nationaler Bedeutung;
+
+2.
+
+Positionierung des Parks;
+
+3.
+
+Organisation des Parks;
+
+4.
+
+Finanzierung des Parks.
+4 Der Regierungsrat regelt in einer Verordnung insbesondere:
+
+1.
+
+die Mitwirkung der Stimmberechtigten und die Beteiligung der Gemeinden bei Errichtung und Betrieb der Pärke von
+nationaler Bedeutung;
+
+2.
+
+die Zuständigkeiten und Aufgaben des Kantons im Zusammenhang mit der Errichtung, dem Betrieb und der
+Qualitätssicherung der Pärke von nationaler Bedeutung.
+
 IV.
 
 ABGELTUNGEN, BEITRÄGE, FINANZIERUNG
@@ -445,7 +507,7 @@ einschränken oder eine Leistung ohne entsprechenden wirtschaftlichen Ertrag erb
 der bei einer dem Standort angepassten, nachhaltigen Bewirtschaftung erzielbar wäre.
 3 Sind Pflege und Unterhalt eines geschützten Naturobjektes Dritten übertragen, geht der Anspruch auf Abgeltung an
 sie über.
-4 ... 12
+4 … 12
 5 Der Regierungsrat regelt die Abgeltung durch Verordnung.
 
 Art. 29
@@ -490,6 +552,30 @@ zur Förderung freiwilliger Leistungen im Sinne dieses Gesetzes;
 an Organisationen des Natur- und Landschaftsschutzes, sofern diese aufgrund ihrer Statuten kantonal oder regional
 tätig sind.
 
+Art. 30a
+
+Beiträge an Pärke von nationaler Bedeutung 13
+
+1 Der Kanton leistet im Rahmen der bewilligten Kredite Beiträge an:
+
+1.
+
+die Abklärung der Machbarkeit und die Projektierung im Hinblick auf die Anerkennung des Parks;
+
+2.
+
+die Errichtung, wenn die Machbarkeit der Errichtung, des Betriebs und der Qualitätssicherung des Parks nach den
+Anforderungen des Bundes ausgewiesen ist;
+
+3.
+
+den Betrieb und die Qualitätssicherung, wenn die bundesrechtlichen Anforderungen an den Park erfüllt sind.
+
+2 Die Höhe der Beiträge richtet sich nach der Wirksamkeit der Massnahmen. Der Regierungsrat legt den Umfang der
+kantonalen Beteiligung in einer Verordnung fest.
+3 Die zweckkonforme Verwendung kantonaler Beiträge an die Errichtung, den Betrieb und die Qualitätssicherung eines
+
+Parks von nationaler Bedeutung wird mittels Leistungsvereinbarung mit der jeweiligen Parkträgerschaft sichergestellt.
 Art. 31
 
 Einstellung, Rückerstattung
@@ -643,7 +729,6 @@ Beschwerde
 1 Verfügungen der Fachstelle sowie des Amtes können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde bei
 der zuständigen Direktion angefochten werden.
 2 Verfügungen der zuständigen Direktion sowie des Gemeinderates können binnen 20 Tagen nach erfolgter Zustellung
-
 mit Beschwerde beim Regierungsrat angefochten werden.
 3 Beschwerdeentscheide der zuständigen Direktion sowie Verordnungen gemäss Art. 14, Verfügungen und Entscheide
 des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beziehungsweise Publikation mit Beschwerde
@@ -655,10 +740,26 @@ Beschwerdebefugnis
 
 1 Die Fachstelle ist im Rahmen ihrer sachlichen Zuständigkeit befugt, Verfügungen des Gemeinderates beim
 Regierungsrat anzufechten.
-2 Die Rechtsmittel gegen kommunale und kantonale Verfügungen, Entscheide und Erlasse, welche die Interessen des
-Natur- und Landschaftsschutzes berühren, stehen kantonalen Organisationen und den Sektionen schweizerischer
-Vereinigungen offen, die seit mindestens zehn Jahren im Kanton tätig sind und nach deren Statuten der Natur- und
-Landschaftsschutz zu den dauernden Hauptaufgaben zählt.
+2 Die Beschwerdebefugnis der Gemeinden und Organisationen zur Anfechtung von kommunalen oder kantonalen
+
+Verfügungen und Entscheiden in Erfüllung einer Bundesaufgabe richtet sich nach dem Bundesgesetz über den Naturund Heimatschutz (NHG) 3 . 13
+3 Die Rechtsmittel gegen kommunale und kantonale Verfügungen, Entscheide und Erlasse, welche die Interessen des
+Natur- und Landschaftsschutzes berühren, stehen kantonalen sowie überkantonalen Organisationen und den Sektionen
+schweizerischer Vereinigungen offen, wenn:
+
+1.
+
+nach deren Statuten der Natur- und Landschaftsschutz zu ihren dauernden Hauptaufgaben zählt;
+
+2.
+
+sie seit mindestens zehn Jahren im Kanton tätig sind;
+
+3.
+
+sie rein ideelle Zwecke verfolgen. Allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke
+dienen. 13
+4 Art. 12c–12f NHG 3 sind auf Abs. 3 sinngemäss anwendbar 13 .
 
 Art. 46
 
@@ -759,3 +860,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 12
 
 Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92; in Kraft seit 1. Januar 2008
+
+13
+
+Fassung gemäss Landratsbeschluss vom 3. Februar 2010, A 2010, 230, 739; in Kraft seit 1.Mai 2010
