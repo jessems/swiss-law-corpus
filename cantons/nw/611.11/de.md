@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.11"
 title: "Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/65357/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12652"
 format: "pdf"
 ---
@@ -72,9 +72,9 @@ Richtlinien darzustellen.
 Geringfügige Änderungen
 1. kantonaler Richtplan
 
-Als geringfügige Änderungen des kantonalen Richtplanes gemäss Art. 20 Absatz 2 des Baugesetzes 2
-gelten Änderungen für einzelne Teile, sofern dadurch keine wesentlichen raumrelevanten Auswirkungen auf die
-Richtplanung zu erwarten sind.
+Als geringfügige Änderungen des kantonalen Richtplanes gemäss Art. 20 Absatz 2 des Baugesetzes 2 gelten
+Änderungen für einzelne Teile, sofern dadurch keine wesentlichen raumrelevanten Auswirkungen auf die Richtplanung
+zu erwarten sind.
 § 6
 
 2. kommunaler Richtplan
@@ -229,7 +229,7 @@ Gemeinde und zulasten des Hotelgrundstücks auf Kosten der Bauherrschaft im Grun
 § 14
 
 Ausnützungsübertragung
-1. Zulässigkei
+1. Zulässigkeit
 a) allgemein
 
 1 Eine Ausnützungsübertragung ist zulässig, wenn:
@@ -398,7 +398,7 @@ freistehende Garten- und Gerätehäuschen mit einer Grundfläche bis zu 9 m2;
 8.
 
 gedeckte, seitlich mit weniger als 50% der Aussenabwicklung geschlossene Gartensitzplätze mit einer Grundfläche
-bis zu 9 m2 ;
+bis zu 9 m2;
 
 9.
 
@@ -482,8 +482,8 @@ Gebäudehöhe; Messweise und Staffelung
 
 1.
 
-bei Gebäuden, deren Schnittlinie zwischen Fassadenflucht und Oberkante der Fusspfette - bei Flachdachbauten bis
-Oberkante der Brüstung - in der Höhe gestaffelt ist (Skizzen im Anhang 9 und 13);
+bei Gebäuden, deren Schnittlinie zwischen Fassadenflucht und Oberkante der Fusspfette – bei Flachdachbauten
+bis Oberkante der Brüstung – in der Höhe gestaffelt ist (Skizzen im Anhang 9 und 13);
 
 2.
 
@@ -834,11 +834,16 @@ Abstellplatz je Betrieb;
 Spitäler, Pflegeheime, Altersheime:
 a)
 
-Spitäler/Pflegeheime:
-- ein Abstellplatz je 4,5 Mitarbeiter;
-- zusätzlich für Besucher ein Abstellplatz je 4 Betten;
-
 b)
+
+Spitäler/Pflegeheime:
+–
+
+ein Abstellplatz je 4,5 Mitarbeiter;
+
+–
+
+zusätzlich für Besucher ein Abstellplatz je 4 Betten;
 
 Altersheime/Alterssiedlungen:
 ein Abstellplatz je vier Wohneinheiten;
@@ -1016,7 +1021,7 @@ Behindertengerechtes Bauen
 berücksichtigen.
 2 Dabei sind insbesondere die Zugänglichkeit und die Benützbarkeit für Bewohner, Besucher und Arbeitnehmer zu
 gewährleisten.
-3 Für Bauten und Anlagen im Sinne von § 69-71 gelten die Bestimmungen der Schweizer Norm 521.500 als Richtlinie.
+3 Für Bauten und Anlagen im Sinne von § 69–71 gelten die Bestimmungen der Schweizer Norm 521.500 als Richtlinie.
 
 § 69
 
@@ -1041,7 +1046,7 @@ Als grössere industrielle und gewerbliche Bauten im Sinne von Art. 177 Abs. 3 B
 
 3. Anforderungen
 
-1 Bauten und Anlagen gemäss Art. 177 Baugesetz 2 beziehungsweise § 69-71 sind, soweit dadurch nicht
+1 Bauten und Anlagen gemäss Art. 177 Baugesetz 2 beziehungsweise § 69–71 sind, soweit dadurch nicht
 
 unverhältnismässige Kosten, oder andere erhebliche Nachteile erwachsen, so zu gestalten, dass sie für Behinderte und
 Gebrechliche benutzbar sind.
@@ -1059,14 +1064,26 @@ Bauziffern-Bonus bei Neubauten, Erweiterungen und neubauähnlichen Umbauten folg
 1.
 
 Bauten und Anlagen mit Publikumsverkehr:
-- 2 m2 je WC;
-- 5 m2 je Geschoss für den Lift;
 
 2.
 
+–
+
+2 m2 je WC;
+
+–
+
+5 m2 je Geschoss für den Lift;
+
 Mehrfamilienhäuser:
-- 5 m2 je behindertengerecht gebaute Wohnung;
-- 5 m2 je Geschoss für den Lift.
+–
+
+5 m2 je behindertengerecht gebaute Wohnung;
+
+–
+
+5 m2 je Geschoss für den Lift.
+
 2 Besteht eine Baumassenziffer, ist der Bonus in Kubikmetern festzusetzen (Fläche gemäss Absatz 1 x 2,60).
 
 V.
@@ -1081,9 +1098,6 @@ Keiner Baubewilligung bedürfen:
 1.
 
 kleine Nebenanlagen, insbesondere:
-
-2.
-
 a)
 
 mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und Pergolas bis 12 m2 Grundfläche;
@@ -1108,6 +1122,11 @@ Gartenbewirtschaftung beziehungsweise Kleintierhaltung bis 6 m2 Grundfläche und
 f)
 
 unterirdisch verlegte Leitungen und zugehörige Schächte;
+
+g) 14
+2.
+
+Solaranlagen bis 12 m2 je Dachseite;
 
 dem natürlichen Geländeverlauf angepasste Anlagen der Garten- und Aussenraumgestaltung.
 
@@ -1257,16 +1276,17 @@ Interessen noch Auflagen kantonaler Instanzen berührt werden.
 Koordination der Bewilligungsverfahren
 
 1 Gleichzeitig mit der öffentlichen Bekanntmachung ist das Baugesuch zusammen mit den erforderlichen Unterlagen
-
 an alle für die Erteilung von zusätzlich erforderlichen kantonalen Bewilligungen oder Begutachtungen zuständigen
 Instanzen weiterzuleiten.
 2 Der Regierungsrat kann zur Sicherstellung der Verfahrenskoordination eine Verordnung in Abweichung von Absatz 1
 erlassen.
 
 VI.
-§ 87
 
 GEBÜHREN, AUSLAGEN UND PARTEIENTSCHÄDIGUNG
+
+§ 87
+
 Gebühren des Gemeinderates
 
 1 Es gelten folgende Gebühren für Verfügungen des Gemeinderates:
@@ -1274,16 +1294,25 @@ Gebühren des Gemeinderates
 1.
 
 Baubewilligungsgebühr für Gebäude (inklusive Kontrollen gemäss § 82 und 83):
-- 2 Promille der Bausumme bis Fr. 1 000 000.-;
-- zuzüglich 1,5 Promille des Mehrbetrages;
-- Mindestgebühr Fr. 50.-;
 
 2.
 
+–
+
+2 Promille der Bausumme bis Fr. 1'000'000.–;
+
+–
+
+zuzüglich 1,5 Promille des Mehrbetrages;
+
+–
+
+Mindestgebühr Fr. 50.–;
+
 für übrige Bewilligungen und Genehmigungen:
-nach Aufwand Fr. 50.- bis Fr. 10 000.-.
+nach Aufwand Fr. 50.– bis Fr. 10'000.–.
 2 Wird die Bewilligung nicht erteilt, wird die Gebühr auf die Hälfte herabgesetzt.
-3 Für Vorentscheide beträgt die Gebühr Fr. 100.- bis Fr. 1000.-.
+3 Für Vorentscheide beträgt die Gebühr Fr. 100.– bis Fr. 1000.–.
 
 4 Werden Kontrollen im Sinne von § 82 und 83 durch Private durchgeführt, sind diese Gebühren um höchstens 20%
 herabzusetzen.
@@ -1293,7 +1322,7 @@ herabzusetzen.
 Gebühren kantonaler Instanzen
 
 1 Soweit die Gebühren kantonaler Instanzen nicht in der Spezialgesetzgebung geregelt sind, wird eine Gebühr nach
-Aufwand von Fr. 50.- bis Fr. 10 000.- erhoben.
+Aufwand von Fr. 50.– bis Fr. 10'000.– erhoben.
 2 Die Gebühren für kantonale Bewilligungen und Begutachtungen sind zusätzlich zur Gebühr gemäss § 87 vom
 Gesuchsteller zu bezahlen und durch die Gemeinde einzuziehen.
 
@@ -1316,13 +1345,13 @@ Der Gemeinderat prüft die Einsprachen und versucht, sie auf dem Verhandlungsweg
 
 2. Gebühren und Auslagen
 
-Für die Behandlung einer Einsprache gemäss Art. 243 Abs. 2 des Baugesetzes 2 wird eine Gebühr von Fr. 100.- bis Fr.
-1000.-, bemessen nach Zeitaufwand festgelegt.
+Für die Behandlung einer Einsprache gemäss Art. 243 Abs. 2 des Baugesetzes 2 wird eine Gebühr von Fr. 100.– bis Fr.
+1000.–, bemessen nach Zeitaufwand festgelegt.
 § 92
 
 3. Parteientschädigung
 
-Die Parteientschädigung für das Einspracheverfahren beträgt Fr. 100.- bis Fr. 1000.-.
+Die Parteientschädigung für das Einspracheverfahren beträgt Fr. 100.– bis Fr. 1000.–.
 VII.
 § 93
 
@@ -1367,7 +1396,7 @@ in Kraft bleibt, wobei gleichzeitig ein Korrekturfaktor gemäss § 98 festzulege
 
 b) Verfahren
 
-1 Für das Verfahren gelten die Art. 99-101 des Baugesetzes 2 .
+1 Für das Verfahren gelten die Art. 99–101 des Baugesetzes 2 .
 2 Die Entscheide des Gemeinderates gemäss § 99 sind bis spätestens 31.12.1996 im Sinne von Art. 99 des
 Baugesetzes 2 aufzulegen.
 3 Solange der Entscheid nicht rechtskräftig ist, dürfen im betreffenden Gestaltungsplangebiet keine Baubewilligungen
@@ -1404,7 +1433,7 @@ Rechtskraft
 Gesetzessammlung aufzunehmen.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Vollziehungsverordnung
 vom 19. April 1990 zum Gesetz über die Raumplanung und das öffentliche Baurecht (Bauverordnung), mit Ausnahme
-der Paragraphen 152-181 11 dieser Verordnung.
+der Paragraphen 152–181 11 dieser Verordnung.
 
 Endnoten
 1
@@ -1421,7 +1450,7 @@ SR 700
 
 4
 
-SR 700.1
+NG 611
 
 5
 
@@ -1458,3 +1487,7 @@ Fassung gemäss Landratsbeschluss vom 27. Juni 2001, A 2001, 935, 1252; in Kraft
 13
 
 NG 265.5
+
+14
+
+Fassung gemäss Landratsbeschluss vom 16. Dezember 2009, A 2009, 2237, A 2010, 739; in Kraft seit 1. Mai 2010
