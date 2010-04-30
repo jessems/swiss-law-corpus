@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla radiotelevisione
 
 784.401.11
 
-del 5 ottobre 2007 (Stato 1° ottobre 2009)
+del 5 ottobre 2007 (Stato 1° maggio 2010)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -88,8 +88,9 @@ Requisiti per l’allestimento del conto annuale
 
 1 L’allestimento del conto annuale di emittenti concessionarie è retto per analogia
 
-dalle disposizioni del Codice delle obbligazioni (CO)3 sulla contabilità commerciale
-delle società anonime. L’UFCOM può emanare istruzioni complementari, in particolare per garantire la completezza dei dati e per valutare il patrimonio e le transazioni
+dalle disposizioni del Codice delle obbligazioni3 sulla contabilità commerciale delle
+società anonime. L’UFCOM può emanare istruzioni complementari, in particolare
+per garantire la completezza dei dati e per valutare il patrimonio e le transazioni
 commerciali.
 2 Per la presentazione del conto annuale, l’UFCOM stabilisce un piano contabile
 
@@ -121,12 +122,14 @@ Art. 4
 Rapporto dell’ufficio di revisione
 (art. 27 cpv. 6 ORTV)
 
-La revisione del conto annuale deve soddisfare i requisiti del Codice delle obbligazioni.
+La revisione del conto annuale deve soddisfare i requisiti del Codice delle obbligazioni4.
 
 3
+4
 
 2
 
+RS 220
 RS 220
 
 Radiotelevisione. O del DATEC
@@ -193,7 +196,7 @@ Telecomunicazione
 
 l’attività e di comunicati ordinati dalle autorità ai sensi dell’articolo 8 capoverso 3
 LRTV.
-3 Nella valutazione soggettiva prevista dalle raccomandazioni4 ITU-R-BT.500-11
+3 Nella valutazione soggettiva prevista dalle raccomandazioni5 ITU-R-BT.500-11
 (immagine) e ITU-R-BS.1116-1 (suono), la qualità dell’immagine e del suono di un
 programma con diritto d’accesso deve raggiungere almeno il valore 4.
 4 Se sospetta che i requisiti di qualità di cui al capoverso 3 non siano soddisfatti,
@@ -224,10 +227,13 @@ b.
 
 nella trasmissione analogica su linea di programmi radiofonici diffusi originariamente in digitale.
 
-3 Il fornitore di servizi di telecomunicazione deve assicurare il rispetto delle disposi-
-
-zioni del presente articolo soltanto nella misura in cui abbia un reale influsso sugli
+2bis Su domanda, l’UFCOM può esonerare un fornitore di servizi di telecomunicazione dall’obbligo di diffondere servizi abbinati, nella misura in cui, per motivi
+tecnici, la diffusione richiede una spesa sproporzionata. Il fornitore di servizi di
+telecomunicazione esonerato da tale obbligo informa annualmente l’UFCOM sullo
+stato della tecnica.6
+3 Il fornitore di servizi di telecomunicazione deve assicurare il rispetto delle disposizioni del presente articolo soltanto nella misura in cui abbia un reale influsso sugli
 aspetti tecnici della trasmissione.
+
 Art. 9
 
 Attribuzione dei canali per la diffusione analogica su linea
@@ -236,9 +242,18 @@ Attribuzione dei canali per la diffusione analogica su linea
 Qualora, nell’ambito della diffusione analogica, un fornitore di servizi di telecomunicazione determini l’attribuzione dei canali negli apparecchi di ricezione, deve
 diffondere sui primi canali:
 
-4
+5
+6
 
 4
+
+Unione Internazionale delle Telecomunicazioni (www.itu.int)
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+
+Radiotelevisione. O del DATEC
+
+784.401.11
 
 a.
 
@@ -250,19 +265,13 @@ b.
 i programmi che dispongono di una concessione con mandato di prestazioni
 ai sensi dell’articolo 59 capoverso 1 lettera b LRTV, all’interno della rispettiva zona di copertura.
 
-Unione Internazionale delle Telecomunicazioni (www.itu.int)
-
-Radiotelevisione. O del DATEC
-
-784.401.11
-
 Sezione 2: Contributi alla diffusione di programmi radiofonici
 Art. 10
 (art. 49 cpv. 2 ORTV)
 1 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente le
 
 cui spese d’esercizio annue per la diffusione del programma e il trasporto del
-segnale d’emissione superano 0.57 franchi per utente.5
+segnale d’emissione superano 0.57 franchi per utente.7
 2 Queste spese d’esercizio comprendono i costi sostenuti dall’emittente per:
 
 a.
@@ -287,6 +296,9 @@ Tecnologie di diffusione degne di promozione
 Le emittenti di programmi con diritto d’accesso possono ricevere contributi agli
 investimenti secondo l’articolo 58 LRTV per le seguenti tecnologie di diffusione via
 etere:
+
+7
+
 a.
 
 Terrestrial Digital Audio Broadcasting (T-DAB);
@@ -299,35 +311,43 @@ c.
 
 Digital Video Broadcasting for Handheld Terminals (DVB-H).
 
-Art. 12
-
-Ammortamenti computabili degli investimenti
-(art. 51 cpv. 2 ORTV)
-
-1 Sono computate come ammortamenti degli investimenti le spese concernenti:
-
-a.
-
-gli impianti per la diffusione, la preparazione e il trasporto del segnale
-d’emissione;
-
-b.
-
-la pianificazione e la realizzazione di reti di diffusione.
-
-2 L’UFCOM fissa le spese computabili per i singoli impianti e prestazioni.
-
-5
-
 Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4737).
 
 5
 
 784.401.11
-Art. 13
+Art. 128
 
 Telecomunicazione
+
+Investimenti computabili
+(art. 51 cpv. 2 ORTV)
+
+Sono computate come investimenti le spese concernenti:
+a.
+
+gli impianti per la diffusione, la preparazione e la conduzione del segnale
+d’emissione;
+
+b.
+
+la pianificazione e la realizzazione di reti di diffusione.
+
+Art. 12a9
+
+Partecipazione agli investimenti di terzi
+
+La partecipazione, da parte di un’emittente, agli investimenti in una rete di trasmettitori realizzata da terzi (art. 51 cpv. 1 lett. b ORTV) deve avvenire sotto forma di
+prestito.
+Art. 12b10
+
+Utilizzo dei contribuiti agli investimenti conforme allo scopo
+previsto
+
+Le emittenti devono dimostrare all’UFCOM che i contributi agli investimenti sono
+stati utilizzati in modo conforme allo scopo previsto.
+Art. 13
 
 Procedura
 (art. 51 ORTV)
@@ -353,6 +373,24 @@ un apparecchio di ricezione adeguato.
 a partire dal quale la tecnologia di diffusione è da considerarsi finanziabile e il
 diritto dell’emittente al contributo decade. Il valore limite è espresso in numero di
 persone che dispongono di un apparecchio di ricezione adeguato nella zona di copertura.
+
+8
+9
+10
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+
+Radiotelevisione. O del DATEC
+
+784.401.11
+
 3 Il contributo viene versato per l’ultima volta nell’anno in cui è raggiunto il valore
 
 limite fissato nella decisione di assegnazione del contributo.
@@ -380,13 +418,7 @@ di persone che, in Svizzera, dispongono di apparecchi adatti alla ricezione di p
 2 I dati pubblicati devono essere classificati per modalità di trasmissione e tecnologia
 di diffusione, per l’intera Svizzera e per ognuna delle regioni delle tre lingue ufficiali.
 
-6
-
-Radiotelevisione. O del DATEC
-
 Art. 16
-
-784.401.11
 
 Dati sul consumo di programmi
 (art. 74 cpv. 2 lett. b ORTV)
@@ -410,6 +442,12 @@ quali devono essere pubblicati i valori di determinati programmi.
 
 grammi radiotelevisivi.
 
+7
+
+784.401.11
+
+Telecomunicazione
+
 Capitolo 5: Avvenimenti di grande importanza sociale
 Art. 17
 (art. 73 cpv. 2 LRTV)
@@ -422,23 +460,24 @@ Capitolo 6: Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-Disposizione transitoria della modifica del 16 settembre 20096
+Disposizione transitoria della modifica del 16 settembre 200911
 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente
 titolare di una concessione secondo l’articolo 10 capoversi 1 e 3 della legge federale
-del 21 giugno 19917 sulla radiotelevisione le cui spese d’esercizio annue per la
+del 21 giugno 199112 sulla radiotelevisione le cui spese d’esercizio annue per la
 diffusione del programma e il trasporto del segnale d’emissione superano
 0.75 franchi per utente di 15 anni e più.
-6
-7
+
+11
+12
+
+8
 
 RU 1992 601
 RU 2009 4737
 
-7
-
 784.401.11
 
-Telecomunicazione
+Radiotelevisione. O del DATEC
 
 Allegato 1
 (art. 16 cpv. 4)
@@ -516,11 +555,11 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-8
+9
 
 784.401.11
 
-Radiotelevisione. O del DATEC
+Telecomunicazione
 
 3. Radio (misura)
 Unità di misura
@@ -576,12 +615,11 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-9
+10
+
+Radiotelevisione. O del DATEC
 
 784.401.11
-
-Telecomunicazione
-
 Allegato 2
 (art. 17 cpv. 1)
 
@@ -610,7 +648,7 @@ Finale della coppa svizzera di calcio
 –
 
 Finali dei tornei europei di calcio per squadre di club (Champions League,
-Coppa Uefa8), in caso di partecipazione di una squadra svizzera
+Coppa Uefa13), in caso di partecipazione di una squadra svizzera
 
 3. Hockey su ghiaccio
 –
@@ -659,8 +697,14 @@ Tour de Suisse
 
 8. Festa federale di lotta svizzera e dei giochi alpestri
 
-8
-
-10
+13
 
 Ora: Europa League
+
+11
+
+784.401.11
+
+12
+
+Telecomunicazione
