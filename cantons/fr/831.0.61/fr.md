@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.61"
 title: "Verordnung über den kantonalen Fonds für die Prävention und Bekämpfung der Spielsucht"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/30515/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/30518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6336"
 format: "pdf"
 ---
@@ -27,11 +27,15 @@ Art. 1
 Constitution
 Un Fonds cantonal de prévention et de lutte contre le jeu excessif (ciaprès : le Fonds) est constitué.
 Art. 2
+
 But
+
 Le Fonds a pour but de soutenir des mesures de prévention et de lutte
 contre la dépendance au jeu.
 Art. 3
+
 Ressources
+
 Le Fonds est alimenté par :
 a) le produit des taxes sur les loteries et paris dues en vertu de l’article 18
 de la Convention intercantonale du 7 janvier 2005 sur la surveillance,
@@ -40,6 +44,14 @@ sur le plan intercantonal ou sur l’ensemble de la Suisse ;
 b) les legs et dons consentis en sa faveur ;
 c) le produit de la fortune du Fonds ;
 d) toutes les autres ressources qui peuvent lui être affectées.
+Art. 4
+
+Commission
+
+1
+
+Il est institué une Commission d’utilisation du Fonds (ci-après : la
+Commission) qui instruit et préavise les demandes de subventions et qui
 
 1
 
@@ -47,16 +59,12 @@ Fonds de prévention et de lutte contre le jeu excessif – O
 
 831.0.61
 
-Art. 4
-Commission
-1 Il est institué une Commission d’utilisation du Fonds (ci-après : la
-Commission) qui instruit et préavise les demandes de subventions et qui
 peut également élaborer et proposer des projets. Elle veille à une utilisation
 adéquate des moyens.
 2 La Commission est composée de cinq à sept membres nommés par le
 Conseil d’Etat.
-3 La Commission est rattachée administrativement à la Direction de la
-santé et des affaires sociales (ci-après : la Direction).
+3 La Commission est rattachée administrativement à la Direction de la santé
+et des affaires sociales (ci-après : la Direction).
 4 Le secrétariat est assumé par le Service de l’action sociale.
 Art. 5
 
@@ -68,10 +76,13 @@ Fonds, et notamment de l’octroi et du montant de subventions à des projets
 de prévention et de lutte contre le jeu excessif, et de la participation à des
 collaborations intercantonales.
 2 Elle soumet au Conseil d’Etat, pour approbation, les décisions d’octroi de
-subvention d’un montant supérieur à 20 000 francs.
+subvention d’un montant supérieur à 50 000 francs.
 Art. 6
+
 Gestion du Fonds et surveillance
+
 1 Le Fonds est géré par le Service de l’action sociale. Il est intégré au bilan
+
 de l’Etat.
 2 L’utilisation du Fonds est soumise à la surveillance de la Direction.
 3 L’Inspection des finances contrôle les comptes du Fonds.
@@ -79,11 +90,11 @@ Art. 7
 
 Bénéficiaires
 
-1 En principe, seules les institutions actives dans le canton de Fribourg
+1 En principe, seules les institutions actives dans le canton de Fribourg dans
 
-dans la prévention et la lutte contre le jeu excessif et ayant leur siège social
-dans le canton de Fribourg depuis au moins trois ans peuvent bénéficier
-d’une aide financière.
+la prévention et la lutte contre le jeu excessif et ayant leur siège social dans
+le canton de Fribourg depuis au moins trois ans peuvent bénéficier d’une
+aide financière.
 2 Les contributions convenues entre la Conférence romande de la loterie et
 des jeux (CRLJ) et la Conférence latine des affaires sanitaires et sociales
 (CLASS) sont réservées.
@@ -94,33 +105,41 @@ Demande de subvention
 1 La demande de subvention est adressée par écrit à la Commission, avec
 
 un dossier à l’appui.
-
-2
-
-Fonds de prévention et de lutte contre le jeu excessif – O
-
-831.0.61
-
-2
-
-La Commission instruit le dossier et requiert toutes les informations
+2 La Commission instruit le dossier et requiert toutes les informations
 complémentaires ou les pièces justificatives nécessaires auprès de
 l’institution qui a formé la demande.
 Art. 9
 Contenu de la demande de subvention
 La demande doit mentionner notamment :
-a) la mission de l’institution et ses compétences spécifiques ;
-b) la genèse du projet concerné par la demande de subvention ;
-c) les buts et objectifs du projet ;
-d) la typologie du public cible ;
-e) les résultats obtenus si le projet est déjà en cours ou les expériences
+2
+
+Fonds de prévention et de lutte contre le jeu excessif – O
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+831.0.61
+
+la mission de l’institution et ses compétences spécifiques ;
+la genèse du projet concerné par la demande de subvention ;
+les buts et objectifs du projet ;
+la typologie du public cible ;
+les résultats obtenus si le projet est déjà en cours ou les expériences
 faites avec des projets similaires ;
-f) le budget de l’année en cours, les comptes et le bilan du dernier
+le budget de l’année en cours, les comptes et le bilan du dernier
 exercice de l’institution qui présente la demande ;
-g) les subventions étatiques ou privées perçues par l’institution ;
-h) le montant de la subvention sollicitée ;
-i) la durée planifiée et, le cas échéant, les mesures prises pour une
+les subventions étatiques ou privées perçues par l’institution ;
+le montant de la subvention sollicitée ;
+la durée planifiée et, le cas échéant, les mesures prises pour une
 pérennisation du projet.
+
 Art. 10
 Décision de la Direction
 La décision de la Direction est communiquée par écrit à l’institution qui a
