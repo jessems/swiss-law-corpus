@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/65666/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65668/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -67,8 +67,7 @@ Ratsleitung sowie in Verbindung mit der Staatskanzlei und den
 Departementen Koordination der Kommissionssitzungen,
 2. Protokollführung und Sekretariat für Kantonsrat und Ratsleitung,
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
@@ -130,8 +129,7 @@ e. Gesundheitsamt:13
 6. Pflege- und Betagtenheime,
 7. Schwangerschaftsberatung und Prävention/Sexualpädagogik,
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
@@ -194,8 +192,7 @@ Aufsicht), ohne Wuhrgenossenschaften,23
 13. Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht durch
 die Obergerichtskommission),
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
@@ -257,8 +254,7 @@ Volkswirtschaftsdepartement
 Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche
 zugeteilt:
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
@@ -293,9 +289,9 @@ Fahrende,
 – Geschicklichkeitsspielautomaten,
 – Spielbanken und Spiellokale;
 6. Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze,
-7. Arbeitsinspektorat, Heimarbeit,
+7. Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,41
 8. vorbeugender Brandschutz (ausgenommen Massnahmen bei
-erhöhter Brandgefahr),41
+erhöhter Brandgefahr),42
 9. Sonntagsruhe, Ladenöffnung,
 10. Eich- und Messwesen,
 11. Preiskontrolle,
@@ -307,23 +303,22 @@ d. Amt für Landwirtschaft und Umwelt:
 – Tierhaltung,
 – Milchwirtschaft,
 – Alpwirtschaft,
-– Pflanzenbau, Weinbau,42
+– Pflanzenbau, Weinbau,43
 – Ökologie,
 – Tier- und Gewässerschutz in der Landwirtschaft,
 – Bodenschutz in der Landwirtschaft,
 – Hauswirtschaft (Beratung im ländlichen Raum),
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
 3. Strukturverbesserungen und Fördermassnahmen mit:
 – Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen,
 Umschulungsbeiträge, Wohnungsbau im ländlichen Raum,
-landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),43
-– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,44
-4. ...45
+landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),44
+– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,45
+4. ...46
 5. Bodenrecht und Pachtrecht,
 6. Allgemeine und ökologische Direktzahlungen mit:
 – Agrardatenerhebung,
@@ -344,7 +339,7 @@ Dem Volkswirtschaftsdepartement ist zugewiesen:
 a. Ausgleichskasse:
 Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen
 und Familienausgleichskasse);
-b. ...46
+b. ...47
 Art. 5
 
 Bildungs- und Kulturdepartement
@@ -365,7 +360,7 @@ a. Departementssekretariat:
 2. Ausbildungsbeiträge (Stipendien und Darlehen),
 3. kirchliche Angelegenheiten;
 b. Kulturabteilung:
-1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,47
+1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,48
 2. Kantonsbibliothek,
 3. Medienfragen;
 c. Sportabteilung:
@@ -379,8 +374,7 @@ d. Amt für Volks- und Mittelschulen:
 5. Schulpsychologischer Dienst, Psychomotoriktherapie,
 6. Logopädischer Dienst,
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
@@ -391,15 +385,15 @@ e. Amt für Berufsbildung:
 2. berufliche Grundausbildung, Berufsmaturität,
 3. berufsorientierte und allgemeine Weiterbildung,
 4. Berufs- und Weiterbildungsberatung.
-Art. 648
+Art. 649
 
 Bau- und Raumentwicklungsdepartement
 
 Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
 Aufgabenbereiche zugeteilt:
-a. Departementssekretariat:49
+a. Departementssekretariat:50
 1. departementaler Rechtsdienst,
-2. ...50
+2. ...51
 b. Hoch und Tiefbauamt:
 1. Liegenschaftsverwaltung mit:
 – Miete, Pacht, Erwerb und Verkauf von Liegenschaften,
@@ -417,7 +411,7 @@ Ausstattung),
 – Landerwerb,
 6. Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben),
 7. Radwege, Fuss- und Wanderwege;
-c. Amt für Wald und Landschaft51:
+c. Amt für Wald und Landschaft52:
 1. Waldentwicklung,
 2. Waldnutzung und Waldpflege,
 3. Strukturverbesserungen,
@@ -436,19 +430,18 @@ Lawinenverbau),
 (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und
 Gewässerrevitalisierung);
 11. Forstpolizei, Walderhaltung.
-12. ...52
-13. ...53
-14. ...54
+12. ...53
+13. ...54
+14. ...55
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-15. ...55
-16. ...56
-17. ...57
-d. Amt für Raumentwicklung und Verkehr:58
+15. ...56
+16. ...57
+17. ...58
+d. Amt für Raumentwicklung und Verkehr:59
 1. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
 Erschliessungsreglementen),
 2. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
@@ -476,7 +469,7 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
-Departemente vom 15. September 199859 werden aufgehoben.
+Departemente vom 15. September 199860 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
@@ -494,8 +487,6 @@ Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
 8
 9
 10
-11
-12
 
 ABl 2002, 859; geändert durch Nachtrag vom 16. Juni 2003, in Kraft rückwirkend seit
 1. Juni 2003 (ABl 2003, 719), Nachtrag vom 16. Dezember 2003, in Kraft seit 1. Januar
@@ -509,7 +500,9 @@ Feuerwehrgesetz vom 2. Dezember 2008, in Kraft seit 1. Januar 2009 (ABl 2008,
 internationale Kindesentführung und die Haager Übereinkommen zum Schutz von
 Kindern und Erwachsenen vom 1. Juli 2009, in Kraft seit 1. Juli 2009 (ABl 2009, 1080),
 Nachtrag vom 11. August 2009, in Kraft rückwirkend seit 1. Juli 2009 (ABl 2009, 1379),
-und Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (ABl 2009, 1814)
+Nachtrag vom 20. Oktober 2009, in Kraft seit 1. Dezember 2009 (ABl 2009, 1814), und
+die Ausführungsbestimmungen zum Bundesgesetz über das Passivrauchen vom
+9. Februar 2010, in Kraft seit 1. Mai 2010 (ABl 2010, 304)
 GDB 133.11
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -519,12 +512,11 @@ Abs. 2 eingefügt durch Nachtrag vom 12. August 2008
 Eingefügt durch Nachtrag vom 21. September 2004
 Eingefügt durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
-Eingefügt durch Nachtrag vom 21. September 2004
-Geändert durch Nachtrag vom 10. Juni 2008
 
-Ausführungsbestimmungen über die Aufgaben und
-Gliederung der Departemente
+AB über die Aufgaben und Gliederung der Departemente
 
+11
+12
 13
 14
 15
@@ -572,9 +564,12 @@ Gliederung der Departemente
 57
 58
 59
+60
 
 133.111
 
+Eingefügt durch Nachtrag vom 21. September 2004
+Geändert durch Nachtrag vom 10. Juni 2008
 Bst. e eingefügt durch Nachtrag vom 10. Juni 2008
 Fassung von Abs. 2 gemäss Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -604,6 +599,7 @@ Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 18. Oktober 2005
 Eingefügt durch Nachtrag vom 18. Oktober 2005
 Eingefügt durch Nachtrag vom 18. Oktober 2005
+Geändert durch Art. 4 der AB zum BG über das Passivrauchen
 Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
