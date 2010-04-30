@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553"
 title: "Ordinanza 3 del 18 agosto 1993 concernente la legge sul lavoro (OLL 3) (Tutela della salute)"
 short: "OLL 3"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20080101-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2553_2553_2553/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2553_2553_2553-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.113
 
 (Igiene, OLL 3)
-del 18 agosto 1993 (Stato 1° gennaio 2008)
+del 18 agosto 1993 (Stato 1° maggio 2010)
 
 Il Consiglio federale svizzero
 visti gli articoli 6 capoverso 4 e 40 della legge federale del 13 marzo 19641
@@ -29,9 +29,9 @@ Art. 1
 
 Oggetto e campo d’applicazione
 
-1 La presente ordinanza stabilisce i provvedimenti d’igiene che ogni azienda sogget-
+1 La presente ordinanza stabilisce i provvedimenti d’igiene che ogni azienda sog-
 
-ta alla legge deve adottare.
+getta alla legge deve adottare.
 2 Non sono provvedimenti d’igiene ai sensi della presente ordinanza le misure per la
 
 prevenzione degli infortuni e delle malattie professionali giusta l’articolo 82 della
@@ -46,7 +46,8 @@ migliorare la tutela della salute e assicurare la salute fisica e psichica dei l
 provvedendo segnatamente affinché:
 a.
 
-vigano condizioni di lavoro conformi alle esigenze dell’ergonomia e dell’igiene;
+vigano condizioni di lavoro conformi alle esigenze dell’ergonomia e
+dell’igiene;
 
 b.
 
@@ -124,8 +125,8 @@ maniera ampia e tempestiva su tutte le questioni inerenti all’igiene. Essi han
 diritto di presentare proposte.
 2 I lavoratori o la loro rappresentanza in seno all’azienda devono essere chiamati, su
 
-loro richiesta, a partecipare in forma adeguata ad accertamenti ed ispezioni nell’azienda effettuati dalle autorità. Il datore di lavoro deve informarli sulle disposizioni
-delle autorità.
+loro richiesta, a partecipare in forma adeguata ad accertamenti ed ispezioni
+nell’azienda effettuati dalle autorità. Il datore di lavoro deve informarli sulle disposizioni delle autorità.
 Art. 7
 
 Competenze in materia d’igiene
@@ -140,9 +141,9 @@ All’occorrenza delega particolari incarichi in materia d’igiene a lavoratori
 
 Igiene, OLL3
 
-2 Il datore di lavoro, se ha affidato a un lavoratore determinati incarichi relativi all’i-
+2 Il datore di lavoro, se ha affidato a un lavoratore determinati incarichi relativi
 
-giene, deve fornire una formazione e un perfezionamento adeguati nonché chiare
+all’igiene, deve fornire una formazione e un perfezionamento adeguati nonché chiare
 istruzioni e competenze. Il tempo necessario per la formazione e il perfezionamento
 è di principio considerato come tempo di lavoro.
 3 Qualora siano consultati specialisti della sicurezza del lavoro in conformità alle
@@ -191,7 +192,8 @@ Obblighi dei lavoratori
 1 Il lavoratore è tenuto a osservare le istruzioni del datore di lavoro in materia
 
 d’igiene e a tener conto delle regole generalmente riconosciute. Deve segnatamente
-utilizzare l’equipaggiamento personale di protezione e non deve compromettere l’efficacia delle attrezzature di protezione.
+utilizzare l’equipaggiamento personale di protezione e non deve compromettere
+l’efficacia delle attrezzature di protezione.
 2 Il lavoratore, se constata anomalie che possono compromettere l’igiene, deve eli-
 
 minarle. Se non ne è autorizzato o non può provvedervi deve annunciare le anomalie
@@ -309,10 +311,12 @@ Art. 18
 
 Inquinamento dell’aria
 
-1 L’aria, contenente odori, gas, vapori, nebbia, fumo, polvere, trucioli o altre sostan-
+1 L’aria,
 
-ze analoghe in proporzioni nocive alla salute, deve essere aspirata efficacemente e
-possibilmente vicino alla fonte d’inquinamento. All’occorrenza la fonte d’inquinamento dev’essere isolata in un apposito locale.
+contenente odori, gas, vapori, nebbia, fumo, polvere, trucioli o altre
+sostanze analoghe in proporzioni nocive alla salute, deve essere aspirata efficacemente e possibilmente vicino alla fonte d’inquinamento. All’occorrenza la fonte
+d’inquinamento dev’essere isolata in un apposito locale.
+
 2 Se è necessario, l’aria evacuata dev’essere sostituita da aria fresca; all’occorrenza
 
 quest’ultima deve essere sufficientemente riscaldata e umidificata.
@@ -323,13 +327,10 @@ nociva per la salute dei lavoratori.
 5
 
 822.113
-Art. 19
 
 Tutela dei lavoratori
 
-Protezione dei non fumatori
-
-Il datore di lavoro deve provvedere, nel quadro delle possibilità dell’azienda, affinché i non fumatori vengano preservati dal fumo di altre persone.
+Art. 194
 Art. 20
 
 Irradiazione solare e termica
@@ -387,7 +388,12 @@ essere svolto in una posizione del corpo naturale. Le sedie devono essere comode
 adattate al lavoro da effettuare e al lavoratore; all’occorrenza vanno forniti braccioli
 e poggiapiedi.
 
+4
+
 6
+
+Abrogato dall’art. 8 dell’O del 28 ott. 2009 concernente la protezione contro il fumo
+passivo, con effetto dal 1° lug. 2010 (RU 2009 6289).
 
 Igiene, OLL3
 
@@ -496,7 +502,8 @@ Igiene, OLL3
 2 Ad ogni lavoratore va messo a disposizione un armadio sufficientemente spazioso
 
 e aerato oppure un guardaroba aperto e un cassetto con serratura. All’occorrenza gli
-abiti di lavoro devono essere asciugati e conservati separatamente dagli abiti d’uscita.
+abiti di lavoro devono essere asciugati e conservati separatamente dagli abiti
+d’uscita.
 Art. 31
 
 Lavabi e docce
@@ -538,9 +545,9 @@ Refettori e locali di soggiorno
 dre, vanno messi a disposizione dei lavoratori, fuori dai locali di lavoro, refettori e
 locali di soggiorno adeguati, silenziosi, dotati possibilmente d’illuminazione naturale
 e di finestre con vista sull’esterno.
-2 I lavoratori, la cui presenza sul posto di lavoro si rivela indispensabile anche duran-
+2 I lavoratori, la cui presenza sul posto di lavoro si rivela indispensabile anche
 
-te le pause, devono disporre di posti a sedere adeguati.
+durante le pause, devono disporre di posti a sedere adeguati.
 3 All’occorrenza devono essere approntati luoghi di riposo.
 4 Se i lavoratori devono assicurare regolarmente e frequentemente servizi di pic-
 
@@ -566,9 +573,9 @@ le condizioni di lavoro lo richiedano, devono essere ottenibili anche altre beva
 non alcooliche.
 2 L’acqua potabile e le altre bevande devono essere distribuite conformemente alle
 norme d’igiene.
-3 Il datore di lavoro può imporre una limitazione o un divieto del consumo di bevan-
+3 Il datore di lavoro può imporre una limitazione o un divieto del consumo di
 
-de alcooliche.
+bevande alcooliche.
 Art. 36
 
 Pronto soccorso
@@ -600,16 +607,16 @@ Art. 38
 
 Direttive
 
-1 Il Segretariato di Stato dell’economia4 può elaborare direttive sulle esigenze in
+1 La Segreteria di Stato dell’economia5 può elaborare direttive sulle esigenze in
 
 materia d’igiene.
 
-4
+5
 
 10
 
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 9 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 822.113
 
@@ -644,19 +651,19 @@ deroga è compatibile con la protezione dei lavoratori.
 
 sati o la loro rappresentanza in seno all’azienda e comunicare alle autorità il risultato
 di questa consultazione.
-Art. 405
+Art. 406
 Art. 41
 
 Abrogazione del diritto vigente e entrata in vigore
 
-1 L’ordinanza III del 26 marzo 19696 per l’esecuzione della legge federale sul lavoro
+1 L’ordinanza III del 26 marzo 19697 per l’esecuzione della legge federale sul lavoro
 
 nell’industria, nell’artigianato e nel commercio (Igiene e prevenzione degli infortuni
 nelle aziende industriali) è abrogata.
 2 La presente ordinanza entra in vigore il 1° ottobre 1993.
 
-5
 6
+7
 
 Abrogato dal n. IV 39 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
