@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "180.51"
 title: "LOI sur la reconnaissance des communautés religieuses et sur les relations entre l'Etat et les communautés religieuses reconnues d'intérêt public"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/134750/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/134754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24156"
 format: "pdf"
 ---
 
-Adopté le 09.01.2007, entrée en vigueur le 01.01.2007 - Etat au 01.01.2007 (en vigueur)
+Adopté le 09.01.2007, entrée en vigueur le 01.01.2007 - Etat au 01.05.2010 (en vigueur)
 
 LOI
 180.51
@@ -104,15 +104,19 @@ Elle s'abstient de tout prosélytisme contraire à l'ordre juridique suisse.
 180.51
 Art. 8
 1
-2
-3
 
 L. reconnaissance des communautés religieusees
 
 d) Respect des principes démocratiques
 
 La communauté requérante respecte les principes démocratiques.
+
+2
+
 Elle s'abstient de tout discours ou pratique qui y contrevienne ou appelle à y contrevenir.
+
+3
+
 Ses organes sont définis et ses membres se prononcent sur son fonctionnement.
 
 Art. 9
@@ -184,41 +188,43 @@ Contrôle des habitants
 
 1
 
-Sur demande de la communauté reconnue, le contrôle des habitants concerné communique l'arrivée ou le départ de toute
-personne ayant déclaré appartenir à la religion de la communauté en cause et autorisant la communication de ces données.
+1
+
+La communauté reconnue reçoit des contrôles des habitants des communes ou du Registre cantonal des personnes, des
+extractions de données des personnes ayant déclaré appartenir à la religion de la communauté en cause, et autorisant la
+transmission de ces données, conformément aux modalités prévues par la loi vaudoise d'application de la loi fédérale sur
+A
+B
+l'harmonisation des registres et le loi sur le contrôle des habitants .
 2
 
-Cette transmission est limitée aux informations suivantes :
-nom, prénom, date de naissance, état civil et adresse des adultes, filiation ;
-nationalité et origine ;
-religion ;
-nom, prénom, sexe, date de naissance des enfants.
+…
 
 3
 
-Ces données sont destinées uniquement aux fichiers de la communauté reconnue et ne sauraient être utilisées à d'autres
-fins. La loi sur le contrôle des habitants est réservée.
+…
+
 4
 
-La législation sur les fichiers informatiques et la protection des données personnelles est également réservée.
-
+La communauté reconnue est tenue de mettre régulièrement ses fichiers en conformité avec les données qui lui sont
+communiquées selon l'alinéa 1 ci-dessus.
 Art. 15
-1
 
 Fichiers informatiques
+
+1
 
 Les communautés reconnues peuvent exploiter des fichiers informatiques. La législation sur les fichiers informatiques et
 A
 la protection des données personnelles est applicable par analogie.
-
-Autres communautés religieuses
-
 Art. 16
 1
 
 Consultation
 
 L'Etat et les communes consultent les communautés reconnues sur tout projet qui les concerne.
+
+Autres communautés religieuses
 
 Chapitre IV
 Art. 17
@@ -310,33 +316,33 @@ Statistiques
 Les communes transmettent annuellement au département les statistiques concernant la religion déclarée par les personnes
 résidant sur leur territoire.
 Art. 26
-1
 
 Contrôle
+
+1
 
 Si la communauté religieuse reconnue perçoit une subvention de l'Etat, les dispositions du chapitre VI de la loi sur les
 A
 relations entre l'Etat et les Eglises reconnues de droit public lui sont applicables.
 
-180.51
-
-L. reconnaissance des communautés religieusees
-
 Chapitre VI
 Art. 27
+1
 
 Sanctions
 
 Principe
-
-1
 
 En cas de violation de l'une des conditions liées à la reconnaissance ou de non respect des articles 23 et 24 ci-dessus, le
 Conseil d'Etat peut prendre les sanctions suivantes à l'égard d'une communauté reconnue :
  lui adresser un avertissement;
  lui retirer une ou plusieurs prérogatives;
  proposer au Grand Conseil le retrait de la reconnaissance.
+
+180.51
 Art. 28
+
+L. reconnaissance des communautés religieusees
 
 Procédure
 
@@ -412,7 +418,7 @@ ev le 01.01.2007
 09.01.2007, pm 7403
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.05.2010
 Actes liés
 
 (RA/FAO 16.03.2007)
@@ -458,12 +464,62 @@ Alinéa(s)
 1,4
 2,3
 
+180.51-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Abrogation
 
+(RA/FAO 05.11.2010)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 24/28/31.12.2010)
+
+bloc le 12.10.2010
+Actes liés
+Art.
+C6
+19a
+20
+20
+21
+21
+30a
+30b
+
+Alinéa(s)
+bis
+1
+1bis
+1
+2
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Modification
+Introduction
+Modification
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 historique
 
