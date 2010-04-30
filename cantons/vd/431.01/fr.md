@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "431.01"
 title: "LOI sur la statistique cantonale"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/100695/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/100705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19627"
 format: "pdf"
 ---
 
-Adopté le 15.09.1999, entrée en vigueur le 30.11.1999 - Etat au 01.11.2008 (en vigueur)
+Adopté le 15.09.1999, entrée en vigueur le 30.11.1999 - Etat au 01.05.2010 (en vigueur)
 
 LOI
 sur la statistique cantonale
@@ -25,59 +25,51 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 TITRE I
-Art. 1
-1
-
-Buts
-
-La présente loi a pour but de :
- définir les missions de la statistique cantonale;
- organiser la statistique cantonale;
- garantir le secret statistique;
- constituer la base légale pour l'exécution des relevés statistiques cantonaux;
- favoriser la coopération avec la Confédération, les cantons, les communes et des organismes régionaux internes
-ou externes au Canton;
- garantir l'accès à l'information statistique disponible.
-
-Art. 2
-1
 
 DISPOSITIONS GÉNÉRALES
 
+Art. 1
+Buts
+1
+La présente loi a pour but de :
+a. définir les missions de la statistique cantonale;
+b. organiser la statistique cantonale;
+c. garantir le secret statistique;
+d. constituer la base légale pour l'exécution des relevés statistiques cantonaux;
+e. favoriser la coopération avec la Confédération, les cantons, les communes et des organismes régionaux internes
+ou externes au Canton;
+f. garantir l'accès à l'information statistique disponible.
+Art. 2
 Champ d'application
-
+1
 La loi s'applique aux activités statistiques :
-
-
-
-
-qu'ordonne le Conseil d'Etat ;
-qu'ordonne le Tribunal cantonal au sein de l'Ordre judiciaire ou le Tribunal administratif ;
-que réalisent les services de l'administration cantonale et l'Ordre judiciaire vaudois.
-
+a. qu'ordonne le Conseil d'Etat ;
+b. qu'ordonne le Tribunal cantonal au sein de l'Ordre judiciaire ou le Tribunal administratif ;
+c. que réalisent les services de l'administration cantonale et l'Ordre judiciaire vaudois.
 2
-
 Le Conseil d'Etat peut déclarer tout ou partie de la présente loi applicable à d'autres collectivités publiques, personnes
 morales ou personnes physiques :
-
-
-
-
+a. qui sont soumises à la surveillance de l'Etat ;
+b. qui reçoivent des subventions, aides financières ou indemnités de l'Etat ;
+c. qui exercent une activité fondée sur une concession ou une autorisation de l'Etat ; ou
+d. auxquelles l'Etat confie l'exécution d'un mandat dans le domaine de la statistique.
 3
-
 Les activités statistiques réalisées par les communes sont en tout cas régies par les articles 3, 19, 20, 21 et 22, alinéa 2.
-
 Art. 3
-1
-
-qui sont soumises à la surveillance de l'Etat ;
-qui reçoivent des subventions, aides financières ou indemnités de l'Etat ;
-qui exercent une activité fondée sur une concession ou une autorisation de l'Etat ; ou
-auxquelles l'Etat confie l'exécution d'un mandat dans le domaine de la statistique.
-
 Principes fondamentaux
-
+1
 Les principes fondamentaux sur lesquels reposent les activités de la statistique cantonale sont :
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
 le principe d'information qui donne pour mission à la statistique cantonale de répondre aux besoins des
 pouvoirs et collectivités publics, des milieux scientifiques, économiques et sociaux, des médias et du public ;
 le principe d'accessibilité qui garantit l'accès des citoyens à l'information statistique ;
@@ -91,11 +83,6 @@ de leur plein consentement ;
 le principe d'impartialité qui garantit l'indépendance scientifique à l'activité statistique, notamment vis-à-vis du
 pouvoir politique ;
 le principe de coordination qui prévoit que les activités statistiques sont coordonnées pour assurer la cohérence
-
-431.01
-
-L. statistique cantonale
-
 et l'efficacité du système cantonal;
 le principe de cohérence qui vise la compatibilité des informations statistiques entre domaines, ainsi qu'avec la
 statistique fédérale et européenne ;
@@ -103,14 +90,15 @@ le principe de subsidiarité qui impose de limiter les enquêtes directes au str
 recours à des données découlant de bases de données administratives existantes ;
 le principe de parcimonie qui vise à éviter toute redondance d'informations statistiques ainsi que des moyens
 mis en oeuvre pour les obtenir.
+
+431.01
+
+L. statistique cantonale
+
 Art. 4
-1
-
 Définition des activités statistiques
-A
-
-Le Conseil d'Etat définit les activités statistiques dans le règlement d'application de la présente loi .
-
+1
+Le Conseil d'Etat définit les activités statistiques dans le règlement d'application de la présente loi A.
 Art. 5
 
 Missions de la statistique cantonale
@@ -125,16 +113,18 @@ Dans le cadre de son activité statistique, le canton collabore avec la Conféd�
 organismes régionaux, les milieux scientifiques, les milieux économiques, les partenaires sociaux et la corporation
 statistique internationale.
 Art. 6
-
 Objets et buts de l'information statistique
-
 1
-
 Les informations statistiques portent notamment sur la population, l'économie, la vie sociale, l'environnement et
 l'utilisation de l'espace.
 2
 
 Les informations statistiques contribuent à :
+–
+–
+–
+–
+
 la connaissance et à l'analyse des phénomènes collectifs et de leurs évolutions ;
 préparer, guider, évaluer les politiques publiques et à en mesurer les effets ;
 répondre, dans la mesure du possible, aux besoins d'information des collectivités publiques, des milieux
@@ -143,11 +133,8 @@ général ;
 la réalisation de projets de recherche d'intérêt général et d'études prospectives.
 
 Art. 7
-
 Principes de la collecte des données
-
 1
-
 Les sources de données administratives et les relevés fondés sur des observations ou des mesures sont exploités en priorité
 pour autant qu'ils soient adéquats.
 2
@@ -165,8 +152,8 @@ personnes interrogées et de contenu dans le but de limiter la charge qui leur i
 5
 
 Les organismes mentionnés à l'article 2, alinéa 1, renoncent à organiser des enquêtes directes lorsque :
-
-
+a.
+b.
 
 les données requises sont disponibles auprès de la Confédération ;
 les organismes mentionnés à l'article 2 disposent des données requises.
@@ -178,36 +165,27 @@ Pour toute enquête directe effectuée en application de la présente loi, le Co
 l'enquête, son but, les milieux interrogés, l'organisme responsable, l'obligation de renseigner et le coût de l'enquête.
 
 TITRE II
-Art. 9
-1
 
 COMPÉTENCES ET PARTICIPATION
-Compétence d'ordonner des relevés statistiques
 
+Art. 9
+Compétence d'ordonner des relevés statistiques
+1
 Le Conseil d'Etat est compétent pour :
-
-
+a.
+b.
 
 ordonner la réalisation des enquêtes directes par voie d'arrêté, conformément à l'article 8 de la présente loi ;
 ordonner des relevés indirects auprès des organismes visés par l'article 2, alinéa 2, auprès des services de
 l'administration cantonale et au sein de l'Ordre judiciaire après consultation du Tribunal cantonal ou du
-
-431.01
-
-Statistiques
-
-
-
 Tribunal administratif ;
-décider de la participation du canton à des enquêtes fédérales.
-
+c. décider de la participation du canton à des enquêtes fédérales.
 2
-
 Le Conseil d'Etat peut déléguer la compétence d'ordonner des relevés à un département de l'administration cantonale, à
 une institution ou à une corporation de droit public ainsi qu'à l'Université lorsqu'il s'agit de :
- relevés qui ne portent pas sur des données personnelles;
- relevés qui ne concernent qu'un petit nombre d'unités;
- relevés à participation facultative, uniques ou limités dans le temps.
+a. relevés qui ne portent pas sur des données personnelles;
+b. relevés qui ne concernent qu'un petit nombre d'unités;
+c. relevés à participation facultative, uniques ou limités dans le temps.
 3
 
 Le Tribunal cantonal ou le Tribunal administratif sont compétents pour ordonner des relevés indirects dans leur domaine
@@ -221,13 +199,15 @@ de recherche des instituts universitaires.
 
 Les relevés destinés à tester des méthodes peuvent être exécutés sans ordre spécifique pour autant qu'il ne soit pas
 obligatoire d'y participer.
+
+431.01
+
+Statistiques
+
 Art. 10
-1
-
 Obligation de renseigner
-
+1
 Les organismes au sens de l'article 2 ont l'obligation de fournir les renseignements qui leur sont demandés.
-
 2
 
 Lorsqu'il ordonne un relevé statistique, le Conseil d'Etat peut soumettre à l'obligation de renseigner les personnes
@@ -242,11 +222,8 @@ fixé, sous la forme prescrite et, dans la règle, gratuitement.
 L'obligation de renseigner ne peut pas être ordonnée dans les cas visés à l'article 9, alinéas 2 et 4, ainsi que pour des
 questions touchant la sphère intime des personnes physiques.
 Art. 11
-
 Participation des communes
-
 1
-
 Lorsqu'il ordonne un relevé statistique, le Conseil d'Etat détermine dans quelle mesure les communes doivent y être
 associées.
 2
@@ -260,22 +237,18 @@ l'article 22 de la présente loi.
 Le Conseil d'Etat peut indemniser les communes en contrepartie de travaux ou de prestations exceptionnelles fournies à
 titre volontaire.
 Art. 12
-
 Participation d'autres organismes
-
 1
-
 Le Conseil d'Etat peut mandater des instituts de recherche ou d'autres organismes de droit public ou privé pour participer à
 l'exécution de relevés ou à d'autres activités statistiques à condition que le secret statistique soit garanti.
 
 TITRE III
-Art. 13
 
 ORGANISATION DE LA STATISTIQUE CANTONALE
+
+Art. 13
 Autorité compétente
-
 1
-
 Le Conseil d'Etat désigne comme autorité compétente, un service de l'administration cantonale, une institution de droit
 public ou un organisme intercantonal qui est l'organe central de l'administration en matière statistique.
 2
@@ -285,13 +258,8 @@ réalisation de relevés statistiques. Elle gère, stocke et documente les donn�
 la diffusion de l'information statistique. Elle réalise des analyses et des recherches.
 3
 
-L'autorité compétente fournit des prestations statistiques aux organismes définis à l'article 2, alinéa 1, ainsi qu'à des tiers et
-au public.
-
-431.01
-
-L. statistique cantonale
-
+L'autorité compétente fournit des prestations statistiques aux organismes définis à l'article 2, alinéa 1, ainsi qu'à des tiers
+et au public.
 Art. 14
 1
 
@@ -300,16 +268,11 @@ informations nécessaires.
 Art. 15
 1
 
-A
-
-Le Conseil d'Etat précise, dans le règlement d'application de la présente loi , les tâches attribuées à l'autorité compétente
+Le Conseil d'Etat précise, dans le règlement d'application de la présente loi A, les tâches attribuées à l'autorité compétente
 ainsi que l'organisation de la statistique cantonale.
 Art. 16
-
 Coordination
-
 1
-
 Dans le but d'assurer la cohérence des activités statistiques, l'autorité compétente est chargée de leur coordination à
 l'échelon cantonal, ainsi qu'avec la Confédération, les cantons, les communes et les organismes régionaux spécialisés, à
 l'exception de la recherche académique.
@@ -327,6 +290,11 @@ l'exploitation de données de nature statistique.
 Dans le but de faciliter et de promouvoir l'utilisation de données administratives, l'autorité compétente est informée des
 projets de création ou de refonte des systèmes d'information, de bases de données, de registres, ou d'autres fichiers
 informatisés.
+
+431.01
+
+L. statistique cantonale
+
 Art. 17
 1
 
@@ -337,27 +305,22 @@ visant à organiser les activités statistiques.
 En matière de recherche et de formation dans le domaine statistique, l'autorité compétente coopère avec l'Université, la
 Confédération, les autres services de l'administration cantonale, les autres cantons et d'autres organismes de recherche.
 Art. 18
-
 Commission cantonale de statistique
-
 1
-
 Afin d'assurer une concertation régulière entre les principaux partenaires de la fédération statistique, le Conseil d'Etat
 institue une Commission cantonale de statistique.
 2
 
 Le Conseil d'Etat précise les tâches, l'organisation et la composition de la Commission cantonale de statistique dans le
-A
-règlement d'application de la présente loi .
+règlement d'application de la présente loi A.
 
 TITRE IV
-Art. 19
 
 PROTECTION DES PERSONNES ET SÉCURITÉ DES DONNÉES
+
+Art. 19
 Secret statistique
-
 1
-
 Les données individuelles recueillies ou communiquées à des fins statistiques ne peuvent être utilisées dans aucun autre
 but. Il est interdit de communiquer à quiconque les renseignements individuels à disposition qui permettent l'identification
 des personnes physiques ou morales concernées ou la déduction d'informations sur leur situation individuelle.
@@ -372,39 +335,30 @@ pas aux collectivités publiques et aux organismes qui reçoivent des subvention
 Les données individuelles recueillies ou communiquées à des fins statistiques sont traitées confidentiellement. Les
 personnes chargées des activités statistiques doivent garder le secret sur les données et les faits concernant des personnes
 physiques ou morales dont elles ont eu connaissance dans l'exercice de leur fonction.
-Art. 19a
+Art. 19a 2
 1
-
-2
 
 Pour exécuter ses tâches statistiques, l'autorité compétente peut apparier des données à condition de les rendre anonymes.
 Si des données sensibles sont appariées ou si l'appariement de données permet d'établir des profils de la personnalité, les
 données appariées doivent être effacées une fois les travaux statistiques d'exploitation terminés.
+Art. 19b 4
+1
 
-431.01
-
-Statistiques
+L'autorité compétente est habilitée à utiliser systématiquement le numéro AVS pour l'accomplissement de ses tâches.
 
 Art. 20
 1
 
-A
-
-La loi cantonale sur les fichiers informatiques et la protection des données personnelles du 25 mai 1981 et les directives
-B
-du Conseil d'Etat qui en découlent de même que la loi sur les dossiers de police judiciaire du 1er décembre 1980 sont,
+La loi cantonale sur les fichiers informatiques et la protection des données personnelles du 25 mai 1981 Aet les directives
+du Conseil d'Etat qui en découlent de même que la loi sur les dossiers de police judiciaire du 1er décembre 1980 Bsont,
 pour le surplus, applicables.
 2
 
 Lorsque l'autorité compétente ou un organisme mentionné à l'article 2 de la présente loi exécute ou participe à un relevé
-C
-statistique fédéral, elle respecte les dispositions fédérales prévues à l'article 17 de la loi sur la statistique fédérale .
+statistique fédéral, elle respecte les dispositions fédérales prévues à l'article 17 de la loi sur la statistique fédérale C.
 Art. 21
-
 Sécurité et conservation des données
-
 1
-
 Les données individuelles détenues à des fins statistiques sont protégées contre toute utilisation abusive par des mesures
 techniques et d'organisation adéquates. Les données individuelles sont notamment stockées de telle sorte qu'elles ne
 puissent être consultées, modifiées ou détruites par des personnes non autorisées.
@@ -423,14 +377,17 @@ Des données individuelles anonymes peuvent être communiquées à des services 
 organismes de recherche à des fins exclusivement statistiques et pour autant que ceux-ci s'engagent par écrit à respecter les
 dispositions cantonales en matière de secret statistique.
 
+431.01
+
+Statistiques
+
 TITRE V
-Art. 22
 
 DIFFUSION
+
+Art. 22
 Diffusion et utilisation des résultats statistiques
-
 1
-
 Les résultats statistiques de même que la documentation qui s'y rapporte sont diffusés sous une forme adaptée aux besoins
 des divers utilisateurs.
 2
@@ -446,60 +403,42 @@ source soient indiquées.
 Le Conseil d'Etat peut prévoir des exceptions à la diffusion et à la reproduction de résultats statistiques à des fins
 lucratives par des tiers.
 Art. 23
-1
-
 Tarifs des prestations
-A
-
-Le Conseil d'Etat fixe dans un règlement les tarifs des prestations offertes par l'autorité compétente.
+1
+Le Conseil d'Etat fixe dans un règlement Ales tarifs des prestations offertes par l'autorité compétente.
 
 TITRE VI
-Art. 24
 
 DISPOSITIONS PÉNALES
+
+Art. 24
 Violation de l'obligation de renseigner
-
 1
-
 Quiconque aura, intentionnellement, fourni des indications fausses ou trompeuses lors d'un relevé exécuté sur la base de la
 présente loi ou qui, malgré un rappel et un avertissement écrit, ne se sera pas acquitté de l'obligation de renseigner ou l'aura
 fait de manière insatisfaisante, sera puni de l'amende.
 Art. 25
-
-Violation du secret statistique
-
+Violation du secret statistique 1
 1
-
-1
-
 Quiconque aura, intentionnellement ou par négligence, violé les dispositions relatives au secret statistique, prévues à
 l'article 19 de la présente loi, sera puni de l'amende.
 2
 
+L'article 320 du Code pénal suisse Aest réservé.
+
 Art. 26
+Poursuite pénale 3
 1
-
-A
-
-L'article 320 du Code pénal suisse est réservé.
-Poursuite pénale
-
-La poursuite des infractions mentionnées aux articles 24 et 25 de la présente loi a lieu conformément à la loi du 18
-A
-novembre 1969 sur les contraventions .
-
-431.01
+La poursuite des infractions mentionnées aux articles 24 et 25 de la présente loi a lieu conformément à la loi
+du 18 novembre 1969 sur les contraventions A.
 
 TITRE VII
-Art. 27
-
-L. statistique cantonale
 
 DISPOSITIONS FINALES
+
+Art. 27
 Entrée en vigueur
-
 1
-
 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 30.11.1999.
@@ -509,7 +448,7 @@ Tableau des modifications ( LStat )
 431.01
 
 en vigueur
-Etat au 01.11.2008
+Etat au 01.05.2010
 
 Loi sur la statistique cantonale (LStat)
 du 15.09.1999
@@ -555,12 +494,12 @@ Alinéa(s)
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 2278
 En vigueur le
 
+modif. en
+
 Etat
 Modification
 
 (RA/FAO 28.09.2007)
-
-modif. en
 
 historique
 
@@ -579,18 +518,23 @@ Alinéa(s)
 
 En vigueur le
 
+modif. en
+
 Etat
 Introduction
 
-historique
-
 (RA/FAO 16.06.2009)
 
-modif. en
-bloc le 19.05.2009
+historique
 
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
 Actes liés
 Art.
+26
 
 Alinéa(s)
 
@@ -600,9 +544,12 @@ En vigueur le
 
 modif. en
 
+Etat
+Modification
+
 (RA/FAO 19.02.2010)
 
-Etat
+historique
 
 ev le 01.05.2010
 
