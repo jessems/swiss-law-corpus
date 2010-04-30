@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/18744/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/18745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -215,7 +215,7 @@ La Direction de l’aménagement, de l’environnement et des constructions a
 dans ses attributions :
 a) l’aménagement du territoire ;
 abis) le développement durable ;
-b) la protection de l’environnement ;
+ater) la mise en œuvre de la politique fédérale des agglomérations ;
 c) la protection des eaux ;
 d) la protection de la nature et du paysage ;
 e) la coordination en matière de protection contre les dangers naturels ;
