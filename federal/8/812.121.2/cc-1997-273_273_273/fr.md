@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/273_273_273"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 12 décembre 1996 sur les stupéfiants et les substances psychotropes (Ordonnance de Swissmedic sur les stupéfiants, OStup-Swissmedic)"
 short: "OStup-Swissmedic"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20060101-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ et les substances psychotropes
 812.121.2
 
 (Ordonnance de Swissmedic sur les stupéfiants, OStup-Swissmedic)1
-du 12 décembre 1996 (Etat le 15 novembre 2005)
+du 12 décembre 1996 (Etat le 1er mai 2010)
 
 L’Institut suisse des produits thérapeutiques (institut),2
-vu l’art. 3, let. a à e, de l’ordonnance du 29 mai 19963 sur les stupéfiants (OStup),4
+vu l’art. 3, let. a à e, de l’ordonnance du 29 mai 1996 sur les stupéfiants (OStup)3,4
 arrête:
 Art. 1
 
@@ -28,7 +28,7 @@ Stupéfiants
 
 1 Sont des stupéfiants au sens de l’art. 1, al. 1 à 3, de la loi fédérale du 3 octobre
 
-19515 sur les stupéfiants (LStup), et de l’art. 3, let. a, OStup:
+1951 sur les stupéfiants (LStup)5, et de l’art. 3, let. a, OStup:
 a.
 
 les substances qui figurent à l’appendice a;
@@ -60,16 +60,16 @@ toujours à la quantité de 1 gramme.
 
 RO 1997 273
 1
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3146).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2001 3146).
 2
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3146).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2001 3146).
 3
 RS 812.121.1
 4
-Nouvelle teneur selon le ch. I de l’O de Swissmedic du 9 nov. 2001, en vigueur depuis le
-1er janv. 2002 (RO 2001 3146).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001, en vigueur
+depuis le 1er janv. 2002 (RO 2001 3146).
 5
 RS 812.121
 
@@ -82,9 +82,10 @@ Substances thérapeutiques
 
 Stupéfiants soustraits partiellement au contrôle
 
-1 Sont des stupéfiants soustraits partiellement au contrôle au sens de l’art. 3, al. 2, LStup6,
+1 Sont des stupéfiants soustraits partiellement au contrôle au sens de l’art. 3, al. 2,
 
-et de l’art. 3, let. b, OStup, les substances qui figurent en plus à l’appendice b.
+LStup6, et de l’art. 3, let. b, OStup, les substances qui figurent en plus à l’appendice
+b.
 2 Les dispositions fixées à l’art. 1, al. 2 et 3, s’appliquent par analogie.
 
 Art. 3
@@ -116,8 +117,8 @@ Art. 6
 
 Abrogation du droit en vigueur
 
-L’ordonnance de l’OFSP du 8 novembre 198410 concernant les stupéfiants et autres
-substances et préparations est abrogée.
+L’ordonnance de l’OFSP du 8 novembre 1984 concernant les stupéfiants et autres
+substances et préparations10 est abrogée.
 Art. 7
 
 Entrée en vigueur
@@ -135,8 +136,8 @@ La présente ordonnance entre en vigueur le 1er février 1997.
 RS 812.121
 RS 812.121
 RS 812.121
-Nouvelle expression selon le ch. I de l’O de l’Institut suisse des produits thérapeutiques
-du 9 nov. 2001, en vigueur depuis le 1er janv. 2002 (RO 2001 3146).
+Nouvelle expression selon le ch. I de l’O du Conseil de l’institut du 9 nov. 2001,
+en vigueur depuis le 1er janv. 2002 (RO 2001 3146).
 [RO 1985 195, 1986 681, 1988 1719, 1989 1546, 1990 763, 1992 1236]
 
 812.121.2
@@ -159,7 +160,7 @@ acétyldihydrocodéine
 
 7611746001003
 
-acétylméthadol [(±)-isomère]
+acétylméthadol [()-isomère]
 
 7611746002000
 
@@ -184,7 +185,7 @@ alfentanil
 
 allobarbital
 
-7611746164005 b
+7611746164005
 
 allylprodine
 
@@ -202,21 +203,27 @@ alphaméthadol
 
 7611746007005
 
-alphaprodine [(±)-isomère; cis]
+alphaprodine [()-isomère; cis]
 
 7611746008002
 
 alprazolam
 
-7611746165002 b
+7611746165002
+
+b
 
 amfépramone
 
-7611746167006 b
+7611746167006
+
+b
 
 amineptine
 
 7611746250005
+
+b
 
 3-(2-aminobutyl)-indole voir sous étryptamine
 
@@ -227,8 +234,8 @@ voir sous 2,5-diméthoxy-4-méthylamphétamine
 
 d
 
-cis-2-amino-4-méthyl-phényl-2-oxazoline voir sous
-4-méthylaminorex
+cis-2-amino-4-méthyl-phényl-2-oxazoline
+voir sous 4-méthylaminorex
 
 d
 
@@ -238,13 +245,17 @@ d
 
 aminorex
 
-7611746225003 b
+7611746225003
+
+b
 
 amobarbital
 
-7611746166009 b
+7611746166009
 
-amphétamine [(±)-isomère]
+b
+
+amphétamine [()-isomère]
 
 7611746118008
 
@@ -254,16 +265,16 @@ aniléridine
 
 11
 
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 22 sept. 2005, en vigueur
-depuis le 1er janv. 2006 (RO 2005 4961).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 12 mars 2010, en vigueur
+depuis le 1er mai 2010 (RO 2010 1273).
 
 3
 
 812.121.2
 
-Substances thérapeutiques
-
 Désignation
+
+Substances thérapeutiques
 
 EAN-A
 
@@ -276,7 +287,7 @@ b
 
 barbital
 
-7611746168003 b
+7611746168003
 
 benzéthidine
 
@@ -284,11 +295,15 @@ benzéthidine
 
 benzphétamine
 
-7611746169000 b
+7611746169000
 
 benzylmorphine
 
 7611746011002
+
+benzylpipérazine
+
+7611123456789
 
 bétacétylméthadol
 
@@ -312,24 +327,35 @@ bézitramide
 
 brolamfétamine voir sous 4-brom-2,5diméthoxyamphétamine
 
+b
+b
+
 d
 
 bromazépam
 
-7611746170006 b
+7611746170006
+
+b
 
 4-brom-2,5-diméthoxyamphétamine
 (DOB) [(±)-isomère]
 
-7611746137009 d
+7611746137009
+
+d
 
 4-brom-2,5-diméthoxyphényléthylamine (2C-B)
 
-7611746350002 d
+7611746350002
+
+d
 
 brotizolam
 
-7611746226000 b
+7611746226000
+
+b
 
 buprénorphine
 
@@ -337,31 +363,43 @@ buprénorphine
 
 butalbital
 
-7611746171003 b
+7611746171003
+
+b
 
 butobarbital
 
-7611746239000 b
+7611746239000
+
+b
 
 camazépam
 
-7611746172000 b
+7611746172000
+
+b
+
+catha edulis, feuilles (feuilles de la plante de kath)
+
+7611746999270
+
+d
+
+cathine [(+)-norpseudoéphédrine]
+
+7611746173007
+
+b
+
+cathinone
+
+7611746134008
+
+d
 
 cannabis voir sous chanvre
 
 d
-
-catha edulis, feuilles (feuilles de la plante de kath)
-
-7611746999270 d
-
-cathine [(+)-norpseudoéphédrine]
-
-7611746173007 b
-
-cathinone
-
-7611746134008 d
 
 2C-B voir sous 4-brom-2,5-diméthoxyphényléthylamine
 
@@ -374,19 +412,27 @@ cétobémidone
 champignons hallucinogènes du genre conocybe,
 panaeolus, psilocybe et stropharia
 
-7611746370000 d
+7611746370000
+
+d
 
 chanvre pour en tirer des stupéfiants
 
-7611746999522 d
+7611746999522
+
+d
 
 chanvre, extrait pour en tirer des stupéfiants
 
-7611746999515 d
+7611746999515
+
+d
 
 chanvre, huile pour en tirer des stupéfiants
 
-7611746999485 d
+7611746999485
+
+d
 
 4
 
@@ -398,31 +444,35 @@ Désignation
 
 EAN-A
 
-appendices
-
 chanvre, résine (haschich)
 
-7611746999508 d
-
-chanvre, teinture pour en tirer des stupéfiants
-
-7611746999492 d
-
-chlordiazépoxide
-
-7611746174004 b
-
-2C-I voir sous 2,5-diméthoxy-4-iodo-phenéthylamine
+7611746999508
 
 d
 
+chanvre, teinture pour en tirer des stupéfiants
+
+7611746999492
+
+d
+
+chlordiazépoxide
+
+7611746174004
+
+b
+
 clobazam
 
-7611746175001 b
+7611746175001
+
+b
 
 clonazépam
 
-7611746176008 b
+7611746176008
+
+b
 
 clonitazène
 
@@ -430,15 +480,21 @@ clonitazène
 
 clorazépate
 
-7611746224006 b
+7611746224006
+
+b
 
 clotiazépam
 
-7611746177005 b
+7611746177005
+
+b
 
 cloxazolam
 
-7611746178002 b
+7611746178002
+
+b
 
 coca, extrait de
 
@@ -452,23 +508,32 @@ coca, teinture de
 
 7611746999454
 
+2C-I voir sous 2,5-diméthoxy-4-iodo-phenéthylamine
+
+appendices
+
+d
+
 cocaïne
 
 7611746021001
 
-codéine (sous réserve des dispositions applicables aux
-préparations contenant de la codéine)
+codéine (sous réserve des dispositions applicables
+aux préparations contenant de la codéine)
 
 7611746022008
 c
 
-Les préparations qui contiennent de la codéine sont soustraites partiellement au contrôle lorsqu’elles contiennent
-un ou plusieurs autres composants (substances actives ou
-excipients) et que la quantité de codéine, calculée en base,
-n’excède pas 100 mg par unité de prise ou que la concentration n’excède pas 2,5 % dans les préparations de forme
-non divisée. L’Institut attribue à ces préparations l’une
-des catégories de remise au public (voir art. 22 de
-l’O du 17 oct. 2001 sur les médicaments12).
+Les préparations qui contiennent de la codéine sont
+soustraites partiellement au contrôle lorsqu’elles
+contiennent un ou plusieurs autres composants
+(substances actives ou excipients) et que la quantité de
+codéine, calculée en base, n’excède pas 100 mg par
+unité de prise ou que la concentration n’excède pas
+2,5 % dans les préparations de forme non divisée.
+L’institut attribue à ces préparations l’une des catégories
+de remise au public (voir art. 22 de l’O du 17 oct. 2001
+sur les médicaments12).
 codéine-N-oxide
 
 7611746023005
@@ -491,13 +556,11 @@ d
 
 cyclobarbital
 
-7611746179009 b
-
-délorazépam
-
-7611746180005 b
-
 12
+
+7611746179009
+
+b
 
 RS 812.212.21
 
@@ -511,6 +574,10 @@ Désignation
 
 EAN-A
 
+délorazépam
+
+7611746180005
+
 désomorphine
 
 7611746025009
@@ -519,6 +586,7 @@ DET voir sous N,N-diéthyltryptamine
 
 appendices
 
+b
 d
 
 dexamfétamine voir sous dexamphétamine
@@ -535,16 +603,13 @@ applicables aux préparations contenant du dextropropoxyphène)
 
 7611746027003
 
-Les préparations qui contiennent du dextropropoxyphène
-sont soustraites partiellement au contrôle lorsqu’elles sont
-destinées exclusivement à une application par voie orale et
-que la dose, calculée en base, n’excède pas 135 mg par
-unité de prise ou que la concentration n’excède pas 2,5 %
-dans les préparations de forme non divisée. Elles ne
-doivent pas renfermer d’autres stupéfiants ou substances
-psychotropes. L’Institut attribue à ces préparations l’une
-des catégories de remise au public (voir art. 22 de l’O du
-17 oct. 2001 sur les médicaments).
+Les préparations qui contiennent du dextropropoxyphène sont soustraites partiellement au contrôle lorsqu’elles sont destinées exclusivement à une application
+par voie orale et que la dose, calculée en base, n’excède
+pas 135 mg par unité de prise ou que la concentration
+n’excède pas 2,5 % dans les préparations de forme non
+divisée. Elles ne doivent pas renfermer d’autres stupéfiants ou substances psychotropes. L’institut attribue à
+ces préparations l’une des catégories de remise au public
+(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
 
 c
 
@@ -562,22 +627,26 @@ diampromide
 
 diazépam
 
-7611746181002 b
-d
+7611746181002
 
-didéhydro-9,10-N,N-diéthyl-méthyl-6-ergolinecarboxamide-8β voir sous diéthylamide de l’acide
+didéhydro-9,10-N,N-diéthyl-méthyl-6-ergolinecarboxamide-8 voir sous diéthylamide de l’acide
 lysergique
 diéthylamide de l’acide lysergique (LSD-25)
 
-7611746143000 d
+b
+d
+
+7611746143000
+
+d
 
 3-(2-diéthylaminoéthyl)-indole
 voir sous N,N-diéthyltryptamine
 
 d
 
-N,N-diéthyllysergamide voir sous diéthylamide de
-l’acide lysergique
+N,N-diéthyllysergamide voir sous diéthylamide
+de l’acide lysergique
 
 d
 
@@ -591,14 +660,11 @@ diéthylthiambutène
 
 N,N-diéthyltryptamine (DET)
 
-7611746135005 d
-
-difénoxine (sous réserve des dispositions applicables aux
-préparations contenant de la difénoxine)
-
-7611746031000
+7611746135005
 
 6
+
+d
 
 812.121.2
 
@@ -608,15 +674,20 @@ Désignation
 
 EAN-A
 
+difénoxine (sous réserve des dispositions applicables
+aux préparations contenant de la difénoxine)
+
+7611746031000
 c
 
 Les préparations qui contiennent de la difénoxine sont
-soustraites partiellement au contrôle lorsqu’elles contiennent, par unité d’administration, au plus 0,5 % de
-difénoxine calculée en base et une quantité de sulfate
+soustraites partiellement au contrôle lorsqu’elles
+contiennent, par unité d’administration, au plus 0,5 mg
+de difénoxine calculée en base et une quantité de sulfate
 d’atropine égale à 5 % au minimum de la quantité de
-difénoxine. L’Institut attribue à ces préparations l’une des
-catégories de remise au public (voir art. 22 de l’O du
-17 oct. 2001 sur les médicaments).
+difénoxine. L’institut attribue à ces préparations
+l’une des catégories de remise au public (voir art. 22 de
+l’O du 17 oct. 2001 sur les médicaments).
 dihydrocodéine (sous réserve des dispositions applicables aux préparations contenant de la dihydrocodéine)
 
 appendices
@@ -626,12 +697,12 @@ c
 
 Les préparations qui contiennent de la dihydrocodéine
 sont soustraites partiellement au contrôle lorsqu’elles
-contiennent un ou plusieurs autres composants (substances
-actives ou excipients) et que la quantité de dihydrocodéine, calculée en base, n’excède pas 100 mg par unité de
-prise ou que la concentration n’excède pas 2,5 % dans les
-préparations de forme non divisée. L’Institut attribue à
-ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+contiennent un ou plusieurs autres composants (substances actives ou excipients) et que la quantité de dihydrocodéine, calculée en base, n’excède pas 100 mg par
+unité de prise ou que la concentration n’excède pas
+2,5 % dans les préparations de forme non divisée.
+L’institut attribue à ces préparations l’une des catégories
+de remise au public (voir art. 22 de l’O du 17 oct. 2001
+sur les médicaments).
 dihydrocodéinone voir sous hydrocodone
 dihydroetorphine
 
@@ -652,44 +723,55 @@ dimépheptanol
 
 2,5-diméthoxyamphétamine (DMA)
 
-7611746136002 d
+7611746136002
+
+d
 
 2,5-diméthoxy-4-éthylamphétamine
 (DOET) [(±)-isomère]
 
-7611746138006 d
+7611746138006
+
+d
 
 2,5-diméthoxy-4-iodo-phenéthylamine (2C-I)
 
-7611746137023 d
+7611746137023
+
+d
 
 2,5-diméthoxy-4-méthylamphétamine
 (DOM, STP) [(±)-isomère]
 
-7611746133001 d
+7611746133001
+
+d
 
 2,5-diméthoxy-4-(n)-propylthiophenéthylamine
 (2C-T-7)
 
-7611746138013 d
+7611746138013
+
+d
 
 6-diméthylamino-4,4-diphényl-3-heptanone
 voir sous méthadone
-3-(2-diméthylaminoéthyl)-indole voir sous N,Ndiméthyltryptamine
-
-d
 
 7
 
 812.121.2
 
-Substances thérapeutiques
-
 Désignation
+
+Substances thérapeutiques
 
 EAN-A
 
 appendices
+
+3-(2-diméthylaminoéthyl)-indole voir sous N,Ndiméthyltryptamine
+
+d
 
 3-(2-diméthylaminoéthyl)-indol-4-ol
 voir sous psilocine
@@ -703,7 +785,7 @@ d
 
 diméthylheptyltétrahydrocannabinol (DMHP)
 
-7611746141006 d
+7611746141006
 
 diméthylthiambutène
 
@@ -711,7 +793,7 @@ diméthylthiambutène
 
 N,N-diméthyltryptamine (DMT)
 
-7611746297000 d
+7611746297000
 
 dioxaphétylbutyrate
 
@@ -719,7 +801,7 @@ dioxaphétylbutyrate
 
 diphénoxylate
 
-7611746038009 b
+7611746038009
 
 dipipanone
 
@@ -727,6 +809,9 @@ dipipanone
 
 DMA voir sous 2,5-diméthoxyamphétamine
 
+d
+d
+b
 d
 
 DMHP voir sous diméthylheptyltétrahydrocannabinol
@@ -767,34 +852,40 @@ d
 
 estazolam
 
-7611746182009 b
+7611746182009
+
+b
 
 éthchlorvynol
 
-7611746183006 b
+7611746183006
+
+b
 
 éthinamate
 
-7611746184003 b
+7611746184003
+
+b
 
 N-éthylamphétamine voir sous étilamfétamine
 éthyl-loflazépate
-N-éthyl-MDA voir sous N-éthyl-3,4méthylènedioxyamphétamine
 
 b
-7611746185000 b
-d
+7611746185000
 
+N-éthyl-MDA voir sous N-éthyl-3,4méthylènedioxyamphétamine
 N-éthyl-3,4-méthylènedioxyamphétamine (MDE,
 MDEA) [(±)-isomère]
 
-7611746132004 d
-
-alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine (MBDB)
-
-7611746976806 d
-
 8
+
+b
+d
+
+7611746132004
+
+d
 
 812.121.2
 
@@ -804,39 +895,55 @@ Désignation
 
 EAN-A
 
+alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine (MBDB)
+
+7611746976806
+
 éthylméthylthiambutène
 
 7611746042006
 
+éthylmorphine (sous réserve des dispositions applicables aux préparations contenant de l’éthylmorphine)
+
+7611746043003
+
 appendices
 
-éthylmorphine (sous réserve des dispositions applicables 7611746043003
-aux préparations contenant de l’éthylmorphine)
+d
+
+Les préparations qui contiennent de l’éthylmorphine
+sont soustraites partiellement au contrôle lorsqu’elles
+contiennent un ou plusieurs autres composants (substances actives ou excipients) et que la quantité
+d’éthylmorphine, calculée en base, n’excède pas 100 mg
+par unité de prise ou que la concentration n’excède pas
+2,5 % dans les préparations de forme non divisée.
+L’institut attribue à ces préparations l’une des catégories
+de remise au public (voir art. 22 de l’O du 17 oct. 2001
+sur les médicaments).
+
 c
 
-Les préparations qui contiennent de l’éthylmorphine sont
-soustraites partiellement au contrôle lorsqu’elles contiennent un ou plusieurs autres composants (substances actives
-ou excipients) et que la quantité d’éthylmorphine, calculée
-en base, n’excède pas 100 mg par unité de prise ou que la
-concentration n’excède pas 2,5 % dans les préparations
-de forme non divisée. L’Institut attribue à ces préparations
-l’une des catégories de remise au public (voir art. 22 de
-l’O du 17 oct. 2001 sur les médicaments).
 N-éthyl-1-phényl-cyclohexylamine voir sous éticyclidine
 
 d
 
 4-éthylthio-2,5-diméthoxyphenéthylamine (2C-T-2)
 
-7611746137016 d
+7611746137016
+
+d
 
 éticyclidine (PCE)
 
-7611746140009 d
+7611746140009
+
+d
 
 etilamfétamine [(+)-isomère]
 
-7611746186007 b
+7611746186007
+
+b
 
 étonitazène
 
@@ -852,11 +959,15 @@ etilamfétamine [(+)-isomère]
 
 étryptamine
 
-7611746227007 d
+7611746227007
+
+d
 
 fencamfamine
 
-7611746187004 b
+7611746187004
+
+b
 
 fénétylline
 
@@ -864,7 +975,7 @@ fénétylline
 
 fenproporex
 
-7611746188001 b
+7611746188001
 
 fentanyl
 
@@ -872,11 +983,15 @@ fentanyl
 
 fludiazépam
 
-7611746189008 b
+7611746189008
+
+b
 
 flunitrazépam
 
-7611746190004 b
+7611746190004
+
+b
 
 p-fluorofentanyl
 
@@ -884,30 +999,28 @@ p-fluorofentanyl
 
 flurazépam
 
-7611746191001 b
+7611746191001
 
 furéthidine
 
 7611746049005
 
+b
+
+b
+
 GHB voir sous acide 4-hydroxybutyrique
 glutéthimide
 
-7611746192008 b
+7611746192008
+
+b
 
 halazépam
 
-7611746193005 b
+7611746193005
 
-haloxazolam
-
-7611746194002 b
-
-haschich voir sous chanvre, résine
-héroïne (diacétylmorphine/diamorphine)
-
-d
-7611746050001 d
+b
 9
 
 812.121.2
@@ -917,6 +1030,19 @@ Substances thérapeutiques
 Désignation
 
 EAN-A
+
+haloxazolam
+
+7611746194002
+
+haschich voir sous chanvre, résine
+
+b
+d
+
+héroïne (diacétylmorphine/diamorphine)
+
+7611746050001
 
 hydrocodone
 
@@ -930,11 +1056,13 @@ hydromorphone
 
 7611746053002
 
-1-hydroxy-3-(1,2-diméthylheptyl)-7,8,9,10-tétrahydro6,6,9-triméthyl-6H-dibenzo[b,d]pyranne voir sous
-diméthylheptyltétrahydrocannabinol
+1-hydroxy-3-(1,2-diméthylheptyl)-7,8,9,10tétrahydro-6,6,9-triméthyl-6H-dibenzo[b,d]pyranne
+voir sous diméthylheptyltétrahydrocannabinol
 beta-hydroxyfentanyl
 
 appendices
+
+d
 
 d
 
@@ -951,7 +1079,9 @@ d
 N-hydroxy-3,4-méthylènedioxyamphétamine
 (N-hydroxy-MDA)
 
-7611746142003 d
+7611746142003
+
+d
 
 beta-hydroxy-3-méthylfentanyl
 
@@ -963,7 +1093,7 @@ hydroxypéthidine
 
 ibogaine
 
-7611746235002 d
+7611746235002
 
 isométhadone
 
@@ -971,13 +1101,18 @@ isométhadone
 
 kétazolam
 
-7611746195009 b
+7611746195009
+
+b
+
+7611746196006
+
+b
+
+d
 
 LAAM voir sous lévacétylméthadol
 léfétamine (SPA)
-
-7611746196006 b
-
 lévacétylméthadol [(-)-isomère] (LAAM)
 
 7611746236009
@@ -995,6 +1130,8 @@ lévométhadone
 7611746979845
 
 lévométhorphane
+Le dextrométhorphane n’est pas soumis
+au contrôle
 
 7611746059004
 
@@ -1007,30 +1144,17 @@ lévophénacylmorphane
 7611746061007
 
 lévorphanol
+Le dextrorphan n’est pas soumis au contrôle
 
 7611746062004
 
 loflazépate d’éthyle
 
-7611746185000 b
-
-lophophora williamsii voir sous peyotl
-
-d
-
-loprazolam
-
-7611746198000 b
-
-lorazépam
-
-7611746228004 b
-
-lormétazépam
-
-7611746200000 b
+7611746185000
 
 10
+
+b
 
 812.121.2
 
@@ -1040,7 +1164,29 @@ Désignation
 
 EAN-A
 
+lophophora williamsii voir sous peyotl
+
 appendices
+
+d
+
+loprazolam
+
+7611746198000
+
+b
+
+lorazépam
+
+7611746228004
+
+b
+
+lormétazépam
+
+7611746200000
+
+b
 
 LSD voir sous diéthylamide de l’acide lysergique
 
@@ -1051,10 +1197,14 @@ LSD-25 voir sous diéthylamide de l’acide lysergique
 d
 
 lysergide voir sous diéthylamide de l’acide lysergique
-mazindol
 
 d
-7611746201007 b
+
+mazindol
+
+7611746201007
+
+b
 
 MBDB voir sous alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine
 
@@ -1064,7 +1214,7 @@ MDA voir sous 3,4-méthylènedioxyamphétamine
 
 d
 
-MDE voir sous N-éthyl-3,4-méthylènedioxyamphétamine
+MDE voir sous N-éthyl-3,4méthylènedioxyamphétamine
 
 d
 
@@ -1082,30 +1232,41 @@ mécloqualone
 
 médazépam
 
-7611746202004 b
+7611746202004
+
+b
 
 méfénorex [(±)-isomère]
 
-7611746203001 b
+7611746203001
+
+b
 
 méprobamate
 
-7611746204008 b
+7611746204008
+
+b
 
 mescaline
 
-7611746144007 d
+7611746144007
+
+d
 
 mésocarbe
 
-7611746229001 b
+7611746229001
+
+b
 
 métamfétamine voir sous méthamphétamine
 métazocine
 
 7611746063001
 
-méthadone [(±)-isomère]
+méthadol voir sous dimépheptanol
+méthadone [()-isomère]
 
 7611746064008
 
@@ -1113,7 +1274,7 @@ méthadone, intermédiaire de la
 
 7611746064008
 
-méthamphétamine [(±)-isomère]
+méthamphétamine [()-isomère]
 
 7611746121008
 
@@ -1123,30 +1284,13 @@ méthaqualone
 
 méthcathinone (éphédrone) [(±-isomère)
 
-7611746331001 d
+7611746331001
 
 para-méthoxyamphétamine voir sous paraméthoxyamphétamine (PMA)
 
 d
-
-5-méthoxy-3,4-méthylènedioxyamphétamine (MMDA)
-
-7611746145004 d
-
-2-(méthylamino)-1-phénylpropan-1-on voir sous
-méthcathinone
-4-méthylaminorex
-
-d
-7611746999379 d
-
-N-méthyl-1-(1,3-benzodioxol-5-yle)-2-butylamine
-voir sous alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine
-méthyldésorphine
-
 d
 
-7611746066002
 11
 
 812.121.2
@@ -1157,19 +1301,49 @@ Désignation
 
 EAN-A
 
+5-méthoxy-3,4-méthylènedioxyamphétamine
+(MMDA)
+
+7611746145004
+
+2-(méthylamino)-1-phénylpropan-1-on voir sous
+méthcathinone
+4-méthylaminorex
+
+appendices
+
+d
+d
+
+7611746999379
+
+N-méthyl-1-(1,3-benzodioxol-5-yle)-2-butylamine
+voir sous alpha-éthyl-N-méthyl-3,4méthylènedioxyamphétamine
+
+d
+d
+
+méthyldésorphine
+
+7611746066002
+
 méthyldihydromorphine
 
 7611746067009
 
 3,4-méthylènedioxyamphétamine
-(MDA) [(±)-isomère]
+(MDA) [()-isomère]
 
-7611746459002 d
+7611746459002
+
+d
 
 3,4-méthylènedioxyméthamphétamine (MDMA)
-[(±)-isomère]
+[()-isomère]
 
-7611746148005 d
+7611746148005
+
+d
 
 3-méthylfentanyl
 
@@ -1185,7 +1359,7 @@ méthylphénidate
 
 méthylphénobarbital
 
-7611746199007 b
+7611746199007
 
 1-méthyl-4-phényl-4-propionoxypipéridine (MPPP)
 
@@ -1193,7 +1367,7 @@ méthylphénobarbital
 
 4-méthylthioamphétamine (4-MTA)
 
-7611746354000 d
+7611746354000
 
 alpha-méthylthiofentanyl
 
@@ -1205,7 +1379,7 @@ alpha-méthylthiofentanyl
 
 méthyprylone
 
-7611746206002 b
+7611746206002
 
 métopon
 
@@ -1213,16 +1387,9 @@ métopon
 
 midazolam
 
-7611746207009 b
+7611746207009
 
 MMDA voir sous 5-méthoxy-3,4méthylènedioxyamphétamine
-
-appendices
-
-d
-
-moramide, intermédiaire du
-
 7611746076001
 
 morphéridine
@@ -1242,8 +1409,31 @@ morphine-N-oxide
 
 7611746080008
 
+12
+
+d
+
+b
+b
+d
+
+moramide, intermédiaire du
+
 MPPP voir sous 1-méthyl-4-phényl-4propionoxypipéridine
+
+b
+
+812.121.2
+
+Stupéfiants - O de Swissmedic
+
+Désignation
+
+EAN-A
+
 4-MTA voir sous 4-méthylthioamphétamine
+
+appendices
 
 d
 
@@ -1265,23 +1455,15 @@ nicomorphine
 
 nimétazépam
 
-7611746208006 b
+7611746208006
+
+b
 
 nitrazépam
 
-7611746209003 b
+7611746209003
 
-12
-
-812.121.2
-
-Stupéfiants - O de Swissmedic
-
-Désignation
-
-EAN-A
-
-appendices
+b
 
 noracyméthadol
 
@@ -1293,7 +1475,7 @@ norcodéine
 
 nordazépam
 
-7611746210009 b
+7611746210009
 
 norlévorphanol
 
@@ -1313,12 +1495,16 @@ norpipanone
 
 (±)-norpseudoéphédrine
 
-7611746173014 b
+7611746173014
 
 (+)-norpseudoéphédrine voir sous cathine
 opial (alcaloïdes de l’opium)
 
 b
+
+b
+b
+
 7611746997931
 
 opii crocata tinctura 1 % morphine voir sous opium,
@@ -1329,27 +1515,38 @@ opii pulvis normatus 10 % morphine voir sous opium,
 poudre standardisée 10 % morphine
 opii tinctura normata 1 % morphine voir sous opium,
 teinture standardisée 1 % morphine
-opium à fumer et les déchets provenant de sa
-fabrication ou de son utilisation
+opium à fumer et les déchets provenant
+de sa fabrication ou de son utilisation
 
-7611746131007 d
+7611746131007
 
-opium/opium brut (sous réserve des dispositions
-applicables aux préparations contenant de l’opium)
+d
 
-7611746160007
+opium/opium brut (sous réserve des dispositions appli- 7611746160007
+cables aux préparations contenant de l’opium)
+Les préparations qui contiennent de l’opium sont soustraites partiellement au contrôle lorsqu’elles contiennent
+au maximum 0,2 % de morphine calculée en base ainsi
+qu’un ou plusieurs autres composants (substances actives ou excipients), de telle sorte que la morphine ne
+puisse pas être extraite dans une proportion qui constituerait un danger pour la santé publique ou par des
+
 c
 
-Les préparations qui contiennent de l’opium sont soustraites partiellement au contrôle lorsqu’elles contiennent au
-maximum 0,2 % de morphine calculée en base ainsi qu’un
-ou plusieurs autres composants (substances actives ou
-excipients), de telle sorte que la morphine ne puisse pas
-être extraite dans une proportion qui constituerait un
-danger pour la santé publique ou par des moyens aisément
-mis en oeuvre, et que ses préparations ne puissent non plus
-être utilisées dans une telle proportion. L’Institut attribue à
-ces préparations l’une des catégories de remise au public
-(voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
+13
+
+812.121.2
+
+Désignation
+
+Substances thérapeutiques
+
+EAN-A
+
+appendices
+
+moyens aisément mis en oeuvre, et que ses préparations
+ne puissent non plus être utilisées dans une telle proportion. L’institut attribue à ces préparations l’une des
+catégories de remise au public (voir art. 22 de l’O du
+17 oct. 2001 sur les médicaments).
 opium, extrait sec 20 % morphine
 
 7611746157908
@@ -1365,23 +1562,22 @@ opium, teinture safranée 1 % morphine
 opium, teinture standardisée 1 % morphine
 
 7611746158905
-13
 
-812.121.2
+oripavine
 
-Substances thérapeutiques
-
-Désignation
-
-EAN-A
+7611123456789
 
 oxazépam
 
-7611746211006 b
+7611746211006
+
+b
 
 oxazolam
 
-7611746212003 b
+7611746212003
+
+b
 
 oxycodone
 
@@ -1395,14 +1591,14 @@ paille de pavot selon l’art. 1, al. 2, let. a, ch. 2, de la loi
 
 7611746074007
 
-appendices
-
-7611746075004
 paille de pavot, concentré de
 Le concentré de paille de pavot est le produit obtenu
 lorsque la paille de pavot a subi un traitement en vue de
 la concentration de ses alcaloïdes, lorsque cette matière
 est mise dans le commerce.
+
+7611746075004
+
 panaeolus voir sous champignons hallucinogènes
 
 d
@@ -1410,17 +1606,24 @@ d
 para-fluorofentanyl voir sous p-fluorofentanyl
 parahexyl (synhexyl)
 
-7611746149002 d
+7611746149002
+
+d
 
 paraméthoxyamphétamine (PMA)
 
-7611746150008 d
+7611746150008
+
+d
 
 paraméthoxyméthamphétamine (PMMA)
 
-7611746150015 d
+7611746150015
 
-para-méthoxyméthamphétamine voir sous paraméthoxyméthamphétamine (PMMA)
+d
+
+para-méthoxyméthamphétamine voir sous
+paraméthoxyméthamphétamine (PMMA)
 
 d
 
@@ -1435,20 +1638,32 @@ d
 
 pémoline
 
-7611746123002 b
+7611746123002
 
-pentazocine [(±)-isomère; cis]
+pentazocine [()-isomère; cis]
 
 7611746094005
 
 pentobarbital
 
-7611746213000 b
+7611746213000
 
 PEPAP voir sous 1-(2-phénéthyl)-4-phényl-4acétoxypipéridine
 péthidine
+14
 
 7611746095002
+
+b
+b
+
+812.121.2
+
+Stupéfiants - O de Swissmedic
+
+Désignation
+
+EAN-A
 
 péthidine, produit intermédiaire A
 
@@ -1464,7 +1679,7 @@ péthidine, produit intermédiaire C
 
 peyotl (lophophora williamsii)
 
-7611746371007 d
+7611746371007
 
 phénadoxone
 
@@ -1478,38 +1693,39 @@ phénazocine
 
 7611746099000
 
+appendices
+
+d
+
 phencyclidine (PCP)
 
 7611746124009
 
-14
-
-812.121.2
-
-Stupéfiants - O de Swissmedic
-
-Désignation
-
-EAN-A
-
-appendices
-
 phendimétrazine [(±)-isomère; trans]
 
-7611746205012 b
+7611746205012
 
-1-(2-phénéthyl)-4-phényl-4-acétoxypipéridine (PEPAP) 7611746100003
+1-(2-phénéthyl)-4-phényl-4-acétoxypipéridine
+(PEPAP)
+
+7611746100003
+
 phenmétrazine
 
 7611746125006
 
 phénobarbital
 
-7611746214007 b
+7611746214007
 
-phénobarbital (-)-propylhéxédrine (1:1) (barbéxaclone)
+b
 
-7611746168010 b
+phénobarbital (-)-propylhéxédrine (1:1)
+(barbéxaclone)
+
+7611746168010
+
+b
 
 phénomorphane
 
@@ -1521,23 +1737,27 @@ phénopéridine
 
 phentermine
 
-7611746215004 b
+7611746215004
 
 1-(1-phényl-cyclohexyl)-pyrrolidine
 voir sous rolicyclidine
+pholcodine (sous réserve des dispositions applicables
+aux préparations contenant de la pholcodine)
 
+b
+
+b
 d
 
-pholcodine (sous réserve des dispositions applicables aux 7611746103004
-préparations contenant de la pholcodine)
+7611746103004
+
 Les préparations qui contiennent de la pholcodine sont
-soustraites partiellement au contrôle lorsqu’elles contiennent un ou plusieurs autres composants (substances actives
-ou excipients) et que la quantité de pholcodine, calculée en
-base, n’excède pas 100 mg par unité de prise ou que la
-concentration n’excède pas 2,5 % dans les préparations de
-forme non divisée. L’Institut attribue à ces préparations
-l’une des catégories de remise au public (voir art. 22 de
-l’O du 17 oct. 2001 sur les médicaments).
+soustraites partiellement au contrôle lorsqu’elles
+contiennent un ou plusieurs autres composants (substances actives ou excipients) et que la quantité de pholcodine, calculée en base, n’excède pas 100 mg par unité de
+prise ou que la concentration n’excède pas 2,5 % dans
+les préparations de forme non divisée. L’institut attribue
+à ces préparations l’une des catégories de remise au
+public (voir art. 22 de l’O du 17 oct. 2001 sur les médicaments).
 
 c
 
@@ -1551,15 +1771,30 @@ piminodine
 
 pinazépam
 
-7611746216001 b
+7611746216001
+
+b
 
 pipradol
 
-7611746217008 b
+7611746217008
+
+b
+15
+
+812.121.2
+
+Substances thérapeutiques
+
+Désignation
+
+EAN-A
 
 piritramide
 
 7611746105008
+
+appendices
 
 PMA voir sous paraméthoxyamphétamine
 
@@ -1571,7 +1806,7 @@ d
 
 prazépam
 
-7611746218005 b
+7611746218005
 
 proheptazine
 
@@ -1587,42 +1822,41 @@ propiram
 
 psilocine
 
-7611746151005 d
+7611746151005
 
 psilocybe voir sous champignons hallucinogènes
 psilocybine
 
+b
+
 d
-7611746152002 d
-15
+d
 
-812.121.2
-
-Substances thérapeutiques
-
-Désignation
-
-EAN-A
+7611746152002
 
 pyrahexyl voir sous parahexyl
 
-appendices
-
+d
 d
 
 pyrovalérone
 
-7611746219002 b
+7611746219002
 
 racéméthorphane
+Le dextrométhorphane n’est pas soumis
+au contrôle
 
 7611746109006
+
+b
 
 racémoramide
 
 7611746110002
 
 racémorphane
+Le dextrorphan n’est pas soumis au contrôle
 
 7611746111009
 
@@ -1632,19 +1866,33 @@ rémifentanil
 
 rolicyclidine (PHP, PCPY)
 
-7611746153009 d
+7611746153009
+
+d
+
+salvia divinorum (sauge divinatoire)
+
+7611123456789
+
+d
 
 san pedro (trichocereus pachanoi)
 
-7611746372004 d
+7611746372004
+
+d
 
 secbutabarbital
 
-7611746231004 b
+7611746231004
+
+b
 
 sécobarbital
 
-7611746128137 b
+7611746128137
+
+b
 
 SPA voir sous léfétamine
 
@@ -1655,11 +1903,9 @@ STP (DOM) voir sous 2,5-diméthoxy-4méthylamphétamine
 d
 
 stropharia voir sous champignons hallucinogènes
-
-d
-
 sufentanil
 
+d
 7611746112006
 
 synhexyl voir sous parahexyl
@@ -1667,36 +1913,57 @@ synhexyl voir sous parahexyl
 d
 
 TCP voir sous ténocyclidine
+
+d
+
 témazépam
-
-d
-7611746220008 b
-
 ténamfétamine voir sous 3,4méthylènedioxyamphétamine
+16
 
+7611746220008
+
+b
 d
+
+812.121.2
+
+Stupéfiants - O de Swissmedic
+
+Désignation
+
+EAN-A
 
 ténocyclidine (TCP)
 
-7611746154006 d
+7611746154006
+
+appendices
+
+d
 
 tétrabamate
 
-7611746998358 b
+7611746998358
+
+b
 
 (-)-trans-delta-9-tétrahydrocannabinol (dronabinol,
-[-]trans-Δ9-THC)
+[-]trans-9-THC)
 
-7611746155010 d
+7611746155010
 
-tétrahydrocannabinol (THC) tous les isomères et leurs
-variantes stéréochimiques sauf (-)-trans-Δ9-THC
+d
 
-7611746155003 d
+tétrahydrocannabinol (THC) tous les isomères et leurs 7611746155003
+variantes stéréochimiques sauf (-)-trans-9-THC
+
+d
 
 tétrazépam
 
-7611746221005 b
+7611746221005
+
+b
 
 thébacone
 
@@ -1719,32 +1986,21 @@ tilidine [(±)-isomère; trans]
 
 7611746116004
 
-16
-
-812.121.2
-
-Stupéfiants - O de Swissmedic
-
-Désignation
-
-EAN-A
-
-appendices
-
 TMA voir sous 3,4,5-triméthoxyamphétamine
 
 d
 
-voir sous 2,4,5-triméthoxyamphétamine
+TMA-2 voir sous 2,4,5-triméthoxyamphétamine
 
 d
 
 triazolam
 
-7611746222002 b
+7611746222002
 
 trichocereus pachanoi voir sous san pedro
 
+b
 d
 
 trimépéridine
@@ -1753,11 +2009,15 @@ trimépéridine
 
 2,4,5-triméthoxyamphétamine (TMA-2)
 
-7611746136019 d
+7611746136019
+
+d
 
 3,4,5-triméthoxyamphétamine (TMA)
 
-7611746156000 d
+7611746156000
+
+d
 
 1-(3,4,5-triméthoxyphényl)-2-aminoéthane
 voir sous mescaline
@@ -1766,7 +2026,7 @@ d
 
 vinylbital
 
-7611746223009 b
+7611746223009
 
 zipéprol
 
@@ -1774,7 +2034,10 @@ zipéprol
 
 zolpidem
 
-7611746360001 b
+7611746360001
+
+b
+b
 
 17
 
@@ -1853,7 +2116,7 @@ midazolam
 nimétazépam
 nitrazépam
 nordazépam
-(±)-norpseudoéphédrine
+()-norpseudoéphédrine
 (+)-norpseudoéphédrine voir sous cathine
 oxazépam
 oxazolam
@@ -1988,8 +2251,8 @@ diamorphine voir sous héroïne
 
 16
 
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 22 sept. 2005, en vigueur
-depuis le 1er janv. 2006 (RO 2005 4961).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 12 mars 2010, en vigueur
+depuis le 1er mai 2010 (RO 2010 1273).
 
 23
 
@@ -1997,7 +2260,7 @@ depuis le 1er janv. 2006 (RO 2005 4961).
 
 Substances thérapeutiques
 
-didéhydro-9,10-N,N-diéthyl-méthyl-6-ergoline-carboxamide-8β
+didéhydro-9,10-N,N-diéthyl-méthyl-6-ergoline-carboxamide-8
 voir sous diéthylamide de l’acide lysergique
 diéthylamide de l’acide lysergique (LSD-25)
 3-(2-diéthylaminoéthyl)-indole voir sous N,N-diéthyltryptamine
@@ -2061,8 +2324,8 @@ para-méthoxyamphétamine voir sous paraméthoxyamphétamine (PMA)
 4-méthylaminorex
 N-méthyl-1-(1,3-benzodioxol-5-yle)-2-butylamine
 voir sous alpha-éthyl-N-méthyl-3,4-méthylènedioxyamphétamine
-3,4-méthylènedioxyamphétamine (MDA) [(±)-isomère]
-3,4-méthylènedioxyméthamphétamine (MDMA) [(±)-isomère]
+3,4-méthylènedioxyamphétamine (MDA) [()-isomère]
+3,4-méthylènedioxyméthamphétamine (MDMA) [()-isomère]
 4-méthylthioamphétamine (4-MTA)
 MMDA voir sous 5-méthoxy-3,4-méthylènedioxyamphétamine
 4-MTA voir sous 4-méthylthioamphétamine
@@ -2092,6 +2355,7 @@ psilocybe voir sous champignons hallucinogènes
 psilocybine
 pyrahexyl voir sous parahexyl
 rolicyclidine (PHP, PCPY)
+salvia divinorum (sauge divinatoire)
 san pedro (trichocereus pachanoi)
 STP (DOM) voir sous 2,5-diméthoxy-4-méthylamphétamine
 stropharia voir sous champignons hallucinogènes
@@ -2099,12 +2363,12 @@ synhexyl voir sous parahexyl
 TCP voir sous ténocyclidine
 ténamfétamine voir sous 3,4-méthylènedioxyamphétamine
 ténocyclidine (TCP)
-(-)-trans-delta-9-tétrahydrocannabinol (dronabinol, [-]trans-Δ9-THC)
+(-)-trans-delta-9-tétrahydrocannabinol (dronabinol, [-]trans-9-THC)
 tétrahydrocannabinol (THC) tous les isomères et leurs variantes stéréochimiques
-sauf (-)-trans-Δ9-THC
+sauf (-)-trans-9-THC
 1-[1-(2-thiényl)-cyclohexyl]-pipéridine voir sous ténocyclidine
 TMA voir sous 3,4,5-triméthoxyamphétamine
-voir sous 2,4,5-triméthoxyamphétamine
+TMA-2 voir sous 2,4,5-triméthoxyamphétamine
 trichocereus pachanoi voir sous san pedro
 2,4,5-triméthoxyamphétamine (TMA-2)
 3,4,5-triméthoxyamphétamine (TMA)
