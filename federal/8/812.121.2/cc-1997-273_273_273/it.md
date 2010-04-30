@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/273_273_273"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 12 dicembre 1996 sugli stupefacenti e le sostanze psicotrope (Ordinanza di Swissmedic sugli stupefacenti, OStup-Swissmedic)"
 short: "OStup-Swissmedic"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20060101-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/273_273_273/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-273_273_273-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e le sostanze psicotrope
 812.121.2
 
 (Ordinanza di Swissmedic sugli stupefacenti, OStup-Swissmedic)1
-del 12 dicembre 1996 (Stato 15 novembre 2005)
+del 12 dicembre 1996 (Stato 1° maggio 2010)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),2
 visto l’articolo 3 lettere a – e dell’ordinanza del 29 maggio 19963 sugli stupefacenti
@@ -60,16 +60,16 @@ getta al controllo, il numero EAN-A di tale sostanza corrisponde sempre alla qua
 
 RU 1997 273
 1
-Nuovo tit. giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3146).
+Nuovo tit. giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore dal
+1° gen. 2002 (RU 2001 3146).
 2
-Nuovo testo giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3146).
+Nuovo testo giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore dal
+1° gen. 2002 (RU 2001 3146).
 3
 RS 812.121.1
 4
-Nuovo testo giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3146).
+Nuovo testo giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore dal
+1° gen. 2002 (RU 2001 3146).
 5
 RS 812.121
 
@@ -133,16 +133,16 @@ La presente ordinanza entra in vigore il 1° febbraio 1997.
 
 2
 
-RS 812.121.1
-RS 812.121.1
-RS 812.121.1
-Nuova espressione giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal
-1° gen. 2002 (RU 2001 3146).
+RS 812.121
+RS 812.121
+RS 812.121
+Nuova espressione giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore
+dal 1° gen. 2002 (RU 2001 3146).
 [RU 1985 195, 1986 681, 1988 1719, 1989 1546, 1990 763, 1992 1236]
 
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Appendice a11
 (art. 1)
@@ -156,11 +156,11 @@ acetildiidrocodeina
 
 7611746001003
 
-acetilmetadolo [(±)-isomero]
+acetilmetadolo [()-isomero]
 
 7611746002000
 
-acetil-α-metilfentanil
+acetil--metilfentanil
 
 7611746240006
 
@@ -172,7 +172,7 @@ acido 4-idrossibutirrico
 
 7611746400004
 
-acido lisergico, dietilamide dell’ vedere dietilamide
+acido lisergico, dietilamide dell’vedere dietilamide
 dell’acido lisergico (LSD-25)
 
 Appendice
@@ -181,7 +181,7 @@ d
 
 alazepam
 
-7611746193005 b
+7611746193005
 
 alfacetilmetadolo [(+)-isomero]
 
@@ -195,9 +195,11 @@ alfametadolo
 
 7611746007005
 
+b
+
 alfametilacetilfentanil
-vedere sotto acetil-α-metilfentanil
-alfaprodina [(±)-isomero; cis]
+vedere sotto acetil--metilfentanil
+alfaprodina [()-isomero; cis]
 
 7611746008002
 
@@ -211,21 +213,29 @@ allilprodina
 
 allobarbitale
 
-7611746164005 b
+7611746164005
+
+b
 
 aloxazolam
 
-7611746194002 b
+7611746194002
+
+b
 
 alprazolam
 
-7611746165002 b
+7611746165002
+
+b
 
 amfepramone
 
-7611746167006 b
+7611746167006
 
-amfetamina [(±)-isomero]
+b
+
+amfetamina [()-isomero]
 
 7611746118008
 
@@ -233,12 +243,13 @@ amineptina
 
 7611746250005
 
-2-amino-1-(2,5-dimetossi-4-metil)-fenilpropano vedere
-sotto 2,5-dimetossi-4-metilamfetamina
+2-amino-1-(2,5-dimetossi-4-metil)-fenilpropano
+vedere sotto 2,5-dimetossi-4-metilamfetamina
 
 d
 
-cis-2-amino-4-metilfenil-2-oxazolina vedere sotto 4metilaminorex
+cis-2-amino-4-metilfenil-2-oxazolina vedere sotto
+4-metilaminorex
 
 d
 
@@ -246,34 +257,36 @@ d
 
 d
 
+3-(2-aminobutil)-indolo vedere sotto etriptamina
+
+d
+
 11
 
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 set. 2005, in vigore dal
-1° gen. 2006 (RU 2005 4961).
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 12 mar. 2010, in vigore dal
+1° mag. 2010 (RU 2010 1273).
 
 3
 
 812.121.2
 
-Designazione degli stupefacenti
-
 Sostanze terapeutiche
+
+Designazione degli stupefacenti
 
 EAN-A
 
-3-(2-aminobutil)-indolo vedere sotto etriptamina
-
-Appendice
-
-d
-
 aminorex
 
-7611746225003 b
+7611746225003
+
+b
 
 amobarbitale
 
-7611746166009 b
+7611746166009
+
+b
 
 anileridina
 
@@ -282,11 +295,13 @@ anileridina
 barbexaclone vedere sotto fenobarbitale
 (-)-propilesdrina (1:1)
 
+Appendice
+
 b
 
 barbitale
 
-7611746168003 b
+7611746168003
 
 benzetidina
 
@@ -294,11 +309,15 @@ benzetidina
 
 benzfetamina
 
-7611746169000 b
+7611746169000
 
 benzilmorfina
 
 7611746011002
+
+benzilpiperazina
+
+7611123456789
 
 betacetilmetadolo
 
@@ -322,22 +341,35 @@ bezitramide
 
 brolamfetamina
 vedere sotto 4-brom-2,5-dimetossiamfetamina
-bromazepam
+
+b
+b
 
 d
-7611746170006 b
 
-4-brom-2,5-dimetossiamfetamina (DOB) [(±)-isomero]
+bromazepam
 
-7611746137009 d
+7611746170006
+
+b
+
+4-brom-2,5-dimetossiamfetamina (DOB) [()isomero]
+
+7611746137009
+
+d
 
 4-brom-2,5-dimetossifeniletilamina (2C-B)
 
-7611746350002 d
+7611746350002
+
+d
 
 brotizolam
 
-7611746226000 b
+7611746226000
+
+b
 
 buprenorfina
 
@@ -345,61 +377,82 @@ buprenorfina
 
 butalbitale
 
-7611746171003 b
+7611746171003
+
+b
 
 butobarbitale
 
-7611746239000 b
+7611746239000
+
+b
 
 camazepam
 
-7611746172000 b
+7611746172000
+
+b
 
 canapa per estrarne stupefacenti
 
-7611746999522 d
-
-canapa, estratti per estrarne stupefacenti
-
-7611746999515 d
-
-canapa, olio per estrarne stupefacenti
-
-7611746999485 d
-
-canapa, resina (hashish)
-
-7611746999508 d
-
-canapa, tintura per estrarne stupefacenti
-
-7611746999492 d
-
-cannabis vedere sotto canapa
+7611746999522
 
 d
 
+canapa, estratti per estrarne stupefacenti
+
+7611746999515
+
+d
+
+canapa, olio per estrarne stupefacenti
+
+7611746999485
+
+d
+
+canapa, resina (hashish)
+
+7611746999508
+
+d
+
+canapa, tintura per estrarne stupefacenti
+
+7611746999492
+
+d
+
+7611746999270
+
+d
+
+cannabis vedere sotto canapa
 catha edulis, foglie (foglie della pianta di kath)
-
-7611746999270 d
-
-catina [(+)-norpseudoefedrina]
-
-7611746173007 b
 
 4
 
+d
+
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Designazione degli stupefacenti
 
 EAN-A
 
+catina [(+)-norpseudoefedrina]
+
+7611746173007
+
+b
+
 catinone
 
-7611746134008 d
+7611746134008
+
+d
 
 2C-B vedere sotto 4-brom-2,5-dimetossifeniletilamina
 cetobemidone
@@ -415,15 +468,21 @@ d
 
 ciclobarbitale
 
-7611746179009 b
+7611746179009
+
+b
 
 clobazam
 
-7611746175001 b
+7611746175001
+
+b
 
 clonazepam
 
-7611746176008 b
+7611746176008
+
+b
 
 clonitazene
 
@@ -431,19 +490,27 @@ clonitazene
 
 clorazepato
 
-7611746224006 b
+7611746224006
+
+b
 
 clordiazepossido
 
-7611746174004 b
+7611746174004
+
+b
 
 clotiazepam
 
-7611746177005 b
+7611746177005
+
+b
 
 cloxazolam
 
-7611746178002 b
+7611746178002
+
+b
 
 coca, estratto di
 
@@ -461,8 +528,7 @@ cocaina
 
 7611746021001
 
-codeina (riservate le disposizioni applicabili ai preparati
-contenenti codeina)
+codeina (fatte salve le disposizioni applicabili ai preparati contenenti codeina)
 
 7611746022008
 c
@@ -472,10 +538,10 @@ dalle misure di controllo quando contengono una o più
 altre componenti (principi attivi o sostanze ausiliarie) e
 quando la quantità di codeina, calcolata come base, non
 supera i 100 mg per unità di somministrazione o la
-concentrazione non è superiore al 2,5% nelle forme non
+concentrazione non è superiore al 2,5 % nelle forme non
 divise. L’Istituto attribuisce a questi preparati una delle
-categorie di vendita al pubblico (vedere art. 22
-dell’O del 17 ott. 200112 sui medicamenti).
+categorie di vendita al pubblico (vedere art. 22 dell’O
+del 17 ott. 200112 sui medicamenti).
 codeina N-ossido
 
 7611746023005
@@ -512,7 +578,7 @@ EAN-A
 
 delorazepam
 
-7611746180005 b
+7611746180005
 
 desomorfina
 
@@ -522,30 +588,29 @@ destromoramide
 
 7611746026006
 
-destropropossifene (riservate le disposizioni applicabili
-ai preparati contenenti destropropossifene)
+destropropossifene (fatte salve le disposizioni applicabili ai preparati contenenti destropropossifene)
 
 7611746027003
 
-Appendice
-
-I preparati contenenti destropropossifene sono esclusi
-parzialmente dalle misure di controllo quando sono
-destinati esclusivamente a un’applicazione per via orale e
-quando la dose, calcolata come base, non supera i
-135 mg per unità di somministrazione o quando la concentrazione non è superiore a 2,5% nei preparati non suddivisi. Non devono contenere altri stupefacenti o sostanze
-psicotrope. L’Istituto attribuisce a questi preparati una
-delle categorie di vendita al pubblico (vedere art. 22
-dell’O del 17 ott. 2001 sui medicamenti).
+b
 
 c
 
+I preparati contenenti destropropossifene sono esclusi
+parzialmente dalle misure di controllo quando sono
+destinati esclusivamente a un’applicazione per via orale
+e quando la dose, calcolata come base, non supera i
+135 mg per unità di somministrazione o quando la
+concentrazione non è superiore a 2,5 % nei preparati non
+suddivisi. Non devono contenere altri stupefacenti o
+sostanze psicotrope. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere
+art. 22 dell’O del 17 ott. 2001 sui medicamenti).
 DET vedere sotto N,N-dietiltriptamina
-
-d
-
 dexamfetamina [(+)-isomero]
 
+Appendice
+
+d
 7611746119005
 
 diacetilmorfina vedere sotto eroina
@@ -562,23 +627,27 @@ diampromide
 
 diazepam
 
-7611746181002 b
-
-dideidro-9,10-N,N-dietilmetil-6-ergolin-carbossamide8βvedere sotto dietilamide dell’acido lisergico
+7611746181002
 
 d
 
+dideidro-9,10-N,N-dietilmetil-6-ergolincarbossamide-8vedere sotto dietilamide dell’acido
+lisergico
 dietilamide dell’acido lisergico (LSD-25)
 
-7611746143000 d
+b
+
+7611746143000
+
+d
 
 3-(2-dietilaminoetil)-indolo vedere sotto
 N,N-dietiltriptamina
 
 d
 
-N,N-dietillisergamide vedere sotto dietilamide dell’acido
-lisergico
+N,N-dietillisergamide vedere sotto dietilamide
+dell’acido lisergico
 
 d
 
@@ -592,14 +661,18 @@ dietiltiambutene
 
 N,N-dietiltriptamina (DET)
 
-7611746135005 d
+7611746135005
+
+d
 
 difenoxilato
 
-7611746038009 b
+7611746038009
 
-difenossina (riservate le disposizioni applicabili ai
-preparati contenenti difenossina)
+b
+
+difenossina (fatte salve le disposizioni applicabili
+ai preparati contenenti difenossina)
 
 7611746031000
 
@@ -607,7 +680,7 @@ preparati contenenti difenossina)
 
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Designazione degli stupefacenti
 
@@ -616,12 +689,12 @@ EAN-A
 c
 
 I preparati contenenti difenossina sono esclusi parzialmente dalle misure di controllo quando contengono, per
-unità di somministrazione, al massimo il 0,5% di difenossina calcolata come base e una quantità di atropina solfato
-uguale al 5% al minimo della quantità di difenossina.
-L’Istituto attribuisce a questi preparati una delle categorie
-di vendita al pubblico (vedere art. 22 dell’O del 17 ott.
-2001 sui medicamenti).
-diidrocodeina (riservate le disposizioni applicabili ai
+unità di somministrazione, al massimo il 0,5 mg di
+difenossina calcolata come base e una quantità di atropina solfato uguale al 5 % al minimo della quantità di
+difenossina. L’Istituto attribuisce a questi preparati una
+delle categorie di vendita al pubblico (vedere art. 22
+dell’O del 17 ott. 2001 sui medicamenti).
+diidrocodeina (fatte salve le disposizioni applicabili ai
 preparati contenenti diidrocodeina)
 
 Appendice
@@ -629,14 +702,11 @@ Appendice
 7611746032007
 c
 
-I preparati contenenti diidrocodeina sono esclusi parzialmente dalle misure di controllo quando contengono una o
-più altre componenti (principi attivi o sostanze ausiliarie) e
-quando la quantità di diidrocodeina, calcolata come base,
-non supera i 100 mg per unità di somministrazione o
-quando la concentrazione non è superiore a 2,5% nelle
-forme non suddivise. L’Istituto attribuisce a questi
-preparati una delle categorie di vendita al pubblico
-(vedere art. 22 dell’O del 17 ott. 2001 sui medicamenti).
+I preparati contenenti diidrocodeina sono esclusi parzialmente dalle misure di controllo quando contengono
+una o più altre componenti (principi attivi o sostanze
+ausiliarie) e quando la quantità di diidrocodeina, calcolata come base, non supera i 100 mg per unità di somministrazione o quando la concentrazione non è superiore a
+2,5 % nelle forme non suddivise. L’Istituto attribuisce a
+questi preparati una delle categorie di vendita al pubblico (vedere art. 22 dell’O del 17 ott. 2001 sui medicamenti).
 diidrocodeinone vedere sotto idrocodone
 diidroetorfina
 
@@ -673,23 +743,27 @@ d
 
 dimetileptiltetraidrocannabinolo (DMHP)
 
-7611746141006 d
+7611746141006
+
+d
 
 dimetiltiambutene
 
 7611746030003
 
+d
+
 N,N-dimetiltriptamina (DMT)
 
-7611746297000 d
+7611746297000
 
-2,5-dimetossi-4-etilamfetamina (DOET) [(±)-isomero]
+d
 
-7611746138006 d
+2,5-dimetossi-4-etilamfetamina (DOET) [()-isomero]
 
-2,5-dimetossi-4-iodofenetilamina (2C-I)
+7611746138006
 
-7611746137023 d
+d
 
 7
 
@@ -703,8 +777,12 @@ EAN-A
 
 Appendice
 
+2,5-dimetossi-4-iodofenetilamina (2C-I)
+
+7611746137023 d
+
 2,5-dimetossi-4-metilamfetamina (DOM, STP)
-[(±)-isomero]
+[()-isomero]
 
 7611746133001 d
 
@@ -718,7 +796,7 @@ Appendice
 
 diossafetilbutirrato
 
-7611746037002
+7611746037002 a
 
 dipipanone
 
@@ -730,7 +808,7 @@ d
 
 DMHP vedere sotto dimetileptiltetraidrocannabinolo
 
-d
+a
 
 DMT vedere sotto N,N-dimetiltriptamina
 
@@ -757,8 +835,8 @@ drotebanolo
 
 7611746040002
 
-ecgonina e suoi esteri e derivati trasformabili in
-ecgonina e cocaina
+ecgonina e suoi esteri e derivati trasformabili
+in ecgonina e cocaina
 
 7611746041009
 
@@ -766,7 +844,7 @@ efedrone vedere sotto metcatinone
 
 d
 
-eroina (diacetilmorfina/dimorfina)
+eroina (diacetilmorfina/diamorfina)
 
 7611746050001 d
 
@@ -797,7 +875,7 @@ N-etil-MDA vedere sotto N-etil-3,4metilendiossiamfetamina
 d
 
 N-etil-3,4-metilendiossiamfetamina (MDE, MDEA)
-[(±)-isomero]
+[()-isomero]
 
 7611746132004 d
 
@@ -805,7 +883,7 @@ etilloflazepato
 
 7611746185000 b
 
-α-etil-N-metil-3,4-metilendiossiamfetamina (MBDB)
+-etil-N-metil-3,4-metilendiossiamfetamina (MBDB)
 
 7611746976806 d
 
@@ -817,13 +895,13 @@ etilmetiltiambutene
 
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Designazione degli stupefacenti
 
 EAN-A
 
-etilmorfina (riservate le disposizioni applicabili ai
+etilmorfina (fatte salve le disposizioni applicabili ai
 preparati contenenti etilmorfina)
 
 7611746043003
@@ -832,21 +910,24 @@ Appendice
 
 c
 
-I preparati contenenti etilmorfina sono esclusi parzialmente dalle misure di controllo quando contengono una o
-più altre componenti (principi attivi o sostanze ausiliarie) e
-quando la quantità d’etilmorfina, calcolata come base, non
-supera i 100 mg per unità di somministrazione o quando la
-concentrazione non supera 2,5% nelle forme non
-suddivise. L’Istituto attribuisce a questi preparati una delle
-categorie di vendita al pubblico (vedere art. 22 dell’O del
-17 ott. 2001 sui medicamenti).
+I preparati contenenti etilmorfina sono esclusi parzialmente dalle misure di controllo quando contengono una
+o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità d’etilmorfina, calcolata come
+base, non supera i 100 mg per unità di somministrazione
+o quando la concentrazione non supera 2,5 % nelle
+forme non suddivise. L’Istituto attribuisce a questi
+preparati una delle categorie di vendita al pubblico
+(vedere art. 22 dell’O del 17 ott. 2001 sui medicamenti).
 4-etiltio-2,5-dimetossifenetilamina (2C-T-2)
 
-7611746137016 d
+7611746137016
+
+d
 
 etinamato
 
-7611746184003 b
+7611746184003
+
+b
 
 etonitazene
 
@@ -862,7 +943,7 @@ etoxeridina
 
 etriptamina
 
-7611746227007 d
+7611746227007
 
 fenadossone
 
@@ -878,15 +959,15 @@ fenazocina
 
 fencamfamina
 
-7611746187004 b
+7611746187004
 
 fenciclidina (PCP)
 
 7611746124009
 
-fendimetrazina [(±)-isomero, trans]
+fendimetrazina [()-isomero, trans]
 
-7611746205005 b
+7611746205012
 
 1-(2-fenetil)-4-fenil-4-acetossipiperidina (PEPAP)
 
@@ -901,17 +982,26 @@ roliciclidina
 
 d
 
+b
+b
+
+d
+
 fenmetrazina
 
 7611746125006
 
 fenobarbitale
 
-7611746214007 b
+7611746214007
+
+b
 
 fenobarbitale . (-)-propilesedrina (1:1) (barbexaclone)
 
-7611746168010 b
+7611746168010
+
+b
 
 fenomorfano
 
@@ -923,7 +1013,7 @@ fenoperidina
 
 fenproporex
 
-7611746188001 b
+7611746188001
 
 fentanile
 
@@ -931,7 +1021,11 @@ fentanile
 
 fentermina
 
-7611746215004 b
+7611746215004
+
+b
+b
+
 9
 
 812.121.2
@@ -942,15 +1036,17 @@ Designazione degli stupefacenti
 
 EAN-A
 
-Appendice
-
 fludiazepam
 
-7611746189008 b
+7611746189008
+
+b
 
 flunitrazepam
 
-7611746190004 b
+7611746190004
+
+b
 
 p-fluorofentanile
 
@@ -958,44 +1054,55 @@ p-fluorofentanile
 
 flurazepam
 
-7611746191001 b
+7611746191001
 
-folcodina (riservate le disposizioni applicabili ai
+folcodina (fatte salve le disposizioni applicabili ai
 preparati contenenti folcodina)
 
 7611746103004
+
+Appendice
+
+b
+
 c
 
-I preparati contenenti folcodina sono esclusi parzialmente
-dalle misure di controllo quando contengono una o più
-altre componenti (principi attivi o sostanze ausiliarie) e
-quando la quantità di folcodina, calcolata come base, non
-supera i 100 mg per unità di somministrazione o quando la
-concentrazione non è superiore a 2,5% nelle forme non
-divise. L’Istituto attribuisce a questi preparati una delle
-categorie di vendita al pubblico (vedere art. 22
+I preparati contenenti folcodina sono esclusi parzialmente dalle misure di controllo quando contengono una
+o più altre componenti (principi attivi o sostanze ausiliarie) e quando la quantità di folcodina, calcolata come
+base, non supera i 100 mg per unità di somministrazione
+o quando la concentrazione non è superiore a 2,5 % nelle
+forme non divise. L’Istituto attribuisce a questi preparati
+una delle categorie di vendita al pubblico (vedere art. 22
 dell’O del 17 ott. 2001 sui medicamenti).
 funghi allucinogeni del genere conocybe, panaeolus,
 psilocybe e stropharia
 
-7611746370000 d
+7611746370000
 
 furetidina
 
 7611746049005
 
+d
+
 GHB vedere sotto acido 4-idrossibutirrico
 glutetimide
 
-7611746192008 b
+7611746192008
+
+b
 
 hashish vedere sotto canapa, resina
 
-7611746999256 d
+7611746999256
+
+d
 
 ibogaina
 
-7611746235002 d
+7611746235002
+
+d
 
 idrocodone
 
@@ -1012,32 +1119,41 @@ idromorfone
 1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9trimetil-6H-dibenzo[b,d]pirano vedere sotto
 dimetileptiltetraidrocannabinolo
 
-7611746141006 d
+7611746141006
 
 1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6Hbenzo[b,d]pirano vedere sotto paraesile
 
 d
 
-β-idrossifentanile
+-idrossifentanile
 
 7611746054009
 
 N-idrossi-3,4-metilendiossiamfetamina
 (N-idrossi-MDA)
 
-7611746142003 d
+7611746142003
 
 N-idrossi-MDA vedere sotto N-idrossi-3,4metilendiossiamfetamina
-β-idrossimetil-3-fentanile
+
+d
+d
+
+-idrossimetil-3-fentanile
+
+7611746055006
+
+idrossipetidina
+
+7611746056003
 
 10
 
 d
-7611746055006
 
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Designazione degli stupefacenti
 
@@ -1045,26 +1161,27 @@ EAN-A
 
 Appendice
 
-idrossipetidina
-
-7611746056003
-
 isometadone
 
 7611746057000
 
 ketazolam
 
-7611746195009 b
+7611746195009
 
-LAAM vedere sotto levoacetilmetadolo
+b
+
 lefetamina (SPA)
 
-7611746196006 b
+7611746196006
+
+b
 
 levamfetamina [(-)-isomero]
 
 7611746197003
+
+LAAM vedere sotto levoacetilmetadolo
 
 levoacetilmetadolo [(-)-isomero] (LAAM)
 
@@ -1078,11 +1195,12 @@ levometadone
 
 7611746979845
 
-levometamfetamino
+levometamfetamina
 
 7611746290001
 
 levometorfano
+Il destrometorfano non sottostà a controlli
 
 7611746059004
 
@@ -1091,6 +1209,7 @@ levomoramide
 7611746060000
 
 levorfanolo
+Il destrorfano non sottostà a controlli
 
 7611746062004
 
@@ -1098,23 +1217,30 @@ lisergide vedere sotto dietilamide dell’acido lisergico
 loflazepato d’etile
 
 d
-7611746185000 b
+7611746185000
 
 lophophora williamsii vedere sotto peyotl
 
+b
 d
 
 loprazolam
 
-7611746198000 b
+7611746198000
+
+b
 
 lorazepam
 
-7611746228004 b
+7611746228004
+
+b
 
 lormetazepam
 
-7611746200000 b
+7611746200000
+
+b
 
 LSD vedere sotto dietilamide dell’acido lisergico
 
@@ -1124,10 +1250,11 @@ LSD-25 vedere sotto dietilamide dell’acido lisergico
 mazindolo
 
 d
-7611746201007 b
+7611746201007
 
-MBDB vedere sotto α-etil-N-metil-3,4metilendiossiamfetamina
+MBDB vedere sotto -etil-N-metil-3,4metilendiossiamfetamina
 
+b
 d
 
 MDA vedere sotto 3,4-metilendiossiamfetamina
@@ -1152,15 +1279,21 @@ mecloqualone
 
 medazepam
 
-7611746202004 b
+7611746202004
 
-mefenorex [(±)-isomero]
+b
 
-7611746203001 b
+mefenorex [()-isomero]
+
+7611746203001
+
+b
 
 meprobamato
 
-7611746204008 b
+7611746204008
+
+b
 
 11
 
@@ -1172,15 +1305,22 @@ Designazione degli stupefacenti
 
 EAN-A
 
+Appendice
+
 mescalina
 
-7611746144007 d
+7611746144007
+
+d
 
 mesocarbo
 
-7611746229001 b
+7611746229001
 
-metadone [(±)-isomero]
+b
+
+metadolo vedi sotto demefeptanolo
+metadone [()-isomero]
 
 7611746064008
 
@@ -1188,7 +1328,7 @@ metadone, intermedio del
 
 7611746064008
 
-metamfetamina [(±)-isomero]
+metamfetamina [()-isomero]
 
 7611746121008
 
@@ -1200,22 +1340,23 @@ metazocina
 
 7611746063001
 
-metcatinone (efedrone) [(±)-isomero]
+metcatinone (efedrone) [()-isomero]
 
-7611746331001 d
+7611746331001
 
 2-(metilamino)-1-fenilpropan-1-one vedere sotto
 metcatinone
 4-metilaminorex
 
-Appendice
-
 d
-7619746999379 d
+d
+
+7611746999379
 
 N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina vedere
 sotto alpha-etil-N-metil-3,4-metilendiossiamfetamina
 
+d
 d
 
 metildesorfina
@@ -1226,14 +1367,18 @@ metildiidromorfina
 
 7611746067009
 
-3,4-metilendiossiamfetamina (MDA) [(±)-isomero]
+3,4-metilendiossiamfetamina (MDA) [()-isomero]
 
-7611746999362 d
+7611746459002
+
+d
 
 3,4-metilendiossimetamfetamina (MDMA)
-[(±)-isomero]
+[()-isomero]
 
-7611746148005 d
+7611746148005
+
+d
 
 metilfenidato
 
@@ -1245,9 +1390,9 @@ metilfenidato
 
 metilfenobarbitale
 
-7611746199007 b
+7611746199007
 
-α-metilfentanile
+-metilfentanile
 
 7611746068006
 
@@ -1257,9 +1402,9 @@ metilfenobarbitale
 
 4-metiltioamfetamina (4-MTA)
 
-7611746354000 d
+7611746354000
 
-α-metiltiofentanile
+-metiltiofentanile
 
 7611746071006
 
@@ -1269,41 +1414,55 @@ metilfenobarbitale
 
 metiprilone
 
-7611746206002 b
+7611746206002
 
 metopone
 
 7611746073000
 
+b
+
+d
+
+b
+
 p-metossiamfetamina (PMA)
 
-7611746150008 d
+7611746150008
+
+d
 
 p-metossimetamfetamina (PMMA)
 
-7611746150015 d
+7611746150015
+
+d
 
 5-metossi-3,4-metilendiossiamfetamina (MMDA)
 
-7611746145004 d
+7611746145004
+
+d
 
 midazolam
 
-7611746207009 b
+7611746207009
 
-mirofina
-
-7611746081005
+b
 
 12
 
 812.121.2
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 Designazione degli stupefacenti
 
 EAN-A
+
+mirofina
+
+7611746081005
 
 MMDA vedere sotto 5-metossi-3,4metilendiossiamfetamina
 
@@ -1351,11 +1510,15 @@ nicomorfina
 
 nimetazepam
 
-7611746208006 b
+7611746208006
+
+b
 
 nitrazepam
 
-7611746209003 b
+7611746209003
+
+b
 
 noracimetadolo
 
@@ -1367,11 +1530,11 @@ norcodeina
 
 nordazepam
 
-7611746210009 b
+7611746210009
 
 norlevorfanolo
 
-7611746087000
+7611746087007
 
 normetadone
 
@@ -1385,14 +1548,18 @@ norpipanone
 
 7611746090007
 
-(±)-norpseudoefedrina
+()-norpseudoefedrina
 
-7611746173014 b
+7611746173014
 
 (+)-norpseudoefedrina vedere sotto catina
 opiale (alcaloidi dell’oppio, sali idroclorici)
 
 b
+
+b
+b
+
 7611746997931
 
 opii crocata tinctura 1 % morfina vedere sotto oppio,
@@ -1401,38 +1568,42 @@ opii extractum sicc 20 % morfina vedere sotto oppio,
 estratto secco 20 % morfina
 opii pulvis normatus 10 % morfina vedere sotto oppio,
 polvere standardizzata 10 % morfina
-opii tinctura normata 1 % morfina vedere sotto oppio,
-tintura standardizzata 1 % morfina
+
 13
 
 812.121.2
 
-Sostanze terapeutiche
-
 Designazione degli stupefacenti
+
+Sostanze terapeutiche
 
 EAN-A
 
-oppio / oppio grezzo (riservate le disposizioni
-applicabiliai preparati contenenti oppio)
-
-7611746160007
-
 Appendice
 
+opii tinctura normata 1 % morfina vedere sotto oppio,
+tintura standardizzata 1 % morfina
+oppio/oppio grezzo (fatte salve le disposizioni
+applicabili ai preparati contenenti oppio)
+
+7611746160007
 c
 
-I preparati che contengono oppio sono esclusi parzialmente dalle misure di controllo quando contengono al massimo 0,2 % di morfina calcolata come base nonchè una o
-più altre componenti (principi attivi o sostanze ausiliarie),
-in modo tale che la morfina non possa essere estratta in
-una proporzione che costituirebbe un pericolo per la salute
-pubblica o con dei mezzi facili da applicare e che pure i
-suoi preparati non possano essere utilizzati in tale proporzione. L’Istituto attribuisce a questi preparati una delle
-categorie di vendita al pubblico (vedere art. 22
-dell’O del 17 ott. 2001 sui medicamenti).
-oppio da fumare e residui provenienti dalla sua fabbricazione o utilizzazione
+I preparati che contengono oppio sono esclusi parzialmente dalle misure di controllo quando contengono al
+massimo 0,2 % di morfina calcolata come base nonchè
+una o più altre componenti (principi attivi o sostanze
+ausiliarie), in modo tale che la morfina non possa essere
+estratta in una proporzione che costituirebbe un pericolo
+per la salute pubblica o con dei mezzi facili da applicare
+e che pure i suoi preparati non possano essere utilizzati
+in tale proporzione. L’Istituto attribuisce a questi preparati una delle categorie di vendita al pubblico (vedere
+art. 22 dell’O del 17 ott. 2001 sui medicamenti).
+oppio da fumare e residui provenienti dalla sua
+fabbricazione o utilizzazione
 
-7611746131007 d
+7611746131007
+
+d
 
 oppio, estratto secco 20 % morfina
 
@@ -1450,6 +1621,10 @@ oppio, tintura standardizzata 1 % morfina
 
 7611746158905
 
+oripavina
+
+7611123456789
+
 ossicodone
 
 7611746092001
@@ -1460,51 +1635,58 @@ ossimorfone
 
 oxazepam
 
-7611746211006 b
+7611746211006
+
+b
 
 oxazolam
 
-7611746212003 b
+7611746212003
+
+b
 
 7611746075004
 paglia di papavero, concentrato di
-Il concentrato di paglia di papavero è il prodotto
-ottenuto quando la paglia di papavero ha subito un
-trattamento in vista della concentrazione dei suoi
-alcaloidi, quando questa materia è messa in commercio.
-paglia di papavero, secondo l’articlo 1, capoverso 2,
-lettera a, cifra 2 LStup
+Il concentrato di paglia di papavero è il prodotto ottenuto
+quando la paglia di papavero ha subito un trattamento in
+vista della concentrazione dei suoi alcaloidi, quando
+questa materia è messa in commercio.
+paglia di papavero, secondo l’articolo 1, capoverso 2,
+lettera a, numero 2 LStup
+
+7611746074007
+
 panaeolus vedere sotto funghi allucinogeni
 paraesile (sinesile)
 
-7611746074007
 d
-7611746149002 d
+7611746149002
+
+d
 
 para-fluorofentanile vedere sotto p-fluorofentanile
 para-metossiamfetamina vedere sotto
 p-metossiamfetamina (PMA)
+14
 
 d
+
+812.121.2
+
+Stupefacenti. O di Swissmedic
+
+Designazione degli stupefacenti
+
+EAN-A
+
+Appendice
 
 para-metossimetamfetamina vedere sotto
 p-metossimetamfetamina (PMMA)
 
 d
 
-14
-
-812.121.2
-
-Stupefacenti – O di Swissmedic
-
-Designazione degli stupefacenti
-
-EAN-A
-
 PCE vedere sotto eticiclidina
-
-Appendice
 
 d
 
@@ -1515,15 +1697,18 @@ d
 
 pemolina
 
-7611746123002 b
+7611746123002
 
-pentazocina [(±)-isomero; cis ]
+pentazocina [()-isomero; cis ]
 
 7611746094005
 
 pentobarbitale
 
-7611746213000 b
+7611746213000
+
+b
+b
 
 PEPAP vedere sotto 1-(2-fenetil)-4-fenil-4acetossipiperidina
 petidina
@@ -1532,7 +1717,7 @@ petidina
 
 petidina, prodotto intermedio A
 
-7611746096009
+7611746996009
 
 petidina, prodotto intermedio B
 
@@ -1544,10 +1729,11 @@ petidina, prodotto intermedio C
 
 peyotl (lophophora williamsii)
 
-7611746371007 d
+7611746371007
 
 PHP vedere sotto roliciclidina
 
+d
 d
 
 piminodina
@@ -1556,11 +1742,15 @@ piminodina
 
 pinazepam
 
-7611746216001 b
+7611746216001
+
+b
 
 pipradolo
 
-7611746217008 b
+7611746217008
+
+b
 
 piraesile vedere sotto paraesile
 
@@ -1572,7 +1762,7 @@ piritramide
 
 pirovalerone
 
-7611746219002 b
+7611746219002
 
 PMA vedere sotto parametossiamfetamina
 
@@ -1584,7 +1774,7 @@ d
 
 prazepam
 
-7611746218005 b
+7611746218005
 
 proeptazina
 
@@ -1600,39 +1790,44 @@ propiram
 
 psilocibina
 
-7611746152002 d
+7611746152002
 
 psilocina
 
-7611746151005 d
+7611746151005
 
 psilocybe vedere sotto funghi allucinogeni
+racemetorfano
+Il destrometorfano non sottostà a controlli
+
+b
+
+b
 
 d
-
-racemetorfano
+d
+d
 
 7611746109006
+
+15
+
+812.121.2
+
+Sostanze terapeutiche
+
+Designazione degli stupefacenti
+
+EAN-A
 
 racemoramide
 
 7611746110002
 
 racemorfano
+Il destrorfano non sottostà a controlli
 
 7611746111009
-
-15
-
-812.121.2
-
-Designazione degli stupefacenti
-
-Sostanze terapeutiche
-
-EAN-A
-
-Appendice
 
 remifentanile
 
@@ -1640,19 +1835,35 @@ remifentanile
 
 roliciclidina (PHP, PCPY)
 
-7611746153009 d
+7611746153009
+
+Appendice
+
+d
+
+salvia divinorum
+
+7611123456789
+
+d
 
 san pedro (trichocereus pachanoi)
 
-7611746372004 d
+7611746372004
+
+d
 
 secbutabarbitale
 
-7611746231004 b
+7611746231004
+
+b
 
 secobarbitale
 
-7611746128137 b
+7611746128137
+
+b
 
 sinesile vedere sotto paraesile
 
@@ -1667,11 +1878,9 @@ STP (DOM) vedere sotto 2,5-dimetossi-4metilamfetamina
 d
 
 stropharia vedere sotto funghi allucinogeni
-
-d
-
 sufentanile
 
+d
 7611746112006
 
 TCP vedere sotto tenociclidina
@@ -1688,40 +1897,51 @@ tebaina
 
 temazepam
 
-7611746220008 b
+7611746220008
 
-tenamfetamina vedere sotto 3,4-metilendiossiamfetamina
+tenamfetamina vedere sotto 3,4metilendiossiamfetamina
 
+b
 d
 
 tenociclidina (TCP)
 
-7611746154006 d
+7611746154006
+
+d
 
 tetrabamato
 
-7611746998358 b
+7611746998358
+
+b
 
 (-)-trans-delta-9-tetraidrocannabinolo
-(dronabinolo, [-]trans-Δ9-THC)
+(dronabinolo, [-]trans-9-THC)
 
-7611746155010 d
+7611746155010
+
+d
 
 tetraidrocannabinolo (THC) tutti gli isomeri e loro
-varianti stereochimiche salvo (-)trans-Δ9-THC
+varianti stereochimiche salvo (-)trans-9-THC
 
-7611746155003 d
+7611746155003
+
+d
 
 tetrazepam
 
-7611746221005 b
+7611746221005
+
+b
 
 1-[1-(2-tienil)-cicloesil]-piperidina vedere sotto
 tenociclidina
 
 d
 
-tilidina [(±)-isomero; trans]
+tilidina [()-isomero; trans]
 
 7611746116004
 
@@ -1734,13 +1954,28 @@ TMA vedere sotto 3,4,5-trimetossiamfetamina
 d
 
 TMA-2 vedere sotto 2,4,5-trimetossiamfetamina
-triazolam
 
 d
-7611746222002 b
+
+16
+
+812.121.2
+
+Stupefacenti. O di Swissmedic
+
+Designazione degli stupefacenti
+
+EAN-A
+
+triazolam
+
+7611746222002
 
 trichocereus pachanoi vedere sotto san pedro
 
+Appendice
+
+b
 d
 
 trimeperidina
@@ -1749,32 +1984,24 @@ trimeperidina
 
 2,4,5-trimetossiamfetamina (TMA-2)
 
-7611746136019 d
+7611746136019
 
-16
-
-812.121.2
-
-Stupefacenti – O di Swissmedic
-
-Designazione degli stupefacenti
-
-EAN-A
+d
 
 3,4,5-trimetossiamfetamina (TMA)
 
-7611746156000 d
+7611746156000
+
+d
 
 1-(3,4,5-trimetossifenil)-2-aminoetano vedere sotto
 mescalina
-
-Appendice
 
 d
 
 vinilbitale
 
-7611746223009 b
+7611746223009
 
 zipeprolo
 
@@ -1782,7 +2009,10 @@ zipeprolo
 
 zolpidem
 
-7611746360001 b
+7611746360001
+
+b
+b
 
 17
 
@@ -1826,10 +2056,10 @@ difenossilato
 
 18
 
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 set. 2005, in vigore dal
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 22 set. 2005, in vigore dal
 1° gen. 2006 (RU 2005 4961).
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 812.121.2
 
@@ -1892,7 +2122,7 @@ zolpidem
 
 Sostanze terapeutiche
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 812.121.2
 Appendice c14
@@ -1930,7 +2160,7 @@ quando contengono una o più altre componenti (principi attivi o sostanze ausili
 14
 15
 
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 set. 2005, in vigore dal
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 22 set. 2005, in vigore dal
 1° gen. 2006 (RU 2005 4961).
 RS 812.212.21
 
@@ -1954,7 +2184,7 @@ medicamenti).
 
 22
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 812.121.2
 Appendice d16
@@ -1986,13 +2216,13 @@ conocybe vedere sotto funghi allucinogeni
 DET vedere sotto N,N-dietiltriptamina
 diacetilmorfina vedere sotto eroina
 diamorfina vedere sotto eroina
-dideidro-9,10-N,N-dietilmetil-6-ergolina-carbossamide-8β
+dideidro-9,10-N,N-dietilmetil-6-ergolina-carbossamide-8
 vedere sotto dietilamide dell’acido lisergico
 dietilamide dell’acido lisergico (LSD-25)
 16
 
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 22 set. 2005, in vigore dal
-1° gen. 2006 (RU 2005 4961).
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 12 mar. 2010, in vigore dal
+1° mag. 2010 (RU 2010 1273).
 
 23
 
@@ -2036,7 +2266,7 @@ ibogaina
 
 24
 
-Stupefacenti – O di Swissmedic
+Stupefacenti. O di Swissmedic
 
 812.121.2
 
@@ -2059,8 +2289,8 @@ metcatinone (efedrone) [(±)-isomero]
 2-(metilamino)-1-fenilpropan-1-one vedere sotto metcatinone
 4-metilaminorex
 N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina vedere sotto alfa-etil-N-metil-3,4metilendiossiamfetamina
-3,4-metilendiossiamfetamina (MDA) [(±)-isomero]
-3,4-metilendiossimetamfetamina (MDMA) [(±)-isomero]
+3,4-metilendiossiamfetamina (MDA) [()-isomero]
+3,4-metilendiossimetamfetamina (MDMA) [()-isomero]
 4-metiltioamfetamina (4-MTA)
 p-metossiamfetamina (PMA)
 p-metossimetamfetamina (PMMA)
@@ -2084,11 +2314,12 @@ peyotl (lophophora williamsii)
 PHP vedere sotto roliciclidina
 piraesile vedere sotto paraesile
 PMA vedere sotto p-metossiamfetamina
-PMMA vedere p-metossimetamfetamina
+PMMA vedere sotto p-metossimetamfetamina
 psilocibina
 psilocina
 psylocibe vedere sotto funghi allucinogeni
 roliciclidina (PHP, PCPI)
+salvia divinorum
 san pedro (trichocereus pachanoi)
 sinesile vedere sotto paraesile
 STP (DOM) vedere sotto 2,5-dimetossi-4-metilamfetamina
@@ -2097,9 +2328,9 @@ TCP vedere sotto tenociclidina
 tenamfetamina vedere sotto 3,4-metilendiossiamfetamina
 tenociclidina (TCP)
 tenociclidina cloridrato (TCP cloridrato)
-(-)-trans-delta-9-tetraidrocannabinolo (dronabinol, [-]-trans-Δ9-THC)
+(-)-trans-delta-9-tetraidrocannabinolo (dronabinol, [-]-trans-9-THC)
 tetraidrocannabinolo (THC) tutti gli isomeri e loro varianti stereochimiche salvo
-(-)-trans-Δ9-THC
+(-)-trans-9-THC
 1-[1-(2-tienil)-cicloesil]-piperidina vedere sotto tenociclidina
 TMA vedere sotto 3,4,5-trimetossiamfetamina
 TMA-2 vedere sotto 2,4,5-trimetossiamfetamina
