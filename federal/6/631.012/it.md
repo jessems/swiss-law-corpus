@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100401-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2010)
+del 4 aprile 2007 (Stato 1° maggio 2010)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -710,9 +710,9 @@ Cotenna di maiale fresca, refrigerata o
 30 91 congelata
 49 91
 0207.
-Carni e frattaglie commestibili di
-14 99 animali di volatili della voce 0105,
-27 99 congelate
+Carni e frattaglie commestibili di animali
+14 99 di volatili della voce 0105, congelate
+27 99
 36 99
 
 12
@@ -731,13 +731,12 @@ di carne secca
 per la fabbricazione di
 foraggio per animali
 diversi da quelli da
-reddito
-(Sono considerati
-animali da reddito quelli
-delle specie equina,
-bovina, suina, ovina e
-caprina nonché i conigli
-e il pollame domestico)
+reddito (Sono considerati animali da reddito
+quelli delle specie
+equina, bovina, suina,
+ovina e caprina nonché i
+conigli e il pollame
+domestico)
 per la fabbricazione
 di gelatina
 
@@ -746,13 +745,12 @@ di gelatina
 per la fabbricazione di
 foraggio per animali
 diversi da quelli da
-reddito
-(Sono considerati
-animali da reddito quelli
-delle specie equina,
-bovina, suina, ovina e
-caprina nonché i conigli
-e il pollame domestico)
+reddito (Sono considerati animali da reddito
+quelli delle specie
+equina, bovina, suina,
+ovina e caprina nonché i
+conigli e il pollame
+domestico)
 
 —.10
 
@@ -762,21 +760,21 @@ e il pollame domestico)
 
 Aggiornato dai n. I dell'O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del 6
 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei 30
-giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), del 31 ago. 2007 (RU 2007
-4311), del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007
-4645), 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD
-dei 27 feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
+giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007 4311),
+del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007 4645),
+31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD dei 27
+feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
 (RU 2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008
-3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU
-2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della
-DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
-2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009
-(RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell'O del DFF del 17 lug. 2009
-(RU 2009 3731), dal n. I delle O della DGD del 29 lug. 2009 (RU 2009 3945), del
-28 ago. 2009 (RU 2009 4551), del 30 set. 2009 (RU 2009 5175), del 29 ott. 2009,
-(RU 2009 5691), del 25 nov. 2009, (RU 2009 6509), del 23 dic. 2009 (RU 2010 67),
-del 29 gen. 2010 (RU 2010 531), del 23 feb. 2010 (RU 2010 881) e del 30 mar. 2010, in
-vigore dal 1° apr. 2010 (RU 2010 1497).
+3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008
+(RU 2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87),
+della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009
+(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag.
+2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell'O del DFF del 17 lug.
+2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28
+ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691),
+25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531),
+23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497) e del 28 apr. 2010, in vigore
+dal 1° mag. 2010 (RU 2010 2053).
 RS 632.10 all.
 
 11
@@ -1276,9 +1274,9 @@ peso lordo
 
 4.––
 
-6.50
+7.50
 
-6.50
+7.––
 
 20.—
 20.—
@@ -1448,7 +1446,6 @@ in fiocchi o macinati
 Malto, anche torrefatto
 – non torrefatto
 10 12 – – non franto
-10 93 – – altro
 
 Impiego
 
@@ -1506,14 +1503,11 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 
 4.50
 
 10.—
-12.—
+13.20
 
 10.—
 10.—
@@ -1523,7 +1517,6 @@ per il foraggiamento
 10.—
 
 1.50
-10.—
 
 17
 
@@ -1535,6 +1528,7 @@ Ordinamento generale
 
 Designazione della merce
 
+10 93 – – altro
 – torrefatto
 20 12 – – non franto
 20 93 – – altro
@@ -1603,6 +1597,17 @@ Paglia e lolla di cereali, non per usi
 
 Impiego
 
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+
+10.—
+
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
@@ -1620,6 +1625,9 @@ foraggiamento
 per la fabbricazione
 di estratti di malto per
 alimenti
+
+1.50
+
 per la fabbricazione di
 destrina e glucosio
 per altri usi tecnici
@@ -1638,12 +1646,6 @@ la fabbricazione di
 prodotti della voce di
 tariffa 2103.9000
 
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
-1.50
 10.—
 esente
 
@@ -1851,8 +1853,7 @@ Frazioni dell’olio di soia, non modificate per la fabbricazione
 chimicamente, aventi un punto di
 di grassi o di oli
 fusione più elevato di quello dell’olio di commestibili
-soia,
-raffinati
+soia, raffinati
 
 1507.
 

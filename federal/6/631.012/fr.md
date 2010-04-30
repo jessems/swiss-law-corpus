@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100401-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er avril 2010)
+du 4 avril 2007 (Etat le 1er mai 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -776,8 +776,8 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 2009 (RO 2009 3731), le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du
 28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
 (RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67),
-du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881) et du 30 mars 2010,
-en vigueur depuis le 1er avril 2010 (RO 2010 1497).
+du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881), du 30 mars 2010,
+(RO 2010 1497) et du 28 avril 2010, en vigueur depuis le 1er mai 2010 (RO 2010 2053).
 RS 632.10 annexe
 
 11
@@ -1239,7 +1239,6 @@ forme de pellets, de céréales
 11 19 – – semoule de blé dur
 11 99 – – autres
 13 90 – – de maïs
-13 90 – – de maïs
 
 pour la fabrication de
 denrées alimentaires
@@ -1274,7 +1273,6 @@ pour usages techniques
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
-pour la fabrication
 
 Taux du droit
 Fr. par 100 kg
@@ -1290,9 +1288,9 @@ exempt
 
 4.—
 
-6.50
+7.50
 
-6.50
+7.—
 
 20.—
 20.—
@@ -1301,7 +1299,6 @@ exempt
 9.50
 4.50
 40.—
-4.50
 4.50
 
 15
@@ -1314,14 +1311,7 @@ Régime général
 
 Désignation de la marchandise
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-d’alcool ou pour usages
-techniques
+13 90 – – de maïs
 – – d’autres céréales
 19 19 – – – de seigle, de méteil ou de
 triticale
@@ -1355,6 +1345,18 @@ flocons ou moulus
 19 99 – – – flocons d’autres céréales
 
 16
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fabrication
+d’alcool ou pour usages
+techniques
+
+4.50
 
 pour l’alimentation
 humaine sans résidus
@@ -1522,7 +1524,7 @@ dégraissage partiel
 1.00
 
 10.—
-12.—
+13.20
 
 10.—
 10.—
@@ -1695,69 +1697,18 @@ tarif 2103.9000
 pour la litière dans les
 écuries ou pour la
 fabrication de litière
-
-3.—
-
-Linters de coton, blanchis et dégraissés pour la filature ou la
+pour la filature ou la
 fabrication de papier,
 d’explosifs, de
 collodion de coton, de
 celluloïd, d’acétate de
 cellulose ou de viscose
-1501.
-Saindoux, fondus ou pressés
 pour la fabrication de
-00 18
 graisses alimentaires
-00 19
-1501.
-Saindoux
-auxiliaire pour la
-00 19
-production de jambon
-1501.
-Graisses de porc (y compris le sainpour usages techniques
-00 18 doux) et graisses de volailles
-00 19
-00 28
-00 29
-1502.
-Graisses des animaux des espèces
-pour la fabrication de
-00 91 bovine, ovine ou caprine, brutes ou
-graisses alimentaires
-00 99 fondues même pressées
-1502.
-Graisses des animaux des espèces
-pour usages techniques
-00 91 bovine, ovine ou caprine, brutes ou
-00 99 fondues même pressées
-1503.
-Stéarine solaire, huile de saindoux,
-pour usages techniques
-00 91 oléostéarine, oléomargarine et
-00 99 huile de suif, non émulsionnées, ni
-mélangées ni autrement préparées
-1504.
-Graisses et huiles et leurs fractions, de pour usages techniques
-10 98 poissons ou de mammifères marins,
-10 99 même raffinées, mais non chimique20 91 ment modifiées
-20 99
-30 91
-30 99
-1506.
-Autres graisses et huiles animales et
-pour usages techniques
-00 91 leurs fractions, même raffinées, mais
-00 99 non chimiquement modifiées
 
 3.—
 
 1206.
-
-1213.
-
-1404.
 
 10 53
 10 54
@@ -1768,25 +1719,96 @@ pour usages techniques
 00 53
 00 54
 
+1213.
+
 Pailles et balles de céréales, autres que
 00 99 pour usages techniques et autres que
 pailles non travaillées
-
+1404.
+Linters de coton, blanchis et dégraissés
 20 90
+
+1501.
+1501.
+1501.
+
+00 18
+00 19
+00 19
+
+Saindoux, fondus ou pressés
+Saindoux
+
+Graisses de porc (y compris le sain00 18 doux) et graisses de volailles
+00 19
+00 28
+00 29
+1502.
+Graisses des animaux des espèces
+00 91 bovine, ovine ou caprine, brutes ou
+00 99 fondues même pressées
+1502.
+Graisses des animaux des espèces
+00 91 bovine, ovine ou caprine, brutes ou
+00 99 fondues même pressées
+1503.
+Stéarine solaire, huile de saindoux,
+00 91 oléostéarine, oléomargarine et
+00 99 huile de suif, non émulsionnées, ni
+mélangées ni autrement préparées
+1504.
+Graisses et huiles et leurs fractions, de
+10 98 poissons ou de mammifères marins,
+10 99 même raffinées, mais non chimique20 91 ment modifiées
+20 99
+30 91
+30 99
+1506.
+Autres graisses et huiles animales et
+00 91 leurs fractions, même raffinées, mais
+00 99 non chimiquement modifiées
+1507.
+Huile de soja et ses fractions, même
+10 90 raffinées, mais non chimiquement
 
 Taux du droit
 Fr. par 100 kg
 brut
 
+3.—
+
 20.—
+
+auxiliaire pour la
+production de jambon
+pour usages techniques
+
 20.—
-1.––
+
+pour la fabrication de
+graisses alimentaires
 
 15.—
-1.—
-1.—
+
+pour usages techniques
 
 1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.—
+
+pour usages techniques
+
+1.––
+
+pour usages techniques
+
+1.––
 
 1.––
 
@@ -1800,10 +1822,6 @@ Régime général
 
 Désignation de la marchandise
 
-1507.
-
-Huile de soja et ses fractions, même
-10 90 raffinées, mais non chimiquement
 90 18 modifiées
 90 19
 90 98
@@ -1844,6 +1862,7 @@ au détail ne suffit pas.
 Fractions de l’huile de soja, non
 90 19 chimiquement modifiées, ayant un
 point de fusion situé au-dessus de
+celui de l’huile de soja, raffinées
 
 20
 
@@ -1852,10 +1871,6 @@ Emploi
 Taux du droit
 Fr. par 100 kg
 brut
-
-pour usages techniques
-
-1.––
 
 pour raffinage
 subséquent et puis
@@ -1910,7 +1925,6 @@ No du tarif
 
 Désignation de la marchandise
 
-celui de l’huile de soja, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -1953,6 +1967,7 @@ Fractions de l’huile d’arachide, non
 90 18 chimiquement modifiées, ayant un
 point
 de fusion situé au-dessus de celui de
+l’huile d’arachide, raffinées
 
 Emploi
 
@@ -2012,7 +2027,6 @@ Régime général
 
 Désignation de la marchandise
 
-l’huile d’arachide, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -3455,17 +3469,22 @@ broderie chimique
 90 10
 90 90
 5208.
-
-5210.
-5212.
-5208.
-
-34
-
 Batiste, calicot, cambric, mousseline,
+broderie industrielle
 11 00/ nansouk, percale et voile, tissées, de
 19 00 coton, écrus, d’un poids n’excédant
 pas 60 g par m2
+5210.
+11 00
+19 00
+5212.
+11 00
+broderie industrielle
+5208.
+Batiste, calicot, cambric, mousseline,
+11 00/ nansouk, percale et voile, tissées, de
+
+34
 
 Taux du droit
 Fr. par 100 kg
@@ -3484,18 +3503,9 @@ exempt
 
 25.—
 
-broderie industrielle
-
 50.—
 
-broderie industrielle
-
 10.—
-
-11 00
-19 00
-11 00
-Batiste, calicot, cambric, mousseline,
 
 631.012
 
@@ -3511,7 +3521,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-11 00/ nansouk, percale et voile, tissées, de
 19 00 coton, écrus, d’un poids supérieur à 60
 g par m2, mais n’excédant pas 120 g
 par m2
@@ -3522,7 +3531,6 @@ par m2
 5210.
 5211.
 5212.
-5402.
 
 11 00
 19 00
@@ -3549,6 +3557,8 @@ pour le guipage
 11 00
 21 00
 
+5402.
+
 Fils de multifilaments de polyamide,
 11 00 titrant de 220 à 5500 décitex
 19 00
@@ -3566,15 +3576,6 @@ Fils de multifilaments de polyester,
 
 broderie industrielle
 
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour le retordage ou le
-tissage
-pour le retordage ou le
-tissage
-pour le guipage
-
 Cordura, fils texturés de polyamide,
 31 00 titrant de 180 à 370 dtex
 5402.
@@ -3588,41 +3589,58 @@ non texturés, non conditionnés pour la
 vente au détail
 5404.
 Monofilaments (élastomères) en
-pour le guipage
 11 00 polyuréthane, écrus, blanchis ou matés
 en blanc
 5404.
 Monofilaments synthétiques, d’une
-pour la fabrication
-11 00/ longueur maximale de 1,5 m, même en d’ouvrages de brosserie,
+11 00/ longueur maximale de 1,5 m, même en
+19 00 bottes ou mélangés à d’autres fibres
 
 10.—
 
 ––.50
-55.—
-40.—
-10.—
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour le guipage
 
 10.—
+
+pour le guipage
+
+10.—
+
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+
 30.—
+
+55.—
+40.—
 
 35
 
 631.012
 
-No du tarif
-
 Régime général
+
+No du tarif
 
 Désignation de la marchandise
 
-19 00 bottes ou mélangés à d’autres fibres
 5404.
+
+Lames de polypropylène fibrillées
+
 5407.
 
 90 00
-
-Lames de polypropylène fibrillées
 
 Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en blanc
 42 00 ou teints
@@ -3676,12 +3694,12 @@ Autres tissus de fibres synthétiques
 11 20
 12 10
 12 20
+13 10
 
 36
 
 Emploi
 
-pinceaux, balais et
 plumeaux
 pour la fabrication de
 cordes, cordelettes,
@@ -3729,7 +3747,6 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-13 10
 13 20
 19 10
 19 20
