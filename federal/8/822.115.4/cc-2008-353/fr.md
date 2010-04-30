@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Ordonnance du DFE du 29 mai 2008 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 29 mai 2008 (Etat le 1er mars 2010)
+du 29 mai 2008 (Etat le 1er mai 2010)
 
 Le Département fédéral de l’économie,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection des jeunes
@@ -59,10 +59,7 @@ f.
 
 spécialiste en restauration CFC;
 
-g.
-
-cuisinier qualifié/cuisinière qualifiée;
-
+g.2 cuisinier/cuisinière CFC;
 h.
 
 employé de cuisine/employée de cuisine AFP;
@@ -79,6 +76,9 @@ précisées ci-dessous:
 RO 2008 2473
 1
 RS 822.115
+2
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1507).
 
 1
 
@@ -149,9 +149,9 @@ Au maximum 1 dimanche par mois.
 
 Dès 17 ans révolus
 
-Au maximum 2 dimanches par mois. 2
+Au maximum 2 dimanches par mois. 3
 
-2
+3
 
 2
 
@@ -161,7 +161,7 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 9 avril 2009, en vigueur depui
 Dérogations à l’interdiction du travail de nuit et du dimanche
 pendant la formation professionnelle initiale
 
-Art. 3a3
+Art. 3a4
 
 822.115.4
 
@@ -235,7 +235,7 @@ praticien en denrées alimentaires/praticienne en denrées alimentaires AFP.
 sont autorisées à travailler la nuit dans les limites précisées ci-dessous:
 Dès 16 ans révolus
 
-3
+4
 
 Au maximum 5 nuits par semaine; au maximum 90 nuits
 par an, dont 25 nuits jusqu’à 1 heure (heure de fin de la
@@ -287,7 +287,7 @@ Une période de travail de nuit peut durer 6 semaines
 consécutives au maximum. Elle doit être suivie d’une
 période de travail de jour d’une durée au moins égale.
 
-Art. 5a4
+Art. 5a5
 
 Opérateur de machines automatisées/Opératrice de machines
 automatisées CFC
@@ -305,7 +305,7 @@ par an.
 Une semaine de travail de nuit doit être suivie d’au moins
 une semaine de travail de jour.
 
-4
+5
 
 4
 
@@ -361,9 +361,9 @@ b.
 
 gardien de cheval AFP/gardienne de cheval AFP;
 
-c.
+c.6
 
-gardien d’animaux qualifié/gardienne d’animaux qualifiée.
+gardien d’animaux /gardienne d’animaux CFC.
 
 2 Les personnes en formation sont autorisées à travailler le dimanche et les jours
 
@@ -379,35 +379,31 @@ Professions du secteur de la santé
 
 1 Les dispositions s’appliquent aux professions suivantes:
 
-a.
-
-assistant en soins et santé communautaire/assistante en soins et santé communautaire;
-
+a.7 assistant en soins et santé communautaire/assistante en soins et santé communautaire CFC;
 b.
+
+6
+7
 
 assistant socio-éducatif/assistante socio-éducative;
 
-c.
-
-aide-soignant/aide-soignante;
-
-d.
-
-assistant médical qualifié/assistante médicale qualifiée;
-
-e.5 assistant en médecine vétérinaire CFC/assistante en médecine vétérinaire
-CFC.
-5
-
-Introduite par le ch. I de l’O du DFE du 27 janv. 2010, en vigueur depuis le 1er mars 2010
-(RO 2010 533).
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1507).
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1507).
 
 5
 
 822.115.4
+c.
 
 Protection des travailleurs
 
+aide-soignant/aide-soignante;
+
+d.8 assistant médical /assistante médicale CFC;
+e.9 assistant en médecine vétérinaire CFC/assistante en médecine vétérinaire
+CFC.
 2 Les personnes en formation sont autorisées à travailler la nuit dans les limites
 
 précisées ci-dessous:
@@ -453,15 +449,35 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale6 est abrogée.
+L’ordonnance du DFE du 4 décembre 2007 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale10 est abrogée.
+
+8
+9
+10
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 9 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1507).
+Introduite par le ch. I de l’O du DFE du 27 janv. 2010, en vigueur depuis le 1er mars 2010
+(RO 2010 533).
+[RO 2007 6833]
+
+Dérogations à l’interdiction du travail de nuit et du dimanche
+pendant la formation professionnelle initiale
+
 Art. 11
+
+822.115.4
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 juin 2008.
 
-6
+7
 
-6
+822.115.4
 
-[RO 2007 6833]
+8
+
+Protection des travailleurs

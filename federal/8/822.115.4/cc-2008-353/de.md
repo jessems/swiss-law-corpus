@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/353"
 title: "Verordnung des EVD vom 29. Mai 2008 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100301-de-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/353/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-353-20100501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 29. Mai 2008 (Stand am 1. März 2010)
+vom 29. Mai 2008 (Stand am 1. Mai 2010)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -54,10 +54,7 @@ f.
 
 Restaurationsfachmann/Restaurationsfachfrau EFZ;
 
-g.
-
-gelernter Koch/gelernte Köchin;
-
+g.2 Koch/Köchin EFZ;
 h.
 
 Küchenangestellter/Küchenangestellte EBA;
@@ -80,6 +77,9 @@ von überbetrieblichen Kursen darf höchstens bis 20 Uhr gearbeitet werden.
 AS 2008 2473
 1
 SR 822.115
+2
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1507).
 
 1
 
@@ -144,17 +144,17 @@ ab dem
 vollendeten
 17. Altersjahr
 
-Höchstens 2 Sonntage pro Monat.2
+Höchstens 2 Sonntage pro Monat.3
 
-Art. 3a3
+Art. 3a4
 
 Berufe des Detailhandels in Bäckereien, Konditoreien
 und Confiserien
 
 1 Die Bestimmungen gelten für folgende Berufe:
 
-2
 3
+4
 
 2
 
@@ -281,7 +281,7 @@ Jahr; wovon 15 Nächte mit Arbeitsende spätestens um 1 Uhr und
 Die Nachtarbeit darf höchstens sechs aufeinanderfolgende Wochen dauern. Auf Nachtarbeit folgt Tagesarbeit von mindestens
 gleicher Dauer.
 
-Art. 5a4
+Art. 5a5
 
 Anlagenführer/Anlagenführerin EFZ
 
@@ -324,7 +324,7 @@ ab dem
 vollendeten
 16. Altersjahr
 
-4
+5
 
 4
 
@@ -353,10 +353,7 @@ b.
 
 Pferdewart/Pferdewartin EBA;
 
-c.
-
-gelernter Tierpfleger/gelernte Tierpflegerin.
-
+c.6 Tierpfleger/Tierpflegerin EFZ.
 2 Lernende dürfen wie folgt an Sonntagen und den Sonntagen gleichgestellten Feier-
 
 tagen arbeiten:
@@ -371,10 +368,7 @@ Berufe im Gesundheitswesen
 
 1 Die Bestimmungen gelten für folgende Berufe:
 
-a.
-
-Fachangestellter Gesundheit/Fachangestellte Gesundheit;
-
+a.7 Fachmann Gesundheit/Fachfrau Gesundheit EFZ;
 b.
 
 Fachmann Betreuung/Fachfrau Betreuung EFZ;
@@ -383,11 +377,8 @@ c.
 
 Pflegeassistent/Pflegeassistentin;
 
-d.
-
-gelernter medizinischer Praxisassistent/gelernte medizinische Praxisassistentin;
-
-e.5 tiermedizinischer Praxisassistent/tiermedizinische Praxisassistentin EFZ.
+d.8 medizinischer Praxisassistent/medizinische Praxisassistentin EFZ;
+e.9 tiermedizinischer Praxisassistent/tiermedizinische Praxisassistentin EFZ.
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -403,27 +394,36 @@ tagen arbeiten:
 ab dem
 vollendeten
 17. Altersjahr
-Art. 9
+
+6
+7
+8
+9
 
 Höchstens ein Sonn- oder Feiertag pro Monat, jedoch höchstens
 zwei Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
-Gleisbauer/Gleisbauerin EFZ
 
-1 Die Bestimmungen gelten für folgenden Beruf:
-
-Gleisbauer/Gleisbauerin EFZ (Berufsfeld Verkehrswegbau).
-
-5
-
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1507).
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1507).
+Fassung gemäss Ziff. I der V des EVD vom 9. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1507).
 Eingefügt durch Ziff. I der V des EVD vom 27. Jan. 2010, in Kraft seit 1. März 2010
 (AS 2010 533).
 
 5
 
 822.115.4
+Art. 9
 
 Arbeitnehmerschutz
 
+Gleisbauer/Gleisbauerin EFZ
+
+1 Die Bestimmungen gelten für folgenden Beruf:
+
+Gleisbauer/Gleisbauerin EFZ (Berufsfeld Verkehrswegbau).
 2 Lernende dürfen wie folgt in der Nacht arbeiten:
 
 ab dem
@@ -447,15 +447,16 @@ Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 Auf eine Woche Nachtarbeit folgt mindestens eine Woche Tagesarbeit.
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 4. Dezember 20076 über die Ausnahmen vom Verbot
-von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
+Die Verordnung des EVD vom 4. Dezember 200710 über die Ausnahmen vom
+Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird
+aufgehoben.
 Art. 11
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Juni 2008 in Kraft.
 
-6
+10
 
 6
 
