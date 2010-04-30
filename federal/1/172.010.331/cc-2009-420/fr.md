@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC)"
 short: "O-STAC"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100101-fr-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.010.331
 
 (O-STAC)
-du 24 juin 2009 (Etat le 1er janvier 2010)
+du 24 juin 2009 (Etat le 1er mai 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -63,10 +63,11 @@ d.
 
 le président du Tribunal fédéral;
 
-e.
+e.2
 
 les hôtes d’Etat invités par le Conseil fédéral ainsi que les élus, hôtes et
-délégations suisses et étrangers qu’il a désignés au cas par cas.
+délégations suisses et étrangers désignés dans des cas particuliers par lui ou
+l’Assemblée fédérale.
 
 2 D’autres personnes peuvent faire appel aux prestations du STAC moyennant une
 
@@ -80,6 +81,9 @@ et étrangers qu’ils ont désignés au cas par cas;
 RO 2009 3439
 1
 RS 172.010
+2
+Nouvelle teneur selon le ch. I de l'O du 21 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1571).
 
 1
 
@@ -87,12 +91,8 @@ RS 172.010
 
 Organisation de l’administration fédérale
 
-b.
-
-la Délégation administrative de l’Assemblée fédérale pour les membres du
-Conseil national et du Conseil des Etats ainsi que pour les collaborateurs des
-services du Parlement;
-
+b.3 l’Assemblée fédérale pour les membres du Conseil national et du Conseil
+des Etats et pour les collaborateurs des Services du Parlement;
 c.
 
 le tribunal fédéral pour ses membres.
@@ -153,15 +153,21 @@ Accord-cadre et commande
 demande avec les unités administratives qui font régulièrement appel aux prestations
 du STAC conformément à l’art. 2.
 2 Les accords-cadres sont régulièrement adaptés à la situation.
-3 Toutes les prestations sont commandées sur la base d'une offre de transport correspondante.
+
+3
 
 2
 
+Nouvelle teneur selon le ch. I de l'O du 21 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1571).
+
 Service de transport aérien de la Confédération
 
-Art. 5
-
 172.010.331
+
+3 Toutes les prestations sont commandées sur la base d'une offre de transport correspondante.
+
+Art. 5
 
 Organisation, planification et exécution
 
@@ -184,7 +190,7 @@ Coûts
 1 Les prestations de vol sont facturées aux unités administratives qui passent la
 
 commande au prix fort appliqué lors de l’utilisation civile du STAC (art. 41 de l’O
-du 5 avril 2006 sur les finances de la Confédération2).
+du 5 avril 2006 sur les finances de la Confédération4).
 2 Les coûts supplémentaires sont facturés séparément aux unités administratives qui
 
 passent la commande.
@@ -200,15 +206,15 @@ Art. 8
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 19 décembre 2001 sur les services de transport aérien de la Confédération3 est abrogée.
+L’ordonnance du 19 décembre 2001 sur les services de transport aérien de la Confédération5 est abrogée.
 Art. 9
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-2
-3
+4
+5
 
 RS 611.01
 [RO 2002 215]
