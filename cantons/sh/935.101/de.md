@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "935.101"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/74257/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/74258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14703"
 format: "pdf"
 ---
@@ -20,7 +20,10 @@ vom 25. Oktober 2005
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 27 des Gesetzes über das Gastgewerbe und den
 Kleinhandel mit alkoholhaltigen Getränken vom 13. Dezember
-2004 (Gastgewerbegesetz) 1) ,
+1)
+2004 (Gastgewerbegesetz) sowie in Ausführung des Bundesge6)
+setzes zum Schutz vor Passivrauchen vom 3. Oktober 2008 und
+der Verordnung zum Schutz vor Passivrauchen (Passivrauchschutzverordnung, PRSV) 7) vom 28. Oktober 2009, 8)
 verordnet:
 
 I
@@ -39,23 +42,17 @@ Die Dauer des Anlasses ist in der Bewilligung anzugeben.
 4
 Unklare Fälle sind von der zuständigen Gemeindebehörde dem
 Sekretariat des Departements des Innern zur Beurteilung zu überweisen.
-§ 2
-Jede gastgewerbliche Tätigkeit, die nicht als Gelegenheitsanlass Dauerqualifiziert wird oder ausdrücklich von der Bewilligungspflicht aus- bewilligungen
-genommen ist, sowie der Kleinhandel mit alkoholhaltigen Geträn-
 
 Amtsblatt 2005, S. 1461.
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 1
 
 935.101
 
-Gastgewerbeverordnung
-
-ken bedürfen einer Dauerbewilligung durch das Sekretariat des
-Departements des Innern.
+Dauerbewilligungen
 
 Auflagen
 
@@ -65,12 +62,14 @@ Pensionen
 
 Automaten
 
-Kleinhandel mit
-alkoholhaltigen
-Getränken
-
 2
 
+Gastgewerbeverordnung
+
+§ 2
+Jede gastgewerbliche Tätigkeit, die nicht als Gelegenheitsanlass
+qualifiziert wird oder ausdrücklich von der Bewilligungspflicht ausgenommen ist, sowie der Kleinhandel mit alkoholhaltigen Getränken bedürfen einer Dauerbewilligung durch das Sekretariat des
+Departements des Innern.
 § 3
 Die Bewilligung kann zum Schutze der Gesundheit oder zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit mit
 Auflagen verbunden werden.
@@ -93,17 +92,19 @@ der Landwirtschaft" der Vereinigung Kantonaler Feuerversicherungen verbindlich.
 § 6
 Der Standort von Automaten für die Abgabe von Speisen und alkoholfreien Getränken ist vom Aufsteller bzw. von der Aufstellerin
 dem Lebensmittelinspektorat mitzuteilen.
-§ 7
-Geschäftsbetriebe und deren Verkaufsstellen benötigen für jede
-Verkaufsstelle eine Bewilligung. Die Bewilligungen können auch an
-eine für die Verkaufsstelle verantwortliche Person am Hauptsitz
-ausgestellt werden.
 
 Schaffhauser Rechtsbuch 1997
 
+Gastgewerbeverordnung
+
 935.101
 
-Gastgewerbeverordnung
+§ 7
+Geschäftsbetriebe und deren Verkaufsstellen benötigen für jede Kleinhandel mit
+Verkaufsstelle eine Bewilligung. Die Bewilligungen können auch an alkoholhaltigen
+Getränken
+eine für die Verkaufsstelle verantwortliche Person am Hauptsitz
+ausgestellt werden.
 
 II.
 
@@ -140,17 +141,13 @@ und wer die verantwortliche Person ist.
 3
 Die zuständige Behörde kann weitere Angaben verlangen.
 § 10
-Leumund
 Als schlecht beleumdet gilt eine Person insbesondere:
-a) wenn sie in den letzten drei Jahren wegen eines Verbrechens
-oder eines Vergehens, das einen für die Wirtetätigkeit erheblichen Charaktermangel offenbart, verurteilt worden ist;
-b) wenn sie wegen Übertretung gesundheits-, lebensmittel- und
-wirtschaftspolizeilicher oder arbeitsrechtlicher Vorschriften in
-den letzten drei Jahren wiederholt bestraft worden ist;
+
+Leumund
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 3
 
@@ -158,6 +155,11 @@ Schaffhauser Rechtsbuch 1997
 
 Gastgewerbeverordnung
 
+a) wenn sie in den letzten drei Jahren wegen eines Verbrechens
+oder eines Vergehens, das einen für die Wirtetätigkeit erheblichen Charaktermangel offenbart, verurteilt worden ist;
+b) wenn sie wegen Übertretung gesundheits-, lebensmittel- und
+wirtschaftspolizeilicher oder arbeitsrechtlicher Vorschriften in
+den letzten drei Jahren wiederholt bestraft worden ist;
 c) wenn sie ihren finanziellen Verpflichtungen in schwerwiegender
 Weise nicht nachkommt.
 
@@ -199,29 +201,27 @@ Waschgelegenheiten aufzuweisen, die von den übrigen dem Gastwirtschaftsbetrieb 
 Änderung eines
 Betriebes
 
+4
+
 § 15
 Die Vergrösserung oder Verkleinerung eines Gastwirtschaftsbetriebes, eine Nutzungsänderung oder der Verzicht auf eine Bewilligung
 ist durch den Bewilligungsinhaber bzw. die Bewilligungsinhaberin
 der Bewilligungsbehörde schriftlich im Voraus zu melden.
 
+Schaffhauser Rechtsbuch 1997
+
+Gastgewerbeverordnung
+
 III.
 
-Präsenzpflicht
-
-4
+935.101
 
 Betriebsführung
 
 § 16
 1
-Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin hat unter
+Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin hat unter Präsenzpflicht
 Vorbehalt von Art. 13 Abs. 3 des Gastgewerbegesetzes während
-Schaffhauser Rechtsbuch 1997
-
-935.101
-
-Gastgewerbeverordnung
-
 der überwiegenden Dauer der Öffnungszeiten im Betrieb anwesend
 zu sein. Er bzw. sie hat dem Sekretariat des Departements des Innern jederzeit Auskunft über die Öffnungszeiten und Präsenzzeiten
 zu erteilen.
@@ -255,53 +255,107 @@ oder die Gäste stören.
 § 20
 Das Amtsblatt für den Kanton Schaffhausen kann unentgeltlich bei Amtsblatt
 der Staatskanzlei zur Auflage im Gastlokal bezogen werden 2) .
-§ 21
-Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin ist ver- Preisanschriften
-pflichtet, Art und Endpreis der Leistungen in geeigneter Weise bekannt zu geben gemäss Verordnung über die Bekanntgabe von
-Preisen 3) .
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+1/2011
 
 5
 
 935.101
 
-Nichtraucherschutz
+Preisanschriften
 
-Beherbergung
-
-Brandschutz
-
-6
+Passivraucherschutz 8)
 
 Gastgewerbeverordnung
 
-§ 22
+§ 21
+Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin ist verpflichtet, Art und Endpreis der Leistungen in geeigneter Weise bekannt zu geben gemäss Verordnung über die Bekanntgabe von
+3)
+Preisen .
+§ 22 8)
 1
-Für rauchende und nichtrauchende Gäste sind gemäss Art. 8
-Abs. 2 des Gastgewerbegesetzes in den ständig benutzten Wirtschaftsräumen getrennte Plätze anzubieten, soweit es die Betriebsverhältnisse zulassen. Wo mehrere klar abgegrenzte Raumteile bestehen, ist zumindest einer dieser Bereiche mit Nichtraucherplätzen zu versehen. In der Regel hat wenigstens ein Drittel
-des Platzangebotes aus Nichtraucherplätzen an separaten Tischen
-zu bestehen. Zweck, Grösse, Beschaffenheit, Ausstattung und Belüftungsmöglichkeit der Lokale sind zu berücksichtigen.
+Der Schutz vor Passivrauchen in gastgewerblichen Betrieben
+richtet sich nach der Bundesgesetzgebung.
 2
-Die Nichtraucherplätze sind deutlich zu bezeichnen.
+Zuständige kantonale Behörde für den Vollzug und die Erteilung
+von Bewilligungen für Raucherlokale (Raucherlokalbewilligung) ist
+das Departement des Innern (Gewerbepolizei).
 3
-Bei Neu- und Umbauten sind zumutbare Massnahmen zum Nichtraucherschutz zu realisieren. Dabei kann die Beratung des Lebensmittelinspektorates in Anspruch genommen werden.
-4
-Die Kontrolle obliegt dem Lebensmittelinspektorat. Das Sekretariat des Departements des Innern kann im Rahmen dieser Bestimmungen das Ausscheiden von Nichtraucherplätzen anordnen. Es
-fördert zusammen mit Gastro Schaffhausen und Fachstellen den
-Schutz nichtrauchender Gäste.
+Die Kontrolle obliegt dem interkantonalen Labor (Lebensmittelinspektorat).
+9)
+
+Meldepflicht bei
+Raucherräumen
+
+Bewilligung für
+Raucherlokale
+
+Bewilligungsgesuche
+
+6
+
+§ 22a
+Wer in einem gastgewerblichen Betrieb einen Raucherraum betreibt, muss dies der Gewerbepolizei melden.
+§ 22b 9)
+1
+Bewilligungsgesuche für Raucherlokale sind mit den vollständigen
+Unterlagen dem Departement des Innern (Gewerbepolizei) einzureichen.
+2
+Die Raucherlokalbewilligung wird der nach der Gastgewerbegesetzgebung für den Betrieb verantwortlichen Person (Bewilligungsinhaberin bzw. Bewilligungsinhaber) erteilt und gilt nur für die genehmigten Räume und Plätze. Sie ist persönlich und unter Vorbehalt von § 22d nicht übertragbar.
+3
+Vor Bewilligungserteilung darf ein Raucherlokal nicht betrieben
+werden.
+§ 22c 9)
+1
+Folgende Unterlagen sind dem Gesuch für ein Raucherlokal beizulegen:
+a) Vermasste und massstabsgetreue Grundrisspläne mit Angabe
+der Flächen aller dem Publikum zugänglichen Räume;
+b) Plan der Belüftung im Betrieb mit den technischen Daten der
+Lüftungsanlage;
+c) Bestätigung, dass nur Arbeitnehmerinnen und Arbeitnehmer
+beschäftigt werden, die einer Tätigkeit im Raucherlokal im Arbeitsvertrag zugestimmt haben;
+
+Schaffhauser Rechtsbuch 1997
+
+Gastgewerbeverordnung
+
+935.101
+
+d) schriftliche Einwilligung der Eigentümerin oder des Eigentümers
+bzw. der Vermieterin oder des Vermieters, den Betrieb als Raucherlokal führen zu dürfen.
+2
+Die zuständige Behörde kann weitere Angaben verlangen.
+§ 22d 9)
+1
+Bei einem Wechsel der Bewilligungsinhaberin oder des Bewilli- Änderung der
+gungsinhabers wird auf schriftliches Gesuch hin eine Änderung der Bewilligung
+Raucherlokalbewilligung auf die neue Bewilligungsinhaberin oder
+den Bewilligungsinhaber ausgestellt, sofern die Inhaberin bzw. der
+Inhaber des Betriebes (Pächter oder Eigentümer) unverändert
+bleibt.
+2
+Auf die Einreichung der Beilagen nach § 22b Abs. 1 kann bei unveränderten Verhältnissen verzichtet werden.
+9)
+
+§ 22e
+1
+Die Erteilung, die Änderung oder das Erlöschen der Raucherlo- Mitteilungen
+kalbewilligung wird dem interkantonalen Labor (Lebensmittelinspektorat), dem Arbeitsinspektorat, der Schaffhauser Polizei sowie der Gemeinde mitgeteilt.
+2
+Die Meldung über den Betrieb eines Raucherraums wird dem interkantonalen Labor (Lebensmittelinspektorat), dem Arbeitsinspektorat sowie der Schaffhauser Polizei mitgeteilt.
 § 23
 1
-In Beherbergungsbetrieben muss während der Nachtzeit eine für
+In Beherbergungsbetrieben muss während der Nachtzeit eine für Beherbergung
 die Sicherheit der Gäste verantwortliche Person anwesend sein.
 2
 Wo die Sicherheit der Gäste und eine schnelle Erreichbarkeit der
 verantwortlichen Person gewährleistet sind, kann die kantonale
 Feuerpolizei Ausnahmen bewilligen. Sie meldet solche Ausnahmebewilligungen dem Sekretariat des Departements des Innern.
 § 24
-Verantwortlich für die Einhaltung der geltenden Brandschutzbestimmungen ist der Bewilligungsinhaber bzw. die Bewilligungsinhaberin.
+Verantwortlich für die Einhaltung der geltenden Brandschutzbe- Brandschutz
+stimmungen ist der Bewilligungsinhaber bzw. die Bewilligungsinhaberin.
 2
 Tanzveranstaltungen sind bei Gelegenheitsanlässen der örtlichen
 Feuerpolizei zu melden und dürfen nicht durchgeführt werden, bevor die hierfür vorgesehenen Räume von dieser Behörde als geeignet erklärt worden sind.
@@ -311,14 +365,22 @@ Werden gastgewerblich genutzte Räume dekoriert, ist die Gemeinde vorgängig zuh
 
 Schaffhauser Rechtsbuch 1997
 
+1/2011
+
+7
+
 935.101
+
+Wirtschaftsschluss
+
+Auskunftspflicht
 
 Gastgewerbeverordnung
 
 § 25
 1
-Sofern die Gemeinde nichts anderes anordnet, wird nach Eintritt Wirtschaftsdes Wirtschaftsschlusses eine Toleranzzeit von einer halben Stun- schluss
-de bis zur definitiven Schliessung der Türen gewährt.
+Sofern die Gemeinde nichts anderes anordnet, wird nach Eintritt
+des Wirtschaftsschlusses eine Toleranzzeit von einer halben Stunde bis zur definitiven Schliessung der Türen gewährt.
 2
 Die Bewilligungsinhaber bzw. die Bewilligungsinhaberin oder die
 in ihrem Dienst stehenden Personen haben die Schliessstunde
@@ -326,16 +388,23 @@ rechtzeitig bekannt zu geben.
 3
 Hotelgäste dürfen nach der Schliessstunde bewirtet werden.
 § 26
-Das Sekretariat des Departements des Innern kann vom Bewilli- Auskunftspflicht
-gungsinhaber bzw. von der Bewilligungsinhaberin jederzeit Auskünfte einholen zur Abklärung, ob die Bewilligungsvoraussetzungen noch gegeben sind.
+Das Sekretariat des Departements des Innern kann vom Bewilligungsinhaber bzw. von der Bewilligungsinhaberin jederzeit Auskünfte einholen zur Abklärung, ob die Bewilligungsvoraussetzungen noch gegeben sind.
 
 IV.
+
+Organisation
+
+Prüfung
+
+Einsprache
+
+8
 
 Eignungsprüfung
 
 § 27
 1
-Die Eignungsprüfung sowie allfällige Nachprüfungen werden vom Organisation
+Die Eignungsprüfung sowie allfällige Nachprüfungen werden vom
 Sekretariat des Departements des Innern abgenommen. Prüfungstermine werden in der Regel alle zwei Monate angeboten.
 2
 Das Departement des Innern erlässt ein Prüfungsreglement.
@@ -347,7 +416,6 @@ Die Durchführung ergänzender Kurse bleibt privaten Anbietern
 überlassen.
 § 28
 1
-Prüfung
 Die Eignungsprüfung erstreckt sich auf folgende Sachgebiete:
 a) Lebensmittelrecht (Hygiene)
 b) Suchtprävention
@@ -356,13 +424,9 @@ c) Gastwirtschaftsrecht
 Je nach Vorkenntnissen des Kandidaten bzw. der Kandidatin
 können auch nur einzelne Sachgebiete geprüft werden.
 § 29
-Gegen Prüfungsentscheide kann innert 20 Tagen nach Mitteilung Einsprache
+Gegen Prüfungsentscheide kann innert 20 Tagen nach Mitteilung
 beim Departement des Innern schriftlich Einsprache erhoben werden. Die Betroffenen können Einsicht in ihre Prüfungsbogen verlangen.
 Schaffhauser Rechtsbuch 1997
-
-1/2006
-
-7
 
 935.101
 
@@ -370,19 +434,12 @@ Gastgewerbeverordnung
 
 V.
 
-Bewilligungsgebühren
-
-Alkoholabgabe
-
-Tarife und
-Rechnungsstellung
-
 Abgaben und Gebühren
 
 § 30
 1
-Die Gebühren im Sinne von Art. 24 des Gastgewerbegesetzes für
-die gastgewerblichen Bewilligungen bemessen sich nach Massgabe des Zeit- und Arbeitsaufwandes und der Bedeutung des Geschäfts. Namentlich werden die Aufwendungen des kantonalen Lebensmittelinspektorats und des Sekretariats des Departements des
+Die Gebühren im Sinne von Art. 24 des Gastgewerbegesetzes für Bewilligungsdie gastgewerblichen Bewilligungen bemessen sich nach Massga- gebühren
+be des Zeit- und Arbeitsaufwandes und der Bedeutung des Geschäfts. Namentlich werden die Aufwendungen des kantonalen Lebensmittelinspektorats und des Sekretariats des Departements des
 Innern berücksichtigt.
 2
 Für Gelegenheitsbewilligungen ist der Zeit- und Arbeitsaufwand
@@ -392,15 +449,17 @@ Fällen kann die Gebühr ermässigt oder ganz erlassen werden, insbesondere wenn
 Gebühren können auch erhoben werden für den Verwaltungsaufwand im Zusammenhang mit einem Bewilligungsverfahren, welches nicht zu einem materiellen Entscheid führt.
 § 31
 1
-Die Alkoholabgabe im Sinne von Art. 25 des Gastgewerbegesetzes für Gastwirtschaften mit Alkoholausschank sowie den Kleinhandel mit alkoholhaltigen Getränken bemisst sich nach der Art
+Die Alkoholabgabe im Sinne von Art. 25 des Gastgewerbegeset- Alkoholabgabe
+zes für Gastwirtschaften mit Alkoholausschank sowie den Kleinhandel mit alkoholhaltigen Getränken bemisst sich nach der Art
 und der Bedeutung des Betriebes.
 2
 Die als Zuschlag zu den Gebühren für Gelegenheitsbewilligungen
 erhobenen Alkoholabgaben werden von den Gemeinden halbjährlich dem Kanton unter Beilage einer Abrechnung überwiesen.
 § 32
 1
-Im Rahmen der vorstehenden Bestimmungen und der Verwal4)
-tungsgebührenverordnung gelten folgende Ansätze in Franken:
+Im Rahmen der vorstehenden Bestimmungen und der Verwal- Tarife und
+4)
+tungsgebührenverordnung gelten folgende Ansätze in Franken: Rechnungsstellung
 Gebühr
 Fr.
 Kleinstbetrieb,
@@ -416,8 +475,9 @@ Grosser Betrieb,
 wie Einkaufszentrum, Hotel,
 grosses Restaurant usw.
 1'800 - 1'900
-
-8
+Raucherlokal 9)
+100 - 300
+Schaffhauser Rechtsbuch 1997
 
 Alkoholabgabe
 Fr.
@@ -427,8 +487,9 @@ Fr.
 1'500
 
 1'900
+1/2011
 
-Schaffhauser Rechtsbuch 1997
+9
 
 935.101
 
@@ -443,10 +504,11 @@ Mahngebühren erhoben werden.
 4
 Bewilligungsgebühren und Alkoholabgaben für ausgestellte Bewilligungen werden nicht zurückerstattet.
 
+Prüfungsgebühren
+
 § 33
 1
-Die Prüfungsgebühr für alle drei Fächer der Eignungsprüfung zu- Prüfungsgebühren
-sammen beträgt 400 Franken.
+Die Prüfungsgebühr für alle drei Fächer der Eignungsprüfung zusammen beträgt 400 Franken.
 2
 Die Prüfungsgebühr für ein einzelnes Fach beträgt 200 Franken.
 3
@@ -455,43 +517,62 @@ oder teilweise zurückerstattet, wenn der Bewerber aus entschuldbaren Gründen d
 
 VI.
 
+Aufhebung und
+Änderung
+bisherigen
+Rechts
+
 Übergangs- und Schlussbestimmungen
 
 § 34
 1
-Die Verordnung über das Gastgewerbe und den Handel mit alko- Aufhebung und
-Änderung
-holhaltigen Getränken vom 1. Oktober 1996 wird aufgehoben.
-bisherigen
+Die Verordnung über das Gastgewerbe und den Handel mit alkoholhaltigen Getränken vom 1. Oktober 1996 wird aufgehoben.
 2
-Die Verordnung über die Abgabe offizieller Drucksachen vom 17. Rechts
+Die Verordnung über die Abgabe offizieller Drucksachen vom 17.
 Januar 1978 wird wie folgt geändert:
 § 3 lit. a Ziff. 5 und 8
 5. Aufgehoben
 8. die Gastwirtschaften
-§ 35
+
 In-Kraft-Treten
+
+10
+
+§ 35
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
-5)
 2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
 1
-
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
-
-SHR 935.100.
-vgl. SHR 170.503.
-SR 942.211.
-SHR 172.201.
-Amtsblatt 2005, S. 1461.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2006
+Gastgewerbeverordnung
 
-9
+935.101
+
+Fussnoten:
+1) SHR 935.100.
+2) vgl. SHR 170.503.
+3) SR 942.211.
+4) SHR 172.201.
+5) Amtsblatt 2005, S. 1461.
+6) SR 818.31.
+7) SR 818.311.
+8) Fassung gemäss RRB vom 9. März 2010, in Kraft getreten
+am 1. Mai 2010 (Amtsblatt 2010, S. 369).
+9) Eingefügt durch RRB vom 9. März 2010, in Kraft getreten am
+1. Mai 2010 (Amtsblatt 2010, S. 369).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+11
+
+935.101
+
+12
+
+Gastgewerbeverordnung
+
+Schaffhauser Rechtsbuch 1997
