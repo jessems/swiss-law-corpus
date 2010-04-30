@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "951.01"
 title: "LOI organisant la Banque Cantonale Vaudoise"
 lang: "fr"
-version: "2007-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b87d1612-7615-4e67-9815-afc417069286/html"
+version: "2010-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/af6d2951-7d4f-4c5f-9928-14e105651d95/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19858"
 format: "portal-html"
 ---
@@ -27,9 +27,9 @@ décrète
 
 ###### Art. 1 Forme juridique
 
-<sup>1</sup> La Banque Cantonale Vaudoise (ci-après: la Banque), instituée par le décret du Grand Conseil du Canton de Vaud du 19 décembre 1845[^1] , est une société anonyme de droit public non soumise au Code des obligations[^2] , au sens de l'article 763, alinéa 2, de ce code.
+<sup>1</sup> La Banque Cantonale Vaudoise (ci-après: la Banque), instituée par le décret du Grand Conseil du Canton de Vaud du 19 décembre 1845 , est une société anonyme de droit public non soumise au Code des obligations[^1] , au sens de l'article 763, alinéa 2, de ce code.
 
-<sup>2</sup> Pour autant que la présente loi ni les statuts de la banque ne contiennent de dispositions contraires, les dispositions du Code des obligations sont applicables à la Banque à titre supplétif, sous réserve des dispositions de la législation fédérale applicables aux banques[^3] .
+<sup>2</sup> Pour autant que la présente loi ni les statuts de la banque ne contiennent de dispositions contraires, les dispositions du Code des obligations sont applicables à la Banque à titre supplétif, sous réserve des dispositions de la législation fédérale applicables aux banques[^2] .
 
 ###### Art. 2 Siège
 
@@ -39,7 +39,7 @@ décrète
 
 <sup>1</sup> Sa durée est indéterminée.
 
-###### Art. 4 But[^4]
+###### Art. 4 But[^3]
 
 <sup>1</sup> Son but est l'exploitation d'une banque universelle de proximité. A ce titre, elle contribue, dans les différentes régions du canton, au développement de toutes les branches de l'économie privée et au financement des tâches des collectivités et corporations publiques. Elle contribue également à satisfaire aux besoins du crédit hypothécaire du canton. Elle gère ses risques selon les règles prudentielles d'usage.
 
@@ -47,7 +47,7 @@ décrète
 
 <sup>3</sup> Elle traite toutes les opérations autorisées par ses statuts, dans le cadre de la législation fédérale applicable aux banques. Pour atteindre son but, elle peut acheter et vendre des immeubles, prendre des participations ou créer des sociétés filiales.
 
-<sup>4</sup> En vertu de l'article 763, alinéa 2 CO[^2] , le Conseil d'Etat veille à l'accomplissement des missions générales définies à l'article 4, notamment sur la base des informations transmises dans le cadre de l'article 13.
+<sup>4</sup> En vertu de l'article 763, alinéa 2 CO[^1] , le Conseil d'Etat veille à l'accomplissement des missions générales définies à l'article 4, notamment sur la base des informations transmises dans le cadre de l'article 13.
 
 ###### Art. 5 Rayon d'activité
 
@@ -55,15 +55,17 @@ décrète
 
 <sup>2</sup> Dans l'intérêt de l'économie vaudoise, elle est habilitée à exercer son activité ailleurs en Suisse et à l'étranger.
 
-###### Art. 6 Capital-actions[^5]
+###### Art. 6 Capital-actions[^4]
 
 <sup>1</sup> Son capital-actions est fixé par décision de l'Assemblée générale des actionnaires, sous réserve de l'approbation du Conseil d'Etat.
 
 <sup>2</sup> L'Assemblée générale peut, pour des motifs objectivement fondés, supprimer le droit de souscription préférentiel des actionnaires s'il n'en résulte pas une inégalité de traitement ou un préjudice non justifié par le but de la Banque.
 
-###### Art. 7 Gérance de la Caisse d'Epargne Cantonale Vaudoise[^6]
+<sup>3</sup> L'Etat détient la majorité absolue du capital-actions.
 
-<sup>1</sup> La Banque est chargée de l'administration et de la gérance de la Caisse d'Epargne Cantonale Vaudoise, instituée par décret du 26 juin 1848[^7] .
+###### Art. 7 Gérance de la Caisse d'Epargne Cantonale Vaudoise[^5]
+
+<sup>1</sup> La Banque est chargée de l'administration et de la gérance de la Caisse d'Epargne Cantonale Vaudoise, instituée par décret du 26 juin 1848[^6] .
 
 # Chapitre II Organisation
 
@@ -73,7 +75,7 @@ décrète
 
 <sup>2</sup> L'Assemblée générale des actionnaires a la compétence de modifier les statuts sous réserve de l'approbation du Conseil d'Etat.
 
-###### Art. 9 b) Organes[^8]
+###### Art. 9 b) Organes[^7]
 
 <sup>1</sup> Les organes de la Banque sont
 
@@ -84,7 +86,7 @@ décrète
 - e. la Révision interne
 - f. l'Organe de révision
 
-###### Art. 10 Assemblée générale des actionnaires[^9] – a) Compétences
+###### Art. 10 Assemblée générale des actionnaires[^8] – a) Compétences
 
 <sup>1</sup> L'Assemblée générale des actionnaires a le droit inaliénable :
 
@@ -106,7 +108,7 @@ décrète
 
 <sup>4</sup> Chaque action donne droit à une voix.
 
-###### Art. 12 Conseil d'administration[^10] – a) Organisation
+###### Art. 12 Conseil d'administration[^9] – a) Organisation
 
 <sup>1</sup> Le Conseil d'administration se compose de sept, neuf ou onze membres, dont :
 
@@ -126,7 +128,7 @@ décrète
 
 <sup>6</sup> Le président du Conseil d'administration n'exerce aucune activité entraînant un conflit d'intérêts avec ceux de la Banque. Chaque membre du Conseil d'administration doit régler ses affaires personnelles et professionnelles de manière à éviter les conflits d'intérêts avec la Banque.
 
-###### Art. 12a b) Comités du Conseil d'administration[^11]
+###### Art. 12a b) Comités du Conseil d'administration[^10]
 
 <sup>1</sup> Le Conseil d'administration peut déléguer certaines de ses attributions à des comités constitués en son sein, dans la mesure où les dispositions légales permettent une telle délégation.
 
@@ -136,7 +138,7 @@ décrète
 
 <sup>4</sup> Le Conseil d'administration veille à s'informer.
 
-###### Art. 13 c) Compétences[^12]
+###### Art. 13 c) Compétences[^11]
 
 <sup>1</sup> Le Conseil d'administration définit la politique générale de la Banque.
 
@@ -150,28 +152,28 @@ décrète
 - b. il fixe l'organisation et définit les compétences à l'aide de règlements et tableaux de compétences ;
 - c. il décide la politique d'investissement, de développement et de gestion des risques de la Banque et en réexamine périodiquement l'adéquation ;
 - d. il veille à la mise en oeuvre et au maintien de systèmes de reddition des comptes et de planification financière répondant aux exigences de la Banque ainsi que d'un dispositif satisfaisant de contrôles interne et externe ;
-- e. il désigne le réviseur indépendant, au sens de la législation applicable aux banques[^3] ; il propose à l'Assemblée générale des actionnaires de le désigner également en qualité d'Organe de révision au sens du Code des obligations[^2] ;
+- e. il désigne la société d'audit, au sens de la législation applicable aux banques[^2] ; il propose à l'Assemblée générale des actionnaires de la désigner également en qualité d'Organe de révision au sens du Code des obligations[^1] ;
 - f. il établit les rapports, comptes et autres documents et propositions destinés à l'Assemblée générale des actionnaires ;
 - g. il présente au Conseil d'Etat des propositions pour la nomination de son ou de ses vice-présidents et de son secrétaire ;
 - h. il présente au Conseil d'Etat des propositions pour la nomination du président de la Direction générale ;
 - i. il fixe, d'entente avec le Conseil d'Etat, les conditions d'engagement de son président ;
 - j. il nomme et révoque le chef et les membres de la Révision interne ;
 - k. il décide de la création et de la suppression de succursales ainsi que de la création de filiales ;
-- l. si la Banque remplit les exigences du droit fédéral, il détermine le taux hypothécaire servant de référence en matière de fixation des loyers. Il communique les critères généraux utilisés à cette fin.
+- l. ...
 
 <sup>5</sup> Il remplit, en outre, les tâches qui ne sont pas confiées à d'autres organes par la loi, les statuts ou les règlements.
 
-###### Art. 14 …[^13]
+###### Art. 14 …[^12]
 
-###### Art. 15 …[^14]
+###### Art. 15 …[^13]
 
-###### Art. 16 Direction générale[^15] – a) Composition
+###### Art. 16 Direction générale[^14] – a) Composition
 
 <sup>1</sup> La Direction générale est composée d'un président nommé par le Conseil d'Etat, sur proposition du Conseil d'administration, et de membres nommés par le Conseil d'administration.
 
 <sup>2</sup> Le président et les membres de la direction générale sont tenus de se démettre de leurs fonctions à la fin de l'année civile au cours de laquelle ils atteignent 65 ans.
 
-###### Art. 17 b) Compétences[^16]
+###### Art. 17 b) Compétences[^15]
 
 <sup>1</sup> La Direction générale assume la gestion de la Banque, dans les limites de ses compétences.
 
@@ -181,19 +183,19 @@ décrète
 
 <sup>1</sup> La révision est assurée par la Révision interne et par un Organe de révision.
 
-###### Art. 19 b) Révision interne[^17]
+###### Art. 19 b) Révision interne[^16]
 
 <sup>1</sup> La Révision interne, qui relève du Conseil d'administration, effectue des contrôles réguliers portant sur toute l'activité de la Banque.
 
 <sup>2</sup> L'article 17, alinéa 2, s'applique par analogie au chef et aux membres de la Révision interne.
 
-###### Art. 20 c) Organe de révision[^18]
+###### Art. 20 c) Organe de révision[^17]
 
-<sup>1</sup> L'Organe de révision assure la vérification prévue par le Code des obligations[^2] .
+<sup>1</sup> L'Organe de révision assure la vérification prévue par le Code des obligations[^1] .
 
 <sup>2</sup> Il est désigné par l'Assemblée générale, sur proposition du Conseil d'administration. Son indépendance doit être assurée par un tournus régulier des personnes qui dirigent la révision et de l'organe de révision lui-même.
 
-###### Art. 20a Transparence des rémunérations[^19]
+###### Art. 20a Transparence des rémunérations[^18]
 
 <sup>1</sup> Le Conseil d'Etat prend connaissance des modalités et de la quotité des rémunérations des membres du Conseil d'administration qu'il nomme directement.
 
@@ -205,11 +207,11 @@ aux personnes auxquelles le Conseil d'administration a délégué tout ou partie
 
 doivent être spécifiées dans le rapport annuel de gestion.
 
-###### Art. 21 Surveillance de la CFB et responsabilité des organes[^20]
+###### Art. 21 Surveillance de la FINMA et responsabilité des organes[^19]
 
-<sup>1</sup> La Banque est soumise à la surveillance intégrale de la Commission fédérale des banques, conformément à l'article 3a, alinéa 2, de la loi fédérale sur les banques et les caisses d'épargne[^21] .
+<sup>1</sup> La Banque est soumise à la surveillance intégrale de l'Autorité fédérale de surveillance des marchés financiers (FINMA), en application de la loi fédérale sur la surveillance des marchés financiers[^20] .
 
-<sup>2</sup> Les membres des organes de la Banque, qu'ils soient nommés par l'Etat ou par l'Assemblée générale, répondent, à l'égard de la Banque de même qu'envers chaque actionnaire ou créancier de cette dernière, du dommage qu'ils leur causent en manquant intentionnellement ou par négligence à leurs devoirs. Au surplus, la responsabilité de la Banque et des membres de ses organes est régie exclusivement par la loi fédérale sur les banques et les caisses d'épargne du 8 novembre 1934.
+<sup>2</sup> Les membres des organes de la Banque, qu'ils soient nommés par l'Etat ou par l'Assemblée générale, répondent, à l'égard de la Banque de même qu'envers chaque actionnaire ou créancier de cette dernière, du dommage qu'ils leur causent en manquant intentionnellement ou par négligence à leurs devoirs. Au surplus, la responsabilité de la Banque et des membres de ses organes est régie exclusivement par la loi fédérale sur les banques et les caisses d'épargne du 8 novembre 1934[^2].
 
 # Chapitre III Dissolution
 
@@ -237,7 +239,7 @@ doivent être spécifiées dans le rapport annuel de gestion.
 
 <sup>3</sup> Les actionnaires de la BCV reçoivent également de nouveaux titres en fonction de la valeur nominale de leurs anciennes actions.
 
-<sup>4</sup> Les actionnaires des deux établissements dont les droits de caractère civil seraient lésés peuvent saisir la Cour civile du Tribunal cantonal dans un délai de 30 jours dès la publication de la décision du Conseil d'Etat. Les règles du Code de procédure civile[^22] sont applicables, la cause étant instruite et jugée selon la procédure ordinaire.
+<sup>4</sup> Les actionnaires des deux établissements dont les droits de caractère civil seraient lésés peuvent saisir la Cour civile du Tribunal cantonal dans un délai de 30 jours dès la publication de la décision du Conseil d'Etat. Les règles du Code de procédure civile[^21] sont applicables, la cause étant instruite et jugée selon la procédure ordinaire.
 
 <sup>5</sup> Le Conseil d'Etat détermine la valeur nominale des actions de la banque fusionnée, décide de l'augmentation de son capital-actions au 31 décembre 1995 et en arrête les modalités.
 
@@ -253,7 +255,7 @@ doivent être spécifiées dans le rapport annuel de gestion.
 
 <sup>1</sup> Le Conseil d'Etat nomme les organes de la banque fusionnée au 31 décembre 1995, à savoir les membres du Conseil d'administration, du Comité de banque, de la Direction générale, de la Révision interne ainsi que l'Organe de révision.
 
-<sup>2</sup> Le Conseil d'Etat nomme comme membres du Conseil d'administration de la banque fusionnée ceux des membres du Conseil général du CFV et du Conseil d'administration de la BCV qui remplissent au 30 décembre 1995 les conditions fixées à l'article 9, alinéa 5, de la loi du 25 mai 1981 organisant la Banque Cantonale Vaudoise[^23] .
+<sup>2</sup> Le Conseil d'Etat nomme comme membres du Conseil d'administration de la banque fusionnée ceux des membres du Conseil général du CFV et du Conseil d'administration de la BCV qui remplissent au 30 décembre 1995 les conditions fixées à l'article 9, alinéa 5, de la loi du 25 mai 1981 organisant la Banque Cantonale Vaudoise .
 
 <sup>3</sup> Il désigne le président et le ou les vice-présidents.
 
@@ -269,7 +271,7 @@ doivent être spécifiées dans le rapport annuel de gestion.
 
 <sup>1</sup> Les dispositions contenues aux articles 25 à 28 et 30 s'appliquent à titre dérogatoire et unique, à l'occasion de la fusion.
 
-###### Art. 31a Dispositions transitoires de la loi du 25.06.2002
+###### Art. 31a Dispositions transitoires de la loi du 25.06.2002[^22]
 
 <sup>1</sup> Dans l'attente de l'adoption d'une disposition générale concernant les mandats donnés par l'Etat à ses représentants au sein d'organes de personnes morales, le Conseil d'Etat dote d'un mandat les membres du Conseil d'administration qu'il nomme au sens del'article 12, alinéa 1, lettres a et b.
 
@@ -283,30 +285,30 @@ doivent être spécifiées dans le rapport annuel de gestion.
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: RA 1845 p.713
-[^2]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^3]: Voir loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0) et l'ensemble de la section RS 952
-[^4]: Historique: Modif. 2 du 30.01.2007 (Modification Al. 1-3; entrée en vigueur au 01.04.2007; Introduction Al. 4; entrée en vigueur au 01.04.2007)
-[^5]: Historique: Modif. 3 du 02.03.2010 (Introduction Al. 3; entrée en vigueur au 01.05.2010)
-[^6]: Historique: Modif. 4 du 08.12.2020 (Abrogation tArt; entrée en vigueur au 01.03.2021; Abrogation Al. 1; entrée en vigueur au 01.03.2021; Introduction Art. 32a; entrée en vigueur au 01.03.2021)
-[^7]: RA 1848 p.130
-[^8]: Historique: Modif. 1 du 25.06.2002 (Abrogation Al. 1 c; entrée en vigueur au 01.11.2002)
-[^9]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 1 b,e; entrée en vigueur au 01.11.2002)
-[^10]: Historique: Modif. 1 du 25.06.2002 (Modification Art. 12; entrée en vigueur au 01.11.2002) / Modif. 2 du 30.01.2007 (Modification Al. 2; entrée en vigueur au 01.04.2007; Introduction Al. 2bis; entrée en vigueur au 01.04.2007) / Modif. 5 du 12.11.2024 (Modification Al. 5; entrée en vigueur au 01.03.2025)
-[^11]: Historique: Modif. 1 du 25.06.2002 (Introduction Art. 12a; entrée en vigueur au 01.11.2002)
-[^12]: Historique: Modif. 1 du 25.06.2002 (Modification Art. 13; entrée en vigueur au 01.11.2002) / Modif. 2 du 30.01.2007 (Modification Al. 2,h,l; entrée en vigueur au 01.04.2007) / Modif. 3 du 02.03.2010 (Introduction Art. 6, Al. 3; entrée en vigueur au 01.05.2010; Modification Al. 4 e; entrée en vigueur au 01.05.2010; Abrogation Al. 4 l; entrée en vigueur au 01.05.2010)
-[^13]: Historique: Modif. 1 du 25.06.2002 (Abrogation Art. 14; entrée en vigueur au 01.11.2002)
-[^14]: Historique: Modif. 1 du 25.06.2002 (Abrogation Art. 15; entrée en vigueur au 01.11.2002)
-[^15]: Historique: Modif. 2 du 30.01.2007 (Modification Art. 16; entrée en vigueur au 01.04.2007) / Modif. 5 du 12.11.2024 (Modification Al. 2; entrée en vigueur au 01.03.2025)
-[^16]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 2; entrée en vigueur au 01.11.2002)
-[^17]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 1; entrée en vigueur au 01.11.2002)
-[^18]: Historique: Modif. 2 du 30.01.2007 (Modification Al. 2; entrée en vigueur au 01.04.2007)
-[^19]: Historique: Modif. 2 du 30.01.2007 (Introduction Art. 20a; entrée en vigueur au 01.04.2007)
-[^20]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 2; entrée en vigueur au 01.11.2002) / Modif. 3 du 02.03.2010 (Introduction Art. 6, Al. 3; entrée en vigueur au 01.05.2010; Modification Al. t,1; entrée en vigueur au 01.05.2010)
-[^21]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^22]: Code de procédure civile du 14.12.1966 (BLV 270.11)
-[^23]: RA 1981 p.137
-[^24]: Correspond aux articles 2 et 3 de la loi modifiante du 25.06.2002
-[^25]: Loi fédérale du 22.06.2007 sur l’Autorité fédérale de surveillance des marchés financiers (RS 956.1)
+[^1]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^2]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^3]: Historique: Modif. 2 du 30.01.2007 (Modification Al. 1-3; entrée en vigueur au 01.04.2007; Introduction Al. 4; entrée en vigueur au 01.04.2007)
+[^4]: Historique: Modif. 3 du 02.03.2010 (Introduction Al. 3; entrée en vigueur au 01.05.2010)
+[^5]: Historique: Modif. 4 du 08.12.2020 (Abrogation tArt; entrée en vigueur au 01.03.2021; Abrogation Al. 1; entrée en vigueur au 01.03.2021; Introduction Art. 32a; entrée en vigueur au 01.03.2021)
+[^6]: RA 1848 p.130
+[^7]: Historique: Modif. 1 du 25.06.2002 (Abrogation Al. 1 c; entrée en vigueur au 01.11.2002)
+[^8]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 1 b,e; entrée en vigueur au 01.11.2002)
+[^9]: Historique: Modif. 1 du 25.06.2002 (Modification Art. 12; entrée en vigueur au 01.11.2002) / Modif. 2 du 30.01.2007 (Modification Al. 2; entrée en vigueur au 01.04.2007; Introduction Al. 2bis; entrée en vigueur au 01.04.2007) / Modif. 5 du 12.11.2024 (Modification Al. 5; entrée en vigueur au 01.03.2025)
+[^10]: Historique: Modif. 1 du 25.06.2002 (Introduction Art. 12a; entrée en vigueur au 01.11.2002)
+[^11]: Historique: Modif. 1 du 25.06.2002 (Modification Art. 13; entrée en vigueur au 01.11.2002) / Modif. 2 du 30.01.2007 (Modification Al. 2,h,l; entrée en vigueur au 01.04.2007) / Modif. 3 du 02.03.2010 (Modification Al. 4 e; entrée en vigueur au 01.05.2010; Abrogation Al. 4 l; entrée en vigueur au 01.05.2010)
+[^12]: Historique: Modif. 1 du 25.06.2002 (Abrogation Art. 14; entrée en vigueur au 01.11.2002)
+[^13]: Historique: Modif. 1 du 25.06.2002 (Abrogation Art. 15; entrée en vigueur au 01.11.2002)
+[^14]: Historique: Modif. 2 du 30.01.2007 (Modification Art. 16; entrée en vigueur au 01.04.2007) / Modif. 5 du 12.11.2024 (Modification Al. 2; entrée en vigueur au 01.03.2025)
+[^15]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 2; entrée en vigueur au 01.11.2002)
+[^16]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 1; entrée en vigueur au 01.11.2002)
+[^17]: Historique: Modif. 2 du 30.01.2007 (Modification Al. 2; entrée en vigueur au 01.04.2007)
+[^18]: Historique: Modif. 2 du 30.01.2007 (Introduction Art. 20a; entrée en vigueur au 01.04.2007)
+[^19]: Historique: Modif. 1 du 25.06.2002 (Modification Al. 2; entrée en vigueur au 01.11.2002) / Modif. 3 du 02.03.2010 (Modification Al. t,1; entrée en vigueur au 01.05.2010)
+[^20]: Loi fédérale du 22.06.2007 sur l’Autorité fédérale de surveillance des marchés financiers (RS 956.1)
+[^21]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^22]: Correspond aux articles 2 et 3 de la loi modifiante du 25.06.2002
+[^23]: Code de procédure civile du 14.12.1966 (BLV 270.11)
+[^24]: RA 1845 p.713
+[^25]: Voir loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0) et l'ensemble de la section RS 952
 [^26]: Code des obligations du 30 mars 1911, RS 220
-[^27]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^27]: RA 1981 p.137
