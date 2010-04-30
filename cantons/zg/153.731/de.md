@@ -3,60 +3,65 @@ jurisdiction: "ZG"
 number: "153.731"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/105165/de"
+version: "2010-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.731/versions/750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20113"
-format: "pdf"
+format: "lexwork"
 ---
 
 153.731
 
-Verfügung
-über die Delegation von Entscheidungsbefugnissen
-der Volkswirtschaftsdirektion
-an das Amt für Wirtschaft und Arbeit
-vom 2. Oktober 20091)
+Verfügung über die Delegation von Entscheidungsbefugnissen der Volkswirtschaftsdirektion an das Amt für Wirtschaft und Arbeit
+
+Vom 2. Oktober 2009 (Stand 1. Mai 2010)
+
 Die Volkswirtschaftsdirektion des Kantons Zug,
-gestützt auf § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19982), § 2 des Einführungsgesetzes zum Bundesgesetz
-über Aufenthalt und Niederlassung der Ausländer vom 28. November 19963)
-§ 6 Bst. zi und zk der Delegationsverordnung vom 23. November 1999
-(DelVO)4),
+
+gestützt auf § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998[^1], § 2 des Einführungsgesetzes zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer vom 28. November 1996[^2], § 6 Bst. zi und zk der Delegationsverordnung vom 23. November 1999[^3] und § 1 Bst. c der Verordnung zum Einführungsgesetz zum Schweizerischen Obligationenrecht vom 25. November 2003[^4], \*
+
 verfügt:
-1. Dem Amt für Wirtschaft und Arbeit wird die Entscheidungsbefugnis in
-folgenden Bereichen übertragen:
-a) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und
-Handel5) (Arbeitsgesetz; § 6 Bst. zi DelVO);
-b) Erteilung von Bewilligungen für ausländische Arbeitskräfte mit einer
-Dauer von mehr als einem Jahr;
-c) Tätigkeit als Kontrollorgan gemäss Bundesgesetz über Massnahmen
-zur Bekämpfung der Schwarzarbeit (BGSA)6) sowie Delegation von
+
+###### Ziff. 1
+
+<sup>1</sup> Dem Amt für Wirtschaft und Arbeit wird die Entscheidungsbefugnis in folgenden Bereichen übertragen:
+
+- a) Vollzug des Bundesgesetzes über die Arbeit in Industrie, Gewerbe und Handel[^5] (Arbeitsgesetz; § 6 Bst. zi DelVO);
+- b) Erteilung von Bewilligungen für ausländische Arbeitskräfte mit einer Dauer von mehr als einem Jahr;
+- c) Tätigkeit als Kontrollorgan gemäss Bundesgesetz über Massnahmen zur Bekämpfung der Schwarzarbeit (BGSA)[^6] sowie Delegation von Kontrolltätigkeiten an Dritte gemäss Verordnung über Massnahmen zur Bekämpfung der Schwarzarbeit[^7] (§ 6 Bst. zk DelVO);
+- d) \* Vollzug des Bundesgesetzes über das Gewerbe der Reisenden[^8].
+
+###### Ziff. 2
+
+<sup>1</sup> Diese Verfügung ersetzt die Verfügung vom 3. Dezember 2007[^9].
+
+###### Ziff. 3
+
+<sup>1</sup> Sie tritt am 1. Oktober 2009 in Kraft.
 
 GS 30, 299
-BGS 153.1
-3)
-BGS 122.5
-4)
-BGS 153.3
-5)
-SR 822.11
-6)
-SR 822.41
-1)
-2)
 
-1
-2. A. – 1. 1. 2010 – 9
+# Änderungstabelle - Nach Beschluss
 
-153.731
-Kontrolltätigkeiten an Dritte gemäss Verordnung über Massnahmen
-zur Bekämpfung der Schwarzarbeit1) (§ 6 Bst. zk DelVO);
-2. Diese Verfügung ersetzt die Verfügung vom 3. Dezember 20072).
-3. Sie tritt am 1. Oktober 2009 in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 02.10.2009 | 01.10.2009 | Erlass | Erstfassung | GS 30, 299 |
+| 13.04.2010 | 01.05.2010 | Ingress | geändert | GS 30, 469 |
+| 13.04.2010 | 01.05.2010 | Ziff. 1 Abs. 1, d) | eingefügt | GS 30, 469 |
 
-1)
-2)
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.10.2009 | 01.10.2009 | Erstfassung | GS 30, 299 |
+| Ingress | 13.04.2010 | 01.05.2010 | geändert | GS 30, 469 |
+| Ziff. 1 Abs. 1, d) | 13.04.2010 | 01.05.2010 | eingefügt | GS 30, 469 |
 
-SR 822.411
-GS 29, 531
+[^1]: BGS 153.1
+[^2]: BGS 122.5
+[^3]: BGS 153.3
+[^4]: BGS 216.12
+[^5]: SR 822.11
+[^6]: SR 822.41
+[^7]: SR 822.411
+[^8]: SR 943.1
+[^9]: GS 29, 531
