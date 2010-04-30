@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.111"
 title: "Vollzugsverordnung zum Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/81759/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/81761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16589"
 format: "pdf-layout"
 ---
@@ -235,7 +235,7 @@ Das Amt für Landwirtschaft vollzieht die §§ 15 bis 20 LG sowie die Bestimmung
 
 <sup>2</sup> Der gemeinschaftliche Zusammenschluss von mehreren Grundeigentümern wird in der Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979[^18] geregelt.
 
-###### § 31 Beitragsberechtigte Massnahmen und Beitragshöhe
+###### § 31[^19] Beitragsberechtigte Massnahmen und Beitragshöhe
 
 <sup>1</sup> Die beitragsberechtigten Kosten richten sich nach Art. 14 ff. SVV.
 
@@ -251,9 +251,11 @@ Das Amt für Landwirtschaft vollzieht die §§ 15 bis 20 LG sowie die Bestimmung
 - h) Wasser- und Elektrizitätsversorgungen, Milchleitungen: 35 %;
 - i) periodische Wiederinstandstellung von Erschliessungsanlagen, Anlagen zur Erhaltung und Verbesserung des Wasserhaushaltes und Wasserversorgungen: 35 %.
 
-<sup>3</sup> Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV) vom 26. November 2003[^19] pauschale Beiträge auf Grund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale Beitragssatz beträgt 25 %.
+<sup>3</sup> Für Ökonomie- und Alpgebäude werden gemäss Verordnung des BLW über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV) vom 26. November 2003[^20] pauschale Beiträge auf Grund des anrechenbaren Raumprogrammes pro Element, Gebäudeteil oder Einheit gewährt. Der maximale Beitragssatz beträgt 25 %.
 
 <sup>4</sup> Für gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler Erzeugnisse beträgt der maximale Beitragssatz 25 %.
+
+<sup>5</sup> Für Projekte zur regionalen Entwicklung und zur Förderung von einheimischen und regionalen Produkten, an denen die Landwirtschaft vorwiegend beteiligt ist (Art. 93 Abs. 1 Bst. c des Bundesgesetzes vom 29. April 1998 über die Landwirtschaft[^21] LwG) beträgt der maximale Beitragssatz 32 %.
 
 ###### § 32 Mindestbeträge
 
@@ -263,11 +265,11 @@ Beiträge (Bund, Kanton und Bezirk) unter Fr. 10 000.-- sowie Investitionskredit
 
 ###### § 33 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober 1991[^20]).
+<sup>1</sup> Der Regierungsrat ist beschwerdeberechtigte Aufsichtsbehörde (Art. 83 Abs. 3 des Bundesgesetzes über das bäuerliche Bodenrecht [BGBB] vom 4. Oktober 1991[^22]).
 
 <sup>2</sup> Er erlässt Weisungen über die Aufsicht.
 
-###### § 34[^21] Amt für Landwirtschaft
+###### § 34[^23] Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft
 
@@ -286,9 +288,9 @@ Die Steuerverwaltung
 - b) setzt die Belastungsgrenze fest (Art. 73 BGBB);
 - c) bestimmt den Durchschnittpreis pro m<sup>2</sup> landwirtschaftlicher Nutzfläche sowie den Zeitwert der Gebäude (Art. 66 BGBB).
 
-###### § 36[^22]
+###### § 36[^24]
 
-###### § 37[^23] Zivilstandsamt
+###### § 37[^25] Zivilstandsamt
 
 Das Zivilstandsamt am Ort des Grundstückes, des Wohnsitzes oder des Heimatortes des bisherigen Eigentümers reicht dem Grundbuchamt und dem Amt für Landwirtschaft auf deren Verlangen ein Verzeichnis der nach BGBB kaufs- und vorkaufsberechtigten Verwandten ein.
 
@@ -302,11 +304,11 @@ Die Gemeinden können Grundbuchanmerkungen nach Art. 86 BGBB verlangen.
 
 # XIII. Landwirtschaftliches Pachtrecht
 
-###### § 40[^24] Volkswirtschaftsdepartement
+###### § 40[^26] Volkswirtschaftsdepartement
 
-Das Volkswirtschaftsdepartement ist zur Einsprache gegen die Zupacht (Art. 33 des Bundesgesetzes über die landwirtschaftliche Pacht [LPG][^25]) sowie den Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
+Das Volkswirtschaftsdepartement ist zur Einsprache gegen die Zupacht (Art. 33 des Bundesgesetzes über die landwirtschaftliche Pacht [LPG][^27]) sowie den Pachtzins für Grundstücke (Art. 43 LPG) berechtigt.
 
-###### § 41[^26] Amt für Landwirtschaft
+###### § 41[^28] Amt für Landwirtschaft
 
 Das Amt für Landwirtschaft
 
@@ -320,15 +322,15 @@ Das Amt für Landwirtschaft
 
 ###### § 42 Aufhebung bisherigen Rechts
 
-Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^27] wird aufgehoben.
+Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^29] wird aufgehoben.
 
 ###### § 43 Inkrafttreten
 
-<sup>1</sup> Die Verordnung tritt am 1. Januar 2005 in Kraft.[^28]
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2005 in Kraft.[^30]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159) und vom 17. Juni 2008 (GS 22-22j).
+[^1]: GS 20-593 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159), vom 17. Juni 2008 (GS 22-22j) und vom 20. April 2010 (GS 22-100).
 [^2]: SRSZ 312.100.
 [^3]: Abs. 1 in der Fassung vom 17. Juni 2008.
 [^4]: Abs. 2 aufgehoben am 17. Juni 2008.
@@ -346,13 +348,15 @@ Die Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002 (§§ 5 – 7)[^
 [^16]: Fassung vom 17. Juni 2008.
 [^17]: SR 913.1.
 [^18]: SRSZ 312.310.
-[^19]: SR 913.211.
-[^20]: SR 211.412.11.
-[^21]: Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
-[^22]: Aufgehoben am 17. Juni 2008.
-[^23]: Fassung vom 17. Juni 2008.
-[^24]: Fassung vom 17. Juni 2008.
-[^25]: SR 221.213.2.
+[^19]: Abs. 5 neu eingefügt am 20. April 2010.
+[^20]: SR 913.211.
+[^21]: SR 910.1.
+[^22]: SR 211.412.11.
+[^23]: Überschrift, Einleitung und Bst. f (neu) in der Fassung vom 17. Juni 2008.
+[^24]: Aufgehoben am 17. Juni 2008.
+[^25]: Fassung vom 17. Juni 2008.
 [^26]: Fassung vom 17. Juni 2008.
-[^27]: SRSZ 312.220.
-[^28]: Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402) und vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) in Kraft getreten.
+[^27]: SR 221.213.2.
+[^28]: Fassung vom 17. Juni 2008.
+[^29]: SRSZ 312.220.
+[^30]: Abl 2004 1842. Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 20. April 2010 am 1. Mai 2010 (Abl 2010 064) in Kraft getreten.
