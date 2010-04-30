@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/935.11-055.html"
+version: "2010-05-01"
+source: "https://zh.odat.ch/cc/935.11-068.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22460"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ Das Gastgewerbe und der Handel mit alkoholhaltigen Getränken im Klein- und Mitt
 
 <sup>1</sup> Eines Patents bedarf:
 
-- a. wer an allgemein zugänglichen Örtlichkeiten mit Erwerbsabsichten, die nicht gewinnstrebend sein müssen, Speisen oder Getränke zum Genuss an Ort und Stelle verabreicht;
+- a. wer an allgemein zugänglichen Örtlichkeiten mit Erwerbsabsichten, die nicht gewinnstrebend sein müssen, Speisen oder Getränke zum Genuss an Ort und Stelle verabreicht,
 - b. wer den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf betreibt.
 
 <sup>2</sup> Die Erteilung des Patents kann an Bedingungen geknüpft und mit Auflagen verbunden werden.
@@ -33,25 +33,25 @@ Das Gastgewerbe und der Handel mit alkoholhaltigen Getränken im Klein- und Mitt
 
 Von der Patentpflicht sind ausgenommen:
 
-- a. Pensionen mit höchstens zehn Gästen;
-- b. Automaten für Speisen und alkoholfreie Getränke;
-- c. alkoholfreie Jugendherbergen und Jugendhäuser;
-- d. der Handel mit Wein und Obstwein durch den Produzenten aus seinem Eigenbau;
-- e. alkoholfreie Kleinbetriebe mit höchstens zehn Steh- oder Sitzplätzen;
+- a. Pensionen mit höchstens zehn Gästen,
+- b. Automaten für Speisen und alkoholfreie Getränke,
+- c. alkoholfreie Jugendherbergen und Jugendhäuser,
+- d. der Handel mit Wein und Obstwein durch den Produzenten aus seinem Eigenbau,
+- e. alkoholfreie Kleinbetriebe mit höchstens zehn Steh- oder Sitzplätzen,
 - f. gemeinnützige alkoholfreie Gelegenheitswirtschaften.
 
 ###### § 4 Zuständigkeiten – a. Direktion
 
 Die Direktion ist zuständig für die:
 
-- a. Aufsicht über die Gemeinden sowie den Erlass von Weisungen und Richtlinien;
+- a. Aufsicht über die Gemeinden sowie den Erlass von Weisungen und Richtlinien,
 - b. Beurteilung von Rekursen.
 
 ###### § 5 b. Gemeindebehörde
 
 Die Gemeindebehörde ist zuständig für:
 
-- a. die Erteilung und den Entzug von Patenten und Bewilligungen;
+- a. die Erteilung und den Entzug von Patenten und Bewilligungen,
 - b. den Vollzug dieses Gesetzes.
 
 # B. Patent
@@ -146,9 +146,11 @@ In Gastwirtschaften ist das kantonale Amtsblatt im Ausschankraum aufzulegen. Die
 
 Art und Endpreise der Speisen und Getränke sowie anderer Leistungen sind den Gästen in geeigneter Weise bekanntzugeben.
 
-###### § 22 Plätze für nichtrauchende Gäste
+###### § 22[^2] Rauchen in Innenräumen
 
-Für rauchende und nichtrauchende Gäste sind getrennte Plätze anzubieten, soweit es die Betriebsverhältnisse zulassen.
+<sup>1</sup> Das Rauchen in Innenräumen von Gastwirtschaftsbetrieben ist verboten.
+
+<sup>2</sup> Es besteht die Möglichkeit, zum Rauchen abgetrennte Räumlichkeiten zur Verfügung zu stellen.
 
 ###### § 23 Alkoholfreie Getränke
 
@@ -158,7 +160,7 @@ Alkoholführende Gastwirtschaften haben eine Auswahl alkoholfreier Getränke nic
 
 Den Gästen und den in der Gastwirtschaft tätigen Personen dürfen keine alkoholhaltigen Getränke aufgedrängt werden.
 
-###### § 25 Alkohol-abgabeverbot
+###### § 25 Alkoholabgabeverbot
 
 <sup>1</sup> Die Abgabe von alkoholhaltigen Getränken an Betrunkene, Psychischkranke, Alkohol- oder Drogenabhängige ist verboten.
 
@@ -248,10 +250,10 @@ Bei vorübergehend bestehenden Betrieben ist die Abgabe in der Bewilligungsgebü
 
 ###### § 39 Strafbestimmungen
 
-<sup>1</sup> Mit Busse wird bestraft:[^2]
+<sup>1</sup> Mit Busse wird bestraft:[^3]
 
-- a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf ohne Patent ausübt;
-- b. wer als verantwortliche Person die Patentbefugnisse überschreitet, die Schliessungsstunde nicht beachtet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt;
+- a. wer als verantwortliche Person eine gastgewerbliche Tätigkeit oder den Handel mit alkoholhaltigen Getränken im Klein- und Mittelverkauf ohne Patent ausübt,
+- b. wer als verantwortliche Person die Patentbefugnisse überschreitet, die Schliessungsstunde nicht beachtet oder die gesetzlichen Anforderungen an die Betriebsführung verletzt,
 - c. wer als Gast den Anordnungen der verantwortlichen Person zur Einhaltung von Ruhe, Ordnung und guter Sitte keine Folge leistet oder sich als nicht beherbergter Gast während der Schliessungszeit in einem gastgewerblichen Betrieb aufhält.
 
 <sup>2</sup> Verwaltungsrechtliche Massnahmen bis zum Patententzug können unabhängig vom Ausgang eines Strafverfahrens angeordnet werden.
@@ -270,20 +272,21 @@ Der Gastgewerbefonds wird drei Jahre nach Inkrafttreten dieses Gesetzes aufgelö
 
 ###### § 43 Änderung bisherigen Rechts
 
-Das Gemeindegesetz vom 6. Juni 1926[^3] wird wie folgt geändert: . . .[^4]
+Das Gemeindegesetz vom 6. Juni 1926[^4] wird wie folgt geändert: . . .[^5]
 
 ###### § 44 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^5].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^6].
 
 <sup>3</sup> Auf den gleichen Zeitpunkt wird das Gastgewerbegesetz vom 9. Juni 1985 aufgehoben.
 
 <sup>4</sup> Der Regierungsrat wird ermächtigt, die Bestimmungen des Gastgewerbegesetzes vom 9. Juni 1985 betreffend Betriebsbewilligungen für Gastwirtschaften und Kleinverkaufsbetriebe sowie betreffend fachliche Voraussetzungen vor Inkrafttreten des Gesetzes ausser Kraft zu setzen.
 
 [^1]: OS 54, 18.
-[^2]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^3]: LS 131.1.
-[^4]: Text siehe OS 54, 18.
-[^5]: § 44 Abs. 4 in Kraft seit 1. Januar 1997 (OS 54, 24); übrige §§ in Kraft seit 1. Januar 1998 (OS 54, 156).
+[^2]: Fassung gemäss G vom 28. September 2008 (OS 65, 19; ABl 2007, 1298). In Kraft seit 1. Mai 2010.
+[^3]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^4]: LS 131.1.
+[^5]: Text siehe OS 54, 18.
+[^6]: § 44 Abs. 4 in Kraft seit 1. Januar 1997 (OS 54, 24); übrige §§ in Kraft seit 1. Januar 1998 (OS 54, 156).
