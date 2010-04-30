@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55360926-2324-4bed-b666-ddf28d5d5f23/html"
+version: "2010-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/acc06a22-66cc-41f8-ab8b-933986768b79/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -141,23 +141,27 @@ arrête
 
 ###### Art. 2[^5]
 
-<sup>1</sup> Le Département de la formation et de la jeunesse perçoit les émoluments suivants :
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture perçoit les émoluments suivants :
 
 | 1. | Direction d'un établissement privé |  |  |  | Fr. 230.- |
 |---|---|---|---|---|---|
 | 2. | Autorisation d'enseigner |  |  |  | Fr. 50.- |
 | 3. | Lorsqu'un directeur transfère son établissement dans une autre localité |  |  |  | Fr. 110.- |
 | 4. | Etablissement de duplicata |  |  |  | Fr. 25.- |
-| 5. | Etablissement d'attestation qu'une école privée est autorisée par le Département de la formation et de la jeunesse |  |  |  | Fr. 25.- |
-| 6. | a) | autorisation d'ouverture ou d'agrandissement d'établissements et pensions pour mineurs (autorisation nominative pour une durée de dix ans) | Fr. 50.- | à | Fr. 3500.- |
-|  | b) | renouvellement pour dix ans de l'autorisation prévue sous lettre a | le 50 % de la première taxe perçue, mais au maximum Fr. 1750.- |  |  |
-|  | c) | en cas de modification ou d'agrandissement des locaux | Fr. 50.- | à | Fr. 1750.- |
-|  | d) | autorisation d'accueillir un enfant en vue de son adoption, suivi de l'enfant, enquête 268a CC | Fr. 80.- | à | Fr. 1000.- |
-|  | e) | inscription préalable à une demande d'autorisation d'ouverture d'un établissement pour mineurs | Fr. 50.- | à | Fr. 500.- |
-|  | f) | frais de chancellerie pour renseignements divers, liste d'établissements, homes, colonies, jardins d'enfants, etc. | Fr. 20.- | à | Fr. 100.- |
+| 5. | Etablissement d'attestation qu'une école privée est autorisée par le Département de la formation, de la jeunesse et de la culture |  |  |  | Fr. 25.- |
+| 6. | a) | autorisation nominative d'exploiter une école privée avec internat | Fr. 100.- | à | Fr. 5000.- |
+| (selon le nombre de places autorisées) |  |  |  |  |  |
+|  | b) | renouvellement à l'échéance de l'autorisation prévue sous lettre a) | le 50 % de la première taxe perçue, mais au maximum Fr. 2500.- |  |  |
+|  | c) | Renouvellement de l'autorisation prévue sous lettre a) en cas de changement de la personne chargée de la direction ou de l'exploitant | Fr. 50.- | à | Fr. 3500.- |
+| (selon le nombre de places autorisées) |  |  |  |  |  |
+|  | d) | Modification de l'autorisation prévue sous lettre a) en cas de modification ou d'agrandissement des locaux | Fr. 50.- | à | Fr. 1750.- |
+| (selon le nombre de places autorisées) |  |  |  |  |  |
+|  | e) | ... |  |  |  |
+|  | f) | Frais de chancellerie pour renseignements divers et fourniture de documents officiels (directives, listes, formules) | Fr. 20.- | à | Fr. 100.- |
 | 7. | Examen d'une demande d'équivalence de titre pour l'enseignement dans les écoles publiques |  |  |  | Fr. 200.- |
 | 8. | Mesures prises en application du mandat d'évaluation dans le cadre d'une procédure en divorce (art. 20, al. 3 LProMin <sup>[^6]</sup> et art. 23 RLProMin <sup>[^7]</sup> ) |  | Fr. 100.- | à | Fr. 1000.- |
 | 9. | Mesures prises en application du mandat de curatelle de surveillance des relations personnelles (art. 22, al. 3 LProMin et art. 26 RLProMin) |  | Fr. 500.- | à | Fr. 1500.- |
+| 9bis | Autorisation d'accueillir un enfant en vue de son adoption, suivi de l'enfant, enquête 268a CC |  | Fr. 80.- | à | Fr. 1000.- |
 | 10. | Fixation de l'âge d'admission à une repré-sentation cinématographique (avec visionnage du film) |  |  |  | Fr. 200.- |
 | 11. | Dérogation à l'âge d'admission à une représentation cinématographique dans le cadre scolaire, parascolaire ou éducatif, ou lors d'une manifestation, pour une avant-première ou pour la diffusion de films anciens (sur documentation) : |  |  |  |  |
 |  | a) | un titre |  |  | Fr. 30.- |
