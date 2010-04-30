@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/420"
 title: "Verordnung vom 24. Juni 2009 über den Lufttransportdienst des Bundes (V-LTDB)"
 short: "V-LTDB"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100101-de-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/420/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-420-20100501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.010.331
 
 (V-LTDB)
-vom 24. Juni 2009 (Stand am 1. Januar 2010)
+vom 24. Juni 2009 (Stand am 1. Mai 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -61,11 +61,9 @@ d.
 
 die Präsidentin oder der Präsident des Bundesgerichts;
 
-e.
-
-die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm im Einzelfall
-bezeichneten in- und ausländischen Mandatsträger, Gäste und Delegationen.
-
+e.2 die vom Bundesrat eingeladenen Staatsgäste sowie die von ihm oder der
+Bundesversammlung im Einzelfall bezeichneten in- und ausländischen
+Mandatsträger, Gäste und Delegationen.
 2 Weitere Personen können mit schriftlicher Bewilligung die Dienstleistungen des
 
 LTDB beanspruchen. Zuständig für die Bewilligung sind:
@@ -74,25 +72,24 @@ a.
 jedes Departement sowie die Bundeskanzlei für die ihm oder ihr unterstellten oder zugeordneten Mitarbeiterinnen und Mitarbeiter sowie für die von
 ihm oder ihr im Einzelfall bezeichneten in- und ausländischen Mandatsträger, Gäste oder Delegationen;
 
-b.
-
-die Verwaltungsdelegation der Bundesversammlung für Mitglieder des
-National- und des Ständerates sowie für Mitarbeiterinnen und Mitarbeiter
-der Parlamentsdienste;
-
-c.
-
-das Bundesgericht für seine Mitglieder.
-
 AS 2009 3439
 1
 SR 172.010
+2
+Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1571).
 
 1
 
 172.010.331
 
 Organisation der Bundesverwaltung
+
+b.3 die Bundesversammlung für Mitglieder des National- und des Ständerates
+sowie für Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste;
+c.
+
+das Bundesgericht für seine Mitglieder.
 
 3 Die zuständige Stelle erteilt die Bewilligung nach Vorliegen des Transportange-
 
@@ -154,17 +151,21 @@ mässig Dienstleistungen des LTDB in Anspruch nehmen, Rahmenvereinbarungen
 Rahmenvereinbarungen werden regelmässig den aktuellen Gegebenheiten
 angepasst.
 
-3 Die einzelnen Dienstleistungen werden gestützt auf ein entsprechendes Transport-
-
-angebot mittels Bestellung bezogen.
+3
 
 2
 
+Fassung gemäss Ziff. I der V vom 21. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1571).
+
 Lufttransportdienst des Bundes
 
-Art. 5
-
 172.010.331
+
+3 Die einzelnen Dienstleistungen werden gestützt auf ein entsprechendes Transport-
+
+angebot mittels Bestellung bezogen.
+Art. 5
 
 Organisation, Planung und Durchführung
 
@@ -185,7 +186,7 @@ Kosten
 1 Die Kosten für die Flugdienstleistungen werden den bestellenden Verwaltungs-
 
 einheiten zu den aus der zivilen Nutzung des LTDB entstehenden vollen Kosten
-verrechnet (Art. 41 der Finanzhaushaltverordnung vom 5. April 20062).
+verrechnet (Art. 41 der Finanzhaushaltverordnung vom 5. April 20064).
 2 Die zusätzlichen Kosten werden den bestellenden Verwaltungseinheiten gesondert
 
 verrechnet.
@@ -199,7 +200,7 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. Dezember 20013 über die Lufttransportdienste des Bundes
+Die Verordnung vom 19. Dezember 20015 über die Lufttransportdienste des Bundes
 wird aufgehoben.
 Art. 9
 
@@ -207,8 +208,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-2
-3
+4
+5
 
 SR 611.01
 [AS 2002 215]
