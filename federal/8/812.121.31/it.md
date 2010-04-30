@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/211_211_211"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici dell'8 novembre 1996 sui precursori e altre sostanze chimiche utilizzate per la fabbricazione di stupefacenti e sostanze psicotrope (Ordinanza Swissmedic sui precursori, OPrec-Swissmedic)"
 short: "OPrec-Swissmedic"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20060101-it-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/211_211_211/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-211_211_211-20100501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’Istituto svizzero per gli agenti terapeutici
 sui precursori e altre sostanze chimiche utilizzate
 per la fabbricazione di stupefacenti e sostanze psicotrope
 (Ordinanza di Swissmedic sui precursori, OPrec-Swissmedic)1
-dell’8 novembre 1996 (Stato 1° novembre 2005)
+dell’8 novembre 1996 (Stato 1° maggio 2010)
 
 L’Istituto svizzero per gli agenti terapeutici (Istituto),2
 visto l’articolo 4 dell’ordinanza del 29 maggio 19963 sui precursori (OPrec),
@@ -41,10 +41,10 @@ Sono altre sostanze chimiche ai sensi dell’articolo 3 capoverso 1 LStup6 e del
 
 RU 1997 211
 1
-Nuovo tit. giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal 1° gen. 2002
-(RU 2001 3159).
+Nuovo tit. giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore dal
+1° gen. 2002 (RU 2001 3159).
 2
-Nuovo testo giusta il n. I dell’O di Swissmedic del 9 nov. 2001, in vigore dal
+Nuovo testo giusta il n. I dell’O del Consiglio d'Istituto del 9 nov. 2001, in vigore dal
 1° gen. 2002 (RU 2001 3159).
 3
 RS 812.121.3
@@ -84,10 +84,10 @@ La presente ordinanza entra in vigore il 1 febbraio 1997.
 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 15 nov. 2001, in vigore dal 31 dic. 2001
 (RU 2001 3160).
-Abrogato dal n. I dell’O dell’Istituto del 22 set. 2005, con effetto dal 1° gen. 2006
-(RU 2005 4839).
+Abrogato dal n. I dell’O del Consiglio d'Istituto del 22 set. 2005, con effetto dal 1° gen.
+2006 (RU 2005 4839).
 
-Precursori - O di Swissmedic
+Precursori. O di Swissmedic
 
 812.121.31
 Appendice 19
@@ -139,7 +139,7 @@ toluolo
 
 812.121.31
 
-Precursori - O di Swissmedic
+Precursori. O di Swissmedic
 
 Appendice 310
 (art. 3)
@@ -153,38 +153,41 @@ Argentina
 Benin
 Bolivia
 Brasile
+Canada
 Cile
 Colombia
+Corea (Sud)
 Costa Rica
+Ecuador
 Egitto
-Emirati arabi uniti
-Equador
+El Salvador
+Emirati Arabi Uniti
 Etiopia
 
-Federazione di Russia
 Filippine
 Giordania
 Guatemala
 Haiti
 Honduras
 India
-Isole Cayman
-Kazakistan
+Isole Caimane
+Kazakstan
 Libano
 Madagascar
 Malaysia
+Maldive
+Moldova
 Nigeria
-
+Oman
 Pakistan
+
 Panama
 Paraguay
-Peru
-Repubblica di Moldavia
-Repubblica di Tanzania
+Perù
 Repubblica Dominicana
-Romania
-Salvador
+Russia
 Tagikistan
+Tanzania
 Turchia
 Uruguay
 Venezuela
@@ -195,9 +198,9 @@ Bolivia
 Cile
 Colombia
 
-Equador
+Ecuador
 Messico
-Peru
+Perù
 
 Turchia
 Venezuela
@@ -208,8 +211,8 @@ Tutti i paesi del mondo
 
 10
 
-Nuovo testo giusta il n. II dell’O dell’Istituto del 22 set. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4839).
+Nuovo testo giusta il n. I dell’O del Consiglio d’Istituto del 12 mar. 2010, in vigore dal
+1° mag. 2010 (RU 2010 1293).
 
 5
 
