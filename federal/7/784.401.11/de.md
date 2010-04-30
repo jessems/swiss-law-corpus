@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20091001-de-pdf-a.pdf"
+version: "2010-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des UVEK
 
 784.401.11
 
-vom 5. Oktober 2007 (Stand am 1. Oktober 2009)
+vom 5. Oktober 2007 (Stand am 1. Mai 2010)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -89,8 +89,10 @@ Anforderungen an die Jahresrechnung
 
 1 Für die Erstellung der Jahresrechnung von konzessionierten Veranstaltern gelten
 
-die Bestimmungen des Obligationenrechts (OR)3 über die kaufmännische Buchführung für Aktiengesellschaften sinngemäss. Das BAKOM kann ergänzende Weisungen erlassen, namentlich zur Gewährleistung der Vollständigkeit und für die
-Bewertung von Vermögen und Geschäftsvorfällen.
+die Bestimmungen des Obligationenrechts3 über die kaufmännische Buchführung
+für Aktiengesellschaften sinngemäss. Das BAKOM kann ergänzende Weisungen
+erlassen, namentlich zur Gewährleistung der Vollständigkeit und für die Bewertung
+von Vermögen und Geschäftsvorfällen.
 2 Das BAKOM gibt für die Darstellung der Jahresrechnung einen verbindlichen
 Kontenplan vor. Es berücksichtigt dabei die Besonderheiten der Branche.
 
@@ -122,16 +124,18 @@ Art. 4
 Bericht der Revisionsstelle
 (Art. 27 Abs. 6 RTVV)
 
-Die Revision der Jahresrechnung muss den Anforderungen des Obligationsrechts
+Die Revision der Jahresrechnung muss den Anforderungen des Obligationsrechts4
 genügen.
 
 3
+4
 
 2
 
 SR 220
+SR 220
 
-Radio und Fernsehen - V des UVEK
+Radio und Fernsehen. V des UVEK
 
 784.401.11
 
@@ -202,7 +206,7 @@ Ausstrahlung von betriebsnotwendigen Mitteilungen und von behördlich angeordnet
 
 3 Die Qualität von Bild und Ton eines zugangsberechtigten Programms muss bei der
 
-subjektiven Beurteilung nach den Empfehlungen4 ITU-R-BT.500-11 (Bild) und
+subjektiven Beurteilung nach den Empfehlungen5 ITU-R-BT.500-11 (Bild) und
 ITU-R-BS.1116-1 (Ton) mindestens den Wert 4 erreichen.
 4 Bei Verdacht auf Nichterfüllung der Qualitätsanforderung nach Absatz 3 kann das
 
@@ -231,10 +235,28 @@ b.
 der analogen Verbreitung über Leitungen von Radioprogrammen, die digital
 erstverbreitet werden.
 
+2bis Das BAKOM kann eine Fernmeldedienstanbieterin auf Gesuch hin von der
+Verbreitung von gekoppelten Diensten entbinden, soweit ihr dies aus technischen
+Gründen nur mit unverhältnismässigem Aufwand möglich ist. Die von der Verbreitungspflicht befreite Fernmeldedienstanbieterin informiert das BAKOM jährlich
+über den Stand der Technik.6
 3 Eine Fernmeldedienstanbieterin ist nur so weit für die Einhaltung der Verpflich-
 
 tungen nach diesem Artikel verantwortlich, als sie tatsächlich Einfluss auf die technische Übertragung besitzt.
+
+5
+6
+
+4
+
+Internationale Fernmeldeunion (www.itu.int)
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+
+Radio und Fernsehen. V des UVEK
+
 Art. 9
+
+784.401.11
 
 Kanalbelegung bei leitungsgebundener analoger Verbreitung
 (Art. 55 RTVV)
@@ -242,11 +264,6 @@ Kanalbelegung bei leitungsgebundener analoger Verbreitung
 Steuert eine Fernmeldedienstanbieterin bei analoger Verbreitung die Kanalbelegung
 in den Empfangsgeräten, so müssen auf den ersten Programmplätzen verbreitet
 werden:
-
-4
-
-4
-
 a.
 
 die sprachregionalen Programme der SRG nach Artikel 59 Absatz 1 Buchstabe a RTVG in der Sprachregion, für die sie bestimmt sind;
@@ -256,19 +273,13 @@ b.
 Programme, für die eine Konzession mit Leistungsauftrag nach Artikel 59
 Absatz 1 Buchstabe b RTVG besteht, innerhalb ihres Versorgungsgebiets.
 
-Internationale Fernmeldeunion (www.itu.int)
-
-Radio und Fernsehen - V des UVEK
-
-784.401.11
-
 2. Abschnitt: Unterstützung der Verbreitung von Radioprogrammen
 Art. 10
 (Art. 49 Abs. 2 RTVV)
 1 Ein Veranstalter hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG,
 
 wenn sein jährlicher Betriebsaufwand für die Verbreitung des Programms und die
-Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.5
+Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.7
 2 Dieser Betriebsaufwand setzt sich zusammen aus den Kosten des Veranstalters für:
 
 a.
@@ -291,6 +302,9 @@ Förderungswürdige Übertragungstechnologien
 
 Investitionsbeiträge nach Artikel 58 RTVG können Veranstalter von Programmen
 mit einem Zugangsrecht für die folgenden drahtlos-terrestrischen Verbreitungstechnologien erhalten:
+
+7
+
 a.
 
 Terrestrial Digital Audio Broadcasting (T-DAB);
@@ -303,13 +317,20 @@ c.
 
 Digital Video Broadcasting for Handheld Terminals (DVB-H).
 
-Art. 12
+Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
+(AS 2009 4737).
 
-Anrechenbare Abschreibungen von Investitionen
+5
+
+784.401.11
+Art. 128
+
+Fernmeldeverkehr
+
+Anrechenbare Investitionen
 (Art. 51 Abs. 2 RTVV)
 
-1 Als Abschreibung von Investitionen angerechnet wird der Aufwand für:
-
+Als Investition angerechnet werden die Aufwendungen für:
 a.
 
 Anlagen für die Verbreitung, die Aufbereitung und die Zuführung des Sendesignals;
@@ -318,27 +339,26 @@ b.
 
 die Planung und die Errichtung von Verbreitungsnetzen.
 
-2 Das BAKOM legt den anrechenbaren Aufwand für die einzelnen Anlagen und
+Art. 12a9
 
-Leistungen fest.
+Beteiligungen an Investitionen eines Dritten
+
+Beteiligt sich ein Veranstalter an den Investitionen eines Dritten, der ein Sendernetz
+errichtet (Art. 51 Abs. 1 Bst. b RTVV), so hat dies in Form eines Darlehens zu
+erfolgen.
+Art. 12b10
+
+Bestimmungsgemässe Verwendung der Investitionsbeiträge
+
+Die Veranstalter müssen dem BAKOM den Nachweis erbringen, dass die Investitionsbeiträge bestimmungsgemäss verwendet werden.
 Art. 13
 
 Verfahren
 (Art. 51 RTVV)
 
-1 Das BAKOM bestimmt jährlich einen Zeitpunkt, bis zu dem berechtigte Veranstalter ein Gesuch um Investitionsbeiträge einreichen können.
+1 Das BAKOM bestimmt jährlich einen Zeitpunkt, bis zu dem berechtigte Veranstal-
 
-5
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
-(AS 2009 4737).
-
-5
-
-784.401.11
-
-Fernmeldeverkehr
-
+ter ein Gesuch um Investitionsbeiträge einreichen können.
 2 Es gibt den Zeitpunkt sechs Monate im Voraus bekannt und legt fest, welche
 
 Unterlagen dem Gesuch beizulegen sind. Es kann eine kürzere Frist ansetzen, wenn
@@ -356,6 +376,24 @@ bar, wenn zwischen 20 und 35 Prozent des potenziellen Publikums über ein geeign
 nologie im Versorgungsgebiet als finanzierbar gilt und wann der Anspruch des
 Veranstalters auf den Beitrag endet. Der Grenzwert wird ausgedrückt in der Anzahl
 Personen, die im Versorgungsgebiet über ein geeignetes Empfangsgerät verfügen.
+
+8
+9
+10
+
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
+(AS 2010 1505).
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
+
 3 Der Beitrag wird letztmals in dem Jahr ausbezahlt, in dem der in der Beitragsver-
 
 fügung festgelegte Grenzwert erreicht wird.
@@ -394,13 +432,6 @@ Fernsehprogrammen für jede Sprachregion der drei Amtssprachen veröffentlichen.
 2 Die veröffentlichten Daten müssen in den Masseinheiten absolute und relative
 
 Reichweite, Nutzungsdauer und Marktanteil ausgedrückt und nach den soziodemografischen Merkmalen Geschlecht, Alter und Ausbildung aufgeschlüsselt werden.
-
-6
-
-Radio und Fernsehen - V des UVEK
-
-784.401.11
-
 3 Für die konzessionierten lokalen und regionalen Radio- und Fernsehprogramme
 
 müssen absolute und relative Reichweite, Nutzungsdauer und Marktanteile zusätzlich nach dem jeweiligen Versorgungsgebiet ausgewiesen werden, ohne Aufschlüsselung nach soziodemografischen Merkmalen.
@@ -410,6 +441,12 @@ die Werte für welche Programme veröffentlicht werden müssen.
 5 Nach Möglichkeit soll auch die zeitverschobene Nutzung von Radio- und Fernseh-
 
 programmen ausgewiesen werden.
+
+7
+
+784.401.11
+
+Fernmeldeverkehr
 
 5. Kapitel: Ereignisse von erheblicher gesellschaftlicher Bedeutung
 Art. 17
@@ -425,22 +462,23 @@ Ständigen Ausschuss des Europarats.
 Art. 18
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-Übergangsbestimmung der Änderung vom 16. September 20096
-Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 19917 über Radio und Fernsehen hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG, wenn sein jährlicher Betriebsaufwand für die
-Verbreitung des Programms und die Zuführung des Sendesignals mehr als
+Übergangsbestimmung der Änderung vom 16. September 200911
+Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 199112 über Radio und Fernsehen hat Anrecht auf einen
+Beitrag nach Artikel 57 Absatz 1 RTVG, wenn sein jährlicher Betriebsaufwand für
+die Verbreitung des Programms und die Zuführung des Sendesignals mehr als
 0.75 Franken je versorgte Person ab 15 Jahren beträgt.
 
-6
-7
+11
+12
+
+8
 
 AS 2009 4737
 AS 1992 601
 
-7
-
 784.401.11
 
-Fernmeldeverkehr
+Radio und Fernsehen. V des UVEK
 
 Anhang 1
 (Art. 16 Abs. 4)
@@ -471,8 +509,8 @@ Masseinheit
 Merkmal 1
 
 Tagesreichweite in Kalenderjahr
-(ab 1985)
 Tausend
+(ab 1985)
 Tagesreichweite
 in %
 Nutzung in Minuten
@@ -500,15 +538,15 @@ einzeln/Mo–Fr/
 in %
 Nutzung in Minuten Sa–So/Mo–So
 
-8
-
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
+9
+
 784.401.11
 
-Radio und Fernsehen - V des UVEK
+Fernmeldeverkehr
 
 3. Radio (Messung)
 Masseinheit
@@ -550,15 +588,15 @@ in %
 einzeln/Mo–Fr/
 Nutzung in Minuten Sa–So/Mo–So
 
+10
+
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
-9
-
 784.401.11
 
-Fernmeldeverkehr
+Radio und Fernsehen. V des UVEK
 
 Anhang 2
 (Art. 17 Abs. 1)
@@ -584,7 +622,7 @@ Final des schweizerischen Fussball-Cups
 
 –
 
-Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup8) bei schweizerischer Beteiligung
+Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup13) bei schweizerischer Beteiligung
 
 3. Eishockey
 –
@@ -633,8 +671,14 @@ Tour de Suisse
 
 8. Eidgenössisches Schwing- und Älplerfest
 
-8
-
-10
+13
 
 Heute: Europa League
+
+11
+
+784.401.11
+
+12
+
+Fernmeldeverkehr
