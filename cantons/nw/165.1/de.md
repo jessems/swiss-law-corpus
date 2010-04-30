@@ -3,13 +3,15 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/67885/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/67886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
 
-165.1 Gesetz über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)
+165.1 Gesetz über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG)
+18
+
 vom 03. Juni 1998 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
@@ -44,13 +46,13 @@ Art. 3
 Gemeindeordnung oder in einem Reglement keine abweichenden Bestimmungen erlassen, ist für deren Mitarbeiterinnen
 und Mitarbeiter die kantonale Personalgesetzgebung sinngemäss anwendbar.
 2 An die Stelle des Landrates tritt die Gemeindeversammlung, an die Stelle des Regierungsrates der administrative
-Rat; der administrative Rat ist abschliessend zuständig, die künftige Lohnsumme im Sinne von Art. 33 festzulegen; bei
-der Festlegung der Anpassungen gemäss Art. 33 Abs. 1 Ziff. 2 und 3 ist der Beschluss des Landrates sinngemäss
-verbindlich.
+
+Rat. 18
+3 Die Entlöhnung der Lehrpersonen der Schulgemeinden richtet sich nach Art. 23 des Bildungsgesetzes 19 . 18
 
 Art. 4
 
-... 13
+… 13
 
 Art. 5
 
@@ -189,9 +191,10 @@ Art. 14
 Begründung
 
 1 Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
-2 Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat
 
+2 Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat
 gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
+
 Art. 15
 
 Inpflichtnahme
@@ -370,8 +373,8 @@ Art. 30
 2. Begriffe
 
 1 Der Funktionslohn ist die Abgeltung der Anforderungen und Belastungen einer Stelle, unabhängig von der Leistung
-und der Erfahrung.
 
+und der Erfahrung.
 2 Der Leistungslohn ist der jährlich durch die Vorgesetzten neu festgelegte individuelle Lohnanteil.
 
 Art. 31
@@ -385,70 +388,46 @@ einer Kündigungsfrist auf den 1. Januar angehoben oder gekürzt werden.
 
 Art. 32
 
-Lohnsumme
+Lohnsumme 18
 1. Begriff
 
-1 Die Lohnsumme entspricht der Summe aller individuellen Löhne.
+1 Die Lohnsumme ist der für die Erfüllung des Leistungsauftrages zur Verfügung gestellte Betrag zur Bezahlung der
+individuellen Löhne.
 2 Die Sozialzulagen, die Anerkennungsprämien, die Treueprämien und die erforderlichen Mittel für den
-Entlöhnungsnachgenuss werden zusätzlich veranschlagt.
+Entlöhnungsnachgenuss sind nicht Bestandteil der Lohnsumme.
 
 Art. 33
 
-2. Festlegung
+2. Festlegung 18
 
-1 Der Landrat legt auf Antrag des Regierungsrates beziehungsweise des Obergerichts mit dem Voranschlag die
-künftige Lohnsumme fest. Er unterscheidet dabei:
+1 Der Landrat legt auf Antrag des Regierungsrates beziehungsweise des Obergerichts mit dem Budget die
+Lohnsumme für das folgende Jahr fest.
+2 Dabei ist die bisher zur Verfügung gestellte Lohnsumme wie folgt anzupassen:
 
 1.
 
-den sich aus der Erweiterung oder Verminderung des Leistungsauftrages ergebenden Betrag;
+um den Betrag, der sich aus der Erweiterung oder Verminderung des Leistungsauftrages ergibt;
 
 2.
 
-den für generelle Anpassungen entfallenden Betrag;
+um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
 
-3.
-
-den für individuelle, leistungsbezogene Lohnanpassungen entfallenden Betrag.
-
-2 Wird der Leistungsauftrag nach erfolgter Genehmigung des Voranschlages erweitert, sind die erforderlichen Mittel
-durch den Landrat bereitzustellen. Der Nachtragskredit ist gleichzeitig mit der Erweiterung des Leistungsauftrages zu
-beschliessen.
+3 Der Landrat kann die Lohnsumme zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur Rechnung zu
+tragen.
 
 Art. 34
 
-3. Berechnung
+3. Nachtragskredit 18
 
-1 Der bisherige Leistungsauftrag ist die Ausgangslage für die Festlegung der künftigen Lohnsumme.
-2 Erweiterungen und Verminderungen des bisherigen Leistungsauftrages führen zum neuen Leistungsauftrag. Die sich
-daraus ergebende neue Lohnsumme ist die Grundlage für die Berechnung der generellen und individuellen
-Anpassungen.
-3 Für die jährliche individuelle Festlegung der Leistungslohnanteile müssen ausreichend Mittel zur Verfügung gestellt
-werden.
-4 Bei der Festlegung der generellen und individuellen Anpassungen gemäss Art. 33 sind zu berücksichtigen:
-
-1.
-
-die Entwicklung der Lebenshaltungskosten;
-
-2.
-
-die wirtschaftliche Lage;
-
-3.
-
-der Finanzhaushalt der Gemeinwesen;
-
-4.
-
-der Personalmarkt.
+1 Wird der Leistungsauftrag nach erfolgter Genehmigung des Budgets erweitert, hat der Landrat die erforderlichen
+Mittel durch Anpassung der Lohnsumme bereitzustellen.
+2 Der Nachtragskredit ist gleichzeitig mit der Erweiterung des Leistungsauftrages zu beschliessen.
 
 Art. 35
 
-4. Verteilung 13
+Lohnanpassung 18
 
-Der Regierungsrat beziehungsweise das Obergericht kann die vom Landrat für generelle Lohnanpassungen zur
-Verfügung gestellten Mittel in Berücksichtigung des Personalmarktes differenziert verteilen.
+Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel generell und leistungsbezogen zu verteilen sind.
 4.
 
 Weitere Ansprüche
@@ -465,7 +444,6 @@ Aus- und Weiterbildung
 
 Die Arbeitgeberin beziehungsweise der Arbeitgeber fördert und unterstützt die Aus- und Weiterbildung des Personals
 durch geeignete Massnahmen.
-
 Art. 38
 
 Versicherungen
@@ -552,7 +530,6 @@ Tätigkeitsbereich und Stellvertretung
 Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Arbeiten auszuführen, für die sie nicht ausdrücklich
 angestellt worden sind, soweit ihnen dies aufgrund ihrer Voraussetzungen und Fähigkeiten sowie ihrer bisherigen
 Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
-
 Art. 48
 
 Nebenberufliche Tätigkeit und Mandat
@@ -568,6 +545,7 @@ Mitgliedschaft in Behörden
 1 Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde ist die Bewilligung des Regierungsrates
 beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
 2 Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
+
 3 Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu
 erfolgen hat.
 
@@ -602,10 +580,10 @@ vorgesetzten Person zu überweisen:
 
 in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
 
-2.
+2. 14
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder
-verschwägert ist sowie in Sachen der Ehegatten und der Ehegatten von Geschwistern;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
+oder verschwägert ist;
 
 2a. 14
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
@@ -643,7 +621,6 @@ Art. 54
 Beendigungsarten
 
 Das Arbeitsverhältnis endet durch:
-
 1.
 
 Kündigung;
@@ -747,11 +724,10 @@ insbesondere vor, wenn:
 
 die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist;
 
-2.
+2. 18
 
 die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten
-angepasst wird und die Mitarbeiterin oder der Mitarbeiter die Annahme des neuen oder eines anderen zumutbaren
-Aufgabenbereiches ablehnt oder die Zuweisung einer anderen Stelle nicht möglich ist;
+angepasst wird;
 
 3.
 
@@ -760,6 +736,10 @@ die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen erbringt;
 4.
 
 die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialkompetenz ausweist;
+
+4a. 18
+die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der
+gemeinsamen Zielsetzung kooperiert;
 
 5.
 
@@ -771,8 +751,8 @@ die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die
 korrekten Aufgabenerfüllung nicht vereinbar ist.
 
 2 Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen
-ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin beziehungsweise dem Mitarbeiter vorgängig eine
-angemessene Bewährungsfrist einzuräumen.
+mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin
+beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen 18 .
 
 Art. 60
 
@@ -935,7 +915,6 @@ ausbezahlt, wobei das durchschnittliche Arbeitspensum der letzten fünf Jahre ma
 3 Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen
 Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten Leistungen von Pensionskasse,
 AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
-
 4 Bei einer vorzeitigen Pensionierung im gegenseitigen Einvernehmen kann der Regierungsrat zusätzlich eine
 Abgeltung vereinbaren.
 
@@ -1022,6 +1001,13 @@ angefochten werden.
 Obergerichts kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 3 Das Verfahren richtet sich nach den Vorschriften der Verwaltungsrechtspflege 4 .
 
+Art. 79a
+
+Verfahrenskosten 18
+
+Bei Streitigkeiten aus dem Arbeitsverhältnis bis zu dem in Art. 343 des Obligationenrechts (OR) 20 festgelegten
+Streitwert dürfen den Mitarbeiterinnen und Mitarbeitern keine Verfahrenskosten auferlegt werden, soweit diese das
+Verfahren nicht mutwillig veranlasst haben.
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -1032,17 +1018,17 @@ Anpassung bisherigen Rechts
 1. Landratsgesetz
 
 Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 5
-wird wie folgt geändert: ...
+wird wie folgt geändert: …
 Art. 81
 
 2. Behördengesetz
 
-Das Gesetz vom 20. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz) 6 lautet neu: ...
+Das Gesetz vom 20. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz) 6 lautet neu: …
 Art. 82
 
 3. Gemeindegesetz
 
-Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 7 lautet neu: ...
+Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 7 lautet neu: …
 Art. 83
 
 Übergangsordnung betreffend die ordentliche Pensionierung
@@ -1140,7 +1126,6 @@ Gesamtarbeitsverträge
 gesamte Personal oder einzelne Personalkategorien abschliessen.
 2 Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
 3 Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der Rechtspflege werden vom Regierungsrat zusammen
-
 mit dem Obergericht abgeschlossen.
 4 Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist
 der Bereich gesetzlich zu regeln.
@@ -1158,9 +1143,9 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 2 Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 3 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April
-
 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz) 8 und die Vollziehungsverordnung
 vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung) 9 .
+
 Endnoten
 1
 
@@ -1229,3 +1214,15 @@ Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1369, 1845, in Kraf
 17
 
 Fassung gemäss Landratsbeschluss vom 17. Dezember 2008, A 2008, 2545, A 2009, 355; in Kraft seit 1. Mai 2009
+
+18
+
+Fassung gemäss Landratsbeschluss vom 18. November 2009, A 2009, 2103, A 2010, 739; in Kraft seit 1. Mai 2010
+
+19
+
+NG 311.1
+
+20
+
+SR 220
