@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.223"
 title: "Verordnung über die Zusammenarbeit in der Jugendpolitik und Jugendhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/71978/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/71980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14248"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Fachgruppe Jugendhilfe für den Bereich der Jugendhilfe.
 Amtsblatt 2007, S. 1923
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 1
 
@@ -95,18 +95,19 @@ Kantonale Jugendkommission
 Die politische Steuerungsgruppe wählt auf Amtsdauer eine aus
 höchstens 13 Mitgliedern bestehende kantonale Jugendkommission. Sie setzt sich zusammen aus:
 a) aktiv in der Jugendarbeit tätigen Fachpersonen aus den Bereichen Familie, Schule, Freizeit und Kultur;
-b) zwei Vertretungen aus dem Bereich Gesundheit, wovon eine
-aus dem Departement des Innern;
-c) zwei Vertretungen des Erziehungsdepartementes und einer
-Vertretung der Schaffhauser Polizei.
+b) einer Vertretung des Departements des Innern; 2)
+c) mindestens einer Vertretung des Erziehungsdepartements und
+einer Vertretung der Schaffhauser Polizei. 2)
 2
-Sie steht unter dem Vorsitz des Erziehungsdepartementes. Im
-Übrigen konstituiert sie sich selbst.
+Die kantonale Jugendkommission steht in der Regel unter dem
+2)
+Vorsitz des Erziehungsdepartements. Sie konstituiert sich selbst.
+
 Schaffhauser Rechtsbuch 1997
 
-211.223
-
 V über die Zusammenarbeit in der Jugendpolitik
+
+211.223
 
 §6
 1
@@ -153,7 +154,7 @@ die Einzelheiten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 3
 
@@ -205,6 +206,8 @@ Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlun
 
 Fussnoten:
 1) Amtsblatt 2007, S. 1923.
+2) Fassung gemäss RRB vom 9. März 2010, in Kraft getreten
+am 1. Mai 2010 (Amtsblatt 2010, S. 372).
 
 4
 
