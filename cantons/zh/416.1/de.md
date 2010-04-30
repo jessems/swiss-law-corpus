@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/121786/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/121791/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "pdf"
 ---
@@ -37,16 +37,16 @@ Zeitpunkt der Anerkennung zugewiesen waren.
 § 2. 1 Mündige Personen begründen einen stipendienrechtlichen b. SelbstWohnsitz im Kanton, wenn sie nach abgeschlossener Erstausbildung ständiger
 während zweier Jahre
 a. ununterbrochen im Kanton zivilrechtlichen Wohnsitz hatten,
-b. dabei auf Grund eigener Erwerbstätigkeit finanziell unabhängig
+b. dabei aufgrund eigener Erwerbstätigkeit finanziell unabhängig
 waren und
 c. nicht in Ausbildung standen.
 2 Einer Erstausbildung werden gleichgesetzt
 a. die Absolvierung einer berufsbezogenen, nicht staatlich anerkannten Ausbildung mit anschliessender Erwerbstätigkeit im entsprechenden Berufsfeld ohne gleichzeitige Ausbildung von zusammen
-mindestens drei Jahren;
+mindestens drei Jahren,
 b. eine vierjährige Erwerbstätigkeit nach erfüllter Schulpflicht ohne
 gleichzeitige Ausbildung.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 1
 
@@ -82,7 +82,7 @@ der Schweiz
 
 § 5. Hält sich eine Ausländerin oder ein Ausländer ohne Aufenthaltsrecht oder zu Ausbildungszwecken in der Schweiz auf, wird diese
 Zeit nicht an den ununterbrochenen Aufenthalt im Sinne von § 17
-Abs. 1 des Bildungsgesetzes3 angerechnet.
+Abs. 1 des Bildungsgesetzes2 angerechnet.
 
 Darlehen
 
@@ -103,9 +103,9 @@ a. Grundsatz
 werden Beiträge ausgerichtet
 a. an Schulen des Bundes, der Kantone oder Gemeinden oder an
 Schulen, denen das Gesetz einen Anspruch auf Staatsbeiträge für
-die betreffende Ausbildung einräumt;
+die betreffende Ausbildung einräumt,
 b. an andern Schulen, sofern der von ihnen für die betreffende Ausbildung angebotene Ausbildungsabschluss vom Bund oder Kanton
-anerkannt ist;
+anerkannt ist,
 
 2
 
@@ -127,10 +127,10 @@ a. besondere Gründe vorliegen und
 b. genügend gewährleistet ist, dass die Ausbildung zu einem vom
 Bund anerkannten Abschluss führt.
 2 Nicht auf einen besonderen Grund berufen kann sich, wer wegen
-zu wenig guter schulischer Leistungen keine Lehrstelle im betreffenden Bereich gefunden hat oder die Voraussetzungen einer entsprechenden Ausbildung an einer Schule gemäss § 8 nicht oder nicht
-mehr erfüllt.
-§ 10. Für die Mittelschulbildung oder berufliche Grundbildung c. Ausbildung im
-Ausland
+zu wenig guter schulischer Leistungen keine Lehrstelle im betreffenden Bereich gefunden hat oder die Voraussetzungen einer entsprechenden Ausbildung an einer Schule gemäss § 8 nicht oder nicht mehr
+erfüllt.
+§ 10. Für die Mittelschulbildung oder berufliche Grundbildung c. Ausbildung
+im Ausland
 im Ausland werden Beiträge nur dann ausgerichtet, wenn
 a. es sich um ein Auslandjahr an einer staatlichen oder staatlich anerkannten Schule handelt und
 b. die auszubildende Person sich an einer schweizerischen staatlichen
@@ -143,7 +143,7 @@ Weiterbildung
 dung werden Beiträge ausgerichtet an
 a. Schulen des Bundes, der Kantone oder Gemeinden oder an Schu- a. Grundsatz
 len, denen das Gesetz einen Anspruch auf Staatsbeiträge für die
-betreffende Ausbildung einräumt;
+betreffende Ausbildung einräumt,
 b. anderen Schulen, sofern der von ihnen für die betreffende Ausbildung angebotene Ausbildungsabschluss vom Bund oder Kanton
 anerkannt ist.
 § 12. 1 Für die Ausbildung auf der Tertiärstufe oder die Weiterbil- b. Aus- und
@@ -151,7 +151,7 @@ dung im Ausland werden Beiträge ausgerichtet, sofern diese an einer Weiterbildu
 staatlichen oder staatlich anerkannten universitären Hochschule oder im Ausland
 Fachhochschule erfolgt.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 3
 
@@ -204,9 +204,9 @@ Weitere
 Ausbildungen
 
 § 15. 1 Beiträge werden ausgerichtet
-a. für ausbildungsspezifische Vorkurse, die für eine Ausbildung
-gemäss § 8 Abs. 1 lit. a oder c oder § 11 lit. a notwendig sind und an
-einer der dort genannten Schulen erfolgen;
+a. für ausbildungsspezifische Vorkurse, die für eine Ausbildung gemäss
+§ 8 Abs. 1 lit. a oder c oder § 11 lit. a notwendig sind und an einer
+der dort genannten Schulen erfolgen,
 
 4
 
@@ -215,7 +215,7 @@ Stipendienverordnung
 416.1
 
 b. an Erwachsene für das Nachholen des Sekundarschulabschlusses
-an einer Schule gemäss § 8 Abs. 1 lit. a;
+an einer Schule gemäss § 8 Abs. 1 lit. a,
 c. an Personen, die sich erst seit kurzer Zeit in der Schweiz aufhalten,
 für Kurse, die der schulischen oder beruflichen Integration dienen,
 sofern die Ausbildung an einer Schule gemäss § 8 Abs. 1 lit. a oder
@@ -223,9 +223,9 @@ sofern die Ausbildung an einer Schule gemäss § 8 Abs. 1 lit. a oder
 2 Fehlt in Fällen gemäss Abs. 1 lit. c ein geeignetes Angebot, so
 können Beiträge für Kurse an andern Schulen ausgerichtet werden,
 sofern die Qualität der Ausbildung gewährleistet ist.
-§ 16. 1 An Auslandschweizerinnen und -schweizer werden Bei- Auslandträge für den Besuch staatlicher Mittelschulen, universitärer Hoch- schweizerinnen
+§ 16. 1 An Auslandschweizerinnen und -schweizer werden Beiträge Auslandfür den Besuch staatlicher Mittelschulen, universitärer Hochschulen schweizerinnen
 und -schweizer
-schulen oder Fachhochschulen im Wohnsitzstaat ausgerichtet.
+oder Fachhochschulen im Wohnsitzstaat ausgerichtet.
 2 Für Ausbildungen an Privatschulen werden Beiträge ausgerichtet, wenn
 a. die Schule staatlich anerkannt ist und
 b. die Ausbildung derjenigen einer staatlichen Schule entspricht.
@@ -238,11 +238,11 @@ neben der Ausbildung nicht zugemutet werden kann und
 b. es sich nicht um ein Fernstudium handelt und
 c. die Ausbildung länger als drei Monate dauert.
 § 18. 1 Als erster ordentlicher Abschluss im Sinne von § 16 Abs. 2 Beitragsberechtigte
-des Bildungsgesetzes3 gelten:
+des Bildungsgesetzes2 gelten:
 Abschlüsse
 a. das Lizenziat oder das reguläre Abschlussdiplom einer höheren a. Erster ordentFachschule, einer Fachhochschule oder einer universitären Hoch- licher Abschluss
 auf Tertiärstufe
-schule;
+schule,
 b. der Master bei gestuften Ausbildungsgängen, die in einen Bachelor
 und einen Master aufgeteilt sind, wobei der Master auch in einem
 anderen Studienfach erworben werden kann als der Bachelor.
@@ -250,7 +250,7 @@ anderen Studienfach erworben werden kann als der Bachelor.
 Master eines gestuften Ausbildungsganges, so gilt der Master als erster
 ordentlicher Abschluss.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 5
 
@@ -261,7 +261,7 @@ Stipendienverordnung
 b. Weiterbildung
 auf Tertiärstufe
 
-§ 19. Als Weiterbildung im Sinne von § 16 Abs. 3 des Bildungsgesetzes3 gilt die Ausbildung, die eine Person auf der Tertiärstufe
+§ 19. Als Weiterbildung im Sinne von § 16 Abs. 3 des Bildungsgesetzes2 gilt die Ausbildung, die eine Person auf der Tertiärstufe
 absolviert, nachdem sie einen ersten ordentlichen Abschluss auf dieser
 Stufe erworben hat.
 
@@ -273,7 +273,8 @@ erworben haben, der in der Schweiz nicht anerkannt wird.
 3. Abschnitt: Beitragsdauer
 Grundsatz
 
-§ 21. 1 Beiträge werden während der minimalen Ausbildungsdauer zuzüglich eines Verlängerungs- oder Repetitionsjahres ausgerichtet.
+§ 21. 1 Beiträge werden während der minimalen Ausbildungsdauer
+zuzüglich eines Verlängerungs- oder Repetitionsjahres ausgerichtet.
 2 Bei einjährigen Ausbildungen werden für Verlängerungen oder
 Repetitionen keine Beiträge ausgerichtet.
 3 Die minimale Ausbildungsdauer bestimmt sich nach dem für die
@@ -300,8 +301,7 @@ Tertiärstufe
 
 § 24. 1 Wer auf der Tertiärstufe nach mehr als einem Jahr die Ausbildung oder Fachrichtung wechselt, kann während des ersten Jahres
 der neuen Ausbildung keine Beiträge beanspruchen.
-2 Beiträge können gleichwohl ausgerichtet werden, wenn ein
-Wechsel aus gesundheitlichen Gründen erforderlich war.
+2 Beiträge können gleichwohl ausgerichtet werden, wenn ein Wechsel aus gesundheitlichen Gründen erforderlich war.
 3 Bei wiederholtem Wechsel der Ausbildung oder Fachrichtung
 oder bei einem Wechsel nach weit fortgeschrittener Studiendauer können die Beiträge vollumfänglich verweigert werden.
 
@@ -347,7 +347,7 @@ Elternteils einer Person in Ausbildung gilt
 1. als Ehepartnerin bzw. Ehepartner dieses Elternteils
 2. als Stiefelternteil der Person in Ausbildung.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 7
 
@@ -376,8 +376,7 @@ oder länger als ein Jahr, wird der auf Jahresbasis ermittelte Ausbildungsbeitra
 Massgebende
 Verhältnisse
 
-§ 29. 1 Die anerkannten Ausgaben, Beiträge der Eltern und Ehepartner sowie die eigenen anrechenbaren Einnahmen werden auf
-Grund der Verhältnisse zu Beginn der Bemessungsperiode ermittelt.
+§ 29. 1 Die anerkannten Ausgaben, Beiträge der Eltern und Ehepartner sowie die eigenen anrechenbaren Einnahmen werden aufgrund der Verhältnisse zu Beginn der Bemessungsperiode ermittelt.
 Vorbehalten bleiben Abs. 2, 3 und 4 sowie § 42 Abs. 2 und die §§ 56, 57,
 59, 61 und 62 Abs. 3.
 2 Für die Berechnung des Elternbeitrages sind die definitiven elterlichen Steuerzahlen des Jahres, das dem Beginn der Bemessungsperiode vorangeht, massgebend. Für Bemessungsperioden, die vor
@@ -386,7 +385,7 @@ massgebend.
 3 Auf Antrag der gesuchstellenden Person können Änderungen
 berücksichtigt werden, wenn sie dauerhaft sind und aus ihnen ein um
 mindestens Fr. 2400 höherer Ausbildungsbeitrag resultiert.
-4 Änderungen, die sich auf Grund des Alters der Person in Ausbildung ergeben, werden von Amtes wegen und unabhängig des Änderungsbetrages, der daraus resultiert, berücksichtigt. § 30 bleibt vorbehalten.
+4 Änderungen, die sich aufgrund des Alters der Person in Ausbildung ergeben, werden von Amtes wegen und unabhängig des Änderungsbetrages, der daraus resultiert, berücksichtigt. § 30 bleibt vorbehalten.
 5 Wird eine Änderung berücksichtigt, so wird der Ausbildungsbeitrag nach den neuen Verhältnissen ab dem Ersten des Monats, welcher
 der Änderung folgt, berechnet.
 
@@ -398,8 +397,8 @@ Stipendienverordnung
 
 § 30. 1 Personen in Ausbildung werden folgende jährliche Höchst- Höchstbeiträge
 beiträge ausgerichtet:
-a. Fr. 18 000 an Unmündige;
-b. Fr. 33 000 an Mündige ohne Unterhaltspflichten;
+a. Fr. 18 000 an Unmündige,
+b. Fr. 33 000 an Mündige ohne Unterhaltspflichten,
 c. Fr. 43 000 an Mündige mit Unterhaltspflichten.
 2 Einer Person in Ausbildung werden nicht mehr als insgesamt
 Fr. 50 000 als Darlehen gewährt.
@@ -417,8 +416,8 @@ geldes bis zum Höchstbetrag (Ziff. 1.5 Anhang) ohne Grundbetrag und -schweizer
 und übrige Zuschläge gewährt.
 2 Auf die Berücksichtigung der finanziellen Verhältnisse der Eltern
 und der übrigen anrechenbaren Einnahmen kann verzichtet werden.
-§ 33. Die Bildungsdirektion überprüft die in dieser Verordnung Anpassung der
-Beträge
+§ 33. Die Bildungsdirektion überprüft die in dieser Verordnung Anpassung
+der Beträge
 festgelegten Beträge alle fünf Jahre und passt sie bei Bedarf an.
 
 B. Anerkannte Ausgaben der Person in Ausbildung
@@ -427,7 +426,7 @@ dungsbedingten Kosten wird ein nach Ausbildungsstand abgestufter,
 pauschalierter Grundbetrag festgelegt (Ziff. 1.1–1.3 Anhang).
 2 Zuschläge werden gemäss den §§ 35–40 gewährt.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 9
 
@@ -503,8 +502,9 @@ der Obhut der Person in Ausbildung steht.
 4 Befindet sich das Kind während weniger als fünf, aber mindestens
 drei Tagen pro Woche unter der Obhut der Person in Ausbildung, wird
 der Zuschlag zur Hälfte gewährt.
-5 Ist die Person in Ausbildung, die keinen Zuschlag für das entsprechende Kind nach Abs. 1–4 erhält, zu Unterhaltsbeiträgen verpflichtet und bezahlt sie diese tatsächlich, werden sie gemäss Unterhaltstitel, bis zum Höchstbetrag pro Kind (Ziff. 1.9 Anhang),
-berücksichtigt.
+5 Ist die Person in Ausbildung, die keinen Zuschlag für das entsprechende Kind nach Abs. 1–4 erhält, zu Unterhaltsbeiträgen verpflichtet
+und bezahlt sie diese tatsächlich, werden sie gemäss Unterhaltstitel, bis
+zum Höchstbetrag pro Kind (Ziff. 1.9 Anhang), berücksichtigt.
 
 § 40. Alleinerziehenden, die mit eigenen Kindern und getrennt f. Alleinvom andern Elternteil leben, wird für die zusätzlichen Wohn- und erziehende
 Haushaltskosten ein Zuschlag gewährt (Ziff. 1.10 Anhang).
@@ -516,16 +516,17 @@ a. Grundlage
 
 § 42. 1 Zum steuerrechtlichen Reineinkommen hinzugerechnet b. Hinzurechnung
 werden folgende steuerlich geltend gemachte Abzüge:
-a. Verluste aus selbstständiger Erwerbstätigkeit (negative Einkünfte);
-b. Schuldzinsen, Unterhalts- und Verwaltungskosten infolge Liegenschaftenbesitz, soweit sie den Ertrag der Liegenschaft übersteigen;
+a. Verluste aus selbstständiger Erwerbstätigkeit (negative Einkünfte),
+b. Schuldzinsen, Unterhalts- und Verwaltungskosten infolge Liegenschaftenbesitz, soweit sie den Ertrag der Liegenschaft übersteigen,
 c. freiwillige Beiträge von unselbstständig Erwerbenden an anerkannte Formen der gebundenen Selbstvorsorge (3. Säule) sowie
-freiwillige Einkaufsbeiträge an Einrichtungen der berufliche Vorsorge (2. Säule);
-d. Beiträge an politische Parteien;
+freiwillige Einkaufsbeiträge an Einrichtungen der berufliche Vorsorge (2. Säule),
+d. Beiträge an politische Parteien,
 e. gemeinnützige Zuwendungen, soweit sie Fr. 300 übersteigen.
 2 Zum steuerrechtlichen Reineinkommen werden ausserdem die
 Zusatzleistungen zur AHV und IV hinzugerechnet, welche die Eltern
 während der Bemessungsperiode für sich und die mit ihnen zusammenlebenden Kinder beziehen.
-1. 1. 07 - 55
+
+1. 7. 10 - 69
 
 11
 
@@ -535,12 +536,12 @@ Stipendienverordnung
 
 c. Anrechenbares Elternvermögen
 
-§ 43. 1 Das anrechenbare Vermögen der Eltern wird auf Grund
+§ 43. 1 Das anrechenbare Vermögen der Eltern wird aufgrund
 ihres steuerrechtlichen Reinvermögens ermittelt.
 2 Besitzen Eltern Liegenschaften, werden die Hypothekarschulden
 zum Reinvermögen hinzugerechnet, soweit sie den amtlichen Wert der
 Liegenschaften übersteigen. Ausserkantonale Liegenschaften werden
-auf Grund der Repartitionswerte auf zürcherische Werte umgerechnet.
+aufgrund der Repartitionswerte auf zürcherische Werte umgerechnet.
 3 Vom anrechenbaren Vermögen wird ein Freibetrag abgezogen
 (Ziff. 2.10 Anhang). Verbleibt ein Überschuss, so wird er im Umfang
 von 10% zum Reineinkommen hinzugerechnet.
@@ -572,7 +573,7 @@ Vermögen und
 Einkommen
 
 § 47. Einkommen und Vermögen der Eltern werden zusammengezählt bei
-a. unverheirateten Eltern mit gemeinsamem Haushalt;
+a. unverheirateten Eltern mit gemeinsamem Haushalt,
 b. verheirateten Eltern mit separater Steuereinschätzung, sofern sie
 weder gerichtlich, noch nach Einleitung eines Verfahrens auf
 Scheidung oder Trennung getrennt leben.
@@ -595,8 +596,8 @@ c. die Voraussetzungen von § 52 erfüllt sind.
 § 49. Vom anrechenbaren Elterneinkommen werden Freibeträge Freibeträge
 abgezogen für
 a. Grundsatz
-a. den Unterhalt und die Wohnkosten der Eltern (Ziff. 2.1 Anhang);
-b. den Unterhalt von unmündigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang);
+a. den Unterhalt und die Wohnkosten der Eltern (Ziff. 2.1 Anhang),
+b. den Unterhalt von unmündigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang),
 c. die Wohnkosten unmündiger und in Ausbildung stehender mündiger Geschwister sowie der Person in Ausbildung, sofern sie im
 elterlichen Haushalt leben (Ziff. 2.4 und 2.5 Anhang).
 § 50. 1 Bei separater Ermittlung der Elternbeiträge wird von b. Bei separater
@@ -619,10 +620,9 @@ Freibeträge abgezogen (Ziff. 2.2 und 2.11 Anhang). Für Stiefgeschwister werden
 Freibeträge abgezogen (Ziff. 2.7–2.9).
 2 Nach einer Erstausbildung hat eine Person in Ausbildung Anspruch auf den Abzug der erhöhten Freibeträge, wenn sie
 a. das 25. Altersjahr vollendet hat oder
-b. während mindestens zweier Jahre auf Grund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
+b. während mindestens zweier Jahre aufgrund eigener Erwerbstätigkeit finanziell unabhängig war und dabei mit Ausnahme berufsbegleitender Weiterbildungen nicht in Ausbildung stand.
 3 § 2 Abs. 2 und 3 gelten sinngemäss.
-
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 13
 
@@ -630,8 +630,8 @@ b. während mindestens zweier Jahre auf Grund eigener Erwerbstätigkeit finanzie
 
 Stipendienverordnung
 
-Berechnung des
-Beitrages
+Berechnung
+des Beitrages
 
 § 53. 1 Der Elternbeitrag beträgt 80% des Überschusses des anrechenbaren Elterneinkommens abzüglich der Freibeträge.
 2 Befinden sich mehrere Kinder nach der Volksschule in einer Vollzeitausbildung, wird der Elternbeitrag durch die Zahl dieser Kinder
@@ -644,9 +644,10 @@ Aussergewöhnliche Umstände
 der gesuchstellenden Person ausnahmsweise ganz oder teilweise verzichtet werden, wenn
 a. die Eltern rechtlich nicht mehr zum Unterhalt verpflichtet sind und
 b. die gesuchstellende Person nachweist, dass eine Finanzierung
-durch die Eltern auf Grund aussergewöhnlicher Umstände offensichtlich unzumutbar ist.
-2 Weist die gesuchstellende Person nach, dass es ihr auf Grund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf
-die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB4 mit allen
+durch die Eltern aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist.
+2 Weist die gesuchstellende Person nach, dass es ihr aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich
+geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf
+die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB3 mit allen
 Rechten auf den Kanton über.
 
 D. Anrechenbare eigene Einnahmen
@@ -664,18 +665,16 @@ Erwerbs- und
 Erwerbsersatzeinkommen
 
 § 56. 1 Folgende während der Bemessungsperiode erzielte Einkünfte der Person in Ausbildung werden nach Abzug eines Freibetrages (Ziff. 3.2–3.5 Anhang) zu 80% als Einnahmen angerechnet:
-a. Nettoeinkommen aus unselbstständiger oder selbstständiger Nebenerwerbstätigkeit;
+a. Nettoeinkommen aus unselbstständiger oder selbstständiger Nebenerwerbstätigkeit,
 14
 
 Stipendienverordnung
 
 416.1
 
-b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum);
-c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder);
-d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zu
-Gunsten von Kindern unter der elterlichen Sorge der Person in
-Ausbildung;
+b. Nettoeinkommen aus Ausbildungsverhältnis (Lehre, Praktikum),
+c. Erwerbsersatzleistungen (ALV, EO, Krankentaggelder),
+d. Behördlich festgelegte oder anerkannte Unterhaltsbeiträge zugunsten von Kindern unter der elterlichen Sorge der Person in Ausbildung,
 e. Kleinkinderbetreuungsbeiträge gemäss kantonalem Gesetz. Leben
 die Eltern zusammen, erfolgt die Anrechnung je zur Hälfte.
 2 Als Nettoeinkommen gilt der Bruttolohn nach Abzug von AHV/
@@ -705,7 +704,7 @@ oder
 b. die Bildung von Rückstellungen vor Beginn der Ausbildung zumutbar gewesen wäre.
 2 § 43 Abs. 2 gilt sinngemäss.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 15
 
@@ -731,9 +730,10 @@ zurechenbares Vermögen der Ehepartnerin oder des Ehepartners
 einer Person in Ausbildung werden zur Ermittlung des Beitrages
 zusammengezählt.
 2 Von der Summe werden abgezogen
-a. ein Freibetrag für den eigenen Unterhalt und die eigenen Wohnkosten (Ziff. 4.1 Anhang);
-b. ein Freibetrag für den Unterhalt und die Wohnkosten gemeinsamer Kinder (Ziff. 4.2 Anhang);
-c. Unterhaltsbeiträge, welche sie oder er auf Grund eines behördlichen Entscheides an Dritte leistet.
+a. ein Freibetrag für den eigenen Unterhalt und die eigenen Wohnkosten (Ziff. 4.1 Anhang),
+b. ein Freibetrag für den Unterhalt und die Wohnkosten gemeinsamer Kinder (Ziff. 4.2 Anhang),
+c. Unterhaltsbeiträge, welche sie oder er aufgrund eines behördlichen
+Entscheides an Dritte leistet.
 3 Ein Überschuss wird zu 80% als Beitrag der Ehepartnerin oder
 des Ehepartners angerechnet.
 4 § 60 Abs. 1 gilt sinngemäss.
@@ -793,12 +793,13 @@ Zahlungsfrist gemahnt. Diese oder dieser schuldet ab Datum der Mahnung einen Ver
 hat, schuldet den Verzugszins vom Zeitpunkt der Auszahlung an. Bei
 geringfügigem Verschulden kann auf die vorzeitige Erhebung eines
 Verzugszinses verzichtet werden.
-§ 69. 1 Ein Gesuch der Schuldnerin oder des Schuldners um Ratenzahlung
-ratenweise Rückzahlung kann bewilligt werden, wenn eine Rückerstattung innert Frist offensichtlich nicht möglich ist.
+§ 69. 1 Ein Gesuch der Schuldnerin oder des Schuldners um raten- Ratenzahlung
+weise Rückzahlung kann bewilligt werden, wenn eine Rückerstattung
+innert Frist offensichtlich nicht möglich ist.
 2 Die Mindesthöhe einer monatlichen Rate beträgt Fr. 300.
 3 Wird mit der Schuldnerin oder dem Schuldner die Ratenzahlung
 vereinbart, bevor diese oder dieser gemahnt wurde, so ist der Verzugszins ab Zustellung der Vereinbarung über die Ratenzahlung geschuldet.
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 17
 
@@ -840,7 +841,7 @@ Verjährung
 § 72. 1 Der Anspruch auf Rückforderung unrechtmässiger Beiträge verjährt fünf Jahre nach Abschluss oder Abbruch der Ausbildung.
 2 Die Frist steht still, solange die Schuldnerin oder der Schuldner
 im Ausland wohnt.
-3 Für die Unterbrechung der Verjährung gelten Art. 135–138 OR5
+3 Für die Unterbrechung der Verjährung gelten Art. 135–138 OR4
 sinngemäss.
 
 B. Darlehen
@@ -883,16 +884,16 @@ und Erlass
 ligkeit.
 2 Die Frist steht still, solange die Schuldnerin oder der Schuldner
 im Ausland wohnt.
-3 Für die Unterbrechung der Verjährung gelten Art. 135–138 OR5
+3 Für die Unterbrechung der Verjährung gelten Art. 135–138 OR4
 sinngemäss.
 
 6. Abschnitt: Verfahren
-§ 79. 1 Ausbildungsbeiträge werden auf Grund eines schriftlichen Gesuch
+§ 79. 1 Ausbildungsbeiträge werden aufgrund eines schriftlichen Gesuch
 Gesuches zugesprochen.
 2 Die gesuchstellende Person ist verpflichtet, sämtliche für die Gewährung von Ausbildungsbeiträgen erheblichen Umstände wahrheitsgetreu mitzuteilen und die nötigen Belege zur Verfügung zu stellen.
 3 Ist die Person in Ausbildung unmündig, sind die Eltern verantwortlich.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 19
 
@@ -904,7 +905,7 @@ Auskunftspflicht der
 Behörden
 
 § 80. 1 Als Verwaltungsbehörden des Kantons und der Gemeinde
-im Sinn von § 19 Abs. 2 des Bildungsgesetzes3 gelten insbesondere das
+im Sinn von § 19 Abs. 2 des Bildungsgesetzes2 gelten insbesondere das
 kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie
 haben dem Amt für Jugend und Berufsberatung die zur Prüfung der
 Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
@@ -912,7 +913,7 @@ Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden
 ihrer Eltern nicht selber beschaffen, fordert das Amt die Eltern direkt
 auf, die entsprechenden Unterlagen einzureichen, mit der Androhung,
 dass die entsprechenden Auskünfte im Weigerungsfall gestützt auf § 19
-Abs. 2 des Bildungsgesetzes3 direkt bei den Steuerbehörden eingeholt
+Abs. 2 des Bildungsgesetzes2 direkt bei den Steuerbehörden eingeholt
 werden müssten.
 
 Eingabestelle
@@ -927,12 +928,14 @@ Eingabefrist
 Ausbildungsstätte massgeblichen Bestimmungen.
 4 Reicht die gesuchstellende Person das Gesuch verspätet ein, werden die Beiträge anteilmässig ab dem ersten des Monats, welcher der
 Gesuchseingabe folgt, bemessen.
-5 Die vollen Beiträge können zugesprochen werden, wenn die gesuchstellende Person nicht grob nachlässig gehandelt hat und sie das
+5 Die vollen Beiträge können zugesprochen werden, wenn die
+gesuchstellende Person nicht grob nachlässig gehandelt hat und sie das
 Gesuch innert 30 Tagen nach Wegfall des Grundes, der die Einhaltung
 der Frist verhindert hat, einreicht.
 
 Zuständigkeit
-und Rechtsmittel
+und
+Rechtsmittel
 
 § 83. 1 Das Amt für Jugend und Berufsberatung entscheidet über
 die Ausrichtung und Rückforderung von Ausbildungsbeiträgen.
@@ -972,13 +975,12 @@ licher Verwendung von Beiträgen oder Verletzung der Meldepflicht
 können weitere Beiträge verweigert werden.
 2 Die Rückforderung sowie strafrechtliche Verfolgung bleiben vorbehalten.
 3 Reicht die gesuchstellende Person die gemäss Gesuchsformular
-oder Wegleitung einzureichenden Unterlagen ohne Angabe von
-Gründen unvollständig ein, so kann für den dadurch verursachten zusätzlichen Aufwand ein Betrag von bis zu Fr. 500 vom Ausbildungsbeitrag abgezogen werden. Dasselbe gilt, wenn das Gesuchsformular
-unvollständig ausgefüllt eingereicht wird oder die Meldepflicht verletzt worden ist.
+oder Wegleitung einzureichenden Unterlagen ohne Angabe von Gründen unvollständig ein, so kann für den dadurch verursachten zusätzlichen Aufwand ein Betrag von bis zu Fr. 500 vom Ausbildungsbeitrag
+abgezogen werden. Dasselbe gilt, wenn das Gesuchsformular unvollständig ausgefüllt eingereicht wird oder die Meldepflicht verletzt worden ist.
 § 87. Das Amt für Jugend und Berufsberatung vollzieht diese Vollzug
 Verordnung, soweit Gesetz und Verordnung keine andere Zuständigkeit vorsehen.
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 21
 
@@ -1007,19 +1009,21 @@ aufgehoben.
 
 Übergangsbestimmung zur Änderung vom 29. November 2006
 (OS 61, 487)
-Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare2 gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare5 gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
 
 1
 
 OS 59, 263.
-LS 231.1.
-3 LS 410.1.
-4 SR 210.
-5 SR 220.
+LS 410.1.
+3 SR 210.
+4 SR 220.
+5 In Kraft bis 1. Januar 2010.
 6 Eingefügt durch RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
 7 Fassung gemäss RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+8 Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit
+1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
 2
 
 22
@@ -1064,12 +1068,10 @@ Höchstbetrag
 1.10 Alleinerziehende
 8 400
 Elternbeiträge (§§ 41–54)
-2.1
-Freibetrag Eltern
-40 200
-2.2
-Freibetrag je Elternteil bei separater Ermittlung
-33 600
+2.18 Freibetrag Eltern
+50 000
+2.28 Freibetrag je Elternteil bei separater Ermittlung
+36 000
 2.3
 Freibetrag je Geschwister
 6 000
@@ -1103,7 +1105,7 @@ Ermittlung
 2.12 Freibetrag Vermögen Eltern- mit Stiefelternteil
 200 000
 
-1. 1. 07 - 55
+1. 7. 10 - 69
 
 23
 
