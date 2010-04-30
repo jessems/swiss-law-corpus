@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/118864/fr"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/118875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "pdf"
 ---
 
-Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.07.2009 (en vigueur)
+Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.05.2010 (en vigueur)
 
 LOI
 sur la police cantonale
@@ -25,12 +25,15 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 Chapitre I
+Art. 1
 
 Dispositions générales
+Mission générale
 
-Art. 1
-Mission générale 6
+6
+
 1
+
 La police cantonale a pour mission générale d'assurer, dans les limites de la loi, le maintien de la sécurité et de l'ordre
 publics.
 2
@@ -46,8 +49,13 @@ Elle exerce la police judiciaire.
 La police cantonale agit sur l'ensemble du territoire cantonal. Les attributions des autorités communales en matière de
 police sont réservées.
 Art. 1a
-Prévention criminelle 1
+
+Prévention criminelle
+
 1
+
+1
+
 La police cantonale assure, en collaboration avec les polices municipales, la prévention criminelle dans la mesure de ses
 moyens et dans les limites de la loi.
 2
@@ -56,16 +64,19 @@ Elle peut ouvrir un centre de prévention criminelle, auquel les particuliers no
 conseil et dont le règlement est de la compétence du chef du Département de la justice, de la police et des affaires
 militaires.
 3
-
-Elle peut aussi s'associer à un centre intercantonal.
-
 4
 
+Elle peut aussi s'associer à un centre intercantonal.
 Elle doit observer une stricte neutralité commerciale.
 
 Art. 1b
-Frais d'intervention 8
+
+Frais d'intervention
+
+8
+
 1
+
 La police cantonale est autorisée à percevoir des frais pour son intervention, dans les cas où le comportement d'un
 administré contrevient aux règles fédérales et cantonales ou prévues par des dispositions communales. Cette perception est
 effectuée une fois que l'éventuel jugement est définitif et exécutoire.
@@ -86,50 +97,106 @@ en vigueur. Dans cette hypothèse, elle n'est pas limitée par le montant maxima
 
 Les frais d'intervention de la police cantonale font l'objet de tarifs fixés par le Conseil d'Etat.
 
-Art. 2
-Rattachement 5
+Art. 1c
 1
-La police cantonale est rattachée au Département de la sécurité et de l'environnement (ci-après : le département), dont elle
-constitue l'un des services.
-Art. 3
-Commandant de la police cantonale
-1
-La police cantonale est dirigée par un commandant assisté d'un état-major.
-2
 
-Le commandant de la police cantonale est chef de la police judiciaire.
+Subventions
 
-Art. 4
-Personnel et effectif
-1
-Le personnel de la police cantonale est composé de fonctionnaires de police et, pour les activités n'exigeant pas le statut
-de fonctionnaire de police, d'autres fonctionnaires ainsi que d'employés engagés par contrat de droit privé.
-2
+10
 
-Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police.
-
-3
-
-Il fixe l'effectif du personnel de la police cantonale.
+La police cantonale peut octroyer une subvention, à titre d'aide financière, sous forme de prestation pécuniaire, aux
+associations et fondations, faîtières et à but non lucratif, afin de contribuer au sauvetage de personnes en détresse dans le
+canton.
 
 133.11
 
 L. police cantonale
 
+2
+
+Les demandes de subvention sont adressées par écrit au commandant de la police cantonale, accompagnées de tous les
+documents utiles ou requis. En particulier, l'organisme demandeur doit joindre à sa demande ses budgets et ses comptes, le
+rapport d'activités de l'année écoulée ainsi qu'un document énumérant toutes les subventions, aides et crédits requis ou
+obtenus.
+3
+
+La subvention est octroyée pour cinq ans au maximum par convention spécifique ou décision du commandant de la police
+cantonale, qui en arrête le montant sur la base du budget détaillé de l'activité du bénéficiaire. Elle peut faire l'objet d'un
+renouvellement, moyennant réexamen du dossier.
+4
+
+La convention spécifique ou la décision fixe notamment les buts de l'octroi de la subvention, les activités pour lesquelles
+elle est déployée ainsi que les charges et conditions auxquelles la subvention est subordonnée.
+5
+
+La police cantonale effectue la procédure de suivi et de contrôle des subventions de façon annuelle. Elle s'assure que la
+subvention est utilisée de façon conforme à son affectation et que le bénéficiaire respecte les modalités de la convention
+spécifique ou de la décision. A cet effet, elle examine les comptes annuels ainsi que le rapport d'activités.
+6
+
+L'organisme subventionné est soumis à l'obligation de renseignement conformément à l'article 19 de la loi sur les
+A
+subventions .
+7
+
+La police cantonale supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions de
+l'article 29 de la loi sur les subventions.
+Art. 2
+
+Rattachement
+
+5
+
+1
+
+La police cantonale est rattachée au Département de la sécurité et de l'environnement (ci-après : le département), dont elle
+constitue l'un des services.
+Art. 3
+1
+2
+
+Commandant de la police cantonale
+
+La police cantonale est dirigée par un commandant assisté d'un état-major.
+Le commandant de la police cantonale est chef de la police judiciaire.
+
+Art. 4
+
+Personnel et effectif
+
+9
+
+1
+
+Le personnel de la police cantonale est composé de fonctionnaires de police et, pour les activités n'exigeant pas le statut de
+fonctionnaire de police, d'autres fonctionnaires ainsi que d'employés engagés par contrat de droit privé.
+2
+3
+
+Le Conseil d'Etat dresse l'état des fonctions dont les titulaires ont qualité de fonctionnaire de police.
+Il fixe l'effectif du personnel de la police cantonale.
+
 Art. 5
 
 Coopération de la police cantonale et des polices municipales
 a) Principe
+
 1
+
 Chaque fois que les circonstances le commandent, la police cantonale et les polices municipales se prêtent aide réciproque
 dans leurs activités ordinaires, notamment par la transmission de renseignements.
 2
 
-Les dispositions de la loi sur la police judiciaire Asont réservées.
+A
+
+Les dispositions de la loi sur la police judiciaire sont réservées.
+
+Art. 6
 
 b) Police d'ordre
-Art. 6
+
 1
+
 Les préfets, les syndics et, dans les cas urgents, les autres membres des municipalités peuvent requérir l'aide de la police
 cantonale lorsque la police municipale n'est pas en mesure, par ses seuls moyens, d'assurer l'ordre ou de le rétablir. Dans
 cette éventualité, la police cantonale peut aussi intervenir d'office; elle prend contact avec les autorités communales.
@@ -143,8 +210,11 @@ police cantonale quand celle-ci le requiert. Si l'aide est demandée en dehors d
 Lorsque, dans les cas précités, il y a coopération des deux polices dans une même action, la police cantonale assume en
 règle générale le commandement des opérations.
 Art. 7
+
 Assistance prêtée par des tiers
+
 1
+
 Si un tiers prête assistance, spontanément ou sur demande, à un membre du personnel de la police cantonale agissant dans
 l'exercice de ses fonctions et qu'il subisse de ce fait un dommage, l'Etat en répond.
 2
@@ -152,18 +222,30 @@ l'exercice de ses fonctions et qu'il subisse de ce fait un dommage, l'Etat en r�
 Le Conseil d'Etat peut allouer une récompense au tiers qui a contribué de manière déterminante à prévenir une grave
 infraction ou à en découvrir l'auteur.
 
+133.11
+
+Police
+
 Chapitre II
+Art. 8
 
 Statut des fonctionnaires de police
-
-Art. 8
 Principe
+
 1
-Les fonctionnaires de police sont soumis à la loi sur le statut général des fonctions publiques cantonales A, sous réserve
+
+A
+
+Les fonctionnaires de police sont soumis à la loi sur le statut général des fonctions publiques cantonales , sous réserve
 des dispositions complémentaires ou dérogatoires de la présente loi.
 Art. 9
-Autorité d'engagement et de désignation; période probatoire 5
+
+Autorité d'engagement et de désignation; période probatoire
+
+5
+
 1
+
 A l'exception du commandant de la police cantonale, de son remplaçant, du commandant de la gendarmerie et du chef de
 la police de sûreté, engagés et désignés par le Conseil d'Etat, le chef du département engage et désigne les fonctionnaires de
 police.
@@ -177,23 +259,39 @@ de police assermenté.
 La première année est considérée comme période probatoire.
 
 Art. 9a
-Effets de l'engagement et de la désignation 5
+
+Effets de l'engagement et de la désignation
+
+5
+
 1
+
 L'engagement et la désignation en qualité de fonctionnaire de police assermenté est l'acte qui confère à son titulaire les
 compétences liées à l'exercice de la police judiciaire, ainsi que les droits et devoirs établis par la loi sur la police cantonale.
 Art. 10
+
 Conditions spéciales de nomination
+
 1
+
 Le Conseil d'Etat fixe les conditions spéciales que les candidats doivent remplir, en plus des conditions générales d'accès
 aux fonctions publiques cantonales, pour pouvoir être nommés fonctionnaires de police.
 Art. 11
-Ecole de police 5
+
+Ecole de police
+
+5
+
 1
+
 En règle générale, la formation des fonctionnaires de police s'acquiert au cours d'une période d'instruction suivie avec
 succès comme aspirant dans une école de police reconnue par le Conseil d'Etat.
 Art. 12
+
 Statut des aspirants
+
 1
+
 Au début de l'école, l'aspirant prend l'engagement écrit de servir dans la police cantonale durant trois ans au moins dès sa
 nomination comme fonctionnaire de police.
 2
@@ -208,31 +306,39 @@ Le département fixe par dispositions générales, en tenant compte de la durée
 
 Le Conseil d'Etat fixe pour le surplus le statut des aspirants. Il peut décider de les affilier à la Caisse de pensions de l'Etat
 de Vaud.
-
-Police
-
-133.11
-
 Art. 13
+
 Promesse solennelle
+
 1
+
 Avant d'entrer en fonctions, les fonctionnaires de police font, devant le chef du département, une promesse solennelle
 selon la formule suivante:
-– «Vous promettez d'être fidèle à la Constitution fédérale Aet à la Constitution du canton de Vaud B».
-– «Vous promettez de maintenir et de défendre en toutes occasions et de tout votre pouvoir les droits, la liberté et
+A
+B
+ «Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du canton de Vaud ».
+ «Vous promettez de maintenir et de défendre en toutes occasions et de tout votre pouvoir les droits, la liberté et
 l'indépendance du pays, de procurer et d'avancer son honneur et profit, comme aussi d'éviter ou d'empêcher ce
 qui pourrait lui porter perte ou dommage».
-– «Vous promettez de plus d'exercer vos fonctions en toute conscience et de remplir avec zèle, assiduité et
+ «Vous promettez de plus d'exercer vos fonctions en toute conscience et de remplir avec zèle, assiduité et
 fidélité les devoirs qui vous sont imposés, de vous conformer strictement aux lois, de maintenir et d'observer
 une discipline sévère, d'obéir scrupuleusement et ponctuellement aux ordres de vos chefs; enfin d'observer le
 secret le plus absolu sur les choses et affaires qui ne se doivent pas révéler».
 Art. 14
-Promotions 5
 1
+
+Promotions
+
+5
+
 Les promotions des fonctionnaires de police sont gérées selon le système spécifique mis en place au sein de la police
 cantonale, qui tient compte notamment de l'évaluation, de la formation et de la sélection des candidats. Elles s'effectuent sur
 la base de critères relatifs à l'expérience, à la compétence, aux prestations et aux responsabilités.
+
+133.11
 2
+
+L. police cantonale
 
 Les promotions sont de la compétence de l'autorité d'engagement et de désignation.
 
@@ -241,19 +347,32 @@ Les promotions sont de la compétence de l'autorité d'engagement et de désigna
 …
 
 Art. 14a
-Progression salariale 5
+
+Progression salariale
+
+5
+
 1
+
 La progression salariale des fonctionnaires de police, en dehors des cas de promotions, est définie par le Conseil d'Etat.
 Elle n'est pas basée sur des critères susceptibles de générer des dysfonctionnements (tels que concurrence, rétention
 d'informations) entre fonctionnaires de police ou unités.
 Art. 15
+
 Citation à l'ordre du corps
+
 1
+
 Lorsqu'un fonctionnaire de police a accompli un acte particulier de courage ou de dévouement, il est cité à l'ordre du
 corps.
 Art. 16
-Obligations en dehors de l'horaire normal de travail 5
+
+Obligations en dehors de l'horaire normal de travail
+
+5
+
 1
+
 Les fonctionnaires de police sont astreints, en dehors de l'horaire normal de travail, à des services de piquet et de
 permanence durant lesquels ils peuvent être requis en tout temps.
 2
@@ -270,63 +389,89 @@ l'Etat de Vaud.
 Le Conseil d'Etat fixe de même les indemnités pour le travail de nuit et pour celui du dimanche et des jours fériés.
 
 Art. 17
-Maladie non professionnelle et frais dentaires 3, 4
+
+Maladie non professionnelle et frais dentaires
+
 1
-Le Conseil d'Etat fixe par voie d'arrêté Ala quotité de la participation des fonctionnaires de police à l'assurance-maladie
+
+3, 4
+
+A
+
+Le Conseil d'Etat fixe par voie d'arrêté la quotité de la participation des fonctionnaires de police à l'assurance-maladie
 non professionnelle qu'il peut conclure avec une caisse ou une compagnie d'assurance.
 2
-
-Les prestations peuvent être réduites ou supprimées si la maladie a été causée intentionnellement ou par négligence grave.
-
 3
 
+Les prestations peuvent être réduites ou supprimées si la maladie a été causée intentionnellement ou par négligence grave.
 Il appartient également au Conseil d'Etat de définir les limites de sa contribution aux frais dentaires des policiers.
 
 Art. 18
-Transfert 5
+
+Transfert
+
+5
+
 1
+
 En cas d'inaptitude physique ou psychique attestée médicalement et lorsque le commandant de la police cantonale ne peut
 pas transférer le fonctionnaire de police à un autre poste au sein de la police cantonale, le chef du département peut
 transférer le fonctionnaire de police dans un autre poste de l'administration cantonale vaudoise, avec l'appui du Service du
 personnel.
 2
 
-Les conditions salariales et sociales demeurent inchangées. Les dispositions de l'article 18d concernant l'invalidité totale
-et définitive ou le décès s'appliquent pour le surplus.
+Les conditions salariales et sociales demeurent inchangées. Les dispositions de l'article 18d concernant l'invalidité totale et
+définitive ou le décès s'appliquent pour le surplus.
 3
 
-Pour le surplus, les dispositions de la loi sur le personnel As'appliquent.
+A
+
+Pour le surplus, les dispositions de la loi sur le personnel s'appliquent.
 
 Art. 18a
-Suspension préventive 5
+
+Suspension préventive
+
+5
+
 1
+
 En cas d'urgence, le chef du département peut prononcer la suspension préventive d'un officier de police, le commandant
 de la police cantonale celle des autres fonctionnaires de police.
 2
 
 Cette mesure doit être ratifiée dès que possible par l'autorité d'engagement et de désignation, qui statue également sur le
 maintien ou la suppression totale ou partielle du salaire.
-
-133.11
-
-L. police cantonale
-
 3
 
 La décision de suspension préventive peut être contestée devant le tribunal et dans le délai prévu par la loi sur le
 personnel. S'il estime la suspension injustifiée, il se prononce sur les éventuelles compensations financières à verser aux
 collaborateurs.
 Art. 18b
-Cessation des rapports de service 5
 1
+
+Cessation des rapports de service
+
+5
+
 Les rapports de service prennent fin en cas de :
-a. démission;
-b. retraite;
-c. invalidité totale et définitive ou décès;
-d. résiliation.
+ démission;
+ retraite;
+ invalidité totale et définitive ou décès;
+ résiliation.
+
+133.11
+
+Police
+
 Art. 18c
-Démission 5
+
+Démission
+
+5
+
 1
+
 Pendant la période probatoire, le fonctionnaire de police peut démissionner moyennant un préavis de deux mois pour la
 fin d'un mois, sous réserve d'un accord différent.
 2
@@ -334,24 +479,42 @@ fin d'un mois, sous réserve d'un accord différent.
 Après la période probatoire, il peut démissionner moyennant un préavis de trois mois pour la fin d'un mois, sous réserve
 d'un accord différent.
 Art. 18d
-Retraite, invalidité totale et définitive ou décès 5
+
+Retraite, invalidité totale et définitive ou décès
+
+5
+
 1
-En cas de retraite, invalidité totale et définitive ou décès, les dispositions de la loi sur le personnel Aet de la loi sur la
-caisse de pensions Bs'appliquent.
+
+A
+
+En cas de retraite, invalidité totale et définitive ou décès, les dispositions de la loi sur le personnel et de la loi sur la caisse
+B
+de pensions s'appliquent.
 Art. 18e
-Résiliation 5
+
+Résiliation
+
+5
+
 1
+
 Pendant la période probatoire, le chef du département peut résilier le contrat moyennant un préavis de deux mois pour la
 fin d'un mois.
 2
 
 Après la période probatoire, le chef du département peut résilier le contrat pour l'un des motifs suivants :
-a. violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux;
-b. inaptitude avérée du collaborateur autre que celle mentionnée à l'article 18, alinéa 1.
+ violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux;
+ inaptitude avérée du collaborateur autre que celle mentionnée à l'article 18, alinéa 1.
 
 Art. 18f
-Violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux 5
+
+Violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux
+
+5
+
 1
+
 En cas de violation avérée, grave ou répétée des devoirs de service ou des devoirs légaux, la résiliation intervient
 moyennant un préavis de trois mois pour la fin d'un mois.
 2
@@ -359,31 +522,45 @@ moyennant un préavis de trois mois pour la fin d'un mois.
 Le chef du département peut également décider du déplacement du collaborateur concerné dans un autre poste de
 l'administration.
 Art. 18g
-Inaptitude avérée du collaborateur 5
+
+Inaptitude avérée du collaborateur
+
+5
+
 1
+
 En cas d'inaptitude avérée du collaborateur autre que celle mentionnée à l'article 18, la résiliation intervient moyennant un
 préavis de quatre mois pour la fin d'un mois. Dans des cas particuliers, le chef du département peut prolonger le délai
 jusqu'à six mois.
 Art. 18h
-Décès 5
 1
+
+Décès
+
 Les frais d'obsèques du fonctionnaire de police décédé en fonction sont payés par l'Etat.
 
 Chapitre III
+Art. 19
+1
+
+5
 
 Devoirs et droits des fonctionnaires de police envers les tiers
 
-Art. 19
 Légitimation
-1
+
 Les fonctionnaires de police en civil se légitiment au moyen de leur carte lors de leurs interventions officielles.
+
 2
 
 L'uniforme sert de légitimation. Les fonctionnaires en uniforme donnent cependant leur nom et présentent leur carte si la
 demande leur en est faite.
 Art. 20
+
 Droit d'identification
+
 1
+
 Les fonctionnaires de police ont le droit de se faire présenter les papiers d'identité de toute personne qu'ils interpellent
 dans l'intérêt de leur service.
 2
@@ -391,80 +568,101 @@ dans l'intérêt de leur service.
 Si la personne n'est pas en mesure de justifier de son identité ou qu'un contrôle supplémentaire se révèle nécessaire à cet
 égard, elle peut être conduite dans un poste ou bureau de police pour y être identifiée.
 Art. 21
+
 Mesures sur la personne
+
+9
+
 1
+
 Les personnes prévenues ou suspectes d'avoir commis un crime ou un délit, ou détenues de ce chef dans le canton,
 peuvent être soumises aux mesures, telles que prises de photographies ou d'empreintes, propres à établir leur identité ou
 leur culpabilité.
 2
+3
 
 Les mêmes mesures peuvent être prises à l'égard des personnes dont l'identité est douteuse.
+En cas de refus de la personne, la décision d'un officier de police est nécessaire.
 
 133.11
 
-Police
-3
-
-En cas de refus de la personne, la décision d'un officier de police est nécessaire.
+L. police cantonale
 
 4
 
 Sur demande d'une personne mise hors de cause, le chef du département peut ordonner la destruction du matériel
 photographique, dactyloscopique ou autre recueilli.
 Art. 22
+
 Droit d'intervenir d'urgence dans un domicile
+
 1
+
 S'il apparaît qu'il se commet dans un domicile un crime ou délit ou un désordre grave, ou si l'on appelle au secours de
 l'intérieur, les fonctionnaires de police sont en droit d'y pénétrer, au besoin par la force, pour porter secours, rétablir l'ordre
 et appréhender l'auteur.
 2
 
-Les dispositions du Code de procédure pénale Asont réservées.
+A
+
+Les dispositions du Code de procédure pénale sont réservées.
 
 Art. 23
+
 Accès aux lieux ouverts au public
+
+9
+
 1
+
 Les fonctionnaires de police ont accès en tout temps, pour les besoins du service, aux lieux, manifestations et
 établissements ouverts au public.
 2
 
 Ils ne peuvent pénétrer dans les appartements et locaux privés attenants que dans les formes prévues par le Code de
-procédure pénale Aet la loi sur les contraventions B.
+procédure pénale et la loi sur les contraventions.
 Art. 24
+
 Contrainte physique
+
 1
+
 Il est interdit au fonctionnaire de police de faire subir à quiconque un outrage ou des mauvais traitements. La police peut,
 pour l'accomplissement de son service, utiliser la force, dans une mesure proportionnée aux circonstances, lorsqu'il n'existe
 pas d'autre moyen d'agir.
 Art. 25
+1
+2
+3
+4
+
+La police est en principe armée pour son service.
+Le recours aux armes est l'ultime moyen de contrainte dont elle dispose.
+Il n'est autorisé qu'en cas de nécessité et doit être proportionné aux circonstances.
+Les blessures mettant la vie en danger doivent être évitées dans toute la mesure du possible.
+
+Art. 26
+1
 
 Recours aux armes
 a) Principes
-1
-La police est en principe armée pour son service.
-2
-
-Le recours aux armes est l'ultime moyen de contrainte dont elle dispose.
-
-3
-
-Il n'est autorisé qu'en cas de nécessité et doit être proportionné aux circonstances.
-
-4
-
-Les blessures mettant la vie en danger doivent être évitées dans toute la mesure du possible.
 
 b) Devoirs après l'usage des armes
-Art. 26
-1
+
 La police est tenue de porter secours à celui qu'elle a blessé.
+
 2
 
 Le fonctionnaire de police qui a fait usage de son arme en avise dès que possible ses supérieurs. Il leur adresse un rapport
 circonstancié à l'intention du commandant de la police cantonale.
 Art. 26a
-Protection de la personnalité 5, 7
+
+Protection de la personnalité
+
+5, 7, 9
+
 1
+
 Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant
 de la police cantonale, en accord avec les autorités de poursuite ou de jugement, prend les dispositions utiles pour protéger
 la personnalité de l'intéressé. Il peut notamment ordonner les mesures nécessaires pour empêcher que son identité soit
@@ -476,104 +674,122 @@ des faits relevant de la même affaire, l'anonymat dont il aura pu bénéficier 
 de l'autorité de jugement devant laquelle il sera, le cas échéant, renvoyé.
 3
 
-La loi fédérale sur l'investigation secrète Aest réservée.
+La loi fédérale sur l'investigation secrète est réservée.
 
 Chapitre IV
-
-Résolution des conflits
-
 Art. 27
-Grève 5
 1
-Les fonctionnaires de police ne peuvent recourir à la grève.
 2
 
+5
+
+Les fonctionnaires de police ne peuvent recourir à la grève.
 Est considéré comme grève tout débrayage ou arrêt de travail, sous quelque forme que ce soit.
 
 Art. 28
-Lien entre les associations et le Conseil d'Etat 5
 1
+
+Grève
+
+Résolution des conflits
+
+Lien entre les associations et le Conseil d'Etat
+
+5
+
 Les associations représentant les fonctionnaires de police sont reconnues par le Conseil d'Etat dès le moment où leur taux
 de représentativité dépasse les 40% du secteur ou de l'entité administrative concernée au sein de la police cantonale.
+
+133.11
+
+Police
 2
 
 Si les associations professionnelles reconnues détiennent un taux de représentativité supérieur à 50% dans leur secteur
 respectif, elles remplacent les commissions du personnel et, à ce titre, sont au bénéfice des droits prévus par la loi sur le
-personnel de l'Etat de Vaud A.
+A
+personnel de l'Etat de Vaud .
 3
 
 Elles sont associées directement et dès le départ à tout projet visant à modifier le statut des fonctionnaires de police
 assermentés ou ayant une incidence importante sur leurs conditions sociales, salariales ou professionnelles.
-
-133.11
-
-L. police cantonale
-
 Art. 29
-Négociation et médiation 5
 1
-Les conflits collectifs de travail sont réglés par la négociation.
 2
-
-En cas d'échec de la négociation, les parties recourent à la médiation.
-
 3
 
+Négociation et médiation
+
+5
+
+Les conflits collectifs de travail sont réglés par la négociation.
+En cas d'échec de la négociation, les parties recourent à la médiation.
 Un ou plusieurs médiateurs sont désignés, d'un commun accord entre les parties.
 
 Art. 30
-Arbitrage 5
+
+Arbitrage
+
+5
+
 1
+
 En cas d'échec de la médiation, les parties se soumettent à une procédure d'arbitrage, au sens de la loi sur la prévention et
-le règlement des conflits collectifs A.
+A
+le règlement des conflits collectifs .
 2
 
 Selon la nature et l'importance du litige, les parties désignent un arbitre unique ou trois arbitres. Dans ce dernier cas,
 chaque partie désigne un arbitre. Les deux arbitres désignés choisissent un surarbitre.
 3
-
-La décision de l'instance arbitrale est contraignante pour les parties.
-
 4
-
-Le siège de l'instance arbitrale est à Lausanne.
-
 5
 
+La décision de l'instance arbitrale est contraignante pour les parties.
+Le siège de l'instance arbitrale est à Lausanne.
 La procédure d'arbitrage est gratuite; les éventuels frais sont à la charge de l'Etat.
 
 6
 
 Les parties concluent une clause compromissoire réglant notamment les modalités de désignation du ou des arbitres et la
 procédure d'arbitrage applicable.
-Art. 31 5
+Art. 31
+
+5
 
 Chapitre V
+Art. 32
+1
 
 …
 
 Organisation
-
-Art. 32
 Subdivisions
-1
+
 La police cantonale comprend:
-1. un état-major et des services généraux;
-2. le corps de la gendarmerie;
-3. le corps de la police de sûreté.
+ un état-major et des services généraux;
+ le corps de la gendarmerie;
+ le corps de la police de sûreté.
+
 Art. 33
+
 Etat-major
+
 1
+
 Sur proposition du commandant de la police cantonale, le chef du département désigne les officiers de police et autres
 fonctionnaires qui constituent l'état-major de la police cantonale.
 Art. 34
-Services généraux
 1
+
+Services généraux
+
 Les services généraux sont chargés d'activités qui intéressent l'ensemble de la police cantonale.
+
 2
 
-Ils sont créés par décision du chef du département sur proposition du commandant de la police cantonale. L'article 4
-alinéa 3 est réservé.
+Ils sont créés par décision du chef du département sur proposition du commandant de la police cantonale. L'article 4 alinéa
+3 est réservé.
 3
 
 Les services généraux sont subordonnés au commandant de la police cantonale.
@@ -583,54 +799,69 @@ Les services généraux sont subordonnés au commandant de la police cantonale.
 La gendarmerie et la police de sûreté détachent dans les services généraux les fonctionnaires de police nécessaires. Ces
 fonctionnaires restent portés sur les contrôles de leurs corps respectifs.
 Art. 35
+1
+2
 
 Gendarmerie
 a) Caractère militaire; uniforme
-1
+
 Le corps de la gendarmerie est organisé selon des principes militaires.
-2
 
 Sauf instructions contraires, la gendarmerie accomplit son service en uniforme. L'uniforme des polices municipales ne
 doit pas prêter à confusion avec celui de la gendarmerie. Cette disposition s'applique aussi aux entreprises de police privée.
-b) Attributions
-Art. 36
-1
-La gendarmerie est chargée notamment:
-1. de la police d'ordre et en particulier de la police de la circulation et de la police de la navigation;
-2. de la police judiciaire, seule ou en collaboration avec la police de sûreté;
-3. de tâches de police administrative.
-c) Organisation
-Art. 37
-1
-Sur proposition du commandant de la police cantonale, le chef du département fixe l'organisation de la gendarmerie.
-Celle-ci comprend:
-1. un état-major;
-2. des services spécialisés;
-3. des postes répartis dans le canton et chargés de la police générale.
 
 133.11
+Art. 36
+1
 
-Police
+L. police cantonale
 
-d) Loyers des postes 2
+b) Attributions
+
+La gendarmerie est chargée notamment:
+ de la police d'ordre et en particulier de la police de la circulation et de la police de la navigation;
+ de la police judiciaire, seule ou en collaboration avec la police de sûreté;
+ de tâches de police administrative.
+
+Art. 37
+
+c) Organisation
+
+1
+
+Sur proposition du commandant de la police cantonale, le chef du département fixe l'organisation de la gendarmerie.
+Celle-ci comprend:
+ un état-major;
+ des services spécialisés;
+ des postes répartis dans le canton et chargés de la police générale.
 Art. 38
 1
-Les loyers des postes sont à la charge de l'Etat.
 2
 
+2
+
+Les loyers des postes sont à la charge de l'Etat.
 Dans les postes à un seul homme, ils comprennent en outre l'appartement du gendarme.
 
-e) Logements de service
 Art. 39
 1
+
+d) Loyers des postes
+
+e) Logements de service
+
 Les gendarmes sont tenus d'occuper les logements de service qui leur sont assignés.
+
 2
 
 Ils reçoivent une indemnité de logement et, lors des transferts, une indemnité de déménagement dont le Conseil d'Etat fixe
 le montant et les modalités.
-f) Services de police locale
 Art. 40
+
+f) Services de police locale
+
 1
+
 A la demande d'une commune, la gendarmerie peut être chargée de tâches de police ressortissant aux autorités
 municipales.
 2
@@ -638,57 +869,79 @@ municipales.
 Le département fixe le montant de l'indemnité due à l'Etat de ce chef.
 
 Art. 41
+1
+2
 
 Police de sûreté
 a) Attributions
-1
-La police de sûreté est chargée de la police judiciaire.
-2
 
+La police de sûreté est chargée de la police judiciaire.
 Elle a en outre dans ses attributions, notamment:
-1. la police préventive;
-2. des tâches de police administrative.
+ la police préventive;
+ des tâches de police administrative.
+
+Art. 42
 
 b) Organisation; tenue civile
-Art. 42
+
 1
+
 Sur proposition du commandant de la police cantonale, le chef du département fixe l'organisation du corps de la police de
 sûreté.
 2
 
-Celle-ci comprend:
-1. un état-major;
-2. des brigades spécialisées;
-3. les services techniques qui ne sont pas compris dans les services généraux (art. 34).
-
 3
 
+Celle-ci comprend:
+ un état-major;
+ des brigades spécialisées;
+ les services techniques qui ne sont pas compris dans les services généraux (art. 34).
 La police de sûreté accomplit son service en tenue civile.
 
 Chapitre VI
-
-Dispositions transitoires et finales 8
-
 Art. 43
+1
+
+Dispositions transitoires et finales
+
+8
+
 Dispositions d'application
-1
-Le Conseil d'Etat édicte les dispositions d'application de la présente loi A.
+A
+
+Le Conseil d'Etat édicte les dispositions d'application de la présente loi .
+
+133.11
+
+Police
+
 Art. 44
+
 Clause abrogatoire
+
 1
+
 La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par la loi du 17 décembre 1946, par la loi du 17
 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions
 publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8
 septembre 1954 et du 19 novembre 1956 est abrogée.
 Art. 44a
-Disposition transitoire 8
+
+Disposition transitoire
+
+8
+
 1
+
 Dans un délai de deux ans à compter de l'entrée en vigueur de l'article 1b, les frais d'intervention de la police cantonale
 liés à certaines manifestations peuvent faire l'objet d'une exonération décidée par le Conseil d'Etat.
 Art. 45
-Exécution et entrée en vigueur
 1
+
+Exécution et entrée en vigueur
+
 Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
+
 Entrée en vigueur : 01.07.1976.
 
 Tableau des modifications ( LPol )
@@ -696,7 +949,7 @@ Tableau des modifications ( LPol )
 133.11
 
 en vigueur
-Etat au 01.07.2009
+Etat au 01.05.2010
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
@@ -944,9 +1197,9 @@ Abrogation
 
 133.11-06
 
-(RA/FAO 2004 854)
-
 modif. en
+
+(RA/FAO 2004 854)
 
 historique
 historique
@@ -989,9 +1242,9 @@ Alinéa(s)
 
 133.11-07
 
-(RA/FAO 22.04.2005)
-
 modif. en
+
+(RA/FAO 22.04.2005)
 
 historique
 
@@ -1022,9 +1275,9 @@ Alinéa(s)
 
 133.11-08
 
-(RA/FAO 24.04.2009)
-
 modif. en
+
+(RA/FAO 24.04.2009)
 
 historique
 
@@ -1039,34 +1292,87 @@ C6
 1b
 44a
 
-133.11-09
-
 Alinéa(s)
 
+133.11-09
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Introduction
 Introduction
 
-historique
-historique
-historique
-
 (RA/FAO 16.06.2009)
 
-modif. en
-bloc le 19.05.2009
+historique
+historique
+historique
 
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
 Actes liés
 Art.
+4
+21
+21
+23
+26a
+26a
+
+Alinéa(s)
+2
+1,4
+2
+2
+1
+2,3
+
+133.11-10
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Abrogation
+
+(RA/FAO 09.03.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.05.2010
+
+(RA/FAO 04.05.2010)
+
+bloc le 23.02.2010
+Actes liés
+Art.
+1c
 
 Alinéa(s)
 
 En vigueur le
 
 Etat
+Introduction
+
+historique
 
 133.11
 
@@ -1078,6 +1384,9 @@ lien vers acte en vigueur
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
+Art. 1c lien vers article
+Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
+
 Art. 5
 
 lien vers article
@@ -1108,20 +1417,13 @@ Comm. B : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 17
 Art. 22 lien vers article
 Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
 
-Art. 23 lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-Comm. B : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-
-Art. 26a lien vers article
-Comm. A : Loi fédérale du 20.06.2003 sur l'investigation secrète (RS 312.8)
-
 Art. 28 lien vers article
 Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
 
 Art. 30 lien vers article
-
 Comm. A : Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs ( RSV 821.01)
 
 Art. 43 lien vers article
+
 Comm. A : Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale ( RSV
 133.11.1)
