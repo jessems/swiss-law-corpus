@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/65389/de"
+version: "2010-05-01"
+source: "https://www.lexfind.ch/tolv/65392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ die Planungsvorschriften;
 
 2. 17
 
-...
+…
 
 3.
 
@@ -84,7 +84,7 @@ Art. 4
 der gesetzlichen Bestimmungen öffentlichrechtliche Bauvorschriften zu erlassen.
 2 Die übrigen betroffenen Körperschaften des öffentlichen Rechts sind bei der Gemeindeplanung zur Vernehmlassung
 einzuladen.
-3 ... 17
+3 … 17
 
 II.
 
@@ -107,7 +107,7 @@ der Kanton;
 2. 17
 3.
 
-...
+…
 
 die politischen Gemeinden.
 
@@ -189,11 +189,11 @@ Koordination der Gemeindeplanungen sowie die Förderung der Gemeindeplanung durc
 
 Art. 8
 
-... 17
+… 17
 
 Art. 9
 
-Informations- und Auskunftspflicht der Planungsorgane
+Informations- und Auskunftspflicht der Planungs-organe
 
 Die Planungsorgane geben einander Kenntnis von allen wichtigen Planungsarbeiten und liefern auf Verlangen die zur
 Zusammenarbeit erforderlichen Angaben über ihre Vorhaben.
@@ -271,11 +271,11 @@ die Baulinienpläne;
 
 g) 17
 
-...
+…
 
 h) 17
 
-...
+…
 
 Art. 13
 
@@ -333,7 +333,7 @@ Art. 17
 Wirkung
 
 1 Der kantonale Richtplan ist für die Behörden aller Stufen verbindlich.
-2 ... 17
+2 … 17
 
 Art. 18
 
@@ -369,15 +369,15 @@ Regionaler Richtplan
 
 Art. 21
 
-... 17
+… 17
 
 Art. 22
 
-... 17
+… 17
 
 Art. 23
 
-... 17
+… 17
 
 D.
 
@@ -422,7 +422,7 @@ die Erschliessung und Ausstattung von Erholungsgebieten;
 3. 17
 Art. 25
 
-...
+…
 Gemeindeautonomie
 
 1 Die Gemeinden sind in ihrer Gemeindeplanung im Rahmen der Gesetzgebung frei. Abweichungen sind nur möglich,
@@ -543,7 +543,7 @@ Gemeinsame Bestimmungen
 
 Art. 32
 
-... 17
+… 17
 
 Art. 33
 
@@ -666,11 +666,11 @@ berührt werden; Überschreitungen der Baulinien sind auch erlaubt, wenn bestehe
 isoliert werden.
 Art. 44
 
-... 17
+… 17
 
 Art. 45
 
-... 17
+… 17
 
 Art. 46
 
@@ -681,10 +681,10 @@ Verteilerkästen, Kompakttrafostationen, Toilettenanlagen usw. aufgestellt werde
 erfordert.
 2 Dabei ist auf die Umgebung und die Wünsche benachbarter Grundeigentümer gebührend Rücksicht zu nehmen.
 
+… 17
+
 Art. 47
 b)
-
-... 17
 
 Zonenplan, Bau- und Zonenreglement
 
@@ -694,7 +694,7 @@ Regelungspflicht der Gemeinden
 
 1 Die politischen Gemeinden sind verpflichtet, Zonenpläne sowie die zugehörigen Bau- und Zonenreglemente zu
 erlassen.
-2 ... 17
+2 … 17
 
 Art. 49
 
@@ -775,7 +775,7 @@ Schaffung von Aussichtspunkten, Schutz von Lebensräumen für Tiere und Pflanzen
 14. 17
 15.
 
-...
+…
 
 Abfallbeseitigung, Abstellplätze für Kehrichtbehälter, Kompostier- und Hundeversäuberungsanlagen sowie andere
 Entsorgungsanlagen;
@@ -850,7 +850,7 @@ Kurzone;
 
 2. 17
 
-...
+…
 
 3.
 
@@ -896,11 +896,11 @@ Kern-, Zentrums- und Dorfzone;
 
 3. 17
 
-...
+…
 
 4. 17
 
-...
+…
 
 5.
 
@@ -924,7 +924,7 @@ Ferienhauszone;
 
 9. 17
 
-...
+…
 
 10.
 
@@ -936,7 +936,7 @@ Zone für Sport- und Freizeitanlagen;
 
 12. 17
 
-...
+…
 
 3 Zulässig sind auch gemischte Zonen, soweit der Zonencharakter es zulässt.
 4 Soweit die Zonen in den folgenden Bestimmungen nicht definiert sind, können sie von den Gemeinden im Bau- und
@@ -992,11 +992,11 @@ Gestaltungsplan mit verdichteter Bauweise beträgt 2000 m2.
 
 Art. 56
 
-... 17
+… 17
 
 Art. 57
 
-... 17
+… 17
 
 Art. 58
 
@@ -1019,11 +1019,11 @@ geschützt, sind im Rahmen eines Bebauungsplans Schutzvorschriften zu erlassen.
 
 Art. 60
 
-... 17
+… 17
 
 Art. 61
 
-... 17
+… 17
 
 Art. 62
 
@@ -1076,7 +1076,7 @@ Ferienhauszonen dürfen nur ausgeschieden werden, wenn sie im kantonalen Richtpl
 werden. 17
 Art. 66
 
-... 17
+… 17
 
 Art. 67
 
@@ -1136,7 +1136,7 @@ sind im Zonenplan zu bestimmen.
 
 Art. 69
 
-... 17
+… 17
 
 Art. 70
 
@@ -1160,16 +1160,16 @@ Vollziehungsverordnung geregelt;
 den betrieblich oder für den Generationenwechsel ausgewiesenen Wohnbedürfnissen der bäuerlichen Bevölkerung
 dienen.
 
-3 ... 17
+3 … 17
 4 Gärtnereien und Baumschulen sind zulässig, wenn sie überwiegend Pflanzen aufziehen und dafür Freiland
 verwenden; ergänzende eingeschossige Gewächshäuser sind zulässig.
 5 Bei der Wahl des Standortes von Bauten und Anlagen in der Landwirtschaftszone ist auf die Bedürfnisse einer
 rationellen Bewirtschaftung des Bodens sowie auf das Orts- und Landschaftsbild besonders Rücksicht zu nehmen.
-6 ... 17
+6 … 17
 
 Art. 71
 
-... 17
+… 17
 
 Art. 72
 
@@ -1196,7 +1196,7 @@ Nutzungsvorschriften festgelegt sind.
 
 Art. 73
 
-... 17
+… 17
 
 Art. 74
 
@@ -1221,7 +1221,7 @@ a) Begriff
 
 Schutzzonen umfassen Gebiete und Einzelobjekte, die aus Gründen des öffentlichen Interesses eines besonderen
 Schutzes bedürfen und für die keine kantonalen oder kommunalen Schutzmassnahmen nach dem Recht über den
-Natur- und Heimatschutz oder über den Dankmalschutz erlassen wurden oder vorgesehen sind.
+Natur- und Heimatschutz oder über den Denkmalschutz erlassen wurden oder vorgesehen sind.
 Art. 76
 
 b) Inhalt
@@ -1252,11 +1252,11 @@ Lebensräume für schutzwürdige Tiere und Pflanzen.
 
 Art. 77
 
-... 17
+… 17
 
 Art. 78
 
-... 17
+… 17
 
 Art. 79
 
@@ -1404,7 +1404,7 @@ Bauweisen (offen, geschlossen, verdichtet usw.);
 
 7. 17
 
-...
+…
 
 8.
 
@@ -1578,7 +1578,7 @@ Baumaterialien und Farbgebung der Bauten;
 
 6. 17
 
-...
+…
 
 7.
 
@@ -1602,7 +1602,7 @@ Grünflächen, Bepflanzung, Spielplätze und andere Freizeitanlagen, Ruheplätze
 
 12. 17
 
-...
+…
 
 13.
 
@@ -1620,8 +1620,8 @@ Parzellierung und Etappierung;
 
 Rekultivierung und Nachnutzung (insbesondere bei temporären Nutzungen wie Abbau, Deponien usw.).
 
-3 ... 17
-4 ... 17
+3 … 17
+4 … 17
 
 Art. 96
 
@@ -1805,7 +1805,7 @@ LANDUMLEGUNG UND GRENZREGULIERUNG
 
 Art. 108 –121
 
-... 17
+… 17
 
 IV.
 
@@ -2116,7 +2116,7 @@ Art. 144
 Begriff
 
 1 Der Grenzabstand ist die kürzeste horizontale Entfernung zwischen der Grundstückgrenze und der Fassade.
-2 ... 17
+2 … 17
 3 Über die Fassade vorspringende Gebäudeteile wie Dachvorsprünge, Balkone, Erker, Treppen usw. werden nur
 soweit mitberechnet, als ihre Ausladung 1,3 m übersteigt; vorbehalten bleiben die Art. 146 und 147.
 
@@ -2137,7 +2137,7 @@ von nicht mehr als 3,50 m Fassadenhöhe, 4,50 m Firsthöhe und 10 m Länge für 
 nicht berücksichtigt; dies gilt bei Bauten mit weniger als drei Vollgeschossen nur für angebaute Untergeschosse. Bei
 schräg zur Grenze verlaufenden Fassaden sind die im 10-m-Abstandsbereich liegenden Fassadenabschnitte
 massgebend.
-4 ... 17
+4 … 17
 
 Art. 146
 
@@ -2161,7 +2161,8 @@ Bei massiven Bauten oder Bauteilen, die nicht oder nicht mehr als 1 m über das 
 beträgt der Grenzabstand ab dem äussersten Gebäudeteil 1 m.
 Art. 148
 
-4. bei Mauern, Einfriedungen, Lärmschutzwänden, Sicherheitsvorrichtungen und Böschungen
+4. bei Mauern, Einfriedungen, Lärmschutzwänden,
+Sicherheitsvorrichtungen und Böschungen
 
 1 Freistehende Mauern und andere Einfriedungen (Holzwände, Grünhäge usw.), die nicht mehr als 1,50 m über das
 gewachsene Terrain hinausragen, dürfen an der Grenze erstellt werden. Übersteigen sie dieses Höhenmass, sind sie
@@ -2193,8 +2194,8 @@ Höhe der Gebäude mindestens 3 m von der Grenze.
 2 Wo die geschlossene Bauweise oder der Grenzbau zulässig ist, können die Nachbarn sich gegenseitig das Recht
 und die Pflicht zum Zusammenbau einräumen. Ein solches gegenseitiges Grenzbaurecht bedarf der öffentlichen
 Beurkundung und der Genehmigung durch den Gemeinderat; es ist im Grundbuch als öffentlichrechtliche
-Eigentumsbeschränkung einzutragen.
 
+Eigentumsbeschränkung einzutragen.
 3 Ohne Bewilligung des Gemeinderates und gegen den Willen des Nachbarn dürfen an einer Mauer, die auf oder an
 der Grenze steht, keine Fenster oder Türen angebracht oder später ausgebrochen werden; das gleiche gilt für Mauern,
 die den gesetzlichen Grenzabstand nicht einhalten.
@@ -2204,7 +2205,7 @@ dergleichen gelten nicht als Zusammenbau.
 Art. 151
 b)
 
-... 17
+… 17
 
 Gebäudeabstand
 
@@ -2213,7 +2214,7 @@ Art. 152
 Begriff
 
 1 Der Gebäudeabstand ist die kürzeste horizontale Entfernung zwischen zwei Gebäuden.
-2 ... 17
+2 … 17
 
 Art. 153
 
@@ -2229,7 +2230,6 @@ Art. 154
 2. bei Kleinbauten
 
 1 Freistehende Kleinbauten von nicht mehr als 3,50 m Fassadenhöhe, 4,50 m Firsthöhe und 45 m2 Grundfläche haben
-
 bei Fassaden von nicht mehr als 10 m Längen einen Gebäudeabstand von 3 m, gemessen ab äusserstem Gebäudeteil,
 einzuhalten, sofern damit keine Gefahrenerhöhung verbunden ist.
 2 Gegenüber Nachbargrundstücken Dritter ist der ordentliche Grenzabstand einzuhalten.
@@ -2315,7 +2315,7 @@ privatrechtliche Wirkung.
 Art. 156
 d)
 
-... 17
+… 17
 
 Andere Abstände
 
@@ -2342,8 +2342,8 @@ für Gemeindestrassen 4,50 m;
 4.
 
 für öffentliche Strassen privater Eigentümer und Privatstrassen 4 m.
-
 3 Der Gemeinderat kann im Sinne von Art. 28 Abs. 3 des Strassengesetzes 6 diese Mindestabstände herabsetzen
+
 oder aufheben.
 4 Der Gemeinderat kann die Bewilligung erteilen, abgebrochene oder durch höhere Gewalt zerstörte Gebäude sowie
 Neubauten oder Anbauten neben bestehenden Gebäuden an die bisherige Häuserflucht zu stellen, sofern die Sicherheit
@@ -2498,8 +2498,8 @@ ausgemittelten gewachsenen oder tiefer gelegten Terrain hinausragt;
 
 jedes Dachgeschoss, wenn seine gesamte nutzbare Fläche mehr als 70% der Grundfläche des darunterliegenden
 Vollgeschosses beträgt; als nutzbare Fläche gilt jede Fläche ab 1,50 m lichter Raumhöhe. 17
-2 Es darf nicht mehr als ein Untergeschoss sichtbar sein, ausgenommen für Hauseingänge und Garageneinfahrten mit
 
+2 Es darf nicht mehr als ein Untergeschoss sichtbar sein, ausgenommen für Hauseingänge und Garageneinfahrten mit
 höchstens einem Drittel der Fassadenlänge. 17
 3 Bei gestaffelten Baukörpern wird die Geschosszahl für jeden der versetzten Gebäudeteile separat berechnet.
 
@@ -2512,6 +2512,7 @@ Gebäudehöhe; Begriff und Berechnung
 Geschäfts- und Gewerbebetrieben darf diese Höhe je Vollgeschoss aus betrieblichen Gründen so weit überschritten
 werden, als die Gebäudehöhe dadurch nicht um mehr als 3 m grösser wird. 17
 3 Ein Dach- oder Attikageschoss darf, gemessen ab der Oberkante des Geschossbodens bis zur Oberkante der
+
 Firstpfette, höchstens 7 m hoch sein. 17
 4 Die Gebäudehöhe kann auch in Metermassen umschrieben werden. Sie ist die ausgemittelte Höhe der Fassaden
 gemäss Art. 145 Abs. 2.
@@ -2562,8 +2563,8 @@ solcher Bauten.
 2 In historischen Ortskernen sind Neubauten und bauliche Veränderungen im Massstab, im Material und in der
 Farbgebung der bestehenden Bebauung anzupassen. Gebäude dürfen erst abgebrochen werden, wenn die
 Baubewilligung für den Neubau erteilt ist. Das gleiche gilt für Gebäude, die sich in einer Zone zum Schutze des
-Ortsbildes befinden.
 
+Ortsbildes befinden.
 Art. 167
 
 Stark- und Schwachstromanlagen, Antennen
@@ -2571,7 +2572,7 @@ Stark- und Schwachstromanlagen, Antennen
 1 In der geschlossenen Ortschaft und in den Schutzzonen sind die Stark- und Schwachstromanlagen im
 Zusammenhang mit Neubauten zu verkabeln. Der Gemeinderat kann aus wichtigen Gründen Ausnahmen gestatten.
 2 Aussenantennen sind in das Orts- und Landschaftsbild einzupassen. 17
-3 ... 17
+3 … 17
 4 Aussenantennen für Funkzwecke, die von der PTT konzessioniert sind, dürfen nur aufgrund der Artikel 164 und 166
 untersagt werden. Vorbehalten bleiben strengere Vorschriften des Natur- und Heimatschutzes sowie der Bau- und
 Zonenregelemente und der Nutzungspläne.
@@ -2595,7 +2596,7 @@ Bei Bau, Unterhalts- und Abbrucharbeiten hat der Grundeigentümer alle Massnahme
 Menschen, Tieren und Sachen erforderlich sind.
 Art. 169
 
-... 17
+… 17
 
 Art. 170
 
@@ -2632,7 +2633,7 @@ geeigneter Weise behandelt werden.
 
 Art. 171
 
-... 17
+… 17
 
 8.
 
@@ -2653,8 +2654,8 @@ Art. 173
 Belichtung und Belüftung
 
 1 Räume, die zum dauernden Aufenthalt von Menschen bestimmt sind, müssen genügend belichtet und lüftbar sein.
-2 Wohn- und Schlafräume müssen mit Fenstern versehen sein, die unmittelbar ins Freie führen und geöffnet werden
 
+2 Wohn- und Schlafräume müssen mit Fenstern versehen sein, die unmittelbar ins Freie führen und geöffnet werden
 können. Die Fensterfläche hat mindestens zehn Prozent der Bodenfläche zu betragen.
 3 Für Geschäfts-, Industrie- und Gewerbebetriebe und dergleichen sowie für Küchen, Badezimmer, Toiletten und
 Abstellräume für Wohnungen kann eine künstliche Belüftung und Belichtung gestattet werden, sofern diese nachweisbar
@@ -2671,7 +2672,7 @@ genügend gross sein.
 
 mindestens 2,20 m aufzuweisen. Im Dach- und Untergeschoss sowie bei Einfamilienhäusern genügt eine Höhe von 2,10
 m; in abgeschrägten Räumen muss diese Höhe mindestens bei der Hälfte des Zimmers eingehalten werden.
-3 ... 17
+3 … 17
 
 Art. 175
 
@@ -2712,6 +2713,7 @@ Behindertengerechtes Bauen
 
 17
 2 Bestehende öffentliche Bauten und Anlagen sind bei Erweiterungen und neubauähnlichen Umbauten den
+
 Bedürfnissen der Behinderten anzupassen. 17
 3 Bei der Errichtung von Wohnüberbauungen und grösseren industriellen und gewerblichen Bauten und Anlagen sowie
 bei deren Erweiterung und neubauähnlichem Umbau sind die Bedürfnisse der Behinderten angemessen zu
@@ -2787,13 +2789,42 @@ Baubewilligung soweit als möglich erfüllt sind.
 
 Energie
 
-Art. 183 –192 ... 18
+Art. 183
+
+Energiesparmassnahmen 24
+
+Für die Energiesparmassnahmen gelten die Vorschriften der Energiegesetzgebung 25 .
+Art. 184
+
+Erhöhter Qualitätsstandard 24
+1. Festlegung
+
+Der Regierungsrat legt einen erhöhten und zertifizierten Qualitätsstandard fest, der den fortschrittlichen Stand der
+Technik berücksichtigt.
+Art. 185
+
+2. Nutzungsbonus 24
+
+1 Wird eine Baute nach dem erhöhten und zertifizierten Qualitätsstandard erstellt oder entsprechend saniert, erhöhen
+sich die nach dem Bau- und Zonenreglement zulässigen Bauziffern um 10 Prozent und die zulässige, durchschnittliche
+Geschosshöhe auf 3.30 m.
+2 Ist keine Bauziffer festgelegt, erhöht sich die zulässige Gebäudelänge um 5 Prozent und die zulässige,
+durchschnittliche Geschosshöhe auf 3.30 m.
+3 Die übrigen kantonalen und kommunalen Bau- und Nutzungsvorschriften sind einzuhalten.
+4 Der Nutzungsbonus kann nicht zusätzlich zum Bonus gemäss Art. 97 gewährt werden.
+
+Art. 186 –192
+
+… 18
+
 10.
 
 Hochhäuser
 
-Art. 193 –195 ... 17
+Art. 193 –195
 11.
+
+… 17
 
 Einkaufszentren
 
@@ -2816,7 +2847,6 @@ Allgemeine Voraussetzungen
 
 eines Bebauungsplanes erteilt werden, der am betreffenden Ort ein Einkaufszentrum mit Angabe der maximalen
 Nettofläche vorsieht.
-
 2 Der Bebauungsplan hat die Eingliederung eines Einkaufszentrums in das Konzept der Orts-, Regional- und
 Kantonsplanung sicherzustellen. Insbesondere muss dieses einem bestehenden oder geplanten Orts- oder Quartierkern
 zugeordnet sein.
@@ -2873,6 +2903,7 @@ Begriff der Campingplätze
 
 Als Campingplätze gelten Grundstücke, die regelmässig für Wohnwagen, Wohnmobile oder Zelte zur Verfügung gestellt
 werden.
+
 Art. 202
 
 Voraussetzungen für die Bewilligung von Campingplätzen
@@ -2894,7 +2925,7 @@ eingehalten sind.
 
 Art. 203
 
-... 17
+… 17
 
 Art. 204
 
@@ -2904,8 +2935,8 @@ Ausserhalb einer Bauzone dürfen:
 1.
 
 je Grundstück höchstens zwei Wohnwagen oder Wohnmobile dauernd im Freien aufgestellt werden; sie dürfen dort
-
 längstens während eines Monats je Kalenderjahr bewohnt beziehungsweise benutzt werden;
+
 2.
 
 Zelte höchstens für die Dauer eines Monats aufgestellt und bewohnt beziehungsweise benutzt werden.
@@ -2962,6 +2993,7 @@ Einzureichen sind die Beilagen des Baugesuches nach Art. 217, allfällige Einspr
 Verfügung fest, dass für das Bauvorhaben keine Ausnahmebewilligung im Sinne der Raumplanungsgesetzgebung
 erforderlich ist; die Verfügung ist binnen fünf Arbeitstagen seit der Zustellung des Gesuches auszufertigen für
 Bauvorhaben, bei denen eine erste Prüfung ergibt, dass sie dem Zweck der Nutzungszone entsprechen.
+
 3 In den übrigen Fällen erteilt die zuständige Direktion 15 unter Berücksichtigung von Art. 207 eine
 
 Ausnahmebewilligung oder verweigert eine solche.
@@ -3058,6 +3090,7 @@ Art. 214
 Abbrucharbeiten 20
 
 1 Der Abbruch von Bauten oder Anlagen bedarf der Bewilligung durch den Gemeinderat. In geschützten Ortsbildern
+
 hat der Gemeinderat vorgängig die verbindliche Stellungnahme der Fachstelle für Denkmalpflege einzuholen.
 2 Stehen dem Abbruch öffentlichrechtliche Vorschriften oder berechtigte Interessen der Denkmalpflege entgegen, ist
 die Vornahme von Abbrucharbeiten zu untersagen.
@@ -3083,13 +3116,12 @@ Art. 217
 Beilagen 17
 
 1 Dem Baugesuch sind die vom Landrat in der Vollziehungsverordnung festgelegten Unterlagen beizulegen.
-
 2 Der Gemeinderat oder die von ihm bezeichnete Stelle kann weitere Unterlagen verlangen, insbesondere Modelle
 sowie Pläne betreffend Erschliessung und Parzellierung.
 
 Art. 218
 
-... 17
+… 17
 
 Art. 219
 
@@ -3108,7 +3140,6 @@ Länge, Breite und Höhe seit der Plangenehmigung nicht wesentlich verändert we
 Baugespannes im Baubewilligungsverfahren nicht erforderlich. Wird das Baugesuch aber mehr als fünf Jahre nach dem
 Inkrafttreten der Plangenehmigung eingereicht, sind die Bauten und Anlagen erneut auszustecken.
 4 Das Baugespann darf in der Regel bis zur rechtskräftigen Erledigung des Baugesuches nicht beseitigt werden; es ist
-
 vom Bauherrn fachgemäss zu unterhalten. 17
 5 Die Instanz, bei der das Verfahren hängig ist, oder deren Vorsitzender, kann die Beseitigung vor Eintritt der
 Rechtskraft bewilligen. Der Entscheid gilt als selbständig anfechtbarer Zwischenentscheid gemäss § 69 der
@@ -3152,11 +3183,11 @@ zuzustellen.
 
 Art. 224
 
-... 17
+… 17
 
 Art. 225
 
-... 17
+… 17
 
 Art. 226
 
@@ -3164,7 +3195,6 @@ Entscheid über das Baugesuch 17
 1. Inhalt
 
 1 Nach Ablauf der Einsprachefrist und nach Vorliegen der für die Erteilung einer Baubewilligung unerlässlichen
-
 Sonderbewilligungen eidgenössischer oder kantonaler Behörden oder Amtsstellen, entscheidet der Gemeinderat ohne
 Verzug über das Baugesuch und die öffentlichrechtlichen Einsprachen.
 2 Kleinere Mängel können durch die Festlegung von Auflagen und Bedingungen behoben werden.
@@ -3199,6 +3229,7 @@ vorsätzlich oder grobfahrlässig Bedingungen und Auflagen aufgenommen, die sich
 Nutzungsvorschriften abstützen lassen, entsteht für den Gesuchsteller ein Schadenersatzanspruch, sofern er eine
 Korrektur nur über den Rechtsmittelweg erreichen kann.
 2 Das zuständige Gemeinwesen haftet für den sich daraus ergebenden Schaden; das Regressrecht des
+
 Gemeinwesens richtet sich nach dem Haftungsgesetz 9 .
 3 Schadenersatzansprüche sind nach den Vorschriften des Haftungsgesetzes geltend zu machen.
 
@@ -3208,6 +3239,7 @@ Vereinfachtes Baubewilligungsverfahren
 
 1 Bei Bauten und Anlagen, die offensichtlich keine privaten Interessen Dritter und keine wesentlichen öffentlichen
 Interessen berühren, kann der Gemeinderat ein vereinfachtes Baugesuch gestatten, auf das Baugespann verzichten und
+
 von der öffentlichen Auflage absehen. Das gleiche gilt für zeitlich befristete Bauten und Anlagen sowie bei Bauten deren
 Baukosten unter Fr. 100‘000.– veranschlagt sind. Der Regierungsrat passt diese Summe alle fünf Jahre dem bei der
 Kantonalen Sachversicherung zur Anwendung gelangenden Baukostenindex an. 17
@@ -3379,6 +3411,7 @@ Entscheides ein schutzwürdiges Interesse haben;
 2.
 
 andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
+
 2 Im Baubewilligungsverfahren können Dritte nur dann Verwaltungsbeschwerde einreichen, wenn sie rechtzeitig beim
 
 Gemeinderat Einsprache erhoben haben. 17
@@ -3442,8 +3475,8 @@ Verfahrenskosten; Parteientschädigung
 
 und der Parteientschädigung sinngemäss nach § 123 und § 124 der Verwaltungsrechtspflegeverordnung 8 . 17
 3 Der Landrat erlässt auf dem Verordnungsweg Bestimmungen über die amtlichen Kosten und die
-Parteientschädigung. 17
 
+Parteientschädigung. 17
 Art. 244
 
 Aufsicht
@@ -3455,9 +3488,9 @@ Art. 245
 Strafbestimmung 17
 
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf erlassene
-
 Ausführungsbestimmungen oder Verfügungen werden mit Busse 21 bestraft.
 2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40‘000.– erkannt werden.
+
 3 Versuch und Gehilfenschaft sind strafbar.
 4 Anstelle einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft sind die natürlichen Personen
 strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die
@@ -3473,29 +3506,28 @@ Art. 246
 Änderung bisherigen Rechts
 1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz vom 30. April 1911 zum Schweizerischen Zivilgesetzbuch 14 wird wie folgt geändert: ...
+Das Einführungsgesetz vom 30. April 1911 zum Schweizerischen Zivilgesetzbuch 14 wird wie folgt geändert: …
 Art. 247
 
 2. Gemeindegesetz
 
-Das Gemeindegesetz vom 28. April 1974 11 wird wie folgt ergänzt: ...
+Das Gemeindegesetz vom 28. April 1974 11 wird wie folgt ergänzt: …
 Art. 248
 
 3. Strassengesetz
 
-Das Strassengesetz vom 24. April 1966 6 wird wie folgt geändert: ...
-
+Das Strassengesetz vom 24. April 1966 6 wird wie folgt geändert: …
 Art. 249
 
 4. Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr
 
 Das Einführungsgesetz vom 30. April 1967 zur Bundesgesetzgebung über den Strassenverkehr 12 wird wie folgt
-ergänzt: ...
+ergänzt: …
 Art. 250
 
 5. Forstgesetz
 
-Das Forstgesetz vom 27. April 1975 13 wird wie folgt geändert: ...
+Das Forstgesetz vom 27. April 1975 13 wird wie folgt geändert: …
 Art. 251
 
 Anpassung des kommunalen Rechts
@@ -3601,8 +3633,8 @@ Fassung gemäss Landsgemeindebeschluss vom 28. April 1996, A 1996, 536; in Kraft
 19
 
 Fassung gemäss Landratsbeschluss vom 11. März 1998, A 1998, 425, 1048; in Kraft seit 1. Januar 1999; vom Bund
-
 genehmigt am 27. Mai 1998
+
 20
 
 Fassung gemäss Landratsbeschluss vom 4. Februar 2004, A 2004, 213, 1111; in Kraft seit 1. Juli 2004
@@ -3618,3 +3650,11 @@ Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft
 23
 
 SR 814.20
+
+24
+
+Fassung gemäss Landratsbeschluss vom 16. Dezember 2009, A 2009, 2237, A 2010, 739; in Kraft seit 1. Mai 2010
+
+25
+
+SR 730; NG 641.1; NG 641.11
