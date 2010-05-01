@@ -1,187 +1,164 @@
 ---
 jurisdiction: "BS"
 number: "122.300"
-title: "Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht"
+title: "Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/19460/de"
+version: "2010-05-02"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.300/versions/2800/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4510"
-format: "pdf"
+format: "lexwork"
 ---
 
-Zwangsmassnahmen im Ausländerrecht: EG zum BG
-
 122.300
 
-Einführungsgesetz zum Bundesgesetz
-über Zwangsmassnahmen im Ausländerrecht
-Vom 20. November 1996
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf Art. 1 der
-Schlussbestimmungen des Bundesgesetzes über Zwangsmassnahmen
-im Ausländerrecht1), beschliesst:
+Gesetz über den Vollzug der Zwangsmassnahmen im Ausländerrecht
 
-A. Behörden
-Fremdenpolizei2)
-§ 1. Die Fremdenpolizei2) ist die im Bundesgesetz vorgesehene zuständige kantonale Behörde.
-Richterliche Behörde
-§ 2. Ein Einzelrichter oder eine Einzelrichterin am Appellationsgericht als Verwaltungsgericht ist die im Bundesgesetz vorgesehene zuständige kantonale richterliche Behörde.
-2
-Das Appellationsgericht als Gesamtbehörde wählt auf seine eigene
-Amtsdauer die erforderlichen Einzelrichter und Einzelrichterinnen.
-3
-Die Entscheide der richterlichen Behörde sind unter Vorbehalt der
-Verwaltungsgerichtsbeschwerde an das Bundesgericht endgültig.
+Vom 17. März 2010 (Stand 2. Mai 2010)
 
-B. Verfahren
-i. allgemeines
-Rechtsbeistand
-§ 3. Die ausländische Person kann einen Rechtsbeistand beiziehen.
-Über die Gewährung eines unentgeltlichen Rechtsbeistandes entscheidet die richterliche Behörde.
-2
+Der Grosse Rat des Kantons Basel-Stadt,
 
-Verfahrenskosten
-§ 4. Für Verfahren nach diesem Gesetz werden keine Kosten erhoben.
+gestützt auf Art. 124 Abs. 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1] und Art. 88 Abs. 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^2], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.1538.01 vom 20. Oktober 2009 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 09.1538.02 vom 10. Februar 2010,
 
-1)
-2)
+beschliesst:
 
-SR 142.20.
-§§ 1 samt Titel, 5 samt Titel, 6, 7, 10 und 11: Umbenennung der Fremdenpolizei
-anlässlich der Organisationsstrukturänderung (RRB vom 14. 1. 1997) in «Einwohnerdienste Basel-Stadt, Internationale Kundschaft».
+# A. Behörden
 
-1
-1. 10. 1998
+###### § 1 Migrationsbehörde
 
-50
+<sup>1</sup> Die Migrationsbehörde ist die vom Bundesrecht vorgesehene zuständige kantonale Behörde für Zwangsmassnahmen im Ausländerrecht.
 
-122.300
+###### § 2 Richterliche Behörde
 
-Aufenthalt und Niederlassung
+<sup>1</sup> Eine Einzelrichterin oder ein Einzelrichter am Appellationsgericht als Verwaltungsgericht ist die im Bundesgesetz vorgesehene zuständige kantonale richterliche Behörde.
 
-ii. vorbereitungshaft und ausschaffungshaft
-Verfahren bei der Fremdenpolizei3)
-§ 5.3) Die Fremdenpolizei hört die ausländische Person an und ordnet
-gegebenenfalls in Form eines Haftbefehls die Vorbereitungshaft oder
-Ausschaffungshaft an.
-2
-Der Haftbefehl enthält den Haftgrund und einen Hinweis auf die
-Rechte der ausländischen Person.
-3
-Der Haftbefehl wird der ausländischen Person in einer für sie verständlichen Sprache eröffnet.
-4
-Die Fremdenpolizei sorgt dafür, dass eine von dem oder von der Verhafteten bezeichnete, sich in der Schweiz befindliche Person umgehend
-benachrichtigt wird. Ist eine derartige Benachrichtigung nicht möglich
-oder nicht gewünscht, so kann die ausländische Person ein anerkanntes
-Hilfswerk benachrichtigen lassen.
-5
-Die Fremdenpolizei überweist den Haftbefehl zusammen mit den
-Akten unverzüglich der richterlichen Behörde.
-Verfahren vor der richterlichen Behörde
-§ 6. Die richterliche Behörde führt in Anwesenheit der verhafteten
-ausländischen Person eine Verhandlung durch. Ein allfälliger Rechtsbeistand ist berechtigt, an der Verhandlung teilzunehmen. Die richterliche Behörde kann anordnen, dass eine Vertretung der Fremdenpolizei4) an der Verhandlung teilnimmt.
-2
-Die richterliche Behörde entscheidet innert 96 Stunden nach der
-Verhaftung über die Rechtmässigkeit und Angemessenheit der Haft.
-Beschleunigungsgebot
-§ 7. Die Haft darf nicht länger dauern als unbedingt nötig.
-Die Fremdenpolizei5) informiert weitere am Verfahren beteiligte Behörden unverzüglich über die Anordnung der Vorbereitungshaft oder
-der Ausschaffungshaft.
-2
+<sup>2</sup> Das Appellationsgericht als Gesamtbehörde wählt auf seine eigene Amtsdauer die erforderlichen Einzelrichterinnen und Einzelrichter.
 
-Verlängerung der Ausschaffungshaft
-§ 8. Für die Verlängerung der Ausschaffungshaft gelten die Verfahrensbestimmungen der §§ 5 und 6 Abs. 1 sinngemäss.
-2
-Der Antrag auf Verlängerung der Ausschaffungshaft ist spätestens
-eine Woche vor Ablauf der bewilligten Haftdauer bei der richterlichen
-Behörde einzureichen.
+<sup>3</sup> Die Entscheide der richterlichen Behörde sind unter Vorbehalt der Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht endgültig.
 
-3)
+# B. Verfahren
 
-§ 5 samt Titel: Siehe Fussnote 2.
-§ 6: Siehe Fussnote 2.
-5)
-§ 7: Siehe Fussnote 2.
-4)
+## I. Allgemeines
 
-2
+###### § 3 Rechtsbeistand
 
-Zwangsmassnahmen im Ausländerrecht: EG zum BG
+<sup>1</sup> Die ausländische Person kann einen Rechtsbeistand beiziehen.
 
-122.300
+<sup>2</sup> Über die Gewährung eines unentgeltlichen Rechtsbeistandes entscheidet die richterliche Behörde.
 
-iii. haftentlassungsgesuch und freilassung von amtes wegen
-Haftentlassungsgesuch
-§ 9. Die inhaftierte Person kann gemäss den Bestimmungen des Bundesgesetzes beim Einzelrichter oder bei der Einzelrichterin ein Haftentlassungsgesuch einreichen.
-2
-Es wird eine mündliche Verhandlung gemäss den Bestimmungen von
-§ 6 Abs. 1 durchgeführt.
-Freilassung von Amtes wegen
-§ 10. Die Haft wird von Amtes wegen beendet, wenn der Haftgrund
-weggefallen ist oder wenn es sich erweist, dass der Vollzug der Wegweisung oder Ausweisung aus rechtlichen oder tatsächlichen Gründen undurchführbar ist.
-2
-Die inhaftierte Person kann jederzeit bei der Fremdenpolizei6) ein
-Gesuch um Freilassung wegen entfallenen Haftgründen stellen.
-3
-Gegen die Abweisung des Gesuchs um Freilassung wegen entfallenen Haftgründen kann die inhaftierte Person innert zehn Tagen Rekurs
-an die richterliche Behörde erheben. Diese kann den Rekurs im schriftlichen Verfahren beurteilen.
+<sup>3</sup> Bei Jugendlichen ist jedenfalls eine rechtlicheVerbeiständung sicherzustellen.
 
-iv. eingrenzung und ausgrenzung
-Anordnung der Eingrenzung und der Ausgrenzung
-§ 11. Die Fremdenpolizei7) kann nach Anhörung der ausländischen
-Person die Eingrenzung oder die Ausgrenzung im Sinne von Art. 13e
-des Bundesgesetzes verfügen.
-2
-In der Verfügung wird die angeordnete Massnahme begründet und
-auf die Rechte der ausländischen Person, insbesondere auf das Rekursrecht, hingewiesen.
-3
-Die Verfügung wird der ausländischen Person in einer für sie verständlichen Sprache eröffnet.
-Rekurs an die richterliche Behörde
-§ 12. Gegen die Eingrenzungsverfügung oder die Ausgrenzungsverfügung kann die ausländische Person innert zehn Tagen Rekurs bei der
-richterlichen Behörde erheben. Der Rekurs ist gleichzeitig zu begründen.
-2
-Die richterliche Behörde kann den Rekurs im schriftlichen Verfahren beurteilen.
+###### § 4 Verfahrenskosten
 
-6)
-7)
+<sup>1</sup> Für Verfahren nach diesem Gesetz werden keine Kosten erhoben.
 
-§ 10: Siehe Fussnote 2.
-§ 11: Siehe Fussnote 2.
+## II. Vorbereitungshaft, Ausschaffungshaft, Durchsetzungshaft und kurzfristige Festhaltung
 
-3
-1. 10. 1998
+###### § 5 Verfahren bei der Migrationsbehörde
 
-50
+<sup>1</sup> Die Migrationsbehörde hört die ausländische Person an und ordnet gegebenenfalls in Form einer Verfügung die Vorbereitungs-, Ausschaffungs- oder Durchsetzungshaft an.
 
-122.300
+<sup>2</sup> Die Verfügung enthält den Haftgrund und einen Hinweis auf die Rechte der ausländischen Person.
 
-Aufenthalt und Niederlassung
+<sup>3</sup> Die Verfügung wird der ausländischen Person in einer für sie verständlichen Sprache eröffnet.
 
-C. Vollzug
-Haftbedingungen
-§ 13. Vorbereitungshaft und Ausschaffungshaft sind getrennt von
-Untersuchungshaft und Freiheitsstrafen zu vollziehen.
-2
-Die Persönlichkeitsrechte der nach diesem Gesetz in Haft genommenen Personen dürfen nur soweit beschränkt werden, als es der Zweck
-der Haft und die Aufrechterhaltung des Betriebs der Haftanstalt erfordern.
-3
-Die Haft ist in Räumlichkeiten zu vollziehen, die den Bedingungen
-von Art. 13d Abs. 2 ANAG entsprechen.
-4
-Im Rahmen der Anstaltsordnung kann die inhaftierte Person besucht werden, telephonieren und Post erhalten und versenden.
-5
-Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-Vollzug der Haft Jugendlicher
-§ 14. Werden Jugendliche in Haft genommen, so ist auf ihre Bedürfnisse besondere Rücksicht zu nehmen.
-Rechtsschutz
-§ 15. Die inhaftierte Person kann gegen Handlungen oder Unterlassungen der Vollzugsorgane innert zehn Tagen beim zuständigen Departement Rekurs erheben.
+<sup>4</sup> Die ausländische Person kann umgehend eine von ihr bezeichnete und sich in der Schweiz befindliche Person oder ein anerkanntes Hilfswerk benachrichtigen lassen.
 
-D. Schlussbestimmung
-Rechtskraft und Wirksamkeit
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der
-Regierungsrat bestimmt den Zeitpunkt, auf den es wirksam wird.8)
+<sup>5</sup> Die Migrationsbehörde überweist die Verfügung zusammen mit den Akten unverzüglich der richterlichen Behörde.
 
-8)
+<sup>6</sup> Bei einer kurzfristigen Festhaltung sind die Rechte gemäss den Abs. 1 bis 4 zu gewähren und ist darauf hinzuweisen, dass die ausländische Person eine Überprüfung der Anordnung durch die richterliche Behörde verlangen kann.
 
-4
+###### § 6 Verfahren vor der richterlichen Behörde
 
-Wirksam seit 1. 2. 1997.
+<sup>1</sup> Die richterliche Behörde führt in den vom Bundesrecht vorgesehenen Fällen eine Verhandlung in Anwesenheit der verhafteten ausländischen Person durch. Ein allfälliger Rechtsbeistand ist berechtigt, an der Verhandlung teilzunehmen. Die richterliche Behörde kann anordnen, dass die Migrationsbehörde an der Verhandlung vertreten ist.
+
+<sup>2</sup> Die Rechtmässigkeit der kurzfristigen Festhaltung überprüft die richterliche Behörde in einem schriftlich durchgeführten Verfahren.
+
+###### § 7 Beschleunigungsgebot
+
+<sup>1</sup> Die Haft darf nicht länger dauern als unbedingt nötig.
+
+<sup>2</sup> Die Migrationsbehörde informiert weitere am Verfahren beteiligte Behörden unverzüglich über die Anordnung der Vorbereitungshaft, Ausschaffungshaft oder Durchsetzungshaft.
+
+###### § 8 Haftanordnung bei Jugendlichen
+
+<sup>1</sup> Bei der Anordnung von Vorbereitungshaft, Ausschaffungshaft oder Durchsetzungshaft über Jugendliche ist Folgendes zu berücksichtigen:[^3]
+
+- a) Die Festnahme und Freiheitsentziehung bei Jugendlichen darf nur als letztes Mittel und nach Prüfung aller bestehenden Alternativen verfügt werden. Sie darf nur für die kürzeste angemessene Zeit angeordnet werden.
+- b) Es ist sicherzustellen, dass Jugendlichen, denen die Freiheit entzogen worden ist, umgehend Zugang zu einem rechtskundigen oder anderen geeigneten Beistand erhalten.
+
+###### § 9 Haftverlängerung und Haftumwandlung
+
+<sup>1</sup> Für die Verlängerung und Umwandlung der Vorbereitungshaft, Ausschaffungshaft und Durchsetzungshaft gelten die Verfahrensbestimmungen der §§ 5, 6 und 7 sinngemäss.
+
+<sup>2</sup> Bei der Verlängerung der Durchsetzungshaft ist die ausländische Person anlässlich ihrer Anhörung darauf hinzuweisen, dass sie die Durchführung einer mündlichen Verhandlung gemäss § 6 Abs. 1 verlangen kann.
+
+<sup>3</sup> Die Migrationsbehörde reicht den Antrag auf Haftverlängerung oder Haftumwandlung spätestens eine Woche vor Ablauf der bewilligten Haftdauer bei der richterlichen Behörde ein.
+
+## III. Haftentlassungsgesuch
+
+###### § 10 Haftentlassungsgesuch
+
+<sup>1</sup> Stellt die inhaftierte Person ein Haftentlassungsgesuch, wird eine Verhandlung gemäss § 6 Abs. 1 durchgeführt.
+
+## IV. Eingrenzung und Ausgrenzung
+
+###### § 11 Anordnung der Eingrenzung und der Ausgrenzung
+
+<sup>1</sup> Die Migrationsbehörde kann nach Anhörung der ausländischen Person die Eingrenzung oder die Ausgrenzung im Sinne von Art. 74 des Bundesgesetzes verfügen.
+
+<sup>2</sup> In der Verfügung wird die angeordnete Massnahme begründet und auf die Rechte der ausländischen Person, insbesondere auf das Rekursrecht, hingewiesen.
+
+<sup>3</sup> Die Verfügung wird der ausländischen Person in einer für sie verständlichen Sprache eröffnet.
+
+###### § 12 Rekurs an die richterliche Behörde
+
+<sup>1</sup> Gegen die Eingrenzungsverfügung oder die Ausgrenzungsverfügung kann die ausländische Person innert zehn Tagen Rekurs bei der richterlichen Behörde erheben. Der Rekurs ist gleichzeitig zu begründen.
+
+<sup>2</sup> Die richterliche Behörde kann den Rekurs im schriftlichen Verfahren beurteilen.
+
+# C. Vollzug
+
+###### § 13 Haftbedingungen
+
+<sup>1</sup> Vorbereitungshaft, Ausschaffungshaft und Durchsetzungshaft sind getrennt von Untersuchungshaft und Freiheitsstrafe zu vollziehen.
+
+<sup>2</sup> Die Persönlichkeitsrechte der nach diesem Gesetz in Haft genommenen Personen dürfen nur soweit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des Betriebs der Haftanstalt erfordern.
+
+<sup>3</sup> Im Rahmen der Anstaltsordnung kann die inhaftierte Person besucht werden, telefonieren und Post erhalten und versenden.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
+
+###### § 14 Vollzug der Haft Jugendlicher
+
+<sup>1</sup> Werden Jugendliche in Haft genommen, so ist auf ihre Bedürfnisse besondere Rücksicht zu nehmen.
+
+###### § 15 Rechtsschutz
+
+<sup>1</sup> Die inhaftierte Person kann gegen Handlungen oder Unterlassungen der Vollzugsorgane innert zehn Tagen beim zuständigen Departement Rekurs erheben.
+
+# D. Schlussbestimmung
+
+###### § 16 Rechtskraft und Wirksamkeit
+
+<sup>1</sup> Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und wird nach Eintritt der Rechtskraft sofort wirksam.[^4]
+
+<sup>2</sup> Auf den gleichen Zeitpunkt wird das Einführungsgesetz zum Bundesgesetz über Zwangsmassnahmen im Ausländerrecht vom 20. November 1996 aufgehoben.
+
+KB 20.03.2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.03.2010 | 02.05.2010 | Erlass | Erstfassung | KB 20.03.2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.2010 | 02.05.2010 | Erstfassung | KB 20.03.2010 |
+
+[^1]: SR 142.20.
+[^2]: SR 142.201.
+[^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
+[^4]: Wirksam seit 2. 5. 2010.
