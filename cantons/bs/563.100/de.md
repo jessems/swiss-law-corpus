@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.100"
 title: "Gesetz über das Gastgewerbe"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/16096/de"
+version: "2010-05-02"
+source: "https://www.lexfind.ch/tolv/16098/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3746"
 format: "pdf"
 ---
@@ -93,7 +93,7 @@ Entzug der Betriebsbewilligung § 28 . . . . . . . . . . . . . . . . . . . . . .
 8
 
 1
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
@@ -200,7 +200,7 @@ sie einer umfassenden Kontrolle durch die Lebensmittelpolizei unterliegen.
 Das Nähere, insbesondere die maximale Grösse des Bereiches zum
 Konsum der erhältlichen Waren, wird durch Verordnung geregelt.
 3
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
@@ -294,7 +294,7 @@ den bau- und umweltschutzrechtlichen sowie den feuer-, gesundheits-,
 wirtschafts- und lebensmittelpolizeilichen Vorschriften zu genügen.
 
 5
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
@@ -362,6 +362,10 @@ Bewilligungsgesuch
 § 22. Das Gesuch um Erteilung oder Änderung einer Betriebsbewilligung gemäss § 4 ist bei der Bewilligungsbehörde einzureichen.
 2
 Das Gesuch hat die Nachweise der Erfüllung aller baulichen und betrieblichen sowie persönlichen Voraussetzungen zu enthalten.
+2bis
+Die Bewilligungsbehörde entscheidet in der Regel innert einem
+Monat nach Erhalt der vollständigen und korrekten Unterlagen über
+das Gesuch.1)
 3
 Zu Bewilligungsgesuchen in den Landgemeinden sind die zuständigen Gemeindebehörden anzuhören.
 Überweisung an die zuständigen Behörden
@@ -370,9 +374,13 @@ Zu Bewilligungsgesuchen in den Landgemeinden sind die zuständigen Gemeindebehö
 Baubewilligung
 § 24. Soweit die Eröffnung eines neuen Betriebs, die Wiedereröffnung sowie die Änderung eines bestehenden Betriebs, namentlich seines Charakters und seiner Grösse, oder eine generelle Verlängerung
 der Öffnungszeiten gemäss § 37 ein Baubewilligungsverfahren erfordern, entscheidet die dafür zuständige Behörde.
+1)
+
+§ 22 Abs. 2bis eingefügt durch GRB vom 17. 3. 2010 (Ratschlag Nr. 10.0104.01,
+wirksam seit 2. 5. 2010).
 
 7
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
@@ -450,14 +458,14 @@ mindestens ein ungesüsstes Mineralwasser, preisgünstiger anzubieten
 als das billigste alkoholhaltige Getränk in gleicher Menge.
 
 9
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
 Dienstleistungsgewerbe
 
-Rauchverbot in Innenräumen1)
-§ 34.1) In öffentlich zugänglichen Räumen ist das Rauchen verboten.
+Rauchverbot in Innenräumen2)
+§ 34.2) In öffentlich zugänglichen Räumen ist das Rauchen verboten.
 Zum Zweck des Rauchens eigens abgetrennte, unbediente und mit
 eigener Lüftung versehene Räume (sog. Fumoirs) sind vom Rauchverbot ausgenommen. Auf Rauchverbote ist deutlich hinzuweisen.
 Gästekontrolle
@@ -480,7 +488,7 @@ beantragt, so entscheidet unter Vorbehalt einer erforderlichen Baubewilligung na
 2
 Für das Bewilligungsverfahren gelten §§ 22–26 sinngemäss.
 
-1)
+2)
 
 § 34 samt Titel in der Fassung der Volksabstimmung vom 28. 9. 2008 (wirksam
 seit 1. 4. 2010).
@@ -522,7 +530,7 @@ oder Busse bestraft.
 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht finden auf Zuwiderhandlungen nach diesem Gesetz sinngemäss Anwendung.
 
 11
-1. 5. 2010 84
+1. 10. 2010 85
 
 563.100
 
@@ -565,20 +573,20 @@ aufgehoben:
 a) das Gesetz über das Gastgewerbe und den Handel mit alkoholischen Getränken vom 7. Januar 1988 (Wirtschaftsgesetz);
 b) die Verordnung zum Wirtschaftsgesetz vom 8. November 1988.
 2
-Das kantonale Übertretungsstrafgesetz vom 15. Juni 19782) wird auf
+Das kantonale Übertretungsstrafgesetz vom 15. Juni 19783) wird auf
 den gleichen Zeitpunkt wie folgt geändert: Die §§ 34 und 72 werden
 aufgehoben.
 Wirksamkeit
-§ 48. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum3). Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
-Zeitpunkt der Wirksamkeit.4)
+§ 48. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum4). Nach Eintritt der Rechtskraft bestimmt der Regierungsrat den
+Zeitpunkt der Wirksamkeit.5)
 
-2)
+3)
 
 SG 253.100.
 Angenommen in der Volksabstimmung vom 27. 2. 2005.
-4)
+5)
 Wirksam seit. 1. 6. 2005.
-3)
+4)
 
 13
-1. 5. 2010 84
+1. 10. 2010 85
