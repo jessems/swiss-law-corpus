@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convenzione del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20080318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20080318-it-pdf-a.pdf"
+version: "2010-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100504/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 28 settembre 19922
 Ratificata dalla Svizzera con strumento depositato il 12 marzo 1993
 Entrata in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 16 aprile 2008)
+(Stato 4 maggio 2010)
 
 Gli Stati Parte della presente Convenzione,
 tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite3 relativi al
@@ -47,8 +47,6 @@ richiamando la Risoluzione 40/61 dell’Assemblea generale delle Nazioni Unite d
 in collaborazione con altri Stati, nonché gli organi competenti dell’Organizzazione
 delle Nazioni Unite, a contribuire alla eliminazione graduale delle cause di fondo del
 terrorismo internazionale ed a prestare una particolare attenzione a tutte le situazioni
-– tra cui il colonialismo, il razzismo, le situazioni che rivelano violazioni massicce e
-flagranti dei diritti dell’uomo e delle libertà fondamentali, nonché quelle legate alla
 RU 1993 1910; FF 1992 II 1313
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -64,6 +62,8 @@ RS 0.120
 
 Navigazione
 
+– tra cui il colonialismo, il razzismo, le situazioni che rivelano violazioni massicce e
+flagranti dei diritti dell’uomo e delle libertà fondamentali, nonché quelle legate alla
 occupazione straniera – che potrebbero suscitare gli atti di terrorismo internazionale
 e porre a repentaglio la pace e la sicurezza internazionale»,
 ricordando inoltre che la risoluzione 40/61 «inequivocabilmente condanna, in quanto
@@ -106,14 +106,14 @@ b)
 
 alle navi appartenenti ad uno Stato o gestite da uno Stato quando sono utilizzate come navi da guerra ausiliarie o a fini doganali o di polizia; oppure
 
+Repressione di atti illeciti contro la sicurezza della navigazione
+marittima. Conv.
+
 c)
 
-alle navi che sono state ritirate dalla navigazione o sono state disarmate.
-
-Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
-
 0.747.71
+
+alle navi che sono state ritirate dalla navigazione o sono state disarmate.
 
 2. La presente Convenzione è senza pregiudizi per le immunità di cui godono le
 navi da guerra o altre navi di Stato utilizzate a fini non commerciali.
@@ -238,7 +238,7 @@ conformità con la legislazione nazionale.
 4
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 0.747.71
 
@@ -320,7 +320,7 @@ Stati Parti si impegnano a includere tali reati come casi di estradizione in ogn
 6
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 0.747.71
 
@@ -407,7 +407,7 @@ interessati ed alle Organizzazioni intergovernative internazionali appropriate.
 8
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 0.747.71
 
@@ -507,7 +507,7 @@ trasmette copie certificate conformi della presente Convenzione a tutti gli
 Stati che l’hanno firmata o che vi hanno aderito.
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 0.747.71
 
@@ -530,16 +530,19 @@ Fatto a Roma il dieci marzo millenovecentottantotto.
 
 Navigazione
 
-Campo d’applicazione il 16 aprile 20085
+Campo di applicazione il 4 maggio 20105
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Afghanistan
 Albania
 Algeria*
 Andorra
+Antigua e Barbuda
 Arabia Saudita
 Argentina*
 Armenia*
@@ -567,20 +570,18 @@ Ceca, Repubblica
 Cile
 Cina*
 Cipro
+Comore
 Corea (Sud)
 Costa Rica
 Croazia
 Cuba*
 Danimarca*
-Dominica
-Ecuador
-Egitto*
-El Salvador
 
 23 settembre
 19 giugno
 11 febbraio
 17 luglio
+12 ottobre
 2 febbraio
 17 agosto
 8 settembre
@@ -608,15 +609,12 @@ El Salvador
 22 aprile
 20 agosto
 2 febbraio
+6 marzo
 14 maggio
 25 marzo
 18 agosto
 20 novembre
 25 agosto
-31 agosto
-10 marzo
-8 gennaio
-7 dicembre
 
 5
 
@@ -628,6 +626,7 @@ Entrata in vigore
 2002 A
 1998 A
 2006 A
+2009 A
 2006
 1993
 2005 A
@@ -655,20 +654,18 @@ Entrata in vigore
 1994
 1991
 2000 A
+2008 A
 2003 A
 2003
 2005 A
 2001 A
 1995
-2001 A
-2003
-1993
-2000 A
 
 22 dicembre
 17 settembre
 12 maggio
 15 ottobre
+10 gennaio
 3 maggio
 15 novembre
 6 settembre
@@ -696,23 +693,18 @@ Entrata in vigore
 21 luglio
 1° marzo
 2 maggio
+4 giugno
 12 agosto
 23 giugno
 16 novembre
 18 febbraio
 23 novembre
-29 novembre
-8 giugno
-8 aprile
-7 marzo
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 2002
 1998
 2006
+2010
 2006
 1993
 2005
@@ -740,28 +732,39 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1994
 1992
 2000
+2008
 2003
 2003
 2005
 2002
 1995
-2001
-2003
-1993
-2001
+
+Completa quelli in RU 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381 e
+2010 2295. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
+Internet del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.747.71
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Entrata in vigore
+
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto*
+El Salvador
 Emirati Arabi Uniti*
 Estonia
+Figi
 Filippine
 Finlandia
 Francia*
@@ -777,13 +780,16 @@ Grecia
 Grenada
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Honduras
 India*
+Iran*
 Irlanda
 Islanda
 Isole Cook
 Isole Marshall
+Israele* **
 Italia
 Kazakstan
 Kenya
@@ -794,111 +800,87 @@ Libano
 Liberia
 Libia
 Liechtenstein
-Lituania
-Macedonia
-Madagascar
-Mali
-Malta
-Marocco
-Mauritania
-Maurizio
-Messico*
-Micronesia
 
-15 settembre
-15 febbraio
-6 gennaio
-12 novembre
-2 dicembre
-1° novembre
-11 agosto
-6 novembre
-1° novembre
-17 agosto
-24 aprile
-9 giugno
-2 luglio
-11 giugno
-9 gennaio
-1° febbraio
-14 gennaio
-2 gennaio
-17 maggio
-15 ottobre
-10 settembre
-28 maggio
-12 marzo
-29 novembre
-26 gennaio
-24 novembre
-21 gennaio
-17 novembre
-30 giugno
-4 dicembre
-16 dicembre
-5 ottobre
-8 agosto
-8 novembre
-30 gennaio
-7 agosto
-15 settembre
-29 aprile
-20 novembre
-8 gennaio
-17 gennaio
-3 agosto
-13 maggio
-10 febbraio
-
-Entrata in vigore
-
-2005 A
-2002 A
-2004
-1998
-1991
-1991 A
-2006 A
-1990 A
-2002 A
-2005 A
-1998 A
-2004 A
-2004 A
-1993
-2002 A
-2005 A
-2004 A
-2003 A
-2005 A
-1999 A
-2004 A
-2002 A
-2007 A
-1994 A
-1990
-2003 A
-2002 A
-2005 A
-2003 A
-2002 A
-1994 A
-1995
-2002 A
-2002 A
-2003 A
-2007 A
-2006
-2002 A
+31 agosto
 2001 A
-2002
+3 luglio
 2008 A
+10 marzo
+2003
+8 gennaio
+1993
+7 dicembre 2000 A
+15 settembre 2005 A
+15 febbraio
+2002 A
+21 maggio
+2008 A
+6 gennaio
+2004
+12 novembre 1998
+2 dicembre 1991
+1° novembre 1991 A
+11 agosto
+2006 A
+6 novembre 1990 A
+1° novembre 2002 A
+17 agosto
+2005 A
+24 aprile
+1998 A
+9 giugno
 2004 A
-1994 A
+2 luglio
+2004 A
+11 giugno
+1993
+9 gennaio
+2002 A
+1° febbraio 2005 A
+14 gennaio
+2004 A
+14 ottobre
+2008 A
+2 gennaio
 2003 A
+17 maggio
+2005 A
+15 ottobre
+1999 A
+30 ottobre
+2009 A
+10 settembre 2004 A
+28 maggio
+2002 A
+12 marzo
+2007 A
+29 novembre 1994 A
+6 gennaio
+2009
+26 gennaio
+1990
+24 novembre 2003 A
+21 gennaio
+2002 A
+17 novembre 2005 A
+30 giugno
+2003 A
+4 dicembre 2002 A
+16 dicembre 1994 A
+5 ottobre
+1995
+8 agosto
+2002 A
+8 novembre 2002 A
 
+29 novembre
+1° ottobre
+8 giugno
+8 aprile
+7 marzo
 14 dicembre
 16 maggio
+19 agosto
 5 aprile
 10 febbraio
 1° marzo
@@ -914,13 +896,16 @@ Entrata in vigore
 9 aprile
 2 maggio
 13 aprile
+12 gennaio
 2 aprile
 15 agosto
 13 gennaio
+28 gennaio
 9 dicembre
 26 agosto
 10 giugno
 27 febbraio
+6 aprile
 1° marzo
 22 febbraio
 21 aprile
@@ -931,19 +916,15 @@ Entrata in vigore
 3 gennaio
 6 novembre
 6 febbraio
-30 aprile
-5 novembre
-14 dicembre
-28 luglio
-18 febbraio
-8 aprile
-16 aprile
-1° novembre
-11 agosto
-11 maggio
 
+2001
+2008
+2003
+1993
+2001
 2005
 2002
+2008
 2004
 1999
 1992
@@ -959,13 +940,16 @@ Entrata in vigore
 2002
 2005
 2004
+2009
 2003
 2005
 2000
+2010
 2004
 2002
 2007
 1995
+2009
 1992
 2004
 2002
@@ -975,16 +959,6 @@ Entrata in vigore
 1995
 1996
 2002
-2003
-2003
-2007
-2006
-2002
-2002
-2002
-2008
-2004
-1994
 2003
 13
 
@@ -996,7 +970,19 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Lituania
+Macedonia
+Madagascar
+Mali
+Malta
+Marocco
+Mauritania
+Maurizio
+Messico*
+Micronesia
 Moldova*
 Monaco
 Mongolia
@@ -1008,6 +994,7 @@ Nauru
 Nicaragua
 Niger
 Nigeria
+Niue
 Norvegia
 Nuova Zelanda
 Oman
@@ -1025,24 +1012,22 @@ Isola di Man
 Romania
 Russia*
 Saint Kitts e Nevis
+Saint Lucia
 Saint Vincent e Grenadine
 Samoa
-Santa Lucia
 São Tomé e Príncipe
 Seicelle
-Senegal
-Serbia
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Svezia
 
+30 gennaio
+7 agosto
+15 settembre
+29 aprile
+20 novembre
+8 gennaio
+17 gennaio
+3 agosto
+13 maggio
+10 febbraio
 11 ottobre
 25 gennaio
 22 novembre
@@ -1054,6 +1039,7 @@ Svezia
 4 luglio
 30 agosto
 24 febbraio
+22 giugno
 18 aprile
 10 giugno
 24 settembre
@@ -1071,28 +1057,26 @@ Svezia
 2 giugno
 4 maggio
 17 gennaio
+20 maggio
 9 ottobre
 18 maggio
-20 maggio
 5 maggio
 24 gennaio
-9 agosto
-10 maggio
-3 febbraio
-24 marzo
-8 dicembre
-18 luglio
-7 luglio
-4 settembre
-6 dicembre
-8 luglio
-22 maggio
-13 settembre
 
 14
 
 Entrata in vigore
 
+2003 A
+2007 A
+2006
+2002 A
+2001 A
+2002
+2008 A
+2004 A
+1994 A
+2003 A
 2005 A
 2002 A
 2005
@@ -1104,6 +1088,7 @@ Entrata in vigore
 2007 A
 2006 A
 2004
+2009 A
 1991
 1999
 1990 A
@@ -1121,126 +1106,115 @@ Entrata in vigore
 1993 A
 2001
 2002 A
-2001 A
 2004 A
+2001 A
 2004 A
 2006 A
 1989
-2004 A
-2004 A
-2004 A
-2003 A
-2000 A
-2003 A
-1989
-2000 A
-1994
-2005 A
-2000 A
-1990
 
-9 gennaio
-25 aprile
-20 febbraio
-3 giugno
+30 aprile
+2003
+5 novembre 2007
+14 dicembre 2006
+28 luglio
+2002
+18 febbraio
+2002
 8 aprile
-18 dicembre
-18 ottobre
-9 novembre
-2 ottobre
-28 novembre
-24 maggio
-1° marzo
-8 settembre
-1° marzo
+2002
+16 aprile
+2008
+1° novembre 2004
+11 agosto
+1994
+11 maggio
+2003
+9 gennaio
+2006
+25 aprile
+2002
+20 febbraio
+2006
 3 giugno
-19 dicembre
-4 marzo
-1° ottobre
-10 febbraio
-17 ottobre
-1° marzo
-4 aprile
-17 dicembre
-1° marzo
-7 maggio
-31 agosto
-2 agosto
-17 aprile
-7 gennaio
-16 agosto
-18 agosto
-3 agosto
-1° marzo
-7 novembre
-8 agosto
-3 maggio
-22 giugno
-8 marzo
-16 ottobre
-1° marzo
-3 dicembre
-6 marzo
-6 ottobre
-20 agosto
-1° marzo
-
 2006
-2002
-2006
-2006
+8 aprile
 2003
-2003
+18 dicembre 2003
+18 ottobre
 2004
-2005
+9 novembre 2005
+2 ottobre
 2007
-2006
+28 novembre 2006
+24 maggio
 2004
+20 settembre 2009
+1° marzo
 1992
-1999
+8 settembre 1999
+1° marzo
 1992
+3 giugno
 1992
-2000
+19 dicembre 2000
+4 marzo
 2002
+1° ottobre
 2002
+10 febbraio
 2005
+17 ottobre
 2001
+1° marzo
 1992
+4 aprile
 1996
-2003
+17 dicembre 2003
+1° marzo
 1992
+7 maggio
 1999
+31 agosto
 1993
+2 agosto
 2001
+17 aprile
 2002
+18 agosto
+2004
+7 gennaio
 2002
+16 agosto
 2004
-2004
+3 agosto
 2006
-1992
-2004
-2004
-2004
-2003
-2001
-2003
-1992
-2000
-1995
-2005
-2000
+1° marzo
 1992
 
 0.747.71
 
 Repressione di atti illeciti contro la sicurezza della navigazione
-marittima – Conv.
+marittima. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Senegal
+Serbia
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
+Sudan
+Svezia
 Svizzera
 Swaziland
 Tagikistan
@@ -1261,6 +1235,18 @@ Vanuatu
 Vietnam*
 Yemen
 
+9 agosto
+10 maggio
+3 febbraio
+24 marzo
+8 dicembre
+18 luglio
+7 luglio
+4 settembre
+6 dicembre
+8 luglio
+22 maggio
+13 settembre
 12 marzo
 17 aprile
 12 agosto
@@ -1282,9 +1268,22 @@ Yemen
 30 giugno
 
 *
+**
 
 Entrata in vigore
 
+2004 A
+2004 A
+2004 A
+2003 A
+2000 A
+2003 A
+1989
+2000 A
+1994
+2005 A
+2000 A
+1990
 1993
 2003
 2005
@@ -1305,6 +1304,18 @@ Entrata in vigore
 2002 A
 2000 A
 
+7 novembre
+8 agosto
+3 maggio
+22 giugno
+8 marzo
+16 ottobre
+1° marzo
+3 dicembre
+6 marzo
+6 ottobre
+20 agosto
+1° marzo
 10 giugno
 16 luglio
 10 novembre
@@ -1325,6 +1336,18 @@ Entrata in vigore
 10 ottobre
 28 settembre
 
+2004
+2004
+2004
+2003
+2001
+2003
+1992
+2000
+1995
+2005
+2000
+1992
 1993
 2003
 2005
@@ -1345,11 +1368,12 @@ Entrata in vigore
 2002
 2000
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, non sono pubblicate nella RU.
-Il testo in inglese può essere consultato sul sito Internet dell’Organizzazione
-internazionale marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione
-del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni
+Obiezioni
+Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo in inglese
+può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
+(IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 15
 
