@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20071219-de-pdf-a.pdf"
+version: "2010-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 28. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 19. Dezember 2007)
+(Stand am 4. Mai 2010)
 
 Die Vertragsstaaten dieses Protokolls –
 als Vertragsparteien des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt3,
@@ -41,7 +41,6 @@ dieses Protokolls genannten Straftaten Anwendung, wenn diese auf festen Plattfor
 2. In Fällen, in denen dieses Protokoll nicht nach Absatz 1 Anwendung findet, ist es
 dennoch anzuwenden, wenn der Täter oder der Verdächtige im Hoheitsgebiet eines
 anderen Vertragsstaats als des Staates, in dessen inneren Gewässern oder Küstenmeer sich die feste Plattform befindet, aufgefunden wird.
-3. Im Sinne dieses Protokolls bezeichnet der Ausdruck «feste Plattform» eine künstliche Insel, eine Anlage oder ein Bauwerk, die zum Zweck der Erforschung oder
 
 AS 1993 1923; BBl 1992 II 1561
 1
@@ -58,6 +57,7 @@ SR 0.747.71
 
 Schifffahrt
 
+3. Im Sinne dieses Protokolls bezeichnet der Ausdruck «feste Plattform» eine künstliche Insel, eine Anlage oder ein Bauwerk, die zum Zweck der Erforschung oder
 Ausbeutung von Ressourcen oder zu anderen wirtschaftlichen Zwecken dauerhaft
 am Meeresboden befestigt sind.
 Art. 2
@@ -110,6 +110,9 @@ Art. 3
 1. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um seine Gerichtsbarkeit
 über die in Artikel 2 genannten Straftaten zu begründen, wenn die Straftat begangen
 wird
+
+2
+
 a)
 
 gegen eine feste Plattform, während sie sich auf dem Festlandsockel dieses
@@ -119,17 +122,15 @@ b)
 
 von einem Angehörigen dieses Staates.
 
-2. Ein Vertragsstaat kann seine Gerichtsbarkeit über eine solche Straftat auch begründen,
-a)
-
-2
-
-wenn sie von einem Staatenlosen begangen wird, der seinen gewöhnlichen
-Aufenthalt in diesem Staat hat, oder
-
 Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
 
 0.747.711
+
+2. Ein Vertragsstaat kann seine Gerichtsbarkeit über eine solche Straftat auch begründen,
+a)
+
+wenn sie von einem Staatenlosen begangen wird, der seinen gewöhnlichen
+Aufenthalt in diesem Staat hat, oder
 
 b)
 
@@ -170,7 +171,6 @@ indem sie ihm beitreten.
 3. Die Ratifikation, die Annahme, die Genehmigung oder der Beitritt erfolgt durch
 Hinterlegung einer entsprechenden Urkunde beim Generalsekretär.
 4. Nur ein Staat, der das Übereinkommen ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnet oder der es ratifiziert, angenommen oder genehmigt hat oder ihm beigetreten ist, kann Vertragspartei dieses Protokolls werden.
-
 3
 
 0.747.711
@@ -247,7 +247,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 19. Dezember 20075
+Geltungsbereich am 4. Mai 20105
 Vertragsstaaten
 
 Ratifikation
@@ -258,6 +258,7 @@ Inkrafttreten
 Afghanistan
 Ägypten*
 Albanien
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
@@ -286,21 +287,21 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Fidschi
 Finnland
 Frankreich*
 Ghana
 Grenada
 Griechenland
 Guinea
-Guyana
-Honduras
-Indien
 
 23. September 2003 B
 8. Januar
 1993
 19. Juni
 2002 B
+12. Oktober
+2009 B
 14. Januar
 2004 B
 26. November 2003
@@ -351,6 +352,8 @@ Indien
 7. Dezember 2000 B
 28. Januar
 2004 B
+21. Mai
+2008 B
 28. April
 2000 B
 2. Dezember 1991
@@ -361,17 +364,13 @@ Indien
 1993
 1. Februar
 2005 B
-30. Januar
-2003 B
-17. Mai
-2005 B
-15. Oktober
-1999 B
 
 22. Dezember 2003
 8. April
 1993
 17. September 2002
+10. Januar
+2010
 13. April
 2004
 24. Februar
@@ -423,6 +422,8 @@ Indien
 2001
 27. April
 2004
+19. August
+2008
 27. Juli
 2000
 1. März
@@ -434,19 +435,14 @@ Indien
 9. September 1993
 2. Mai
 2005
-30. April
-2003
-15. August
-2005
-13. Januar
-2000
 
 5
 
 6
 
+AS 1993 1928, 2002 3839, 2004 2755, 2005 4441, 2008 101 und 2010 2297.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html.
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.747.711
 
@@ -459,6 +455,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guinea-Bissau
+Guyana
+Honduras
+Indien
+Iran*
 Irland
 Island
 Italien
@@ -472,6 +473,7 @@ Kasachstan
 Katar
 Kenia
 Kiribati
+Komoren
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -486,6 +488,7 @@ Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko*
@@ -497,14 +500,17 @@ Myanmar
 Namibia
 Nauru
 Neuseeland
-Nicaragua
-Niederlande*
-Norwegen
-Oman
-Österreich
-Pakistan
-Palau
 
+14. Oktober
+2008 B
+30. Januar
+2003 B
+17. Mai
+2005 B
+15. Oktober
+1999 B
+30. Oktober
+2009 B
 10. September 2004 B
 28. Mai
 2002 B
@@ -527,6 +533,8 @@ Palau
 21. Januar
 2002 B
 17. November 2005 B
+6. März
+2008 B
 10. Juni
 2003
 18. März
@@ -550,6 +558,8 @@ Palau
 2002
 16. Oktober
 1995 B
+17. Januar
+2008
 3. August
 2004 B
 5. August
@@ -569,17 +579,17 @@ Palau
 2005 B
 10. Juni
 1999
-4. Juli
-2007 B
-5. März
-1992
-18. April
-1991
-24. September 1990 B
-28. Dezember 1989 B
-20. September 2000 B
-4. Dezember 2001 B
 
+12. Januar
+2009
+30. April
+2003
+15. August
+2005
+13. Januar
+2000
+28. Januar
+2010
 9. Dezember 2004
 26. August
 2002
@@ -600,6 +610,8 @@ Palau
 2002
 16. Februar
 2006
+4. Juni
+2008
 8. September 2003
 16. November 2005
 18. Februar
@@ -624,6 +636,8 @@ Palau
 2002
 14. Januar
 1996
+16. April
+2008
 1. November 2004
 5. November 2007
 11. August
@@ -640,19 +654,6 @@ Palau
 6. Dezember 2005
 9. November 2005
 8. September 1999
-2. Oktober
-2007
-3. Juni
-1992
-1. März
-1992
-1. März
-1992
-1. März
-1992
-19. Dezember 2000
-4. März
-2002
 7
 
 0.747.711
@@ -666,6 +667,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nicaragua
+Niederlande*
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
 Panama
 Paraguay
 Peru
@@ -674,8 +683,6 @@ Polen
 Portugal
 Rumänien
 Russland
-St. Lucia
-St. Vincent und die Grenadinen
 Schweden
 Schweiz
 Senegal
@@ -684,6 +691,8 @@ Seychellen
 Slowakei
 Slowenien
 Spanien
+St. Lucia
+St. Vincent und die Grenadinen
 Sudan
 Südafrika
 Swasiland
@@ -703,10 +712,19 @@ Usbekistan
 Vanuatu
 Vereinigte Arabische Emirate*
 Vereinigte Staaten
-Vereinigtes Königreich*
-Insel Man
-Vietnam
 
+4. Juli
+2007 B
+5. März
+1992
+22. Juni
+2009 B
+18. April
+1991
+24. September 1990 B
+28. Dezember 1989 B
+20. September 2000 B
+4. Dezember 2001 B
 3. Juli
 2002 B
 12. November 2004 B
@@ -722,10 +740,6 @@ Vietnam
 1993 B
 4. Mai
 2001
-20. Mai
-2004 B
-9. Oktober
-2001 B
 13. September 1990
 12. März
 1993
@@ -740,6 +754,10 @@ Vietnam
 2003 B
 7. Juli
 1989
+20. Mai
+2004 B
+9. Oktober
+2001 B
 22. Mai
 2000 B
 8. Juli
@@ -772,13 +790,21 @@ Vietnam
 1999 B
 15. September 2005 B
 6. Dezember 1994
-3. Mai
-1991
-8. Februar
-1999
-12. Juli
-2002 B
 
+2. Oktober
+2007
+3. Juni
+1992
+20. September 2009
+1. März
+1992
+1. März
+1992
+1. März
+1992
+19. Dezember 2000
+4. März
+2002
 1. Oktober
 2002
 10. Februar
@@ -795,10 +821,6 @@ Vietnam
 1993
 2. August
 2001
-18. August
-2004
-7. Januar
-2002
 1. März
 1992
 10. Juni
@@ -814,6 +836,10 @@ Vietnam
 2003
 1. März
 1992
+18. August
+2004
+7. Januar
+2002
 20. August
 2000
 6. Oktober
@@ -847,12 +873,6 @@ Vietnam
 14. Dezember 2005
 6. März
 1995
-1. März
-1992
-7. Mai
-1999
-10. Oktober
-2002
 
 8
 
@@ -865,25 +885,40 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vereinigtes Königreich*
+Insel Man
+Vietnam
 Zypern
 
+3. Mai
+8. Februar
+12. Juli
 2. Februar
 
 *
 
 Inkrafttreten
 
+1991
+1999
+2002 B
 2000 B
 
+1. März
+7. Mai
+10. Oktober
 2. Mai
 
+1992
+1999
+2002
 2000
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
-Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI):
+http://www.imo.org/ eingesehen oder bei der DV/EDA, Sektion Staatsverträge,
+3003 Bern, bezogen werden.
 
 9
 

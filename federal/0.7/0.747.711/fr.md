@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocole du 10 mars 1988 pour la répression d'actes illicites contre la sécurité des plates-formes fixes situées sur le plateau continental"
 lang: "fr"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20071219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20071219-fr-pdf-a.pdf"
+version: "2010-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 28 septembre 19921
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entré en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 19 décembre 2007)
+(Etat le 4
+
+mai 2010)
 
 Les Etats Parties au présent Protocole,
 étant parties à la Convention pour la répression d’actes illicites contre la sécurité de
@@ -247,7 +249,7 @@ RS 0.120
 
 Navigation
 
-Champ d'application le 19 décembre 20074
+Champ d'application le 4 mai 20104
 Etats parties
 
 Ratification
@@ -257,6 +259,7 @@ Afghanistan
 Afrique du Sud
 Albanie
 Allemagne
+Antigua-et-Barbuda
 Argentine
 Arménie
 Australie
@@ -280,6 +283,7 @@ Cap-Vert
 Chili
 Chine*
 Chypre
+Comores
 Corée (Sud)
 Costa Rica
 Croatie
@@ -290,14 +294,12 @@ Dominique
 Egypte*
 El Salvador
 Emirats arabes unis*
-Equateur
-Espagne
-Estonie
 
 23 septembre
 8 juillet
 19 juin
 6 novembre
+12 octobre
 26 novembre
 8 juin
 19 février
@@ -321,6 +323,7 @@ Estonie
 22 avril
 20 août
 2 février
+6 mars
 10 juin
 25 mars
 18 mars
@@ -331,9 +334,6 @@ Estonie
 8 janvier
 7 décembre
 15 septembre
-10 mars
-7 juillet
-28 janvier
 
 4
 
@@ -345,6 +345,7 @@ Entrée en vigueur
 2005 A
 2002 A
 1990 A
+2009 A
 2003
 2005 A
 1993 A
@@ -368,6 +369,7 @@ Entrée en vigueur
 1994
 1991
 2000 A
+2008 A
 2003
 2003
 2005 A
@@ -378,14 +380,12 @@ Entrée en vigueur
 1993
 2000 A
 2005 A
-2003 A
-1989
-2004 A
 
 22 décembre
 6 octobre
 17 septembre
 1er mars
+10 janvier
 24 février
 6 septembre
 20 mai
@@ -409,6 +409,7 @@ Entrée en vigueur
 21 juillet
 1er mars
 2 mai
+4 juin
 8 septembre
 23 juin
 16 novembre
@@ -419,14 +420,12 @@ Entrée en vigueur
 8 avril
 7 mars
 14 décembre
-8 juin
-1er mars
-27 avril
 
 2003
 2005
 2002
 1992
+2010
 2004
 2005
 1993
@@ -450,6 +449,7 @@ Entrée en vigueur
 1994
 1992
 2000
+2008
 2003
 2003
 2005
@@ -460,12 +460,10 @@ Entrée en vigueur
 1993
 2001
 2005
-2003
-1992
-2004
 
+RO 1993 1928, 2002 3839, 2004 2755, 2005 4441, 2008 101 et 2010 2297.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-http://www.dfae.admin.ch/traites.
+(http://www.dfae.admin.ch/traites).
 
 Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
@@ -478,7 +476,11 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Equateur
+Espagne
+Estonie
 Etats-Unis
+Fidji
 Finlande
 France*
 Ghana
@@ -486,11 +488,13 @@ Grèce
 Grenade
 Guinée
 Guinée équatoriale
+Guinée-Bissau
 Guyana
 Honduras
 Hongrie
 Iles Marshall
 Inde
+Iran*
 Irlande
 Islande
 Italie
@@ -512,19 +516,21 @@ Mali
 Malte
 Maroc
 Maurice
+Mauritanie
 Mexique*
 Moldova*
 Monaco
 Mongolie
-Mozambique
-Myanmar
-Namibie
-Nauru
-Nicaragua
-Norvège
-Nouvelle-Zélande
 
+10 mars
+2003 A
+7 juillet
+1989
+28 janvier
+2004 A
 6 décembre 1994
+21 mai
+2008 A
 28 avril
 2000 A
 2 décembre 1991
@@ -537,6 +543,8 @@ Nouvelle-Zélande
 2005 A
 14 janvier
 2004 A
+14 octobre
+2008 A
 30 janvier
 2003 A
 17 mai
@@ -546,6 +554,8 @@ Nouvelle-Zélande
 1995 A
 15 octobre
 1999 A
+30 octobre
+2009 A
 10 septembre 2004 A
 28 mai
 2002 A
@@ -581,6 +591,8 @@ Nouvelle-Zélande
 2002
 3 août
 2004 A
+17 janvier
+2008
 13 mai
 1994 A
 11 octobre
@@ -588,21 +600,17 @@ Nouvelle-Zélande
 25 janvier
 2002 A
 22 novembre 2005 A
-8 janvier
-2003 A
-19 septembre 2003 A
-7 septembre 2005 A
-11 août
-2005 A
-4 juillet
-2007 A
-18 avril
-1991
-10 juin
-1999
 
+8 juin
+2003
+1er mars
+1992
+27 avril
+2004
 6 mars
 1995
+19 août
+2008
 27 juillet
 2000
 1er mars
@@ -616,6 +624,8 @@ Nouvelle-Zélande
 2005
 13 avril
 2004
+12 janvier
+2009
 30 avril
 2003
 15 août
@@ -626,6 +636,8 @@ Nouvelle-Zélande
 1996
 13 janvier
 2000
+28 janvier
+2010
 9 décembre 2004
 26 août
 2002
@@ -661,6 +673,8 @@ Nouvelle-Zélande
 8 avril
 2002
 1er novembre 2004
+16 avril
+2008
 11 août
 1994
 9 janvier
@@ -669,16 +683,6 @@ Nouvelle-Zélande
 2002
 20 février
 2006
-8 avril
-2003
-18 décembre 2003
-6 décembre 2005
-9 novembre 2005
-2 octobre
-2007
-1er mars
-1992
-8 septembre 1999
 7
 
 0.747.711
@@ -690,13 +694,21 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mozambique
+Myanmar
+Namibie
+Nauru
+Nicaragua
+Nioué
+Norvège
+Nouvelle-Zélande
 Oman
 Ouzbékistan
 Pakistan
 Palaos
 Panama
 Paraguay
-Pays-Bas* a
+Pays-Bas*
 Pérou
 Philippines
 Pologne
@@ -727,8 +739,15 @@ Tunisie
 Turkménistan
 Turquie*
 Ukraine
-Uruguay
 
+8 janvier
+19 septembre
+7 septembre
+11 août
+4 juillet
+22 juin
+18 avril
+10 juin
 24 septembre
 25 septembre
 20 septembre
@@ -766,12 +785,19 @@ Uruguay
 8 juin
 6 mars
 21 avril
-10 août
 
 8
 
 Entrée en vigueur
 
+2003 A
+2003 A
+2005 A
+2005 A
+2007 A
+2009 A
+1991
+1999
 1990 A
 2000 A
 2000 A
@@ -809,8 +835,15 @@ Entrée en vigueur
 1999 A
 1998
 1994
-2001 A
 
+8 avril
+18 décembre
+6 décembre
+9 novembre
+2 octobre
+20 septembre
+1er mars
+8 septembre
 1er mars
 24 décembre
 19 décembre
@@ -848,8 +881,15 @@ Entrée en vigueur
 6 septembre
 4 juin
 20 juillet
-8 novembre
 
+2003
+2003
+2005
+2005
+2007
+2009
+1992
+1999
 1992
 2000
 2000
@@ -887,7 +927,6 @@ Entrée en vigueur
 1999
 1998
 1994
-2001
 
 Sécurité des plates-formes fixes situées sur le plateau continental – prot.
 
@@ -896,39 +935,42 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Uruguay
 Vanuatu
 Vietnam
 Yémen
 
+10 août
 18 février
 12 juillet
 30 juin
 
 *
 
-a
-
 0.747.711
 
 Entrée en vigueur
 
+2001 A
 1999 A
 2002 A
 2000 A
 
+8 novembre
 19 mai
-1999
 10 octobre
+28 septembre
+
+2001
+1999
 2002
-28 septembre 2000
+2000
 
 Réserves et déclarations.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site
-Internet de l’Organisation maritime internationale (OMI): http://www.imo.org/ ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-Pour le Royaume en Europe
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
+être consultés à l’adresse du site Internet de l’Organisation maritime internationale
+(OMI): http://www.imo.org/
+ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
 
 9
 
