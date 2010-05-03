@@ -4,8 +4,8 @@ sr: "0.747.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923"
 title: "Protocollo del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20071219-it-pdf-a.pdf"
+version: "2010-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1923_1923_1923/20100504/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1923_1923_1923-20100504-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 28 settembre 19922
 Depositato dalla Svizzera con strumento ratificato il 12 marzo 1993
 Entrato in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 19 dicembre 2007)
+(Stato 4 maggio 2010)
 
 Gli Stati Parti del presente Protocollo,
 essendo Parti della Convenzione per la repressione di atti illeciti contro la sicurezza
@@ -40,8 +40,6 @@ commessi a bordo o contro piattaforme fisse situate sulla piattaforma continenta
 disposizioni sono tuttavia applicabili se l’autore od il presunto autore del reato è
 scoperto nel territorio di uno Stato Parte diverso dallo Stato nelle acque interne, o
 mare territoriale nel quale è situata la piattaforma fissa.
-3. Ai fini del presente Protocollo, per «piattaforma fissa» si intende un’isola artificiale, una installazione o struttura fissata in permanenza sul fondo del mare ai fini
-della esplorazione o dello sfruttamento di risorse o ad altri fini economici.
 
 RU 1993 1923; FF 1992 II 1313
 1
@@ -58,6 +56,8 @@ RS 0.747.71
 
 Navigazione
 
+3. Ai fini del presente Protocollo, per «piattaforma fissa» si intende un’isola artificiale, una installazione o struttura fissata in permanenza sul fondo del mare ai fini
+della esplorazione o dello sfruttamento di risorse o ad altri fini economici.
 Art. 2
 1. Commette un reato chiunque, illecitamente ed intenzionalmente:
 a)
@@ -115,13 +115,16 @@ a un cittadino di tale Stato.
 
 2. Uno Stato Parte può parimenti istituire la propria giurisdizione per giudicare i
 medesimi reati:
+a)
 
 2
 
-a)
-
 quando il reato è commesso da un apolide che ha la residenza abituale in tale
 Stato;
+
+Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
+
+0.747.711
 
 b)
 
@@ -132,10 +135,6 @@ c)
 
 quando il reato è commesso allo scopo di costringere tale Stato a compiere
 un qualunque atto o ad astenersene.
-
-Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
-
-0.747.711
 
 3. Ogni Stato Parte che ha istituito la propria giurisdizione nei casi di cui al paragrafo 2 lo notifica al Segretario generale dell’Organizzazione marittima internazionale
 (in appresso denominato «Segretario generale»). Se in seguito detto Stato Parte
@@ -174,17 +173,18 @@ il deposito di uno strumento a tal fine presso il Segretario Generale.
 4. Solo uno Stato che ha firmato la Convenzione senza riserva per quanto riguarda
 la ratifica, l’accettazione o l’approvazione, o che ha ratificato, accettato, approvato
 la Convenzione o vi ha aderito, può divenire Parte al presente Protocollo.
-Art. 6
-1. Il presente Protocollo entra in vigore novanta giorni dopo la data alla quale tre
-Stati hanno, sia firmato il Protocollo senza riserva per quanto riguarda la ratifica,
-l’accettazione o l’approvazione, sia depositato uno strumento di ratifica, di accettazione, di approvazione o di adesione. Tuttavia, il presente Protocollo non può entrare
-in vigore prima dell’entrata in vigore della Convenzione.
+
 3
 
 0.747.711
 
 Navigazione
 
+Art. 6
+1. Il presente Protocollo entra in vigore novanta giorni dopo la data alla quale tre
+Stati hanno, sia firmato il Protocollo senza riserva per quanto riguarda la ratifica,
+l’accettazione o l’approvazione, sia depositato uno strumento di ratifica, di accettazione, di approvazione o di adesione. Tuttavia, il presente Protocollo non può entrare
+in vigore prima dell’entrata in vigore della Convenzione.
 2. Per ogni Stato che deposita uno strumento di ratifica, di accettazione o di approvazione del presente Protocollo, o di adesione a quest’ultimo dopo che sono state
 soddisfatte le condizioni per la sua entrata in vigore, la ratifica, l’accettazione,
 l’approvazione o l’adesione hanno effetto novanta giorni dopo la data del deposito.
@@ -217,17 +217,17 @@ informa tutti gli Stati che hanno firmato il presente Protocollo o vi hanno
 aderito, nonché tutti i Membri dell’Organizzazione:
 i) di ogni nuova firma o deposito di uno strumento di ratifica, di accettazione, di approvazione o di adesione, nonché della loro data;
 ii) della data di entrata in vigore del presente Protocollo;
+
+Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
+
+0.747.711
+
 iii) del deposito di ogni strumento di denuncia del presente Protocollo,
 nonché della data alla quale è stato ricevuto e dalla data alla quale la
 denuncia prende effetto;
 iv) della ricezione di ogni dichiarazione o notifica effettuata in conformità
 con il presente Protocollo o in conformità con la Convenzione, concernente il presente Protocollo;
-
-Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
-
 b)
-
-0.747.711
 
 trasmette copie certificate conformi del presente Protocollo a tutti gli Stati
 che lo hanno firmato o vi hanno aderito.
@@ -254,7 +254,7 @@ RS 0.120
 
 Navigazione
 
-Campo d'applicazione il 19 dicembre 20075
+Campo d'applicazione il 4 maggio 20105
 Stati partecipanti
 
 Ratifica
@@ -262,6 +262,7 @@ Adesione (A)
 
 Afghanistan
 Albania
+Antigua e Barbuda
 Argentina
 Armenia
 Australia
@@ -286,6 +287,7 @@ Ceca, Repubblica
 Cile
 Cina*
 Cipro
+Comore
 Corea (Sud)
 Costa Rica
 Croazia
@@ -297,10 +299,10 @@ Egitto*
 El Salvador
 Emirati Arabi Uniti*
 Estonia
-Filippine
 
 23 settembre
 19 giugno
+12 ottobre
 26 novembre
 8 giugno
 19 febbraio
@@ -325,6 +327,7 @@ Filippine
 22 aprile
 20 agosto
 2 febbraio
+6 marzo
 10 giugno
 25 marzo
 18 marzo
@@ -336,7 +339,6 @@ Filippine
 7 dicembre
 15 settembre
 28 gennaio
-6 gennaio
 
 5
 
@@ -346,6 +348,7 @@ Entrata in vigore
 
 2003 A
 2002 A
+2009 A
 2003
 2005 A
 1993 A
@@ -370,6 +373,7 @@ Entrata in vigore
 1994
 1991
 2000 A
+2008 A
 2003
 2003
 2005 A
@@ -381,10 +385,10 @@ Entrata in vigore
 2000 A
 2005 A
 2004 A
-2004
 
 22 dicembre
 17 settembre
+10 gennaio
 24 febbraio
 6 settembre
 20 maggio
@@ -409,6 +413,7 @@ Entrata in vigore
 21 luglio
 1° marzo
 2 maggio
+4 giugno
 8 settembre
 23 giugno
 16 novembre
@@ -420,13 +425,10 @@ Entrata in vigore
 7 marzo
 14 dicembre
 27 aprile
-5 aprile
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE http://www.dfae.admin.ch/trattati.
 
 2003
 2002
+2010
 2004
 2005
 1993
@@ -451,6 +453,7 @@ DFAE http://www.dfae.admin.ch/trattati.
 1994
 1992
 2000
+2008
 2003
 2003
 2005
@@ -462,7 +465,10 @@ DFAE http://www.dfae.admin.ch/trattati.
 2001
 2005
 2004
-2004
+
+Completa quelli in RU 1993 1928, 2002 3839, 2004 2755, 2005 4441, 2008 101 e 2010
+2297. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
@@ -475,6 +481,8 @@ Adesione (A)
 
 Entrata in vigore
 
+Figi
+Filippine
 Finlandia
 Francia*
 Germania
@@ -487,9 +495,11 @@ Grecia
 Grenada
 Guinea
 Guinea equatoriale
+Guinea-Bissau
 Guyana
 Honduras
 India
+Iran*
 Irlanda
 Islanda
 Isole Marshall
@@ -508,6 +518,7 @@ Macedonia
 Mali
 Malta
 Marocco
+Mauritania
 Maurizio
 Messico*
 Moldova*
@@ -515,10 +526,11 @@ Monaco
 Mongolia
 Mozambico
 Myanmar
-Namibia
-Nauru
-Nicaragua
 
+21 maggio
+2008 A
+6 gennaio
+2004
 28 aprile
 2000 A
 2 dicembre 1991
@@ -539,12 +551,16 @@ Nicaragua
 1° febbraio 2005 A
 14 gennaio
 2004 A
+14 ottobre
+2008 A
 30 gennaio
 2003 A
 17 maggio
 2005 A
 15 ottobre
 1999 A
+30 ottobre
+2009 A
 10 settembre 2004 A
 28 maggio
 2002 A
@@ -574,6 +590,8 @@ Nicaragua
 20 novembre 2001 A
 8 gennaio
 2002
+17 gennaio
+2008
 3 agosto
 2004 A
 13 maggio
@@ -586,12 +604,11 @@ Nicaragua
 8 gennaio
 2003 A
 19 settembre 2003 A
-7 settembre 2005 A
-11 agosto
-2005 A
-4 luglio
-2007 A
 
+19 agosto
+2008
+5 aprile
+2004
 27 luglio
 2000
 1° marzo
@@ -612,12 +629,16 @@ Nicaragua
 2005
 13 aprile
 2004
+12 gennaio
+2009
 30 aprile
 2003
 15 agosto
 2005
 13 gennaio
 2000
+28 gennaio
+2010
 9 dicembre 2004
 26 agosto
 2002
@@ -650,6 +671,8 @@ Nicaragua
 2002
 8 aprile
 2002
+16 aprile
+2008
 1° novembre 2004
 11 agosto
 1994
@@ -662,11 +685,6 @@ Nicaragua
 8 aprile
 2003
 18 dicembre 2003
-6 dicembre 2005
-9 novembre 2005
-2 ottobre
-2007
-
 7
 
 0.747.711
@@ -678,6 +696,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Namibia
+Nauru
+Nicaragua
+Niue
 Norvegia
 Nuova Zelanda
 Oman
@@ -719,9 +741,11 @@ Turkmenistan
 Ucraina
 Ungheria
 Uruguay
-Uzbekistan
-Vanuatu
 
+7 settembre
+11 agosto
+4 luglio
+22 giugno
 18 aprile
 10 giugno
 24 settembre
@@ -763,13 +787,15 @@ Vanuatu
 21 aprile
 9 novembre
 10 agosto
-25 settembre
-18 febbraio
 
 8
 
 Entrata in vigore
 
+2005 A
+2005 A
+2007 A
+2009 A
 1991
 1999
 1990 A
@@ -811,9 +837,11 @@ Entrata in vigore
 1994
 1989
 2001 A
-2000 A
-1999 A
 
+6 dicembre
+9 novembre
+2 ottobre
+20 settembre
 1° marzo
 8 settembre
 1° marzo
@@ -855,9 +883,11 @@ Entrata in vigore
 20 luglio
 1° marzo
 8 novembre
-24 dicembre
-19 maggio
 
+2005
+2005
+2007
+2009
 1992
 1999
 1992
@@ -899,8 +929,6 @@ Entrata in vigore
 1994
 1992
 2001
-2000
-1999
 
 Sicurezza delle piattaforme fisse situate sulla piattaforma continentale
 
@@ -909,9 +937,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Uzbekistan
+Vanuatu
 Vietnam
 Yemen
 
+25 settembre
+18 febbraio
 12 luglio
 30 giugno
 
@@ -921,20 +953,26 @@ Yemen
 
 Entrata in vigore
 
+2000 A
+1999 A
 2002 A
 2000 A
 
+24 dicembre
+19 maggio
 10 ottobre
 28 settembre
 
+2000
+1999
 2002
 2000
 
 Riserve e dichiarazioni.
-Le riserve, dichiarazione e obiezioni non sono pubblicate nella RU. Il testo inglese può
-essere consultato sul sito Internet dell’Organizzazione internazionale per la navigazione
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo inglese può essere
+consultato sul sito Internet dell’Organizzazione internazionale per la navigazione
 marittima (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 9
 
