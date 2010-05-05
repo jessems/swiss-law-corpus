@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/175002/fr"
+version: "2010-05-06"
+source: "https://www.lexfind.ch/tolv/175003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 15 mars 2006
 (Entrée en vigueur : 23 mars 2006)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur les eaux du 5 juillet 1961,
+vu la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
 Chapitre I Dispositions générales
@@ -72,7 +72,7 @@ pas en force.
 Chapitre II Protection et gestion des cours d'eau
 Section 1 Planification intégrée
 Art. 7 Gestion des cours d’eau
-1 Les schémas de protection, d’aménagement et de gestion des eaux (ci-après : les schémas) constituent la synthèse globale et coordonnée des différentes planifications sectorielles et
+1 Les schémas de protection, d’aménagement et de gestion des eaux (ci-après : schémas) constituent la synthèse globale et coordonnée des différentes planifications sectorielles et
 des plans d’actions concernant la protection et la gestion des eaux. Ils définissent les objectifs cibles à long terme.
 2 Ces schémas comprennent les éléments suivants :
 a) le diagnostic de l’état des eaux;
@@ -88,7 +88,7 @@ j) les mesures de gestion des eaux aux parcelles;
 k) les autres mesures de protection des eaux.
 3 Chaque planification sectorielle ou élément d’une telle planification peut faire l’objet d’une procédure d’adoption spécifique en fonction des bases légales qui la fonde.
 4 Les schémas sont élaborés selon un découpage géographique du canton de Genève en six secteurs.
-5 Les schémas sont mis à jour tous les six ans.
+5 Les schémas sont mis à jour tous les 6 ans.
 6 Le conseil du développement durable préavise les projets de schémas avant leur approbation par le Conseil d'Etat. (1)
 Art. 8 Espace minimal
 1 L'espace minimal est composé du lit du cours d'eau ainsi que de l'espace nécessaire au bon fonctionnement écologique du cours d’eau. Cet espace doit permettre au cours d’eau de
@@ -191,7 +191,7 @@ comportent un diamètre minimum de 25 cm pour les eaux polluées ou un diamètre
 Art. 23 Cadastre des installations
 1 Les communes réalisent et tiennent à jour, à leurs frais, le cadastre des réseaux publics et des installations collectives privées d'assainissement situés sur leur territoire, selon les
 directives du département.
-2 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un délai de six mois à compter de la réception des travaux.
+2 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un délai de 6 mois à compter de la réception des travaux.
 3 Des subventions du fonds cantonal d'assainissement des eaux pour la réalisation des réseaux secondaires peuvent être versées par le département lors de la mise à jour du cadastre
 des installations.
 
@@ -222,14 +222,15 @@ Art. 27 Installations collectives privées d'intérêt local
 1 Sont réputées installations collectives privées d'intérêt local les installations qui desservent plusieurs habitations et recouvrent un secteur territorial important. Avec l’accord de la
 commune concernée, le département décide du statut d'installation collective privée d'intérêt local.
 2 Les études relatives à la réalisation d'installations collectives privées d’intérêt local sont totalement prises en charge par la commune concernée.
-3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire du 4 juin 1987,
+3 Lorsque les installations collectives privées, situées en zone 5 de construction au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987,
 présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 25 000 F, le département, avec l’accord de la commune
 concernée, arrête, par voie de décision, la prise en charge des frais de réalisation excédentaires par la commune concernée.
-4 Lorsque les installations collectives privées, situées en zone de développement au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire du 4 juin 1987,
-présentent un intérêt local et que les frais de réalisation de ces installations à charge de chaque propriétaire dépassent 100 000 F, le département, avec l’accord de la commune
-concernée, arrête, par voie de décision, la prise en charge des frais de réalisation excédentaires par la commune concernée.
+4 Lorsque les installations collectives privées, situées en zone de développement au sens de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987,
+présentent un intérêt local, le département, avec l’accord de la commune concernée, fixe la prise en charge des frais de réalisation à charge de l'ensemble des propriétaires concernés
+à concurrence de 75% de la totalité des coûts de réalisation, la commune prenant à sa charge les 25% complémentaires. Les frais à charge des différents propriétaires concernés sont
+répartis proportionnellement aux surfaces brutes de plancher, telles qu'elles résultent du tableau de répartition des droits à bâtir afférent au plan localisé de quartier considéré.(2)
 5 Par analogie au financement des équipements publics, la part supportée par la commune est financée en vertu de l’article 88 de la loi sur les eaux, du 5 juillet 1961.
-6 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un délai de six mois à compter de la réception des travaux.
+6 Les nouvelles installations ainsi que toute modification sont reportées au cadastre des installations dans un délai de 6 mois à compter de la réception des travaux.
 Art. 28 Utilisation d'installations collectives privées par des tiers
 Les propriétaires d'installations collectives privées sont tenus de recevoir, contre réparation préalable et intégrale du dommage, les eaux des propriétés avoisinantes, lorsque les
 conditions topographiques et les conditions techniques de leurs installations le permettent et lorsque cette mesure est déclarée nécessaire par le département.
@@ -263,7 +264,6 @@ Art. 37 Entreposage temporaire du fumier de cheval et d'autres engrais assimilé
 Le fumier de cheval et les autres engrais assimilés peuvent être entreposés temporairement en plein champ selon les directives du département.
 
 Chapitre VI Emoluments
-
 Art. 38 Contrôles ordinaires
 Le département effectue gratuitement des contrôles ordinaires des eaux déversées par les stations d’épuration ou par l’industrie et l’artisanat ainsi que les prestations résultant
 d'autocontrôles. La fréquence des prélèvements des stations d'épuration est fixée conformément aux exigences de l’ordonnance fédérale sur la protection des eaux, du 28 octobre
@@ -306,7 +306,8 @@ b) Analyses des eaux
 Le prix des analyses est calculé conformément au « tarif pour le contrôle officiel des denrées alimentaires » de l'Association des chimistes cantonaux suisses.
 
 Chapitre VII Police de protection des eaux
-Art. 41 Organisation et missions de la police de la protection des eaux
+Art. 41 Organisation et missions de la police de la protection
+des eaux
 1 Les membres de la police de la protection des eaux rattachée au département sont assermentés et se légitiment au moyen de leur carte de légitimation, sauf si des circonstances
 exceptionnelles ou l’urgence les en empêchent.
 2 La police de la protection des eaux est exercée sur l'ensemble du territoire du canton. Elle est notamment chargée :
@@ -319,7 +320,7 @@ e) de conseiller les autres services d’intervention et de secours sur le plan 
 f) d'assurer le suivi de l’exécution des mesures ordonnées par le département;
 g) de collaborer de façon coordonnée avec les différents services pouvant être impliqués dans les opérations de police de protection des eaux.
 Art. 42 Obligation d'informer
-Toute personne qui cause ou constate une pollution ou un danger imminent de pollution des eaux est tenue d'aviser le Service d'Intervention et de Secours de la Ville de Genève (118).
+Toute personne qui cause ou constate une pollution ou un danger imminent de pollution des eaux est tenue d'aviser le Service d’incendie et de secours de la Ville de Genève (118).
 Art. 43 Intervention en cas d’accident
 L’intervention en cas d’accident présentant un risque de pollution des eaux est assurée par les services d’intervention et de secours, en collaboration avec la police de la protection des
 eaux.
@@ -356,8 +357,11 @@ Entrée en vigueur
 23.03.2006
 
 21.08.2007
+28.04.2010
 
 01.10.2007
+06.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 7/6
+2. n.t. : 27/4
