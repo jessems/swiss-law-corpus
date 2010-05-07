@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.24"
 title: "Gebührenreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2003-09-13"
-source: "https://www.lexfind.ch/tolv/181113/de"
+version: "2010-05-08"
+source: "https://www.lexfind.ch/tolv/181115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32125"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ der Gebühren
 
 13. September 2003.
 
-2/2006
+2/2010
 
 1
 
@@ -115,7 +115,7 @@ ordentlichen Schulgeldes.
 
 2
 
-2/2006
+2/2010
 
 Pädagogische Hochschule - Gebührenreglement
 
@@ -170,7 +170,7 @@ Zahlungsfristen
 1) 631.1
 2) 631.11
 
-2/2006
+2/2010
 
 3
 
@@ -206,44 +206,50 @@ Der Schulrat ist berechtigt, die Gebühren der Teuerung anzupassen.
 Das Gebührenreglement tritt nach Genehmigung des Regierungsrates mit
 der Veröffentlichung im Amtsblatt in Kraft.
 
-2/2006
+2/2010
 
 414.24
 
 Pädagogische Hochschule - Gebührenreglement
 
 Anhang
-Höhe der Gebühren
-Gegenstand
-Standortbestimmung
-Anmeldegebühr
-Semestergebühr Ausbildungsgänge
-Vorschul- und Primarstufe
-Semestergebühr Zusatzausbildungen
-Semestergebühren Hörer oder Hörerin
-Schulgeld Allgemeinbildendes Studienjahr
-Schulgeld berufsbegleitende
-Zusatzausbildung pro Jahr
-Fakultativer Instrumentalunterricht pro Lektion
-Gebühr Aufnahme- oder Diplomprüfung
-Benutzungsgebühren
-
-Betrag in Fr.1)
-100.–
-200.–
-500.–
-100.– bis 500.–
-50.– bis 100.–
-2000.– bis 10 000.–
-2000.– bis 10 000.–
-30.– bis 100.–
-100.– bis 300.–
-bis 1000.–
 
 1)
 
-Diese Beträge basieren auf dem Indexstand von 102,8 (Basis Mai 2000)
+Höhe der Gebühren
+Gegenstand
+Betrag in Fr. 2)
+Standortbestimmung im Aufnahmeverfahren
+100.–
+Anmeldegebühr Studiengänge
+200.–
+Semestergebühr im Schuljahr 2010/2011 für
+folgende Studiengänge: Vorschul- und Primarstufe,
+Sekundarstufe I, Sekundarstufe II
+600.–
+Semestergebühr ab Schuljahr 2011/2012 für
+folgende Studiengänge: Vorschul- und Primarstufe,
+Sekundarstufe I, Sekundarstufe II
+700.–
+Semestergebühr Masterstudiengang Frühe Kindheit
+900.–
+Semestergebühr Facherweiterungen
+150.– bis 450.– pro Crédit
+Semestergebühr Hörer oder Hörerin
+50.– bis 350.–
+Schulgeld Allgemeinbildendes Studienjahr
+2 000.– bis 12 000.–
+Fakultativer Instrumentalunterricht pro Lektion
+30.– bis 100.–
+Gebühr Aufnahme- oder Diplomprüfung
+100.– bis 300.–
 
-2/2006
+1) Fassung gemäss Reglement vom 22. Februar 2010, vom Regierungsrat geneh-
+
+migt am 4. Mai 2010, in Kraft getreten am 8. Mai 2010.
+
+2) Diese Beträge basieren auf dem Indexstand von 102,8 (Basis Mai 2000).
+
+2/2010
 
 5
