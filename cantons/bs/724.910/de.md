@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.910"
 title: "Verordnung zum Allmendgebührengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/17041/de"
+version: "2010-05-09"
+source: "https://www.lexfind.ch/tolv/17043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3924"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ die Gebühren für Verkäufe um 50% erhöht.
 SG 724.900.
 
 1
-1. 1. 2009 81
+1. 5. 2010 85
 
 724.910
 
@@ -157,14 +157,14 @@ d. zuschläge (§ 3 des Gesetzes)
 2. Für eine Verzeigung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 220.–
 
 3
-1. 1. 2009 81
+1. 5. 2010 85
 
 724.910
 
 Allmend
 
 e. verwaltungsgebühren
-§ 8. Für die Prüfung von Gesuchen um Erteilung von Bewilligungen
+§ 8.3) Für die Prüfung von Gesuchen um Erteilung von Bewilligungen
 zur Erstellung, Änderung oder Beseitigung von Leitungen zur fernmeldetechnischen Übertragung von Informationen wird eine Gebühr
 von CHF 800.– erhoben.
 2
@@ -174,7 +174,11 @@ Für die Abklärung von Koordinationsmöglichkeiten mit anderen
 Bauvorhaben sowie für die Einmessung und die Eintragung der Leitungen in den Kataster der Leitungen zur fernmeldetechnischen Übertragung von Informationen und zur Weiterverbreitung von Radio- und
 Fernsehprogrammen stellt die vom Tiefbauamt bestimmte Koordinationsstelle nach Zeitaufwand Rechnung. Massgebend sind die vom
 Bau- und Verkehrsdepartement anerkannten Honoraransätze für Ingenieur- und Architekturaufträge. Auf Verlangen der Pflichtigen setzt
-das Tiefbauamt das Entgelt durch Verfügung fest.3)
+das Tiefbauamt das Entgelt durch Verfügung fest.
+4
+Die Bearbeitungsgebühr für das Entfernen von unrechtmässig auf
+Allmend angebrachten Plakaten und für die Ermittlung der Verursacherin oder des Verursachers beträgt CHF 100 pro entferntem Plakat.
+Die Maximalgebühr beträgt CHF 10'000.
 f. verzugszins, mahngebühren4)
 § 9.4) Die Zahlungsfrist von Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
@@ -189,20 +193,31 @@ c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . CHF 50.–
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 2
 
-g. kautionen5)
-§ 10.5) Bei Anlässen können Kautionen zur Sicherstellung von Schadenersatzansprüchen, Aufwendungen für Reinigungen und dergleichen verlangt werden. Die Kautionen müssen vor Beginn der Veranstaltung geleistet werden.
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung zum Allmendgebührengesetz vom 19. Januar
-1993 ist aufgehoben.
 3)
 
-§ 8 Abs. 3 geändert durch § 3 Ziff. 73 der ZuständigkeitsV vom 9. 12. 2008
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 8: Abs. 3 geändert durch § 3 Ziff. 73 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110); Abs. 4 beigefügt
+durch RRB vom 4. 5. 2010 (wirksam seit 9. 5. 2010).
+4)
 Abschn. F mit § 9 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8.
 2003); dadurch wurde der bisherige Abschn. F mit § 9 zu Abschn. G mit § 10;
 Titel sowie § 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
 2006).
-5)
-Abschn. G und § 10: Siehe Fussnote 4.
-4)
 
 4
+
+Allmendgebühren: V
+
+724.910
+
+g. kautionen5)
+§ 10.5) Bei Anlässen können Kautionen zur Sicherstellung von Schadenersatzansprüchen, Aufwendungen für Reinigungen und dergleichen verlangt werden. Die Kautionen müssen vor Beginn der Veranstaltung geleistet werden.
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung zum Allmendgebührengesetz vom 19. Januar
+1993 ist aufgehoben.
+
+5)
+
+Abschn. G und § 10: Siehe Fussnote 4.
+
+5
+1. 5. 2010 85
