@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100501-de-pdf-a.pdf"
+version: "2010-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100510/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Mai 2010)
+vom 7. Dezember 1998 (Stand am 10. Mai 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5914,9 +5914,9 @@ Ziff. II der V vom 9. Juni 2006 (AS 2006 2507), Anhang 4 Ziff. II 11 der V vom
 28. Juni 2006 (AS 2006 2995), Ziff. I Abs. 1 der V vom 8. Nov. 2006 (AS 2006 4845),
 Ziff. II Abs. 1 der V vom 16. Mai 2007 (AS 2007 2327), Ziff. III 2 der V vom
 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom 17. Okt. 2007 (AS 2007 4971),
-Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. I der V des EVD vom
-28. Mai 2009 (AS 2009 2583), Ziff. IV der V vom 25. Juni 2008 (AS 2008 3559) sowie
-Ziff. II Abs. 1 der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5871).
+Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225), Ziff. IV der V des EVD vom
+25. Juni 2008 (AS 2008 3559), Ziff. II Abs. 1 der V vom 18. Nov. 2009 (AS 2009 5871)
+und Ziff. I der V des BLW vom 7. Mai 2010, in Kraft seit 10. Mai 2010 (AS 2010 2057).
 
 51
 
@@ -6767,20 +6767,16 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-7. Marktordnung Kartoffeln, inklusive Saatkartoffeln, sowie
-Kartoffelprodukte
+7. Marktordnung Kartoffeln, inklusive Saatkartoffeln,
+sowie Kartoffelprodukte
 Nummer des
 Zollkontingentes
 
 Erzeugnis
 
-Tarifnummer(n)
-
-Umfang des
+Tarifnummer(n) Umfang des
 Zollkontingentes
 (Tonnen)
-
-[1]
 
 [1]
 
@@ -6793,51 +6789,64 @@ Zollkontingentes
 Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
-Saatkartoffeln
-Speisekartoffeln/Veredelungskartoffeln
 
 14.1
+14.1.1
 
 75
+76
 
-18 250
-0701..1010
+Vorübergehende Erhöhung des
+Zollkontingentes für 201076
+
+[1]
+
+0701.1010 18 250
 9010
+0701.9010 3 300
 
 SR 455.1
+gültig ab 10. Mai bis 4. Juni 2010
 
 59
 
 916.01
 
-14.2
-
 Landwirtschaft
 
+Nummer des
+Zollkontingentes
+
+Erzeugnis
+
+14.2
+
 Kartoffelprodukte
-Halbfabrikate
 
-Fertigprodukte
+Tarifnummer(n) Umfang des
+Zollkontingentes
+(Tonnen)
 
-4 000
-0710..1010
+0710.1010
 9021
-0712..9021
-1105..1011
+0712.9021
+1105.1011
 2011
-2001..9031
-2004..1012
+2001.9031
+2004.1012
 1013
 1092
 1093
 9028
 9051
-2005..2021
+2005.2021
 2022
 2092
 2093
 9921
 9951
+
+4 000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
@@ -6882,6 +6891,12 @@ Zollkontingentes
 1050
 1051
 1060
+1061
+1070
+1071
+9010
+9011
+9020
 
 166 076
 [2]
@@ -6905,12 +6920,6 @@ Zollkontingentes
 
 [1]
 
-1061
-1070
-1071
-9010
-9011
-9020
 9021
 9090
 0704. 1010
@@ -6959,6 +6968,12 @@ Zollkontingentes
 1991
 2110
 2111
+2910
+2911
+2920
+2921
+2930
+2931
 
 61
 
@@ -6981,12 +6996,6 @@ Zollkontingentes
 
 [1]
 
-2910
-2911
-2920
-2921
-2930
-2931
 2940
 2941
 2950
@@ -7036,6 +7045,12 @@ ex
 2041
 2048
 2091
+2098
+9080
+9081
+0709. 2010
+2011
+2090
 
 62
 
@@ -7058,12 +7073,6 @@ Zollkontingentes
 
 [1]
 
-2098
-9080
-9081
-0709. 2010
-2011
-2090
 3010
 3011
 4010
@@ -7491,7 +7500,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 4a76
+Anhang 4a77
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7552,7 +7561,7 @@ Warenbezeichnung
 
 9110
 
-76
+77
 
 68
 
@@ -9434,7 +9443,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Landwirtschaft
 
-Anhang 4b77
+Anhang 4b78
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9452,7 +9461,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 5. Juli – 31. Dezember
 4. Oktober – 31. Dezember
 
-77
+78
 
 88
 
@@ -9463,7 +9472,7 @@ gemäss Ziff. I Abs. 2 der V des BLW vom 22. Febr. 2010, in Kraft seit 1. März 
 Agrareinfuhrverordnung
 
 916.01
-Anhang 578
+Anhang 579
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9501,7 +9510,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-78
+79
 
 Maximalmenge
 
@@ -9536,7 +9545,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 679
+Anhang 680
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9568,7 +9577,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-79
+80
 
 90
 
@@ -9594,7 +9603,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 780
+Anhang 781
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9611,7 +9620,7 @@ f.
 g.
 h.
 
-80
+81
 
 Gebühr pro
 veranlagte Warenpartie in Franken
@@ -9644,7 +9653,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Landwirtschaft
 
-Anhang 881
+Anhang 882
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9669,7 +9678,7 @@ Tarifnummer
 
 1517. 9062
 
-81
+82
 
 92
 
