@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100501-it-pdf-a.pdf"
+version: "2010-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100510-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° maggio 2010)
+del 7 dicembre 1998 (Stato 10 maggio 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -5944,23 +5944,6 @@ Animali della specie suina
 9110
 9210
 
-100
-
-04
-
-Contingente doganale n. 04
-ripartito come segue:
-Animali della specie ovina
-Animali della specie caprina
-
-0104. 1010
-0104. 2010
-
-500
-100
-
-04.1
-04.2
 72
 
 [1]
@@ -5971,6 +5954,7 @@ doganale
 [1]
 
 1200
+100
 
 Aggiornato giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628) il n. I cpv. 2 dell’O del
 10 gen. 2001 (RU 2001 299), il n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n.
@@ -5986,9 +5970,9 @@ legislativi nell’ambito della soppressione della denaturazione di cereali pani
 all’O del 28 giu. 2006 (RU 2006 2995), il n. I cpv. 1 dell’O dell’8 nov. 2006 (RU 2006
 4845), il n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), il n. I dell’O del DFE del
 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O dell’UFAG del 27 giu. 2007 (RU 2007
-3417), il n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), il n. I dell’O del DFE del
-28 mag. 2009 (RU 2009 2583), il n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559) ed
-il n. II cpv. 1 dell'O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5871).
+3417), il n. III cpv. 1 dell’O del 14 nov. 2007 (RU 2007 6225), il n. IV cpv. 1 dell’O del
+25 giu. 2008 (RU 2008 3559), il n. II cpv. 1 dell'O del 18 nov. 2009 (RU 2009 5871) e il
+n. I dell'O dell'UFAG del 7 mag. 2010, in vigore dal 10 mag. 2010 (RU 2010 2057).
 
 49
 
@@ -6015,6 +5999,21 @@ Contingente
 doganale
 (pezzo)
 [1]
+
+04
+04.1
+04.2
+
+Contingente doganale n. 04
+ripartito come segue:
+Animali della specie ovina
+Animali della specie caprina
+
+0104. 1010
+0104. 2010
+
+500
+100
 
 12
 
@@ -6089,10 +6088,6 @@ Carne koscher di animali della specie
 ovina
 2110
 2210
-2310
-3010
-4110
-4210
 
 05.1
 
@@ -6150,6 +6145,10 @@ Ovina
 
 Altre carni
 
+2310
+3010
+4110
+4210
 4310
 0206. 8010
 9010
@@ -6199,10 +6198,6 @@ Altre carni
 3091
 0204. 1010
 2110
-2210
-2310
-3010
-4110
 
 350
 
@@ -6236,6 +6231,10 @@ doganale
 
 [1]
 
+2210
+2310
+3010
+4110
 4210
 4310
 5010
@@ -6263,8 +6262,6 @@ doganale
 
 05.713
 
-05.72
-
 52
 
 di cui carne della specie bovina dei
@@ -6280,14 +6277,14 @@ di cui carne del cosiddetto US-Style-Beef: 0201. 2091
 0202. 2091
 3091
 [b] quantità minima
-0201. 1011
 di cui carne della specie bovina della
+0201. 1011
 qualità «high grade», conforme alle
 1091
 disposizioni dell’Ufficio federale
 2011
-2091
 delle voci seguenti:
+2091
 3011
 3091
 0202. 1011
@@ -6302,10 +6299,6 @@ di cui il rimanente:
 3091
 0202. 2091
 3091
-0206. 1011
-2110
-0204. 1010
-di cui carne ovina delle voci seguenti:
 
 2000
 [a]
@@ -6317,8 +6310,6 @@ di cui carne ovina delle voci seguenti:
 [c]
 
 –
-
-4500
 
 916.01
 
@@ -6344,7 +6335,15 @@ doganale
 
 [1]
 
+05.72
+
+di cui carne ovina delle voci seguenti:
+
 05.73
+
+[d] quantità minima
+di cui carne equina delle voci seguenti:
+
 06
 06.1
 
@@ -6356,9 +6355,9 @@ doganale
 
 73
 
-[d] quantità minima
-di cui carne equina delle voci seguenti:
-
+0206. 1011
+2110
+0204. 1010
 2110
 2210
 2310
@@ -6407,10 +6406,8 @@ di pollame
 2611
 2621
 2791
-3211
-3291
-3311
 
+4500
 [d]
 
 4000
@@ -6455,6 +6452,9 @@ doganale
 
 [1]
 
+3211
+3291
+3311
 3391
 3511
 3591
@@ -6524,6 +6524,15 @@ Latte e latticini, in equivalente latte:
 2010
 
 di cui:
+07.1
+
+Latte proveniente dalle zone franche
+
+07.2
+
+Polvere di latte
+
+54
 
 Contingente
 doganale
@@ -6533,33 +6542,14 @@ doganale
 527 000
 (litri al giorno)
 
-07.1
-
-Latte proveniente dalle zone franche
-
-07.2
-
-Polvere di latte
-
 0402.2111
-2911
-
-300
-
-07.3
-
-Latticini diversi
-
-0403.1091
-
-200
-
-54
 
 62 128
 [3]
 
 (tonnellate)
+
+300
 
 916.01
 
@@ -6584,7 +6574,10 @@ doganale
 (tonnellate)
 [1]
 
-9041
+2911
+07.3
+
+Latticini diversi
 
 07.4
 
@@ -6598,6 +6591,8 @@ Burro e altre materie grasse del latte
 
 Altri latticini
 
+0403.1091
+9041
 9051
 ex0403.9091
 0404.9081
@@ -6615,9 +6610,6 @@ ex
 0404.
 
 0406.
-
-ex
-ex
 
 9010
 9051
@@ -6658,9 +6650,8 @@ ex
 9019
 9021
 9031
-9039
-9051
-9059
+
+200
 
 100
 
@@ -6688,14 +6679,21 @@ tariffa
 
 [1]
 
+ex
+ex
+
 Contingente
 doganale
 (tonnellate)
 [1]
 
+9039
+9051
+9059
 9060
 9091
 9099
+
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] Escluse le voci 0401.1090, 2090; 0402.2119, 2919; 0403.1010; 0403.1099, 9049, 9059,
 9099; 0404.9081; 0405.1019, 1099, 2091/2099, 9090.
@@ -6860,29 +6858,39 @@ Contingente doganale (tonnellate)
 Patate, comprese patate da semina e
 prodotti a base di patate, di cui:
 Patate, comprese patate da semina
-Patate da semina
-Patate da tavola /patate destinate alla
-valorizzazione
-Prodotti a base di patate
-Prodotti semilavorati
 
 14.1
-
+14.1.1
 14.2
 
-Prodotti finiti
+77
+
+Aumento temporaneo del contingente
+doganale per il 201077
+Prodotti a base di patate
+
+0701.1010
+9010
+0701.9010
 
 18 250
-0701..1010
-9010
-4 000
-0710..1010
+
+0710.1010
 9021
-0712..9021
-1105..1011
+0712.9021
+1105.1011
 2011
-2001..9031
-2004..1012
+2001.9031
+2004.1012
+1013
+1092
+1093
+
+4 000
+
+3 300
+
+Valido dal 10 mag. al 4 giu. 2010.
 
 57
 
@@ -6905,12 +6913,9 @@ Contingente doganale (tonnellate)
 
 [1]
 
-1013
-1092
-1093
 9028
 9051
-2005..2021
+2005.2021
 2022
 2092
 2093
@@ -6940,6 +6945,8 @@ Ortaggi o legumi
 0702.
 
 0703.
+
+0704.
 
 58
 
@@ -6975,6 +6982,14 @@ doganale
 9020
 9021
 9090
+1010
+1011
+1020
+1021
+1090
+1091
+2010
+2011
 
 166.076
 [2]
@@ -6997,23 +7012,15 @@ di tariffa
 
 [1]
 
-0704.
-
 0705.
+
+0706.
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
-1010
-1011
-1020
-1021
-1090
-1091
-2010
-2011
 9011
 9018
 9020
@@ -7061,6 +7068,14 @@ doganale
 2940
 2941
 2950
+2951
+2960
+2961
+2970
+2971
+1010
+1011
+1020
 
 59
 
@@ -7082,8 +7097,6 @@ di tariffa
 
 [1]
 
-0706.
-
 0707.
 
 0708.
@@ -7097,14 +7110,6 @@ doganale
 (tonnellate)
 [1]
 
-2951
-2960
-2961
-2970
-2971
-1010
-1011
-1020
 1021
 1030
 1031
@@ -7152,6 +7157,14 @@ doganale
 3011
 4010
 4011
+4020
+4021
+4090
+4091
+6011
+6012
+6090
+7010
 
 916.01
 
@@ -7176,14 +7189,6 @@ doganale
 (tonnellate)
 [1]
 
-4020
-4021
-4090
-4091
-6011
-6012
-6090
-7010
 7011
 7090
 9011
@@ -7241,12 +7246,6 @@ doganale
 
 4.500
 
-61
-
-916.01
-
-Agricoltura
-
 10. Disciplinamento del mercato: frutta fresca
 Numero del
 contingente
@@ -7266,18 +7265,52 @@ di tariffa
 
 Mele, pere e cotogne, fresche
 
+Contingente
+doganale
+(tonnellate)
+[1]
+
 0808. 1021 15.800
 1022 [2]
 1031
 1032
 2021
 2022
+
+61
+
+916.01
+
+Numero del
+contingente
+doganale
+[1]
+
+Agricoltura
+
+Prodotto
+
+Voce/i
+di tariffa
+
+[1]
+
+[1]
+
+Contingente
+doganale
+(tonnellate)
+[1]
+
 2031
 2032
-
 18
 
 Albicocche, ciliege, prugne e prugnole, fresche
+
+19
+
+Altre frutta fresche
 
 0809. 1011 16 340
 1018 [2]
@@ -7291,11 +7324,6 @@ Albicocche, ciliege, prugne e prugnole, fresche
 4092
 4093
 4095
-
-19
-
-Altre frutta fresche
-
 ex 0810.
 ex
 ex
@@ -7306,11 +7334,6 @@ ex
 ex
 ex
 ex
-
-Contingente
-doganale
-(tonnellate)
-[1]
 
 1010 13 360
 1011 [2]
@@ -7368,6 +7391,14 @@ doganale
 2009. 7111
 7121
 7910
+8028
+8031
+8041
+9011
+9031
+9041
+9051
+9071
 
 244
 
@@ -7394,14 +7425,6 @@ doganale
 (tonnellate)
 [1]
 
-8028
-8031
-8041
-9011
-9031
-9041
-9051
-9071
 9081
 2202. 9021
 9051
@@ -7452,11 +7475,6 @@ Prodotto
 Voce/i
 di tariffa
 
-Contingente
-doganale
-(tonnellate)
-[1]
-
 26
 
 Grano duro, per l’alimentazione umana
@@ -7481,52 +7499,64 @@ Cereali panificabili
 0032
 0021
 1021
+2021
+9022
+9051
 
 70.000.00
 [2]
 
-63
+27.1
 
-916.01
+Aumento temporaneo del contingente doganale
+per il 2007
+Aumento temporaneo del contingente doganale
+per il 2008
 
-Numero del
-contingente
-doganale
-
-Agricoltura
-
-Prodotto
-
-Voce/i
-di tariffa
+27.2
 
 Contingente
 doganale
 (tonnellate)
 [1]
 
-2021
-9022
-9051
-27.1
-27.2
+30 000
+30 000
+
+63
+
+916.01
+
+Agricoltura
+
+Numero del
+contingente
+doganale
+
+Prodotto
+
+Voce/i
+di tariffa
+
 28
 
-Aumento temporaneo del contingente doganale
-per il 2007
-Aumento temporaneo del contingente doganale
-per il 2008
 Cereali grezzi per l’alimentazione umana
 
-30 000
-30 000
 1003.
 1004.
 1005.
 
+Contingente
+doganale
+(tonnellate)
+[1]
+
 0061
 0031
 9021
+
+70.000.00
+[2]
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
@@ -7581,15 +7611,6 @@ doganale
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
-64
-
-70.000.00
-[2]
-
-916.01
-
-Importazione di prodotti agricoli
-
 14. Preparazioni dei tipi utilizzati per l’alimentazione degli animali
 Numero del
 contingente
@@ -7616,9 +7637,15 @@ doganale
 1021
 1029
 
+[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
+64
+
 6000
 
-[1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+916.01
+
+Importazione di prodotti agricoli
 
 15. Disciplinamento del mercato: caseina
 Numero del
@@ -7652,7 +7679,7 @@ Caseina
 
 Agricoltura
 
-Allegato 4a77
+Allegato 4a78
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7711,7 +7738,7 @@ Voce di tariffa
 
 9110
 
-77
+78
 
 66
 
@@ -9572,7 +9599,7 @@ Designazione della merce
 
 Agricoltura
 
-Allegato 4b78
+Allegato 4b79
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9590,7 +9617,7 @@ Periodo per l’importazione all’aliquota di dazio
 5 luglio – 31 dicembre
 4 ottobre – 31 dicembre
 
-78
+79
 
 86
 
@@ -9600,7 +9627,7 @@ n. I cpv. 2 dell’O dell’UFAG del 22 feb. 2010, in vigore dal 1° mar. 2010 (
 Importazione di prodotti agricoli
 
 916.01
-Allegato 579
+Allegato 580
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9634,7 +9661,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-79
+80
 
 Quantitativo
 massimo
@@ -9669,7 +9696,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 680
+Allegato 681
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9705,7 +9732,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-80
+81
 
 88
 
@@ -9731,7 +9758,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Importazione di prodotti agricoli
 
-Allegato 781
+Allegato 782
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9748,7 +9775,7 @@ f.
 g.
 h.
 
-81
+82
 
 Tassa per lotto di
 merci soggetto a
@@ -9785,7 +9812,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 882
+Allegato 883
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9810,7 +9837,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-82
+83
 
 90
 
