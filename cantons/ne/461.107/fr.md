@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.107"
 title: "Arrêté sur les opérations mécaniques lourdes dans les milieux naturels"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/61643/fr"
+version: "2010-05-12"
+source: "https://www.lexfind.ch/tolv/61645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11649"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les opérations mécaniques lourdes
 dans les milieux naturels
 
 Etat au
-12 novembre 2008
+12 mai 2010
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature (LPN), du 1er juillet 19661);
@@ -44,22 +44,22 @@ girobroyage (ci-après: opérations mécaniques).
 
 Autorisation
 
-Art. 2 1Les opérations mécaniques sont soumises à autorisation du
+Art. 26) 1Les opérations mécaniques sont soumises à autorisation du
 Département de la gestion du territoire (ci-après: le département):
-a) dans les pâturages boisés;
-b) dans les pâturages situés en zone d'estivage;
-c) dans les sites naturels et paysagers d'importance nationale désignés par le
-Conseil fédéral;
-d) dans les périmètres figurant dans les données de base du projet
-d'inventaire des prairies et pâturages secs de Suisse;
-e) dans les périmètres figurant à l'inventaire des biotopes, objets géologiques
+a) dans les pâturages situés en zone de montagne et en zone d'estivage;
+b) dans les sites naturels et paysagers d'importance nationale désignés par le
+Conseil fédéral (inventaire IFP);
+c) dans les périmètres figurant dans les données de base de l'inventaire
+fédéral des prairies et pâturages secs d'importance nationale, mais non
+retenus dans ledit inventaire;
+d) dans les périmètres figurant à l'inventaire des biotopes, objets géologiques
 et sites naturels d'importance régionale que l'Etat entend mettre sous
-protection.
-2
+protection;;
+e) abrogée
 
-L'autorisation est accordée si aucun intérêt public prépondérant lié à la
-protection de la nature et du paysage ne s'y oppose.
-FO 2005 No 29
+o
+
+FO 2005 N 29
 1)
 RS 451
 2)
@@ -70,21 +70,32 @@ RSN 461.10
 RSN 910.1
 5)
 RSN 921.10
+6)
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
 
 1
 
 461.107
+2
+
+L'autorisation est accordée si aucun intérêt public prépondérant lié à la
+protection de la nature et du paysage ne s'y oppose.
 Interdiction
 
-Art. 3 1Les opérations mécaniques sont interdites dans les périmètres
+Art. 37) 1Les opérations mécaniques sont interdites dans les périmètres
 suivants:
 a) les biotopes d'importance nationale désignés par le Conseil fédéral;
 b) les objets, les zones à protéger et les réserves naturelles délimités en
-application de la LCPN.
+application de la LCPN;
+c) les pâturages boisés.
 2
 
 Des dérogations peuvent être accordées par le département, en application
 des dispositions figurant à cet effet dans la LCPN.
+3
+
+En forêt, la procédure de défrichement prévue par les législations fédérale et
+cantonale sur les forêts s'applique.
 Réparation en cas
 d'opération illicite
 
@@ -101,7 +112,7 @@ construire et d'autorisation exceptionnelle de défrichement, demeure réservée
 Procédure et
 coordination
 
-Art. 66) 1Les demandes d'autorisation et de dérogation doivent être motivées
+Art. 68) 1Les demandes d'autorisation et de dérogation doivent être motivées
 et adressées à la section nature du service de la faune, des forêts et de la
 nature (ci-après: la section nature), qui est désignée comme organe de
 coordination.
@@ -131,8 +142,10 @@ immédiatement en vigueur.
 L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-6)
+7)
+8)
 
 2
 
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52
