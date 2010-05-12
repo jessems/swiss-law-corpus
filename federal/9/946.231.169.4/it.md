@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20090525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20090525-it-pdf-a.pdf"
+version: "2010-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20100513/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20100513-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 25 maggio 2009)
+del 13 maggio 2009 (Stato 13 maggio 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb)
@@ -224,22 +224,115 @@ La presente ordinanza entra in vigore il 25 maggio 2009.
 
 4
 
+946.231.169.4
+
 Provvedimenti nei confronti della Somalia
 
-946.231.169.4
-Allegato
+Allegato5
 (art. 1 cpv. 3, 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano i
-provvedimenti di cui agli articoli 1, 2 e 4
-Il presente allegato non contiene ancora alcuna iscrizione poiché il competente
-Comitato per le sanzioni del Consiglio di sicurezza delle Nazioni Unite non ha
-ancora pubblicato un elenco nominativo.
+Persone fisiche, imprese e organizzazioni alle quali si applicano
+i provvedimenti di cui agli articoli 1, 2 e 4
+Abbreviazioni
+DOB («Date of birth»)
+Nato il: data di nascita, compresa ogni altra data possibile
+alt. DOB: data di nascita alternativa
+POB («Place of birth»)
+Luogo di nascita: luogo di nascita, compreso ogni altro luogo possibile
+a.k.a. (a.k.a. = «also known as»)
+Alias: alias (noto anche sotto il nome o i nomi di)
+Nationality
+Nazionalità: indica la cittadinanza/nazionalità
+alt. Nationality: cittadinanza/nazionalità alternativa
+Citizen
+Cittadino
+Passport no.
+N. di passaporto: numero/i di passaporto
+ID Card no.
+N. nazionale d’identificazione: p. es. numero di carta d’identità,
+d’assicurazione sociale ecc.
+Place of issue
+Luogo di emissione
+Date of issue
+Data di emissione
+
+5
+
+Nuovo testo giusta il n. I dell'O del DFE del 7 mag. 2010, in vigore dal 13 mag. 2010
+(RU 2010 2059).
 
 5
 
 946.231.169.4
 
+Commercio con l'estero
+
+Location
+Indirizzo: indica il luogo o i luoghi di residenza permanente o temporanea (legale o
+illegale) dell’interessato
+alt. Location: indirizzo alternativo
+
+A. Elenco delle persone fisiche (8 persone)
+Yasin Ali Baynah
+a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
+Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
+Yasin; a.k.a.: BEENAH, Yassin; a.k.a.: BEENAX, Yasin; a.k.a.: BEENAX, Yassin; a.k.a.: BENAH, Yasin; a.k.a.: BENAH, Yassin; a.k.a.: BENAX, Yassin;
+a.k.a.: BEYNAH, Yasin; a.k.a.: BINAH, Yassin; a.k.a.: CALI, Yasiin Baynax;
+DOB: circa 1966; Nationality: Somali; alt. Nationality: Swedish; Location: Rinkeby, Stockholm, Sweden; Mogadishu, Somalia
+Hassan Dahir Aweys
+a.k.a.: ALI, Sheikh Hassan Dahir Aweys; a.k.a.: AWES, Hassan Dahir; a.k.a.:
+AWES, Shaykh Hassan Dahir; a.k.a.: AWEYES, Hassen Dahir; a.k.a.: AWEYS,
+Ahmed Dahir; a.k.a.: AWEYS, Sheikh; a.k.a.: AWEYS, Sheikh Hassan Dahir;
+a.k.a.: DAHIR, Aweys Hassan; a.k.a.: IBRAHIM, Mohammed Hassan; a.k.a.:
+OAIS, Hassan Tahir; a.k.a.: UWAYS, Hassan Tahir; a.k.a.: «HASSAN, Sheikh»;
+DOB: 1935; Citizen: Somali; Nationality: Somali; Location: Somalia, Eritrea;
+Hassan Abdullah Hersi Al-Turki
+a.k.a.: AL-TURKI, Hassan; a.k.a.: TURKI, Hassan; a.k.a.: TURKI, Hassan Abdillahi Hersi; a.k.a.: TURKI, Sheikh Hassan; a.k.a.: XIRSI, Xasan Cabdilaahi; a.k.a.:
+XIRSI, Xasan Cabdulle; DOB: circa 1944; POB: Ogaden Region, Ethiopia; Nationality: Somali; Location: Somalia
+Ahmed Abdi aw-Mohamed
+a.k.a.: ABU ZUBEYR, Muktar Abdirahman; a.k.a.: ABUZUBAIR, Muktar Abdulrahim; a.k.a.: AW MOHAMMED, Ahmed Abdi; a.k.a.: AW-MOHAMUD, Ahmed
+Abdi; a.k.a.: «GODANE»; a.k.a.: «GODANI»; a.k.a.: «MUKHTAR, Shaykh»;
+a.k.a.: «ZUBEYR, Abu»; DOB: 10 July 1977; POB: Hargeysa, Somalia; Nationality: Somali
+Fuad Mohamed Khalaf
+aka.: Fuad Mohamed Khalif; aka.: Fuad Mohamed Qalaf; aka.: Fuad Mohammed
+Kalaf; aka.: Fuad Mohamed Kalaf; aka.: Fuad Mohammed Khalif; aka.: Fuad
+Khalaf; aka: Fuad Shongale; aka.: Fuad Shongole; aka.: Fuad Shangole; aka.:
+Fuad Songale; aka.: Fouad Shongale; aka.: Fuad Muhammad Khalaf Shongole;
+Nationality: Somali; alt. Nationality: Swedish; Location: Mogadishu, Somalia;
+alt. Location: Somalia
+Bashir Mohamed Mahamoud
+aka.: Bashir Mohamed Mahmoud; aka.: Bashir Mahmud Mohammed; aka.: Bashir
+Mohamed Mohamud; aka.: Bashir Mohamed Mohamoud; aka.: Bashir Yare; aka.:
+
 6
+
+Provvedimenti nei confronti della Somalia
+
+946.231.169.4
+
+Bashir Qorgab; aka.: Gure Gap; aka.: «Abu Muscab»; aka.: «Qorgab»; DOB: circa
+1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia
+Mohamed Sa’id
+aka.: «Atom»; aka.: Mohamed Sa’id Atom; aka.: Mohamed Siad Atom; DOB:
+circa 1966; POB: Galgala, Somalia; Location: Galgala, Somalia; alt. Location:
+Badhan, Somalia
+Fares Mohammed Mana’a
+aka.: Faris Mana’a; aka.: Fares Mohammed Manaa; DOB: February 8, 1965; POB:
+Sadah, Yemen; Passport No.: 00514146; Place of Issue: Sanaa, Yemen; ID Card
+No.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: January 7, 1996
+
+B. Elenco delle imprese e organizzazioni (1 organizzazione)
+AL-SHABAAB
+aka.: AL-SHABAB; aka.: SHABAAB; aka.: THE YOUTH; aka.: MUJAHIDIN ALSHABAAB MOVEMENT; aka.: MUJAHIDEEN YOUTH MOVEMENT; aka.:
+MUJAHIDIN YOUTH MOVEMENT; aka.: MYM; aka.: HARAKAT SHABAB ALMUJAHIDIN; aka.: HIZBUL SHABAAB; aka.: HISB’UL SHABAAB; aka.: ALSHABAAB AL-ISLAMIYA; aka.: YOUTH WING; aka.: AL-SHABAAB AL-ISLAAM;
+aka.: AL-SHABAAB AL-JIHAAD; aka: THE UNITY OF ISLAMIC YOUTH; aka.:
+HARAKAT AL-SHABAAB AL-MUJAAHIDIIN; aka.: HARAKATUL SHABAAB AL
+MUJAAHIDIIN; aka.: MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia
+
+7
+
+946.231.169.4
+
+8
 
 Commercio con l'estero
