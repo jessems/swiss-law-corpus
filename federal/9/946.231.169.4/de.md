@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20090525-de-pdf-a.pdf"
+version: "2010-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20100513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20100513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.169.4
 
-vom 13. Mai 2009 (Stand am 25. Mai 2009)
+vom 13. Mai 2009 (Stand am 13. Mai 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -147,8 +147,7 @@ Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jed
 
 b.
 
-Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von
-normalen Verwaltungshandlungen von Finanzinstituten;
+Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
 c.
 
@@ -220,21 +219,115 @@ Diese Verordnung tritt am 25. Mai 2009 in Kraft.
 
 4
 
+946.231.169.4
+
 Massnahmen gegenüber Somalia
 
-946.231.169.4
-Anhang
+Anhang5
 (Art. 1 Abs. 3, 2 Abs. 1 und 4 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen, gegen
 die sich die Massnahmen nach den Artikeln 1, 2 und 4 richten
-Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomitee
-des UNO-Sicherheitsrates noch keine Namensliste veröffentlicht hat.
+Abkürzungen
+DOB («Date of birth»)
+Geboren am: Geburtsdatum, inkl. allfälliger anderer Daten
+alt DOB: alternatives Geburtsdatum
+POB («Place of birth»)
+Ort: Geburtsort, inkl. allfälliger anderer Orte
+a.k.a. (a.k.a. = «also known as»)
+Deckname: Alias (auch bekannt als)
+Nationality
+Nationalität: Bezeichnet die Staatsangehörigkeit/Nationalität
+alt. Nationality: alternative Nationalität
+Citizen
+Staatsangehöriger
+Passport no.
+Pass Nr.: Passnummer(n)
+ID Card no.
+Nationale Identifikationsnummer: z.B. Nummer für Identitätskarte,
+Nummer für Sozialversicherungsausweis usw.
+Place of issue
+Ausstellungsort
+Date of issue
+Ausstellungsdatum
+Location
+Adresse: Bezeichnet den/die ständigen oder vorübergehenden (legalen oder illegalen) Wohnort(e) der betroffenen Person
+alt. Location: alternative Adresse
+5
+
+Fassung gemäss Ziff. I der V des EVD vom 7. Mai 2010, in Kraft seit 13. Mai 2010
+(AS 2010 2059).
 
 5
 
 946.231.169.4
 
+Aussenhandel
+
+A. Liste der natürlichen Personen (8 Namen)
+Yasin Ali Baynah
+a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
+Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
+Yasin; a.k.a.: BEENAH, Yassin; a.k.a.: BEENAX, Yasin; a.k.a.: BEENAX, Yassin; a.k.a.: BENAH, Yasin; a.k.a.: BENAH, Yassin; a.k.a.: BENAX, Yassin;
+a.k.a.: BEYNAH, Yasin; a.k.a.: BINAH, Yassin; a.k.a.: CALI, Yasiin Baynax;
+DOB: circa 1966; Nationality: Somali; alt. Nationality: Swedish; Location: Rinkeby, Stockholm, Sweden; Mogadishu, Somalia
+Hassan Dahir Aweys
+a.k.a.: ALI, Sheikh Hassan Dahir Aweys; a.k.a.: AWES, Hassan Dahir; a.k.a.:
+AWES, Shaykh Hassan Dahir; a.k.a.: AWEYES, Hassen Dahir; a.k.a.: AWEYS,
+Ahmed Dahir; a.k.a.: AWEYS, Sheikh; a.k.a.: AWEYS, Sheikh Hassan Dahir;
+a.k.a.: DAHIR, Aweys Hassan; a.k.a.: IBRAHIM, Mohammed Hassan; a.k.a.:
+OAIS, Hassan Tahir; a.k.a.: UWAYS, Hassan Tahir; a.k.a.: «HASSAN, Sheikh»;
+DOB: 1935; Citizen: Somali; Nationality: Somali; Location: Somalia, Eritrea;
+Hassan Abdullah Hersi Al-Turki
+a.k.a.: AL-TURKI, Hassan; a.k.a.: TURKI, Hassan; a.k.a.: TURKI, Hassan Abdillahi Hersi; a.k.a.: TURKI, Sheikh Hassan; a.k.a.: XIRSI, Xasan Cabdilaahi; a.k.a.:
+XIRSI, Xasan Cabdulle; DOB: circa 1944; POB: Ogaden Region, Ethiopia; Nationality: Somali; Location: Somalia
+Ahmed Abdi aw-Mohamed
+a.k.a.: ABU ZUBEYR, Muktar Abdirahman; a.k.a.: ABUZUBAIR, Muktar Abdulrahim; a.k.a.: AW MOHAMMED, Ahmed Abdi; a.k.a.: AW-MOHAMUD, Ahmed
+Abdi; a.k.a.: «GODANE»; a.k.a.: «GODANI»; a.k.a.: «MUKHTAR, Shaykh»;
+a.k.a.: «ZUBEYR, Abu»; DOB: 10 July 1977; POB: Hargeysa, Somalia; Nationality: Somali
+Fuad Mohamed Khalaf
+aka.: Fuad Mohamed Khalif; aka.: Fuad Mohamed Qalaf; aka.: Fuad Mohammed
+Kalaf; aka.: Fuad Mohamed Kalaf; aka.: Fuad Mohammed Khalif; aka.: Fuad
+Khalaf; aka: Fuad Shongale; aka.: Fuad Shongole; aka.: Fuad Shangole; aka.:
+Fuad Songale; aka.: Fouad Shongale; aka.: Fuad Muhammad Khalaf Shongole;
+Nationality: Somali; alt. Nationality: Swedish; Location: Mogadishu, Somalia;
+alt. Location: Somalia
+Bashir Mohamed Mahamoud
+aka.: Bashir Mohamed Mahmoud; aka.: Bashir Mahmud Mohammed; aka.: Bashir
+Mohamed Mohamud; aka.: Bashir Mohamed Mohamoud; aka.: Bashir Yare; aka.:
+Bashir Qorgab; aka.: Gure Gap; aka.: «Abu Muscab»; aka.: «Qorgab»; DOB: circa
+1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia
+Mohamed Sa’id
+aka.: «Atom»; aka.: Mohamed Sa’id Atom; aka.: Mohamed Siad Atom; DOB:
+circa 1966; POB: Galgala, Somalia; Location: Galgala, Somalia; alt. Location:
+Badhan, Somalia
+
 6
+
+Massnahmen gegenüber Somalia
+
+946.231.169.4
+
+Fares Mohammed Mana’a
+aka.: Faris Mana’a; aka.: Fares Mohammed Manaa; DOB: February 8, 1965; POB:
+Sadah, Yemen; Passport No.: 00514146; Place of Issue: Sanaa, Yemen; ID Card
+No.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: January 7, 1996
+
+B. Liste der Unternehmen und Organisationen (1 Name)
+AL-SHABAAB
+aka.: AL-SHABAB; aka.: SHABAAB; aka.: THE YOUTH; aka.: MUJAHIDIN
+AL-SHABAAB MOVEMENT; aka.: MUJAHIDEEN YOUTH MOVEMENT;
+aka.: MUJAHIDIN YOUTH MOVEMENT; aka.: MYM; aka.: HARAKAT
+SHABAB AL-MUJAHIDIN; aka.: HIZBUL SHABAAB; aka.: HISB’UL
+SHABAAB; aka.: AL-SHABAAB AL-ISLAMIYA; aka.: YOUTH WING; aka.:
+AL-SHABAAB AL-ISLAAM; aka.: AL-SHABAAB AL-JIHAAD; aka: THE
+UNITY OF ISLAMIC YOUTH; aka.: HARAKAT AL-SHABAAB ALMUJAAHIDIIN; aka.: HARAKATUL SHABAAB AL MUJAAHIDIIN; aka.:
+MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia
+
+7
+
+946.231.169.4
+
+8
 
 Aussenhandel
