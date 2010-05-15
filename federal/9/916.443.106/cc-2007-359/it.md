@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2010-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100424-it-pdf-a.pdf"
+version: "2010-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20100516/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20100516-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 24 aprile 2010)
+del 16 maggio 2007 (Stato 16 maggio 2010)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -205,8 +205,7 @@ Testo normativo comunitario
 carni fresche di animali
 dell’ordine artiodattili e
 proboscidati e della famiglia
-equidae; preparazioni a base
-di tali carni
+equidae; api e bombi
 
 Decisione 79/542/CEE del Consiglio, del 21 dicembre 1976,
 recante l’elenco dei paesi terzi da cui gli Stati membri
@@ -246,12 +245,12 @@ Aggiornato dai n. I delle O del DFE del 19 dic. 2007 (RU 2008 83), del 10 mar. 2
 30 giu. 2008 (RU 2008 3171), del 6 ago. 2006 (RU 2008 3849), del 26 ago. 2008
 (RU 2008 4039), del 21 ott. 2008 (RU 2008 4795), del 13 gen. 2009 (RU 2009 161), del
 23 feb. 2009 (RU 2009 875), del 6 mar. 2009 (RU 2009 1031), del 31 mar. 2009
-(RU 2009 1279), del 17 apr. 2009 (RU 2009 1615), del 6 lug. 2009 (RU 2009 3533), del
-10 set. 2009 (RU 2009 4767), del 7 ott. 2009 (RU 2009 5193), del 20 ott. 2009
-(RU 2009 5271), del 5 nov. 2009 (RU 2009 5659), del 18 nov. 2009 (RU 2009 6095,
-2010 797), dell’11 dic. 2009 (RU 2009 6851), del 10 dic. 2009 (RU 2009 6853),
-del 21 dic. 2009 (RU 2009 7095), del 16 feb. 2010 (RU 2010 671), del 30 mar. 2010
-(RU 2010 1441) e del 22 apr. 2010, in vigore dal 24 apr. 2010 (RU 2010 1683).
+(RU 2009 1279), del 17 apr. 2009 (RU 2009 1615), del 6 lug. 2009 (RU 2009 3533),
+del 7 ott. 2009 (RU 2009 5193), del 20 ott. 2009 (RU 2009 5271), del 5 nov. 2009
+(RU 2009 5659), del 18 nov. 2009 (RU 2009 6095), dell’11 dic. 2009 (RU 2009 6851),
+del 10 dic. 2009 (RU 2009 6853), del 21 dic. 2009 (RU 2009 7095), del 16 feb. 2010
+(RU 2010 671), del 30 mar. 2010 (RU 2010 1441) del 22 apr. 2010 (RU 2010 1683) e
+del 3 mag. 2010, in vigore dal 16 mag. 2010 (RU 2010 1875).
 
 916.443.106
 
@@ -351,13 +350,11 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria
 (GU L 226 del 23.8.2008, pag. 1)
-modificato in ultimo dal regolamento (UE) n. 254/2010 della
-Commissione, del 10 marzo 2010, che approva un programma
-di controllo della salmonella nel pollame in alcuni paesi terzi,
-conformemente al regolamento (CE) n. 2160/2003 del Parlamento europeo e del Consiglio, e modifica l’allegato I del
-regolamento (CE) n. 798/2008 in merito alla qualifica relativa
-alla lotta contro la salmonella di alcuni paesi terzi
-(GU L 80 del 26.3.2010, pag. 1)
+modificato in ultimo dal regolamento (UE) n. 332/2010 della
+Commissione, del 22 aprile 2010, che modifica l'allegato I del
+regolamento (CE) n. 798/2008 per quanto riguarda la voce
+Israele nell'elenco di paesi terzi, loro territori, zone o compartimenti
+(GU L 102 del 23.4.2010, pag. 10)
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
@@ -631,22 +628,18 @@ loro prodotti nonché animali
 acquatici ornamentali
 
 Regolamento (CE) n. 1251/2008 della Commissione, del
-12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e l’importazione
-nella Comunità di animali d’acquacoltura e i relativi prodotti e
-che stabilisce un elenco di specie vettrici
+12 dicembre 2008, recante modalità di esecuzione della direttiva 2006/88/CE per quanto riguarda le condizioni e le certificazioni necessarie per l’immissione sul mercato e
+l’importazione nella Comunità di animali d’acquacoltura e i
+relativi prodotti e che stabilisce un elenco di specie vettrici
 (GU L 337 del 16.12.2008, pag. 41)
-modificato dal regolamento (CE) n. 719/2009 della
-Commissione, del 6 agosto 2009, che modifica il regolamento
-(CE) n. 1251/2008 relativamente all’elenco dei paesi terzi e dei
-territori da cui sono autorizzate le importazioni di crostacei e
-animali acquatici ornamentali nella Comunità
-(GU L 205 del 7.8.2009, pag. 10)
-Decisione 2008/946/CE della Commissione, del
-12 dicembre 2008, recante modalità di applicazione della
-direttiva 2006/88/CE del Consiglio per quanto riguarda le
-prescrizioni in materia di quarantena degli animali
-d’acquacoltura
-(GU L 337 del 16.12.2008, pag. 94)
+modificato in ultimo dal regolamento (UE) n. 346/2010 della
+Commissione, del 15 aprile 2010, che modifica il regolamento
+(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
+all'immissione sul mercato e all'importazione di partite di
+animali di acquacoltura destinati agli Stati membri, o parti
+degli stessi, che applicano misure nazionali approvate dalla
+decisione 2010/221/UE
+(GU L 104 del 24.4.2010, pag. 1)
 
 10
 
@@ -658,6 +651,12 @@ Categoria
 
 Testo normativo comunitario
 
+Decisione 2008/946/CE della Commissione, del
+12 dicembre 2008, recante modalità di applicazione della
+direttiva 2006/88/CE del Consiglio per quanto riguarda le
+prescrizioni in materia di quarantena degli animali
+d’acquacoltura
+(GU L 337 del 16.12.2008, pag. 94)
 Decisione 2004/432/CE della Commissione, del
 29 aprile 2004, relativa all’approvazione dei piani di
 sorveglianza dei residui presentati da paesi terzi
@@ -708,6 +707,16 @@ gruppi di prelievo e di produzione di embrioni riconosciuti ai
 fini dell’importazione di embrioni di bovini nella Comunità
 (GU L 315 del 2.12.2009, pag. 22)
 
+11
+
+916.443.106
+
+Agricoltura
+
+Categoria
+
+Testo normativo comunitario
+
 2. sperma equino
 
 Decisione 2004/616/CE della Commissione, del
@@ -715,17 +724,6 @@ Decisione 2004/616/CE della Commissione, del
 dello sperma riconosciuti per l’importazione di sperma equino
 in provenienza da paesi terzi
 (GU L 278 del 27.08.2004, pag. 64)
-
-11
-
-916.443.106
-
-Categoria
-
-Agricoltura
-
-Testo normativo comunitario
-
 modificato in ultimo dal Regolamento (CE) n. 1792/2006
 della Commissione, del 23 ottobre 2006, che adegua un certo
 numero di regolamenti e decisioni in materia di libera circolazione delle merci, libera circolazione delle persone, politica di
@@ -734,6 +732,7 @@ pesca, politica dei trasporti, fiscalità, statistiche, politica sociale
 e occupazione, ambiente, unione doganale e relazioni esterne,
 a motivo dell’adesione della Bulgaria e della Romania
 (GU L 362 del 20.12.2006, pag. 1)
+
 3. ...
 4. gelatine
 
@@ -977,7 +976,7 @@ Testo normativo comunitario
 (senza equidae) e proboscidati, carni fresche di animali
 dell’ordine artiodattili e
 proboscidati e della famiglia
-equidae
+equidae; api e bombi
 
 Direttiva 2004/68/CE del Consiglio, del 26 aprile 2004, che
 stabilisce norme di polizia sanitaria per le importazioni e il
@@ -1158,10 +1157,6 @@ esenti da organismi patogeni
 specifici; carni, carni macinate e carni separate meccanicamente di pollame, ratiti e
 selvaggina da penna selvatica; uova e ovoprodotti
 
-9. a 12. ...
-
-18
-
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
 loro territori, zone o compartimenti da cui sono consentiti le
@@ -1169,18 +1164,20 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria
 (GU L 226 del 23.8.2008, pag. 1)
-modificato in ultimo dal regolamento (UE) n. 254/2010 della
-Commissione, del 10 marzo 2010, che approva un programma
-di controllo della salmonella nel pollame in alcuni paesi terzi,
-conformemente al regolamento (CE) n. 2160/2003 del Parlamento europeo e del Consiglio, e modifica l’allegato I del
-regolamento (CE) n. 798/2008 in merito alla qualifica relativa
-alla lotta contro la salmonella di alcuni paesi terzi
-(GU L 80 del 26.3.2010, pag. 1)
+modificato in ultimo dal regolamento (UE) n. 332/2010 della
+Commissione, del 22 aprile 2010, che modifica l'allegato I del
+regolamento (CE) n. 798/2008 per quanto riguarda la voce
+Israele nell'elenco di paesi terzi, loro territori, zone o compartimenti
+(GU L 102 del 23.4.2010, pag. 10)
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
 Croazia e Svizzera
 (GU L 166 del 27.6.2009, pag. 74)
+
+9. a 12. ...
+
+18
 
 916.443.106
 
@@ -1525,12 +1522,14 @@ certificazioni necessarie per l’immissione sul mercato e
 l’importazione nella Comunità di animali d’acquacoltura e i
 relativi prodotti e che stabilisce un elenco di specie vettrici
 (GU L 337 del 16.12.2008, pag. 41)
-modificato dal regolamento (CE) n. 719/2009 della
-Commissione, del 6 agosto 2009, che modifica il regolamento
-(CE) n. 1251/2008 relativamente all’elenco dei paesi terzi e dei
-territori da cui sono autorizzate le importazioni di crostacei e
-animali acquatici ornamentali nella Comunità
-(GU L 205 del 7.8.2009, pag. 10)
+modificato in ultimo dal regolamento (UE) n. 346/2010 della
+Commissione, del 15 aprile 2010, che modifica il regolamento
+(CE) n. 1251/2008 per quanto riguarda le prescrizioni relative
+all'immissione sul mercato e all'importazione di partite di
+animali di acquacoltura destinati agli Stati membri, o parti
+degli stessi, che applicano misure nazionali approvate dalla
+decisione 2010/221/UE
+(GU L 104 del 24.4.2010, pag. 1)
 
 23
 
