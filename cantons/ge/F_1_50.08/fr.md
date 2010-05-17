@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "F 1 50.08"
-title: "Règlement relatif aux établissements ouverts ou fermés d'exécution des peines et des sanctions disciplinaires"
+title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2007-07-31"
-source: "https://www.lexfind.ch/tolv/172359/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172360/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
 
 Règlement relatif aux établissements ouverts ou
-fermés d'exécution des peines et des sanctions
+fermés d’exécution des peines et des sanctions
 disciplinaires
 (REPSD)
 
@@ -20,7 +20,7 @@ Tableau historique
 du 25 juillet 2007
 (Entrée en vigueur : 31 juillet 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 74 à 86, 91, 92, 372, 377, 378, 380 et 388, alinéa 3, du code pénal suisse, du 21 décembre 1937;
 vu les articles 3, 34b, 60a, 190 à 192 et 215, alinéa 3, du code pénal militaire, du 13 juin 1927;
 vu les articles 1, 4, 15, 19 et 20 de l'ordonnance relative au code pénal et au code pénal militaire, du 19 septembre 2006;
@@ -172,7 +172,7 @@ Chapitre III Hygiène corporelle et nourriture
 Art. 20 Hygiène
 Les personnes détenues observent une hygiène corporelle appropriée. L'établissement y pourvoit de manière adéquate.
 Art. 21 Promenade et exercices physiques
-1 Les personnes détenues dans les établissements de Riant-Parc, Villars, Favra et la Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d'au moins une
+1 Les personnes détenues dans les établissements de Riant-Parc, Villars, Favra et la Brenaz qui exécutent leur peine sous la forme de l'exécution ordinaire bénéficient d’au moins une
 heure de promenade par jour dans les cours réservées à cet usage.
 2 Dans les limites déterminées, elles peuvent se livrer à des exercices physiques.
 Art. 22 Repas
@@ -200,7 +200,7 @@ droit fédéral, ceux-ci sont pris en charge par le service placeur.
 Chapitre V Assistance spirituelle et sociale
 Art. 26 Assistance spirituelle
 1 Toute personne détenue peut, sur demande, s'entretenir avec un ministre de sa religion ou de sa pensée philosophique, librement et sans témoin. L'interlocuteur retenu doit être
-agréé par le chef du département des institutions.
+agréé par le chef du département de la sécurité, de la police et de l’environnement(1) (ci-après : département).
 2 Dans la mesure du possible, elle est autorisée à assister aux offices religieux de sa confession, selon l'horaire fixé par le directeur de l'établissement.
 Art. 27 Assistance sociale
 1 La personne détenue peut solliciter l'aide d'un assistant social.
@@ -261,7 +261,7 @@ Art. 40 Prix de pension et participation de la personne condamnée aux frais d'e
 Le prix de pension et la participation de la personne condamnée aux frais d'exécution sont fixés par les normes concordataires.
 
 Chapitre IX Activités professionnelles, culturelles ou sportives
-Art. 41 Activités diverses - plan d'exécution de la sanction pénale
+Art. 41 Activités diverses – plan d'exécution de la sanction pénale
 1 Le directeur de l'établissement peut organiser des activités professionnelles, culturelles ou sportives avec l'accord du service.
 2 Les personnes détenues ont la faculté de participer, à l'extérieur, à des activités semblables, dans un cadre adapté et reconnu par l'établissement. Celles-ci peuvent faire l'objet, en
 tout temps, d'un contrôle par le directeur de l'établissement ou le personnel.
@@ -364,10 +364,17 @@ F 1 50.08
 R relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions
 disciplinaires
 
-Modification : néant
-
 Date d'adoption
-25.07.2007
 
 Entrée en vigueur
+
+25.07.2007
+
 31.07.2007
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (26/1)
