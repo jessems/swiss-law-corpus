@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.12"
 title: "Règlement sur les produits thérapeutiques"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/178683/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178684/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31730"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000 (ci-après : la loi fédérale); (1)
 vu l'ordonnance sur les autorisations dans le domaine des médicaments, du 17 octobre 2001; (1)
 vu l'ordonnance sur les médicaments, du 17 octobre 2001; (1)
@@ -28,9 +28,9 @@ arrête :
 
 Chapitre I(1) Dispositions générales
 Art. 1 Autorité compétente
-Le département de l'économie et de la santé (ci-après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la loi fédérale et les
-ordonnances y relatives. Les compétences du vétérinaire cantonal relatives à l'ordonnance sur les médicaments vétérinaires, du 18 août 2004, hormis dans les commerces de détail
-dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
+Le département des affaires régionales, de l'économie et de la santé (2) (ci‑après : département), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'application de la
+loi fédérale et les ordonnances y relatives. Les compétences du vétérinaire cantonal relatives à l'ordonnance sur les médicaments vétérinaires, du 18 août 2004, hormis dans les
+commerces de détail dont l'assortiment médicamenteux n'est pas majoritairement constitué de médicaments vétérinaires, sont réservées.(1)
 Art. 1A (1) Assurance de qualité
 Les personnes ayant des activités avec des produits thérapeutiques doivent mettre en place les mesures adéquates pour assurer la qualité de leurs prestations. Le cas échéant, des
 procédures doivent être créées et les activités documentées.
@@ -180,10 +180,6 @@ K 4 05.12
 
 R sur les produits thérapeutiques
 
-Modifications :
-1. n. : 1A, 1B, 1C, chap. VA, 12A, 12B, 12C, 12D, 12E, 12F, 15A, 18A, 20/2;
-n.t. : cons., chap. I, 1 phr. 2, 17/4
-
 Date d'adoption
 
 Entrée en vigueur
@@ -195,3 +191,12 @@ Entrée en vigueur
 26.08.2009
 
 03.09.2009
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n. : 1A, 1B, 1C, chap. VA, 12A, 12B, 12C, 12D, 12E, 12F, 15A, 18A, 20/2;
+n.t. : cons., chap. I, 1 phr. 2, 17/4
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
