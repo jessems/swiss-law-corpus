@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "L 4 30.04"
 title: "Règlement relatif au fonds cantonal d'art contemporain"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177118/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31571"
 format: "pdf"
 ---
 
 Règlement relatif au fonds cantonal d'art
 contemporain
-(RFAC)
+(RFCAC)
 
 L 4 30.04
 
@@ -26,7 +26,7 @@ vu la loi concernant les membres des commissions officielles, du 24 septembre 19
 vu le règlement sur l'organisation de l'administration cantonale, du 3 décembre 2001,
 arrête :
 Art. 1 Buts
-Le service du fonds cantonal d'art contemporain (ci-après : le service) a pour mission de :
+Le service du fonds cantonal d'art contemporain (ci-après : service) a pour mission de :
 a) promouvoir et soutenir la création actuelle dans les domaines des arts visuels et appliqués dans le canton de Genève et sa région;
 b) contribuer à la qualité artistique des édifices et espaces publics ainsi qu'à la mise en valeur des sites et paysages;
 c) enrichir le patrimoine artistique de l'Etat dans les domaines précités;
@@ -36,13 +36,13 @@ Art. 2 Financement
 précède l'année d'établissement du budget; le montant de l'attribution est plafonné à 1 000 000 F.
 2 Le service gère les crédits alloués pour les activités décrites à l'article 3 relevant du compte de fonctionnement et du compte des investissements, conformément aux dispositions de
 la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
-3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du secrétariat général du département de l'instruction publique (ci-après : le
-département).(1)
+3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du secrétariat général du département de l'instruction publique, de la culture et du
+sport(2) (ci-après : département).
 Art. 3 Utilisation des crédits alloués
 1 Les crédits alloués au service sont destinés à l'accomplissement des buts décrits à l'article 1.
 2 Ils sont notamment utilisés pour :
 a) effectuer des commandes d'œuvres conçues en rapport aux édifices et espaces publics, aux sites et paysages;
-b) acquérir des œuvres mobiles afin d'enrichir la collection d'art visuel de l'Etat (ci-après : le Fonds cantonal d'art contemporain);
+b) acquérir des œuvres mobiles afin d'enrichir la collection d'art visuel de l'Etat (ci-après : Fonds cantonal d'art contemporain);
 c) accorder des subventions destinées à encourager la commande publique par les communes comme prévu à l'article 8;
 d) accorder des subsides et aides diverses à la production artistique ou des bourses de résidences d'artistes;
 e) diffuser les œuvres du Fonds cantonal d'art contemporain dans les édifices et espaces publics, dans ceux des institutions et établissements de droit public liés à l'Etat ainsi que
@@ -109,8 +109,11 @@ Entrée en vigueur
 01.01.2006
 
 30.05.2006
+18.05.2010
 
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 7)
+2. n.t. : rectification selon 7C/1, B 2 05 (2/3)
