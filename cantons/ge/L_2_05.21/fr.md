@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d’épuration et d’écoulement des eaux"
 lang: "fr"
-version: "2009-04-16"
-source: "https://www.lexfind.ch/tolv/174757/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 20 octobre 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 89, 90, 91 et 155, lettres d et g, de la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-1 Le département du territoire (13) (ci-après : département) est l’autorité compétente chargée de l’application du présent règlement. (2)
+1 Le département de l’intérieur et de la mobilité (16) (ci-après : département) est l’autorité compétente chargée de l’application du présent règlement. (2)
 2 Il statue sur toute contestation relative à la taxe annuelle d’épuration ou à la taxe d’écoulement.
 
 Chapitre II Taxe annuelle d’épuration
@@ -92,8 +92,8 @@ h) pour les installations sportives et les W.-C. publics, 140 F par utilisateur.
 Art. 10 Taxe d’écoulement pour les constructions ne comportant pas d’eaux usées
 Pour ces constructions, la taxe d’écoulement est fixée comme suit :
 a) pour les hangars, dépôts ou autres, 10 F par m 2 de surface construite;
-
 b) pour les parkings excédant 5 places, 10 F par m 2 de surface construite. La surface prise en considération est définie par l’aire de projection de la construction. Un abattement
+
 du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département des constructions et des
 technologies de l’information, au prorata de la surface concernée;
 c) pour les serres, 10 F par m 2 de surface construite. Un abattement du montant de la taxe est accordé pour les serres équipées d’une installation de rétention des eaux
@@ -141,6 +141,7 @@ Entrée en vigueur
 30.05.2006
 08.11.2006
 08.04.2009
+18.05.2010
 
 01.01.1994
 21.04.1994
@@ -157,6 +158,7 @@ Entrée en vigueur
 30.05.2006
 01.01.2007
 16.04.2009
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (1/1, 10/b)
@@ -174,3 +176,4 @@ Modifications :
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
 14. n.t. : 2/1
 15. n.t. : 3/1d
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
