@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.20"
 title: "Règlement concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département de la solidarité et de l'emploi et du département des affaires régionales, de l'économie et de la santé"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177677/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31626"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Règlement concernant l’élection de divers
 représentants au sein de conseils et
 commissions dépendant du département de la
 solidarité et de l'emploi et du département des
-affaires régionales, de l'économie et de la santé(2)
+affaires régionales, de l'économie et de la santé(4)
 (RERCC)
 
 K 2 05.20
@@ -30,7 +30,7 @@ vu la loi sur les établissements publics socio-éducatifs pour personnes handic
 vu la loi sur les établissements publics médicaux, du 19 septembre 1980;
 vu la loi concernant la maison de retraite du Petit-Saconnex, du 17 septembre 1993;
 vu la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; (1)
-vu la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997; (1)
+(3)
 vu la loi sur l'intégration des personnes handicapées, du 16 mai 2003; (1)
 vu la loi sur les centres d'action sociale et de santé, du 21 septembre 2001; (1)
 vu le règlement d'application de la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires urgents, du 13 juin 2001; (1)
@@ -84,8 +84,8 @@ Intitulé
 
 K 2 05.20
 
-R concernant l’élection de divers représentants au sein de conseils et commissions dépendant du
-département de la solidarité et de l'emploi et du département de l'économie et de la santé
+R concernant l’élection de divers représentants au sein de conseils et commissions dépendant du département
+de la solidarité et de l'emploi et du département des affaires régionales, de l'économie et de la santé
 
 Date
 d'adoption
@@ -93,20 +93,18 @@ d'adoption
 Entrée en
 vigueur
 
-22.12.1993
-
-30.12.1993
-
-23.11.2005
-
-01.12.2005
-
-30.05.2006
-
-30.05.2006
+22.12.1993 30.12.1993
 
 Modifications :
 1. n. : 7°-13°cons., 1f-l;
 n.t. : 4, 5, 8;
 a. : 1e (d. : 1f >> 1e)
 2. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 5, 8)
+3. a. : 8°cons.
+4. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement)
+
+23.11.2005 01.12.2005
+
+30.05.2006 30.05.2006
+16.03.2010 01.04.2010
+18.05.2010 18.05.2010
