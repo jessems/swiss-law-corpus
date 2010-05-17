@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/169557/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
@@ -19,17 +19,17 @@ Tableau historique
 du 26 janvier 1994
 (Entrée en vigueur : 12 février 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département du territoire(5)
-Le département du territoire (5), soit pour lui la direction générale de l’agriculture (7) (ci-après : direction générale (7)), est désigné en qualité d’autorité cantonale de surveillance, pour
-l’application de la législation sur le droit foncier rural.
+Art. 1 Département de l’intérieur et de la mobilité (8)
+Le département de l’intérieur et de la mobilité (8), soit pour lui la direction générale de l’agriculture (7) (ci-après : la direction générale (7)), est désigné en qualité d’autorité cantonale de
+surveillance, pour l’application de la législation sur le droit foncier rural.
 Art. 2 Commission foncière agricole
-1 La commission foncière agricole (ci-après : commission) est composée de :
 Composition
 
+1 La commission foncière agricole (ci-après : la commission) est composée de :
 a) 3 représentants d’AgriGenève;(4)
 b) 1 représentant de la chambre des notaires;
 c) 1 représentant de la chambre genevoise immobilière;
@@ -44,7 +44,7 @@ Chapitre II Procédure
 Section 1 Partage matériel des entreprises agricoles et morcellement des immeubles agricoles
 Art. 3 Compétences du géomètre
 1 Le géomètre requiert l’autorisation de procéder à une mutation cadastrale, pour les immeubles situés en zone agricole, ainsi que pour ceux qui font l’objet d’une mention au sens de
-l’article 86, alinéa 1, lettre a, de la loi fédérale sur le droit foncier rural, du 4 octobre 1991 (ci-après : loi fédérale).
+l’article 86, alinéa 1, lettre a, de la loi fédérale sur le droit foncier rural, du 4 octobre 1991 (ci-après : la loi fédérale).
 2 Les tableaux de mutation sont déposés auprès de la direction générale (7). Les dossiers relevant de la compétence de la commission sont transmis à cette dernière.
 3 Le géomètre indique la zone dans laquelle l’immeuble concerné est situé.
 4 En cas de doute, il requiert la délivrance de l’attestation nécessaire auprès de la direction générale de l'aménagement du territoire (7).
@@ -136,17 +136,20 @@ Entrée en vigueur
 14.03.1994
 11.10.1995
 29.11.1995
-06.12.200447
-30.05.200652
-53
-30.04.200861
-11.11.200863
+06.12.2004
+30.05.2006
+30.04.2008
+11.11.2008
+18.05.2010
 
 24.03.1994
 17.10.1995
 21.09.1996
 01.01.2005
 30.05.2006
+08.05.2008
+11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 2/2
@@ -156,6 +159,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
 6. n.t. : 2/2
 7. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4, 3/2, 3/4, 4, 5/4, 7, 9/1, 10/3)
-
-08.05.2008
-11.11.2008
+8. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1)
