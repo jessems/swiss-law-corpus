@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2009-11-03"
-source: "https://www.lexfind.ch/tolv/170061/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30906"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ c) d'établir et de délivrer les certificats de séjour, de domicile et profess
 d) de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
 e) d'établir et de délivrer les attestations de résidence.
 Art. 4 Office cantonal de la population
-1 Le département des institutions, par l'office cantonal de la population, est l'autorité supérieure de surveillance.
+1 Le département de la sécurité, de la police et de l’environnement (2), par l'office cantonal de la population, est l'autorité supérieure de surveillance.
 2 L'office agit par voie de directives et d'instructions particulières.
 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes.
 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
@@ -67,7 +67,7 @@ But particulier
 4 Par but particulier assigné au séjour, il faut notamment entendre les études, les stages de formation, l'apprentissage ou le placement au pair dans une famille.
 Salariés domiciliés dans un autre canton ou à l'étranger
 
-Sont réputés salariés domiciliés dans un autre canton ou à l'étranger les salariés journaliers et ceux ne logeant que de façon temporaire dans le canton.
+5 Sont réputés salariés domiciliés dans un autre canton ou à l'étranger les salariés journaliers et ceux ne logeant que de façon temporaire dans le canton.
 Art. 7 Pièces justificatives
 1 Les personnes qui prennent domicile dans le canton doivent présenter tout document de l'état civil, tel que l'acte d'origine, le certificat individuel d'état civil ou le certificat de famille,
 attestant de leur situation personnelle ou familiale.
@@ -90,7 +90,7 @@ Art. 11 Avis obligatoire
 1 Les titulaires d'un certificat doivent communiquer aux communes ou à l'office tout changement survenant dans leur état personnel, tel que mariage, divorce, veuvage, naissance,
 changement de nom.
 2 En outre, les communes ou l'office doivent être avisés de tout changement d'adresse.
-3 Les communications doivent parvenir aux communes ou à l'office dans les 14 jours qui suivent la modification intervenue. (1)
+3 Les communications doivent parvenir aux communes ou à l’office dans les 14 jours qui suivent la modification intervenue. (1)
 Art. 12 Dispositions pénales
 1 Est passible d'une amende de 1 000 F au plus :
 a) celui qui séjourne dans le canton sans s'être annoncé alors qu'il avait l'obligation de le faire;
@@ -98,7 +98,7 @@ b) celui qui refuse de fournir aux communes ou à l'office les renseignements ut
 c) celui qui omet de demander le renouvellement de son certificat de séjour, alors qu'il avait l'obligation de le faire;
 d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
-2 Le département des institutions prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+2 Le département de la sécurité, de la police et de l’environnement (2) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
 
 Art. 13 Dispositions d'exécution et émoluments
@@ -128,8 +128,11 @@ Entrée en vigueur
 01.09.2009
 
 03.04.2009
+18.05.2010
 
 03.11.2009
+18.05.2010
 
 Modifications :
-1. n.t. : 1/2, 2 6/3, 11/3
+1. n.t. : 1/2, 2, 6/3, 11/3
+2. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2)
