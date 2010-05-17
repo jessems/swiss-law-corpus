@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "I 2 03.04"
-title: "Règlement concernant l'installation, l'exploitation et le contrôle des appareils automatiques"
+title: "Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/170712/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
 
-Règlement concernant l'installation, l'exploitation
+Règlement concernant l’installation, l'exploitation
 et le contrôle des appareils automatiques(12)
 (RIECA)
 
@@ -19,21 +19,21 @@ Tableau historique
 du 1 er juillet 1958
 (Entrée en vigueur : 13 juillet 1958)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923;
 vu la loi sur les constructions et les installations diverses, du 14 avril 1988;
-vu la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, (11)
+vu la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, (11)
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation de construire
-1 Lorsque l'installation d'un appareil nécessite la transformation ou la création d'un local ou d'un emplacement, l'autorisation du département des constructions et des technologies de
+1 Lorsque l’installation d’un appareil nécessite la transformation ou la création d’un local ou d’un emplacement, l’autorisation du département des constructions et des technologies de
 l'information(10) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 (12) Autorisation d'exploitation et obligation d'annonce
 1 L'installation et l'exploitation de tout appareil automatique placé dans un établissement public ou dans un lieu accessible au public sont assujettis à l'obtention préalable d'une patente
-établie par le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service), au nom de l'exploitant. La patente mentionne le genre d'appareil
-autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
+établie par le département des affaires régionales, de l'économie et de la santé(13), soit pour lui le service du commerce (ci-après : service), au nom de l'exploitant. La patente
+mentionne le genre d'appareil autorisé, ainsi que le nom de l'établissement ou du lieu où il est placé.
 2 Lorsqu'il s'agit d'appareils distributeurs de denrées alimentaires, l'exploitant est tenu également d'annoncer son activité au chimiste cantonal.
 Art. 3 (11) Vente interdite
 La vente de viande ou de poisson frais ou de denrées alimentaires qui en contiennent, la vente de boissons contenant de l'alcool ainsi que la vente de médicaments sont interdites.
@@ -42,7 +42,7 @@ Les appareils doivent être maintenus propres et constamment en bon état.
 Art. 5 Police des denrées alimentaires
 Les marchandises distribuées doivent être conformes aux lois et règlements relatifs à la police des denrées alimentaires.
 Art. 5A (3) Tranquillité publique
-1 L'exploitation des appareils peut être interdite lorsqu'elle trouble la tranquillité publique et le repos des habitants.
+1 L’exploitation des appareils peut être interdite lorsqu’elle trouble la tranquillité publique et le repos des habitants.
 2 Le service est compétent pour ordonner cette mesure. (12)
 Art. 6 Contrôles
 1 Les services compétents peuvent en tout temps contrôler les appareils et prélever des échantillons. (11)
@@ -57,12 +57,12 @@ Art. 7 (12) Taxes
 émolument de 50 F pour chaque opération.
 3 L'exploitant qui veut effectuer un échange de jeux entre deux établissements pour lesquels il possède déjà les patentes est dispensé de cette obligation.
 
-Chapitre II Appareils distributeurs automatiques de marchandises à l'exception des boissons et des
+Chapitre II Appareils distributeurs automatiques de marchandises à l’exception des boissons et des
 aliments liquides
 Art. 8 Exploitation sur la voie publique
-1 L'autorisation d'exploiter ces appareils sur la voie publique n'est accordée que si ceux-ci sont placés devant les locaux mêmes du commerçant qui en fait la demande.
+1 L’autorisation d’exploiter ces appareils sur la voie publique n’est accordée que si ceux-ci sont placés devant les locaux mêmes du commerçant qui en fait la demande.
 2 Chaque cas est examiné, compte tenu des exigences de la circulation.
-3 Il y a exploitation sur la voie publique lorsque l'appareil est installé sur le domaine public ou placé de telle façon que l'acheteur doit obligatoirement stationner sur la voie publique pour
+3 Il y a exploitation sur la voie publique lorsque l’appareil est installé sur le domaine public ou placé de telle façon que l’acheteur doit obligatoirement stationner sur la voie publique pour
 le faire fonctionner.
 Art. 9 Produits distribués
 Les produits distribués par les appareils exploités sur la voie publique doivent être similaires à ceux vendus par le commerçant intéressé.
@@ -70,23 +70,23 @@ Art. 10 Patente
 1 La taxe annuelle minimum est de 50 F par distributeur pour une valeur unitaire de marchandise jusqu'à 1 F. (12)
 2 Elle est augmentée de 10 F par franc ou fraction de franc supplémentaire.
 3 On entend par distributeur chaque dispositif permettant de retirer une marchandise déterminée.
-4 Lorsque plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système progressif de l'alinéa 2.
+4 Lorsque plusieurs distributeurs sont assemblés, il est perçu une taxe globale calculée selon le système progressif de l’alinéa 2.
 5 Pour les distributeurs ne contenant pas de stock, la taxe globale est calculée sur le tiers de la valeur de la marchandise exposée.
 6 La taxe annuelle ne peut toutefois pas dépasser 500 F par appareil. (8)
 
-Chapitre III Appareils distributeurs automatiques de boissons ou d'aliments liquides
+Chapitre III Appareils distributeurs automatiques de boissons ou d’aliments liquides
 Art. 11 Installation interdite
-L'installation de ces appareils est interdite sur la voie publique.
+L’installation de ces appareils est interdite sur la voie publique.
 Art. 12 Conditions pour installer
-1 L'installation de ces appareils sur le domaine privé est soumise aux conditions suivantes.
-2 La surface du local ou de l'emplacement doit être suffisante pour permettre la consommation sur place, sans empiétement ou stationnement sur la voie publique.
+1 L’installation de ces appareils sur le domaine privé est soumise aux conditions suivantes.
+2 La surface du local ou de l’emplacement doit être suffisante pour permettre la consommation sur place, sans empiétement ou stationnement sur la voie publique.
 3 Des aménagements propres à éviter une gêne pour le voisinage, notamment en raison du bruit, peuvent être exigés.
 Art. 13(7)
 Art. 14 Patente
 1 Pour chaque appareil, il est perçu une taxe annuelle minimum de 50 F par distributeur ne débitant qu'une boisson ou aliment liquide. (12)
 2 On entend par distributeur chaque dispositif qui débite une boisson ou un aliment liquide.
 3 Lorsque plusieurs distributeurs sont contenus dans le même appareil, la taxe est augmentée de 10 F par débit supplémentaire.
-4 Un supplément de 5 F est perçu pour chaque dispositif permettant d'apprêter la boisson ou l'aliment liquide au goût du consommateur.
+4 Un supplément de 5 F est perçu pour chaque dispositif permettant d’apprêter la boisson ou l’aliment liquide au goût du consommateur.
 
 Chapitre IV Dispositions pénales
 Art. 15(12) Sanctions
@@ -138,6 +138,10 @@ Entrée en vigueur
 01.12.2006
 01.12.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 2°cons.
 2. n.t. : 13/3
@@ -152,3 +156,4 @@ Modifications :
 11. n.t. : 1°-3°cons., 2, 3, 5A/2, 6/1
 12. n. : chap. V, 16;
 n.t. : intitulé du règlement, 2, 5A/2, 6/2, 7, 10/1, 14/1, 15
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1)
