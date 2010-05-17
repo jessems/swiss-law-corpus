@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "F 2 10"
-title: "Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers"
+title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2009-12-15"
-source: "https://www.lexfind.ch/tolv/175507/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ du 16 juin 1988
 (Entrée en vigueur : 15 août 1988)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : loi fédérale), et ses ordonnances d'exécution, (13)
+vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi fédérale), et ses ordonnances d'exécution, (13)
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 (3) Compétences(6)
-1 Le département des institutions (10) (ci-après : le département) est l’autorité cantonale de police des étrangers.
+1 Le département de la sécurité, de la police et de l’environnement (16) (ci‑après : département) est l’autorité cantonale de police des étrangers.
 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre
 autorité (art. 97 et 98 de la loi fédérale). (13)
 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
@@ -169,8 +169,8 @@ conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
 Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
 Art. 12D(11) Compétences
-1 Le département des institutions et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par
-l'article 120 de la loi fédérale et ses ordonnances d'exécution. (13)
+1 Le département (16) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la
+loi fédérale et ses ordonnances d'exécution.(13)
 2 (13)
 
 3 Ils peuvent déléguer ces compétences à l'un de leurs services.
@@ -183,7 +183,7 @@ Art. 13A(4) Adhésion au concordat
 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat sur l’exécution de la détention administrative à l’égard des étrangers, du 4 juillet
 1996, approuvé par le Conseil fédéral le 10 septembre 1996.
 Art. 13B(4) Relation avec les cantons concordataires
-Le département des institutions (10) est chargé des relations avec les cantons concordataires.
+Le département(16) est chargé des relations avec les cantons concordataires.
 Art. 14 Clause abrogatoire
 La loi d’application dans le canton de Genève de la loi fédérale sur le séjour et l’établissement des étrangers, du 21 février 1934, est abrogée.
 Art. 15 Entrée en vigueur
@@ -249,9 +249,11 @@ vigueur
 
 18.09.2008
 09.10.2009
+18.05.2010
 
 01.01.2009
 15.12.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 6/2
@@ -276,3 +278,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 a. : 12C, 12D/2
 14. n.t. : 3, 4; a. : 7/5
 15. a. : 3/3
+16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 12D/1, 13B)
