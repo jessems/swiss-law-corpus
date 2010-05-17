@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/176112/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 27 octobre 1976
 (Entrée en vigueur : 4 novembre 1976)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection des biens culturels en cas de conflit armé, du 6 octobre 1966; (8)
 vu l'ordonnance sur la protection des biens culturels en cas de conflit armé, du 17 octobre 1984; (8)
 vu la loi d'application des dispositions fédérales en matière de protection civile, du 9 octobre 2008, (8)
@@ -28,8 +28,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Autorité compétente
-Le département des constructions et des technologies de l'information (5) (ci‑après : département) est chargé de l’application des dispositions fédérales sur la protection des biens
-culturels en cas de conflit armé.
+Le département de l’intérieur et de la mobilité (9) (ci-après : département) est chargé de l’application des dispositions fédérales sur la protection des biens culturels en cas de conflit
+armé.
 Art. 2 Organes
 Le département dispose :
 a) d’une commission pour la protection des biens culturels en cas de conflit armé (ci-après : la commission);
@@ -136,6 +136,10 @@ Entrée en vigueur
 30.07.2009
 03.09.2009
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 12/1
 2. n.t. : dénomination du département (1)
@@ -150,3 +154,4 @@ a. : 7/c 1° phr. 2-3
 7. n.t. : 6
 8. n.t. : cons.;
 a. : chap. III et chap. V (d. : chap. IV >> chap. III), 10 et 12 (d. : 11 >> 10)
+9. n.t. : rectification selon 7C/1, B 2 05 (1)
