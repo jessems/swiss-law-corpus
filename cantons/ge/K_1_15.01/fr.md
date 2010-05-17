@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies)"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/172477/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31147"
 format: "pdf"
 ---
@@ -20,16 +20,15 @@ Tableau historique
 du 28 février 1979
 (Entrée en vigueur : 10 mars 1979)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies), du 18 décembre 1970;
 vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928, et son ordonnance d’exécution, du 20 juin 1930;
-vu la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies), du 14 décembre 1978 (ci‑après : loi cantonale d’application),
+vu la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies), du 14 décembre 1978 (ci‑après : la loi cantonale d’application),
 arrête :
 
 Chapitre I Lutte contre les maladies transmissibles de l’homme et leur propagation
 Art. 1 Département compétent
-Le département de l’économie et de la santé (10) (ci-après : le département) est désigné pour l’application dans le canton de la loi fédérale sur les épidémies (ci-après : loi fédérale) et
-des ordonnances qui la complètent.
+Le département des affaires régionales, de l’économie et de la santé (11) (ci‑après : département) est désigné pour l’application dans le canton de la loi fédérale sur les épidémies (ciaprès : la loi fédérale) et des ordonnances qui la complètent.
 Art. 2 Organe d’exécution: médecin cantonal
 Le département charge le service médical et prophylactique de l’institut d’hygiène, représenté par le médecin cantonal, de prendre les mesures propres à lutter contre les maladies
 transmissibles sur le territoire du canton.
@@ -37,8 +36,8 @@ Art. 3 (8) Maladies à déclaration obligatoire
 Le médecin cantonal reçoit les déclarations obligatoires prévues à l’article 27 de la loi fédérale et dans l’ordonnance concernant la déclaration des maladies transmissibles de l’homme,
 du 21 septembre 1987; il procède, à la suite des déclarations qui lui parviennent, conformément aux dispositions des articles 13 et 14 de l’ordonnance précitée.
 Art. 4 Coordination
-Le médecin cantonal et le chimiste cantonal (institut d’hygiène) collaborent avec le vétérinaire cantonal (département du territoire) (10) pour coordonner leurs activités dans le sens de
-l’article 25 de la loi fédérale.
+Le médecin cantonal et le chimiste cantonal (institut d’hygiène) collaborent avec le vétérinaire cantonal (département des affaires régionales, de l’économie et de la santé (11)) pour
+coordonner leurs activités dans le sens de l’article 25 de la loi fédérale.
 Art. 5 Surveillance médicale
 Le médecin cantonal s’assure que les personnes pouvant propager une maladie transmissible sont placées sous surveillance médicale, lorsque cette mesure est nécessaire pour
 prévenir la propagation de la maladie.
@@ -72,14 +71,15 @@ désinfestation, du 4 novembre 1981, section 4, articles 14 à 22.(2)
 Chapitre IV Vaccinations
 Art. 11 Vaccinations
 1 L’organisation des vaccinations contre les maladies transmissibles qui présentent un danger considérable pour la population est du ressort du médecin cantonal. Ce dernier peut
-requérir la collaboration d’autres organismes officiels, en particulier la policlinique de pédiatrie et le service de santé de la jeunesse (département de l’instruction publique), ainsi que des
-médecins-chirurgiens autorisés.
+requérir la collaboration d’autres organismes officiels, en particulier la policlinique de pédiatrie et le service de santé de la jeunesse (département de l’instruction publique, de la culture
+et du sport(11)), ainsi que des médecins-chirurgiens autorisés.
 2 Conformément aux dispositions de l’article 23, alinéa 2, de la loi fédérale, un règlement du Conseil d’Etat détermine les vaccinations obligatoires et les vaccinations facultatives.
 
 Chapitre V Dispositions particulières relatives à la lutte contre la tuberculose
 Art. 12 Vaccination, radiophotographie, contrôle et tâches cliniques
 1 Un centre de vaccination contre la tuberculose dit centre de vaccination BCG est rattaché au service médical et prophylactique de l’institut d’hygiène (médecin cantonal).
-2 Le service de santé de la jeunesse (département de l’instruction publique) collabore avec le centre de vaccination BCG pour tout ce qui concerne la vaccination contre la tuberculose.
+2 Le service de santé de la jeunesse (département de l’instruction publique, de la culture et du sport (11)) collabore avec le centre de vaccination BCG pour tout ce qui concerne la
+vaccination contre la tuberculose.
 3 Un service cantonal de radiophotographie est rattaché à la policlinique de médecine de l’hôpital cantonal universitaire, de même que le centre antituberculeux pour les tâches
 cliniques et de contrôle.(1)
 Art. 13 Activités coordonnées
@@ -90,8 +90,8 @@ destinés à l’enfance et à la jeunesse.
 2 Les médecins autorisés peuvent être associés aux activités et aux mesures de coordination énoncées à l’alinéa 1. (5)
 Art. 14(3) Personnel des établissements médicaux et pour personnes âgées (4)
 1 Les mesures visées à l’article 13 s’appliquent également, sous le contrôle du médecin cantonal, à l’ensemble du personnel des établissements hospitaliers, des cliniques, des
-dispensaires et des établissements pour personnes âgées; elles s’appliquent également à toutes institutions ou communautés qui sont considérées comme groupes à risques
 
+dispensaires et des établissements pour personnes âgées; elles s’appliquent également à toutes institutions ou communautés qui sont considérées comme groupes à risques
 particuliers.
 Etablissements pénitentiaires
 
@@ -149,6 +149,7 @@ l’homme (loi sur les épidémies)
 30.11.1987
 22.12.1993
 28.02.2006
+18.05.2010
 
 29.01.1981
 25.03.1982
@@ -160,6 +161,7 @@ l’homme (loi sur les épidémies)
 10.12.1987
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 12/3
@@ -172,3 +174,4 @@ Modifications :
 8. n.t. : 3
 9. n.t. : dénomination du département (1, 4, 17)
 10. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 17)
+11. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 11/1, 12/2)
