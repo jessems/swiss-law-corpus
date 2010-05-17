@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2010-01-26"
-source: "https://www.lexfind.ch/tolv/169857/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -266,7 +266,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique.
 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de justice, police et sécurité. (9)
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de la police et de l’environnement (40).(9)
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 Le service des votations et élections (34) fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -544,16 +544,17 @@ a) être établies sous forme de listes ou de cartes pouvant contenir un minimum
 b) porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus
 d’une signature est passible d’une amende administrative pouvant s’élever à 100 F et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
 c) permettre d’inscrire pour chaque signataire :
-1° le nom;
-2° le prénom usuel;
-3° l’année de naissance;
-4° le canton d’origine;
-5° la commune où il est électeur;
-6° le domicile;
+1° le nom,
+2° le prénom usuel,
+3° l’année de naissance,
+4° le canton d’origine,
+5° la commune où il est électeur,
+6° le domicile,
 7° la signature qui doit être apposée personnellement par l’intéressé.
 2 Les mentions stipulées à l’alinéa 1, lettre c, n os 1° à 6°, peuvent être inscrites par un tiers avant que la signature ne soit apposée.
 Art. 88 Mise à disposition des listes
-Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au département et aux mairies pour être tenues à la disposition des électeurs.
+Les auteurs de l’initiative ou du référendum peuvent remettre des listes de signatures au service des votations et élections (40) et aux mairies pour être tenues à la disposition des
+électeurs.
 Art. 89 Dépôt des listes
 1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum au service
 des votations et élections, avant la fermeture des bureaux :(16)
@@ -577,8 +578,8 @@ récolte des signatures du référendum ou de l’initiative.(39)
 Art. 92 Fin du contrôle
 1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution pour le dépôt d’un référendum ou d’une initiative.
 2 Le Conseil d’Etat constate par arrêté le résultat du contrôle prévu en cas de référendum ou d’initiative. Cet arrêté est publié dans la Feuille d’avis officielle. (9)
-Art. 93 Clause de retrait
 
+Art. 93 Clause de retrait
 1 L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du conseil municipal sur sa prise
 en considération et l’adoption éventuellement d’un contreprojet.(12)
 2 La décision de retrait doit être prise à la majorité des électeurs autorisés à retirer l’initiative.
@@ -660,8 +661,8 @@ Art. 108 Choix des candidats
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
 Art. 109 Listes
-Les listes de candidats doivent porter les noms de 3 candidats au moins.
 
+Les listes de candidats doivent porter les noms de 3 candidats au moins.
 Art. 110 Non-acceptation
 1 Après leur élection, les candidats doivent faire connaître dans les 8 jours qui suivent la publication des résultats des élections s’ils n’acceptent pas leur mandat.
 2 En cas de non-acceptation, il est pourvu à leur remplacement.
@@ -794,7 +795,7 @@ Art. 135 (17) Nouveau matériel de vote
 peuvent obtenir un nouveau matériel auprès de l’office jusqu’à la clôture du scrutin.
 2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office ou voter par correspondance.
 Art. 136 (17) Clôture du scrutin
-Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h. le jour officiel du scrutin.
+Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
 Art. 137 (17) Dépouillement
 1 Les opérations de dépouillement sont placées sous la responsabilité et le contrôle du service des votations et élections.
 2 Le service nomme, sur proposition des organisations professionnelles, 5 délégués par élection pour former les bureaux de dépouillement.
@@ -811,11 +812,13 @@ complémentaire.
 Art. 140 (17) Fin de la fonction de prud’hommes
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire :
 a) lorsque le titulaire employeur ou salarié :
-1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
+1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département des institutions.
-3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département des institutions les cas de fin de fonction dont il a connaissance.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité, de la police et de l’environnement (40).
+3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité, de la police et de l’environnement (40) les cas de fin de fonction dont il a
+connaissance.
+
 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 § 7(31) Cour des comptes
@@ -893,6 +896,7 @@ Election complémentaire
 4 Le délai de dépôt des candidatures est fixé par le règlement.
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s’est produite est élu en remplacement.
+
 Art. 166 (9) Liste épuisée en cours de législature
 Si la liste est épuisée, avant les 3 mois qui précèdent la date de l’élection générale, la procédure prévue à l’article 164 s’applique.
 
@@ -970,10 +974,10 @@ c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait,
 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne, (9)
+
 4° distribue des bulletins de vote dans les locaux de vote,
 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 d) concernant diverses opérations :
-
 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique, (38)
 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote, (38)
 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative,
@@ -1168,6 +1172,7 @@ n.t. : 53/1
 n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
 a. : 73/3
 39. n. : 4, 86/A, 91/5; n.t. : 5; a. : 8/2
+40. n.t. : rectification selon 7C/1, B 2 05 (45/3, 88, 140/2, 140/3)
 
 17.11.2006
 
@@ -1188,8 +1193,10 @@ a. : 73/3
 01.01.2010
 
 18.09.2009
+18.05.2010
 
 26.01.2010
+18.05.2010
 
 a. approuvée par le Conseil fédéral
 le 17.03.1993
