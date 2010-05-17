@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170957/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 27 octobre 1999
 (Entrée en vigueur : 4 novembre 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 vu l’article 2 du règlement général d’exécution de la loi sur la protection des monuments, de la nature et des sites, du 29 novembre 1976,
 arrête :
@@ -33,8 +33,8 @@ présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
 3 La suppression d’arbres n’est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
-1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (1) (ci-après :
-département).
+1 Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l’intérieur et de la mobilité (4)
+(ci-après : département).
 2 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ci-après : arbres « à risque ») est soumise à autorisation du département. (2)
 
 Chapitre II Procédure
@@ -77,7 +77,7 @@ zones de développement, du 29 juin 1957.(2)
 manière à ce que cette dernière puisse se prononcer.
 Art. 9 Coordination avec les autorisations de construire
 1 Les autorisations d’abattage ou de défrichage liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire, de la compétence du
-département des constructions et des technologies de l’information.(1)
+département des constructions et des technologies de l’information (1).
 2 Elles ne sont exécutoires qu’après l’entrée en force des autorisations de construire, soit après l’expiration des délais de recours, soit après l’épuisement des voies de recours, y
 compris devant une juridiction fédérale.
 Art. 10 Cas de peu d’importance
@@ -166,23 +166,14 @@ Art. 20 Commission des arbres
 Chapitre IV Emoluments
 Art. 21 Bases de calcul
 1 Pour toute requête d'abattage, d'élagage d'arbres ou de défrichage de haies vives et de boqueteaux, le département perçoit un émolument calculé comme suit :
-a)
-b)
-c)
-d)
-
-requête d’abattage :
-requête d’élagage :
-requête de défrichage :
-prolongation :
+a) requête d’abattage :
 
 minimum
 
 150 F
 
-maximum
-
-1 000 F
+maximum 1 000 F
+b) requête d’élagage :
 
 minimum
 
@@ -192,22 +183,18 @@ maximum
 
 250 F
 
-minimum
+c) requête de défrichage : minimum
 
 150 F
 
-maximum
+maximum 1 000 F
+d) prolongation :
 
-1 000 F
-
-forfaitaire
-
-50 F(2)
+forfaitaire 50 F(2)
 
 2 L’émolument est fixé en fonction de :
 a) l’ampleur des abattages, élagages, coupes ou défrichages projetés;
 b) l’importance de l’examen et du suivi du dossier.
-
 3 L’émolument n’est pas remboursable en cas d’inexécution des travaux autorisés.
 4 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics; sont notamment
@@ -244,8 +231,10 @@ Entrée en vigueur
 13.12.2007
 
 11.11.2008
+18.05.2010
 
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8, 9)
@@ -253,3 +242,4 @@ Modifications :
 n.t. : 5/1, 8/1, 11/1, 12/4, 15/3, 21/1;
 a. : 18/3
 3. n.t. : rectification selon 7C/1, B 2 05 (6, 8/1, 8/4)
+4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
