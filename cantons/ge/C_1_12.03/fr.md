@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.03"
 title: "Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité"
 lang: "fr"
-version: "2010-01-21"
-source: "https://www.lexfind.ch/tolv/179133/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31770"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ Tableau historique
 du 10 décembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'arrêté fédéral concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), du 3 octobre 2003;
-vu l'article 197, chiffre 2, de la disposition transitoire ad art. 62 de la constitution fédérale, du 18 avril 1999;
+vu l'article 197, chiffre 2, de la disposition transitoire ad art. 62 de la Constitution fédérale, du 18 avril 1999;
 vu la loi fédérale concernant l'adoption et la modification d'actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les
 cantons (RPT), du 6 octobre 2006,
 arrête :
@@ -29,10 +29,9 @@ arrête :
 Chapitre I Généralités et champ d'application
 Art. 1 But
 Le présent règlement a pour but :
-a) de garantir aux enfants, aux adolescents et aux jeunes jusqu'à 20 ans (ci-après « les mineurs »), la prise en charge par le canton des prestations de la loi fédérale sur
-l'assurance-invalidité, du 19 juin 1959, en matière de formation scolaire spéciale et ce, en application de l'arrêté fédéral concernant la réforme de la péréquation financière et de la
-répartition des tâches entre la Confédération et le canton, du 3 octobre 2003;
-b) de mettre en application l'article 197, chiffre 2, de la constitution fédérale.
+a) de garantir aux enfants, aux adolescents et aux jeunes jusqu'à 20 ans (ci‑après : mineurs), la prise en charge par le canton des prestations de la loi fédérale sur l'assuranceinvalidité, du 19 juin 1959, en matière de formation scolaire spéciale et ce, en application de l'arrêté fédéral concernant la réforme de la péréquation financière et de la répartition
+des tâches entre la Confédération et le canton, du 3 octobre 2003;
+b) de mettre en application l'article 197, chiffre 2, de la Constitution fédérale, du 18 avril 1999.
 Art. 2 Conditions d'octroi
 1 Les conditions d'octroi des prestations sont liées aux critères définis par les articles 5, 7, 9 et 12 du présent règlement.
 2 Par ailleurs, pour avoir droit à des mesures de formation scolaire spéciale, le mineur doit être domicilié sur le canton de Genève et le père ou la mère du mineur doit être assujetti à la
@@ -49,7 +48,7 @@ c) les mesures de préparation à l'enseignement spécialisé et à l'école pub
 
 Chapitre II Organisation et compétence
 Art. 4 Compétence
-1 Le département de l'instruction publique est chargé de l'application du présent règlement.
+1 Le département de l'instruction publique, de la culture et du sport (2) est chargé de l'application du présent règlement.
 2 Il désigne un secrétariat à la formation scolaire spéciale, rattaché à l'office de la jeunesse, sous la direction administrative du service médico-pédagogique, pour assurer les mesures
 de formation scolaire spéciale.
 3 A cet effet, le secrétariat à la formation scolaire spéciale :
@@ -61,7 +60,7 @@ e) contrôle l'application du présent règlement;
 f) informe le public.
 4 Le secrétariat à la formation scolaire spéciale collabore avec les services compétents en matière d'enseignement, les établissements spécialisés, ainsi qu'avec les autorités scolaires,
 institutions, organes et personnes concernées.
-5 Les écoles spéciales doivent tenir, pour chaque mineur, un contrôle des journées d'école et de séjour, ainsi que des mesures thérapeutiques; elles consignent au fur et à mesure leurs
+5 Les écoles spéciales doivent tenir, pour chaque mineur, un contrôle des journées d’école et de séjour, ainsi que des mesures thérapeutiques; elles consignent au fur et à mesure leurs
 observations sur le développement et le comportement des mineurs. Elles conservent les dossiers en bon ordre et sous clef.
 6 Le personnel des écoles spéciales est tenu de garder le secret vis-à-vis de tiers sur tout ce qui touche le mineur; font exception les renseignements donnés au secrétariat à la
 formation scolaire spéciale.
@@ -157,7 +156,7 @@ Art. 14 Demande
 3 Une attestation de l'administration fiscale cantonale sur l'assujettissement à la loi sur l'imposition des personnes physiques, du 27 septembre 2009, doit être fournie par le père ou la
 mère du mineur lors du dépôt de la demande.(1)
 Art. 15 Qualité pour agir
-L'exercice du droit aux prestations appartient au représentant légal du mineur, ainsi qu'aux personnes qui l'assistent régulièrement ou prennent soin de lui de manière permanente.
+L’exercice du droit aux prestations appartient au représentant légal du mineur, ainsi qu'aux personnes qui l’assistent régulièrement ou prennent soin de lui de manière permanente.
 Art. 16 Compétences
 1 Le secrétariat à la formation scolaire spéciale statue sur les demandes déposées en vertu du présent règlement.
 2 A cette fin, il est habilité à se procurer auprès des autorités, des médecins traitants, des thérapeutes et des services spécialisés les documents, renseignements et données
@@ -173,8 +172,8 @@ Art. 19 Prise en charge
 1 Seuls les traitements entrepris après réception de la décision positive du secrétariat à la formation scolaire spéciale sont pris en charge par ce dernier.
 2 En l'absence de justes motifs, les mineurs sont tenus de payer eux-mêmes les frais des séances auxquelles ils n'ont pas assisté.
 Art. 20 Décision
-1 Au moyen d'un préavis, le secrétariat à la formation scolaire spéciale communique, à la personne qui a déposé la demande, toute décision finale qu'il entend prendre au sujet d'une
-demande de prestations ou au sujet de la suppression ou de la réduction d'une prestation déjà allouée.
+1 Au moyen d’un préavis, le secrétariat à la formation scolaire spéciale communique, à la personne qui a déposé la demande, toute décision finale qu’il entend prendre au sujet d’une
+demande de prestations ou au sujet de la suppression ou de la réduction d’une prestation déjà allouée.
 2 Les décisions rendues par le secrétariat à la formation scolaire spéciale peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30
 jours à partir de leur notification.
 
@@ -189,9 +188,9 @@ spéciale dans une proportion importante.
 4 Les subventions d'exploitation sont octroyées conformément aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 Art. 22 Mesures pédago-thérapeutiques ambulatoires
 Les tarifs applicables aux prestations allouées aux mesures pédago-thérapeutiques ambulatoires sont fixés dans le cadre des conventions tarifaires négociées entre les associations
-professionnelles concernées et le département de l'instruction publique, soit pour lui l'office de la jeunesse.
+professionnelles concernées et le département de l'instruction publique, de la culture et du sport(2), soit pour lui l'office de la jeunesse.
 Art. 23 Relations intercantonales
-1 Le financement de l'enseignement spécialisé pour les mineurs respectivement scolarisés et hébergés dans une institution située dans un autre canton est régi par la Convention
+1 Le financement de l'enseignement spécialisé pour les mineurs respectivement scolarisés et hébergés dans une institution située dans un autre canton est régi par la convention
 intercantonale du 20 septembre 2002 relative aux institutions sociales (CIIS).
 2 L'octroi de la garantie de la prise en charge à l'institution de l'autre canton prévue par la CIIS requiert que le secrétariat à la formation scolaire spéciale ait reconnu le droit aux
 prestations.
@@ -208,9 +207,6 @@ C 1 12.03
 
 R relatif à la reprise des mesures de formation scolaire spéciale de l’assurance-invalidité
 
-Modifications :
-1. n.t. : 2/2, 14/3
-
 Date d'adoption
 
 Entrée en vigueur
@@ -220,5 +216,11 @@ Entrée en vigueur
 01.01.2008
 
 13.01.2010
+18.05.2010
 
 21.01.2010
+18.05.2010
+
+Modifications :
+1. n.t. : 2/2, 14/3
+2. n.t. : rectification selon 7C/1, B 2 05 (4/1, 22)
