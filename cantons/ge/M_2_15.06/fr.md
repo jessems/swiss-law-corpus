@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/176253/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
@@ -18,13 +18,13 @@ Tableau historique
 du 2 octobre 2002
 (Entrée en vigueur : 10 octobre 2002)
 
-Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 148 et suivants, et 173 de loi fédérale sur l’agriculture, du 29 avril 1998 (ci-après : loi fédérale);
-vu l’ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après : ordonnance);
-vu l’ordonnance du département fédéral de l’économie, du 15 avril 2002, relative aux végétaux interdits;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 148 et suivants, et 173 de loi fédérale sur l’agriculture, du 29 avril 1998 (ci-après : la loi fédérale);
+vu l’ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après : l’ordonnance);
+vu l’ordonnance du Département fédéral de l’économie, du 15 avril 2002, relative aux végétaux interdits;
 vu l'article 55, alinéa 2, de la loi fédérale sur la procédure administrative, du 20 décembre 1968;
 vu l'article 66, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985,
-décrète ce qui suit :
+arrête :
 
 Chapitre I Dispositions générales
 Art. 1 But
@@ -32,8 +32,9 @@ Le présent règlement a pour but de fournir au canton les bases nécessaires à
 maladie particulièrement dangereuse et contagieuse qui noircit et déforme jusqu'à la mort les arbres fruitiers à pépins et les arbres et arbustes indigènes et ornementaux à pépins de la
 famille des rosacées.
 Art. 2 Autorité compétente
-1 Le département du territoire (1), soit pour lui la direction générale de l'agriculture (2) (ci-après : direction générale (2)), est l'autorité compétente pour l'application du présent règlement.
-2 Il travaille selon les directives de l’office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
+1 Le département de l’intérieur et de la mobilité (3), soit pour lui la direction générale de l'agriculture (2) (ci-après : la direction générale (2)), est l'autorité compétente pour l'application du
+présent règlement.
+2 Il travaille selon les directives de l’Office fédéral de l’agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
 2 Sont réputées plantes hôtes, toutes plantes et parties vivantes de plantes des genres et espèces figurant dans l'annexe 2 de l'ordonnance, dont la partie relative au feu bactérien
@@ -92,8 +93,8 @@ dédommagement accordé par cette dernière.
 dans la limite des taux de dédommagement fixés par la Confédération et le canton dans ce cas.
 
 Chapitre IV Procédure et sanctions
-Art. 12 Mesures de lutte
 
+Art. 12 Mesures de lutte
 1 La direction générale (2) avertit les intéressés des travaux à réaliser.
 2 Elle fixe un délai d’élimination ou de destruction.
 3 En cas de non-exécution de ce travail dans le délai prescrit, l’éradication des plantes concernées est réalisée aux frais des contrevenants.
@@ -181,11 +182,14 @@ Entrée en vigueur
 
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4, 5/1, 6/1, 7/1, 7/3a, 9 (note), 9, 10/1, 12/1, 12/4)
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 
 28.02.2006
 11.11.2008
+18.05.2010
 
 28.02.2006
 11.11.2008
+18.05.2010
 
 Modifications :
