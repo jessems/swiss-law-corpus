@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2009-06-09"
-source: "https://www.lexfind.ch/tolv/175999/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -588,7 +588,7 @@ y) de se prononcer sur les demandes de levée du secret de fonction des conseill
 l’administration municipale.(23)
 Art. 49 Compétences de police
 1 Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures
-de police administratives prises par le Conseil d’Etat ou le département des institutions.(27)
+de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la police et de l’environnement(31).
 2 Le maire exerce les fonctions qui lui sont dévolues par le code de procédure pénale, du 29 septembre 1977.
 Art. 50 Représentation
 1 Le conseil administratif ou le maire représente la commune envers les tiers.
@@ -668,8 +668,8 @@ b) en violation des lois et règlements en vigueur.
 Art. 68 Approbation du département
 1 Ne sont exécutoires qu’après avoir été approuvées par le département les délibérations du conseil municipal concernant :
 a) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : (9)
-1° 50 000 F dans les communes jusqu’à 3 000 habitants;
-2° 300 000 F dans les communes de plus de 3 000 habitants;
+1° 50 000 F dans les communes jusqu’à 3 000 habitants,
+2° 300 000 F dans les communes de plus de 3 000 habitants,
 3° 1 000 000 F en Ville de Genève;
 b) la création de fonds;
 c) les baux d’une durée qui excède 12 ans;
@@ -881,9 +881,11 @@ Entrée en vigueur
 
 03.04.2009
 —
+18.05.2010
 
 09.06.2009
 —
+18.05.2010
 
 Modifications :
 1. n.t. : 86/2
@@ -921,3 +923,4 @@ a. : 27
 a. : 86A/1, 86A/3, 86A/4
 30. n.t. : 30A/2
 a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008)
+31. n.t. : rectification selon 7C/1, B 2 05 (49/1)
