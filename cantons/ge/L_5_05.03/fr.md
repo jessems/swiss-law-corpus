@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177154/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Section 1 Généralités
 Art. 1(19) Application
 1 La prévention des accidents sur les chantiers et les mesures à prendre pour assurer la sécurité et la
 
-protection de la santé des travailleurs, ainsi que lasécurité du public, des ouvrages et de leurs abords sont
+protection de la santé des travailleurs, ainsi que la sécurité du public, des ouvrages et de leurs abords sont
 réglées par les dispositions du présent règlement.
 2 Sont tenus de s’y conformer tous les participants à l’acte de construire, démolir, transformer, entretenir,
 
@@ -73,15 +73,14 @@ montant.
 déclaré conforme aux exigences du présent règlement par une personne qualifiée de l’entreprise qui l’a monté
 et par le service d’inspection des chantiers(25).(15)
 Art. 5(5) Commission de prévention des accidents
-1 Il est institué une commission consultative de prévention des accidents (ci-après : commission) composée
-de représentants du département(23) et de délégués patronaux et ouvriers.(17)
+1 Il est institué une commission consultative de prévention des accidents (ci-après : la commission)
+composée de représentants du département(23) et de délégués patronaux et ouvriers.(17)
 
 2 Le rôle de cette commission est d’organiser des conférences ainsi que la propagande pour la sécurité des
 
 chantiers et de faire toutes propositions sur la réglementation en la matière, compte tenu de l’évolution des
 conditions de travail.
-3 La commission est présidée par un représentant du département;(23) ce département en assure
-
+3 La commission est présidée par un représentant du département(23); ce département en assure
 également le secrétariat.(17)
 4 La commission se réunit en principe une fois par mois et chaque fois qu’une organisation professionnelle
 représentative d’employeurs ou de travailleurs en fait la demande.(15)
@@ -95,7 +94,7 @@ la chaussée, exiger l’aménagement de ponts spéciaux recouvrant entièrement
 2 Ces ponts doivent pouvoir supporter le poids des machines et des matériaux tels que grue, fers, mortier.
 Art. 7(19) Etude
 1 Les devis, soumissions, adjudications, plans d’exécution, installations et autres aménagements doivent être
-étudiés de manière à permettre l’application de toutes les mesures de sécurité etde protection de la santé.
+étudiés de manière à permettre l’application de toutes les mesures de sécurité et de protection de la santé.
 2 Pour les chantiers importants ou dans tous les autres cas où il lui apparaît nécessaire de le faire, le service
 
 d’inspection des chantiers(25) demande la production d’un plan d’hygiène et de sécurité.
@@ -178,7 +177,8 @@ signalisation de sécurité appropriée doit être placé sur tout chantier de p
 Art. 17 Signalisation
 1 Toutes les mesures de sécurité dictées par les circonstances doivent être prises pour la signalisation des
 chantiers.
-2 La pose de signaux de circulation doit se faire selon les indications du département du territoire.(23)
+2 La pose de signaux de circulation doit se faire selon les indications du département de l’intérieur et de la
+mobilité(26).
 
 Art. 18 Occupation du domaine public ou privé(11)
 1 Le département(23) et les communes sont compétents pour délivrer les autorisations d’occuper le domaine
@@ -248,8 +248,8 @@ locaux et installations sanitaires mis à disposition et de leur accès.
 2 Les travailleurs sont tenus de participer à cet entretien.
 
 Section 3 Prescriptions aux ouvriers
-Art. 22 Obligations des ouvriers
 
+Art. 22 Obligations des ouvriers
 1 Dans leur intérêt et celui de leurs camarades, les ouvriers doivent prendre les mesures qui leur sont
 
 prescrites pour éviter les accidents, connaître et utiliser les moyens de protection mis à leur disposition et
@@ -329,9 +329,10 @@ Art. 30D(6) Surveillance et contrôle
 1 Conformément aux articles 330 à 334, le service d’inspection des chantiers(25) exerce une surveillance,
 
 procède aux contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l’état de la
-technique en matière de lutte contre le bruit. Il signale à l’autorité compétente les cas d’exposition des
 
+technique en matière de lutte contre le bruit. Il signale à l’autorité compétente les cas d’exposition des
 travailleurs à un niveau élevé de bruit.(15)
+
 2 Très exceptionnellement, notamment lorsque l’urgence des travaux et la sécurité publique l’exigent, le
 
 service d’inspection des chantiers(25) peut déroger aux prescriptions de la présente section.
@@ -822,7 +823,8 @@ La distance entre les ponts d’un échafaudage et la façade ne peut excéder 3
 réglementaire soit installé.
 Art. 113 Appareils spéciaux (voir croquis)
 1 Des appareils spéciaux se fixant aux tablettes de fenêtres peuvent être employés à condition d’être agréés
-par le département,(23) pour la peinture des façades, berceaux, corniches ou plafonds et pour la réparation
+
+par le département(23), pour la peinture des façades, berceaux, corniches ou plafonds et pour la réparation
 ou la peinture extérieure des stores et volets.
 2 Il est strictement interdit de fixer ces appareils aux barres d’appui ou aux barrière.
 Art. 114 Protection des trottoirs
@@ -1303,11 +1305,9 @@ installation spéciale de lavage pourvue d’un système d’écoulement adéqua
 Mesures de signalisation et nettoiement des chaussées souillées, débouchés sur la voie publique
 et cheminement des véhicules
 
-6 Le département du territoire(23) est compétent pour ordonner, de cas en cas, les mesures nécessaires à la
-
-signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la voie publique et au
-cheminement des véhicules lourds.(15)
-
+6 Le département de l’intérieur et de la mobilité(26) est compétent pour ordonner, de cas en cas, les mesures
+nécessaires à la signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la
+voie publique et au cheminement des véhicules lourds.(15)
 Art. 187 Boisage (voir croquis)
 1 Toute paroi d’excavation d’une profondeur de 1,50 m et plus doit être boisée lorsqu’il n’est pas possible
 
@@ -1680,8 +1680,8 @@ Art. 236 Commission des cours
 1 Les cours spéciaux que doivent suivre les candidats à un titre de capacité sont organisés par une
 
 commission consultative présidée par le chef ou un représentant du département(23) et composée de :
-– un représentant du département;(23)
-– un expert spécialisé désigné par le département;(23)
+– un représentant du département(23);
+– un expert spécialisé désigné par le département(23);
 – un représentant de l’institution chargée des cours;
 – quatre délégués patronaux;
 – quatre délégués ouvriers.(19)
@@ -1689,19 +1689,17 @@ commission consultative présidée par le chef ou un représentant du départeme
 2 Cette commission se réunit avant la période des cours et se prononce sur leur organisation générale.
 Art. 237 Sous-commission
 1 La commission des cours est secondée par une sous-commission composée :
-– du représentant du département;(23)
+– du représentant du département(23);
 – du représentant de l’institution chargée des cours;
 – de l’expert spécialiste;
 – d’un délégué patronal pris dans la commission;
 – d’un délégué ouvrier pris dans la commission.(17)
 
-2 Cette sous-commission est présidée par le représentant du département.(23) Elle établit le programme des
-
+2 Cette sous-commission est présidée par le représentant du département(23). Elle établit le programme des
 cours, en fixe les modalités d’application et tranche les cas d’espèce.(17)
 3 Elle peut proposer d’accorder l’équivalence partielle ou totale à d’autres titres de capacité.
 Art. 238
 1 (15)
-
 2 Le permis n’est valable que pour la conduite des engins de la catégorie pour laquelle il est délivré.
 Art. 239 Délivrance
 1 Un permis ne peut être délivré aux personnes qui :
@@ -1916,9 +1914,9 @@ Engagement
 
 2 L’engagement d’un hélicoptère ne peut faire l’objet d’un préavis favorable du service d’inspection des
 
-chantiers(25) et d’une autorisation du département des institutions(23) que s’il n’existe pas d’autres moyens
-techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement
-disproportionné compte tenu des travaux à effectuer.(17)
+chantiers(25) et d’une autorisation du département de la sécurité, de la police et de l’environnement(26) que
+s’il n’existe pas d’autres moyens techniques adéquats pour effectuer ledit transport ou si le prix de revient de
+ceux-ci est manifestement disproportionné compte tenu des travaux à effectuer.(17)
 Chute d’installations
 
 3 L’intervenant doit s’assurer que tout risque de chute d’installations ou de matériaux est éliminé, notamment
@@ -2168,12 +2166,12 @@ téléphone à l’office de contrôle des Services industriels de Genève.
 
 Chapitre VIII Explosifs et liquides inflammables
 Art. 328 Explosifs
-1 L’utilisation d’explosifs est subordonnée à une autorisation du département des institutions.(23)
-
+1 L’utilisation d’explosifs est subordonnée à une autorisation du département de la sécurité, de la police et de
+l’environnement(26).
 2 Les formules de demande d’autorisation peuvent être obtenues dans les postes de gendarmerie.
 Liquides inflammables
 
-3 Le dépôt et l’utilisation de liquides inflammables sont subordonnés à une autorisation du département.(23)
+3 Le dépôt et l’utilisation de liquides inflammables sont subordonnés à une autorisation du département(23).
 Art. 329(24) Prescriptions fédérales et cantonales
 Les prescriptions édictées par le Conseil fédéral dans son ordonnance sur les substances explosibles, du 27
 novembre 2000, et le règlement d’application de la loi fédérale sur les substances explosibles (matières
@@ -2181,10 +2179,10 @@ explosives et engins pyrotechniques), du 25 novembre 1987, doivent être observ�
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
-1 Le personnel assermenté des départements des constructions et des technologies de l’information et des
+1 Le personnel assermenté des départements des constructions et des technologies de l’information et de la
 
-institutions(23) a le droit d’inspecter en tout temps les chantiers et de constater et signaler les infractions au
-présent règlement.(17)
+sécurité, de la police et de l’environnement(26) a le droit d’inspecter en tout temps les chantiers et de
+constater et signaler les infractions au présent règlement.(17)
 Saisie
 
 2 Il a le droit de saisir tout objet afin d’assurer la mise hors service de machines ou de choses défectueuses ou
@@ -2198,7 +2196,7 @@ Art. 332 Suspension des travaux
 service d’inspection des chantiers(25) si la sécurité des ouvriers ou du public est compromise par un manque
 de précautions.
 2 Si la durée de cette interdiction doit se prolonger au-delà de 48 heures, elle est ordonnée par arrêté du
-département.(23)
+département(23).
 
 Art. 333 Accident de chantier
 1 Tout accident de chantier qui provoque un décès ou appelle l’intervention d’un médecin ou l’évacuation d’un
@@ -2443,3 +2441,9 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 11.11.2008
 
 11.11.2008
+
+26. n.t. : rectification selon 7C/1, B 2 05 (17/2, 186/6, 266/2, 328/1, 330/1)
+
+18.05.2010
+
+18.05.2010
