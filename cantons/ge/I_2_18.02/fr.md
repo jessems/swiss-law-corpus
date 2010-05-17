@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 18.02"
 title: "Règlement d’application de la loi fédérale sur les armes, les accessoires d’armes et les munitions"
 lang: "fr"
-version: "2009-02-05"
-source: "https://www.lexfind.ch/tolv/170942/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30992"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 21 décembre 1998
 (Entrée en vigueur : 1 er janvier 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les armes, les accessoires d’armes et les munitions, du 20 juin 1997;
 vu l’ordonnance sur les armes, les accessoires d’armes et les munitions, du 21 septembre1998;
 vu le règlement d’examen pour la patente de commerce d’armes, du 21 septembre 1998;
@@ -30,7 +30,8 @@ Art. 1 Conseil d’Etat
 1 Le Conseil d’Etat est l’autorité supérieure de surveillance.
 2 Il édicte les dispositions relatives aux tâches cantonales d’exécution et les communique aux autorités fédérales.
 Art. 2 Département
-1 Le département des institutions (1) (ci-après : département) est chargé de l’application du droit fédéral et cantonal en matière d’armes, d’accessoires d’armes et de munitions.
+1 Le département de la sécurité, de la police et de l’environnement (5) (ci‑après : département) est chargé de l’application du droit fédéral et cantonal en matière d’armes, d’accessoires
+d’armes et de munitions.
 2 Il peut organiser les examens pour la patente de commerce d’armes et ceux pour le permis de port d’arme ou les organiser en commun avec d’autres cantons. Le département
 désigne les experts officiels compétents pour l’organisation de ces examens.
 3 Il est chargé de statuer en matière de patentes de commerce d’armes. (2)
@@ -81,14 +82,17 @@ Entrée en vigueur
 04.10.2006
 13.06.2007
 28.01.2009
+18.05.2010
 
 30.05.2006
 12.10.2006
 21.06.2007
 05.02.2009
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 2/3
 3. n.t. : 3/2i; a. : 3/2c
 4. n. : 3/2c
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
