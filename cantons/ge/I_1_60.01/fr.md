@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d’application de la loi sur le tourisme"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/177631/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ du 22 décembre 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur le tourisme, du 24 juin 1993 (ci-après : loi)
+vu la loi sur le tourisme, du 24 juin 1993 (ci-après : la loi)
 arrête :
 
 Titre I Autorités
 Art. 1 (11) Autorités compétentes
 Autorité d'application
 
-1 L'autorité compétente en matière de tourisme est le département de l'économie et de la santé (ci-après : département).
+1 L'autorité compétente en matière de tourisme est le département des affaires régionales, de l'économie et de la santé (12) (ci-après : département).
 Autorité de perception
 
 2 L'autorité compétente pour percevoir la taxe de séjour et la taxe de promotion du tourisme est le département des finances, soit pour lui l'administration fiscale cantonale (art. 8, 20 et
@@ -322,7 +322,10 @@ l’article 27.
 
 1 000 F
 
-47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme 1 000 F
+47° Enseignement supérieur et écoles privées pratiquant l’internat, les cours de vacances ou l’enseignement dans le domaine du tourisme
+
+1 000 F
+
 48° Cabarets et dancings
 
 1 500 F
@@ -566,6 +569,8 @@ n.t. : 8, 12/2-3, 13/2-3, 14, 16/1 phr. 1, 24,
 08.11.2006
 n.t. : 1, 6, 9, 10, titre IV, 12 (note), 12/1, 12/2, chap. IV du titre IV, 24/1, 26/2, 26/3, 26/4, 27, 29/1, 29/3, 29/5, 30, 31, chap. II du titre V, 32/1, 33/1, 33/3, 34, 36/1;
 a. : 2, chap. II du titre IV, chap. III du titre IV, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24/2, 24/3 ( d. : 24/4 >> 24/2), 25, 36A
+12. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+18.05.2010
 
 18.06.1994
 
@@ -581,3 +586,5 @@ Modifications :
 30.05.2006
 01.01.2007
 01.01.2007
+
+18.05.2010
