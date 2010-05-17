@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171239/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -163,8 +163,8 @@ cette publication et la fin de la procédure, y compris une éventuelle instance
 délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet,
 telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de
 l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux
-autorisations d'abattage d'arbres délivrées par le département du territoire(37) en relation avec une
-autorisation de construire.(30)
+autorisations d'abattage d'arbres délivrées par le département de l'intérieur et de la mobilité(44) en relation
+avec une autorisation de construire.(30)
 Prolongation
 
 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le
@@ -358,7 +358,9 @@ d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1
 
 Chapitre IV Conditions spéciales de l'autorisation
 Art. 14(7) Sécurité et salubrité
-Le département peut refuser les autorisations prévues à l'article 1 lorsqu'une construction ou une installation :
+1 Le département peut refuser les autorisations prévues à l'article 1 lorsqu'une construction ou une
+
+installation :
 a) peut être la cause d'inconvénients graves pour les usagers, le voisinage ou le public;
 b) ne remplit pas les conditions de sécurité et de salubrité qu'exige son exploitation ou son utilisation;
 c) ne remplit pas des conditions de sécurité et de salubrité suffisantes à l'égard des voisins ou du public;
@@ -1064,9 +1066,8 @@ fédérale sur l'aménagement du territoire, du 4 juin 1987, sont soumises à ce
 applicables à la 5e zone de la présente loi.
 
 2 En cas d'application des articles 34 à 38 et 40 de l'ordonnance fédérale sur l'aménagement du territoire, du
-
 28 juin 2000, le département ne peut délivrer une autorisation qu'avec l'accord, exprimé sous forme d'un
-préavis, du département en charge de l'agriculture; de même, sur préavis dudit département, la caducité d'une
+préavis, du département chargé de l'agriculture; de même, sur préavis dudit département, la caducité d'une
 autorisation, au sens de l'article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
 
 Chapitre IX Zones protégées
@@ -1187,17 +1188,9 @@ Dispositions applicables
 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les
 dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-Art. 96 Préavis
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures sont soumis aux
-préavis de la commune de Carouge et de la commission du vieux Carouge.
-2 La commission du vieux Carouge est composée de 5 membres titulaires et de 3 membres suppléants
-
-nommés par le Conseil d'Etat, soit :
-a) 2 titulaires et 1 suppléant sur proposition de la commune de Carouge;
-b) 2 titulaires et 1 suppléant sur proposition de la commission des monuments, de la nature et des sites;
-c) 1 titulaire et 1 suppléant sur proposition de la commission d'architecture.
-3 La durée de la fonction des membres titulaires et suppléants est en principe de 4 ans, coïncidant avec celle
-de chaque législature.
+Art. 96(43) Préavis
+Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux
+préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites
 
 § 2 Dispositions spéciales
 Art. 97 Alignements
@@ -1207,17 +1200,15 @@ Art. 98 Gabarit des constructions
 1 Le gabarit et le nombre de niveaux des constructions sont déterminés par les plans de site.
 
 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente
-(art. 31). Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder les
-dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas d'atteinte au caractère
-architectural.
-
+(art. 31). Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des
+sites, accorder les dérogations en vue de faciliter la rénovation du vieux Carouge, s'il n'en résulte pas
+d'atteinte au caractère architectural.(43)
 Art. 99 Toitures
 1 Les constructions doivent être couvertes par un toit dont la pente ne peut excéder 40° ni être inférieure à
-
 30°. Le faîtage ne doit pas, par sa hauteur, nuire au caractère d'ensemble.
-2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations
-aux dispositions de l'alinéa précédent pour harmoniser la toiture d'une construction avec celles des
-constructions voisines, ou pour d'autres motifs d'ordre esthétique.
+2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites,
+accorder des dérogations aux dispositions de l'alinéa 1 pour harmoniser la toiture d'une construction avec
+celles des constructions voisines, ou pour d'autres motifs d'ordre esthétique.(43)
 
 Art. 100 Lucarnes
 1 Des lucarnes isolées ou groupées peuvent être établies sur cour au-dessus du gabarit défini par l'article 98, si
@@ -1229,10 +1220,10 @@ Art. 101 Distances aux limites de propriétés
 privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en
 aucun cas inférieure à 4 m
 
-2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations à
-l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les
-conditions sont fixées par voie de règlement.
+2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites,
 
+accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues
+droites croisées). Les conditions sont fixées par voie de règlement.(43)
 Art. 102 Vides d'étages
 1 Les vides d'étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-dechaussée et 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l'étage éclairé audessus de la corniche, la hauteur peut être réduite à 2,30 m.
 2 Les locaux en rez-de-chaussée ne peuvent être utilisés pour l'habitation que si leur plancher est situé à 0,30
@@ -1245,10 +1236,10 @@ Art. 103 Aménagements et assainissement des îlots
 a) de permettre un aménagement rationnel;
 b) d'assainir un îlot;
 c) d'améliorer l'aménagement de cours et de jardins,
-le département peut, sur préavis de la commission du vieux Carouge, subordonner la délivrance d'une
-autorisation de construire ou de transformer à certaines mesures, telles que le remaniement parcellaire ou la
-cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments, l'exécution de
-terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.
+le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la
+délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement
+parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments,
+l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(43)
 2 L'aménagement de parcs à voitures en plein air ne peut être autorisé qu'à bien plaire et à la condition qu'ils
 ne nuisent pas à l'esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d'une réalisation d'ensemble,
@@ -1262,8 +1253,8 @@ Section 4 Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d'Etat sur préavis du département du territoire,(37) de la commune intéressée,
-de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
+détail adoptés par le Conseil d'Etat sur préavis du département(44), de la commune intéressée, de la
+commission d'urbanisme et de la commission des monuments, de la nature et des sites.
 
 Art. 106 Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des
@@ -1343,7 +1334,6 @@ matière de protection des eaux.
 3 Le règlement d'application détermine les autres conditions auxquelles sont soumises ces constructions; il
 
 peut prévoir des dérogations aux dispositions de l'alinéa 1, à condition que cela ne présente pas d'inconvénient
-
 pour le voisinage.
 Art. 111 Roulottes
 1 L'utilisation de roulottes comme logement n'est permise qu'aux forains professionnels. Le permis
@@ -1351,8 +1341,8 @@ Art. 111 Roulottes
 d'occupation est refusé lorsque les conditions de sécurité et de salubrité ne sont pas reconnues suffisantes par
 le département.
 2 Les lieux de stationnement pour les forains professionnels sont arrêtés par le Conseil d'Etat.
-3 Demeurent réservées les installations de camping, qui font l'objet d'un règlement.
 
+3 Demeurent réservées les installations de camping, qui font l'objet d'un règlement.
 Art. 112 Murs
 Les murs en bordure d'une voie publique ou privée, ou entre deux propriétés ne peuvent, dans la mesure où ils
 sont autorisés, excéder une hauteur de 2 m. Le département peut exiger que les ouvrages autorisés soient
@@ -1422,12 +1412,12 @@ exploitation, un danger ou une gêne pour la circulation.(21)
 
 Art. 122 Responsabilité des propriétaires
 Les propriétaires sont responsables, dans l'application de la présente loi et sous réserve des droits civils, de la
-
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L'eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
-de l'économie et de la santé.(37)
+des affaires régionales, de l'économie et de la santé(44).
 Art. 124 Contrôle
+
 Le département compétent contrôle la propreté des réservoirs d'eau, la qualité de l'eau des puits et des
 fontaines alimentées par des sources.
 Art. 125 Eau, gaz et électricité
@@ -1497,8 +1487,8 @@ Art. 132 Procédure
 pour leur exécution, à moins qu‘il n'invoque l'urgence.
 2 Ces mesures sont dispensées de la procédure d'autorisation. Le département peut toutefois exiger la
 présentation des pièces prévues à l'article 2.
-Art. 133 Travaux d'office
 
+Art. 133 Travaux d'office
 1 En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 24 heures qui suivent la notification sont
 entreprises d'office par le département.
 2 Toutefois, en cas de danger imminent, le département peut prendre immédiatement les mesures
@@ -1588,6 +1578,7 @@ la délivrance des autorisations accordées en vertu de la présente loi et des 
 
 Art. 142 Hypothèque légale
 1 Le remboursement à l'autorité compétente des frais entraînés par l'exécution des travaux d'office, ainsi que
+
 le paiement des émoluments administratifs et des redevances prévues par la présente loi, sont garantis par
 une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux
 propriétaires.
@@ -1662,12 +1653,12 @@ Section 3 Recours au Tribunal administratif
 Art. 149 Recours et qualité pour agir
 1 En cas de recours au Tribunal administratif contre les décisions de la commission de recours, l'article 146 est
 applicable par analogie.(26)
-
 2 Lorsque le recours porte sur une autorisation de construire confirmée par la commission de recours, le
 recourant n'est pas autorisé à répliquer aux réponses au recours.
 Art. 150(42)
 
 Titre VII Dispositions finales
+
 Art. 151 Règlements
 Le Conseil d'Etat fixe par règlements les dispositions relatives :
 a) à l'application de la présente loi;
@@ -1985,3 +1976,15 @@ a. : 150
 18.09.2008
 
 01.01.2009
+
+43. n.t. : 96, 98/2, 99/2, 101/2, 103/1
+
+19.03.2010
+
+18.05.2010
+
+44. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
+
+18.05.2010
+
+18.05.2010
