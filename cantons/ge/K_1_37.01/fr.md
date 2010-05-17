@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2008-02-14"
-source: "https://www.lexfind.ch/tolv/179211/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 6 février 2008
 (Entrée en vigueur : 14 février 2008)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la convention intercantonale relative aux institutions sociales, du 13 décembre 2002 (ci-après : la convention);
 vu les articles 2 et 3 de la loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales, du 21 septembre 2007,
 arrête :
@@ -28,10 +28,10 @@ Chapitre I Office de liaison
 Art. 1 Désignation de l'office de liaison
 La direction générale de l'action sociale du département de la solidarité et de l'emploi est désignée comme office de liaison au sens de l'article 10 de la convention.
 Art. 2 Organisation interne
-1 En tant qu'office de liaison, la direction générale de l'action sociale exerce les compétences prévues par l'article 11 de la convention.
+1 En tant qu'office de liaison, la direction générale de l’action sociale exerce les compétences prévues par l'article 11 de la convention.
 2 Certaines tâches relevant des domaines A et D au sens de l'article 2, alinéa 1, de la convention, sont toutefois déléguées au secrétariat aux institutions de l'office de la jeunesse du
-département de l'instruction publique.
-3 La direction générale de l'action sociale et le secrétariat aux institutions définissent à cette fin leurs modalités de collaboration.
+département de l'instruction publique, de la culture et du sport (1).
+3 La direction générale de l’action sociale et le secrétariat aux institutions définissent à cette fin leurs modalités de collaboration.
 Art. 3 Liste des prix
 1 L'office de liaison communique les prix des institutions genevoises aux autres cantons.
 2 Les listes de prix sont actualisées chaque année sur la base des données comptables et budgétaires les plus récentes. Elles comprennent au minimum les informations suivantes :
@@ -54,50 +54,50 @@ aux institutions.
 4 Le secrétariat aux institutions tient son propre registre des garanties financières et procède au règlement de ses propres décomptes finaux.
 Art. 5 Représentation
 1 Les relations de l'Etat de Genève avec la conférence de la convention et avec la conférence suisse des directeurs des affaires sociales sont du ressort du département de la
-solidarité et de l'emploi.
-2 Le secrétariat aux institutions et la direction générale de l'action sociale participent conjointement à la conférence régionale des offices de liaison.
+solidarité et de l’emploi.
+2 Le secrétariat aux institutions et la direction générale de l’action sociale participent conjointement à la conférence régionale des offices de liaison.
 
 Chapitre II Soumission des institutions à la convention
 Art. 6 Procédure
 1 Les institutions qui souhaitent être soumises à la convention adressent leur demande à l'autorité cantonale compétente, soit :
-a) au département de la solidarité et de l'emploi pour les domaines B et C;
-b) au département de l'instruction publique pour les domaines A et D.
-2 En l'absence d'une demande, les deux départements peuvent, en leur qualité d'autorité de surveillance des institutions du domaine concerné ou selon la planification de leurs besoins,
+a) au département de la solidarité et de l’emploi pour les domaines B et C;
+b) au département de l’instruction publique, de la culture et du sport (1) pour les domaines A et D.
+2 En l'absence d'une demande, les 2 départements peuvent, en leur qualité d'autorité de surveillance des institutions du domaine concerné ou selon la planification de leurs besoins,
 décider de soumettre une institution à la convention.
 Art. 7 Conditions générales
 1 En cas d'hébergement de personnes provenant d'autres cantons parties à la convention, les institutions soumises à la convention appliquent exclusivement les dispositions de la
 convention et ses normes d'exécution.
 2 Elles respectent notamment la procédure des demandes de garantie financière, les règles de facturation qui en découlent ainsi que les directives émises en la matière par l'autorité
 cantonale.
-3 Le département de la solidarité et de l'emploi et le département de l'instruction publique, chacun dans son domaine de compétence, sont chargés d'assurer le respect des exigences
-posées par les articles 33 et 34 de la convention.
-Art. 8 Conditions spécifiques au domaine A - institutions résidentielles pour enfants et adolescents
+3 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1), chacun dans son domaine de compétence, sont chargés
+d'assurer le respect des exigences posées par les articles 33 et 34 de la convention.
+Art. 8 Conditions spécifiques au domaine A – institutions résidentielles pour enfants et adolescents
 1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice d'une autorisation délivrée par l'office de la jeunesse en vertu de la loi sur
 l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989.
 2 Elles doivent, en outre, se conformer aux conditions de reconnaissance et de surveillance ainsi qu'aux critères de qualité et de financement fixés par la loi sur la coordination, le
 contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994, et par son règlement d'application, du 2 novembre
 1994.
-Art. 9 Conditions spécifiques au domaine B - institutions pour personnes handicapées adultes
+Art. 9 Conditions spécifiques au domaine B – institutions pour personnes handicapées adultes
 1 Les institutions pour personnes handicapées adultes soumises à la convention doivent être au bénéfice d'une autorisation d'exploitation prévue par la loi sur l'intégration des
 personnes handicapées, du 16 mai 2003.
 2 Elles doivent, par conséquent, se conformer aux conditions de reconnaissance, de surveillance ainsi qu'aux critères de qualité et de financement fixés par cette loi et son règlement
 d'application, du 26 novembre 2003.
-Art. 10 Conditions spécifiques au domaine C - institutions résidentielles de thérapie et réhabilitation en matière de dépendances
+Art. 10 Conditions spécifiques au domaine C – institutions résidentielles de thérapie et réhabilitation en matière de dépendances
 1 Les institutions à caractère résidentiel de thérapie et réhabilitation dans le domaine de la dépendance sont, par analogie avec les institutions du domaine B, soumises aux dispositions
-des chapitres IV, section 2, VIII et IX de la loi sur l'intégration des personnes handicapées, du 16 mai 2003.
-2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue Alcool) de l'office fédéral de la santé publique.
-Art. 11 Conditions spécifiques au domaine D - institutions de formation scolaire spéciale en externat
+des chapitres IV, section 2, VIII et IX de la loi sur l’intégration des personnes handicapées, du 16 mai 2003.
+2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue Alcool) de l'Office fédéral de la santé publique.
+Art. 11 Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en externat
 Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de la jeunesse, en vertu du règlement relatif à la reprise des mesures de
 formation scolaire spéciale de l'assurance-invalidité, du 10 décembre 2007.
 Art. 12 Contrôle et sanction
-1 Le département de la solidarité et de l'emploi et le département de l'instruction publique vérifient régulièrement, chacun dans son domaine de compétence, le respect des conditions
-posées par les articles 7 à 11.
+1 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1) vérifient régulièrement, chacun dans son domaine de
+compétence, le respect des conditions posées par les articles 7 à 11.
 2 Si une institution ne respecte que partiellement les exigences relatives à la convention, le département concerné lui impartit un délai pour se mettre en conformité. L'office de liaison
 en informe le secrétariat général de la conférence suisse des directeurs des affaires sociales.
 
 3 L'institution qui ne se met pas en conformité dans le délai imposé est retirée de la liste des institutions soumises à la convention.
 Art. 13 Liste des institutions soumises à la convention
-1 Le secrétariat aux institutions et la direction générale de l'action sociale tiennent à jour, chacun dans son domaine de compétence, la liste des institutions soumises à la convention.
+1 Le secrétariat aux institutions et la direction générale de l’action sociale tiennent à jour, chacun dans son domaine de compétence, la liste des institutions soumises à la convention.
 2 Conformément à l'article 32 de la convention, la liste des institutions est classée en fonction des domaines (A, B, C ou D) et des méthodes de compensation des coûts (forfait ou
 déficit).
 3 En plus de ces éléments, la liste mentionne également, par institution :
@@ -119,7 +119,7 @@ des subventions préalablement versées par la Confédération.
 Art. 16 Disposition transitoire relative à la liste initiale des institutions soumises à la convention
 1 Conformément à l'article 43 de la convention, les institutions du domaine A qui, au moment de l'adhésion par le canton à la convention, figurent sur la liste de l'ancienne convention
 relative aux institutions, du 2 février 1984, sont automatiquement reportées sur les listes A et D de la convention.
-2 La liste des institutions des domaines B et C est déposée par l'office de liaison auprès du secrétariat général de la conférence suisse des directeurs de l'action sociale 6 mois au plus
+2 La liste des institutions des domaines B et C est déposée par l'office de liaison auprès du secrétariat général de la conférence suisse des directeurs de l’action sociale 6 mois au plus
 tard après l'adhésion du canton à la convention.
 
 RSG
@@ -130,10 +130,17 @@ K 1 37.01
 
 R d’exécution de la convention intercantonale relative aux institutions sociales
 
-Modification : néant
-
 Date d'adoption
-06.02.2008
 
 Entrée en vigueur
+
+06.02.2008
+
 14.02.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/2, 6/1b, 7/3, 12/1)
