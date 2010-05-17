@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170244/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 30 mai 1969 (a)
 (Entrée en vigueur : 29 juillet 1969)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur les épizooties, du 1 er juillet 1966, et son ordonnance d'exécution, du 27 juin 1995 (ci-après : ordonnance fédérale sur les épizooties); (23)
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur les épizooties, du 1 er juillet 1966, et son ordonnance d'exécution, du 27 juin 1995 (ci-après : l’ordonnance fédérale sur les épizooties); (23)
 vu l'ordonnance fédérale concernant l'abattage d'animaux et le contrôle des viandes, du 23 novembre 2005; (23)
 vu l'ordonnance fédérale concernant l'élimination des sous-produits d'origine animale, du 23 juin 2004 (OESPA); (23)
 vu l'ordonnance fédérale concernant l'importation, le transit et l'exportation d'animaux et de produits animaux, du 18 avril 2007 (OITE), (23)
@@ -28,10 +28,11 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (23) Haute surveillance
-1 La haute surveillance et la direction de la police des épizooties entrent dans les attributions du département de l'économie et de la santé (ci-après : département) et dans celles du
-service de la consommation et des affaires vétérinaires (ci-après : service).
+1 La haute surveillance et la direction de la police des épizooties entrent dans les attributions du département des affaires régionales, de l'économie et de la santé (25) (ci-après :
+département) et dans celles du service de la consommation et des affaires vétérinaires (ci-après : service).
 2 Le service est notamment chargé de l'application du présent règlement.
-3 Le département des institutions est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27, 29 à 32).
+3 Le département de la sécurité, de la police et de l’environnement (25) est compétent en matière de police des chiens et des animaux dangereux et du transport d'animaux (art. 26, 27,
+29 à 32).
 Art. 2 (23) Compétences
 Le service est autorisé à se mettre directement en relation, pour les affaires de sa compétence, avec les services fédéraux, les autorités cantonales et communales, les associations,
 syndicats ou corporations et les particuliers.
@@ -76,8 +77,8 @@ son activité.
 Art. 18(23) Contrôle
 Chaque année, le tiers des ruchers doit être contrôlé. Pour chaque visite, un rapport d'inspection doit être établi par l'organe de contrôle et transmis au service dans les meilleurs délais.
 Art. 19(23) Indemnités
-Les indemnités allouées annuellement aux inspecteurs des ruchers sont fixées dans le règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses
-services, du 22 août 2006.
+Les indemnités allouées annuellement aux inspecteurs des ruchers sont fixées dans le règlement fixant les émoluments perçus par le département des affaires régionales, de
+l'économie et de la santé(25) et ses services, du 22 août 2006.
 Art. 20(20) Durée du mandat
 1 Les inspecteurs de ruchers et leurs suppléants sont nommés pour une durée indéterminée.
 2 Ils sont considérés comme démissionnaires dès qu'ils atteignent l'âge de 70 ans révolus.
@@ -118,7 +119,8 @@ Art. 27 Sanctions
 1 Est punissable : le propriétaire ou détenteur d’un chien, qui excite cet animal ou ne le retient pas, lorsqu’il :
 a) attaque, poursuit ou effraie les passants sur la voie publique, quand même il n’en résulte aucun mal ni dommage;
 b) attaque ou poursuit les personnes inoffensives, même dans une propriété privée.
-2 Le département des institutions (21) peut faire abattre tout chien ou autre animal qui blesse grièvement quelqu’un ou qui effraie ou poursuit habituellement les gens.
+2 Le département de la sécurité, de la police et de l’environnement (25) peut faire abattre tout chien ou autre animal qui blesse grièvement quelqu’un ou qui effraie ou poursuit
+habituellement les gens.
 Art. 28(23) Mesures sanitaires
 1 En cas de morsure, le propriétaire ou détenteur d'un animal est tenu de fournir, dans chaque cas et dans le plus bref délai, au service, un certificat sanitaire établi pour la circonstance
 par un vétérinaire diplômé.
@@ -144,8 +146,8 @@ transports.
 4 La mention dans le permis de circulation n’est pas nécessaire pour le transport occasionnel, par leurs détenteurs, d’animaux élevés ou introduits dans leurs exploitations comme bétail
 de rente ou d’engraissement.
 Art. 32 Retrait du permis de circulation et des plaques de contrôle
-Le département des institutions (21) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des plaques de contrôle des véhicules qui ne
-sont pas reconnus propres à de tels transports.
+Le département de la sécurité, de la police et de l’environnement (25) peut, sans préjudice d’éventuelles sanctions pénales, prononcer le retrait du permis de circulation et des plaques
+de contrôle des véhicules qui ne sont pas reconnus propres à de tels transports.
 
 Section 4 Trafic frontalier
 Art. 33(23) Autorisations
@@ -165,8 +167,8 @@ Les animaux ne peuvent être conduits en estivage sur territoire français que s
 a) ils doivent avoir fait l'objet d'une visite vétérinaire officielle préalable;
 b) ils doivent avoir subi les traitements, et le cas échéant les vaccinations, ordonnés par le vétérinaire cantonal;
 c) ils doivent être séparés du bétail étranger par une double clôture;
-d) le pâturage sur lequel ils sont conduits doit être équipé de chalets ou d'abris fermés et pourvus de nourriture et d'eau en suffisance.
 
+d) le pâturage sur lequel ils sont conduits doit être équipé de chalets ou d'abris fermés et pourvus de nourriture et d'eau en suffisance.
 Art. 36 Vaccinations
 1 Les vaccinations obligatoires prescrites par le vétérinaire cantonal doivent être effectuées par des vétérinaires diplômés, autorisés par le Conseil d’Etat à pratiquer dans le canton.
 2 A défaut de vétérinaire, le service prend toutes dispositions pour assurer les vaccinations en cas de nécessité épizootique. (23)
@@ -241,8 +243,8 @@ Il est interdit de nourrir des porcs, même occasionnellement, avec des produits
 animale, du 23 juin 2004, sans autorisation écrite du service.
 Art. 53(23) Installations
 L'autorisation n'est délivrée qu'aux exploitants qui disposent d'une installation conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
-Art. 54(23) Traitement des déchets
 
+Art. 54(23) Traitement des déchets
 Les déchets doivent subir un traitement conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
 Art. 55 Récipients
 Les récipients, objets et véhicules utilisés au transport des déchets doivent être nettoyés et désinfectés après chaque emploi au moyen d’un désinfectant efficace.
@@ -322,8 +324,8 @@ La révocation ou la modification de toute mesure de police des épizooties n’
 
 Chapitre VI Indemnités allouées pour les dommages causés par les épizooties
 Section 1 Indemnités pour animaux contaminés
-Art. 71 Définition
 
+Art. 71 Définition
 1 Les animaux sont contaminés :
 a) s’ils présentent des symptômes caractéristiques et des lésions organiques de maladies;
 b) si l’on peut présumer qu’ils aient été récemment, directement ou indirectement exposés à la contagion.
@@ -403,9 +405,9 @@ Les frais de vaccination sont à la charge du propriétaire de l’animal.
 Art. 97B(5) Vaccination d’autres animaux
 Lorsque les circonstances l’exigent, le vétérinaire cantonal peut rendre obligatoire la vaccination d’autres animaux.
 Art. 98(5) Frais pour bétail bovin, ovin, caprin
+
 Pour le bétail bovin, ovin et caprin, l’Etat prend en charge :
 a) la totalité des frais lorsque la vaccination est obligatoire;
-
 b) les frais de vaccin lorsqu’il s’agit de vaccinations volontaires.
 Art. 98A(23)
 Art. 98B(6) Frais pour examens
@@ -490,6 +492,7 @@ a. : 4/g, 16, 24, section 12 du chap. IV (56), section 14 du chap. IV (59, 59A, 
 section 7 du chap. IX (103, 104), section 8 du chap. IX (105), section 9 du chap. IX (106), section 10 du chap. IX (107), section 11 du chap. IX (107A, 107B), section 12 du
 chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107J, 107K, 107L)
 24. n.t. : rectification selon 7C/1, B 2 05 (31/2)
+25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 27/2, 32)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -519,3 +522,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 10.12.2007 01.01.2008
 
 11.11.2008 11.11.2008
+18.05.2010 18.05.2010
