@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/174012/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Tableau historique
 du 9 mai 1952
 (Entrée en vigueur : 18 mai 1952)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels (ci-après : loi fédérale) et son ordonnance d’exécution du 27 mai 1924;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels (ci‑après : la loi fédérale) et son ordonnance d’exécution du 27 mai 1924;
 vu le titre IX de la 4 e partie de la loi générale sur les contributions publiques, du 9 novembre 1887, (13)
 arrête :
 
@@ -40,7 +40,7 @@ prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la valeur du prix promis en échange
 d’un versement ou lors de la conclusion d’un contrat dépendent pour une large part du hasard.
 Art. 2 (13) Requête
-1 L'autorisation doit être demandée par écrit au département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service).
+1 L'autorisation doit être demandée par écrit au département des affaires régionales, de l'économie et de la santé (14), soit pour lui le service du commerce (ci-après : service).
 2 Le service peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des lots et
 l'expertise de ceux-ci aux frais des organisateurs.
 Art. 3 (13) Exigence de l’autorisation cantonale
@@ -230,6 +230,10 @@ du droit des pauvres
 01.12.2006
 01.12.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : chap. V
 Création du RSG
@@ -249,3 +253,4 @@ a. : 8
 12. n.t. : 2, 3, 7, 11/2, 11/3, 12, 13/1, 14, 15/1b 5°, 18, 19 (note), 20, 21 (note), 22 (note), 22A, 23 (note), 24 (note)
 13. n. : 2° cons., ( d. : chap. VI >> chap. VII) chap. VI, ( d. : 22A-24 >> 30-32) 23, 24, 25, 26, 27, 28, 29;
 n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 18, 20, 31/1
+14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
