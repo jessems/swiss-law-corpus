@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.08"
 title: "Règlement de la commission consultative sur les questions énergétiques"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178189/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31680"
 format: "pdf"
 ---
@@ -19,19 +19,19 @@ Tableau historique
 du 26 avril 1989
 (Entrée en vigueur : 4 mai 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 160C de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur l’énergie, du 18 septembre 1986;
 vu le règlement d’application de la loi sur l’énergie, du 31 août 1988,
 arrête :
 Art. 1 (2) Institution
-Il est constitué une commission consultative sur les questions énergétiques, rattachée au département du territoire (5) (ci-après : la commission).
+Il est constitué une commission consultative sur les questions énergétiques, rattachée au département chargé de l’environnement (7) (ci-après : la commission).
 Art. 2 Compétences
 En vue de favoriser la concertation entre les milieux intéressés, la commission est chargée d’émettre des avis ou de formuler des propositions à l’intention du Conseil d’Etat sur les
 questions relatives à la politique cantonale de l’énergie. Elle est en partie chargée d’examiner le projet de conception cantonale en matière d’énergie.
 Art. 3 (1) Composition
 La commission se compose :
-a) du conseiller d’Etat chargé du département du territoire; (5)
+a) du conseiller d’Etat chargé du département chargé de l’environnement (7);
 b) d’un membre de chaque parti politique représenté au Grand Conseil et désigné par ce dernier; (2)
 c) du président des Services industriels de Genève; (2)
 d) de 2 représentants d’exécutifs communaux proposés par l’Association des communes genevoises; (2)
@@ -44,7 +44,7 @@ associations et organisations professionnelles intéressés.(4)
 2 La durée de leurs fonctions correspond à la législature du Grand Conseil.
 3 En cas de démission ou de vacances, il est procédé à leur remplacement conformément à la procédure prévue à l’alinéa 1.
 Art. 5 Présidence et secrétariat
-1 La commission est présidée par le conseiller d’Etat chargé du département du territoire. (5)
+1 La commission est présidée par le conseiller d’Etat chargé du département chargé de l’environnement (7).
 2 Elle désigne un vice-président, choisi parmi ses membres.
 3 Le délégué à l’énergie assiste aux séances avec voix consultative.
 4 Le service de l’énergie (6) assure le secrétariat de la commission. (3)
@@ -78,6 +78,7 @@ Entrée en vigueur
 12.06.2002
 28.02.2006
 11.11.2008
+18.05.2010
 
 06.01.1994
 07.05.1998
@@ -85,6 +86,7 @@ Entrée en vigueur
 20.06.2002
 28.02.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 1, 3, 5/1, 5/4
@@ -93,3 +95,4 @@ Modifications :
 4. n. : 3/g; n.t. : 4/1
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
 6. n.t. : rectification selon 7C/1, B 2 05 (5/4)
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 3/a, 5/1)
