@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "C 1 21.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les Hautes écoles spécialisées (AHES) à partir de 2005"
+title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les Hautes écoles spécialisées à partir de 2005"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/170342/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30932"
 format: "pdf"
 ---
 
-Loi autorisant le Conseil d'Etat à adhérer à
-l'accord intercantonal sur les Hautes écoles
+Loi autorisant le Conseil d’Etat à adhérer à
+l’accord intercantonal sur les Hautes écoles
 spécialisées à partir de 2005
 (L-AHES)
 
@@ -27,8 +27,9 @@ Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l'accord intercantonal sur les Hautes écoles spécialisées (AHES) à partir de 2005, adopté par
 la Conférence des cantons signataires de l'AHES, le 12 juin 2003, dont le texte est joint à la présente loi.
 Art. 2 Exécution et autorisation
-1 Le Conseil d'Etat et, sur délégation, le département de l'instruction publique sont chargés de l'exécution de l'accord.
-2 Le département de l'instruction publique est autorisé à transmettre aux instances compétentes, sous la forme prescrite, les données nécessaires à l'exécution de l'accord.
+1 Le Conseil d'Etat et, sur délégation, le département de l'instruction publique, de la culture et du sport (1) sont chargés de l'exécution de l'accord.
+2 Le département de l'instruction publique, de la culture et du sport (1) est autorisé à transmettre aux instances compétentes, sous la forme prescrite, les données nécessaires à
+l'exécution de l'accord.
 3 Le Grand Conseil est saisi chaque année par le Conseil d'Etat d'un rapport portant sur l'application de l'accord.
 Art. 3 Clause abrogatoire
 La loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les Hautes écoles spécialisées (AHES) pour les années 1999 à 2005, du 13 avril 2000, est abrogée.
@@ -52,4 +53,9 @@ partir de 2005
 
 26.05.2005
 
-Modification : néant
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
