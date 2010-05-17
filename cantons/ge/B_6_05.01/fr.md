@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2007-06-01"
-source: "https://www.lexfind.ch/tolv/173971/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 31 octobre 1984
 (Entrée en vigueur : 1 er janvier 1985)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département du territoire (11) (ci-après : le département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : loi), et du présent
-règlement.
+1 Le département de l’intérieur et de la mobilité (13) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : la loi), et
+du présent règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
 
 Chapitre II Conseil municipal
@@ -403,11 +403,13 @@ vigueur
 26.02.2003
 28.02.2006
 20.12.2006
+18.05.2010
 
 03.12.2001
 06.03.2003
 28.02.2006
 01.06.2007
+18.05.2010
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -427,3 +429,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 10. n. : 23/3; n.t. : 23 (note); a. : 1/3-5
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. a. : 56/1c (d. : 56/1d >> 56/1c)
+13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
