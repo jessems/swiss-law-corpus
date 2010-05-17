@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/175739/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'av
 du 18 mars 1996; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du
 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi
 fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
-a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique;
+a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique, de la culture et du sport (16);
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, au Tribunal cantonal des assurances sociales et au Tribunal administratif pour l'instruction des cas dont ils sont saisis; (1)
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
@@ -179,8 +179,8 @@ donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce 
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
-2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 
+2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
 Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
@@ -260,8 +260,8 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
-1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 
+1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
@@ -345,8 +345,8 @@ représentation diplomatique ou consulaire suisse à l’étranger le dernier jo
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
-3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
 
+3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
@@ -422,8 +422,8 @@ Art. 57 Procédure et décision
 Chapitre II Correction d’erreurs de calcul et de transcription
 Art. 58 Principe et délai
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
-notification par l’autorité qui les a commises.
 
+notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
 
 Chapitre III Rappel d’impôt
@@ -629,6 +629,24 @@ Entrée en vigueur
 
 01.01.2002
 
+1. n. : 12/1r; n.t. : 12/1, 12/1c
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n. : 29A
+4. n.t. : 79/1, 80, 81
+5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
+6. n.t. : 12/1 phr. 1, 12/1i
+7. n.t. : 12/1 phr. 1
+8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
+9. n.t. : 12/1 phr. 1
+10. n.t. : 78; a. : 23
+11. n.: 12/1t; n.t. : 12/1 phr. 1
+12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+a. : 45, 46, 47, 48, 52/4
+13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
+14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
+15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
+n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
+
 19.05.2005
 30.05.2006
 23.06.2006
@@ -663,21 +681,10 @@ Entrée en vigueur
 24.11.2009
 01.01.2010
 
+16. n.t. : rectification selon 7C/1, B 2 05 (12/1a)
+
+18.05.2010
+
+18.05.2010
+
 Modifications :
-1. n. : 12/1r; n.t. : 12/1, 12/1c
-2. n.t. : rectification selon 7C/1, B 2 05 (12)
-3. n. : 29A
-4. n.t. : 79/1, 80, 81
-5. n.t. : rectification selon 7C/1, B 2 05 (12/1p)
-6. n.t. : 12/1 phr. 1, 12/1i
-7. n.t. : 12/1 phr. 1
-8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l
-9. n.t. : 12/1 phr. 1
-10. n.t. : 78; a. : 23
-11. n.: 12/1t; n.t. : 12/1 phr. 1
-12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
-a. : 45, 46, 47, 48, 52/4
-13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n)
-14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1
-15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A;
-n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
