@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/169721/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -181,7 +181,7 @@ f) les bains, plages et piscines publics, ainsi que la jetée des Pâquis;
 g) les locaux employés pour la vente de denrées alimentaires;
 h) les places de jeux pour enfants, ainsi que les pataugeoires;
 i) les pelouses, massifs de fleurs et plantations des promenades, jardins et parcs publics;
-j) les parcs publics, tels que désignés par arrêté du département en charge du service de la consommation et des affaires vétérinaires (ci-après : le département).
+j) les parcs publics, tels que désignés par arrêté du département chargé du service de la consommation et des affaires vétérinaires (ci-après : département).
 2 Les chiens ne sont pas non plus admis :
 a) dans les réserves naturelles et forestières, ainsi que dans les secteurs mis à ban;
 
@@ -262,7 +262,7 @@ efficace aux salissures provoquées par les déjections canines, notamment, en d
 Chapitre VIII Dispositions administratives et émoluments
 Art. 30 Emoluments
 1 Le service perçoit pour toute autorisation, décision et intervention faite en application de la loi et du présent règlement un émolument qui est fixé au tarif temps-horaire prévu par le
-règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services, du 22 août 2006.
+règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé(3) et ses services, du 22 août 2006.
 2 Les autorisations ne sont délivrées que contre paiement des émoluments administratifs.
 Art. 31 Accès aux banques de données
 1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de sécurité municipaux, la police et les collaborateurs du service
@@ -294,10 +294,13 @@ Entrée en vigueur
 
 15.09.2008
 11.11.2008
+18.05.2010
 
 01.10.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n. : 27/2m, 27/2n, 27/2o
 2. n.t. : rectification selon 7C/1, B 2 05 (23/2a)
+3. n.t. : rectification selon 7C/1, B 2 05 (30/1)
