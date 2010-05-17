@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.14"
 title: "Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire"
 lang: "fr"
-version: "2008-07-03"
-source: "https://www.lexfind.ch/tolv/171371/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31030"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ Tableau historique
 du 9 février 1983
 (Entrée en vigueur : 1 er juin 1982)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 135, alinéa 2, de la loi sur l’instruction publique, du 6 novembre 1940,
 arrête :
 Art. 1 Principe
-Pour l’enseignement des branches suivantes, assumé ou non par les titulaires de classes, le département de l’instruction publique (ci-après : département) peut faire appel à des
-maîtresses et maîtres de disciplines spéciales :
+Pour l’enseignement des branches suivantes, assumé ou non par les titulaires de classes, le département de l’instruction publique, de la culture et du sport (5) (ci-après : département)
+peut faire appel à des maîtresses et maîtres de disciplines spéciales :
 a) dessin;
 b) travaux manuels;
 c) activités créatrices sur textiles;
@@ -166,14 +166,17 @@ Entrée en vigueur
 28.03.2001
 12.06.2002
 25.06.2008
+18.05.2010
 
 22.11.1990
 05.04.2001
 01.09.2002
 03.07.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 4/c
 2. a. : 3/1a
 3. n.t. : 11/2, 12/4
 4. n.t. : 11/2, 12/4
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
