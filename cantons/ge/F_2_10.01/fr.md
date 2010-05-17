@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/179450/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 9 mars 2009
 (Entrée en vigueur : 17 mars 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi fédérale), et ses ordonnances d'exécution;
 vu l’ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007 (ci-après : l’ordonnance);
 vu la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988,
@@ -32,7 +32,7 @@ a) de l'accord entre la Confédération suisse, d’une part, et la Communauté 
 ou
 b) de l'accord amendant la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange, du 21 juin 2001.
 Art. 2 Départements compétents
-1 Le département des institutions et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
+1 Le département de la sécurité, de la police et de l’environnement (2) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
 2 Ils peuvent déléguer tout ou partie de leurs attributions aux offices qui leur sont subordonnés, soit en particulier l'office cantonal de la population et l'office cantonal de l'inspection et
 des relations du travail.
 
@@ -106,9 +106,10 @@ a) demandes de courte durée (art. 19, al. 4, lettre b, et 34 de l’ordonnance)
 50 F
 
 b) demandes d'autorisation pour l'exercice d'une première activité des requérants d'asile et des personnes admises à titre provisoire
+
 50 F
-c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial
-200 F
+
+c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 200 F
 d) demande de passage d'une activité salariée à une activité indépendante
 
 200 F
@@ -118,9 +119,13 @@ e) demandes d'autorisation de séjour à l'année
 300 F
 
 f) demandes de changement d'emploi soumises à contrôle pour les ressortissants étrangers résidents et les frontaliers
+
 50 F
+
 g) demandes de prolongation et de renouvellement des autorisations ne nécessitant pas un examen approfondi
+
 50 F
+
 h) demandes de prolongation et de renouvellement des autorisations nécessitant un examen approfondi
 
 150 F
@@ -193,8 +198,11 @@ Entrée en vigueur
 17.03.2009
 
 26.08.2009
+18.05.2010
 
 03.09.2009
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 4/3
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
