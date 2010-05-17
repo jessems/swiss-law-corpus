@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10"
 title: "Loi sur les routes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172639/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31163"
 format: "pdf"
 ---
@@ -211,8 +211,8 @@ Art. 28(29) Eclairage et signalisation
 1 L'éclairage des voies publiques communales est à la charge des communes.
 2 Les frais de signalisation des voies publiques communales sont à la charge de l'Etat, à l'exclusion des dépenses relatives :
 a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être
-confiées à des mandataires agréés par le département du territoire; l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé
-les frais de fourniture et de pose;
+confiées à des mandataires agréés par le département de l’intérieur et de la mobilité (32); l'entretien et le remplacement de ces installations sont à la charge de la collectivité
+publique qui en a assumé les frais de fourniture et de pose;
 b) à l'entretien et à la consommation d'énergie des signaux éclairés et des bornes lumineuses;
 c) au marquage des chaussées;
 d) à l'établissement et à l'entretien des refuges.
@@ -476,9 +476,10 @@ b) 4 m au moins pour tous les autres arbres.
 2 Sur l’espace réservé à l’élargissement définitif des voies, les plantations existantes peuvent être maintenues à titre précaire et à condition de se trouver aux distances fixées ci-dessus
 de la limite actuelle de la voie.
 Art. 75(16) Enlèvement d’arbres
-L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département du territoire (28).
+L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’intérieur et de la
+mobilité(32).
 Art. 76 Taille des arbres et haies
-Les propriétaires sont tenus de couper jusqu’à une hauteur de 4,50 m au-dessus du niveau de la chaussée toutes les branches qui s’étendent sur la voie publique. Les haies doivent
+Les propriétaires sont tenus de couper jusqu’à une hauteur de 4,50 m au‑dessus du niveau de la chaussée toutes les branches qui s’étendent sur la voie publique. Les haies doivent
 être taillées aux hauteurs fixées à l’article 70 et ne pas empiéter sur la voie publique.
 
 Chapitre V Mesures administratives, recouvrement des frais, sanctions et recours
@@ -505,8 +506,8 @@ ordonnances de l’autorité compétente. (16)
 renseignement.
 Art. 82 Travaux d’office
 1 En cas d’urgence, les mesures qui n’ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d’office.
-2 Toutefois, en cas de dommage imminent, l’autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 
+2 Toutefois, en cas de dommage imminent, l’autorité compétente peut prendre immédiatement les mesures nécessaires. Elle en informe les intéressés dans les délais les plus courts.
 3 Dans les autres cas, si le délai d’exécution est expiré sans résultat, il n’est procédé d’office aux mesures ordonnées qu’à l’échéance d’un nouveau délai de 5 jours au moins, imparti
 par lettre recommandée.
 4 Les dispositions du chapitre III sont réservées.
@@ -584,6 +585,7 @@ Sont abrogés :
 a) la loi générale, du 15 juin 1895, sur les routes, la voirie et les cours d’eau (et son annexe);
 b) les articles 30 et 32 de la loi, du 9 mars 1929, sur l’extension des voies de communication et l’aménagement des quartiers ou localités;
 c) la loi du 26 octobre 1954 concernant la classification des routes communales principales;
+
 d) les annexes à la loi sur les routes. (7)
 
 RSG
@@ -673,8 +675,10 @@ Entrée en vigueur
 08.04.2008
 
 18.09.2008
+18.05.2010
 
 01.01.2009
+18.05.2010
 
 Modifications et commentaires :
 1. a. : 93-95
@@ -717,3 +721,4 @@ n.t. : section 2 du chapitre I, 2, 3, 15/2
 30. n.t. : 4/2, 15, 96/2
 c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructions et des technologies de l’information
 31. n.t. : 93 (note), 93/1; a. : 94
+32. n.t. : rectification selon 7C/1, B 2 05 (28/2a, 75)
