@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2009-01-29"
-source: "https://www.lexfind.ch/tolv/170402/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 18 avril 2007
 (Entrée en vigueur : 26 avril 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur la navigation dans les eaux genevoises, du 17 mars 2006 (ci‑après : loi);
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur la navigation dans les eaux genevoises, du 17 mars 2006 (ci‑après : la loi);
 vu la loi sur le domaine public, du 24 juin 1961,
 arrête :
 
@@ -28,15 +28,15 @@ Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement a pour but de déterminer les conditions applicables à la navigation, à l'amarrage, au stationnement des bateaux, ainsi qu’à l’usage des ports, des quais et des
 installations portuaires.
-Art. 2 Compétences du département des institutions
-Le département des institutions est compétent pour :
+Art. 2 Compétences du département de la sécurité, de la police et de l’environnement (4)
+Le département de la sécurité, de la police et de l’environnement (4) est compétent pour :
 a) assurer la police et la sécurité de la navigation;
 b) délivrer les permis de conduire et de navigation;
 c) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées à une autre autorité;
 d) autoriser les manifestations nautiques;
 e) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau touche le territoire d'autres cantons.
-Art. 3 Compétences du département du territoire
-1 Le département du territoire (ci-après : département) est compétent pour :
+Art. 3 Compétences du département de l’intérieur et de la mobilité (4)
+1 Le département de l’intérieur et de la mobilité (4) (ci-après : département) est compétent pour :
 a) émettre des préavis en matière de construction, d'exploitation et de surveillance d'installations portuaires;
 b) prendre toutes mesures relatives à la protection des eaux;
 c) désigner les membres de la commission des ports;
@@ -92,8 +92,8 @@ Art. 12 Conditions de délivrance des autorisations
 a) le détenteur doit être domicilié dans le canton de Genève; (2)
 b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids); (2)
 c) le bateau doit être immatriculé dans le canton de Genève;
-d) la place octroyée doit être occupée par le bateau bénéficiant de l'autorisation;
 
+d) la place octroyée doit être occupée par le bateau bénéficiant de l'autorisation;
 e) la place octroyée doit être occupée au plus tard le 1 er juin de chaque année, sauf autorisation spéciale du service (1);
 f) d'entente avec le service (1), le détenteur peut mettre sa place à disposition d'un tiers pour une durée déterminée. L'embarcation du tiers doit être immatriculée et correspondre
 aux caractéristiques de la place;
@@ -192,8 +192,8 @@ Art. 21 Interdiction de monter sur les bateaux
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
 Art. 22 Entretien des bateaux
 1 Les bateaux dont le détenteur est au bénéfice d'une autorisation d'amarrage ou de dépôt sur le domaine public doivent être maintenus en permanence en parfait état d’entretien et de
-propreté.
 
+propreté.
 2 En cas de défaut d'entretien ou de propreté, le service met le détenteur en demeure d'y remédier et lui impartit un délai à cet effet. Si une nouvelle mise en demeure doit être adressée
 au même détenteur dans un délai de 2 ans après la première, le service peut retirer l'autorisation d'amarrage ou de dépôt.(2)
 3 Les eaux polluées des bateaux doivent être dépotées à terre. (2)
@@ -228,17 +228,19 @@ conformément aux directives.
 Art. 30 Emplacements à laisser libres
 Les épuisoirs, les abords des grues, ainsi que les accès aux installations portuaires, doivent rester libres en tout temps.
 Art. 31 Manifestations nautiques
-Les requêtes pour les manifestations nautiques doivent être présentées au département des institutions 30 jours au moins avant la date de la manifestation.
+Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité, de la police et de l’environnement (4) 30 jours au moins avant la date de la
+manifestation.
 
 Chapitre VII Signalisation
 Art. 32 Signalisation de la voie navigable
-1 Le département des institutions fixe le lieu et le genre de signaux à installer ou à enlever.
+1 Le département de la sécurité, de la police et de l’environnement (4) fixe le lieu et le genre de signaux à installer ou à enlever.
 2 Le département assure la mise en place et l'entretien de la signalisation.
 Art. 33 Signalisation des bateaux de pêche
 La signalisation des bateaux de pêche prévue par l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978, doit être enlevée lorsque l'activité relative à la
 signalisation n'est plus exercée.
 Art. 34 Pose de bouées
-1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département des institutions.
+1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité, de la police et de
+l’environnement(4).
 2 Les bouées doivent être conformes aux prescriptions fédérales.
 
 Chapitre VIII Mesures et sanctions
@@ -247,7 +249,7 @@ Les bateaux mis en fourrière sont inventoriés et conservés par la police soit
 Art. 36 Procédure de mise en fourrière
 1 La police informe le détenteur du bateau, par lettre signature, de la mise en fourrière et le somme de retirer ce dernier dans un délai de 30 jours, à compter de la notification.
 2 Si cette sommation reste sans effet ou si le détenteur est inconnu ou ne peut être atteint, une sommation a lieu par voie édictale.
-3 Trente jours au moins après la sommation par voie édictale, le bateau peut être vendu aux enchères, de gré à gré ou détruit selon son état.
+3 30 jours au moins après la sommation par voie édictale, le bateau peut être vendu aux enchères, de gré à gré ou détruit selon son état.
 4 En cas de vente du bateau, après paiement des frais et de l'émolument de fourrière, le solde actif est consigné pendant 5 ans et, passé ce délai, dévolu à l'Etat.
 Art. 37 Destruction du bateau
 Si les frais engendrés par la remise en état sont supérieurs à la valeur vénale estimée par un expert, le bateau peut être détruit.
@@ -291,8 +293,10 @@ Entrée en vigueur
 01.01.2009
 
 21.01.2009
+18.05.2010
 
 29.01.2009
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -301,3 +305,4 @@ Modifications :
 (d. : 22/2 >> 22/3) 22/2, 38A;
 n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 3. n.t. : 11/4
+4. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
