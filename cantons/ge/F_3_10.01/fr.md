@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10.01"
 title: "Règlement d'exécution de la loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/179312/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31797"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ Tableau historique
 du 15 octobre 2008
 (Entrée en vigueur : 1 er novembre 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 4 et 11 de la loi sur les manifestations sur le domaine public, du 26 juin 2008 (ci-après : la loi),
 arrête :
 Art. 1 Autorité compétente
-Le département des institutions (ci-après : département) est chargé de l'application du présent règlement.
+Le département de la sécurité, de la police et de l’environnement (1) (ci-après : département) est chargé de l'application du présent règlement.
 Art. 2 Procédure d'autorisation
 1 Les demandes d'autorisation au sens de l'article 4 de la loi doivent être présentées au département au moins 30 jours à l'avance. En cas d'événement exceptionnel, ce délai peut être
 réduit à 48 heures.
@@ -57,10 +57,17 @@ F 3 10.01
 
 R d’exécution de la loi sur les manifestations sur le domaine public
 
-Modification : néant
-
 Date d'adoption
-15.10.2008
 
 Entrée en vigueur
+
+15.10.2008
+
 01.11.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
