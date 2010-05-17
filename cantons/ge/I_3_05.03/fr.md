@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/172699/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ Tableau historique
 du 11 août 1993
 (Entrée en vigueur : 1 er septembre 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 125 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur les spectacles et les divertissements, du 4 décembre 1992 (ci‑après : la loi),
 arrête :
 
 Chapitre I Compétences(12)
 Art. 1 (10) Autorités compétentes
-1 Le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : service), est chargé de l'application du présent règlement, sous réserve des
-compétences expressément accordées par la loi au département de l'instruction publique.(12)
-2 Le département de l'instruction publique, soit pour lui le service des loisirs (14), est compétent pour :
+1 Le département des affaires régionales, de l'économie et de la santé (17), soit pour lui le service du commerce (ci-après : service), est chargé de l'application du présent règlement,
+sous réserve des compétences expressément accordées par la loi au département de l'instruction publique, de la culture et du sport(17).(12)
+2 Le département de l'instruction publique, de la culture et du sport (17), soit pour lui le service des loisirs (14), est compétent pour :
 a) recevoir le synopsis et la fiche technique avant la première vision (art. 26 de la loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations d'abaissement de l'âge d'admission aux bals (art. 21, al. 2, de la loi);
 c) recevoir et instruire les requêtes et délivrer les autorisations d'abaissement de l'âge d'admission aux cinémas (art. 25, al. 2, de la loi);
@@ -228,11 +228,13 @@ R concernant les spectacles et divertissements
 11.11.2008
 22.07.2009
 07.10.2009
+18.05.2010
 
 18.12.2007
 11.11.2008
 30.07.2009
 31.10.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 16/2-3
@@ -254,3 +256,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 14. n.t. : rectification selon 7C/1, B 2 05 (1/2, 8/1, 8/2, 15/3, 16/4, 19/2)
 15. n.t. : 12/3
 16. a. : 12/2, 12/3
+17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
