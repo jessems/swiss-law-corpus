@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 10.01"
 title: "Règlement d'application de la loi sur l'information et l'orientation scolaires et professionnelles"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/179231/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31784"
 format: "pdf"
 ---
@@ -82,7 +82,7 @@ b) l'organisation de stages de plus de 3 semaines;
 c) l'évaluation des compétences et des acquis;
 d) le soutien aux adultes pour l'élaboration d'un projet professionnel ou de formation, à la demande d'un tiers;
 e) l'expertise psychologique à la demande d'un tiers assortie d'un rapport.
-2 Le département de l'instruction publique définit les prestations spécifiques qui sont payantes (art. 14, al. 2 et 3, de la loi).
+2 Le département de l'instruction publique, de la culture et du sport (1) définit les prestations spécifiques qui sont payantes (art. 14, al. 2 et 3, de la loi).
 Art. 9 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er avril 2008.
 
@@ -94,10 +94,17 @@ C 2 10.01
 
 R d’application de la loi sur l’information et l’orientation scolaires et professionnelles
 
-Modification : néant
-
 Date d'adoption
-10.03.2008
 
 Entrée en vigueur
+
+10.03.2008
+
 01.04.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (8/2)
