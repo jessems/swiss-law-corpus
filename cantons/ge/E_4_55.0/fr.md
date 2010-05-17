@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes)"
 lang: "fr"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/170004/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30900"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ concordat sur l'exécution des peines privatives
 de liberté et des mesures concernant les adultes
 et les jeunes adultes dans les cantons latins
 (concordat latin sur la détention pénale des
-adultes)(L-CLDPA)
+adultes)
+(L-CLDPA)
 
 E 4 55.0
 
@@ -29,7 +30,7 @@ Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les
 adultes et les jeunes adultes dans les cantons latins, adopté par la conférence latine des chefs des départements de justice et police le 10 avril 2006.
 Art. 2 Exécution
-Le département des institutions est chargé des relations avec les cantons concordataires.
+Le département de la sécurité, de la police et de l’environnement (1) est chargé des relations avec les cantons concordataires.
 Art. 3 Clause abrogatoire
 La loi relative au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin, du 28 novembre 1986, est
 abrogée.
@@ -46,9 +47,12 @@ L autorisant le Conseil d’Etat à adhérer au concordat sur l’exécution des
 mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention
 pénale des adultes)
 
-Modification : néant
-
 Date
 Entrée en
 d'adoption vigueur
 13.10.2006 01.11.2007
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+18.05.2010 18.05.2010
