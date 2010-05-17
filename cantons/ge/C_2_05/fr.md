@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/176385/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -58,8 +58,8 @@ h) corriger un éventuel déséquilibre sur le marché de la formation professio
 i) développer la qualité de la formation et les innovations dans celle-ci.
 3 L’Etat encourage par des subventions et d’autres mesures les buts mentionnés aux lettres a à i de l’alinéa 2 du présent article.
 Art. 4 Autorités compétentes
-1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique (ci-après : département) comme département
-compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
+1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la culture et du sport (7) (ci-après : département)
+comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application.
 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
 Art. 5 Organe d’application
 Par délégation du département, l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office) est chargé, en collaboration avec les services de l’Etat et les
@@ -158,7 +158,7 @@ dans les trois mois qui précèdent le début de la formation.
 2 La visite médicale a lieu auprès d’un médecin au bénéfice d’une autorisation de pratique ou auprès d’une institution médicale officielle genevoise.
 3 La visite médicale auprès d’une institution médicale officielle genevoise est gratuite.
 4 Le médecin donne son avis au moyen de la formule apte ou inapte à entreprendre la formation envisagée. Dans le second cas, il remet un certificat médical motivé à la personne
-concernéeet, le cas échéant, à ses représentants légaux.
+concernée et, le cas échéant, à ses représentants légaux.
 5 La visite médicale a pour but d'évaluer l'état de santé global de la personne concernée en relation avec sa future activité professionnelle. Elle porte notamment sur l'aptitude médicale
 à suivre la formation et à exercer la profession. Elle permet d'aborder avec le jeune ses besoins de santé, de donner si nécessaire des conseils et une orientation pour une prise en
 charge et, en cas de maladie chronique ou de handicap, compatibles avec la future activité professionnelle, de préparer les aménagements nécessaires pour l'accueil et l'intégration
@@ -210,7 +210,7 @@ la préparation de l’examen.
 4 Demeure réservée la possibilité de recours à la procédure de reconnaissance et de validation des acquis au sens de l'article 40 de la présente loi.
 Art. 27 Attestation fédérale de formation
 1 La personne candidate ayant réussi l’examen final ou une procédure de qualification équivalente au sens de l’article 40 de la présente loi reçoit l’attestation fédérale de formation,
-munie du sceau officiel et signée par le conseiller d’Etat ou la conseillère d'Etat en charge du département.
+munie du sceau officiel et signée par la conseillère ou le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des attestations délivrées. Les noms des personnes ayant obtenu cette attestation ainsi que les noms des prestataires de la formation sont publiés.
 Art. 28 Encadrement individuel spécialisé
 1 Les personnes en formation initiale avec attestation, qui rencontrent des difficultés, peuvent bénéficier d’un encadrement adapté à leurs besoins.
@@ -246,7 +246,7 @@ Art. 32 Procédures de qualification
 3 Le département organise les procédures de qualification avec le concours des commissions de formation instituées à l'article 78 de la présente loi.
 Art. 33 Certificat fédéral de capacité
 1 La personne candidate ayant réussi l’examen final ou une procédure de qualification équivalente selon l’article 40 de la présente loi reçoit le certificat fédéral de capacité, muni du
-sceau officiel et signé par le conseiller d’Etat ou la conseillère d'Etat en charge du département.
+sceau officiel et signé par la conseillère ou le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des certificats délivrés. Les noms des personnes ayant réussi leur examen final ainsi que les noms des prestataires de la formation sont publiés.
 Art. 34 Admission aux examens
 1 Sont admises à l’examen final :
@@ -272,7 +272,7 @@ maturité professionnelle.
 5 L’enseignement menant à la maturité professionnelle dispensé dans un établissement public d’enseignement professionnel est gratuit.
 Art. 36 Examen et certificat
 1 La personne en formation possédant un certificat fédéral de capacité et ayant réussi l’examen de maturité professionnelle fédérale reçoit un certificat fédéral de maturité
-professionnelle muni du sceau officiel et signé par le conseiller d’Etat ou la conseillère d'Etat en charge du département.
+professionnelle muni du sceau officiel et signé par la conseillère ou le conseiller d’Etat chargé du département.
 2 Les procédures de qualification peuvent s’effectuer de manière fractionnée et par voie de validation des acquis selon l’article 40 de la présente loi.
 
 Titre IV Formation professionnelle supérieure
@@ -638,7 +638,7 @@ du 21 juin 1985
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 Art. 3 Office pour l’orientation, la formation professionnelle et continue
-1 Par délégation du département, l’office pour l’orientation, la formation professionnelle et continue (ci-après : office) est chargé, en collaboration avec les services de l’Etat, de
+1 Par délégation du département, l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office) est chargé, en collaboration avec les services de l’Etat, de
 l’application des dispositions de la présente loi.
 2 Sont réservées les compétences dévolues par la loi au service des allocations d’études et d’apprentissage ainsi qu’à l’office cantonal de l’inspection et des relations du travail.
 
@@ -925,8 +925,10 @@ L sur la formation professionnelle
 01.05.2009
 
 27.09.2009
+18.05.2010
 
 01.01.2010
+18.05.2010
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -937,3 +939,4 @@ Modifications :
 n.t. : titre VII, chap. II du titre VII, 60/1;
 Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 61/2, 61/3a, 61/3b, 61/6, 64/2, 67/2, 69 (note), 69/1, 70/1, 70/2, 70/3, 71
 6. n.t. : annexe : 100/c, 117/1c
+7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
