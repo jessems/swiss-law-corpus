@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2009-05-21"
-source: "https://www.lexfind.ch/tolv/172967/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172968/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -19,18 +19,18 @@ Tableau historique
 du 12 décembre 1994
 (Entrée en vigueur : 1 er janvier 1995)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
 vu l’ordonnance du Conseil fédéral sur les droits politiques, du 24 mai 1978;
 vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
 vu l’ordonnance du Conseil fédéral du 16 octobre 1991 sur les droits politiques des Suisses de l’étranger, ainsi que la circulaire y relative du Département fédéral des affaires
 étrangères, du 16 octobre 1991;
-vu la loi sur l’exercice des droits politiques, du 15 octobre 1982 (ci-après : loi),
+vu la loi sur l’exercice des droits politiques, du 15 octobre 1982 (ci-après : la loi),
 arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-La chancellerie d'Etat et le département des institutions (7) sont chargés de l’application de la loi et du présent règlement.
+La chancellerie d'Etat(10) est chargée de l’application de la loi et du présent règlement.
 
 Chapitre II Rôles électoraux
 Art. 2 Inscription
@@ -161,8 +161,8 @@ service public à la date des opérations électorales.
 Art. 13 Délégués désignés par le service(9)
 1 Le service peut, dans des cas exceptionnels, désigner des délégués chargés de procéder aux opérations de dépouillement en collaboration avec le président et le vice-président du
 local de vote.
-2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation du département des institutions (7), des membres du service sont désignés pour fonctionner
-comme délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
+2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d’Etat (10), des membres du service sont désignés pour fonctionner comme
+délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
 Art. 14 Instructions
 Des instructions relatives à l’organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque opération électorale.
 
@@ -292,27 +292,16 @@ Art. 32 Montants
 1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent les conditions fixées par
 
 la loi, est fixée comme suit :
-a)
-
-élections fédérales
+a) élections fédérales
 
 10 000 F
 
-b)
-
-élections cantonales autres que celles des magistrats du pouvoir judiciaire et des juges prud’hommes
-
-10 000 F
-
-c)
-
-élections des magistrats du pouvoir judiciaire
+b) élections cantonales autres que celles des magistrats du pouvoir judiciaire et des juges prud’hommes 10 000 F
+c) élections des magistrats du pouvoir judiciaire
 
 2 000 F
 
-d)
-
-élections des juges prud’hommes des groupes employeurs et salariés :
+d) élections des juges prud’hommes des groupes employeurs et salariés :
 1° jusqu’à 500 électeurs
 
 300 F
@@ -326,17 +315,14 @@ d)
 600 F
 
 4° plus de 5 000 électeurs
-e)
-
-élections municipales de la Ville de Genève
-
-f)
-
-élections municipales dans les autres communes :
 
 800 F
+
+e) élections municipales de la Ville de Genève
+
 6 000 F
 
+f) élections municipales dans les autres communes :
 1° communes jusqu’à 500 électeurs
 
 300 F
@@ -359,23 +345,17 @@ Paiement
 
 Chapitre XII Taxes
 Art. 33 Principe
-1 Le service ne peut fournir des listes de données personnelles aux particuliers que sur autorisation du département des institutions (7).
+1 Le service ne peut fournir des listes de données personnelles aux particuliers que sur autorisation de la chancellerie d’Etat (10).
 Tarifs
 
 2 Les tarifs d’impression sont les suivants :
-a)
-
-pour listes d’adresses
+a) pour listes d’adresses
 
 50 F
 
-b)
-
-pour adresses sur étiquettes autocollantes
-jusqu’à 1 000 adresses et par tranche de 1 000
-
+b) pour adresses sur étiquettes autocollantes
 100 F
-
+jusqu’à 1 000 adresses et par tranche de 1 000
 Expédition
 
 3 Pour les votations et élections communales ou spéciales, l’office ou le service facture les frais d’expédition du matériel électoral. Le tarif pour fourniture et mise sous pli des
@@ -432,6 +412,10 @@ Entrée en vigueur
 
 21.05.2009
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 8
 2. n.t. : 7/1, 20/3, 21/1
@@ -445,3 +429,4 @@ n.t. : 9/b, 10/b, 19/1
 9. n.t. : 2/1, 4/1, 4/2, 5/1, 7/1, 9 phr. 1,
 10 phr. 1, 11/1 phr. 1, 11/1b, 13 (note), 16/2, 20/3, 33/4;
 a. : 1/2
+10. n.t. : rectification selon 7C/1, B 2 05 (1, 13/2, 33/1)
