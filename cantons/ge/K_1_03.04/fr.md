@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2010-02-18"
-source: "https://www.lexfind.ch/tolv/178779/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
 Règlement fixant les émoluments perçus par le
 département des affaires régionales, de
-l'économie et de la santé et ses services
+l'économie et de la santé (7) et ses services
 (REmDARES)
 
 K 1 03.04
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Autorités compétentes et montants des émoluments
 Art. 1 Direction générale de la santé
-Le département des affaires régionales, de l'économie et de la santé, soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
+Le département des affaires régionales, de l'économie et de la santé (7), soit pour lui la direction générale de la santé, est autorisé à percevoir les émoluments suivants :
 a) autorisation de pratiquer une profession de la santé :
 1° profession médicale, à l'exception des pharmaciens
 
@@ -402,8 +402,17 @@ zoologique
 
 13° fourrière cantonale :
 – taxe d’entrée administrative (séquestre, mesure, levée de corps, etc.)
+
+40 F
+
 – taxe de garde de jour
+
+20 F
+
 – taxe de transport
+
+50 F
+
 les frais vétérinaires, s’il y a lieu, sont facturés à part (6)
 g) prestations, interventions et contrôles spéciaux, non effectués d'office et ayant occasionné plus de travail que les contrôles habituels ou non prévus par le tarif établi par
 l'Association des chimistes cantonaux de Suisse (lettre a), ou effectué à la demande de tiers (lettre e) : le temps consacré à la prestation, y compris le temps nécessaire
@@ -490,6 +499,89 @@ RSG
 
 Intitulé
 
+I 1 05
+
+L sur les heures d’ouverture des magasins
+
+Date d'adoption
+
+Entrée en vigueur
+
+15.11.1968
+
+01.02.1969
+
+06.12.1968
+29.05.1970
+21.03.1974
+04.12.1980
+26.06.1981
+
+01.02.1969
+21.06.1971
+04.05.1974
+13.12.1980
+01.09.1981
+
+24.06.1983
+07.11.1991
+
+01.01.1984
+11.01.1992
+
+28.04.1994
+16.09.1994
+
+25.06.1994
+24.12.1994
+
+22.09.1995
+11.06.1999
+24.01.2002
+
+18.11.1995
+01.01.2000
+01.12.2002
+
+14.11.2006
+17.11.2006
+13.03.2009
+18.05.2010
+
+14.11.2006
+27.01.2007
+01.07.2009
+18.05.2010
+
+Modifications :
+1. n.t. : 33
+2. n.t. : 33
+3. n.t. : dénomination du département (2)
+4. n. : 14/2, 18/2
+5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A;
+n.t. : 4/e, 8/1, 12, 14, 16, 18-19, 22/2, 24
+6. n.t. : 4/e
+7. n. : section 1 du chap. I, 3A-3B,
+section 2 du chap. I, 25A, 38;
+n.t. : chap. I, 3, 4/b-c, 4/e-h, 5, 7-8, 18, 20, 25, 27, 29, 32/1, 34/3;
+a. : 6, 15/2, 16/2, 26
+8. n.t. : dénomination du département (12, 19)
+9. n. : 14A;
+n.t. : 9/1, section 3 du chap. II, 14, 15
+10. n.t. : 4/h
+11. a. : 33
+12. n. : 6;
+n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18;
+a. : 13
+13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+14. n. : 34A; n.t. : 34
+15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1
+16. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+
+RSG
+
+Intitulé
+
 Date d'adoption
 
 Entrée en vigueur
@@ -517,9 +609,11 @@ santé et ses services
 
 03.06.2009
 10.02.2010
+18.05.2010
 
 01.07.2009
 18.02.2010
+18.05.2010
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -531,3 +625,5 @@ n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
 a. : 1/j ( d. : 1/k-n >> 1/j-m)
 5. n.t. : 1/k
 6. n.t. : 3/1f, 3/1g 1°
+7. n.t. : rectification selon 7C/1, B 2 05
+(intitulé du règlement, 1 phr. 1)
