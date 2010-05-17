@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 15.18"
 title: "Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/179350/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31803"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 15 décembre 2008
 (Entrée en vigueur : 1 er janvier 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et plus particulièrement les articles 26 et 47;
 vu l’ordonnance sur l’assurance-maladie, du 27 juin 1995, et plus particulièrement l'article 33;
 vu l'article 12e, lettre c, de l'ordonnance sur les prestations dans l'assurance obligatoire des soins en cas de maladie, du 29 septembre 1995;
@@ -41,8 +41,8 @@ arrête :
 Art. 1 But
 1 Le présent règlement a pour but de fixer dès le 1 er janvier 2009 le montant du remboursement des mammographies de dépistage du cancer du sein, dans le cadre du programme
 cantonal genevois, par les assureurs-maladies, en cas de régime sans convention.
-2 Le département de l’économie et de la santé fixe la procédure relative à l’organisation des mammographies de dépistage du cancer du sein dans le cadre du programme cantonal
-genevois.
+2 Le département des affaires régionales, de l’économie et de la santé (1) fixe la procédure relative à l’organisation des mammographies de dépistage du cancer du sein dans le cadre
+du programme cantonal genevois.
 Art. 2 Forfait
 Le montant forfaitaire du remboursement pour la réalisation des mammographies de dépistage du cancer du sein est fixé à 197,15 F.
 Art. 3 Négociations
@@ -62,10 +62,17 @@ K 1 15.18
 
 R fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein
 
-Modification : néant
-
 Date d'adoption
-15.12.2008
 
 Entrée en vigueur
+
+15.12.2008
+
 01.01.2009
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/2)
