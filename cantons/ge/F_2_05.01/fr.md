@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 05.01"
 title: "Règlement d’application de la loi sur le séjour et l’établissement des Confédérés"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/171770/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31069"
 format: "pdf"
 ---
@@ -76,7 +76,7 @@ Art. 9 Saisie des données personnelles
 2 En cas d'annonce d'une modification de l'état civil, du nom ou du droit de cité dans le registre des habitants, il est exigé la présentation d'un document de l'état civil mentionné à
 l'article 7, alinéa 1, de la loi.
 Art. 10 Registre des habitants
-1 Le département des institutions exerce la haute surveillance, par l'intermédiaire de l'office, sur la gestion du registre des habitants.
+1 Le département de la sécurité, de la police et de l’environnement (1) exerce la haute surveillance, par l'intermédiaire de l'office, sur la gestion du registre des habitants.
 2 Il décide, par l'intermédiaire de l'office, des données qui doivent figurer dans le registre des habitants.
 3 Tout titulaire d'un certificat de séjour, de domicile ou professionnel est tenu de fournir les renseignements permettant de tenir à jour le registre des habitants.
 
@@ -110,10 +110,17 @@ F 2 05.01
 
 R d’application de la loi sur le séjour et l’établissement des Confédérés
 
-Modification : néant
-
 Date d'adoption
-18.08.2009
 
 Entrée en vigueur
+
+18.08.2009
+
 01.09.2009
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (10/1)
