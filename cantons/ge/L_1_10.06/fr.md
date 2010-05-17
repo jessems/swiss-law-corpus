@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2009-10-08"
-source: "https://www.lexfind.ch/tolv/169971/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 30 septembre 2009
 (Entrée en vigueur : 8 octobre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'ordonnance sur les noms géographiques, du 21 mai 2008 (ci-après : l’ordonnance);
 vu la loi fédérale sur les chemins de fer, du 20 décembre 1957;
 vu la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
@@ -52,8 +52,8 @@ Art. 4 Principes
 2 Les noms géographiques et leur orthographe ne peuvent être modifiés que si l’intérêt public l’exige.
 
 Chapitre II Organes cantonaux
-Art. 5 Conseil d'Etat et département du territoire
-Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département du territoire (ci-après : département).
+Art. 5 Conseil d'Etat et département de l’intérieur et de la mobilité (1)
+Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département de l’intérieur et de la mobilité (1) (ci-après : département).
 Art. 6 Service de la mensuration officielle
 Les noms géographiques sont relevés, mis à jour et gérés par le service de la mensuration officielle (ci-après : service).
 Art. 7 Commission cantonale de nomenclature
@@ -95,8 +95,8 @@ compétence au département.
 2 Le service coordonne les modifications du périmètre des localités avec les communes concernées et la Poste et les communique à l’Office fédéral de topographie.
 Chapitre IV Dénomination des rues (artères) et objets topographiques
 Art. 13 Principes
-1 Les rues (artères) des localités et autres agglomérations habitées doivent être dénommées. Les rues (artères) non habitées peuvent être dénommées si un intérêt prépondérant
 
+1 Les rues (artères) des localités et autres agglomérations habitées doivent être dénommées. Les rues (artères) non habitées peuvent être dénommées si un intérêt prépondérant
 l'exige.
 2 L’orthographe des noms de rues (artères) et des objets topographiques a force obligatoire pour les autorités.
 3 Les dénominations courtes se référant à la toponymie locale sont privilégiées.
@@ -178,8 +178,8 @@ des Transports publics genevois, en application de la concession de zone délivr
 3 Les dossiers comportant des noms de stations doivent être soumis à la commission qui rend un préavis consultatif destiné au Conseil d'Etat.
 
 Chapitre VII Dispositions finales et transitoires
-Art. 29 Mesures et sanctions administratives
 
+Art. 29 Mesures et sanctions administratives
 Le département, soit pour lui le service, peut ordonner les mesures et sanctions administratives prévues par les articles 77 à 93 de la loi sur les routes.
 Art. 30 Clause abrogatoire
 Le règlement sur la désignation des artères et la numérotation des bâtiments, du 19 février 1975, est abrogé.
@@ -197,10 +197,17 @@ L 1 10.06
 
 R sur les noms géographiques et la numérotation des bâtiments
 
-Modification : néant
-
 Date d'adoption
-30.09.2009
 
 Entrée en vigueur
+
+30.09.2009
+
 08.10.2009
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
