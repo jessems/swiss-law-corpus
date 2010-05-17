@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2009-12-24"
-source: "https://www.lexfind.ch/tolv/178565/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 21 décembre 2005
 (Entrée en vigueur : 29 décembre 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 19 de la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial à la journée, du 14 novembre 2003 (ci-après : la loi),
 arrête :
 
@@ -30,8 +30,8 @@ a) les conditions d’autorisation et de surveillance des structures de la petit
 réglant le placement d’enfants à des fins d’entretien et en vue d’adoption, du 19 octobre 1977 (ci-après : l’ordonnance fédérale);
 b) la mission de la commission cantonale et de l’observatoire de la petite enfance. (3)
 Art. 2 Autorité d'application et d'exécution
-1 Le département de l'instruction publique (ci-après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de surveillance au sens de
-l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
+1 Le département de l'instruction publique, de la culture et du sport (5) (ci‑après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de
+surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
 2 Par ailleurs, le service de santé de la jeunesse est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément à l’article 8 de la
 loi sur l’office de la jeunesse, du 28 juin 1958.
 
@@ -67,7 +67,7 @@ Art. 8 Surveillance et visites régulières
 1 L’autorité de surveillance vérifie régulièrement que les exigences définies par l’ordonnance fédérale et par la réglementation cantonale sont respectées. Elle vérifie également, par un
 travail d’évaluation continue, que le fonctionnement général des structures d’accueil autorisées permet de garantir et de promouvoir la qualité des prestations offertes et le
 développement des enfants accueillis.
-2 Ce contrôle a lieu aussi souvent que cela est nécessaire, mais au moins une fois tous les deux ans.
+2 Ce contrôle a lieu aussi souvent que cela est nécessaire, mais au moins une fois tous les 2 ans.
 3 L’autorité de surveillance peut se renseigner de manière appropriée, notamment à l'occasion d'entretiens ou d'observations directes, sur l'état des enfants et sur leur prise en charge.
 Elle veille à ce que les conditions dont dépend l'autorisation soient remplies et que les charges et conditions s'y rapportant soient exécutées.
 4 L’autorité de surveillance communique par écrit ses observations et ses éventuelles injonctions à la personne titulaire de l’autorisation, avec copie à l’organe employeur et à l’autorité
@@ -176,7 +176,7 @@ a) de 3 représentants de l’Etat, à savoir :
 b) de 3 représentants des communes, à savoir :
 1° 2 représentants de l’association des communes genevoises,
 2° 1 représentant de la Ville de Genève;
-c) de 4 représentants des services spécialisés du département de l’instruction publique, à savoir :
+c) de 4 représentants des services spécialisés du département de l’instruction publique, de la culture et du sport (5), à savoir :
 1° 1 représentant du service d’évaluation des lieux de placement (2),
 2° 1 représentant de la division petite enfance du service de santé de la jeunesse,
 3° 1 représentant du service de la recherche en éducation,
@@ -263,8 +263,10 @@ Entrée en vigueur
 01.01.2009
 
 16.12.2009
+18.05.2010
 
 24.12.2009
+18.05.2010
 
 Modifications :
 1. n.t.: rectification selon 7C/1, B 2 05 (25/1a 2°)
@@ -272,3 +274,4 @@ Modifications :
 3. n. : 30/3;
 a. : 1/b (d. : 1/c >> 1/b), chap. V, 18, 19, 20, 21, 22, 27/1d
 4. n. : 30/4
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1c)
