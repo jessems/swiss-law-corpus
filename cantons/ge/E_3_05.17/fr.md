@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "E 3 05.17"
-title: "Règlement relatif à la surveillance d'objets provenant d'évacuation"
+title: "Règlement relatif à la surveillance d’objets provenant d’évacuation"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/176833/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31545"
 format: "pdf"
 ---
 
-Règlement relatif à la surveillance d'objets
-provenant d'évacuation(1)
+Règlement relatif à la surveillance d’objets
+provenant d’évacuation(1)
 (RSOE)
 
 E 3 05.17
@@ -19,12 +19,13 @@ Tableau historique
 du 28 décembre 1858
 (Entrée en vigueur : 1 er janvier 1859)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (1)
-Les meubles et objets mobiliers sont transportés, en cas d'évacuation, dans un local public désigné par le département des institutions, (3) si le locataire expulsé le demande.
+Les meubles et objets mobiliers sont transportés, en cas d’évacuation, dans un local public désigné par le département de la sécurité, de la police et de l’environnement (4), si le
+locataire expulsé le demande.
 Art. 2
-Ce dépôt de meubles et objets mobiliers ne doit pas avoir une durée de plus d'un mois.
+Ce dépôt de meubles et objets mobiliers ne doit pas avoir une durée de plus d’un mois.
 
 RSG
 
@@ -48,12 +49,15 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : intitulé du règlement, 1
 Création du RSG
 2. n.t. : dénomination du département (1)
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
