@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/173507/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -26,11 +26,11 @@ Chapitre I(15) Plans localisés de quartier
 Art. 1 (20) Développement normal
 1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à
 mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier.
-Elaboration du projet de plan localisé de quartier par le département du territoire (33)
+Elaboration du projet de plan localisé de quartier par le département des constructions et des technologies de l’information (34)
 
-2 A cet effet, un projet de plan localisé de quartier est élaboré par le département du territoire (33) (ci-après : département) de sa propre initiative ou sur demande du Conseil d’Etat ou
-d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la
-commune ou des particuliers.
+2 A cet effet, un projet de plan localisé de quartier est élaboré par le département des constructions et des technologies de l’information (34) (ci‑après : département) de sa propre
+initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un
+avant-projet étudié par le département, la commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
@@ -66,9 +66,8 @@ c) les bâtiments dont la démolition est prévue et les arbres à abattre. (32)
 Effets
 
 4 Les projets de construction concernant des parcelles comprises dans le périmètre d’un plan localisé de quartier doivent être conformes à celui-ci. Toutefois, lors du contrôle de
-conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département des constructions et des technologies de l'information (33) peut admettre que le
-projet s’écarte légèrement du plan dans la mesure où la mise au point technique du dossier ou un autre motif d’intérêt général le justifie. Il en va de même pour la réalisation des
-éléments d’équipement de base visés à l’alinéa 2, lettre b.
+conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département(33) peut admettre que le projet s’écarte légèrement du plan dans la mesure où la
+mise au point technique du dossier ou un autre motif d’intérêt général le justifie. Il en va de même pour la réalisation des éléments d’équipement de base visés à l’alinéa 2, lettre b.
 5 Le haut standard énergétique, reconnu comme tel par le service compétent, d’une construction prévue par un plan localisé de quartier constitue un motif d’intérêt général justifiant que
 le projet de construction s’écarte de ce plan. Dans cette hypothèse, la surface de plancher constructible peut excéder de 10% au maximum celle qui résulterait de la stricte application
 du plan.(32)
@@ -80,16 +79,16 @@ leur profit, selon les modalités prévues par les articles 30 et suivants de ce
 Délais pour équiper
 
 7 Dans un délai de deux ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
-intéressée est tenue d’adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département des constructions et
-des technologies de l'information(33) informe immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal
-ou de recours dirigé contre le crédit municipal destiné à financer les travaux d’équipement.(32)
-8 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département des
-constructions et des technologies de l'information,(33) d’office ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la
-réalisation des équipements prévus par le plan localisé de quartier au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption. (32)
+intéressée est tenue d’adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département(33) informe
+immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal ou de recours dirigé contre le crédit
+municipal destiné à financer les travaux d’équipement.(32)
+8 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département (33), d’office
+ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la réalisation des équipements prévus par le plan localisé de quartier
+au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(32)
 9 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (32)
-10 A défaut, les propriétaires peuvent demander au département des constructions et des technologies de l'information (33) de mettre la commune défaillante en demeure de les
-réaliser. Si la sommation demeure sans suite, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril
-1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(32)
+10 A défaut, les propriétaires peuvent demander au département (33) de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les
+propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de
+leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(32)
 11 Dans les deux cas prévus à l’alinéa 10, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
 constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux
 propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d’équipement prévue à l’article 4 est exigible sitôt le remboursement effectué.(32)
@@ -109,8 +108,8 @@ Préavis communal
 
 3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de
 l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des
-
 observations. Son silence vaut approbation sans réserve.
+
 4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
 celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à
 l’ordre du jour du conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
@@ -174,22 +173,22 @@ Grand Conseil d’un plan d’extension.
 Art. 12
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
 2 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans
-les cas d’incendie. Sur la demande des intéressés, le département des constructions et des technologies de l'information(33) peut les autoriser à construire sur l’emplacement des voies
-projetées, mais sans qu’il en résulte, en cas d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
+les cas d’incendie. Sur la demande des intéressés, le département(33) peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas
+d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 Art. 13
 1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu
 d’acquérir, dans un délai de deux ans après que la demande lui en a été faite par un propriétaire, toute parcelle non bâtie qui, au moment de l’adoption du plan, se trouve dans sa
 totalité sur l’emplacement d’une voie projetée ou est touchée par cette voie de telle sorte que les parties non atteintes sont inaptes à recevoir une construction convenable.
 2 Tout propriétaire intéressé peut en outre demander au Conseil d’Etat, dès l’expiration d’un délai de six ans à partir de l’approbation du plan d’extension, la modification ou la
 suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé.
-3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de six mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de
+3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de 6 mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de
 confirmation du tracé précédemment adopté.
 4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que six ans après le rejet de la précédente par le Grand Conseil.
 Art. 14
 Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a subi un préjudice du fait de l’interdiction de bâtir peut en demander la réparation.
 Art. 15
 Toute demande de réparation du préjudice causé du fait de changement apporté à un plan d’extension doit être adressée par écrit, et à peine de forclusion, au Conseil d’Etat, dans un
-délai de six mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
+délai de 6 mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
 dommage, il est procédé de la même façon qu’en cas d’expropriation pour la fixation de l’indemnité.
 
 Chapitre IIA(14) Plans d’utilisation du sol et règlements d’application(15)
@@ -200,8 +199,8 @@ et en limitant les nuisances qui pourraient résulter de l’activité économiq
 leur conseil municipal.
 2 Le Conseil d’Etat peut imposer aux communes un délai jusqu’à 5 ans pour qu’elles adoptent leurs plans d’utilisation du sol et leurs règlements d’application. Elles rendent public
 l’engagement d’une étude d’élaboration d’un plan d’utilisation du sol.
-
 3 Les présentes dispositions ne s’appliquent pas à la construction et à la transformation de bâtiments destinés principalement à un équipement public de la Confédération, de l’Etat de
+
 Genève, de la Ville de Genève et d’établissements ou de fondations de droit public. De même, la construction de bâtiments destinés aux organisations intergouvernementales, au
 bénéfice d’un accord de siège, sur des terrains propriété de la Confédération, de l’Etat de Genève ou de la Ville de Genève, n’est pas soumise aux plans d’utilisation du sol. (25)
 Art. 15B(14)
@@ -261,8 +260,8 @@ tableau de contribution de plus-value dans les mairies des communes respectives 
 de recours.
 Art. 21
 1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20.
-2 L’inscription de cette hypothèque légale au registre foncier est requise par le département des constructions et des technologies de l'information. (33) Cette hypothèque est en premier
-rang, conformément à l’article 80 de la loi d’application du code civil et du code des obligations, du 7 mai 1981. (12)
+2 L’inscription de cette hypothèque légale au registre foncier est requise par le département (33). Cette hypothèque est en premier rang, conformément à l’article 80 de la loi
+d’application du code civil et du code des obligations, du 7 mai 1981.(12)
 Art. 22
 Il y a compensation à due concurrence entre l’indemnité d’expropriation et la contribution de plus-value due par le propriétaire exproprié.
 Art. 23(16)
@@ -280,8 +279,8 @@ b) pour les immeubles non bâtis :
 2 Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
 Chapitre IV Etendue de l’expropriation
-
 Art. 25
+
 1 Le Conseil d’Etat a le droit de poursuivre l’expropriation des immeubles situés à une distance inférieure à 25 mètres des alignements prévus.
 2 Il a en outre le droit d’exproprier, dans leur totalité, les parcelles atteintes, s’il n’en reste qu’une partie ne permettant pas d’y élever des constructions salubres ou d’un aspect
 convenable.
@@ -293,16 +292,16 @@ Art. 27
 Dans toute expropriation d’une fraction d’immeuble, si le prix de la parcelle expropriée dépasse la moitié de la valeur totale de l’immeuble, telle qu’elle a été déterminée par les experts,
 les parties peuvent exiger qu’elle soit étendue à l’immeuble tout entier.
 Art. 28
-Le Conseil d’Etat a le droit de renoncer à une expropriation par lui poursuivie, dans un délai de six mois à dater du jour où l’évacuation de l’immeuble exproprié est connue.
+Le Conseil d’Etat a le droit de renoncer à une expropriation par lui poursuivie, dans un délai de 6 mois à dater du jour où l’évacuation de l’immeuble exproprié est connue.
 Art. 29
 Les expropriations poursuivies en vertu de la présente loi ont lieu de la manière, dans les formes et les délais prévus par la loi sur l’expropriation pour cause d’utilité publique.
 
 Chapitre V(1) Chemins privés
 Art. 30(8)
 Art. 31(15)
-Le département des constructions et des technologies de l'information (33) interdit ou n’autorise que sous réserve de modification toute création de chemin vicinal ou privé, toute
-inscription au registre foncier de parcelles à destination de chemin ou de droit de passage, qui entrave l’exécution d’un plan localisé de quartier ou d’extension, ou qui ne réserve pas
-entre le chemin projeté et un chemin existant ou prévu aux susdits plans un espace suffisant pour que les conditions prévues par la loi sur les constructions puissent être appliquées.
+Le département(33) interdit ou n’autorise que sous réserve de modification toute création de chemin vicinal ou privé, toute inscription au registre foncier de parcelles à destination de
+chemin ou de droit de passage, qui entrave l’exécution d’un plan localisé de quartier ou d’extension, ou qui ne réserve pas entre le chemin projeté et un chemin existant ou prévu aux
+susdits plans un espace suffisant pour que les conditions prévues par la loi sur les constructions puissent être appliquées.
 Art. 32(8)
 Art. 33(31)
 
@@ -419,8 +418,10 @@ Entrée en vigueur
 26.10.2004
 
 30.05.2006
+18.05.2010
 
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -462,3 +463,4 @@ n.t. : (d. : 5/11 >> 5/13), 5/4-11
 32. n. : (d. : 3/5-11 >> 3/6-12) 3/5, ( d. : 35/1-2 >> 35/2-3) 35/1;
 n.t. : 3/3, 3/11-12
 33. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 12, 21, 31)
+34. n.t. : rectification selon 7C/1, B 2 05 (1/2)
