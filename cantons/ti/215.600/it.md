@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "215.600"
 title: "Legge sulla stima ufficiale della sostanza immobiliare"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/113776/it"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/113778/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20978"
 format: "pdf"
 ---
+
+10.2.9.1: L sulla stima ufficiale della sostanza immobiliare - 13 novembre 1996
 
 10.2.9.1
 Legge
@@ -18,184 +20,167 @@ DELLA REPUBBLICA E CANTONE DEL TICINO
 -
 
 visto il messaggio 21 febbraio 1995 n. 4375 del Consiglio di Stato;
-visto il rapporto 20 settembre 1996 n. 4375R della Commissione speciale in materia
-tributaria,
+visto il rapporto 20 settembre 1996 n. 4375R della Commissione speciale in materia tributaria,
 d e c r e t a :
 CAPITOLO I
 Disposizioni generali
 
 Scopo dell'accertamento del valore immobiliare
 Art. 1
-I valori della sostanza immobiliare, stabiliti con l'accertamento uﬃciale di stima,
-servono quale base di calcolo per il prelievo di pubblici tributi (imposte, contributi, tasse).
+I valori della sostanza immobiliare, stabiliti con l'accertamento uﬃciale di stima, servono quale
+base di calcolo per il prelievo di pubblici tributi (imposte, contributi, tasse).
 Oggetti della stima
 a) In generale
-1L'operazione di stima uﬃciale della sostanza immobiliare (in seguito: “fondi”) e
+1L'operazione di stima uﬃciale della sostanza immobiliare (in seguito: “fondi”) e delle forze
 Art. 2
-delle forze idriche, è regolata dalla presente legge.
-2Sono considerati fondi ai sensi di questa legge i beni immobili, i diritti per sé stanti e
-permanenti intavolati nel registro fondiario, le miniere e le quote di comproprietà di un fondo.
+idriche, è regolata dalla presente legge.
+2Sono considerati fondi ai sensi di questa legge i beni immobili, i diritti per sé stanti e permanenti intavolati
+nel registro fondiario, le miniere e le quote di comproprietà di un fondo.
 3Sono inoltre di pertinenza di un fondo i seguenti diritti o cose ad esso durevolmente connessi:
-a)
-le parti costitutive e gli accessori ad esso durevolmente connessi ai sensi degli art. 642,
-644, 645 e 704 del Codice civile svizzero (CCS);
+a) le parti costitutive e gli accessori ad esso durevolmente connessi ai sensi degli art. 642, 644, 645 e 704
+del Codice civile svizzero (CCS);
 b) le costruzioni mobili, se è data l'intenzione della durevole appartenenza al fondo;
 c) le costruzioni su fondo altrui senza un diritto di superficie per sé stante e permanente.
 b) Eccezioni
 1Non soggiacciono alla stima ufficiale:
 Art. 3
 a) i fondi che non consentono uno sfruttamento e che quindi non generano reddito;
-b)
-i fondi di proprietà del Cantone e dei Comuni, nei limiti in cui sia prevista dalla legge la
-loro esenzione fiscale;
-c)
-i fondi di proprietà della Confederazione, in quanto il diritto federale escluda la loro
-imposizione;
+b) i fondi di proprietà del Cantone e dei Comuni, nei limiti in cui sia prevista dalla legge la loro esenzione
+fiscale;
+c) i fondi di proprietà della Confederazione, in quanto il diritto federale escluda la loro imposizione;
 d)
-i fondi di proprietà di tutte le altre corporazioni e istituzioni per le quali la legge prevede
-la loro esenzione fiscale.
-2Ove dovesse rendersi necessaria l'adozione di una stima uﬃciale, i beni pubblici sono valutati
-secondo la present e legge.
+i fondi di proprietà di tutte le altre corporazioni e istituzioni per le quali la legge prevede la loro
+esenzione fiscale.
+2Ove dovesse rendersi necessaria l'adozione di una stima uﬃciale, i beni pubblici sono valutati secondo la
+present e legge.
 c) Accessori, diritti ed oneri
-1Nella valutazione di stima si deve tenere conto di tutti gli accessori, dei diritti e
+1Nella valutazione di stima si deve tenere conto di tutti gli accessori, dei diritti e degli oneri iscritti
 Art. 4
-degli oneri iscritti a registro fondiario che hanno un'incidenza rilevante sul valore venale dei
-fondi.
-2Se di poca importanza, gli elementi di cui al cpv. 1 sono compresi nella valutazione globale
-del fondo; i limiti sono fissati dal regolamento.
+a registro fondiario che hanno un'incidenza rilevante sul valore venale dei fondi.
+2Se di poca importanza, gli elementi di cui al cpv. 1 sono compresi nella valutazione globale del fondo; i
+limiti sono fissati dal regolamento.
 Momento determinante per la stima
 Art. 5
-I fondi e le forze idriche sono valutati nello stato di fatto e di diritto in cui si trovano
-nel momento della stima.
+I fondi e le forze idriche sono valutati nello stato di fatto e di diritto in cui si trovano nel momento
+della stima.
 Revisione generale delle stime
-1I valori uﬃciali di stima dei fondi e delle forze idriche di tutti i Comuni del
+1I valori uﬃciali di stima dei fondi e delle forze idriche di tutti i Comuni del Cantone, sono oggetto,
 Art. 6
-Cantone, sono oggetto, una prima volta, di una revisione generale in base ad un programma
-definito dal Consiglio di Stato.
+una prima volta, di una revisione generale in base ad un programma definito dal Consiglio di Stato.
 2I nuovi valori di stima sono messi in vigore contemporaneamente per tutti i Comuni.
-3Le revisioni generali successive sono ordinate dal Consiglio di Stato, trascorsi 20 anni dalla
-messa in vigore della stima precedente.
+3Le revisioni generali successive sono ordinate dal Consiglio di Stato, trascorsi 20 anni dalla messa in
+vigore della stima precedente.
 
 Aggiornamenti intermedi
-1Nel periodo che intercorre fra due revisioni generali, i valori uﬃciali di stima sono
+1Nel periodo che intercorre fra due revisioni generali, i valori uﬃciali di stima sono oggetto di
 Art. 7
-oggetto di aggiornamenti intermedi con l'adozione di percentuali d'incremento o di
-diminuzione se, secondo il Consiglio di Stato, i fattori inﬂuenti, sulla valutazione dei fondi, di
-cui all'art. 19, registrano mutamenti rilevanti.
-2Gli aggiornamenti intermedi avvengono secondo cicli quadriennali e possono concernere
-anche solo singoli comprensori, come pure determinate zone di un Comune con caratteristiche
-analoghe.
-3Il Consiglio di Stato decide gli aggiornamenti intermedi sulla base del preavviso del Servizio
-competente allestito dopo una verifica estesa a tutto il Cantone.
+aggiornamenti intermedi con l'adozione di percentuali d'incremento o di diminuzione se, secondo il
+Consiglio di Stato, i fattori inﬂuenti, sulla valutazione dei fondi, di cui all'art. 19, registrano mutamenti
+rilevanti.
+2Gli aggiornamenti intermedi avvengono secondo cicli quadriennali e possono concernere anche solo
+singoli comprensori, come pure determinate zone di un Comune con caratteristiche analoghe.
+3Il Consiglio di Stato decide gli aggiornamenti intermedi sulla base del preavviso del Servizio competente
+allestito dopo una verifica estesa a tutto il Cantone.
 Aggiornamenti particolari
-1I Municipi sono tenuti a dare tempestiva comunicazione al Servizio cantonale
+1I Municipi sono tenuti a dare tempestiva comunicazione al Servizio cantonale competente, di cui
 Art. 8
-competente, di cui all'art. 27, di ogni costruzione nuova o riattata in seguito a notiﬁca o a
-domanda di costruzione nonché di ogni modiﬁca del piano regolatore e di altri cambiamenti
-atti a determinare un aggiornamento particolare del valore uﬃciale di stima. La procedura è
-definita dal regolamento.
-2La nuova stima è eseguita fondandosi sui fattori generali d'incidenza di cui all'art. 19 vigenti
-al momento dell'ultima revisione generale o dell'ultimo aggiornamento intermedio ed entra in
-vigore con decreto del Consiglio di Stato.
+all'art. 27, di ogni costruzione nuova o riattata in seguito a notiﬁca o a domanda di costruzione nonché di
+ogni modiﬁca del piano regolatore e di altri cambiamenti atti a determinare un aggiornamento particolare del
+valore ufficiale di stima. La procedura è definita dal regolamento.
+2La nuova stima è eseguita fondandosi sui fattori generali d'incidenza di cui all'art. 19 vigenti al momento
+dell'ultima revisione generale o dell'ultimo aggiornamento intermedio ed entra in vigore con decreto del
+Consiglio di Stato.
 Revisioni eccezionali
-1Se le condizioni di base per la valutazione dei beni immobili dovessero subire dei
+1Se le condizioni di base per la valutazione dei beni immobili dovessero subire dei mutamenti
 Art. 9
-mutamenti essenziali e permanenti, tali da rendere i valori uﬃciali di stima manifestamente
-infondati, si procede d'uﬃcio, su istanza di parte o del Municipio, ad una loro revisione
-eccezionale.
-2La modiﬁca di valore provocata dai fattori che concorrono alla variazione generale dei valori
-di stima non dà luogo a revisioni eccezionali.
-3Le istanze di revisione, accompagnate dal preavviso del Municipio, sono da presentare per
-decisione al Consiglio di Stato.
+essenziali e permanenti, tali da rendere i valori uﬃciali di stima manifestamente infondati, si procede
+d'ufficio, su istanza di parte o del Municipio, ad una loro revisione eccezionale.
+2La modiﬁca di valore provocata dai fattori che concorrono alla variazione generale dei valori di stima non
+dà luogo a revisioni eccezionali.
+3Le istanze di revisione, accompagnate dal preavviso del Municipio, sono da presentare per decisione al
+Consiglio di Stato.
 4In caso di accoglimento il Consiglio di Stato fa ordinare una nuova stima.
 CAPITOLO II
 Disposizioni particolari
 Fondi edificabili ed edificati
 Art. 10
-Sono fondi ediﬁcabili secondo la presente legge quelli menzionati agli art. 15 e 23
-della Legge federale sulla pianificazione del territorio, (LPT), ossia:
-a) i fondi inclusi nelle zone ediﬁcabili dei P.R., urbanizzati o destinati all'urbanizzazione entro
-10-15 anni ad eccezione di quelli assoggettati alla Legge federale sul diritto fondiario
-rurale del 4 ottobre 1991 (LDFR);
-b) i fondi che pur essendo esterni al P.R. si presentano già ediﬁcati; essi sono da considerare
-come fondi ediﬁcabili almeno per quanto concerne l'area complementare ad ediﬁci e
-ricadono quindi nelle norme di cui agli art. 24 LPT e 71 - 73 LALPT.
+Sono fondi ediﬁcabili secondo la presente legge quelli menzionati agli art. 15 e 23 della Legge
+federale sulla pianificazione del territorio, (LPT), ossia:
+a) i fondi inclusi nelle zone ediﬁcabili dei P.R., urbanizzati o destinati all'urbanizzazione entro 10-15 anni
+ad eccezione di quelli assoggettati alla Legge federale sul diritto fondiario rurale del 4 ottobre 1991
+(LDFR);
+b) i fondi che pur essendo esterni al P.R. si presentano già ediﬁcati; essi sono da considerare come fondi
+ediﬁcabili almeno per quanto concerne l'area complementare ad ediﬁci e ricadono quindi nelle norme di
+cui agli art. 24 LPT e 71 - 73 LALPT.
 Fondi agricoli
 1Sono fondi agricoli giusta l'art. 16 LPT e la LDFR:
 Art. 11
 a) quelli idonei oppure adibiti all'utilizzazione agricola o orticola;
 b) quelli che, nell'interesse generale, devono essere utilizzati dall'agricoltura;
 c) quelli che pure essendo ubicati in zona edificabile sono assoggettati alla LDFR;
-2I fondi agricoli sono stimati al valore di reddito agricolo secondo le disposizioni stabilite dal
-regolamento.
+2I fondi agricoli sono stimati al valore di reddito agricolo secondo le disposizioni stabilite dal regolamento.
 Fondi boschivi
-1Tutti i fondi che soggiacciono alla legislazione forestale sono considerati boschi e
+1Tutti i fondi che soggiacciono alla legislazione forestale sono considerati boschi e stimati come
 Art. 12
-stimati come tali.
+tali.
 2L'utilizzazione forestale di immobili è assimilata ai fini della stima a quella agricola.
 Revisione e aggiornamenti
-1La revisione generale delle stime dei fondi ediﬁcabili, ediﬁcati, agricoli e boschivi
+1La revisione generale delle stime dei fondi ediﬁcabili, ediﬁcati, agricoli e boschivi avviene
 Art. 13
-avviene contemporaneamente.
+contemporaneamente.
 2Gli aggiornamenti intermedi possono avvenire separatamente, per singola categoria.
 Fondi senza destinazione specifica
-1
-
-1Il valore dei fondi senza destinazione speciﬁca (art. 28 lett. “n” LALPT) è indicato
+1Il valore dei fondi senza destinazione specifica (art. 28 lett. “n” LALPT) è indicato uniformemente
 Art. 14
-uniformemente per tutto il Cantone, in occasione della revisione generale delle stime.
-2Tali fondi non sono oggetto di aggiornamenti intermedi, eccetto in caso di modiﬁche
-permanenti della loro destinazione od uso.
 
+per tutto il Cantone, in occasione della revisione generale delle stime.
+2Tali fondi non sono oggetto di aggiornamenti intermedi, eccetto in caso di modiﬁche permanenti della loro
+destinazione od uso.
 CAPITOLO III
 Criteri d'estimo per i fondi edificabili ed edificati
 Fondi edificabili ed edificati
-1I fondi ediﬁcabili sono valutati secondo il loro valore venale, a dipendenza del loro
+1I fondi ediﬁcabili sono valutati secondo il loro valore venale, a dipendenza del loro grado di
 Art. 15
-grado di urbanizzazione.
-2I fondi ediﬁcati devono essere valutati come un'unità economica comprendente fabbricati e
-relativo terreno annesso.
-3A seconda dell'estensione dell'area annessa ai fabbricati si procede ad un adeguamento del
-valore, ritenuto che riserve di terreno manifestamente eccedenti il carattere di
-complementarità sono valutate separatamente, secondo la loro funzione ed il loro pieno
-valore venale.
+urbanizzazione.
+2I fondi ediﬁcati devono essere valutati come un'unità economica comprendente fabbricati e relativo terreno
+annesso.
+3A seconda dell'estensione dell'area annessa ai fabbricati si procede ad un adeguamento del valore,
+ritenuto che riserve di terreno manifestamente eccedenti il carattere di complementarità sono valutate
+separatamente, secondo la loro funzione ed il loro pieno valore venale.
 Valore venale
-1È considerato valore venale di un fondo il prezzo normalmente conseguibile per
+1È considerato valore venale di un fondo il prezzo normalmente conseguibile per un oggetto
 Art. 16
-un oggetto analogo in una libera contrattazione. Circostanze eccezionali o personali che
-possono influire sulla singola contrattazione non vengono considerate.
-2Il valore venale di un fondo ediﬁcato (fabbricato più terreno annesso) è determinato tenendo
-conto del valore metrico e di quello di reddito secondo la media ponderata deﬁnita dal
-regolamento.
-3Il regolamento contiene le necessarie tabelle con l'indicazione dei fattori applicabili ai singoli
-tipi di fondi ediﬁcati e i dati che devono essere forniti dai proprietari per la veriﬁca del risultato
-della stima.
+analogo in una libera contrattazione. Circostanze eccezionali o personali che possono inﬂuire sulla singola
+contrattazione non vengono considerate.
+2Il valore venale di un fondo ediﬁcato (fabbricato più terreno annesso) è determinato tenendo conto del
+valore metrico e di quello di reddito secondo la media ponderata definita dal regolamento.
+3Il regolamento contiene le necessarie tabelle con l'indicazione dei fattori applicabili ai singoli tipi di fondi
+edificati e i dati che devono essere forniti dai proprietari per la verifica del risultato della stima.
 Valore metrico
-1Il valore metrico del terreno risulta dal confronto dei prezzi medi di oggetti
+1Il valore metrico del terreno risulta dal confronto dei prezzi medi di oggetti analoghi in zone
 Art. 17
-analoghi in zone paragonabili.
-2Il valore metrico di un fabbricato corrisponde al valore a nuovo della costruzione e dei costi
-accessori, deprezzato a dipendenza della vetustà secondo i criteri definiti dal regolamento.
-3Il valore metrico del fondo ediﬁcato comprende il valore del fabbricato più il valore del
-terreno. Quest'ultimo può essere ridotto a dipendenza della razionalità del suo sfruttamento.
+paragonabili.
+2Il valore metrico di un fabbricato corrisponde al valore a nuovo della costruzione e dei costi accessori,
+deprezzato a dipendenza della vetustà secondo i criteri definiti dal regolamento.
+3Il valore metrico del fondo ediﬁcato comprende il valore del fabbricato più il valore del terreno. Quest'ultimo
+può essere ridotto a dipendenza della razionalità del suo sfruttamento.
 Valore di reddito
-1Il valore di reddito si ottiene mediante la capitalizzazione del reddito lordo. Il
+1Il valore di reddito si ottiene mediante la capitalizzazione del reddito lordo. Il reddito lordo per i
 Art. 18
-reddito lordo per i vani che si presentano sﬁtti al momento dell'accertamento è da calcolare
-sulla base del reddito presumibile che tiene conto dei valori di mercato.
-2Se non è possibile valutare con attendibilità le utilizzazioni dirette del fondo da parte del
-proprietario o dell'eventuale usufruttuario, il valore di reddito può essere considerato
-mediante fattori correttivi determinati secondo il regolamento. Tali fattori sono determinati
-sulla base di casi analoghi con redditi di mercato accertati e significativi.
-3Ove vi sia una manifesta discrepanza fra il reddito dichiarato e quello presunto, l'autorità di
-stima può adeguare il reddito accertato ai valori normalmente conseguibili sul mercato.
-4Dal reddito lordo non vengono dedotti né le spese di manutenzione, di assicurazione e di
-amministrazione, né gli interessi passivi, gli ammortamenti e le imposte.
-5Il tasso di capitalizzazione corrisponde al tasso medio praticato dagli istituti di credito indicati
-nel regolamento per le ipoteche di primo rango, calcolato su un periodo signiﬁcativo, più un
-tasso aggiuntivo. I criteri di calcolo del tasso aggiuntivo sono deﬁniti dal regolamento tenendo
-conto della destinazione, della vetustà, della qualità della costruzione e degli oneri generali di
-gestione.
+vani che si presentano sﬁtti al momento dell'accertamento è da calcolare sulla base del reddito presumibile
+che tiene conto dei valori di mercato.
+2Se non è possibile valutare con attendibilità le utilizzazioni dirette del fondo da parte del proprietario o
+dell'eventuale usufruttuario, il valore di reddito può essere considerato mediante fattori correttivi determinati
+secondo il regolamento. Tali fattori sono determinati sulla base di casi analoghi con redditi di mercato
+accertati e significativi.
+3Ove vi sia una manifesta discrepanza fra il reddito dichiarato e quello presunto, l'autorità di stima può
+adeguare il reddito accertato ai valori normalmente conseguibili sul mercato.
+4Dal reddito lordo non vengono dedotti né le spese di manutenzione, di assicurazione e di amministrazione,
+né gli interessi passivi, gli ammortamenti e le imposte.
+5Il tasso di capitalizzazione corrisponde al tasso medio praticato dagli istituti di credito indicati nel
+regolamento per le ipoteche di primo rango, calcolato su un periodo signiﬁcativo, più un tasso aggiuntivo. I
+criteri di calcolo del tasso aggiuntivo sono deﬁniti dal regolamento tenendo conto della destinazione, della
+vetustà, della qualità della costruzione e degli oneri generali di gestione.
 Fattori generali d'incidenza
 Art. 19
 Sul valore di stima ufficiale incidono i seguenti fattori di carattere generale:
@@ -203,297 +188,286 @@ a) i prezzi medi dei terreni;
 b) il tasso ipotecario; (vedi art. 18 cpv. 5);
 c) il costo medio delle pigioni;
 d) il costo medio delle costruzioni;
-e) per gli impianti di produzione d'energia (forze idriche), il costo medio dell'energia; esso è
-calcolato annualmente in base all'indice del prezzo dell'energia adottato dall'Azienda
-elettrica ticinese.
-
+e)
+per gli impianti di produzione d'energia (forze idriche), il costo medio dell'energia; esso è calcolato
+annualmente in base all'indice del prezzo dell'energia adottato dall'Azienda elettrica ticinese.
 Limiti della stima immobiliare ufficiale
 Art. 20
-Le stime immobiliari, secondo la presente legge, seguono criteri di schematicità e
-di prudenzialità; esse non servono in particolare per la determinazione dei valori espropriativi,
-per la quale è prevista la relativa procedura secondo la Legge di espropriazione.
+Le stime immobiliari, secondo la presente legge, seguono criteri di schematicità e di
+
+prudenzialità; esse non servono in particolare per la determinazione dei valori espropriativi, per la quale è
+prevista la relativa procedura secondo la Legge di espropriazione.
 CAPITOLO IV
 Oggetti particolari
-Fondi gravati con diritti di superﬁcie per sé stanti e
-permanenti
-1Il valore venale dei fondi gravati con diritti di superﬁcie per sé stanti e
+Fondi gravati con diritti di superficie per sé stanti e permanenti
+1Il valore venale dei fondi gravati con diritti di superﬁcie per sé stanti e permanenti, corrisponde,
 Art. 21
-permanenti, corrisponde, di regola, al valore di reddito determinato mediante capitalizzazione
-del canone al tasso medio praticato dagli istituti di credito, indicati nel regolamento, per le
-ipoteche di primo rango su un periodo significativo.
-2Nella valutazione sono inoltre considerate le condizioni contenute nel contratto di
-costituzione del diritto di superficie.
-3Se il diritto è concesso gratuitamente o a prezzo di favore, il valore del fondo corrisponde al
-valore di reddito normalmente conseguibile. Per i fondi situati fuori della zona ediﬁcabile
-quest'ultimo deve corrispondere almeno al valore di reddito agricolo.
-4Se il fondo è gravato parzialmente, si eﬀettua una valutazione separata a dipendenza della
-superficie colpita dal diritto.
+di regola, al valore di reddito determinato mediante capitalizzazione del canone al tasso medio praticato
+dagli istituti di credito, indicati nel regolamento, per le ipoteche di primo rango su un periodo significativo.
+2Nella valutazione sono inoltre considerate le condizioni contenute nel contratto di costituzione del diritto di
+superficie.
+3Se il diritto è concesso gratuitamente o a prezzo di favore, il valore del fondo corrisponde al valore di
+reddito normalmente conseguibile. Per i fondi situati fuori della zona ediﬁcabile quest'ultimo deve
+corrispondere almeno al valore di reddito agricolo.
+4Se il fondo è gravato parzialmente, si eﬀettua una valutazione separata a dipendenza della superﬁcie
+colpita dal diritto.
 Diritti di superficie per sé stanti e permanenti
 Art. 22
-Il valore venale dei diritti di superﬁcie per sé stanti e permanenti è determinato
-seguendo per analogia i criteri sanciti dalla presente legge per la valutazione dei fondi, avuto
-inoltre riguardo alle condizioni stabilite nel contratto di costituzione.
-Fondi industriali, artigianali o con destinazione
-particolare
+Il valore venale dei diritti di superﬁcie per sé stanti e permanenti è determinato seguendo per
+analogia i criteri sanciti dalla presente legge per la valutazione dei fondi, avuto inoltre riguardo alle
+condizioni stabilite nel contratto di costituzione.
+Fondi industriali, artigianali o con destinazione particolare
 Art. 23
-Per i fondi ediﬁcati destinati allo sport, al tempo libero e ad altre attività deﬁnite
-dal regolamento, se non è possibile accertare un reddito lordo attendibile, il valore di stima
-può essere determinato in base al valore metrico deprezzato secondo il grado di vetustà.
+Per i fondi ediﬁcati destinati allo sport, al tempo libero e ad altre attività deﬁnite dal regolamento,
+se non è possibile accertare un reddito lordo attendibile, il valore di stima può essere determinato in base al
+valore metrico deprezzato secondo il grado di vetustà.
 Forze idriche
-1Le forze idriche sono stimate al loro valore venale, ossia secondo il proﬁtto
+1Le forze idriche sono stimate al loro valore venale, ossia secondo il proﬁtto conseguibile sulla
 Art. 24
-conseguibile sulla base della loro potenza e della loro continuità.
-2Gli impianti direttamente destinati alla produzione dell'energia, compresi i relativi terreni,
-sono inclusi nel valore venale della forza idrica.
-3Gli impianti destinati solo indirettamente alla produzione dell'energia, compresi i relativi
-terreni, sono stimati separatamente.
+base della loro potenza e della loro continuità.
+2Gli impianti direttamente destinati alla produzione dell'energia, compresi i relativi terreni, sono inclusi nel
+valore venale della forza idrica.
+3Gli impianti destinati solo indirettamente alla produzione dell'energia, compresi i relativi terreni, sono
+stimati separatamente.
 4Il regolamento precisa i criteri di valutazione.
 Costruzioni non finite
 Art. 25
-Il valore di stima di costruzioni non ancora ﬁnite viene determinato solo sulla parte
-di costruzione già utilizzabile.
+Il valore di stima di costruzioni non ancora ﬁnite viene determinato solo sulla parte di costruzione
+già utilizzabile.
 CAPITOLO V
 Norme di procedura
 Autorità cantonali competenti
-1Il Consiglio di Stato decide la revisione generale ed i successivi aggiornamenti
+1Il Consiglio di Stato decide la revisione generale ed i successivi aggiornamenti delle stime dei
 Art. 26
-delle stime dei fondi.
-2Esso fa emanare le necessarie norme di attuazione e tecniche e deﬁnisce l'autorità di
-vigilanza sulle stime ufficiali.
+fondi.
+2Esso fa emanare le necessarie norme di attuazione e tecniche e deﬁnisce l'autorità di vigilanza sulle stime
+ufficiali.
 Autorità preposta
-1Le operazioni di stima uﬃciale dei fondi situati sul territorio del Cantone sono
+1Le operazioni di stima uﬃciale dei fondi situati sul territorio del Cantone sono eseguite
 Art. 27
-eseguite dall'autorità preposta definita dal regolamento (in seguito: “Autorità”).
-2In occasione della revisione generale delle stime l'Autorità deﬁnisce, sentiti i Municipi, i valori
-di riferimento-quadro per i terreni, suddivisi in comprensori con caratteristiche analoghe.
-3Detti valori vengono deﬁniti tenendo conto dei dati che sono comunicati regolarmente dagli
-Uffici dei registri inerenti ad ogni nuova contrattazione nel Cantone.
+dall'autorità preposta definita dal regolamento (in seguito: “Autorità”).
+2In occasione della revisione generale delle stime l'Autorità definisce, sentiti i Municipi, i valori di riferimentoquadro per i terreni, suddivisi in comprensori con caratteristiche analoghe.
+3Detti valori vengono deﬁniti tenendo conto dei dati che sono comunicati regolarmente dagli Uﬃci dei
+registri inerenti ad ogni nuova contrattazione nel Cantone.
 4Il regolamento stabilisce la relativa procedura.
 Autorità comunali
-
 Art. 28
-I Municipi, in via consultiva, prestano la loro collaborazione nell'ambito
-dell'esecuzione delle operazioni di stima.
+I Municipi, in via consultiva, prestano la loro collaborazione nell'ambito dell'esecuzione delle
+
+operazioni di stima.
 Dichiarazione per la revisione generale delle stime
-1È introdotto il sistema di raccolta dati tramite formulario, quale supporto per
+1È introdotto il sistema di raccolta dati tramite formulario, quale supporto per l'elaborazione delle
 Art. 29
-l'elaborazione delle stime (dichiarazione di stima).
-2I proprietari, ed in genere tutti i titolari di diritti reali che possono inﬂuire sulla stima, sono
-tenuti a fornire alle Autorità preposte le informazioni ed i documenti utili ai ﬁni della
-determinazione dei valori.
+stime (dichiarazione di stima).
+2I proprietari, ed in genere tutti i titolari di diritti reali che possono inﬂuire sulla stima, sono tenuti a fornire
+alle Autorità preposte le informazioni ed i documenti utili ai fini della determinazione dei valori.
 3Essi devono inoltre consentire, previo avviso, sopralluoghi da parte delle autorità di stima.
 4Per i fondi di cui agli art. 11, 12 e 14 il sistema di raccolta dei dati è stabilito dal regolamento.
 Procedimento per la revisione generale delle stime
-1La procedura di revisione inizia con la trasmissione dei formulari tramite i Municipi
+1La procedura di revisione inizia con la trasmissione dei formulari tramite i Municipi ai proprietari
 Art. 30
-ai proprietari di fondi censiti nel Cantone.
-2I formulari, debitamente compilati, devono essere ritrasmessi all'Autorità tramite i Municipi
-da parte degli interessati entro il termine stabilito dal regolamento.
-3All'Autorità è data facoltà di eﬀettuare veriﬁche dei dati trasmessi, con eventuale
-convocazione degli interessati.
+di fondi censiti nel Cantone.
+2I formulari, debitamente compilati, devono essere ritrasmessi all'Autorità tramite i Municipi da parte degli
+interessati entro il termine stabilito dal regolamento.
+3All'Autorità è data facoltà di eﬀettuare veriﬁche dei dati trasmessi, con eventuale convocazione degli
+interessati.
 Stima d'ufficio
-1Se il proprietario o il titolare di diritti reali, non ottempera, nonostante diﬃda, ai
+1Se il proprietario o il titolare di diritti reali, non ottempera, nonostante diﬃda, ai suoi obblighi
 Art. 31
-suoi obblighi procedurali, l'Autorità esegue la stima d'uﬃcio in base ad una valutazione
-coscienziosa.
-2Le spese che ne risultano possono essere addossate, in tutto o in parte, a chi le ha rese
-necessarie violando colpevolmente i suoi obblighi procedurali.
+procedurali, l'Autorità esegue la stima d'ufficio in base ad una valutazione coscienziosa.
+2Le spese che ne risultano possono essere addossate, in tutto o in parte, a chi le ha rese necessarie
+violando colpevolmente i suoi obblighi procedurali.
 Notifica della decisione di stima - pubblicazione
 [1]
-1L’Autorità, tramite il Municipio, comunica le decisioni di stima relative ai fondi
+1
 Art. 32
-ediﬁcabili o ediﬁcati (contenenti i dati d’accertamento e di valutazione) a tutti i contribuenti
-interessati, unitamente all’avviso di pubblicazione.
-2Le decisioni di stima dei fondi non ediﬁcabili e non ediﬁcati sono unicamente depositate
-presso la Cancelleria comunale durante il periodo di pubblicazione previsto per gli altri fondi.
-3I valori uﬃciali di stima sono depositati in pubblicazione tramite i rispettivi Municipi per un
-periodo di 30 giorni consecutivi. Il regolamento ne definisce le modalità d’esecuzione.
+L’Autorità, tramite il Municipio, comunica le decisioni di stima relative ai fondi ediﬁcabili o
+ediﬁcati (contenenti i dati d’accertamento e di valutazione) a tutti i contribuenti interessati, unitamente
+all’avviso di pubblicazione.
+2
+Le decisioni di stima dei fondi non ediﬁcabili e non ediﬁcati sono unicamente depositate presso la
+Cancelleria comunale durante il periodo di pubblicazione previsto per gli altri fondi.
+3
+I valori uﬃciali di stima sono depositati in pubblicazione tramite i rispettivi Municipi per un periodo di 30
+giorni consecutivi. Il regolamento ne definisce le modalità d’esecuzione.
 Procedimento per gli aggiornamenti successivi
 Art. 33
-Il procedimento per gli aggiornamenti intermedi, particolari o eccezionali è
-determinato dal regolamento.
+Il procedimento per gli aggiornamenti intermedi, particolari o eccezionali è determinato dal
+regolamento.
 Reclamo
-1I proprietari o altri titolari di diritti reali possono presentare reclamo all'Autorità
+1I proprietari o altri titolari di diritti reali possono presentare reclamo all'Autorità contro ogni nuova
 Art. 34
-contro ogni nuova determinazione o aggiornamento di stima, entro 30 giorni dalla scadenza
-della pubblicazione.
+determinazione o aggiornamento di stima, entro 30 giorni dalla scadenza della pubblicazione.
 2Il reclamo, debitamente motivato, dev'essere presentato tramite il Municipio.
 3Il reclamo non ha effetto sospensivo.
-4Reclami tardivi non sono ammessi. La restituzione dei termini è data se è provato che
-l'inosservanza degli stessi è da attribuire a servizio militare, a malattia, ad assenza dal
-Cantone o ad altri motivi gravi riguardanti il proprietario o il suo rappresentante.
+4Reclami tardivi non sono ammessi. La restituzione dei termini è data se è provato che l'inosservanza degli
+stessi è da attribuire a servizio militare, a malattia, ad assenza dal Cantone o ad altri motivi gravi riguardanti
+il proprietario o il suo rappresentante.
 Trasmissione dei reclami
 Art. 35
-Entro 30 giorni dalla scadenza del termine di pubblicazione i Municipi trasmettono
-all'Autorità i reclami ricevuti, con facoltà di formulare osservazioni.
+Entro 30 giorni dalla scadenza del termine di pubblicazione i Municipi trasmettono all'Autorità i
+reclami ricevuti, con facoltà di formulare osservazioni.
 Decisione su reclamo
 1L'Autorità evade i reclami, procedendo in base al principio della massima uﬃciale
 Art. 36
 nell'assunzione delle prove.
-2L'Autorità può anche riformare a danno del proprietario o di altro titolare di diritti reali una
-decisione che si rilevasse, a seguito della procedura di reclamo, manifestamente errata.
-Ricorso
+2L'Autorità può anche riformare a danno del proprietario o di altro titolare di diritti reali una decisione che si
+rilevasse, a seguito della procedura di reclamo, manifestamente errata.
+Ricorso al Tribunale
 [2]
-1Contro la decisione dell’Autorità è dato ricorso al Tribunale di espropriazione.
+di espropriazione
+[3] 1
 Art. 37
-2Il ricorso deve essere presentato direttamente al Tribunale entro il termine perentorio di 30
-giorni dalla data d’intimazione della decisione sul reclamo.
-3
+Contro la decisione dell’autorità è dato ricorso al Tribunale di espropriazione entro il termine di
 
-3Con il ricorso si possono addurre fatti nuovi e proporre nuovi mezzi di prova.
-4Il ricorso non ha effetto sospensivo.
-5Non si fa luogo a scambio di allegati; se lo reputa necessario, il Tribunale
-
-chiarimenti od osservazioni all’Autorità.
-
-può chiedere
-
-[3]
-
-Procedura
+trenta giorni.
+2
+Non si fa luogo a scambio di allegati; se lo reputa necessario, il Tribunale può chiedere chiarimenti od
+osservazioni all’Autorità.
+Ricorso al Tribunale
 [4]
-1Ove non sia diversamente stabilito dalla presente legge, sono applicabili gli art.
+cantonale amministrativo
+[5]
 Art. 38
-36 e 38 cpv. 1 lett. a) della Legge cantonale di espropriazione, nonché la Legge di procedura
-per le cause amministrative.
-2La procedura è retta dalla massima ufficiale.
-3Il Tribunale non è vincolato dalle domande del ricorrente e può riformare la decisione anche a
-suo danno.
-4La tassa di giustizia è messa a carico della parte soccombente.
-Decisione su ricorso
-1Le decisioni del Tribunale di espropriazione sono intimate al ricorrente e
+Contro la decisione del Tribunale di espropriazione è dato ricorso al Tribunale cantonale
+amministrativo entro il termine di trenta giorni.
+Procedura
+[6] 1
 Art. 39
-all'Autorità.
-2Le decisioni del Tribunale di espropriazione sono definitive.
+Ove non sia diversamente stabilito dalla presente legge, sono applicabili gli art. 36 e 38 cpv. 1
+lett. a) della Legge cantonale di espropriazione, nonché la Legge di procedura per le cause amministrative.
+2
+La procedura è retta dalla massima ufficiale.
+3
+Con il ricorso si possono addurre fatti nuovi e proporre nuovi mezzi di prova.
+4
+Il ricorso non ha effetto sospensivo.
+5Il Tribunale non è vincolato dalle domande del ricorrente e può riformare la decisione anche a suo danno.
+6
+La tassa di giustizia è messa a carico della parte soccombente.
 Adozione generale delle stime
 Art. 40
-Tutti i valori di stima uﬃciale dei fondi situati sul territorio del Cantone sono
-deﬁniti in base alla situazione di fatto e di diritto vigente al momento determinante stabilito
-dal Consiglio di Stato, il quale ﬁssa pure l'entrata in vigore simultanea dei nuovi valori di stima
-e di ogni ulteriore aggiornamento.
+Tutti i valori di stima uﬃciale dei fondi situati sul territorio del Cantone sono deﬁniti in base alla
+situazione di fatto e di diritto vigente al momento determinante stabilito dal Consiglio di Stato, il quale ﬁssa
+pure l'entrata in vigore simultanea dei nuovi valori di stima e di ogni ulteriore aggiornamento.
 Rettifica d'errori
-1Gli errori di calcolo, scrittura e trascrizione contenuti in decisioni o sentenze
+1Gli errori di calcolo, scrittura e trascrizione contenuti in decisioni o sentenze cresciute in
 Art. 41
-cresciute in giudicato possono essere rettiﬁcati in ogni momento, su istanza di parte o
-d'ufficio, dall'autorità che li ha commessi.
-2La rettiﬁca d'errori o il relativo riﬁuto possono essere impugnati con gli stessi rimedi giuridici
-ammessi contro la decisione o sentenza interessata.
-3La nuova stima esplica i suoi eﬀetti a partire dalla richiesta di rettiﬁca, rispettivamente dalla
-notifica della decisione nel caso di rettifica d'ufficio.
+giudicato possono essere rettiﬁcati in ogni momento, su istanza di parte o d'uﬃcio, dall'autorità che li ha
+commessi.
+2La rettiﬁca d'errori o il relativo riﬁuto possono essere impugnati con gli stessi rimedi giuridici ammessi
+contro la decisione o sentenza interessata.
+3La nuova stima esplica i suoi eﬀetti a partire dalla richiesta di rettiﬁca, rispettivamente dalla notiﬁca della
+decisione nel caso di rettifica d'ufficio.
 Modifica straordinaria della stima
-1Il Consiglio di Stato può fare procedere in ogni momento, su istanza di parte o
+1Il Consiglio di Stato può fare procedere in ogni momento, su istanza di parte o d'uﬃcio, a
 Art. 42
-d'ufficio, a rettificare stime definitive che si rivelassero manifestamente inattendibili.
-2La modiﬁca della stima o il relativo riﬁuto possono essere impugnati con gli stessi rimedi
-giuridici ammessi contro la decisione o sentenza interessata.
-3La nuova stima esplica i suoi eﬀetti a partire dalla richiesta di rettiﬁca, rispettivamente dalla
-notifica della decisione nel caso di rettifica d'ufficio.
+rettificare stime definitive che si rivelassero manifestamente inattendibili.
+2La modiﬁca della stima o il relativo riﬁuto possono essere impugnati con gli stessi rimedi giuridici ammessi
+contro la decisione o sentenza interessata.
+3La nuova stima esplica i suoi eﬀetti a partire dalla richiesta di rettiﬁca, rispettivamente dalla notiﬁca della
+decisione nel caso di rettifica d'ufficio.
 Contravvenzioni
-1Chiunque, nonostante diﬃda, viola intenzionalmente o per negligenza un obbligo
+1Chiunque, nonostante diﬃda, viola intenzionalmente o per negligenza un obbligo che gli
 Art. 43
-che gli incombe giusta la presente legge oppure una disposizione presa in applicazione di
-quest'ultima, in particolare:
+incombe giusta la presente legge oppure una disposizione presa in applicazione di quest'ultima, in
+particolare:
 a) non consegna il formulario per la raccolta dei dati;
-b)
-non adempie all'obbligo di fornire informazioni e documenti oppure non consente
-sopralluoghi;
+b) non adempie all'obbligo di fornire informazioni e documenti oppure non consente sopralluoghi;
 c) non compare alle convocazioni,
 è punito con una multa fino a fr. 5000.-- al massimo per bene immobile.
-2Chiunque, intenzionalmente o per negligenza, fa in modo che una decisione di stima sia
-indebitamente omessa o sia manifestamente inattendibile, è punito con una multa ﬁno ad un
-massimo di fr. 30 000.-- per bene immobile.
-3La multa è inﬂitta dall'autorità deﬁnita dal regolamento. È applicabile la Legge di procedura
-per le contravvenzioni.
+2Chiunque, intenzionalmente o per negligenza, fa in modo che una decisione di stima sia indebitamente
+omessa o sia manifestamente inattendibile, è punito con una multa ﬁno ad un massimo di fr. 30 000.-- per
+bene immobile.
+3La multa è inﬂitta dall'autorità deﬁnita dal regolamento. È applicabile la Legge di procedura per le
+contravvenzioni.
 Prescrizione
 1La procedura di contravvenzione si prescrive:
 Art. 44
-a) in due anni dopo la chiusura deﬁnitiva del procedimento durante il quale sono stati violati
-gli obblighi procedurali di cui all'art. 43, cpv. 1;
-b)
-in dieci anni per i casi menzionati all'art. 43, cpv. 2 dopo il termine ﬁssato per la
-presentazione della dichiarazione di stima di cui all'art. 29.
-2La prescrizione è interrotta da ogni atto procedurale relativo alla contravvenzione, ma non
+a) in due anni dopo la chiusura deﬁnitiva del procedimento durante il quale sono stati violati gli obblighi
+procedurali di cui all'art. 43, cpv. 1;
+b) in dieci anni per i casi menzionati all'art. 43, cpv. 2 dopo il termine ﬁssato per la presentazione della
 
-può protrarsi complessivamente per più della metà della durata iniziale.
+dichiarazione di stima di cui all'art. 29.
+2La prescrizione è interrotta da ogni atto procedurale relativo alla contravvenzione, ma non può protrarsi
+
+complessivamente per più della metà della durata iniziale.
 CAPITOLO VI
 Perequazione
 Art. 45
 
 ...
 
-[5]
+[7]
 CAPITOLO VII
 Norme transitorie e finali
 
 Operazioni di stima in corso
-1Le operazioni di stima in corso al momento dell'entrata in vigore della presente
+1Le operazioni di stima in corso al momento dell'entrata in vigore della presente legge vengono
 Art. 46
-legge vengono concluse in base al diritto previgente.
-2La stima dei fabbricati nuovi e dei terreni interessati da modiﬁche di piano regolatore o di
-altro genere, sino a che non sia iniziata la revisione generale di cui all'art. 6 avviene in base al
-diritto previgente.
-3Contro la decisione su reclamo dell’Uﬃcio cantonale di stima è dato ricorso al Tribunale di
-[6]
+concluse in base al diritto previgente.
+2La stima dei fabbricati nuovi e dei terreni interessati da modiﬁche di piano regolatore o di altro genere, sino
+a che non sia iniziata la revisione generale di cui all'art. 6 avviene in base al diritto previgente.
+3
+Contro la decisione su reclamo dell’Uﬃcio cantonale di stima è dato ricorso al Tribunale di
+[8]
 espropriazione.
 Stime previgenti
 a) Revisioni generali
-1Le stime delle revisioni generali esistenti al momento dell’entrata in vigore della
+1Le stime delle revisioni generali esistenti al momento dell’entrata in vigore della presente legge
 Art. 47
-presente legge sono, ai fini di tutte le loro utilizzazioni, considerate nella misura seguente:
-in modo invariato nei comuni la cui revisione generale è entrata in vigore il 1.1.1977, il
-1.1.1979, il 1.1.1981, il 1.1.1983, il 1.1.1985, il 1.1.1987 e il 1.1.1989,
-con una diminuzione del 30% nei Comuni la cui revisione generale è entrata in vigore il
-[7]
-1.1.1991, 1.1.1993, 1.1.1995 e 1.1.1997.
-[8]
-2…
-b) Fabbricati nuovi o riattati
-1Le stime dei fabbricati nuovi o riattati dopo le revisioni generali ed esistenti al
-Art. 48
-momento dell’entrata in vigore della presente legge sono, ai ﬁni di tutte le loro utilizzazioni,
-considerate nella misura seguente:
-in modo invariato nei comuni la cui revisione generale è entrata in vigore il 1.1.1977, il
-1.1.1979, il 1.1.1981, il 1.1.1983, il 1.1.1985, il 1.1.1987 e il 1.1.1989,
-con una diminuzione del 30% nei Comuni la cui revisione generale è entrata in vigore il
+sono, ai fini di tutte le loro utilizzazioni, considerate nella misura seguente:
+in modo invariato nei comuni la cui revisione generale è entrata in vigore il 1.1.1977, il 1.1.1979, il
+1.1.1981, il 1.1.1983, il 1.1.1985, il 1.1.1987 e il 1.1.1989,
+con una diminuzione del 30% nei Comuni la cui revisione generale è entrata in vigore il 1.1.1991,
 [9]
-1.1.1991, 1.1.1993, 1.1.1995, 1.1.1997.
-2Nei Comuni la cui revisione generale è entrata in vigore prima dell’1.1.1991, i proprietari
-interessati possono chiedere all’Uﬃcio delle stime, entro 30 giorni dalla pubblicazione della
-presente modiﬁca nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino,
-una diminuzione del 30% della variazione della stima dei fabbricati nuovi o riattati la cui stima
-[10]
-è entrata in vigore dal 1.1.1991 in poi.
-c) Pubblicazione e entrata in vigore
-1Il Consiglio di Stato stabilisce nell'ambito dell'applicazione dell'art. 50 cpv. 2,
-Art. 49
-l'entrata in vigore dei valori di perequazione previsti dagli articoli 47 e 48.
-2Esso pubblica l'elenco dei comuni interessati con i relativi valori di perequazione nel Foglio
-ufficiale cantonale.
-3I valori di perequazione rimangono in vigore ﬁntanto che sono sostituiti dalle stime allestite in
-base alle revisioni generali previste dall'art. 6.
-Messa in vigore, abrogazioni
-1Trascorso il termine per l'esercizio del diritto di referendum la presente legge,
-Art. 50
-unitamente al suo allegato di modiﬁca di altre leggi, è pubblicata nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi del Cantone Ticino.
+1.1.1993, 1.1.1995 e 1.1.1997.
+2…[10]
+b) Fabbricati nuovi o riattati
+1Le stime dei fabbricati nuovi o riattati dopo le revisioni generali ed esistenti al momento
+Art. 48
+dell’entrata in vigore della presente legge sono, ai ﬁni di tutte le loro utilizzazioni, considerate nella misura
+seguente:
+in modo invariato nei comuni la cui revisione generale è entrata in vigore il 1.1.1977, il 1.1.1979, il
+1.1.1981, il 1.1.1983, il 1.1.1985, il 1.1.1987 e il 1.1.1989,
+con una diminuzione del 30% nei Comuni la cui revisione generale è entrata in vigore il 1.1.1991,
 [11]
-2Il Consiglio di Stato ne fissa la data dell'entrata in vigore.
+1.1.1993, 1.1.1995, 1.1.1997.
+2Nei Comuni la cui revisione generale è entrata in vigore prima dell’1.1.1991, i proprietari interessati
+possono chiedere all’Uﬃcio delle stime, entro 30 giorni dalla pubblicazione della presente modiﬁca nel
+Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino, una diminuzione del 30% della
+[12]
+variazione della stima dei fabbricati nuovi o riattati la cui stima è entrata in vigore dal 1.1.1991 in poi.
+c) Pubblicazione e entrata in vigore
+1Il Consiglio di Stato stabilisce nell'ambito dell'applicazione dell'art. 50 cpv. 2, l'entrata in vigore
+Art. 49
+dei valori di perequazione previsti dagli articoli 47 e 48.
+2Esso pubblica l'elenco dei comuni interessati con i relativi valori di perequazione nel Foglio uﬃciale
+cantonale.
+3I valori di perequazione rimangono in vigore ﬁntanto che sono sostituiti dalle stime allestite in base alle
+revisioni generali previste dall'art. 6.
+Messa in vigore, abrogazioni
+1Trascorso il termine per l'esercizio del diritto di referendum la presente legge, unitamente al suo
+Art. 50
+allegato di modiﬁca di altre leggi, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
+Cantone Ticino.
+2Il Consiglio di Stato ne fissa la data dell'entrata in vigore. [13]
+
 Allegato
 Modifica e abrogazione di leggi
-
-Con l'entrata in vigore della legge sulla stima della sostanza immobiliare è abrogata, con la
-riserva espressa all'art. 46, la Legge sulla stima uﬃciale della sostanza immobiliare del
-Cantone del 25 novembre 1936.
+Con l'entrata in vigore della legge sulla stima della sostanza immobiliare è abrogata, con la riserva espressa
+all'art. 46, la Legge sulla stima ufficiale della sostanza immobiliare del Cantone del 25 novembre 1936.
 IL CONSIGLIO DI STATO, visti gli art. 47, 48, 49 e 50 della legge che precede,
 o r d i n a :
 1.
+
 2.
 
-La legge sulla stima uﬃciale della sostanza immobiliare del 13 novembre 1996 è
-pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed
-entra in vigore con effetto al 1° gennaio 1997.
-I valori di stima dei comuni sottoelencati sono, ai ﬁni di tutte le applicazioni, considerati
-nella misura dell'80%.
+La legge sulla stima uﬃciale della sostanza immobiliare del 13 novembre 1996 è pubblicata nel
+Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra in vigore con eﬀetto al 1°
+gennaio 1997.
+I valori di stima dei comuni sottoelencati sono, ai ﬁni di tutte le applicazioni, considerati nella misura
+dell'80%.
 Aquila
 Bedigliora
 Bosco Luganese
@@ -568,22 +542,29 @@ Pubblicata nel BU 1996, 470 e BU 1997, 44.
 Art. modificato dalla L 18.12.2003; in vigore dal 13.2.2004 - BU 2004, 64.
 Errata corrige: BU 2007, 693.
 [2]
-Cpv. modificato dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Nota marginale modificata dalla L 24.3.2010; in vigore dal 18.05.2010 - BU 2010, 185.
 [3]
-Cpv. modificato dalla L 21.2.2005; in vigore dal 1.1.2005 - BU 2005, 143.
+Art. modiﬁcato dalla L 24.3.2010; in vigore dal 18.05.2010 - BU 2010, 185; precedenti modiﬁche: BU 2000,
+282; BU 2005, 143.
 [4]
-Art. modificato dalla L 21.2.2005; in vigore dal 1.1.2005 - BU 2005, 143.
+Nota marginale modificata dalla L 24.3.2010; in vigore dal 18.05.2010 - BU 2010, 185.
 [5]
-Art. annullato con sentenza 20 marzo 1998 dal Tribunale Federale. DTF 124 I 159.
+Art. modificato dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185; precedente modifica: BU 2005, 143.
 [6]
-Cpv. introdotto dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
+Art. modificato dalla L 24.3.2010; in vigore dal 18.5.2010 - BU 2010, 185.
 [7]
-Frase modificata dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
+Art. annullato con sentenza 20 marzo 1998 dal Tribunale Federale. DTF 124 I 159.
 [8]
-Cpv. abrogato dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
+Cpv. introdotto dalla L 29.11.1999; in vigore dal 1.1.2001 - BU 2000, 282.
 [9]
 Frase modificata dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
+
 [10]
-Cpv. modificato dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
 [11]
+[12]
+[13]
+
+Cpv. abrogato dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
+Frase modificata dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
+Cpv. modificato dalla L 7.2.1999; in vigore dal 1.1.1999 - BU 1999, 88.
 Entrata in vigore: 1° gennaio 1997 - BU 1996, 479.
