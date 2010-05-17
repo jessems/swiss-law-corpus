@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments de l’office cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/176684/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
@@ -19,16 +19,16 @@ Tableau historique
 du 15 décembre 1982
 (Entrée en vigueur : 1 er janvier 1983)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 105 de la loi fédérale sur la circulation routière, du 19 décembre 1958;
 vu l’article 62 de la loi fédérale sur la navigation intérieure, du 3 octobre 1975,
 arrête :
 
 Titre I Principes
 Art. 1 (1) Disposition générale
-Le département des institutions (21) (ci-après : département), soit pour lui, l’office cantonal des automobiles et de la navigation (22) perçoit, à raison des prestations offertes au public et
-de ses décisions, en sus des frais, des émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du
-15 septembre 1975, et au tarif ci-dessous.
+Le département de la sécurité, de la police et de l’environnement (24) (ci-après : département), soit pour lui l’office cantonal des automobiles et de la navigation (22), perçoit, à raison des
+prestations offertes au public et de ses décisions, en sus des frais, des émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de
+l’administration cantonale, du 15 septembre 1975, et au tarif ci-dessous.
 
 Titre II(1) Automobiles
 Chapitre I Conducteurs
@@ -1086,6 +1086,7 @@ a. : 26/g, 38
 22. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 17/a, 42/2, 44/1, 54/2)
 23. n.t. : 2/b, 2/d 6°, 2/d 8°, 2/d 11°, 3/m 2.2, 3/m 2.3, 3/p, 10/1a;
 a. : 5/a, 5/b, 5/c
+24. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 18.09.1989
 11.10.1989
@@ -1148,5 +1149,9 @@ a. : 5/a, 5/b, 5/c
 28.02.2006
 11.11.2008
 01.09.2009
+
+18.05.2010
+
+18.05.2010
 
 Modifications et commentaires :
