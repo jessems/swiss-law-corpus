@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 21.02"
 title: "Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/178518/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31713"
 format: "pdf"
 ---
@@ -22,16 +22,16 @@ Tableau historique
 du 15 décembre 1999
 (Entrée en vigueur : 1 er janvier 2000)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de
-l’étranger ou s’y rendant, du 10 novembre 1999 (ci-après : ordonnance),
+l’étranger ou s’y rendant, du 10 novembre 1999 (ci-après : l’ordonnance),
 arrête :
 Art. 1 (2) Autorité compétente
-Le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service), est chargé, en collaboration avec les services de police, de l'application de
-l'ordonnance et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes
-venant de l'étranger ou s'y rendant.
+Le département des affaires régionales, de l'économie et de la santé (3), soit pour lui le service du commerce (ci-après : service), est chargé, en collaboration avec les services de
+police, de l'application de l'ordonnance et de la surveillance de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat
+stable entre des personnes venant de l'étranger ou s'y rendant.
 Art. 2 (2) Procédure
-Les requêtes doivent être présentées au moins deux mois à l'avance au moyen de la formule adéquate édictée par le service.
+Les requêtes doivent être présentées au moins 2 mois à l'avance au moyen de la formule adéquate édictée par le service.
 Art. 3 (2) Sûretés
 Le montant des sûretés est fixé par le service dans une fourchette comprise entre 10 000 et 100 000 F, en tenant compte de l'étendue prévisible de l'activité et de la distance entre les
 pays pour lesquels l'autorisation d'exercer l'activité a été demandée.
@@ -41,7 +41,7 @@ Art. 5 Emolument
 1 Le service est habilité à percevoir un émolument de 300 F lors du dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. (2)
 2 L’émolument reste acquis ou dû en cas de refus d’autorisation ou de retrait de la requête.
 Art. 6 (2) Autorisation
-L'autorisation est accordée pour une durée de cinq ans et peut être renouvelée sur demande.
+L'autorisation est accordée pour une durée de 5 ans et peut être renouvelée sur demande.
 Art. 7 (2) Poursuite pénale
 1 En cas de violation des dispositions de l'ordonnance, le service dénonce l'infraction aux autorités pénales.
 2 La procédure pénale est régie par le code de procédure pénale genevois, du 29 septembre 1977.
@@ -66,6 +66,8 @@ d'adoption vigueur
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 1, 2, 3, 4, 5/1, 6, 7
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 30.05.2006 30.05.2006
 17.10.2007 01.12.2007
+18.05.2010 18.05.2010
