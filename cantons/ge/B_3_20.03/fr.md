@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "2007-12-06"
-source: "https://www.lexfind.ch/tolv/174836/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 28 novembre 2007
 (Entrée en vigueur : 6 décembre 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Compétence du Conseil d'Etat
 1 Sous réserve de l'article 2, les projets d'actes authentiques auxquels l'Etat de Genève est partie et portant sur l'acquisition, l'aliénation, l'échange ou la cession d'immeubles ou des
@@ -40,25 +40,25 @@ g) la réunion et la division de parcelles de l'Etat de Genève;
 h) la constitution, la modification, le dégrèvement ou la radiation de servitudes personnelles prises au profit de l'Etat de Genève;
 i) la constitution, la modification, le dégrèvement ou la radiation de servitudes foncières concernant des immeubles appartenant à l'Etat de Genève;
 j) la modification portant sur des clauses usuelles ou mineures des contrats des droits de superficie inscrits au registre foncier comme droits distincts et permanents, au sens des
-articles 779, alinéa 3, du code civil et 7, alinéa 1, de l'ordonnance sur le registre foncier, du 22 février 1910, notamment la durée, la cessibilité, les obligations du superficiaire, la
+articles 779, alinéa 3, du code civil et 7, alinéa 1, de l’ordonnance sur le registre foncier, du 22 février 1910, notamment la durée, la cessibilité, les obligations du superficiaire, la
 postposition de gages ou la modification de droits primant l'hypothèque légale du superficiant, la compétence du Conseil d'Etat demeurant réservée pour toute adaptation
 importante de l'une ou l'autre desdites clauses;
 k) la constitution, la modification, le dégrèvement ou la radiation d'annotations ou de mentions en faveur de l'Etat de Genève;
 l) la constitution, la modification (dégrèvement, extension, augmentation) ou la radiation de gages immobiliers en faveur de l'Etat de Genève;
 m) l'acquisition par l'Etat de Genève d'immeubles, ensuite de l'exercice de son droit de préemption légal, ayant fait l'objet d'une décision du Conseil d'Etat définitivement entrée en
 force.
-2 Le conseiller d'Etat en charge du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints,
-ainsi que le directeur des bâtiments de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes réalisant les opérations visées à l'alinéa 1.
+2 Le conseiller d'Etat chargé du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints, ainsi
+que le directeur des bâtiments de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes réalisant les opérations visées à l'alinéa 1.
 Art. 3 Actes authentiques relevant de la législation sur le logement
-1 Le conseiller d'Etat en charge du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints
-de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de cédules hypothécaires
+1 Le conseiller d'Etat chargé du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints de
+ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de cédules hypothécaires
 garantissant les prêts de l'Etat de Genève consentis en application de la législation cantonale sur le logement.
 2 Le directeur ou un directeur adjoint du logement sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques modifiant l'état foncier d'immeubles grevés de
 restrictions de droit public ou d'hypothèques légales fondées sur la législation cantonale sur le logement.
 Art. 4 Actes authentiques relevant de la législation sur l'agriculture
-Le conseiller d'Etat en charge du département du territoire et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux
-adjoints de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de gages immobiliers
-garantissant les prêts de l'Etat de Genève consentis en application de la législation sur les améliorations structurelles dans l'agriculture.
+Le conseiller d'Etat chargé du département de l’intérieur et de la mobilité (1) et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des
+secrétaires généraux adjoints de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de
+gages immobiliers garantissant les prêts de l'Etat de Genève consentis en application de la législation sur les améliorations structurelles dans l'agriculture.
 Art. 5 Affaires d'une importance particulière
 Demeurent réservées les affaires d'une importance particulière requérant la signature par un ou deux conseillers d'Etat.
 Art. 6 Signataires autorisés
@@ -76,10 +76,17 @@ B 3 20.03
 
 R relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier
 
-Modification : néant
-
 Date d'adoption
-28.11.2007
 
 Entrée en vigueur
+
+28.11.2007
+
 06.12.2007
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
