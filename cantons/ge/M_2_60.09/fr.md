@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "M 2 60.09"
 title: "Règlement concernant l'utilisation de certains produits toxiques en agriculture et dans l'industrie des denrées alimentaires"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170978/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30995"
 format: "pdf"
 ---
 
 Règlement concernant l'utilisation de certains
-produits toxiques en agriculture et
-dans l'industrie des denrées alimentaires
+produits toxiques en agriculture et dans
+l'industrie des denrées alimentaires
 (RPTAI)
 
 M 2 60.09
@@ -20,9 +20,9 @@ Tableau historique
 du 7 mars 1969
 (Entrée en vigueur : 15 mars 1969)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi d’application de la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels, du 27 octobre 1909;
-vu l’ordonnance du Conseil fédéral sur les denrées alimentaires et les objets usuels, du 26 mai 1936 (ci-après ordonnance fédérale), notamment les articles 6, 21, chiffres 3 et 4, 40,
+vu l’ordonnance du Conseil fédéral sur les denrées alimentaires et les objets usuels, du 26 mai 1936 (ci-après : l’ordonnance fédérale), notamment les articles 6, 21, chiffres 3 et 4, 40,
 chiffre 2, 42, chiffres 1 et 2, et 130; (2)
 vu les directives de la Commission intercantonale des toxiques, du 28 novembre 1968, (1)
 arrête :
@@ -30,7 +30,7 @@ Art. 1 But
 Les dispositions du présent règlement sont prises en vue de conserver au lait, aux produits laitiers, céréales et denrées alimentaires en général, les qualités définies aux articles 6, 42,
 chiffre 1, et 130 de l’ordonnance fédérale.
 Art. 2 Département compétent
-Le département de l'économie et de la santé (6) est chargé de l’exécution du présent règlement.
+Le département des affaires régionales, de l'économie et de la santé (7) est chargé de l’exécution du présent règlement.
 Art. 3 Interdiction
 Il est interdit d’utiliser pour la destruction des parasites, la désinfection des locaux et le traitement des bois, dans les installations agricoles telles qu’étables, laiteries, fromageries, et
 dans les locaux affectés à l’entreposage et à la préparation des denrées alimentaires en général, des produits antiparasitaires à base de : aldrine, dieldrine, endrine, DDT, DDE,
@@ -67,6 +67,7 @@ alimentaires
 14.01.1987
 22.12.1993
 28.02.2006
+18.05.2010
 
 03.02.1973
 08.02.1973
@@ -74,6 +75,7 @@ alimentaires
 22.01.1987
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. a. : 3°cons. (d. : 4°-5°cons. >> 3°-4°cons.)
@@ -82,3 +84,4 @@ Modifications :
 4. a. : 2°cons.
 5. n.t. : dénomination du département (2)
 6. n.t. : rectification selon 7C/1, B 2 05 (2)
+7. n.t. : rectification selon 7C/1, B 2 05 (2)
