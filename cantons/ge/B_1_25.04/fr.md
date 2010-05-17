@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.04"
 title: "Règlement concernant le protocole"
 lang: "fr"
-version: "2009-12-08"
-source: "https://www.lexfind.ch/tolv/172277/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31128"
 format: "pdf"
 ---
@@ -91,7 +91,7 @@ constitués y sont représentés.
 Art. 12 Manifestations commerciales privées
 1 Dans la règle, sauf pour les célébrations d’anniversaires importants, tels que 25 e , 50 e , 75 e , ou 100 e anniversaire, le Conseil d’Etat n’est pas représenté aux manifestations d’ordre
 commercial privé.
-2 Si un chef de département participe, à titre privé à une autre manifestation du même genre, en principe, il ne prend pas la parole.
+2 Si un chef de département participe, à titre privé, à une autre manifestation du même genre, en principe, il ne prend pas la parole.
 
 Chapitre III Ordre des discours
 Art. 13 Ordre des discours
@@ -172,7 +172,7 @@ Ancien procureur général
 8 Une délégation du Conseil d’Etat assiste aux obsèques. La cérémonie est réglée d’entente avec le procureur général.
 Maires
 
-9 Une délégation du Conseil d’Etat assiste aux obsèques. La cérémonie est réglée en accord avec le conseiller d’Etat chargé du département du territoire. (6)
+9 Une délégation du Conseil d’Etat assiste aux obsèques. La cérémonie est réglée en accord avec le conseiller d’Etat chargé du département de l’intérieur et de la mobilité (10).
 Chancelier d’Etat
 
 10 Une délégation du Conseil d’Etat assiste aux obsèques. La cérémonie est réglée selon le protocole établi par la chancellerie d’Etat.
@@ -490,33 +490,39 @@ R concernant le protocole
 26.05.1982
 22.12.1993
 26.01.1996
+
+03.06.1982
+01.01.1994
+23.03.1996
+
 11.03.1996
 28.02.2006
 08.10.2008
 18.11.2009
 
-03.06.1982
-01.01.1994
-23.03.1996
 21.03.1996
 28.02.2006
 14.10.2008
 26.11.2009
 
 30.11.2009
+18.05.2010
 
 08.12.2009
+18.05.2010
 
 Modifications :
 1. n. : 19/5;
-n.t. : 4/1, 8, 14/1, 14/2 phr. 1, 15/1, 16/1, 18/3, 18/9, 22/2-3, 32, annexe I : ch. 9e, ch. 9g, ch. 14g, ch. 16 4° appellation, ch. 21 3° appellation;
+n.t. : 4/1, 8, 14/1, 14/2 phr. 1, 15/1, 16/1, 18/3, 18/9, 22/2-3, 32, annexe I (ch. 9e, ch. 9g, ch. 14g, ch. 16 4° appellation, ch. 21 3° appellation);
 a. : 23
-2. n.t. : 7/b, 8, annexe I : ch. 8, ch. 11, ch. 14, N.B.
+2. n.t. : 7/b, 8, annexe I (ch. 8, ch. 11, ch. 14, N.B.)
 3. n.t. : dénomination du département (18/9)
-4. n.t. : dénomination du département (annexe I : ch. 14h)
-5. n.t. : annexe I : ch. 3
+4. n.t. : dénomination du département
+(annexe I (ch. 14h))
+5. n.t. : annexe I (ch. 3)
 6. n.t. : rectification selon 7C/1, B 2 05 (18)
 7. n.t. : section 2 du chap. II, 3
 8. n. : (d. : annexe I (ch. 15-22) >> annexe I (ch. 16-23)) annexe I (ch. 15);
 n.t. : annexe II
 9. n.t. : annexe I, annexe II
+10. n.t. : rectification selon 7C/1, B 2 05 (18/9)
