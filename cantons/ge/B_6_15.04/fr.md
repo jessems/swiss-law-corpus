@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "B 6 15.04"
-title: "Règlement concernant l'octroi de subventions en faveur de la formation sportive des jeunes"
+title: "Règlement concernant l’octroi de subventions en faveur de la formation sportive des jeunes"
 lang: "fr"
-version: "1994-07-01"
-source: "https://www.lexfind.ch/tolv/173423/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31237"
 format: "pdf"
 ---
 
-Règlement concernant l'octroi de subventions en
+Règlement concernant l’octroi de subventions en
 faveur de la formation sportive des jeunes
 (ROSFS)
 
@@ -19,32 +19,32 @@ Tableau historique
 du 16 janvier 1985
 (Entrée en vigueur : 26 janvier 1985)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972 (ci-après : loi fédérale);
-vu l'ordonnance concernant « Jeunesse et Sport », du 10 novembre 1980;
-vu l'article 6 de la loi sur l'encouragement aux sports, du 13 septembre 1984,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972 (ci-après : la loi fédérale);
+vu l’ordonnance concernant « Jeunesse et Sport », du 10 novembre 1980;
+vu l’article 6 de la loi sur l’encouragement aux sports, du 13 septembre 1984,
 arrête :
 Art. 1 (1) Principe
-1 L'Etat encourage l'encadrement et l'entraînement sportifs des jeunes âgés de 7 à 9 ans (soit du 1 er janvier de l'année où ils ont 7 ans jusqu'au 31 décembre de l'année où ils
-atteignent l'âge de 9 ans), en octroyant une aide financière aux sociétés et aux associations sportives du canton (ci-après : les organisations) assurant une telle formation.
+1 L’Etat encourage l’encadrement et l’entraînement sportifs des jeunes âgés de 7 à 9 ans (soit du 1 er janvier de l’année où ils ont 7 ans jusqu’au 31 décembre de l’année où ils
+atteignent l’âge de 9 ans), en octroyant une aide financière aux sociétés et aux associations sportives du canton (ci-après : organisations) assurant une telle formation.
 2 Cette aide est complémentaire aux prestations du mouvement « Jeunesse et Sport » réservé aux jeunes sportifs de 10 à 20 ans révolus en vertu de la loi fédérale.
 Art. 2 Département compétent
-Le département de l'instruction publique (ci-après : le département) est chargé de l'application des dispositions du présent règlement.
+Le département de l’instruction publique, de la culture et du sport (2) (ci-après : département) est chargé de l’application des dispositions du présent règlement.
 Art. 3 Conditions
-Une subvention, calculée sur la base du nombre des participants et du nombre des séances d'entraînement, peut être accordée aux organisations qui :
+Une subvention, calculée sur la base du nombre des participants et du nombre des séances d’entraînement, peut être accordée aux organisations qui :
 a) sont sans but lucratif;
-b) placent leurs activités sous la responsabilité de moniteurs « Jeunesse et Sport » ou d'entraîneurs justifiant d'une formation équivalente;
+b) placent leurs activités sous la responsabilité de moniteurs « Jeunesse et Sport » ou d’entraîneurs justifiant d’une formation équivalente;
 c) satisfont aux formalités administratives.
 Art. 4 Directives
-1 Le département édicte chaque année les directives d'exécution nécessaires.
-2 Les directives règlent notamment les disciplines sportives reconnues, l'encadrement des jeunes sportifs, l'annonce, la durée, la fréquence des cours et le retour des listes de
+1 Le département édicte chaque année les directives d’exécution nécessaires.
+2 Les directives règlent notamment les disciplines sportives reconnues, l’encadrement des jeunes sportifs, l’annonce, la durée, la fréquence des cours et le retour des listes de
 présences.
 Art. 5 Contrôle
 Les activités sportives doivent se dérouler conformément aux programmes annoncés. Elles sont contrôlées par le département.
 Art. 6 Financement
-Le département inscrit chaque année à son budget de fonctionnement la somme totale nécessaire pour le versement des subventions prévues à l'article 3.
-Art. 7 Rapport d'activité
-Le département présente chaque année un rapport d'activité à la commission cantonale des sports; il en est fait mention dans le rapport annuel sur la gestion du Conseil d'Etat.
+Le département inscrit chaque année à son budget de fonctionnement la somme totale nécessaire pour le versement des subventions prévues à l’article 3.
+Art. 7 Rapport d’activité
+Le département présente chaque année un rapport d’activité à la commission cantonale des sports; il en est fait mention dans le rapport annuel sur la gestion du Conseil d’Etat.
 
 RSG
 
@@ -63,8 +63,11 @@ Entrée en vigueur
 26.01.1985
 
 13.06.1994
+18.05.2010
 
 01.07.1994
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 1
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
