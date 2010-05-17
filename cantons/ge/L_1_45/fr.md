@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel"
 lang: "fr"
-version: "2009-11-24"
-source: "https://www.lexfind.ch/tolv/178123/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -55,18 +55,18 @@ loi générale sur les zones de développement, du 29 juin 1957;
 b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée.
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après :
 département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 a) dans les secteurs de développement déjà fortement bâtis;
 b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la
-base d’un cahier des charges accepté par le département en charge de l’aménagement.(9)
+base d’un cahier des charges accepté par le département chargé de l’aménagement.(9)
 4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au
 domaine public.(9)
 Art. 5 (1) Elaboration et approbation des plans et règlements
-1 Le département du territoire (7) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier.
+1 Le département (10) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier.
 2 L’adoption, la modification et l’abrogation des plans et règlement visés à l’alinéa 1 sont soumises à la procédure définie à l’article 6 de la loi générale sur les zones de développement,
 du 29 juin 1957, qui leur est applicable par analogie.
 Art. 6 Participation aux frais
@@ -190,6 +190,7 @@ Entrée en vigueur
 30.05.2006
 17.11.2006
 18.09.2009
+18.05.2010
 
 16.04.1988
 11.06.1988
@@ -200,6 +201,7 @@ Entrée en vigueur
 30.05.2006
 27.01.2007
 24.11.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -211,3 +213,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 17)
 8. n.t. : 15
 9. n. : 4/3, 4/4
+10. n.t. : rectification selon 7C/1, B 2 05 (5/1)
