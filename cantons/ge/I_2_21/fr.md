@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/173303/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -50,8 +50,8 @@ sont détenues ainsi que du personnel de ces établissements.
 
 Chapitre II Autorisation d’exploiter
 Art. 4 Principe
-1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département de l'économie et de la
-santé(11) (ci-après : le département).
+1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de
+l'économie et de la santé(15) (ci-après : département).
 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification
 des conditions de l’autorisation antérieure.
 3 Elle doit également être requise pour l’exploitation, sur domaine public ou privé, d’une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un
@@ -125,24 +125,15 @@ Titre II Dispositions sur la restauration et le débit de boissons
 Chapitre I Catégories d’établissements
 Art. 16 Enumération
 1 Les établissements voués à la restauration et au débit de boissons soumis à la présente loi sont répartis dans les catégories suivantes :
-A
-Cafés-restaurants
-B
-Cantines
-C
-Cercles
-D
-Clubs sportifs
-E
-Pensions
-F
-Dancings
-G
-Cabarets-dancings
-H
-Buvettes permanentes
-I
-Buvettes temporaires
+A Cafés-restaurants
+B Cantines
+C Cercles
+D Clubs sportifs
+E Pensions
+F Dancings
+G Cabarets-dancings
+H Buvettes permanentes
+I Buvettes temporaires
 2 La décision relative à l’appartenance d’un établissement à une catégorie d’établissements déterminée est du ressort du département.
 Art. 17 Définitions
 1 Les établissements énumérés à l’article 16 se définissent comme suit :
@@ -177,18 +168,12 @@ Les autorisations de prolongation d’horaire sont annuelles, trimestrielles, me
 B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles
 dépendent.
 
-C
-Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
+C Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
 D Les clubs sportifs sont soumis à un horaire fixé de cas en cas par le département en fonction des intérêts des utilisateurs des installations sportives, dans les limites de 6 h à 1 h.
 Des dérogations à ces limites peuvent être accordées si les intérêts des utilisateurs des installations sportives le commandent.
-E
-Les pensions peuvent être ouvertes de 10 h à 22 h.
-F
-G
-
-Les dancings peuvent être ouverts de 18 h à 5 h, et dès 15 h le samedi et le dimanche. (3)
-Les cabarets-dancings peuvent être ouverts de 18 h à 5 h, et dès 15 h le samedi et le dimanche. (3)
-
+E Les pensions peuvent être ouvertes de 10 h à 22 h.
+F Les dancings peuvent être ouverts de 18 h à 5 h, et dès 15 h le samedi et le dimanche. (3)
+G Les cabarets-dancings peuvent être ouverts de 18 h à 5 h, et dès 15 h le samedi et le dimanche. (3)
 H Les buvettes permanentes sont soumises à un horaire fixé de cas en cas par le département en fonction de l’horaire d’exploitation des installations auxquelles elles sont
 accessoires.
 I Les buvettes temporaires sont soumises à un horaire fixé de cas en cas par le département en fonction de l’horaire d’exploitation des installations auxquelles elles sont
@@ -303,18 +288,12 @@ Titre III Dispositions sur l’hébergement
 Chapitre I Catégories d’établissements
 Art. 51 Enumération
 1 Les établissements voués à l’hébergement soumis à la présente loi sont répartis dans les catégories suivantes :
-K
-Hôtels
-L
-Résidences
-M
-Pensions de famille
-N
-Foyers
-O
-Auberges de jeunesse
-P
-Campings
+K Hôtels
+L Résidences
+M Pensions de famille
+N Foyers
+O Auberges de jeunesse
+P Campings
 2 La décision relative à l’appartenance d’un établissement à une catégorie d’établissements déterminée est du ressort du département.
 Art. 52 Définitions
 Les établissements énumérés à l’article 51, alinéa 1, se définissent comme suit :
@@ -328,8 +307,8 @@ N Les foyers sont des établissements à vocation d’accueil hébergeant des h�
 sans service de restauration.
 O Les auberges de jeunesse sont des établissements affiliés à la Fédération suisse des auberges de la jeunesse ou à des organisations analogues, hébergeant de jeunes hôtes en
 milieu collectif, avec ou sans service de restauration.
-P
-Les campings sont des établissements aménagés en plein air pour l’hébergement d’hôtes dans des installations légères mobiles telles que tentes ou caravanes.
+P Les campings sont des établissements aménagés en plein air pour l’hébergement d’hôtes dans des installations légères mobiles telles que tentes ou caravanes.
+
 Art. 53(4)
 
 Chapitre II Obligations du propriétaire
@@ -614,6 +593,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 12. a. : 74/2
 13. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
 14. n.t. : 5/2, 7/2a
+15. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 
 01.01.1997
 
@@ -627,6 +607,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 17.11.2006
 01.01.2008
 24.01.2008
+18.05.2010
 
 25.06.1994
 01.01.1996
@@ -638,3 +619,4 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 27.01.2007
 01.01.2008
 01.07.2008
+18.05.2010
