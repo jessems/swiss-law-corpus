@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171330/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -20,19 +20,19 @@ Tableau historique
 du 12 septembre 2001
 (Entrée en vigueur : 1 er octobre 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur le transport de voyageurs et les entreprises de transport par route, du 18 juin 1993;
 vu l’article 20 de la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
 vu l’article 7 de la loi fédérale sur la navigation intérieure, du 3 octobre 1975;
-vu les articles 6, alinéa 2, 32 à 36 et 53 de l’ordonnance fédérale sur les concessions pour le transport des voyageurs (OCTV), du 25 novembre 1998 (ci-après : ordonnance fédérale),
+vu les articles 6, alinéa 2, 32 à 36 et 53 de l’ordonnance sur les concessions pour le transport des voyageurs, du 25 novembre 1998 (ci-après : l’ordonnance fédérale),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 Autorisations cantonales
 
-1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département du territoire (1) (ci-après :
-département).
+1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l’ordonnance fédérale sont de la compétence du département de l’intérieur et de la mobilité (4)
+(ci-après : département).
 Surveillance
 
 2 Le département exerce la surveillance des activités autorisées au sens de l’alinéa 1.
@@ -87,42 +87,28 @@ la navigation intérieure.
 bateaux utilisés soient transformés ou pourvus d’équipements complémentaires.
 Art. 9 (2) Emoluments
 Le département perçoit les émoluments suivants pour :
-a)
+a) l’octroi d’une autorisation
+b) le renouvellement d’une autorisation
+c) la modification d’une autorisation du fait d’une extension de ligne
 
-l’octroi d’une autorisation
+1 000 F
+800 F
+1 000 F
 
-b)
-
-le renouvellement d’une autorisation
-
-c)
-
-la modification d’une autorisation du fait d’une extension de ligne
-
-d)
-
-la modification d’une autorisation autre que celle prévue sous lettre c
+d) la modification d’une autorisation autre que celle prévue sous lettre c
 
 600 F
 
-e)
-
-le transfert d’une autorisation
+e) le transfert d’une autorisation
 
 600 F
 
-f)
-
-l’octroi d’une autorisation pour les services de remplacement qui ne concernent qu’une partie de l’offre
+f) l’octroi d’une autorisation pour les services de remplacement qui ne concernent qu’une partie de l’offre
 
 600 F
 
 Art. 10 Poursuite pénale
 La poursuite des infractions à la régale du transport des personnes est de la compétence de la Confédération.
-
-1 000 F
-800 F
-1 000 F
 
 Chapitre II Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
@@ -156,12 +142,15 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 11.11.2008
+18.05.2010
 
 28.02.2006
 21.12.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 9
 3. n.t. : rectification selon 7C/1, B 2 05 (8/2, 8/3)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
