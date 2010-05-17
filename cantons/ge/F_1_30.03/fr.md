@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30.03"
 title: "Règlement concernant la commission consultative sur les violences domestiques"
 lang: "fr"
-version: "2007-06-07"
-source: "https://www.lexfind.ch/tolv/178996/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31757"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 30 mai 2007
 (Entrée en vigueur : 7 juin 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 6 de la loi sur les violences domestiques, du 16 septembre 2005,
 arrête :
 Art. 1 Commission consultative sur les violences domestiques
@@ -40,7 +40,7 @@ e) de personnalités et d'experts.
 4 Sur proposition des membres de la commission ou du bureau du délégué aux violences domestiques, des personnalités et des experts extérieurs peuvent être invités à participer aux
 travaux de la commission.
 Art. 3 Présidence et secrétariat
-1 La commission est présidée par le chef du département des institutions ou son représentant.
+1 La commission est présidée par le chef du département de la sécurité, de la police et de l’environnement (1) ou son représentant.
 2 Le secrétariat de la commission est assuré par le bureau du délégué aux violences domestiques.
 Art. 4 Compétences
 La commission a notamment pour tâches :
@@ -77,10 +77,17 @@ F 1 30.03
 
 R concernant la commission consultative sur les violences domestiques
 
-Modification : néant
-
 Date d'adoption
-30.05.2007
 
 Entrée en vigueur
+
+30.05.2007
+
 07.06.2007
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/1)
