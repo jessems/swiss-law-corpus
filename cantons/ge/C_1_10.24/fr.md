@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/172714/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Art. 3 Direction
 1 Le directeur général de l’enseignement secondaire exerce une activité de coordination et d’animation principalement dans les domaines suivants :
 a) politique d’engagement du corps enseignant;
 b) formation pédagogique des maîtres de l’enseignement secondaire;
-c) planification des constructions scolaires, avec l’appui du service technique du département de l’instruction publique (ci-après : département);
+c) planification des constructions scolaires, avec l’appui du service technique du département de l’instruction publique, de la culture et du sport (12) (ci-après : département);
 d) établissement des normes budgétaires et d’équipement des écoles, avec l’appui des services spécialisés du département;
 e) programmes et méthodes.
 2 Le directeur général prend à cet effet toutes les mesures nécessaires, en liaison avec les directions d’écoles. Ils procède avec ces dernières à des études diverses, auxquelles il
@@ -172,7 +172,7 @@ Section 1 Admission
 Art. 13(8) Généralités
 Sous réserve des dispositions réglementaires spécifiques à la filière de formation et selon les modalités précisées à l'article 16 du présent règlement, les conditions d'admission au 10 e
 degré sont fixées à titre transitoire pour les années scolaires 2006-2007 et 2007-2008 par des directives internes établies par les directions générales du cycle d'orientation et de
-l'enseignement secondaire postobligatoire et approuvées par le conseiller ou la conseillère d'Etat responsable du département de l'instruction publique.
+l'enseignement secondaire postobligatoire et approuvées par le conseiller ou la conseillère d'Etat responsable du département(12).
 Art. 14 Mobilité des élèves
 Les directions, le personnel et l’ensemble des collaborateurs de l’Etat et des établissements publics intervenant auprès des écoles facilitent la mobilité des élèves au sein d’une même
 filière ou d’une filière comparable dans les écoles publiques et privées du canton, de la Confédération, voire de l’étranger dans l’esprit ou la lettre de l’accord intercantonal sur la
@@ -189,8 +189,8 @@ Réserves
 2 Demeurent réservées les dispositions concernant :
 a) les apprentis au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter l’enseignement professionnel obligatoire;
 b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l’admission dans leurs écoles publiques respectives d’élèves domiciliés sur
-le territoire de l’autre canton;(8)
 
+le territoire de l’autre canton;(8)
 c) les élèves dont l’un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
 dans le canton;
 d) les personnes qui remplissent les conditions particulières d’admission dans une filière professionnelle ou spécifique pour adultes.
@@ -275,8 +275,8 @@ services compétents.
 2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22. (9)
 
 Section 4 Obtention du certificat ou diplôme final
-Art. 25 Candidat ou candidate aux examens finals
 
+Art. 25 Candidat ou candidate aux examens finals
 1 Sont admis aux examens finals les élèves qui ont suivi régulièrement les cours pendant toute la dernière année.
 2 Les élèves qui ne sont pas admis aux examens finals sont astreints à refaire l’année terminale avec toutes ses exigences. (6)
 Art. 26 Certificat ou diplôme final
@@ -294,8 +294,8 @@ disciplines.
 3 Par ailleurs, le candidat ou la candidate peut passer des examens dans les disciplines dont l’enseignement se termine avant la classe terminale et pour lesquelles il a obtenu une note
 inférieure à 5,0. Dans ce cas, la première note est annulée.
 Art. 28 Tentative supplémentaire d’obtention du titre
-1 Dans des cas exceptionnels, le conseiller ou la conseillère d’Etat responsable du département de l’instruction publique peut autoriser un candidat ou une candidate à se présenter une
-troisième et dernière fois.
+1 Dans des cas exceptionnels, le conseiller ou la conseillère d’Etat responsable du département (12) peut autoriser un candidat ou une candidate à se présenter une troisième et
+dernière fois.
 2 Les notes obtenues dans les deux premières sessions sont alors annulées et le candidat ou la candidate doit refaire l’année terminale avec toutes ses exigences et subir à nouveau
 tous les examens.
 
@@ -329,11 +329,11 @@ La direction et le corps enseignant des établissements d’enseignement seconda
 pouvoir compter sur la collaboration des parents.
 Art. 32 Contrôle de la fréquentation scolaire
 1 La participation aux cours est obligatoire. Les directions d’écoles, et les maîtres ou maîtresses, par délégation, assurent le contrôle de la fréquentation scolaire.
-2 Lorsqu’une absence dure plus de deux jours, les parents (respectivement les répondants) de l’élève mineur ou l’élève majeur doivent avertir immédiatement le maître ou la maîtresse
-de classe (le responsable de groupe). En cas d’absence pour maladie, un certificat médical peut être exigé.
+2 Lorsqu’une absence dure plus de 2 jours, les parents (respectivement les répondants) de l’élève mineur ou l’élève majeur doivent avertir immédiatement le maître ou la maîtresse de
+classe (le responsable de groupe). En cas d’absence pour maladie, un certificat médical peut être exigé.
 3 Après trois jours d’absence non excusée, le maître ou la maîtresse de classe ou le responsable de groupe informe les parents ou les répondants de l’élève mineur.
-4 Pour toute absence qui peut être prévue, l’autorisation préalable doit être demandée suffisamment à l’avance à la direction de l’école. 5 L’élève est tenu de faire tout ce qui est en son
-pouvoir pour récupérer le retard scolaire lié à une absence.
+4 Pour toute absence qui peut être prévue, l’autorisation préalable doit être demandée suffisamment à l’avance à la direction de l’école.
+5 L’élève est tenu de faire tout ce qui est en son pouvoir pour récupérer le retard scolaire lié à une absence.
 Art. 33 Sanctions disciplinaires
 1 Sous réserve des articles 20 et 24, alinéa 2, du présent règlement, une faute disciplinaire ne peut entraîner qu’une des sanctions prévues à l’alinéa 3 du présent article.
 2 La conduite des élèves mineurs hors de l’école est régie par le règlement sur la surveillance des mineurs, du 25 mai 1945.
@@ -364,7 +364,6 @@ cas échéant, leurs parents ou leur répondant.
 3 En outre, les auteurs de dégâts volontaires sont passibles d’amendes proportionnées à l’importance de la faute commise.
 
 Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
-
 Art. 35 Enseignement secondaire, gratuité des études, taxes
 1 Bénéficient de la gratuité de la formation :
 a) les élèves du cycle d’orientation domiciliés dans le canton de Genève;
@@ -448,9 +447,9 @@ a) maturité gymnasiale;
 b) maturité professionnelle, sous réserve de l’alinéa 2 du présent article;
 c) maturité technique;
 d) culture générale menant au diplôme de culture générale;
+
 e) études commerciales menant au diplôme de commerce.
 2 Pour les formations d’horticulteur complet et de fleuriste, dispensées par le centre de Lullier, qui mènent chacune à un diplôme professionnel équivalant à un certificat fédéral de
-
 capacité, ces précisions figurent dans un règlement d’études soumis pour approbation préalable à la conseillère ou au conseiller d’Etat chargé du département et à l’autorité fédérale
 compétente. Il en va de même du règlement d’admission et d’obtention du certificat fédéral de maturité technico-agricole du centre de Lullier.
 Art. 49 Formations subséquentes, règlements d’études
@@ -509,10 +508,12 @@ Entrée en vigueur
 18.04.2007
 17.03.2008
 07.10.2009
+18.05.2010
 
 26.04.2007
 01.04.2008
 31.10.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -527,4 +528,5 @@ n.t. : 13, 15/2b, 19/3, 21/2-3, 22, 23/1, 24/2;
 a. :16/5-6
 9. n.t. : 24/2; a. : 23A/4
 10. n.t. : 46/3
-11 a. : 34/4
+11. a. : 34/4
+12. n.t. : rectification selon 7C/1, B 2 05 (3/1c, 13, 28/1)
