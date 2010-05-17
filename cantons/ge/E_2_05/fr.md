@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/171571/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -208,7 +208,7 @@ a) comme autorité chargée de prononcer l’adoption;
 b) comme juridiction cantonale en matière de mesures conservatoires ou provisionnelles dans les causes pour lesquelles les lois fédérales ou cantonales ne prévoient qu’une
 seule instance cantonale.
 Art. 32(64)
-S’il existe une connexité entre l’une des actions dont la cour connaît en vertu de l’article 31, alinéa 1, lettre b, chiffres 2° et 3°, et une autre action, la cour connaît également de celle-ci, à
+S’il existe une connexité entre l’une des actions dont la cour connaît en vertu de l’article 31, alinéa 1, lettre b, chiffres 2 et 3, et une autre action, la cour connaît également de celle-ci, à
 condition qu’elle soit susceptible de recours en réforme au Tribunal fédéral.
 Art. 33(64)
 Lorsqu’une chambre civile entend déroger à la jurisprudence, elle ne peut le faire qu’à la suite d’une décision prise par l’ensemble des chambres civiles. Cette décision lie la chambre
@@ -223,8 +223,8 @@ a) du juge des enfants et du Tribunal de la jeunesse; (134)
 b) de la commission de surveillance des professions de la santé et des droits des patients pour les décisions rendues en application de la loi concernant la privation de liberté à
 des fins d’assistance, du 7 avril 2006;(133)
 c) du Tribunal tutélaire en matière d’interdiction, de conseil légal et de privation de liberté à des fins d’assistance; (103)
-d) du département de l’instruction publique en vertu de la loi sur le placement des mineurs hors du foyer familial. (85)
-e) de la Justice de paix, pour les décisions rendues en application de l’article 1, lettres e à j, de la loi d’application du code civil et du code des obligations. (103)
+d) du département de l’instruction publique, de la culture et du sport (150) en vertu de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989; (85)
+e) de la Justice de paix, pour les décisions rendues en application de l’article 1, lettres e à j, de la loi d’application du code civil et du code des obligations, du 7 mai 1981. (103)
 2 Elle siège en Chambre du conseil.
 Art. 35B(70)
 1 La Chambre d’appel en matière de baux et loyers connaît des jugements rendus par le Tribunal des baux et loyers dans les contestations fondées sur l’article 56A. (110)
@@ -277,8 +277,9 @@ chaque commune désigne au moins 3 jurés.
 4 Les jurés sont désignés, en séance publique, par chaque conseil municipal et choisis parmi les électeurs domiciliés dans la commune, compte tenu des articles 37C à 37F. Le Conseil
 peut faire préparer sa liste par une commission.
 5 Cette désignation a lieu, pour l’année suivante, avant le 15 avril de chaque année.
-6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l’autorité communale au Conseil d’Etat qui charge le chef du département des institutions (131) de s’assurer
-qu’ils figurent sur le fichier de la population et qu’aucun n’est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand Conseil.
+6 Les noms des jurés ainsi désignés sont transmis, avant le 1 er mai, par l’autorité communale au Conseil d’Etat qui charge le chef du département de la sécurité, de la police et de
+l’environnement(150) de s’assurer qu’ils figurent sur le fichier de la population et qu’aucun n’est exclu par la loi des fonctions de juré, et de transmettre les listes au président du Grand
+Conseil.
 7 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, fixe la procédure à suivre pour l’établissement de la liste définitive des
 1 500 jurés.(88)
 Art. 37H(50) Obligation
@@ -314,8 +315,8 @@ c) en général à tout ce qui peut concerner l’ordre public.
 2 Il défère toutes les infractions aux lois, qui parviennent à sa connaissance, au Conseil d’Etat ou aux tribunaux, suivant la nature desdites infractions.
 Art. 44(69)
 1 Devant la Cour de justice et le Tribunal de première instance, le procureur général est entendu, à sa demande, chaque fois qu’il l’estime nécessaire en raison de l’intérêt public ainsi
-que dans les causes concernant l’état des personnes et les mineurs.
 
+que dans les causes concernant l’état des personnes et les mineurs.
 2 Il doit être entendu dans toutes les causes concernant les interdits, les absents, les successions vacantes, dans les déclinatoires pour incompétence, les causes en vérification
 d’écritures, en interprétation et en révision de jugements et dans tous les autres cas où la loi le prescrit.
 3 Toutefois, le procureur général ne peut appeler que dans les causes où il est partie.
@@ -388,8 +389,8 @@ Art. 56A(108) Recours
 1 Le Tribunal administratif est l’autorité supérieure ordinaire de recours en matière administrative.
 2 Le recours au Tribunal administratif est ouvert contre les décisions des autorités et juridictions administratives, au sens des articles 4, 5, 6, alinéa 1, lettre d et 57, de la loi sur la
 procédure administrative, du 12 septembre 1985, sauf exception prévue par la loi.
-3 Le recours au Tribunal administratif est également ouvert dans d’autres cas, lorsque la loi le prévoit expressément.
 
+3 Le recours au Tribunal administratif est également ouvert dans d’autres cas, lorsque la loi le prévoit expressément.
 Art. 56B(108) Exclusion du recours
 1 Le recours au Tribunal administratif n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
 2 Il n'est pas recevable contre les décisions du Tribunal cantonal des assurances sociales, ainsi que contre les décisions de la Cour d'appel de la magistrature. (145)
@@ -465,8 +466,8 @@ Art. 56R(117) Compétences
 1 La commission de surveillance des offices des poursuites et des faillites est compétente pour ordonner en qualité d’autorité cantonale de surveillance toutes les mesures imposées
 par ses tâches d’inspection et de contrôle.
 2 Elle prononce également les mesures disciplinaires prévues par l’article 14, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (136)
-3 La commission de surveillance des offices des poursuites et des faillites est l’autorité compétente pour statuer sur les plaintes conformément à l’article 17 de la loi fédérale.
 
+3 La commission de surveillance des offices des poursuites et des faillites est l’autorité compétente pour statuer sur les plaintes conformément à l’article 17 de la loi fédérale.
 Art. 56S (117) Procédure
 La loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite règle la procédure.
 
@@ -546,8 +547,8 @@ Art. 59(44)
 
 Titre II Dispositions générales concernant les autorités judiciaires
 Art. 60(15)
-Sous réserve des conditions d’âge énumérées à l’article 60B, les conditions d’éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
 
+Sous réserve des conditions d’âge énumérées à l’article 60B, les conditions d’éligibilité aux fonctions de magistrat du pouvoir judiciaire sont les suivantes :
 a) être citoyen suisse laïque et avoir l’exercice de ses droits politiques dans le canton; (71)
 b) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur;
 c) ne pas être l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
@@ -625,12 +626,12 @@ En cas de réélection immédiate, le magistrat réélu conserve le rang de sa p
 Art. 69(134)
 En cas d’empêchement ou de récusation, les présidents et vice-présidents de la Cour de cassation, de la Cour de justice et du Tribunal de première instance sont remplacés par un
 autre juge de leur juridiction, en respectant en règle générale le rang d’ancienneté fixé par l’article 67.
-Art. 70
 
+Art. 70
 Si, pour cause d’empêchement ou de récusation, les juges d’un tribunal sont réduits au-dessous du nombre requis pour juger, les suppléants sont appelés à tour de rôle pour
 compléter ce nombre, les juges assesseurs sont remplacés de même par leurs suppléants, le tout sauf ce qui a été dit à l’article 51 concernant les juges à la Cour de cassation.
 Art. 71
-Si les tribunaux et le parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
+Si les tribunaux et le Parquet ne peuvent se compléter de la manière indiquée par la loi, le Grand Conseil élit des suppléants en nombre suffisant.
 Art. 72
 1 Les juges et suppléants ne peuvent s’absenter du canton sans en prévenir le président du tribunal auquel ils appartiennent, les substituts et procureurs sans en prévenir le procureur
 général et obtenir leur permission, si l’absence doit durer plus de huit jours. (97)
@@ -691,16 +692,17 @@ Art. 75B(148)
 1 Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l'objet d'une inscription annuelle au budget de l'Etat, votée par le Grand Conseil, dans le cadre et
 selon la procédure de l'approbation du budget de l'Etat et conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. La proposition de la
 commission de gestion est soumise à l'approbation du Conseil d'Etat. Elle est intégrée au projet de budget général de l'Etat sous un chapitre séparé du projet de budget du département
-des institutions. Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+de la sécurité, de la police et de l’environnement (150). Si le Conseil d'Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de
+budget.
 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire.
-3 Elle organise le contrôle de gestion et l'audit internes .
+3 Elle organise le contrôle de gestion et l'audit internes.
 Art. 75C(111)
-La commission de gestion peut déléguer partie de ses tâches à un bureau de trois membres, choisis en son sein, assistés du secrétaire général.
+La commission de gestion peut déléguer partie de ses tâches à un bureau de 3 membres, choisis en son sein, assistés du secrétaire général.
 Art. 75D(148)
 La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi ou qui ne relèvent pas de la compétence du conseil supérieur de la magistrature ou de la
 conférence des présidents de juridiction.
 Art. 75E (148)
-1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire .
+1 La commission de gestion est assistée par le secrétaire général du pouvoir judiciaire.
 2 Le secrétaire général du pouvoir judiciaire est choisi par la commission de gestion sur préavis de la conférence des présidents de juridiction.
 3 Il est chargé :
 a) de diriger le personnel du pouvoir judiciaire;
@@ -710,9 +712,9 @@ d) d'assurer le secrétariat et l'exécution des décisions de la conférence de
 e) de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction.
 4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
 Art. 75F(148)
+
 1 La conférence des présidents de juridiction est composée du procureur général, et des présidents de la Cour de cassation, de la Cour de justice, du Tribunal administratif, du Tribunal
 cantonal des assurances sociales, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse et de la
-
 commission de surveillance des offices des poursuites et des faillites.
 2 En cas d'empêchement, le procureur général est remplacé par un procureur et les présidents de juridiction par leur vice-président.
 3 La conférence des présidents de juridiction est chargée :
@@ -791,9 +793,9 @@ c) s’il en a précédemment connu comme juge dans une autre juridiction, comme
 d) s’il a déposé comme témoin;
 e) s’il a manifesté son avis avant le temps d’émettre son opinion pour le jugement;
 f) si, depuis l’instance, il a accepté un repas chez l’une des parties ou à leurs frais;
+
 g) s’il a reçu de l’une des parties des présents ou des promesses de présents ou de services;
 h) s’il a fait relativement à la cause quelque promesse ou quelque menace à l’une des parties;
-
 i) s’il a, de toute autre manière, témoigné haine ou faveur pour l’une des parties.
 Art. 92
 La loi laisse aux tribunaux le pouvoir de décider si d’autres causes, qui peuvent être proposées, sont assez graves pour motiver la récusation.
@@ -871,6 +873,7 @@ Art. 110 (97)
 Le rapport des juges de paix contient notamment l’indication :
 a) du nombre et de la nature des actes de juridiction volontaire;
 b) du nombre des conciliations opérées par eux.
+
 Art. 111 (148)
 
 Titre IV Greffiers
@@ -946,10 +949,10 @@ Art. 145A(25) Incompatibilités
 2 Les huissiers ne peuvent exercer une autre profession inconciliable avec les devoirs ou la dignité de leur charge.
 Art. 146 (25) Serment
 Avant d’entrer en fonction, les huissiers prêtent devant le Conseil d’Etat le serment suivant :
+
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
 d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
-
 d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés;
 de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
 Art. 147 (25) Attributions
@@ -964,7 +967,7 @@ Exceptions
 
 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président.
 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts et assigner les témoins par un clerc majeur, citoyen suisse jouissant des droits civils et politiques et autorisé
-par le département des institutions (131) sur le vu d’un certificat délivré par le procureur général.
+par le département de la sécurité, de la police et de l’environnement(150) sur le vu d’un certificat délivré par le procureur général.
 Art. 149 (25) Commission de surveillance
 Composition
 
@@ -1026,10 +1029,10 @@ Art. 156 (113) Médiateur pénal
 susceptibles de constituer une infraction pénale.(134)
 2 Les médiateurs sont agréés par le Conseil d’Etat.
 3 Pour être médiateur il faut :
+
 a) être âgé de trente ans au moins;
 b) être au bénéfice d’un diplôme universitaire ou d’une formation jugée adéquate;
 c) disposer d’une bonne expérience professionnelle;
-
 d) avoir des connaissances suffisantes en droit pénal et en procédure pénale;
 e) disposer de qualifications et d’aptitudes particulières en matière de médiation;
 f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
@@ -1111,10 +1114,10 @@ a) l'inscription, la mise à jour et la radiation des médiateurs et des institu
 b) la conformité des règles de déontologie des institutions à celles énoncées aux articles 158 à 160 et 161C à 161E;
 c) une éventuelle sanction disciplinaire.
 4 Lors d'une demande d'inscription, la commission examine si le médiateur ou l'institution remplit les conditions énumérées aux articles 156 et 161A.
+
 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation.
 6 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres
 des autorités administratives.
-
 7 La commission s'organise elle-même, sous réserve des dispositions du règlement visé à l'article 161K.
 Art. 161H(128) Sanctions disciplinaires
 1 En cas de manquement aux dispositions du présent titre ou aux règles de déontologie qui leur sont applicables, les médiateurs peuvent faire l'objet d'une sanction disciplinaire
@@ -1156,6 +1159,33 @@ est en état d'être jugée.(145)
 cantonale de recours instituée par le règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958.(145)
 7 La commission cantonale de recours en matière administrative siège dans la composition prévue à l'article 56X, alinéa 1, de la présente loi jusqu'à l'entrée en fonction de ses juges
 assesseurs.(145)
+Modification du 11 février 2010
+
+8 En dérogation à l'article 12, alinéa 1, lettre a, le Tribunal de la jeunesse est composé :
+a) de 4 juges juristes et de 4 suppléants à compter du 1 er août 2010; ces magistrats doivent remplir les conditions prévues aux articles 60 et 60B. (149)
+9 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 10 substituts à compter du 1 er septembre 2010. (149)
+10 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 30 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du
+1 er septembre 2010. Sur les 30 postes de juges, 2 sont dédoublés en postes à mi-temps. (149)
+11 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 11 substituts à compter du 1 er octobre 2010.(149)
+12 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 32 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du
+1 er octobre 2010. Sur les 32 postes de juges, 2 sont dédoublés en postes à mi-temps. (149)
+13 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 34 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du
+1 er novembre 2010. Sur les 34 postes de juges, 2 sont dédoublés en postes à mi-temps. (149)
+14 En dérogation à l'article 38, alinéa 1, les fonctions du Ministère public sont exercées par 1 procureur général, 2 procureurs et 12 substituts à compter du 1 er décembre 2010.(149)
+15 En dérogation à l'article 14, alinéa 1, le Tribunal de première instance se compose de 35 juges, dont 1 président et 1 vice-président, ainsi que de 19 juges suppléants à compter du
+1 er décembre 2010. Sur les 35 postes de juges, 2 sont dédoublés en postes à mi-temps. (149)
+16 Dans les 3 mois à compter de l’entrée en vigueur de la présente modification, le procureur général arrête entre 3 et 5 le nombre des premiers procureurs provisoires qu’il entend
+faire désigner, puis les fait désigner par un collège composé, outre de lui-même :
+a) du président de la Cour de justice, ou d’un magistrat de sa juridiction désigné par lui;
+b) du président du Tribunal de première instance ou d’un magistrat de sa juridiction désigné par lui;
+c) d’un juge d’instruction élu par le collège des juges d’instruction;
+d) d’un magistrat du Ministère public élu par les membres de cette juridiction. (149)
+17 L’élection des représentants du collège des juges d’instruction et du Ministère public, ainsi que celle des premiers procureurs provisoires, a lieu au bulletin secret, à la majorité
+absolue des votants au premier tour, à la majorité relative au second tour. En cas d’égalité, le rang est déterminant.(149)
+18 Les premiers procureurs provisoires :
+a) sont chargés, sous la direction du procureur général, de préparer la mise en œuvre, au sein du Ministère public, de la loi sur l’organisation judiciaire, du 9 octobre 2009 [loi
+10462]. Ils n’exercent pas à ce titre de fonctions juridictionnelles ni hiérarchiques spécifiques;
+b) entrent en fonction le 1 er janvier 2011 en qualité de premiers procureurs, conformément à l’article 145, alinéa 4, de la loi précitée. (149)
 Art. 163 (139) Clause abrogatoire
 1 La loi fixant le nombre de certains magistrats du pouvoir judiciaire, du 25 janvier 2002, est abrogée.
 2 La loi d'application de la législation fédérale sur l'agriculture, du 11 juin 1999, est abrogée. (145)
@@ -1760,10 +1790,18 @@ a. : 2/1, 2/2, 2/3
 31.03.2009
 01.11.2009
 
+11.02.2010
+18.05.2010
+
+17.04.2010
+18.05.2010
+
 n.t. : 14/1, 56B/2, 56B/3, 56F, 56G (note), 56G/1, 85/1b, 85/2, 89/a, 90/a;
 a. : 56B/4, 149D/4
 146. n.t. : 56D
 147. n. : 65A
 148. n. : 75E, 75F, 75G;
-n.t. : 56B/3, titre III de la 2e partie, 75A, 75B, 75D, 99/4, 108/2;
+n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2;
 a. : 111
+149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18
+150. n.t. : rectification selon 7C/1, B 2 05 (35A/1d, 37G/6, 75B/1, 148/3)
