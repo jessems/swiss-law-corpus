@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "L 2 40.01"
-title: "Règlement d’application de la loi instituant deux fonds pour le développement des énergies renouvelables et les économies d’énergie"
+title: "Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/170265/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
 
-Règlement d’application de la loi instituant deux
+Règlement d’application de la loi instituant 2
 fonds pour le développement des énergies
 renouvelables et les économies d’énergie
 (RFDER)
@@ -20,18 +20,18 @@ Tableau historique
 du 15 décembre 1999
 (Entrée en vigueur : 23 décembre 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions communes
 Art. 1 Champ d’application
-1 Le présent règlement fixe la procédure applicable aux objets susceptibles d’être financés par les fonds prévus par la loi instituant deux fonds pour le développement des énergies
-renouvelables et les économies d’énergie (ci‑après : la loi), du 20 novembre 1998, ainsi que les modalités de fonctionnement de ceux-ci.
+1 Le présent règlement fixe la procédure applicable aux objets susceptibles d’être financés par les fonds prévus par la loi instituant 2 fonds pour le développement des énergies
+renouvelables et les économies d’énergie, du 20 novembre 1998 (ci-après : la loi), ainsi que les modalités de fonctionnement de ceux-ci.
 2 Le fonds énergie des collectivités publiques est destiné à des objets présentés par l’Etat, la Ville de Genève ou d’autres communes genevoises.
 3 Le fonds pour le développement des énergies renouvelables et les économies d’énergie est destiné à des objets présentés par des personnes physiques ou morales autres que celles
 mentionnées à l’alinéa précédent, pour autant que leur domicile soit à Genève.
 Art. 2 Buts
-Les deux fonds institués par la loi ont pour buts, aux travers de leurs prestations :
+Les 2 fonds institués par la loi ont pour buts, aux travers de leurs prestations :
 a) d’encourager le développement des énergies renouvelables;
 b) d’encourager les économies d’énergie;
 c) de diminuer la dépendance du canton par rapport à l’énergie d’origine nucléaire;
@@ -46,18 +46,19 @@ Sous le nom de centre intercollectivités pour la maîtrise de l’énergie (ci�
 de l’énergie (4) (ci-après : service), de l’office des bâtiments (4), du service de l’énergie de la Ville de Genève, des services d’autres communes genevoises ainsi que de l’Association des
 communes genevoises.
 Art. 4 Commissions d’attribution
-1 Le Conseil d’Etat nomme la commission d’attribution (ci-après : la commission) de 11 membres pour chacun des deux fonds :
+1 Le Conseil d’Etat nomme la commission d’attribution (ci-après : la commission) de 11 membres pour chacun des 2 fonds :
 a) 4 membres représentant l’Etat;
-b) 3 membres reconnus pour leurs compétences techniques en matière d’énergie, dont une personne désignée par les Services industriels de Genève;
-c) 4 membres pour le fonds pour le développement des énergies renouvelables et les économies d’énergie uniquement, soit une personne désignée ou proposée respectivement
+b) 3 membres reconnus pour leurs compétences techniques en matière d’énergie, dont 1 personne désignée par les Services industriels de Genève;
+c) 4 membres pour le fonds pour le développement des énergies renouvelables et les économies d’énergie uniquement, soit 1 personne désignée ou proposée respectivement
 par les associations immobilières, de locataires, patronales et syndicales de la construction;
-d) 4 membres pour le fonds énergie des collectivités publiques uniquement, soit une personne représentant la Ville de Genève, une personne représentant les autres communes
-de plus de 10 000 habitants, une personne représentant les communes de 3 000 à 10 000 habitants et une personne représentant les communes de moins de 3 000 habitants,
-désignées par l’Association des communes genevoises.
+d) 4 membres pour le fonds énergie des collectivités publiques uniquement, soit 1 personne représentant la Ville de Genève, 1 personne représentant les autres communes de
+plus de 10 000 habitants, 1 personne représentant les communes de 3 000 à 10 000 habitants et 1 personne représentant les communes de moins de 3 000 habitants, désignées
+par l’Association des communes genevoises.
 2 La fonction de membre de la commission est incompatible avec la participation aux activités du centre.
 3 Chaque commission désigne chaque année son président parmi ses membres.
 Art. 5 Organisation
-1 Le département du territoire (2) (ci-après : le département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la commission.
+1 Le département chargé de l’environnement (6) (ci-après : département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la
+commission.
 2 Les comptes du fonds pour le développement des énergies renouvelables et les économies d’énergie sont publiés en annexe du compte d’Etat.
 3 Le budget, respectivement les comptes, du fonds énergie des collectivités publiques figurent chaque année dans le budget et le compte d’Etat.
 
@@ -97,8 +98,8 @@ Art. 10 Forme et contenu de la demande
 4° les bilans prévisionnels économique et énergétique d’exploitation;
 5° la durée des travaux et délais de mise en œuvre;
 6° les noms et qualités des mandataires;
-7° les autres contributions, notamment fédérales ou cantonales, intervenant dans le projet;
 
+7° les autres contributions, notamment fédérales ou cantonales, intervenant dans le projet;
 8° la prestation sollicitée du fonds (garantie d’emprunt, prêt avec ou sans intérêt ou subvention).
 Art. 11 Instruction
 1 Le service (1) s’assure que la requête est complète et la transmet au centre pour analyse et évaluation.
@@ -185,18 +186,21 @@ Le département verse la subvention après l’achèvement des travaux ou d’un
 
 Chapitre IV Dispositions finales et transitoires
 Art. 25 Evaluation
+
 Dans le courant du premier semestre 2003, le Conseil d’Etat confie à un organisme externe le mandat d’évaluer le fonctionnement de la loi.
 
 RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
+Date d'adoption
+
+Entrée en vigueur
 
 L 2 40.01
 
-R d’application de la loi instituant deux fonds pour le développement des énergies renouvelables et
-les économies d’énergie
+R d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les
+économies d’énergie
 
 15.12.1999
 
@@ -207,12 +211,14 @@ les économies d’énergie
 02.04.2008
 11.11.2008
 03.06.2009
+18.05.2010
 
 01.07.2001
 28.02.2006
 10.04.2008
 11.11.2008
 11.06.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
@@ -220,3 +226,4 @@ Modifications :
 3. n.t. : 9/1
 4. n.t. : rectification selon 7C/1, B 2 05 (3)
 5. n.t. : 13/2, 22/2
+6. n.t. : rectification selon 7C/1, B 2 05 (5/1)
