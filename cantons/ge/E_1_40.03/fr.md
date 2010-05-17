@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 40.03"
 title: "Règlement concernant les objets trouvés"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/170149/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30915"
 format: "pdf"
 ---
@@ -18,31 +18,31 @@ Tableau historique
 du 20 décembre 1989
 (Entrée en vigueur : 30 décembre 1989)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 11, alinéa 2, lettre b, et 3, de la loi d'application du code civil et du code des obligations, du 7 mai 1981,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 11, alinéas 2, lettre b, et 3, de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
 arrête :
 Art. 1 Autorité compétente
-Le département des institutions (10) (ci-après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
+Le département de la sécurité, de la police et de l’environnement (12) (ci‑après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
 Art. 2 Publicité et recherches
-1 Celui qui trouve une chose perdue est tenu soit d'informer le propriétaire s'il le connaît, soit de la déposer auprès de la police ou du service cantonal des objets trouvés, lorsque sa
+1 Celui qui trouve une chose perdue est tenu soit d’informer le propriétaire s’il le connaît, soit de la déposer auprès de la police ou du service cantonal des objets trouvés, lorsque sa
 valeur excède manifestement 10 F.(3)
 2 Celui qui trouve une chose perdue dans une maison habitée ou dans des locaux et installations affectés à un service public, doit la déposer entre les mains du maître de la maison,
 du locataire ou du personnel chargé de la surveillance.
 Art. 3 Garde de la chose et vente aux enchères
 1 La chose trouvée doit être gardée avec le soin nécessaire.
-2 Elle peut être vendue aux enchères publiques lorsque la garde en est dispendieuse, que la chose même est exposée à une prompte détérioration ou qu'elle est restée plus d'une
+2 Elle peut être vendue aux enchères publiques lorsque la garde en est dispendieuse, que la chose même est exposée à une prompte détérioration ou qu’elle est restée plus d’une
 année au service cantonal des objets trouvés; les enchères sont précédées de publications.(3)
 3 Le prix de vente remplace la chose.
 4 La chose trouvée ou, en cas de vente aux enchères, le prix de vente de la chose, est gardé 5 ans au service cantonal des objets trouvés, à disposition du propriétaire. (3)
-5 En dérogation aux alinéas ci-dessus, la chose considérée de peu de valeur par le service cantonal des objets trouvés peut être confiée à celui qui l'a trouvée s'il en fait la demande au
-cours des 13e et 14e mois qui suivent la date du dépôt, faute de quoi le service en disposera. Elle ne lui est cependant acquise qu'au bout de 5 ans, si le propriétaire ne s'est pas
+5 En dérogation aux alinéas ci-dessus, la chose considérée de peu de valeur par le service cantonal des objets trouvés peut être confiée à celui qui l’a trouvée s’il en fait la demande au
+cours des 13e et 14e mois qui suivent la date du dépôt, faute de quoi le service en disposera. Elle ne lui est cependant acquise qu’au bout de 5 ans, si le propriétaire ne s’est pas
 manifesté durant ce laps de temps. Les dépôts de monnaies supérieurs à 1 000 F et les objets de valeur sont gardés 5 ans au service et devront être retirés dans les 2 mois qui suivent
-l'échéance précitée, sous peine de forclusion, pour autant que le propriétaire ne se soit pas manifesté dans l'intervalle.(8)
-6 Les objets nominatifs et personnels ne peuvent pas faire l'objet d'une restitution à l'inventeur. (8)
+l’échéance précitée, sous peine de forclusion, pour autant que le propriétaire ne se soit pas manifesté dans l’intervalle.(8)
+6 Les objets nominatifs et personnels ne peuvent pas faire l’objet d’une restitution à l’inventeur. (8)
 Art. 4 (3) Emoluments
 1 Le département est autorisé à percevoir un émolument lors de la restitution des objets perdus, à titre de participation aux frais de garde et de dossier.
 2 Cet émolument est de 5% de la valeur estimée de l'objet, mais au minimum de 10 F et au maximum de 4 000 F. (11)
-3 Les frais de convocations sont de 5 F et ceux de port de 1 F pour les personnes résidant en Suisse et de 2 F pour celles résidant à l'étranger, sous réserve du barème postal en
+3 Les frais de convocations sont de 5 F et ceux de port de 1 F pour les personnes résidant en Suisse et de 2 F pour celles résidant à l’étranger, sous réserve du barème postal en
 vigueur. (6)
 4 Les frais pour l'envoi de récompense par bulletin postal sont facturés 20 F, port en sus. (11)
 5 Le paiement des frais effectués au moyen d'un mandat ou virement international est facturé 20 F. (11)
@@ -56,11 +56,11 @@ b) à destination de l'étranger
 40 F(11)
 
 7 Toute demande écrite de recherche est facturée 40 F. Elle fait l'objet d'une ouverture de dossier valable 1 mois suivie d'une réponse. (11)
-8 Les recherches et convocations par téléphone, télécopie ou correspondance en vue de déterminer le domicile du propriétaire ou de l'inventeur sont facturées 10 F pour la Suisse et
+8 Les recherches et convocations par téléphone, télécopie ou correspondance en vue de déterminer le domicile du propriétaire ou de l’inventeur sont facturées 10 F pour la Suisse et
 20 F pour les autres pays.(9)
 9 Toute demande de livraison d'objet à domicile (possible uniquement en ville de Genève, ainsi que dans la zone aéroportuaire, et sous réserve de la disponibilité du service compétent)
 est facturée 70 F, en plus des autres frais.(11)
-Art. 5 (11) Frais d'expertise et d'estimation
+Art. 5 (11) Frais d’expertise et d’estimation
 Le département est autorisé à percevoir un émolument destiné à amortir les frais occasionnés pour les travaux d'estimation et d'expertise lors de la restitution de bijoux, d'ouvrages en
 métaux précieux ou autres objets de valeur, selon le barème suivant :
 Pour un objet d'une valeur de :
@@ -114,7 +114,7 @@ Taxe à percevoir :
 Plus de 1 000 F 4% de la valeur estimée de l'objet
 
 Art. 6 Récompense
-Il est perçu, à l'intention de l'inventeur, une récompense évaluée à 10% de la valeur globale de l'objet.
+Il est perçu, à l’intention de l’inventeur, une récompense évaluée à 10% de la valeur globale de l’objet.
 Art. 6A (11) Taxes
 1 Il est perçu une taxe de 30 F pour toute attestation délivrée au guichet du service cantonal des objets trouvés.
 2 L'attestation écrite, envoyée par poste, est délivrée moyennant une taxe de 40 F pour la Suisse et de 50 F pour l'étranger.
@@ -148,6 +148,7 @@ Entrée en vigueur
 23.03.1999
 28.02.2006
 13.12.2006
+18.05.2010
 
 04.10.1990
 05.01.1990
@@ -160,6 +161,7 @@ Entrée en vigueur
 27.03.1999
 28.02.2006
 01.01.2007
+18.05.2010
 
 Modifications :
 1. n. : 6A
@@ -173,3 +175,4 @@ Modifications :
 9. n. : 4/9; n.t. : 4/2, 4/8
 10. n.t. : rectification selon 7C/1, B 2 05 (1)
 11. n.t. : 4/2, 4/4, 4/5, 4/6, 4/7, 4/9, 5, 6A
+12. n.t. : rectification selon 7C/1, B 2 05 (1)
