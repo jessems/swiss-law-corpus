@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2009-06-25"
-source: "https://www.lexfind.ch/tolv/178747/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
 3 Chaque lieu d’exploitation fait l’objet d’une demande et d’une autorisation séparées.
 Art. 3 Autorisation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département de l'économie et de la santé (ci-après : département).
+1 L’autorisation d’exploitation est délivrée contre émolument par le département des affaires régionales, de l'économie et de la santé (7) (ci-après : département).
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre
 l’incendie, est réservée.
 Art. 4 Création, transformation
@@ -143,9 +143,9 @@ Art. 21 Dossiers des patients
 Les dispositions prévues aux articles 52 à 58 de la loi sur la santé s'appliquent.
 
 Chapitre II Etablissements médico-sociaux
-Art. 22 Dispositions applicables
-L'autorisation d'exploiter et l'exploitation des établissements médico-sociaux sont régies par la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du
-3 octobre 1997, et son règlement d'application, du 15 décembre 1997.
+Art. 22(6) Dispositions applicables
+L'autorisation d'exploiter et l'exploitation des établissements médico-sociaux sont régies par la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, et son
+règlement d'application, du 16 mars 2010.
 
 Chapitre III Organisations d’aide et de soins à domicile
 Art. 23 Autorisation d'exploitation
@@ -691,6 +691,12 @@ Entrée en vigueur
 11.11.2008
 25.06.2009
 
+16.03.2010
+18.05.2010
+
+01.04.2010
+18.05.2010
+
 Modifications :
 1. n.t. : 11/1c
 2. n. : 24A, 24B; n.t. : 24/b
@@ -699,3 +705,5 @@ Modifications :
 5. n. : 26/f, 26A, 34A;
 n.t. : 25/3, 27/3, 29/2, 60/3b, 70, 76/3, 92;
 a. : 60/3e (d. : 60/3f-g >> 60/3e-f)
+6. n.t. : 22
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1)
