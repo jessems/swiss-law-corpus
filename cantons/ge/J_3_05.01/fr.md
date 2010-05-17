@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2010-01-21"
-source: "https://www.lexfind.ch/tolv/176760/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -19,14 +19,15 @@ Tableau historique
 du 15 décembre 1997
 (Entrée en vigueur : 1 er janvier 1998)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 48 de la loi d’application de la loi fédérale sur l’assurance-maladie (LAMal), du 29 mai 1997 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de la solidarité et de l’emploi (10) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service) est chargé de l’exécution de la loi.
-2 Le département de l'économie et de la santé, soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extracantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(12)
+1 Le département de la solidarité et de l’emploi (10) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de l’exécution de la loi.
+2 Le département des affaires régionales, de l'économie et de la santé (19), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement
+pour les traitements extra-cantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(12)
 3 Sont réservées les compétences attribuées au Conseil d’Etat en vertu de l’article 3 de la loi. (12)
 Art. 2 Champ d’application
 Le présent règlement détermine :
@@ -62,14 +63,15 @@ Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 
 1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
-propriétaire ou usufruitier ​ jusqu'à concurrence de 40% ​ au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
+propriétaire ou usufruitier – jusqu'à concurrence de 40% – au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
 compte. (18)
 2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009.(18)
 3 Les personnes visées par l'article 20, alinéa 2, de la loi peuvent, en application de l'article 23, alinéa 5, de la loi, obtenir un subside lorsque leur revenu brut fiscal, réalisé 2 ans avant
 l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15 e de la fortune brute, ne dépasse pas les montants figurant à l'article 10B. Pour le calcul de la
 fortune brute, l'abattement mentionné à l'alinéa 1 n'est pas pris en compte.
-Assurés dont le revenu déterminant est inférieur à la limite fixée
+Assurés dont le revenu déterminant
+est inférieur à la limite fixée
 
 4 Sont visés par l'article 20, alinéa 3, lettre a, de la loi les assurés qui ne sont pas au bénéfice de prestations d'aide sociale et dont le revenu déterminant est inférieur aux montants
 suivants :
@@ -94,8 +96,8 @@ inférieur à 15 000 F, son droit aux subsides est calculé conformément à la 
 c) lorsque les parents de l’assuré précité sont domiciliés à l’étranger ou décédés, son droit au subside est déterminé conformément à l’alinéa 6.
 8 Pour l'application de l'alinéa 7, est déterminant l'âge de l'assuré le 1 er janvier de l'année d'ouverture du droit aux subsides.
 9 Lorsque le revenu calculé selon l'alinéa 7 est inférieur à la limite fixée par les alinéas 4 et 5, le subside est calculé en application de l'alinéa 6.
-Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
 
+Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 matière sur des demandes présentées hors délai.
 Art. 10B(16) Limites de revenu
@@ -186,8 +188,8 @@ aux prestations sociales cantonales, du 6 décembre 2006. Les situations visées
 d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, sur demande adressée au service avant le 31 décembre de cette
 même année. La demande est accompagnée des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.
 3 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
-matière sur les demandes présentées hors délai.
 
+matière sur les demandes présentées hors délai.
 Art. 12(15) Assuré imposé à la source domicilié en Suisse : revenu déterminant et attribution des subsides
 1 La demande prévue par l'article 24, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
@@ -267,9 +269,9 @@ c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
 
 Chapitre V(7) Dispositions finales et transitoires(11)
+
 Art. 19(7) Clause abrogatoire
 Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
-
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
 
@@ -332,8 +334,10 @@ Entrée en vigueur
 01.01.2010
 
 13.01.2010
+18.05.2010
 
 21.01.2010
+18.05.2010
 
 Modifications :
 1. n.t. : 11/2
@@ -361,3 +365,4 @@ n.t. : 10, 10B, 11, 11A/1, 12/2, 13/2
 (d.: 11A >> 11B) 11A;
 n.t. : 10B/3, 11
 18. n.t. : 10/1, 10/2
+19. n.t. : rectification selon 7C/1, B 2 05 (1/2)
