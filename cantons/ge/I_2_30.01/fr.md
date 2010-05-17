@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d’exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2008-11-06"
-source: "https://www.lexfind.ch/tolv/174936/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 19 octobre 1983
 (Entrée en vigueur : 1 er janvier 1984)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 21 de la loi sur les ventes volontaires aux enchères publiques, du 24 juin 1983 (ci-après : la loi),
 arrête :
 Art. 1 Autorisation
-1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de l'économie et de la santé,
-soit pour lui le service du commerce (ci-après : le service), sur la formule délivrée par ce dernier.(6)
+1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département des affaires régionales, de
+l'économie et de la santé(8), soit pour lui le service du commerce (ci-après : service), sur la formule délivrée par ce dernier. (6)
 2 Il joint à la requête les documents et attestations établissant qu’aucun des motifs prévus à l’article 3, alinéa 2, de la loi ne s’oppose à la vente, notamment les attestations de l’office
 des poursuites, de l’office des faillites, de la justice de paix, et, en cas de vente d’armes, une copie de l’annonce faite aux services de la police.
 Art. 2 Vente d’armes et de munitions
@@ -490,6 +490,7 @@ Entrée en vigueur
 22.11.2006
 17.10.2007
 29.10.2008
+18.05.2010
 
 13.12.1984
 01.01.1994
@@ -498,6 +499,7 @@ Entrée en vigueur
 01.12.2006
 01.12.2007
 06.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 17/5
@@ -507,3 +509,4 @@ Modifications :
 5. n.t. : 1/1, 3, 5, 7, 15/1, 15/3, 16/3, 19
 6. n.t. : 1/1, 3, 5, 7, 15/1, 15/3, 16/3, 19/1, 19/3
 7. n.t. : 5
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
