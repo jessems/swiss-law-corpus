@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30"
 title: "Loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172118/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172119/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31109"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ l’octroi de contributions pour des surfaces de compensation écologique (ci-ap
 
 Chapitre II Contributions
 Art. 5 Procédure
-1 La demande de contributions fait l’objet d’une requête de l’exploitant à la direction générale de l’agriculture (2) (ci-après : direction générale (2)).
+1 La demande de contributions fait l’objet d’une requête de l’exploitant à la direction générale de l’agriculture (2) (ci-après : la direction générale (2)).
 2 L’octroi de contributions est subordonné à la conclusion d’une convention entre la direction générale (2) et l’exploitant, où sont fixés les droits et obligations respectifs des parties.
 3 Les mesures de compensations écologiques faisant l’objet de la convention doivent être approuvées par le propriétaire du bien-fonds, lorsque celui-ci n’en est pas l’exploitant.
 Art. 6 Convention
@@ -65,7 +65,7 @@ Art. 10 Commission consultative
 3 Elle procède régulièrement à une évaluation d’ensemble de l’application de la loi et lui fait rapport à ce propos.
 4 Elle est nommée au début de chaque législature par le Conseil d’Etat et comprend 6 membres :
 a) 1 représentant du département chargé de l’agriculture (ci-après : département);
-b) 1 représentant du département chargé de l’environnement;
+b) 1 représentant du département chargé de la nature et du paysage (3);
 c) 2 représentants des milieux agricoles, sur proposition d'AgriGenève; (1)
 d) 2 représentants des milieux de protection de la nature, sur proposition des organisations concernées.
 Art. 11 Surveillance
@@ -110,10 +110,13 @@ Entrée en vigueur
 
 21.10.2004
 11.11.2008
+18.05.2010
 
 01.01.2005
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 10/4c
 2. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 10/1, 10/2, 11/1, 12/2, 12/3, 13)
+3. n.t. : rectification selon 7C/1, B 2 05 (10/4b)
