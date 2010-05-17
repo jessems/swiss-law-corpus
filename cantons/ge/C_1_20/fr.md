@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur l’encouragement aux études"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/171100/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -413,7 +413,7 @@ Art. 41 Compétences et nomination
 3 Le Conseil d’Etat nomme les membres de la commission ainsi qu’un suppléant pour chacun d’eux et veille à une représentation masculine et féminine équitable.
 Art. 42 Composition
 1 Participent à chacune des 3 sous-commissions :
-a) 1 représentant juriste du département de l’instruction publique;
+a) 1 représentant juriste du département de l’instruction publique, de la culture et du sport (23);
 b) 1 représentant de l’administration fiscale cantonale;
 c) 1 représentant des associations professionnelles d’employeurs;
 d) 1 représentant des associations professionnelles de travailleurs;
@@ -440,7 +440,8 @@ c) 1 représentant du centre d’enseignement des professions de la santé et de
 d) 1 assistant social;
 e) 1 représentant des étudiants.
 Art. 43 Présidence
-1 Le chef du département de l’instruction publique nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres de la commission.
+1 Le chef du département de l’instruction publique, de la culture et du sport (23) nomme pour chaque sous-commission un président et son remplaçant. Il les choisit parmi les membres
+de la commission.
 2 Les 3 présidents veillent à la cohérence de la pratique suivie par la commission.
 Art. 44(10)
 
@@ -450,8 +451,8 @@ Art. 45 Analyse, évaluation, rapport
 L’application de la présente loi doit faire l’objet d’une évaluation périodique fondée sur une analyse de ses effets sociaux et économiques et de ses incidences financières sous forme
 d’un rapport du Conseil d’Etat au Grand Conseil.
 Art. 46 Indexation
-1 A l’exclusion des montants mentionnés aux articles 17, lettre c, 20, alinéa 2, 23, alinéa 2, 34, alinéa 2, et 50, alinéa 1, les montants en francs énoncés dans la présente loi sont
 
+1 A l’exclusion des montants mentionnés aux articles 17, lettre c, 20, alinéa 2, 23, alinéa 2, 34, alinéa 2, et 50, alinéa 1, les montants en francs énoncés dans la présente loi sont
 indexés sur l’indice genevois des prix à la consommation calculé au 1er mai, lorsque l’indice a varié de plus de 1,5%. L’indexation prend effet au 1 er septembre. Les montants des
 allocations sont arrondis à la dizaine inférieure ou supérieure la plus proche.
 2 En dérogation à l'alinéa 1 et en rattrapage partiel de l'indexation pour la période du 1 er septembre 1993 au 31 août 2002, les montants en franc énoncés dans la présente loi sont
@@ -475,7 +476,7 @@ justifient la restitution. Dans tous les cas, elle s’éteint 5 ans après l’
 Art. 50 Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d'obtenir, pour lui-même ou pour autrui, une allocation d'études indue sera puni de l'amende, à moins
 d'encourir une peine plus sévère en vertu du code pénal suisse.(15)
-2 Le département de l'instruction publique prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
+2 Le département de l'instruction publique, de la culture et du sport (23) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. (15)
 3 Les articles 212 à 216 du code de procédure pénale s'appliquent. (15)
 Art. 51 Secret fiscal
 Les membres de la commission des allocations spéciales et les membres du personnel du service des allocations d’études et d’apprentissage (21) sont tenus au secret de fonction. Ils
@@ -563,6 +564,8 @@ a. : 36A
 21. n.t. : rectification selon 7C/1, B 2 05 (11/5, 13/2, 38/3, 39, titre I de la 4 e partie, 40/1, 48/a, 48/b, 49/3, 51)
 22. n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Détermination du revenu net – Calcul de l’impôt – Compensation des effets de la progression à
 froid), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 21/2, 23/2, 24, 29/1
+23. n.t. : rectification selon 7C/1, B 2 05 (42/1a, 43/1, 50/2)
 
 11.11.2008 11.11.2008
 27.09.2009 01.01.2010
+18.05.2010 18.05.2010
