@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/170215/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -118,46 +118,48 @@ Art. 7 Commission d’évaluation de la dangerosité
 1 La Commission d’évaluation de la dangerosité est compétente pour :
 a) exprimer son point de vue sur la libération conditionnelle de l'exécution d'une mesure thérapeutique institutionnelle et sur la levée d'une telle mesure (art. 62 d al. 2 CP);
 b) exprimer son point de vue sur la libération conditionnelle de l'exécution d'un internement et sur la réalisation des conditions d'un traitement thérapeutique institutionnel (art. 64 b
-al. 2 let. c CP);
+al. 2 let. f CP);
 c) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64 alinéa 1 CP, lorsque l’autorité d’exécution ne peut se prononcer d’une
-manière catégorique sur cette question (art. 75a al. 1, 90 al. 4 bis CP).
+manière catégorique sur cette question (art. 75a, al. 1 et 90 al. 4 bis CP).
 2 Elle est composée :
-a) de deux magistrats du Ministère public, désignés par le procureur général;
-b) de deux fonctionnaires rattachés à l'Office pénitentiaire, nommés par le Conseil d’Etat;
-c) de deux psychiatres, nommés par le Conseil d’Etat.
-3 Elle siège dans la composition d'un magistrat du Ministère public, d'un fonctionnaire rattaché à l'Office pénitentiaire et d'un psychiatre.
-Art. 8 Département des institutions
-1 Le département des institutions est l’autorité d’exécution compétente pour :
+a) de 2 magistrats du Ministère public, désignés par le procureur général;
+b) de 2 fonctionnaires rattachés à l'Office pénitentiaire, nommés par le Conseil d’Etat;
+c) de 2 psychiatres, nommés par le Conseil d’Etat.
+3 Elle siège dans la composition d'un magistrat du Ministère public, d'un fonctionnaire rattaché à l'office pénitentiaire et d'un psychiatre.
+Art. 8 Département de la sécurité, de la police et de l’environnement (2)
+1 Le département de la sécurité, de la police et de l’environnement (2) est l’autorité d’exécution compétente pour :
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l'amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement
-immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35, 106 al. 5 CP);
-b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38, 107 al. 2 CP);
+immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106 al. 5 CP);
+b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107 al. 2 CP);
 c) exprimer son point de vue en cas d'échec de la mise à l'épreuve consécutive à la libération conditionnelle de l'exécution d'une mesure thérapeutique institutionnelle (art. 62 a al.
 1 CP);
-d) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64 alinéa 1 CP et, lorsqu’il ne peut se prononcer d’une manière
-catégorique sur cette question, saisir la commission visée à l’article 7 (art. 75a al. 1, 90 al. 4 bis CP).
-2 Le département des institutions est compétent pour :
-a) ordonner l'exécution de la peine privative de liberté de substitution (art. 36 al. 1 et 5, 106 al. 5 CP);
-b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d'exécution et en arrêter les charges (art. 39 al. 1, 375 al. 2 CP);
-c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36 al. 5, 39 al. 1, 107 al. 3 CP);
+d) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer d’une manière
+catégorique sur cette question, saisir la commission visée à l’article 7 (art. 75a al. 1 et 90 al. 4 bis CP).
+2 Le département de la sécurité, de la police et de l’environnement (2) est compétent pour :
+a) ordonner l'exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5 et 106 al. 5 CP);
+b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d'exécution et en arrêter les charges (art. 39 al. 1 et 375 al. 2 CP);
+c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36 al. 5, 39 al. 1 et 107 al. 3 CP);
 d) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des
-décisions visées aux articles 75 alinéas 2 et 6, 75a alinéa 1 et 86 à 89 CP;
-e) fournir l’assistance de probation et présenter les rapports y relatifs (art. 93, 95 al. 1 CP);
-f) contrôler l'observation des règles de conduite et présenter les rapports y relatifs (art. 94, 95 al. 1 CP), sous réserve de la désignation d'une autre autorité ou d'un tiers dans le
+décisions visées aux articles 75, alinéas 2 et 6, 75a, alinéa 1, et 86 à 89 CP;
+e) fournir l’assistance de probation et présenter les rapports y relatifs (art. 93 et 95 al. 1 CP);
+f) contrôler l'observation des règles de conduite et présenter les rapports y relatifs (art. 94 et 95 al. 1, CP), sous réserve de la désignation d'une autre autorité ou d'un tiers dans le
 jugement ou l'ordonnance de condamnation;
 g) faire exécuter les peines et les mesures (art. 372 CP);
 h) surveiller les associations privées chargées de l’assistance de probation (art. 376 al. 1 phr. 2 CP);
 i) exploiter les établissements publics d’exécution des peines et des mesures (art. 377 al. 1 et 3 CP);
 j) surveiller les établissements privés d’exécution des peines et des mesures (art. 379 al. 2 CP);
 k) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu'il subit (art. 380 al. 2 CP).
-3 Le département des institutions assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure.
+3 Le département de la sécurité, de la police et de l’environnement (2) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de
+liberté ou une mesure.
 4 D'office et par écrit, il transmet au procureur général toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines
 et des mesures.
-5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département des institutions à ses offices ou services, à l’exception de celles prévues à l’al. 1, lettre d.
+5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité, de la police et de l’environnement (2) à ses offices ou services, à l’exception de
+celles prévues à l’alinéa 1, lettre d.
 6 Les dispositions concordataires en matière d'exécution des peines et des mesures demeurent réservées.
 Art. 9 Conseil d’Etat
 1 Le Conseil d’Etat est compétent pour :
 a) édicter par voie de règlement les dispositions disciplinaires en matière d’exécution des peines et des mesures (art. 91 al. 3 CP);
-b) édicter par voie de règlement les dispositions d'exécution relatives à l'interruption non punissable de grossesse (art. 119, 120 CP);
+b) édicter par voie de règlement les dispositions d'exécution relatives à l'interruption non punissable de grossesse (art. 119 et 120 CP);
 c) édicter le règlement de l’assistance de probation (art. 376 al. 1 phr. 1 CP);
 d) désigner les associations privées susceptibles d’être chargées de l’assistance de probation (art. 376 al. 1 phr. 2 CP);
 e) créer ou désigner les établissements publics d’exécution des peines et des mesures (art. 377 al. 1 à 3 CP);
@@ -197,8 +199,8 @@ DPMin);(1)
 b) l'autorité d'exécution (art. 28 al. 1 et 3, 29, 31 al. 1 et 3 DPMin). (1)
 2 Le Tribunal de la jeunesse est compétent pour ordonner l’interruption puis la reprise de l'exécution d'une peine privative de liberté ou d'une mesure entraînant une privation de liberté
 (art. 92 CP en relation avec l'art. 1 al. 2 let. i DPMin).
-Art. 14 Commission d’évaluation de la dangerosité
 
+Art. 14 Commission d’évaluation de la dangerosité
 La Commission d’évaluation de la dangerosité visée à l'article 7 est compétente pour donner son point de vue sur la libération conditionnelle d'un mineur condamné à une peine
 privative de liberté pour une infraction commise alors qu'il avait 16 ans ou plus (art. 28 al. 3 DPMin).
 
@@ -247,7 +249,7 @@ Art. 24 Perquisition
 Art. 25 Mandat d’arrêt et mise en liberté provisoire
 Le juge du Tribunal de la jeunesse est compétent pour :
 a) entendre la personne arrêtée provisoirement et décerner le mandat d'arrêt ou ordonner sa mise en liberté (art. 51 al. 3 à 5 DPA);
-b) recevoir l'avis de maintien de la plainte contre la mise en liberté de la personne arrêtée provisoirement (art. 51 al. 6 phr. 2 DPA);
+b) recevoir l'avis de maintien de la plainte contre la mise en liberté de la personne arrêtée provisoirement (art. 51 al. 6 phr. 2, DPA);
 c) décerner le mandat d'arrêt (art. 53 al. 2 DPA);
 d) se faire amener l'inculpé placé sous mandat d'arrêt (art. 54 al. 2 DPA);
 e) interroger l'inculpé placé sous mandat d'arrêt (art. 55 al. 1 DPA);
@@ -256,18 +258,18 @@ g) veiller à ce que la détention préventive soit exécutée régulièrement (
 h) statuer sur une demande de mise en liberté provisoire, tant que le dossier n'a pas été transmis au tribunal pour jugement (art. 59 al. 3 DPA).
 Art. 26 Indemnisation
 1 Le Tribunal de la jeunesse statue sur les demandes d’indemnité pour la détention préventive et les autres préjudices subis (art. 101 DPA).
-2 La procédure est réglée par l'article 51, alinéas 2 et 3, de la loi sur les juridictions pour enfants et adolescents.
+2 La procédure est réglée par l'article 51, alinéas 2 et 3, de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973.
 
 Chapitre III Dispositions communes
 Art. 27 Exécution des peines et des mesures
-Le département des institutions pourvoit à l’exécution des peines et des mesures (art. 90 al. 2 DPA).
+Le département de la sécurité, de la police et de l’environnement (2) pourvoit à l’exécution des peines et des mesures (art. 90 al. 2 DPA).
 
 Titre V Application de la loi fédérale sur l'entraide internationale en matière pénale (EIMP)
 Chapitre I Dispositions générales
 Art. 28 Droit applicable
 1 Les autorités genevoises appliquent les dispositions du droit cantonal de procédure pénale (art. 12 al. 1 EIMP).
 2 Demeurent réservées les dispositions fédérales contraires imposant l'application :
-a) du droit fédéral (art. 9, 12 al. 2, 65 a, 80b, 80m, 80q EIMP);
+a) du droit fédéral (art. 9, 12 al. 2, 65 a, 80b, 80m et 80q EIMP);
 b) du droit étranger (art. 65 EIMP).
 Art. 29 Mesures provisoires
 Les autorités désignées dans le présent titre sont compétentes pour ordonner les mesures provisoires préalables à leurs décisions (art. 18 al. 1 EIMP).
@@ -279,14 +281,14 @@ Art. 31 Suspension et reprise de l'exécution d'une sanction
 1 La suspension et la reprise de l'exécution d'une sanction à l'égard d'une personne poursuivie à l'étranger (art. 20 EIMP) sont ordonnées par :
 a) le Tribunal d'application des peines et des mesures;
 b) le Tribunal de la jeunesse lorsque la procédure pénale des mineurs a été appliquée (art. 3 DPMin).
+
 2 La procédure est réglée par :
 a) les articles 371 à 375G et 375I du code de procédure pénale;
-
-b) les articles 41 et 44A de la loi sur les juridictions pour enfants et adolescents, lorsque la procédure pénale des mineurs a été appliquée (art. 3 DPMin).
+b) les articles 41 et 44A de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973, lorsque la procédure pénale des mineurs a été appliquée (art. 3 DPMin).
 Art. 32 Avocat d'office
-Le président du Tribunal de première instance est compétent pour nommer un avocat d'office à la personne poursuivie (art. 21 al. 1 phr. 2 EIMP).
+Le président du Tribunal de première instance est compétent pour nommer un avocat d'office à la personne poursuivie (art. 21, al. 1, phr. 2, EIMP).
 Art. 33 Recours de l’autorité cantonale
-La qualité pour recourir contre la décision de l'office fédéral de ne pas présenter une demande à un Etat étranger (art. 25 al. 3 phr. 2 EIMP) appartient :
+La qualité pour recourir contre la décision de l'office fédéral de ne pas présenter une demande à un Etat étranger (art. 25, al. 3, phr. 2, EIMP) appartient :
 a) au procureur général;
 b) au juge du Tribunal de la jeunesse lorsque la procédure pénale des mineurs s'applique (art. 3 DPMin).
 
@@ -301,7 +303,7 @@ c) le juge du Tribunal de la jeunesse lorsque la procédure pénale des mineurs 
 Section 2 Extradition vers l'étranger
 Art. 35 Mesures provisoires
 Le chef de la police et les officiers de police sont compétents pour :
-a) ordonner l’arrestation, la fouille, la perquisition et la saisie (art. 44, 45 EIMP);
+a) ordonner l’arrestation, la fouille, la perquisition et la saisie (art. 44 et 45 EIMP);
 b) aviser l'office fédéral de l’arrestation et de la saisie (art. 46 al. 1 EIMP);
 c) lever l’arrestation et la saisie (art. 46 al. 2 EIMP).
 Art. 36 Mandat d’arrêt
@@ -315,14 +317,14 @@ e) entendre brièvement la personne poursuivie sur sa situation personnelle, not
 Art. 37 Procès-verbal d'extradition simplifiée
 Le juge d’instruction est compétent pour dresser le procès-verbal d’extradition simplifiée (art. 54 al. 1 EIMP).
 Art. 38 Exécution de l’extradition
-Le département des institutions exécute la décision d’extradition (art. 57 al. 1 EIMP).
+Le département de la sécurité, de la police et de l’environnement (2) exécute la décision d’extradition (art. 57 al. 1 EIMP).
 
 Chapitre III Autres actes d'entraide
 Section 1 Entraide en faveur de la Suisse
 Art. 39 Demandes de police
 Le chef de la police et les officiers de police sont compétents pour présenter les demandes de police (art. 75 a EIMP).
 Art. 40 Demandes d'entraide judiciaire
-La présentation à un Etat étranger d'une demande d'entraide judiciaire est requise auprès de l'office fédéral (art. 30 al. 2 EIMP) par :
+La présentation à un Etat étranger d'une demande d'entraide judiciaire est requise auprès de l'office fédéral (art. 30, al. 2, EIMP) par :
 a) le juge d'instruction durant l'instruction préparatoire;
 b) le président du tribunal durant l'instruction définitive, une procédure de recours extraordinaire ou une procédure postérieure au jugement;
 c) le procureur général pendant les autres phases de la procédure;
@@ -330,7 +332,7 @@ d) le juge du Tribunal de la jeunesse lorsque la procédure pénale des mineurs 
 
 Section 2 Entraide en faveur de l'étranger
 Art. 41 Notification de documents
-Le procureur général est compétent pour procéder à la notification de documents (art. 63 al. 2 let. a EIMP).
+Le procureur général est compétent pour procéder à la notification de documents (art. 63, al. 2, lettre a, EIMP).
 Art. 42 Transmission spontanée de moyens de preuve et d’informations
 La transmission spontanée de moyens de preuve et d’informations (art. 67 a EIMP) est effectuée par :
 a) le juge d'instruction durant l'instruction préparatoire;
@@ -365,6 +367,7 @@ b) recevoir de l'office fédéral le dossier de la procédure pénale étrangèr
 Art. 47 Procédure pénale des mineurs
 Lorsque la procédure pénale des mineurs s'applique (art. 3 DPMin), le juge du Tribunal de la jeunesse est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d'une demande étrangère de poursuivre une infraction (art. 91 al. 1 EIMP);
+
 b) recevoir de l'office fédéral le dossier de la procédure pénale étrangère (art. 91 al. 2 EIMP).
 
 Chapitre V Délégation de l'exécution des décisions pénales
@@ -454,8 +457,8 @@ qu'un soutien adéquat soit apporté à l'agent infiltré et aux tiers impliqué
 a) le président de la Chambre d'accusation;
 b) le président de la Chambre de recours de la Cour de justice lorsque la procédure pénale des mineurs s'applique (art. 3 DPMin).
 3 Le Conseil d'Etat édicte par voie de règlement les dispositions de service relatives à l'investigation secrète (art. 9 al. 3 LFIS).
-Art. 57 Intervention dans le cadre d'une procédure pénale
 
+Art. 57 Intervention dans le cadre d'une procédure pénale
 1 L'intervention d'un agent infiltré dans le cadre d'une procédure pénale est ordonnée (art. 14 let. b LFIS) par :
 a) le procureur général durant l'enquête préliminaire de police;
 b) le juge d'instruction durant l'instruction préparatoire;
@@ -541,8 +544,11 @@ Entrée en vigueur
 27.01.2007
 
 25.01.2008
+18.05.2010
 
 15.05.2008
+18.05.2010
 
 Modifications :
 1. n. : 12/1c, 12/1d; n.t. : 13/1a, 13/1b
+2. n.t. : rectification selon 7C/1, B 2 05 (8 (note), 8/1, 8/2, 8/3, 8/5, 27, 38)
