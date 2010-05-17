@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/170303/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 11 décembre 1989
 (Entrée en vigueur : 21 décembre 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 62 de la loi sur le notariat, du 25 novembre 1988 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 62 de la loi sur le notariat, du 25 novembre 1988 (ci-après : la loi),
 arrête :
 
 Chapitre I(9) Dispositions générales
 Art. 1 (9) Délégation de compétences
 Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
-département des institutions (ci-après : département) est compétent pour :
+département de la sécurité, de la police et de l’environnement(11) (ci-après : département) est compétent pour :
 a) nommer les notaires ou refuser leur nomination (art. 38, 39, 42 et 44 de la loi); (10)
 b) désigner un notaire en tant que gardien des minutes (art. 4 et 29 de la loi).
 
@@ -49,9 +49,9 @@ Dans le cas prévu à l’article 29 de la loi, il est dressé en 2 exemplaires 
 
 Chapitre II Stage
 Art. 5 Certificat
-Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département des institutions (6) (ci-après : département) et
-qui justifie de l’accomplissement de ses obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le
-directeur du registre foncier, le préposé au registre du commerce et le président du Tribunal tutélaire.(3)
+Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département (11) et qui justifie de l’accomplissement de
+ses obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur du registre foncier, le préposé
+au registre du commerce et le président du Tribunal tutélaire. (3)
 Art. 6 Conditions
 1 Pour être inscrit au registre du stage, il faut :
 a) être citoyen suisse;
@@ -205,8 +205,10 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+18.05.2010
 
 01.08.2009
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -226,3 +228,4 @@ a. :12/3, 13/4 (d. : 13/5-8 >> 13/4-7)
 (d. : 1 >> 1A) 1;
 n.t. : 14
 10. n.t. : 1/a
+11. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
