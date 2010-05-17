@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 02.04"
 title: "Règlement relatif au commerce du bétail"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/169648/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30872"
 format: "pdf"
 ---
@@ -80,7 +80,8 @@ Les contrevenants sont passibles des dispositions pénales des articles 26, 27 e
 Art. 11 Clause abrogatoire (11)
 Sont abrogées toutes dispositions contraires au présent règlement, notamment l’arrêté du Conseil d’Etat du 26 février 1930.
 Art. 12(11) Dispositions d’application et entrée en vigueur
-Le département de l'économie et de la santé et le département des institutions sont chargés de l'application du présent règlement, qui entre en vigueur le 1 er janvier 1944.
+Le département des affaires régionales, de l'économie et de la santé (12) et le département de la sécurité, de la police et de l’environnement (12) sont chargés de l'application du présent
+règlement, qui entre en vigueur le 1er janvier 1944.
 
 RSG
 
@@ -124,6 +125,10 @@ Entrée en vigueur
 28.02.2006
 01.01.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 3°cons., 5/1d; a. : 5°cons.
 Création du RSG
@@ -138,3 +143,4 @@ Création du RSG
 10. n.t. : rectification selon 7C/1, B 2 05 (12)
 11. n. : 1 (note), 2 (note), 3 (note), 4 (note), 5 (note), 6 (note), 7 (note), 8 (note), 9 (note), 10 (note), 11 (note), 12 (note);
 n.t. : cons., 3, 4, 5/2, 6, 8, 12
+12. n.t. : rectification selon 7C/1, B 2 05 (12)
