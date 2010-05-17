@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 35.02"
 title: "Règlement d'application de la loi fédérale sur le commerce itinérant"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/171743/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31065"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 11 décembre 2002
 (Entrée en vigueur : 1 er janvier 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
-vu la loi fédérale sur le commerce itinérant, du 23 mars 2001, (ci-après : loi fédérale);
-vu l'ordonnance sur le commerce itinérant, du 4 septembre 2002, (ci-après : ordonnance),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur le commerce itinérant, du 23 mars 2001 (ci-après : la loi fédérale);
+vu l'ordonnance sur le commerce itinérant, du 4 septembre 2002 (ci-après : l’ordonnance),
 arrête :
 Art. 1 Autorité cantonale
-1 Le département de l’économie et de la santé (1) est l'autorité compétente pour l'exécution des tâches dévolues au canton par la loi fédérale.
-2 Il délègue cette compétence au service du commerce (ci-après : le service). (2)
+1 Le département des affaires régionales, de l’économie et de la santé (3) est l'autorité compétente pour l'exécution des tâches dévolues au canton par la loi fédérale.
+2 Il délègue cette compétence au service du commerce (ci-après : service). (2)
 Art. 2 (2) Compétence
 Le service est l'autorité compétente pour l'application de la loi fédérale et de l'ordonnance, sous réserve des compétences dévolues à d'autres autorités par la loi fédérale sur l'alcool, du
 21 juin 1932.
@@ -55,10 +55,13 @@ Entrée en vigueur
 
 28.02.2006
 17.10.2007
+18.05.2010
 
 28.02.2006
 01.12.2007
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 1/2, 2, 3/1
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
