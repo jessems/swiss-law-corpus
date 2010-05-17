@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175021/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 21 août 2001
 (Entrée en vigueur : 25 décembre 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : LPE);
 vu l’ordonnance fédérale sur la protection contre les accidents majeurs, du 27 février 1991 (ci-après : OPAM);
 vu l’ordonnance fédérale sur l’utilisation des organismes en milieu confiné, du 25 août 1999 (ci-après : OUC);
@@ -42,7 +42,7 @@ c) prescrire lorsqu’il y a lieu des obligations, des interdictions ou des nive
 d) en cas de manquement aux dispositions arrêtées, arrêter des mesures provisionnelles, effectuer la mise en conformité et prononcer des sanctions;
 e) fixer les règles relatives à l’information de la population en ces matières.
 Art. 2 Principes d’organisation et de collaboration
-1 Le département du territoire (ci-après : le département) assure l’unité conceptuelle et stratégique des mesures prises dans le canton. (3)
+1 Le département chargé de l’environnement (8) (ci-après : département) assure l’unité conceptuelle et stratégique des mesures prises dans le canton. (3)
 2 Conformément à l’article 4 de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997, il exerce toutes les compétences qui ne sont pas
 déléguées à une autre autorité par la loi ou le présent règlement.
 3 Toute autorité compétente au sens du présent règlement peut requérir de toute autre autorité cantonale les informations, préavis ou expertises qui lui sont nécessaires pour effectuer
@@ -98,8 +98,8 @@ g) de requérir des entreprises les plans d’intervention et de se prononcer su
 h) de coordonner les inspections d’entreprises (art. 15, OPAM);
 i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorités sont compétentes; dans la mesure du possible, une décision unique sera rendue;
 j) de se prononcer, dans le cadre des études d’impact sur l’environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
-
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d’informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
+
 l) de fournir périodiquement à l’office fédéral de l’environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
 m) de renseigner, sur demande, la direction générale de l’aménagement du territoire (7) dans le cadre de la coordination prévue par l’article 8 de la loi fédérale sur l’aménagement
 du territoire, en ce qui concerne l’implantation de nouvelles installations soumises à l’OPAM dans des zones à forte densité de population (zones d’habitation, centres
@@ -131,8 +131,8 @@ d) la procédure d’autorisation concernant les laboratoires d’analyses médi
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
 1 L'ingénieur de sécurité du département est compétent pour l'application de l'OPAM aux voies de communication. (5)
-2 Sont réservées les compétences du département des institutions, (2) s’agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de
-la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
+2 Sont réservées les compétences du département de la sécurité, de la police et de l’environnement (8), s’agissant des mesures ordonnées dans le cadre de ses attributions, soit
+notamment les mesures de limitation de la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
 L'ingénieur de sécurité du département est chargé : (5)
 a) de déterminer quelles voies de communication doivent être considérées comme des installations ferroviaires et des routes de grand transit au sens de l’article 1, alinéa 2,
@@ -202,14 +202,11 @@ Art. 20 Emoluments
 laboratoire.
 2 Les émoluments perçus par les autorités compétentes pour le traitement de dossiers relatifs à l’examen de rapports succincts et d’études de risques sont fixés en fonction de la
 nature et de la complexité des dossiers :
-a)
+a) rapport succinct
 
-rapport succinct 600 F à 1500 F
+600 F à 1500 F
 
-b)
-
-étude de risque 1000 F à 3000 F
-
+b) étude de risque 1000 F à 3000 F
 3 Le règlement sur les émoluments du service de protection de l'air (7), du 23 mai 2007, est applicable par analogie, s'agissant notamment des enquêtes, des inspections et des
 contrôles effectués, respectivement des décisions rendues en vertu du présent règlement. (6)
 4 Le règlement sur les émoluments du service de toxicologie de l’environnement bâti (7), du 23 mai 2007, est applicable par analogie pour les analyses de laboratoire. (6)
@@ -218,7 +215,7 @@ Art. 21 Mesures provisionnelles, exécution forcée et sanctions
 2 Si, dans le délai imparti, le détenteur n’applique pas, après avertissement, les mesures qui lui sont imposées, celles-ci seront appliquées d’office et à ses frais.
 3 Par ailleurs, les autorités précitées dénoncent les infractions qu’elles constatent et infligent les amendes qui relèvent de leur compétence.
 
-Chapitre VI Dispositions finales
+Chapitre VI Dispositions finales et transitoires
 Art. 22 Clause abrogatoire
 Les chapitres IV (article 7) et VII (articles 20 à 25) du règlement d’application transitoire de la loi fédérale sur la protection de l’environnement, du 1 er juillet 1987, sont abrogés.
 Art. 23 Entrée en vigueur
@@ -250,6 +247,7 @@ vigueur
 13.12.2006
 23.05.2007
 11.11.2008
+18.05.2010
 
 03.03.2005
 28.02.2006
@@ -258,6 +256,7 @@ vigueur
 01.01.2007
 31.05.2007
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 11/1a
@@ -267,3 +266,4 @@ Modifications :
 5. n.t. : 4/1, 12/1, 13 phr. 1
 6. n.t. : 20/3, 20/4
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 4/1b, 4/1f, 4/1g, 8/m, 14/1, 17, 18/1, 18/2, 20/3, 20/4)
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 12/2)
