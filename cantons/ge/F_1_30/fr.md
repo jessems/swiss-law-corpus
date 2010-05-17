@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178596/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Art. 5 Information et protection des données
 3 Il veille au respect des règles de protection des données par l’ensemble des acteurs.
 Art. 6 Organisation
 1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information.
-2 Ce délégué est rattaché administrativement au département des institutions.
+2 Ce délégué est rattaché administrativement au département de la sécurité, de la police et de l’environnement (2).
 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d’Etat et composée de représentants des pouvoirs publics et de
 personnes expérimentées provenant de milieux privés.
 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat.
@@ -81,8 +81,8 @@ statuer à partir de la réception de l'opposition ou de la mesure. Dans la mesu
 administrative, du 12 septembre 1985, s'applique pour le surplus.(1)
 12 Les mesures d’éloignement n’ont pas d’effet sur les obligations conjugales ou familiales de ceux qui en font l’objet.
 Art. 9 Coordination avec d’autres procédures
-Les mesures prévues à l’article 8 peuvent être reprises ou modifiées par un juge dans la mesure de ses compétences dans le cadre de procédures civiles ou pénales liées à
-des violences domestiques.
+Les mesures prévues à l’article 8 peuvent être reprises ou modifiées par un juge dans la mesure de ses compétences dans le cadre de procédures civiles ou pénales liées à des
+violences domestiques.
 Art. 10 Sanctions pénales
 Les mesures prises sur la base de l’article 8 sont assorties de la menace des peines prévues à l’article 292 du code pénal suisse, du 21 décembre 1937.
 
@@ -107,8 +107,11 @@ Entrée en vigueur
 22.11.2005
 
 18.09.2008
+18.05.2010
 
 01.01.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 8/9, 8/11
+2. n.t. : rectification selon 7C/1, B 2 05 (6/2)
