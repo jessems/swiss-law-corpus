@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "C 1 23.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande (HETSR)"
+title: "Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/177882/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31650"
 format: "pdf"
 ---
@@ -28,8 +28,9 @@ Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton 
 (HETSR), adoptée par la Conférence intercantonale de l'instruction publique de la Suisse romande et du Tessin les 31 mai et 27 septembre 2001, dont le texte est annexé à la présente
 loi.
 Art. 2 Exécution et autorisation
-1 Le Conseil d'Etat,et, sur délégation, le département de l'instruction publique, sont chargés de l'exécution de la Convention.
-2 Le département de l'instruction publique est autorisé à transmettre aux instances compétentes, sous la forme prescrite, les données nécessaires à l'exécution de la Convention.
+1 Le Conseil d'Etat,et, sur délégation, le département de l'instruction publique, de la culture et du sport (1) sont chargés de l'exécution de la Convention.
+2 Le département de l'instruction publique, de la culture et du sport (1) est autorisé à transmettre aux instances compétentes, sous la forme prescrite, les données nécessaires à
+l'exécution de la Convention.
 Art. 3 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -46,6 +47,11 @@ théâtre de Suisse romande
 
 26.06.2003
 
-Modification : néant
-
 01.08.2004
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
