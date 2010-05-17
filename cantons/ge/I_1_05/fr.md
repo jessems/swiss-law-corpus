@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/169577/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Section 1(7) Champ d’application, autorité compétente et définitions
 Art. 1 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
 Art. 2 Autorité compétente
-Le département de l’économie et de la santé (13) (ci-après : département) est chargé de l’application de la présente loi.
+Le département des affaires régionales, de l’économie et de la santé (16) (ci‑après : département) est chargé de l’application de la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -113,7 +113,8 @@ possibilité de terminer le travail à 19 h.
 Art. 11 Boulangeries, pâtisseries et confiseries
 Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu’à 19 h.
 Art. 12(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’économie et de la santé. (13)
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de
+l’économie et de la santé(16).
 Art. 13(12)
 
 Section 3(9) Fermeture retardée
@@ -140,7 +141,8 @@ professionnelles intéressées.
 
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’économie et de la santé. (13)
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de
+l’économie et de la santé(16).
 Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier
 L’obligation de fermeture le dimanche et les jours fériés légaux n’est pas imposée entre 10 h et 15 h 30 aux magasins de fleurs sis aux abords immédiats d’un établissement hospitalier.
 Art. 21 Magasins de fleurs
@@ -174,9 +176,9 @@ Art. 28 Avis de fermeture
 Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour ouvrable ou au bénéfice d’un régime spécial de fermeture, doivent indiquer en permanence leurs heures de
 fermeture de manière que cette indication soit clairement visible de l’extérieur du magasin.
 Art. 29(7) Obligation de renseigner
+
 L’exploitant du magasin est tenu de fournir au département tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin
 peut être exigée.
-
 Art. 30 Contrôle
 1 Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de
 son règlement, au département ou aux agents désignés par lui à cet effet.
@@ -260,10 +262,12 @@ Entrée en vigueur
 14.11.2006
 17.11.2006
 13.03.2009
+18.05.2010
 
 14.11.2006
 27.01.2007
 01.07.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 33
@@ -288,3 +292,4 @@ a. : 13
 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 14. n. : 34A; n.t. : 34
 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1
+16. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
