@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2010-02-16"
-source: "https://www.lexfind.ch/tolv/175938/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
@@ -896,7 +896,8 @@ Art. 24(2) Magistrats
 Titre IV(2) Corps enseignant primaire et secondaire
 Chapitre I Dispositions générales
 Art. 25(2) Généralités
-1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique.
+1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique,
+de la culture et du sport(32).
 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21)
 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années
 consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la
@@ -949,8 +950,8 @@ Art. 44(2) Clause abrogatoire
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
 4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1975, sont abrogés.
-5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
 
+5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
 Art. 45(18) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
 Art. 46(29) Dispositions transitoires
@@ -1051,9 +1052,11 @@ des établissements hospitaliers
 
 25.06.2009
 17.12.2009
+18.05.2010
 
 25.08.2009
 16.02.2010
+18.05.2010
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1099,3 +1102,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
 a. : 17/4, 19
 30. n.t. : 21
 31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
+32. n.t. : rectification selon 7C/1, B 2 05 (25/1)
