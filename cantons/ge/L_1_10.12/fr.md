@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/173563/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 21 décembre 1988
 (Entrée en vigueur : 1 er janvier 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 13 et 24 de la loi sur le domaine public, du 24 juin 1961; (2)
 vu les articles 2, 56 et 96 de la loi sur les routes, du 28 avril 1967, (2)
 arrête :
@@ -52,14 +52,15 @@ Les permissions doivent être présentées, à toute réquisition, aux agents de
 Art. 6 (2) Modification de l’utilisation
 Le bénéficiaire de la permission doit aviser immédiatement les services compétents de toute modification ainsi que de la fin de l’utilisation du domaine public.
 Art. 7 Obligations du bénéficiaire
-1 Indépendamment de l’obtentiond’une permission, aucun travail, dépôt de matériaux ou d’objets pouvant gêner la circulation ne sera entrepris sans que les départements des
-institutions(6) et des constructions et des technologies de l'information (6) en aient été informés une semaine à l’avance. (2)
+1 Indépendamment de l’obtentiond’une permission, aucun travail, dépôt de matériaux ou d’objets pouvant gêner la circulation ne sera entrepris sans que les départements de la
+sécurité, de la police et de l’environnement(8) et des constructions et des technologies de l'information (6) en aient été informés une semaine à l’avance. (2)
 2 Demeurent toutefois réservés les travaux urgents qui doivent être entrepris sans délai, à charge pour l’intéressé d’en informer immédiatement les départements des constructions et
-des technologies de l'information(6) et des institutions. (6)
+des technologies de l'information(6) et de la sécurité, de la police et de l’environnement (8).
 3 Ces départements prescrivent dans chaque cas, en tenant compte de toutes les circonstances, les mesures qui doivent être prises pour assurer dans la mesure du possible la liberté
 de la circulation, sans préjudice de toutes les mesures de sécurité que l’entrepreneur est tenu de prendre ou d’autres dispositions légales applicables.
 4 Un passage suffisant doit toujours rester libre pour la circulation des piétons.
-5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département des institutions. (6)
+5 Aucune rue, route ou place ouverte à la circulation publique ne peut être barrée, même partiellement ou temporairement, sans la permission du département de la sécurité, de la
+police et de l’environnement(8).
 6 Toute utilisation du domaine public excédant l’usage commun doit être effectuée de manière à ne masquer aucune plaque indicatrice d’un nom de rue, d’un numéro de maison, la
 signalisation routière ou les plaques de signalisation des services publics.(2)
 7 Le propriétaire d’une tente, d’une marquise, de parements de décoration, d’attributs de commerce et d’autres objets faisant saillie sur le domaine public doit veiller au bon entretien de
@@ -142,8 +143,8 @@ pas constituer une gêne pour la visibilité ni entraver la circulation.
 Section 8 Occupations diverses
 Art. 32(2) Stationnement des cycles, cyclomoteurs et motocycles
 1 L’autorité compétente peut permettre aux marchands de cycles, cyclomoteurs ou motocycles d’occuper une partie déterminée du trottoir ou de la chaussée pour le stationnement de
-ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département du territoire(6) est requis pour toute
-occupation de la chaussée.
+ces véhicules, pour autant que la largeur du domaine public et les conditions générales de la circulation le permettent. Le préavis du département de l’intérieur et de la mobilité(8) est
+requis pour toute occupation de la chaussée.
 2 Tout autre dépôt de même que tous travaux de réparation et d’entretien de véhicules sont interdits.
 3 Les véhicules doivent être enlevés dès la fermeture obligatoire du commerce, sauf dérogation.
 [Art. 33, 34] (2)
@@ -167,7 +168,7 @@ Art. 39 Canalisations souterraines
 2 Il demeure responsable des dégâts causés aux canalisations publiques ou privées.
 Art. 40 Eclairage et moyens de protection
 Les chantiers doivent être signalés, éclairés et clôturés conformément aux dispositions de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979, et aux instructions
-du département du territoire.(6)
+du département de l’intérieur et de la mobilité (8).
 Art. 41 Remise en état
 L’occupation du domaine public peut faire l’objet d’un constat contradictoire avant les travaux et le bénéficiaire de la permission est tenu de la remise en état à ses frais.
 Art. 42 Bennes
@@ -234,7 +235,7 @@ Art. 50(4) Coordination
 1 Les collectivités, corporations ou établissements de droit public, planifient, coordonnent et gèrent les travaux nécessités par la pose et/ou la réfection des installations et/ou conduites
 souterraines, publiques ou privées.
 2 Ils se réunissent en un collège des partenaires dénommé l’OGETA (Eau, Gaz, Electricité, Télécommunications, Assainissement), dont la présidence est assurée alternativement par
-le directeur de l’aménagement du département du territoire(6) et par l’ingénieur cantonal du département des constructions et des technologies de l'information. (6)
+le directeur de l’aménagement du département de l’intérieur et de la mobilité (8) et par l’ingénieur cantonal du département des constructions et des technologies de l'information (6).
 3 L’OGETA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires.
 4 L’OGETA crée et organise une commission exécutive de coordination placée sous son contrôle, la commission de coordination des travaux en sous-sols (CCTSS), qui regroupe les
 principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
@@ -267,7 +268,7 @@ exemplaires, au plus tard 30 jours dès l’achèvement des travaux.
 Section 4 Opérations de vidange
 Art. 57 Modalités
 L’entrepreneur qui procède à des opérations de vidange sur le domaine public doit se conformer aux instructions qui peuvent lui être données par les agents de la police, du
-département des constructions et des technologies de l'information,(6) et des Services industriels.
+département des constructions et des technologies de l'information(6), et des Services industriels.
 Art. 58 Gêne
 Le travail doit être fait avec la plus grande célérité et de façon à gêner le moins possible la circulation publique. Il doit être exécuté de jour, sauf autorisation ou permission spéciale.
 Art. 59 Etat du matériel
@@ -314,11 +315,13 @@ Entrée en vigueur
 07.09.2005
 30.05.2006
 11.11.2008
+18.05.2010
 
 15.11.2001
 15.09.2005
 30.05.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -332,3 +335,4 @@ a. : 2, 12-17
 5. n. : 49A-49C, 60A; n.t. : chap. IV
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 7, 32, 40, 48, 49, 50, 56, 57)
 7. n.t. : rectification selon 7C/1, B 2 05 (49B/1, 49C/1, 49C/2)
+8. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/5, 32/1, 40, 50/2)
