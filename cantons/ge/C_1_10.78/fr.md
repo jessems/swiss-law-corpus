@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.78"
 title: "Règlement des formations professionnelles commerciales à l'école de commerce de Genève"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/173314/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31229"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 11 décembre 2002
 (Entrée en vigueur : 19 décembre 2002)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale); (3)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (3)
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 2003; (3)
 vu l’ordonnance fédérale sur la maturité professionnelle, du 30 novembre 1998;
 vu les directives fédérales fixant les conditions posées aux écoles de commerce pour la reconnaissance de leurs examens de diplôme, du 22 décembre 1983;
@@ -31,7 +31,7 @@ vu le programme-cadre des apprenties et apprentis gestionnaires de vente, du 18 
 vu le programme-cadre des apprenties pharmassistantes et apprentis pharmassistants, du 22 juin 1990;
 vu le programme-cadre des apprenties et apprentis de bureau, du 5 novembre 1973;
 vu la loi sur l’instruction publique, du 6 novembre 1940;
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi cantonale sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
+vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi cantonale sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995;
 vu le règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration, du 21 novembre 1990,
@@ -81,14 +81,14 @@ relatives à l’organisation de l’école et à l’enseignement, conformémen
 Titre II Filière diplôme de commerce
 Chapitre I Généralités
 Art. 5 Organisation
-Cette filière comprend des classes des 10 e , 11 e et 12e degrés préparant au diplôme d’employéeou d’employé de commerce. Elle offre un enseignement différencié permettant l’accès
+Cette filière comprend des classes des 10 e , 11 e et 12e degrés préparant au diplôme d’employée ou d’employé de commerce. Elle offre un enseignement différencié permettant l’accès
 aux stages en entreprises en vue de l’obtention de la maturité professionnelle commerciale.
 
 Chapitre II Conditions d'admission
 Art. 6 (1) Admission des élèves provenant de 9 e du cycle d'orientation
 Pour les années 2003-2004 et 2004-2005, les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire et les
 directives internes établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par le conseiller ou la conseillère d'Etat
-responsable du département de l'instruction publique.
+responsable du département de l'instruction publique, de la culture et du sport (4).
 Art. 7 Admission dans les classes du 10 e degré pour les élèves qui ne sont pas issus d’une école publique suisse
 1 L’élève qui n’est pas issu d'une école publique suisse est soumis à des examens de français, d’allemand, de mathématiques et, le cas échéant, d’anglais.
 2 Demeurent réservées les dispositions de l’article 17, alinéas 2 et 3, du règlement de l’enseignement secondaire, du 14 octobre 1998, ainsi que les dispositionsconcernant les élèves
@@ -271,22 +271,22 @@ Entrée en vigueur
 
 19.12.2002
 
-18.06.200341
+18.06.2003
 
 26.06.2003
 
-23.03.200548
-49
-17.03.200861
+23.03.2005
+17.03.2008
+18.05.2010
 
 02.04.2005
+01.04.2008
+18.05.2010
 
 Modifications :
-
 1. n. : 11/2;
 n.t. : 6, 7/2, 11/1b, 14/1, 15/1, 15/2c-d, 19/1b, 19/2b, 22/1a-b, 23/1a-b, titre III, 26;
 a. : 4/3, titre VII, 36-41
 2. n.t. : 3/4, 30-31
 3. n.t. : 1°cons., 2°cons., 12°cons.
-
-01.04.2008
+4. n.t. : rectification selon 7C/1, B 2 05 (6)
