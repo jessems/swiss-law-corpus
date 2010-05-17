@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.16"
 title: "Règlement sur les patrouilleurs et patrouilleuses scolaires adultes"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/174724/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31352"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 5 mai 1993
 (Entrée en vigueur : 1 er janvier 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 66 et 67 de l’ordonnance sur la signalisation routière, du 5 septembre 1979,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Définition
-Est un patrouilleur ou une patrouilleuse scolaire adulte (ci-après : patrouilleuse), toute personne engagée en cette qualité aux fins d’assurer la protection des écoliers appelés à traverser
+Est un patrouilleur ou une patrouilleuse scolaire adulte (ci-après : patrouilleuse) toute personne engagée en cette qualité aux fins d’assurer la protection des écoliers appelés à traverser
 la chaussée.
 Art. 2 Mission
 1 Les patrouilleuses veillent à la sécurité des élèves aux heures d’entrée et de sortie des classes, à des emplacements déterminés et situés à proximité des bâtiments scolaires ou,
@@ -35,7 +35,7 @@ exceptionnellement, dans des secteurs plus éloignés des centres scolaires.
 circulation.
 Art. 3 Engagement et supervision
 1 Les patrouilleuses sont engagées par les communes et sont aux frais de celles-ci.
-2 Leur engagement doit être préalablement agréé par le département des institutions (2) (ci-après : département).
+2 Leur engagement doit être préalablement agréé par le département de la sécurité, de la police et de l’environnement (3) (ci-après : département).
 3 L’officier de gendarmerie responsable de la brigade d’éducation routière supervise l’exécution de la mission des patrouilleuses.
 Art. 4 Formation
 Les patrouilleuses reçoivent une formation de base, théorique et pratique, ainsi qu’une formation continue dispensées par la brigade d’éducation routière, sans frais pour les communes.
@@ -88,10 +88,13 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (3/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (3)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/2)
