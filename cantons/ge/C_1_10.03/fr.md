@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/171206/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -19,23 +19,23 @@ Tableau historique
 du 16 décembre 1955
 (Entrée en vigueur : 30 décembre 1955)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 2 de la loi sur l’instruction publique, du 6 novembre 1940;
 vu l'article 1 de la loi pénale genevoise, du 17 novembre 2006, (16)
 arrête :
 
 Chapitre I Conférence de l’instruction publique
 Art. 1 Présidence
-1 La conférence de l’instruction publique est présidée de droit par le chef du département de l’instruction publique (ci-après : département).
+1 La conférence de l’instruction publique est présidée de droit par le chef du département de l’instruction publique, de la culture et du sport (18) (ci-après : département).
 2 En cas d’absence, il délègue la présidence à un des membres de la conférence.
 Art. 2 Secrétariat
 Le secrétariat de la conférence est assuré par un fonctionnaire du département.
 Art. 3 Convocation
 1 La conférence se réunit au moins 5 fois par an. Elle est convoquée par son président ou lorsque 10 de ses membres le demandent. (14)
-2 Les convocations sont envoyées au membres dix jours avant la date de la séance.
+2 Les convocations sont envoyées aux membres 10 jours avant la date de la séance.
 Art. 4 Ordre du jour
-L’ordre du jour est fixé par le chef du département. Cinq membres de la conférence peuvent demander, dans les trois jours qui suivent la réception de la convocation, qu’un objet soit
-ajouté à cet ordre du jour.
+L’ordre du jour est fixé par le chef du département. 5 membres de la conférence peuvent demander, dans les 3 jours qui suivent la réception de la convocation, qu’un objet soit ajouté à
+cet ordre du jour.
 Art. 5 (14) Compétence
 La conférence peut être consultée sur toutes les questions générales relatives à l’instruction publique, notamment celles d’organisation scolaire, de méthodes, de programmes et de
 matériel.
@@ -55,7 +55,7 @@ c) pour l’enseignement secondaire postobligatoire :
 1° la Fédération groupant les associations de parents d’élèves du collège de Genève, 2 représentants,
 2° l’Association de parents d’élèves de l’école supérieure de commerce, 1 représentant,
 3° les associations de parents d’élèves de l’école de culture générale, 1 représentant.
-2 Le nombre des représentants prévu à l’alinéa 1, peut être diminué en cas de création d’une ou de plusieurs associations représentatives de parents relevant de l’un ou l’autre des 3
+2 Le nombre des représentants prévu à l’alinéa 1 peut être diminué en cas de création d’une ou de plusieurs associations représentatives de parents relevant de l’un ou l’autre des 3
 ordres d’enseignement.
 Art. 7B (14) Autres milieux devant être représentés
 1 En application de l’article 3B, alinéa 2, lettre h, de la loi sur l’instruction publique, du 6 novembre 1940, et en vue de faire représenter les divers milieux, le Conseil d’Etat désigne au
@@ -165,6 +165,7 @@ Entrée en vigueur
 28.03.2001
 03.09.2008
 03.06.2009
+18.05.2010
 
 21.06.1971
 31.07.1971
@@ -174,6 +175,7 @@ Entrée en vigueur
 05.04.2001
 11.09.2008
 11.06.2009
+18.05.2010
 
 Modifications :
 1. n. : (d. : chap. IV, 23 >> chap. V, 24)
@@ -196,3 +198,4 @@ chap. VI (61-65)
 15. a. : chap. III, 17-22
 16. n. : 2°cons., chap. II, 8, 9
 17. a. : chap. VI, 61, 62, 63, 64, 65
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
