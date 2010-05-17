@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/171487/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -20,15 +20,15 @@ Tableau historique
 du 31 août 1988
 (Entrée en vigueur : 1 er janvier 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 82 de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 82 de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987 (ci-après : la loi),
 arrête :
 
 Titre I Dispositions générales
 Chapitre I Généralités
 Art. 1 (28) Autorités compétentes
-1 Le département de l'économie et de la santé (ci-après : le département) est chargé de l'application du présent règlement.
-2 Le service du commerce (ci-après : le service) reçoit et instruit les requêtes et délivre les autorisations prévues par la loi. Il prononce les mesures et les sanctions administratives
+1 Le département des affaires régionales, de l'économie et de la santé (30) (ci‑après : département) est chargé de l'application du présent règlement.
+2 Le service du commerce (ci-après : service) reçoit et instruit les requêtes et délivre les autorisations prévues par la loi. Il prononce les mesures et les sanctions administratives
 prévues par la loi.(29)
 3 (29)
 4 Le chef du poste de police du quartier où se situe l'établissement, ou son remplaçant, reçoit et instruit les requêtes et délivre les autorisations :
@@ -649,6 +649,10 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 01.12.2006
 01.12.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 43/2
 2. n.t. : 14, 56/g
@@ -686,3 +690,4 @@ a. : 20/1b-c, 20/1e (d.: 20/1d >> 20/1b),
 28. n.t. : 1, 4/1, 6/1 phr. 1, 6/1a, 7, 9, 10, 13/1b, 13/1c, 15/1, 16, 18, 25, 27/3, 27/4, 32/3, 33/2, 35/2, 37B/2, 37C/2, 38/1, 44, 52/2, 54/2, 56
 29. n.t. : 1/2, 6/1, 7, 8/1, 9, 10, 13/1a, 13/1b, 18, 25, 27/3, 27/4, 32/3, 33/2, 35/2, 37B/2, 37C/2, 38/1, 44, 52/2, 54/2, 57/1 phr. 1, 57/3;
 a. : 1/3
+30. n.t. : rectification selon 7C/1, B 2 05 (1/1)
