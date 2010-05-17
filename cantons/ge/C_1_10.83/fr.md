@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/175474/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175475/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 27 août 2008
 (Entrée en vigueur : 1 er septembre 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 11, 19, 20 et 62 de la Constitution fédérale, du 18 avril 1999;
 vu les articles 9 à 15A de la loi sur l’instruction publique, du 6 novembre 1940,
 arrête :
@@ -40,15 +40,16 @@ Enseignement
 3 Est considéré comme un enseignement au sens du présent titre la transmission de connaissances théoriques et/ou pratiques, organisée de manière systématique et selon un
 programme.
 4 Ne constitue pas une école au sens du présent titre :
-un enseignement individuel ou en petit groupe, de type atelier, dispensé par une personne seule;
-un enseignement relevant du loisir, du développement personnel, de la pratique d’une discipline artistique ou sportive;
-une formation dispensée dans le cadre d’une entreprise prestataire de services;
-l’enseignement par correspondance ou par Internet lorsque l’entité et son responsable ne sont pas domiciliés dans le canton.
+a) un enseignement individuel ou en petit groupe, de type atelier, dispensé par une personne seule;
+b) un enseignement relevant du loisir, du développement personnel, de la pratique d’une discipline artistique ou sportive;
+c) une formation dispensée dans le cadre d’une entreprise prestataire de services;
+d) l’enseignement par correspondance ou par Internet lorsque l’entité et son responsable ne sont pas domiciliés dans le canton.
 Accueil d’enfants de moins de 4 ans
 
 5 Les écoles privées, au sens du présent titre, qui accueillent des enfants de moins de 4 ans sont soumises aux dispositions de la loi sur l’accueil et le placement d’enfants hors du
 foyer familial, du 27 janvier 1989, au terme d’un délai de 3 ans à dater de l’entrée en vigueur du présent règlement. Les compétences attribuées au département de l’instruction
-publique (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de la jeunesse.
+publique, de la culture et du sport(1) (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de la
+jeunesse.
 Art. 2 Principes généraux
 1 L’enseignement ne doit rien comporter de contraire à l’ordre public, en particulier à la bonne foi dans les affaires, à la sécurité, à la santé et à la morale publiques. Les mineurs ont
 droit à une protection particulière de leur intégrité et à l’encouragement de leur développement.
@@ -101,8 +102,8 @@ g) la formule d’inscription des élèves;
 h) les dispositions relatives à l’écolage qui doivent indiquer : la dénomination, la nature et l’objet du cours, les services et obligations auxquels s’engage l’école, les droits et
 obligations des élèves, dont les conditions de résiliation en cas de force majeure;
 i) un exemplaire des certificats, diplômes et attestations délivrés par l’école.
-2 Avant de prendre sa décision, le service soumet la demande, pour préavis, à la commission de l’enseignement privé.
 
+2 Avant de prendre sa décision, le service soumet la demande, pour préavis, à la commission de l’enseignement privé.
 Art. 8 Portée de l’autorisation et retrait
 1 L’autorisation ne constitue pas une reconnaissance du département quant à la valeur de l’enseignement. Elle peut toutefois être mentionnée sur le papier à lettres, sous la forme
 suivante : « Autorisation d’exploiter obtenue le (date exacte) ».
@@ -148,7 +149,7 @@ Chapitre V Organes d’exécution
 Art. 12 Service de l’enseignement privé
 1 Le service de l’enseignement privé est notamment chargé, au nom du département :
 a) d’assurer la coordination entre les écoles privées et les autres services du département concernés par l’enseignement privé;
-de délivrer l’autorisation préalable d’exploiter une école privée;
+b) de délivrer l’autorisation préalable d’exploiter une école privée;
 c) de délivrer une autorisation complémentaire de dispenser un nouveau programme d’enseignement;
 d) de délivrer la confirmation de l’autorisation d’exploiter l’école privée en principe au terme de trois ans d’activité d’une école;
 e) d’instruire les demandes d’autorisation personnelle d’enseigner en vue de la décision du Conseil d’Etat, ainsi que le retrait éventuel de celle-ci;
@@ -159,7 +160,7 @@ l’article 5, alinéa 2, du présent règlement.
 présent titre.
 Art. 13 Commission de l’enseignement privé
 1 Le service de l’enseignement privé est assisté d’une commission de préavis, présidée par la cheffe ou le chef de ce service et composée :
-a) de deux représentantes ou représentants du département de l’instruction publique, dont l’une ou l’un de l’office pour l’orientation, la formation professionnelle et continue;
+a) de 2 représentantes ou représentants du département (1), dont l’une ou l’un de l’office pour l’orientation, la formation professionnelle et continue;
 b) d’une représentante ou d’un représentant de l’association genevoise des écoles privées;
 c) d’une représentante ou d’un représentant du corps enseignant des écoles privées.
 2 Selon les cas, la commission peut consulter des représentantes ou des représentants d’autres départements.
@@ -192,6 +193,7 @@ Titre III Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
 Le règlement relatif à l’enseignement privé, du 28 juillet 1971, est abrogé.
 Art. 17 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1 er septembre 2008.
 
 RSG
@@ -202,10 +204,17 @@ C 1 10.83
 
 R relatif à l’enseignement privé
 
-Modification : néant
-
 Date d'adoption
-27.08.2008
 
 Entrée en vigueur
+
+27.08.2008
+
 01.09.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
