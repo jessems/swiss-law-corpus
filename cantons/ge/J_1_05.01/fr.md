@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/174494/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -62,7 +62,8 @@ Art. 6 Médecine du travail
 Dans une perspective de médecine du travail, l'office :
 a) veille à la protection de la santé des travailleurs, prodigue des conseils et procède aux contrôles nécessaires;
 b) encourage les entreprises à avoir recours à des spécialistes, tels que médecins du travail et infirmières de santé au travail;
-c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département de l'économie et de la santé; (2)
+c) mène des actions de sensibilisation du corps médical en matière de santé et de sécurité au travail, en concertation avec le département des affaires régionales, de l'économie
+et de la santé(11);
 d) procède aux investigations et consultations appropriées dans ses locaux ou ceux de l'entreprise.
 Art. 7 Déclaration d'accident
 Tout accident ou autre sinistre au sein d'une entreprise, ayant nécessité l'intervention d'un médecin ou l'évacuation d'un blessé, doit être immédiatement annoncé à l'office.
@@ -71,7 +72,7 @@ La commission de coordination, au sens de l'article 5 alinéa 2 de la loi, est l
 
 Section 2 Approbation des plans et autorisation d’exploiter
 Art. 9 Coordination
-1 L'article 3A de la loi sur les constructions et installations diverses, du 14 avril 1988, (ci-après : loi sur les constructions) est applicable.
+1 L'article 3A de la loi sur les constructions et installations diverses, du 14 avril 1988, (ci-après : la loi sur les constructions) est applicable.
 2 Dans les autres cas, les différentes autorités désignent préalablement l'autorité directrice, conformément aux législations en vigueur.
 Art. 10 Principes
 1 Tout projet de construction, transformation, reprise ou aménagement de locaux de travail, de locaux sanitaires ou d'entrepôts doit faire l'objet d'un visa d'approbation de l'office.
@@ -89,13 +90,13 @@ L'employeur doit informer spontanément tout tiers appelé à concevoir, constru
 plans et sur toutes les particularités, les besoins ou les risques inhérents à ses activités.
 Art. 12 Autorisation de construire
 1 Les plans relatifs à la demande d'autorisation de construire doivent être adressés à l'office en deux exemplaires avec les pièces requises par les articles 38 et 39 OLT4, avant d'être
-présentés au département des constructions et des technologies de l'information. (2) L'office peut renoncer aux exigences de l'article 39 OLT4 et solliciter un seul exemplaire des plans
-pour les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci‑après : loi sur l'assuranceaccidents).
+présentés au département des constructions et des technologies de l'information(2). L'office peut renoncer aux exigences de l'article 39 OLT4 et solliciter un seul exemplaire des plans
+pour les entreprises non industrielles ainsi que pour les entreprises soumises uniquement à la loi fédérale sur l'assurance-accidents, du 20 mars 1981 (ci‑après : la loi sur l'assuranceaccidents).
 2 Conformément à l'article 9, alinéa 4, du règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, le département des constructions et des
 technologies de l'information(2) ne prend en considération une requête en autorisation de construire que lorsque les plans portent le visa d'approbation de l'office.
 
 3 L'office examine les plans et, s'il s'agit d'entreprises industrielles ou assimilées, au sens de l'article 1, alinéa 2, OLT4, requiert les préavis nécessaires, conformément à l'article 7,
-alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : loi sur le travail).
+alinéa 1, de la loi fédérale dans l’industrie, l’artisanat et le commerce (LTr), du 13 mars 1964 (ci-après : la loi sur le travail).
 4 S'il accepte les plans, l'office y appose son visa d'approbation et communique sa décision au requérant.
 5 Lorsqu'une entreprise n'est pas soumise à la loi sur le travail, mais uniquement à la loi sur l'assurance-accidents, ou lorsque la demande porte sur des locaux non attribués, l'office
 peut assortir son visa d'approbation de réserves ou de recommandations.
@@ -114,7 +115,8 @@ de l'article 1, alinéa 2, OLT4. L'office peut requérir l'avis technique du ser
 l'information;(10)
 b) des articles 36 et 40 OPA uniquement, s'agissant des entreprises non-industrielles ou soumises à la loi sur l’assurance-accidents uniquement (mesures de protection des
 travailleurs contre un danger d'explosion ou d'incendie, accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
-2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département des institutions (2) sont réservées pour le surplus.
+2 Les compétences du département des constructions et des technologies de l'information (2) ainsi que celles du département de la sécurité, de la police et de l’environnement (11) sont
+réservées pour le surplus.
 Art. 15 Autorisation d'exploiter
 1 Une fois l'aménagement terminé, la demande d'autorisation d'exploiter une entreprise industrielle ou assimilée doit être adressée à l'office.
 2 Celui-ci requiert le préavis du secrétariat d'Etat à l'économie et, si nécessaire, celui de la CNA.
@@ -179,8 +181,8 @@ c) la fondation Agri-Sécurité Suisse (agriss);
 d) la Société Suisse de l'Industrie du Gaz et des Eaux (SSIGE);
 e) l'Association suisse pour la technique du soudage (ASS);
 f) l'Association suisse d'inspection technique (ASIT);
-g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
 
+g) l'Organe de contrôle du Concordat intercantonal pour téléphériques et skilifts (IKSS).
 [Art. 23, 24, 25] (8)
 Art. 26 Règlements d'entreprise
 1 Sont réputées industrielles, au sens de l'article 15 de la loi, les entreprises soumises à la procédure d'assujettissement selon les articles 5 LTr et 1 OLT4.
@@ -235,7 +237,7 @@ Art. 32 Procédure en matière de préavis
 1 Il incombe à l'autorité compétente pour la procédure directrice de requérir de l'office son préavis dans tous les cas où cela est nécessaire.
 2 L'office peut faire valoir ses observations auprès de l'autorité compétente pour la procédure directrice, notamment par la voie de demandes de compléments ou de modifications à
 transmettre au requérant.
-3 Les alinéas 1 et 2 sont applicables par analogie à l'office lorsqu'il doit requérir des préavis du département du territoire (2) ou de tout autre département concerné.
+3 Les alinéas 1 et 2 sont applicables par analogie à l'office lorsqu'il doit requérir des préavis du département chargé de l’environnement (11) ou de tout autre département concerné.
 Art. 33 Approbation des plans
 1 Quiconque détient ou exploite une entreprise est tenu de requérir l'approbation de l'office pour toute construction, transformation, reprise ou aménagement d'installations, au sens de
 l'article 10 du présent règlement.
@@ -265,8 +267,8 @@ e) faire procéder, par sondage, aux prises d'échantillons afin de tester les m
 
 Chapitre IIIA(8) Main-d'œuvre étrangère
 Art. 35A(8) Décisions rendues par l'office
-L'office rend les décisions qui relèvent de sa compétence en application :
 
+L'office rend les décisions qui relèvent de sa compétence en application :
 a) de la loi fédérale sur les étrangers, du 16 décembre 2005, de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007, et de
 leurs textes cantonaux d'application;
 b) de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté
@@ -349,8 +351,8 @@ Art. 46 Requête d'extension ordinaire
 Art. 47 Requête d'extension facilitée
 L'extension prévue par l'article 29 de la loi doit être demandée par le conseil de surveillance, agissant avec l'accord des parties signataires. Elle est adressée au Conseil d'Etat, avec
 copie à l'office.
-Art. 48 Organe de contrôle spécial
 
+Art. 48 Organe de contrôle spécial
 1 Les employeurs et les travailleurs auxquels la convention est étendue peuvent demander en tout temps à la chambre des relations collectives de travail de désigner, en lieu et place
 de l'organe de contrôle institué par la convention, un organe de contrôle indépendant des parties. Cet organe peut également être désigné à la demande des parties à la convention,
 lorsqu'un employeur ou un travailleur auquel la convention est étendue refuse de se soumettre à un contrôle de l'organe paritaire.
@@ -361,10 +363,10 @@ relations collectives de travail peut mettre les frais entièrement ou partielle
 Art. 49 Documentation
 Afin d'être en mesure de mettre à la disposition des intéressés (organismes officiels et associations professionnelles) par le biais du réseau internet la documentation relative à la
 situation sociale dans le canton, notamment en matière de conventions collectives, l'office doit :
-a) recevoir gratuitement des parties signataires, en format électronique et en trois exemplaires papier conformes à l'original, dans les quinze jours qui suivent leur signature,
-toutes les conventions collectives conclues sur le territoire du canton;
-b) recevoir gratuitement de toute association concernée, en format électronique et en trois exemplaires papier conformes à l'original, dans les quinze jours qui suivent leur
-signature, toute convention collective dont le champ d'application dépasse celui du canton de Genève;
+a) recevoir gratuitement des parties signataires, en format électronique et en trois exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature, toutes les
+conventions collectives conclues sur le territoire du canton;
+b) recevoir gratuitement de toute association concernée, en format électronique et en 3 exemplaires papier conformes à l'original, dans les 15 jours qui suivent leur signature,
+toute convention collective dont le champ d'application dépasse celui du canton de Genève;
 c) déterminer, pour chaque convention collective, les associations d'employeurs et d'employés signataires, ainsi que les adhésions individuelles et en tenir les listes et
 statistiques à jour;
 d) tenir à la disposition des intéressés toutes les décisions des extensions du champ d'application des conventions collectives ainsi que les contrats types en vigueur dans le
@@ -373,7 +375,7 @@ e) communiquer d'office au greffe de la juridiction des prud'hommes toutes les c
 
 Section 4 Contrats types de travail
 Art. 50 Procédure
-La procédure d'adoption des contrats types de travail est régie par le règlement d'application de la loi concernant la chambre des relations collectives de travail, du 7 juillet 1999.
+La procédure d'adoption des contrats-types de travail est régie par le règlement d'application de la loi concernant la chambre des relations collectives de travail, du 7 juillet 1999.
 Art. 51 Commission tripartite
 Le fonctionnement du conseil de surveillance, en qualité de commission tripartite, est régi par les articles 36 à 39 du présent règlement ainsi que par la loi sur le service de l'emploi et la
 location de services, du 18 septembre 1992, et son règlement d'application, du 14 décembre 1992.
@@ -382,7 +384,7 @@ Section 5 Travailleurs détachés
 Art. 52 Organes compétents
 Les différents organes compétents, au sens de l'article 35 de la loi, sont :
 a) l'office;
-b) l'office cantonal de la population dépendant du département des institutions; (2)
+b) l'office cantonal de la population dépendant du département de la sécurité, de la police et de l’environnement (11);
 c) (5)
 d) le conseil de surveillance;
 e) les commissions paritaires instituées par les conventions collectives de travail étendues.
@@ -436,8 +438,8 @@ c) mettre à jour le registre fédéral des entreprises et établissements;
 d) servir de base à des travaux statistiques.
 Art. 59 Contenu
 Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
-a) numéro d'identification;
 
+a) numéro d'identification;
 b) nom, raison sociale ou enseigne;
 c) adresse topographique;
 d) case postale;
@@ -720,9 +722,9 @@ Art. 69A(8) Main-d'œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et
 de ses ordonnances.
 Art. 69B(8) Lutte contre le travail au noir
+
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
-
 2 Un tarif horaire de 150 F est appliqué.
 Art. 70(8) Protection de l'environnement des entreprises
 1 Pour les prestations qu'il effectue en application des articles 30 et suivants, l'office applique les tarifs prévus à l'article 67.
@@ -821,9 +823,11 @@ Entrée en vigueur
 
 11.11.2008
 22.07.2009
+18.05.2010
 
 11.11.2008
 30.07.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -838,3 +842,4 @@ n.t. : cons., 1/a, 34 (note), 34/2, 34/3, 54, 59/o, 59/p, 61/1, 62, 66, 70, 71/2
 a. : 23, 24, 25, 67/4
 9. n.t. : rectification selon 7C/1, B 2 05 (14/1a, 70/2)
 10. n.t. : 14/1a phr. 2
+11. n.t. : rectification selon 7C/1, B 2 05 (6/c, 14/2, 32/3, 52/b)
