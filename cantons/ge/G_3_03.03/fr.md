@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/173458/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173459/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -37,9 +37,9 @@ protéger la population, les infrastructures et les bases de la vie.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
 a) d'une délégation du Conseil d'Etat à la protection de la population (ci‑après : la délégation) composée :
-1° du chef du département des institutions (président),
-2° du chef du département de l’économie et de la santé,
-3° du chef du département du territoire,
+1° du chef du département de la sécurité, de la police et de l’environnement (8) (président),
+2° du chef du département des affaires régionales, de l’économie et de la santé (8),
+3° du chef du département de l’intérieur et de la mobilité (8),
 4° du chef du département des constructions et des technologies de l’information,
 5° du chancelier d’Etat, qui peut être représenté par le secrétaire général de la chancellerie;
 b) d'une commission de la protection de la population composée :
@@ -47,7 +47,7 @@ b) d'une commission de la protection de la population composée :
 2° du directeur de l’office de la sécurité civile (5) (vice-président),
 3° du responsable de la gestion administrative de la protection de la population,
 4° du chef d'état-major de la police,
-5° du commandant du service d'incendie et de secours de la Ville de Genève (ci-après : le service d'incendie et de secours),
+5° du commandant du service d'incendie et de secours de la Ville de Genève (ci-après : service d'incendie et de secours),
 6° du commandant du service de sécurité de l'aéroport,
 7° du chef de la brigade sanitaire cantonale,
 8° du directeur du service d'intervention environnementale (5),
@@ -56,8 +56,8 @@ b) d'une commission de la protection de la population composée :
 Le président de la commission de la protection de la population peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent règlement. (2)
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d’une autre entité en vue de la mise en œuvre du présent règlement, en particulier l’ensemble des
 communications.
-3 Le département en charge de l'office de la sécurité civile assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police et, le cas échéant,
-les autres services concernés.(6)
+3 Le département chargé de l'office de la sécurité civile assure les tâches de gestion administrative prévues à l'article 30, en étroite collaboration avec la police et, le cas échéant, les
+autres services concernés.(6)
 Art. 3 Principe de fonctionnement
 1 Lorsque la nature ou l’intensité d’un dommage réel ou potentiel excède la capacité d’intervention propre de la police, des sapeurs-pompiers, des services sanitaires ou d’un autre
 corps d’intervention, le dispositif prévu par le présent règlement pour l’organisation de l’intervention dans des situations exceptionnelles (dispositif Osiris) est mis sur pied.
@@ -183,10 +183,10 @@ b) organisation de l’hébergement et de l’assistance.(7)
 2 Le responsable de cette cellule est un chef de service de l'office de la sécurité civile ou son remplaçant. (6)
 Art. 20 Cellule nucléaire-radiologique-biologique-chimique (4)
 1 La cellule nucléaire-radiologique-biologique-chimique est chargée d'analyser la situation nucléaire-radiologique-biologique-chimique et de déterminer les mesures adéquates pour
-lutter et se protéger contre une contamination radiologique-biologique-chimique.(4)
 
+lutter et se protéger contre une contamination radiologique-biologique-chimique.(4)
 2 Le responsable de cette cellule est le directeur du service d'intervention environnementale ou son remplaçant. (4)
-3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements en charge de la protection de l'environnement, de la santé, de l'office cantonal de
+3 Les membres de cette cellule sont recrutés, notamment, parmi le personnel des départements chargés de la protection de l'environnement, de la santé, de l'office cantonal de
 l'inspection des relations du travail, de l'enseignement universitaire, des Services industriels de Genève et des Hôpitaux universitaires de Genève.(2)
 Art. 21 Cellule transports
 1 Elle est chargée d’analyser la situation du point de vue des transports et de mettre les moyens à disposition.
@@ -262,11 +262,11 @@ Art. 34 Dispositions financières
 l’établissement public autonome dont sont issus les responsables de cellules.
 3 Toutes les autres dépenses de fonctionnement et d’investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d’intervention, équipements particuliers, font l’objet d’un centre de responsabilité budgétaire spécifique, géré par la police, qui est
-inscrit sous le département des institutions.(1) Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les dépenses de fonctionnement ou
-d’investissement relevant du présent alinéa qui sont inscrites sous d’autres centres de responsabilité.
+inscrit sous le département de la sécurité, de la police et de l’environnement (8). Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les
+dépenses de fonctionnement ou d’investissement relevant du présent alinéa qui sont inscrites sous d’autres centres de responsabilité.
 Art. 35(2)
-Art. 36 Service sanitaire coordonné
 
+Art. 36 Service sanitaire coordonné
 La commission exécutive, sous le contrôle de la délégation, est chargée de la mise en œuvre de la loi sur le service sanitaire coordonné, du 14 février 1980.
 
 Chapitre IV Dispositions finales et transitoires
@@ -311,12 +311,14 @@ Entrée en vigueur
 11.11.2008
 22.07.2009
 26.08.2009
+18.05.2010
 
 07.06.2007
 04.09.2008
 11.11.2008
 30.07.2009
 03.09.2009
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
@@ -328,3 +330,4 @@ a. : 32, 35
 5. n.t. : rectification selon 7C/1, B 2 05 (2/1b 2°, 2/1b 8°, 14/1, 17/3, 19/2, 29/4)
 6. n.t. : 2/3, 17/3, 19/2
 7. n.t. : 19/1a; a. : 19/1b (d. : 19/1c >> 19/1b)
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1a 1°, 2/1a 2°, 2/1a 3°, 34/3)
