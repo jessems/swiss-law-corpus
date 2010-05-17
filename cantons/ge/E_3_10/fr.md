@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 10"
 title: "Loi sur la juridiction des prud’hommes (juridiction du travail)"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/174908/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174909/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
@@ -100,11 +100,11 @@ Art. 5 (1) Désignation des membres de la Chambre des relations collectives de t
 2 Chacune des assemblées désigne en son sein, parmi les juges prud’hommes éligibles à la Cour d’appel, et à la majorité relative, 2 titulaires et 8 suppléants qui siègent à la Chambre
 des relations collectives de travail.
 Art. 6 Réunion constitutive
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département des institutions, (8) une réunion constitutive.
+1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département de la sécurité, de la police et de
+l’environnement(10), une réunion constitutive.
 Election du président et du vice-président du groupe
 
 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement.
-
 Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a
 lieu à la majorité absolue et le tour suivant à la majorité relative.
 Election des présidents suppléants du tribunal
@@ -187,8 +187,8 @@ Les audiences de conciliation ont lieu à huis clos.
 Art. 20 Pièces et comptes
 1 Les parties doivent produire toutes les pièces et présenter tous les comptes nécessaires afin que le litige puisse être examiné en connaissance de cause.
 2 Le conciliateur peut décider de la reconvocation de l’affaire et ordonner l’apport des pièces et comptes manquants. Il peut infliger une amende de 500 F au maximum à la partie qui ne
-donne pas suite à son ordonnance.
 
+donne pas suite à son ordonnance.
 Art. 21 Défaut du demandeur
 1 Si le demandeur ne se présente pas sans avoir justifié au préalable au greffe d’un empêchement valable, le conciliateur lui inflige une amende de 500 F au maximum et raye la cause
 du rôle. Le greffe en avise le demandeur par écrit. (2)
@@ -268,8 +268,8 @@ La partie qui a comparu à une audience ne peut plus faire défaut. La décision
 Art. 37 Opposition à défaut
 1 Tout jugement rendu par défaut peut être frappé d’opposition dans les 15 jours dès sa notification.
 2 Si le défaillant est absent ou domicilié hors du canton, le tribunal peut fixer, dans le jugement par défaut, un délai plus long pour l’opposition.
-3 Malgré l’expiration des délais ci-dessus, l’opposition peut être admise si le défaillant justifie qu’à raison d’absence du canton, de maladie grave ou d’autre empêchement reconnu
 
+3 Malgré l’expiration des délais ci-dessus, l’opposition peut être admise si le défaillant justifie qu’à raison d’absence du canton, de maladie grave ou d’autre empêchement reconnu
 valable, il n’a pu connaître l’instance ni le jugement, ou former opposition dans le délai fixé. L’exécution du jugement n’est suspendue que si le tribunal l’ordonne. L’opposition cesse
 d’être recevable un an après l’entrée en force du jugement.
 4 L’opposition est formée par une écriture motivée déposée au greffe en autant de copies qu’il y a de parties. Si tel n’est pas le cas, les copies manquantes sont dressées aux frais de
@@ -351,8 +351,8 @@ fond.
 3 L’exception d’incompétence à raison du lieu ou du groupe doit être soulevée au début de la première audience du tribunal sous peine de forclusion.
 4 Si le tribunal constate que la cause est du ressort d’un autre groupe, il la transmet au groupe qu’il estime compétent. Si ce dernier groupe décline sa compétence, il porte sans délai le
 litige devant la Cour d’appel de son groupe.
-Art. 51 Délibération
 
+Art. 51 Délibération
 Les juges délibèrent en secret.
 Art. 52 Jugement
 1 Sauf circonstances particulières, le tribunal délibère et statue séance tenante.
@@ -428,10 +428,10 @@ Art. 68 Publicité, horaire et police des audiences
 1 Les audiences de la juridiction sont publiques, sous réserve de l’article 19.
 2 En règle générale, elles ont lieu en fin de journée.
 3 Le président a la police de l’audience.
-Art. 69 Interprète
 
 (2)
 
+Art. 69 Interprète
 1 Si l’une des parties, un témoin ou un expert ne peut s’exprimer en français, le conciliateur ou le président du tribunal ou de la Cour d’appel désigne un interprète. Ce dernier prête
 serment de traduire fidèlement les déclarations, questions et réponses.
 2 Il n’est toutefois pas appelé d’interprète si le conciliateur, le président ou l’un des juges peut interroger la partie intéressée, le témoin ou l’expert dans la langue qui convient.
@@ -542,6 +542,10 @@ Entrée en vigueur
 28.02.2006
 01.07.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 5; a. : 1/1e
 2. n.t. : 17/1, 21/1, 24/2, 31/1, 31/4, 34/2, 35/2, 38/2, 39/1, 55/1, 61/3, 64/1, 67/1
@@ -553,3 +557,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (6)
 9. n. : (d. : 43/1g >> 43/1h) 43/1g;
 n.t. : 8/1a, 70/1b, 70/1d, 70/1e
+10. n.t. : rectification selon 7C/1, B 2 05 (6/1)
