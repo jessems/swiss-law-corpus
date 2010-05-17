@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.71"
 title: "Règlement relatif à la formation gymnasiale au collège de Genève"
 lang: "fr"
-version: "2008-09-23"
-source: "https://www.lexfind.ch/tolv/175822/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31457"
 format: "pdf"
 ---
@@ -62,11 +62,11 @@ l’instruction publique sur la reconnaissance des certificats de maturité gymn
 Chapitre II Conditions d’admission
 Art. 6 (4) Admission au 10 e degré pour les élèves provenant du cycle d’orientation
 Les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire, du 14 octobre 1998, et les directives internes
-établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par la conseillère ou le conseiller d'Etat en charge du
-département de l'instruction publique.
+établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par la conseillère ou le conseiller d'Etat chargé du département
+de l'instruction publique, de la culture et du sport(5) (ci-après : département).
 Art. 7 Admission dans les classes du 10 e degré pour les élèves qui ne sont pas issus d’une école publique suisse
 1 Les élèves qui ne sont pas issus d’une école publique suisse sont soumis à des examens en français, allemand, mathématiques et, le cas échéant, en latin et/ou en anglais.
-2 Dans des cas particuliers, l’examen d’allemand peut être remplacé par un examen dans une autre langue étrangère pour le candidat et étudiée par celui-ci.
+2 Dans des cas particuliers, l’examen d’allemand peut être remplacé par un examen dans une autre langue étrangère pour le candidat et étudiée par celui‑ci.
 3 Les élèves issus des écoles privées genevoises membres de l'Association genevoise des écoles privées sont dispensés des examens d'admission, s'ils sont promus dans l'école
 privée.(2)
 4 Demeurent réservées les dispositions concernant les élèves non francophones.
@@ -158,7 +158,7 @@ a) par la direction de l'établissement :
 2° imposer un nouveau travail de maturité pour autant que les circonstances aggravantes de la lettre b ci-dessous ne soient pas remplies. Ce nouveau travail se réalise selon
 le calendrier de la volée suivante. L'élève, après avoir rendu et soutenu le nouveau travail obtient, en cas de réussite, le certificat de maturité au plus tôt au mois de janvier
 qui suit ses examens de maturité;
-b) par la conseillère ou le conseiller d’Etat en charge du département :
+b) par la conseillère ou le conseiller d’Etat chargé du département :
 – exclure l’élève du collège de Genève. Cette sanction ne peut être prononcée qu’en cas de faute grave répétée, en particulier de volonté avérée de tromper. Elle doit être
 précédée d’un avertissement écrit de la direction attirant clairement l’attention de l’élève, et, s’il est mineur, de ses parents, sur la menace d’exclusion du collège de Genève
 en cas de nouveau plagiat ou fraude.
@@ -243,6 +243,10 @@ Entrée en vigueur
 02.04.2005
 23.09.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 2/3
 2. n.t. : 6, 7/3, 26
@@ -250,3 +254,4 @@ Modifications :
 4. n. : 3/6, 22/3;
 n.t. : 3/2, 3/4, 3/5, 6, 14 (note), 14/1, 22/2, 25/2, 28/g, 28/h;
 a. : 22A (d. : 22B >> 22A)
+5. n.t. : rectification selon 7C/1, B 2 05 (6)
