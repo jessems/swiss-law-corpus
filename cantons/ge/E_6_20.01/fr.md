@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/176599/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 4 septembre 1928
 (Entrée en vigueur : 6 septembre 1928)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 27 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite;
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 27 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889;
 vu l'article 8 de la loi réglementant la profession d'agent d'affaires, du 2 novembre 1927 (ci-après : la loi), (13)
 arrête :
 
@@ -34,15 +34,16 @@ Un règlement du Conseil d’Etat fixe les émoluments que les agents d’affair
 sont tenus de fournir à leurs clients la note détaillée et signée des émoluments et déboursés dont ils réclament le paiement, avec indication des articles du tarif.
 Art. 3 (3)
 1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal de première instance, qui la préside, du
-préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier est nommé tous les quatre (8) ans par le Conseil d’Etat; il lui est nommé un suppléant.
+préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier est nommé tous les 4 (8) ans par le Conseil d’Etat; il lui est nommé un suppléant.
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
 des poursuites, (4) et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département des institutions. (12)
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité, de la police et de l’environnement (16).
 
 Chapitre II Exercice de la profession d’agent d’affaires Conditions d’admission
 Art. 4 (13) Délégation de compétences
-Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département des institutions (ci-après : département) est compétent pour :
+Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (16) (ci-après : département) est compétent
+pour :
 a) autoriser la représentation professionnelle en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (art. 1, lettre d, de la
 loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations (art. 4 de la loi);
@@ -91,14 +92,14 @@ Art. 10A(11)
 branche.
 2 N’est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l’alinéa précédent.
 3 Après le troisième échec, le candidat est définitivement éliminé.
-Art. 10B(11)
 
+Art. 10B(11)
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11 Commission d’examen (13)
-1 Une commission d’examen est nommée tous les quatre (8) ans par le Conseil d’Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de
-l’ordre judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d’affaires au moins.(2) Les préposés aux offices des
-poursuites et des faillites en font partie de droit.(4)
+1 Une commission d’examen est nommée tous les 4 (8) ans par le Conseil d’Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de l’ordre
+judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d’affaires au moins.(2) Les préposés aux offices des poursuites et
+des faillites en font partie de droit.(4)
 2 La commission est présidée par le conseiller d'Etat chargé du département ou par un des membres de la commission désigné par lui. Elle siège selon les besoins. (13)
 Art. 12(13) Convocation
 1 Le département convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins 8 jours d'avance du jour de l'examen.
@@ -189,9 +190,11 @@ Entrée en vigueur
 
 03.06.2009
 18.08.2009
+18.05.2010
 
 01.07.2009
 01.08.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -210,3 +213,4 @@ Modifications :
 n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 14. n.t. : 7/2
 15. n. : 4/c, 4/d; n.t. : 23/2
+16. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
