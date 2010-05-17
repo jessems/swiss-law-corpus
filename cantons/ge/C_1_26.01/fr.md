@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 26.01"
 title: "Règlement cantonal sur les Hautes écoles spécialisées"
 lang: "fr"
-version: "2005-10-15"
-source: "https://www.lexfind.ch/tolv/177833/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31644"
 format: "pdf"
 ---
@@ -17,16 +17,16 @@ C 1 26.01
 
 Tableau historique
 du 2 novembre 2005
-(Entrée en vigueur : 10 octobre 2005)
+(Entrée en vigueur : 15 octobre 2005)
 
 Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Champ d'application
+Art. 1 (1) Champ d'application
 Le présent règlement contient les dispositions d'application de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, et s'applique aux filières genevoises de formation
-de la Haute école spécialisée de Suisse occidentale (ci-après : HES-SO), de la Haute école spécialisée santé-social de Suisse romande (ci-après : HES-S2) et de l'école supérieure
-des beaux-arts (ci‑après : ESBA).
+de la Haute école spécialisée de Suisse occidentale (ci-après : HES-SO) et de la Haute école spécialisée santé-social de Suisse romande (ci-après : HES-S2), à laquelle sont
+rattachés les domaines de la musique et autres arts.
 Art. 2 Formation
 1 La Haute école de Genève propose, conformément à l'article 1, alinéa 1, de la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, des filières d'études dans les
 domaines d'études suivants :
@@ -39,7 +39,7 @@ f) design;
 g) santé;
 h) travail social;
 i) musique, arts de la scène et autres arts.
-2 Elle adapte les formations aux prescriptions fédérales élaborées par le Conseil fédéral, le département fédéral de l'économie, ainsi que par les instances de la HES-SO et de la HESS2, compétentes en la matière.
+2 Elle adapte les formations aux prescriptions fédérales élaborées par le Conseil fédéral, le Département fédéral de l'économie, ainsi que par les instances de la HES-SO et de la HESS2, compétentes en la matière.
 Art. 3 Etudes, diplômes et titres
 1 Selon le calendrier arrêté par la HES-SO et la HES-S2, la Haute école de Genève propose une formation en deux cycles sanctionnés par le diplôme de bachelor au terme du premier
 cycle et le diplôme de master au terme du deuxième cycle.
@@ -79,7 +79,7 @@ d'évaluation des travaux et des connaissances demeurent réservées.
 Section 2 Admissions
 Art. 8 Admission
 1 Les conditions d'admission dans une filière d'études HES sont régies par l'article 5 de la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, par l'ordonnance du
-département fédéral de l'économie concernant l'admission aux études dans les Hautes écoles spécialisées, du 2 septembre 2005, et par les dispositions de la Conférence suisse des
+Département fédéral de l'économie concernant l'admission aux études dans les Hautes écoles spécialisées, du 2 septembre 2005, et par les dispositions de la Conférence suisse des
 directrices et directeurs cantonaux de l'instruction publique (CDIP) et de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) – Profils des domaines
 respectifs –, ainsi que par les dispositions de la HES-SO et de la HES-S2.
 2 Les cas particuliers sont soumis aux commissions d'admission de la HES-SO et de la HES-S2, conformément à leur réglementation.
@@ -111,8 +111,8 @@ f) ne s'est pas acquitté de sa taxe et autres frais dans le délai imparti par 
 
 Section 4 Organisation des études
 Art. 12 Organisation des études
-1 L'organisation des études s'inscrit dans le cadre de la HES-SO, de la HES-S2 et de l'ESBA; les filières d'études appliquent notamment les dispositions édictées par les instances de
-la HES-SO et de la HES-S2.
+1 L’organisation des études s’inscrit dans le cadre de la HES-SO et de la HES-S2; les filières d’études appliquent notamment les dispositions édictées par les instances de la HES-SO
+et de la HES-S2.(1)
 2 Selon les filières, les études peuvent être proposées à plein temps, à temps partiel ou en emploi.
 3 La formation est organisée selon un système modulaire avec attribution de crédits ECTS (European Credit Transfer System).
 Art. 13 Année académique
@@ -124,11 +124,11 @@ Art. 14 Périodes et dates des évaluations
 Art. 15 Absences et congé
 1 Les modalités quant à la fréquentation des cours, des stages et de la formation pratique sont régies par les règlements d'études des filières.
 2 En cas d'absence prolongée durant la formation ou en période d'évaluation, l'étudiant doit fournir un motif reconnu valable, sous peine de sanction.
-3 Sont considérés comme motifs valables d'absence la maladie, la grossesse ou le congé maternité et l'accident, justifiés par certificat médical, de même que les congés pour service
-militaire ou civil.
+3 Sont considérés comme motifs valables d'absence la maladie, la grossesse, le congé maternité ou paternité et l'accident, justifiés par certificat médical, de même que les congés pour
+service militaire ou civil.(1)
 4 Les étudiantes ou étudiants qui désirent interrompre leur formation avec l'intention de la reprendre ultérieurement doivent présenter leur demande de congé par écrit à la direction de
 l'école au plus tard un mois après le début du semestre.
-5 Ils peuvent bénéficier d'un congé maximum de deux ans durant leurs études, fractionnable en semestres.
+5 Ils peuvent bénéficier d'un congé maximum de 2 ans durant leurs études, fractionnable en semestres, sous réserve des dispositions contraires de la HES-SO et de la HES-S2. (1)
 6 Pour le surplus, les dispositions de la HES-SO et de la HES-S2 en la matière sont applicables.
 Art. 16 Prix et concours
 1 La création d'un fonds spécial pour la distribution de prix de concours permanent est soumise aux directives de l'Etat en la matière. 2 Il est possible de procéder à un regroupement de
@@ -136,7 +136,8 @@ prix.
 3 Les prix occasionnels ne sont pas soumis à l’alinéa 1, sous réserve d'en référer à la Haute école de Genève dans des cas spéciaux.
 4 Des dispositions internes fixent les modalités relatives à la gestion des prix.
 Art. 17 Règlements d'études
-1 Chaque filière élabore un règlement d'études qui est approuvé par la direction générale de la Haute école de Genève, par délégation du département de l'instruction publique.
+1 Chaque filière élabore un règlement d'études qui est approuvé par la direction générale de la Haute école de Genève, par délégation du département de l'instruction publique, de la
+culture et du sport(2) (ci-après : département).
 2 Chaque règlement d'études comprend notamment le programme de formation, la description des unités de cours, des modules et le plan d'études. Il fixe par ailleurs les modalités et
 conditions d'évaluation des unités de cours et du travail de fin d'études, de la remédiation ou de la répétition, d'obtention des notes et d'attribution des crédits ECTS ainsi que du titre.
 
@@ -200,15 +201,17 @@ domaine.
 3 Le directeur, la directrice ou l’un des membres du conseil de direction fait partie de droit de ce jury.
 4 Les évaluations font l'objet d'un procès-verbal, signé par tous les membres du jury.
 Art. 22 Fraude ou plagiat
-1 La fraude, la participation ou la tentative de fraude, de même que le plagiat peut entraîner, suivant la gravité de la faute, la non-attribution des crédits ECTS correspondants, le refus
-du diplôme, voire son annulation.
+1 La fraude, la participation ou la tentative de fraude, de même que le plagiat peut entraîner, suivant la gravité de la faute, la non-attribution des crédits ECTS correspondants,
+l’exmatriculation, le refus de délivrance du diplôme ou son annulation.(1)
 2 Le plagiat est considéré comme une faute grave qui peut entraîner l'exclusion définitive de l'école.
 
-Section 6 Assurances, taxes et participation financière
+3 Toute information erronée, incomplète ou inexacte dans un dossier d’admission ainsi que tout document falsifié ou incomplet peut entraîner la non-admission du dossier de
+candidature et le refus de tout nouveau dossier, l’exmatriculation, le refus de délivrance du diplôme ou son annulation.(1)
 
+Section 6 Assurances, taxes et participation financière
 Art. 23 Assurance-maladie
 Conformément à l’obligation de s’assurer, prévue par la loi fédérale sur l’assurance-maladie (LAMal), les étudiantes et les étudiants contractent à leurs frais une assurance-maladie
-auprès d’un assureur reconnu par le département fédéral de l'intérieur.
+auprès d’un assureur reconnu par le Département fédéral de l'intérieur.
 Art. 24 Assurance-accidents
 1 Les étudiants et les étudiantes sont assurés par l’Etat contre les accidents survenant pendant les activités de formation, ainsi que sur le trajet direct pour se rendre de leur résidence
 au lieu où elles se déroulent et pour en revenir. La prime annuelle est à la charge de l’étudiante ou de l’étudiant. Cette assurance est complémentaire aux prestations des assureurs
@@ -222,40 +225,33 @@ taxes.
 3 L'étudiante ou l’étudiant qui ne s'est pas acquitté de sa taxe peut être exmatriculé conformément à l'article 11 du présent règlement.
 Art. 26 Participation financière
 1 Une contribution aux frais de dossiers est exigée au moment du dépôt du dossier de demande d'admission. La contribution n'est pas remboursée en cas de retrait du dossier ou du
-refus d'admission. Les modalités sont réglées par la HES-SO et la HES-S2 et s'appliquent par analogie à l'ESBA.
+refus d'admission. Sont réservées les dispositions de la HES-SO et de la HES-S2.(1)
 2 Les filières peuvent prélever des contributions aux frais d'études pour certaines prestations particulières telles que les visites et déplacements d'études, les supports de cours et
 autres matériels.
 3 Les filières peuvent demander à ce qu'un dépôt de garantie soit effectué, couvrant des dégâts ou dommages occasionnés au bâtiment, au mobilier, au matériel ou documents mis à
 disposition. Le dépôt ou son solde est restitué en fin de formation dans la mesure où l'étudiant a procédé à l'accomplissement de toutes les formalités de fin de formation.
 
 Section 7 Procédure de recours
-Art. 27 Recours à la direction générale de la Haute école de Genève
-1 Les décisions relatives à :
-a) l’admission,
-b) la promotion ou l'acquisition des crédits d'un module,
-c) l’obtention d’un diplôme, d’un certificat ou d’une mention éventuelle,
-d) la suspension et l'exclusion provisoire ou définitive,
-peuvent faire l’objet d’un recours, dans les limites des alinéas 2, 3 et 5 du présent article, auprès de la direction générale de la Haute école de Genève.
-2 L’évaluation selon un système de notes ou par toute autre méthode n’est cependant susceptible de recours qu’en cas de non promotion, de non attribution des crédits ECTS d'un
-module entraînant un échec définitif ou de refus d’un diplôme.
-3 Dans les cas visés à l’alinéa précédent, le recours ne peut être formé que pour violation du droit. L’établissement arbitraire d’un point de fait est assimilé à la violation du droit.
-4 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-5 La direction générale statue définitivement sur les recours éventuels contre d’autres décisions des directions d’école ou de site.
+Art. 27(1) Recours à la direction générale de la Haute école de Genève
+1 Les décisions des écoles à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant peuvent faire l'objet d'un recours à la direction générale de la Haute école de
+Genève dans les limites de l’alinéa 2 du présent article.
+2 Le recours dirigé contre une évaluation ou une appréciation selon un système de notes ou par toute autre méthode ne peut être formé que pour violation du droit. L'établissement
+arbitraire des faits est assimilé à la violation du droit.
+3 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
 Art. 28 Recours au Tribunal administratif
-1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-SO ou de l'ESBA, à
-l’exception de celle où elle a statué définitivement, est susceptible de recours dans les limites de l’article 27 devant le Tribunal administratif. Il en est de même de la décision relative au
-renvoi définitif de l’école.
+1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-SO est susceptible
+de recours dans les limites de l'article 27 devant le Tribunal administratif.(1)
 2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-Art. 29 Recours à la Commission de recours HES-S2
-1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-S2, à l’exception de
-celle où elle a statué définitivement, est susceptible de recours devant la Commission de recours de la HES-S2. Il en est de même de la décision relative au renvoi définitif de l’école.
+Art. 29 Recours à la commission de recours HES-S2
+1 La décision de la direction générale de la Haute école de Genève prise à l'encontre d'une candidate ou d'un candidat, d'une étudiante ou d'un étudiant de la HES-S2 est susceptible
+de recours dans les limites de l’article 27 devant la commission de recours de la HES-S2.(1)
 2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-3 Les dispositions du règlement de la Commission de recours HES-S2, du 23 décembre 2004, sont applicables à cette procédure de recours.
+3 Le recours est soumis aux règles de procédure adoptées par la HES-S2. (1)
 
 Chapitre III Organisation de la Haute école de Genève
 Art. 30 Conseil de la Haute école de Genève
-1 En application de l'article 11 de la loi sur les Hautes écoles spécialisées, du 19 mars 1998, les membres du conseil de la Haute école de Genève sont nommés pour quatre ans,
-selon les modalités suivantes.
+1 En application de l'article 11 de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, les membres du conseil de la Haute école de Genève sont nommés pour 4 ans
+après chaque renouvellement du Conseil d’Etat et entrent en fonction au 1er juin de l’année suivante. Les modalités en sont les suivantes. (1)
 2 Les membres désignés par les milieux professionnels employeurs, visés à l'alinéa 2, lettre c, sont proposés par l'Union des associations patronales genevoises.
 3 Les membres désignés par les syndicats d'employés, visés à l'alinéa 2, lettre d, sont proposés par la Communauté genevoise d'action syndicale.
 4 Pour les représentants élus par leurs pairs, visés à l'alinéa 2, lettres e, f, g, et h, il est constitué, pour l'ensemble des écoles genevoises HES, 4 collèges électoraux distincts (corps
@@ -264,7 +260,8 @@ majorité des suffrages par école; ceux du corps intermédiaire et du corps adm
 5 Des dispositions internes communes, établies par la direction générale de la Haute école de Genève, en liaison avec les organisations représentatives des corps électoraux, précisent
 les conditions et modalités d'élections.
 6 Le scrutin peut être organisé par correspondance ou par voie électronique; les dates de scrutin sont fixées par la direction générale de la Haute école de Genève.
-7 Tout litige relatif à l'organisation et aux résultats des élections est tranché en dernier ressort par le département de l'instruction publique, après avoir entendu les intéressés.
+7 Les décisions prises par les écoles en matière d’élection peuvent faire l’objet d’un recours devant la direction générale dans un délai de 6 jours. (1)
+8 Les décisions prises par la direction générale en matière d'élection peuvent faire l’objet d’un recours devant le Tribunal administratif dans un délai de 6 jours. (1)
 Art. 31 Conseil de direction de la Haute école de Genève
 1 En application de l'article 12 de la loi sur les Hautes écoles spécialisées, du 19 mars 1998, les membres du conseil de direction de la Haute école de Genève se réunissent
 régulièrement.
@@ -278,19 +275,20 @@ particulier les questions d’hygiène et de sécurité de travail.
 3 Cette commission est présidée par un membre du conseil de direction de l’école et se réunit aussi souvent qu’il est nécessaire, mais au moins deux fois par année; un tiers de ses
 membres peut en demander la convocation.
 4 La direction de chaque école met en place une commission mixte qui est composée d'au moins :
-a) deux membres du conseil de direction;
-b) deux représentantes ou représentants élus du corps enseignant;
-c) deux représentantes ou représentants élus du corps intermédiaire;
-d) deux représentantes ou représentants élus du personnel administratif et technique;
+a) 2 membres du conseil de direction;
+b) 2 représentantes ou représentants élus du corps enseignant;
+c) 2 représentantes ou représentants élus du corps intermédiaire;
+d) 2 représentantes ou représentants élus du personnel administratif et technique;
 e) deux représentantes ou représentants élus des étudiants.
 5 Pour chaque corps, il est constitué un collège électoral distinct. Nul ne peut être électrice, électeur ou éligible dans plus d’un collège électoral.
 6 Sont élus les candidates et les candidats qui ont obtenu la majorité des suffrages.
-7 Tous les litiges relatifs à l’organisation et aux résultats de l’élection sont tranchés en dernier ressort par la direction de l’école, après avoir entendu les intéressés.
-8 La direction de l’école assume le secrétariat de la commission mixte.
-9 Des dispositions internes précisent les modalités de fonctionnement de la commission mixte.
+7 Les décisions prises par les écoles en matière d’élection peuvent faire l’objet d’un recours devant la direction générale dans un délai de 6 jours. (1)
+8 Les décisions prises par la direction générale en matière d’élection peuvent faire l’objet d’un recours devant le Tribunal administratif dans un délai de 6 jours. (1)
+9 La direction de l’école assume le secrétariat de la commission mixte. (1)
+10 Des dispositions internes précisent les modalités de fonctionnement de la commission mixte. (1)
 Art. 33 Evaluation interne
-Conformément à l'article 10 de l'ordonnance sur les Hautes écoles spécialisées (OHES), du 11 septembre 1996, les étudiantes et étudiants participent au contrôle de qualité et
 
+Conformément à l'article 10 de l'ordonnance sur les Hautes écoles spécialisées (OHES), du 11 septembre 1996, les étudiantes et étudiants participent au contrôle de qualité et
 d'évaluation interne de leurs conditions de formation.
 Art. 34 Stages de pratique professionnelle
 1 Pour les formations dont le plan d'études cadre prévoit des stages ou de la pratique professionnelle, ceux-ci sont évalués conjointement par la filière d'études et le lieu du stage.
@@ -305,36 +303,14 @@ générale en liaison avec les directions d’école et le corps enseignant et c
 2 La Haute école de Genève informe les comités directeurs de la HES-SO et de la HES-S2, qui en assurent la coordination, des accords régionaux, locaux ou bilatéraux qu'elle a
 conclus.
 
-Chapitre V Dispositions particulières
-Art. 36 Disposition particulière à l'Ecole supérieure des beaux-arts (ESBA)
-1 La commission consultative de l’école se compose de 7 membres, soit :
-a) un délégué du département;
-b) un délégué de l’université;
-c) un délégué de la direction des écoles d’art;
-d) deux délégués d’institutions artistiques;
-e) un délégué des associations professionnelles d’artistes;
-f) un délégué du collège des enseignants.
-2 Les membres de la commission consultative sont nommés pour 4 ans par le Conseil d’Etat sur proposition du département. Ils sont rééligibles.
-3 La commission consultative :
-a) assure la liaison entre le département, l’université, les institutions artistiques, les associations professionnelles d’artistes et l’école;
-b) donne un préavis sur les projets importants relatifs à l’organisation et à l’administration de l’école, à l’enseignement en général, à l’orientation scolaire et professionnelle des
-étudiants;
-c) se prononce sur les candidatures à l’enseignement.
-4 La commission consultative élit son président pour 4 ans.
-5 La commission consultative se réunit :
-a) à l’initiative de son président, au moins 1 fois par an;
-b) à la demande de la direction ou du département;
-c) sur proposition écrite de plus de la moitié de ses membres.
-6 Les décisions sont prises à la majorité.
-
-Chapitre VI Dispositions finales et transitoires
-Art. 37 Clause abrogatoire
+Chapitre V(1) Dispositions finales et transitoires
+Art. 36(1) Clause abrogatoire
 Sont abrogés :
 a) le règlement sur les filières genevoises de la Haute école spécialisée de Suisse occidentale (HES-SO), du 8 septembre 1999;
 b) le règlement de l'école supérieure d'art visuel, du 13 juin 1977.
-Art. 38 Entrée en vigueur
+Art. 37(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 15 octobre 2005.
-Art. 39 Dispositions transitoires
+Art. 38(1) Dispositions transitoires
 Les étudiantes et étudiants de la HES-SO et de l'Ecole supérieure des beaux-arts (ESBA) ayant commencé leur formation avant octobre 2005 demeurent soumis aux dispositions
 réglementaires en vigueur au début de leurs études.
 
@@ -346,10 +322,24 @@ C 1 26.01
 
 R cantonal sur les Hautes écoles spécialisées
 
-Modification : néant
-
 Date d'adoption
-02.11.2005
 
 Entrée en vigueur
+
+02.11.2005
+
 15.10.2005
+
+03.03.2010
+
+11.03.2010
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1 n. : 22/3, 30/8, (d. : 32/8-9 >> 32/9-10) 32/8;
+n.t. : 1, 12/1, 15/3, 15/5, 22/1, 26/1, 27, 28/1, 29/1, 29/3, 30/1, 30/7, 32/7;
+a. : chap. V (d. : chap. VI >> chap. V), 36 ( d. : 37-39 >> 36-38)
+2 n.t. : rectification selon 7C/1, B 2 05 (17/1)
