@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement sur le service de probation et d'insertion"
 lang: "fr"
-version: "2009-01-15"
-source: "https://www.lexfind.ch/tolv/177344/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
@@ -67,13 +67,13 @@ ses missions.
 Société genevoise de probation
 
 2 La société est une association de droit privé qui apporte son aide aux personnes prévenues d'une infraction pénale et aux personnes ayant fait l'objet d'une condamnation pénale afin
-de favoriser l'intégration sociale ou une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller d'Etat en charge du département des
-institutions, ou son délégué, fait partie de droit du comité, avec voix délibérative.
+de favoriser l'intégration sociale ou une adaptation à la vie en société. Les statuts de la société sont approuvés par le Conseil d'Etat. Le conseiller d'Etat chargé du département de la
+sécurité, de la police et de l’environnement(1), ou son délégué, fait partie de droit du comité, avec voix délibérative.
 Fondation des Ateliers Feux-Verts
 
 3 La fondation est une fondation de droit privé qui a pour but de gérer des ateliers favorisant des mesures éducatives ainsi que la réinsertion sociale. La modification des buts de la
 fondation doit être approuvée par le Conseil d'Etat.
-4 La société et la fondation sont placées sous la surveillance du département des institutions.
+4 La société et la fondation sont placées sous la surveillance du département de la sécurité, de la police et de l’environnement (1).
 Art. 7 Rapports
 1 A la demande du juge ou de l'autorité d'exécution, le service établit un rapport sur la personne susceptible de faire l'objet d'une assistance de probation ou de règles de conduite. La
 personne est entendue. Les avis divergents sont mentionnés dans le rapport qui est également signé par la personne concernée.
@@ -99,6 +99,7 @@ la surveillance de la gestion administrative et financière et l'évaluation des
 Chapitre IV Voies de droit
 Art. 11 Recours
 1 Les usagers du service peuvent recourir auprès de la Cour de justice, dans un délai de 30 jours à partir de la notification de la décision, contre les décisions de la direction du service.
+
 2 Les articles 376 à 378 du code de procédure pénale, du 29 septembre 1977, sont applicables.
 
 Chapitre V Dispositions finales et transitoires
@@ -117,10 +118,17 @@ E 4 50.15
 
 R sur le service de probation et d'insertion
 
-Modification : néant
-
 Date d'adoption
-07.01.2009
 
 Entrée en vigueur
+
+07.01.2009
+
 15.01.2009
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (6/2, 6/4)
