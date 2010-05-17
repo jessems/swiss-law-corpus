@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2009-07-02"
-source: "https://www.lexfind.ch/tolv/170034/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 13 décembre 2000
 (Entrée en vigueur : 1 er janvier 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Titre I Autorités compétentes
 Art. 1 Autorités compétentes
-1 Le département de l’instruction publique soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de l’application de la loi sur la
-formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement.(4)
+1 Le département de l’instruction publique, de la culture et du sport (8), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de
+l’application de la loi sur la formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement. (4)
 2 A cette fin, l’office collabore avec les services de l’Etat.
 3 Sont réservées les compétences dévolues par la loi et le présent règlement au service des allocations d’études et d’apprentissage (ci-après : service).
 
@@ -113,7 +113,7 @@ Art. 11(3) Principe
 2 La reconnaissance et la validation des acquis permet d'obtenir une attestation de qualification.
 3 L'attestation de qualification peut avoir valeur de tout ou partie d'un diplôme officiel si les conditions pour son obtention sont réalisées.
 4 Le chèque annuel de formation prévu à l'article 9 de la loi peut être utilisé pour contribuer au financement de la procédure de reconnaissance et validation des acquis. Le coût de
-cette procédure est fixé, chaque année, par le département, sur proposition du centre de bilan de Genève.
+cette procédure est fixé, chaque année, par le département de l’instruction publique, de la culture et du sport (8), sur proposition du centre de bilan de Genève.
 Art. 12(3) Procédure de reconnaissance et de validation des acquis
 La procédure en vue de la reconnaissance et de la validation des acquis comporte les 5 étapes suivantes :
 a) le bilan de compétences: identification des compétences développées dans le cadre des activités personnelles et professionnelles;
@@ -318,8 +318,10 @@ Entrée en vigueur
 01.05.2009
 
 24.06.2009
+18.05.2010
 
 02.07.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 14/3
@@ -333,3 +335,4 @@ a. : 14, 15
 6. n.t. : 19/3;
 Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 7. n. : 21/2, (d. : 33 >> 35) 33, 34
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
