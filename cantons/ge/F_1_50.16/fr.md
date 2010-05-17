@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.16"
 title: "Règlement du quartier carcéral psychiatrique"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/172349/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31137"
 format: "pdf"
 ---
@@ -18,20 +18,20 @@ Tableau historique
 du 4 mai 1988
 (Entrée en vigueur : 12 mai 1988)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 37 et 43 du code pénal suisse, du 21 décembre 1937;
 vu l’article 3, chiffre 1, lettre d, du concordat sur l’exécution des peines et mesures concernant les adultes dans les cantons romands, du 2 septembre 1966;
 vu les articles 1 et 14 de la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
 vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 vu le règlement sur le régime intérieur de la prison et le statut des personnes incarcérées, du 30 septembre 1985;
-vu la loi sur le régime des personnes atteintes d’affections mentales et sur la surveillance des établissements psychiatriques, du 7 décembre 1979 (ci‑après : loi);
+vu la loi sur le régime des personnes atteintes d’affections mentales et sur la surveillance des établissements psychiatriques, du 7 décembre 1979 (ci‑après : la loi);
 vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Rattachement
 1 Le quartier carcéral psychiatrique est une section de la prison de Champ-Dollon. Il est un établissement psychiatrique au sens de la loi.
-2 Il est géré par l’institut universitaire de médecine légale. La surveillance est assurée par le département des institutions. (2)
+2 Il est géré par l’institut universitaire de médecine légale. La surveillance est assurée par le département de la sécurité, de la police et de l’environnement (3).
 Art. 2 But
 Le quartier carcéral psychiatrique dispense des traitements et des soins psychiatriques hospitaliers en milieu pénitentiaire à des malades qui sont détenus ou internés en application de
 l’article 43, chiffre 1, alinéa 2, du code pénal suisse.
@@ -70,7 +70,8 @@ Art. 9 Régime interne
 poursuivi.
 2 Les besoins de la sécurité doivent être assurés.
 3 Pour le surplus, les dispositions du règlement sur le régime intérieur de la prison, et le statut des personnes incarcérées, du 30 septembre 1985, sont applicables. Est en outre
-réservé le droit du malade de correspondre librement avec le chef du département de l’économie et de la santé(2) et avec le conseil de surveillance psychiatrique.
+réservé le droit du malade de correspondre librement avec le chef du département des affaires régionales, de l’économie et de la santé(3) et avec le conseil de surveillance
+psychiatrique.
 
 Chapitre V Inspection
 Art. 10 Contrôles et visites du conseil de surveillance psychiatrique
@@ -94,9 +95,9 @@ d’une admission sont remplies. Le conseil de surveillance psychiatrique doit �
 Chapitre VII Dispositions finales et transitoires
 
 Art. 14 Instructions complémentaires et ordres de service
-1 Le chef du département des institutions (2) et le médecin responsable du quartier carcéral psychiatrique édictent, sur la base du présent règlement, les instructions complémentaires
-nécessaires.
-2 Les ordres de service du médecin responsable sont transmis au chef du département des institutions (2), ainsi qu’à la prison.
+1 Le chef du département de la sécurité, de la police et de l’environnement (3) et le médecin responsable du quartier carcéral psychiatrique édictent, sur la base du présent règlement,
+les instructions complémentaires nécessaires.
+2 Les ordres de service du médecin responsable sont transmis au chef du département de la sécurité, de la police et de l’environnement (3), ainsi qu’à la prison.
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 12 mai 1988.
 
@@ -118,10 +119,13 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (1/2, 9/3, 14/1-2)
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 9, 14)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/3, 14/1, 14/2)
