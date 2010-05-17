@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.16"
 title: "Règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire"
 lang: "fr"
-version: "2009-05-28"
-source: "https://www.lexfind.ch/tolv/175725/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31449"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 30 août 2000
 (Entrée en vigueur : 7 septembre 2000)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, en particulier ses articles 45 à 48, et son ordonnance d'application du 19 novembre 2003, en particulier ses
 articles 44 à 52;(6)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février 1993, et son règlement concernant la reconnaissance des diplômes d’enseignement pour les
@@ -45,12 +45,12 @@ chevauchement d’activités et sous réserve du respect du cahier des charges d
 Art. 4 Formation dans deux disciplines
 1 La maîtresse ou le maître d’enseignement général ou technique, et d’enseignement spécial se forme en principe pour dispenser les cours dans deux disciplines. La formation dans
 chacune des disciplines est réalisée, en règle générale, simultanément.
-2 En cas de manque de possibilités d’enseignement, la formation pour l’une des deux disciplines peut être retardée par décision du département de l’instruction publique (ci-après :
-département) sur préavis des directions générales concernées.
+2 En cas de manque de possibilités d’enseignement, la formation pour l’une des deux disciplines peut être retardée par décision du département de l’instruction publique, de la culture
+et du sport(8) (ci-après : département) sur préavis des directions générales concernées.
 3 Les situations particulières sont réglées dans les dispositions internes de l’institut.
 Art. 5 Durée et phases de la formation
 1 La formation comprend deux phases dont chacune se déroule dans le cadre d’une année scolaire.
-2 La formation ne peut en principe excéder trois années. Des exceptions peuvent se justifier en cas de maternité ou en cas de force majeure.
+2 La formation ne peut en principe excéder 3 années. Des exceptions peuvent se justifier en cas de maternité ou en cas de force majeure.
 3 Un complément de formation, afférent à l’enseignement d’une nouvelle discipline, s’inscrit en principe dans le cadre d’une année supplémentaire de formation.
 4 Selon les compétences attestées, la durée de la formation peut être écourtée ou allégée.
 Art. 6 Formation aux niveaux secondaires I et II
@@ -96,8 +96,8 @@ Art. 10 Domaines de formation
 – analyse des pratiques et travail de fin de formation;
 – conduite de la carrière professionnelle et plan de formation continue;
 – stage hors école secondaire.
-2 L’institut publie et met régulièrement à jour le contenu précis des modules, ainsi que leur répartition dans les phases I et II de la formation.
 
+2 L’institut publie et met régulièrement à jour le contenu précis des modules, ainsi que leur répartition dans les phases I et II de la formation.
 Art. 11 Reconnaissance des acquis
 1 La formation personnalisée et différenciée de chaque maîtresse ou maître en formation tient compte, le cas échéant, de son expérience professionnelle et personnelle.
 2 Il incombe à la maîtresse ou au maître en formation de solliciter la reconnaissance de ses acquis en conformité avec la procédure mise en place par l’institut.
@@ -184,8 +184,8 @@ des hautes écoles, du 12 juin 2002.(5) Ces insuffisances et/ou inadéquations s
 puis aux autorités de décision et le cas échéant aux autorités de recours. Des directives internes, élaborées d'entente avec les directions générales concernées, et après consultation
 des associations professionnelles dans le cadre du conseil de l'institut, précisent cette procédure.
 Art. 20 Mise en œuvre de la formation
-La direction de l’institut établit les dispositions internes nécessaires à la mise en oeuvre de la formation, en particulier :
 
+La direction de l’institut établit les dispositions internes nécessaires à la mise en oeuvre de la formation, en particulier :
 a) la charte de formation visée à l’article 12, alinéa 3;
 b) les unités de formation obligatoires, à options et facultatives proposées;
 c) les règles relatives à la rédaction de tous les écrits d'évaluation formative et sommative, et à la diffusion de ces derniers d'entente avec les directions générales du cycle
@@ -276,8 +276,8 @@ Art. 27 Statut
 Art. 28 Mandat
 L’institut a pour mandat :
 a) d’organiser et conduire la formation des maîtresses et maîtres de l’enseignement secondaire menant au certificat d’aptitudes à l’enseignement secondaire et au certificat de
-formation pédagogique, selon l’article 1 du présent règlement;
 
+formation pédagogique, selon l’article 1 du présent règlement;
 b) sur mandat spécifique, d’organiser et conduire tout ou partie de la formation en emploi des maîtresses et maîtres de l’enseignement tertiaire ne relevant pas de l’université, et
 d’assurer, le cas échéant, la certification y relative;
 c) d’organiser les éléments de formation professionnelle indispensables pour d’autres catégories d’enseignantes et d’enseignants tels que suppléantes et suppléants, et chargées
@@ -367,15 +367,14 @@ elle.
 3 Le directeur ou la directrice de l'établissement scolaire de rattachement fait parvenir à l'institut de formation des maîtres et maîtresses de l'enseignement secondaire, à l'intention de
 l'université, pour le 15 mai 2009, respectivement pour le 15 mai 2010 au plus tard, un rapport contenant ses observations factuelles pertinentes sur les prestations de la maîtresse ou
 du maître en formation, selon la forme et les critères définis par l'université.
-Coordination entre l'Université de Genève et le département de l'instruction publique
-
+Coordination entre l'Université de Genève et le département de l'instruction publique, de la culture et du sport (8)
 4 La direction de l'institut de formation des maîtres et maîtresses de l'enseignement secondaire est responsable, d'entente avec les directions générales concernées, de la coordination
 entre l'Université de Genève et les établissements scolaires du cycle d'orientation et de l'enseignement postobligatoire.
 Art. 38(6) Disposition transitoire – Fin définitive de la formation en emploi
+
 Principe
 
 1 L'élimination de la formation professionnelle en emploi ou l'échec définitif aux diplômes décernés par l'université entraîne la fin définitive de la formation en emploi et la fin des
-
 rapports de service. (7)
 Procédure
 
@@ -420,8 +419,10 @@ l'enseignement secondaire
 01.09.2008
 
 20.05.2009
+18.05.2010
 
 28.05.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 4°cons.
@@ -433,3 +434,4 @@ Modifications :
 n.t. : 1°cons., 3°cons., 1, 2, 15A/2b, 18, 19/1b, 21/1b, 22;
 a. : 6/2, 7, chap. V du titre III
 7. n.t. : 37, 38/1, 38/2; a. : 34/2
+8. n.t. : rectification selon 7C/1, B 2 05 (4/2, 37/4)
