@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2010-02-16"
-source: "https://www.lexfind.ch/tolv/174581/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -1028,7 +1028,9 @@ Les expositions, kermesses et manifestations similaires publiques ou privées pr
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
 – loi fédérale sur le commerce itinérant, du 23 mars 2001, et l'ordonnance fédérale sur le commerce
 itinérant, du 4 septembre 2002;
-– lois et règlements d’application du département de l'économie et de la santé;
+– lois et règlements d’application du département des affaires régionales, de l'économie et de la
+santé(18);
+
 – prescriptions de la Ville de Genève et des communes en ce qui concerne l’empiètement sur le domaine
 public;
 – loi sur les constructions et installations diverses, du 14 avril 1988;
@@ -1060,7 +1062,6 @@ dégagement et de signalisation sont du ressort de cet office, sous réserve du 
 d’autorisation de construire.(17)
 
 Il en est de même pour les diverses installations de cuisson et de chauffage à gaz.
-
 6.4. Installation électrique
 Compétence : Services industriels de Genève (SIG).
 Toute installation électrique, même temporaire, doit être effectuée par un installateur électricien
@@ -1137,8 +1138,8 @@ incendie (AEAI).(7)
 7.2. Définition
 Hormis les villas, toute construction au sens de l’article 96 susmentionné doit être facilement accessible aux
 engins du service du feu.
-7.3. Appartements et locaux traversants ou non traversants
 
+7.3. Appartements et locaux traversants ou non traversants
 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du
 service du feu d’atteindre, par les façades, chaque cellule de la construction.
 7.4. Voies d’accès
@@ -1276,9 +1277,9 @@ sur décision du DJPS
 
 26.04.2007
 
-14. n.t. : rectification selon 7C/1, B 2 05 (30A/1, 30A/2, 30A/3, directives 1.2., 1.3., 1.4.,
-2.3., 2.7., 2.8., 2.11., 2.12., 3.4., 3.6., 3.10., 3.13., 3.14., 3.22., 3.23., 4.2., 4.3., 4.4., 4.8.,
-5.8., 5.11., 6.1., 7.5.)
+14. n.t. : rectification selon 7C/1, B 2 05 (30A/1, 30A/2, 30A/3, directives 1.2, 1.3, 1.4, 2.3,
+2.7, 2.8, 2.11, 2.12, 3.4, 3.6, 3.10, 3.13, 3.14, 3.22, 3.23, 4.2, 4.3, 4.4, 4.8, 5.8, 5.11, 6.1,
+7.5)
 
 11.11.2008
 
@@ -1318,3 +1319,9 @@ sur décision du DIM
 16.02.2010
 
 16.02.2010
+
+18. n.t. : rectification selon 7C/1, B 2 05 (directive 6.1)
+
+18.05.2010
+
+18.05.2010
