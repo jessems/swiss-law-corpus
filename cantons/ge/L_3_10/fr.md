@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10"
 title: "Loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/178424/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31704"
 format: "pdf"
 ---
@@ -55,12 +55,12 @@ Art. 4 Principes
 1 Aucune gravière ne peut être ouverte en dehors des périmètres fixés par le plan directeur.
 2 Le plan directeur fait partie du schéma directeur cantonal, au sens de l’article 7 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 3 Il comporte l’inventaire des territoires déjà exploités, en cours d’exploitation, ainsi que des zones exploitables et des zones d’attente, dans le respect des objectifs définis à l’article 2,
-alinéa 2 de la présente loi.
+alinéa 2, de la présente loi.
 4 A titre exceptionnel, et en dérogation à l’alinéa 1 ci-dessus, une gravière peut néanmoins être étendue au-delà des limites prévues par le plan directeur, à la condition, notamment,
 qu’il n’en résulte pas d’inconvénient grave pour le voisinage et que les propriétaires touchés, les occupants des maisons d’habitation concernées et la commune du lieu de situation
 aient manifesté leur accord écrit et de façon unanime.
 Art. 5 Procédure d’adoption
-1 Le plan directeur des gravières est élaboré par le département du territoire (2) (ci-après : le département).
+1 Le plan directeur des gravières est élaboré par le département chargé de l’environnement (5) (ci-après : département).
 2 Il est soumis à une enquête publique de 60 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans les communes concernées.
 3 Pendant la durée de l’enquête publique, toute personne intéressée peut prendre connaissance du projet de plan à la mairie ou au département et adresser à ce dernier ses
 observations.
@@ -68,16 +68,16 @@ observations.
 examine alors si des modifications doivent être apportées au projet pour tenir compte du préavis de la commune et des observations recueillies.
 5 Le département soumet alors le projet de plan directeur des gravières et le dossier des observations au Conseil d’Etat qui adopte le plan en y apportant le cas échéant des
 modifications. L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle.
-6 Le plan fait l’objet de révisions périodiques, en principe tous les dix ans.
+6 Le plan fait l’objet de révisions périodiques, en principe tous les 10 ans.
 7 Les révisions du plan directeur des gravières sont soumises à la même procédure.
 8 Si le département estime qu’il n’y a pas lieu de réviser le plan, il en informe le Conseil d’Etat, lequel fait rapport au Grand Conseil.
 
 Section 2 Plans d’extraction
 Art. 6 Nature
-1 Les plans d’extraction sont des plans d’affectation adoptés par le Conseil d’Etat, conformément à l’article 15, alinéa 2 de la loi d’application de la loi fédérale sur l’aménagement du
+1 Les plans d’extraction sont des plans d’affectation adoptés par le Conseil d’Etat, conformément à l’article 15, alinéa 2, de la loi d’application de la loi fédérale sur l’aménagement du
 territoire, du 4 juin 1987, et selon la procédure prévue à l’article 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
-2 Ces plans définissent les zones de gravières, au sens de l’article 20, alinéa 4 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
-3 Lorsque les conditions posées par l’article 4, alinéas 1 et 4 ne sont pas réalisées, rendant impossible la poursuite de la procédure, le département le constate par une décision.
+2 Ces plans définissent les zones de gravières, au sens de l’article 20, alinéa 4, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
+3 Lorsque les conditions posées par l’article 4, alinéas 1 et 4, ne sont pas réalisées, rendant impossible la poursuite de la procédure, le département le constate par une décision.
 4 Le plan est élaboré par le département, qui se charge également de sa procédure d’adoption, à la suite du dépôt d’une requête ou d’un projet de plan d’extraction déposé par des
 propriétaires.
 5 Si le plan d’extraction est présenté par des propriétaires, le département s’assure de sa conformité avec les exigences de l’article 7, cas échéant, il procède lui-même ou demande
@@ -346,14 +346,17 @@ Entrée en vigueur
 28.02.2006
 17.11.2006
 18.09.2008
+18.05.2010
 
 01.01.2005
 28.02.2006
 27.01.2007
 01.01.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 20, 42/3
 2. n.t. : rectification selon 7C/1, B 2 05 (5)
 3. n.t. : 30/5; a. : 30/2-3
 4. n.t. : 12/2, 35 (note), 35/1
+5. n.t. : rectification selon 7C/1, B 2 05 (5/1)
