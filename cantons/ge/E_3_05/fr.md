@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 05"
 title: "Loi de procédure civile"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/169497/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30859"
 format: "pdf"
 ---
@@ -87,8 +87,8 @@ c) pour les sociétés inscrites au registre du commerce, à l’un de leurs rep
 d) pour toute autre personne morale, au président ou, à son défaut, au gérant ou à un membre de la direction; il en est de même pour une masse en faillite ou en liquidation;
 e) pour une indivision, à tous les indivis; en cas d’indivision contractuelle (art. 336 et suivants du code civil), au chef ou au gérant de l’indivision s’il en a été désigné un et s’il est
 inscrit au registre du commerce;
-
 f) pour une personne qui doit être pourvue d’un tuteur, à ce tuteur; d’un curateur, à ce curateur pour les actes soumis à sa curatelle; à défaut de tuteur ou de curateur, au président
+
 de l’autorité tutélaire. La signification n’en doit pas moins être faite aussi à la personne elle-même, à moins qu’elle ne soit mineure.
 2 Lorsque les personnes auxquelles la signification doit être faite ne sont pas personnellement atteintes, la copie est remise à un fonctionnaire ou à un employé.
 Art. 20 Interdiction de signifier
@@ -166,8 +166,8 @@ a) si la partie qui oppose la nullité a laissé sciemment procéder sur cet act
 b) si, la loi ayant limité le délai de la demande en nullité, ce délai est expiré.
 Art. 38 Effet de l’annulation
 Une procédure ne peut être annulée qu’à partir de l’acte qui a donné lieu à la nullité.
-
 Art. 39 Réparation
+
 Lorsqu’un acte de procédure contient une contravention qui n’entraîne pas nullité, il est réparé par un acte postérieur, si la partie le requiert et y a intérêt.
 
 Chapitre V Contraventions de procédure
@@ -248,8 +248,8 @@ Chapitre II Procédure devant la Chambre de conciliation
 Art. 58 Dépôt de la demande
 1 Le dépôt de l’assignation ou de la requête en homologation d’une convention de médiation, au greffe du Tribunal de première instance, constitue l’introduction de la demande et lie
 l’instance, sous réserve de l’article 64, alinéa 3.(27)
-
 2 Le greffe enregistre cette demande sur un registre ad hoc, appose la mention du jour de la réception sur l’assignation et convoque les parties.
+
 3 L’assignation est déposée avec autant de copies qu’il y a de parties défenderesses. Toutes pièces utiles doivent être jointes.
 Art. 59 Citation
 1 Le greffier cite par écrit les parties dans les 3 jours à comparaître dans un délai de 10 jours francs et de 15 jours au plus et adresse en même temps à la partie défenderesse une
@@ -327,8 +327,8 @@ canton en matière civile peuvent, en tout état de cause, proposer aux parties 
 qualifié, indépendant, neutre et impartial.
 Art. 71B(27) Compétences
 1 Le médiateur n'intervient pas dans la procédure civile.
-
 2 Le juge n'intervient pas dans le processus de médiation.
+
 3 Le juge et le médiateur facilitent aux parties le passage de la procédure civile au processus de médiation, et inversement.
 Art. 71C(27) Information
 1 Le juge donne aux parties, en présence de leur éventuel conseil, les informations nécessaires sur la médiation et son coût. Il leur remet le tableau des médiateurs et des institutions
@@ -484,8 +484,8 @@ maladie ou d’autre circonstance de force majeure, peut ordonner la réouvertur
 2 Toutefois, si la partie comparaît à l’audience de plaidoirie sans produire les justifications prévues ci-dessus, le juge n’admet la réouverture de l’instruction qu’en la condamnant aux
 dépens de l’incident et, s’il y a lieu, aux peines prévues contre les parties.
 3 Le juge, dans les cas prévus par le présent article, n’ajourne pas son jugement si la cause est suffisamment instruite.
-
 Art. 96 Jugement contradictoire
+
 1 Si la partie ne se présente pas à l’audience de plaidoirie, le jugement rendu n’en est pas moins considéré comme contradictoire.
 2 Il en est de même dans le cas prévu par l’article 138, alinéa 2.
 
@@ -562,8 +562,8 @@ f) le décès, la démission, la radiation, la suspension ou la destitution de l
 Art. 114 Constatation
 La suspension est constatée par un jugement.
 Art. 115 Effets
-
 1 Dès la suspension de la cause, les délais sont suspendus et aucun acte d’instruction ne peut être accompli.
+
 2 Les procédés postérieurs à la cause de suspension sont nuls.
 3 Toutefois, si l’une des causes de suspension prévue à l’article 113, lettres b à f, survient après les plaidoiries ou le dépôt des conclusions et que la cause est en état d’être jugée au
 fond, le jugement doit néanmoins être prononcé.
@@ -638,9 +638,9 @@ Art. 133 Contenu
 Art. 134 (26) Communication
 Dans les cas visés à l'article précédent, les conclusions et les pièces doivent être communiquées conformément à l'article 128, cinq jours au moins avant la date fixée pour la plaidoirie.
 Ce délai peut être abrégé d'accord entre les parties.
-
 Art. 135 (26) Non-comparution à l'audience de plaidoirie
 La partie qui ne se présente pas à l'audience de plaidoirie est présumée persister dans les termes de ses dernières conclusions.
+
 Art. 136 Contenu de la plaidoirie
 1 La plaidoirie comprend :
 a) demande et réplique de la part du demandeur;
@@ -717,7 +717,6 @@ Art. 151 Expéditions exécutoires
 3 Le greffier fait mention de la partie à qui elle est délivrée, tant sur l’expédition que sur la minute du jugement.
 Art. 152 Nouvelle expédition
 1 Une nouvelle expédition exécutoire n’est délivrée à la même partie qu’en vertu d’une ordonnance rendue par le président, les parties présentes ou dûment appelées.
-
 2 L’ordonnance du président reste annexée à la minute du jugement.
 3 Mention est faite à la suite de la nouvelle expédition, ainsi que de la somme qui reste due, si le jugement est acquitté en partie.
 
@@ -801,9 +800,9 @@ jugement ou sur quelques chefs.
 Art. 172 Objet
 Le tribunal, par le même jugement ou par un jugement séparé, suivant la nature de l’affaire, statue sur le fond même de la contestation qui a été l’objet du jugement rétracté.
 Art. 173 Contradiction de jugements
-
 Le tribunal, en admettant la demande en révision à raison de contrariété de deux jugements, rétracte le dernier rendu et ordonne l’exécution du premier.
 Art. 174 Mention sur la minute
+
 Le greffier fait mention du jugement d’interprétation ou de révision en marge de la minute du jugement primitif.
 Art. 175 Irrecevabilité d’une nouvelle demande
 La demande en interprétation et celle en révision ne sont jamais recevables :
@@ -888,6 +887,7 @@ Faits contestés
 
 1 Le juge, en statuant sur les conclusions des parties relatives aux mesures probatoires, retient les faits qu’il considère comme constants, soit à raison des déclarations des parties, soit
 en vertu d’une présomption légale.
+
 2 Les procédures probatoires portent seulement sur les faits contestés, à moins que la loi ne prescrive au juge de constater lui-même la réalité des faits dont son jugement dépend.
 Art. 193 Refus
 1 Le juge peut, s’il a des éléments d’appréciation suffisants, écarter aussi les demandes relatives à des mesures probatoires dont l’exécution nécessite des délais trop étendus.
@@ -962,6 +962,7 @@ Art. 211 Refus de répondre ou absence
 Si la partie refuse de répondre ou si, sans justifier d’aucun empêchement légitime, elle ne comparaît pas en personne, le juge peut tenir contre elle les faits pour avérés.
 
 Section 2(9) Exception au mode ordinaire de procéder
+
 Art. 212 En cas de maladie ou d’infirmité
 Si une partie allègue une maladie ou infirmité grave qui l’empêche de comparaître, le juge peut se transporter, avec le greffier, pour l’entendre dans sa demeure, en présence de l’autre
 partie ou hors de sa présence, suivant les circonstances.
@@ -1042,6 +1043,7 @@ Les parties sont admises à articuler, soit à l’audience d’enquête, soit d
 ont été recueillis et le juge doit les apprécier.
 
 Section 3 Audition des témoins
+
 Art. 229 Ordre
 Les témoins sont, successivement, introduits et entendus séparément dans l’ordre réglé par celui qui les produit, en commençant par ceux du demandeur ou de la partie qui soutient les
 faits.
@@ -1118,8 +1120,8 @@ Art. 248 Exécution et avance des frais
 1 L’envoi de la commission rogatoire est fait par les soins du greffe.
 2 En statuant sur la commission rogatoire, le juge impartit à la partie qui l’a demandée un délai pour faire l’avance des frais.
 3 Si l’avance n’est pas faite dans ce délai, l’ordonnance de la commission rogatoire est nulle et non avenue et l’enquête est close si l’audition d’autres témoins n’a pas été réservée. Si,
-
 dans les 5 jours suivants, l’autre partie a fait l’avance des frais, l’ordonnance est exécutée.
+
 Art. 249 Requête d’une juridiction hors du canton
 1 Les commissions rogatoires décernées aux tribunaux genevois sont exécutées par le Tribunal de première instance qui délègue à cet effet l’un de ses juges, à moins que la
 commission rogatoire ne spécifie que l’exécution en est demandée à une autre juridiction.
@@ -1984,7 +1986,7 @@ d'assistance, du 7 avril 2006.
 Art. 420 (29) Recours
 La procédure de recours est décrite à l'article 19 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
 Art. 421 Exécution des décisions
-1 L’exécution des décisions est assurée par le département des institutions. (28)
+1 L’exécution des décisions est assurée par le département de la sécurité, de la police et de l’environnement (32).
 2 En cas de nécessité, le Tribunal tutélaire (12) peut requérir l’assistance de la force publique.
 Art. 422 Examen périodique
 Le Tribunal tutélaire(12) examine périodiquement le cas des personnes placées, au besoin en recourant aux services des institutions médico-sociales.
@@ -2537,3 +2539,5 @@ n.t. : 56/1, 58/1, 69
 n.t. : 23, 30/2, 61/1, 68/c, 82/2, 131, 176/3, 225/2, chap. IV du titre XVI, 361/2, 361/4, 363/4, chap. VA du titre XVI, 368B/3, chap. VII du titre XVI, 379/1, 379/2, 380/2, 380A/1,
 381, 382/1, 383/2, 387, 387B/3, 387C/2b 5°, 388, 389, 389A, 390/1, 392/1, 393/1, 393/2, 393/4, 394/1, 396, 397, section 5 du chap. VII du titre XVI, 397A, 405/2, 430/1, 430/2,
 482/a, 483/1b, 491, 496/a
+32. n.t. : rectification selon 7C/1, B 2 05 (421/1)
+18.05.2010 18.05.2010
