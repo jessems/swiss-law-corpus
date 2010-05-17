@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement d’application de l’ordonnance fédérale relative à l’étude de l’impact sur l’environnement"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177604/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ Tableau historique
 du 11 avril 2001 (a)
 (Entrée en vigueur : 21 avril 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : LPE);
 vu l’ordonnance fédérale relative à l’étude de l’impact sur l’environnement, du 19 octobre 1988 (ci-après : OEIE);
-vu la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997 (ci-après : LALPE);
-vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (ci-après : LALAT);
+vu la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997 (ci-après : LaLPE);
+vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (ci-après : LaLAT);
 vu la loi sur les constructions et les installations diverses, du 14 avril 1988 (ci-après : LCI),
 arrête :
 
@@ -61,7 +61,7 @@ de l’annexe de l’OEIE.
 3 La notion de rapport d’impact de droit cantonal visé à l’article 108A, alinéa 2, LCI, demeure réservée.
 Art. 5 Etude de l’impact sur l’environnement par étapes
 1 Lorsqu’une installation soumise à étude de l’impact sur l’environnement au sens de l’annexe du présent règlement est prévue par un plan localisé de quartier ou un autre plan
-d’affectation spécial au sens de l’article 13, LALAT, l’étude de l’impact sur l’environnement est mise en oeuvre dès l’élaboration du plan.
+d’affectation spécial au sens de l’article 13, LaLAT, l’étude de l’impact sur l’environnement est mise en oeuvre dès l’élaboration du plan.
 2 Dans les cas où l’étude de l’impact sur l’environnement doit être effectuée par étapes, le rapport relatif à la première étape de l’étude de l’impact sur l’environnement indique l’état des
 investigations qui résulte du degré de précision du projet à ce stade; les données et informations pertinentes résultant du projet définitif de l’installation sont traitées dans le cadre d’une
 deuxième étape.
@@ -69,7 +69,7 @@ Art. 6 Demande préalable
 Lorsqu’un projet soumis à étude de l’impact sur l’environnement fait l’objet d’une procédure de demande préalable au sens de l’article 5, LCI, les dispositions des articles 5 et 12 du
 présent règlement s’appliquent par analogie.
 Art. 7 Consultation du comité interdépartemental de coordination
-L’autorité ou le requérant peuvent consulter le comité interdépartemental de coordination (art. 5, LALPE) sur la procédure à suivre, en particulier pour ce qui a trait à la possibilité de
+L’autorité ou le requérant peuvent consulter le comité interdépartemental de coordination (art. 5, LaLPE) sur la procédure à suivre, en particulier pour ce qui a trait à la possibilité de
 fixer une étude de l’impact sur l’environnement par étapes.
 
 Chapitre II Autorités
@@ -113,7 +113,7 @@ des expertises aux frais du requérant.
 Répartition des frais
 
 5 L’autorité compétente peut assurer le paiement des coûts liés à l’élaboration d’un rapport d’impact dans le cadre d’un plan localisé de quartier ou un autre plan d’affectation spécial,
-au sens de l’article 13, LALAT, par le biais de la taxe d’équipement.
+au sens de l’article 13, LaLAT, par le biais de la taxe d’équipement.
 Art. 13 Contenu du rapport d’impact
 Droit fédéral
 
@@ -209,15 +209,17 @@ construire(4) (2 e étape)
 
 autorisations de
 construire(4) (2 e étape)
+
 11.4 Parcs de stationnement (terrain ou bâtiment) pour plus Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones
 de 300 voitures.
 de développement, art. 3, loi sur l’extension des voies de communications) puis
 autorisation de construire, soit demande préalable puis demande définitive en autorisation
 de construire (art. 5 et 3 LCI)
 
-Conseil d'Etat, DT, direction
-générale de l’aménagement
-du territoire(4) (1 re étape),
+Conseil d'Etat, DCTI(5),
+direction générale de
+l’aménagement du
+territoire (4) (1 re étape),
 DCTI, office des
 autorisations de
 construire(4) (2 e étape), ou
@@ -239,12 +241,10 @@ décisive
 
 Autorité compétente
 
-12.1 Nouvelles lignes de chemin de fer (art. 4 LF sur les Chemins de fer fédéraux, du 20 mars 1998, et art. 5 et 6,
+12.1 Nouvelles lignes de chemin de fer (art. 4 LF sur les Chemins de fer fédéraux, du 20 mars 1998, et art. 5 et 6, Fédérale
 LF sur les chemins de fer, du 20 décembre 1957)
 
-Fédérale
-
-Contact avec l’autorité fédérale : DT, direction
+Contact avec l’autorité fédérale : DIM (5), direction
 générale de la mobilité(4)
 
 12.2 Autres installations destinées exclusivement ou essentiellement au trafic ferroviaire (y compris extension de
@@ -254,13 +254,15 @@ II. Lorsqu’elles sont assimilables à l’un des types d’installation mentio
 
 Fédérale
 
-Contact avec l’autorité fédérale : DT, direction
+Contact avec l’autorité fédérale : DIM (5), direction
 générale de la mobilité(4)
 
-12.3 Voies de raccordement (art. 2 LF sur les voies de raccordement ferroviaire, du 5 octobre 1990) lorsque le devis Fédérale
-excède 40 millions (sauf installations de sécurité)
+12.3 Voies de raccordement (art. 2 LF sur les voies de raccordement ferroviaire, du 5 octobre 1990) lorsque le
+devis excède 40 millions (sauf installations de sécurité)
 
-Contact avec l’autorité fédérale : DT, direction
+Fédérale
+
+Contact avec l’autorité fédérale : DIM (5), direction
 générale de la mobilité(4)
 
 13
@@ -369,17 +371,15 @@ que centrales à pompage-turbinage d’une puissance à 3
 MW
 
 Procédure en deux étapes : concession (art. 31, loi sur les
+Conseil d'Etat, DIM(5), direction générale de l'eau (4),
 eaux, art. 16, loi sur le domaine public), puis autorisation de
-construire
-
-Conseil d'Etat, DT, direction générale de l'eau (4),
 puis DCTI, office des autorisations de construire(4)
+construire
+(2e étape)
 
-21.4 Installation géothermique (y compris celles qui exploitent la
+21.4 Installation géothermique (y compris celles qui exploitent la Permission (art. 46, loi sur les eaux)
 chaleur des eaux souterraines) d’une puissance supérieure
 à 5 MW
-
-Permission (art. 46, loi sur les eaux)
 
 Conseil d’Etat
 
@@ -401,7 +401,7 @@ naturel ou du charbon
 
 Concession (art. 3, loi sur les mines)
 
-Conseil d’Etat, DT, service de géologie, sols et
+Conseil d’Etat, DSPE(5), service de géologie, sols et
 déchets(3)
 
 22
@@ -411,8 +411,6 @@ Transport et stockage d’énergie
 N°
 
 Type d’installation
-
-(2e étape)
 
 Procédure
 décisive
@@ -451,32 +449,28 @@ N°
 
 Type d’installation
 
-30.1 Ouvrages de régularisation du niveau ou de l’écoulement des eaux
-de lacs naturels d’une superficie moyenne supérieure à 0,5 km2 , et
-prescriptions relatives au fonctionnement
-
 Procédure décisive
 
 Autorité
 compétente
 
-Concession (art. 13, Acte intercantonal concernant la correction et la régularisation de
-l’écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais,
+30.1 Ouvrages de régularisation du niveau ou de l’écoulement des eaux Concession (art. 13, Acte intercantonal concernant la correction et la régularisation de
+de lacs naturels d’une superficie moyenne supérieure à 0,5 km2 , et l’écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais,
 art. 4, règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman
+prescriptions relatives au fonctionnement
 à Genève)
 
 Conseil d'Etat
-(DT, direction
-générale de
-l'eau(4))
+(DIM (5),
 
 30.2 Mesures d’aménagement hydraulique, telles que : endiguements,
-Approbation (art. 14, loi sur les eaux)
 corrections, construction d’installations de rétention des matériaux
-charriés ou des crues, lorsque le devis excède 15 millions de francs
+charriés ou des crues, lorsque le devis excède 15 millions de
+francs
 
-DCTI, office
-des
+Approbation (art. 14, loi sur les eaux)
+
+DCTI, office des
 autorisations de
 construire(4)
 
@@ -484,8 +478,7 @@ construire(4)
 
 Autorisation (art. 28, lettre c, loi sur les eaux)
 
-DCTI, office
-des
+DCTI, office des
 autorisations de
 construire(4)
 
@@ -495,10 +488,13 @@ Permission (art. 49, loi sur les eaux)
 
 Conseil d’Etat
 
+direction
+générale de
+l'eau(4))
+
 d’autres matériaux de lacs, de cours d’eau ou de nappes d’eau
 souterraines (sauf extraction ponctuelle pour des raisons de
 prévention des crues)
-
 4 ELIMINATION DE DECHETS
 40
 
@@ -527,32 +523,28 @@ fédérale : Conseil d’Etat
 Autorisation d’exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
 40.4 Décharges contrôlées pour matériaux inertes d’un volume de plus de 500 000 m 3
 
 Plan d’extraction (art. 6, loi sur les gravières) ou
 subsidiairement autorisation d’exploiter une gravière
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
 40.5 Décharges contrôlées bioactives
 
 Autorisation d’exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
 40.6 Décharges contrôlées pour résidus stabilisés
 
 Autorisation d’exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
 40.7 Installations destinées au tri, au traitement, au recyclage ou à l’incinération de déchets,
 d’une capacité supérieure à 1000 t par an
@@ -560,8 +552,7 @@ d’une capacité supérieure à 1000 t par an
 Autorisation d’exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
 40.8 Entrepôts provisoires pour plus de 1000 t de déchets spéciaux sous forme liquide ou
 plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
@@ -569,17 +560,25 @@ plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
 Autorisation d’exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DT, service de géologie,
-sols et déchets (3)
+DSPE(5), service de
 
-40.1 Entrepôts destinés au stockage définitif de déchets radioactifs
+40.9 Installations d’épuration des eaux usées d’une capacité supérieure à 20 000
+équivalents-habitants
 
-40.9 Installations d’épuration des eaux usées d’une capacité supérieure à 20 000 équivalents- Autorisation de construire
-habitants
+Autorisation de construire
 
 DCTI, office des
 autorisations de
 construire(4)
+
+40.1 Entrepôts destinés au stockage définitif de déchets radioactifs
+
+géologie, sols et déchets(3)
+géologie, sols et déchets(3)
+géologie, sols et déchets(3)
+géologie, sols et déchets(3)
+géologie, sols et déchets(3)
+géologie, sols et déchets(3)
 
 5 CONSTRUCTIONS ET INSTALLATIONS MILITAIRES
 50
@@ -650,18 +649,17 @@ Autorité compétente
 Fédérale
 
 Contact avec l’autorité fédérale :
-DT, direction générale de la
-mobilité(4)
+DIM(5), direction générale de la
 
 60.2 Pistes pour véhicules motorisés destinées à des
 manifestations sportives
 
-Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones de DT, direction générale de
-développement, art. 3, loi sur l’extension des voies de communications), puis autorisation l’aménagement du territoire(4)
-de construire
-(1re étape),
-DCTI, office des autorisations de
-construire(4) (2 e étape)
+Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones
+de développement, art. 3, loi sur l’extension des voies de communications), puis
+autorisation de construire
+
+DCTI(5), direction générale de
+l’aménagement du territoire(4)
 
 60.3 Pistes skiables
 
@@ -679,12 +677,26 @@ enneigée est supérieure à 5 ha
 60.5 Stade comprenant des tribunes fixes pour plus de
 20 000 spectateurs
 
-Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones de DT, direction générale de
-développement, art. 3, loi sur l’extension des voies de communications), puis autorisation l’aménagement du territoire(4)
-de construire
-(1re étape),
+Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones
+de développement, art. 3, loi sur l’extension des voies de communications), puis
+autorisation de construire
+
+DCTI(5), direction générale de
+l’aménagement du territoire(4)
+
+Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones
+de développement, art. 3, loi sur l’extension des voies de communications), puis
+autorisation de construire
+
+DCTI(5), direction générale de
+l’aménagement du territoire(4)
+
+Autorisation de construire
+
 DCTI, office des autorisations de
-construire(4) (2 e étape)
+construire(4)
+
+mobilité(4)
 
 60.6 Parcs d’attractions d’une superficie supérieure à
 75 000 m 2 ou d’une capacité de plus de 4000
@@ -692,16 +704,17 @@ visiteurs par jour
 
 60.7 Terrain de golf de neuf trous et plus
 
-Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les zones de DT, direction générale de
-développement, art. 3, loi sur l’extension des voies de communications), puis autorisation l’aménagement du territoire(4)
-de construire
 (1re étape),
 DCTI, office des autorisations de
 construire(4) (2 e étape)
-Autorisation de construire
 
+(1re étape),
 DCTI, office des autorisations de
-construire(4)
+construire(4) (2 e étape)
+
+(1re étape),
+DCTI, office des autorisations de
+construire(4) (2 e étape)
 
 7 INDUSTRIE
 70
@@ -826,29 +839,32 @@ Procédure décisive
 Autorité
 compétente
 
-Approbation (loi sur les améliorations foncières)
+80.1 Améliorations foncières générales, c’est-à-dire remaniements parcellaires touchant plus de Approbation (loi sur les améliorations foncières)
+400 ha de terrain, ou accompagnés de mesures techniques à des fins agricoles, telles
+l’irrigation ou le drainage de terres agricoles d’une superficie supérieure à 20 ha, ou
+accompagnées de modifications de terrain supérieures à 5 ha, ainsi que projets généraux
+de desserte agricole concernant une zone supérieure à 400 ha
 
 Conseil d’Etat
-(DT, direction
-générale de
-l’agriculture(4))
+(DIM (5), direction
 
 80.2 Projets généraux de remaniement parcellaire forestier et projets généraux de desserte
+forestière concernant une zone supérieure à 400 ha (selon le périmètre délimité dans
+l’étude préliminaire)
+
 Approbation (loi sur les améliorations foncières)
-forestière concernant une zone supérieure à 400 ha (selon le périmètre délimité dans l’étude
-préliminaire)
 
 Conseil d’Etat
-(DT, direction
-générale de
-l’agriculture(4))
+(DIM (5), direction
 
-80.3 Gravières, sablières, carrières et autres exploitations d’extraction de matériaux non utilisés à Plan d’extraction (art. 6, loi sur les gravières et exploitations
+80.3 Gravières, sablières, carrières et autres exploitations d’extraction de matériaux non utilisés
+à des productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m3
+
+Plan d’extraction (art. 6, loi sur les gravières et exploitations
 assimilées)
-des productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m 3
 
-DT, service de
-géologie, sols et
+DSPE(5), service
+de géologie, sols et
 déchets(3)
 
 80.4 Installations destinées à l’élevage d’animaux de rente, comprenant plus de :
@@ -866,26 +882,21 @@ DCTI, office des
 autorisations de
 construire(4)
 
+générale de
+l’agriculture(4))
+
+générale de
+l’agriculture(4))
+
 80.5 Centres commerciaux d’une surface de vente supérieure à 5000 m 2
 
-Procédure en deux étapes : soit plan localisé de quartier (art. 3,
+Procédure en deux étapes : soit plan localisé de quartier (art. 3, Conseil d'Etat,
 loi générale sur les zones de développement, art. 3, loi sur
-l’extension des voies de communications) puis autorisation de
-construire, soit demande préalable puis demande définitive en
+DCTI(5), direction
+l’extension des voies de communications) puis autorisation de générale de
+construire, soit demande préalable puis demande définitive en l’aménagement du
 autorisation de construire (art. 5 et 3 LCI)
-
-Conseil d'Etat,
-DT, direction
-générale de
-l’aménagement du
 territoire (4)
-
-80.1 Améliorations foncières générales, c’est-à-dire remaniements parcellaires touchant plus de
-400 ha de terrain, ou accompagnés de mesures techniques à des fins agricoles, telles
-l’irrigation ou le drainage de terres agricoles d’une superficie supérieure à 20 ha, ou
-accompagnées de modifications de terrain supérieures à 5 ha, ainsi que projets généraux
-de desserte agricole concernant une zone supérieure à 400 ha
-
 (1re étape),
 DCTI, office des
 autorisations de
@@ -895,13 +906,12 @@ DCTI, office des
 autorisations de
 construire(4)
 (1re et 2 e étapes)
+
 80.6 Places de transbordement des marchandises et centres de distribution, disposant d’une
 surface de stockage supérieure à 20 000 m2
 
-Procédure en deux étapes : demande préalable, puis demande
+Procédure en deux étapes : demande préalable, puis demande DCTI, office des
 définitive en autorisation de construire (art. 5 et 3 LCI)
-
-DCTI, office des
 autorisations de
 construire(4)
 
@@ -914,13 +924,11 @@ DCTI, office des
 autorisations de
 construire(4)
 
-80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement modifiés Approbation des plans (art. 3, loi d’application de la loi fédérale
+80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement modifiés Approbation des plans (art. 3, loi d’application de la loi fédérale DSE, office
 ou pathogènes des classes 3 ou 4 au sens de l’ordonnance fédérale du 25 août 1999 sur
 sur le travail)
-l’utilisation confinées doit être réalisée
-
-DSE, office
 cantonal de
+l’utilisation confinées doit être réalisée
 l’inspection et des
 relations du
 travail (2)
@@ -947,6 +955,7 @@ Entrée en vigueur
 30.05.2006
 16.01.2008
 11.11.2008
+18.05.2010
 
 —
 01.01.2002
@@ -954,11 +963,13 @@ Entrée en vigueur
 30.05.2006
 01.01.2008
 11.11.2008
+18.05.2010
 
-Modifications et commentaires
+Modifications et commentaires :
 a. approbation par le Conseil fédéral
 b. ad 1/c, 3 : (entrée en vigueur différée)
 1. n.t. : 1/c, 3, annexe : chiffres 12.1-12.3, 21.3, 30.1, 60.1
 2. n.t. : rectification selon 7C/1, B 2 05 (annexe)
 3. n.t. : annexe : chiffres 21.7, 40.3, 40.4, 40.5, 40.6, 40.7, 40.8, 80.3
 4. n.t. : rectification selon 7C/1, B 2 05 (9/1, annexe)
+5. n.t. : rectification selon 7C/1, B 2 05 (annexe)
