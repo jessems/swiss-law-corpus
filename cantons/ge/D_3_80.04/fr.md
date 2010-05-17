@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/172777/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -117,10 +117,11 @@ L’impôt anticipé excédant les impôts sur lesquels se fait l’imputation e
 
 Chapitre IIA(23) Ordonnances sur les redevances dans le trafic routier
 Section 1(23) Redevance pour le trafic des poids lourds
-(Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997, ci-après : LRPL, et ordonnance fédérale concernant une redevance sur
-le trafic des poids lourds liée aux prestations, du 6 mars 2000, ci-après : ORPL)
+(Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997 (ci-après : LRPL), et ordonnance concernant une redevance sur le trafic
+des poids lourds liée aux prestations, du 6 mars 2000 (ci-après : ORPL))
 Art. 17A(23) Autorité compétente
-Le département des institutions (24) (ci-après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au canton.
+Le département de la sécurité, de la police et de l’environnement (28) (ci‑après : département) est chargé de l’exécution de la LRPL et de l’ORPL, dans la mesure où celle-ci incombe au
+canton.
 Art. 17B(23) Paiement et remboursement de la redevance
 1 Le département perçoit la redevance forfaitaire pour les véhicules qui stationnent sur le territoire du canton, conformément aux articles 30 et 31, ORPL.
 2 Dans les cas visés aux articles 32 et 33, ORPL, le département est compétent pour rembourser la redevance.
@@ -240,11 +241,13 @@ Entrée en vigueur
 11.11.2008
 08.12.2008
 15.12.2008
+18.05.2010
 
 28.02.2006
 11.11.2008
 01.01.2009
 01.01.2009
+18.05.2010
 
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
@@ -278,3 +281,4 @@ n.t. : chap. IIA, 17A-17D
 25. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2)
 26. n.t. : 7/1
 27. n. : 15/2; n.t. : 5/1, 15/1
+28. n.t. : rectification selon 7C/1, B 2 05 (17A)
