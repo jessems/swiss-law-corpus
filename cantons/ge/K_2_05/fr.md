@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/177398/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Art. 5 Statut juridique
 2 Ils sont responsables des actes commis par leurs employés dans l’exercice de leur activité, même s’il s’agit d’un membre du personnel nommé ou employé par l’Etat de Genève. (8)
 La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, s’applique.(11)
 3 Ils sont placés sous la surveillance et le contrôle du Conseil d’Etat, et plus spécialement du département auquel ressortit la santé publique (ci-après : département). Les compétences
-du département de l’instruction publique en matière d’enseignement et de recherche sont réservées.
+du département de l’instruction publique, de la culture et du sport (32) en matière d’enseignement et de recherche sont réservées.
 4 Les budgets, les comptes rendus, les tarifs d’hospitalisation et ceux des soins et des prestations médico-ambulatoires, la nomination et la révocation des employés principaux, les
 règlements internes et statut du personnel doivent être approuvés par le Conseil d’Etat.(8)
 5 Le Conseil d’Etat dresse la liste des employés principaux.
@@ -165,7 +165,7 @@ Ressources
 
 2 Les ressources des établissements se composent :
 a) du produit de la facturation des frais relatifs aux services dispensés;
-b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique;
+b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (32);
 c) des revenus du patrimoine;
 d) d’une subvention d’exploitation et d’une subvention d’investissement fixées chaque année par le Grand Conseil dans le cadre de la loi sur les dépenses et les recettes du
 canton de Genève.
@@ -397,6 +397,7 @@ n.t. : 20/1a
 n.t. : 9/1, 9/9, 10A, 17;
 a. : chap. VIII, 17A-17E
 31. n.t. : 11/2, 21A bis/3
+32. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b)
 
 15.09.1988
 
@@ -456,8 +457,10 @@ a. : chap. VIII, 17A-17E
 01.09.2006
 
 13.06.200865
+18.05.201069
 
 17.03.2009
+18.05.2010
 
 a. loi publiée sous l’ancienne référence
 J 6 1,5 puis changée en K 2 1 lors de sa promulgation
