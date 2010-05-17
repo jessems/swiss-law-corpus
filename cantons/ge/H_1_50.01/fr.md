@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 50.01"
 title: "Règlement d’exécution de la loi sur le réseau des transports publics"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177538/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177539/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31614"
 format: "pdf"
 ---
@@ -20,17 +20,18 @@ du 6 novembre 2002
 (Entrée en vigueur : 14 novembre 2002)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 10 de la loi sur le réseau des transports publics, du 17 mars 1988 (ci-après : loi);
+vu l’article 10 de la loi sur le réseau des transports publics, du 17 mars 1988 (ci-après : la loi);
 considérant que les actions prospectives à mener dans le domaine des déplacements doivent davantage intégrer encore les aspects liés à l'aménagement du territoire, à
 l'environnement et au développement économique;
 considérant que les extensions des lignes de tram sur le réseau urbain doivent être poursuivies selon le programme établi par le Grand Conseil dans la loi,
 arrête :
 Art. 1 Délégation du Conseil d’Etat
-1 La délégation du Conseil d’Etat aux transports (ci-après : délégation) est composée des chefs des départements du territoire (2), des constructions et des technologies de
-l'information(2) ainsi que de l'économie et de la santé (2). Le département des finances est régulièrement informé du suivi des travaux de la délégation.
-2 Le secrétariat permanent de la délégation est assuré par le secrétaire adjoint en charge du domaine et rattaché au département du territoire (2).
+1 La délégation du Conseil d’Etat aux transports (ci-après : la délégation) est composée des chefs des départements de l’intérieur et de la mobilité (4), des constructions et des
+technologies de l'information(2) ainsi que des affaires régionales, de l'économie et de la santé (4). Le département des finances est régulièrement informé du suivi des travaux de la
+délégation.
+2 Le secrétariat permanent de la délégation est assuré par le secrétaire adjoint en charge du domaine et rattaché au département de l’intérieur et de la mobilité (4).
 Art. 2 Plate-forme interdépartementale
-1 La plate-forme interdépartementale (ci-après : plate-forme) comprend un représentant pour les volets déplacements / aménagement du territoire / protection de
+1 La plate-forme interdépartementale (ci-après : la plate-forme) comprend un représentant pour les volets déplacements / aménagement du territoire / protection de
 l’environnement / développement économique.
 2 Sa présidence est assurée par le directeur de la direction générale de la mobilité (3). Les trois autres membres sont le directeur de l’aménagement, le directeur du service d’étude de
 l’impact sur l’environnement (3) et le directeur des affaires économiques.
@@ -41,8 +42,8 @@ protection de l’environnement et audéveloppement économique. Il appartient �
 3 La plate-forme doit mener ses travaux prospectifs en étroite collaboration avec les instances cantonales, régionales et transfrontalières concernées.
 Art. 4 Modification du réseau d’extension des transports publics
 1 La plate-forme soumet à la délégation toute proposition de modification législative concernant le réseau des transports publics.
-2 Le département du territoire (2) ouvre l'enquête publique et sollicite l'avis des communes sur la proposition de modification du plan du réseau des transports publics approuvé par la
-délégation.
+2 Le département de l’intérieur et de la mobilité (4) ouvre l'enquête publique et sollicite l'avis des communes sur la proposition de modification du plan du réseau des transports publics
+approuvé par la délégation.
 Art. 5 Collège de direction
 Le président du collège de direction TC 2005 (ci-après : collège) est désigné par le Conseil d’Etat. Les autres membres sont désignés par la délégation.
 Art. 6 Mission du collège
@@ -58,7 +59,7 @@ de budget annuel des frais d’étude, respectivement de réalisation d’infras
 2 Dans le cadre du budget voté par le Grand Conseil, la plate-forme et le collège, dans le cadre de leurs compétences respectives, sont compétents pour engager toute dépense
 jusqu’à 100 000 F. Ils soumettent à l’approbation préalable de la délégation toutes les dépenses d’un montant supérieur.
 Art. 9 Autorité organisatrice des transports
-1 Le département du territoire, par la direction générale de la mobilité (3), est l’autorité organisatrice des transports (ci-après : autorité organisatrice) pour le canton.
+1 Le département de l’intérieur et de la mobilité (4), par la direction générale de la mobilité (3), est l’autorité organisatrice des transports (ci-après : l’autorité organisatrice) pour le canton.
 2 Celle-ci est chargée de la mise en œuvre des options stratégiques en matière de mobilité. Elle collabore à cet effet étroitement d'une part avec les autorités organisatrices du canton
 de Vaud et de la France voisine et d'autre part avec le département des constructions et des technologies de l'information(2).
 3 Elle élabore et suit la mise en oeuvre des contrats de prestations et conventions avec les opérateurs de transport.
@@ -108,12 +109,15 @@ Entrée en vigueur
 27.09.2004
 30.05.2006
 11.11.2008
+18.05.2010
 
 23.10.2004
 30.05.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n. : 11A
 2. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 4, 6, 9, 10, 11)
 3. n.t. : rectification selon 7C/1, B 2 05 (2/2, 6, 9/1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 4/2, 9/1)
