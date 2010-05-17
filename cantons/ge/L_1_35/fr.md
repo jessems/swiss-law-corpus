@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2009-11-24"
-source: "https://www.lexfind.ch/tolv/176537/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ b) en zone de développement affectée à de l'équipement public;
 c) dans les quartiers de développement déjà fortement urbanisés;
 d) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 e) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la
-base d’un cahier des charges accepté par le département en charge de l’aménagement.(27)
+base d’un cahier des charges accepté par le département chargé de l’aménagement.(27)
 3 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l’article 3, alinéas 1
 et 2, de la présente loi.(27)
 Art. 3 (20) Plans localisés de quartier
@@ -82,7 +82,7 @@ intéressée est tenue d’adopter les crédits destinés au financement des tra
 des technologies de l'information(25) informe immédiatement la commune du dépôt d’une telle demande d’autorisation. Ce délai est toutefois suspendu en cas de référendum municipal
 ou de recours dirigé contre le crédit municipal destiné à financer les travaux d’équipement.(24)
 8 A l’issue du délai visé à l’alinéa précédent, si l’instruction de la demande d’autorisation est terminée et s’il se déclare prêt à délivrer l’autorisation sollicitée, le département des
-constructions et des technologies de l'information,(25) d’office ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la
+constructions et des technologies de l'information (25), d’office ou sur requête des propriétaires, demande à la commune de s’engager à commencer les travaux nécessaires à la
 réalisation des équipements prévus par le plan localisé de quartier au plus tard à l’ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption. (24)
 9 La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent. (24)
 10 A défaut, les propriétaires peuvent demander au département des constructions et des technologies de l'information (25) de mettre la commune défaillante en demeure de les
@@ -147,24 +147,24 @@ Garanties
 
 d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie, soient dûment fournies.
 2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et aux réserves pour entretien, doivent être préalablement agréés par le
-département des finances. (15) Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
+département des finances(15). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément.
 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l’Etat pendant une durée de 10 ans dès la date d’entrée moyenne dans les
 logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
-Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département du territoire (25)
-1 Le projet de plan localisé de quartier est élaboré par le département du territoire (25) (ci-après : le département) de sa propre initiative ou sur demande du Conseil d’Etat ou d’une
-commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la
-commune ou des particuliers.
+Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département des constructions et des technologies de l’information (28)
+1 Le projet de plan localisé de quartier est élaboré par le département des constructions et des technologies de l’information (28) de sa propre initiative ou sur demande du Conseil
+d’Etat ou d’une commune; il est mis au point par le département des constructions et des technologies de l’information(28), en collaboration avec la commune et la commission
+d’urbanisme, sur la base d’un avant-projet étudié par le département des constructions et des technologies de l’information(28), la commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 2 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
-effet, le conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du conseil municipal
-exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la
-procédure prévue à l’article 6.
+effet, le Conseil administratif, le maire, élabore, en liaison avec le département des constructions et des technologies de l’information (28) et la commission d’urbanisme, un projet de
+plan localisé de quartier. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan
+formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.
 Proposition du Grand Conseil
 
-3 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un projet de plan localisé de quartier, conformément à l’alinéa 1 et en liaison avec les
-propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le département est tenu d’engager la
-procédure d’adoption prévue à l’article 6.(21)
+3 Lorsque le Grand Conseil le demande par voie de motion, le département des constructions et des technologies de l’information (28) met au point un projet de plan localisé de
+quartier, conformément à l’alinéa 1 et en liaison avec les propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission
+d’aménagement du canton, le département des constructions et des technologies de l’information(28) est tenu d’engager la procédure d’adoption prévue à l’article 6. (21)
 Art. 6 (16) Procédure d’adoption
 Enquête publique
 
@@ -173,20 +173,21 @@ commune. Des avis personnels sont envoyés sous pli recommandé aux propriétair
 n’excède pas 50.
 Observations
 
-2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département et adresser à ce dernier ses observations.
+2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département des constructions et des technologies de l’information (28) et
+adresser à ce dernier ses observations.
 Préavis communal
 
-3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de
-l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des
-observations. Son silence vaut approbation sans réserve.
+3 Simultanément à l’ouverture de l’enquête publique, le département des constructions et des technologies de l’information (28) transmet à la commune le projet de plan pour qu’il soit
+porté à l’ordre du jour du Conseil municipal. A l’issue de l’enquête, le département des constructions et des technologies de l’information(28) transmet à la commune les observations
+reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des observations. Son silence vaut approbation sans réserve.
 4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
-celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à
-l’ordre du jour du conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
-approbation sans réserve.(21)
+celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département des constructions et des technologies de l’information(28)
+transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à
+compter de la réception du projet de plan. Son silence vaut approbation sans réserve.(21)
 Projet de décision
 
-5 Au terme de la procédure fixée aux alinéas 1 à 4, le département examine si des modifications doivent être apportées au projet de plan localisé de quartier pour tenir compte des
-observations recueillies et du préavis communal.(21)
+5 Au terme de la procédure fixée aux alinéas 1 à 4, le département des constructions et des technologies de l’information (28) examine si des modifications doivent être apportées au
+projet de plan localisé de quartier pour tenir compte des observations recueillies et du préavis communal.(21)
 Modification d'un projet de plan localisé de quartier en cours de procédure
 
 6 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
@@ -212,13 +213,13 @@ celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil 
 Recours
 
 11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (21)
+
 Concours avec une modification du régime des zones
 
 12 Lorsqu’une modification des limites de zones est mise à l’enquête publique en vertu de l’article 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
-1987, le département peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier portant sur un périmètre situé à l’intérieur de la nouvelle zone
-
-à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette hypothèse, le Conseil d’Etat ne peut toutefois pas approuver
-le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(21)
+1987, le département des constructions et des technologies de l’information(28) peut mettre simultanément, ou sitôt après, à l’enquête publique un projet de plan localisé de quartier
+portant sur un périmètre situé à l’intérieur de la nouvelle zone à créer; il peut procéder de même pour solliciter le préavis de la commune et ouvrir la procédure d’opposition. Dans cette
+hypothèse, le Conseil d’Etat ne peut toutefois pas approuver le plan localisé de quartier tant que la modification des limites des zones n’a pas été adoptée par le Grand Conseil.(21)
 Adoption
 
 13 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du
@@ -326,10 +327,12 @@ Entrée en vigueur
 30.05.2006
 24.05.2007
 18.09.2009
+18.05.2010
 
 30.05.2006
 31.07.2007
 24.11.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 1, 7
@@ -364,3 +367,4 @@ n.t. : 3/3, 3/11-12
 25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7)
 26. n. : 4A
 27. n. : 2/3, 12/3; n.t. : 2/2
+28. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
