@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 15.01"
 title: "Règlement concernant la protection des applications et des systèmes informatiques dans l'administration cantonale"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/177321/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31591"
 format: "pdf"
 ---
@@ -85,7 +85,8 @@ fondamentales, la sécurité étant une part de la responsabilité de la gestion
 a) la cellule « sécurité », rattachée au comité « sécurité », en collaboration avec les maîtres d'ouvrage, conçoit, établit, fait mettre en œuvre et contrôle le schéma directeur de la
 sécurité en matière informatique;
 b) les départements et la chancellerie surveillent l'application des mesures de sécurité en matière d'informatique dans leur domaine de compétence;
-c) le département des institutions (2) se prononce sur les projets qui touchent des données personnelles et doit participer au contrôle des systèmes;
+c) le département de la sécurité, de la police et de l’environnement (3) se prononce sur les projets qui touchent des données personnelles et doit participer au contrôle des
+systèmes;
 d) le département des constructions et des technologies de l'information (2) planifie et surveille l'application des mesures de sécurité prises dans les domaines techniques et de la
 construction;
 e) la centrale commune d'achats soutient les organes compétents, dans le cadre de ses tâches, lors de l'acquisition de nouveaux produits; (1)
@@ -98,9 +99,9 @@ matière de sécurité. Il en va de même lors de la maintenance d'applications 
 ne permettent pas de réaliser après coup des mesures de sécurité supplémentaires dans des systèmes et des applications existantes, l'estimation de ces coûts doit néanmoins être
 indiquée lors de l'évaluation des risques.
 3 Les maîtres d'ouvrage arrêtent les mesures de sécurité concrètes en accord avec les utilisateurs, les chargés de la sécurité des systèmes d'information départementaux, le comité
-« sécurité » et le département des institutions (2) si des données personnelles sont touchées. Les mesures de sécurité doivent être contrôlées régulièrement pour savoir si elles sont
-toujours d'actualité.
+« sécurité » et le département de la sécurité, de la police et de l’environnement( (3) si des données personnelles sont touchées. Les mesures de sécurité doivent être contrôlées
 
+régulièrement pour savoir si elles sont toujours d'actualité.
 4 Les chargés de la sécurité des systèmes d'information départementaux et la cellule « sécurité » contrôlent périodiquement si les mesures de sécurité sont respectées.
 5 La protection des systèmes doit être assurée à toutes les phases de leur utilisation, jusqu'à leur mise hors service y compris.
 Art. 7 Obligation d'annonce
@@ -108,8 +109,9 @@ Art. 7 Obligation d'annonce
 2 Le centre, les départements et la chancellerie annoncent au comité « sécurité » tous les faits et les indices qui touchent la sécurité des systèmes et des applications.
 3 Le centre, les départements et la chancellerie élaborent un rapport sur l'état, l'efficacité et l'utilité des mesures de sécurité, sitôt la mise en service d'un système ou d'une application
 qualifié de stratégique. Par la suite, un rapport est produit annuellement ou chaque fois que le comité « sécurité » le demande.
-4 Le comité « sécurité » informe le département des institutions (2) si des données se rapportant à des personnes sont touchées ou si des actions transgressent les mesures prévues
-dans la loi sur les informations traitées automatiquement par ordinateur, du 17 décembre 1981, et son règlement d'application, du 22 décembre 1982.
+4 Le comité « sécurité » informe le département de la sécurité, de la police et de l’environnement( (3) si des données se rapportant à des personnes sont touchées ou si des actions
+transgressent les mesures prévues dans la loi sur les informations traitées automatiquement par ordinateur, du 17 décembre 1981, et son règlement d'application, du 22 décembre
+1982.
 5 Le comité « sécurité » informe régulièrement le collège des secrétaires généraux sur les questions touchant à la sécurité informatique. Il informe immédiatement le collège des
 secrétaires généraux en cas de sinistre informatique important.
 
@@ -139,10 +141,13 @@ Entrée en vigueur
 
 21.01.2004
 30.05.2006
+18.05.2010
 
 29.01.2004
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 5/4e
 2. n.t. : rectification selon 7C/1, B 2 05 (5, 6, 7)
+3. n.t. : rectification selon 7C/1, B 2 05 (5/4c, 6/3, 7/4)
