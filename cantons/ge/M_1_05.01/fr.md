@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d’application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178442/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
@@ -19,19 +19,19 @@ Tableau historique
 du 31 mai 1989
 (Entrée en vigueur : 15 juin 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département du territoire (3) (ci-après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : loi) et du présent règlement (ci-après :
-règlement).(2)
+1 Le département de l’intérieur et de la mobilité (5) (ci-après : département) est chargé de l’application de la loi sur les améliorations foncières (ci-après : la loi) et du présent règlement
+(ci-après : règlement). (2)
 Autorité de surveillance
 
 2 Il a qualité d’autorité de surveillance.
 Direction générale de l’agriculture(4)
 
-3 Il délègue cette autorité à la direction générale de l'agriculture (4) (ci-après : direction générale (4)).
+3 Il délègue cette autorité à la direction générale de l'agriculture (4) (ci-après : la direction générale (4)).
 Directives
 
 4 La direction générale (4) édicte les directives et les normes nécessaires destinées à assurer le bon fonctionnement des opérations.
@@ -45,7 +45,7 @@ Art. 3 Information
 1 La direction générale (4) doit être informée de tous les travaux d’améliorations foncières effectués en zone agricole, qu’ils soient ou non subventionnés.
 2 Elle doit également être informée de tous les travaux d’assainissement effectués dans le canton qui ont un impact sur la zone agricole.
 Art. 4 Nouvelle mensuration
-La nouvelle mensuration de tout ou partie d’une commune doit être soumise à la consultation de direction générale (4).
+La nouvelle mensuration de tout ou partie d’une commune doit être soumise à la consultation de la direction générale (4).
 Art. 5 Projets de morcellement
 Les projets de morcellement d’un terrain agricole sont soumis à la direction générale (4).
 Art. 6 Entreprise
@@ -420,6 +420,8 @@ R d’application de la loi sur les améliorations foncières
 28.02.2006
 4. n.t. : rectification selon 7C/1, B 2 05 (1/3, 1/4, 2/1, 2/2, 3/1, 4, 5, 7, 8/2, 9/2, 10/2, 11/1, 13/3, 16/1, 17, 18/1, 19 (note), 19, 20, 21, 22, 24/1, 25/1, 25/2, 26, 27/3, 11.11.2008
 28 (note), 28/1, 30/1, 30/2, 43, 45, 46, 48, 49/1, 49/2, 50, 51/1, 52/1, 53/1, 59, 62/1, 66)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+18.05.2010
 
 30.12.1989
 07.01.1995
@@ -427,3 +429,5 @@ R d’application de la loi sur les améliorations foncières
 11.11.2008
 
 Modifications :
+
+18.05.2010
