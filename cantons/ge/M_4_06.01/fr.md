@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2009-03-05"
-source: "https://www.lexfind.ch/tolv/175632/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -18,13 +18,13 @@ Tableau historique
 du 15 décembre 1999
 (Entrée en vigueur : 1 er décembre 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la pêche, du 20 octobre 1994,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département du territoire (3) (ci-après : département) est chargé de l’application des dispositions de la loi sur la pêche.
+1 Le département de l’intérieur et de la mobilité (7) (ci-après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
 2 Il délègue au service de la faune et de la pêche (5) (ci-après : service) la charge de l’application des dispositions du présent règlement.
 Art. 2 Champ d’application
 1 Le présent règlement s’applique aux cours d’eau, retenues et étangs du canton, publics et privés.
@@ -92,9 +92,9 @@ Art. 12 Procédure de délégation
 1 Les conventions visées à l’article 7A de la loi sont élaborées par le département qui les soumet pour accord à la commission de la pêche.
 2 Le département fait paraître dans la Feuille d’avis officielle des avis visant à informer le public de la mise au concours, en vue de leur gestion, d’étangs destinés à la pêche, aménagés
 par l’Etat ou à sa demande, de certains secteurs de rivières ou d’installations d’élevage de poissons destinés au repeuplement.
+
 3 Un délai de 30 jours est imparti aux intéressés pour faire valoir leur candidature.
 4 Les candidatures doivent être adressées à la commission de la pêche, qui choisit le gestionnaire de l’objet.
-
 5 Il appartient au département d’approuver ce choix et d’envoyer au gestionnaire désigné, pour signature, la convention, qui est ensuite signée par le département et la commission de
 la pêche;
 6 La proposition de la commission de la pêche sera, notamment, refusée par le département, s’il apparaît que le candidat n’est pas en mesure de répondre aux conditions posées par
@@ -158,71 +158,49 @@ Art. 15 Taille minimale de capture
 1 La taille du poisson est mesurée du bout du museau à l’extrémité de la nageoire caudale normalement déployée.
 2 Les poissons ne peuvent être conservés que s’ils ont atteint la taille minimale suivante :
 a) truites de rivière, de lac (Salmo trutta) et arc-en-ciel :
-1°
-
-dans le Rhône
+1° dans le Rhône
 
 35 cm
 
-2°
-
-dans l'Allondon
+2° dans l'Allondon
 
 33 cm
 
-3°
+3° dans la Versoix
 
-dans la Versoix
+30 cm
 
-4°
-
-dans tous les autres cours d'eau
+4° dans tous les autres cours d'eau
 
 25 cm(2)
 
-b)
-
-ombre de rivière (Thymallus thymallus)
+b) ombre de rivière (Thymallus thymallus)
 
 35 cm(2)
 
-c)
-
-omble chevalier (Salvelinus alpinus )
+c) omble chevalier (Salvelinus alpinus )
 
 27 cm
 
-d)
-
-corégone (Coregonus sp.)
+d) corégone (Coregonus sp.)
 
 30 cm
 
-e)
-
-brochet (Esox lucius)
+e) brochet (Esox lucius)
 
 50 cm
 
-f)
-
-perche (Perca fluviatilis)
+f) perche (Perca fluviatilis)
 
 15 cm
 
-g)
-
-tanche (Tinca tinca)
+g) tanche (Tinca tinca)
 
 20 cm
 
-h)
-
-carpe (Cyprinus carpio)
+h) carpe (Cyprinus carpio)
 
 20 cm
-
-30 cm
 
 3 Le poisson capturé qui n’atteint pas la dimension réglementaire ou pris pendant une période de protection doit être remis à l’eau immédiatement et correctement, mort ou vivant.
 4 Ces mesures ne s’appliquent ni aux poissons destinés au repeuplement, ni aux poissons destinés à la consommation et provenant d’une pisciculture. Dans ces cas, il incombe au
@@ -235,7 +213,6 @@ d’éviter toute agonie.
 4 L’abandon de matériaux et de déchets de toute nature hors des lieux destinés à cet effet est formellement interdit.
 Art. 17 Limitations
 1 Les prises journalières de salmonidés sont limitées à 3 pièces au maximum, parmi lesquelles un ombre au plus.
-
 2 Les prises journalières de perches sont limitées à 80 pièces au maximum.
 3 Les prises journalières de brochets sont limitées à 3 pièces au maximum. (2)
 4 Les prises mensuelles de truites sont limitées à 10 pièces au maximum. (2)
@@ -313,6 +290,7 @@ dans les canaux et bassins d’élevage, ainsi que dans les ruisseaux ou dériva
 Art. 24 Vidange de Verbois
 1 Pendant la vidange de Verbois, toute pêche et ramassage de poissons sont interdits dans le Rhône, du pont Butin à la sortie du territoire genevois à Chancy, ainsi qu’aux
 embouchures du nant d’Avril, de l’Allondon jusqu’au pont des CFF, de la Laire sur un secteur de 200 mètres depuis le fleuve, et du Longet.
+
 2 Un arrêté du Conseil d’Etat fixe les dates de ces interdictions.
 Art. 25 Libre passage
 1 Seul le détenteur d’un permis de pêche est autorisé à passer, les jours et heures où la pêche est autorisée, sur des fonds privés sis le long des rivières, à l’exclusion d’autres
@@ -323,7 +301,6 @@ comme tels, notamment à proximité d’installations hydrauliques.
 Art. 26 Jet d’objets et de substances
 Il est interdit d’entraver l’exercice de la pêche en jetant dans les eaux des objets et des substances qui sont de nature à éloigner les poissons ou à détériorer les engins de pêche.
 Art. 27 Entretien des véhicules automobiles et d'autres objets(2)
-
 Le nettoyage et l’entretien de tout véhicule ou d’autres objets de toute nature dans les cours d’eau ou à proximité de ceux-ci sont formellement interdits.
 Art. 28 Circulation des bateaux
 Pendant la période d’ouverture de la pêche, la navigation sur les rivières autres que le Rhône et l’Arve n’est admise que les jours impairs.
@@ -424,6 +401,10 @@ R d’application de la loi sur la pêche
 11.11.2008
 05.03.2009
 
+18.05.2010
+
+18.05.2010
+
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
 Modifications :
@@ -437,3 +418,4 @@ a. : 23/1a 7°
 6. n. : 18/d;
 n.t. : 7/3, 13/1, 18/c, 19/1 phr. 2, 19/2 phr. 2;
 a. : 23/1e (d. : 23/1f >> 23/1e)
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1)
