@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 55.01"
 title: "Règlement d’application de la loi sur l’intégration des étrangers"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174328/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31321"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ Tableau historique
 du 12 septembre 2001
 (Entrée en vigueur : 15 septembre 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’intégration des étrangers, du 28 juin 2001,
 arrête :
 
 Chapitre I Bureau de l’intégration des étrangers(2)
 Art. 1 Rattachement
-Le bureau de l’intégration des étrangers (2) (ci-après : bureau) est rattaché administrativement au département des institutions (1) (ci-après : département). Il collabore étroitement avec
-les services de la division de l’intérieur.
+Le bureau de l’intégration des étrangers (2) (ci-après : bureau) est rattaché administrativement au département de la sécurité, de la police et de l’environnement (3) (ci-après :
+département). Il collabore étroitement avec les services de la division de l’intérieur.
 Art. 2 Direction
 Le bureau est dirigé par un délégué à l’intégration (ci-après : délégué) nommé par le Conseil d’Etat sur proposition du chef du département.
 Art. 3 Missions
@@ -43,7 +43,7 @@ sur les activités menées dans le domaine de l’intégration des étrangers.
 
 Chapitre III Groupe interdépartemental de l’intégration
 Art. 5 Compétences
-1 Sous la présidence du délégué, le groupe interdépartemental de l’intégration (ci-après : le groupe) est chargé d’aider à la mise en oeuvre administrative de la politique d’intégration.
+1 Sous la présidence du délégué, le groupe interdépartemental de l’intégration (ci-après : groupe) est chargé d’aider à la mise en oeuvre administrative de la politique d’intégration.
 2 Il peut associer à ses travaux, le cas échéant, des services et des établissements publics concernés par l’intégration ainsi que des experts extérieurs à l’administration.
 
 Chapitre IV Commission consultative de l’intégration
@@ -90,10 +90,13 @@ Entrée en vigueur
 
 30.05.2006
 11.11.2008
+18.05.2010
 
 30.05.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (chap. I, 1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
