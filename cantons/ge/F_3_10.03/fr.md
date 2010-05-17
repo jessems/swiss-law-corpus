@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10.03"
 title: "Règlement concernant la tranquillité publique"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/174952/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31372"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ c) les essais de moteurs, à moins qu’ils n’aient lieu à l’intérieur d�
 prises pour ne pas troubler la tranquillité des voisins;
 Manifestations diverses
 
-d) les sérénades, aubades, roulements de tambours, « répétitions marchantes » et cortèges qui ont lieu sur la voie publique et pour lesquels le département des institutions (16)
-n’a pas accordé préalablement son autorisation.(11)
+d) les sérénades, aubades, roulements de tambours, « répétitions marchantes » et cortèges qui ont lieu sur la voie publique et pour lesquels le département de la sécurité, de la
+police et de l’environnement(20) n’a pas accordé préalablement son autorisation. (11)
 Art. 3 (5) Heures ou endroits déterminés
 Sont notamment interdits, de 21 h à 7 h, quel qu’en soit le lieu; pendant les services divins et les cérémonies religieuses à proximité des édifices consacrés au culte; de jour comme de
 nuit à proximité des établissements hospitaliers et d’instruction publique :
@@ -52,7 +52,7 @@ a) les cris, vociférations, appels et sonneries;
 b) les claquements de portes.
 Art. 4 Chiens
 1 Tout détenteur de chien doit prendre les précautions nécessaires pour que cet animal ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements.
-2 En cas de récidive, le département des institutions (16) peut faire séquestrer le chien ou ordonner qu’il soit abattu.
+2 En cas de récidive, le département de la sécurité, de la police et de l’environnement (20) peut faire séquestrer le chien ou ordonner qu’il soit abattu.
 Art. 5 (9) Etablissements pénitentiaires
 Est interdit aux alentours des établissements affectés à la détention préventive et à l’exécution des peines et mesures de sûreté, tout acte ou manifestation de nature à troubler la
 tranquillité et le bon ordre tant à l’intérieur qu’à l’extérieur de ces établissements.
@@ -61,7 +61,7 @@ Des bals, concerts, soirées musicales ou dansantes ne peuvent avoir lieu chez d
 sur la voie publique ni dans le voisinage.
 Art. 7 Diffusion sur la voie publique
 Toute diffusion parlante ou musicale, transmise au moyen d’un appareil quelconque sur la voie publique ou de manière à être entendu de la voie publique est interdite, sauf autorisation
-du département des institutions.(16) La loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d'application sont réservées. (14)
+du département de la sécurité, de la police et de l’environnement(20). La loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d’application sont réservées. (14)
 Art. 7A (18) Musiciens
 1 Les musiciens ambulants peuvent exercer leur activité sur la voie publique pour autant qu'elle ne constitue aucune gêne pour la circulation, tant des véhicules que des piétons, et
 qu'elle ne trouble pas la tranquillité publique.
@@ -76,8 +76,10 @@ hôpitaux et cliniques.
 6 L'utilisation d'amplificateurs de son est interdite.
 Art. 8 Sonnerie de cloches
 1 La sonnerie des cloches pour les services religieux est interdite dans les communes de Genève, Carouge, Chêne-Bourg et Chêne-Bougeries de 21 h à 7 h.
-2 Le département des institutions (16) peut toutefois accorder, à titre exceptionnel, des autorisations spéciales, notamment à l’occasion de fêtes ou de manifestations publiques.
-3 Les sonneurs doivent se conformer aux ordres qui leur sont donnés par le département des institutions (16) en cas de réclamation sur l’abus des sonneries.
+2 Le département de la sécurité, de la police et de l’environnement (20) peut toutefois accorder, à titre exceptionnel, des autorisations spéciales, notamment à l’occasion de fêtes ou de
+manifestations publiques.
+3 Les sonneurs doivent se conformer aux ordres qui leur sont donnés par le département de la sécurité, de la police et de l’environnement (20) en cas de réclamation sur l’abus des
+sonneries.
 Art. 9 Lieux de culte
 1 Tout acte ou manifestation de nature à troubler la tranquillité autour ou dans l’intérieur des édifices consacrés au culte est interdit.
 Convois funèbres
@@ -96,19 +98,21 @@ Art. 10B(15) Tondeuses à gazon et machines à souffler les feuilles mortes
 1 L’usage des tondeuses à gazon équipées d’un moteur à explosion est interdit :
 a) de 20 h à 8 h du lundi au samedi;
 b) le dimanche et les jours fériés.
-2 L’usage de machines à souffler les feuilles équipées d’un moteur à explosion est autorisé du 1 er octobre au 31 janvier. Durant cette période, il est interdit d’en faire usage :
 
+2 L’usage de machines à souffler les feuilles équipées d’un moteur à explosion est autorisé du 1 er octobre au 31 janvier. Durant cette période, il est interdit d’en faire usage :
 a) de 20 h à 8 h du lundi au samedi;
 b) le dimanche et les jours fériés;
 c) sur les chemins forestiers.
-3 Il peut être dérogé à titre exceptionnel et sur autorisation à la restriction d'usage prévu par l'alinéa 2. Les demandes d'autorisations doivent être déposées auprès du département du
-territoire. Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée.(19)
+3 Il peut être dérogé à titre exceptionnel et sur autorisation à la restriction d'usage prévu par l'alinéa 2. Les demandes d'autorisations doivent être déposées auprès du département de
+la sécurité, de la police et de l’environnement (20). Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée. (19)
 Art. 10C(4) Dispositifs d’alarme
-1 L’installation de dispositifs d’alarme acoustique extérieure en cas d’agression ou de vol, pour la protection d’entreprises, est soumise à l’autorisation préalable du département des
-institutions.(16)
-2 Le département des institutions (16) fixe les conditions d’octroi de l’autorisation, ainsi que les prescriptions de détail régissant l’installation et l’emploi de ces dispositifs.
-3 Sans préjudice des sanctions pénales, toute infraction aux dispositions du présent article de même qu’aux prescriptions édictées par le département des institutions (16) en application
-de l’alinéa 2, notamment la mise en action abusive des dispositifs d’alarme, peut entraîner la suppression de l’installation, aux frais de l’entreprise et sans indemnité pour celle-ci.
+1 L’installation de dispositifs d’alarme acoustique extérieure en cas d’agression ou de vol, pour la protection d’entreprises, est soumise à l’autorisation préalable du département de la
+sécurité, de la police et de l’environnement(20).
+2 Le département de la sécurité, de la police et de l’environnement (20) fixe les conditions d’octroi de l’autorisation, ainsi que les prescriptions de détail régissant l’installation et l’emploi
+de ces dispositifs.
+3 Sans préjudice des sanctions pénales, toute infraction aux dispositions du présent article de même qu’aux prescriptions édictées par le département de la sécurité, de la police et de
+l’environnement(20) en application de l’alinéa 2, notamment la mise en action abusive des dispositifs d’alarme, peut entraîner la suppression de l’installation, aux frais de l’entreprise et
+sans indemnité pour celle-ci.
 Art. 10D(17) Appareils à haute fréquence
 L'installation d'appareils à haute fréquence répulsifs à l'égard d'êtres humains est interdite.
 Art. 11 Dérangement malicieux
@@ -192,6 +196,10 @@ Entrée en vigueur
 01.12.2007
 01.11.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n. : 10bis
 2. n.t. : 13/1
@@ -215,3 +223,4 @@ n.t. : 10B, 13/2
 18. n. : 7A
 19. n.t. : intitulé du règlement, 10B/3, 12;
 a. : 4°cons., chap. II (d. : chap. III-IV >> chap. II-III), 11A, 11B, 11C, 13
+20. n.t. : rectification selon 7C/1, B 2 05 (2/d, 4/2, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3)
