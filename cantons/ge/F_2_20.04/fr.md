@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "F 2 20.04"
-title: "Règlement relatif aux taxes perçues par l'office cantonal de la population (5) pour fourniture de listes de données personnelles et statistiques"
+title: "Règlement relatif aux taxes perçues par l’office cantonal de la population pour fourniture de listes de données personnelles et statistiques"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171123/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31009"
 format: "pdf"
 ---
 
-Règlement relatif aux taxes perçues par l'office
+Règlement relatif aux taxes perçues par l’office
 cantonal de la population(5) pour fourniture de
 listes de données personnelles et statistiques
 (RTOCP)
@@ -20,48 +20,48 @@ Tableau historique
 du 12 mars 1984
 (Entrée en vigueur : 22 mars 1984)
 
-Le Conseil d'Etat de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Principes
-1 L'office cantonal de la population (5) est autorisé à transmettre aux services de l'Etat et de la Confédération, aux communes et aux établissements de droit public les listes de données
-personnelles nécessaires à l'accomplissement de leurs tâches.
+1 L’office cantonal de la population (5) est autorisé à transmettre aux services de l’Etat et de la Confédération, aux communes et aux établissements de droit public les listes de données
+personnelles nécessaires à l’accomplissement de leurs tâches.
 2 Il est également autorisé à fournir des listes de données personnelles aux partis politiques. (2)
 3 (4)
-4 L'office cantonal de la population (5) ne peut fournir de listes de données personnelles aux particuliers que sur autorisation du Conseil d'Etat. (1)
+4 L’office cantonal de la population (5) ne peut fournir de listes de données personnelles aux particuliers que sur autorisation du Conseil d’Etat. (1)
 Art. 2 Etendue des données personnelles
-1 Les listes de données personnelles ne peuvent contenir d'informations que sur le nom, le prénom, l'année de naissance, la profession, le canton d'origine (Suisses) et l'adresse sur
+1 Les listes de données personnelles ne peuvent contenir d’informations que sur le nom, le prénom, l’année de naissance, la profession, le canton d’origine (Suisses) et l’adresse sur
 territoire genevois.
-2 Le Conseil d'Etat peut, de cas en cas, autoriser la communication d'informations complémentaires.
+2 Le Conseil d’Etat peut, de cas en cas, autoriser la communication d’informations complémentaires.
 Art. 3 Responsabilité
-Les renseignements fournis dans les listes de données personnelles ne comportent aucune responsabilité pour l'Etat, notamment dans le cas où ils ne se trouvent pas conformes à la
+Les renseignements fournis dans les listes de données personnelles ne comportent aucune responsabilité pour l’Etat, notamment dans le cas où ils ne se trouvent pas conformes à la
 réalité.
 Art. 4 Taxes
 1 Les listes de données personnelles, les statistiques et autres travaux annexes sont soumis à taxes.
 Calcul
 
-2 Les taxes sont fixées par tranche de 1 000 données. Toutefois, l'office cantonal de la population (5) peut tolérer un dépassement non cumulable du nombre de données de 10% par
+2 Les taxes sont fixées par tranche de 1 000 données. Toutefois, l’office cantonal de la population (5) peut tolérer un dépassement non cumulable du nombre de données de 10% par
 tranche.
 Réduction de quantité
 
-3 Les taxes pour listes d'adresses sont réduites :
+3 Les taxes pour listes d’adresses sont réduites :
 a) de 5% dès 10 000 adresses;
 b) de 10% dès 25 000 adresses;
 c) de 15% dès 50 000 adresses.
 Réduction pour services publics
 
-4 Les services de l'Etat, de la Confédération, les communes et les établissements de droit public peuvent bénéficier d'une réduction de 50% au maximum sur les taxes prévues par le
+4 Les services de l’Etat, de la Confédération, les communes et les établissements de droit public peuvent bénéficier d’une réduction de 50% au maximum sur les taxes prévues par le
 présent règlement.
 Autres réductions
 
 5 Est réservée la communication de listes de données personnelles dont les taxes ou la gratuité est prévue par une loi, un règlement, une convention spéciale ou des directives du
-département des institutions. (7)
+département de la sécurité, de la police et de l’environnement(8).
 Art. 5 (1) Tarifs
 Support papier
 
 Les tarifs sont les suivants :
 a) tarif de base :
-1° pour impression de listes d'adresses :
-jusqu'à 1 000 adresses et par tranche de 1 000
+1° pour impression de listes d’adresses :
+jusqu’à 1 000 adresses et par tranche de 1 000
 
 250 F
 
@@ -71,75 +71,54 @@ jusqu'à 1 000 adresses et par tranche de 1 000
 
 3° pour impression de listes de données statistiques :
 par liste
-b)
 
 250 F
 
-suppléments :
-1°
-
-pour impression d'étiquettes par ordinateur :
-jusqu'à 1 000 étiquettes et par tranche de 1 000
-
-2°
+b) suppléments :
+1° pour impression d’étiquettes par ordinateur :
+jusqu’à 1 000 étiquettes et par tranche de 1 000
 
 30 F
 
-pour impression d'étiquettes autocollantes :
-jusqu'à 1 000 étiquettes et par tranche de 1 000
-
-3°
+2° pour impression d’étiquettes autocollantes :
+jusqu’à 1 000 étiquettes et par tranche de 1 000
 
 50 F
 
-pour collage d'étiquettes :
-(pour services de l'administration cantonale et communale) jusqu'à 1 000 collages et par tranche de 1 000
-
-4°
-
-(pour services de l'administration cantonale et communale) jusqu'à 1 000 et par tranche de 1 000
-5°
+3° pour collage d’étiquettes :
+(pour services de l’administration cantonale et communale) jusqu’à 1 000 collages et par tranche de 1 000
 
 30 F
 
-pour mise sous enveloppe :
-pour une opération nécessitant une programmation spécifique, une somme représentant les frais usuels,
-mais au maximum
+4° pour mise sous enveloppe :
+(pour services de l’administration cantonale et communale) jusqu’à 1 000 et par tranche de 1 000
 
 50 F
-5 000 F(3)
 
+5° pour une opération nécessitant une programmation spécifique, une somme représentant les frais usuels, mais au maximum
 Support microfilm
 
-c)
-
-microfilm du fichier de la population, deux fois par année, y compris les mutations
-mensuelles :
+c) microfilm du fichier de la population, deux fois par année, y compris les mutations mensuelles :
 par mois
 
 100 F
-
 Support magnétique
 
-d)
-
-listes d'adresses ou de données statistiques sur bandes magnétiques ou disquettes (support à fournir par le requérant) :
-1°
-
-jusqu'à 1 000 adresses et par tranche de 1 000
+d) listes d’adresses ou de données statistiques sur bandes magnétiques ou disquettes (support à fournir par le requérant) :
+1° jusqu’à 1 000 adresses et par tranche de 1 000
 
 250 F
 
-2°
+5 000 F(3)
 
-par liste de données statistiques
+2° par liste de données statistiques
 
 250 F
 
 Art. 6 Clause abrogatoire
 Les règlements suivants sont abrogés :
-a) le règlement sur les renseignements fournis par le bureau du contrôle de l'habitant aux institutions d'utilité publique, du 22 février 1927;
-b) le règlement fixant le tarif pour l'impression des rôles électoraux, du 11 novembre 1960.
+a) le règlement sur les renseignements fournis par le bureau du contrôle de l’habitant aux institutions d’utilité publique, du 22 février 1927;
+b) le règlement fixant le tarif pour l’impression des rôles électoraux, du 11 novembre 1960.
 
 RSG
 
@@ -163,6 +142,7 @@ personnelles et statistiques
 24.02.1993
 22.12.1993
 28.02.2006
+18.05.2010
 
 26.10.1985
 19.06.1986
@@ -171,6 +151,7 @@ personnelles et statistiques
 25.05.1993
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 1/3-4, 5
@@ -180,3 +161,4 @@ Modifications :
 5. n.t. : intitulé du règlement, 1/1, 1/4, 4/2
 6. n.t. : dénomination du département (4/5)
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
+8. n.t. : rectification selon 7C/1, B 2 05 (4/5)
