@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et les communes"
 lang: "fr"
-version: "2009-08-27"
-source: "https://www.lexfind.ch/tolv/169629/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 23 janvier 1974
 (Entrée en vigueur : 1 er février 1974)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les étrangers, du 16 décembre 2005; (19)
 vu l'ordonnance du Conseil fédéral sur les émoluments perçus en application de la loi fédérale sur les étrangers, du 24 octobre 2007 (ci-après : l’ordonnance), (19)
 arrête :
@@ -36,8 +36,8 @@ son conjoint.
 3 L'office est autorisé à fournir au sous-bailleur, contre paiement d'une taxe et sur présentation du contrat de bail principal et du contrat de sous-location, l'adresse et l'état civil du souslocataire, ainsi que les nom, prénom et adresse de son conjoint.
 4 L'office est autorisé à fournir aux services de l'Etat, des autres cantons et de la Confédération, aux communes et aux établissements de droit public, ainsi qu'au conseil de surveillance
 du marché de l'emploi et à ses groupes de travail, les renseignements nécessaires à l'accomplissement de leurs tâches.
-5 Le département des institutions peut, sur demande dûment motivée et contre paiement d'une taxe, autoriser la communication d'informations au public en dérogation au présent
-règlement.
+5 Le département de la sécurité, de la police et de l’environnement (21) peut, sur demande dûment motivée et contre paiement d'une taxe, autoriser la communication d'informations au
+public en dérogation au présent règlement.
 6 L’office peut fournir aux particuliers, contre paiement d'une taxe, sur leur état personnel, d’autres renseignements et délivrer des attestations. Il ne peut attester que des séjours
 légaux.
 Renseignements sur une personne décédée
@@ -281,6 +281,10 @@ vigueur
 
 27.08.2009
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 4/c
 2. n.t. : 4-5, 7
@@ -304,3 +308,4 @@ Modifications :
 a. : 7/c
 20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
 n.t. : intitulé du règlement, 1, 2, 3, 4/1 phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
+21. n.t. : rectification selon 7C/1, B 2 05 (1/5)
