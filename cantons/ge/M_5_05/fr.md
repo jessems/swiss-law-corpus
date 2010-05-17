@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177174/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 4 Restrictions
 Demeurent réservées les dispositions en matière de police des épizooties.
 Art. 5 Autorité compétente
 1 La haute surveillance appartient au Conseil d’Etat.
-2 Le département du territoire (4) (ci-après : le département) est l’autorité compétente pour l’application de la présente loi. (2)
+2 Le département de l’intérieur et de la mobilité (9) (ci-après : département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 Chapitre II Protection des espèces animales
 Art. 6 Etendue de la protection
@@ -249,6 +249,7 @@ Entrée en vigueur
 17.11.2006
 04.05.2007
 11.11.2008
+18.05.2010
 
 25.06.1994
 01.01.2000
@@ -258,6 +259,7 @@ Entrée en vigueur
 27.01.2007
 01.01.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
@@ -268,3 +270,4 @@ Modifications :
 6. n.t. : 42
 7. n. : 40/d, 40/e, 40/f; n.t. : 39
 8. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3)
+9. n.t. : rectification selon 7C/1, B 2 05 (5/2)
