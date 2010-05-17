@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2007-06-21"
-source: "https://www.lexfind.ch/tolv/177523/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -19,20 +19,20 @@ Tableau historique
 du 15 décembre 1982
 (Entrée en vigueur : 1 er janvier 1983)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Dispositions générales
-1 Le département des institutions (15) (ci-après : le département), soit pour lui, le service financier ou les services intéressés perçoivent, à raison des prestations particulières de la
-police, frais en sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l’administration cantonale, du 15
-septembre 1975, et au tarif ci-dessous.
+1 Le département de la sécurité, de la police et de l’environnement (18) (ci‑après : département), soit pour lui le service financier ou les services intéressés, perçoit, à raison des
+prestations particulières de la police, frais en sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de
+l’administration cantonale, du 15 septembre 1975, et au tarif ci-dessous.
 2 Sur requête de la personne dépourvue de ressources suffisantes, les émoluments peuvent être remis partiellement ou totalement.
 Art. 2
 1 Les frais engagés lors d’accidents, de sinistres ou d’interventions, nécessités par un intérêt général ou privé, sont à la charge de ceux qui ont provoqué l’intervention, des intéressés
 ou de leurs ayants droit.
 2 Le département est chargé de recouvrer, auprès des personnes désignées ci‑dessus, le remboursement et le paiement des frais et émoluments.
 Art. 3 (16) Interventions de police
-a) services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules ou de transports spéciaux,
-surveillance et accompagnement :
+a) services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules ou de transports
+spéciaux, surveillance et accompagnement :
 1° émolument de base
 
 100 F
@@ -92,8 +92,7 @@ b) dispositifs d’alarme sonore extérieure : délivrance de l’autorisation
 
 500 F
 
-c) pour chaque intervention de la police provoquée par une fausse alerte en rapport avec une alarme sonore intérieure ou tout autre
-dispositif
+c) pour chaque intervention de la police provoquée par une fausse alerte en rapport avec une alarme sonore intérieure ou tout autre dispositif
 
 500 F
 
@@ -141,11 +140,12 @@ h) macaron pour médecin, huissier, etc.
 – renouvellement
 i) autres autorisations
 
+Art. 5A (17)
+Art. 6 (16) Rapports et plans d’accidents
+
 50 F
 100 à 500 F
 
-Art. 5A (17)
-Art. 6 (16) Rapports et plans d’accidents
 a) rapport d’accident avec ou sans croquis
 
 100 F
@@ -155,10 +155,10 @@ b) constat de dégâts matériels
 50 F
 
 c) rapport de renseignements
-d) autres plans, croquis, rapports ou constats
 
 30 F
-100 à 500 F
+
+d) autres plans, croquis, rapports ou constats 100 à 500 F
 
 Art. 7 (16) Levées de corps, inhumations et exhumations
 a) levée de corps (sur ordre de l’officier de police)
@@ -202,14 +202,10 @@ g) autres constats, laissez-passer ou interventions
 200 F
 
 Art. 8 (16) Travaux de services spécialisés
-1
-
-Police technique et scientifique :
+1 Police technique et scientifique :
 a) photographie noir/blanc ou photocopie de photographie noir/blanc
 
 30 F
-
-2
 
 b) photographie couleur ou photocopie de photographie couleur
 
@@ -223,7 +219,7 @@ d) prise d'empreinte
 
 50 F
 
-Criminalité informatique :
+2 Criminalité informatique :
 examen, expertise, croquis, etc., par heure
 
 100 F
@@ -325,6 +321,7 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 13.06.2007
+18.05.2010
 
 17.10.1985
 13.02.1986
@@ -343,6 +340,7 @@ Entrée en vigueur
 28.02.2006
 01.01.2007
 21.06.2007
+18.05.2010
 
 Modifications :
 1. a. : 3/e
@@ -362,3 +360,4 @@ Modifications :
 15. n.t. : rectification selon 7C/1, B 2 05 (1)
 16. n.t. : 3, 4, 5, 5A, 6, 7, 8, 10, 11
 17. a. : 5A
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
