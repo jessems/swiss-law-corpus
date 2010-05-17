@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.18"
 title: "Règlement sur la location de canalisations destinées à la télécommunication, propriété de l'Etat de Genève"
 lang: "fr"
-version: "2006-12-30"
-source: "https://www.lexfind.ch/tolv/178949/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31754"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ Tableau historique
 du 20 décembre 2006
 (Entrée en vigueur : 30 décembre 2006)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 9 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, arrête :
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l'article 9 de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993,
+arrête :
 
 Chapitre I Introduction
 Art. 1 Disposition générale
@@ -39,12 +40,12 @@ Art. 4 Location annuelle
 2 Un émolument de 10 F par mètre linéaire est perçu chaque année pour un câble d'un diamètre supérieur à 30 mm.
 Art. 5 Demande de mise à disposition
 Les demandes de mise à disposition de canalisations et d'infrastructures souterraines destinées à la télécommunication et au contrôle à distance, propriété de l'Etat de Genève, doivent
-être adressées au service des systèmes d'information et de géomatique du département du territoire.
+être adressées au service des systèmes d'information et de géomatique du département de l’intérieur et de la mobilité(1).
 Art. 6 Exonération
 1 Les communes genevoises et l'Association des communes genevoises peuvent être exonérées des émoluments mentionnés à l'article 4, lorsque l'utilisation de l'infrastructure permet
 la réalisation d'un réseau informatique à haut débit entre les administrations communales et l'administration cantonale et pour autant que celui-ci soit utilisé pour le transport
 d'informations administratives.
-2 Le Conseiller d'Etat en charge du département du territoire est compétent pour statuer sur les demandes d'exonération.
+2 Le conseiller d'Etat chargé du département de l’intérieur et de la mobilité (1) est compétent pour statuer sur les demandes d'exonération.
 3 Les communes genevoises et l'Association des communes genevoises doivent assurer la réciprocité dans le cas où le développement du réseau cantonal nécessite l'utilisation des
 infrastructures communales.
 Art. 7 Contrat de location
@@ -62,10 +63,17 @@ L 1 10.18
 
 R sur la location de canalisations destinées à la télécommunication, propriété de l’Etat de Genève
 
-Modification : néant
-
 Date d'adoption
-20.12.2006
 
 Entrée en vigueur
+
+20.12.2006
+
 30.12.2006
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (5, 6/2)
