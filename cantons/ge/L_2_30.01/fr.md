@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/178026/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 31 août 1988
 (Entrée en vigueur : 22 septembre 1988)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 160C de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur l’énergie, du 18 septembre 1986 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Sauf disposition contraire du présent règlement, le département du territoire (11) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
+1 Sauf disposition contraire du présent règlement, le département chargé de l’environnement (17) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
 2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service de l’énergie (13) (ci-après : service) peut exercer les attributions du
 département pour celui-ci.
 Art. 2 Collaboration
@@ -199,8 +199,8 @@ Calcul
 
 2 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés appliquant un tarif fixé en vue du calcul et de la notification de l’indice de dépense de
 chaleur.
-3 Le propriétaire d’un bâtiment assujetti au calcul de l’indice de dépense de chaleur ou son représentant (ci-après : le mandant) est tenu de mandater chaque année un
-concessionnaire de son choix en lui communiquant toutes les données nécessaires.
+3 Le propriétaire d’un bâtiment assujetti au calcul de l’indice de dépense de chaleur ou son représentant (ci-après : mandant) est tenu de mandater chaque année un concessionnaire
+de son choix en lui communiquant toutes les données nécessaires.
 4 Le concessionnaire procède au calcul et transmet le résultat au département et au mandant en mentionnant la possibilité de déposer une réclamation.
 5 En cas de réclamation dans le délai de 30 jours, le département fait procéder à un nouveau calcul par un autre concessionnaire de son choix, aux frais du mandant. Est retenue la
 moins élevée des deux valeurs de l’indice.
@@ -515,6 +515,7 @@ Entrée en vigueur
 08.12.2008
 18.02.2009
 03.06.2009
+18.05.2010
 
 28.02.2006
 31.07.2008
@@ -522,6 +523,7 @@ Entrée en vigueur
 16.12.2008
 01.01.2009
 11.06.2009
+18.05.2010
 
 Modifications :
 1. n. : 13A-13C; n.t. : 13
@@ -544,3 +546,4 @@ a. : 8
 14. n. : section 5 du chap. IV, 26A
 15. a. : chap. V, 27, 28, 28A, 28B
 16. n.t. : 21/5
+17. n.t. : rectification selon 7C/1, B 2 05 (1/1)
