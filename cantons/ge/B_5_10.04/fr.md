@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2009-05-07"
-source: "https://www.lexfind.ch/tolv/173789/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ Tableau historique
 du 12 juin 2002
 (Entrée en vigueur : 1 er septembre 2002)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance d'application, du 19 novembre 2003; (8)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’étude, du 18 février 1993;
 vu le règlement concernant la reconnaissance des diplômes d’enseignement pour les écoles de maturité, du 4 juin 1998;
-vu la loi sur l'instruction publique, du 6 novembre 1940 (ci-après : loi sur l’instruction publique), en particulier ses articles 120 à 131, 134 à 138, et 153 à 155; (7)
-vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : loi sur le
+vu la loi sur l'instruction publique, du 6 novembre 1940 (ci-après : la loi sur l’instruction publique), en particulier ses articles 120 à 131, 134 à 138, et 153 à 155; (7)
+vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi sur le
 traitement);
 vu le règlement concernant la formation professionnelle initiale en emploi des maîtresses et maîtres de l’enseignement secondaire, du 30 août 2000,
 arrête :
@@ -42,16 +42,17 @@ e) les remplaçantes et remplaçants.
 
 Chapitre II Conditions générales de travail
 Art. 1A (11) Autorité compétente
-1 La conseillère ou le conseiller d'Etat en charge du département de l'instruction publique est l'autorité compétente pour la catégorie des fonctionnaires sous sa responsabilité.
+1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (17) (ci-après : département) est l'autorité compétente pour la catégorie
+des fonctionnaires sous sa responsabilité.
 2 La directrice ou le directeur de l'établissement scolaire de rattachement est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et
-l'augmentation du taux d'activité peuvent être soumis à l'accord du secrétaire général ou de la secrétaire générale par la conseillère ou le conseiller d'Etat en charge du département.
+l'augmentation du taux d'activité peuvent être soumis à l'accord du secrétaire général ou de la secrétaire générale par la conseillère ou le conseiller d'Etat chargé du département.
 3 Demeurent réservées :
 a) les compétences spécifiques prévues par le règlement;
 b) la décision de retrait du droit d'enseigner pour une durée limitée, conformément à l'article 12B de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du
-18 février 1993, de la compétence du Conseil d'Etat dans les cas où celui-ci prononce la révocation, et de celle de la conseillère ou du conseiller d'Etat en charge du département
+18 février 1993, de la compétence du Conseil d'Etat dans les cas où celui-ci prononce la révocation, et de celle de la conseillère ou du conseiller d'Etat chargé du département
 dans les autres cas.
 4 L'autorité compétente agit d'entente avec le service du personnel compétent du département. En cas de divergences entre l'autorité de décision et le service du personnel compétent
-du département, ou entre la conseillère ou le conseiller d'Etat en charge du département et l'office du personnel de l'Etat, l'autorité supérieure tranche.
+du département, ou entre la conseillère ou le conseiller d'Etat chargé du département et l'office du personnel de l'Etat, l'autorité supérieure tranche.
 Art. 2 Organisation du travail
 1 L'organisation de l’enseignement doit être conçue de telle sorte qu’elle assure des conditions de travail satisfaisantes aux membres du corps enseignant et leur permette de faire
 valoir leur personnalité, leurs aptitudes professionnelles et leurs facultés d’initiative. Des mesures en vue de l'intégration de personnes handicapées font l'objet d'une attention
@@ -119,19 +120,19 @@ restent passibles des peines prévues par les dispositions pénales fédérales 
 Art. 15 Inventions
 1 Les inventions, brevetables ou non, les créations, les manuels et le matériel d’enseignement qu’une maîtresse ou un maître a réalisés ou auxquels il a participé en exécution d’un
 mandat prévu par son cahier des charges, appartiennent à l’Etat.
-2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale équitable fixée par la conseillère ou le conseiller d'Etat en charge du
+2 Si l'invention a une réelle importance économique pour l'Etat, son auteur a droit à une récompense spéciale équitable fixée par la conseillère ou le conseiller d'Etat chargé du
 département.(11)
 3 Par accord écrit, l’Etat peut se réserver un droit sur les inventions qu’un membre du personnel enseignant a réalisées dans l’exercice de son activité au service de l’Etat, mais en
 dehors de l’exécution de son cahier des charges.
-4 L'auteur de l'invention en informe par écrit et par la voie de service la conseillère ou le conseiller d'Etat en charge du département. Celui-ci lui fait savoir par écrit, dans un délai de
-trois mois au maximum, si l'Etat entend utiliser l'invention, les créations, les manuels ou le matériel d'enseignement, ou les lui laisser exploiter personnellement.(11)
+4 L'auteur de l'invention en informe par écrit et par la voie de service la conseillère ou le conseiller d'Etat chargé du département. Celui-ci lui fait savoir par écrit, dans un délai de 3 mois
+au maximum, si l'Etat entend utiliser l'invention, les créations, les manuels ou le matériel d'enseignement, ou les lui laisser exploiter personnellement.(11)
 5 Lorsque l'Etat acquiert une invention, conformément à l'alinéa 4, il verse à son auteur une rétribution spéciale équitable compte tenu de toutes les circonstances, notamment de la
 valeur économique de l'invention, de la collaboration de l'Etat et des membres de son personnel, de l'usage qui a été fait de ses installations ainsi que des dépenses de l'inventeur. (11)
 Art. 16 Suggestions
 1 Tout membre du corps enseignant est invité à formuler des suggestions en vue d’améliorations organiques, techniques ou économiques.
-2 Les suggestions originales présentant des avantages durables pour un service ou une école donnent lieu à une prime fixée par la conseillère ou le conseiller d'Etat en charge du
+2 Les suggestions originales présentant des avantages durables pour un service ou une école donnent lieu à une prime fixée par la conseillère ou le conseiller d'Etat chargé du
 département.(11)
-3 Les suggestions doivent être formulées par écrit et transmises par la voie de service à la conseillère ou au conseiller d'Etat en charge du département. (11)
+3 Les suggestions doivent être formulées par écrit et transmises par la voie de service à la conseillère ou au conseiller d'Etat chargé du département. (11)
 Art. 17 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé fonctionnaire ou
 fait acte de candidature à un autre poste de l’administration.
@@ -318,7 +319,7 @@ cours d'une carrière. (11)
 3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir aux directions générales concernées avant le 30 avril.
 4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (14)
-5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat en charge du
+5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
 département.(11)
 6 A l’expiration du congé, le droit au travail est garanti.
 7 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction à la fin des 3 ans.
@@ -342,7 +343,7 @@ Art. 37 Service obligatoire
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoire, le membre du personnel enseignant de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l'école de recrue ou le service civil de remplacement.
-3 La conseillère ou le conseiller d'Etat en charge du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
+3 La conseillère ou le conseiller d'Etat chargé du département peut réduire ou supprimer le traitement lorsque le membre du personnel enseignant accomplit un service volontaire ou
 subit une peine d'arrêts en dehors du service, ou si l'Etat devait être mis abusivement à contribution en payant le traitement entier.(11)
 4 Durant une période d’avancement, le membre du personnel enseignant a droit à la totalité de son traitement. Il doit toutefois s’engager par écrit à rester au service de l’Etat au moins
 deux ans après cette période.
@@ -386,10 +387,10 @@ Nul ne peut être licencié pour fait syndical.
 Titre II Dispositions relatives aux fonctionnaires
 Chapitre I Définition, nomination, le cas échéant stabilisation, affectation
 Art. 42(11) Fonctionnaire
-Est un fonctionnaire une maîtresse ou un maître qui est au bénéfice d'une nomination, ou, le cas échéant, d'une stabilisation de la conseillère ou du conseiller d'Etat en charge du
+Est un fonctionnaire une maîtresse ou un maître qui est au bénéfice d'une nomination, ou, le cas échéant, d'une stabilisation de la conseillère ou du conseiller d'Etat chargé du
 département.
 Art. 43(11) Autorité de nomination, le cas échéant de stabilisation
-La nomination, le cas échéant, la stabilisation, sont du ressort de la conseillère ou du conseiller d'Etat en charge du département qui agit d'entente avec l'office du personnel de l'Etat.
+La nomination, le cas échéant, la stabilisation, sont du ressort de la conseillère ou du conseiller d'Etat chargé du département qui agit d'entente avec l'office du personnel de l'Etat.
 Art. 44 Nature de l’engagement
 La nomination, le cas échéant la stabilisation, sont des actes administratifs soumis à l’accord de l’intéressé ou demandés par lui.
 Art. 45 Conditions
@@ -398,10 +399,10 @@ a) avoir satisfait aux dispositions légales et réglementaires relatives à la 
 b) être majeure, capable d’exercer ses droits civils, et jouir d’une bonne réputation;
 c) être occupée à 50% au moins de l’horaire normal de travail, sauf dans des situations particulières justifiées.
 Art. 46 Procédure
-1 La demande de nomination, le cas échéant de stabilisation, est soumise à la conseillère ou au conseiller d'Etat en charge du département. (11)
+1 La demande de nomination, le cas échéant de stabilisation, est soumise à la conseillère ou au conseiller d'Etat chargé du département. (11)
 2 En principe, la nomination intervient après 2 années passées au service du département. Dans l'enseignement secondaire, elle intervient de surcroît une année scolaire après
 l'obtention du certificat d'aptitude à l'enseignement secondaire ou du certificat de formation pédagogique, acquis en emploi. (6)
-3 Si la demande est agréée, la conseillère ou le conseiller d'Etat en charge du département adresse une lettre de nomination, le cas échéant, de stabilisation à l'intéressée ou
+3 Si la demande est agréée, la conseillère ou le conseiller d'Etat chargé du département adresse une lettre de nomination, le cas échéant, de stabilisation à l'intéressée ou
 l’intéressé. (11)
 Art. 47(11) Lettre de nomination
 1 La lettre de nomination, le cas échéant, de stabilisation, mentionne notamment :
@@ -409,8 +410,8 @@ a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement initial;
 d) l'affiliation à la caisse de prévoyance du personnel enseignant.
-2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre de la conseillère ou du conseiller d'Etat en charge du département pour les lettres a et
-c, du secrétaire général, respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la conseillère ou le conseiller d'Etat, pour la lettre b.
+2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre de la conseillère ou du conseiller d'Etat chargé du département pour les lettres a et c,
+du secrétaire général, respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la conseillère ou le conseiller d'Etat, pour la lettre b.
 Art. 48(11)
 Art. 49 Affectation
 1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
@@ -471,7 +472,7 @@ Art. 56(7) Sanctions disciplinaires
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction;
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
@@ -520,7 +521,7 @@ Art. 61 Mise à la retraite
 1 La limite d’âge est fixée :
 a) à 62 ans pour les maîtresses et maîtres de l’enseignement primaire;
 b) à 65 ans pour les maîtresses et maîtres de l’enseignement secondaire.
-2 La mise à la retraite fait l'objet d'une lettre de la conseillère ou du conseiller d'Etat en charge du département notifiée 3 mois à l'avance. (11)
+2 La mise à la retraite fait l'objet d'une lettre de la conseillère ou du conseiller d'Etat chargé du département notifiée 3 mois à l'avance. (11)
 Art. 62(7) Suppression d'un poste
 1 En cas de diminution des possibilités d'enseignement dans une discipline, le département prend en charge les frais de recyclage qu'il impose à la maîtresse ou au maître.
 2 Lorsque, pour des motifs de réorganisation ou de restructuration d'un ou de plusieurs établissements scolaires ou de services, un poste occupé par un membre du personnel
@@ -536,23 +537,23 @@ ou toute autre entité qui se réfère, pour son personnel, à la présente loi 
 du 4 décembre 1997.
 8 Les statuts de la caisse de prévoyance sont réservés.
 Art. 63 Invalidité
-1 La conseillère ou le conseiller d'Etat en charge du département peut mettre fin aux rapports de service d'entente avec l'office du personnel de l'Etat lorsqu'un fonctionnaire n'est plus
-en mesure, pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service d'entente avec l'office du personnel de l'Etat lorsqu'un fonctionnaire n'est plus en
+mesure, pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction. (11)
 
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser le fonctionnaire dans une autre fonction.
-3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par la conseillère ou le conseiller d'Etat en charge du département, la caisse de
+3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par la conseillère ou le conseiller d'Etat chargé du département, la caisse de
 prévoyance et le fonctionnaire, doit être constatée à la suite d'un examen médical approfondi pratiqué par le médecin-conseil de l'Etat en collaboration avec le médecin de la caisse de
 prévoyance et le ou les médecins traitants de l'intéressée ou de l’intéressé.(11)
 4 Les statuts de la caisse de prévoyance sont réservés.
 Art. 64(7) Résiliation des rapports de service pour motif fondé
-1 La conseillère ou le conseiller d'Etat en charge du département peut, pour motif fondé, résilier, d'entente avec l'office du personnel de l'Etat, les rapports de service d'un fonctionnaire
-ou d'une fonctionnaire. La décision est motivée.(11)
+1 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier, d'entente avec l'office du personnel de l'Etat, les rapports de service d'un fonctionnaire ou
+d'une fonctionnaire. La décision est motivée. (11)
 2 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 a) l'insuffisance des prestations;
 b) l'inaptitude à remplir les exigences du poste;
 c) la disparition durable d'un motif d'engagement.
 3 Le délai de résiliation est de 3 mois pour la fin d'un mois.
-4 Lorsque l'intérêt des élèves l'exige, le conseiller ou la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
+4 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 64A(7) Reclassement
@@ -573,8 +574,8 @@ Art. 65(16) Recours
 Tribunal administratif.
 2 Le recours est déposé au greffe du Tribunal administratif.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département.
-La décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
+4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
+décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
 
@@ -642,7 +643,7 @@ Les chargées et chargés d'enseignement qui enfreignent leurs devoirs de servic
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 75A(7) Procédure
@@ -667,7 +668,7 @@ c) si les prestations professionnelles sont jugées insuffisantes. (7)
 4 Dans la mesure où leur engagement a duré, d’une part, plus d’une année scolaire, et d’autre part, a porté sur un poste d’enseignement, les chargées et chargés d’enseignement dont
 les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
 Art. 78(7) Résiliation avant la fin de l’année scolaire
-1 Le conseiller d'Etat en charge du département peut mettre fin aux rapports de service :
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
@@ -677,8 +678,8 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
 2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
 Art. 79 Invalidité
-1 La conseillère ou le conseiller d'Etat en charge du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour
-des raisons de santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
+raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la chargée ou le chargé d’enseignement dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la chargée ou le chargé
 d’enseignement, doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et
@@ -691,8 +692,8 @@ Art. 80(16) Recours
 auprès du Tribunal administratif.
 2 Le recours est déposé au greffe du Tribunal administratif.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département.
-La décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
+décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
 
@@ -701,7 +702,7 @@ professionnel des maîtresses et maîtres
 Art. 81 Enseignement primaire
 1 La direction générale de l’enseignement primaire institue une commission paritaire sous la dénomination « commission paritaire de la formation ».
 2 La commission paritaire de la formation délibère et se prononce sur les questions concernant la formation initiale du personnel enseignant; toute question importante traitée entre
-l’enseignement primaire et la section des sciences de l’éducation de l’université de Genève fait l’objet d’une concertation préalable entre la direction générale de l’enseignement
+l’enseignement primaire et la section des sciences de l’éducation de l’Université de Genève fait l’objet d’une concertation préalable entre la direction générale de l’enseignement
 primaire et l’association professionnelle représentative du personnel enseignant.
 3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
 Art. 82 Autres enseignements(10)
@@ -784,7 +785,7 @@ Art. 92(7) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 92A(7) Procédure
@@ -813,7 +814,7 @@ mai pour le début de l'année scolaire suivante.(7)
 5 Dans la mesure où leur engagement a duré, d'une part plus d'une année scolaire, et d'autre part a porté sur un poste d'enseignement, les maîtresses et maîtres en formation dont les
 rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
 Art. 95(7) Résiliation avant la fin de l'année scolaire
-1 Le conseiller d'Etat en charge du département peut mettre fin aux rapports de service :
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
@@ -823,7 +824,7 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 Dans ces cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître en formation.
 2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
 Art. 96 Invalidité
-1 La conseillère ou le conseiller d'Etat en charge du département peut mettre fin aux rapports de service lorsqu'une maîtresse ou un maître en formation n'est plus en mesure, pour des
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une maîtresse ou un maître en formation n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
 2 Il ne peut être mis fin aux rapports de service que s'il s'est avéré impossible de reclasser la maîtresse ou le maître en formation dans une autre fonction.
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par le département, la caisse de prévoyance et la maîtresse ou le maître en
@@ -837,8 +838,8 @@ Art. 97(16) Recours
 auprès du Tribunal administratif.
 2 Le recours est déposé au greffe du Tribunal administratif.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département.
-La décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
+décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
 
@@ -896,7 +897,7 @@ Art. 106 (7) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 106A(7) Procédure
@@ -918,7 +919,7 @@ d) si les prestations professionnelles sont jugées insuffisantes. (7)
 4 Dans la mesure où leur engagement a duré, d’une part plus d’une année scolaire, et d’autre part a porté sur un poste d’enseignement, les suppléantes et les suppléants dont les
 rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
 Art. 108 (7) Résiliation avant la fin de l’année scolaire
-1 Le conseiller d'Etat en charge du département peut mettre fin aux rapports de service :
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
@@ -934,8 +935,8 @@ annuel en proportion de la durée de l’activité exercée.
 3 Toutefois, le département peut compenser cette indemnité par la créance qu’il possède, pour rupture injustifiée, contre la suppléante ou le suppléant qui abandonne son poste en
 cours d’année sans raison valable. Dans ce cas, l’indemnité de vacances est ramenée à 6%, selon le même mode de calcul que ci-dessus.
 Art. 110 Invalidité
-1 La conseillère ou le conseiller d'Etat en charge du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons
-de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
+1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
+santé ou d'invalidité, de remplir ses devoirs de fonction.(11)
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la suppléante ou le suppléant dans une autre fonction.
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
@@ -947,8 +948,8 @@ Art. 111 (16) Recours
 1 Dans les cas prévus aux articles 35, 106, lettre b, 108, alinéa 1, lettre a, et 110, l'intéressé a le droit de recourir dans les 30 jours auprès du Tribunal administratif.
 2 Le recours est déposé au greffe du Tribunal administratif.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
-4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat en charge du département.
-La décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
+décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
 
@@ -1086,6 +1087,7 @@ a. : 48, 50
 14. n.t. : 31/2, 33/4
 15. n. : 30A; n.t. : 29/1c
 16. n.t. : 4/3, 65, 80, 97, 111
+17. n.t. : rectification selon 7C/1, B 2 05 (1A/1)
 
 21.04.2004 29.04.2004
 
@@ -1107,3 +1109,4 @@ a. : 48, 50
 18.12.2008 01.01.2009
 01.04.2009 09.04.2009
 29.04.2009 07.05.2009
+18.05.2010 18.05.2010
