@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.06"
 title: "Règlement fixant le tarif des émoluments du service de la mensuration officielle"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177127/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31573"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 13 décembre 2006
 (Entrée en vigueur : 21 décembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 vu les articles 94, alinéa 2 et 154 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
 arrête :
 
@@ -152,7 +152,7 @@ d) catégorie IV 120 F
 Chapitre III Dispositions finales et transitoires
 Art. 12 Département compétent
 Le service de la mensuration officielle (1) est chargé de l’application du présent règlement. Toute contestation relative à son application est tranchée définitivement par le chef du
-département du territoire.
+département de l’intérieur et de la mobilité(2).
 Art. 13 Clause abrogatoire
 Le règlement fixant le tarif des émoluments de la direction cantonale de la mensuration, du 9 juin 1997, est abrogé.
 Art. 14 Entrée en vigueur
@@ -175,8 +175,11 @@ Entrée en vigueur
 21.12.2006
 
 11.11.2008
+18.05.2010
 
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 1/3, 9, 12)
+2. n.t. : rectification selon 7C/1, B 2 05 (12)
