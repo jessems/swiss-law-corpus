@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 75.03"
 title: "Règlement instituant une commission consultative en matière d'addictions"
 lang: "fr"
-version: "2006-03-09"
-source: "https://www.lexfind.ch/tolv/171865/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171866/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31080"
 format: "pdf"
 ---
@@ -19,10 +19,10 @@ Tableau historique
 du 18 février 1981
 (Entrée en vigueur : 1 er mars 1981)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (6) Dénomination
-Sous la dénomination « commission consultative en matière d'addictions » (ci-après : la commission) est constituée une commission consultative regroupant des représentants des
+Sous la dénomination « commission consultative en matière d'addictions » (ci‑après : la commission) est constituée une commission consultative regroupant des représentants des
 pouvoirs publics et des personnes expérimentées provenant des milieux privés. Sa composition et ses compétences font l'objet du présent règlement. Elle est rattachée au département
 de la solidarité et de l'emploi.
 Art. 2 Mission et compétences
@@ -35,17 +35,17 @@ d) d'émettre des préavis, sur demande du Conseil d'Etat, à propos de question
 Art. 3 (6) Composition
 1 La commission se compose de la manière suivante :
 a) un président n'appartenant pas aux cadres de la fonction publique;
-b) sept représentants de l'Etat, soit :
-1° un représentant du département de la solidarité et de l'emploi;
-2° un représentant de l'Hospice général ;
-3° un représentant du département de l'économie et de la santé;
-4° un représentant des Hôpitaux universitaires de Genève;
-5° un représentant du service de probation et d'insertion;
-6° un représentant de la police;
-7° un représentant du département de l'instruction publique;
-c) un représentant du pouvoir judiciaire;
-d) sept représentants des milieux privés ayant une expérience particulière dans ce domaine.
-2 Le président ainsi que deux membres désignés par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
+b) 7 représentants de l'Etat, soit :
+1° 1 représentant du département de la solidarité et de l'emploi,
+2° 1 représentant de l'Hospice général,
+3° 1 représentant du département des affaires régionales, de l'économie et de la santé (7),
+4° 1 représentant des Hôpitaux universitaires de Genève,
+5° 1 représentant du service de probation et d'insertion,
+6° 1 représentant de la police,
+7° 1 représentant du département de l'instruction publique, de la culture et du sport (7);
+c) 1 représentant du pouvoir judiciaire;
+d) 7 représentants des milieux privés ayant une expérience particulière dans ce domaine.
+2 Le président ainsi que 2 membres désignés par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
 3 Sauf circonstances particulières, la commission est nommée pour une période de quatre ans par le Conseil d’Etat.
 Art. 4 Fonctionnement
 1 La commission se réunit en séance plénière aussi souvent que cela est nécessaire, mais au moins 3 fois par an.
@@ -60,7 +60,7 @@ délibérations.(6)
 soumises à l'approbation de la commission à sa première séance utile. (6)
 Art. 6 (6) Rapports
 La commission présente un rapport quadriennal et, selon nécessité, des rapports intermédiaires ou particuliers au Conseil d'Etat, spontanément ou sur demande, par l'entremise du
-conseiller d'Etat en chargedu département de la solidarité et de l'emploi.
+conseiller d'Etat chargé du département de la solidarité et de l'emploi.
 Art. 7 (6) Budget
 Le budget de fonctionnement de la commission émarge au budget du département de la solidarité et de l'emploi.
 Art. 8 Entrée en vigueur
@@ -91,6 +91,7 @@ Entrée en vigueur
 18.02.1998
 23.03.2005
 01.03.2006
+18.05.2010
 
 13.02.1986
 14.12.1989
@@ -98,6 +99,7 @@ Entrée en vigueur
 26.02.1998
 02.04.2005
 09.03.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 3/1b, 3/1d
@@ -106,3 +108,4 @@ Modifications :
 4. n.t. : 3/1
 5. n.t. : 3/1b ch. 3
 6. n.t. : intitulé du règlement, 1, 2/1, 3, 4/4, 5/2-3, 6, 7
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1b 3°, 3/1b 7°)
