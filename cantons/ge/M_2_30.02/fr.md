@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175558/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -20,17 +20,16 @@ Tableau historique
 du 20 avril 1994
 (Entrée en vigueur : 28 avril 1994)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 70 à 77 et 177 et 178 de la loi fédérale sur l'agriculture, du 29 avril 1998; (3)
-vu l'ordonnance sur les paiements directs, du 7 décembre 1998; (3)
-vu l'ordonnance sur les contributions à la culture des champs, du 7 décembre 1998; (3)
-(ci-après : ordonnances fédérales),
+vu l'ordonnance sur les paiements directs, du 7 décembre 1998, et l'ordonnance sur les contributions à la culture des champs, du 7 décembre 1998 (ci-après : ordonnances
+fédérales),(3)
 arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 Direction générale de l’agriculture (5)
-1 Le département du territoire (4) (ci-après : département), soit pour lui la direction générale de l’agriculture (5) (ci-après : direction générale (5)), est l'autorité compétente au sens des
-ordonnances fédérales.(3)
+1 Le département de l’intérieur et de la mobilité (6) (ci-après : département), soit pour lui la direction générale de l’agriculture (5) (ci-après : la direction générale (5)), est l'autorité
+compétente au sens des ordonnances fédérales.(3)
 2 La direction générale (5) assume la fonction d’office de la culture des champs.
 3 Pour accomplir ses tâches, la direction générale (5) s'assure la collaboration :
 a) d'experts cantonaux à la culture des champs;
@@ -139,9 +138,11 @@ champs
 
 28.02.2006
 11.11.2008
+18.05.2010
 
 28.02.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n. : 14A
@@ -151,3 +152,4 @@ n.t. : intitulé du règlement, 1°-3°cons., 1/1, 2, 3, 5 (note), 10/2, 12, 15-
 a. : 6-7, 11
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 1/2, 1/3, 2/1, 2/2, 4, 5/1, 5/3, 5/4, 8/4, 9/1, 9/3, 10/1, 10/3, 10/4, 13/1, 13/2, 14A, 16/1, 17, 18 (note), 18, 19)
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
