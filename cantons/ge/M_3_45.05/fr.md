@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.05"
 title: "Règlement d'exécution sur l'interdiction des chiens dangereux"
 lang: "fr"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/179252/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31788"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 avril 2008
 (Entrée en vigueur : 25 février 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 178C et 182, alinéa 4, de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution);
 vu la loi fédérale sur la protection des animaux, du 9 mars 1978, notamment les articles 1, 2 et 22,
 arrête :
@@ -28,8 +28,8 @@ Art. 1 But
 2 Il règle également le statut des chiens appartenant à des races dites d'attaque se trouvant légalement sur le territoire du canton au moment de l'entrée en vigueur du présent
 règlement, au sens de l'article 182, alinéa 4, de la constitution.
 Art. 2 Autorité compétente
-Le service de la consommation et des affaires vétérinaires (ci-après : service) est compétent pour l'application du présent règlement, en collaboration avec le département des
-institutions et les communes.
+Le service de la consommation et des affaires vétérinaires (ci-après : service) est compétent pour l'application du présent règlement, en collaboration avec le département de la
+sécurité, de la police et de l’environnement(2) et les communes.
 Art. 3 Définitions
 1 Sont considérés comme dangereux, les chiens appartenant à des races dites d'attaque (type molosse), selon la classification cynologique dont la liste est fixée à l'article 27 du
 règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 17 décembre 2007, ainsi que les croisements issus de ces races.
@@ -65,7 +65,7 @@ constitution.
 Art. 7 Emoluments
 1 Conformément à l'article 27A de la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003, le service perçoit un émolument pour toute décision,
 autorisation et intervention.
-2 Le règlement fixant les émoluments perçus par le département de l'économie et de la santé et ses services, du 22 août 2006, est applicable.
+2 Le règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé (2) et ses services, du 22 août 2006, est applicable.
 3 Les autorisations ne sont délivrées que contre paiement des émoluments.
 Art. 8 Entrée en vigueur
 Le présent règlement entre en vigueur le 25 février 2008.
@@ -95,8 +95,11 @@ Entrée en vigueur
 25.02.2008
 
 15.09.2008
+18.05.2010
 
 01.10.2008
+18.05.2010
 
-Modification :
+Modifications :
 1. n. : 9/2
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 7/2)
