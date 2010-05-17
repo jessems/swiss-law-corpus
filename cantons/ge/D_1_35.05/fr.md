@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 35.05"
 title: "Règlement relatif à la répartition du produit des amendes"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/175348/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175349/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31412"
 format: "pdf"
 ---
@@ -19,17 +19,17 @@ Tableau historique
 du 27 février 1951
 (Entrée en vigueur : 8 mars 1951)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Article unique (3)
 La répartition du produit des amendes relatives aux contraventions est fixée comme suit : (8)
-a) le produit des amendes dont l'encaissement ou le recouvrement est opéré par la commune revient à celle-ci; le produit des amendes dont l'encaissement ou le recouvrement
-est opéré par la police revient à l'Etat; (8)
-b) l'Etat et les communes versent au fonds piscicole un tiers du produit des amendes pour infractions aux lois et règlements sur la pêche et sur la chasse; (8)
+a) le produit des amendes dont l’encaissement ou le recouvrement est opéré par la commune revient à celle-ci; le produit des amendes dont l’encaissement ou le recouvrement
+est opéré par la police revient à l’Etat;(8)
+b) l’Etat et les communes versent au fonds piscicole un tiers du produit des amendes pour infractions aux lois et règlements sur la pêche et sur la chasse; (8)
 c) le produit des amendes relatives aux infractions aux lois et règlements cantonaux et fédéraux concernant la police des forêts est versé au fonds forestier cantonal;
-d) le produit des amendes infligées par l'office vétérinaire cantonal pour infractions à l'ordonnance fédérale sur le contrôle des viandes, du 11 octobre 1957, et au règlement sur le
-contrôle des viandes, du 6 février 1991, perçu par le département du territoire(10) ou le département des institutions, (10) est versé au fonds cantonal créé par la loi sur le fonds
-cantonal des épizooties, du 18 juin 1938.(7)
+d) le produit des amendes infligées par le service de la consommation et des affaires vétérinaires pour infractions à l’ordonnance sur le contrôle des viandes, du 11 octobre 1957,
+et au règlement sur le contrôle des viandes, du 6 février 1991, perçu par le département des affaires régionales, de l’économie et de la santé(11) ou le département de la
+sécurité, de la police et de l’environnement(11), est versé au fonds cantonal créé par la loi sur le fonds cantonal des épizooties, du 18 juin 1938. (7)
 
 RSG
 
@@ -69,9 +69,11 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : intitulé du règlement
@@ -86,3 +88,4 @@ Création du RSG
 article unique/a-b
 9. n.t. : dénomination du département (article unique/d)
 10. n.t. : rectification selon 7C/1, B 2 05 (article unique)
+11. n.t. : rectification selon 7C/1, B 2 05 (article unique/d)
