@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25.01"
 title: "Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/175077/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Tableau historique
 du 12 décembre 1977
 (Entrée en vigueur : 1 er janvier 1978)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977 (ci-après : la loi),
 arrête :
 
 Chapitre I Communication des renseignements
@@ -34,11 +34,11 @@ dispositions de la loi fédérale sur la circulation routière, du 19 décembre 
 Art. 3 Département militaire cantonal
 Le service des affaires militaires cantonal (5), autorisé à recevoir des renseignements du service des dossiers selon l’article 4, alinéa 1, lettre f, de la loi, les communique aux autorités et
 commandements militaires qui, en vertu des prescriptions légales fédérales, sont tenus de prendre des renseignements conformément notamment aux dispositions de l’ordonnance du
-département militaire fédéral concernant les demandes de renseignements sur les militaires, du 15 juillet 1965.
+Département militaire fédéral concernant les demandes de renseignements sur les militaires, du 15 juillet 1965.
 Art. 4 Services de l’Etat chargés des enquêtes
 Les services de l’Etat chargés des enquêtes, à savoir l’office du personnel de l’Etat, la division du personnel des services administratifs et financiers du département de l’instruction
-publique, le service du personnel de l’université, et la chancellerie d’Etat pour les traducteurs-jurés, à l’exclusion de tout autre, sont autorisés à recevoir des renseignements de la part
-du service des dossiers, conformément à l’article 4, alinéa 1, lettre g, de la loi, pour les candidats aux fonctions et emplois suivants :(4)
+publique, de la culture et du sport(7), le service du personnel de l’université, et la chancellerie d’Etat pour les traducteurs-jurés, à l’exclusion de tout autre, sont autorisés à recevoir des
+renseignements de la part du service des dossiers, conformément à l’article 4, alinéa 1, lettre h, de la loi, pour les candidats aux fonctions et emplois suivants :(4)
 a) les membres du personnel chargés de fonctions d’autorité au sein de l’Etat et des institutions publiques;
 b) les fonctionnaires et employés de l’Etat et des institutions publiques appelés à dresser procès-verbal de faits susceptibles d’entraîner des sanctions;
 c) les fonctionnaires et employés de l’Etat et des institutions publiques appelés à effectuer des enquêtes, des saisies ou des actes analogues;
@@ -94,6 +94,10 @@ de bonne vie et mœurs
 30.05.2006
 11.11.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 6/1
 2. n.t. : 6
@@ -102,3 +106,4 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (3)
 6. n.t. : rectification selon 7C/1, B 2 05
 (2 (note), 2)
+7. n.t. : rectification selon 7C/1, B 2 05 (4)
