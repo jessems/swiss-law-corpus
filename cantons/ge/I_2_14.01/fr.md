@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/177102/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -19,17 +19,17 @@ Tableau historique
 du 19 avril 2000
 (Entrée en vigueur : 1 er mai 2000)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le concordat sur les entreprises de sécurité, du 18 octobre 1996, approuvé par le Conseil fédéral le 17 décembre 1996 (ci-après : concordat); (1)
-vu l'approbation, par le département fédéral de justice et police, le 22 avril 2002, de la convention portant révision du concordat sur les entreprises de sécurité, du 3 juillet 2003; (1)
-vu l'article 5 de la loi du 2 décembre 1999 concernant le concordat sur les entreprises de sécurité, du 18 octobre 1996 (ci-après : loi), (1)
+vu l'approbation, par le Département fédéral de justice et police, le 22 avril 2002, de la convention portant révision du concordat sur les entreprises de sécurité, du 3 juillet 2003; (1)
+vu l'article 5 de la loi du 2 décembre 1999 concernant le concordat sur les entreprises de sécurité, du 18 octobre 1996 (ci-après : la loi), (1)
 arrête :
 
 Chapitre I Champ d’application et autorités compétentes
 Art. 1 Champ d’application
 Le présent règlement arrête les dispositions d’application du concordat et de la loi.
 Art. 2 Département
-1 Le département des institutions (2) (ci-après : département) est chargé de l’application du concordat et de la loi.
+1 Le département de la sécurité, de la police et de l’environnement (7) (ci‑après : département) est chargé de l’application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) délivrer les autorisations d’exploiter et les autorisations d’engager du personnel (art. 8 et 9 du concordat);
 b) nommer les membres de la commission d’examens pour les entreprises de sécurité (art. 8, al. 2, du concordat);
@@ -107,27 +107,19 @@ a) octroi et renouvellement d'une autorisation d'exploiter (art. 8 du concordat)
 500 F
 
 b) examen pour les chefs d'entreprises et de succursales (art. 8, al. 2, et art. 9, al. 2, du concordat) :
-–
-
-examen complet
+– examen complet
 
 500 F
 
-–
-
-répétition d'une partie
+– répétition d'une partie
 
 200 F
 
-–
-
-répétition de deux parties
+– répétition de deux parties
 
 400 F
 
-–
-
-répétition de trois parties
+– répétition de trois parties
 
 500 F
 
@@ -139,50 +131,43 @@ d) octroi et renouvellement d'une autorisation d'exercer (art. 10, al. 1 et 2, d
 
 300 F
 
-e) reconnaissance d'autorisations (art. 10, al. 3, du concordat) :
-–
+e) reconnaissance d'autorisations (art. 10, al. 3,
+du concordat) :
+– lorsque les autorisations présentées sont équivalentes à celles prévues par le concordat (application de la loi fédérale sur le marché intérieur)
 
-lorsque les autorisations présentées sont équivalentes à celles prévues par le concordat (application de
-la loi fédérale sur le marché intérieur)
+gratuit
 
-–
+– dans les autres cas
 
-dans les autres cas
+200 à
+300 F
+
 f) octroi d'une autorisation limitée dans le temps (art. 12, al. 2, du concordat)
+
+100 F
 
 g) octroi et renouvellement d'une autorisation d'utiliser un chien (art. 10A, al. 1, du concordat)
 h) test d'aptitude pour conducteurs de chiens (art. 10A, al. 2 et 3, du concordat)
 
-gratuit
-200 à 300 F
-100 F
 50 à 100 F
 300 F
 
-i) reconnaissance d'autorisations, de certificats de capacité ou d'attestations d'aptitude de maîtres-chiens
-(art. 10A, al. 4, du concordat) :
-–
-
-lorsque les autorisations, les certificats de capacité ou les attestations d'aptitude sont équivalents à ceux
-prévus par le concordat (application de la loi fédérale sur le marché intérieur)
+i) reconnaissance d'autorisations, de certificats de capacité ou d'attestations d'aptitude de maîtres-chiens (art. 10A, al. 4, du concordat) :
+– lorsque les autorisations, les certificats de capacité ou les attestations d'aptitude sont équivalents à ceux prévus par le concordat (application de la loi fédérale sur le
+marché intérieur)
 
 gratuit
 
-–
-
-dans les autres cas
+– dans les autres cas
 
 100 F
 
-j)
-
-approbation du matériel utilisé (art. 20 du concordat)
-
-k)
-
-duplicata d'une carte de légitimation
+j) approbation du matériel utilisé (art. 20 du concordat)
 
 100 F
+
+k) duplicata d'une carte de légitimation
+
 100 F (6)
 
 2 Le service des armes, explosifs et autorisations est habilité à percevoir les émoluments prévus à l’alinéa 1 dès le dépôt de la requête et à différer l’examen de celle-ci en cas de nonpaiement.(3)
@@ -219,12 +204,14 @@ Entrée en vigueur
 20.12.2006
 10.09.2008
 08.12.2008
+18.05.2010
 
 30.05.2006
 12.10.2006
 30.12.2006
 18.09.2008
 01.01.2009
+18.05.2010
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -235,3 +222,4 @@ a. : chap. II, 6, 8-9, 11
 4. n. : 8, 9
 5. n. : 4/o
 6. n.t. : 13/1
+7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
