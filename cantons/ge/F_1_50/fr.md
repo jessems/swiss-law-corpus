@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-02-16"
-source: "https://www.lexfind.ch/tolv/171065/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -44,10 +44,10 @@ a) les fonctionnaires de la prison, soit au maximum :
 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
 b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
 2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus.
-3 Le nombre des personnes gradées est fixé par le département, compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
+3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (18) (ci-après : département), compte tenu des besoins. Il ne peut
+dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 Art. 4 Attributions du directeur
-1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après :
-département).(11)
+1 Le directeur est chargé de l’administration et de la direction de la prison, conformément à la présente loi et aux instructions du département (18).(11)
 2 Il décide de l’affectation du personnel selon les aptitudes et les besoins.
 Art. 5 Conseil de direction
 1 Le directeur est assisté d’un conseil de direction, composé du directeur adjoint et de 4 autres membres, dont le gardien-chef et les gardiens-chefs adjoints.
@@ -101,7 +101,7 @@ Art. 9 (10) Secret de fonction
 du public et l’accès aux documents, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du
+4 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du
 département.
 Art. 10 Interdiction d’accepter des avantages personnels
 Il est interdit aux fonctionnaires de solliciter ou d’accepter pour eux-mêmes ou pour autrui, tout don, gratification ou avantage quelconque en rapport avec l’exercice de leurs fonctions.
@@ -289,10 +289,12 @@ Entrée en vigueur
 18.09.2008
 13.11.2008
 17.12.2009
+18.05.2010
 
 01.01.2009
 01.01.2009
 16.02.2010
+18.05.2010
 
 Modifications :
 1. n.t. : 1/2
@@ -314,3 +316,4 @@ a. : 30, 31
 15. n.t. : 20, 20A
 16. n.t. : 22/b, 24
 17. n. : 26A; n.t. : 21, 24; a. : 22, 23
+18. n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/1)
