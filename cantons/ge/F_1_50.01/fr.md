@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176204/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -70,8 +70,8 @@ Art. 6 Ordres de service
 1 Les ordres de service sont transmis au directeur de l'office pénitentiaire. (4)
 2 La direction l’informe régulièrement des modifications importantes apportées à la marche du service.
 Art. 7 (4) Rapport d’entrées et de sorties
-Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département, au directeur de l'office pénitentiaire, au chef de la police, au collège des juges
-d'instruction et au parquet.
+Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité, de la police et de l’environnement (9) (ci‑après : département), au
+directeur de l'office pénitentiaire, au chef de la police, au collège des juges d'instruction et au parquet.
 
 Chapitre II Dispositions applicables à l’ensemble du personnel
 Art. 8 Comportement à l’égard des détenus
@@ -165,8 +165,10 @@ Art. 26 Habillement
 Art. 27 Restitution
 1 En cas de décès, de démission ou de révocation d’un fonctionnaire, les vêtements reçus plus de 6 mois auparavant restent sa propriété ou celle de ses ayants droit.
 2 Si tel n’est pas le cas, l’intéressé ou ses ayants droit doivent, soit les restituer en bon état à l’administration, soit les payer au prix fixé par elle.
-Art. 28 Indemnité pour service de nuit et travaux spéciaux
-L’indemnité mensuelle pour service de nuit et travaux spéciaux est fixée par le Conseil d’Etat.
+Art. 28(8) Indemnité pour service de nuit et travaux spéciaux
+1 L'indemnité pour service de nuit est versée pour les heures de travail effectuées entre 19 h et 06 h.
+2 Le montant de l'indemnité pour service de nuit est fixé par l'office du personnel de l'Etat comme pour l'ensemble de la fonction publique.
+3 Le montant de l'indemnité pour travaux spéciaux est fixé par l'office du personnel de l'Etat, d'entente avec le département.
 Art. 28A(7) Indemnité pour surpopulation carcérale
 1 Jusqu’à l’entrée en vigueur du nouveau système d’évaluation des fonctions, le personnel en uniforme de la prison de Champ-Dollon reçoit une indemnité mensuelle dont le montant
 est fixé ainsi :
@@ -174,6 +176,11 @@ a) 150 F par mois lorsque le nombre de personnes détenues à la prison de Champ
 b) 200 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 431 et 480;
 c) 250 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe au-delà de 480.
 2 L'indemnité est fixée proportionnellement au taux d'activité.
+
+Art. 28B(8) Indemnité pour risques inhérents à la fonction
+1 Le montant de l'indemnité pour risques inhérents à la fonction de fonctionnaire de la prison représente le 15% du traitement initial d'un gardien ou d’une surveillante. Cette indemnité
+est versée chaque mois, 12 fois par an, au prorata du taux d'activité.
+2 Le versement de cette indemnité cesse après 60 jours d'absence consécutifs, sauf si l'absence résulte d'un accident professionnel.
 Art. 29
 Sont en outre applicables les dispositions :
 Soins médicaux
@@ -182,20 +189,19 @@ a) du règlement relatif aux soins médicaux des fonctionnaires de police et de 
 Accidents de service
 
 b) du règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison, du 27 octobre 1982;
-Commission de recours
-
-c) du règlement de la commission de recours des fonctionnaires de police et de la prison, du 21 mars 1925;
 Statut du personnel
 
-d) de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d'application, du 24
-février 1999, à titre subsidiaire et sous réserve des nécessités du service.(4)
+c) de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997, et de son règlement d'application, du 24
+février 1999, à titre subsidiaire et sous réserve des nécessités du service.(8)
 Art. 29A(5) Délégation de compétences
-1 Le chef du département des institutions est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15, alinéa 3, et 15A, alinéa 2, de la loi.
+1 Le chef du département de la sécurité, de la police et de l’environnement (9) est habilité à exercer les compétences énoncées aux articles 6, alinéa 6, 6A, alinéa 2, 14A, alinéa 2, 15,
+alinéa 3, et 15A, alinéa 2, de la loi.
 2 La délégation de compétences de l'alinéa 1 ne s'étend pas à la fonction de directeur de la prison.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 30 Clause abrogatoire
-Le règlement du personnel de la prison, du 10 juin 1950, est abrogé.
+1 Le règlement du personnel de la prison, du 10 juin 1950, est abrogé.
+2 Le règlement de la commission de recours des fonctionnaires de police et de la prison, du 21 mars 1925, est abrogé. (8)
 Art. 31 Entrée en vigueur
 Le présent règlement entre en vigueur le 15 octobre 1985.
 
@@ -222,6 +228,7 @@ Entrée en vigueur
 25.06.2008
 23.07.2008
 18.02.2009
+17.02.2010
 
 21.04.1988
 09.06.1988
@@ -230,6 +237,11 @@ Entrée en vigueur
 01.10.2008
 31.07.2008
 01.01.2009
+16.02.2010
+
+18.05.2010
+
+18.05.2010
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -239,3 +251,7 @@ Modifications :
 5. n. : 29A
 6. n. : 9A
 7. n. : 28A
+8. n. : 28B, 30/2;
+n.t. : 28;
+a. : 29/c (d. : 29/d >> 29/c)
+9. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
