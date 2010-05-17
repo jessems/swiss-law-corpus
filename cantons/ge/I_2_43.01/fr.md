@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 43.01"
 title: "Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/174116/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31304"
 format: "pdf"
 ---
@@ -20,15 +20,15 @@ Tableau historique
 du 28 mai 2003
 (Entrée en vigueur : 1 er janvier 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001 (ci-après : loi fédérale);
-vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002 (ci-après : ordonnance);
-vu la loi sur les prêteurs professionnels, les prêts d'argent etl'octroi decrédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : loi cantonale),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur le crédit à la consommation, du 23 mars 2001 (ci-après : la loi fédérale);
+vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation, du 6 novembre 2002 (ci-après : l’ordonnance);
+vu la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits, du 24 octobre 2003, notamment ses articles 1 et 3 (ci-après : la loi cantonale),
 arrête :
 Art. 1 Conditions d'octroi
-1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après :
-le service) est compétent pour recevoir et instruire les demandes d'autorisation et délivrer les autorisations. Le département des institutions peut être chargé de recueillir des éléments
-d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation.(3)
+1 Conformément à l'article 6, alinéa 1, de la loi cantonale, sur délégation du Conseil d'Etat, le département des affaires régionales, de l'économie et de la santé (4), soit pour lui le
+service du commerce (ci-après : service), est compétent pour recevoir et instruire les demandes d'autorisation et délivrer les autorisations. Le département de la sécurité, de la police et
+de l’environnement(4) peut être chargé de recueillir des éléments d'information permettant d'apprécier si le requérant remplit les conditions d'octroi de l'autorisation. (3)
 2 Celui qui, sur le territoire de la Confédération, consent un crédit à la consommation en qualité de prêteur ou de courtier en crédit, doit en solliciter l'autorisation auprès du service,
 conformément aux conditions relatives à la domiciliation stipulées à l'article 39, alinéa 2, de la loi fédérale. (3)
 3 L'autorisation est accordée, si les conditions prévues aux articles 40 de la loi fédérale et 4, 5, et 6 de l'ordonnance sont respectées. Le requérant doit présenter un extrait du casier
@@ -99,8 +99,10 @@ Entrée en vigueur
 15.06.2006
 
 17.10.2007
+18.05.2010
 
 01.12.2007
+18.05.2010
 
 Modifications :
 1. n. : 2/3-6
@@ -108,3 +110,4 @@ Modifications :
 n.t. : 1/1-2, 2, 5/1, 6, 7/1, 8;
 a. : chap. I-V
 3. n.t. : 1/1, 1/2, 3/2, 5/1, 6, 7/1, 8, 9, 10
+4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
