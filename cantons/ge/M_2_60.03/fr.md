@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "M 2 60.03"
-title: "Règlement d'application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
+title: "Règlement d’application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/174405/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31328"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur la
+Règlement d’application de la loi sur la
 répression des fraudes dans le commerce des
 engrais et autres produits employés en
 agriculture
@@ -21,18 +21,18 @@ Tableau historique
 du 13 juin 1903 (1)
 (Entrée en vigueur : 14 juin 1903)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
 
 Chapitre I Engrais
 Art. 1 Matières simples ou naturelles
 1 Les dénominations suivantes sont employées pour les engrais simples et les engrais naturels commerciaux :
 a) engrais azotés :
-1° nitrate d'ammoniaque,
+1° nitrate d’ammoniaque,
 2° nitrate de soude,
 3° nitrate de potasse,
 4° nitrate de chaux,
-5° sulfate d'ammoniaque,
+5° sulfate d’ammoniaque,
 6° urée,
 7° cyanamide,
 8° viande desséchée,
@@ -51,17 +51,17 @@ b) engrais potassiques :
 6° carnallite;
 c) engrais phosphatés :
 1° phosphate minéral,
-2° cendres d'os,
+2° cendres d’os,
 3° scories Thomas (ou de déphosphoration),
 4° noir animal,
 5° phosphate bicalcique,
 6° superphosphate minéral,
 7° superphosphate double,
 8° superphosphate triple,
-9° superphosphate d'os,
+9° superphosphate d’os,
 10° sinterphosphate,
-11° poudre d'os verts,
-12° poudre d'os dégélatinés,
+11° poudre d’os verts,
+12° poudre d’os dégélatinés,
 13° os fossiles,
 14° guano phosphaté,
 15° guano du Pérou,
@@ -70,34 +70,34 @@ c) engrais phosphatés :
 18° engrais de poisson.
 2 Toute autre substance fertilisante doit être désignée par son nom commercial ou, à défaut, par son nom scientifique.
 Art. 2 Matières composées
-Si l'engrais est composé, le bulletin doit porter la mention « engrais composé » et indiquer les substances qui s'y trouvent mélangées.
+Si l’engrais est composé, le bulletin doit porter la mention « engrais composé » et indiquer les substances qui s’y trouvent mélangées.
 Art. 3 Contenu du bulletin
 Le bulletin doit indiquer :
 a) le pourcentage exact de chacun des éléments fertilisants;
-b) l'état chimique sous lequel ils se trouvent, soit en particulier :
+b) l’état chimique sous lequel ils se trouvent, soit en particulier :
 1° azote organique,
 2° azote nitrique,
 3° azote ammoniacal,
-4° potasse anhydre soluble dans l'eau,
+4° potasse anhydre soluble dans l’eau,
 5° acide phosphorique anhydre total,
-6° acide phosphorique anhydre soluble dans l'eau,
-7° acide phosphorique anhydre soluble dans le citrate d'ammoniaque,
+6° acide phosphorique anhydre soluble dans l’eau,
+7° acide phosphorique anhydre soluble dans le citrate d’ammoniaque,
 8° bore.
 Art. 4 Tourteaux non comestibles
 Le bulletin des tourteaux non comestibles doit spécifier la nature des graines qui les composent et porter la mention « pour engrais ».
 
-Chapitre II Produits d'alimentation du bétail
+Chapitre II Produits d’alimentation du bétail
 Art. 5 Contenu du bulletin
 Le bulletin doit préciser :
-a) la nature, l'espèce, l'origine de la graine ou des substances dont proviennent les matières vendues;
+a) la nature, l’espèce, l’origine de la graine ou des substances dont proviennent les matières vendues;
 b) le pourcentage minimum :
-1° des matières albuminoïdes (substances protéiques);
+1° des matières albuminoïdes (substances protéiques),
 2° des matières grasses;
 c) le degré de pureté de la matière.
 
 Chapitre III Dispositions générales
-Art. 6 Autorité d'application
-L'application du présent règlement est confiée au département du territoire.(4)
+Art. 6 Autorité d’application
+L’application du présent règlement est confiée au département de l’intérieur et de la mobilité(5).
 Art. 7 Sanctions pénales
 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 
@@ -123,10 +123,12 @@ employés en agriculture
 20.12.1989
 22.12.1993
 28.02.2006
+18.05.2010
 
 30.12.1989
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. Refonte du règlement
@@ -134,3 +136,4 @@ Création du RSG
 2. n.t. : dénomination du département (6)
 3. n.t. : dénomination du département (6)
 4. n.t. : rectification selon 7C/1, B 2 05 (6)
+5. n.t. : rectification selon 7C/1, B 2 05 (6)
