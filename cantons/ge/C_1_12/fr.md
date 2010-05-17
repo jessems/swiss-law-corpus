@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179588/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31837"
 format: "pdf"
 ---
@@ -88,7 +88,7 @@ d) lorsque l'enfant atteint l’âge de scolarité obligatoire, les parents l’
 1993.
 Art. 9 Commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés
 1 Une commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés est chargée de :
-a) fournir des préavis au département de l’instruction publique (ci-après : département) en matière de politique d’intégration des bénéficiaires;
+a) fournir des préavis au département de l’instruction publique, de la culture et du sport (1) (ci-après : département) en matière de politique d’intégration des bénéficiaires;
 b) étudier et proposer au département toute mesure de nature à favoriser l’intégration;
 c) veiller à la coordination des efforts fournis en la matière.
 2 Le Conseil d'Etat nomme les 14 membres de cette commission consultative présidée par le chef du département ou son représentant, soit :
@@ -129,10 +129,17 @@ C 1 12
 
 L sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés
 
-Modification : néant
-
 Date d'adoption
-14.11.2008
 
 Entrée en vigueur
+
+14.11.2008
+
 01.01.2010
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (9/1a)
