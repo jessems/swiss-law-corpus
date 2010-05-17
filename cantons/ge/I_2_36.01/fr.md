@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d’application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/169958/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/169959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 25 février 1969
 (Entrée en vigueur : 1 er avril 1969)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi du 19 mai 1967 instituant le dépôt légal (ci-après : loi);
+vu la loi du 19 mai 1967 instituant le dépôt légal (ci-après : la loi);
 vu les articles 37, chiffre 49, et 38 de la loi pénale genevoise;
 vu l’accord conclu avec le Conseil administratif de la Ville de Genève, le 25 février 1969;
 vu la proposition de la bibliothèque publique et universitaire d’exempter certaines publications du dépôt légal, en date du 6 janvier 1969,
@@ -107,7 +107,7 @@ Art. 11 Récépissé
 2 Le déposant doit conserver pendant 5 ans les fiches timbrées, classées par ordre numérique.
 Art. 12 Contrôle
 1 Les préposés de la bibliothèque de Genève sont habilités à consulter en tout temps les fichiers prévus aux articles 3 à 6 et à se faire présenter les fiches timbrées.
-2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département des institutions. (3)
+2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l’intention du département de la sécurité, de la police et de l’environnement (5).
 Art. 13 Mise en demeure; achat
 1 Dès que la bibliothèque de Genève a connaissance de la parution d’un imprimé qui n’a pas été déposé, en contravention de la loi, ou d’un imprimé susceptible d’être exempté du
 dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, elle réclame cet imprimé à l’éditeur, auteur ou imprimeur à qui la loi prescrit le dépôt.
@@ -116,8 +116,8 @@ dépôt, mais pour lequel les fiches prescrites n’ont pas été déposées, el
 2008.(4)
 Art. 14 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département des institutions, (3) sauf recours au Tribunal de police.
-3 Dans les cas graves, le chef du département transmet les rapports au procureur général aux fins de poursuite.
+2 Les contraventions sont prononcées par le chef du département de la sécurité, de la police et de l’environnement (5), sauf recours au Tribunal de police.
+3 Dans les cas graves, le chef du département de la sécurité, de la police et de l’environnement (5) transmet les rapports au procureur général aux fins de poursuite.
 Art. 15 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
 
@@ -141,14 +141,17 @@ Entrée en vigueur
 22.12.1993
 30.05.2006
 01.12.2008
+18.05.2010
 
 30.12.1989
 01.01.1994
 30.05.2006
 01.01.2009
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (12/2)
 2. n.t. : dénomination du département (12/2, 14/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (12, 14)
 4. n.t. : 13/3
+5. n.t. : rectification selon 7C/1, B 2 05 (12/2, 14/2, 14/3)
