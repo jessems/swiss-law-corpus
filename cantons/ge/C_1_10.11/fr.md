@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.11"
 title: "Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/173876/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31281"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ Tableau historique
 du 28 juin 1989
 (Entrée en vigueur : 6 juillet 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 2, 34, 36 à 39 et 41 de la loi sur l’instruction publique, du 6 novembre 1940 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 2, 34, 36 à 39 et 41 de la loi sur l’instruction publique, du 6 novembre 1940 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
@@ -29,8 +29,8 @@ Art. 1 Obligations des communes
 1 Chaque commune doit avoir au moins un groupe scolaire permettant l’accueil des enfants de 4 et de 5 ans (préscolarité) et de 6 à 12 ans (scolarité primaire).
 2 Le Conseil d’Etat peut, à titre précaire, autoriser plusieurs communes à s’associer pour répondre à cette exigence. Il peut même leur recommander cette solution lorsque le nombre
 des écoliers ressortissant à ces communes est insuffisant pour permettre une organisation rationnelle de l’enseignement.
-3 Lorsque les élèves d’une commune sont en nombre insuffisant pour justifier la création ou le maintien d’une école, le département de l’instruction publique peut les envoyer à l’école
-d’une autre commune.
+3 Lorsque les élèves d’une commune sont en nombre insuffisant pour justifier la création ou le maintien d’une école, le département de l’instruction publique, de la culture et du sport (3)
+peut les envoyer à l’école d’une autre commune.
 Art. 2 Frais, entretien et exploitation
 1 En application de la loi, chaque commune doit être pourvue d’établissements pour l’instruction primaire.
 2 Les communes fournissent et entretiennent notamment les terrains, les bâtiments, le mobilier et les installations fixes nécessaires à l’enseignement et aux activités parascolaires.
@@ -38,14 +38,14 @@ Elles en assument l’exploitation soit la conciergerie, le nettoyage et la four
 3 La subvention de l’Etat à la construction, à la rénovation, à la transformation des bâtiments ou à l’amélioration de l’équipement pédagogique est déterminée dans chaque cas sur la
 base d’un projet précis et arrêté. Elle est calculée en fonction de la capacité financière de la commune intéressée.
 4 L’Etat fixe chaque année le montant de sa participation aux frais d’entretien des bâtiments scolaires communaux.
-5 Dans les écoles intercommunales, ces frais sont répartis après entente entre les communes intéressées. A défaut, le département de l’instruction publique intervient en qualité
-d’arbitre.
+5 Dans les écoles intercommunales, ces frais sont répartis après entente entre les communes intéressées. A défaut, le département de l’instruction publique, de la culture et du
+sport(3) intervient en qualité d’arbitre.
 Art. 3 Approbation des projets de construction, de rénovation et de transformation
-1 L’emplacement et les plans des bâtiments et des aménagements extérieurs doivent être approuvés par les départements de l’instruction publique et des constructions et des
-technologies de l’information.(2) Il en va de même pour toutes les rénovations et transformations des bâtiments.
-2 Les aménagements intérieurs et le mobilier doivent être approuvés par le département de l’instruction publique.
-3 Le département de l’instruction publique, en liaison avec l’Association des communes genevoises, établit les fiches techniques détaillées nécessaires à la conception des locaux et du
-mobilier scolaire.
+1 L’emplacement et les plans des bâtiments et des aménagements extérieurs doivent être approuvés par les départements de l’instruction publique, de la culture et du sport (3) et des
+constructions et des technologies de l’information(2). Il en va de même pour toutes les rénovations et transformations des bâtiments.
+2 Les aménagements intérieurs et le mobilier doivent être approuvés par le département de l’instruction publique, de la culture et du sport (3).
+3 Le département de l’instruction publique, de la culture et du sport (3), en liaison avec l’Association des communes genevoises, établit les fiches techniques détaillées nécessaires à la
+conception des locaux et du mobilier scolaire.
 
 Chapitre II Situation et implantation
 Art. 4 Emplacement du groupe scolaire
@@ -312,7 +312,7 @@ i) 1 préau à raison de 6 m 2 par élève;
 1° des dégagements, halls, vestiaires, à raison de 30 m 2 par salle d’étude et de dimension proportionnelle pour les autres locaux,
 2° des installations sanitaires (WC et lavabos distincts pour filles, garçons, handicapés et corps enseignant).
 La mise à disposition d’une salle d’éducation physique et d’une surface pour les jeux et les exercices physiques de plein air doit être prévue, d’entente avec le département de
-l’instruction publique, au niveau du quartier ou de la commune, éventuellement à proximité de cette dernière.
+l’instruction publique, de la culture et du sport(3), au niveau du quartier ou de la commune, éventuellement à proximité de cette dernière.
 
 Chapitre IV Directives
 Art. 9 Hauteur des locaux
@@ -369,11 +369,12 @@ c) 0,7 pour les plafonds.
 Art. 11 Intégration des handicapés
 L’accès et l’utilisation des locaux doivent permettre une intégration optimale des handicapés. A cette fin la norme CRB – SN 521500 est appliquée.
 Art. 12 Mobilier
-1 Les communes pourvoient les classes et locaux annexes en mobilier conformément aux prescriptions édictées par le département de l’instruction publique.
+1 Les communes pourvoient les classes et locaux annexes en mobilier conformément aux prescriptions édictées par le département de l’instruction publique, de la culture et du
+sport(3).
 2 Les pupitres individuels et les chaises doivent pouvoir être adaptés à la taille des enfants pour leur permettre de travailler dans une bonne position.
 3 L’énumération du mobilier type est précisée dans la fiche technique propre à chaque local.
 Art. 13 Equipements pédagogiques
-Les équipements pédagogiques sont fournis par le département de l’instruction publique sous réserve de cas particuliers prévus à l’article 26.
+Les équipements pédagogiques sont fournis par le département de l’instruction publique, de la culture et du sport (3) sous réserve de cas particuliers prévus à l’article 26.
 Art. 14 Portes
 Les portes de tous les locaux ou dégagements doivent s’ouvrir vers l’extérieur.
 Art. 15 Sécurité
@@ -407,8 +408,8 @@ c) aux locaux communs (salle des maîtres, local documentation, infirmerie, nota
 d) à sa salle d’étude.
 2 Le plan général de l’école avec indication de tous les locaux scolaires est affiché à l’entrée de l’école.
 3 Le principe de numérotation retenu est celui allant dans le sens des aiguilles d’une montre.
-Art. 20 Installations sanitaires
 
+Art. 20 Installations sanitaires
 1 Les installations sanitaires doivent être isolées des autres locaux, bien ventilées et être pourvues de dégagements suffisants. Les lavabos doivent être munis d’un distributeur de
 savon et d’un système permettant un essuyage des mains conforme aux impératifs de l’hygiène. Le sol doit pouvoir être lavé à grande eau.
 2 Les WC situés à chaque niveau sont distincts pour les filles et les garçons. Ils sont au nombre de :
@@ -442,15 +443,15 @@ manifestations importantes.
 Chapitre V Dispositions finales et transitoires
 Art. 25 Dérogations
 1 Les normes du présent règlement s’appliquent à la rénovation ou à la transformation des locaux pour autant que la structure du bâtiment le permette.
-2 Dans des cas spéciaux dûment motivés, le département de l’instruction publique peut seul accorder des dérogations au présent règlement à condition qu’elles ne portent pas atteinte
-aux principes qui l’ont inspiré.
+2 Dans des cas spéciaux dûment motivés, le département de l’instruction publique, de la culture et du sport (3) peut seul accorder des dérogations au présent règlement à condition
+qu’elles ne portent pas atteinte aux principes qui l’ont inspiré.
 Art. 26 Commission technique
 1 Une commission permanente est chargée :
 a) d’établir et d’actualiser les fiches techniques élaborées pour la conception des locaux et du mobilier scolaire;
 b) de proposer aux autorités cantonales et communales compétentes une répartition de la prise en charge financière de certains outils pédagogiques adaptés à l’évolution et au
 progrès de l’enseignement.
 2 Elle est composée de :
-a) 4 représentants du département de l’instruction publique;
+a) 4 représentants du département de l’instruction publique, de la culture et du sport (3);
 b) 2 délégués de l’Association professionnelle des enseignants;
 c) 6 représentants des communes genevoises dont 2 représentants de la Ville de Genève.
 3 Elle s’organise librement en son sein. Les propositions sont arrêtées à la majorité des membres présents.
@@ -476,10 +477,13 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (3/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (3)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/3, 2/5, 3/1, 3/2, 3/3, 8/4, 12/1, 13, 25/2, 26/2a)
