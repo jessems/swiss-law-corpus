@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/173009/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 17 mars 2008
 (Entrée en vigueur : 1 er avril 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi),
 arrête :
 
@@ -54,8 +54,8 @@ Art. 4 Enseignement professionnel
 en particulier de se conformer aux prescriptions scolaires en matière de fréquentation des cours et de discipline, d’évaluation des travaux, de conditions de promotion, de sanctions
 disciplinaires et de voies de recours.
 2 L’entreprise formatrice est tenue d’accorder à la personne en formation, sans retenue de salaire ni compensation des heures manquées, le temps nécessaire pour suivre
-l’enseignement professionnel, les cours interentreprises et tout autre enseignement obligatoire ainsi que pour passer les examens organisés par le département de l'instruction publique
-(ci-après : département) et entreprendre les démarches administratives liées à la formation.
+l’enseignement professionnel, les cours interentreprises et tout autre enseignement obligatoire ainsi que pour passer les examens organisés par le département de l'instruction publique,
+de la culture et du sport(2) (ci-après : département) et entreprendre les démarches administratives liées à la formation.
 Art. 5 Constitution de réseaux d'entreprises formatrices
 1 La constitution de réseaux d’entreprises formatrices a pour but de permettre à des entreprises ou à des organisations de mettre en commun leurs ressources en vue de participer
 activement à la formation professionnelle initiale.
@@ -128,7 +128,7 @@ c) une prolongation de la durée de la formation.
 Chapitre III Formation professionnelle initiale de trois ou quatre ans
 Art. 15 Mesures particulières
 1 L’office s’assure régulièrement du bon déroulement de la formation de l’ensemble des personnes en formation professionnelle de trois ou quatre ans (ci-après : formation avec
-certificat) en concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes en charge de l’organisation des cours interentreprises.
+certificat) en concertation avec l’école professionnelle, les formateurs et formatrices en entreprise ainsi que les personnes chargées de l’organisation des cours interentreprises.
 2 L’office peut soumettre une personne en formation avec certificat à un examen intermédiaire, soit de sa propre initiative, soit à la demande de l’école professionnelle, du prestataire de
 la formation, des représentants légaux de la personne en formation ou du commissaire ou de la commissaire de formation lorsque :
 a) il y a doute sur les aptitudes professionnelles de la personne en formation, notamment si ses résultats sont insuffisants;
@@ -141,7 +141,7 @@ Titre IV Formation professionnelle supérieure
 Art. 16 Surveillance et procédure de reconnaissance
 1 L’office exerce la surveillance des filières de formation professionnelle supérieure proposées par les établissements privés d’enseignement autorisés par la Confédération.
 2 La demande en vue de la reconnaissance par la Confédération des filières de formation et des études postdiplômes des écoles supérieures doit être soumise à l’office, qui se
-prononce et transmet à l’office fédéral de la formation professionnelle et de la technologie (ci-après : l’office fédéral) la demande accompagnée de sa prise de position.
+prononce et transmet à l’Office fédéral de la formation professionnelle et de la technologie (ci-après : l’office fédéral) la demande accompagnée de sa prise de position.
 3 Les organisations du monde du travail privées et actives à l’échelle nationale soumettent directement leur demande de reconnaissance à l’office fédéral.
 Art. 17 Examens professionnels cantonaux
 1 Les associations professionnelles qui organisent des filières de formation supérieure conduisant à l’obtention d’un brevet cantonal établissent un règlement d’examen qui est soumis à
@@ -161,7 +161,7 @@ Art. 18 Opposition et recours
 l’article 16, alinéa 1, du présent règlement, peuvent faire l’objet d’une opposition auprès de l’office dans un délai de 30 jours à compter de la notification de la décision.
 2 Pour le surplus, la procédure est régie par l’article 48, alinéas 2 et 3, de la loi, applicable par analogie.
 Art. 19 Délivrance des brevets cantonaux
-1 Le brevet cantonal, muni du sceau officiel, est signé par le conseiller ou la conseillère d’Etat en charge du département.
+1 Le brevet cantonal, muni du sceau officiel, est signé par la conseillère ou le conseiller d’Etat chargé du département.
 2 L’office tient le rôle des brevets cantonaux délivrés.
 
 Titre V Cours interentreprises
@@ -378,8 +378,8 @@ a) la désignation de l'institution;
 b) l'indication de l'intitulé du titre;
 c) la mention précise de la formation et sa durée (en périodes);
 d) la mention des données personnelles (nom, prénom et année de naissance) du ou de la titulaire du titre;
-e) le lieu et la date de délivrance, ainsi que les signatures de la direction de l'institution et du conseiller ou de la conseillère d'Etat en charge du département.
-2 Il est fait mention que « le titre est reconnu par le département de l'instruction publique du canton de Genève ».
+e) le lieu et la date de délivrance, ainsi que les signatures de la direction de l'institution et de la conseillère ou du conseiller d'Etat chargé du département.
+2 Il est fait mention que « le titre est reconnu par le département de l'instruction publique, de la culture et du sport (2) du canton de Genève ».
 3 Le titre ne doit comporter aucun signe figuratif ou autre indication susceptible de tromper sur sa provenance et de créer une confusion avec un titre officiel.
 
 Chapitre III Dispositions générales
@@ -445,8 +445,8 @@ Art. 57 Organes chargés de la perception
 Les organes chargés de la perception au sens de l'article 64 de la loi sont :
 a) les caisses d'allocations familiales privées, au sens de la loi sur les allocations familiales, du 1 er mars 1996, auprès des employeurs ou employeuses qui leur sont affiliés;
 b) le service cantonal d'allocations familiales auprès :
-- des employeurs ou employeuses qui lui sont affiliés,
-- des employeurs ou employeuses affiliés à la caisse d'allocations familiales des administrations et institutions cantonales, instituée par l'article 18, alinéa 2, de la loi sur les
+– des employeurs ou employeuses qui lui sont affiliés,
+– des employeurs ou employeuses affiliés à la caisse d'allocations familiales des administrations et institutions cantonales, instituée par l'article 18, alinéa 2, de la loi sur les
 allocations familiales, du 1er mars 1996.
 Art. 58 Modalités de perception et transfert à la direction
 de la fondation (1)
@@ -476,8 +476,8 @@ g) de remettre, à la fin de chaque exercice, son rapport de gestion au Conseil 
 Art. 63 Composition du conseil
 1 Le conseil est composé de 6 membres et d'autant de suppléants et suppléantes, désignés par le Conseil d'Etat, soit :
 a) 2 personnes représentant l'Etat, à savoir :
-- le directeur général ou la directrice générale de l'office,
-- 1 personne représentant le département de l'instruction publique;
+– le directeur général ou la directrice générale de l'office,
+– 1 personne représentant le département (2);
 b) 2 personnes représentant les associations d'employeurs et d’employeuses proposées par le conseil interprofessionnel pour la formation et nommées pour 4 ans;
 c) 2 personnes représentant les associations de travailleurs et de travailleuses proposées par le conseil interprofessionnel pour la formation et nommées pour 4 ans.
 2 Le conseil désigne pour un an son président ou sa présidente et son vice-président ou sa vice-présidente choisis successivement parmi les représentants des employeurs ou
@@ -688,3 +688,5 @@ Modifications :
 22.04.2009 01.05.2009
 Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, titre IX, chap. II du titre IX, 58 (note), 58/2, 60, section 2 du chap. II du titre IX, 61 (note), 61, 62/1,
 62/2b, 62/2e, 72/1, 73/1, section 4 du chap. II du titre IX, 74/1, 75/g, 75/h, 76 (note), 76, 78
+2. n.t. : rectification selon 7C/1, B 2 05 (4/2, 45/2, 63/2a)
+18.05.2010 18.05.2010
