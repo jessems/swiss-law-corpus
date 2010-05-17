@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 15.04"
 title: "Règlement concernant la commission de conciliation en matière de baux et loyers"
 lang: "fr"
-version: "2006-04-13"
-source: "https://www.lexfind.ch/tolv/172329/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31135"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 27 février 1978
 (Entrée en vigueur : 1 er mars 1978)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 2, alinéa 5, de la loi instituant la commission de conciliation en matière de baux et loyers (ci-après : la loi), du 4 décembre 1977,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 2, alinéa 5, de la loi instituant la commission de conciliation en matière de baux et loyers (ci-après : la loi), du 4 décembre 1977,
 arrête :
 Art. 1 Composition
 1 La commission de conciliation en matière de baux et loyers (ci-après : la commission) se compose de 5 à 7 magistrats ou anciens magistrats du pouvoir judiciaire, de 20 à 31
-assesseurs issus des groupements représentatifs des locataires pour les baux d'appartements, de 5 à 10 assesseurs représentant les locataires des milieux de l'industrie, de l'artisanat
+assesseurs issus des groupements représentatifs des locataires pour les baux d’appartements, de 5 à 10 assesseurs représentant les locataires des milieux de l’industrie, de l’artisanat
 et du commerce pour les baux artisanaux et commerciaux, de 25 à 40 assesseurs représentant les milieux immobiliers.(2)
 2 La commission comprend en outre 4 spécialistes des questions sociales.
 Art. 2 Présidence
@@ -33,19 +33,19 @@ Art. 2 Présidence
 3 Il préside la section des cas sociaux.
 Art. 3 Procédure
 1 Les parties sont convoquées par lettres recommandées.
-2 La section saisie, siégeant à huis clos, entend les parties. Elle prend toute mesure qu'elle estime utile à la conciliation des parties.
+2 La section saisie, siégeant à huis clos, entend les parties. Elle prend toute mesure qu’elle estime utile à la conciliation des parties.
 Art. 4 Amendes
-1 Le président de chaque section peut infliger les amendes prévues à l'article 6 de la loi. Il statue sur opposition.
+1 Le président de chaque section peut infliger les amendes prévues à l’article 6 de la loi. Il statue sur opposition.
 2 Le recouvrement des amendes est effectué par le service des contraventions.
 Art. 5 Secrétariat
-1 La commission dispose d'un secrétariat permanent qui dépend du département des institutions. (5)
-2 Le secrétariat tient les registres, prépare les dossiers, envoie les convocations et établit les statistiques. D'une manière générale, il renseigne les parties.
+1 La commission dispose d’un secrétariat permanent qui dépend du département de la sécurité, de la police et de l’environnement (7).
+2 Le secrétariat tient les registres, prépare les dossiers, envoie les convocations et établit les statistiques. D’une manière générale, il renseigne les parties.
 Art. 6 Jeton de présence
-Les membres de la commission reçoivent un jeton de présence dont le montant est fixé par le Conseil d'Etat.
+Les membres de la commission reçoivent un jeton de présence dont le montant est fixé par le Conseil d’Etat.
 Art. 7 Clause abrogatoire
 Sont abrogés :
-a) le règlement d'exécution de la loi du 17 octobre 1936 sur la commission de conciliation en matière de baux de locaux commerciaux et artisanaux, du 21 novembre 1936;
-b) le règlement d'exécution de la loi du 17 octobre 1936 sur la commission de conciliation en matière de baux d'appartements non meublés, du 12 janvier 1937;
+a) le règlement d’exécution de la loi du 17 octobre 1936 sur la commission de conciliation en matière de baux de locaux commerciaux et artisanaux, du 21 novembre 1936;
+b) le règlement d’exécution de la loi du 17 octobre 1936 sur la commission de conciliation en matière de baux d’appartements non meublés, du 12 janvier 1937;
 c) le règlement concernant la limitation du droit de résiliation en matière de baux, du 4 janvier 1966.
 Art. 8 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er mars 1978.
@@ -72,6 +72,7 @@ Entrée en vigueur
 01.03.2000
 28.02.2006
 05.04.2006
+18.05.2010
 
 15.08.1978
 20.12.1990
@@ -79,6 +80,7 @@ Entrée en vigueur
 09.03.2000
 28.02.2006
 13.04.2006
+18.05.2010
 
 Modifications :
 1. n.t. : référence de la loi (anc. I 5 12)
@@ -87,3 +89,4 @@ Modifications :
 4. n.t. : 2/1
 5. n.t. : rectification selon 7C/1, B 2 05 (5)
 6. n.t. : 2/1
+7. n.t. : rectification selon 7C/1, B 2 05 (5/1)
