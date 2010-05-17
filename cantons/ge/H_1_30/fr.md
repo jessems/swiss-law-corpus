@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174632/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31348"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ règles relatives à l’utilisation du domaine public.
 de la population et des personnes de passage.
 Art. 2 Champ d'application
 1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève.
-2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l’activité est soumise à l’autorisation préalable du département de
-l’économie et de la santé(2) (ci-après : le département).
+2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l’activité est soumise à l’autorisation préalable du département des
+affaires régionales, de l’économie et de la santé(6) (ci-après : département).
 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
 a) le transporteur ou son auxiliaire reçoit ou sollicite une rémunération pour l’activité de conduite du véhicule;
 b) le détenteur du véhicule servant au transport loue le véhicule à d’autres fins que d’être conduit par le locataire ou son employé, pour l’usage personnel de ces derniers ou de
@@ -387,7 +387,7 @@ Art. 31 Révocation des autorisations
 1 Le département révoque les autorisations prévues par le chapitre II, lorsque les conditions de leur délivrance ne sont plus remplies. Les dispositions des articles 46 et 47 relatives aux
 sanctions administratives sont réservées.
 2 Le département révoque les autorisations prévues par le chapitre II, section 2, lorsque :
-a) il n’en a pas été fait usage dans les six mois qui suivent leur délivrance;
+a) il n’en a pas été fait usage dans les 6 mois qui suivent leur délivrance;
 b) elles cessent d’être utilisées par leur titulaire, sauf en cas d’incapacité temporaire de travail justifiée et dûment annoncée au département.
 3 L’autorisation d’exploiter délivrée à une centrale d’ordres de courses de taxis est révoquée si, dans l’année qui suit sa délivrance, la centrale n’a pas pour affiliés le nombre minimal de
 taxis déterminé par le Conseil d’Etat en vertu de l’article 13, alinéa 1, lettre f.
@@ -400,7 +400,7 @@ Art. 32 Emoluments
 en tout ou partie à des tâches d’intérêt général confiées aux milieux professionnels représentatifs des exploitants de taxis de service public dans le cadre d’un contrat de prestation. Le
 montant de l’émolument est fixé par le département après consultation des milieux professionnels.
 Art. 33 Complémentarité des transports
-1 Pour favoriser une meilleure complémentarité entre les transports privés et publics et pour permettre un meilleur service aux usagers, le département en charge de l’organisation des
+1 Pour favoriser une meilleure complémentarité entre les transports privés et publics et pour permettre un meilleur service aux usagers, le département chargé de l’organisation des
 transports assure aux taxis de service public l’accès le plus large possible aux voies réservées aux transports en commun et aux zones ou aux rues dans lesquelles la circulation est
 restreinte.
 2 Les voies réservées aux transports en commun ne sont accessibles aux taxis de service public que dans la mesure où les impératifs liés à la gestion des signaux lumineux
@@ -703,11 +703,13 @@ Entrée en vigueur
 17.11.2006
 24.01.2008
 11.11.2008
+18.05.2010
 
 30.05.2006
 27.01.2007
 01.07.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 23/6, 46/2 phr. 2, 47/5;
@@ -716,3 +718,4 @@ a. : 22/8 (ATF du 26.01.2006)
 3. n.t. : 61/2
 4. n.t. : 24/1
 5. n.t. : rectification selon 7C/1, B 2 05 (48/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
