@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.05"
 title: "Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/175648/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31442"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 26 janvier 2005
 (Entrée en vigueur : 3 février 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 56T, lettre c, de la loi sur l'organisation judiciaire, du 22 novembre 1941, dans sa teneur résultant de la loi 9384, du 28 octobre 2004,
 arrête :
 Art. 1 Formation spécifique
@@ -28,8 +28,8 @@ Art. 1 Formation spécifique
 a) une licence en droit suisse ou une formation jugée équivalente, ou
 b) un brevet fédéral d'assurances sociales, ou
 c) une expérience professionnelle jugée équivalente dans le domaine des assurances sociales ou le domaine médical.
-2 Lorsqu'une formation ou une expérience professionnelle équivalentes au sens des lettres a, b et c sont invoquées, le département des institutions (1) émet un préavis à l'intention du
-Conseil d'Etat ou, s'il s'agit de repourvoir un poste devenu vacant, du Grand Conseil.
+2 Lorsqu'une formation ou une expérience professionnelle équivalentes au sens des lettres a, b et c sont invoquées, le département de la sécurité, de la police et de l’environnement (2)
+émet un préavis à l'intention du Conseil d'Etat ou, s'il s'agit de repourvoir un poste devenu vacant, du Grand Conseil.
 Art. 2 Clause abrogatoire
 Le règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales, du 30 avril 2003, est abrogé.
 Art. 3 Entrée en vigueur
@@ -53,8 +53,11 @@ Entrée en vigueur
 03.02.2005
 
 28.02.2006
+18.05.2010
 
 28.02.2006
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
