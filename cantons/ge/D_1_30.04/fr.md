@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 30.04"
 title: "Règlement concernant la répartition des produits du monopole de l’alcool et des naturalisations ainsi que de la part de l’Etat au droit des pauvres"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/172914/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31188"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 3 février 1928
 (Entrée en vigueur : 8 mars 1928)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 (2)
 1 L’attribution des allocations destinées à combattre l’alcoolisme et à soutenir les œuvres d’assistance, qui figurent au budget, est faite par le Conseil d’Etat comme suit :
@@ -41,23 +41,38 @@ Art. 4 (3)
 Pour les allocations au montant de 10 000 F et plus et qui, de ce fait, doivent faire l’objet d’une loi, le Conseil d’Etat fixe dans chaque cas les conditions auxquelles elles peuvent être
 accordées.
 Art. 5 (2)
-Le département de l’économie et de la santé (5) est chargé de l’application du présent règlement.
+Le département des affaires régionales, de l’économie et de la santé (6) est chargé de l’application du présent règlement.
 
 RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 D 1 30.04
 
-R concernant la répartition des produits du monopole de l’alcool et des naturalisations ainsi que de
-la part de l’Etat au droit des pauvres
+R concernant la répartition des produits du monopole de l’alcool et des naturalisations ainsi que de la
+part de l’Etat au droit des pauvres
 
-Date d'adoption
 03.02.1928
 
-Entrée en
-vigueur
 08.03.1928
+
+28.12.1928
+30.12.1958
+
+28.12.1928
+01.04.1959
+
+03.05.1960
+22.12.1993
+28.02.2006
+18.05.2010
+
+06.05.1960
+01.01.1994
+28.02.2006
+18.05.2010
 
 Modifications :
 1. Refonte du règlement
@@ -67,15 +82,4 @@ Création du RSG
 3. n.t. : 4
 4. n.t. : dénomination du département (5)
 5. n.t. : rectification selon 7C/1, B 2 05 (5)
-
-28.12.192828.12.1928
-30.12.1958
-01.04.1959
-
-03.05.1960
-22.12.1993
-28.02.2006
-
-06.05.1960
-01.01.1994
-28.02.2006
+6. n.t. : rectification selon 7C/1, B 2 05 (5)
