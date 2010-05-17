@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/171835/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 4 mai 2005
 (Entrée en vigueur : 15 mai 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 49 de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles), du 21 janvier 2005 (ci-après : la loi);
 vu la loi fédérale sur la circulation routière, du 19 décembre 1958 (ci-après : LCR);
 vu l’ordonnance sur les règles de la circulation routière, du 13 novembre 1962 (ci-après : OCR),
@@ -28,13 +28,13 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Service compétent
-1 Le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service) est chargé de l'application des dispositions de la loi. Il exerce la surveillance
-des activités autorisées.
+1 Le département des affaires régionales, de l'économie et de la santé (7), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions de la loi.
+Il exerce la surveillance des activités autorisées.
 2 Le service prend les mesures nécessaires pour assurer le respect des buts fixés par la loi, notamment afin de préserver l'intérêt du public à disposer de services de transport de
 personnes sûrs, performants, bien organisés et favorisant l'image de Genève.
-3 Le service coordonne ses activités avec celles du département du territoire, chargé de l'application de la législation fédérale sur les transports de voyageurs, notamment l'ordonnance
-fédérale sur les concessions pour le transport des voyageurs. Les départements concernés veillent à ce que les transporteurs puissent, en s'adressant à un seul service de
-l'administration, requérir les autorisations nécessaires à la même activité.
+3 Le service coordonne ses activités avec celles du département de l’intérieur et de la mobilité (7), chargé de l'application de la législation fédérale sur les transports de voyageurs,
+notamment l'ordonnance fédérale sur les concessions pour le transport des voyageurs. Les départements concernés veillent à ce que les transporteurs puissent, en s'adressant à un
+seul service de l'administration, requérir les autorisations nécessaires à la même activité.
 Art. 2 (4) Champ d’application
 1 Le service renseigne les milieux concernés sur le champ d'application de la loi, afin d'éviter que des transporteurs exercent sur le territoire du canton de Genève une activité soumise
 au champ d'application de la loi sans autorisation. Il renseigne également dans la mesure utile les autorités compétentes des autres cantons et des départements français frontaliers.
@@ -72,7 +72,7 @@ professionnelle dans le transport de personnes et ont abouti à une saisie infru
 réserve d'un réexamen. (4)
 4 Le requérant indique dans sa demande s’il entend occuper un ou plusieurs employés. Si tel est le cas, il s’engage à appliquer les usages au sens de l’article 36 de la loi ou justifie être
 lié par une convention collective de travail. Il peut également s’engager par écrit à appliquer les conditions d’une telle convention. Il sollicite en même temps l’autorisation prévue par
-l’article 37, alinéa 2 de la loi.
+l’article 37, alinéa 2, de la loi.
 5 Le service peut accorder un délai de 6 mois pour la présentation de la preuve que le requérant est affilié à une caisse de compensation, si le requérant débute une activité
 indépendante et n'est de ce fait pas encore affilié. Celui-ci doit néanmoins justifier avoir sollicité d'une caisse de compensation son affiliation en tant qu'indépendant. A l'échéance du
 délai, l'autorisation est d'office révoquée si l'exploitant n'est toujours pas affilié, à moins qu'il justifie que sa demande d'affiliation est toujours en cours d'examen, auquel cas le service
@@ -171,12 +171,12 @@ Art. 13 Accès aux zones ou aux rues dans lesquelles la circulation est restrein
 1 L’accès aux zones ou aux rues dans lesquelles la circulation est restreinte est réservé aux taxis de service public.
 2 L’autorisation d’accès, tant durant la journée que durant la nuit, leur est donnée selon le statut de chaque zone ou rue et est signalée de cas en cas.
 3 La signalisation d’un accès autorisé aux taxis n’autorise pas l’accès aux taxis de service privé.
-4 Le service chargé de l'application de la loi et le département du territoire accordent aux exploitants de limousines, après concertation avec les milieux professionnels intéressés,
-l'accès aux zones ou rues dans lesquelles la circulation est restreinte et dont l'usage apparaît nécessaire à un bon exercice de leur service.(4)
+4 Le service chargé de l'application de la loi et le département de l’intérieur et de la mobilité (7) accordent aux exploitants de limousines, après concertation avec les milieux
+professionnels intéressés, l'accès aux zones ou rues dans lesquelles la circulation est restreinte et dont l'usage apparaît nécessaire à un bon exercice de leur service. (4)
 Art. 14 Emplacements pour déposer et prendre en charge des clients
-1 Après consultation des milieux professionnels intéressés, le service aménage, en concertation avec le département du territoire, l'accès et un emplacement afin de permettre aux
-limousines de déposer et de prendre en charge des clients en des lieux particulièrement fréquentés, notamment à proximité de la gare de Cornavin ainsi que de Palexpo ou à proximité
-des rues marchandes du centre ville.(4)
+1 Après consultation des milieux professionnels intéressés, le service aménage, en concertation avec le département de l’intérieur et de la mobilité (7), l'accès et un emplacement afin
+de permettre aux limousines de déposer et de prendre en charge des clients en des lieux particulièrement fréquentés, notamment à proximité de la gare de Cornavin ainsi que de
+Palexpo ou à proximité des rues marchandes du centre ville.(4)
 2 Les chauffeurs doivent transporter des passagers ou pouvoir justifier en tout temps d’une commande préalable pour accéder à l’emplacement.
 3 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu’aucune confusion ne puisse être faite.
 Art. 15 Stationnement et arrêt sur la voie publique
@@ -200,8 +200,8 @@ incommodantes. Si le client n’exprime pas de lui-même et spontanément un cho
 les cas prévus à l’article 47, alinéa 4.
 5 Si un taxi en tête de station n’est pas équipé pour transporter des enfants en respect de la législation fédérale, il veille autant que possible à ce que les clients qui se sont adressés à
 lui puissent disposer d’un taxi muni de l’équipement nécessaire.
-6 Le département du territoire, après concertation avec le service et après consultation des milieux professionnels intéressés, détermine les lieux, le nombre et la grandeur des stations
-réservées sur la voie publique aux taxis de service public. Il est tenu compte du nombre maximal de permis de service public fixé par le service.(4)
+6 Le département de l’intérieur et de la mobilité (7), après concertation avec le service et après consultation des milieux professionnels intéressés, détermine les lieux, le nombre et la
+grandeur des stations réservées sur la voie publique aux taxis de service public. Il est tenu compte du nombre maximal de permis de service public fixé par le service.(4)
 Art. 17 Commande au vol et maraudage
 1 Les chauffeurs de taxis de service public qui circulent à une vitesse adaptée à l’allure normale du trafic et qui se font héler par un client peuvent prendre celui-ci en charge.
 2 Il est strictement interdit aux chauffeurs de taxis de service privé de circuler dans le dessein de rechercher des clients. Ils doivent rejoindre leur place de stationnement privée après
@@ -323,8 +323,8 @@ dispensé de cette formalité mais doit pouvoir justifier de sa commande.
 laquelle appartient le chauffeur. En cas d'infraction, les articles 44 à 47 de la loi sont applicables.
 [Art. 26, 27] (2)
 Art. 28 Emplacement pour les taxis de service privé et limousines (2)
-1 Le département du territoire, en concertation avec le service et après consultation des milieux professionnels, peut mettre à disposition des taxis de service privé et des limousines
-des places de stationnement qui leur sont réservées dans le site de l'aéroport. (4)
+1 Le département de l’intérieur et de la mobilité (7), en concertation avec le service et après consultation des milieux professionnels, peut mettre à disposition des taxis de service privé
+et des limousines des places de stationnement qui leur sont réservées dans le site de l'aéroport. (4)
 2 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu’aucune confusion ne puisse être faite.
 3 L’accès aux places de stationnement peut être soumis à un moyen électronique de contrôle et au paiement d’un émolument.
 4 L’usage de ces places est strictement limité à déposer un client ou au temps nécessaire à remplir les formalités au guichet ainsi qu’à attendre et prendre en charge le client ayant
@@ -472,7 +472,7 @@ charger des bicyclettes ou des voitures d’enfants non pliantes. Ils transporte
 fixés.
 4 Le transport de bagages depuis le véhicule taxi au domicile ou à l’étage est facultatif.
 Art. 51 Paiement
-1 A l’exception des courses en dehors du canton, à Céligny ou de nuit (20h31 à 6h30), les chauffeurs de taxis ne demandent pas le paiement des courses par avance.
+1 A l’exception des courses en dehors du canton, à Céligny ou de nuit (20 h 31 à 6 h 30), les chauffeurs de taxis ne demandent pas le paiement des courses par avance.
 2 En cas de paiement par avance, le prix demandé n’excède pas le prix total prévisible de la course. A l’arrivée à destination, le prix enregistré par le taximètre fait seul foi et la
 différence est payée par le client ou restituée à celui-ci.
 3 Si un client veut quitter momentanément le véhicule, les chauffeurs ont la faculté de demander le règlement de la course.
@@ -632,14 +632,16 @@ Art. 69 Tarifs
 a) tarif enregistré par le taximètre :
 1° prise en charge
 
-6,30 F
+6,30
+F
 
 2° tarif I / position 1, par km :
 intérieur du canton, sauf Céligny,
 le jour de 6h31 à 20h30, sauf le samedi dès 18h,
 le dimanche et les jours fériés
 
-3,20 F
+3,20
+F
 
 3° tarif II / position 2, par km :
 intérieur du canton,
@@ -647,32 +649,35 @@ la nuit de 20h31 à 6h30, le samedi dès 18h,
 le dimanche et les jours fériés;
 extérieur du canton et dans l’enclave de Céligny;
 transport de 4 personnes ou plus
+
 4° temps d’attente par heure
 
-3,80 F
-60,00 F
+3,80
+F
+60,00
+F
 
 b) supplément au tarif non enregistré par le taximètre :
-1° taxe de retour :si le lieu de la prise en charge et celui de fin de course se trouvent en dehors du canton et que le trajet
-s’effectue principalement en dehors du canton, un supplément au tarif II est perçu pour chaque kilomètre à vide en
-dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux lieux qui est le plus
+1° taxe de retour :
+si le lieu de la prise en charge et celui de fin de course se trouvent en dehors du canton et que le trajet s’effectue principalement en dehors du canton, un supplément au
+tarif II est perçu pour chaque kilomètre à vide en dehors du canton à partir du lieu de prise en charge ou de fin de course, soit celui de ces deux lieux qui est le plus
 proche de la frontière du canton, à l’exception de Céligny
 2° bagages :
-2.1
+2.1 par bagage de plus de 5 kg (sous réserve du ch. 2.3), paire de skis ou chien
 
-par bagage de plus de 5 kg (sous réserve du ch. 2.3), paire de skis ou chien
+1,50
+F
 
-2.2
+2.2 transport de bagages, depuis le taxi au domicile ou à l’étage, par objet
 
-transport de bagages, depuis le taxi au domicile ou à l’étage, par objet
+1,50
+F
 
-2.3
+2.3 par bagage de plus de 30 kg ou si le poids total des bagages dépasse 75 kg, par objet
 
-par bagage de plus de 30 kg ou si le poids total des bagages dépasse 75 kg, par objet
+3,00
+F
 
-1,50 F
-1,50 F
-3,00 F
 3° colis lourds et/ou encombrants : le chauffeur peut percevoir un supplément dont le montant est fixé d’entente avec le client au début de la course
 4° le chauffeur ne peut demander aucun autre supplément que ceux énumérés aux chiffres 1 à 3.
 2 Le chauffeur avertit le client des suppléments au début de la course.
@@ -690,6 +695,7 @@ abordé :
 a) les milieux représentatifs de l'ensemble des professions de transport de personnes au moyen de voitures automobiles;
 b) les milieux représentatifs des taxis;
 c) les milieux représentatifs des limousines. (4)
+
 2 Chacun des groupes de l’alinéa premier comprend les représentants des catégories suivantes:
 a) les exploitants indépendants au sens des articles 10, 11 ou 14 de la loi;
 b) les chauffeurs employés et les indépendants au service d’une entreprise de taxis de service public;
@@ -700,7 +706,6 @@ d) les centrales d’ordres de courses de taxis au sens de l’article 13 de la 
 au sens de l’article 77.
 Art. 72 Reconnaissance des associations et autres organisations professionnelles
 1 Les associations et autres organisations représentatives des milieux professionnels désignés à l'article 71 peuvent en tout temps demander à figurer sur le registre tenu par le
-
 service.(4)
 2 Les associations et autres organisations sont reconnues comme faisant partie des milieux professionnels intéressés et inscrites au registre lorsqu’elles prouvent que :
 a) leurs statuts comportent la défense des intérêts professionnels de leurs membres;
@@ -778,6 +783,7 @@ b) transfert des actions ou parts sociales d’une personne morale :
 4° délivrance des autorisations de transfert après leur adoption par le service; (4)
 c) gestion du fonds constitué aux fins d’améliorer les conditions sociales de la profession de chauffeur de taxi :
 1° détermination du nombre de permis de service public,
+
 2° détermination de la valeur de la taxe de délivrance et du montant compensatoire des permis de service public,
 3° tenue des listes d’attente pour la délivrance et l’annulation des permis de service public,
 4° réception des taxes de délivrance et paiement des montants compensatoires d’annulation des permis de service public,
@@ -791,7 +797,6 @@ e) formation et examens :
 1° organisation des cours et des écoles,
 2° organisation des examens,
 3° délivrance des procès-verbaux d’examens et des diplômes;
-
 f) véhicules et équipements :
 1° délivrance des feuillets d’information aux passagers,
 2° délivrance des plaquettes d’identification des taxis de service public,
@@ -824,116 +829,100 @@ Art. 79 Emoluments
 F
 1°
 
-examen sommaire au sens de l’article 2, alinéa 3
-
 50
+examen sommaire au sens de l’article 2, alinéa 3
 
 2°
 
+200
 carte professionnelle de chauffeur de taxi, de chauffeur de limousine ou de dirigeant d’une entreprise
 
 3°
 
-autorisation d’exploiter un taxi de service public
-
 400
+autorisation d’exploiter un taxi de service public
 
 4°
 
-autorisation d’exploiter un taxi de service privé
-
 400
+autorisation d’exploiter un taxi de service privé
 
 5°
 
-feuillet d’information aux passagers des taxis
-
 30
+feuillet d’information aux passagers des taxis
 
 6°
 
-autorisation d’exploiter une limousine, y compris la vignette
-
 430
+autorisation d’exploiter une limousine, y compris la vignette
 
 7°
 
+600
 autorisation d’exploiter une entreprise de taxis ou de limousines ou une centrale d’ordres de courses de taxis
 
 8°
 
+50
 autorisation d’engager un chauffeur employé
 
 9°
 
+400
 autorisation de transférer le capital d’une personne morale titulaire de permis de service public (non-compris les frais d’expertise)
 
 10°
 
-transfert d’une autorisation d’exploiter un taxi de service public par dévolution successorale
-
 200
+transfert d’une autorisation d’exploiter un taxi de service public par dévolution successorale
 
 11°
 
-modification d’une autorisation d’exploiter
-
 100
+modification d’une autorisation d’exploiter
 
 12°
 
-autorisation temporaire au sens de l’article 18, alinéa 9 de la loi
-
 100
+autorisation temporaire au sens de l’article 18, alinéa 9 de la loi
 
 13°
 
-autorisation exceptionnelle au sens de l’article 25 de la loi
-
 50
+autorisation exceptionnelle au sens de l’article 25 de la loi
 
 14°
 
+400 (2)
 autorisation annuelle délivrée aux chauffeurs de taxis en provenance d'autres cantons et de la communauté européenne
 
-200
-
-600
-50
-400
-
-400 (2)
 15°
-
 (2)
-
 16°
 
+50
 duplicata d’une carte professionnelle ou d’une autorisation
 
 17°
 
+30
 carte d’accès à l’aéroport au sens des articles 23, alinéa 4, et 28, alinéa 3, par véhicule :
 
 18°
 
+100 à 1 200
 inscription aux examens, en fonction du nombre et de la durée des examens
 
 19°
 
-diplôme au sens de l’article 43, alinéa 4
-
 100
+diplôme au sens de l’article 43, alinéa 4
 
 20°
 
-dépôt d’une réclamation - examens
-
 200
-
-50
-30
-100 à 1 200
+dépôt d’une réclamation - examens
 
 2 Lorsqu’une même opération donne lieu à plusieurs émoluments, ceux-ci sont additionnés et perçus en une seule fois.
 Chapitre XII Dispositions finales et transitoires
@@ -945,6 +934,7 @@ peuvent demander à être inscrites sur la liste d’attente prévue à l’arti
 par la date de début d’activité dans la profession de chauffeur de taxi, sans interruption supérieure à trois mois.
 3 Dès la deuxième année qui suit l’entrée en vigueur de la loi, les nouvelles inscriptions sur la liste d’attente pour la délivrance de permis de service public sont faites uniquement selon
 l’article 20, alinéa 4.
+
 4 Les personnes inscrites sur la liste d'attente pour l'annulation des permis de stationnement, établie en application de la loi sur les services de taxis, du 26 mars 1999, conservent leur
 rang à l'entrée en vigueur de la loi. Le service met à jour la liste en questionnant les personnes inscrites quant à leur intention de faire annuler leur permis de service public. Les
 nouvelles inscriptions sont faites en vertu de l'article 22, alinéa 5, de la loi.(4)
@@ -967,7 +957,6 @@ Art. 82 Montant compensatoire d’annulation d’un permis de service public dé
 premières années après l’obtention, un montant compensatoire diminué.
 2 En cas d’annulation du permis dans l’année qui suit sa délivrance, le montant compensatoire de base est égal aux deux tiers du montant de la taxe payée.
 3 Le montant de base tel que calculé selon l’alinéa 2 est augmenté de 20 %, pour chaque année complémentaire d’activité, jusqu’à atteindre, au maximum, le montant compensatoire
-
 fixé pour l’annulation de tous les permis de service public.
 Art. 83 Examens
 1 Le service organise une session d'examens pour l'obtention de la carte de chauffeur de taxis au printemps 2005. (4)
@@ -1032,4 +1021,6 @@ a. : 34
 5. n.t. : rectification selon 7C/1, B 2 05 (60/5, 61/8, 62/7, 74/1)
 11.11.2008 11.11.2008
 6. n.t. : 45/4
-07.10.2008 31.10.2009
+07.10.2009 31.10.2009
+7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 13/4, 14/1, 16/6, 28/1)
+18.05.2010 18.05.2010
