@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 20.04"
 title: "Règlement relatif à l’organisation de tirs aux armes à feu, à air comprimé, à traits ou à flèches"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/171942/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31088"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 14 mars 1977
 (Entrée en vigueur : 24 mars 1977)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation
-1 Nul ne peut, sans l’autorisation du département des institutions (4) (ci-après : département), organiser un tir ou procéder à des essais de tir.
+1 Nul ne peut, sans l’autorisation du département de la sécurité, de la police et de l’environnement (5) (ci-après : département), organiser un tir ou procéder à des essais de tir.
 2 Est considérée comme tir, au sens du présent règlement, l’utilisation à but récréatif ou sportif d’armes à feu, à air comprimé, à traits ou à flèches, par des groupements organisés ou
 dans le cadre d’exercices ou de manifestations ouverts à un nombre indéterminé de personnes.
 3 Les demandes d’autorisation doivent parvenir au département au moins 15 jours avant la date prévue pour le tir.
@@ -45,10 +45,7 @@ i) à l’issue du tir, aucune munition ne doit rester sur place.
 2 Demeurent réservées les mesures de sécurité qui peuvent être ordonnées par l’inspecteur des tirs lors du contrôle des installations.
 Art. 4 Emoluments
 1 Les expertises des emplacements de tir et des installations des tirs forains sont soumises au paiement d’un émolument fixé comme suit :
-a) pour les communes de Genève et Carouge
-
-30 F(2)
-
+a) pour les communes de Genève et Carouge 30 F(2)
 b) pour les autres communes
 
 50 F(2)
@@ -102,14 +99,17 @@ Entrée en vigueur
 29.10.1980
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.09.1977
 06.11.1980
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 4/1
 2. n.t. : 4/1
 3. n.t. : dénomination du département (1/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
