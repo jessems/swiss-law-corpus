@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171619/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
@@ -20,14 +20,14 @@ Tableau historique
 du 11 juillet 1930
 (Entrée en vigueur : 11 juillet 1930)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Section 1(4) Plan d’aménagement
 Art. 1 Délai pour la mise à l’enquête publique
 Lorsque l’établissement d’un plan d’aménagement est nécessaire pour permettre de fixer les alignements de constructions nouvelles, d’établir des chemins ou de morceler une
-propriété, le département du territoire (16) (ci‑après : le département) dispose d’un délai de six mois pour mettre à l’enquête publique le secteur intéressé. Le Conseil d’Etat peut
-prolonger ce délai si les études présentent une importance ou des difficultés particulières.
+propriété, le département des constructions et des technologies de l’information(20) (ci‑après : département) dispose d’un délai de 6 mois pour mettre à l’enquête publique le secteur
+intéressé. Le Conseil d’Etat peut prolonger ce délai si les études présentent une importance ou des difficultés particulières.
 Art. 2 Publication
 L’enquête publique prend date à partir du jour de l’envoi aux propriétaires, par le département, des lettres recommandées. La publication dans la Feuille d’avis officielle se fait par les
 soins du département.(16)
@@ -54,10 +54,9 @@ Toute demande d’autorisation de construire peut être refusée aussi longtemps
 Art. 8 Alignement des artères existantes
 Pour les artères existantes, les plans d’alignement conformes à la loi sur les routes sont considérés comme plans d’extension.
 Art. 9 Catégories d’artères
-Le Conseil d’Etat détermine, sur le préavis du département des constructions et des technologies de l'information (16) et des communes, la catégorie des artères.
+Le Conseil d’Etat détermine, sur le préavis du département (16) et des communes, la catégorie des artères.
 Art. 10(10) Aménagement de voies publiques
-1 La création ou la modification, notamment, des chaussées, trottoirs et plantations sur le domaine public est soumise à l’approbation du département des constructions et des
-technologies de l'information.(16)
+1 La création ou la modification, notamment, des chaussées, trottoirs et plantations sur le domaine public est soumise à l’approbation du département (16).
 2 La réalisation d’ouvrages importants sur/sous les voies publiques situées à l’intérieur du territoire de la ville de Genève est soumise au préavis de cette commune.
 Art. 11 Espaces libres
 Les plans d’aménagement de quartiers urbains doivent réserver des espaces libres affectés notamment à des promenades ou des places de jeux accessibles au public, représentant
@@ -65,16 +64,15 @@ Les plans d’aménagement de quartiers urbains doivent réserver des espaces li
 Art. 12 Accessibilité des cours et squares
 Les squares et les cours doivent être accessibles pour les services publics (notamment nettoiement, incendie) par des passages réservés soit au travers des constructions ellesmêmes, soit le long de celles-ci. Ces passages doivent avoir au moins 3 m de largeur et 3,25 m de hauteur.
 Art. 13 Bâtiments publics
-L’emplacement de tout bâtiment public doit faire l’objet d’une étude de quartier approuvée par le département. (16)
+L’emplacement de tout bâtiment public doit faire l’objet d’une étude de quartier approuvée par le département (16).
 Art. 13A(18) Garages et stationnement
 En matière de garage et de stationnement, les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 23 juillet 2008, sont applicables.
 
 Section 2(4) Exécution des travaux
 Art. 14 Plan de zone et tableau de contribution
-1 Les limites de la zone qui bénéficie de l’exécution projetée d’un nouveau travail sont déterminées par le département des constructions et des technologies de l'information. (16) Celuici en dresse un plan, accompagné d’un tableau, dénommé tableau de contribution, indiquant les noms des propriétaires des parcelles de terrain intéressées, ainsi que les surfaces des
-terrains compris dans la zone.
-2 Le plan et le tableau de contribution sont déposés au secrétariat du département des constructions et des technologies de l'information, (16) ainsi que dans les mairies des
-communes.
+1 Les limites de la zone qui bénéficie de l’exécution projetée d’un nouveau travail sont déterminées par le département (16). Celui-ci en dresse un plan, accompagné d’un tableau,
+dénommé tableau de contribution, indiquant les noms des propriétaires des parcelles de terrain intéressées, ainsi que les surfaces des terrains compris dans la zone.
+2 Le plan et le tableau de contribution sont déposés au secrétariat du département (16), ainsi que dans les mairies des communes.
 Art. 15 Avis aux propriétaires
 Les propriétaires sont avisés du dépôt du plan et du tableau de contribution par lettre recommandée, conformément aux prescriptions du présent règlement en matière d’enquête
 publique (voir art. 1 et suivants).
@@ -82,23 +80,23 @@ Art. 16(8) Recours
 Les propriétaires peuvent recourir contre l’inscription de leur parcelle au tableau de contribution de plus-value et contre l’importance de la surface comprise dans la zone.
 Art. 17 Détermination des contributions
 Après l’exécution des travaux, la détermination de la plus-value due par chaque propriétaire est confiée à un ou plusieurs experts pris en dehors de l’administration et désignés par le
-département des constructions et des technologies de l'information.(16) Ce dernier remet à l’expert la justification du coût du travail, ainsi que tous les documents nécessaires.
+département(16). Ce dernier remet à l’expert la justification du coût du travail, ainsi que tous les documents nécessaires.
 Art. 18 Avis aux propriétaires
-1 Les conclusions du rapport de l’expert sont communiquées par les services du département des constructions et des technologies de l'information (16) et par lettre recommandée à
-chaque propriétaire intéressé. Ces documents sont accompagnés d’un bordereau indiquant la contribution de plus-value demandée.
+1 Les conclusions du rapport de l’expert sont communiquées par les services du département (16) et par lettre recommandée à chaque propriétaire intéressé. Ces documents sont
+accompagnés d’un bordereau indiquant la contribution de plus-value demandée.
 2 Pour l’envoi de l’extrait du rapport d’expertise et du bordereau de contribution, il est procédé conformément aux prescriptions du présent règlement en matière d’enquête publique.
-
 Art. 19(13) Recours
 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Une
 fois le délai de recours écoulé, les dispositions des articles 21 et 24 de la loi sur l’extension sont appliquées.
+
 Art. 20 Accord en cas de cession de terrain
-Lorsque l’exécution d’un travail nécessite l’acquisition d’un terrain, la contribution de plus-value due par le propriétaire qui cède le terrain peut être fixée d’un commun accord entre celuici et le département des constructions et des technologies de l'information, (16) sans qu’il soit nécessaire de recourir aux formalités ci-dessus. Dans ce cas, il y a compensation, à due
-concurrence, entre le prix d’achat et la contribution de plus-value due par le propriétaire.
+Lorsque l’exécution d’un travail nécessite l’acquisition d’un terrain, la contribution de plus-value due par le propriétaire qui cède le terrain peut être fixée d’un commun accord entre celuici et le département (16), sans qu’il soit nécessaire de recourir aux formalités ci-dessus. Dans ce cas, il y a compensation, à due concurrence, entre le prix d’achat et la contribution de
+plus-value due par le propriétaire.
 
 Section 3(4) Chemins privés et plans de quartier
 Art. 21 Demande de renseignements
 1 Dans les territoires pour lesquels un plan d’aménagement n’a pas encore été approuvé, toute requête en autorisation de construire doit être précédée d’une demande de
-renseignements adressée par l’intéressé au département des constructions et des technologies de l'information.(16)
+renseignements adressée par l’intéressé au département(16).
 2 Le département (16) peut exiger que cette demande soit faite par écrit et accompagnée d’une copie du plan cadastral en double exemplaire.
 Art. 22 Durée de validité
 Les renseignements ayant trait aux alignements, aux niveaux et, d’une manière générale, aux projets d’aménagement d’un quartier sont périmés lorsqu’il s’est écoulé plus d’une année
@@ -106,7 +104,7 @@ entre la date où ils ont été fournis et celle de la présentation d’une dem
 plan d’aménagement, ce dernier seul est valable.
 Art. 23 Chemins privés et droits de passage
 1 L’immatriculation au registre foncier d’une parcelle distincte ayant le caractère d’un chemin ou d’une desserte, ainsi que l’inscription de droits de passage, doivent être autorisées par
-le département des constructions et des technologies de l'information. (16)
+le département (16).
 2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral exécutée soit par le service de la mensuration officielle (19) soit par un
 géomètre officiel. La demande doit être présentée en double exemplaire.
 Art. 24 Préavis de la commune
@@ -126,8 +124,7 @@ Section 4(4) Dispositions finales
 
 Section 5(4) Dispositions spéciales
 Art. 33(4) Etablissement des requêtes et dossiers
-1 Les requêtes, demandes de renseignements ou plans cadastraux qui sont présentés au département des constructions et des technologies de l'information (16) doivent être coupés
-ou pliés au format fédéral A4 (210 × 297).
+1 Les requêtes, demandes de renseignements ou plans cadastraux qui sont présentés au département (16) doivent être coupés ou pliés au format fédéral A4 (210 × 297).
 2 Les copies de plans doivent être faites sur fond blanc. Elles portent sur la feuille extérieure le nom de la commune ou de la section de commune dans laquelle se trouve l’immeuble et
 les indications complémentaires.
 Art. 34 Entrée en vigueur
@@ -179,7 +176,6 @@ Si le parcellement comporte plus de 2 parcelles,
 par parcelle supplémentaire
 
 10 F
-
 5F
 
 6. Visa des plans de servitude
@@ -253,12 +249,14 @@ ou localités
 13.12.2006
 23.07.2008
 11.11.2008
+18.05.2010
 
 23.11.1995
 30.05.2006
 21.12.2006
 31.07.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 28
@@ -285,3 +283,4 @@ Création du RSG
 17. n.t. : annexe ch. 9
 18. n. : 13A
 19. n.t. : rectification selon 7C/1, B 2 05 (23/2)
+20. n.t. : rectification selon 7C/1, B 2 05 (1)
