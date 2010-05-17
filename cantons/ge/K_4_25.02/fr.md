@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172028/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -19,21 +19,22 @@ Tableau historique
 du 26 juillet 2006
 (Entrée en vigueur : 3 août 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques), du 15 décembre 2000 (ci-après : loi);
-vu l'ordonnance sur la protection contre les substances et les préparations dangereuses (ci-après : ordonnance sur les produits chimiques), du 18 mai 2005;
-vu l'ordonnance concernant la mise sur le marché et l'utilisation des produits biocides (ci-après : ordonnance sur les produits biocides), du 18 mai 2005;
-vu l'ordonnance sur la mise en circulation des produits phytosanitaires (ci‑après : ordonnance sur les produits phytosanitaires), du 18 mai 2005,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques), du 15 décembre 2000 (ci-après : la loi);
+vu l'ordonnance sur la protection contre les substances et les préparations dangereuses (ci-après : l’ordonnance sur les produits chimiques), du 18 mai 2005;
+vu l'ordonnance concernant la mise sur le marché et l'utilisation des produits biocides (ci-après : l’ordonnance sur les produits biocides), du 18 mai 2005;
+vu l'ordonnance sur la mise en circulation des produits phytosanitaires (ci‑après : l’ordonnance sur les produits phytosanitaires), du 18 mai 2005,
 arrête :
 
 Chapitre I Autorités d'exécution et procédure
 Art. 1 Autorités compétentes
-1 Le département de l'économie et de la santé, soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi et des ordonnances dans le canton de Genève.
-Les alinéas 2, 3 et 4 du présent article sont réservés.
-2 La direction générale de l’agriculture (1) du département du territoire est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits phytosanitaires en
-agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures prévues par la loi.
-3 Le service de toxicologie de l’environnement bâti (1) du département du territoire est l'autorité compétente pour l'application de l'article 87, alinéa 5, de l'ordonnance sur les produits
-chimiques.
+1 Le département des affaires régionales, de l'économie et de la santé (2), soit pour lui le pharmacien cantonal, est l'autorité compétente pour l'exécution de la loi et des ordonnances
+dans le canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.
+2 La direction générale de l’agriculture (1) du département de l’intérieur et de la mobilité (2) est l'autorité compétente pour le contrôle des dispositions relatives à l'application des produits
+phytosanitaires en agriculture et horticulture productrice. En cas d'infraction à ces dispositions, elle dénonce les faits au pharmacien cantonal afin que ce dernier prenne les mesures
+prévues par la loi.
+3 Le service de toxicologie de l’environnement bâti (1) du département des constructions et des technologies de l’information (2) est l'autorité compétente pour l'application de l'article 87,
+alinéa 5, de l'ordonnance sur les produits chimiques.
 4 L'office cantonal de l'inspection et des relations du travail du département de la solidarité et de l'emploi est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité
 et à la santé des travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la loi fédérale sur l'assurance-accidents, du 20
 mars 1981, dans les entreprises et les établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la loi.
@@ -77,8 +78,11 @@ Entrée en vigueur
 03.08.2006
 
 11.11.2008
+18.05.2010
 
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 4/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2, 1/3)
