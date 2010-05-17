@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 10.03"
 title: "Règlement sur les activités pouvant mettre en danger la santé"
 lang: "fr"
-version: "2007-07-05"
-source: "https://www.lexfind.ch/tolv/179080/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31764"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 27 juin 2007
 (Entrée en vigueur : 5 juillet 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 124 de la loi sur la santé, du 7 avril 2006;
-vu l'ordonnance du département fédéral de l'intérieur sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les
+vu l'ordonnance du Département fédéral de l'intérieur sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les
 allumettes, les briquets et les articles de farces et attrapes, du 23 novembre 2005 (ci-après : l'ordonnance),
 arrête :
 Art. 1 Autorité compétente
-L'autorité compétente pour l'exécution du présent règlement est le département de l'économie et de la santé, soit pour lui la direction générale de la santé.
+L'autorité compétente pour l'exécution du présent règlement est le département des affaires régionales, de l'économie et de la santé (1), soit pour lui la direction générale de la santé.
 Art. 2 Assujettissement
 1 Sont soumises au présent règlement les activités suivantes :
 a) le tatouage;
@@ -67,10 +67,17 @@ K 3 10.03
 
 R sur les activités pouvant mettre en danger la santé
 
-Modification : néant
-
 Date d'adoption
-27.06.2006
 
 Entrée en vigueur
+
+27.06.2006
+
 05.07.2007
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
