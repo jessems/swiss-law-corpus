@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/174866/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -108,8 +108,8 @@ Art. 8A (3)
 Art. 8B Activités parascolaires
 1 Selon l’article 29 de la loi sur l’instruction publique, du 6 novembre 1940, le groupement pour l’animation parascolaire, corporation de droit public, constitué du canton et des
 communes concernées, prend en charge les élèves de l’enseignement primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi,
-
 et selon les besoins le matin.(3)
+
 2 Les activités parascolaires de l’après-midi sont destinées aux élèves de l’école enfantine et des trois premiers degrés de l’école primaire, dont les parents désirent qu’ils soient
 encadrés après les heures de classe. Elles sont ouvertes chaque après-midi d’école jusqu’à 17 h 30, avec prolongement à 18 h en cas de nécessité, dans tous les bâtiments dans
 lesquels le nombre des demandes d’inscription le justifie.
@@ -162,9 +162,10 @@ enseignant. (12)
 intervenants médico-pédagogiques.
 Attributions de l’enseignant titulaire de classe
 
-3 L’enseignant titulaire de classe est responsable de l’enseignement général dispensé aux élèves de sa classe. Il applique le plan d’études et les directives émanant du département. Il
-favorise le développement du dialogue, de la tolérance, de l’ouverture d’esprit et du respect d’autrui entre tous ses élèves. Il entretient des relations suivies avec les parents de ses
-élèves et collabore régulièrement avec toutes les personnes intervenant auprès de ses élèves. Il participe aux séances d’école.
+3 L’enseignant titulaire de classe est responsable de l’enseignement général dispensé aux élèves de sa classe. Il applique le plan d’études et les directives émanant du département de
+l’instruction publique, de la culture et du sport(16) (ci-après : département). Il favorise le développement du dialogue, de la tolérance, de l’ouverture d’esprit et du respect d’autrui entre
+tous ses élèves. Il entretient des relations suivies avec les parents de ses élèves et collabore régulièrement avec toutes les personnes intervenant auprès de ses élèves. Il participe aux
+séances d’école.
 Attributions de l’enseignant non titulaire de classe
 
 4 L’activité de l’enseignant non titulaire de classe s’inscrit dans le cadre du fonctionnement d’une école afin de répondre aux besoins spécifiques des enfants dans la perspective de
@@ -610,7 +611,7 @@ Art. 71(10) Clinique dentaire de la jeunesse – Mesures préventives, dépistag
 préventives collectives auprès des élèves : cours théoriques et pratiques, contrôles et dépistages périodiques.
 Soins
 
-2 Sur demande, la clinique dentaire de la jeunesse fournit des soins aux enfants. Les critères d’admission ainsi que les tarifs sont établis par le département de l’instruction publique.
+2 Sur demande, la clinique dentaire de la jeunesse fournit des soins aux enfants. Les critères d’admission ainsi que les tarifs sont établis par le département (16).
 
 Chapitre VIII Rôle et charges des communes
 Art. 72(10) Rôle et charges
@@ -719,6 +720,8 @@ a. : 27/4 phr. 2, 62
 03.09.2008
 15. n.t. : rectification selon 7C/1, B 2 05 (32/2, 63/1)
 11.11.2008
+16. n.t. : rectification selon 7C/1, B 2 05 (11/3, 71/2)
+18.05.2010
 
 14.09.1995
 23.03.1996
@@ -738,3 +741,4 @@ a. : 27/4 phr. 2, 62
 01.09.2008
 11.09.2008
 11.11.2008
+18.05.2010
