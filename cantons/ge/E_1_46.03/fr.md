@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur le service de la mensuration officielle"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171922/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -19,18 +19,18 @@ Tableau historique
 du 9 juin 1997
 (Entrée en vigueur : 8 juillet 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 950, 969 et 970 du code civil suisse;
 vu l’article 38 du titre final du code civil suisse;
-vu l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992 (OMO, ci-après : ordonnance fédérale);
-vu l’ordonnance technique sur la mensuration officielle, du 10 juin 1994 (OTEMO, ci-après : ordonnance technique);
+vu l’ordonnance sur la mensuration officielle, du 18 novembre 1992 (ci‑après : l’ordonnance fédérale);
+vu l’ordonnance technique sur la mensuration officielle, du 10 juin 1994 (ci‑après : l’ordonnance technique);
 vu l’ordonnance sur l’utilisation commerciale des données de la mensuration officielle, du 6 décembre 1993;
 vu les articles 76, 77, 104 et suivants de la loi d’application du code civil suisse, du 7 mai 1981,
 arrête :
 
 Chapitre I Organisation
 Art. 1 Structures
-1 Le service de la mensuration officielle (4) (ci-après : service de la mensuration (4)) est rattaché au département du territoire.(3)
+1 Le service de la mensuration officielle (4) (ci-après : service de la mensuration (4)) est rattaché au département de l’intérieur et de la mobilité (5).
 Direction
 
 2 Il a à sa tête un directeur administratif chargé notamment de gérer le personnel, l’administration et le budget du service.
@@ -41,7 +41,7 @@ Direction technique
 Art. 2 Autorité fédérale de surveillance
 L’autorité fédérale de surveillance est exercée :
 a) pour la mensuration officielle, par la direction fédérale des mensurations cadastrales;
-b) pour les points fixes de la mensuration cadastrale (PFP2 et PFA2), par l’office fédéral de la topographie.
+b) pour les points fixes de la mensuration cadastrale (PFP2 et PFA2), par l’Office fédéral de la topographie.
 Art. 3 Spécialistes en mensuration
 1 Les spécialistes en mensuration désignés à l’article 106, alinéa 2, de la loi d’application du code civil et du code des obligations sont :
 a) les ingénieurs géomètres officiels, porteurs du brevet fédéral au sens de l’ordonnance fédérale concernant le brevet fédéral d’ingénieur géomètre, du 16 novembre 1994;
@@ -57,7 +57,7 @@ Chapitre II Attributions
 Art. 5 Mission
 1 Le service de la mensuration (4) est chargé de concevoir, contrôler et garantir l’établissement, la mise à jour et la maintenance de la mensuration officielle, dans le cadre des normes
 en vigueur.
-2 Il définit les modalités de mise à disposition des données de la mensuration officielle (contenu, forme, délai, etc.)
+2 Il définit les modalités de mise à disposition des données de la mensuration officielle (contenu, forme, délai, etc.).
 3 Il contribue à la promotion, ainsi qu’à l’amélioration scientifique et technologique des méthodes, des données, des produits, ainsi que des compétences des spécialistes en
 mensuration.
 4 Il est l’autorité d’exécution en matière de mensuration officielle.
@@ -261,9 +261,14 @@ R sur le service de la mensuration officielle
 28.02.2006
 11.11.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 43/1
 2. n.t. : 19, 21, 40; a. : 20, 22
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 1/4, 5/1, 7/1, 8, 10, 11, 14/1, 15, 17, 18/1, 21, 23/1, 24/1, 24/2, 25/2, 27/3, 28/2, 30, 31/2, 31/4, 33/2,
 34, 35/1, 37/2, 40, 41/2, 42 phr. 1, 42/a, 42/b, 47, 48)
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
