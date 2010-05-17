@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2008-09-04"
-source: "https://www.lexfind.ch/tolv/175548/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 14 décembre 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Principe et conditions
@@ -53,10 +53,10 @@ b) toutes pièces justificatives permettant d'établir que les conditions énum�
 candidat.
 3 La procédure décrite aux alinéas 1 et 2 du présent article s’applique également aux demandes d’assermentation complémentaire.
 Art. 4 Instruction
-1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 sont remplies, la chancellerie d'Etat soumet la candidature au département des
-institutions(1) pour préavis.
-2 Si le préavis du département des institutions (1) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des traducteurs-jurés, prévue à l'article
-14.
+1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 sont remplies, la chancellerie d'Etat soumet la candidature au département de la sécurité,
+de la police et de l’environnement (4) pour préavis.
+2 Si le préavis du département de la sécurité, de la police et de l’environnement (4) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des
+traducteurs-jurés, prévue à l'article 14.
 3 Cette commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement.
 Art. 5 Examen d’aptitude
 1 La commission d’examen des traducteurs-jurés contrôle les connaissances du candidat en français et dans les langues pour lesquelles ce dernier sollicite l’assermentation.
@@ -68,10 +68,7 @@ a) émolument de base pour la première combinaison linguistique
 
 300 F
 
-b) émolument complémentaire pour chaque combinaison linguistique supplémentaire
-
-150 F
-
+b) émolument complémentaire pour chaque combinaison linguistique supplémentaire 150 F
 2 Le candidat doit s’acquitter de l’émolument dû avant le début de la session d’examens pour laquelle il est convoqué. A défaut, il n’est pas admis à participer à cette session.
 3 L’émolument est acquis à la chancellerie d’Etat, sauf absence à l’examen d’aptitude pour justes motifs dûment établis par pièces justificatives.
 Art. 7 Assermentation
@@ -98,9 +95,9 @@ Art. 9 Sceau
 2 Ils sont tenus de restituer d'office ce sceau à la chancellerie d'Etat, si leur autorisation est suspendue ou prend fin.
 Art. 10 Tableau
 La chancellerie d'Etat dresse un tableau des traducteurs-jurés, qui est publié mensuellement dans la Feuille d'avis officielle.
+
 Art. 11 Obligations et responsabilités
 1 Les traducteurs-jurés ne peuvent apposer leur sceau que sur les traductions réalisées dans les combinaisons linguistiques pour lesquelles ils ont été assermentés.
-
 2 Ils sont tenus de procéder en priorité aux traductions qui leur sont demandées par les services de l'Etat.
 3 Ils sont également tenus d'effectuer en priorité les traductions, ainsi que les révisions de traductions réalisées par des tiers, qui leur sont demandées par les particuliers lorsqu'elles
 nécessitent une certification officielle.
@@ -154,7 +151,7 @@ Art. 14 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission d'examen des traducteurs-jurés sont nommés pour 4 ans par le Conseil d'Etat, au début de chaque législature.
 2 La commission précitée se compose de 3 membres ayant chacun un suppléant, soit :
 a) un représentant de la chancellerie d'Etat;
-b) un représentant du département des institutions; (1)
+b) un représentant du département de la sécurité, de la police et de l’environnement (4);
 c) un représentant de l'Association suisse des traducteurs-jurés.
 3 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et d'émettre un préavis à l'intention de la chancellerie d'Etat. Elle peut également
 être amenée à donner un préavis sur toute question que la chancellerie d'Etat lui soumet en rapport avec l'autorisation d'exercer l'activité de traducteur-juré et le port de ce titre.
@@ -203,12 +200,15 @@ Entrée en vigueur
 28.02.2006
 10.01.2007
 27.08.2008
+18.05.2010
 
 28.02.2006
 01.07.2007
 04.09.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
 2. n. : 13/4; n.t. : 13/3
 3. n.t. : 12/3
+4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 14/2b)
