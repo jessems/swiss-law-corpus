@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/172083/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -117,8 +117,8 @@ Art. 14 Changement de situation
 La personne au bénéfice du chèque de formation doit déclarer au service tout fait nouveau de nature à entraîner la suppression ou la diminution de la prestation.
 Art. 15 Prestation indûment reçue
 1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement.
-2 La décision appartient au département de l’instruction publique (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances
-de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation.
+2 La décision appartient au département de l’instruction publique, de la culture et du sport (6) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant
+compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation.
 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 Art. 16(2) Sanctions pénales
 1 Celui qui, par des indications inexactes ou incomplètes, obtient ou tente d’obtenir, pour lui-même ou pour autrui, une prestation indue sera puni de l'amende, à moins d'encourir une
@@ -153,12 +153,14 @@ Entrée en vigueur
 15.06.2007
 24.01.2008
 18.12.2008
+18.05.2010
 
 27.07.2002
 27.01.2007
 01.01.2008
 01.07.2008
 01.05.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 4/2, 10/1
@@ -166,3 +168,4 @@ Modifications :
 3. n.t. : 8
 4. n.t. : 11/1b, 11/3a
 5. n.t. : 8
+6. n.t. : rectification selon 7C/1, B 2 05 (15/2)
