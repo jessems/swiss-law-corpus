@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.76"
 title: "Règlement de la maturité technique"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/170421/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30941"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 15 novembre 2000
 (Entrée en vigueur : 23 novembre 2000)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 5 de la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002; (2)
 vu l’ordonnance sur la maturité professionnelle, du 30 novembre 1998;
@@ -32,9 +32,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Principe
-Le département de l’instruction publique (ci-après : département) délivre un certificat de maturité technique aux candidates et aux candidats qui ont suivi l’enseignement théorique et
-pratique dans le cadre de l’école d’enseignement technique de l’école d’ingénieurs de Genève et qui ont réussi les examens conformément aux articles 5 de la loi fédérale sur les
-Hautes écoles spécialisées, du 6 octobre 1995, et 3 de l’ordonnance.
+Le département de l’instruction publique, de la culture et du sport (3) (ci‑après : département) délivre un certificat de maturité technique aux candidates et aux candidats qui ont suivi
+l’enseignement théorique et pratique dans le cadre de l’école d’enseignement technique de l’école d’ingénieurs de Genève et qui ont réussi les examens conformément aux articles 5 de
+la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995, et 3 de l’ordonnance.
 Art. 2 But
 La maturité technique atteste les connaissances et l’aptitude générale du titulaire à accéder à une haute école spécialisée du domaine des sciences de l’ingénieur et de l’architecture au
 sens de l’article premier de l’ordonnance relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996.
@@ -68,8 +68,7 @@ Art. 6 (1) Admission au 10 e degré
 Pour les élèves provenant du cycle d'orientation
 
 1 Pour les années 2003-2004 et 2004-2005, les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire et les
-directives internes établies par les directions générales du cycle d'orientation et du postobligatoire, approuvées par le conseiller ou la conseillère d'Etat responsable du département de
-l'instruction publique.
+directives internes établies par les directions générales du cycle d'orientation et du postobligatoire, approuvées par le conseiller ou la conseillère d'Etat responsable du département(3).
 Pour les élèves provenant d'autres écoles publiques suisses
 
 2 Les élèves provenant de 9 e année des écoles publiques suisses sont admis sans examen, pour autant que leur formation puisse être considérée comme équivalente à celle des
@@ -196,7 +195,7 @@ e) le nom, les prénoms, le lieu d’origine (pour les étrangers : nationalité
 f) la période pendant laquelle le titulaire a fréquenté l’école d’enseignement technique;
 g) les notes obtenues dans les disciplines de maturité définies à l’article 17 du présent règlement;
 h) la mention du stage en entreprise;
-i) les signatures de la conseillère ou du conseiller d’Etat chargé du département de l’instruction publique et de la directrice ou du directeur de l’école d’enseignement technique.
+i) les signatures de la conseillère ou du conseiller d’Etat chargé du département (3) et de la directrice ou du directeur de l’école d’enseignement technique.
 Art. 32 Clause abrogatoire
 Le règlement de la maturité technique, du 22 octobre 1997, est abrogé.
 
@@ -208,20 +207,23 @@ C 1 10.76
 
 R de la maturité technique
 
+15.11.2000
+
 Date d'adoption
+23.11.2000
 
 Entrée en vigueur
 
-15.11.2000
-
-23.11.2000
+1. n.t. : 6, 7/1-2
+2. n.t. : 2°cons.
+3. n.t. : rectification selon 7C/1, B 2 05 (1, 6/1, 31/i)
 
 18.06.2003
 17.03.2008
+18.05.2010
 
 26.06.2003
 01.04.2008
+18.05.2010
 
 Modifications :
-1. n.t. : 6, 7/1-2
-2. n.t. : 2°cons.
