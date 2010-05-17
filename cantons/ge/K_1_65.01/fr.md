@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/170583/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170584/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -88,18 +88,19 @@ Clinique psychiatrique
 Levée de corps
 
 4 En cas de levée de corps, le certificat de décès est établi par le médecin appelé sur les lieux.
-5 Si la police ordonne le transfert du corps à l’institut de médecine légale, le certificat est alors établi par cet institut.
+5 Si la police ordonne le transfert du corps à l’Institut de médecine légale, le certificat est alors établi par cet institut.
 Refus
 
 6 Le médecin doit refuser ce certificat lorsqu’il aperçoit quelque indice ou signe de mort violente ou que le décès ne lui semble pas être de cause naturelle.
 7 Dans ce cas, l’examen du corps est fait par un médecin vérificateur des décès.
-8 Si ses constatations le lui permettent, le médecin vérificateur délivre le certificat de décès et établit un rapport avec un diagnostic détaillé à l’intention du directeur de l’institut de
+8 Si ses constatations le lui permettent, le médecin vérificateur délivre le certificat de décès et établit un rapport avec un diagnostic détaillé à l’intention du directeur de l’Institut de
 médecine légale. Sinon, il en informe la police.
 Art. 12(9) Confirmation de l'annonce d'un décès
 L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base du certificat de décès et de la déclaration de décès.
 
 Art. 13(2) Inhumation
-1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département.
+1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département de la sécurité, de la police et de l’environnement (11) (ci-après :
+département).
 2 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre chronologique des décès.
 3 Le fossoyeur doit toujours exiger la confirmation de l'annonce d'un décès délivrée par l'office de l'état civil et la retourner ensuite à la mairie. (9)
 Art. 14(2) Incinération
@@ -109,7 +110,7 @@ même médecin au sujet de l’incinération.
 3 L’heure de l’incinération est fixée par l’administration du crématoire, selon l’ordre chronologique des décès, sur présentation du permis d’inhumation et de l’autorisation d’incinérer.
 Art. 15(2) Médecins vérificateurs des décès
 Les médecins vérificateurs des décès dépendent administrativement du département et exercent leurs fonctions sous leur propre responsabilité, mais sous le contrôle du directeur de
-l’institut de médecine légale.
+l’Institut de médecine légale.
 Art. 15A(7) Frais de funérailles
 Dans les cas visés à l’article 4A, alinéa 3, de la loi sur les cimetières, il appartient à la commune de s’adresser à l’entreprise de pompes funèbres de son choix.
 
@@ -118,19 +119,19 @@ Chapitre III(2)
 
 Chapitre IV Exhumation et transport de cadavres
 Art. 18 Généralités
-1 Aucune exhumation ne peut avoir lieu sans l’approbation de la mairie et l’autorisation du département des institutions. (10)
+1 Aucune exhumation ne peut avoir lieu sans l’approbation de la mairie et l’autorisation du département (11).
 2 Toute autorisation pour changement de cimetière est soumise au paiement d’un émolument perçu par l’autorité communale.
 Art. 19 Moyen de transport
 Aucun transport de cadavre ne peut avoir lieu dans le canton autrement que dans une voiture fermée, fourgon ou corbillard.
 Art. 20 Transport hors du canton
 1 Aucun transport de cadavre hors du canton ne peut avoir lieu sans l’observation des formalités prévues par l’ordonnance du Conseil fédéral sur le transport et la sépulture de
 cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger, du 17 juin 1974.(4)
-2 Le laissez-passer est délivré par le département des institutions. (10)
-3 Le département des institutions (10) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un certificat constatant que toutes les formalités prévues
-par les lois et règlements ont été observées.
+2 Le laissez-passer est délivré par le département (11).
+3 Le département (11) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un certificat constatant que toutes les formalités prévues par les lois et
+règlements ont été observées.
 Art. 21 Ouverture d’un cercueil
-1 Il est interdit de procéder à l’ouverture d’un cercueil sans l’autorisation du département des institutions. (10)
-2 Le département des institutions (10) délègue un fonctionnaire pour assister à l’opération, laquelle fait l’objet d’un procès-verbal.
+1 Il est interdit de procéder à l’ouverture d’un cercueil sans l’autorisation du département (11).
+2 Le département (11) délègue un fonctionnaire pour assister à l’opération, laquelle fait l’objet d’un procès-verbal.
 Art. 22(6) Transport à l’étranger
 1 Les transports de cadavres à destination des Etats qui ont ratifié l’accord sur le transfert des corps des personnes décédées, conclu à Strasbourg, le 26 octobre 1973, et entré en
 vigueur pour la Suisse, le 18 janvier 1980, sont régis par cet accord. Les transports vers les autres pays sont effectués en respectant les dispositions prévues aux articles 3 à 7 du
@@ -142,8 +143,8 @@ Art. 23(2)
 
 Chapitre VI Pompes funèbres
 Art. 24 Généralités
-Nul ne peut exploiter une entreprise de pompes funèbres sans en avoir fait préalablement la déclaration au département des institutions (10) et s’être engagé à se conformer aux
-instructions de ce département en vue de la décence et de l’organisation convenable des convois.
+Nul ne peut exploiter une entreprise de pompes funèbres sans en avoir fait préalablement la déclaration au département (11) et s’être engagé à se conformer aux instructions de ce
+département en vue de la décence et de l’organisation convenable des convois.
 Art. 25 Registre
 1 L’entrepreneur tient régulièrement à jour un registre des personnes décédées de l’inhumation desquelles il est chargé.
 2 Ce registre doit contenir :
@@ -173,26 +174,13 @@ K 1 65.01
 
 R d’exécution de la loi sur les cimetières
 
-16.06.1956
-
 Date d'adoption
-
-11.07.1956
 
 Entrée en vigueur
 
-1. n.t. : 6/2b
-Création du RSG
-2. n.t. : chap. II, 10-14, 15;
-a. : chap. III, 16-17, chap. V, 23
-3. n. : 7/4
-4. n.t. : 4°cons., 20/1
-5. n.t. : dénomination du département (12/2, 18/1, 20/2-3, 21/1-2, 24)
-6. n.t. : 22
-7. n. : 15A
-8. n.t. : 3°cons.
-9. n.t. : 12, 13/3
-10. n.t. : rectification selon 7C/1, B 2 05 (18, 20, 21, 24)
+16.06.1956
+
+11.07.1956
 
 30.12.1958
 
@@ -210,6 +198,7 @@ a. : chap. III, 16-17, chap. V, 23
 29.11.2004
 26.01.2005
 28.02.2006
+18.05.2010
 
 18.08.1966
 20.02.1975
@@ -219,5 +208,19 @@ a. : chap. III, 16-17, chap. V, 23
 07.12.2004
 03.02.2005
 28.02.2006
+18.05.2010
 
 Modifications :
+1. n.t. : 6/2b
+Création du RSG
+2. n.t. : chap. II, 10-14, 15;
+a. : chap. III, 16-17, chap. V, 23
+3. n. : 7/4
+4. n.t. : 4°cons., 20/1
+5. n.t. : dénomination du département (12/2, 18/1, 20/2-3, 21/1-2, 24)
+6. n.t. : 22
+7. n. : 15A
+8. n.t. : 3°cons.
+9. n.t. : 12, 13/3
+10. n.t. : rectification selon 7C/1, B 2 05 (18, 20, 21, 24)
+11. n.t. : rectification selon 7C/1, B 2 05 (13/1, 18/1, 20/2, 20/3, 21/1, 21/2, 24)
