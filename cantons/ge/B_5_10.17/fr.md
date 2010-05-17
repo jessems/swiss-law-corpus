@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.17"
 title: "Règlement fixant le statut du corps enseignant HES de l'unité décentralisée de Neuchâtel de la Haute école de musique - Conservatoire supérieur de musique de Genève"
 lang: "fr"
-version: "2009-06-25"
-source: "https://www.lexfind.ch/tolv/179479/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31822"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 17 juin 2009
 (Entrée en vigueur : 25 juin 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995;
 vu le concordat intercantonal créant une Haute école spécialisée de Suisse occidentale, du 9 janvier 1997;
 vu la convention intercantonale créant la Haute école spécialisée santé-social de Suisse romande, du 6 juillet 2001;
@@ -51,7 +51,7 @@ personnel. Elle est proportionnelle au taux d’activité.
 Art. 3 Contrat
 1 Le contrat d’engagement fait l’objet d’une lettre adressée à l’intéressé par la direction de la Haute école de musique – Conservatoire supérieur de musique de Genève.
 2 La lettre d’engagement mentionne notamment :
-a) la délégation de pouvoirs du département de l’instruction publique à l’autorité d’engagement;
+a) la délégation de pouvoirs du département de l’instruction publique, de la culture et du sport (1) à l’autorité d’engagement;
 b) l’engagement ainsi que la fonction;
 c) la durée de l’engagement;
 d) l’indication du traitement et de la déduction;
@@ -94,12 +94,19 @@ B 5 10.17
 R fixant le statut du corps enseignant HES de l'unité décentralisée de Neuchâtel de la Haute école de
 musique – Conservatoire supérieur de musique de Genève
 
-Modification : néant
-
 Date
 d'adoption
-17.06.2009
 
 Entrée en
 vigueur
+
+17.06.2009
+
 25.06.2009
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3/2a)
