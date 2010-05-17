@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.26"
 title: "Règlement concernant la formation commerciale pour porteurs de maturité menant au diplôme cantonal d’assistant en gestion et en administration"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/174068/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31298"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ du 21 novembre 1990
 (Entrée en vigueur : 29 novembre 1990)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 85, alinéa 1, lettre a, de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi),
+vu l’article 85, alinéa 1, lettre a, de la loi sur l’orientation, la formation professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : la loi),
 arrête :
 
 Chapitre I Formation – Modalités de la formation
@@ -108,8 +108,9 @@ Art. 15 Fraude
 2 L’école ou l’institution peut annuler l’examen ou tous les examens subis par le candidat dans la session.
 Art. 16 Délivrance du diplôme
 1 Le candidat qui a satisfait aux conditions posées aux articles 4, 8 et 9 reçoit le diplôme cantonal d’assistant en gestion et en administration. (2)
-2 Le diplôme est signé conjointement par le conseiller d’Etat chargé du département de l’instruction publique et le directeur de l’école en ce qui concerne la formation dispensée à
-l’école; par le conseiller d’Etat chargé du département de l’économie et de la santé(4) et le directeur de l’institution en ce qui concerne la formation à temps partiel.
+2 Le diplôme est signé conjointement par le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (5) et le directeur de l’école en ce qui concerne la
+formation dispensée à l’école; par le conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la santé(5) et le directeur de l’institution en ce qui concerne la
+formation à temps partiel.
 
 Chapitre V Autorité d’exécution et administration de la formation
 Art. 17(3) Autorités d’exécution
@@ -120,7 +121,8 @@ Art. 18 Commission de coordination
 2 Dans la limite de cette attribution, elle veille à la bonne marche de la formation, au maintien des exigences et à l’évolution du contenu des programmes de formation.
 Art. 19 Composition de la commission
 La commission est composée :
-a) de 2 représentants de l’Etat, l’un proposé par le département de l’économie et de la santé, (4) l’autre par le département de l’instruction publique;
+a) de 2 représentants de l’Etat, l’un proposé par le département des affaires régionales, de l’économie et de la santé (5), l’autre par le département de l’instruction publique, de la
+culture et du sport(5);
 b) de 2 délégués de l’école;
 c) de 2 délégués de l’institution.
 Art. 20(3) Secrétariat de la commission
@@ -165,9 +167,11 @@ d’assistant en gestion et en administration
 
 23.03.2005
 28.02.2006
+18.05.2010
 
 02.04.2005
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 10/a phr. 2
@@ -175,3 +179,4 @@ Modifications :
 8/1 phr. 2, 8/4, 10/b, 16/1
 3. n.t. : 17, 20
 4. n.t. : rectification selon 7C/1, B 2 05 (16, 19)
+5. n.t. : rectification selon 7C/1, B 2 05 (16/2, 19/a)
