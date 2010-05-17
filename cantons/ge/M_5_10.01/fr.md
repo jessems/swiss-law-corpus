@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/175171/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -18,13 +18,13 @@ Tableau historique
 du 22 août 2000
 (Entrée en vigueur : 31 août 2000)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département du territoire (3) (ci-après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999 (ci‑après : loi).
-2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : inspecteur), rattaché à la direction générale de la nature et du paysage (7) (ci‑après : direction générale (7)).
+1 Le département de l’intérieur et de la mobilité (9) (ci-après : département) est l’autorité compétente pour l’application de la loi sur les forêts, du 20 mai 1999 (ci-après : la loi).
+2 Il agit par l’intermédiaire de l’inspecteur cantonal des forêts (ci-après : l’inspecteur), rattaché à la direction générale de la nature et du paysage (7) (ci‑après : la direction générale (7)).
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
 Art. 2 Secteurs forestiers
@@ -91,8 +91,8 @@ f) les délais pour l’exécution du défrichement et des compensations;
 g) les autres éventuelles compensations en nature ou en argent.
 Art. 15 Validité des autorisations de défrichement
 1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les deux ans qui suivent leur publication dans la Feuille d’avis officielle. En cas de recours,
-
 le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
+
 2 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa 1, le département peut prolonger d’une année la validité des autorisations de
 défrichement.
 3 Sous réserve de circonstances exceptionnelles, les autorisations ne peuvent être prolongées que deux fois. La décision refusant une deuxième prolongation n’est pas susceptible de
@@ -146,7 +146,7 @@ Art. 25 Feux
 4 Lorsque la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) a excédé 100 microgrammes par mètre cube
 (µg/m 3 ) en moyenne sur 24 heures au cours du jour précédent, à l'une ou l'autre des stations de mesure de la pollution de l'air du service de protection de l'air, qu'une situation
 météorologique stable est prévue pour les 3 prochains jours et que ce seuil a été dépassé à 2 autres stations de mesure de la pollution de l'air situées sur le territoire d'au moins un
-autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département.(8)
+autre canton romand, une interdiction temporaire de tous feux en plein air est prononcée par arrêté du département chargé de l’environnement(9).(8)
 Art. 26 Substances dangereuses
 La formation et les examens en vue de l’utilisation de substances dangereuses sont organisés de manière intercantonale dans les centres de formation forestière.
 
@@ -173,8 +173,8 @@ dans la Feuille d’avis officielle.
 7 Les révisions du plan directeur sont soumises à la même procédure.
 Art. 29 Plans sectoriels forestiers
 1 Les forêts dont la gestion s’écarte de manière importante des principes généraux en la matière, en fonction de critères contraignants (notamment sécurité routière, ferroviaire ou
-
 aéroportuaire), ou d’exigences importantes du point de vue de la protection de la nature et du paysage (notamment régénération des cordons boisés liés aux cours d’eau), font l’objet
+
 de plans sectoriels forestiers.
 2 La prise en compte des particularités de gestion de ces objets, les étapes de réalisation et leur périodicité, sont consignés dans ces plans.
 3 Les mesures prescrites doivent avoir reçu l’accord écrit des propriétaires.
@@ -255,8 +255,8 @@ a) les propriétaires de forêt;
 b) les associations de propriétaires de forêt;
 c) les entreprises forestières professionnelles.
 Art. 44 Affectation et montant des crédits
-
 1 Les crédits sont octroyés, jusqu’à 80% des frais :
+
 a) comme crédits de construction;
 b) pour financer le solde des frais de mesures susceptibles d’être subventionnées, notamment la régénération de la chênaie et la réparation des dommages dus aux
 catastrophes naturelles;
@@ -308,8 +308,10 @@ R d'application de la loi sur les forêts
 11.11.2008
 
 03.06.200966
+18.05.201069
 
 11.06.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 40/2
@@ -321,3 +323,4 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2, 5/1, 5/3, 6/1, 8, 21/2, 25/1, 25/3, 25/4, 28/1, 28/2, 28/3, 28/4, 30, 31/1, 35/1, 37/2, 39, 40/2, 42/2, 46 (note), 46/1,
 46/2)
 8. n.t. : 25/4
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 25/4)
