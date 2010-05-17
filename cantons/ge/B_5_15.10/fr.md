@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, et suppléantes et suppléants"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171984/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171985/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 26 février 2003
 (Entrée en vigueur : 1 er janvier 2003)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'accord du 21 juin 1999, entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes, en
 particulier la directive 89/48/CEE, du 21 décembre 1988;
 vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi), en
@@ -42,9 +42,10 @@ Majorations
 2 Ces majorations correspondent :
 a) pour une activité d’enseignement avec les titres requis : à une augmentation annuelle de la classe d'engagement par année d'expérience reconnue;
 b) pour une activité d'enseignement sans l'un des titres requis ou pour une autre activité professionnelle : à une augmentation annuelle de la classe d'engagement pour deux
-années d'expérience reconnues conformément aux directives du département de l'instruction publique et avec l’accord préalable de la direction générale concernée;
+années d'expérience reconnues conformément aux directives du département de l'instruction publique, de la culture et du sport (5), et avec l’accord préalable de la direction
+générale concernée;
 c) pour les années consacrées exclusivement à l'éducation des enfants : à une augmentation annuelle de la classe d'engagement pour deux années, le nombre d'années impair
-étant arrondi à l'unité supérieure; cinq annuités au plus peuvent être accordées.
+étant arrondi à l'unité supérieure; 5 annuités au plus peuvent être accordées.
 Limites
 
 3 Les fractions d'années ou d’augmentations annuelles n'entrent pas en ligne de compte. (4)
@@ -55,7 +56,7 @@ a) les dispositions particulières de l'article 4 du présent règlement s'appli
 d'atelier et de métier qui doivent faire état à l’engagement d’une expérience professionnelle dans le domaine d'enseignement concerné;
 b) les règles particulières s'appliquant aux porteurs de diplôme d'un Etat membre de l'Union européenne ou d'un diplôme d'un autre canton suisse dans les cas de mesures
 compensatoires prévues par la directive du Conseil des communautés européennes relative à un système général de reconnaissance des diplômes d'enseignement supérieur qui
-sanctionnent des formations professionnelles d'une durée minimale de trois ans (directive 89/48/CEE, du 21 décembre 1988).
+sanctionnent des formations professionnelles d'une durée minimale de 3 ans (directive 89/48/CEE, du 21 décembre 1988).
 Art. 3 Absence de titres requis
 En principe, seuls les candidates et candidats qualifiés peuvent être engagés. Toutefois, la candidate ou le candidat qui n'a pas encore tous les titres correspondant à sa fonction peut
 être engagé en dessous de sa classe de traitement selon les articles 10, lettre b, et 12, lettres b et c, du présent règlement.
@@ -66,7 +67,7 @@ années d'expérience professionnelle dépassant 3 ans donnent droit à une majo
 reconnue.
 2 Si le titre HES ou un titre équivalent n'existe pas pour le domaine d'enseignement considéré, ou si, lors de l'engagement, l'intéressé n'a pas le titre correspondant au niveau de
 formation HES requis, la durée de la formation manquante peut être compensée par une expérience professionnelle supplémentaire fixée par directive du département de l'instruction
-publique. Dans ce cas, le certificat de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
+publique, de la culture et du sport(5). Dans ce cas, le certificat de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
 3 Les années consacrées exclusivement à l'éducation des enfants donnent en outre droit à une majoration du traitement initial selon l'article 2, alinéa 2, lettre c, du présent règlement.
 4 Les fractions d'années d'expérience professionnelle ne sont pas prises en compte. (4)
 Art. 5 Transfert
@@ -105,7 +106,6 @@ position 0 de l’échelle des traitements, le traitement maximal à la classe d
 pour l'enseignement.
 
 Chapitre II Enseignement primaire
-
 Art. 9 Catégories de maîtresses et maîtres non-nommés
 Les différentes catégories de maîtresses et maîtres sont les suivantes :
 a) chargées et chargés d'enseignement au bénéfice de la licence en sciences de l'éducation, mention « enseignement » de la faculté de psychologie et de sciences de l'éducation
@@ -176,9 +176,11 @@ classe 14
 
 c) suppléantes et suppléants :
 1° maîtresses et maîtres d’enseignement général ou technique et d’enseignement technique spécialisé :
-2° maîtresses et maîtres d’ateliers et de métiers, maîtresses et maîtres de culture pratique : (2)
 
 classe 16
+
+2° maîtresses et maîtres d’ateliers et de métiers, maîtresses et maîtres de culture pratique : (2)
+
 classe 15
 
 3° maîtresses et maîtres d’enseignement spécial :
@@ -228,14 +230,17 @@ vigueur
 29.11.2004
 27.06.2007
 18.12.2008
+18.05.2010
 
 30.10.2003
 01.09.2003
 01.09.2007
 01.01.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 5/2
 2. n.t. : 12/a 1°-2°, 12/b 1°-2°, 12/c 2°
 3. n.t. : 10
 4. n.t. : chap. I, 2/3, 4/4, 5/3
+5. n.t. : rectification selon 7C/1, B 2 05 (2/2b, 4/2)
