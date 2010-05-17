@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "F 1 50.06"
-title: "Règlement relatif à l'identification des détenus"
+title: "Règlement relatif à l’identification des détenus"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/175618/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175619/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31440"
 format: "pdf"
 ---
 
-Règlement relatif à l'identification des détenus
+Règlement relatif à l’identification des détenus
 (RID)
 
 F 1 50.06
@@ -18,13 +18,13 @@ Tableau historique
 du 27 janvier 1956
 (Entrée en vigueur : 1 er février 1956)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1
-Tout détenu doit se soumettre aux mesures nécessaires pour le contrôle de son identité. Le département des institutions (2) est chargé de l'exécution du présent règlement qui entre en
-vigueur immédiatement.
+Tout détenu doit se soumettre aux mesures nécessaires pour le contrôle de son identité. Le département de la sécurité, de la police et de l’environnement (3) est chargé de l’exécution
+du présent règlement qui entre en vigueur immédiatement.
 Art. 2
-L'arrêté du 10 juin 1891 portant création d'un service d'identification des détenus par le système anthropométrique est abrogé.
+L’arrêté du 10 juin 1891 portant création d’un service d’identification des détenus par le système anthropométrique est abrogé.
 
 RSG
 
@@ -44,10 +44,13 @@ Entrée en vigueur
 
 22.12.1993
 28.02.2006
+18.05.2010
 
 01.01.1994
 28.02.2006
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
