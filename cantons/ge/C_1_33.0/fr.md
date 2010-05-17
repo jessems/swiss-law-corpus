@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "C 1 33.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer au concordat intercantonal de coordination universitaire du 9 décembre 1999"
+title: "Loi autorisant le Conseil d’Etat à adhérer au concordat intercantonal de coordination universitaire du 9 décembre 1999"
 lang: "fr"
-version: "2008-01-29"
-source: "https://www.lexfind.ch/tolv/171356/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31028"
 format: "pdf"
 ---
 
-Loi autorisant le Conseil d'Etat à adhérer au
+Loi autorisant le Conseil d’Etat à adhérer au
 concordat intercantonal de coordination
 universitaire du 9 décembre 1999
 (L-CICU)
@@ -21,17 +21,17 @@ du 30 novembre 2000
 (Entrée en vigueur : 20 janvier 2001)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
 Art. 1 Adhésion
-1 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat intercantonal de coordination universitaire, adopté par la conférence
+1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat intercantonal de coordination universitaire, adopté par la conférence
 universitaire suisse, le 9 décembre 1999, dont le texte est annexé à la présente loi.
 2 L'adhésion est valable jusqu'au 31 décembre 2011. (1)
 Art. 2 Exécution et autorisation
-1 Le Conseil d'Etat ainsi que le département de l'instruction publique dans l'exercice des compétences que lui confèrent les lois et règlements sur l'université sont chargés de l'exécution
-du concordat.
-2 Le Conseil d'Etat est autorisé à signer la convention de coopération mentionnée à l'article 4, alinéa 1, du concordat et à instituer avec la Confédération l'organe indépendant
-d'accréditation et d'assurance de la qualité mentionné à l'article 7, alinéa 2, du concordat.
+1 Le Conseil d’Etat ainsi que le département de l’instruction publique, de la culture et du sport (2) dans l’exercice des compétences que lui confèrent les lois et règlements sur l’université
+sont chargés de l’exécution du concordat.
+2 Le Conseil d’Etat est autorisé à signer la convention de coopération mentionnée à l’article 4, alinéa 1, du concordat et à instituer avec la Confédération l’organe indépendant
+d’accréditation et d’assurance de la qualité mentionné à l’article 7, alinéa 2, du concordat.
 
 RSG
 
@@ -51,8 +51,11 @@ décembre 1999
 20.01.2001
 
 30.11.2007
+18.05.2010
 
 29.01.2008
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 1/2
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
