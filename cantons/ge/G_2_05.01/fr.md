@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 05.01"
 title: "Règlement d’exécution de la loi d’application des dispositions fédérales en matière de protection civile"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/171278/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31021"
 format: "pdf"
 ---
@@ -20,15 +20,14 @@ Tableau historique
 du 26 août 2009
 (Entrée en vigueur : 3 septembre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002;
 vu la loi d’application des dispositions fédérales en matière de protection civile, du 9 octobre 2008 (ci-après : la loi cantonale),
 arrête :
 
 Chapitre I Autorités
 Art. 1 Département compétent
-L'application de la législation sur la protection civile est du ressort du département des constructions et des technologies de l’information (ci-après : département) en charge de l'office
-de la sécurité civile (ci-après : la sécurité civile) qui exerce les compétences en la matière.
+L'application de la législation sur la protection civile est du ressort du département de l’intérieur et de la mobilité (1) (ci-après : département) chargé de l'office de la sécurité civile (ciaprès : la sécurité civile) qui exerce les compétences en la matière.
 Art. 2 Prescriptions en matière de protection civile
 La sécurité civile édicte, après approbation du chef du département, des prescriptions d’ordre technique, organisationnel et administratif en matière de protection civile et en contrôle
 l’application.
@@ -217,10 +216,17 @@ G 2 05.01
 
 R d’exécution de la loi d’application des dispositions fédérales en matière de protection civile
 
-Modification : néant
-
 Date d'adoption
-26.08.2009
 
 Entrée en vigueur
+
+26.08.2009
+
 03.09.2009
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
