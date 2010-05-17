@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 10.03"
 title: "Règlement d’application de la loi sur les gravières et exploitations assimilées"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171971/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31094"
 format: "pdf"
 ---
@@ -82,16 +82,17 @@ travaux à exécuter et les mesures prises pour assurer la sécurité du trafic.
 Art. 14 Rapport pédologique
 1 Le rapport pédologique (état initial) comporte des observations de profils effectués sur les parcelles afin d’estimer la nature, la qualité, l’état structural, l’épaisseur des différents
 horizons du terrain en place. La description en indique, notamment, la texture et la nature apparentes, l’humidité, la structure et la proportion de cailloux. Il précise également les
-mesures techniques afin de préserver la qualité de la terre végétale et de la sous-couche arable lors de l’entreposage.2 Ce rapport pédologique, établi conformément aux directives
-élaborées par le laboratoire cantonal d’agronomie du centre de Lullier, rattaché au département de l’instruction publique (ci-après : laboratoire), est évalué par ce dernier.
+mesures techniques afin de préserver la qualité de la terre végétale et de la sous-couche arable lors de l’entreposage.
+2 Ce rapport pédologique, établi conformément aux directives élaborées par le laboratoire cantonal d’agronomie du centre de Lullier, rattaché au département de l’instruction publique,
+de la culture et du sport(5) (ci-après : laboratoire), est évalué par ce dernier.
 Art. 15 Impact sur l’environnement
 La notice ou le rapport d’impact doivent contenir toutes les données nécessaires pour permettre d’évaluer l’impact de l’exploitation sur l’environnement. Le document précise les
 mesures de minimisation et de compensation de ces impacts.
 
 Chapitre III Exploitation
 Section 1 Autorisation d’exploiter
-Art. 16 Requête
 
+Art. 16 Requête
 1 La requête en autorisation d’exploiter doit être adressée au service sur une formule officielle, en 12 exemplaires.
 2 Elle ne peut être déposée qu’à la suite de l’adoption d’un plan d’extraction par le Conseil d’Etat.
 3 Elle n’est valablement déposée et, partant, l’autorité saisie, que si les prescriptions concernant les documents et pièces à joindre ont été respectées. Les dossiers incomplets sont
@@ -139,7 +140,7 @@ observations.
 2 A la demande du requérant, le service peut lui communiquer les observations éventuelles formulées par des tiers.
 Art. 24 Décision
 1 L’autorisation d’exploiter est publiée dans la Feuille d’avis officielle.
-2 Si l’autorisation est refusée, le département notifie au requérant une décision motivée.
+2 Si l’autorisation est refusée, le département chargé de l’environnement (5) notifie au requérant une décision motivée.
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 
 Section 2 Conditions d’exploitation
@@ -147,7 +148,7 @@ Art. 25 Clôture
 Une clôture solide et efficace doit être maintenue pendant toute la période d’exploitation de la gravière, jusqu’à la remise en état. Un portail d’accès muni d’un écriteau mentionnant le
 nom et l’adresse de l’exploitant doit être mis en place et verrouillé en dehors des heures de travail.
 Art. 26 Explosifs
-L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département des institutions. (1)
+L’usage d’explosifs est subordonné dans chaque cas à l’obtention d’une autorisation du département de la sécurité, de la police et de l’environnement (5).
 Art. 27 Eaux usées
 L’eau de lavage et l’eau ayant servi au nettoiement des roues des véhicules de l’exploitation ne doivent pas être refoulées dans la nappe et ne peuvent être rejetées dans les cours
 d’eau sans traitement préalable.
@@ -198,10 +199,10 @@ qualitatives concernant les matériaux de remblayage. Ce règlement est affiché
 gravière.
 Art. 36 Débouchés sur la voie publique
 1 Les débouchés de la gravière doivent être situés et aménagés de telle sorte que la sécurité de la circulation sur la voie publique soit garantie.
-2 Pour assurer la sécurité de la circulation sur la voie publique, le département du territoire (1) peut en tout temps ordonner les mesures qui s’imposent.
+2 Pour assurer la sécurité de la circulation sur la voie publique, le département chargé de l’environnement (5) peut en tout temps ordonner les mesures qui s’imposent.
 Art. 37 Cheminements
-En vue d’assurer la sécurité générale du trafic, de protéger la structure de la route ou de satisfaire à d’autres exigences commandées par les conditions locales, le département du
-territoire (1) peut imposer en tout temps des cheminements déterminés aux camions lourds.
+En vue d’assurer la sécurité générale du trafic, de protéger la structure de la route ou de satisfaire à d’autres exigences commandées par les conditions locales, le département chargé
+de l’environnement(5) peut imposer en tout temps des cheminements déterminés aux camions lourds.
 Art. 38 Protection de la chaussée
 1 Aucun véhicule ne doit quitter la gravière avant que ses roues n’aient été préalablement nettoyées.
 2 A cet effet, l’exploitant est tenu d’installer une station destinée au nettoiement des roues des véhicules.
@@ -249,17 +250,13 @@ Art. 44 Responsabilité
 Les contrôles de l’administration ne libèrent pas les intéressés de leurs obligations et leur responsabilité.
 Art. 45 Tarifs
 1 Le service perçoit pour la constitution du dossier et l’élaboration du plan d’extraction, un émolument calculé comme suit :
-a) dossier fourni sans le projet de plan d’extraction :
-volume global d’exploitation inférieur ou égal à 300 000 m3
-
-1 500 F
-
+a) volume global d’exploitation inférieur ou égal à 300 000 m 3 1 500 F
 volume global d’exploitation supérieur à 300 000 m 3
+b) dossier fourni avec le projet de plan d’extraction :
 
 2 500 F
 
-b) dossier fourni avec le projet de plan d’extraction :
-volume global d’exploitation inférieur ou égal à 300 000 m3
+volume global d’exploitation inférieur ou égal à 300 000 m 3
 volume global d’exploitation supérieur à 300 000 m 3
 
 500 F
@@ -297,14 +294,17 @@ Entrée en vigueur
 30.05.2006
 16.01.2008
 11.11.2008
+18.05.2010
 
 28.02.2006
 30.05.2006
 01.01.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 26, 36, 37)
 2. n.t. : rectification selon 7C/1, B 2 05 (39/8)
 3. n.t. : 1
 4. n.t. : rectification selon 7C/1, B 2 05 (39/8)
+5. n.t. : rectification selon 7C/1, B 2 05 (14/2, 24/2, 26, 36/2, 37)
