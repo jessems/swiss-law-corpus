@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179321/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 25 juin 2008
 (Entrée en vigueur : 1 er octobre 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 54 de la loi sur la police, du 26 octobre 1957 (ci-après : la loi),
 arrête :
 
 Chapitre I Délégation de compétences
 Art. 1 Délégation de compétences
-1 Le chef du département des institutions (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C, alinéa 2, 35A, alinéa 2, 42, alinéa 3,
-et 43, alinéa 2, de la loi.
+1 Le chef du département de la sécurité, de la police et de l’environnement (3) (ci-après : département) est habilité à exercer les compétences énoncées aux articles 26, alinéa 2, 26C,
+alinéa 2, 35A, alinéa 2, 42, alinéa 3, et 43, alinéa 2, de la loi.
 2 La délégation de compétences de l’alinéa 1 ne s’étend pas aux fonctions de chef de la police, chef de la police adjoint, chef de la police judiciaire, commandant de la gendarmerie,
 chef de la police de la sécurité internationale, chef des services généraux.
 
@@ -146,10 +146,13 @@ Entrée en vigueur
 
 19.11.2008
 21.12.2009
+18.05.2010
 
 27.11.2008
 01.01.2010
+18.05.2010
 
 Modifications :
 1. n.t. : 17/5, 17/6
 2. n.t. : chap. II, 2, 3, 4, 5
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
