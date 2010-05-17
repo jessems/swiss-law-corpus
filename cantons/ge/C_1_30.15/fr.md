@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 30.15"
 title: "Règlement sur le personnel hospitalo-universitaire"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/179430/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179431/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31814"
 format: "pdf"
 ---
@@ -57,8 +57,9 @@ Art. 4 Professeurs ordinaires et professeurs associés en médecine
 Pour autant que l'emploi combiné aux Hôpitaux universitaires de Genève et à l’UPER de médecine atteigne le plein temps, la fonction de professeur ordinaire correspond à un 4/10 e du
 temps plein à l'université et celle de professeur associé à un maximum de 3/10e du temps plein. Ces fonctions peuvent être exercées à titre bénévole.
 Art. 5 Autorités de surveillance
-Tous les membres du corps hospitalo-universitaire qui fournissent des soins doivent être au bénéfice d’une autorisation de pratique délivrée par le département de l’économie et de la
-santé. A ce titre, ils relèvent de la compétence de la commission de surveillance des professions de la santé et des droits des patients et du département précité.
+Tous les membres du corps hospitalo-universitaire qui fournissent des soins doivent être au bénéfice d’une autorisation de pratique délivrée par le département des affaires régionales,
+de l’économie et de la santé(1). A ce titre, ils relèvent de la compétence de la commission de surveillance des professions de la santé et des droits des patients et du département
+précité.
 
 Chapitre III Dispositions applicables aux membres du corps professoral
 Section 1 Procédure de nomination
@@ -76,7 +77,7 @@ toute résiliation des rapports de service par les Hôpitaux universitaire de Ge
 professoral concernés.
 6 L’appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d’organisation et de gestion.
 7 Les candidats à une fonction relevant du corps enseignant impliquant l’exercice d’une profession de la santé au sens de la loi sur la santé, du 7 avril 2006, ne peuvent être nommés
-que s’ils sont au bénéfice de l’autorisation de pratique délivrée par le département de l’économie et de la santé.
+que s’ils sont au bénéfice de l’autorisation de pratique délivrée par le département des affaires régionales, de l’économie et de la santé(1).
 8 L’autorité de nomination prend les mesures qui s’imposent en cas de limitation, de retrait ou de révocation du droit de pratique. Le cas échéant, elle peut prononcer une suspension du
 membre du corps enseignant avec ou sans traitement d’une durée équivalente au droit de pratique. En cas de révocation du droit de pratique, l’autorité de nomination révoque le
 mandat du membre du corps enseignant.
@@ -98,8 +99,8 @@ a) de restructurer la subdivision concernée;
 b) de maintenir, de transformer ou de supprimer le poste;
 c) de redéfinir le cahier des charges du poste.
 Elle veille à la coordination régionale.
-4 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture
 
+4 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture
 d'une procédure de nomination.
 5 Dans la règle, la commission de structure commence ses travaux 3 ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur.
 Elle remet son rapport 6 mois après le début des travaux.
@@ -187,8 +188,8 @@ Art. 15 Autorité de nomination
 recherche et d’enseignement et des chercheurs invités. L’autorité de nomination nomme et renouvelle les mandats des membres du corps des collaborateurs de l’enseignement et de la
 recherche par un acte de nomination. Le cahier des charges est signé par l’intéressé et annexé à l’acte.
 Art. 16 Procédures de nomination, de renouvellement,
-de non‑renouvellement, de prolongation ou de promotion
 
+de non‑renouvellement, de prolongation ou de promotion
 Les dispositions du règlement sur le personnel de l’université concernant les procédures de nomination, de renouvellement, de non-renouvellement, de prolongation ou de promotion
 des membres du corps des collaborateurs de l’enseignement et de la recherche de l’université sont applicables aux membres du corps des collaborateurs de l’enseignement et de la
 recherche de l’UPER de médecine qui exercent simultanément une fonction hospitalière dans les Hôpitaux universitaires de Genève.
@@ -216,53 +217,33 @@ Fonctions universitaires
 
 1.1.1. à 1.1.2.
 
-Médecin adjoint B
-
-Chargé d'enseignement
-
 (1 ou 2 h)
 
-1.2.1. à 1.2.2.
-
-Médecin adjoint A
+1.2.1. à 1.2.2. Médecin adjoint A
 
 Chargé de cours 3
 
 (1 ou 2 h)
 
-2.1.1. à 2.1.2.
-
-Médecin responsable d’unité ou adjoint de division
-
-Chargé de cours 3
+2.1.1. à 2.1.2. Médecin responsable d’unité ou adjoint de division Chargé de cours 3
 
 (1 ou 2 h)
 
-2.2.1. à 2.2.2.
-
-Médecin responsable d’unité ou adjoint de division
-
-Chargé de cours 4
+2.2.1. à 2.2.2. Médecin responsable d’unité ou adjoint de division Chargé de cours 4
 
 (1 ou 2 h)
 
 2.3.1. —
 
-Médecin responsable d’unité ou adjoint de division
+Médecin responsable d’unité ou adjoint de division Professeur associé
 
-Professeur associé
-
-2.4.1. à 2.4.2.
-
-Médecin chef adjoint de clinique ou d’institut
+2.4.1. à 2.4.2. Médecin chef adjoint de clinique ou d’institut
 
 Chargé de cours 3
 
 (1 ou 2 h)
 
-2.5.1. à 2.5.2.
-
-Médecin chef adjoint de clinique ou d’institut
+2.5.1. à 2.5.2. Médecin chef adjoint de clinique ou d’institut
 
 Chargé de cours 4
 
@@ -270,21 +251,17 @@ Chargé de cours 4
 
 2.6.1. —
 
-Médecin chef adjoint de clinique ou d’institut
-
 Professeur associé
 
-3.1.1. à 3.1.2.
+Médecin chef adjoint de clinique ou d’institut
 
-Médecin chef de division
+3.1.1. à 3.1.2. Médecin chef de division
 
 Chargé de cours 3
 
 (1 ou 2 h)
 
-3.2.1. à 3.2.2.
-
-Médecin chef de division
+3.2.1. à 3.2.2. Médecin chef de division
 
 Chargé de cours 4
 
@@ -302,17 +279,13 @@ Médecin chef de division
 
 Professeur ordinaire
 
-4.1.1. à 4.1.2.
-
-Médecin chef de centre
+4.1.1. à 4.1.2. Médecin chef de centre
 
 Chargé de cours 3
 
 (1 ou 2 h)
 
-4.2.1. à 4.2.2.
-
-Médecin chef de centre
+4.2.1. à 4.2.2. Médecin chef de centre
 
 Chargé de cours 4
 
@@ -330,25 +303,19 @@ Médecin chef de centre
 
 Professeur ordinaire
 
-5.1.1. à 5.1.2.
-
-Médecin chef de clinique ou d’institut
+5.1.1. à 5.1.2. Médecin chef de clinique ou d’institut
 
 Chargé de cours 4
 
 5.2.1. —
 
-Médecin chef de clinique ou d’institut
-
-Professeur associé
-
-5.3.1. à 5.3.4.
+(1 ou 2 h)
 
 Médecin chef de clinique ou d’institut
+
+5.3.1. à 5.3.4. Médecin chef de clinique ou d’institut
 
 Professeur ordinaire
-
-(1 ou 2 h)
 
 Art. 22 Traitements globaux et répartition des charges salariales
 Catégories
@@ -657,10 +624,17 @@ C 1 30.15
 
 R sur le personnel hospitalo‑universitaire
 
-Modification : néant
-
 Date d'adoption
-09.03.2009
 
 Entrée en vigueur
+
+09.03.2009
+
 17.03.2009
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (5, 6/7)
