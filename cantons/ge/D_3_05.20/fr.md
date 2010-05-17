@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.20"
 title: "Règlement concernant le calcul de la capacité financière des communes"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172184/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31119"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ des communes.
 Art. 8 (4) Indice annuel
 1 L’indice annuel de capacité financière établit le rapport existant entre les charges et les revenus. Il est mesuré par les sous-indices (habitants, élèves, domaine public), d’une part, et
 le degré de mise à contribution, basé sur le nombre des centimes additionnels, d’autre part.
-2 L’indice annuel est obtenu en divisant par 5 l’addition des 3 termes ci-dessous énumérés et en divisant le résultat par l’indice du taux des centimes perçus par la commune :
+2 L’indice annuel est obtenu en divisant par 5 l’addition des 3 termes ci‑dessous énumérés et en divisant le résultat par l’indice du taux des centimes perçus par la commune :
 a) 3 fois l’indice des revenus par rapport aux habitants;
 b) 1 fois l’indice des revenus par rapport aux élèves des écoles communales;
 c) 1 fois l’indice des revenus par rapport au domaine public à charge des communes.
@@ -84,7 +84,7 @@ Art. 10 Classement
 2 Ce classement ainsi que les renseignements nécessaires sont communiqués aux communes au plus tard le 30 juin.
 3 Les communes disposent d’un délai de 30 jours pour faire valoir leurs observations éventuelles.
 Art. 11(7) Compétences
-1 Le département des finances détermine, en liaison avec le département du territoire (8), la capacité financière des communes.
+1 Le département des finances détermine, en liaison avec le département de l’intérieur et de la mobilité (10), la capacité financière des communes.
 2 Les communes doivent collaborer avec les départements et en particulier fournir toutes les informations nécessaires aux calculs prévus dans le présent règlement.
 3 Les services cantonaux disposant de données statistiques, nécessaires aux calculs prévus dans le présent règlement, sont tenus de les fournir.
 4 La liste des biens-fonds inscrits comme appartenant au domaine public communal est établie sur la base des données fournies par le service de la mensuration officielle (9) (art. 6, al.
@@ -120,6 +120,7 @@ Entrée en vigueur
 07.03.2005
 28.02.2006
 11.11.2008
+18.05.2010
 
 28.10.1976
 03.03.1977
@@ -130,6 +131,7 @@ Entrée en vigueur
 01.01.2005
 28.02.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 3/1f
@@ -141,3 +143,4 @@ Modifications :
 7. n. : 3/2c; n.t. : 2, 3/1e, 6/1, 11
 8. n.t. : rectification selon 7C/1, B 2 05 (11)
 9. n.t. : rectification selon 7C/1, B 2 05 (11/4)
+10. n.t. : rectification selon 7C/1, B 2 05 (11/1)
