@@ -3,20 +3,20 @@ jurisdiction: "GE"
 number: "F 2 10.02"
 title: "Règlement d'application de l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
 lang: "fr"
-version: "2009-09-03"
-source: "https://www.lexfind.ch/tolv/179519/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
 
-Règlement d'application de l'ordonnance sur
-l'introduction progressive de la libre circulation
-des personnes entre, d'une part, la Confédération
-suisse et, d'autre part, la Communauté
-européenne et ses Etats membres, ainsi qu'entre
-les Etats membres de l'Association européenne
-de libre-échange(a)
-(RaOILC)
+Règlement d'application de l'ordonnance fédérale
+sur l'introduction progressive de la libre
+circulation des personnes entre, d'une part, la
+Confédération suisse et, d'autre part, la
+Communauté européenne et ses Etats membres,
+ainsi qu'entre les Etats membres de l'Association
+européenne de libre-échange(a)
+(RaOLCP)
 
 F 2 10.02
 
@@ -24,14 +24,14 @@ Tableau historique
 du 28 juin 2006
 (Entrée en vigueur : 6 juillet 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin 1999 (ciaprès : ALCP);
 vu l'accord amendant la convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du 21 juin 2001 (ci-après : AELE);
 vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : la loi sur les travailleurs détachés), et son ordonnance d'application, du 21 mai 2003;
 vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi fédérale sur les étrangers);
-vu l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats
-membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002;
-vu l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007;
+vu l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses
+Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002;
+vu l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre 2007;
 vu la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988;
 vu la loi sur l'inspection et les relations du travail, du 12 mars 2004;
 vu la loi sur le service de l'emploi et la location de services, du 18 septembre 1992;
@@ -43,11 +43,12 @@ Art. 1 (3) But
 Le présent règlement met en œuvre l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et,
 d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (ci-après : OLCP).
 Art. 2 Autorités compétentes
-1 Le département des institutions, ainsi que le département de la solidarité et de l'emploi, sont chargés conjointement de l'application de l'OLCP.
+1 Le département de la sécurité, de la police et de l’environnement (6), ainsi que le département de la solidarité et de l'emploi, sont chargés conjointement de l'application de l'OLCP.
 2 Le département de la solidarité et de l'emploi prend l'avis du conseil de surveillance du marché de l'emploi pour toutes les questions relatives à l'application du présent règlement.
-3 Le département des institutions, soit pour lui l'office cantonal de la population, reçoit les demandes d'autorisation de séjour et détermine sous quel statut elles doivent être examinées.
-4 Le département des institutions, soit pour lui l'office cantonal de la population, transmet au département de la solidarité et de l'emploi, soit pour lui l'office cantonal de l'inspection et
-des relations du travail, les demandes qui relèvent de sa compétence au sens du présent règlement. (3)
+3 Le département de la sécurité, de la police et de l’environnement (6), soit pour lui l'office cantonal de la population, reçoit les demandes d'autorisation de séjour et détermine sous quel
+statut elles doivent être examinées.
+4 Le département de la sécurité, de la police et de l’environnement (6), soit pour lui l'office cantonal de la population, transmet au département de la solidarité et de l'emploi, soit pour lui
+l'office cantonal de l'inspection et des relations du travail, les demandes qui relèvent de sa compétence au sens du présent règlement. (3)
 5 L'office cantonal de la population et l'office cantonal de l’inspection et des relations du travail (2) instruisent les demandes, conformément aux titres II et III du présent règlement.
 Art. 3 Compétence de la commission tripartite pour l'économie
 La commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par l'article 16, alinéa 2, de la loi sur le service de l'emploi, du 18
@@ -94,20 +95,20 @@ Art. 11(4) Prestations de services soumises à autorisation
 1 La procédure d’annonce ne s’applique ni aux activités des agences de placement et de location de services établies à l'étranger, ni aux services financiers dont l’exercice exige une
 autorisation préalable sur le territoire suisse et dont le prestataire est soumis à un contrôle des autorités publiques.
 2 Dans ces domaines, le prestataire doit déposer une demande d'autorisation à l'office cantonal de la population au moyen du formulaire officiel. La demande est transmise à l'office
-cantonal de l'inspection et des relations du travail pour décision et est régie notamment par la loi fédérale sur les étrangers et l'ordonnance relative à l'admission, au séjour et à
+cantonal de l'inspection et des relations du travail pour décision et est régie notamment par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à
 l'exercice d'une activité lucrative, du 24 octobre 2007.
 
 Chapitre III(3) Prestations de services supérieures à 90 jours ou à 3 mois consécutifs
 Art. 12 Travailleurs détachés
 1 Les prestations de services exécutées par des travailleurs détachés, dont la durée excède 90 jours par année civile ou 3 mois consécutifs, sont soumises à autorisation.
 2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de l'inspection et des
-relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre
-2007.(4)
+relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
+octobre 2007.(4)
 Art. 13 Prestataires de services indépendants
 1 Les prestations de services exécutées par des indépendants, dont la durée excède 90 jours par année civile ou trois mois consécutifs, sont soumises à autorisation.
 2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de l'inspection et des
-relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre
-2007.(4)
+relations du travail pour décision et sont régies par la loi fédérale sur les étrangers et l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24
+octobre 2007.(4)
 
 Chapitre IV(3) Autorisations pour indépendants
 Art. 14 Activité indépendante (3)
@@ -164,8 +165,8 @@ conformément aux articles 31 et 32 de l'annexe I, ALCP.
 4 L'office cantonal de l'inspection et des relations du travail perçoit un émolument de 150 F pour l'examen de l'exercice d'une activité indépendante.
 
 Chapitre IV Prestations de services inférieures à 90 jours ou à 3 mois consécutifs
-Art. 25 Principe
 
+Art. 25 Principe
 Les dispositions du titre II, chapitre III, s'appliquent aux prestations de services dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs.
 Art. 26 Cas particuliers soumis à autorisation (3)
 1 Les prestations de services sont soumises à autorisation lorsqu’elles touchent les secteurs de la culture et aménagement des paysages, de la construction et des branches qui y sont
@@ -187,8 +188,8 @@ a) si l'employeur a apporté la preuve qu'il n'a pas trouvé de main-d'œuvre en
 recrutement sur le marché du travail national;
 b) si l'employeur accorde au travailleur le même salaire et les mêmes conditions de travail en usage à Genève et dans la profession; à cet égard, il peut être tenu de signer un
 engagement correspondant auprès de l'office cantonal de l'inspection et des relations du travail.
-2 Les exceptions au contrôle de la priorité des travailleurs indigènes prévues dans les dispositions de l'ordonnance relative à l'admission, au séjour et à l'exercice d'une activité lucrative,
-du 24 octobre 2007, demeurent réservées.
+2 Les exceptions au contrôle de la priorité des travailleurs indigènes prévues dans les dispositions de l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité
+lucrative, du 24 octobre 2007, demeurent réservées.
 
 Titre IV Emoluments administratifs
 Art. 30 Office cantonal de la population
@@ -199,11 +200,7 @@ Art. 31 Office cantonal de l’inspection et des relations du travail (2)
 du travail.(5)
 2 Le montant de l'émolument est fixé selon la nature de l’autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
-a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du
-regroupement familial
-
-200 F (1)
-
+a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial 200 F (1)
 b) demandes d’autorisation de séjour de longue durée
 
 300 F (1)
@@ -233,22 +230,21 @@ part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats 
 Art. 36 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
-RSG
-
-Intitulé
-
-F 2 10.02
-
-R d’application de l’ordonnance sur l’introduction progressive de la libre circulation des personnes entre, d’une
-part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres, ainsi qu’entre
-les Etats membres de l’Association européenne de libre-échange
-
 Date
 Entrée en
 d'adoption vigueur
+
+RSG
+
+Intitulé
+R d’application de l’ordonnance fédérale sur l’introduction progressive de la libre circulation des personnes
+entre, d’une part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres,
+ainsi qu’entre les Etats membres de l’Association européenne de libre-échange
+
 28.06.2006 06.07.2006
 
-Modifications :
+F 2 10.02
+
 1. n. : 31/5;
 n.t. : 31/3a, 31/3b, 31/4
 2. n.t. : rectification selon 7C/1, B 2 05 (2/4, 2/5, 3, 11/2, 12/2, 13/2, 15, 16, 18/1, 18/2, 20/1, 20/2, 21/1, 21/3, 22/1, 23/1, 23/3, 26/2, 31 (note), 31/1, 32)
@@ -259,48 +255,13 @@ a. : 2°cons., chap. I du titre II ( d. : chap. II-V >> chap. I-IV), 15, 16, 19,
 5. n. : chap. IIIA du titre III, 24A, 31/3c;
 n.t. : 7, titre III, 31/1;
 a. : 23A
-a. : changement de la référence du règlement (anc. J 2 09.02)
+a. changement de la référence du règlement (anc. J 2 09.02)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 2/4)
 
 07.02.2007 15.02.2007
-20.02.2007 20.02.2007
-23.05.2007 01.06.2007
-
-09.03.2009 17.03.2009
-26.08.2009 03.09.2009
-
-—
-
-—
-
-RSG
-
-Intitulé
-
-F 2 10.02
-
-R d’application de l’ordonnance sur l’introduction progressive de la libre circulation des personnes entre, d’une
-part, la Confédération suisse et, d’autre part, la Communauté européenne et ses Etats membres, ainsi qu’entre
-les Etats membres de l’Association européenne de libre-échange
-
-Date
-Entrée en
-d'adoption vigueur
-28.06.2006 06.07.2006
 
 Modifications :
-1. n. : 31/5;
-n.t. : 31/3a, 31/3b, 31/4
-2. n.t. : rectification selon 7C/1, B 2 05 (2/4, 2/5, 3, 11/2, 12/2, 13/2, 15, 16, 18/1, 18/2, 20/1, 20/2, 21/1, 21/3, 22/1, 23/1, 23/3, 26/2, 31 (note), 31/1, 32)
-3. n. : 23A;
-n.t. : 1, 2/4, chap. II du titre II, 7, 8, 14 (note), 26 (note);
-a. : 2°cons., chap. I du titre II ( d. : chap. II-V >> chap. I-IV), 15, 16, 19, 31/3c
-4. n.t. : cons., 7, 10, 11, 12/2, 13/2, 21/2, 23/2, 24, 26/2, 29, 31/5, 32, 34
-5. n. : chap. IIIA du titre III, 24A, 31/3c;
-n.t. : 7, titre III, 31/1;
-a. : 23A
-a. : changement de la référence du règlement (anc. J 2 09.02)
 
-07.02.2007 15.02.2007
 20.02.2007 20.02.2007
 23.05.2007 01.06.2007
 
@@ -308,5 +269,5 @@ a. : changement de la référence du règlement (anc. J 2 09.02)
 26.08.2009 03.09.2009
 
 —
-
 —
+18.05.2010 18.05.2010
