@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2008-09-23"
-source: "https://www.lexfind.ch/tolv/176900/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 11 janvier 1995
 (Entrée en vigueur : 19 janvier 1995)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et son ordonnance, du 19 novembre 2003; (6)
 vu l’aide-mémoire VII de la commission fédérale de maturité professionnelle; (6)
 vu la loi sur l’instruction publique, du 6 novembre 1940; (3)
@@ -27,8 +27,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Principes
-1 Le département de l’instruction publique (ci-après : département) délivre un certificat de maturité professionnelle, d’orientation technique, commerciale, artistique, artisanale, santésocial et sciences naturelles aux candidates et candidats qui ont suivi l’enseignement et réussi l’examen final organisé dans le cadre des écoles professionnelles, de métiers ainsi qu’à
-l’école de commerce (ci-après : écoles professionnelles), conformément à l’ordonnance sur la maturité professionnelle, du 30 novembre 1998.(7)
+1 Le département de l’instruction publique, de la culture et du sport (8) (ci‑après : département) délivre un certificat de maturité professionnelle, d’orientation technique, commerciale,
+artistique, artisanale, santé-social et sciences naturelles aux candidates et candidats qui ont suivi l’enseignement et réussi l’examen final organisé dans le cadre des écoles
+professionnelles, de métiers ainsi qu’à l’école de commerce (ci-après : écoles professionnelles), conformément à l’ordonnance sur la maturité professionnelle, du 30 novembre 1998.(7)
 2 Les différentes orientations sont :
 a) technique;
 b) commerciale;
@@ -73,8 +74,8 @@ Art. 7 (4) Admission – préparation intra-CFC
 Pour l'élève provenant du cycle d’orientation
 
 1 Les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire, du 14 octobre 1998, et les directives internes
-établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par le conseiller ou la conseillère d'Etat chargé du département
-de l'instruction publique.(7)
+établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par le conseiller ou la conseillère d'Etat chargé du
+département(8).(7)
 Pour l'élève provenant des écoles privées genevoises
 
 2 L’élève provenant d’une école privée genevoise, membre de l’Association genevoise des écoles privées, est dispensé des examens d’admission s’il est promu dans l’école privée.
@@ -248,7 +249,7 @@ arithmétique des résultats des différentes parties, arrondie au demi-point.
 5 Dans les branches soumises à examen, la note de branche correspond à la moyenne de la note d’examen et de la note d’école, établie au dixième.
 6 Pour les branches qui ne font pas l’objet d’un examen, la note d’école tient lieu de note de branche.
 7 La note d’école correspond à la moyenne des notes des deux derniers bulletins semestriels où l’enseignement a été dispensé, établie au dixième.
-Art. 25A (6)
+Art. 25A(6)
 Art. 26(7) Calcul des notes et des moyennes
 A l'exception de la maturité professionnelle commerciale, les notes sont attribuées conformément à l’article 28 de l’ordonnance fédérale sur la maturité professionnelle, du 30 novembre
 1998, et à l'aide-mémoire VII.
@@ -349,6 +350,7 @@ n.t. : 1°-2°cons., 1/2, 1/4, 2, 4/a, 5/1, 7/1, 8, 8A/a, 9, chap. III, section 
 a. : 8A (d. : 8B >> 8A), 25A, 26A
 7. n. : (d. : 24/d-e >> 24/e-f) 24/d;
 n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 7/1)
 
 25.10.1995 02.11.1995
 
@@ -359,3 +361,4 @@ n.t. : 1/1, 1/2c, 1/2d, 7/1, 7/3, 8/1, 10A/c, 10A/e, 10A/f, 11, 12/3, 26, 35, 36
 30.08.2006 07.09.2006
 
 15.09.2008 23.09.2008
+18.05.2010 18.05.2010
