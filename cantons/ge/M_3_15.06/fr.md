@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 15.06"
 title: "Règlement concernant l’estivage"
 lang: "fr"
-version: "2008-10-07"
-source: "https://www.lexfind.ch/tolv/178087/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31672"
 format: "pdf"
 ---
@@ -34,14 +34,14 @@ lieu entre le bétail d’origine suisse et celui d’origine française.
 Art. 3 Risques
 Le pacage, tant journalier que de saison, du bétail suisse en territoire français, se fait aux risques et périls des propriétaires intéressés.
 Art. 4 Réimportation
-Les animaux estivés ne peuvent être réimportés que sur autorisation de l’office vétérinaire fédéral.
+Les animaux estivés ne peuvent être réimportés que sur autorisation de l’Office vétérinaire fédéral.
 Art. 5 Demande
 Les demandes pour l’estivage en France doivent être soumises, sur formules dûment remplies, au vétérinaire cantonal compétent pour le lieu de provenance des animaux,
-conformément à ses instructions, mais au moins 10 jours avant la date prévue pour leur exportation. Le vétérinaire cantonal transmet les demandes, avec son préavis, à l’office
+conformément à ses instructions, mais au moins 10 jours avant la date prévue pour leur exportation. Le vétérinaire cantonal transmet les demandes, avec son préavis, à l’Office
 vétérinaire fédéral.
 Art. 6 Formules
 Les demandes peuvent être portées sur une seule formule s’il s’agit d’animaux de diverses provenances allant estiver sur un même pâturage. Le requérant est responsable de
-l’observation des conditions et des charges. Les formules de demandes sont à disposition auprès de l’office vétérinaire fédéral ou du vétérinaire cantonal.
+l’observation des conditions et des charges. Les formules de demandes sont à disposition auprès de l’Office vétérinaire fédéral ou du vétérinaire cantonal.
 Art. 7 Agrément
 Le lieu d’estivage doit être agréé par le vétérinaire cantonal, conformément aux accords internationaux; il surveille l’exportation.
 Art. 8 Bureau de douane
@@ -124,7 +124,7 @@ que le traitement des animaux soit effectué et surveillé aux frais du proprié
 qui doit être tenu à disposition dans chaque chalet.
 4 Ce produit est remis gratuitement par le service. (6)
 5 Les animaux sont contrôlés par le vétérinaire cantonal pour déceler s’il n’y a pas de tumeurs varonnées.
-6 Les constatations et les dispositions prises font l’objet d’un rapport du vétérinaire cantonal à l’intention de l’office vétérinaire fédéral.
+6 Les constatations et les dispositions prises font l’objet d’un rapport du vétérinaire cantonal à l’intention de l’Office vétérinaire fédéral.
 Art. 28(5)
 Art. 29(5) Bétail en provenance d’autres cantons
 1 L'estivage en commun avec du bétail d'un canton voisin n'est autorisé que sur présentation au vétérinaire cantonal intéressé des pièces justificatives et sanitaires exigées par le
@@ -141,7 +141,7 @@ La transhumance d'un pâturage à l'autre ne peut s'effectuer qu'avec l'autorisa
 Art. 33 Retour en Suisse
 1 Les animaux qui rentrent en Suisse doivent être accompagnés d’une attestation délivrée par le maire faisant connaître si le pâturage d’où les animaux proviennent, est compris ou
 non, dans un périmètre infecté.
-2 Les passages en douane sont admis aux jours et aux heures fixés par l’office vétérinaire fédéral, d’entente avec l’administration des douanes. Le vétérinaire de frontière doit être
+2 Les passages en douane sont admis aux jours et aux heures fixés par l’Office vétérinaire fédéral, d’entente avec l’administration des douanes. Le vétérinaire de frontière doit être
 renseigné par les intéressés sur les jours et heures de passage des animaux; il visite ceux-ci contre remise de l’attestation prévue à l’alinéa 1.
 3 Le passavant original établi par le vétérinaire de frontière est remis dans les 24 heures à l’inspecteur du bétail du lieu de destination ou, le cas échéant, à l’administration de l’abattoir.
 4 En fin de pacage, les troupeaux ramenés en Suisse sont accompagnés des certificats d’estivage déchargés. Ces certificats sont visés par le vétérinaire de frontière et accompagnent
@@ -152,13 +152,13 @@ bétail ne peut délivrer des laissez-passer pour ces animaux que s’ils vont d
 Art. 35 Pénalités, amende
 1 Les contrevenants aux dispositions relatives à la santé animale et à toutes les mesures prises par les autorités sont passibles des peines prévues par la loi fédérale sur les épizooties,
 du 1er juillet 1966, et son ordonnance d'exécution, du 27 juin 1995. (5)
-2 Restent réservées les dispositions pouvant être prises par les organes de l’office vétérinaire fédéral en cas de défaut de l’autorisation d’importation, de l’attestation du maire ou lors de
-doute sur l’identification des animaux.
+2 Restent réservées les dispositions pouvant être prises par les organes de l’Office vétérinaire fédéral en cas de défaut de l’autorisation d’importation, de l’attestation du maire ou lors
+de doute sur l’identification des animaux.
 Art. 36(5) Autres sanctions
-Dans tous les cas, le département de l'économie et de la santé et le département du territoire peuvent appliquer par voie administrative d'autres sanctions (notamment réduction ou
-suppression d'indemnités et de subventions diverses).
+Dans tous les cas, le département des affaires régionales, de l'économie et de la santé (7) et le département de l’intérieur et de la mobilité (7) peuvent appliquer par voie administrative
+d'autres sanctions (notamment réduction ou suppression d'indemnités et de subventions diverses).
 Art. 37(5) Application
-1 Le département de l'économie et de la santé est chargé de l'application du présent règlement.
+1 Le département des affaires régionales, de l'économie et de la santé (7) est chargé de l'application du présent règlement.
 2 Demeurent réservées les dispositions de la loi fédérale du 1 er juillet 1966 sur les épizooties.
 Art. 38 Clause abrogatoire
 Le règlement concernant l’estivage, du 29 janvier 1963, est abrogé.
@@ -192,8 +192,10 @@ Entrée en vigueur
 01.01.2008
 
 29.09.2008
+18.05.2010
 
 07.10.2008
+18.05.2010
 
 a. approuvé par le département fédéral de l’économie publique le 02.06.1981
 Modifications :
@@ -205,3 +207,4 @@ Modifications :
 n.t. : 1°cons., 3°cons., 12/2, 15/1, 21, 22, 25/1, 26/1, 29, 32, 35/1, 36, 37;
 a. : 17, 18, 20, 28
 6. n.t. : 2°cons., 1/1, 27/4, 31
+7. n.t. : rectification selon 7C/1, B 2 05 (36, 37/1)
