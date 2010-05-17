@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 36.01"
 title: "Règlement d'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/171510/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31044"
 format: "pdf"
 ---
@@ -21,14 +21,14 @@ Tableau historique
 du 30 octobre 2002
 (Entrée en vigueur : 7 novembre 2002)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département du territoire (1) (ci-après : le département) est l'autorité compétente pour l'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre
-de mesures d'urgence en faveur de l'agriculture (ci-après : la loi), du 27 juin 2002.
-2 Il agit par l'intermédiaire du service de l'agriculture (ci-après : le service).
+1 Le département de l’intérieur et de la mobilité (3) (ci-après : département) est l'autorité compétente pour l'application de la loi ouvrant un crédit d'investissement et un crédit de
+fonctionnement au titre de mesures d'urgence en faveur de l'agriculture, du 27 juin 2002 (ci-après : la loi).
+2 Il agit par l'intermédiaire du service de l'agriculture (ci-après : service).
 3 Les diverses commissions instituées en matière d'agriculture assistent le service dans sa tâche.
 Art. 2 Champ d'application
 Les mesures d'urgence concernent la viticulture, le désendettement, la promotion des produits agricoles genevois, ainsi que la construction et la mise en conformité d'installations de
@@ -39,10 +39,7 @@ a) viticulture
 
 6 000 000 F
 
-b) désendettement
-
-3 000 000 F
-
+b) désendettement 3 000 000 F
 c) promotion
 
 2 600 000 F
@@ -57,14 +54,14 @@ Chapitre II Viticulture
 Section 1 Arrachage volontaire de vignes
 Art. 4 Ayants droit
 Peuvent bénéficier d'une prime à l'arrachage, les propriétaires ou exploitants de vignes, au sens de l'article 2 de l'ordonnance fédérale sur l'octroi de contributions pour le maintien du
-vignoble suisse en 2003, du 26 juin 2002 (ci-après l'ordonnance pour le maintien du vignoble).
+vignoble suisse en 2003, du 26 juin 2002 (ci-après : l'ordonnance pour le maintien du vignoble).
 Art. 5 Surfaces
 Conformément à l'article 1, alinéa 5, de l'ordonnance pour le maintien du vignoble, les requêtes portant sur des surfaces viticoles inférieures à 500 m 2 ne sont pas prises en
 considération.
 Art. 6 Caractéristiques des vignes prises en considération
 1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 7 décembre 1998 (ci-après :
 l'ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi sur la viticulture).
-2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d'une zone à
+2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à
 bâtir.
 3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés aux articles 2, alinéa 2, de l'ordonnance sur le vin, et 10 du règlement d'application
 de la loi sur la viticulture, du 25 juillet 2001.
@@ -91,12 +88,13 @@ Art. 11 Conditions
 1 Les surfaces au bénéfice de la mesure volontaire d'arrachage ne peuvent être reconstituées en vigne et sont exclues du cadastre viticole.
 2 Le service peut fixer des conditions supplémentaires.
 Art. 12 Critères de prise en compte des requêtes
-En application de l'article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
+En application de l’article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
 a) en premier lieu, le cépage;
 b) en second lieu, les caractéristiques techniques de la parcelle;
 c) en troisième lieu, la surface viticole du requérant.
 Art. 13 Convention
 Une convention peut être conclue avec le service, de manière à apporter des précisions, en cas de nécessité, sur les conditions et charges particulières incombant au bénéficiaire.
+
 Art. 14 Non-respect des conditions et charges
 En cas de non-respect, par le bénéficiaire, des conditions et charges liées à l'octroi des primes, le service peut exiger la restitution totale ou partielle de ces dernières.
 
@@ -111,7 +109,7 @@ Art. 17 Caractéristiques des vignes prises en considération
 1 Les vignes concernées par les primes à la reconversion progressive de l'encépagement sont définies à l'article 1 de l'ordonnance sur le vin et à l'article 7, alinéa 1, de la loi sur la
 viticulture.
 2 Ces vignes doivent être situées sur le territoire du canton de Genève ou pouvoir prétendre à l'appellation d'origine Genève, au sens de l'article 69, alinéa 2, du règlement sur les vins
-genevois, du 28 juin 2000. Elles doivent par ailleurs être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d'une zone à bâtir.
+genevois, du 28 juin 2000. Elles doivent par ailleurs être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d’une zone à bâtir.
 3 Elles doivent être plantées depuis au moins 3 ans et être entretenues.
 Art. 18 Requêtes
 1 L'ensemble des requêtes doivent être déposées auprès du service durant la période déterminée par celui-ci et publiée dans la Feuille d'avis officielle.
@@ -156,7 +154,7 @@ de 25%.
 4 Des retenues peuvent être opérées sur les montants fixés dans la présente disposition à l'encontre des bénéficiaires n'ayant pas versé l'intégralité de la contribution annuelle au fonds
 viti-vinicole.
 Art. 22 Critères de prise en compte des requêtes
-En application de l'article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
+En application de l’article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
 a) en premier lieu, les vignes situées sur le territoire du canton de Genève;
 b) en second lieu, le cépage;
 c) en troisième lieu, la surface viticole du requérant.
@@ -169,26 +167,26 @@ prévue dans la requête, le service exige la restitution totale ou partielle de
 
 Chapitre III Désendettement
 Art. 25 Ayants droit
-1 Les exploitants remplissant les conditions de l'ordonnance sur l'aide aux exploitations accordée à titre de mesure d'accompagnement social, du 7 décembre 1998 (ci-après
+1 Les exploitants remplissant les conditions de l'ordonnance sur l'aide aux exploitations accordée à titre de mesure d'accompagnement social, du 7 décembre 1998 (ci-après :
 l'ordonnance sur l'aide aux exploitations), peuvent solliciter, à titre d'aide, l'octroi de prêts sans intérêt.
-2 Les conditions d'octroi et de révocation de ces prêts sont fixées dans le titre 4 de la loi fédérale sur l'agriculture, du 29 avril 1998, dans l'ordonnance sur l'aide aux exploitations, ainsi
+2 Les conditions d’octroi et de révocation de ces prêts sont fixées dans le titre 4 de la loi fédérale sur l’agriculture, du 29 avril 1998, dans l'ordonnance sur l'aide aux exploitations, ainsi
 que dans les instructions éditées par l'office fédéral de l'agriculture.
 Art. 26 Autorité compétente
-Sous réserve des compétences de l'office fédéral de l'agriculture, il appartient à la commission chargée de statuer sur les demandes de crédits d'investissement, prévue à l'article 2 du
-règlement relatif aux crédits d'investissement dans l'agriculture et à l'aide aux exploitations paysannes, du 8 août 1963 (ci-après la commission), de se prononcer sur les requêtes.
+Sous réserve des compétences de l’office fédéral de l’agriculture, il appartient à la commission chargée de statuer sur les demandes de crédits d'investissement, prévue à l'article 2 du
+règlement relatif aux crédits d'investissement dans l'agriculture et à l'aide aux exploitations paysannes, du 8 août 1963 (ci-après : la commission), de se prononcer sur les requêtes.
 Art. 27 Requêtes
 1 Les requérants doivent déposer leur requête auprès du service jusqu'au 31 mai 2004.
 2 Il appartient au service de définir le contenu des requêtes et d'indiquer les documents devant lui être fournis.
-3 En particulier, sur demande du service, les requérants peuvent être appelés à fournir toute indication utile sur leur situation financière, notamment par la présentation d'un budget
-d'exploitation prévisionnel, d'une comptabilité d'exploitation, d'éléments fiscaux, d'un inventaire des dettes, d'un rapport d'expertise de la valeur de rendement de l'exploitation et d'une
+3 En particulier, sur demande du service, les requérants peuvent être appelés à fournir toute indication utile sur leur situation financière, notamment par la présentation d’un budget
+d’exploitation prévisionnel, d'une comptabilité d'exploitation, d'éléments fiscaux, d’un inventaire des dettes, d’un rapport d’expertise de la valeur de rendement de l’exploitation et d'une
 attestation de l'office des poursuites et des faillites.
 4 Le service est habilité à procéder à toute vérification utile, notamment auprès de l'administration fiscale cantonale.
+
 Art. 28 Critères de refus
 La commission peut rejeter les requêtes, notamment si elle considère que :
 a) l'embarras financier est dû à des causes sans relation avec l'exploitation d'un domaine agricole sur territoire suisse;
 b) l'octroi du prêt ne permet pas d'envisager la viabilité à long terme de l'exploitation;
-c) l'exploitation n'est pas gérée rationnellement;
-
+c) l’exploitation n’est pas gérée rationnellement;
 d) la charge que représente l'endettement après l'octroi du prêt est excessive.
 Art. 29 Conditions et charges
 1 La décision d'octroi du prêt peut être assortie de conditions et de charges.
@@ -197,32 +195,32 @@ Art. 30 Suivi
 1 Le service peut requérir en tout temps un rapport sur l'évolution de la situation financière du requérant et de celle de son exploitation, ainsi que sur la gestion de cette dernière.
 2 S'il apparaît, sur la base de ce rapport, que les conditions ayant présidé à l'octroi du prêt ne sont plus remplies, le remboursement total ou partiel de ce dernier peut être exigé.
 Art. 31 Critères de prise en compte des requêtes
-En application de l'article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
-a) en premier lieu, l'ordre d'arrivée des requêtes au service;
+En application de l’article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
+a) en premier lieu, l’ordre d’arrivée des requêtes au service;
 b) en second lieu, les requêtes visant à parer et non à remédier à des difficultés financières.
 
 Chapitre IV Promotion des produits agricoles genevois
 Art. 32 Ayants droit
 1 Tout exploitant ou organisme mettant en œuvre des actions de promotion de l'agriculture genevoise peut bénéficier des montants fixés à l'article 3 du présent règlement.
-2 Seuls les exploitants qui gèrent une exploitation qui exige le travail d'au moins 0,5 unité de main-d'œuvre standard et qui respectent les prestations écologiques requises, au sens de
+2 Seuls les exploitants qui gèrent une exploitation qui exige le travail d’au moins 0,5 unité de main-d’œuvre standard et qui respectent les prestations écologiques requises, au sens de
 l'ordonnance fédérale sur les paiements directs versés dans l'agriculture, du 7 décembre 1998, sont pris en considération.
 Art. 33 Requêtes
 1 Les requérants doivent déposer leur requête auprès du service, jusqu'au 31 mai 2004.
-2 Seules sont prises en compte les requêtes accompagnées d'un projet concret et précis, ainsi que d'un budget et d'un plan de financement.
+2 Seules sont prises en compte les requêtes accompagnées d'un projet concret et précis, ainsi que d’un budget et d’un plan de financement.
 Art. 34 Autorités compétentes
 Il appartient au service, en étroite collaboration avec la Fondation Office pour la Promotion des produits agricoles Genève (2), d'examiner les requêtes et de se prononcer sur ces
 dernières.
 Art. 35 Montant
 Le service fixe le montant de l'aide financière en fonction de l'importance du projet et de son intérêt pour l'agriculture genevoise.
 Art. 36 Critères de prise en compte des requêtes
-En application de l'article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
-a) en premier lieu, l'ordre d'arrivée des requêtes au service;
-b) en second lieu, les projets présentant le plus d'intérêt pour l'agriculture genevoise.
+En application de l’article 3, alinéa 3, du présent règlement, les critères de priorité pris en compte sont notamment les suivants :
+a) en premier lieu, l’ordre d’arrivée des requêtes au service;
+b) en second lieu, les projets présentant le plus d’intérêt pour l’agriculture genevoise.
 
 Chapitre V Construction et mise en conformité d'installations de détention d'animaux de rente
 Art. 37 Ayants droit
-Tout exploitant qui gère une exploitation exigeant le travail d'au moins 0,5 unité de main-d'œuvre standard et qui détient des animaux de rente peut bénéficier des montants fixés à
-l'article 5 de la loi.
+Tout exploitant qui gère une exploitation exigeant le travail d’au moins 0,5 unité de main-d’œuvre standard et qui détient des animaux de rente peut bénéficier des montants fixés à
+l’article 5 de la loi.
 Art. 38 Requêtes
 1 Les requérants doivent déposer leurs requêtes auprès du service, jusqu'au 31 mai 2004.
 2 Il appartient à ce dernier de définir le contenu de ces requêtes et d'indiquer les documents devant lui être fournis.
@@ -249,7 +247,7 @@ Les subventions sont versées selon les disponibilités budgétaires, dans les l
 Art. 46 Convention
 Une convention peut être conclue avec le service, de manière à apporter des précisions, en cas de nécessité, sur les conditions et charges particulières incombant au bénéficiaire.
 
-Chapitre VI Disposition finale
+Chapitre VI Dispositions finales et transitoires
 Art. 47 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -274,10 +272,13 @@ vigueur
 
 28.02.2006
 30.05.2006
+18.05.2010
 
 28.02.2006
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 34)
 2. n.t. : rectification selon 7C/1, B 2 05 (34)
+3. n.t. : rectification selon 7C/1, B 2 05 (1/1)
