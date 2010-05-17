@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.01"
 title: "Règlement d’application de la loi sur les archives publiques"
 lang: "fr"
-version: "2006-02-28"
-source: "https://www.lexfind.ch/tolv/177308/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31590"
 format: "pdf"
 ---
@@ -19,13 +19,14 @@ Tableau historique
 du 21 août 2001
 (Entrée en vigueur : 1 er septembre 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 vu l’article 21, alinéa 1, de la loi sur les archives publiques, du 1 er décembre 2000,
 arrête :
 
 Titre I Disposition générale
 Art. 1 Autorités compétentes
-1 Le département des institutions (1) (ci-après : le département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000 (ci‑après : la loi).
+1 Le département de la sécurité, de la police et de l’environnement (2) (ci‑après : département) est chargé de l’application de la loi sur les archives publiques, du 1 er décembre 2000
+(ci‑après : la loi).
 2 Les Archives d’Etat sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
 
 Titre II Commission consultative des archives publiques
@@ -47,7 +48,7 @@ Art. 6 Convocation
 
 Titre III Organisation de l’archivage
 Art. 7 Archivistes des institutions publiques
-1 Les institutions publiques désignent, pour la gestion et la conservation des dossiers, un archiviste bénéficiant d’une formation appropriée (ci-après : les archivistes des institutions
+1 Les institutions publiques désignent, pour la gestion et la conservation des dossiers, un archiviste bénéficiant d’une formation appropriée (ci-après : archivistes des institutions
 publiques).
 2 Les Archives d’Etat apportent leur aide et leurs conseils aux archivistes des institutions publiques et contribuent au besoin à leur formation. Elles peuvent exiger qu’ils bénéficient d’une
 formation d’archiviste.
@@ -92,8 +93,8 @@ e) les documents prêtés doivent être, avant leur expédition, répertoriés, 
 f) les frais de port et d’assurance sont à la charge des bénéficiaires du prêt.
 2 Le prêt des documents exclus à l’alinéa 1 est soumis à l’autorisation du magistrat responsable, sur préavis des Archives d’Etat. Les conditions fixées aux lettres a à f restent
 applicables.
-Art. 14 Archives informatiques
 
+Art. 14 Archives informatiques
 1 Les Archives d’Etat élaborent un concept et des directives sur l’archivage des données informatiques.
 2 Le concept est approuvé par le Conseil d’Etat.
 Art. 15 Activités déléguées à des organismes de droit privé
@@ -166,7 +167,7 @@ pour les entrées postérieures à 1984.
 4 Des répertoires et des index sont élaborés afin de faciliter les consultations et les recherches.
 5 Chaque registre, dossier ou liasse doit être muni d’une cote et d’un numéro.
 Art. 27 Recherches
-Les Archives d’Etat facilitent, dans la mesure du possible, les recherches et l’utilisation des documents, à l’exception de leur mise en oeuvre.
+Les Archives d’Etat facilitent, dans la mesure du possible, les recherches et l’utilisation des documents, à l’exception de leur mise en œuvre.
 
 Titre VII Dispositions finales et transitoires
 Art. 28 Clause abrogatoire
@@ -228,8 +229,11 @@ Entrée en vigueur
 01.09.2001
 
 28.02.2006
+18.05.2010
 
 28.02.2006
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
