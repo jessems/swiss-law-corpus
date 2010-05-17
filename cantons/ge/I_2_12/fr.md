@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/176086/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
@@ -26,8 +26,8 @@ Art. 1 Champ d’application
 1 La présente loi est applicable aux agents intermédiaires exerçant l’une ou l’autre des professions suivantes et répondant aux définitions de la présente loi :
 a) agents en fonds de commerce;
 b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
-2 Le Conseil d’Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu’il soit constamment tenu à jour et publié chaque année par les soins du département des
-institutions(7) (ci-après : département).
+2 Le Conseil d’Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu’il soit constamment tenu à jour et publié chaque année par les soins du département de la
+sécurité, de la police et de l’environnement(9) (ci‑après : département).
 Art. 2 Principe de l’autorisation
 1 Nul ne peut exercer, dans le canton de Genève, l’une des professions d’agents intermédiaires, mentionnées à l’article 1, sans être au bénéfice d’une autorisation préalable délivrée
 par le Conseil d’Etat.
@@ -96,8 +96,8 @@ Art. 12 Compétences
 1 La commission de surveillance a pour mission de veiller à ce que les agents en fonds de commerce exercent leur profession dans le respect des lois, règlements, us et coutumes en
 vigueur dans le canton.
 2 Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer les sanctions suivantes :
-
 a) l’avertissement, oral ou écrit;
+
 b) le blâme écrit;
 c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation pour une durée de 3 mois à 3 ans;
 d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
@@ -119,7 +119,7 @@ Art. 16 Surveillance
 2 Lorsque l’agent de renseignements est fautif, le département peut, suivant la gravité du cas, prononcer les sanctions suivantes :
 a) l’avertissement, oral ou écrit;
 b) le blâme écrit;
-c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de trois mois à trois ans;
+c) la suspension, c’est-à-dire le retrait temporaire de l’autorisation, pour une durée de 3 mois à 3 ans;
 d) la destitution, c’est-à-dire le retrait définitif de l’autorisation.
 3 Aucune sanction ne peut être prononcée sans que le fautif ait été préalablement entendu par le conseiller d’Etat chargé du département ou dûment convoqué par ce dernier.
 4 La suspension et la destitution sont subordonnées à ratification par le Conseil d’Etat. Elles sont publiées dans la Feuille d’avis officielle.
@@ -156,6 +156,7 @@ Entrée en vigueur
 11.06.1999
 30.05.2006
 17.11.2006
+18.05.2010
 
 28.06.1951
 23.05.1958
@@ -165,6 +166,7 @@ Entrée en vigueur
 01.01.2000
 30.05.2006
 27.01.2007
+18.05.2010
 
 Modifications :
 1. d.t. : 19 devenu sans objet
@@ -175,3 +177,4 @@ Modifications :
 6. n.t. : 17/2; a. : 12A, 16A, 17/3
 7. n.t. : rectification selon 7C/1, B 2 05 (1)
 8. n.t. : 5/1
+9. n.t. : rectification selon 7C/1, B 2 05 (1/2)
