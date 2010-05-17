@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2009-12-08"
-source: "https://www.lexfind.ch/tolv/172798/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -19,14 +19,13 @@ Tableau historique
 du 15 juillet 1992
 (Entrée en vigueur : 21 juillet 1992)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la nationalité genevoise, du 13 mars 1992,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 (9) Département des institutions
-1 Le département des institutions (ci-après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ci-après : loi), sous réserve des
-attributions conférées à la chancellerie d'Etat.
+Art. 1 (9) Département de la sécurité, de la police et de l’environnement (13)
+1 Le département de la sécurité, de la police et de l’environnement (13) (ci‑après : département) est chargé de l'application de la loi sur la nationalité genevoise, du 13 mars 1992 (ciaprès : la loi), sous réserve des attributions conférées à la chancellerie d'Etat.
 2 Le département délègue cette tâche au service cantonal des naturalisations (ci-après : service) sous réserve des attributions conférées à la direction cantonale de l'état civil.
 Art. 2 (9) Autres autorités
 1 Le service des passeports et de la nationalité est l'autorité compétente pour :
@@ -105,12 +104,12 @@ Art. 16 Modalité de la délégation communale
 a) offrir les garanties nécessaires pour une application conforme aux exigences légales;
 b) se conformer aux directives administratives du département.
 2 Le département peut surseoir en tout temps à l’envoi de dossiers si des circonstances particulières l’exigent.
-3 Une convention signée entre le chef du département et le conseil administratif ou le maire fixe la délégation de compétence.
+3 Une convention signée entre le chef du département et le Conseil administratif ou le maire fixe la délégation de compétence.
 4 Cette convention a une durée d’une année. Elle est renouvelable tacitement et peut être dénoncée par les parties moyennant un préavis de 6 mois avant son échéance.
 Art. 17(5) Préavis du conseil administratif ou du maire
 Le conseil administratif ou le maire retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
 Art. 18(5) Préavis du conseil municipal
-Le conseil municipal retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
+Le Conseil municipal retourne le rapport d’enquête au département avec son préavis et en informe le candidat.
 [Art. 19, 20] (6)
 Art. 21 Examen par le Conseil d’Etat
 1 Le Conseil d’Etat examine les requêtes en naturalisation suisse et genevoise qui lui sont soumises par le département.
@@ -237,10 +236,12 @@ Entrée en vigueur
 17.12.2007
 04.02.2009
 30.11.2009
+18.05.2010
 
 01.01.2008
 12.02.2009
 08.12.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 33/c
@@ -258,3 +259,4 @@ a. : 7, 8, 9
 10. n.t. : 12
 11. a. : 21/3
 12. a. : 11/1c (d. : 11/1d >> 11/1c)
+13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
