@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "K 4 20.02"
-title: "Règlement relatif à l'application de la loi fédérale sur les stupéfiants et les substances psychotropes"
+title: "Règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes"
 lang: "fr"
-version: "2007-07-05"
-source: "https://www.lexfind.ch/tolv/176886/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
 
-Règlement relatif à l'application de la loi fédérale
+Règlement relatif à l’application de la loi fédérale
 sur les stupéfiants et les substances
 psychotropes
 (RaLStup)
@@ -20,7 +20,7 @@ Tableau historique
 du 27 juin 2007
 (Entrée en vigueur : 5 juillet 2007)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951 (ci-après : la loi fédérale);
 vu l'ordonnance sur les stupéfiants et les substances psychotropes, du 29 mai 1996 (ci-après : l'ordonnance sur les stupéfiants);
 vu l'ordonnance sur les précurseurs et autres produits chimiques utilisés pour la fabrication de stupéfiants et de substances psychotropes, du 29 mai 1996 (ci-après : l'ordonnance sur
@@ -30,9 +30,10 @@ vu la loi sur la commission de surveillance des professions de la santé et des 
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Compétence - En général
-1 Le département de l'économie et de la santé (ci-après : le département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée d'appliquer la loi.
-2 Demeurent toutefois réservées les attributions conférées au département des institutions et aux autorités judiciaires.
+Art. 1 Compétence – En général
+1 Le département des affaires régionales, de l'économie et de la santé (1) (ci‑après : département), soit pour lui le médecin cantonal et le pharmacien cantonal, est l'autorité chargée
+d'appliquer la loi.
+2 Demeurent toutefois réservées les attributions conférées au département de la sécurité, de la police et de l’environnement (1) et aux autorités judiciaires.
 Art. 2 Département
 Le département délivre aux établissements hospitaliers et aux instituts de recherche les autorisations prévues à l'article 14 de la loi fédérale.
 Art. 3 Médecin cantonal et pharmacien cantonal
@@ -55,9 +56,9 @@ Art. 7 Ordonnances
 dans le registre d'ordonnances.
 2 Les ordonnances doivent être envoyées à la fin de chaque mois, pour contrôle, au pharmacien cantonal.
 Art. 8 Procès-verbaux
-Les procès-verbaux établis par les pharmaciens en fonction de l'article 48 de l'ordonnance sur les stupéfiants doivent être adressés dans les cinq jours au pharmacien cantonal.
+Les procès-verbaux établis par les pharmaciens en fonction de l'article 48 de l’ordonnance sur les stupéfiants doivent être adressés dans les cinq jours au pharmacien cantonal.
 Art. 9 Bons de sorties
-Ainsi que prévu à l'article 61, alinéa 2, de l'ordonnance sur les stupéfiants, le pharmacien qui fabrique des médicaments contenant des stupéfiants doit établir un bon de sortie. Celui-ci
+Ainsi que prévu à l'article 61, alinéa 2, de l’ordonnance sur les stupéfiants, le pharmacien qui fabrique des médicaments contenant des stupéfiants doit établir un bon de sortie. Celui-ci
 doit mentionner le nom du stupéfiant utilisé, sa quantité, le nom et la quantité du médicament fabriqué, ainsi que la date de fabrication. Il doit être signé par le pharmacien responsable.
 Art. 10 Elimination
 Les stupéfiants périmés ou altérés doivent être adressés au pharmacien cantonal pour élimination.
@@ -138,10 +139,17 @@ K 4 20.02
 
 R relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes
 
-Modification : néant
-
 Date d'adoption
-27.06.2007
 
 Entrée en vigueur
+
+27.06.2007
+
 05.07.2007
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
