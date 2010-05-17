@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172240/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 29 novembre 1976
 (Entrée en vigueur : 1 er janvier 1977)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976,
 arrête :
 
@@ -28,12 +28,12 @@ Chapitre I Organe d’exécution
 Section 1 Autorité compétente
 Art. 1 (11) Département des constructions et des technologies de l’information (17)
 Le département des constructions et des technologies de l’information (17) (ci‑après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et
-des sites, du 4 juin 1976 (ci-après : loi), sous réserve des attributions conférées :(12)
-a) au département du territoire; (17)
+des sites, du 4 juin 1976 (ci-après : la loi), sous réserve des attributions conférées : (12)
+a) au département chargé de l’environnement (21);
 b) aux personnes chargées de tâches spéciales,
 par le présent règlement.
-Art. 2 Département du territoire(17)
-Le département du territoire (17) est chargé de l’application : (12)
+Art. 2 Département chargé de l’environnement (21)
+Le département chargé de l’environnement (21) est chargé de l’application : (12)
 a) des dispositions édictées par le Conseil d’Etat, en exécution de l’article 36 de la loi, concernant :
 1° les arbres, boqueteaux ou haies vives (al. 2, lettre a);
 2° la modification ou la suppression d’étangs, de marais, ruisseaux et anciens lits de cours d’eau (al. 2, lettre b, 2 e partie);
@@ -219,7 +219,8 @@ naturelles.
 
 Section 5 Plan de site
 Art. 31 Département
-1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département du territoire (17) est compétent à teneur de l’article 2, lettre b. (12)
+1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département chargé de l’environnement (21) est compétent à teneur de l’article
+2, lettre b.(12)
 2 Lorsque le périmètre englobe à la fois des terrains compris dans la cinquième zone agricole ou la zone des bois et forêts et dans une autre zone, le département dirige la procédure.
 3 Dans tous les cas, les 2 départements se consultent réciproquement.
 Art. 32 Enquête publique
@@ -316,7 +317,7 @@ L'octroi d'une subvention au sens des articles 42A à 42H de la loi exclut, en p
 Art. 39F(15) Compte rendu
 La commission établit chaque année à l'intention du Conseil d'Etat un rapport sur son activité durant l'exercice écoulé.
 
-Section 7 Dispositions transitoires et finales
+Section 7 Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
 Le règlement d’application de la loi pour la conservation des monuments et la protection des sites, du 25 juillet 1962, est abrogé.
 Art. 41 Entrée en vigueur
@@ -378,6 +379,7 @@ Entrée en vigueur
 08.11.2006
 25.07.2007
 11.11.2008
+18.05.2010
 
 01.07.2001
 01.09.2001
@@ -387,6 +389,7 @@ Entrée en vigueur
 16.11.2006
 31.07.2007
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -413,3 +416,4 @@ a. : 5/2f, 5/2i phr. 2, 20/2
 18. n.t. : 11
 19. n. : 11A
 20. n.t. : rectification selon 7C/1, B 2 05 (11/1)
+21. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
