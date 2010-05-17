@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/176923/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -19,46 +19,46 @@ Tableau historique
 du 26 juillet 2000
 (Entrée en vigueur : 1 er septembre 2000)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Dénomination
 Sous la dénomination « commission cantonale de la famille » (ci-après : la commission) est constituée une commission consultative composée de représentants des pouvoirs publics et
 de personnes expérimentées provenant de milieux privés.
 Art. 2 Compétences
 1 La commission a pour mission :
-a) d'assister le Conseil d'Etat dans l'élaboration et la mise en œuvre de la politique familiale du canton;
+a) d’assister le Conseil d’Etat dans l’élaboration et la mise en œuvre de la politique familiale du canton;
 b) de favoriser la complémentarité et la coordination des activités, des équipements et des projets des divers acteurs, publics et privés, de la politique familiale;
-c) d'assurer le suivi de l'évolution des réalités familiales et de définir, le cas échéant, les nouveaux besoins que devrait couvrir la politique familiale;
+c) d’assurer le suivi de l’évolution des réalités familiales et de définir, le cas échéant, les nouveaux besoins que devrait couvrir la politique familiale;
 d) de donner des avis et de formuler des propositions sur toutes les questions générales relatives à la politique familiale.
-2 Les départements et services gardent l'intégralité des compétences qui leur sont attribuées par le droit fédéral et cantonal traitant de cette matière.
+2 Les départements et services gardent l’intégralité des compétences qui leur sont attribuées par le droit fédéral et cantonal traitant de cette matière.
 Art. 3 Composition
 1 La commission se compose de la manière suivante :
-a) 1 président n'appartenant pas aux cadres de l'administration cantonale genevoise;
-b) 4 représentants de l'administration cantonale, (2) soit :
-- 1 représentant du département de l'instruction publique,
-- 1 représentant du département des institutions, (2)
-- 1 représentant du département des constructions et des technologies de l'information, (2)
-- 1 représentant du département de la solidarité et de l'emploi; (2)
-c) 3 représentants de l'Association des communes genevoises, dont 1 désigné par la Ville de Genève;
+a) 1 président n’appartenant pas aux cadres de l’administration cantonale genevoise;
+b) 4 représentants de l’administration cantonale (2), soit :
+– 1 représentant du département de l’instruction publique, de la culture et du sport (3),
+– 1 représentant du département de la sécurité, de la police et de l’environnement (3),
+– 1 représentant du département des constructions et des technologies de l'information (2),
+– 1 représentant du département de la solidarité et de l’emploi (2);
+c) 3 représentants de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
-e) 3 experts actifs dans les domaines de l'éducation, de la santé, de l'économie ou de la sociologie familiale.
-2 Le président et 2 membres élus par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l'Etat.
-3 La commission est nommée pour une période de 4 ans par le Conseil d'Etat.
-4 La commission est rattachée administrativement à la direction générale de l'action sociale.
+e) 3 experts actifs dans les domaines de l’éducation, de la santé, de l’économie ou de la sociologie familiale.
+2 Le président et 2 membres élus par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
+3 La commission est nommée pour une période de 4 ans par le Conseil d’Etat.
+4 La commission est rattachée administrativement à la direction générale de l’action sociale.
 Art. 4 Fonctionnement
 1 La commission se réunit en séance plénière aussi souvent que cela est nécessaire, mais au moins 3 fois par an.
-2 La commission s'organise librement. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s'adjoindre des experts avec voix
+2 La commission s’organise librement. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s’adjoindre des experts avec voix
 consultative.
-3 Le secrétariat de la commission est assuré par la direction générale de l'action sociale.
-4 Les services de l'Etat, des établissements et fondations de droit public sont tenus de prêter leur concours à la commission dans l'accomplissement de ses tâches.
+3 Le secrétariat de la commission est assuré par la direction générale de l’action sociale.
+4 Les services de l’Etat, des établissements et fondations de droit public sont tenus de prêter leur concours à la commission dans l’accomplissement de ses tâches.
 Art. 5 Rapports
-La commission présente un rapport annuel et, en cas de besoin, des rapports particuliers au Conseil d'Etat, spontanément ou sur mandat.
+La commission présente un rapport annuel et, en cas de besoin, des rapports particuliers au Conseil d’Etat, spontanément ou sur mandat.
 Art. 6 Budget
-Le budget de fonctionnement de la commission est inscrit au budget du département de la solidarité et de l'emploi. (2)
+Le budget de fonctionnement de la commission est inscrit au budget du département de la solidarité et de l’emploi (2).
 Art. 7 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2000.
 Art. 8 Disposition transitoire
-Le premier mandat de la commission s'étend du 1 er septembre 2000 au 28 février 2002.
+Le premier mandat de la commission s’étend du 1 er septembre 2000 au 28 février 2002.
 
 RSG
 
@@ -78,10 +78,13 @@ Entrée en vigueur
 
 01.03.2006
 30.05.2006
+18.05.2010
 
 09.03.2006
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n.t. : 3/1b, 6
 2. n.t. : rectification selon 7C/1, B 2 05 (3, 6)
+3. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
