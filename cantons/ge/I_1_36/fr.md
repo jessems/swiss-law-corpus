@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/173256/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -61,16 +61,16 @@ Chapitre II Organisation administrative
 Art. 5 (5) Missions
 Missions générales
 
-1 Le Conseil d’Etat confie au département en charge de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à
-l'intérieur et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour
-ce dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable.
+1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à l'intérieur
+et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour ce
+dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable.
 2 Ces missions générales sont notamment :
 de favoriser la création de nouvelles entreprises dans le canton;
 de faciliter le développement des entreprises qui y sont installées;
 d’inciter les entreprises extérieures à s'y implanter.
 Missions particulières
 
-3 Le département en charge de l’économie a notamment pour missions particulières :
+3 Le département chargé de l’économie a notamment pour missions particulières :
 a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
 c) d'informer les entreprises sur les aides existantes, de procéder à une première analyse de leur dossier, de les diriger vers les organismes d'aide compétents, d’y favoriser le
@@ -100,8 +100,8 @@ c) 7 experts concernés par la problématique du développement économique dont
 se faire assister d’autres personnes en fonction des objets qu’il aborde.
 Périodicité
 
-5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de l’économie et de la santé (4) ou du suppléant
-qu’il désigne. Cinq membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
+5 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département des affaires régionales, de l’économie et de la
+santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
@@ -177,8 +177,10 @@ Entrée en vigueur
 01.12.2008
 
 11.11.2008
+18.05.2010
 
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 9
@@ -189,3 +191,4 @@ Modifications :
 n.t. : 4/2, 5, 7/1c;
 a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 6. n.t. : rectification selon 7C/1, B 2 05 (6/4)
+7. n.t. : rectification selon 7C/1, B 2 05 (6/5)
