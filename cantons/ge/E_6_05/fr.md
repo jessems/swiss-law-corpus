@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/178103/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -221,7 +221,7 @@ d) n’est plus en mesure de remplir ses fonctions en raison de son état de san
 Chapitre VII Surveillance et discipline
 Art. 49 Contrôle
 1 Le notaire a l’obligation de faire contrôler, au 30 juin et au 31 décembre de chaque année, la comptabilité de son étude par une fiduciaire ou un expert-comptable agréés par le
-département des institutions(6) (ci-après : département). (3)
+département de la sécurité, de la police et de l’environnement(9) (ci-après : département). (3)
 2 Les conclusions du rapport de la fiduciaire ou de l’expert-comptable sont communiquées au département dans les 3 mois suivant les échéances mentionnées à l’alinéa 1. Tout
 changement de contrôleur pour le même exercice annuel doit être dûment motivé.(3)
 3 Le règlement d’application peut autoriser le département à édicter des prescriptions obligatoires sur la tenue de la comptabilité et sur les mesures à prendre pour assurer la sécurité
@@ -305,6 +305,7 @@ Entrée en vigueur
 28.02.2006
 17.11.2006
 24.01.2008
+18.05.2010
 
 25.06.1994
 23.03.1996
@@ -314,6 +315,7 @@ Entrée en vigueur
 28.02.2006
 27.01.2007
 01.07.2008
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -324,3 +326,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (49)
 7. n. : 47/2; n.t. : 50/2, 55
 8. n.t. : 9/1
+9. n.t. : rectification selon 7C/1, B 2 05 (49/1)
