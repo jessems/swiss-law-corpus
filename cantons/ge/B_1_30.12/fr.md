@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 30.12"
 title: "Règlement instituant un service et une commission consultative de l'égalité entre homme et femme"
 lang: "fr"
-version: "2006-05-30"
-source: "https://www.lexfind.ch/tolv/174087/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174088/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31301"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 25 août 2004
 (Entrée en vigueur : 2 septembre 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 8, alinéa 3, de la constitution fédérale, du 18 avril 1999;
 vu l'article 2A de la constitution de la République et canton de Genève, du 24 mai 1847,
 arrête :
@@ -39,12 +39,12 @@ f) la sphère politique.
 Art. 2 Moyens
 Pour mettre en œuvre la politique d'égalité intégrée, le Grand Conseil et le Conseil d'Etat s'appuient sur les organes suivants :
 a) le service pour la promotion de l'égalité entre homme et femme (ci‑après : service);
-b) la commission consultative de l'égalité entre homme et femme (ci‑après : commission);
+b) la commission consultative de l'égalité entre homme et femme (ci‑après : la commission);
 c) les départements, offices et services chargés de la mise en œuvre pratique du principe de l'égalité entre homme et femme.
 
 Chapitre II Service pour la promotion de l'égalité entre homme et femme
 Art. 3 Rattachement
-Le service est rattaché au département des institutions. (1)
+Le service est rattaché au département de la sécurité, de la police et de l’environnement (2).
 Art. 4 Mission
 1 Le service collabore avec les départements concernés à l'élaboration des dispositions qui réalisent le principe de l'égalité entre homme et femme et examine le contenu de la
 législation genevoise sous l'angle de l'égalité.
@@ -78,22 +78,23 @@ La commission se compose :
 a) de 9 représentantes et représentants des 7 départements de l'administration cantonale, ainsi que de la chancellerie, proposés par eux;
 b) de 8 représentantes des associations féminines genevoises, proposées par elles;
 c) d'une représentante ou d'un représentant de chaque parti siégeant au Grand Conseil, proposés par ces partis;
-d) d'au moins 4 représentantes et représentants des organisations professionnelles faîtières du canton, proposés par l'Union des associations patronales genevoises et la
-Communauté genevoise d'action syndicale.
+d) d'au moins 4 représentantes et représentants des organisations professionnelles faîtières du canton, proposés par l’Union des associations patronales genevoises et la
+Communauté genevoise d’action syndicale.
 Art. 8 Mandat
 1 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des départements, associations féminines, partis politiques et organisations professionnelles pour
 une période de 4 ans.
 2 Leur mandat est renouvelable deux fois.
 Art. 9 Présidence et secrétariat
-1 La commission est présidée par la conseillère ou le conseiller d'Etat en charge du département des institutions. (1) La direction du service assiste aux séances avec voix consultative.
+1 La commission est présidée par la conseillère ou le conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement (2). La direction du service assiste aux
+séances avec voix consultative.
 2 Le secrétariat de la commission est assuré par le service.
 Art. 10 Organisation et fonctionnement
 1 La commission se réunit aussi souvent que cela est nécessaire, mais au minimum 3 fois par an, sur convocation de la présidence.
-2 Elle peut, lorsqu'elle le juge nécessaire, mandater des experts extérieurs à l'administration pour mener à bien certaines missions ou atteindre des objectifs précis et concrets.
+2 Elle peut, lorsqu'elle le juge nécessaire, mandater des experts extérieurs à l’administration pour mener à bien certaines missions ou atteindre des objectifs précis et concrets.
 Art. 11 Indemnité
 Les membres de la commission reçoivent des indemnités sous forme de jetons de présence, dont le montant est fixé par le Conseil d'Etat.
 Art. 12 Secret de fonction
-Les membres de la commission sont tenus au secret de fonction, conformément à l'article 3 de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+Les membres de la commission sont tenus au secret de fonction, conformément à l’article 3 de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 13 Clause abrogatoire
@@ -118,8 +119,11 @@ Entrée en vigueur
 02.09.2004
 
 30.05.2006
+18.05.2010
 
 30.05.2006
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 9)
+2. n.t. : rectification selon 7C/1, B 2 05 (3, 9/1)
