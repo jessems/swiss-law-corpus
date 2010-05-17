@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2010-02-16"
-source: "https://www.lexfind.ch/tolv/174440/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -238,7 +238,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 département, qui veille à faciliter son organisation. Cet enseignement, de même que celui qui est destiné aux catéchumènes, ne doit pas empiéter sur les heures de l’enseignement
 ordinaire.
 Art. 19(21) Cours agricoles (47)
-Le département du territoire (104) peut organiser des cours agricoles.
+Le département de l’intérieur et de la mobilité (118) peut organiser des cours agricoles.
 Art. 20(47) Education routière
 1 L’éducation routière est obligatoire dans tous les degrés de l’enseignement primaire et secondaire.
 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et
@@ -251,7 +251,7 @@ b) le directeur de l’enseignement primaire ou son représentant;
 c) le directeur de l’enseignement secondaire ou son représentant;
 d) 4 membres du corps enseignant, soit un appartenant à l’enseignement enfantin, un à l’enseignement primaire, un au cycle d’orientation, et un à l’enseignement secondaire
 supérieur, chaque corps enseignant désignant son délégué;
-e) 4 représentants du département des institutions; (104)
+e) 4 représentants du département de la sécurité, de la police et de l’environnement (118);
 f) 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 h) 3 représentants des associations de parents à raison de :
@@ -424,8 +424,8 @@ restauration,
 – le centre de formation professionnelle – nature et environnement,
 – le centre de formation professionnelle – santé et social,
 – le centre de formation professionnelle – technique.
-2 Avec l’accord préalable du conseiller ou de la conseillère d’Etat en charge du département, un établissement scolaire peut accueillir des formations de nature différente, générale
-et/ou professionnelle.
+2 Avec l’accord préalable de la conseillère ou du conseiller d’Etat chargé du département, un établissement scolaire peut accueillir des formations de nature différente, générale et/ou
+professionnelle.
 Art. 44B(112) Enseignement tertiaire ne relevant pas des hautes écoles
 L'enseignement tertiaire ne relevant pas des hautes écoles est dispensé dans les écoles supérieures au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002,
 rattachées aux centres de formation professionnelle.
@@ -467,7 +467,7 @@ disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une co
 montants des taxes d'écolage, ainsi que l'instance seule habilitée à autoriser ces admissions.(112)
 Art. 51(69) Fournitures
 1 Un émolument peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements de l’enseignement secondaire.
-2 Le montant des émoluments est fixé par le département de l’instruction publique en fonction du prix des fournitures du matériel considéré.
+2 Le montant des émoluments est fixé par le département (118) en fonction du prix des fournitures du matériel considéré.
 3 Toutefois, les fournitures et le matériel scolaire, à l’exception du matériel destiné à des travaux spéciaux, sont mis à disposition gratuitement pour les élèves fréquentant les
 établissements du cycle d’orientation.(80)
 4 Il peut être demandé à l’inscription dans les établissements de l’enseignement secondaire un dépôt de garantie des fournitures et du matériel scolaire mis à disposition.
@@ -619,8 +619,8 @@ mesure où la loi sur l’information du public et l’accès aux documents, du 
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
 4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
-5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du
-département.
+5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé
+du département.
 Art 120B(109) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
@@ -632,7 +632,7 @@ commande, notamment quand l'éloignement de leur domicile porte préjudice à l�
 Art. 122 Nomination
 1 Le Conseil d'Etat est l'autorité de nomination, le cas échéant de stabilisation. (98)
 2 Le Conseil d’Etat nomme ou, le cas échéant, stabilise les fonctionnaires par un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui. Il peut déléguer cette compétence
-au conseiller ou à la conseillère d’Etat en charge du département agissant d’entente avec l’office du personnel de l’Etat.(109)
+à la conseillère ou au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.(109)
 3 En principe, la nomination intervient après deux années passées au service du département. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient de
 surcroît une année après l'obtention du titre professionnel requis.(117)
 4 Dans l'enseignement primaire, la nomination est subordonnée à l'obtention d'un baccalauréat universitaire (bachelor) et d'un certificat complémentaire – mention enseignement
@@ -659,7 +659,7 @@ Art. 126A(98) Non-renouvellement et résiliation des rapports de services – co
 1 Pour les membres du corps enseignant non nommés ou non stabilisés, les conditions de non-renouvellement de l'engagement ainsi que les conditions de résiliation des rapports de
 service au cours de l'année scolaire sont fixées par règlement du Conseil d'Etat.(109)
 2 Le Conseil d'Etat peut déléguer la compétence de non-renouvellement aux directions d'établissement scolaire agissant d'entente avec le service du personnel compétent du
-département. Le Conseil d'Etat peut déléguer la compétence de résilier les rapports de service au cours de l'année scolaire au conseiller ou à la conseillère d'Etat en charge du
+département. Le Conseil d'Etat peut déléguer la compétence de résilier les rapports de service au cours de l'année scolaire à la conseillère ou au conseiller d'Etat chargé du
 département agissant d'entente avec l'office du personnel de l'Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d'entente
 avec le service du personnel compétent du département.(109)
 3 Le contrat de remplacement cesse dès qu'il arrive à échéance; il est toutefois révocable en tout temps par les deux parties avec effet immédiat. (109)
@@ -679,7 +679,7 @@ août 2002 ne bénéficient pas de cette disposition et conservent le droit à u
 5 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total. (99)
 Art. 128 (109) Retraite d’office (40)
 1 Le Conseil d'Etat peut mettre d'office à la retraite un fonctionnaire qui, pour raisons de santé, n'est plus capable de donner convenablement son enseignement. Il peut déléguer cette
-compétence au conseiller ou à la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat.
+compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat.
 2 Pour les membres du personnel non nommés ou non stabilisés, le Conseil d'Etat peut autoriser la sous-délégation de cette compétence en faveur des directions d'établissement
 scolaire agissant d'entente avec le service du personnel compétent du département.
 Art. 129 (109) Suppression d'un poste
@@ -695,8 +695,8 @@ le nombre de mois restant à courir jusqu'à l'âge légal de retraite du foncti
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux,
 du 4 décembre 1997.
 Art. 129A(109) Résiliation des rapports de service pour motif fondé
-1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence au conseiller ou à la conseillère
-d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
+1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller
+d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée.
 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein
 del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement.
 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
@@ -704,14 +704,14 @@ a) l'insuffisance des prestations;
 b) l'inaptitude à remplir les exigences du poste;
 c) la disparition durable d'un motif d'engagement.
 4 Le délai de résiliation est de trois mois pour la fin d'un mois.
-5 Lorsque l'intérêt des élèves l'exige, le conseiller ou la conseillère d'Etat en charge du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
+5 Lorsque l'intérêt des élèves l'exige, la conseillère ou le conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat peut prendre des mesures
 provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l'intéressé.
 Art. 130 (109) Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l'objet des sanctions
 suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
-b) prononcées par le conseiller ou la conseillère d'Etat en charge du département :
+b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction;
 c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel enseignant nommé ou stabilisé :
@@ -1207,3 +1207,5 @@ a. : rectification selon 216A/3a, B 1 01 (4B, 4C)
 117. n. : 122/5, 122/6, 134B, 154A;
 17.12.2009 16.02.2010
 n.t. : 122/3, 122/4, 134, 134A, 135, 153, 154, 156
+118. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 51/2)
+18.05.2010 18.05.2010
