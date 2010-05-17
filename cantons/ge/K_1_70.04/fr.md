@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.04"
 title: "Règlement du conseil du développement durable"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/173136/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31209"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ Tableau historique
 du 25 mars 1998
 (Entrée en vigueur : 2 avril 1998)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 3 de la loi d’application de la loi fédérale sur la protection de l’environnement du 2 octobre 1997;
 vu la loi sur l'action publique en vue d'un développement durable (Agenda 21), du 23 mars 2001, (4)
 arrête :
 Art. 1 Compétences et rattachement
-1 Le conseil du développement durable, institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, est rattaché au département de
-l'économie et de la santé (ci-après : le département) qui agit en concertation avec le département du territoire.(4)
+1 Le conseil du développement durable, institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, est rattaché au département des
+affaires régionales, de l'économie et de la santé(5) (ci-après : département) qui agit en concertation avec le département chargé de l’environnement (5).(4)
 2 Il est une instance consultative, qui exerce des compétences en matière de développement durable et de protection de l’environnement. (1)
 3 En matière de développement durable, le conseil du développement durable (4) est chargé de favoriser la concertation, la motivation et la participation de la société civile dans la
 perspective d’un développement durable. Il exerce notamment les compétences suivantes :
@@ -46,8 +46,8 @@ le bruit, les déchets et les sites contaminés, les substances et organismes da
 Art. 2 Composition
 1 Le conseil du développement durable est composé de 12 à 15 membres désignés par le Conseil d'Etat en raison de leur représentativité, leur compétence et leur engagement en
 matière de développement durable et d'environnement.(4)
-2 Il est présidé de manière alternée par le conseiller d'Etat en charge du département de l'économie et de la santé et par le conseiller d'Etat en charge du département du territoire et
-est composé comme suit :
+2 Il est présidé de manière alternée par le conseiller d'Etat chargé du département des affaires régionales, de l'économie et de la santé (5) et par le conseiller d'Etat chargé de
+l’environnement(5) et est composé comme suit :
 Domaine de l'environnement
 
 a) un représentant en matière d'eau;
@@ -144,6 +144,10 @@ Entrée en vigueur
 28.02.2006
 01.10.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n. : 1/4-5, 2/2n-r, 5/3;
 n.t. : 1/2-3, 2/1, 2/3, 4 (note), 6;
@@ -154,3 +158,4 @@ n.t. : 2/2n-o, 4/2, 6
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n. : 2°cons., 10;
 n.t. : intitulé du règlement, 1/1, 1/3, 1/4, 2/1, 2/2, 2/4, 3/1, 4/1, 5/1, 5/3, 6/1, 6/2, 6/3, 6/4, 7/1b, 7/1c, 7/2b, 7/2c, 8, 9
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2)
