@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 30"
 title: "Loi sur les juridictions pour enfants et adolescents"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/173713/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31268"
 format: "pdf"
 ---
@@ -234,11 +234,11 @@ Art. 44A(6) Révision
 1 Les jugements rendus par le tribunal ou le juge en leur qualité d'autorité d'exécution peuvent faire l'objet d'une demande en révision. (9)
 2 L'article 40, alinéas 2 et 3, s'applique.
 Art. 45(6) Amendes
-Le département des institutions est chargé du recouvrement des amendes.
+Le département de la sécurité, de la police et de l’environnement (10) est chargé du recouvrement des amendes.
 
 Titre III Dispositions générales
-Art. 46 Saisine directe
 
+Art. 46 Saisine directe
 1 Les juridictions compétentes pour les enfants et les adolescents peuvent être saisies par un enfant ou un adolescent ayant commis une infraction, par ses parents, son représentant
 légal ou la personne sous l’autorité de laquelle il est placé, avant même qu’une enquête de police soit ouverte.
 2 Si leurs déclarations et celles de l’auteur de l’infraction sont suffisantes, la juridiction compétente procède elle-même à l’enquête conformément aux dispositions de la présente loi.
@@ -335,6 +335,10 @@ L sur les juridictions pour enfants et adolescents
 01.07.2008
 15.05.2008
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n.t. : 39/4
 2. n.t. : 28/1, 30/3
@@ -347,3 +351,4 @@ n.t. : 1/2 phr. 1, 6/2, 11, chap. II du titre II, section 1 du chap. II du titre
 8. n.t. : 21/c
 9. n. : 38A;
 n.t. : 11, 12, 39/1, 40/1, 41/1, 41/2, 44/1, 44A/1
+10. n.t. : rectification selon 7C/1, B 2 05 (45)
