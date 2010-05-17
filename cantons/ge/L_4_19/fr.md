@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170734/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170735/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
@@ -65,17 +65,17 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l'article 2, alinéa 1, la délivrance des
 autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
 Art. 8 Terres agricoles
-Sauf dérogation accordée par le département du territoire (1) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à
-l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de
-l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département de l’intérieur et de la mobilité (3) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone
+agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture
+respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 Art. 9 Frondaisons
 Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (2) peut demander qu'il soit adapté ou complété par des plantations d'essences
 locales.
 Art. 10 Zones alluviales
-1 La zone alluviale située dans les secteurs Nos 3, 4 et 5 est régie par les dispositions de l'ordonnance sur la protection des zones alluviales d'importance nationale, du 28 octobre
+1 La zone alluviale située dans les secteurs N os 3, 4 et 5 est régie par les dispositions de l'ordonnance sur la protection des zones alluviales d'importance nationale, du 28 octobre
 1992 (Les Gravines OZA 115).
 2 Les terrains contigus à la zone alluviale (zones tampons) peuvent faire l'objet de conventions avec les exploitants afin de fixer un mode d'utilisation complétant celui fixé par l'article 8.
-3 L’espace de divagation situé dans les secteurs Nos 1 et 2 constitue un espace naturel de liberté pour la rivière. Seules peuvent y être érigées les installations dont l'emplacement est
+3 L’espace de divagation situé dans les secteurs N os 1 et 2 constitue un espace naturel de liberté pour la rivière. Seules peuvent y être érigées les installations dont l'emplacement est
 imposé par leur destination et qui assurent la sécurité des personnes face aux effets dommageables de l'eau ou qui servent un autre intérêt public prépondérant.
 Art. 11 Zones dangereuses
 1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet
@@ -86,7 +86,7 @@ Les restrictions du droit de propriété résultant de l'application de la prés
 Art. 13 Recours
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des
 constructions et des technologies de l'information (1) prises en application de la présente loi et de ses dispositions d'exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information. (1) Ont également qualité pour
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information (1). Ont également qualité pour
 recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions
 relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 Art. 14 Oppositions
@@ -118,10 +118,13 @@ Entrée en vigueur
 
 30.05.2006
 11.11.2008
+18.05.2010
 
 30.05.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13)
 2. n.t. : rectification selon 7C/1, B 2 05 (9)
+3. n.t. : rectification selon 7C/1, B 2 05 (8)
