@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "K 1 55.04"
-title: "Règlement de l’institut universitaire de médecine légale"
+title: "Règlement de l’Institut universitaire de médecine légale"
 lang: "fr"
-version: "2008-11-13"
-source: "https://www.lexfind.ch/tolv/172207/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31121"
 format: "pdf"
 ---
 
-Règlement de l’institut universitaire de médecine
+Règlement de l’Institut universitaire de médecine
 légale
 (RIUML)
 
@@ -19,12 +19,12 @@ Tableau historique
 du 18 juillet 1984
 (Entrée en vigueur : 3 septembre 1984)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Organisation et statut
 Art. 1 Buts
-L’institut universitaire de médecine légale (ci-après : l’institut) est chargé de :
+L’Institut universitaire de médecine légale (ci-après : l’institut) est chargé de :
 a) procéder à des interventions et expertises médico-légales;
 b) prodiguer les soins médicaux aux personnes détenues;
 c) assurer l’enseignement et la recherche universitaires en médecine légale.
@@ -38,8 +38,8 @@ c) un centre de sociothérapie « La Pâquerette » situé à la prison de Champ
 d) une subdivision universitaire dans le cadre de la faculté de médecine;
 e) une unité administrative.
 Art. 4 Direction
-1 Le directeur de l’institut doit avoir le titre de professeur ordinaire à la faculté de médecine. Il est nommé par le Conseil d’Etat, sur proposition conjointe du département et de
-l’université.
+1 Le directeur de l’institut doit avoir le titre de professeur ordinaire à la faculté de médecine. Il est nommé par le Conseil d’Etat, sur proposition conjointe du département de la sécurité,
+de la police et de l’environnement (9) et de l’Université de Genève.
 2 Il est rémunéré, par analogie, conformément aux normes du règlement sur les traitements du corps enseignant universitaire, du 10 mars 1986. (1)
 Art. 5 (5)
 
@@ -62,18 +62,18 @@ Art. 8 Vérification des décès
 1 Les médecins de l’institut procèdent à la vérification des décès.
 2 Les corps des personnes décédées de mort violente ou dans des conditions suspectes sont transférés à l’institut. Un cadavre n’est admis que sur réquisition signée par un officier de
 police et doit être accompagné de tous les objets et documents utiles à la mission du médecin légiste.
-3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département des institutions (6) s’assure préalablement des raisons de la demande et, le cas échéant, des
-relations de ces derniers avec le défunt.
+3 Si un cadavre est réclamé par un parent, un ami ou une connaissance, le département de la sécurité, de la police et de l’environnement (9) s’assure préalablement des raisons de la
+demande et, le cas échéant, des relations de ces derniers avec le défunt.
 4 Le certificat de décès et le certificat en vue d’incinération ou de transport sont délivrés conformément à la loi sur les cimetières, du 20 septembre 1876, et à son règlement
 d’application.
 Art. 9 Régime de la morgue
 1 Aucune dépouille mortelle ne peut être emportée de l’institut, si ce n’est pour être inhumée, incinérée ou transportée dans les locaux de la faculté de médecine.
 2 Les cadavres déposés à l’institut et non réclamés sont, dans un délai de 5 jours après les constatations légales, mis à la disposition de la faculté de médecine, moyennant
-l’autorisation du département des institutions.(6)
+l’autorisation du département de la sécurité, de la police et de l’environnement(9).
 3 Sont conservés à l’institut les cadavres qui ne sont ni inhumés dans une commune du canton dans les délais légaux, ni déposés dans une chambre mortuaire, et dont la sépulture est
 retardée.
 Art. 10 Contrôle
-La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département des institutions. (6)
+La procédure de vérification des décès et le régime de la morgue sont placés sous la surveillance du département de la sécurité, de la police et de l’environnement (9).
 
 Chapitre III(3) Division de médecine pénitentiaire
 Art. 11(3) Composition
@@ -86,7 +86,7 @@ e) la consultation psychiatrique destinée aux adolescents ou jeunes adultes pla
 f) des consultations psychiatriques et sociothérapeutiques à l’institut.
 Art. 12 Règles applicables et contrôle
 L’activité de l’institut en rapport avec les personnes détenues s’exerce conformément aux dispositions applicables aux établissements concernés, sous la surveillance du département
-des institutions.(6)
+de la sécurité, de la police et de l’environnement (9).
 
 Chapitre IV Honoraires et émoluments
 Art. 13(8) Travaux pour les cantons romands et du Tessin
@@ -131,7 +131,9 @@ Pts TM / F
 
 673.00 pts
 
-9° Autopsie médico-légale complexe, temps supplémentaire au-delà de 120 minutes (selon TARMED 37.0010 PM et 37.0110 PT) par quart d'heure
+9° Autopsie médico-légale complexe, temps supplémentaire au-delà de 120 minutes
+(selon TARMED 37.0010 PM et 37.0110 PT)
+par quart d'heure
 
 84.13 pts
 
@@ -140,7 +142,8 @@ matière pénale, du 27 novembre 1972, tarif horaire
 
 213.12 pts
 
-11° Indemnités de déplacement du médecin pour autopsie, y compris frais de transport (selon TARMED 37.0070 PM + PT), par 5 minutes effectives
+11° Indemnités de déplacement du médecin pour autopsie, y compris frais de transport (selon TARMED 37.0070 PM + PT),
+par 5 minutes effectives
 
 17.76 pts
 
@@ -153,11 +156,13 @@ effectives
 
 55.00 pts
 
-14° Radiographie pour diagnostic médico-légal, par position
+14° Radiographie pour diagnostic médico-légal,
+par position
 
 55.00 pts
 
-15° Radiographie pour diagnostic médico-légal, cas complexe (cadavre putréfié par exemple), par position
+15° Radiographie pour diagnostic médico-légal, cas complexe (cadavre putréfié par exemple),
+par position
 
 110.00 pts
 
@@ -169,8 +174,8 @@ effectives
 
 60.00 pts
 
-18° Histopathologie, biopsies, prestation non médicale : réception de tissus, confection d’un bloc de paraffine et d'une coupe HE, par bloc (selon TARMED
-37.0410 PT
+18° Histopathologie, biopsies, prestation non médicale : réception de tissus, confection d’un bloc de paraffine et d'une coupe HE, par bloc
+(selon TARMED 37.0410 PT
 
 38.04 pts
 
@@ -179,7 +184,8 @@ effectives
 21.13 pts
 
 20° Histopathologie et cytopathologie, prestation non médicale : histochimie ou cytochimie, immunologique ou enzymologique, par bloc ou envoi
-cytologique, jusqu’à 5 anticorps (selon TARMED 37.0470 PT)
+cytologique, jusqu’à 5 anticorps
+(selon TARMED 37.0470 PT)
 
 95.09 pts
 
@@ -196,15 +202,18 @@ cytologique, jusqu’à 5 anticorps (selon TARMED 37.0470 PT)
 
 39.07 pts
 
-24° Examen clinique d'une personne – consultation à l'institut (TARMED 00.0010, 20, 30), premières 60 minutes
+24° Examen clinique d'une personne – consultation à l'institut (TARMED 00.0010, 20, 30),
+premières 60 minutes
 
 204.24 pts
 
-25° Examen clinique d'une personne - consultation à l'institut (TARMED 00.0010, 20, 30), premières 15 minutes
+25° Examen clinique d'une personne - consultation à l'institut (TARMED 00.0010, 20, 30),
+premières 15 minutes
 
 44.4 pts
 
-26° Examen clinique d'une personne - consultation à l'institut (TARMED 00.0020), supplément par 15 minutes
+26° Examen clinique d'une personne - consultation à l'institut (TARMED 00.0020),
+supplément par 15 minutes
 
 53.28 pts
 
@@ -220,11 +229,13 @@ cytologique, jusqu’à 5 anticorps (selon TARMED 37.0470 PT)
 
 53.28 pts
 
-30° Rapport sur l'état de santé d'une personne, non compris visite ou consultation, (TARMED 00.2285), 11 à 35 lignes
+30° Rapport sur l'état de santé d'une personne, non compris visite ou consultation,
+(TARMED 00.2285), 11 à 35 lignes
 
 39.07 pts
 
-31° Rapport sur l'état de santé d'une personne, non compris visite ou consultation, (TARMED 00.2285; 00.2295), > 35 lignes
+31° Rapport sur l'état de santé d'une personne, non compris visite ou consultation,
+(TARMED 00.2285; 00.2295), > 35 lignes
 
 71.04 pts
 
@@ -232,11 +243,13 @@ cytologique, jusqu’à 5 anticorps (selon TARMED 37.0470 PT)
 
 213.12 pts
 
-33° Rapport médical sur la consommation de produits pouvant altérer le comportement (TARMED 00.2285; 00.2295)
+33° Rapport médical sur la consommation de produits pouvant altérer le comportement
+(TARMED 00.2285; 00.2295)
 
 71.04 pts
 
-34° Prélèvement sur un cadavre pour le dosage de l'alcool, médicaments, stupéfiants (TARMED 24.0030)
+34° Prélèvement sur un cadavre pour le dosage de l'alcool, médicaments, stupéfiants
+(TARMED 24.0030)
 
 91.17 pts
 
@@ -281,7 +294,8 @@ cytologique, jusqu’à 5 anticorps (selon TARMED 37.0470 PT)
 
 350.00 pts
 
-45° Location chambre froide : de 11 jours à 30 jours, par jour
+45° Location chambre froide : de 11 jours à 30 jours,
+par jour
 
 20 F
 
@@ -473,19 +487,23 @@ Pts LA
 
 222.00 pts
 
-20° Profil Powerplex 16 pour filiation / forfait 2-3 personnes
+20° Profil Powerplex 16 pour filiation /
+forfait 2-3 personnes
 
 1 000.00 pts
 
-21° Profil Powerplex 16 pour filiation / personne supplémentaire
+21° Profil Powerplex 16 pour filiation /
+personne supplémentaire
 
 333.00 pts
 
-22° Profil Powerplex 16 pour identification / 2 personnes
+22° Profil Powerplex 16 pour identification /
+2 personnes
 
 667.00 pts
 
-23° Profil Powerplex 16 pour identification / personne supplémentaire
+23° Profil Powerplex 16 pour identification /
+personne supplémentaire
 
 333.00 pts
 
@@ -493,15 +511,18 @@ Pts LA
 
 333.00 pts
 
-25° Autres analyses sur demande (animales ou végétales par exemple) selon prestations et accord préalable des parties
-26° Prestations demandées le soir et la nuit (de 17 h à 8 h), les samedis, dimanches et jours fériés (selon entente préalable en fonction de la disponibilité
-du personnel) : majoration de 50% de la valeur de point en vigueur
+25° Autres analyses sur demande (animales ou végétales par exemple)
+selon prestations et accord préalable des parties
+26° Prestations demandées le soir et la nuit (de 17 h à 8 h), les samedis, dimanches et jours fériés
+(selon entente préalable en fonction de la disponibilité du personnel) : majoration de 50% de la valeur de point en vigueur
 Pts TM
-27° Expertise sur dossier et rapport complet, tarif horaire
+27° Expertise sur dossier et rapport complet,
+tarif horaire
 
 213.12 pts
 
-28° Rapport d'expertise et calcul de probabilité, tarif horaire
+28° Rapport d'expertise et calcul de probabilité,
+tarif horaire
 
 213.12 pts
 
@@ -511,23 +532,32 @@ d) Médecine et psychologie du trafic
 
 Pts TM / F
 
-1° Expertise catégorie B + Examen médical Classe 2 (TARMED 00.2390; 00.2330)
+1° Expertise catégorie B +
+Examen médical Classe 2
+(TARMED 00.2390; 00.2330)
 
 1 055.15 pts
 
-2° Expertise catégorie B + Examen médical Classe 3 (TARMED 00.2390; 00.2340)
+2° Expertise catégorie B +
+Examen médical Classe 3
+(TARMED 00.2390; 00.2340)
+
+1 187.00 pts
 
 3° Expertise autre
 
-1 187.00 pts
 selon décision du directeur de
 l'institut
 
-4° Expertise catégorie A + Examen médical Classe 2 (TARMED 00.2310; 00.2330)
+4° Expertise catégorie A +
+Examen médical Classe 2
+(TARMED 00.2310; 00.2330)
 
 527.58 pts
 
-5° Expertise catégorie A + Examen médical Classe 3 (TARMED 00.2310; 00.2340)
+5° Expertise catégorie A +
+Examen médical Classe 3
+(TARMED 00.2310; 00.2340)
 
 659.48 pts
 
@@ -592,23 +622,20 @@ Pts TM / F
 2° Expertise civile :
 – Expertise catégorie C, (TARMED 00.2400 PM 750.12, PT 393.29), 240 minutes
 – Examen lors d'une expertise Classe 2, (TARMED 00.2330 PM 165.47 pts PT 98.32 pts, tarif horaire
-
-1 143.41 pts
-263.79 pts
-
 – Expertise crédibilité courte
-
-1 300 F
-
 3° Expertise de famille :
 – Expertise catégorie E, (TARMED 00.2420),
 selon accord avec le mandant
+
+1 143.41 pts
+263.79 pts
+1 300 F
+
 2 S'agissant de la psychiatrie légale, en raison de circonstances particulières, notamment de la complexité et de l’ampleur des travaux, les maximums indiqués ci-dessus, peuvent, à
 titre exceptionnel, être dépassés. De tels dépassements doivent être signalés préalablement à l’autorité qui demande l’expertise.
 Travaux pour des particuliers, des entreprises ou d’autres autorités
 
 3 Les expertises, examens et travaux effectués à la demande d’autres cantons que les cantons romands et le Tessin sont soumis aux tarifs appropriés mentionnés à l'alinéa 1,
-
 augmentés de 30%.
 Art. 14(8)
 
@@ -651,12 +678,14 @@ Entrée en vigueur
 28.02.2006
 26.07.2006
 05.11.2008
+18.05.2010
 
 01.01.1994
 01.01.1999
 28.02.2006
 03.08.2006
 13.11.2008
+18.05.2010
 
 Modifications et commentaire :
 a. ad 5/1 : (entrée en vigueur différée)
@@ -671,3 +700,4 @@ a. : 11A
 6. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 10, 12)
 7. n.t. : 13
 8. n.t. : 13; a. : 14
+9. n.t. : rectification selon 7C/1, B 2 05 (4/1, 8/3, 9/2, 10, 12)
