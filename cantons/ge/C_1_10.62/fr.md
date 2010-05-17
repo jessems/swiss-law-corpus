@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.62"
 title: "Règlement de l’école des arts décoratifs"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/170764/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ du 22 octobre 1997
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi fédérale sur les Hautes écoles spécialisées, du 6 octobre 1995;
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale); (5)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (5)
 vu l’ordonnance fédérale relative à la création et la gestion des Hautes écoles spécialisées, du 11 septembre 1996;
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
 vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 45 et 161;
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
+vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (2)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
 arrête :
@@ -70,7 +70,8 @@ L’école des arts décoratifs comprend deux divisions dont chacune dispose de 
 2° l’école d’arts appliqués comportant les formations, en école et en entreprise, énumérées à l’article 9 du présent règlement.
 Art. 11 Direction
 1 L’école des arts décoratifs est dirigée par un directeur.
-2 Le directeur propose au département de l’instruction publique (ci-après : département) les autres membres de la direction avec lesquels il forme le conseil de direction.
+2 Le directeur propose au département de l’instruction publique, de la culture et du sport (6) (ci-après : département) les autres membres de la direction avec lesquels il forme le conseil
+de direction.
 3 Il est responsable de la direction pédagogique, scientifique et administrative ainsi que de la gestion humaine et matérielle de son école, sous réserve des compétences des organes
 de la HES-SO.
 4 Il met en œuvre, dans son école, les missions spécifiques de l’enseignement professionnel supérieur dans les domaines de la recherche appliquée et de transferts de technologies.
@@ -97,8 +98,8 @@ c) le conseil de classe comprenant l’ensemble des maîtres enseignant dans une
 d) les conférences partielles, par niveau, par branche ou discipline;
 e) les conférences de métier comprenant tous les maîtres enseignant aux élèves d’un même métier, coordonnent les programmes des diverses disciplines, informent les maîtres
 sur l’évolution du métier et suivent l’évolution de la technique. Présidée par un membre de la direction, chaque conférence de métier se réunit au moins en début et en fin d’année
-scolaire;
 
+scolaire;
 f) les groupes d’études mandatés par la direction.
 Art. 19 Ecole d’arts appliqués – Coordination externe
 Pour l’école d’arts appliqués la coordination externe est assurée par la direction en liaison avec les milieux professionnels en général par une commission consultative instaurée
@@ -237,10 +238,10 @@ Chapitre XII Voies de droit
 Art. 40(4)
 Art. 41(1)
 Art. 42 Ecole d’arts appliqués – Recours au chef du département
-1 L’échec au certificat fédéral de capacité ainsi que l’échec au certificat de maturité professionnelle peuvent faire l’objet d’un recours auprès du conseiller ou de la conseillère d’Etat en
-charge du département dans les limites de l’article 43 du présent règlement.
+1 L’échec au certificat fédéral de capacité ainsi que l’échec au certificat de maturité professionnelle peuvent faire l’objet d’un recours auprès de la conseillère ou du conseiller d’Etat
+chargé du département dans les limites de l’article 43 du présent règlement.
 2 Le délai de recours est de 30 jours dès la communication de la décision attaquée.
-3 La décision du conseiller ou de la conseillère d’Etat en charge du département peut faire l’objet d’un recours au Tribunal administratif dans les 30 jours dès sa communication dans les
+3 La décision de la conseillère ou du conseiller d’Etat chargé du département peut faire l’objet d’un recours au Tribunal administratif dans les 30 jours dès sa communication dans les
 limites de l’article 43 du présent règlement.
 Recours hiérarchique
 
@@ -287,12 +288,14 @@ Entrée en vigueur
 23.03.2005
 02.11.2005
 17.03.2008
+18.05.2010
 
 25.05.2000
 26.06.2003
 02.04.2005
 15.10.2005
 01.04.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 40; a. : 41
@@ -300,3 +303,4 @@ Modifications :
 3. n.t. : 22/1
 4. a. : chap. II, 3-8, 12/2, 14-17, 39/3, 40
 5. n.t. : 2°cons., 6°cons.
+6. n.t. : rectification selon 7C/1, B 2 05 (11/2)
