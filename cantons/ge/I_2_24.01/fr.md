@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "I 2 24.01"
-title: "Règlement d'exécution de la loi sur la vente à l'emporter des boissons alcooliques"
+title: "Règlement d’exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/177196/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177197/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
 
-Règlement d'exécution de la loi sur la vente à
+Règlement d’exécution de la loi sur la vente à
 l'emporter des boissons alcooliques
 (RVEBA)
 
@@ -19,12 +19,12 @@ Tableau historique
 du 26 janvier 2005
 (Entrée en vigueur : 1 er février 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 17 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004 (ci-après la loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l'article 17 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004 (ci-après : la loi),
 arrête :
 Art. 1 (3) Département compétent
-Le département de l'économie et de la santé, soit pour lui le service du commerce (ci-après : le service), est chargé de l'application des dispositions concernant la vente à l'emporter de
-boissons alcooliques.
+Le département des affaires régionales, de l'économie et de la santé (5), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions concernant
+la vente à l'emporter de boissons alcooliques.
 Art. 2 Requête
 1 Celui qui requiert une autorisation de vente à l'emporter de boissons alcooliques au sens de l'article 5 de la loi doit déposer, au moins deux mois à l'avance, une requête en bonne et
 due forme au moyen de la formule adéquate édictée par le service.(3)
@@ -76,14 +76,17 @@ Entrée en vigueur
 22.11.2006
 17.10.2007
 10.12.2007
+18.05.2010
 
 30.05.2006
 01.12.2006
 01.12.2007
 01.01.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : 1, 2/1, 3, 4/1, 5
 3. n.t. : 1, 2/1, 3, 4/1, 5
 4. n.t. : 3/d
+5. n.t. : rectification selon 7C/1, B 2 05 (1)
