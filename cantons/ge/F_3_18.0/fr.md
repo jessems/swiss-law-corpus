@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 18.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer au concordat instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2008-12-15"
-source: "https://www.lexfind.ch/tolv/179593/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31838"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Art. 1 Adhésion
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat instituant des mesures contre la violence lors de manifestations sportives, adopté
 par la conférence des directrices et directeurs des départements cantonaux de justice et police le 15 novembre 2007.
 Art. 2 Exécution
-Le département des institutions est chargé des relations avec les cantons concordataires.
+Le département de la sécurité, de la police et de l’environnement (1) est chargé des relations avec les cantons concordataires.
 Art. 3 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -43,6 +43,11 @@ manifestations sportives
 
 10.10.2008
 
-Modification : néant
-
 15.12.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
