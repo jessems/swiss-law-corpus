@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "C 1 32.0"
-title: "Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal universitaire"
+title: "Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal universitaire"
 lang: "fr"
-version: "1998-04-25"
-source: "https://www.lexfind.ch/tolv/177761/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31639"
 format: "pdf"
 ---
 
-Loi autorisant le Conseil d'Etat à adhérer à
-l'accord intercantonal universitaire
+Loi autorisant le Conseil d’Etat à adhérer à
+l’accord intercantonal universitaire
 (L-AIU)
 
 C 1 32.0
@@ -20,18 +20,18 @@ du 20 février 1998
 (Entrée en vigueur : 25 avril 1998)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
+vu l’article 99 de la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
 Art. 1 Adhésion
-Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l'accord intercantonal universitaire, du 20 février 1997, adopté par la conférence des
-directeurs cantonaux de l'instruction publique, le 20 février 1997, dont le texte est annexé à la présente loi.
+Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, à l’accord intercantonal universitaire, du 20 février 1997, adopté par la conférence des
+directeurs cantonaux de l’instruction publique, le 20 février 1997, dont le texte est annexé à la présente loi.
 Art. 2 Exécution et autorisation
-1 Le Conseil d'Etat ainsi que le département de l'instruction publique dans l'exercice des compétences que lui confèrent les lois et règlements sur l'université sont chargés de l'exécution
-de l'accord.
-2 Le Conseil d'Etat est autorisé à transmettre aux cantons signataires de l'accord les listes nominatives des étudiants immatriculés à l'université de Genève, conformément à l'article 9,
-alinéa 4, de l'accord.
+1 Le Conseil d’Etat ainsi que le département de l’instruction publique, de la culture et du sport (1) dans l’exercice des compétences que lui confèrent les lois et règlements sur l’université
+sont chargés de l’exécution de l’accord.
+2 Le Conseil d’Etat est autorisé à transmettre aux cantons signataires de l’accord les listes nominatives des étudiants immatriculés à l’université de Genève, conformément à l’article 9,
+alinéa 4, de l’accord.
 Art. 3 Prochaine révision
-Le Conseil d'Etat, pour la prochaine échéance de l'accord intercantonal universitaire, ou à l'occasion d'une évaluation nouvelle des coûts, prévoit un réalignement des montants
+Le Conseil d’Etat, pour la prochaine échéance de l’accord intercantonal universitaire, ou à l’occasion d’une évaluation nouvelle des coûts, prévoit un réalignement des montants
 forfaitaires plus adéquats financièrement au coûts réels des études.
 
 RSG
@@ -42,10 +42,17 @@ C 1 32.0
 
 L autorisant le Conseil d’Etat à adhérer à l’accord intercantonal universitaire
 
-Modification : néant
-
 Date d'adoption
-20.02.1998
 
 Entrée en vigueur
+
+20.02.1998
+
 25.04.1998
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2/1)
