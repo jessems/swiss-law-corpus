@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2009-04-02"
-source: "https://www.lexfind.ch/tolv/178724/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi),
 arrête :
 
@@ -59,8 +59,8 @@ Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, de préparateur en pharmacie, d’opticien, d’assistant-pharmacien et de droguiste;
 b) au médecin cantonal pour les autres professions de la santé.
-2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département de l’économie et de la santé (ci-après : département) délivre l’autorisation de pratiquer, sous la forme
-d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
+2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département des affaires régionales, de l’économie et de la santé (5) (ci-après : département) délivre l’autorisation de
+pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
 Art. 3 Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
 a) l’ensemble des documents selon l’article 75 de la loi, alinéa 1, lettres a et b; (4)
@@ -626,7 +626,7 @@ département une demande d'autorisation dans un délai de 6 mois dès l'entrée 
 d'une compétence professionnelle suffisantes. Au besoin, elles pourront bénéficier d'un délai pour s'adapter aux nouvelles exigences et conditions légales, notamment pour compléter
 leur formation.
 2 Les opticiens du groupe b qui ont été autorisés par le Conseil d'Etat à procéder à l'examen subjectif de la vue avant le 1 er janvier 1984 demeurent au bénéfice de ce droit. (3)
-3 Les personnes porteuses des titres de pédicure ou de pédicure-podologue peuvent en faire usage durant une période transitoire de dix ans à compter de l'entrée en vigueur du
+3 Les personnes porteuses des titres de pédicure ou de pédicure-podologue peuvent en faire usage durant une période transitoire de 10 ans à compter de l'entrée en vigueur du
 présent règlement.(3)
 
 RSG
@@ -652,8 +652,11 @@ n.t. : 1/a
 n.t. : 1/a, 1/b, 3/1a, 5/1, titre II, 18, chap. II du titre II, 20, 21/1, 22, 26/1, 29/2, 31/1, 31/3, 35, 39/3, chap. VIII du titre III, 40, 41, 45, 49/1, 50, 52/1, 52/2 phr. 1, 52/2d, 52/2g,
 52/2h, 52/2j, 52/2k, 52/2l, 53, 56, 59, 63, 64, 66/1, 66/4, 70/1, 73/1, 74/1, 75/1, 80/1, 83/1;
 a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
+5. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
 29.09.2008 01.01.2009
 25.03.2009 02.04.2009
+
+18.05.2010 18.05.2010
