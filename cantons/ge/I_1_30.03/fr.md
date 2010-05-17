@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 30.03"
 title: "Règlement concernant l'indication des prix"
 lang: "fr"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/176564/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31522"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 26 novembre 1986
 (Entrée en vigueur : 4 décembre 1986)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale contre la concurrence déloyale, du 19 décembre 1986; (4)
-vu l'ordonnance fédérale sur l'indication des prix, du 11 décembre 1978, (4)
+vu l'ordonnance sur l'indication des prix, du 11 décembre 1978, (4)
 arrête :
 Art. 1 (4) Autorité cantonale
-1 Le département de l'économie et de la santé est l'autorité compétente pour l'exécution des tâches dévolues au canton par les dispositions fédérales sur l'indication des prix
-mentionnées à l'article 2.
-2 Il délègue cette compétence au service du commerce (ci-après : le service).
+1 Le département des affaires régionales, de l'économie et de la santé (5) est l'autorité compétente pour l'exécution des tâches dévolues au canton par les dispositions fédérales sur
+l'indication des prix mentionnées à l'article 2.
+2 Il délègue cette compétence au service du commerce (ci-après : service).
 Art. 2 (4) Compétences
 Le service est l'autorité compétente pour l'application de :
 a) la loi fédérale contre la concurrence déloyale, du 19 décembre 1986;
@@ -35,10 +35,10 @@ Art. 3 (4)
 Art. 4 (4) Recherches et enquêtes préliminaires
 Le service est chargé de rechercher les infractions et de procéder aux enquêtes préliminaires.
 Art. 5 (4) Poursuite pénale
-Si la prévention est établie, le service prononce l'amende.
+Si la prévention est établie, le service prononce l’amende.
 Art. 6 (2)
 Art. 7 Clause abrogatoire
-Le règlement concernant le contrôle des prix des marchandises à prix protégés, la surveillance des prix, ainsi que l'affichage des prix de détail, du 4 juillet 1973, est abrogé.
+Le règlement concernant le contrôle des prix des marchandises à prix protégés, la surveillance des prix, ainsi que l’affichage des prix de détail, du 4 juillet 1973, est abrogé.
 
 RSG
 
@@ -68,6 +68,10 @@ Entrée en vigueur
 28.02.2006
 01.12.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n. : 4°cons., 2/d;
 n.t. : intitulé du règlement, 1/1, 2/c, 6
@@ -76,3 +80,4 @@ n.t. : intitulé du règlement, 1/1, 2/c, 6
 4. n. : 1°cons., 2°cons.;
 n.t. : intitulé du règlement, 1, 2, 4, 5;
 a. : 3
+5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
