@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2008-05-15"
-source: "https://www.lexfind.ch/tolv/171688/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171689/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
@@ -74,13 +74,13 @@ contrôle du stationnement des véhicules sur la voie publique, en particulier d
 2 La convention précise la couverture financière des prestations fournies par la fondation.
 Art. 12 Organisation
 Les organes de la fondation sont :
-a) le Conseil de fondation;
+a) le conseil de fondation;
 b) l’organe de contrôle.
 Art. 13 Conseil de fondation
-La fondation est gérée par un Conseil de fondation formé de :
-a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département du territoire, (2) désignés par le Conseil d’Etat;
+La fondation est gérée par un conseil de fondation formé de :
+a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département de l’intérieur et de la mobilité (5), désignés par le Conseil d’Etat;
 b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
-c) 1 représentant de l’association des communes genevoises, désigné par celle-ci;
+c) 1 représentant de l’Association des communes genevoises, désigné par celle-ci;
 d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
 e) 3 membres désignés par le Conseil d’Etat en raison de leurs connaissances techniques spéciales ou d’une expérience reconnue en la matière.
 Art. 13A(1) Présidence et vice-présidence
@@ -90,23 +90,23 @@ le reconduire deux fois.
 Art. 13B(1) Magistrat délégué
 Le conseiller d’Etat délégué, membre du conseil de fondation, est chargé de faire rapport aux autorités cantonales sur la gestion de la Fondation des parkings.
 Art. 14 Durée du mandat
-1 Quel que soit leur mode de nomination les membres du Conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la
-première séance du nouveau Conseil de fondation, convoqué par le Conseil d’Etat.
+1 Quel que soit leur mode de nomination les membres du conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la
+première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat.
 2 Le mandat de conseiller d’Etat et celui de conseiller administratif délégués prennent fin à l’expiration de leur charge publique.
 
 3 La limite d’âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette disposition ne s’applique pas au mandat de conseiller
 d’Etat et de conseiller administratif délégués.
-4 En cas de décès, de démission ou d’exclusion d’un membre du Conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du
+4 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du
 conseil.
 Art. 15 Indemnités
 Le Conseil d’Etat fixe le montant des jetons de présence et indemnités éventuelles versées aux membres du conseil.
 Art. 16 Incompatibilité
-Les membres du Conseil de fondation, quel que soit leur mode de désignation, ne doivent ni directement ni indirectement être fournisseurs de la fondation ou chargés de travaux pour
+Les membres du conseil de fondation, quel que soit leur mode de désignation, ne doivent ni directement ni indirectement être fournisseurs de la fondation ou chargés de travaux pour
 son compte.
 Art. 17 Organe de contrôle
-1 Sous réserve de la compétence de l’inspection cantonale des finances et de l’accord du Conseil d’Etat, le Conseil de fondation confie chaque année le contrôle des comptes à une
+1 Sous réserve de la compétence de l’inspection cantonale des finances et de l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une
 société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation.
-2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au Conseil de fondation. Il est tenu d’assister à la réunion du Conseil de fondation au cours de laquelle son
+2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son
 rapport est examiné.
 Art. 18 Comptabilité
 1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
@@ -116,7 +116,7 @@ l’Etat.(4)
 Art. 19(4) Surveillance
 1 La fondation est placée sous la surveillance du Conseil d’Etat.
 2 Les budgets d’exploitation et de construction sont soumis chaque année à son approbation.
-3 Le Conseil de fondation remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
+3 Le conseil de fondation remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
 a) le bilan;
 b) les comptes de clôture;
 c) le rapport de gestion;
@@ -126,14 +126,14 @@ Le Conseil d’Etat soumet à l’approbation du Grand Conseil, chaque année, a
 précédente.
 Art. 21 Personnel
 1 Les employés sont liés à la fondation par un rapport de droit public.
-2 Le Conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel.
+2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel.
 3 En cas de litige concernant les relations de travail, l’organe de recours est le Tribunal administratif.
 4 Le personnel de la fondation est affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève
 (CIA).
 Art. 22 Approbation des statuts
 Les statuts de la fondation sont annexés à la présente loi. Toute modification de ces statuts est soumise à l’approbation du Grand Conseil.
 Art. 23 Dissolution
-1 La dissolution de la fondation intervient si les circonstances l’exigent, sur proposition du Conseil d’Etat ou du Conseil de fondation.
+1 La dissolution de la fondation intervient si les circonstances l’exigent, sur proposition du Conseil d’Etat ou du conseil de fondation.
 2 Toute proposition de dissolution doit être ratifiée par le Grand Conseil.
 Art. 24 Liquidation
 1 La liquidation est opérée par le Conseil d’Etat.
@@ -166,10 +166,12 @@ Entrée en vigueur
 28.02.2006
 16.03.2006
 14.03.2008
+18.05.2010
 
 28.02.2006
 16.05.2006
 15.05.2008
+18.05.2010
 
 Modifications :
 1. n. : 13A-13B;
@@ -178,3 +180,4 @@ a. : 13/2
 2. n.t. : rectification selon 7C/1, B 2 05 (13)
 3. n.t. : 20
 4. n.t. : 19;a. : 18/2 (d. : 18/3-4 >> 18/2-3)
+5. n.t. : rectification selon 7C/1, B 2 05 (13/a)
