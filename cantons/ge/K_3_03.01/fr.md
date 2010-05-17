@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 03.01"
 title: "Règlement concernant la constitution et le fonctionnement de la commission de surveillance des professions de la santé et des droits des patients"
 lang: "fr"
-version: "2006-09-21"
-source: "https://www.lexfind.ch/tolv/178671/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31729"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006 (ci-après : la loi);
-vu la loi sur la santé, du 7 avril 2006 (ci-après : loi sur la santé);
+vu la loi sur la santé, du 7 avril 2006 (ci-après : la loi sur la santé);
 vu la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006,
 arrête :
 
@@ -33,7 +33,7 @@ Art. 1 Constitution de la commission de surveillance
 2 Un médecin spécialiste en médecine générale ou interne, un médecin spécialiste en psychiatrie, le médecin spécialiste en pharmaco-toxicologie ainsi qu’un infirmier, cités à l’article 3
 de la loi, sont nécessairement choisis au sein des établissements médicaux publics.
 3 Tous les membres siègent dès l’adoption d’un arrêté du Conseil d’Etat relatif à la composition de la commission de surveillance, à l’exception des membres désignés à l’article 3,
-alinéas 3 et 6 de la loi qui siègent dès leur nomination à leur fonction respective.
+alinéas 3 et 6, de la loi qui siègent dès leur nomination à leur fonction respective.
 Art. 2 Eligibilité des membres
 1 Les médecins choisis au sein des établissements médicaux publics peuvent être des médecins-chefs de service, des médecins-adjoints ou des chefs de clinique, titulaires d’un titre
 FMH.
@@ -43,10 +43,10 @@ Art. 3 Secret de fonction
 dont ils ont connaissance dans l’exercice de leur mandat dans la mesure où la loi sur l’information du public et l’accès aux documents, du 5 octobre 2001, ne leur permet pas de les
 communiquer à autrui, ainsi que pour les objets relevant de l’activité de la commission de surveillance pour lesquels le secret est expressément prescrit ou décidé.
 2 L’obligation de garder le secret subsiste après la cessation des fonctions.
-3 La levée totale ou partielle du secret de fonction relève de la compétence du Conseil d’Etat, soit pour lui le conseiller d’Etat en charge du département de l’économie et de la santé
-(ci-après : le département).
+3 La levée totale ou partielle du secret de fonction relève de la compétence du Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département des affaires régionales, de
+l’économie et de la santé(2).
 Art. 4 Durée du mandat
-Les membres et leurs suppléants sont nommés pour une période de quatre ans, renouvelable une fois au maximum.
+Les membres et leurs suppléants sont nommés pour une période de 4 ans, renouvelable une fois au maximum.
 Art. 5 Récusation
 1 Les dispositions de l’article 15 de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables en matière de récusation.
 2 Lorsque le membre titulaire et le suppléant ont été récusés, il est fait appel à un représentant de la branche concernée, sur proposition de son association.
@@ -75,8 +75,8 @@ c) disposer d’une bonne expérience professionnelle;
 d) avoir des connaissances suffisantes en matière médicale et juridique;
 e) disposer de qualification et d’aptitude particulières en matière de médiation;
 f) n’être l’objet d’aucune inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
-5 Le Conseil d'Etat transmet pour avis la demande d'inscription à la commission de préavis (ci-après : la commission) instituée par l'article 161G de la loi sur l'organisation
-judiciaire, du 22 novembre 1941, laquelle vérifie que le médiateur remplit les conditions de l’article 9, alinéa 4 du présent règlement.
+5 Le Conseil d'Etat transmet pour avis la demande d'inscription à la commission de préavis (ci-après : la commission) instituée par l'article 161G de la loi sur l'organisation judiciaire, du
+22 novembre 1941, laquelle vérifie que le médiateur remplit les conditions de l’article 9, alinéa 4 du présent règlement.
 6 Le médiateur prête devant le Conseil d'Etat le serment prévu aux articles 158 et 161C de la loi sur l'organisation judiciaire.
 Art. 10 Indépendance et impartialité
 1 Le médiateur exerce ses fonctions en toute indépendance et impartialité sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à une
@@ -184,8 +184,11 @@ la santé et des droits des patients
 01.09.2006
 
 13.09.2006
+18.05.2010
 
 21.09.2006
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 16/1
+2. n.t. : rectification selon 7C/1, B 2 05 (3/3)
