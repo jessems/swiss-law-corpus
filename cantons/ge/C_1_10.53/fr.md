@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.53"
 title: "Règlement du centre d’enseignement professionnel technique et artisanal"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/172231/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31124"
 format: "pdf"
 ---
@@ -20,12 +20,12 @@ du 18 août 1997
 (Entrée en vigueur : 25 août 1997)
 
 Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale); (4)
+vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : la loi fédérale); (4)
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 2003; (4)
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
 vu l’ordonnance concernant les conditions minimales de reconnaissance des écoles techniques, du 25 novembre 1982;
 vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 44 à 49 et 74 à 74C;
-vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi sur la formation professionnelle), et son règlement d'application, du 17 mars 2008; (4)
+vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle), et son règlement d'application, du 17 mars 2008; (4)
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998; (1)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
 arrête :
@@ -143,7 +143,7 @@ Art. 13 Formation en école
 être admis dans certains métiers.
 2 Un test d'entrée est organisé dans le cas où le nombre des candidates et candidats dépasse celui des places disponibles. Demeurent réservées les directives internes établies par les
 directions générales du cycle d'orientation et de l'enseignement postobligatoire, approuvées par le conseiller ou la conseillère d'Etat responsable du département de l'instruction
-publique.(1)
+publique, de la culture et du sport(6) (ci-après : département). (1)
 3 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par l'article 17 du règlement de l'enseignement secondaire, du 14 octobre 1998. (1)
 4 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 11 janvier 1995. (1)
 Art. 14 Formations de technicien ET
@@ -338,12 +338,13 @@ Le présent règlement entre en vigueur le 25 août 1997.
 Art. 43(3) Dispositions transitoires
 Modification du 19 septembre 2007
 
-1 Le département de l'instruction publique est autorisé à prendre, à titre transitoire, les dispositions internes nécessaires, jusqu'à la mise en œuvre complète de la réorganisation des
-filières de formation du centre d'enseignement professionnel technique et artisanal en :
+1 Le département de l'instruction publique, de la culture et du sport (6) est autorisé à prendre, à titre transitoire, les dispositions internes nécessaires, jusqu'à la mise en œuvre complète
+de la réorganisation des filières de formation du centre d'enseignement professionnel technique et artisanal en :
 a) centre de formation professionnelle – construction;
 b) centre de formation professionnelle – services et hôtellerie/restauration;
 c) centre de formation professionnelle – technique.
-2 Les dispositions transitoires internes édictées à cet effet par le département de l'instruction publique sont approuvées par le conseiller d'Etat en charge du département.
+2 Les dispositions transitoires internes édictées à cet effet par le département de l'instruction publique, de la culture et du sport (6) sont approuvées par le conseiller d'Etat chargé du
+département.
 
 RSG
 
@@ -366,12 +367,14 @@ Entrée en vigueur
 19.09.2007
 17.03.2008
 11.11.2008
+18.05.2010
 
 26.06.2003
 26.05.2005
 27.08.2007
 01.04.2008
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 7°cons., 1/1, 3/4, 13/2-4
@@ -379,3 +382,4 @@ Modifications :
 3. n. : 43; n.t. : chap. XIV
 4. n.t. : 1°cons., 2°cons., 6°cons.
 5. n.t. : rectification selon 7C/1, B 2 05 (3/3)
+6. n.t. : rectification selon 7C/1, B 2 05 (13/2, 43/1, 43/2)
