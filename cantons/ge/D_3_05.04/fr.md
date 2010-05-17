@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/177262/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177263/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -563,8 +563,7 @@ c) ambulances
 
 0,9(221)
 
-32. Caoutchouc, matière plastique
-(fabrication et commerce de gros)
+32. Caoutchouc, matière plastique (fabrication et commerce de gros)
 
 0,8(221)
 
@@ -630,8 +629,7 @@ c) ambulances
 
 0,3(221)
 
-53. Dactylographie, multicopies, traductions
-et bureaux d’adresses
+53. Dactylographie, multicopies, traductions et bureaux d’adresses
 
 1,2(221)
 
@@ -825,7 +823,6 @@ b) conseil, analyse et programmation
 1,0(216)
 
 106. (108)
-
 107. (213)
 108. Antiquaires, galeries de tableaux et d’objets d’art
 
@@ -1075,10 +1072,7 @@ c) les disparités comptables propres à la forme juridique particulière de cha
 rémunération du propriétaire d’entreprise, qui travaille dans celle-ci et qui ne comptabilise pas son salaire.
 Art. 12C(119) Echelonnement des coefficients
 Pour l’échelonnement prévu à l’article 307B, alinéa 7, de la loi, le coefficient d’un groupe professionnel correspond au rapport :
-6‰
-
-×b
-
+6‰ ×b
 a
 dans lequel :
 6‰ est le coefficient maximum prévu à l’article 307A, alinéa 1, de la loi,
@@ -1112,11 +1106,11 @@ indigents, sont exemptées de la taxe personnelle conformément à l’article 3
 Art. 27 Chômeurs
 1 Les contribuables qui ont chômé plus de six mois dans une année et qui n’ont pas d’autres ressources que leur salaire et les allocations diverses de chômage ou de crise peuvent
 demander l’exonération de la taxe personnelle pour ladite année.
-2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les trente jours qui suivent la fin de la période de six mois de
+2 Les demandes, accompagnées de pièces justificatives, doivent être adressées au département des finances (166) dans les 30 jours qui suivent la fin de la période de six mois de
 chômage.
 3 La présente disposition ne dispense pas les contribuables, au bénéfice d’un permis de séjour, qui sont en cours de période de chômage inférieure à six mois, de l’obligation de payer
 la taxe personnelle lors du renouvellement du permis.
-4 Dans ce cas, si la période de chômage se prolonge au-delà de six mois, il en est tenu compte lors du renouvellement du permis l’année suivante; les dispenses de paiement sont
+4 Dans ce cas, si la période de chômage se prolonge au-delà de 6 mois, il en est tenu compte lors du renouvellement du permis l’année suivante; les dispenses de paiement sont
 accordées par le département des finances(166).
 
 Chapitre II Impôt sur les chiens
@@ -1145,8 +1139,8 @@ la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département des institutions (208), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et percevoir l’impôt sur les véhicules à
-moteur et sur leurs remorques.
+Le département de la sécurité, de la police et de l’environnement (222), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et
+percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 de la loi) : 0,045 kW/cm 3 ;
@@ -1154,16 +1148,18 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 k
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d’obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
-détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département des institutions(208).
+détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de la sécurité, de la police et de
+l’environnement(222).
 2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
 al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
-d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département des
-institutions(208) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
+d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de la
+sécurité, de la police et de l’environnement(222) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d’Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
-7 Sous l’égide du département des institutions (208), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil d’Etat. Il est composé comme suit :
+7 Sous l’égide du département de la sécurité, de la police et de l’environnement (222), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
+d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des automobiles et de la navigation (214);
 b) 1 représentant du service de l’énergie (214);
 c) 1 représentant du service de protection de l’air (214).
@@ -1189,7 +1185,8 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département des institutions, soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l’impôt sur les bateaux.
+Le département de la sécurité, de la police et de l’environnement (222), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et
+percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
 1 La puissance déterminante du moteur est la puissance en kilowatts (kW) fixée par le constructeur ou un service de contrôle. La puissance fiscale est calculée selon la formule
@@ -1199,10 +1196,10 @@ contrôle.(136)
 3 L’imposition d’un bateau à moteur équipé de plusieurs moteurs fonctionnant simultanément est calculée en additionnant la puissance de chaque moteur.
 4 La surface vélique déterminante est calculée conformément à l’annexe 12 de l’ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978. (218)
 5 Le poids déterminant est celui du bateau entièrement équipé et prêt à naviguer, muni des accessoires usuels.
+
 6 Lorsqu’un bateau peut être imposé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l’impôt annuel le plus élevé.
 Art. 43(193) Non-paiement de l’impôt
 1 Le supplément pour frais de rappel d’impôt s’élève à 10 F par bordereau.
-
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l’impôt.
 Art. 44(218)
 Art. 45(218) Modification du bateau
@@ -2083,7 +2080,12 @@ a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
 221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66,
 68a, 69, 70, 71, 76, 78, 79, 80, 81, 85, 110);
 a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
+222. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
 
 13.01.2010
 
 01.01.2010
+
+18.05.2010
+
+18.05.2010
