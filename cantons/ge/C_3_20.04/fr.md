@@ -1,15 +1,15 @@
 ---
 jurisdiction: "GE"
 number: "C 3 20.04"
-title: "Règlement sur l'administration de l'observatoire"
+title: "Règlement sur l’administration de l’observatoire"
 lang: "fr"
-version: "2004-01-29"
-source: "https://www.lexfind.ch/tolv/170894/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170896/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30989"
 format: "pdf"
 ---
 
-Règlement sur l'administration de l'observatoire
+Règlement sur l’administration de l’observatoire
 (RObs)
 
 C 3 20.04
@@ -18,34 +18,36 @@ Tableau historique
 du 9 novembre 1954
 (Entrée en vigueur : 24 novembre 1954)
 
-Le CONSEIL D'ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
-Art. 1 But de l'institution
-L'observatoire a pour objet :
+Art. 1 But de l’institution
+L’observatoire a pour objet :
 a) de servir à des observations soit astronomiques, soit astrophysiques, soit météorologiques;
-b) de faciliter l'enseignement qui est donné à l'université de Genève sur l'astronomie et les branches connexes;
-c) de contribuer aux progrès de l'horlogerie de précision.
+b) de faciliter l’enseignement qui est donné à l’Université de Genève sur l’astronomie et les branches connexes;
+c) de contribuer aux progrès de l’horlogerie de précision.
 Art. 2 Direction
-1 L'administration de l'observatoire est confiée au directeur de l'observatoire, sous la surveillance du département de l'instruction publique.
-2 Le directeur est simultanément professeur d'astronomie à l'université; la liaison est ainsi établie avec les autres laboratoires de l'université, notamment ceux de physique et de chimie.
-3 L'observatoire dispose d'un crédit annuel, fixé par le budget cantonal, pour l'entretien des installations.
+1 L’administration de l’observatoire est confiée au directeur de l’observatoire, sous la surveillance du département de l’instruction publique, de la culture et du sport (2).
+2 Le directeur est simultanément professeur d’astronomie à l’université; la liaison est ainsi établie avec les autres laboratoires de l’université, notamment ceux de physique et de chimie.
+3 L’observatoire dispose d’un crédit annuel, fixé par le budget cantonal, pour l’entretien des installations.
 Art. 3 Rapports annuels
-1 Le directeur de l'observatoire adresse au département de l'instruction publique, à la fin de chaque année, un rapport sur la marche de l'observatoire durant l'exercice écoulé.
-2 Il prépare la publication, par les soins de la centrale commune d'achats, d'un fascicule annuel consacré aux observations de météorologie et d'un fascicule annuel donnant les
-résultats des comparaisons des montres déposées à l'observatoire.(1)
-3 Il donne aux autorités cantonales un avis sur les transformations, améliorations et créations désirables, soit dans le domaine de l'équipement instrumental, soit en ce qui concerne les
+1 Le directeur de l’observatoire adresse au département de l’instruction publique, de la culture et du sport (2), à la fin de chaque année, un rapport sur la marche de l’observatoire durant
+l’exercice écoulé.
+2 Il prépare la publication, par les soins de la centrale commune d’achats, d’un fascicule annuel consacré aux observations de météorologie et d’un fascicule annuel donnant les
+résultats des comparaisons des montres déposées à l’observatoire.(1)
+3 Il donne aux autorités cantonales un avis sur les transformations, améliorations et créations désirables, soit dans le domaine de l’équipement instrumental, soit en ce qui concerne les
 bâtiments et leurs dépendances.
 Art. 4 Personnel scientifique
-1 Le personnel scientifique suivant est, dans la règle, attaché à l'observatoire, sous les ordres du directeur :
+1 Le personnel scientifique suivant est, dans la règle, attaché à l’observatoire, sous les ordres du directeur :
 a) un astronome;
 b) un astronome adjoint;
 c) un assistant au moins.
-2 Les deux premiers sont nommés par le Conseil d'Etat pour un an et à titre d'épreuve, sur la proposition du directeur transmise par le département de l'instruction publique; ils sont
-ensuite nommés définitivement et appartiennent au corps cantonal des fonctionnaires. Les assistants sont nommés selon le régime en vigueur à l'université.
+2 Les deux premiers sont nommés par le Conseil d’Etat pour un an et à titre d’épreuve, sur la proposition du directeur transmise par le département de l’instruction publique, de la
+culture et du sport(2); ils sont ensuite nommés définitivement et appartiennent au corps cantonal des fonctionnaires. Les assistants sont nommés selon le régime en vigueur à
+l’université.
 Art. 5 Personnel de garde
-L'observatoire dispose d'un préparateur-gardien qui est logé à l'observatoire même. Il reçoit un traitement fixe et doit être mécanicien-électricien spécialisé en électronique.
+L’observatoire dispose d’un préparateur-gardien qui est logé à l’observatoire même. Il reçoit un traitement fixe et doit être mécanicien-électricien spécialisé en électronique.
 Art. 6 Clause abrogatoire
-Le règlement sur l'administration de l'observatoire, du 7 avril 1834, et le règlement organique pour l'observatoire, du 30 mars 1835, sont abrogés.
+Le règlement sur l’administration de l’observatoire, du 7 avril 1834, et le règlement organique pour l’observatoire, du 30 mars 1835, sont abrogés.
 
 RSG
 
@@ -53,7 +55,7 @@ Intitulé
 
 C 3 20.04
 
-R sur l’établissement de l’observatoire
+R sur l’administration de l’observatoire
 
 Date d'adoption
 
@@ -64,8 +66,11 @@ Entrée en vigueur
 24.11.1954
 
 21.01.2004
+18.05.2010
 
 29.01.2004
+18.05.2010
 
-Modification :
+Modifications :
 1. n.t. : 3/2
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1, 3/1, 4/2)
