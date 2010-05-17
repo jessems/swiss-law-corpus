@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178386/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -300,7 +300,7 @@ sur proposition des organismes et groupements intéressés.(4)
 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 Art. 40 Membres
 1 Le tribunal comprend :
-a) un président et son suppléant qui sont choisis parmi les juges du Tribunal cantonal des assurances sociales; (5)
+a) un président choisi parmi les juges, et 1 à 6 suppléants choisis parmi les juges et les juges suppléants du Tribunal cantonal des assurances sociales; (21)
 b) 3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
 c) 3 représentants des assureurs-maladie;
 d) 3 représentants des médecins;
@@ -343,7 +343,7 @@ membres du tribunal et l’établissement des faits.
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
 Art. 46 Frais
 1 Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments
-d’écriture), ainsi qu’une indemnité globale s’élevant de 30 à 300 F.
+d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
 2 Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
 3 Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
 
@@ -446,10 +446,12 @@ Entrée en vigueur
 10.10.2008
 11.11.2008
 27.09.2009
+19.03.2010
 
 01.01.2009
 11.11.2008
 01.01.2010
+18.05.2010
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -481,3 +483,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 18. n. : 21/4; n.t. : 22/4
 19. n.t. : rectification selon 7C/1, B 2 05 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
 20. n.t. : 27/a
+21. n.t. : 40/1a, 46/1
