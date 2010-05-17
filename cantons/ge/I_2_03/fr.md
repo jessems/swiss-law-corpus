@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2007-01-27"
-source: "https://www.lexfind.ch/tolv/174421/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ décrète ce qui suit :
 Chapitre I Industries permanentes
 Art. 1
 1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au
-préalable, se faire inscrire au département des finances.(10) Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
+préalable, se faire inscrire au département des finances (10). Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
 2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
 
 Section 1 Conditions
@@ -40,8 +40,8 @@ Art. 3
 
 Chapitre II Professions ambulantes et temporaires
 Art. 4 (11)
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l'économie et de la santé (12) (ci-après : le
-département).
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département des affaires régionales, de l'économie et de la
+santé(14) (ci-après : département).
 
 Section 1 Professions ambulantes
 Art. 5
@@ -174,29 +174,15 @@ pour meubles, tapis, maroquinerie, articles de voyage et de sport, instruments d
 porcelaines, cristaux, glaces, autos, motos, vélos, machines à coudre, machines agricoles et industrielles, pierres fines, bijouterie, orfèvrerie, argenterie, horlogerie (sous réserve des
 lois et règlements sur la vente et l’échange des matières d’or et d’argent), location de costumes et travestis, corsets, parfumerie, armes, instruments de musique, gravures d’art,
 estampes, objets d’art, librairie de luxe :
-Ire classe :
-
-II e classe :
-
-par mois
+Ire classe : par mois
+pour 3 mois
+II e classe : par mois
+pour 3 mois
 
 400 F
-
-pour 3 mois
-
 1 000 F
-
-par mois
-
 100 F
-
-pour 3 mois
-
 250 F
-
-IIIe classe :
-
-IVe classe :
 
 pour 1 semestre
 
@@ -206,7 +192,7 @@ pour 1 année
 
 700 F
 
-par mois
+IIIe classe : par mois
 
 60 F
 
@@ -222,7 +208,7 @@ pour 1 année
 
 475 F
 
-par année
+IVe classe : par année
 
 900 F
 
@@ -232,20 +218,14 @@ chapellerie, chaussures, parapluies, cannes et ombrelles, librairie, cartes post
 tabacs, cigares, cigarettes, brosserie, vannerie, ouvrages en paille commune, petits objets en bois sculpté, horloges en bois, bimbeloteries, jouets, bois de chauffage et de construction,
 charbon de bois, houille, anthracite et autres combustibles. Vieux vêtements, masques, dominos, travestis. Epicerie, droguerie, charcuterie, gibiers, volailles, cabris, lapins, fromages,
 beurre et oeufs, miel, glaces et rafraîchissements (à l’exclusion des vins, spiritueux et alcools) :
-Ire classe :
-
-II e classe :
-
-par mois
+Ire classe : par mois
 
 250 F
 
 pour 3 mois
+II e classe : par mois
 
 600 F
-
-par mois
-
 50 F
 
 pour 3 mois
@@ -253,15 +233,10 @@ pour 3 mois
 130 F
 
 pour 1 semestre 240 F
-
-IIIe classe :
-
 pour 1 année
+IIIe classe : par mois
 
 400 F
-
-par mois
-
 40 F
 
 pour 3 mois
@@ -269,34 +244,23 @@ pour 3 mois
 100 F
 
 pour 1 semestre 180 F
-
-IVe classe :
-
 pour 1 année
+IVe classe : par année
 
 300 F
-
-par année
-
 625 F
 
 Art. 20(4)
 1 Troisième catégorie : poissons, fruits, légumes, fleurs, graines, semences, boulangerie, pâtisserie, bonbons, fleurs artificielles en papier, allumettes, petits jouets, ballons, décoration
 de fête, vieilles ferrailles, journaux, horaires, almanachs brochés, programmes et imprimés divers, autres marchandises analogues :
-Ire classe :
-
-II e classe :
-
-par mois
+Ire classe : par mois
 
 90 F
 
 pour 3 mois
+II e classe : par mois
 
 200 F
-
-par mois
-
 40 F
 
 pour 3 mois
@@ -304,17 +268,10 @@ pour 3 mois
 100 F
 
 pour 1 semestre 170 F
-
-IIIe classe :
-
-IVe classe :
-
 pour 1 année
+IIIe classe : par mois
 
 300 F
-
-par mois
-
 12 F
 
 pour 3 mois
@@ -329,7 +286,7 @@ pour 1 année
 
 85 F
 
-par mois
+IVe classe : par mois
 
 4F
 
@@ -353,162 +310,83 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 
 Section 2 Artisans ambulants et acheteurs à domicile
 Art. 22(4)
-Par
+Par jour
 
-jour
-
-1,50
-
-à
+1,50 à
 
 30 F
 
-Par
+Par semaine
 
-semaine
-
-6
-
-à
+6 à
 
 40 F
 
-Par
+Par mois
 
-mois
-
-10
-
-à
+10 à
 
 80 F
 
-Par
+Par trimestre
 
-trimestre
+20 à 150 F
 
-20
+Par semestre
 
-à
-
-150 F
-
-Par
-
-semestre
-
-30
-
-à
-
-250 F
+30 à 250 F
 
 1 La taxe est proportionnée à l’importance de l’industrie. Le paiement de la patente ne peut être fractionné.
 2 Les patentes d’artisans ambulants et d’acheteurs à domicile ne donnent pas le droit de faire un commerce de vente. Tout contrevenant à cette disposition est passible de l'amende,
-
 sans préjudice des dispositions prévues à l’article 14 (retrait de la patente). (13)
 
 Section 3 Artistes ambulants, forains et camelots
 Art. 23(4)
 Première classe : troupes d’opéras, troupes lyriques, troupes dramatiques, cirques d’un diamètre de 20 mètres et plus, trottoirs roulants, carrousels à tunnel, carrousels sur rails,
 montagnes russes, toboggans, carrousels à aéroplanes ou à chaînettes de plus 40 places, carrousels huit, ménageries de plus de 20 mètres de façade :
-Par
+Par jour
 
-jour
-
-12
-
-à
+12 à
 
 300 F
 
-Par
+Par semaine
 
-semaine
-
-40
-
-à
+40 à
 
 800 F
 
-Par
+Par mois
 
-mois
-
-100
-
-à
-
-2 000 F
+100 à 2 000 F
 
 Art. 24(4)
 Deuxième classe : cirques d’un diamètre inférieur à 20 mètres, carrousels à deux étages, carrousels à aéroplanes ou à chaînettes de moins de 40 places, chevaux galopants, roues
 élévatoires, balançoires de plus de 10 bateaux, tirs forains, musées, panoramas, jeux divers de plus de 10 mètres de façade, ménageries jusqu’à 20 mètres de façade; théâtres forains;
 projections lumineuses avec cinématographes ou appareils analogues :
-Par
+Par jour
 
-jour
+6 à 150 F
 
-6
+Par semaine 20 à 450 F
+Par mois
 
-à
-
-150 F
-
-Par
-
-semaine
-
-20
-
-à
-
-450 F
-
-Par
-
-mois
-
-50
-
-à
-
-900 F
+50 à 900 F
 
 Art. 25(4)
 Troisième classe : musées, panoramas, théâtres guignol (marionnettes), carrousels suspendus à un étage, musiciens, chanteurs, acrobates, jongleurs, prestidigitateurs, photographes
 forains, dessinateurs, graphologues, exhibitions de curiosités, phonographes, gramophones, balançoires de moins de 10 bateaux, tirs forains, jeux divers jusqu’à 10 mètres de façade,
 jeux de paume (massacres de pantins); jeux de maillet et de boules et similaires, divertissements divers :
-Par
+Par jour
 
-jour
-
-1
-
-à
+1 à
 
 75 F
 
-Par
+Par semaine 10 à 225 F
+Par mois
 
-semaine
-
-10
-
-à
-
-225 F
-
-Par
-
-mois
-
-25
-
-à
-
-375 F
+25 à 375 F
 
 Section 4 Patente pour la vente de spiritueux
 Art. 26(4)
@@ -552,6 +430,7 @@ Chapitre V(7)
 Chapitre VI Dispositions pénales
 Art. 38(4)
 1 Les contrevenants à la présente loi sont passibles de l'amende. (13)
+
 2 En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de
 garanties suffisantes par le contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail ou de la vente, ainsi que des instruments ou
 objets d’art qui sont en la possession du contrevenant; et cela jusqu’à solution définitive de la contravention dressée. En cas de non-paiement de l’amende, des droits et des frais,
@@ -560,7 +439,6 @@ département. Ce délai peut être abrégé quand les marchandises séquestrées
 
 Chapitre VII Dispositions finales et transitoires
 Art. 39(4)
-
 Sont réservées les dispositions des lois et règlements, tant fédéraux que cantonaux, qui sont contraires à celles énoncées par la présente loi.
 Art. 40(4)
 Le Conseil d’Etat est autorisé à édicter les règlements nécessaires à l’application de la présente loi.
@@ -608,10 +486,12 @@ Entrée en vigueur
 11.06.1999
 30.05.2006
 17.11.2006
+18.05.2010
 
 01.01.2000
 30.05.2006
 27.01.2007
+18.05.2010
 
 Modifications :
 1. n.t. : 22/2, 23
@@ -629,3 +509,4 @@ Création du RSG
 11. n.t. : 4
 12. n.t. : rectification selon 7C/1, B 2 05 (4)
 13. n.t. : 3/1, 22/2 phr. 2, 38/1
+14. n.t. : rectification selon 7C/1, B 2 05 (4)
