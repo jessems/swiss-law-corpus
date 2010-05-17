@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/179421/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179422/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31813"
 format: "pdf"
 ---
@@ -222,8 +222,8 @@ Chapitre VI Dispositions finales et transitoires
 Art. 26 Phase pilote et évaluation
 1 Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16
 de l’ordonnance sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007.
-2 La phase pilote fait l’objet d’un contrat conclu entre le département de l’économie et de la santé et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des
-patients volontaires, ainsi que les Hôpitaux universitaires de Genève.
+2 La phase pilote fait l’objet d’un contrat conclu entre le département des affaires régionales, de l’économie et de la santé (1) et des partenaires privés. Participent à l’essai pilote des
+prestataires de soins et des patients volontaires, ainsi que les Hôpitaux universitaires de Genève.
 3 Le but de la phase pilote est de tester d’une part la technique mise en œuvre, parallèlement à la distribution obligatoire de la carte d’assuré, d’autre part de documenter l’intérêt et les
 besoins des partenaires, en vue de l’exploitation durable du réseau par de la société d’économie mixte e-Toile.
 4 La phase pilote s’étend sur une durée maximum de 3 ans.
@@ -243,10 +243,17 @@ K 3 07
 
 L sur le réseau communautaire d’informatique médicale
 
-Modification : néant
-
 Date d'adoption
-14.11.2008
 
 Entrée en vigueur
+
+14.11.2008
+
 01.04.2009
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (26/2)
