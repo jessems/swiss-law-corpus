@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 08.01"
 title: "Règlement d'application de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2009-11-26"
-source: "https://www.lexfind.ch/tolv/179547/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31832"
 format: "pdf"
 ---
@@ -62,17 +62,17 @@ Art. 7 Calcul du montant de prise en charge
 Le montant de prise en charge des intérêts pour chaque commune est calculé au moyen de la formule mathématique annexée au présent règlement.
 
 Chapitre III Procédure de calcul et de versement des contributions et allocations
-Art. 8 Informations à fournir par le département de l'instruction publique
-1 Le département de l’instruction publique fournit au département des finances, avant le 28 février de chaque année et pour chaque commune, la liste en sa possession des places
-d’accueil dans les structures d’accueil de la petite enfance, au 31 décembre de l’année précédente.
-2 Sur requête du département des finances, le département de l’instruction publique fournit tout renseignement additionnel en sa possession quant aux modalités d’exploitation des
-places de crèche répertoriées, respectivement effectue les vérifications utiles auprès des structures d’accueil et des structures de coordination.
+Art. 8 Informations à fournir par le département de l'instruction publique, de la culture et du sport (1)
+1 Le département de l’instruction publique, de la culture et du sport (1) fournit au département des finances, avant le 28 février de chaque année et pour chaque commune, la liste en sa
+possession des places d’accueil dans les structures d’accueil de la petite enfance, au 31 décembre de l’année précédente.
+2 Sur requête du département des finances, le département de l’instruction publique, de la culture et du sport (1) fournit tout renseignement additionnel en sa possession quant aux
+modalités d’exploitation des places de crèche répertoriées, respectivement effectue les vérifications utiles auprès des structures d’accueil et des structures de coordination.
 Art. 9 Informations à fournir par les communes
-Sur la base de la liste dressée par le département de l’instruction publique, communiquée par le département des finances, les communes indiquent à ce dernier, au plus tard au 30
-avril de chaque année :
+Sur la base de la liste dressée par le département de l’instruction publique, de la culture et du sport (1), communiquée par le département des finances, les communes indiquent à ce
+dernier, au plus tard au 30 avril de chaque année :
 a) le nombre de places d’accueil pour la petite enfance, au sens de l’article 18, alinéa 1, de la loi, effectivement exploitées au 31 décembre de l’année précédente;
 b) les financements privés à déduire au sens de l’article 18, alinéa 2, de la loi.
-Art. 10 Informations à fournir par le département du territoire
+Art. 10 Informations à fournir par le département de l’intérieur et de la mobilité (1)
 Le service en charge de la surveillance des communes communique au département des finances, au plus tard au 20 juin de chaque année et pour chaque commune, le montant du
 patrimoine administratif, des dettes et des intérêts comptabilisés au 31 décembre de l’année précédente, ainsi que les revenus de la taxe professionnelle communale (sans les
 dégrèvements) durant la même année.
@@ -135,6 +135,12 @@ développement de l'intercommunalité
 
 18.11.2009
 
-Modification : néant
-
 26.11.2009
+
+18.05.2010
+
+18.05.2010
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05
+(8 (note), 8/1, 8/2, 9, 10 (note))
