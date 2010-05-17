@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 20"
 title: "Loi sur les procédés de réclame"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173332/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31230"
 format: "pdf"
 ---
@@ -47,13 +47,13 @@ Art. 5 Autorité compétente
 Art. 6 Sécurité routière et signalisation
 1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de
 signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation.
-2 Sont réservées les dispositions de la loi fédérale sur la circulation routière du 19 décembre 1958 et ses ordonnances d’application.
-3 La commune peut solliciter un préavis du département des institutions (1) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la
-signalisation.
-4 Dans tous les cas la commune notifie sa décision au département des institutions, (1) qui a qualité pour recourir.
+2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application.
+3 La commune peut solliciter un préavis du département de la sécurité, de la police et de l’environnement (6) pour tout procédé de réclame susceptible de créer une gêne pour la
+circulation ou une confusion avec la signalisation.
+4 Dans tous les cas la commune notifie sa décision au département de la sécurité, de la police et de l’environnement (6), qui a qualité pour recourir.
 Art. 7 Protection du patrimoine et des sites
-1 La commission des monuments, de la nature et des sites ou la commission du Vieux-Carouge doit, dans les limites de ses compétences, être consultée préalablement par l’autorité
-de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants :
+1 La commission des monuments, de la nature et des sites doit, dans les limites de ses compétences, être consultée préalablement par l'autorité de décision pour les procédés de
+réclame apposés sur ou à proximité des immeubles suivants :(5)
 a) immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les
 immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
@@ -267,9 +267,13 @@ Entrée en vigueur
 
 12.10.2007
 18.09.2008
+19.03.2010
+18.05.2010
 
 12.10.2007
 01.01.2009
+18.05.2010
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (6, 7)
@@ -277,3 +281,5 @@ Modifications :
 n.t. : 23/2, 32, 34/1, 35, 36
 3. n.t. : rectification selon 216A/3a, B 1 01 (32/1 phr. 1)
 4. n.t. : 38
+5. n.t. : 7/1 phr. 1
+6. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4)
