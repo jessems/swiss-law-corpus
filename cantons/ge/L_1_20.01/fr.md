@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/173844/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -19,16 +19,17 @@ Tableau historique
 du 28 juillet 1999
 (Entrée en vigueur : 5 août 1999)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’application;
 vu la loi sur la gestion des déchets, du 20 mai 1999, (8)
 arrête :
 
 Titre I Dispositions préliminaires
 Art. 1 (8) Portée du règlement
-Le présent règlement a pour objet l’application des dispositions fédérales en matière de déchets et des dispositions de la loi sur la gestion des déchets du 20 mai 1999 (ci-après : loi).
+Le présent règlement a pour objet l’application des dispositions fédérales en matière de déchets et des dispositions de la loi sur la gestion des déchets du 20 mai 1999 (ci-après : la
+loi).
 Art. 2 Autorité compétente
-1 Le département du territoire (14) (ci-après : département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
+1 Le département chargé de l’environnement (22) (ci-après : département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
 2 Il peut, si nécessaire, émettre des directives, notamment sur la définition de certains types de déchets ou sur la gestion de déchets particuliers. Il peut également prescrire
 l’application de certaines normes professionnelles.
 3 Il peut confier certaines tâches d'exécution à des tiers, notamment à des organisations professionnelles reconnues. (18)
@@ -41,7 +42,7 @@ Art. 4 Information et formation
 particulier sur la diminution à la source et la valorisation des déchets. Le département peut déléguer, sous sa surveillance, tout ou partie de cette tâche à un organisme de droit public ou
 privé.
 2 Le département tient une liste des installations d’élimination des déchets dûment autorisées, des types de déchets éliminés et, si possible, leurs heures d’ouverture.
-3 Le département et le département de l’instruction publique collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
+3 Le département et le département de l’instruction publique, de la culture et du sport (22) collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
 Art. 5 Information communale
 1 Les communes sont tenues d’informer la population sur les emplacements et les horaires des collectes sélectives et sur les modes d’élimination des déchets ménagers en vigueur
 sur leur territoire.
@@ -88,8 +89,8 @@ impacts sur l’environnement.
 2 Le plan peut contenir des plans sectoriels concernant un ou des types de déchets, qui peuvent être établis et adoptés séparément en tenant compte du caractère d’urgence ou
 d’importance. Ces plans sectoriels sont alors coordonnés avec le plan cantonal de gestion des déchets.
 Art. 14 Mise à jour et consultation
-1 Le plan cantonal de gestion des déchets est réexaminé et mis à jour au minimum tous les quatre ans ou lorsque :
 
+1 Le plan cantonal de gestion des déchets est réexaminé et mis à jour au minimum tous les quatre ans ou lorsque :
 a) les données de base se sont sensiblement modifiées;
 b) des besoins nouveaux apparaissent;
 c) les dispositions légales sont modifiées.
@@ -121,8 +122,7 @@ de la loi ou du règlement pour l'exercice de leur mandat et leur fournir les re
 3 Le département peut faire procéder à des expertises.
 Art. 15B(17) Feux de déchets
 1 L'incinération en plein air de déchets est interdite.
-2 Est réservée, pour autant qu'il n'en résulte pas d'immissions excessives, ni de danger pour la circulation routière et que les directives du département en la matière soient respectées
-:
+2 Est réservée, pour autant qu'il n'en résulte pas d'immissions excessives, ni de danger pour la circulation routière et que les directives du département en la matière soient respectées :
 a) l'incinération de plantes exotiques envahissantes figurant sur la liste noire établie par la Commission suisse pour la conservation des plantes sauvages. Ces plantes ne doivent
 pas être compostées;
 b) l'incinération de déchets agricoles, tels que les ceps de vignes ou de plantes-hôtes d'organismes nuisibles de quarantaine, les souches avec racines d'arbres fruitiers et les
@@ -247,8 +247,8 @@ Dans la mesure du possible, le maître de l’ouvrage, son mandataire et les ent
 l’environnement, présentant une aptitude maximale au recyclage.
 
 Chapitre VI Déchets spéciaux et autres déchets soumis à contrôle(17)
-Art. 35 Caractéristiques
 
+Art. 35 Caractéristiques
 1 Sont considérés comme déchets spéciaux les déchets qui, pour être éliminés de manière respectueuse de l'environnement, requièrent, en raison de leur composition ou de leurs
 propriétés physico-chimiques ou biologiques, un ensemble de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du DETEC
 concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
@@ -332,8 +332,8 @@ pour les installations concernées par une zone d’apport et les transferts d�
 Art. 45 Consultation
 1 Pendant le délai de 30 jours à compter de la publication dans la Feuille d’avis officielle, le public peut consulter les demandes d’autorisation et les documents au département et lui
 adresser, par écrit, ses observations.
-2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des tiers.
 
+2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des tiers.
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 Art. 46(17) Projets pilotes
 1 Les projets pilotes dans le domaine de la valorisation des déchets sont soumis à autorisation.
@@ -911,8 +911,10 @@ vigueur
 01.01.2009
 
 03.06.2009
+18.05.2010
 
 11.06.2009
+18.05.2010
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -959,3 +961,4 @@ a. : 48, taxes de traitement/3-6
 (d. : taxes de traitement/7-8 >>
 taxes de traitement/3-4)
 21. n.t. : 15B/3
+22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/3)
