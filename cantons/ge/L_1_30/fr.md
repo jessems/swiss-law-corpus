@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2009-11-24"
-source: "https://www.lexfind.ch/tolv/172422/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -36,7 +36,8 @@ sur l’aménagement du territoire.
 d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions
 fédérales et les besoins du canton, il en est également tenu compte.
 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale.
-4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire (43) (ci-après : département) est chargé de l’application de la présente loi.
+4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département des constructions et des technologies de l’information (50) (ci‑après : département) est chargé
+de l’application de la présente loi.
 
 Titre II(35) Planification directrice
 Chapitre I(35) Plan directeur cantonal
@@ -65,7 +66,7 @@ concept de l'aménagement cantonal et de schéma directeur cantonal. (48)
 a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois;
 b) d’assurer un accompagnement de ce projet;
 c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
-d) de faire des propositions au conseiller d'Etat en charge de la coprésidence du comité de pilotage du projet. (47)
+d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet. (47)
 3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat au début de chaque législature pour la durée de celle-ci. Elle est composée des
 membres suivants :
 a) le conseiller d’Etat chargé du département;
@@ -101,8 +102,8 @@ Art. 6 (48) Modification du plan directeur cantonal
 1 Les communes peuvent en tout temps, si les conditions de l’article 9, alinéa 2, de la loi fédérale sont remplies, proposer des modifications du plan directeur cantonal en s’adressant à
 cet effet au Conseil d’Etat.
 2 En cas de modification du plan, la procédure prévue pour son adoption doit être suivie (art. 3 à 5).
-3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
 
+3 Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique
 pour approbation à l’office fédéral compétent.
 4 Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 Art. 7 (48) Réexamen
@@ -172,24 +173,24 @@ celle, préalable, d’un plan directeur localisé. (48)
 2 Les autorités cantonales et communales veillent à une utilisation judicieuse des zones à bâtir existantes. Au vu des réserves limitées de terrain à bâtir aux fins de construction de
 logements collectifs répondant aux besoins prépondérants d'intérêt général, elles prennent les mesures nécessaires afin de promouvoir une utilisation rationnelle des réserves de
 terrains en 5e zone de construction (zone résidentielle destinée aux villas).
-3 Hors du périmètre d’une zone à protéger ou d’un plan de site, en application de l’alinéa précédent, le département des constructions et des technologies de l'information (43) peut
-suspendre l’instruction de toute demande d’autorisation préalable ou définitive de construire portant sur une ou plusieurs parcelles situées en 5 e zone dans un périmètre peu ou pas bâti
-de plus de 5 000 m2 , afin d’examiner, en collaboration avec la commune, si une mesure de densification est envisageable. Dans l'hypothèse où les terrains concernés par l'autorisation
-sollicitée sont régis par une 5e zone résidentielle adoptée depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la
-majorité des propriétaires, en nombre et en surface, a donné son accord préalable à l’éventualité d’une modification du régime des zones.
+3 Hors du périmètre d’une zone à protéger ou d’un plan de site, en application de l’alinéa précédent, le département (43) peut suspendre l’instruction de toute demande d’autorisation
+préalable ou définitive de construire portant sur une ou plusieurs parcelles situées en 5e zone dans un périmètre peu ou pas bâti de plus de 5 000 m 2 , afin d’examiner, en collaboration
+avec la commune, si une mesure de densification est envisageable. Dans l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par une 5e zone résidentielle
+adoptée depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la majorité des propriétaires, en nombre et en
+surface, a donné son accord préalable à l’éventualité d’une modification du régime des zones.
 4 Lorsqu’une mesure de densification n’est manifestement pas envisageable, notamment pour des motifs d’isolement du périmètre, d’arborisation ou de protection du patrimoine, le
-département des constructions et des technologies de l'information(43) peut toutefois renoncer à suspendre l’instruction de la demande d’autorisation de construire. Il en informe alors le
-requérant dans un délai de 30 jours à compter du dépôt de celle-ci.
+département(43) peut toutefois renoncer à suspendre l’instruction de la demande d’autorisation de construire. Il en informe alors le requérant dans un délai de 30 jours à compter du
+dépôt de celle-ci.
 5 Après consultation de la commission d’urbanisme et de la commune, le département, dans le délai de suspension, présente un rapport au Conseil d’Etat afin que ce dernier puisse
 apprécier l’opportunité d’engager, en application de l’article 15A, une procédure de modification des limites de zone permettant d’atteindre un indice d’utilisation du sol plus élevé. Une
 copie du rapport est adressée à la commission d’aménagement du canton du Grand Conseil, pour information. Si le Conseil d’Etat estime inopportun l’engagement d’une telle
-procédure, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d’affectation du sol en vigueur. Le département des constructions et des
-technologies de l'information(43) en informe le requérant et l’instruction est reprise sur simple demande de sa part. Dans l’hypothèse inverse, le département des constructions et des
-technologies de l'information(43) refuse provisoirement la délivrance de l’autorisation de construire sollicitée en application de l’article 17.
+procédure, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d’affectation du sol en vigueur. Le département(43) en informe le requérant et
+l’instruction est reprise sur simple demande de sa part. Dans l’hypothèse inverse, le département(43) refuse provisoirement la délivrance de l’autorisation de construire sollicitée en
+application de l’article 17.
 6 Le délai de la suspension visée à l’alinéa 3 est limité à 6 mois au maximum, à compter du dépôt de la demande d’autorisation de construire. Dans l’hypothèse d’une mesure
 conservatoire subséquente prise en vertu de l’article 17, la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du régime
-des zones par le Grand Conseil, suite à la décision du département des constructions et des technologies de l'information (43) de refuser provisoirement la délivrance de l’autorisation
-de construire sollicitée. Le délai prévu par cette disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
+des zones par le Grand Conseil, suite à la décision du département(43) de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette
+disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
 7 Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas 0,07.
 Art. 12(1) Plans de zones
 1 Pour déterminer l’affectation du sol sur l’ensemble du territoire cantonal, celui-ci est réparti en zones, dont les périmètres sont fixés par des plans annexés à la présente loi.
@@ -203,10 +204,9 @@ Zones ordinaires
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
-
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut,
-en vue de la délivrance d’une autorisation de construire, autoriser le département des constructions et des technologies de l'information (43) à faire application des normes résultant de
-la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.
+en vue de la délivrance d’une autorisation de construire, autoriser le département(43) à faire application des normes résultant de la zone de développement, en lieu et place de celles de
+la zone à laquelle elle se substitue.
 Zones protégées
 
 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du
@@ -247,11 +247,10 @@ l’enquête publique un avant-projet de plan d’affectation du sol modifiant o
 Conseil d’Etat l’adoption d’un tel plan.
 Art. 13B(40) Sauvegarde des objectifs
 1 Lorsque l'adoption, la modification ou l'abrogation d'un plan d'affectation du sol paraît nécessaire, à l'effet de prévenir une construction qui serait de nature à compromettre des
-objectifs d'urbanisme ou la réalisation d'équipements publics, le département des constructions et des technologies de l'information (43) peut refuser une autorisation de construire
-sollicitée en vertu de l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Cette règle ne s’applique pas pour l’abrogation ou la modification d’un plan
-localisé de quartier en vigueur.Dans l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par un plan d'affectation adopté depuis moins de 10 ans au moment du
-dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à la modification
-ou l'abrogation dudit plan.
+objectifs d'urbanisme ou la réalisation d'équipements publics, le département(43) peut refuser une autorisation de construire sollicitée en vertu de l'article 1 de la loi sur les
+constructions et les installations diverses, du 14 avril 1988. Cette règle ne s’applique pas pour l’abrogation ou la modification d’un plan localisé de quartier en vigueur.Dans l'hypothèse
+où les terrains concernés par l'autorisation sollicitée sont régis par un plan d'affectation adopté depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente
+disposition n'est applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à la modification ou l'abrogation dudit plan.
 2 Il ne peut s’écouler plus de 2 années entre la décision de refus et l’adoption, la modification ou l’abrogation d’un plan d’affectation du sol, la mise à l’enquête du projet devant
 intervenir dans les 12 mois à compter de la décision de refus. A défaut, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d‘affectation du sol en
 vigueur, soit, dans les zones de développement, selon les normes de la zone ordinaire ou selon le plan d’affectation spécial en force.
@@ -260,7 +259,7 @@ réalisation d'équipements publics.
 4 Le délai cité à l’alinéa 2 est suspendu en cas de recours contre une décision prise dans le cadre de la procédure d’adoption du plan d’affectation; il en est de même en cas de
 référendum municipal ou cantonal.
 5 En zone de développement affectée à l’équipement public, le délai à l’échéance duquel le propriétaire reprend la libre disposition de son terrain selon les normes de la zone de fond
-est fixé par l’article 30 A, alinéa 3, aux conditions fixées par cette disposition.
+est fixé par l’article 30A, alinéa 3, aux conditions fixées par cette disposition.
 Art. 14(3) Loi sur les constructions et les installations diverses
 Les dispositions résultant des plans et règlements visés aux articles 12 et 13 sont complétées par celles de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
@@ -296,6 +295,7 @@ Avant-projet de loi
 1 L’avant-projet de loi doit être soumis à une enquête publique de 30 jours, annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis
 personnels sont envoyés par le département, sous pli recommandé, aux propriétaires des terrains compris dans le périmètre lorsque le nombre de communications individuelles
 n’excède pas 50.(30)
+
 Observations
 
 2 Pendant la durée de l’enquête, chacun peut prendre connaissance de l’avant-projet de loi à la mairie ou au département et adresser à ce dernier ses observations.
@@ -389,9 +389,9 @@ Plans localisés agricoles
 portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable,
 par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.(37)
 6 Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article
-16a, alinéa 3, de la loi fédérale, le département des constructions et des technologies de l'information(43) s’assure que cette requête répond sur le plan formel aux exigences légales et
-porte sur des périmètres désignés à cet effet par le plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le
-département est tenu d’élaborer, dans les meilleurs délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
+16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
+plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
+suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
 7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
 8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
@@ -402,8 +402,7 @@ l’enquête publique. Le silence de la commune vaut approbation sans réserve.(
 Art. 21(1) Constructions
 1 Les bâtiments d’habitation et les bâtiments d’exploitation doivent, en principe, être groupés.
 2 Sont considérés comme bâtiments d’habitation ceux nécessaires à l’exploitant, à sa proche famille ainsi qu’à ses employés.
-3 Le département des constructions et des technologies de l'information (43) peut assortir l’autorisation de construire d’autres conditions ou charges propres à assurer le maintien des
-constructions et installations à leur affectation agricole.
+3 Le département (43) peut assortir l’autorisation de construire d’autres conditions ou charges propres à assurer le maintien des constructions et installations à leur affectation agricole.
 
 Section 3(38) Zones de hameaux
 Art. 22(38) Zone de hameaux
@@ -428,8 +427,8 @@ Section 5(38) Zones de verdure et de délassement
 Art. 24(1) Zone de verdure
 1 La zone de verdure comprend les terrains ouverts à l’usage public et destinés au délassement, ainsi que les cimetières.
 2 Les constructions, installations et défrichements sont interdits s’ils ne servent l’aménagement de lieux de délassement de plein air, respectivement de cimetières.
-3 Toutefois, si la destination principale est respectée, le département des constructions et des technologies de l'information (43) peut exceptionnellement, après consultation de la
-commission d’urbanisme, autoriser des constructions d’utilité publique dont l’emplacement est imposé par leur destination, et des exploitations agricoles.
+3 Toutefois, si la destination principale est respectée, le département (43) peut exceptionnellement, après consultation de la commission d’urbanisme, autoriser des constructions
+d’utilité publique dont l’emplacement est imposé par leur destination, et des exploitations agricoles.
 Zones sportives
 
 4 Les zones sportives sont destinées à des terrains de sports et aux installations liées à la pratique du sport. La construction de bâtiments d’une certaine importance, tels que tribunes,
@@ -455,13 +454,12 @@ e) localisation compatible avec la sauvegarde des intérêts prépondérants de 
 
 Section 6(38) Dérogations
 Art. 26(36) Dérogations en zone à bâtir
-1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département des constructions et des technologies de l'information (43) peut
-déroger aux dispositions des articles 18 et 19 quant à la nature des constructions.
+1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département (43) peut déroger aux dispositions des articles 18 et 19 quant à
+la nature des constructions.
 Constructions en limite de zones
 
 2 Lorsque l’implantation d’une construction est prévue à proximité immédiate ou lorsqu’elle chevauche une limite de zones sur un terrain situé dans une zone à bâtir, limitrophe d’une
-zone à bâtir 3 ou 4, le département des constructions et des technologies de l'information(43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction
-prévue des normes applicables à cette dernière zone.
+zone à bâtir 3 ou 4, le département (43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction prévue des normes applicables à cette dernière zone.
 3 Cette dérogation n’entraîne pas de modification des limites de zones.
 Art. 27(36) Dérogations hors des zones à bâtir
 Hors des zones à bâtir, en dérogation à l’article 20, une autorisation ne peut être délivrée pour une nouvelle construction ou installation ou pour tout changement d’affectation que :
@@ -475,18 +473,17 @@ Art. 27B(36) Activités accessoires non agricoles hors de la zone à bâtir
 Les activités accessoires non agricoles hors de la zone à bâtir sont autorisées en application des articles 24b de la loi fédérale et 40 de l’ordonnance fédérale et aux conditions fixées
 par ces dispositions.
 Art. 27C(36) Constructions et installations existantes sises hors de la zone à bâtir et devenues non conformes à l’affectation de la zone
-1 Le département des constructions et des technologies de l'information (43) peut autoriser la rénovation, la transformation partielle, l’agrandissement mesuré ou la reconstruction de
-constructions ou installations qui ont été érigées ou transformées conformément au droit matériel en vigueur à l’époque, mais qui sont devenues contraires à l’affectation de la zone à la
-suite d’une modification de la législation ou des plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi fédérale et 41 à 43 de l'ordonnance fédérale et aux conditions
-fixées par ces dispositions.
+1 Le département (43) peut autoriser la rénovation, la transformation partielle, l’agrandissement mesuré ou la reconstruction de constructions ou installations qui ont été érigées ou
+transformées conformément au droit matériel en vigueur à l’époque, mais qui sont devenues contraires à l’affectation de la zone à la suite d’une modification de la législation ou des
+plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi fédérale et 41 à 43 de l'ordonnance fédérale et aux conditions fixées par ces dispositions.
 2 Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4 e zone. Les autres constructions existantes sont régies par les normes de la 5 e
 zone.
 Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
-1 Le département des constructions et des technologies de l'information (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement
-complet d’affectation de constructions ou installations dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
-
+1 Le département (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement complet d’affectation de constructions ou installations
+dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976, à savoir :
+
 a) le classement;
 b) la mise à l'inventaire, dans les limites fixées par le règlement d'application de la présente loi;
 c) le maintien par un plan de site.
@@ -576,12 +573,12 @@ Voie de recours
 Titre IV(1) Restrictions de droit public
 Art. 31(1) Restrictions à la propriété
 Les restrictions au droit de propriété instituées par l’article 19, alinéas 5 et 6, existent sans inscription au registre foncier. Toutefois, il peut en être fait mention sur la seule réquisition du
-département des constructions et des technologies de l'information(43) dès l’approbation des plans d’affectation par le Grand Conseil.
+département(43) dès l’approbation des plans d’affectation par le Grand Conseil.
 
 Titre V(3) Dispositions finales et voies de recours
-
 Art. 32(3) Plans de zones
 1 Les plans de zones de construction au sens de l’article 10 de la loi originale sur les constructions et les installations diverses, du 25 mars 1961, ayant force de loi au moment de
+
 l’entrée en vigueur de la présente loi constituent les plans de zones annexés(a) à celle-ci au sens de l’article 12.
 2 A la 5 e zone résidentielle (5 e zone A) et à la 5 e zone agricole (5 e zone B) telles que définies par la loi originale sur les constructions et les installations diverses, du 25 mars 1961,
 correspondent dorénavant les périmètres désignés respectivement sous les vocables de 5e zone (art. 19, al. 3) et la zone agricole (art. 20).
@@ -589,8 +586,8 @@ Art. 33(1) Plans communaux
 Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de
 zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
-Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département des
-constructions et des technologies de l'information (43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
+Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département (43)
+prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i de la
 présente loi peuvent faire l’objet d’un recours au Tribunal administratif. (28)
@@ -786,13 +783,16 @@ a. : 26A
 11/1 phr. 2;
 a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 49. n.t. : 15/2
+50. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 
 03.04.2009
 
 09.06.2009
 
 18.09.2009
+18.05.2010
 
 24.11.2009
+18.05.2010
 
 Modifications et commentaire :
