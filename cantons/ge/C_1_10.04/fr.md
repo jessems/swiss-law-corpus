@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.04"
 title: "Règlement d’application de l’article 16 de la loi sur l’instruction publique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/174369/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/174370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31325"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ Tableau historique
 du 3 juin 1998
 (Entrée en vigueur : 11 juin 1998)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Activités, buts et coordination
 Art. 1 Activités déléguées
-Le département de l’instruction publique (ci-après : département) délègue au Conservatoire de musique, au Conservatoire populaire et à l’Institut Jaques-Dalcroze la réalisation de
-certaines tâches d’enseignement et de formation artistique dans les domaines de la musique, de la danse, de la rythmique et de l’art dramatique.
+Le département de l’instruction publique, de la culture et du sport (4) (ci-après : département) délègue au Conservatoire de musique, au Conservatoire populaire et à l’Institut JaquesDalcroze la réalisation de certaines tâches d’enseignement et de formation artistique dans les domaines de la musique, de la danse, de la rythmique et de l’art dramatique.
 Art. 2 Activités subventionnées
 Le département subventionne d’autres organismes privés à but non lucratif pour d’autres formations artistiques qui ne sont pas offertes par les organismes visés à l’article 1.
 Art. 3 Activités propres du département
@@ -54,7 +53,7 @@ Art. 7 Plans d’études – Certification
 Chapitre III Activités déléguées et subventionnées – mandats de prestations
 Art. 8 Principes
 1 Le département procède par la voie de la conclusion de mandats de prestations, au sens de l’article 5 de la loi sur l’accès et l’encouragement à la culture, du 20 juin 1996 (ci-après :
-loi), et/ou du subventionnnement direct ou indirect.
+la loi), et/ou du subventionnnement direct ou indirect.
 2 Les compétences du Grand Conseil, notamment en matière de budget, sont réservées.
 Art. 9 Contenu
 1 Le mandat de prestations doit préciser :
@@ -120,12 +119,15 @@ Entrée en vigueur
 04.10.2004
 27.08.2008
 11.11.2008
+18.05.2010
 
 01.10.2004
 01.01.2009
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : 15
 2. a. : 4/2 (d.: 4/3 >> 4/2), chap. V, 13, 14
 3. n.t. : rectification selon 7C/1, B 2 05 (11/3, 15)
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
