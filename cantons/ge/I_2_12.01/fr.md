@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/175273/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -19,11 +19,12 @@ Tableau historique
 du 31 octobre 1950
 (Entrée en vigueur : 5 novembre 1950)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : la loi), (7)
 arrête :
 Art. 1 (13) Délégation de compétences
-Conformément à l'article 17, alinéa 1, de la loi, et sur délégation du Conseil d'Etat, le département des institutions (ci-après : département) est compétent pour :
+Conformément à l'article 17, alinéa 1, de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (14) (ci‑après : département) est
+compétent pour :
 a) dresser le tableau officiel de chacune des professions (art. 1 de la loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations (art. 2 de la loi);
 c) refuser les autorisations (art. 3 de la loi);
@@ -88,8 +89,8 @@ s’adressent dans l’exercice de leur profession.
 2 Cette carte, qui est munie d’une photographie du type passeport, indique la profession du titulaire (agent de renseignements commerciaux, détective privé ou employé). Elle ne doit
 contenir aucune expression qui puisse laisser supposer qu’il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
 3 La carte de légitimation est délivrée par le département contre un émolument de 100 F (60 F pour un duplicata). (12)
-4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au département. (12)
 
+4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au département. (12)
 Art. 17
 Les agents de renseignements ont l’obligation de communiquer au département (11) l’état civil complet des personnes qu’ils emploient, ainsi que tout changement survenu dans leur
 personnel.
@@ -98,8 +99,8 @@ Art. 18 Renseignements fournis aux détectives privés par l’administration
 peuvent cependant le faire lorsqu’il s’agit de renseignements secrets (art. 320 CPS) ou lorsqu’il peut en résulter un préjudice quelconque pour des tiers.
 2 En cas d’abus, cette faculté est supprimée temporairement ou définitivement, sans préjudice des sanctions administratives ou pénales pouvant en découler (art. 16 de la loi).
 Art. 19 Commission de surveillance des agents en fonds de commerce
-Tous les quatre ans (2), les agents en fonds de commerce sont convoqués en temps utile par le département (11) pour élire deux membres titulaires et un suppléant de la commission
-de surveillance (art. 10 de la loi).
+Tous les 4 ans(2), les agents en fonds de commerce sont convoqués en temps utile par le département (11) pour élire deux membres titulaires et un suppléant de la commission de
+surveillance (art. 10 de la loi).
 Art. 20 Election (12)
 1 Ne sont électeurs et éligibles que les agents en fonds de commerce et les agents d'affaires inscrits sur le tableau officiel dressé par le département. (12)
 2 L’élection a lieu au bulletin secret. Sont élus ceux qui obtiennent le plus grand nombre de voix. En cas d’égalité, le candidat le plus âgé l’emporte.
@@ -162,8 +163,10 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+18.05.2010
 
 01.08.2009
+18.05.2010
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -181,3 +184,4 @@ Modifications :
 n.t. : 1, 4, 5/1, 6, 7/1, 7/2, 16/3, 16/4, 20/1;
 a. : 8
 13. n.t. : 1
+14. n.t. : rectification selon 7C/1, B 2 05 (1)
