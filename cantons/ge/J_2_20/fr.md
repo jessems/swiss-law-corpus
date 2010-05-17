@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20"
 title: "Loi en matière de chômage"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/172896/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/172897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31187"
 format: "pdf"
 ---
@@ -212,11 +212,13 @@ Chapitre IV(3) Allocation de retour en emploi
 Art. 30(3) Principe
 1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active
 dans le canton de Genève. L’autorité compétente peut également proposer une telle mesure de sa propre initiative. (5)
-2 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante au sens de l’article 44 peuvent également bénéficier de cette mesure pendant une durée de 6
-mois au maximum. Les articles 31, 34 à 38 leur sont applicables.
-3 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à
-disposition des chômeurs.
-4 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées.
+2 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 1, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi
+fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(14)
+3 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante au sens de l’article 44 peuvent également bénéficier de cette mesure pendant une durée de 6
+mois au maximum. Les articles 31, 34 à 38 leur sont applicables.(14)
+4 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à
+disposition des chômeurs.(14)
+5 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées. (14)
 Art. 31(9) Domiciliation
 1 Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant
@@ -227,7 +229,7 @@ Art. 32(12) Conditions
 2 Si l'employeur met un terme au contrat de travail avant la fin de la durée totale de la mesure au sens de l'article 35, il est tenu de restituer à l'Etat la participation au salaire reçue.
 Sont réservés les cas de résiliation immédiate du contrat de travail pour justes motifs au sens de l'article 337 du code des obligations.
 3 Le chômeur doit en outre :
-a) avoir épuisé son droit aux indemnités fédérales;
+a) avoir épuisé son droit aux indemnités fédérales, au sens de l’article 30, alinéa 2; (14)
 b) ne pas avoir bénéficié de prestations cantonales au sens de l’article 7, lettres b et c, de la présente loi au cours des 5 années précédant le dépôt de la demande;
 c) être apte au placement;
 d) ne pas avoir subi, pendant le délai-cadre d'indemnisation fédérale, de suspension du droit à l'indemnité de 31 jours et plus pour les motifs énumérés à l'article 30, alinéa 1,
@@ -247,10 +249,10 @@ nombre ne doit en aucun cas être supérieur à celui des entreprises privées.
 4 Le département veille à ne pas favoriser les entreprises et les services d'Etat, autres collectivités ou entités publiques qui abusent de cette mesure.
 Art. 35 Durée de la mesure
 1 L’allocation de retour en emploi est versée pendant une durée de :
+
 a) 12 mois consécutifs au maximum pour les chômeurs de moins de 55 ans au moment du dépôt de la demande;
 b) 24 mois consécutifs au maximum pour les chômeurs de 55 ans et plus au moment du dépôt de la demande. (12)
 2 Sont réservés les cas d'interruptions de mesures sans faute de l'intéressé. Le Conseil d'Etat fixe les règles applicables. (12)
-
 Art. 36(3) Montant des allocations
 1 L’autorité compétente verse l’allocation de retour en emploi sous forme d’une participation au salaire.
 2 Le salaire déterminant pour le versement de l’allocation est plafonné au montant maximum du gain mensuel assuré dans l’assurance-accidents obligatoire.
@@ -293,9 +295,9 @@ d) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en
 présente loi;
 e) répondre, en matière de domiciliation, aux exigences de l’article 43 de la présente loi.
 Art. 45(12) Durée
-1 Le programme cantonal d’emploi et de formation est limité à une durée de six mois.
-2 Pour les chômeurs de 55 ans et plus, cette durée peut être portée à douze mois.
-3 A titre exceptionnel, la durée de la mesure peut être prolongée de six mois au maximum, si les possibilités de retour à l'emploi en sont augmentées de façon significative. Le chômeur
+1 Le programme cantonal d’emploi et de formation est limité à une durée de 6 mois.
+2 Pour les chômeurs de 55 ans et plus, cette durée peut être portée à 12 mois.
+3 A titre exceptionnel, la durée de la mesure peut être prolongée de 6 mois au maximum, si les possibilités de retour à l'emploi en sont augmentées de façon significative. Le chômeur
 ne dispose d'aucun droit à obtenir une telle prolongation.
 4 La durée du programme d'emploi et de formation accomplie durant le délai-cadre d'indemnisation fédérale est imputée sur les durées maximales prévues aux alinéas 1 et 2.
 Art. 45A(12) Procédure
@@ -318,16 +320,18 @@ Chapitre VA(12) Programme d'emplois de solidarité sur le marché complémentair
 Art. 45D(12) Principe
 1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué.
 2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses.
-3 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée.
+3 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 2, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi
+fédérale même s'ils bénéficient d'une augmentation temporaire du nombre maximal de leurs indemnités journalières en vertu de l'article 27, alinéa 5, de la loi fédérale.(14)
+4 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée. (14)
 Art. 45E (12) Organisation
 1 Le département organise la mise à disposition de ces emplois en mandatant à cet effet des institutions privées ou associatives, à but non lucratif, poursuivant des buts d'intérêt
 collectif et déployant des activités sur le marché complémentaire de l'emploi.
 2 Les projets retenus doivent répondre à une utilité sociale et dégager, dans la mesure du possible, des moyens financiers propres qui permettent de couvrir tout ou partie de leurs
+
 coûts. Ils doivent viser à l'insertion professionnelle des demandeurs d'emploi.
 3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises commerciales genevoises, en particulier celles régies par des conventions
 collectives de travail.
 4 Le département demande le préavis du Conseil de surveillance du marché de l’emploi sur les mandats attribués, les projets et les activités retenus.
-
 Art. 45F(12) Nombre d'emplois
 1 L'Etat fixe, dans le cadre de l'élaboration de son budget annuel, l'enveloppe à disposition de ce programme et le nombre d'emplois de solidarité qu'il devrait permettre de créer sur le
 marchécomplémentaire de l'emploi.
@@ -405,11 +409,11 @@ Art. 54(3) Evaluation
 (12)
 
 2 Cette évaluation, présentée sous forme de rapport divers au Grand Conseil, contient une appréciation sur les résultats obtenus par ces mesures et leur incidence budgétaire. (12)
+
 3 Le Conseil d’Etat propose, le cas échéant, toute mesure utile ainsi que les adaptations législatives qui seraient nécessaires .
 
 Titre VII Dispositions finales et transitoires
 Art. 55(3) Exécution
-
 Le Conseil d’Etat prend toutes les mesures nécessaires pour l’exécution de la présente loi, notamment celles relatives à la procédure et aux organes compétents.
 Art. 55A(5) Dispositions transitoires
 1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la
@@ -480,6 +484,10 @@ IV (note), 54/1, 54/2, 58;
 a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section I du chap. V du titre III, section II du chap. V du titre III, section III du chap. V du titre III, 49/4
 13. n. : 51/3
 25.01.2008
+14. n. : (d. : 30/2-4 >> 30/3-5) 30/2,
+19.03.2010
+(d. : 45D/3 >> 45D/4) 45D/3;
+n.t. : 32/3a
 
 01.01.1995
 22.06.1996
@@ -501,3 +509,4 @@ Modifications :
 01.02.2008
 
 08.04.2008
+18.05.2010
