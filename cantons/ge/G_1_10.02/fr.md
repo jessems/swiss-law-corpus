@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2009-09-10"
-source: "https://www.lexfind.ch/tolv/173363/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/173364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 22 octobre 1997
 (Entrée en vigueur : 1 er novembre 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 63, 125 et 133 de la loi fédérale sur l'armée et l'administration militaire, du 3 février 1995;
 vu l'ordonnance du Conseil fédéral sur le tir hors du service, du 5 décembre 2003;
 vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur le tir hors du service, du 11 décembre 2003;
@@ -35,9 +35,9 @@ le déroulement des exercices obligatoires et volontaires, les performances mini
 2 Il définit également – en tenant compte des impératifs de la sécurité et de la protection de l’environnement, de la nature et du paysage – les exigences concernant l’emplacement, la
 construction, l’entretien et l’utilisation des installations de tir à 300, 50 et 25 m servant globalement ou partiellement aux tirs hors du service et où sont tirées des munitions
 d’ordonnance.
-Art. 2 Compétences et tâches du département du territoire (6)
-1 Le département du territoire (ci-après : le département) (5) est l’autorité responsable des tirs hors du service exécutés sur le territoire genevois avec des armes et des munitions
-d’ordonnance.(1)
+Art. 2 Compétences et tâches du département de la sécurité, de la police et de l’environnement (9)
+1 Le département de la sécurité, de la police et de l’environnement (9) (ci‑après : département) est l’autorité responsable des tirs hors du service exécutés sur le territoire genevois avec
+des armes et des munitions d’ordonnance.(1)
 2 Plus particulièrement, le département :
 a) propose au Conseil d’Etat, après consultation de l’officier fédéral de tir, la nomination du président et des membres de la commission cantonale de tir;
 b) statue, après avoir requis les avis de l’officier fédéral de tir de la commission cantonale de tir, sur la reconnaissance des sociétés de tir; approuve formellement leurs statuts;
@@ -62,7 +62,7 @@ Art. 3 Compétences, tâches
 organisés par les sociétés et du contrôle des rapports; elle doit en outre renseigner les autorités responsables sur l’état d’entretien des installations de tir.
 2 Les cours pour tireurs restés sont organisés par la commission cantonale de tir, sous la responsabilité de l'officier fédéral de tir compétent. (8)
 Art. 4 (1) Composition
-Le président et les membres de cette commission sont, sur proposition du département, (5) nommés par le Conseil d’Etat pour la durée de la législature. Ils sont majoritairement choisis
+Le président et les membres de cette commission sont, sur proposition du département (5), nommés par le Conseil d’Etat pour la durée de la législature. Ils sont majoritairement choisis
 dans le corps des officiers ou des sous-officiers et doivent justifier d’une expérience de plusieurs années dans la direction du tir hors du service.
 Art. 5 Rapports d’instruction
 1 Chaque année avant le début de la saison des tirs, le président convoque successivement à un rapport d’instruction :
@@ -75,7 +75,7 @@ Le président et les membres de la commission sont rétribués par la Confédér
 
 Chapitre III Sociétés de tir – Obligations
 Art. 7 Reconnaissance par l’autorité militaire cantonale
-1 Les sociétés de tir ne peuvent organiser des exercices que si elles ont été reconnues par le département, (5) lequel prend préalablement les avis de l’officier fédéral de tir et de la
+1 Les sociétés de tir ne peuvent organiser des exercices que si elles ont été reconnues par le département (5), lequel prend préalablement les avis de l’officier fédéral de tir et de la
 commission cantonale de tir.(1)
 2 Seules peuvent être homologuées les sociétés qui :
 a) satisfont aux conditions des articles 60 et suivants du code civil suisse;
@@ -107,9 +107,9 @@ Toute dissolution d’une société doit être immédiatement portée à la conn
 
 Chapitre IV Installations de tir
 Art. 11 Autorités compétentes
-1 Les exercices de tir hors du service avec armes d’ordonnance et munitions de combat ne peuvent être exécutés que dans des installations agréées par le département. (5)
+1 Les exercices de tir hors du service avec armes d’ordonnance et munitions de combat ne peuvent être exécutés que dans des installations agréées par le département (5).
 2 Les tirs effectués avec des armes d’autres calibres et sur des emplacements non reconnus par l’autorité militaire cantonale sont soumis à une autorisation à requérir auprès du
-département des institutions(5).
+département(9).
 Art. 12 Responsabilités des utilisateurs – Mesures de sécurité
 1 L’autorisation accordée par l’autorité militaire cantonale d’utiliser une installation de tir laisse subsister entière la responsabilité des sociétés utilisatrices ou de leurs membres en cas
 d’accidents ou de dommages imputables à leur imprudence ou à leur négligence.
@@ -141,7 +141,7 @@ c) la construction et l’entretien des installations proprement dites, qui comp
 d’installations permettant la même hauteur d’épaulement pour les trois positions de tir lorsque des pare-balles l’exigent,
 8° les dispositifs de barrages et d’avertissement,
 9° toutes les mesures techniques ou de dépollution exigées par la législation fédérale et cantonale sur la protection de l’environnement. (8)
-3 Lorsqu’une commune ou une société envisagent de construire une nouvelle installation de tir, elles doivent en prévenir le département, (5) en précisant l’emplacement proposé et la
+3 Lorsqu’une commune ou une société envisagent de construire une nouvelle installation de tir, elles doivent en prévenir le département (5), en précisant l’emplacement proposé et la
 direction du tir. La requête émanant d’une société doit être acheminée au département par l’entremise de la commune, qui l’assortit de son préavis motivé. Après avoir soumis le
 dossier à l’officier fédéral de tir, le département statue sur l’opportunité et la faisabilité du projet.(1)
 Art. 15 Obligations des propriétaires
@@ -151,7 +151,7 @@ Art. 16 Travaux de modification
 2 En cas d’inobservation de ces dispositions, le département peut ordonner, aux frais du propriétaire, les changements jugés nécessaires aux travaux exécutés sans autorisation.
 3 Pour un projet modifiant notablement les installations, qu’il s’agisse d’un assainissement ou d’une modernisation, qu’une subvention soit sollicitée ou non, un dossier doit être
 constitué par un architecte inscrit au tableau des mandataires professionnellement qualifiés, comprenant :
-a) une copie de l’autorisation définitive de construire délivrée par le département des constructions et des technologies de l'information; (5)
+a) une copie de l’autorisation définitive de construire délivrée par le département des constructions et des technologies de l'information (5);
 b) un descriptif précis des travaux, devis détaillés et estimatif global des coûts;
 c) un jeu complet de plans;
 d) la prévision des niveaux sonores d’immission;
@@ -171,7 +171,7 @@ c) à la couverture de la part incombant aux communes des travaux d’améliorat
 Art. 18 Commission paritaire de gestion des fonds (1)
 1 Les fonds visés à l’article 17 sont administrés par une commission de gestion de 10 membres, réunissant à parité des représentants du canton et des communes. (2)
 2 Appartiennent à cette commission :
-a) en qualité de représentants du canton:
+a) en qualité de représentants du canton :
 1° le conseiller d'Etat chargé du département (qui la préside),
 2° le directeur du service des affaires militaires,
 3° le président de la commission cantonale de tir,
@@ -189,9 +189,9 @@ b) en qualité de représentants des communes :
 ponctuel.
 5 La commission se réunit selon les besoins.
 6 Ses attributions consistent notamment à :
-veiller à une affectation des fonds recueillis conforme aux objectifs énoncés à l'article 17, alinéa 2, du présent règlement et fixer, en fonction des besoins, les montants dévolus au
-financement des opérations en découlant;
-donner son accord de principe au sujet des subventions sollicitées en vertu de l'article 17, alinéa 2, du présent règlement et statuer sur leur montant. (6)
+a) veiller à une affectation des fonds recueillis conforme aux objectifs énoncés à l'article 17, alinéa 2, du présent règlement et fixer, en fonction des besoins, les montants dévolus
+au financement des opérations en découlant;
+b) donner son accord de principe au sujet des subventions sollicitées en vertu de l'article 17, alinéa 2, du présent règlement et statuer sur leur montant. (6)
 7 Le département (5) assure le secrétariat de la commission. Il est chargé de réunir les informations, de constituer les dossiers et d’émettre les préavis techniques et d’opportunité lui
 permettant de délibérer et rendre ses décisions en connaissance de cause.(1)
 Art. 19(8) Stand cantonal de Bernex
@@ -209,7 +209,7 @@ Art. 21 Clause abrogatoire
 Le règlement d’application de l’ordonnance du Conseil fédéral sur le tir hors du service, du 22 octobre 1946, est abrogé.
 Art. 22 Entrée en vigueur
 1 Le présent règlement entre en vigueur le 1 er novembre 1997.
-2 Le département du territoire (5) est chargé de son exécution. (1)
+2 Le département de la sécurité, de la police et de l’environnement (9) est chargé de son exécution. (1)
 
 RSG
 
@@ -227,13 +227,6 @@ Entrée en vigueur
 
 01.11.1997
 
-1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
-2. n.t. : 15, 17/1, 18/1, 18/6
-3. n.t. : 17/3a
-4. n.t. : 18/2a 2°-3°, 19/1
-5. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 7, 8, 10, 11, 12, 14, 16, 17, 18, 19, 20, 22)
-6. n.t. : 1 o -6o cons., 1/3, 2 (note), 2/2k, 7/2b, 7/2g, 17/1, 18/2a, 18/6, 19;
-
 10.02.1999
 03.05.2000
 24.11.2004
@@ -248,16 +241,26 @@ Entrée en vigueur
 30.05.2006
 01.01.2007
 
-a. : 5/2, 17/2 (d. : 17/3 >> 17/2)
-7. n.t. : rectification selon 7C/1, B 2 05 (18/2a 4°, 19/1)
-8. n. : 3/2, 14/2c 9°;
-n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
-a. : 1/3
-
 11.11.2008
 02.09.2009
 
 11.11.2008
 10.09.2009
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
+1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
+2. n.t. : 15, 17/1, 18/1, 18/6
+3. n.t. : 17/3a
+4. n.t. : 18/2a 2°-3°, 19/1
+5. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 7, 8, 10, 11, 12, 14, 16, 17, 18, 19, 20, 22)
+6. n.t. : 1 o -6o cons., 1/3, 2 (note), 2/2k, 7/2b, 7/2g, 17/1, 18/2a, 18/6, 19;
+a. : 5/2, 17/2 (d. : 17/3 >> 17/2)
+7. n.t. : rectification selon 7C/1, B 2 05 (18/2a 4°, 19/1)
+8. n. : 3/2, 14/2c 9°;
+n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
+a. : 1/3
+9. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 11/2, 22/2)
