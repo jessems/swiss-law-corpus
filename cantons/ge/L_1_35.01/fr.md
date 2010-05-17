@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/171884/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ Tableau historique
 du 20 décembre 1978
 (Entrée en vigueur : 6 janvier 1979)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 10 de la loi générale sur les zones de développement, du 29 juin 1957 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 10 de la loi générale sur les zones de développement, du 29 juin 1957 (ci-après : la loi),
 arrête :
 
 Chapitre I Etudes et projets
 Art. 1 (6) Etudes directrices
-Le département du territoire peut dresser, en collaboration avec la commission d'urbanisme, des études directrices contenant les indications générales nécessaires à l'établissement
-ultérieur de projets de plans localisés de quartier.
+Le département des constructions et des technologies de l’information (9) (ci‑après : département) peut dresser, en collaboration avec la commission d'urbanisme, des études
+directrices contenant les indications générales nécessaires à l'établissement ultérieur de projets de plans localisés de quartier.
 Art. 2 (6) Plans localisés de quartier
 1 Les projets de plans localisés de quartier sont élaborés, au fur et à mesure des besoins, selon les modalités fixées par l’article 5A de la loi.
 2 En règle générale, les éléments d’un projet de plan localisé de quartier sont déterminés à partir de l’analyse des composantes de la demande de renseignement.
@@ -55,17 +55,16 @@ articles 3, 4 et 5 de la loi.(6)
 
 Chapitre II Procédure
 Art. 4 Communication des conditions
-Lorsque le plan localisé de quartier (5) a été approuvé, le département des constructions et des technologies de l'information (5) informe le requérant en autorisation de construire des
-conditions à remplir et l’invite à présenter le plan financier de l’opération projetée.
+Lorsque le plan localisé de quartier (5) a été approuvé, le département (5) informe le requérant en autorisation de construire des conditions à remplir et l’invite à présenter le plan
+financier de l’opération projetée.
 Art. 5 Décision du Conseil d’Etat
 Après examen de la demande définitive en autorisation de construire, le Conseil d’Etat fixe les conditions particulières conformément aux articles 4 et 5 de la loi et statue sur
 l’application au projet présenté des normes de la zone de développement considérée.
 Art. 6 Autorisation de construire
-L’autorisation de construire n’est délivrée par le département des constructions et des technologies de l'information (5) que si toutes les conditions imposées sont remplies ou leur
-réalisation garantie de manière appropriée.
+L’autorisation de construire n’est délivrée par le département (5) que si toutes les conditions imposées sont remplies ou leur réalisation garantie de manière appropriée.
 Art. 7 Modification ou complément
-Lors d’une demande de modification ou de complément d’importance secondaire, le département des constructions et des technologies de l'information (5) peut délivrer d’emblée
-l’autorisation de construire en se référant aux conditions particulières fixées pour le projet principal, qui sont applicables par analogie.
+Lors d’une demande de modification ou de complément d’importance secondaire, le département (5) peut délivrer d’emblée l’autorisation de construire en se référant aux conditions
+particulières fixées pour le projet principal, qui sont applicables par analogie.
 
 Chapitre III Taxes d’équipement
 Art. 8 (4) Principe
@@ -99,8 +98,7 @@ Art. 11A(4) Exonération
 L'Etat, les communes, les établissements ou fondations de droit public sont exonérés des taxes d'équipement liées à la réalisation d’équipements publics socio-culturels, tels qu'écoles
 ou crèches, autres que du logement.
 Art. 11B(4) Taxation
-La taxation s'opère sur la base d'un bordereau notifié par le département des constructions et des technologies de l'information (5) (ci-après : le département) simultanément à la
-délivrance d'une autorisation définitive de construire. L'article 11C est réservé.
+La taxation s'opère sur la base d'un bordereau notifié par le département (5) simultanément à la délivrance d'une autorisation définitive de construire. L'article 11C est réservé.
 Art. 11C(4) Perception
 1 La créance découlant de la taxe visée à l'article 11A est exigible au plus tard lors de l'ouverture du chantier de construction découlant de l'autorisation de construire considérée.
 2 Toutefois, conformément à l’article 3, alinéa 10, de la loi, en cas de défaillance de la commune relative à son obligation d’équiper, et dans les cas où les propriétaires font l’avance des
@@ -111,7 +109,7 @@ Art. 11D(4) Prescription
 La taxe d'équipement se prescrit par dix ans à compter de sa notification; l'article 22 est cependant réservé.
 Art. 11E (4) Révision
 Au cas où, postérieurement à la décision de taxation, l'un des éléments entrant dans le calcul de celle-ci subit une modification de nature à entraîner une modification de l'ordre de 10%
-du montant de la taxe, le départementpeut, d'office ou à la demande de la commune ou du propriétaire concerné, procéder à une révision de la taxe.
+du montant de la taxe, le département peut, d'office ou à la demande de la commune ou du propriétaire concerné, procéder à une révision de la taxe.
 
 Chapitre IV Remaniement parcellaire
 Art. 12 Principe
@@ -256,6 +254,7 @@ Entrée en vigueur
 17.12.2007
 11.11.2008
 23.11.2009
+18.05.2010
 
 30.06.1988
 01.10.1992
@@ -265,6 +264,7 @@ Entrée en vigueur
 29.12.2007
 11.11.2008
 01.12.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 15-16
@@ -275,3 +275,4 @@ Modifications :
 6. n. : 25/3; n.t. : 1, 2, 3/2
 7. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 8. n. : chap. IVA, 12A, 12B
+9. n.t. : rectification selon 7C/1, B 2 05 (1)
