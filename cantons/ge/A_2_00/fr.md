@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/176713/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -103,7 +103,7 @@ Art. 16(75) Autorités compétentes pour le décerner
 1 Sont compétents pour décerner des mandats d’amener contre celui qui est soupçonné d’un crime ou d’un délit :
 a) le procureur général;
 b) le juge d’instruction;
-c) le conseiller d’Etat chargé du département des institutions;
+c) le conseiller d’Etat chargé du département de la sécurité, de la police et de l'environnement (125);
 d) le chef de la police et les officiers de police désignés par la loi.
 2 En cas de flagrant délit, les autres officiers de police et les maires peuvent également décerner des mandats d’amener.
 Art. 17(75) Mandat d’arrêt
@@ -1688,6 +1688,7 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 123. n. : 106/1c, 182/5; a. : 106/4, 106/5
 124. n. : (d. : 48/2-4 >> 48/3-6) 48/2-4, 48/5;
 a. : 48/3
+125. n.t. : rectification selon 7C/1, B 2 05 (16/1c)
 
 21.05.2006
 24.09.2006
@@ -1714,3 +1715,7 @@ a. : 48/3
 13.01.2009
 07.03.2009
 01.01.2010
+
+18.05.2010
+
+18.05.2010
