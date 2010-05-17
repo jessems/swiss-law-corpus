@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/170861/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/170862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -137,8 +137,8 @@ Valeur d’acquisition
 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale.
 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi
 déterminante pour fixer la durée de possession.
-4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département pour la
-perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des
+finances (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant
 l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant
 l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231)
@@ -1279,12 +1279,12 @@ a) dès la remise du bordereau pour les droits de succession;
 b) dès l’enregistrement de l’acte ou dès la notification du bordereau pour les droits d’enregistrement dans les cas où l’administration est appelée à en établir.
 2 La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a lieu, dépôt des pièces justificatives.
 Art. 265 Recours
-Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de
-trente jours dès la notification qui lui en est faite par lettre ordinaire.
+Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de 30
+jours dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département des institutions (216) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité, de la police et de l’environnement (232) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1879,7 +1879,7 @@ entamé restant dû.
 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l’Etat.
 7 L'Etat peut déléguer la perception de l'impôt aux communes. (220)
 Art. 392 Marque de contrôle
-1 Tout chien doit porter à son collier une marque officielle de contrôle, annuelle et numérotée. Cette marque est délivrée par le département des finances. (184) Elle est distincte d’une
+1 Tout chien doit porter à son collier une marque officielle de contrôle, annuelle et numérotée. Cette marque est délivrée par le département des finances (184). Elle est distincte d’une
 année à l’autre.
 2 Tout propriétaire ou tout détenteur de chien a l’obligation de le munir de cette marque, même lorsque la propriété ou la détention ne commence qu’au cours de l’année.
 3 Tout contrevenant au présent article est passible des pénalités prévues à l’article 395.
@@ -1892,7 +1892,7 @@ Art. 395 Fourrière
 propriétaire ne le réclame pas.(212)
 2 Le Conseil d’Etat est autorisé à réduire ce délai de réclamation si les circonstances l’exigent.
 3 La restitution du chien n’a lieu que sur le vu du récépissé de l’impôt et du paiement d’une amende qui peut s’élever à trois fois le montant de l’impôt.
-4 Cette amende est perçue par le département des institutions. (216)
+4 Cette amende est perçue par le département de la sécurité, de la police et de l’environnement (232).
 Art. 396 Sanctions
 1 Le propriétaire ou le détenteur dont le chien porte une marque appartenant à un tiers sera puni de l'amende. (218)
 Disparition de la marque
@@ -1945,7 +1945,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L’impôt est perçu par le département des institutions (216) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (232) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l’impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -2268,7 +2268,8 @@ b) 30% à l’Etat, pour être affecté à des activités et à des entreprises 
 Art. 444 Objet et perception
 1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215)
 2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible.
-3 Le département de l'économie et de la santé (216) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes. (159)
+3 Le département des affaires régionales, de l'économie et de la santé (232) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des
+recettes.(159)
 4 Cette taxe n’est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives
 constituées, en principe, depuis 2 ans. Le règlement d’application fixe le détail.(208)
 5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
@@ -2276,26 +2277,27 @@ Art. 445 (215) Taux
 La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
 [Art. 446, 447] (208)
 Art. 448 (159) Autorisation
-1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département de
 
-l'économie et de la santé(216), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les
-requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département de l'économie et de la santé(216) dans le délai fixé. (208)
+1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des
+affaires régionales, de l'économie et de la santé(232), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment
+en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé (232)
+dans le délai fixé.(208)
 2 Si les organisateurs n’ont pas accompli ces formalités dans le délai fixé, s’ils ne les ont accomplies qu’en partie ou s’ils ont refusé de fournir les renseignements et justifications
-demandés, ils peuvent être taxés d’office par le département de l'économie et de la santé(216), d’après les indications dont il dispose, cela sans préjudice des mesures administratives
-ou pénales dont ils peuvent être l’objet.
+demandés, ils peuvent être taxés d’office par le département des affaires régionales, de l'économie et de la santé(232), d’après les indications dont il dispose, cela sans préjudice des
+mesures administratives ou pénales dont ils peuvent être l’objet.
 3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
 Art. 449 (201)
 Art. 450 (218) Sanctions
 1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit
-des pauvres, notamment en refusant de fournir au département de l'économie et de la santé ou à ses représentants les renseignements nécessaires, ou fournissent des
-renseignements incomplets ou inexacts, seront punis de l'amende.
+des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé (232) ou à ses représentants les renseignements nécessaires, ou
+fournissent des renseignements incomplets ou inexacts, seront punis de l'amende.
 2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits
 éludés.
 Art. 451 (218)
 Art. 452 (159) Mesures administratives
-Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (216) peut ordonner la fermeture temporaire ou définitive de tout établissement qui
-refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(216) dans le délai fixé, ou qui a contrevenu à réitérées
-reprises aux dispositions du présent titre ou de ses règlements d’exécution.
+Indépendamment des sanctions pénales ci-dessus, le département des affaires régionales, de l'économie et de la santé (232) peut ordonner la fermeture temporaire ou définitive de tout
+établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département des affaires régionales, de l'économie et de la santé(232) dans le délai
+fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d’exécution.
 Art. 453 (159)
 Art. 454 (208)
 
@@ -2305,7 +2307,7 @@ Art. 455 (167) Principe
 contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F de la somme assurée par elles l’année précédente.
 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 Art. 456 (167) Obligation des compagnies d’assurance
-Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances, (184) le montant de la somme assurée l’année précédente.
+Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances (184), le montant de la somme assurée l’année précédente.
 Art. 457 (81) Répartition
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
@@ -2928,6 +2930,7 @@ a. : 425/2, 437
 230. n. : 415/4, 415/5; n.t. : 415/1
 231. n. : 80A;
 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
+232. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452)
 
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
@@ -2984,3 +2987,4 @@ n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
 27.09.2009 01.01.2009
 27.09.2009 01.01.2010
 27.09.2009 01.01.2010
+18.05.2010 18.05.2010
