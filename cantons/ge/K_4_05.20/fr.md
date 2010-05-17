@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 05.20"
 title: "Règlement sur la recherche biomédicale avec des personnes"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/178694/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31731"
 format: "pdf"
 ---
@@ -19,9 +19,10 @@ Tableau historique
 du 22 août 2006
 (Entrée en vigueur : 1 er septembre 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000 (ci-après : loi fédérale sur les produits thérapeutiques); vu l'ordonnance sur les essais cliniques
-de produits thérapeutiques, du 17 octobre 2001;vu la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci‑après : loi sur la transplantation), du 8 octobre 2004; (1)
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000 (ci-après : la loi fédérale sur les produits thérapeutiques);
+vu l'ordonnance sur les essais cliniques de produits thérapeutiques, du 17 octobre 2001;
+vu la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci‑après : la loi sur la transplantation), du 8 octobre 2004; (1)
 vu la loi sur la santé, du 7 avril 2006, (1)
 arrête :
 Art. 1 But
@@ -29,7 +30,8 @@ Le présent règlement a pour but de définir les modalités d'application des d
 a) de la loi sur la santé concernant les essais cliniques et épidémiologiques sans produits thérapeutiques;
 b) de la loi fédérale sur les produits thérapeutiques relative aux essais cliniques de produits thérapeutiques.
 Art. 2 Autorités compétentes
-1 Le département de l'économie et de la santé (ci-après : le département), soit pour lui le médecin cantonal et le pharmacien cantonal, est chargé de l'exécution du présent règlement.
+1 Le département des affaires régionales, de l'économie et de la santé (2) (ci‑après : département), soit pour lui le médecin cantonal et le pharmacien cantonal, est chargé de l'exécution
+du présent règlement.
 2 Le pharmacien cantonal est compétent pour les essais avec des produits thérapeutiques, le médecin cantonal pour les autres domaines de la recherche.
 Art. 3 Principe
 1 Tout essai clinique doit obtenir l'avis favorable d'une commission d'éthique.
@@ -42,7 +44,7 @@ Art. 4 Notification cantonale
 1 L'investigateur doit transmettre au médecin cantonal :
 a) le formulaire de notification dûment rempli;
 b) l'avis favorable de la commission d'éthique.
-2 Si le médecin cantonal n'émet aucune objection dans les trente jours après réception de l'annonce, l'essai peut commencer.
+2 Si le médecin cantonal n'émet aucune objection dans les 30 jours après réception de l'annonce, l'essai peut commencer.
 Art. 5 Essais cliniques de phase I
 Tout essai clinique de phase I doit se dérouler au sein d'un établissement médical.
 Art. 6 Registre
@@ -53,7 +55,7 @@ entre la fin d'une étude et le début d'une autre.
 4 Le pharmacien cantonal a accès en tout temps aux données du registre.
 Art. 7 Composition des commissions d'éthique
 Les commissions d'éthique doivent respecter, dans leur composition, les principes fixés à l'article 30 de l'ordonnance sur les essais cliniques de produits thérapeutiques, du 17 octobre
-2001. Elles doivent être composées d'au moins neuf membres.
+2001. Elles doivent être composées d'au moins 9 membres.
 Art. 8 Reconnaissance des commissions d'éthique
 1 Il est institué, au plus, deux commissions d'éthique reconnues par le département, l'une pour la recherche dans les institutions publiques au sens de la loi sur les établissements
 publics médicaux, du 19 septembre 1980, l'autre pour la recherche dans le domaine privé.
@@ -108,6 +110,11 @@ Entrée en vigueur
 
 01.07.2007
 
+18.05.2010
+
+18.05.2010
+
 Modifications :
 1. n. : (d. : 3°cons. >> 4°cons.) 3°cons.;
 n.t. : 3/3
+2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
