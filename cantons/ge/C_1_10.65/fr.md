@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.65"
 title: "Règlement du centre de Lullier"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/176034/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/176035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31472"
 format: "pdf"
 ---
@@ -18,12 +18,12 @@ Tableau historique
 du 14 octobre 1998
 (Entrée en vigueur : 22 octobre 1998)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 1995;
 vu l’ordonnance fédérale relative à la création et la gestion des Hautes écoles spécialisées, du 11 septembre 1996;
 vu l’ordonnance fédérale sur la formation professionnelle agricole, du 13 décembre 1993;
 vu la loi sur l’enseignement professionnel supérieur, du 19 mars 1998;
-vu la loi la formation professionnelle, du 15 juin 2007 (ci-après : loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
+vu la loi la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
 vu les articles 76 et 77 de la loi sur l’instruction publique, du 6 novembre 1940;
 vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
 arrête :
@@ -43,8 +43,9 @@ base.(3)
 2 Il organise ou participe à l’organisation des formations professionnelles continues proposées par les associations professionnelles. (1)
 Règlement de l'internat
 
-3 Le centre met un internat à disposition des élèves de l'école d'horticulture et de l'école pour fleuriste. Un règlement interne au département, approuvé par la direction générale de
-l'enseignement secondaire postobligatoire, fixe les objectifs de l'internat, définit les conditions d'admission et précise les règles de vie communautaire.(3)
+3 Le centre met un internat à disposition des élèves de l'école d'horticulture et de l'école pour fleuriste. Un règlement interne au département de l’instruction publique, de la culture et du
+sport(6) (ci-après : département), approuvé par la direction générale de l'enseignement secondaire postobligatoire, fixe les objectifs de l'internat, définit les conditions d'admission et
+précise les règles de vie communautaire.(3)
 Art. 2 Egalité entre homme et femme
 Au sens du présent règlement, toute désignation de personne, de statut et de fonction vise indifféremment l’homme ou la femme.
 Art. 3 Commission consultative
@@ -93,8 +94,8 @@ discipline et aux règlements du centre.
 3 Les candidats étrangers doivent avoir un répondant domicilié en Suisse, comme caution morale et financière.
 Art. 10 Candidats
 Les candidats admis aux écoles d’horticulture et pour fleuriste de Lullier sont dénommés élèves.
-Art. 11 Certificat médical pour élèves
 
+Art. 11 Certificat médical pour élèves
 1 Les candidats doivent présenter un certificat médical attestant qu’ils ont subi une visite médicale dans les 6 mois qui précèdent le début des études.
 2 Ce certificat médical doit en outre préciser que l’élève a été reconnu apte à exercer le métier d’horticulteur complet ou de fleuriste de Lullier.
 Art. 12 Concours d’entrée
@@ -104,14 +105,14 @@ Art. 12 Concours d’entrée
 Art. 13 Elèves réguliers des écoles d’horticulture et pour fleuriste
 1 Sont admis les élèves ayant terminé leur scolarité obligatoire. Ils sont en outre soumis à un concours d’entrée qui a lieu au printemps précédant la rentrée scolaire. Demeurent
 réservées les directives internes établies par les directions générales du cycle d'orientation et de l'enseignement postobligatoire, approuvées par le conseiller ou la conseillère d'Etat
-responsable du département de l'instruction publique. (3)
+responsable du département(6).(3)
 2 L'admission des élèves qui ne sont pas issus de l'école publique est régie par l'article 17 du règlement de l'enseignement secondaire. (3)
 3 Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la maturité professionnelle, du 11 janvier 1995. (3)
 4 Peuvent être admis en deuxième année de l’école d’horticulture, les jeunes gens et les jeunes filles qui ont réussi les examens de l’apprentissage en agriculture ou qui ont effectué
-leur 1ère année d’apprentissage dans un établissement horticole. Dans ce dernier cas, ils doivent justifier d’une instruction et d’une préparation théorique suffisante, et subir un examen
-d’entrée prouvant qu’ils ont acquis les connaissances du programme de 1 ère année.(3)
-5 Peuvent être admis en deuxième année de l’école pour fleuriste, les jeunes gens et les jeunes filles qui ont réussi les examens de l’apprentissage d’horticulteur. (3)
-6 Les admissions en deuxième année ne peuvent être envisagées que si le 2 e degré n’atteint pas le maximum d’élèves. (3)
+leur 1re année d’apprentissage dans un établissement horticole. Dans ce dernier cas, ils doivent justifier d’une instruction et d’une préparation théorique suffisante, et subir un examen
+d’entrée prouvant qu’ils ont acquis les connaissances du programme de 1 re année.(3)
+5 Peuvent être admis en 2 e année de l’école pour fleuriste, les jeunes gens et les jeunes filles qui ont réussi les examens de l’apprentissage d’horticulteur. (3)
+6 Les admissions en 2 e année ne peuvent être envisagées que si le 2 e degré n’atteint pas le maximum d’élèves. (3)
 Art. 14(2)
 Art. 15 Année scolaire
 L’année scolaire commence au début du mois de septembre et comporte 43 semaines de 40 heures d’études.
@@ -249,8 +250,8 @@ Art. 39 Classement final
 Le classement des candidats au diplôme est déterminé par le total général des moyennes annuelles des 4 années et des examens, divisé par 5; il est arrondi à une décimale près.
 Art. 40 Possibilité de refaire un examen ou l’année
 1 L’élève qui obtient une note inférieure à 4 dans une des disciplines professionnelles a la possibilité de se représenter à cet examen à la session suivante, à la condition que sa
-moyenne générale des 4 années d’études (théorie et pratique combinées) ne soit pas inférieure à la note 4.
 
+moyenne générale des 4 années d’études (théorie et pratique combinées) ne soit pas inférieure à la note 4.
 2 L’élève qui obtient une note inférieure à 4 dans plusieurs disciplines professionnelles et à la condition que sa moyenne générale des 4 années d’études (théorie et pratique combinées)
 ne soit pas inférieure à la note 4, a la possibilité :
 a) de recommencer la 4 e année et de se représenter à tous les examens finals prévus pour le diplôme;
@@ -276,22 +277,13 @@ C 1 10.65
 
 R du centre de Lullier
 
-14.10.1998
-
 Date d'adoption
-22.10.1998
 
 Entrée en vigueur
 
-1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
-n.t. : 8, 26/1, 29/1c
-2. n. : (d. : 28/1-3 >> 28/2-4) 28/1;
-n.t. : 37/1;
-a. : 5°cons., 14
-3. n. : 1/1c, 1/3, ( d. : 13/2-4 >> 13/4-6) 13/2-3;
-n.t. : 13/1
-4. a. : 8°cons., titre IV, 41-46
-5. n.t. : 5°cons.
+14.10.1998
+
+22.10.1998
 
 30.08.2000
 
@@ -307,8 +299,20 @@ n.t. : 13/1
 
 02.11.2005
 17.03.2008
+18.05.2010
 
 15.10.2005
 01.04.2008
+18.05.2010
 
 Modifications :
+1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
+n.t. : 8, 26/1, 29/1c
+2. n. : (d. : 28/1-3 >> 28/2-4) 28/1;
+n.t. : 37/1;
+a. : 5°cons., 14
+3. n. : 1/1c, 1/3, ( d. : 13/2-4 >> 13/4-6) 13/2-3;
+n.t. : 13/1
+4. a. : 8°cons., titre IV, 41-46
+5. n.t. : 5°cons.
+6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 13/1)
