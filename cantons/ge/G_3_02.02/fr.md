@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/177813/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 17 novembre 2004
 (Entrée en vigueur : 25 novembre 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP – RS 531);
 vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays – RS
 531.11),
@@ -31,9 +31,10 @@ Le présent règlement a pour but d'appliquer dans le canton de Genève les mesu
 
 Chapitre II Office cantonal
 Art. 2 Organisation
-1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département de l'économie et de la santé (1).
-2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : le délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
-département de l'économie et de la santé.(1)
+1 Il est institué un office cantonal de l'approvisionnement économique du pays (ci-après : l'office cantonal) qui dépend du département des affaires régionales, de l'économie et de la
+santé(4).
+2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après : délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
+département des affaires régionales, de l'économie et de la santé (4).
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
 a) l’office cantonal des automobiles et de la navigation (3);
@@ -89,12 +90,15 @@ Entrée en vigueur
 30.05.2006
 17.10.2007
 11.11.2008
+18.05.2010
 
 30.05.2006
 01.12.2007
 11.11.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
 2. n.t. : 2/3b
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
