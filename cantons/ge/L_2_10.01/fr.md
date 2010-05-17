@@ -3,14 +3,14 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/179375/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
 
 Règlement sur l’occupation
-des eaux publiques(6)(a)
+des eaux publiques(6) (a)
 (ROEP)
 
 L 2 10.01
@@ -19,18 +19,18 @@ Tableau historique
 du 15 décembre 1986
 (Entrée en vigueur : 1 er janvier 1987)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 1, 13, 24 et 26 de la loi sur le domaine public, du 24 juin 1961;
 vu les articles 3 et 5 de la loi sur les eaux, du 5 juillet 1961, (6)
 arrête :
 
-Chapitre 1 Autorisations « à bien plaire » dans les eaux publiques(6)
+Chapitre I Autorisations « à bien plaire » dans les eaux publiques(6)
 Art. 1 Conditions
 1 Toutes les installations sur les eaux publiques ne sont autorisées qu'« à bien plaire ». Les autorisations sont personnelles et intransmissibles; elles ne sont délivrées que contre
 paiement d'une redevance annuelle établie conformément au tarif adopté par le Conseil d'Etat. (6)
 2 Ces installations doivent être conformes aux conditions générales des lois et règlements sur les routes, la voirie et les cours d’eau.
 Art. 2 Requête
-1 Les demandes d'autorisation doivent être adressées, en deux exemplaires, au département du territoire (ci-après : département). (6)
+1 Les demandes d'autorisation doivent être adressées, en deux exemplaires, au département de l’intérieur et de la mobilité (9) (ci-après : département). (6)
 2 Elles doivent être accompagnées des plans nécessaires.
 3 Est réservée la procédure en autorisation de construire prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988. (6)
 Art. 3 Compétence
@@ -51,12 +51,13 @@ a) terrasses, abris, garages, par m2 de surface occupée
 
 25 F
 
-b) digues, brise-lames, jetées, éperons, escaliers, par mètre linéaire de développement
-
-16 F
-
+b) digues, brise-lames, jetées, éperons, escaliers, crépines et ouvrages nécessaires à la dérivation ou au prélèvement d'eau, par mètre linéaire de
+développement
 c) enrochements le long du bord par mètre linéaire de développement, à l’exclusion de ceux qui sont destinés à protéger les terrains contre l’érosion
+
+16 F(8)
 8F
+
 d) passerelles et débarcadères :
 1° concessionnaires de transports, débarcadères pour
 forts tonnages, pontons
@@ -97,7 +98,10 @@ f) palissades, pieux ou grilles séparatives
 
 2 Les pontons, radeaux et autres embarcations nécessaires à des travaux lacustres sont soumis au paiement des redevances suivantes :
 Redevance annuelle
-a) sur estacade, par mètre linéaire 200 F
+a) sur estacade, par mètre linéaire
+
+200 F
+
 b) au large
 (pour 3 pontons au maximum)
 
@@ -114,17 +118,21 @@ Art. 14(6)
 Art. 15(2) Emoluments
 Le département perçoit pour toute autorisation, permission ou concession délivrée en application du présent règlement un émolument calculé selon le tarif suivant :
 a) terrasses, abris, garages
+
+400 F
+
 b) digues, brise-lames, jetées, éperons, escaliers, enrochements, passerelles, débarcadères
+
+250 F
+
 c) slips, glissières, palissades, pieux, grilles séparatives
 d) autres permissions, selon l’importance
 Art. 16 Clause abrogatoire
+Le règlement sur les autorisations « à bien plaire » sur le lac, du 23 juillet 1986, est abrogé.
 
-400 F
-250 F
 200 F
 200 à 1 500 F
 
-Le règlement sur les autorisations « à bien plaire » sur le lac, du 23 juillet 1986, est abrogé.
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1987.
 
@@ -162,9 +170,13 @@ Entrée en vigueur
 
 11.11.2008
 —
+31.03.2010
+18.05.2010
 
 11.11.2008
 —
+08.04.2010
+18.05.2010
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -178,3 +190,5 @@ n.t. : intitulé du règlement, 1°-2° cons., chap. I, 1/1, 2/1, 2/3, 3/2, 5/1 
 a. : 7, 8, 9, 14
 7. n.t. : rectification selon 7C/1, B 2 05 (4)
 a. changement de la référence du règlement (anc. L 1 05.04)
+8. n.t. : 5/1b
+9. n.t. : rectification selon 7C/1, B 2 05 (2/1)
