@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat de Genève"
 lang: "fr"
-version: "2010-01-19"
-source: "https://www.lexfind.ch/tolv/178465/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/178466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31707"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ Art. 1 (13) Champ d’application
 1 Les dispositions de la présente loi traitent de la gestion des finances publiques, du budget, des subventions, des comptes de l’Etat et du bilan, ainsi que de l’organisation financière.
 2 L'Etat de Genève, les établissements cantonaux, les fondations cantonales de droit public ainsi que les institutions de droit privé dans lesquelles l’Etat possède une participation
 majoritaire au capital ou dans le financement de l’exploitation ou d’une représentation majoritaire au sein des organes supérieurs sont soumis aux normes comptables internationales
-pour le secteur public, intitulées International Public Sector Accounting Standards (ci-après, normes IPSAS), respectivement aux normes comptables internationales pour le secteur
-privé intitulées International Financial Reporting Standards (ci-après, normes IFRS).
+pour le secteur public, intitulées International Public Sector Accounting Standards (ci-après : normes IPSAS), respectivement aux normes comptables internationales pour le secteur
+privé intitulées International Financial Reporting Standards (ci-après : normes IFRS).
 3 Conformément aux principes fondant les normes IPSAS, les états financiers mentionneront de manière explicite et chiffrée les informations dérogeant aux normes IPSAS, selon des
 règles générales et communes édictées par le Conseil d'Etat.
 4 Le Conseil d’Etat édicte les principes comptables applicables aux institutions dont le volume des comptes ne justifie pas la soumission aux normes IPSAS ou IFRS. Il en fixe la limite.
@@ -391,13 +391,13 @@ a) la gestion économique, aussi rationnelle que possible, des crédits et des �
 b) la préparation du projet de budget, des crédits supplémentaires, complémentaires et extraordinaires et des comptes à l’intention du Grand Conseil;
 c) l’élaboration des plans financiers quadriennaux;
 d) l’engagement des crédits supplémentaires, complémentaires et extraordinaires, sous réserve des dispositions de l’article 49;
-e) la préparation de toute directive ayant trait aux lettres a, b, c et d ci-dessus;
+e) la préparation de toute directive ayant trait aux lettres a, b, c et d ci‑dessus;
 f) les aliénations du patrimoine financier, sous réserve des exceptions prévues par la constitution;
 g) la garantie des emprunts et des cautions.
 Art. 70 Départements
 1 Chaque département, par délégation du Conseil d’Etat, est compétent pour :
 a) la gestion économique, aussi rationnelle que possible, des crédits et des éléments de patrimoine mis à sa disposition;
-b) la défense adéquate de ses droits, en matière pécuniaire, à l’égard de tiers;
+b) la défense adéquate de ses droits, en matière pécuniaire, à l'égard de tiers, sous réserve des articles 71, lettre f, et 71A à 71C; (22)
 c) la tenue de sa comptabilité dont une comptabilité auxiliaire des engagements, le contrôle des opérations et la tenue correcte des livres et des inventaires;
 d) la préparation minutieuse des documents requis de lui pour la gestion financière;
 e) la préparation des plans financiers pluriannuels, de son budget, d’éventuelles demandes de crédits supplémentaires, complémentaires et extraordinaires et de ses comptes.
@@ -413,7 +413,22 @@ c) la rédaction d’avis au Conseil d’Etat sur les affaires ayant une inciden
 d) l’organisation de la comptabilité de l’Etat, les opérations de comptabilité et de trésorerie générale;
 e) l’instauration d’un contrôle interne transversal des flux financiers et de la gestion des ressources humaines. Il lui incombe d’édicter des normes et des procédures de contrôle
 interne et de coordonner les systèmes de contrôle interne mis en place par les différents services de l’Etat, conformément à l’article 2, alinéa 2, de la loi sur la surveillance de la
-gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995.(12)
+
+gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995;(12)
+f) la gestion centralisée du contentieux pécuniaire de l'administration cantonale, incluant la reprise des activités résiduelles de la Fondation de valorisation des actifs de la Banque
+cantonale de Genève. (22)
+Art. 71A(22) Contentieux pécuniaire
+La gestion centralisée du contentieux pécuniaire de l'administration cantonale est mise en place de manière progressive et selon des périmètres successifs à définir par le Conseil
+d'Etat.
+Art. 71B(22) Exécution forcée
+Les arrêtés, décisions et bordereaux d'émoluments de l'autorité administrative compétente sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la
+poursuite pour dettes et la faillite, du 11 avril 1889.
+Art. 71C(22) Compétences relatives à la succession de la Fondation de
+valorisation des actifs de la Banque cantonale de Genève
+Les compétences relatives à la gestion des créances ainsi que des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève se répartissent
+comme suit :
+a) les aliénations d'immeubles sont soumises à l'article 80A de la constitution de la République et canton de Genève, du 24 mai 1847;
+b) les abandons de créances sont du ressort du Conseil d'Etat. Au-delà de 500 000 F, ils sont au surplus soumis à l'approbation de la commission des finances du Grand Conseil.
 
 Titre VI(4) Dispositions finales et transitoires
 Art. 72(13) Dispositions transitoires
@@ -502,8 +517,10 @@ Entrée en vigueur
 14.07.2009
 
 06.11.2009
+18.03.2010
 
 19.01.2010
+18.05.2010
 
 Modifications :
 1. n.t. : dénomination du département (44/1-2, 71 note, 71 phr. 1)
@@ -537,3 +554,4 @@ a. : 25/3, 57, 62/4, 64/2, 64/3, 64/5
 20. n. : 42A, 72/5;
 n.t. : section 4 du chap. II du titre III, 49/1, 49/6b
 21. n.t. : 7/1; a. : 7/2-3 (d. : 7/4-5 >> 7/2-3)
+22. n. : 71/f, 71A, 71B, 71C; n.t. : 70/1b
