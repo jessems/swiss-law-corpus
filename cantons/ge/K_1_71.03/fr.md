@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71.03"
 title: "Règlement fixant les émoluments pour les prestations du service de géologie, sols et déchets liées à la gestion du cadastre des sites pollués"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/177900/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/177901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31652"
 format: "pdf"
 ---
@@ -107,8 +107,8 @@ c) par les administrations communales.
 
 Chapitre IV Voies de recours
 Art. 13 Recours
-1 Les décisions relatives aux émoluments peuvent être déférées par l’assujetti dans les 30 jours au département du territoire. (1)
-2 Les dispositions de la loi sur la procédure administrative cantonale, du 12 septembre 1985, sont applicables.
+1 Les décisions relatives aux émoluments peuvent être déférées par l’assujetti dans les 30 jours au département chargé de l’environnement (3).
+2 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables.
 
 Chapitre V Dispositions finales et transitoires
 Art. 14 Entrée en vigueur
@@ -131,10 +131,13 @@ du cadastre des sites pollués
 
 28.02.2006
 16.01.2008
+18.05.2010
 
 28.02.2006
 01.01.2008
+18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (13)
 2. n.t. : intitulé du règlement, 1
+3. n.t. : rectification selon 7C/1, B 2 05 (13/1)
