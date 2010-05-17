@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 3 05.01"
 title: "Règlement d’application de la loi sur les mines"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/170999/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/171000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30999"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 11 juin 1940
 (Entrée en vigueur : 9 juillet 1940)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Titre I Mines
@@ -33,8 +33,8 @@ Pour la prospection, l’exploration et l’exploitation, les gisements pouvant 
 a) hydrocarbures (hydrocarbures gazeux, liquides, pâteux ou solides, asphaltes, schistes bitumeux);
 b) toutes les autres substances minérales soumises à la loi.
 Art. 3
-1 Les demandes de permis de prospection et d’exploration ou de concession d’exploitation doivent être adressées au département du territoire (8), autorité chargée de recevoir et
-d’examiner les requêtes (ci-après : département).(4)
+1 Les demandes de permis de prospection et d’exploration ou de concession d’exploitation doivent être adressées au département chargé de l’environnement (10), autorité chargée de
+recevoir et d’examiner les requêtes (ci-après : département).(4)
 2 Les permis de prospection et d’exploration sont délivrés par le département.
 3 Les concessions d’exploitation sont octroyées par le Conseil d’Etat.
 Art. 4
@@ -330,6 +330,7 @@ Entrée en vigueur
 21.12.1998
 28.02.2006
 11.11.2008
+18.05.2010
 
 29.04.1969
 21.06.1971
@@ -340,6 +341,7 @@ Entrée en vigueur
 29.12.1998
 28.02.2006
 11.11.2008
+18.05.2010
 
 Modifications :
 1. a. : 64 in fine
@@ -351,3 +353,4 @@ Modifications :
 7. n.t. : 18/1e phr. 1
 8. n.t. : rectification selon 7C/1, B 2 05 (3)
 9. n.t. : rectification selon 7C/1, B 2 05 (18/1e)
+10. n.t. : rectification selon 7C/1, B 2 05 (3/1)
