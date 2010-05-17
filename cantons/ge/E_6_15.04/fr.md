@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/175378/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 3 juillet 1964
 (Entrée en vigueur : 3 juillet 1964)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 150, lettres a, c et d, de la loi sur l’organisation judiciaire, du 22 novembre 1941 (ci-après : la loi),
 arrête :
 
@@ -28,7 +28,7 @@ Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
 Art. 1A (9) Délégation de compétences
 Conformément à l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, et sur délégation du Conseil d'Etat, le
-département des institutions (ci-après : département) est compétent pour :
+département de la sécurité, de la police et de l’environnement(10) (ci-après : département) est compétent pour :
 a) nommer, parmi les candidats qui ont réussi l'examen, celui ou ceux qui lui paraissent les plus aptes à assumer la fonction d'huissier (art. 144 de la loi);
 b) refuser des nominations (art. 144 de la loi);
 c) prononcer la suspension pour un an au plus ou la destitution d'un huissier judiciaire, sur préavis de la commission de surveillance (art. 149D, al. 2, de la loi);
@@ -72,7 +72,7 @@ En cas d’échec, le candidat peut recourir contre le résultat de l’examen a
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 10 Commission d’examen
 1 Une commission d’examen est nommée tous les 4 ans par le Conseil d’Etat. Elle se compose de 7 à 9 membres, dont 2 huissiers judiciaires, et de 2 suppléants.
-2 La commission est présidée par le conseiller d’Etat chargé du département des institutions (7) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
+2 La commission est présidée par le conseiller d’Etat chargé du département (10) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
 3 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.(5)
 Art. 11(8) Emolument
@@ -159,8 +159,10 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+18.05.2010
 
 01.08.2009
+18.05.2010
 
 Modifications :
 1. n.t. : 1
@@ -174,3 +176,4 @@ Modifications :
 n.t. : 2, 3/1, 3/3, 11, 16/1, 19/2 phr. 1;
 a. : 4
 9. n.t. : 1A
+10. n.t. : rectification selon 7C/1, B 2 05 (1A, 10/2)
