@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/179301/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/179302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31796"
 format: "pdf"
 ---
@@ -26,7 +26,8 @@ manifestations sur le domaine public.
 Art. 2 Définition
 On entend par manifestation au sens de la présente loi tout rassemblement, cortège, défilé ou autre réunion sur le domaine public.
 Art. 3 Principe de l'autorisation
-L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département des institutions (ci-après : le département).
+L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité, de la police et de l’environnement (1) (ci-après :
+département).
 Art. 4 Procédure d'autorisation
 1 Les demandes d’autorisation doivent être présentées au département par une ou plusieurs personnes physiques, majeures, soit à titre individuel, soit en qualité de représentant
 autorisé d’une personne morale, dans un délai fixé par voie de règlement.
@@ -81,10 +82,17 @@ F 3 10
 
 L sur les manifestations sur le domaine public
 
-Modification : néant
-
 Date d'adoption
-26.06.2008
 
 Entrée en vigueur
+
+26.06.2008
+
 01.11.2008
+
+18.05.2010
+
+18.05.2010
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3)
