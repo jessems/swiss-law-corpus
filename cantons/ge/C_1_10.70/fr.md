@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à la formation « école du degré diplôme » à l’école de culture générale"
 lang: "fr"
-version: "2005-04-02"
-source: "https://www.lexfind.ch/tolv/175251/fr"
+version: "2010-05-18"
+source: "https://www.lexfind.ch/tolv/175252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
@@ -69,7 +69,7 @@ Chapitre II Conditions d’admission
 Art. 4 (1) Admission au 10 e degré pour les élèves provenant du cycle d’orientation
 Pour les années 2003-2004 et 2004-2005, les conditions et modalités d'admission au 10 e degré sont régies par les articles 13 et 16 du règlement de l'enseignement secondaire et les
 directives internes établies par les directions générales du cycle d'orientation et de l'enseignement secondaire postobligatoire, approuvées par le conseiller ou la conseillère d'Etat
-responsable du département de l'instruction publique.
+responsable du département de l'instruction publique, de la culture et du sport (3) (ci-après : département).
 Art. 5 Admission dans les classes du 10 e degré pour les élèves qui ne sont pas issus d’une école publique suisse
 1 Les élèves qui ne sont pas issus d’une école publique suisse, ou ceux qui proviennent d’autres filières que celles mentionnées dans les conditions d’admission de l’école, sont soumis
 à des examens d’admission en français, en mathématiques et, le cas échéant, dans la ou les langues vivantes dont ils désirent poursuivre l’étude; ils doivent avoir accompli avec succès
@@ -96,8 +96,8 @@ Art. 10 Conditions de promotion
 1 La promotion est décidée sur la base des cours suivis, des moyennes d’année et des épreuves trimestrielles.
 2 Est promu l’élève qui :
 a) obtient une moyenne annuelle finale égale ou supérieure à 4,0 pour chacune des disciplines de base, quels que soient le niveau et le type de cours de langue suivi;
-b) n’a aucune moyenne annuelle de cours inférieure à 2,5.
 
+b) n’a aucune moyenne annuelle de cours inférieure à 2,5.
 3 Est promu par compensation l’élève qui a une note comprise entre 3,0 et 3,9 dans une discipline de base s'il remplit une des deux conditions suivantes :
 a) la note insuffisante est compensée par une note égale ou supérieure à 4,5 dans trois autres disciplines de base;
 b) la note est compensée par une note égale ou supérieure à 4,5, lorsque la discipline de base insuffisante est l’anglais niveau S ou les mathématiques niveau A.
@@ -184,7 +184,7 @@ Art. 28 Conditions d’obtention du diplôme
 2 La capitalisation des unités de valeur suppose la réussite des examens finals pour chaque unité d’enseignement ou l’obtention d’une équivalence pour une unité d’enseignement.
 Art. 29 Libellé du diplôme de culture générale
 1 Les étudiantes et étudiants qui remplissent les conditions prévues à l’article 28 reçoivent le diplôme de culture générale signé par la conseillère ou le conseiller d’Etat responsable du
-département de l’instruction publique et par la directrice ou le directeur de l’école.
+département(3) et par la directrice ou le directeur de l’école.
 2 Sont mentionnées toutes les unités de valeur acquises par l’étudiante ou l’étudiant.
 Art. 30 Attestation
 En cas de non-obtention du diplôme ou lorsque l’étudiante ou l’étudiant prépare un complément de formation, une attestation peut être fournie par la direction de l’école de culture
@@ -224,6 +224,10 @@ Entrée en vigueur
 
 16.05.2002
 
+1. n. : (d. : 32/1-2 >> 32/2-3) 32/1;
+n.t. : 4, 5/2-3
+2. n.t. : 1/4 e
+
 18.06.2003
 
 26.06.2003
@@ -232,7 +236,10 @@ Entrée en vigueur
 
 02.04.2005
 
+3. n.t. : rectification selon 7C/1, B 2 05 (4, 29/1)
+
+18.05.2010
+
+18.05.2010
+
 Modifications :
-1. n. : (d. : 32/1-2 >> 32/2-3) 32/1;
-n.t. : 4, 5/2-3
-2. n.t. : 1/4e
