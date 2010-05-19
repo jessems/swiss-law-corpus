@@ -4,8 +4,8 @@ sr: "0.441.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/382"
 title: "Europäische Charta vom 5. November 1992 der Regional- oder Minderheitensprachen"
 lang: "de"
-version: "2006-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20060623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-20060623-de-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20100520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-20100520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 25. September 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Dezember 1997
 In Kraft getreten für die Schweiz am 1. April 1998
 
-(Stand am 5. September 2006)
+(Stand am 20. Mai 2010)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die diese Charta unterzeichnen –
@@ -44,8 +44,7 @@ der territorialen Unversehrtheit beruht;
 
 AS 2003 2507; BBl 1997 I 1165
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2003 2506
 3
@@ -84,9 +83,8 @@ Sprache das Ausdrucksmittel einer Zahl von Menschen ist, welche die Übernahme d
 
 c)
 
-bezeichnet der Ausdruck «nicht territorial gebundene Sprachen» von Angehörigen des Staates gebrauchte Sprachen, die sich von der (den) von der
-übrigen Bevölkerung des Staates gebrauchten Sprache(n) unterscheiden, jedoch keinem bestimmten Gebiet innerhalb des betreffenden Staates zugeordnet werden können, obwohl sie herkömmlicherweise im Hoheitsgebiet
-dieses Staates gebraucht werden.
+bezeichnet der Ausdruck «nicht territorial gebundene Sprachen» von Angehörigen des Staates gebrauchte Sprachen, die sich von der (den) von der übrigen Bevölkerung des Staates gebrauchten Sprache(n) unterscheiden, jedoch keinem bestimmten Gebiet innerhalb des betreffenden Staates
+zugeordnet werden können, obwohl sie herkömmlicherweise im Hoheitsgebiet dieses Staates gebraucht werden.
 
 Art. 2
 
@@ -98,17 +96,18 @@ gebrauchten Regional- oder Minderheitensprachen anzuwenden, die der Begriffsbest
 Genehmigung bezeichneten Sprache verpflichtet sich die Vertragspartei, mindestens
 fünfunddreissig aus Teil III ausgewählte Absätze oder Buchstaben anzuwenden,
 darunter mindestens je drei aus den Artikeln 8 und 12 und je einen aus den Artikeln 9, 10, 11 und 13.
-Art. 3
 
-Einzelheiten der Durchführung
-
-1. Jeder Vertragsstaat bezeichnet in seiner Ratifikations-, Annahme- oder Genehmigungsurkunde jede Regional- oder Minderheitensprache oder in seinem gesamten
 2
 
 Europäische Charta der Regional- oder Minderheitensprachen
 
+Art. 3
+
 0.441.2
 
+Einzelheiten der Durchführung
+
+1. Jeder Vertragsstaat bezeichnet in seiner Ratifikations-, Annahme- oder Genehmigungsurkunde jede Regional- oder Minderheitensprache oder in seinem gesamten
 Hoheitsgebiet oder einem Teil desselben weniger verbreitete Amtssprache, auf
 welche die nach Artikel 2 Absatz 2 ausgewählten Bestimmungen angewendet werden.
 2. Jede Vertragspartei kann jederzeit danach dem Generalsekretär notifizieren, dass
@@ -141,14 +140,7 @@ Information
 Die Vertragsparteien verpflichten sich, dafür zu sorgen, dass die betroffenen Behörden, Organisationen und Personen über die in dieser Charta festgelegten Rechte und
 Pflichten informiert werden.
 
-Teil II:
-Ziele und Grundsätze in Übereinstimmung mit Artikel 2 Absatz 1
-Art. 7
-
-Ziele und Grundsätze
-
-1. Hinsichtlich der Regional- oder Minderheitensprachen legen die Vertragsparteien
-in den Gebieten, in denen solche Sprachen gebraucht werden, unter Berücksichti5
+5
 
 SR 0.120
 
@@ -158,7 +150,14 @@ SR 0.120
 
 Kunst. Kultur
 
-gung der Situation jeder Sprache ihrer Politik, Gesetzgebung und Praxis folgende
+Teil II:
+Ziele und Grundsätze in Übereinstimmung mit Artikel 2 Absatz 1
+Art. 7
+
+Ziele und Grundsätze
+
+1. Hinsichtlich der Regional- oder Minderheitensprachen legen die Vertragsparteien
+in den Gebieten, in denen solche Sprachen gebraucht werden, unter Berücksichtigung der Situation jeder Sprache ihrer Politik, Gesetzgebung und Praxis folgende
 Ziele und Grundsätze zugrunde:
 a)
 
@@ -210,16 +209,16 @@ gebraucht werden.
 2. Die Vertragsparteien verpflichten sich, sofern dies noch nicht geschehen ist, jede
 ungerechtfertigte Unterscheidung, Ausschliessung, Einschränkung oder Bevorzugung zu beseitigen, die den Gebrauch einer Regional- oder Minderheitensprache
 betrifft und darauf ausgerichtet ist, die Erhaltung oder Entwicklung einer Regionaloder Minderheitensprache zu beeinträchtigen oder zu gefährden. Das Ergreifen
-besonderer Massnahmen zugunsten der Regional- oder Minderheitensprachen, welche die Gleichstellung zwischen den Sprechern dieser Sprachen und der übrigen
-Bevölkerung fördern sollen oder welche ihre besondere Lage gebührend berücksichtigen, gilt nicht als diskriminierende Handlung gegenüber den Sprechern weiter
-verbreiteter Sprachen.
-3. Die Vertragsparteien verpflichten sich, durch geeignete Massnahmen das gegenseitige Verständnis zwischen allen Sprachgruppen des Landes zu fördern, indem sie
-4
+besonderer Massnahmen zugunsten der Regional- oder Minderheitensprachen, wel4
 
 Europäische Charta der Regional- oder Minderheitensprachen
 
 0.441.2
 
+che die Gleichstellung zwischen den Sprechern dieser Sprachen und der übrigen
+Bevölkerung fördern sollen oder welche ihre besondere Lage gebührend berücksichtigen, gilt nicht als diskriminierende Handlung gegenüber den Sprechern weiter
+verbreiteter Sprachen.
+3. Die Vertragsparteien verpflichten sich, durch geeignete Massnahmen das gegenseitige Verständnis zwischen allen Sprachgruppen des Landes zu fördern, indem sie
 insbesondere Achtung, Verständnis und Toleranz gegenüber den Regional- oder
 Minderheitensprachen in die Ziele der in ihren Ländern vermittelten Bildung und
 Ausbildung einbeziehen und indem sie die Massenmedien ermutigen, dasselbe Ziel
@@ -255,27 +254,27 @@ oder
 iv) falls die staatlichen Stellen keine unmittelbare Zuständigkeit im Bereich
 der vorschulischen Erziehung haben, die Anwendung der unter den Ziffern i–iii vorgesehenen Massnahmen zu begünstigen und/oder dazu zu
 ermutigen;
-
-b)
-
-i)
-ii)
-
-den Grundschulunterricht in den betreffenden Regional- oder Minderheitensprachen anzubieten oder
-einen erheblichen Teil des Grundschulunterrichts in den betreffenden
-Regional- oder Minderheitensprachen anzubieten oder
-
 5
 
 0.441.2
 
+6
+
 Kunst. Kultur
 
+b)
+
+i)
+
+den Grundschulunterricht in den betreffenden Regional- oder Minderheitensprachen anzubieten oder
+ii) einen erheblichen Teil des Grundschulunterrichts in den betreffenden
+Regional- oder Minderheitensprachen anzubieten oder
 iii) innerhalb des Grundschulunterrichts den Unterricht der betreffenden
 Regional- oder Minderheitensprachen als integrierenden Teil des Lehrplans vorzusehen oder
 iv) eine der unter den Ziffern i–iii vorgesehenen Massnahmen zumindest
 auf diejenigen Schüler anzuwenden, deren Familien dies verlangen,
 wenn die Zahl der Schüler als genügend gross angesehen wird;
+
 c)
 
 i)
@@ -299,17 +298,6 @@ e)
 
 i)
 
-an Universitäten und anderen Hochschulen Unterricht in den Regionaloder Minderheitensprachen anzubieten oder
-ii) Möglichkeiten für das Studium dieser Sprachen als Studienfächer an
-Universitäten und anderen Hochschulen anzubieten oder
-iii) falls wegen der Rolle des Staates in Bezug auf Hochschuleinrichtungen
-die Ziffern i und ii nicht angewendet werden können, dazu zu ermutigen und/oder zuzulassen, dass an Universitäten und anderen Hochschulen Unterricht in den Regional- oder Minderheitensprachen oder Möglichkeiten zum Studium dieser Sprachen als Studienfächer angeboten
-werden;
-
-f)
-
-i)
-
 die berufliche Bildung in den betreffenden Regional- oder Minderheitensprachen anzubieten oder
 ii) einen erheblichen Teil der beruflichen Bildung in den betreffenden Regional- oder Minderheitensprachen anzubieten oder
 iii) innerhalb der beruflichen Bildung den Unterricht der betreffenden Regional- oder Minderheitensprachen als integrierenden Teil des Lehrplans vorzusehen oder
@@ -318,23 +306,28 @@ auf diejenigen Schüler anzuwenden, die oder – wo dies in Betracht
 kommt – deren Familien dies wünschen, wenn deren Zahl als genügend
 gross angesehen wird;
 
-ii)
-
-6
-
-dafür zu sorgen, dass in der Erwachsenen- und Weiterbildung Kurse
-angeboten werden, die überwiegend oder ganz in den Regional- oder
-Minderheitensprachen durchgeführt werden, oder
-solche Sprachen als Fächer der Erwachsenen- und Weiterbildung anzubieten oder
+an Universitäten und anderen Hochschulen Unterricht in den Regionaloder Minderheitensprachen anzubieten oder
+ii) Möglichkeiten für das Studium dieser Sprachen als Studienfächer an
+Universitäten und anderen Hochschulen anzubieten oder
+iii) falls wegen der Rolle des Staates in Bezug auf Hochschuleinrichtungen
+die Ziffern i und ii nicht angewendet werden können, dazu zu ermutigen und/oder zuzulassen, dass an Universitäten und anderen Hochschulen Unterricht in den Regional- oder Minderheitensprachen oder Möglichkeiten zum Studium dieser Sprachen als Studienfächer angeboten
+werden;
 
 Europäische Charta der Regional- oder Minderheitensprachen
 
 0.441.2
 
+f)
+
+i)
+
+dafür zu sorgen, dass in der Erwachsenen- und Weiterbildung Kurse
+angeboten werden, die überwiegend oder ganz in den Regional- oder
+Minderheitensprachen durchgeführt werden, oder
+ii) solche Sprachen als Fächer der Erwachsenen- und Weiterbildung anzubieten oder
 iii) falls die staatlichen Stellen keine unmittelbare Zuständigkeit im Bereich
-der Erwachsenenbildung haben, das Angebot solcher Sprachen als
-Fächer der Erwachsenen- und Weiterbildung zu begünstigen und/oder
-dazu zu ermutigen;
+der Erwachsenenbildung haben, das Angebot solcher Sprachen als Fächer der Erwachsenen- und Weiterbildung zu begünstigen und/oder dazu zu ermutigen;
+
 g)
 
 für den Unterricht der Geschichte und Kultur, die in der Regional- oder
@@ -375,16 +368,17 @@ Verfahren in den Regional- oder Minderheitensprachen durchführen,
 und/oder
 ii) sicherzustellen, dass der Angeklagte das Recht hat, seine Regionaloder Minderheitensprache zu gebrauchen, und/oder
 iii) dafür zu sorgen, dass Anträge und Beweismittel, gleichviel ob schriftlich oder mündlich, nicht allein aus dem Grund als unzulässig angesehen werden, weil sie in einer Regional- oder Minderheitensprache abgefasst sind, und/oder
-iv) auf Verlangen Schriftstücke, die mit Gerichtsverfahren zusammenhängen, in der betreffenden Regional- oder Minderheitensprache abzufassen,
-wenn nötig durch Inanspruchnahme von Dolmetschern und Übersetzungen,
-wodurch den Betroffenen keine zusätzlichen Kosten entstehen dürfen;
 
 7
 
 0.441.2
-b)
 
 Kunst. Kultur
+
+iv) auf Verlangen Schriftstücke, die mit Gerichtsverfahren zusammenhängen, in der betreffenden Regional- oder Minderheitensprache abzufassen,
+wenn nötig durch Inanspruchnahme von Dolmetschern und Übersetzungen,
+wodurch den Betroffenen keine zusätzlichen Kosten entstehen dürfen;
+b)
 
 in zivilrechtlichen Verfahren
 i) dafür zu sorgen, dass die Gerichte auf Antrag einer der Parteien das
@@ -414,6 +408,9 @@ eine notwendige Inanspruchnahme von Dolmetschern und Übersetzungen
 keine zusätzlichen Kosten entstehen.
 
 2. Die Vertragsparteien verpflichten sich,
+
+8
+
 a)
 
 die Rechtsgültigkeit von im Inland abgefassten Rechtsurkunden nicht allein
@@ -427,7 +424,11 @@ vorzusehen, dass sie gegen beteiligte Dritte, die diese Sprachen nicht
 gebrauchen, unter der Bedingung verwendet werden können, dass ihnen der
 Inhalt der Urkunden von der (den) Person(en), welche die Urkunden verwendet (verwenden), zur Kenntnis gebracht worden ist, oder
 
+Europäische Charta der Regional- oder Minderheitensprachen
+
 c)
+
+0.441.2
 
 die Rechtsgültigkeit von im Inland abgefassten Rechtsurkunden im Verhältnis zwischen den Parteien nicht allein aus dem Grund zu verneinen, weil die
 Urkunden in einer Regional- oder Minderheitensprache abgefasst sind.
@@ -436,14 +437,7 @@ Urkunden in einer Regional- oder Minderheitensprache abgefasst sind.
 sowie diejenigen, welche sich besonders auf Personen beziehen, die diese Sprachen
 gebrauchen, in den Regional- oder Minderheitensprachen zur Verfügung zu stellen,
 sofern sie nicht anderweitig verfügbar sind.
-
-8
-
-Europäische Charta der Regional- oder Minderheitensprachen
-
 Art. 10
-
-0.441.2
 
 Verwaltungsbehörden und öffentliche Dienstleistungsbetriebe
 
@@ -477,8 +471,7 @@ zuzulassen, dass die Verwaltungsbehörden Schriftstücke in einer Regionaloder M
 die Vertragsparteien, folgendes zuzulassen und/oder dazu zu ermutigen:
 a)
 
-den Gebrauch von Regional- oder Minderheitensprachen innerhalb der
-regionalen oder örtlichen Behörde;
+den Gebrauch von Regional- oder Minderheitensprachen innerhalb der regionalen oder örtlichen Behörde;
 
 b)
 
@@ -489,6 +482,11 @@ c)
 
 die Veröffentlichung der amtlichen Schriftstücke der regionalen Behörden
 durch diese auch in den betreffenden Regional- oder Minderheitensprachen;
+9
+
+0.441.2
+
+Kunst. Kultur
 
 d)
 
@@ -499,12 +497,6 @@ e)
 
 den Gebrauch von Regional- oder Minderheitensprachen durch die regionalen Behörden in deren Ratsversammlungen, ohne jedoch den Gebrauch der
 Amtssprache(n) des Staates auszuschliessen;
-
-9
-
-0.441.2
-
-Kunst. Kultur
 
 f)
 
@@ -553,7 +545,14 @@ verfügen, in dem Gebiet eingesetzt zu werden, in dem diese Sprache gebraucht wi
 
 5. Die Vertragsparteien verpflichten sich, den Gebrauch oder die Annahme von
 Familiennamen in den Regional- oder Minderheitensprachen auf Antrag der Betroffenen zuzulassen.
+
+10
+
+Europäische Charta der Regional- oder Minderheitensprachen
+
 Art. 11
+
+0.441.2
 
 Medien
 
@@ -563,13 +562,6 @@ unter Berücksichtigung der Situation jeder Sprache und in dem Ausmass, in dem d
 staatlichen Stellen in diesem Bereich unmittelbar oder mittelbar Zuständigkeit,
 Befugnisse oder Einfluss haben, unter Achtung des Grundsatzes der Unabhängigkeit
 und Autonomie der Medien folgende Massnahmen zu treffen:
-
-10
-
-Europäische Charta der Regional- oder Minderheitensprachen
-
-0.441.2
-
 a)
 
 soweit Hörfunk und Fernsehen eine öffentliche Aufgabe erfüllen,
@@ -621,6 +613,12 @@ die bestehenden Massnahmen finanzieller Hilfe auf audiovisuelle Produktionen in 
 
 die Ausbildung von Journalisten und anderem Personal für Medien zu unterstützen, die Regional- oder Minderheitensprachen gebrauchen.
 
+11
+
+0.441.2
+
+Kunst. Kultur
+
 2. Die Vertragsparteien verpflichten sich, den freien direkten Empfang von Hörfunk- und Fernsehsendungen aus Nachbarländern in einer Sprache zu gewährleisten,
 die in derselben oder ähnlicher Form wie die Regional- oder Minderheitensprache
 gebraucht wird, und die Weiterverbreitung von Hörfunk- und Fernsehsendungen aus
@@ -628,17 +626,13 @@ Nachbarländern in einer solchen Sprache nicht zu behindern. Sie verpflichten si
 ferner, sicherzustellen, dass die Freiheit der Meinungsäusserung und die freie
 Verbreitung von Informationen in den Printmedien in einer Sprache, die in derselben
 oder ähnlicher Form wie die Regional- oder Minderheitensprache gebraucht wird,
-11
-
-0.441.2
-
-Kunst. Kultur
-
-keiner Einschränkung unterworfen werden. Da die Ausübung der erwähnten Freiheiten Pflichten und Verantwortung mit sich bringt, kann sie bestimmten, vom
-Gesetz vorgesehenen Formvorschriften, Bedingungen, Einschränkungen oder Strafdrohungen unterworfen werden, wie sie in einer demokratischen Gesellschaft im
-Interesse der nationalen Sicherheit, der territorialen Unversehrtheit oder der öffentlichen Sicherheit, der Aufrechterhaltung der Ordnung und der Verbrechensverhütung, des Schutzes der Gesundheit und der Moral, des Schutzes des guten
-Rufes oder der Rechte anderer unentbehrlich sind, um die Verbreitung von vertraulichen Nachrichten zu verhindern oder das Ansehen und die Unparteilichkeit der
-Rechtsprechung zu gewährleisten.
+keiner Einschränkung unterworfen werden. Da die Ausübung der erwähnten Freiheiten Pflichten und Verantwortung mit sich bringt, kann sie bestimmten, vom Gesetz
+vorgesehenen Formvorschriften, Bedingungen, Einschränkungen oder Strafdrohungen unterworfen werden, wie sie in einer demokratischen Gesellschaft im Interesse
+der nationalen Sicherheit, der territorialen Unversehrtheit oder der öffentlichen
+Sicherheit, der Aufrechterhaltung der Ordnung und der Verbrechensverhütung, des
+Schutzes der Gesundheit und der Moral, des Schutzes des guten Rufes oder der
+Rechte anderer unentbehrlich sind, um die Verbreitung von vertraulichen Nachrichten zu verhindern oder das Ansehen und die Unparteilichkeit der Rechtsprechung zu
+gewährleisten.
 3. Die Vertragsparteien verpflichten sich, sicherzustellen, dass die Interessen der
 Sprecher von Regional- oder Minderheitensprachen innerhalb etwaiger im Einklang
 mit dem Gesetz geschaffener Gremien, die für die Gewährleistung von Freiheit und
@@ -671,6 +665,10 @@ die in anderen Sprachen geschaffen worden sind, indem sie Tätigkeiten auf
 dem Gebiet der Übersetzung, Synchronisation, Nachsynchronisation und
 Untertitelung unterstützen und ausbauen;
 
+Europäische Charta der Regional- oder Minderheitensprachen
+
+0.441.2
+
 d)
 
 sicherzustellen, dass die für die Veranstaltung oder Unterstützung kultureller
@@ -684,10 +682,6 @@ oder Unterstützung kultureller Tätigkeiten verantwortlichen Gremien über
 Personal verfügen, das die betreffende Regional- oder Minderheitensprache
 sowie die Sprache(n) der übrigen Bevölkerung beherrscht;
 
-Europäische Charta der Regional- oder Minderheitensprachen
-
-0.441.2
-
 f)
 
 zur unmittelbaren Mitwirkung von Vertretern der Sprecher einer bestimmten
@@ -695,8 +689,8 @@ Regional- oder Minderheitensprache bei der Bereitstellung von Einrichtungen und 
 
 g)
 
-zur Schaffung eines oder mehrerer Gremien, die für die Sammlung, Aufbewahrung und Aufführung oder Veröffentlichung von in den Regional- oder
-Minderheitensprachen geschaffenen Werken verantwortlich sind, zu ermutigen und/oder sie zu erleichtern;
+zur Schaffung eines oder mehrerer Gremien, die für die Sammlung, Aufbewahrung und Aufführung oder Veröffentlichung von in den Regionaloder Minderheitensprachen geschaffenen Werken verantwortlich sind, zu
+ermutigen und/oder sie zu erleichtern;
 
 h)
 
@@ -725,6 +719,11 @@ b)
 
 die Aufnahme von Klauseln, die den Gebrauch von Regional- oder Minderheitensprachen ausschliessen oder einschränken, in innerbetriebliche Vorschriften und Privaturkunden zumindest zwischen Personen, die dieselbe
 Sprache gebrauchen, zu verbieten;
+13
+
+0.441.2
+
+Kunst. Kultur
 
 c)
 
@@ -738,12 +737,6 @@ zu ermutigen.
 
 2. In Bezug auf wirtschaftliche und soziale Tätigkeiten verpflichten sich die Vertragsparteien, insoweit die staatlichen Stellen zuständig sind, in dem Gebiet, in dem
 die Regional- oder Minderheitensprachen gebraucht werden, im Rahmen des Zumutbaren
-13
-
-0.441.2
-
-Kunst. Kultur
-
 a)
 
 in ihre Finanz- und Bankvorschriften Bestimmungen aufzunehmen, die im
@@ -777,6 +770,9 @@ Art. 14
 Grenzüberschreitender Austausch
 
 Die Vertragsparteien verpflichten sich,
+
+14
+
 a)
 
 bestehende zwei- und mehrseitige Übereinkünfte anzuwenden, die sie mit
@@ -788,6 +784,10 @@ b)
 
 zugunsten von Regional- oder Minderheitensprachen die grenzüberschreitende Zusammenarbeit insbesondere zwischen regionalen oder örtlichen Behörden zu erleichtern und zu fördern, in deren örtlichem Zuständigkeitsbereich dieselbe Sprache in derselben oder ähnlicher Form gebraucht wird.
 
+Europäische Charta der Regional- oder Minderheitensprachen
+
+0.441.2
+
 Teil IV: Anwendung der Charta
 Art. 15
 
@@ -797,13 +797,6 @@ Regelmässige Berichte
 Ministerkomitee zu bestimmenden Form in regelmässigen Abständen einen Bericht
 über ihre in Übereinstimmung mit Teil II dieser Charta verfolgte Politik und über die
 in Anwendung der von ihnen angenommenen Bestimmungen des Teiles III getroffenen Massnahmen vor. Der erste Bericht wird innerhalb des Jahres vorgelegt, das auf
-
-14
-
-Europäische Charta der Regional- oder Minderheitensprachen
-
-0.441.2
-
 das Inkrafttreten der Charta für die betreffende Vertragspartei folgt, die weiteren
 Berichte in Abständen von drei Jahren nach Vorlage des ersten Berichts.
 2. Die Vertragsparteien veröffentlichen ihre Berichte.
@@ -831,18 +824,19 @@ Sachverständigenausschuss
 1. Der Sachverständigenausschuss besteht aus einem Mitglied je Vertragspartei, das
 vom Ministerkomitee aus einer Liste von durch die betreffende Vertragspartei
 vorgeschlagenen Persönlichkeiten von höchster Integrität und anerkannter Sachkenntnis in den durch die Charta erfassten Angelegenheiten ausgewählt wird.
-2. Die Mitglieder des Ausschusses werden für die Dauer von sechs Jahren ernannt;
-Wiederernennung ist zulässig. Kann ein Mitglied seine Amtszeit nicht beenden, so
-wird es nach dem in Absatz 1 festgelegten Verfahren ersetzt; das an seine Stelle
-tretende Mitglied vollendet die Amtszeit seines Vorgängers.
-3. Der Sachverständigenausschuss gibt sich eine Geschäftsordnung. Sein Sekretariat
-wird durch den Generalsekretär des Europarats versehen.
 
 15
 
 0.441.2
 
 Kunst. Kultur
+
+2. Die Mitglieder des Ausschusses werden für die Dauer von sechs Jahren ernannt;
+Wiederernennung ist zulässig. Kann ein Mitglied seine Amtszeit nicht beenden, so
+wird es nach dem in Absatz 1 festgelegten Verfahren ersetzt; das an seine Stelle
+tretende Mitglied vollendet die Amtszeit seines Vorgängers.
+3. Der Sachverständigenausschuss gibt sich eine Geschäftsordnung. Sein Sekretariat
+wird durch den Generalsekretär des Europarats versehen.
 
 Teil V: Schlussbestimmungen
 Art. 18
@@ -871,18 +865,17 @@ zulässig.
 durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
 teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
 beim Generalsekretär wirksam.
-Art. 22
-1. Jede Vertragspartei kann diese Charta jederzeit durch eine an den Generalsekretär
-des Europarats gerichtete Notifikation kündigen.
-2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
-folgt.
-
 16
 
 Europäische Charta der Regional- oder Minderheitensprachen
 
 0.441.2
 
+Art. 22
+1. Jede Vertragspartei kann diese Charta jederzeit durch eine an den Generalsekretär
+des Europarats gerichtete Notifikation kündigen.
+2. Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von sechs Monaten nach Eingang der Notifikation beim Generalsekretär
+folgt.
 Art. 23
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
 jedem Staat, der dieser Charta beigetreten ist.
@@ -922,12 +915,8 @@ eingeladenen Staaten beglaubigte Abschriften.
 
 Kunst. Kultur
 
-Geltungsbereich am 23. Juni 20066
+Geltungsbereich am 20. Mai 20106
 Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
 
 Armenien*
 Dänemark*
@@ -936,20 +925,37 @@ Finnland*
 Kroatien*
 Liechtenstein*
 Luxemburg
+Montenegro
 Niederlande* a
 Norwegen*
 Österreich*
+Polen*
+Rumänien*
 Schweden*
 Schweiz*
 Serbien*
 Slowakei*
 Slowenien*
 Spanien*
+Tschechische Republik*
 Ukraine*
 Ungarn*
 Vereinigtes Königreich* b
 Insel Man*
 Zypern*
+*
+
+a
+b
+
+6
+
+18
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 25. Januar
 2002
@@ -960,11 +966,17 @@ Zypern*
 18. November 1997
 22. Juni
 2005
+6. Juni
+2006 N
 2. Mai
 1996
 10. November 1993
 28. Juni
 2001
+12. Februar
+2009
+29. Januar
+2008
 9. Februar
 2000
 23. Dezember 1997
@@ -975,6 +987,7 @@ Zypern*
 2000
 9. April
 2001
+15. November 2006
 19. September 2005
 26. April
 1995
@@ -999,12 +1012,18 @@ Zypern*
 1998
 1. Oktober
 2005
+6. Juni
+2006
 1. März
 1998
 1. März
 1998
 1. Oktober
 2001
+1. Juni
+2009
+1. Mai
+2008
 1. Juni
 2000
 1. April
@@ -1017,6 +1036,8 @@ Zypern*
 2001
 1. August
 2001
+1. März
+2007
 1. Januar
 2006
 1. März
@@ -1027,24 +1048,14 @@ Zypern*
 2003
 1. Dezember 2002
 
-*
-
-a
-b
-
-6
-
-18
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 Die Charta gilt für Grossbritannien und Nordirland.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+AS 2003 2523, 2006 3565 und 2010 2261. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 Europäische Charta der Regional- oder Minderheitensprachen
 
@@ -1056,8 +1067,8 @@ Der Schweizerische Bundesrat erklärt nach Artikel 3 Absatz 1 der Charta, dass d
 Rätoromanische und das Italienische in der Schweiz die weniger verbreiteten Amtssprachen sind, auf welche die folgenden, nach Artikel 2 Absatz 2 der Charta ausgewählten Bestimmungen Anwendung finden:
 a. Rätoromanisch
 Artikel 8 (Bildung)
-Absatz 1 Buchstabe a Ziffer iv, Buchstabe b Ziffer i, Buchstabe c Ziffer iii, Buchstabe d Ziffer iii, Buchstabe e Ziffer ii, Buchstabe f Ziffer iii sowie Buchstaben g, h und
-i
+Absatz 1 Buchstabe a Ziffer iv, Buchstabe b Ziffer i, Buchstabe c Ziffer iii, Buchstabe d Ziffer iii, Buchstabe e Ziffer ii, Buchstabe f Ziffer iii sowie Buchstaben g, h
+und i
 Artikel 9 (Justizbehörden)
 Absatz 1 Buchstabe a Ziffern ii und iii, Buchstabe b Ziffern ii und iii sowie Buchstabe c Ziffer ii
 Absatz 2 Buchstabe a
