@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2009-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20091028/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20091028-de-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20100520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20100520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008
 In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 28. Oktober 2009)
+(Stand am 20. Mai 2010)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom
@@ -133,9 +133,7 @@ eines oder mehrerer der nachstehenden Sachverhalte:
 eine den geltenden Anti-Doping-Regeln entsprechenden Ankündigung,
 oder ein anderweitiges Umgehen der Probennahme,
 (d) die Nichterfüllung des Erfordernisses der Verfügbarkeit des Athleten
-für Kontrollen ausserhalb des Wettkampfs, einschliesslich der nicht
-erfolgten Angabe der erforderlichen Informationen über den Aufenthaltsort des Athleten und des Versäumnisses, sich einer Kontrolle zu
-unterziehen, die als zumutbaren Regeln entsprechend gilt,
+für Kontrollen ausserhalb des Wettkampfs, einschliesslich der nicht erfolgten Angabe der erforderlichen Informationen über den Aufenthaltsort des Athleten und des Versäumnisses, sich einer Kontrolle zu unterziehen, die als zumutbaren Regeln entsprechend gilt,
 (e) die tatsächliche oder versuchte unzulässige Einflussnahme auf jeden
 Teil der Dopingkontrolle,
 (f) der Besitz verbotener Wirkstoffe oder Methoden,
@@ -215,10 +213,8 @@ Wettkampfs mit einer oder mehreren Sportarten tätig ist;
 21. bedeutet «Standards für die Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken» die in Anlage II enthaltenen Standards;
 22. bedeutet «Kontrolle» diejenigen Bestandteile des Dopingkontrollverfahrens,
 welche die Planung der Verteilung der Kontrollen, die Probennahme, die
-Bearbeitung der Proben sowie die Beförderung der Proben zum Labor
-umfassen;
-23. bedeutet «Ausnahmebewilligung zu therapeutischen Zwecken» eine Ausnahmegenehmigung, die in Übereinstimmung mit den Standards für die
-Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken erteilt
+Bearbeitung der Proben sowie die Beförderung der Proben zum Labor umfassen;
+23. bedeutet «Ausnahmebewilligung zu therapeutischen Zwecken» eine Ausnahmegenehmigung, die in Übereinstimmung mit den Standards für die Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken erteilt
 worden ist;
 24. bedeutet «Anwendung» das Auftragen, die Einnahme, die Injektion oder den
 Gebrauch eines verbotenen Wirkstoffs oder einer verbotenen Methode auf
@@ -229,8 +225,7 @@ Art. 3
 Mittel zur Erreichung des Zweckes des Übereinkommens
 
 Um den Zweck des Übereinkommens zu erreichen, verpflichten sich die Vertragsstaaten:
-(a) auf nationaler und internationaler Ebene angemessene Massnahmen zu
-ergreifen, die mit den Grundsätzen des Codes vereinbar sind;
+(a) auf nationaler und internationaler Ebene angemessene Massnahmen zu ergreifen, die mit den Grundsätzen des Codes vereinbar sind;
 
 5
 
@@ -386,8 +381,7 @@ erleichtern;
 (b) den rechtzeitigen grenzüberschreitenden Transport ordnungsgemäss befugter
 Dopingkontrollteams bei Dopingkontrolltätigkeiten erleichtern;
 (c) zusammenarbeiten, um den rechtzeitigen Versand oder die rechtzeitige
-grenzüberschreitende Verbringung von Proben so zu beschleunigen, dass
-deren Sicherheit und Unversehrtheit gewahrt bleiben;
+grenzüberschreitende Verbringung von Proben so zu beschleunigen, dass deren Sicherheit und Unversehrtheit gewahrt bleiben;
 (d) bei der internationalen Koordinierung von Dopingkontrollen durch verschiedene Anti-Doping-Organisationen mitwirken und zu diesem Zweck mit der
 Welt-Anti-Doping-Agentur zusammenarbeiten;
 (e) die Zusammenarbeit zwischen den Dopingkontrolllaboren in ihrem Hoheitsbereich mit denen im Hoheitsbereich anderer Vertragsstaaten fördern. Insbesondere sollen die Vertragsstaaten mit akkreditierten Dopingkontrolllabors
@@ -420,8 +414,7 @@ anderer Akteure sind freiwillig.
 (ii) von Organisationen und Programmen des Systems der Vereinten Nationen, insbesondere des Entwicklungsprogramms der Vereinten Nationen, wie auch von anderen internationalen Organisationen,
 (iii) von Einrichtungen des öffentlichen oder privaten Rechts oder von Einzelpersonen;
 (c) den für die Mittel des Freiwilligen Fonds anfallenden Zinsen;
-(d) Mitteln, die durch Sammlungen und Einnahmen aus Veranstaltungen
-zugunsten des Freiwilligen Fonds aufgebracht werden; und
+(d) Mitteln, die durch Sammlungen und Einnahmen aus Veranstaltungen zugunsten des Freiwilligen Fonds aufgebracht werden; und
 (e) allen sonstigen Mitteln, die durch die von der Konferenz der Vertragsparteien für den Freiwilligen Fonds aufzustellenden Vorschriften genehmigt
 sind.
 (3) Beiträge der Vertragsstaaten zum Freiwilligen Fonds gelten nicht als Ersatzleistung für die Verpflichtung der Vertragsstaaten, ihren Beitrag zum jährlichen
@@ -472,8 +465,7 @@ Art. 21
 Einbeziehung von Athleten und Athletenbetreuern
 
 Die Vertragsstaaten fördern und – im Rahmen ihrer Möglichkeiten – unterstützen
-die aktive Beteiligung von Athleten und Athletenbetreuern an allen Arten der
-Dopingbekämpfung durch die Sportorganisationen und die anderen einschlägigen
+die aktive Beteiligung von Athleten und Athletenbetreuern an allen Arten der Dopingbekämpfung durch die Sportorganisationen und die anderen einschlägigen
 Organisationen und ermutigen die Sportorganisationen in ihrem Hoheitsbereich,
 Gleiches zu tun.
 Art. 22
@@ -500,8 +492,7 @@ Art. 24
 
 Förderung der Forschung im Bereich der Dopingbekämpfung
 
-Die Vertragsstaaten verpflichten sich, im Rahmen ihrer Möglichkeiten und in
-Zusammenarbeit mit den Sportorganisationen und anderen einschlägigen Organisationen die Forschung im Bereich der Dopingbekämpfung zu folgenden Fragen zu
+Die Vertragsstaaten verpflichten sich, im Rahmen ihrer Möglichkeiten und in Zusammenarbeit mit den Sportorganisationen und anderen einschlägigen Organisationen die Forschung im Bereich der Dopingbekämpfung zu folgenden Fragen zu
 unterstützen und zu fördern:
 (a) Verhütung des Dopings, Nachweismethoden, Verhaltens- und gesellschaftliche Aspekte und gesundheitliche Auswirkungen des Dopings;
 (b) Mittel und Wege zur Entwicklung wissenschaftlich fundierter physiologischer und psychologischer Schulungsprogramme, die der Integrität der Person Rechnung tragen;
@@ -510,8 +501,7 @@ Art. 25
 
 Wesen der Forschung im Bereich der Dopingbekämpfung
 
-Bei der in Artikel 24 beschriebenen Förderung der Forschung im Bereich der
-Dopingbekämpfung stellen die Vertragsstaaten sicher, dass die betreffende Forschung:
+Bei der in Artikel 24 beschriebenen Förderung der Forschung im Bereich der Dopingbekämpfung stellen die Vertragsstaaten sicher, dass die betreffende Forschung:
 (a) international anerkannten ethischen Praktiken entspricht;
 (b) die Verabreichung verbotener Wirkstoffe und Methoden an Athleten vermeidet;
 (c) nur mit geeigneten Sicherheitsvorkehrungen erfolgt, um zu verhindern, dass
@@ -534,6 +524,7 @@ Einklang mit den Grundsätzen des Codes sportwissenschaftliche Forschung
 zu betreiben;
 (b) die Sportorganisationen und die Athletenbetreuer in ihrem Hoheitsbereich,
 mit den Grundsätzen des Codes vereinbare sportwissenschaftliche Forschung durchzuführen.
+
 12
 
 Doping im Sport. Internationales Übereink.
@@ -573,8 +564,7 @@ Nichtvertragsstaaten können zu diesen Erörterungen eingeladen werden;
 (e) die Überwachung der Einhaltung dieses Übereinkommens unter Berücksichtigung der Entwicklung von Dopingbekämpfungssystemen nach Artikel 31
 fortlaufend zu überprüfen. Alle Überwachungsmechanismen oder -massnahmen, die über Artikel 31 hinausgehen, werden durch den nach Artikel 17
 errichteten Freiwilligen Fonds finanziert;
-(f) Änderungsentwürfe zu diesem Übereinkommen im Hinblick auf deren
-Annahme zu prüfen;
+(f) Änderungsentwürfe zu diesem Übereinkommen im Hinblick auf deren Annahme zu prüfen;
 
 13
 
@@ -582,9 +572,7 @@ Annahme zu prüfen;
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-(g) nach Artikel 34 des Übereinkommens die von der Welt-Anti-Doping-Agentur beschlossenen Änderungen der Verbotsliste und der Standards für die
-Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken im
-Hinblick auf deren Genehmigung zu prüfen;
+(g) nach Artikel 34 des Übereinkommens die von der Welt-Anti-Doping-Agentur beschlossenen Änderungen der Verbotsliste und der Standards für die Erteilung von Ausnahmebewilligungen zu therapeutischen Zwecken im Hinblick auf deren Genehmigung zu prüfen;
 (h) die Zusammenarbeit zwischen den Vertragsstaaten und der Welt-AntiDoping-Agentur im Rahmen dieses Übereinkommens näher zu bestimmen
 und durchzuführen;
 (i)
@@ -632,8 +620,7 @@ Doping im Sport. Internationales Übereink.
 
 0.812.122.2
 
-(2) Änderungen werden von der Konferenz der Vertragsparteien mit Zweidrittelmehrheit der auf der Tagung anwesenden und abstimmenden Vertragsstaaten
-beschlossen.
+(2) Änderungen werden von der Konferenz der Vertragsparteien mit Zweidrittelmehrheit der auf der Tagung anwesenden und abstimmenden Vertragsstaaten beschlossen.
 (3) Nach der Beschlussfassung werden Änderungen dieses Übereinkommens den
 Vertragsstaaten zur Ratifikation, Annahme, Genehmigung oder zum Beitritt vorgelegt.
 (4) Änderungen dieses Übereinkommens treten für die Vertragsstaaten, die sie ratifiziert, angenommen oder genehmigt haben oder ihnen beigetreten sind, drei Monate
@@ -746,8 +733,7 @@ anderen Mitgliedstaaten der Organisation über:
 (a) jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 (b) den Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 37;
 (c) jeden nach Artikel 31 erstellten Bericht;
-(d) jede Änderung des Übereinkommens oder seiner Anlagen, die nach den
-Artikeln 33 und 34 beschlossen wurde, und über den Zeitpunkt des Inkrafttretens der Änderungen;
+(d) jede Änderung des Übereinkommens oder seiner Anlagen, die nach den Artikeln 33 und 34 beschlossen wurde, und über den Zeitpunkt des Inkrafttretens der Änderungen;
 (e) jede Erklärung oder Notifikation nach Artikel 38;
 (f) jede Notifikation nach Artikel 39 und über den Zeitpunkt des Wirksamwerdens der Kündigung und
 (g) jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
@@ -819,8 +805,8 @@ S1. Anabole Wirkstoffe
 Anabole Wirkstoffe sind verboten.
 1. Anabol-androgene Steroide (AAS)
 a) Exogene5 AAS, einschliesslich
-1-Androstendiol (5α-androst-1-en3β,17β-diol)
-1-Androstendion (5α-androst-1-en-3,
+1-Androstendiol (5-androst-1-en3β,17β-diol)
+1-Androstendion (5-androst-1-en-3,
 17-dion)
 Bolandiol (19-norandrostendiol)
 Bolasteron
@@ -831,10 +817,10 @@ Boldion (androsta-1,4-dien-3,17-dion)
 
 Calusteron
 Clostebol
-Danazol (17α-ethynyl-17βhydroxyandrost-4-eno[2,3-d]isoxazol)
+Danazol (17-ethynyl-17βhydroxyandrost-4-eno[2,3-d]isoxazol)
 Dehydrochlormethyltestosteron
-(4-chloro-17β-hydroxy-17αmethylandrosta-1,4-dien-3-on)
-Desoxymethyltestosteron (17α-methyl5α-androst-2-en-17β-ol)
+(4-chloro-17β-hydroxy-17methylandrosta-1,4-dien-3-on)
+Desoxymethyltestosteron (17-methyl5-androst-2-en-17β-ol)
 Drostanolon
 
 Für die Zwecke dieses Abschnitts bezieht sich der Begriff «exogen» auf einen Wirkstoff,
@@ -846,7 +832,7 @@ der vom Körper nicht auf natürlichem Wege produziert werden kann.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Ethylestrenol (19-nor-17α-pregn-4-en17-ol)
+Ethylestrenol (19-nor-17-pregn-4-en17-ol)
 Fluoxymesteron
 Formebolon
 
@@ -856,7 +842,7 @@ Nandrolon
 17-dion)
 Norboleton
 
-Furazabol (17β-hydroxy-17α-methyl5α-androstano[2,3-c]-furazan)
+Furazabol (17β-hydroxy-17-methyl5-androstano[2,3-c]-furazan)
 Gestrinon
 Norclostebol
 4-Hydroxytestosteron (4,17β-dihydroxy- Norethandrolon
@@ -867,25 +853,25 @@ Mesterolon
 Oxandrolon
 Metenolon
 Oxymesteron
-Methandienon (17β-hydroxy-17αOxymetholon
+Methandienon (17β-hydroxy-17Oxymetholon
 methylandrosta-1,4-dien-3-on)
 Methandriol
-Prostanozol ([3,2-c]pyrazol-5αetioallocholan-17β-tetrahydropyranol)
-Methasteron (2α,17α-dimethyl-5αQuinbolon
+Prostanozol ([3,2-c]pyrazol-5etioallocholan-17β-tetrahydropyranol)
+Methasteron (2,17-dimethyl-5Quinbolon
 androstan-3-on-17β-ol)
-Methyldienolon (17β-hydroxy-17αStanozolol
+Methyldienolon (17β-hydroxy-17Stanozolol
 methylestra-4,9-dien-3-on)
-Methyl-1-testosteron (17β-hydroxy-17α- Stenbolon
-methyl-5α-androst-1-en-3-on)
-Methylnortestosteron (17β-hydroxy-17α- 1-Testosteron (17β-hydroxy-5α-androstmethylestr-4-en-3-on)
+Methyl-1-testosteron (17β-hydroxy-17- Stenbolon
+methyl-5-androst-1-en-3-on)
+Methylnortestosteron (17β-hydroxy-17- 1-Testosteron (17β-hydroxy-5-androstmethylestr-4-en-3-on)
 1-en-3-on)
-Methyltrienolon (17β-hydroxy-17αTetrahydrogestrinon (18a-homo-pregnamethylestra-4,9,11-trien-3-on)
+Methyltrienolon (17β-hydroxy-17Tetrahydrogestrinon (18a-homo-pregnamethylestra-4,9,11-trien-3-on)
 4,9,11-trien-17β-ol-3-on)
 Methyltestosteron
 Trenbolon
 und andere Wirkstoffe mit ähnlicher chemischer Struktur oder ähnlicher(n) biologischer(n) Wirkung(en)
 b) Endogene6 AAS:
-Androstendiol (androst-5en-3β,17β-diol)
+Androstendiol (androst-5en-3,17-diol)
 Androstendion (androst-4en-3,17-dion)
 
 6
@@ -893,7 +879,7 @@ Androstendion (androst-4en-3,17-dion)
 20
 
 Dihydrotestosteron (17βTestosteron
-hydroxy-5α-androstan-3-on)
+hydroxy-5-androstan-3-on)
 Prasteron (Dehydroepiandrosteron, DHEA)
 
 Für die Zwecke dieses Abschnitts bezieht sich der Begriff «endogen» auf einen Wirkstoff,
@@ -904,22 +890,22 @@ der vom Körper auf natürlichem Wege produziert werden kann.
 Doping im Sport. Internationales Übereink.
 
 und die folgenden Metaboliten und Isomere:
-5α-Androstan-3α,17α-diol
-5α-Androstan-3α,17β-diol
-5α-Androstan-3β,17α-diol
-5α-Androstan-3β,17β-diol
-Androst-4-en-3α,17α-diol
-Androst-4-en-3α,17β-diol
-Androst-4-en-3β,17α-diol
-Androst-5-en-3α,17α-diol
-Androst-5-en-3α,17β-diol
+5-Androstan-3,17-diol
+5-Androstan-3,17-diol
+5-Androstan-3,17-diol
+5-Androstan-3,17-diol
+Androst-4-en-3,17-diol
+Androst-4-en-3,17-diol
+Androst-4-en-3,17-diol
+Androst-5-en-3,17-diol
+Androst-5-en-3,17-diol
 
-Androst-5-en-3β,17α-diol
-4-Androstendiol (androst-4-en-3β,17β-diol)
+Androst-5-en-3,17-diol
+4-Androstendiol (androst-4-en-3,17-diol)
 5-Androstendion (androst-5-en-3,17-dion)
 Epi-dihydrotestosteron
-3α-Hydroxy-5α-androstan-17-on
-3β-Hydroxy-5α-androstan-17-on
+3-Hydroxy-5-androstan-17-on
+3-Hydroxy-5-androstan-17-on
 19-Norandrosteron
 19-Noretiocholanolon
 
@@ -936,8 +922,7 @@ der Probe einem physiologischen oder pathologischen Zustand zuzuschreiben ist.
 In allen Fällen und bei jeder Konzentration wird von einer Probe angenommen, dass
 sie einen verbotenen Wirkstoff enthält, und das Labor hat einen abweichenden
 Befund zu melden, wenn anhand einer verlässlichen analytischen Methode (z.B.
-IRMS) nachgewiesen werden kann, dass der verbotene Wirkstoff exogenen
-Ursprungs ist. In diesem Fall sind keine weiterführenden Abklärungen notwendig.
+IRMS) nachgewiesen werden kann, dass der verbotene Wirkstoff exogenen Ursprungs ist. In diesem Fall sind keine weiterführenden Abklärungen notwendig.
 Falls das Resultat im Bereich der menschlichen Normalwerte liegt und eine verlässliche analytische Methode (z.B. IRMS) keinen exogenen Ursprung des Wirkstoffes
 nachweisen konnte, hat die zuständige Anti-Doping-Organisation dennoch weitere
 Abklärungen durchzuführen, wenn stichhaltige Hinweise – wie z.B. der Vergleich
@@ -1028,7 +1013,7 @@ verboten.
 Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind zur Inhalation erlaubt. Ihre Anwendung verlangt eine Ausnahmebewilligung zu therapeutischen
 Zwecken gemäss vereinfachtem Verfahren.
 Ungeachtet einer gewährten Ausnahmebewilligung zu therapeutischen Zwecken in
-jeglicher Form, wird eine Konzentration von mehr als 1 μg/ml Salbutamol (freie und
+jeglicher Form, wird eine Konzentration von mehr als 1 g/ml Salbutamol (freie und
 glukuronidierte Form) als abweichendes Resultat gewertet, ausser die Sportlerin
 oder der Sportler beweist, dass der abweichende Wert auf eine therapeutische Anwendung von inhaliertem Salbutamol zurückzuführen ist.
 S4. Wirkstoffe mit antiöstrogener Wirkung
@@ -1107,7 +1092,7 @@ Regulierung der Genexpression, welche die sportliche Leistungsfähigkeit erhöhe
 kann, ist verboten.
 
 Im Wettkampf verbotene Wirkstoffe und Methoden
-Zusätzlich zu den oben beschriebenen Kategorien S1−S5 und M1−M3 sind im
+Zusätzlich zu den oben beschriebenen Kategorien S1S5 und M1M3 sind im
 Wettkampf folgende Kategorien verboten:
 
 Verbotene Wirkstoffe
@@ -1199,9 +1184,9 @@ Synephrin), sind nicht verboten.
 **
 Adrenalin, angewendet zusammen mit Lokalanästhetika oder in lokalen Präparaten
 (z.B. für Nase oder Auge), ist nicht verboten.
-*** Cathin ist verboten, wenn seine Konzentration im Urin 5 μg/ml übersteigt.
+*** Cathin ist verboten, wenn seine Konzentration im Urin 5 g/ml übersteigt.
 **** Ephedrin und Methylephedrin sind verboten, wenn ihre jeweilige Konzentration im
-Urin 10 μg/ml übersteigt.
+Urin 10 g/ml übersteigt.
 
 Ein in dieser Klasse nicht namentlich aufgeführtes Stimulans kann nur als Spezifischer Wirkstoff betrachtet werden, falls die Sportlerin oder der Sportler zeigen
 kann, dass dieser Wirkstoff besonders anfällig ist für einen ungewollten Verstoss
@@ -1352,7 +1337,7 @@ Spezifische Wirkstoffe
 
 –
 
-Alle Beta-2-Agonisten, zur Inhalation (ausser Salbutamol, freie und glukuronidierte Form, bei einer Konzentration von mehr als 1 μg/ml und Clenbuterol);
+Alle Beta-2-Agonisten, zur Inhalation (ausser Salbutamol, freie und glukuronidierte Form, bei einer Konzentration von mehr als 1 g/ml und Clenbuterol);
 
 –
 
@@ -1483,8 +1468,7 @@ vertraulich behandelt:
 
 a)
 
-alle vom Athleten und von den mit seiner Betreuung befassten Ärzten
-bereitgestellten medizinischen Informationen und Daten;
+alle vom Athleten und von den mit seiner Betreuung befassten Ärzten bereitgestellten medizinischen Informationen und Daten;
 
 b)
 
@@ -1543,15 +1527,13 @@ gemacht werden.
 7.6 Dem Antrag müssen eine umfassende Krankengeschichte sowie die Ergebnisse
 aller für den Antrag einschlägigen Untersuchungen, Laboranalysen und Bildgebungsstudien beigefügt sein.
 7.7 Zusätzliche vom ATZA der Anti-Doping-Organisation verlangte einschlägige
-Analysen, Untersuchungen oder Bildgebungsstudien werden auf Kosten des
-Antragstellers oder seines nationalen Sportfachverbands durchgeführt.
+Analysen, Untersuchungen oder Bildgebungsstudien werden auf Kosten des Antragstellers oder seines nationalen Sportfachverbands durchgeführt.
 7.8 Dem Antrag muss ein Attest eines einschlägig qualifizierten Arztes beigefügt
 sein, in dem die Notwendigkeit der ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen Methoden bei der Behandlung des Athleten bestätigt wird und die
 Gründe dafür angegeben werden, dass eine alternative, erlaubte Medikation bei der
 Behandlung dieses Krankheitszustands nicht angewandt werden kann oder könnte.
 7.9 Dosis, Einnahmehäufigkeit, Verabreichungsweg und Dauer der Verabreichung
-der betreffenden ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen
-Methoden müssen angegeben werden.
+der betreffenden ansonsten verbotenen Wirkstoffe oder ansonsten verbotenen Methoden müssen angegeben werden.
 7.10 Entscheidungen des ATZA sollen binnen 30 Tagen nach Eingang aller einschlägigen Unterlagen getroffen werden und sind dem Athleten schriftlich durch die
 zuständige Anti-Doping-Organisation zu übermitteln. Ist einem Athleten, welcher
 der registrierten Kontrollgruppe (Registered Testing Pool) der Anti-Doping-Organisation angehört, eine ATZ erteilt worden, so erhalten der Athlet und die WADA
@@ -1564,13 +1546,10 @@ a)
 
 Erhält der ATZA der WADA, wie in Artikel 4.4 des Codes ausgeführt,
 von einem Athleten ein Ersuchen um Überprüfung, so kann er, wie in
-Artikel 4.4 des Codes beschrieben, eine Entscheidung über eine von
-einer Anti-Doping-Organisation erteilte ATZ aufheben. Der Athlet
-stellt dem ATZA der WADA alle zu einer ATZ gehörenden Informationen, die ursprünglich bei der Anti-Doping-Organisation eingereicht
-worden waren, zur Verfügung und entrichtet eine Antragsgebühr. Bis
-zum Abschluss des Überprüfungsverfahrens bleibt die ursprüngliche
-Entscheidung wirksam. Das Verfahren soll nicht länger als 30 Tage
-nach Eingang der Informationen bei der WADA dauern.
+Artikel 4.4 des Codes beschrieben, eine Entscheidung über eine von einer Anti-Doping-Organisation erteilte ATZ aufheben. Der Athlet stellt
+dem ATZA der WADA alle zu einer ATZ gehörenden Informationen,
+die ursprünglich bei der Anti-Doping-Organisation eingereicht worden
+waren, zur Verfügung und entrichtet eine Antragsgebühr. Bis zum Abschluss des Überprüfungsverfahrens bleibt die ursprüngliche Entscheidung wirksam. Das Verfahren soll nicht länger als 30 Tage nach Eingang der Informationen bei der WADA dauern.
 
 b)
 
@@ -1613,19 +1592,16 @@ b)
 
 die Anti-Doping-Organisation hat den Athleten unverzüglich nach Eingang
 der vollständigen Mitteilung zu informieren. Gegebenenfalls sind auch der
-internationale Sportfachverband, der nationale Sportfachverband und die
-nationale Anti-Doping-Organisation des Athleten entsprechend zu informieren. Die Anti-Doping-Organisation informiert die WADA nur bei Eingang
-einer Mitteilung eines internationalen Spitzenathleten;
+internationale Sportfachverband, der nationale Sportfachverband und die nationale Anti-Doping-Organisation des Athleten entsprechend zu informieren.
+Die Anti-Doping-Organisation informiert die WADA nur bei Eingang einer
+Mitteilung eines internationalen Spitzenathleten;
 
 c)
 
 eine Mitteilung in Bezug auf eine vereinfachte ATZ wird nicht im Hinblick
-auf eine rückwirkende Genehmigung berücksichtigt, ausser in Fällen, in
-denen:
-– eine Notfallbehandlung oder die Behandlung einer akuten Krankheit
-erforderlich war; oder
-– es aufgrund aussergewöhnlicher Umstände für einen Antragsteller
-beziehungsweise einen ATZA an Zeit oder Gelegenheit fehlte, vor einer
+auf eine rückwirkende Genehmigung berücksichtigt, ausser in Fällen, in denen:
+– eine Notfallbehandlung oder die Behandlung einer akuten Krankheit erforderlich war; oder
+– es aufgrund aussergewöhnlicher Umstände für einen Antragsteller beziehungsweise einen ATZA an Zeit oder Gelegenheit fehlte, vor einer
 Dopingkontrolle einen Antrag zu stellen beziehungsweise zu erhalten.
 33
 
@@ -1652,8 +1628,8 @@ zuständigen Anti-Doping-Organisationen sind darüber umgehend zu benachrichtige
 Entscheidung wirksam. Der Athlet kann ungeachtet dessen nach Abschnitt 7 eine
 ATZ beantragen.
 9.0 Clearingstelle
-9.1 Die Anti-Doping-Organisationen sind verpflichtet, der WADA alle nach
-Abschnitt 7 ausgestellten ATZ mit allen sie unterstützenden Unterlagen zur Verfügung zu stellen.
+9.1 Die Anti-Doping-Organisationen sind verpflichtet, der WADA alle nach Abschnitt 7 ausgestellten ATZ mit allen sie unterstützenden Unterlagen zur Verfügung
+zu stellen.
 9.2 In Bezug auf vereinfachte ATZ stellen die Anti-Doping-Organisationen der
 WADA die von internationalen Spitzenathleten eingereichten und nach Abschnitt
 8.4 ausgestellten medizinischen Anträge zur Verfügung.
@@ -1666,7 +1642,7 @@ Bezug auf alle medizinischen Informationen.
 
 Doping im Sport. Internationales Übereink.
 
-Geltungsbereich am 28. Oktober 20099
+Geltungsbereich am 20. Mai 20109
 Vertragsstaaten
 
 Ratifikation
@@ -1674,12 +1650,14 @@ Beitritt (B)
 
 Inkrafttreten
 
-Andorra
 Ägypten
 Albanien
 Algerien
+Andorra
 Angola
+Äquatorialguinea
 Argentinien*
+Armenien
 Aserbaidschan
 Äthiopien
 Australien
@@ -1709,21 +1687,22 @@ Estland
 Finnland
 Frankreich
 Gabun
+Georgien
 Ghana
-Grenada
-Griechenland
-Guatemala
-Guinea
 
-27. Januar
-2009 B
 23. Mai
 2007
 31. Dezember 2006 B
 29. Dezember 2006
+27. Januar
+2009 B
 29. Juni
 2009 B
+10. März
+2010
 29. Dezember 2006
+17. Februar
+2010
 23. Juli
 2007 B
 30. Juli
@@ -1772,27 +1751,25 @@ Guinea
 5. Februar
 2007
 27. November 2007
+7. Dezember 2009 B
 31. Dezember 2006
-12. Januar
-2009 B
-31. Dezember 2006
-17. März
-2008
-6. Juli
-2009
 
-1. März
-2009
 1. Juli
 2007
 1. Februar
 2007
 1. Februar
 2007
+1. März
+2009
 1. August
 2009
+1. Mai
+2010
 1. Februar
 2007
+1. April
+2010
 1. September 2007
 1. September 2008
 1. Februar
@@ -1846,19 +1823,14 @@ Guinea
 1. Januar
 2008
 1. Februar
-2007
-1. März
-2009
+2010
 1. Februar
 2007
-1. Mai
-2008
-1. September 2009
 
 9
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 555, 2010 245 und 3167. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 35
 
@@ -1873,9 +1845,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Grenada
+Griechenland
+Guatemala
+Guinea
+Guyana
 Haiti
 Indien
 Indonesien
+Iran
 Irland
 Island
 Italien
@@ -1886,6 +1864,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar
 Kenia
 Kolumbien
@@ -1911,18 +1890,22 @@ Montenegro
 Mosambik
 Namibia
 Nauru
-Neuseelandb
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen
 
+12. Januar
+2009 B
+31. Dezember 2006
+17. März
+2008
+6. Juli
+2009
+6. Mai
+2010 B
 17. September 2009
 7. November 2007
 30. Januar
 2008
+23. März
+2010 B
 18. Juli
 2008
 10. Februar
@@ -1941,6 +1924,8 @@ Norwegen
 29. November 2005
 5. Juni
 2008
+8. Februar
+2010
 24. August
 2007
 25. August
@@ -1988,23 +1973,23 @@ Norwegen
 29. November 2006
 4. Mai
 2006
-23. Dezember 2005
-17. November 2006
-17. November 2006
-12. Mai
-2009
-26. Oktober
-2006
-24. Februar
-2006
-13. Januar
-2006
 
+1. März
+2009
+1. Februar
+2007
+1. Mai
+2008
+1. September 2009
+1. Juli
+2010
 1. November 2009
 1. Januar
 2008
 1. März
 2008
+1. Mai
+2010
 1. September 2008
 1. Februar
 2007
@@ -2023,6 +2008,8 @@ Norwegen
 2007
 1. August
 2008
+1. April
+2010
 1. Oktober
 2007
 1. Oktober
@@ -2068,20 +2055,6 @@ Norwegen
 2007
 1. Februar
 2007
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
-12. Mai
-2009
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
 
 36
 
@@ -2096,6 +2069,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Neuseelandb
+Nicaragua
+Niederlande
+Aruba
+Niederländische Antillen
+Niger
+Nigeria
+Norwegen
 Oman
 Österreich
 Pakistan
@@ -2103,12 +2084,15 @@ Palau
 Panama
 Paraguay
 Peru
+Philippinen
 Polen
 Portugal
+Ruanda
 Rumänien
 Russland
 Sambia
 Samoa
+San Marino
 Saudi-Arabien
 Schweden
 Schweiz
@@ -2126,19 +2110,24 @@ St. Vincent und die Grenadinen
 Südafrika
 Suriname
 Thailand
+Togo
 Trinidad und Tobago
 Tschad
 Tschechische Republik
-Tunesien
-Türkei
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+23. Dezember 2005
+15. Januar
+2010 B
+17. November 2006
+17. November 2006
+12. Mai
+2009
+26. Oktober
+2006
+24. Februar
+2006
+13. Januar
+2006
 9. Juli
 2007
 19. Juli
@@ -2151,16 +2140,22 @@ Vereinigte Staaten*
 2008
 16. Oktober
 2006
+17. März
+2010
 17. Januar
 2007 B
 30. April
 2007
+12. April
+2010
 23. Oktober
 2006
 29. Dezember 2006
 2. Dezember 2008 B
 8. August
 2007
+22. Februar
+2010 B
 22. Mai
 2008 B
 9. November 2005
@@ -2190,29 +2185,30 @@ Vereinigte Staaten*
 2009 B
 15. Januar
 2007
+3. Dezember 2009
 9. März
 2007 B
 10. Oktober
 2008
 30. April
 2007
-26. Dezember 2006
-9. Juni
-2009
-27. Oktober
-2008 B
-8. November 2006
-29. August
-2007
-28. April
-2008
-13. August
-2009
-4. August
-2009 B
-25. August
-2008
 
+1. Februar
+2007
+1. März
+2010
+1. Februar
+2007
+1. Februar
+2007
+12. Mai
+2009
+1. Februar
+2007
+1. Februar
+2007
+1. Februar
+2007
 1. September 2007
 1. September 2007
 1. April
@@ -2223,10 +2219,14 @@ Vereinigte Staaten*
 1. Dezember 2008
 1. Februar
 2007
+1. Mai
+2010
 1. März
 2007
 1. Juni
 2007
+1. Juni
+2010
 1. Februar
 2007
 1. Februar
@@ -2235,6 +2235,8 @@ Vereinigte Staaten*
 2009
 1. Oktober
 2007
+1. April
+2010
 1. Juli
 2008
 1. Februar
@@ -2265,11 +2267,79 @@ Vereinigte Staaten*
 1. September 2009
 1. März
 2007
+1. Februar
+2010
 1. Mai
 2007
 1. Dezember 2008
 1. Juni
 2007
+37
+
+0.812.122.2
+
+Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Tunesien
+Türkei
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
+Bermudas
+Falklandinseln
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Vietnam
+Zypern
+
+26. Dezember 2006
+9. Juni
+2009
+27. Oktober
+2008 B
+8. November 2006
+29. August
+2007
+28. April
+2008
+13. August
+2009
+4. August
+2009 B
+25. August
+2008
+25. April
+2006
+25. April
+2006
+25. April
+2006
+25. April
+2006
+25. April
+2006
+25. April
+2006
+25. April
+2006
+2. Oktober
+2009 B
+8. September 2009
+
 1. Februar
 2007
 1. August
@@ -2287,57 +2357,6 @@ Vereinigte Staaten*
 2009
 1. Oktober
 2008
-
-37
-
-0.812.122.2
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Vereinigtes Königreich
-Bermudas
-Falklandinseln
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
-Vietnam
-Zypern
-
-25. April
-25. April
-25. April
-25. April
-25. April
-25. April
-25. April
-2. Oktober
-8. September
-
-*
-
-a
-b
-
-38
-
-Inkrafttreten
-
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2009 B
-2009
-
 1. Februar
 2007
 1. Februar
@@ -2354,6 +2373,13 @@ Inkrafttreten
 2007
 1. Dezember 2009
 1. November 2009
+
+*
+
+a
+b
+
+38
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen

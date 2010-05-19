@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2009-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20091028/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20091028-it-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20100520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20100520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 28 ottobre 2009)
+(Stato 20 maggio 2010)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -1604,7 +1604,7 @@ all’AMA le domande mediche presentate da sportivi di livello internazionale co
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo di applicazione il 28 ottobre 20099
+Campo di applicazione il 20 maggio 20109
 Stati partecipanti
 
 Ratifica
@@ -1616,6 +1616,7 @@ Andorra
 Angola
 Arabia Saudita
 Argentina*
+Armenia
 Australia
 Austria
 Azerbaigian
@@ -1649,7 +1650,6 @@ Cuba
 Danimarcaa
 Ecuador
 Egitto
-El Salvador
 
 31 dicembre
 29 dicembre
@@ -1657,6 +1657,7 @@ El Salvador
 29 giugno
 22 maggio
 29 dicembre
+17 febbraio
 17 gennaio
 19 luglio
 23 luglio
@@ -1690,7 +1691,6 @@ El Salvador
 15 dicembre
 22 marzo
 23 maggio
-5 settembre
 
 9
 
@@ -1704,6 +1704,7 @@ Entrata in vigore
 2009 A
 2008 A
 2006
+2010
 2006
 2007
 2007 A
@@ -1737,7 +1738,6 @@ Entrata in vigore
 2005
 2007 A
 2007
-2008 A
 
 1° febbraio 2007
 1° febbraio 2007
@@ -1748,6 +1748,8 @@ Entrata in vigore
 1° luglio
 2008
 1° febbraio 2007
+1° aprile
+2010
 1° febbraio 2007
 1° settembre 2007
 1° settembre 2007
@@ -1794,8 +1796,8 @@ Entrata in vigore
 2007
 1° luglio
 2007
-1° novembre 2008
 
+RU 2009 552, 2010 245, 2010 3167.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1808,13 +1810,16 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
 Etiopia
+Filippine
 Finlandia
 Francia
 Gabon
+Georgia
 Germania
 Ghana
 Giamaica
@@ -1824,13 +1829,17 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea Equatoriale
+Guyana
 Haiti
 India
 Indonesia
+Iran
 Irlanda
 Islanda
 Isole Cook
 Italia
+Kazakistan
 Kenya
 Kuwait
 Lettonia
@@ -1846,21 +1855,17 @@ Maurizio
 Messico
 Moldova
 Monaco
-Mongolia
-Montenegro
-Mozambico
-Namibia
-Nauru
-Niger
-Nigeria
 
+5 settembre
 4 agosto
 19 agosto
 17 agosto
 30 luglio
+17 marzo
 22 dicembre
 5 febbraio
 27 novembre
+7 dicembre
 31 maggio
 31 dicembre
 2 agosto
@@ -1870,13 +1875,17 @@ Nigeria
 12 gennaio
 17 marzo
 6 luglio
+10 marzo
+6 maggio
 17 settembre
 7 novembre
 30 gennaio
+23 marzo
 18 luglio
 10 febbraio
 15 febbraio
 27 febbraio
+8 febbraio
 25 agosto
 13 agosto
 10 aprile
@@ -1892,23 +1901,19 @@ Nigeria
 11 aprile
 19 febbraio
 30 gennaio
-15 ottobre
-22 giugno
-23 ottobre
-29 novembre
-4 maggio
-26 ottobre
-24 febbraio
 
 Entrata in vigore
 
+2008 A
 2009 A
 2008
 2007
 2008
+2010
 2006
 2007
 2007
+2009 A
 2007
 2006
 2006
@@ -1918,13 +1923,17 @@ Entrata in vigore
 2009 A
 2008
 2009
+2010
+2010 A
 2009
 2007
 2008
+2010 A
 2008
 2006 A
 2006 A
 2008
+2010
 2009
 2007 A
 2006 A
@@ -1939,15 +1948,9 @@ Entrata in vigore
 2006
 2007
 2008
-2006
-2007 A
-2009 A
-2006
-2006
-2006
-2006
 2006
 
+1° novembre 2008
 1° ottobre
 2009
 1° ottobre
@@ -1955,10 +1958,13 @@ Entrata in vigore
 1° ottobre
 2007
 1° settembre 2008
+1° maggio
+2010
 1° febbraio 2007
 1° aprile
 2007
 1° gennaio 2008
+1° febbraio 2010
 1° luglio
 2007
 1° febbraio 2007
@@ -1972,15 +1978,23 @@ Entrata in vigore
 1° maggio
 2008
 1° settembre 2009
+1° maggio
+2010
+1° luglio
+2010
 1° novembre 2009
 1° gennaio 2008
 1° marzo
 2008
+1° maggio
+2010
 1° settembre 2008
 1° febbraio 2007
 1° febbraio 2007
 1° aprile
 2008
+1° aprile
+2010
 1° ottobre
 2009
 1° settembre 2007
@@ -2003,14 +2017,6 @@ Entrata in vigore
 1° aprile
 2008
 1° febbraio 2007
-1° dicembre 2007
-1° agosto
-2009
-1° febbraio 2007
-1° febbraio 2007
-1° febbraio 2007
-1° febbraio 2007
-1° febbraio 2007
 33
 
 0.812.122.2
@@ -2022,6 +2028,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Mongolia
+Montenegro
+Mozambico
+Namibia
+Nauru
+Nicaragua
+Niger
+Nigeria
 Norvegia
 Nuova Zelandab
 Oman
@@ -2044,11 +2058,13 @@ Isole Caimane
 Isole Falkland
 Jersey
 Romania
+Ruanda
 Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
+San Marino
 Seicelle
 Senegal
 Serbia
@@ -2057,17 +2073,15 @@ Slovacchia
 Slovenia
 Somalia
 Spagna
-Stati Uniti*
-Sudafrica
-Suriname
-Svezia
-Svizzera
-Thailandia
-Trinidad e Tobago
-Tunisia
-Turchia
-Ucraina
 
+15 ottobre
+22 giugno
+23 ottobre
+29 novembre
+4 maggio
+15 gennaio
+26 ottobre
+24 febbraio
 13 gennaio
 23 dicembre
 9 luglio
@@ -2090,11 +2104,13 @@ Ucraina
 25 aprile
 25 aprile
 23 ottobre
+12 aprile
 29 dicembre
 14 aprile
 7 dicembre
 25 agosto
 8 agosto
+22 febbraio
 5 luglio
 29 aprile
 19 giugno
@@ -2103,21 +2119,19 @@ Ucraina
 18 settembre
 14 ottobre
 25 ottobre
-25 agosto
-30 novembre
-20 luglio
-9 novembre
-23 ottobre
-15 gennaio
-9 marzo
-26 dicembre
-9 giugno
-8 novembre
 
 34
 
 Entrata in vigore
 
+2007 A
+2009 A
+2006
+2006
+2006
+2010 A
+2006
+2006
 2006
 2005
 2007
@@ -2140,30 +2154,32 @@ Entrata in vigore
 2006
 2006
 2006
+2010
 2006
 2008
 2007
 2009 A
 2007
+2010 A
 2006
 2008
 2009
 2007 A
 2007
 2008 A
-2009
-2006
-2008
-2006
-2009 A
-2005
-2008 A
-2007
-2007 A
-2006
 2009
 2006
 
+1° dicembre 2007
+1° agosto
+2009
+1° febbraio 2007
+1° febbraio 2007
+1° febbraio 2007
+1° marzo
+2010
+1° febbraio 2007
+1° febbraio 2007
 1° febbraio 2007
 1° febbraio 2007
 1° settembre 2007
@@ -2191,6 +2207,8 @@ Entrata in vigore
 1° febbraio 2007
 1° febbraio 2007
 1° febbraio 2007
+1° giugno
+2010
 1° febbraio 2007
 1° giugno
 2008
@@ -2199,6 +2217,8 @@ Entrata in vigore
 2009
 1° ottobre
 2007
+1° aprile
+2010
 1° febbraio 2007
 1° giugno
 2008
@@ -2210,20 +2230,6 @@ Entrata in vigore
 1° novembre 2008
 1° dicembre 2009
 1° febbraio 2007
-1° ottobre
-2008
-1° febbraio 2007
-1° settembre 2009
-1° febbraio 2007
-1° dicembre 2008
-1° marzo
-2007
-1° maggio
-2007
-1° febbraio 2007
-1° agosto
-2009
-1° febbraio 2007
 
 0.812.122.2
 
@@ -2234,6 +2240,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Stati Uniti*
+Sudafrica
+Suriname
+Svezia
+Svizzera
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -2241,6 +2258,17 @@ Venezuela
 Vietnam
 Zambia
 
+25 agosto
+30 novembre
+20 luglio
+9 novembre
+23 ottobre
+15 gennaio
+3 dicembre
+9 marzo
+26 dicembre
+9 giugno
+8 novembre
 27 ottobre
 29 agosto
 28 aprile
@@ -2255,6 +2283,17 @@ b
 
 Entrata in vigore
 
+2008
+2006
+2009 A
+2005
+2008 A
+2007
+2009
+2007 A
+2006
+2009
+2006
 2008 A
 2007
 2008
@@ -2262,6 +2301,17 @@ Entrata in vigore
 2009 A
 2008 A
 
+1° ottobre
+1° febbraio
+1° settembre
+1° febbraio
+1° dicembre
+1° marzo
+1° febbraio
+1° maggio
+1° febbraio
+1° agosto
+1° febbraio
 1° dicembre
 1° ottobre
 1° giugno
@@ -2269,6 +2319,17 @@ Entrata in vigore
 1° dicembre
 1° febbraio
 
+2008
+2007
+2009
+2007
+2008
+2007
+2010
+2007
+2007
+2009
+2007
 2008
 2007
 2008

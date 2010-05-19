@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2009-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20091028/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20091028-fr-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20100520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20100520-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 23 octobre 2008
 Entrée en vigueur pour la Suisse le 1er décembre 2008
 
-(Etat le 28 octobre 2009)
+(Etat le 20 mai 2010)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris
@@ -1380,6 +1380,8 @@ Substances spécifiques
 Les «substances spécifiques»7 sont énumérées ci-dessous:
 –
 
+7
+
 Tous les béta-2 agonistes par inhalation, excepté le salbutamol (libre plus
 glucuronide) pour une concentration supérieure à 1000 ng/mL et le clenbutérol;
 
@@ -1409,15 +1411,6 @@ Alcool;
 –
 
 Tous les béta-bloquants.
-Annexe II
-
-Standard pour l’autorisation d’usage à des
-fins thérapeutiques
-Extrait du «Standard international pour l’autorisation d’usage à des fins thérapeutiques» de l’Agence mondiale antidopage (AMA); en vigueur au 1er janvier 2005
-4.0 Critères d’autorisation d’usage à des fins thérapeutiques
-Une autorisation d’usage à des fins thérapeutiques (AUT) peut être accordée à un
-sportif pour qu’il puisse utiliser une substance ou méthode interdite telle que définie
-7
 
 «La Liste des interdictions peut identifier des substances spécifiques, qui, soit sont
 particulièrement susceptibles d’entraîner une violation non intentionnelle des règlements
@@ -1433,6 +1426,14 @@ d’améliorer sa performance sportive …».
 
 Substances thérapeutiques. Matériel médical et de laboratoire
 
+Annexe II
+
+Standard pour l’autorisation d’usage à des
+fins thérapeutiques
+Extrait du «Standard international pour l’autorisation d’usage à des fins thérapeutiques» de l’Agence mondiale antidopage (AMA); en vigueur au 1er janvier 2005
+4.0 Critères d’autorisation d’usage à des fins thérapeutiques
+Une autorisation d’usage à des fins thérapeutiques (AUT) peut être accordée à un
+sportif pour qu’il puisse utiliser une substance ou méthode interdite telle que définie
 dans la Liste des interdictions. Une demande d’AUT sera étudiée par un Comité
 pour l’autorisation d’usage à des fins thérapeutiques (CAUT). Le CAUT sera
 nommé par une organisation antidopage. Une autorisation sera accordée uniquement
@@ -1459,9 +1460,15 @@ pas être une conséquence partielle ou totale de l’utilisation antérieure no
 4.6 L’AUT sera annulée par l’organisation l’ayant accordée si:
 (a) le sportif ne se conforme pas promptement à toute demande ou condition
 imposée par l’organisation antidopage ayant accordé l’autorisation;
-
 (b) la période d’autorisation d’usage à des fins thérapeutiques a expiré;
 (c) le sportif est informé que l’AUT a été annulée par l’organisation antidopage.
+
+28
+
+Conv. internationale contre le dopage dans le sport
+
+0.812.122.2
+
 [Commentaire: Chaque AUT aura une durée précise définie par le CAUT. Il est possible
 qu’une AUT ait expiré ou ait été annulée et que la substance interdite couverte par l’AUT soit
 toujours présente dans l’organisme du sportif. Dans de tels cas, l’organisation antidopage qui
@@ -1471,13 +1478,6 @@ avec la date d’expiration ou d’annulation de l’AUT.]
 4.7 Une demande d’AUT ne saurait être approuvée rétrospectivement, à l’exception
 des cas suivants:
 (a) urgence médicale ou traitement d’une condition pathologique aiguë, ou
-
-28
-
-Conv. internationale contre le dopage dans le sport
-
-0.812.122.2
-
 (b) si en raison de circonstances exceptionnelles, il n’y a pas eu suffisamment de
 temps ou de possibilités pour le demandeur de soumettre, ou pour le CAUT
 d’étudier, une demande avant le contrôle du dopage.
@@ -1508,6 +1508,12 @@ Si un sportif s’oppose aux demandes du CAUT ou du CAUT de l’AMA d’obtenir
 tout renseignement de santé en son nom, le sportif doit en aviser son médecin traitant par écrit. En conséquence d’une telle décision, le sportif n’obtiendra pas
 d’approbation ou de renouvellement d’une AUT.
 
+29
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 6.0 Comités pour l’autorisation d’usage à des fins thérapeutiques (CAUT)
 Les CAUT seront constitués et agiront en conformité avec les directives suivantes:
 6.1 Les CAUT doivent comprendre au moins trois médecins possédant une expérience dans les soins et le traitement des sportifs, ainsi qu’une solide connaissance et
@@ -1515,12 +1521,6 @@ une pratique de la médecine clinique et sportive. Afin d’assurer l’indépen
 décisions, une majorité des membres ne devrait pas avoir de responsabilités officielles dans l’organisation antidopage du CAUT. Tous les membres d’un CAUT devront
 signer une déclaration de non-conflit d’intérêt. Dans les demandes d’AUT impliquant des sportifs handicapés, au moins un des membres du CAUT devra avoir une
 expérience spécifique dans les soins aux sportifs handicapés.
-29
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 6.2 Les membres d’un CAUT peuvent demander l’avis d’experts médicaux ou
 scientifiques qu’ils jugent appropriés dans l’analyse de l’argumentaire de toute
 demande d’AUT.
@@ -1548,6 +1548,13 @@ duquel ladite demande a été faite, et la décision de cet organisme.
 7.6 La demande doit inclure un historique médical clair et détaillé comprenant les
 résultats de tout examen, analyse de laboratoire ou études par imagerie, liés à la
 demande.
+
+30
+
+Conv. internationale contre le dopage dans le sport
+
+0.812.122.2
+
 7.7 Tous les examens complémentaires et pertinents, recherches supplémentaires ou
 études par imagerie, demandés par le CAUT de l’organisation antidopage seront
 effectués aux frais du demandeur ou de son organisme national responsable.
@@ -1556,13 +1563,6 @@ et décrivant pourquoi une alternative thérapeutique autorisée ne peut pas ou 
 pourrait pas être utilisée dans le traitement de son état.
 7.9 La posologie, la fréquence, la voie et la durée d’administration de la substance
 ou méthode normalement interdite devront être spécifiées.
-
-30
-
-Conv. internationale contre le dopage dans le sport
-
-0.812.122.2
-
 7.10 Les décisions du CAUT devraient être rendues dans les 30 jours suivant la
 réception de la demande accompagnée de toute la documentation nécessaire et
 devront être transmises par écrit au sportif par l’organisation antidopage concernée.
@@ -1592,6 +1592,13 @@ détaillée telle que décrite à la section 4 et à la section 7 n’est pas re
 sont strictement limitées aux béta-2 agonistes (formoterol, salbutamol, salmeterol et
 terbutaline) par inhalation, et aux glucocorticoïdes par des voies d’administration
 non systémiques.
+
+31
+
+0.812.122.2
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 8.3 Pour obtenir l’autorisation d’usage de l’une des substances ci-dessus, le sportif
 doit fournir à l’organisation antidopage une attestation médicale justifiant la nécessité thérapeutique. Cette attestation médicale, telle que décrite dans l’annexe 2, doit
 indiquer le diagnostic, le nom du médicament, la posologie, la voie d’administration
@@ -1600,12 +1607,6 @@ et la durée du traitement. Si possible, les examens pratiqués pour établir le
 (a) l’autorisation d’usage de substances interdites soumise au processus abrégé
 entre en vigueur dès la réception d’une demande complète par l’organisation
 antidopage. Les demandes incomplètes seront retournées au demandeur;
-31
-
-0.812.122.2
-
-Substances thérapeutiques. Matériel médical et de laboratoire
-
 (b) à réception d’une demande complète, l’organisation antidopage informera
 rapidement le sportif. La fédération internationale du sportif, sa fédération
 nationale, ainsi que l’organisation nationale antidopage seront aussi avisées
@@ -1640,7 +1641,7 @@ avec la section 8.4.
 
 Conv. internationale contre le dopage dans le sport
 
-Champ d’application le 28 octobre 20098
+Champ d’application le 20 mai 20108
 Etats parties
 
 Ratification
@@ -1654,6 +1655,7 @@ Andorre
 Angola
 Arabie Saoudite
 Argentine*
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -1684,8 +1686,6 @@ Croatie
 Cuba
 Danemarka
 Egypte
-El Salvador
-Emirats arabes unis
 
 30 novembre
 31 décembre
@@ -1695,6 +1695,7 @@ Emirats arabes unis
 29 juin
 22 mai
 29 décembre
+17 février
 17 janvier
 19 juillet
 23 juillet
@@ -1725,8 +1726,6 @@ Emirats arabes unis
 28 juillet
 15 décembre
 23 mai
-5 septembre
-4 août
 
 8
 
@@ -1740,6 +1739,7 @@ Entrée en vigueur
 2009 A
 2008 A
 2006
+2010
 2006
 2007
 2007 A
@@ -1770,8 +1770,6 @@ Entrée en vigueur
 2008 A
 2005
 2007
-2008 A
-2009 A
 
 1er février
 1er février
@@ -1781,6 +1779,7 @@ Entrée en vigueur
 1er août
 1er juillet
 1er février
+1er avril
 1er février
 1er septembre
 1er septembre
@@ -1811,8 +1810,6 @@ Entrée en vigueur
 1er septembre
 1er février
 1er juillet
-1er novembre
-1er octobre
 
 2007
 2007
@@ -1822,6 +1819,7 @@ Entrée en vigueur
 2009
 2008
 2007
+2010
 2007
 2007
 2007
@@ -1852,9 +1850,8 @@ Entrée en vigueur
 2008
 2007
 2007
-2008
-2009
 
+RO 2009 553, 2010 245 3167.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites
 
@@ -1869,6 +1866,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+El Salvador
+Emirats arabes unis
 Equateur
 Erythrée
 Espagne
@@ -1878,22 +1877,27 @@ Ethiopie
 Finlande
 France
 Gabon
+Géorgie
 Ghana
 Grèce
 Grenade
 Guatemala
 Guinée
+Guinée équatoriale
+Guyana
 Haïti
 Hongrie
 Iles Cook
 Inde
 Indonésie
+Iran
 Irlande
 Islande
 Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Koweït
 Lettonie
@@ -1907,14 +1911,9 @@ Mali
 Maroc
 Maurice
 Mexique
-Moldova
-Monaco
-Mongolie
-Monténégro
-Mozambique
-Namibie
-Nauru
 
+5 septembre
+4 août
 22 mars
 19 août
 25 octobre
@@ -1924,22 +1923,27 @@ Nauru
 22 décembre
 5 février
 27 novembre
+7 décembre
 31 décembre
 31 décembre
 12 janvier
 17 mars
 6 juillet
+10 mars
+6 mai
 17 septembre
 29 août
 15 février
 7 novembre
 30 janvier
+23 mars
 18 juillet
 10 février
 27 février
 2 août
 26 décembre
 20 janvier
+8 février
 25 août
 13 août
 10 avril
@@ -1953,18 +1957,13 @@ Nauru
 15 avril
 6 juillet
 11 avril
-19 février
-30 janvier
-15 octobre
-22 juin
-23 octobre
-29 novembre
-4 mai
 
 34
 
 Entrée en vigueur
 
+2008 A
+2009 A
 2007 A
 2008
 2006
@@ -1974,22 +1973,27 @@ Entrée en vigueur
 2006
 2007
 2007
+2009 A
 2006
 2006
 2009 A
 2008
 2009
+2010
+2010 A
 2009
 2007
 2006 A
 2007
 2008
+2010 A
 2008
 2006 A
 2008
 2006
 2006
 2009
+2010
 2009
 2007 A
 2006 A
@@ -2003,14 +2007,9 @@ Entrée en vigueur
 2009
 2006
 2007
-2008
-2006
-2007 A
-2009 A
-2006
-2006
-2006
 
+1er novembre
+1er octobre
 1er mai
 1er octobre
 1er février
@@ -2022,20 +2021,25 @@ Entrée en vigueur
 1er janvier
 1er février
 1er février
+1er février
 1er mars
 1er mai
 1er septembre
+1er mai
+1er juillet
 1er novembre
 1er octobre
 1er février
 1er janvier
 1er mars
+1er mai
 1er septembre
 1er février
 1er avril
 1er février
 1er février
 1er mars
+1er avril
 1er octobre
 1er septembre
 1er février
@@ -2049,14 +2053,9 @@ Entrée en vigueur
 1er juin
 1er février
 1er juin
-1er avril
-1er février
-1er décembre
-1er août
-1er février
-1er février
-1er février
 
+2008
+2009
 2007
 2008
 2007
@@ -2066,22 +2065,27 @@ Entrée en vigueur
 2007
 2007
 2008
+2010
 2007
 2007
 2009
 2008
 2009
+2010
+2010
 2009
 2007
 2007
 2008
 2008
+2010
 2008
 2007
 2008
 2007
 2007
 2009
+2010
 2009
 2007
 2007
@@ -2093,13 +2097,6 @@ Entrée en vigueur
 2009
 2007
 2009
-2007
-2007
-2008
-2007
-2007
-2009
-2007
 2007
 2007
 
@@ -2112,6 +2109,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Moldova
+Monaco
+Mongolie
+Monténégro
+Mozambique
+Namibie
+Nauru
+Nicaragua
 Niger
 Nigéria
 Norvège
@@ -2126,6 +2131,7 @@ Pays-Bas
 Antilles néerlandaises
 Aruba
 Pérou
+Philippines
 Pologne
 Portugal
 Qatar
@@ -2139,25 +2145,24 @@ Iles Cayman
 Iles Falkland
 Jersey
 Russie
+Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Samoa
 Sénégal
 Serbie
 Seychelles
-Singapour
-Slovaquie
-Slovénie
-Somalie
-Suède
-Suisse
-Suriname
-Tchad
-Thaïlande
-Trinité-et-Tobago
-Tunisie
 
+19 février
+30 janvier
+15 octobre
+22 juin
+23 octobre
+29 novembre
+4 mai
+15 janvier
 26 octobre
 24 février
 13 janvier
@@ -2172,6 +2177,7 @@ Tunisie
 12 mai
 17 novembre
 16 octobre
+17 mars
 17 janvier
 30 avril
 24 août
@@ -2185,27 +2191,26 @@ Tunisie
 25 avril
 25 avril
 29 décembre
+12 avril
 7 décembre
 14 avril
+22 février
 25 août
 8 août
 29 avril
 19 juin
 5 juillet
-5 novembre
-26 janvier
-18 septembre
-14 octobre
-9 novembre
-23 octobre
-20 juillet
-10 octobre
-15 janvier
-9 mars
-26 décembre
 
 Entrée en vigueur
 
+2008
+2006
+2007 A
+2009 A
+2006
+2006
+2006
+2010 A
 2006
 2006
 2006
@@ -2220,6 +2225,7 @@ Entrée en vigueur
 2009
 2006
 2006
+2010
 2007 A
 2007
 2007
@@ -2233,25 +2239,24 @@ Entrée en vigueur
 2006
 2006
 2006
+2010
 2007
 2008
+2010 A
 2009 A
 2007
 2008
 2009
-2006
-2007 A
-2007
-2008 A
-2009
-2005
-2008 A
-2009 A
-2008
-2007
-2007 A
 2006
 
+1er avril
+1er février
+1er décembre
+1er août
+1er février
+1er février
+1er février
+1er mars
 1er février
 1er février
 1er février
@@ -2266,6 +2271,7 @@ Entrée en vigueur
 12 mai
 1er février
 1er février
+1er mai
 1er mars
 1er juin
 1er octobre
@@ -2279,25 +2285,24 @@ Entrée en vigueur
 1er février
 1er février
 1er février
+1er juin
 1er février
 1er juin
+1er avril
 1er octobre
 1er octobre
 1er juin
 1er août
 1er février
-1er janvier
-1er mars
-1er novembre
-1er décembre
-1er février
-1er décembre
-1er septembre
-1er décembre
-1er mars
-1er mai
-1er février
 
+2008
+2007
+2007
+2009
+2007
+2007
+2007
+2010
 2007
 2007
 2007
@@ -2312,6 +2317,7 @@ Entrée en vigueur
 2009
 2007
 2007
+2010
 2007
 2007
 2007
@@ -2325,23 +2331,14 @@ Entrée en vigueur
 2007
 2007
 2007
+2010
 2008
 2008
+2010
 2009
 2007
 2008
 2009
-2007
-2008
-2007
-2008
-2009
-2007
-2008
-2009
-2008
-2007
-2007
 2007
 35
 
@@ -2354,6 +2351,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Suède
+Suisse
+Suriname
+Tchad
+Thaïlande
+Togo
+Trinité-et-Tobago
+Tunisie
 Turquie
 Ukraine
 Uruguay
@@ -2361,6 +2370,18 @@ Venezuela
 Vietnam
 Zambie
 
+5 novembre
+26 janvier
+18 septembre
+14 octobre
+9 novembre
+23 octobre
+20 juillet
+10 octobre
+15 janvier
+3 décembre
+9 mars
+26 décembre
 9 juin
 8 novembre
 28 avril
@@ -2377,6 +2398,18 @@ b
 
 Entrée en vigueur
 
+2007 A
+2007
+2008 A
+2009
+2005
+2008 A
+2009 A
+2008
+2007
+2009
+2007 A
+2006
 2009
 2006
 2008
@@ -2384,6 +2417,18 @@ Entrée en vigueur
 2009 A
 2008 A
 
+1er janvier
+1er mars
+1er novembre
+1er décembre
+1er février
+1er décembre
+1er septembre
+1er décembre
+1er mars
+1er février
+1er mai
+1er février
 1er août
 1er février
 1er juin
@@ -2391,6 +2436,18 @@ Entrée en vigueur
 1er décembre
 1er février
 
+2008
+2007
+2008
+2009
+2007
+2008
+2009
+2008
+2007
+2010
+2007
+2007
 2009
 2007
 2008
