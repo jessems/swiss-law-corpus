@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Convenzione del 25 febbraio 1991 sulla valutazione dell'impatto ambientale in un contesto transfrontaliero (Conv. di Espoo) (con appendici)"
 lang: "it"
-version: "2006-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20060720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20060720-it-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20100520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20100520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 13 giugno 19962
 Ratificata con strumenti depositati dalla Svizzera il 16 settembre 1996
 Entrata in vigore per la Svizzera il 10 settembre 1997
 
-(Stato 29 agosto 2006)
+(Stato 20 maggio 2010)
 
 Le Parti alla presente Convenzione,
 consapevoli delle reciproche incidenze delle attività economiche e delle loro conseguenze sull’ambiente,
@@ -91,24 +91,30 @@ v)
 
 l’espressione «attività prevista» indica ogni attività o ogni progetto mirante a
 modificare sensibilmente un’attività, e per la cui esecuzione è richiesta una
-decisione di un’Autorità competente secondo ogni procedura nazionale applicabile;
+decisione di un’Autorità competente secondo ogni procedura nazionale
+applicabile;
 
 vi) l’espressione «valutazione dell’impatto ambientale» indica una procedura
 nazionale finalizzata a valutare il probabile impatto sull’ambiente di un’attività prevista;
 vii) l’espressione «impatto» significa ogni effetto ambientale di un’attività prevista, in particolare sulla salute e la sicurezza, la flora, la fauna, il suolo, l’aria,
-l’acqua, il clima, il paesaggio ed i monumenti storici o altre costruzioni, oppure l’interazione tra questi fattori; indica altresì gli effetti sul patrimonio
+l’acqua, il clima, il paesaggio ed i monumenti storici o altre costruzioni,
+oppure l’interazione tra questi fattori; indica altresì gli effetti sul patrimonio
 culturale e le condizioni socio-economiche che risultano da modifiche di
 questi fattori;
-viii) l’espressione «impatto transfrontaliero» significa ogni impatto, e non esclusivamente un impatto di natura mondiale, derivante, entro i limiti di una zona che dipende dalla giurisdizione di una Parte, da una attività prevista la cui
-origine fisica sia situata in tutto o in Parte nella zona dipendente dalla giurisdizione di un’altra Parte;
+viii) l’espressione «impatto transfrontaliero» significa ogni impatto, e non esclusivamente un impatto di natura mondiale, derivante, entro i limiti di una
+zona che dipende dalla giurisdizione di una Parte, da una attività prevista la
+cui origine fisica sia situata in tutto o in Parte nella zona dipendente dalla
+giurisdizione di un’altra Parte;
 2
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
-ix) l’espressione «Autorità competente» significa l’Autorità (o le Autorità) nazionale(i) designata(e) da una Parte per compiere le funzioni di cui nella presente Convenzione e/o l’autorità (o le Autorità) abilitata(e) da una Parte ad
-esercitare poteri decisionali concernenti un’attività prevista;
+ix) l’espressione «Autorità competente» significa l’Autorità (o le Autorità)
+nazionale(i) designata(e) da una Parte per compiere le funzioni di cui nella
+presente Convenzione e/o l’autorità (o le Autorità) abilitata(e) da una Parte
+ad esercitare poteri decisionali concernenti un’attività prevista;
 x)
 Art. 2
 
@@ -139,7 +145,8 @@ relative ai criteri applicabili per determinare se un’attività prevista può 
 impatto pregiudizievole importante.
 6. In conformità con le disposizioni della presente Convenzione, la Parte di origine
 offre al pubblico delle zone suscettibili di essere colpite la possibilità di partecipare
-alle procedure pertinenti di valutazione dell’impatto ambientale delle attività previste, e vigila affinché le possibilità offerte al pubblico della Parte colpita siano equivalenti a quelle offerte al suo pubblico.
+alle procedure pertinenti di valutazione dell’impatto ambientale delle attività previste, e vigila affinché le possibilità offerte al pubblico della Parte colpita siano
+equivalenti a quelle offerte al suo pubblico.
 7. Sono effettuate, almeno nella fase progettuale dell’attività prevista, le valutazioni dell’impatto ambientale prescritte dalla presente Convenzione. Nella misura
 richiesta, le Parti si sforzano di attuare i principi della valutazione dell’impatto
 ambientale nelle politiche, piani e programmi.
@@ -180,7 +187,8 @@ informazioni sulla natura della decisione che potrà essere adottata;
 
 c)
 
-l’indicazione di una scadenza ragionevole per la comunicazione di una risposta ai sensi del paragrafo 3 del presente articolo, in considerazione della
+l’indicazione di una scadenza ragionevole per la comunicazione di una
+risposta ai sensi del paragrafo 3 del presente articolo, in considerazione della
 natura dell’attività proposta.
 
 Possono essere incluse le informazioni di cui al paragrafo 5 del presente articolo.
@@ -206,14 +214,15 @@ b)
 informazioni pertinenti sull’attività prevista e sull’impatto transfrontaliero
 pregiudizievole importante che potrebbe avere.
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
 6. La Parte colpita comunica alla Parte di origine, a richiesta di quest’ultima, ogni
 informazione che può ragionevolmente essere ottenuta, concernente l’ambiente
-soggetto alla sua giurisdizione e suscettibile di essere colpito, qualora queste informazioni siano necessarie per costituire il fascicolo di valutazione dell’impatto ambientale. Le informazioni sono comunicate rapidamente e, se opportuno, tramite un
-organo comune, qualora esso esista.
+soggetto alla sua giurisdizione e suscettibile di essere colpito, qualora queste informazioni siano necessarie per costituire il fascicolo di valutazione dell’impatto
+ambientale. Le informazioni sono comunicate rapidamente e, se opportuno, tramite
+un organo comune, qualora esso esista.
 7. Se una Parte ritiene che un’attività proposta figurante nella lista contenuta
 nell’Appendice I avrebbe su di essa un impatto transfrontaliero pregiudizievole
 importante e qualora non ne sia stata data notifica in attuazione delle disposizioni del
@@ -307,7 +316,7 @@ successiva al progetto dovrà includere, in particolar modo, il monitoraggio del
 colpita ha ragionevoli motivi di ritenere che l’attività prevista ha un impatto transfrontaliero pregiudizievole importante o se l’esito di tale analisi ha rivelato elementi
 6
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
@@ -328,7 +337,8 @@ Programmi di ricerca
 Le Parti prevedono in maniera particolare la creazione o l’intensificazione di programmi specifici di ricerca miranti a:
 a)
 
-migliorare i metodi qualitativi e quantitativi di valutazione degli impatti delle attività previste;
+migliorare i metodi qualitativi e quantitativi di valutazione degli impatti
+delle attività previste;
 
 b)
 
@@ -337,17 +347,18 @@ loro ruolo in una gestione integrata dell’ambiente;
 
 c)
 
-analizzare e sorvegliare una corretta attuazione delle decisioni adottate riguardo alle attività previste al fine di attenuarne o di prevenirne l’impatto;
+analizzare e sorvegliare una corretta attuazione delle decisioni adottate
+riguardo alle attività previste al fine di attenuarne o di prevenirne l’impatto;
 
 d)
 
-elaborare metodi che stimolino la creatività nella ricerca di alternative di sostituzione e di schemi di produzione e di consumo razionali da un punto di
+elaborare metodi che stimolino la creatività nella ricerca di alternative di
+sostituzione e di schemi di produzione e di consumo razionali da un punto di
 vista ecologico;
 
 e)
 
-elaborare metodologie per l’attuazione dei principi di valutazione
-dell’impatto ambientale a livello macroeconomico.
+elaborare metodologie per l’attuazione dei principi di valutazione dell’impatto ambientale a livello macroeconomico.
 
 I risultati dei programmi enumerati sopra saranno oggetto di uno scambio tra le
 Parti.
@@ -375,7 +386,8 @@ parte del Segretariato.
 
 Protezione dell'equilibrio ecologico
 
-2. Le Parti seguono costantemente l’attuazione della presente Convenzione e, tenendo ben presente questo obiettivo:
+2. Le Parti seguono costantemente l’attuazione della presente Convenzione e,
+tenendo ben presente questo obiettivo:
 a)
 
 verificano le loro politiche e le loro iniziative metodologiche nell’ambito
@@ -385,8 +397,9 @@ le procedure di valutazione dell’impatto ambientale in un contesto transfronta
 b)
 
 si comunicano reciprocamente le informazioni ricavate dalla conclusione e
-dall’attuazione di accordi bilaterali e multilaterali o di altre intese relative alla valutazione dell’impatto ambientale in un contesto transfrontaliero, di cui
-una o più di loro sono Parti;
+dall’attuazione di accordi bilaterali e multilaterali o di altre intese relative
+alla valutazione dell’impatto ambientale in un contesto transfrontaliero, di
+cui una o più di loro sono Parti;
 
 c)
 
@@ -420,7 +433,11 @@ Art. 13
 
 Segretariato
 
-Il Segretario esecutivo della Commissione economica per l’Europa esercita le seguenti funzioni di segretariato:
+Il Segretario esecutivo della Commissione economica per l’Europa esercita le
+seguenti funzioni di segretariato:
+
+8
+
 a)
 
 convoca e prepara le riunioni delle Parti;
@@ -433,19 +450,17 @@ c)
 
 esercita ogni altra funzione che possa esser prevista nella presente Convenzione o che le Parti possano assegnarli.
 
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+
 Art. 14
+
+0.814.06
 
 Emendamenti alla Convenzione
 
 1. Ogni Parte può proporre emendamenti alla presente Convenzione.
 2. Le proposte di emendamento sono sottoposte per scritto al Segretariato che le
 comunica a tutte le Parti. Esse sono esaminate dalle Parti nella riunione successiva a
-8
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
-
-0.814.06
-
 condizione che il Segretariato le abbia distribuite loro con un anticipo di almeno
 novanta giorni.
 3. Le Parti non lesinano alcuno sforzo per pervenire ad un accordo per consenso
@@ -487,18 +502,17 @@ arbitrato, in conformità con la procedura definita all’Appendice VII.
 delle controversie di cui al paragrafo 2 del presente articolo, la controversia può
 essere sottoposta soltanto alla Corte internazionale di giustizia, a meno che le Parti
 non convengano diversamente.
+9
+
+0.814.06
 Art. 16
+
+Protezione dell'equilibrio ecologico
 
 Firma
 
 La presente Convenzione è aperta alla firma degli Stati membri della Commissione
 economica per l’Europa nonché degli Stati dotati di statuto consultivo presso la
-9
-
-0.814.06
-
-Protezione dell'equilibrio ecologico
-
 Commissione economica per l’Europa, in virtù del paragrafo 8 della Risoluzione 36
 (IV) del Consiglio economico e sociale del 28 marzo 1947, e delle Organizzazioni
 d’integrazione economica regionale costituite da Stati sovrani membri della Commissione economica per l’Europa che hanno delegato loro la competenza per le
@@ -532,19 +546,18 @@ Entrata in vigore
 
 1. La presente Convenzione entra in vigore il novantesimo giorno successivo alla
 data del deposito del sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione.
-2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da
-un’organizzazione d’integrazione economica regionale non sarà considerato come
-aggiuntivo a quelli depositati dagli Stati membri di tale Organizzazione.
+2. Ai fini del paragrafo 1 del presente articolo, lo strumento depositato da un’organizzazione d’integrazione economica regionale non sarà considerato come aggiuntivo a quelli depositati dagli Stati membri di tale Organizzazione.
+
+10
+
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
+
+0.814.06
+
 3. Nei confronti di ciascuno Stato o Organizzazione di cui all’articolo 16, che
 ratifica, accetta o approva la presente Convenzione o vi aderisce dopo il deposito del
 sedicesimo strumento di ratifica, di accettazione, di approvazione o di adesione, la
 presente Convenzione entra in vigore il novantesimo giorno successivo alla data di
-10
-
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
-
-0.814.06
-
 deposito, da parte di detto Stato o di detta Organizzazione, del suo strumento di
 ratifica, di accettazione, di approvazione o di adesione.
 Art. 19
@@ -605,6 +618,7 @@ principale di lunghezza pari o superiore a 2100 metri.
 passaggio di navi oltre 1350 tonnellate.
 10. Impianti di eliminazione di rifiuti: incenerimento, trattamento chimico o scarico
 di rifiuti tossici e pericolosi.
+11. Grandi dighe e serbatoi.
 4
 
 5
@@ -619,14 +633,14 @@ circolazione, da carreggiate distinte separate l’una dall’altra da una stris
 non destinata alla circolazione, o in via eccezionale, da altri mezzi;
 b) non incrocia a livello né strada, né linea ferroviaria o tramvia, né sentiero pedonale;
 c) è specificamente segnalata come autostrada.
-L’espressione: «strada espressa (superstrada)», indica una strada riservata alla circolazione automobilistica, accessibile unicamente per mezzo di svincoli o incroci regolamentati e
-sulla quale è vietato in particolare sostare e stazionare sulla carreggiata.
+L’espressione: «strada espressa (superstrada)», indica una strada riservata alla
+circolazione automobilistica, accessibile unicamente per mezzo di svincoli o incroci
+regolamentati e sulla quale è vietato in particolare sostare e stazionare sulla carreggiata.
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
-11. Grandi dighe e serbatoi.
 12. Lavori di incanalamento di acque sotterranee qualora il volume annuo di acqua
 da incanalare raggiunga o superi 10 milioni di metri cubi.
 13. Impianti per la fabbricazione di carta e di pasta da carta che producano almeno
@@ -669,7 +683,8 @@ potrebbero avere un impatto importante;
 d)
 
 una descrizione del potenziale impatto ambientale che può essere causato
-dall’attività prevista e dalle sue alternative di sostituzione, e valutazione della sua importanza;
+dall’attività prevista e dalle sue alternative di sostituzione, e valutazione
+della sua importanza;
 
 e)
 
@@ -678,7 +693,8 @@ livello gli impatti ambientali pregiudizievoli;
 
 f)
 
-una indicazione specifica dei metodi di previsione e delle ipotesi di base selezionate nonché dei dati ambientali pertinenti utilizzati;
+una indicazione specifica dei metodi di previsione e delle ipotesi di base
+selezionate nonché dei dati ambientali pertinenti utilizzati;
 
 g)
 
@@ -694,7 +710,7 @@ i)
 un sommario non tecnico accompagnato, se del caso, da una presentazione
 visiva (carte, grafici, ecc.).
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 Appendice III
@@ -722,7 +738,8 @@ c)
 effetti: attività previste i cui effetti sono particolarmente complessi e potenzialmente pregiudizievoli, comprese le attività che hanno gravi effetti
 sull’uomo o sulle specie o organismi considerati come aventi un particolare
 valore, attività che pongono a repentaglio il prosieguo dell’utilizzazione o la
-potenziale utilizzazione di una zona colpita e attività che impongono un carico supplementare che l’ambiente non ha la capacità di sostenere.
+potenziale utilizzazione di una zona colpita e attività che impongono un
+carico supplementare che l’ambiente non ha la capacità di sostenere.
 
 2. Le Parti interessate esamineranno sotto questo punto di vista le attività previste
 localizzate in prossimità di una frontiera internazionale nonché le attività previste il
@@ -779,7 +796,7 @@ titolo riservato durante i lavori della Commissione d’inchiesta.
 
 16
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
@@ -833,7 +850,7 @@ l’esperienza acquisita per future attività dello stesso tipo.
 
 0.814.06
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 Appendice VI
 
@@ -848,31 +865,36 @@ considerazione della specifica situazione della sottoregione interessata;
 
 b)
 
-intese istituzionali, amministrative e di altra natura da concludere su una base di reciprocità e di equivalenza;
+intese istituzionali, amministrative e di altra natura da concludere su una
+base di reciprocità e di equivalenza;
 
 c)
 
-l’armonizzazione delle politiche e delle misure di protezione ambientale affinché le norme ed i metodi relativi all’applicazione della valutazione
+l’armonizzazione delle politiche e delle misure di protezione ambientale
+affinché le norme ed i metodi relativi all’applicazione della valutazione
 dell’impatto ambientale siano il più uniformi possibili;
 
 d)
 
-l’elaborazione di metodi di determinazione, di misura, di previsione e di valutazione degli impatti e di metodi di analisi successiva al progetto, nonché il
-miglioramento e/o l’armonizzazione di questi metodi;
+l’elaborazione di metodi di determinazione, di misura, di previsione e di
+valutazione degli impatti e di metodi di analisi successiva al progetto, nonché il miglioramento e/o l’armonizzazione di questi metodi;
 
 e)
 
-l’elaborazione di metodi e di programmi per la raccolta, l’analisi, lo stoccaggio e la divulgazione in tempo utile di dati raffrontabili sulla qualità ambientale al fine di fornire dati sulla valutazione dell’impatto ambientale e/o il miglioramento di questi metodi e programmi;
+l’elaborazione di metodi e di programmi per la raccolta, l’analisi, lo stoccaggio e la divulgazione in tempo utile di dati raffrontabili sulla qualità ambientale al fine di fornire dati sulla valutazione dell’impatto ambientale e/o il
+miglioramento di questi metodi e programmi;
 
 f)
 
 la fissazione di soglie e di criteri più specifici per definire l’importanza degli
-impatti transfrontalieri in funzione del sito, della natura o dell’ampiezza delle attività previste che devono essere oggetto di una valutazione dell’impatto
-ambientale in conformità con le norme della presente Convenzione e la fissazione di carichi critici di inquinamento transfrontaliero;
+impatti transfrontalieri in funzione del sito, della natura o dell’ampiezza
+delle attività previste che devono essere oggetto di una valutazione dell’impatto ambientale in conformità con le norme della presente Convenzione e la
+fissazione di carichi critici di inquinamento transfrontaliero;
 
 g)
 
-la realizzazione in comune, se del caso, della valutazione dell’impatto ambientale, l’elaborazione di programmi comuni di monitoraggio, la taratura
+la realizzazione in comune, se del caso, della valutazione dell’impatto
+ambientale, l’elaborazione di programmi comuni di monitoraggio, la taratura
 comparata dei dispositivi di monitoraggio e l’armonizzazione dei metodi in
 vista di assicurare la compatibilità dei dati e delle informazioni ottenute.
 
@@ -930,7 +952,7 @@ b)
 
 lo mettono in grado, ove necessario, di citare testimoni o esperti e di raccogliere la loro testimonianza.
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 0.814.06
 
@@ -966,7 +988,7 @@ Tribunale a tal fine istituito nella stessa maniera del primo.
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 20 luglio 20066
+Campo di applicazione il 20 maggio 20106
 Stati partecipanti
 
 Ratifica
@@ -978,10 +1000,11 @@ Austria*
 Azerbaigian
 Belarus
 Belgio
+Bosnia ed Erzegovina
 Bulgaria*
 Canada*
+Ceca, Repubblicaa
 Cipro
-Comunità europea (CE/UE/CEE)*
 Croazia
 Danimarca*
 Groenlandia
@@ -991,6 +1014,7 @@ Finlandia
 Francia* **
 Germania
 Grecia
+Guinea-Bissau
 Irlanda**
 Italia**
 Kazakstan
@@ -1001,17 +1025,11 @@ Lituania
 Lussemburgo**
 Macedonia
 Moldova
+Montenegro
 Norvegia**
-Paesi Bassi* a
+Paesi Bassi* b
 Polonia
 Portogallo
-Regno Unito*
-Gibilterra
-Guernesey
-Isola di Man
-Jersey
-Repubblica Cecab
-Romania
 
 4 ottobre
 21 febbraio
@@ -1019,10 +1037,11 @@ Romania
 25 marzo
 10 novembre
 2 luglio
+14 dicembre
 12 maggio
 13 maggio
+26 febbraio
 20 luglio
-24 giugno
 8 luglio
 14 marzo
 12 dicembre
@@ -1032,6 +1051,7 @@ Romania
 15 giugno
 8 agosto
 24 febbraio
+19 maggio
 25 luglio
 19 gennaio
 11 gennaio
@@ -1042,17 +1062,11 @@ Romania
 29 agosto
 31 agosto
 4 gennaio
+9 luglio
 23 giugno
 28 febbraio
 12 giugno
 6 aprile
-10 ottobre
-10 ottobre
-10 ottobre
-10 ottobre
-10 ottobre
-26 febbraio
-29 marzo
 
 6
 
@@ -1066,10 +1080,11 @@ Entrata in vigore
 1999
 2005
 1999
+2009 A
 1995
 1998
+2001
 2000 A
-1997
 1996 A
 1997
 2001
@@ -1079,6 +1094,7 @@ Entrata in vigore
 2001
 2002
 1998
+2010 A
 2002
 1995
 2001 A
@@ -1089,17 +1105,11 @@ Entrata in vigore
 1995
 1999
 1994 A
+2009 A
 1993
 1995
 1997
 2000
-1997
-1997
-1997
-1997
-1997
-2001
-2001
 
 10 settembre
 10 settembre
@@ -1107,10 +1117,11 @@ Entrata in vigore
 23 giugno
 8 febbraio
 30 settembre
+14 marzo
 10 settembre
 11 agosto
+27 maggio
 20 luglio
-10 settembre
 10 settembre
 10 settembre
 12 dicembre
@@ -1120,6 +1131,7 @@ Entrata in vigore
 13 settembre
 6 novembre
 25 maggio
+17 agosto
 23 ottobre
 10 settembre
 11 aprile
@@ -1130,20 +1142,15 @@ Entrata in vigore
 10 settembre
 29 novembre
 10 settembre
+7 ottobre
 10 settembre
 10 settembre
 10 settembre
 5 luglio
-8 gennaio
-8 gennaio
-8 gennaio
-8 gennaio
-8 gennaio
-27 maggio
-27 giugno
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Completa quelli in RU 2003 4114, 2006 3443 e 2010 2301.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1997
 1997
@@ -1151,10 +1158,11 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1999
 2006
 1999
+2010
 1997
 1998
+2001
 2000
-1997
 1997
 1997
 2001
@@ -1164,6 +1172,7 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 2001
 2002
 1998
+2010
 2002
 1997
 2001
@@ -1174,25 +1183,26 @@ DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 1997
 1999
 1997
+2009
 1997
 1997
 1997
 2000
-1998
-1998
-1998
-1998
-1998
-2001
-2001
 
-Valutazione dell’impatto ambientale in un contesto transfrontaliero - Conv.
+Valutazione dell’impatto ambientale in un contesto transfrontaliero. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Regno Unito*
+Gibilterra
+Guernesey
+Isola di Man
+Jersey
+Romania
+Serbia
 Slovacchiac
 Slovenia
 Spagna**
@@ -1200,7 +1210,15 @@ Svezia**
 Svizzera
 Ucraina
 Ungheria
+Unione europea*
 
+10 ottobre
+10 ottobre
+10 ottobre
+10 ottobre
+10 ottobre
+29 marzo
+18 dicembre
 19 novembre
 5 agosto
 10 settembre
@@ -1208,11 +1226,19 @@ Ungheria
 16 settembre
 20 luglio
 11 luglio
+24 giugno
 
 0.814.06
 
 Entrata in vigore
 
+1997
+1997
+1997
+1997
+1997
+2001
+2007 A
 1999
 1998 A
 1992
@@ -1220,7 +1246,15 @@ Entrata in vigore
 1996 A
 1999
 1997
+1997
 
+8 gennaio
+8 gennaio
+8 gennaio
+8 gennaio
+8 gennaio
+27 giugno
+17 marzo
 17 febbraio
 3 novembre
 10 settembre
@@ -1228,7 +1262,15 @@ Entrata in vigore
 10 settembre
 18 ottobre
 9 ottobre
+10 settembre
 
+1998
+1998
+1998
+1998
+1998
+2001
+2008
 2000
 1998
 1997
@@ -1236,20 +1278,21 @@ Entrata in vigore
 1997
 1999
 1997
+1997
 
 * Riserve e dichiarazioni.
 ** Obiezioni.
-
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet della Commissione economica delle Nazioni Unite per
-l’Europa (UNECE):
-http://www.unece.org/env/eia/convratif.html oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Per il Regno in Europa.
-b 30.9.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
-30.8.1991.
-c 28.5.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv. il
-30.8.1991.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi originali si possono
+consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE, Sezione trattati
+internazionali, 3003 Berna.
+a
+30.09.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
+il 30.08.1991.
+b
+Per il Regno in Europa.
+c
+28.05.1993: successione alla firma della Cecoslovacchia che aveva firmato la Conv.
+il 30.08.1991.
 
 23
 
