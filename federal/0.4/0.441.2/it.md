@@ -4,8 +4,8 @@ sr: "0.441.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/382"
 title: "Carta europea del 5 novembre 1992 delle lingue regionali o minoritarie"
 lang: "it"
-version: "2006-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20060623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-20060623-it-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20100520/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-20100520-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,13 @@ Approvata dall’Assemblea federale il 25 settembre 19972
 Ratificata con strumenti depositati dalla Svizzera il 23 dicembre 1997
 Entrata in vigore per la Svizzera il 1° aprile 1998
 
-(Stato 5 settembre 2006)
+(Stato 20 maggio 2010)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Carta,
 considerato che il Consiglio d’Europa ha lo scopo di attuare un’unione più stretta fra
-i Membri per tutelare e promuovere gli ideali e i principi che sono loro comune patrimonio,
+i Membri per tutelare e promuovere gli ideali e i principi che sono loro comune
+patrimonio,
 considerato che la protezione delle lingue regionali o minoritarie storiche
 dell’Europa, alcune delle quali rischiano di scomparire col passare del tempo, contribuisce a conservare e a sviluppare le tradizioni e la ricchezza culturali dell’Europa,
 considerato che il diritto di usare una lingua regionale o minoritaria nella vita privata
@@ -72,7 +73,8 @@ a)
 
 per «lingue regionali o minoritarie» si intendono le lingue:
 i) usate tradizionalmente sul territorio di uno Stato dai cittadini di detto
-Stato che formano un gruppo numericamente inferiore al resto della popolazione dello Stato; e
+Stato che formano un gruppo numericamente inferiore al resto della
+popolazione dello Stato; e
 ii) diverse dalla(e) lingua(e) ufficiale(i) di detto Stato;
 questa espressione non include né i dialetti della(e) lingua(e) ufficiale(i) dello Stato né le lingue dei migranti;
 
@@ -130,7 +132,9 @@ Art. 5
 
 Obblighi esistenti
 
-Nella presente Carta nulla può implicare il diritto di intraprendere un’attività qualunque o di compiere un’azione qualunque contrarie agli scopi della Carta delle Nazioni Unite5 o ad altri obblighi sanciti dal diritto internazionale, compreso il principio della sovranità e dell’integrità territoriale degli Stati.
+Nella presente Carta nulla può implicare il diritto di intraprendere un’attività qualunque o di compiere un’azione qualunque contrarie agli scopi della Carta delle
+Nazioni Unite5 o ad altri obblighi sanciti dal diritto internazionale, compreso il
+principio della sovranità e dell’integrità territoriale degli Stati.
 Art. 6
 
 Informazione
@@ -164,7 +168,8 @@ la necessità di un’azione risoluta per promuovere le lingue regionali o minor
 
 d)
 
-la facilitazione e/o l’incoraggiamento all’uso orale o scritto delle lingue regionali o minoritarie nella vita pubblica e privata;
+la facilitazione e/o l’incoraggiamento all’uso orale o scritto delle lingue
+regionali o minoritarie nella vita pubblica e privata;
 
 RS 0.120
 
@@ -177,8 +182,9 @@ Arti - Cultura
 e)
 
 il mantenimento e lo sviluppo di relazioni, negli ambiti contemplati dalla
-presente Carta, fra i gruppi che usano una lingua regionale o minoritaria e altri gruppi dello stesso Stato che parlano una lingua usata in una forma identica o simile, come pure l’instaurarsi di relazioni culturali con altri gruppi
-dello Stato che usano lingue diverse;
+presente Carta, fra i gruppi che usano una lingua regionale o minoritaria e
+altri gruppi dello stesso Stato che parlano una lingua usata in una forma
+identica o simile, come pure l’instaurarsi di relazioni culturali con altri gruppi dello Stato che usano lingue diverse;
 
 f)
 
@@ -215,8 +221,9 @@ tali lingue. Esse sono esortate a istituire, se del caso, organi incaricati di c
 le autorità in merito a tutte le questioni inerenti alle lingue regionali o minoritarie.
 5. Le Parti si impegnano ad applicare, mutatis mutandis, alle lingue non territoriali i
 principi enunciati ai paragrafi 1–4 succitati. Tuttavia per tali lingue la natura e la
-portata delle misure da adottare per rendere effettiva la presente Carta saranno determinate in modo flessibile, tenendo conto dei bisogni e dei desideri e rispettando le
-tradizioni e le caratteristiche dei gruppi che usano le lingue in questione.
+portata delle misure da adottare per rendere effettiva la presente Carta saranno
+determinate in modo flessibile, tenendo conto dei bisogni e dei desideri e rispettando
+le tradizioni e le caratteristiche dei gruppi che usano le lingue in questione.
 
 4
 
@@ -299,9 +306,9 @@ superiore nelle lingue regionali o minoritarie; oppure
 ii) a prevedere lo studio di tali lingue quali discipline dell’insegnamento
 universitario e superiore; oppure
 iii) qualora i capoversi i e ii non possano essere applicati, dato il ruolo dello
-Stato nei confronti degli istituti di insegnamento superiore, a promuovere e/o autorizzare l’istituzione di un insegnamento universitario o di altre forme di insegnamento superiore nelle lingue regionali o minoritarie
-oppure di mezzi che consentano di studiare tali lingue all’università o in
-altri istituti di insegnamento superiore;
+Stato nei confronti degli istituti di insegnamento superiore, a promuovere e/o autorizzare l’istituzione di un insegnamento universitario o di
+altre forme di insegnamento superiore nelle lingue regionali o minoritarie oppure di mezzi che consentano di studiare tali lingue all’università
+o in altri istituti di insegnamento superiore;
 
 f)
 
@@ -334,7 +341,8 @@ permanente;
 
 2. In materia di insegnamento e per quanto concerne i territori diversi da quelli in
 cui le lingue regionali o minoritarie sono tradizionalmente usate, le Parti si impegnano ad autorizzare, promuovere o istituire, qualora il numero dei parlanti di una
-lingua regionale o minoritaria lo giustifichi, l’insegnamento nella o della lingua regionale o minoritaria agli stadi appropriati dell’insegnamento.
+lingua regionale o minoritaria lo giustifichi, l’insegnamento nella o della lingua
+regionale o minoritaria agli stadi appropriati dell’insegnamento.
 
 6
 
@@ -359,13 +367,15 @@ o minoritaria; e/o
 iii) a prevedere che le richieste e le prove, scritte o orali, non siano considerate improponibili solo perché formulate in una lingua regionale o
 minoritaria; e/o
 iv) a stabilire nelle lingue regionali o minoritarie, su domanda, gli atti relativi a una procedura giudiziaria,
-se necessario ricorrendo a interpreti e traduttori che non causino spese aggiuntive per gli interessati;
+se necessario ricorrendo a interpreti e traduttori che non causino spese
+aggiuntive per gli interessati;
 
 b)
 
 nelle procedure civili:
 i) a prevedere che le giurisdizioni, su domanda di una delle Parti, svolgano la procedura nelle lingue regionali o minoritarie; e/o
-ii) a permettere, qualora una Parte in una vertenza debba comparire personalmente dinanzi a un tribunale, che essa si esprima nella sua lingua regionale o minoritaria senza tuttavia incorrere in spese aggiuntive; e/o
+ii) a permettere, qualora una Parte in una vertenza debba comparire personalmente dinanzi a un tribunale, che essa si esprima nella sua lingua
+regionale o minoritaria senza tuttavia incorrere in spese aggiuntive; e/o
 iii) a permettere la produzione di documenti e di prove nelle lingue regionali o minoritarie,
 se necessario, ricorrendo a interpreti e traduttori;
 
@@ -373,7 +383,8 @@ c)
 
 nelle procedure dinanzi alle giurisdizioni competenti in materia amministrativa;
 i) a prevedere che le giurisdizioni, su domanda di una delle Parti, svolgano la procedura nelle lingue regionali o minoritarie; e/o
-ii) a permettere, qualora una Parte in una vertenza debba comparire personalmente dinanzi a un tribunale, che essa si esprima nella sua lingua regionale o minoritaria senza tuttavia incorrere in spese aggiuntive; e/o
+ii) a permettere, qualora una Parte in una vertenza debba comparire personalmente dinanzi a un tribunale, che essa si esprima nella sua lingua
+regionale o minoritaria senza tuttavia incorrere in spese aggiuntive; e/o
 iii) a permettere la produzione di documenti e di prove nelle lingue regionali o minoritarie,
 
 d)
@@ -416,7 +427,8 @@ Art. 10
 Autorità amministrative e servizi pubblici
 
 1. Nelle circoscrizioni delle autorità amministrative dello Stato, nelle quali risiede
-un numero di parlanti delle lingue regionali o minoritarie tale da giustificare le misure menzionate qui di seguito e secondo la realtà di ogni lingua, le Parti si impegnano, entro limiti ragionevoli e possibili:
+un numero di parlanti delle lingue regionali o minoritarie tale da giustificare le
+misure menzionate qui di seguito e secondo la realtà di ogni lingua, le Parti si impegnano, entro limiti ragionevoli e possibili:
 a)
 
 i)
@@ -440,8 +452,7 @@ c)
 a permettere alle autorità amministrative di redigere documenti in una lingua
 regionale o minoritaria.
 
-2. Per quanto concerne le autorità locali e regionali sui cui territori risiede un numero di parlanti delle lingue regionali o minoritarie tale da giustificare le misure
-menzionate qui di seguito, le Parti si impegnano a permettere e/o promuovere:
+2. Per quanto concerne le autorità locali e regionali sui cui territori risiede un numero di parlanti delle lingue regionali o minoritarie tale da giustificare le misure menzionate qui di seguito, le Parti si impegnano a permettere e/o promuovere:
 
 8
 
@@ -461,7 +472,8 @@ Carta europea delle lingue regionali o minoritarie
 
 c)
 
-la pubblicazione da parte delle collettività regionali dei loro testi ufficiali anche nelle lingue regionali e minoritarie;
+la pubblicazione da parte delle collettività regionali dei loro testi ufficiali
+anche nelle lingue regionali e minoritarie;
 
 d)
 
@@ -475,8 +487,8 @@ dibattiti delle loro assemblee, senza escludere tuttavia l’uso della(e) lingua
 
 f)
 
-l’uso da parte delle collettività locali di lingue regionali o minoritarie nei dibattiti delle loro assemblee, senza escludere tuttavia l’uso della(e) lingua(e)
-ufficiale(i) dello Stato;
+l’uso da parte delle collettività locali di lingue regionali o minoritarie nei
+dibattiti delle loro assemblee, senza escludere tuttavia l’uso della(e) lingua(e) ufficiale(i) dello Stato;
 
 g)
 
@@ -540,8 +552,7 @@ nella misura in cui la radio e la televisione abbiano una missione di servizio
 pubblico:
 i) a garantire l’istituzione di almeno una stazione radiofonica e di una rete
 televisiva nelle lingue regionali o minoritarie; oppure
-ii) a promuovere e/o facilitare l’istituzione di almeno una stazione radiofonica e di una rete televisiva nelle lingue regionali o minoritarie;
-oppure
+ii) a promuovere e/o facilitare l’istituzione di almeno una stazione radiofonica e di una rete televisiva nelle lingue regionali o minoritarie; oppure
 iii) ad adottare disposizioni adeguate affinché le emittenti diffondano programmi nelle lingue regionali o minoritarie;
 
 b)
@@ -579,7 +590,8 @@ g)
 
 a promuovere e/o facilitare l’istituzione e/o il mantenimento di almeno
 un organo di stampa nelle lingue regionali o minoritarie; oppure
-a promuovere e/o facilitare la pubblicazione, in maniera regolare, di articoli di stampa nelle lingue regionali o minoritarie;
+a promuovere e/o facilitare la pubblicazione, in maniera regolare, di
+articoli di stampa nelle lingue regionali o minoritarie;
 a coprire le spese supplementari dei media usando le lingue regionali o
 minoritarie, qualora la legge preveda un’assistenza finanziaria in generale per i media; oppure
 a estendere le misure esistenti di assistenza finanziaria alle emissioni
@@ -595,8 +607,8 @@ inoltre a vegliare affinché non sia imposta alla stampa scritta alcuna restrizi
 libertà di espressione e alla libera circolazione dell’informazione in una lingua usata
 in una forma identica o simile a una lingua regionale o minoritaria. L’esercizio delle
 libertà summenzionate, che comportano doveri e responsabilità, può essere soggetto
-ad alcune formalità, condizioni, restrizioni o sanzioni previste dalla legge, che costituiscono le misure necessarie, in una società democratica, a garantire la sicurezza
-nazionale, l’integrità territoriale o la sicurezza pubblica, la difesa dell’ordine e la
+ad alcune formalità, condizioni, restrizioni o sanzioni previste dalla legge, che
+costituiscono le misure necessarie, in una società democratica, a garantire la sicurezza nazionale, l’integrità territoriale o la sicurezza pubblica, la difesa dell’ordine e la
 prevenzione del crimine, la protezione della salute o della morale, la protezione della
 
 10
@@ -615,7 +627,8 @@ Attività e infrastrutture culturali
 
 1. In materia di infrastrutture culturali – in particolare biblioteche, videoteche, centri
 culturali, musei, archivi, accademie, teatri e cinema, come pure lavori letterari e
-produzione cinematografica, espressione culturale popolare, festival, industrie culturali, che includono segnatamente l’utilizzazione di nuove tecnologie – le Parti si impegnano, per quanto concerne il territorio sul quale tali lingue sono usate e nella
+produzione cinematografica, espressione culturale popolare, festival, industrie culturali, che includono segnatamente l’utilizzazione di nuove tecnologie – le Parti si
+impegnano, per quanto concerne il territorio sul quale tali lingue sono usate e nella
 misura in cui le autorità pubbliche siano competenti, abbiano poteri o una funzione
 in questo campo:
 a)
@@ -642,12 +655,14 @@ a vegliare affinché gli organismi incaricati di intraprendere o di sostenere di
 e)
 
 a favorire la messa a disposizione degli organismi incaricati di intraprendere
-o di sostenere attività culturali del personale che padroneggia la lingua regionale o minoritaria, oltre alla(e) lingua(e) del resto della popolazione;
+o di sostenere attività culturali del personale che padroneggia la lingua
+regionale o minoritaria, oltre alla(e) lingua(e) del resto della popolazione;
 
 f)
 
 a favorire la partecipazione diretta, per quanto concerne le infrastrutture e i
-programmi di attività culturali, di rappresentanti dei parlanti della lingua regionale o minoritaria;
+programmi di attività culturali, di rappresentanti dei parlanti della lingua
+regionale o minoritaria;
 
 g)
 
@@ -661,13 +676,13 @@ se del caso, a istituire e/o promuovere e finanziare servizi di traduzione e di
 ricerca terminologica, in vista, in particolare, di mantenere e di sviluppare in
 ogni lingua regionale o minoritaria una terminologia amministrativa, commerciale, economica, sociale, tecnologica o giuridica adeguata.
 
-2. Per quanto concerne i territori diversi da quelli in cui le lingue regionali o minoritarie sono tradizionalmente usate, le Parti si impegnano ad autorizzare, a promuo11
+11
 
 0.441.2
 
 Arti - Cultura
 
-vere e/o prevedere, se il numero dei parlanti di una lingua regionale o minoritaria lo
+2. Per quanto concerne i territori diversi da quelli in cui le lingue regionali o minoritarie sono tradizionalmente usate, le Parti si impegnano ad autorizzare, a promuovere e/o prevedere, se il numero dei parlanti di una lingua regionale o minoritaria lo
 giustifica, attività o infrastrutture culturali appropriate conformemente al paragrafo
 precedente.
 3. Le Parti si impegnano, nella politica culturale da loro avviata all’estero, a valorizzare adeguatamente le lingue regionali o minoritarie e la cultura di cui sono
@@ -680,13 +695,15 @@ Vita economica e sociale
 tutto il Paese:
 a)
 
-a escludere dalla loro legislazione qualsiasi disposizione che proibisca o limiti senza ragioni giustificabili il ricorso a lingue regionali o minoritarie nei
-documenti relativi alla vita economica e sociale e in particolare nei contratti
-di lavoro e nei documenti tecnici quali le istruzioni d’uso di prodotti o di attrezzature;
+a escludere dalla loro legislazione qualsiasi disposizione che proibisca o
+limiti senza ragioni giustificabili il ricorso a lingue regionali o minoritarie
+nei documenti relativi alla vita economica e sociale e in particolare nei contratti di lavoro e nei documenti tecnici quali le istruzioni d’uso di prodotti o
+di attrezzature;
 
 b)
 
-a proibire l’inserzione, nei regolamenti interni delle imprese e negli atti privati, di clausole che escludono o limitano l’uso delle lingue regionali o minoritarie, almeno fra i parlanti della medesima lingua;
+a proibire l’inserzione, nei regolamenti interni delle imprese e negli atti privati, di clausole che escludono o limitano l’uso delle lingue regionali o
+minoritarie, almeno fra i parlanti della medesima lingua;
 
 c)
 
@@ -708,12 +725,14 @@ a)
 
 a definire, mediante regolamentazioni finanziarie e bancarie, modalità che
 permettano, in condizioni compatibili con gli usi commerciali, l’uso delle
-lingue regionali o minoritarie nella redazione di ordini di pagamento (assegni, tratte, ecc.) o di altri documenti finanziari o, se del caso, a vegliare affinché tale processo sia messo in atto;
+lingue regionali o minoritarie nella redazione di ordini di pagamento (assegni, tratte, ecc.) o di altri documenti finanziari o, se del caso, a vegliare
+affinché tale processo sia messo in atto;
 
 b)
 
 nei settori economici e sociali che dipendono direttamente dal loro controllo
-(settore pubblico), a effettuare azioni che promuovano l’uso delle lingue regionali o minoritarie;
+(settore pubblico), a effettuare azioni che promuovano l’uso delle lingue
+regionali o minoritarie;
 
 c)
 
@@ -727,16 +746,15 @@ d)
 a vegliare, secondo le modalità appropriate, affinché anche le istruzioni di
 sicurezza siano redatte nelle lingue regionali o minoritarie;
 
-e)
-
-a rendere accessibili nelle lingue regionali o minoritarie le informazioni fornite dalle autorità competenti concernenti i diritti dei consumatori.
-
 Carta europea delle lingue regionali o minoritarie
+
+e)
 
 Art. 14
 
 0.441.2
 
+a rendere accessibili nelle lingue regionali o minoritarie le informazioni fornite dalle autorità competenti concernenti i diritti dei consumatori.
 Scambi transfrontalieri
 
 Le Parti si impegnano:
@@ -750,7 +768,8 @@ dell’educazione permanente;
 b)
 
 nell’interesse delle lingue regionali o minoritarie, a facilitare e/o promuovere
-la cooperazione transfrontaliera, in particolare fra collettività regionali o locali, sul cui territorio è usata la stessa lingua in modo identico o simile.
+la cooperazione transfrontaliera, in particolare fra collettività regionali o
+locali, sul cui territorio è usata la stessa lingua in modo identico o simile.
 
 Parte IV: Applicazione della Carta
 Art. 15
@@ -760,16 +779,15 @@ Rapporti periodici
 1. Le Parti presentano periodicamente al Segretario Generale del Consiglio
 d’Europa, in una forma che deve essere determinata dal Comitato dei Ministri, un
 rapporto sulla politica perseguita, conformemente alla parte II della presente Carta, e
-sulle misure adottate in applicazione delle disposizioni della parte III da esse accettate. Il primo rapporto deve essere presentato nell’anno successivo all’entrata in vigore della Carta nei confronti della Parte in questione, gli altri rapporti a intervalli di
-tre anni dopo il primo rapporto.
+sulle misure adottate in applicazione delle disposizioni della parte III da esse accettate. Il primo rapporto deve essere presentato nell’anno successivo all’entrata in
+vigore della Carta nei confronti della Parte in questione, gli altri rapporti a intervalli
+di tre anni dopo il primo rapporto.
 2. Le Parti rendono pubblici i loro rapporti.
 Art. 16
 
 Esame dei rapporti
 
-1 I rapporti presentati al Segretario Generale del Consiglio d’Europa in applicazione
-dell’articolo 15 sono esaminati da un comitato di esperti costituito conformemente
-all’articolo 17.
+1. I rapporti presentati al Segretario Generale del Consiglio d’Europa in applicazione dell’articolo 15 sono esaminati da un comitato di esperti costituito conformemente all’articolo 17.
 2. Organismi o associazioni legalmente stabiliti in una Parte possono attirare l’attenzione del comitato di esperti in merito alle questioni relative agli impegni presi da
 tale Parte in virtù della parte III della presente Carta. Dopo aver consultato la Parte
 interessata, il comitato di esperti può tener conto di tali informazioni nella preparazione del rapporto di cui al paragrafo 3 del presente articolo. Tali organismi o associazioni possono inoltre sottoporre dichiarazioni relative alla politica seguita da una
@@ -778,15 +796,15 @@ Parte, conformemente alla parte II.
 comitato di esperti prepara un rapporto per il Comitato dei Ministri. Tale rapporto è
 corredato da osservazioni che le Parti sono invitate a formulare e può essere reso
 pubblico dal Comitato dei Ministri.
-4. Il rapporto di cui al paragrafo 3 contiene in particolare le proposte che il comitato
-di esperti sottopone al Comitato dei Ministri in vista della preparazione e, se del
-caso, di qualsiasi raccomandazione di quest’ultimo a una o più Parti.
 13
 
 0.441.2
 
 Arti - Cultura
 
+4. Il rapporto di cui al paragrafo 3 contiene in particolare le proposte che il comitato
+di esperti sottopone al Comitato dei Ministri in vista della preparazione e, se del
+caso, di qualsiasi raccomandazione di quest’ultimo a una o più Parti.
 5. Il Segretario Generale del Consiglio d’Europa stende un rapporto biennale dettagliato per l’Assemblea parlamentare in merito all’applicazione della Carta.
 Art. 17
 
@@ -811,20 +829,22 @@ Art. 19
 1. La presente Carta entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di tre mesi a partire dalla data alla quale cinque Stati membri del
 Consiglio d’Europa avranno espresso il loro consenso ad essere vincolati dalla
 Carta, in conformità con quanto disposto all’articolo 18.
-2. Per ogni Stato membro che esprima successivamente il proprio consenso ad essere vincolato dalla Carta, essa entrerà in vigore il primo giorno del mese successivo
-allo scadere di un periodo di tre mesi a partire dalla data di deposito dello strumento
-di ratifica, di accettazione o di approvazione.
+2. Per ogni Stato membro che esprima successivamente il proprio consenso ad
+essere vincolato dalla Carta, essa entrerà in vigore il primo giorno del mese successivo allo scadere di un periodo di tre mesi a partire dalla data di deposito dello
+strumento di ratifica, di accettazione o di approvazione.
 Art. 20
 1. Dopo l’entrata in vigore della presente Carta, il Comitato dei Ministri del Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio d’Europa ad aderire alla Carta.
-2. Per ogni Stato che aderisce alla Carta, essa entrerà in vigore il primo giorno del
-mese successivo allo scadere di un periodo di tre mesi a decorrere dalla data di deposito dello strumento di adesione presso il Segretario Generale del Consiglio
-d’Europa.
+
 14
 
 Carta europea delle lingue regionali o minoritarie
 
 0.441.2
 
+2. Per ogni Stato che aderisce alla Carta, essa entrerà in vigore il primo giorno del
+mese successivo allo scadere di un periodo di tre mesi a decorrere dalla data di
+deposito dello strumento di adesione presso il Segretario Generale del Consiglio
+d’Europa.
 Art. 21
 1. Ogni Stato può, al momento della firma o del deposito del suo strumento di ratifica, di accettazione, di approvazione o di adesione, formulare una o più riserve ai
 paragrafi 2–5 dell’articolo 7 della presente Carta. Non è ammessa alcuna altra riserva.
@@ -835,7 +855,8 @@ Art. 22
 1. Ogni Parte può denunciare, in ogni tempo, la presente Carta mediante notifica
 indirizzata al Segretario Generale del Consiglio d’Europa.
 2. La denuncia avrà effetto il primo giorno del mese successivo allo scadere di un
-periodo di sei mesi a decorrere dalla data di ricezione della notifica da parte del Segretario Generale.
+periodo di sei mesi a decorrere dalla data di ricezione della notifica da parte del
+Segretario Generale.
 Art. 23
 Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e ad ogni Stato che avrà aderito alla presente Carta:
 a)
@@ -859,25 +880,35 @@ e)
 
 ogni altro atto, notifica o comunicazione relativa alla presente Carta.
 
-In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente Carta.
-Fatto a Strasburgo, il 5 novembre 1992, in francese e in inglese, entrambi i testi facenti ugualmente fede, in un unico esemplare che sarà depositato negli archivi del
-Consiglio d’Europa. Il Segretario Generale ne comunicherà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa e a ogni Stato invitato
-ad aderire alla presente Carta.
-(Seguono le firme)
-
 15
 
 0.441.2
 
 Arti - Cultura
 
-Campo d'applicazione il 23 giugno 20066
+In fede di che i sottoscritti, a tal fine debitamente autorizzati, hanno firmato la presente Carta.
+Fatto a Strasburgo, il 5 novembre 1992, in francese e in inglese, entrambi i testi
+facenti ugualmente fede, in un unico esemplare che sarà depositato negli archivi del
+Consiglio d’Europa. Il Segretario Generale ne comunicherà copia certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa e a ogni Stato invitato
+ad aderire alla presente Carta.
+(Seguono le firme)
+
+16
+
+0.441.2
+
+Carta europea delle lingue regionali o minoritarie
+
+Campo di applicazione il 20 maggio 20106
 Stati partecipanti
 
 Ratifica
+Dichiarazione di
+successione (S)
 
 Armenia*
 Austria*
+Ceca, Repubblica*
 Cipro*
 Croazia*
 Danimarca*
@@ -885,10 +916,13 @@ Finlandia*
 Germania*
 Liechtenstein*
 Lussemburgo
+Montenegro
 Norvegia*
 Paesi Bassi* a
+Polonia*
 Regno Unito* b
 Isola di Man*
+Romania*
 Serbia*
 Slovacchia*
 Slovenia*
@@ -900,6 +934,7 @@ Ungheria*
 
 25 gennaio
 28 giugno
+15 novembre
 26 agosto
 5 novembre
 8 settembre
@@ -907,10 +942,13 @@ Ungheria*
 16 settembre
 18 novembre
 22 giugno
+6 giugno
 10 novembre
 2 maggio
+12 febbraio
 27 marzo
 23 aprile
+29 gennaio
 15 febbraio
 5 settembre
 4 ottobre
@@ -925,10 +963,13 @@ Ungheria*
 a
 b
 
+6
+
 Entrata in vigore
 
 2002
 2001
+2006
 2002
 1997
 2000
@@ -936,10 +977,13 @@ Entrata in vigore
 1998
 1997
 2005
+2006 S
 1993
 1996
+2009
 2001
 2003
+2008
 2006
 2001
 2000
@@ -951,6 +995,7 @@ Entrata in vigore
 
 1° maggio
 1° ottobre
+1° marzo
 1° dicembre
 1° marzo
 1° gennaio
@@ -958,10 +1003,13 @@ Entrata in vigore
 1° gennaio
 1° marzo
 1° ottobre
+6 giugno
 1° marzo
 1° marzo
+1° giugno
 1° luglio
 23 aprile
+1° maggio
 1° giugno
 1° gennaio
 1° gennaio
@@ -973,6 +1021,7 @@ Entrata in vigore
 
 2002
 2001
+2007
 2002
 1998
 2001
@@ -980,10 +1029,13 @@ Entrata in vigore
 1999
 1998
 2005
+2006
 1998
 1998
+2009
 2001
 2003
+2008
 2006
 2002
 2001
@@ -995,33 +1047,31 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
-I testi, in francese e inglese, possono essere consultati sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuti presso la Direzione del diritto
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
-La Carta vale per la Gran Bretagna e l'Irlanda del Nord.
+La carta vale per la Gran Bretagna per l'Irlanda del Nord.
+
+Completa quelli in RU 2003 2522, 2006 3565 e 2010 2261.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+17
+
+0.441.2
+
+Arti - Cultura
 
 Riserve e dichiarazioni
 Svizzera
 Il Consiglio federale svizzero dichiara, conformemente all’articolo 3 paragrafo 1
 della Carta, che il romancio e l’italiano sono in Svizzera le lingue ufficiali meno
 diffuse alle quali si applicano i paragrafi seguenti, scelti conformemente all’articolo 2 paragrafo 2 della Carta:
-
-6
-
-16
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
-
-Carta europea delle lingue regionali o minoritarie
-
-0.441.2
-
 a. Romancio
 Art. 8 (Insegnamento)
-Paragrafo 1 lettere a capoverso iv, b capoverso i, c capoverso iii, d capoverso iii, e
-capoverso ii, f capoverso iii, g, h e i
+Paragrafo 1 lettere a capoverso iv, b capoverso i, c capoverso iii, d capoverso iii,
+e capoverso ii, f capoverso iii, g, h e i
 Art. 9 (Giustizia)
 Paragrafo 1 lettere a capoversi ii e iii, b capoversi ii e iii e c capoverso ii
 Paragrafo 2 lettera a
@@ -1053,6 +1103,12 @@ Art. 9 (Giustizia)
 Paragrafo 1 lettere a capoversi i, ii e iii, b capoversi i, ii e iii, c capoversi i e ii e d
 Paragrafo 2 lettera a
 Paragrafo 3
+18
+
+Carta europea delle lingue regionali o minoritarie
+
+0.441.2
+
 Art. 10 (Autorità amministrative e servizi pubblici)
 Paragrafo 1 lettere a capoverso i, b e c
 Paragrafo 2 lettere a, b, c, d, e, f e g
@@ -1060,9 +1116,6 @@ Paragrafo 3 lettere a e b
 Paragrafo 4 lettere a, b e c
 Paragrafo 5
 Art. 11 (Mezzi di comunicazione di massa)
-17
-
-0.441.2
 Paragrafo 1 lettere a capoverso i, e capoverso i e g
 Paragrafo 2
 Paragrafo 3
@@ -1076,6 +1129,10 @@ Paragrafo 2 lettera b
 Art. 14 (Scambi transfrontalieri)
 Lettere a e b
 
-18
+19
+
+0.441.2
+
+20
 
 Arti - Cultura
