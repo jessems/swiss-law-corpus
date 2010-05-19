@@ -4,8 +4,8 @@ sr: "0.814.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/610"
 title: "Übereinkommen vom 25. Februar 1991 über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen (Übereinkommen von Espoo) (mit Anhängen)"
 lang: "de"
-version: "2006-07-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20060720/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20060720-de-pdf-a.pdf"
+version: "2010-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/610/20100520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-610-20100520-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 10. September 1997
 
-(Stand am 29. August 2006)
+(Stand am 20. Mai 2010)
 
 Die Parteien dieses Übereinkommens,
 in Anbetracht der Wechselbeziehung zwischen wirtschaftlichen Aktivitäten und
@@ -45,7 +45,7 @@ Rahmen, so weit wie möglich reduziert werden,
 
 AS 2003 4093; BBl 1995 IV 397
 1
-Der Originaltext fndet sich unter der gleichen Nummer in der französischen Ausgabe
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
 AS 2003 4091
@@ -280,28 +280,27 @@ Art. 7
 Beurteilung nach Projektdurchführung
 
 1. Die beteiligten Parteien legen auf Ersuchen einer dieser Parteien fest, ob und –
-wenn ja – in welchem Umfang eine Beurteilung nach Projektdurchführung vorzunehmen ist, wobei die wahrscheinlichen erheblichen, grenzüberschreitenden nachteiligen Auswirkungen des Vorhabens, für das eine UVP entsprechend diesem Übereinkommen durchgeführt wurde, zu berücksichtigen sind. Jede nach der
-Projektdurchführung vorgenommene Beurteilung hat insbesondere eine Kontrolle
-des Projektes und die Feststellung etwaiger grenzüberschreitender nachteiliger
-Auswirkungen einzuschliessen. Die Kontrolle und die Feststellung können im Hinblick auf die in Anhang V angegebenen Ziele durchgeführt werden.
+wenn ja – in welchem Umfang eine Beurteilung nach Projektdurchführung vorzunehmen ist, wobei die wahrscheinlichen erheblichen, grenzüberschreitenden nachteiligen Auswirkungen des Vorhabens, für das eine UVP entsprechend diesem Übereinkommen durchgeführt wurde, zu berücksichtigen sind. Jede nach der Projektdurchführung vorgenommene Beurteilung hat insbesondere eine Kontrolle des
+Projektes und die Feststellung etwaiger grenzüberschreitender nachteiliger Auswirkungen einzuschliessen. Die Kontrolle und die Feststellung können im Hinblick auf
+die in Anhang V angegebenen Ziele durchgeführt werden.
 2. Wenn die Ursprungspartei oder die betroffene Partei aufgrund der Beurteilung
 nach der Projektdurchführung ausreichenden Grund zur Annahme hat, dass erhebliche, grenzüberschreitende nachteilige Auswirkungen gegeben sind, oder wenn
 Faktoren, die zu solchen Auswirkungen führen können, festgestellt worden sind,
 informiert sie die andere Partei unverzüglich. Die beteiligten Parteien beraten daraufhin über die notwendigen Massnahmen zur Reduzierung oder Beseitigung der
 Auswirkungen.
-Art. 8
-
-Bi- und multilaterale Zusammenarbeit
-
-Die Parteien können bestehende bi- oder multilaterale Übereinkünfte oder sonstige
-Vereinbarungen fortführen oder neue abschliessen, um die Verpflichtungen nach
 
 6
 
 Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
 
+Art. 8
+
 0.814.06
 
+Bi- und multilaterale Zusammenarbeit
+
+Die Parteien können bestehende bi- oder multilaterale Übereinkünfte oder sonstige
+Vereinbarungen fortführen oder neue abschliessen, um die Verpflichtungen nach
 diesem Übereinkommen zu erfüllen. Solche Übereinkünfte oder sonstige Vereinbarungen können auf den in Anhang VI aufgeführten Elementen beruhen.
 Art. 9
 
@@ -348,6 +347,13 @@ Zeitpunkten oder auf schriftlichen Antrag einer der Parteien unter der Vorausset
 abgehalten, dass der Antrag innerhalb von sechs Monaten nach seiner Übermittlung
 an die Parteien durch das Sekretariat mindestens von einem Drittel der Parteien
 befürwortet wird.
+
+7
+
+0.814.06
+
+Schutz des ökologischen Gleichgewichts
+
 2. Die Parteien überprüfen ständig die Durchführung des Übereinkommens; vor
 diesem Hintergrund:
 a)
@@ -360,14 +366,9 @@ b)
 
 tauschen sie Informationen aus über Erfahrungen mit dem Abschluss und
 der Durchführung bi- und multilateraler Übereinkommen oder sonstiger
-7
-
-0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 Vereinbarungen über die Anwendung der UVP im grenzüberschreitenden
 Rahmen, denen eine oder mehrere der Parteien beigetreten sind,
+
 c)
 
 suchen sie gegebenenfalls die Mitwirkung kompetenter internationaler Gremien und wissenschaftlicher Ausschüsse bei methodischen und fachlichen
@@ -402,6 +403,9 @@ Sekretariat
 
 Der Exekutivsekretär der Wirtschaftskommission für Europa nimmt die folgenden
 Sekretariatsaufgaben wahr:
+
+8
+
 a)
 
 Einberufung und Vorbereitung der Konferenzen der Parteien,
@@ -414,7 +418,11 @@ c)
 
 Wahrnehmung sonstiger Aufgaben, die nach diesem Übereinkommen vorgesehen sind oder gegebenenfalls von den Parteien festgelegt werden.
 
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
 Art. 14
+
+0.814.06
 
 Änderungen des Übereinkommens
 
@@ -426,13 +434,7 @@ neunzig Tage vorher vom Sekretariat an die Parteien verteilt worden sind.
 3. Die Parteien bemühen sich nach besten Kräften, über jeden Änderungsvorschlag
 zu diesem Übereinkommen einen Konsens zu erzielen. Wenn alle Möglichkeiten zur
 Herbeiführung eines Konsenses erschöpft sind und keine Einigung erzielt wurde,
-wird die Änderung notfalls auf dem Abstimmungswege durch eine Dreiviertel8
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-0.814.06
-
-Mehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
+wird die Änderung notfalls auf dem Abstimmungswege durch eine DreiviertelMehrheit der auf der Konferenz vertretenen und abstimmenden Parteien angenommen.
 4. Die entsprechend Absatz 3 dieses Artikels angenommenen Änderungen dieses
 Übereinkommens werden vom Depositar allen Parteien zur Ratifizierung, Genehmigung oder Annahme vorgelegt. Für die Parteien, die sie ratifiziert, genehmigt oder
 angenommen haben, treten sie am neunzigsten Tage nach dem Zeitpunkt in Kraft, an
@@ -466,7 +468,13 @@ Schiedsverfahren nach Anhang VII.
 genannten Mitteln zur Beilegung von Streitigkeiten einverstanden erklärt haben, darf
 die Streitigkeit nur dem internationalen Gerichtshof vorgelegt werden, sofern die
 Parteien nichts anderes vereinbaren.
+
+9
+
+0.814.06
 Art. 16
+
+Schutz des ökologischen Gleichgewichts
 
 Unterzeichnung
 
@@ -475,13 +483,6 @@ Espoo (Finnland) und danach bis zum 2. September 1991 am Sitz der Vereinten
 Nationen in New York zur Unterzeichnung auf für die Mitgliedstaaten der Wirtschaftskommission für Europa und für die Staaten, die nach Absatz 8 der Entschliessung 36 (IV) des Wirtschafts- und Sozialrates vom 28. März 1947 den Status beratender Mitglieder bei der Wirtschaftskommission für Europa haben, sowie für
 Organisationen der regionalen Wirtschaftsintegration, die von souveränen Mitgliedstaaten der Wirtschaftskommission für Europa gegründet worden sind und denen
 ihre Mitgliedstaaten die Zuständigkeit für Angelegenheiten übertragen haben, die
-
-9
-
-0.814.06
-
-Schutz des ökologischen Gleichgewichts
-
 von diesem Übereinkommen erfasst werden, einschliesslich der Befugnis zum
 Abschluss von Verträgen über diese Angelegenheiten.
 Art. 17
@@ -514,6 +515,13 @@ Inkrafttreten
 2. Im Sinne des vorstehenden Absatzes 1 wird eine von einer Organisation der
 regionalen Wirtschaftsintegration hinterlegte Urkunde nicht zusätzlich zu den von
 ihren Mitgliedstaaten hinterlegten Urkunden gezählt.
+
+10
+
+Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
+
+0.814.06
+
 3. Für jeden in Artikel 16 genannten Staat oder jede dort genannte Organisation, der
 (die) nach Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde dieses Übereinkommen ratifiziert, annimmt oder genehmigt
 oder ihm beitritt, tritt das Übereinkommen am neunzigsten Tag nach Hinterlegung
@@ -525,13 +533,7 @@ Rücktritt
 
 Eine Partei kann jederzeit nach einem Zeitraum von vier Jahren, nachdem dieses
 Übereinkommen für sie in Kraft getreten ist, durch eine schriftliche Mitteilung an
-den Depositar vom Übereinkommen zurücktreten. Der Rücktritt wird am neunzigs10
-
-Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen
-
-0.814.06
-
-ten Tage nach Eingang der Mitteilung beim Depositar wirksam. Ein solcher Rücktritt berührt nicht die Anwendung der Artikel 3–6 des Übereinkommens auf ein
+den Depositar vom Übereinkommen zurücktreten. Der Rücktritt wird am neunzigsten Tage nach Eingang der Mitteilung beim Depositar wirksam. Ein solcher Rücktritt berührt nicht die Anwendung der Artikel 3–6 des Übereinkommens auf ein
 Vorhaben, über das vor Inkrafttreten des Rücktritts eine Benachrichtigung nach
 Artikel 3 Absatz 1 erfolgt ist oder ein Antrag nach Artikel 3 Absatz 7 gestellt wurde.
 Art. 20
@@ -774,8 +776,7 @@ Kontrolle der Einhaltung der in der Projektgenehmigung gestellten Bedingungen so
 
 b)
 
-Beurteilung der Auswirkungen im Hinblick auf ein ordnungsgemässes
-Management und um Unsicherheiten zu begegnen,
+Beurteilung der Auswirkungen im Hinblick auf ein ordnungsgemässes Management und um Unsicherheiten zu begegnen,
 
 c)
 
@@ -918,7 +919,7 @@ gebildet wird.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 20. Juli 20066
+Geltungsbereich am 20. Mai 20106
 Vertragsstaaten
 
 Ratifikation
@@ -931,17 +932,18 @@ Armenien
 Aserbaidschan
 Belarus
 Belgien
+Bosnien und Herzegowina
 Bulgarien*
 Dänemark*
 Färöer
 Grönland
 Deutschland
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich* **
 Griechenland
+Guinea-Bissau
 Irland**
 Italien**
 Kanada*
@@ -954,6 +956,7 @@ Litauen
 Luxemburg**
 Mazedonien
 Moldau
+Montenegro
 Niederlande* a
 Norwegen**
 Österreich*
@@ -962,10 +965,7 @@ Portugal
 Rumänien
 Schweden**
 Schweiz
-Slowakeib
-Slowenien
-Spanien**
-Tschechische Republikc
+Serbien
 
 4. Oktober
 1991
@@ -976,6 +976,7 @@ Tschechische Republikc
 10. November 2005
 2. Juli
 1999
+14. Dezember 2009 B
 12. Mai
 1995
 14. März
@@ -986,22 +987,6 @@ Tschechische Republikc
 2002
 25. April
 2001 B
-
-10. September 1997
-10. September 1997
-23. Juni
-1999
-8. Februar
-2006
-30. September 1999
-10. September 1997
-10. September 1997
-12. Dezember 2001
-12. Dezember 2001
-6. November 2002
-24. Juli
-2001
-
 24. Juni
 1997
 10. August
@@ -1010,6 +995,8 @@ Tschechische Republikc
 2001
 24. Februar
 1998
+19. Mai
+2010 B
 25. Juli
 2002
 19. Januar
@@ -1034,6 +1021,8 @@ Tschechische Republikc
 1999
 4. Januar
 1994 B
+9. Juli
+2009 B
 28. Februar
 1995
 23. Juni
@@ -1049,18 +1038,31 @@ Tschechische Republikc
 24. Januar
 1992
 16. September 1996 B
-19. November 1999
-5. August
-1998 B
-10. September 1992
-26. Februar
-2001
+18. Dezember 2007 B
 
+10. September 1997
+10. September 1997
+23. Juni
+1999
+8. Februar
+2006
+30. September 1999
+14. März
+2010
+10. September 1997
+10. September 1997
+12. Dezember 2001
+12. Dezember 2001
+6. November 2002
+24. Juli
+2001
 10. September 1997
 10. September 1997
 13. September 2001
 25. Mai
 1998
+17. August
+2010
 23. Oktober
 2002
 10. September 1997
@@ -1079,6 +1081,8 @@ Tschechische Republikc
 10. September 1997
 29. November 1999
 10. September 1997
+7. Oktober
+2009
 10. September 1997
 10. September 1997
 10. September 1997
@@ -1089,19 +1093,14 @@ Tschechische Republikc
 2001
 10. September 1997
 10. September 1997
-17. Februar
-2000
-3. November 1998
-10. September 1997
-27. Mai
-2001
+17. März
+2008
 
 6
 
 22
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+AS 2003 4114, 2006 3443 und 2010 2301. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.06
 
@@ -1112,6 +1111,12 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Slowakeib
+Slowenien
+Spanien**
+Tschechische Republikc
 Ukraine
 Ungarn
 Vereinigtes Königreich*
@@ -1121,14 +1126,51 @@ Insel Man
 Jersey
 Zypern
 
+19. November 1999
+5. August
+1998 B
+10. September 1992
+26. Februar
+2001
 20. Juli
+1999
 11. Juli
+1997
 10. Oktober
+1997
 10. Oktober
+1997
 10. Oktober
+1997
 10. Oktober
+1997
 10. Oktober
+1997
 20. Juli
+2000 B
+
+17. Februar
+2000
+3. November 1998
+10. September 1997
+27. Mai
+2001
+18. Oktober
+1999
+9. Oktober
+1997
+8. Januar
+1998
+8. Januar
+1998
+8. Januar
+1998
+8. Januar
+1998
+8. Januar
+1998
+20. Juli
+2000
 
 *
 **
@@ -1137,39 +1179,10 @@ a
 b
 c
 
-Inkrafttreten
-
-1999
-1997
-1997
-1997
-1997
-1997
-1997
-2000 B
-
-18. Oktober
-9. Oktober
-8. Januar
-8. Januar
-8. Januar
-8. Januar
-8. Januar
-20. Juli
-
-1999
-1997
-1998
-1998
-1998
-1998
-1998
-2000
-
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA,
+Die Originaltexte können unter: http://treaties.un.org/ eingesehen oder bei der DV/EDA,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 28. Mai 1993: Nachfolge zur Unterzeichnung der Tschechoslowakei vom 30. Aug. 1991.
