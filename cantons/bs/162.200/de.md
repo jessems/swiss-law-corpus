@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/13756/de"
+version: "2010-05-20"
+source: "https://www.lexfind.ch/tolv/13757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ falls der Betrieb nicht andere Arbeitszeiten erfordert.
 § 1 Abs. 1: RRB vom 24. 8. 2004 i.S. Lenkzeitgutschrift für BVB-Tramführerinnen und -führer sowie Bus- und Trolleybuschauffeusen und -chauffeure.
 
 1
-1. 1. 2008 78
+1. 10. 2010 85
 
 162.200
 
@@ -137,7 +137,7 @@ fest. Zudem wird für jede Mitarbeiterin und für jeden Mitarbeiter ein
 individuelles Jahrespensum für das entsprechende Kalenderjahr berechnet.
 
 3
-1. 1. 2008 78
+1. 10. 2010 85
 
 162.200
 
@@ -150,6 +150,17 @@ vom tatsächlich geleisteten Arbeitseinsatz in den einzelnen Monaten.
 positiver, wie auch in negativer Hinsicht 80 Stunden betragen.
 2
 Der über 80 Stunden hinausführende Teil eines positiven Arbeitszeitsaldos verfällt Ende Jahr ohne Vergütung. Der Ende Jahr über 80 Stunden hinausführende negative Teil eines Arbeitszeitsaldos wird verrechnet.
+Telearbeit
+§ 14a.2) Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung der betrieblichen Verhältnisse einen Teil
+ihrer Arbeitszeit an einem Telearbeitsplatz zu erbringen (alternierende
+Telearbeit).
+2
+Basis der Telearbeit bilden entweder das Gleitzeitarbeitszeitmodell
+oder das Jahresarbeitszeitmodell.
+3
+Der Zentrale Personaldienst regelt die Einzelheiten sowie allfällige
+Abweichungen von den Bestimmungen des Gleitzeitarbeitszeit- bzw.
+Jahresarbeitszeitmodells in einer Richtlinie.
 
 iv. pausen
 Unbezahlte Verpflegungspause
@@ -165,6 +176,17 @@ Absenzen infolge Krankheit oder Unfall
 Mitarbeiterinnen und Mitarbeiter ab dem vierten Arbeitstag ein Arztzeugnis auf eigene Kosten beizubringen.
 2
 In Ausnahmefällen kann von der Vorgesetzten bzw. vom Vorgesetzten ein Arztzeugnis schon ab dem ersten Arbeitstag verlangt werden.
+
+2)
+
+4
+
+§ 14a eingefügt durch RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+
+ArbeitszeitV
+
+162.200
+
 § 17. Die Absenzen infolge Krankheit oder Unfall werden als Arbeitszeit angerechnet.
 2
 Bei Teilzeitangestellten werden Absenzen entsprechend dem Einsatzplan oder sofern nicht vorhanden, entsprechend dem vertraglich
@@ -172,13 +194,6 @@ vereinbarten Beschäftigungsgrad der Arbeitszeit angerechnet. Individuell fixier
 3
 Bei Beschäftigten im Stundenlohn werden Absenzen gemäss der
 durchschnittlichen jährlichen Arbeitszeit angerechnet.
-
-4
-
-ArbeitszeitV
-
-162.200
-
 Ärztliche und zahnärztliche Konsultationen sowie Therapien
 § 18. Planbare ärztliche und zahnärztliche Konsultationen sowie ärztlich verordnete Therapien haben die Mitarbeiterinnen und Mitarbeiter, wenn immer möglich, ausserhalb der Einsatzpläne und Blockzeiten
 zu legen. Solche Konsultationen werden der Arbeitszeit nicht angerechnet.
@@ -188,7 +203,8 @@ Absenzen für planbare ärztliche und zahnärztliche Konsultationen
 sowie für ärztlich verordnete Therapien ausnahmsweise der Arbeitszeit angerechnet, wenn der Termin nicht ausserhalb der Arbeitszeit gelegt werden kann.
 3
 Notfallmässige ärztliche und zahnärztliche Konsultationen werden
-der Arbeitszeit angerechnet, jedoch im Maximum die vereinbarte Sollarbeitszeit des jeweiligen Ganz- oder Halbtages.
+der Arbeitszeit bis zum Maximum der vereinbarten Sollarbeitszeit des
+jeweiligen Ganz- oder Halbtages angerechnet.3)
 4
 Individuell fixierte, feste Arbeitszeiten werden den Einsatzplänen
 gleichgestellt.
@@ -205,6 +221,18 @@ vi. frei- und feiertage
 Arbeitsfreie Tage und Halbtage
 § 20. Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf
 jährlich mindestens 12 Frei- und Feiertage. Fallen weniger als 12 gesetzliche Frei- und Feiertage an, so wird die Differenz bis zu den garantierten 12 Tagen dem individuellen Ferienanspruch gutgeschrieben.
+
+3)
+
+§ 18 Abs. 3 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+
+5
+1. 10. 2010 85
+
+162.200
+
+Dienstverhältnis
+
 Arbeitsfreie Tage während der Ferien
 § 21. Arbeitsfreie Tage oder Halbtage, welche in die Ferien fallen,
 werden durch zusätzliche Ferientage oder Ferienhalbtage ersetzt. Ausgenommen hiervon sind die auf arbeitsfreie Samstage oder auf Sonntage entfallenden arbeitsfreien Tage oder Halbtage.
@@ -215,13 +243,6 @@ oder wegen Erfüllung einer gesetzlichen Verpflichtung oder wegen höherer Gewal
 Ebenso werden arbeitsfreie Tage, die in einen unbezahlten Urlaub
 fallen, nicht ersetzt.
 
-5
-1. 1. 2008 78
-
-162.200
-
-Dienstverhältnis
-
 vii. nacht-, sonntags-, feiertagsarbeit und pikett
 1. Zulagen für von der Norm abweichende Arbeitszeit
 A. Geldzulagen
@@ -231,51 +252,83 @@ Feiertagen in der Zeit zwischen 20.00 und 06.00 Uhr.
 2
 Bei der Nachtbereitschaft halten sich Mitarbeiterinnen und Mitarbeiter an Werk-, Sonn- und Feiertagen in der Zeit zwischen 20.00 und
 06.00 Uhr am Arbeitsort für allfällige Arbeitseinsätze bereit.
-§ 24.2) Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von CHF 6.95 pro Stunde.
+§ 24.4) Mitarbeiterinnen und Mitarbeiter die Nachtarbeit leisten, erhalten eine Nachtarbeitszulage von CHF 6.95 pro Stunde.
 2
-Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von CHF 5.00 pro Stunde.
+Mitarbeiterinnen und Mitarbeiter, die Nachtbereitschaft leisten, erhalten eine Nachtbereitschaftszulage von CHF 5.00 pro Stunde, Mitarbeiterinnen und Mitarbeiter der Berufsfeuerwehr eine solche von
+CHF 6.05 pro Stunde.
 § 25. Die in § 24 genannten Ansätze werden um die Hälfte reduziert,
 wenn die Nachtarbeit bzw. die Nachtbereitschaft an einem Sonn- oder
 Feiertag erbracht wird und dafür eine Entschädigung gemäss den §§ 27
 und 28 dieser Verordnung ausgerichtet wird.
-§ 26.3)
+§ 26.5)
 Sonn- und Feiertagsarbeit
 § 27. Für tatsächlich erbrachte Arbeitsleistungen, die an einem öffentlichen Ruhetage, in der Zeit zwischen 00.00 und 24.00 Uhr, erbracht werden, wird eine Sonn- oder Feiertagszulage gewährt.
-§ 28.4) Die Vergütungen betragen:
+4)
+
+§ 24: Abs. 1 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008; publiziert am 12. 1. 2008); Abs. 2 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+5)
+§ 26 aufgehoben durch RRB vom 23. 10. 2007 (wirksam seit 1. 1. 2008).
+
+6
+
+ArbeitszeitV
+
+§ 28.6) Die Vergütungen betragen:
 – an Sonntagen . . . . . . . . . . . . . . . . . . . . . . . .
 – an Feiertagen . . . . . . . . . . . . . . . . . . . . . . . .
 
+162.200
 CHF 6.95 pro Stunde
 CHF 13.90 pro Stunde
 
 Pikett
 § 29. Als Pikett gilt die angeordnete und auf die sofortige Abrufmöglichkeit beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit
 geleistet wird.
-§ 30. Die Anordnung von Pikett ausserhalb der ordentlichen Arbeitszeit darf von den durch die Departementsleitung zu bezeichnenden Führungsverantwortlichen nur in dringenden Fällen erfolgen und
-nur, solange dies die gegebene Situation bedingt.
-
-2)
-
-§§ 24, 28, und 31 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008;
-publiziert am 12. 1. 2008).
-3)
-§ 26 aufgehoben durch RRB vom 23. 10. 2007 (wirksam seit 1. 1. 2008).
-4)
-§ 28: Siehe Fussnote 2.
-
+§ 30.7) Pikett ausserhalb der ordentlichen Arbeitszeit kann von den
+durch die Departementsleitung bzw. Direktion zu bezeichnenden Führungsverantwortlichen angeordnet werden, um ausserordentliche Situationen abzudecken.
+2
+Die einzelne Mitarbeiterin oder der einzelne Mitarbeiter darf im
+Zeitraum von vier Wochen an höchstens sieben Tagen auf Pikett sein
+oder Piketteinsätze leisten. Nach Beendigung des letzten Pikettdienstes darf die Mitarbeiterin oder der Mitarbeiter während den zwei darauf folgenden Wochen nicht mehr zum Pikettdienst aufgeboten werden.
+3
+Ausnahmsweise kann eine Mitarbeiterin oder ein Mitarbeiter im
+Zeitraum von vier Wochen an höchstens 14 Tagen auf Pikett sein, sofern:
+a) auf Grund der betrieblichen Grösse und Struktur keine genügenden Personalressourcen für einen Pikettdienst nach Abs. 2 zur Verfügung stehen und
+b) die Anzahl der tatsächlichen Piketteinsätze im Durchschnitt eines
+Kalenderjahres nicht mehr als fünf Einsätze pro Monat ausmacht.
+4
+Bei Teilzeitmitarbeitenden erfolgt die Anordnung von Pikettdienst
+maximal proportional zum vertraglich vereinbarten Beschäftigungsgrad.
+5
+Sofern es zur Sicherstellung der öffentlichen Sicherheit und Ordnung
+bei ausserordentlichen Ereignissen erforderlich ist, kann von den Absätzen 2 bis 4 abgewichen werden.
 6
-
-ArbeitszeitV
-
-162.200
-
-§ 31.5) Wird Pikett geleistet, betragen die Vergütungen:
+Über die vorstehenden Bestimmungen hinaus gehende Pikettdienstleistungen sind im gegenseitigen Einvernehmen möglich.
+§ 31.8) Wird Pikett geleistet, betragen die Vergütungen:
 – für Pikett an Werktagen . . . . . . . . . . . . . . . . CHF 2.90 pro Stunde
 – für Pikett an geplanten Ruhetagen
 sowie an Sonn- und Feiertagen . . . . . . . . . . CHF 4.30 pro Stunde
 2
 Mitarbeitende in den Lohnklassen 18–28 haben keinen Anspruch auf
 eine Pikettdienstzulage.
+
+6)
+
+§ 28 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008; publiziert
+am 12. 1. 2008).
+§ 30 in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+8)
+§ 31 in der Fassung des RRB vom 8. 1. 2008 (wirksam seit 1. 1. 2008; publiziert
+am 12. 1. 2008).
+7)
+
+7
+1. 10. 2010 85
+
+162.200
+
+Dienstverhältnis
+
 § 32. Während des Piketts tatsächlich erbrachte Dienstleistungen
 werden in Form entsprechender Freizeit kompensiert.
 2
@@ -303,21 +356,16 @@ einer unversicherten Zulage bewilligen. Eine solche Bewilligung ist zu
 befristen.
 § 37. Der Schichtbonus ist nicht pensionskassenversichert.
 
-5)
-
-§ 31: Siehe Fussnote 2.
-
-7
-1. 1. 2008 78
-
-162.200
-
-Dienstverhältnis
-
 2. Weitere Zulagen gemäss § 15a Lohngesetz
 § 38. Für die Leistung von zusätzlicher Arbeit oder für Arbeit, die
 stark von den üblichen Arbeitsbedingungen abweicht, kann der Regierungsrat Zulagen unter der Voraussetzung gewähren, dass diese mit
 den Erkenntnissen und Ergebnissen der Arbeitsbewertung nicht in Widerspruch stehen. Er regelt diese Zulagen im Einzelfall.
+
+8
+
+ArbeitszeitV
+
+162.200
 
 3. Ausrichtung von Zulagen bei Krankheit,
 Berufs- und Nichtberufsunfall
@@ -327,13 +375,12 @@ ausgerichtet.
 
 viii. überstunden
 Definition
-§ 40. Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern
+§ 40.9) Überstundenarbeit ist bei Mitarbeiterinnen und Mitarbeitern
 a) im Fixzeitenmodell:
 Die zusätzlich zur Sollarbeitszeit gemäss Einsatzplan angeordnete
 Arbeitszeit.
-b) im Gleitzeit- und Jahresarbeitszeitmodell:
-Die über den nicht übertragbaren Zeitsaldo hinaus angeordnete
-Arbeitszeit sowie die an geplanten Ruhetagen und gesetzlichen
+b) Im Gleitzeit- und Jahresarbeitszeitmodell:
+Die über den übertragbaren Zeitsaldo hinaus angeordnete Arbeitszeit sowie die an geplanten Ruhetagen und gesetzlichen
 Feiertagen und an den übrigen Tagen zwischen 20.00 Uhr und
 06.00 Uhr angeordnete Arbeitszeit.
 2
@@ -344,29 +391,74 @@ Höchstdauer
 Direktion überschreiten.
 Anordnung von Überstundenarbeit
 § 42. Überstunden werden von der bzw. dem Führungsverantwortlichen angeordnet. Angeordnete Überstunden zur Erledigung unvorhergesehener und unaufschiebbarer Arbeit können nachträglich genehmigt werden, sofern sie den maximalen Gleitzeitsaldo überschreiten.
+Durchführung
+§ 43. Überstunden sollen möglichst auf Tagesstunden während
+Werktagen geleistet werden. Als Tagesarbeit gilt die Berufstätigkeit
+zwischen 06.00 Uhr und 20.00 Uhr.
 
-8
+9)
+
+§ 40 Abs. 1 lit. b in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5.
+2010).
+
+9
+1. 10. 2010 85
+
+162.200
+
+Dienstverhältnis
+
+Zeitkompensation und finanzielle Abgeltung10)
+§ 44.10) Überstunden sind in der Regel durch Freizeit zu kompensieren. Die finanzielle Abgeltung ist die Ausnahme.
+2
+Können Überstunden aus betrieblichen Gründen nicht innerhalb
+von 12 Monaten durch Freizeit kompensiert werden, sind sie entweder
+in den nächsten 12 Monaten zu kompensieren oder, auf schriftlichen
+Antrag der bzw. des Führungsverantwortlichen, ausnahmsweise auszuzahlen. Über die Auszahlung entscheidet die Departementsleitung
+bzw. Direktion.
+3
+Können Überstunden innerhalb von 24 Monaten nicht kompensiert
+werden, sind sie auszuzahlen.
+Mehrarbeit bei Teilzeitarbeitsverhältnissen11)
+§ 45.11) Kurzzeitige Mehrarbeit von maximal vier Monaten Dauer
+kann im Einverständnis mit der Mitarbeiterin bzw. dem Mitarbeiter
+ohne Beschäftigungsgradänderung geregelt werden.
+2
+Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
+3
+Bei Mehrarbeit von mehr als vier Monaten Dauer muss der Beschäftigungsgrad entsprechend angepasst werden.
+4
+Die Departementsleitung bzw. Direktion kann auf Antrag des bzw.
+der Führungsverantwortlichen der Mitarbeiterin bzw. des Mitarbeiters
+die finanzielle Abgeltung der Mehrarbeit vorsehen.
+Minderarbeit
+§ 45a.12) Kurzzeitige Minderarbeit von maximal vier Monaten Dauer
+kann auf Antrag einer Mitarbeiterin bzw. eines Mitarbeiters und unter
+Berücksichtigung der betrieblichen Verhältnisse mit entsprechender
+Lohnreduktion, aber ohne Beschäftigungsgradänderung geregelt werden.
+2
+Beantragt eine Mitarbeiterin bzw. ein Mitarbeiter Minderarbeit, so
+muss ab einer Dauer von mehr als vier Monaten der Beschäftigungsgrad entsprechend angepasst werden.
+§ 46. Die Kompensation durch Freizeit und die Barvergütung erfolgen für Mitarbeiterinnen und Mitarbeiter, die in Organisationseinheiten, in denen in der Regel an Werktagen (Montag bis Samstag) gearbeitet wird, mit nachstehenden Zuschlägen:
+– von 25%, sofern die Überstunden weniger als 48 Stunden vor Beginn
+angeordnet worden sind;
+
+10)
+
+§ 44 samt Titel in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5.
+2010).
+§ 45 samt Titel in der Fassung des RRB vom 11. 5. 2010 (wirksam seit 20. 5.
+2010).
+12)
+§ 45a eingefügt durch RRB vom 11. 5. 2010 (wirksam seit 20. 5. 2010).
+11)
+
+10
 
 ArbeitszeitV
 
 162.200
 
-Durchführung
-§ 43. Überstunden sollen möglichst auf Tagesstunden während
-Werktagen geleistet werden. Als Tagesarbeit gilt die Berufstätigkeit
-zwischen 06.00 Uhr und 20.00 Uhr.
-Zeitkompensation
-§ 44. Überstunden sind in der Regel durch Freizeit zu kompensieren.
-Überstunden, die bis zum Ende des Kalenderjahres nicht kompensiert
-werden konnten, sind innerhalb der folgenden zwölf Monate zu kompensieren. Ist dies nicht möglich, sind sie auszuzahlen.
-Finanzielle Abgeltung
-§ 45. Die finanzielle Abgeltung von Überstunden ist die Ausnahme.
-Die finanzielle Abgeltung ist von der oder dem Führungsverantwortlichen schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
-2
-
-§ 46. Die Kompensation durch Freizeit und die Barvergütung erfolgen für Mitarbeiterinnen und Mitarbeiter, die in Organisationseinheiten, in denen in der Regel an Werktagen (Montag bis Samstag) gearbeitet wird, mit nachstehenden Zuschlägen:
-– von 25%, sofern die Überstunden weniger als 48 Stunden vor Beginn
-angeordnet worden sind;
 – von 50% bei Arbeit an einem geplanten Ruhetag sowie an Sonn- und
 Feiertagen, sofern die Überstundenarbeit weniger als 48 Stunden vor
 Beginn angeordnet worden ist.
@@ -384,14 +476,6 @@ Sofern in besonderen Fällen regelmässig oder während längerer Zeit
 Überstundenarbeit geleistet werden muss, ohne dass die Möglichkeit
 der Kompensierung durch Ersatzfreizeit besteht, kann die Departementsleitung bzw. Direktion oder Betriebsleitung gemäss § 15 des
 Lohngesetzes eine angemessene Vergütung zusprechen.
-
-9
-1. 1. 2008 78
-
-162.200
-
-Dienstverhältnis
-
 Abweichende Regelungen
 § 49. Betriebe bzw. einzelne Bereiche der kantonalen Verwaltung,
 welche Mitarbeiterinnen und Mitarbeiter mit von der Norm stark abweichenden Arbeitszeiten beschäftigen, können nach Mitsprache der
@@ -410,5 +494,5 @@ und Mitarbeiter des Kantons Basel-Stadt vom 3. Februar 1998,
 sowie sämtliche Beschlüsse, welche der Regierungsrat vor Wirksamkeit dieser Verordnung zur Arbeitszeitregelung erlassen hat.
 § 51. Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar
 2005 wirksam.
-
-10
+11
+1. 10. 2010 85
