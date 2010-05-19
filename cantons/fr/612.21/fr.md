@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2009-05-07"
-source: "https://www.lexfind.ch/tolv/29695/fr"
+version: "2010-05-20"
+source: "https://www.lexfind.ch/tolv/29697/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Ordonnance
-du 26 mai 2009
+du 26 mai 2010
 
 précisant certains montants liés aux derniers comptes de
 l’Etat
@@ -25,8 +25,8 @@ Vu l’article 134b de la loi du 6 avril 2001 sur l’exercice des droits
 politiques ;
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances
 de l’Etat ;
-Vu le décret du 6 mai 2009 relatif au compte d’Etat du canton de Fribourg
-pour l’année 2008 ;
+Vu le décret du 19 mai 2010 relatif au compte d’Etat du canton de
+Fribourg pour l’année 2009 ;
 Considérant :
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au
 total des dépenses ou des charges des comptes pour déclencher le
@@ -54,8 +54,8 @@ l’article 2 sont les derniers comptes qu’a arrêtés le Grand Conseil avant
 l’adoption du projet de loi ou de décret par le Conseil d’Etat ou avant la
 décision du Conseil d’Etat.
 Art. 2
-Sur la base des comptes 2008 de l’Etat de Fribourg adoptés par le Grand
-Conseil le 6 mai 2009, les montants déterminants à prendre en
+Sur la base des comptes 2009 de l’Etat de Fribourg adoptés par le Grand
+Conseil le 19 mai 2010, les montants déterminants à prendre en
 considération sont les suivants :
 Bases légales
 
@@ -77,7 +77,7 @@ obligatoire
 Total des
 dépenses 1)
 
-> 31 749 208.94
+> 33 134 937.87
 
 – referendum financier
 facultatif
@@ -89,7 +89,7 @@ dépenses 1)
 
 >
 
-7 937 302.24
+8 283 734.47
 
 Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)
 – dépenses uniques
@@ -101,7 +101,7 @@ dépenses 1)
 
 >
 
-3 968 651.12
+4 141 867.23
 
 – dépenses périodiques
 
@@ -112,7 +112,7 @@ dépenses 1)
 
 >
 
-793 730.22
+828 373.45
 
 – diminution de recettes
 
@@ -123,7 +123,7 @@ dépenses 1)
 
 >
 
-3 968 651.12
+4 141 867.23
 
 Loi du 6 avril 2001 sur l’exercice des droits politiques (art. 134b)
 – crédits d’étude
@@ -135,7 +135,7 @@ dépenses 1)
 
 >
 
-1 587 460.45
+1 656 746.89
 
 2
 
@@ -177,7 +177,7 @@ patrimoine financier > ½ %
 Total des
 charges 2)
 
-> 14 776 001.21
+> 15 520 074.02
 
 x autres compétences
 financières
@@ -193,7 +193,7 @@ patrimoine financier ≤ ½ %
 Total des
 charges 2)
 
-≤ 14 776 001.21
+≤ 15 520 074.02
 
 x autres compétences
 financières
@@ -203,7 +203,7 @@ charges 2)
 
 ≤
 
-3 968 651.12
+4 141 867.23
 
 – art. 43 : compétences
 financières du Grand
@@ -211,7 +211,7 @@ Conseil
 
 > 0,2 ‰
 
-591 040.05
+620 802.96
 
 – art. 44 : compétences
 financières du Conseil
@@ -219,22 +219,16 @@ d’Etat
 
 ≤ 0,2 ‰
 
-591 040.05
+620 802.96
 
-1) Total des dépenses du compte administratif 2008 : page 4 du fascicule des comptes de
+1) Total des dépenses du compte administratif 2009 : page 4 du fascicule des comptes de
 
-l’Etat de Fribourg 2008.
-2) Total des charges du compte de fonctionnement 2008 : page 4 du fascicule des comptes
+l’Etat de Fribourg 2009.
+2) Total des charges du compte de fonctionnement 2009 : page 4 du fascicule des comptes
 
-de l’Etat de Fribourg 2008.
+de l’Etat de Fribourg 2009.
 
 Art. 3
-Cette ordonnance entre en vigueur avec effet rétroactif au 7 mai 2009.
+Cette ordonnance entre en vigueur avec effet rétroactif au 20 mai 2010.
 
 3
-
-Montants liés aux derniers comptes de l'Etat – O
-
-612.21
-
-4
