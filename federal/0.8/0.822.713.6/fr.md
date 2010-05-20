@@ -4,8 +4,8 @@ sr: "0.822.713.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/428_430_432"
 title: "Convention n<sup>o</sup> 26 du 16 juin 1928 concernant l'institution de méthodes de fixation des salaires minima"
 lang: "fr"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20060118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20060118-fr-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20100521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20100521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,15 @@ Ratification déposée par la Suisse le 7 mai 19474
 Entrée en vigueur pour la Suisse le 7 mai 1948
 Amendée par les conventions nos 805 et 1166
 
-(Etat le 14 mars 2006)
+(Etat le 21 mai 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
 Travail, et s’y étant réunie le 30 mai 1928, en sa onzième session,
 Après avoir décidé d’adopter diverses propositions relatives aux méthodes de fixation des salaires minima, question constituant le premier point de l’ordre du jour de
 la session, et
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+Après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
 Adopte, ce seizième jour de juin mil neuf cent vingt-huit, la convention ci-après, qui
 sera dénommée Convention sur les méthodes de fixation des salaires minima, 1928,
 à ratifier par les membres de l’Organisation internationale du Travail conformément
@@ -44,16 +45,17 @@ du Travail et signée par le président de cette session et le Directeur génér
 international du Travail. Chaque Etat ne devenait partie à cette convention qu’après avoir
 déposé son instrument de ratification (art. 7).
 Par suite de la dissolution de la Société des Nations et de l’amendement de la Constitution
-de l’Organisation internationale du Travail, certaines modifications de la présente convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de chancellerie
-qui étaient confiées précédemment au secrétaire général de la Société des Nations.
-On a tenu compte dans le présent texte de ces modifications apportées par la convention
-du 9 oct. 1946 (RS 0.822.719.0).
+de l’Organisation internationale du Travail, certaines modifications de la présente
+convention sont devenues nécessaires en vue d’assurer l’exercice des fonctions de
+chancellerie qui étaient confiées précédemment au secrétaire général de la Société des
+Nations. On a tenu compte dans le présent texte de ces modifications apportées par la
+convention du 9 oct. 1946 (RS 0.822.719.0).
 3
 RO 63 429
 4
 Conformément à l’AF d’approbation, le Conseil fédéral a déposé l’instrument de
-ratifi-cation seulement après l’entrée en vigueur de la LF du 12 déc. 1940 sur le travail
-à domicile [RS 8 231].
+ratification seulement après l’entrée en vigueur de la LF du 12 déc. 1940 sur le travail
+à domicile (RS 8 231).
 5
 RS 0.822.719.0
 6
@@ -78,7 +80,7 @@ de transformation et le commerce.
 Art. 2
 Chaque membre qui ratifie la présente convention a la liberté de décider, après consultation des organisations patronales et ouvrières, s’il en existe pour l’industrie ou
 partie d’industrie en question, à quelles industries ou parties d’industries, et en particulier à quelles industries à domicile ou parties de ces industries, seront appliquées
-les méthodes de fixation des salaires minima prévues à l’article 19.
+les méthodes de fixation des salaires minima prévues à l’art. 19.
 Art. 3
 1. Chaque membre qui ratifie la présente convention a la liberté de déterminer les
 méthodes de fixation des salaires minima ainsi que les modalités de leur application.
@@ -89,21 +91,21 @@ méthodes de fixation des salaires minima ainsi que les modalités de leur appli
 
 2
 
-1o
+1.
 
 Avant d’appliquer les méthodes à une industrie ou partie d’industrie déterminée, les représentants des employeurs et travailleurs intéressés, y compris
 les représentants de leurs organisations respectives, si de telles organisations
 existent, devront être consultés, ainsi que toutes autres personnes, spécialement qualifiées à cet égard par leur profession ou leurs fonctions, auxquelles
 l’autorité compétente jugerait opportun de s’adresser;
 
-2o
+2.
 
 Les employeurs et travailleurs intéressés devront participer à l’application
 des méthodes, sous la forme et dans la mesure qui pourront être déterminées
 par la législation nationale, mais, dans tous les cas, en nombre égal et sur un
 pied d’égalité;
 
-3o
+3.
 
 Les taux minima de salaires qui auront été fixés seront obligatoires pour les
 employeurs et travailleurs intéressés; ils ne pourront être abaissés par eux ni
@@ -133,7 +135,9 @@ Bureau international du Travail un exposé général donnant la liste des indust
 parties d’industries dans lesquelles ont été appliquées des méthodes de fixation des
 salaires minima et faisant connaître les modalités d’application de ces méthodes
 ainsi que leurs résultats. Cet exposé comprendra des indications sommaires sur les
-nombres approximatifs de travailleurs soumis à cette réglementation, les taux de salaires minima fixés et, le cas échéant, les autres mesures les plus importantes relatives aux salaires minima.
+nombres approximatifs de travailleurs soumis à cette réglementation, les taux de
+salaires minima fixés et, le cas échéant, les autres mesures les plus importantes
+relatives aux salaires minima.
 Art. 6
 Les ratifications officielles de la présente convention, dans les conditions établies
 par la Constitution de l’Organisation internationale du Travail, seront communiquées
@@ -186,23 +190,25 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 4
 
 Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par
-l’Ass. féd. le 2 oct. 1962 et en vigueur pour la Suisse le 5 nov. 1962 (RS 0.822.721.6).
+l’Ass. féd. le 2 oct. 1962 et en vigueur pour la Suisse le 5 nov. 1962 (RO 1962 1404).
 
 0.822.713.6
 
 Institution de méthodes de fixation des salaires minima
 
-Champ d’application le 18 janvier 200612
+Champ d’application le 21 mai 201012
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
 Afrique du Sud
 Albanie
 Allemagne
 Angola
 Argentine
+Arménie
 Australie
 Autriche
 Bahamas
@@ -220,7 +226,7 @@ Cameroun
 Canada
 Chili
 Chine
-Macao a
+Macaoa
 Colombie
 Comores
 Congo (Brazzaville)
@@ -241,6 +247,7 @@ Fidji
 30 mai
 4 juin
 14 mars
+27 janvier
 9 mars
 15 mars
 25 mai
@@ -283,6 +290,7 @@ Entrée en vigueur
 1929
 1976 S
 1950
+2006
 1931
 1974
 1976 S
@@ -321,6 +329,7 @@ Entrée en vigueur
 14 juin
 4 juin
 14 mars
+27 janvier
 9 mars
 15 mars
 25 mai
@@ -359,6 +368,7 @@ Entrée en vigueur
 1930
 1976
 1951
+2007
 1932
 1975
 1976
@@ -392,8 +402,10 @@ Entrée en vigueur
 1931
 1974
 
+RO 1973 1133 1648, 1975 2490, 1982 513, 1985 1772, 1987 1416, 2002 475, 2006 853 et
+2010 3261.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
+(http://www.dfae.admin.ch/traites).
 
 5
 
@@ -404,7 +416,8 @@ Protection des travailleurs
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
 France
 Nouvelle-Calédonie
@@ -642,59 +655,63 @@ Institution de méthodes de fixation des salaires minima
 Etats parties
 
 Ratification
-Déclaration de succession (S)
+Déclaration
+de succession (S)
 
 République centrafricaine
-27 octobre
 République dominicaine
-5 décembre
 République tchèque
-1er janvier
 Rwanda
-18 septembre
-Saint-Vincent-et-les Grenadines21 octobre
+Saint-Vincent-et-les Grenadines
 Sainte-Lucie
-14 mai
 Salomon, Iles
-6 août
 Sénégal
-4 novembre
 Seychelles
-6 février
 Sierra Leone
-15 juin
 Slovaquie
-1er janvier
 Soudan
-18 juin
 Sri Lanka
-9 juin
 Suisse
-7 mai
 Swaziland
-26 avril
 Syrie
-30 octobre
 Tanzanie
-22 juin
 Tchad
-10 novembre
 Togo
-7 juin
 Tunisie
-15 mai
 Turquie
-29 janvier
 Uruguay
-6 juin
 Venezuela
-20 novembre
 Vietnam
-14 juin
 Zambie
-2 décembre
 Zimbabwe
+
+27 octobre
+5 décembre
+1er janvier
+18 septembre
+21 octobre
+14 mai
+6 août
+4 novembre
+6 février
+15 juin
+1er janvier
+18 juin
+9 juin
+7 mai
+26 avril
+30 octobre
+22 juin
+10 novembre
+7 juin
+15 mai
+29 janvier
+6 juin
+20 novembre
+14 juin
+2 décembre
 16 septembre
+
 a
 
 Entrée en vigueur
