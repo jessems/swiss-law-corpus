@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Convention n<sup>o</sup> 11 du 12 novembre 1921 concernant les droits d'association et de coalition des travailleurs agricoles"
 lang: "fr"
-version: "2004-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20040827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20040827-fr-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1940
 Amendée par les Conventions nos 803 et 1164
 
-(Etat le 19 avril 2005)
+(Etat le 21 mai 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -30,11 +30,12 @@ Travail, et s’y étant réunie le 25 octobre 1921, en sa troisième session,
 Après avoir décidé d’adopter diverses propositions relatives aux droits d’association
 et de coalition des travailleurs agricoles, question comprise dans le quatrième point
 de l’ordre du jour de la session, et
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
-Adopte la convention ci-après, qui sera dénommée Convention sur le droit
-d’association (agriculture), 1921, à ratifier par les membres de l’Organisation internationale du Travail, conformément aux dispositions de la Constitution de l’Organisation internationale du Travail5.
+Après avoir décidé que ces propositions prendraient la forme d’une convention
+internationale,
+Adopte la convention ci-après, qui sera dénommée Convention sur le droit d’association (agriculture), 1921, à ratifier par les membres de l’Organisation internationale du Travail, conformément aux dispositions de la Constitution de l’Organisation internationale du Travail5.
 Art. 1
-Tout membre de l’Organisation internationale du Travail ratifiant la présente convention s’engage à assurer à toutes les personnes occupées dans l’agriculture les
+Tout membre de l’Organisation internationale du Travail ratifiant la présente
+convention s’engage à assurer à toutes les personnes occupées dans l’agriculture les
 mêmes droits d’association et de coalition qu’aux travailleurs de l’industrie, et à
 abroger toute disposition législative ou autre ayant pour effet de restreindre ces
 droits à l’égard des travailleurs agricoles.
@@ -81,14 +82,11 @@ Travail auront été enregistrées au Bureau international du Travail, le Direct
 l’Organisation internationale du Travail. Il leur notifiera également l’enregistrement
 des ratifications qui lui seront ultérieurement communiquées par tous autres membres de l’organisation.
 Art. 5
-Sous réserve des dispositions de l’article 3, tout membre qui ratifie la présente
-convention s’engage à appliquer les dispositions de l’article 1, au plus tard le 1er
-janvier 1924, et à prendre telles mesures qui seront nécessaires pour rendre effectives ces dispositions.
+Sous réserve des dispositions de l’art. 3, tout membre qui ratifie la présente convention s’engage à appliquer les dispositions de l’art. 1, au plus tard le 1er janvier 1924,
+et à prendre telles mesures qui seront nécessaires pour rendre effectives ces dispositions.
 Art. 6
 Tout membre de l’Organisation internationale du Travail qui ratifie la présente
-convention s’engage à l’appliquer à ses colonies, possessions et protectorats
-conformément aux dispositions de l’article 35 de la Constitution de l’Organisation
-internationale du Travail.
+convention s’engage à l’appliquer à ses colonies, possessions et protectorats conformément aux dispositions de l’art. 35 de la Constitution de l’Organisation internationale du Travail.
 Art. 7
 Tout membre ayant ratifié la présente convention peut la dénoncer à l’expiration
 d’une période de dix années après la date de la mise en vigueur initiale de la convention par un acte communiqué au Directeur général du Bureau international du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après avoir
@@ -107,7 +105,18 @@ Conférence la question de sa revision totale ou partielle.
 Art. 9
 Les textes français et anglais de la présente convention feront foi l’un et l’autre.
 
-Champ d’application le 27 août 2004
+6
+
+Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’ass. féd.
+le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
+
+3
+
+0.822.712.1
+
+Protection des travailleurs
+
+Champ d’application le 21 mai 20107
 Etats parties
 
 Ratification
@@ -141,6 +150,18 @@ Hong Konga
 Macaob
 Chypre
 Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark
+Groenland
+Iles Féroé
+Djibouti
+Dominique
 
 3 juin
 19 octobre
@@ -169,8 +190,22 @@ Colombie
 20 décembre
 8 octobre
 20 juin
+23 octobre
+10 novembre
+20 septembre
+16 septembre
+21 novembre
+8 octobre
+22 août
+20 juin
+31 mai
+28 septembre
+3 août
+28 février
 
-6
+7
+
+4
 
 Entrée en vigueur
 
@@ -201,6 +236,18 @@ Entrée en vigueur
 1999
 1965
 1933
+1978 S
+1960 S
+1960 S
+1963
+1960 S
+1991 S
+1935
+1930
+1954
+1960
+1978 S
+1983 S
 
 3 juin
 19 octobre
@@ -229,6 +276,18 @@ Entrée en vigueur
 20 décembre
 8 octobre
 20 juin
+23 octobre
+10 novembre
+20 septembre
+16 septembre
+21 novembre
+8 octobre
+22 août
+20 juin
+31 mai
+28 septembre
+3 août
+28 février
 
 1957
 1962
@@ -257,15 +316,24 @@ Entrée en vigueur
 1999
 1965
 1933
+1978
+1960
+1960
+1963
+1960
+1991
+1935
+1930
+1954
+1960
+1978
+1983
 
-Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’ass. féd.
-le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
+RO 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 et 2010 3257.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
-3
-
-0.822.712.1
-
-Protection des travailleurs
+Droits d’association et de coalition des travailleurs agricoles
 
 Etats parties
 
@@ -273,18 +341,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Costa Rica
-Côte d'Ivoire
-Croatie
-Cuba
-Danemark
-Groenland
-Iles Féroé
-Djibouti
-Dominique
 Egypte
 Equateur
 Espagne
@@ -317,19 +373,19 @@ Kirghizistan
 Lesotho
 Lettonie
 Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Moldova
 
-23 octobre
-10 novembre
-20 septembre
-16 septembre
-21 novembre
-8 octobre
-22 août
-20 juin
-31 mai
-28 septembre
-3 août
-28 février
 3 juillet
 10 mars
 29 août
@@ -362,23 +418,23 @@ Lituanie
 31 octobre
 9 septembre
 26 septembre
+16 avril
+17 novembre
+1er novembre
+3 mars
+22 mars
+22 septembre
+4 janvier
+20 mai
+2 décembre
+20 juin
+20 mai
+4 avril
 
-4
+0.822.712.1
 
 Entrée en vigueur
 
-1978 S
-1960 S
-1960 S
-1963
-1960 S
-1991 S
-1935
-1930
-1954
-1960
-1978 S
-1983 S
 1954
 1969
 1932
@@ -411,19 +467,19 @@ Entrée en vigueur
 1966 S
 1924
 1994
+1928
+1991 S
+1960 S
+1964 S
+1965 S
+1960 S
+1965 S
+1957
+1969 S
+1961 S
+1937
+2003
 
-23 octobre
-10 novembre
-20 septembre
-16 septembre
-21 novembre
-8 octobre
-22 août
-20 juin
-31 mai
-28 septembre
-3 août
-28 février
 3 juillet
 10 mars
 29 août
@@ -456,19 +512,19 @@ Entrée en vigueur
 31 octobre
 9 septembre
 26 septembre
+16 avril
+17 novembre
+1er novembre
+3 mars
+22 mars
+22 septembre
+4 janvier
+20 mai
+2 décembre
+20 juin
+20 mai
+4 avril
 
-1978
-1960
-1960
-1963
-1960
-1991
-1935
-1930
-1954
-1960
-1978
-1983
 1954
 1969
 1932
@@ -501,8 +557,23 @@ Entrée en vigueur
 1966
 1924
 1994
+1928
+1991
+1960
+1964
+1965
+1960
+1965
+1957
+1969
+1961
+1937
+2003
+5
 
-Droits d’association et de coalition des travailleurs agricoles
+0.822.712.1
+
+Protection des travailleurs
 
 Etats parties
 
@@ -510,18 +581,7 @@ Ratification
 Déclaration de
 succession (S)
 
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Mali
-Malte
-Maroc
-Maurice
-Mauritanie
-Mexique
-Moldova
+Monténégro
 Mozambique
 Myanmar
 Nicaragua
@@ -554,19 +614,19 @@ Montserrat
 Sainte-Hélène
 Russie
 Rwanda
+Saint-Vincent-et-les Grenadines
+Sainte-Lucie
+Salomon, Iles
+Sénégal
+Serbie
+Seychelles
+Singapour
+Slovaquie
+Slovénie
+Sri Lanka
+Suède
 
-16 avril
-17 novembre
-1er novembre
-3 mars
-22 mars
-22 septembre
-4 janvier
-20 mai
-2 décembre
-20 juin
-20 mai
-4 avril
+3 juin
 6 juin
 11 mai
 12 avril
@@ -599,22 +659,23 @@ Rwanda
 5 octobre
 10 août
 18 septembre
+21 octobre
+14 mai
+6 août
+4 novembre
+24 novembre
+6 février
+25 octobre
+1er janvier
+29 mai
+25 août
+27 novembre
 
-0.822.712.1
+6
+
 Entrée en vigueur
 
-1928
-1991 S
-1960 S
-1964 S
-1965 S
-1960 S
-1965 S
-1957
-1969 S
-1961 S
-1937
-2003
+2006
 1977
 1923
 1934
@@ -647,102 +708,116 @@ Entrée en vigueur
 1962
 1956
 1962 S
+1998 S
+1980 S
+1985 S
+1960 S
+2000 S
+1978 S
+1965 S
+1993 S
+1992 S
+1952
+1923
 
-16 avril
-1928
-17 novembre 1991
-1er novembre 1960
-3 mars
-1964
-22 mars
-1965
-22 septembre 1960
-4 janvier
-1965
-20 mai
-1957
-2 décembre 1969
-20 juin
-1961
-20 mai
-1937
-4 avril
-2003
+3 juin
 6 juin
-1977
 11 mai
-1923
 12 avril
-1934
 27 février
-1961
 16 juin
-1961
 11 juin
-1929
 29 mars
-1938
 26 octobre
-1951
 26 octobre
-1951
 4 juin
-1963
 11 mai
-1923
 19 juin
-1970
 1er mai
-1976
 16 mai
-1968
 20 août
-1926
-15 décembre 1955
-15 décembre 1955
-8 novembre 1945
+15 décembre
+15 décembre
+8 novembre
 21 juin
-1924
-27 septembre 1977
+27 septembre
 27 octobre
-1960
 1er janvier
-1993
-10 novembre 1930
+10 novembre
 6 août
-1923
 4 juin
-1962
 4 juin
-1962
 4 juin
-1962
 5 octobre
-1962
 4 juin
-1962
 5 octobre
-1962
 10 août
-1956
-18 septembre 1962
-5
+18 septembre
+21 octobre
+14 mai
+6 août
+4 novembre
+24 novembre
+6 février
+25 octobre
+1er janvier
+29 mai
+25 août
+27 novembre
 
-0.822.712.1
+2006
+1977
+1923
+1934
+1961
+1961
+1929
+1938
+1951
+1951
+1963
+1923
+1970
+1976
+1968
+1926
+1955
+1955
+1945
+1924
+1977
+1960
+1993
+1930
+1923
+1962
+1962
+1962
+1962
+1962
+1962
+1956
+1962
+1998
+1980
+1985
+1960
+2000
+1978
+1965
+1993
+1992
+1952
+1923
+
+Droits d’association et de coalition des travailleurs agricoles
+
 Etats parties
 
-Saint-Vincent-et-les
-Grenadines
-Sainte-Lucie
-Salomon, Iles
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Singapour
-Slovaquie
-Slovénie
-Sri Lanka
-Suède
+Ratification
+Déclaration de
+succession (S)
+
 Suisse
 Suriname
 Swaziland
@@ -757,29 +832,7 @@ Ukraine
 Uruguay
 Venezuela
 Zambie
-a
 
-b
-
-6
-
-Protection des travailleurs
-
-Ratification
-Déclaration de
-succession (S)
-
-21 octobre
-14 mai
-6 août
-4 novembre
-24 novembre
-6 février
-25 octobre
-1er janvier
-29 mai
-25 août
-27 novembre
 23 mai
 15 juin
 26 avril
@@ -795,19 +848,14 @@ succession (S)
 20 novembre
 2 décembre
 
+a
+
+b
+
+0.822.712.1
+
 Entrée en vigueur
 
-1998 S
-1980 S
-1985 S
-1960 S
-2000 S
-1978 S
-1965 S
-1993 S
-1992 S
-1952
-1923
 1940
 1976 S
 1978 S
@@ -823,17 +871,6 @@ Entrée en vigueur
 1944
 1964 S
 
-21 octobre
-14 mai
-6 août
-4 novembre
-24 novembre
-6 février
-25 octobre
-1er janvier
-29 mai
-25 août
-27 novembre
 23 mai
 15 juin
 26 avril
@@ -849,17 +886,6 @@ Entrée en vigueur
 20 novembre
 2 décembre
 
-1998
-1980
-1985
-1960
-2000
-1978
-1965
-1993
-1992
-1952
-1923
 1940
 1976
 1978
@@ -881,3 +907,11 @@ la Convention est applicable à la Région administrative spéciale (RAS) de Hon
 En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999,
 la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir
 du 20 déc. 1999.
+
+7
+
+0.822.712.1
+
+8
+
+Protection des travailleurs
