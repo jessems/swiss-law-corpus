@@ -4,8 +4,8 @@ sr: "0.822.712.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/51/30_30_30"
 title: "Convenzione n. 14 del 17 novembre 1921 concernente l'applicazione del riposo settimanale negli stabilimenti industriali"
 lang: "it"
-version: "2005-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20050128/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20050128-it-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20100521/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20100521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Ratificata dalla Svizzera con strumento depositato il 16 gennaio 1935
 Entrata in vigore per la Svizzera il 16 gennaio 1935
 Emendata dalle Convenzioni n. 804 e n. 1165
 
-(Stato 12 aprile 2005)
+(Stato 21 maggio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal consiglio d’amministrazione dell’Ufficio internazionale del
@@ -36,11 +36,8 @@ adotta la Convenzione seguente che sarà denominata Convenzione sul riposo setti
 dell’Organizzazione internazionale del Lavoro6:
 Art. 1
 1. Per l’applicazione della presente Convenzione, saranno considerati come «stabilimenti industriali»:
-a)
 
-le miniere, le cave e le industrie estrattive di ogni genere;
-
-CS 14 3; FF 1934 III 885 ediz. franc.
+RU 51 30 e CS 14 3; FF 1934 III 841 ediz. ted. e 1934 III 885 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -49,10 +46,11 @@ La Conv. è stata adottata nella terza sessione della Conferenza internazionale 
 firmata dal Presidente e dal Segretario generale di questa sessione. I singoli Stati sono
 divenuti parte di questa Conv. solo con il deposito del rispettivo strumento di ratificazione
 (art. 9).
-In seguito allo scioglimento della Società delle Nazioni e all’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie alcune
-modificazioni alla presente Conv. allo scopo di garantire le funzioni di cancelleria affidate
-in precedenza al Segretario generale della Società delle Nazioni. Nel presente testo si è
-tenuto conto di queste modificazioni introdotte dalla Conv. 9 ottobre 1946
+In seguito allo scioglimento della Società delle Nazioni e all’emendamento della
+Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute necessarie
+alcune modificazioni alla presente Conv. allo scopo di garantire le funzioni di cancelleria
+affidate in precedenza al Segretario generale della Società delle Nazioni. Nel presente
+testo si è tenuto conto di queste modificazioni introdotte dalla Conv. 9 ottobre 1946
 (RS 0.822.719.0).
 3
 RU 51 30
@@ -69,6 +67,10 @@ RS 0.820.1
 
 Tutela del Lavoro
 
+a)
+
+le miniere, le cave e le industrie estrattive di ogni genere;
+
 b)
 
 le industrie nelle quali dei prodotti vengono manifatturati, modificati, puliti,
@@ -78,8 +80,9 @@ sono trasformate; comprese la costruzione delle navi, le industrie di demolizion
 c)
 
 la costruzione, la ricostruzione, la manutenzione, la riparazione, la trasformazione o la demolizione di fabbricati di ogni genere, ferrovie, tramvie, porti, bacini, argini, canali, impianti per la navigazione interna, strade, gallerie,
-ponti, viadotti, fognature collettrici e cloache ordinarie, pozzi, impianti telefonici o telegrafici, impianti elettrici, officine del gas, forniture d’acqua o altri lavori di costruzione, nonché i lavori di preparazione e di fondazione per i
-lavori enumerati sopra;
+ponti, viadotti, fognature collettrici e cloache ordinarie, pozzi, impianti telefonici o telegrafici, impianti elettrici, officine del gas, forniture d’acqua o
+altri lavori di costruzione, nonché i lavori di preparazione e di fondazione
+per i lavori enumerati sopra;
 
 d)
 
@@ -90,8 +93,7 @@ calate e nei depositi, eccezion fatta per il trasporto a mano.
 nazionale previste nella Convenzione di Washington, intesa a limitare ad otto ore il
 giorno ed a quarantott’ore la settimana la durata del lavoro negli stabilimenti industriali7, e nella misura in cui queste eccezioni sono applicabili alla presente Convenzione.
 3. A compimento dell’enumerazione di cui sopra, ciascun membro potrà, ove sia
-necessario, determinare la linea di separazione tra l’industria da una parte, e il
-commercio e l’agricoltura dall’altra.
+necessario, determinare la linea di separazione tra l’industria da una parte, e il commercio e l’agricoltura dall’altra.
 Art. 2
 1. Tutto il personale occupato in uno stabilimento industriale qualsiasi, pubblico o
 privato, o nelle sue dipendenze, dovrà, salve le eccezioni previste negli articoli
@@ -187,24 +189,25 @@ d’un periodo di dieci anni dalla data in cui sarà stata messa primamente in v
 con un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e
 da lui registrato. La denunzia non avrà effetto se non un anno dopo che sia stata
 registrata all’Ufficio internazionale del Lavoro.
-Art. 148
-Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla
-Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applica8
 
 4
-
-Nuovo testo giusto l’art. 1 della Conv. N. 116 del 26 giu. 1961, approvato dall’Ass. fed. il
-2 ott. 1962 (RS 0.822.721.6).
 
 Riposo settimanale negli stabilimenti industriali - Convenzione
 
 0.822.712.4
 
-zione della presente convenzione ed esamina se occorre porre all’ordine del giorno
+Art. 148
+Il Consiglio d’amministrazione dell’Ufficio internazionale del lavoro presenta alla
+Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’applicazione della presente convenzione ed esamina se occorre porre all’ordine del giorno
 della conferenza la questione della sua revisione totale o parziale.
 Art. 15
 I testi francesi e inglese della presente Convenzione faranno egualmente stato.
 (Seguono le firme)
+
+8
+
+Nuovo testo giusto l’art. 1 della Conv. N. 116 del 26 giu. 1961, approvato dall’Ass. fed. il
+2 ott. 1962 (RS 0.822.721.6).
 
 5
 
@@ -212,7 +215,7 @@ I testi francesi e inglese della presente Convenzione faranno egualmente stato.
 
 Tutela del Lavoro
 
-Campo d'applicazione il 28 gennaio 2005
+Campo d’applicazione il 21 maggio 20109
 Stati partecipanti
 
 Ratifica
@@ -225,6 +228,7 @@ Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina
+Armenia
 Azerbaigian
 Bahamas
 Bahrein
@@ -254,13 +258,8 @@ Congo (Kinshasa)
 Costa Rica
 Croazia
 Cuba
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
-Groenlandia
-Isole Faeröer
-Dominica
-Egitto
-Estonia
 
 12 giugno
 19 ottobre
@@ -268,6 +267,7 @@ Estonia
 2 febbraio
 15 giugno
 26 maggio
+27 gennaio
 19 maggio
 25 maggio
 11 giugno
@@ -299,11 +299,8 @@ Estonia
 20 luglio
 21 novembre
 30 agosto
-31 maggio
-30 agosto
-28 febbraio
-10 maggio
-29 novembre
+
+9
 
 6
 
@@ -315,6 +312,7 @@ Entrata in vigore
 1983 S
 1978
 1936
+2006
 1992 S
 1976 S
 1981
@@ -346,11 +344,6 @@ Entrata in vigore
 1953
 1960 S
 1935
-1954
-1935
-1983 S
-1960
-1923
 
 12 giugno
 19 ottobre
@@ -358,6 +351,7 @@ Entrata in vigore
 2 febbraio
 15 giugno
 26 maggio
+27 gennaio
 19 maggio
 25 maggio
 11 giugno
@@ -389,11 +383,6 @@ Entrata in vigore
 20 luglio
 21 novembre
 30 agosto
-31 maggio
-30 agosto
-28 febbraio
-10 maggio
-29 novembre
 
 1939
 1962
@@ -401,6 +390,7 @@ Entrata in vigore
 1983
 1978
 1936
+2006
 1992
 1976
 1981
@@ -432,15 +422,13 @@ Entrata in vigore
 1953
 1960
 1935
-1954
-1935
-1983
-1960
-1923
+
+RU 1973 1638, 1975 2576, 1982 307, 1984 280, 1985 286, 1986 1186, 1989 1261, 2005
+1739 e 2010 3259.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 Riposo settimanale negli stabilimenti industriali - Convenzione
-
-0.822.712.4
 
 Stati partecipanti
 
@@ -448,8 +436,11 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Groenlandia
+Isole Faeröer
+Dominica
+Egitto
+Estonia
 Etiopia
 Finlandia
 Francia
@@ -489,173 +480,190 @@ Macedonia
 Madagascar
 Malaysia
 Mali
-Malta
-Marocco
-Mauritania
-Maurizio
-Messico
 
+31 maggio
+30 agosto
+28 febbraio
+10 maggio
+29 novembre
 28 gennaio
-1991
 19 giugno
-1923
-3 settembre 1926
+3 settembre
 14 febbraio
-1947
 14 febbraio
-1947
 14 febbraio
-1947
 19 marzo
-1954
 19 marzo
-1954
 14 febbraio
-1947
 19 marzo
-1954
 14 ottobre
-1960 S
 19 giugno
-1973
 3 agosto
-1978 S
 11 maggio
-1929
 9 luglio
-1979 S
 14 giugno
-1988
 21 gennaio
-1959 S
 12 giugno
-1985
 21 febbraio
-1977 S
 25 maggio
-1952
-17 novembre 1964
+17 novembre
 11 maggio
-1923
 10 giugno
-1972
 12 maggio
-1960
 22 luglio
-1930
 26 giugno
-1951
-8 settembre 1924
+8 settembre
 13 gennaio
-1964 S
 31 marzo
-1992 S
 31 ottobre
-1966 S
-9 settembre 1924
+9 settembre
 26 luglio
-1962
 27 maggio
-1971
 19 giugno
-1931
 16 aprile
-1928
-17 novembre 1991 S
-1° novembre 1960 S
+17 novembre
+1° novembre
 3 marzo
-1964 S
-22 settembre 1960 S
-9 giugno
-1988
-20 settembre 1956
-20 giugno
-1961 S
-2 dicembre 1969
-7 gennaio
-1938
-
-28 gennaio
-1991
-19 giugno
-1923
-3 settembre 1926
-14 febbraio
-1947
-14 febbraio
-1947
-14 febbraio
-1947
-19 marzo
-1954
-19 marzo
-1954
-14 febbraio
-1947
-19 marzo
-1954
-14 ottobre
-1960
-19 giugno
-1973
-3 agosto
-1978
-11 maggio
-1929
-9 luglio
-1979
-14 giugno
-1988
-21 gennaio
-1959
-12 giugno
-1985
-21 febbraio
-1977
-25 maggio
-1952
-17 novembre 1964
-19 giugno
-1923
-10 giugno
-1972
-12 maggio
-1960
-22 luglio
-1930
-26 giugno
-1951
-8 settembre 1924
-13 gennaio
-1964
-31 marzo
-1992
-31 ottobre
-1966
-9 settembre 1924
-26 luglio
-1962
-27 maggio
-1971
-19 giugno
-1931
-16 aprile
-1928
-17 novembre 1991
-1° novembre 1960
 22 settembre
-9 giugno
-20 settembre
-20 giugno
-2 dicembre
-7 gennaio
+
+0.822.712.4
+
+Entrata in vigore
+
+1954
+1935
+1983 S
+1960
+1923
+1991
+1923
+1926
+1947
+1947
+1947
+1954
+1954
+1947
+1954
+1960 S
+1973
+1978 S
+1929
+1979 S
+1988
+1959 S
+1985
+1977 S
+1952
+1964
+1923
+1972
+1960
+1930
+1951
+1924
+1964 S
+1992 S
+1966 S
+1924
+1962
+1971
+1931
+1928
+1991 S
+1960 S
+1964 S
+1960 S
+
+31 maggio
+30 agosto
+28 febbraio
+10 maggio
+29 novembre
+28 gennaio
+19 giugno
+3 settembre
+14 febbraio
+14 febbraio
+14 febbraio
+19 marzo
+19 marzo
+14 febbraio
+19 marzo
+14 ottobre
+19 giugno
+3 agosto
+11 maggio
+9 luglio
+14 giugno
+21 gennaio
+12 giugno
+21 febbraio
+25 maggio
+17 novembre
+19 giugno
+10 giugno
+12 maggio
+22 luglio
+26 giugno
+8 settembre
+13 gennaio
+31 marzo
+31 ottobre
+9 settembre
+26 luglio
+27 maggio
+19 giugno
+16 aprile
+17 novembre
+1° novembre
+
+1954
+1935
+1983
+1960
+1923
+1991
+1923
+1926
+1947
+1947
+1947
+1954
+1954
+1947
+1954
+1960
+1973
+1978
+1929
+1979
+1988
+1959
+1985
+1977
+1952
+1964
+1923
+1972
+1960
+1930
+1951
+1924
+1964
+1992
+1966
+1924
+1962
+1971
+1931
+1928
+1991
+1960
+
+22 settembre
 
 1960
-1988
-1956
-1961
-1969
-1938
 7
 
 0.822.712.4
@@ -668,8 +676,15 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Malta
+Marocco
+Mauritania
+Maurizio
+Messico
+Montenegro
 Mozambico
 Myanmar
+Nepal
 Nicaragua
 Niger
 Norvegia
@@ -683,14 +698,15 @@ Pakistan
 Paraguay
 Perù
 Polonia
+Portogallo*
 Regno Unito
 Anguilla
 Isole Falkland
 Isole Vergini britanniche
 Montserrat
-San Cristoforo e Nevis (SaintKitts e Nevis)
+Saint-Kitts e Nevis
 San Vincenzo
-Sant'Elena
+Sant’Elena
 Rep. Centrafricana
 Repubblica Ceca
 Romania
@@ -699,21 +715,21 @@ Russia
 Saint Lucia
 Salomone, Isole
 Senegal
-Serbia e Montenegrod
+Serbia
 Siria
 Slovacchia
 Slovenia
 Spagna
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Thailandia
-Togo
 
+9 giugno
+20 settembre
+20 giugno
+2 dicembre
+7 gennaio
+3 giugno
 6 giugno
 18 maggio
+10 dicembre
 12 aprile
 27 febbraio
 7 luglio
@@ -727,9 +743,17 @@ Togo
 21 marzo
 8 novembre
 21 giugno
+03 luglio
 
+1988
+1956
+1961 S
+1969
+1938
+2006 S
 1977
 1948 S
+1986
 1934
 1961 S
 1937
@@ -743,9 +767,17 @@ Togo
 1966
 1945
 1924
+1928
 
+9 giugno
+20 settembre
+20 giugno
+2 dicembre
+7 gennaio
+3 giugno
 6 giugno
 18 maggio
+10 dicembre
 12 aprile
 27 febbraio
 7 luglio
@@ -759,9 +791,17 @@ Togo
 21 marzo
 8 novembre
 21 giugno
+03 luglio
 
+1988
+1956
+1961
+1969
+1938
+2006
 1977
 1948
+1986
 1934
 1961
 1937
@@ -775,27 +815,12 @@ Togo
 1966
 1945
 1924
+1928
 
 27 marzo
 27 marzo
 27 marzo
 27 marzo
-
-1950
-1950
-1950
-1950
-
-15 giugno
-15 giugno
-15 giugno
-15 giugno
-
-1974
-1974
-1974
-1974
-
 27 marzo
 27 marzo
 27 marzo
@@ -812,14 +837,11 @@ Togo
 1° gennaio
 29 maggio
 20 giugno
-15 giugno
-22 dicembre
-16 gennaio
-26 aprile
-26 novembre
-5 aprile
-7 giugno
 
+1950
+1950
+1950
+1950
 1950
 1950
 1950
@@ -836,14 +858,11 @@ Togo
 1993 S
 1992 S
 1924
-1976 S
-1931
-1935
-1978 S
-1993 S
-1968
-1960 S
 
+15 giugno
+15 giugno
+15 giugno
+15 giugno
 15 giugno
 15 giugno
 15 giugno
@@ -860,14 +879,11 @@ Togo
 1° gennaio
 29 maggio
 20 giugno
-15 giugno
-22 dicembre
-16 gennaio
-26 aprile
-26 novembre
-5 aprile
-7 giugno
 
+1974
+1974
+1974
+1974
 1974
 1974
 1974
@@ -884,13 +900,6 @@ Togo
 1993
 1992
 1924
-1976
-1931
-1935
-1978
-1993
-1968
-1960
 
 8
 
@@ -904,6 +913,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Thailandia
+Togo
 Tunisia
 Turchia
 Ucraina
@@ -911,10 +927,16 @@ Ungheria
 Uruguay
 Venezuela
 Vietnam
-Yemene
-Yemen
+Yemend
 Zimbabwe
 
+15 giugno
+22 dicembre
+16 gennaio
+26 aprile
+26 novembre
+5 aprile
+7 giugno
 15 maggio
 27 dicembre
 19 giugno
@@ -922,7 +944,6 @@ Zimbabwe
 6 giugno
 20 novembre
 3 ottobre
-29 luglio
 29 luglio
 6 giugno
 
@@ -935,12 +956,17 @@ c
 
 d
 
-e
-
 0.822.712.4
 
 Entrata in vigore
 
+1976 S
+1931
+1935
+1978 S
+1993 S
+1968
+1960 S
 1957
 1946
 1968
@@ -949,9 +975,15 @@ Entrata in vigore
 1944
 1994
 1976
-1976
 1980 S
 
+15 giugno
+22 dicembre
+16 gennaio
+26 aprile
+26 novembre
+5 aprile
+7 giugno
 15 maggio
 27 dicembre
 19 giugno
@@ -960,9 +992,15 @@ Entrata in vigore
 20 novembre
 3 ottobre
 29 luglio
-29 luglio
 6 giugno
 
+1976
+1931
+1935
+1978
+1993
+1968
+1960
 1957
 1946
 1968
@@ -971,28 +1009,26 @@ Entrata in vigore
 1944
 1994
 1976
-1976
 1980
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
-Svizzera. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione
-internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso
-la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003
-Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito internet dell’Organizzazione internazionale del lavoro:
+http://www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 Dal 23 gen. 1976 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-S'applica senza modifica.
-Dal 18 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal 20
-dic. 1999.
-Il 24 nov. 2000 in seguito all'ammissione della Repubblica federale di Jugoslavia all'organizzazione internazionale di lavoro, il governo di Jugoslavia dichiara che rimane legato para
-le obbligazioni che erano già applicabili al suo territorio. 04.02.2003: La Repubblica federativa di Jugoslavia diventa Serbia e Montenegro.
-22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
+S’applica senza modifica.
+Dal 18 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
+22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica
+democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
 
 9
 
