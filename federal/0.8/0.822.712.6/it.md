@@ -4,8 +4,8 @@ sr: "0.822.712.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/467_501_487"
 title: "Convenzione n. 16 dell'11 novembre 1921 che stabilisce l'obbligo dell'esame medico per i fanciulli e i giovani impiegati a bordo"
 lang: "it"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20041103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20041103-it-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20100521/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20100521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Strumento di ratifica depositato dalla Svizzera il 21 aprile 1960
 Entrata in vigore per la Svizzera il 21 aprile 1960
 Emendata dalle Convenzioni n. 803 e n. 1164
 
-(Stato 12 aprile 2005)
+(Stato 21 maggio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -32,9 +32,7 @@ obbligatorio per i fanciulli e i giovani impiegati a bordo (questione elencata c
 ottavo punto nell’agenda della sessione) e
 avendo deciso che queste proposte prenderanno la forma di una convenzione internazionale,
 adotta la convenzione seguente che sarà denominata «Convenzione sull’esame
-medico dei giovani (lavoro marittimo), 1921,» e ratificata dai Membri
-dell’Organizzazione internazionale del lavoro conformemente alle disposizioni della
-Costituzione dell’Organizzazione internazionale del lavoro5:
+medico dei giovani (lavoro marittimo), 1921,» e ratificata dai Membri dell’Organizzazione internazionale del lavoro conformemente alle disposizioni della Costituzione dell’Organizzazione internazionale del lavoro5:
 Art. 1
 Per l’applicazione della presente convenzione, il termine «nave» comprende tutti i
 battelli, navi o bastimenti di qualsiasi genere, di proprietà pubblica o privata che
@@ -98,7 +96,7 @@ tardi entro il 1o gennaio 1924, e a prendere le misure necessarie per renderle e
 2
 
 Obbligo dell’esame medico per i fanciulli e i giovani impiegati
-a bordo - Convenzione
+a bordo. Conv.
 
 0.822.712.6
 
@@ -118,7 +116,6 @@ Conferenza generale, ogni qualvolta lo reputi necessario, un rapporto sull’app
 della conferenza la questione della sua revisione totale o parziale.
 Art. 12
 I testi francese e inglese della presente convenzione fanno ugualmente fede.
-
 (Seguono le firme)
 
 6
@@ -134,7 +131,7 @@ Nuovo testo giusta l’art. 1 della conv. n. 116 del 26 giu. 1961, approvato dal
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 3 novembre 2004
+Campo d'applicazione il 21 maggio 20108
 Stati partecipanti
 
 Ratifica
@@ -180,9 +177,6 @@ St. Pierre e Miquelon
 Territori Australi e Antartici
 Francesi
 Germania
-Ghana
-Giamaica
-Giappone
 
 3 giugno
 26 maggio
@@ -334,34 +328,28 @@ Giappone
 
 13 marzo
 11 giugno
-20 maggio
-26 dicembre
-7 giugno
 
 1990
 1929
-1957 S
-1962 S
-1924
 
 13 marzo
 11 giugno
-20 maggio
-26 dicembre
-7 giugno
 
 1990
 1929
-1957
-1962
-1924
+
+8
 
 4
 
 Entrata in vigore
 
+RU 1973 1641, 1975 2486, 1982 512, 1985 1771, 1991 85, 2005 1741, 2010 3169.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
 Obbligo dell’esame medico per i fanciulli e i giovani impiegati
-a bordo - Convenzione
+a bordo. Conv.
 
 Stati partecipanti
 
@@ -369,6 +357,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Ghana
+Giamaica
+Giappone
 Gibuti
 Grecia
 Grenada
@@ -387,6 +378,7 @@ Malaysia
 Malta
 Maurizio
 Messico
+Montenegro
 Myanmar
 Nicaragua
 Nigeria
@@ -408,11 +400,10 @@ Romania
 Russia
 Saint Lucia
 Saint Vincent e Grenadine
-Salomone, Isole
-Seicelle
-Serbia e Montenegro
-Sierra Leone
 
+20 maggio
+26 dicembre
+7 giugno
 3 agosto
 28 giugno
 9 luglio
@@ -431,6 +422,7 @@ Sierra Leone
 4 gennaio
 2 dicembre
 9 marzo
+3 giugno
 18 maggio
 12 aprile
 17 ottobre
@@ -452,15 +444,14 @@ Sierra Leone
 10 agosto
 14 maggio
 21 ottobre
-6 agosto
-6 febbraio
-24 novembre
-13 giugno
 
 0.822.712.6
 
 Entrata in vigore
 
+1957 S
+1962 S
+1924
 1978 S
 1930
 1979 S
@@ -479,6 +470,7 @@ Entrata in vigore
 1965 S
 1969 S
 1938
+2006 S
 1948 S
 1934
 1960 S
@@ -500,11 +492,10 @@ Entrata in vigore
 1956
 1980 S
 1998 S
-1985 S
-1978 S
-2000 S
-1961 S
 
+20 maggio
+26 dicembre
+7 giugno
 3 agosto
 28 giugno
 9 luglio
@@ -523,6 +514,7 @@ Entrata in vigore
 4 gennaio
 2 dicembre
 9 marzo
+3 giugno
 18 maggio
 12 aprile
 17 ottobre
@@ -544,11 +536,10 @@ Entrata in vigore
 10 agosto
 14 maggio
 31 maggio
-6 agosto
-6 febbraio
-1° aprile
-13 giugno
 
+1957
+1962
+1924
 1978
 1930
 1979
@@ -567,6 +558,7 @@ Entrata in vigore
 1965
 1969
 1938
+2006
 1948
 1934
 1960
@@ -588,10 +580,6 @@ Entrata in vigore
 1956
 1980
 1995
-1985
-1978
-1927
-1961
 5
 
 0.822.712.6
@@ -604,9 +592,13 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Salomone, Isole
+Seicelle
+Serbia
+Sierra Leone
 Singapore
 Slovenia
-Somalia d
+Somaliad
 Spagna
 Sri Lanka
 Svezia
@@ -620,6 +612,10 @@ Ungheria
 Uruguay
 Yemen
 
+6 agosto
+6 febbraio
+24 novembre
+13 giugno
 25 ottobre
 29 maggio
 18 novembre
@@ -636,8 +632,20 @@ Yemen
 6 giugno
 14 aprile
 
+a
+
+b
+c
+d
+
+6
+
 Entrata in vigore
 
+1985 S
+1978 S
+2000 S
+1961 S
 1965 S
 1992 S
 1960 S
@@ -654,6 +662,10 @@ Entrata in vigore
 1933
 1969 S
 
+6 agosto
+6 febbraio
+1° aprile
+13 giugno
 25 ottobre
 29 maggio
 18 novembre
@@ -670,6 +682,10 @@ Entrata in vigore
 6 giugno
 30 novembre
 
+1985
+1978
+1927
+1961
 1965
 1992
 1960
@@ -686,18 +702,13 @@ Entrata in vigore
 1933
 1967
 
-Riserve e dichiarazioni vedi qui appresso
 Dal 15 giu. 1974 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-b Applicabile senza modifiche.
-c In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1997, la Conv. è
+Applicabile senza modifiche.
+In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1997, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-d Gli obblighi derivanti dalla conv. n. 16, applicabili all'ex territorio sotto tutela, sono stati
-estesi all'insieme del territorio nazionale della Somalia.
-*
-a
-
-6
+Gli obblighi derivanti dalla Conv. n. 16, applicabili all’ex territorio sotto tutela, sono stati
+estesi all’insieme del territorio nazionale della Somalia.
