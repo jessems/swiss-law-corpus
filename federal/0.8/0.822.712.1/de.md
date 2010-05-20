@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Übereinkommen Nr. 11 vom 12. November 1921 über das Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer"
 lang: "de"
-version: "2004-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20040827/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20040827-de-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1940
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 19. April 2005)
+(Stand am 21. Mai 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom Verwaltungsrate des Internationalen Arbeitsamtes in Genf einberufen wurde und am
 25. Oktober 1921 zu ihrer dritten Tagung zusammengetreten ist,
@@ -39,10 +39,11 @@ ratifiziert, verpflichtet sich, allen in der Landwirtschaft beschäftigten Perso
 gleiche Vereinigungs- und Koalitionsrecht wie den gewerblichen Arbeitnehmern zu
 gewährleisten und jede gesetzliche oder sonstige Vorschrift aufzuheben, die dieses
 Recht für die landwirtschaftlichen Arbeitnehmer einschränkt.
-BS 14 35; BBl 1939 I 749
+AS 56 954; BS 14 35; BBl 1939 I 749
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist zusammen mit
-dem Internationalen Arbeitsamt festgelegt worden.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist
+zusammen mit dem Internationalen Arbeitsamt festgelegt worden.
 2
 Das Übereink. wurde von der dritten Allgemeinen Arbeitskonferenz angenommen und ist
 vom Vorsitzenden und vom Generalsekretär der Konferenz unterzeichnet. Die einzelnen
@@ -50,8 +51,9 @@ Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde
 Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen
 Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereink. nötig, um die
 Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des
-Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom 9. Okt.
-1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text berücksichtigt.
+Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom
+9. Okt. 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text
+berücksichtigt.
 3
 AS 56 953
 4
@@ -84,8 +86,8 @@ beim Internationalen Arbeitsamt eingetragen sind, teilt der Generaldirektor des
 Internationalen Arbeitsamtes dies sämtlichen Mitgliedern der Internationalen Arbeitsorganisation mit. Auch gibt er ihnen Kenntnis von der Eintragung der Ratifikationen, die ihm später von anderen Mitgliedern der Organisation mitgeteilt werden.
 Art. 5
 Vorbehaltlich der Bestimmungen des Art. 3 verpflichtet sich jedes Mitglied, das
-dieses Übereinkommen ratifiziert, die Bestimmungen des Art. 1 spätestens am 1.
-Januar 1924 in Geltung zu setzen und die zu ihrer Durchführung nötigen Massnahmen zu treffen.
+dieses Übereinkommen ratifiziert, die Bestimmungen des Art. 1 spätestens am
+1. Januar 1924 in Geltung zu setzen und die zu ihrer Durchführung nötigen Massnahmen zu treffen.
 Art. 6
 Jedes Mitglied der Internationalen Arbeitsorganisation das dieses Übereinkommen
 ratifiziert, verpflichtet sich, es in seinen Kolonien, Besitzungen und Protektoraten
@@ -123,14 +125,13 @@ genehmigt am 2. Okt. 1962, in Kraft getreten für die Schweiz am 5. Nov. 1962
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 27. August 2004
+Geltungsbereich am 21. Mai 20109
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -157,7 +158,7 @@ China
 Hongkonga
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Färöer
 Grönland
@@ -168,12 +169,6 @@ Ecuador
 Estland
 Fidschi
 Finnland
-Frankreich
-Französisch Polynesien
-Guadeloupe
-Martinique
-Neukaledonien
-Réunion
 
 3. Juli
 1954
@@ -236,15 +231,6 @@ Réunion
 1974 N
 19. Juni
 1923
-23. März
-1929
-8. Juli
-1958
-9. Dezember 1933
-9. Dezember 1933
-8. Juli
-1958
-9. Dezember 1933
 
 3. Juli
 1954
@@ -307,17 +293,14 @@ Réunion
 1974
 19. Juni
 1923
-23. März
-1929
-8. Juli
-1958
-9. Dezember 1933
-9. Dezember 1933
-8. Juli
-1958
-9. Dezember 1933
+
+9
 
 4
+
+AS 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 und 2010 3257.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
 
@@ -326,11 +309,16 @@ Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Frankreich
+Französisch Polynesien
+Guadeloupe
+Martinique
+Neukaledonien
+Réunion
 St. Pierre und Miquelon
 Gabun
 Ghana
@@ -369,13 +357,16 @@ Mauritius
 Mazedonien
 Mexiko
 Moldau
-Mosambik
-Myanmar
-Neuseeland
-Cook-Inseln
-Niue
-Nicaragua
 
+23. März
+1929
+8. Juli
+1958
+9. Dezember 1933
+9. Dezember 1933
+8. Juli
+1958
+9. Dezember 1933
 8. Juli
 1958
 14. Oktober
@@ -443,19 +434,16 @@ Nicaragua
 1937
 4. April
 2003
-6. Juni
-1977
-18. Mai
-1948 N
-29. März
-1938
-26. Oktober
-1951
-26. Oktober
-1951
-12. April
-1934
 
+23. März
+1929
+8. Juli
+1958
+9. Dezember 1933
+9. Dezember 1933
+8. Juli
+1958
+9. Dezember 1933
 8. Juli
 1958
 14. Oktober
@@ -524,18 +512,6 @@ Nicaragua
 1937
 4. April
 2003
-6. Juni
-1977
-1. April
-1937
-29. März
-1938
-26. Oktober
-1951
-26. Oktober
-1951
-12. April
-1934
 5
 
 0.822.712.1
@@ -545,9 +521,17 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Montenegro
+Mosambik
+Myanmar
+Neuseeland
+Cook-Inseln
+Niue
+Nicaragua
 Niederlande
 Aruba
 Niederländische Antillen
@@ -570,7 +554,7 @@ Sambia
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Singapur
 Slowakei
@@ -585,6 +569,175 @@ Syrien
 Tadschikistan
 Tansania
 Togo
+
+3. Juni
+2006
+6. Juni
+1977
+18. Mai
+1948 N
+29. März
+1938
+26. Oktober
+1951
+26. Oktober
+1951
+12. April
+1934
+20. August
+1926
+15. Dezember 1955
+15. Dezember 1955
+27. Februar
+1961 N
+16. Juni
+1961
+11. Juni
+1929
+12. Juni
+1924
+31. Oktober
+1947
+19. Juni
+1970
+1. Mai
+1976 N
+16. Mai
+1968
+8. November 1945
+21. Juni
+1924
+27. September 1977
+18. September 1962 N
+10. November 1930
+10. August
+1956
+6. August
+1985 N
+2. Dezember 1964 N
+27. November 1923
+23. Mai
+1940
+4. November 1960 N
+24. November 2000 N
+6. Februar
+1978 N
+25. Oktober
+1965 N
+1. Januar
+1993 N
+29. Mai
+1992 N
+29. August
+1932
+25. August
+1952
+14. Mai
+1980 N
+21. Oktober 1998 N
+15. Juni
+1976 N
+26. April
+1978 N
+30. Oktober
+1961 N
+26. November 1993 N
+22. Juni
+1964 N
+7. Juni
+1960 N
+
+3. Juni
+2006
+6. Juni
+1977
+1. April
+1937
+29. März
+1938
+26. Oktober
+1951
+26. Oktober
+1951
+12. April
+1934
+20. August
+1926
+15. Dezember 1955
+15. Dezember 1955
+27. Februar
+1961
+16. Juni
+1961
+11. Juni
+1929
+12. Juni
+1924
+31. Oktober
+1947
+19. Juni
+1970
+1. Mai
+1976
+16. Mai
+1968
+8. November 1945
+21. Juni
+1924
+27. September 1977
+18. September 1962
+10. November 1930
+10. August
+1956
+6. August
+1985
+2. Dezember 1964
+27. November 1923
+23. Mai
+1940
+4. November 1960
+24. November 2000
+6. Februar
+1978
+25. Oktober
+1965
+1. Januar
+1993
+29. Mai
+1992
+29. August
+1932
+25. August
+1952
+14. Mai
+1980
+21. Oktober
+1998
+15. Juni
+1976
+26. April
+1978
+30. Oktober
+1961
+26. November 1993
+22. Juni
+1964
+7. Juni
+1960
+
+6
+
+Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
+
+0.822.712.1
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Tschad
 Tschechische Republik
 Tunesien
@@ -592,157 +745,6 @@ Türkei
 Uganda
 Ukraine
 Uruguay
-
-20. August
-1926
-20. August
-1926
-15. Dezember 1955
-15. Dezember 1955
-15. Dezember 1955
-15. Dezember 1955
-27. Februar
-1961 N 27. Februar
-1961
-16. Juni
-1961
-16. Juni
-1961
-11. Juni
-1929
-11. Juni
-1929
-12. Juni
-1924
-12. Juni
-1924
-31. Oktober
-1947 N 31. Oktober
-1947
-19. Juni
-1970
-19. Juni
-1970
-1. Mai
-1976 N
-1. Mai
-1976
-16. Mai
-1968
-16. Mai
-1968
-8. November 1945
-8. November 1945
-21. Juni
-1924
-21. Juni
-1924
-27. September 1977
-27. September 1977
-18. September 1962 N 18. September 1962
-10. November 1930
-10. November 1930
-10. August
-1956
-10. August
-1956
-6. August
-1985 N
-6. August
-1985
-2. Dezember 1964 N
-2. Dezember 1964
-27. November 1923
-27. November 1923
-23. Mai
-1940
-23. Mai
-1940
-4. November 1960 N
-4. November 1960
-24. November 2000 N 24. November
-2000
-6. Februar
-1978 N
-6. Februar
-1978
-25. Oktober
-1965 N 25. Oktober
-1965
-1. Januar
-1993 N
-1. Januar
-1993
-29. Mai
-1992 N 29. Mai
-1992
-29. August
-1932
-29. August
-1932
-25. August
-1952
-25. August
-1952
-14. Mai
-1980 N 14. Mai
-1980
-21. Oktober 1998 N
-21. Oktober
-1998
-15. Juni
-1976 N 15. Juni
-1976
-26. April
-1978 N 26. April
-1978
-30. Oktober
-1961 N 30. Oktober
-1961
-26. November 1993 N 26. November 1993
-22. Juni
-1964 N 22. Juni
-1964
-7. Juni
-1960 N
-7. Juni
-1960
-10. November 1960 N 10. November 1960
-1. Januar
-1993 N
-1. Januar
-1993
-15. Mai
-1957
-15. Mai
-1957
-29. März
-1961
-29. März
-1961
-4. Juni
-1963 N
-4. Juni
-1963
-14. September 1956
-14. September 1956
-6. Juni
-1933
-6. Juni
-1933
-
-6
-
-In-Kraft-Treten
-
-Vereinigungs- und Koalitionsrecht der landwirtschaftlichen Arbeitnehmer
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung
-(N)
-
 Venezuela
 Vereinigtes Königreich
 Bermudas
@@ -754,36 +756,50 @@ St. Helena
 Zentralafrikanische Republik
 Zypern
 
-20. November
+10. November 1960 N
+1. Januar
+1993 N
+15. Mai
+1957
+29. März
+1961
+4. Juni
+1963 N
+14. September 1956
+6. Juni
+1933
+20. November 1944
 6. August
-4. Juni
-5. Oktober
-4. Juni
-4. Juni
-4. Juni
-5. Oktober
-27. Oktober
-8. Oktober
-
-a
-
-b
-
-0.822.712.1
-
-In-Kraft-Treten
-
-1944
 1923
+4. Juni
 1962
+5. Oktober
 1962
+4. Juni
 1962
+4. Juni
 1962
+4. Juni
 1962
+5. Oktober
 1962
+27. Oktober
 1960 N
+8. Oktober
 1965
 
+10. November 1960
+1. Januar
+1993
+15. Mai
+1957
+29. März
+1961
+4. Juni
+1963
+14. September 1956
+6. Juni
+1933
 20. November 1944
 6. August
 1923
@@ -803,6 +819,10 @@ In-Kraft-Treten
 1960
 8. Oktober
 1965
+
+a
+
+b
 
 Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das
 Übereink. seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong

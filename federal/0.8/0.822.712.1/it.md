@@ -4,8 +4,8 @@ sr: "0.822.712.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/954_999_1257"
 title: "Convenzione n. 11 del 12 novembre 1921 concernente il diritto d'associazione e di coalizione dei lavoratori agricoli"
 lang: "it"
-version: "2004-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20040827/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20040827-it-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/954_999_1257/20100521/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-954_999_1257-20100521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940
 Entrata in vigore per la Svizzera il 23 maggio 1940
 Emendata dalle Convenzioni n. 804 e 1165
 
-(Stato 19 aprile 2005)
+(Stato 21 maggio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -37,7 +37,7 @@ dell’Organizzazione internazionale del Lavoro6:
 Art. 1
 Ciascun membro dell’Organizzazione internazionale del Lavoro che ratifica la
 presente Convenzione s’impegna ad assicurare a tutte le persone occupate nell’agricoltura gli stessi diritti d’associazione e di coalizione dei lavoratori dell’industria, e
-RU 56 1257 e CS 14 36
+RU 56 1257 e CS 14 36; FF 1939 I 749 ediz. ted. e 1939 I 761 ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -82,8 +82,7 @@ dal Direttore generale.
 data in cui la sua ratificazione sarà stata registrata all’Ufficio internazionale del
 Lavoro.
 Art. 4
-Non appena le ratificazioni di almeno due membri dell’Organizzazione internazionale del Lavoro siano state registrate all’Ufficio internazionale del Lavoro, il Direttore
-generale dell’Ufficio internazionale del Lavoro lo comunicherà a tutti gli Stati
+Non appena le ratificazioni di almeno due membri dell’Organizzazione internazionale del Lavoro siano state registrate all’Ufficio internazionale del Lavoro, il Direttore generale dell’Ufficio internazionale del Lavoro lo comunicherà a tutti gli Stati
 membri dell’Organizzazione internazionale del Lavoro. Egli notificherà parimente la
 registrazione delle ratificazioni che gli saranno ulteriormente comunicate da tutti gli
 altri membri dell’Organizzazione.
@@ -99,7 +98,8 @@ Ciascun membro che abbia ratificato la presente Convenzione può disdirla allo
 spirare di un periodo di dieci anni dopo la data dell’entrata in vigore iniziale della
 Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio inter2
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli Convenzione
+Diritto d’associazione e di coalizione dei lavoratori agricoli –
+Convenzione
 
 0.822.712.1
 
@@ -123,7 +123,7 @@ Nuovo testo giusta l’art. 1 della conv. n. 116 del 26 giu. 1961, approvato dal
 
 Tutela dei lavoratori
 
-Campo d'applicazione il 27 agosto 2004
+Campo d’applicazione il 21 maggio 20108
 Stati partecipanti
 
 Ratifica
@@ -163,15 +163,12 @@ Congo (Kinshasa)
 Costa Rica
 Croazia
 Cuba
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
 Groenlandia
 Isole Faeröer
 Dominica
 Ecuador
-Egitto
-Estonia
-Etiopia
 
 3 giugno
 19 ottobre
@@ -281,9 +278,6 @@ Etiopia
 28 settembre
 28 febbraio
 10 marzo
-3 luglio
-8 settembre
-4 giugno
 
 1997
 1999
@@ -301,9 +295,6 @@ Etiopia
 1960
 1983 S
 1969
-1954
-1922
-1963
 
 1° luglio
 20 dicembre
@@ -321,9 +312,6 @@ Etiopia
 28 settembre
 28 febbraio
 10 marzo
-3 luglio
-8 settembre
-4 giugno
 
 1997
 1999
@@ -341,15 +329,19 @@ Etiopia
 1960
 1983
 1969
-1954
-1922
-1963
+
+8
 
 4
 
 Entrata in vigore
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli Convenzione
+RU 1973 1634, 1975 2484, 1982 305, 1985 285, 1987 1414, 2005 1765 e 2010 3257.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+Diritto d’associazione e di coalizione dei lavoratori agricoli –
+Convenzione
 
 0.822.712.1
 
@@ -361,6 +353,9 @@ successione (S)
 
 Entrata in vigore
 
+Egitto
+Estonia
+Etiopia
 Figi
 Finlandia
 Francia
@@ -401,10 +396,12 @@ Marocco
 Mauritania
 Maurizio
 Messico
-Moldova
-Mozambico
-Myanmar
 
+3 luglio
+1954
+8 settembre 1922
+4 giugno
+1963
 19 aprile
 1974 S
 19 giugno
@@ -475,13 +472,10 @@ Myanmar
 2 dicembre 1969 S
 20 maggio
 1937
-4 aprile
-2003
-6 giugno
-1977
-11 maggio
-1923
 
+3 luglio
+8 settembre
+4 giugno
 19 aprile
 19 giugno
 23 marzo
@@ -522,10 +516,10 @@ Myanmar
 20 giugno
 2 dicembre
 20 maggio
-4 aprile
-6 giugno
-11 maggio
 
+1954
+1922
+1963
 1974
 1923
 1929
@@ -566,9 +560,6 @@ Myanmar
 1961
 1969
 1937
-2003
-1977
-1924
 5
 
 0.822.712.1
@@ -581,6 +572,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Moldova
+Montenegro
+Mozambico
+Myanmar
 Nicaragua
 Niger
 Nigeria
@@ -604,7 +599,7 @@ Gibilterra
 Isole Falkland
 Isole Vergini britanniche
 Montserrat
-Sant'Elena
+Sant’Elena
 Rep. Centrafricana
 Repubblica Ceca
 Romania
@@ -615,17 +610,17 @@ Saint Vincent e Grenadine
 Salomone, Isole
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
 Siria
 Slovacchia
 Slovenia
 Spagna
-Sri Lanka
-Suriname
-Svezia
-Svizzera
 
+4 aprile
+3 giugno
+6 giugno
+11 maggio
 12 aprile
 27 febbraio
 16 giugno
@@ -666,15 +661,15 @@ Svizzera
 1° gennaio
 29 maggio
 29 agosto
-25 agosto
-15 giugno
-27 novembre
-23 maggio
 
 6
 
 Entrata in vigore
 
+2003
+2006
+1977
+1923
 1934
 1961 S
 1961
@@ -715,11 +710,11 @@ Entrata in vigore
 1993 S
 1992 S
 1932
-1952
-1976 S
-1923
-1940
 
+4 aprile
+3 giugno
+6 giugno
+11 maggio
 12 aprile
 27 febbraio
 16 giugno
@@ -760,11 +755,11 @@ Entrata in vigore
 1° gennaio
 29 maggio
 29 agosto
-25 agosto
-15 giugno
-27 novembre
-23 maggio
 
+2003
+2006
+1977
+1924
 1934
 1961
 1961
@@ -805,14 +800,9 @@ Entrata in vigore
 1993
 1992
 1932
-1952
-1976
-1923
-1940
 
-Diritto d’associazione e di coalizione dei lavoratori agricoli Convenzione
-
-0.822.712.1
+Diritto d’associazione e di coalizione dei lavoratori agricoli –
+Convenzione
 
 Stati partecipanti
 
@@ -820,8 +810,10 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Sri Lanka
+Suriname
+Svezia
+Svizzera
 Swaziland
 Tagikistan
 Tanzania
@@ -834,24 +826,10 @@ Uruguay
 Venezuela
 Zambia
 
-26 aprile
-1978 S
-26 novembre 1993 S
-19 novembre 1962 S
-7 giugno
-1960 S
-15 maggio
-1957
-29 marzo
-1961
-14 settembre 1956
-4 giugno
-1963 S
-6 giugno
-1933
-20 novembre 1944
-2 dicembre 1964 S
-
+25 agosto
+15 giugno
+27 novembre
+23 maggio
 26 aprile
 26 novembre
 19 novembre
@@ -867,6 +845,46 @@ Zambia
 a
 b
 
+0.822.712.1
+
+Entrata in vigore
+
+1952
+1976 S
+1923
+1940
+1978 S
+1993 S
+1962 S
+1960 S
+1957
+1961
+1956
+1963 S
+1933
+1944
+1964 S
+
+25 agosto
+15 giugno
+27 novembre
+23 maggio
+26 aprile
+26 novembre
+19 novembre
+7 giugno
+15 maggio
+29 marzo
+14 settembre
+4 giugno
+6 giugno
+20 novembre
+2 dicembre
+
+1952
+1976
+1923
+1940
 1978
 1993
 1962
