@@ -1,41 +1,36 @@
 ---
 jurisdiction: "OW"
 number: "510.21"
-title: "Kantonsratsbeschluss über den Beitritt zum Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz"
+title: "Kantonsratsbeschluss über den Beitritt zum Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz) --> 510.2"
 lang: "de"
-version: "1979-03-01"
-source: "https://www.lexfind.ch/tolv/67197/de"
+version: "2010-05-21"
+source: "https://www.lexfind.ch/tolv/67198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13091"
 format: "pdf"
 ---
 
 510.21
 Kantonsratsbeschluss
-über den Beitritt zum Konkordat über die
-polizeiliche Zusammenarbeit in der Zentralschweiz
-vom 1. März 19791
-
+über den Beitritt zum Konkordat über die Grundlagen
+der Polizei-Zusammenarbeit in der Zentralschweiz
+(Polizeikonkordat Zentralschweiz)
+vom 21. Mai 2010 1
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 70 Ziffer 13 der Kantonsverfassung vom 19. Mai 19682,
+gestützt auf Artikel 70 Ziffer 13 der Kantonsverfassung vom 19. Mai 1968 2,
 beschliesst:
-1. Der Kanton Obwalden tritt dem Konkordat über die polizeiliche
-Zusammenarbeit in der Zentralschweiz vom 25. August 19783 bei.
+1. Der Kanton Obwalden tritt dem Konkordat über die Grundlagen der PolizeiZusammenarbeit in der Zentralschweiz vom 6. November 2009 3 bei.
 2. Der Regierungsrat wird ermächtigt:
-a. zuhanden der Regierungen der Zentralschweizer Kantone die
-verbindliche Beitrittserklärung abzugeben;
-b. allfälligen Teiländerungen des Konkordates, ausgenommen einer
-Zweckänderung (Art. 2 des Konkordates), von sich aus zuzustimmen;
-c. die Zugehörigkeit zum Konkordat zu kündigen, wenn geänderte
-Verhältnisse einen Austritt aus der Vereinbarung als angezeigt
-erscheinen lassen.
-3. Über die Fortsetzung des Konkordates im Falle des Austritts eines
-Konkordatskantons (Art. 11 Abs. 2 des Konkordates) entscheidet der
-Kantonsrat.
+a. Vereinbarungsänderungen im Rahmen seiner verfassungsmässigen
+Finanzbefugnisse in untergeordneten Fragen sowie in Bezug auf
+Zuständigkeiten und Verfahren zuzustimmen;
+b. die Vereinbarung gegebenenfalls zu kündigen.
+3. Der Regierungsrat wird mit dem Vollzug beauftragt. Dieser Beschluss
+unterliegt dem fakultativen Referendum.
 
 1
 2
 3
 
-LB XVII, 51
-LB XIII, 1
-LB XVII, 47
+ABl 2010, 1013
+GDB 101
+GDB 510.2
