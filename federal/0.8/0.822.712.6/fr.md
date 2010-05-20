@@ -4,8 +4,8 @@ sr: "0.822.712.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/467_501_487"
 title: "Convention n<sup>o</sup> 16 du 11 novembre 1921 concernant l'examen médical obligatoire des enfants et des jeunes gens employés à bord des bateaux"
 lang: "fr"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20041103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20041103-fr-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20100521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20100521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 21 avril 1960
 Entrée en vigueur pour la Suisse le 21 avril 1960
 Amendée par la Convention no 1163
 
-(Etat le 12 avril 2005)
+(Etat le 21 mai 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -42,8 +42,9 @@ tous les bateaux, navires ou bâtiments quels qu’ils soient, de propriété pu
 privée, effectuant une navigation maritime, à l’exclusion des navires de guerre.
 Art. 2
 A l’exception des navires sur lesquels ne sont occupés que les membres d’une même
-famille, les enfants et jeunes gens de moins de dix-huit ans ne pourront être employés à bord que sur présentation d’un certificat médical attestant leur aptitude à ce
-travail et signé par un médecin approuvé par l’autorité compétente.
+famille, les enfants et jeunes gens de moins de dix-huit ans ne pourront être
+employés à bord que sur présentation d’un certificat médical attestant leur aptitude à
+ce travail et signé par un médecin approuvé par l’autorité compétente.
 
 RO 1960 501; FF 1959 II 1101
 1
@@ -70,7 +71,7 @@ au cours d’un voyage, il sera prorogé jusqu’à la fin du voyage.
 Art. 4
 Dans les cas d’urgence, l’autorité compétente pourra admettre un jeune homme âgé
 de moins de dix-huit ans à embarquer sans avoir été soumis aux examens prévus aux
-articles 2 et 3 de la présente convention, à la condition toutefois que cet examen soit
+art. 2 et 3 de la présente convention, à la condition toutefois que cet examen soit
 passé au premier port où le bâtiment toucherait ultérieurement.
 Art. 5
 Les ratifications officielles de la présente convention dans les conditions établies par
@@ -89,10 +90,8 @@ général du Bureau international du Travail notifiera ce fait à tous les Membr
 l’Organisation internationale du Travail. Il leur notifiera également l’enregistrement
 des ratifications qui lui seront ultérieurement communiquées par tous autres Membres de l’Organisation.
 Art. 8
-Sous réserve des dispositions de l’article 6, tout Membre qui ratifie la présente
-convention s’engage à appliquer les dispositions des articles 1, 2, 3 et 4, au plus tard
-le 1er janvier 1924 et à prendre telles mesures qui seront nécessaires pour rendre
-effectives ces dispositions.
+Sous réserve des dispositions de l’art. 6, tout Membre qui ratifie la présente convention s’engage à appliquer les dispositions des art. 1, 2, 3 et 4, au plus tard le
+1er janvier 1924 et à prendre telles mesures qui seront nécessaires pour rendre effectives ces dispositions.
 
 2
 
@@ -103,7 +102,9 @@ Examen médical obligatoire des enfants et des jeunes gens employés
 
 Art. 9
 Tout Membre de l’Organisation internationale du Travail qui ratifie la présente
-convention s’engage à l’appliquer à ses colonies, possessions et protectorats, conformément aux dispositions de l’article 35 de la Constitution de l’Organisation internationale du Travail5.
+convention s’engage à l’appliquer à ses colonies, possessions et protectorats,
+conformément aux dispositions de l’art. 35 de la Constitution de l’Organisation
+internationale du Travail5.
 Art. 10
 Tout Membre ayant ratifié la présente convention peut la dénoncer à l’expiration
 d’une période de dix années après la date de la mise en vigueur initiale de la convention par un acte communiqué au Directeur général du Bureau international du Travail et par lui enregistré. La dénonciation ne prendra effet qu’une année après avoir
@@ -128,7 +129,7 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.82
 
 Protection des travailleurs
 
-Champ d’application le 3 novembre 2004
+Champ d’application le 21 mai 20107
 Etats parties
 
 Ratification
@@ -138,7 +139,7 @@ succession (S)
 Albanie
 Allemagne
 Argentine
-Australie*
+Australie
 Azerbaïdjan
 Bangladesh
 Bélarus
@@ -173,9 +174,6 @@ Martinique
 Nouvelle-Calédonie
 Polynésie française
 Réunion
-Saint-Pierre-et-Miquelon
-Terres australes et antarctiques françaises
-Ghana
 
 3 juin
 11 juin
@@ -215,7 +213,12 @@ Ghana
 27 novembre
 27 novembre
 27 novembre
-27 novembre
+
+7
+
+4
+
+Entrée en vigueur
 
 1957
 1929
@@ -249,7 +252,6 @@ Ghana
 1922
 1925
 1928
-1974
 1974
 1974
 1974
@@ -295,7 +297,6 @@ Ghana
 27 novembre
 27 novembre
 27 novembre
-27 novembre
 
 1957
 1929
@@ -335,26 +336,15 @@ Ghana
 1974
 1974
 1974
-1974
 
-13 mars
-20 mai
-
-1990
-1957 S
-
-13 mars
-20 mai
-
-1990
-1957
-
-4
-
-Entrée en vigueur
+RO 1973 1641, 1975 2486, 1982 512, 1985 1771, 1991 85, 2005 1741, 2010 3169.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Examen médical obligatoire des enfants et des jeunes gens employés
 à bord des bateaux
+
+0.822.712.6
 
 Etats parties
 
@@ -362,96 +352,104 @@ Ratification
 Déclaration de
 succession (S)
 
-Grèce
-28 juin
-Grenade
-9 juillet
-Guatemala
-13 juin
-Guinée
-12 décembre
-Hongrie
-1er mars
-Inde
-20 novembre
-Iraq
-19 avril
-Irlande
-5 juillet
-Italie
-8 septembre
-Jamaïque
-26 décembre
-Japon
-7 juin
-Kenya
-9 février
-Kirghizistan
-31 mars
-Lettonie
-9 septembre
-Luxembourg
-16 avril
-Macédoine
-17 novembre
-Malaisie
-3 mars
-Malte
-4 janvier
-Maurice
-2 décembre
-Mexique
-9 mars
-Myanmar
-18 mai
-Nicaragua
-12 avril
-Nigéria
-17 octobre
-Norvège
-5 décembre
-Nouvelle-Zélande
-5 décembre
-Pakistan
-31 octobre
-Panama
-19 juin
-Pays-Bas
-9 mars
-Pologne
-21 juin
-Roumanie
-18 août
-Royaume-Uni
-8 mars
-Bermudes
-27 mars
-Gibraltar
-27 mars
-Guernesey
-27 mars
-Ile de Man
-27 mars
-Jersey
-27 mars
-Montserrat
-5 juillet
-Sainte-Hélène
-27 mars
-Russie
-10 août
-Sainte-Lucie
-14 mai
-Saint-Vincent-et-les Grenadines21 octobre
-Salomon, Iles
-6 août
-Serbie-et-Monténégro
-24 novembre
-
-0.822.712.6
-
 Entrée en vigueur
 
+Saint-Pierre-et-Miquelon
+Terres australes et antarctiques
+françaises
+Ghana
+Grèce
+Grenade
+Guatemala
+Guinée
+Hongrie
+Inde
+Iraq
+Irlande
+Italie
+Jamaïque
+Japon
+Kenya
+Kirghizistan
+Lettonie
+Luxembourg
+Macédoine
+Malaisie
+Malte
+Maurice
+Mexique
+Monténégro
+Myanmar
+Nicaragua
+Nigéria
+Norvège
+Nouvelle-Zélande
+Pakistan
+Panama
+Pays-Bas
+Pologne
+Roumanie
+Royaume-Uni
+Bermudes
+Gibraltar
+Guernesey
+Ile de Man
+Jersey
+Montserrat
+Sainte-Hélène
+
+27 novembre
+
+1974
+
+27 novembre
+
+1974
+
+13 mars
+20 mai
+28 juin
+9 juillet
+13 juin
+12 décembre
+1er mars
+20 novembre
+19 avril
+5 juillet
+8 septembre
+26 décembre
+7 juin
+9 février
+31 mars
+9 septembre
+16 avril
+17 novembre
+3 mars
+4 janvier
+2 décembre
+9 mars
+3 juin
+18 mai
+12 avril
+17 octobre
+5 décembre
+5 décembre
+31 octobre
+19 juin
+9 mars
+21 juin
+18 août
+8 mars
+27 mars
+27 mars
+27 mars
+27 mars
+27 mars
+5 juillet
+27 mars
+
+1990
+1957 S
 1930
 1979 S
 1989
@@ -472,6 +470,7 @@ Entrée en vigueur
 1965 S
 1969 S
 1938
+2006 S
 1948 S
 1934
 1960 S
@@ -490,12 +489,9 @@ Entrée en vigueur
 1950
 1962
 1950
-1956
-1980 S
-1998 S
-1985 S
-2000 S
 
+13 mars
+20 mai
 28 juin
 9 juillet
 13 juin
@@ -516,6 +512,7 @@ Entrée en vigueur
 4 janvier
 2 décembre
 9 mars
+3 juin
 18 mai
 12 avril
 17 octobre
@@ -534,12 +531,9 @@ Entrée en vigueur
 15 juin
 15 juin
 15 juin
-10 août
-14 mai
-31 mai
-6 août
-1er avril
 
+1990
+1957
 1930
 1979
 1989
@@ -560,6 +554,7 @@ Entrée en vigueur
 1965
 1969
 1938
+2006
 1948
 1934
 1960
@@ -578,11 +573,6 @@ Entrée en vigueur
 1974
 1974
 1974
-1956
-1980
-1995
-1985
-1927
 5
 
 0.822.712.6
@@ -595,6 +585,11 @@ Ratification
 Déclaration de
 succession (S)
 
+Russie
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Salomon, Iles
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -611,6 +606,11 @@ Ukraine
 Uruguay
 Yémen
 
+10 août
+14 mai
+21 octobre
+6 août
+24 novembre
 6 février
 13 juin
 25 octobre
@@ -638,6 +638,11 @@ d
 
 Entrée en vigueur
 
+1956
+1980 S
+1998 S
+1985 S
+2000 S
 1978 S
 1961 S
 1965 S
@@ -654,6 +659,11 @@ Entrée en vigueur
 1933
 1969 S
 
+10 août
+14 mai
+31 mai
+6 août
+1er avril
 6 février
 13 juin
 25 octobre
@@ -670,6 +680,11 @@ Entrée en vigueur
 6 juin
 30 novembre
 
+1956
+1980
+1995
+1985
+1927
 1978
 1961
 1965
@@ -695,4 +710,5 @@ Applicable sans modifications.
 En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1997, la
 conv. est applicable à la Région administrative spéciale (RAS) de Macao à partir du
 20 déc. 1999.
-Les obligations découlant de la convention n° 16, qui étaient applicables à l'ancien territoire sous tutelle, ont été étendues à l'ensemble du territoire national de la Somalie.
+Les obligations découlant de la convention no 16, qui étaient applicables à l’ancien
+territoire sous tutelle, ont été étendues à l’ensemble du territoire national de la Somalie.
