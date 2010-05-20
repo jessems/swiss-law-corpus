@@ -4,8 +4,8 @@ sr: "0.822.713.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/428_430_432"
 title: "Übereinkommen Nr. 26 vom 16. Juni 1928 über die Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen"
 lang: "de"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20060118/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20060118-de-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20100521/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20100521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 19474
 In Kraft getreten für die Schweiz am 7. Mai 1948
 Geändert durch die Übereinkommen Nr. 805 und 1166
 
-(Stand am 14. März 2006)
+(Stand am 21. Mai 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen wurde und am
 30. Mai 1928 zu ihrer elften Tagung zusammengetreten ist,
@@ -34,15 +34,16 @@ das als Übereinkommen über Verfahren zur Festsetzung von Mindestlöhnen von
 Arbeitsorganisation, nach den Bestimmungen der Verfassung der Internationalen
 Arbeitsorganisation7:
 
-BS 14 23; BBl 1928 II 1146, 1938 II 197
+AS 63 428; BS 14 23; BBl 1928 II 1146, 1938 II 197
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist zusammen mit
-dem Internationalen Arbeitsamt festgelegt worden.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist
+zusammen mit dem Internationalen Arbeitsamt festgelegt worden.
 2
 Das Übereink. wurde von der elften Allgemeinen Arbeitskonferenz angenommen und ist
 vom Vorsitzenden der Konferenz und vom Generaldirektor des Internationalen
 Arbeitsamtes unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der
-Hinterlegung ihrer Ratifkationsurkunde (Art. 7).
+Hinterlegung ihrer Ratifikationsurkunde (Art. 7).
 Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen
 Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereink. nötig, um die
 Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom 9. Okt. 1946
@@ -143,10 +144,8 @@ zweier Mitglieder der Internationalen Arbeitsorganisation beim Generaldirektor
 eingetragen worden sind.
 3. In der Folge tritt dieses Übereinkommen für jedes Mitglied zwölf Monate nach
 dem Zeitpunkt in Kraft, an dem seine Ratifikation eingetragen worden ist.
-Art. 8
-Sobald die Ratifikation zweier Mitglieder der Internationalen Arbeitsorganisation
-beim Internationalen Arbeitsamt eingetragen sind, teilt der Generaldirektor des
-Internationalen Arbeitsamtes dies sämtlichen Mitgliedern der Internationalen Ar10
+
+10
 
 Siehe Art. 3 des BG vom 20. März 1981 über die Heimarbeit und Art. 2 der
 Heimarbeitsverordnung vom 20. Dez. 1982 (SR 822.311).
@@ -157,7 +156,10 @@ Heimarbeitsverordnung vom 20. Dez. 1982 (SR 822.311).
 
 Arbeitnehmerschutz
 
-beitsorganisation mit. Auch gibt er ihnen Kenntnis von der Eintragung der Ratifikationen, die ihm später von anderen Mitgliedern der Organisation mitgeteilt werden.
+Art. 8
+Sobald die Ratifikation zweier Mitglieder der Internationalen Arbeitsorganisation
+beim Internationalen Arbeitsamt eingetragen sind, teilt der Generaldirektor des
+Internationalen Arbeitsamtes dies sämtlichen Mitgliedern der Internationalen Arbeitsorganisation mit. Auch gibt er ihnen Kenntnis von der Eintragung der Ratifikationen, die ihm später von anderen Mitgliedern der Organisation mitgeteilt werden.
 Art. 9
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf
 von zehn Jahren, gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes
@@ -177,18 +179,18 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 4
 
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (AS 1962 1359).
 
 0.822.713.6
 
 Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen
 
-Geltungsbereich am 18. Januar 200612
+Geltungsbereich am 21. Mai 201012
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -196,6 +198,7 @@ Inkrafttreten
 Albanien
 Angola
 Argentinien
+Armenien
 Australien
 Bahamas
 Barbados
@@ -212,7 +215,7 @@ Chile
 China
 Macaua
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Deutschland
 Dominica
 Dominikanische Republik
@@ -230,7 +233,6 @@ Guatemala
 Guinea
 Guinea-Bissau
 Guyana
-Indien
 
 10. Mai
 1960
@@ -240,6 +242,8 @@ Indien
 1976 N
 14. März
 1950
+27. Januar
+2006
 9. März
 1931
 25. Mai
@@ -301,8 +305,6 @@ Indien
 1977
 8. Juni
 1966 N
-10. Januar
-1955
 
 10. Mai
 1961
@@ -312,6 +314,8 @@ Indien
 1976
 14. März
 1951
+27. Januar
+2007
 9. März
 1932
 25. Mai
@@ -372,13 +376,12 @@ Indien
 1977
 8. Juni
 1966
-10. Januar
-1956
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+AS 1973 1133 1648, 1975 2490, 1982 513, 1985 1772, 1987 1416, 2002 475, 2006 853
+und 2010 3261. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -389,11 +392,11 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Indien
 Irak
 Irland
 Italien
@@ -434,11 +437,12 @@ Paraguay
 Peru
 Portugal
 Ruanda
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
+Schweiz
 
+10. Januar
+1955
 26. November 1962
 3. Juni
 1930
@@ -508,14 +512,14 @@ Sambia
 1962
 10. November 1959
 18. September 1962 N
-14. Mai
-1980 N
-21. Oktober
-1998 N
 6. August
 1985 N
 2. Dezember 1964 N
+7. Mai
+1947
 
+10. Januar
+1956
 26. November 1963
 3. Juni
 1931
@@ -585,13 +589,11 @@ Sambia
 1963
 10. November 1960
 18. September 1962
-14. Mai
-1980
-31. Mai
-1995
 6. August
 1985
 2. Dezember 1964
+7. Mai
+1948
 
 6
 
@@ -602,12 +604,10 @@ Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Schweiz
 Senegal
 Seychellen
 Sierra Leone
@@ -615,6 +615,8 @@ Simbabwe
 Slowakei
 Spanien
 Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Swasiland
@@ -632,8 +634,6 @@ Venezuela
 Vietnam
 Zentralafrikanische Republik
 
-7. Mai
-1947
 4. November 1960 N
 6. Februar
 1978 N
@@ -646,6 +646,10 @@ Zentralafrikanische Republik
 1930
 9. Juni
 1971
+14. Mai
+1980 N
+21. Oktober
+1998 N
 28. Dezember 1932
 18. Juni
 1957
@@ -676,8 +680,6 @@ Zentralafrikanische Republik
 27. Oktober
 1960 N
 
-7. Mai
-1948
 4. November 1960
 6. Februar
 1978
@@ -690,6 +692,10 @@ Zentralafrikanische Republik
 1931
 9. Juni
 1972
+14. Mai
+1980
+31. Mai
+1995
 28. Dezember 1933
 18. Juni
 1958
