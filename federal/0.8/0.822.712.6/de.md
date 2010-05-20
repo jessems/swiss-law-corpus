@@ -4,8 +4,8 @@ sr: "0.822.712.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/467_501_487"
 title: "Übereinkommen Nr. 16 vom 11. November 1921 über die pflichtmässige ärztliche Untersuchung der in der Seeschifffahrt beschäftigten Kinder und Jugendlichen"
 lang: "de"
-version: "2004-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20041103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20041103-de-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/467_501_487/20100521/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-467_501_487-20100521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. April 1960
 In Kraft getreten für die Schweiz am 21. April 1960
 Geändert durch das Übereinkommen Nr. 1164
 
-(Stand am 12. April 2005)
+(Stand am 21. Mai 2010)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -39,13 +39,11 @@ wird, zwecks Ratifikation durch die Mitglieder der Internationalen Arbeitsorgani
 Art. 1
 Im Sinne dieses Übereinkommens umfasst der Ausdruck «Schiff» Schiffe und Boote
 aller Art, die in der Seeschifffahrt verwendet werden, gleichviel ob sie in öffentlichem oder privatem Eigentum stehen. Kriegsschiffe gehören nicht dazu.
-Art. 2
-Kinder und Jugendliche unter achtzehn Jahren dürfen an Bord von Schiffen nur dann
-beschäftigt werden, wenn sie über ihre Eignung zu solcher Arbeit ein ärztliches
-Zeugnis vorgelegt haben, das durch einen von der zuständigen Stelle anerkannten
+
 AS 1960 467; BBl 1959 II 1145
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 SR 0.822.719.0
 3
@@ -61,6 +59,10 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
+Art. 2
+Kinder und Jugendliche unter achtzehn Jahren dürfen an Bord von Schiffen nur dann
+beschäftigt werden, wenn sie über ihre Eignung zu solcher Arbeit ein ärztliches
+Zeugnis vorgelegt haben, das durch einen von der zuständigen Stelle anerkannten
 Arzt unterzeichnet ist. Dies gilt nicht für Schiffe, auf denen lediglich Mitglieder
 derselben Familie beschäftigt sind.
 Art. 3
@@ -81,11 +83,9 @@ Art. 6
 
 der Internationalen Arbeitsorganisation durch den Generaldirektor eingetragen
 worden sind.
-2 Es
+2 Es bindet nur diejenigen Mitglieder, deren Ratifikation beim Internationalen Ar-
 
-bindet nur diejenigen Mitglieder, deren Ratifikation beim Internationalen
-Arbeitsamt eingetragen ist.
-
+beitsamt eingetragen ist.
 3 In der Folge tritt dieses Übereinkommen für jedes andere Mitglied mit dem Tag in
 
 Kraft, an dem seine Ratifikation beim Internationalen Arbeitsamt eingetragen worden ist.
@@ -93,9 +93,6 @@ Art. 7
 Sobald die Ratifikationen zweier Mitglieder der Internationalen Arbeitsorganisation
 beim Internationalen Arbeitsamt eingetragen sind, teilt der Generaldirektor des
 Internationalen Arbeitsamtes dies sämtlichen Mitgliedern der Internationalen Arbeitsorganisation mit. Auch gibt er ihnen Kenntnis von der Eintragung der Ratifikationen, die ihm später von andern Mitgliedern der Organisation mitgeteilt werden.
-Art. 8
-vorbehaltlich der Bestimmungen des Artikels 6 verpflichtet sich jedes Mitglied, das
-dieses Übereinkommen ratifiziert, die Bestimmungen der Artikel 1, 2, 3 und 4
 
 2
 
@@ -104,6 +101,9 @@ beschäftigten Kinder und Jugendlichen
 
 0.822.712.6
 
+Art. 8
+vorbehaltlich der Bestimmungen des Artikels 6 verpflichtet sich jedes Mitglied, das
+dieses Übereinkommen ratifiziert, die Bestimmungen der Artikel 1, 2, 3 und 4
 spätestens am 1. Januar 1924 in Geltung zu setzen und die zu ihrer Durchführung
 nötigen Massnahmen zu treffen.
 Art. 9
@@ -126,7 +126,8 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 7
 
 SR 0.820.1
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 3
 
@@ -134,226 +135,194 @@ Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers g
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 3. November 2004
+Geltungsbereich am 21. Mai 20108
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
 Albanien
-3. Juni
 Argentinien
-26. Mai
 Aserbaidschan
-19. Mai
 Australien
-28. Juni
 Bangladesch
-22. Juni
 Belarus
-6. November
 Belgien
-19. Juli
 Belize
-15. Dezember
 Bosnien und Herzegowina
-2. Juni
 Brasilien
-8. Juni
 Bulgarien
-6. März
 Chile
-18. Oktober
 China
-2. Dezember
 Hongkonga b
-6. Juni
 Macauc
-13. Juli
 Costa Rica
-23. Juli
 Dänemark
-23. April
 Färöer
-23. April
 Grönland
-31. Mai
 Deutschland
-11. Juni
 Dominica
-28. Februar
 Dschibuti
-3. August
 Estland
-8. September
 Finnland
-10. Oktober
 Frankreich
-22. März
 Französisch Guyana
-27. November
 Französisch Polynesien
-27. November
-Französische Süd- und Antarktisgebiete
-13. März
+Französische Süd- und
+Antarktisgebiete
 Guadeloupe
-27. November
 Martinique
-27. November
 Neukaledonien
-27. November
 Réunion
-27. November
 St. Pierre und Miquelon
-27. November
 Ghana
-20. Mai
 Grenada
-9. Juli
 Griechenland
-28. Juni
 Guatemala
-13. Juni
 Guinea
-12. Dezember
-Indien
-20. November
-Irak
-19. April
-Irland
-5. Juli
+
+3. Juni
+1957
+26. Mai
+1936
+19. Mai
+1992 N
+28. Juni
+1935
+22. Juni
+1972 N
+6. November 1956
+19. Juli
+1926
+15. Dezember 1983 N
+2. Juni
+1993 N
+8. Juni
+1936
+6. März
+1925
+18. Oktober
+1935
+2. Dezember 1936
+6. Juni
+1997
+13. Juli
+1999
+23. Juli
+1991
+23. April
+1938
+23. April
+1938
+31. Mai
+1954
+11. Juni
+1929
+28. Februar
+1983 N
+3. August
+1978 N
+8. September 1922
+10. Oktober
+1925
+22. März
+1928
+27. November 1974
+27. November 1974
+
+3. Juni
+1957
+26. Mai
+1936
+19. Mai
+1992
+28. Juni
+1935
+22. Juni
+1972
+6. November 1956
+19. Juli
+1926
+15. Dezember 1983
+2. Juni
+1993
+8. Juni
+1936
+6. März
+1925
+18. Oktober
+1935
+2. Dezember 1936
+1. Juli
+1997
+20. Dezember 1999
+23. Juli
+1991
+23. April
+1938
+23. April
+1938
+31. Mai
+1954
+11. Juni
+1929
+28. Februar
+1983
+3. August
+1978
+8. September 1922
+10. Oktober
+1925
+22. März
+1928
+27. November 1974
+27. November 1974
+
+13. März
+1990
+27. November 1974
+27. November 1974
+27. November 1974
+27. November 1974
+27. November 1974
+20. Mai
+1957 N
+9. Juli
+1979 N
+28. Juni
+1930
+13. Juni
+1989
+12. Dezember 1966
+
+13. März
+1990
+27. November 1974
+27. November 1974
+27. November 1974
+27. November 1974
+27. November 1974
+20. Mai
+1957
+9. Juli
+1979
+28. Juni
+1930
+13. Juni
+1989
+12. Dezember 1966
+
+8
+
 4
 
-In-Kraft-Treten
+AS 1973 1641, 1975 2486, 1982 512, 1985 1771, 1991 85, 2005 1741 und 2010 3169.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
-1957
-1936
-1992 N
-1935
-1972 N
-1956
-1926
-1983 N
-1993 N
-1936
-1925
-1935
-1936
-1997
-1999
-1991
-1938
-1938
-1954
-1929
-1983 N
-1978 N
-1922
-1925
-1928
-1974
-1974
-
-3. Juni
-26. Mai
-19. Mai
-28. Juni
-22. Juni
-6. November
-19. Juli
-15. Dezember
-2. Juni
-8. Juni
-6. März
-18. Oktober
-2. Dezember
-1. Juli
-20. Dezember
-23. Juli
-23. April
-23. April
-31. Mai
-11. Juni
-28. Februar
-3. August
-8. September
-10. Oktober
-22. März
-27. November
-27. November
-
-1957
-1936
-1992
-1935
-1972
-1956
-1926
-1983
-1993
-1936
-1925
-1935
-1936
-1997
-1999
-1991
-1938
-1938
-1954
-1929
-1983
-1978
-1922
-1925
-1928
-1974
-1974
-
-1990
-1974
-1974
-1974
-1974
-1974
-1957 N
-1979 N
-1930
-1989
-1966
-1922
-1966
-1930
-
-13. März
-27. November
-27. November
-27. November
-27. November
-27. November
-20. Mai
-9. Juli
-28. Juni
-13. Juni
-12. Dezember
-20. November
-19. April
-5. Juli
-
-1990
-1974
-1974
-1974
-1974
-1974
-1957
-1979
-1930
-1989
-1966
-1922
-1966
-1930
+0.822.712.6
 
 Pflichtmässige ärztliche Untersuchung der in der Schifffahrt
 beschäftigten Kinder und Jugendlichen
@@ -363,232 +332,203 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Indien
+Irak
+Irland
 Italien
-8. September
 Jamaika
-26. Dezember
 Japan
-7. Juni
 Jemen
-14. April
 Kamerun
-3. September
 Kanada
-31. März
 Kenia
-9. Februar
 Kirgisistan
-31. März
 Kolumbien
-20. Juni
 Kroatien
-8. Oktober
 Kuba
-7. Juli
 Lettland
-9. September
 Luxemburg
-16. April
 Malaysia
-3. März
 Malta
-4. Januar
 Mauritius
-2. Dezember
 Mazedonien
-17. November
 Mexiko
-9. März
+Montenegro
 Myanmar
-18. Mai
 Neuseeland
-5. Dezember
 Nicaragua
-12. April
 Niederlande
-9. März
 Nigeria
-17. Oktober
 Norwegen
-5. Dezember
 Pakistan
-31. Oktober
 Panama
-19. Juni
 Polen
-21. Juni
 Rumänien
-18. August
 Russland
-10. August
 Salomoninseln
-6. August
 Schweden
-14. Juli
 Schweiz
-21. April
-Serbien und Montenegro
-24. November
+Serbien
 Seychellen
-6. Februar
 Sierra Leone
-13. Juni
 Singapur
-25. Oktober
 Slowenien
-29. Mai
 Somaliad
-18. November
 Spanien
-20. Juni
-Sri Lanka
-25. April
-St. Lucia
-14. Mai
-St. Vincent und die Grenadinen 21. Oktober
-Tadschikistan
-26. November
-Tansania
-22. Juni
 
-0.822.712.6
-
-In-Kraft-Treten
-
-1924
-1962 N
-1924
-1969 N
-1962 N
-1926
-1971
-1992 N
-1933
-1991 N
-1928
-1924
-1928
-1964 N
-1965 N
-1969 N
-1991 N
-1938
-1948 N
-1961
-1934
-1928
-1960 N
-1980
-1947 N
-1970
-1924
-1923
-1956
-1985 N
-1925
-1960
-2000 N
-1978 N
-1961 N
-1965 N
-1992 N
-1960 N
-1924
-1951
-1980 N
-1998 N
-1993 N
-1964 N
-
-8. September
-26. Dezember
+20. November 1922
+19. April
+1966
+5. Juli
+1930
+8. September 1924
+26. Dezember 1962 N
 7. Juni
-30. November
-3. September
-31. März
-9. Februar
-31. März
-20. Juni
-8. Oktober
-7. Juli
-9. September
-16. April
-3. März
-4. Januar
-2. Dezember
-17. November
-9. März
-18. Mai
-5. Dezember
-12. April
-9. März
-17. Oktober
-5. Dezember
-31. Oktober
-19. Juni
-21. Juni
-18. August
-10. August
-6. August
-14. Juli
-21. April
-1. April
-6. Februar
-13. Juni
-25. Oktober
-29. Mai
-18. November
-20. Juni
-25. April
-14. Mai
-31. Mai
-26. November
-10. Dezember
-
 1924
-1962
-1924
-1967
-1962
+14. April
+1969 N
+3. September 1962 N
+31. März
 1926
+9. Februar
 1971
-1992
+31. März
+1992 N
+20. Juni
 1933
-1991
+8. Oktober
+1991 N
+7. Juli
 1928
-1924
+9. September 1924
+16. April
 1928
-1964
-1965
-1969
-1991
+3. März
+1964 N
+4. Januar
+1965 N
+2. Dezember 1969 N
+17. November 1991 N
+9. März
 1938
-1948
-1961
+3. Juni
+2006 N
+18. Mai
+1948 N
+5. Dezember 1961
+12. April
 1934
+9. März
 1928
-1960
-1980
-1947
+17. Oktober
+1960 N
+5. Dezember 1980
+31. Oktober
+1947 N
+19. Juni
 1970
+21. Juni
 1924
+18. August
 1923
+10. August
 1956
-1985
+6. August
+1985 N
+14. Juli
 1925
+21. April
 1960
-1927
-1978
-1961
-1965
-1992
-1960
+24. November 2000 N
+6. Februar
+1978 N
+13. Juni
+1961 N
+25. Oktober
+1965 N
+29. Mai
+1992 N
+18. November 1960 N
+20. Juni
 1924
-1951
-1980
-1995
-1993
-1963
+
+20. November 1922
+19. April
+1966
+5. Juli
+1930
+8. September 1924
+26. Dezember 1962
+7. Juni
+1924
+30. November 1967
+3. September 1962
+31. März
+1926
+9. Februar
+1971
+31. März
+1992
+20. Juni
+1933
+8. Oktober
+1991
+7. Juli
+1928
+9. September 1924
+16. April
+1928
+3. März
+1964
+4. Januar
+1965
+2. Dezember 1969
+17. November 1991
+9. März
+1938
+3. Juni
+2006
+18. Mai
+1948
+5. Dezember 1961
+12. April
+1934
+9. März
+1928
+17. Oktober
+1960
+5. Dezember 1980
+31. Oktober
+1947
+19. Juni
+1970
+21. Juni
+1924
+18. August
+1923
+10. August
+1956
+6. August
+1985
+14. Juli
+1925
+21. April
+1960
+1. April
+1927
+6. Februar
+1978
+13. Juni
+1961
+25. Oktober
+1965
+29. Mai
+1992
+18. November 1960
+20. Juni
+1924
 5
 
 0.822.712.6
@@ -600,6 +540,13 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
+Tadschikistan
+Tansania
 Trinidad und Tobago
 Tunesien
 Ukraine
@@ -615,20 +562,76 @@ Montserrat
 St. Helena
 Zypern
 
+25. April
+1951
+14. Mai
+1980 N
+21. Oktober
+1998 N
+26. November 1993 N
+22. Juni
+1964 N
 24. Mai
+1963 N
 14. April
-14. September
+1970
+14. September 1956
 1. März
+1928
 6. Juni
+1933
 8. März
+1926
 27. März
+1950
 27. März
+1950
 27. März
+1950
 27. März
+1950
 27. März
+1950
 5. Juli
+1962
 27. März
-23. September
+1950
+23. September 1960 N
+
+25. April
+1951
+14. Mai
+1980
+31. Mai
+1995
+26. November 1993
+10. Dezember 1963
+24. Mai
+1963
+14. April
+1970
+14. September 1956
+1. März
+1928
+6. Juni
+1933
+8. März
+1926
+15. Juni
+1974
+15. Juni
+1974
+15. Juni
+1974
+15. Juni
+1974
+15. Juni
+1974
+15. Juni
+1974
+15. Juni
+1974
+16. September 1960
 
 a
 
@@ -637,53 +640,6 @@ c
 d
 
 6
-
-In-Kraft-Treten
-
-1963 N
-1970
-1956
-1928
-1933
-1926
-1950
-1950
-1950
-1950
-1950
-1962
-1950
-1960 N
-
-24. Mai
-14. April
-14. September
-1. März
-6. Juni
-8. März
-15. Juni
-15. Juni
-15. Juni
-15. Juni
-15. Juni
-15. Juni
-15. Juni
-16. September
-
-1963
-1970
-1956
-1928
-1933
-1926
-1974
-1974
-1974
-1974
-1974
-1974
-1974
-1960
 
 Vom 15. Juni 1974 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
@@ -694,4 +650,5 @@ Anwendbar ohne Änderungen.
 Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1997 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 Die aus dem Übereink. Nr. 16 sich ergebenden Verpflichtungen, die für das frühere
-Gebiet unter Schutzherrschaft galten, sind auf das gesamte Gebiet von Somalia ausgedehnt worden.
+Gebiet unter Schutzherrschaft galten, sind auf das gesamte Gebiet von Somalia
+ausgedehnt worden.
