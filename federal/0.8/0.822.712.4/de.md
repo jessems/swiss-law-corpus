@@ -4,8 +4,8 @@ sr: "0.822.712.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/51/30_30_30"
 title: "Übereinkommen Nr. 14 vom 17. November 1921 über den wöchentlichen Ruhetag in gewerblichen Betrieben"
 lang: "de"
-version: "2005-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20050128/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20050128-de-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20100521/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20100521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1935
 In Kraft getreten für die Schweiz am 16. Januar 1935
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 12. April 2005)
+(Stand am 21. Mai 2010)
 
-Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen wurde und am 25.
-Oktober 1921 zu ihrer dritten Tagung zusammengetreten ist,
+Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die vom
+Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen wurde und
+am 25. Oktober 1921 zu ihrer dritten Tagung zusammengetreten ist,
 hat beschlossen, verschiedene Anträge anzunehmen betreffend den wöchentlichen
 Ruhetag in gewerblichen Betrieben, eine Frage, die zum siebenten Gegenstand ihrer
 Tagesordnung gehört, und dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens erhalten sollen.
@@ -38,18 +39,21 @@ a)
 
 Bergwerke, Steinbrüche und andere Anlagen zur Gewinnung von Bodenschätzen;
 
-BS 14 3; BBl 1934 III 841
+AS 51 30; BS 14 3; BBl 1934 III 841
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist zusammen mit
-dem Internationalen Arbeitsamt festgelegt worden.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist
+zusammen mit dem Internationalen Arbeitsamt festgelegt worden.
 2
 Das Übereinkommen wurde von der dritten Allgemeinen Arbeitskonferenz angenommen
-und ist vom Vorsitzenden und vom Generalsekretär der Konferenz unterzeichnet. Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde
-(Art. 9).
+und ist vom Vorsitzenden und vom Generalsekretär der Konferenz unterzeichnet.
+Die einzelnen Staaten wurden erst verpflichtet mit der Hinterlegung ihrer Ratifikationsurkunde (Art. 9).
 Infolge Auflösung des Völkerbundes und Abänderung der Verfassung der Internationalen
-Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig, um
-die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom 9. Okt. 1946
-(SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text berücksichtigt.
+Arbeitsorganisation wurden gewisse Abänderungen an diesem Übereinkommen nötig,
+um die Durchführung der Kanzleiaufgaben, die ursprünglich dem Generalsekretär des
+Völkerbundes übertragen waren, sicherzustellen. Diese durch das Übereink. vom
+9. Okt. 1946 (SR 0.822.719.0) vorgenommenen Abänderungen sind im vorliegenden Text
+berücksichtigt.
 3
 AS 51 30
 4
@@ -86,8 +90,10 @@ Länder, die in dem Übereinkommen von Washington7 betreffend die Begrenzung
 der Arbeitszeit in gewerblichen Betrieben auf acht Stunden täglich und achtundvierzig Stunden wöchentlich vorgesehen sind, soweit diese Ausnahmen auf das vorliegende Übereinkommen anwendbar sind.
 3. In Ergänzung der vorstehenden Aufzählung kann jedes Mitglied erforderlichenfalls die Grenze zwischen Gewerbe einerseits, Handel und Landwirtschaft andererseits bestimmen.
 Art. 2
-1. Allen in öffentlichen oder privaten gewerblichen Betrieben oder deren Nebenbetrieben beschäftigten Personen ist unter Vorbehalt der in den nachstehenden Artikeln
-festgesetzten Ausnahmen innerhalb eines Zeitraumes von sieben Tagen eine Ruhezeit von mindestens vierundzwanzig aufeinander folgenden Stunden zu gewähren.
+1. Allen in öffentlichen oder privaten gewerblichen Betrieben oder deren Nebenbetrieben beschäftigten Personen ist unter Vorbehalt der in den nachstehenden
+Artikeln festgesetzten Ausnahmen innerhalb eines Zeitraumes von sieben Tagen
+eine Ruhezeit von mindestens vierundzwanzig aufeinander folgenden Stunden zu
+gewähren.
 2. Diese Ruhezeit ist soweit wie möglich dem ganzen Personal des Betriebes
 gleichzeitig zu gewähren.
 3. Sie ist derart festzusetzen, dass sie soweit wie möglich auf die durch Herkommen
@@ -174,22 +180,22 @@ Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann es nach Ablauf v
 durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes kündigen.
 Die Kündigung wird von diesem eingetragen. Ihre Wirkung tritt erst ein Jahr nach
 der Eintragung beim Internationalen Arbeitsamt ein.
-Art. 148
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Über-
-
-8
 
 4
-
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 Wöchentlicher Ruhetag in gewerblichen Betrieben
 
 0.822.712.4
 
-einkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Art. 148
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 15
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
+
+8
+
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
 
 5
 
@@ -197,11 +203,13 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 Arbeitnehmerschutz
 
-Geltungsbereich des Übereinkommens am 28. Januar 2005
+Geltungsbereich am 21. Mai 20109
 Vertragsstaaten
 
 Ratifikation
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -210,6 +218,7 @@ Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien
 Bahamas
@@ -227,7 +236,7 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China
+China*
 Hongkong* a
 Macaub c
 Costa Rica
@@ -238,194 +247,147 @@ Grönland
 Dominica
 Dschibuti
 Estland
-Finnland
-Frankreich
-Französisch Guyana
-Französisch Polynesien
-Guadeloupe
-Martinique
-Neukaledonien
-Réunion
 
 12. Juni
+1939
 10. Mai
+1960
 19. Oktober
+1962 N
 4. Juni
+1976 N
 2. Februar
+1983 N
 12. Juni
+1985
 26. Mai
+1936
+27. Januar
+2006
 19. Mai
+1992 N
 28. Januar
+1991
 25. Mai
+1976 N
 11. Juni
+1981
 22. Juni
+1972 N
 26. Februar
+1968
 19. Juli
+1926
 22. Juni
-12. Dezember
+1999
+12. Dezember 1960 N
 19. Juli
+1954
 2. Juni
+1993 N
 3. Februar
+1988
 25. April
+1957
 6. März
-21. November
+1925
+21. November 1960 N
 11. März
-15. September
+1963 N
+15. September 1925
 17. Mai
+1934
 6. Juni
-20. Dezember
-25. September
-21. November
+1997
+20. Dezember 1999
+25. September 1984
+21. November 1960 N
 30. August
+1935
 30. August
+1935
 31. Mai
+1954
 28. Februar
+1983 N
 3. August
-29. November
-19. Juni
-3. September
-14. Februar
-19. März
-14. Februar
-14. Februar
-19. März
-14. Februar
+1978 N
+29. November 1923
+
+12. Juni
+1939
+10. Mai
+1960
+19. Oktober
+1962
+4. Juni
+1976
+2. Februar
+1983
+12. Juni
+1985
+26. Mai
+1936
+27. Januar
+2006
+19. Mai
+1992
+28. Januar
+1991
+25. Mai
+1976
+11. Juni
+1981
+22. Juni
+1972
+26. Februar
+1968
+19. Juli
+1926
+22. Juni
+2000
+12. Dezember 1960
+19. Juli
+1954
+2. Juni
+1993
+3. Februar
+1988
+25. April
+1957
+6. März
+1925
+21. November 1960
+11. März
+1963
+15. September 1925
+17. Mai
+1934
+1. Juli
+1997
+20. Dezember 1999
+25. September 1984
+21. November 1960
+30. August
+1935
+30. August
+1935
+31. Mai
+1954
+28. Februar
+1983
+3. August
+1978
+29. November 1923
+
+9
 
 6
 
-In-Kraft-Treten
-
-1939
-1960
-1962 N
-1976 N
-1983 N
-1985
-1936
-1992 N
-1991
-1976 N
-1981
-1972 N
-1968
-1926
-1999
-1960 N
-1954
-1993 N
-1988
-1957
-1925
-1960 N
-1963 N
-1925
-1934
-1997
-1999
-1984
-1960 N
-1935
-1935
-1954
-1983 N
-1978 N
-1923
-1923
-1926
-1947
-1954
-1947
-1947
-1954
-1947
-
-12. Juni
-10. Mai
-19. Oktober
-4. Juni
-2. Februar
-12. Juni
-26. Mai
-19. Mai
-28. Januar
-25. Mai
-11. Juni
-22. Juni
-26. Februar
-19. Juli
-22. Juni
-12. Dezember
-19. Juli
-2. Juni
-3. Februar
-25. April
-6. März
-21. November
-11. März
-15. September
-17. Mai
-1. Juli
-20. Dezember
-25. September
-21. November
-30. August
-30. August
-31. Mai
-28. Februar
-3. August
-29. November
-19. Juni
-3. September
-14. Februar
-19. März
-14. Februar
-14. Februar
-19. März
-14. Februar
-
-1939
-1960
-1962
-1976
-1983
-1985
-1936
-1992
-1991
-1976
-1981
-1972
-1968
-1926
-2000
-1960
-1954
-1993
-1988
-1957
-1925
-1960
-1963
-1925
-1934
-1997
-1999
-1984
-1960
-1935
-1935
-1954
-1983
-1978
-1923
-1923
-1926
-1947
-1954
-1947
-1947
-1954
-1947
+Diese Veröffentlichung ergänzt die früheren in AS 1973 1638, 1975 2576, 1982 307,
+1984 280, 1985 286, 1986 1186, 1989 1261, 2005 1739 und 2010 3259.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 0.822.712.4
 
@@ -436,6 +398,16 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Finnland
+Frankreich
+Französisch Guyana
+Französisch Polynesien
+Guadeloupe
+Martinique
+Neukaledonien
+Réunion
 St. Pierre und Miquelon
 Gabun
 Ghana
@@ -470,203 +442,170 @@ Libyen
 Litauen
 Luxemburg
 Madagaskar
-Malaysia
+Malaysia-Sarawak
 Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
-Mazedonien
-Mexiko
-Mosambik
-Myanmar
-Neuseeland
 
+19. Juni
+1923
+3. September 1926
+14. Februar
+1947
 19. März
-14. Oktober
-19. Juni
-9. Juli
-11. Mai
-14. Juni
-21. Januar
-21. Februar
-25. Mai
-17. November
-11. Mai
-12. Mai
-10. Juni
-22. Juli
-26. Juni
-8. September
-29. Juli
-7. Juni
-21. März
-13. Januar
-31. März
-20. Juni
-23. Oktober
-10. November
-20. September
-8. Oktober
-20. Juli
-31. Oktober
-9. September
-26. Juli
-27. Mai
-19. Juni
-16. April
-1. November
-3. März
-22. September
-9. Juni
-20. September
-20. Juni
-2. Dezember
-17. November
-7. Januar
-6. Juni
-18. Mai
-29. März
-
-In-Kraft-Treten
-
 1954
+14. Februar
+1947
+14. Februar
+1947
+19. März
+1954
+14. Februar
+1947
+19. März
+1954
+14. Oktober
 1960 N
+19. Juni
 1973
+9. Juli
 1979 N
-1929
-1988
-1959 N
-1977 N
-1952
-1964
-1923
-1960
-1972
-1930
-1951
-1924
-1976
-1960 N
-1935
-1964 N
-1992 N
-1933
-1978 N
-1960 N
-1960 N
-1991 N
-1953
-1966 N
-1924
-1962
-1971
-1931
-1928
-1960 N
-1964 N
-1960 N
-1988
-1956
-1961 N
-1969
-1991 N
-1938
-1977
-1948 N
-1938
-
-19. März
-14. Oktober
-19. Juni
-9. Juli
 11. Mai
-14. Juni
-21. Januar
-21. Februar
-25. Mai
-17. November
-19. Juni
-12. Mai
-10. Juni
-22. Juli
-26. Juni
-8. September
-29. Juli
-7. Juni
-21. März
-13. Januar
-31. März
-20. Juni
-23. Oktober
-10. November
-20. September
-8. Oktober
-20. Juli
-31. Oktober
-9. September
-26. Juli
-27. Mai
-19. Juni
-16. April
-1. November
-
-1954
-1960
-1973
-1979
 1929
+14. Juni
 1988
-1959
-1977
+21. Januar
+1959 N
+21. Februar
+1977 N
+25. Mai
 1952
-1964
+17. November 1964
+11. Mai
 1923
+12. Mai
 1960
+10. Juni
 1972
+22. Juli
 1930
+26. Juni
 1951
-1924
+8. September 1924
+29. Juli
 1976
-1960
+7. Juni
+1960 N
+21. März
 1935
-1964
-1992
-1933
-1978
-1960
-1960
-1991
-1953
-1966
-1924
-1962
-1971
-1931
-1928
-1960
-
-22. September
-9. Juni
-20. September
+13. Januar
+1964 N
+31. März
+1992 N
 20. Juni
-2. Dezember
-17. November
-7. Januar
-6. Juni
-18. Mai
-29. März
+1933
+23. Oktober
+1978 N
+10. November 1960 N
+20. September 1960 N
+8. Oktober
+1991 N
+20. Juli
+1953
+31. Oktober
+1966 N
+9. September 1924
+26. Juli
+1962
+27. Mai
+1971
+19. Juni
+1931
+16. April
+1928
+1. November 1960 N
+3. März
+1964 N
+22. September 1960 N
 
+19. Juni
+1923
+3. September 1926
+14. Februar
+1947
+19. März
+1954
+14. Februar
+1947
+14. Februar
+1947
+19. März
+1954
+14. Februar
+1947
+19. März
+1954
+14. Oktober
 1960
+19. Juni
+1973
+9. Juli
+1979
+11. Mai
+1929
+14. Juni
 1988
-1956
-1961
-1969
-1991
-1938
+21. Januar
+1959
+21. Februar
 1977
-1948
-1938
+25. Mai
+1952
+17. November 1964
+19. Juni
+1923
+12. Mai
+1960
+10. Juni
+1972
+22. Juli
+1930
+26. Juni
+1951
+8. September 1924
+29. Juli
+1976
+7. Juni
+1960
+21. März
+1935
+13. Januar
+1964
+31. März
+1992
+20. Juni
+1933
+23. Oktober
+1978
+10. November 1960
+20. September 1960
+8. Oktober
+1991
+20. Juli
+1953
+31. Oktober
+1966
+9. September 1924
+26. Juli
+1962
+27. Mai
+1971
+19. Juni
+1931
+16. April
+1928
+1. November 1960
+3. März
+1964
+22. September 1960
 7
 
 0.822.712.4
@@ -678,6 +617,19 @@ Vertragsstaaten
 Ratifikation
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Malta
+Marokko
+Mauretanien
+Mauritius
+Mazedonien
+Mexiko
+Montenegro
+Mosambik
+Myanmar
+Nepal
+Neuseeland
 Cook-Inseln
 Niue
 Nicaragua
@@ -690,7 +642,7 @@ Pakistan
 Paraguay
 Peru
 Polen
-Portugal
+Portugal*
 Ruanda
 Rumänien
 Russland
@@ -699,7 +651,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegroe
+Serbien
 Simbabwe
 Slowakei
 Slowenien
@@ -711,6 +663,173 @@ Syrien
 Tadschikistan
 Thailand
 Togo
+
+9. Juni
+1988
+20. September 1956
+20. Juni
+1961 N
+2. Dezember 1969
+17. November 1991 N
+7. Januar
+1938
+3. Juni
+2006 N
+6. Juni
+1977
+18. Mai
+1948 N
+10. Dezember 1986
+29. März
+1938
+4. Dezember 1946
+4. Dezember 1946
+12. April
+1934
+14. Juli
+1965
+14. Juli
+1965
+14. Juli
+1965
+27. Februar
+1961 N
+7. Juli
+1937
+31. Oktober
+1947 N
+21. März
+1966
+8. November 1945
+21. Juni
+1924
+3. Juli
+1928
+18. September 1962 N
+18. August
+1923
+22. September 1967
+6. August
+1985 N
+15. Juni
+1978
+22. Dezember 1931
+16. Januar
+1935
+4. November 1960 N
+24. November 2000 N
+6. Juni
+1980 N
+1. Januar
+1993 N
+29. Mai
+1992 N
+20. Juni
+1924
+14. Mai
+1980 N
+15. Juni
+1976 N
+26. April
+1978 N
+30. Oktober
+1961 N
+26. November 1993 N
+5. April
+1968
+7. Juni
+1960 N
+
+9. Juni
+1988
+20. September 1956
+20. Juni
+1961
+2. Dezember 1969
+17. November 1991
+7. Januar
+1938
+3. Juni
+2006
+6. Juni
+1977
+18. Mai
+1948
+10. Dezember 1986
+29. März
+1938
+4. Dezember 1946
+4. Dezember 1946
+12. April
+1934
+14. Juli
+1965
+14. Juli
+1965
+14. Juli
+1965
+27. Februar
+1961
+7. Juli
+1937
+31. Oktober
+1947
+21. März
+1966
+8. November 1945
+21. Juni
+1924
+3. Juli
+1928
+18. September 1962
+18. August
+1923
+22. September 1967
+6. August
+1985
+15. Juni
+1978
+22. Dezember 1931
+16. Januar
+1935
+4. November 1960
+1. April
+1927
+6. Juni
+1980
+1. Januar
+1993
+29. Mai
+1992
+20. Juni
+1924
+14. Mai
+1980
+15. Juni
+1976
+26. April
+1978
+30. Oktober
+1961
+26. November 1993
+5. April
+1968
+7. Juni
+1960
+
+8
+
+0.822.712.4
+
+Wöchentlicher Ruhetag in gewerblichen Betrieben
+
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Tschad
 Tschechische Republik
 Tunesien
@@ -723,216 +842,61 @@ Vereinigtes Königreich
 Anguilla
 Britische Jungferninseln
 Falklandinseln
-
-4. Dezember
-4. Dezember
-12. April
-14. Juli
-14. Juli
-14. Juli
-27. Februar
-7. Juli
-31. Oktober
-21. März
-8. November
-21. Juni
-3. Juli
-18. September
-18. August
-22. September
-6. August
-15. Juni
-22. Dezember
-16. Januar
-4. November
-24. November
-6. Juni
-1. Januar
-29. Mai
-20. Juni
-14. Mai
-15. Juni
-26. April
-30. Oktober
-26. November
-5. April
-7. Juni
-10. November
-1. Januar
-15. Mai
-27. Dezember
-19. Juni
-8. Juni
-6. Juni
-20. November
-
-1946
-1946
-1934
-1965
-1965
-1965
-1961 N
-1937
-1947 N
-1966
-1945
-1924
-1928
-1962 N
-1923
-1967
-1985 N
-1978
-1931
-1935
-1960 N
-2000 N
-1980 N
-1993 N
-1992 N
-1924
-1980 N
-1976 N
-1978 N
-1961 N
-1993 N
-1968
-1960 N
-1960 N
-1993 N
-1957
-1946
-1968
-1956
-1933
-1944
-
-4. Dezember
-4. Dezember
-12. April
-14. Juli
-14. Juli
-14. Juli
-27. Februar
-7. Juli
-31. Oktober
-21. März
-8. November
-21. Juni
-3. Juli
-18. September
-18. August
-22. September
-6. August
-15. Juni
-22. Dezember
-16. Januar
-4. November
-1. April
-6. Juni
-1. Januar
-29. Mai
-20. Juni
-14. Mai
-15. Juni
-26. April
-30. Oktober
-26. November
-5. April
-7. Juni
-10. November
-1. Januar
-15. Mai
-27. Dezember
-19. Juni
-8. Juni
-6. Juni
-20. November
-
-1946
-1946
-1934
-1965
-1965
-1965
-1961
-1937
-1947
-1966
-1945
-1924
-1928
-1962
-1923
-1967
-1985
-1978
-1931
-1935
-1960
-1927
-1980
-1993
-1992
-1924
-1980
-1976
-1978
-1961
-1993
-1968
-1960
-1960
-1993
-1957
-1946
-1968
-1956
-1933
-1944
-
-27. März
-27. März
-27. März
-
-1950
-1950
-1950
-
-15. Juni
-15. Juni
-15. Juni
-
-1974
-1974
-1974
-
-8
-
-In-Kraft-Treten
-
-0.822.712.4
-
-Wöchentlicher Ruhetag in gewerblichen Betrieben
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung (N)
-
 Montserrat
-27. März
-St. Christoph und Nevis (St.
-Kitts und Nevis)
-27. März
+St. Kitts und Nevis
 St. Helena
-27. März
 St. Vincent
-27. März
 Vietnam
+Zentralafrikanische Republik
+
+10. November 1960 N
+1. Januar
+1993 N
+15. Mai
+1957
+27. Dezember 1946
+19. Juni
+1968
+8. Juni
+1956
+6. Juni
+1933
+20. November 1944
+
+10. November 1960
+1. Januar
+1993
+15. Mai
+1957
+27. Dezember 1946
+19. Juni
+1968
+8. Juni
+1956
+6. Juni
+1933
+20. November 1944
+
+27. März
+27. März
+27. März
+27. März
+27. März
+27. März
+27. März
 3. Oktober
-Zentralafrikanische Republik 27. Oktober
+27. Oktober
+
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+15. Juni
+3. Oktober
+27. Oktober
+
 *
 
 a
@@ -941,28 +905,21 @@ b
 c
 
 d
-e
-
-In-Kraft-Treten
 
 1950
-
-15. Juni
-
-1974
-
+1950
+1950
+1950
 1950
 1950
 1950
 1994
 1960 N
 
-15. Juni
-15. Juni
-15. Juni
-3. Oktober
-27. Oktober
-
+1974
+1974
+1974
+1974
 1974
 1974
 1974
@@ -970,25 +927,19 @@ In-Kraft-Treten
 1960
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 23. Januar 1976 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Das Übereinkommen ist ohne Änderung anwendbar.
 Vom 18. November 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf
-Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem
-20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 13. Juli 1999 ist das Übereinkommen
+seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der
 Demokratischen Volksrepublik Jemen zur Republik Jemen.
-Am 24. November 2000, infolge der Aufnahme der Bundesrepublik Jugoslawien in die
-Internationale Arbeitsorganisation, erklärt die Regierung Jugoslawiens, dass sie durch die
-Verpflichtungen des Übereinkommens gebunden bleibt, dessen Bestimmungen bisher auf
-ihrem Hoheitsgebiet anwendbar waren. 04.02.2003: Die Bundesrepublik Jugoslawien
-wird zu Serbien und Montenegro.
 
 9
 

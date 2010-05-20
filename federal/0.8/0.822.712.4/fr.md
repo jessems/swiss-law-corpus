@@ -4,8 +4,8 @@ sr: "0.822.712.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/51/30_30_30"
 title: "Convention n<sup>o</sup> 14 du 17 novembre 1921 concernant l'application du repos hebdomadaire dans les établissements industriels"
 lang: "fr"
-version: "2005-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20050128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20050128-fr-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/30_30_30/20100521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-30_30_30-20100521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Ratification déposée par la Suisse le 16 janvier 1935
 Entrée en vigueur pour la Suisse le 16 janvier 1935
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 12 avril 2005)
+(Etat le 21 mai 2010)
 
 La Conférence générale de l’Organisation internationale du Travail,
 Convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -37,9 +37,6 @@ du Travail, conformément aux dispositions de la Constitution de l’Organisatio
 internationale du Travail5:
 Art. 1
 1. Pour l’application de la présente convention, seront considérés comme «établissements industriels»:
-a.
-
-Les mines, carrières et industries extractives de toute nature;
 
 RO 51 30 et RS 14 3; FF 1934 III 885
 1
@@ -68,10 +65,15 @@ RS 0.820.1
 
 Protection des travailleurs
 
+a.
+
+Les mines, carrières et industries extractives de toute nature;
+
 b.
 
 Les industries dans lesquelles des produits sont manufacturés, modifiés, nettoyés, réparés, décorés, achevés, préparés pour la vente, ou dans lesquelles
-les matières subissent une transformation, y compris la construction des navires, les industries de démolition de matériel, ainsi que la production, la
+les matières subissent une transformation, y compris la construction des
+navires, les industries de démolition de matériel, ainsi que la production, la
 transformation et la transmission de la force motrice en général et de
 l’électricité;
 
@@ -106,7 +108,7 @@ chaque établissement.
 3. Il coïncidera, autant que possible, avec les jours consacrés par la tradition ou les
 usages du pays ou de la région.
 Art. 3
-Chaque membre pourra excepter de l’application des dispositions de l’article 2 les
+Chaque membre pourra excepter de l’application des dispositions de l’art. 2 les
 personnes occupées dans les établissements industriels dans lesquels sont seuls
 employés les membres d’une même famille.
 
@@ -122,20 +124,20 @@ Application du repos hebdomadaire dans les établissements industriels
 
 Art. 4
 1. Chaque membre peut autoriser des exceptions totales ou partielles (y compris des
-suspensions et des diminutions de repos) aux dispositions de l’article 2, en tenant
-compte spécialement de toutes considérations économiques et humanitaires appropriées et après consultation des associations qualifiées des employeurs et des ouvriers, là où il en existe.
+suspensions et des diminutions de repos) aux dispositions de l’art. 2, en tenant
+compte spécialement de toutes considérations économiques et humanitaires appropriées et après consultation des associations qualifiées des employeurs et des
+ouvriers, là où il en existe.
 2. Cette consultation ne sera pas nécessaire dans le cas d’exceptions qui auront été
 déjà accordées par application de la législation en vigueur.
 Art. 5
 Chaque membre devra autant que possible établir des dispositions prévoyant des
 périodes de repos en compensation des suspensions ou des diminutions accordées en
-vertu de l’article 4, sauf dans les cas où les accords ou les usages locaux auront déjà
+vertu de l’art. 4, sauf dans les cas où les accords ou les usages locaux auront déjà
 prévu de tels repos.
 Art. 6
 1. Chaque membre établira une liste des exceptions accordées conformément aux
-articles 3 et 4 de la présente convention et la communiquera au Bureau international
-du Travail. Chaque membre communiquera ensuite, tous les deux ans, toutes les
-modifications qu’il aura apportées à cette liste.
+art. 3 et 4 de la présente convention et la communiquera au Bureau international du
+Travail. Chaque membre communiquera ensuite, tous les deux ans, toutes les modifications qu’il aura apportées à cette liste.
 2. Le Bureau international du Travail présentera un rapport à ce sujet à la Conférence générale de l’Organisation internationale du Travail.
 Art. 7
 En vue de faciliter l’application des dispositions de la présente convention, chaque
@@ -178,11 +180,12 @@ l’Organisation internationale du Travail. Il leur notifiera également l’enr
 des ratifications qui lui seront ultérieurement communiquées par tous autres membres de l’organisation.
 Art. 11
 Tout membre qui ratifie la présente convention s’engage à appliquer les dispositions
-des articles 1, 2, 3, 4, 5, 6 et 7 au plus tard le 1er janvier 1924 et à prendre telles
-mesures qui seront nécessaires pour rendre effectives ces dispositions.
+des art. 1, 2, 3, 4, 5, 6 et 7 au plus tard le 1er janvier 1924 et à prendre telles mesures
+qui seront nécessaires pour rendre effectives ces dispositions.
 Art. 12
 Tout membre de l’Organisation internationale du Travail qui ratifie la présente
-convention s’engage à l’appliquer à ses colonies, possessions et protectorats, conformément aux dispositions de l’article 35 de la Constitution de l’Organisation
+convention s’engage à l’appliquer à ses colonies, possessions et protectorats,
+conformément aux dispositions de l’art. 35 de la Constitution de l’Organisation
 internationale du Travail.
 Art. 13
 Tout membre ayant ratifié la présente convention peut la dénoncer à l’expiration
@@ -207,7 +210,7 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 
 Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par
 l’Ass. féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962
-(RS 0.822.721.6).
+(RO 1962 1404).
 
 5
 
@@ -215,7 +218,7 @@ l’Ass. féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962
 
 Protection des travailleurs
 
-Champ d’application le 28 janvier 2005
+Champ d’application le 21 mai 20108
 Etats parties
 
 Ratification
@@ -228,6 +231,7 @@ Angola
 Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
+Arménie
 Azerbaïdjan
 Bahamas
 Bahreïn
@@ -254,16 +258,9 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
-Danemark
-Groenland
-Iles Féroé
-Djibouti
-Dominique
-Egypte
-Espagne
 
 12 juin
 19 octobre
@@ -271,6 +268,7 @@ Espagne
 2 février
 15 juin
 26 mai
+27 janvier
 19 mai
 25 mai
 11 juin
@@ -300,13 +298,8 @@ Espagne
 21 novembre
 8 octobre
 20 juillet
-30 août
-31 mai
-30 août
-3 août
-28 février
-10 mai
-20 juin
+
+8
 
 6
 
@@ -318,6 +311,7 @@ Entrée en vigueur
 1983 S
 1978
 1936
+2006
 1992 S
 1976 S
 1981
@@ -347,13 +341,6 @@ Entrée en vigueur
 1960 S
 1991 S
 1953
-1935
-1954
-1935
-1978 S
-1983 S
-1960
-1924
 
 12 juin
 19 octobre
@@ -361,6 +348,7 @@ Entrée en vigueur
 2 février
 15 juin
 26 mai
+27 janvier
 19 mai
 25 mai
 11 juin
@@ -390,13 +378,6 @@ Entrée en vigueur
 21 novembre
 8 octobre
 20 juillet
-30 août
-31 mai
-30 août
-3 août
-28 février
-10 mai
-20 juin
 
 1939
 1962
@@ -404,6 +385,7 @@ Entrée en vigueur
 1983
 1978
 1936
+2006
 1992
 1976
 1981
@@ -433,17 +415,13 @@ Entrée en vigueur
 1960
 1991
 1953
-1935
-1954
-1935
-1978
-1983
-1960
-1924
+
+RO 1973 1638, 1975 2576, 1982 307, 1984 280, 1985 286, 1986 1186, 1989 1261,
+2005 1739 et 2010 3259.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 Application du repos hebdomadaire dans les établissements industriels
-
-0.822.712.4
 
 Etats parties
 
@@ -451,8 +429,13 @@ Ratification
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Danemark
+Groenland
+Iles Féroé
+Djibouti
+Dominique
+Egypte
+Espagne
 Estonie
 Ethiopie
 Finlande
@@ -490,6 +473,202 @@ Libye
 Lituanie
 Luxembourg
 Macédoine
+
+30 août
+31 mai
+30 août
+3 août
+28 février
+10 mai
+20 juin
+29 novembre
+28 janvier
+19 juin
+3 septembre
+14 février
+14 février
+14 février
+19 mars
+19 mars
+14 février
+19 mars
+14 octobre
+19 juin
+11 mai
+9 juillet
+14 juin
+21 janvier
+12 juin
+21 février
+25 mai
+17 novembre
+8 juin
+11 mai
+10 juin
+12 mai
+22 juillet
+26 juin
+8 septembre
+13 janvier
+31 mars
+31 octobre
+9 septembre
+26 juillet
+27 mai
+19 juin
+16 avril
+17 novembre
+
+0.822.712.4
+
+Entrée en vigueur
+
+1935
+1954
+1935
+1978 S
+1983 S
+1960
+1924
+1923
+1991
+1923
+1926
+1947
+1947
+1947
+1954
+1954
+1947
+1954
+1960 S
+1973
+1929
+1979 S
+1988
+1959 S
+1985
+1977 S
+1952
+1964
+1956
+1923
+1972
+1960
+1930
+1951
+1924
+1964 S
+1992 S
+1966 S
+1924
+1962
+1971
+1931
+1928
+1991 S
+
+30 août
+31 mai
+30 août
+3 août
+28 février
+10 mai
+20 juin
+29 novembre
+28 janvier
+19 juin
+3 septembre
+14 février
+14 février
+14 février
+19 mars
+19 mars
+14 février
+19 mars
+14 octobre
+19 juin
+11 mai
+9 juillet
+14 juin
+21 janvier
+12 juin
+21 février
+25 mai
+17 novembre
+8 juin
+19 juin
+10 juin
+12 mai
+22 juillet
+26 juin
+8 septembre
+13 janvier
+31 mars
+31 octobre
+9 septembre
+26 juillet
+27 mai
+19 juin
+16 avril
+17 novembre
+
+1935
+1954
+1935
+1978
+1983
+1960
+1924
+1923
+1991
+1923
+1926
+1947
+1947
+1947
+1954
+1954
+1947
+1954
+1960
+1973
+1929
+1979
+1988
+1959
+1985
+1977
+1952
+1964
+1956
+1923
+1972
+1960
+1930
+1951
+1924
+1964
+1992
+1966
+1924
+1962
+1971
+1931
+1928
+1991
+7
+
+0.822.712.4
+
+Protection des travailleurs
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
 Madagascar
 Malaisie
 Mali
@@ -497,270 +676,86 @@ Malte
 Maroc
 Maurice
 Mauritanie
+Mexique
+Monténégro
+Mozambique
+Myanmar
+Népal
+Nicaragua
+Niger
+Norvège
+Nouvelle-Zélande
+Iles Cook
+Nioué
+Pakistan
+Paraguay
+Pays-Bas
+Antilles néerlandaises
+Aruba
+Pérou
+Pologne*
+Portugal
+République centrafricaine
+République tchèque
+Roumanie
+Royaume-Uni
+Anguilla
+Iles Falkland
+Iles Vierges britanniques
+Montserrat
+Saint-Kitts et Nevis
+Saint-Vincent
+Sainte-Hélène
+Russie
+Rwanda
+Sainte-Lucie
+Salomon, Iles
+Sénégal
+Serbie
+Slovaquie
 
-29 novembre 1923
-28 janvier
-1991
-19 juin
-1923
-3 septembre 1926
-14 février
-1947
-14 février
-1947
-14 février
-1947
-19 mars
-1954
-19 mars
-1954
-14 février
-1947
-19 mars
-1954
-14 octobre
-1960 S
-19 juin
-1973
-11 mai
-1929
-9 juillet
-1979 S
-14 juin
-1988
-21 janvier
-1959 S
-12 juin
-1985
-21 février
-1977 S
-25 mai
-1952
-17 novembre 1964
-8 juin
-1956
-11 mai
-1923
-10 juin
-1972
-12 mai
-1960
-22 juillet
-1930
-26 juin
-1951
-8 septembre 1924
-13 janvier
-1964 S
-31 mars
-1992 S
-31 octobre
-1966 S
-9 septembre 1924
-26 juillet
-1962
-27 mai
-1971
-19 juin
-1931
-16 avril
-1928
-17 novembre 1991 S
-1er novembre 1960 S
+1er novembre
 3 mars
-1964 S
-22 septembre 1960 S
-9 juin
-1988
-20 septembre 1956
-2 décembre 1969
-20 juin
-1961 S
-
-29 novembre 1923
-28 janvier
-1991
-19 juin
-1923
-3 septembre 1926
-14 février
-1947
-14 février
-1947
-14 février
-1947
-19 mars
-1954
-19 mars
-1954
-14 février
-1947
-19 mars
-1954
-14 octobre
-1960
-19 juin
-1973
-11 mai
-1929
-9 juillet
-1979
-14 juin
-1988
-21 janvier
-1959
-12 juin
-1985
-21 février
-1977
-25 mai
-1952
-17 novembre 1964
-8 juin
-1956
-19 juin
-1923
-10 juin
-1972
-12 mai
-1960
-22 juillet
-1930
-26 juin
-1951
-8 septembre 1924
-13 janvier
-1964
-31 mars
-1992
-31 octobre
-1966
-9 septembre 1924
-26 juillet
-1962
-27 mai
-1971
-19 juin
-1931
-16 avril
-1928
-17 novembre 1991
-1er novembre 1960
 22 septembre
 9 juin
 20 septembre
 2 décembre
 20 juin
+7 janvier
+3 juin
+6 juin
+18 mai
+10 décembre
+12 avril
+27 février
+7 juillet
+29 mars
+4 décembre
+4 décembre
+31 octobre
+21 mars
+14 juillet
+14 juillet
+14 juillet
+8 novembre
+21 juin
+3 juillet
+27 octobre
+1er janvier
+18 août
 
-1960
+1960 S
+1964 S
+1960 S
 1988
 1956
 1969
-1961
-7
-
-0.822.712.4
-
-Etats parties
-
-Protection des travailleurs
-
-Ratification
-Déclaration de
-succession (S)
-
-Mexique
-7 janvier
-Mozambique
-6 juin
-Myanmar
-18 mai
-Nicaragua
-12 avril
-Niger
-27 février
-Norvège
-7 juillet
-Nouvelle-Zélande
-29 mars
-Iles Cook
-4 décembre
-Nioué
-4 décembre
-Pakistan
-31 octobre
-Paraguay
-21 mars
-Pays-Bas
-14 juillet
-Antilles néerlandaises
-14 juillet
-Aruba
-14 juillet
-Pérou
-8 novembre
-Pologne
-21 juin
-République centrafricaine
-27 octobre
-République tchèque
-1er janvier
-Roumanie
-18 août
-Royaume-Uni
-Anguilla
-27 mars
-Iles Falkland
-27 mars
-Iles Vierges britanniques
-27 mars
-Montserrat
-27 mars
-Saint-Christophe-et-Nevis (Saint27 mars
-Kitts et Nevis)
-Saint-Vincent
-27 mars
-Sainte-Hélène
-27 mars
-Russie
-22 septembre
-Rwanda
-18 septembre
-Sainte-Lucie
-14 mai
-Salomon, Iles
-6 août
-Sénégal
-4 novembre
-Serbie-et-Monténégrod
-24 novembre
-Slovaquie
-1er janvier
-Slovénie
-29 mai
-Suède
-22 décembre
-Suisse
-16 janvier
-Suriname
-15 juin
-Swaziland
-26 avril
-Syrie
-30 octobre
-Tadjikistan
-26 novembre
-Tchad
-10 novembre
-Thaïlande
-5 avril
-8
-
-Entrée en vigueur
-
+1961 S
 1938
+2006 S
 1977
 1948 S
+1986
 1934
 1961 S
 1937
@@ -774,13 +769,25 @@ Entrée en vigueur
 1965
 1945
 1924
+1928
 1960 S
 1993 S
 1923
 
+1er novembre
+
+1960
+
+22 septembre
+9 juin
+20 septembre
+2 décembre
+20 juin
 7 janvier
+3 juin
 6 juin
 18 mai
+10 décembre
 12 avril
 27 février
 7 juillet
@@ -794,13 +801,21 @@ Entrée en vigueur
 14 juillet
 8 novembre
 21 juin
+3 juillet
 27 octobre
 1er janvier
 18 août
 
+1960
+1988
+1956
+1969
+1961
 1938
+2006
 1977
 1948
+1986
 1934
 1961
 1937
@@ -814,25 +829,30 @@ Entrée en vigueur
 1965
 1945
 1924
+1928
 1960
 1993
 1923
 
-1950
-1950
-1950
-1950
+27 mars
+27 mars
+27 mars
+27 mars
+27 mars
+27 mars
+27 mars
+22 septembre
+18 septembre
+14 mai
+6 août
+4 novembre
+24 novembre
+1er janvier
 
-15 juin
-15 juin
-15 juin
-15 juin
-
-1974
-1974
-1974
-1974
-
+1950
+1950
+1950
+1950
 1950
 1950
 1950
@@ -843,16 +863,11 @@ Entrée en vigueur
 1960 S
 2000 S
 1993 S
-1992 S
-1931
-1935
-1976 S
-1978 S
-1961 S
-1993 S
-1960 S
-1968
 
+15 juin
+15 juin
+15 juin
+15 juin
 15 juin
 15 juin
 15 juin
@@ -863,16 +878,11 @@ Entrée en vigueur
 4 novembre
 1er avril
 1er janvier
-29 mai
-22 décembre
-16 janvier
-15 juin
-26 avril
-30 octobre
-26 novembre
-10 novembre
-5 avril
 
+1974
+1974
+1974
+1974
 1974
 1974
 1974
@@ -883,15 +893,10 @@ Entrée en vigueur
 1960
 1927
 1993
-1992
-1931
-1935
-1976
-1978
-1961
-1993
-1960
-1968
+
+8
+
+Entrée en vigueur
 
 Application du repos hebdomadaire dans les établissements industriels
 
@@ -901,6 +906,15 @@ Ratification
 Déclaration de
 succession (S)
 
+Slovénie
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
+Tchad
+Thaïlande
 Togo
 Tunisie
 Turquie
@@ -908,9 +922,18 @@ Ukraine
 Uruguay
 Venezuela
 Vietnam
-Yémene
+Yémend
 Zimbabwe
 
+29 mai
+22 décembre
+16 janvier
+15 juin
+26 avril
+30 octobre
+26 novembre
+10 novembre
+5 avril
 7 juin
 15 mai
 27 décembre
@@ -930,12 +953,19 @@ b
 c
 d
 
-e
-
 0.822.712.4
 
 Entrée en vigueur
 
+1992 S
+1931
+1935
+1976 S
+1978 S
+1961 S
+1993 S
+1960 S
+1968
 1960 S
 1957
 1946
@@ -946,6 +976,15 @@ Entrée en vigueur
 1976
 1980 S
 
+29 mai
+22 décembre
+16 janvier
+15 juin
+26 avril
+30 octobre
+26 novembre
+10 novembre
+5 avril
 7 juin
 15 mai
 27 décembre
@@ -956,6 +995,15 @@ Entrée en vigueur
 29 juillet
 6 juin
 
+1992
+1931
+1935
+1976
+1978
+1961
+1993
+1960
+1968
 1960
 1957
 1946
@@ -982,11 +1030,6 @@ devenue une Région administrative spéciale (RAS) de la République populaire d
 En vertu de la déclaration chinoise du 13 juillet 1999, la conv. est également applicable à
 la RAS Macao à partir du 20 déc. 1999.
 Applicable sans modification.
-Le 24 nov. 2000 à la suite de l’admission de la République fédérale de Yougoslavie
-au sein de l’OIT, le gouvernement de la Yougoslavie déclare qu’il demeure lié par les
-obligations de la conv., dont les dispositions étaient auparavant applicables à son
-territoire. 4.2.2003: La République fédérative de Yougoslavie devient
-la Serbie et Monténégro.
 22.05.1990: Unification de la République Arabe du Yémen et la République
 démocratique populaire du Yémen en la République du Yémen.
 
