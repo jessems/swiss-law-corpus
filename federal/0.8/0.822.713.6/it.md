@@ -4,8 +4,8 @@ sr: "0.822.713.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/428_430_432"
 title: "Convenzione n. 26 del 16 giugno 1928 concernente l'introduzione di metodi per la fissazione dei salari minimi"
 lang: "it"
-version: "2006-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20060118/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20060118-it-pdf-a.pdf"
+version: "2010-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/428_430_432/20100521/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-428_430_432-20100521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Ratificazione depositata dalla Svizzera il 7 maggio 19474
 Entrata in vigore per la Svizzera il 7 maggio 1948
 Emendata dalle Convenzioni n. 805 e 1166
 
-(Stato 14 marzo 2006)
+(Stato 21 maggio 2010)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal consiglio d’amministrazione dell’Ufficio internazionale del
@@ -38,7 +38,8 @@ fissazione dei salari minimi, 1928, da sottoporre alla ratificazione dei membri
 dell’Organizzazione internazionale del Lavoro, conformemente alle disposizioni
 della Costituzione dell’Organizzazione internazionale del Lavoro:7
 
-CS 14 23; FF 1928 II 1146, 1938 II 197 ediz. ted. e 1928 II 1227, 1938 II 201 ediz. franc.
+RU 63 432 e CS 14 23; FF 1928 II 1146, 1938 II 197 ediz. ted. e 1928 II 1227, 1938 II 201
+ediz. franc.
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
@@ -51,13 +52,13 @@ In seguito allo scioglimento della Socièta delle Nazioni e all’emendamente de
 Costituzione dell’Organizzazione internazionale del Lavoro, sono divenute neccessarie
 alcune modificazioni alla presente Conv. allo scopo di garantire l’esercizio delle funzioni
 di cancelleria affidate in precedenza al Segretario generale della Società delle Nazioni.
-Nel presente testo si è tenuto conto il queste modificazioni, introdotte alla Conv. 9 ott.
-1946 (RS 0.822.719.0)
+Nel presente testo si è tenuto conto il queste modificazioni, introdotte alla Conv.
+9 ott. 1946 (RS 0.822.719.0)
 3
 RU 63 431
 4
 Conformemente al DF d’approvazione, il CF ha depositato lo strumento di ratificazione
-solo dopo l’entrata in vigore della LF 12 dic. 1940 sul lavoro a domicilio [CS 8 223].
+solo dopo l’entrata in vigore della LF 12 dic. 1940 sul lavoro a domicilio (CS 8 223).
 5
 RS 0.822.719.0
 6
@@ -73,9 +74,9 @@ Tutela dei lavoratori
 
 Art. 1
 1. Ciascun membro dell’Organizzazione internazionale del Lavoro che ratifica la
-presente Convenzione si impegna ad introdurre o a conservare metodi che permettano di fissare le aliquote minime di salari per i lavoratori occupati nelle industrie o in
-rami di industrie (in modo particolare nelle industrie a domicilio), ove non esista un
-regime efficace per la fissazione dei salari mediante contratto collettivo o in altro
+presente Convenzione si impegna ad introdurre o a conservare metodi che permettano di fissare le aliquote minime di salari per i lavoratori occupati nelle industrie o
+in rami di industrie (in modo particolare nelle industrie a domicilio), ove non esista
+un regime efficace per la fissazione dei salari mediante contratto collettivo o in altro
 modo, e laddove i salari siano eccessivamente bassi8.
 2. La denominazione «industrie», nel senso della presente Convenzione, comprende
 le industrie di trasformazione e il commercio.
@@ -173,7 +174,8 @@ l. Qualsiasi membro che ha ratificato la presento Convenzione ha la facoltà di
 disdirla allo spirare di un periodo di dieci anni dalla data dell’entrata in vigore iniziale della Convenzione, mediante un atto comunicato al Direttore generale dell’Ufficio
 internazionale del Lavoro e da questi registrato. La disdetta avrà effetto un anno
 dopo la sua registrazione presso l’Ufficio internazionale del Lavoro.
-2. Qualsiasi membro che ha ratificato la presente Convenzione e che, entro il termine di un anno dopo spirato il periodo di dieci anni menzionato nel capoverso precedente, non farà uso della facoltà di disdetta prevista dal presente articolo, potrà
+2. Qualsiasi membro che ha ratificato la presente Convenzione e che, entro il termine di un anno dopo spirato il periodo di dieci anni menzionato nel capoverso
+precedente, non farà uso della facoltà di disdetta prevista dal presente articolo, potrà
 disdire la presente Convenzione allo spirare di ciascun periodo di cinque anni, alle
 condizioni previste nel presente articolo.
 Art. 1011
@@ -189,13 +191,13 @@ Il testo francese ed inglese della presente Convenzione fanno parimente stato.
 4
 
 Nuovo testo giusta l’art 1 della Conv. n. 116 del 26 giu. 1961, approvato dall’AF il
-2 ott. 1962 (RS 0.822.721.6).
+2 ott. 1962 (RU 1962 1413).
 
 0.822.713.6
 
 Introduzione di metodi per la fissazione dei salari minima Conv.
 
-Campo d'applicazione il 18 gennaio 200612
+Campo d’applicazione il 21 maggio 201012
 Stati partecipanti
 
 Ratifica
@@ -205,6 +207,7 @@ successione (S)
 Albania
 Angola
 Argentina
+Armenia
 Australia
 Austria
 Bahamas
@@ -230,7 +233,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Cuba
 Dominica
 Ecuador
@@ -238,12 +241,11 @@ Egitto
 Figi
 Francia
 Nuova Caledonia
-Polinesia francese
-St. Pierre e Miquelon
 
 2 agosto
 4 giugno
 14 marzo
+27 gennaio
 9 marzo
 15 marzo
 25 maggio
@@ -277,8 +279,6 @@ St. Pierre e Miquelon
 19 aprile
 18 settembre
 19 marzo
-19 marzo
-19 marzo
 
 12
 
@@ -287,6 +287,7 @@ Entrata in vigore
 2001
 1976 S
 1950
+2006
 1931
 1974
 1976 S
@@ -320,12 +321,11 @@ Entrata in vigore
 1974 S
 1930
 1954
-1954
-1954
 
 2 agosto
 4 giugno
 14 marzo
+27 gennaio
 9 marzo
 15 marzo
 25 maggio
@@ -359,12 +359,11 @@ Entrata in vigore
 19 aprile
 18 settembre
 19 marzo
-19 marzo
-19 marzo
 
 2002
 1976
 1951
+2007
 1932
 1975
 1976
@@ -398,11 +397,11 @@ Entrata in vigore
 1974
 1931
 1954
-1954
-1954
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+RU 1973 1133 1648, 1975 2490, 1982 513, 1985 1772, 1987 1416, 2002 475, 2006 853 e
+2010 3261.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
@@ -416,8 +415,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Polinesia francese
+St. Pierre e Miquelon
 Gabon
 Germania
 Ghana
@@ -460,168 +459,190 @@ Perù
 Portogallo
 Rep. Centrafricana
 Repubblica Ceca
-Repubblica Dominicana
-Ruanda
 
+19 marzo
+19 marzo
 14 ottobre
-1960 S
 30 maggio
-1929
 2 luglio
-1959
 8 luglio
-1963
 29 aprile
-1971
 3 agosto
-1978 S
 9 luglio
-1979 S
 4 maggio
-1961
 21 gennaio
-1959 S
 21 febbraio
-1977
 8 giugno
-1966 S
 10 gennaio
-1955
-26 novembre 1962
+26 novembre
 3 giugno
-1930
-9 settembre 1930
+9 settembre
 13 gennaio
-1964 S
 31 ottobre
-1966 S
 26 luglio
-1962
 27 maggio
-1971
 3 marzo
-1958
-1° novembre 1960 S
+1° novembre
 22 marzo
-1965 S
-22 settembre 1960 S
+22 settembre
 4 gennaio
-1965 S
 14 marzo
-1958
 20 giugno
-1961 S
-2 dicembre 1969 S
+2 dicembre
 12 maggio
-1934
 21 maggio
-1954
 12 aprile
-1934
 27 febbraio
-1961 S
 16 giugno
-1961
 7 luglio
-1933
 29 marzo
-1938
-10 novembre 1936
+10 novembre
 19 giugno
-1970
 1° maggio
-1976 S
 24 giugno
-1964
 4 aprile
-1962
-10 novembre 1959
+10 novembre
 27 ottobre
-1960 S
-1° gennaio 1993 S
-5 dicembre 1956
-18 settembre 1962 S
-
-14 ottobre
-1960
-14 giugno
-1930
-2 luglio
-1960
-8 luglio
-1964
-29 aprile
-1972
-3 agosto
-1978
-9 luglio
-1979
-4 maggio
-1962
-22 gennaio
-1959
-21 febbraio
-1977
-8 giugno
-1966
-10 gennaio
-1956
-26 novembre 1963
-3 giugno
-1931
-9 settembre 1931
-13 gennaio
-1964
-31 ottobre
-1966
-26 luglio
-1963
-27 maggio
-1972
-3 marzo
-1959
-1° novembre 1960
-22 marzo
-1965
-22 settembre 1960
-4 gennaio
-1965
-14 marzo
-1959
-20 giugno
-1961
-2 dicembre 1969
-12 maggio
-1935
-21 maggio
-1955
-12 aprile
-1935
-27 febbraio
-1961
-16 giugno
-1962
-7 luglio
-1934
-29 marzo
-1939
-10 novembre 1937
-19 giugno
-1971
-1° maggio
-1976
-24 giugno
-1965
-4 aprile
-1963
-10 novembre 1960
-27 ottobre
-1960
-1° gennaio 1993
-5 dicembre 1957
-18 settembre 1962
+1° gennaio
 
 6
+
+Entrata in vigore
+
+1954
+1954
+1960 S
+1929
+1959
+1963
+1971
+1978 S
+1979 S
+1961
+1959 S
+1977
+1966 S
+1955
+1962
+1930
+1930
+1964 S
+1966 S
+1962
+1971
+1958
+1960 S
+1965 S
+1960 S
+1965 S
+1958
+1961 S
+1969 S
+1934
+1954
+1934
+1961 S
+1961
+1933
+1938
+1936
+1970
+1976 S
+1964
+1962
+1959
+1960 S
+1993 S
+
+19 marzo
+19 marzo
+14 ottobre
+14 giugno
+2 luglio
+8 luglio
+29 aprile
+3 agosto
+9 luglio
+4 maggio
+22 gennaio
+21 febbraio
+8 giugno
+10 gennaio
+26 novembre
+3 giugno
+9 settembre
+13 gennaio
+31 ottobre
+26 luglio
+27 maggio
+3 marzo
+1° novembre
+22 marzo
+22 settembre
+4 gennaio
+14 marzo
+20 giugno
+2 dicembre
+12 maggio
+21 maggio
+12 aprile
+27 febbraio
+16 giugno
+7 luglio
+29 marzo
+10 novembre
+19 giugno
+1° maggio
+24 giugno
+4 aprile
+10 novembre
+27 ottobre
+1° gennaio
+
+1954
+1954
+1960
+1930
+1960
+1964
+1972
+1978
+1979
+1962
+1959
+1977
+1966
+1956
+1963
+1931
+1931
+1964
+1966
+1963
+1972
+1959
+1960
+1965
+1960
+1965
+1959
+1961
+1969
+1935
+1955
+1935
+1961
+1962
+1934
+1939
+1937
+1971
+1976
+1965
+1963
+1960
+1960
+1993
 
 0.822.713.6
 
@@ -633,6 +654,8 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Repubblica Dominicana
+Ruanda
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
@@ -659,6 +682,8 @@ Vietnam
 Zambia
 Zimbabwe
 
+5 dicembre
+18 settembre
 14 maggio
 21 ottobre
 6 agosto
@@ -685,11 +710,12 @@ Zimbabwe
 2 dicembre
 16 settembre
 
-*
 a
 
 Entrata in vigore
 
+1956
+1962 S
 1980 S
 1998 S
 1985 S
@@ -716,6 +742,8 @@ Entrata in vigore
 1964 S
 1993
 
+5 dicembre
+18 settembre
 14 maggio
 31 maggio
 6 agosto
@@ -742,6 +770,8 @@ Entrata in vigore
 2 dicembre
 16 settembre
 
+1957
+1962
 1980
 1995
 1985
@@ -768,11 +798,11 @@ Entrata in vigore
 1964
 1994
 
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 4 ott. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione
-d'estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione
-amministrata speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+Dal 4 ott. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
+dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata
+una Regione amministrata speciale (RAS) della Repubblica Popolare Cinese. In virtù
+della dichiarazione cinese del 13 lug. 1999, la Conv. è applicabile anche alla RAS Macao
+dal 20 dic. 1999.
 
 7
 
