@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "914.110"
 title: "Verordnung zum Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2010-03-07"
-source: "https://www.lexfind.ch/tolv/12662/de"
+version: "2010-05-23"
+source: "https://www.lexfind.ch/tolv/12664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3139"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Im Einladungsverfahren und im freihändigen Verfahren ist die Bestätigung auf V
 SG 914.100.
 
 1
-1. 5. 2010 84
+1. 10. 2010 85
 
 914.110
 
@@ -135,7 +135,7 @@ der Regel nicht als Anbieterin oder Anbieter am Verfahren teilnehmen.
 Ausnahmen müssen in der Ausschreibung bekannt gegeben werden.
 
 3
-1. 5. 2010 84
+1. 10. 2010 85
 
 914.110
 
@@ -208,17 +208,18 @@ beträgt oder der Gesamtwert einschliesslich des geschätzten Restwertes, wenn d
 b) bei Verträgen mit unbestimmter Laufzeit die monatliche Rate
 multipliziert mit 48.
 
-5
-1. 5. 2010 84
-
-914.110
-
-Submission
-
 iv. statistik
 § 16.1b) Die Beschaffungsstellen übergeben dem Bau- und Verkehrsdepartement jährlich eine Statistik über ihre nach Staatsvertragsrecht
 vergebenen Aufträge. Das Baudepartement übergibt dem Bund Kopien.
+
+5
+1. 10. 2010 85
+
+914.110
 2
+
+Submission
+
 Die Statistiken enthalten folgende Angaben:
 a) den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten des Staatsvertragsrechts gesamthaft und nach Auftraggeber-Kategorien;
 b) den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten des Staatsvertragsrechts nach Auftraggeber-Kategorien
@@ -244,15 +245,17 @@ werden.
 Daueraufträge sind periodisch auszuschreiben.
 b) Publikation der Zusammenfassung
 § 19. Die vom GATT/WTO-Übereinkommen über das öffentliche
-Beschaffungswesen vorgeschriebene Zusammenfassung der Ausschreibung in einer der Amtssprachen der WTO ist im Schweizerischen
-Handelsamtsblatt (SHAB) zu veröffentlichen.
+Beschaffungswesen vorgeschriebene Zusammenfassung der Ausschreibung in einer der Amtssprachen der WTO ist auf der durch den
+Verein simap.ch (Verein für ein Informationssystem über das öffentliche Beschaffungswesen in der Schweiz) elektronisch geführten Internetplattform für öffentliche Beschaffungen (www.simap.ch) zu veröffentlichen.1c)
 
 1b)
 
-6
-
 § 16 Abs. 1 geändert durch § 3 Ziff. 124 der ZuständigkeitsV vom 9. 12. 2008
 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+1c)
+§ 19 Abs. 1 in der Fassung des RRB vom 18. 5. 2010 (wirksam seit 23. 5. 2010).
+
+6
 
 Beschaffungsverordnung
 2
@@ -303,7 +306,7 @@ In der Ausschreibung ist festzuhalten, ob die Gebühr bei Einreichung
 eines vollständigen Angebots zurückerstattet wird.
 
 7
-1. 5. 2010 84
+1. 10. 2010 85
 
 914.110
 
@@ -360,7 +363,7 @@ haben, dürfen nicht berücksichtigt werden.
 
 D. Öffnung, Prüfung und Zuschlag (§§ 24ff. des Gesetzes)
 i. öffnung
-§ 28. Vor Ablauf der Eingabefrist darf kein Angebot geöffnet werden.
+§ 28. Vor Ablauf der E§ingabefrist darf kein Angebot geöffnet werden.
 2
 Im Protokoll über die Öffnung der Angebote sind mindestens die
 Namen der Vertreterinnen und Vertreter der Beschaffungsstelle, die
@@ -381,7 +384,7 @@ zu berichtigen.
 unzulässig.
 
 9
-1. 5. 2010 84
+1. 10. 2010 85
 
 914.110
 
@@ -437,4 +440,4 @@ vom 19. April 1994 ist aufgehoben.
 Wirksam seit 16. 4. 2000.
 
 11
-1. 5. 2010 84
+1. 10. 2010 85
