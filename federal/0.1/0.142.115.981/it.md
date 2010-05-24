@@ -4,43 +4,41 @@ sr: "0.142.115.981"
 eli: "https://fedlex.data.admin.ch/eli/cc/41/464_470_450"
 title: "Trattato del 9 febbraio 1920 concernente lo Spitzberg (Norvegia) (con Annesso)"
 lang: "it"
-version: "2001-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20010126/it/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20010126-it-pdf-a.pdf"
+version: "2010-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/41/464_470_450/20100525/it/pdf-a/fedlex-data-admin-ch-eli-cc-41-464_470_450-20100525-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-Trattato
-concernente lo Spitzberg
-
 0.142.115.981
 
+Trattato
+concernente lo Spitzberg
 Conchiuso a Parigi il 9 febbraio 1920
 Istrumento d’adesione depositato dalla Svizzera il 30 giugno 1925
 Entrato in vigore per la Svizzera il 14 agosto 1925
 
-(Stato 6 febbraio 2001)
+(Stato 25 maggio 2010)
 
 Il Presidente degli Stati Uniti d’America, Sua Maestà il Re di Gran Bretagna
 e Irlanda e dei Territori Britannici di là dai Mari, Imperatore delle Indie,
 Sua Maestà il Re di Danimarca, il Presidente della Repubblica Francese,
-Sua Maestà il Re d’Italia, Sua Maestà l’Imperatore del Giappone, Sua Maestà il Re
-di Norvegia, Sua Maestà la Regina dei Paesi Bassi, Sua Maestà il Re di Svezia,
+Sua Maestà il Re d’Italia, Sua Maestà l’Imperatore del Giappone, Sua Maestà
+il Re di Norvegia, Sua Maestà la Regina dei Paesi Bassi, Sua Maestà il Re di Svezia,
 desiderosi, nel riconoscere la sovranità della Norvegia sull’arcipelago dello Spitzberg, compresa l’isola degli Orsi, di vedere queste regioni provvedute d’un regime
 equo, atto ad assicurare la valorizzazione e l’utilizzazione pacifica,
 hanno designato come loro plenipotenziari rispettivi, per conchiudere un Trattato
 con questo scopo:
 (Seguono i nomi dei plenipotenziari)
-i quali, scambiati i loro pieni poteri e riconosciutili in buona e debita forma, sono
-addivenuti alla stipulazione dei seguenti articoli:
-
+i quali, scambiati i loro pieni poteri e riconosciutili in buona e debita forma,
+sono addivenuti alla stipulazione dei seguenti articoli:
 Art. 1
 Le Alte Parti Contraenti sono d’accordo nel riconoscere, alle condizioni stipulate dal
 presente Trattato, la piena e assoluta sovranità della Norvegia sull’arcipelago dello
 Spitzberg, comprendente, insieme con l’isola degli Orsi o Bären Eiland, tutte le isole
-situate tra il 10° e il 35° grado di longitudine Est di Greenwich e tra il 74° e l’81°
-grado di latitudine Nord, particolarmente: lo Spitzberg occidentale, la terra dei
+situate tra il 10° e il 35° grado di longitudine Est di Greenwich e tra il 74° e
+l’81° grado di latitudine Nord, particolarmente: lo Spitzberg occidentale, la terra dei
 Nord-Est, l’isola di Barent, l’isola d’Edge, le isole Viche, l’isola della Speranza o
 Hopen-Eiland e la terra del Principe Carlo, più le isole e rocce che ne dipendono.
 Art. 2
@@ -49,11 +47,10 @@ all’esercizio dei diritto di pesca e di caccia nelle regioni’ menzionate all
 primo e nelle loro acque territoriali.
 Spetterà alla Norvegia mantenere, prendere o emanare le disposizioni atte ad assicurare la conservazione e, se occorre, la ricostruzione della fauna e della flora nelle
 dette regioni e nelle loro acque territoriali, restando inteso che queste disposizioni
-dovranno sempre essere egualmente applicabili ai sudditi di tutte le Alte Parti Con-
-
 CS 11 678
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 
 1
 
@@ -61,13 +58,13 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 
 Amicizia. Domicilio. Dimora
 
-traenti, senza esenzioni, privilegi e favori qualsiasi, diretti o indiretti, a profitto di
+dovranno sempre essere egualmente applicabili ai sudditi di tutte le Alte Parti Contraenti, senza esenzioni, privilegi e favori qualsiasi, diretti o indiretti, a profitto di
 una qualunque di esse.
 I possessori i cui diritti saranno riconosciuti a’ sensi degli articoli 6 e 7 godranno del
 diritto esclusivo di caccia sui loro fondi: 1° in prossimità delle abitazioni, delle case,
 dei magazzini, delle officine, degl’impianti che servono al governo del fondo, alle
-condizioni fissate dai regolamenti della polizia locale; 2° in un raggio di 10 chilometri intorno alla sede principale delle imprese od aziende; e, nei due casi, con riserva dell’osservanza dei regolamenti emanati dal governo norvegese alle condizioni
-enunziate nel presente articolo.
+condizioni fissate dai regolamenti della polizia locale; 2° in un raggio di 10 chilometri intorno alla sede principale delle imprese od aziende; e, nei due casi, con
+riserva dell’osservanza dei regolamenti emanati dal governo norvegese alle condizioni enunziate nel presente articolo.
 Art. 3
 I sudditi di tutte le Alte Parti Contraenti avranno un’eguale libertà d’accesso e di
 ancoraggio per qualsiasi cagione o scopo, nelle acque, fiordi e porti delle regioni
@@ -78,9 +75,10 @@ Essi saranno ammessi, con parità di diritti, all’esercizio e alla gestione di
 impresa marittima, industriale, mineraria o commerciale, tanto in terra quanto nelle
 acque territoriali, senza che possa essere istituito alcun monopolio sotto qualsiasi
 rispetto o per qualsiasi impresa.
-Nonostante le norme che fossero in vigore in Norvegia per quanto concerne il cabotaggio, le navi delle Alte Parti Contraenti in provenienza o a destinazione delle regioni di cui all’articolo primo avranno il diritto di gettare l’ancora, tanto nell’andata,
-quanto nel ritorno, nei porti norvegesi, per imbarcare o sbarcare viaggiatori o merci
-in provenienza o a destinazione delle dette regioni, o per qualsiasi altra causa.
+Nonostante le norme che fossero in vigore in Norvegia per quanto concerne il cabotaggio, le navi delle Alte Parti Contraenti in provenienza o a destinazione delle
+regioni di cui all’articolo primo avranno il diritto di gettare l’ancora, tanto
+nell’andata, quanto nel ritorno, nei porti norvegesi, per imbarcare o sbarcare viaggiatori o merci in provenienza o a destinazione delle dette regioni, o per qualsiasi altra
+causa.
 Resta inteso che, sotto ogni rispetto, e specialmente per quanto concerne
 l’esportazione, l’importazione e il transito, i sudditi di tutte le Alte Parti Contraenti,
 le loro navi e le loro merci non saranno soggetti ad alcun onere o restrizione che non
@@ -89,21 +87,23 @@ della nazione più favorita, essendo equiparati, a questo scopo, i sudditi norve
 loro navi e le loro merci a quelli delle Alte Parti Contraenti e non godendo per alcun
 rispetto un trattamento più favorevole.
 L’esportazione di ogni merce destinata al territorio d’una qualunque delle Potenze
-contraenti non dovrà essere colpita da oneri o restrizioni che possano essere diversi
-o più gravi di quelli previsti per l’esportazione di merci della stessa specie destinate
-al territorio d’un’altra Potenza contraente (compresa la Norvegia) o di qualsiasi altro
+contraenti non dovrà essere colpita da oneri o restrizioni che possano essere diversi o
+più gravi di quelli previsti per l’esportazione di merci della stessa specie destinate al
+territorio d’un’altra Potenza contraente (compresa la Norvegia) o di qualsiasi altro
 paese.
 Art. 4
-Ogni stazione pubblica di radiotelegrafia impiantata o da impiantare, con il permesso o per cura del Governo norvegese, nelle regioni contemplate dall’articolo
-primo, dovrà sempre essere aperta, con perfetta parità di trattamento, alle comunicazioni delle navi di tutte le bandiere e dei sudditi delle Alte Parti Contraenti alle con-
-
+Ogni stazione pubblica di radiotelegrafia impiantata o da impiantare, con il permesso
+o per cura del Governo norvegese, nelle regioni contemplate dall’articolo primo,
+dovrà sempre essere aperta, con perfetta parità di trattamento, alle comunicazioni
 2
 
 Spitzberg
 
 0.142.115.981
 
-dizioni previste dalla Convenzione radiotelegrafica del 5 luglio 19122 o dalla Convenzione internazionale che fosse conclusa in sostituzione di essa.
+delle navi di tutte le bandiere e dei sudditi delle Alte Parti Contraenti alle condizioni
+previste dalla Convenzione radiotelegrafica del 5 luglio 19122 o dalla Convenzione
+internazionale che fosse conclusa in sostituzione di essa.
 Con riserva degli obblighi internazionali risultanti da uno stato di guerra, i proprietari d’immobili potranno sempre stabilire e adoperare per i loro propri affari degli
 impianti di radiotelegrafia, che avranno la libertà di comunicare per affari privati con
 stazioni fisse o mobili, compresevi le stazioni impiantate sulle navi e sugli aeromobili.
@@ -128,13 +128,11 @@ Art. 8
 La Norvegia s’impegna a provvedere le regioni menzionate all’articolo primo d’un
 regime minerario che, specialmente dal punto di vista delle imposte, tasse o contribuzioni di qualsiasi natura, delle condizioni generali e speciali del lavoro, dovrà
 escludere ogni privilegio, favore o monopolio, tanto a profitto dello Stato quanto a
-profitto dei sudditi di una delle Alte Parti Contraenti, compresa la Norvegia, e assi-
+profitto dei sudditi di una delle Alte Parti Contraenti, compresa la Norvegia, e assi2
 
-2
-
-[RU 39 100. RU 50 866]. Ora: le conv. internazionali delle telecomunicazioni dei 25 ott.
-1973 (RU 1976 994) e dei 6 nov. 1982 (RS 0.784.16), come pure la Costituzione e la
-Conv. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992
+[RU 39 100. RU 50 866]. Ora: le Conv. internazionali delle telecomunicazioni dei
+25 ott. 1973 (RU 1976 994) e dei 6 nov. 1982 (RS 0.784.16), come pure la Costituzione e
+la Conv. dell’Unione internazionale delle telecomunicazioni, del 22 dic. 1992
 (RS 0.784.01/.02).
 
 3
@@ -151,7 +149,8 @@ Per quanto concerne specialmente l’esportazione dei minerali, il Governo norve
 avrà la facoltà di riscuotere una tassa all’esportazione; questa tassa non potrà però
 essere superiore a 1 p. 100 del valore massimo dei minerali esportati fino a concorrenza di 100 000 tonnellate e, oltre questo quantitativo, la tassa seguirà una proporzione decrescente. Il valore sarà determinato alla fine della stagione di navigazione
 calcolando il prezzo medio franco-bordo.
-Tre mesi avanti la data prevista per la sua entrata in vigore, il disegno di regime minerario dovrà essere comunicato dal Governo norvegese alle altre Potenze contraenti. Se, in questo termine, una o parecchie delle Potenze suddette proponessero
+Tre mesi avanti la data prevista per la sua entrata in vigore, il disegno di regime
+minerario dovrà essere comunicato dal Governo norvegese alle altre Potenze contraenti. Se, in questo termine, una o parecchie delle Potenze suddette proponessero
 di portare delle modificazioni a questo regolamento, prima che sia applicato, queste
 proposte sarebbero partecipate dal Governo norvegese alle altre Potenze contraenti,
 per essere sottoposte all’esame e alla decisione d’una commissione composta d’un
@@ -181,16 +180,15 @@ Spitzberg
 
 0.142.115.981
 
-Il presente Trattato entrerà in vigore, per quanto concerne le stipulazioni
-dell’articolo 8, non appena sarà stato ratificato da ciascuna delle Potenze firmatarie
-e, per le altre disposizioni, nello stesso tempo che il regime minerario previsto in
-detto articolo.
+Il presente Trattato entrerà in vigore, per quanto concerne le stipulazioni dell’articolo 8, non appena sarà stato ratificato da ciascuna delle Potenze firmatarie e, per le
+altre disposizioni, nello stesso tempo che il regime minerario previsto in detto articolo.
 Le terze Potenze saranno invitate dal Governo della Repubblica francese ad aderire
 al presente Trattato debitamente ratificato. Questa adesione si farà con una notificazione diretta al Governo francese, al quale spetterà avvertirne le altre Parti Contraenti.
 In fede di che, i Plenipotenziari summenzionati hanno firmato il presente trattato.
 Fatto a Parigi, il nove febbraio 1920, in due esemplari, dei quali uno sarà consegnato
-al Governo di Sua Maestà il Re di Norvegia e uno resterà depositato negli archivi
-dei Governo della Repubblica francese e di cui saranno consegnate delle copie autentiche alle altre Potenze firmatarie.
+al Governo di Sua Maestà il Re di Norvegia e uno resterà depositato negli archivi dei
+Governo della Repubblica francese e di cui saranno consegnate delle copie
+autentiche alle altre Potenze firmatarie.
 (Seguono le firme)
 
 5
@@ -201,131 +199,126 @@ Amicizia. Domicilio. Dimora
 
 Annesso
 §1
-1° Entro un termine di tre mesi a contare dall’entrata in vigore dei presente Trattato,
+1. Entro un termine di tre mesi a contare dall’entrata in vigore dei presente Trattato,
 tutte le rivendicazioni territoriali che fossero già state presentate ai Governi delle
 diverse Potenze anteriormente alla firma dei Trattato stesso dovranno essere notificate dal Governo del reclamante a un Commissario incaricato di esaminare queste
 rivendicazioni. Questo Commissario sarà un giudice o un giurisconsulto di nazionalità danese fornito delle qualità necessarie e designato dal Governo danese.
-2° Questa notificazione dovrà comprendere una delimitazione esatta dell’estensione
+2. Questa notificazione dovrà comprendere una delimitazione esatta dell’estensione
 dei terreno rivendicato ed essere accompagnata da una carta, che sarà allestita alla
-scala di almeno 1: 1 000 000, e sulla quale sarà indicato chiaramente il terreno rivendicato.
-3° La notificazione dovrà essere accompagnata dal deposito della somma di un penny (1 d.) per acro (40 are) di terreno rivendicato, per coprire le spese cagionate
+scala di almeno 1: 1 000 000, e sulla quale sarà indicato chiaramente il terreno
+rivendicato.
+3. La notificazione dovrà essere accompagnata dal deposito della somma di un
+penny (1 d.) per acro (40 are) di terreno rivendicato, per coprire le spese cagionate
 dall’esame delle rivendicazioni.
-4° Il Commissario potrà esigere dai reclamanti la presentazione di tutti gli altri documenti, atti o informazioni ch’egli stimasse necessari.
-5° Il Commissario esaminerà le rivendicazioni così notificate. A questo scopo egli
+4. Il Commissario potrà esigere dai reclamanti la presentazione di tutti gli altri
+documenti, atti o informazioni ch’egli stimasse necessari.
+5. Il Commissario esaminerà le rivendicazioni così notificate. A questo scopo egli
 potrà ricorrere a quell’assistenza tecnica ch’egli ritenesse necessaria e, dato il caso,
 far procedere a un’inchiesta sul posto.
-6° La retribuzione del Commissario sarà fissata di comune accordo dal Governo danese e dagli altri Governi interessati. Il Commissario fisserà egli stesso la retribuzione degli aggiunti ch’egli stimerà necessario assumere.
-7° Esaminati i reclami, il Commissario preparerà un rapporto dove indicherà con
+6. La retribuzione del Commissario sarà fissata di comune accordo dal Governo
+danese e dagli altri Governi interessati. Il Commissario fisserà egli stesso la retribuzione degli aggiunti ch’egli stimerà necessario assumere.
+7. Esaminati i reclami, il Commissario preparerà un rapporto dove indicherà con
 precisione i reclami che, secondo lui, devono essere immediatamente riconosciuti
 fondati e quelli che, in seguito a contestazione o per qualsiasi altra causa, dovessero,
 a suo parere, essere sottoposti all’arbitrato come è detto qui sotto. Delle copie di
 questo rapporto saranno trasmesse dal Commissario ai Governi interessati.
-8° Se l’importo delle somme depositate in virtù del numero 3 non basta a coprire le
+8. Se l’importo delle somme depositate in virtù del numero 3 non basta a coprire le
 spese cagionate dall’esame delle rivendicazioni il Commissario, quando il reclamo
 gli sembri fondato, indicherà immediatamente il supplemento da versare dal reclamante. L’ammontare di questa somma sarà fissata secondo l’estensione del terreno
 sul quale saranno state riconosciute giustificate le pretese del reclamante.
 Se l’importo delle somme depositate in virtù del numero 3 avesse a oltrepassare
 quello delle spese suddette, l’eccedenza sarebbe devoluta al pagamento delle spese
 dell’arbitrato previsto qui sotto.
-9° Entro un termine di tre mesi dalla data dei rapporto previsto al numero 7 di questo paragrafo, il Governo norvegese prenderà le misure necessarie per conferire al
+9. Entro un termine di tre mesi dalla data dei rapporto previsto al numero 7 di questo paragrafo, il Governo norvegese prenderà le misure necessarie per conferire al
 reclamante, il cui reclamo sarà stato riconosciuto giusto dal Commissario, un titolo
-valido che gli assicuri la proprietà esclusiva dei terreno di cui si tratta, d’accordo
-con le leggi e i regolamenti che sono o saranno in vigore nelle regioni di cui
-all’articolo primo dei presente Trattato e con riserva dei regolamenti minerari previsti all’articolo 8 dello stesso.
+valido che gli assicuri la proprietà esclusiva dei terreno di cui si tratta, d’accordo con
+le leggi e i regolamenti che sono o saranno in vigore nelle regioni di cui all’articolo
+
 6
 
 Spitzberg
 
 0.142.115.981
 
-Tuttavia, nel caso in cui fosse necessario un versamento completivo in virtù del numero 8 precedente, non sarà rilasciato se non un titolo provvisorio che diventerà definitivo non appena il reclamante avrà eseguito detto versamento entro un termine
+primo dei presente Trattato e con riserva dei regolamenti minerari previsti all’articolo 8 dello stesso.
+Tuttavia, nel caso in cui fosse necessario un versamento completivo in virtù del
+numero 8 precedente, non sarà rilasciato se non un titolo provvisorio che diventerà
+definitivo non appena il reclamante avrà eseguito detto versamento entro un termine
 conveniente, che potrà essere fissato dal Governo norvegese.
 §2
 I reclami che, per una ragione qualsiasi, il Commissario previsto al paragrafo primo
 non avrà riconosciuti fondati, saranno decisi in conformità delle disposizioni seguenti:
-1°
-
-Entro un termine di tre mesi dalla data del rapporto previsto al numero 7 dei
-paragrafo precedente, ciascuno dei Governi dai quali dipendono i reclamanti
-i cui reclami non saranno stati accolti, designerà un arbitro.
-Il Commissario presiederà il Tribunale così costituito. In caso di parità di
-voti egli avrà voto preponderante. Egli designerà un segretario incaricato di
-ricevere i documenti di cui al numero 2° del presente paragrafo e di prendere
-le misure necessarie per la riunione del Tribunale.
-
-2°
-
-Nel termine d’un mese a contare dalla nomina dei segretario previsto al numero 1°, i reclamanti manderanno a quest’ultimo, per mezzo dei loro rispettivi Governi, un memoriale indicante con precisione le loro rivendicazioni,
-corredato di tutti i documenti ed atti di prova che potessero desiderare di far
-valere in sostegno delle rivendicazioni.
-
-3°
-
-Nel termine di due mesi a contare dalla nomina dei segretario previsto al
-numero 1°, il Tribunale si riunirà a Copenaghen per esaminare le rivendicazioni che gli saranno state sottoposte.
-
-4°
-
-La lingua adoperata dal Tribunale sarà l’inglese. Tutti i documenti o atti di
-prova gli potranno essere presentati dalle parti interessate nella loro propria
-lingua, ma dovranno essere accompagnati in ogni caso da una traduzione inglese.
-
-5°
-
-I reclamanti avranno il diritto, se ne esprimono il desiderio, d’essere sentiti
-dal Tribunale, sia personalmente, sia per mezzo di assistenti legali, e il Tribunale avrà il diritto di domandare ai reclamanti tutte le spiegazioni e tutti i
-documenti o atti di prova completivi che stimasse necessari.
-
-6°
-
-Prima dei dibattimento, il Tribunale dovrà esigere dalle parti un deposito o
-una garanzia della somma ch’egli potrà stimare necessaria per pagare la
-quota di ciascun reclamante nelle spese del Tribunale. Per fissarne l’importo,
-il Tribunale si fonderà principalmente sull’estensione del terreno rivendicato. Esso potrà pure domandare alle Parti un supplemento di diposito negli
-affari che cagionassero spese speciali.
-
-7°
-
-L’importo degli onorari degli arbitri sarà determinato mensilmente e fissato
-dai Governi interessati. Il Presidente fisserà le retribuzioni del segretario e di
-tutte le altre persone assunte dal Tribunale.
-
-8°
-
-Salve restando le stipulazioni dei presente annesso, il Tribunale avrà assoluta facoltà di regolare la propria procedura.
-
+1. Entro un termine di tre mesi dalla data del rapporto previsto al numero 7 dei
+paragrafo precedente, ciascuno dei Governi dai quali dipendono i reclamanti i cui
+reclami non saranno stati accolti, designerà un arbitro.
+Il Commissario presiederà il Tribunale così costituito. In caso di parità di voti egli
+avrà voto preponderante. Egli designerà un segretario incaricato di ricevere i documenti di cui al numero 2° del presente paragrafo e di prendere le misure necessarie
+per la riunione del Tribunale.
+2. Nel termine d’un mese a contare dalla nomina dei segretario previsto al numero
+1°, i reclamanti manderanno a quest’ultimo, per mezzo dei loro rispettivi Governi,
+un memoriale indicante con precisione le loro rivendicazioni, corredato di tutti i
+documenti ed atti di prova che potessero desiderare di far valere in sostegno delle
+rivendicazioni.
+3. Nel termine di due mesi a contare dalla nomina dei segretario previsto al numero
+1°, il Tribunale si riunirà a Copenaghen per esaminare le rivendicazioni che gli
+saranno state sottoposte.
+4. La lingua adoperata dal Tribunale sarà l’inglese. Tutti i documenti o atti di prova
+gli potranno essere presentati dalle parti interessate nella loro propria lingua, ma
+dovranno essere accompagnati in ogni caso da una traduzione inglese.
+5. I reclamanti avranno il diritto, se ne esprimono il desiderio, d’essere sentiti dal
+Tribunale, sia personalmente, sia per mezzo di assistenti legali, e il Tribunale avrà il
+diritto di domandare ai reclamanti tutte le spiegazioni e tutti i documenti o atti di
+prova completivi che stimasse necessari.
+6. Prima dei dibattimento, il Tribunale dovrà esigere dalle parti un deposito o una
+garanzia della somma ch’egli potrà stimare necessaria per pagare la quota di ciascun
+reclamante nelle spese del Tribunale. Per fissarne l’importo, il Tribunale si fonderà
+principalmente sull’estensione del terreno rivendicato. Esso potrà pure domandare
+alle Parti un supplemento di diposito negli affari che cagionassero spese speciali.
+7. L’importo degli onorari degli arbitri sarà determinato mensilmente e fissato dai
+Governi interessati. Il Presidente fisserà le retribuzioni del segretario e di tutte le
+altre persone assunte dal Tribunale.
+8. Salve restando le stipulazioni dei presente annesso, il Tribunale avrà assoluta
+facoltà di regolare la propria procedura.
 7
 
 0.142.115.981
 
-9°
-
 Amicizia. Domicilio. Dimora
 
-Nell’esame delle rivendicazioni, il Tribunale dovrà prendere in considerazione:
-a) tutte le regole applicabili del diritto delle genti;
-b) i principi generali di giustizia e d’equità;
-c) le circostanze seguenti:
-1) la data in cui il terreno rivendicato è stato occupato per la prima
-volta dal reclamante o da’ suoi autori;
-2) la data in cui la rivendicazione è stata notificata al Governo del reclamante;
-3) la misura in cui il reclamante o i suoi autori hanno messo in valore
-e utilizzato il terreno rivendicato dal reclamante. A questo proposito, il Tribunale dovrà tener conto delle circostanze o degli ostacoli che, in seguito all’esistenza dello stato di guerra dal 1914 al
-1919 hanno potuto impedire ai reclamanti di promuovere il loro
-reclamo.
+9. Nell’esame delle rivendicazioni, il Tribunale dovrà prendere in considerazione:
+a)
 
-10° Tutte le spese del Tribunale saranno divise tra i reclamanti nella proporzione
-fissata dal Tribunale. Nel caso in cui l’importo delle somme depositate in
-conformità del numero 6 avesse a superare quello delle spese dei Tribunale,
-l’eccedenza sarebbe rimborsata alle persone i cui reclami fossero stati accolti, e ciò nella proporzione stimata equa dal Tribunale.
-11° Le decisioni del Tribunale saranno partecipate da quest’ultimo ai Governi
+tutte le regole applicabili del diritto delle genti;
+
+b)
+
+i principi generali di giustizia e d’equità;
+
+c)
+
+le circostanze seguenti:
+1) la data in cui il terreno rivendicato è stato occupato per la prima volta
+dal reclamante o da’ suoi autori;
+2) la data in cui la rivendicazione è stata notificata al Governo del reclamante;
+3) la misura in cui il reclamante o i suoi autori hanno messo in valore e
+utilizzato il terreno rivendicato dal reclamante. A questo proposito, il
+Tribunale dovrà tener conto delle circostanze o degli ostacoli che, in
+seguito all’esistenza dello stato di guerra dal 1914 al 1919 hanno potuto
+impedire ai reclamanti di promuovere il loro reclamo.
+
+10. Tutte le spese del Tribunale saranno divise tra i reclamanti nella proporzione
+fissata dal Tribunale. Nel caso in cui l’importo delle somme depositate in conformità
+del numero 6 avesse a superare quello delle spese dei Tribunale, l’eccedenza sarebbe
+rimborsata alle persone i cui reclami fossero stati accolti, e ciò nella proporzione
+stimata equa dal Tribunale.
+11. Le decisioni del Tribunale saranno partecipate da quest’ultimo ai Governi
 interessati e in tutti i casi al Governo norvegese.
-Il Governo norvegese, in un termine di tre mesi da che avrà ricevuto una decisione, prenderà i provvedimenti necessari per conferire ai reclamanti le cui
-rivendicazioni saranno state ammesse dal Tribunale, dei titoli validi conformemente alle leggi e regolamenti che sono o saranno in vigore nelle regioni
-di cui all’articolo primo del presente Trattato, e con la riserva dei regolamenti minerari di cui è menzione nell’articolo 8 dello stesso. Tuttavia i titoli
-non diventeranno definitivi se non quando l’istante avrà versato la sua quota
-di spese dei Tribunale, entro il termine conveniente che potrà essere fissato
-dal Governo norvegese.
+Il Governo norvegese, in un termine di tre mesi da che avrà ricevuto una decisione,
+prenderà i provvedimenti necessari per conferire ai reclamanti le cui rivendicazioni
+saranno state ammesse dal Tribunale, dei titoli validi conformemente alle leggi e
+regolamenti che sono o saranno in vigore nelle regioni di cui all’articolo primo del
+presente Trattato, e con la riserva dei regolamenti minerari di cui è menzione
+nell’articolo 8 dello stesso. Tuttavia i titoli non diventeranno definitivi se non quando l’istante avrà versato la sua quota di spese dei Tribunale, entro il termine conveniente che potrà essere fissato dal Governo norvegese.
 §3
 Ogni reclamo che non sarà stato notificato al Commissario conformemente al paragrafo primo numero 1°, o che, non essendo stato ammesso da lui, non sarà stato
 sottoposto al Tribunale in conformità al paragrafo 2, sarà considerato come definitivamente estinto.
@@ -336,16 +329,15 @@ sottoposto al Tribunale in conformità al paragrafo 2, sarà considerato come de
 
 Spitzberg
 
-Campo d’applicazione del trattato il 26 gennaio 2001
+Campo d'applicazione il 25 maggio 20103
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
-Entrata in vigore
-
-Afganistan
+Afghanistan
 Albania
 Argentina
 Australia
@@ -353,40 +345,36 @@ Austria
 Belgio
 Bulgaria
 Canada
-Cecoslovacchia
+Ceca, Repubblica
 Cile
 Cina
 Danimarca
+Dominicana, Repubblica
 Egitto
 Estonia
 Finlandia
 Francia
 Germania
 Giappone
-Gran Bretagna
 Grecia
 India
 Irlanda
 Islanda
 Italia
-Jugoslavia
 Monaco
 Norvegia
 Nuova Zelanda
 Paesi Bassi
 Polonia
 Portogallo
-Rep. Dominicana
+Regno Unito
 Romania
 Russia
 Spagna
 Stati Uniti
-Sud Africa
+Sudafrica
 Svezia
 Svizzera
-Ungheria
-URSS
-Venezuela
 
 23 novembre
 29 aprile
@@ -396,30 +384,29 @@ Venezuela
 27 maggio
 20 ottobre
 29 dicembre
-9 luglio
+21 giugno
 17 dicembre
 1° luglio
 24 gennaio
+3 febbraio
 13 settembre
 7 aprile
 12 agosto
 6 settembre
 16 novembre
 2 aprile
-29 dicembre
 21 ottobre
 29 dicembre
 29 dicembre
 31 maggio
 6 agosto
-6 luglio
 22 giugno
 8 ottobre
 29 dicembre
 3 settembre
 2 settembre
 24 ottobre
-3 febbraio
+29 dicembre
 10 luglio
 27 gennaio
 12 novembre
@@ -427,9 +414,49 @@ Venezuela
 29 dicembre
 15 settembre
 30 giugno
-29 ottobre
-7 maggio
-8 febbraio
+
+3
+
+Entrata in vigore
+
+1925 A
+1930 A
+1927 A
+1923
+1930 A
+1925 A
+1925 A
+1923
+2006 S
+1928 A
+1925 A
+1924
+1927 A
+1925 A
+1930 A
+1925 A
+1924
+1925 A
+1925
+1925 A
+1923
+1923
+1994
+1924
+1925 A
+1924
+1923
+1920
+1931 A
+1927 A
+1923
+1925 A
+1992 S
+1925 A
+1924
+1923
+1924
+1925 A
 
 23 novembre
 29 aprile
@@ -439,16 +466,16 @@ Venezuela
 14 agosto
 20 ottobre
 14 agosto
-9 luglio
+1° gennaio
 17 dicembre
 14 agosto
 14 agosto
+3 febbraio
 13 settembre
 7 aprile
 14 agosto
 14 agosto
 16 novembre
-14 agosto
 14 agosto
 21 ottobre
 14 agosto
@@ -459,10 +486,9 @@ Venezuela
 14 agosto
 14 agosto
 14 agosto
-14 agosto
 2 settembre
 24 ottobre
-3 febbraio
+14 agosto
 14 agosto
 21 dicembre
 12 novembre
@@ -470,52 +496,6 @@ Venezuela
 14 agosto
 14 agosto
 14 agosto
-29 ottobre
-7 maggio
-8 febbraio
-
-1925 A
-1930 A
-1927 A
-1923
-1930 A
-1925 A
-1925 A
-1923
-1930 A
-1928 A
-1925 A
-1924
-1925 A
-1930 A
-1925 A
-1924
-1925 A
-1925
-1923
-1925 A
-1923
-1923
-1994
-1924
-1925 A
-1925 A
-1924
-1923
-1920
-1931 A
-1927 A
-1927 A
-1925 A
-1992 S
-1925 A
-1924
-1923
-1924
-1925 A
-1927 A
-1935 A
-1928 A
 
 1925
 1930
@@ -525,13 +505,13 @@ Venezuela
 1925
 1925
 1925
-1930
+1993
 1928
 1925
 1925
+1927
 1925
 1930
-1925
 1925
 1925
 1925
@@ -540,7 +520,6 @@ Venezuela
 1925
 1925
 1994
-1925
 1925
 1925
 1925
@@ -548,7 +527,7 @@ Venezuela
 1925
 1931
 1927
-1927
+1925
 1925
 1991
 1925
@@ -556,14 +535,39 @@ Venezuela
 1925
 1925
 1925
-1927
-1935
-1928
+
+Completa quelli in RU 1974 1826, 1977 1295, 2001 264 e 2010 2257.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
 0.142.115.981
 
+Amicizia. Domicilio. Dimora
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Ungheria
+Venezuela
+
+29 ottobre
+8 febbraio
+
 10
 
-Amicizia. Domicilio. Dimora
+Entrata in vigore
+
+1927 A
+1928 A
+
+29 ottobre
+8 febbraio
+
+1927
+1928
