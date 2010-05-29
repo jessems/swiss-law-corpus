@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/180716/de"
+version: "2010-05-30"
+source: "https://www.lexfind.ch/tolv/180718/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "pdf"
 ---
@@ -41,9 +41,9 @@ betroffenen Personen erschliessbar ist.
 gleichgestellt, soweit ihnen öffentliche Aufgaben übertragen sind.
 
 1
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -131,9 +131,9 @@ sechs Monaten seit Wirksamwerden dieser Bestimmung bei der Datenschutzkommission
 2005 (wirksam seit 14. 8. 2005; Ratschlag Nr. 04.1808.01 [9398], Kommissionsbericht Nr. 04.1808.02).
 
 3
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -197,20 +197,20 @@ Personendaten, die schon in allgemein zugänglichen amtlichen oder
 amtlich bewilligten Veröffentlichungen enthalten sind, können auf Anfrage bekanntgegeben werden und zwar in dem Umfang und nach der
 Ordnung, wie sie veröffentlicht sind.
 Bekanntgabe an private Personen durch die Einwohnerkontrolle
-§ 12. Die Einwohnerkontrolle kann einer privaten Person oder Organisation auf Gesuch Namen, Adresse und Geburtsdatum von einzelnen Personen bekanntgeben.
-2
-Sie kann weitere Daten, ausgenommen besonders schützenswerte
-Personendaten, über einzelne Personen bekanntgeben, soweit ein berechtigtes Interesse glaubhaft gemacht wird.
+§ 12.4a)
 
 4)
 
 § 10: Abs. 2 und 3 in der Fassung des GRB vom 29. 6. 2005 (wirksam seit 14. 8.
 2005; Ratschlag Nr. 04.1808.01 [9398], Kommissionsbericht Nr. 04.1808.02).
+4a)
+§ 12 aufgehoben durch Ziff. II des GRB vom 14. 4. 2010 (wirksam seit 30. 5.
+2010; Ratschlag Nr. 09.0298.01, Kommissionsbericht Nr. 09.0298.02).
 
 5
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -292,9 +292,9 @@ Der Regierungsrat erlässt die erforderlichen Vorschriften über die
 entsprechenden organisatorischen und technischen Massnahmen.
 
 7
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -379,9 +379,9 @@ Ratschlag Nr. 04.1808.01 [9398], Kommissionsbericht Nr. 04.1808.02).
 9)
 
 9
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -478,9 +478,9 @@ Nr. 05.1024.01, Kommissionsbericht Nr. 05.1024.02).
 § 27 samt Titel: Siehe Fussnote 12.
 
 11
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -574,9 +574,9 @@ wird nach Eintritt der Rechtskraft wirksam.18)
 Wirksam seit 3. 5. 1992.
 
 13
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 
@@ -666,9 +666,9 @@ a) Schulsynode
 b) Börsenkammer
 
 15
-1. 7. 2009
+1. 10. 2010
 
-82
+85
 
 153.260
 II.
