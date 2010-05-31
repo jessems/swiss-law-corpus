@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175549/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
@@ -54,8 +54,8 @@ candidat.
 3 La procédure décrite aux alinéas 1 et 2 du présent article s’applique également aux demandes d’assermentation complémentaire.
 Art. 4 Instruction
 1 Après s'être assurée que le dossier est complet et que les conditions énumérées à l'article 2 sont remplies, la chancellerie d'Etat soumet la candidature au département de la sécurité,
-de la police et de l’environnement (4) pour préavis.
-2 Si le préavis du département de la sécurité, de la police et de l’environnement (4) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des
+de la police et de l’environnement (5) pour préavis.
+2 Si le préavis du département de la sécurité, de la police et de l’environnement (5) est positif, la chancellerie d'Etat soumet le dossier de candidature à la commission d'examen des
 traducteurs-jurés, prévue à l'article 14.
 3 Cette commission vérifie l’admissibilité du candidat à l’examen d’aptitude, au regard des documents produits et visés à l’article 2 du présent règlement.
 Art. 5 Examen d’aptitude
@@ -116,11 +116,12 @@ entières. Les chiffres et tableaux sont convertis en lignes normalisées. Le te
 idéographiques, le décompte des lignes est effectué à partir du français.
 2 Le prix minimum par document unique est de 75 F.
 3 Le tarif des traductions est fixé par groupe de langues. Le prix du groupe de langues le plus élevé est toujours déterminant pour le calcul. Les fourchettes suivantes sont applicables :
+Groupe de langues
+
 Langues indo-européennes
 
 Langues non indo‑européennes
 
-Groupe de langues
 Langues latines et germaniques Autres langues indo‑européennes
 Prix par ligne
 
@@ -151,12 +152,11 @@ Art. 14 Commission d'examen des traducteurs-jurés
 1 Les membres de la commission d'examen des traducteurs-jurés sont nommés pour 4 ans par le Conseil d'Etat, au début de chaque législature.
 2 La commission précitée se compose de 3 membres ayant chacun un suppléant, soit :
 a) un représentant de la chancellerie d'Etat;
-b) un représentant du département de la sécurité, de la police et de l’environnement (4);
+b) un représentant du département de la sécurité, de la police et de l’environnement (5);
 c) un représentant de l'Association suisse des traducteurs-jurés.
 3 La commission a pour tâche d'examiner l'aptitude des candidats à exercer l'activité de traducteur-juré et d'émettre un préavis à l'intention de la chancellerie d'Etat. Elle peut également
 être amenée à donner un préavis sur toute question que la chancellerie d'Etat lui soumet en rapport avec l'autorisation d'exercer l'activité de traducteur-juré et le port de ce titre.
-4 Les membres de la commission ont droit à des jetons de présence selon le tarif fixé par le Conseil d'Etat.
-5 Au surplus, la loi concernant les membres des commissions officielles, du 24 septembre 1965, s'applique.
+4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (4)
 
 Chapitre IV Sanctions et voies de droit
 Art. 15 Sanctions
@@ -200,15 +200,18 @@ Entrée en vigueur
 28.02.2006
 10.01.2007
 27.08.2008
+10.03.2010
 18.05.2010
 
 28.02.2006
 01.07.2007
 04.09.2008
+01.06.2010
 18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
 2. n. : 13/4; n.t. : 13/3
 3. n.t. : 12/3
-4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 14/2b)
+4. n.t. : 14/4; a. : 14/5
+5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 14/2b)
