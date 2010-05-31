@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VD"
 number: "172.62.1"
-title: "RÈGLEMENT relatif à l’informatique cantonale"
+title: "RÈGLEMENT relatif à l'informatique cantonale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4f8f50a4-b638-4419-b6b5-95bcf4165ff4/html"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/de4fabbd-5f1d-4f06-9790-b22714ebb901/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24208"
 format: "portal-html"
 ---
@@ -63,8 +63,9 @@ arrête
 
 - définit, au début de chaque législature, les orientations stratégiques en matière d'évolution des systèmes d'information ;
 - approuve le plan directeur cantonal des systèmes d'information qui découle des orientations ;
-- définit les niveaux de service relatifs aux prestations opérationnelles qui doivent être délivrées par la Direction des systèmes d'information (ci-après : la DSI) aux utilisateurs, dans le cadre des moyens alloués ;
-- adopte la politique de sécurité des systèmes d'information;
+- définit les niveaux de service relatifs aux prestations opérationnelles qui doivent être délivrées par la Direction des systèmes d'information (ci-après : DSI) aux utilisateurs, dans le cadre des moyens alloués ;
+- adopte la politique de sécurité des systèmes d'information ;
+- adopte les directives informatiques ;
 - fixe les critères d'opportunité utilisés lors de la priorisation des projets informatiques ;
 - fixe l'enveloppe globale et approuve le portefeuille des projets informatiques la composant, dans le cadre de la procédure budgétaire.
 
@@ -80,17 +81,18 @@ arrête
 
 <sup>1</sup> La DSI est en charge :
 
-- de proposer au Conseil d'Etat des orientations stratégiques en matière de systèmes d'information;
-- de proposer au Conseil d'Etat et de mettre en œuvre un plan directeur cantonal des systèmes d'information ainsi qu'une politique de sécurité des systèmes d'information ;
+- de proposer au Conseil d'Etat des orientations stratégiques en matière de systèmes d'information ;
+- de proposer au Conseil d'Etat et de mettre en œuvre un plan directeur cantonal des systèmes d'information ainsi qu'une politique générale de sécurité des systèmes d'information ;
+- pour le périmètre défini dans les dispositions générales de ce règlement, d'édicter des directives dans le domaine informatique, qu'elle soumet au Conseil d'Etat pour adoption ;
 - de la standardisation et du choix des technologies de l'information et de la communication, dont elle assure la veille technologique, dans un but d'efficacité et d'efficience ;
 - de l'appui aux services pour l'optimisation de leurs processus métiers et l'identification des besoins d'évolution de leur système d'information métier ;
-- de documenter et d'analyser les systèmes informatiques et leurs fonctionnalités afin de permettre l'élaboration de schémas directeurs métiers en partenariat avec les services bénéficiaires ;
-- de l'élaboration des solutions propres à chaque métier et de leur intégration au socle des systèmes d'information, en recherchant systématiquement la rationalisation et la mutualisation à l'intérieur comme à l'extérieur de l'Administration ;
+- de documenter et analyser les systèmes informatiques et leurs fonctionnalités afin de permettre l'élaboration de schémas directeurs métiers en partenariat avec les services bénéficiaires ;
+- de l'élaboration des solutions propres à chaque métier et de leur intégration au socle des systèmes d'information, en recherchant systématiquement la rationalisation et la mutualisation à l'intérieur comme à l'extérieur de l'ACV ;
 - de l'évolution et de la rationalisation du socle des systèmes d'information, conformément au plan directeur cantonal ;
-- de l'exploitation et de la maintenance des systèmes informatiques dans le respect des niveaux de service ;
+- de l'exploitation et de la maintenance des systèmes informatiques dans le respect des niveaux de services ;
 - de la gestion actualisée du patrimoine informatique ;
-- du support aux utilisateurs selon les niveaux de service en vigueur ;
-- des activités opérationnelles de sécurité des systèmes d'information dans le cadre de la politique de sécurité des systèmes d'information et sous la conduite d'un responsable de la sécurité des systèmes d'information (RSSI) ;
+- du support aux utilisateurs selon les niveaux de services en vigueur ;
+- de la mise en œuvre de la sécurité des systèmes d'information dans le cadre de la politique générale de sécurité des systèmes d'information, sous la conduite d'un responsable de la sécurité des systèmes d'information;
 - de gérer les relations avec les fournisseurs de biens et services en matière de technologies de l'information et de la communication.
 
 ###### Art. 8 d) mandats externes[^8]
@@ -105,7 +107,7 @@ arrête
 
 ###### Art. 10 Services bénéficiaires[^10]
 
-<sup>1</sup> Les services de l'Administration sont responsables de la qualité, de l'harmonisation et de l'optimisation de leurs processus en vue notamment de leur informatisation.
+<sup>1</sup> Les services de l'Administration sont responsables de la qualité, de l'harmonisation et de l'optimisation de leurs processus en vue notamment de leur informatisation. En tant que propriétaires des données, les services définissent les besoins en matière de sécurité (disponibilité, intégrité, confidentialité).
 
 <sup>2</sup> A ce titre, les services sont en charge :
 
@@ -119,6 +121,10 @@ arrête
 ###### Art. 11 Comité informatique de service(s)[^11]
 
 <sup>1</sup> Un comité informatique est constitué pour assurer la gouvernance du système d'information métier, soit la planification et le suivi des prestations et projets. Selon les cas, le comité concerne un service en particulier ou un ensemble de services ayant un système d'information commun. Le comité, présidé par un chef de service bénéficiaire, est composé notamment des responsables de processus métiers et d'un représentant de la DSI.
+
+###### Art. 11a Audit de sécurité des systèmes d'information[^12]
+
+<sup>1</sup> Des audits de sécurité des systèmes d'information sont conduits chaque année par l'organe d'audit, conformément au règlement y relatif.
 
 # Chapitre III Evolution des systèmes d'information
 
@@ -138,35 +144,37 @@ arrête
 
 <sup>1</sup> Le schéma directeur métier définit, pour un ensemble de services ou un service en particulier, les principes, les étapes et les projets d'évolution du système d'information métier.
 
-###### Art. 15 Politique de sécurité des systèmes d'information[^12]
+###### Art. 15 Politique générale de sécurité des systèmes d'information[^13]
 
-<sup>1</sup> Le Conseil d'Etat définit les objectifs généraux et les principes de mise en œuvre de la protection des informations, en particulier des données personnelles, afin de garantir en tout temps leur disponibilité, leur intégrité et leur confidentialité.
+<sup>1</sup> A travers la politique générale de sécurité des SI, le Conseil d'Etat définit les objectifs généraux et les principes de mise en œuvre de la protection des informations, en particulier des données personnelles, afin de garantir en tout temps leur disponibilité, leur intégrité et leur confidentialité.
 
-###### Art. 16 Portefeuille des projets informatiques[^13] – a) gestion générale
+<sup>2</sup> A cette fin, la DSI réalise périodiquement des analyses globales ou sectorielles de risques et propose au Conseil d'Etat des mesures correctives ou préventives, en tenant compte notamment des résultats des audits de sécurité.
+
+###### Art. 16 Portefeuille des projets informatiques[^14] – a) gestion générale
 
 <sup>1</sup> La DSI est en charge du portefeuille des projets informatiques. A ce titre, elle gère la part informatique des crédits d'investissement, le budget de fonctionnement ainsi que le plan de charge de l'ensemble des projets du domaine des technologies de l'information et de la communication.
 
-###### Art. 17 b) crédits d'investissement informatique[^14]
+###### Art. 17 b) crédits d'investissement informatique[^15]
 
 <sup>1</sup> Les décrets d'investissement comportant des parts informatiques sont portés en principe par le chef du département bénéficiaire du projet lors de l'examen par les instances décisionnelles (exécutif et législatif). A ce titre, il en assume la responsabilité avec l'appui du chef du département en charge de la DSI, jusqu'au bouclement du crédit.
 
-###### Art. 18 c) priorisation des projets[^15]
+###### Art. 18 c) priorisation des projets[^16]
 
 <sup>1</sup> Les demandes de nouveaux projets informatiques ou les projets et prestations informatiques existants nécessitant de nouvelles ressources financières et humaines, sont traités en règle générale dans le cadre de la procédure budgétaire (budget de fonctionnement, budget et plan d'investissement).
 
 <sup>2</sup> A cette fin, les services qualifient leurs demandes selon les critères d'opportunité fixés par le Conseil d'Etat. La DSI contrôle la qualification technique des demandes de projets, en examine l'opportunité de redimensionnement, en évalue la faisabilité technique, le degré de maturité et le degré d'intégration dans le plan directeur cantonal.
 
-<sup>3</sup> Compte tenu des projets en cours et des ressources à disposition, la DSI établit une proposition de classement des demandes des services qu'elle soumet au Collège des secrétaires généraux élargi à l'Ordre judiciaire.
+<sup>3</sup> Compte tenu des projets en cours et des ressources à disposition, la DSI établit une proposition de classement des demandes des services qu'elle soumet au Collège des secrétaires généraux élargi à l'Ordre judiciaire et au Secrétariat général du Grand Conseil.
 
 <sup>4</sup> Le Collège procède aux arbitrages nécessaires et émet un préavis sur le classement en vue d'une décision du Conseil d'Etat.
 
-###### Art. 19 d) processus projet informatique[^16]
+###### Art. 19 d) processus projet informatique[^17]
 
 <sup>1</sup> La DSI définit le processus de conduite et de déroulement des projets informatiques et en assure l'amélioration continue.
 
 # Chapitre IV Exploitation des systèmes informatiques et support aux utilisateurs
 
-###### Art. 20 Patrimoine informatique[^17]
+###### Art. 20 Patrimoine informatique[^18]
 
 <sup>1</sup> Dans le but d'assurer la maîtrise du patrimoine informatique, la DSI tient à jour notamment :
 
@@ -180,7 +188,7 @@ arrête
 
 <sup>3</sup> La DSI assure le maintien du bon fonctionnement des systèmes informatiques, y compris les évolutions mineures, dans le cadre des moyens disponibles.
 
-###### Art. 21 Acquisition de biens et services informatiques[^18]
+###### Art. 21 Acquisition de biens et services informatiques[^19]
 
 <sup>1</sup> La DSI assure l'ensemble des relations avec les fournisseurs de biens et de prestations en matière de technologies de l'information et de la communication. Elle gère l'ensemble des contrats correspondants.
 
@@ -203,18 +211,19 @@ arrête
 [^1]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 [^2]: Historique: Modif. 2 du 17.06.2026 (Modification Al. 1-2; entrée en vigueur au 01.07.2026; Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026)
 [^3]: Historique: Modif. 2 du 17.06.2026 (Modification Al. 3; entrée en vigueur au 01.07.2026; Modification Al. 3, Tiret 1-5; entrée en vigueur au 01.07.2026; Introduction Al. 3, Tiret 6; entrée en vigueur au 01.07.2026)
-[^4]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010; Introduction Art. 11a; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2, Tiret 3; entrée en vigueur au 01.07.2026)
+[^4]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2, Tiret 3; entrée en vigueur au 01.07.2026)
 [^5]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification tArt; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
 [^6]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
-[^7]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010; Introduction Art. 11a; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026; Modification Al. 1, Tiret 12; entrée en vigueur au 01.07.2026)
+[^7]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026; Modification Al. 1, Tiret 12; entrée en vigueur au 01.07.2026)
 [^8]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
 [^9]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
-[^10]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010; Introduction Art. 11a; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2, Tiret 3; entrée en vigueur au 01.07.2026)
+[^10]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 1; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2, Tiret 3; entrée en vigueur au 01.07.2026)
 [^11]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
-[^12]: Historique: Modif. 1 du 26.05.2010 (Introduction Art. 11a; entrée en vigueur au 01.06.2010; Modification Art. 15; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2; entrée en vigueur au 01.07.2026)
-[^13]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
+[^12]: Historique: Modif. 1 du 26.05.2010 (Introduction Art. 11a; entrée en vigueur au 01.06.2010)
+[^13]: Historique: Modif. 1 du 26.05.2010 (Modification Art. 15; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2; entrée en vigueur au 01.07.2026)
 [^14]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
-[^15]: Historique: Modif. 1 du 26.05.2010 (Introduction Art. 11a; entrée en vigueur au 01.06.2010; Modification Al. 3; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2-3; entrée en vigueur au 01.07.2026)
-[^16]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
-[^17]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026; Modification Al. 1, Tiret 3; entrée en vigueur au 01.07.2026; Modification Al. 2-3; entrée en vigueur au 01.07.2026)
-[^18]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification tArt; entrée en vigueur au 01.07.2026; Modification Al. 1-5; entrée en vigueur au 01.07.2026)
+[^15]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
+[^16]: Historique: Modif. 1 du 26.05.2010 (Modification Al. 3; entrée en vigueur au 01.06.2010) / Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 2-3; entrée en vigueur au 01.07.2026)
+[^17]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026)
+[^18]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification Al. 1; entrée en vigueur au 01.07.2026; Modification Al. 1, Tiret 3; entrée en vigueur au 01.07.2026; Modification Al. 2-3; entrée en vigueur au 01.07.2026)
+[^19]: Historique: Modif. 2 du 17.06.2026 (Introduction Art. 3, Al. 3, Tiret 6; entrée en vigueur au 01.07.2026; Modification tArt; entrée en vigueur au 01.07.2026; Modification Al. 1-5; entrée en vigueur au 01.07.2026)
