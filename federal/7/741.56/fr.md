@@ -4,26 +4,27 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Ordonnance du 3 septembre 2003 sur le registre automatisé des véhicules et des détenteurs de véhicules (Ordonnance sur le registre MOFIS)"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20081205-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-sur le registre automatisé des véhicules
-et des détenteurs de véhicules
+sur le registre automatisé des véhicules et
+des détenteurs de véhicules
 
 741.56
 
 (Ordonnance sur le registre MOFIS)
-du 3 septembre 2003 (Etat le 5 décembre 2008)
+du 3 septembre 2003 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
-vu les art. 104a, al. 6 et 7, et 106, al. 1, de la loi fédérale du 19 décembre 1958
-sur la circulation routière (LCR)1,
-vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992
-sur la protection des données (LPD)2,
+vu les art. 104a, al. 6 et 7, et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la
+circulation routière (LCR)1,
+vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992 sur la
+protection des données (LPD)2,
 arrête:
+
 Art. 1
 
 Objet
@@ -54,6 +55,11 @@ les données servant à l’identification principale du détenteur:
 1. le numéro d’identification attribué par le système (NIP),
 2. l’identification des registres cantonaux ou liechtensteinois;
 
+b.
+
+les données relatives au détenteur:
+1. nom/entreprise,
+
 RO 2003 3376
 1
 RS 741.01
@@ -66,28 +72,35 @@ RS 641.51
 
 741.56
 
+Circulation routière
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+
 4
 5
 6
 
 2
 
-Circulation routière
-
-b.
-
-les données relatives au détenteur:
-1. nom/entreprise,
-2. nom de naissance/autre nom,
-3. prénom(s),
-4. date de naissance,
-5. pays d’origine,
-6. sexe,
-7. langue,
-8. adresse du détenteur,
-9. adresse d’acheminement,
-10. adresse de contact,
-11. plaque de contrôle;
+nom de naissance/autre nom,
+prénom(s),
+date de naissance,
+pays d’origine,
+sexe,
+langue,
+adresse du détenteur,
+adresse d’acheminement,
+adresse de contact,
+plaque de contrôle;
 
 c.
 
@@ -125,20 +138,16 @@ les autres données nécessaires pour:
 selon l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)4,
 3. la tenue du contrôle du dédouanement et de l’imposition selon la Limpauto5,
 4. la perception de la redevance sur le trafic des poids lourds liée aux prestations selon la loi fédérale du 19 décembre 1997 relative à une redevance sur le trafic des poids lourds liée aux prestations (LRPL)6,
+5. la réquisition et la location des véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays,
+6. la recherche de personnes ou de véhicules.
 
 RS 741.41
 RS 641.51
 RS 641.81
 
+O sur le registre MOFIS
+
 741.56
-
-Registre MOFIS
-
-5.
-6.
-
-la réquisition et la location des véhicules pour l’armée, la protection civile et l’approvisionnement économique du pays,
-la recherche de personnes ou de véhicules.
 
 2 L’office détermine, en collaboration avec le DDPS, l’Administration fédérale des
 
@@ -174,6 +183,7 @@ concernant:
 8
 
 9
+10
 
 a.
 
@@ -191,18 +201,6 @@ d.
 
 tout retrait de la circulation et toute remise en circulation du véhicule;
 
-RS 361.0
-Nouvelle teneur selon le ch. I 18 de l'O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-RS 641.51
-
-3
-
-741.56
-
-Circulation routière
-
 e.
 
 toute modification technique du véhicule que le détenteur est tenu d’annoncer à l’autorité, conformément à l’art. 34, al. 2, OETV10;
@@ -210,6 +208,19 @@ toute modification technique du véhicule que le détenteur est tenu d’annonce
 f.
 
 tout retrait définitif d’un véhicule de la circulation.
+
+RS 361.0
+Nouvelle teneur selon le ch. I 18 de l’O du 15 oct. 2008 sur les adaptations découlant de
+la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le
+5 déc. 2008 (RO 2008 4943).
+RS 641.51
+RS 741.41
+
+3
+
+741.56
+
+Circulation routière
 
 6 Les autorités des cantons et de la Principauté de Liechtenstein compétentes pour
 
@@ -246,36 +257,55 @@ b.
 
 percevoir la redevance prévue selon la LRPL15.
 
-Art. 7
+Art. 716
 
 Reprise de données de MOFIS dans d’autres registres automatisés
 
-Les corps de police de Suisse et de la Principauté de Liechtenstein ainsi que les organes douaniers chargés des tâches de police routière peuvent reprendre des données
-de MOFIS dans leurs propres systèmes de données, dans la mesure où ils en garantissent la protection et les utilisent exclusivement en vue de dresser des rapports ou
-des procès-verbaux dans le cadre d’une recherche de personnes ou de véhicules ou
-d’une poursuite pénale.
+1 Les corps de police de Suisse et de la Principauté de Liechtenstein ainsi que les
 
-10
+organes douaniers chargés des tâches de police routière peuvent reprendre des données de MOFIS dans leurs propres systèmes de données, dans la mesure où ils en
+garantissent la protection et les utilisent exclusivement en vue de dresser des rapports ou des procès-verbaux dans le cadre d’une recherche de personnes ou de
+véhicules ou d’une poursuite pénale.
+2 Les données issues du registre MOFIS peuvent:
+
+a.
+
 11
 12
 13
 14
 15
+16
+17
 
 4
 
-RS 741.41
+être reprises dans le registre de saisie des accidents de la route, conformément à l’art. 1, let. a, de l’ordonnance du 14 avril 2010 sur le registre des
+accidents de la route (ORAR)17, aux fins suivantes:
+1. vérification et complètement des données du véhicule,
 RS 641.81
 RS 741.51
 RS 741.51
 RS 641.51
 RS 641.81
+Nouvelle teneur selon le ch. I de l’O du 14 avr. 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1657).
+RS 741.57
+
+O sur le registre MOFIS
+
+2.
+b.
 
 741.56
 
-Registre MOFIS
+recherche du numéro matricule du véhicule;
 
-Art. 7bis16
+être recoupées, sous une forme anonymisée, avec les données du registre
+d’analyse des accidents de la route, conformément à l’art. 1, let. b, de
+l’ORAR, dans le but de procéder à des analyses selon l’art. 17 ORAR.
+
+Art. 7bis18
 
 Echange de données avec les assureurs
 
@@ -284,7 +314,7 @@ Echange de données avec les assureurs
 a.
 
 les données au sens de l’annexe 1 de l’ordonnance du 20 novembre 1959 sur
-l’assurance des véhicules17;
+l’assurance des véhicules19;
 
 b.
 
@@ -312,8 +342,8 @@ les supprimer, ou il procède lui-même aux adaptations nécessaires après avoi
 contact avec l’organe en question.
 4 En cas d’inscription de données incomplètes ou erronées concernant la tenue du
 
-contrôle du dédouanement et de l’imposition selon la Limpauto18 ou la perception de
-la redevance selon la LRPL19, l’AFD demande à l’organe qui a introduit les données
+contrôle du dédouanement et de l’imposition selon la Limpauto20 ou la perception de
+la redevance selon la LRPL21, l’AFD demande à l’organe qui a introduit les données
 dans le système de les corriger, de les compléter ou de les supprimer, ou elle procède
 elle-même aux adaptations nécessaires après avoir pris contact avec l’organe en
 question.
@@ -323,18 +353,10 @@ Conservation des données
 
 Les données concernant les véhicules et les conducteurs doivent pouvoir être appelées en ligne durant les sept années qui suivent la mise hors circulation des véhicules
 en question, puis en mode autonome.
-Art. 10
-
-Droit à obtenir des renseignements et à faire rectifier les données
-
-1 Tout détenteur peut demander à l’autorité compétente pour délivrer et retirer le
-
-permis de circulation au lieu de stationnement du véhicule des renseignements sur
-des données concernant sa propre personne ou son véhicule.
-16
-17
 18
 19
+20
+21
 
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 109).
@@ -345,9 +367,16 @@ RS 641.81
 5
 
 741.56
+Art. 10
 
 Circulation routière
 
+Droit à obtenir des renseignements et à faire rectifier les données
+
+1 Tout détenteur peut demander à l’autorité compétente pour délivrer et retirer le
+
+permis de circulation au lieu de stationnement du véhicule des renseignements sur
+des données concernant sa propre personne ou son véhicule.
 2 Lorsqu’une personne est incapable de discernement, le droit à l’obtention de ren-
 
 seignements est également conféré à son représentant légal, mais exclusivement au
@@ -379,8 +408,8 @@ Sécurité des données et journalisation
 1 Afin de garantir la sécurité des données, les autorités ayant accès au registre sont
 
 tenues d’observer les dispositions de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données (OLPD)20 et du chapitre consacré à la sécurité
-informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale21.
+fédérale sur la protection des données (OLPD)22 et du chapitre consacré à la sécurité
+informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale23.
 2 Lors du traitement des données, le système journalise lui-même l’utilisateur qui a
 effectué les toutes dernières modifications et la date à laquelle celles-ci ont été opérées.
 
@@ -390,15 +419,8 @@ Contrôle interne de la protection des données
 
 Pour sauvegarder leurs données et les protéger contre tout traitement ou toute consultation ou soustraction non autorisés, les autorités ayant accès au registre prennent
 les mesures organisationnelles et techniques nécessaires.
-Art. 14
-
-Responsabilité et surveillance
-
-1 La responsabilité de l’exactitude et de l’actualité des données saisies est assumée
-
-par l’organe qui introduit les données dans le système.
-20
-21
+22
+23
 
 6
 
@@ -406,10 +428,17 @@ RS 235.11
 [RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
 (RS 172.010.58).
 
+O sur le registre MOFIS
+
+Art. 14
+
 741.56
 
-Registre MOFIS
+Responsabilité et surveillance
 
+1 La responsabilité de l’exactitude et de l’actualité des données saisies est assumée
+
+par l’organe qui introduit les données dans le système.
 2 L’Office fédéral de l’informatique et de la télécommunication est responsable de
 
 l’entretien technique, du respect des exigences en matière de sécurité et de la gestion
@@ -425,14 +454,14 @@ Art. 16
 Communication de données à des fins statistiques ou de recherche
 
 La communication de données saisies dans le registre MOFIS à des fins statistiques
-ou de recherche se fonde sur les dispositions de la LPD et de l’OPD22 ainsi que sur
-la loi fédérale du 9 octobre 1992 sur la statistique fédérale23 et sur l’ordonnance du
-30 juin 1993 concernant l’exécution des relevés statistiques fédéraux24.
+ou de recherche se fonde sur les dispositions de la LPD et de l’OPD24 ainsi que sur
+la loi fédérale du 9 octobre 1992 sur la statistique fédérale25 et sur l’ordonnance du
+30 juin 1993 concernant l’exécution des relevés statistiques fédéraux26.
 Art. 17
 
 Communication de données à des particuliers
 
-Sous réserve de l’art. 126, al. 1 et 2, OAC25, il n’est permis de communiquer des
+Sous réserve de l’art. 126, al. 1 et 2, OAC27, il n’est permis de communiquer des
 données saisies dans le registre MOFIS à des personnes autres que le détenteur, que:
 a.
 
@@ -460,22 +489,15 @@ seront raccordés en ligne au registre MOFIS.
 gne au registre MOFIS reprennent, du rapport d’expertise présenté par le détenteur,
 les données nécessaires pour accomplir leur tâches, jusqu’à ce que le raccordement
 ait été établi. Elles communiquent à l’office au minimum une fois par semaine:
-a.
 
-22
-23
 24
 25
 26
-
-toute immatriculation effectuée pour la première fois, au moyen du rapport
-d’expertise prévu à l’art. 75, al. 1, OAC26 et d’une copie de l’attestation
-d’assurance;
+27
 
 RS 235.11
 RS 431.01
 RS 431.012.1
-RS 741.51
 RS 741.51
 
 7
@@ -483,6 +505,12 @@ RS 741.51
 741.56
 
 Circulation routière
+
+a.
+
+toute immatriculation effectuée pour la première fois, au moyen du rapport
+d’expertise prévu à l’art. 75, al. 1, OAC28 et d’une copie de l’attestation
+d’assurance;
 
 b.
 
@@ -504,7 +532,7 @@ de l’ancienne attestation d’assurance, et toute remise en circulation du vé
 e.
 
 toute modification technique du véhicule que le détenteur est tenu
-d’annoncer à l’autorité conformément à l’art. 34, al. 2, OETV27, au moyen
+d’annoncer à l’autorité conformément à l’art. 34, al. 2, OETV29, au moyen
 du rapport d’expertise prévu à l’art. 75, al. 3, OAC.
 
 3 S’agissant des remorques, il y a lieu d’annoncer aux autorités visées à l’al. 1 dont
@@ -520,8 +548,8 @@ fixée.
 5 Les autorités des cantons et de la Principauté de Liechtenstein compétentes pour
 
 délivrer et retirer les permis de circulation dont les systèmes ne sont pas encore raccordés à MOFIS communiquent quotidiennement à l’AFD les données nécessaires
-pour la tenue des contrôles du dédouanement et de l’imposition selon la Limpauto28
-et de la perception de la redevance selon la LRPL29, et cela jusqu’à ce que le raccordement ait été établi.
+pour la tenue des contrôles du dédouanement et de l’imposition selon la Limpauto30
+et de la perception de la redevance selon la LRPL31, et cela jusqu’à ce que le raccordement ait été établi.
 6 Jusqu’au 31 décembre 2004, l’exploitation de l’actuelle banque de données MOFIS
 
 relève de la compétence de la direction de l’informatique du DDPS.
@@ -531,12 +559,14 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2003.
 
-27
 28
 29
+30
+31
 
 8
 
+RS 741.51
 RS 741.41
 RS 641.51
 RS 641.81
