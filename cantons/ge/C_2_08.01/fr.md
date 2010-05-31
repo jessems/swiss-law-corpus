@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170035/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/170036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Titre I Autorités compétentes
 Art. 1 Autorités compétentes
-1 Le département de l’instruction publique, de la culture et du sport (8), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de
+1 Le département de l’instruction publique, de la culture et du sport (9), soit pour lui l’office pour l’orientation, la formation professionnelle et continue (ci-après : l’office), est chargé de
 l’application de la loi sur la formation continue des adultes, du 18 mai 2000 (ci-après : la loi) ainsi que du présent règlement. (4)
 2 A cette fin, l’office collabore avec les services de l’Etat.
 3 Sont réservées les compétences dévolues par la loi et le présent règlement au service des allocations d’études et d’apprentissage (ci-après : service).
@@ -69,7 +69,7 @@ d) de la Communauté genevoise d’action syndicale;
 e) des établissements d’enseignement de droit public;
 f) d’une institution de formation continue réputée d’utilité publique;
 g) d’une institution privée de formation continue.
-3 Les membres du Conseil sont nommés pour 4 ans par le Conseil d'Etat. Ils peuvent s'adjoindre des experts qui participent aux séances du Conseil avec voix consultative. (2)
+3 Les membres du Conseil sont nommés par le Conseil d'Etat. Ils peuvent s'adjoindre des experts qui participent aux séances du Conseil avec voix consultative. (8)
 4 Le Conseil désigne pour deux ans sa présidente ou son président parmi les membres visés sous lettres c à g de l’alinéa 2.
 5 La direction de l’organe de certification/qualité participe aux séances du Conseil.
 Art. 6 Modalités d’évaluation à l’admission
@@ -113,7 +113,7 @@ Art. 11(3) Principe
 2 La reconnaissance et la validation des acquis permet d'obtenir une attestation de qualification.
 3 L'attestation de qualification peut avoir valeur de tout ou partie d'un diplôme officiel si les conditions pour son obtention sont réalisées.
 4 Le chèque annuel de formation prévu à l'article 9 de la loi peut être utilisé pour contribuer au financement de la procédure de reconnaissance et validation des acquis. Le coût de
-cette procédure est fixé, chaque année, par le département de l’instruction publique, de la culture et du sport (8), sur proposition du centre de bilan de Genève.
+cette procédure est fixé, chaque année, par le département de l’instruction publique, de la culture et du sport (9), sur proposition du centre de bilan de Genève.
 Art. 12(3) Procédure de reconnaissance et de validation des acquis
 La procédure en vue de la reconnaissance et de la validation des acquis comporte les 5 étapes suivantes :
 a) le bilan de compétences: identification des compétences développées dans le cadre des activités personnelles et professionnelles;
@@ -318,9 +318,11 @@ Entrée en vigueur
 01.05.2009
 
 24.06.2009
+10.03.2010
 18.05.2010
 
 02.07.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -335,4 +337,5 @@ a. : 14, 15
 6. n.t. : 19/3;
 Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 7. n. : 21/2, (d. : 33 >> 35) 33, 34
-8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
+8. n.t. : 5/3
+9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
