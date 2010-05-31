@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/179554/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -69,17 +69,9 @@ d'attributions.
 a) le président;
 b) 6 membres pour siéger à l'assemblée générale de la Société de la Loterie de la Suisse romande (ci-après : la Loterie romande) en qualité de sociétaires représentant le canton
 de Genève.
-Art. 11 Durée du mandat et rémunération
-1 Le mandat des membres de l'organe de répartition est de 4 ans, renouvelable.
-2 La rémunération des membres de l'organe de répartition est fixée par le Conseil d'Etat.
-Art. 12 Secret de fonction et devoirs généraux
-1 Les membres de l'organe de répartition sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leurs attributions.
-2 Ils exercent leurs tâches avec toute la diligence nécessaire et veillent à l'application et au respect des dispositions légales.
-3 Ils doivent assister assidûment aux travaux de l'organe de répartition et demeurer disponibles pour les travaux de celui-ci.
-4 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, concernant les causes de récusation des membres des autorités administratives sont applicables par
-analogie aux membres de l'organe de répartition.
-5 Les membres peuvent être révoqués en tout temps, par le Conseil d'Etat, notamment en cas de commission d'un acte grave, de violation du secret de fonction, de manquement aux
-devoirs généraux ou de fonction, d'incapacité de gérer ou de manque d'assiduité aux séances.
+Art. 11(1) Rémunération
+Les membres de l’organe de répartition sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
+Art. 12(1)
 Art. 13 Attributions
 L'organe de répartition a notamment pour tâches :
 a) d'étudier les demandes de dons qui lui sont adressées et de proposer périodiquement au Conseil d'Etat la répartition des bénéfices d'exploitation de la Loterie romande
@@ -94,7 +86,6 @@ médicaux, du 4 décembre 1997;
 g) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département;
 h) d'établir et de publier un rapport annuel, conformément à l'article 9 du présent règlement.
 Art. 14 Critères de répartition
-
 1 Dans l'élaboration de ses propositions d'attributions des bénéfices de la Loterie romande, l'organe de répartition applique les conditions-cadres intercantonales, ainsi que les critères
 du présent règlement.
 2 Les bénéfices ne peuvent être attribués qu'en faveur de la bienfaisance ou de l'utilité publique; ils ne peuvent être destinés à assurer l'exécution d'obligations légales, de droit public,
@@ -103,6 +94,7 @@ au sens de l'article 5 de la loi fédérale.
 les domaines de la vie culturelle ou artistique, de la santé, du handicap et du sport, de l'aide sociale, de la formation et de la recherche, de la conservation des monuments et des sites
 ainsi que dans la protection de la nature et de l'environnement.
 4 Vise un but de bienfaisance toute activité destinée à améliorer la situation matérielle d'un nombre déterminé de personnes dans le besoin.
+
 5 Nul ne peut se prévaloir d'un droit à l'attribution de montants en provenance du fonds.
 Art. 15 Compétences du Conseil d'Etat
 1 Le Conseil d'Etat décide les attributions au vu des propositions de l'organe de répartition.
@@ -129,10 +121,17 @@ I 3 15.05
 
 R relatif à la répartition des bénéfices de la Loterie romande
 
-Modification : néant
-
 Date d'adoption
-23.11.2009
 
 Entrée en vigueur
+
+23.11.2009
+
 01.12.2009
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 11; a. : 12
