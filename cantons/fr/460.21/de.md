@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "460.21"
 title: "Verordnung über den kantonalen Sportfonds"
 lang: "de"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/19775/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/19779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4573"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ vom 27. Mai 2003
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 11 Abs. 4 des Lotteriegesetzes vom 14. Dezember
 2000;
-gestützt auf Artikel 1 Abs. 2 des Beschlusses vom 6. Februar 1995 über
-das Amt für Sport und die kantonale Kommission für Sport und
+gestützt auf Artikel 1 Abs. 2 des Beschlusses vom 6. Februar 1995 über das
+Amt für Sport und die kantonale Kommission für Sport und
 Sporterziehung;
 in Erwägung:
 Aufgrund des Lotteriegesetzes fliessen der Sportförderung finanzielle
@@ -31,7 +31,9 @@ Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
+
 Schaffung
+
 Es wird ein kantonaler Sportfonds (der Fonds) geschaffen.
 Art. 2
 Ziele
@@ -48,35 +50,45 @@ nationalen Kader oder dem Stamm einer Nationalliga-A-Mannschaft
 angehören.
 b) den Sport allgemein oder speziell zu fördern in Bereichen, die nicht
 oder ungenügend von J+S und Sport-Toto abgedeckt sind.
+
 1
 
 460.21
 Art. 3
+
 Herkunft der Mittel
+
 Der Fonds wird geäufnet durch:
 a) die im Voranschlag der Direktion für Erziehung, Kultur und Sport (die
 Direktion) vorgesehenen Beträge aus den Abgaben auf Spielen und
 Lotterien;
-b) die Vermächtnisse, Schenkungen und Zuwendungen zu seinen
-Gunsten;
+b) die Vermächtnisse, Schenkungen und Zuwendungen zu seinen Gunsten;
 c) den Ertrag des Fondsvermögens;
 d) weitere Mittel, die ihm zugewiesen werden.
 Art. 4
+
 Zuständigkeit
+
 Die Direktion entscheidet über die Verwendung des Fonds. Über Beträge
-von mehr als 10 000 Franken entscheidet jedoch der Staatsrat.
+von mehr als 50 000 Franken entscheidet jedoch der Staatsrat.
 Art. 5
+
 Gesuche
-1 Die begründeten Gesuche sind schriftlich an das Amt für Sport zu
-richten.
+
+1 Die begründeten Gesuche sind schriftlich an das Amt für Sport zu richten.
 2 Das Amt leitet die Gesuche mit einem Antrag an die Direktion weiter.
-3 Das Amt kann von sich aus der Direktion Anträge für die Gewährung
-von Beiträgen machen.
+3 Das Amt kann von sich aus der Direktion Anträge für die Gewährung von
+
+Beiträgen machen.
 Art. 6
+
 Verwaltung
+
 Der Fonds wird von der Finanzverwaltung verwaltet.
 Art. 7
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Juni 2003 in Kraft.
 
 2
