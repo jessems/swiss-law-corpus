@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.112"
 title: "Wildschadenreglement"
 lang: "de"
-version: "1991-03-22"
-source: "https://www.lexfind.ch/tolv/82119/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/82120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16662"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Wildschadenreglement
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 45 der kantonalen Jagd- und Wildschutzverordnung (JV) vom
-2
-20. Dezember 1989
+20. Dezember 1989 2
 
 beschliesst:
 I. Wildschadenverhütung
@@ -27,17 +26,16 @@ I. Wildschadenverhütung
 
 Grundsatz
 
-1
-
-Der Kanton sorgt durch die Jagd sowie durch die Pflege und Nutzung der Lebensräume für Wildbestände, die an Wald und landwirtschaftlichen Kulturen
+Der Kanton sorgt durch die Jagd sowie durch die Pflege und Nutzung der
+Lebensräume für Wildbestände, die an Wald und landwirtschaftlichen Kulturen
 keine übermässigen Schäden verursachen (§ 44 Abs. 1 JV).
 2
 Die Grundstückeigentümer haben zur Verhütung von Wildschäden die zumutbaren Abwehr- und Selbsthilfemassnahmen zu treffen. Zumutbar ist insbesondere die nachhaltig wirksame Einzäunung von gefährdeten Intensivkulturen, Pflanzungen und Nutztierhaltungen.
+1
+
 §2
 
 Beiträge
-
-1
 
 Wildschadenverhütungsbeiträge werden in erster Linie an Massnahmen der
 Waldwirtschaft, die dem Schutz der natürlichen und künstlichen Verjüngung
@@ -52,6 +50,8 @@ a) für Massnahmen der Waldwirtschaft zwischen 30 Prozent und 80 Prozent;
 b) für andere Massnahmen zwischen 30 Prozent und 60 Prozent.
 4
 An Einzäunungen von Hausgärten und an Einrichtungen zur Tierhaltung werden keine Beiträge gewährt.
+1
+
 II. Wildschadenvergütung
 
 A. Grundsatz
@@ -60,24 +60,22 @@ A. Grundsatz
 Beitragswürdige Schäden
 
 1
-
 Schadenbeiträge werden nur an direkte Schäden ausgerichtet. Indirekte Kosten
 wie Umtriebe, Arbeitsaufwand und dergleichen werden nicht vergütet.
 2
 Keine Beiträge werden an Schäden ausgerichtet, welche durch Unterlassung
 von zumutbaren oder angeordneten Schutzmassnahmen eingetreten sind.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2011
 
 1
 
 761.112
 
 B. Landwirtschaft
-§4
+§43
 
 Vergütung
-
-1
 
 Der Kanton vergütet den durch jagdbares Wild verursachten Schaden an landwirtschaftlichen Kulturen und Nutztieren.
 2
@@ -90,6 +88,11 @@ a) für Äsungsschäden zwischen 50 Prozent und 90 Prozent;
 b) für Schäden an landwirtschaftlichen Kulturen und an Nutztieren zwischen
 50 Prozent und 80 Prozent;
 c) für weitere vergütungswürdige Schäden zwischen 50 Prozent und 70 Prozent.
+5
+Der Kanton vergütet den durch die geschützte Tierart Wolf verursachten Schaden, soweit er nicht vom Bund übernommen wird. Dabei richtet er sich nach der
+jeweils aktuellen Einschätztabelle der nationalen Zuchtverbände. Ein Selbstbehalt fällt weg.
+1
+
 §5
 
 Ausnahmen
@@ -111,10 +114,10 @@ C. Forstwirtschaft
 Vergütung
 
 1
-
 Durch jagdbares Wild verursachter Verbiss-, Fege- und Schälschaden an Waldbeständen wird vom Kanton angemessen vergütet.
 2
 Die Vergütungen betragen zwischen 20 Prozent und 80 Prozent des ausgewiesenen Schadens, nach Abzug allfälliger Drittbeiträge.
+
 §7
 
 Ausnahmen
@@ -122,44 +125,43 @@ Ausnahmen
 Keine Vergütung wird geleistet an Schäden,
 a) die zufolge Unterlassung der forstlich angeordneten Abwehrmassnahmen
 entstanden sind;
-b) die in Weidwaldungen, Waldungen mit Weidgang, in Baumschulen sowie in
-Waldungen des Kantons, der Bezirke und der Gemeinden verursacht werden.
 2
 
 761.112
+b) die in Weidwaldungen, Waldungen mit Weidgang, in Baumschulen sowie in
+Waldungen des Kantons, der Bezirke und der Gemeinden verursacht werden.
 III. Verfahren
 §8
 
 Grundsatz
 
 1
-
 Wer Vergütungen beansprucht, muss den Schaden beweisen. Er hat dem gebietszuständigen Wildhüter unverzüglich Meldung zu erstatten und ihm alle
 Unterlagen zur Verfügung zu stellen, die zur Abklärung des Schadens von Bedeutung sind.
 2
 Für Beiträge an Wildschadenverhütungsmassnahmen ist zuhanden der Wildschadenkommission ein Gesuch einzureichen, das zumindest die vorgesehenen
 Massnahmen, die Kosten, die Beiträge Dritter und den Zweck enthält.
+
 §9
 
 Schadenaufnahme
 
 1
-
 Der Schaden wird vom Wildhüter anhand eines Formulars, das vom Geschädigten gegengezeichnet werden muss, aufgenommen.
 2
 Bei grössern landwirtschaftlichen Schäden ist ein Sachverständiger und bei
 forstwirtschaftlichen Schäden jeweils der Revierförster als Schätzer beizuziehen.
+
 § 10
 
 Wildschadenkommission
 
-1
-
-Die Wildschadenkommission prüft die eingegangenen Gesuche und entscheidet
-über die Ausrichtung der Beiträge und Vergütungen.
+Die Wildschadenkommission prüft die eingegangenen Gesuche und entscheidet über die Ausrichtung der Beiträge und Vergütungen.
 2
 Sie beurteilt die Gesuche auf der Basis der Wegleitungen und Richtlinien der
 schweizerischen Fachverbände.
+1
+
 IV. Rechtsmittel
 § 11
 
@@ -172,31 +174,29 @@ V. Schlussbestimmung
 Inkraftsetzung; Veröffentlichung
 
 1
-
 Dieses Reglement tritt mit der Veröffentlichung im Amtsblatt in Kraft. Auf
-3
-diesen Zeitpunkt hin wird das Wildschadenreglement vom 17. Dezember 1979
+diesen Zeitpunkt hin wird das Wildschadenreglement vom 17. Dezember 1979 4
 aufgehoben.
 2
-4
-Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
+Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten 5 in die
 Gesetzsammlung aufgenommen.
 
-1
-2
-
-GS 18-120.
-SRSZ 761.110.
-
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 3
 
 761.112
+1
+
+GS 18-120 mit Änderung vom 11. Mai 2010 (GS 22-103).
+SRSZ 761.110.
 3
+Abs. 5 neu eingefügt am 11. Mai 2010.
 4
-
-4
-
 Abl 1981 195.
-Am 22. März 1991 in Kraft getreten.
+5
+Am 22. März 1991 in Kraft getreten; Änderung vom 11. Mai 2010 am 1. Juni 2010 (Abl 2010
+1170).
+2
+
+4
