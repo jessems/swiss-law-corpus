@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "761.112"
 title: "Wildschadenreglement"
 lang: "de"
-version: "1991-03-22"
-source: "https://www.lexfind.ch/tolv/82119/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/82120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16662"
 format: "pdf-layout"
 ---
@@ -52,7 +52,7 @@ beschliesst:
 
 ## B. Landwirtschaft
 
-###### § 4 Vergütung
+###### § 4[^3] Vergütung
 
 <sup>1</sup> Der Kanton vergütet den durch jagdbares Wild verursachten Schaden an landwirtschaftlichen Kulturen und Nutztieren.
 
@@ -65,6 +65,8 @@ beschliesst:
 - a) für Äsungsschäden zwischen 50 Prozent und 90 Prozent;
 - b) für Schäden an landwirtschaftlichen Kulturen und an Nutztieren zwischen 50 Prozent und 80 Prozent;
 - c) für weitere vergütungswürdige Schäden zwischen 50 Prozent und 70 Prozent.
+
+<sup>5</sup> Der Kanton vergütet den durch die geschützte Tierart Wolf verursachten Schaden, soweit er nicht vom Bund übernommen wird. Dabei richtet er sich nach der jeweils aktuellen Einschätztabelle der nationalen Zuchtverbände. Ein Selbstbehalt fällt weg.
 
 ###### § 5 Ausnahmen
 
@@ -124,11 +126,12 @@ Gegen Verfügungen der Wildschadenkommission kann gemäss den Bestimmungen über
 
 ###### § 12 Inkraftsetzung; Veröffentlichung
 
-<sup>1</sup> Dieses Reglement tritt mit der Veröffentlichung im Amtsblatt in Kraft. Auf diesen Zeitpunkt hin wird das Wildschadenreglement vom 17. Dezember 1979[^3] aufgehoben.
+<sup>1</sup> Dieses Reglement tritt mit der Veröffentlichung im Amtsblatt in Kraft. Auf diesen Zeitpunkt hin wird das Wildschadenreglement vom 17. Dezember 1979[^4] aufgehoben.
 
-<sup>2</sup> Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^4] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Das Reglement wird im Amtsblatt veröffentlicht und nach Inkrafttreten[^5] in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-120.
+[^1]: GS 18-120 mit Änderung vom 11. Mai 2010 (GS 22-103).
 [^2]: SRSZ 761.110.
-[^3]: Abl 1981 195.
-[^4]: Am 22. März 1991 in Kraft getreten.
+[^3]: Abs. 5 neu eingefügt am 11. Mai 2010.
+[^4]: Abl 1981 195.
+[^5]: Am 22. März 1991 in Kraft getreten; Änderung vom 11. Mai 2010 am 1. Juni 2010 (Abl 2010 1170).
