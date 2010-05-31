@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126221/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/126241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
-1.1 Objet, champ d’application et définitions
+1.1 Objet, champ d'application et définitions
 Art. 1
 Objet et but
 1 La présente loi constitue le fondement de la politique cantonale en matière de personnel et régit les
@@ -279,7 +279,7 @@ traitement. Le canton continue de payer les cotisations de l’employeur et de l
 2.2 Rapports de travail des employés et employées [Teneur du 2. 4. 2008]
 2.2.1 Création et durée des rapports de travail [Teneur du 2. 4. 2008]
 Art. 16 [Teneur du 2. 4. 2008]
-Contrat de travail[Teneur du 2. 4. 2008]
+Contrat de travail [Teneur du 2. 4. 2008]
 1 Les rapports de travail des employés et employées sont créés par contrat de droit public écrit.
 2 Le Conseil-exécutif réglemente par voie d’ordonnance les principaux éléments du contrat et les
 
@@ -314,14 +314,15 @@ service compétent de la Direction des finances. Le contrat de travail est concl
 de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est
 concernée.
 Art. 19
-Autorité d’engagement [Teneur du 2. 4. 2008]
-1 Le Conseil-exécutif, la Cour suprême, le Tribunal administratif et les autres autorités de justice
+Autorité d'engagement [Teneur du 2. 4. 2008]
+1 Le Conseil-exécutif, la Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres
 
-administrative indépendantes de l’administration, ainsi que les établissements dotés de la personnalité
-juridique régis par la présente loi sont des autorités d’engagement [Teneur du 2. 4. 2008] .
-2 Le Conseil-exécutif peut déléguer sa compétence aux Directions et à la Chancellerie d’Etat. Celles-ci
+autorités de justice administrative indépendantes de l'administration et le Parquet général ainsi que les
+établissements dotés de la personnalité juridique régis par la présente loi sont des autorités
+d'engagement. [Teneur du 11. 6. 2009]
+2 Le Conseil-exécutif peut déléguer sa compétence aux Directions et à la Chancellerie d'Etat. Celles-ci
 
-peuvent, par voie d’ordonnance, déléguer cette compétence aux unités administratives qui leur sont
+peuvent, par voie d'ordonnance, déléguer cette compétence aux unités administratives qui leur sont
 subordonnées.
 3 La Cour suprême peut déléguer sa compétence aux tribunaux de première instance.
 
@@ -354,7 +355,6 @@ engage en règle générale les employés et employées à l’essai. [Teneur du
 2 Pendant la période probatoire, les parties peuvent en tout temps résilier les rapports de travail pour la fin
 
 d’un mois. Le délai de préavis est de sept jours durant le premier mois et d’un mois durant le reste de la
-
 période probatoire.
 3 La période probatoire dure six mois au plus, sous réserve de l’alinéa 4. Si la résiliation n’a pas été
 
@@ -420,6 +420,7 @@ Un engagement à durée déterminée prend fin sans préavis au terme de celle-c
 Art. 27a [Introduit le 2. 4. 2008]
 Convention de départ
 1 D’un commun accord, il peut être mis fin aux rapports de travail par une convention de départ.
+
 2 Des dérogations à la présente loi sont admises quant au délai de préavis (art. 25, al. 1) et à l’indemnité
 
 de départ (art. 32), le montant de celle-ci ne devant par ailleurs pas excéder le maximum prévu par la loi.
@@ -502,7 +503,6 @@ que l’employé ou l’employée ne peut pas être mutée au sens de l’articl
 
 personnel et à éviter dans la mesure du possible des licenciements faisant suite à des suppressions de
 postes ou à les accompagner d’un volet social par le biais du financement de mesures de soutien.
-
 Art. 31
 Poste acceptable
 1 Un poste est considéré comme acceptable lorsque les conditions suivantes sont remplies de manière
@@ -570,9 +570,9 @@ Art. 34
 Licenciement non fautif
 Lorsque les rapports de travail sont résiliés conformément à l’article 30, et qu’aucun autre poste
 acceptable au sens de l’article 31 n’a pu être offert à la personne concernée, le licenciement est considéré
+
 comme non fautif.
 Art. 35
-
 Détermination de la faute en matière de prévoyance
 1 Si l’autorité d'engagement [Teneur du 2. 4. 2008] résilie les rapports de travail, elle détermine si le
 
@@ -596,7 +596,7 @@ Financement des frais
 Le canton indemnise la CPB et la CACEB pour les prestations supplémentaires et les pertes de recettes
 résultant des droits à des rentes particulières en vertu de l’article 33, ainsi que les charges administratives
 supplémentaires qui leur ont été occasionnées.
-2.3 Rapports de travail des membres d’autorité à titre principal et des ecclésiastiques
+2.3 Rapports de travail des membres d'autorité à titre principal et des ecclésiastiques
 Art. 37
 Organe de nomination, période de fonction
 1 Les organes de nomination des membres d’autorité à titre principal sont le peuple, le Grand Conseil ou
@@ -609,30 +609,30 @@ principal sont établis pour une période de fonction de quatre ans. Si l’éle
 en cours de période, elle est valable jusqu’à la fin de celle-ci.
 Art. 38
 Autorité de surveillance
-1 La surveillance des membres d’autorité à titre principal est réglementée comme suit:
+1 La surveillance des membres d'autorité à titre principal est réglementée comme suit:
 
 a
 
 les membres de la Cour suprême, du Tribunal administratif et des autres autorités de justice
-administrative indépendantes de l’administration ainsi que le procureur général ou la procureure
+administrative indépendantes de l'administration ainsi que le procureur général ou la procureure
 générale sont soumis à la surveillance de la Commission de justice du Grand Conseil;
 
 b
 
-les membres des tribunaux de première instance, des autorités d’instruction et du Ministère
+les membres des tribunaux de première instance, des autorités d'instruction et du Ministère
 public sont soumis à la surveillance de la Cour suprême ou de ses sections, pour ce qui
-concerne leurs fonctions d’organes judiciaires;
+concerne leurs fonctions d'organes judiciaires;
 
 c
 
-le chancelier ou la chancelière d’Etat, le ou la secrétaire du parlement ainsi que le délégué ou la
+le chancelier ou la chancelière d'Etat, le ou la secrétaire du parlement ainsi que le délégué ou la
 déléguée à la protection des données sont soumis à la surveillance de la Commission de haute
 surveillance du Grand Conseil; [Teneur du 31. 3. 2008]
 
 d
 
-le chef ou la cheffe du Contrôle des finances est soumise à la surveillance de la Commission de
-pilotage du Grand Conseil;
+le chef ou la cheffe du Contrôle des finances est soumise à la surveillance de la Commission des
+finances [Teneur du 19. 1. 2009] du Grand Conseil;
 
 e
 
@@ -646,9 +646,9 @@ la législation spéciale désigne au surplus les autorités compétentes.
 
 des affaires communales et des affaires ecclésiastiques.
 Art. 39
+
 Résiliation par achèvement de la période de fonction
 1 Les rapports de travail s’achèvent à la fin de la période de fonction.
-
 2 Lorsque la Cour suprême envisage de ne pas reconduire la nomination d’un membre d’autorité à titre
 
 principal, elle en informe la personne concernée au moins six mois avant l’échéance de la période de
@@ -662,52 +662,52 @@ moins trois mois. Il incombe à l’autorité de surveillance de l’accepter ou
 moins que des motifs impératifs d’intérêt public ne s’y opposent. La démission ne peut intervenir que pour
 la fin d’un mois.
 Art. 41
-Révocation de membres d’autorité
+Révocation de membres d'autorité
 1 La résiliation des rapports de travail en cours de période de fonction est prononcée par jugement du
 
-tribunal de révocation, sur proposition de l’autorité compétente.
+tribunal de révocation, sur proposition de l'autorité compétente.
 2 La Cour suprême fait office de tribunal de révocation pour les membres et les membres suppléants du
 
 Tribunal administratif, les membres du Tribunal arbitral des assurances sociales, les membres des
-tribunaux de première instance, les autorités d’instruction ainsi que les membres du Ministère public. Le
+tribunaux de première instance, les autorités d'instruction ainsi que les membres du Ministère public. Le
 Tribunal administratif est compétent dans tous les autres cas.
-3 L’autorité conformément à l’alinéa 4 propose la révocation si, pour cause d’incapacité, de performances
+3 L'autorité conformément à l'alinéa 4 propose la révocation si, pour cause d'incapacité, de performances
 
 durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un
-autre juste motif, il paraît inacceptable que la personne concernée continue d’exercer ses fonctions.
+autre juste motif, il paraît inacceptable que la personne concernée continue d'exercer ses fonctions.
 4 Sont compétents pour proposer la révocation
 
 a
 
 la Commission de justice du Grand Conseil pour ce qui concerne les membres de la Cour
 suprême et du Tribunal administratif, les membres des tribunaux de première instance, le
-procureur général ou la procureure générale, les juges d’instruction, les procureurs et les
+procureur général ou la procureure générale, les juges d'instruction, les procureurs et les
 procureures, les présidents et présidentes des tribunaux des mineurs, les procureurs et
 procureures des mineurs, les membres du Tribunal arbitral des assurances sociales, les juges à
 fonction principale et les membres de la Commission des recours en matière fiscale, le président
-ou la présidente et les membres [Teneur du 22. 11. 2007] de la Commission d’estimation en
-matière d’expropriation, de la Commission des améliorations foncières et de la Commission des
-recours en matière de mesures à l’égard des conducteurs de véhicules, les juges suppléants de
+ou la présidente et les membres [Teneur du 22. 11. 2007] de la Commission d'estimation en
+matière d'expropriation, de la Commission des améliorations foncières et de la Commission des
+recours en matière de mesures à l'égard des conducteurs de véhicules, les juges suppléants de
 la Cour suprême et du Tribunal administratif, les juges exerçant leur fonction à titre accessoire
 ainsi que le président ou la présidente et les membres de la Commission de recours en matière
-de privation de liberté à des fins d’assistance;
+de privation de liberté à des fins d'assistance;
 
 b
 
 la Commission de haute surveillance du Grand Conseil pour ce qui concerne le chancelier ou la
-chancelière d’Etat, le ou la secrétaire du parlement ainsi que le délégué ou la déléguée à la
+chancelière d'Etat, le ou la secrétaire du parlement ainsi que le délégué ou la déléguée à la
 protection des données; [Teneur du 31. 3. 2008]
 
 c
 
-la Commission de pilotage du Grand Conseil pour ce qui concerne le chef ou la cheffe du
-Contrôle des finances;
+la Commission des finances [Teneur du 19. 1. 2009] du Grand Conseil pour ce qui concerne le
+chef ou la cheffe du Contrôle des finances;
 
 d
 
 le Conseil-exécutif pour ce qui concerne les préfets et les préfètes.
 
-5 Si une procédure ne débouche pas sur la révocation et que la personne concernée s’est fait représenter
+5 Si une procédure ne débouche pas sur la révocation et que la personne concernée s'est fait représenter
 
 en justice par un avocat ou une avocate, elle a droit à des dépens.
 Art. 42
@@ -717,6 +717,7 @@ d’ecclésiastiques par voie de décision, sur proposition du conseil de parois
 ecclésiastique supérieure.
 Art. 43
 Conséquences d’une révocation, d’une non-réélection ou d’une non-reconduction de la nomination non
+
 fautive
 1 En cas de révocation, de non-réélection ou de non-reconduction de la nomination non fautive, les
 
@@ -773,6 +774,7 @@ Evaluation de la hiérarchie
 Les Directions et la Chancellerie d’Etat peuvent instaurer des systèmes et instruments d’évaluation des
 supérieurs hiérarchiques afin de garantir la qualité de l’encadrement.
 Art. 50
+
 Certificat de travail
 1 Les agents et les agentes peuvent demander en tout temps un certificat portant sur la nature et la durée
 
@@ -831,8 +833,8 @@ Art. 56
 Participation à la formation
 Le Conseil-exécutif règle, par voie d’ordonnance, l’éventualité et les modalités d’une obligation des
 agents et des agentes de collaborer à la formation d’apprentis et d’apprenties ainsi que de stagiaires.
-Art. 57
 
+Art. 57
 Horaire de travail et formes de travail
 Le Conseil-exécutif fixe l’horaire de travail et les formes de travail par voie d’ordonnance. Il est en
 particulier habilité à différencier les diverses catégories de personnel et à adopter des réglementations
@@ -911,6 +913,7 @@ une indemnisation équitable dans les six mois suivant cette communication.
 partiellement aux droits de l’employeur.
 Art. 61
 Interdiction d’accepter des dons
+
 1 Il est interdit aux agents et aux agentes d’accepter ou de se faire promettre, pour eux-mêmes ou pour
 
 d’autres personnes, des dons ou autres avantages qui ont ou qui pourraient avoir un rapport avec leur
@@ -984,8 +987,8 @@ Congé de maternité
 Les agentes ont droit au congé payé de maternité. Le Conseil-exécutif en fixe la durée compte tenu de la
 durée des rapports de travail.
 Art. 67
-Poursuite du versement du traitement aux membres de la famille
 
+Poursuite du versement du traitement aux membres de la famille
 1 En cas de décès d’un agent ou d’une agente, les membres de sa famille ou d’autres personnes qui
 
 étaient à sa charge ont le droit de percevoir son traitement depuis la date du décès jusqu’à la fin du mois
@@ -1151,7 +1154,7 @@ Le canton adhère en sa qualité d’employeur à l’une des caisses de compens
 familiales existantes ou participe à la création d’une nouvelle caisse.
 Art. 85
 ... [Abrogé le 2. 4. 2008]
-4.2.2 Allocation d’entretien
+4.2.2 Allocation d'entretien
 Art. 86 [Teneur du 2. 4. 2008]
 1 Les agents et agentes qui ont droit aux allocations familiales conformément à l’article 83 reçoivent en
 
@@ -1198,7 +1201,7 @@ Art. 87
 les agentes peuvent être indemnisés par le versement d’une allocation de fonction.
 2 Le Conseil-exécutif fixe par voie d’ordonnance le montant et les conditions d’octroi de l’allocation.
 
-4.2.4 Allocation liée au marché de l’emploi
+4.2.4 Allocation liée au marché de l'emploi
 Art. 88
 1 Si, en raison de la situation sur le marché de l’emploi, l’engagement de personnes appartenant à
 
@@ -1302,7 +1305,7 @@ Art. 97
 Les prétentions découlant des rapports de travail, y compris les indemnités de départ conformément à
 l’article 32 et les indemnisations conformément aux articles 51 et 54, se prescrivent par cinq ans à compter
 de la date d’exigibilité.
-5. Protection d’assurance
+5. Protection d'assurance
 Art. 98
 
 Assurances [Teneur du 2. 4. 2008]
@@ -1629,7 +1632,7 @@ Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
 Annexe
-à l’article 69
+à l'article 69
 Montant du traitement annuel de chaque classe de traitement, état au 1er janvier 2004
 Classe de traitement
 
@@ -1772,15 +1775,20 @@ Dispositions transitoires
 1. Les rapports de travail créés par voie de décision avant le 31 décembre 2008 se poursuivent
 conformément au nouveau droit. En cas de modification, la décision est toutefois remplacée par
 un contrat.
-2. Les collaborateurs et collaboratrices à qui l’entrée en vigueur de la nouvelle loi au 1er janvier
+2. Les collaborateurs et collaboratrices à qui l'entrée en vigueur de la nouvelle loi au 1er janvier
 2009 vaut une situation moins bonne en ce qui concerne les allocations pour enfants et les
-allocations d’entretien ont droit aux prestations selon l’ancien régime pour les enfants nés avant
+allocations d'entretien ont droit aux prestations selon l'ancien régime pour les enfants nés avant
 le 1er janvier 2009.
 3. Ils peuvent demander la totalité de la différence auprès du service compétent de la Direction des
-finances dès que l’obligation du canton de verser les prestations prend fin.
+finances dès que l'obligation du canton de verser les prestations prend fin.
 4. Les dispositions transitoires des chiffres 2 et 3 sont applicables pendant dix ans.
 Mise au net de lois et de décrets
-Le Conseil-exécutif est habilité à apporter par voie d’ordonnance des modifications à des lois et à
+Le Conseil-exécutif est habilité à apporter par voie d'ordonnance des modifications à des lois et à
 des décrets ne concernant que la terminologie de la présente modification.
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+19.1.2009 L
+ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 6. 2010 ( art. 19, al. 1) [ROB 10–44; ACE no 591 du 21. 4. 2010]

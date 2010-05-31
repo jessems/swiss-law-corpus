@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126221/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/126241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -308,10 +308,11 @@ Finanzdirektion. Der Arbeitsvertrag wird im Einvernehmen mit der Justiz-, Gemein
 abgeschlossen, wenn die Finanzdirektion betroffen ist.
 Art. 19
 Anstellungsbehörde [Fassung vom 2. 4. 2008]
-1 Anstellungsbehörde [Fassung vom 2. 4. 2008] sind der Regierungsrat, das Obergericht, das
+1 Anstellungsbehörden sind der Regierungsrat, die Justizleitung, das Obergericht, das
 
-Verwaltungsgericht und die übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden sowie die
-diesem Gesetz unterstellten Anstalten mit eigener Rechtspersönlichkeit.
+Verwaltungsgericht, die übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden und die
+Generalstaatsanwaltschaft sowie die diesem Gesetz unterstellten Anstalten mit eigener
+Rechtspersönlichkeit. [Fassung vom 11. 6. 2009]
 2 Der Regierungsrat kann seine Befugnis auf die Direktionen und die Staatskanzlei übertragen. Diese
 
 können die Befugnis durch Verordnung an ihnen unterstellte Organisationseinheiten übertragen.
@@ -620,8 +621,8 @@ Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 d
 
-die Steuerungskommission des Grossen Rates für die Vorsteherin oder den Vorsteher der
-Finanzkontrolle,
+die Finanzkommission [Fassung vom 19. 1. 2009] des Grossen Rates für die Vorsteherin oder den
+Vorsteher der Finanzkontrolle,
 
 e
 
@@ -690,8 +691,8 @@ Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
 
 c
 
-die Steuerungskommission des Grossen Rates für die Vorsteherin oder den Vorsteher der
-Finanzkontrolle,
+die Finanzkommission [Fassung vom 19. 1. 2009] des Grossen Rates für die Vorsteherin oder den
+Vorsteher der Finanzkontrolle,
 
 d
 
@@ -1754,3 +1755,8 @@ Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten, die b
 Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+19.1.2009 G
+über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 6. 2010
