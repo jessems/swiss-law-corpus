@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 75.03"
 title: "Règlement instituant une commission consultative en matière d'addictions"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171866/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/171867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31080"
 format: "pdf"
 ---
@@ -38,15 +38,16 @@ a) un président n'appartenant pas aux cadres de la fonction publique;
 b) 7 représentants de l'Etat, soit :
 1° 1 représentant du département de la solidarité et de l'emploi,
 2° 1 représentant de l'Hospice général,
-3° 1 représentant du département des affaires régionales, de l'économie et de la santé (7),
+3° 1 représentant du département des affaires régionales, de l'économie et de la santé (8),
 4° 1 représentant des Hôpitaux universitaires de Genève,
 5° 1 représentant du service de probation et d'insertion,
 6° 1 représentant de la police,
-7° 1 représentant du département de l'instruction publique, de la culture et du sport (7);
+7° 1 représentant du département de l'instruction publique, de la culture et du sport (8);
 c) 1 représentant du pouvoir judiciaire;
 d) 7 représentants des milieux privés ayant une expérience particulière dans ce domaine.
 2 Le président ainsi que 2 membres désignés par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
-3 Sauf circonstances particulières, la commission est nommée pour une période de quatre ans par le Conseil d’Etat.
+3 La commission est nommée par le Conseil d’Etat. (7)
+4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (7)
 Art. 4 Fonctionnement
 1 La commission se réunit en séance plénière aussi souvent que cela est nécessaire, mais au moins 3 fois par an.
 2 D’une manière générale, la commission fonctionne sous forme de sous-commissions ou groupes de travail pour préparer ses préavis.
@@ -58,9 +59,8 @@ Art. 5 Méthodes de travail
 délibérations.(6)
 3 Entre les réunions en séances plénières, le bureau est habilité à régler les affaires courantes et à prendre les mesures d'urgence qui peuvent s'avérer nécessaires. Elles sont
 soumises à l'approbation de la commission à sa première séance utile. (6)
-Art. 6 (6) Rapports
-La commission présente un rapport quadriennal et, selon nécessité, des rapports intermédiaires ou particuliers au Conseil d'Etat, spontanément ou sur demande, par l'entremise du
-conseiller d'Etat chargé du département de la solidarité et de l'emploi.
+Art. 6 (7) Rapports
+Indépendamment des exigences de la loi sur les commissions officielles, du 18 septembre 2009, la commission présente un rapport de législature au Conseil d’Etat.
 Art. 7 (6) Budget
 Le budget de fonctionnement de la commission émarge au budget du département de la solidarité et de l'emploi.
 Art. 8 Entrée en vigueur
@@ -91,6 +91,7 @@ Entrée en vigueur
 18.02.1998
 23.03.2005
 01.03.2006
+10.03.2010
 18.05.2010
 
 13.02.1986
@@ -99,6 +100,7 @@ Entrée en vigueur
 26.02.1998
 02.04.2005
 09.03.2006
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -108,4 +110,5 @@ Modifications :
 4. n.t. : 3/1
 5. n.t. : 3/1b ch. 3
 6. n.t. : intitulé du règlement, 1, 2/1, 3, 4/4, 5/2-3, 6, 7
-7. n.t. : rectification selon 7C/1, B 2 05 (3/1b 3°, 3/1b 7°)
+7. n. : 3/4; n.t. : 3/3, 6
+8. n.t. : rectification selon 7C/1, B 2 05 (3/1b 3°, 3/1b 7°)
