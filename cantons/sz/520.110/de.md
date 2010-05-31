@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.110"
 title: "Verordnung über die Kantonspolizei"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/82884/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/82886/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16792"
 format: "pdf-layout"
 ---
@@ -36,26 +36,53 @@ beschliesst:
 
 Die Kantonspolizei arbeitet mit den Behörden und Verwaltungsstellen des Kantons, der Bezirke und der Gemeinden sowie mit den Polizeiorganen der anderen Kantone, des Bundes und des Auslandes zusammen.
 
-###### § 3 Information
+###### § 2a[^3] Vereinfachter Informationsaustausch mit Schengen-Staaten
+
+<sup>1</sup> Der vereinfachte Informationsaustausch mit Schengen-Staaten zu Ermittlungszwecken richtet sich sinngemäss nach den Bestimmungen des Bundesgesetzes über den Informationsaustausch zwischen den Strafverfolgungsbehörden des Bundes und denjenigen der anderen Schengen-Staaten vom 12. Juni 2009 (Schengen-Informationsaustausch-Gesetz, SIaG).[^4]
+
+<sup>2</sup> Diese Bestimmungen gelten sinngemäss für alle kantonalen Strafverfolgungsbehörden, soweit für diese keine besonderen Vorschriften bestehen.
+
+<sup>3</sup> Die Kantonspolizei nimmt die Aufgaben der kantonalen Anlaufstelle wahr. Sie tritt in dringlichen Fällen für andere Strafverfolgungsbehörden auf oder holt stellvertretend für die ersuchte Behörde die erforderliche Zustimmung einer anderen kantonalen Justizbehörde ein.
+
+###### § 3[^5] Information der Öffentlichkeit
 
 Soweit nicht schützenswerte übergeordnete Interessen oder gesetzliche Bestimmungen entgegenstehen, informiert die Kantonspolizei die Öffentlichkeit.
 
-###### § 4[^3] Polizeiliche Daten
+###### § 4[^6] Bearbeitung von polizeilichen Daten
 
-<sup>1</sup> Die Kantonspolizei bearbeitet die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu erheben; sie braucht keine Angaben über den Zweck und die Empfänger der Daten zu machen und die betroffene Person nicht zu informieren.
+<sup>1</sup> Die Kantonspolizei bearbeitet die zur recht- und zweckmässigen Erfüllung ihrer Aufgaben erforderlichen Daten. Sie ist berechtigt, Personendaten bei Dritten zu erheben; sie braucht keine Angaben über den Zweck und die Empfänger der Daten zu machen.
 
 <sup>2</sup> Der Regierungsrat kann andern Polizeiorganen den direkten fallweisen Zugriff auf Datensammlungen der Kantonspolizei bewilligen. Er regelt in der Bewilligung namentlich den Verwendungszweck und die Zugriffsberechtigung. Der elektronische Datenaustausch ist zu protokollieren.
 
-<sup>3</sup> Einer Person wird Einsicht in die sie betreffenden Daten gewährt, wenn die polizeiliche Arbeit dies zulässt und keine wichtigen öffentlichen oder besonders schützenswerte Interessen Dritter entgegenstehen.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz, soweit diese Verordnung, das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
 
-<sup>4</sup> Es werden vernichtet:
+###### § 4a[^7] Informationspflicht und Dateneinsicht
+
+<sup>1</sup> Die betroffene Person ist über den Zweck der Datenbearbeitung und allfällige weitere Datenempfänger zu informieren. Die Informationspflicht entfällt, wenn:
+
+- a) dadurch der Erfolg einer polizeilichen Handlung gefährdet wird;
+- b) die Information nicht oder nur mit einem unverhältnismässigen Aufwand möglich ist;
+- c) die Datenbearbeitung durch ein Gesetz ausdrücklich vorgesehen ist; oder
+- d) die Behörde, bei welcher die Daten erhoben wurden, dies ausdrücklich und in Übereinstimmung mit der für sie massgebenden Gesetzgebung verlangt.
+
+<sup>2</sup> Einer Person wird Einsicht in die sie betreffenden Daten gewährt, wenn die polizeiliche Arbeit dies zulässt und keine wichtigen öffentlichen oder besonders schützenswerten Interessen Dritter entgegenstehen.
+
+###### § 4b[^8] Vernichtung von polizeilichen Daten
+
+<sup>1</sup> Es werden vernichtet:
 
 - a) Daten aus polizeilichen Ermittlungen, die in eine Strafuntersuchung eingeflossen sind, wenn die Verfolgungsverjährung der schwersten in Frage kommenden Straftat eingetreten ist;
-- b) Daten, welche nicht zum Zwecke eines Strafverfahrens verwendet werden, spätestens fünf Jahre nach deren Erhebung;
-- c) Bild- und Tonaufzeichnungen von Überwachungsgeräten, welche nicht zum Zwecke eines Strafverfahrens verwendet werden, spätestens nach 100 Tagen;
+- b) Daten, welche nicht zum Zweck eines Strafverfahrens verwendet werden, spätestens fünf Jahre nach deren Erhebung;
+- c) Bild- und Tonaufzeichnungen von Überwachungsgeräten, die nicht zum Zweck eines Strafverfahrens verwendet werden, spätestens nach 100 Tagen;
 - d) Aufzeichnungen der Gespräche mit der Einsatzzentrale der Kantonspolizei nach 30 Tagen, wenn sie nicht zur Beweisführung oder zu Fahndungszwecken sichergestellt worden sind.
 
-<sup>5</sup> Im Übrigen gelten die Bestimmungen des Gesetzes über die Öffentlichkeit der Verwaltung und den Datenschutz, soweit das Bundesrecht oder Spezialerlasse nichts anderes bestimmen.
+<sup>2</sup> Weist die betroffene Person ein schutzwürdiges Interesse nach, das der Vernichtung von Personendaten entgegensteht, werden diese von der Kantonspolizei gesperrt. Sie dürfen nur zu dem Zweck bearbeitet werden, der ihrer Vernichtung entgegensteht.
+
+###### § 4c[^9] Austausch von Personendaten mit Schengen-Staaten
+
+<sup>1</sup> Tauscht die Kantonspolizei mit anderen Schengen-Staaten Personendaten aus, die zum Zweck der Verhütung, Ermittlung oder Verfolgung von Straftaten oder der Vollstreckung strafrechtlicher Sanktionen erhoben oder bearbeitet werden, kommen die direkt anwendbaren Bestimmungen des EU-Rahmenbeschlusses über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen erhoben werden[^10], zur Anwendung.
+
+<sup>2</sup> Für die Bekanntgabe von Personendaten, die bei einem Schengen-Staat erhoben wurden, an einen Drittstaat, eine internationale Einrichtung oder an Private gelten die Bestimmungen über die Rechtshilfe im Rahmen der Schengener-Assoziierungsabkommen nach dem Schweizerischen Strafgesetzbuch[^11] sowie über die polizeiliche Amtshilfe nach dem SIaG[^12].
 
 # II. Grundsätze des polizeilichen Handelns
 
@@ -91,20 +118,26 @@ Polizeiliches Handeln ist zu dokumentieren.
 
 <sup>4</sup> Die angehaltene Person muss so bald als möglich über den Grund der Mitnahme auf die Polizeidienststelle informiert werden.
 
-###### § 9a[^4] Technische Überwachung ausserhalb des Privatbereichs
+###### § 9a[^13] Observation
 
-<sup>1</sup> Die Kantonspolizei kann zum Zweck der Prävention und Beweissicherung ausserhalb des geschützten Geheim- bzw. Privatbereichs örtlich begrenzt mit Überwachungsgeräten Übermittlungen und Aufzeichnungen in Bild und Ton machen, wenn:
+<sup>1</sup> Die Kantonspolizei kann zur Informationsbeschaffung oder zur Gefahrenabwehr Personen und Sachen ausserhalb des geschützten Geheim- bzw. Privatbereichs offen oder verdeckt beobachten. Die Beobachtungen sind örtlich und zeitlich zu begrenzen.
+
+<sup>2</sup> Sie kann dazu mit Überwachungsgeräten Übermittlungen und Aufzeichnungen in Bild und Ton machen, wenn:
 
 - a) konkrete Anzeichen bestehen, dass es zu strafbaren Handlungen kommen könnte oder
 - b) es sich zur Abwehr drohender Gefahren als geeignet und erforderlich erweist.
 
-<sup>2</sup> Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
+<sup>3</sup> Eine missbräuchliche Verwendung von Aufzeichnungen, die Personenidentifikationen zulassen, ist durch geeignete technische und organisatorische Massnahmen auszuschliessen.
 
-###### § 9b[^5] Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
+###### § 9b[^14] Überwachung des Fernmeldeverkehrs ausserhalb von Strafverfahren
 
 <sup>1</sup> Die Kantonspolizei kann zum Zweck der Auffindung einer vermissten Person eine auf Teilnehmeridentifikation und Verkehrsdaten beschränkte Überwachung des Fernmeldeverkehrs anordnen.
 
-<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).[^6]
+<sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach dem Bundesgesetz betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF).[^15]
+
+###### § 9c[^16] Vertrauliche Quellen
+
+Zum Zweck der Informationsbeschaffung kann die Kantonspolizei unter Zusicherung der Vertraulichkeit von Informanten oder Vertrauenspersonen einzelfallweise Hinweise entgegennehmen, die der polizeilichen Aufgabenerfüllung dienen.
 
 ###### § 10 Befragung
 
@@ -132,7 +165,7 @@ Eine öffentliche Fahndung mit oder ohne Bild ist zulässig, wenn der Verdacht b
 
 Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der elterlichen Sorge oder der behördlichen Aufsicht entzogen haben oder von einem ihnen zugewiesenen Pflegeplatz entwichen sind, dem Elternteil, welcher die elterliche Sorge inne hat, oder der zuständigen Behörde zuzuführen.
 
-###### § 14[^7] Erkennungsdienstliche Massnahmen
+###### § 14[^17] Erkennungsdienstliche Massnahmen
 
 <sup>1</sup> Erkennungsdienstliche Massnahmen sind insbesondere:
 
@@ -153,7 +186,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>3</sup> Besteht kein hinreichender Grund zur Registrierung erkennungsdienstlicher Unterlagen, sind diese von Amtes wegen zu vernichten.
 
-###### § 15 Durchsuchung von Personen
+###### § 15[^18] Durchsuchung von Personen
 
 <sup>1</sup> Die Kantonspolizei kann eine Person durchsuchen, wenn:
 
@@ -162,7 +195,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 - c) dringender Verdacht besteht, dass sie Sachen in Gewahrsam hat, die von Gesetzes wegen sicherzustellen sind;
 - d) dies zur Identitätsfeststellung erforderlich ist;
 - e) sie sich erkennbar in einem Zustand befindet, welcher die Herrschaft über die eigene Person ausschliesst und die Durchsuchung zu ihrem Schutz erforderlich ist;
-- f) dies durch eine richterliche Behörde oder durch die Fremdenpolizei angeordnet worden ist.
+- f) dies durch eine richterliche Behörde oder durch das Amt für Migration angeordnet worden ist.
 
 <sup>2</sup> Die Entkleidung der betroffenen Person ist nur soweit zulässig, als dies für die Durchsuchung erforderlich ist.
 
@@ -179,7 +212,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Die Durchsuchung von Sachen wird soweit möglich in Anwesenheit jener Person durchgeführt, welche die Sachherrschaft ausübt. Ist sie abwesend, so muss ein Vertreter beigezogen werden. Ist Gefahr im Verzug, kann die Kantonspolizei die Durchsuchung unverzüglich, auch ohne Anwesenheit Dritter, vornehmen.
 
-###### § 17[^8] Polizeigewahrsam
+###### § 17[^19] Polizeigewahrsam
 
 <sup>1</sup> Die Kantonspolizei kann Personen vorübergehend in polizeilichen Gewahrsam nehmen, wenn
 
@@ -192,7 +225,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>3</sup> Die Person darf nicht länger als unbedingt notwendig in polizeilichem Gewahrsam gehalten werden. Sie ist nach Wegfall des Grundes, spätestens nach 24 Stunden, oder wenn die Voraussetzungen von § 29a Abs. 1 der Strafprozessordnung gegeben sind nach 48 Stunden, zu entlassen oder der richterlichen Behörde oder der Fremdenpolizei zuzuführen.
 
-<sup>4</sup> Ist die in Gewahrsam genommene Person unmündig oder entmündigt, wird der Inhaber der elterlichen Sorge oder die zuständige Behörde verständigt.
+<sup>4</sup> Die in Gewahrsam genommene Person ist ohne Verzug über den Grund der Massnahme zu informieren und über ihre Rechte zu belehren. Sie hat das Recht, eine Vertrauensperson in der Schweiz benachrichtigen zu lassen. Bei unmündigen oder entmündigten Personen wird der Inhaber der elterlichen Sorge oder die zuständige Behörde verständigt.
 
 ###### § 18 Fesselung
 
@@ -204,7 +237,7 @@ Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte, die sich der el
 
 <sup>2</sup> Bei Transporten ist die Fesselung aus Sicherheitsgründen erlaubt.
 
-###### § 19[^9] Wegweisung und Fernhaltung
+###### § 19[^20] Wegweisung und Fernhaltung
 
 Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fernhalten, wenn sie:
 
@@ -213,29 +246,29 @@ Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen oder fer
 - c) die Sicherheit und Ordnung gefährden oder stören, oder ein begründeter Verdacht auf eine solche Absicht besteht;
 - d) die Polizei an der Durchsetzung vollstreckbarer Anordnungen hindern, stören oder sich einmischen.
 
-###### § 19a[^10] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+###### § 19a[^21] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-<sup>1</sup> Die Kantonspolizei kann das Rayonverbot, die Meldeauflage oder den Polizeigewahrsam nach Art. 24b, Art. 24d und Art. 24e des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^11] anordnen. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
+<sup>1</sup> Die Kantonspolizei kann die Massnahmen nach Art. 4 – 9 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^22] anordnen.
 
-<sup>2</sup> Das Verfahren richtet sich grundsätzlich nach der Verordnung über die Verwaltungsrechtspflege.[^12] Einer Beschwerde kommt unter den Voraussetzungen von Art. 24g BWIS aufschiebende Wirkung zu.
+<sup>2</sup> Das Verfahren richtet sich im Übrigen nach der Verordnung über die Verwaltungsrechtspflege[^23]. Vorbehalten bleiben die Verfahrensbestimmungen und Meldepflichten nach Art. 12 und 13 des Konkordats.
 
 <sup>3</sup> Die betroffene Person kann innert zehn Tagen seit Anordnung des Polizeigewahrsams beim Verwaltungsgericht die Überprüfung der Rechtmässigkeit des Freiheitsentzuges verlangen.
 
-<sup>4</sup> Die Kantonspolizei meldet dem zuständigen Bundesamt die Anordnungen und Entscheide nach Art. 24h Abs. 3 BWIS.
+<sup>4</sup> Die Kantonspolizei vollzieht die weiteren Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^24]. Sie kann die Ausreisebeschränkung nach Art. 24c BWIS beantragen.
 
-###### § 19b[^13] Massnahmen bei häuslicher Gewalt
+###### § 19b[^25] Massnahmen bei häuslicher Gewalt
 
-<sup>1</sup> Übt eine Person in einer bestehenden familiären oder partnerschaftlichen Beziehung oder innerhalb eines Jahres seit deren Auflösung häusliche Gewalt durch Anwendung oder Androhung von Gewalt oder durch mehrmaliges Belästigen, Auflauern oder Nachstellen aus, ordnet die Kantonspolizei umgehend die zum Schutz der gewaltbetroffenen Person notwendigen Massnahmen an.
+<sup>1</sup> Übt eine Person in einer bestehenden familiären oder partnerschaftlichen Beziehung oder innerhalb eines Jahres seit deren Auflösung häusliche Gewalt durch Anwendung oder Androhung von Gewalt oder durch mehrmaliges Belästigen, Auflauern oder Nachstellen aus, kann die Kantonspolizei umgehend die notwendigen Massnahmen ergreifen.
 
-<sup>2</sup> Die Kantonspolizei kann die gewaltausübende Person vorübergehend, aber längstens für 14 Tage, aus der Wohnung oder dem Haus weisen, ihr den Aufenthalt an bestimmten Orten untersagen oder ihr den Kontakt zur gewaltbetroffenen Person oder dieser nahe stehenden Personen verbieten.
+<sup>2</sup> Die Kantonspolizei kann die gewaltausübende Person vorübergehend, längstens für 14 Tage, aus der Wohnung oder aus dem Haus weisen, ihr den Aufenthalt an bestimmten Orten untersagen oder ihr den Kontakt zur gewaltbetroffenen Person oder zu dieser nahe stehenden Personen verbieten. Die angeordneten Massnahmen werden der gewaltausübenden und der gewaltbetroffenen Person mit Verfügung eröffnet.
 
-<sup>3</sup> Die angeordneten Massnahmen werden der gewaltausübenden Person und der gewaltbetroffenen Person mit Verfügung eröffnet. Die Kantonspolizei informiert beide über das Verfahren sowie über Beratungs- und Therapieangebote. Mit dem Einverständnis der gewaltbetroffenen Person orientiert sie die Opferberatungsstelle.
+<sup>3</sup> Die Kantonspolizei informiert die gewaltausübende und die gewaltbetroffene Person über das Verfahren sowie über Beratungsangebote. Mit deren Einverständnis übermittelt sie ihre Personalien an eine Beratungsstelle.
 
 <sup>4</sup> Die Kantonspolizei kann die gewaltausübende Person längstens für 48 Stunden in polizeilichen Gewahrsam nehmen, wenn sich dies zur Durchsetzung der angeordneten Massnahmen als notwendig erweist.
 
-<sup>5</sup> Während der Dauer der angeordneten Massnahmen können die Betroffenen beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um längstens einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung zu.
+<sup>5</sup> Während der Dauer der angeordneten Massnahmen können die Betroffenen beim Zivilrichter deren Aufhebung, Abänderung oder Verlängerung um längstens einen Monat beantragen. Dem Begehren kommt keine aufschiebende Wirkung zu. Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind.
 
-<sup>6</sup> Die Massnahmen fallen dahin, wenn entsprechende zivilrechtliche oder strafrechtliche Massnahmen rechtskräftig angeordnet und vollzogen sind. Kommen vormundschaftliche oder ausländerrechtliche Massnahmen in Betracht, informiert die Kantonspolizei die zuständigen Behörden.
+<sup>6</sup> Sind Kinder direkt oder indirekt von häuslicher Gewalt betroffen, erstattet die Kantonspolizei der zuständigen Vormundschaftsbehörde Meldung. Kommen ausländerrechtliche oder fürsorgerische Massnahmen in Betracht, informiert die Kantonspolizei die zuständigen Behörden.
 
 ###### § 20 Ausübung unmittelbaren Zwangs
 
@@ -325,7 +358,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 ###### § 31 Aufhebung eines Erlasses
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^14] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Polizeikorps vom 1. März 1963[^26] aufgehoben.
 
 ###### § 32 Referendum; Inkrafttreten
 
@@ -333,20 +366,32 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung betreffend das Poliz
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^15]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^27]
 
-[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e) und vom 28. Juni 2007 (GS 21-131).
+[^1]: GS 19-572 mit Änderungen vom 16. Oktober 2002 (Strafrechtspflegeerlasse, GS 20-296), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61h), vom 23. Mai 2007 (Öffentlichkeits- und Datenschutzgesetz, GS 21-153e), vom 28. Juni 2007 (GS 21-131) und vom 17. März 2010 (GS 22-97).
 [^2]: SRSZ 100.000.
-[^3]: Abs. 1 und 5 in der Fassung vom 23. Mai 2007; Abs. 4 Bst. c neu eingefügt am 28. Juni 2007, bisheriger Bst. c wird zu Bst. d.
-[^4]: Neu eingefügt am 28. Juni 2007.
-[^5]: Neu eingefügt am 28. Juni 2007.
-[^6]: SR 780.1.
-[^7]: Abs. 2 Bst. b und c sowie Abs. 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 28. Juni 2007.
-[^8]: Abs. 3 in der Fassung vom 16. Oktober 2002.
-[^9]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
-[^10]: Neu eingefügt am 28. Juni 2007.
-[^11]: SR 120.
-[^12]: SRSZ 234.110.
-[^13]: Neu eingefügt am 28. Juni 2007.
-[^14]: GS 14-720.
-[^15]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245) und vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569).
+[^3]: Neu eingefügt am 17. März 2010.
+[^4]: BBl 2008 9061; Rahmenbeschluss 2006/960/JI des EU-Rates vom 18. Dezember 2006 über die Vereinfachung des Austausches von Informationen und Erkenntnissen zwischen den Strafverfolgungsbehörden der Mitgliedstaaten der Europäischen Union (ABl. L 386 vom 29. Dezember 2006, berichtigt durch ABl. L 75 vom 15. März 2007).
+[^5]: Überschrift in der Fassung vom 17. März 2010.
+[^6]: Überschrift, Abs. 1 und 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 17. März 2010.
+[^7]: Neu eingefügt am 17. März 2010.
+[^8]: Neu eingefügt am 17. März 2010.
+[^9]: Neu eingefügt am 17. März 2010.
+[^10]: Rahmenbeschluss 2008/977/JI des EU-Rates vom 27. November 2008 über den Schutz personenbezogener Daten, die im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen verarbeitet werden (ABl. L 350/60 vom 30. Dezember 2008).
+[^11]: SR 311.0.
+[^12]: BBl 2008 9061.
+[^13]: Fassung vom 17. März 2010, Abs. 3 neu eingefügt.
+[^14]: Neu eingefügt am 28. Juni 2007.
+[^15]: SR 780.1.
+[^16]: Neu eingefügt am 17. März 2010.
+[^17]: Abs. 2 Bst. b und c sowie Abs. 3 in der Fassung vom und Abs. 4 und 5 aufgehoben am 28. Juni 2007.
+[^18]: Abs. 1 Bst. f in der Fassung vom 17. März 2010.
+[^19]: Abs. 3 in der Fassung vom 16. Oktober 2002 und Abs. 4 in der Fassung vom 17. März 2010.
+[^20]: Bst. c und d (neu) in der Fassung vom 28. Juni 2007.
+[^21]: Abs. 1, 2 und 4 in der Fassung vom 17. März 2010.
+[^22]: SRSZ 520.230.1.
+[^23]: SRSZ 234.110.
+[^24]: SR 120.
+[^25]: Abs. 1 – 3 und 5 – 6 in der Fassung vom 17. März 2010.
+[^26]: GS 14-720.
+[^27]: In Kraft getreten am 1. Januar 2001 (Abl 2001 14); Änderungen vom 16. Oktober 2002 am 1. Januar 2003 (Abl 2002 2059), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 23. Mai 2007 am 1. November 2008 (Abl 2008 2245), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) und vom 17. März 2010 teilweise (§§ 2a, 3, 4 Abs. 1 und 3 – 5, 4a, 4b, 4c, 9a Abs. 1 – 3, 9c, 15 Abs. 1 Bst. f, 17 Abs. 4, 19a Abs. 1 – 2 und 4, 19b Abs. 1 – 3 und 5 – 6) am 1. Juni 2010 (Abl 2010 1139).
