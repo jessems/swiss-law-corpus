@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175475/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Accueil d’enfants de moins de 4 ans
 
 5 Les écoles privées, au sens du présent titre, qui accueillent des enfants de moins de 4 ans sont soumises aux dispositions de la loi sur l’accueil et le placement d’enfants hors du
 foyer familial, du 27 janvier 1989, au terme d’un délai de 3 ans à dater de l’entrée en vigueur du présent règlement. Les compétences attribuées au département de l’instruction
-publique, de la culture et du sport(1) (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de la
+publique, de la culture et du sport(2) (ci-après : département) par la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, sont exercées par l’office de la
 jeunesse.
 Art. 2 Principes généraux
 1 L’enseignement ne doit rien comporter de contraire à l’ordre public, en particulier à la bonne foi dans les affaires, à la sécurité, à la santé et à la morale publiques. Les mineurs ont
@@ -160,10 +160,11 @@ l’article 5, alinéa 2, du présent règlement.
 présent titre.
 Art. 13 Commission de l’enseignement privé
 1 Le service de l’enseignement privé est assisté d’une commission de préavis, présidée par la cheffe ou le chef de ce service et composée :
-a) de 2 représentantes ou représentants du département (1), dont l’une ou l’un de l’office pour l’orientation, la formation professionnelle et continue;
+a) de 2 représentantes ou représentants du département (2), dont l’une ou l’un de l’office pour l’orientation, la formation professionnelle et continue;
 b) d’une représentante ou d’un représentant de l’association genevoise des écoles privées;
 c) d’une représentante ou d’un représentant du corps enseignant des écoles privées.
 2 Selon les cas, la commission peut consulter des représentantes ou des représentants d’autres départements.
+3 Les membres de la commission sont nommés par le Conseil d’Etat. (1)
 
 Titre II Instruction obligatoire
 Art. 14 Enseignement de base suffisant
@@ -192,8 +193,8 @@ Cet avis doit être renouvelé chaque année et lors de chaque changement de ré
 Titre III Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
 Le règlement relatif à l’enseignement privé, du 28 juillet 1971, est abrogé.
-Art. 17 Entrée en vigueur
 
+Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2008.
 
 RSG
@@ -212,9 +213,12 @@ Entrée en vigueur
 
 01.09.2008
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
 
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
+Modifications :
+1. n. : 13/3
+2. n.t. : rectification selon 7C/1, B 2 05 (1/5, 13/1a)
