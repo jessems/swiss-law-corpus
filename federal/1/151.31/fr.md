@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Ordonnance du 19 novembre 2003 sur l'élimination des inégalités frappant les personnes handicapées (Ordonnance sur l'égalité pour les handicapés, OHand)"
 short: "OHand"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20040101-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ les personnes handicapées
 151.31
 
 (Ordonnance sur l’égalité pour les handicapés, OHand)
-du 19 novembre 2003 (Etat le 22 décembre 2003)
+du 19 novembre 2003 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
 vu la loi du 13 décembre 2002 sur l’égalité pour les handicapés (LHand)1,
@@ -48,8 +48,7 @@ besoins des personnes handicapées des constructions ou installations appartenan
 
 d.
 
-les exigences requises pour l’aménagement conforme aux besoins des
-personnes handicapées des prestations de la Confédération;
+les exigences requises pour l’aménagement conforme aux besoins des personnes handicapées des prestations de la Confédération;
 
 e.
 
@@ -102,14 +101,12 @@ dans un rapport de droit spécial avec une collectivité publique ou avec
 un prestataire de services qui y offre ses prestations; n’en font pas partie
 les constructions et installations qui constituent des infrastructures de
 combat et de commandement de l’armée, ou
-3. dans lesquelles des prestataires de services offrent des prestations
-personnelles;
+3. dans lesquelles des prestataires de services offrent des prestations personnelles;
 
 d.
 
-discrimination (art. 6 et 8, al. 3, LHand): toute différence de traitement
-particulièrement marquée et gravement inégalitaire qui a pour intention ou
-pour conséquence de déprécier une personne handicapée ou de la marginaliser;
+discrimination (art. 6 et 8, al. 3, LHand): toute différence de traitement particulièrement marquée et gravement inégalitaire qui a pour intention ou pour
+conséquence de déprécier une personne handicapée ou de la marginaliser;
 
 e.
 
@@ -138,7 +135,6 @@ relèvent pas de la compétence d’une autre unité administrative fédérale.
 
 pées dans les espaces publics et s’engage en faveur d’une politique propre à éliminer
 les inégalités de droit ou de fait.
-
 3 Il remplit notamment les tâches suivantes:
 
 2
@@ -159,13 +155,13 @@ d.
 
 il met en œuvre des programmes, des campagnes d’information et des projets pilotes;
 
-Egalité pour les handicapés - O
-
-151.31
-
 e.
 
 il traite les questions d’égalité aux niveaux national et international;
+
+Egalité pour les handicapés - O
+
+151.31
 
 f.
 
@@ -236,6 +232,7 @@ recourir doivent être adressées au Bureau de l’égalité pour les handicapé
 contiennent les documents nécessaires à la vérification des conditions énumérées à
 l’al. 1, let. a à c.
 3 Si une organisation qualifiée pour agir ou pour recourir modifie son but statutaire,
+
 sa forme juridique ou son nom, elle doit l’annoncer sans tarder au Bureau de
 l’égalité pour les handicapés.
 
@@ -245,19 +242,18 @@ l’égalité pour les handicapés.
 
 Droits fondamentaux
 
-4 Le Bureau de l’égalité pour les handicapés contrôle périodiquement si les organi-
-
-sations mentionnées à l’annexe 1 remplissent les conditions requises pour disposer
+4 Le Bureau de l’égalité pour les handicapés contrôle périodiquement si les organisations mentionnées à l’annexe 1 remplissent les conditions requises pour disposer
 de la qualité pour agir ou pour recourir. Si une de ces organisations ne remplit plus
 ces conditions, le DFI propose au Conseil fédéral de modifier l’annexe 1 en conséquence.
+
 Art. 6
 
 Pesée des intérêts
 (art. 11, al. 1, LHand)
 
 1 Pour déterminer s’il y a disproportion au sens de l’art. 11, al. 1, LHand, il convient
-de tenir compte notamment:
 
+de tenir compte notamment:
 a.
 
 du nombre de personnes qui utilisent la construction ou l’installation ou
@@ -297,7 +293,6 @@ Frais déterminants
 1 Le montant maximal de 5 % de la valeur d’assurance visé à l’art. 12, al. 1, LHand
 
 se calcule sur la base de la valeur d’assurance qu’avait le bâtiment avant la rénovation.
-
 2 Sont réputés frais de rénovation au sens de l’art. 12, al. 1, LHand les frais qui ont
 
 été projetés indépendamment des mesures à prendre spécialement pour les personnes
@@ -314,27 +309,22 @@ Prescriptions en matière de constructions de la Confédération
 (art. 15, al. 2, LHand)
 
 Art. 8
-1 La norme SN 521 500/1988 «Constructions adaptées aux personnes handicapées»3
+1 La norme SIA 500 «Constructions sans obstacles» est déterminante pour: 3
 
-est déterminante pour:
-a.
-
-les unités administratives visées à l’art. 6 de l’ordonnance du 14 décembre
-1998 concernant la gestion de l’immobilier et la logistique de la Confédération4;
-
+a. 4 les unités administratives visées à l’art. 8 de l’ordonnance du 5 décembre
+2008 concernant la gestion de l’immobilier et la logistique de la Confédération5;
 b.
 
 les unités administratives qui édifient des habitations collectives ou les cofinancent;
 
 c.
 
-les unités administratives qui accordent des aides financières ou des
-indemnités au sens de la loi du 5 octobre 1990 sur les subventions5.
+les unités administratives qui accordent des aides financières ou des indemnités au sens de la loi du 5 octobre 1990 sur les subventions6.
 
 2 Ces unités administratives élaborent, chacune pour son domaine de compétence, un
 
 programme propre à adapter les constructions et installations aux besoins des personnes handicapées dans le cadre des moyens disponibles.
-3 Les dispositions de l’OTHand6 sont réservées.
+3 Les dispositions de l’OTHand7 sont réservées.
 
 Section 5
 
@@ -346,7 +336,7 @@ Service direct au public
 
 1 Lorsqu’elles fournissent un service direct au public, les unités administratives cen-
 
-tralisées et décentralisées de l’administration fédérale et les organisations et entreprises selon l’art. 2 de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)7 ainsi que les organisations et entreprises
+tralisées et décentralisées de l’administration fédérale et les organisations et entreprises selon l’art. 2 de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)8 ainsi que les organisations et entreprises
 titulaires d’une concession fédérale prennent les mesures architecturales et techniques nécessaires pour rendre leurs prestations accessibles aux personnes handicapées.
 2 En particulier, elles équipent leurs automates de dispositifs adéquats pour que les
 
@@ -357,9 +347,12 @@ personnes handicapées puissent les utiliser.
 5
 6
 7
+8
 
-A commander auprès de Procap – Association Suisse des Invalides, Case postale,
-4601 Olten; adresse électronique: bauen@procap.ch.
+Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
+Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
 RS 172.010.21
 RS 616.1
 RS 151.34
@@ -372,9 +365,10 @@ RS 172.010
 Droits fondamentaux
 
 3 Elles assurent l’assistance nécessaire aux personnes handicapées qui, en raison de
+
 la nature de leur handicap, ne peuvent procéder aux démarches ou aux opérations
 requises à l’aide de moyens techniques.
-4 Les dispositions de l’OTHand8 sont réservées.
+4 Les dispositions de l’OTHand9 sont réservées.
 
 Art. 10
 
@@ -383,21 +377,18 @@ Prestations sur Internet
 1 L’information et les prestations de communication ou de transaction proposées sur
 
 Internet doivent être accessibles aux personnes handicapées de la parole, de l’ouïe,
-de la vue ou handicapées moteurs. A cet effet, les sites doivent être aménagés
+de la vue ou handicapées moteur. A cet effet, les sites doivent être aménagés
 conformément aux standards informatiques internationaux, notamment aux directives régissant l’accessibilité des pages Internet, édictées par le Consortium World
 Wide Web (W3C) et, subsidiairement, aux standards nationaux.
 2 Les unités administratives et organes suivants adoptent les directives nécessaires:
 
 a.
 
-le Conseil de l’informatique prévu à l’art. 11 de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale9 et la Chancellerie
-fédérale, pour les unités administratives selon l’art. 2, al. 1, LOGA10;
+le Conseil de l’informatique prévu à l’art. 11 de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale10 et la Chancellerie fédérale, pour les unités administratives selon l’art. 2, al. 1, LOGA11;
 
 b.
 
-les organes responsables des unités administratives, organisations et
-entreprises selon l’art. 2, al. 3 et 4, LOGA ainsi que les organisations et
-entreprises titulaires d’une concession fédérale, pour leur domaine d’activité
+les organes responsables des unités administratives, organisations et entreprises selon l’art. 2, al. 3 et 4, LOGA ainsi que les organisations et entreprises titulaires d’une concession fédérale, pour leur domaine d’activité
 respectif.
 
 3 Les directives sont établies en collaboration avec les organisations d’aide aux per-
@@ -411,14 +402,14 @@ Mesures spéciales pour les personnes handicapées de la parole,
 de l’ouïe ou de la vue
 (art. 14, al. 1, LHand)
 
-Les unités administratives, organisations et entreprises selon l’art. 2 LOGA11 prennent, sur demande d’une personne handicapée de la parole, de l’ouïe ou de la vue,
+Les unités administratives, organisations et entreprises selon l’art. 2 LOGA12 prennent, sur demande d’une personne handicapée de la parole, de l’ouïe ou de la vue,
 les mesures nécessaires pour que les responsables du dossier de cette personne puissent communiquer avec elle. Ces mesures doivent être prises dans un délai qui
 tienne compte de l’urgence du cas et des circonstances.
 
-8
 9
 10
 11
+12
 
 6
 
@@ -486,12 +477,6 @@ Coordination
 L’Office fédéral du personnel coordonne la mise en œuvre des mesures de politique
 du personnel prises pour assurer l’égalité des personnes handicapées dans l’administration centrale.
 
-7
-
-151.31
-
-Droits fondamentaux
-
 Section 7
 
 Aides financières
@@ -505,6 +490,13 @@ de l’ouïe ou de la vue
 1 La Confédération peut octroyer des aides financières aux cantons qui, dans le cadre
 
 de l’enseignement de base:
+
+7
+
+151.31
+
+Droits fondamentaux
+
 a.
 
 prennent les mesures personnelles et organisationnelles nécessaires pour que
@@ -564,8 +556,6 @@ qui présentent un caractère expérimental.
 
 a.
 
-8
-
 de développer des bases pour les programmes;
 
 b.
@@ -576,17 +566,16 @@ c.
 
 de promouvoir le travail de sensibilisation.
 
-Egalité pour les handicapés - O
-
 Art. 18
-
-151.31
 
 Projets pilotes destinés à favoriser l’intégration professionnelle
 (art. 17 LHand)
 
 1 La Confédération peut affecter des aides financières en particulier à des projets
+
 limités dans le temps:
+
+8
 
 a.
 
@@ -603,7 +592,11 @@ c.
 qui favorisent, dans les entreprises, le développement de postes de travail
 adaptés aux personnes handicapées;
 
+Egalité pour les handicapés - O
+
 d.
+
+151.31
 
 qui permettent d’expérimenter des formes de collaboration entre les personnes handicapées et les personnes non handicapées.
 
@@ -632,12 +625,10 @@ Art. 20
 
 Dépôt des requêtes
 
-1 Les requêtes d’aide financière au sens de la présente ordonnance doivent être dé-
+1 Les requêtes d’aide financière au sens de la présente ordonnance doivent être
 
-posées auprès du Bureau de l’égalité pour les handicapés.
-2 Le Bureau de l’égalité pour les handicapés fixe le délai de dépôt annuel. Les re-
-
-quêtes tardives ne sont traitées que pour l’année suivante.
+déposées auprès du Bureau de l’égalité pour les handicapés.
+2 Le Bureau de l’égalité pour les handicapés fixe les délais de dépôt annuels. 13
 3 Sont joints à la requête:
 
 a.
@@ -669,26 +660,29 @@ g.
 
 un calendrier d’exécution.
 
-9
-
-151.31
 Art. 21
-
-Droits fondamentaux
 
 Examen des requêtes
 
 1 Le Bureau de l’égalité pour les handicapés examine les requêtes d’aide financière.
 
 Il peut faire appel à des spécialistes.
-
 2 Il accorde une attention particulière aux projets tenant compte des besoins spécifi-
 
 ques des femmes handicapées.
-
 3 Il peut exiger que les projets soient adaptés ou coordonnés avec d’autres.
 
+13
+
+Nouvelle teneur selon le ch. I de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
+
+9
+
+151.31
 Art. 22
+
+Droits fondamentaux
 
 Fixation du montant des aides financières
 
@@ -699,7 +693,6 @@ dépenses, un plafond est préalablement fixé.
 2 L’aide financière est allouée sous forme de versement unique ou en plusieurs tran-
 
 ches.
-
 Art. 23
 
 Décision
@@ -724,7 +717,6 @@ Evaluation du projet
 1 Le Bureau de l’égalité pour les handicapés examine l’évaluation du projet effec-
 
 tuée par le requérant.
-
 2 Il peut faire appel à des spécialistes.
 
 Section 8
@@ -747,7 +739,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 Egalité pour les handicapés - O
 
 151.31
-Annexe 1
+Annexe 114
 (art. 5)
 
 Liste des organisations qualifiées pour agir ou pour recourir
@@ -764,19 +756,24 @@ Liste des organisations qualifiées pour agir ou pour recourir
 11.
 12.
 
-Entraide Suisse Handicap (AGILE)
-Federazione ticinese per l’integrazione degli andicappati (FTIA)
+Entraide Suisse Handcap (AGILE)
+Federazione ticinese integrazione andicap (FTIA)
 pro audito schweiz
 PRO INFIRMIS
 Procap
-Fédération suisse pour l’intégration des handicapés (FSIH)
+Integration Handicap – Fédération suisse pour l’intégration des handicapés
 Association suisse des paraplégiques (ASP)
-Fédération suisse des aveugles et malvoyants (FSA)
+Fédération suisse des aveugles et des malvoyants (FSA)
 Union suisse des aveugles Entraide des aveugles et des malvoyants (USA)
-Union centrale suisse pour le bien des aveugles (UCBA)
+Union central suisse pour le bien des aveugles (UCBA)
 Association suisse pour organisations de sourds et malentendants (Sonos)
 Fondation en faveur d’un environnement architectural adapté aux
 handicapés
+
+14
+
+Nouvelle teneur selon le ch. II de l'O du 28 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1737).
 
 11
 
@@ -789,34 +786,10 @@ Annexe 2
 
 Modification du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
+...15
 
-1. Ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération12
-Art. 3a, al. 1
-...
-
-2. Ordonnance du 28 juin 2000 sur l’organisation du
-Département fédéral de l’intérieur13
-Art. 3, titre
-...
-Art. 3a
-...
-
-3. Ordonnance du 26 avril 1993 sur le droit d’auteur14
-Chapitre 2a
-...
-Art. 17a
-...
-
-12
-13
-14
+15
 
 12
 
-RS 172.010.21. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-RS 172.212.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 231.11. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2003 4501.
