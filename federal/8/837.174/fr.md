@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20080101-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des chômeurs
 
 837.174
 
-du 3 mars 1997 (Etat le 1er janvier 2008)
+du 3 mars 1997 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 22a, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI) 1,
@@ -188,9 +188,9 @@ Art. 8
 
 Fixation du taux de cotisation
 
-1 Pour les risques de décès et d’invalidité, le taux de cotisation des assurés se monte
+1 Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 2,5 % du
 
-à 0,8 % du salaire journalier coordonné.12
+salaire journalier coordonné.12
 2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
 
 frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
@@ -205,8 +205,8 @@ risque, l’institution supplétive présente à l’organe de compensation de l
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001 (RO 2002 202).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6093).
+Nouvelle teneur selon le ch. I de l'O du 19 mai 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 2177).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 
