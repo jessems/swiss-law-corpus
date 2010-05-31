@@ -1,485 +1,245 @@
 ---
 jurisdiction: "VD"
 number: "812.07.1"
-title: "RÈGLEMENT sur le contrôle des produits vétérinaires"
+title: "RÈGLEMENT sur la remise des médicaments vétérinaires"
 lang: "fr"
-version: "1991-07-01"
-source: "https://www.lexfind.ch/tolv/101007/fr"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/812.07.1?id=f7f54c63-88d1-44ed-8912-ffc6690869ad"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19695"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 03.04.1974, entrée en vigueur le 03.04.1974 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
-sur le contrôle des produits vétérinaires
-(RCPVét)
 
-812.07.1
+sur la remise des médicaments vétérinaires
 
-du 3 avril 1974
+(RRMédv)
+
+du 12 mai 2010
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la convention intercantonale, du 3 juin 1971 sur le contrôle des médicaments A
-vu le règlement d'exécution, du 25 mai 1972 de l'Office intercantonal de contrôle des médicaments (abrégé OICM)
-vu la loi, du 9 décembre 1952 sur l'organisation sanitaire B
-vu la loi, du 25 mai 1970 d'application de la législation fédérale sur les épizooties C
-vu le préavis du Département de l'intérieur et de la santé publique D(abrégé le Département)
+vu la loi fédérale sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques, LPTh), du 15 décembre 2000[^1]
+
+vu l'ordonnance sur les médicaments vétérinaires (OMédV), du 18 août 2004[^2]
+
+vu la loi sur la santé publique (LSP), du 29 mai 1985[^3]
+
+vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Chapitre I
-
-Définitions
-
-Art. 1
-1
-
-Par produits vétérinaires, il faut entendre:
-1. Les médicaments vétérinaires simples ou composés, prêts à l'emploi:
-a. sous forme de spécialités pharmaceutiques;
-b. sous une autre forme prêts à l'emploi;
-– comme produit vétérinaire n'ayant pas le caractère de spécialité et étant délivré au vétérinaire;
-– comme denrée fourragère médicamenteuse;
-2. les médicaments simples ou composés qui ne sont pas prêts à l'emploi (substances médicamenteuses,
-concentrés, prémélanges, prémixes) et qui sont destinés à être incorporés aux matières fourragères en vue de la
-fabrication d'une denrée fourragère médicamenteuse;
-3. les médicaments simples ou composés qui ne sont pas prêts à l'emploi (substances médicamenteuses,
-concentrés, prémélanges, prémixes) et qui sont destinés à être incorporés aux matières fourragères en vue de la
-fabrication d'une denrée fourragère supplémentaire.
-
-Art. 2
-1
-
-Est soumise aux dispositions de ce règlement toute personne qui importe, exporte, fabrique, transforme ou entrepose des
-produits vétérinaires, en fait le commerce ou la réclame, les délivre, échange, négocie, achète, les incorpore aux matières
-fourragères ou les emploie d'une manière quelconque.
-
-Chapitre II
-
-Fabrication et vente en gros des produits vétérinaires
-
-Art. 3
-1
-
-Toute personne qui fabrique des produits vétérinaires, qui en fait le commerce en gros, qui en importe ou en exporte, doit
-être au bénéfice d'une autorisation du Département.
-2
-
-Cette autorisation n'est accordée que lorsque l'entreprise répond aux exigences fixées dans les directives de l'OICM
-concernant la fabrication des médicaments et leur commerce de gros.
-3
-
-Le Département fait contrôler par des inspecteurs formés à cet effet si ces exigences sont remplies.
-
-4
-
-L'autorisation est accordée par le Département sur préavis du Service de la santé publique et sur proposition du Service
-vétérinaire cantonal.
-5
-
-D'entente avec le Service vétérinaire cantonal, les inspecteurs du Service de la santé publique procèdent périodiquement à
-des contrôles des entreprises qui sont en possession d'une autorisation délivrée au sens des articles 3 et 9.
-Art. 4
-1
-
-Les médicaments incorporés dans les denrées fourragères supplémentées (art. 1er, chiffre 3) sont soumis au contrôle de la
-fabrication et du commerce de gros des médicaments jusqu'à leur transformation en denrée fourragère.
-
-812.07.1
-
-R. contrôle des produits vétérinaires
-
-Art. 5
-1
+# Chapitre I Dispositions générales
 
-Les produits vétérinaires prêts à l'emploi peuvent être délivrés, à la condition qu'il existe un rapport d'expertise valable de
-l'OICM, uniquement:
-a. à des personnes ou des maisons possédant elles-mêmes une autorisation pour la fabrication ou le commerce de
-gros;
-b. à des personnes habilitées à employer elles-mêmes ces produits ou à les délivrer de par leur profession
-(médecin-vétérinaire);
-c. à des pharmacies et des drogueries, conformément à la délimitation de vente de l'OICM;
-d. aux titulaires d'une autorisation cantonale particulière (art. 9).
-Art. 6
-1
+###### Art. 1 But
 
-Les produits vétérinaires qui ne sont pas prêts à l'emploi (substances médicamenteuses, concentrés, prémélanges,
-prémixes) et qui sont destinés à être incorporés aux matières fourragères en vue de la fabrication d'une denrée fourragère
-médicamenteuse peuvent être délivrés, à la condition qu'ils aient été déclarés admissibles par l'OICM, uniqement:
-a. à des personnes ou des maisons possédant elles-mêmes une autorisation pour la fabrication ou le commerce de
-gros;
-b. à des personnes habilitées à employer elles-mêmes ces produits ou à les délivrer de par leur profession
-(médecin-vétérinaire);
-c. aux pharmacies.
-2
+<sup>1</sup> Le présent règlement fixe les conditions de remise, de prescription et d'emploi des médicaments vétérinaires, complétant les dispositions contenues dans l'OMédV[^2] en la matière.
 
-Toutefois les médicaments qui ne sont pas prêts à l'emploi (substances médicamenteuses, concentrés, prémélanges,
-prémixes) et qui sont destinés à être incorporés aux matières fourragères en vue de la fabrication d'une denrée fourragère
-supplémentée peuvent être délivrés aux personnes ou maisons qui, en vertu d'une autorisation de la Station fédérale de
-recherches en chimie agricole et sur l'hygiène de l'environnement, ont le droit de fabriquer à titre professionnel un fourrage
-supplémentaire avec le produit à délivrer.
+<sup>2</sup> Il vise également à définir les conditions d'exploitation des pharmacies privées de vétérinaires et des autres commerces autorisés à remettre des médicaments vétérinaires.
 
-Chapitre III
+###### Art. 2 Autorité compétente
 
-Vente aux particuliers
+<sup>1</sup> Le vétérinaire cantonal est chargé de l'application du présent règlement.
 
-Art. 7
-1
+<sup>2</sup> Le vétérinaire cantonal est chargé du contrôle et de la surveillance :
 
-Les produits vétérinaires au bénéfice d'un rapport d'expertise favorable sont admis sans autre formalité à la vente dans le
-canton, exclusivement aux conditions fixées par l'OICM en ce qui concerne le mode de vente, les emballages, le vignettage,
-la réclame et le prix.
-Art. 8
-1
+- a. des pharmacies privées de vétérinaires ;
+- b. des commerces de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires ;
+- c. des commerces zoologiques ou apicoles autorisés par le droit fédéral à remettre des médicaments vétérinaires ;
+- d. des exploitations des animaux de rente.
 
-La délivrance de produits vétérinaires au détenteur d'un animal ne peut être effectuée que par l'intermédiaire:
-a. des pharmacies;
-b. des drogueries;
-c. des médecins-vétérinaires dans l'exercice de leur profession;
-d. des titulaires d'une autorisation du Département pour l'exploitation d'un autre lieu de vente.
-
-Art. 9
-1
-
-Quiconque désire exploiter un lieu de vente, au sens de la lettre d) de l'article précédent, doit en présenter la demande au
-Département, en désignant la personne responsable qualifiée. Le Département octroie l'autorisation en précisant la
-catégorie de médicaments autorisés et après s'être assuré que la personne responsable bénéficie d'une formation
-correspondante et dispose de locaux convenables.
-Art. 10
-1
+###### Art. 3 Autorisation de commerce de détail
 
-Sous réserve de réciprocité et d'une observation stricte des directives de l'OICM, ainsi que des obligations découlant de
-l'article 7 du présent règlement, les bénéficiaires d'une autorisation de vente au détail, établis dans un autre canton, sont
-autorisés ipso facto à vendre au détail leurs produits vétérinaires aux propriétaires d'animaux du canton.
-Art. 11
-1
+<sup>1</sup> Quiconque souhaite tenir une pharmacie privée de vétérinaire ou un commerce de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires doit être au bénéfice d'une autorisation.
 
-Les ordonnances pour produits vétérinaires doivent comprendre dans tous les cas le nom du propriétaire de l'animal, la
-désignation précise et la quantité du produit à délivrer, le mode d'emploi, le lieu, la date et la signature du vétérinaire qui
-délivre l'ordonnance.
-2
+<sup>2</sup> Quiconque souhaite remettre des médicaments vétérinaires dans un commerce zoologique ou apicole au sens de l'article 9 OMédV[^2] doit également être au bénéfice d'une autorisation.
 
-Pour les denrées fourragères médicamenteuses, il y a lieu d'indiquer, en outre, le type et la quantité de la matière
-fourragère.
-Art. 12
-1
+<sup>3</sup> L'autorisation peut être soumise à certaines conditions. En particulier, l'exploitation de plusieurs sites destinés à la remise de médicaments vétérinaires, par une même personne physique ou morale, ne peut être admise que si la présence sur place d'une personne autorisée au sens du présent article est assurée durant les heures d'exploitation.
 
-Le propriétaire de l'animal n'est autorisé à retirer et à employer des produits vétérinaires prêts à l'emploi, soumis à
-l'ordonnance, que sur prescription du médecin-vétérinaire.
+###### Art. 4 Demande d'autorisation
 
-Substances thérapeutiques en général
+<sup>1</sup> La demande d'autorisation doit être adressée par écrit au vétérinaire cantonal avec le contenu suivant :
 
-812.07.1
+- 1. Pour le responsable de la pharmacie privée de vétérinaire ou du commerce de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires :
+  - a. nom, prénom, adresse du vétérinaire responsable de la pharmacie privée de vétérinaire, respectivement de la personne responsable du commerce de détail concerné ;
+  - b. effectif du personnel prévu pour l'exploitation de la pharmacie privée de vétérinaire ou du commerce de détail concerné, ses qualifications et un organigramme ;
+  - c. descriptif des locaux servant à la remise et à l'entreposage des médicaments vétérinaires ;
+  - d. contrat de l'assurance responsabilité civile professionnelle ;
+  - e. le cas échéant, extrait du registre du commerce ;
+  - f. documents attestant que les conditions personnelles et matérielles prévues aux articles 5 et 6 sont remplies.
+- 2. Pour la personne qui remet des médicaments vétérinaires dans un commerce zoologique ou apicole au sens de l'article 9 OMédV[^2] :
+  - a. nom, prénom et adresse ;
+  - b. cas échéant, nom, prénom et adresse de l'exploitant du commerce zoologique ou apicole pour laquelle l'activité est exercée ;
+  - c. documents attestant que les conditions personnelles prévues à l'article 5 sont remplies.
 
-Art. 13
-1
+# Chapitre II Autorisation
 
-Il est interdit au propriétaire de l'animal d'acquérir des produits vétérinaires qui ne sont pas prêts à l'emploi, de les
-entreposer, de les incorporer lui-même dans la matière fourragère ou de les appliquer d'une autre manière. Toutefois, une
-exception est constituée par l'incorporation de produits vétérinaires d'après les prescriptions et les indications du
-médecin-vétérinaire dans le but de traiter un animal qu'il a examiné ou de supprimer un danger immédiat qu'il a constaté.
-Dans ces cas-là, le médecin-vétérinaire doit attester sur l'ordonnance que ces conditions sont remplies.
-2
+###### Art. 5 Conditions personnelles
 
-En outre, l'ordonnance doit être renouvelée à chaque délivrance de médicaments.
+<sup>1</sup> Seul un vétérinaire au bénéfice d'une autorisation de pratiquer délivrée par le département selon les articles 75 et 76, alinéa 3 LSP[^3] peut assumer la responsabilité d'une pharmacie privée de vétérinaire.
 
-Chapitre IV
+<sup>2</sup> Seul un pharmacien ou un droguiste titulaire du diplôme fédéral dans les limites de son droit de remettre des médicaments peut assumer la responsabilité d'un commerce de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires.
 
-Tenue des registres et contrôles
+<sup>3</sup> Seule une personne disposant des qualifications et des connaissances professionnelles nécessaires peut être autorisée à remettre des médicaments en vertu de l'article 9 OMédV[^2] .
 
-Art. 14
-1
+###### Art. 6 Conditions matérielles
 
-Les titulaires d'une autorisation cantonale pour la fabrication, le commerce de gros, ainsi que pour l'exploitation d'un lieu
-particulier de vente (art. 8, lettre d) doivent tenir avec précision des registres sur les entrées et les sorties de denrées
-fourragères médicamenteuses et de produits vétérinaires qui ne sont pas prêts à l'emploi (substances médicamenteuses,
-concentrés, prémélanges, prémixes), de même que de leur matière première.
-2
+<sup>1</sup> La pharmacie privée de vétérinaire doit répondre aux exigences suivantes :
 
-Il y a lieu d'indiquer, en particulier, la date, la quantité, le genre, la teneur en principe actif, le fournisseur et le
-destinataire.
-3
+- 1. Son organisation permet de garantir des conditions adéquates d'entreposage, d'étiquetage et de remise des médicaments vétérinaires, y compris l'établissement et l'archivage de la documentation requise.
+- 2. Elle n'est pas accessible directement au public.
+- 3. Elle dispose des locaux et de l'équipement nécessaires, répondant aux exigences fédérales et cantonales en la matière.
+- 4. Elle comprend :
+  - 1. un local ou une zone de stockage des médicaments vétérinaires permettant de respecter les conditions de conservation édictées par la pharmacopée ;
+  - 2. une armoire frigorifique permettant d'entreposer des médicaments vétérinaires entre 2 et 8 degrés Celsius ;
+  - 3. une installation permettant d'entreposer les stupéfiants sous clef dans le respect de la législation sur les stupéfiants[^4] ;
+  - 4. le cas échéant, un local spécial ou une armoire anti-feu destiné-e à la conservation des liquides inflammables et respectant la législation en matière de prévention des incendies.
 
-Les registres doivent être classés par ordre chronologique et être conservés pendant cinq ans.
+<sup>2</sup> Les locaux et armoires doivent être tenus dans un ordre parfait et dans un état de rigoureuse propreté.
 
-4
+<sup>3</sup> Les pharmacies privées de vétérinaire doivent détenir les dernières législations fédérales et cantonales en vigueur dans les domaines des produits thérapeutiques et des stupéfiants.
 
-Les fabricants procéderont en outre au contrôle des matières premières et établiront un procès-verbal pour chaque lot de
-fabrication, conformément aux dispositions des directives de l'OICM.
-Art. 15
-1
+<sup>4</sup> Hormis l'accès au public (alinéa 1, chiffre 2), les dispositions du présent article s'appliquent par analogie aux commerces de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires, aux personnes remettant des médicaments destinés aux abeilles ainsi qu'à d'autres espèces dans le cadre d'un commerce zoologique.
 
-Les bons de livraison doivent être visés par le destinataire.
+###### Art. 7 Décision
 
-Art. 16
-1
+<sup>1</sup> L'autorisation est délivrée par le vétérinaire cantonal pour les personnes qui répondent aux conditions personnelles de l'article 5, alinéas 1 et 3
 
-Les propriétaires et les directeurs d'entreprises, soumis à une autorisation, sont tenus de fournir aux inspecteurs de la santé
-publique et au Département tous les renseignements nécessaires à leur contrôle et de leur garantir l'accès à tous les locaux
-commerciaux, les locaux de fabrication, entrepôts, cabinets médicaux.
-Art. 17
-1
+<sup>2</sup> L'autorisation est délivrée par le Département de la santé et de l'action sociale sur préavis du vétérinaire cantonal pour les personnes qui répondent aux conditions personnelles de l'article 5, alinéa 2.
 
-Les organes de contrôle sont habilités à prendre connaissance, si cela est nécessaire pour leur contrôle, des documents tels
-que registres, bons de livraisons, ordonnances, ou à exiger qu'ils leur soient remis en vue du contrôle.
-Art. 18
-1
+<sup>3</sup> L'autorisation est intransmissible.
 
-Toute modification intervenue dans les conditions de base d'une autorisation, telle que mutation de la personne technique
-responsable, transfert ou réorganisation de locaux de fabrication, d'entreposage ou de vente doit être signalée spontanément
-au Département par le titulaire de l'autorisation.
-Art. 19
-1
+###### Art. 8 Surveillance personnelle
 
-Les inspecteurs de la santé publique peuvent prélever, sans dédommagement, des échantillons de matière première,
-produits vétérinaires intermédiaires et produits finis.
-2
+<sup>1</sup> La personne autorisée au sens de l'article 4, chiffre 1 doit exercer une surveillance personnelle sur les actes de remise de médicaments vétérinaires qui s'opèrent dans sa pharmacie privée de vétérinaire ou son commerce de détail.
 
-Une quittance doit être remise, sur demande, au propriétaire de la marchandise et un échantillon standard doit être prélevé
-à son intention.
-3
+###### Art. 9 Durée et renouvellement
 
-L'examen des échantillons sera confié au laboratoire cantonal ou à tout autre laboratoire désigné par le Département.
+<sup>1</sup> L'autorisation est octroyée pour deux ans.
 
-Chapitre V
+<sup>2</sup> Elle est ensuite renouvelée tacitement d'année en année.
 
-Durée, modifications et retrait des autorisations
+###### Art. 10 Modification
 
-Art. 20
-1
+<sup>1</sup> Toute modification intervenue au niveau des conditions d'octroi de l'autorisation doit être annoncée au vétérinaire cantonal.
 
-Les autorisations au sens des articles 3 et 9 ne sont accordées que pour une période limitée et au maximum pour cinq ans.
+<sup>2</sup> La personne autorisée à remettre des médicaments dans un commerce zoologique ou apicole au sens de l'article 9 OMédV[^2] doit notamment avertir le vétérinaire cantonal dans un délai de quinze jours si elle change d'exploitant ou d'employeur.
 
-2
+<sup>3</sup> En cas de déménagement, d'extension ou de transformation des locaux servant à la remise et à l'entreposage des médicaments vétérinaires, le vétérinaire cantonal doit être informé suffisamment à l'avance de manière à s'assurer que les conditions d'octroi sont toujours remplies.
 
-Le renouvellement des autorisations doit être demandé avant l'échéance du délai de l'autorisation.
+###### Art. 11 Cessation d'exploitation
 
-Art. 21
-1
+<sup>1</sup> Toute personne au bénéfice d'une autorisation qui souhaite cesser la tenue de sa pharmacie privée de vétérinaire ou de son commerce de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires doit en informer par écrit le vétérinaire cantonal au moins trois mois avant l'arrêt des activités autorisées.
 
-Les autorisations délivrées au sens des articles 3 et 9 peuvent être modifiées ou retirées en tout temps par le Département,
-sans dédommagement, si des faits nouveaux l'exigent ou si des conditions de base ne sont plus remplies.
+<sup>2</sup> Toute personne au bénéfice d'une autorisation qui souhaite cesser la remise de médicaments vétérinaires dans un commerce zoologique ou apicole au sens de l'article 9 OMédV doit en informer par écrit le vétérinaire cantonal au moins trois mois avant l'arrêt des activités autorisées.
 
-812.07.1
+###### Art. 12 Retrait
 
-R. contrôle des produits vétérinaires
+<sup>1</sup> L'autorisation est retirée temporairement ou définitivement par l'autorité qui l'a octroyée en vertu de l'article 7 :
 
-Art. 22
-1
+- a. lorsque les conditions d'octroi de l'autorisation ne sont plus réunies ;
+- b. si le titulaire fait l'objet d'une sanction pénale ou administrative incompatible avec l'exercice de sa profession ;
+- c. lorsqu'en dépit d'un avertissement formel préalable du vétérinaire cantonal, le titulaire ne respecte pas ses obligations légales ou manque gravement à ses devoirs professionnels.
 
-Si le titulaire d'une autorisation au sens des articles 3 et 9 ne respecte pas les dispositions légales ou les conditions qui lui
-ont été imposées lors de l'octroi de l'autorisation, le Département lui adressera une mise en garde en lui intimant un délai
-pour se mettre en ordre.
-2
+<sup>2</sup> Si la gravité des faits le justifie ou si l'intérêt public est mis en danger, l'autorisation peut être retirée sans délai à titre temporaire ou définitif.
 
-Si l'amélioration demandée n'est pas réalisée dans le délai imparti, l'autorisation sera retirée par le Département à titre
-temporaire ou définitif.
-3
+<sup>3</sup> Le retrait de l'autorisation ne donne droit à aucun dédommagement.
 
-Si la gravité des faits le justifie ou si l'intérêt public est mis en danger, l'autorisation sera retirée par le Département sans
-délai à titre temporaire ou définitif.
+###### Art. 13 Responsabilité
 
-Chapitre VI
+<sup>1</sup> Toute personne au bénéfice d'une autorisation est responsable des médicaments vétérinaires qu'elle remet ou qui sont remis sous sa surveillance et doit respecter les principes prévus aux articles 3 et 26 LPTh[^1] .
 
-Réquisitions
+<sup>2</sup> Elle doit éliminer systématiquement de son stock les produits périmés, altérés, retirés du marché ou dont l'autorisation a été suspendue ou révoquée.
 
-Art. 23
-1
+###### Art. 14 Restrictions
 
-Le Département est habilité à séquestrer les matériaux et objets ayant donné lieu à un avertissement ou à une
-condamnation, ainsi que les produits vétérinaires, matières premières, emballages, récipients, prospectus ou matériel
-publicitaire qui sont interdits ou n'ont pas été autorisés.
-2
+<sup>1</sup> La fabrication des médicaments vétérinaires n'est pas autorisée dans les pharmacies privées de vétérinaires, dans les commerces de détail dont l'assortiment médicamenteux est constitué majoritairement de médicaments vétérinaires et, enfin, chez les personnes autorisées à remettre des médicaments destinés aux abeilles ou à d'autres espèces dans le cadre d'un commerce zoologique.
 
-Il peut décider de leur emploi dans la mesure où le juge compétent ne prendra pas lui-même une décision au sens de
-l'article 58 CPS A.
+###### Art. 15 Collaboration
 
-Chapitre VII
+<sup>1</sup> Le vétérinaire cantonal communique au pharmacien cantonal tout élément susceptible d'entrer dans son champ de compétence ou celui du Département de la santé et de l'action sociale, notamment ceux qui pourraient entraîner un retrait de l'autorisation en vertu de l'article 12.
 
-Emoluments
+# Chapitre III Remise et emploi des médicaments vétérinaires
 
-Art. 24 1
-1
+###### Art. 16 Remise
 
-Des émoluments sont perçus:
-– pour les autorisations au sens des articles 3 et 9;
-– pour les inspections consécutives à des nouvelles installations soumises à l'autorisation;
-– pour les inspections ordinaires pour autant qu'elles demandent beaucoup de temps, par suite d'insuffisances;
-– pour les inspections et prélèvements devant être effectués par suite d'une infraction à des dispositions
-prescrites;
-– pour l'examen d'échantillons qui se révèlent non conformes aux prescriptions;
-– pour les inspections supplémentaires.
+<sup>1</sup> Sous réserve de l'existence d'une convention Médvét selon l'article 10 OMédV[^2] , les vétérinaires doivent évaluer personnellement l'état de santé des animaux de rente à traiter à chaque fois qu'ils prescrivent ou remettent un médicament vétérinaire à consigner en vertu de l'article 26 OMédV.
 
-2
+<sup>2</sup> La remise à titre de stocks de médicaments destinés aux animaux de rente est interdite, sauf dans le cadre d'une convention Médvet au sens de l'article 10 OMédV et seulement par le vétérinaire qui a lui-même conclu la convention.
 
-Ces émoluments sont fixés de Fr. 10.- à Fr. 2 000.-.
+###### Art. 17 Ordonnance
 
-Chapitre VIII
+<sup>1</sup> Les ordonnances pour médicaments vétérinaires doivent répondre aux exigences de l'OMédV[^2] en la matière.
 
-Droit transitoire
+<sup>2</sup> En règle générale, les ordonnances pour médicaments vétérinaires doivent comprendre le nom du détenteur de l'animal (ci-après : le détenteur), le nom de l'espèce de l'animal et son poids, la désignation précise et la quantité du produit à délivrer, la posologie, le mode d'emploi, le lieu, la date et la signature du vétérinaire qui délivre l'ordonnance.
 
-Art. 25
-1
+<sup>3</sup> La formule officielle d'ordonnance utilisée pour les prémélanges pour aliments médicamenteux ou pour les aliments médicamenteux en vertu de l'article 16 OMédV doit être dûment complétée et renvoyée au vétérinaire cantonal au plus tard un mois après sa délivrance.
 
-Toute personne qui, au moment de l'entrée en vigueur de ce règlement, exerce une activité soumise à une autorisation, au
-sens des articles 2 et 9, doit demander cette autorisation, dans un délai de trois mois, au Département.
+###### Art. 18 Registre
 
-Chapitre IX
+<sup>1</sup> La tenue du registre des médicaments remis par les personnes visées à l'article 3 s'effectue conformément à l'article 43 LPTh[^1] et au chapitre 4 OMédV[^2] .
 
-Recours et opposition
+###### Art. 19 Emploi
 
-Art. 26 2
-1
+<sup>1</sup> Le détenteur n'est autorisé à retirer et à employer des médicaments vétérinaires prêts à l'emploi, soumis à ordonnance, que sur prescription du médecin-vétérinaire.
 
-Lors de prélèvements d'échantillons pour analyse, le titulaire de l'autorisation sera renseigné sur le résultat de l'examen par
-l'autorité de contrôle. Il dispose d'un délai de dix jours, qui suit la communication du résultat, pour intervenir ou faire
-opposition auprès du Département.
-2
+<sup>2</sup> L'incorporation de médicaments vétérinaires dans l'alimentation des animaux par le détenteur n'est autorisée que sur prescription et indication d'un médecin-vétérinaire.
 
-Si une contre-expertise est demandée, le Département désigne un autre laboratoire officiel qui fera l'analyse. Une avance
-de frais pourra être exigée.
-3
+<sup>3</sup> Les personnes autorisées à remettre des médicaments vétérinaires sont tenues de contribuer à la lutte contre l'usage inadéquat et dangereux des médicaments.
 
-…
+# Chapitre IV Inspection
 
-4
+###### Art. 20 Autorité compétente
 
-…
+<sup>1</sup> Le vétérinaire cantonal est l'autorité compétente pour effectuer les inspections et contrôles découlant des réglementations fédérales et cantonales en matière de médicaments vétérinaires.
 
-Art. 27 2
+<sup>2</sup> Il peut faire appel à un expert spécialisé dans un domaine particulier et collaborer avec les autres services de l'Etat.
 
-…
+###### Art. 21 Obligation de collaborer
 
-Art. 28
-1
+<sup>1</sup> Conformément à ce que prévoit l'article 32 OMédV[^2] , les bénéficiaires de l'autorisation sont tenus de collaborer avec les organes de contrôle.
 
-Si le délai d'opposition n'est pas utilisé ou si la contre-analyse confirme le résultat de la première analyse, le Département
-prend les mesures définitives qu'impose la situation.
+###### Art. 22 Contre-expertise
 
-Chapitre X
+<sup>1</sup> Lorsque, dans le cadre de l'inspection, des échantillons de produits thérapeutiques ont été prélevés en vue d'examen, l'intéressé qui conteste les résultats obtenus peut demander une contre-expertise à une instance dûment qualifiée de son choix.
 
-Dispositions pénales - Dispositions finales
+<sup>2</sup> Si la contre-expertise confirme les premiers résultats, celle-ci est mise à la charge de l'intéressé. Dans le cas contraire, elle est mise à la charge de l'Etat.
 
-Art. 29
-1
+# Chapitre V Dispositions finales et transitoires
 
-Toute infraction au présent arrêté sera poursuivie conformément aux articles 122 et 130 de la loi sur l'organisation
-sanitaire A.
+###### Art. 23 Délai transitoire
 
-Substances thérapeutiques en général
+<sup>1</sup> Les demandes d'autorisation visées à l'article 4 doivent être transmises au vétérinaire cantonal dans les six mois à compter de la date d'entrée en vigueur du présent règlement.
 
-812.07.1
+###### Art. 24 Emoluments
 
-Art. 30
-1
+<sup>1</sup> En vertu de l'article 65 LPTh[^1] , des émoluments sont perçus :
 
-Le règlement du 11 novembre 1966 concernant le contrôle des fourrages et des médicaments vétérinaires est abrogé.
+- a. pour les autorisations octroyées en vertu de l'article 7 ;
+- b. pour les contrôles et inspections survenus dans le cadre de l'application du présent règlement ;
+- c. pour toute décision prise en application du présent règlement.
 
-Art. 31
-1
+<sup>2</sup> Le montant des émoluments est fixé selon le règlement fixant les émoluments en matière administrative.
 
-Le Département de l'intérieur et de la santé publique Aest chargé de l'exécution du présent règlement qui entre
-immédiatement en vigueur.
+###### Art. 25 Sanctions
 
-Tableau des modifications ( RCPVét )
+<sup>1</sup> Toute contravention au présent règlement fait l'objet des mesures prévues au chapitre XII LSP[^3] .
 
-812.07.1
+<sup>2</sup> Les mesures prévues aux articles 66 LPTh[^1] et 30 OMédV[^2] sont réservées.
 
-en vigueur
-Etat au 01.04.2004
+###### Art. 26 Abrogation
 
-Règlement sur le contrôle des produits vétérinaires (RCPVét)
+<sup>1</sup> Le règlement du 3 avril 1974 sur le contrôle des produits vétérinaires est abrogé.
 
-812.07.1-01
+###### Art. 27 Exécution
 
-du 03.04.1974
+<sup>1</sup> Le département en charge des affaires vétérinaires est chargé de l'exécution du présent règlement.
 
-(RA/FAO 1974 72)
+###### Art. 28 Entrée en vigueur
 
-ev le 03.04.1974
+<sup>1</sup> Le présent règlement entre en vigueur le 1er juin 2010.
 
-(RA/FAO 1974 72)
-
-modif. en
-
-(RA/FAO 1976 152)
-
-ev le 14.07.1976
-
-(RA/FAO 1976 152)
-
-bloc le 14.07.1976
-Art.
-24
-
-Alinéa(s)
-2
-
-812.07.1-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-
-(RA/FAO 1991 264)
-
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 264)
-
-bloc le 21.06.1991
-Art.
-26
-27
-
-Alinéa(s)
-3,4
-
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
-
-historique
-historique
-
-Tableau des commentaires (RCPVét)
-
-812.07.1
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur le contrôle des produits vétérinaires (RCPVét)
-du 03.04.1974
-Préambule
-Comm. A :
-Comm. B : Actuellement loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. C : Loi du 25.05.1970 d'application de la législation fédérale sur les épizooties ( RSV 916.41)
-Comm. D : Actuellement Département de la santé et de l'action sociale
-
-Art. 23
-
-lien vers article
-
-Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-
-Art. 29
-
-lien vers article
-
-Comm. A : Actuellement loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 31
-
-lien vers article
-
-Comm. A : Actuellement Département de la santé et de l'action sociale
+[^1]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^2]: Ordonnance du 18.08.2004 sur les médicaments vétérinaire (RS 812.212.27)
+[^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^4]: Voir les sections RS et RSV 812.1
