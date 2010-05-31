@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF)"
 short: "OPF"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20090701-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di prodotti fitosanitari
 916.161
 
 (Ordinanza sui prodotti fitosanitari, OPF)
-del 18 maggio 2005 (Stato 1° luglio 2009)
+del 18 maggio 2005 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 vista la legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -231,7 +231,7 @@ prodotti fitosanitari.
 RS 814.912
 RS 814.911
 Nuovo testo giusta il n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 3
 
@@ -253,20 +253,20 @@ possono essere oggetto di verifica.
 2 Il Dipartimento, d’intesa con gli altri dipartimenti interessati e dopo aver sentito le
 
 cerchie interessate, iscrive nell’allegato 8 i principi attivi che devono essere verificati.
-Ciò facendo, tiene conto del pertinente programma di verifica della Comunità europea.
+Ciò facendo, tiene conto del pertinente programma di verifica della Comunità europea9.
 3 Il titolare di un’autorizzazione per un prodotto fitosanitario contenente un principio
 
-attivo iscritto nell’allegato 8 deve comunicare all’Ufficio federale dell’agricoltura
-(Ufficio federale), al più tardi sei mesi dopo l’iscrizione del principio attivo
-nell’allegato 8, se auspica che il principio attivo rimanga iscritto nell’allegato 1.
-4 Il titolare di un’autorizzazione deve presentare all’Ufficio federale una domanda di
+attivo iscritto nell’allegato 8 deve presentare una domanda di verifica all’Ufficio
+federale dell’agricoltura (Ufficio federale), al più tardi tre mesi dopo l’iscrizione del
+principio attivo nell’allegato 8. Se il principio attivo è oggetto di una verifica nell’UE,
+il termine è di sei mesi.10
+4 La domanda deve essere corredata di tutti i documenti necessari per l’autorizzazione
 
-verifica entro 12 mesi da tale comunicazione. La domanda deve essere corredata di
-tutti i documenti necessari per l’autorizzazione di un prodotto fitosanitario contenente
-un nuovo principio attivo. Eventuali considerazioni e decisioni della Comunità
-europea devono essere allegate alla domanda, sempre che siano accessibili al pubblico.
+di un prodotto fitosanitario contenente un nuovo principio attivo. Eventuali considerazioni e decisioni dell’UE devono essere allegate alla domanda, sempre che siano
+disponibili.11
 5 Il servizio di omologazione esamina la domanda secondo l’articolo 12. In casi
-motivati, può concedere un termine per completare la documentazione.9
+motivati, può concedere un termine supplementare di sei mesi al massimo per completare la documentazione. Se il principio attivo è oggetto di una verifica nell’UE, il
+termine supplementare è di dodici mesi al massimo.12
 6 I servizi di valutazione valutano i documenti secondo l’articolo 13.
 
 Art. 8
@@ -276,6 +276,10 @@ Stralcio di principi attivi dall’allegato 1
 Il Dipartimento stralcia un principio attivo dall’allegato 1 se:
 
 9
+10
+11
+12
+13
 
 4
 
@@ -292,10 +296,16 @@ c.
 
 dalla verifica del principio attivo risulta che non sono adempiti i requisiti di
 cui all’articolo 10. Occorre prendere in considerazione i risultati della verifica
-del principio attivo effettuata nella Comunità europea.
+del principio attivo effettuata nella Comunità europea13.
 
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
+Ora: Unione europea (UE).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2101).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2101).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2101).
+Ora: Unione europea (UE).
 
 Prodotti fitosanitari
 
@@ -337,11 +347,11 @@ contaminazione del suolo e dell’acqua, incluse l’acqua potabile e le
 acque sotterranee,
 – i suoi effetti sugli organismi che non devono essere combattuti;
 
-bbis. 10 non contiene organismi considerati organismi alloctoni invasivi ai sensi
-dell’articolo 3 lettera h OEDA11 o che figurano nell’allegato 2 OEDA;
+bbis. 14 non contiene organismi considerati organismi alloctoni invasivi ai sensi
+dell’articolo 3 lettera h OEDA15 o che figurano nell’allegato 2 OEDA;
 
-10
-11
+14
+15
 
 c.
 
@@ -363,7 +373,7 @@ f.
 
 i residui che risultano da usi autorizzati e che sono rilevanti dal profilo tossicologico ed ecologico possono essere determinati mediante metodi appropriati d’uso corrente;
 Introdotta dal n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 RS 814.911
 
 5
@@ -376,7 +386,7 @@ Agricoltura
 le sue proprietà fisico-chimiche consentono un impiego e un magazzinaggio
 in condizioni adeguate;
 
-h.12 all’occorrenza è stata stabilita la concentrazione massima dei suoi residui
+h.16 all’occorrenza è stata stabilita la concentrazione massima dei suoi residui
 nelle o sulle derrate alimentari.
 2 L’allegato 6 contiene disposizioni che esplicitano i requisiti di cui al capoverso 1
 
@@ -396,7 +406,7 @@ necessario adottare le misure preventive secondo l’articolo 148a LAgr.
 fitosanitario contenente un principio attivo che non figura ancora nell’allegato 1, se
 tale prodotto adempie i requisiti dei capoversi 1 lettere b–h, 2 e 4. Fornisce previamente all’Ufficio federale dell’ambiente, per parere, i documenti pertinenti nonché le
 conclusioni della sua valutazione. La presente disposizione non si applica ai prodotti
-fitosanitari contenenti o costituiti da organismi patogeni.13
+fitosanitari contenenti o costituiti da organismi patogeni.17
 
 Sezione 4: Procedura
 Art. 11
@@ -433,8 +443,8 @@ adempiti.
 3 Gli altri requisiti relativi ai documenti da allegare alla domanda sono retti dall’alle-
 
 gato 3.
-12
-13
+16
+17
 
 6
 
@@ -461,7 +471,7 @@ valutare il prodotto fitosanitario.
 7 Per la domanda di autorizzazione di un prodotto fitosanitario contenente o costituito
 
 da organismi geneticamente modificati, valgono inoltre i requisiti di cui agli articoli
-28 e 34 capoverso 2 OEDA14.15
+28 e 34 capoverso 2 OEDA18.19
 8 I documenti relativi alla domanda devono essere presentati:
 
 a.
@@ -490,24 +500,24 @@ respinge la domanda.
 documentazione determinante, ai fini della valutazione.
 4 Qualora si tratti di un prodotto fitosanitario contenente o costituito da organismi
 
-geneticamente modificati, l’organo di omologazione conduce la procedura di omologazione tenendo conto dell’OEDA16.
+geneticamente modificati, l’organo di omologazione conduce la procedura di omologazione tenendo conto dell’OEDA20.
 5 Qualora si tratti di un prodotto fitosanitario contenente o costituito da organismi
 
 patogeni non geneticamente modificati, la pubblicazione, la consultazione dei
 documenti non confidenziali nonché la procedura sono rette dagli articoli 42 e 43
-OEDA, sempre che tali organismi non figurino nell’allegato 1.17
+OEDA, sempre che tali organismi non figurino nell’allegato 1.21
 
-14
-15
-16
-17
+18
+19
+20
+21
 
 RS 814.911
 Nuovo testo giusta il n. 11 dell’all. 5 dell’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 RS 814.911
 Nuovo testo giusta il n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 
 7
 
@@ -524,10 +534,10 @@ adempiti e valutano i documenti avvalendosi dei criteri di cui all’allegato 6.
 2 Per
 
 l’esame di un principio attivo che figura nell’allegato I della direttiva
-91/414/CEE del Consiglio del 15 luglio 199118 concernente l’immissione sul mercato
+91/414/CEE del Consiglio del 15 luglio 199122 concernente l’immissione sul mercato
 di prodotti fitosanitari, il servizio di omologazione e i servizi di valutazione tengono
 conto delle considerazioni e delle decisioni della Commissione della Comunità
-europea sull’iscrizione del principio attivo in tale allegato e delle considerazioni e
+europea23 sull’iscrizione del principio attivo in tale allegato e delle considerazioni e
 decisioni degli Stati membri sull’omologazione del prodotto fitosanitario contenente
 il principio attivo, sempre che tali documenti siano a disposizione del servizio di
 omologazione o siano portati a sua conoscenza.
@@ -549,7 +559,7 @@ Termini
 
 1 I termini per l’esame delle domande sono retti dall’ordinanza del 17 novembre
 
-199919 concernente termini ordinatori per l’esame delle domande nelle procedure di
+199924 concernente termini ordinatori per l’esame delle domande nelle procedure di
 prima istanza del diritto dell’economia.
 2 Se il servizio di omologazione esige un complemento di informazioni, la decorrenza
 
@@ -562,13 +572,14 @@ Decisione
 
 servizio di omologazione statuisce mediante decisione in merito all’autorizzazione.
 
-2 L’autorizzazione è rilasciata per 10 anni; il servizio di omologazione può fissare una
+2 L’autorizzazione è rilasciata per dieci anni; il servizio di omologazione può fissare
 
-durata di validità inferiore.
+una durata di validità inferiore.
 3 Se la domanda è accolta, l’autorizzazione contiene in particolare i seguenti dati:
 
-18
-19
+22
+23
+24
 
 8
 
@@ -581,8 +592,9 @@ b.
 il nome commerciale con il quale il prodotto fitosanitario può essere immesso
 sul mercato;
 
-GU L 230 del 19.8.1991, p. 1, nel vigente tenore. Il testo di tale direttiva è ottenibile presso
-il Servizio di omologazione per i prodotti fitosanitari, 3003 Berna.
+GU L 230 del 19.8.1991, p. 1, nel vigente tenore. Il testo di tale direttiva è ottenibile
+presso il Servizio di omologazione per i prodotti fitosanitari, 3003 Berna.
+Ora: Unione europea (UE).
 RS 172.010.14
 
 Prodotti fitosanitari
@@ -601,7 +613,7 @@ attivo espresso in unità adeguate;
 
 e.
 
-…20
+…25
 
 f.
 
@@ -611,7 +623,7 @@ g.
 
 l’utilizzabilità del prodotto fitosanitario e le sue condizioni d’uso;
 
-h.21 il numero federale di omologazione.
+h.26 il numero federale di omologazione.
 4 L’autorizzazione vale per il titolare menzionato nella decisione e non è trasferibile.
 5 Il servizio di omologazione può vincolare l’autorizzazione a oneri o a condizioni
 
@@ -657,8 +669,8 @@ Certificati
 fermare l’autorizzazione di un prodotto fitosanitario in Svizzera rilasciando un
 certificato.
 
-20
-21
+25
+26
 
 Abrogata dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4851).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
@@ -675,7 +687,7 @@ Agricoltura
 domanda del titolare dell’autorizzazione, il servizio di omologazione può
 confermare mediante un certificato (certificato d’esportazione) che un determinato
 prodotto fitosanitario è prodotto in Svizzera. A tal fine sente previamente il parere
-della Segreteria di Stato dell’economia (SECO)22, sempre che ne sia interessata la sua
+della Segreteria di Stato dell’economia (SECO)27, sempre che ne sia interessata la sua
 sfera di competenze. Il servizio di omologazione verifica inoltre che siano state
 concesse le autorizzazioni cantonali corrispondenti. Può obbligare il richiedente a
 collaborare nel farsi rilasciare le autorizzazioni cantonali.
@@ -727,7 +739,7 @@ adempiti.
 di valutazione, che il titolare dell’autorizzazione fornisca ulteriori informazioni,
 documenti o chiarimenti necessari al riesame.
 
-22
+27
 
 10
 
@@ -746,14 +758,18 @@ Modifica
 1 Su domanda motivata da parte del titolare, il servizio di omologazione può modi-
 
 ficare un’autorizzazione o vincolarla a oneri, sempre che continuino a essere adempiuti i presupposti per l’autorizzazione.
-1bis Il servizio di omologazione può altresì modificare un’autorizzazione o vincolarla
-a nuovi oneri sulla base dei risultati disponibili relativi alla procedura di verifica dei
-principi attivi da parte dell’UE.23
+1bis Il servizio di omologazione può verificare in ogni momento i prodotti fitosanitari
+che contengono un principio attivo per il quale l’UE ha fissato condizioni o restrizioni
+al momento dell’approvazione o del rinnovo dell’approvazione. Può richiedere ai
+titolari delle autorizzazioni i dati necessari per la verifica di queste condizioni o
+restrizioni, comprese le informazioni pertinenti relative al principio attivo, e fissa un
+termine per la loro consegna. Può modificare o ritirare un’autorizzazione o vincolarla
+a nuovi oneri direttamente in base ai risultati disponibili della procedura di approvazione o di rinnovo dell’approvazione nell’UE.28
 2 Il servizio di omologazione può, di propria iniziativa o su domanda di un servizio di
 
 valutazione, modificare un’autorizzazione se alla luce dello stato della scienza e della
 tecnica più recente si rivela necessario per la protezione degli esseri umani, degli
-animali e dell’ambiente.24
+animali e dell’ambiente.29
 3 Il servizio di omologazione vieta al fabbricante o al commerciante di fornire un
 
 prodotto fitosanitario se questi contravviene all’autorizzazione modificata.
@@ -765,8 +781,8 @@ Revoca
 
 richiesta di un servizio di valutazione se:
 
-23
-24
+28
+29
 
 a.
 
@@ -804,25 +820,27 @@ conoscenze non sono presentati entro i termini prefissati;
 h.
 
 nuove conoscenze mostrano che il prodotto fitosanitario non si presta sufficientemente per lo scopo previsto oppure che, nonostante un uso conforme
-alle prescrizioni, produce effetti collaterali inaccettabili sulle piante coltivate
-o sui raccolti o costituisce un pericolo per l’ambiente o gli esseri umani;
 
-i.
-
-sono stati autorizzati nuovi prodotti fitosanitari per i quali è comprovato che si
-prestano altrettanto bene all’uso previsto, presentando tuttavia meno effetti
-collaterali;
-
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4851).
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4851). Nuovo testo giusta il n. I
+dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2101).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4851).
 
 11
 
 916.161
-j.
 
 Agricoltura
+
+alle prescrizioni, produce effetti collaterali inaccettabili sulle piante coltivate
+o sui raccolti o costituisce un pericolo per l’ambiente o gli esseri umani;
+i.
+
+sono stati autorizzati nuovi prodotti fitosanitari per i quali è comprovato che si
+prestano altrettanto bene all’uso previsto, presentando tuttavia meno effetti
+collaterali;
+
+j.
 
 sono soddisfatte le condizioni per adottare misure preventive ai sensi
 dell’articolo 148a LAgr.
@@ -830,11 +848,17 @@ dell’articolo 148a LAgr.
 2 Il servizio di omologazione può revocare un’autorizzazione su domanda motivata da
 
 parte del titolare.
-3 In caso di revoca può concedere un termine, in particolare per esaurire le scorte di
+3 Se revoca un’autorizzazione o non la rinnova e i motivi della revoca o del non
 
-magazzino.
-4 Il termine dipende dalla motivazione della revoca. Esso è di tre anni al massimo.
+rinnovo non sono legati a un potenziale effetto pericoloso giudicato inaccettabile, il
+servizio di omologazione può concedere un termine per l’eliminazione, lo stoccaggio
+e l’immissione sul mercato delle scorte esistenti.30
+4 Il termine è di dodici mesi al massimo per l’immissione sul mercato delle scorte
+esistenti del prodotto fitosanitario in questione.31
+5 In caso di revoca dell’autorizzazione o di non rinnovo a causa di preoccupazioni
 
+immediate concernenti la salute umana o animale o l’ambiente, i prodotti fitosanitari
+in questione vengono ritirati immediatamente dal mercato.32
 Art. 24
 
 Rinnovo
@@ -853,6 +877,22 @@ fitosanitario e la sua idoneità all’uso previsto.
 
 servizio di omologazione può prorogare la vecchia autorizzazione fino alla
 decisione definitiva di rinnovo.
+
+30
+31
+32
+
+12
+
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2101).
+Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2101).
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2101).
+
+Prodotti fitosanitari
+
+916.161
 
 Sezione 5: Dati di precedenti domande e durata della protezione
 Art. 25
@@ -882,12 +922,6 @@ dalla prima autorizzazione di un prodotto fitosanitario contenente tale principi
 avvalersi di quelli di un precedente richiedente per un prodotto fitosanitario che non
 presenti differenze sostanziali se:
 
-12
-
-Prodotti fitosanitari
-
-916.161
-
 a.
 
 il titolare della prima autorizzazione ha dichiarato il proprio consenso a questo
@@ -914,6 +948,28 @@ in modo inequivocabile che la composizione completa del prodotto fitosanitario n
 presenta differenze sostanziali rispetto a quella del prodotto del titolare della prima
 autorizzazione; tale comprova è considerata valida in particolare se il nuovo richiedente presenta un’attestazione vincolante del titolare della prima autorizzazione o del
 fabbricante che lo rifornisce a conferma dell’identità del prodotto fitosanitario.
+
+13
+
+916.161
+Art. 26a33
+
+Agricoltura
+
+Protezione delle relazioni sui test e sugli studi in caso di rinnovo o di
+riesame
+
+1 Le relazioni sui test e sugli studi sono protette per 30 mesi se sono necessarie al
+
+rinnovo o al riesame di un’autorizzazione.
+2 Qualora il titolare di un’autorizzazione non sia in grado di fornire le relazioni sui test
+
+e sugli studi necessarie al rinnovo o al riesame della stessa e se tali dati sono stati
+forniti da una persona terza, l’autorizzazione non può essere estesa a nuove utilizzazioni per una durata di 30 mesi.
+3 Il servizio d’omologazione può servirsi delle relazioni di cui al capoverso 1 per
+
+restringere le condizioni d’uso di un prodotto per il quale non sono state fornite le
+relazioni sui test e sugli studi.
 Art. 27
 
 Obbligo della domanda cautelativa prima di effettuare esperimenti
@@ -951,12 +1007,6 @@ b.
 
 al nuovo richiedente comunica gli indirizzi dei precedenti richiedenti.
 
-13
-
-916.161
-
-Agricoltura
-
 3 I precedenti richiedenti possono opporsi all’immediato impiego dei loro dati entro
 
 30 giorni e chiedere un differimento dell’impiego dei dati.
@@ -964,6 +1014,16 @@ Agricoltura
 
 sull’impiego dei dati.
 5 Se riceve una domanda di differimento, il servizio di omologazione decide:
+
+33
+
+14
+
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2101).
+
+Prodotti fitosanitari
+
+916.161
 
 a.
 
@@ -1017,18 +1077,7 @@ soltanto per gli usi indicati nell’autorizzazione.
 
 2 Il permesso di vendita è rilasciato se il titolare dell’autorizzazione ha dichiarato il
 
-proprio consenso. Ad esso viene assegnato un numero federale di omologazione.25
-
-25
-
-14
-
-Per. introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4851).
-
-Prodotti fitosanitari
-
-916.161
-
+proprio consenso. Ad esso viene assegnato un numero federale di omologazione.34
 3 Il permesso di vendita scade con l’estinguersi dell’autorizzazione oppure con la
 
 revoca del consenso del titolare dell’autorizzazione. Questi deve comunicare al
@@ -1038,8 +1087,18 @@ servizio di omologazione la revoca del proprio consenso.
 servizio di omologazione. Alla domanda occorre allegare, in particolare, il consenso
 scritto del titolare dell’autorizzazione.
 
+34
+
+Per. introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4851).
+
+15
+
+916.161
+
+Agricoltura
+
 Sezione 7: Situazioni d’eccezione
-Art. 3126
+Art. 3135
 Il servizio di omologazione può omologare prodotti fitosanitari in deroga alle disposizioni delle sezioni 2–5 per un uso limitato e controllato, ove tale misura sembri
 necessaria a causa di un pericolo fitosanitario che non può essere contenuto in nessun
 altro modo.
@@ -1068,19 +1127,12 @@ Elenco dei prodotti fitosanitari
 
 all’estero che corrispondono ai prodotti fitosanitari autorizzati in Svizzera. I prodotti
 fitosanitari iscritti in tale elenco sono omologati.
-
-26
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 15 dic. 2008
-(RU 2008 5271).
-
-15
-
-916.161
-
-Agricoltura
-
 2 Un prodotto fitosanitario omologato all’estero è iscritto nell’elenco se:
+
+35
+36
+
+16
 
 a.
 
@@ -1096,14 +1148,22 @@ quelle vigenti in Svizzera;
 
 c.
 
-…27
+…36
 
 d.
 
 il prodotto fitosanitario non è o non contiene un microrganismo o un
 macrorganismo patogeno o geneticamente modificato; e
 
-e.28 il titolare dell’autorizzazione per un prodotto fitosanitario autorizzato in
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 15 dic. 2008
+(RU 2008 5271).
+Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6291).
+
+Prodotti fitosanitari
+
+916.161
+
+e.37 il titolare dell’autorizzazione per un prodotto fitosanitario autorizzato in
 Svizzera (prodotto di riferimento) non ha saputo rendere verosimile che tale
 prodotto è ancora oggetto di una protezione brevettuale e, qualora lo sia, che il
 prodotto fitosanitario omologato all’estero è stato messo in commercio senza
@@ -1111,7 +1171,7 @@ il consenso del titolare del brevetto ai sensi dell’articolo 27b LAgr.
 3 Nel caso di un prodotto di riferimento non protetto da brevetto, il prodotto fitosa-
 
 nitario omologato è iscritto nell’elenco se è scaduto il termine di cui all’articolo 26
-capoverso 2 lettera b.29
+capoverso 2 lettera b.38
 Art. 33
 
 Procedura
@@ -1126,19 +1186,12 @@ servizio di omologazione impartisce un termine di 60 giorni al titolare
 dell’autorizzazione relativa al prodotto di riferimento per rendere verosimile
 un’eventuale protezione brevettuale di tale prodotto e, qualora questa sussista, per
 rendere verosimile che il prodotto fitosanitario omologato all’estero è messo in
-commercio all’estero senza il consenso del titolare del brevetto ai sensi dell’articolo 27b LAgr.30
+commercio all’estero senza il consenso del titolare del brevetto ai sensi dell’articolo 27b LAgr.39
 
 3 Il servizio di omologazione iscrive il prodotto fitosanitario nell’elenco mediante
 
 decisione generale.
 4 La decisione è pubblicata nel Foglio federale e reca in particolare:
-
-27
-28
-29
-30
-
-16
 
 a.
 
@@ -1149,18 +1202,14 @@ b.
 il nome commerciale con il quale il prodotto fitosanitario può essere immesso
 sul mercato;
 
-Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6291).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6291).
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6291).
+c.40 il nome del titolare dell’autorizzazione estera;
 
-Prodotti fitosanitari
+37
+38
+39
+40
+41
 
-916.161
-
-c.31 il nome del titolare dell’autorizzazione estera;
 d.
 
 i dati completi concernenti l’utilizzabilità del prodotto fitosanitario e gli oneri
@@ -1175,8 +1224,26 @@ f.
 
 la natura del preparato;
 
-g.32 il numero federale di omologazione attribuito dal servizio di omologazione;
+g.41
+
+il numero federale di omologazione attribuito dal servizio di omologazione;
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6291).
+Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6291).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+
+17
+
+916.161
 h.
+
+Agricoltura
 
 se del caso, il numero di omologazione attribuito nel Paese d’origine.
 
@@ -1184,7 +1251,8 @@ Art. 34
 
 Stralcio dall’elenco
 
-Il servizio di omologazione decide lo stralcio di un prodotto fitosanitario dall’elenco
+1 Il servizio di omologazione decide lo stralcio di un prodotto fitosanitario dall’elenco
+
 se:
 a.
 
@@ -1195,7 +1263,11 @@ b.
 in Svizzera non è più autorizzato alcun prodotto fitosanitario che presenti
 proprietà determinanti analoghe.
 
-Art. 34a33
+2 Se i motivi dello stralcio non sono legati a un potenziale effetto pericoloso giudicato
+
+inaccettabile, può accordare un termine di dodici mesi al massimo per l’immissione
+sul mercato delle scorte esistenti. 42
+Art. 34a43
 
 Obbligo di annuncio
 
@@ -1205,7 +1277,7 @@ ne deve informare l’autorità competente entro tre mesi dalla prima immissione
 mercato.
 2 Il contenuto e la forma dell’annuncio sono disciplinati negli articoli 64, 65 e 66
 
-dell’ordinanza del 18 maggio 200534 sui prodotti chimici (OPChim).
+dell’ordinanza del 18 maggio 200544 sui prodotti chimici (OPChim).
 3 L’obbligo di annuncio di cui al capoverso 1 non si applica ai prodotti fitosanitari
 
 importati dai consumatori finali.
@@ -1220,25 +1292,6 @@ Autorizzazione per l’apporto di prodotti fitosanitari
 prodotti fitosanitari non omologati necessitano di un’autorizzazione. Le persone o le
 ditte autorizzate dall’Ufficio federale a effettuare determinati esperimenti e test
 ricevono un’autorizzazione generale per effettuare tali esperimenti.
-
-31
-32
-33
-34
-
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
-RS 813.11
-
-17
-
-916.161
-
-Agricoltura
-
 2 Il servizio di omologazione può negare il rilascio dell’autorizzazione o vincolarla a
 
 oneri se gli esperimenti possono avere effetti inaccettabili sugli esseri umani, gli
@@ -1248,11 +1301,28 @@ animali e l’ambiente.
 modalità di trattamento del materiale utilizzato per le prove.
 4 Se si prevedono esperimenti con organismi geneticamente modificati o patogeni, la
 
-procedura di autorizzazione è retta dall’OEDA35.
+procedura di autorizzazione è retta dall’OEDA45.
+
+42
+43
+44
+45
+
+18
+
+Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2101).
+Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
+RS 813.11
+RS 814.911
+
+Prodotti fitosanitari
+
+916.161
+
 5
 
 Se si prevedono esperimenti con macrorganismi per i quali la procedura di autorizzazione non è retta dal capoverso 4, il servizio di omologazione sente l’UFAM
-prima di emettere la propria decisione.36
+prima di emettere la propria decisione.46
 
 Art. 36
 
@@ -1294,16 +1364,13 @@ Capitolo 4: Segreto di fabbricazione e d’affari
 Art. 37
 1 I dati relativi ai prodotti fitosanitari devono essere trattati a titolo confidenziale
 
-conformemente all’articolo 85 capoversi 1–4 OPChim37; per l’accesso ai dati relativi
+conformemente all’articolo 85 capoversi 1–4 OPChim47; per l’accesso ai dati relativi
 a prodotti fitosanitari, a principi attivi contenenti o costituiti da organismi geneticamente modificati o patogeni oppure ottenuti da organismi geneticamente modificati,
 si applica l’articolo 18 LIG o l’articolo 29h LPAmb.
 2 Dopo l’omologazione non sono in nessun caso confidenziali i seguenti dati:
 
-35
-36
-37
-
-18
+46
+47
 
 a.
 
@@ -1312,15 +1379,6 @@ il nome e l’indirizzo del titolare dell’autorizzazione;
 b.
 
 la denominazione dei principi attivi;
-
-RS 814.911
-Introdotto dal n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
-RS 813.11
-
-Prodotti fitosanitari
-
-916.161
 
 c.
 
@@ -1338,6 +1396,15 @@ il nome commerciale del prodotto fitosanitario;
 f.
 
 i dati fisico-chimici che figurano sulla scheda di dati di sicurezza del preparato;
+Introdotto dal n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 813.11
+
+19
+
+916.161
+
+Agricoltura
 
 g.
 
@@ -1383,35 +1450,38 @@ Classificazione
 1 I prodotti fitosanitari che sono preparati pericolosi o principi attivi oppure conten-
 
 gono principi attivi pericolosi devono essere classificati per analogia secondo gli
-articoli 8–14 OPChim38.
+articoli 8–14 OPChim48.
 2 I principi attivi destinati all’impiego nei prodotti fitosanitari che sono sostanze
 
 pericolose e i prodotti fitosanitari che contengono principi attivi pericolosi devono
 essere classificati per analogia secondo gli articoli 8 e 9 OPChim.
 3 Laddove nell’OPChim si parla di fabbricante del preparato, per la presente ordi-
 
-nanza si intende il titolare dell’autorizzazione.39
-
-38
-39
-
-RS 813.11
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-
-19
-
-916.161
+nanza si intende il titolare dell’autorizzazione.49
 Art. 39
-
-Agricoltura
 
 Imballaggio
 
 I prodotti fitosanitari devono essere imballati per analogia secondo gli articoli 35–37
-OPChim40; laddove nell’OPChim si parla di sostanze e preparati pericolosi, per la
+OPChim50; laddove nell’OPChim si parla di sostanze e preparati pericolosi, per la
 presente ordinanza si intendono tutti i prodotti fitosanitari.
+
+48
+49
+50
+
+20
+
+RS 813.11
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+RS 813.11
+
+Prodotti fitosanitari
+
 Art. 40
+
+916.161
 
 Etichettatura
 
@@ -1421,22 +1491,14 @@ incomplete o tacere fatti che possano trarre in inganno gli acquirenti in merito
 natura, al tipo di composizione o all’utilizzabilità del prodotto fitosanitario.
 2 I prodotti fitosanitari devono essere etichettati per analogia conformemente agli
 
-articoli 39, 40 e 43–49 OPChim41 e secondo le disposizioni degli allegati 4 e 5 della
+articoli 39, 40 e 43–49 OPChim51 e secondo le disposizioni degli allegati 4 e 5 della
 presente ordinanza; laddove nell’OPChim si parla di fabbricante, per la presente
 ordinanza si intende il titolare dell’autorizzazione. Se l’OPChim e gli allegati 4 e 5
 della presente ordinanza prevedono un’etichettatura diversa, si applicano le prescrizioni degli allegati 4 e 5.
 3 Ogni imballaggio di un prodotto fitosanitario deve recare in modo leggibile e
 
 indelebile le seguenti indicazioni:
-a.42 il contenuto effettivo;
-
-40
-41
-42
-43
-
-20
-
+a.52 il contenuto effettivo;
 b.
 
 i simboli e le designazioni di pericolo secondo l’allegato 1 numero 1 OPChim;
@@ -1455,10 +1517,7 @@ e.
 
 il nome e l’indirizzo del titolare dell’autorizzazione;
 
-f.43
-
-il numero federale di omologazione;
-
+f.53 il numero federale di omologazione;
 g.
 
 il nome commerciale e il tenore di ogni principio attivo espresso in unità
@@ -1483,18 +1542,7 @@ k.
 
 i consigli di prudenza (frasi S) secondo l’allegato 1 numero 3 OPChim;
 
-RS 813.11
-RS 813.11
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-
-Prodotti fitosanitari
-
 l.
-
-916.161
 
 il tipo di effetto del prodotto fitosanitario (p. es. insetticida, erbicida, regolatore della crescita);
 
@@ -1502,9 +1550,29 @@ m. se del caso, i termini di attesa per ogni indicazione tra l’uso del prodott
 fitosanitario e:
 1. la semina o la piantagione della coltura da proteggere,
 2. la semina o la piantagione delle colture successive,
-3. l’accesso di esseri umani o animali,
-4. il raccolto,
-5. l’impiego o il consumo;
+51
+52
+53
+
+RS 813.11
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+
+21
+
+916.161
+3.
+4.
+5.
+
+Agricoltura
+
+l’accesso di esseri umani o animali,
+il raccolto,
+l’impiego o il consumo;
+
 n.
 
 le indicazioni relative all’eventuale fitotossicità o sensibilità di determinate
@@ -1544,7 +1612,7 @@ se del caso, le categorie di persone che possono impiegare il prodotto fitosanit
 v.
 
 per i prodotti fitosanitari microbiologici, le esigenze concernenti
-l’etichettatura ai sensi dell’ordinanza del 25 agosto 199944 sulla protezione
+l’etichettatura ai sensi dell’ordinanza del 25 agosto 199954 sulla protezione
 dei lavoratori dal pericolo derivante da microrganismi (OPLM).
 
 4 I prodotti fitosanitari omologati secondo l’articolo 32 devono essere contrassegnati
@@ -1563,33 +1631,32 @@ c.
 
 il tenore di composti organici volatili (tenore COV);
 
-d.45
-
-in nome e l’indirizzo dell’importatore.
-
+d.55 in nome e l’indirizzo dell’importatore.
 5 Per l’etichettatura di cui al capoverso 4 è possibile avvalersi delle istruzioni allegate
+all’imballaggio fornite dal servizio di omologazione.56
+6 …57
+7 Per i prodotti fitosanitari importati si può derogare alle prescrizioni in materia di
 
-all’imballaggio fornite dal servizio di omologazione.46
-44
-45
-46
+etichettatura fino alla prima fornitura a terzi in Svizzera.
+
+54
+55
+56
+57
+
+22
 
 RS 832.321
 Introdotta dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4851).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4851).
+Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4851).
 
-21
+Prodotti fitosanitari
+
+Art. 41
 
 916.161
-
-Agricoltura
-
-6 …47
-7 Per i prodotti fitosanitari importati si può derogare alle prescrizioni in materia di
-
-etichettatura fino alla prima fornitura a terzi in Svizzera.
-Art. 41
 
 Collocazione delle indicazioni sull’etichetta
 
@@ -1621,41 +1688,39 @@ ficati o contenenti tali organismi deve figurare l’indicazione «ottenuto da X
 
 camente modificati autorizzati in quantità inferiore allo 0,1 per cento della massa, in
 casi particolari il servizio di omologazione può, d’intesa con i servizi di valutazione
-coinvolti nella procedura di omologazione, stabilire deroghe all’obbligo di dichiarazione.48
+coinvolti nella procedura di omologazione, stabilire deroghe all’obbligo di dichiarazione.58
 Art. 44
 
 Scheda di dati di sicurezza
 
 1 Per i prodotti fitosanitari occorre redigere e consegnare, per analogia agli artico-
 
-li 52–55 OPChim49, schede di dati di sicurezza; non è necessario allegarvi gli scenari
+li 52–55 OPChim59, schede di dati di sicurezza; non è necessario allegarvi gli scenari
 d’esposizione di cui all’articolo 53 capoverso 1bis OPChim. Là dove nell’OPChim si
-parla di fabbricante, nella presente ordinanza si intende il titolare dell’autorizzazione.50
+parla di fabbricante, nella presente ordinanza si intende il titolare dell’autorizzazione.60
 2 Le schede di dati di sicurezza devono essere conservate secondo l’articolo 56
 
 OPChim.
 
-47
-48
-49
-50
+58
+59
+60
 
-22
-
-Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4851).
 Nuovo testo giusta il n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 RS 813.11
 Nuovo testo giusta il n. 3 dell’all. all' O del 14 gen. 2009, in vigore dal 1° feb. 2009
 (RU 2009 401).
 
-Prodotti fitosanitari
+23
 
 916.161
 
+Agricoltura
+
 Capitolo 6:
 Disposizioni particolari per l’utilizzazione e la fornitura di prodotti
-fitosanitari51
+fitosanitari61
 Art. 45
 
 Obbligo di diligenza
@@ -1675,23 +1740,23 @@ Art. 46
 
 Conservazione
 
-1 I prodotti fitosanitari devono essere conservati secondo l’articolo 72 OPChim52.
+1 I prodotti fitosanitari devono essere conservati secondo l’articolo 72 OPChim62.
 2 L’articolo 77 OChim si applica per analogia alla conservazione di prodotti fitosa-
 
-nitari al di fuori dell’azienda agricola.53
-Art. 46a54
+nitari al di fuori dell’azienda agricola.63
+Art. 46a64
 
 Fornitura
 
 1 Per i prodotti fitosanitari si applicano per analogia gli articoli 73, 78–81 e 83
 
-OPChim55.
+OPChim65.
 2 L’articolo 74 OPChim si applica per analogia alle aziende che immettono sul mer-
 
 cato prodotti fitosanitari.
 3 I prodotti fitosanitari tossici ai sensi dell’articolo 5 lettera b OPChim non possono
 
-essere distribuiti al pubblico in generale.56
+essere distribuiti al pubblico in generale.66
 Art. 47
 
 Furto, perdita, erronea immissione sul mercato
@@ -1699,14 +1764,17 @@ Furto, perdita, erronea immissione sul mercato
 In caso di furto, perdita o erronea immissione sul mercato di prodotti fitosanitari
 tossici e molto tossici, la persona a cui sono stati rubati, che li ha persi o che li ha
 immessi erroneamente sul mercato deve avvertire immediatamente la polizia. Si
-applica l’articolo 82 capoversi 2 e 3 OPChim57.
-51
-52
-53
-54
-55
-56
-57
+applica l’articolo 82 capoversi 2 e 3 OPChim67.
+
+61
+62
+63
+64
+65
+66
+67
+
+24
 
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4851).
@@ -1717,12 +1785,11 @@ RS 813.11
 Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
 RS 813.11
 
-23
+Prodotti fitosanitari
+
+Art. 47a68
 
 916.161
-Art. 47a58
-
-Agricoltura
 
 Condizioni generali d’impiego
 
@@ -1743,56 +1810,62 @@ Restrizioni d’uso
 
 1 I prodotti fitosanitari non possono essere usati nella zona di protezione delle acque
 
-sotterranee S2 di cui all’articolo 29 capoverso 2 dell’ordinanza del 28 ottobre 199859
+sotterranee S2 di cui all’articolo 29 capoverso 2 dell’ordinanza del 28 ottobre 199869
 sulla protezione delle acque (OPAc), qualora questi o i loro metaboliti più importanti
 dal profilo biologico possano giungere nel punto di captazione dell’acqua potabile a
 causa della loro mobilità o mancanza di biodegradabilità.
 2 Il servizio di omologazione decide un onere corrispondente se dall’esame dei
 documenti risulta che per un prodotto fitosanitario ci si debba attendere il superamento della concentrazione massima nell’acqua potabile secondo il numero 4
-dell’allegato dell’ordinanza del 26 giugno 199560 sulle sostanze estranee e sui componenti (OSoE).
+dell’allegato dell’ordinanza del 26 giugno 199570 sulle sostanze estranee e sui componenti (OSoE).
 3 L’Ufficio federale pubblica e tiene aggiornato l’elenco dei prodotti fitosanitari che
 
 non possono essere impiegati nella zona di protezione S2.
 4 Per gli altri divieti e restrizioni concernenti l’impiego di prodotti fitosanitari si
 
-applica l’allegato 2.5 dell’ordinanza del 18 maggio 200561 sulla riduzione dei rischi
+applica l’allegato 2.5 dell’ordinanza del 18 maggio 200571 sulla riduzione dei rischi
 inerente ai prodotti chimici (ORRPChim).
 5 Per i prodotti fitosanitari costituiti da o contenenti organismi che non sono geneticamente modificati si applica per analogia l’allegato 2.5 ORRPChim.
 
-Art. 49a62
+Art. 49a72
 
-Utilizzazione di prodotti fitosanitari cui è stata revocata
-l’autorizzazione
+Utilizzazione di prodotti fitosanitari cui è stata ritirata l’omologazione
+o che sono stati stralciati dall’elenco
 
-I prodotti fitosanitari cui è stata revocata l’autorizzazione possono essere utilizzati per
-tre anni al massimo dopo il termine fissato per esaurire le scorte di magazzino giusta
-l’articolo 23 capoverso 3.
+1 I prodotti fitosanitari cui è stata revocata l’autorizzazione possono essere utilizzati
 
-58
-59
-60
-61
-62
+per un anno al massimo dopo la scadenza del termine fissato giusta l’articolo 23.
 
-24
+68
+69
+70
+71
+72
 
 Introdotto dal n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6291).
 RS 814.201
 RS 817.021.23
 RS 814.81
-Introdotto dal n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4851).
+Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4851). Nuovo testo giusta il n. I
+dell'O del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2101).
 
-Prodotti fitosanitari
-
-Art. 50
+25
 
 916.161
+
+Agricoltura
+
+2 I prodotti fitosanitari che sono stati stralciati dall’elenco di cui all’articolo 32
+possono essere utilizzati per un anno al massimo dopo la scadenza del termine fissato
+giusta l’articolo 34.
+3 È fatto salvo l’articolo 48.
+
+Art. 50
 
 Importazione di materiale vegetale di moltiplicazione
 
 1 È vietata l’importazione come merce commerciabile di semi trattati con principi
 
-attivi non autorizzati in Svizzera per l’impiego in questione.63
+attivi non autorizzati in Svizzera per l’impiego in questione.73
 2 Il servizio di omologazione può concedere deroghe. Il servizio di omologazione
 
 emana una decisione generale che viene pubblicata nel Foglio federale. Quest’ultima
@@ -1813,19 +1886,35 @@ Art. 52
 Pubblicità
 
 1 Possono essere pubblicizzati soltanto i prodotti fitosanitari omologati.
-2 Per la pubblicità dei prodotti fitosanitari si applicano gli articoli 75 e 83 OPChim64.
+2 Per la pubblicità dei prodotti fitosanitari si applicano gli articoli 75 e 83 OPChim74.
 3 La pubblicità non può recare indicazioni quali «non tossico» o «non nocivo» né
 
 indicazioni false o ingannevoli.
 4 La pubblicità di ogni prodotto fitosanitario deve indicare i principi attivi in esso
 
 contenuti.
-Art. 5365
+Art. 5375
 
 Statistica della commercializzazione
 
 Chi immette sul mercato prodotti fitosanitari è tenuto a fornire i dati circa la quantità
 di preparati immessi sul mercato.
+
+73
+74
+75
+
+26
+
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6291).
+RS 813.11
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6291).
+
+Prodotti fitosanitari
+
+916.161
 
 Capitolo 7: Esecuzione
 Sezione 1: Confederazione
@@ -1840,23 +1929,6 @@ prodotti fitosanitari.
 
 il servizio di omologazione viene istituito un comitato di direzione.
 Quest’ultimo è composto dei direttori dei seguenti uffici federali:
-
-63
-64
-65
-
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6291).
-RS 813.11
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6291).
-
-25
-
-916.161
-
-Agricoltura
-
 a.
 
 l’Ufficio federale della sanità pubblica (UFSP);
@@ -1867,7 +1939,7 @@ l’Ufficio federale dell’agricoltura (UFAG);
 
 c.
 
-l’ Ufficio federale dell’ambiente (UFAM)66; e
+l’ Ufficio federale dell’ambiente (UFAM)76; e
 
 d.
 
@@ -1925,9 +1997,17 @@ inaccettabili sugli esseri umani, gli animali e l’ambiente.
 
 3 L’UFSP ha i compiti seguenti:
 
-66
+76
 
-26
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto
+conto in tutto il presente testo.
+
+27
+
+916.161
+
+Agricoltura
 
 a.
 
@@ -1947,14 +2027,6 @@ stabilisce l’etichettatura e la classificazione di un prodotto fitosanitario p
 quanto riguarda la protezione della salute. L’etichettatura derivante dalla
 valutazione dei rischi avviene d’intesa con la SECO.
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta modifica è stato tenuto
-conto in tutto il presente testo.
-
-Prodotti fitosanitari
-
-916.161
-
 4 L’UFAM stabilisce l’etichettatura e la classificazione di un prodotto fitosanitario in
 funzione della sua pericolosità per l’ambiente.
 5 Prima di iscrivere nell’allegato 1 un principio attivo che viene esaminato come parte
@@ -1963,10 +2035,10 @@ integrante di un prodotto fitosanitario sottoposto ad autorizzazione o in caso d
 nuova valutazione di un principio attivo, il servizio di omologazione sottopone per
 parere all’UFAM i documenti determinanti e il risultato del loro esame. Per quanto
 riguarda la collaborazione dell’UFAM, si applicano gli articoli 62a e 62b della legge
-del 21 marzo 199767 sull’organizzazione del Governo e dell’Amministrazione.
+del 21 marzo 199777 sull’organizzazione del Governo e dell’Amministrazione.
 6 In caso di prodotti fitosanitari costituiti da o contenenti organismi geneticamente
 
-modificati, i compiti dell’UFAM sono retti dalle disposizioni dell’OEDA68.
+modificati, i compiti dell’UFAM sono retti dalle disposizioni dell’OEDA78.
 7 La SECO valuta i prodotti fitosanitari in relazione alla salute e alla sicurezza degli
 
 utilizzatori, sempre che i prodotti fitosanitari siano impiegati a titolo professionale o
@@ -2000,14 +2072,24 @@ valutazione le cui sfere di competenze sono interessate.
 3 Il servizio di omologazione dirige e coordina la procedura d’omologazione dei
 
 prodotti fitosanitari costituiti da o contenenti organismi geneticamente modificati,
-tenendo conto dell’OEDA69. Effettua gli esperimenti in pieno campo eventualmente
+tenendo conto dell’OEDA79. Effettua gli esperimenti in pieno campo eventualmente
+77
+78
+79
+
+28
+
+RS 172.010
+RS 814.911
+RS 814.911
+
+Prodotti fitosanitari
+
+916.161
+
 necessari per il rilascio dell’autorizzazione soltanto se sono soddisfatti i requisiti
 dell’OEDA.
 4 Il servizio di omologazione decide della modifica o della revoca di autorizzazioni:
-
-67
-68
-69
 
 a.
 
@@ -2017,16 +2099,6 @@ b.
 
 su richiesta di un servizio di valutazione, sempre che il motivo di tale richiesta
 rientri nella sua sfera di competenze.
-
-RS 172.010
-RS 814.911
-RS 814.911
-
-27
-
-916.161
-
-Agricoltura
 
 5 I servizi di valutazione che partecipano alla procedura d’omologazione si informano
 
@@ -2077,6 +2149,12 @@ Importazione e permesso generale d’importazione
 1 Per l’importazione di prodotti fitosanitari occorre un permesso generale d’importa-
 
 zione (PGI). Il PGI è rilasciato dal servizio di omologazione.
+29
+
+916.161
+
+Agricoltura
+
 2 Il PGI è rilasciato, su domanda scritta, alle persone che hanno il domicilio, la sede
 
 sociale o una succursale in Svizzera o sono cittadini di uno Stato con cui la Svizzera
@@ -2084,32 +2162,25 @@ ha concluso un accordo che stabilisce la rinuncia a tale requisito.
 3 Il PGI ha validità illimitata, è personale e non è trasferibile. In casi gravi può essere
 
 revocato, in particolare in caso di impiego abusivo.
-
-28
-
-Prodotti fitosanitari
-
-916.161
-
 4 La persona soggetta all’obbligo di dichiarazione deve indicare nella dichiarazione
 
-doganale il numero del PGI dell’importatore.70
+doganale il numero del PGI dell’importatore.80
 5 Il servizio di omologazione informa le autorità cantonali sui titolari di un PGI
-
 residenti nel loro territorio.
+
 Art. 62
 
 Competenze degli organi doganali
 
 Gli uffici doganali controllano, su richiesta del servizio di omologazione, se i prodotti
 fitosanitari sono conformi alle disposizioni di importazione della presente ordinanza.
-Per il resto si applica l’articolo 97 capoverso 3 OPChim71.
+Per il resto si applica l’articolo 97 capoverso 3 OPChim81.
 Art. 63
 
 Emolumenti
 
 L’obbligo di pagare emolumenti per atti amministrativi secondo la presente ordinanza
-e il calcolo degli stessi sono retti dall’ordinanza del 7 dicembre 199872 concernente le
+e il calcolo degli stessi sono retti dall’ordinanza del 7 dicembre 199882 concernente le
 tasse dell’Ufficio federale dell’agricoltura.
 
 Sezione 2: Cantoni
@@ -2131,28 +2202,28 @@ b.
 delle prescrizioni relative a imballaggio, etichettatura e scheda di dati di
 sicurezza (art. 39–44);
 
-c.73 delle prescrizioni relative all’obbligo di diligenza (art. 45), alla conservazione
+c.83 delle prescrizioni relative all’obbligo di diligenza (art. 45), alla conservazione
 (art. 46), alla fornitura (art. 46a), al furto, alla perdita e all’erronea immissione
 sul mercato (art. 47), alle restrizioni d’uso (art. 49) e alla pubblicità (art. 52).
 3 I Cantoni assicurano l’esecuzione dei divieti di impiego secondo l’articolo 48.
 
-70
-71
-72
-73
+80
+81
+82
+83
+
+30
 
 Nuovo testo giusta il n. 54 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 RS 813.11
 [RU 1998 3088. RU 2000 2698 art. 14 n. 2]. Vedi ora l’O del 16 giu. 2006 (RS 910.11).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4851).
 
-29
+Prodotti fitosanitari
 
 916.161
-
-Agricoltura
 
 Sezione 3: Sequestro e confisca
 Art. 65
@@ -2182,7 +2253,7 @@ Art. 66
 Trasmissione di dati
 
 Alla trasmissione di dati relativi ai prodotti fitosanitari si applicano per analogia gli
-articoli 86–88 OPChim74.
+articoli 86–88 OPChim84.
 Art. 67
 
 Documentazione
@@ -2190,9 +2261,7 @@ Documentazione
 Il servizio di omologazione gestisce una documentazione intersettoriale relativa ai
 prodotti fitosanitari che comprende in particolare:
 
-74
-
-30
+84
 
 a.
 
@@ -2217,9 +2286,11 @@ gli atti concernenti le questioni e le procedure giuridiche.
 
 RS 813.11
 
-Prodotti fitosanitari
+31
 
 916.161
+
+Agricoltura
 
 Capitolo 8: Disposizioni finali
 Sezione 1: Abrogazione e modifica del diritto previgente
@@ -2227,23 +2298,13 @@ Art. 68
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 giugno 199975 sui prodotti fitosanitari è abrogata.
+L’ordinanza del 23 giugno 199985 sui prodotti fitosanitari è abrogata.
 Art. 69
 
 Modifica del diritto vigente
 
 Le ordinanze elencate in appresso sono modificate come segue:
-1. Ordinanza del 18 ottobre 200076 concernente le tasse dell’Ufficio federale
-dell’agricoltura77
-Allegato, numero 7
-…
-2. Ordinanza del 25 agosto 199978 sull’emissione deliberata nell’ambiente
-Art. 2 cpv. 4
-…
-Art. 13 cpv. 2 lett. e
-...
-Art. 28 cpv. 1 lett. e
-…
+…86
 
 Sezione 2: Disposizioni transitorie
 Art. 70
@@ -2256,25 +2317,7 @@ restano valide. Si estinguono tuttavia al più tardi il 31 luglio 2015, salvo ch
 oggetto di rinnovo secondo l’articolo 24. Le autorizzazioni rilasciate entro il 1° agosto
 2005 la cui durata di validità termina prima del 1° agosto 2007 restano valide fino al
 31 luglio 2008.
-
-75
-76
-77
-78
-
-[RU 1999 2045 2784 all. 5 n.4, 2003 4793 5421, 2004 627 4089. RU 2005 3035 art. 69]
-[RU 2000 2698, 2001 1191 art. 51 n. 5, 2003 152 II 5319. RU 2006 2689 art. 6].
-RU 2005 4097
-[RU 1999 2748, 2001 522 all. n. 4 1191 art. 51 n. 2 3294 n. II 9, 2003 4793 n. I 2,
-2004 4801 art. 14, 2005 973 n. II 2603 art. 8 n. 1 2695 n. II 14, 2006 4705 n. II 81.
-RU 2008 4377 art. 60]
-
-31
-
-916.161
-Art. 7179
-
-Agricoltura
+Art. 7187
 
 Prodotti fitosanitari imballati ed etichettati secondo il diritto
 previgente
@@ -2300,11 +2343,29 @@ servizio di omologazione entro il 1° marzo 2007.
 Art. 72
 
 Controllo dell’utilizzabilità dei prodotti fitosanitari nella zona
-di protezione delle acque sotterranee S280
+di protezione delle acque sotterranee S288
 
 1 L’utilizzabilità nella zona di protezione delle acque sotterranee S2 dei prodotti
 
 fitosanitari che sono stati autorizzati prima dell’entrata in vigore della presente
+85
+86
+87
+88
+
+32
+
+[RU 1999 2045 2784 all. 5 n.4, 2003 4793 5421, 2004 627 4089. RU 2005 3035 art. 69]
+Le modifiche qui appresso possono essere consultate alla RU 2005 3035.
+Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4851).
+Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6291).
+
+Prodotti fitosanitari
+
+916.161
+
 ordinanza, sarà controllata entro dieci anni dall’entrata in vigore della presente
 ordinanza. Tale controllo è coordinato con quello dei principi attivi di cui all’articolo 7.
 2 Per i prodotti fitosanitari i cui principi attivi non sono controllati secondo l’articolo 7, il servizio di omologazione esige dal titolare dell’autorizzazione i documenti
@@ -2314,35 +2375,19 @@ necessari al più tardi otto anni dopo l’entrata in vigore della presente ordi
 servizio di omologazione coordina la valutazione secondo le disposizioni
 dell’articolo 56. Se dall’esame dei documenti risulta che esiste una restrizione d’uso
 secondo l’articolo 49 oppure se i documenti non sono stati presentati o sono insufficienti, il servizio di omologazione fissa un onere in virtù del quale il prodotto fitosanitario non può essere usato nella zona di protezione delle acque sotterranee S2
-secondo l’articolo 29 capoverso 2 OPAc81.
+secondo l’articolo 29 capoverso 2 OPAc89.
 
 4 Se i documenti per la valutazione dei prodotti fitosanitari non sono stati presentati
 alla scadenza del termine di dieci anni di cui al capoverso 1, i prodotti fitosanitari in
 questione non possono più essere utilizzati nella zona di protezione S2. Il servizio di
 omologazione adegua di conseguenza le autorizzazioni.
 
-79
-80
-81
-
-32
-
-Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4851).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6291).
-RS 814.201
-
-Prodotti fitosanitari
-
-916.161
-
-Sezione 2a:82 Disposizioni transitorie della modifica del 28 febbraio 2007
+Sezione 2a:90 Disposizioni transitorie della modifica del 28 febbraio 2007
 Art. 72a
 1 Se sono stati classificati ed etichettati conformemente al diritto anteriore, i prodotti
 
 fitosanitari la cui classificazione o etichettatura deve essere modificata in seguito alla
-modifica del 28 febbraio 200783 dell’ OPChim84 possono essere:
+modifica del 28 febbraio 200791 dell’ OPChim92 possono essere:
 a.
 
 immessi sul mercato fino al 31 luglio 2010;
@@ -2361,10 +2406,12 @@ Sezione 3: Entrata in vigore
 Art. 73
 La presente ordinanza entra in vigore il 1° agosto 2005.
 
-82
-83
-84
+89
+90
+91
+92
 
+RS 814.201
 Introdotta dal n. III dell’O del 28 feb. 2007, in vigore dal 1° apr. 2007 (RU 2007 821).
 RU 2007 821
 RS 813.11
@@ -2377,7 +2424,7 @@ Acido 1-naftilacetico
 
 34
 
-85
+93
 
 –
 –
@@ -2425,7 +2472,7 @@ feromone
 Funzione/
 condizioni specifiche
 
-Allegato 185
+Allegato 193
 (art. 6–11, 23, 26)
 
 916.161
@@ -2443,7 +2490,7 @@ Numero CAS
 
 Denominazione IUPAC
 
-[S-(1α,2α,5α)]-4,6,6-trimethylbicyclo[3.1.1]-hept18881-04-4
+[S-(1,2,5)]-4,6,6-trimethylbicyclo[3.1.1]-hept18881-04-4
 3-en-2-ol
 12 OH
 dodecan-1-ol
@@ -2515,10 +2562,10 @@ Aldicarb
 116-06-3
 O-methylcarbamoyloxime
 alfa-Cipermetrina
-A racemate comprising (S)-α-cyano-3-phenoxybenzyl
+A racemate comprising (S)--cyano-3-phenoxybenzyl
 67375-30-8
 (1R,3R)-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane
-carboxylate and (R)-α-cyano-3-phenoxybenzyl
+carboxylate and (R)--cyano-3-phenoxybenzyl
 (1S,3S)-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanec
 arboxylate
 alfa-Pinene
@@ -2913,7 +2960,7 @@ onamide
 ohex-2-enone
 tricyclohexyltin hydroxide
 13121-70-5
-(RS)-α-cyano-4-fluoro-3-phenoxybenzyl
+(RS)--cyano-4-fluoro-3-phenoxybenzyl
 68359-37-5
 (1RS,3RS;1RS,3SR)-3-(2,2-dichlorovinyl)-2,2-dimethylc
 yclopropanecarboxylate
@@ -2922,7 +2969,7 @@ yclopropanecarboxylate
 ethyl(Z)-2-chlor-3-[2-chlor-5-(1,3-dioxo-4,5,6,7-tetrahydr 142891-20-1
 oisoindol-2-yl)phenyl]acrylat
 52315-07-8
-(RS)-α-cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxyla
+(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxyla
 te
 
 Ciazofamid
@@ -3070,7 +3117,7 @@ Numero CIPAC
 
 99129-21-2
 
-(RS)-α-yano-3-phenoxybenzyl (1RS)-cis,trans
+(RS)--yano-3-phenoxybenzyl (1RS)-cis,trans
 52315-07-8
 (> 80 %:
 < 20 %)-3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropane
@@ -3252,7 +3299,7 @@ Diazinone
 
 d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
 2244-16-8
-(S)-α-cyano-3-phenoxybenzyl
+(S)--cyano-3-phenoxybenzyl
 52918-63-5
 (1R,3R)-3-(2,2-dibromovinyl)-2,2-dimethylcyclopropane
 carboxylate
@@ -3275,7 +3322,7 @@ cis,trans-3-chloro-4-[4-methyl-2-(1H-1,2,4-triazol-1-ylme 119446-68-3
 thyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 1-(4-chlorophenyl)-3-(2,6-difluorobenzoyl)urea
 35367-38-5
-2’,4’-difluoro-2-(α,α,α-trifluoro-m-tolyloxy)nicotinanilid 83164-33-4
+2’,4’-difluoro-2-(,,-trifluoro-m-tolyloxy)nicotinanilid 83164-33-4
 e
 2-chloro-N-(2-methoxyethyl)aceto-2’,6’-xylidide
 50563-36-5
@@ -3620,12 +3667,12 @@ ethyl 2-(4-phenoxyphenoxy)ethylcarbamate
 72490-01-8
 tert-butyl
 111812-58-9
-(E)-α-(1,3-dimethyl-5-phenoxypyrazol-4-ylmethyleneami
+(E)--(1,3-dimethyl-5-phenoxypyrazol-4-ylmethyleneami
 no-oxy)-p-toluate
 (RS)-1-[3-(4-tert-butylphenyl)-2-methylpropyl]piperidine 67306-00-7
 (±)-cis-4-[3-(4-tert-butylphenyl)-2-methylpropyl]67564-91-4
 2,6-dimethylmorpholine
-(±)-5-amino-1-(2,6-dichloro-α,α,α-trifluoro-p-tolyl)120068-37-3
+(±)-5-amino-1-(2,6-dichloro-,,-trifluoro-p-tolyl)120068-37-3
 4-trifluoromethylsulfinylpyrazole-3-carbonitrile
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
 pyridylsulfonyl)urea
@@ -3635,7 +3682,7 @@ N-cyanomethyl-4-(trifluoromethyl)nicotinamide
 ne-2-sulfonanilide
 butyl-(R)-2-[4-(5-trifluormethyl-2-pyridyloxy)phenoxy]p 79241-46-6
 ropionat
-3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-α,α,α- 79622-59-6
+3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-,,- 79622-59-6
 trifluoro-2,6-dinitro-p-toluidine
 
 Fenhexamid
@@ -3659,7 +3706,7 @@ insetticida
 erbicida
 
 763
-616
+
 467.205
 
 erbicida
@@ -3736,7 +3783,7 @@ ifluoromethylnicotinate monosodium salt
 3-(2,4-dichlorophenyl)-6-fluoro-2-(1H-1,2,4-triazol-1-yl) 136426-54-5
 quinazolin-4(3H)-one
 (3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-161213-25-0
-(α,α,α-trifluoro-m-tolyl)-2-pyrrolidone
+(-trifluoro-m-tolyl)-2-pyrrolidone
 4-amino-3,5-dichloro-6-fluoro-2-pyridyloxyacetic acid 69377-81-7
 Variante: fluroxypyr-meptyl
 81406-37-3
@@ -3971,7 +4018,7 @@ Idrossido di calcio (calce idrata, Ca(OH)2
 1305-62-0
 calce spenta)
 Imazalil
-(±)-1-(β-allyloxy-2,4-dichlorophenylethyl)imidazole
+(±)-1-(-allyloxy-2,4-dichlorophenylethyl)imidazole
 35554-44-0
 Imazamox
 (RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin114311-32-9
@@ -4028,10 +4075,10 @@ methyl
 143390-89-0
 (E)-2-methoxyimino-[2-(o-tolyloxymethyl)phenyl]acetate
 91465-08-6
-(S)-α-cyano-3-phenoxybenzyl
+(S)--cyano-3-phenoxybenzyl
 (Z)-(1R,3R)-3-(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2-d
 imethylcyclopropanecarboxylate and
-(R)-α-cyano-3-phenoxybenzyl
+(R)--cyano-3-phenoxybenzyl
 (Z)-(1S,3S)-3-(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2-di
 methylcyclopropanecarboxylate
 (1-3)-13-D-glucan
@@ -4056,7 +4103,7 @@ Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
 163520-33-0
 5-cyclopropyl-1,2-oxazol-4-yl
 141112-29-0
-α,α,α-trifluoro-2-mesyl-p-tolyl ketone
+,,-trifluoro-2-mesyl-p-tolyl ketone
 
 Ioxinil
 
@@ -4169,7 +4216,7 @@ N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
 (RS)-1-[2,5-dichloro-4-(1,1,2,3,3,3-hexafluoropropoxy)phenyl]-3-(2,6-difluorobenzoyl)urea
 trimagnesium diphosphide
 
-L-α-Phosphatidyl choline
+L--Phosphatidyl choline
 8002-43-5
 3-cyclohexyl-1,5,6,7-tetrahydrocyclopentapyrimidine-2,4 2164-08-1
 (3H)-dione
@@ -4587,7 +4634,7 @@ Pencicuron
 
 Paclobutrazolo
 
-1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
+1-(2,4-dichloro--propylphenethyl)-1H-1,2,4-triazole
 66246-88-6
 N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidine
 40487-42-1
@@ -4612,7 +4659,7 @@ enyl
 (1R,3R)-2,2-dimethyl-3-(2-methylprop-1-enyl)cycloprop
 anecarboxylate
 
-2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4-nitrophenyl 42874-03-3
+2-chloro-,-,--trifluoro-p-tolyl 3-ethoxy-4-nitrophenyl 42874-03-3
 ether
 (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H-1,2,4- 76738-62-0
 triazol-1-yl) pentan-3-ol
@@ -5338,9 +5385,9 @@ Trinexapac-etile
 Trifluralina
 Triflusulfuron-metile
 
-(E)-4-chloro-α,α,α-trifluoro-N-(1-imidazol-1-yl-2-propo 68694-11-1
+(E)-4-chloro-,,-trifluoro-N-(1-imidazol-1-yl-2-propo 68694-11-1
 xyethylidene)-o-toluidine
-α,α,α,-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine
+,,,-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine
 1582-09-8
 Methyl
 126535-15-7
@@ -5472,7 +5519,7 @@ Funghi
 
 Organismo
 
-(S)-α-cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-3-(2,2 52315-07-8
+(S)--cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-3-(2,2 52315-07-8
 -dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55
 to 55–45 resp.
 zinc bis(dimethyldithiocarbamate)
@@ -5804,12 +5851,12 @@ condizioni specifiche
 
 Agricoltura
 
-Allegato 286
+Allegato 294
 (art. 10, 11, 26, 37)
 
 Requisiti del dossier da presentare ai fini dell’inclusione
 di un principio attivo nell’allegato 1
-Parte A: Sostanze chimiche87
+Parte A: Sostanze chimiche95
 Introduzione
 2A-1
 2A-1.1
@@ -5851,8 +5898,8 @@ con relativa formula di struttura e tenore espresso in g/kg
 2A-2.12
 2A-2.13
 2A-2.14
-86
-87
+94
+95
 
 66
 
@@ -5878,7 +5925,7 @@ Proprietà esplosive
 Tensione superficiale
 
 Aggiornato dal n. 11 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RS 814.911).
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 Sostanze ai sensi della definizione di cui all’art. 3 cpv. 2 lett. a.
 
 Ordinanza sui prodotti fitosanitari
@@ -6008,7 +6055,7 @@ fitosanitario rappresentativo
 Introduzione
 1 Le informazioni richieste devono:
 
-88
+96
 
 68
 
@@ -6023,7 +6070,7 @@ b.
 
 essere ottenute applicando disciplinari per le prove e metodi convalidati a
 livello internazionale (p. es. OCSE, UE (direttiva 67/548/CEE del Consiglio
-del 27 giugno 1967 88 concernente il ravvicinamento delle disposizioni
+del 27 giugno 1967 96 concernente il ravvicinamento delle disposizioni
 legislative, regolamentari ed amministrative relative alla classificazione,
 all’imballaggio e all’etichettatura delle sostanze pericolose, EPPO, CIPAC,
 SETAC) nelle rispettive nuove versioni;
@@ -6062,12 +6109,12 @@ accettata dal servizio di omologazione e dai servizi di valutazione;
 f.
 
 se del caso, essere state ottenute secondo le disposizioni della legge federale
-del 9 marzo 197889 sulla protezione degli animali (LPDA).
+del 9 marzo 197897 sulla protezione degli animali (LPDA).
 
 2 Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per gli
 
 esseri umani, gli animali o l’ambiente devono essere effettuate in osservanza ai
-principi dell’ordinanza del 18 maggio 2005 90 sulla buona prassi di laboratorio
+principi dell’ordinanza del 18 maggio 2005 98 sulla buona prassi di laboratorio
 (OBPL).
 
 2A-1
@@ -6095,8 +6142,8 @@ Deve essere indicato il nome e l’indirizzo del fabbricante del principio attiv
 il nome e l’indirizzo di ogni stabilimento di produzione. È necessario indicare un
 punto di contatto (di preferenza un punto di contatto centrale, con nome e numero di
 telefono), che fornisca informazioni aggiornate e risponda ai quesiti riguardanti la
-89
-90
+97
+98
 
 [RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006 2197
 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
@@ -6545,16 +6592,16 @@ stimato DT50.
 
 Fototrasformazione
 
-Per composti aventi un coefficiente di assorbimento molare (decadico) (ε) > 10 (1 ×
-mol-1 × cm-1) a una lunghezza d’onda λ ≥ 290 nm, è necessario determinare la
+Per composti aventi un coefficiente di assorbimento molare (decadico) () > 10 (1 ×
+mol-1 × cm-1) a una lunghezza d’onda   290 nm, è necessario determinare la
 fototrasformazione diretta in acqua purificata (p. es. distillata) a una temperatura
 compresa tra 20 e 25 °C, del principio attivo purificato, di solito radiomarcato usando
 luce artificiale in condizioni di sterilità, se necessario usando un solubilizzante.
 Sostanze sensibilizzanti quali l’acetone non devono essere usate come co-solvente o
 solubilizzante. La fonte luminosa deve simulare la luce del sole ed essere provvista di
-filtri che escludano radiazioni a lunghezza d’onda λ < 290 nm. È necessario indicare
+filtri che escludano radiazioni a lunghezza d’onda  < 290 nm. È necessario indicare
 l’identità dei prodotti di disintegrazione che si formano in qualsiasi fase dello studio
-in quantitativi ≥ 10 per cento del principio attivo aggiunta, un bilancio di massa in
+in quantitativi  10 per cento del principio attivo aggiunta, un bilancio di massa in
 ragione di almeno il 90 per cento della radioattività applicata, nonché il semiperiodo
 di vita fotochimica.
 
@@ -6569,7 +6616,7 @@ Ordinanza sui prodotti fitosanitari
 Rendimento quantico
 
 Nel caso in cui sia necessario studiare la fototrasformazione diretta, è necessario
-determinare e indicare il rendimento quantico 91 della fotodegradazione diretta in
+determinare e indicare il rendimento quantico 99 della fotodegradazione diretta in
 acqua, calcolando congiuntamente altresì il semiperiodo teorico di vita del principio
 attivo nello strato superficiale dei sistemi acquosi e il periodo di vita effettivo della
 sostanza.
@@ -6606,16 +6653,14 @@ sostanze che sviluppano gas a elevata infiammabilità, deve essere definita e in
 Autoinfiammabilità
 
 L’autoinfiammabilità dei principi attivi fabbricati deve essere determinata e indicata
-con metodi riconosciuti appropriati92.
+con metodi riconosciuti appropriati100.
 
-91
-
-92
+99
 
 Uno dei metodi adeguati è descritto in «FAO Revised Guidelines on Environmental
 Criteria for the Registration of Pesiticides» di Roma, dic. 1989, Organizzazione
 delle Nazioni Unite per l’alimentazione e l’agricoltura.
-P. es. anche secondo la prova UN-Bowes-Cameron-Cage (UN-Recommendations on the
+100 P. es. anche secondo la prova UN-Bowes-Cameron-Cage (UN-Recommendations on the
 Transport of Dangerous Goods, capitolo 14, n. 14.3.4).
 
 77
@@ -7102,7 +7147,7 @@ attivo prodotto (p. es. isomeri, impurezze o additivi).
 errori sistematici nella valutazione dell’accuratezza dei metodi proposti per
 la determinazione del principio attivo puro nel principio attivo prodotto, si deve
 fornire una spiegazione per ogni eventuale interferenza riscontrata che contribuisca
-per ± 3 per cento alla quantità totale determinata.
+per  3 per cento alla quantità totale determinata.
 3 Il grado di interferenza deve essere calcolato anche per i metodi di determinazione
 
 delle impurezze.
@@ -7273,10 +7318,10 @@ metaboliti rilevanti, se necessario con un metodo di conferma supplementare.
 
 viduale e quello medio, devono essere determinati e indicati. La deviazione standard
 relativa globale, come pure la deviazione standard relativa per ogni livello di arricchimento devono essere determinate in via sperimentale e riferite.
-4 Il limite di determinazione proposto per l’acqua potabile non deve superare 0,1 μg/l.
+4 Il limite di determinazione proposto per l’acqua potabile non deve superare 0,1 g/l.
 
 Sono fatti salvi altri valori in base alla valutazione di singole sostanze nell’ambito
-della procedura d’omologazione (allegato 2 n. 22 OPAc93).
+della procedura d’omologazione (allegato 2 n. 22 OPAc101).
 5 Per le acque superficiali, esso non deve superare una concentrazione i cui effetti
 
 sugli organismi non bersaglio siano considerati inammissibili in base alle disposizioni
@@ -7302,7 +7347,7 @@ relativa globale, come pure la deviazione standard relativa per ogni livello di 
 
 considerazioni sanitarie o del livello di esposizione pertinente.
 
-93
+101
 
 RS 814.201
 
@@ -7659,8 +7704,8 @@ Studio di tossicità orale a 90 giorni
 
 Deve sempre essere riportata la tossicità orale a breve termine (90 giorni) del principio attivo sul ratto e sul cane. Qualora risulti che il cane è considerevolmente più
 sensibile e che probabilmente tali dati sono utili nell’estrapolazione dei risultati agli
-esseri umani, occorre effettuare uno studio di tossicità a 12 mesi sul cane e riportarne
-i risultati.
+esseri umani, occorre effettuare uno studio di tossicità a dodici mesi sul cane e
+riportarne i risultati.
 
 92
 
@@ -7924,7 +7969,7 @@ maligni. Analogamente, nei rapporti di studio non devono essere combinati tumori
 dissimili e non associati (sia benigni che maligni) che si producono nello stesso
 organo. Per evitare confusioni, nella nomenclatura e nelle relazioni sui tumori deve
 essere utilizzata la terminologia approntata dall’«American Society of Toxicologic
-Patologists» 94 o dall’«Hannover Tumor Registry (RENI)». Occorre specificare il
+Patologists»102 o dall’«Hannover Tumor Registry (RENI)». Occorre specificare il
 sistema terminologico utilizzato.
 10 È essenziale che tra i materiali biologici selezionati per l’esame istopatologico
 
@@ -7961,7 +8006,7 @@ eventualmente presentati devono riguardare la stessa specie e lo stesso ceppo, c
 informazioni sui dati di controllo storici devono comprendere:
 a.
 
-94
+102
 
 96
 
@@ -8176,7 +8221,7 @@ particolari di interesse e degli obiettivi da conseguire.
 
 Dati clinici
 
-1 Se disponibili e fatte salve le disposizioni dell’ordinanza 3 del 18 agosto 199395
+1 Se disponibili e fatte salve le disposizioni dell’ordinanza 3 del 18 agosto 1993103
 
 concernente la legge sul lavoro (Igiene OLL 3) che disciplinano la protezione dei
 lavoratori contro i rischi derivanti da un’esposizione ad agenti chimici, fisici e
@@ -8210,7 +8255,7 @@ risposta allergenica di lavoratori e di altre persone esposte al principio attiv
 caso, queste informazioni devono contenere dettagli sull’eventuale incidenza di casi
 di ipersensibilità nonché sulla frequenza, sul livello e sulla durata dell’esposizione, i
 sintomi osservati e altre informazioni cliniche pertinenti.
-95
+103
 
 RS 822.113
 
@@ -8241,7 +8286,7 @@ Osservazioni sull’esposizione della popolazione
 in generale e studi epidemiologici, se del caso
 
 Sono di particolare utilità e devono essere presentati studi epidemiologici, se disponibili, se corredati da dati sui livelli e sulla durata dell’esposizione e se effettuati
-secondo norme e metodi riconosciuti96.
+secondo norme e metodi riconosciuti104.
 
 2A-5.9.4
 
@@ -8268,7 +8313,7 @@ mento o di contaminazione degli occhi e gli eventuali antidoti disponibili. Devo
 essere fornite informazioni – basate sull’esperienza pratica, se disponibili, o su
 fondamenti teorici, in caso contrario – sull’efficacia di trattamenti alternativi. Devono
 
-96
+104
 
 100
 
@@ -8359,7 +8404,7 @@ a.
 Può risultare necessario svolgere studi di stabilità dei residui durante il
 magazzinaggio. A condizione che i campioni vengano congelati, di norma,
 entro 24 ore dal campionamento e salvo si sappia per altra via che un composto è volatile o labile, tali dati non sono richiesti per campioni prelevati e
-analizzati entro 30 giorni dal campionamento (6 mesi, in caso di materiale
+analizzati entro 30 giorni dal campionamento (sei mesi, in caso di materiale
 radiomarcato).
 
 b.
@@ -8780,33 +8825,32 @@ Sintesi e valutazione del comportamento dei residui
 
 1 Si dovrà eseguire una sintesi e una valutazione di tutti i dati presentati in questo
 
-numero secondo le pertinenti direttive UE97 o OCSE98 per quanto riguarda il formato
-di tali sintesi e valutazioni. Vi dovranno figurare una valutazione dettagliata e critica
-dei dati nel contesto di criteri e disciplinari di valutazione e di decisione pertinenti,
-con particolare riferimento ai rischi che nascono o possono nascere per l’essere
-umano o gli animali e alla completezza, qualità e affidabilità dei dati disponibili.
-2 In particolare deve essere presa in considerazione la significatività tossicologica dei
+numero secondo le pertinenti direttive UE 105 o OCSE 106 per quanto riguarda il
+formato di tali sintesi e valutazioni. Vi dovranno figurare una valutazione dettagliata e
+critica dei dati nel contesto di criteri e disciplinari di valutazione e di decisione
+pertinenti, con particolare riferimento ai rischi che nascono o possono nascere per
+l’essere umano o gli animali e alla completezza, qualità e affidabilità dei dati disponibili.
 
-metaboliti in animali diversi dai mammiferi.
-97
-
-98
-
-108
+105
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances nell’allegato I della direttiva
 91/414/CEE (n. 5.3 e 8.2), «Dossier Guidance», Document 1663/VI/94, revisione 8,
 22 apr. 1998.
-Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+106 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and the Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 revisione 1, mar. 2001.
+
+108
 
 Ordinanza sui prodotti fitosanitari
 
 916.161
 
+2 In particolare deve essere presa in considerazione la significatività tossicologica dei
+
+metaboliti in animali diversi dai mammiferi.
 3 Si dovrà elaborare un diagramma schematico del percorso metabolico in piante e
 
 animali con una breve spiegazione della distribuzione e delle trasformazioni chimiche
@@ -8874,16 +8918,17 @@ controllo e della valutazione ambientali.
 posti in siti (uno o più, se necessario) tali da agevolare la comprensione delle vie
 metaboliche e di degradazione nonché lo studio della distribuzione del principio
 attivo e dei suoi metaboliti, dei prodotti di reazione e di degradazione nell’ambiente.
-5 Può risultare necessario svolgere studi distinti sui metaboliti e sui prodotti di
 
-degradazione o di reazione qualora questi possano costituire un rischio considerevole
-per organismi non bersaglio o per la qualità delle acque, del terreno e dell’aria e
 109
 
 916.161
 
 Agricoltura
 
+5 Può risultare necessario svolgere studi distinti sui metaboliti e sui prodotti di
+
+degradazione o di reazione qualora questi possano costituire un rischio considerevole
+per organismi non bersaglio o per la qualità delle acque, del terreno e dell’aria e
 qualora i loro effetti non possano essere valutati in base ai risultati disponibili sul
 principio attivo. Prima di svolgere questi studi occorrerà prendere in considerazione i
 dati degli studi di cui ai numeri 5 e 6.
@@ -8937,8 +8982,6 @@ dimensione, il contenuto di carbonio organico e il pH.
 7 I suoli dovrebbero essere raccolti e manipolati conformemente alla norma ISO
 
 1038-6 (Soil quality - Sampling - Guidance on the collection, handling and storage of
-soil for the assessment of microbial processes in the laboratory). Eventuali variazioni
-dalla norma devono essere indicate e motivate.
 
 110
 
@@ -8946,6 +8989,8 @@ Ordinanza sui prodotti fitosanitari
 
 916.161
 
+soil for the assessment of microbial processes in the laboratory). Eventuali variazioni
+dalla norma devono essere indicate e motivate.
 8 Gli studi sul campo devono essere effettuati in condizioni quanto più prossime
 
 possibili a quelle della normale pratica agricola su una gamma rappresentativa di tipi
@@ -9004,7 +9049,9 @@ del radiomarcante, in funzione del tempo:
 a.
 
 nel principio attivo;
+111
 
+916.161
 b.
 
 nel CO2;
@@ -9016,9 +9063,7 @@ nei composti volatili differenti dal CO2;
 d.
 
 nei singoli prodotti di trasformazione identificati;
-111
 
-916.161
 e.
 
 nelle sostanze estraibili non identificate;
@@ -9073,18 +9118,18 @@ Per studiare l’influenza della temperatura sulla degradazione, occorre effettu
 della degradazione a 20 °C, finché non sarà disponibile un modello di calcolo
 per l’estrapolazione delle velocità di degradazione a basse temperature.
 
+112
+
+Ordinanza sui prodotti fitosanitari
+
+916.161
+
 c.
 
 Di norma, lo studio deve avere la durata di 120 giorni, salvo se in un periodo
 più breve si sia degradato oltre il 90 per cento del principio attivo.
 
-112
-
-Ordinanza sui prodotti fitosanitari
-
 d.
-
-916.161
 
 Devono essere riportati i risultati di studi analoghi riguardanti tre tipi di suolo
 per tutti i relativi metaboliti, i prodotti di reazione e di degradazione presenti
@@ -9135,22 +9180,23 @@ cento della quantità applicata. La durata massima degli studi è di 24 mesi.
 5 Questi studi devono fornire stime dei livelli dei residui nel suolo all’epoca del
 raccolto o della semina o dell’impianto delle colture successive:
 
-a.
-
-Occorre riportare i dati di questi studi qualora il valore DT50lab sia maggiore di
-un terzo del tempo che intercorre tra l’applicazione e il raccolto e qualora sia
-possibile l’assorbimento nella coltura successiva, salvo se i residui nel suolo
-all’epoca della semina o dell’impianto di una coltura successiva possano
 113
 
 916.161
 
 Agricoltura
 
+a.
+
+Occorre riportare i dati di questi studi qualora il valore DT50lab sia maggiore di
+un terzo del tempo che intercorre tra l’applicazione e il raccolto e qualora sia
+possibile l’assorbimento nella coltura successiva, salvo se i residui nel suolo
+all’epoca della semina o dell’impianto di una coltura successiva possano
 essere valutati in modo affidabile in base ai dati degli studi di dissipazione nel
 suolo o se si possa asserire, con le debite motivazioni, che tali residui non
 possono essere fitotossici per le colture a rotazione o permangono in queste a
 livelli inammissibili.
+
 b.
 
 I singoli studi devono essere proseguiti sino al raccolto o all’epoca della
@@ -9198,19 +9244,18 @@ quantità del principio attivo aggiunto.
 2A-7.1.3
 2A-7.1.3.1
 
+114
+
 Mobilità nel suolo
 Studi di lisciviazione su colonna
-
-1 I test devono fornire dati sufficienti per poter valutare la mobilità e la lisciviabilità
-
-del principio attivo e, se possibile, dei relativi metaboliti e dei prodotti di degradazione e di reazione.
-
-114
 
 Ordinanza sui prodotti fitosanitari
 
 916.161
 
+1 I test devono fornire dati sufficienti per poter valutare la mobilità e la lisciviabilità
+
+del principio attivo e, se possibile, dei relativi metaboliti e dei prodotti di degradazione e di reazione.
 2 Devono essere effettuati studi su quattro suoli, qualora dagli studi di adsorbimento e
 
 di desorbimento di cui al numero 7.1.2 non sia possibile ottenere valori affidabili del
@@ -9275,15 +9320,15 @@ dosi applicate, della frequenza e del periodo di applicazione.
 
 intervalli opportuni e devono essere determinati i residui nel materiale vegetale
 all’epoca del raccolto. Al termine dei lavori sperimentali deve essere costruito il
-profilo dei residui nel suolo in almeno cinque strati. Occorre evitare un campionamento intermedio poiché la rimozione di piante (salvo per operazioni di raccolto,
-secondo la normale pratica agricola) e l’asportazione di zolle o carote di terreno altera
-le condizioni del processo di lisciviazione.
-115
+profilo dei residui nel suolo in almeno cinque strati. Occorre evitare un campiona115
 
 916.161
 
 Agricoltura
 
+mento intermedio poiché la rimozione di piante (salvo per operazioni di raccolto,
+secondo la normale pratica agricola) e l’asportazione di zolle o carote di terreno altera
+le condizioni del processo di lisciviazione.
 5 Devono essere registrate a intervalli regolari (almeno settimanalmente) le precipi-
 
 tazioni e le temperature del suolo e dell’aria.
@@ -9571,9 +9616,9 @@ Tossicità alimentare a breve termine
 letale minima (CLM), se possibile concentrazione senza effetto (NOEC), andamento
 nel tempo della risposta e del ricupero] e includere i rilevamenti patologici evidenti
 pertinenti.
-2 La tossicità alimentare (5 giorni) del principio attivo nei confronti degli uccelli deve
+2 La tossicità alimentare (cinque giorni) del principio attivo nei confronti degli uccelli
 
-sempre venire studiata su una specie, salvo che la relazione includa uno studio
+deve sempre venire studiata su una specie, salvo che la relazione includa uno studio
 condotto secondo le disposizioni del successivo numero 8.1.3. Se il NOEL orale acuto
 è ≤ 500 mg/kg di peso corporeo o se il NOEC a breve termine è < 500 mg/kg di
 mangime, la prova deve venire eseguita anche su una seconda specie.
@@ -9608,7 +9653,7 @@ Effetti sugli organismi acquatici
 1 I dati relativi alle prove di cui ai numeri 8.2.1, 8.2.4 e 8.2.6 devono essere presentati
 
 per ogni principio attivo, anche se non è previsto che prodotti fitosanitari che lo
-contengono possano raggiungere le acque superficiali nelle condizioni d’uso proposte. Tali dati devono essere presentati conformemente agli articoli 8–14 OPChim99 e
+contengono possano raggiungere le acque superficiali nelle condizioni d’uso proposte. Tali dati devono essere presentati conformemente agli articoli 8–14 OPChim107 e
 dell’allegato 4 della presente ordinanza, in merito alla classificazione del principio
 attivo.
 2 I dati riportati devono essere suffragati da dati analitici sulle concentrazioni della
@@ -9655,7 +9700,7 @@ un test di tossicità sui pesci nelle prime fasi di vita o un test sul ciclo di 
 analogamente non è necessario eseguire un test di tossicità sui pesci nelle prime fasi di
 vita se è stato effettuato un test sul ciclo di vita dei pesci.
 
-99
+107
 
 RS 813.11
 
@@ -9829,7 +9874,7 @@ Prova di ingestione sulle larve delle api
 1 La prova deve fornire informazioni sufficienti per valutare possibili rischi per le
 
 larve di api derivanti dall’uso del prodotto fitosanitario.
-2 La prova100 deve venire eseguita quando il principio attivo può agire come fattore di
+2 La prova108 deve venire eseguita quando il principio attivo può agire come fattore di
 
 crescita degli insetti, a meno che si possa dimostrare l’improbabilità che vi siano
 esposte larve di api.
@@ -9848,7 +9893,7 @@ bersaglio viventi nello stesso ambiente. Queste informazioni sono richieste per 
 principi attivi, salvo che i preparati contenenti il principio attivo siano destinati all’uso
 esclusivo in situazioni nelle quali non sono esposti artropodi non bersaglio, come:
 
-100
+108
 
 124
 
@@ -9890,7 +9935,7 @@ osservino effetti con specie significative per l’uso proposto del prodotto, si
 eseguire prove ulteriori al livello esteso di laboratorio/semicampo. La scelta delle
 specie significative per la prova deve seguire le proposte contenute in
 SETAC-Guidance document on regulatory testing procedures for pesticides with
-non-target arthropods101. La prova deve essere condotta a tassi equivalenti al tasso
+non-target arthropods109. La prova deve essere condotta a tassi equivalenti al tasso
 massimo raccomandato di applicazione sul campo.
 
 2A-8.4
@@ -9918,7 +9963,7 @@ principio attivo o sulla base del suo destino e del suo comportamento nel terren
 (DT90 > 100 giorni), sia possibile prevedere un’esposizione continuata o ripetuta di
 lombrichi al principio attivo, o a quantità significative di metaboliti, prodotti di
 
-101
+109
 
 Dal Workshop European Standard Characteristics of beneficials Regulatory Testing
 (ESCORT), 28–30 mar. 1994, ISBN 0 9522535-2-6.
@@ -10180,7 +10225,7 @@ inammissibile sull’ambiente.
 
 3 Le informazioni richieste devono essere ottenute applicando i disciplinari per le
 
-prove riconosciuti dal servizio di omologazione (p. es. quelli dell’USEPA 102 ). I
+prove riconosciuti dal servizio di omologazione (p. es. quelli dell’USEPA 110 ). I
 disciplinari per le prove riconosciuti e convalidati per i prodotti fitosanitari chimici
 devono essere modificati in modo tale da adeguarsi anche ai microrganismi. Le prove
 devono comprendere microrganismi attivi e, se del caso, inattivi, nonché un controllo
@@ -10193,7 +10238,7 @@ svolti utilizzando microrganismi prodotti in laboratorio o in un sistema di prod
 di un impianto pilota, gli studi devono essere ripetuti con l’utilizzo di microrganismi
 di produzione industriale, salvo che si possa dimostrare che il materiale usato nelle
 prove è sostanzialmente uguale ai fini delle prove e della valutazione.
-5 Nel caso di microrganismi geneticamente modificati ai sensi dell’OEDA103, occorre
+5 Nel caso di microrganismi geneticamente modificati ai sensi dell’OEDA111, occorre
 presentare una copia della valutazione dei dati relativi al rischio stimato per
 l’ambiente, come previsto nell’allegato 4 di detta ordinanza.
 6 I dati devono essere analizzati mediante opportuni metodi statistici. La relazione
@@ -10210,8 +10255,8 @@ tossina o di un metabolita o se è prevedibile la presenza significativa di toss
 metaboliti non riconducibili all’effetto del principio attivo, per tali tossine o metaboliti occorre presentare un fascicolo in conformità con i requisiti dell’allegato 2
 parte A.
 
-102 USEPA Microbial pesticide test guidelines, OPPTS Series 885, feb. 1996
-103
+110 USEPA Microbial pesticide test guidelines, OPPTS Series 885, feb. 1996
+111
 
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 RS 814.911
@@ -10288,7 +10333,7 @@ d.
 916.161
 
 è stato modificato secondo le tecniche descritte nell’allegato IA, parte 2, e
-nell’allegato IB della direttiva 2001/18/CE104.
+nell’allegato IB della direttiva 2001/18/CE112.
 
 4 Nei casi di cui lettere c e d, indicare tutte le differenze note tra il microrganismo
 
@@ -10334,7 +10379,7 @@ con l’idonea unità di misura) di tutti i microrganismi contaminanti. Ove poss
 dati relativi all’identità devono essere forniti conformemente a quanto specificato nel
 numero 1.3.
 
-104
+112
 
 GU L 106 del 17.4.2001, pag. 1
 
@@ -10400,7 +10445,7 @@ Ordinanza sui prodotti fitosanitari
 
 2 Nel caso di un mutante o di un microrganismo geneticamente modificato (ai sensi
 
-dell’allegato IA parte 2 e allegato IB della direttiva 90/220/CEE105), occorre fornire
+dell’allegato IA parte 2 e allegato IB della direttiva 90/220/CEE113), occorre fornire
 informazioni dettagliate sulla sua produzione e sul suo isolamento, nonché gli elementi atti a distinguerlo chiaramente dal ceppo originario selvatico.
 
 2B-2.2
@@ -10449,7 +10494,7 @@ particolarmente esposti.
 
 nismo o dei suoi metaboliti per l’essere umano o gli animali, precisando se l’organismo è in grado di colonizzare o di invadere essere umani o animali (compresi i
 soggetti immunodepressi) e se ha effetti patogeni. Occorre altresì segnalare qualsiasi
-105
+113
 
 GU L 106 del 17.4.2001, pag. 1
 
@@ -10956,7 +11001,7 @@ laboratorio, salvo se il richiedente è in grado di dimostrare, sulla base delle
 informazioni precedenti, che l’utilizzazione del microrganismo nelle condizioni proposte non ha effetti nocivi sulla salute dell’essere umano o degli
 animali. In attesa dell’adozione di orientamenti specifici a livello internazionale, le informazioni richieste saranno ottenute applicando i disciplinari
 per le prove esistenti (p. es. US EPA, OPPTS, Series 885 Microbial Pesticide
-Test Guidelines106).
+Test Guidelines114).
 
 b.
 
@@ -10981,7 +11026,7 @@ Dati medici
 
 1 Per quanto disponibili e fatte salve le disposizioni dell’ordinanza del 25 agosto
 
-1999 107 sulla protezione dei lavoratori dal pericolo derivante da microrganismi
+1999 115 sulla protezione dei lavoratori dal pericolo derivante da microrganismi
 (OPLM), devono essere forniti, se disponibili, informazioni e dati sperimentali utili
 per il riconoscimento dei sintomi di infezione o di patogenicità e per la valutazione
 dell’efficacia delle misure terapeutiche e di primo intervento. Se del caso, dovrebbe
@@ -10989,11 +11034,11 @@ essere studiata, riportandone i risultati, l’efficacia dei potenziali antagoni
 devono indicare gli eventuali metodi per distruggere il microrganismo o per renderlo
 inoffensivo (cfr. n. 3.8).
 
-106
+114
 
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, feb. 1996
 (http://www.epa. gov/oppbppd1/biopesticides/guidelines/series885.htm)
-107 RS 832.321
+115 RS 832.321
 
 141
 
@@ -11904,7 +11949,7 @@ Agricoltura
 Sintesi e valutazione dell’impatto ambientale
 
 Si dovrà eseguire una sintesi e una valutazione di tutti i dati relativi all’impatto
-sull’ambiente, secondo le direttive UE108 o OCSE109 per quanto riguarda il formato di
+sull’ambiente, secondo le direttive UE116 o OCSE117 per quanto riguarda il formato di
 tali sintesi e i criteri di valutazione e di decisione. Vi dovrà figurare una valutazione
 particolareggiata e critica di tali dati, tenendo conto dei pertinenti criteri e orientamenti valutativi e decisionali, con particolare riferimento ai rischi, reali o eventuali,
 per l’essere umano e per gli animali, unitamente a indicazioni sulla portata, la qualità e
@@ -11923,13 +11968,13 @@ c.
 
 definizione delle precauzioni necessarie per evitare o minimizzare la contaminazione dell’ambiente e per proteggere le specie non bersaglio.
 
-108
+116
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances nell’allegato I della direttiva
 91/414/CEE (n. 5.3 e 8.2), «Dossier Guidance», Document 1663/VI/94, revisione 8,
 22 apr. 1998.
-109 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+117 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and the Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 revisione 1, mar. 2001.
@@ -11939,7 +11984,7 @@ revisione 1, mar. 2001.
 Ordinanza sui prodotti fitosanitari
 
 916.161
-Allegato 3110
+Allegato 3118
 (art. 10, 11, 37)
 
 Requisiti del dossier da presentare ai fini dell’autorizzazione
@@ -11991,7 +12036,7 @@ fitosanitari, per i quali si chiede l’autorizzazione all’uso combinato
 3A-3.7
 3A-3.8
 3A-3.9
-110
+118
 
 Dati relativi all’applicazione
 Campi di impiego
@@ -12150,7 +12195,7 @@ Altre informazioni
 3A-12.1 Informazioni sulle autorizzazioni in altri paesi
 3A-12.2 Informazioni sui limiti massimi stabiliti per i residui (MRL) in altri paesi
 3A-12.3 Proposte corredate di una giustificazione relativa alla classificazione e
-all’etichettatura del prodotto fitosanitario conformemente all’OPChim111
+all’etichettatura del prodotto fitosanitario conformemente all’OPChim119
 3A-12.4 Proposte di frasi tipo relative alla natura del rischio e alle precauzioni da
 adottare in secondo gli allegati 4 e 5 e etichetta proposta
 3A-12.5 Campioni degli imballaggi proposti
@@ -12158,8 +12203,8 @@ adottare in secondo gli allegati 4 e 5 e etichetta proposta
 Introduzione
 1 Le informazioni richieste devono:
 
-111
-112
+119
+120
 
 a.
 
@@ -12172,7 +12217,7 @@ b.
 
 se del caso, essere ottenute applicando disciplinari per le prove e metodi
 convalidati a livello internazionale, per esempio OCSE, UE (direttiva 67/548
-CEE del Consiglio del 27 giugno 1967112 concernente il ravvicinamento delle
+CEE del Consiglio del 27 giugno 1967120 concernente il ravvicinamento delle
 disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose), EPPO,
 CIPAC, SETAC nelle rispettive versioni più recenti;
 
@@ -12211,11 +12256,11 @@ e informazioni;
 
 f.
 
-se del caso, essere state ottenute in osservanza ai requisiti della LPDA113.
+se del caso, essere state ottenute in osservanza ai requisiti della LPDA121.
 
 2 Le prove e le analisi intese a ottenere dati sulle proprietà e/o sulla sicurezza per
 l’essere umano, gli animali o l’ambiente devono essere effettuate in osservanza ai
-principi dell’OBPL114.
+principi dell’OBPL122.
 3 Le informazioni richieste dovranno comprendere la classificazione e l’etichettatura
 
 proposta per il prodotto fitosanitario in conformità delle pertinenti direttive.
@@ -12242,8 +12287,8 @@ essere sufficienti a identificare con precisione i preparati e a definirli in fu
 loro caratteristiche e della loro natura. Le informazioni e i dati in questione sono
 necessari per tutti i prodotti fitosanitari, salvo in caso di indicazione diversa.
 
-113
-114
+121
+122
 
 160
 
@@ -12445,7 +12490,7 @@ Tipo e codice del preparato
 
 1 Il tipo e il codice del preparato devono essere specificati secondo la monografia
 
-GIFAP115 n. 2 del 1989.
+GIFAP123 n. 2 del 1989.
 2 Se un dato preparato non è riportato nella suddetta pubblicazione, è necessario
 
 descrivere dettagliatamente la natura fisica e lo stato del preparato, nonché proporre
@@ -12507,7 +12552,7 @@ talpicida;
 m. viricida;
 n.
 
-115
+123
 
 altri (specificare).
 
@@ -12527,7 +12572,7 @@ Caratteristiche fisiche, chimiche e tecniche del prodotto
 fitosanitario
 
 Deve essere determinata la conformità dei prodotti fitosanitari, per i quali viene
-richiesta l’autorizzazione, alle rispettive specifiche FAO 116 . Eventuali divergenze
+richiesta l’autorizzazione, alle rispettive specifiche FAO 124 . Eventuali divergenze
 dalle specifiche FAO devono essere dettagliate e giustificate.
 
 3A-2.1
@@ -12569,7 +12614,7 @@ Anche l’autocombustibilità dei preparati deve essere determinata e indicata s
 metodi opportuni, a seconda dei casi, e/o, se necessario, conformemente al
 UN-Bowes-Cameron-Cage-Test (UN-Recommendations on the Transport of Dangerous Goods, capitolo 14 n. 14.3.4).
 
-116
+124
 
 164
 
@@ -12675,7 +12720,7 @@ Conservabilità del preparato a temperatura ambiente
 Deve essere indicata la conservabilità del preparato a temperatura ambiente. Se detta
 conservabilità è inferiore a due anni, essa deve essere espressa in mesi, fornendo
 opportune indicazioni sulla temperatura. Informazioni utili al riguardo si possono
-trovare nella monografia GIFAP n. 17117.
+trovare nella monografia GIFAP n. 17125.
 
 3A-2.8
 
@@ -12691,7 +12736,7 @@ Bagnabilità
 La bagnabilità di preparati solidi che devono essere diluiti (polveri bagnabili, polveri
 idrosolubili, granulati idrosolubili e granulati idrodispersibili) deve essere definita e
 indicata.
-117
+125
 
 166
 
@@ -13007,7 +13052,7 @@ Descrizione dell’imballaggio
 
 L’imballaggio da usare deve essere accuratamente descritto e specificato, precisando i
 materiali usati. Esso deve essere progettato per analogia secondo gli articoli 35–37
-OPChim118.
+OPChim126.
 
 3A-4.1.2
 
@@ -13032,7 +13077,7 @@ Modalità per la pulizia dell’attrezzatura di applicazione
 Devono essere descritte dettagliatamente le procedure di pulitura riguardanti tanto
 l’attrezzatura di applicazione, quanto gli indumenti di protezione. Deve essere
 determinata l’efficacia della procedura di pulitura.
-118
+126
 
 RS 813.11
 
@@ -13803,7 +13848,7 @@ Agricoltura
 2 Sebbene l’interesse principale debba riguardare la possibilità di valutare i livelli di
 
 tossicità, i dati ottenuti devono anche consentire di classificare il prodotto fitosanitario
-in conformità degli articoli 8–14 OPChim119.
+in conformità degli articoli 8–14 OPChim127.
 
 3A-7.1.1
 
@@ -13873,7 +13918,7 @@ i.
 viene utilizzato in modo tale che produce una considerevole percentuale di
 particelle o goccioline di diametro < 50 µm (> 1 % in peso).
 
-119
+127
 
 184
 
@@ -13945,7 +13990,7 @@ Dati sull’esposizione
 
 Nella misurazione dell’esposizione a un prodotto fitosanitario nell’aria della zona di
 respirazione di operatori, astanti o lavoratori occorre tener conto dei requisiti dei
-metodi di misurazione definiti nell’ordinanza 3 del 18 agosto 1993120 concernente la
+metodi di misurazione definiti nell’ordinanza 3 del 18 agosto 1993128 concernente la
 legge sul lavoro (Igiene, OLL 3) in relazione alla protezione dei lavoratori contro i
 rischi derivanti da prodotti chimici, fisici e biologici sul lavoro.
 
@@ -13974,7 +14019,7 @@ di calcolo.
 2 La valutazione dell’esposizione degli operatori deve essere effettuata sempre.
 3 Per ciascun tipo di metodo e di apparecchiatura d’applicazione proposti per il
 prodotto fitosanitario deve essere fatta una valutazione dell’esposizione, tenendo
-conto dei requisiti derivanti dall’applicazione delle disposizioni relative alla classificazione e all’etichettatura dell’OPChim121, per quanto riguarda la manipolazione del
+conto dei requisiti derivanti dall’applicazione delle disposizioni relative alla classificazione e all’etichettatura dell’OPChim129, per quanto riguarda la manipolazione del
 prodotto diluito o non diluito, nonché tenendo conto dei vari tipi e dimensioni dei
 contenitori da utilizzare, delle operazioni di miscelazione e di caricamento, dell’applicazione del prodotto fitosanitario, delle condizioni climatiche ed eventualmente anche
 delle operazioni di pulizia e di manutenzione abituale dell’apparecchiatura utilizzata
@@ -13986,8 +14031,8 @@ seconda valutazione nell’ipotesi che l’operatore utilizzi un’attrezzatura 
 facilmente reperibile e di utilizzazione pratica. Per tale valutazione, occorrerà tener
 conto anche delle eventuali misure di protezione indicate sull’etichetta.
 
-120
-121
+128
+129
 
 186
 
@@ -14170,9 +14215,9 @@ umana.
 Dati tossicologici disponibili riguardanti le sostanze
 non attive
 
-Per ogni coformulante, presentare una copia della scheda di dati di sicurezza conformemente agli articoli 52–56 OPChim122.
+Per ogni coformulante, presentare una copia della scheda di dati di sicurezza conformemente agli articoli 52–56 OPChim130.
 
-122
+130
 
 RS 813.11
 
@@ -14387,7 +14432,7 @@ Sintesi e valutazione del comportamento dei residui
 
 1 Si dovrà eseguire una sintesi e una valutazione di tutti i dati presentati in questa
 
-sezione secondo le pertinenti direttive dell’UE123 o OCSE124 per quanto riguarda il
+sezione secondo le pertinenti direttive dell’UE131 o OCSE132 per quanto riguarda il
 formato di tali sintesi e valutazioni. Vi dovranno figurare una valutazione dettagliata e
 critica dei dati nel contesto di criteri e disciplinari di valutazione e di decisione
 pertinenti, con particolare riferimento ai rischi che nascono o possono nascere per
@@ -14438,13 +14483,13 @@ dell’ambiente e l’impatto sulle specie non bersaglio.
 
 cato nell’allegato 2 parte A numero 7 capoverso 4.
 
-123
+131
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances nell’allegato I della direttiva
 91/414/CEE (n. 5.3 e 8.2), “Dossier Guidance”, Document 1663/VI/94, revisione 8,
 22 apr. 1998.
-124 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+132 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and the Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 revisione 1, mar. 2001.
@@ -14490,7 +14535,7 @@ c.
 Per la valutazione delle suddette concentrazioni occorre tener conto di tutti i
 dati pertinenti riguardanti il prodotto fitosanitario e il principio attivo. Utili
 suggerimenti metodologici per queste stime si possono ritrovare nelle metodologie dell’OEPP (Organizzazione europea e mediterranea per la protezione
-delle piante) per la valutazione del rischio ambientale125. Se del caso, occorre
+delle piante) per la valutazione del rischio ambientale133. Se del caso, occorre
 utilizzare i parametri specificati nel presente numero.
 
 d.
@@ -14502,7 +14547,7 @@ con misurazioni effettuate in circostanze pertinenti di applicazione del
 modello,
 3. essere appropriati alle condizioni della zona di utilizzazione.
 
-125
+133
 
 194
 
@@ -14679,7 +14724,7 @@ iniziale:
 
 b.
 
-a breve termine: 24 ore, 2 e 4 giorni ore dopo l’ultima applicazione;
+a breve termine: 24 ore, due e quattro giorni dopo l’ultima applicazione;
 
 c.
 
@@ -14744,7 +14789,7 @@ immediatamente dopo l’applicazione;
 
 b.
 
-a breve termine: 24 ore, 2 e 4 giorni ore dopo l’ultima applicazione;
+a breve termine: 24 ore, due e quattro giorni dopo l’ultima applicazione;
 
 c.
 
@@ -15158,8 +15203,7 @@ determinare l’effetto dei residui, a meno che sia dimostrato che non rimangono
 coltivazioni tracce significative di residui che possono essere nocivi per
 l’alimentazione delle api, o salvo che prove in gabbia, in galleria o in campo forniscano informazioni sufficienti.
 3 Determinare, e riportare nella relazione, il tempo letale mediano (TL50) (in ore) dopo
-24 ore di esposizione a residui sulle foglie invecchiati di 8 ore. Se il TL50 è maggiore
-di 8 ore non occorrono prove ulteriori.
+24 ore di esposizione a residui sulle foglie invecchiati di otto ore. Se il TL50 è maggiore di otto ore non occorrono prove ulteriori.
 
 3A-10.4.3
 
@@ -15521,8 +15565,8 @@ critica della loro possibile importanza per l’impatto potenziale su specie non
 Sintesi e valutazione dei dati di cui ai numeri 9 e 10
 
 Deve essere presentata una sintesi e una valutazione di tutti i dati di cui ai numeri 9 e
-10, secondo la forma e la struttura indicate nelle pertinenti direttive EU 126 - o
-OECD127. Essa deve contenere una valutazione critica e particolareggiata dei suddetti
+10, secondo la forma e la struttura indicate nelle pertinenti direttive EU 134 - o
+OECD135. Essa deve contenere una valutazione critica e particolareggiata dei suddetti
 dati sulla base dei pertinenti criteri e orientamenti valutativi e decisionali, con particolare riguardo ai possibili rischi per l’ambiente e per le specie non bersaglio; deve
 essere inoltre inclusa una valutazione dell’estensione, della qualità e dell’affidabilità
 di questi dati di base. Occorre tener conto in particolare dei seguenti elementi:
@@ -15541,13 +15585,13 @@ c.
 valutazione dei rischi a breve e lungo termine per le specie non bersaglio –
 popolazioni, comunità e processi – secondo quanto appropriato;
 
-126
+134
 
 Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 revisione 8,
 22 apr. 1998.
-127 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+135 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 revisione 1, mar. 2001.
@@ -15578,7 +15622,7 @@ Informazioni sui limiti massimi stabiliti per i residui
 (MRL) in altri paesi
 Proposte corredate di una giustificazione relativa alla
 classificazione e all’etichettatura del prodotto fitosanitario
-conformemente all’OPChim128
+conformemente all’OPChim136
 
 3A-12.3
 
@@ -15634,7 +15678,7 @@ Proprietà fisiche, chimiche e tecniche del prodotto fitosanitario
 Aspetto (colore, odore)
 Stabilità all’immagazzinamento e conservabilità)
 
-128
+136
 
 RS 813.11
 
@@ -15774,7 +15818,7 @@ termine «microrganismo» è definito nell’articolo 3 capoverso 3 lettera b de
 deve riportare nei dettagli l’analisi.
 3 Le informazioni richieste saranno ottenute applicando i disciplinari per le prove
 
-approvati dal servizio di omologazione (quali gli orientamenti dell’USEPA 129 ).
+approvati dal servizio di omologazione (quali gli orientamenti dell’USEPA 137 ).
 Occorre modificare i disciplinari per le prove convalidati per i prodotti chimici,
 affinché si adattino anche ai microrganismi. Le prove devono comprendere microrganismi vitali e, se del caso, non vitali, nonché un controllo in bianco.
 4 Tutte le volte che uno studio implica l’uso di dosi differenti, la documentazione deve
@@ -15788,7 +15832,7 @@ materiale utilizzato e delle impurezze che esso contiene, conformemente alle dis
 parte B, purché vengano valutati anche tutti i possibili effetti dei coformulanti e degli
 altri componenti, con particolare riguardo alla patogenicità e all’infettività.
 
-129
+137
 
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, feb. 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
@@ -16011,7 +16055,7 @@ Stato fisico e natura del preparato
 
 1 Il tipo e il codice del preparato devono essere specificati secondo la monografia
 
-GIFAP n. 2130 (1989).
+GIFAP n. 2138 (1989).
 2 Se
 
 un dato preparato non è riportato nella suddetta monografia, è necessario
@@ -16025,7 +16069,7 @@ Funzione
 La funzione biologica della sostanza deve essere specificata scegliendola fra le
 seguenti:
 
-130
+138
 
 216
 
@@ -16074,7 +16118,7 @@ Proprietà fisiche, chimiche e tecniche del prodotto
 fitosanitario
 
 Deve essere determinata la conformità dei prodotti fitosanitari per i quali viene
-richiesta l’omologazione alle rispettive specifiche FAO131. Eventuali divergenze dalle
+richiesta l’omologazione alle rispettive specifiche FAO139. Eventuali divergenze dalle
 specifiche FAO devono essere dettagliate e giustificate.
 
 3B-2.1
@@ -16103,7 +16147,7 @@ fisica deve essere determinato e comunicato.
 zione raccomandata. Se detta conservabilità è inferiore a due anni, essa deve essere
 espressa in mesi, fornendo opportune indicazioni sulla temperatura.
 
-131
+139
 
 Manual on Development and Use of FAO Specifications for Plant Protection Products.
 
@@ -16440,7 +16484,7 @@ termini di solidità, impermeabilità e resistenza al normale trasporto e alla m
 di bambini.
 2 La resistenza del materiale d’imballaggio alle sostanze che esso contiene deve
 
-essere definita conformemente ai criteri definiti nella monografia GIFAP n. 17132.
+essere definita conformemente ai criteri definiti nella monografia GIFAP n. 17140.
 
 3B-4.2
 
@@ -16459,7 +16503,7 @@ il bestiame e l’ambiente
 Le informazioni fornite devono essere basate e confermate dai dati relativi al
 microrganismo o ai microrganismi, indicati ai numeri 7 e 8.
 
-132
+140
 
 a.
 
@@ -16750,9 +16794,9 @@ il rischio relativo inerente alle diverse vie di esposizione.
 
 2 Sebbene l’interesse principale debba concentrarsi sulla possibilità di valutare i livelli
 
-di tossicità, i dati ottenuti devono anche consentire di classificare il prodotto fitosanitario in conformità dell’allegato 4 della presente ordinanza e degli articoli 8–14 OPChim133.
+di tossicità, i dati ottenuti devono anche consentire di classificare il prodotto fitosanitario in conformità dell’allegato 4 della presente ordinanza e degli articoli 8–14 OPChim141.
 
-133
+141
 
 RS 813.11
 
@@ -17088,8 +17132,8 @@ organismi non bersaglio selezionati.
 Sintesi e valutazione dell’impatto ambientale
 
 Occorre presentare al servizio di omologazione una sintesi e una valutazione di tutti i
-dati relativi all’impatto ambientale, secondo le pertinenti direttive dell’UE 134 o
-dell’OCSE135 per quanto riguarda il formato di tali sintesi e valutazione. Vi dovrà
+dati relativi all’impatto ambientale, secondo le pertinenti direttive dell’UE 142 o
+dell’OCSE143 per quanto riguarda il formato di tali sintesi e valutazione. Vi dovrà
 figurare una valutazione particolareggiata e critica di tali dati, tenendo conto dei
 pertinenti criteri e orientamenti valutativi e decisionali, con particolare riferimento ai
 rischi, reali o eventuali, per l’ambiente, unitamente a indicazioni sulla portata, la
@@ -17109,13 +17153,13 @@ c.
 definizione delle precauzioni necessarie per evitare o ridurre al minimo la
 contaminazione dell’ambiente e per proteggere le specie non bersaglio.
 
-134
+142
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94
 revisione 8, 22 apr. 1998.
-135 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+143 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 revisione 1, mar. 2001.
@@ -17132,7 +17176,7 @@ Allegato 4
 Frasi tipo per i rischi particolari per l’essere umano o l’ambiente
 Introduzione
 1 I prodotti fitosanitari (i preparati e i loro principi attivi) devono essere valutati e
-classificati secondo gli articoli 8–14 OPChim136. Nei casi in cui le frasi R e S di cui
+classificati secondo gli articoli 8–14 OPChim144. Nei casi in cui le frasi R e S di cui
 all’allegato 1 numeri 2 e 3 OPChim non fossero sufficienti per descrivere i rischi
 particolari che potrebbero presentarsi nell’utilizzazione di prodotti fitosanitari,
 occorre descrivere, mediante le frasi specifiche riportate nel presente allegato in virtù
@@ -17176,7 +17220,7 @@ In questi casi va specificata la protezione
 oculare, come indicato nelle disposizioni
 generali dell’allegato 5.
 
-136
+144
 
 234
 
@@ -17223,10 +17267,10 @@ In questi casi devono essere specificate
 misure di protezione personale, come indicato
 nelle disposizioni generali dell’allegato 5.
 Nei casi in cui sono impiegate le frasi R34 o
-R35 conformemente all’OPChim137, la frase
+R35 conformemente all’OPChim145, la frase
 non deve utilizzata.
 
-137
+145
 
 RS 813.11
 
@@ -17266,7 +17310,7 @@ Precauzioni specifiche per operatori (SPo)
 protezione individuale adeguato con indicazioni precise (tuta, grembiule, guanti,
 calzature solide, stivali di gomma, schermi per il viso, visiere, occhiali di protezione
 aderenti al volto, elmetto di protezione, cappuccio o respiratore speciale). Tali misure
-di precauzione supplementari non pregiudicano le frasi tipo applicabili conformemente all’OPChim138.
+di precauzione supplementari non pregiudicano le frasi tipo applicabili conformemente all’OPChim146.
 2 L’organo di omologazione può inoltre stabilire compiti specifici che richiedono
 
 speciali dispositivi di protezione, quali la mescolatura, il carico o la manipolazione del
@@ -17286,7 +17330,7 @@ b.
 
 l’operatore deve lavorare in una cabina chiusa [con sistema di condizionamento d’aria / filtro dell’aria] durante le operazioni di nebulizzazione;
 
-138
+146
 
 236
 
@@ -17386,10 +17430,10 @@ SPe 1
 
 Questa frase deve essere utilizzata per i
 Per proteggere [le acque
-sotterranee/gli organismi prodotti fitosanitari per i quali una valutazione conforme ai principi uniformi evidenzia
-del suolo] non applicare
-che, per uno o più degli impieghi previsti,
+sotterranee/gli organismi prodotti fitosanitari per i quali una valutadel suolo] non applicare
+zione conforme ai principi uniformi evidenzia
 questo o altri prodotti
+che, per uno o più degli impieghi previsti,
 contenenti (specificare il sono necessarie misure di limitazione dei
 principio attivo o la classe rischi al fine di evitare un accumulo nel suolo,
 effetti negativi sui lombrichi o su altri orgadi sostanze, secondo il
@@ -17418,8 +17462,8 @@ inammissibili.
 SPe 3
 
 Per proteggere [gli orga- Questa frase deve essere utilizzata per
-proteggere piante e artropodi non bersaglio
 nismi acquatici/le piante
+proteggere piante e artropodi non bersaglio
 non bersaglio/ gli artropo- e/o organismi acquatici qualora una
 di non bersaglio] rispettare valutazione conforme ai principi uniformi
 una zona cuscinetto non
@@ -17613,7 +17657,7 @@ come principi attivi.
 Ordinanza sui prodotti fitosanitari
 
 916.161
-Allegato 6139
+Allegato 6147
 (art. 10, 13)
 
 Principi uniformi per la valutazione e l’omologazione
@@ -17687,7 +17731,7 @@ protezione della salute umana, animale e dell’ambiente.
 valutazione e il servizio di omologazione devono:
 a.
 
-139
+147
 
 accertarsi che il dossier presentato sia conforme ai requisiti delle parti A degli
 allegati 2 e 3 alla luce delle conoscenze tecniche e scientifiche;
@@ -18298,7 +18342,7 @@ Comportamento del prodotto fitosanitario nel suolo
 
 il suolo nelle condizioni d’uso proposte; se esiste questa possibilità, essi valutano il
 tasso e il meccanismo di degradazione nel suolo, la mobilità nel suolo e la variazione
-della concentrazione totale del principio attivo (residui estraibili e non estraibili140),
+della concentrazione totale del principio attivo (residui estraibili e non estraibili148),
 dei metaboliti e dei prodotti di degradazione e di reazione prevedibili nel suolo nella
 zona d’uso prevista dopo l’impiego del prodotto fitosanitario secondo le modalità
 proposte.
@@ -18321,7 +18365,7 @@ le altre informazioni riguardanti il principio attivo, quali:
 7. il tasso di degradazione fotochimica e l’identità dei prodotti di degradazione;
 8. il tasso di idrolisi in relazione al pH e l’identità dei prodotti di degradazione;
 
-140
+148
 
 250
 
@@ -19038,7 +19082,7 @@ specie non bersaglio.
 6 Prima di rilasciare un’autorizzazione, i pertinenti servizi di valutazione vegliano
 
 affinché l’etichetta del prodotto fitosanitario soddisfi i requisiti di cui agli articoli 40 e
-41 della presente ordinanza e l’imballaggio risponda ai criteri definiti negli articoli 35–37 OPChim141.
+41 della presente ordinanza e l’imballaggio risponda ai criteri definiti negli articoli 35–37 OPChim149.
 7 Le autorizzazioni vengono concesse unicamente se sono soddisfatti i requisiti di cui
 
 al numero 2 (principi specifici). Tuttavia:
@@ -19074,7 +19118,7 @@ viene rivista alla scadenza del limite di tempo concesso al richiedente.
 
 presente allegato, secondo l’articolo 22 della presente ordinanza si possono:
 
-141
+149
 
 RS 813.11
 
@@ -19281,7 +19325,7 @@ esposizione dell’operatore (AOEL = Accettable Operator Esposition Level).
 2 Inoltre, la concessione dell’autorizzazione è subordinata al rispetto del valore limite
 
 stabilito per il principio attivo e/o per i composti tossicologicamente rilevanti presenti
-nel prodotto conformemente all’ordinanza del 26 giugno 1995 142 sulle sostanze
+nel prodotto conformemente all’ordinanza del 26 giugno 1995 150 sulle sostanze
 estranee e sui componenti presenti negli alimenti.
 
 6C-2.4.1.2
@@ -19312,7 +19356,7 @@ che l’esposizione per astanti o lavoratori dopo l’applicazione del prodotto 
 essi siano stati stabiliti per questi composti secondo le disposizioni di cui al numero
 2.4.1.1.
 
-142
+150
 
 RS 817.021.23
 
@@ -19362,7 +19406,7 @@ coltura, come i tempi di applicazione, il tasso di applicazione, la frequenza e 
 modalità d’uso.
 2 Basandosi sulla valutazione di potenziali residui in e su parti commestibili di
 
-vegetali e prodotti vegetali (a opera del servizio di valutazione responsabile) e sull’ordinanza del 26 giugno 1995143, l’UFSP stabilisce il limite massimo di residuo dei
+vegetali e prodotti vegetali (a opera del servizio di valutazione responsabile) e sull’ordinanza del 26 giugno 1995151, l’UFSP stabilisce il limite massimo di residuo dei
 principi attivi.
 
 6C-2.4.2.3
@@ -19374,7 +19418,7 @@ Dose giornaliera ammissibile (DGA)
 deve essere accompagnata da una valutazione dei rischi che tenga conto della peggiore ipotesi di esposizione dei consumatori, in base tuttavia alla buona pratica
 agricola.
 
-143
+151
 
 266
 
@@ -19449,7 +19493,7 @@ nelle acque sotterranee, a seguito dell’impiego del prodotto fitosanitario nel
 Agricoltura
 
 zioni proposte, utilizzato come acqua potabile o previsto a tal fine, non risponda ai
-requisiti dell’allegato 2 numero 22 OPAc144.
+requisiti dell’allegato 2 numero 22 OPAc152.
 
 6C-2.5.1.3
 
@@ -19463,7 +19507,7 @@ acque superficiali:
 a.
 
 utilizzate come acqua potabile o previste a tal fine, non risponde ai requisiti
-dell’allegato 2 numero 22 OPAc145;
+dell’allegato 2 numero 22 OPAc153;
 
 b.
 
@@ -19504,8 +19548,8 @@ inequivocabilmente che, in normali condizioni operative, non si determinano,
 direttamente o indirettamente, effetti inammissibili dopo l’impiego del
 prodotto fitosanitario secondo le modalità proposte.
 
-144
-145
+152
+153
 
 268
 
@@ -19687,7 +19731,7 @@ Limite di determinazione mg/kg
 
 0,1
 0,1–0,02
-LMR × 0,5
+LMR  0,5
 
 6C-2.7
 6C-2.7.1
@@ -19807,7 +19851,7 @@ Experts on Pesticide Specifications, Registration Requirements and Application S
 
 274
 
-146
+154
 
 tricyclohexyltin hydroxide
 O,O-diethyl O-2-isopropyl-6-methylpyrimidin-4-yl
@@ -19863,7 +19907,7 @@ erbicida
 Funzione/
 condizioni specifiche
 
-Allegato 8146
+Allegato 8154
 (art. 7, 8)
 
 Agricoltura

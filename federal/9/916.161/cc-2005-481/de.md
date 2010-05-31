@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/481"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20090701-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/481/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-481-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Inverkehrbringen von Pflanzenschutzmitteln
 (Pflanzenschutzmittelverordnung, PSMV)
-vom 18. Mai 2005 (Stand am 1. Juli 2009)
+vom 18. Mai 2005 (Stand am 1. Juni 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -221,7 +221,7 @@ dürfen.
 SR 814.912
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 
 3
 
@@ -242,20 +242,26 @@ Art. 7
 1 Wirkstoffe, die Bestandteil eines oder mehrerer bewilligter Pflanzenschutzmittel
 
 sind, können überprüft werden.
-2 Das Departement nimmt die Wirkstoffe, die überprüft werden sollen, im Einvernehmen mit den anderen betroffenen Departementen und nach Anhörung der interessierten Kreise in Anhang 8 auf. Es berücksichtigt dabei das Überprüfungsprogramm der Europäischen Gemeinschaft.
-3 Die Inhaberin einer Bewilligung für ein Pflanzenschutzmittel, das einen in Anhang
+2 Das Departement nimmt die Wirkstoffe, die überprüft werden sollen, im Einver-
 
-8 aufgenommenen Wirkstoff enthält, muss dem Bundesamt für Landwirtschaft
-(Bundesamt) bis spätestens 6 Monate nach Aufnahme des Wirkstoffes in Anhang 8
-melden, ob sie am Verbleib des Wirkstoffs in Anhang 1 interessiert ist.
-4 Sie muss innert 12 Monaten nach der Kundgabe des Interesses beim Bundesamt
+nehmen mit den anderen betroffenen Departementen und nach Anhörung der interessierten Kreise in Anhang 8 auf. Es berücksichtigt dabei das Überprüfungsprogramm der Europäischen Gemeinschaft9.
+3 Die
 
-ein Gesuch um Überprüfung stellen. Das Gesuch muss alle Unterlagen enthalten, die
-für die Bewilligung eines Pflanzenschutzmittels mit einem neuen Wirkstoff eingereicht werden müssen. Allfällige Erwägungen und Entscheide in der Europäischen
-Gemeinschaft sind dem Gesuch beizulegen, sofern diese öffentlich zugänglich sind.
+Inhaberin einer Bewilligung für ein Pflanzenschutzmittel, das einen in
+Anhang 8 aufgenommenen Wirkstoff enthält, muss dem Bundesamt für Landwirtschaft (Bundesamt) bis spätestens drei Monate nach Aufnahme des Wirkstoffes in
+Anhang 8 ein Gesuch um Überprüfung vorlegen. Ist der Wirkstoff Gegenstand einer
+Überprüfung in der EU, so beläuft sich die Frist auf sechs Monate.10
+
+4 Das Gesuch muss alle Unterlagen enthalten, die für die Bewilligung eines Pflan-
+
+zenschutzmittels mit einem neuen Wirkstoff eingereicht werden müssen. Allfällige
+Erwägungen und Entscheide in der EU sind dem Gesuch beizulegen, sofern diese
+verfügbar sind.11
 5 Die Zulassungsstelle prüft das Gesuch nach Artikel 12. In begründeten Fällen kann
 
-sie eine Frist zur Ergänzung der Unterlagen einräumen.9
+sie eine zusätzliche Frist von höchstens sechs Monaten zur Ergänzung des Dossiers
+einräumen. Ist der Wirkstoff Gegenstand einer Überprüfung in der EU, so beläuft
+sich die zusätzliche Frist auf höchstens zwölf Monate.12
 6 Die Beurteilungsstellen bewerten die Unterlagen nach Artikel 13.
 
 Art. 8
@@ -265,6 +271,9 @@ Streichung von Wirkstoffen aus Anhang 1
 Das Departement streicht einen Wirkstoff aus Anhang 1, wenn:
 
 9
+10
+11
+12
 
 4
 
@@ -276,17 +285,22 @@ b.
 
 die eingereichten Unterlagen den Anforderungen nach Artikel 11 nicht genügen;
 
-c.
-
-die Überprüfung des Wirkstoffs zeigt, dass die Voraussetzungen nach Artikel 10 nicht erfüllt sind. Die Ergebnisse der Überprüfung des Wirkstoffes in
-der Europäischen Gemeinschaft sind dabei zu berücksichtigen.
-
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
+Heute: Europäische Union (EU)
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
 
 Pflanzenschutzmittelverordnung
 
+c.
+
 916.161
+
+die Überprüfung des Wirkstoffs zeigt, dass die Voraussetzungen nach Artikel 10 nicht erfüllt sind. Die Ergebnisse der Überprüfung des Wirkstoffes in
+der Europäischen Gemeinschaft13 sind dabei zu berücksichtigen.
 
 3. Abschnitt: Voraussetzungen für die Bewilligung
 Art. 9
@@ -325,19 +339,15 @@ Kontamination von Boden und Wasser einschliesslich Trinkwasser
 und Grundwasser,
 – die Auswirkung auf Organismen, die nicht bekämpft werden sollen;
 
-bbis.10 es keine Organismen enthält, die als invasive gebietsfremde Organismen
-nach Artikel 3 Buchstabe h FrSV11 gelten oder die in Anhang 2 FrSV aufgeführt sind;
-c.
+bbis.14 es keine Organismen enthält, die als invasive gebietsfremde Organismen
+nach Artikel 3 Buchstabe h FrSV15 gelten oder die in Anhang 2 FrSV aufgeführt sind;
+13
+14
+15
 
-10
-11
-
-die Art und die Menge der in ihm enthaltenen Wirkstoffe und gegebenenfalls
-die toxikologisch und ökotoxikologisch signifikanten Verunreinigungen und
-zusätzlichen Bestandteile nach geeigneten Methoden bestimmt werden können;
-
+Heute: Europäische Union (EU)
 Eingefügt durch Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 SR 814.911
 
 5
@@ -345,6 +355,12 @@ SR 814.911
 916.161
 
 Landwirtschaft
+
+c.
+
+die Art und die Menge der in ihm enthaltenen Wirkstoffe und gegebenenfalls
+die toxikologisch und ökotoxikologisch signifikanten Verunreinigungen und
+zusätzlichen Bestandteile nach geeigneten Methoden bestimmt werden können;
 
 d.
 
@@ -365,7 +381,7 @@ g.
 
 seine physikalisch-chemischen Eigenschaften eine Verwendung und Lagerung zu annehmbaren Bedingungen gestatten;
 
-h.12 gegebenenfalls Höchstkonzentrationen der Rückstände in oder auf Lebensmitteln festgelegt worden sind.
+h.16 gegebenenfalls Höchstkonzentrationen der Rückstände in oder auf Lebensmitteln festgelegt worden sind.
 2 Anhang 6 enthält konkretisierende Bestimmungen zu den Voraussetzungen nach
 
 Absatz 1 Buchstaben b, c, f und g.
@@ -375,7 +391,7 @@ nen für die Anforderung nach Absatz 1 Buchstabe e Ausnahmen gemacht werden.
 4 Pflanzenschutzmittel, die aus gentechnisch veränderten Organismen bestehen oder
 
 solche enthalten, werden überdies nur bewilligt, wenn sie die Anforderungen der
-FrSV13 erfüllen.
+FrSV17 erfüllen.
 5 Die Bewilligung kann verweigert, mit Auflagen versehen oder an Bedingungen
 
 geknüpft werden, wenn sich zeigt, dass die Vorsorgemassnahmen nach Artikel 148a
@@ -387,11 +403,11 @@ Pflanzenschutzmittel den Anforderungen nach den Absätzen 1 Buchstaben b–h, 2
 und 4 genügt. Sie stellt dem Bundesamt für Umwelt vorgängig die massgebenden
 Unterlagen und das Ergebnis ihrer Überprüfung zur Stellungnahme zu. Diese
 Bestimmung gilt nicht für Pflanzenschutzmittel, die aus pathogenen Organismen
-bestehen oder solche enthalten.14
+bestehen oder solche enthalten.18
 
-12
-13
-14
+16
+17
+18
 
 6
 
@@ -454,11 +470,11 @@ Gesuchsunterlagen, insbesondere einzelne Studien, verzichten, wenn die Gesuchste
 7 Bei einem Gesuch um Bewilligung eines Pflanzenschutzmittels, das aus gentech-
 
 nisch veränderten Organismen besteht oder solche enthält, gelten zusätzlich die
-Anforderungen nach den Artikeln 28 und 34 Absatz 2 FrSV15.16
+Anforderungen nach den Artikeln 28 und 34 Absatz 2 FrSV19.20
 8 Die Gesuchsunterlagen müssen eingereicht werden:
 
-15
-16
+19
+20
 
 a.
 
@@ -472,7 +488,7 @@ Gesuchs in einer Amtssprache abgefasst sein.
 
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 
 7
 
@@ -493,11 +509,11 @@ fristgemäss geliefert, so weist sie das Gesuch ab.
 Beurteilungsstellen weiter.
 4 Handelt es sich um ein Pflanzenschutzmittel, das aus gentechnisch veränderten
 
-Organismen besteht oder solche enthält, so leitet die Zulassungsstelle das Zulassungsverfahren unter Berücksichtigung der FrSV17.
+Organismen besteht oder solche enthält, so leitet die Zulassungsstelle das Zulassungsverfahren unter Berücksichtigung der FrSV21.
 5 Handelt es sich um ein Pflanzenschutzmittel, das aus gentechnisch nicht veränder-
 
 ten pathogenen Organismen besteht oder solche enthält, so gelten für die Publikation, die Einsichtnahme in die nicht vertraulichen Akten und das Verfahren die
-Artikel 42 und 43 FrSV, sofern die Organismen nicht in Anhang 1 aufgeführt sind.18
+Artikel 42 und 43 FrSV, sofern die Organismen nicht in Anhang 1 aufgeführt sind.22
 Art. 13
 
 Bewertung der Unterlagen
@@ -507,10 +523,10 @@ Bewertung der Unterlagen
 sind und bewerten die Unterlagen auf Grund der Kriterien nach Anhang 6.
 2 Bei der Prüfung eines Wirkstoffs, der in Anhang I der Richtlinie 91/414/EWG des
 
-Rates vom 15. Juli 199119 über das Inverkehrbringen von Pflanzenschutzmitteln
+Rates vom 15. Juli 199123 über das Inverkehrbringen von Pflanzenschutzmitteln
 aufgeführt ist, berücksichtigen die Zulassungsstelle und die Beurteilungsstellen die
-Erwägungen und Entscheide der Kommission der Europäischen Gemeinschaft über
-die Aufnahme des Wirkstoffes in diesen Anhang und die Erwägungen und Entscheide der Mitgliedstaaten über die Zulassung des Pflanzenschutzmittels, in dem
+Erwägungen und Entscheide der Kommission der Europäischen Gemeinschaft24
+über die Aufnahme des Wirkstoffes in diesen Anhang und die Erwägungen und Entscheide der Mitgliedstaaten über die Zulassung des Pflanzenschutzmittels, in dem
 der Wirkstoff enthalten ist, sofern diese der Zulassungsstelle vorliegen oder ihr zur
 Kenntnis gebracht werden.
 3 Im Rahmen der Prüfung des Gesuchs kann die Zulassungsstelle Versuche und
@@ -527,17 +543,19 @@ Die Zulassungsstelle verlangt von der Gesuchstellerin Proben oder zusätzliche
 Informationen, einschliesslich Angaben und Ergebnissen aus weiteren Versuchen,
 wenn die Bewertung der Unterlagen zeigt, dass solche zusätzlich benötigt werden.
 
-17
-18
-19
+21
+22
+23
+24
 
 8
 
 SR 814.911
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 ABl. L 230 vom 19.8.1991, S. 1, in der jeweils geltenden Fassung. Der Text dieser
 Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel, 3003 Bern erhältlich.
+Heute: Europäische Union (EU)
 
 Pflanzenschutzmittelverordnung
 
@@ -549,7 +567,7 @@ Fristen
 
 1 Die Fristen zur Bearbeitung der Gesuche richten sich nach der Verordnung vom
 
-17. November 199920 über Ordnungsfristen für die Behandlung von Gesuchen in
+17. November 199925 über Ordnungsfristen für die Behandlung von Gesuchen in
 erstinstanzlichen wirtschaftsrechtlichen Verfahren.
 2 Verlangt die Zulassungsstelle eine Ergänzung der Unterlagen, so stehen die Fristen
 bis zur Einreichung der Ergänzung still.
@@ -564,7 +582,7 @@ Verfügung
 Geltungsdauer festlegen.
 3 Die Verfügung enthält, sofern dem Gesuch entsprochen wird, insbesondere fol-
 
-gende Angaben:21
+gende Angaben:26
 a.
 
 den Wohnsitz, den Geschäftssitz oder die Zweigniederlassung der Gesuchstellerin;
@@ -585,7 +603,7 @@ für Mikro- und Makroorganismen: die Identität und den Gehalt jedes Wirkstoffes
 
 e.
 
-…22
+…27
 
 f.
 
@@ -596,7 +614,7 @@ g.
 die Verwendbarkeit des Pflanzenschutzmittels und die Auflagen zu seiner
 Anwendung;
 
-h.23 die eidgenössische Zulassungsnummer.
+h.28 die eidgenössische Zulassungsnummer.
 4 Die Bewilligung gilt für die in der Verfügung aufgeführte Inhaberin und ist nicht
 
 übertragbar.
@@ -604,10 +622,10 @@ h.23 die eidgenössische Zulassungsnummer.
 
 gungen knüpfen sowie bestimmte Bezeichnungen vorschreiben oder verbieten.
 
-20
-21
-22
-23
+25
+26
+27
+28
 
 SR 172.010.14
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -624,7 +642,7 @@ Art. 17
 
 Landwirtschaft
 
-Indikation von geringfügiger Bedeutung24
+Indikation von geringfügiger Bedeutung29
 
 1 Für die Bewilligung eines Pflanzenschutzmittels, das in Kulturen, deren Anbau-
 
@@ -639,13 +657,13 @@ oder
 
 b.
 
-in der Schweiz schon eine Zulassung für vergleichbare Indikationen vorhanden ist.25
+in der Schweiz schon eine Zulassung für vergleichbare Indikationen vorhanden ist.30
 
 2 Das
 
 Gesuch muss die Voraussetzungen für eine Indikation von geringfügiger
 Bedeutung darlegen und muss nur die Angaben nach Artikel 11 Absatz 2 Buchstaben a–c enthalten. Es muss in Fällen nach Absatz 1 Buchstabe a zudem den Nachweis enthalten, dass das Pflanzenschutzmittel in einem EU-Mitgliedstaat für die
-betreffenden Indikationen von geringfügiger Bedeutung bewilligt ist.26
+betreffenden Indikationen von geringfügiger Bedeutung bewilligt ist.31
 
 3 Die Zulassungsstelle kann die Bewilligung verweigern, wenn auf Grund allgemei-
 
@@ -668,9 +686,9 @@ Pflanzenschutzmittel in der Schweiz hergestellt wird. Sie hört dazu vorgängig 
 Staatssekretariat für Wirtschaft (SECO) an, sofern dessen Aufgabenbereich berührt
 ist. Zusätzlich überprüft sie das Vorliegen der entsprechenden kantonalen Bewilligungen. Sie kann die Gesuchstellerin zur Mitarbeit an der Beschaffung der kantonalen Bewilligungen verpflichten.
 
-24
-25
-26
+29
+30
+31
 
 10
 
@@ -738,19 +756,18 @@ Art. 22
 1 Die Zulassungsstelle kann eine Bewilligung auf begründetes Gesuch der Inhaberin
 
 ändern oder mit Auflagen versehen, sofern die Bewilligungsvoraussetzungen weiterhin erfüllt sind.
-1bis Die Zulassungsstelle kann aufgrund der verfügbaren Ergebnisse des EG-Verfahrens zur Überprüfung der Wirkstoffe eine Bewilligung ändern oder mit neuen
-Auflagen versehen.27
-2 Die Zulassungsstelle kann von sich aus oder auf Antrag einer Beurteilungsstelle
+1bis Die Zulassungsstelle kann Pflanzenschutzmittel, die einen Wirkstoff enthalten,
+für den die EU bei der Genehmigung oder bei der Erneuerung der Genehmigung
+Bedingungen oder Einschränkungen festgelegt hat, jederzeit überprüfen. Sie kann
+bei der Bewilligungsinhaberin die für die Überprüfung dieser Bedingungen oder
+Einschränkungen notwendigen Daten einfordern, einschliesslich der relevanten
+Informationen für Wirkstoffe, und legt eine Frist für deren Einreichung fest. Sie
+kann direkt auf der Basis der verfügbaren Ergebnisse des Verfahrens zur Genehmigung oder zur Erneuerung der Genehmigung in der EU die Bewilligung anpassen
+oder entziehen oder die Bewilligung mit neuen Auflagen versehen.32
+32
 
-eine Bewilligung ändern, wenn dies nach dem neuesten Stand von Wissenschaft und
-Technik zum Schutz von Mensch, Tier und Umwelt erforderlich ist.28
-27
-28
-
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4851). Fassung gemäss Ziff. I
+der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010 (AS 2010 2101).
 
 11
 
@@ -758,6 +775,10 @@ Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 
 Landwirtschaft
 
+2 Die Zulassungsstelle kann von sich aus oder auf Antrag einer Beurteilungsstelle
+
+eine Bewilligung ändern, wenn dies nach dem neuesten Stand von Wissenschaft und
+Technik zum Schutz von Mensch, Tier und Umwelt erforderlich ist.33
 3 Die Zulassungsstelle verbietet die Abgabe eines Pflanzenschutzmittels durch die
 
 Herstellerin oder Händlerin, wenn diese der geänderten Bewilligung zuwiderhandelt.
@@ -813,12 +834,32 @@ j.
 die Voraussetzungen für das Ergreifen von Vorsorgemassnahmen nach Artikel 148a des LwG erfüllt sind.
 
 2 Sie kann eine Bewilligung auf begründetes Gesuch der Inhaberin widerrufen.
-3 Sie kann im Falle eines Widerrufs Fristen einräumen, insbesondere zum Abbau
+3 Widerruft die Zulassungsstelle eine Bewilligung oder erneuert sie sie nicht und
 
-von Lagervorräten.
-4 Die Frist richtet sich nach der Begründung für den Widerruf. Sie beträgt maximal
+betreffen die Gründe für den Widerruf oder die Nichtgewährung der Erneuerung
+nicht eine als unannehmbar erachtete, potenziell gefährliche Wirkung, so kann sie
+eine Frist für die Entsorgung, die Lagerung und das Inverkehrbringen der Lagerbestände gewähren.34
+33
+34
 
-drei Jahre.
+12
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+4 Die Frist beträgt höchstens zwölf Monate für das Inverkehrbringen der Lager-
+
+bestände des betreffenden Pflanzenschutzmittels.35
+5 Bei Widerruf oder Nichterneuerung der Bewilligung aus dringender Sorge um die
+
+Gesundheit von Mensch oder Tier oder um die Umwelt werden die betreffenden
+Pflanzenschutzmittel unverzüglich vom Markt genommen.36
 Art. 24
 
 Erneuerung
@@ -828,13 +869,6 @@ Erneuerung
 
 Jahre vor Ablauf der Geltungsdauer eingereicht werden. Der Zulassungsstelle ist
 dabei anzugeben, welche Unterlagen eingereicht werden.
-
-12
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 3 Die
 
 Zulassungsstelle überprüft, ob die Bewilligungsvoraussetzungen weiterhin
@@ -847,7 +881,7 @@ der Eignung oder Sicherheit des Pflanzenschutzmittels notwendig sind.
 verlängern.
 
 5. Abschnitt: Daten früherer Gesuche und Schutzdauer
-Art. 2529
+Art. 2537
 
 Gesuche
 
@@ -862,6 +896,11 @@ Verwendung von Daten früherer Gesuchstellerinnen
 
 in Anhang 1 aufgenommen ist, verzichten und auf diejenigen einer früheren Gesuchstellerin zurückgreifen, wenn der Wirkstoff hinsichtlich des in den Gesuchen angegebenen Reinheitsgrades und der Art der Verunreinigung auf Grund international
 anerkannter Kriterien keine wesentlichen Unterschiede aufweist und wenn:
+
+35
+36
+37
+
 a.
 
 sich die frühere Gesuchstellerin damit einverstanden erklärt hat; oder
@@ -870,6 +909,19 @@ b.
 
 seit der ersten Bewilligung eines Pflanzenschutzmittels, das diesen Wirkstoff
 enthält, mindestens zehn Jahre vergangen sind.
+
+Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+
+13
+
+916.161
+
+Landwirtschaft
 
 2 Die Zulassungsstelle kann auf Unterlagen nach den Anhängen 2 und 3 verzichten
 
@@ -893,18 +945,6 @@ nachgereichten Unterlagen beruht, nicht zu Gunsten einer anderen Gesuchstellerin
 auf diese Unterlagen zurück. Diese zusätzliche Schutzdauer gilt nicht für Unterlagen, die gemäss Artikel 20 von der Bewilligungsinhaberin eingereicht werden
 müssen. Die Schutzdauer der Unterlagen nach den Absätzen 1 und 2 wird von der
 Schutzdauer für die nachgereichten Unterlagen nicht berührt.
-
-29
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-
-13
-
-916.161
-
-Landwirtschaft
-
 4 Die Zulassungsstelle kann auch auf Unterlagen nach den Anhängen 2 und 3 ver-
 
 zichten und auf diejenigen einer früheren Gesuchstellerin zurückgreifen, wenn die
@@ -912,6 +952,21 @@ neue Gesuchstellerin nachweist, dass es sich hinsichtlich der vollständigen Zus
 Bewilligung; dieser Nachweis gilt insbesondere dann als erbracht, wenn die neue
 Gesuchstellerin eine verbindliche Bestätigung für die Identität des Pflanzenschutzmittels von der Inhaberin der ersten Bewilligung oder der Herstellerin vorlegt,
 welche die Inhaberin der ersten Bewilligung beliefert.
+Art. 26a38
+
+Berichtschutz im Falle einer Erneuerung oder Überprüfung
+
+1 Versuchs- und Studienberichte sind während 30 Monaten geschützt, wenn sie für
+
+die Erneuerung oder Überprüfung einer Bewilligung benötigt wurden.
+2 Ist die Inhaberin einer Bewilligung nicht in der Lage, die für die Erneuerung oder
+
+Überprüfung einer Bewilligung benötigten Versuchs- und Studienberichte zu liefern,
+und wurden diese Daten von einer Drittperson geliefert, so darf die Bewilligung für
+den Zeitraum von 30 Monaten nicht auf neue Verwendungen ausgedehnt werden.
+3 Die Zulassungsstelle kann Berichte nach Absatz 1 verwenden, um die Anwen-
+
+dungsbedingungen eines Produkts, für das die benötigten Versuchs- und Studienberichte nicht geliefert wurden, einzuschränken.
 Art. 27
 
 Voranfragepflicht zur Vermeidung von Versuchen an Wirbeltieren
@@ -920,6 +975,17 @@ Voranfragepflicht zur Vermeidung von Versuchen an Wirbeltieren
 
 führt, muss sie bei der Zulassungsstelle schriftlich anfragen, ob für den betreffenden
 Wirkstoff oder die betreffende Zubereitung bereits Versuchsergebnisse vorliegen.
+38
+
+14
+
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 2 Die Gesuchstellerin hat bei der Voranfrage den Nachweis zu erbringen, dass sie
 
 beabsichtigt, selbst eine Bewilligung zu beantragen.
@@ -954,8 +1020,6 @@ beantragen.
 wendung der Daten.
 5 Geht ein Antrag auf Verzögerung ein, so verfügt die Zulassungsstelle:
 
-14
-
 a.
 
 welche Daten früherer Gesuchstellerinnen verwendet werden sollen;
@@ -964,10 +1028,6 @@ b.
 
 die Verzögerung der Bewilligungserteilung um den Zeitraum, den die neue
 Gesuchstellerin für das Beibringen eigener Daten benötigen würde.
-
-Pflanzenschutzmittelverordnung
-
-916.161
 
 6 Die
 
@@ -988,6 +1048,9 @@ Versuchen an Wirbeltieren.
 
 Entschädigung einigen, so erlässt die Zulassungsstelle auf Antrag einer Gesuchstellerin eine Verfügung über die Höhe der Entschädigung. Sie berücksichtigt dabei
 insbesondere:
+15
+
+916.161
 a.
 
 den Aufwand zur Erlangung der Untersuchungsergebnisse;
@@ -999,6 +1062,8 @@ die verbleibenden Schutzdauer für die betroffenen Daten;
 c.
 
 die Anzahl zwischenzeitlicher Gesuchstellerinnen.
+
+Landwirtschaft
 
 6 Die früheren Gesuchstellerinnen können bei der Zulassungsstelle beantragen, dass
 
@@ -1014,26 +1079,16 @@ Die Verkaufserlaubnis gilt nur für die in der Bewilligung aufgeführten Anwendu
 2 Die Verkaufserlaubnis wird erteilt, wenn sich die Bewilligungsinhaberin damit
 
 einverstanden erklärt hat. Sie wird mit einer eidgenössischen Zulassungsnummer
-versehen.30
+versehen.39
 3 Sie verfällt mit dem Erlöschen der Bewilligung oder mit dem Rückzug des Einver-
 
 ständnisses der Bewilligungsinhaberin. Die Bewilligungsinhaberin muss der Zulassungsstelle den Rückzug des Einverständnisses melden.
 4 Gesuche für eine Verkaufserlaubnis sind bei der Zulassungsstelle einzureichen.
 
 Dem Gesuch ist insbesondere das schriftliche Einverständnis der Bewilligungsinhaberin beizulegen.
-30
-
-Zweiter Satz eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit
-1. Jan. 2007 (AS 2006 4851).
-
-15
-
-916.161
-
-Landwirtschaft
 
 7. Abschnitt: Zulassung zur Bewältigung von Ausnahmesituationen
-Art. 3131
+Art. 3140
 1 Die Zulassungsstelle kann Pflanzenschutzmittel für eine begrenzte und kontrol-
 
 lierte Verwendung abweichend von den Bestimmungen des 2.–5. Abschnitts zulassen, sofern sich eine solche Massnahme angesichts einer nicht anders abzuwehrenden Gefahr für die Pflanzengesundheit als notwendig erweist.
@@ -1042,6 +1097,20 @@ lierte Verwendung abweichend von den Bestimmungen des 2.–5. Abschnitts zulasse
 Artikel 10 Absatz 1 Buchstabe b Ziffern 1–5 und, sofern es sich um Organismen
 handelt, Buchstabe d als erfüllt erachtet; bei der Beurteilung stützt sie sich auf
 allgemein bekannte Tatsachen und Angaben.
+39
+40
+
+16
+
+Zweiter Satz eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 15. Dez. 2008
+(AS 2008 5271).
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 3 Pflanzenschutzmittel, die gentechnisch veränderte Organismen sind oder solche
 
 enthalten, können nicht nach Absatz 1 zugelassen werden.
@@ -1069,11 +1138,6 @@ Pflanzenschutzmittel, die in die Liste aufgenommen sind, sind zugelassen.
 2 Ein im Ausland zugelassenes Pflanzenschutzmittel wird in die Liste aufgenommen,
 
 wenn:
-
-31
-
-16
-
 a.
 
 in der Schweiz ein Pflanzenschutzmittel bewilligt ist, das gleichartige wertbestimmende Eigenschaften, namentlich den gleichen Gehalt an Wirkstoffen, aufweist und zum gleichen Zubereitungstyp gehört;
@@ -1084,25 +1148,33 @@ das Pflanzenschutzmittel im Ausland auf Grund gleichwertiger Anforderungen zugel
 
 c.
 
-…32
-
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 15. Dez. 2008
-(AS 2008 5271).
-
-Pflanzenschutzmittelverordnung
+…41
 
 d.
 
-916.161
-
 das Pflanzenschutzmittel weder ein pathogener oder gentechnisch veränderter Mikro- oder Makroorganismus ist noch einen solchen enthält; und
 
-e.33 die Bewilligungsinhaberin des in der Schweiz bewilligten Pflanzenschutzmittels (Referenzprodukt) nicht glaubhaft machen konnte, dass dieses noch
+e.42 die Bewilligungsinhaberin des in der Schweiz bewilligten Pflanzenschutzmittels (Referenzprodukt) nicht glaubhaft machen konnte, dass dieses noch
 patentgeschützt ist und, wenn dies der Fall ist, dass das im Ausland zugelassene Pflanzenschutzmittel ohne Zustimmung des Patentinhabers nach Artikel 27b LwG in Verkehr gebracht wurde.
+
+41
+42
+
+Aufgehoben durch Ziff. I der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 6291).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+
+17
+
+916.161
+
+Landwirtschaft
+
 3 Im Falle eines nicht patentgeschützten Referenzprodukts wird das zugelassene
 
 Pflanzenschutzmittel in die Liste aufgenommen, wenn die Frist nach Artikel 26
-Absatz 2 Buchstabe b abgelaufen ist.34
+Absatz 2 Buchstabe b abgelaufen ist.43
 Art. 33
 
 Verfahren
@@ -1115,11 +1187,11 @@ Weitergehende Angaben berücksichtigt sie, sofern sie ihr vorliegen.
 
 60 Tagen, um einen allfälligen Patentschutz für das Referenzprodukt glaubhaft zu
 machen und, wenn dies der Fall ist, glaubhaft zu machen, dass das im Ausland
-zugelassene Pflanzenschutzmittel ohne Zustimmung des Patentinhabers nach Artikel 27b LwG im Ausland in Verkehr ist.35
+zugelassene Pflanzenschutzmittel ohne Zustimmung des Patentinhabers nach Artikel 27b LwG im Ausland in Verkehr ist.44
 3 Die Zulassungsstelle nimmt das Pflanzenschutzmittel per Allgemeinverfügung in
 
 die Liste auf.
-4 Die Verfügung wird im Bundesblatt veröffentlicht; sie enthält insbesondere:36
+4 Die Verfügung wird im Bundesblatt veröffentlicht; sie enthält insbesondere:45
 
 a.
 
@@ -1130,15 +1202,7 @@ b.
 den Handelsnamen, unter dem das Pflanzenschutzmittel in Verkehr gebracht
 werden darf;
 
-c.37 den Namen der Inhaberin der ausländischen Bewilligung;
-
-32
-33
-34
-35
-36
-37
-
+c.46 den Namen der Inhaberin der ausländischen Bewilligung;
 d.
 
 die vollständigen Angaben über die Verwendbarkeit des Pflanzenschutzmittels und Auflagen zu seiner Anwendung sowie Vorschriften über die Lagerung und Entsorgung;
@@ -1146,29 +1210,15 @@ die vollständigen Angaben über die Verwendbarkeit des Pflanzenschutzmittels un
 e.
 
 die genaue Bezeichnung aller im Pflanzenschutzmittel enthaltenen Wirkstoffe und deren Gehalt ausgedrückt in metrischen Einheiten;
-Aufgehoben durch Ziff. I der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 6291).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
 
-17
-
-916.161
 f.
-
-Landwirtschaft
 
 die Art der Zubereitung;
 
-g.38 die eidgenössische Zulassungsnummer des Pflanzenschutzmittels;
+g.47
+
+die eidgenössische Zulassungsnummer des Pflanzenschutzmittels;
+
 h.
 
 gegebenenfalls die im Herkunftsland zugeteilte Zulassungsnummer.
@@ -1177,8 +1227,32 @@ Art. 34
 
 Streichung aus der Liste
 
-Die Zulassungsstelle verfügt die Streichung eines Pflanzenschutzmittels aus der
+1 Die Zulassungsstelle verfügt die Streichung eines Pflanzenschutzmittels aus der
+
 Liste, wenn:
+43
+44
+45
+46
+47
+
+18
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 a.
 
 es im Herkunftsland nicht mehr zugelassen ist;
@@ -1188,7 +1262,11 @@ b.
 in der Schweiz kein Pflanzenschutzmittel mehr bewilligt ist, das gleichartige
 wertbestimmende Eigenschaften aufweist.
 
-Art. 34a39
+2 Betreffen die Gründe für die Streichung nicht eine als unannehmbar erachtete,
+
+potenziell gefährliche Wirkung, so kann sie eine Frist für das Inverkehrbringen der
+Lagerbestände von höchstens zwölf Monaten gewähren.48
+Art. 34a49
 
 Meldepflicht
 
@@ -1198,7 +1276,7 @@ ist, muss dieses der zuständigen Behörde innerhalb von drei Monaten nach dem
 erstmaligen Inverkehrbringen melden.
 2 Inhalt und Form der Meldung richten sich nach den Artikeln 64, 65 und 66 der
 
-Chemikalienverordnung vom 18. Mai 200540 (ChemV).
+Chemikalienverordnung vom 18. Mai 200550 (ChemV).
 3 Die Meldepflicht nach Absatz 1 gilt nicht für Pflanzenschutzmittel, die von End-
 
 verbrauchern und Endverbraucherinnen eingeführt werden.
@@ -1220,30 +1298,33 @@ Umwelt haben können.
 wie mit dem behandelten Probenmaterial umzugehen ist.
 4 Sind Versuche mit gentechnisch veränderten oder pathogenen Organismen vorge-
 
-sehen, so richtet sich das Bewilligungsverfahren nach der FrSV41.
-38
-39
-40
-41
+sehen, so richtet sich das Bewilligungsverfahren nach der FrSV51.
+5 Sind Versuche mit Makroorganismen vorgesehen, deren Bewilligungsverfahren
 
-18
+sich nicht nach Absatz 4 richtet, so hört die Zulassungsstelle vor ihrem Entscheid
+das BAFU an.52
 
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
+48
+49
+50
+51
+52
+
+Eingefügt durch Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010
+(AS 2010 2101).
 Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6291).
 SR 813.11
 SR 814.911
+Eingefügt durch Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 
-Pflanzenschutzmittelverordnung
+19
 
 916.161
-
-5 Sind Versuche mit Makroorganismen vorgesehen, deren Bewilligungsverfahren
-
-sich nicht nach Absatz 4 richtet, so hört die Zulassungsstelle vor ihrem Entscheid
-das BAFU an.42
 Art. 36
+
+Landwirtschaft
 
 Aufzeichnungspflicht
 
@@ -1284,14 +1365,15 @@ stellen.
 Art. 37
 1 Daten zu Pflanzenschutzmitteln sind nach Massgabe von Artikel 85 Absätze 1–4
 
-der ChemV43 vertraulich zu behandeln; für den Zugang zu Daten über Pflanzenschutzmittel oder Wirkstoffe, die aus gentechnisch veränderten oder pathogenen
+der ChemV53 vertraulich zu behandeln; für den Zugang zu Daten über Pflanzenschutzmittel oder Wirkstoffe, die aus gentechnisch veränderten oder pathogenen
 Organismen bestehen oder solche enthalten oder die aus gentechnisch veränderten
 Organismen gewonnen wurden, gilt Artikel 18 des GTG beziehungsweise 29h des
 USG.
 2 Nach der Zulassung sind folgende Daten in keinem Fall vertraulich:
 
-42
-43
+53
+
+20
 
 a.
 
@@ -1316,15 +1398,6 @@ Handelsname des Pflanzenschutzmittels;
 f.
 
 die im Sicherheitsdatenblatt der Zubereitung aufgeführten physikalischchemische Daten;
-Eingefügt durch Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
-SR 813.11
-
-19
-
-916.161
-
-Landwirtschaft
 
 g.
 
@@ -1336,6 +1409,12 @@ resistenzfördernden Eigenschaften;
 h.
 
 Analysemethoden nach Anhang 2 Ziffer 4 oder Anhang 3 Ziffer 5;
+
+SR 813.11
+
+Pflanzenschutzmittelverordnung
+
+916.161
 
 i.
 
@@ -1372,7 +1451,7 @@ Einstufung
 
 die gefährliche Zubereitungen oder Wirkstoffe sind oder
 gefährliche Wirkstoffe enthalten, müssen sinngemäss nach den Artikeln 8–14
-ChemV44 eingestuft sein.
+ChemV54 eingestuft sein.
 
 2 Wirkstoffe zur Verwendung in Pflanzenschutzmitteln, die gefährliche Stoffe sind,
 
@@ -1380,30 +1459,14 @@ und Pflanzenschutzmittel, die gefährliche Wirkstoffe enthalten, müssen sinngem
 nach den Artikeln 8 und 9 ChemV eingestuft sein.
 3 Die Bewilligungsinhaberin nach dieser Verordnung entspricht der Herstellerin der
 
-Zubereitung nach der ChemV.45
+Zubereitung nach der ChemV.55
 Art. 39
 
 Verpackung
 
-Pflanzenschutzmittel müssen sinngemäss nach den Artikeln 35–37 ChemV46 verpackt sein; wo in der ChemV von gefährlichen Stoffen und Zubereitungen die Rede
+Pflanzenschutzmittel müssen sinngemäss nach den Artikeln 35–37 ChemV56 verpackt sein; wo in der ChemV von gefährlichen Stoffen und Zubereitungen die Rede
 ist, sind darunter für diese Verordnung sämtliche Pflanzenschutzmittel zu verstehen.
-
-44
-45
-46
-
-20
-
-SR 813.11
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-SR 813.11
-
-Pflanzenschutzmittelverordnung
-
 Art. 40
-
-916.161
 
 Kennzeichnung
 
@@ -1413,7 +1476,22 @@ ständigen Angaben gemacht oder Tatsachen verschwiegen werden, so dass die
 Käuferin oder der Käufer über Natur, die Art der Zusammensetzung oder die Verwendbarkeit eines Pflanzenschutzmittels getäuscht werden kann.
 2 Pflanzenschutzmittel müssen sinngemäss nach den Artikeln 39, 40 und 43–49
 
-ChemV47 und nach den Bestimmungen der Anhänge 4 und 5 dieser Verordnung
+ChemV57 und nach den Bestimmungen der Anhänge 4 und 5 dieser Verordnung
+54
+55
+56
+
+SR 813.11
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+SR 813.11
+
+21
+
+916.161
+
+Landwirtschaft
+
 gekennzeichnet sein; wo in der ChemV von der Herstellerin die Rede ist, ist darunter
 für diese Verordnung die Bewilligungsinhaberin zu verstehen. Sehen die ChemV
 und die Anhänge 4 und 5 dieser Verordnung unterschiedliche Kennzeichnungen vor,
@@ -1422,7 +1500,7 @@ so gelten die Anhänge 4 und 5.
 
 jeder Verpackung eines Pflanzenschutzmittels müssen folgende Angaben
 deutlich lesbar und dauerhaft angebracht sein:
-a.48 die Füllmenge;
+a.58 die Füllmenge;
 b.
 
 die Gefahrensymbole und Gefahrenbezeichnungen nach Anhang 1 Ziffer 1
@@ -1442,7 +1520,10 @@ e.
 
 der Name und die Adresse der Bewilligungsinhaberin;
 
-f.49 die eidgenössische Zulassungsnummer;
+f.59
+
+die eidgenössische Zulassungsnummer;
+
 g.
 
 der Handelsname und der Gehalt jedes Wirkstoffes in metrischen Einheiten,
@@ -1473,10 +1554,20 @@ Wachstumsregulator);
 
 m. gegebenenfalls die Wartefristen für jede Indikation zwischen Anwendung
 des Pflanzenschutzmittels und:
+1. Ansaat oder Pflanzung der zu schützenden Kultur,
+2. Ansaat oder Pflanzung nachfolgender Kulturen,
+3. Zugang von Menschen oder Tieren,
+4. Ernte,
+5. Verwendung oder Verbrauch;
+n.
 
-47
-48
-49
+57
+58
+59
+
+22
+
+Hinweise auf gegebenenfalls auftretende Phytotoxizität oder Empfindlichkeit bestimmter Sorten;
 
 SR 813.11
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1484,26 +1575,9 @@ Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 
-21
+Pflanzenschutzmittelverordnung
 
 916.161
-1.
-2.
-3.
-4.
-5.
-
-Landwirtschaft
-
-Ansaat oder Pflanzung der zu schützenden Kultur,
-Ansaat oder Pflanzung nachfolgender Kulturen,
-Zugang von Menschen oder Tieren,
-Ernte,
-Verwendung oder Verbrauch;
-
-n.
-
-Hinweise auf gegebenenfalls auftretende Phytotoxizität oder Empfindlichkeit bestimmter Sorten;
 
 o.
 
@@ -1539,7 +1613,7 @@ verwenden dürfen;
 
 v.
 
-für mikrobiologische Pflanzenschutzmittel: die Kennzeichnungserfordernisse im Sinne der Verordnung vom 25. August 199950 über den Schutz der
+für mikrobiologische Pflanzenschutzmittel: die Kennzeichnungserfordernisse im Sinne der Verordnung vom 25. August 199960 über den Schutz der
 Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV).
 
 4 Pflanzenschutzmittel, die nach Artikel 32 zugelassen sind, müssen nach den ent-
@@ -1559,34 +1633,34 @@ c.
 
 dem Gehalt an flüchtigen organischen Verbindungen (VOC-Gehalt);
 
-d.51
-
-dem Namen und der Adresse der Importeurin.
-
+d.61 dem Namen und der Adresse der Importeurin.
 5 Für die Kennzeichnung nach Absatz 4 können die von der Zulassungsstelle abge-
 
-gebenen Packungsbeilagen verwendet werden.52
-50
-51
-52
+gebenen Packungsbeilagen verwendet werden.62
+6 …63
+7 Importierte Pflanzenschutzmittel können bis zur ersten Abgabe an Dritte in der
 
-22
+Schweiz von den Kennzeichnungsvorschriften abweichen.
+
+60
+61
+62
+63
 
 SR 832.321
 Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
+Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4851).
 
-Pflanzenschutzmittelverordnung
+23
 
 916.161
-
-6 …53
-7 Importierte Pflanzenschutzmittel können bis zur ersten Abgabe an Dritte in der
-
-Schweiz von den Kennzeichnungsvorschriften abweichen.
 Art. 41
+
+Landwirtschaft
 
 Ort der Kennzeichnung
 
@@ -1618,7 +1692,7 @@ müssen auf der Etikette mit dem Hinweis «aus gentechnisch verändertem X» ode
 
 Zulassungsstelle kann im Einvernehmen mit den am Zulassungsverfahren
 beteiligten Beurteilungsstellen im Einzelfall für Pflanzenschutzmittel, die unbeabsichtigte Spuren von bewilligten gentechnisch veränderten Organismen von weniger
-als 0,1 Masseprozent enthalten, Ausnahmen von der Deklarationspflicht festlegen.54
+als 0,1 Masseprozent enthalten, Ausnahmen von der Deklarationspflicht festlegen.64
 
 Art. 44
 
@@ -1627,34 +1701,31 @@ Sicherheitsdatenblatt
 1 Für
 
 Pflanzenschutzmittel müssen Sicherheitsdatenblätter sinngemäss nach den
-Artikeln 52–55 ChemV55 erstellt und abgegeben werden; die Expositionsszenarien
+Artikeln 52–55 ChemV65 erstellt und abgegeben werden; die Expositionsszenarien
 gemäss Artikel 53 Absatz 1bis ChemV müssen dabei nicht beigefügt werden. Die
 Bewilligungsinhaberin nach dieser Verordnung entspricht der Herstellerin nach der
-ChemV.56
+ChemV.66
 2 Die Sicherheitsdatenblätter müssen nach Artikel 56 ChemV aufbewahrt werden.
 
-53
-54
-55
-56
+64
+65
+66
 
-Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4851).
+24
+
 Fassung gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
 SR 813.11
 Fassung gemäss Anhang Ziff. 3 der V vom 14. Jan. 2009, in Kraft seit 1. Febr. 2009
 (AS 2009 401).
 
-23
+Pflanzenschutzmittelverordnung
 
 916.161
 
-Landwirtschaft
-
 6. Kapitel:
 Besondere Bestimmungen über die Verwendung und die Abgabe
-von Pflanzenschutzmitteln57
+von Pflanzenschutzmitteln67
 Art. 45
 
 Sorgfaltspflicht
@@ -1677,15 +1748,15 @@ Art. 46
 
 Aufbewahrung
 
-1 Pflanzenschutzmittel müssen nach Artikel 72 der ChemV58 aufbewahrt werden.
+1 Pflanzenschutzmittel müssen nach Artikel 72 der ChemV68 aufbewahrt werden.
 2 Artikel 77 ChemV gilt sinngemäss für die Aufbewahrung von Mitteln ausserhalb
 
-des Landwirtschaftsbetriebes.59
-Art. 46a60
+des Landwirtschaftsbetriebes.69
+Art. 46a70
 
 Abgabe
 
-1 Die Artikel 73, 78–81 und 83 ChemV61 gelten sinngemäss für Pflanzenschutzmit-
+1 Die Artikel 73, 78–81 und 83 ChemV71 gelten sinngemäss für Pflanzenschutzmit-
 
 tel.
 2 Artikel 74 ChemV gilt sinngemäss für Betriebe, die Pflanzenschutzmittel in Ver-
@@ -1693,16 +1764,14 @@ tel.
 kehr bringen.
 3 Pflanzenschutzmittel, die im Sinne von Artikel 5 Buchstabe b ChemV giftig sind,
 
-dürfen nicht an die breite Öffentlichkeit abgegeben werden.62
+dürfen nicht an die breite Öffentlichkeit abgegeben werden.72
 
-57
-58
-59
-60
-61
-62
-
-24
+67
+68
+69
+70
+71
+72
 
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
@@ -1715,18 +1784,19 @@ SR 813.11
 Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6291).
 
-Pflanzenschutzmittelverordnung
-
-Art. 47
+25
 
 916.161
+Art. 47
+
+Landwirtschaft
 
 Diebstahl, Verlust, irrtümliches Inverkehrbringen
 
 Bei Diebstahl, Verlust oder irrtümlichem Inverkehrbringen von giftigen und sehr
 giftigen Pflanzenschutzmitteln muss die Bestohlene, die Verliererin oder die Inverkehrbringerin unverzüglich die Polizei benachrichtigen. Artikel 82 Absätze 2 und 3
-ChemV63 sind anwendbar.
-Art. 47a64
+ChemV73 sind anwendbar.
+Art. 47a74
 
 Allgemeine Verwendungsvorschriften
 
@@ -1744,15 +1814,15 @@ Art. 49
 
 Anwendungsbeschränkungen
 
-1 Pflanzensschutzmittel dürfen in der Zone S2 von Grundwasserschutzzonen nach
+1 Pflanzenschutzmittel dürfen in der Zone S2 von Grundwasserschutzzonen nach
 
-Artikel 29 Absatz 2 der Gewässerschutzverordnung vom 28. Oktober 199865 (GSchV)
+Artikel 29 Absatz 2 der Gewässerschutzverordnung vom 28. Oktober 199875 (GSchV)
 nicht angewendet werden, sofern sie oder ihre biologisch bedeutsamen Metaboliten
 auf Grund ihrer Mobilität oder ihrer mangelnden Abbaubarkeit in die Trinkwasserfassung gelangen können.
 2 Die Zulassungsstelle verfügt eine entsprechende Auflage, wenn die Prüfung der
 
 Unterlagen zeigt, dass in den Grundwasserfassungen im Trinkwasser eine Überschreitung der Höchstkonzentration des Pflanzenschutzmittels nach Ziffer 4 des
-Anhangs der Verordnung über Fremd- und Inhaltsstoffe vom 26. Juni 199566 (FIV)
+Anhangs der Verordnung über Fremd- und Inhaltsstoffe vom 26. Juni 199576 (FIV)
 zu erwarten ist.
 3 Das Bundesamt veröffentlicht ein Verzeichnis der Pflanzenschutzmittel, die in der
 
@@ -1760,14 +1830,16 @@ Schutzzone S2 nicht verwendet werden dürfen und führt dieses laufend nach.
 4 Für die übrigen Verbote und Einschränkungen bei der Verwendung von Pflan-
 
 zenschutzmitteln gilt Anhang 2.5 Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200567 (ChemRRV).
+18. Mai 200577 (ChemRRV).
 5 Für Pflanzenschutzmittel, die aus Organismen bestehen, die nicht gentechnisch
 verändert sind und auch keine solchen enthalten, gilt Anhang 2.5 ChemRRV sinngemäss.
-63
-64
-65
-66
-67
+73
+74
+75
+76
+77
+
+26
 
 SR 813.11
 Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -1776,26 +1848,32 @@ SR 814.201
 SR 817.021.23
 SR 814.81
 
-25
+Pflanzenschutzmittelverordnung
+
+Art. 49a78
 
 916.161
-Art. 49a68
-
-Landwirtschaft
 
 Verwendung von Pflanzenschutzmitteln bei Widerruf
-der Bewilligung
+der Bewilligung oder bei Streichung aus der Liste
 
-Pflanzenschutzmittel, deren Bewilligung widerrufen wurde, dürfen noch höchstens
-während drei Jahren nach Ablauf der nach Artikel 23 Absatz 3 zum Abbau von
-Lagervorräten eingeräumten Frist verwendet werden.
+1 Pflanzenschutzmittel, deren Bewilligung widerrufen wurde, dürfen noch höchstens
+
+während eines Jahres nach Ablauf der nach Artikel 23 eingeräumten Frist verwendet
+werden.
+2 Pflanzenschutzmittel, die aus der Liste nach Artikel 32 gestrichen wurden, dürfen
+
+noch höchstens während eines Jahres nach Ablauf der in Artikel 34 eingeräumten
+Frist verwendet werden.
+3 Artikel 48 bleibt vorbehalten.
+
 Art. 50
 
 Import von pflanzlichem Vermehrungsmaterial
 
 1 Saatgut darf als Handelsware nicht eingeführt werden, wenn es mit Wirkstoffen
 
-behandelt wurde, die in der Schweiz nicht für die entsprechende Verwendung bewilligt sind.69
+behandelt wurde, die in der Schweiz nicht für die entsprechende Verwendung bewilligt sind.79
 2 Die Zulassungsstelle kann Ausnahmen gestatten. Sie erlässt eine Allgemeinver-
 
 fügung, die im Bundesblatt veröffentlicht wird. Diese ist in der Regel auf ein Jahr zu
@@ -1816,38 +1894,35 @@ Art. 52
 Werbung
 
 1 Es dürfen nur zugelassene Pflanzenschutzmittel angepriesen werden.
-2 Für die Werbung für Pflanzenschutzmittel gelten die Artikel 75 und 83 ChemV70.
+2 Für die Werbung für Pflanzenschutzmittel gelten die Artikel 75 und 83 ChemV80.
 3 Die Werbung darf keine Angaben wie «ungiftig» oder «unschädlich» und keine
 
 irreführenden oder täuschenden Angaben enthalten.
 4 In der Werbung für ein Pflanzenschutzmittel muss angegeben werden, welche
 
 Wirkstoffe es enthält.
-Art. 5371
+
+78
+79
+80
+
+Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4851). Fassung gemäss Ziff. I
+der V vom 12. Mai 2010, in Kraft seit 1. Juni 2010 (AS 2010 2101).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+SR 813.11
+
+27
+
+916.161
+Art. 5381
+
+Landwirtschaft
 
 Umsatzstatistik
 
 Wer Pflanzenschutzmittel in Verkehr bringt, ist verpflichtet, Angaben über die in
 Verkehr gebrachten Mengen an Zubereitungen zu machen.
-
-68
-69
-70
-71
-
-26
-
-Eingefügt durch Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-SR 813.11
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-
-Pflanzenschutzmittelverordnung
-
-916.161
 
 7. Kapitel: Vollzug
 1. Abschnitt: Bund
@@ -1871,7 +1946,7 @@ Bundesamt für Landwirtschaft (BLW);
 
 c.
 
-Bundesamt für Umwelt (BAFU)72; und
+Bundesamt für Umwelt (BAFU)82; und
 
 d.
 
@@ -1915,6 +1990,22 @@ das SECO.
 
 und der eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft (WSL)
 stellt sicher, dass ein Pflanzenschutzmittel:
+
+81
+82
+
+28
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 a.
 
 zur vorgesehenen Verwendung hinreichend geeignet ist und bei vorschriftsgemässem Gebrauch keine unannehmbaren Nebenwirkungen auf Nutzpflanzen und Erntegüter zur Folge hat;
@@ -1927,18 +2018,8 @@ auf Mensch, Tier und Umwelt hat.
 3 Das BAG hat folgende Aufgaben:
 
 a.
-72
 
 Es stellt sicher, dass ein Pflanzenschutzmittel bei vorschriftsgemässer Verwendung den Menschen, Nutz- und Haustiere nicht gefährdet.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Diese Anpassung
-wurde im ganzen Text vorgenommen.
-
-27
-
-916.161
-
-Landwirtschaft
 
 b.
 
@@ -1955,11 +2036,11 @@ bezüglich Umweltgefährlichkeit.
 5 Vor der Aufnahme eines Wirkstoffes, der als Bestandteil eines bewilligungspflich-
 
 tigen Pflanzenschutzmittels geprüft wird, in Anhang 1 oder bei der Neubeurteilung
-eines Wirkstoffes, stellt die Zulassungsstelle dem BAFU die massgebenden Unterlagen und das Ergebnis ihrer Überprüfung zur Stellungnahme zu. Für die Mitwirkung des BAFU gelten die Artikel 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199773.
+eines Wirkstoffes, stellt die Zulassungsstelle dem BAFU die massgebenden Unterlagen und das Ergebnis ihrer Überprüfung zur Stellungnahme zu. Für die Mitwirkung des BAFU gelten die Artikel 62a und 62b des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 199783.
 6 Handelt es sich um Pflanzenschutzmittel, die gentechnisch veränderte Organismen
 
 sind oder solche enthalten, so richten sich die Aufgaben des BAFU nach den
-Bestimmungen der FrSV74.
+Bestimmungen der FrSV84.
 7 Das SECO beurteilt die Pflanzenschutzmittel in Bezug auf Gesundheit und die
 
 Sicherheit der Verwenderinnen und Verwender, sofern die Pflanzenschutzmittel
@@ -1969,6 +2050,9 @@ Art. 56
 Aufgaben der Zulassungsstelle und Zusammenarbeit
 
 1 Die Zulassungsstelle hat folgende Aufgaben:
+
+83
+84
 
 a.
 
@@ -1983,6 +2067,14 @@ c.
 Sie entscheidet im Einvernehmen mit den Beurteilungsstellen, sofern deren
 Zuständigkeitsbereiche betroffen sind, über die Gesuche um Bewilligung
 eines Pflanzenschutzmittels.
+SR 172.010
+SR 814.911
+
+29
+
+916.161
+
+Landwirtschaft
 
 2 Sie holt vor der Aufnahme eines Pflanzenschutzmittels in die Liste nach Artikel 32
 
@@ -1991,23 +2083,7 @@ die Stellungnahme derjenigen Beurteilungsstellen ein, deren Zuständigkeitsberei
 betroffen sind.
 3 Sie leitet und koordiniert das Zulassungsverfahren für Pflanzenschutzmittel, die
 aus gentechnisch veränderten Organismen bestehen oder solche enthalten, unter
-Berücksichtigung der FrSV75. Sie führt die für die Erteilung der Bewilligung allen-
-
-73
-74
-75
-
-28
-
-SR 172.010
-SR 814.911
-SR 814.911
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-falls erforderlichen Freisetzungsversuche nur durch, wenn dabei die Anforderungen
+Berücksichtigung der FrSV85. Sie führt die für die Erteilung der Bewilligung allenfalls erforderlichen Freisetzungsversuche nur durch, wenn dabei die Anforderungen
 der FrSV erfüllt sind.
 4 Sie verfügt die Änderung oder den Widerruf von Bewilligungen:
 
@@ -2053,7 +2129,17 @@ Das Departement kann Ausführungsbestimmungen zur technischen Durchführung
 von Versuchen im Zusammenhang mit einem Zulassungsverfahren erlassen; es
 berücksichtigt dabei die entsprechenden Vorschriften und Normen internationaler
 Organisationen nach Anhang 7.
+85
+
+30
+
+SR 814.911
+
+Pflanzenschutzmittelverordnung
+
 Art. 60
+
+916.161
 
 Expertinnen und Experten
 
@@ -2067,11 +2153,6 @@ Einfuhr und Generaleinfuhrbewilligung
 
 Einfuhr von Pflanzenschutzmitteln bedarf einer Generaleinfuhrbewilligung
 (GEB). Diese wird von der Zulassungsstelle erteilt.
-29
-
-916.161
-
-Landwirtschaft
 
 2 Die GEB wird auf schriftliches Gesuch hin Personen erteilt, die ihren Wohn- oder
 
@@ -2084,23 +2165,42 @@ wiegenden Fällen, insbesondere bei missbräuchlicher Verwendung, widerrufen
 werden.
 4 Die anmeldepflichtige Person muss in der Zollanmeldung die Nummer der GEB
 
-der Importeurin angeben.76
+der Importeurin angeben.86
 5 Die Zulassungsstelle informiert die kantonalen Behörden über die in ihrem Gebiet
 
 ansässigen Inhaberinnen einer GEB.
-Art. 6277
+Art. 6287
 
 Befugnisse der Zollstellen
 
 Die Zollstellen kontrollieren auf Ersuchen der Zulassungsstelle, ob Pflanzenschutzmittel den Einfuhrbestimmungen dieser Verordnung entsprechen. Im Übrigen gilt
-Artikel 97 Absatz 3 ChemV78.
+Artikel 97 Absatz 3 ChemV88.
 Art. 63
 
 Gebühren
 
 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen nach
-dieser Verordnung richten sich nach der Verordnung vom 7. Dezember 199879 über
+dieser Verordnung richten sich nach der Verordnung vom 7. Dezember 199889 über
 Gebühren des Bundesamtes für Landwirtschaft.
+
+86
+87
+88
+89
+
+Fassung gemäss Anhang 4 Ziff. 54 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 54 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+SR 813.11
+[AS 1998 3088. AS 2000 2698 Art. 14 Ziff. 2]. Siehe heute die V vom 16. Juni 2006
+(SR 910.11).
+
+31
+
+916.161
+
+Landwirtschaft
 
 2. Abschnitt: Kantone
 Art. 64
@@ -2113,13 +2213,6 @@ die Kontrolle der vorschriftsgemässen Anwendung von Pflanzenschutzmitteln
 verantwortlich. Das Bundesamt nimmt diese Aufgaben subsidiär wahr.
 2 Die Kantone überprüfen insbesondere die Einhaltung:
 
-76
-77
-78
-79
-
-30
-
 a.
 
 der gestützt auf Artikel 16 und 33 getroffenen Verfügungen;
@@ -2128,19 +2221,7 @@ b.
 
 der Vorschriften über Verpackung, Kennzeichnung und Sicherheitsdatenblatt (Art. 39–44);
 
-Fassung gemäss Anhang 4 Ziff. 54 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 54 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-SR 813.11
-[AS 1998 3088. AS 2000 2698 Art. 14 Ziff. 2]. Siehe heute die V vom 16. Juni 2006
-(SR 910.11).
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-c.80 der Vorschriften über Sorgfaltspflicht (Art. 45), Aufbewahrung (Art. 46),
+c.90 der Vorschriften über Sorgfaltspflicht (Art. 45), Aufbewahrung (Art. 46),
 Abgabe (Art. 46a), über Diebstahl, Verlust und irrtümliches Inverkehrbringen (Art. 47), über Anwendungsbeschränkungen (Art. 49) und über Werbung (Art. 52).
 3 Sie stellen den Vollzug von Verwendungsverboten nach Artikel 48 sicher.
 
@@ -2165,32 +2246,29 @@ kann zu diesem Zweck den an diesen Gegenständen Berechtigten Weisungen erteilen
 
 Behörde kann sichergestellte Gegenstände und die betroffenen Pflanzenschutzmittel einziehen oder zum Export freigeben.
 
+90
+
+32
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 4. Abschnitt: Weitergabe von Daten und Dokumentation
 Art. 66
 
 Weitergabe von Daten
 
 Für die Weitergabe von Daten zu Pflanzenschutzmitteln gelten die Artikel 86–88
-ChemV81 sinngemäss.
+ChemV91 sinngemäss.
 Art. 67
 
 Dokumentation
 
 Die Zulassungsstelle führt die bereichsübergreifende Dokumentation für Pflanzenschutzmittel, insbesondere für:
-
-80
-81
-
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-SR 813.11
-
-31
-
-916.161
-
-Landwirtschaft
-
 a.
 
 sämtliche eingereichten Gesuchsunterlagen;
@@ -2218,42 +2296,13 @@ Art. 68
 
 Aufhebung bisherigen Rechts
 
-Die Pflanzenschutzmittel-Verordnung vom 23. Juni 199982 wird aufgehoben.
+Die Pflanzenschutzmittel-Verordnung vom 23. Juni 199992 wird aufgehoben.
 Art. 69
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 18. Oktober 200083 über Gebühren des Bundesamtes
-für Landwirtschaft84
-Anhang Ziffer 7
-…
-2. Freisetzungsverordnung vom 25. August 199985
-Art. 2 Abs. 4
-…
-Art. 13 Abs. 2 Bst. e
-…
-Art. 28 Abs. 1 Bst. e
-…
-
-82
-83
-84
-85
-
-32
-
-[AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421, 2004 627 4089.
-AS 2005 3035 Art. 68]
-[AS 2000 2698, 2001 1191 Art. 51 Ziff. 5, 2003 152 Ziff. II 5319. AS 2006 2689 Art. 6]
-AS 2005 4097
-[1999 2748, 2001 522 Anhang Ziff. 4 1191 Art 51 Ziff. 2 3294 Ziff. II 9, 2003 4793
-Ziff. I 2, 2004 4801 Art. 14, 2005 973 Ziff. II 2603 Art. 8 Ziff. 1 2695 Ziff. II 14 3035
-Art. 69 Ziff. 1, 2006 4705 Ziff. II 81. AS 2008 4377 Art. 60].
-
-Pflanzenschutzmittelverordnung
-
-916.161
+…93
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 70
@@ -2263,8 +2312,24 @@ Vor dem Inkrafttreten dieser Verordnung erteilte Bewilligungen
 Bewilligungen, die vor dem Inkrafttreten dieser Verordnung erteilt worden sind,
 bleiben gültig. Sie erlöschen jedoch spätestens am 31. Juli 2015, es sei denn, sie
 werden nach Artikel 24 erneuert. Für Bewilligungen, die vor dem 1. August 2005
+
+91
+92
+93
+
+SR 813.11
+[AS 1999 2045 2748 Anhang 5 Ziff. 4, 2003 4793 Ziff. I 6 5421, 2004 627 4089.
+AS 2005 3035 Art. 68]
+Die Änderungen können unter AS 2005 3035 konsultiert werden.
+
+33
+
+916.161
+
+Landwirtschaft
+
 erteilt worden sind und deren Geltungsdauer vor dem 1. August 2007 endet, verlängert sich die Geltungsdauer bis zum 31. Juli 2008.
-Art. 7186
+Art. 7194
 
 Nach bisherigem Recht verpackte und gekennzeichnete Pflanzenschutzmittel
 
@@ -2292,7 +2357,7 @@ verwendet werden: bis zum 31. Juli 2011.
 Art. 72
 
 Überprüfung der Verwendbarkeit von Pflanzenschutzmitteln
-in der Grundwasserschutzzone S287
+in der Grundwasserschutzzone S295
 
 1 Die Verwendbarkeit in der Grundwasserschutzzone S2 von Pflanzenschutzmitteln,
 
@@ -2307,23 +2372,7 @@ verlangt die Zulassungsstelle die notwendigen Unterlagen von der Bewilligungsinh
 Zulassungsstelle koordiniert die Beurteilung nach den Bestimmungen von
 Artikel 56. Ergibt die Prüfung der Unterlagen, dass eine Anwendungsbeschränkung
 nach Artikel 49 angezeigt ist oder sind keine oder ungenügende Unterlagen eingereicht worden, so verfügt die Zulassungsstelle die Auflage, dass das Pflanzenschutzmittel in der Zone S2 von Grundwasserschutzzonen nach Artikel 29 Absatz 2
-der GSchV88 nicht angewendet werden darf.
-
-86
-87
-88
-
-Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4851).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6291).
-SR 814.201
-
-33
-
-916.161
-
-Landwirtschaft
+der GSchV96 nicht angewendet werden darf.
 
 4 Wurden
 
@@ -2332,12 +2381,28 @@ nach Ablauf der zehnjährigen Frist nach Absatz 1 nicht eingereicht, so dürfen 
 Pflanzenschutzmittel in der Schutzzone S2 nicht mehr verwendet werden. Die
 Zulassungsstelle passt die Bewilligungen entsprechend an.
 
-2a. Abschnitt:89
+94
+95
+96
+
+34
+
+Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4851).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6291).
+SR 814.201
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+2a. Abschnitt:97
 Übergangsbestimmungen zur Änderung vom 28. Februar 2007
 Art. 72a
 1 Pflanzenschutzmittel, deren Einstufung oder Kennzeichnung aufgrund der Ände-
 
-rung vom 28. Februar 200790 der ChemV91 geändert werden müssen, dürfen, sofern
+rung vom 28. Februar 200798 der ChemV99 geändert werden müssen, dürfen, sofern
 sie nach bisherigem Recht eingestuft und gekennzeichnet worden sind:
 a.
 
@@ -2358,21 +2423,22 @@ nach Inkrafttreten dieser Änderung der Zulassungsstelle einzureichen.
 Art. 73
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-89
-90
-91
-
-34
+97
+98
+99
 
 Eingefügt durch Ziff. III der V vom 28. Feb. 2007, in Kraft seit 1. April 2007
 (AS 2007 821).
 AS 2007 821
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+35
 
 916.161
-Anhang 192
+
+Landwirtschaft
+
+Anhang 1100
 (Art. 6–11, 23, 26)
 
 Für die Verwendung in Pflanzenschutzmitteln
@@ -2389,14 +2455,14 @@ werden, werden in diesen Anhang aufgenommen.
 3 In der Kolonne «Erteilung der Bewilligung» der folgenden Tabelle wird das entsprechende Datum für diejenigen Wirkstoffe eingetragen, die in einem Pflanzenschutzmittel enthalten sind, dessen erstmalige Bewilligung oder Erneuerung der
 Bewilligung nach Inkrafttreten dieser Verordnung verfügt worden ist.
 
-92
+100
+
+36
 
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Nov. 2005 (AS 2005 5211), Ziff. II der V
 vom 8. Nov. 2006 (AS 2006 4851), Ziff. I der V des EVD vom 19. April 2007
 (AS 2007 1843), vom 10. Sept. 2007 (AS 2007 4541), vom 7. Mai 2008 (AS 2008 2155)
 und vom 10. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 2845).
-
-35
 
 86-87-3
 
@@ -2417,7 +2483,7 @@ S-methyl benzo[1,2,3]thiadiazol-7-carbothioate
 Abamectin
 Acetamiprid
 
-36
+37
 
 Aclonifen
 Aethylalkohol
@@ -2459,7 +2525,7 @@ ethylene glycol monobutyl ether
 
 18881-04-4
 
-[S-(1α,2α,5α)]-4,6,6-trimethylbicyclo[3.1.1]-hept3-en-2-ol
+[S-(1,2,5)]-4,6,6-trimethylbicyclo[3.1.1]-hept3-en-2-ol
 dodecan-1-ol
 tetradecan-1-ol
 1-methylcyclopropene
@@ -2475,7 +2541,7 @@ Kennnummer
 
 Teil A: Chemische Stoffe
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 204
 
@@ -2530,7 +2596,7 @@ Besondere Bedingungen
 
 916.161
 
-37
+38
 
 Azoxystrobin
 
@@ -2547,6 +2613,45 @@ Amidosulfuron
 33089-61-1
 84-65-1
 3337-71-1
+
+2437-95-8
+1344-28-1
+20859-73-8
+120923-37-7
+
+67375-30-8
+
+116-06-3
+
+CAS Nr.
+
+dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)-10- 11141-17-6
+(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8-[[(2E)-2methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
+methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4131860-33-8
+yloxy]phenyl}-3-methoxyacrylate
+
+2-methyl-2-(methylthio)propionaldehyde
+O-methylcarbamoyloxime
+A racemate comprising (S)--cyano-3-phenoxybenzyl
+(1R,3R)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate and (R)--cyano-3phenoxybenzyl (1S,3S)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+2,6,6-Trimethylbicyclo[3.1.1]hept-2-en
+Al2O3
+aluminium phosphide
+1-(4,6-dimethoxypyrimidin-2-yl)-3mesyl(methyl)sulfamoylurea
+N-methylbis(2,4-xylyliminomethyl)amine
+anthracene-9,10-dione
+methyl 4-aminophenylsulfonylcarbamate
+
+Aldicarb
+
+alpha-Cypermethrin
+
+IUPAC-Bezeichnung
+
+Gebräuchliche Bezeichnung,
+Kennnummer
+
+Landwirtschaft
 
 571
 
@@ -2565,48 +2670,9 @@ A)
 
 454
 
-67375-30-8
-
-2437-95-8
-1344-28-1
-20859-73-8
-120923-37-7
-
 215
 
 CIPAC Nr.
-
-116-06-3
-
-CAS Nr.
-
-dimethyl (2aR,3S,4S,4aR,5S,7aS,8S,10R,10aS,10bR)-10- 11141-17-6
-(acetyloxy)octahydro-3,5-dihydroxy-4-methyl-8-[[(2E)-2methyl-1-oxo-2-butenyl]oxy]-4[(1aR,2S,3aS,6aS,7S,7aS)-3a,6a,7,7a-tetrahydro-6ahydroxy-7a-methyl-2,7-methanofuro[2,3b]oxireno[e]oxepin-1a(2H)-yl]-1H,7H-naphtho[1,8bc:4,4a-c′]difuran-5,10a(8H)-dicarboxylate
-methyl (E)-2-{2[6-(2-cyanophenoxy)pyrimidin-4131860-33-8
-yloxy]phenyl}-3-methoxyacrylate
-
-2-methyl-2-(methylthio)propionaldehyde
-O-methylcarbamoyloxime
-A racemate comprising (S)-α-cyano-3-phenoxybenzyl
-(1R,3R)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate and (R)-α-cyano-3phenoxybenzyl (1S,3S)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-2,6,6-Trimethylbicyclo[3.1.1]hept-2-en
-Al2O3
-aluminium phosphide
-1-(4,6-dimethoxypyrimidin-2-yl)-3mesyl(methyl)sulfamoylurea
-N-methylbis(2,4-xylyliminomethyl)amine
-anthracene-9,10-dione
-methyl 4-aminophenylsulfonylcarbamate
-
-Aldicarb
-
-alpha-Cypermethrin
-
-IUPAC-Bezeichnung
-
-Gebräuchliche Bezeichnung,
-Kennnummer
-
-Pflanzenschutzmittelverordnung
 
 Fungizid
 
@@ -2630,7 +2696,7 @@ Besondere Bedingungen
 
 916.161
 
-38
+39
 
 Bifenazat
 Bifenox
@@ -2672,13 +2738,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
-
-744.204
-622
-–
-177406-68-7
-65-85-0
+Pflanzenschutzmittelverordnung
 
 149877-41-8
 42576-02-3
@@ -2690,13 +2750,21 @@ Landwirtschaft
 
 482
 
-744
+744.204
+622
+–
 
-413615-35-7
+177406-68-7
+65-85-0
 
 68359-37-5
 
+744
+
 366
+
+25057-89-0
+413615-35-7
 
 416
 766
@@ -2706,8 +2774,6 @@ Landwirtschaft
 662
 
 CIPAC Nr.
-
-25057-89-0
 
 71626-11-4
 98243-83-5
@@ -2742,7 +2808,7 @@ Besondere Bedingungen
 
 916.161
 
-39
+40
 
 Butralin
 Calciumcyanamid
@@ -2777,8 +2843,8 @@ isomers)
 188425-85-6
 3-[3-(4’-bromobiphenyl-4-yl)-1,2,3,4-tetrahydro-156073-10-0
 naphthyl]-4-hydroxycoumarin
-3-[3-(4’-bromobiphenyl-4-yl)-3-hydroxy-128772-56-7
-phenylpropyl]-4-hydroxycoumarin
+28772-56-7
+3-[3-(4’-bromobiphenyl-4-yl)-3-hydroxy-1phenylpropyl]-4-hydroxycoumarin
 3,5-dibromo-4-hydroxybenzonitrile
 1689-84-5
 Variante: bromoxynil butyrate
@@ -2808,7 +2874,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 505
 
@@ -2820,21 +2886,6 @@ Pflanzenschutzmittelverordnung
 –
 
 681
-
-87
-87.403
-87.407
-87.019
-261
-
-371
-
-673
-370
-
-386
-
-CIPAC Nr.
 
 Rodentizid
 
@@ -2853,6 +2904,13 @@ Herbizid
 
 Rodentizid
 
+371
+87
+87.403
+87.407
+87.019
+261
+
 Fungizid
 Rodentizid
 
@@ -2860,6 +2918,13 @@ Fungizid
 
 Wirkungsart/
 Besondere Bedingungen
+
+673
+370
+
+386
+
+CIPAC Nr.
 
 916.161
 
@@ -2875,7 +2940,7 @@ tetrachloroisophthalonitrile
 3-(3-chloro-p-tolyl)-1,1-dimethylurea
 Isopropyl 3-chlorocarbanilate
 
-40
+41
 
 3691-35-8
 120-32-1
@@ -2955,7 +3020,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Rodentizid
 Desinfektionsmittel
@@ -2986,7 +3051,7 @@ Besondere Bedingungen
 
 916.161
 
-41
+42
 
 Cycloxydim
 
@@ -3049,7 +3114,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 510
 
@@ -3104,24 +3169,33 @@ Besondere Bedingungen
 
 916.161
 
-121552-61-2
-66215-27-8
-1596-84-5
-533-74-4
+(Z)-N-[α-(cyclopropylmethoxyimino)-2,3-difluoro-6(trifluoromethyl)benzyl]-2-phenylacetamide
+(RS)--cyano-4-fluoro-3-phenoxybenzyl
+(1RS,3RS;1RS,3SR)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+tricyclohexyltin hydroxide
+1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
+(RS)--cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
+(RS)--yano-3-phenoxybenzyl (1RS)-cis,trans
+(> 80 %: < 20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
+(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
+4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
+N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
 
-N-dimethylaminosuccinamic acid
-3,5-dimethyl-1,3,5-thiadiazinane-2-thione
+Cyflufenamid
 
 d-2-Methyl-5-isopropenyl-2-cyclohexene-1-on
 methyl ester of decadiene-carboxylic acid
 
-Daminozide
-Dazomet (DMTT)
-
 d-Carvon
 Decadiencarbonsäuremethylester
 
-42
+43
+
+N-dimethylaminosuccinamic acid
+3,5-dimethyl-1,3,5-thiadiazinane-2-thione
+
+Daminozide
+Dazomet (DMTT)
 
 Cyprodinil
 Cyromazin
@@ -3136,42 +3210,20 @@ Cypermethrin
 
 Cyfluthrin
 
-2244-16-8
-
-94361-06-5
-
-52315-07-8
-
-13121-70-5
-57966-95-7
-52315-07-8
-
-68359-37-5
-
-180409-60-3
-
-(Z)-N-[α-(cyclopropylmethoxyimino)-2,3-difluoro-6(trifluoromethyl)benzyl]-2-phenylacetamide
-(RS)-α-cyano-4-fluoro-3-phenoxybenzyl
-(1RS,3RS;1RS,3SR)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-tricyclohexyltin hydroxide
-1-(2-cyano-2-methoxyiminoacetyl)-3-ethylurea
-(RS)-α-cyano-3-phenoxybenzyl (1RS,3RS;1RS,3SR)3-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate
-(RS)-α-yano-3-phenoxybenzyl (1RS)-cis,trans
-(> 80 %: < 20 %)-3-(2,2-dichlorovinyl)-2,2dimethylcyclopropanecarboxylate
-(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol
-4-cyclopropyl-6-methyl-N-phenylpyrimidin-2-amine
-N-cyclopropyl-1,3,5-triazine-2,4,6-triamine
-
-Cyflufenamid
-
-CAS Nr.
-
 IUPAC-Bezeichnung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
+
+2244-16-8
+
+1596-84-5
+533-74-4
+
+121552-61-2
+66215-27-8
 
 602
 –
@@ -3186,6 +3238,9 @@ Landwirtschaft
 
 –
 
+52315-07-8
+94361-06-5
+
 289
 419
 332
@@ -3195,6 +3250,16 @@ Landwirtschaft
 759
 
 CIPAC Nr.
+
+13121-70-5
+57966-95-7
+52315-07-8
+
+68359-37-5
+
+180409-60-3
+
+CAS Nr.
 
 Fungizid
 Insektizid, Phytoregulator
@@ -3221,7 +3286,7 @@ Besondere Bedingungen
 
 916.161
 
-43
+44
 
 Dimethyl decylammoniumchlorid
 
@@ -3245,7 +3310,7 @@ Difenoconazole
 Desmedipham
 Diazinon
 
-(S)-α-cyano-3-phenoxybenzyl (1R,3R)-3-(2,252918-63-5
+(S)--cyano-3-phenoxybenzyl (1R,3R)-3-(2,252918-63-5
 dibromovinyl)-2,2-dimethylcyclopropanecarboxylate
 ethyl 3-phenylcarbamoyloxyphenylcarbamate
 13684-56-5
@@ -3266,7 +3331,7 @@ cis,trans-3-chloro-4-[4-methyl-2-(1H-1,2,4-triazol-1119446-68-3
 ylmethyl)-1,3-dioxolan-2-yl]phenyl 4-chlorophenyl ether
 1-(4-chlorophenyl)-3-(2,6-difluorobenzoyl)urea
 35367-38-5
-2’,4’-difluoro-2-(α,α,α-trifluoro-m83164-33-4
+2’,4’-difluoro-2-(,,-trifluoro-m83164-33-4
 tolyloxy)nicotinanilide
 2-chloro-N-(2-methoxyethyl)aceto-2’,6’-xylidide
 50563-36-5
@@ -3286,7 +3351,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 –
 
@@ -3343,7 +3408,7 @@ Besondere Bedingungen
 
 916.161
 
-44
+45
 
 Etofenprox
 
@@ -3413,7 +3478,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 471
 
@@ -3470,7 +3535,7 @@ Besondere Bedingungen
 
 Fettsäuren (Natriumoleat)
 
-45
+46
 
 143-19-1
 
@@ -3505,8 +3570,8 @@ Famoxadone
 5-one
 4-tert-butylphenethyl quinazolin-4-yl ether
 120928-09-8
-4-(4-chlorophenyl)-2-phenyl-2-(1H-1,2,4-triazol-1114369-43-6
-ylmethyl)butyronitrile
+114369-43-6
+4-(4-chlorophenyl)-2-phenyl-2-(1H-1,2,4-triazol-1ylmethyl)butyronitrile
 bis[tris(2-methyl-2-phenylpropyl)tin] oxide
 13356-08-6
 1-Methyl-cyclohexanecarboxyloic acid 2,3-dichloro126833-17-8
@@ -3518,7 +3583,7 @@ ethyl 2-(4-phenoxyphenoxy)ethylcarbamate
 (RS)-1-[3-(4-tert-butylphenyl)-2-methylpropyl]piperidine 67306-00-7
 (±)-cis-4-[3-(4-tert-butylphenyl)-2-methylpropyl]67564-91-4
 2,6-dimethylmorpholine
-tert-butyl (E)-α-(1,3-dimethyl-5-phenoxypyrazol111812-58-9
+tert-butyl (E)--(1,3-dimethyl-5-phenoxypyrazol111812-58-9
 4-ylmethyleneamino-oxy)-p-toluate
 fatty acids
 
@@ -3531,7 +3596,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 –
 
@@ -3594,9 +3659,9 @@ IUPAC-Bezeichnung
 
 CAS Nr.
 
-46
+47
 
-(±)-5-amino-1-(2,6-dichloro-α,α,α-trifluoro-p-tolyl)120068-37-3
+(±)-5-amino-1-(2,6-dichloro-,,-trifluoro-p-tolyl)120068-37-3
 4-trifluoromethylsulfinylpyrazole-3-carbonitrile
 Flazasulfuron
 1-(4,6-dimethoxypyrimidin-2-yl)-3-(3-trifluoromethyl-2- 104040-78-0
@@ -3611,7 +3676,7 @@ Fluazifop-P-butyl
 butyl-(R)-2-[4-(5-trifluormethyl-279241-46-6
 pyridyloxy)phenoxy]propionat
 Fluazinam
-3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-α,α,α- 79622-59-6
+3-chloro-N-(3-chloro-5-trifluoromethyl-2-pyridyl)-,,- 79622-59-6
 trifluoro-2,6-dinitro-p-toluidine
 Fludioxonil
 4-(2,2-difluoro-1,3-benzodioxol-4-yl)pyrrole-3131341-86-1
@@ -3637,7 +3702,7 @@ Fipronil
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Insektizid
 Herbizid
@@ -3654,7 +3719,7 @@ Fungizid
 
 595
 763
-616
+
 467.205
 521
 522
@@ -3673,7 +3738,7 @@ CIPAC Nr.
 
 916.161
 
-47
+48
 
 Glufosinate
 Glutaraldehyd
@@ -3718,7 +3783,7 @@ methyl-6-methylene-2-oxoperhydro-4a,7-methano9b,3-propeno[1,2-b]furan-4-carboxyl
 N-(phosphonomethyl)glycine
 1071-83-6
 
-(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-1(α,α,α-trifluoro-m-tolyl)-2-pyrrolidone
+(3RS,4RS;3RS,4SR)-3-cloro-4-chloromethyl-1(-trifluoro-m-tolyl)-2-pyrrolidone
 4-amino-3,5-dichloro-6-fluoro-2-pyridyloxyacetic acid
 Variante: fluroxypyr-meptyl
 bis(4-fluorophenyl) (methyl) (1H-1,2,4-triazol1-ylmethyl)silane
@@ -3738,7 +3803,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 437
 –
@@ -3790,7 +3855,7 @@ Besondere Bedingungen
 
 916.161
 
-48
+49
 
 Iodosulfuron
 
@@ -3808,8 +3873,8 @@ Hexythiazox
 
 N-(Phosphonomethyl)-glycin-trimethylsulfoniumsalz
 81591-81-3
-108173-90-6
 Mixture of reaction products from polyamines
+108173-90-6
 (mainly oc-tamethylenediamine, iminodi(octamethylene)diamine and oc-tamethylenebis(iminooctamethylene)diamine)
 and carbamonitrile
 (R)-Methyl-2-[4-(3-chloro-5-(trifluoro-methyl)72619-32-0
@@ -3819,7 +3884,7 @@ and carbamonitrile
 –
 5-methylisoxazol-3-ol
 10004-44-1
-(±)-1-(β-allyloxy-2,4-dichlorophenylethyl)imidazole
+(±)-1-(-allyloxy-2,4-dichlorophenylethyl)imidazole
 35554-44-0
 (RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin114311-32-9
 2-yl)-5-methoxymethylnicotinic acid
@@ -3840,33 +3905,32 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
+
+634
+
+612
+
+582
+
+Herbizid
+
+Insektizid
+
+Insektizid
 
 Wildabhaltemittel
 Saatbeizmittel
 Fungizid
 Herbizid
 
+Akarizid
+
+439
 –
 528
 335
 619
-
-634
-
-612
-
-Herbizid
-
-Insektizid
-
-Insektizid
-
-Akarizid
-
-439
-
-582
 
 Herbizid
 
@@ -3885,7 +3949,7 @@ CIPAC Nr.
 
 916.161
 
-49
+50
 
 Japan Myths Oil
 Kaliseife
@@ -3945,7 +4009,7 @@ Variante: ioxynil-sodium
 (S)-2-methyl-6-methyleneocta-2,7-dien-4-ol
 3-(4-isopropylphenyl)-1,1-dimethylurea
 Ethyl 5,5-diphenyl-2-isoxazoline-3-carboxylate
-5-cyclopropyl-1,2-oxazol-4-yl α,α,α-trifluoro2-mesyl-p-tolyl ketone
+5-cyclopropyl-1,2-oxazol-4-yl ,,-trifluoro2-mesyl-p-tolyl ketone
 
 Ioxynil
 
@@ -3956,7 +4020,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 –
 –
@@ -4011,7 +4075,7 @@ Besondere Bedingungen
 
 916.161
 
-50
+51
 
 Lecithin
 
@@ -4019,7 +4083,7 @@ Laminarin
 
 Lambda-Cyhalothrin
 
-L-α-Phosphatidyl choline
+L--Phosphatidyl choline
 
 methyl (E)-2-methoxyimino-[2-(otolyloxymethyl)phenyl]acetate
 copper
@@ -4036,7 +4100,7 @@ trihydroxide
 Variante (als Sulfat): copper(II) tetraoxosulfate
 Variante (Tetrakupferhexahydroxidsulfat):
 cupric sulfate-tricupric hydroxide
-(S)-α-cyano-3-phenoxybenzyl (Z)-(1R,3R)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate and (R)-α-cyano-3phenoxybenzyl (Z)-(1S,3S)-3-(2-chloro-3,3,3trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
+(S)--cyano-3-phenoxybenzyl (Z)-(1R,3R)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate and (R)--cyano-3phenoxybenzyl (Z)-(1S,3S)-3-(2-chloro-3,3,3trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 (1-3)-13-D-glucan
 
 Kresoxim-methyl
@@ -4048,7 +4112,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Fungizid
 Fungizid
@@ -4137,7 +4201,7 @@ Lenacil
 
 CAS Nr.
 
-51
+52
 
 Maleïnsäurehydrazin-cholinat 1,2-Dihydro-3,6-pyridazindion-cholinate
 Mancozeb
@@ -4162,9 +4226,9 @@ Mecoprop-P
 Mefenpyr-Diethyl
 diethyl (RS)-1-(2,4-dichlororphenyl)-5-methyl-2135590-91-9
 pyrazoline-3,5-dicarboxylate
-Mepanipyrim
 N-(4-methyl-6-prop-1-ynylpyrimidin-2-yl)aniline
 110235-47-7
+Mepanipyrim
 Mepiquat
 1,1-dimethylpiperidinium
 15302-91-7
@@ -4185,7 +4249,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Fungizid
 Phytoregulator
@@ -4241,7 +4305,7 @@ CIPAC Nr.
 
 916.161
 
-52
+53
 
 Metsulfuron-methyl
 
@@ -4307,7 +4371,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 441.201
 
@@ -4364,7 +4428,7 @@ Besondere Bedingungen
 
 916.161
 
-53
+54
 
 Novaluron
 
@@ -4416,8 +4480,8 @@ Mineralöl / Petroleum oils
 
 51596-10-2
 mixture of 70% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-6′-ethyl-21,24- (milbemycin A3)
-dihydroxy-5′,11,13,22-tetramethyl-(3,7,19+ 51596-11-3
-trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
++ 51596-11-3
+dihydroxy-5′,11,13,22-tetramethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa(milbemycin A4)
 10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 and 30% (10E,14E,16E)(1R,4S,5′S,6R,6′R,8R,13R,20R,21R,24S)-21,24dihydroxy-5′,6′,11,13,22-pentamethyl-(3,7,19trioxatetracyclo[15.6.1.14,8.020,24]pentacosa10,14,16,22-tetraene)-6-spiro-2′-(tetrahydropyran)-2-one
 
@@ -4430,7 +4494,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Insektizid
 
@@ -4453,7 +4517,7 @@ Besondere Bedingungen
 
 916.161
 
-54
+55
 
 Phenmedipham
 
@@ -4487,7 +4551,7 @@ CAS Nr.
 
 Nonanoic acid
 112-05-0
-1-(2,4-dichloro-β-propylphenethyl)-1H-1,2,4-triazole
+1-(2,4-dichloro--propylphenethyl)-1H-1,2,4-triazole
 66246-88-6
 1-(4-chlorobenzyl)-1-cyclopentyl-3-phenylurea
 66063-05-6
@@ -4509,7 +4573,7 @@ oxetan-3-yl 2-[(4,6-dimethylpyridin-2-yl)144651-06-9
 carbamoylsulfamoyl]-benzoate
 8-Hydrochinolinsulfat
 148-24-3
-2-chloro-α,-α,-α-trifluoro-p-tolyl 3-ethoxy-4-nitrophenyl 42874-03-3
+2-chloro-,-,--trifluoro-p-tolyl 3-ethoxy-4-nitrophenyl 42874-03-3
 ether
 (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl-2-(1H-1,2,4- 76738-62-0
 triazol-1-yl) pentan-3-ol
@@ -4520,7 +4584,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 77
 
@@ -4577,7 +4641,7 @@ Besondere Bedingungen
 
 916.161
 
-55
+56
 
 Propaquizafop
 
@@ -4610,8 +4674,8 @@ methyl (E)-3-methoxy-2-[2-(6-trifluoromethyl-2117428-22-5
 pyridyloxymethyl)phenyl]acrylate
 di-1-p-menthene
 31393-98-3
-8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo243973-20-8
-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
+243973-20-8
+8-(2,6-diethyl-p-tolyl)-1,2,4,5-tetrahydro-7-oxo7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2dimethylpropionate
 2-(2-butoxyethoxy)ethyl 6-propypiperonyl ether
 51-03-6
 23103-98-2
@@ -4621,16 +4685,16 @@ O,O-dimethyl O-2-diethylamino-6-methylpyrimidin29232-93-7
 4-yl phosphorothioate
 N-propyl-N-[2-(2,4,6-trichlorophenoxy)ethyl]imidazole- 67747-09-5
 1-carboxamide
-calcium 3-oxido-5-oxo-4-propionylcyclohex-3127277-53-6
-enecarboxylate
+127277-53-6
+calcium 3-oxido-5-oxo-4-propionylcyclohex-3enecarboxylate
 2-chloro-N-isopropylacetanilide
 1918-16-7
 propyl 3-(dimethylamino)propylcarbamate
 24579-73-5
 Variante: propamocarb hydrochloride
 25606-41-1
-111479-05-1
-2-isopropylideneamino-oxyethyl (R)-2-[4-(6chloroquinoxalin-2-yloxy)phenoxy]propionate
+2-isopropylideneamino-oxyethyl (R)-2-[4-(6111479-05-1
+chloroquinoxalin-2-yloxy)phenoxy]propionate
 
 Phosalon
 
@@ -4641,7 +4705,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 176
 399
@@ -4696,7 +4760,7 @@ Besondere Bedingungen
 
 916.161
 
-56
+57
 
 Pyridate
 
@@ -4759,7 +4823,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 447
 
@@ -4814,7 +4878,7 @@ Besondere Bedingungen
 
 916.161
 
-57
+58
 
 Spinosad
 Spirodiclofen
@@ -4881,7 +4945,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 636
 737
@@ -4936,7 +5000,7 @@ Besondere Bedingungen
 
 916.161
 
-58
+59
 
 Terbacil
 Terbufos
@@ -4994,7 +5058,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 272
 459
@@ -5003,6 +5067,24 @@ Landwirtschaft
 608
 
 790
+
+450
+
+725
+
+724
+
+494
+
+601
+
+723
+
+–
+
+572
+
+CIPAC Nr.
 
 Herbizid
 Insektizid, Nematizid
@@ -5015,9 +5097,6 @@ Herbizid
 Insektizid
 
 Akarizid
-
-725
-450
 
 Insektizid
 
@@ -5034,23 +5113,9 @@ Fungizid
 Wirkungsart/
 Besondere Bedingungen
 
-724
-
-494
-
-601
-
-723
-
-–
-
-572
-
-CIPAC Nr.
-
 916.161
 
-59
+60
 
 Triazamat
 
@@ -5114,46 +5179,20 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 728
 
 480
 
-Insektizid
-
-Herbizid
-
-Fungizid
-
-544
 398
 
-Herbizid
+544
 
 24
 –
 –
 275
-
-Insektizid
-
-Herbizid
-
-Insektizid
-
-Fungizid
-Insektizid
-
-Wirkungsart/
-Besondere Bedingungen
-
-Fungizid,
-Wundverschlussmittel
-Fungizid
-Wildabhaltemittel
-Fungizid
-Fungizid
 
 262
 
@@ -5168,9 +5207,36 @@ Fungizid
 
 CIPAC Nr.
 
+Insektizid
+
+Herbizid
+
+Fungizid
+
+Herbizid
+
+Fungizid,
+Wundverschlussmittel
+Fungizid
+Wildabhaltemittel
+Fungizid
+Fungizid
+
+Insektizid
+
+Herbizid
+
+Insektizid
+
+Fungizid
+Insektizid
+
+Wirkungsart/
+Besondere Bedingungen
+
 916.161
 
-60
+61
 
 Verbissmittel
 (Grundkörper)
@@ -5208,8 +5274,8 @@ methyl ester of 2-[4-methoxy-6-methyl-1,3,5-triazin101200-48-0
 phenyl)-ethylideneaminooxymethyl]-phenyl}-acetic acid
 methyl ester
 68694-11-1
-(E)-4-chloro-α,α,α-trifluoro-N-(1-imidazol-1-yl-2propoxyethylidene)-o-toluidine
-α,α,α,-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine
+(E)-4-chloro-,,-trifluoro-N-(1-imidazol-1-yl-2propoxyethylidene)-o-toluidine
+,,,-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine
 1582-09-8
 Methyl 2-[4-dimethylamino-6-(2,2,2-trifluoroethoxy)126535-15-7
 1,3,5-triazin-2-ylcarbamoylsulfamoyl]-m-toluic acid
@@ -5230,7 +5296,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 280
 
@@ -5284,7 +5350,7 @@ CIPAC Nr.
 
 916.161
 
-61
+62
 
 Ziram
 Zoxamid
@@ -5303,7 +5369,7 @@ zeta-Cypermethrin
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 CAS Nr.
 
@@ -5316,8 +5382,8 @@ CAS Nr.
 16725-53-4
 (Z)-tetradec-11-en-1-yl acetate
 20711-10-8
-(S)-α-cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-352315-07-8
-(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55
+52315-07-8
+(S)--cyano-3-phenoxybenzyl(1RS,3RS;1RS,3SR)-3(2,2-dichlorovinyl)-2,2-dimethylcyclopropanecarboxylate (S);(1RS,3RS)/(S);(1RS,3SR) 45–55
 to 55–45 resp.
 zinc bis(dimethyldithiocarbamate)
 137-30-4
@@ -5403,7 +5469,7 @@ Streptomyces griseoviridis
 Verticillium lecanii
 Xenorhabdus bovienii
 
-62
+63
 
 Beschreibung
 
@@ -5412,7 +5478,7 @@ Kennnummer
 
 Teil B: Mikroorganismen
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Pilz
 Viren
@@ -5501,7 +5567,7 @@ Räuberische Gallmücke
 Entomoparasitische Nematoden
 Entomoparasitische Nematoden
 
-63
+64
 
 Insekten
 Milben
@@ -5540,7 +5606,7 @@ Kennnummer
 
 Teil C: Makroorganismen
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Insektizid
 Insektizid
@@ -5613,14 +5679,14 @@ Trichogramma cacoeciae
 Trichogramma evanescens
 Typhlodromips swirskii
 
-64
+65
 
 Beschreibung
 
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Nematoden
 Milben
@@ -5673,15 +5739,16 @@ Besondere Bedingungen
 
 916.161
 
-Pflanzenschutzmittelverordnung
-
 916.161
-Anhang 293
+
+Landwirtschaft
+
+Anhang 2101
 (Art. 10, 11, 26, 37)
 
 Anforderungen an die Unterlagen zum Gesuch um Aufnahme
 eines Wirkstoffes in Anhang 1
-Teil A: Chemische Stoffe94
+Teil A: Chemische Stoffe102
 Einleitung
 2A-1
 2A-1.1
@@ -5725,18 +5792,17 @@ Quantenausbeute und Identität der (des) Abbauprodukte(s), Dissoziationskonstant
 2A-2.10 Stabilität in Luft, photochemischer Abbau, Identität des oder der Abbauprodukte(s)
 2A-2.11 Entzündbarkeit einschliesslich Selbstentzündlichkeit
 2A-2.12 Flammpunkt
-93
-94
+101
 
 Bereinigt gemäss Anhang 5 Ziff. 11 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (SR 814.911).
-Stoffe im Sinne der Definition nach Artikel 3 Absatz 2 Buchstabe a.
+in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+102 Stoffe im Sinne der Definition nach Artikel 3 Absatz 2 Buchstabe a.
 
-65
+66
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2A-2.13 Explosionsfähigkeit
 2A-2.14 Oberflächenspannung
@@ -5799,7 +5865,6 @@ Metabolismus bei Säugetieren
 2A-6.4
 2A-6.5
 2A-6.6
-66
 
 Rückstände in oder auf behandelten Erzeugnissen, Lebensmitteln und
 Futtermitteln
@@ -5810,10 +5875,11 @@ Fütterungsversuche an landwirtschaftlichen Nutztieren
 Auswirkungen der industriellen Verarbeitung und/oder der Zubereitung
 im Haushalt
 Rückstände in Nachbaukulturen
-
-Pflanzenschutzmittelverordnung
+67
 
 916.161
+
+Landwirtschaft
 
 2A-6.7
 
@@ -5873,7 +5939,9 @@ Pflanzenschutzmittel
 Einleitung
 1 Für die verlangten Informationen gilt Folgendes:
 
-95
+103
+
+68
 
 a.
 
@@ -5884,19 +5952,17 @@ Versuche mit Angabe ihrer Ergebnisse.
 b.
 
 Sie sind gemäss international anerkannter Prüfrichtlinien und Methoden
-(z.B. OECD, EU (Richtlinie 67/548/EWG des Rates vom 27. Juni 196795 zur
-Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung,
+(z.B. OECD, EU (Richtlinie 67/548/EWG des Rates vom 27. Juni 1967103
+zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstu-
 
 Abl. Nr. B 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 01/59/EG
 (Abl. Nr. L 225 vom 21.8.2001, S. 1). Der Text dieser Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel, 3003 Bern, erhältlich.
 
-67
+Pflanzenschutzmittelverordnung
 
 916.161
 
-Landwirtschaft
-
-Verpackung und Kennzeichnung gefährlicher Stoffe, EPPO, CIPAC,
+fung, Verpackung und Kennzeichnung gefährlicher Stoffe, EPPO, CIPAC,
 SETAC) in der jeweils neuesten Fassung gewonnen worden.
 c.
 
@@ -5925,13 +5991,13 @@ Sicht entbehrlich oder technisch unmöglich ist.
 
 f.
 
-Die Informationen sind gegebenenfalls gemäss den Bestimmungen des Tierschutzgesetzes vom 9. März 197896 (TSchG) gewonnen worden.
+Die Informationen sind gegebenenfalls gemäss den Bestimmungen des Tierschutzgesetzes vom 9. März 1978104 (TSchG) gewonnen worden.
 
 2 Versuche
 
 und Analysen, die der Gewinnung von Daten über Eigenschaften
 und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder
-die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der Verordnung über die Gute Laborpraxis vom 18. Mai 200597 (GLPV) festgelegt sind.
+die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der Verordnung über die Gute Laborpraxis vom 18. Mai 2005105 (GLPV) festgelegt sind.
 
 2A-1
 
@@ -5941,22 +6007,20 @@ Die vorgelegten Informationen müssen ausreichen, um jeden Wirkstoff genau ident
 anderes bestimmt ist, sind diese Informationen und Daten für alle Wirkstoffe
 anzugeben.
 
-96
-
-97
-
-68
+104
 
 [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
 2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
 16. Dez. 2005 (SR 455).
-SR 813.112.1
+105 SR 813.112.1
 
-Pflanzenschutzmittelverordnung
+69
+
+916.161
 
 2A-1.1
 
-916.161
+Landwirtschaft
 
 Gesuchstellerin
 
@@ -6001,20 +6065,19 @@ zu nennen. Für jede in den Unterlagen verwendete Codenummer ist anzugeben, auf
 welches Pflanzenschutzmittel sie sich bezieht, in welchem Zeitraum sie verwendet
 wurde und in welchen anderen Ländern sie verwendet wurde oder wird.
 
+70
+
+Pflanzenschutzmittelverordnung
+
 2A-1.6
+
+916.161
 
 CAS-, EWG- und CIPAC-Nummern (falls vorhanden)
 
 Sofern vorhanden, sind Nummern nach den Chemical Abstract Services (CAS), dem
 Verzeichnis der Europäischen Gemeinschaften über die auf dem Markt vorhandenen
 Stoffe (EINECS) oder der European List of Notified Chemical Substances
-
-69
-
-916.161
-
-Landwirtschaft
-
 (ELINCS) und dem Collaborative International Pesticides Analytical Council
 (CIPAC) zu nennen.
 
@@ -6062,16 +6125,15 @@ Strukturformeln sowie ihrem Gehalt in g/kg
 
 reoisomerenverhältnis ist, sofern relevant, anzugeben. Ausserdem muss die Höchstkonzentration jedes weiteren Bestandteils, ausser Zusätzen, einschliesslich Nebenprodukten und Verunreinigungen in g/kg angegeben werden. Bei Zusätzen muss der
 Gehalt in g/kg ausgewiesen werden.
-2 Für jeden Bestandteil, der mehr als 1 g/kg ausmacht, müssen, sofern relevant,
-
-folgende Informationen vorgelegt werden:
-
-70
-
-Pflanzenschutzmittelverordnung
+71
 
 916.161
 
+Landwirtschaft
+
+2 Für jeden Bestandteil, der mehr als 1 g/kg ausmacht, müssen, sofern relevant,
+
+folgende Informationen vorgelegt werden:
 a.
 
 chemische Bezeichnung gemäss IUPAC- und CA-Nomenklatur;
@@ -6119,6 +6181,9 @@ sofern relevant, die Informationen gemäss Absatz 2 vorgelegt werden.
 
 Produktionsprozess resultierenden Verunreinigungen, ist die Funktion des Zusatzes
 anzugeben:
+
+72
+
 a.
 
 Schaumverminderer;
@@ -6147,13 +6212,11 @@ g.
 
 sonstige (genau angeben).
 
-71
-
-916.161
+Pflanzenschutzmittelverordnung
 
 2A-1.11
 
-Landwirtschaft
+916.161
 
 Analytisches Profil von Chargen
 
@@ -6213,17 +6276,16 @@ möglichst geringe Exposition für Mensch, Tier und Umwelt mit sich bringen.
 3 Es ist anzugeben, inwieweit die Wirkstoffe, die in Anhang 1 eingetragen werden
 
 sollen, mit den entsprechenden FAO-Spezifikationen übereinstimmen. Abweichungen von den FAO-Spezifikationen müssen genau beschrieben und begründet werden.
-
-72
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 4 In
 
 einigen besonderen Fällen müssen Tests mit gereinigtem Wirkstoff einer
 bestimmten Spezifikation durchgeführt werden. Dabei sind die Prinzipien des (der)
+73
+
+916.161
+
+Landwirtschaft
+
 Reinigungsverfahren aufzuführen. Das Testmaterial muss so rein sein, wie unter
 Anwendung der geeignetsten Verfahren möglich; der Reinheitsgrad ist anzugeben.
 Beträgt er weniger als 980 g/kg, so ist dies ausführlich zu begründen. Die Begründung muss darlegen, dass alle technisch durchführbaren und angemessenen Möglichkeiten zur Herstellung eines reinen Wirkstoffs ausgeschöpft wurden.
@@ -6269,22 +6331,21 @@ Der Dampfdruck des gereinigten Wirkstoffs ist gemäss einer anerkannten Methode
 anzugeben. Ist der Dampfdruck niedriger als 10–5 Pa, kann der Dampfdruck bei 20
 oder 25 °C aus einer Dampfdruckkurve berechnet und angegeben werden.
 
-73
-
-916.161
-
 2A-2.3.2
-
-Landwirtschaft
 
 Flüchtigkeit
 
 Ist der Wirkstoff flüssig oder fest, so muss dessen Flüchtigkeit (Henry-Konstante)
 aus Wasser bestimmt oder aus der Wasserlöslichkeit und dem Dampfdruck des
-gereinigten Wirkstoffs berechnet und in Pa × m3 × mol–1 angegeben werden.
+gereinigten Wirkstoffs berechnet und in Pa  m3  mol–1 angegeben werden.
+74
+
+Pflanzenschutzmittelverordnung
 
 2A-2.4
 2A-2.4.1
+
+916.161
 
 Aussehen (physikalischer Zustand, gegebenenfalls Farbe
 und Geruch)
@@ -6321,13 +6382,7 @@ Spektren der Verunreinigungen
 
 Die Spektren von UV/vis, IR, NMR und MS aller Verunreinigungen von toxikologischer, ökotoxikologischer oder ökologischer Relevanz müssen bestimmt und angegeben werden, sofern sie für die Identifizierung erforderlich sind.
 
-74
-
-Pflanzenschutzmittelverordnung
-
 2A-2.6
-
-916.161
 
 Löslichkeit in Wasser einschliesslich Einfluss
 des pH-Werts (4–10) auf die Löslichkeit
@@ -6338,6 +6393,12 @@ neutralen Bereich durchzuführen (d.h. in destilliertem Wasser im Gleichgewicht 
 atmosphärischem Kohlendioxid). Wenn der Wirkstoff dissoziert, ist die Bestimmung
 auch in saurem (pH 4–6) und alkalischem (pH 8–10) Milieu durchzuführen und
 anzugeben. Ist die Stabilität des Wirkstoffs in wässrigen Medien derart, dass die
+75
+
+916.161
+
+Landwirtschaft
+
 Wasserlöslichkeit nicht bestimmt werden kann, so muss dies anhand der Testdaten
 begründet werden.
 
@@ -6375,7 +6436,7 @@ Ester: vorzugsweise Ethylacetat.
 2 Wenn
 
 eins oder mehrere dieser organischen Lösemittel für einen bestimmten
-Wirkstoff ungeeignet sind (z.B. mit dem Testmaterial reagieren), können statt dessen
+Wirkstoff ungeeignet sind (z.B. mit dem Testmaterial reagieren), können stattdessen
 andere Lösemittel verwendet werden. In diesem Fall ist die Wahl anhand deren
 Struktur und Polarität zu begründen.
 
@@ -6388,15 +6449,9 @@ Der Verteilungskoeffizient n-Oktanol/Wasser des gereinigten Wirkstoffs muss
 bestimmt und angegeben werden. Der Einfluss des pH-Werts (4–10) muss untersucht werden, wenn der Stoff auf Grund seines pKa-Werts (< 12 bei Säuren
 und > 2 bei Basen) als sauer oder alkalisch einzustufen ist.
 
-75
-
-916.161
-
 2A-2.9
 
 2A-2.9.1
-
-Landwirtschaft
 
 Stabilität in Wasser, Hydrolysegeschwindigkeit,
 photochemischer Abbau, Quantenausbeute und Identität
@@ -6412,19 +6467,25 @@ Stoffen mit geringer Hydrolysegeschwindigkeit kann die Bestimmung bei 50 °C
 oder einer anderen geeigneten Temperatur erfolgen.
 2 Zeigt sich bei 50 °C ein Abbau, so ist die Abbaugeschwindigkeit bei einer weiteren
 
-Temperatur zu bestimmen; ausserdem muss ein Arrhenius-Diagramm erstellt werden, um die Hydrolysegeschwindigkeit bei 20 °C zu bestimmen. Die Hydrolyseprodukte und die Geschwindigkeitskonstante sind anzugeben. Der geschätzte DT50Wert ist ebenfalls anzugeben.
+Temperatur zu bestimmen; ausserdem muss ein Arrhenius-Diagramm erstellt werden, um die Hydrolysegeschwindigkeit bei 20 °C zu bestimmen. Die Hydrolyse76
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+produkte und die Geschwindigkeitskonstante sind anzugeben. Der geschätzte DT50Wert ist ebenfalls anzugeben.
 
 2A-2.9.2
 
 Phototransformation
 
-Für Verbindungen mit einem molaren (dekadischen) Absorptionskoeffizienten (ε)
-grösser 10 (1 × mol–1 × cm–1) bei einer Wellenlänge λ ≥ 290 nm muss die direkte
+Für Verbindungen mit einem molaren (dekadischen) Absorptionskoeffizienten ()
+grösser 10 (1  mol–1  cm–1) bei einer Wellenlänge  ≥ 290 nm muss die direkte
 Phototransformation des normalerweise radioaktiv markierten Wirkstoffs in gereinigtem (z.B. destilliertem) Wasser bei 20–25 °C bestimmt und angegeben werden.
 Der Test ist bei künstlichem Licht unter sterilen Bedingungen, gegebenenfalls unter
 Einsatz eines Lösungsvermittlers durchzuführen. Sensibilisatoren wie Aceton dürfen
 nicht als Hilfslösungsmittel oder Lösungsvermittler eingesetzt werden. Die Lichtquelle muss Sonnenlicht simulieren können und mit Filtern ausgestattet sein, die
-Wellenlängen unter λ < 290 nm ausfiltern. Die Identität der gebildeten Abbauprodukte, welche zu irgendeinem Zeitpunkt während der Studie in Mengen von ≥ 10 %
+Wellenlängen unter  < 290 nm ausfiltern. Die Identität der gebildeten Abbauprodukte, welche zu irgendeinem Zeitpunkt während der Studie in Mengen von ≥ 10 %
 des eingesetzten Wirkstoffs auftreten, ist anzugeben. Ferner sind eine Massenbilanz
 über mindestens 90 % der applizierten Radioaktivität sowie die photochemische
 Halbwertszeit anzugeben.
@@ -6433,24 +6494,12 @@ Halbwertszeit anzugeben.
 
 Quantenausbeute
 
-Falls die direkte Phototransformation untersucht werden muss, ist die Quantenausbeute98 des direkten photochemischen Abbaus in Wasser zu bestimmen und
+Falls die direkte Phototransformation untersucht werden muss, ist die Quantenausbeute106 des direkten photochemischen Abbaus in Wasser zu bestimmen und
 anzugeben. Ausserdem sind Angaben über die Berechnungen zur Abschätzung der
 theoretischen Lebensdauer des Wirkstoffs in der oberen Schicht von wässrigen
 Systemen und zu seiner natürlichen Lebensdauer zu machen.
 
-98
-
-76
-
-Eine geeignete Methode ist in den «FAO Revised Guidelines on Environmental Criteria
-for the Registration of Pesticides» von Rom Dezember 1989, Food and Agriculture
-Organization of the United Nations beschrieben.
-
-Pflanzenschutzmittelverordnung
-
 2A-2.9.4
-
-916.161
 
 Dissoziationskonstante
 
@@ -6459,7 +6508,19 @@ Prüfrichtlinie bestimmt und angegeben werden. Die Identität der entstandenen
 Dissoziationsprodukte ist auf Grund von theoretischen Überlegungen anzugeben.
 Handelt es sich beim Wirkstoff um ein Salz, so ist der pKa-Wert der Basisverbindung anzugeben.
 
+106
+
+Eine geeignete Methode ist in den «FAO Revised Guidelines on Environmental Criteria
+for the Registration of Pesticides» von Rom Dezember 1989, Food and Agriculture
+Organization of the United Nations beschrieben.
+
+77
+
+916.161
+
 2A-2.10
+
+Landwirtschaft
 
 Stabilität in Luft, photochemischer Abbau, Identität
 der Abbauprodukte
@@ -6480,7 +6541,7 @@ leicht entzündliche Gase abgeben, muss bestimmt und angegeben werden.
 Selbstentzündlichkeit
 
 Die Selbstentzündlichkeit von technischen Wirkstoffen muss mit zutreffenden
-anerkannten Methoden99 bestimmt und angegeben werden.
+anerkannten Methoden107 bestimmt und angegeben werden.
 
 2A-2.12
 
@@ -6496,18 +6557,7 @@ Explosionsfähigkeit
 Sofern erforderlich, ist für technische Wirkstoffe ihre Explosionsfähigkeit zu
 bestimmen und anzugeben.
 
-99
-
-Namentlich nach dem UN-Bowes-Cameron-Cage-Test: UN-Empfehlungen über den
-Transport gefährlicher Güter, Kapitel 14 Nr. 14.3.4.
-
-77
-
-916.161
-
 2A-2.14
-
-Landwirtschaft
 
 Oberflächenspannung
 
@@ -6520,6 +6570,18 @@ Brandfördernde Eigenschaften
 Die brandfördernden Eigenschaften der technischen Wirkstoffe müssen bestimmt
 und angegeben werden, sofern auf Grund der Strukturformel nicht zweifelsfrei
 auszuschliessen ist, dass der Wirkstoff eine exotherme Reaktion mit brennbaren
+
+107
+
+78
+
+Namentlich nach dem UN-Bowes-Cameron-Cage-Test: UN-Empfehlungen über den
+Transport gefährlicher Güter, Kapitel 14 Nr. 14.3.4.
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 Materialien eingehen kann. In solchen Fällen reicht diese Information als Begründung aus, die brandfördernden Eigenschaften des Stoffes nicht zu bestimmen.
 
 2A-3
@@ -6553,9 +6615,6 @@ sofern nichts anderes bestimmt ist.
 Wirkungsbereich
 
 Es muss einer der folgenden Wirkungsbereiche angegeben werden:
-
-78
-
 a.
 
 Akarizid;
@@ -6575,8 +6634,6 @@ Herbizid;
 e.
 
 Insektizid;
-
-Pflanzenschutzmittelverordnung
 
 f.
 
@@ -6605,8 +6662,11 @@ Rodentizid;
 l.
 
 Talpizid;
+79
 
 916.161
+
+Landwirtschaft
 
 m. Virizid;
 n.
@@ -6666,6 +6726,9 @@ Anwendungsbereich
 
 Es ist anzugeben, für welchen der folgenden Anwendungsbereiche Zubereitungen,
 die den Wirkstoff enthalten, verwendet werden oder verwendet werden sollen:
+
+80
+
 a.
 
 Freilandanwendungen z.B. im Ackerbau, Gartenbau, Forst und Weinbau;
@@ -6677,11 +6740,6 @@ geschützter Anbau (z.B. unter Glas/Folien);
 c.
 
 Grünanlagen;
-79
-
-916.161
-
-Landwirtschaft
 
 d.
 
@@ -6695,8 +6753,12 @@ f.
 
 Sonstiges (genau angeben).
 
+Pflanzenschutzmittelverordnung
+
 2A-3.4
 2A-3.4.1
+
+916.161
 
 Zu bekämpfende Schadorganismen und zu schützende
 oder zu behandelnde Kulturen oder Erzeugnisse
@@ -6735,13 +6797,6 @@ Wirkung von Metaboliten
 
 Falls bekannt ist, dass ein in einer Zubereitung enthaltener Wirkstoff seine beabsichtigte Wirkung erst nach Umwandlung in einen Metaboliten oder ein Abbauprodukt entfaltet, sind für den wirksamen Metaboliten oder das wirksame Abbauprodukt folgende, sofern relevant, belegte auf die Ziffern 5.6, 5.10, 6.1, 6.2, 6.7, 7.1, 7.2
 und 9 bezogene Angaben zu machen:
-
-80
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 a.
 
 chemische Bezeichnung nach IUPAC und CA-Nomenklatur;
@@ -6761,8 +6816,13 @@ Summen- und Strukturformel; und
 e.
 
 molare Masse.
+81
+
+916.161
 
 2A-3.5.3
+
+Landwirtschaft
 
 Wirksame Metabolite
 
@@ -6810,13 +6870,7 @@ Wirkstoffen, kontaminierten Materialien oder kontaminierten Verpackungen.
 2 Wenn der Wirkstoff mehr als 60 % Halogene enthält, müssen das pyrolytische
 
 Verhalten des Wirkstoffs unter kontrollierten Bedingungen (sofern relevant, einschliesslich Sauerstoffzufuhr und definierter Verweildauer) bei 800 °C und der
-Gehalt an polyhalogenierten Dibenzo-p-dioxinen und Dibenzo-furanen in den Ver81
-
-916.161
-
-Landwirtschaft
-
-brennungsprodukten angegeben werden. Die Gesuchstellerin muss genaue Anweisungen für eine sichere Entsorgung geben.
+Gehalt an polyhalogenierten Dibenzo-p-dioxinen und Dibenzo-furanen in den Verbrennungsprodukten angegeben werden. Die Gesuchstellerin muss genaue Anweisungen für eine sichere Entsorgung geben.
 
 2A-3.8.2
 
@@ -6824,8 +6878,13 @@ Sonstiges
 
 Wenn sonstige Verfahren zur Entsorgung von Wirkstoffen, kontaminierten Verpackungen und Materialien vorgeschlagen werden, sind sie ausführlich zu beschreiben. Für diese Verfahren sind Angaben vorzulegen, damit ihre Effektivität und
 Sicherheit geprüft werden kann.
+82
+
+Pflanzenschutzmittelverordnung
 
 2A-3.9
+
+916.161
 
 Notfallmassnahmen bei einem Unfall
 
@@ -6852,8 +6911,6 @@ verwendete Geräte und Reagenzien sowie über die Bedingungen vorgelegt werden.
 Kosten verursachen und mit allgemein verfügbaren Geräten durchzuführen sein.
 5 Für die Zwecke dieser Ziffer gelten folgende Begriffe:
 
-82
-
 a.
 
 Verunreinigungen:
@@ -6876,11 +6933,7 @@ d.
 Metaboliten:
 Stoffwechselprodukte schliessen Abbau- oder Reaktionsprodukte des Wirkstoffs ein;
 
-Pflanzenschutzmittelverordnung
-
 e.
-
-916.161
 
 relevante Metaboliten:
 Stoffwechselprodukte von toxikologischer und/oder ökotoxikologischer oder
@@ -6904,7 +6957,13 @@ d.
 
 falls verfügbar, Proben von Referenzsubstanzen der relevanten Verunreinigungen.
 
+83
+
+916.161
+
 2A-4.1
+
+Landwirtschaft
 
 Methode zur Analyse des technischen Wirkstoffs
 
@@ -6936,13 +6995,7 @@ unabhängig unter vorgeschriebenen Testbedingungen erzielten Ergebnissen,
 3. Die Vergleichbarkeit muss nicht angegeben werden für den technischen
 Wirkstoff (zur Definition der Vergleichbarkeit vgl. ISO 5725).
 
-83
-
-916.161
-
 2A-4.1.1
-
-Landwirtschaft
 
 Methoden zur Wirkstoffbestimmung
 
@@ -6956,8 +7009,14 @@ Methoden zur Bestimmung von Verunreinigungen
 
 Es sind Methoden zur Bestimmung der signifikanten und/oder relevanten Verunreinigungen und Zusatzstoffe (z.B. Stabilisatoren) im technischen Wirkstoff zu liefern.
 
+84
+
+Pflanzenschutzmittelverordnung
+
 2A-4.1.3
 2A-4.1.3.1
+
+916.161
 
 Spezifizität, Linearität, Genauigkeit,
 und Wiederholbarkeit
@@ -6989,13 +7048,7 @@ Zur Kalibrierung ist eine Doppelbestimmung bei 3 oder mehr Konzentrationen
 durchzuführen. Als Alternative dazu sind jedoch auch 5 Einzelbestimmungen zulässig. Die vorgelegten Berichte müssen die Gleichung für die Eichkurve, den Korrelationskoeffizienten sowie repräsentative und ordnungsgemäss gekennzeichnete
 Beschreibungen der Analyseunterlagen, z.B. Chromatogramme einschliessen.
 
-84
-
-Pflanzenschutzmittelverordnung
-
 2A-4.1.3.3
-
-916.161
 
 Genauigkeit
 
@@ -7012,7 +7065,13 @@ Bei der Bestimmung des reinen Wirkstoffs sind für die Wiederholbarkeit grundsä
 ermittelt wurden (z.B. Dixons- oder Grubbs-Test), können verworfen werden, müssen aber deutlich angegeben werden. Es muss versucht werden, den Grund für das
 Auftreten von Ausreissern zu erklären.
 
+85
+
+916.161
+
 2A-4.2
+
+Landwirtschaft
 
 Methoden zur Bestimmung von Rückständen
 
@@ -7026,6 +7085,8 @@ handeln; eine Standard-Multimethode muss geprüft und ihre Eignung zur Rückstan
 Standard-Multimethode nicht möglich ist, ist eine alternative Methode vorzuschlagen. Führt diese Anforderung zu einer übermässigen Anzahl an Einzelmethoden,
 kann auch eine Methode, die eine gemeinsame Bestimmung der einzelnen Verbindungen über ein Produkt erlaubt («common moiety method»), zugelassen werden.
 3 Für diese Ziffer gelten folgende Definitionen:
+
+86
 
 a.
 
@@ -7041,15 +7102,7 @@ unabhängig unter vorgeschriebenen Bedingungen erzielten Ergebnissen,
 unter Bedingungen, unter denen unabhängige Untersuchungsergebnisse
 mit derselben Methode im selben Labor von denselben Personen mit
 denselben Geräten kurz nacheinander erzielt werden,
-
-85
-
-916.161
-3.
-
-Landwirtschaft
-
-Vergleichbarkeit: Da die in den entsprechenden Veröffentlichungen
+3. Vergleichbarkeit: Da die in den entsprechenden Veröffentlichungen
 (z.B. ISO 5725) gegebenen Definitionen der Vergleichbarkeit im Allgemeinen nicht auf die Analyse von Rückständen angewandt werden
 können, wird die Vergleichbarkeit für die Zwecke dieser Verordnung
 als Validierung definiert, bei der die Methode durch wiederholte Versuche zur Ermittlung der Wiederfindungsraten mit repräsentativen Matrizes und bei repräsentativen Konzentrationen von mindestens einem
@@ -7069,6 +7122,11 @@ Bestimmungsgrenze:
 Die Bestimmungsgrenze (oft auch Quantifizierungsgrenze genannt) ist definiert als die geringste untersuchte Konzentration, bei der eine annehmbare
 mittlere Wiederfindungsrate erzielt wird (normalerweise 70–110 % bei einer
 relativen Standardabweichung von vorzugsweise ≤ 20 %; in bestimmten
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 begründeten Ausnahmefällen können niedrigere oder höhere durchschnittliche Wiederfindungsraten sowie höhere relative Standardabweichungen
 zugelassen werden).
 
@@ -7097,13 +7155,7 @@ des zu analysierenden Stoffes zugesetzt wurden.
 geben werden.
 5 Die Bestimmungsgrenze einschliesslich der einzelnen und der durchschnittlichen
 
-Wiederfindungsraten müssen ermittelt und angegeben werden. Die relative Standardabweichung der Wiederfindungsraten ist sowohl für jede einzelne Konzentrati86
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-onsstufe als auch für die Gesamtzahl der Konzentrationsstufen experimentell zu
+Wiederfindungsraten müssen ermittelt und angegeben werden. Die relative Standardabweichung der Wiederfindungsraten ist sowohl für jede einzelne Konzentrationsstufe als auch für die Gesamtzahl der Konzentrationsstufen experimentell zu
 bestimmen und anzugeben.
 
 2A-4.2.2
@@ -7127,7 +7179,15 @@ ist sowohl für jede einzelne Konzentrationsstufe als auch für die Gesamtzahl d
 Konzentrationsstufen experimentell zu bestimmen und anzugeben.
 4 Die vorgeschlagene Bestimmungsgrenze darf eine Konzentration nicht überschrei-
 
-ten, die angesichts der Exposition der nicht zu den Zielgruppen gehörenden Organismen oder auf Grund von phytotoxischen Auswirkungen bedenklich ist. Normalerweise soll die vorgeschlagene Bestimmungsgrenze 0,05 mg/kg nicht überschreiten.
+ten, die angesichts der Exposition der nicht zu den Zielgruppen gehörenden Organis-
+
+87
+
+916.161
+
+Landwirtschaft
+
+men oder auf Grund von phytotoxischen Auswirkungen bedenklich ist. Normalerweise soll die vorgeschlagene Bestimmungsgrenze 0,05 mg/kg nicht überschreiten.
 
 2A-4.2.3
 
@@ -7151,24 +7211,15 @@ ist sowohl für jede einzelne Konzentrationsstufe als auch für die Gesamtzahl d
 Konzentrationsstufen experimentell zu bestimmen und anzugeben.
 4 Bei Trinkwasser darf die vorgeschlagene Bestimmungsgrenze 0.1 µg/l je Einzel-
 
-stoff nicht überschreiten. Vorbehalten bleiben andere Werte auf Grund von Einzelstoffbeurteilungen im Rahmen des Zulassungsverfahrens (GSchV100 Anhang 2
+stoff nicht überschreiten. Vorbehalten bleiben andere Werte auf Grund von Einzelstoffbeurteilungen im Rahmen des Zulassungsverfahrens (GSchV108 Anhang 2
 Ziff. 22).
 5 Bei Oberflächenwasser darf die vorgeschlagene Bestimmungsgrenze eine Konzen-
 
 tration nicht überschreiten, deren Auswirkung auf die nicht zu den Zielgruppen
 gehörenden Organismen als unannehmbar gemäss den Anforderungen von Anhang 4
 angesehen wird.
-100
-
-SR 814.201
-
-87
-
-916.161
 
 2A-4.2.4
-
-Landwirtschaft
 
 Rückstände in der Luft
 
@@ -7187,6 +7238,17 @@ schliesslich der einzelnen und durchschnittlichen Wiederfindungsraten sind zu
 ermitteln und anzugeben. Die relative Standardabweichung der Wiederfindungsraten
 ist sowohl für jede einzelne Konzentrationsstufe als auch für die Gesamtzahl der
 Konzentrationsstufen experimentell zu bestimmen und anzugeben.
+
+108
+
+88
+
+SR 814.201
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 4 Die vorgeschlagene Bestimmungsgrenze muss relevante gesundheitlich begründete
 
 Grenzwerte oder relevante Expositionswerte berücksichtigen.
@@ -7221,16 +7283,10 @@ Rückstände in Nahrung und Wasser zu ermöglichen. Darüber hinaus müssen die
 Angaben ausreichen, um
 a.
 
-88
-
 zu entscheiden, ob der Wirkstoff in Anhang 1 aufgenommen werden kann
 oder nicht;
 
-Pflanzenschutzmittelverordnung
-
 b.
-
-916.161
 
 geeignete Bedingungen oder Beschränkungen hinsichtlich einer Aufnahme
 in Anhang 1 festzulegen;
@@ -7258,7 +7314,12 @@ g.
 geeignete Erste-Hilfe-Massnahmen sowie diagnostische und therapeutische
 Massnahmen festzulegen, die nach einer Vergiftung von Menschen durchzuführen sind; und
 
+89
+
+916.161
 h.
+
+Landwirtschaft
 
 Art und Ausmass des Risikos für Menschen und Tiere, namentlich vom
 Menschen gefütterte, gehaltene oder verzehrte Tierarten, sowie für andere
@@ -7294,12 +7355,6 @@ Zeitraum erfolgt, ist vorzugsweise Wirkstoff ein- und derselben Charge zu verwen
 
 gewicht oder in anderen geeigneten Einheiten anzugeben. Erfolgt die Verabreichung
 mit dem Futter, so ist die Prüfsubstanz gleichmässig im Futter zu verteilen.
-89
-
-916.161
-
-Landwirtschaft
-
 7 Enthält der Endrückstand (dem der Verbraucher oder die Verbraucherin oder das
 
 Betriebspersonal gemäss Anhang 3 Teil A Ziff. 7.2.3 ausgesetzt ist) als Ergebnis des
@@ -7311,6 +7366,13 @@ Verbraucherin oder des Betriebspersonals keine nennenswerte Gesundheitsgefahr
 birgt. Toxikokinetische und Metabolismus-Prüfungen der Metaboliten und Abbauprodukte sollen nur dann durchgeführt werden, wenn die toxikologischen Befunde
 zu den Metaboliten nicht mit Hilfe der zum Wirkstoff vorliegenden Ergebnisse
 bewertet werden können.
+
+90
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 8 Die Art der Verabreichung der Prüfsubstanz hängt von den Hauptexpositionswe-
 
 gen ab. Erfolgt die Exposition hauptsächlich über die Gasphase, so kann es zweckmässiger sein, Inhalationsversuche anstelle oraler Versuche durchzuführen.
@@ -7348,13 +7410,7 @@ mindestens zwei verschiedenen Dosierungen sowie eine toxikokinetische Prüfung a
 der Ratte mit wiederholter oraler Verabreichung in einer Dosisgruppe sind ebenfalls
 durchzuführen und anzugeben.
 
-90
-
-Pflanzenschutzmittelverordnung
-
 2A-5.2
-
-916.161
 
 Akute Toxizität
 
@@ -7383,6 +7439,13 @@ die relative Gefahr entsprechend den verschiedenen Expositionswegen.
 
 wenn es in erster Linie auf die Bestimmung des toxischen Bereichs
 ankommt, müssen die Angaben darüber hinaus auch eine Einstufung hinsichtlich des
+
+91
+
+916.161
+
+Landwirtschaft
+
 Gesundheitsschutzes gemäss ChemG gestatten. Die Angaben der Prüfung auf akute
 Toxizität sind besonders wichtig für die Beurteilung der Auswirkungen bei Unfällen.
 
@@ -7423,7 +7486,7 @@ mit einem Nebelgerät ausgebracht werden soll;
 
 e.
 
-einen Dampfdruck von > 1 × 10–2 Pa aufweist und in Zubereitungen verwendet werden soll, die dazu bestimmt sind, in geschlossenen Räumen wie
+einen Dampfdruck von > 1  10–2 Pa aufweist und in Zubereitungen verwendet werden soll, die dazu bestimmt sind, in geschlossenen Räumen wie
 Lager oder Gewächshäusern ausgebracht zu werden;
 
 f.
@@ -7431,12 +7494,7 @@ f.
 in pulverförmigen Zubereitungen verwendet werden soll, die einen nennenswerten Anteil an Teilchen mit einem Durchmesser von < 50 µm (> 1 %
 Gewichtsanteil) aufweisen; oder
 
-91
-
-916.161
 g.
-
-Landwirtschaft
 
 in Zubereitungen verwendet werden soll, bei deren Anwendung ein beträchtlicher Anteil an Teilchen oder Tröpfchen mit einem Durchmesser von
 < 50 µm (> 1 % Gewichtsanteil) freigesetzt wird.
@@ -7455,7 +7513,13 @@ Wirkstoffs einschliesslich der potenziellen Reversibilität der beobachteten Aus
 entsprechend der Prüfrichtlinie wahrscheinlich ist, dass der Wirkstoff eine starke
 Hautreizung hervorruft oder solche Wirkungen ausgeschlossen werden können.
 
+92
+
+Pflanzenschutzmittelverordnung
+
 2A-5.2.5
+
+916.161
 
 Augenreizung
 
@@ -7491,11 +7555,6 @@ sollen darüber hinaus nützliche Erkenntnisse für die Durchführung von Unters
 2 Die vorzulegenden und zu beurteilenden Untersuchungen, Daten und Angaben
 
 müssen ausreichend sein, um die Identifizierung der Auswirkungen einer wiederholten Wirkstoffexposition zu ermöglichen, insbesondere um zu ermitteln:
-
-92
-
-Pflanzenschutzmittelverordnung
-
 a.
 
 den Zusammenhang zwischen Dosis und Schadwirkung;
@@ -7503,8 +7562,6 @@ den Zusammenhang zwischen Dosis und Schadwirkung;
 b.
 
 die Wirkstofftoxizität einschliesslich, falls möglich, den NOAEL;
-
-916.161
 
 c.
 
@@ -7531,7 +7588,13 @@ h.
 
 das relative Risiko entsprechend den verschiedenen Expositionswegen.
 
+93
+
+916.161
+
 2A-5.3.1
+
+Landwirtschaft
 
 Orale Studie über 28 Tage
 
@@ -7571,13 +7634,7 @@ d.
 
 inhalatorisch 90 Tage (subchronische inhalatorische Toxizität).
 
-93
-
-916.161
-
 2A-5.4
-
-Landwirtschaft
 
 Gentoxizität
 
@@ -7603,7 +7660,13 @@ verstehen. Das Prüfungskonzept muss genügend Spielraum und die Möglichkeit
 bieten, weitere Prüfungen vorzunehmen, je nachdem, wie die Befunde auf den
 einzelnen Stufen ausfallen.
 
+94
+
+Pflanzenschutzmittelverordnung
+
 2A-5.4.1
+
+916.161
 
 In-vitro-Untersuchungen
 
@@ -7643,8 +7706,6 @@ Prüfung auf eine unplanmässige DNS-Synthese oder ein Fellfleckentest an der Ma
 durchzuführen.
 4 Die verschiedenen Studientypen umfassen:
 
-94
-
 a.
 
 Mikronucleus-Test;
@@ -7653,11 +7714,7 @@ b.
 
 Fellfleckentest an der Maus;
 
-Pflanzenschutzmittelverordnung
-
 c.
-
-916.161
 
 cytogenetischer In-vivo-Test im Knochenmark von Säugetieren, Chromosomenanalyse.
 
@@ -7671,8 +7728,13 @@ Notwendigkeit der Durchführung dieser Prüfungen ist von Fall zu Fall abzuwäge
 wobei den toxikokinetischen Daten, der Anwendung und der zu erwartenden Exposition Rechnung zu tragen ist. Mit geeigneten Testverfahren sind die DNS-Interaktion (z.B. Prüfung auf dominant-letale Mutationen) und das Potenzial zu Erbgutveränderungen zu untersuchen und die erblichen Wirkungen nach Möglichkeit quantitativ zu bestimmen. Auf Grund der Komplexität der Untersuchung muss für die
 Durchführung einer quantitativen Analyse ein besonderer Rechtfertigungsgrund
 vorliegen.
+95
+
+916.161
 
 2A-5.5
+
+Landwirtschaft
 
 Langzeittoxizität und Kanzerogenität
 
@@ -7729,12 +7791,6 @@ Wird in Ausnahmefällen geltend gemacht, dass auf diese Prüfungen verzichtet
 werden kann, so ist dies stichhaltig zu begründen, beispielsweise in Fällen, in denen
 toxikokinetisch belegt ist, dass die Aufnahme des Wirkstoffs weder über den Darm,
 noch über die Haut oder die Lunge erfolgt.
-95
-
-916.161
-
-Landwirtschaft
-
 4 Orale Langzeittoxizitäts- und Kanzerogenitätsuntersuchungen (2 Jahre) des Wirk-
 
 stoffs an der Ratte müssen durchgeführt werden; diese Untersuchungen können
@@ -7750,7 +7806,15 @@ auch die Daten umfassen müssen, mit denen der angenommene Wirkungsmechanismus n
 
 Reaktionen die gleichzeitig (im selben Versuch) erhobenen Kontrolldaten sind,
 können historische Kontrolldaten bei der Interpretation von bestimmten Kanzerogenitätsuntersuchungen hilfreich sein. Werden historische Kontrolldaten vorgelegt,
-so sollen sie von derselben Art und demselben Stamm unter gleichen Haltungsbedingungen sein und aus zeitgemässen Untersuchungen stammen. Die Angaben zu
+so sollen sie von derselben Art und demselben Stamm unter gleichen Haltungs-
+
+96
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+bedingungen sein und aus zeitgemässen Untersuchungen stammen. Die Angaben zu
 den historischen Kontrolldaten müssen Folgendes umfassen:
 a.
 
@@ -7795,12 +7859,6 @@ so zu wählen, dass sie minimale Toxizitätssymptome hervorruft, wie einen leich
 Rückgang der Körpergewichtszunahme (weniger als 10 %), ohne jedoch Gewebsnekrosen oder Stoffwechselsättigung zu verursachen und ohne die normale Lebenserwartung durch andere als tumorbedingte Folgen wesentlich zu senken. Wird die
 Langzeit-Toxizitätsprüfung separat durchgeführt, so ist die dafür verwendete
 Höchstdosis so zu wählen, dass sie eindeutige Toxizitätssymptome hervorruft, ohne
-96
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 jedoch übermässig letal zu wirken. Höhere, übermässig toxische Dosen gelten für
 die durchzuführenden Bewertungen als irrelevant.
 9 Bei der Erfassung der Daten und der Erstellung der Berichte darf die Inzidenz der
@@ -7811,7 +7869,18 @@ werden. Ebenso dürfen ungleiche, nichtassoziierte Tumore im selben Organ, ob
 gutartig oder bösartig, bei der Berichterstattung nicht miteinander verquickt werden.
 Zur Vermeidung von Missverständnissen ist für die Bezeichnung und Beschreibung
 von Tumoren eine Terminologie zu verwenden, wie sie von der Amerikanischen
-Gesellschaft für toxikologische Pathologie101 oder dem Hannoverschen Tumorregister (RENI) entwickelt worden ist. Dabei ist anzugeben, welche Terminologie verwendet wird.
+Gesellschaft für toxikologische Pathologie109 oder dem Hannoverschen Tumorregister (RENI) entwickelt worden ist. Dabei ist anzugeben, welche Terminologie verwendet wird.
+109
+
+Standardized System of Nomenclature and Diagnostic Criteria Guides for Toxicologic
+Pathology.
+
+97
+
+916.161
+
+Landwirtschaft
+
 10 Für die histopathologische Untersuchung ausgewähltes Gewebsmaterial muss
 auch Material umfassen, mit dem weiterer Aufschluss über die makroskopischpathologischen Läsionen gewonnen werden kann. Soweit für die Aufdeckung der
 Wirkungsweise von Belang bzw. sofern verfügbar, sind auch histologische Spezialtechniken (Färben), histochemische Techniken und Untersuchungen unter dem
@@ -7842,20 +7911,13 @@ Reaktionen die gleichzeitig (im selben Versuch) erhobenen Kontrolldaten sind,
 können historische Kontrolldaten bei der Interpretation bestimmter Untersuchungen
 zur Reproduktionstoxizität hilfreich sein. Werden historische Kontrolldaten vorgelegt, so sollen sie von derselben Art und demselben Stamm unter gleichen Haltungsbedingungen sein und aus zeitgemässen Untersuchungen stammen. Die Angaben zu
 den historischen Kontrolldaten müssen Folgendes umfassen:
-a.
 
-101
+98
+
+a.
 
 Identifikation von Art und Stamm, Name der Lieferantin und Identifikation
 der besonderen Kolonie, sofern die Lieferantin über mehr als eine Niederlassung verfügt;
-Standardized System of Nomenclature and Diagnostic Criteria Guides for Toxicologic
-Pathology.
-
-97
-
-916.161
-
-Landwirtschaft
 
 b.
 
@@ -7881,7 +7943,11 @@ f.
 Name des Labors und der Wissenschaftler und Wissenschaftlerinnen, die für
 die Ermittlung und Auswertung der Daten der toxikologischen Prüfung verantwortlich sind.
 
+Pflanzenschutzmittelverordnung
+
 2A-5.6.1
+
+916.161
 
 Mehrgenerationenuntersuchungen
 
@@ -7918,9 +7984,6 @@ tionen ist stets durchzuführen.
 Angaben erforderlich sind und diese Angaben noch nicht verfügbar sind, kann es
 erforderlich sein, ergänzende Untersuchungen durchzuführen, um folgende Angaben
 zu erstellen:
-
-98
-
 a.
 
 getrennte Untersuchungen mit Männchen und Weibchen;
@@ -7934,11 +7997,7 @@ c.
 dominant-letal-Versuch zur Beurteilung der Wirkungen auf die männliche
 Fertilität;
 
-Pflanzenschutzmittelverordnung
-
 d.
-
-916.161
 
 kreuzweise Verpaarung behandelter Männchen mit unbehandelten Weibchen
 und umgekehrt;
@@ -7966,6 +8025,13 @@ Prüfung auf Entwicklungstoxizität
 1 Die angegebenen Untersuchungen zusammen mit anderen relevanten Daten über
 
 den Wirkstoff müssen ausreichend sein, die Auswirkungen der wiederholten Wirkstoffexposition für die Embryonal- und Fötalentwicklung abzuschätzen und insbesondere ausreichend sein, um:
+
+99
+
+916.161
+
+Landwirtschaft
+
 a.
 
 die direkten und indirekten Auswirkungen der Wirkstoffexposition auf die
@@ -8011,14 +8077,8 @@ akuter Exposition verzögert neurotoxisch wirken kann.
 xisch wirkenden Stoffen, wie Organophosphatverbindungen, sind diese Prüfungen
 stets durchzuführen.
 
-99
-
-916.161
-
 2A-5.8
 2A-5.8.1
-
-Landwirtschaft
 
 Andere toxikologische Prüfungen
 Toxikologische Prüfungen an Metaboliten
@@ -8043,6 +8103,10 @@ b.
 
 Untersuchung des neurotoxischen Potenzials;
 
+100
+
+Pflanzenschutzmittelverordnung
+
 c.
 
 Untersuchung des immuntoxischen Potenzials;
@@ -8050,6 +8114,8 @@ Untersuchung des immuntoxischen Potenzials;
 d.
 
 Untersuchung sonstiger Verabreichungswege.
+
+916.161
 
 2 Ob zusätzliche Untersuchungen erforderlich sind, muss von Fall zu Fall entschie-
 
@@ -8065,7 +8131,7 @@ Medizinische Daten
 
 1 Soweit verfügbar und vorbehältlich der Bestimmungen gemäss Verordnung 3 vom
 
-18. August 1993102 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3) in Bezug auf
+18. August 1993110 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3) in Bezug auf
 Schutz der Arbeitnehmer und Arbeitnehmerinnen vor der Gefährdung durch chemische, physikalische und biologische Arbeitsstoffe bei der Arbeit, sind auch praktische Daten und Angaben über das Erkennen von Vergiftungssymptomen, die Wirksamkeit der ersten Hilfe und therapeutische Massnahmen zu übermitteln. Weitere
 spezifische Angaben zur Entwicklung von Gegengiften oder Behandlungsmedikamenten mit Tierversuchen sind ebenfalls zu übermitteln. Sofern von Belang, muss
 auch die Wirksamkeit potenzieller Gegengifte ermittelt und darüber berichtet werden.
@@ -8073,17 +8139,7 @@ auch die Wirksamkeit potenzieller Gegengifte ermittelt und darüber berichtet we
 
 entsprechender Qualität verfügbar sind, besonders von Nutzen, um die Zulässigkeit
 der Übertragung und der Schlussfolgerungen in Bezug auf besonders betroffene
-Organe, die Dosis-Wirkungsbeziehung sowie die Umkehrbarkeit toxischer Wirkun102
-
-100
-
-SR 822.113
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-gen bestätigen zu können. Solche Daten können auf Grund zufälliger oder beruflich
+Organe, die Dosis-Wirkungsbeziehung sowie die Umkehrbarkeit toxischer Wirkungen bestätigen zu können. Solche Daten können auf Grund zufälliger oder beruflich
 bedingter Exposition gewonnen werden.
 
 2A-5.9.1
@@ -8102,7 +8158,19 @@ Anwendung des Wirkstoffs exponiert sind (z.B. im Rahmen von Wirksamkeitsversuche
 
 Angaben zur Sensibilisierung und allergische Reaktionen des
 Betriebspersonals und anderen wirkstoffexponierten Personen sind zu übermitteln,
-gegebenenfalls mit Einzelheiten über eine etwaige Überempfindlichkeit. Die vorzulegenden Daten sollen Einzelheiten zur Häufigkeit, Ausmass und Dauer der Exposition und der Symptome sowie anderer massgeblicher klinischer Befunde umfassen.
+gegebenenfalls mit Einzelheiten über eine etwaige Überempfindlichkeit. Die vorzu-
+
+110
+
+SR 822.113
+
+101
+
+916.161
+
+Landwirtschaft
+
+legenden Daten sollen Einzelheiten zur Häufigkeit, Ausmass und Dauer der Exposition und der Symptome sowie anderer massgeblicher klinischer Befunde umfassen.
 
 2A-5.9.2
 
@@ -8126,22 +8194,10 @@ im Allgemeinen und gegebenenfalls epidemiologische
 Prüfungen
 
 Falls verfügbar, sind epidemiologische Untersuchungen, die nach anerkannten
-Regeln103 durchgeführt wurden, mit Angaben zur Höhe und Dauer der Exposition
+Regeln111 durchgeführt wurden, mit Angaben zur Höhe und Dauer der Exposition
 von besonderem Wert und müssen vorgelegt werden.
-103
-
-Guidelines for Good Epidemiology Practices for Occupational and Environmental
-Research, developed by the Chemical Manufacturers Association’s Epidemiology Task
-Group, as part of the Epidemiology Resource and Information Center (ERIC),
-Pilot Project, 1991.
-
-101
-
-916.161
 
 2A-5.9.4
-
-Landwirtschaft
 
 Vergiftungsdiagnose (Bestimmung des Wirkstoffs
 und der Metaboliten), spezifische Vergiftungssymptome,
@@ -8152,7 +8208,20 @@ und Vergiftungssymptome, einschliesslich der frühen Anzeichen und Symptome und
 allen für die Diagnose wichtigen Einzelheiten zu klinischen Prüfungen, vorgelegt
 werden; sie muss genaue Einzelheiten zum zeitlichen Verlauf der Ingestion, dermalen Exposition oder Inhalation verschiedener Wirkstoffmengen enthalten.
 
+111
+
+102
+
+Guidelines for Good Epidemiology Practices for Occupational and Environmental
+Research, developed by the Chemical Manufacturers Association’s Epidemiology Task
+Group, as part of the Epidemiology Resource and Information Center (ERIC),
+Pilot Project, 1991.
+
+Pflanzenschutzmittelverordnung
+
 2A-5.9.5
+
+916.161
 
 Vorgeschlagene Behandlung: erste Hilfe, Gegengifte,
 ärztliche Behandlung
@@ -8196,12 +8265,6 @@ vorzulegen.
 
 fils des fabrikfertigen Wirkstoffs anhand der Analysebefunde der Wirkstoffchargen
 (Ziff. 1.11) und der durchgeführten Zusatzstudien (Ziff. 5 Abs. 4) zu diskutieren.
-102
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 3 Auf Grund der Bewertung des Datenbestands sind die vorgeschlagenen NOAEL-
 
 Werte für jede relevante Untersuchung zu begründen.
@@ -8209,7 +8272,13 @@ Werte für jede relevante Untersuchung zu begründen.
 
 die Festsetzung des ADI und der AOEL-Werte für den Wirkstoff vorzulegen.
 
+103
+
+916.161
+
 2A-6
+
+Landwirtschaft
 
 Rückstände in oder auf behandelten Erzeugnissen,
 Lebensmitteln und Futtermitteln
@@ -8263,16 +8332,16 @@ nicht zu lagern und jede Untersuchung zu wiederholen, bei der die Lagerungsbedin
 
 d.
 
-Es sind genaue Angaben über die Zubereitung der Proben und die Lagerungsbedingungen (Temperatur und Dauer) von Proben und Extrakten vorzulegen. Weiterhin sind Angaben über die Lagerungsstabilität der Proben103
-
-916.161
-
-Landwirtschaft
-
-extrakte zu machen, sofern die Proben nicht innerhalb von 24 Stunden nach
+Es sind genaue Angaben über die Zubereitung der Proben und die Lagerungsbedingungen (Temperatur und Dauer) von Proben und Extrakten vorzulegen. Weiterhin sind Angaben über die Lagerungsstabilität der Probenextrakte zu machen, sofern die Proben nicht innerhalb von 24 Stunden nach
 der Extraktion analysiert werden.
 
+104
+
+Pflanzenschutzmittelverordnung
+
 2A-6.1
+
+916.161
 
 Metabolismus, Verteilung und Berechnung
 der Rückstände in Pflanzen
@@ -8306,15 +8375,16 @@ Entscheidung über Definition und Berechnung eines Rückstands.
 werden, dass auf den Pflanzen/Pflanzenerzeugnissen, die als Lebens- oder Futtermittel verwendet werden, keine Rückstände verbleiben.
 3 Untersuchungen zum Metabolismus müssen Kulturen oder Kategorien von Kultu-
 
-ren einschliessen, in denen Pflanzenschutzmittel, die den fraglichen Wirkstoff enthalten, angewandt werden sollen. Falls eine breite Anwendung des Pflanzenschutzmittels in verschiedenen Kategorien von Kulturen oder in der Kategorie
-Früchte beabsichtigt ist, so sind Untersuchungen an mindestens drei Kulturen durchzuführen, es sei denn, es kann begründet werden, dass das Auftreten eines unterschiedlichen Metabolismus unwahrscheinlich ist. Soll das Pflanzenschutzmittel bei
-verschiedenen Kategorien von Kulturen angewandt werden, so sind Untersuchungen
-an für diese Kategorien repräsentativen Kulturen durchzuführen. Zu diesem Zweck
-werden die Kulturen einer der folgenden Kategorien zugeordnet: Wurzelgemüse,
-Blattgemüse, Früchte, Hülsenfrüchte und Ölsaaten, Getreide. Sind Untersuchungen
-für Kulturen aus drei dieser Kategorien vorhanden und lassen die Ergebnisse auf
-einen für alle drei Kategorien ähnlichen Abbauweg schliessen, so sind keine weiteren Untersuchungen erforderlich. Die Metabolismus-Untersuchungen müssen auch
-den unterschiedlichen Eigenschaften der Wirkstoffe und den vorgesehenen Anwendungsverfahren Rechnung tragen.
+ren einschliessen, in denen Pflanzenschutzmittel, die den fraglichen Wirkstoff enthalten, angewandt werden sollen. Falls eine breite Anwendung des Pflanzenschutzmittels in verschiedenen Kategorien von Kulturen oder in der Kategorie Früchte
+beabsichtigt ist, so sind Untersuchungen an mindestens drei Kulturen durchzuführen,
+es sei denn, es kann begründet werden, dass das Auftreten eines unterschiedlichen
+Metabolismus unwahrscheinlich ist. Soll das Pflanzenschutzmittel bei verschiedenen
+Kategorien von Kulturen angewandt werden, so sind Untersuchungen an für diese
+Kategorien repräsentativen Kulturen durchzuführen. Zu diesem Zweck werden die
+Kulturen einer der folgenden Kategorien zugeordnet: Wurzelgemüse, Blattgemüse,
+Früchte, Hülsenfrüchte und Ölsaaten, Getreide. Sind Untersuchungen für Kulturen
+aus drei dieser Kategorien vorhanden und lassen die Ergebnisse auf einen für alle
+drei Kategorien ähnlichen Abbauweg schliessen, so sind keine weiteren Untersuchungen erforderlich. Die Metabolismus-Untersuchungen müssen auch den unterschiedlichen Eigenschaften der Wirkstoffe und den vorgesehenen Anwendungsverfahren Rechnung tragen.
 4 Es ist eine Bewertung der Ergebnisse verschiedener Untersuchungen über Auf-
 
 nahmeort und -weg (z.B. über Blätter oder Wurzeln) und über die Verteilung der
@@ -8322,13 +8392,7 @@ Rückstände zwischen den relevanten Teilen der Kultur bei der Ernte (unter beso
 vorzulegen. Werden der Wirkstoff oder die relevanten Metaboliten nicht von der
 Pflanze aufgenommen, so ist dies zu erklären.
 
-104
-
-Pflanzenschutzmittelverordnung
-
 2A-6.2
-
-916.161
 
 Metabolismus, Verteilung und Berechnung
 der Rückstände bei landwirtschaftlichen Nutztieren
@@ -8339,6 +8403,11 @@ a.
 
 Feststellung der Hauptbestandteile der Gesamtrückstände in zum Verzehr
 bestimmten tierischen Erzeugnissen;
+105
+
+916.161
+
+Landwirtschaft
 
 b.
 
@@ -8398,19 +8467,20 @@ Extrapolation entsprechender Daten von einer anderen Kultur ist möglich.
 
 überwachten Versuche sollen mit der vorgeschlagenen kritischen GAP in
 Einklang stehen. Die Versuchsbedingungen müssen den höchsten möglicherweise
-auftretenden Rückstandsmengen (z.B. höchste vorgesehene Anzahl von Anwen105
-
-916.161
-
-Landwirtschaft
-
-dungen, Verwendung der höchsten vorgesehenen Menge, kürzeste Wartezeiten bis
+auftretenden Rückstandsmengen (z.B. höchste vorgesehene Anzahl von Anwendungen, Verwendung der höchsten vorgesehenen Menge, kürzeste Wartezeiten bis
 zur Ernte, Rückhaltezeiten oder Lagerfristen) Rechnung tragen, dabei aber die
 realistischen Bedingungen des ungünstigsten Falles darstellen, unter denen der
 Wirkstoff verwendet werden könnte.
+
 4 Es müssen ausreichende Daten gewonnen und vorgelegt werden, die bestätigen,
 
 dass die ermittelten Bedingungen für die Regionen und alle dort voraussichtlich
+106
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 auftretenden Situationen, für die der Einsatz des Mittels empfohlen werden soll,
 Gültigkeit haben.
 5 Bei der Planung der Versuche sind normalerweise Faktoren wie klimatische Unter-
@@ -8445,13 +8515,7 @@ Auswirkungen der Zeit auf die vorhandenen Rückstände enthalten sein (Abbaureih
 Kultur durch die Anwendung des Pflanzenschutzmittels unter den vorgeschlagenen
 Anwendungsbedingungen nicht beeinflusst wird.
 
-106
-
-Pflanzenschutzmittelverordnung
-
 2A-6.4
-
-916.161
 
 Fütterungsversuche an landwirtschaftlichen Nutztieren
 
@@ -8464,9 +8528,14 @@ a.
 
 signifikante Rückstände (≥ 0,1 mg/kg im aufgenommenen Futter, ausser in
 Sonderfällen, beispielsweise bei Wirkstoffakkumulation) in Kulturen oder in
+107
+
+916.161
+
+Landwirtschaft
+
 Teilen von Kulturen (wie Schnittgut und Bearbeitungsabfälle) auftreten, die
 an Tiere verfüttert werden; und
-
 b.
 
 Metabolismus-Untersuchungen darauf hindeuten, dass signifikante Rückstände (d.h. 0,01 mg/kg oder über der Bestimmungsgrenze, wenn diese
@@ -8514,18 +8583,18 @@ der Möglichkeit, dass nach der Verarbeitung der Pflanze oder des Pflanzenerzeug
 
 beitenden Pflanzen oder Pflanzenerzeugnissen keine signifikanten oder analytisch
 bestimmbaren Rückstände auftreten, oder wenn theoretische maximale tägliche
-107
-
-916.161
-
-Landwirtschaft
-
 Aufnahme (theoretical maximum daily intake, TMDI) weniger als 10 % des ADIWertes beträgt. Ausserdem sind Verarbeitungsstudien normalerweise nicht erforderlich, wenn die Pflanzen oder Pflanzenerzeugnisse meist roh verzehrt werden, ausgenommen diejenigen mit ungeniessbaren Teilen, bei denen Daten über die Verteilung
 des Rückstands in Schale und Fruchtfleisch erforderlich sein können.
 3 Unter «signifikanten Rückständen» ist im Allgemeinen ein Rückstand von mehr
 
 als 0,1 mg/kg zu verstehen. Besitzt das betreffende Pflanzenschutzmittel eine hohe
 akute toxische Wirkung und/oder einen niedrigen ADI-Wert, so ist in Erwägung zu
+108
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 ziehen, Verarbeitungsstudien mit bestimmbaren Rückständen von weniger als
 0,1 mg/kg durchzuführen.
 4 Untersuchungen über die Auswirkungen auf die Art des Rückstands sind norma-
@@ -8571,17 +8640,18 @@ Ermöglichung einer realistischeren Abschätzung der Aufnahme von Rückständen 
 aktuellen industriellen Verarbeitungsverfahren repräsentieren.
 3 Normalerweise ist es zunächst nur notwendig, einen Kernsatz von Basisuntersu-
 
-chungen zur Bilanzierung («balance studies») durchzuführen, die für die allgemeinen Verarbeitungsverfahren von Pflanzen oder Pflanzenerzeugnissen mit signifikanten Rückstandsgehalten repräsentativ sind. Dabei ist die Wahl dieser repräsenta108
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-tiven Verarbeitungsverfahren zu begründen. Die in den Verarbeitungsstudien angewandten Verfahren sollen stets so genau wie möglich den in der Praxis herrschenden
+chungen zur Bilanzierung («balance studies») durchzuführen, die für die allgemeinen Verarbeitungsverfahren von Pflanzen oder Pflanzenerzeugnissen mit signifikanten Rückstandsgehalten repräsentativ sind. Dabei ist die Wahl dieser repräsentativen Verarbeitungsverfahren zu begründen. Die in den Verarbeitungsstudien angewandten Verfahren sollen stets so genau wie möglich den in der Praxis herrschenden
 Bedingungen angepasst sein. Es soll eine Bilanz aufgestellt werden, die die Massenbilanz aller Rückstände in allen Zwischen- und Endprodukten ausweist. Bei der
 Aufstellung einer derartigen Bilanz kann jede Konzentration oder Verringerung der
 Höhe des Rückstandsgehalts in einzelnen Erzeugnissen erkannt werden, und die
 entsprechenden Übergangsfaktoren können bestimmt werden.
+
+109
+
+916.161
+
+Landwirtschaft
+
 4 Wenn
 
 die verarbeiteten Pflanzenerzeugnisse einen wichtigen Bestandteil der
@@ -8626,19 +8696,19 @@ und Rückstandsdefinition
 
 vorgeschlagenen MRL-Werte müssen ausführlich begründet werden, einschliesslich einer ausführlichen Beschreibung der angewandten statistischen Analyseverfahren.
 
-109
-
-916.161
-
-Landwirtschaft
-
 2 Bei der Entscheidung, welche Verbindungen in die Rückstandsdefinition einbezo-
 
 gen werden, sind die toxikologische Bedeutung der Verbindungen, die wahrscheinlich vorhandenen Gehalte und die Anwendbarkeit der für das Monitoring (nach der
 Zulassung) und für Überwachungszwecke vorgeschlagenen Analysemethoden zu
 berücksichtigen.
 
+110
+
+Pflanzenschutzmittelverordnung
+
 2A-6.8
+
+916.161
 
 Vorgeschlagene Wartezeiten bis zur Ernte für die
 vorgesehenen Anwendungszwecke oder Rückhaltezeiten
@@ -8662,9 +8732,9 @@ resultieren, berücksichtigt werden.
 Zusammenfassung und Bewertung des
 Rückstandsverhaltens
 
-1 Die in dieser Ziffer vorgelegten Daten müssen nach entsprechenden EU104- oder
+1 Die in dieser Ziffer vorgelegten Daten müssen nach entsprechenden EU112- oder
 
-OECD105-Richtlinien bezüglich des Formats zusammengefasst und bewertet werden.
+OECD113-Richtlinien bezüglich des Formats zusammengefasst und bewertet werden.
 Dies soll eine ausführliche und kritische Bewertung der Daten einschliessen, im
 Zusammenhang mit den jeweiligen Kriterien und Richtlinien der Bewertung und
 Entscheidungsfindung, unter besonderer Berücksichtigung der für Mensch und Tier
@@ -8678,24 +8748,7 @@ soll eine schematische Darstellung der Stoffwechselwege in Pflanzen und
 Tieren mit einer kurzen Erklärung der Verteilung und den jeweiligen chemischen
 Veränderungen vorgelegt werden.
 
-104
-
-Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
-Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
-91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
-22. April 1998.
-105 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
-Dossiers and of Summary Dossiers for Plant Protection Products and their Active
-Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
-Revision 1, March 2001.
-
-110
-
-Pflanzenschutzmittelverordnung
-
 2A-7
-
-916.161
 
 Verbleib und Verhalten in der Umwelt
 
@@ -8703,6 +8756,23 @@ Verbleib und Verhalten in der Umwelt
 
 stoffhaltige Zubereitungen müssen ausreichen, um eine Beurteilung von Verbleib
 und Verhalten des Wirkstoffs in der Umwelt und des Risikos für die nicht zu den
+112
+
+Guidelines an Criteria for Preparation and Presentation of Complete Dossiers and the
+Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
+91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
+22. April 1998.
+113 Guidelines an Criteria for Industry for the Preparation and Presentation of Complete
+Dossiers and of Summary Dossiers for Plant Protection Products and their Active
+Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
+Revision 1, March 2001.
+
+111
+
+916.161
+
+Landwirtschaft
+
 Zielgruppen gehörenden Arten zu erlauben, die dem Wirkstoff, seinen Metaboliten
 sowie seinen Abbau- und Reaktionsprodukten wahrscheinlich ausgesetzt werden,
 sofern diese toxikologisch oder für die Umwelt von Bedeutung sind.
@@ -8757,15 +8827,16 @@ ermöglicht werden.
 5 Gegebenenfalls müssen spezielle Untersuchungen über Metaboliten und Abbau-
 
 oder Reaktionsprodukte durchgeführt werden, wenn diese Stoffe ein relevantes
-Risiko für die nicht zu den Zielgruppen gehörenden Arten und die Wasser-, Boden111
+Risiko für die nicht zu den Zielgruppen gehörenden Arten und die Wasser-, Bodenund Luftqualität darstellen und ihre Auswirkungen nicht auf Grund der zum Wirkstoff vorliegenden Ergebnisse bewertet werden können. Vor der Durchführung
+dieser Untersuchungen müssen die Angaben der Ziffern 5 und 6 berücksichtigt
+werden.
+
+112
+
+Pflanzenschutzmittelverordnung
 
 916.161
 
-Landwirtschaft
-
-und Luftqualität darstellen und ihre Auswirkungen nicht auf Grund der zum Wirkstoff vorliegenden Ergebnisse bewertet werden können. Vor der Durchführung
-dieser Untersuchungen müssen die Angaben der Ziffern 5 und 6 berücksichtigt
-werden.
 6 Bei der Versuchsplanung und Datenanalyse sind geeignete statistische Verfahren
 
 zu verwenden. Alle Einzelheiten der statistischen Analyse müssen angegeben werden.
@@ -8811,13 +8882,6 @@ Desorptionsstudien verwendet werden.
 
 Korngrössenverteilung, Gehalt an organischem Kohlenstoff und pH-Wert keine
 extremen Eigenschaften aufweisen.
-
-112
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 7 Die Bodenproben müssen gemäss ISO 10381-6 (Bodenqualität – Probenahme –
 
 Leitfaden für Probenahme, Handhabung und Lagerung von Böden für die Bewertung von mikrobiellen Prozessen im Labor) genommen und behandelt werden.
@@ -8825,6 +8889,12 @@ Jegliche Abweichung ist anzugeben und zu begründen.
 8 Felduntersuchungen sollen unter Bedingungen durchgeführt werden, die der übli-
 
 chen landwirtschaftlichen Praxis möglichst nahe kommen, wobei eine Reihe von
+113
+
+916.161
+
+Landwirtschaft
+
 Bodentypen und Klimabedingungen zu berücksichtigen sind, die repräsentativ für
 die Anwendungsregion(en) sind. Bei Felduntersuchungen müssen die Witterungsbedingungen angegeben werden.
 
@@ -8876,13 +8946,6 @@ gelten nicht als nicht extrahierbare Rückstände.
 in der wirkstoffhaltige Zubereitungen verwendet werden, eine Bodenkontaminierung
 ausschliessen, beispielsweise bei Verwendung im Vorratsschutz oder bei Wundbehandlungen von Bäumen.
 2 Die Abbauwege müssen für einen Boden angegeben werden.
-
-113
-
-916.161
-
-Landwirtschaft
-
 3 Die Ergebnisse sind in Form schematischer Zeichnungen mit den jeweiligen
 Abbauwegen (Abbauschema) und in Form einer Bilanz darzustellen, die die Verteilung der radioaktiven Markierung in Abhängigkeit von der Zeit für folgende Stoffe
 zeigt:
@@ -8894,6 +8957,10 @@ Wirkstoff;
 b.
 
 CO2;
+
+114
+
+Pflanzenschutzmittelverordnung
 
 c.
 
@@ -8910,6 +8977,8 @@ nicht identifizierte, extrahierbare Verbindungen; und
 f.
 
 nicht extrahierbare Bodenrückstände.
+
+916.161
 
 4 Die Untersuchung der Abbauwege muss alle möglichen Schritte einschliessen, um
 
@@ -8936,13 +9005,6 @@ gerechtfertigt werden kann, dass der Wirkstoff wahrscheinlich nicht an der Boden
 1 Die Untersuchungen über den Abbau im Boden sollen eine bestmögliche Abschät-
 
 zung der Zeit zulassen, in der unter Laborbedingungen 50 % und 90 % des Wirkstoffs (DT50lab und DT90lab), der relevanten Metaboliten, Abbau- und Reaktionsprodukte abgebaut werden.
-
-114
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 2 Über die Abbaugeschwindigkeit im Boden unter aeroben Bedingungen ist stets zu
 
 berichten, ausser wenn die Art und Weise, in der wirkstoffhaltige Pflanzenschutzmittel verwendet werden, eine Bodenkontaminierung ausschliessen, beispielsweise
@@ -8956,9 +9018,14 @@ werden.
 b.
 
 Um den Temperatureinfluss auf den Abbau zu bestimmen, ist ein ergänzender Versuch bei 10 °C an einem Bodentyp durchzuführen, der auch für die
+115
+
+916.161
+
+Landwirtschaft
+
 Abbauuntersuchung bei 20 °C verwendet wurde, bis ein anerkanntes und
 validiertes Berechnungsmodell zur Extrapolierung der Abbaugeschwindigkeit bei niedrigen Temperaturen verfügbar ist.
-
 c.
 
 Normalerweise dauert die Untersuchung 120 Tage, sofern nicht mehr als
@@ -8997,13 +9064,6 @@ mit dem Wirkstoff abgeleitet werden.
 Zeit erlauben, nach der unter Feldbedingungen 50 % und 90 % des Wirkstoffs
 (DT50f und DT90f) abgebaut sind. Gegebenenfalls sind Angaben zu den relevanten
 Metaboliten, Abbau- und Reaktionsprodukten zu machen.
-
-115
-
-916.161
-
-Landwirtschaft
-
 2 Die Untersuchungen müssen immer durchgeführt werden, wenn der bei 20ºC und
 
 bei einer Bodenfeuchte entsprechend einem pF-Wert von 2−2.5 (Saugspannung)
@@ -9018,6 +9078,12 @@ DT50lab-Wert grösser als 90 Tage ist.
 malerweise vier unterschiedliche Bodentypen) fortgeführt werden, bis mehr als 90 %
 der Aufwandmenge abgebaut sind. Diese Untersuchungen dauern höchstens
 24 Monate.
+116
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 5 Die Untersuchungen über Bodenrückstände sollen eine Abschätzung der Rückstandsgehalte ermöglichen, die im Boden bei der Ernte oder zum Zeitpunkt der
 Aussaat oder des Auspflanzens der Folgekultur vorhanden sind:
 
@@ -9056,13 +9122,7 @@ b.
 
 Es sind Langzeit-Felduntersuchungen an zwei relevanten Böden unter Einbeziehung von Mehrfachanwendungen durchzuführen.
 
-116
-
-Pflanzenschutzmittelverordnung
-
 2A-7.1.2
-
-916.161
 
 Adsorption und Desorption
 
@@ -9081,9 +9141,14 @@ werden.
 
 relevanten Metaboliten, Abbau- und Reaktionsprodukte zu berichten, die zu irgendeinem Zeitpunkt in Untersuchungen zum Abbau im Boden mit mehr als 10 % der
 aufgewendeten Wirkstoffmenge auftreten.
+117
+
+916.161
 
 2A-7.1.3
 2A-7.1.3.1
+
+Landwirtschaft
 
 Mobilität im Boden
 Säulenversickerungsuntersuchungen
@@ -9121,13 +9186,7 @@ gesonderte Untersuchungen über die Metaboliten, Abbau- und Reaktionsprodukte ge
 Wirkstoffs und seiner Metaboliten bestimmt werden, um sicherzustellen, dass zum
 Zeitpunkt der Versickerung ein entsprechendes Spektrum der Metaboliten vorhanden ist.
 
-117
-
-916.161
-
 2A-7.1.3.3
-
-Landwirtschaft
 
 Lysimeteruntersuchungen oder Felduntersuchungen
 zur Versickerung
@@ -9156,9 +9215,15 @@ gemäss Anhang 3 Teil A Ziffer 9 ermittelt wurden, zu berücksichtigen sind.
 
 Planung der Versuchsanlage und der Einzeluntersuchungen ist sorgfältig
 durchzuführen, damit die gewonnenen Ergebnisse für Abschätzungszwecke verwendet werden können. Die Untersuchungen sollen den realistisch ungünstigsten Fall
+
+118
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 abdecken, wobei Bodentyp, Klimabedingungen, Aufwandmenge sowie Häufigkeit
 und Zeitraum der Anwendung zu berücksichtigen sind.
-
 4 Das Wasser, das aus der Bodensäule austritt, muss in geeigneten Abständen analy-
 
 siert werden, während die Rückstände im Pflanzenmaterial bei der Ernte zu bestimmen sind. Bei Versuchsende müssen die Rückstände im Bodenprofil in mindestens
@@ -9187,12 +9252,6 @@ Verbleib und Verhalten im Wasser und in der Luft
 
 Die vorgelegten und die weiteren massgeblichen Daten und Angaben über eine oder
 mehrere wirkstoffhaltige Zubereitungen müssen ausreichen, um Folgendes festzustellen oder abzuschätzen:
-118
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 a.
 
 Persistenz in Wassersystemen (Bodensediment und Wasser einschliesslich
@@ -9220,6 +9279,11 @@ chemischem zu biologischem Abbau) zu ermitteln;
 b.
 
 gegebenenfalls die einzelnen vorhandenen Bestandteile zu ermitteln;
+119
+
+916.161
+
+Landwirtschaft
 
 c.
 
@@ -9256,12 +9320,6 @@ produkte durchzuführen, die zu irgendeinem Zeitpunkt mit mehr als 10 % der aufg
 
 Ziffer 2.9.2 und Ziffer 2.9.3.
 
-119
-
-916.161
-
-Landwirtschaft
-
 2A-7.2.1.3 Biologischer Abbau
 2A-7.2.1.3.1 Leichte biologische Abbaubarkeit
 Diese Untersuchung muss stets durchgeführt werden, es sei denn, sie wird gemäss
@@ -9272,7 +9330,13 @@ verlangt.
 Über die Untersuchung muss berichtet werden, sofern nicht gerechtfertigt werden
 kann, dass das Oberflächenwasser keinesfalls kontaminiert werden kann.
 
+120
+
+Pflanzenschutzmittelverordnung
+
 2A-7.2.1.4
+
+916.161
 
 Abbau in der gesättigten Zone
 
@@ -9305,13 +9369,7 @@ Die verfügbaren Daten zur Überwachung über den Verbleib und das Verhalten des
 Wirkstoffs und der relevanten Metaboliten, Abbau- und Reaktionsprodukte sind
 anzugeben.
 
-120
-
-Pflanzenschutzmittelverordnung
-
 2A-8
-
-916.161
 
 Ökotoxikologische Untersuchungen
 
@@ -9330,6 +9388,11 @@ a.
 
 entscheiden zu können, ob der Wirkstoff in Anhang 1 aufgenommen werden
 kann;
+121
+
+916.161
+
+Landwirtschaft
 
 b.
 
@@ -9372,13 +9435,6 @@ und ihre Verwendung Auskunft über die Art und das Ausmass einer möglichen
 Exposition geben. Die gemäss den Ziffern 5.1−5.8 vorgelegten toxikokinetischen
 und toxikologischen Untersuchungen und Angaben liefern wichtige Informationen
 über die Toxizität für Wirbeltiere und die daran beteiligten Mechanismen.
-
-121
-
-916.161
-
-Landwirtschaft
-
 5 Es sind bei der Versuchsplanung und Datenanalyse geeignete statistische Verfah-
 
 ren zu verwenden. Alle Einzelheiten der statistischen Analyse müssen angegeben
@@ -9397,9 +9453,16 @@ Werden Untersuchungen mit einem im Labor oder in einer Versuchsanlage
 hergestellten Wirkstoff durchgeführt, so müssen sie mit dem Wirkstoff in
 seiner später hergestellten Form wiederholt werden, sofern nicht nachgewiesen werden kann, dass die verwendete Testsubstanz für die Zwecke der
 Umweltprüfung und -bewertung im Wesentlichen gleich beschaffen ist. In
-Zweifelsfällen sind geeignete Zusatzstudien durchzuführen, die als Grundlage für die Entscheidung dienen, ob die Untersuchungen wiederholt werden
-müssen.
+Zweifelsfällen sind geeignete Zusatzstudien durchzuführen, die als Grund-
 
+122
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+lage für die Entscheidung dienen, ob die Untersuchungen wiederholt werden
+müssen.
 c.
 
 Bei Untersuchungen, in denen die Wirkstoffapplikation über einen bestimmten Zeitraum erfolgt, ist vorzugsweise eine einzelne Wirkstoffpartie zu verwenden, sofern die Wirkstoffstabilität dies erlaubt. Werden für eine Untersuchung unterschiedliche Dosierungen benötigt, so ist die Beziehung zwischen Dosis und nachteiliger Auswirkung anzugeben.
@@ -9424,14 +9487,8 @@ erhaltenen Versuchsergebnisse, einschliesslich der intrinsischen Toxizität und 
 die Toxizität beeinflussenden Faktoren beurteilt werden kann, ist in den unterschiedlichen Toxizitätsversuchen, sofern möglich, stets der gleiche Stamm (oder
 aufgezeichnete Ursprung) der jeweiligen Arten zu verwenden.
 
-122
-
-Pflanzenschutzmittelverordnung
-
 2A-8.1
 2A-8.1.1
-
-916.161
 
 Auswirkungen auf Vögel
 Akute orale Toxizität
@@ -9451,7 +9508,15 @@ nicht über 2000 mg/kg Körpergewicht liegen.
 
 Kurzzeittoxizität bei Aufnahme mit dem Futter
 
-1 Die Untersuchung muss die Kurzzeittoxizität bei Aufnahme mit dem Futter (LC50Werte, geringste tödliche Dosis (LLC), gegebenenfalls wirkungsfreie Konzentrationen (NOEC), Ansprech- und Erholungszeiten) beschreiben und die relevanten
+1 Die Untersuchung muss die Kurzzeittoxizität bei Aufnahme mit dem Futter (LC50Werte, geringste tödliche Dosis (LLC), gegebenenfalls wirkungsfreie Konzentratio-
+
+123
+
+916.161
+
+Landwirtschaft
+
+nen (NOEC), Ansprech- und Erholungszeiten) beschreiben und die relevanten
 pathologischen Gesamtbefunde einbeziehen.
 2 Die Toxizität bei Aufnahme (5 Tage) des Wirkstoffs mit dem Futter muss stets an
 
@@ -9475,13 +9540,7 @@ tionstoxizität des Wirkstoffs an Vögeln ermittelt werden.
 untersucht werden, sofern nicht nachgewiesen werden kann, dass eine andauernde
 oder wiederholte Exposition von adulten Tieren oder Nistplätzen während der Brutzeit unwahrscheinlich ist.
 
-123
-
-916.161
-
 2A-8.2
-
-Landwirtschaft
 
 Auswirkungen auf Wasserlebewesen
 
@@ -9489,7 +9548,7 @@ Auswirkungen auf Wasserlebewesen
 
 für jeden Wirkstoff selbst dann vorgelegt werden, wenn nicht zu erwarten ist, dass
 das Pflanzenschutzmittel mit diesem Wirkstoff bei bestimmungsgemässer Verwendung in das Oberflächenwasser gelangen kann. Diese Daten sind gemäss den
-Bestimmungen der Artikel 8−14 ChemV106 und von Anhang 4 dieser Verordnung
+Bestimmungen der Artikel 8−14 ChemV114 und von Anhang 4 dieser Verordnung
 zur Einstufung des Wirkstoffs erforderlich.
 2 Die vorgelegten Informationen müssen durch Analysedaten zur Konzentration der
 
@@ -9507,6 +9566,17 @@ bachteten Auswirkungen liefern.
 3 Die akute Toxizität des Wirkstoffs muss für die Regenbogenforelle (Oncorhynchus
 
 mykiss) und für eine Warmwasserfischart bestimmt werden. Müssen Untersuchungen mit Metaboliten, Abbau- oder Reaktionsprodukten durchgeführt werden, so
+
+114
+
+124
+
+SR 813.11
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 muss die Art verwendet werden, die beim Test mit dem Wirkstoff am empfindlichsten reagiert hat.
 
 2A-8.2.2
@@ -9540,17 +9610,8 @@ wenn die Substanz in Wasser oder im Sediment stabil ist (DT90 > 100 Tage).
 wenn eine Toxizitätsuntersuchung an den Jungstadien von Fischen oder eine
 Lebenszyklusuntersuchung an Fischen durchgeführt wurde. Eine Untersuchung an
 den Jungstadien von Fischen ist nicht erforderlich, wenn eine Lebenszyklusuntersuchung an Fischen durchgeführt wurde.
-106
-
-124
-
-SR 813.11
-
-Pflanzenschutzmittelverordnung
 
 2A-8.2.2.1
-
-916.161
 
 Toxizität bei Jungfischen
 
@@ -9570,7 +9631,13 @@ Toxizität bei Jungstadien von Fischen
 Die Untersuchung muss Angaben über die Auswirkungen auf die Entwicklung, das
 Wachstum und das Verhalten, den NOEC-Wert sowie Einzelheiten zu den beobachteten Auswirkungen auf die Jungstadien von Fischen liefern.
 
+125
+
+916.161
+
 2A-8.2.2.3
+
+Landwirtschaft
 
 Lebenszyklusuntersuchungen an Fischen
 
@@ -9605,13 +9672,7 @@ Untersuchung liefert die akute Toxizität des Wirkstoffs nach 24 und
 
 akute Toxizität muss stets an Daphnia (vorzugsweise Daphnia magna)
 bestimmt werden. Sollen wirkstoffhaltige Pflanzenschutzmittel direkt in/an Oberflächengewässern verwendet werden, so sind zusätzliche Angaben für mindestens eine
-repräsentative Art jeder der folgenden Gruppen vorzulegen: Wasserinsekten, was125
-
-916.161
-
-Landwirtschaft
-
-serbewohnende Krebstiere (eine nicht mit Daphnia verwandte Art) und wasserbewohnende Schnecken.
+repräsentative Art jeder der folgenden Gruppen vorzulegen: Wasserinsekten, wasserbewohnende Krebstiere (eine nicht mit Daphnia verwandte Art) und wasserbewohnende Schnecken.
 
 2A-8.2.5
 
@@ -9629,6 +9690,13 @@ eintreten (NOEC), sowie Einzelheiten der beobachteten Auswirkungen liefern.
 Auswirkungen auf das Algenwachstum
 
 1 Die Untersuchung muss die EC50-Werte für das Wachstum und die Wachstumsrate, NOEC-Werte und die Einzelheiten der beobachteten Auswirkungen ergeben.
+
+126
+
+916.161
+
+Pflanzenschutzmittelverordnung
+
 2 Mögliche
 
 Auswirkungen der Wirkstoffe auf das Algenwachstum sind stets
@@ -9659,12 +9727,6 @@ sind.
 Wasserpflanzen
 
 Bei Herbiziden muss eine Untersuchung an Wasserpflanzen durchgeführt werden.
-
-126
-
-916.161
-
-Pflanzenschutzmittelverordnung
 
 2A-8.3
 2A-8.3.1
@@ -9704,6 +9766,12 @@ e.
 
 zur Wundbehandlung;
 
+127
+
+916.161
+
+Landwirtschaft
+
 f.
 
 als Köder für Nager;
@@ -9719,7 +9787,7 @@ Fütterungsversuch mit Bienenlarven
 1 Diese Untersuchung muss ausreichende Daten zur Bewertung möglicher Risiken
 
 des Pflanzenschutzmittels für die Larven der Honigbiene erbringen.
-2 Die Untersuchung ist durchzuführen107, wenn der Wirkstoff als Wachstumsförde-
+2 Die Untersuchung ist durchzuführen115, wenn der Wirkstoff als Wachstumsförde-
 
 rer wirken könnte, sofern nicht gerechtfertigt werden kann, dass Bienenlarven wahrscheinlich nicht exponiert werden.
 
@@ -9737,18 +9805,6 @@ beurteilen zu können.
 Die für diese Arten gewonnenen Informationen können auch dazu genutzt werden,
 um die potenzielle Toxizität für andere nicht zu den Zielgruppen gehörenden Arten
 zu bestimmen, die das gleiche Umweltsegment bewohnen. Diese Angaben werden
-107
-
-Z. B. P.A. Oomen, A. de Ruijter und J. van der Steen: Method for honeybee brood
-feeding tests with insect growth-regulating insecticides. EPPO-Bulletin, Band 22,
-613–616, 1992. Der Text dieser Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel, 3003 Bern erhältlich.
-
-127
-
-916.161
-
-Landwirtschaft
-
 für alle Wirkstoffe verlangt, sofern die wirkstoffhaltigen Zubereitungen nicht ausschliesslich in Situationen angewandt werden, in denen zu den Zielgruppen gehörende Arthropoden nicht exponiert werden, beispielsweise:
 a.
 
@@ -9774,10 +9830,22 @@ zwei weitere Arten, die für die vorgesehene Anwendung des Wirkstoffs relevant
 sind, untersucht werden.
 5 Sie sollen die beiden anderen funktionalen Hauptgruppen, boden- und blattbewoh-
 
-nende Räuber, repräsentieren. Werden an Arten, die für die vorgesehene Verwendung des Wirkstoffs relevant sind, Auswirkungen festgestellt, so können weitere
+nende Räuber, repräsentieren. Werden an Arten, die für die vorgesehene Verwen115
+
+128
+
+Z. B. P.A. Oomen, A. de Ruijter und J. van der Steen: Method for honeybee brood
+feeding tests with insect growth-regulating insecticides. EPPO-Bulletin, Band 22,
+613–616, 1992. Der Text dieser Richtlinie ist bei der Zulassungsstelle für Pflanzenschutzmittel, 3003 Bern erhältlich.
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
+dung des Wirkstoffs relevant sind, Auswirkungen festgestellt, so können weitere
 Untersuchungen im erweiterten Laborversuch/im Halbfreiland durchgeführt werden.
 Die entsprechenden Testarten können anhand der Vorschläge ausgewählt werden,
-die im Dokument der SETAC – Guidance document on regulatory testing procedures for pesticides with non-target arthropods108 – aufgeführt sind. Die Untersuchungen sind mit einer Aufwandmenge durchzuführen, die der höchsten unter Freilandbedingungen empfohlenen Menge entspricht.
+die im Dokument der SETAC – Guidance document on regulatory testing procedures for pesticides with non-target arthropods116 – aufgeführt sind. Die Untersuchungen sind mit einer Aufwandmenge durchzuführen, die der höchsten unter Freilandbedingungen empfohlenen Menge entspricht.
 
 2A-8.4
 2A-8.4.1
@@ -9786,12 +9854,10 @@ Auswirkungen auf Regenwürmer
 Akute Toxizität
 
 1 Mit dieser Untersuchung muss der LC50-Wert des Wirkstoffs für Regenwürmer,
-
 sowie gegebenenfalls die höchste Konzentration, bei der noch keine Mortalität
 auftritt, und die geringste Konzentration, die 100 % Mortalität bewirkt, festgestellt
 werden. Sie muss daneben alle beobachteten morphologischen Auswirkungen und
 Auswirkungen auf das Verhalten einbeziehen.
-
 2 Die Auswirkungen auf Regenwürmer sind zu untersuchen, wenn wirkstoffhaltige
 
 Zubereitungen auf den Boden aufgebracht werden oder ihn kontaminieren können.
@@ -9803,17 +9869,6 @@ Subletale Auswirkungen
 1 Die Untersuchung muss den NOEC-Wert und die Auswirkungen auf Wachstum,
 
 Reproduktion und Verhalten liefern.
-108
-
-128
-
-Aus dem Seminar ESCORT (European Standard Characteristics of beneficials Regulatory
-Testing), 28.–30. März 1994, ISBN 0-9522535-2-6.
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 2 Wenn erwartet werden kann, dass Regenwürmer auf Grund der beabsichtigten
 
 Verwendungsweise der wirkstoffhaltigen Zubereitungen oder auf Grund ihres Verbleibs und Verhaltens im Boden (DT90 > 100 Tage) dem Wirkstoff oder grösseren
@@ -9833,7 +9888,18 @@ Wirkstoffs auf die Aktivität der Bodenmikroorganismen bezüglich der Stickstoff
 
 2 Die Untersuchung ist durchzuführen, wenn wirkstoffhaltige Zubereitungen auf den
 
-Boden ausgebracht werden oder den Boden bei der praktischen Anwendung kontaminieren können. Sind die Wirkstoffe in Zubereitungen zur Bodensterilisation enthalten, müssen die Untersuchungen so angelegt sein, dass die Wiederfindungsraten
+Boden ausgebracht werden oder den Boden bei der praktischen Anwendung kontaminieren können. Sind die Wirkstoffe in Zubereitungen zur Bodensterilisation ent116
+
+Aus dem Seminar ESCORT (European Standard Characteristics of beneficials Regulatory
+Testing), 28.–30. März 1994, ISBN 0-9522535-2-6.
+
+129
+
+916.161
+
+Landwirtschaft
+
+halten, müssen die Untersuchungen so angelegt sein, dass die Wiederfindungsraten
 nach der Behandlung ermittelt werden können.
 3 Die Proben müssen aus Ackerboden frisch genommen werden. Der Boden darf in
 
@@ -9859,12 +9925,6 @@ Auswirkungen auf die biologische Abwasseraufbereitung
 
 Die nachteiligen Auswirkungen auf die biologische Abwasseraufbereitung sind
 anzugeben, wenn Klärwerke durch die Verwendung wirkstoffhaltiger Pflanzenschutzmittel kontaminiert werden können.
-
-129
-
-916.161
-
-Landwirtschaft
 
 2A-9
 
@@ -9892,7 +9952,13 @@ d.
 
 Sicherheitshinweise (S-Sätze).
 
+130
+
+Pflanzenschutzmittelverordnung
+
 2A-11
+
+916.161
 
 Unterlagen im Sinne des Anhangs 3 Teil A für ein
 repräsentatives Pflanzenschutzmittel
@@ -9940,8 +10006,9 @@ Antibiotika und andere antimikrobielle Stoffe
 2B-3.4
 2B-3.5
 2B-3.6
-
-130
+2B-3.7
+2B-3.8
+2B-3.9
 
 Weitere Informationen über den Mikroorganismus
 Wirkungsart
@@ -9952,15 +10019,6 @@ Angaben über das Vorliegen oder die potenzielle Entwicklung einer
 Resistenz des (der) Zielorganismus(-men)
 Methoden zur Verhinderung des Virulenzverlustes bei Stammkulturen des
 Mikroorganismus
-
-Pflanzenschutzmittelverordnung
-
-2B-3.7
-2B-3.8
-2B-3.9
-
-916.161
-
 Empfohlene Massnahmen und Sicherheitsvorkehrungen für die
 Hantierung, Lagerung, Beförderung oder für den Brandfall
 Vernichtungs- bzw. Dekontaminierungsverfahren
@@ -9981,7 +10039,6 @@ nicht lebensfähigen) Rückständen
 2B-5.3
 2B-5.4
 2B-5.5
-2B-5.6
 
 Auswirkungen auf die menschliche Gesundheit
 Basisangaben
@@ -9989,6 +10046,14 @@ Basisuntersuchungen
 Spezifische Toxizitäts-, Pathogenitäts- und Infektiositätsuntersuchungen
 In-vivo-Untersuchungen somatischer Zellen
 Gentoxizität – In-vivo-Untersuchungen von Keimzellen
+131
+
+916.161
+
+Landwirtschaft
+
+2B-5.6
+
 Zusammenfassung: Toxizität, Pathogenität und Infektiosität bei Säugetieren und allgemeine Bewertung
 
 2B-6
@@ -10040,13 +10105,6 @@ ordnung definiert.
 2 Angaben zu Mikroorganismen, für die ein Gesuch um Aufnahme in Anhang 1
 
 gestellt wird, sollen durch einschlägige Sachkenntnisse und fachliterarische Hinweise begründet werden.
-
-131
-
-916.161
-
-Landwirtschaft
-
 a.
 
 Die wichtigsten und nützlichsten Angaben ergeben sich aus der Charakterisierung und Identifizierung des Mikroorganismus. Sie sind festgelegt in den
@@ -10060,9 +10118,15 @@ den vorgeschlagenen Anwendungsbedingungen weder auf die Gesundheit
 von Mensch und Tier noch auf das Grundwasser noch auf die Umwelt
 nachteilig auswirkt.
 
+132
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 3 Die verlangten Angaben sind nach verfügbaren Testrichtlinien zu ermitteln, die
 
-von der Zulassungsstelle anerkannt wurden (z.B. nach den USEPA-Richtlinien109).
+von der Zulassungsstelle anerkannt wurden (z.B. nach den USEPA-Richtlinien117).
 Die für chemische Pflanzenschutzmittel anerkannten und validierten Prüfrichtlinien
 müssen dahingehend angepasst werden, dass sie auch für Mikroorganismen geeignet
 sind. Die Tests sollen an lebensfähigen Mikroorganismen und gegebenenfalls an
@@ -10076,7 +10140,7 @@ Labor oder in einer Pilotanlage produzierten Mikroorganismen durchgeführt, so
 müssen sie mit industriell hergestellten Mikroorganismen wiederholt werden, es sei
 denn, es kann nachgewiesen werden, dass für Test und Beurteilung im Wesentlichen
 dasselbe Testmaterial verwendet wird.
-5 Soweit der Mikroorganismus im Sinne der FrsV110 gentechnisch verändert wurde,
+5 Soweit der Mikroorganismus im Sinne der FrsV118 gentechnisch verändert wurde,
 ist eine Kopie der ausgewerteten Daten über die Bewertung des Umweltrisikos nach
 Anhang 4 der Freisetzungsverordnung vorzulegen.
 6 Die Daten müssen nach geeigneten statistischen Methoden analysiert werden. Alle
@@ -10087,19 +10151,6 @@ vorzugsweise, und sofern die Stabilität dies erlaubt, eine einzelne Charge des 
 Mikroorganismuscharge durchgeführt, so muss die Ähnlichkeit der verschiedenen
 Chargen bestätigt werden. Setzt eine Untersuchung unterschiedliche Dosierungen
 voraus, so ist das Verhältnis Dosis und Schadwirkung anzugeben.
-
-109
-
-USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
-(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
-110 SR 814.911
-
-132
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 8 Ist
 
 die Pflanzenschutzwirkung bekanntermassen das Ergebnis der Restwirkung
@@ -10112,7 +10163,19 @@ Identität des Mikroorganismus
 
 Identifizierung und Charakterisierung liefern die wichtigsten Angaben zum Mikroorganismus und sind ein Schlüsselelement der Beschlussfassung.
 
+117
+
+USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
+(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
+118 SR 814.911
+
+133
+
+916.161
+
 2B-1.1
+
+Landwirtschaft
 
 Gesuchstellerin
 
@@ -10144,13 +10207,6 @@ hinterlegt werden und über eine Aufnahmenummer verfügen; die jeweiligen Einzel
 
 wird, muss auf Artenebene identifiziert und benannt werden, d.h. sein wissenschaftlicher Name und seine taxonomische Einstufung (nach Familie, Geschlecht, Art,
 Stamm, Serotyp, Pathovar) oder eine andere massgebliche Bezeichnung sind mitzuteilen.
-
-133
-
-916.161
-
-Landwirtschaft
-
 3 Ferner ist anzugeben, ob der Mikroorganismus:
 
 a.
@@ -10168,11 +10224,22 @@ eine natürliche oder künstliche Mutante ist;
 
 d.
 
-nach den in Anhang IA Teil 2 oder IB der Richtlinie 2001/18/EG111 vorgesehenen Verfahren modifiziert wurde.
+nach den in Anhang IA Teil 2 oder IB der Richtlinie 2001/18/EG119 vorgesehenen Verfahren modifiziert wurde.
 
 4 In den Fällen nach den Buchstaben c und d sind alle bekannten Unterschiede
 
 zwischen dem modifizierten Mikroorganismus und dem Elternwildstamm anzugeben.
+
+119
+
+134
+
+Abl. L 106 vom 17.4.2001, S. 1.
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 5 Zur Identifizierung und Charakterisierung des Mikroorganismus auf Stammebene
 
 sollen die am besten geeigneten Verfahren angewandt werden. Es ist anzugeben,
@@ -10201,17 +10268,7 @@ sind die Angaben der Zulassungsstelle erneut vorzulegen, sobald sich die industr
 Grossproduktion stabilisiert hat und wenn Änderungen im Produktionsablauf eine
 Änderung der Reinheitsspezifikation nach sich ziehen.
 
-111
-
-134
-
-Abl. L 106 vom 17.4.2001, S. 1.
-
-Pflanzenschutzmittelverordnung
-
 2B-1.4.2
-
-916.161
 
 Identität und Gehalt an Verunreinigungen, Zusätzen
 und kontaminierenden Mikroorganismen
@@ -10234,6 +10291,13 @@ Einleitung identifiziert und charakterisiert werden.
 4 Gegebenenfalls sind genaue Angaben über alle Bestandteile (Kondensate, Nähr-
 
 medien usw.) mitzuteilen.
+
+135
+
+916.161
+
+Landwirtschaft
+
 5 Im
 
 Falle chemischer Verunreinigungen, die für die menschliche Gesundheit
@@ -10267,13 +10331,8 @@ Historischer Hintergrund
 
 Der historische Hintergrund des Mikroorganismus und seiner Verwendung (in
 Tests/Forschungsvorhaben oder zu kommerziellen Zwecken) ist zu erläutern.
-135
-
-916.161
 
 2B-2.1.2
-
-Landwirtschaft
 
 Ursprung und natürliches Vorkommen
 
@@ -10286,11 +10345,21 @@ auf Stammebene anzugeben.
 2 Bei
 
 Mutanten oder genetisch veränderten Mikroorganismen (im Sinne von
-Anhang IA Teil 2 oder IB der Richtlinie 2001/18/EG112) sollen genaue Angaben zur
+Anhang IA Teil 2 oder IB der Richtlinie 2001/18/EG120) sollen genaue Angaben zur
 Produktion und Isolierung und zu den Verfahren ihrer Abgrenzung vom Elternwildstamm mitgeteilt werden.
+
+120
+
+136
+
+Abl. L 106 vom 17.4.2001, S. 1.
+
+Pflanzenschutzmittelverordnung
 
 2B-2.2
 2B-2.2.1
+
+916.161
 
 Angaben zum (zu den) Zielorganismus(-men)
 Beschreibung des (der) Zielorganismus(-men)
@@ -10320,17 +10389,7 @@ diese Translokation erfolgt.
 vorgeschlagenen Anwendungsbedingungen die Infektionsdosis (d.h. die Dosis mit
 der erwünschten infektionsinduzierenden Wirkung auf die Zielart) und die Übertragungsfähigkeit (d.h. die Möglichkeit der Ausbreitung des Mikroorganismus innerhalb der Zielpopulation, aber auch zwischen verschiedenen Zielarten) anzugeben.
 
-112
-
-136
-
-Abl. L 106 vom 17.4.2001, S. 1.
-
-Pflanzenschutzmittelverordnung
-
 2B-2.3
-
-916.161
 
 Wirtsspektren und Auswirkungen auf andere Arten
 als den Zielschadorganismus
@@ -10347,6 +10406,12 @@ in sie einzudringen, sowie Angaben zur Pathogenität. Ebenfalls mitzuteilen sind
 Fälle von durch den Wirkstoff oder seine Produkte verursachten Haut-, Augen- oder
 Atemorganreizungen bei Mensch und Tier sowie Angaben zur Allergieerzeugung
 bei Hautkontakt oder Inhalation.
+
+137
+
+916.161
+
+Landwirtschaft
 
 2B-2.4
 
@@ -10384,12 +10449,6 @@ spezifischer Virulenzfaktoren sind anzugeben.
 
 den, einschliesslich der tiefsten, höchsten und optimalen Temperatur. Diese Angaben sind für Untersuchungen der Auswirkungen auf die menschliche Gesundheit
 (Ziff. 5) besonders nützlich.
-137
-
-916.161
-
-Landwirtschaft
-
 4 Etwaige Auswirkungen von Faktoren wie Temperatur, UV-Strahlen, pH-Wert und
 
 Präsenz bestimmter Stoffe auf die Stabilität relevanter Toxine sind anzugeben.
@@ -10409,8 +10468,13 @@ Arten vorzulegen, von denen bekannt ist, dass sie für Menschen, Tiere, Kulturpf
 sowie über die Art der jeweiligen Erkrankung. Es ist anzugeben, ob – und wenn ja,
 auf welche Weise – der aktive Mikroorganismus klar von den pathogenen Arten
 abgegrenzt werden kann.
+138
+
+Pflanzenschutzmittelverordnung
 
 2B-2.7
+
+916.161
 
 Genetische Stabilität und Einflussfaktoren
 
@@ -10441,12 +10505,6 @@ Arten vorzulegen.
 2 Die Bedingungen, unter denen der Mikroorganismus den (die) Metaboliten (und
 
 insbesondere das [die] Toxin[e]) produziert, sind zu beschreiben.
-138
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 3 Alle verfügbaren Informationen über den Mechanismus, mit dem die Mikroorga-
 
 nismen ihre Metabolitenproduktion regulieren, sind mitzuteilen. Ebenso sind alle
@@ -10467,7 +10525,13 @@ werden, ist in jedem Stadium der Entwicklung eines mikrobiologischen Pflanzensch
 für Mensch bzw. Tier nicht gesundheitsschädlich ist oder dass er seine Resistenz
 gegen Antibiotika oder andere antimikrobielle Stoffe nicht übertragen kann.
 
+139
+
+916.161
+
 2B-3
+
+Landwirtschaft
 
 Weitere Informationen über den Mikroorganismus
 
@@ -10508,12 +10572,6 @@ Kontrolle von Milben;
 e.
 
 Kontrolle von Insekten;
-
-139
-
-916.161
-
-Landwirtschaft
 
 f.
 
@@ -10557,7 +10615,13 @@ f.
 
 anderer Anwendungsbereich (genau angeben).
 
+140
+
+Pflanzenschutzmittelverordnung
+
 2B-3.3
+
+916.161
 
 Zu schützende oder zu behandelnde Kulturen
 oder Erzeugnisse
@@ -10584,13 +10648,7 @@ der Qualitätssicherung der Produktion müssen mitgeteilt werden.
 
 die Testverfahren für die Standardisierung, Haltbarkeit und Reinheit des Mikroorganismus sind zu beschreiben und zu spezifizieren (z.B. HACCP-Konzept).
 
-140
-
-Pflanzenschutzmittelverordnung
-
 2B-3.5
-
-916.161
 
 Angaben über das Vorliegen oder
 die potenzielle Entwicklung einer Resistenz
@@ -10613,7 +10671,13 @@ verhindert wird.
 denen sich verhindern lässt, dass der Mikroorganismus seine Wirkung auf die Zielart
 verliert.
 
+141
+
+916.161
+
 2B-3.7
+
+Landwirtschaft
 
 Empfohlene Massnahmen und Sicherheitsvorkehrungen
 für die Hantierung, Lagerung, Beförderung
@@ -10640,13 +10704,7 @@ Massnahmen für den Fall eines Unfalls
 Es ist mitzuteilen, nach welchen Verfahren der Mikroorganismus im Falle eines
 Unfalls für die Umwelt (z.B. Wasser oder Boden) unschädlich gemacht wird.
 
-141
-
-916.161
-
 2B-4
-
-Landwirtschaft
 
 Analyseverfahren
 
@@ -10670,6 +10728,13 @@ werden.
 4 Soweit praktisch möglich, müssen die Methoden einfach sein, möglichst wenig
 
 Kosten verursachen und mit allgemein verfügbaren Geräten durchzuführen sein.
+
+142
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 5 Für
 
 Methoden, die zur Analyse von Mikroorganismen und ihren Rückständen
@@ -10713,12 +10778,6 @@ Mikroorganismen in bedeutsamen Mengen gebildet werden und nach deren
 Verschwinden zurückbleiben und für die Gesundheit von Mensch und Tier
 und/oder die Umwelt bedenklich sind.
 
-142
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
 7 Folgende Proben sind zur Verfügung zu stellen:
 
 a.
@@ -10753,6 +10812,11 @@ c.
 
 Methoden zur Differenzierung einer Mutante des Mikroorganismus vom
 Elternwildstamm;
+143
+
+916.161
+
+Landwirtschaft
 
 d.
 
@@ -10790,13 +10854,8 @@ mus(-men) und relevanter Metaboliten (insbesondere Toxine) auf und/oder in Kultu
 
 produkten, z.B. durch Testen von Exponentialkulturen und Kulturüberständen in
 einer Tierzellkultur, sind ebenfalls anzugeben.
-143
-
-916.161
 
 2B-5
-
-Landwirtschaft
 
 Auswirkungen auf die menschliche Gesundheit
 
@@ -10816,8 +10875,14 @@ Wasser bewerten zu können. Die mitgeteilten Angaben müssen ferner ausreichen,
 um:
 a.
 
+144
+
 entscheiden zu können, ob der Mikroorganismus in Anhang 1 aufgenommen
 werden kann oder nicht;
+
+Pflanzenschutzmittelverordnung
+
+916.161
 
 b.
 
@@ -10846,9 +10911,9 @@ Einheiten (colony forming units) je kg Körpergewicht (cfu/kg) oder in anderen
 geeigneten Einheiten anzugeben.
 5 Der Mikroorganismus muss in einem stufenweisen Verfahren beurteilt werden:
 
-a.
+121
 
-144
+a.
 
 Die erste Stufe (Stufe I) umfasst Basisangaben und Basisuntersuchungen,
 die bei allen Mikroorganismen durchzuführen sind. Das jeweilige Testprogramm wird auf der Grundlage von Expertenwissen auf Fallbasis festgelegt.
@@ -10857,12 +10922,8 @@ und/oder pathologischen Experimenten mit Versuchstieren erforderlich, es
 sei denn, die Gesuchstellerin kann auf der Grundlage früherer Informationen
 nachweisen, dass der Mikroorganismus unter den vorgeschlagenen Anwendungsbedingungen für Mensch und Tier nicht gesundheitsschädigend ist. Bis
 auf internationaler Ebene spezifische Richtlinien anerkannt sind, sind die erforderlichen Informationen nach den bisher existierenden Testrichtlinien
+(z.B. US-EPA-OPPTS-Richtlinien, Series 885 Microbial Pesticide Test Guidelines121) zu erarbeiten.
 
-Pflanzenschutzmittelverordnung
-
-916.161
-
-(z.B. US-EPA-OPPTS-Richtlinien, Series 885 Microbial Pesticide Test Guidelines113) zu erarbeiten.
 b.
 
 Untersuchungen in Stufe II sind immer dann durchzuführen, wenn aus den
@@ -10870,6 +10931,15 @@ Tests der Stufe I eine gesundheitliche Schädigung hervorgeht. In welcher
 Form diese Untersuchungen erfolgen, hängt von der in Stufe I festgestellten
 Wirkung ab. Bevor die Untersuchungen durchgeführt werden, muss die
 Gesuchstellerin die Zustimmung der Zulassungsstelle zur Art der Studie einholen.
+
+USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
+(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
+
+145
+
+916.161
+
+Landwirtschaft
 
 Stufe I
 2B-5.1
@@ -10886,7 +10956,7 @@ Medizinische Angaben
 1 Soweit
 
 verfügbar und vorbehältlich den Bestimmungen der Verordnung vom
-25. August 1999114 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor
+25. August 1999122 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor
 Gefährdung durch Mikroorganismen (SAMV) sind praxisbezogene Daten und
 Angaben, die zum Erkennen von Infektions- und Krankheitssymptomen von Belang
 sind, sowie Daten und Angaben über die Wirksamkeit der ersten Hilfe und therapeutischer Massnahmen zu übermitteln. Soweit von Belang, ist auch die Wirksamkeit potenzieller Antagonisten zu untersuchen und mitzuteilen, und gegebenenfalls
@@ -10909,18 +10979,6 @@ Daten können nach zufälliger oder beruflich bedingter Exposition ermittelt wer
 wachung des Betriebspersonals sowie genaue Angaben zum Programmkonzept und
 zur Gefährdung des Personals durch den Mikroorganismus (Exposition) vorzulegen.
 Diese Berichte sollen nach Möglichkeit Daten zum Wirkungsmechanismus des
-113
-
-USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
-(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
-114 SR 832.321
-
-145
-
-916.161
-
-Landwirtschaft
-
 Mikroorganismus und, falls verfügbar, zu Personen enthalten, die bei der Herstellung oder nach der Anwendung des Mikroorganismus exponiert sind (z.B. im Rahmen von Wirksamkeitsversuchen).
 2 Besonders anfällige Personen, z.B. Menschen mit Krankheitsgeschichte, Arznei-
 
@@ -10932,6 +10990,16 @@ sollen dabei besonders berücksichtigt werden.
 Gegebenenfalls Angaben zur Sensibilisierung/Allergenität
 
 Es sind alle verfügbaren Angaben über eine vorliegende Sensibilität und Überempfindlichkeit von Personal in Herstellungsbetrieben, von landwirtschaftlichen
+122
+
+146
+
+SR 832.321
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 Arbeitskräften, Forschungspersonal und anderen dem Mikroorganismus ausgesetzten Personen vorzulegen, gegebenenfalls mit Einzelheiten über eine etwaige Hypersensibilität und chronische Überempfindlichkeit. Häufigkeit, Ausmass und Dauer
 der Exposition, die festgestellten Symptome sowie andere massgebliche klinische
 Befunde sind im Einzelnen zu beschreiben. Ferner muss mitgeteilt werden, ob
@@ -10962,13 +11030,7 @@ und toxikologischer Sicht relevant sind. Die Art der Verabreichung des Testorgan
 scher Mikroorganismusexposition bewerten zu können, ist es notwendig, wie in den
 meisten OECD-Richtlinien beschrieben, die betreffenden Studien um eine Genesungsperiode (nach der umfassende makroskopische und mikroskopische pathologische Untersuchungen durchgeführt werden müssen, einschliesslich Ermittlung von
 Mikroorganismen in Geweben und Organen) zu verlängern. Dies erleichtert die
-Interpretation bestimmter Auswirkungen und ermöglicht die Erkennung von Infekti146
-
-Pflanzenschutzmittelverordnung
-
-916.161
-
-osität und/oder Pathogenität, was wiederum die Entscheidungsfindung hinsichtlich
+Interpretation bestimmter Auswirkungen und ermöglicht die Erkennung von Infektiosität und/oder Pathogenität, was wiederum die Entscheidungsfindung hinsichtlich
 anderer Fragen erleichtert, wie die Notwendigkeit langfristiger Untersuchungen
 (Karzinogenizität usw., siehe Ziff. 5.3) und ob Rückstandsuntersuchungen durchzuführen sind oder nicht.
 
@@ -10981,6 +11043,12 @@ Sensibilisierung
 ganismen ungeeignet. Die Sensibilisierung durch Inhalation von Mikroorganismen
 ist zwar mit Wahrscheinlichkeit problematischer als die Hautexposition, doch liegen
 bisher keine anerkannten Testmethoden vor. Die Entwicklung einer verlässlichen
+147
+
+916.161
+
+Landwirtschaft
+
 Testmethode ist daher von grosser Bedeutung. Bis sie verfügbar ist, sollen alle
 Mikroorganismen als potenzielle Sensibilisatoren angesehen werden. So werden
 auch immunschwache und andere empfindliche Personen (z.B. Schwangere, Neugeborene und ältere Menschen) berücksichtigt.
@@ -11027,12 +11095,6 @@ e.
 
 Werte von Blutanalysen, die während der gesamten Dauer der Untersuchungen durchgeführt werden, um die Elimination des Mikroorganismus beurteilen zu können.
 
-147
-
-916.161
-
-Landwirtschaft
-
 2 Akut
 
 toxische und pathogene Auswirkungen können mit einer Infektiosität
@@ -11047,6 +11109,13 @@ Milz, Lunge, Hirn, Blut und Verabreichungsstelle) eliminiert wurde.
 4 Die Befunde sollen wissenschaftlich fundiert sein und können Folgendes beinhal-
 
 ten:
+
+148
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 a.
 
 eine Auszählung des Mikroorganismus in allen empfindlichen Geweben
@@ -11090,13 +11159,7 @@ Beurteilungsstellen können jedoch darüber entscheiden, ob eine Subkutaninjekti
 der Intraperitonealinjektion nicht vorzuziehen ist, wenn die für Wachstum und
 Vermehrung erforderliche Höchsttemperatur unter 37 °C liegt.
 
-148
-
-Pflanzenschutzmittelverordnung
-
 2B-5.2.3
-
-916.161
 
 Gentoxizitätstest
 
@@ -11107,6 +11170,13 @@ diese Toxine sowie alle anderen relevanten Metaboliten im Nährmedium auf Gentox
 
 Betracht gezogen werden, die Untersuchungen – je nach Expertenbeurteilung der
 Relevanz und Validität der Basisdaten – am Mikroorganismus selbst vorzunehmen.
+
+149
+
+916.161
+
+Landwirtschaft
+
 Im Falle eines Virus muss das Risiko einer Insertionsmutagenese in Säugetierzellen
 bzw. das Risiko der Karzinogenizität erörtert werden.
 3 Diese Untersuchungen sind hilfreich zur:
@@ -11154,12 +11224,6 @@ Angaben dieser Art sind für sich intrazellulär replizierende Mikroorganismen
 aus den gemäss Ziffer 1–3 mitgeteilten Angaben geht eindeutig hervor, dass der
 Mikroorganismus in warmblütigen Organismen nicht repliziert. Zellkulturuntersuchungen sollen an Zell- oder Gewebekulturen verschiedener menschlicher Organe
 durchgeführt werden, die entsprechend den nach der Infizierung absehbaren Zielorganen ausgewählt werden können. Sind keine Zell- oder Gewebekulturen spezifischer menschlicher Organe verfügbar, so können Zell- oder Gewebekulturen anderer
-149
-
-916.161
-
-Landwirtschaft
-
 Säuger verwendet werden. Bei Viren ist die Fähigkeit zur Interaktion mit dem
 menschlichen Genom ein Hauptgesichtspunkt.
 
@@ -11171,6 +11235,12 @@ Angaben zur Kurzzeittoxizität und -pathogenität
 
 musmenge geben, die unter Versuchsbedingungen ohne toxische Wirkung toleriert
 werden kann, damit Rückschlüsse auf das Risiko für Personen gezogen werden
+150
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 können, die mikroorganismushaltige Zubereitungen anwenden oder damit umgehen.
 Kurzzeituntersuchungen lassen insbesondere etwaige kumulative Wirkungen des
 Mikroorganismus und die Gefährdung stark exponierter Arbeitskräfte erkennen. Sie
@@ -11225,13 +11295,7 @@ Falle mitzuteilen.
 
 den Daten über die akute Toxizität und Elimination des Mikroorganismus.
 
-150
-
-Pflanzenschutzmittelverordnung
-
 2B-5.2.5.1
-
-916.161
 
 Gesundheitliche Auswirkungen
 bei wiederholter Inhalation
@@ -11244,6 +11308,13 @@ Wirtes (Menschen) beeinflussen. Darüber hinaus muss im Interesse einer angemess
 Nährmedium-, Zusatzstoff- und Mikroorganismusexposition geprüft werden. Es soll
 berücksichtigt werden, dass die Beistoffe des Pflanzenschutzmittels die Toxizität
 und Infektiosität eines Mikroorganismus beeinflussen können.
+
+151
+
+916.161
+
+Landwirtschaft
+
 2 Angaben zur Kurzzeitinfektiosität, -pathogenität und -toxizität (Inhalationsweg)
 
 eines Mikroorganismus sind in jedem Falle vorzulegen, es sei denn, die bereits
@@ -11279,13 +11350,6 @@ Fällen die nachfolgend genannten Untersuchungen erforderlich werden.
 Mikroorganismus langfristige gesundheitliche Schäden hervorrufen kann, sind
 Untersuchungen auf chronische Toxizität, Pathogenität und Infektiosität, auf Karzinogenizität und reproduktive Toxizität erforderlich. Soweit Toxine gebildet werden,
 müssen auch kinetische Untersuchungen durchgeführt werden.
-
-151
-
-916.161
-
-Landwirtschaft
-
 3 Die
 
 erforderlichen Untersuchungen sind je nach Untersuchungsparameter und
@@ -11301,6 +11365,13 @@ In-vivo-Untersuchungen somatischer Zellen
 Untersuchungen andere massgebliche Informationen zu berücksichtigen. Der Test
 kann in-vivo oder in-vitro anhand eines anderen als dem/den zuvor verwendeten
 Metabolismussystem(en) durchgeführt werden.
+
+152
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 2 Fällt der zytogenetische In-vitro-Test positiv aus, so müssen somatische Zellen
 
 in-vivo untersucht werden (Metaphasenanalyse von Nagerknochenmark oder Mikronukleustest bei Nagern).
@@ -11336,13 +11407,7 @@ vorzulegen.
 
 fluss auf Impfungen und serologische Überwachungen hat.
 
-152
-
-Pflanzenschutzmittelverordnung
-
 2B-6
-
-916.161
 
 Rückstände in oder auf behandelten Erzeugnissen,
 Nahrungsmitteln und Futtermitteln
@@ -11353,6 +11418,12 @@ mehrere den Mikroorganismus enthaltende Zubereitungen ausreichen, um das von
 der Exposition mit dem Mikroorganismus sowie seine Rückstände und Metaboliten
 (Toxine), die in oder auf Pflanzen und Pflanzenerzeugnissen zurückbleiben, ausgehende gesundheitliche Risiko für Mensch und/oder Tier bewerten zu können.
 2 Die vorgelegten Angaben müssen ferner ausreichen, um:
+
+153
+
+916.161
+
+Landwirtschaft
 
 a.
 
@@ -11400,13 +11471,7 @@ Weitere Angaben
 
 Auf Grund des Verzehrs behandelter Nahrungsmittel können Verbraucher und
 Verbraucherinnen den Mikroorganismen über längere Zeit ausgesetzt sein; mögliche
-Auswirkungen auf die Verbraucher und Verbraucherinnen müssen daher von chroni153
-
-916.161
-
-Landwirtschaft
-
-schen bzw. halbchronischen Studien abgeleitet werden, so dass toxikologische Endpunkte für das Risikomanagement, wie der ADI, festgesetzt werden können.
+Auswirkungen auf die Verbraucher und Verbraucherinnen müssen daher von chronischen bzw. halbchronischen Studien abgeleitet werden, so dass toxikologische Endpunkte für das Risikomanagement, wie der ADI, festgesetzt werden können.
 
 2B-6.2.1
 
@@ -11415,6 +11480,13 @@ Nicht lebensfähige Rückstände
 1 Ein Mikroorganismus gilt als nicht lebensfähig, wenn er replikationsunfähig ist
 
 bzw. kein Genmaterial übertragen kann.
+
+154
+
+Pflanzenschutzmittelverordnung
+
+916.161
+
 2 Wurde im Rahmen der Ziffern 2.4 und 2.5 festgestellt, dass der Mikroorganismus
 
 oder erzeugte Metabolite (insbesondere Toxine) in relevanten Mengen persistieren,
@@ -11451,13 +11523,7 @@ bei Säugetieren festgestellt wurde und/oder wenn andere Informationen darauf
 schliessen lassen, dass Verbraucher und Verbraucherinnen und/oder Anwender und
 Anwenderinnen gefährdet sind. In diesem Fall kann die Zulassungsstelle Untersuchungen im Sinne von Anhang 2 Teil A veranlassen.
 
-154
-
-Pflanzenschutzmittelverordnung
-
 2B-6.3
-
-916.161
 
 Zusammenfassung und Bewertung
 des Rückstandsverhaltens
@@ -11465,7 +11531,13 @@ des Rückstandsverhaltens
 Die unter den Ziffern 6.1 und 6.2 erarbeiteten Daten sind zusammenzufassen und zu
 bewerten.
 
+155
+
+916.161
+
 2B-7
+
+Landwirtschaft
 
 Verbleib und Verhalten in der Umwelt
 
@@ -11513,13 +11585,6 @@ gering zu halten.
 
 heit und/oder die Umwelt bedenklich sind), die vom Testorganismus unter massgeblichen Umweltbedingungen gebildet werden, müssen charakterisiert werden. Sind
 relevante Metaboliten im Mikroorganismus vorhanden oder von ihm gebildet worden, so können Angaben im Sinne von Anhang 2 Teil A Ziffer 7 erforderlich werden, wenn folgende Bedingungen gegeben sind:
-
-155
-
-916.161
-
-Landwirtschaft
-
 a.
 
 der relevante Metabolit ist ausserhalb des Mikroorganismus stabil (vgl.
@@ -11533,6 +11598,12 @@ c.
 
 der relevante Metabolit tritt in der Umwelt voraussichtlich in wesentlich
 höheren Konzentrationen auf als unter natürlichen Bedingungen.
+
+156
+
+Pflanzenschutzmittelverordnung
+
+916.161
 
 5 Verfügbare Informationen zur Verwandtschaft mit natürlich vorkommenden Wild-
 
@@ -11579,13 +11650,7 @@ Es sind Angaben zur Lebensfähigkeit und Populationsdynamik bei natürlichen
 Sediment-/Wassersystemen sowohl unter dunklen als auch belichteten Bedingungen
 mitzuteilen.
 
-156
-
-Pflanzenschutzmittelverordnung
-
 2B-7.1.3
-
-916.161
 
 Luft
 
@@ -11593,7 +11658,13 @@ Wird befürchtet, dass Anwender und Anwenderinnen, Arbeiter und Arbeiterinnen
 oder umstehende Personen besonders exponiert sind, so kann die Zulassungsstelle
 behördliche Angaben zur Mikroorganismuskonzentration in der Luft verlangen.
 
+157
+
+916.161
+
 2B-7.2
+
+Landwirtschaft
 
 Mobilität
 
@@ -11634,12 +11705,6 @@ Mikroorganismus (einschliesslich der WirtsSpezifizität, Wirkungsweise und Ökol
 mehrere den Mikroorganismus enthaltende Zubereitungen, ausreichen, um die
 Auswirkungen auf wahrscheinlich exponierte nicht zu den Zielgruppen gehörende
 Arten (Flora und Fauna) beurteilen zu können, sofern diese für die Umwelt von
-157
-
-916.161
-
-Landwirtschaft
-
 Bedeutung sind. Die Auswirkungen können infolge einer einmaligen, andauernden
 oder wiederholten Exposition eintreten und reversibel oder irreversibel sein.
 4 Insbesondere
@@ -11648,8 +11713,14 @@ sollen die Angaben über den Mikroorganismus, zusammen mit
 anderen massgeblichen Informationen und den zu einer oder mehreren mikroorganismushaltigen Zubereitungen vorgelegten Angaben, ausreichen, um
 a.
 
+158
+
 entscheiden zu können, ob der Mikroorganismus in Anhang 1 aufgenommen
 werden kann;
+
+Pflanzenschutzmittelverordnung
+
+916.161
 
 b.
 
@@ -11699,20 +11770,21 @@ bei den verschiedenen Tests für die betreffende Art möglichst derselbe Stamm
 nicht zu den Zielgruppen gehörende Organismus dem Mikroorganismus nicht ausgesetzt wird. Lässt sich nachweisen, dass der Mikroorganismus keine toxischen Wirkungen entwickelt bzw. für Wirbeltiere und Pflanzen weder pathogen noch infektiös
 ist, so braucht nur die Wirkung auf die betreffenden Nichtzielorganismen untersucht
 zu werden.
-158
-
-Pflanzenschutzmittelverordnung
 
 2B-8.1
-
-916.161
 
 Auswirkungen auf Vögel
 
 Es sind Angaben zur toxischen, infektiösen und pathogenen Wirkung auf Vögel
 mitzuteilen.
 
+159
+
+916.161
+
 2B-8.2
+
+Landwirtschaft
 
 Auswirkungen auf Wasserlebewesen
 
@@ -11759,17 +11831,17 @@ Auswirkungen auf andere Arthropoden als Bienen
 Es sind Angaben zur toxischen, infektiösen und pathogenen Wirkung auf andere
 Arthropoden als Bienen mitzuteilen. Bei der Wahl der Testart soll der potenziellen
 Verwendung der Pflanzenschutzmittel (z.B. Blatt- oder Bodenapplikation) Rechnung getragen werden. Besonders zu berücksichtigen sind dabei Organismen, die für
-159
-
-916.161
-
-Landwirtschaft
-
 die biologische Schädlingsbekämpfung (biological control) eingesetzt werden, und
 Organismen, die für die integrierte Bekämpfung der Schadorganismen (integrated
 pest management) von Bedeutung sind.
 
+160
+
+Pflanzenschutzmittelverordnung
+
 2B-8.5
+
+916.161
 
 Auswirkungen auf Regenwürmer
 
@@ -11801,28 +11873,29 @@ Untersuchung chronischer oder subletaler Wirkungen auf ausgewählte Nichtzielorg
 Zusammenfassung und Beurteilung
 der Umweltauswirkungen
 
-Alle Daten über die Umweltauswirkungen sollen, nach den entsprechenden EU115oder OECD116-Richtlinien formatiert, zusammengefasst und nach einschlägigen
+Alle Daten über die Umweltauswirkungen sollen, nach den entsprechenden EU123oder OECD124-Richtlinien formatiert, zusammengefasst und nach einschlägigen
 Beurteilungs- und Entscheidungskriterien und -richtlinien ausführlich und kritisch
-115
+bewertet werden, wobei den potenziellen oder tatsächlichen Risiken für die Umwelt
+und die nicht zu den Zielgruppen gehörenden Arten und dem Umfang, der Qualität
+und der Verlässlichkeit der Datenbank besonders Rechnung zu tragen ist. Besonderes Augenmerk ist dabei auf folgende Aspekte zu richten:
+
+123
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-116 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+124 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-160
-
-Pflanzenschutzmittelverordnung
+161
 
 916.161
 
-bewertet werden, wobei den potenziellen oder tatsächlichen Risiken für die Umwelt
-und die nicht zu den Zielgruppen gehörenden Arten und dem Umfang, der Qualität
-und der Verlässlichkeit der Datenbank besonders Rechnung zu tragen ist. Besonderes Augenmerk ist dabei auf folgende Aspekte zu richten:
+Landwirtschaft
+
 a.
 
 Verteilung und Verbleib in der Umwelt und die entsprechenden Zeitspannen;
@@ -11837,13 +11910,13 @@ c.
 Festlegung von Vorsichtsmassnahmen, die zur Vermeidung bzw. Minimierung der Umweltbelastung und zum Schutz von nicht zu den Zielgruppen
 gehörenden Arten erforderlich sind.
 
-161
+162
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
-Anhang 3117
+Anhang 3125
 (Art. 10, 11, 37)
 
 Anforderungen an die dem Gesuch auf Bewilligung
@@ -11890,9 +11963,7 @@ zugelassen werden soll
 3A-3.5
 3A-3.6
 3A-3.7
-117
-
-162
+125
 
 Angaben über die Anwendung
 Anwendungsbereich
@@ -11906,8 +11977,9 @@ Anzahl und Zeitpunkte der Anwendungen und Dauer des Schutzes
 Bereinigt gemäss Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 
-Pflanzenschutzmittelverordnung
+163
 
+916.161
 3A-3.8
 3A-3.9
 3A-4
@@ -11918,7 +11990,7 @@ Pflanzenschutzmittelverordnung
 3A-4.5
 3A-4.6
 
-916.161
+Landwirtschaft
 
 Erforderliche Nachbaufristen und andere Vorsichtsmassnahmen zur
 Vermeidung phytotoxischer Auswirkungen auf die Folgekulturen
@@ -11995,12 +12067,11 @@ Vorgeschlagene Höchstkonzentrationen (MRLs) und Rückstandsdefinition
 3A-8.5
 3A-8.6
 
-163
+164
 
-916.161
+Pflanzenschutzmittelverordnung
+
 3A-8.7
-
-Landwirtschaft
 
 3A-8.9
 
@@ -12022,6 +12093,8 @@ Verbleib und Verhalten im Wasser
 Verbleib und Verhalten in der Luft
 
 3A-8.8
+
+916.161
 
 3A-10
 3A-10.1
@@ -12052,7 +12125,7 @@ Weiter Informationen
 
 3A-12.1 Informationen über Zulassungen in anderen Ländern
 3A-12.2 Informationen über in anderen Ländern bestehende Höchstkonzentrationen (MRL)
-3A-12.3 Vorschlag mit entsprechender Begründung für die Einstufung und Kennzeichnung des Pflanzenschutzmittels nach ChemV118
+3A-12.3 Vorschlag mit entsprechender Begründung für die Einstufung und Kennzeichnung des Pflanzenschutzmittels nach ChemV126
 3A-12.4 Vorschläge für Gefahren- und Sicherheitshinweise nach den Anhängen 4
 und 5 und vorgeschlagene Kennzeichnung
 3A-12.5 Muster der vorgeschlagenen Verpackung
@@ -12062,9 +12135,7 @@ Einleitung
 
 a.
 
-118
-
-164
+126
 
 Sie enthalten eine technische Unterlage mit Angaben zur Beurteilung der
 Wirksamkeit und der voraussichtlichen sofortigen oder späteren Gefahren,
@@ -12072,16 +12143,18 @@ die das Pflanzenschutzmittel für Menschen, Tiere und Umwelt mit sich brin-
 
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+165
 
 916.161
+
+Landwirtschaft
 
 gen kann, sowie zumindest eine Beschreibung der im Folgenden genannten
 Versuche mit Angabe ihrer Ergebnisse.
 b.
 
 Sie sind gemäss international anerkannter Prüfrichtlinien und Methoden
-(z.B. OECD, EU (Richtlinie 67/548/EWG des Rates vom 27. Juni 1967119
+(z.B. OECD, EU (Richtlinie 67/548/EWG des Rates vom 27. Juni 1967127
 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe), EPPO, CIPAC,
 SETAC) in der jeweils neuesten Fassung gewonnen worden.
 
@@ -12112,14 +12185,14 @@ Sicht entbehrlich oder technisch unmöglich ist.
 
 f.
 
-Die Informationen sind gegebenenfalls gemäss dem TSchG120 gewonnen
+Die Informationen sind gegebenenfalls gemäss dem TSchG128 gewonnen
 worden.
 
 2 Versuche
 
 und Analysen, die der Gewinnung von Daten über Eigenschaften
 und/oder die Unbedenklichkeit für die menschliche und tierische Gesundheit oder
-die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der GLVP121
+die Umwelt dienen, sind nach den Grundsätzen durchzuführen, die in der GLVP129
 festgelegt sind.
 
 3 Die
@@ -12131,18 +12204,18 @@ verlangten Informationen müssen die beabsichtigte Einstufung und Kennzeichnung 
 Beistoffe vorgesehene Informationen zu verlangen. Bevor dies geschieht und bevor
 etwaige neue Versuche durchgeführt werden müssen, werden alle der Zulassungsstelle zur Verfügung gestellten Informationen über den Beistoff berücksichtigt, insbesondere wenn:
 
-119
+127
 
 ABl. Nr. B 196 vom 16.8.1967, S. 1, zuletzt geändert durch die Richtlinie 01/59/EG
 (ABl. Nr. L 225 vom 21.8.2001, S. 1).
-120 SR 455
-121 SR 813.112.1
+128 SR 455
+129 SR 813.112.1
 
-165
+166
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 a.
 
@@ -12193,14 +12266,14 @@ Alle früheren und aktuellen Handelsnamen, die vorgeschlagenen Handelsnamen und
 die Entwicklungscodenummern der Zubereitung sowie sämtliche aktuellen Bezeichnungen und Nummern sind anzugeben. Wenn sich die Handelsnamen und Codenummern auf ähnliche, jedoch nicht gleiche (möglicherweise verworfene) Zubereitungen beziehen, sind die Unterschiede genau zu beschreiben. Der vorgeschlagene
 Handelsnamen darf nicht zu Verwechslungen mit den Namen bereits zugelassener
 Pflanzenschutzmittel führen.
-166
+167
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-1.4
 3A-1.4.1
 
-916.161
+Landwirtschaft
 
 Ausführliche quantitative und qualitative Angaben
 über die Zusammensetzung der Zubereitung
@@ -12273,11 +12346,9 @@ g.
 
 Deodorant;
 
-167
+168
 
-916.161
-
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 h.
 
@@ -12298,6 +12369,8 @@ Emulgator;
 l.
 
 Konservierungsmittel;
+
+916.161
 
 m. Geruchsstoff;
 n.
@@ -12346,7 +12419,7 @@ Sonstiges (genau angeben).
 Physikalischer Zustand und Art der Zubereitung
 Art und Code der Zubereitung
 
-1 Art und Code der Zubereitung sind nach GIFAP Technische Monographie No. 2122
+1 Art und Code der Zubereitung sind nach GIFAP Technische Monographie No. 2130
 
 von 1989 anzugeben.
 2 Wenn
@@ -12361,6 +12434,9 @@ Zubereitung am besten zu beschreiben und zu definieren ist.
 Wirkungsbereich
 
 Es muss einer der folgenden Wirkungsbereiche angegeben werden:
+
+130
+
 a.
 
 Akarizid;
@@ -12372,17 +12448,16 @@ Bakterizid;
 c.
 
 Fungizid;
-
-122
-
-168
-
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System; die ursprüngliche Organisation «International Group of
 National Associations of Agrochemical Manufacturers» (GIFAP) heisst heute:CropLife
 International.
 
-Pflanzenschutzmittelverordnung
+169
+
+916.161
+
+Landwirtschaft
 
 d.
 
@@ -12420,8 +12495,6 @@ l.
 
 Talpizid;
 
-916.161
-
 m. Virizid;
 n.
 
@@ -12432,7 +12505,7 @@ sonstige (genau angeben).
 Physikalische, chemische und technische Eigenschaften
 des Pflanzenschutzmittels
 
-Es ist anzugeben, inwieweit das Pflanzenschutzmittel, für das eine Zulassung beantragt wird, mit den entsprechenden FAO-Spezifikationen123 übereinstimmt. Abweichungen von den FAO-Spezifikationen sind genau zu beschreiben und zu begründen.
+Es ist anzugeben, inwieweit das Pflanzenschutzmittel, für das eine Zulassung beantragt wird, mit den entsprechenden FAO-Spezifikationen131 übereinstimmt. Abweichungen von den FAO-Spezifikationen sind genau zu beschreiben und zu begründen.
 
 3A-2.1
 
@@ -12450,17 +12523,17 @@ Die Explosionsfähigkeit der Zubereitungen ist zu beschreiben. Geht aus den verf
 exothermen Reaktionen zeigt, so reicht diese Information als Begründung aus, um
 die Explosionsfähigkeit der Zubereitung nicht bestimmen zu müssen.
 
-123
+131
+
+170
 
 Manual on Development and Use of FAO Specifications for Plant Protection Products.
 
-169
-
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-2.2.2
 
-Landwirtschaft
+916.161
 
 Brandfördernde Eigenschaften
 
@@ -12513,13 +12586,13 @@ Viskosität bei nicht Newtonschen Flüssigkeiten
 Bei nicht Newtonschen Flüssigkeiten muss die Viskosität bestimmt und zusammen
 mit den Testbedingungen angegeben werden.
 
-170
+171
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-2.5.3
 
-916.161
+Landwirtschaft
 
 Oberflächenspannung
 
@@ -12571,19 +12644,19 @@ Stabilität flüssiger Zubereitungen
 Bei flüssigen Zubereitungen sind die Auswirkungen von niedrigen Temperaturen auf
 die Stabilität zu bestimmen und anzugeben.
 
-171
+172
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-2.7.3
 
-Landwirtschaft
+916.161
 
 Haltbarkeit der Zubereitung bei Raumtemperatur
 
 Die Haltbarkeit der Zubereitung bei Raumtemperatur muss angegeben werden.
 Beträgt die Haltbarkeit weniger als zwei Jahre, so ist sie in Monaten zusammen mit
-der Lagertemperatur anzugeben. Nützliche Hinweise sind in der GIFAP Monographie Nr. 17124 enthalten.
+der Lagertemperatur anzugeben. Nützliche Hinweise sind in der GIFAP Monographie Nr. 17132 enthalten.
 
 3A-2.8
 
@@ -12620,18 +12693,18 @@ Verdünnungsstabilität
 Die Verdünnungsstabilität wasserlöslicher Mittel muss bestimmt und angegeben
 werden.
 
-124
-
-172
+132
 
 GIFAP Technical Monograph Nr. 17, Guidelines for specitying the shelf life of plant
 protection products, Brussels, May 1993.
 
-Pflanzenschutzmittelverordnung
+173
+
+916.161
 
 3A-2.8.5
 
-916.161
+Landwirtschaft
 
 Trockensiebtest und Nasssiebtest
 
@@ -12686,13 +12759,13 @@ Fliessfähigkeit
 
 Die Fliessfähigkeit von Granulaten muss bestimmt und angegeben werden.
 
-173
+174
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-2.8.8.2
 
-Landwirtschaft
+916.161
 
 Ausgiessbarkeit
 
@@ -12741,14 +12814,14 @@ vorgelegten Angaben
 Die gemäss den Ziffern 2.1–2.10 erarbeiteten Daten müssen zusammengefasst und
 beurteilt werden.
 
-174
+175
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-3
 3A-3.1
 
-916.161
+Landwirtschaft
 
 Angaben über die Anwendung
 Anwendungsbereich
@@ -12830,13 +12903,13 @@ rungen der zu bekämpfenden Schadorganismen und/oder der zu schützenden Pflanze
 
 ringerung der Stängellänge, verbesserte Düngung usw. zu nennen.
 
-175
+176
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-3.4
 
-Landwirtschaft
+916.161
 
 Aufwandmenge
 
@@ -12891,11 +12964,11 @@ Auswirkungen auf die Folgekulturen
 1 Falls zutreffend sind die zwischen letzter Anwendung und dem Aussäen oder
 
 Pflanzen der Folgekulturen mindestens einzuhaltenden Nachbaufristen anzugeben,
-176
-
-Pflanzenschutzmittelverordnung
+177
 
 916.161
+
+Landwirtschaft
 
 um phytotoxische Auswirkungen auf die Folgekulturen zu vermeiden. Diese Fristen
 müssen sich aus den gemäss Ziffer 6.6 genannten Angaben ergeben.
@@ -12920,7 +12993,7 @@ mit den vorgeschlagenen Verpackungsmaterialien
 Beschreibung der Verpackung
 
 Die verwendete Verpackung muss ausführlich beschrieben und die eingesetzten
-Materialen angegeben werden. Die Verpackung ist sinngemäss nach den Artikeln 35−37 ChemV125 auszulegen.
+Materialen angegeben werden. Die Verpackung ist sinngemäss nach den Artikeln 35−37 ChemV133 auszulegen.
 
 3A-4.1.2
 
@@ -12943,17 +13016,17 @@ Verfahren zur Reinigung von Pflanzenschutzgeräten
 Reinigungsverfahren sowohl für Pflanzenschutzgeräte wie auch für verwendete
 Schutzkleidung müssen genau beschrieben werden. Die Effektivität der Reinigungsverfahren muss genau untersucht und angegeben werden.
 
-125
+133
+
+178
 
 SR 813.11
 
-177
-
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-4.3
 
-Landwirtschaft
+916.161
 
 Wiederbetretungsfristen, erforderliche Wartezeiten oder
 andere Vorsichtsmassnahmen zum Schutz von Mensch
@@ -13015,11 +13088,11 @@ nahmen im Hinblick auf die Handhabung bei der Lagerung von Pflanzenschutzmitteln
 im Brandfall empfohlen werden. Sofern vorhanden sind Angaben über Verbrennungsprodukte vorzulegen. Es ist auf die zu erwartenden Auswirkungen hinzuweisen und anzugeben, welche Methoden und Verfahren anzuwenden sind, um diese
 Auswirkungen möglichst gering zu halten. Es sind Verfahren zu nennen, mit denen
 die Entstehung von Abfällen oder Resten auszuschliessen oder zu minimieren sind.
-178
-
-Pflanzenschutzmittelverordnung
+179
 
 916.161
+
+Landwirtschaft
 
 2 Soweit zutreffend muss diese Beurteilung nach der ISO-Norm TR 9122 vorge-
 
@@ -13074,13 +13147,13 @@ beschrieben werden. Die bei der Neutralisierung entstehenden Produkte sind auf
 Grund praktischer Versuche oder theoretischer Überlegungen zu ermitteln und zu
 beschreiben.
 
-179
+180
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-4.6.2
 
-Landwirtschaft
+916.161
 
 Kontrollierte Verbrennung
 
@@ -13143,14 +13216,12 @@ c.
 
 Metaboliten:
 Stoffwechselprodukte schliessen Abbau- oder Reaktionsprodukte des Wirkstoffs ein;
-
-180
-
-Pflanzenschutzmittelverordnung
-
-d.
+181
 
 916.161
+d.
+
+Landwirtschaft
 
 relevante Metaboliten:
 Stoffwechselprodukte von toxikologischer und/oder ökotoxikologischer oder
@@ -13203,22 +13274,21 @@ teilen von Beistoffen in der Zubereitung vorzulegen.
 
 3A-5.1.3
 3A-5.1.3.1
+1 Die
 
 Spezifizität, Linearität, Genauigkeit,
 und Wiederholbarkeit
 Spezifizität
 
-1 Die
-
 Spezifizität der vorgelegten Methoden ist nachzuweisen und anzugeben.
 Darüber hinaus ist das Ausmass von Interferenzen durch andere in der Zubereitung
 enthaltenen Substanzen zu bestimmen.
 
-181
+182
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Zwar können die durch andere Bestandteile verursachten Interferenzen bei der
 
@@ -13234,9 +13304,8 @@ Die Linearität der vorgeschlagenen Methoden muss über einen angemessenen
 Bereich bestimmt und angegeben werden. Der Kalibrierbereich muss den höchsten
 und den geringsten Nenngehalt des zu bestimmenden Stoffs in der jeweiligen Analyselösung der Zubereitung um mindestens 20 % überschreiten. Zur Kalibrierung ist
 eine Doppelbestimmung bei drei oder mehr Konzentrationen durchzuführen. Als
-Alternative dazu sind jedoch auch fünf Einzelbestimmungen zulässig. Die vorgelegten Berichte müssen die Gleichung für die Eichkurve, den Korrelationskoeffizienten
-sowie repräsentative und ordnungsgemäss gekennzeichnete Beschreibungen der
-Analyseunterlagen, z.B. Chromatogramme, einschliessen.
+Alternative dazu sind jedoch auch fünf Einzelbestimmungen zulässig. Die vorgelegten Berichte müssen die Gleichung für die Eichkurve, den Korrelationskoeffizienten sowie repräsentative und ordnungsgemäss gekennzeichnete Beschreibungen
+der Analyseunterlagen, z.B. Chromatogramme, einschliessen.
 
 3A-5.1.3.3
 
@@ -13264,19 +13333,20 @@ bereits vorgelegten Methoden anwendbar sind.
 2 Es gelten die gleichen Bestimmungen wie in Anhang 2 Teil A Ziffer 4.2.
 
 3A-6
-1 Die
 
 Wirksamkeitsdaten
+
+1 Die
 
 vorgelegten Daten müssen für eine Beurteilung des Pflanzenschutzmittels
 ausreichen. Insbesondere muss es möglich sein, Art und Umfang des praktischen
 Nutzens des Präparats – gegebenenfalls im Vergleich mit geeigneten Referenz-
 
-182
-
-Pflanzenschutzmittelverordnung
+183
 
 916.161
+
+Landwirtschaft
 
 räparaten und Schädlichkeitsschwellen – sowie die Bedingungen für seine Anwendung zu bestimmen.
 2 Die Anzahl der durchzuführenden und anzugebenden Versuche hängt hauptsäch-
@@ -13316,13 +13386,13 @@ einschliesslich Gewächshaus- und Freilandversuche zur Bestimmung der biologisch
 und seiner Wirkstoffe vorzulegen. Werden diese Informationen nicht vorgelegt, so
 ist eine für die Zulassungsstelle annehmbare Begründung vorzulegen.
 
-183
+184
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-6.2
 
-Landwirtschaft
+916.161
 
 Wirksamkeitsversuche
 
@@ -13367,11 +13437,11 @@ empfohlene Dosis dem für die gewünschte Wirkung erforderlichen Minimum entspri
 
 organismus bzw. die Wirkung auf die behandelten Pflanzen oder Pflanzenerzeugnisse zu untersuchen. Wird eine mehrmalige Anwendung empfohlen, so sind Versuche erforderlich, die die Wirkungsdauer einer Anwendung, die Zahl der erforderlichen Anwendungen und die nötigen Intervalle ermitteln.
 
-184
-
-Pflanzenschutzmittelverordnung
+185
 
 916.161
+
+Landwirtschaft
 
 9 Es ist nachzuweisen, dass die empfohlene Anwendungsdosis, -zeit und -technik die
 
@@ -13411,14 +13481,14 @@ kommerziellen Gebrauch gibt, so ist die Empfindlichkeit der Population des betre
 solchen Fällen ist eine Strategie anzugeben, wie die Wahrscheinlichkeit der Entwicklung von Resistenz oder Kreuzresistenz bei den Zielarten auf ein Minimum
 begrenzt werden kann.
 
-185
+186
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-6.4
 3A-6.4.1
 
-Landwirtschaft
+916.161
 
 Wirkungen auf Menge und/oder Qualität des Ertrags
 der behandelten Pflanzen oder Pflanzenerzeugnisse
@@ -13477,11 +13547,11 @@ Einflüsse auf den Verarbeitungsprozess
 
 wirkungen nach der Behandlung mit dem Pflanzenschutzmittel auf den Verarbeitungsprozess und auf die Qualität der Verarbeitungserzeugnisse beurteilen zu können.
 
-186
-
-Pflanzenschutzmittelverordnung
+187
 
 916.161
+
+Landwirtschaft
 
 2 Mögliche nachteilige Auswirkungen sind zu untersuchen und anzugeben, wenn die
 
@@ -13541,11 +13611,11 @@ schädliche Auswirkungen auf, die jedoch gegenüber dem Nutzen des
 Gebrauchs als unbedeutend oder als vorübergehend angesehen werden, so muss dies
 entsprechend belegt werden. Gegebenenfalls sind Ertragsbestimmungen vorzulegen.
 
-187
+188
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 4 Die
 
@@ -13601,11 +13671,11 @@ einschliesslich benachbarter Kulturen
 kungen einer Behandlung mit dem Pflanzenschutzmittel auf sonstige Pflanzen,
 einschliesslich benachbarter Kulturen, beurteilt werden können.
 
-188
-
-Pflanzenschutzmittelverordnung
+189
 
 916.161
+
+Landwirtschaft
 
 2 Es
 
@@ -13661,13 +13731,13 @@ und Informationen ist eine ausführliche und kritische Bewertung dieser Daten vo
 oder mögliche schädliche Auswirkungen und die nötigen Massnahmen zu deren
 Vermeidung oder Minimierung einzugehen ist.
 
-189
+190
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-7
 
-Landwirtschaft
+916.161
 
 Toxikologische Untersuchungen
 
@@ -13713,7 +13783,7 @@ die relative Gefahr entsprechend den verschiedenen Expositionswegen.
 2 Auch
 
 wenn es in erster Linie auf die Bestimmung des toxischen Bereichs
-ankommt, müssen die Angaben auch eine Einstufung nach Artikel 8−14 ChemV126
+ankommt, müssen die Angaben auch eine Einstufung nach Artikel 8−14 ChemV134
 gestatten.
 
 3A-7.1.1
@@ -13724,20 +13794,20 @@ Oral
 
 Gesuchstellerin kann zur Zufriedenheit der Zulassungsstelle rechtfertigen, dass eine
 Berechnung des LD50-Wertes für die Zubereitung gerechtfertigt ist:
-LD50 (berechnet) = LD50 (WS) × 100 / WS-Konzentration in Gewichtsprozent.
+LD50 (berechnet) = LD50 (WS)  100 / WS-Konzentration in Gewichtsprozent.
 2 Dies ist nur dann zulässig, wenn die Zubereitung nur einen Wirkstoff enthält.
 
-126
-
-190
+134
 
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+191
+
+916.161
 
 3A-7.1.2
 
-916.161
+Landwirtschaft
 
 Dermal
 
@@ -13785,7 +13855,7 @@ vom Flugzeug aus eingesetzt werden soll, sofern die inhalatorische Exposition re
 
 h.
 
-einen Wirkstoff mit einem Dampfdruck von > 1 × 10–2 Pa aufweist und in
+einen Wirkstoff mit einem Dampfdruck von > 1  10–2 Pa aufweist und in
 geschlossenen Räumen wie Lagern oder Gewächshäusern ausgebracht werden soll;
 
 i.
@@ -13807,13 +13877,13 @@ geben.
 denen es entsprechend der Prüfrichtlinie wahrscheinlich ist, dass eine starke Hautreizung hervorgerufen werden kann oder solche Wirkungen ausgeschlossen werden
 können.
 
-191
+192
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-7.1.5
 
-Landwirtschaft
+916.161
 
 Augenreizung
 
@@ -13854,21 +13924,21 @@ Expositionsdaten
 
 Bei der Messung der Exposition durch ein Pflanzenschutzmittel in der Atemluft von
 Anwendern und Anwenderinnen, umstehenden Personen und Betriebspersonal sind
-die in der Verordnung 3 vom 18. August 1993127 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3) in Bezug auf Schutz der Arbeitnehmer und Arbeitnehmerinnen
+die in der Verordnung 3 vom 18. August 1993135 zum Arbeitsgesetz (Gesundheitsvorsorge, ArGV 3) in Bezug auf Schutz der Arbeitnehmer und Arbeitnehmerinnen
 vor der Gefährdung durch chemische, physikalische und biologische Arbeitsstoffe
 bei der Arbeit beschriebenen Anforderungen zu berücksichtigen.
 
-127
-
-192
+135
 
 SR 822.113
 
-Pflanzenschutzmittelverordnung
+193
+
+916.161
 
 3A-7.2.1
 
-916.161
+Landwirtschaft
 
 Anwenderexposition
 
@@ -13894,7 +13964,7 @@ Anwenderexposition soll abgeschätzt werden; dazu ist, sofern verfügbar, ein ge
 
 durchzuführen, die für die Anwendung des Pflanzenschutzmittels vorgeschlagen
 werden; Rechnung zu tragen ist dabei sowohl den Anforderungen auf Grund der
-Durchführung der Einstufung- und Kennzeichnungsvorschriften der ChemV128 hinsichtlich des Umgangs mit verdünnten oder unverdünnten Mitteln als auch den
+Durchführung der Einstufung- und Kennzeichnungsvorschriften der ChemV136 hinsichtlich des Umgangs mit verdünnten oder unverdünnten Mitteln als auch den
 verschiedenen Arten und Grössen der verwendeten Behältnisse, den Misch- und
 Füllvorgängen, der Art der Anwendung des Pflanzenschutzmittels, den Witterungsbedingungen und gegebenenfalls der Reinigung und routinemässigen Wartung der
 Anwendungseinrichtungen.
@@ -13913,15 +13983,15 @@ Messung der Anwenderexposition
 exposition, die wahrscheinlich bei Einhaltung der Anwendungsbedingungen auftritt,
 erlaubt.
 
-128
+136
+
+194
 
 SR 813.11
 
-193
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Daten zur tatsächlichen Exposition für den(die) betreffenden Expositionsweg(e)
 
@@ -13979,11 +14049,11 @@ Exposition des Betriebspersonals
 
 Das Betriebspersonal kann auch nach Anwendung von Pflanzenschutzmitteln beim
 Betreten behandelter Flächen oder Einrichtungen oder beim Umgang mit behandelten, rückstandshaltigen Pflanzen oder Pflanzenerzeugnissen exponiert sein. Es sind
-194
-
-Pflanzenschutzmittelverordnung
+195
 
 916.161
+
+Landwirtschaft
 
 hinreichende Angaben und Daten zu übermitteln, die als Grundlage für die Auswahl
 geeigneter Schutzvorkehrungen einschliesslich Wartezeiten und Fristen für das
@@ -14044,11 +14114,11 @@ müssen die tatsächlichen Expositionsdaten übermittelt werden, sofern kein
 geeignetes Berechnungsmodell oder keine geeigneten Daten für die Abschätzung
 gemäss Ziffer 7.2.3.1 zur Verfügung stehen.
 
-195
+196
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 4 In Fällen, in denen die Exposition vor allem über die Haut geschieht, können ein
 
@@ -14092,7 +14162,7 @@ In-vitro-Absorptionsstudie an der Ratte und an menschlichem Hautgewebe durchgef�
 Verfügbare toxikologische Daten zu Beistoffen
 
 Für jeden Beistoff ist, sofern vorhanden, eine Kopie des Sicherheitsdatenblatts nach
-den Artikeln 52−56 ChemV129 vorzulegen.
+den Artikeln 52−56 ChemV137 vorzulegen.
 
 3A-8
 
@@ -14101,17 +14171,17 @@ Lebensmitteln und Futtermitteln
 
 Es gelten die Bestimmungen nach Anhang 2 Teil A Ziffer 6.
 
-129
-
-196
+137
 
 SR 813.11
 
-Pflanzenschutzmittelverordnung
+197
+
+916.161
 
 3A-8.1
 
-916.161
+Landwirtschaft
 
 Metabolismus, Verteilung und Berechnung
 der Rückstände in Pflanzen und Tieren
@@ -14185,11 +14255,11 @@ gegebenenfalls die Bestimmung der Abbauraten der Rückstände des Pflanzenschutz
 
 ist, von den gemäss den Anforderungen nach Anhang 2 Teil A Ziffer 6.3 erhaltenen
 Daten über den Wirkstoff zu extrapolieren. Dies könnte bei besonderen Formulierungen, besonderen Anwendungsverfahren oder bei Kulturen der Fall sein, für die
-im Rahmen der Aufnahme des Wirkstoffs in Anhang 1 keine Daten vorgelegt wur197
+im Rahmen der Aufnahme des Wirkstoffs in Anhang 1 keine Daten vorgelegt wur198
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 den, oder wenn diese Daten zur Änderung der Bedingungen für seine Aufnahme in
 Anhang 1 nicht erforderlich waren.
@@ -14245,13 +14315,13 @@ Anhang 1 nicht erforderlich waren.
 3 Es gelten die gleichen Vorschriften wie für die entsprechenden Absätze in Anhang
 
 2 Teil A Ziffer 6.5.
-198
+199
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-8.5
 
-916.161
+Landwirtschaft
 
 Rückstände in Folgekulturen
 
@@ -14305,20 +14375,20 @@ immer realistischer wird. Gegebenenfalls müssen auch andere Expositionswege wie
 Rückstände, die aus der Anwendung von Arzneimitteln oder von Tierarzneimitteln
 resultieren, berücksichtigt werden.
 
-199
+200
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-8.9
 
-Landwirtschaft
+916.161
 
 Zusammenfassung und Bewertung
 des Rückstandsverhaltens
 
-1 Die in dieser Ziffer vorgelegten Daten müssen nach den entsprechenden EU130-
+1 Die in dieser Ziffer vorgelegten Daten müssen nach den entsprechenden EU138-
 
-oder OECD131-Richtlinien bezüglich des Formats zusammengefasst und bewertet
+oder OECD139-Richtlinien bezüglich des Formats zusammengefasst und bewertet
 werden. Dies soll eine ausführliche und kritische Bewertung der Daten einschliessen, in Zusammenhang mit den jeweiligen Kriterien und Richtlinien der Bewertung
 und Entscheidungsfindung, unter besonderer Berücksichtigung der für Mensch und
 Tier möglicherweise oder tatsächlich auftretenden Risiken sowie den Umfang, die
@@ -14363,22 +14433,22 @@ d.
 Massnahmen festzulegen, um die Kontaminierung der Umwelt und die Auswirkungen auf die nicht zu den Zielgruppen gehörenden Arten möglichst
 gering zu halten.
 
-130
+138
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-131 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+139 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-200
-
-Pflanzenschutzmittelverordnung
+201
 
 916.161
+
+Landwirtschaft
 
 3 Wird
 
@@ -14391,9 +14461,6 @@ zu verwenden. Alle Einzelheiten der statistischen Analyse müssen angegeben werd
 5 Für die voraussichtlichen Umweltkonzentrationen im Boden (PECS), im Wasser
 
 (PECSW und PECGW) und in der Luft (PECA) gilt Folgendes:
-
-132
-
 a.
 
 Es sind begründete Abschätzungen der erwarteten Wirkstoffkonzentrationen
@@ -14427,7 +14494,7 @@ c.
 Bei der Abschätzung dieser Konzentrationen müssen alle massgeblichen
 Angaben über das Pflanzenschutzmittel und den Wirkstoff berücksichtigt
 werden. Einen nützlichen Ansatz für diese Schätzungen bieten die Muster
-der EPPO zur Abschätzung des Umweltrisikos132. Gegebenenfalls sind die
+der EPPO zur Abschätzung des Umweltrisikos140. Gegebenenfalls sind die
 in dieser Ziffer angegebenen Parameter zu verwenden.
 
 d.
@@ -14437,18 +14504,21 @@ Modelle verwendet, so müssen sie
 1. eine möglichst genaue Abschätzung aller relevanten Prozesse unter
 Einbeziehung realistischer Parameter und Annahmen ermöglichen,
 
+140
+
+202
+
 OEPP/EPPO (1993). Decision-Making Schemes for the Environmental Risk Assessment
 of Plant Protection Products. Bulletin OEPP/EPPO Bulletin 23, 1–154 and Bulletin 24,
 1–87.
 
-201
+Pflanzenschutzmittelverordnung
 
-916.161
 2.
 3.
 e.
 
-Landwirtschaft
+916.161
 
 sofern möglich, zuverlässig mit Messungen validiert sein, die unter
 Bedingungen durchgeführt wurden, welche für die Anwendung des
@@ -14503,11 +14573,11 @@ untersucht werden, wenn die Daten über den Wirkstoff und die relevanten Metabol
 Anhang 2 Teil A Ziffer 7.1.1.2 gewonnen wurden, nicht extrapoliert werden können,
 wie zum Beispiel bei Formulierungen mit verzögerter Freisetzung (slow release
 
-202
-
-Pflanzenschutzmittelverordnung
+203
 
 916.161
+
+Landwirtschaft
 
 formulations). Es gelten die gleichen Bestimmungen wie in den entsprechenden
 Absätzen in Anhang 2 Teil A Ziffer 7.1.1.2.2.
@@ -14567,11 +14637,12 @@ das Potenzial zur Versickerung in das Grundwasser;
 c.
 
 die potenzielle Verteilung im Boden.
-203
+
+204
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Es muss durch Fachleute entschieden werden, ob Felduntersuchungen zur Ver-
 
@@ -14598,7 +14669,6 @@ höchster Aufwandmenge und maximaler Anzahl von Anwendungen, für die eine
 Zulassung beantragt wird. Diese Werte sind für den jeweils untersuchten Boden in
 Milligramm des Wirkstoffs und der relevanten Metaboliten, Abbau- und Reaktionsprodukte je Kilogramm Boden anzugeben.
 2 Die zu betrachtenden Faktoren bei den Abschätzungen der PECS-Werte beziehen
-
 sich auf die direkte und indirekte Anwendung auf dem Boden, die Abtrift, den
 Oberflächenabfluss und die Versickerung, und sie schliessen Prozesse wie die Verflüchtigung, die Adsorption, die Hydrolyse, die Photolyse und den aeroben und
 anaeroben Abbau mit ein. Zum Zweck der Berechnung der PECS-Werte kann die
@@ -14628,14 +14698,14 @@ c.
 Langzeit: gegebenenfalls 7, 28, 50 und 100 Tage nach
 der letzten Anwendung.
 
-204
+205
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-9.2
 3A-9.2.1
 
-916.161
+Landwirtschaft
 
 Verbleib und Verhalten im Wasser
 Abschätzung der Konzentrationen im Grundwasser
@@ -14702,11 +14772,11 @@ c.
 Langzeit: gegebenenfalls 7, 14, 21, 28 und 42 Tage
 nach der letzten Anwendung.
 
-205
+206
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 6 Es muss durch Fachleute entschieden werden, ob zusätzliche Felduntersuchungen
 
@@ -14761,11 +14831,11 @@ zentrale Bedeutung, da sie Auskunft über die Art und das Ausmass einer möglich
 oder tatsächlichen Exposition geben. Die endgültigen Schätzungen des PEC-Werts
 sind den unterschiedlichen Gruppen von Organismen anzupassen, wobei insbesondere die Biologie der empfindlichsten Arten zu berücksichtigen ist. Die gemäss
 Ziffer 7.1 vorgelegten toxikologischen Untersuchungen und Angaben liefern wichtige Informationen über die Toxizität für Wirbeltiere.
-206
-
-Pflanzenschutzmittelverordnung
+207
 
 916.161
+
+Landwirtschaft
 
 5 Es sind bei der Versuchsplanung und Datenanalyse geeignete statistische Verfah-
 
@@ -14797,9 +14867,9 @@ Auswirkungen auf Vögel
 
 ausgeschlossen werden kann, dass sie direkt oder indirekt exponiert werden, beispielsweise bei Verwendung in geschlossenen Räumen oder bei Wundbehandlungen.
 2 Das Verhältnis akute Toxizität/Exposition (TERa), das Verhältnis Kurzzeittoxizität
+
 über Nahrungsaufnahme/Exposition (TERst) und das Verhältnis Langzeitaufnahme
 über die Nahrung/Exposition (TERlt) müssen angegeben werden:
-
 a.
 
 TERa = LD50 (mg Wirkstoff/kg Körpergewicht)/ETE (mg Wirkstoff/kg Körpergewicht);
@@ -14810,8 +14880,7 @@ TERst = LC50 (mg Wirkstoff/kg Futter)/ETE (mg Wirkstoff/kg Futter);
 
 c.
 
-TERlt = NOEC (mg Wirkstoff/kg Futter)/ETE (mg Wirkstoff/kg Futter);
-wobei ETE die voraussichtliche theoretische Exposition ist.
+TERlt = NOEC (mg Wirkstoff/kg Futter)/ETE (mg Wirkstoff/kg Futter); wobei ETE die voraussichtliche theoretische Exposition ist.
 
 3 Bei Pellets, Granulaten oder behandeltem Saatgut muss die Wirkstoffmenge in
 
@@ -14822,22 +14891,19 @@ und Form der Pellets oder Granulatkörner ist anzugeben.
 
 werden.
 
-207
+208
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.1.1
 
-Landwirtschaft
+916.161
 
 Akute orale Toxizität
 
-1 Der
-
-Versuch muss gegebenenfalls LD50-Werte, die tödliche Schwellendosis,
+1 Der Versuch muss gegebenenfalls LD50-Werte, die tödliche Schwellendosis,
 Ansprech- und Erholungszeiten und den NOEL-Wert liefern sowie die relevanten
 pathologischen Gesamtbefunde einbeziehen.
-
 2 Sofern nicht gerechtfertigt werden kann, dass Vögel dem Pflanzenschutzmittel
 
 selbst wahrscheinlich nicht ausgesetzt sind, muss die akute orale Toxizität von
@@ -14867,7 +14933,6 @@ durch eine Fachperson beurteilt werden, ob weitere Untersuchungen erforderlich
 sind. Diese Beurteilung muss gegebenenfalls Folgendes berücksichtigen: Fressverhalten, Vertreibung, alternative Futterquellen, tatsächlicher Rückstandsgehalt im
 Futter, Persistenz der Verbindung in Pflanzen, Abbau des formulierten oder behandelten Produkts, Anteil des durch Räubertum erbeuteten Futters, Akzeptanz des
 Köders, des Granulats oder behandelten Saatguts sowie die Möglichkeit der Biokonzentration.
-
 3 Wenn der TERa- und der TERst-Wert kleiner/gleich 10 und der TERlt-Wert kleiner/gleich 5 sind, so müssen Käfig- oder Freilandversuche durchgeführt und
 beschrieben werden, sofern nicht eine abschliessende Schätzung auf der Grundlage
 der Untersuchungen gemäss Ziffer 10.1.3 möglich ist.
@@ -14883,13 +14948,13 @@ nahme des Pflanzenschutzmittels oder der damit behandelten pflanzlichen Erzeugni
 2 Bei Saatgutbehandlungsmitteln, Pellets und Ködern, bei Zubereitungen in Granulatform sowie bei einem TERa-Wert von kleiner/gleich 10, sind Untersuchungen zur
 Akzeptanz (Geniessbarkeit) durchzuführen.
 
-208
+209
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3A-10.1.4
 
-916.161
+Landwirtschaft
 
 Auswirkungen von sekundären Vergiftungen
 
@@ -14946,13 +15011,13 @@ vorsehen, sofern nicht geeignete Untersuchungen gemäss Ziffer 10.2.4 verfügbar
 
 Teil A Ziffern 8.2.1, 8.2.4 und 8.2.6.
 
-209
+210
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.2.2
 
-Landwirtschaft
+916.161
 
 Mikro- oder Mesokosmos-Untersuchungen
 
@@ -15013,13 +15078,12 @@ b.
 TERst = subchronischer NOEL-Wert (mg Wirkstoff/kg Futter)/ETE
 (mg Wirkstoff/kg Futter);
 
-210
-
-Pflanzenschutzmittelverordnung
-
-c.
+211
 
 916.161
+c.
+
+Landwirtschaft
 
 TERlt = chronischer NOEL-Wert (mg Wirkstoff/kg Futter)/ETE (mg Wirkstoff/kg Futter), wobei ETE die voraussichtliche theoretische Exposition ist.
 
@@ -15093,13 +15157,14 @@ b.
 QHC = Dosis/LC50-Wert, Kontaktexposition (μg Wirkstoff je Biene), wobei
 die Dosis der höchsten Aufwandmenge des Wirkstoffs in Gramm je Hektar
 entspricht, für die eine Zulassung beantragt wird.
-211
 
-916.161
+212
+
+Pflanzenschutzmittelverordnung
 
 3A-10.4.1
 
-Landwirtschaft
+916.161
 
 Akute orale und Kontakttoxizität
 
@@ -15127,6 +15192,7 @@ Rückstandsuntersuchung
 von Trachtbienen auf Grund der Rückstandsspuren von Pflanzenschutzmitteln auf
 Kulturen bewerten zu können.
 2 Wenn der QHC-Wert grösser/gleich 50 ist, muss durch eine Fachperson beurteilt
+
 werden, ob die Auswirkungen der Rückstände zu bestimmen sind, es sei denn, es
 gibt Hinweise, dass auf den Kulturen keine nennenswerten Spuren von Rückständen
 verbleiben, die Trachtbienen beeinträchtigen könnten, oder es stehen ausreichend
@@ -15153,11 +15219,11 @@ Bienen auftreten. In diesen Fällen werden Käfig- und/oder Freilandversuche dur
 
 werden, sind Käfigversuche nicht notwendig. Durchgeführte Käfigversuche sind
 jedoch zu berichten.
-212
-
-Pflanzenschutzmittelverordnung
+213
 
 916.161
+
+Landwirtschaft
 
 5 Die Untersuchung ist an gesunden Bienen durchzuführen. Falls eine Behandlung,
 
@@ -15215,13 +15281,13 @@ Parasitoide von Schadorganismen) müssen untersucht werden. Die für diese Arten
 erhaltenen Informationen können auch dazu genutzt werden, um die potenzielle
 Toxizität für andere nicht zu den Zielgruppen gehörenden Arten zu bestimmen, die
 das gleiche Umweltsegment bewohnen.
-213
+214
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.5.1
 
-Landwirtschaft
+916.161
 
 Laborversuche, erweiterte Laborversuche
 und Untersuchungen im Halbfreiland
@@ -15287,16 +15353,15 @@ Auswirkungen beobachtet oder wird der Verwendungszweck (beispielsweise vom
 Ackerbau in Obstbau) geändert, so muss die Toxizität für zwei weitere relevante
 Arten untersucht und berichtet werden. Diese Arten dürfen nicht dieselben wie in
 den Untersuchungen gemäss Anhang 2 Teil A Ziffer 8.3.2 sein.
+6 Bei neuen Mischungen oder Formulierungen muss die Toxizität zunächst an den
 
-214
-
-Pflanzenschutzmittelverordnung
+beiden Arten untersucht werden, die sich in den bereits durchgeführten Untersu215
 
 916.161
 
-6 Bei neuen Mischungen oder Formulierungen muss die Toxizität zunächst an den
+Landwirtschaft
 
-beiden Arten untersucht werden, die sich in den bereits durchgeführten Untersuchungen als am empfindlichsten erwiesen haben und für die die Schwellenwerte
+chungen als am empfindlichsten erwiesen haben und für die die Schwellenwerte
 zwar überschritten wurden, die Auswirkungen jedoch noch unter 99 % liegen. Auf
 dieser Grundlage kann verglichen werden. Ist die Toxizität deutlich höher, so müssen zwei für die vorgesehene Verwendung relevante Arten untersucht werden.
 7 Die Versuche sind mit Aufwandmengen durchzuführen, die der höchsten Auf-
@@ -15340,14 +15405,14 @@ gen und gemäss den vorgesehenen Verwendungsbedingungen durchgeführt werden
 und in eine Abschätzung des realistisch ungünstigsten Falles einmünden.
 4 Bei allen Versuchen muss ein toxischer Standard mitgeprüft werden.
 
-215
+216
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3A-10.6
 3A-10.6.1
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf Regenwürmer und andere,
 wahrscheinlich gefährdete nicht zu den Zielgruppen
@@ -15413,11 +15478,11 @@ die empfohlene Aufwandmenge über die vorher getestete Menge hinausgeht.
 
 fer 8.4.2.
 
-216
-
-Pflanzenschutzmittelverordnung
+217
 
 916.161
+
+Landwirtschaft
 
 3A-10.6.1.3 Freilanduntersuchungen
 1 Die
@@ -15482,11 +15547,13 @@ Stickstoffumwandlung und der Kohlenstoffmineralisierung bewerten zu können.
 
 100 Tage betragen, müssen die Auswirkungen auf die nicht zu den Zielgruppen
 gehörenden Bodenmikroorganismen durch Laborversuche untersucht werden. Diese
-Versuche sind jedoch nicht notwendig, wenn die metabolische Aktivität der mikro217
+Versuche sind jedoch nicht notwendig, wenn die metabolische Aktivität der mikro-
+
+218
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 biellen Biomasse in den gemäss Anhang 2 Teil A Ziffer 8.5 durchgeführten Untersuchungen nach 100 Tagen um weniger als 25 % von der Kontrolle abweicht und
 wenn diese Angaben für die Anwendungen, die Art und die Eigenschaften der
@@ -15523,30 +15590,30 @@ Bewertung ihrer Relevanz für mögliche Auswirkungen auf die nicht zu den Zielgr
 Zusammenfassung und Bewertung der Ziffern 9 und 10
 
 Es ist eine Zusammenfassung und Bewertung aller Daten gemäss den Ziffern 9 und
-10 vorzulegen. Das Format dieser Zusammenfassung soll den EU133- oder
-OECD134-Richtlinien entsprechen. Darin muss eine kritische Bewertung der Daten
+10 vorzulegen. Das Format dieser Zusammenfassung soll den EU141- oder
+OECD142-Richtlinien entsprechen. Darin muss eine kritische Bewertung der Daten
 im Hinblick auf die relevanten Kriterien und Richtlinien für die Bewertung und
 Entscheidungsfindung enthalten sein, wobei insbesondere auf die Risiken für die
 Umwelt und die nicht zu den Zielgruppen gehörenden Arten eingegangen wird, die
 entstehen könnten oder bereits tatsächlich bestehen. Weiter sind Umfang, Qualität
 und Verlässlichkeit der Datengrundlage zu bewerten. Insbesondere muss Folgendes
 berücksichtigt werden:
-133
+141
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-134 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+142 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-218
-
-Pflanzenschutzmittelverordnung
+219
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -15613,19 +15680,21 @@ Einleitung
 3B-1.2
 3B-1.3
 
+220
+
 Identität des Pflanzenschutzmittels
 Gesuchstellerin
 Herstellerin der Zubereitung und des (der) Mikroorganismus(-men)
 Handelsname oder vorgeschlagene Handelsnamen und gegebenenfalls
 Entwicklungscodenummer der Zubereitung im Herstellungsbetrieb
-219
 
-916.161
+Pflanzenschutzmittelverordnung
+
 3B-1.4
 3B-1.5
 3B-1.6
 
-Landwirtschaft
+916.161
 
 Ausführliche Mengen- und Qualitätsangaben über die Bestandteile der
 Zubereitung
@@ -15669,8 +15738,6 @@ mitgeteilten Daten
 3B-5.1
 3B-5.2
 
-220
-
 Anwendungsdaten
 Vorgesehener Anwendungsbereich
 Wirkungsweise
@@ -15695,9 +15762,11 @@ Analyseverfahren
 Methoden zur Analyse der Zubereitung
 Methoden zur Feststellung und Quantifizierung von Rückständen
 
-Pflanzenschutzmittelverordnung
+221
 
 916.161
+
+Landwirtschaft
 
 3B-6
 
@@ -15759,7 +15828,7 @@ dieser Verordnung definiert.
 Einzelheiten der statistischen Analyse sind mitzuteilen.
 3 Die verlangten Angaben sind nach verfügbaren Testrichtlinien zu ermitteln, die
 
-von der Zulassungsstelle anerkannt wurden (z.B. nach den USEPA-Richtlinien135).
+von der Zulassungsstelle anerkannt wurden (z.B. nach den USEPA-Richtlinien143).
 Die für chemische Pflanzenschutzmittel anerkannten und validierten Prüfrichtlinien
 müssen dahingehend angepasst werden, dass sie auch für Mikroorganismen geeignet
 sind. Die Tests müssen an lebensfähigen Mikroorganismen und gegebenenfalls an
@@ -15768,16 +15837,16 @@ nicht lebensfähigen Mikroorganismen vorgenommen werden und eine Blindkontrolle 
 
 Verhältnis zwischen Dosis und Schadwirkung anzugeben.
 
-135
+143
+
+222
 
 USEPA Microbial pesticide test guidelines, OPPTS Series 885, Februar 1996
 (http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 
-221
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 5 Wird ein Test durchgeführt, so ist gemäss Ziffer 1.4 eine ausführliche Beschrei-
 
@@ -15823,13 +15892,13 @@ den Handelsnamen sowie eine Artbeschreibung gemäss Anhang 2 Teil B Ziffer 1.3
 und Angaben über Verunreinigungen gemäss Anhang 2 Teil B Ziffer 1.4 mitgeteilt
 werden.
 
-222
+223
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-1.3
 
-916.161
+Landwirtschaft
 
 Handelsname oder vorgeschlagene Handelsnamen
 und gegebenenfalls Entwicklungscodenummer
@@ -15882,11 +15951,11 @@ anzugeben. Kann ein Beistoff anhand dieser Angaben nicht vollständig identifizi
 werden, so ist eine geeignete Spezifikation vorzulegen. Ferner ist, sofern vorhanden,
 der Handelsname des Beistoffes anzugeben.
 
-223
+224
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 5 Für Beistoffe ist die Funktion anzugeben:
 
@@ -15997,17 +16066,17 @@ c.
 Kann ein Bestandteil (z.B. ein Kondensat, ein Nährmedium usw.) anhand
 der mitgeteilten Angaben nicht genau identifiziert werden, so sind ausführliche Angaben über die Zusammensetzung der einzelnen Bestandteile vorzulegen.
 
-224
-
-Pflanzenschutzmittelverordnung
-
-3B-1.5
+225
 
 916.161
 
+3B-1.5
+
+Landwirtschaft
+
 Physikalischer Zustand und Art der Zubereitung
 
-1 Art und Code der Zubereitung sind nach GIFAP Monographie No. 2136 von 1989
+1 Art und Code der Zubereitung sind nach GIFAP Monographie No. 2144 von 1989
 
 anzugeben.
 2 Wenn
@@ -16059,7 +16128,7 @@ andere Wirkungsart (genau angeben).
 Physikalische, chemische und technische Eigenschaften
 des Pflanzenschutzmittels
 
-Es ist anzugeben, inwieweit das Pflanzenschutzmittel, für das eine Zulassung beantragt wird, mit den entsprechenden FAO-Spezifikationen137 übereinstimmt. Abweichungen von den FAO-Spezifikationen sind im Einzelnen zu beschreiben und zu
+Es ist anzugeben, inwieweit das Pflanzenschutzmittel, für das eine Zulassung beantragt wird, mit den entsprechenden FAO-Spezifikationen145 übereinstimmt. Abweichungen von den FAO-Spezifikationen sind im Einzelnen zu beschreiben und zu
 begründen.
 
 3B-2.1
@@ -16068,20 +16137,20 @@ Aussehen (Farbe und Geruch)
 
 Gegebenenfalls sind Farbe und Geruch sowie der physikalische Zustand der Zubereitung zu beschreiben.
 
-136
+144
 
 GIFAP Technical Monograph No. 2, 1989, Catalogue of Pesticide Formulation Types and
 International Coding System.
-137 Manual on Development and Use of FAO Specifications for Plant Protection.
+145 Manual on Development and Use of FAO Specifications for Plant Protection.
 
-225
+226
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-2.2
 3B-2.2.1
 
-Landwirtschaft
+916.161
 
 Lagerstabilität und Haltbarkeit
 Einfluss von Licht, Temperatur und Feuchtigkeit auf
@@ -16131,13 +16200,13 @@ Azidität, Alkalität und pH-Wert
 Azidität, Alkalität und pH-Wert werden nach Massgabe von Anhang 3 Teil A Ziffer 2.4 bestimmt, es sei denn, es kann nachgewiesen werden, dass es weder aus
 technischer noch aus wissenschaftlicher Sicht notwendig ist, diese Tests durchzuführen.
 
-226
+227
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-2.6
 
-916.161
+Landwirtschaft
 
 Viskosität und Oberflächenspannung
 
@@ -16195,13 +16264,13 @@ mitzuteilen.
 
 sind mitzuteilen.
 
-227
+228
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-2.7.5
 
-Landwirtschaft
+916.161
 
 Korngrössenverteilung, Staub-/Feinanteil,
 Abrieb und Bruchfestigkeit
@@ -16258,11 +16327,11 @@ Chemische Verträglichkeit
 
 Die chemische Verträglichkeit von Tankmischungen muss bestimmt und angegeben
 werden, es sei denn, dass die Eigenschaften der einzelnen Zubereitungen eine mögliche Reaktion zweifelsfrei ausschliessen. In diesem Fall reicht diese Information als
-228
-
-Pflanzenschutzmittelverordnung
+229
 
 916.161
+
+Landwirtschaft
 
 Begründung dafür aus, dass die chemische Verträglichkeit nicht durch praktische
 Versuche getestet wird.
@@ -16324,13 +16393,13 @@ f.
 
 Sonstiges (genau angeben).
 
-229
+230
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-3.2
 
-Landwirtschaft
+916.161
 
 Wirkungsweise
 
@@ -16375,13 +16444,13 @@ verwendeten Material
 Der Mikroorganismusgehalt in den verwendeten Materialien (z.B. in der Spritzflüssigkeit, im Köder oder im behandelten Saatgut) wird in aktiven Einheiten/ml oder in
 Gramm bzw. einer anderen angemessenen Einheit angegeben.
 
-230
+231
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-3.6
 
-916.161
+Landwirtschaft
 
 Anwendungsverfahren
 
@@ -16435,15 +16504,15 @@ mit dem vorgesehenen Verpackungsmaterial
 bilität, Dichtigkeit und Widerstandsfähigkeit unter normalen Transport- und Handhabungsbedingungen und sofern zutreffend kindersicheren Verschlüsse sind zu
 bestimmen und anzugeben.
 
-231
+232
+
+Pflanzenschutzmittelverordnung
 
 916.161
 
-Landwirtschaft
-
 2 Die Widerstandsfähigkeit des Verpackungsmaterials gegenüber seinem Inhalt ist
 
-mitzuteilen, z.B. nach Massgabe der GIFAP Monographie Nr. 17138.
+mitzuteilen, z.B. nach Massgabe der GIFAP Monographie Nr. 17146.
 
 3B-4.2
 
@@ -16461,6 +16530,9 @@ von Mensch, Tier und Umwelt
 
 Die mitgeteilten Angaben müssen sich aus den Daten über den (die) Mikroorganismus(-men) und den nach Massgabe der Ziffern 7 und 8 übermittelten Angaben
 ergeben und durch sie bestätigt werden.
+
+146
+
 a.
 
 Gegebenenfalls sind Wartezeiten bis zur Ernte, Wiederbetretungsfristen
@@ -16482,18 +16554,16 @@ b.
 Sofern es sich auf Grund der Testergebnisse als notwendig erweist, ist anzugeben, unter welchen spezifischen landbaulichen, pflanzengesundheitlichen
 oder Umweltbedingungen die Zubereitung angewendet werden darf oder nicht.
 
-138
-
-232
-
 GIFAP Technical Monograph Nr. 17, Guidelines for specifying the shelf life of plant
 protection products, Brussels, May 1993.
 
-Pflanzenschutzmittelverordnung
+233
+
+916.161
 
 3B-4.4
 
-916.161
+Landwirtschaft
 
 Empfohlene Methoden und Sicherheitsvorkehrungen
 für die Handhabung, die Lagerung, den Transport oder
@@ -16547,13 +16617,13 @@ Es sind Verfahren für die Vernichtung und Dekontaminierung sowohl kleiner Menge
 von Abfällen und Sonderabfällen in Einklang stehen. Die vorgeschlagenen Entsorgungsmassnahmen dürfen keine inakzeptablen Auswirkungen auf die Umwelt haben
 und müssen so kostengünstig und praktikabel wie möglich sein.
 
-233
+234
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-4.6.1
 
-Landwirtschaft
+916.161
 
 Kontrollierte Verbrennung
 
@@ -16602,17 +16672,17 @@ Kosten verursachen und sich mit gängigen Geräten durchführen lassen.
 
 a.
 
-234
-
 Verunreinigungen:
 Komponenten (einschliesslich kontaminierende Mikroorganismen und/oder
 chemische Stoffe), ausgenommen der betreffende Mikroorganismus, die bei
 der Herstellung oder im Zuge des Produktabbaus während der Lagerung
 anfallen;
 
-Pflanzenschutzmittelverordnung
+235
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -16683,13 +16753,13 @@ kontaminierende Mikroorganismen identifiziert werden können.
 
 Zubereitung festgestellt werden können.
 
-235
+236
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-5.2
 
-Landwirtschaft
+916.161
 
 Methoden zur Feststellung und Quantifizierung
 von Rückständen
@@ -16741,12 +16811,11 @@ die Toxizität des Pflanzenschutzmittels;
 b.
 
 die auf den Mikroorganismus zurückzuführende Toxizität des Pflanzenschutzmittels;
-
-236
-
-Pflanzenschutzmittelverordnung
+237
 
 916.161
+
+Landwirtschaft
 
 c.
 
@@ -16766,7 +16835,7 @@ die relative Gefahr entsprechend den verschiedenen Expositionswegen.
 
 wenn es in erster Linie auf die Bestimmung der toxischen Bereiche
 ankommt, müssen die Angaben auch eine Einstufung des Pflanzenschutzmittels
-gemäss Anhang 4 dieser Verordnung und Artikel 8−14 der ChemV139 gestatten.
+gemäss Anhang 4 dieser Verordnung und Artikel 8−14 der ChemV147 gestatten.
 
 3B-7.1.1
 
@@ -16821,18 +16890,18 @@ Ein Test auf akute perkutane Toxizität ist in jedem Falle durchzuführen, es se
 die Gesuchstellerin kann zur Zufriedenheit der Zulassungsstelle rechtfertigen, dass
 die Einstufung basierend auf einer Berechnung erfolgen kann.
 
-139
+147
+
+238
 
 SR 813.11
 
-237
-
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-7.2
 3B-7.2.1
 
-Landwirtschaft
+916.161
 
 Zusätzliche Untersuchungen auf akute Toxizität
 Hautreizung
@@ -16884,11 +16953,11 @@ Formulierung und von Weg, Ausmass und Dauer der Exposition ab. Es müssen
 ausreichend Angaben und Daten erarbeitet und mitgeteilt werden, damit das Ausmass der unter den vorgeschlagenen Anwendungsbedingungen wahrscheinlichen
 Exposition beurteilt werden kann.
 
-238
-
-Pflanzenschutzmittelverordnung
+239
 
 916.161
+
+Landwirtschaft
 
 2 Geht aus den nach Massgabe von Anhang 2 Teil B Ziffer 5 mitgeteilten Angaben
 
@@ -16935,13 +17004,13 @@ nach einschlägigen Bewertungs- und Entscheidungskriterien und -richtlinien vorz
 und Tier sowie Umfang, Qualität und Zuverlässigkeit der Datenbank besonders zu
 berücksichtigen sind.
 
-239
+240
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-8
 
-Landwirtschaft
+916.161
 
 Rückstände in oder auf behandelten Erzeugnissen,
 Nahrungsmitteln und Futtermitteln
@@ -16993,12 +17062,11 @@ c.
 
 eine Abschätzung zu erlauben, ob bestimmte Vorsichtsmassnahmen zum
 Schutz der nicht zu den Zielgruppen gehörenden Arten notwendig sind.
-
-240
-
-Pflanzenschutzmittelverordnung
+241
 
 916.161
+
+Landwirtschaft
 
 4 Es sind alle potenziell nachteiligen Auswirkungen anzugeben, die im Rahmen von
 routinemässig durchgeführten Untersuchungen der Umweltauswirkungen festgestellt
@@ -17040,13 +17108,13 @@ Auswirkungen auf Bienen
 Sofern die Auswirkungen des Pflanzenschutzmittels anhand der für den Mikroorganismus vorliegenden Daten nicht abgesehen werden können, sind dieselben Angaben vorzulegen, wie sie in Anhang 2 Teil B Ziffer 8.3 vorgesehen sind, es sei denn,
 es kann nachgewiesen werden, dass mit einer Exposition von Bienen nicht zu rechnen ist.
 
-241
+242
 
-916.161
+Pflanzenschutzmittelverordnung
 
 3B-10.4
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf andere Arthropoden als Bienen
 
@@ -17090,18 +17158,18 @@ Untersuchungen könnten weitere Studien über andere Arten oder
 Untersuchungen in späteren Phasen, beispielsweise Untersuchungen ausgewählter
 Nichtzielorganismen, umfassen.
 
-242
+243
 
-Pflanzenschutzmittelverordnung
+916.161
 
 3B-11
 
-916.161
+Landwirtschaft
 
 Zusammenfassung und Beurteilung
 der Umweltauswirkungen
 
-Alle Daten über die Umweltauswirkungen sollen, nach den entsprechenden EU140oder OECD141-Richtlinien formatiert, zusammengefasst und nach einschlägigen
+Alle Daten über die Umweltauswirkungen sollen, nach den entsprechenden EU148oder OECD149-Richtlinien formatiert, zusammengefasst und nach einschlägigen
 Beurteilungs- und Entscheidungskriterien und -richtlinien ausführlich und kritisch
 bewertet werden, wobei bestehende oder zu befürchtende gesundheitliche Risiken
 für Mensch und Tier sowie Umfang, Qualität und Zuverlässigkeit der Datenbank
@@ -17120,22 +17188,22 @@ c.
 
 Festlegung von Vorsichtsmassnahmen, die zur Vermeidung oder Minimierung der Umweltkontamination und zum Schutz von nicht zu den Zielgruppen gehörenden Arten erforderlich sind.
 
-140
+148
 
 Guidelines and Criteria for Preparation and Presentation of Complete Dossiers and the
 Summary Dossiers for the Inclusion of Active Substances in Annex I of Directive
 91/414/EEC (Article 5.3 and 8.2), «Dossier Guidance», Document 1663/VI/94 Rev. 8,
 22. April 1998.
-141 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
+149 Guidelines and Criteria for Industry for the Preparation and Presentation of Complete
 Dossiers and of Summary Dossiers for Plant Protection Products and their Active
 Substances in Support of Regulatory Decisions in OECD Countries (Dossier Guidance),
 Revision 1, March 2001.
 
-243
+244
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Anhang 4
 (Art. 40)
@@ -17145,7 +17213,7 @@ oder die Umwelt
 Einleitung
 1 Pflanzenschutzmittel
 
-(Zubereitungen und ihre Wirkstoffe) müssen nach Artikel 8−14 ChemV142 beurteilt und eingestuft werden. In Fällen, in denen die R- und
+(Zubereitungen und ihre Wirkstoffe) müssen nach Artikel 8−14 ChemV150 beurteilt und eingestuft werden. In Fällen, in denen die R- und
 S-Sätze nach Anhang 1 Ziffer 2 und 3 ChemV nicht ausreichend sind, um spezifische Risiken zu beschreiben, die bei der Anwendung von Pflanzenschutzmitteln
 auftreten können, soll nach Artikel 40 Absatz 3 Buchstabe j dieser Verordnung, die
 Art von besonderen Auswirkungen auf die Gesundheit von Mensch und Tier sowie
@@ -17181,17 +17249,17 @@ mit den Augen eine systemische Toxizität
 beim Menschen nachgewiesen werden
 konnte.
 
-142
-
-244
+150
 
 SR 813.11
 
+245
+
 916.161
 
-Pflanzenschutzmittelverordnung
-
 Code
+
+Landwirtschaft
 
 Besondere Gefahren
 
@@ -17210,9 +17278,9 @@ dass die Produkte eine Lichtsensibilisierung
 verursachen können. Der Satz ist auch bei
 Erzeugnissen anzuwenden, die einen
 bestimmten Wirkstoff oder Formulierungs
-bestandteil enthalten, der eine Lichtsensibilisierung beim Menschen verursacht,
-wenn dieser Bestandteil in einer Konzentration von 1 Gewichtsprozent oder höher
-vorkommt.
+bestandteil enthalten, der eine Lichtsensibilisierung beim Menschen verursacht, wenn
+dieser Bestandteil in einer Konzentration von
+1 Gewichtsprozent oder höher vorkommt.
 In diesen Fällen sollten persönliche Schutzmassnahmen gemäss den allgemeinen
 Bestimmungen von Anhang 5 präzisiert
 werden.
@@ -17231,20 +17299,19 @@ Zubereitungen von Methyl-bromid).
 In diesen Fällen sollten persönliche Schutzmassnahmen gemäss den allgemeinen
 Bestimmungen von Anhang 5 präzisiert
 werden.
-Werden R34 oder R35 gemäss der ChemV143
+Werden R34 oder R35 gemäss der ChemV151
 angewandt, so ist der Standardsatz nicht zu
 verwenden.
 
-143
+151
+
+246
 
 SR 813.11
 
-245
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
-
 Anhang 5
 (Art. 40)
 
@@ -17277,7 +17344,7 @@ der und Anwenderinnen festlegen und bestimmte Elemente dieser Schutzausrüstung
 vorschreiben (z.B. Overall, Schürze, Handschuhe, festes Schuhwerk, Gummistiefel,
 Gesichtsschutz, Visier, eng anliegende Schutzbrille, Kappe, Kapuze oder bestimmte
 Atemschutzmasken). Solche zusätzlichen Sicherheitshinweise gelten unbeschadet
-der Standardsätze gemäss ChemV144.
+der Standardsätze gemäss ChemV152.
 2 Es können ferner spezifische Aufgaben benannt werden, die spezielle Schutzvor-
 
 richtungen erfordern, wie z.B. das Mischen, Verladen, die Handhabung der unverdünnten Produkte, die Anwendung und das Ausbringen des verdünnten Produktes,
@@ -17288,6 +17355,9 @@ Betreten frisch behandelter Flächen.
 generellen Sicherheitshinweisen können Spezifikationen für technische
 Kontrollmassnahmen hinzugefügt werden. Dazu gehören namentlich folgende
 Spezifikationen:
+
+152
+
 a.
 
 Beim Umfüllen des Pflanzenschutzmittels vom Produktbehälter in den
@@ -17298,17 +17368,14 @@ b.
 Der Anwender oder die Anwenderin muss während des Ausbringens in einer
 geschlossenen Kabine arbeiten[mit Klimaanlage/Luftfiltersystem].
 
-144
-
-246
-
 SR 813.11
 
+247
+
 916.161
-
-Pflanzenschutzmittelverordnung
-
 c.
+
+Landwirtschaft
 
 Die persönliche Schutzausrüstung kann durch technische Schutzmassnahmen ersetzt werden, wenn diese ein gleichwertiges oder höheres Schutzniveau bieten.
 
@@ -17383,13 +17450,13 @@ verwendet werden, die in Gewächshäusern
 oder anderen geschlossenen Räumen wie
 z.B. Lagern verwendet werden.
 
-247
+248
 
 916.161
 
-2.2
+Pflanzenschutzmittelverordnung
 
-Landwirtschaft
+2.2
 
 Sicherheitshinweise in Bezug auf die Umwelt (SPe)
 
@@ -17397,18 +17464,20 @@ Code
 
 Besondere Bestimmungen
 
+Zuteilungskriterien für Standardsätze
+
 SPe 1
 
 Zum Schutz von [Grund- Dieser Satz ist für Pflanzenschutzmittel zu
-verwenden, bei denen eine Prüfung nach den
-wasser / Bodenorganiseinheitlichen Grundsätzen für eine oder
-men] das Pflanzenmehrere der zugelassenen Anwendungen
+wasser / Bodenorganisverwenden, bei denen eine Prüfung nach den
+men] das Pflanzeneinheitlichen Grundsätzen für eine oder
 schutzmittel «…» oder
+mehrere der zugelassenen Anwendungen
 andere ...haltige Pflanzen- zeigt, dass Risikominderungsmassnahmen
-notwendig sind, um eine Anreicherung im
-schutzmittel (Identifizierung des Wirkstoffes oder Boden, Auswirkungen auf Regenwürmer
-oder andere Bodenorganismen oder Bodeneiner Wirkstoffgruppe)
-nicht mehr als … (Angabe mikroflora und/oder eine Grundwasserder Anwendungshäufigkeit verunreinigung zu verhindern.
+schutzmittel (Identifizienotwendig sind, um eine Anreicherung im
+rung des Wirkstoffes oder Boden, Auswirkungen auf Regenwürmer
+einer Wirkstoffgruppe)
+oder andere Bodenorganismen oder Bodennicht mehr als … (Angabe mikroflora und/oder eine Grundwasserder Anwendungshäufigkeit verunreinigung zu verhindern.
 in einem bestimmten
 Zeitraum) anwenden.
 
@@ -17434,10 +17503,6 @@ Zum Schutz von [Gewässerorganismen / Nichtzielpflanzen / Nichtzielarthropoden /
 eine unbehandelte Pufferzone von (genaue Angabe
 des Abstandes) zu [Nichtkulturland / Oberflächengewässer] einhalten.
 
-248
-
-Zuteilungskriterien für Standardsätze
-
 Dieser Satz sollte verwendet werden, um
 Nichtzielpflanzen, Nichtzielarthropoden
 und/oder Gewässerorganismen zu schützen,
@@ -17445,9 +17510,11 @@ wenn eine Prüfung gemäss den einheitlichen
 Grundsätzen zeigt, dass für eine oder mehrere der zugelassenen Anwendungen Risikominderungsmassnahmen notwendig sind,
 um unannehmbare Auswirkungen zu verhindern.
 
+249
+
 916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Code
 
@@ -17505,11 +17572,11 @@ Grundsätzen zeigt, dass eine solche Risikominderungsmassnahme für eine oder me
 der zugelassenen Anwendungen erforderlich
 ist.
 
-249
+250
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 Code
 
@@ -17579,21 +17646,19 @@ Dieser Satz sollte verwendet werden, wenn
 eine solche Beschränkung notwendig erscheint, um das Risiko der Resistenzbildung
 zu begrenzen.
 
-250
+251
 
 916.161
 
-Pflanzenschutzmittelverordnung
-
 2.4
+
+Landwirtschaft
 
 Sicherheitshinweise in Bezug auf Rodentizide (SPr)
 
 Code
 
 Besondere Bestimmungen
-
-Zuteilungskriterien für Standardsätze
 
 SPr 1
 
@@ -17629,13 +17694,15 @@ entfernen. Nicht in Abfallbehältern entsorgen.
 Um eine Sekundärvergiftung von Tieren zu
 vermeiden, sollte dieser Satz für alle Rodentizide verwendet werden, die Antikoagulantien als Wirkstoffe enthalten.
 
-251
+252
+
+Zuteilungskriterien für Standardsätze
 
 916.161
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
-Anhang 6145
+Anhang 6153
 (Art. 10, 13)
 
 Einheitliche Grundsätze für die Bewertung und Zulassung
@@ -17710,16 +17777,16 @@ Gesundheit von Mensch und Tier sowie der Umwelt gefordert wird.
 
 Beurteilungsstellen und die Zulassungsstelle folgendermassen vor:
 
-145
-
-252
+153
 
 Bereinigt gemäss Ziff. II der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4851).
 
-Pflanzenschutzmittelverordnung
+253
 
 916.161
+
+Landwirtschaft
 
 a.
 
@@ -17780,22 +17847,25 @@ nach dem jeweiligen Stand der wissenschaftlichen und technischen Kenntnisse,
 wobei sie insbesondere:
 a.
 
+254
+
 die Wirksamkeit und Phytotoxizität des Pflanzenschutzmittels bei jeder
 Anwendung, für die die Zulassung beantragt wird, beurteilen; und
 
-253
+Pflanzenschutzmittelverordnung
 
-916.161
 b.
 
-Landwirtschaft
+916.161
 
 die damit verbundenen Auswirkungen ermitteln und bewerten und die Risiken für Mensch, Tier und Umwelt abschätzen.
 
 2 Die Beurteilungsstellen sorgen dafür, dass bei der Bewertung der eingereichten
 
-Gesuche effektiv die vorgeschlagenen praktischen Anwendungsbedingungen bewertet werden; dazu zählen insbesondere Anwendungszweck, Dosierung, Art, Häufigkeit und Zeitpunkt der Anwendung sowie Art und Zusammensetzung der Zubereitung. Dabei müssen sie auch alle normalen Bedingungen für die Anwendung des
-Pflanzenschutzmittels sowie die Folgen dieser Anwendung berücksichtigen. Die
+Gesuche effektiv die vorgeschlagenen praktischen Anwendungsbedingungen bewertet werden; dazu zählen insbesondere Anwendungszweck, Dosierung, Art,
+Häufigkeit und Zeitpunkt der Anwendung sowie Art und Zusammensetzung der
+Zubereitung. Dabei müssen sie auch alle normalen Bedingungen für die Anwendung
+des Pflanzenschutzmittels sowie die Folgen dieser Anwendung berücksichtigen. Die
 Beurteilungsstellen berücksichtigen auch die Grundsätze des integrierten Pflanzenschutzes in allen Fällen, in denen dies möglich ist.
 3 Bei der Bewertung der eingereichten Anträge berücksichtigen die Beurteilungsstellen die Bedingungen in Bezug auf Landwirtschaft, Pflanzenschutz und Umwelt –
 einschliesslich der Witterungsverhältnisse – in den vorgesehenen Anwendungsregionen.
@@ -17830,15 +17900,15 @@ sein.
 6 Werden in den speziellen Grundsätzen die Metaboliten und die Abbau- bzw.
 Reaktionsprodukte genannt, so sind allein die für das vorgesehene Kriterium relevanten Produkte zu berücksichtigen.
 
-254
+255
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6B-2
 6B-2.1
 6B-2.1.1
 
-916.161
+Landwirtschaft
 
 Spezielle Grundsätze
 Wirksamkeit
@@ -17907,16 +17977,16 @@ Eignung des Pflanzenschutzmittels
 verschiedenen in der vorgesehenen Anwendungsregion wahrscheinlich auftretenden
 Bedingungen in Bezug auf Landwirtschaft, Pflanzenschutz und Umwelt einschliesslich der Witterungsverhältnisse; sie bewerten insbesondere:
 
-255
+256
+
+Pflanzenschutzmittelverordnung
 
 916.161
 
-Landwirtschaft
-
 a.
 
-Intensität, Einheitlichkeit und Dauer der beabsichtigten Wirkung je nach
-Dosis, im Vergleich zu einem oder mehreren geeigneten Vergleichsprodukten und/oder zur unbehandelten Kontrolle;
+Intensität, Einheitlichkeit und Dauer der beabsichtigten Wirkung je nach Dosis, im Vergleich zu einem oder mehreren geeigneten Vergleichsprodukten
+und/oder zur unbehandelten Kontrolle;
 
 b.
 
@@ -17970,14 +18040,13 @@ Wasserlöslichkeit.
 
 a.
 
-256
-
 Art, Häufigkeit, Ausmass und Dauer der beobachteten phytotoxischen Wirkungen und die diese Wirkungen beeinflussenden Bedingungen in Bezug auf
 Landwirtschaft, Pflanzenschutz und Umwelt einschliesslich der Witterungsverhältnisse;
-
-Pflanzenschutzmittelverordnung
+257
 
 916.161
+
+Landwirtschaft
 
 b.
 
@@ -18032,15 +18101,16 @@ dies geschieht.
 
 a.
 
+258
+
 alle in Anhang 2 Teil A vorgesehenen relevanten Informationen und das
 Ergebnis ihrer Bewertung einschliesslich toxikologischer und Metabolismus-Untersuchungen;
 
-257
+Pflanzenschutzmittelverordnung
 
-916.161
 b.
 
-Landwirtschaft
+916.161
 
 alle in Anhang 3 Teil A vorgesehenen relevanten Informationen über das
 Pflanzenschutzmittel einschliesslich toxikologischer Untersuchungen und
@@ -18094,12 +18164,11 @@ andere in Anhang 3 Teil A vorgesehene relevante Informationen wie:
 Mischen des Produkts,
 6. empfohlene Massnahmen zur Reduzierung der Exposition,
 7. empfohlene Schutzkleidung,
-
-258
-
-Pflanzenschutzmittelverordnung
+259
 
 916.161
+
+Landwirtschaft
 
 8. Höchstaufwandmenge,
 9. auf dem Etikett angegebener Mindestwasseraufwand,
@@ -18166,11 +18235,11 @@ tels gemäss den vorgeschlagenen Anwendungsbedingungen eine Exposition anderer
 Personen (Umstehender oder von Arbeitskräften nach der Anwendung des Pflanzenschutzmittels) oder von Tieren gegenüber dem Wirkstoff und/oder anderen toxikologisch relevanten Verbindungen in dem Pflanzenschutzmittel möglich ist.
 2 Bei dieser Bewertung werden folgende Informationen berücksichtigt:
 
-259
+260
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 a.
 
@@ -18224,13 +18293,13 @@ Bevor die Beurteilungsstellen die protokollierten Versuche oder Erzeugnisse tier
 sie folgende Informationen:
 a.
 
-260
-
 Angaben über die vorgeschlagene gute landwirtschaftliche Praxis einschliesslich der in Anhang 3 Teil A genannten Angaben über die Anwendung und die vorgeschlagenen Sicherheitswartezeiten bei den vorgesehenen
 
-Pflanzenschutzmittelverordnung
+261
 
 916.161
+
+Landwirtschaft
 
 Anwendungszwecken sowie Angaben über Rückhalte oder Lagerfristen bei
 Anwendung nach der Ernte;
@@ -18285,13 +18354,13 @@ oder, sofern dies relevant ist, andere Expositionswege. Diese Bewertung berücks
 Anwendungen von Pflanzenschutzmitteln, die denselben Wirkstoff enthalten oder
 dieselben Rückstände hinterlassen.
 
-261
+262
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.4.2.6
 
-Landwirtschaft
+916.161
 
 Gefahr der Exposition von Tieren
 
@@ -18317,9 +18386,11 @@ Verbleib und Verteilung im Boden
 schlagenen Anwendungsbedingungen bis in den Boden gelangen kann. Besteht diese
 Möglichkeit, so bewerten sie die Abbaugeschwindigkeit und den Abbauweg, die
 Mobilität im Boden sowie die Veränderung der Gesamtkonzentration des Wirkstoffs
-(gebundene146 und nicht gebundene Rückstände) und der Metaboliten, Abbau- und
+(gebundene154 und nicht gebundene Rückstände) und der Metaboliten, Abbau- und
 Reaktionsprodukte, die bei Verwendung des Pflanzenschutzmittels unter den vorgeschlagenen Anwendungsbedingungen im Boden der vorgesehenen Anwendungsregion zu erwarten sind.
 2 Bei dieser Bewertung werden folgende Informationen berücksichtigt:
+
+154
 
 a.
 
@@ -18339,18 +18410,16 @@ Abbauprodukte,
 8. Hydrolysegeschwindigkeit im Verhältnis zum pH-Wert und Identität
 der Abbauprodukte;
 
-146
-
-262
-
 Gebundene Rückstände in Pflanzen und im Boden sind definiert als chemische Stoffe,
 die auf den Einsatz von Pflanzenschutzmitteln nach guter landwirtschaftlicher Praxis
 zurückzuführen sind und die ohne entscheidende Veränderung der chemischen Eigenschaften dieser Rückstände nicht extrahiert werden können. Nicht zu den gebundenen
 Rückständen zählen Metaboliten, die in natürliche Stoffe umgewandelt werden.
 
-Pflanzenschutzmittelverordnung
+263
 
 916.161
+
+Landwirtschaft
 
 c.
 
@@ -18413,11 +18482,11 @@ e.
 sofern dies relevant ist, die verfügbaren Angaben zum Abbau einschliesslich
 Umwandlung und Sorption in der grundwasserführenden Schicht;
 
-263
+264
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 f.
 
@@ -18438,8 +18507,8 @@ Verbleib und Verteilung in Oberflächenwasser
 1 Die Beurteilungsstellen bewerten, ob das Pflanzenschutzmittel unter den vorge-
 
 schlagenen Anwendungsbedingungen in das Oberflächenwasser gelangen kann.
-Besteht diese Möglichkeit, so bewerten sie mit Hilfe eines geeigneten und anerkannten Berechnungsmodells die vorhersehbare Kurz- und Langzeitkonzentration des
-Wirkstoffs und der Metaboliten, Abbau- und Reaktionsprodukte im Oberflächenwasser der vorgeschlagenen Anwendungsregion nach Anwendung des Pflanzenschutzmittels gemäss den vorgeschlagenen Anwendungsbedingungen.
+Besteht diese Möglichkeit, so bewerten sie mit Hilfe eines geeigneten und anerkannten Berechnungsmodells die vorhersehbare Kurz- und Langzeitkonzentration
+des Wirkstoffs und der Metaboliten, Abbau- und Reaktionsprodukte im Oberflächenwasser der vorgeschlagenen Anwendungsregion nach Anwendung des Pflanzenschutzmittels gemäss den vorgeschlagenen Anwendungsbedingungen.
 2 Die Beurteilungsstellen stützen ihre Bewertung insbesondere auf die Ergebnisse
 
 der Untersuchungen über die Mobilität und die Persistenz im Boden sowie die
@@ -18476,16 +18545,14 @@ mögliche Expositionswege:
 1. Abdrift,
 2. Abfliessen,
 3. Besprühen,
+265
 
-264
-
-Pflanzenschutzmittelverordnung
-
+916.161
 4.
 5.
 6.
 
-916.161
+Landwirtschaft
 
 Abfliessen durch Drainagerohre,
 Versickerung,
@@ -18546,13 +18613,13 @@ des Pflanzenschutzmittels
 Die Beurteilungsstellen bewerten die Eignung der Verfahren zur Vernichtung oder
 Dekontaminierung des Pflanzenschutzmittels und seiner Verpackung.
 
-265
+266
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.5.2
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf nicht zu den Zielgruppen gehörende
 Arten
@@ -18612,12 +18679,11 @@ c.
 
 die Berechnung des Verhältnisses zwischen akuter Kurzzeit- und, sofern
 relevant, Langzeittoxizität und Exposition. Das Verhältnis Toxizität/Exposition ist definiert als der Quotient aus LD50, LC50 bzw. NOEC, ausgedrückt
-
-266
-
-Pflanzenschutzmittelverordnung
+267
 
 916.161
+
+Landwirtschaft
 
 auf der Basis des Wirkstoffs, und geschätzter Exposition in mg/kg Körpergewicht.
 
@@ -18664,8 +18730,7 @@ denselben Wirkstoff enthalten oder dieselben Rückstände hinterlassen.
 
 a.
 
-Verbleib und Verteilung von Rückständen des Wirkstoffs und der Metaboliten, Abbau- und Reaktionsprodukte im Wasser, im Sediment oder in
-Fischen;
+Verbleib und Verteilung von Rückständen des Wirkstoffs und der Metaboliten, Abbau- und Reaktionsprodukte im Wasser, im Sediment oder in Fischen;
 
 b.
 
@@ -18674,11 +18739,11 @@ bei Fischen und Daphnia. Das Verhältnis Toxizität/Exposition ist definiert
 als der Quotient aus akuter LC50 bzw. EC50 und vorhergesagter kurzfristiger
 Konzentration in der Umwelt;
 
-267
+268
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 c.
 
@@ -18737,18 +18802,17 @@ denselben Wirkstoff enthalten oder dieselben Rückstände hinterlassen.
 
 a.
 
-268
-
 das Verhältnis zwischen Höchstaufwandmenge in Gramm des Wirkstoffs je
 Hektar und LD50 (Kontakt oder orale Aufnahme) in µg des Wirkstoffs je
 Biene (Gefährdungsquotient) und, falls erforderlich, die Persistenz von
 Rückständen auf oder in den behandelten Pflanzen;
 
-Pflanzenschutzmittelverordnung
-
-b.
+269
 
 916.161
+b.
+
+Landwirtschaft
 
 gegebenenfalls die Auswirkungen auf Bienenlarven, das Verhalten von Bienen sowie Überleben und Entwicklung von Bienenvölkern nach der Anwendung des Pflanzenschutzmittels gemäss den vorgeschlagenen Anwendungsbedingungen.
 
@@ -18801,11 +18865,11 @@ Risiken für Regenwürmer
 1 Die Beurteilungsstellen bewerten, ob unter den vorgeschlagenen Anwendungs-
 
 bedingungen eine Exposition von Regenwürmern und anderen nicht zu den Zielorganismen gehörenden, im Boden lebenden Makroorganismen gegenüber dem
-Pflanzenschutzmittel möglich ist. Besteht diese Möglichkeit, so bewerten sie, wel269
+Pflanzenschutzmittel möglich ist. Besteht diese Möglichkeit, so bewerten sie, wel270
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 che kurzfristigen und langfristigen Risiken bei der Anwendung des Pflanzenschutzmittels unter den vorgeschlagenen Anwendungsbedingungen für diese Organismen
 zu erwarten sind.
@@ -18814,8 +18878,7 @@ zu erwarten sind.
 a.
 
 die in Anhang 2 Teil A vorgesehenen speziellen Informationen über die
-Toxizität des Wirkstoffs für Regenwürmer und andere nicht zu den Zielorganismen gehörende, im Boden lebende Makroorganismen sowie die
-Ergebnisse ihrer Bewertung;
+Toxizität des Wirkstoffs für Regenwürmer und andere nicht zu den Zielorganismen gehörende, im Boden lebende Makroorganismen sowie die Ergebnisse ihrer Bewertung;
 
 b.
 
@@ -18868,11 +18931,11 @@ Risiken für Mikroorganismen im Boden
 
 1 Kann auf Grund der Bewertung gemäss Ziffer 2.5.1.1 nicht ausgeschlossen wer-
 
-den, dass das Pflanzenschutzmittel unter den vorgeschlagenen Anwendungsbedingungen in den Boden gelangt, so bewerten die Beurteilungsstellen die Auswirkun270
-
-Pflanzenschutzmittelverordnung
+den, dass das Pflanzenschutzmittel unter den vorgeschlagenen Anwendungsbedingungen in den Boden gelangt, so bewerten die Beurteilungsstellen die Auswirkun271
 
 916.161
+
+Landwirtschaft
 
 gen auf die Tätigkeit von Mikroorganismen im Boden, insbesondere die Stickstoffund Kohlenstoffmineralisierung.
 2 Bei dieser Bewertung werden folgende Informationen berücksichtigt:
@@ -18931,13 +18994,13 @@ c.
 die Nachweis- und Bestimmungsgrenze der vorgeschlagenen Methoden in
 Bezug auf Unreinheiten.
 
-271
+272
 
-916.161
+Pflanzenschutzmittelverordnung
 
 6B-2.6.2
 
-Landwirtschaft
+916.161
 
 Analyse der Rückstände
 
@@ -18996,16 +19059,15 @@ plant protection products» aufgeführten, für die Zubereitung relevanten physi
 
 a.
 
-272
-
 die in Anhang 2 Teil A vorgesehenen Angaben über die physikalischen und
 chemischen Eigenschaften des Wirkstoffs sowie die Ergebnisse ihrer Bewertung;
 
-Pflanzenschutzmittelverordnung
-
-b.
+273
 
 916.161
+b.
+
+Landwirtschaft
 
 die in Anhang 3 Teil A vorgesehenen Angaben über die physikalischen und
 chemischen Eigenschaften des Pflanzenschutzmittels.
@@ -19052,18 +19114,18 @@ stützt, haben die Beurteilungsstellen darauf zu achten, dass die Anwendung der
 Pflanzenschutzmittel keine langfristigen Auswirkungen auf den Bestand und die
 Vielfalt der nicht zu den Zielgruppen gehörenden Arten hat.
 
-273
+274
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 6 Vor
 
 Erteilung der Bewilligung achten die entsprechenden Beurteilungsstellen
 darauf, dass das Etikett des Pflanzenschutzmittels den Anforderungen der Artikel 40
 und 41 dieser Verordnung und die Verpackung den Kriterien der Artikel 35−37
-ChemV147 entsprechen.
+ChemV155 entsprechen.
 
 7 Die Erteilung einer Bewilligung setzt voraus, dass alle Anforderungen gemäss
 
@@ -19102,9 +19164,7 @@ Bewilligung erneut geprüft.
 erteilt, so können gemäss Artikel 22 dieser Verordnung
 a.
 
-147
-
-274
+155
 
 vorzugsweise in enger Zusammenarbeit mit der Bewilligungsinhaberin
 Massnahmen getroffen werden, um die Eignung eines Pflanzenschutzmittels
@@ -19112,11 +19172,12 @@ gegebenenfalls zu verbessern; und/oder
 
 SR 813.11
 
-Pflanzenschutzmittelverordnung
-
-b.
+275
 
 916.161
+b.
+
+Landwirtschaft
 
 in enger Zusammenarbeit mit der Bewilligungsinhaberin Massnahmen
 getroffen werden, um das Ausmass der Exposition nach oder während der
@@ -19137,11 +19198,9 @@ Wirksamkeit
 Anwendungszweck
 
 Schliessen die vorgeschlagenen Anwendungszwecke Empfehlungen über die
-Bekämpfung von oder den Schutz gegen Organismen ein, die unter den in der vorgesehenen Anwendungsregion herrschenden Bedingungen in Bezug auf Landwirtschaft, Pflanzenschutz und Umwelt – einschliesslich der Witterungsverhältnisse
-– nach den Erfahrungen und dem wissenschaftlichen Erkenntnisstand nicht als
-schädlich gelten, oder ist davon auszugehen, dass die anderen Wirkungen unter
-diesen Bedingungen den beabsichtigten Zweck nicht erfüllen, so wird für diese
-Anwendungszwecke keine Zulassung gewährt.
+Bekämpfung von oder den Schutz gegen Organismen ein, die unter den in der vorgesehenen Anwendungsregion herrschenden Bedingungen in Bezug auf Landwirtschaft, Pflanzenschutz und Umwelt – einschliesslich der Witterungsverhältnisse –
+nach den Erfahrungen und dem wissenschaftlichen Erkenntnisstand nicht als schädlich gelten, oder ist davon auszugehen, dass die anderen Wirkungen unter diesen
+Bedingungen den beabsichtigten Zweck nicht erfüllen, so wird für diese Anwendungszwecke keine Zulassung gewährt.
 
 6C-2.1.2
 
@@ -19162,11 +19221,11 @@ den bei Verwendung des Pflanzenschutzmittels erzielten Ertrag und die Verringeru
 sein. Gibt es kein geeignetes Vergleichsprodukt, so ist nachzuweisen, dass das
 Pflanzenschutzmittel unter den in der vorgeschlagenen Anwendungsregion herrschenden Bedingungen in Bezug auf Landwirtschaft, Pflanzenschutz und Umwelt –
 einschliesslich der Witterungsverhältnisse – einen eindeutig feststellbaren Nutzen
-275
+276
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 hinsichtlich seiner quantitativen und/oder qualitativen Auswirkungen auf den Ertrag
 und die Verringerung der Lagerverluste hat.
@@ -19215,13 +19274,13 @@ Es dürfen keine unannehmbaren Auswirkungen auf die Qualität der behandelten
 Pflanzen oder Pflanzenerzeugnisse auftreten; dies gilt nicht für nachteilige Auswirkungen auf die Verarbeitung, sofern das vorgeschlagene Etikett den Hinweis enthält,
 dass die Zubereitung nicht auf Kulturen angewendet werden darf, die weiterverarbeitet werden sollen.
 
-276
+277
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6C-2.2.4
 
-916.161
+Landwirtschaft
 
 Auswirkungen auf Vermehrungs- oder Saatgut
 
@@ -19274,11 +19333,12 @@ der Tod sofort eintritt; oder
 b.
 
 die allmähliche Minderung der lebenswichtigen Funktionen nicht mit offenkundigem Leiden einhergeht.
-277
+
+278
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Bei Repellentien darf die erwünschte Wirkung auf die zu bekämpfenden Wirbel-
 
@@ -19300,7 +19360,7 @@ höheren als der annehmbaren Anwenderexposition (AOEL = Acceptable Operator
 Exposition Level) ausgesetzt ist.
 2 Darüber hinaus setzt die Erteilung der Bewilligung voraus, dass die Höchstkon-
 
-zentration eingehalten wird, die für den Wirkstoff und/oder die toxikologisch massgebliche(n) Verbindung(en) des Erzeugnisses gemäss FIV148 festgesetzt worden ist.
+zentration eingehalten wird, die für den Wirkstoff und/oder die toxikologisch massgebliche(n) Verbindung(en) des Erzeugnisses gemäss FIV156 festgesetzt worden ist.
 
 6C-2.4.1.2
 
@@ -19320,22 +19380,23 @@ Beschränkungen in Bezug auf Verpackungsgrösse, Art der Zubereitung, Vermarktun
 als sehr giftig eingestufte Pflanzenschutzmittel nicht für eine Anwendung durch
 nichtgewerbliche Anwender und Anwenderinnen zugelassen werden.
 
-148
-
-278
+156
 
 SR 817.021.23
 
-Pflanzenschutzmittelverordnung
-
-6C-2.4.1.4
+279
 
 916.161
 
+6C-2.4.1.4
+
+Landwirtschaft
+
 Vorsichtsmassnahmen
 
-Die Sicherheitswartezeiten und die sonstigen Vorsichtsmassnahmen müssen gewährleisten, dass die Exposition der Umstehenden oder der Arbeitskräfte nach Anwendung des Pflanzenschutzmittels nicht die AOEL-Werte überschreitet, die für den
-Wirkstoff oder die toxikologisch massgebliche(n) Verbindung(en) des Pflanzenschutzmittels festgelegt wurden; ausserdem müssen die Höchstkonzentrationen
+Die Sicherheitswartezeiten und die sonstigen Vorsichtsmassnahmen müssen gewährleisten, dass die Exposition der Umstehenden oder der Arbeitskräfte nach
+Anwendung des Pflanzenschutzmittels nicht die AOEL-Werte überschreitet, die für
+den Wirkstoff oder die toxikologisch massgebliche(n) Verbindung(en) des Pflanzenschutzmittels festgelegt wurden; ausserdem müssen die Höchstkonzentrationen
 eingehalten werden, die nach den in Ziffer 2.4.1.1 genannten Vorschriften für diese
 Verbindungen festgelegt wurden.
 
@@ -19373,17 +19434,17 @@ lungsstellen eine vorläufige Höchstkonzentration fest. Die Schlussfolgerungen 
 Bezug auf die festgelegten Höchstkonzentrationen müssen für alle Bedingungen
 gelten, die den Rückstandsgehalt in der Kultur beeinflussen können, wie beispielsweise Anwendungszeitpunkt, Aufwandmenge, Anwendungshäufigkeit oder Anwendungsweise.
 
-279
+280
+
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
 
 2 Basierend auf der Beurteilung potenzieller Rückstände in und auf essbaren Teilen
 
 von Pflanzen und -erzeugnissen (durch die verantwortliche Beurteilungsstelle) und
-gestützt auf die Verordnung über Fremd- und Inhaltsstoffe vom 26. Juni 1995149 legt
-das BAG die Höchstkonzentrationen von Wirkstoffen fest.
+gestützt auf die FIV157 legt das BAG die Höchstkonzentrationen von Wirkstoffen
+fest.
 
 6C-2.4.2.3
 
@@ -19427,20 +19488,19 @@ Abbau- oder Reaktionsprodukte, sofern sie toxikologisch, ökotoxikologisch oder
 Anwendungsbedingungen folgende Eigenschaften entwickeln:
 a.
 
-149
-
-280
+157
 
 bei Feldversuchen: Persistenz im Boden von mehr als einem Jahr (d.h. DT90
 > 1 Jahr und DT50 > 3 Monate);
 
 SR 817.021.23
 
-Pflanzenschutzmittelverordnung
-
-b.
+281
 
 916.161
+b.
+
+Landwirtschaft
 
 bei Laborversuchen: Bildung gebundener Rückstände, die nach 100 Tagen
 mehr als 70 % der ursprünglichen Dosis ausmachen, wobei die Mineralisierungsrate weniger als 5 % innerhalb von 100 Tagen beträgt.
@@ -19456,7 +19516,7 @@ Verbleib und Verhalten in Grundwasser
 
 Es wird keine Bewilligung erteilt, wenn die zu erwartende Konzentration des Wirkstoffs oder seiner relevanten Metaboliten, Abbau- oder Reaktionsprodukte im
 Grundwasser, das als Trinkwasser genutzt wird oder dafür vorgesehen ist, den
-Anforderungen nach Anhang 2 Ziffer 22 GSchV150 nicht genügt.
+Anforderungen nach Anhang 2 Ziffer 22 GSchV158 nicht genügt.
 
 6C-2.5.1.3
 
@@ -19469,7 +19529,7 @@ Wirkstoffs oder seiner relevanten Metaboliten, Abbau- oder Reaktionsprodukte in
 Oberflächengewässern:
 a.
 
-die als Trinkwasser genutzt werden oder dafür vorgesehen sind, den Anforderungen nach Anhang 2 Ziffer 22 der GSchV151 nicht genügt;
+die als Trinkwasser genutzt werden oder dafür vorgesehen sind, den Anforderungen nach Anhang 2 Ziffer 22 der GSchV159 nicht genügt;
 
 b.
 
@@ -19491,20 +19551,20 @@ Die Bewilligung wird nicht erteilt, wenn die Konzentration des Wirkstoffs in der
 Luft unter Berücksichtigung der vorgeschlagenen Anwendungsbedingungen die
 AOEL-Werte oder die Grenzwerte für Anwender und Anwenderinnen, Arbeitskräfte
 und Umstehende gemäss Ziffer 2.4.1 überschreitet.
-150
-151
+158
+159
+
+282
 
 SR 814.201
 SR 814.201
 
-281
-
-916.161
+Pflanzenschutzmittelverordnung
 
 6C-2.5.2
 6C-2.5.2.1
 
-Landwirtschaft
+916.161
 
 Auswirkungen auf nicht zu den Zielorganismen
 gehörende Arten
@@ -19556,13 +19616,13 @@ Pflanzenschutzmittel mit sonstigen Wirkstoffen mehr als 100 beträgt.
 abschätzung den praktischen Beweis erbringt, dass bei Anwendung des Pflanzenschutzmittels unter den vorgeschlagenen Bedingungen keine unannehmbaren Auswirkungen auf die Lebensfähigkeit der direkt und indirekt (Räuber) exponierten
 Arten eintreten.
 
-282
+283
 
-Pflanzenschutzmittelverordnung
+916.161
 
 6C-2.5.2.3
 
-916.161
+Landwirtschaft
 
 Risiken für Honigbienen
 
@@ -19601,18 +19661,18 @@ Anwendung des Pflanzenschutzmittels unter den vorgeschlagenen Bedingungen
 keine unannehmbaren Auswirkungen auf die Aktivität der Mikroorganismen eintreten, wobei der Fähigkeit der Mikroorganismen zur Vermehrung Rechnung zu tragen
 ist.
 
-283
+284
 
 916.161
 
-6C-2.6
+Pflanzenschutzmittelverordnung
 
-Landwirtschaft
+6C-2.6
 
 Analysemethoden
 
-Die vorgeschlagenen Methoden müssen dem neuesten Stand der Technik entsprechen. Zur Anerkennung der Analysemethoden, die für die Überwachung und Bewertung nach der Bewilligung vorgeschlagen werden, müssen die unter 2.6.1 und 2.6.2
-genannten Kriterien erfüllt sein.
+Die vorgeschlagenen Methoden müssen dem neuesten Stand der Technik entsprechen. Zur Anerkennung der Analysemethoden, die für die Überwachung und Bewertung nach der Bewilligung vorgeschlagen werden, müssen die unter 2.6.1 und
+2.6.2 genannten Kriterien erfüllt sein.
 
 6C-2.6.1
 
@@ -19677,11 +19737,11 @@ Differenz in [%]
 25
 25
 
-284
+285
 
 916.161
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 5 Werden
 
@@ -19700,7 +19760,7 @@ Bestimmungsgrenze
 
 0.1
 0.1–0.02
-Höchstkonzentration × 0.5
+Höchstkonzentration  0.5
 
 6C-2.7
 6C-2.7.1
@@ -19741,19 +19801,19 @@ bis 25
 über 500
 b.
 
+286
+
 physikalische Eigenschaften:
 Das Pflanzenschutzmittel muss die physikalischen Kriterien (einschliesslich
 Lagerungsstabilität) erfüllen, die für diese Zubereitung im «Manual on the
 development and use of FAO specifications for plant protection products»
 angegeben sind.
 
-285
-
-916.161
+Pflanzenschutzmittelverordnung
 
 6C-2.7.3
 
-Landwirtschaft
+916.161
 
 Tankmischung
 
@@ -19761,11 +19821,12 @@ Wird auf dem vorgeschlagenen Etikett vorgeschrieben oder empfohlen, die Zubereit
 gemacht, wie sich die Zubereitung mit den anderen Pflanzenschutzmitteln der Tankmischung verträgt, so müssen diese Produkte oder Zusätze in der Tankmischung
 chemisch und physikalisch verträglich sein.
 
-286
-
-Pflanzenschutzmittelverordnung
+287
 
 916.161
+
+Landwirtschaft
+
 Anhang 7
 (Art. 59)
 
@@ -19796,6 +19857,8 @@ Paris, February 2004.
 
 4.
 
+288
+
 Vol. 1:
 
 Introduction, general standards, general index
@@ -19822,13 +19885,10 @@ Products.
 Fifth Edition, prepared by the Group on Specifications of the FAO panel of
 Experts on Pesticide Specifications, Registration Requirements and Application Standards and Prior Informed Consent, January 1999.
 
-287
+Pflanzenschutzmittelverordnung
 
 916.161
-
-Landwirtschaft
-
-Anhang 8152
+Anhang 8160
 (Art. 7, 8)
 
 Zugelassene Wirkstoffe, die überprüft werden sollen
@@ -19838,9 +19898,7 @@ Einleitung
 beschriebene Verfahren.
 2 Das Departement führt diese Liste nach.
 
-152
-
-288
+160
 
 Bereinigt gemäss Ziff. I der V des EVD vom 7. Nov. 2005 (AS 2005 5211), Ziff. II der V
 vom 8. Nov. 2006 (AS 2006 4851), Ziff. I der V des EVD vom 19. April 2007
@@ -19848,6 +19906,8 @@ vom 8. Nov. 2006 (AS 2006 4851), Ziff. I der V des EVD vom 19. April 2007
 und vom 10. Juni 2009, in Kraft seit 1. Juli 2009 (AS 2009 2845).
 
 289
+
+290
 
 Metoxuron
 
@@ -19939,7 +19999,7 @@ Kennnummer
 
 Teil A: Chemische Stoffe
 
-Pflanzenschutzmittelverordnung
+Landwirtschaft
 
 Herbizid
 
@@ -19968,7 +20028,7 @@ Besondere Bedingungen
 
 916.161
 
-290
+291
 
 Teil C: Makroorganismen
 
@@ -20009,7 +20069,7 @@ IUPAC-Bezeichnung
 Gebräuchliche Bezeichnung,
 Kennnummer
 
-Landwirtschaft
+Pflanzenschutzmittelverordnung
 
 01.07.2009
 
@@ -20038,5 +20098,11 @@ Insektizid, Akarizid
 
 Wirkungsart/
 Besondere Bedingungen
+
+916.161
+
+292
+
+Landwirtschaft
 
 916.161
