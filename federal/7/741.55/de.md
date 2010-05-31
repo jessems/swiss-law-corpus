@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Verordnung vom 18. Oktober 2000 über das automatisierte Administrativmassnahmen-Register (ADMAS-Register-Verordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20080101-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Administrativmassnahmen-Register
 741.55
 
 (ADMAS-Register-Verordnung)
-vom 18. Oktober 2000 (Stand am 1. Januar 2008)
+vom 18. Oktober 2000 (Stand am 1. Juni 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104b des Strassenverkehrsgesetzes vom 19. Dezember 19581
@@ -235,7 +235,7 @@ b.
 
 kantonale Referenznummer;
 
-c.–d. ...21
+c.–d. …21
 
 15
 16
@@ -252,7 +252,7 @@ c.–d. ...21
 e.
 
 als Führerausweisdaten:
-1. ...22
+1. …22
 2. Ausweisart und Kategorie(n);
 
 f.
@@ -262,7 +262,7 @@ als Massnahmedaten:
 2. Dauer (in Monaten) sowie Beginn und Ende der Massnahme(n),
 3. bis zu drei Massnahmegründe,
 4. Angabe, ob die Widerhandlung zu einem Verkehrsunfall geführt hat,
-5. ...23
+5. …23
 Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
 (AS 2004 5073).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2004, in Kraft seit 1. Dez. 2005
@@ -359,20 +359,20 @@ alle sie betreffenden Massnahmedaten entfernt worden sind;
 
 b.
 
-...28
+…28
 
 c.
 
 die zuständige Behörde ihr Ableben meldet.
 
-Art. 12
+Art. 1229
 
-Übernahme von Daten aus ADMAS in andere
-automatisierte Register
+Übernahme von Daten aus ADMAS in andere automatisierte
+Register
 
-Die für die Erteilung und den Entzug von Ausweisen zuständigen kantonalen und
-liechtensteinischen Behörden dürfen Daten aus ADMAS in eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit der Daten gewährleisten
-und diese ausschliesslich verwenden für:
+1 Die für die Erteilung und den Entzug von Ausweisen zuständigen kantonalen und
+
+liechtensteinischen Behörden dürfen Daten aus ADMAS in eigene andere Datensysteme übernehmen, wenn sie den Schutz und die Sicherheit der Daten gewährleisten und diese ausschliesslich verwenden für:
 a.
 
 die Zulassung von Personen zum Strassenverkehr;
@@ -380,6 +380,12 @@ die Zulassung von Personen zum Strassenverkehr;
 b.
 
 die Auskunftserteilung an Strafverfolgungs- und -gerichtsbehörden betreffend den automobilistischen Leumund einer Person.
+
+2 Daten aus ADMAS dürfen in anonymisierter Form mit Daten des Teilregisters zur
+
+Auswertung der Strassenverkehrsunfälle nach Artikel 1 Buchstabe b der Verordnung
+vom 14. April 201030 über das Strassenverkehrsunfall-Register (SURV) verknüpft
+werden für Auswertungen nach Artikel 17 SURV.
 
 4. Abschnitt: Auskunftsrechte
 Art. 13
@@ -400,6 +406,23 @@ vollständig, unentgeltlich und in der Regel schriftlich bekannt.
 
 ergänzt oder aus dem Register entfernt werden. Sie müssen das Begehren schriftlich
 bei der zuständigen Behörde einreichen.
+
+28
+29
+30
+
+6
+
+Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
+(AS 2007 107).
+Fassung gemäss Ziff. I der V vom 14. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1655).
+SR 741.57
+
+ADMAS-Register-Verordnung
+
+741.55
+
 4 Auskunfts- und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
 
 land werden vom Bundesamt an die zuletzt verfügende Behörde weitergeleitet.
@@ -410,18 +433,7 @@ Ansprüche und Verfahren
 Die betroffene Person kann ihre Rechte auf Auskunft und Berichtigung gegenüber
 den zuständigen kantonalen Behörden gemäss dem anwendbaren kantonalen Recht
 geltend machen.
-28
-
-6
-
-Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007
-(AS 2007 107).
-
-ADMAS-Register-Verordnung
-
 Art. 15
-
-741.55
 
 Bekanntgabe von Daten an Polizeibehörden
 
@@ -457,19 +469,10 @@ Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder
 Entwendung geschützt sind. Sie regeln insbesondere den Zugang zu den Datenstationen und sichern die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 2 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-199329 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 200030.
-3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
-Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
+199331 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Bundesinformatikverordnung vom 23. Februar 200032.
 
-Art. 19
-
-Automatische Protokollierung
-
-Im Rahmen der Datenbearbeitung wird automatisch protokolliert, welcher Benutzer
-oder welche Benutzerin zu welchem Zeitpunkt den aktuellen Datenstand herbeigeführt hat.
-
-29
-30
+31
+32
 
 SR 235.11
 [AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
@@ -480,6 +483,16 @@ SR 235.11
 741.55
 
 Strassenverkehr
+
+3 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
+Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
+
+Art. 19
+
+Automatische Protokollierung
+
+Im Rahmen der Datenbearbeitung wird automatisch protokolliert, welcher Benutzer
+oder welche Benutzerin zu welchem Zeitpunkt den aktuellen Datenstand herbeigeführt hat.
 
 6. Abschnitt: Statistik
 Art. 20
@@ -492,29 +505,26 @@ Art. 21
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von in ADMAS erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199331 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199232.
+14. Juni 199333 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199234.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 197633 über die Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr wird wie folgt geändert:
-Art. 118 und 129
-Aufgehoben
+…35
 Art. 23
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-31
-32
 33
+34
+35
 
 8
 
 SR 235.11
 SR 431.01
-SR 741.51. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderung kann unter AS 2000 2800 konsultiert werden.
