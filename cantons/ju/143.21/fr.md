@@ -1,127 +1,68 @@
 ---
 jurisdiction: "JU"
 number: "143.21"
-title: "Ordonnance sur les passeports"
+title: "Ordonnance relative à l'établissement des documents d'identité"
 lang: "fr"
-version: "1980-11-01"
-source: "https://www.lexfind.ch/tolv/49456/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/49458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9335"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-143.21
+Ordonnance relative à l'établissement des documents d'identité
 
-Ordonnance
-sur les passeports
-du 7 octobre 1980
-
-.
+du 4 mai 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 17, alinéa 2, de l'ordonnance fédérale du 17 juillet 1959
-relative aux passeports1),
+
+vu la loi fédérale du 22 juin 2001 sur les documents d'identité des ressortissants suisses (Loi sur les documents d'identité, LDI)[^1],
+
+vu l'ordonnance fédérale du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)[^2],
+
+vu l'article 90, alinéa 2, de la Constitution cantonale[^3],
+
 arrête :
 
-Chancellerie
-d'Etat
+###### Article premier Terminologie
 
-Article premier Les passeports pour citoyens suisses domiciliés dans la
-République et Canton du Jura sont délivrés et prolongés, sur formule
-fédérale, par la Chancellerie d'Etat.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Délivrance du
-passeport
+###### Article 2 Autorité compétente
 
-Art. 2 1 Pour la délivrance d'un passeport, le requérant présente ou
-adresse à la Chancellerie d'Etat une "Déclaration d'origine et demande
-de passeport" émanant du préposé au contrôle des habitants de sa
-commune de domicile, ainsi que deux photographies récentes et d'un
-format approprié.
-2
+Le Service de la population, par le Bureau des passeports et des légalisations, délivre les passeports et les cartes d'identité pour les ressortissants suisses domiciliés dans le canton du Jura.
 
-Pour obtenir la "Déclaration d'origine et demande de passeport",
-l'intéressé se présente personnellement devant le préposé au contrôle
-des habitants de sa commune de domicile et justifie de son identité.
-3
+###### Art. 3 Demande d'établissement du passeport et de la carte d'identité
 
-Il se légitime au besoin en produisant son acte d'origine ou une pièce
-équivalente (attestation de droit de cité, permis de séjour, livret de
-famille).
-4
+<sup>1</sup> Le requérant transmet ses données personnelles au Bureau des passeports et des légalisations soit par Internet soit par téléphone avant de se présenter personnellement ou lors de son passage audit bureau.
 
-Lors de la délivrance de la "Déclaration d'origine et demande de
-passeport", le préposé au contrôle des habitants mentionne, en un
-endroit approprié de l'acte d'origine : "Délivré le …, au titulaire, une
-"Déclaration d'origine et demande de passeport", en vue de l'obtention
-d'un passeport".
-Prolongation du
-passeport
+<sup>2</sup> Le requérant peut apporter une photographie numérique. Le Bureau des passeports et des légalisations vérifie si celle-ci satisfait aux exigences édictées par la Confédération.
 
-Art. 3 1 Les prolongations ultérieures des passeports sont effectuées, en
-principe, sans autres formalités, par la Chancellerie d'Etat.
-2
+###### Art. 4 Emoluments et débours
 
-La Chancellerie d'Etat peut également exiger une "Déclaration d'origine
-et demande de passeport", émanant du préposé au contrôle des
-habitants de la commune de domicile, de la part de requérants qui
-sollicitent une prolongation, une adjonction ou une modification de leur
-passeport quand celui-ci a été délivré hors de la République et Canton
-du Jura.
+<sup>1</sup> Les émoluments sont fixés par le droit fédéral.
 
-1
+<sup>2</sup> Le requérant s'acquitte des émoluments et des débours lorsqu'il se présente personnellement au Bureau des passeports et des légalisations.
 
-143.21
+###### Art. 5 Renvoi
 
-Registre des
-passeports
+Le droit fédéral est réservé pour le surplus.
 
-Art. 4 La Chancellerie d'Etat tient un registre des passeports qu'elle
-délivre, prolonge, modifie ou complète.
+###### Art. 6 Instructions
 
-Emoluments
+Au besoin, le département auquel est rattaché le Service de la population édicte les instructions nécessaires à l'exécution de la présente ordonnance.
 
-Art. 5 Les émoluments dus pour les passeports individuels et collectifs,
-les laissez-passer pour enfants, les formules "Déclaration d'origine et
-demande de passeport" et les attestations du droit de cité sont fixés dans
-le décret fixant les émoluments de l'administration cantonale2).
+###### Art. 7 Abrogation du droit en vigueur
 
-Droit fédéral
+L'ordonnance du 7 octobre 1980 sur les passeports est abrogée.
 
-Art. 6 Pour le surplus, la délivrance, la prolongation et l'annulation des
-passeports sont régies par l'ordonnance fédérale du 17 juillet 1959
-relative aux passeports3).
+###### Art. 8 Entrée en vigueur
 
-Instructions
+La présente ordonnance entre en vigueur le 1er juin 2010.
 
-Art. 7 La Chancellerie d'Etat édicte les instructions nécessaires pour
-l'exécution de la présente ordonnance.
+Delémont, le 4 mai 2010
 
-Abrogation du
-droit en vigueur
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Charles Juillard Le chancelier : Sigismond Jacquod
 
-Art. 8 L'ordonnance du 6 décembre 1978 sur les passeports4) est
-abrogée.
-
-Entrée en
-vigueur
-
-Art. 9 La présente ordonnance entre en vigueur le 1er novembre 1980.
-Delémont, le 7 octobre 1980
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-Pierre Beuret
-Le chancelier : Joseph Boinay
-
-1)
-
-RS 143.2
-
-2)
-
-RSJU 176.21
-RS 143.2
-4)
-ROJU 1978
-3)
-
-2
+[^1]: RS 143.1
+[^2]: RS 143.11
+[^3]: RSJU 101
