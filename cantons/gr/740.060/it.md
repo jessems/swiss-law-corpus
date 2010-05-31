@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "it"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/51259/it"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/51261/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -25,25 +25,25 @@ a) per i cittadini svizzeri e gli stranieri con permesso di domicilio che Canton
 non sono domiciliati nel Cantone, che però sono stati domiciliati in
 passato per almeno dieci anni nel Cantone dei Grigioni a:
 caccia alta
-fr. 1 314.–
+fr. 1 327.–
 caccia bassa
-fr. 505.–
+fr. 510.–
 b) per altri cittadini svizzeri e per stranieri con permesso di domicilio
 che non sono domiciliati nel Cantone a:
 caccia alta
-fr. 2 527.–
+fr. 2 552.–
 caccia bassa
-fr. 1 011.–
+fr. 1 021.–
 c) per stranieri con dimora nel Cantone a:
 caccia alta
-fr. 5 438.–
+fr. 5 492.–
 caccia bassa
-fr. 2 177.–
+fr. 2 199.–
 d) per altri stranieri a:
 caccia alta
-fr. 13 140.–
+fr. 13 271.–
 caccia bassa
-fr. 6 799.–
+fr. 6 867.–
 Art. 2
 Per l'esercizio della caccia d'agguato e con le trappole il cacciatore deve Tassa di licenza
 l'esercizio
@@ -59,9 +59,9 @@ cantonale sulla caccia vengono rimborsate su domanda, se prima di licenza
 dell'inizio della rispettiva caccia un cacciatore non può partecipare alla
 stessa causa forza maggiore.
 1) CSC 740.000
-2) Testo giusta DG del 29 apr. 2008; entrato in vigore il 1° giu. 2008
+2) Testo giusta DG del 4 maggio 2010; entrato in vigore il 1° giugno 2010
 
-1.7.2008
+1.7.2010
 
 1
 
@@ -93,4 +93,4 @@ La tassa per il controllo di un'arma da caccia ammonta a 20 franchi.
 Art. 5
 La presente ordinanza entra in vigore il 1° giugno 2007.
 
-1.7.2008
+1.7.2010
