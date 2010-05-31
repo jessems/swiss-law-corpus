@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2010-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100510-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 10 maggio 2010)
+del 7 dicembre 1998 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1248,7 +1248,7 @@ del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli trasfor
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del
 18 giu. 2009 (RU 2009 3141), del 18 mar. 2010 (RU 2010 1233) e dal n. I dell'O
-dell'UFAG del 20 apr. 2010, in vigore dal 1° mag. 2010 (RU 2010 1679).
+dell'UFAG del 21 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2179).
 
 19
 
@@ -2566,16 +2566,16 @@ di dazio
 0.95
 51.00
 0.95
-1.25
+1.50 *
 45.90
 0.00
-1.00
+3.00 *
 13.00
 0.15
 0.95
 28.35
-14.00 *
-17.00
+14.00
+21.00 *
 3.00
 38.00
 38.00
@@ -2669,33 +2669,33 @@ di dazio
 0.00
 0.00
 5.00
-14.00 *
-14.00 *
-12.00
-7.00 *
-14.00 *
-0.90
+14.00
+14.00
+16.00 *
+9.00 *
+18.00 *
+1.10 *
 43.00
-10.00 *
+10.00
 0.95
 3.35
 0.40
 0.95
 8.00
-15.00 *
-0.40 *
-15.00
-19.00 *
-19.00 *
-18.00
-1.00
-19.00 *
 21.00 *
+0.40
 19.00 *
-25.00 *
-15.00 *
+19.00
+19.00
+22.00 *
+1.00
+19.00
+21.00
+19.00
+25.00
+15.00
 2.00
-24.00 *
+24.00
 2.00
 20.00
 0.00
@@ -2761,7 +2761,7 @@ di dazio
 [1]
 
 0.00
-10.00 *
+10.00
 1.25
 0.50
 4.00
@@ -2778,22 +2778,22 @@ di dazio
 2.00
 5.00
 0.00
-1.40 *
-1.40 *
-1.20
-0.40 *
-2.10 *
+1.40
+1.40
+1.60 *
+0.55 *
+2.70 *
 45.90
 0.85
-1.00 *
+1.00
 0.00
 0.00
 0.95
 0.00
 0.25
-1.50 *
-19.00 *
-12.00 *
+2.10 *
+19.00
+12.00
 4.85
 4.85
 10.35
@@ -2870,7 +2870,7 @@ di dazio
 [1]
 
 5.00
-10.00 *
+10.00
 5.00
 0.35
 0.40
@@ -2890,10 +2890,10 @@ di dazio
 40.00
 55.00
 51.50
-3.20 *
+4.15 *
 42.00
-5.00
-2.50 *
+6.00 *
+2.50
 0.95
 3.35
 0.95
@@ -2901,18 +2901,18 @@ di dazio
 0.00
 57.00
 0.95
-16.00 *
-18.00 *
+16.00
+24.00 *
+19.00
+15.00
 19.00 *
-15.00 *
-18.00
-21.00 *
-18.00
 21.00
 22.00 *
-21.00
-18.00 *
 22.00 *
+26.00 *
+22.00 *
+18.00
+26.00 *
 6.00
 12.00
 0.00
@@ -2923,6 +2923,13 @@ di dazio
 916.01
 
 Importazione di prodotti agricoli
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 Voce di
 tariffa
@@ -3105,10 +3112,6 @@ tariffa
 1905.9021
 2103.3011
 
-Aliquota
-di dazio
-[1]
-
 10.35
 10.35
 0.00
@@ -3145,7 +3148,7 @@ di dazio
 8.00
 16.00
 0.00
-7.00 *
+7.00
 0.00
 2.00
 0.00
@@ -3165,9 +3168,6 @@ di dazio
 0.00
 0.00
 10.00
-
-Voce di
-tariffa
 
 1108.1420
 1108.1992
@@ -3257,7 +3257,7 @@ di dazio
 0.10
 50.05
 3.00
-0.10 *
+0.10
 64.30
 5.00
 0.10
@@ -3266,7 +3266,7 @@ di dazio
 0.80
 4.00
 10.00
-0.00
+2.00 *
 0.00
 0.00
 0.00
@@ -3377,8 +3377,8 @@ di dazio
 0.10
 0.10
 42.90
-0.10 *
-0.10 *
+0.10
+0.10
 57.15
 0.10
 0.10
@@ -3387,7 +3387,7 @@ di dazio
 15.00
 7.00
 0.00
-3.00
+5.00 *
 0.00
 0.00
 0.00
@@ -3436,7 +3436,7 @@ di dazio
 5.00
 0.00
 2.00
-1.00 *
+0.00 *
 13.00
 10.00
 0.00
@@ -3463,12 +3463,12 @@ di dazio
 
 5.00
 5.00
-9.00 *
+9.00
 1.00
-1.00 *
+0.00 *
 2.00
 6.00
-164.30
+164.35 *
 13.00
 0.00
 
@@ -3496,7 +3496,7 @@ di dazio
 0.00
 4.00
 4.00
-9.45 *
+10.25 *
 19.00
 
 Voce di
@@ -3517,13 +3517,13 @@ di dazio
 [1]
 
 9.00
-13.00 *
+15.00 *
 0.00
 0.00
-7.00 *
+7.00
 0.00
-9.45 *
-9.45 *
+10.25 *
+10.25 *
 0.00
 
 [1] Le nuove aliquote di dazio sono contrassegnate con «*»
