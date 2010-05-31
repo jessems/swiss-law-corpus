@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/42841/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/42843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ nicht etwas anderes ergibt.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 3) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2008
+1.07.2010
 
 1
 
@@ -105,13 +105,14 @@ gesetzt.
 
 2
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
 740.000
 
 Art. 6
+1
 Das Jagdpatent ist persönlich und nicht übertragbar. Es gilt nur für die Geltungsbereich
 darin angegebene Jagd.
 2 1)
@@ -119,8 +120,6 @@ Ein Jagdberechtigter darf gleichzeitig nur eine Jagdart ausüben.
 3
 Das Jagdpatent berechtigt grundsätzlich zur Jagdausübung im ganzen
 Kanton.
-1
-
 Art. 7 2)
 1
 VerweigerungsDie Abgabe des Jagdpatentes wird Personen verweigert, welche:
@@ -156,7 +155,7 @@ Bezugsvoraussetzungen wahrheitsgemäss Auskunft zu erteilen.
 Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.07.2008
+1.07.2010
 
 3
 
@@ -218,7 +217,7 @@ für Birkhahn und Schneehuhn erst ab 16. Oktober;
 
 4
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
@@ -267,7 +266,7 @@ Die Verwendung von Zielfernrohren ist gestattet.
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 4) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2008
+1.07.2010
 
 5
 
@@ -327,13 +326,14 @@ gust 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den
 
 6
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
 740.000
 
 Art. 15
+1
 Bei der Ausübung der Jagd hat sich der Jäger weidgerecht zu verhalten. Weidgerechte
 Jagdausübung
 2
@@ -357,8 +357,6 @@ Gefährdet ein Jäger bei der Jagdausübung die öffentliche Sicherheit,
 können ihm Kantonspolizei, Wildhüter und kantonale Jagdaufseher anlässlich der Feststellung des Sachverhalts das Jagdpatent entziehen. In
 diesem Falle ist innert 24 Stunden Rapport an das Departement zu erstatten, welches über den Fortbestand des vorläufigen Entzugs unverzüglich
 entscheidet.
-1
-
 Art. 16
 Personen ohne Jagdpatent dürfen sich nicht aktiv an der Jagd beteiligen. Begleitpersonen
 Im Widerhandlungsfall machen sich der Patentinhaber und die Begleitperson strafbar.
@@ -370,7 +368,7 @@ a) wo Mensch oder Dritteigentum gefährdet ist;
 b) auf Friedhöfen;
 c) in Gebieten, die aus überwiegend öffentlichem Interesse von der Regierung gesperrt worden sind.
 
-1.07.2008
+1.07.2010
 
 7
 
@@ -424,13 +422,14 @@ Einnahmen aus der Jagd hat mindestens die Aufwendungen des Jagdwesens zu decken.
 
 8
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
 740.000
 
 Art. 21a 1)
+1
 Patentgebühren
 Die Patentgebühr für die Hoch- und Niederjagd beträgt:
 1. Hoch-, Nieder1. 2)Für Schweizer Bürger und für niedergelassene Ausländer, welche und Sonderjagd,
@@ -438,9 +437,9 @@ mindestens seit drei aufeinanderfolgenden Monaten ihren Wohnsitz Pass- und
 Fallenjagd
 im Kanton Graubünden haben:
 a) Hochjagd
-Fr. 683.–
+Fr. 690.–
 b) Niederjagd
-Fr. 275.–
+Fr. 278.–
 2. Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohnsitz im Kanton, welche jedoch früher während mindestens zehn Jahren ihren Wohnsitz im Kanton Graubünden hatten:
 a) Hochjagd mindestens Fr. 1 300.– und höchstens Fr. 2 000.–
 b) Niederjagd mindestens Fr. 500.– und höchstens
@@ -461,9 +460,9 @@ b) Niederjagd mindestens Fr. 6 000.– und höchstens Fr. 8 000.–
 6. 3)Für die Verwendung eines Jagdhundes:
 a) Schweizer Bürger und niedergelassene Ausländer
 mit Wohnsitz im Kanton
-Fr. 137.–
+Fr. 138.–
 b) Schweizer Bürger und Ausländer mit Wohnsitz ausserhalb des Kantons
-Fr. 410.–
+Fr. 414.–
 2
 Für die Ausübung der Sonderjagd hat der Jäger eine Patentgebühr von
 mindestens 50 Franken und höchstens 200 Franken sowie zusätzlich für
@@ -472,14 +471,13 @@ zu stehen.
 3
 Für die Ausübung der Pass- und Fallenjagd hat der Jäger eine Patentgebühr von höchstens 50 Franken zu entrichten, sofern er im betreffenden
 Jahr kein Hoch-, Steinwild- oder Niederjagdpatent gelöst hat.
-1
 
 1) Einfügung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-2) Fassung gemäss RB vom 29. April 2008; am 1. Juni 2008 in Kraft getreten
-3) Fassung gemäss RB vom 29. April 2008; am 1. Juni 2008 in Kraft getreten
-1.07.2008
+2) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
+3) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten
+1.07.2010
 
 9
 
@@ -542,7 +540,7 @@ Um den Ansprüchen des Wildes nach Nahrung, Deckung und Schutz zu
 
 10
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
@@ -561,12 +559,11 @@ Das Aussetzen von Wild bedarf einer Bewilligung des zuständigen Depar- Aussetze
 Wild
 tementes. Die Zuständigkeit des Bundes bleibt vorbehalten.
 Art. 26
+1
 Das Halten von Wild bedarf einer Bewilligung der Jagd- und der Tier- Halten von Wild
 schutzbehörden.
 2
 Die Regierung legt die Bedingungen für das Halten von Wild fest.
-1
-
 Art. 27
 1
 Das Wild ist vor Störung zu schützen. Die Regierung erlässt entspre- Schutz vor
@@ -586,7 +583,7 @@ Die kantonalen Wildschutzgebiete werden von der Regierung in der Regel für die 
 2) Fassung gemäss Volksbeschluss vom 24. September 2006; B vom 29. August
 
 2005, 1235, GRP 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
-1.07.2008
+1.07.2010
 
 11
 
@@ -642,7 +639,7 @@ gesetzt.
 
 12
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
@@ -692,7 +689,7 @@ organe und fördert jene der Jäger.
 RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft gesetzt.
 2) SR 922
 3) BR 740.010
-1.07.2008
+1.07.2010
 
 13
 
@@ -754,7 +751,7 @@ gesetzt.
 
 14
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
@@ -764,6 +761,7 @@ Art. 39
 Das zuständige Departement ist ausführendes Organ der Regierung für Departement
 Verwaltung, Aufsicht und Pflege der Jagd.
 Art. 40
+1
 Die Regierung ernennt eine aus sieben bis neun Mitgliedern bestehende Jagdkommission
 Jagdkommission.
 2
@@ -774,8 +772,6 @@ Den interessierten Kreisen steht ein Vorschlagsrecht zu. Die Amtszeit der
 Mitglieder beträgt höchstens 12 Jahre.
 4
 Die Regierung regelt die Aufgaben der Kommission.
-1
-
 Art. 41 1)
 Das zuständige Amt ist die Fachstelle für das Jagdwesen.
 
@@ -807,7 +803,7 @@ Aufsichtsorgane
 3) Fassung der Absätze 1 und 2 sowie Einfügung von Absatz 3 gemäss Volksbeschluss vom 24. September 2006; B vom 29. August 2005, 1235, GRP
 2005/2006, 930; mit RB vom 16. Oktober 2006 auf den 1. Januar 2007 in Kraft
 gesetzt.
-1.07.2008
+1.07.2010
 
 15
 
@@ -864,13 +860,14 @@ in Kraft gesetzt
 
 16
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
 740.000
 
 Art. 47a 1)
+1
 Übertretungen können in einem vereinfachten Verfahren mit Ord- Ordnungsbussennungsbussen geahndet werden, wenn es sich um einfache und klar erfass- verfahren
 1. Grundsatz
 bare Tatbestände handelt. Die Ordnungsbusse darf höchstens 500 Franken
@@ -886,8 +883,6 @@ Sicherheit zu leisten.
 Die Regierung regelt das Nähere in einer Verordnung. Sie erstellt insbesondere eine Liste der Übertretungen, welche durch Ordnungsbussen zu
 ahnden sind, bestimmt den Bussenbetrag, bezeichnet die zur Erhebung
 von Ordnungsbussen ermächtigten Jagdaufsichtsorgane und bestimmt deren Pflichten.
-1
-
 Art. 47b 2)
 1
 2. Ausnahmen
@@ -914,7 +909,7 @@ tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
 3) BR 350.000
-1.07.2008
+1.07.2010
 
 17
 
@@ -973,7 +968,7 @@ tungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 
 18
 
-1.07.2008
+1.07.2010
 
 Jagdgesetz
 
@@ -1025,7 +1020,7 @@ in Kraft gesetzt
 5) Aufgehoben gemäss GRB vom 20. April 2004, 747; B zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 13. Januar 2004,
 607; GRP 2003/2004, 766; Mit RB vom 10. August 2004 auf den 1. September
 2004 in Kraft gesetzt
-1.07.2008
+1.07.2010
 
 19
 
@@ -1076,4 +1071,4 @@ Auf diesen Zeitpunkt werden Art. 4, 17 lit. b), c), d), e) und 1) sowie Art. 40 
 
 20
 
-1.07.2008
+1.07.2010
