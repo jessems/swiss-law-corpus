@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur les noms géographiques et la numérotation des bâtiments"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169972/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/169973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu l'ordonnance sur les noms géographiques, du 21 mai 2008 (ci-après : l’ord
 vu la loi fédérale sur les chemins de fer, du 20 décembre 1957;
 vu la loi fédérale sur les entreprises de trolleybus, du 29 mars 1950;
 vu la loi sur les routes, du 28 avril 1967 (ci-après : la loi sur les routes);
-vu la loi concernant les membres des commissions officielles, du 24 septembre 1965;
+vu la loi sur les commissions officielles, du 18 septembre 2009; (1)
 vu le règlement fixant le tarif des émoluments du service de la mensuration officielle, du 13 décembre 2006;
 vu le règlement concernant la classification des voies publiques, du 27 octobre 1999,
 arrête :
@@ -52,8 +52,8 @@ Art. 4 Principes
 2 Les noms géographiques et leur orthographe ne peuvent être modifiés que si l’intérêt public l’exige.
 
 Chapitre II Organes cantonaux
-Art. 5 Conseil d'Etat et département de l’intérieur et de la mobilité (1)
-Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département de l’intérieur et de la mobilité (1) (ci-après : département).
+Art. 5 Conseil d'Etat et département de l’intérieur et de la mobilité (2)
+Le Conseil d'Etat est l'autorité compétente au sens de l'ordonnance. Il peut déléguer cette compétence au département de l’intérieur et de la mobilité (2) (ci-après : département).
 Art. 6 Service de la mensuration officielle
 Les noms géographiques sont relevés, mis à jour et gérés par le service de la mensuration officielle (ci-après : service).
 Art. 7 Commission cantonale de nomenclature
@@ -71,7 +71,7 @@ d) 1 représentant des Archives d'Etat;
 e) 1 représentant de l'Association des communes genevoises;
 f) 1 représentant de la Ville de Genève;
 g) 1 historien.
-2 Les membres de la commission sont nommés pour la durée de la législature par le Conseil d'Etat, sur proposition du département.
+2 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition du département. (1)
 3 Le secrétariat de la commission est assuré par le service.
 4 La commission peut procéder à des auditions dans le cadre de l'instruction des dossiers qui lui sont soumis. Elle peut, notamment, entendre la commune directement intéressée par
 l'objet soumis et des experts.
@@ -205,9 +205,12 @@ Entrée en vigueur
 
 08.10.2009
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
 
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
+1. n.t. : 5°cons., 8/2
+2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5)
