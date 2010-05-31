@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 lang: "fr"
-version: "2010-03-30"
-source: "https://www.lexfind.ch/tolv/177468/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/177469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31607"
 format: "pdf"
 ---
@@ -28,7 +28,8 @@ Art. 1 (8) But
 1 Les entités visées à l'article 11 de la présente loi (ci-après : entités) mettent en place un système de contrôle interne adapté à leurs missions et à leur structure, dans le but d’appliquer
 les principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. Le système de contrôle interne est
 complété par un contrôle transversal des flux financiers et de la gestion des ressources humaines.
-2 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables.
+2 Le pouvoir judiciaire s'inspire des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui lui sont applicables. (11)
+3 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables. (11)
 Art. 2 (8) Définition
 1 Le système de contrôle interne est un ensemble cohérent de règles d’organisation et de fonctionnement et de normes de qualité qui ont pour but d’optimiser le service au public, la
 qualité des prestations et la gestion des entités et de minimiser les risques économiques et financiers inhérents à l’activité de celles-ci.
@@ -88,8 +89,8 @@ Chapitre II(8) Critères et principes applicables à l'exercice de la surveillan
 Art. 9 (8) Critères et principes
 L'inspection effectue ses contrôles selon les critères de la légalité, de la régularité et de la rentabilité, ainsi que selon les principes généraux de la révision et de l’audit.
 Art. 10(8) Normes applicables
-L'inspection applique, notamment :
 
+L'inspection applique, notamment :
 a) les normes d'audit de la Chambre fiduciaire suisse;
 b) les International Standards on Auditing (ISA) éditées par l'IFAC (Fédération internationale des experts comptables);
 c) les normes pour la pratique professionnelle de l'audit interne éditées par l'IIA (Institut of internal Auditors);
@@ -174,8 +175,8 @@ au Conseil d’Etat.
 Art. 21(8) Rapports transmis à l'inspection
 La commission des finances et la commission de contrôle de gestion, le Conseil d'Etat, les départements et les entités soumises à l'inspection lui transmettent systématiquement tous
 les rapports effectués à leur demande par des experts ou fiduciaires indépendants.
-Art. 22(8) Mesures correctives et autorités de recours
 
+Art. 22(8) Mesures correctives et autorités de recours
 1 Les mesures correctives relevant de la tenue des comptes et de l’adéquation du système de contrôle interne aux missions et à la structure de chaque entité sont obligatoires.
 2 Le délai de mise en œuvre est fixé par l'inspection après consultation du département auquel ou de l’autorité à laquelle l’entité contrôlée est rattachée.
 3 En cas de désaccord entre l'inspection et le département auquel ou de l’autorité à laquelle l’entité contrôlée est rattachée au sujet des mesures correctives à mettre en œuvre, le
@@ -222,7 +223,7 @@ confié le mandat ainsi qu’à l’inspection.
 
 Titre III(8) Evaluation des politiques publiques
 Art. 27(8) Principes
-Il est créé une commission externe d’évaluation des politiques publiques (ci-après : commission d’évaluation), chargée de seconder le Conseil d’Etat, la commission de contrôle de
+Il est créé une commission externe d’évaluation des politiques publiques (ci‑après : commission d’évaluation), chargée de seconder le Conseil d’Etat, la commission de contrôle de
 gestion et la commission des finances du Grand Conseil dans leurs tâches d’évaluation des politiques des entités énumérées à l'article 11 de la présente loi.
 Art. 28(8) Mise en œuvre
 1 La commission d’évaluation agit en principe sur la base et dans le cadre de mandats, limités dans le temps, qui lui sont confiés soit par le Conseil d’Etat, soit par la commission de
@@ -231,9 +232,9 @@ contrôle de gestion ou la commission des finances du Grand Conseil.
 a) l’évaluation des politiques publiques du point de vue des principes de la proportionnalité et de la subsidiarité;
 b) l’évaluation de l’organisation des administrations et entités publiques en regard des buts que le législateur leur assigne;
 c) l’évaluation du rapport coût/utilité des prestations et des dépenses consenties par rapport aux effets escomptés.
-3 La commission d’évaluation peut engager de son propre chef un projet d​évaluation après en avoir informé le Conseil d​Etat et avoir discuté avec lui le but, la portée et les modalités
-d​exécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances. Les mandats qui lui seraient confiés par le Conseil d​Etat ou les
-commissions des finances ou de contrôle de gestion sont prioritaires au niveau de leur traitement.(11)
+3 La commission d’évaluation peut engager de son propre chef un projet d’évaluation après en avoir informé le Conseil d’Etat et avoir discuté avec lui le but, la portée et les modalités
+d’exécution du mandat. Elle en informe également la commission de contrôle de gestion et la commission des finances. Les mandats qui lui seraient confiés par le Conseil d’Etat ou les
+commissions des finances ou de contrôle de gestion sont prioritaires au niveau de leur traitement.(12)
 Art. 29(8) Relations avec les autorités
 La commission d’évaluation entretient des contacts réguliers et suivis avec le Conseil d’Etat, la commission de contrôle de gestion et la commission des finances.
 Art. 30(8) Relations avec l'inspection
@@ -256,8 +257,8 @@ commission des finances. Il est rééligible une fois.
 Art. 34(8) Secrétariat
 1 La commission d’évaluation dispose des services d’un secrétaire permanent, qualifié dans les domaines de l’audit et de l’évaluation des politiques, qui dépend administrativement du
 département des finances.
-2 Le secrétaire de la commission d’évaluation a le statut d’agent spécialisé.
 
+2 Le secrétaire de la commission d’évaluation a le statut d’agent spécialisé.
 Art. 35(8) Honoraires
 Les honoraires des membres de la commission d’évaluation sont fixés par le Conseil d’Etat.
 Art. 36(8) Secret
@@ -340,10 +341,12 @@ Entrée en vigueur
 
 17.03.2006
 26.06.2008
+26.06.2009
 29.01.2010
 
 16.05.2006
 02.09.2008
+01.06.2010
 30.03.2010
 
 Modifications :
@@ -363,4 +366,5 @@ n.t. : chap. II (note), 4, 4A/1, 5-6, 6A/1, 7/1, 7/3-4, 8/1-2, 8A/2-3, 9/1, 9/3-
 n.t. : chap. I à IV, art. 1 à 33
 9. n.t. : 2/3
 10. n.t. : 11/b
-11. n.t. : 28/3
+11. n. : (d. : 1/2 >> 1/3) 1/2
+12. n.t. : 28/3
