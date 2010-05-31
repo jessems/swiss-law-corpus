@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.06"
 title: "Règlement relatif aux médiateurs pénaux et civils"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/175339/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31411"
 format: "pdf"
 ---
@@ -18,23 +18,19 @@ Tableau historique
 du 22 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 161K de la loi sur l'organisation judiciaire, du 22 novembre 1941,
 arrête :
 
 Chapitre I Commission de préavis
-Art. 1 Nomination
-1 Les membres de la commission de préavis institués par l'article 161G de la loi sur l'organisation judiciaire, du 22 novembre 1941, sont nommés pour quatre ans, au début de chaque
-législature.
-2 La composition de la commission est fixée par arrêté du Conseil d'Etat.
+Art. 1 (1)
 Art. 2 Organisation
 1 La présidence de la commission de préavis est assurée par le représentant du département chargé de la justice.
 2 Le secrétariat de la commission est assuré par le département chargé de la justice.
 3 La commission siège à huis clos. Elle délibère valablement lorsque quatre au moins de ses membres sont présents.
 4 Pour le surplus, la commission s'organise elle-même et peut édicter un règlement interne (art. 161G, al. 7, de la loi sur l'organisation judiciaire, du 22 novembre 1941) qui doit être
-soumis à l'approbation du Conseil d'Etat.
-Art. 3 Rémunération des membres
-Les membres de la commission de préavis ont droit à des jetons de présence dans la mesure fixée par le Conseil d'Etat.
+soumis à l’approbation du Conseil d'Etat.
+Art. 3 (1)
 
 Chapitre II Tableaux
 Art. 4 Tableaux
@@ -95,10 +91,17 @@ E 2 05.06
 
 R relatif aux médiateurs pénaux et civils
 
-Modification : néant
-
 Date d'adoption
-22.12.200447
 
 Entrée en vigueur
+
+22.12.2004
+
 01.01.2005
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. a. : 1, 3
