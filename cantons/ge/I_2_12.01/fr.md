@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175274/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : la loi), (7)
 arrête :
 Art. 1 (13) Délégation de compétences
-Conformément à l'article 17, alinéa 1, de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (14) (ci‑après : département) est
+Conformément à l'article 17, alinéa 1, de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (15) (ci‑après : département) est
 compétent pour :
 a) dresser le tableau officiel de chacune des professions (art. 1 de la loi);
 b) recevoir et instruire les requêtes et délivrer les autorisations (art. 2 de la loi);
@@ -80,17 +80,16 @@ fonction (art. 320 CPS).
 Art. 15 Taxation
 1 Tout différend quant aux honoraires, provisions, commissions, déboursés ou émoluments réclamés par un agent intermédiaire peut faire l’objet d’une demande de taxation adressée
 au département(11).
-2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée d’un juge au Tribunal de première instance, qui la préside, d’un représentant du
-département(11) et d’un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements). (4)
-3 La commission est nommée tous les quatre (2) ans par le Conseil d’Etat. Elle juge en dernier ressort après avoir entendu les parties.
+2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée du président du Tribunal de première instance, qui la préside, d'un représentant du
+département et d'un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements).(14)
 Art. 16 Carte de légitimation des agents de renseignements
 1 Les agents de renseignements et leurs employés doivent être en possession d’une carte de légitimation qu’ils sont tenus de présenter spontanément à toute personne à laquelle ils
 s’adressent dans l’exercice de leur profession.
 2 Cette carte, qui est munie d’une photographie du type passeport, indique la profession du titulaire (agent de renseignements commerciaux, détective privé ou employé). Elle ne doit
 contenir aucune expression qui puisse laisser supposer qu’il appartient à la police. Les termes de « police » ou de « policier » sont interdits.
 3 La carte de légitimation est délivrée par le département contre un émolument de 100 F (60 F pour un duplicata). (12)
-
 4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée au département. (12)
+
 Art. 17
 Les agents de renseignements ont l’obligation de communiquer au département (11) l’état civil complet des personnes qu’ils emploient, ainsi que tout changement survenu dans leur
 personnel.
@@ -163,9 +162,11 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+10.03.2010
 18.05.2010
 
 01.08.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -184,4 +185,5 @@ Modifications :
 n.t. : 1, 4, 5/1, 6, 7/1, 7/2, 16/3, 16/4, 20/1;
 a. : 8
 13. n.t. : 1
-14. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n.t. : 15/2; a. : 15/3
+15. n.t. : rectification selon 7C/1, B 2 05 (1)
