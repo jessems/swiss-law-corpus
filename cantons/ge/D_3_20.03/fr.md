@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 20.03"
 title: "Règlement instituant une commission consultative en matière d'impôt à la source"
 lang: "fr"
-version: "2008-02-28"
-source: "https://www.lexfind.ch/tolv/179236/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31785"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 2 Missions
 La commission a pour missions :
 a) d'informer le Conseil d'Etat des problèmes inventoriés en matière d'imposition à la source des personnes physiques et morales dans le canton de Genève, ou dans des
 domaines connexes touchant les contribuables imposés à la source;
-b) de proposer, tout en respectant les traités internationaux, la constitution fédérale, la législation fédérale, la constitution et la législation genevoises, ainsi que les contingences
+b) de proposer, tout en respectant les traités internationaux, la Constitution fédérale, la législation fédérale, la constitution et la législation genevoises, ainsi que les contingences
 de la pratique, des solutions acceptables pour tous;
 c) de formuler des propositions visant à favoriser le rapprochement entre l'Etat, d'une part, et les contribuables imposés à la source, d'autre part;
 d) de conseiller le Conseil d'Etat sur l'évolution souhaitable de la politique en matière d'imposition à la source des personnes physiques et morales.
@@ -46,10 +46,7 @@ e) deux représentants de l'administration fiscale cantonale.
 Art. 4 Mandat et indemnité
 1 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition du département des finances et des groupements mentionnés aux lettres a à d de l'article 3, alinéa
 3. Pour chacun des membres titulaires, il est procédé simultanément à la désignation d'un suppléant.
-2 Les membres de la commission sont nommés pour une période de 4 ans. Leur mandat est renouvelable deux fois.
-3 Les membres de la commission visés aux lettres a à d de l'article 3, alinéa 3, reçoivent des indemnités sous forme de jetons de présence, dont le montant est fixé par le Conseil
-d'Etat.
-4 En cas d'empêchement majeur, de démission ou de vacance, le membre titulaire est remplacé par le membre suppléant.
+2 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 5 Présidence et secrétariat
 1 La commission est présidée par le conseiller d'Etat chargé du département des finances.
 2 Elle désigne un vice-président choisi parmi ses membres.
@@ -68,8 +65,8 @@ des finances.
 Art. 8 Budget
 Le budget de fonctionnement de la commission émarge au budget du département des finances.
 Art. 9 Secret de fonction et secret fiscal
-1 Les membres de la commission ainsi que toute personne appelée à participer aux travaux de celle-ci sont tenus au secret de fonction, conformément à l'article 3 de la loi concernant
-les membres des commissions officielles, du 24 septembre 1965.
+1 Les membres de la commission ainsi que toute personne appelée à participer aux travaux de celle-ci sont tenus au secret de fonction, conformément à l'article 11 de la loi sur les
+commissions officielles, du 18 septembre 2009. (1)
 2 Ils sont tenus au secret fiscal, conformément aux articles 110 de la loi fédérale sur l'impôt fédéral direct, du 14 décembre 1990, et 11 de la loi de procédure fiscale, du 4 octobre 2001,
 au sujet de toutes les données de contribuables dont ils pourraient avoir connaissance, nonobstant l'article 6, alinéa 4.
 Art. 10 Entrée en vigueur
@@ -83,10 +80,17 @@ D 3 20.03
 
 R instituant une commission consultative en matière d'impôt à la source
 
-Modification : néant
-
 Date d'adoption
-20.02.2008
 
 Entrée en vigueur
+
+20.02.2008
+
 28.02.2008
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 4/2, 9/1; a. : 4/2 (d. : 4/3 >> 4/2), 4/4
