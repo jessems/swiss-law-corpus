@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20080101-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei disoccupati
 
 837.174
 
-del 3 marzo 1997 (Stato 1° gennaio 2008)
+del 3 marzo 1997 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
@@ -192,9 +192,9 @@ Art. 8
 
 Determinazione dell’aliquota di contribuzione
 
-1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione degli assicurati è dello
+1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è del 2,5 per cento del
 
-0,8 per cento del salario giornaliero coordinato.12
+salario giornaliero coordinato.12
 2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
 
 spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
@@ -209,8 +209,8 @@ disoccupazione, a destinazione del Consiglio federale.13
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2001 (RU 2002 202).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6093).
+Nuovo testo giusta il n. I dell’O del 19 mag. 2010, in vigore dal 1° giu. 2010
+(RU 2010 2177).
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 
