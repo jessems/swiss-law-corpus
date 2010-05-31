@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d’application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176055/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/176056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 Haute surveillance
 L’application de la loi fédérale sur la protection des animaux, du 9 mars 1978 (ci-après : la loi fédérale), et de l’ordonnance d’application, du 27 mai 1981 (ci-après : l’ordonnance), est
 placée sous la haute surveillance du Conseil d’Etat.
 Art. 2 (11) Autorité de surveillance des organes d’exécution
-1 Le Conseil d'Etat délègue au département des affaires régionales, de l'économie et de la santé (12) et au département de l’intérieur et de la mobilité (12) la surveillance des organes
+1 Le Conseil d'Etat délègue au département des affaires régionales, de l'économie et de la santé (13) et au département de l’intérieur et de la mobilité (13) la surveillance des organes
 d'exécution.
 2 Les organes d'exécution compétents sont les suivants :
 a) le service de la consommation et des affaires vétérinaires;
@@ -46,7 +46,7 @@ Art. 4 Commission cantonale consultative pour la protection des animaux
 2 En font partie de droit :
 a) le directeur de la direction générale de la nature et du paysage;
 b) le directeur de la direction générale de l'agriculture;
-c) un représentant du département des affaires régionales, de l’économie et de la santé (12).(11)
+c) un représentant du département des affaires régionales, de l’économie et de la santé (13).(11)
 3 Le Conseil d’Etat désigne, en outre, 16 membres : (11)
 a) 3 représentants des milieux de la recherche scientifique; (11)
 b) 4 représentants des sociétés protectrices des animaux domiciliées à Genève; (11)
@@ -66,6 +66,7 @@ laboratoire.(6)
 2 La commission cantonale désigne son président et organise son bureau. Le secrétariat est assuré par le service, lequel est représenté à toutes les séances, ainsi que la direction
 générale de la santé.(11)
 3 La commission cantonale se réunit en fonction des besoins, mais une fois par année au moins.
+4 Les membres de la commission cantonale sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (12)
 Art. 6 Sous-commissions
 1 La commission cantonale désigne en son sein, notamment, 3 sous-commissions :
 a) 1 sous-commission pour le contrôle des conditions de détention des animaux, dont celles de la fourrière cantonale, et pour le contrôle du commerce des animaux sauvages, de
@@ -91,8 +92,8 @@ Art. 12(11) Contrôle
 Les membres de la sous-commission pour le contrôle des conditions de la détention d'animaux et le commerce des animaux sauvages, ou un de ses représentants désigné par le
 président, contrôlent, en collaboration avec le service, une fois par année au moins, les établissements professionnels de détention d'animaux sauvages et de commerce d'animaux.
 Art. 13 Registre de contrôle
-1 Tout détenteur d’animaux sauvages selon les articles 38 à 40 de l’ordonnance ou tout commerce d’animaux sauvages doit, sous réserve d’exception, tenir un registre de contrôle.
 
+1 Tout détenteur d’animaux sauvages selon les articles 38 à 40 de l’ordonnance ou tout commerce d’animaux sauvages doit, sous réserve d’exception, tenir un registre de contrôle.
 2 Celui-ci doit contenir :
 a) l’espèce, l’origine et le nombre des animaux détenus;
 b) la date de l’acquisition ou de la naissance des animaux;
@@ -173,6 +174,7 @@ Art. 20A(6) Procès-verbaux d’expériences sur animaux
 1 Pour chaque expérience soumise à l’autorisation effectuée, il y a lieu d’établir un procès-verbal consignant le but visé, la méthode employée, notamment l’anesthésie, l’espèce et le
 nombre d’animaux utilisés.
 2 Les procès-verbaux seront conservés pendant 3 ans et tenus à la disposition des organes de surveillance.
+
 Art. 20B(11) Commission fédérale pour les expériences sur animaux
 La direction générale de la santé peut saisir, tant pour des questions de principe que pour des cas litigieux, la commission fédérale pour les expériences sur animaux.
 
@@ -224,7 +226,7 @@ Art. 24(11) Caution
 Le service peut exiger une caution lors de la délivrance de l'autorisation de détention professionnelle d'animaux sauvages ou de commerce professionnel d'animaux.
 Art. 25(11) Emoluments
 Le service perçoit, à raison de ses décisions et contrôles, frais en sus, des émoluments conformément au règlement fixant les émoluments perçus par le département des affaires
-régionales, de l'économie et de la santé(12) et ses services, du 22 août 2006.
+régionales, de l'économie et de la santé(13) et ses services, du 22 août 2006.
 Art. 26(11) Assistance des agents publics
 Dans l'exécution de sa tâche, le service peut se faire assister de la police, des agents de sécurité municipaux et des agents de la direction générale de la nature et du paysage.
 Art. 27 Recours
@@ -274,7 +276,8 @@ n.t. : 5/1d, 14, 15/1, 15/3, 15/5, 16/1-3, 19/1
 n.t. : 2, 3 (note), 3/1, 4/2, 4/3 phr. 1, 4/3a, 4/3b, 4/3d, 4/3g, 5/2, 6/3, 6/4, chap. II, 11/1, 11/2, 11/4, 12, 13/3, 13/4, 14, 15, 15A/1, 16/1, 16/2, 16/3, 16/4, 16A/1, 17, 18,
 19/1, 19/3, 20/4, 20B, chap. IV, 21/1, 22, 24, 25, 26, 29;
 a. : section 1 du chap. II, 7, 8, 9, section 2 du chap. II
-12. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/2c, 25)
+12. n. : 5/4
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/2c, 25)
 
 19.12.1984
 26.03.1986
@@ -302,4 +305,5 @@ a. : section 1 du chap. II, 7, 8, 9, section 2 du chap. II
 28.02.2006
 01.01.2008
 
+10.03.2010 01.06.2010
 18.05.2010 18.05.2010
