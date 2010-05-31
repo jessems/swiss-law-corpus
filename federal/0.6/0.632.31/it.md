@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2009-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20091119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20091119-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20013
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 31 marzo 2011)
+(Stato 1° giugno 2010)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -651,7 +651,8 @@ limitazioni rimanenti ai movimenti di capitali.
 12
 
 Le misure finalizzate a garantire l’equa o efficace imposizione o riscossione delle imposte
-dirette comprendono i provvedimenti adottati da uno Stato membro a norma del suo regime fiscale, che:
+dirette comprendono i provvedimenti adottati da uno Stato membro a norma del suo
+regime fiscale, che:
 (i) si applicano a fornitori di servizi non residenti, alla luce del fatto che l’imposta
 dovuta da soggetti non residenti viene determinata con riferimento a elementi
 imponibili provenienti dal territorio dello Stato membro o ubicati nello stesso; o
@@ -1238,8 +1239,8 @@ Il Consiglio può decidere di emendare le disposizioni del presente paragrafo.
 3. Il Consiglio può decidere di emendare gli allegati A, C, H, S e T come pure le
 appendici degli allegati E, F, K, P, Q, e R, salvo disposizione contraria menzionata
 negli allegati.
-4. Il Comitato nominato in base all’allegato I può decidere di emendare l’articolo 3
-di tale allegato come pure la relativa appendice.16 Esso informa il Consiglio sulle sue
+4. Il comitato nominato in base all’allegato I può decidere di emendare l’articolo 4
+di tale allegato come pure le sue appendici 1 e 2. Esso informa il Consiglio sulle sue
 procedure di decisione corrispondenti.
 Art. 54
 
@@ -1258,12 +1259,7 @@ Entrata in vigore
 La Convenzione entrerà in vigore depositati che siano da tutti gli Stati firmatari gli
 strumenti di ratifica.
 
-16
-
 22
-
-Nuovo testo giusta il n. 1 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009, in vigore
-per la Svizzera dal 1° set. 2010 (RU 2010 4063).
 
 0.632.31
 
@@ -1329,11 +1325,11 @@ e che verrà depositato presso il Governo di Norvegia.
 AELS. Conv.
 
 0.632.31
-Allegato A17
+Allegato A16
 
 Allegato relativo alle regole d’origine
 
-17
+16
 
 Questo All. sarà pubblicato successivamente, non appena la versione consolidata dell’All.
 sulle origini nell’ambito della zona di cumulo paneuropeo sarà disponibile in tedesco,
@@ -1354,7 +1350,7 @@ Art. 1
 Definizioni
 
 Ai fini del presente allegato si intende per:
-(a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato18, indipendentemente dal campo di applicazione della Convenzione istitutiva
+(a) «merci», le merci di cui ai capitoli da 1 a 97 del sistema armonizzato17, indipendentemente dal campo di applicazione della Convenzione istitutiva
 dell’Associazione europea di libero scambio (di seguito «Convenzione
 AELS»);
 (b) «legislazione doganale», le disposizioni legali o regolamentari adottate dagli
@@ -1384,7 +1380,7 @@ Art. 3
 Assistenza su richiesta
 
 1. Su domanda dell’autorità richiedente, l’autorità interpellata fornisce tutte le
-informazioni pertinenti che consentono all’autorità richiedente di garantire la corret18
+informazioni pertinenti che consentono all’autorità richiedente di garantire la corret17
 
 26
 
@@ -1609,10 +1605,10 @@ neppure un’assistenza reciproca più estesa concessa conformemente a tali acco
 
 Ordinamento tariffale AELS
 
-Allegato C19
+Allegato C18
 
 Elenco dei prodotti agricoli e dei prodotti ottenuti da materie
-prime agricole, cui si fa riferimento nell’articolo 8 paragrafo 120
+prime agricole, cui si fa riferimento nell’articolo 8 paragrafo 119
 Parte I
 Voce del SA
 
@@ -1653,6 +1649,9 @@ mescolati con miele naturale; zuccheri e melassi caramellati:
 Prodotti a base di zuccheri non contenenti cacao (compreso il cioccolato
 bianco)
 Cioccolata e altre preparazioni alimentari contenenti cacao
+Estratti di malto; preparazioni alimentari di farine, semolini, amidi, fecole o
+estratti di malto, non contenenti cacao in polvere o che ne contengono in una
+proporzione inferiore a 50 % in peso, non nominate né comprese altrove;
 
 10
 10
@@ -1690,14 +1689,15 @@ ex
 50
 1704.
 1806.
+1901.
 
+18
 19
-20
 
 32
 
-Versione secondo il n. 1 della Dec. del Consiglio n. 12/1987 del 25 nov. 1987, entrata
-in vigore il 1° gen. 1988 (RU 1991 702).
+Versione secondo il n. 1 della Dec. del Consiglio AELS n° 12/1987 del
+25 nov. 1987, entrata in vigore il 1° gen. 1988 (RU 1991 702).
 Nota relativa alle voci del SA 0711, 2001, 2004: il granturco dolce menzionato sotto
 queste voci nella parte I dell’All. C non include i miscugli di granturco con altri
 prodotti delle stesse voci. Tali miscugli sono elencati nella parte III dell’All. C.
@@ -1707,8 +1707,6 @@ prodotti delle stesse voci. Tali miscugli sono elencati nella parte III dell’A
 AELS. Conv.
 
 Voce del SA
-
-1901.
 
 10
 ex
@@ -1760,12 +1758,14 @@ ex
 
 80
 2101.
+10
+ex
+
+10
+20
 
 Designazione della merce
 
-Estratti di malto; preparazioni alimentari di farine, semolini, amidi, fecole o
-estratti di malto, non contenenti cacao in polvere o che ne contengono in una
-proporzione inferiore a 50 % in peso, non nominate né comprese altrove;
 preparazioni alimentari di prodotti delle voci da 0401 a 0404, non contenenti
 cacao in polvere o che ne contengono in una proporzione inferiore a 10 % in
 peso, non nominate né comprese altrove:
@@ -1815,75 +1815,24 @@ acetico, non congelati:
 Estratti, essenze e concentrati di caffè, di tè o di mate e preparazioni a base di
 questi prodotti o a base di caffè, tè o mate; cicoria torrefatta e altri succedanei
 torrefatti del caffè e loro estratti, essenze e concentrati:
-
-33
-
-0.632.31
-
-Voce del SA
-
-10
-ex
-
-10
-20
-
-ex
-
-20
-30
-2103.
-
-2104.
-
-10
-20
-90
-10
-20
-20
-
-ex
-2105.
-ex 2105
-2106.
-ex
-
-10
-90
-90
-
-2202.
-2203.
-2208.
-10
-20
-20
-30
-40
-50
-90
-90
-
-ex
-
-ex
-
-2905.
-43
-44
-
-34
-
-Ordinamento tariffale AELS
-
-Designazione della merce
-
 – estratti, essenze e concentrati di caffè e preparazioni a base di questi
 estratti, essenze o concentrati o a base di caffè:
 – – preparazioni a base di caffè
 – estratti, essenze e concentrati di tè o di mate e preparazioni a base di questi
 estratti, essenze o concentrati o a base di tè o di mate:
+
+33
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Voce del SA
+
+Designazione della merce
+
+ex
+
 – – preparazioni a base di tè o di mate
 – cicoria torrefatta e altri succedanei torrefatti del caffè e loro estratti,
 essenze e concentrati
@@ -1931,6 +1880,57 @@ Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
 – altri polialcoli:
 – – mannitolo
 – – D-glucitolo (sorbitolo)
+Zuccheri chimicamente puri, esclusi il saccarosio, il lattosio, il maltosio, il
+glucosio e il fruttosio (levulosio); eteri e esteri di zuccheri e loro sali, diversi
+dai prodotti delle voci 2937, 2938 o 2939:
+– sorbosio, suoi sali e esteri
+
+20
+30
+2103.
+
+2104.
+
+10
+20
+90
+10
+20
+20
+
+ex
+2105.
+ex 2105
+2106.
+ex
+
+10
+90
+90
+
+2202.
+2203.
+2208.
+10
+20
+20
+30
+40
+50
+90
+90
+
+ex
+
+ex
+
+2905.
+43
+44
+2940.
+ex 2940.
+
+34
 
 0.632.31
 
@@ -1938,8 +1938,6 @@ AELS. Conv.
 
 Voce del SA
 
-2940.
-ex 2940.
 3001.
 
 90
@@ -1993,13 +1991,15 @@ ex
 60
 90
 90
+3913.
+
+ex
+
+90
+90
 
 Designazione della merce
 
-Zuccheri chimicamente puri, esclusi il saccarosio, il lattosio, il maltosio, il
-glucosio e il fruttosio (levulosio); eteri e esteri di zuccheri e loro sali, diversi
-dai prodotti delle voci 2937, 2938 o 2939:
-– sorbosio, suoi sali e esteri
 Ghiandole e altri organi per usi opoterapici, disseccati, anche polverizzati;
 estratti, per usi opoterapici, di ghiandole o di altri organi o delle loro
 secrezioni; eparina e suoi sali; altre sostanze umane o animali preparate per
@@ -2046,29 +2046,18 @@ di amido o derivati dall’amido uguale o eccedente 30 %
 – altri:
 – – aventi tenore complessivo, di zucchero, di prodotti delle voci 0401 a
 0404, amido o derivati dall’amido uguale o eccedente 30 %
-
-35
-
-0.632.31
-
-Voce del SA
-
-3913.
-90
-90
-
-ex
-
-Ordinamento tariffale AELS
-
-Designazione della merce
-
 Polimeri naturali (per esempio, acido alginico) e polimeri naturali modificati
 (per esempio, proteine indurite, derivati chimici della gomma naturale), non
 nominati né compresi altrove, in forme primarie:
 – altri:
 – – diversi dalle proteine indurite e dai derivati chimici della gomma
 naturale
+
+35
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 Parte II
 Voce del SA
@@ -2118,6 +2107,17 @@ Altri ortaggi o legumi preparati o conservati, ma non nell’aceto o nell’acid
 acetico, non congelati:
 – patate:
 – – sotto forma di farine, semole o fiocchi
+Frutta e altre parti commestibili di piante, altrimenti preparate o conservate,
+con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole,
+non nominate né comprese altrove:
+– frutta a guscio, arachidi e altri semi, anche mescolati tra loro:
+– – arachidi:
+– – – burro di arachidi (Peanutbutter)
+– – altri, compresi i miscugli:
+– – – preparazioni a base di cereali
+– altre, compresi i miscugli, esclusi quelli della sottovoce 2008.19:
+– – altre:
+– – – granturco, diverso da quello dolce (Zea mays var. saccharata)
 
 10
 10
@@ -2154,19 +2154,11 @@ ex
 
 ex
 2005.
+
+20
+20
+
 ex
-
-36
-
-20
-20
-
-0.632.31
-
-AELS. Conv.
-
-Voce del SA
-
 2008.
 
 ex
@@ -2182,6 +2174,14 @@ ex
 99
 
 ex
+
+36
+
+0.632.31
+
+AELS. Conv.
+
+Voce del SA
 
 2102.
 10
@@ -2225,17 +2225,6 @@ ex
 
 Designazione della merce
 
-Frutta e altre parti commestibili di piante, altrimenti preparate o conservate,
-con o senza aggiunta di zuccheri o di altri dolcificanti o di alcole,
-non nominate né comprese altrove:
-– frutta a guscio, arachidi e altri semi, anche mescolati tra loro:
-– – arachidi:
-– – – burro di arachidi (Peanutbutter)
-– – altri, compresi i miscugli:
-– – – preparazioni a base di cereali
-– altre, compresi i miscugli, esclusi quelli della sottovoce 2008.19:
-– – altre:
-– – – granturco, diverso da quello dolce (Zea mays var. saccharata)
 Lieviti (vivi o morti); altri microrganismi monocellulari morti (esclusi i
 vaccini della voce 3002); lieviti in polvere preparati:
 – lieviti vivi:
@@ -2712,7 +2701,7 @@ Tabacchi greggi o non lavorati; cascami di tabacco
 
 AELS. Conv.
 
-Allegato D21
+Allegato D20
 
 Elenco delle concessioni tariffali relative ai prodotti agricoli
 Tabella 1
@@ -2737,7 +2726,7 @@ ex 2309
 1000
 9003
 
-21
+20
 
 Farine, semolini e polveri di legumi da granella
 secchi della voce 0713, di sago o di radici o tuberi
@@ -2773,8 +2762,8 @@ esente
 
 esente
 
-Aggiornato dalla Dec. n. 1/2008 del Consiglio del 16 apr. 2008, in vigore per la Svizzera
-dal 1° ago. 2008 (RU 2008 4073).
+Aggiornato dalla Dec. n. 1/2008 del Consiglio AELS del 16 apr. 2008, in vigore per la
+Svizzera dal 1° ago. 2008 (RU 2008 4073).
 
 43
 
@@ -2837,7 +2826,7 @@ Formaggi e latticini
 22,39
 22,39
 22,39
-esente22
+esente21
 
 0203 11 00
 0203. 21 00
@@ -2893,7 +2882,7 @@ al 31 maggio
 99 00 – – altri
 3,9 %
 
-22
+21
 
 44
 
@@ -3476,7 +3465,7 @@ AELS. Conv.
 
 Tabella 3
 
-Concessioni del Principato del Liechtenstein23 e della Svizzera
+Concessioni del Principato del Liechtenstein22 e della Svizzera
 Voce di tariffa
 svizzera
 
@@ -3510,7 +3499,7 @@ ex
 41 10
 42 10
 
-23
+22
 
 Cavalli, asini, muli e bardotti, vivi:
 – cavalli:
@@ -3578,10 +3567,9 @@ meno 10.–
 NPF
 meno 10.–
 
-Fintanto che il Trattato di unione doganale del 29 mar. 1923 fra la Confederazione
-Svizzera ed il Principato del Liechtenstein resta in vigore (RS 0.631.112.514), le
-concessioni doganali verranno pure accordate per le importazioni provenienti dalla
-Norvegia e dall’Islanda e destinate al Liechtenstein.
+Fintanto che il Trattato di unione doganale del 29 mar. 1923 fra la Confederazione Svizzera ed il Principato del Liechtenstein resta in vigore (RS 0.631.112.514), le concessioni
+doganali verranno pure accordate per le importazioni provenienti dalla Norvegia e
+dall’Islanda e destinate al Liechtenstein.
 
 49
 
@@ -3611,7 +3599,7 @@ mulesca, fresche, refrigerate o congelate:
 n. cont. 5)
 0406.
 Formaggi e latticini, importati nei limiti del contin- 21.– a
-gente doganale AELS-franchigia doganale di 90 t24 442.–
+gente doganale AELS-franchigia doganale di 90 t23 442.–
 0504.
 Budella, vesciche e stomaci di animali, interi o in
 pezzi diversi da quelli di pesci, freschi, refrigerati,
@@ -3667,7 +3655,7 @@ impregnati o altrimenti preparati:
 – – dal 1° maggio al 25 ottobre:
 – – – garofani:
 
-24
+23
 
 50
 
@@ -3764,6 +3752,7 @@ con diametro non superiore a 35 mm:
 10 31 – – – – – nei limiti del contingente doganale
 (n. cont. 15)
 – – – lampagioni:
+10 40 – – – – dal 16 maggio al 29 maggio
 
 25.–
 
@@ -3829,6 +3818,10 @@ esente
 
 esente
 
+2.90
+
+esente
+
 51
 
 0.632.31
@@ -3846,19 +3839,17 @@ Aliquota della Concessione
 nazione più
 favorita (NPF)
 
-10 40 – – – – dal 16 maggio al 29 maggio
-2.90
 – – – – dal 30 maggio al 15 maggio:
-2.90
 10 41 – – – – – nei limiti del contingente doganale
+2.90
 (n. cont. 15)
 – – – cipolle mangerecce con un diametro
 di 70 mm o più:
+2.90
 10 50 – – – – dal 16 maggio al 29 maggio
-2.90
 – – – – dal 30 maggio al 15 maggio:
-2.90
 10 51 – – – – – nei limiti del contingente doganale
+2.90
 (n. cont. 15)
 – – – cipolle mangerecce, con diametro inferiore
 a 70 mm, varietà rossa e bianca, diverse
@@ -3866,18 +3857,18 @@ da quelle delle voci 0703.1030/1039:
 10 60 – – – – dal 16 maggio al 29 maggio
 2.90
 – – – – dal 30 maggio al 15 maggio:
-10 61 – – – – – nei limiti del contingente doganale
 2.90
+10 61 – – – – – nei limiti del contingente doganale
 (n. cont. 15)
 – – – altre cipolle mangerecce:
+2.90
 10 70 – – – – dal 16 maggio al 29 maggio
-2.90
 – – – – dal 30 maggio al 15 maggio:
-2.90
 10 71 – – – – – nei limiti del contingente doganale
-(n. cont. 15)
-10 80 – – – scalogni
 2.90
+(n. cont. 15)
+2.90
+10 80 – – – scalogni
 0705.
 Lattughe (Lactuca sativa) e cicorie (Cichorium spp.),
 fresche o refrigerate:
@@ -3887,29 +3878,29 @@ fresche o refrigerate:
 11 11 – – – – dal 1° gennaio alla fine di febbraio
 7.–
 – – – Batavia e altre lattughe iceberg:
-11 20 – – – – dal 1° gennaio alla fine di febbraio
 7.–
+11 20 – – – – dal 1° gennaio alla fine di febbraio
 – – – altri:
-10.–
 11 91 – – – – dall’11 dicembre alla fine di febbraio
+10.–
 0707.
 Cetrioli e cetriolini, freschi o refrigerati:
 – cetrioli:
 – – cetrioli per insalata:
+10.–
 00 10 – – – dal 21 ottobre al 14 aprile
-10.–
 – – cetrioli nostrani o cetrioli–slicer:
-10.–
 00 20 – – – dal 21 ottobre al 14 aprile
+10.–
 – – cetrioli per conserva, di una lunghezza
 superiore a 6 cm ma non eccedente 12 cm:
-10.–
 00 30 – – – dal 21 ottobre al 14 aprile
+10.–
 0709.
 Altri ortaggi, freschi o refrigerati:
 – – peperoni:
-6.–
 60 11 – – – dal 1° novembre al 31 marzo
+6.–
 0711.
 Ortaggi o legumi temporaneamente conservati
 (p. es., con anidride solforosa o in acqua salata,
@@ -3918,11 +3909,13 @@ assicurarne temporaneamente la conservazione),
 ma non atti per l’alimentazione nello stato in cui
 sono presentati:
 20 00 – olive
+ex
+20 00 – – olive nere
+3.–
 
 52
 
 esente
-esente
 
 esente
 esente
@@ -3940,6 +3933,8 @@ esente
 esente
 esente
 esente
+esente
+
 esente
 
 0.632.31
@@ -3957,98 +3952,112 @@ Aliquota della Concessione
 nazione più
 favorita (NPF)
 
+0713.
+
+20 19
+0802.
+50 00
 ex
 
-20 00 – – olive nere
-3.–
+90 90
+0805.
+
+30 00
+
+0807.
+11 00
+19 00
+0904.
+
+11 00
+12 00
+20 10
+20 90
+1207.
+
+50 91
+50 99
+1209.
+11 90
+19 90
+21 00
+22 00
+23 00
+24 00
+25 00
+26 00
+
 Legumi da granella, secchi, sgranati, anche
 decorticati o spezzati:
 – ceci:
 – – in grani intieri, non lavorati:
+– – – altri (non destinati all’alimentazione di
 esente
-20 19 – – – altri (non destinati all’alimentazione di
 animali, per usi tecnici o la fabbricazione
 della birra)
-0802.
 Altre frutta a guscio, fresche o secche, anche
 sgusciate o decorticate:
-50 00 – pistacchi
+– pistacchi
 esente
 – altri:
-ex
-90 90 – – altri, pinoli
+– – altri, pinoli
 4.–
-0805.
 Agrumi, freschi o secchi:
-30 00 – limoni (Citrus limon, Citrus limonum) e limette esente
+– limoni (Citrus limon, Citrus limonum) e limette esente
 (Citrus aurantifolia)
-0807.
 Meloni (compresi i cocomeri) e papaie, freschi:
 – meloni (compresi i cocomeri):
-11 00 – – cocomeri
+– – cocomeri
 2.–
-19 00 – – altri
+– – altri
 2.–
-0904.
 Pepe (del genere «Piper»); pimenti del genere
 «Capsicum» o del genere «Pimenta», essiccati o
 tritati o polverizzati:
 – pepe:
-11 00 – – non tritato né polverizzato
+– – non tritato né polverizzato
 esente
-12 00 – – tritato o polverizzato
+– – tritato o polverizzato
 7.50
 – pimenti essiccati o tritati o polverizzati:
-20 10 – – non lavorati
+– – non lavorati
 esente
-20 90 – – altri
+– – altri
 esente
-1207.
 Altri semi e frutti oleosi, anche frantumati:
 – semi di sesamo:
 – – altri (non destinati all’alimentazione di animali
 o alla fabbricazione dell’olio)
-50 91 – – – per l’alimentazione umana
+– – – per l’alimentazione umana
 –.10
-50 99 – – – altri
+– – – altri
 –.10
-1209.
 Semi, frutti e spore da sementa:
 – semi di barbabietole:
 – – semi di barbabietole da zucchero:
+– – – altri
 esente
-11 90 – – – altri
 – – altri:
-19 90 – – – altri
+– – – altri
 esente
 – semi da foraggio, diversi dai semi di
 barbabietole:
-21 00 – – di erba medica
+– – di erba medica
 esente
+– – di trifoglio (Trifolium spp.)
 esente
-22 00 – – di trifoglio (Trifolium spp.)
-23 00 – – di festuca
+– – di festuca
 esente
-24 00 – – di fienarola o gramigna dei prati del Kentucky esente
+– – di fienarola o gramigna dei prati del Kentucky esente
 (poa pratensis L.)
+– – di loglio (Lolium multiflorum Lam.,
 esente
-25 00 – – di loglio (Lolium multiflorum Lam.,
 Lolium perenne L.)
-
-esente
-
-0713.
-
+– – di fléolo (coda di topo)
 esente
 
 esente
-esente
-esente
 
-esente
-esente
-
-esente
 esente
 esente
 esente
@@ -4056,6 +4065,15 @@ esente
 esente
 esente
 
+esente
+esente
+esente
+esente
+
+esente
+esente
+
+esente
 esente
 esente
 esente
@@ -4081,28 +4099,68 @@ Aliquota della Concessione
 nazione più
 favorita (NPF)
 
-26 00 – – di fléolo (coda di topo)
-esente
+29 19
+29 80
+29 90
+30 00
+91 00
+99 99
+1212.
+
+99 19
+99 99
+1501.
+
+ex
+ex
+
+00 18
+00 19
+
+ex
+ex
+
+00 28
+00 29
+
+1502.
+
+ex
+ex
+
+00 91
+00 99
+1506.
+
+ex
+ex
+
+00 91
+00 99
+1602.
+20 10
+
+54
+
 – – altri:
 – – – di vecce e di lupino:
-29 19 – – – – altri
+– – – – altri
 esente
 esente
-29 80 – – – di erba mazzolina, di avena bionda,
+– – – di erba mazzolina, di avena bionda,
 di fromentale, di cimmino e di altri semi
 di piante erbacee
-29 90 – – – altri
+– – – altri
 esente
-30 00 – semi di piante erbacee utilizzate principalmente esente
+– semi di piante erbacee utilizzate principalmente esente
 per i loro fiori
 – altri:
+– – semi di ortaggi o legumi
 esente
-91 00 – – semi di ortaggi o legumi
 – – altri:
 – – – altri:
+– – – – altri
 esente
-99 99 – – – – altri
-1212.
 Carrube, alghe, barbabietole da zucchero e canne da
 zucchero, fresche, refrigerate, congelate o secche,
 anche polverizzate; noccioli e mandorle di frutti e
@@ -4112,58 +4170,43 @@ sativum) impiegati principalmente nell’alimentazione umana, non nominati né c
 – altri:
 – – altri:
 – – – radici di cicoria, essiccate:
-99 19 – – – – altri
+– – – – altri
 esente
 – – – altri:
-99 99 – – – – altri
+– – – – altri
 esente
-1501.
 Grassi di maiale (compreso lo strutto) e grassi di
 volatili, diversi da quelli delle voci 0209 o 1503:
 – grassi di maiale (compreso lo strutto):
 – – altri:
-ex
-00 18 – – – in cisterne o fusti metallici, per usi tecnici 1.–
-ex
-00 19 – – – altri, per usi tecnici
+– – – in cisterne o fusti metallici, per usi tecnici 1.–
+– – – altri, per usi tecnici
 1.–
 – grassi di volatili:
 – – altri:
-ex
-00 28 – – – in cisterne o fusti metallici, per usi tecnici 1.–
-ex
-00 29 – – – altri, per usi tecnici
+– – – in cisterne o fusti metallici, per usi tecnici 1.–
+– – – altri, per usi tecnici
 1.–
-1502.
 Grassi di animali della specie bovina, ovina o
 caprina, diversi da quelli della voce 1503:
 – altri:
+– – in cisterne o fusti metallici, per usi tecnici
 1.–
-ex
-00 91 – – in cisterne o fusti metallici, per usi tecnici
-ex
-00 99 – – altri, per usi tecnici
+– – altri, per usi tecnici
 1.–
-1506.
 Altri grassi e oli animali e loro frazioni, anche
 raffinati, ma non modificati chimicamente:
 – altri:
-ex
-00 91 – – in cisterne o fusti metallici, per usi tecnici
+– – in cisterne o fusti metallici, per usi tecnici
 1.–
+– – altri, per usi tecnici
 1.–
-ex
-00 99 – – altri, per usi tecnici
-1602.
 Altre preparazioni e conserve di carni, di frattaglie o
 di sangue:
 – di fegato di qualsiasi animale:
-20 10 – – a base di fegato d’oca
+– – a base di fegato d’oca
 71.–
 
-54
-
-esente
 esente
 esente
 esente
@@ -4384,7 +4427,7 @@ Legislazione
 Sezione 1 (riconoscimento della conformità delle legislazioni)
 A. Atti legislativi applicabili agli Stati dell’AELS parti allo SEE:
 Disposizioni nazionali adottate in conformità ai testi legislativi sottoelencati, come
-integrati nell’Accordo SEE25:
+integrati nell’Accordo SEE24:
 1. Testi di base
 –
 
@@ -4397,10 +4440,10 @@ pag. 2309/66), modificata da ultimo dalla direttiva 96/72/CE (GU L 304 del
 Direttiva 70/457/CEE del Consiglio, del 29 settembre 1970, relativa al catalogo comune delle varietà delle specie di piante agricole (GU L 225 del
 12.10.1970, pag. 1), modificata da ultimo dall’Atto di adesione del 1994.
 
-2. Testi di applicazione26
+2. Testi di applicazione25
 
+24
 25
-26
 
 –
 
@@ -4438,7 +4481,7 @@ Se del caso, solo per quanto riguarda le sementi di cereali.
 
 Ordinamento tariffale AELS
 
-B. Atti legislativi applicabili alla Svizzera:27
+B. Atti legislativi applicabili alla Svizzera:26
 –
 
 Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
@@ -4454,7 +4497,7 @@ Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme dell
 
 –
 
-Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere e canapa (RU 1999 429).28
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere e canapa (RU 1999 429).27
 
 Sezione 2 (riconoscimento reciproco dei certificati)
 A. Atti legislativi applicabili agli Stati dell’AELS parti allo SEE:
@@ -4478,11 +4521,11 @@ Direttiva 69/208/CEE del Consiglio, del 30 giugno 1969, relativa alla commercial
 10.7.1969, pag. 3), modificata da ultimo dalla direttiva del Consiglio
 96/72/CE (GU L 304 del 27.11.1996, pag. 10).
 
-2. Testi di applicazione 29
+2. Testi di applicazione 28
 
+26
 27
 28
-29
 
 60
 
@@ -4825,9 +4868,9 @@ Misure sanitarie e fitosanitarie
 (art. 12 della Convenzione)
 Per quanto riguarda le misure sanitarie e fitosanitarie, i diritti e gli obblighi degli
 Stati membri sono disciplinati dall’Accordo sulle misure sanitarie e fitosanitarie
-dell’OMC30.
+dell’OMC29.
 
-30
+29
 
 70
 
@@ -5101,56 +5144,48 @@ relative ai servizi della società dell’informazione.
 
 AELS. Conv.
 
-Allegato I31
+Allegato I
 
 Riconoscimento reciproco in materia di valutazione
 della conformità
-(art. 15)
+(art. 15 della Convenzione)
 Indice
 1. Disposizioni generali
-2. Appendice 1: autorità designatrici
+2. Appendice 1: Settori di prodotti
+3. Appendice 2: Principi generali della nomina d’organismi di valutazione della
+conformità
 Art. 1
 
-Obiettivo
+Oggetto
 
 1. La Svizzera e gli Stati AELS parti allo SEE accettano reciprocamente i rapporti, i
-certificati, le autorizzazioni e i marchi di conformità rilasciati dagli organismi di
-valutazione della conformità riconosciuti di cui all’articolo 6, nonché le dichiarazioni di conformità del fabbricante che attestano la conformità ai requisiti degli altri
-Stati membri nei settori di cui all’articolo 3.
-2. Per evitare la duplicazione delle procedure qualora i requisiti svizzeri e quelli
-dello SEE siano giudicati equivalenti, la Svizzera e gli Stati AELS parti allo SEE
-accettano reciprocamente i rapporti, i certificati e le autorizzazioni rilasciati dagli
-organismi di valutazione della conformità riconosciuti di cui all’articolo 6, nonché le
-dichiarazioni del fabbricante che attestano la conformità ai loro rispettivi requisiti
-nei settori di cui all’articolo 3. I rapporti, i certificati, le autorizzazioni e le dichiarazioni di conformità del fabbricante devono indicare, in particolare, la conformità con
-la legislazione vigente nello SEE. I marchi di conformità richiesti dalla legislazione
-di uno Stato membro devono essere apposti sui prodotti immessi sul mercato di tale
-Stato membro.
-3. Il Comitato nominato in base all’articolo 10 definisce i casi in cui si applica il
-paragrafo 2.
+certificati, le autorizzazioni e i marchi di conformità rilasciati dagli organismi figuranti all’appendice 1, nonché le dichiarazioni di conformità del fabbricante che
+attestano la conformità ai requisiti dell’altro, rispettivamente degli altri Stati membri
+nei settori di cui all’articolo 3.
+2. Per evitare la duplicazione delle procedure qualora i requisiti svizzeri siano
+giudicati equivalenti alle esigenze dello SEE, la Svizzera e gli Stati AELS parti allo
+SEE accettano reciprocamente i rapporti, i certificati, le autorizzazioni rilasciati
+dagli organismi figuranti nell’appendice 1, nonché le dichiarazioni di conformità del
+fabbricante che attestano la conformità ai loro rispettivi requisiti nei settori di cui
+all’articolo 3. I rapporti, i certificati, le autorizzazioni e le dichiarazioni di conformità del fabbricante indicano in particolare la conformità con la legislazione vigente
+nello SEE. I marchi di conformità richiesti dalla legislazione di uno degli Stati
+membri devono essere apposti sui prodotti immessi sul mercato di tale Stato membro.
+3. Il Comitato di cui all’articolo 10 (di seguito «Comitato») definisce i casi in cui si
+applica il paragrafo 2.
 Art. 2
 
 Definizioni
 
-1. Ai fini del presente allegato:
-
-31
-
+1. Ai sensi del presente allegato:
 –
 
-per «Stati AELS parti allo SEE» si intendono gli Stati membri dell’Associazione europea di libero scambio che partecipano allo Spazio economico
+per «Stati AELS parti dello SEE» si intendono gli Stati membri dell’Associazione europea di libero scambio che partecipano allo Spazio economico
 europeo, ossia la Repubblica d’Islanda, il Principato del Liechtenstein e il
 Regno di Norvegia;
 
 –
 
-per «valutazione della conformità» si intende un esame sistematico volto a
-determinare in che misura un prodotto, un processo o un servizio soddisfa i
-requisiti specificati;
-
-Nuovo testo giusta il n. 2 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009,
-(RU 2010 4063). Aggiornato dal n. 1 della Dec. n. 1/2011 del Consiglio del 31 mar. 2011,
-in vigore per la Svizzera dal 31 mar. 2011 (RU 2011 2983).
+per «valutazione della conformità» si intende un esame sistematico della misura in cui un prodotto, un processo o un servizio soddisfano i requisiti specificati;
 
 77
 
@@ -5160,194 +5195,219 @@ Ordinamento tariffale AELS
 
 –
 
-per «organismo di valutazione della conformità» si intende un’entità di
-diritto pubblico o privato le cui attività consistono nell’esecuzione
-dell’intero processo di valutazione della conformità o di qualsiasi parte di
-esso;
+per «organismo di valutazione della conformità» si intende un’entità di diritto pubblico o privato le cui attività prevedono l’esecuzione della totalità o di
+una parte del processo di valutazione della conformità;
 
 –
 
-per «autorità designatrice» si intende un’autorità investita del potere giuridico di designare, sospendere, revocare la designazione o annullare la
-sospensione degli organismi di valutazione della conformità posti sotto la
-sua giurisdizione.
+per «autorità designatrice» si intende l’autorità investita del potere di designare o di revocare, di sospendere o di riconfermare gli organismi di valutazione della conformità posti sotto la sua giurisdizione.
 
-2. Per stabilire il significato dei termini generali relativi alla valutazione della conformità contenuti nella presente Convenzione si possono utilizzare le definizioni
-stabilite dall’Organizzazione internazionale per la normazione (ISO) e dalla Commissione elettrotecnica internazionale (CEI).
+2. Per stabilire il significato dei termini generali relativi alla valutazione della conformità ripresi nella presente Convenzione si possono utilizzare le definizioni stabilite dalla Guida ISO/CEI n. 2 (versione 1996) e dalla norma europea EN 45020
+(versione 1993) relative ai «Termini generali e loro definizioni riguardanti la normazione e le attività connesse».
 Art. 3
 
-Campo d’applicazione e oggetto
+Campo d’applicazione
 
-1. Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra
-la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in
-materia di valutazione della conformità32 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2009 del 21 dicembre 200933.
-2. Qualora l’oggetto dell’Accordo tra la Confederazione Svizzera e la Comunità
-europea sul reciproco riconoscimento in materia di valutazione della conformità
-dovesse essere emendato, le Parti alla presente Convenzione provvedono a emendare
-il presente allegato di conseguenza.
+1. Il presente allegato riguarda le procedure obbligatorie di valutazione della conformità derivanti dalle disposizioni legislative, regolamentari e amministrative di cui
+all’appendice 1.
+2. L’appendice 1 definisce i settori dei prodotti contemplati dal presente allegato.
+Detta appendice è suddivisa in capitoli settoriali, a loro volta generalmente suddivisi
+nel modo seguente:
+sezione I:
+disposizioni legislative, regolamentari e amministrative;
+sezione II:
+organismi di valutazione della conformità;
+sezione III:
+autorità designatrici;
+sezione IV:
+principi particolari per la designazione degli organismi di
+valutazione della conformità;
+sezione V:
+eventuali disposizioni aggiuntive.
+3. L’appendice 2 definisce i principi generali applicabili per la designazione degli
+organismi.
 Art. 4
-
-Legislazione
-
-1. Per la Svizzera, le disposizioni legislative, regolamentari e amministrative pertinenti coperte dal presente allegato sono contenute nell’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di
-valutazione della conformità.
-2. Per gli Stati AELS parti allo SEE, le disposizioni legislative, regolamentari e
-amministrative pertinenti coperte dal presente allegato sono contenute nell’Accordo
-sullo Spazio economico europeo.
-3. Se la Svizzera e la Comunità europea convengono che la loro rispettiva legislazione è equivalente, la legislazione svizzera viene pure ritenuta equivalente alla
-legislazione SEE34.
-Art. 535
 
 Origine
 
-Le disposizioni dell’allegato si applicano ai prodotti coperti dal presente allegato,
-indipendentemente dalla loro origine.
-32
-33
-34
-35
+1. Il presente allegato riguarda i prodotti originari degli Stati membri30, fatte salve le
+disposizioni particolari di cui all’appendice 1.
+2. Qualora detti prodotti siano contemplati anche dagli accordi di reciproco riconoscimento in materia di valutazione della conformità tra la Svizzera e la Comunità
+europea, il presente allegato riguarda anche i prodotti originari della Comunità
+europea.
+3. L’origine dei prodotti è determinata conformemente alle regole in materia di
+origine non preferenziale applicabili in ciascuno degli Stati membri o, se del caso,
+nella Comunità europea. In caso di norme discordanti, si applicano le norme dello
+Stato membro nel quale le merci saranno immesse sul mercato.
+30
 
 78
 
-RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
-RU 2010 4003; GU L 147 del 12.6.2010, pag. 11.
-A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
-Emendato mediante la dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi
-dell’allegato I.
+Il Principato del Liechtenstein è in unione doganale con la Svizzera e continuerà,
+in queste circostanze, a utilizzare l’origine svizzera.
 
 0.632.31
 
 AELS. Conv.
 
+4. La prova d’origine può essere fornita tramite la presentazione di un certificato
+d’origine. Detto certificato non è richiesto nel caso di importazioni di prodotti contemplati da un certificato di circolazione delle merci EUR 1 o da una dichiarazione
+su fattura rilasciati in conformità dell’allegato A della presente Convenzione, se tale
+documento indica quale Paese d’origine uno degli Stati membri o la Comunità
+europea.
+Art. 5
+
+Organismi di valutazione della conformità
+
+Gli Stati membri riconoscono che gli organismi di cui all’appendice 1 soddisfano
+alle condizioni per procedere alla valutazione della conformità.
 Art. 6
-
-Organismi di valutazione della conformità riconosciuti
-
-Gli organismi di valutazione della conformità che sono notificati o accettati sotto
-l’Accordo tra la Confederazione Svizzera e la Comunità europea sul reciproco
-riconoscimento in materia di valutazione della conformità o sotto l’Accordo sullo
-Spazio economico europeo, sono riconosciuti sotto il presente allegato. Le informazioni su tali organismi di valutazione della conformità devono essere rese accessibili
-sul sito Internet del segretariato dell’AELS36.
-Art. 7
 
 Autorità designatrici
 
-1. Gli Stati membri provvedono affinché le loro autorità designatrici abbiano le
-competenze e i poteri necessari per designare o revocare la designazione, sospendere
-o cancellare la sospensione degli organismi di valutazione della conformità riconosciuti, definiti nell’articolo 6.
-2. Nell’appendice 1 del presente allegato sono elencate le autorità designatrici per
-ogni settore di prodotti coperto.
-Art. 8
+1. Gli Stati membri provvedono affinché le loro autorità disegnatrici abbiano i
+poteri e le competenze necessari per procedere alla designazione, alla revoca, alla
+sospensione o alla riconferma degli organismi di cui all’appendice 1. Per la designazione degli organismi di valutazione della conformità, le autorità seguono i principi
+generali di designazione di cui all’appendice 2, fatte salve le disposizioni della
+sezione IV dell’appendice 1. Dette autorità seguono gli stessi principi per la revoca,
+la sospensione e la riconferma.
+2. L’inclusione e la cancellazione degli organismi di valutazione della conformità di
+cui all’appendice 1 sono decise su proposta di uno degli Stati membri conformemente alla procedura di cui all’articolo 11.
+3. Quando un’autorità designatrice sospende o riconferma un organismo di valutazione della conformità di cui all’appendice 1 e posto sotto la sua giurisdizione, lo
+Stato membro interessato ne informa immediatamente gli altri Stati membri e il
+presidente del Comitato. I rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati dall’organismo di valutazione della conformità nel periodo della
+sospensione devono essere riconosciuti dagli Stati membri.
+Art. 7
 
-Verifica degli organismi di valutazione della conformità
+Verifica delle procedure di designazione
 
-1. In circostanze eccezionali, ciascuno Stato membro ha il diritto di contestare la
-competenza tecnica degli organismi di valutazione della conformità definiti all’articolo 6. A tale scopo sottopone per scritto agli altri Stati membri una giustificazione
-oggettiva e ponderata.
-2. In caso di disaccordo tra gli Stati membri, confermato dal Comitato di cui
-all’articolo 10, gli Stati membri procedono congiuntamente a una verifica, conformemente ai requisiti previsti, della competenza tecnica dell’organismo di valutazione della conformità contestato, con la partecipazione delle autorità competenti
-interessate. I risultati di tale verifica sono discussi in seno al Comitato al fine di
-risolvere la questione il più presto possibile.
-3. Ciascuno Stato membro garantisce che gli organismi di valutazione della conformità soggetti alla sua giurisdizione siano disponibili per una verifica della loro
-competenza tecnica come previsto.
-4. Salvo decisione contraria del Comitato, l’organismo contestato è sospeso
-dall’autorità designatrice competente dalla data in cui si constata il disaccordo alla
-data in cui si il Comitato raggiunge un’intesa.
-Art. 9
-
-Attuazione dell’allegato
-
-1. Gli Stati membri cooperano al fine di garantire l’attuazione soddisfacente del
-presente allegato.
-2. Le autorità designatrici accertano con mezzi adeguati se gli organismi di verifica
-della conformità soggetti alla loro giurisdizione osservano i principi generali di
-designazione in conformità alle disposizioni applicabili di cui all’articolo 4.
-36
-
-http://www.efta.int/mra/recognised-cabs
+1. Gli Stati membri si scambiano le informazioni relative alle procedure utilizzate
+per accertarsi del rispetto dei principi generali di designazione di cui all’appendice 2,
+fatte salve le disposizioni della sezione IV dell’appendice 1, degli organismi di
+valutazione della conformità posti sotto la sua giurisdizione e figuranti nell’appendice 1.
+2. Gli Stati membri confrontano i loro metodi di verifica della conformità degli
+organismi ai principi generali di designazione di cui all’appendice 2, fatte salve le
+disposizioni della sezione IV dell’appendice 1. Per tali procedure di confronto si
+possono utilizzare i sistemi attualmente in uso negli Stati membri per
+l’accreditamento degli organismi di valutazione della conformità.
+3. La verifica è effettuata secondo la procedura che sarà stabilita dal Comitato.
 
 79
 
 0.632.31
+Art. 8
 
 Ordinamento tariffale AELS
 
-3. Le autorità designatrici chiedono agli organismi di valutazione della conformità
-riconosciuti di collaborare in modo adeguato al fine di garantire che le procedure di
-valutazione della conformità di cui all’articolo 4 siano applicate in modo uniforme e
-corretto.
+Verifica degli organismi di valutazione della conformità
+
+1. Ciascuno Stato membro ha diritto, in circostanze eccezionali, di contestare la
+competenza tecnica degli organismi di valutazione della conformità proposti dagli
+altri Stati membri o figuranti all’appendice 1 e soggetti alla giurisdizione degli altri
+Stati membri. Tale contestazione dev’essere oggetto di una giustificazione scritta
+obiettiva e corredata da argomentazione, indirizzata agli altri Stati membri e al
+presidente del Comitato.
+2. In caso di disaccordo tra gli Stati membri, confermato in seno al Comitato, gli
+Stati membri procedono congiuntamente a una verifica, conformemente ai requisiti
+previsti, della competenza tecnica dell’organismo di valutazione della conformità
+contestato, con la partecipazione delle autorità competenti interessate. I risultati di
+tale verifica sono discussi in seno al Comitato al fine di giungere a una soluzione il
+più rapidamente possibile.
+3. Ciascuno Stato membro assicura la disponibilità degli organismi di valutazione
+della conformità soggetti alla sua giurisdizione per la realizzazione delle verifiche
+della loro competenza tecnica conformemente ai requisiti previsti.
+4. Salvo decisione contraria del Comitato, l’organismo contestato è sospeso dall’autorità designatrice competente dalla data in cui si constata il disaccordo alla data in
+cui si raggiunge un accordo in seno al Comitato.
+Art. 9
+
+Attuazione dell’allegato
+
+1. Gli Stati membri si prestano reciproca collaborazione al fine di assicurare la
+corretta applicazione delle disposizioni legislative, regolamentari e amministrative di
+cui all’appendice 1.
+2. Le autorità designatrici si assicurano nei modi adeguati del rispetto dei principi
+generali di designazione di cui all’appendice 2, fatte salve le disposizioni della
+sezione IV dell’appendice 1, da parte degli organismi di valutazione della conformità soggetti alla loro giurisdizione di cui all’appendice 1.
+3. Gli organismi di valutazione della conformità di cui all’appendice 1 partecipano
+nel modo adeguato alle attività di coordinamento e di confronto svolte dagli Stati
+membri per i settori contemplati dall’appendice 1, al fine di consentire un’applicazione uniforme delle procedure di valutazione della conformità previste dalle
+legislazioni oggetto del presente allegato.
 Art. 10
 
 Comitato
 
-1. Al fine di garantire la gestione del presente allegato e di vigilare sul suo corretto
-funzionamento, il Comitato nominato sulla base dell’articolo 43 paragrafo 3 della
-Convenzione formula raccomandazioni e prende decisioni nei casi previsti dal
-presente allegato. Esso può farsi assistere da periti, consulenti o gruppi di lavoro
-settoriali. Il Comitato agisce di comune accordo.
-2. Il Comitato statuisce il proprio regolamento interno che comprende, tra l’altro,
-disposizioni relative alla convocazione di riunioni, alla designazione del presidente e
-alla durata del suo mandato.
-3. Il Comitato si riunisce quando necessario. Ciascuno Stato membro può chiedere
-la convocazione di una riunione.
-4. Il Comitato può decidere di emendare il paragrafo 1 dell’articolo 3 del presente
-allegato e la relativa appendice.
-5. Il presidente del Comitato comunica senza indugio al Consiglio tutte le decisioni
-del Comitato.
-Art. 11
-
-Scambio di informazioni
-
-1. Gli Stati membri si scambiano informazioni rilevanti concernenti l’attuazione e
-l’applicazione del presente allegato.
-2. Ciascuno Stato membro informa gli altri Stati membri delle modifiche che
-intende apportare alle disposizioni legislative, regolamentari e amministrative relative all’oggetto del presente allegato e comunica loro per scritto le nuove disposizioni al più tardi 60 giorni prima della loro entrata in vigore.
-3. Nei casi in cui la legislazione di uno Stato membro prevede che una determinata
-informazione debba essere fornita all’autorità competente da una persona stabilita
-nel suo territorio, per ottenere tale informazione detta autorità competente può anche
-rivolgersi alle autorità competenti degli altri Stati membri oppure contattare direttamente il fabbricante o, se opportuno, il suo agente stabilito sul territorio degli altri
-Stati membri.
-4. Ciascuno Stato membro informa senza indugio gli altri Stati membri delle misure
-di salvaguardia adottate sul suo territorio.
-Art. 12
-
-Composizione delle controversie
-
-Ciascuno Stato membro può sottoporre qualsiasi controversia risultante dall’interpretazione o dall’applicazione del presente allegato al Comitato di cui all’articolo 10. Al Comitato, che si sforza di comporre la controversia, devono essere
-fornite tutte le informazioni utili per consentire un esame approfondito della situa80
+1. Al fine di assicurare la gestione del presente allegato e di vigilare sul suo corretto
+funzionamento, il Comitato istituito sulla base dell’articolo 43 paragrafo 3 della
+Convenzione formula raccomandazioni e adotta decisioni nei casi previsti dal presente allegato. Esso può farsi assistere da periti, consulenti o gruppi di lavoro settoriali. Il Comitato si pronuncia di comune accordo.
+2. Il Comitato stabilisce il proprio regolamento interno che comprende, tra le altre
+disposizioni, le modalità di convocazione delle riunioni, di designazione del presidente e di definizione del suo mandato.
+80
 
 0.632.31
 
 AELS. Conv.
 
-zione al fine di trovare una soluzione accettabile. A tale scopo, il Comitato prende in
-considerazione tutti i metodi possibili per garantire il funzionamento corretto del
+3. Il Comitato si riunisce ogniqualvolta necessario e almeno una volta l’anno. Ciascuno Stato membro può chiedere la convocazione di una riunione.
+4. Il Comitato si pronuncia su tutte le questioni relative al presente allegato. Esso è
+responsabile in particolare:
+a)
+
+dell’inclusione degli organismi di valutazione della conformità nell’appendice 1;
+
+b)
+
+della cancellazione degli organismi di valutazione della conformità nell’appendice 1;
+
+c)
+
+della definizione della procedura per l’esecuzione delle verifiche di cui
+all’articolo 7;
+
+d)
+
+della definizione della procedura per l’esecuzione delle verifiche di cui
+all’articolo 8;
+
+e)
+
+dell’esame delle disposizioni legislative, regolamentari e amministrative notificate da uno degli Stati membri conformemente all’articolo 12, al fine di
+valutarne le conseguenze per l’allegato e di modificare le corrispondenti sezioni dell’appendice 1.
+
+5. Su proposta di uno Stato membro, il Comitato può modificare le appendici del
 presente allegato.
-Art. 13
+6. Il presidente del Comitato comunica senza indugio al Consiglio tutte le decisioni
+prese dal Comitato.
+Art. 11
 
-Accordi con Stati terzi
+Inclusione degli organismi di valutazione della conformità
+nell’appendice 1 e loro cancellazione
 
-Gli Stati membri convengono che gli accordi di reciproco riconoscimento conclusi
-da qualsiasi Stato membro con uno Stato terzo non comportano in alcun caso obblighi per gli altri Stati membri in termini di accettazione di dichiarazioni di conformità
-dei fabbricanti come pure di rapporti, certificati, autorizzazioni e marchi rilasciati da
-organismi di valutazione della conformità dello Stato terzo in questione, salvo esplicito accordo tra gli Stati membri.
-Art. 14
+Il Comitato decide in merito all’inclusione di un organismo di valutazione della
+conformità nell’appendice 1 e alla sua cancellazione conformemente alla procedura
+seguente:
+a)
 
-Sospensione
+uno Stato membro che desidera che un organismo di valutazione della conformità sia incluso nell’appendice 1 o ne venga cancellato notifica una proposta di decisione in tal senso al presidente del Comitato e agli altri Stati
+membri, accludendo le informazioni adeguate;
 
-Uno Stato membro che constata che un altro Stato membro non si conforma alle
-condizioni del presente allegato o è oggetto di una sospensione d’applicazione di
-disposizioni parallele nell’ambito di un accordo con la Comunità europea può,
-consultato il Comitato, sospendere parzialmente o totalmente l’applicazione del
-presente allegato.
-Art. 15
+b)
 
-Diritti acquisiti
+se gli altri Stati membri accettano la proposta o non sollevano obiezioni entro il termine di 60 giorni a decorrere dalla notifica della proposta, la decisione proposta è adottata dal Comitato;
 
-Gli Stati membri continuano a riconoscere i rapporti, i certificati, le autorizzazioni, i
-marchi di conformità e le dichiarazioni di conformità dei fabbricanti rilasciati conformemente al presente allegato, a condizione che:
-(a) la richiesta di valutazione della conformità sia stata formulata prima della
-notifica di sospensione del presente allegato o di denuncia della Convenzione; e
-(b) i rapporti, i certificati, le autorizzazioni, i marchi di conformità e le dichiarazioni di conformità dei fabbricanti siano stati rilasciati prima che la sospensione o la denuncia abbia avuto effetto.
+c)
+
+se un altro Stato membro solleva obiezioni entro il termine di 60 giorni a decorrere dalla notifica della proposta, si applica la procedura di cui all’articolo
+8 paragrafo 2;
+
+d)
+
+il presidente del Comitato notifica senza indugio agli Stati membri tutte le
+decisioni del Comitato. Tali decisioni entrano in vigore alla data stabilita
+dalla decisione;
+
+e)
+
+se il Comitato decide di includere un organismo di valutazione della conformità nell’appendice 1, gli Stati membri riconoscono i rapporti, i certifica-
 
 81
 
@@ -5355,124 +5415,73 @@ notifica di sospensione del presente allegato o di denuncia della Convenzione; e
 
 Ordinamento tariffale AELS
 
-Appendice 1
+ti, le autorizzazioni e i marchi di conformità rilasciati da tale organismo a
+decorrere dalla data di entrata in vigore della suddetta decisione. Se il Comitato decide di cancellare un organismo dall’appendice 1, gli Stati membri riconoscono i rapporti, i certificati, le autorizzazioni e i marchi di conformità
+rilasciati da tale organismo fino alla data di entrata in vigore della suddetta
+decisione.
+Art. 12
 
-Autorità designatrici37
-La presente appendice elenca le autorità designatrici degli Stati membri per i
-seguenti settori di prodotti:
-1.
+Scambio di informazioni
 
-Macchine
+1. Gli Stati membri si scambiano ogni informazione utile relativa all’attuazione e
+all’applicazione delle disposizioni legislative, regolamentari e amministrative di cui
+all’appendice 1.
+2. Ciascuno Stato membro informa gli altri Stati membri delle modifiche che intende apportare alle disposizioni legislative, regolamentari e amministrative relative
+all’oggetto dell’allegato e comunica loro, al più tardi 60 giorni prima della loro
+entrata in vigore, le nuove disposizioni.
+3. Nei casi in cui la legislazione di uno Stato membro prevede che una determinata
+informazione debba essere tenuta a disposizione dell’autorità competente da una
+persona stabilita sul suo territorio, detta autorità competente può rivolgersi anche
+all’autorità competente degli altri Stati membri o direttamente al fabbricante oppure,
+se del caso, al suo mandatario stabilito sul territorio degli altri Stati membri per
+ottenere tale informazione.
+4. Ciascuno Stato membro informa immediatamente gli altri Stati membri delle
+misure di salvaguardia adottate sul suo territorio.
+Art. 13
 
-2.
+Composizione delle controversie
 
-Dispositivi di protezione individuale
+Ciascuno Stato membro può sottoporre una divergenza relativa all’interpretazione o
+all’applicazione del presente allegato al Comitato di cui all’articolo 10, che si sforza
+di comporre la controversia. Al Comitato vengono fornite tutte le informazioni utili
+per consentire un esame approfondito della situazione al fine di trovare una soluzione accettabile. A tale fine, il Comitato prende in esame tutte le possibilità che permettono di mantenere il corretto funzionamento del presente allegato.
+Art. 14
 
-3.
+Accordi con Stati terzi
 
-Giocattoli
-
-4.
-
-Dispositivi medici
-
-5.
-
-Apparecchi a gas e caldaie
-
-6.
-
-Apparecchi a pressione
-
-7.
-
-Apparecchiature terminali di telecomunicazione
-
-8.
-
-Apparecchi e sistemi di protezione destinati all’uso in atmosfere potenzialmente esplosive
-
-9.
-
-Materiale elettrico e compatibilità elettromagnetica
-
-10. Macchine e materiali per cantieri
-11. Strumenti di misura e imballaggi preconfezionati
-12. Veicoli a motore
-13. Trattori agricoli e forestali
-14. Buona pratica di laboratorio
-15. Ispezione della buona pratica di fabbricazione e certificazione delle partite
-dei medicinali
-16. Prodotti per costruzioni
-17. Ascensori
-
-37
+Gli Stati membri concordano che gli accordi di reciproco riconoscimento conclusi da
+ciascuno Stato membro con uno Stato terzo non possono comportare, in alcun caso,
+obblighi per gli altri Stati membri relativi all’accettazione di dichiarazioni di conformità, rapporti, certificati, autorizzazioni e marchi rilasciati da organismi di valutazione della conformità dello Stato terzo in questione, salvo esplicito accordo con
+gli Stati membri. Il Comitato può modificare l’articolo 4 del presente allegato al fine
+di tenere conto di tali accordi con gli Stati terzi.
 
 82
-
-Il Governo del Liechtenstein è autorizzato a designare a una data ulteriore organi nazionali appropriati dell’amministrazione quali organismi di valutazione della conformità.
 
 0.632.31
 
 AELS. Conv.
 
-1. Macchine
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Art. 15
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Labour and Social Inclusion
+Sospensione
 
-Svizzera:
+Lo Stato membro il quale constati che un altro Stato membro non rispetta le condizioni del presente allegato o è oggetto di una sospensione d’applicazione di disposizioni parallele di un accordo con la Comunità europea può, consultato il Comitato,
+sospendere parzialmente o totalmente l’applicazione dell’appendice 1.
+Art. 16
 
-Segreteria di Stato dell’economia (SECO)
+Diritti acquisiti
 
-2. Dispositivi di protezione individuale
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Gli Stati membri continuano a riconoscere i rapporti, i certificati, le autorizzazioni, i
+marchi di conformità e le dichiarazioni di conformità del fabbricante rilasciati conformemente al presente allegato, a condizione che:
+a)
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Justice and the Police;
-Per i dispositivi di protezione individuale marittimi:
-Ministry of Trade and Industry
+la richiesta di avvio delle attività di valutazione della conformità sia stata
+formulata prima della notifica di sospensione del presente allegato o di denuncia della Convenzione; e
 
-Svizzera:
+b)
 
-Segreteria di Stato dell’economia (SECO)
-
-3. Giocattoli
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
-
-Ministry of Business Affairs
-Governo del Liechtenstein
-Ministry of Children and Equality
-
-Svizzera:
-
-Ufficio federale della sanità pubblica (UFSP)
-
-4. Dispositivi medici
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
-
-Ministry of Health and Social Security
-Governo del Liechtenstein
-Ministry of Health and Care Services
-
-Svizzera:
-
-Swissmedic, Istituto svizzero per gli agenti terapeutici
+i rapporti, i certificati, le autorizzazioni, i marchi di conformità e le dichiarazioni di conformità del fabbricante siano stati rilasciati prima dell’entrata in
+vigore della sospensione o della denuncia.
 
 83
 
@@ -5480,122 +5489,142 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 
 Ordinamento tariffale AELS
 
-5. Apparecchi a gas e caldaie
-Disposizioni di cui all’articolo 1 paragrafo 1 (caldaie ad acqua calda)
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Allegato I – Appendice 1
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Local Government and Regional Development
+Settori di prodotti
+La presente appendice comprende i seguenti capitoli settoriali:
+Capitolo 1
 
-Svizzera:
+Macchine
 
-Ufficio federale dell’ambiente (UFAM)
+Capitolo 2
 
-Disposizioni di cui all’articolo 1 paragrafo 2 (apparecchi a combustibili gassosi)
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Dispositivi di protezione individuale
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Justice and the Police
+Capitolo 3
 
-Svizzera:
+Giocattoli
 
-Segreteria di Stato dell’economia (SECO)
+Capitolo 4
 
-6. Apparecchi a pressione
-Disposizioni di cui all’articolo 1 paragrafo 1
-(apparecchi a pressione trasportabili)
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Dispositivi medici
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Justice and the Police
+Capitolo 5
 
-Svizzera:
+Apparecchi a gas e caldaie
 
-Ufficio federale delle strade (USTRA) e
-Ufficio federale dei trasporti (UFT)
+Capitolo 6
 
+Apparecchi a pressione
+
+Capitolo 7
+
+Apparecchiature terminali di telecomunicazione
+
+Capitolo 8
+
+Apparecchi e sistemi di protezione destinati a essere utilizzati in
+atmosfera potenzialmente esplosiva
+
+Capitolo 9
+
+Materiale elettrico e compatibilità elettromagnetica
+
+Capitolo 10
+
+Macchine e materiali per cantieri
+
+Capitolo 11
+
+Strumenti di misura e imballaggi preconfezionati
+
+Capitolo 12
+
+Veicoli a motore
+
+Capitolo 13
+
+Trattori agricoli o forestali
+
+Capitolo 14
+
+Buona pratica di laboratorio
+
+Capitolo 15
+
+Ispezioni della buona pratica di fabbricazione e certificazione delle
+partite dei medicinali
+
+Capitolo 1
+Macchine
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
 Disposizioni di cui all’articolo 1 paragrafo 2
-(apparecchi a pressione e semplici contenitori a pressione)
 Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
 
-Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Justice and the Police
-
-Svizzera:
-
-Segreteria di Stato dell’economia (SECO)
+31
 
 84
+
+Direttiva 98/37/CE del Parlamento europeo e del
+Consiglio, del 22 giugno 1998, concernente il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle macchine (GU L 207 del 23.7.1998, pag.
+1)31
+
+Il testo originale inglese dell’All. I contiene inoltre i riferimenti all’Acc. SEE degli atti
+comunitari menzionati nella sezione I dei diversi capitoli settoriali.
 
 0.632.31
 
 AELS. Conv.
 
-7. Apparecchiature radio e apparecchiature terminali
-di telecomunicazione
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Svizzera
 
-Ministry of Communications
-Governo del Liechtenstein
-Ministry of Transport and Communications
+Legge federale del 19 marzo 1976 sulla sicurezza
+delle installazioni e degli apparecchi tecnici
+(RU 1977 2370), modificata da ultimo il
+18 giugno 1993 (RU 1995 2766)
+Ordinanza del 12 giugno 1995 sulla sicurezza delle
+installazioni e degli apparecchi tecnici
+(RU 1995 2770), modificata da ultimo il
+17 giugno 1996 (RU 1996 1867)
+Ordinanza del 12 giugno 1995 sulle procedure di
+valutazione della conformità delle installazioni e
+degli apparecchi tecnici (RU 1995 2783)
 
-Svizzera:
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
 
-Ufficio federale della comunicazione (UFCOM)
-
-8. Apparecchi e sistemi di protezione destinati a essere utilizzati
-in atmosfera potenzialmente esplosiva
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
 
 Ministry of Social Affairs
-Governo del Liechtenstein
-Ministry of Justice and the Police
+Il Governo del Liechtenstein32
+Ministry of Labour and Government Administration
 
 Svizzera:
 
-Ufficio federale dell’energia (UFE)
+Ufficio federale dello sviluppo economico e del lavoro
 
-9. Materiale elettrico e compatibilità elettromagnetica
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato VII della direttiva 98/37/CE.
 
-Svizzera:
+32
 
-Ministry of Business Affairs
-Ministry of Transport and Communication
-Governo del Liechtenstein
-Ministry of Justice and the Police
-Ministry of Transport and Communications (per aspetti di
-compatibilità elettromagnetica relativi alle apparecchiature
-radio e alle apparecchiature terminali di telecomunicazione)
-Ufficio federale dell’energia (UFE)
-Ufficio federale della comunicazione (UFCOM) (per aspetti
-di compatibilità elettromagnetica relativi alle apparecchiature
-radio e alle apparecchiature terminali di telecomunicazione)
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per la
+designazione degli organismi di valutazione della conformità.
 
 85
 
@@ -5603,62 +5632,45 @@ radio e alle apparecchiature terminali di telecomunicazione)
 
 Ordinamento tariffale AELS
 
-10. Macchine e materiali per cantieri
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Sezione V
+Disposizioni aggiuntive
+1. Macchine d’occasione
+Le disposizioni legislative, regolamentari e amministrative di cui alla sezione I non
+si applicano alle macchine d’occasione.
+Il principio dell’articolo 1 paragrafo 2 del presente allegato è tuttavia applicabile alle
+macchine immesse legalmente sul mercato e/o messe in servizio in uno degli Stati
+membri ed esportate come macchine d’occasione sul mercato di un altro Stato membro.
+Le altre disposizioni relative alle macchine d’occasione, come quelle relative alla
+sicurezza sul luogo di lavoro, in vigore nello Stato importatore restano applicabili.
 
-Ministry of Industry
-Governo del Liechtenstein
-Ministry of Local Government and Regional Development
-
-Svizzera:
-
-Ufficio federale dell’ambiente (UFAM)
-
-11. Strumenti di misura e imballaggi preconfezionati
-Disposizioni di cui all’articolo 1 paragrafo 1
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
-
-Ministry of Commerce
-Governo del Liechtenstein
-Ministry of Trade and Industry
-
-Svizzera:
-
-Ufficio federale di metrologia (METAS)
-
+Capitolo 2
+Dispositivi di protezione individuale
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
 Disposizioni di cui all’articolo 1 paragrafo 2
 Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
 
-Ministry of Business Affairs
-Governo del Liechtenstein
-Ministry of Trade and Industry
+Direttiva del Consiglio del 21 dicembre 1989
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di protezione
+individuale (89/686/CEE), modificata da ultimo dalla
+direttiva 96/58/CE del Parlamento europeo e del
+Consiglio del 3 settembre 1996 (GU L 236 del
+18.9.1996, pag. 44)
 
-Svizzera:
+Svizzera
 
-Ufficio federale di metrologia (METAS)
-
-12. Veicoli a motore
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
-
-Ministry of Communications
-Governo del Liechtenstein
-Ministry of Transport and Communications
-
-Svizzera:
-
-Ufficio federale delle strade (USTRA)
+Legge federale del 19 marzo 1976 sulla sicurezza
+delle installazioni e degli apparecchi tecnici
+(RU 1977 2370), modificata da ultimo il
+18 giugno 1993 (RU 1995 2766)
+Ordinanza del 12 giugno 1995 sulla sicurezza delle
+installazioni e degli apparecchi tecnici
+(RU 1995 2770), modificata da ultimo il
+17 giugno 1996 (RU 1996 1867)
+Ordinanza del 12 giugno 1995 sulle procedure di
+valutazione della conformità delle installazioni e
+degli apparecchi tecnici (RU 1995 2783)
 
 86
 
@@ -5666,60 +5678,53 @@ Ufficio federale delle strade (USTRA)
 
 AELS. Conv.
 
-13. Trattori agricoli e forestali
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
 
-Ministry of Communications
-Governo del Liechtenstein
-Ministry of Transport and Communications
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
 
-Svizzera:
-
-Ufficio federale delle strade (USTRA)
-
-14. Buona pratica di laboratorio (good laboratory practice)
-Ai fini del presente capitolo settoriale, per «autorità designatrici» si intendono le
-autorità di controllo ufficiali GLP degli Stati membri.
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
-
-Ministry of Business Affairs
-Governo del Liechtenstein
-Norwegian Accreditation
+Ministry of Social Affairs
+Il Governo del Liechtenstein33
+Ministry of Labour and Government Administration
+Per i dispositivi di protezione personale marittimi:
+Ministry of Trade and Industry
 
 Svizzera:
 
-Per studi ambientali su tutti i prodotti:
-Ufficio federale dell’ambiente (UFAM)
-Per studi sanitari su prodotti farmaceutici:
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-Per studi sanitari su tutti i prodotti, tranne i prodotti farmaceutici: Ufficio federale della sanità pubblica (UFSP)
+Ufficio federale dello sviluppo economico e del lavoro
 
-15. Ispezioni della buona pratica di fabbricazione e certificazione
-delle partite dei medicinali
-Ai fini del presente capitolo, per «organismi di valutazione della conformità» si
-intendono i servizi ufficiali di ispezione GMP di ciascuno Stato membro.
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato V della direttiva 89/686/CEE.
+
+Capitolo 3
+Giocattoli
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 1
 Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
 
-Icelandic Medicines Control Agency
-Ufficio della sanità
-Norwegian Medicines Agency
+33
 
-Svizzera:
+Direttiva del Consiglio del 3 maggio 1988 relativa al
+ravvicinamento delle legislazioni degli Stati membri
+concernenti la sicurezza dei giocattoli (88/378/CEE)
+(GU L 187 del 16.7.1988, pag. 1) emendata
+successivamente e integrata nell’Accordo SEE
 
-Swissmedic, Istituto svizzero per gli agenti terapeutici
-(per tutti i prodotti per uso umano e veterinario, eccetto i
-prodotti immunologici per uso veterinario)
-Istituto di virologia e d’immunoprofilassi (per i prodotti
-immunobiologici per uso veterinario)
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per la
+designazione degli organismi di valutazione della conformità.
 
 87
 
@@ -5727,35 +5732,3317 @@ immunobiologici per uso veterinario)
 
 Ordinamento tariffale AELS
 
-16. Prodotti per costruzioni
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Svizzera
 
-Ministry of Business Affairs
-Governo del Liechtenstein
-National Office of Building Technology and Administration
+Legge federale del 9 ottobre 199234 sulle derrate
+alimentari e gli oggetti d’uso e successive modifiche
+Ordinanza del 1° marzo 199535 sugli oggetti d’uso
+e successive modifiche
+Ordinanza del 26 maggio 199536 concernente la
+sicurezza dei giocattoli e successive modifiche
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrice
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Il Governo del Liechtenstein37
+Ministry of Children and Family Affairs
 
 Svizzera:
 
-Ufficio federale delle costruzioni e della logistica (UFCL)
+Ufficio federale della sanità pubblica
 
-17. Ascensori
-Stati AELS parti allo SEE
-Islanda:
-Liechtenstein:
-Norvegia:
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi dell’appendice 2, nonché a quelli dell’allegato
+III della direttiva 88/378/CEE.
 
-Ministry of Welfare
-Amt für Handel und Transport
-National Office of Building Technology and Administration
+34
+35
 
-Svizzera:
-
-Segreteria di Stato dell’economia (SECO)
+36
+37
 
 88
+
+RS 817.0
+[RU 1995 1491, 1996 1211, 1997 292 1145 1198 art. 24, 1998 108, 1999 303 I 8 1848
+2748 all. 5 n. 2, 2002 573, 2003 4793 I 4 4915, 2004 457 3035 3065 3553, 2005 1057
+1063 2695 II 15. RU 2005 5451 all. 2 I 5]. Vedi ora l’O del 23 nov. 2005 sulle derrate
+alimentari e gli oggetti d’uso (RS 817.02)
+[RU 1995 3427. RU 2002 1082 art. 9]. Vedi ora l'O del 27 mar. 2002 (RS 817.044.1).
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+0.632.31
+
+AELS. Conv.
+
+Sezione V
+Disposizioni particolari
+1. Informazione sull’attestazione e sul dossier tecnico
+Conformemente all’articolo 10 paragrafo 4 della direttiva 88/378/CEE, le autorità di
+cui alla sezione III possono ottenere, su domanda, una copia dell’attestazione e, su
+domanda motivata, copia del dossier tecnico e dei verbali degli esami e dei collaudi
+effettuati.
+2. Informazione sui motivi di rifiuto d’attestazione
+Conformemente all’articolo 10 paragrafo 5 della direttiva 88/378/CEE, quando gli
+organismi svizzeri rifiutano di rilasciare un’attestazione CE di tipo ne informano
+l’Ufficio federale della sanità pubblica. L’Ufficio federale della sanità pubblica
+comunica queste informazioni agli Stati AELS parti allo SEE.
+
+Capitolo 4
+Dispositivi medici
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 20 giugno 1990 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai dispositivi medici impiantabili attivi
+(90/385/CEE), modificata da ultimo dalla direttiva
+93/68/CEE del Consiglio del 22 luglio 1993
+(GU L 220 del 30.8.1993, pag. 1)
+Direttiva del Consiglio del 14 giugno 1993
+concernente i dispositivi medici (93/42/CEE),
+modificata da ultimo dalla direttiva 98/79/CE del
+Parlamento europeo e del Consiglio del
+27 ottobre 1998 (GU L 331 del 7.12.1998, pag. 1)
+
+Svizzera
+
+Legge federale del 19 marzo 1976 sulla sicurezza
+delle installazioni e degli apparecchi tecnici
+(RU 1977 2370), modificata da ultimo il
+18 giugno 1993 (RU 1995 2766)
+Legge federale del 24 giugno 1902 concernente gli
+impianti elettrici a corrente forte e a corrente debole
+(RU 19 257 e CS 4 777), modificata da ultimo il
+3 febbraio 1993 (RU 1993 901)
+Legge federale del 9 giugno 1977 sulla metrologia
+(RU 1977 2394), modificata da ultimo il
+18 giugno 1993 (RU 1993 3149)
+Legge federale del 22 marzo 1991 sulla radioprotezione (RU 1994 1933)
+89
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Ordinanza del 24 gennaio 1996 sui dispositivi
+medici (RU 1996 987), modificata da ultimo il
+20 maggio 1998 (RU 1998 1496)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Ministry of Health and Social Security
+Liechtenstein
+Il Governo del Liechtenstein38
+Norvegia
+Ministry of Health and Social Affairs
+Svizzera:
+
+Ufficio federale della sanità pubblica
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2 del presente allegato,
+nonché a quelli dell’allegato XI della direttiva 93/42/CEE, per gli organismi designati nel contesto di tale direttiva, e dell’allegato VIII della direttiva 90/385/CEE,
+per gli organismi designati nel contesto di tale direttiva.
+
+Sezione V
+Disposizioni aggiuntive
+1. Registrazione della persona responsabile dell’immissione sul mercato
+Ciascun produttore che immette sul mercato di uno degli Stati membri i dispositivi
+medici di cui all’articolo 14 della direttiva 93/42/CEE notifica alle autorità competenti dello Stato membro in cui ha la sua sede sociale le informazioni stabilite in tale
+articolo. Gli Stati membri riconoscono reciprocamente tale registrazione. Il produttore non è tenuto a designare una persona responsabile dell’immissione sul mercato
+stabilita sul territorio degli altri Stati membri.
+38
+
+90
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+0.632.31
+
+AELS. Conv.
+
+2. Etichettatura dei dispositivi medici
+Per l’etichettatura dei dispositivi medici specificati nell’allegato 1, punto 13.3,
+lettera a) della direttiva 93/42/CEE, i produttori degli Stati membri indicano il loro
+nome o la loro ragione sociale e il loro indirizzo. Per l’etichettatura, il condizionamento esterno e le modalità d’impiego, non sono tenuti a indicare il nome e
+l’indirizzo della persona responsabile dell’immissione sul mercato, del mandatario o
+dell’importatore stabilito sul territorio degli altri Stati membri.
+3. Scambio di informazioni
+Conformemente all’articolo 9 dell’allegato, gli Stati membri si scambiano in particolare le informazioni di cui all’articolo 8 della direttiva 90/385/CEE e all’articolo 10
+della direttiva 93/42/CEE.
+
+Capitolo 5
+Apparecchi a gas e caldaie
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 21 maggio 1992
+concernente i requisiti per le nuove caldaie ad acqua
+calda alimentate con combustibili liquidi o gassosi
+(92/42/CEE) (GU L 167 del 22.6.1992, pag. 17)
+modificata successivamente e integrata nell’Accordo
+SEE
+
+Svizzera
+
+Ordinanza del 16 dicembre 198539 contro
+l’inquinamento atmosferico (allegati 3 e 4) e
+successive modifiche
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 29 giugno 1990
+concernente il ravvicinamento delle legislazioni degli
+Stati membri in materia di apparecchi a gas
+(90/396/CEE) modificata da ultimo dalla direttiva
+93/68/CEE del Consiglio del 22 luglio 1993
+(GU L 220 del 30.8.1993, pag. 1)
+
+Svizzera
+
+Legge federale del 19 marzo 1976 sulla sicurezza
+delle installazioni e degli apparecchi tecnici
+(RU 1977 2370), modificata da ultimo il
+18 giugno 1993 (RU 1995 2766)
+
+39
+
+RS 814.318.142.1
+
+91
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Ordinanza del 12 giugno 1995 sulla sicurezza delle
+installazioni e degli apparecchi tecnici
+(RU 1995 2770), modificata da ultimo il
+17 giugno 1996 (RU 1996 1867)
+Ordinanza del 12 giugno 1995 sulle procedure di
+valutazione della conformità delle installazioni e
+degli apparecchi tecnici (RU 1995 2783)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Social Affairs
+Il Governo del Liechtenstein40
+Per le caldaie ad acqua calda:
+Ministry of Local Government and Regional Development
+Per gli apparecchi a gas/combustibili gassosi:
+Ministry of Labour and Government Administration
+
+Svizzera:
+
+Ufficio federale dell’ambiente, delle foreste e del paesaggio
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+40
+
+41
+
+92
+
+Ministry of Social Affairs
+Il Governo del Liechtenstein41
+Per le caldaie ad acqua calda:
+Ministry of Local Government and Regional Development
+Per gli apparecchi a gas/combustibili gassosi:
+Ministry of Labour and Government Administration
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+0.632.31
+
+AELS. Conv.
+
+Svizzera:
+
+Ufficio federale dello sviluppo economico e del lavoro
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato V della direttiva 92/42/CEE per gli organismi designati nel contesto di
+tale direttiva, e dell’allegato V della direttiva 90/396/CEE, per gli organismi designati nel contesto di tale direttiva.
+
+Capitolo 6
+Apparecchi a pressione
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati Membri
+in materia di bombole per gas in acciaio senza
+saldatura in un sol pezzo (84/525/CEE) (GU L 300
+del 19.11.1984, pag. 1), modificata successivamente
+e integrata nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+in materia di bombole per gas in alluminio non
+legato e in lega di alluminio non saldate
+(84/526/CEE) (GU L 300 del 19.11.1984, pag. 20),
+modificata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+in materia di bombole per gas saldate in acciaio non
+legato (84/527/CEE) (GU L 300 del 19.11.1984,
+pag. 48), modificata successivamente e integrata
+nell’Accordo SEE
+Direttiva del Consiglio del 25 giugno 1987 relativa al
+ravvicinamento delle legislazioni degli Stati membri
+in materia di recipienti semplici a pressione
+(87/404/CEE) (GU L 220 dell’8.8.1987, pag. 48),
+modificata successivamente e integrata nell’Accordo
+SEE
+
+93
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva 97/23/CE del Parlamento Europeo e del
+Consiglio del 29 maggio 1997 per il ravvicinamento
+delle legislazioni degli Stati membri in materia di
+attrezzature a pressione (GU L 181 del 9.7.1997,
+pag. 1), modificata successivamente e integrata
+nell’Accordo SEE
+Svizzera
+
+Nessun atto legislativo in relazione alle direttive
+84/525/CEE, 84/526/CEE e 84/527/CEE
+In relazione alla direttiva 87/404/CEE:
+Legge federale del 20 marzo 198142
+sull’assicurazione contro gli infortuni e successive
+modifiche
+Ordinanza del 19 marzo 193843 concernente
+l’impianto e l’esercizio di recipienti a pressione e
+successive modifiche
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Social Affairs
+Il Governo del Liechtenstein44
+Ministry of Labour and Government Administration
+
+Svizzera:
+
+Ufficio federale dello sviluppo economico e del lavoro
+
+42
+43
+44
+
+94
+
+RS 832.20
+[CS 8 388; RU 2006 2437 art. 8 n. 2. RU 2007 2943 art. 17 cpv. 1 n. 2]. Vedi ora l'O del
+15 giu. 2007 sull'utilizzo di attrezzature a pressione (RS 832 312.12).
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+0.632.31
+
+AELS. Conv.
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato III della direttiva 87/404/CEE.
+
+Sezione V
+Disposizioni aggiuntive
+Riconoscimento dei certificati da parte della Svizzera
+Quando le disposizioni legislative svizzere specificate nella sezione I prescrivono
+una procedura di valutazione della conformità, la Svizzera riconosce i certificati
+rilasciati da un organismo designato dagli Stati AELS parti allo SEE figurante alla
+sezione II che attestano la conformità del prodotto alla norma EN 286.
+
+Capitolo 7
+Apparecchiature terminali di telecomunicazione
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva 98/13/CE del Parlamento europeo e del
+Consiglio del 12 febbraio 1998, relativa alle
+apparecchiature terminali di telecomunicazione e alle
+apparecchiature di stazioni terrestri di comunicazione
+via satellite, incluso il reciproco riconoscimento della
+loro conformità (GU L 74 del 12.3.1998, pag. 1)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa alle
+apparecchiature terminali per il collegamento alle reti
+pubbliche di trasmissione dati a commutazione di
+circuito e ai circuiti affittati ONP che utilizzano
+l’interfaccia secondo la raccomandazione X.21 del
+CCITT (97/544/CE) (GU L 223 del 13.8.1997,
+pag. 18)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle apparecchiature DTE
+(apparecchiature di teleoperazioni) per il
+collegamento a reti di dati pubbliche a commutazione
+di pacchetto (PSPDN) che utilizzano l’interfaccia
+secondo la raccomandazione X.25 del CCITT
+95
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+(97/545/CE) (GU L 223 del 13.8.1997, pag. 21)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti generali di collegamento delle
+apparecchiature terminali per il sistema digitale
+europeo di telecomunicazioni senza filo (DECT)
+(2a edizione) (97/523/CE) (GU L 215 del 7.8.1997,
+pag. 48)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di applicazione telefonica per il sistema
+digitale europeo di telecomunicazioni senza filo
+(DECT) (2a edizione) (97/524/CE) (GU L 215 del
+7.8.1997, pag. 50)
+Decisione della Commissione del 28 novembre 1995
+sulla regolamentazione tecnica comune relativa ai
+requisiti di connessione delle apparecchiature terminali
+destinate al sistema digitale europeo di telecomunicazione senza filo (DECT) – applicazioni del
+profilo d’accesso pubblico (PAP) (95/525/CE)
+(GU L 300 del 13.12.1995, pag. 35)45
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle interfacce delle
+apparecchiature terminali per il collegamento a linee
+affittate digitali ONP non strutturate a 2048 kbit/s
+(modifica 1) (97/520/CE) (GU L 215 del 7.8.1997,
+pag. 41)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle interfacce delle
+apparecchiature terminali per il collegamento a linee
+affittate digitali ONP strutturate a 2048 kbit/s
+(97/521/CE) (GU L 215 del 7.8.1997, pag. 44)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle interfacce delle
+apparecchiature terminali per il collegamento a linee
+affittate digitali ONP senza restrizioni a 64 kbit/s
+(modifica 1) (97/522/CE) (GU L 215 del 7.8.1997,
+pag. 46)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle apparecchiature
+terminali per il collegamento a linee affittate
+45
+
+96
+
+Nel frattempo tale Dec. della Commissione è stata abrogata. Ne sarà tenuto conto in
+occasione del prossimo aggiornamento di questo capitolo.
+
+AELS. Conv.
+
+0.632.31
+analogiche ONP a 2 fili ONP (97/486/CE) (GU L 208
+del 2.8.1997, pag. 44)
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle apparecchiature
+terminali per il collegamento a linee affittate
+analogiche ONP a 4 fili ONP (97/487/CE) (GU L 208
+del 2.8.1997, pag. 47)
+Decisione della Commissione del 28 novembre 1995
+sulla regolamentazione tecnica comune relativa alla
+rete digitale di servizi integrati (ISDN); teleservizio di
+telefonia a 3,1 Khz, requisiti di collegamento dei
+terminali con microtelefono (95/526/CE) (GU L 300
+del 13.12.1995, pag. 38)46
+Decisione della Commissione del 9 luglio 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle apparecchiature
+terminali per applicazioni GAP (Generic Access
+Profile) nel sistema digitale europeo di telecomunicazioni senza filo (DECT) (97/525/CE)
+(GU L 215 del 7.8.1997, pag. 52)
+Decisione della Commissione del 19 settembre 1997
+su una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle interfacce delle
+apparecchiature terminali per il collegamento a linee
+affittate digitali ONP non strutturate e strutturate a 34
+Mbit/s (97/639/CE) (GU L 271 del 3.10.1997,
+pag. 16)
+Decisione della Commissione del 31 ottobre 1997 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle interfacce delle
+apparecchiature terminali per il collegamento a linee
+affittate digitali ONP non strutturate e strutturate a
+140 Mbit/s (97/751/CE) (GU L 305 dell’8.11.1997,
+pag. 66)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa
+all’accesso a velocità primaria alla rete ISDN
+(Integrated Service Digital Network, rete digitale di
+servizi integrati) paneuropea (emendamento 1)
+[notificata con il numero C (1998) 1607] (98/515/CE)
+(GU L 232 del 19.8.1998, pag. 7)
+
+46
+
+Nel frattempo tale Dec. della Commissione è stata abrogata. Ne sarà tenuto conto in
+occasione del prossimo aggiornamento di questo capitolo.
+
+97
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa
+all’accesso a velocità primaria alla rete ISDN
+(Integrated Service Digital Network, rete digitale di
+servizi integrati) paneuropea (emendamento 1)
+[notificata con il numero C (1998) 1613] (98/520/CE)
+(GU L 232 del 19.8.1998, pag. 19)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa ai
+requisiti dei ricevitori destinati al sistema pubblico
+paneuropeo Ermes (Enchanced radio message system,
+sistema di radioavviso terrestre) (2a edizione)
+[notificata con il numero C (1998) 1615] (98/522/CE)
+(GU L 232 del 19.8.1998, pag. 25)
+Decisione del Consiglio del 20 luglio 1998 su una
+regolamentazione tecnica comune relativa ai requisiti
+di connessione per il collegamento alla rete telefonica
+pubblica commutata (PSTN) delle apparecchiature
+terminali (ad eccezione delle apparecchiature
+terminali per il servizio di telefonia vocale in casi
+giustificati) in cui l’eventuale indirizzamento di rete è
+effettuato con segnalazione bitonale a più frequenze
+(DTMF) (98/482/CE) (GU L 216 del 4.8.1998,
+pag. 8)
+Decisione della Commissione del 4 settembre 1998 su
+una regolamentazione tecnica comune relativa ai
+requisiti delle applicazioni di telefonia per le
+comunicazioni mobili, terrestri, pubbliche, digitali
+cellulari, paneuropee (fase II) (2a edizione)
+[notificata con il numero C (1998) 2561] (98.542.CE)
+(GU L 254 del 16.9.1998, pag. 28)
+Decisione della Commissione del 3 settembre 1998 su
+una regolamentazione tecnica comune relativa al
+sistema di telecomunicazione tra aeromobili e rete
+terrestre (TFTS) [notificata con il numero C (1998)
+2378] (98/535/CE) (GU L 251 dell’11.9.1998,
+pag. 36)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa alle
+stazioni LMES (Low data rate Land Mobile satellite
+Earth Stations, stazioni terrestri mobili per le
+comunicazioni via satellite a bassa velocità di
+trasmissione binaria) che operano nelle bande di
+frequenza 11/12/14 GHz [notificata con il numero C
+(1998) 1608] (98/516/CE) (GU L 232 del 19.8.1998,
+pag. 10)
+
+98
+
+AELS. Conv.
+
+0.632.31
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa alle
+SNG TES (Satellite News Gathering Transportable
+Earth Stations, stazioni terrestri trasportabili per la
+ritrasmissione d’informazioni via satellite) che
+operano nelle bande di frequenza 11-12/13-14 GHz
+[notificata con il numero C (1998) 1609] (98/517/CE)
+(GU L 232 del 19.8.1998, pag. 12)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa alla
+trasmissione a pacchetti ISDN mediante accesso a
+velocità primaria ISDN [notificata con il numero C
+(1998) 1610] (98/518/CE) (GU L 232 del 19.8.1998,
+pag. 14)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa alle
+VSAT (Very Small Aperture Terminals, stazioni
+terminali con antenne di piccolo diametro) che
+operano nelle bande di frequenza 11/12/14 GHz
+[notificata con il numero C (1998) 1612] (98/519/CE)
+(GU L 232 del 19.8.98, pag. 17)
+Decisione della Commissione del 17 giugno 1998 su
+una regolamentazione tecnica comune relativa alla
+trasmissione a pacchetti ISDN mediante accesso di
+base ISDN [notificata con il numero C (1998) 1614)
+(98/521/CE) (GU L 232 del 19.8.98, pag. 22)
+Decisione della Commissione del 3 settembre 1998 su
+una regolamentazione tecnica comune relativa alle
+stazioni MES (Mobile Earth Stations, stazioni mobili
+terrestri) per reti di comunicazione personali via
+satellite (S-PCN), comprese stazioni terrestri portatili,
+per S-PCN che operano nelle bande di frequenza
+1.6/2.4 GHz nell’ambito del servizio fra mezzi mobili
+via satellite (MSS) [notificata con il numero C (1998)
+2375] (98/533/CE) (GU L 247 del 5.9.1998, pag. 11)
+Decisione della Commissione del 3 settembre 1998 su
+una regolamentazione tecnica comune relativa alle
+stazioni MES (Mobile Earth Stations, stazioni mobili
+terrestri) per reti di comunicazione personali via
+satellite (S-PCN), comprese stazioni terrestri portatili,
+per S-PCN che operano nella banda di frequenza dei
+2.0 GHz nell’ambito del servizio fra mezzi mobili via
+satellite (MSS) [notificata con il numero C (1998)
+2376] (98/534/CE) (GU L 247 del 5.9.1998, pag. 13)
+
+99
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Decisione della Commissione del 4 settembre 1998 su
+una regolamentazione tecnica comune relativa ai
+requisiti di connessione delle stazioni mobili da
+utilizzare con le reti digitali cellulari di telecomunicazioni pubbliche fase II che operano nella
+banda DCS 1800 (2a edizione) [notificata con il
+numero C (1998) 2562] (98/543/CE) (GU L 254 del
+16.9.1998, pag. 32)
+Decisione della Commissione del 16 settembre 1998
+su una regolamentazione tecnica comune relativa ai
+requisiti generali di collegamento per le
+comunicazioni mobili, terrestri, pubbliche, digitali,
+cellulari, paneuropee, fase II (2a edizione) [notificata
+con il numero C (1998) 2720] (98/574/CE)
+(GU L 278 del 15.10.1998, pag. 30)
+Decisione della Commissione del 16 settembre 1998
+su una regolamentazione tecnica comune relativa ai
+requisiti generali di collegamento per stazioni mobili
+destinate all’impiego con reti di telecomunicazione
+pubbliche, digitali, cellulari della fase II che operano
+nella banda per il GSM 1800 (2a edizione) [notificata
+con il numero C (1998) 2721] (98/575/CE)
+(GU L 278 del 15.10.1998, pag. 35)
+Decisione della Commissione del 16 settembre 1998
+su una regolamentazione tecnica comune relativa ai
+requisiti di connessione per il collegamento alla rete
+telefonica pubblica commutata (PSTN) delle
+apparecchiature terminali che integrano la funzione di
+microtelefono analogico [notificata con il numero C
+(1998) 2722] (98/576/CE) (GU L 278 del 15.10.1998,
+pag. 40)
+Decisione della Commissione del 16 settembre 1998 su
+una regolamentazione tecnica comune relativa alle
+VSAT (Very Small Aperture Terminals, stazioni
+terminali con antenne di piccolo diametro) che operano
+nelle bande di frequenza 4 e 6 GHz [notificata con il
+numero C (1998) 2723] (98/577/CE) (GU L 278 del
+15.10.1998, pag. 43)
+Decisione della Commissione del 16 settembre 1998
+su una regolamentazione tecnica comune relativa alle
+stazioni LMES (Low data rate Land Mobile satellite
+Earth Stations, stazioni terrestri mobili per le
+comunicazioni via satellite a bassa velocità di
+trasmissione binaria) che operano nelle bande di
+frequenza 1.5/1.6 GHz [notificata con il numero C
+(1998) 2724] (98/578/CE) (GU L 278 del 15.10.1998,
+pag. 46)
+
+100
+
+AELS. Conv.
+
+0.632.31
+Decisione della Commissione del 30 novembre 1998
+su una regolamentazione tecnica comune relativa alle
+stazioni LMES (Low data rate Land Mobile satellite
+Earth Stations, stazioni terrestri mobili per le
+comunicazioni via satellite) che operano nelle bande
+di frequenza 1.5/1.6 GHz [notificata con il numero C
+(1998) 3695] (98/734/CE) (GU L 351 del 29.12.1998,
+pag. 37)
+
+Svizzera
+
+Legge federale del 30 aprile 1997 sulle telecomunicazioni (LTC; RU 1997 2187)
+Ordinanza del Consiglio federale del 6 ottobre 1997
+sugli impianti di telecomunicazione
+(OIT; RU 1997 2853)
+Ordinanza dell’Ufficio federale delle comunicazioni
+del 9 dicembre 1997 sugli impianti di telecomunicazione (RU 1998 485)
+Allegato 1 dell’ordinanza dell’UFCOM sugli
+impianti di telecomunicazione (RU 1998 488),
+modificata da ultimo il 9 marzo 1999
+(RU 1999 1191)
+Norme tecniche dichiarate obbligatorie:
+10.1 sulla base della CTR1 (97/544/CE)
+10.2 sulla base della CTR2 seconda edizione
+(97/545/CE)
+10.3 sulla base della CTR3 primo emendamento
+(98/515/CE)
+10.4 sulla base della CTR4 primo emendamento
+(98/520/CE)
+10.6 sulla base della CTR6 seconda edizione
+(97/523/CE)
+10.7 sulla base della CTR7 seconda edizione
+(98/522/CE)
+10.8 sulla base della CTR8 (95/526/CE)
+10.10 sulla base della CTR10 seconda edizione
+(97/524/CE)
+10.11 sulla base della CTR11 (95/525/CE)
+10.12 sulla base della CTR12 primo emendamento
+(97/520/CE)
+10.13 sulla base della CTR13 (97/521/CE)
+10.14 sulla base della CTR14 primo emendamento
+(97/522/CE)
+10.15 sulla base della CTR15 (97/486/CE)
+10.17 sulla base della CTR17 (97/487/CE)
+10.19 sulla base della CTR19 seconda edizione
+(98/574/CE)
+10.20 sulla base della CTR20 seconda edizione
+(98/542/CE)
+101
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+10.21 sulla base della CTR21 (98/482/CE)
+10.22 sulla base della CTR22 (97/525/CE)
+10.23 sulla base della CTR23 (98/535/CE)
+10.24 sulla base della CTR24 (97/639/CE)
+10.25 sulla base della CTR25 (97/751/CE)
+10.26 sulla base della CTR26 (98/578/CE)
+10.27 sulla base della CTR27 (98/516/CE)
+10.28 sulla base della CTR28 (98/519/CE)
+10.30 sulla base della CTR30 (98/517/CE)
+10.31 sulla base della CTR31 seconda edizione
+(98/575/CE)
+10.32 sulla base della CTR32 seconda edizione
+(98/543/CE)
+10.33 sulla base della CTR33 (98/521/CE)
+10.34 sulla base della CTR34 (98/518/CE)
+10.38 sulla base della CTR38 (98/576/CE)
+10.41 sulla base della CTR41 (98/533/CE)
+10.42 sulla base della CTR42 (98/534/CE)
+10.43 sulla base della CTR43 (98/577/CE)
+10.44 sulla base della CTR44 (98/734/CE)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Transport and Communication
+Il Governo del Liechtenstein47
+Ministry of Transport and Communication
+
+Svizzera:
+
+Ufficio federale delle comunicazioni
+
+47
+
+102
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+AELS. Conv.
+
+0.632.31
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato V della direttiva 98/13/CE.
+
+Sezione V
+Disposizioni aggiuntive
+1. Decisione amministrativa
+Gli Stati membri riconoscono reciprocamente la decisione amministrativa (art. 11.6,
+direttiva 98/13/CE e art. 31 della legge federale del 30.4.1997 sulle telecomunicazioni (LTC; RU 1997 2187) e articoli 8 segg. dell’ordinanza del Consiglio federale
+del 6 ottobre 1997 sugli impianti di telecomunicazione (OIT; RU 1997 2853) che
+approva il collegamento dell’apparecchiatura terminale in questione alla rete pubblica di telecomunicazioni48.
+2. Notifica della dichiarazione del fabbricante o del fornitore
+La persona responsabile che immette sul mercato di uno degli Stati membri le apparecchiature di telecomunicazione di cui all’articolo 3 paragrafo 1 della direttiva 98/13/CE
+notifica la dichiarazione del fabbricante o del fornitore all’organismo notificato dello
+Stato membro in cui l’apparecchiatura è immessa sul mercato per la prima volta.
+3. Laboratori di prova
+Ciascuno Stato membro informa gli altri Stati membri dei laboratori di prova designati per effettuare le prove relative alle procedure di cui all’articolo 10 della direttiva 98/13/CE. Si applicano i principi stabiliti dalle norme armonizzate pertinenti per
+la designazione di tali laboratori.
+4. Scambio di informazioni tra organismi di valutazione della conformità
+4.1 Conformemente all’allegato I, punti 7 segg. della direttiva 98/13/CE, gli organismi di valutazione della conformità figuranti nella sezione II della presente appendice tengono a disposizione degli altri organismi le informazioni pertinenti relative ai
+certificati di esame del tipo rilasciati e ritirati.
+4.2 Conformemente agli allegati III, punto 6 e IV, punto 6 della direttiva 98/13/CE,
+gli organismi di valutazione della conformità figuranti nella sezione II della presente
+appendice tengono a disposizione degli altri organismi le informazioni pertinenti
+relative alle approvazioni dei sistemi di qualità rilasciate e ritirate.
+
+48
+
+Nel quadro del presente All., per «rete pubblica di telecomunicazioni» si intendono, per
+quanto riguarda la legislazione svizzera «le installazioni di un fornitore di servizi».
+
+103
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Capitolo 8
+Apparecchi e sistemi di protezione destinati a essere utilizzati
+in atmosfera potenzialmente esplosiva
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva del Parlamento Europeo e del Consiglio del
+23 marzo 1994 concernente il ravvicinamento delle
+legislazioni degli Stati membri relative agli
+apparecchi e sistemi di protezione destinati a essere
+utilizzati in atmosfera potenzialmente esplosiva
+(94/9/CE) (GU L 100 del 19.4.1994, pag. 1)
+Direttiva del Consiglio del 18 dicembre 1975
+riguardante il ravvicinamento delle legislazioni degli
+Stati membri relative al materiale elettrico destinato
+ad essere utilizzato in atmosfera esplosiva
+(76/117/CEE) (GU L 24 del 30.1.1976, pag. 45)
+Direttiva del Consiglio del 6 febbraio 1979
+riguardante il ravvicinamento delle legislazioni degli
+Stati membri relative al materiale elettrico destinato
+ad essere utilizzato in atmosfera esplosiva, per il
+quale si applicano taluni metodi di protezione
+(79/196/CEE), modificata da ultimo dalla direttiva
+97/53/CE della Commissione dell’11 settembre 1997
+(GU L 257 del 20.9.1997, pag. 27)
+Direttiva del Consiglio del 15 febbraio 1982
+riguardante il ravvicinamento delle legislazioni degli
+Stati membri relative al materiale elettrico destinato
+ad essere utilizzato in atmosfera esplosiva nelle
+miniere grisutose (82/130/CEE), modificata da ultimo
+dalla direttiva 98/65/CE della Commissione del
+3 settembre 1998 (GU L 257 del 19.9.1998, pag. 29)
+
+Svizzera
+
+Legge federale del 24 giugno 1902 concernente gli
+impianti elettrici a corrente forte e a corrente debole
+(RU 19 257 e CS 4 777), modificata da ultimo il
+3 febbraio 1993 (RU 1993 901)
+Ordinanza del 2 marzo 1998 relativa agli apparecchi e
+ai sistemi di protezione destinati a essere utilizzati in
+atmosfere esplosive (RU 1998 963)
+Legge federale del 19 marzo 1976 sulla sicurezza
+delle installazioni e degli apparecchi tecnici
+(RU 1977 2370), modificata da ultimo il
+18 giugno 1993 (RU 1995 2766)
+
+104
+
+0.632.31
+
+AELS. Conv.
+
+Ordinanza del 12 giugno 1995 sulla sicurezza delle
+installazioni e degli apparecchi tecnici (RU 1995
+2770), modificata da ultimo il 17 giugno 1996
+(RU 1996 1867)
+Ordinanza del 12 giugno 1995 sulle procedure di
+valutazione della conformità delle installazioni e degli
+apparecchi tecnici (RU 1995 2783)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Social Affairs
+Il Governo del Liechtenstein49
+Ministry of Labour and Government Administration
+
+Svizzera:
+
+Ufficio federale dell’energia
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato XI della direttiva 94/9/CE.
+
+Sezione V
+Disposizioni aggiuntive
+1. Scambio di informazioni
+Gli organismi di valutazione della conformità figuranti alla sezione II inviano le
+informazioni di cui all’articolo 9 paragrafo 2 della direttiva 76/117/CEE agli Stati
+
+49
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+105
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+AELS parti allo SEE, alle autorità competenti svizzere e/o agli altri organismi di
+valutazione della conformità.
+2. Documentazione tecnica
+Per quanto riguarda la documentazione tecnica necessaria alle autorità nazionali ai
+fini delle ispezioni, è sufficiente che i fabbricanti, i loro mandatari o le persone
+responsabili dell’immissione sul mercato tengano detta documentazione a disposizione sul territorio di uno degli Stati membri per un periodo di almeno dieci anni a
+decorrere dall’ultima data di fabbricazione del prodotto.
+Gli Stati membri s’impegnano a trasmettere tutta la documentazione pertinente su
+domanda delle autorità degli altri Stati membri.
+
+Capitolo 9
+Materiale elettrico e compatibilità elettromagnetica
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 19 febbraio 1973
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al materiale elettrico destinato
+ad essere adoperato entro taluni limiti di tensione
+(73/23/CEE), modificata da ultimo dalla direttiva
+93/68/CEE del Consiglio del 22 luglio 1993
+(GU L 220 del 30.8.1993, pag. 1)
+Direttiva del Consiglio del 3 maggio 1989 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla compatibilità elettromagnetica
+(89/336/CEE), modificata da ultimo dalla direttiva
+93/68/CEE del Consiglio del 22 luglio 1993
+(GU L 220 del 30.8.1993, pag. 1)
+
+Svizzera
+
+Legge federale del 24 giugno 1902 concernente gli
+impianti elettrici a corrente forte e a corrente debole
+(RU 19 257 e CS 4 777), modificata da ultimo il
+3 febbraio 1993 (RU 1993 901)
+Ordinanza del 30 marzo 1994 sugli impianti elettrici a
+corrente debole (RU 1994 1185)
+Ordinanza del 30 marzo 1994 sugli impianti elettrici a
+corrente forte (RU 1994 1199), modificata da ultimo
+il 5 dicembre 1995 (RU 1995 1024)
+Ordinanza del 9 aprile 1997 sui prodotti elettrici a
+bassa tensione (RU 1997 1016)
+Ordinanza del 9 aprile 1997 sulla compatibilità
+elettromagnetica (RU 1997 1008)
+
+106
+
+0.632.31
+
+AELS. Conv.
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Ministry of Transport and Communication
+Il Governo del Liechtenstein50
+Ministry of Labour and Government Administration
+
+Svizzera:
+
+Ufficio federale dell’energia
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché a quelli
+dell’allegato II della direttiva 89/336/CEE.
+
+Sezione V
+Disposizioni aggiuntive
+1. Documentazione tecnica
+Per quanto riguarda la documentazione tecnica necessaria alle autorità nazionali ai
+fini delle ispezioni, è sufficiente che i fabbricanti, i loro mandatari o le persone
+responsabili dell’immissione sul mercato tengano detta documentazione a disposizione sul territorio di uno degli Stati membri per un periodo di almeno dieci anni a
+decorrere dall’ultima data di fabbricazione del prodotto.
+Gli Stati membri s’impegnano a trasmettere tutta la documentazione pertinente su
+domanda delle autorità degli altri Stati membri.
+
+50
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+107
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+2. Organismi di normazione
+Conformemente all’articolo 11 della direttiva 73/23/CEE, gli Stati membri si comunicano i nomi degli organismi incaricati di stabilire le norme di cui all’articolo 5
+della direttiva.
+3. Organismi competenti
+Gli Stati membri si comunicano e riconoscono reciprocamente gli organismi incaricati di rilasciare i rapporti tecnici e/o i certificati conformemente all’articolo 8 paragrafo 2 della direttiva 73/23/CEE e all’articolo 10 paragrafo 2 della direttiva
+89/336/CEE.
+4. Misure speciali
+Conformemente all’articolo 6 paragrafo 2 della direttiva 89/336/CEE, ciascuno Stato
+membro comunica agli altri Stati membri le misure speciali conformi al paragrafo 1
+dello stesso articolo.
+5. Autorità competenti
+Conformemente all’articolo 10 paragrafo 6 della direttiva 89/336/CEE, ciascuno
+Stato membro comunica agli altri Stati membri i nomi delle autorità competenti di
+cui a detto articolo.
+
+Capitolo 10
+Macchine e materiali per cantieri
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE
+
+108
+
+Direttiva del Consiglio del 19 dicembre 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla determinazione delle emissioni delle
+macchine e dei materiali per cantieri (79/113/CEE)
+(GU L 33 dell’8.2.1979, pag. 15) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle disposizioni comuni in materia di
+attrezzature e macchine per cantieri edili
+(84/532/CEE) (GU L 300 del 19.11.1984, pag. 111)
+modificata successivamente e integrata nell’Accordo
+SEE
+
+0.632.31
+
+AELS. Conv.
+
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso dei
+motocompressori (84/533/CEE) (GU L 300 del
+19.11.1984, pag. 123) modificata successivamente e
+integrata nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso delle
+gru a torre (84/534/CEE) (GU L 300 del 19.11.1984,
+pag. 130) modificata successivamente e integrata
+nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso dei
+gruppi elettrogeni di saldatura (84/535/CEE)
+(GU L 300 del 19.11.1984, pag. 142) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso dei
+gruppi elettrogeni (84/536/CEE) (GU L 300 del
+19.11.1984, pag. 149) modificata successivamente e
+integrata nell’Accordo SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso dei
+martelli demolitori azionati a mano (84/537/CEE)
+(GU L 300 del 19.11.1984, pag. 156) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 22 dicembre 1986 per la
+limitazione del rumore prodotto dagli escavatori
+idraulici e a funi, apripiste e pale caricatrici
+(86/662/CEE) (GU L 384 del 31.12.1986, pag. 1)
+modificata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 17 settembre 1984 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al livello di potenza acustica ammesso dei
+tosaerba (84/538/CEE) (GU L 300 del 19.11.1984,
+pag. 171) modificata successivamente e integrata
+nell’Accordo SEE
+Svizzera
+
+Nessuna disposizione legislativa
+
+109
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Il Governo del Liechtenstein51
+Ministry of Local Government and Regional Development
+
+Svizzera:
+
+Ufficio federale dell’ambiente, delle foreste e del paesaggio
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché ai principi
+dell’allegato II della direttiva 84/532/CEE del Consiglio, modificata dalla direttiva
+88/665/CEE del Consiglio.
+
+Capitolo 11
+Strumenti di misura e imballaggi preconfezionati
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE
+
+51
+
+110
+
+Direttiva del Consiglio del 12 ottobre 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle misurazioni del peso ettolitrico dei
+cereali (71/347/CEE) (GU L 239 del 28.10.1971,
+pag. 1) modificata successivamente e integrata
+nell’Accordo SEE
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 12 ottobre 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla stazzatura delle cisterne di natanti
+(71/349/CEE) (GU L 239 del 28.10.1971, pag. 15)
+modificata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 17 dicembre 1974 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai contatori d’acqua fredda (75/33/CEE)
+(GU L 14 del 20.1.1975, pag. 1) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+in materia di alcolometri e densimetri per alcole
+(76/765/CEE) (GU L 262 del 27.9.1976, pag. 143)
+modificata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 21 dicembre 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai tassametri (77/95/CEE) (GU L 026 del
+31.1.1977, pag. 59) modificata successivamente e
+integrata nell’Accordo SEE
+Direttiva del Consiglio del 5 dicembre 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle selezionatrici ponderali a funzionamento
+automatico (78/1031/CEE) (GU L 364 del
+27.12.1978, pag. 1) modificata successivamente e
+integrata nell’Accordo SEE
+Direttiva del Consiglio dell’11 settembre 1979 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai contatori d’acqua calda (79/830/CEE)
+(GU L 259 del 15.10.1979, pag. 1) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 26 maggio 1986 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai manometri per pneumatici degli autoveicoli (86/217/CEE) (GU L 152 del 6.6.1986,
+pag. 48) modificata successivamente e integrata
+nell’Accordo SEE
+Direttiva del Consiglio del 20 giugno 1990
+sull’armonizzazione delle legislazioni degli Stati
+membri in materia di strumenti per pesare a
+funzionamento non automatico (90/384/CEE)
+(GU L 189 del 20.7.1990, pag. 1) modificata
+successivamente e integrata nell’Accordo SEE
+
+111
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 19 dicembre 1974 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al precondizionamento in volume di alcuni
+liquidi in imballaggi preconfezionati (75/106/CEE)
+(GU L 42 del 15.2.1975, pag. 1) modificata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 19 dicembre 1974 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle bottiglie impiegate come recipientimisura (75/107/CEE) (GU L 42 del 15.2.1975,
+pag. 14) modificata successivamente e integrata
+nell’Accordo SEE
+Direttiva del Consiglio del 20 gennaio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al precondizionamento in massa o in volume
+di alcuni prodotti in imballaggi preconfezionati
+(76/211/CEE) (GU L 46 del 21.2.1976, pag. 1)
+modificata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 15 gennaio 1980 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle gamme di quantità nominali e capacità
+nominali ammesse per taluni prodotti in imballaggi
+preconfezionati (80/232/CEE) (GU L 51 del
+25.2.1980, pag. 1) modificata successivamente e
+integrata nell’Accordo SEE
+Svizzera
+
+52
+53
+54
+
+55
+
+112
+
+Ordinanza del 21 maggio 198652 sui misuratori di
+energia termica e successive modifiche
+Ordinanza del 15 luglio 197053 concernente le
+dichiarazioni vincolanti nel commercio di beni
+quantitativamente misurabili e successive modifiche
+Ordinanza del 25 ottobre 197254 sulle dichiarazioni
+e successive modifiche
+Ordinanza del 3 dicembre 197355 sulle misure di
+volume e successive modifiche
+
+[RU 1986 1121, 1997 2761 n. II lett. e. RU 2006 1569 art. 16]. Vedi ora l'O del DFGP del
+19 mar. 2006 (RS 941.231).
+[RU 1970 936, 1972 1928 3566, 1978 2074, 1986 1924, 1995 1491 art. 440 n. 3.
+RU 1998 1614 art. 32]. Vedi ora l'O dell'8 giu. 1998 sulle dichiarazioni (RS 941.281).
+[RU 1972 2750, 1973 1792, 1978 2078, 1983 1055 art. 15 cpv. 3, 1986 1929.
+RU 1998 1672 art. 19]. Vedi ora del 12 giu. 1998 prescrizioni tecniche concernenti le
+indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali
+(RS 941.281.1)
+[RU 1973 2228, 1974 998, 1983 1055 art. 4 lett. c, 1985 56 art. 31 cpv. 1 lett. c,
+1986 1924 II n. 2, 1998 1614 art. 33. RU 1999 3047]. Vedi ora l'O del DFGP del
+9 mar. 2006 (RS 941.211).
+
+0.632.31
+
+AELS. Conv.
+
+Ordinanza del 17 dicembre 198456 sulla qualificazione degli strumenti di misura
+Ordinanza del 15 agosto 198657 sugli strumenti per
+pesare
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+56
+57
+
+Direttiva del Consiglio del 20 dicembre 1979 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle unità di misura, che abroga la direttiva
+71/354/CEE (80/181/CEE), modificata da ultimo
+dalla direttiva 89/617/CEE del Consiglio del
+27 novembre 1989 (GU L 357 del 7.12.1989, pag. 28)
+Direttiva del Consiglio del 26 luglio 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle disposizioni comuni agli strumenti di
+misura ed ai metodi di controllo metrologico
+(71/316/CEE) modificata da ultimo dalla direttiva
+88/665/CEE del Consiglio del 21 dicembre 1988
+(GU L 382 del 31.12.1988, pag. 42)
+Direttiva del Consiglio del 26 luglio 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai pesi parallelepipedi di precisione media da
+5 a 50 chilogrammi e ai pesi cilindrici di precisione
+media da 1 grammo a 10 chilogrammi (71/317/CEE)
+(GU L 202 del 6.9.1971, pag. 14)
+Direttiva del Consiglio del 26 luglio 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai contatori di volume di gas (71/318/CEE),
+modificata da ultimo dalla direttiva 82/623/CEE della
+Commissione del 1° luglio 1982 (GU L 252 del
+27.8.1982, pag. 5)
+Direttiva del Consiglio del 26 luglio 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai contatori di liquidi diversi dell’acqua
+(71/319/CEE) (GU L 202 del 6.9.1971, pag. 32)
+Direttiva del Consiglio del 12 ottobre 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai dispositivi accessori per contatori di liquidi
+diversi dell’acqua (71/348/CEE) (GU L 239 del
+25.10.1971, pag. 9)
+
+[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1. RU 2006
+1453 art.36]. Vedi ora l'O del 15 feb. 2006 sugli strumenti di misurazione (RS 941.210).
+[RU 1986 2013, 2002 2136, 2004 2119. RU 2006 1545 art. 11]. Vedi ora l'O del DFGP
+del 19 mar. 2006 sugli strumenti per pesare a funzionamento automatico (RS 941.214).
+
+113
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 19 novembre 1973 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle misure lineari materializzate
+(73/362/CEE) modificata da ultimo dalla direttiva
+85/146/CEE della Commissione del 31 gennaio 1985
+(GU L 54 del 23.2.1985, pag. 29)
+Direttiva del Consiglio del 4 marzo 1974 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai pesi da 1 mg a 50 kg di precisione
+superiore alla precisione media (74/148/CEE)
+(GU L 84 del 28.3.1974, pag. 3)
+Direttiva del Consiglio del 24 giugno 1975 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative agli strumenti per pesare totalizzatori continui
+(75/410/CEE) (GU L 183 del 14.7.1975, pag. 25)
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+in materia di tavole alcolometriche (76/766/CEE)
+(GU L 262 del 27.9.1976, pag. 149)
+Direttiva del Consiglio del 4 novembre 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai contatori di energia elettrica (76/891/CEE),
+modificata da ultimo dalla direttiva 82/621/CEE della
+Commissione del 1° luglio 1982 (GU L 252 del
+27.8.1982, pag. 1)
+Direttiva del Consiglio del 5 aprile 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+in materia di complessi di misurazione per liquidi
+diversi dall’acqua (77/313/CEE), modificata da
+ultimo dalla direttiva 82/625/CEE della Commissione
+del 1° luglio 1982 (GU L 252 del 27.8.1982, pag. 10)
+Svizzera
+
+114
+
+Legge federale del 9 giugno 1977 sulla metrologia
+(RU 1977 2394), modificata da ultimo il
+18 giugno 1993 (RU 1993 3149)
+Ordinanza del 23 novembre 1994 sulle unità
+(RU 1994 3109)
+Ordinanza dell’8 aprile 1991 sugli strumenti di
+misura di lunghezza (RU 1991 1306)
+Ordinanza del 1° dicembre 1986 sugli apparecchi di
+misurazione per liquidi altri che l’acqua
+(RU 1987 216)
+Ordinanza del 15 agosto 1986 sui pesi (RU 1986
+2022), modificata da ultimo il 21 novembre 1995
+(RU 1995 5646)
+Ordinanza del 4 agosto 1986 sugli strumenti di
+misura delle quantità di gas (RU 1986 1491)
+
+0.632.31
+
+AELS. Conv.
+
+Ordinanza del 4 agosto 1986 sugli apparecchi
+misuratori per l’energia e la potenza elettriche
+(RU 1986 1496)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista degli organismi di valutazione della conformità.
+
+Sezione III
+Autorità designatrici
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Il Governo del Liechtenstein58
+Ministry of Trade and Industry
+
+Svizzera:
+
+Ufficio federale di metrologia
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Il Governo del Liechtenstein59
+Ministry of Trade and Industry
+
+Svizzera:
+
+Ufficio federale di metrologia
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici si attengono ai principi generali dell’appendice 2, nonché, per i prodotti
+contemplati da tale direttiva, dell’allegato V della direttiva 90/384/CEE.
+58
+
+59
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+115
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Sezione V
+Disposizioni aggiuntive
+1. Scambio di informazioni
+Gli organismi di valutazione della conformità di cui alla sezione II mettono periodicamente a disposizione degli Stati AELS parti allo SEE e delle autorità competenti
+svizzere le informazioni di cui al numero 1.5 dell’allegato II della direttiva
+90/384/CEE.
+Gli organismi di valutazione della conformità di cui alla sezione II possono richiedere le informazioni di cui al numero 1.6 dell’allegato II della direttiva 90/384/CEE.
+2. Imballaggi preconfezionati
+La Svizzera riconosce i controlli effettuati conformemente alle disposizioni legislative vigenti nello SEE di cui alla sezione I da un organismo degli Stati AELS parti
+allo SEE figurante alla sezione II per l’immissione sul mercato in Svizzera degli
+imballaggi preconfezionati degli Stati AELS parti allo SEE.
+Per quanto riguarda il controllo statistico dei quantitativi dichiarati sugli imballaggi
+preconfezionati, gli Stati AELS parti allo SEE riconoscono il metodo svizzero specificato agli articoli 24–40 dell’ordinanza 25 ottobre 197260 sulle dichiarazioni come
+equivalente al metodo degli Stati AELS parti allo SEE definito nell’allegato II della
+direttiva 75/106/CEE e della direttiva 76/211/CEE, modificata dalla direttiva
+78/891/CEE. I produttori svizzeri i cui imballaggi preconfezionati sono conformi alla
+legislazione vigente nello SEE e che sono stati controllati sulla base del metodo svizzero appongono il marchio «e» sui loro prodotti esportati negli Stati AELS parti allo
+SEE.
+
+Capitolo 12
+Veicoli a motore
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+60
+
+116
+
+Direttiva del Consiglio del 6 febbraio 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative all’omologazione dei veicoli a
+motore e dei loro rimorchi (70/156/CEE), modificata
+da ultimo dalla direttiva 98/14/CE della Commissione
+del 6 febbraio 1998 (GU L 91 del 25.3.1998, pag. 1 )
+
+[RU 1972 2750, 1973 1792, 1978 2078, 1983 1055 art. 15 cpv. 3, 1986 1929.
+RU 1998 1672 art. 19]. Vedi ora del 12 giu. 1998 prescrizioni tecniche concernenti le
+indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali
+(RS 941.281.1)
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 6 febbraio 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al livello sonoro ammissibile e
+al dispositivo di scappamento dei veicoli a motore
+(70/157/CEE), modificata da ultimo dalla direttiva
+/96/20/CEE della Commissione del 27 marzo 1996
+(GU L 92 del 13.4.1996, pag. 23)
+Direttiva del Consiglio del 20 marzo 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle misure da adottare contro
+l’inquinamento atmosferico con i gas prodotti dai
+motori ad accensione comandata dai veicoli a motore
+(70/220/CEE), modificata da ultimo dalla direttiva
+96/69/CE del Parlamento europeo e del Consiglio
+dell’8 ottobre 1996 (GU L 282 dell’1.11.1996,
+pag. 64)
+Direttiva del Consiglio del 20 marzo 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai serbatoi di carburante liquido
+e ai dispositivi di protezione posteriori dei veicoli a
+motore e dei loro rimorchi (70/221/CEE), modificata
+da ultimo dalla direttiva 97/19/CE della Commissione
+del 18 aprile 1997 (GU L 125 del 16.5.1997, pag. 1)
+Direttiva del Consiglio del 20 marzo 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri all’alloggiamento ed al montaggio delle
+targhe posteriori d’immatricolazione dei veicoli a
+motore e dei loro rimorchi (70/222/CEE) (GU L 76
+del 6.4.1970, pag. 25)
+Direttiva del Consiglio del 8 giugno 1970
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di sterzo dei
+veicoli a motore e dei loro rimorchi (70/311/CEE),
+modificata da ultimo dalla direttiva 92/62/CEE della
+Commissione del 2 luglio 1992 (GU L 199 del
+18.7.1992, pag. 33)
+Direttiva del Consiglio del 27 luglio 1980 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle porte dei veicoli a motore e dei loro
+rimorchi (70/387/CEE) (GU L 176 del 10.8.1970,
+pag. 5)
+Direttiva del Consiglio del 27 luglio 1970 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al segnalatore acustico dei veicoli a motore
+(70/388/CEE) (GU L 176 del 10.8.1970, pag. 12)
+
+117
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 1° marzo 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai retrovisori dei veicoli a motore
+(71/127/CEE), modificata da ultimo dalla direttiva
+88/321/CEE della Commissione del 16 maggio 1988
+(GU L 147 del 14.6.1988, pag. 77)
+Direttiva del Consiglio del 26 luglio 1971 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla frenatura di talune categorie di veicoli a
+motore e dei loro rimorchi (71/320/CEE), modificata
+da ultimo dalla direttiva 98/12/CE della Commissione
+del 27 gennaio 1998 (GU L 081 del 18.3.1998,
+pag. 1)
+Direttiva del Consiglio del 20 giugno 1972
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alla soppressione delle
+perturbazioni radioelettriche provocate dai motori ad
+accensione comandata dei veicoli a motore
+(72/245/CEE), modificata da ultimo dalla direttiva
+95/54/CE della Commissione del 31 ottobre 1995
+(GU L 266 dell’8.11.1995, pag. 1)
+Direttiva del Consiglio del 2 agosto 1972 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle misure da adottare contro l’inquinamento
+prodotto dai motori diesel destinati alla propulsione
+dei veicoli (72/306/CEE), modificata da ultimo dalla
+direttiva 97/20/CE della Commissione del
+18 aprile 1997 (GU L 125 del 16.5.1997, pag. 21)
+Direttiva del Consiglio del 17 dicembre 1973
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle finiture interne dei veicoli a
+motore (parti interne dell’abitacolo diverse dal o dai
+retrovisori interni, disposizione degli organi di
+comando, tetto o tetto apribile, schienale e parte
+posteriore dei sedili) (74/60/CEE), modificata da
+ultimo dalla direttiva 78/632/CEE della Commissione
+del 19 maggio 1978 (GU L 206 del 29.7.1978,
+pag. 26)
+Direttiva del Consiglio del 17 dicembre 1973
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di protezione
+contro un impiego non autorizzato dei veicoli a
+motore (74/61/CEE), modificata da ultimo dalla
+direttiva 95/56/CE della Commissione
+dell’8 novembre 1995 (GU L 286 del 29.11.1995,
+pag. 1)
+
+118
+
+0.632.31
+
+AELS. Conv.
+
+Direttiva del Consiglio del 4 giugno 1974
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle finiture interne dei veicoli a
+motore (comportamento del dispositivo di guida in
+caso di urto) (74/297/CEE), modificata da ultimo
+dalla direttiva 91/662/CEE della Commissione del
+6 dicembre 1991 (GU L 366 del 31.12.1991, pag. 1)
+Direttiva del Consiglio del 22 luglio 1974
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle finiture interne dei veicoli a
+motore (resistenza dei sedili e del loro ancoraggio)
+(74/408/CEE), modificata da ultimo dalla direttiva
+96/37/CE della Commissione del 31 agosto 1996
+(GU L 186 del 25.7.1996, pag. 28)
+Direttiva del Consiglio del 17 settembre 1974
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle sporgenze esterne dei
+veicoli a motore (74/483/CEE), modificata da ultimo
+dalla direttiva 87/354/CEE del Consiglio del 25
+giugno 1987 (GU L 192 dell’11.7.1987, pag. 43)61
+Direttiva del Consiglio del 26 giugno 1975,
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alla retromarcia e al tachimetro
+(indicatore di velocità) dei veicoli a motore
+(75/443/CEE), modificata da ultimo dalla direttiva
+97/39/CE della Commissione del 24 giugno 1997
+(GU L 177 del 5.7.1997, pag. 15)
+Direttiva del Consiglio del 18 dicembre 1975 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle targhette ed alle iscrizioni regolamentari
+nonché alla loro posizione e modo di fissaggio per i
+veicoli a motore e i loro rimorchi (76/114/CEE),
+modificata da ultimo dalla direttiva 87/354/CEE del
+Consiglio del 25 giugno 1987 (GU L 192
+dell’11.7.1987, pag. 43)62
+Direttiva del Consiglio del 18 dicembre 1975 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative agli ancoraggi delle cinture di sicurezza dei
+veicoli a motore (76/115/CEE), modificata da ultimo
+dalla direttiva 96/38/CEE della Commissione del
+17 giugno 1996 (GU L 187 del 26.7.1996, pag. 95)
+61
+
+62
+
+La direttiva del Consiglio 87/354/CEE non è ancora stata interamente integrata
+nell’Acc. SEE. L’integrazione sarà completata in occasione del prossimo
+aggiornamento del capitolo I, Veicoli a motore, dell’All. II dell’Acc. SEE.
+La direttiva del Consiglio 87/354/CEE non è ancora stata interamente integrata
+nell’Acc. SEE. L’integrazione sarà completata in occasione del prossimo
+aggiornamento del capitolo I, Veicoli a motore, dell’All. II de l’Acc. SEE.
+
+119
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 27 luglio 1976
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative all’installazione dei dispositivi
+di illuminazione e di segnalazione luminosa dei
+veicoli a motore e dei loro rimorchi (76/756/CEE),
+modificata da ultimo dalla direttiva 97/28/CE della
+Commissione dell’11 giugno 1997 (GU L 171 del
+30.6.1997, pag. 1)
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai catadiottri dei veicoli a motore e dei loro
+rimorchi (76/757/CEE), modificata da ultimo dalla
+direttiva 97/29/CE della Commissione dell’11 giugno
+1997 (GU L 171 del 30.6.1997, pag. 11)
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle luci d’ingombro, alle luci di posizione
+anteriori, alle luci di posizione posteriori e alle luci di
+arresto dei veicoli a motore e dei loro rimorchi
+(76/758/CEE), modificata da ultimo dalla direttiva
+97/30/CE della Commissione dell’11 giugno 1997
+(GU L 171 del 30.6.1997, pag. 25)
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative agli indicatori luminosi di direzione dei
+veicoli a motore e dei loro rimorchi (76/759/CEE),
+modificata da ultimo dalla direttiva 89/277/CEE della
+Commissione del 28 marzo 1989 (GU L 109 del
+20.4.1989, pag. 25)
+Direttiva del Consiglio del 27 luglio 1976
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi d’illuminazione
+della targa d’immatricolazione posteriore dei veicoli a
+motore e dei loro rimorchi (76/760/CEE),
+modificata da ultimo dalla direttiva 87/354/CEE del
+Consiglio del 25 giugno 1987 (GU L 192
+dell’11.7.1987, pag. 43)63
+
+63
+
+120
+
+La direttiva del Consiglio 87/354/CEE non è ancora stata interamente integrata
+nell’Acc. SEE. L’integrazione sarà completata in occasione del prossimo
+aggiornamento del capitolo I, Veicoli a motore, dell’All. II dell’Acc. SEE.
+
+0.632.31
+
+AELS. Conv.
+
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai proiettori dei veicoli a motore con funzione
+di fari abbaglianti e/o anabbaglianti nonché di quelle
+relative alle lampade ad incandescenza per tali
+proiettori (76/761/CEE), modificata da ultimo dalla
+direttiva 89/517/CEE della Commissione del
+1° agosto 1989 (GU L 265 del 12.9.1989, pag. 15)
+Direttiva del Consiglio del 27 luglio 1976 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai proiettori fendinebbia anteriori dei veicoli a
+motore nonché alle lampade per tali proiettori
+(76/762/CEE), modificata da ultimo dalla direttiva
+87/354/CEE del Consiglio del 25 giugno 1987
+(GU L 192 dell’11.7.1987, pag. 43)64
+Direttiva del Consiglio del 17 maggio 1977
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di rimorchio dei
+veicoli a motore (77/389/CEE), modificata da ultimo
+dalla direttiva 96/64/CE della Commissione del
+2 ottobre 1996 (GU L 258 dell’11.10.1996, pag. 26)
+Direttiva del Consiglio del 28 giugno 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai proiettori fendinebbia posteriori dei veicoli
+a motore e dei loro rimorchi (77/538/CEE),
+modificata da ultimo dalla direttiva 89/518/CEE della
+Commissione del 1° agosto 1989 (GU L 265 del
+12.9.1989, pag. 24)
+Direttiva del Consiglio del 28 giugno 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai proiettori di retromarcia dei veicoli a
+motore e dei loro rimorchi (77/539/CEE), modificata
+da ultimo dalla direttiva 97/32/CE della Commissione
+dell’11 giugno 1997 (GU L 177 del 30.6.1997,
+pag. 63)
+Direttiva del Consiglio del 28 giugno 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle luci di stazionamento dei veicoli a motore
+(77/540/CEE), modificata da ultimo dalla direttiva
+87/354/CEE del Consiglio del 25 giugno 1987
+(GU L 192 dell’11.7.1987, pag. 43)65
+64
+
+65
+
+La direttiva del Consiglio 87/354/CEE non è ancora stata interamente integrata
+nell’Acc. SEE. L’integrazione sarà completata in occasione del prossimo
+aggiornamento del capitolo I, Veicoli a motore, dell’All. II dell’Acc. SEE.
+La direttiva del Consiglio 87/354/CEE non è ancora stata interamente integrata
+nell’Acc. SEE. L’integrazione sarà completata in occasione del prossimo
+aggiornamento del capitolo I, Veicoli a motore, dell’All. II dell’Acc. SEE.
+
+121
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 28 giugno 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle cinture di sicurezza e ai sistemi di
+ritenuta dei veicoli a motore (77/541/CEE),
+modificata da ultimo dalla direttiva 96/36/CE della
+Commissione del 17 giugno 1996 (GU L 178 del
+17.7.1996, pag. 15)
+Direttiva del Consiglio del 27 settembre 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al campo di visibilità del conducente dei
+veicoli a motore (77/649/CEE), modificata da ultimo
+dalla direttiva 90/630/CEE della Commissione del
+30 ottobre 1990 (GU L 341 del 6.12.1990, pag. 20)
+Direttiva del Consiglio del 21 dicembre 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla sistemazione interna dei veicoli a motore
+(identificazione di comandi, spie ed indicatori)
+(78/316/CEE), modificata da ultimo dalla direttiva
+94/53/CE della Commissione del 15 novembre 1994
+(GU L 299 del 22.11.1994, pag. 26)66
+Direttiva del Consiglio del 21 dicembre 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai dispositivi di sbrinamento e di disappannamento delle superfici vetrate dei veicoli a motore
+(78/317/CEE) (GU L 81 del 28.3.1978, pag. 27)
+Direttiva del Consiglio del 21 dicembre 1977 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai tergicristallo e ai lavacristallo dei veicoli a
+motore (78/318/CEE), modificata da ultimo dalla
+direttiva 94/68/CE della Commissione del
+16 dicembre 1994 (GU L 354 del 31.12.1994, pag. 1)
+Direttiva del Consiglio del 12 giugno 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al riscaldamento dell’abitacolo dei veicoli a
+motore (78/548/CEE) (GU L 168 del 26.6.1978,
+pag. 40)
+Direttiva del Consiglio del 12 giugno 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai parafanghi delle ruote dei veicoli a motore
+(78/549/CEE), modificata da ultimo dalla direttiva
+94/78/CE della Commissione del 21 dicembre 1994
+(GU L 354 del 31.12.1994, pag. 10)
+
+66
+
+122
+
+La direttiva della Commissione 94/53/CE non è ancora stata integrata nell’Acc. SEE.
+L’integrazione sarà completata in occasione del prossimo aggiornamento del capitolo I,
+Veicoli a motore, dell’All. II dell’Acc. SEE.
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 16 ottobre 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai poggiatesta dei sedili dei veicoli a motore
+(78/932/CEE), modificata da ultimo dalla direttiva
+87/354/CEE del Consiglio del 25 giugno 1987
+(GU L 192 dell’11.7.1987, pag. 43)67
+Direttiva del Consiglio del 16 dicembre 1980 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative al consumo di carburante dei veicoli a motore
+(80/1268/CEE), modificata da ultimo dalla direttiva
+93/116/CE della Commissione del 17 dicembre 1993
+(GU L 329 del 30.12.1993, pag. 39)
+Direttiva del Consiglio del 16 dicembre 1980 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla potenza dei motori degli autoveicoli
+(80/1269/CEE), modificata da ultimo dalla direttiva
+97/21/CE della Commissione del 18 aprile 1997
+(GU L 125 del 16.5.1997, pag. 31)
+Direttiva del Consiglio del 25 luglio 1996 che
+stabilisce, per taluni veicoli stradali che circolano
+nella Comunità, le dimensioni massime autorizzate
+nel traffico nazionale e internazionale e i pesi
+massimi autorizzati nel traffico internazionale
+(96/53/CE)(GU L 235 del 17.9.1996, pag. 59)
+Direttiva del Consiglio del 3 dicembre 1987 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai provvedimenti da prendere contro
+l’emissione di gas inquinanti prodotti dai motori ad
+accensione spontanea destinati alla propulsione dei
+veicoli (88/77/CEE), modificata da ultimo dalla
+direttiva 96/1/CE del Consiglio del 22 gennaio 1996
+(GU L 40 del 17.2.1996, pag. 1)
+Direttiva del Consiglio del 13 aprile 1989 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla protezione laterale di taluni veicoli a
+motore e dei loro rimorchi (89/297/CEE) (GU L 124
+del 5.5.1989, pag. 1)
+Direttiva del Consiglio del 18 luglio 1989 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alla profondità degli intagli del battistrada dei
+pneumatici di talune categorie di veicoli a motore e
+dei loro rimorchi (89/459/CEE) (GU L 226 del
+3.8.1989, pag. 4)
+
+67
+
+La direttiva del Consiglio 87/354/CEE non è ancora stata integrata nell’Acc. SEE.
+L’integrazione sarà completata in occasione del prossimo aggiornamento del capitolo I,
+Veicoli a motore dell’All. II dell’Acc. SEE.
+
+123
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 27 marzo 1991 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai dispositivi antispruzzi di alcuni veicoli a
+motore e dei loro rimorchi (91/226/CEE) (GU L 103
+del 23.4.1991, pag. 5)
+Direttiva del Consiglio del 10 febbraio 1992
+concernente il montaggio e l’impiego di limitatori di
+velocità per talune categorie di autoveicoli nella
+Comunità (92/6/CEE) (GU L 57 del 2.3.1992,
+pag. 27)
+Direttiva del Consiglio del 31 marzo 1992 relativa
+alle masse e alle dimensioni dei veicoli a motore della
+categoria M1 (92/21/CEE), modificata da ultimo dalla
+direttiva 95/48/CE della Commissione del
+20 settembre 1995 (GU L 233 del 30.9.1995, pag. 73)
+Direttiva del Consiglio del 31 marzo 1992 relativa ai
+vetri di sicurezza ed ai materiali per vetri sui veicoli a
+motore e sui loro rimorchi (92/22/CEE) (GU L 129
+del 14.5.1992, pag. 11)
+Direttiva del Consiglio del 31 marzo 1992 relativa ai
+pneumatici dei veicoli a motore e dei loro rimorchi
+nonché al loro montaggio (92/23/CEE) (GU L 129 del
+14.5.1992, pag. 95)
+Direttiva del Consiglio del 31 marzo 1992 relativa ai
+dispositivi di limitazione della velocità o sistemi
+analoghi di limitazione della velocità montati a bordo
+di talune categorie di veicoli a motore (92/24/CEE)
+(GU L 129 del 14.5.1992, pag. 154)
+Direttiva del Consiglio del 17 dicembre 1992 relativa
+alle sporgenze esterne poste anteriormente al
+pannello posteriore della cabina dei veicoli a motore
+della categoria N (92/114/CEE) (GU L 409 del
+31.12.1992, pag. 17)
+Direttiva del Parlamento europeo e del Consiglio del
+30 maggio 1994 concernente i dispositivi di attacco
+meccanico dei veicoli a motore e dei loro rimorchi ed
+il loro agganciamento a detti veicoli (94/20/CE)
+(GU L 195 del 29.7.1994, pag. 1)
+Direttiva del Parlamento europeo e del Consiglio del
+24 ottobre 1995 relativa al comportamento alla
+combustione dei materiali usati per l’allestimento
+interno di talune categorie di veicoli a motore
+(95/28/CE) (GU L 281 del 23.11.1995, pag. 1)
+
+124
+
+0.632.31
+
+AELS. Conv.
+
+Direttiva 96/27/CE del Parlamento europeo e del
+Consiglio del 20 maggio 1996 sulla protezione degli
+occupanti dei veicoli a motore in caso di urto laterale
+e che modifica la direttiva 70/156/CEE (GU L 169
+dell’8.7.1996, pag. 1)
+Direttiva 96/79/CE del Parlamento europeo e del
+Consiglio del 16 dicembre 1996 sulla protezione degli
+occupanti dei veicoli a motore in caso di urto frontale
+e che modifica la direttiva 70/156/CEE
+(GU L 18 del 21.1.1997, pag. 7)
+Direttiva 97/27/CE del Parlamento europeo e del
+Consiglio del 22 luglio 1997 concernente le masse e
+le dimensioni di alcune categorie di veicoli a motore e
+dei loro rimorchi e che modifica la direttiva
+70/156/CEE (GU L 233 del 25.8.1997, pag. 1 e
+GU L 263 del 25.9.1997, pag. 30)
+Svizzera
+
+Ordinanza del 19 giugno 1995 concernente le
+esigenze tecniche per gli autoveicoli di trasporto e i
+loro rimorchi (RU 1995 4145), modificata da ultimo
+il 21 aprile 1997 (RU 1997 1280)
+Ordinanza del 19 giugno 1995 concernente
+l’approvazione del tipo di veicolo stradale
+(RU 1995 3997)
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista delle autorità competenti in materia di omologazione,
+di servizi tecnici e di organi di collaudo.
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Justice
+Il Governo del Liechtenstein68
+Ministry of Transport and Communications
+
+Svizzera:
+
+Autorità competenti in materia di omologazione
+Ufficio federale delle strade
+Sezione delle omologazioni
+CH-3003 Berna
+
+68
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli
+organi nazionali specifici appropriati dell’amministrazione che saranno responsabili per la
+designazione degli organismi di valutazione della conformità.
+
+125
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Justice
+Il Governo del Liechtenstein69
+Ministry of Transport and Communication
+
+Svizzera:
+
+Ufficio federale delle strade
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici fanno riferimento alle loro disposizioni legislative, regolamentari e
+amministrative di cui alla sezione I.
+
+Sezione V
+Disposizioni aggiuntive
+Le disposizioni della presente sezione si applicano esclusivamente alle relazioni tra
+la Svizzera, da una parte, e gli Stati AELS parti allo SEE, dall’altra.
+1. Scambio di informazioni
+Le autorità competenti in materia di omologazione della Svizzera e degli Stati membri si scambiano in particolare le informazioni di cui all’articolo 4, paragrafi 5 e 6
+della direttiva 70/156/CEE, modificata dalla direttiva 92/53/CEE e adeguata al
+progresso tecnico da ultimo dalla direttiva 98/14/CE della Commissione.
+Se la Svizzera o gli Stati AELS parti allo SEE rifiutano di accordare un’omologazione conformemente all’articolo 4 paragrafo 2 della direttiva 70/156/CEE, modificata dalla direttiva 92/53/CEE e adeguata al progresso tecnico da ultimo dalla
+direttiva 98/14/CE della Commissione, le loro autorità competenti se ne informano
+reciprocamente indicando i motivi delle loro decisioni.
+2. Riconoscimento delle omologazioni per tipo di veicolo
+La Svizzera riconosce anche le omologazioni per tipo di veicolo rilasciate prima
+dell’entrata in vigore del presente allegato dalle autorità competenti in materia di
+omologazioni figuranti alla sezione II del presente capitolo, conformemente alle
+disposizioni della direttiva 70/156/CEE, modificata dalla direttiva 92/53/CEE e
+
+69
+
+126
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per la
+designazione degli organismi di valutazione della conformità.
+
+AELS. Conv.
+
+0.632.31
+
+adeguata al progresso tecnico da ultimo dalla direttiva 98/14/CE della Commissione,
+e ancora in vigore negli Stati AELS parti allo SEE.
+Gli Stati AELS parti allo SEE riconoscono le omologazioni per tipo di veicolo
+stabilite dalla Svizzera se i requisiti svizzeri sono giudicati equivalenti ai requisiti
+della direttiva 70/156/CEE, modificata dalla direttiva 92/53/CEE e adeguata al
+progresso tecnico da ultimo dalla direttiva 98/14/CE della Commissione.
+Il riconoscimento delle omologazioni per tipo di veicolo rilasciate dalla Svizzera
+sarà sospeso qualora la Svizzera non adegui la sua legislazione a tutta la legislazione
+corrispondente all’omologazione per tipo di veicolo in vigore negli Stati AELS parti
+allo SEE.
+3. Clausole di salvaguardia delle omologazioni per tipo di veicolo
+Immatricolazione e immissione in servizio
+1. Ciascuno Stato AELS parte allo SEE e la Svizzera immatricolano i veicoli nuovi
+o ne consentono la vendita o l’immissione in servizio per motivi attinenti alla loro
+fabbricazione o al loro funzionamento se e solo se detti veicoli sono accompagnati
+da un certificato di conformità valido. Nel caso di veicoli incompleti, ciascuno Stato
+AELS parte dello SEE e la Svizzera non possono vietarne la vendita, ma possono
+rifiutarne l’immatricolazione permanente o l’entrata in servizio finché non sono
+completati.
+2. Ciascuno Stato AELS parte allo SEE e la Svizzera permettono la vendita o
+l’immissione in servizio di componenti o di entità tecniche se e solo se dette componenti o entità tecniche soddisfano i requisiti della specifica direttiva pertinente o i
+requisiti della legislazione svizzera corrispondente alla specifica direttiva corrispondente.
+3. Se uno Stato AELS parte allo SEE o la Svizzera stabilisce che determinati veicoli, componenti o entità tecniche di un particolare tipo, benché accompagnati da un
+certificato di conformità in corso di validità o marcati in maniera adeguata, compromettono gravemente la sicurezza stradale, detto Stato AELS parte allo SEE o la
+Svizzera può, per un periodo massimo di sei mesi, rifiutarsi di immatricolare detti
+veicoli o vietare la vendita o l’immissione in servizio sul loro territorio di detti
+veicoli, componenti o entità tecniche. Lo Stato AELS parte allo SEE in questione o
+la Svizzera ne informa immediatamente gli altri Stati AELS parti allo SEE interessati e la Svizzera, indicando i motivi della propria decisione. Se la Svizzera o lo Stato
+AELS parte allo SEE che ha proceduto all’omologazione contesta i pretesi rischi per
+la sicurezza stradale che gli sono stati notificati, la Svizzera o gli Stati AELS parti
+allo SEE interessati si adoperano per risolvere la controversia. Il Comitato è tenuto
+informato e procede, se del caso, alle consultazioni necessarie per trovare una soluzione.
+Misure relative alla conformità della produzione
+1. Quando ha proceduto a un’omologazione, uno Stato AELS parte allo SEE o la
+Svizzera prende le misure previste all’allegato X della direttiva quadro 70/156/CEE,
+modificata dalla direttiva 92/53/CEE e adeguata al progresso tecnico da ultimo dalla
+direttiva 98/14/CE della Commissione per quanto riguarda detta omologazione, al
+127
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+fine di verificare, se del caso in cooperazione con le autorità competenti in materia
+di omologazione degli altri Stati AELS parti allo SEE o della Svizzera, se sono
+adottate le misure necessarie per garantire che i veicoli, i sistemi, le componenti o le
+entità tecniche prodotti siano conformi al tipo omologato.
+2. Quando ha proceduto a un’omologazione, uno Stato AELS parte allo SEE o la
+Svizzera prende le misure di cui all’allegato X della direttiva quadro 70/156/CEE
+modificata dalla direttiva 92/53/CEE e adeguata al progresso tecnico da ultimo dalla
+direttiva 98/14/CE della Commissione per quanto riguarda detta omologazione, al
+fine di verificare, se del caso in cooperazione con le autorità competenti in materia
+di omologazione degli altri Stati AELS parti allo SEE o della Svizzera, se le misure
+di cui al paragrafo 1 continuano ad essere adeguate e se i veicoli, i sistemi, le componenti o le entità tecniche prodotte rimangono conformi al tipo omologato. La
+verifica effettuata al fine di assicurare la conformità al tipo omologato si limita alle
+procedure di cui al punto 2 dell’allegato X della direttiva quadro 70/156/CEE modificata dalla direttiva 92/53/CEE e adeguata al progresso tecnico da ultimo dalla
+direttiva 98/14/CE della Commissione e nelle singole direttive che prevedono requisiti specifici.
+Non conformità al tipo omologato
+1. Vi è non conformità al tipo omologato quando, rispetto alla scheda di omologazione e/o al fascicolo di omologazione, si constatano divergenze che non sono state
+autorizzate, ai sensi dell’articolo 5 paragrafo 3 o paragrafo 4, dalla Svizzera o dallo
+Stato AELS parte allo SEE che ha proceduto all’omologazione. Un veicolo non può
+essere considerato non conforme al tipo omologato quando le tolleranze previste da
+specifiche direttive sono rispettate.
+2. Se la Svizzera o uno Stato AELS parte allo SEE che ha proceduto a un’omologazione constata che determinati veicoli, componenti o entità tecniche accompagnate
+da un certificato di conformità o recanti un marchio di omologazione non sono
+conformi al tipo che ha omologato, la Svizzera o detto Stato AELS parte allo SEE
+prende le misure necessarie affinché i veicoli, le componenti o le entità tecniche
+prodotti ritornino ad essere conformi al tipo omologato. Le autorità competenti in
+materia di omologazione della Svizzera o dello Stato AELS parte allo SEE notificano ai loro corrispondenti degli Stati AELS parti allo SEE e/o della Svizzera le misure adottate, che possono andare sino al ritiro dell’omologazione.
+3. Se uno Stato AELS parte allo SEE o la Svizzera stabilisce che determinati veicoli, componenti o entità tecniche accompagnate da un certificato di conformità o
+recanti un marchio di omologazione non sono conformi al tipo che ha omologato,
+detto Stato AELS parte dello SEE o la Svizzera può chiedere alla Svizzera o allo
+Stato AELS parte dello SEE che ha proceduto all’omologazione di verificare se i
+veicoli, le componenti o le entità tecniche prodotti siano conformi al tipo omologato.
+Tale verifica dev’essere effettuata il più presto possibile e comunque entro i sei mesi
+successivi alla data della domanda.
+
+128
+
+0.632.31
+
+AELS. Conv.
+
+4. Nel caso:
+–
+
+di un’omologazione per tipo di veicolo, qualora la non conformità di un veicolo derivi esclusivamente dalla non conformità di un sistema, di una componente o di un’entità tecnica,
+o
+
+–
+
+di un’omologazione per tipo in varie tappe, qualora la non conformità di un
+veicolo completo derivi esclusivamente dalla non conformità di un sistema,
+di una componente o di un’entità tecnica che fa parte integrante del veicolo
+incompleto, o dello stesso veicolo incompleto,
+
+le autorità competenti per l’omologazione del veicolo chiedono alla Svizzera, allo
+Stato AELS parte allo SEE o agli Stati AELS parti allo SEE che hanno rilasciato
+l’omologazione del sistema, della componente, dell’entità tecnica o del veicolo
+incompleto di prendere le misure necessarie affinché i veicoli prodotti ritornino ad
+essere conformi al tipo omologato. Tali misure dovranno essere prese il più presto
+possibile e comunque entro i sei mesi successivi alla data della domanda, se del caso
+in cooperazione con la Svizzera o con lo Stato AELS parte allo SEE che l’ha formulata.
+Quando è stata dimostrata una non conformità, le autorità competenti in materia di
+omologazione della Svizzera o dello Stato AELS parte allo SEE che ha omologato il
+sistema, la componente o l’entità tecnica oppure il veicolo incompleto in questione
+prendono le misure di cui all’articolo 11 paragrafo 2 della direttiva quadro
+70/156/CEE, modificata dalla direttiva 92/53/CEE e adeguata al progresso tecnico
+da ultimo dalla direttiva 98/14/CE della Commissione.
+5. Le autorità competenti in materia di omologazione degli Stati AELS parti allo
+SEE o della Svizzera si informano reciprocamente, entro il termine di un mese, del
+ritiro di un’omologazione e dei motivi che giustificano detta misura.
+6. Se la Svizzera o lo Stato AELS parte allo SEE che ha proceduto all’omologazione contesta il difetto di conformità di cui è stato informato, gli Stati AELS parti
+allo SEE interessati e la Svizzera si impegnano a risolvere la controversia. Il Comitato sono tenuti informati e procedono, se del caso, alle opportune consultazioni per
+trovare una soluzione.
+
+Capitolo 13
+Trattori agricoli o forestali
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 4 marzo 1974 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative all’omologazione dei trattori agricoli
+o forestali a ruote (74/150/CEE), modificata da ultimo
+dalla direttiva 97/54/CE del Parlamento
+129
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+europeo e del Consiglio del 23 settembre 1997
+(GU L 277 del 10.10.1997, pag. 24)
+Direttiva del Consiglio del 4 marzo 1974 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative a taluni elementi e caratteristiche dei
+trattori agricoli o forestali a ruote (74/151/CEE),
+modificata da ultimo dalla direttiva 98/38/CE della
+Commissione, del 3 giugno 1998 (GU L 170 del
+16.6.1998, pag. 13)
+Direttiva del Consiglio del 4 marzo 1974 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative alla velocità massima per costruzione
+e alle piattaforme di carico dei trattori agricoli o
+forestali a ruote (74/152/CEE), modificata da ultimo
+dalla direttiva 97/54/CE del Parlamento europeo e del
+Consiglio del 23 settembre 1997 (GU L 277 del
+10.10.1997, pag. 24)
+Direttiva del Consiglio del 25 giugno 1974
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai retrovisori dei trattori agricoli
+o forestali a ruote (74/346/CEE), modificata da ultimo
+dalla direttiva 98/40/CE della Commissione
+dell’8 giugno 1998 (GU L 171 del 17.6.1998,
+pag. 28)
+Direttiva del Consiglio del 25 giugno 1974
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al campo di visibilità e ai
+tergicristallo dei trattori agricoli o forestali a ruote
+(74/347/CEE), modificata da ultimo dalla direttiva
+97/54/CE del Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 20 mai 1975 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative al dispositivo di sterzo dei trattori
+agricoli o forestali a ruote (75/321/CEE), modificata
+da ultimo dalla direttiva 98/39/CE della Commissione
+del 5 giugno 1998 (GU L 170 del 16.6.1998, pag. 15)
+Direttiva del Consiglio del 20 mai 1975 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative alla soppressione dei disturbi radioelettrici provocati dai motori ad accensione
+comandata dei trattori agricoli o forestali a ruote
+(75/322/CEE), modificata da ultimo dalla direttiva
+97/54/CE del Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+
+130
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 6 aprile 1976 concernente
+il ravvicinamento delle legislazioni degli Stati
+membri relative alla frenatura dei trattori agricoli o
+forestali a ruote (76/432/CEE), modificata da ultimo
+dalla direttiva 97/54/CE del Parlamento europeo e del
+Consiglio del 23 settembre 1997 (GU L 277 del
+10.10.1997, pag. 24)
+Direttiva del Consiglio del 27 luglio 1976
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai sedili per accompagnatori dei
+trattori agricoli o forestali a ruote (76/763/CEE),
+modificata da ultimo dalla direttiva 97/54/CE del
+Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 29 marzo 1977
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al livello sonoro all’orecchio dei
+conducenti dei trattori agricoli o forestali a ruote
+(77/311/CEE), modificata da ultimo dalla direttiva
+97/54/CE del Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 28 giugno 1977
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di protezione in
+caso di capovolgimento dei trattori agricoli o forestali
+a ruote (77/536/CEE), modificata da ultimo dalla
+direttiva 89/680/CEE del Consiglio del
+21 dicembre 1989 (GU L 398 del 30.12.1989,
+pag. 26)
+Direttiva del Consiglio del 28 giugno 1977
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative alle misure da adottare contro
+l’inquinamento prodotto dai motori diesel destinati
+alla propulsione dei trattori agricoli o forestali a ruote
+(77/537/CEE), modificata da ultimo dalla direttiva
+97/54/CE del Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 25 luglio 1978
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al sedile del conducente dei
+trattori agricoli o forestali a ruote (78/764/CEE),
+modificata da ultimo dalla direttiva 97/54/CE del
+Parlamento europeo e del Consiglio del 23 settembre
+1997 (GU L 277 del 10.10.1997, pag. 24)
+
+131
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio del 17 ottobre 1978 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative all’installazione dei dispositivi di
+illuminazione e di segnalazione luminosa dei trattori
+agricoli o forestali a ruote (78/933/CEE), modificata
+da ultimo dalla direttiva 97/54/CE del Parlamento
+europeo e del Consiglio del 23 settembre 1997
+(GU L 277 del 10.10.1997, pag. 24)
+Direttiva del Consiglio del 17 maggio 1979 concernente il ravvicinamento delle legislazioni degli Stati
+membri relative all’omologazione dei dispositivi di
+illuminazione e di segnalazione luminosa dei trattori
+agricoli o forestali a ruote (79/532/CEE), modificata
+da ultimo dalla direttiva 97/54/CE del Parlamento
+europeo e del Consiglio del 23 settembre 1997
+(GU L 277 del 10.10.1997, pag. 24)
+Direttiva del Consiglio del 17 maggio 1979
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al dispositivo di rimorchio e alla
+retromarcia dei trattori agricoli o forestali a ruote
+(79/533/CEE), modificata da ultimo dalla direttiva
+97/54/CE del Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 25 giugno 1979
+concernente il ravvicinamento delle legislazioni degli
+Stati membri relative ai dispositivi di protezione in
+caso di capovolgimento dei trattori agricoli o forestali
+a ruote (prove statiche) (79/622/CEE), modificata da
+ultimo dalla direttiva 88/413/CEE della Commissione
+del 22 giugno 1988 (GU L 200 del 26.7.1988,
+pag. 32)
+Direttiva del Consiglio del 24 giugno 1980 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative allo spazio di manovra, ai mezzi di accesso al
+posto di guida, nonché agli sportelli ed ai finestrini
+dei trattori agricoli o forestali a ruote (80/720/CEE),
+modificata da ultimo dalla direttiva 97/54/CE del
+Parlamento europeo e del Consiglio del 23 settembre
+1997 (GU L 277 del 10.10.1997, pag. 24)
+
+132
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 26 maggio 1986 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle prese di forza dei trattori agricoli e forestali a ruote ed alla relativa protezione (86/297/CEE),
+modificata da ultimo dalla direttiva 97/54/CE del
+Parlamento europeo e del Consiglio del
+23 settembre 1997 (GU L 277 del 10.10.1997,
+pag. 24)
+Direttiva del Consiglio del 26 maggio 1986 relativa ai
+dispositivi di protezione, del tipo a due montanti
+posteriori, in caso di capovolgimento dei trattori
+agricoli o forestali a ruote a carreggiata stretta
+(86/298/CEE), modificata da ultimo dalla direttiva
+89/682/CEE del Consiglio del 21 dicembre 1989
+(GU L 398 del 30.12.1989, pag. 29)
+Direttiva del Consiglio del 24 luglio 1986 relativa
+all’installazione, all’ubicazione, al funzionamento e
+all’identificazione dei comandi dei trattori agricoli o
+forestali a ruote (86/415/CEE), modificata da ultimo
+dalla direttiva 97/54/CE del Parlamento europeo e del
+Consiglio del 23 settembre 1997 (GU L 277 del
+10.10.1997, pag. 24)
+Direttiva del Consiglio del 25 giugno 1987 relativa ai
+dispositivi di protezione, in caso di capovolgimento
+dei trattori agricoli o forestali a ruote, a carreggiata
+stretta, montati anteriormente (87/402/CEE),
+modificata da ultimo dalla direttiva 89/681/CEE del
+Consiglio del 21 dicembre 1989 (GU L 398 del
+30.12.1989, pag. 27)
+Direttiva del Consiglio del 21 dicembre 1988 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative a taluni elementi e caratteristiche dei trattori
+agricoli o forestali a ruote (89/173/CEE), modificata
+da ultimo dalla direttiva 97/54/CE del Parlamento
+europeo e del Consiglio del 23 settembre 1997
+(GU L 277 del 10.10.1997, pag. 24)
+
+Svizzera
+
+Ordinanza del 19 giugno 1995 concernente le
+esigenze tecniche per i trattori agricoli
+(RU 1995 4171)
+Ordinanza del 19 giugno 1995 concernente l’approvazione del tipo di veicolo stradale
+(RU 1995 3997)
+
+133
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Sezione II
+Organismi di valutazione della conformità
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+del presente allegato, una lista delle autorità competenti in materia di omologazione,
+dei servizi tecnici e degli organi di collaudo.
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Justice
+Il Governo del Liechtenstein70
+Ministry of Transport and Communication
+
+Svizzera:
+
+Autorità competenti in materia di omologazione
+Ufficio federale delle strade, Sezione delle omologazioni
+CH 3003 Berna
+
+Sezione III
+Autorità designatrici
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+70
+
+71
+
+134
+
+Ministry of Justice
+Il Governo del Liechtenstein71
+Per l’omologazione, taluni elementi e caratteristiche, la
+velocità massima per costruzione e alle piattaforme di carico,
+i retrovisori, il campo di visibilità e i tergicristalli, il
+dispositivo di sterzo, la soppressione delle perturbazioni
+radioelettriche prodotte dai motori ad accensione comandata,
+la frenatura, le misure da prendere contro le emissioni di
+agenti inquinanti provenienti da motori diesel, l’installazione
+di dispositivi di illuminazione e di segnalazione luminosa,
+l’omologazione dei dispositivi di illuminazione e di segnalazione luminosa, i dispositivi di rimorchio e di retromarcia,
+l’installazione, l’alloggiamento, il funzionamento e
+l’identificazione dei comandi, taluni elementi e caratteristiche dei trattori a ruote:
+Ministry of Transport and Communication
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+0.632.31
+
+AELS. Conv.
+
+Per i sedili per accompagnatori, il livello sonoro all’orecchio
+dei conducenti, i dispositivi di protezione in caso di capovolgimento, il sedile del conducente, lo spazio di manovra, i
+mezzi di accesso al posto di guida nonché agli sportelli e ai
+finestrini, le prese di forza, i dispositivi di protezione, del
+tipo a due montanti posteriori, in caso di capovolgimento dei
+trattori a carreggiata stretta, i dispositivi di protezione, montati anteriormente, in caso di capovolgimento dei trattori a
+carreggiata stretta
+Ministry of Labour and Government Administration
+Svizzera:
+
+Ufficio federale delle strade
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Per la designazione degli organismi di valutazione della conformità, le autorità
+designatrici fanno riferimento alle loro disposizioni legislative, regolamentari e
+amministrative figuranti alla sezione I.
+
+Sezione V
+Disposizioni aggiuntive
+Scambio di informazioni
+Le autorità competenti degli Stati AELS parti allo SEE e della Svizzera si comunicano reciprocamente i veicoli, i dispositivi e i sistemi conformi (art. 5 e 6, direttiva
+74/150/CEE) e non conformi (art. 8, direttiva 74/150/CEE) immessi sul mercato.
+
+Capitolo 14
+Buona pratica di laboratorio (Good Laboratory Practice)
+Campo d’applicazione e prodotti contemplati
+Le disposizioni del presente capitolo settoriale si applicano alle prove a norma della
+GLP dei prodotti chimici, siano essi sostanze o preparati, contemplati dalle disposizioni legislative, regolamentari e amministrative di cui alla sezione I. Ai fini del
+presente capitolo, non si applicano le disposizioni dell’articolo 4 del presente allegato relative all’origine.
+Se non si forniscono definizioni specifiche, si applicano le definizioni dei «principi
+OCSE della buona pratica di laboratorio» [allegato II della decisione del Consiglio
+OCSE del 12 maggio 1981 C(81)30(final)], delle «guide alle procedure di controllo
+di conformità della buona pratica di laboratorio» [allegato 1 della decisione/raccomandazione del Consiglio dell’OCSE del 2 ottobre 1989 C(89)87 (final)] e dei
+
+135
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+documenti consensuali GLP, Serie OCSE sui principi della buona pratica di laboratorio e controllo di conformità, e tutti i relativi emendamenti.
+Gli Stati membri riconoscono l’equivalenza dei rispettivi programmi di controllo di
+conformità della buona pratica di laboratorio conformi alle suddette decisioni e
+raccomandazioni dell’OCSE e alle procedure e ai principi legislativi, regolamentari
+e amministrativi di cui alla sezione IV.
+Gli Stati membri accettano reciprocamente gli studi e i dati che ne derivano, prodotti
+dai centri di prova degli altri Stati membri di cui alla sezione II a condizione che essi
+partecipino al programma di controllo di conformità alla buona pratica di laboratorio
+di tale Stato membro conformemente ai principi e alle disposizioni di cui sopra.
+Gli Stati membri accettano reciprocamente le conclusioni delle valutazioni degli
+studi e delle ispezioni dei centri di prova svolte dalle autorità di controllo di cui alla
+sezione III.
+
+Sezione I
+Disposizioni legislative, regolamentari e amministrative
+Per quanto riguarda le prove dei prodotti chimici conformemente alla GLP, si applicano le parti pertinenti delle disposizioni legislative, regolamentari e amministrative
+elencate qui di seguito.
+Disposizioni di cui all’articolo 1 paragrafo 1
+Stati AELS parti allo SEE
+
+136
+
+Additivi in alimenti per animali:
+Direttiva del Consiglio del 18 aprile 1983 che
+stabilisce linee direttrici per la valutazione di alcuni
+prodotti utilizzati nell’alimentazione degli animali
+(83/228/CEE) (GU L 126 del 13.5.1983, pag. 23)
+emendata successivamente e integrata nell’Accordo
+SEE
+Direttiva del Consiglio del 16 febbraio 1987 che fissa
+le linee direttrici per la valutazione degli additivi
+nell’alimentazione degli animali (87/153/CEE),
+(GU L 64 del 7.2.1987, pag. 19) emendata
+successivamente e integrata nell’Accordo SEE
+Prodotti alimentari:
+Direttiva del Consiglio del 14 giugno 1989 relativa al
+controllo ufficiale dei prodotti alimentari 89/397/CEE
+(GU L 186 del 30.6.1989, pag. 23) emendata
+successivamente e integrata nell’Accordo SEE
+Direttiva del Consiglio del 29 ottobre 1993
+riguardante misure supplementari in merito al
+controllo ufficiale dei prodotti alimentari
+(93/99/CEE) (GU L 290 del 24.11.1993, pag. 14)
+emendata successivamente e integrata nell’Accordo
+SEE
+
+0.632.31
+
+AELS. Conv.
+
+Cosmetici:
+Direttiva del Consiglio del 14 giugno 1993 recante
+sesta modifica della direttiva 76/768/CEE concernente il ravvicinamento delle legislazioni degli Stati
+membri relative ai prodotti cosmetici (93/35/CEE)
+(GU L 151 del 23.6.1993, pag. 32) emendata
+successivamente e integrata nell’Accordo SEE
+Svizzera
+
+Non ci sono disposizioni legislative relative alla GLP
+
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+Prodotti chimici (nuovi ed esistenti):
+Direttiva del Consiglio del 18 dicembre 1986 concernente il ravvicinamento delle disposizioni legislative,
+regolamentari e amministrative relative
+all’applicazione dei principi di buone prassi di
+laboratorio e al controllo della loro applicazione per
+le prove sulle sostanze chimiche (87/18/CEE)
+(GU L 15 del 17.1.1987, pag. 29)
+Direttiva del Consiglio del 30 aprile 1992 recante
+settima modifica della direttiva 67/548/CEE
+concernente il ravvicinamento delle disposizioni
+legislative, regolamentari e amministrative relative
+alla classificazione, all’imballaggio e all’etichettatura
+delle sostanze pericolose (92/32/CEE) (GU L 154 del
+5.6.1992, pag. 1)
+Direttiva del Consiglio del 7 giugno 1988 per il
+ravvicinamento delle disposizioni legislative,
+regolamentari e amministrative degli Stati membri
+relative alla classificazione, all’imballaggio e
+all’etichettatura dei preparati pericolosi (88/379/CEE)
+(GU L 187 del 16.7.1988, pag. 14)
+Regolamento del Consiglio del 23 marzo 1993
+relativo alla valutazione e al controllo dei rischi
+presentati dalle sostanze esistenti (793/93/CEE)
+(GU L 84 del 5.4.1993, pag. 1)
+Prodotti medicinali:
+Direttiva del Consiglio del 22 dicembre 1986 che
+modifica la direttiva 75/318/CEE per il
+ravvicinamento delle legislazioni degli Stati membri
+riguardanti le norme e i protocolli analitici,
+tossico-farmacologici e clinici in materia di prove
+delle specialità medicinali (87/19/CEE) (GU L 15 del
+17.1.1987, pag. 31)
+
+137
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Direttiva del Consiglio, del 22 dicembre 1986 che
+modifica la direttiva 65/65/CEE per il ravvicinamento
+delle disposizioni legislative, regolamentari ed
+amministrative relative alle specialità medicinali
+(87/21/CEE) (GU L 15 del 17.1.1987, pag. 36)
+Direttiva della Commissione del 19 luglio 1991 che
+modifica l’allegato della direttiva 75/318/CEE del
+Consiglio relativa al ravvicinamento delle legislazioni
+degli Stati membri riguardanti le norme ed i
+protocollo analitici, tossico-farmacologici e clinici in
+materia di sperimentazione dei medicinali
+(91/507/CEE) (GU L 270 del 26.9.1991, pag. 32)
+Medicamenti veterinari:
+Direttiva del Consiglio del 22 dicembre 1986 che
+modifica la direttiva 81/852/CEE per il
+ravvicinamento delle legislazioni degli Stati membri
+relative alle norme a ai protocolli analitici,
+tossico-farmacologici e clinici in materia di prove
+effettuate su medicinali veterinari (87/20/CEE)
+(GU L 15 del 17.1.1987, pag. 34)
+Direttiva della Commissione del 20 marzo 1992, che
+modifica l’allegato della direttiva 81/852/CEE del
+Consiglio per il ravvicinamento delle legislazioni
+degli Stati membri relative alle norme e ai protocolli
+analitici, tossico-farmacologici e clinici in materia di
+prove effettuate su medicinali veterinari (92/18/CEE)
+(GU L 97 del 10.4.1992, pag. 1)
+Prodotti fitosanitari:
+Direttiva del Consiglio del 15 luglio 1991 relativa
+all’immissione in commercio dei prodotti fitosanitari
+(91/414/CEE) (GU L 230 del 19.8.1991, pag. 1)
+Direttiva della Commissione del 27 luglio 1993
+recante modifica alla direttiva 91/414/CEE del
+Consiglio relativa all’immissione in commercio dei
+fitosanitari (93/71/CEE) (GU L 221 del 31.8.1993,
+pag. 27).
+Direttiva della Commissione del 14 luglio 1995 che
+modifica la direttiva 91/414/CEE del Consiglio relativa all’immissione in commercio dei prodotti fitosanitari (95/35/CE) (GU L 172 del 22.7.1995, pag. 6).
+Svizzera
+
+138
+
+Legge federale del 7 ottobre 1983 sulla protezione
+dell’ambiente (RU 1984 1122), modificata da ultimo
+il 21 dicembre 1995 (RU 1997 1155)
+Ordinanza del 9 giugno 1986 sulle sostanze
+pericolose per l’ambiente (RU 1986 1254),
+modificata da ultimo il 4 novembre 1998
+(RU 1999 39)
+
+0.632.31
+
+AELS. Conv.
+
+Legge federale del 21 marzo 1969 sul commercio dei
+veleni (RU 1972 430), modificata da ultimo il
+21 dicembre 1995 (RU 1997 1155)
+Ordinanza del 19 settembre 1983 sui veleni
+(RU 1983 1387), modificata da ultimo il
+4 novembre 1998 (RU 1999 56)
+Regolamenti del 25 maggio 1972 per l’applicazione
+della convenzione intercantonale per il controllo dei
+medicamenti, modificati da ultimo il
+23 novembre 1995
+
+Sezione II
+Organismi di valutazione della conformità
+Ai fini del presente capitolo settoriale, per «organismi di valutazione della conformità» si intendono i centri di prova riconosciuti nel quadro del programma di controllo
+GLP di ciascuno Stato membro.
+Il Comitato compila e aggiorna, conformemente alla procedura di cui all’articolo 11
+dell’allegato, in base alle informazioni fornite dagli Stati membri conformemente
+alla sezione V del presente capitolo, un elenco dei centri di prova risultati conformi
+ai principi GLP.
+
+Sezione III
+Autorità designatrici
+Ai fini del presente capitolo settoriale, per «autorità designatrici» si intendono le
+autorità di controllo ufficiali GLP.
+Stati AELS parti allo SEE:
+Islanda
+Liechtenstein
+Norvegia
+
+Ministry of Industry and Commerce
+Il Governo del Liechtenstein72
+The Norwegian Metrology Accreditation Service
+
+Svizzera:
+
+Autorità competenti in materia di omologazione
+Ufficio federale delle strade, Sezione delle omologazioni
+CH 3003 Berna
+Studi ambientali su tutti i prodotti
+Ufficio federale dell’ambiente, delle foreste e del paesaggio
+CH-3003 Berna
+
+72
+
+Il Governo del Liechtenstein è autorizzato a nominare a una data ulteriore gli organi
+nazionali specifici appropriati dell’amministrazione che saranno responsabili per
+la designazione degli organismi di valutazione della conformità.
+
+139
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Studi sanitari sui prodotti farmaceutici
+Ufficio intercantonale per il controllo dei medicamenti
+(OICM)
+Erlachstrasse 8
+Casella postale
+CH-3000 Berna 9
+Studi sanitari su tutti i prodotti tranne i prodotti
+farmaceutici
+Ufficio federale della sanità pubblica
+Divisione prodotti chimici
+CH-3003 Berna
+
+Sezione IV
+Principi particolari per la designazione degli organismi di valutazione
+della conformità
+Ai fini del presente capitolo settoriale, per «designazione degli organismi di valutazione della conformità» si intende la procedura tramite la quale le autorità di controllo GLP riconoscono che i centri di prova sono conformi ai principi GLP. A tal fine,
+esse applicano i principi e le procedure delle loro disposizioni elencate qui di seguito, che sono riconosciuti equivalenti e conformi ai summenzionati atti del Consiglio
+dell’OCSE C(81)30 (final) e C(89)87 (final):
+Stati AELS parti allo SEE
+
+Direttiva del Consiglio del 18 dicembre 1986
+concernente il ravvicinamento delle disposizioni
+legislative, regolamentari e amministrative relative
+all’applicazione dei principi di buone prassi di
+laboratorio e al controllo della loro applicazione per
+le prove sulle sostanze chimiche (87/18/CEE)
+(GU L 15 del 17.1.1987, pag. 29)
+Direttiva del Consiglio del 9 giugno 1988
+concernente l’ispezione e la verifica della buona
+prassi di laboratorio (GLP) (88/320/CEE) (GU L 145
+dell’11.6.1988, pag. 35)
+Direttiva della Commissione del 18 dicembre 1989
+che adatta al progresso tecnico l’allegato della
+direttiva 88/320/CEE del Consiglio concernente
+l’ispezione e la verifica della buona prassi di
+laboratorio (GLP) (90/18/CEE) (GU L 11 del
+13.1.1990, pag. 37)
+
+Svizzera:
+
+Legge federale del 7 ottobre 1983 sulla protezione
+dell’ambiente (RU 1984 1122), modificata da ultimo
+il 21 dicembre 1995 (RU 1197 1155)
+
+140
+
+0.632.31
+
+AELS. Conv.
+
+Ordinanza del 9 giugno 1986 sulle sostanze
+pericolose per l’ambiente (RU 1986 1254),
+modificata da ultimo il 4 novembre 1998
+(RU 1999 39)
+Legge federale del 21 marzo 1969 sul commercio dei
+veleni (RU 1972 435), modificata da ultimo il
+21 dicembre 1995 (RU 1197 1155)
+Ordinanza del 19 settembre 1983 sui veleni
+(RU 1983 1387), modificata da ultimo il
+4 novembre 1998 (RU 1999 56)
+Procedure e principi relativi alle GLP in Svizzera,
+DFI/ UICM, marzo 1986
+
+Sezione V
+Disposizioni aggiuntive
+1. Scambio di informazioni
+Conformemente all’articolo 12 del presente allegato, gli Stati membri si forniscono
+in particolare, almeno una volta l’anno, un elenco dei centri di prova che, alla luce
+dei risultati delle ispezioni e delle verifiche degli studi, risultano conformi alla buona
+pratica di laboratorio; gli Stati membri si comunicano inoltre le date di ispezione o di
+verifica e la loro situazione dal punto di vista della conformità.
+Conformemente all’articolo 6 del presente allegato, se un centro di prova di cui alla
+sezione II del presente capitolo settoriale che dichiara di applicare la buona pratica
+di laboratorio non risulta conforme a tale pratica in misura tale da rischiare di compromettere l’integrità o l’autenticità degli studi che effettua, gli Stati membri se ne
+danno reciprocamente e tempestivamente comunicazione.
+Gli Stati membri si forniscono reciprocamente ogni ulteriore informazione su
+un’ispezione o una verifica di uno studio di un centro di prova svolte in risposta ad
+una ragionevole richiesta di uno Stato membro.
+2. Ispezioni dei centri di prova
+Ciascuno Stato membro può chiedere ulteriori ispezioni o verifiche di studi dei
+centri di prova se vi è un dubbio documentato che una prova sia stata eseguita conformemente alla buona pratica di laboratorio.
+Se, in casi eccezionali, i dubbi persistono e lo Stato membro richiedente può giustificare una particolare preoccupazione, esso può designare, conformemente all’articolo 8 del presente allegato, uno o più esperti delle sue autorità di cui alla sezione III
+che partecipino ad un’ispezione del laboratorio o alla verifica di uno studio svolte
+dalle autorità dell’altro Stato membro.
+3. Riservatezza
+Conformemente alle disposizioni dell’articolo 52 della Convenzione, gli Stati membri rispettano la riservatezza di qualsiasi informazione portata a loro conoscenza ai
+sensi del presente capitolo settoriale o giunta a loro conoscenza nel quadro della
+141
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+partecipazione a un’ispezione o alla verifica di uno studio e che rientra nella definizione di segreto commerciale o informazione commerciale o finanziaria riservata.
+Essi trattano tali informazioni almeno con la stessa riservatezza con cui le tratta lo
+Stato membro che le fornisce e si assicurano che qualsiasi autorità cui le informazioni sono trasmesse le tratti allo stesso modo.
+4. Cooperazione
+Ai sensi dell’articolo 9 del presente allegato, ciascuno Stato membro può, a richiesta, partecipare in qualità di osservatore a un’ispezione di un centro di prova effettuata dalle autorità di un altro Stato membro con il consenso del centro di prova
+interessato al fine di assicurare una comprensione continuativa delle procedure di
+ispezione dell’altro Stato membro.
+
+Capitolo 15
+Ispezioni della buona pratica di fabbricazione (Good Manufacturing
+Practice, GMP) e certificazione delle partite dei medicinali
+Campo di applicazione e prodotti contemplati
+Le disposizioni del presente capitolo settoriale coprono tutti i medicinali prodotti
+industrialmente in Svizzera e negli Stati AELS parti allo SEE ed ai quali si applicano
+i requisiti della buona pratica di fabbricazione (Good Maufacturing Practice, GMP).
+Per i prodotti medicinali contemplati dal presente capitolo, ciascuno Stato membro
+riconosce le conclusioni delle ispezioni dei produttori eseguite dai servizi ispettivi
+competenti degli altri Stati membri e le relative autorizzazioni di fabbricazione
+rilasciate dalle autorità competenti degli altri Stati membri.
+I certificati di conformità dei produttori di ciascuna partita alle relative specificazioni sono riconosciuti dagli altri Stati membri senza ulteriori controlli all’importazione.
+Inoltre, i rilasci ufficiali delle partite eseguiti da un’autorità dello Stato membro
+esportatore sono riconosciuti dagli altri Stati membri.
+Per «medicinali» si intendono tutti i prodotti disciplinati dalla legislazione farmaceutica degli Stati AELS parti allo SEE e della Svizzera elencati nella sezione I del
+presente capitolo. La definizione del termine «medicinali» comprende tutti i prodotti
+per uso umano e veterinario, quali i prodotti farmaceutici chimici e biologici, immunologici, i radiofarmaci, i prodotti medicinali stabili derivati dal sangue umano o dal
+plasma umano, le pre-miscele per la preparazione di mangimi medicamentosi veterinari e, se del caso, vitamine, minerali, rimedi erboristici e medicinali omeopatici.
+La buona pratica di fabbricazione (GMP) è quella parte dell’assicurazione della
+qualità che garantisce che i prodotti siano costantemente realizzati e controllati nel
+rispetto delle norme di qualità adeguate all’uso cui sono destinati e secondo le prescrizioni concernenti l’autorizzazione per l’immissione in commercio nonché secondo le specifiche dei prodotti. Ai fini del presente capitolo, la GMP comprende il
+sistema con il quale il produttore riceve le specifiche del prodotto e del processo dal
+titolare o dal richiedente dell’autorizzazione per l’immissione in commercio e si
+142
+
+AELS. Conv.
+
+0.632.31
+
+accerta che il medicinale sia prodotto in conformità a tali specifiche (equivalente alla
+persona qualificata per la certificazione negli Stati AELS parti allo SEE).
+Per quanto riguarda i medicinali contemplati dalla legislazione della Svizzera nonché degli Stati AELS parti allo SEE, l’impresa produttrice può chiedere, ai fini del
+presente allegato, che il servizio di ispezione competente locale proceda a un’ispezione. La presente disposizione si applica, tra l’altro, alla produzione di prodotti
+intermedi e di ingredienti farmaceutici attivi e di prodotti destinati ad essere utilizzati in prove cliniche, nonché alle ispezioni prima dell’immissione in commercio. Le
+disposizioni operative sono illustrate in modo particolareggiato nella sezione III,
+paragrafo 3.
+Certificazione dei produttori
+Su richiesta di un esportatore, di un importatore o dell’autorità competente di un
+altro Stato membro, le autorità responsabili della concessione delle autorizzazioni di
+produzione e della supervisione della fabbricazione dei medicinali certificano che il
+produttore:
+–
+
+è adeguatamente autorizzato a produrre il medicinale in questione o ad eseguire l’operazione di produzione pertinente specificata;
+
+–
+
+è soggetto a periodiche ispezioni delle autorità;
+
+–
+
+soddisfa i requisiti nazionali di GMP riconosciuti equivalenti dagli Stati membri, elencati nella sezione I del presente capitolo. Qualora si utilizzino come riferimento requisiti GMP diversi, ciò dev’essere indicato nel certificato.
+
+I certificati specificano inoltre il sito (i siti) di fabbricazione (e gli eventuali laboratori di prova operanti in appalto).
+I certificati vengono rilasciati celermente, e il tempo richiesto non deve superare i 30
+giorni di calendario. In casi eccezionali, ad esempio quando si deve procedere a una
+nuova ispezione, il suddetto periodo può essere portato a 60 giorni.
+Certificazione delle partite
+Ciascuna partita esportata è accompagnata da un certificato di partita redatto dal
+fabbricante (autocertificazione) dopo un’esauriente analisi qualitativa, un’analisi
+quantitativa di tutti i costituenti attivi e tutte le altre prove o verifiche necessarie per
+garantire la qualità del prodotto conformemente ai requisiti dell’autorizzazione per
+l’immissione in commercio. Detto certificato attesta che la partita soddisfa le relative
+specifiche e viene conservato dall’importatore della partita che, a richiesta, lo mette
+a disposizione dell’autorità competente.
+Nel compilare un certificato, il produttore tiene conto delle disposizioni del sistema
+di certificazione OMS sulla qualità dei prodotti farmaceutici circolanti nel commercio internazionale in vigore. Il certificato riporta nel dettaglio le specifiche concordate del prodotto, il riferimento dei metodi analitici e i risultati delle analisi. Esso
+contiene inoltre una dichiarazione che la documentazione relativa alla lavorazione e
+al confezionamento della partita è stata esaminata e riscontrata conforme alle GMP.
+Il certificato di partita è firmato dalla persona responsabile del rilascio della partita
+per la vendita o per la fornitura, e cioè negli Stati AELS parti allo SEE dalla «persona qualificata» di cui all’articolo 21 della direttiva 75/319/CEE, e in Svizzera dalla
+143
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+persona responsabile di cui agli articoli 4 e 5 dell’ordinanza concernente i prodotti
+immunobiologici, agli articoli 4 e 5 dell’ordinanza concernente i prodotti immunobiologici per uso veterinario e all’articolo 10 delle direttive dell’UICM sulla produzione di medicamenti.
+Rilascio ufficiale delle partite
+Nei casi in cui si applica una procedura di rilascio ufficiale delle partite, il rilascio
+ufficiale delle partite effettuato da un’autorità dello Stato membro esportatore (elencata nella sezione II) è riconosciuto dagli altri Stati membri. Il produttore fornisce il
+certificato di rilascio ufficiale della partita.
+Per gli Stati AELS parti allo SEE, la procedura per il rilascio ufficiale delle partite è
+specificata nel documento «Control Authority Batch Release of Vaccines and Blood
+Products of 24 September 1998», e in diverse procedure specifiche per il rilascio
+delle partite. Per la Svizzera, la procedura per il rilascio ufficiale delle partite è
+specificata negli articoli 22–27 dell’ordinanza concernente i prodotti immunobiologici, negli articoli 20–25 dell’ordinanza concernente i prodotti immunobiologici per
+uso veterinario e negli articoli 4–6 delle direttive dell’UICM sul rilascio ufficiale
+delle partite.
+
+Sezione I
+Per quanto riguarda le GMP, si applicano le parti pertinenti delle disposizioni legislative, regolamentari e amministrative elencate qui di seguito. I requisiti di qualità di
+riferimento dei prodotti da esportare, ivi compresi il metodo di produzione e le specifiche del prodotto, sono tuttavia quelli della relativa autorizzazione all’immissione in
+commercio rilasciata dall’autorità competente dello Stato membro importatore.
+Disposizioni di cui all’articolo 1 paragrafo 2
+Stati AELS parti allo SEE
+
+73
+
+144
+
+Direttiva del Consiglio del 26 gennaio 1965 per il
+ravvicinamento delle disposizioni legislative,
+regolamentari ed amministrative relative alle specialità medicinali (65/65/CE), modificata da ultimo dalla
+direttiva 93/39/CE del Consiglio del 14 giugno 1993
+(GU L 214 del 24.8.1993, pag. 22)
+Direttiva del Consiglio del 20 maggio 1975 per il
+ravvicinamento delle disposizioni legislative,
+regolamentari e amministrative relative alle specialità
+medicinali (75/319/CEE), modificata da ultimo dalla
+direttiva 89/341/CEE del Consiglio del 3 maggio
+1989 (GU L 142 del 25.5.1989, pag. 11)73
+
+Il riferimento a tale disposizione nell’Acc. sul reciproco riconoscimento concluso parallelamente fra la Svizzera e la CE è errato. Le parti all’Acc. summenzionato
+hanno convenuto di correggere siffatto errore al momento del primo aggiornamento degli
+allegati, dopo l’entrata in vigore dell’Acc..
+
+AELS. Conv.
+
+0.632.31
+Direttiva del Consiglio del 28 settembre 1981 per il
+ravvicinamento delle legislazioni degli Stati membri
+relative ai medicamenti veterinari (81/851/CEE),
+come da ultimo emendata dalla direttiva 90/676/CEE
+del Consiglio del 13 dicembre 1990 (GU L 373 del
+31.12.1990, pag. 15)
+Direttiva della Commissione del 13 giugno 1991 che
+stabilisce i principi e le direttrici sulle buone prassi di
+fabbricazione dei medicinali per uso umano
+(91/356/CEE) (GU L 193 del 17.7.1991, pag. 30)
+Direttiva della Commissione del 23 luglio 1991 che
+stabilisce i principi e le direttrici sulle buone prassi di
+fabbricazione dei medicinali veterinari (91/412/CEE)
+(GU L 228 del 17.8.1991, pag. 70)
+Regolamento del Consiglio del 22 luglio 1993 che
+stabilisce le procedure comunitarie per
+l’autorizzazione e la vigilanza dei medicinali per uso
+umano e veterinario e che istituisce un’Agenzia
+europea di valutazione dei medicinali
+(n. 2309/93/CEE), modificato da ultimo dal regolamento della Commissione del 23 marzo 1998
+(n. 649/98/CE) (GU L 88 del 24.3.1998, pag. 7)
+Direttiva del Consiglio del 31 marzo 1992
+riguardante la distribuzione all’ingrosso dei
+medicinali per uso umano (92/25/CEE) (GU L 113
+del 30.4.1992, pag. 1) e Guida alla buona pratica di
+distribuzione
+Guida alle norme di buona fabbricazione, volume IV
+delle norme che disciplinano i medicinali nella
+Comunità europea
+
+Svizzera
+
+Legge federale del 6 ottobre 1989 sulla farmacopea
+(RU 1990 570)
+Ordinanza del 23 agosto 1989 sui prodotti immunobiologici (RU 1989 1797), modificata da ultimo il
+24 febbraio 1993 (RU 1993 963)
+Ordinanza del 22 giugno 1994 sulla radioprotezione
+(RU 1994 1947)
+Decreto federale del 22 marzo 1996 concernente il
+controllo del sangue, dei suoi derivati e degli espianti
+(RU 1996 2296)
+Ordinanza del 26 giugno 1996 concernente il
+controllo del sangue, dei suoi derivati e degli espianti
+(RU 1996 2309)
+Legge federale del 1° luglio 1966 sulle epizoozie
+(RU 1966 1621)
+Ordinanza del 27 giugno 1995 sui prodotti immunobiologici per uso veterinario (RU 1995 3805)
+145
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Convenzione intercantonale del 3 giugno 1971 per il
+controllo dei medicamenti (RU 1972 1026), come da
+ultimo emendata il 1° gennaio 1979 (RU 1979 252)
+Regolamenti del 25 maggio 1972 per l’applicazione
+della convenzione intercantonale per il controllo dei
+medicamenti, come da ultimo emendati il
+14 maggio 1998
+Direttive dell’UICM (Ufficio intercantonale per il
+controllo dei medicamenti) del 18 maggio 1995 sulla
+produzione dei medicamenti
+Direttive dell’UICM del 23 maggio 1985 sulla
+produzione di ingredienti farmaceutici attivi
+Direttive dell’UICM del 20 maggio 1976 relative alla
+vendita all’ingrosso dei medicamenti
+Direttive dell’UICM del 24 novembre 1994 relative al
+rilascio ufficiale delle partite
+Direttive dell’UICM del 19 maggio 1988 relative alla
+produzione e alla distribuzione di mangimi
+medicamentosi
+Direttive dell’UICM del 19 novembre 1998
+sull’ispezione dei fabbricanti di prodotti medicinali
+(direttive sulle ispezioni)
+
+Sezione II
+Organismi di valutazione della conformità
+Ai fini del presente capitolo, per «organismi di valutazione della conformità» si
+intendono i servizi ufficiali di ispezione GMP di ciascuno Stato membro.
+Stati AELS parti allo SEE:
+Islanda
+State Drug Inspectorate
+Lyfjaeftirlit rìkisins
+Eidistorg 15
+170 Seltjarnarnes
+Iceland
+Liechtenstein
+Amt für Lebensmittelkontrolle und Veterinärwesen
+Kontrollstelle für Arzneimittel
+Postplatz 2
+Postfach 37
+FL – 9494 Schaan
+Norvegia
+Norwegian Medicines Agency
+Pharmaceutical Inspectorate
+Sven Oftedals vei 6
+N – 0950 Oslo
+
+146
+
+0.632.31
+
+AELS. Conv.
+
+Svizzera:
+
+Ufficio federale della sanità pubblica, Divisione prodotti
+biologici, 3003 Berna (per i prodotti immunologici per uso
+umano)
+Istituto di virologia e immunoprofilassi, Centro di ricerche
+dell’Ufficio federale di veterinaria, 3147 Mittelhäusern
+(per i prodotti immunobiologici per uso umano)
+Ufficio intercantonale per il controllo dei medicamenti,
+3000 Berna 9 (per tutti gli altri prodotti medicinali per uso
+umano e veterinario)
+
+Sezione III
+Disposizioni aggiuntive
+1. Trasmissione dei rapporti di ispezione
+Su presentazione di una richiesta motivata, i servizi ispettivi competenti forniscono
+una copia dell’ultimo rapporto di ispezione del centro di produzione oppure, del
+centro di controllo, qualora le attività analitiche siano svolte su mandato all’esterno.
+La richiesta può riguardare un «rapporto di ispezione completo» o un «rapporto
+particolareggiato» (vedi oltre, n. 2). Ciascuno Stato membro tratta i suddetti rapporti
+di ispezione con il livello di riservatezza richiesto dallo Stato membro che li fornisce.
+Gli Stati membri provvedono affinché i rapporti di ispezione siano inoltrati entro 30
+giorni di calendario, periodo esteso a 60 giorni nel caso in cui si debba procedere a
+una nuova ispezione.
+2. Rapporti di ispezione
+Un «rapporto di ispezione completo» comprende un dossier generale d’impianto –
+«Site Master File» – (compilato dal produttore o dall’ispettorato) e un verbale
+dell’ispettorato. Un «rapporto particolareggiato» risponde a specifiche richieste
+relative a un’impresa formulate da un altro Stato membro.
+3. Riferimenti GMP
+(a) Le ispezioni dei produttori saranno eseguite sulla base delle GMP dello Stato
+membro esportatore (cfr. sezione I).
+(b) Per quanto riguarda i prodotti medicinali contemplati dalla legislazione farmaceutica dello Stato membro importatore, ma non da quella dello Stato
+membro esportatore, il servizio di ispezione localmente competente disposto
+ad effettuare un’ispezione delle operazioni di produzione pertinenti la esegue
+sulla base delle proprie GMP o, in assenza di specifici requisiti GMP, sulla
+base delle GMP applicabili dello Stato membro importatore.
+Per specifiche categorie di prodotti (quali i prodotti medicinali destinati ad
+essere utilizzati in prove cliniche o i materiali di partenza non limitati agli
+ingredienti farmaceutici attivi), l’equivalenza dei requisiti GMP sarà stabilita
+tramite una procedura che verrà adottata dal Comitato.
+
+147
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+4. Natura delle ispezioni
+(a) Le ispezioni periodiche volte a verificare il rispetto delle GMP da parte del
+produttore sono dette ispezioni GMP generali (o anche ispezioni ordinarie,
+periodiche o di routine).
+(b) Le ispezioni «di prodotto» o «di processo» (che possono eventualmente essere ispezioni «prima dell’immissione in commercio») si concentrano sulla
+produzione di uno o più prodotti o su uno o più processi e comprendono una
+valutazione della validità e della conformità di specifici aspetti del processo
+o del controllo descritti nell’autorizzazione all’immissione in commercio. Se
+necessario, si forniscono in via riservata all’ispettorato le informazioni pertinenti sul prodotto (il dossier della qualità concernente una richiesta, rispettivamente un’autorizzazione).
+5. Spese
+Il regime delle spese di ispezione/stabilimento dipende dal luogo in cui opera il
+produttore. Ai produttori ubicati sul territorio di un altro Stato membro non sono
+imputate spese di ispezione/stabilimento.
+6. Clausola di salvaguardia per le ispezioni
+Ciascuno Stato membro si riserva il diritto di svolgere le proprie ispezioni per motivi
+indicati a un altro Stato membro. Tali ispezioni devono essere comunicate preventivamente a tale altro Stato membro e, conformemente all’articolo 8 del presente
+allegato, sono eseguite congiuntamente dalle autorità competenti dei due Stati membri. Il ricorso alla presente clausola di salvaguardia dovrebbe costituire un’eccezione.
+7. Scambio di informazioni tra le autorità e ravvicinamento dei requisiti di qualità
+Conformemente alle disposizioni generali del presente allegato, gli Stati membri si
+scambiano tutte le informazioni necessarie per il reciproco riconoscimento delle
+ispezioni.
+Inoltre, le autorità competenti della Svizzera e degli Stati AELS parti allo SEE si
+tengono informate di ogni nuovo orientamento tecnico o nuova procedura d’ispezione. Gli Stati membri si consultano reciprocamente prima di adottarli e si sforzano
+di procedere verso il loro ravvicinamento.
+8. Formazione degli ispettori
+Conformemente all’articolo 9 del presente allegato, ai corsi di formazione per ispettori organizzati dalle autorità possono assistere gli ispettori degli altri Stati membri.
+Gli Stati membri si informano reciprocamente dei suddetti corsi.
+9. Ispezioni congiunte
+Conformemente all’articolo 12 del presente allegato, e di reciproca intesa tra gli
+Stati membri, si possono organizzare ispezioni congiunte. Dette ispezioni mirano a
+sviluppare una comprensione e interpretazione comune delle pratiche e dei requisiti.
+L’organizzazione e la forma di tali ispezioni saranno convenute tramite procedure
+approvate dal Comitato.
+148
+
+0.632.31
+
+AELS. Conv.
+
+10. Sistema di allerta
+Tra gli Stati membri si concorderanno dei punti di contatto per permettere alle
+autorità e ai produttori di informare le autorità degli altri Stati membri con
+l’opportuna tempestività in caso di qualità difettosa, ritiro delle partite, contraffazioni e altri problemi relativi alla qualità che possano richiedere ulteriori controlli o la
+sospensione della distribuzione della partita. Si concorderà una procedura di allerta
+particolareggiata.
+Ciascuno Stato membro provvede affinché qualsiasi sospensione o revoca (totale o
+parziale) di un’autorizzazione di produzione basata sulla non conformità con le
+GMP e che possa avere delle conseguenze sulla sanità pubblica venga comunicata
+agli altri Stati membri con l’adeguata diligenza.
+11. Punti di contatto
+Ai fini del presente allegato, i punti di contatto per qualsiasi questione tecnica, quali
+lo scambio di rapporti di ispezione, i corsi di formazione per ispettori e i requisiti
+tecnici, sono i seguenti:
+per gli Stati AELS parti allo SEE
+Islanda:
+State Drug Inspectorate
+Lyfjaeftirlit rìkisins
+Eidistorg 15
+170 Seltjarnarnes
+Iceland
+Liechtenstein:
+Amt für Lebensmittelkontrolle und Veterinärwesen
+Kontrollstelle für Arzneimittel
+Postplatz 2
+Postfach 37
+FL – 9494 Schaan
+Norvegia:
+Norwegian Medicines Agency
+Pharmaceutical Inspectorate
+Sven Oftedals vei 6
+N – 0950 Oslo
+per la Svizzera
+
+i servizi di ispezione GMP ufficiali elencati nella sezione II.
+
+12. Divergenze d’opinione
+Gli Stati membri fanno del loro meglio per risolvere eventuali divergenze d’opinione
+relative tra l’altro alla conformità dei produttori e alle conclusioni dei rapporti di
+ispezione. Le divergenze d’opinione irrisolte sono sottoposte al Comitato.
+
+149
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+Allegato I – Appendice 2
+
+Principi generali di designazione degli organismi di valutazione
+della conformità
+A. Requisiti e condizioni generali
+1. Nel contesto del presente allegato, le autorità designatrici rimangono le uniche
+responsabili delle competenze e delle capacità degli organismi che hanno designato
+e designano unicamente entità giuridicamente identificabili poste sotto la loro giurisdizione.
+2. Le autorità designatrici designano organismi di valutazione della conformità in
+grado di dimostrare tramite prove oggettive che comprendono i requisiti e le procedure di certificazione previsti dalle disposizioni legislative, regolamentari e amministrative di cui all’appendice 1 e applicabili allo specifico prodotto, alla categoria di
+prodotti o al settore per i quali detti organismi sono designati e che hanno
+l’esperienza e le competenze necessarie per applicare tali requisiti e procedure .
+3. La dimostrazione della competenza tecnica si basa sui seguenti elementi:
+–
+
+conoscenza tecnica delle categorie di prodotti, processi e servizi che l’organismo di valutazione della conformità è disposto a controllare;
+
+–
+
+comprensione delle norme tecniche e/o delle disposizioni legislative, regolamentari e amministrative specificate nella relativa designazione;
+
+–
+
+capacità materiale di svolgere una determinata attività di valutazione della
+conformità;
+
+–
+
+gestione adeguata di tale attività; e
+
+–
+
+qualsiasi altro elemento necessario per garantire che l’attività di valutazione
+della conformità sarà svolta in maniera adeguata in via continuativa.
+
+4. I criteri per la valutazione della competenza tecnica si basano, per quanto possibile, su documenti accettati a livello internazionale, in particolare sulla serie di norme
+EN 45000 o su norme equivalenti, nonché sugli opportuni documenti interpretativi.
+È chiaro comunque che detti documenti devono essere interpretati in modo da incorporare i diversi tipi di requisiti previsti dalle disposizioni legislative, regolamentari e
+amministrative applicabili.
+5. Gli Stati membri incoraggiano l’armonizzazione delle procedure di designazione
+e il coordinamento delle procedure di valutazione della conformità attraverso la
+cooperazione tra autorità designatrici e organismi di valutazione della conformità
+tramite incontri di coordinamento, partecipazione ad accordi di reciproco riconoscimento e riunioni di appositi gruppi di lavoro. Gli Stati membri incoraggiano inoltre
+gli organismi di accreditamento a partecipare ad accordi di reciproco riconoscimento.
+
+150
+
+AELS. Conv.
+
+0.632.31
+
+B. Sistema per verificare la competenza degli organismi di valutazione
+della conformità
+6. Per verificare la competenza tecnica degli organismi di valutazione della conformità, le autorità responsabili possono ricorrere a vari meccanismi per garantire un
+adeguato livello di fiducia tra gli Stati membri. Se necessario, uno Stato membro
+indica all’autorità designatrice i possibili modi per accertare la competenza tecnica.
+a)
+
+Accreditamento
+L’accreditamento costituisce una presunzione di competenza tecnica degli
+organismi di valutazione della conformità per l’applicazione dei requisiti
+stabiliti dagli altri Stati membri quando l’organismo di accreditamento competente:
+– rispetta le disposizioni pertinenti in vigore a livello internazionale (serie
+EN 45000 o Guide ISO/CEI); e
+– è firmatario di accordi multilaterali nel contesto dei quali è soggetto a
+valutazioni orizzontali, oppure
+– partecipa, operando sotto l’egida di un’autorità designatrice, e conformemente a modalità da stabilirsi, a programmi di confronto e di scambio delle esperienze tecniche, di modo da assicurare la continuità della
+fiducia nelle capacità tecniche degli organismi di accreditamento e degli
+organismi di valutazione della conformità. Detti programmi potranno
+comprendere valutazioni congiunte, programmi speciali di cooperazione o valutazioni della conformità.
+Se i criteri applicabili agli organismi di valutazione della conformità prevedono che essi valutino la conformità del prodotto, del processo o del servizio
+rispetto a norme o specifiche tecniche, le autorità designatrici possono utilizzare l’accreditamento come presunzione di competenza tecnica dell’organismo di valutazione della conformità, a condizione che esso consenta di valutare la capacità degli organismi di applicare dette norme o specifiche
+tecniche. La designazione si limita a tali compiti dell’organismo di valutazione della conformità.
+Se i criteri applicabili agli organismi di valutazione della conformità prevedono che essi valutino la conformità del prodotto, del processo o del servizio
+non direttamente rispetto a norme o specifiche tecniche, ma rispetto a requisiti generali (requisiti essenziali) le autorità designatrici possono utilizzare
+l’accreditamento come presunzione di competenza tecnica dell’organismo di
+valutazione della conformità, a condizione che esso contenga elementi che
+consentano di valutare la capacità dell’organismo di valutazione della conformità (conoscenza tecnica del prodotto, conoscenza del suo impiego, ecc.)
+di valutare l’osservanza di tali requisiti essenziali. La designazione si limita
+a tali compiti dell’organismo di valutazione della conformità.
+
+151
+
+0.632.31
+b)
+
+Ordinamento tariffale AELS
+
+Altre modalità
+In assenza di sistemi di accreditamento o per altri motivi le autorità responsabili chiedono agli organismi di valutazione della conformità di dimostrare
+la loro competenza in altro modo, ad esempio tramite:
+– la partecipazione ad accordi regionali o internazionali di reciproco riconoscimento o a sistemi di certificazione;
+– periodiche valutazioni dei pari, basate su criteri trasparenti e svolte con
+le competenze adeguate;
+– prove di capacità specifiche; o
+– confronti tra organismi di valutazione della conformità.
+
+C. Valutazione del sistema di verifica
+7. Una volta definito un sistema di verifica che consenta di valutare la competenza
+degli organismi di valutazione della conformità, gli altri Stati membri sono invitati a
+verificare che il sistema garantisca la conformità del processo di designazione ai
+propri requisiti giuridici. Tale verifica verte essenzialmente sulla pertinenza e
+sull’efficacia del sistema di verifica, più che sugli organismi di valutazione della
+conformità in quanto tali.
+
+D. Designazione formale
+8. Quando gli Stati membri presentano al Comitato le loro proposte di inclusione
+degli organismi di valutazione della conformità nelle appendici, essi trasmettono, per
+ciascun organismo, le seguenti informazioni:
+a)
+
+denominazione;
+
+b)
+
+indirizzo postale;
+
+c)
+
+numero di fax;
+
+d)
+
+capitolo settoriale, prodotti o categorie di prodotti, processi e servizi contemplati dalla designazione;
+
+e)
+
+procedure di valutazione della conformità contemplate dalla designazione;
+
+f)
+
+mezzi utilizzati per accertare la competenza dell’organismo.
+
+152
 
 0.632.31
 
@@ -5781,22 +9068,22 @@ Convenzioni internazionali
 incombono loro in virtù degli accordi internazionali dei quali sono parte, e segnatamente le convenzioni multilaterali seguenti:
 –
 
-l’Accordo dell’OMC del 15 aprile 199438 sugli aspetti dei diritti di proprietà
+l’Accordo dell’OMC del 15 aprile 199474 sugli aspetti dei diritti di proprietà
 intellettuale attinenti al commercio (Accordo TRIPS);
 
 –
 
 la Convenzione di Parigi del 20 marzo 1883 per la protezione della proprietà
-industriale (Atto di Stoccolma, 196739);
+industriale (Atto di Stoccolma, 196775);
 
 –
 
 la Convenzione di Berna del 9 settembre 1886 per la protezione delle opere
-letterarie e artistiche (Atto di Parigi, 197140); e
+letterarie e artistiche (Atto di Parigi, 197176); e
 
 –
 
-la Convenzione internazionale del 26 ottobre 196141 sui diritti degli artisti
+la Convenzione internazionale del 26 ottobre 196177 sui diritti degli artisti
 interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di
 Roma).
 
@@ -5804,7 +9091,7 @@ Roma).
 s’impegnano ad aderirvi prima del 1°° gennaio 2005:
 –
 
-l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali42;
+l’Atto di Ginevra (1999) relativo all’Accordo dell’Aja concernente la registrazione internazionale dei disegni e modelli industriali78;
 
 –
 
@@ -5818,11 +9105,11 @@ il Trattato dell’OMPI sulle interpretazioni ed esecuzioni e sui fonogrammi
 3. Gli Stati membri, su richiesta di uno di essi, convengono di avviare rapidamente
 le consultazioni di esperti in merito alle attività relative alle convenzioni internazionali summenzionate o alle convenzioni future che concernono l’armonizzazione,
 l’amministrazione e il rispetto dei diritti di proprietà intellettuale, nonché alle attività
-38
-39
-40
-41
-42
+74
+75
+76
+77
+78
 
 RS 0.632.20, All. 1C
 RS 0.232.04
@@ -5830,7 +9117,7 @@ RS 0.231.15
 RS 0.231.171
 RS 0.232.121.4
 
-89
+153
 
 0.632.31
 
@@ -5847,7 +9134,7 @@ Gli Stati membri assicurano nelle loro leggi nazionali almeno ciò che segue:
 a)
 
 la protezione adeguata e effettiva dei brevetti d’invenzione in tutti i settori
-tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197343
+tecnologici. Per il Liechtenstein e la Svizzera significa protezione a un livello corrispondente a quello previsto nella Convenzione del 5 ottobre 197379
 sul brevetto europeo, come applicata nel diritto nazionale. Per l’Islanda e la
 Norvegia, significa protezione a un livello corrispondente a quello previsto
 nell’Accordo del 2 maggio 1992 sullo Spazio economico europeo, come applicato nel diritto nazionale;
@@ -5881,9 +9168,9 @@ Gli Stati membri assicurano nelle loro leggi nazionali i mezzi adeguati e effett
 la protezione delle indicazioni geografiche, ivi comprese le denominazioni d’origine,
 in relazione a tutti i prodotti e servizi.
 
-43
+79
 
-90
+154
 
 RS 0.232.142.2
 
@@ -5907,13 +9194,13 @@ Gli Stati membri fanno in modo che le loro leggi nazionali contengano disposizio
 di tutela dei diritti di proprietà intellettuale di un livello identico a quello previsto
 dall’Accordo TRIPS, segnatamente agli articoli 41–61.
 
-91
+155
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato K44
+Allegato K80
 
 Libera circolazione delle persone
 (Capitolo VIII della Convenzione)
@@ -5961,25 +9248,23 @@ Diritto di soggiorno e di accesso a un’attività economica
 
 Il diritto di soggiorno e di accesso a un’attività economica è garantito fatte salve le
 disposizioni dell’articolo 10 e conformemente alle disposizioni dell’appendice 1.
-
-44
-
-92
-
-Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
-(RU 2007 4553) ed il 27 nov. 2007, in vigore per la Svizzera dal 1° gen. 2008
-(RU 2009 605).
-
-0.632.31
-
-AELS. Conv.
-
 Art. 5
 
 Prestazione di servizi
 
 1. Fatti salvi altri accordi specifici tra gli Stati membri relativi alla prestazione di
 servizi (compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché
+80
+
+156
+
+Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
+(RU 2007 4553) ed il 27 nov. 2007, in vigore dal 1° gen. 2008 (RU 2009 605).
+
+0.632.31
+
+AELS. Conv.
+
 copra la prestazione di servizi), un prestatore di servizi, comprese le società conformemente alle disposizioni dell’appendice 1, gode del diritto di fornire, sul territorio
 di uno Stato membro, un servizio per una prestazione di durata non superiore a
 90 giorni di lavoro effettivo per anno civile.
@@ -6033,12 +9318,6 @@ d)
 
 il diritto di soggiorno dei membri della famiglia, qualunque sia la loro nazionalità;
 
-93
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 e)
 
 il diritto dei membri della famiglia di esercitare un’attività economica, qualunque sia la loro nazionalità;
@@ -6047,14 +9326,18 @@ f)
 
 il diritto di acquistare immobili nella misura in cui ciò sia collegato all’esercizio dei diritti conferiti dal presente allegato;
 
+157
+
+0.632.31
 g)
+
+Art. 8
+
+Ordinamento tariffale AELS
 
 durante il periodo transitorio, il diritto, al termine di un’attività economica o
 di un soggiorno sul territorio di uno Stato membro, di ritornarvi per esercitare un’attività economica, nonché il diritto alla trasformazione di un titolo
 temporaneo di soggiorno in titolo permanente.
-
-Art. 8
-
 Coordinamento dei sistemi di sicurezza sociale
 
 Conformemente all’appendice 2, gli Stati membri disciplinano il coordinamento dei
@@ -6096,22 +9379,24 @@ Art. 10
 
 Disposizioni transitorie ed evoluzione dell’allegato
 
-1. Durante i cinque45 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
+1. Durante i cinque81 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
+dall’altra, sulla libera circolazione delle persone82 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
+per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
+di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 
-45
+81
+82
 
-94
+158
 
 Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente
 nell’Acc. tra la Svizzera e la CE.
+RS 0.142.112.681
 
 AELS. Conv.
 
 0.632.31
 
-dall’altra, sulla libera circolazione delle persone46 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
-per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
-di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono
 soggetti a limitazioni quantitative.
 A decorrere dall’inizio del sesto anno, cessa l’applicazione di tutti i contingenti nei
@@ -6140,20 +9425,17 @@ senza che possa essere contestato loro l’esaurimento dei contingenti. I titola
 carta di soggiorno di durata uguale o superiore a un anno hanno automaticamente
 diritto alla proroga della propria carta di soggiorno. Di conseguenza, a decorrere
 dall’entrata in vigore dell’allegato questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone specificati nelle disposizioni di base del presente allegato, in particolare all’articolo 7.
-46
+6. La Svizzera comunica regolarmente e tempestivamente al Consiglio le statistiche
+e le informazioni utili, comprese le misure d’applicazione delle disposizioni del
+paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esaminata.
+7. Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
 
-RS 0.142.112.681
-
-95
+159
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-6. La Svizzera comunica regolarmente e tempestivamente al Consiglio le statistiche
-e le informazioni utili, comprese le misure d’applicazione delle disposizioni del
-paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esaminata.
-7. Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
 8. Le disposizioni transitorie in materia di sicurezza sociale e di trasferimento dei
 contributi ai fondi per la disoccupazione sono disciplinate dai protocolli l, 2 e 3
 all’appendice 2.
@@ -6199,14 +9481,15 @@ In caso di gravi difficoltà di ordine economico o sociale, il Comitato si riuni
 richiesta di uno Stato membro, al fine di esaminare le misure adeguate per porre
 rimedio alla situazione. Il Consiglio può decidere le misure da adottare entro
 60 giorni dalla data della richiesta. Tale termine può essere prorogato dal Consiglio.
-96
+La portata e la durata delle misure si limitano a quanto strettamente indispensabile
+per porre rimedio alla situazione. Le misure scelte devono perturbare il meno possibile il funzionamento del presente allegato.
+
+160
 
 0.632.31
 
 AELS. Conv.
 
-La portata e la durata delle misure si limitano a quanto strettamente indispensabile
-per porre rimedio alla situazione. Le misure scelte devono perturbare il meno possibile il funzionamento del presente allegato.
 Art. 16
 
 Riferimento al diritto comunitario
@@ -6250,15 +9533,15 @@ luogo di residenza.
 3. Nessun elemento del presente allegato vieta agli Stati membri di adottare o di
 applicare misure volte a garantire l’imposizione, il pagamento o il recupero effettivo
 delle imposte o a prevenire l’evasione fiscale conformemente alle disposizioni della
-97
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 normativa tributaria nazionale o agli accordi volti a evitare la doppia imposizione tra
 gli Stati membri, oppure altre intese fiscali.
+
+161
+
+0.632.31
 Art. 20
+
+Ordinamento tariffale AELS
 
 Relazione con gli accordi bilaterali in settori diversi dalla sicurezza
 sociale e dalla doppia imposizione
@@ -6275,7 +9558,7 @@ Diritti acquisiti
 In caso di denuncia o di mancato rinnovo, i diritti acquisiti dai privati restano immutati. Gli Stati membri decideranno di comune accordo sul seguito da dare ai diritti in
 fase di acquisizione.
 
-98
+162
 
 0.632.31
 
@@ -6322,7 +9605,7 @@ I cittadini degli Stati membri hanno altresì il diritto di recarsi in un altro 
 un impiego e soggiornarvi per un periodo ragionevole, che può essere di sei mesi,
 che consenta loro di informarsi in merito alle offerte di lavoro corrispondenti alle
 loro qualifiche professionali e di prendere, all’occorrenza, le misure necessarie per
-99
+163
 
 0.632.31
 
@@ -6384,7 +9667,7 @@ per le persone a carico, un documento rilasciato dall’autorità competente
 dello Stato d’origine o di provenienza, da cui risulti che sono a carico della
 persona di cui al paragrafo 1 o che convivono con essa in detto Stato.
 
-100
+164
 
 0.632.31
 
@@ -6409,7 +9692,7 @@ economica.
 2. Conformemente all’articolo 16 dell’allegato, si fa riferimento al regolamento
 (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24) e alla direttiva 75/34/CEE (GU L 14
 del 1975, pag. 10), come incorporati nell’Accordo SEE e nell’Accordo Svizzera-CE
-sulla libera circolazione delle persone e in vigore il 21 giugno 199947.
+sulla libera circolazione delle persone e in vigore il 21 giugno 199983.
 Art. 5
 
 Ordine pubblico
@@ -6432,11 +9715,11 @@ Disciplina del soggiorno
 lavoratore dipendente) che occupa un impiego di durata uguale o superiore a un
 anno al servizio di un datore di lavoro dello Stato ospitante riceve una carta di soggiorno della durata di almeno cinque anni a decorrere dalla data del rilascio, automaticamente rinnovabile per almeno cinque anni. In occasione del primo rinnovo, la
 validità della carta di soggiorno può essere limitata, per un periodo non inferiore a
-47
+83
 
 RS 0.142.112.681
 
-101
+165
 
 0.632.31
 
@@ -6491,7 +9774,7 @@ Mobilità professionale e geografica
 1. I lavoratori dipendenti hanno diritto alla mobilità professionale e geografica su
 tutto il territorio dello Stato ospitante.
 
-102
+166
 
 0.632.31
 
@@ -6532,7 +9815,7 @@ cui necessita.
 Nella regione in cui è occupato detto lavoratore può iscriversi, allo stesso titolo dei
 cittadini nazionali, negli elenchi dei richiedenti alloggio delle località ove tali elenchi esistono e gode dei vantaggi e delle precedenze che ne derivano.
 
-103
+167
 
 0.632.31
 
@@ -6588,7 +9871,7 @@ di un altro Stato membro e ritorna al luogo del proprio domicilio di norma ogni
 giorno o almeno una volta alla settimana.
 2. I frontalieri autonomi non hanno bisogno di una carta di soggiorno.
 
-104
+168
 
 0.632.31
 
@@ -6642,7 +9925,7 @@ ii) i lavoratori dipendenti, a prescindere dalla nazionalità, di un prestatore
 di servizi integrati nel mercato regolare del lavoro di uno Stato membro
 che sono distaccati per la prestazione di un servizio sul territorio di un
 altro Stato membro, fatte salve le disposizioni dell’articolo 1.
-105
+169
 
 0.632.31
 
@@ -6688,7 +9971,7 @@ Art. 21
 alle attività legate anche occasionalmente all’esercizio della pubblica autorità nello
 Stato membro interessato.
 
-106
+170
 
 0.632.31
 
@@ -6741,14 +10024,14 @@ a)
 di mezzi finanziari sufficienti per non dover ricorrere all’assistenza sociale
 durante il soggiorno;
 
-107
+171
 
 0.632.31
 b)
 
 Ordinamento tariffale AELS
 
-di un’assicurazione malattia che copra tutti i rischi48.
+di un’assicurazione malattia che copra tutti i rischi84.
 
 Qualora lo ritengano necessario, gli Stati membri possono esigere che la validità
 della carta di soggiorno sia riconfermata al termine dei primi due anni di soggiorno.
@@ -6784,9 +10067,9 @@ motivate dall’assolvimento di obblighi militari non infirmano la validità del
 8. Il diritto di soggiorno sussiste finché i beneficiari del medesimo soddisfano le
 condizioni di cui al paragrafo 1.
 
-48
+84
 
-108
+172
 
 In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
 domicilio nel Paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
@@ -6837,7 +10120,7 @@ esercitare un’attività economica. Una nuova carta di soggiorno viene rilascia
 purché il lavoratore dipendente dimostri di poter esercitare un’attività economica e
 che i limiti quantitativi previsti all’articolo 10 dell’allegato non siano raggiunti.
 
-109
+173
 
 0.632.31
 
@@ -6850,7 +10133,7 @@ membro può esigere, per rilasciare una carta di soggiorno iniziale, un contratt
 scritto o una proposta di contratto.
 3. a)
 
-Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata49, senza che
+Coloro che abbiano occupato precedentemente un posto di lavoro temporaneo sul territorio dello Stato ospitante per almeno 30 mesi hanno automaticamente il diritto di accettare un impiego di durata illimitata85, senza che
 possa essere contestato loro l’eventuale esaurimento del numero garantito
 delle carte di soggiorno.
 
@@ -6887,9 +10170,9 @@ di un controllo delle condizioni di retribuzione e di lavoro qualora si tratti d
 dipendente, nei due anni successivi all’entrata in vigore dell’allegato, e purché
 dimostri alle autorità nazionali competenti di poter esercitare un’attività economica.
 
-49
+85
 
-110
+174
 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
@@ -6941,7 +10224,7 @@ un’attività indipendente. Tale periodo di sei mesi può essere prorogato, all
 richiesta.
 3. La carta speciale è valida per tutta la zona frontaliera dello Stato che l’ha rilasciata.
 
-111
+175
 
 0.632.31
 Art. 32
@@ -6967,7 +10250,7 @@ Mobilità geografica e professionale dei lavoratori autonomi
 Le carte speciali rilasciate ai lavoratori frontalieri autonomi danno diritto alla mobilità professionale e geografica all’interno delle zone frontaliere della Svizzera o
 degli Stati limitrofi. Le carte di soggiorno (per i frontalieri: le carte speciali) preliminari della durata di sei mesi danno diritto soltanto alla mobilità geografica.
 
-112
+176
 
 0.632.31
 
@@ -6980,7 +10263,7 @@ Coordinamento dei sistemi di sicurezza sociale
 Art. 1
 1. Gli Stati membri convengono di applicare fra di loro, nell’ambito del coordinamento dei sistemi di sicurezza sociale, gli atti comunitari cui è fatto riferimento,
 nella versione integrata nell’Accordo SEE e nell’Accordo sulla libera circolazione
-delle persone tra la Svizzera e la CE, nella versione in vigore il 21 giugno 199950 e
+delle persone tra la Svizzera e la CE, nella versione in vigore il 21 giugno 199986 e
 nella versione modificata dalla sezione A della presente appendice, o norme ad essi
 equivalenti.
 2. Per «Stato(i) membro(i)» di cui agli atti cui è fatto riferimento nella sezione A
@@ -7004,18 +10287,18 @@ salve le condizioni previste dal protocollo 2 alla presente appendice.
 3. Le sezioni A e B si applicano alle relazioni fra la Norvegia e la Svizzera, fatte
 salve le condizioni previste dal protocollo 3 alla presente appendice.
 
-50
+86
 
 RS 0.142.112.681
 
-113
+177
 
 0.632.31
 
 Ordinamento tariffale AELS
 
 Sezione A: Atti ai quali è fatto riferimento
-1. 371 R 140851: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971,
+1. 371 R 140887: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971,
 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
 lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità,
 modificato e aggiornato da:
@@ -7032,9 +10315,9 @@ autonomi e ai loro familiari che si spostano all’interno della Comunità, e il
 398 R 1223: Regolamento (CE) n. 1223/98 del Consiglio, del 4 giugno 1998 (GU
 L 168 del 13.6.1998, pag. 1), che modifica il regolamento (CEE) n. 1408/71 relativo
 all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
-51
+87
 
-114
+178
 
 I principi relativi alla totalizzazione dei diritti alle indennità di disoccupazione e alla loro
 realizzazione nello Stato dell’ultima occupazione si applicano a prescindere dalla durata
@@ -7107,7 +10390,7 @@ fatti salvi i seguenti adeguamenti:
 4. l’articolo 95b non è applicabile;
 5. l’articolo 96 non è applicabile;
 6. l’allegato I parte I è completato nel modo seguente:
-115
+179
 
 0.632.31
 
@@ -7128,7 +10411,7 @@ conformemente al titolo III capitolo 1 del regolamento:
 (a) è considerato lavoratore subordinato ai sensi dell’articolo 1 lettera a) punto
 ii) del regolamento qualsiasi persona che è considerata lavoratore dipendente
 conformemente alla legge federale sull’assicurazione per la vecchiaia e per i
-superstiti52;
+superstiti88;
 (b) è considerato lavoratore autonomo ai sensi dell’articolo 1 lettera a) punto ii)
 del regolamento qualsiasi persona che è considerata lavoratore indipendente
 conformemente alla legge federale sull’assicurazione per le vecchiaia e per i
@@ -7146,9 +10429,9 @@ ZC. Norvegia
 Per determinare il diritto alle prestazioni in natura in applicazione delle norme di cui
 al titolo III capitolo 1 del regolamento, il termine «familiare» designa il coniuge o un
 figlio a carico di meno di 25 anni.
-52
+88
 
-116
+180
 
 RS 831.10
 
@@ -7188,7 +10471,7 @@ Lucerna, Neuchâtel, Sciaffusa, Svitto, Soletta, Uri, Vallese, Vaud).»
 10. l’allegato II parte III è completato nel modo seguente:
 «ZA. Islanda
 Nulla.
-117
+181
 
 0.632.31
 
@@ -7223,21 +10506,21 @@ e 3-22 della legge n. 19 del 28 febbraio 1997 sul regime nazionale di sicurezza 
 (c) Gli assegni familiari e scolastici erogati ai congiunti superstiti conformemente alle disposizioni dell’articolo 17-9 della legge n. 19 del 28 febbraio
 1997 sul regime nazionale di sicurezza sociale.
 
-118
+182
 
 AELS. Conv.
 
 0.632.31
 
 ZD. Svizzera
-(a) Le prestazioni complementari (legge federale del 19 marzo 196553 sulle prestazioni complementari) e le prestazioni analoghe previste dalle legislazioni
+(a) Le prestazioni complementari (legge federale del 19 marzo 196589 sulle prestazioni complementari) e le prestazioni analoghe previste dalle legislazioni
 cantonali.
-(a1) L’assegno per grandi invalidi (legge federale del 19 giugno 195954
-sull’assicurazione invalidità [LAI] e legge federale del 20 dicembre 194655
+(a1) L’assegno per grandi invalidi (legge federale del 19 giugno 195990
+sull’assicurazione invalidità [LAI] e legge federale del 20 dicembre 194691
 sull’assicurazione vecchiaia e superstiti [LAVS] nelle versioni rivedute
 dell’8 ottobre 1999).
 (b) Le rendite per casi di rigore dell’assicurazione invalidità (art. 28 cpv. 1bis
-della legge federale del 19 giugno 195956 sull’assicurazione per l’invalidità,
+della legge federale del 19 giugno 195992 sull’assicurazione per l’invalidità,
 nella versione riveduta del 7 ottobre 1994).
 (c) Le prestazioni non contributive di tipo misto in caso di disoccupazione
 previste dalle legislazioni cantonali.»
@@ -7251,23 +10534,22 @@ Senza oggetto.
 109. Liechtenstein–Norvegia
 Senza oggetto.
 110. Liechtenstein–Svizzera
-(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198957 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199658 e n. 2
-del 29 novembre 200059 per quanto concerne il versamento di prestazioni in
+(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198993 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199694 e n. 2
+del 29 novembre 200095 per quanto concerne il versamento di prestazioni in
 denaro a persone residenti in uno Stato terzo.
 L’articolo 14 paragrafo 1 della convenzione summenzionata, con la seguente
-riserva: i provvedimenti di integrazione accordati conformemente alla legi53
+riserva: i provvedimenti di integrazione accordati conformemente alla legislazione dello Stato dell’ultima occupazione sono concesse per soli tre anni.
+In seguito, l’assicurazione dello Stato di residenza applica i provvedimenti
+come se il relativo diritto fosse sorto conformemente alla sua normativa.
+89
+90
+91
+92
+93
+94
+95
 
-54
-55
-56
-57
-58
-59
-
-[RU 1965 535, 1972 2314 n. III, 1974 1589 n. II, 1978 n. II 2, 1985 2017, 1986 699, 1996
-2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all.
-n. 4, 2006 979 art. 2 n. 8, 2007 5259 all. n. 8. RU 2007 6055 art. 35]. Vedi ora la LF del 6
-ott. 2006 (RS 831.30).
+RS 831.30
 RS 831.20
 RS 831.10
 RS 831.20
@@ -7275,21 +10557,18 @@ RS 0.831.109.514.1
 RS 0.831.109.514.11
 RS 0.831.109.514.13
 
-119
+183
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-slazione dello Stato dell’ultima occupazione sono concesse per soli tre anni.
-In seguito, l’assicurazione dello Stato di residenza applica i provvedimenti
-come se il relativo diritto fosse sorto conformemente alla sua normativa.
 L’articolo 14 paragrafi 3 e 4 e gli articoli 20–22 delle convenzioni summenzionate.
 Il numero 20 del protocollo finale alla convenzione summenzionata e
 l’articolo 3 paragrafo 3 della convenzione complementare n. 2 summenzionata.
-(b) L’articolo 6 della convenzione del 15 gennaio 197960 sull’assicurazione contro la disoccupazione.
+(b) L’articolo 6 della convenzione del 15 gennaio 197996 sull’assicurazione contro la disoccupazione.
 111. Norvegia–Svizzera
-L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 197961.»
+L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 197997.»
 13. l’allegato III parte B è completato nel modo seguente:
 «106. Islanda–Liechtenstein
 Senza oggetto.
@@ -7300,21 +10579,22 @@ Senza oggetto.
 109. Liechtenstein–Norvegia
 Senza oggetto.
 110. Liechtenstein–Svizzera
-(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198962 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199663 e n. 2
-del 29 novembre 200064 per quanto concerne il versamento di prestazioni in
+(a) L’articolo 4 della convenzione di sicurezza sociale dell’8 marzo 198998 modificata dalle convenzioni complementari n. 1 del 9 febbraio 199699 e n. 2
+del 29 novembre 2000100 per quanto concerne il versamento di prestazioni in
 denaro a persone residenti in uno Stato terzo.
 (b) L’articolo 6 della convenzione sull’assicurazione contro la disoccupazione
-del 15 gennaio 197965.
+del 15 gennaio 1979101.
 111. Norvegia–Svizzera
 L’articolo 6 (2) della convenzione di sicurezza sociale del 21 febbraio 1979.»
-60
-61
-62
-63
-64
-65
 
-120
+96
+97
+98
+99
+100
+101
+
+184
 
 RS 0.837.951.4
 RS 0.831.109.598.1
@@ -7357,7 +10637,7 @@ ZC. Norvegia
 Tutte le domande di pensioni di vecchiaia, fatte salve le pensioni menzionate
 dall’allegato IV parte D.
 
-121
+185
 
 0.632.31
 
@@ -7372,7 +10652,7 @@ qualora sia raggiunta l’età di ammissione alla pensione di vecchiaia e tutte 
 pensioni (per superstiti e di vecchiaia) fondate sui redditi della pensione di
 una persona deceduta.
 (h) Le rendite svizzere per i superstiti e di invalidità conformemente alla legge
-federale del 25 giugno 198266 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.»
+federale del 25 giugno 1982102 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.»
 18. l’allegato VI è completato nel modo seguente:
 «ZA. Islanda
 1. Se un lavoratore subordinato o autonomo che ha un impiego in Islanda ha terminato la sua attività e il rischio si verifica durante l’esercizio di un lavoro subordinato
@@ -7400,9 +10680,9 @@ sono coperte dal regime di sicurezza sociale islandese. L’assicurazione dello 
 dall’Islanda a un altro Stato cui si applica il presente regolamento o di impiego attivo
 in tale Stato, lo studente non è più coperto dall’assicurazione.
 
-66
+102
 
-122
+186
 
 RS 831.40
 
@@ -7443,7 +10723,7 @@ che assiste persone assicurate anziane, disabili o ammalate beneficia, alle cond
 previste e durante il periodo in cui presta tale assistenza, di un accredito di punti per
 il computo della pensione. Analogamente, una persona che assiste bambini in tenera
 età beneficia di un accredito di punti per il computo della pensione se soggiorna in
-123
+187
 
 0.632.31
 
@@ -7465,7 +10745,7 @@ studente deve altresì essere iscritto nel registro norvegese della popolazione.
 L’assicurazione dello studente non dipende della durata degli studi. In caso di impiego attivo in un altro Stato al quale si applica il presente regolamento, lo studente
 non è più coperto dall’assicurazione.
 ZD. Svizzera
-1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti67 e l’articolo 1 della legge federale sull’assicurazione per l’invalidità68 – che
+1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti103 e l’articolo 1 della legge federale sull’assicurazione per l’invalidità104 – che
 disciplinano l’assicurazione facoltativa nei rispettivi settori – si applicano ai cittadini
 degli altri Stati membri che risiedono al di fuori della Svizzera, sul territorio degli
 altri Stati membri o sul territorio degli Stati membri della Comunità europea allorché
@@ -7483,10 +10763,10 @@ mentre esercita un’attività lucrativa sul territorio di uno Stato membro, lo
 stesso vale per il coniuge o i figli che soggiornano con essa sul territorio di
 tale Stato e che non esercitano un’attività lucrativa.
 
-67
-68
+103
+104
 
-124
+188
 
 RS 831.10
 RS 831.20
@@ -7531,7 +10811,7 @@ regolamento.
 14. Esercizio di un’attività autonoma nel Liechtenstein e di un’attività subordinata
 in qualsiasi altro Stato cui si applica il presente regolamento.
 
-125
+189
 
 0.632.31
 
@@ -7571,7 +10851,7 @@ all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
 autonomi e ai loro familiari che si spostano all’interno della Comunità e il regolamento (CEE) n. 574/72 che stabilisce le modalità di applicazione del regolamento
 (CEE) n. 1408/71;
 
-126
+190
 
 AELS. Conv.
 
@@ -7613,7 +10893,7 @@ Comunità.
 32004 R 0631: Regolamento (CE) n. 631/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 (GU L 100, 6.4.2004, pag. 1) che modifica il regolamento
 del Consiglio (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
 sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
-127
+191
 
 0.632.31
 
@@ -7651,7 +10931,7 @@ Labour, Berne).»
 1. Malattia e maternità:
 (a) Malattia:
 
-128
+192
 
 AELS. Conv.
 
@@ -7697,7 +10977,7 @@ cassa di assicurazione malattia riconosciuta presso il quale l’interessato è 
 –
 
 Amt für Gesundheit (Ufficio della sanità)
-129
+193
 
 0.632.31
 
@@ -7743,7 +11023,7 @@ all’estero), Oslo
 4. Regime di assicurazione pensione per i marittimi:
 Pensjonstrygden for sjømenn (Assicurazione pensione per i marittimi), Oslo
 
-130
+194
 
 AELS. Conv.
 
@@ -7764,7 +11044,7 @@ Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese).
 ZD. Svizzera
 1. Malattia e maternità:
 Versicherer – Assureur – Assicuratore secondo la legge federale sull’assicurazione
-malattie69, presso cui è assicurato l’interessato.
+malattie105, presso cui è assicurato l’interessato.
 2. Invalidità:
 (a) Assicurazione invalidità:
 (i) Persone residenti in Svizzera:
@@ -7781,11 +11061,11 @@ alla quale sono stati pagati gli ultimi contributi.
 (ii) Persone residenti fuori della Svizzera:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
 
-69
+105
 
 RS 832.10
 
-131
+195
 
 0.632.31
 
@@ -7824,7 +11104,7 @@ professionali:
 Tryggingastofnun ríkisins (Amministrazione nazionale delle assicurazioni sociali),
 Reykjavík
 
-132
+196
 
 AELS. Conv.
 
@@ -7862,7 +11142,7 @@ Stiftungsrat der Pensionskasse für das Staatspersonal (Consiglio di fondazione 
 Liechtensteinische Familienausgleichskasse (Cassa di compensazione familiare del
 Liechtenstein)
 
-133
+197
 
 0.632.31
 
@@ -7902,7 +11182,7 @@ Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.
 
-134
+198
 
 AELS. Conv.
 
@@ -7937,7 +11217,7 @@ ZB. Liechtenstein
 1. Malattia, maternità, infortuni sul lavoro e malattie professionali:
 Amt für Gesundheit (Ufficio della sanità)
 
-135
+199
 
 0.632.31
 
@@ -7977,7 +11257,7 @@ Statens Pensjonskasse (Cassa pensione del servizio pubblico norvegese)
 2. In tutti gli altri casi:
 Rikstrygdeverket (Amministrazione nazionale delle assicurazioni), Oslo.
 
-136
+200
 
 AELS. Conv.
 
@@ -8016,7 +11296,7 @@ Articolo 23 della convezione nordica di sicurezza sociale del 15 giugno 1992. Ac
 3, all’articolo 63 paragrafo 3 e all’articolo 70 paragrafo 3 del regolamento (spese per
 prestazioni in natura erogate in caso di malattia, maternità, infortunio sul lavoro e
 
-137
+201
 
 0.632.31
 
@@ -8051,7 +11331,7 @@ Sparebanken NOR (Unione di banche di Norvegia), Oslo.
 ZD. Svizzera
 UBS S.A., Genf – Genève – Ginevra – Geneva.»
 
-138
+202
 
 AELS. Conv.
 
@@ -8078,7 +11358,7 @@ ecc.
 ZD. Svizzera
 Il costo medio annuo delle prestazioni in natura è calcolato tenendo conto delle
 prestazioni erogate dagli assicuratori conformemente alle disposizioni della legge
-federale sull’assicurazione malattie70.»
+federale sull’assicurazione malattie106.»
 10. l’allegato 10 è completato nel modo seguente:
 «ZA. Islanda
 1. Ai fini dell’applicazione degli articoli 13 paragrafo 2 punto d), 14 paragrafo 1
@@ -8096,11 +11376,11 @@ dell’Amministrazione nazionale delle assicurazioni sociali), Reykjavík.
 2. Ai fini dell’applicazione dell’articolo 17 del regolamento:
 Vinnumálastofnun (Direzione del lavoro), Reykjavík.
 
-70
+106
 
 RS 832.10
 
-139
+203
 
 0.632.31
 
@@ -8139,7 +11419,7 @@ Gemeindeverwaltung (Amministrazione comunale) del luogo di residenza.
 regolamento d’applicazione:
 Amt für Gesundheit (Ufficio della sanità)
 
-140
+204
 
 AELS. Conv.
 
@@ -8181,7 +11461,7 @@ non ha una sede sociale in Norvegia;
 (ii) Persone che lavorano in Norvegia per un datore di lavoro che ha la sede
 sociale a Stavanger.
 
-141
+205
 
 0.632.31
 
@@ -8219,7 +11499,7 @@ competente;
 (b) in relazione all’articolo 17 del regolamento:
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
 
-142
+206
 
 AELS. Conv.
 
@@ -8260,7 +11540,7 @@ d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di a
 (c) in relazione all’articolo 70 del regolamento:
 Staatssekretariat für Wirtschaft, Direktion für Arbeit – Secrétariat d’Etat à
 l’économie, Direction du travail – Segretariato di Stato dell’economia, Direzione del lavoro (State Secretariat for Economic Affairs, Directorate of Labour, Berne).
-143
+207
 
 0.632.31
 
@@ -8307,7 +11587,7 @@ d’invalidità (GU C 75 del 19.9.1973, pag. 5).
 n. 574/72 circa le modalità di applicazione delle clausole di riduzione o di
 sospensione (GU C 75 del 19.9.1973, pag. 8).
 
-144
+208
 
 AELS. Conv.
 
@@ -8366,7 +11646,7 @@ revisione dei diritti alle prestazioni in applicazione dell’articolo 49,
 paragrafo 2, del regolamento (CEE) n. 1408/71 del Consiglio (GU C 126 del
 17.10.1974, pag. 23).
 
-145
+209
 
 0.632.31
 
@@ -8407,7 +11687,7 @@ Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
 Genève – Cassa svizzera di compensazione, Ginevra.»
 4.19 ...
 
-146
+210
 
 0.632.31
 
@@ -8450,7 +11730,7 @@ L’articolo 2 numero 2 è completato come segue:
 Euro 500 per l’istituzione di residenza in Islanda, nel Liechtenstein e
 in Norvegia.»
 
-147
+211
 
 0.632.31
 
@@ -8491,7 +11771,7 @@ retribuzione dallo stesso percepita nello Stato competente (GU C 94 del
 12.4.1990, pag. 4).
 4.32 ...
 
-148
+212
 
 AELS. Conv.
 
@@ -8532,7 +11812,7 @@ familiare del Liechtenstein)
 Liechtensteinische Alters- und Hinterlassenenversicherung (Assicurazione
 vecchiaia e superstiti del Liechtenstein).
 
-149
+213
 
 0.632.31
 
@@ -8581,7 +11861,7 @@ Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève 
 (b) Previdenza professionale:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
 
-150
+214
 
 AELS. Conv.
 
@@ -8625,7 +11905,7 @@ che, durante la loro ultima occupazione, risiedevano in uno Stato membro
 diverso dallo Stato competente (GU C 49 del 28.2.1996, pag. 31).
 4.46 a 4.48 ...
 
-151
+215
 
 0.632.31
 
@@ -8672,7 +11952,7 @@ istituzioni a seguito del passaggio all’euro (GU C 27 del 29.1.2000, pag. 21).
 4.59 32000 D 0141: Decisione n. 174, del 20 aprile 1999, relativa all’interpretazione dell’articolo 22bis del regolamento (CEE) n. 1408/71 (GU L 47 del
 19.2.2000, pag. 30).
 
-152
+216
 
 AELS. Conv.
 
@@ -8715,7 +11995,7 @@ realizzazione di un quadro comune per la raccolta dei dati relativi alla
 liquidazione delle domande di pensione (GU L 230 del 28.8.2001, pag. 20).
 4.68 ...
 
-153
+217
 
 0.632.31
 
@@ -8761,7 +12041,7 @@ di applicazione dell’articolo 50 paragrafo 1 punto b del regolamento (CEE) n.
 Ai fini della presente Convenzione la decisione si intende
 adattata come in appresso:
 
-154
+218
 
 AELS. Conv.
 
@@ -8801,7 +12081,7 @@ L 343, 19.11.2004, pag. 28)
 soppressione dei modelli di formulari necessari per l’applicazione dei regolamenti (CEE) n. 1408/71 e 574/72 del Consiglio (E110, E111, E111B, E113,
 E114, E119, E128, E128B) (GU L 259, 5.8.2004, pag. 1).
 
-155
+219
 
 0.632.31
 
@@ -8877,7 +12157,7 @@ all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati e a
 loro familiari che si spostano all’interno della Comunità (GU C 143 del
 13.6.1981, pag. 1).
 
-156
+220
 
 AELS. Conv.
 
@@ -8930,16 +12210,16 @@ che beneficiano di un titolo di soggiorno di una durata inferiore all’anno si 
 seguente regime:
 1.1 Soltanto i lavoratori che hanno versato i contributi in Svizzera per il periodo
 minimo prescritto dalla legge federale sull’assicurazione obbligatoria contro la
-disoccupazione e l’indennità per insolvenza (LADI)71 e che soddisfano le altre
+disoccupazione e l’indennità per insolvenza (LADI)107 e che soddisfano le altre
 condizioni relative all’indennità di disoccupazione hanno diritto alle prestazioni
 dell’assicurazione disoccupazione alle condizioni previste dalla legge.
 1.2 Una parte del prodotto dei contributi ricevuti per i lavoratori che hanno versato
 contributi per un periodo troppo breve per avere diritto all’indennità di disoccupazione in Svizzera conformemente al punto 1.1 è retrocessa al loro Stato d’origine
-secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle presta71
+secondo le modalità previste dal punto 1.3 a titolo di contributo ai costi delle presta107
 
 RS 837.0. Attualmente 6 mesi, 12 mesi in caso di disoccupazione ripetuta.
 
-157
+221
 
 0.632.31
 
@@ -8957,13 +12237,13 @@ annualmente secondo le disposizioni legali menzionate qui di seguito:
 (a) Il prodotto dei contributi di questi lavoratori è calcolato, per Paese, sulla base del numero annuale dei lavoratori occupati e della media dei contributi
 annuali versati per ogni lavoratore (contributi del datore di lavoro e del lavoratore).
 (b) Sulla base dell’importo così calcolato, una parte corrispondente alla percentuale delle indennità di disoccupazione rispetto a tutti gli altri tipi di indennità menzionate al punto 1.2 sarà rimborsata agli Stati di origine dei lavoratori
-e una riserva per le prestazioni ulteriori verrà mantenuta dalla Svizzera72.
+e una riserva per le prestazioni ulteriori verrà mantenuta dalla Svizzera108.
 (c) La Svizzera trasmette ogni anno il conteggio dei contributi retrocessi. Essa
 indica agli Stati d’origine, se questi ne fanno richiesta, le basi di calcolo e
 l’importo delle retrocessioni. Gli Stati d’origine comunicano ogni anno alla
 Svizzera il numero dei beneficiari di prestazioni di disoccupazione conformemente al punto 1.2.
 1.4 Il primo periodo del punto 1.2 e il punto 1.3 non si applicano al Liechtenstein.
-2. L’articolo 9 dell’Accordo d’assicurazione disoccupazione del 15 gennaio 197973
+2. L’articolo 9 dell’Accordo d’assicurazione disoccupazione del 15 gennaio 1979109
 tra la Confederazione Svizzera e il Principato del Liechtenstein continua ad essere
 applicabile.
 3. I regimi di cui ai numeri 1 e 2 sono applicabili per un periodo di sette anni a
@@ -8973,16 +12253,14 @@ Svizzera con il sistema della totalizzazione, il gruppo di lavoro sul coordiname
 dei sistemi di sicurezza sociale di cui all’articolo 14 dell’allegato può essere adito da
 uno Stato membro.
 
-72
-
-73
-
-158
+108
 
 Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
 contro la disoccupazione in Svizzera dopo aver versato contribuzioni per un periodo di
 almeno 6 mesi – durante soggiorni ripetuti – nello spazio di due anni.
-RS 0.837.951.4
+109 RS 0.837.951.4
+
+222
 
 AELS. Conv.
 
@@ -8990,17 +12268,17 @@ AELS. Conv.
 
 Assegni per grandi invalidi
 Gli assegni per grandi invalidi previsti dalla legge federale sull’assicurazione per la
-vecchiaia e per i superstiti74 e dalla legge federale sull’assicurazione per
-l’invalidità75 saranno iscritti nell’appendice 2 all’allegato sulla libera circolazione
+vecchiaia e per i superstiti110 e dalla legge federale sull’assicurazione per
+l’invalidità111 saranno iscritti nell’appendice 2 all’allegato sulla libera circolazione
 delle persone, nell’allegato IIa del regolamento (CEE) n. 1408/71, con decisione del
 Consiglio, a decorrere dall’entrata in vigore della revisione di tali leggi secondo cui
 tali prestazioni sono esclusivamente finanziate dai poteri pubblici.
 
 Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Fatto salvo l’articolo 10 paragrafo 2 del regolamento (CEE) n. 1408/71, la prestazione di uscita prevista dalla legge federale svizzera sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità del 17 dicembre
-199376 sarà versata su richiesta a un lavoratore dipendente o indipendente che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione
-svizzera secondo le disposizioni del titolo II del regolamento, a condizione che detta
-persona lasci la Svizzera entro cinque anni dall’entrata in vigore della presente
+1993112 sarà versata su richiesta a un lavoratore dipendente o indipendente che
+intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera secondo le disposizioni del titolo II del regolamento, a condizione che
+detta persona lasci la Svizzera entro cinque anni dall’entrata in vigore della presente
 appendice.
 
 Protocollo 2 all’appendice 2
@@ -9019,15 +12297,15 @@ Stati;
 disposizioni concernenti l’assicurazione malattie obbligatoria di uno dei due
 Stati.
 
-74
-75
-76
+110
+111
+112
 
 RS 831.10
 RS 831.20
 RS 831.42
 
-159
+223
 
 0.632.31
 
@@ -9055,7 +12333,7 @@ Un lavoratore subordinato o autonomo in disoccupazione completa che soddisfa,
 conformemente all’articolo 69 paragrafo 1 del regolamento, le condizioni per accedere al diritto alle prestazioni secondo la legislazione di uno Stato e che si reca
 nell’altro Stato per cercare un impiego riceve, in deroga al primo periodo dell’articolo 70 del paragrafo 1 del regolamento, prestazioni dalla competente istituzione del primo Stato e deve assoggettarsi alle relative prescrizioni di controllo.
 
-160
+224
 
 AELS. Conv.
 
@@ -9073,7 +12351,7 @@ infortuni o malattie professionali se il lavoratore subordinato o autonomo
 deceduto è stato assoggettato unicamente alla legislazione della Norvegia e
 della Svizzera.
 
-161
+225
 
 0.632.31
 
@@ -9087,7 +12365,7 @@ Reciproco riconoscimento delle qualifiche professionali
 1. Gli Stati membri convengono di applicare fra di loro, nel campo del reciproco
 riconoscimento delle qualifiche professionali, gli atti comunitari ai quali è fatto
 riferimento, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla
-libera circolazione delle persone77, entrati in vigore il 21 giugno 1999 e modificati
+libera circolazione delle persone113, entrati in vigore il 21 giugno 1999 e modificati
 dalla sezione A della presente appendice, o norme ad essi equivalenti.
 2. Ai fini dell’applicazione della presente appendice, gli Stati membri prendono atto
 degli atti comunitari ai quali è fatto riferimento nella sezione B della presente appendice, come integrati nell’Accordo SEE e nell’Accordo Svizzera – CE sulla libera
@@ -9117,9 +12395,9 @@ un secondo sistema generale di riconoscimento della formazione professionale, ch
 integra la direttiva 89/48/CEE (GU L 209 del 24.7.1992, pag. 25), modificata da:
 –
 
-77
+113
 
-162
+226
 
 394 L 0038: Direttiva 94/38/CE della Commissione, del 26 luglio 1994, che
 modifica gli allegati C e D della direttiva 92/51/CEE del Consiglio, relativa
@@ -9176,7 +12454,7 @@ Corsi di formazione per:
 Tali formazioni hanno una durata di almeno 14 anni, di cui almeno cinque di
 formazione nell’ambito di corsi strutturati suddivisi in un tirocinio di almeno
 tre anni, compiuto in parte in un’impresa e in parte in un istituto di formazione professionale, e in uno stage professionale con formazione pratica, che
-163
+227
 
 0.632.31
 
@@ -9221,7 +12499,7 @@ Corsi di formazione per:
 il che rappresenta una formazione di nove anni di insegnamento primario, seguito da un corso di base di due anni completato da due anni di
 formazione professionale specializzata.»
 
-164
+228
 
 AELS. Conv.
 
@@ -9260,7 +12538,7 @@ di tirocinio, mentre le conoscenze professionali teoriche e la cultura generale 
 di conseguire il Certificato federale di impiegato di commercio.
 Dopo tre anni di esperienza pratica in un’azienda con un perfezionamento di quattro anni compiuto parallelamente all’esercizio di un’attività professionale, l’esame professionale consente di conseguire il brevetto federale di fiduciario.
 
-165
+229
 
 0.632.31
 
@@ -9308,7 +12586,7 @@ di servizi negli Stati AELS da parte delle seguenti persone fisiche e società (
 seguito denominate «beneficiari») nei settori di attività di cui all’allegato A:
 Per quanto riguarda la prestazione di servizi:
 
-166
+230
 
 AELS. Conv.
 
@@ -9358,7 +12636,7 @@ Regno, pag. 160),
 all’adesione di nuovi Stati membri all’Unione europea (GU L 1 del 1.1.1995,
 pag. 1).
 
-167
+231
 
 0.632.31
 
@@ -9415,7 +12693,7 @@ ed altri titoli (GU L 253 del 15.9.1998, pag. 24).
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 
-168
+232
 
 0.632.31
 
@@ -9491,13 +12769,6 @@ l’intérieur
 
 (II) I titoli di diplomi, certificati e altri titoli di medico specialista nei Paesi
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato B della direttiva:
-
-169
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 Paese
 
 Titolo del diploma
@@ -9518,10 +12789,33 @@ Competent authorities
 certificates and other
 titles awarded in another
 State to which this
+
+Certificato che accompagna il
+diploma
+
+Certificate on the completed practical training
+issued by the competent
+authorities
+
+233
+
+0.632.31
+
+Paese
+
+Ordinamento tariffale AELS
+
+Titolo del diploma
+
+Organismo che rilascia il
+diploma
+
+Certificato che accompagna il
+diploma
+
 Directive applies and
 listed in the present
 Annex
-
 Norvegia
 
 Spesialistgodkjenning
@@ -9549,18 +12843,14 @@ Diplom als Facharzt
 Diplôme de médecin
 spécialiste
 
-Certificato che accompagna il
-diploma
-
-Certificate on the completed practical training
-issued by the competent
-authorities
-
 (III) I titoli di formazioni mediche specialistiche nei Paesi dell’AELS elencati nella
 seguente tabella sono aggiunti nell’allegato C della direttiva:
 Paese
 
 Titolo del diploma
+
+Organismo che
+rilascia il diploma
 
 Anestesiologia
 Durata minima della formazione: 3 anni
@@ -9569,8 +12859,6 @@ Liechtenstein
 Norvegia
 Svizzera
 
-170
-
 Svæfinga- og gjörgæslulæknisfræði
 Anästhesiologie
 Anestesiologi
@@ -9578,19 +12866,9 @@ Anestesiologia
 Anästhesiologie
 Anesthésiologie
 
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
-
 Paese
 
 Titolo del diploma
-
-Organismo che
-rilascia il diploma
 
 Chirurgia generale
 Durata minima della specializzazione: 5 anni
@@ -9599,12 +12877,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+234
+
 Skurðlækningar
 Chirurgie
 Generell kirurgi
 Chirurgia
 Chirurgie
 Chirurgie
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
 
 Paese
 
@@ -9669,13 +12956,7 @@ Medicina interna
 Innere Medizin
 Médecine interne
 
-171
-
-0.632.31
-
 Paese
-
-Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9696,7 +12977,13 @@ Oftalmologia
 Ophtalmologie
 Ophtalmologie
 
+235
+
+0.632.31
+
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9742,14 +13029,15 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Pneumologia
 Durata minima della specializzazione: 4 anni
 Islanda
 Liechtenstein
 Norvegia
 Svizzera
-
-172
 
 Lungnalækningar
 Pneumologie
@@ -9758,19 +13046,9 @@ Pneumologia
 Pneumologie
 Pneumologie
 
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
-
 Paese
 
 Titolo del diploma
-
-Organismo che
-rilascia il diploma
 
 Urologia
 Durata minima della specializzazione: 5 anni
@@ -9779,12 +13057,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+236
+
 Þvagfæraskurðlækningar
 Urologie
 Urologi
 Urologia
 Urologie
 Urologie
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
 
 Paese
 
@@ -9829,13 +13116,7 @@ Patologia
 Pathologie
 Pathologie
 
-173
-
-0.632.31
-
 Paese
-
-Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9877,7 +13158,13 @@ Psichiatria e psicoterapia
 Psychiatrie und Psychotherapie
 Psychiatrie et psychothérapie
 
+237
+
+0.632.31
+
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -9902,6 +13189,9 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Radioterapia
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -9909,22 +13199,12 @@ Liechtenstein
 Norvegia
 Svizzera
 
-174
+Paese
 
 Medizinische Radiologie/Radio-Onkologie
 Radio-oncologia/radioterapia
 Radio-Onkologie/Strahlentherapie
 Radio-oncologie/radiothérapie
-
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
-
-Paese
-
 Titolo del diploma
 
 Organismo che
@@ -9945,9 +13225,6 @@ Titolo del diploma
 
 Medisinsk mikrobiologi
 
-Organismo che
-rilascia il diploma
-
 Biochimica
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -9955,10 +13232,19 @@ Liechtenstein
 Norvegia
 Svizzera
 
-Paese
+238
 
 Klínísk lífefnafræði
 Medisinsk biokjemi
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
+
+Paese
 
 Titolo del diploma
 
@@ -9997,13 +13283,7 @@ Chirurgia plastica, ricostruttiva ed estetica
 Plastische, rekonstruktive und ästhetische Chirurgie
 Chirurgie plastique, reconstructive et esthétique
 
-175
-
-0.632.31
-
 Paese
-
-Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10045,7 +13325,13 @@ Chirurgia pediatrica
 Kinderchirurgie
 Chirurgie pédiatrique
 
+239
+
+0.632.31
+
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10067,6 +13353,9 @@ Titolo del diploma
 
 Karkirurgi
 
+Organismo che
+rilascia il diploma
+
 Cardiologia
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10074,21 +13363,12 @@ Liechtenstein
 Norvegia
 Svizzera
 
-176
-
 Hjartalækningar
 Kardiologie
 Hjertesykdommer
 Cardiologia
 Kardiologie
 Cardiologie
-
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
 
 Paese
 
@@ -10115,9 +13395,6 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Reumatologia
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10125,12 +13402,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+240
+
 Gigtarlækningar
 Rheumatologie
 Revmatologi
 Reumatologia
 Rheumatologie
 Rhumatologie
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
 
 Paese
 
@@ -10174,13 +13460,7 @@ Endocrinologia-diabetologia
 Endokrinologie-Diabetologie
 Endocrinologie-diabétologie
 
-177
-
-0.632.31
-
 Paese
-
-Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10222,7 +13502,13 @@ Dermatologia e venereologia
 Dermatologie und Venerologie
 Dermatologie et vénéréologie
 
+241
+
+0.632.31
+
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10242,6 +13528,9 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Medicina tropicale
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10249,22 +13538,12 @@ Liechtenstein
 Norvegia
 Svizzera
 
-178
+Paese
 
 Tropenmedizin
 Medicina tropicale e medicina di viaggio
 Tropen- und Reisemedizin
 Médecine tropicale et médecine des voyages
-
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
-
-Paese
-
 Titolo del diploma
 
 Organismo che
@@ -10288,9 +13567,6 @@ Paese
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Geriatria
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10298,9 +13574,18 @@ Liechtenstein
 Norvegia
 Svizzera
 
+242
+
 Öldrunarlækningar
 Geriatrie
 Geriatri
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
 
 Paese
 
@@ -10341,13 +13626,7 @@ Smitsjúkdómar
 Infektiologie
 Infeksjonssykdommer
 
-179
-
-0.632.31
-
 Paese
-
-Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10389,7 +13668,13 @@ Farmacologia clinica e tossicologia
 Klinische Pharmakologie und Toxikologie
 Pharmacologie clinique et toxicologie
 
+243
+
+0.632.31
+
 Paese
+
+Ordinamento tariffale AELS
 
 Titolo del diploma
 
@@ -10414,6 +13699,9 @@ Paese
 
 Titolo del diploma
 
+Organismo che
+rilascia il diploma
+
 Allergologia
 Durata minima della specializzazione: 3 anni
 Islanda
@@ -10421,23 +13709,13 @@ Liechtenstein
 Norvegia
 Svizzera
 
-180
+Paese
 
 Ofnæmislækningar
 Allergologie und klinische Immunologie
 Allergologia e immunologia clinica
 Allergologie und klinische Immunologie
 Allergologie et immunologie clinique
-
-Organismo che
-rilascia il diploma
-
-0.632.31
-
-AELS. Conv.
-
-Paese
-
 Titolo del diploma
 
 Organismo che
@@ -10456,9 +13734,6 @@ Gastroenterologisk kirurgi
 
 Titolo del diploma
 
-Organismo che
-rilascia il diploma
-
 Medicina nucleare
 Durata minima della specializzazione: 4 anni
 Islanda
@@ -10466,12 +13741,21 @@ Liechtenstein
 Norvegia
 Svizzera
 
+244
+
 Ísótópagreining
 Nuklearmedizin
 Nukleærmedisin
 Medicina nucleare
 Nuklearmedizin
 Médecine nucléaire
+
+Organismo che
+rilascia il diploma
+
+0.632.31
+
+AELS. Conv.
 
 Paese
 
@@ -10511,12 +13795,6 @@ Chirurgia maxillo-facciale
 Kiefer- und Gesichtschirurgie
 Chirurgie maxillo-faciale
 
-181
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 Infermieri
 6. 377 L 0452: Direttiva 77/452/CEE del Consiglio, del 27 giugno 1977, concernente il reciproco riconoscimento dei diplomi, certificati e altri titoli di infermiere
 responsabile dell’assistenza generale e comportante misure destinate ad agevolare
@@ -10548,6 +13826,12 @@ L 341 del 23.11.1989, pag. 30),
 390 L 0658: Direttiva 90/658/CEE del Consiglio, del 4 dicembre 1990 (GU
 L 353 del 17.12.1990, pag. 73),
 
+245
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 –
 
 395 D 0001: 95/1/CE, Euratom, CECA: adattamento degli atti relativi
@@ -10574,15 +13858,9 @@ Ai fini del presente Accordo, la direttiva è adattata come segue:
 «infirmière, infirmier»,
 «Krankenschwester, Krankenpfleger»,
 «infermiera, infermiere».»
-
-182
-
-0.632.31
-
-AELS. Conv.
-
 (b) I titoli di diplomi, certificati e altri titoli di infermiere responsabile
 dell’assistenza generale nei Paesi dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato della direttiva:
+
 Paese
 
 Titolo del diploma
@@ -10620,21 +13898,40 @@ Svizzera
 Infermiera diplomata SSS,
 infermiere diplomato SSS
 diplomierte Pflegefachfrau HF,
-diplomierter Pflegefachmann HF
-Infirmière diplômée ES,
-infirmier diplômé ES
 
-Certificato che
-accompagna il
-diploma
+246
 
 Scuole specializzate
 superiori per le
 professioni sanitarie
 Höhere Fachschulen
+
+Certificato che
+accompagna il
+diploma
+
+0.632.31
+
+AELS. Conv.
+
+Paese
+
+Titolo del diploma
+
+Organismo che rilascia il
+diploma
+
+diplomierter Pflegefachmann HF
+Infirmière diplômée ES,
+infirmier diplômé ES
+
 für Gesundheit
 Ecoles supérieures
 de la santé
+
+Certificato che
+accompagna il
+diploma
 
 7. 377 L 0453: Direttiva 77/453/CEE del Consiglio, del 27 giugno 1977, concernente il coordinamento delle disposizioni legislative, regolamentari e amministrative per
 l’attività di infermiere responsabile dell’assistenza generale (GU L 176 del
@@ -10657,12 +13954,6 @@ Dentisti
 8. 378 L 0686: Direttiva 78/686/CEE del Consiglio, del 25 luglio 1978, concernente
 il reciproco riconoscimento dei diplomi, certificati ed altri titoli di dentista e comportante misure destinate ad agevolare l’esercizio effettivo del diritto di stabilimento
 e di libera prestazione dei servizi (GU L 233 del 24.8.1978, pag. 1), modificata da:
-183
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 –
 
 1 79 H: Atto relativo alle condizioni di adesione e agli adattamenti dei trattati - Adesione alle Comunità europee della Repubblica ellenica (GU L 291
@@ -10694,6 +13985,12 @@ pag. 1).
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
+247
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
@@ -10712,13 +14009,6 @@ Ai fini del presente Accordo, la direttiva è adeguata come segue:
 «medico-dentista».»
 (b) I titoli di diplomi, certificati e altri titoli di dentista nei Paesi dell’AELS
 elencati nella seguente tabella sono aggiunti nell’allegato A della direttiva:
-
-184
-
-0.632.31
-
-AELS. Conv.
-
 Paese
 
 Titolo del diploma
@@ -10765,9 +14055,15 @@ l’intérieur
 
 Diplôme fédéral de médecindentiste
 
+248
+
 Certificato che
 accompagna il
 diploma
+
+0.632.31
+
+AELS. Conv.
 
 (c) I titoli di diplomi, certificati e altri titoli di dentista specialista nei Paesi
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato B della
@@ -10814,12 +14110,6 @@ Diplom für Kieferorthopädie
 
 Diplôme fédéral d’orthodontiste
 
-185
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 2. Chirurgia odontostomatologica
 Paese
 
@@ -10855,6 +14145,12 @@ Diplom für Oralchirurgie
 
 Diplôme fédéral de chirurgie orale
 
+249
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 9. 378 L 0687: Direttiva 78/687/CEE del Consiglio, del 25 luglio 1978, concernente
 il coordinamento delle disposizioni legislative, regolamentari e amministrative per le
 attività di dentista (GU L 233 del 24.8.1978, pag. 10), modificata da:
@@ -10879,14 +14175,8 @@ stabilimento e di libera prestazione dei servizi (GU L 362 del 23.12.1978, pag. 
 modificata da:
 –
 
-186
-
 1 79 H: Atto relativo alle condizioni di adesione e agli adattamenti dei trattati - Adesione alle Comunità europee della Repubblica ellenica (GU L 291
 del 19.11.1979, pag. 91),
-
-0.632.31
-
-AELS. Conv.
 
 –
 
@@ -10918,10 +14208,16 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
+
+250
+
+0.632.31
+
+AELS. Conv.
+
 Ai fini del presente accordo, la direttiva è adattata come segue:
 I titoli di diplomi, certificati e altri titoli di veterinario nei Paesi dell’AELS
 elencati nella seguente tabella sono aggiunti nell’allegato della direttiva:
-
 Paese
 
 Titolo del diploma
@@ -10957,8 +14253,11 @@ Dipartimento federale
 dell’interno
 Eidgenössisches
 Departement des Innern
+Département fédéral de
+l’intérieur
 
 Eidgenössisches Tierarztdiplom
+Diplôme fédéral de vétérinaire
 
 Organismo che rilascia il
 diploma
@@ -10966,17 +14265,6 @@ diploma
 Certificato che
 accompagna il
 diploma
-
-187
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-Diplôme fédéral de vétérinaire
-
-Département fédéral de
-l’intérieur
 
 11. 378 L 1027: Direttiva 78/1027/CEE del Consiglio, del 18 dicembre 1978, concernente il coordinamento delle disposizioni legislative, regolamentari ed amministrative per le attività di veterinario (GU L 362 del 23.12.1978, pag. 7), modificata
 da:
@@ -10993,6 +14281,12 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
+
+251
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 Ostetriche
 12. 380 L 0154: Direttiva 80/154/CEE del Consiglio, del 21 gennaio 1980, concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli di ostetrica e
@@ -11030,15 +14324,7 @@ pag. 1).
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, den-
-
-188
-
-0.632.31
-
-AELS. Conv.
-
-tista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
+85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
 Ai fini del presente accordo, la direttiva è adeguata come segue:
 (a) l’articolo 1 è completato dal testo seguente:
@@ -11055,6 +14341,13 @@ In Svizzera:
 (b) I titoli di diplomi, certificati e altri titoli di ostetrica nei Paesi
 dell’AELS elencati nella seguente tabella sono aggiunti nell’allegato
 della direttiva:
+
+252
+
+0.632.31
+
+AELS. Conv.
+
 Paese
 
 Titolo del diploma
@@ -11114,12 +14407,7 @@ dell’11.2.1980, pag. 8), modificata da:
 389 L 0594: Direttiva 89/594/CEE del Consiglio, del 30 ottobre 1989 (GU L
 341 del 23.11.1989, pag. 19.)
 
-189
-
-0.632.31
 –
-
-Ordinamento tariffale AELS
 
 32001 L 0019: Direttiva 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le direttive 89/48/CEE e 92/51/CEE
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
@@ -11137,9 +14425,14 @@ pag. 34) , modificata da:
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
+253
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
-
 15. 385 L 0433: Direttiva 85/433/CEE del Consiglio, del 16 settembre 1985, concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli in farmacia
 e comportante misure destinate ad agevolare l’esercizio effettivo del diritto di stabilimento per talune attività nel settore farmaceutico (GU L 253 del 24.9.1985,
 pag. 37), modificata da:
@@ -11167,16 +14460,10 @@ professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
 85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
-
-190
-
-0.632.31
-
-AELS. Conv.
-
 Ai fini del presente Accordo, la direttiva è adeguata come segue:
 I titoli di diplomi, certificati e altri titoli di farmacista nei Paesi dell’AELS
 elencati nella seguente tabella sono aggiunti nell’allegato della direttiva:
+
 Paese
 
 Titolo del diploma
@@ -11212,11 +14499,25 @@ Dipartimento federale
 dell’interno r
 Eidgenössisches Departement
 des Innern
-Département fédéral de
-l’intérieu
 
 Eidgenössisches Apothekerdiplom
+
+254
+
+0.632.31
+
+AELS. Conv.
+
+Paese
+
+Titolo del diploma
+
+Organismo che rilascia il diploma
+
 Diplôme de pharmacien
+
+Département fédéral de
+l’intérieu
 
 D. Architettura
 16. 385 L 0384: Direttiva 85/384/CEE del Consiglio, del 10 giugno 1985, concernente il reciproco riconoscimento dei diplomi, certificati ed altri titoli del settore
@@ -11249,13 +14550,7 @@ all’adesione di nuovi Stati membri all’Unione europea (GU L 1 dell’1.1.199
 del Consiglio relative al sistema generale di riconoscimento delle qualifiche
 professionali e le direttive 77/452/CEE, 77/453/CEE, 78/686/CEE,
 78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, den191
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-tista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
+85/384/CEE, 85/432/CEE, 85/433/CEE e 93/16/CEE del Consiglio concernenti le professioni di infermiere responsabile dell’assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico (GU L 206 del
 31.7.2001, pag. 1).
 Ai fini del presente Accordo, la direttiva è adeguata come segue:
 (a) l’articolo 11 è completato dal testo seguente:
@@ -11269,7 +14564,16 @@ dipl. SUP);
 (n) In Norvegia:
 – i diplomi («sivilarkitekt») rilasciati dall’Istituto norvegese di
 tecnologia dell’Università di Trondheim, dal Collegio di architettura di Oslo e dal Collegio di architettura di Bergen,
-– i certificati di affiliazione al «Norske Arkitekters Landsforbund» (NAL), se le persone interessate hanno assolto la
+
+255
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+–
+
+i certificati di affiliazione al «Norske Arkitekters Landsforbund» (NAL), se le persone interessate hanno assolto la
 formazione in uno Stato che applica questa direttiva;
 (o) In Svizzera:
 – i diplomi rilasciati da Ecoles polytechniques fédérales/Eidgenössische Technische Hochschulen/Politecnici Federali (arch. dipl. EPF/dipl. Arch. ETH/arch. dipl. PF),
@@ -11292,13 +14596,6 @@ Ai fini del presente Accordo il testo seguente è aggiunto all’aggiornamento
 del 4 dicembre 2003 (GU C 294, 4.12.2003, pag. 2), con rettifica pubblicata
 nella GU C 297, 9.12.2003, pag. 27:
 ‹in Svizzera:
-
-192
-
-0.632.31
-
-AELS. Conv.
-
 – i diplomi rilasciati dall’Accademia di Architettura dell’Università della Svizzera italiana: diploma di architettura (arch. dipl. USI).
 E. Commercio e intermediari
 Commercio e distribuzione di prodotti tossici
@@ -11310,7 +14607,14 @@ professionale di tali prodotti, comprese le attività di intermediari (GU L 307 
 18. 374 L 0557: Direttiva 74/557/CEE del Consiglio, del 4 giugno 1974, relativa
 all’attuazione della libertà di stabilimento e della libera prestazione di servizi nel
 settore delle attività non salariate e delle attività di intermediari attinenti al commercio e alla distribuzione dei prodotti tossici (GU L 307 del 18.11.1974, pag. 5), modificata da:
+
+256
+
+AELS. Conv.
+
 –
+
+0.632.31
 
 395 D 0001: 95/1/CE, Euratom, CECA: adattamento degli atti relativi
 all’adesione di nuovi Stati membri all’Unione europea (GU L 1 del 1.1.1995,
@@ -11320,9 +14624,9 @@ l’allegato è completato dal testo seguente:
 «Nel Liechtenstein:
 1. Benzene e tetracloruro di carbonio (ordinanza n. 23 del 1° giugno
 1964);
-2. Tutte le sostanze tossiche e tutti i prodotti di cui all’articolo 2 della legge del 21 marzo 196978 sui veleni e in particolare quelli figuranti
+2. Tutte le sostanze tossiche e tutti i prodotti di cui all’articolo 2 della legge del 21 marzo 1969114 sui veleni e in particolare quelli figuranti
 nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a
-norma dell’articolo 3 del regolamento sulle sostanze tossiche79 (applicabile secondo Customs Treaty, Public Notice n. 47 del 28 agosto
+norma dell’articolo 3 del regolamento sulle sostanze tossiche115 (applicabile secondo Customs Treaty, Public Notice n. 47 del 28 agosto
 1979).
 In Norvegia:
 1. Pesticidi che rientrano nell’atto concernente i pesticidi del 5 aprile 1963
@@ -11331,32 +14635,37 @@ e nelle relative ordinanze;
 contrassegno e il commercio dei prodotti chimici che possono essere
 pericolosi per la salute dell’uomo, con la relativa ordinanza sull’elenco
 dei prodotti chimici.
+In Svizzera:
+Tutti i prodotti e le sostanze tossiche di cui all’articolo 2 della legge del 21
+marzo 1969116 sui veleni e in particolare quelli figuranti nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a norma dell’articolo 3
+dell’ordinanza del 19 settembre 1983117 sui veleni.»
 
-78
+Agenti commerciali indipendenti
+19. 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa
+al coordinamento dei diritti degli Stati membri concernenti gli agenti commerciali
+indipendenti (GU L 382 del 31.12.1986, pag. 17).
 
-79
+114
 
 [RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
 1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004
 4763 all. n. I). Vedi ora la LF del 15 dic. 2000 sui prodotti chimici (RS 813.1).]
-[RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
+115 [RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
+1999 56 1362 2036,2001 522 all. n. 1 3294 n. II 5, 2002 1406 1517, 2003 5421 n. II 1.
+RU 2005 2695 n. I 3]. Vedi ora l'O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
+116 [RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
+1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004
+4763 all. n. I). Vedi ora la LF del 15 dic. 2000 sui prodotti chimici (RS 813.1).]
+117 [RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
 1999 56 1362 2036,2001 522 all. n. 1 3294 n. II 5, 2002 1406 1517, 2003 5421 n. II 1.
 RU 2005 2695 n. I 3]. Vedi ora l'O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
 
-193
+257
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-In Svizzera:
-Tutti i prodotti e le sostanze tossiche di cui all’articolo 2 della legge del 21
-marzo 196980 sui veleni e in particolare quelli figuranti nell’elenco delle sostanze e dei prodotti tossici delle classi 1, 2 e 3, a norma dell’articolo 3
-dell’ordinanza del 19 settembre 198381 sui veleni.»
-Agenti commerciali indipendenti
-19. 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa
-al coordinamento dei diritti degli Stati membri concernenti gli agenti commerciali
-indipendenti (GU L 382 del 31.12.1986, pag. 17).
 F. Varie
 20. 385 D 0368: Decisione 85/368/CEE del Consiglio, del 16 luglio 1985, relativa
 alla corrispondenza delle qualifiche di formazione professionale tra gli Stati membri
@@ -11378,24 +14687,6 @@ Medici
 24. 375 X 0366: Raccomandazione 73/366/CEE del Consiglio, del 16 giugno 1975,
 riguardante i cittadini del Granducato di Lussemburgo titolari di un diploma di
 medico rilasciato in un paese terzo (GU L 167 del 30.6.1975, pag. 20).
-
-80
-
-81
-
-194
-
-[RU 1972 360, 1977 2249 n. I 541, 1982 1676 all. n. 10, 1984 1122 art. 66 n. 4,
-1985 660 n. I 41, 1991 362 n. II 403, 1997 1155 all. n. 4, 1998 3033 all. n. 7. RU 2004
-4763 all. n. I]. Vedi ora la LF del 15 dic. 2000 sui prodotti chimici (RS 813.1).
-[RU 1983 1387 1516, 1986 1254 art. 70 n. I, 1987 1026, 1992 1175, 1997 697 n. II 2,
-1999 56 1362 2036,2001 522 all. n. 1 3294 n. II 5, 2002 1406 1517, 2003 5421 n. II 1.
-RU 2005 2695 n. I 3]. Vedi ora l'O del 18 mag. 2005 sui prodotti chimici (RS 813.11).
-
-AELS. Conv.
-
-0.632.31
-
 25. 375 X 0367: Raccomandazione 73/367/CEE del Consiglio, del 16 giugno 1975,
 relativa alla formazione clinica del medico (GU L 167 del 30.6.1975, pag. 21).
 26. 375 Y 0701(01): Dichiarazioni del Consiglio, in occasione dell’adozione dei
@@ -11410,6 +14701,13 @@ Dentisti
 29. 378 Y 0824(01): Dichiarazione del Consiglio relativa alla direttiva concernente
 il coordinamento delle disposizioni legislative, regolamentari ed amministrative per
 le attività di dentista (GU C 202 del 24.8.1978, pag. 1).
+
+258
+
+AELS. Conv.
+
+0.632.31
+
 Medicina veterinaria
 30. 378 X 1029: Raccomandazione 78/1029/CEE del Consiglio, del 18 dicembre
 1978, riguardante i cittadini del Granducato di Lussemburgo titolari di un diploma di
@@ -11426,7 +14724,7 @@ Architettura
 riguardante i titolari di un diploma nel settore dell’architettura rilasciato in un paese
 terzo (GU L 223 del 21.8.1985, pag. 28).
 
-195
+259
 
 0.632.31
 
@@ -11472,7 +14770,7 @@ del Liechtenstein e della Svizzera in vista della revisione della Convenzione
 AELS,
 hanno convenuto quanto segue:
 
-196
+260
 
 AELS. Conv.
 
@@ -11513,7 +14811,7 @@ misure di compensazione adeguate indispensabili alla soppressione dello squilibr
 Conviene adottare prima di tutto misure suscettibili di perturbare il meno possibile
 l’applicazione del presente accordo.
 
-197
+261
 
 0.632.31
 
@@ -11549,7 +14847,7 @@ Sono applicabili le disposizioni dell’allegato VIII (allegato K, versione cons
 della Convenzione AELS) e dell’appendice 3 dell’allegato VIII (allegato K, versione
 consolidata della Convenzione AELS) dell’Accordo di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio tra la Svizzera e il
 
-198
+262
 
 0.632.31
 
@@ -11594,71 +14892,44 @@ Pascal Couchepin
 
 Ernst Walch
 
-199
+263
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato L82
+Allegato L118
 
 Riserve dell’Islanda relative agli investimenti e ai servizi
 
-82
-
-200
-
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
-di estratto, presso la SECO, 3003 Berna.
-
-0.632.31
-
-AELS. Conv.
-
-Allegato M83
+Allegato M119
 
 Riserve del Liechtenstein relative agli investimenti e ai servizi
 
-83
-
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
-
-201
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-Allegato N84
+Allegato N120
 
 Riserve della Norvegia relative agli investimenti e ai servizi
 
-84
+Allegato O121
 
-202
+Riserve della Svizzera relative agli investimenti e ai servizi
 
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto, sotto forma
-di estratto, presso la SECO, 3003 Berna.
+118
+
+Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+119 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+120 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+121 Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
+sotto forma di estratto, presso la SECO, 3003 Berna.
+
+264
 
 0.632.31
 
 AELS. Conv.
-
-Allegato O85
-
-Riserve della Svizzera relative agli investimenti e ai servizi
-
-85
-
-Questo All. non è pubblicato nella presente Raccolta ma può essere ottenuto,
-sotto forma di estratto, presso la SECO, 3003 Berna.
-
-203
-
-0.632.31
-
-Ordinamento tariffale AELS
 
 Allegato P
 
@@ -11680,7 +14951,7 @@ di trasporto.
 dell’applicazione del presente allegato.
 4. L’applicazione del presente allegato è parimenti fondata, entro i limiti delle
 competenze degli Stati membri, sui princìpi e sugli obiettivi di una mobilità sostenibile e di una politica dei trasporti coordinata nelle regioni alpine così come menzionati nel capitolo 4 dell’Accordo del 21 giugno 1999 sui trasporti terrestri fra la
-Svizzera e la CE86 (di seguito Accordo Svizzera-CE).
+Svizzera e la CE122 (di seguito Accordo Svizzera-CE).
 Art. 2
 
 Campo d’applicazione
@@ -11694,17 +14965,16 @@ urbani, extraurbani o regionali.
 3. Il presente allegato si applica alle operazioni di trasporto effettuate da imprese di
 trasporto su strada o da imprese ferroviarie con sede in uno degli Stati membri.
 
-86
-
-204
+122
 
 RS 0.740.72
 
+265
+
 0.632.31
-
-AELS. Conv.
-
 Art. 3
+
+Ordinamento tariffale AELS
 
 Definizioni
 
@@ -11767,13 +15037,14 @@ legislazione dello Stato membro;
 Ai fini del presente allegato si intende per:
 –
 
+266
+
 impresa ferroviaria: qualsiasi impresa, privata o pubblica, la cui attività principale sia la prestazione di servizi di trasporto di merci e/o passeggeri per
 ferrovia e che garantisca obbligatoriamente la trazione;
-205
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 –
 
@@ -11840,11 +15111,11 @@ cabotaggio, il transito e i trasporti triangolari.
 3. Gli accordi citati nel paragrafo 1 sono menzionati nell’appendice 9 del presente
 allegato.
 
-206
+267
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Titolo II: Trasporti stradali internazionali
 A. Disposizioni comuni
@@ -11899,11 +15170,11 @@ una tariffa per l’uso dell’infrastruttura, secondo le modalità previste ai 
 2. L’Islanda riceve un contingente di 4 autorizzazioni, il Liechtenstein un contingente di 4000 autorizzazioni e la Norvegia un contingente di 900 autorizzazioni sia
 per il 2001 che per il 2002.
 
-207
+268
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 3. L’Islanda riceve un contingente di 7 autorizzazioni, il Liechtenstein un contingente di 5000 autorizzazioni e la Norvegia un contingente di 1200 autorizzazioni sia
 per il 2003 che per il 2004.
@@ -11947,11 +15218,11 @@ comune accordo dopo la conclusione dell’accordo necessario fra uno qualsiasi d
 Stati membri ed il Paese terzo interessato. Tale regime è volto a garantire la reciprocità di trattamento fra gli operatori degli Stati membri relativamente a tale tipo di
 trasporti.
 
-208
+269
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 2. In attesa della conclusione di accordi fra gli Stati membri e i Paesi terzi interessati, il presente allegato non modifica le disposizioni relative ai trasporti triangolari
 contenute negli accordi bilaterali conclusi fra gli Stati membri riguardo al trasporto
@@ -12002,11 +15273,11 @@ Accesso al mercato
 1. I servizi occasionali definiti nell’articolo 1 numero 2.1 dell’appendice 7 sono
 esentati da qualsiasi autorizzazione.
 
-209
+270
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 2. I servizi regolari specializzati, definiti nell’articolo 1 numero 1.2 dell’appendice 7
 sono esentati da qualsiasi autorizzazione purché siano regolati, nel territorio degli
@@ -12050,13 +15321,12 @@ Procedure
 Le procedure in materia di rilascio, uso, rinnovo e scadenza delle autorizzazioni e le
 procedure relative alla reciproca assistenza sono disciplinate dalle disposizioni dell’appendice 7 del presente allegato.
 
-210
+271
 
 0.632.31
-
-AELS. Conv.
-
 Art.18
+
+Ordinamento tariffale AELS
 
 Disposizione transitoria
 
@@ -12105,11 +15375,11 @@ ferroviaria o per ogni domanda di transito, e, di conseguenza, per il diritto di
 cui è stabilita. Gli Stati membri non rilasciano licenze né prorogano la loro validità
 nei casi in cui non siano riuniti i requisiti fissati dal presente allegato.
 
-211
+272
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 3. Le licenze sono rilasciate dall’autorità responsabile e appositamente designata,
 alle imprese esistenti ed ad imprese nuove, sotto la responsabilità degli Stati membri.
@@ -12157,11 +15427,11 @@ altri organismi corrispondenti interessati. Questi ultimi adottano una decisione
 tardi entro un mese dalla data di ricevimento delle informazioni necessarie; ciascun
 organismo di ripartizione può respingere una domanda. L’organismo di ripartizione
 cui è stata presentata la domanda decide in merito ad essa, di concerto con gli altri
-212
+273
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 organismi corrispondenti interessati, al più tardi entro due mesi dalla data di presentazione di tutte le informazioni necessarie. Le procedure per il trattamento di una
 domanda di capacità di infrastruttura sono disciplinate dalle disposizioni figuranti
@@ -12202,12 +15472,13 @@ consultazione del gestore dell’infrastruttura. Le tariffe per servizi di natur
 6. Il gestore dell’infrastruttura comunica in tempo utile alle imprese ferroviarie o ai
 raggruppamenti internazionali che usano le sue infrastrutture per effettuare i servizi
 di cui all’articolo 20 ogni modifica rilevante della qualità o capacità dell’infrastruttura in questione.
-213
+274
 
 0.632.31
-Art. 25
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 25
 
 Ricorso
 
@@ -12257,13 +15528,13 @@ Comitato
 3. Può raccomandare in particolare al Consiglio di modificare le disposizioni delle
 appendici 1 e 3–9 del presente allegato.
 
-214
+275
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
-Allegato P – Appendice 187
+Allegato P – Appendice 1
 
 Disposizioni applicabili
 Per conseguire gli obiettivi del presente allegato e in base alle scadenze stabilite
@@ -12290,222 +15561,118 @@ nell’Accordo Svizzera-CE.
 Sezione 2:
 –
 
-Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985,
-relativo all’apparecchio di controllo nel settore dei trasporti su strada
-(GU L 370 del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE) n. 1360/2002 della Commissione del 13 giugno 2002 (GU
-L 207 del 5.8.2002, pag. 1).
+Regolamento (CEE) n. 3821/85 del Consiglio, del 20 dicembre 1985, relativo all’apparecchio di controllo nel settore dei trasporti su strada (GU L 370
+del 31.12.1985, pag. 8), modificato da ultimo dal regolamento (CE)
+n. 2135/98 del Consiglio, del 24 settembre 1998 (GU L 274 del 9.10.1998,
+pag. 1).
 
-Ai fini della Convenzione, le disposizioni del regolamento sono modificate
-come segue:
-Il punto 1 (Dati visibili) del capitolo IV dell’allegato I B, relativo al lato
-anteriore della carta del conducente è modificato come segue:
+Le disposizioni del regolamento devono essere lette con gli adeguamenti seguenti:
+(a) Nel capitolo IV A dell’allegato I B, il numero 3 (a) relativo alla pagina 1 della carta del conducente è completato con i seguenti dati:
+«ch: Fahrerkarte
+Carte de conducteur
+Carta del conducente»
 
-87
+276
 
-Aggiornato dal n. 1 della Dec. n. 3/2010 del Consiglio del 20 set. 2010, in vigore per la
-Svizzera dal 20 set. 2010 (RU 2011 1551)
-
-215
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
-i)
-
-La tabella che figura come stampa di fondo della carta è completata
-come segue:
-«IS Ökumannskort
-«FL Fahrerkarte
-«NO Sjåførkort
-
-Eftirlitskort
-Kontrollkarte
-Kontrollkort
-
-Verkstæðiskort Fyrirtækiskort»
-Werkstattkarte Unternehmenskarte»
-Verkstedkort
-Bedriftkort»
-Verkstadkort
-
-ii)
-
-La frase introduttiva concernente i segni distintivi è modificata come
-segue:
-«Il segno distintivo dello Stato membro che rilascia la carta, cerchiato
-dall’ellisse menzionato nell’articolo 37 della Convenzione ONU dell’8
-novembre 1968 sulla circolazione stradale, ha il medesimo sfondo della
-carta del conducente; i segni distintivi sono i seguenti:».
-iii) L’elenco dei segni distintivi è completato come segue:
+«is: Ökumannskort»
+«fl: Fahrerkarte»
+«no: Sjåførkort»
+(b) Nel capitolo IV A dell’allegato I B relativo alla pagina 1 della carta del conducente, la frase introduttiva del numero 3 (c) va letta nel seguente modo:
+«Il segno distintivo dello Stato membro che rilascia la carta cerchiato
+dall’ellisse menzionato nell’articolo 37 della Convenzione ONU dell’8 novembre 1968 sulla circolazione stradale ha il medesimo sfondo della carta
+del conducente; il segno distintivo è il seguente:»
+(c) Nel capitolo IV A dell’allegato I B relativo alla pagina 1 della carta del conducente, il numero 3 (c) è completato dai seguenti dati:
 «IS Islanda
 FL Liechtenstein
 N Norvegia
 CH Svizzera».
-– Regolamento (CEE) n. 3820/85 del Consiglio del 20 dicembre 1985,
-relativo all’armonizzazione di alcune disposizioni in materia sociale nel
-settore dei trasporti su strada (GU L 370 del 31.12.1985, pag. 1), oppure
-delle regole equivalenti stabilite dall’Accordo AETR e dai suoi emendamenti.
-Ai fini della Convenzione, le disposizioni del regolamento sono modificate
-come segue:
+–
+
+Regolamento (CEE) n. 3820/85 del Consiglio del 20 dicembre 1985, relativo
+all’armonizzazione di alcune disposizioni in materia sociale nel settore dei
+trasporti su strada (GU L 370 del 31.12.1985, pag. 1), oppure delle regole
+equivalenti stabilite dall’Accordo AETR e dai suoi emendamenti.
+
+Le disposizioni del Regolamento devono essere lette con gli adeguamenti seguenti:
 Le disposizioni dell’articolo 3 non sono applicabili.
-– Regolamento (CE) n. 484/2002 del Parlamento europeo e del Consiglio,
-del 1° marzo 2002, che modifica il regolamento (CEE) n. 881/92 del
-Consiglio e il regolamento (CEE) n. 3118/93 del Consiglio al fine di
-istituire un attestato di conducente (GU L 76, 19.3.2002, pag. 1).
-Ai fini della Convenzione, le disposizioni del regolamento sono modificate
-come segue:
-(a) È applicabile solo l’articolo 1.
-(b) Gli Stati membri esentano reciprocamente i cittadini degli altri Stati
-membri dall’obbligo di possedere un attestato di conducente.
-– Direttiva 2006/22/CE del Parlamento europeo e del Consiglio, del
-15 marzo 2006, sulle norme minime per l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE) n. 3821/85 del Consiglio relativi
-a disposizioni in materia sociale nel settore dei trasporti su strada e
-che abroga la direttiva 88/599/CEE del Consiglio (GU L 102,
-11.4.2006, pag. 35).
-– Direttiva 2003/59/CE del Parlamento europeo e del Consiglio, del
-15 luglio 2003, sulla qualificazione iniziale e formazione periodica
-dei conducenti di taluni veicoli stradali adibiti al trasporto di merci
-o passeggeri, che modifica il regolamento (CEE) 3820/85 del Con-
+–
 
-216
+Direttiva 88/599/CEE del Consiglio del 23 novembre 1988, sulle procedure
+uniformi concernenti l’applicazione del regolamento (CEE) n. 3820/85, relativo all’armonizzazione di alcune disposizioni in materia sociale nel settore
+dei trasporti su strada e del regolamento (CEE) n. 3821/85 relativo
+all’apparecchio di controllo nel settore dei trasporti su strada (GU L 325 del
+29.11.1988, pag. 55), modificato da ultimo dal regolamento (CE) n. 2135/98
+del Consiglio del 24 settembre 1998 (GU L 274 del 9.10.1998, pag. 1).
 
-AELS. Conv.
+–
 
-0.632.31
-siglio e la direttiva 91/439/CEE del Consiglio e che abroga la
-direttiva 76/914/CEE del Consiglio (GU L 226, 10.9.2003, p. 4).
+Direttiva 76/914/CEE del Consiglio del 16 dicembre 1976, sul livello minimo di formazione di alcuni conducenti di veicoli adibiti al trasporto su strada
+(GU L 357 del 29.12.1976, pag. 36).
 
-Ai fini della Convenzione, le disposizioni della direttiva sono modificate
-come segue:
-(a) All’articolo 9 va aggiunto il seguente paragrafo:
-«I conducenti di cui all’articolo 1 solitamente residenti e operanti nel
-Liechtenstein sono legittimati in via sussidiaria ad assolvere la formazione periodica di cui all’articolo 7 in Svizzera, Austria e Germania,
-qualora la formazione periodica offerta in questi Stati rispetti completamente le disposizioni della presente direttiva.»
-(b) Gli Stati membri possono rilasciare una carta di qualificazione del conducente in ottemperanza alle disposizioni di questa direttiva, modificate
-come segue:
-(i) Al punto 2 (c) dell’allegato II concernente il lato 1 della carta,
-dopo la sigla del Regno Unito va aggiunto il seguente testo:
-«la sigla distintiva dello Stato membro che rilascia la carta cerchiata dall’ellisse menzionato nell’articolo 37 della Convenzione
-ONU dell’8 novembre 1968 sulla circolazione stradale ha il medesimo sfondo della carta; le sigle distintive sono le seguenti:
-IS: Islanda
-FL: Liechtenstein
-N: Norvegia
-CH: Svizzera»
-(ii) Per quanto concerne gli Stati membri che sono parti contraenti
-dell’Accordo sullo Spazio Economico Europeo, al punto 2(e)
-dell’allegato II concernente il lato 1 della carta, la dicitura «modello delle Comunità europee» va sostituita con la dicitura «modello
-SEE».
-(iii) Al punto 2 (e) dell’allegato II concernente il lato 1 della carta, va
-aggiunto quanto segue:
-«atvinnuskírteini ökumanns
-yrkessjåførbevis/yrkessjåførprov»
-(iv) Il punto 2 (f) dell’allegato II concernente il lato 1 della carta non si
-applica agli Stati membri che sono parti contraenti dell’Accordo
-sullo Spazio Economico Europeo.
-(v) Al punto 2 (b) dell’allegato II concernente il lato 2 della carta, le
-parole «svedese e tedesco» vanno sostituite da «svedese, tedesco,
-islandese e norvegese».
-(vi) Al punto 2 (b) dell’allegato II concernente il lato 2 della carta, va
-aggiunto il seguente paragrafo:
-«Ogni riferimento alla lingua norvegese va inteso come riferimento sia al norvegese standard (‹yrkessjåførbevis›) sia al nuovo
-norvegese (‹yrkessjåførprov›).»
+Sezione 3:
+–
 
-217
+Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per taluni veicoli stradali che circolano nella Comunità, le dimensioni massime
+autorizzate nel traffico nazionale e internazionale e i pesi massimi autorizzati
+nel traffico internazionale (GU L 235 del 17.9.1996, pag. 59).
+
+–
+
+Direttiva 96/96/CE del Consiglio, del 20 dicembre 1996, concernente il ravvicinamento delle legislazioni degli Stati membri relative al controllo tecnico dei veicoli a motore e dei loro rimorchi (GU L 46 del 17.2.1997, pag. 1).
+
+277
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Sezione 3:
 –
 
-–
-
-–
-
-–
+Direttiva 91/542/CEE del Consiglio, del 1º ottobre 1991, che modifica la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas
+inquinanti prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
 
 –
 
-–
+Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il montaggio e l’impiego di limitatori di velocità per talune categorie di autoveicoli
+nella Comunità (GU L 57 del 23.2.1992, pag. 27).
 
 –
 
-–
-–
-
-218
-
-Regolamento (CE) n. 2411/98 del Consiglio, del 3 novembre 1998,
-relativo al riconoscimento intracomunitario del segno distintivo dello
-Stato membro di immatricolazione dei veicoli a motore e dei loro
-rimorchi (GU L 299 del 10.11.1998, pag. 1).
-Direttiva 91/542/CEE del Consiglio, del 1° ottobre 1991, che modifica
-la direttiva 88/77/CEE concernente il ravvicinamento delle legislazioni
-degli Stati membri relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti dai motori ad accensione spontanea
-destinati alla propulsione di veicoli (GU L 295 del 25.10.1991, pag. 1).
-Direttiva 92/6/CEE del Consiglio, del 10 febbraio 1992, concernente il
-montaggio e l’impiego di limitatori di velocità per talune categorie di
-autoveicoli nella Comunità (GU L 57 del 23.2.1992, pag. 27), modificata da ultimo dalla direttiva 2002/85/CE del Parlamento europeo e del
-Consiglio del 5 novembre 2002 (GU L 327 del 4.12.2002, pag. 8).
-Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai
-dispositivi di limitazione della velocità o sistemi analoghi di limitazione
-della velocità montati a bordo di talune categorie di veicoli a motore
-(GU L 129 del 14.5.1992, pag. 154).
-Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la direttiva 70/157/CEE concernente il ravvicinamento delle legislazioni degli Stati membri relative al livello sonoro ammissibile e al
-dispositivo di scappamento dei veicoli a motore (GU L 371 del
-19.12.1992, pag. 1).
-Direttiva 96/53/CE del Consiglio, del 25 luglio 1996, che stabilisce, per
-taluni veicoli stradali che circolano nella Comunità, le dimensioni massime autorizzate nel traffico nazionale e internazionale e i pesi massimi
-autorizzati nel traffico internazionale (GU L 235 del 17.9.1996,
-pag. 59), modificata da ultimo dalla direttiva 2002/7/CE del Parlamento
-europeo e del Consiglio del 18 febbraio 2002 (GU L 67 del 9.3.2002,
-pag. 47).
-Direttiva 96/96/CE del Consiglio del 20 dicembre 1996 concernente il
-ravvicinamento delle legislazioni degli Stati Membri relative al controllo tecnico dei veicoli a motore e dei loro rimorchi (GU L 46,
-17.2.1997, pag. 1), modificata da ultimo dalla direttiva 2003/27/CE
-della Commissione del 3 aprile 2003 (GU L 90, 8.4.2003, pag. 41).
-Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del
-6 giugno 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1).
-Direttiva 2003/20/CE del Parlamento europeo e del Consiglio, dell’8
-aprile 2003, che modifica la direttiva 91/671/CEE del Consiglio per il
-ravvicinamento delle legislazioni degli Stati membri relative all’uso
-obbligatorio delle cinture di sicurezza sugli autoveicoli di peso inferiore
-a 3,5 tonnellate (GU L 115 del 9.5.2003, pag. 63).
-
-AELS. Conv.
+Direttiva 92/24/CEE del Consiglio, del 31 marzo 1992, relativa ai dispositivi
+di limitazione della velocità o sistemi analoghi di limitazione della velocità
+montati a bordo di talune categorie di veicoli a motore (GU L 129 del
+14.5.1992, pag. 154).
 
 –
 
-–
+Direttiva 92/97/CEE del Consiglio, del 10 novembre 1992, che modifica la
+direttiva 70/157/CEE concernente il ravvicinamento delle legislazioni degli
+Stati membri relative al livello sonoro ammissibile e al dispositivo di scappamento dei veicoli a motore (GU L 371 del 19.12.1992, pag. 1).
 
 –
 
-–
+Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di
+merci pericolose su strada (GU L 319 del 12.12.1994, pag. 7).
 
 –
 
-0.632.31
-Direttiva 2003/26/CE della Commissione, del 3 aprile 2003, che adegua
-al progresso tecnico la direttiva 2000/30/CE del Parlamento europeo e
-del Consiglio relativamente ai limitatori di velocità e alle emissioni di
-gas di scarico dei veicoli commerciali (GU L 90 dell’8.4.2003, pag. 37).
-Direttiva 94/55/CE del Consiglio, del 21 novembre 1994, concernente il
-ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci pericolose su strada (GU L 319, 12.12.1994, pag. 7),
-modificata da ultimo dalla direttiva 2006/89/CE della Commissione del
-3 novembre 2006 (GU L 305, 4.11.2006, pag. 4).
-Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di
-procedure uniformi in materia di controllo dei trasporti su strada di
-merci pericolose (GU L 249, 17.10.1995, pag. 35), modificata da ultimo
-dalla direttiva 2004/112/CE della Commissione del 13 dicembre 2004
-(GU L 367, 14.12.2004, pag. 23).
-Direttiva 96/35/CE del Consiglio del 3 giugno 1996 relativa alla designazione e alla qualificazione professionale dei consulenti per la sicurezza dei trasporti su strada, per ferrovia o per via navigabile di merci
-pericolose (GU L 145, 19.6.1996, pag. 10).
-Direttiva 2000/18/CE del Parlamento europeo e del Consiglio, del
-17 aprile 2000, relativa alle prescrizioni minime applicabili all’esame di
-consulente per la sicurezza dei trasporti su strada, per ferrovia e per via
-navigabile di merci pericolose (GU L 118, 19.5.2000, pag. 41).
+Direttiva 95/50/CE del Consiglio, del 6 ottobre 1995, sull’adozione di procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 249 del 17.10.1995, pag. 35).
+
+–
+
+Direttiva 96/35/CE del Consiglio, del 3 giugno 1996, relativa alla designazione e alla qualificazione professionale dei consulenti per la sicurezza dei
+trasporti su strada, per ferrovia o per via navigabile di merci pericolose (GU
+L 145 del 19.6.1996, pag. 10).
+
+–
+
+Direttiva 96/86/CE della Commissione, del 13 dicembre 1996, che adegua al
+progresso tecnico la direttiva 94/55/CE del Consiglio concernente il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci
+pericolose su strada (GU L 335 del 24.12.1996, pag. 43).
 
 Sezione 4:
 –
@@ -12522,15 +15689,27 @@ l’utilizzo dell’infrastruttura (GU L 143 del 27.6.1995, pag. 75).
 
 Direttiva 91/440/CEE del Consiglio, del 29 luglio 1991, relativa allo sviluppo delle ferrovie comunitarie (GU L 237 del 24.8.1991, pag. 25).
 
+278
+
+AELS. Conv.
+
+0.632.31
+
 Sezione 5:
 –
 
-Direttiva 96/49/CE del Consiglio del 23 luglio 1996 per il ravvicinamento delle legislazioni degli Stati membri relative al trasporto di merci
-pericolose per ferrovia (GU L 235, 17.9.1996, pag. 25), modificata da
-ultimo dalla direttiva 2006/90/CE della Commissione del 3 novembre
-2006 (GU L 305, 4.11.2006, pag. 6).
+Direttiva 96/49/CE del Consiglio, del 23 luglio 1996, per il ravvicinamento
+delle legislazioni degli Stati membri relative al trasporto di merci pericolose
+per ferrovia (GU L 235 del 17.9.1996, pag. 25).
 
-219
+–
+
+Direttiva 96/87/CE della Commissione, del 13 dicembre 1996, che adegua al
+progresso tecnico la direttiva 96/49/CE del Consiglio per il ravvicinamento
+delle legislazioni degli Stati membri relative al trasporto di merci pericolose
+per ferrovia (GU L 335 del 24.12.1996, pag. 45).
+
+279
 
 0.632.31
 
@@ -12549,7 +15728,7 @@ supera 40 t e che percorrono una distanza di 300 km attraverso la catena alpina,
 di 300 CHF per un veicolo che non soddisfa le norme EURO, 240 CHF per un
 veicolo che soddisfa la norma EURO I e 210 CHF per un veicolo che rispetta almeno la norma EURO II.
 
-220
+280
 
 0.632.31
 
@@ -12563,7 +15742,7 @@ Modello d’autorizzazione
 (Testo redatto nella lingua ufficiale o in una delle lingue ufficiali dello Stato AELS
 che rilascia l’autorizzazione)
 Stato che rilascia l’autorizzazione
-Sigla distintiva dello Stato88
+Sigla distintiva dello Stato123
 
 Denominazione dell’autorità o
 dell’organismo competente
@@ -12575,9 +15754,8 @@ La presente autorizzazione permette a
 ......................................................................................................................................
 ......................................................................................................................................
 di effettuare, su tutte le relazioni di traffico, per i tragitti o parti di tragitti effettuati
-sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia89 trasporti internazionali di merci su strada per conto terzi secondo la definizione
-del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli
-obiettivi dell’Accordo sullo Spazio economico europeo90 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
+sul territorio della Comunità europea, dell’Islanda, del Liechtenstein e della Norvegia124 trasporti internazionali di merci su strada per conto terzi secondo la definizione del regolamento (CEE) n. 881/92 del Consiglio, del 26 marzo 1992 adeguato agli
+obiettivi dell’Accordo sullo Spazio economico europeo125 (Accordo SEE), e conformemente alle disposizioni generali della presente autorizzazione.
 Osservazioni particolari:
 ......................................................................................................................................
 ......................................................................................................................................
@@ -12585,19 +15763,19 @@ Osservazioni particolari:
 ......................................................................................................................................
 La presente autorizzazione è valida dal ...................................... al ............................
 Rilasciata a......................................................................., il .......................................
-.................................................................................................................................. 91
+.................................................................................................................................. 126
 
-88
-89
-90
-91
+123
+124
+125
+126
 
 Sigla distintiva del Paese: IS (Islanda), FL (Liechtenstein), N (Norvegia).
 Designati di seguito «Stati dell’AELS».
 FF 1992 IV 481
 Firma e timbro dell’autorità o organismo competente che rilascia l’autorizzazione.
 
-221
+281
 
 0.632.31
 
@@ -12642,7 +15820,7 @@ abbia omesso di osservare tutte le condizioni cui è soggetto l’uso dell’aut
 abbia fornito informazioni inesatte circa i dati richiesti per il rilascio o il rinnovo dell’autorizzazione.
 
 L’originale dell’autorizzazione deve essere conservato dall’impresa di trasporto.
-Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo92.
+Una copia certificata conforme dell’autorizzazione deve trovarsi a bordo del veicolo127.
 Nel caso di un veicolo combinato, essa deve accompagnare il veicolo a motore e si
 riferisce al veicolo combinato anche nel caso in cui il rimorchio o il semirimorchio
 non siano immatricolati o ammessi alla circolazione a nome del titolare dell’autorizzazione stessa o siano immatricolati o ammessi alla circolazione in un altro Stato
@@ -12650,9 +15828,9 @@ membro della CE o dell’AELS.
 L’autorizzazione deve essere esibita ogniqualvolta gli agenti preposti al controllo ne
 facciano richiesta.
 
-92
+127
 
-222
+282
 
 Per «veicolo» s’intende un veicolo a motore immatricolato in uno Stato membro
 dell’AELS o un veicolo combinato di cui almeno il veicolo a motore sia immatricolato in
@@ -12666,7 +15844,7 @@ Il titolare è tenuto a rispettare sul territorio di ogni Stato membro della CE 
 dell’AELS le disposizioni legislative, regolamentari e amministrative in vigore in
 tale Stato, in particolare quelle in materia di trasporto e di circolazione.
 
-223
+283
 
 0.632.31
 
@@ -12713,7 +15891,7 @@ le attività dell’impresa.
 
 5. I trasporti di medicinali, apparecchi e attrezzature mediche, nonché di altri articoli necessari in caso di soccorsi urgenti, soprattutto in caso di calamità naturali.
 
-224
+284
 
 AELS. Conv.
 
@@ -12725,15 +15903,15 @@ stradali conclusi fra i diversi Stati membri relativi al trasporto di
 merci nel traffico triangolare:
 –
 
-Accordo del 26 maggio 199893 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 1998128 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 4: trasporti di merci
 
-93
+128
 
 RS 0.741.619.598
 
-225
+285
 
 0.632.31
 
@@ -12796,7 +15974,7 @@ civile;
 – suini e pollame destinati alla macellazione;
 – latte fresco e prodotti lattiero-caseari deperibili;
 
-226
+286
 
 AELS. Conv.
 
@@ -12813,7 +15991,7 @@ Per agevolare le procedure di autorizzazione, possono essere rilasciate autorizz
 4. Le esenzioni dal divieto di circolare la notte sono concesse in via non discriminatoria e possono essere ritirate presso un unico sportello. Esse sono concesse pagando
 un importo destinato a coprire i costi amministrativi.
 
-227
+287
 
 0.632.31
 
@@ -12863,7 +16041,7 @@ la procedura di cui alla sezione I.
 agiscono per conto del medesimo committente. I nomi dei trasportatori, nonché, se
 del caso, i punti in cui si effettuano le coincidenze durante il percorso, sono comunicati alle autorità competenti degli Stati membri secondo modalità da definirsi ad
 opera del Comitato.
-228
+288
 
 0.632.31
 
@@ -12924,7 +16102,7 @@ riguardo ai documenti di trasporto dei viaggiatori mediante autobus (GU L 268 de
 5. L’autorizzazione abilita il suo titolare o i suoi titolari ad effettuare servizi regolari
 sul territorio degli Stati membri.
 
-229
+289
 
 0.632.31
 
@@ -12955,7 +16133,7 @@ Stati membri all’infuori della Svizzera è effettuata conformemente alle dispo
 dell’articolo 6 del regolamento (CEE) n. 684/92, modificato dal regolamento (CE)
 n. 11/98 e integrato nell’Accordo SEE e nell’Accordo Svizzera-CE sui trasporti
 terrestri, e la presentazione delle domande di autorizzazione da parte degli operatori
-svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 199894 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
+svizzeri conformemente alle disposizioni del capitolo 5 dell’ordinanza del 25 novembre 1998129 sulle concessioni per il trasporto di viaggiatori (OCTV). Per i servizi
 esonerati da autorizzazione in uno Stato membro ma soggetti ad autorizzazione in un
 altro Stato membro, la presentazione delle domande di autorizzazione da parte degli
 operatori svizzeri sarà effettuata presso le autorità competenti dello Stato in cui
@@ -12979,12 +16157,12 @@ L’autorità di rilascio inoltra a queste ultime – nonché alle autorità com
 Stati membri il cui territorio è attraversato senza che siano presi a bordo o deposti
 viaggiatori – una copia della domanda e di ogni altra documentazione utile, insieme
 con la propria valutazione.
-94
 
-230
+129
 
-[RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 app. n. II 5, 2008 3547. RU 2009 6027
-art. 82 n. 1]. Vedi ora l'O del 4 nov. 2009 sul trasporto di viaggiatori (RS 745.11).
+290
+
+RS 744.11
 
 AELS. Conv.
 
@@ -13038,7 +16216,7 @@ compatibili con il presente allegato.
 6. Se la procedura per il raggiungimento dell’accordo di cui al paragrafo 1 non ha
 esito positivo, si può adire il Comitato.
 
-231
+291
 
 0.632.31
 
@@ -13087,7 +16265,7 @@ a tali informazioni.
 d’intesa con il titolare dell’autorizzazione, modifiche alle condizioni di esercizio di
 un servizio regolare.
 
-232
+292
 
 0.632.31
 
@@ -13149,7 +16327,7 @@ esibita agli agenti preposti al controllo che ne facciano richiesta, l’attesta
 una copia conforme di essa). Nel caso dei servizi di cui all’articolo 14 paragrafo 2
 dell’allegato, il contratto, o una copia autenticata di esso, funge da documento di
 controllo.
-233
+293
 
 0.632.31
 
@@ -13196,7 +16374,7 @@ Tali sanzioni sono determinate in funzione della gravità dell’infrazione comm
 dal titolare della licenza rilasciata da uno Stato membro, e del numero totale delle
 copie conformi di cui egli dispone per il suo traffico internazionale.
 
-234
+294
 
 0.632.31
 
@@ -13209,7 +16387,7 @@ bilaterali conclusi fra gli Stati membri relative al rilascio di
 autorizzazioni al trasporto di viaggiatori nel traffico triangolare:
 –
 
-Accordo del 4 marzo 199995 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 1999130 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 Art. 3: trasporti occasionali di viaggiatori
@@ -13218,18 +16396,18 @@ Art. 5: trasporti interni
 
 –
 
-Accordo del 26 maggio 199896 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 1998131 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 Art. 3: trasporti di persone
 Art. 6: divieto di trasporti all’interno del Paese
 
-95
-96
+130
+131
 
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-235
+295
 
 0.632.31
 
@@ -13242,24 +16420,24 @@ e interamente o parzialmente relativi al campo di applicazione
 materiale dell’allegato:
 –
 
-Accordo del 26 maggio 199897 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
+Accordo del 26 maggio 1998132 fra il Consiglio federale svizzero e il Governo del Regno di Norvegia concernente il traffico transfrontaliero di persone e
 di merci su strada
 
 –
 
-Trattato del 29 marzo 192398 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
+Trattato del 29 marzo 1923133 di unione doganale conchiuso tra la Confederazione Svizzera e il Principato del Liechtenstein
 
 –
 
-Accordo del 4 marzo 199999 fra il Consiglio federale svizzero e il Governo
+Accordo del 4 marzo 1999134 fra il Consiglio federale svizzero e il Governo
 del Principato del Liechtenstein relativo ai trasporti transfrontalieri stradali
 di viaggiatori
 
-97
-98
-99
+132
+133
+134
 
-236
+296
 
 RS 0.741.619.598
 RS 0.631.112.514
@@ -13273,20 +16451,20 @@ Allegato P – Appendice 10
 Zona di frontiera della Svizzera
 La zona di frontiera è definita nell’allegato 4 del verbale della 5a riunione del Comitato misto istituito nel quadro dell’Accordo del 1992, svoltasi a Bruxelles il 2 aprile
 1998. In linea di massima, si tratta di una zona di un raggio di 10 km misurato a
-partire dall’ufficio doganale100.
+partire dall’ufficio doganale135.
 
-100
+135
 
 Questo documento può essere ottenuto presso il Ministero dei trasporti di qualsiasi Stato
 membro (in Svizzera: Ufficio federale dei trasporti, 3003 Berna).
 
-237
+297
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-Allegato Q101
+Allegato Q136
 
 Trasporto aereo
 (art. 29 della Convenzione)
@@ -13326,13 +16504,13 @@ Società
 comprese le società cooperative, e le altre persone giuridiche contemplate dal diritto
 pubblico o privato, a eccezione delle società che non si prefiggono scopi di lucro.
 
-101
+136
 
-238
+298
 
-Aggiornato dalle Dec. del Consiglio n. 3/2004 del 5 nov. 2004 (RU 2005 1639 2201), n.
-1/2006 del 3 feb. 2006 (RU 2009 297), n. 5/2007 del 13 dic. 2007 (RU 2009 299) e n.
-4/2009 del 19 nov. 2009, in vigore per la Svizzera dal 19 nov. 2009 (RU 2012 627).
+Aggiornato dalle Dec. n. 3/2004 del Consiglio del 5 nov. 2004 (RU 2005 1639 2201),
+1/2006 del Consiglio del 3 feb. 2006 (RU 2009 297) e n. 5/2007 del 13 dic. 2007, in
+vigore per la Svizzera dal 13 dic. 2007 (RU 2009 299).
 
 0.632.31
 
@@ -13393,7 +16571,7 @@ delle disposizioni dell’articolo 6 e, se necessario, può presentare osservazi
 che sia assunta una decisione definitiva. Su richiesta di uno Stato membro, il Consiglio esamina qualsiasi misura opportuna che si renda necessaria ai fini e per gli
 effetti del presente allegato.
 
-239
+299
 
 0.632.31
 Art. 8
@@ -13428,13 +16606,13 @@ della stagione aeronautica in corso a tali date.
 presente allegato e delle norme del regolamento (CEE) n. 2407/92 del Consiglio
 richiamate dall’appendice al presente allegato.
 
-240
+300
+
+0.632.31
 
 AELS. Conv.
 
-0.632.31
 Allegato Q – Appendice
-
 Ai fini della presente appendice:
 –
 
@@ -13454,35 +16632,17 @@ strumenti giuridici richiamati dalla presente appendice, si tiene conto della gi
 assicurare il buon funzionamento del presente allegato il Consiglio, su richiesta di
 uno Stato membro, determina le implicazioni della giurisprudenza posteriore al
 21 giugno 1999.
-1. Terzo pacchetto di misure di liberalizzazione e altre norme in materia di aviazione civile
+1. Terzo pacchetto di misure di liberalizzazione e altre norme in materia
+di aviazione civile
 n. 2407/92
-Regolamento del Consiglio del 23 luglio 1992 sull’accesso dei vettori aerei della
-Comunità alle rotte intracomunitarie, nella versione modificata da:
-–
-
-1 03 T: Atto relativo alle condizioni di adesione della Repubblica ceca, della
-Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
-e della Repubblica slovacca e agli adattamenti dei trattati del 16 aprile 2003
-(GU L 236 del 23.9.2006, pag. 33).
-(Articoli 1–10, 12–15)
-Ai fini della presente Convenzione, le disposizioni di questo regolamento
-devono essere lette con l’adattamento seguente:
-Gli allegati di questo regolamento includono unicamente gli aeroporti situati
-negli Stati membri dell’AELS.
-(Art. 1–18; per quanto riguarda l’applicazione dell’art. 13 par. 3, il rinvio
-all’art. 226 del trattato CE va inteso come rinvio alle procedure applicabili
-del presente allegato)
-
+Regolamento del Consiglio, del 23 luglio 1992, sul rilascio delle licenze ai vettori
+aerei
+(Art. 1–18; per quanto riguarda l’applicazione dell’art. 13 par. 3, il rinvio all’art. 226
+del trattato CE va inteso come rinvio alle procedure applicabili del presente allegato)
 n. 2408/92
 Regolamento del Consiglio, del 23 luglio 1992, sull’accesso dei vettori aerei della
 Comunità alle rotte intracomunitarie
 (Art. 1–10, 12–15)
-241
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
 essere lette con l’adattamento seguente:
 Gli allegati di questo regolamento includono unicamente gli aeroporti situati negli
@@ -13491,43 +16651,55 @@ n. 2409/92
 Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
 passeggeri e di merci
 (Art. 1–11)
+
+301
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 n. 2299/89
 Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
 regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
 dell’8 febbraio 1999
 (Art. 1–22)
 n. 2002/30
-Direttiva del Parlamento europeo e del Consiglio del 26 marzo 2002 che istituisce le
+Direttiva del Parlamento europeo e del Consiglio, del 26 marzo 2002, che istituisce
 norme e procedure per l’introduzione di restrizioni operative ai fini del contenimento
-del rumore negli aeroporti della Comunità, nella versione modificata da:
-–
-
-1 03 T: Atto relativo alle condizioni di adesione della Repubblica ceca, della
-Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
-e della Repubblica slovacca e agli adattamenti dei trattati del 16 aprile 2003
-(GU L 236 del 23.9.2006, pag. 33).
-(Articoli 1–12, 14–18)
-
+del rumore negli aeroporti della Comunità
+(Art. 1–12, 14–18)
+Ai fini dell’Accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
+che inizia il 1° giugno 2004.
 n. 2000/79
 Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
 europeo sull’organizzazione dell’orario di lavoro del personale di volo
 nell’aviazione civile concluso da Association of European Airlines (AEA), European
 Transport Workers’ Federation (ETF), European Cockpit Association (ECA), European Regions Airline Association (ERA) e International Air Carrier Association
 (IACA).
+Ai fini dell’Accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
+che inizia il 1° giugno 2004.
 n. 93/104
 Direttiva del Consiglio, del 23 novembre 1993, concernente taluni aspetti
 dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/34/CE del
 22 giugno 2000.
+Ai fini dell’Accordo le disposizioni della direttiva si intendono adattate come in
+appresso:
+La Svizzera applica la direttiva dopo un periodo di transizione di durata pari al
+periodo di attuazione previsto dalla direttiva per gli Stati membri della Comunità,
+che inizia il 22 aprile 2004.
 
-242
+302
 
 AELS. Conv.
 
 0.632.31
 
-n. 785/2004
-Regolamento del Parlamento europeo e del Consiglio del 21 aprile 2004 relativo ai
-requisiti assicurativi applicabili ai vettori aerei e agli esercenti di aeromobili.
 n. 89/629
 Direttiva del Consiglio, del 4 dicembre 1989, sulla limitazione delle emissioni
 sonore degli aerei subsonici civili a reazione
@@ -13556,59 +16728,28 @@ n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo
 in caso di incidenti
 (Art. 1–8)
-
-243
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 n. 889/2002
 Regolamento del Parlamento europeo e del Consiglio, del 13 maggio 2002, che
 modifica il regolamento (CE) n. 2027/97 sulla responsabilità del vettore aereo in
 caso di incidenti.
 (Art. 1 e 2)
+
+303
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 2. Armonizzazione tecnica
 n. 3922/91
 Regolamento del Consiglio, del 16 dicembre 1991, concernente l’armonizzazione di
 regole tecniche e di procedure amministrative nel settore dell’aviazione civile
 (Art. 1–3, 4, par. 2, 5–11, 13)
-n. 1899/2006
-Regolamento del Parlamento europeo e del Consiglio del 12 dicembre 2006 che
-modifica il regolamento (CEE) n. 3922/91 del Consiglio concernente
-l’armonizzazione di regole tecniche e di procedure amministrative nel settore
-dell’aviazione civile.
-n. 1900/2006
-Regolamento del Parlamento europeo e del Consiglio del 20 dicembre 2006 recante
-modifica del regolamento (CEE) n. 3922/91 del Consiglio concernente
-l’armonizzazione di regole tecniche e di procedure amministrative nel settore
-dell’aviazione civile.
-n. 8/2008
-Regolamento della Commissione dell’11 dicembre 2007 recante modifica del regolamento (CEE) n. 3922/91 del Consiglio per quanto riguarda i requisiti tecnici comuni e le procedure amministrative applicabili al trasporto commerciale mediante
-aeromobili.
 3. Sicurezza aerea
 n. 94/56
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
 in materia di inchieste su incidenti e inconvenienti nel settore dell’aviazione civile
 (Art. 1–13)
-n. 2004/36
-Direttiva del Parlamento europeo e del Consiglio del 21 aprile 2004 sulla sicurezza
-degli aeromobili di paesi terzi che utilizzano aeroporti comunitari. (Articoli 1–9, 11–
-14)
-Ai fini della presente Convenzione, le disposizioni di questa direttiva devono essere
-lette con l’adattamento seguente:
-
-244
-
-AELS. Conv.
-
-0.632.31
-
-Le misure contenute in questa direttiva non si applicano alle infrastrutture
-dell’aviazione civile esistenti sul territorio del Liechtenstein.
-n. 768/2006
-Regolamento della Commissione del 19 maggio 2006 recante attuazione della direttiva 2004/36/CE del Parlamento europeo e del Consiglio sulla sicurezza degli aeromobili di paesi terzi che utilizzano aeroporti comunitari e relativo alla gestione del
-sistema informativo.
 n. 1592/2002
 Regolamento del Parlamento europeo e del Consiglio, del 15 luglio 2002, recante
 regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
@@ -13642,31 +16783,20 @@ Regolamento della Commissione del 24 settembre 2003 che adegua l’articolo 6 de
 regolamento (CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante
 regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
 per la sicurezza aerea.
-n. 334/2007
-Regolamento della Commissione del 28 marzo 2007 che modifica il regolamento
-(CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante regole comuni
-nel settore dell’aviazione civile e che istituisce un’Agenzia europea per la sicurezza
-aerea.
-245
+
+304
+
+AELS. Conv.
 
 0.632.31
 
-Ordinamento tariffale AELS
-
-n. 103/2007
-Regolamento della Commissione del 2 febbraio 2007 relativo alla proroga del periodo transitorio di cui all’articolo 53, paragrafo 4, del regolamento (CE) n. 1592/2002
-del Parlamento europeo e del Consiglio.
 n. 104/2004
 Regolamento della Commissione, del 22 gennaio 2004, recante norme
 sull’organizzazione e sulla composizione della commissione di ricorso dell’Agenzia
 europea per la sicurezza aerea.
-n. 593/2007
-Regolamento della Commissione del 31 maggio 2007 relativo ai diritti e agli onorari
+n. 488/2005
+Regolamento della Commissione, del 21 marzo 2005 relativo ai diritti e agli onorari
 riscossi dall’Agenzia europea per la sicurezza aerea.
-n. 736/2006
-Regolamento della Commissione del 16 maggio 2006 concernente i metodi di lavoro
-dell’Agenzia europea per la sicurezza aerea per l’esecuzione di ispezioni in materia
-di standardizzazione.
 n. 1702/2003
 Regolamento della Commissione, del 24 settembre 2003, che stabilisce le regole di
 attuazione per la certificazione di aeronavigabilità ed ambientale di aeromobili e
@@ -13680,59 +16810,13 @@ Regolamento della Commissione, del 7 marzo 2005, che modifica il regolamento
 (CE) n. 1702/2003 che stabilisce le regole di attuazione per la certificazione di
 aeronavigabilità ed ambientale di aeromobili e relativi prodotti, parti e pertinenze e
 per la certificazione delle imprese di produzione e di progettazione.
-n. 706/2006
-Regolamento della Commissione dell’8 maggio 2006 che modifica il regolamento
-(CE) n. 1702/2003 per quanto concerne il periodo durante il quale uno Stato membro
-può emettere approvazioni di durata limitata.
-n. 335/2007
-Regolamento della Commissione del 28 marzo 2007 recante modifica del regolamento (CE) n. 1702/2003 per quanto riguarda le regole di attuazione per la certificazione ambientale di aeromobili e relativi prodotti, parti e pertinenze.
-
-246
-
-AELS. Conv.
-
-0.632.31
-
-n. 375/2007
-Regolamento della Commissione del 30 marzo 2007 recante modifica del regolamento (CE) n. 1702/2003 che stabilisce le regole di attuazione per la certificazione
-di aeronavigabilità ed ambientale di aeromobili e relativi prodotti, parti e pertinenze,
-nonché per la certificazione delle imprese di progettazione e di produzione.
 n. 2042/2003
 Regolamento della Commissione, del 20 novembre 2003, sul mantenimento della
 navigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze, nonché
 sull’approvazione delle imprese e del personale autorizzato a tali mansioni.
-n. 707/2006
-Regolamento della Commissione dell’8 maggio 2006 che modifica il regolamento
-(CE) n. 2042/2003 per quanto riguarda le approvazioni di durata limitata e gli allegati I e III.
-n. 376/2007
-Regolamento della Commissione del 30 marzo 2007 recante modifica del regolamento (CE) n. 2042/2003 sul mantenimento della navigabilità di aeromobili e di
-prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del
-personale autorizzato a tali mansioni.
 n. 2003/42
 Direttiva del Parlamento europeo e del Consiglio, del 13 giugno 2003 relativa alla
 segnalazione di taluni eventi nel settore dell’aviazione civile. (Art. 1–12)
-n. 2111/2005
-Regolamento del Parlamento europeo e del Consiglio del 14 dicembre 2005 relativo
-all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo e che abroga l’articolo 9 della direttiva 2004/36/CE.
-N. 473/2006
-Regolamento della Commissione del 22 marzo 2006 che stabilisce le norme di
-attuazione relative all’elenco comunitario dei vettori aerei soggetti a un divieto
-operativo all’interno della Comunità ai sensi del Capo II del regolamento (CE) n.
-2111/2005 del Parlamento europeo e del Consiglio.
-n. 474/2006
-Regolamento della Commissione del 22 marzo 2006 che istituisce un elenco comunitario dei vettori aerei soggetti a un divieto operativo all’interno della Comunità ai
-sensi del Capo II del regolamento (CE) n. 2111/2005 del Parlamento europeo e del
-Consiglio, modificato da ultimo dal regolamento (CE) n. 715/2008 della Commissione del 24 luglio 2008.
-
-247
-
-0.632.31
-
-Ordinamento tariffale AELS
-
-Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
-essere lette con l’adattamento seguente:
-L’allegato al regolamento si applica finché il regolamento rimane in vigore nell’UE.
 4. Protezione della navigazione aerea
 n. 2320/2002
 Regolamento (CE) del Parlamento europeo e del Consiglio del 16 dicembre 2002
@@ -13748,6 +16832,11 @@ domestici negli aeroporti situati sul territorio del Liechtenstein.
 b)
 
 Le misure fissate in questo regolamento non sono applicabili alle infrastrutture dell’aviazione civile situate sul territorio del Liechtenstein.
+305
+
+0.632.31
+
+Ordinamento tariffale AELS
 
 n. 622/2003
 Regolamento (CE) della Commissione, del 4 aprile 2003, che stabilisce talune
@@ -13762,40 +16851,6 @@ n. 857/2005
 Regolamento della Commissione, del 6 giugno 2005 che modifica il regolamento
 (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di base
 comuni sulla sicurezza dell’aviazione. (Art. 1–2)
-n. 831/2006
-Regolamento della Commissione del 2 giugno 2006 recante modificazione del
-regolamento (CE) n. 622/2003 della Commissione che stabilisce talune misure di
-applicazione delle norme di base comuni sulla sicurezza dell’aviazione.
-n. 1448/2006
-Regolamento della Commissione del 29 settembre 2006 recante modifica del regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme
-di base comuni sulla sicurezza dell’aviazione.
-
-248
-
-AELS. Conv.
-
-0.632.31
-
-n. 1546/2006
-Regolamento della Commissione del 4 ottobre 2006 recante modifica del regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di base
-comuni sulla sicurezza dell’aviazione.
-n. 1862/2006
-Regolamento della Commissione del 15 dicembre 2006 recante modifica del regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme
-di base comuni sulla sicurezza dell’aviazione.
-n. 65/2006
-Regolamento della Commissione del 13 gennaio 2006 recante modifica del regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di
-base comuni sulla sicurezza dell’aviazione.
-n. 240/2006
-Regolamento della Commissione del 10 febbraio 2006 recante modifica del regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di
-base comuni sulla sicurezza dell’aviazione.
-n. 437/2007
-Regolamento della Commissione del 20 aprile 2007 che modifica il regolamento
-(CE) n. 622/2003 che stabilisce talune misure di applicazione delle norme di base
-comuni sulla sicurezza dell’aviazione.
-n. 358/2008
-Regolamento della Commissione del 22 aprile 2008 recante modifica del
-regolamento (CE) n. 622/2003 che stabilisce talune misure di applicazione delle
-norme di base comuni sulla sicurezza dell’aviazione.
 n. 1217/2003
 Regolamento della Commissione, del 4 luglio 2003, recante specifiche comuni per i
 programmi nazionali per il controllo di qualità della sicurezza dell’aviazione civile.
@@ -13806,13 +16861,6 @@ dell’aviazione civile. (Art. 1–13, 15–18)
 n. 1138/2004
 Regolamento della Commissione, del 21 giugno 2004, che stabilisce una definizione
 comune delle parti critiche delle aree sterili degli aeroporti.
-
-249
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 5. Gestione del traffico aereo
 n. 549/2004
 Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo (‹regolamento
@@ -13824,6 +16872,13 @@ Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, sulla
 fornitura di servizi di navigazione aerea nel cielo unico europeo (‹regolamento sulla
 fornitura di servizi›)
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
+
+306
+
+AELS. Conv.
+
+0.632.31
+
 a)
 
 Negli articoli 3 paragrafo 2, 7 paragrafi 1 e 6, 8 paragrafo 1 e 10 paragrafo 1,
@@ -13833,7 +16888,7 @@ b)
 
 Per quanto concerne l’Islanda, l’ultimo periodo dell’articolo 14 si intende
 modificato come segue:
-‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago102 del 1944 relativa all’aviazione
+‹Questo sistema è compatibile con l’articolo 15 della Convenzione internazionale per l’aviazione civile di Chicago137 del 1944 relativa all’aviazione
 civile internazionale e con il sistema di tasse di Eurocontrol relativo alle tasse di rotta o agli accordi di finanziamento congiunto amministrati dall’ICAO
 per la regione nord-atlantica.›
 
@@ -13857,16 +16912,6 @@ n. 552/2004
 Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, relativo
 all’interoperabilità della rete europea di gestione del traffico aereo (‹regolamento
 sull’interoperabilità›).
-102
-
-250
-
-RS 0.748.0
-
-AELS. Conv.
-
-0.632.31
-
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
 a)
 
@@ -13884,37 +16929,22 @@ comuni per la fornitura di servizi di navigazione aerea.
 n. 2150/2005
 Regolamento n. 2150/2005 della Commissione, del 23 dicembre 2005, recante
 norme comuni per l’uso flessibile dello spazio aereo.
-n. 2006/23
-Direttiva del Parlamento Europeo e del Consiglio del 5 aprile 2006 concernente la
-licenza comunitaria dei controllori del traffico aereo.
-n. 730/2006
-Regolamento della Commissione dell’11 maggio 2006 riguardante la classificazione
-dello spazio aereo e l’accesso al di sopra del livello di volo 195 dei voli effettuati
-secondo le regole del volo a vista.
-n. 1033/2006
-Regolamento della Commissione del 4 luglio 2006 recante disposizioni sulle procedure per i piani di volo nella fase che precede il volo nel contesto del cielo unico
-europeo.
-n. 1032/2006
-Regolamento della Commissione del 6 luglio 2006 che stabilisce i requisiti per i
-sistemi automatici di scambio di dati di volo ai fini della notifica, del coordinamento
-e del trasferimento di voli tra enti di controllo del traffico aereo.
-n. 633/2007
-Regolamento della Commissione del 7 giugno 2007 che stabilisce i requisiti per
-l’applicazione di un protocollo per il trasferimento di messaggi di volo ai fini della
-notifica, del coordinamento e del trasferimento dei voli tra gli enti di controllo del
-traffico aereo.
-6. Altri
-n. 90/314
-Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
-circuiti tutto compreso
-(Art. 1–10)
 
-251
+137
+
+RS 0.748.0
+
+307
 
 0.632.31
 
 Ordinamento tariffale AELS
 
+6. Altri
+n. 90/314
+Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
+circuiti tutto compreso
+(Art. 1–10)
 n. 93/13
 Direttiva del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori
 (Art. 1–11)
@@ -13922,9 +16952,9 @@ n. 261/2004
 Regolamento del Parlamento europeo e del Consiglio, dell’11 febbraio 2004 che
 istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri in
 caso di negato imbarco, di cancellazione del volo o di ritardo prolungato e che
-abroga il regolamento (CEE) n. 295/91. (Art. 1–18).
+abroga il regolamento (CEE) n. 295/91. (Art. 1–18)»
 
-252
+308
 
 0.632.31
 
@@ -13962,9 +16992,9 @@ servizio al pubblico nel campo della produzione, del trasporto o della
 distribuzione di gas o di calore o l’approvvigionamento di queste reti in
 gas o calore,
 (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi103;
+di petrolio, gas, carbone o altri combustibili solidi138;
 
-103
+138
 
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
@@ -13978,13 +17008,13 @@ sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanc
 Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del
 Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
 
-253
+309
 
 0.632.31
 
 Ordinamento tariffale AELS
 
-(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP104, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
+(c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP139, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
 ai punti da (i) a (v) qui di seguito:
 (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
@@ -14024,9 +17054,9 @@ Servizi
 Per quanto concerne i servizi, compresi quelli di costruzione, il presente allegato si
 applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
-104
+139
 
-254
+310
 
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
@@ -14062,7 +17092,7 @@ Per quanto riguarda le procedure e le pratiche di aggiudicazione degli appalti a
 sotto dei valori soglia fissati nell’articolo 5, gli Stati membri s’impegnano a incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi di altri
 Stati membri conformemente alle disposizioni dell’articolo 37 paragrafo 2 della
 Convenzione. Tale disposizione non pregiudica i provvedimenti resi necessari dallo
-sviluppo del mercato interno svizzero105 o altri provvedimenti notificati dagli Stati
+sviluppo del mercato interno svizzero140 o altri provvedimenti notificati dagli Stati
 membri e che figurano nell’appendice 12 del presente allegato.
 Art. 8
 
@@ -14077,14 +17107,14 @@ Gli Stati membri assicurano che le procedure di aggiudicazione e di contestazion
 siano non discriminatorie e trasparenti. Le procedure di aggiudicazione e di contestazione specificate nell’appendice 14 sono applicabili agli enti previsti dal presente
 allegato.
 
-105
+140
 
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del
 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori
 soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno svizzero tenendo
 conto della struttura federale della Svizzera.
 
-255
+311
 
 0.632.31
 Art. 10
@@ -14106,7 +17136,7 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-256
+312
 
 0.632.31
 
@@ -14129,7 +17159,7 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-257
+313
 
 0.632.31
 
@@ -14154,24 +17184,24 @@ jf. kap. V (LOV 1917-12-14 16, kap. 1), oppure
 Vassdragsreguleringsloven (LOV 1917-12-14 17) oppure Energiloven (LOV 199006-29 50).
 Svizzera
 Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il
-diritto di esproprio a norma della legge federale del 24 giugno 1902106 concernente
+diritto di esproprio a norma della legge federale del 24 giugno 1902141 concernente
 gli impianti elettrici a corrente forte e a corrente debole.
 Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-1916107 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
-1959108 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+1916142 sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre
+1959143 sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
 Ad esempio: CKW, ATEL, EGL.
 
-106
-107
-108
+141
+142
+143
 
-258
+314
 
 RS 734.0
 RS 721.80
 [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
-Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
+Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.0).
 
 0.632.31
 
@@ -14191,17 +17221,17 @@ Enti che trasportano o distribuiscono il calore secondo la Lov om produksjon, om
 (Energiloven).
 Svizzera
 Enti preposti al trasporto o alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 1963109 sugli impianti di
+norma dell’articolo 2 della legge federale del 4 ottobre 1963144 sugli impianti di
 trasporto in condotta di combustibili e carburanti liquidi o gassosi.
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
 Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
 AG, Cadbar SA.
 
-109
+144
 
 RS 746.1
 
-259
+315
 
 0.632.31
 
@@ -14221,16 +17251,16 @@ undersøkelse etter og utvinning av petroleum i grunnen under norsk landomrade
 (LOV 1973-05-04 21).
 Svizzera
 Enti preposti alla prospezione e allo sfruttamento di giacimenti di petrolio o di gas in
-conformità del Concordato del 24 settembre 1955110 concernente la ricerca e lo
+conformità del Concordato del 24 settembre 1955145 concernente la ricerca e lo
 sfruttamento di giacimenti petroliferi tra i Cantoni di Zurigo, Svitto, Glarona, Zugo,
 Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
 Ad esempio : Seag AG.
 
-110
+145
 
-260
+316
 
-RU 1957 169
+RS 931.1
 
 AELS. Conv.
 
@@ -14248,7 +17278,7 @@ Norvegia
 Svizzera
 –
 
-261
+317
 
 0.632.31
 
@@ -14268,14 +17298,14 @@ jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11 100)
 Svizzera
 Ferrovie federali svizzere (FFS)
 Enti ai sensi dell’articolo 1 capoverso 2 e dell’articolo 2 capoverso 1 della legge
-federale del 20 dicembre 1957111 sulle ferrovie, nella misura in cui gestiscano servizi
-di trasporto pubblico per ferrovia a scartamento normale e ridotto.112
+federale del 20 dicembre 1957146 sulle ferrovie, nella misura in cui gestiscano servizi
+di trasporto pubblico per ferrovia a scartamento normale e ridotto.147
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
-111
-112
+146
+147
 
-262
+318
 
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
@@ -14301,29 +17331,26 @@ av jernbane, herunder sporvei, tunnelbane og forstadsbane m.m (LOV 1993-06-11
 100) (Jernbaneloven).
 Svizzera
 Enti che gestiscono servizi di tramvia a norma dell’articolo 2 capoverso 1 della
-legge federale del 20 dicembre 1957113 sulle ferrovie.
+legge federale del 20 dicembre 1957148 sulle ferrovie.
 Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4 capoverso 1
-della legge federale del 29 marzo 1950114 sulle imprese filoviarie.
+della legge federale del 29 marzo 1950149 sulle imprese filoviarie.
 Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
 secondo un orario in forza di una concessione a norma dell’articolo 4 della legge
-federale del 18 giugno 1993115 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995116
+federale del 18 giugno 1993150 sul trasporto di viaggiatori e l’accesso alle professioni di trasportatore su strada qualora le loro linee abbiano una funzione di collegamento ai sensi dell’articolo 5 capoverso 3 dell’ordinanza del 18 dicembre 1995151
 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale
 sulle ferrovie.
 
-113
-114
-115
+148
+149
+150
+151
 
 RS 742.101
 RS 744.21
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2 .
-RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
-(RS 745.1).
-116 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
-l'O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
-(RS 742.120).
+RS 744.10
+RS 742.101.1
 
-263
+319
 
 0.632.31
 
@@ -14341,12 +17368,12 @@ Enti attivi nel campo degli impianti aeroportuali secondo la Luftfartsloven (LOV
 1993-06-11 101).
 Svizzera
 Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 37
-capoverso 1 della legge federale del 21 dicembre 1948117 sulla navigazione aerea.
+capoverso 1 della legge federale del 21 dicembre 1948152 sulla navigazione aerea.
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-117
+152
 
-264
+320
 
 RS 748.0
 
@@ -14368,7 +17395,7 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-265
+321
 
 0.632.31
 
@@ -14387,7 +17414,7 @@ Servizi di manutenzione e riparazione
 
 6112, 6122, 633, 886
 
-Servizi di trasporto terrestre118, compresi quelli
+Servizi di trasporto terrestre153, compresi quelli
 effettuati con veicoli blindati e i servizi di corriere,
 ma esclusi i trasporti di posta
 
@@ -14406,7 +17433,7 @@ di trasporti per ferrovia) e per via aerea
 
 Servizi di telecomunicazione
 
-752119
+752154
 
 Servizi finanziari:
 
@@ -14418,7 +17445,7 @@ servizi assicurativi
 
 b)
 
-servizi bancari e d’investimento120
+servizi bancari e d’investimento155
 
 812, 814
 
@@ -14438,7 +17465,7 @@ Servizi di studio di mercato e di sondaggio
 Servizi di consulenza nel campo della gestione e
 servizi connessi
 
-865, 866121
+865, 866156
 
 867
 Servizi d’architettura; servizi d’ingegneria,
@@ -14447,20 +17474,19 @@ del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi 
 e di analisi tecnica
 Servizi pubblicitari
 
-118
-119
+153
+154
 
 871
 
 Esclusi i servizi di trasporto per ferrovia.
-Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
-telecomunicazione via satellite.
-120 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
+Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di telecomunicazione via satellite.
+155 Esclusi gli appalti di servizi finanziari relativi a emissione, acquisto, vendita e
 trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle
 banche centrali.
-121 Esclusi i servizi d’arbitraggio e di conciliazione.
+156 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-266
+322
 
 0.632.31
 
@@ -14483,16 +17509,16 @@ rifiuti: servizi di risanamento e servizi affini
 Gli impegni presi dagli Stati membri nel campo dei servizi in forza dell’allegato,
 compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi122.
+dell’Accordo generale sugli scambi di servizi157.
 Il presente allegato non si applica:
 
-122
-123
+157
+158
 
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
-dell’AAP123 in base a un diritto esclusivo, di cui tale ente beneficia in forza
+dell’AAP158 in base a un diritto esclusivo, di cui tale ente beneficia in forza
 di disposizioni legislative, regolamentari o amministrative pubblicate;
 
 2.
@@ -14521,7 +17547,7 @@ appalti relativi alle fasce orarie per le trasmissioni.
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
-267
+323
 
 0.632.31
 
@@ -14570,11 +17596,11 @@ Altri servizi
 
 Gli impegni presi dagli Stati membri nell’ambito dei servizi di costruzione conformemente al presente allegato sono circoscritti agli impegni iniziali specificati negli
 elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
-dell’Accordo generale sugli scambi di servizi124 (GATS).
+dell’Accordo generale sugli scambi di servizi159 (GATS).
 
-124
+159
 
-268
+324
 
 RS 0.632.20 All. 1B
 
@@ -14587,15 +17613,15 @@ Provvedimenti notificati dagli Stati membri
 Provvedimenti notificati dalla Svizzera:
 –
 
-125
+160
 
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
-sul mercato interno del 6 ottobre 1995125.
+sul mercato interno del 6 ottobre 1995160.
 
 RS 943.02
 
-269
+325
 
 0.632.31
 
@@ -14636,7 +17662,7 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-270
+326
 
 AELS. Conv.
 
@@ -14672,7 +17698,7 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-271
+327
 
 0.632.31
 
@@ -14681,7 +17707,7 @@ Ordinamento tariffale AELS
 Allegato R – Appendice 14
 
 Procedure di aggiudicazione e di contestazione
-Le seguenti disposizioni dell’AAP126 sono applicabili all’allegato:
+Le seguenti disposizioni dell’AAP161 sono applicabili all’allegato:
 Articolo II
 
 Valutazione degli appalti
@@ -14755,9 +17781,9 @@ Articolo XXIV (6) (a & b)
 
 Disposizioni finali (Rettifiche o modifiche)
 
-126
+161
 
-272
+328
 
 RS 0.632.231.422
 
@@ -14769,18 +17795,18 @@ Allegato S
 Organi, comitati e altri organismi istituiti dal Consiglio
 (art. 43 par. 3 della Convenzione)
 Comitati
-1. ...127
-2. Comitato degli esperti in materia di ostacoli tecnici agli scambi128
-3. Comitato degli esperti in materia di origine e dogana129
-4. ...130
-5. Comitato economico131
-6. ...132
-7. Comitato di parlamentari133
-8. Comitato consultivo134
-9. Comitato del bilancio135
-10. Commissione di revisione dei conti136
-11. ...137
-12. Comitato per le relazioni con i Paesi terzi138
+1. ...162
+2. Comitato degli esperti in materia di ostacoli tecnici agli scambi163
+3. Comitato degli esperti in materia di origine e dogana164
+4. ...165
+5. Comitato economico166
+6. ...167
+7. Comitato di parlamentari168
+8. Comitato consultivo169
+9. Comitato del bilancio170
+10. Commissione di revisione dei conti171
+11. ...172
+12. Comitato per le relazioni con i Paesi terzi173
 13. Comitato in materia di sementi (allegato E)
 14. Comitato in materia di agricoltura biologica (allegato F)
 15. Comitato istituito nell’allegato I
@@ -14788,20 +17814,20 @@ Comitati
 17. Comitato in materia di trasporti terrestri (allegato P)
 18. Comitato in materia di trasporto aereo (allegato Q)
 19. Comitato in materia di appalti pubblici (allegato R)
-20. Comitato di facilitazione del commercio139
-127
-128
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
+20. Comitato di facilitazione del commercio174
+162
+163
+164
+165
+166
+167
+168
+169
+170
+171
+172
+173
+174
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
@@ -14819,15 +17845,16 @@ Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 2/96.
 Dec. del Consiglio n. 1/2010 (RU 2010 3989).
 
-273
+329
 
 0.632.31
+
 Gruppo di esperti
-1. a 6. ...140
+1. a 6. ...175
 
-140
+175
 
-274
+330
 
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 
@@ -14878,7 +17905,7 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-275
+331
 
 0.632.31
 
@@ -14930,7 +17957,7 @@ un effetto equivalente al pregiudizio subìto.
 giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine pattuito
 dalle parti della controversia.
 
-276
+332
 
 AELS. Conv.
 
@@ -14944,7 +17971,7 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-277
+333
 
 0.632.31
 
@@ -14982,7 +18009,7 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
-278
+334
 
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
@@ -15068,7 +18095,7 @@ Allegato XIII
 Allegato XIV
 Allegato XV
 
-279
+335
 
 0.632.31
 
@@ -15136,7 +18163,7 @@ della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’all
 I plenipotenziari degli Stati dell’AELS hanno infine preso atto dell’errata corrige
 allegata al presente Atto finale.
 
-280
+336
 
 0.632.31
 
@@ -15146,7 +18173,7 @@ Fatto a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fede,
 sarà depositato presso il Governo di Norvegia.
 (Seguono le firme)
 
-Campo d'applicazione dell'emendamento il 1° giugno 2002
+Campo di applicazione di emendamento il 1° giugno 2002
 Stati partecipanti
 
 Ratifica
@@ -15178,7 +18205,7 @@ Entrata in vigore
 2002
 2002
 
-281
+337
 
 0.632.31
 
@@ -15188,17 +18215,17 @@ Dichiarazione comune
 
 Evoluzione del diritto
 Gli Stati membri assicurano un aggiornamento regolare della Convenzione in modo
-da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo141 e agli
-Accordi bilaterali del 21 giugno 1999142 tra la Confederazione Svizzera, da una
+da adeguarla all’evoluzione dell’Accordo sullo Spazio economico europeo176 e agli
+Accordi bilaterali del 21 giugno 1999177 tra la Confederazione Svizzera, da una
 parte, e la CE ed eventualmente i suoi Stati membri, dall’altra. Nei tre mesi successivi all’entrata in vigore dell’Accordo di emendamento della Convenzione istitutiva
 dell’AELS del 21 giugno 2001, gli Stati membri adeguano la Convenzione tenendo
 conto degli sviluppi comuni dell’Accordo SEE e degli Accordi bilaterali Svizzera–
 CE.
 
-141
-142
+176
+177
 
-282
+338
 
 FF 1992 IV 481
 RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
@@ -15220,7 +18247,7 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-283
+339
 
 0.632.31
 
@@ -15235,7 +18262,7 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-284
+340
 
 AELS. Conv.
 
@@ -15247,17 +18274,17 @@ sul reciproco riconoscimento in materia di valutazione
 della conformità e dell’Accordo sul reciproco riconoscimento
 tra la Svizzera e la CE
 Gli Stati membri convengono che l’allegato deve essere applicato parallelamente
-all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità143.
+all’accordo tra la Svizzera e la CE sul reciproco riconoscimento in materia di valutazione della conformità178.
 Gli Stati membri si impegnano ad aggiornare le appendici dell’allegato I (versione
 consolidata) al più tardi un mese dopo l’entrata in vigore di quest’ultimo.
 Per evitare ogni dubbio gli Stati membri confermano che, ai sensi dell’allegato, i
 rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati da organismi riconosciuti in virtù dell’ARR tra la Svizzera e la CE sono accettati.
 
-143
+178
 
 RS 0.946.526.81
 
-285
+341
 
 0.632.31
 
@@ -15279,7 +18306,7 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-286
+342
 
 AELS. Conv.
 
@@ -15291,7 +18318,7 @@ Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui tr
 terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
 l’utilizzazione dei contingenti per i veicoli pesanti.
 
-287
+343
 
 0.632.31
 
@@ -15303,7 +18330,7 @@ Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-288
+344
 
 AELS. Conv.
 
@@ -15318,10 +18345,10 @@ disoccupazione, le disposizioni di cui ai paragrafi 1.2 e 1.3 del protocollo 1, 
 mercato del lavoro di Norvegia e Svizzera prima dell’entrata in vigore dell’Accordo
 di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
-289
+345
 
 0.632.31
 
-290
+346
 
 Ordinamento tariffale AELS
