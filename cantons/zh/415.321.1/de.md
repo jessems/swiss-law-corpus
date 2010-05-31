@@ -1,0 +1,42 @@
+---
+jurisdiction: "ZH"
+number: "415.321.1"
+title: "Beschluss des Universitätsrates über die Festsetzung einer zusätzlichen pauschalen Prüfungsgebühr für Studierende der Medizinischen und der Vetsuisse-Fakultät"
+lang: "de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/133369/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23770"
+format: "pdf"
+---
+
+415.321.1
+Beschluss des Universitätsrates
+über die Festsetzung einer zusätzlichen pauschalen
+Prüfungsgebühr für Studierende der Medizinischen
+und der Vetsuisse-Fakultät
+(vom 12. April 2010)1
+Der Universitätsrat beschliesst:
+I. Für Studierende der Medizinischen und der Vetsuisse-Fakultät
+wird eine zusätzliche pauschale Prüfungsgebühr festgesetzt:
+Humanmedizin:
+
+je Fr. 160 im 1. bis 4. und 6. Studienjahr
+
+Zahnmedizin:
+
+je Fr. 160 im 1. und 2. Studienjahr
+je Fr. 240 im 3. bis 5. Studienjahr
+
+Veterinärmedizin:
+
+je Fr. 250 im 1. bis 4. Studienjahr
+
+II. Dieser Beschluss tritt am 1. Juni 2010 in Kraft.
+
+1
+
+OS 65, 344.
+
+1. 7. 10 - 69
+
+1
