@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordonnance de l'OFAG du 23 septembre 1999 sur la taxation de la qualité des procins abattus"
 lang: "fr"
-version: "2009-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20090518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20090518-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,7 @@ Ordonnance de l’OFAG
 sur l’estimation des animaux de l’espèce porcine
 ainsi que sur l’utilisation des appareils techniques
 destinés à la taxation de la qualité
-du 23 septembre 1999 (Etat le 18
-
-mai 2009)
+du 23 septembre 1999 (Etat le 1er juin 2010)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 6 de l’ordonnance du 7 décembre 1998 sur le bétail de boucherie1,
@@ -92,10 +90,10 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 
 2
 
-916.341.21
-
 Estimation des animaux de l’espèce porcine et utilisation
 des appareils techniques destinés à la taxation de la qualité
+
+916.341.21
 
 Annexe 15
 (art. 1, al. 3)
@@ -145,17 +143,19 @@ suivante:
 ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
 demi-carcasse chaude pendante, à 7 cm latéralement de la ligne médiane de la carcasse, entre la deuxième et la troisième côte depuis la fin,
-x2 = épaisseur des muscles en mm, mesurée en même temps et au même
-endroit que x1.
 
-Mise à jour selon le ch. I de l'O de l'OFAG du 21 janv. 2003 (RO 2003 338).
+Mise à jour selon le ch. I des O de l'OFAG du 21 janv. 2003 (RO 2003 338)
+et du 1er juin 2010, en vigueur depuis le 1er juin 2010 (RO 2010 2795).
 
 3
 
 916.341.21
-4.
 
 Agriculture
+
+x2 = épaisseur des muscles en mm, mesurée en même temps et au même
+endroit que x1.
+4.
 
 La formule vaut pour les carcasses de 50 à 120 kg.
 
@@ -170,15 +170,15 @@ procédé défini, pour autant que le nombre de porcs abattus soient inférieur 
 2.
 
 Le pourcentage de viande maigre est calculé selon la formule suivante:
-ŷ = 49,123 – 0,55983 x1 + 0,22096 x2
+ŷ = 49.7 – 0,56 x1 + 0,22 x2
 ŷ = pourcentage (%) évalué de la viande maigre de la carcasse,
 x1 = épaisseur du lard de dos (couenne comprise) en mm, mesurée sur la
-demi-carcasse chaude pendante, visible sur al fente, à sa partie la plus
+demi-carcasse chaude pendante, visible sur la fente, à sa partie la plus
 faible recouvrant le Musculus glutaeus medius,
 x2 = épaisseur du muscle lombaire en mm, mesurée sur la demi-carcasse
-chaude pendante, visible sur al fente, comme distance la plus courte
-entre la partie antérieure (craniale) du Musculus glutaeus medius et le
-bord supérieur (dorsal) du canal rachidien.
+chaude pendante, visible sur la fente, comme distance la plus courte
+entre la partie antérieure (craniale) du Musculus glutaeus medius et
+le bord supérieur (dorsal) du canal rachidien.
 
 3.
 
