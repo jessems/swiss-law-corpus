@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.51"
 title: "Règlement instituant une commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179690/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179691/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31848"
 format: "pdf"
 ---
@@ -60,9 +60,9 @@ majorité des membres.
 2 Elle prend ses préavis à la majorité des membres présents, qui disposent chacun d'une voix.
 3 En cas d'égalité des voix, celle de la présidence est prépondérante.
 4 Les préavis ne sont valables que si la majorité des membres de la commission sont présents.
-Art. 6 Budget et indemnités
+Art. 6 Budget et rémunération (1)
 1 Le budget de fonctionnement de la commission émarge au budget du département.
-2 Les membres de la commission ont droit à une rémunération dont les principes et modalités sont régis par la législation sur les commissions officielles.
+2 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 7 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2010.
 
@@ -75,12 +75,19 @@ J 3 05.51
 R instituant une commission quadripartite consultative en matière de limitation de l'admission des
 fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire
 
-Modification : néant
-
 Date
 d'adoption
-27.01.2010
 
 Entrée en
 vigueur
+
+27.01.2010
+
 01.01.2010
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 6 (note), 6/2
