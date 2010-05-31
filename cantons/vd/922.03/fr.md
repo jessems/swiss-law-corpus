@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55eaf29a-8026-4f60-b840-dde8087806f1/html"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1e95cb4c-74f4-4af8-9630-2ec2408e27f0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "portal-html"
 ---
@@ -474,8 +474,9 @@ décrète
 <sup>1</sup> Seuls peuvent être indemnisés par le fonds :
 
 - 1. les dégâts causés aux cultures, aux récoltes ou à la forêt par le gibier, le castor ou la marmotte ;
-- 2. les dégâts causés aux animaux de rente par le lynx, la loutre, l'aigle ou le faucon pèlerin ;
-- 3. les dégâts causés aux pâturages par des hardes de cerfs, chamois, bouquetins, troupes de chevreuils ou par le sanglier.
+- 2. les dégâts causés aux animaux de rente par le loup, le lynx, la loutre, l'aigle ou le faucon pèlerin ;
+- 3. les dégâts causés aux pâturages par des hardes de cerfs, chamois, bouquetins, troupes de chevreuils ou par le sanglier ;
+- 4. les frais occasionnés aux éleveurs liés à la prévention des dégâts du loup et du lynx, pour autant qu'ils ne soient pas indemnisés par la Confédération.
 
 <sup>2</sup> Ne sont pas indemnisés notamment:
 
