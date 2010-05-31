@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177481/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/177482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ Les institutions genevoises d’éducation spécialisée (ci-après : institutio
 Ne sont pas assimilées aux institutions genevoises d’éducation spécialisée les institutions dont l’activité principale est scolaire ou de type médico-thérapeutique pour des mineurs
 présentant un handicap physique ou mental.
 Art. 2 Compétence contrôle de gestion
-1 Le département de l’instruction publique, de la culture et du sport (2) (ci‑après : département) est chargé du contrôle de la gestion financière des institutions qui sollicitent et obtiennent
+1 Le département de l’instruction publique, de la culture et du sport (3) (ci‑après : département) est chargé du contrôle de la gestion financière des institutions qui sollicitent et obtiennent
 des subventions.
 2 Le département fixe le montant des subventions à porter au budget.
 Coordination
@@ -141,21 +141,16 @@ que sur le plan du contrôle de la gestion et de l’octroi des subventions.
 2 A cet effet, ils échangent toutes informations utiles notamment sur le nombre de mineurs recueillis, le personnel d’encadrement et le coût des institutions.
 3 Ils collaborent avec le département pour tous les objets traités par la Conférence intercantonale de coordination de la Suisse occidentale.
 Art. 17 Commission de l’éducation spécialisée – Composition
-1 Les départements concernés au sens de l’article 9, alinéa 2, lettre b, de la loi sont le département de l’instruction publique, de la culture et du sport (2) et ceux dont dépendraient des
+1 Les départements concernés au sens de l’article 9, alinéa 2, lettre b, de la loi sont le département de l’instruction publique, de la culture et du sport (3) et ceux dont dépendraient des
 institutions d’éducation spécialisée en dérogation à l’article 2, alinéa 1. Le chef du département désigne son représentant.
 2 Les 2 représentants des employeurs sont désignés par le Conseil d’Etat sur proposition de l’Association genevoise des organismes d’éducation et de rééducation.
 3 Le responsable d’institution est désigné par le Conseil d’Etat sur proposition de l’Association des directeurs d’institutions genevoises d’éducation spécialisée.
 4 Les représentants du personnel éducatif sont désignés par le Conseil d’Etat sur proposition de l’ensemble du personnel des institutions transmise par les organisations syndicales.
-5 Les membres de la commission de l’éducation spécialisée sont désignés par le Conseil d’Etat pour une période de 4 ans.
-Art. 18 Jetons de présence
-Les membres de la commission de l’éducation spécialisée reçoivent des jetons de présence fixés par le Conseil d’Etat pour autant que leur participation ne soit pas comprise dans
-l’exercice de leur fonction professionnelle.
-Art. 19
-Les membres sont tenus au secret de fonction en vertu de l’article 3 de la loi concernant les membres des commissions officielles.
+5 Les membres de la commission de l'éducation spécialisée sont désignés par le Conseil d'Etat. (2)
+[Art. 18, 19] (2)
 Art. 20 Fonctionnement
 1 Le président de la commission convoque celle-ci au moins 4 fois l’an et aussi souvent que nécessaire.
 2 5 membres peuvent demander la convocation de la commission.
-3 La commission tient un procès-verbal de ses séances.
 Art. 21 Mission
 1 La commission s’informe sur l’équipement socio-éducatif du canton et sur les besoins en cette matière. Elle prend en considération toutes les institutions privées ou étatiques,
 subventionnées ou non.
@@ -190,11 +185,14 @@ vigueur
 10.11.1994
 
 28.02.2006
+10.03.2010
 18.05.2010
 
 28.02.2006
+01.06.2010
 18.05.2010
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (9, 10)
-2. n.t. : rectification selon 7C/1, B 2 05 (2/1, 17/1)
+2. n.t. : 17/5; a. : 18, 19, 20/3
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1, 17/1)
