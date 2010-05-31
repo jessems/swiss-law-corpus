@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 15.03"
 title: "Règlement instituant une commission consultative militaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177739/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/177740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31634"
 format: "pdf"
 ---
@@ -26,12 +26,12 @@ Art. 1 Attributions
 notamment dans la représentation et la défense des intérêts légitimes de Genève auprès de la Confédération.(5)
 2 Cette commission peut également être appelée à collaborer à la définition des besoins généraux du canton dans le domaine militaire.
 Art. 2 (2) Composition
-1 La commission comprend au maximum 11 membres, à savoir :
-a) le conseiller d'Etat chargé du département de la sécurité, de la police et de l’environnement (9);
-b) le délégué aux questions de politique de sécurité;
+1 La commission comprend au maximum 10 membres, à savoir : (9)
+a) le conseiller d'Etat chargé du département de la sécurité, de la police et de l’environnement (10);
+b) (9)
 c) le directeur des affaires militaires;
 d) le chef de l'Etat-major de liaison territorial cantonal GE;
-e) le commandant de l'instruction en formation sauvetage 76 (IFO sauv 76) et commandant de la place d'armes de Genève;
+e) le commandant de l'instruction en formation sauvetage 76 et commandant de la place d'armes de Genève; (9)
 f) le président de la Société militaire du canton de Genève (section de la Société suisse des officiers);
 g) 1 membre de la députation genevoise aux Chambres fédérales;
 h) 3 membres désignés par le Conseil d'Etat sur proposition du président du département, dont au moins un représentant des milieux de l'économie privée;
@@ -67,6 +67,7 @@ Entrée en vigueur
 10.02.1999
 06.12.2004
 28.02.2006
+10.03.2010
 18.05.2010
 
 28.09.1989
@@ -77,6 +78,7 @@ Entrée en vigueur
 01.01.1999
 01.01.2005
 28.02.2006
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -88,4 +90,5 @@ Modifications :
 6. n.t. : 2/1, 2/4
 7. n.t. : 2/1, 2/4
 8. n.t. : rectification selon 7C/1, B 2 05 (2)
-9. n.t. : rectification selon 7C/1, B 2 05 (2/1a)
+9. n.t. : 2/1 phr. 1, 2/1e; a. : 2/1b
+10. n.t. : rectification selon 7C/1, B 2 05 (2/1a)
