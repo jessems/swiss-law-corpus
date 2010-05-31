@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 55.03"
 title: "Règlement sur les commissions d’urbanisme et d’architecture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169923/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/169924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30892"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Commission d’urbanisme
 Art. 1 (6) Attributions de la commission
-La commission d'urbanisme donne son avis et présente des suggestions au département des constructions et des technologies de l’information (8) (ci‑après : département) dans le
+La commission d'urbanisme donne son avis et présente des suggestions au département des constructions et des technologies de l’information (9) (ci‑après : département) dans le
 cadre des attributions qui lui sont conférées par l'article 1 de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961 (ci-après : la loi). Elle peut, en particulier, être
 appelée par ledépartement à donner son avis sur tout projet important de construction en collaboration notamment avec la commission d'architecture, alors même que l'examen de ce
 projet entre principalement dans les attributions de cette dernière.
@@ -45,7 +45,7 @@ objet.
 a) les projets de planification directrice, de plan de modification de zones, de plan directeur de zones de développement industriel, de plan localisé de quartier et de plan de site
 valant pour tout ou partie plan localisé de quartier;
 b) les demandes de renseignement portant sur un périmètre soumis ou destiné à l'adoption d’un plan de zone ou d’un plan localisé de quartier;
-c) les requêtes en autorisation de construire qui lui sont soumises par le département (8);
+c) les requêtes en autorisation de construire qui lui sont soumises par le département (9);
 d) les grands projets d'infrastructures, notamment les projets routiers importants.
 5 La direction générale de l'aménagement du territoire (7) du département assume le secrétariat de la commission.
 
@@ -64,18 +64,16 @@ Art. 6 Fonctionnement
 5 L’office des autorisations de construire (7) assume le secrétariat de la commission. (4)
 
 Chapitre III Dispositions communes
-Art. 7 Secret de fonction
-Les membres des commissions d’urbanisme et d’architecture sont tenus au secret de fonction; ils ne doivent notamment pas faire état, en public ou en privé, des délibérations des
-commissions ni des études et des projets dont ils ont eu connaissance dans l’exercice de leurs fonctions, à moins qu’ils n’y aient été autorisés par le département concerné(5).
-Art. 8 (2) Nomination
-Les membres des commissions d’urbanisme et d’architecture sont nommés par le Conseil d’Etat conformément à la loi concernant les membres des commissions officielles, du 24
-septembre 1965. Les associations professionnelles ou à but idéal principalement concernées peuvent être préalablement consultées et appelées à soumettre des candidatures.
-Art. 9 (4) Prérogatives des membres
-Les membres titulaires assistent aux séances de la commission, délibèrent et votent. Les suppléants peuvent assister aux séances de la commission, avec voix consultative, à moins
-qu’ils ne remplacent un membre titulaire, auquel cas ils exercent toutes les prérogatives de ce dernier. Les fonctionnaires désignés par le département concerné (5) assistent également
-aux séances de la commission avec voix consultative.
-Art. 10(6) Rémunération
-Sur la base des normes générales définies par le Conseil d'Etat, le département concerné fixe, par arrêté, la rémunération des membres des commissions.
+Art. 7 (8)
+Art. 8 (8) Nomination
+Les membres des commissions d’urbanisme et d’architecture sont nommés par le Conseil d’Etat. Les associations professionnelles ou à but idéal principalement concernées peuvent
+être préalablement consultées et appelées à soumettre des candidatures.
+Art. 9 (8) Prérogatives des membres
+Les membres titulaires assistent aux séances de la commission, délibèrent et votent. Les suppléants assistent aux séances de la commission s’ils remplacent un membre titulaire,
+auquel cas ils exercent toutes les prérogatives de ce dernier. Les fonctionnaires désignés par le département concerné assistent également aux séances de la commission avec voix
+consultative.
+Art. 10(8) Rémunération
+Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11(4) Clause abrogatoire
@@ -112,11 +110,13 @@ Entrée en vigueur
 30.05.2006
 10.10.2007
 11.11.2008
+10.03.2010
 18.05.2010
 
 30.05.2006
 18.10.2007
 11.11.2008
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -130,4 +130,5 @@ a. : 2/3 (d. : 2/4 >> 2/3),
 5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 4, 5, 7, 9)
 6. n.t. : 1, 3, 6/4, 10
 7. n.t. : rectification selon 7C/1, B 2 05 (3/5, 6/5)
-8. n.t. : rectification selon 7C/1, B 2 05 (1, 3/4c)
+8. n.t. : 8, 9, 10; a. : 7
+9. n.t. : rectification selon 7C/1, B 2 05 (1, 3/4c)
