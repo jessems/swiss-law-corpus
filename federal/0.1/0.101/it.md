@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,8 @@ Conchiusa a Roma il 4 novembre 1950
 Approvata dall’Assemblea federale il 3 ottobre 19742
 Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
 Entrata in vigore per la Svizzera il 28 novembre 1974
-Emendata dal protocollo n. 11 dell’11 maggio 19943
 
-(Stato 1° giugno 2009)
+(Stato 1° giugno 2010)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 considerata la Dichiarazione Universale dei Diritti dell’uomo, proclamata dall’Assemblea delle Nazioni Unite il 10 dicembre 1948;
@@ -51,14 +50,12 @@ delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3
 (RU 1975 614).
 2
 Art. 1 cpv. 1 lett. a del DF del 3 ott. 1974 (RU 1974 2148).
-3
-Vedi RS 0.101.09 art. 1, 2 n. 1-3
 
 1
 
 0.101
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Titolo I: Diritti e libertà
 Art. 2
@@ -100,9 +97,7 @@ condizionata;
 
 b)
 
-ogni servizio di carattere militare o, nel caso di obiettori di coscienza nei
-paesi nei quali l’obiezione di coscienza è riconosciuta legittima, un altro
-servizio sostitutivo di quello militare obbligatorio;
+ogni servizio di carattere militare o, nel caso di obiettori di coscienza nei paesi nei quali l’obiezione di coscienza è riconosciuta legittima, un altro servizio sostitutivo di quello militare obbligatorio;
 
 c)
 
@@ -173,15 +168,13 @@ della determinazione sia dei suoi diritti e dei suoi doveri di carattere civile,
 fondatezza di ogni accusa penale che gli venga rivolta. La sentenza deve essere resa
 pubblicamente, ma l’accesso alla sala d’udienza può essere vietato alla stampa e al
 pubblico durante tutto o una parte del processo nell’interesse della morale, dell’ordine pubblico o della sicurezza nazionale in una società democratica, quando lo esigono gli interessi dei minori o la tutela della vita privata delle parti nel processo,
-nella misura giudicata strettamente necessaria dal tribunale quando, in speciali
-circostanze, la pubblicità potrebbe pregiudicare gli interessi della giustizia.
-2. Ogni persona accusata di un reato è presunta innocente sino a quando la sua
-colpevolezza non sia stata legalmente accertata
+nella misura giudicata strettamente necessaria dal tribunale quando, in speciali circostanze, la pubblicità potrebbe pregiudicare gli interessi della giustizia.
+2. Ogni persona accusata di un reato è presunta innocente sino a quando la sua colpevolezza non sia stata legalmente accertata
 3
 
 0.101
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 3. Ogni accusato ha segnatamente diritto a:
 a)
@@ -216,8 +209,7 @@ Nessuna pena senza legge
 in cui fu commessa non costituisse reato secondo il diritto interno o secondo il diritto
 internazionale. Non può del pari essere inflitta alcuna pena superiore a quella che era
 applicabile al momento in cui il reato è stato commesso.
-2. Il presente articolo non ostacolerà il rinvio a giudizio e la condanna di una
-persona colpevole d’una azione o d’una omissione che, al momento in cui fu commessa, era criminale secondo i principi generali di diritto riconosciuti dalle nazioni
+2. Il presente articolo non ostacolerà il rinvio a giudizio e la condanna di una persona colpevole d’una azione o d’una omissione che, al momento in cui fu commessa, era criminale secondo i principi generali di diritto riconosciuti dalle nazioni
 civili.
 Art. 8
 
@@ -291,7 +283,7 @@ loro funzioni ufficiali.
 0.101
 Art. 14
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
 Divieto di discriminazione
 
@@ -343,7 +335,7 @@ libertà non possono essere applicate che per lo scopo per il quale sono state p
 
 Convenzione
 
-Titolo II: Corte europea dei diritti dell’uomo
+Titolo II:3 Corte europea dei diritti dell’uomo
 Art. 19
 
 Istituzione della Corte
@@ -355,8 +347,7 @@ Art. 20
 
 Numero dei giudici
 
-La Corte si compone di un numero di giudici eguale a quello delle Alte Parti
-contraenti.
+La Corte si compone di un numero di giudici eguale a quello delle Alte Parti contraenti.
 Art. 21
 
 Condizioni per l’esercizio delle funzioni
@@ -374,52 +365,45 @@ Elezione dei giudici
 1. I giudici vengono eletti dall’Assemblea parlamentare per ciascuna Alta Parte
 contraente, a maggioranza dei voti espressi, su una lista di tre candidati presentata
 dall’Alta Parte contraente.
-2. La stessa procedura viene applicata per completare la Corte in caso di adesione di
-nuove Alte Parti contraenti e per coprire i seggi divenuti vacanti.
-Art. 23
+2. … 4
+Art. 235
 
-Durata del mandato
+Durata del mandato e revoca
 
-1. I giudici vengono eletti per un periodo di sei anni. Essi sono rieleggibili. Tuttavia,
-il mandato di una metà dei giudici eletti nella prima elezione scade al termine di tre
-anni.
-2. I giudici il cui mandato scade al termine del periodo iniziale di tre anni sono
-estratti a sorte dal Segretario generale del Consiglio d’Europa, immediatamente
-dopo la loro elezione.
-3. Al fine di assicurare, per quanto possibile, il rinnovo del mandato di una metà dei
-giudici ogni tre anni, l’Assemblea parlamentare può decidere, prima di procedere ad
-ulteriori elezioni, che uno o più mandati dei giudici da eleggere abbiano una durata
-diversa da quella di sei anni, senza tuttavia che questa possa eccedere nove anni o
-essere inferiore a tre anni.
+1. I giudici vengono eletti per un periodo di nove anni. Essi non sono rieleggibili.
+2. Il mandato dei giudici termina con il raggiungimento del settantesimo anno di età.
+3. I giudici restano in carica sino alla loro sostituzione. Gli stessi continuano tuttavia
+ad occuparsi delle cause di cui sono già investiti.
+4. Nessun giudice può essere revocato dall’incarico se non quando gli altri giudici
+decidono, a maggioranza dei due terzi, che lo stesso non soddisfa più le condizioni
+richieste.
+3
+4
+5
+
+Nuovo testo giusta l’art. 1 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il
+12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
+Abrogato dall’art. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005,
+con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Nuovo testo giusta l’art. 2 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
 
 7
 
 0.101
 
-Diritti dell'uomo e libertà fondamentali
+Diritti dell’uomo e libertà fondamentali
 
-4. Nel caso in cui sia necessario conferire più mandati e l’Assemblea parlamentare
-applichi il precedente paragrafo, la ripartizione dei mandati viene effettuata mediante estrazione a sorte dal Segretario generale del Consiglio d’Europa immediatamente
-dopo l’elezione
-5. Il giudice eletto in sostituzione di un giudice il cui mandato non sia terminato
-rimane in carica fino alla scadenza del mandato del suo predecessore.
-6. Il mandato dei giudici termina con il raggiungimento del settantesimo anno di età.
-7. I giudici restano in carica sino alla loro sostituzione. Gli stessi continuano tuttavia
-ad occuparsi delle cause di cui sono già investiti.
-Art. 24
+Art. 246
 
-Revoca
+Cancelleria e relatori
 
-Nessun giudice può essere revocato dall’incarico se non quando gli altri giudici
-decidono, a maggioranza dei due terzi, che lo stesso non soddisfa più le condizioni
-richieste.
-Art. 254
-
-Cancelleria e referendari
-
-La Corte dispone di una cancelleria le cui funzioni ed organizzazione sono stabilite
-dal regolamento della Corte. La Corte è assistita da referendari.
-Art. 26
+1. La Corte dispone di una cancelleria le cui funzioni e organizzazione sono stabilite
+dal regolamento della Corte.
+2. Quando siede nella composizione di giudice unico, la Corte è assistita da relatori
+che svolgono le loro funzioni sotto la supervisione del presidente della Corte. Essi
+fanno parte della cancelleria della Corte.
+Art. 257
 
 Assemblea plenaria della Corte
 
@@ -442,56 +426,114 @@ adotta il regolamento della Corte;
 
 e)
 
-elegge il cancelliere e uno o più vice-cancellieri.
+elegge il cancelliere e uno o più vice-cancellieri;
 
-Art. 275
+f)
 
-Comitati, sezioni e sezione allargata
+presenta l’istanza di cui al paragrafo 2 dell’articolo 26.
 
-1. Per l’esame dei casi ad essa rimessi, la Corte siede in comitati composti da tre
-giudici, in sezioni composte da sette giudici ed in una sezione allargata composta da
-diciassette giudici. Le sezioni della Corte istituiscono i comitati per un periodo di
-tempo determinato.
+Art. 268
 
-4
+Giudice unico, comitati, sezioni e sezione allargata
 
-5
+1. Per l’esame dei casi ad essa rimessi, la Corte siede nella composizione di giudice
+unico, in comitati composti da tre giudici, in sezioni composte da sette giudici e in
+una sezione allargata composta da diciassette giudici. Le sezioni della Corte istituiscono i comitati per un periodo di tempo determinato.
+2. Su istanza dell’Assemblea plenaria della Corte, il Comitato dei Ministri può,
+mediante decisione unanime e per un periodo determinato, ridurre a cinque il numero dei giudici delle sezioni.
+3. Un giudice che siede in qualità di giudice unico non esamina alcun ricorso presentato contro l’Alta Parte contraente a titolo della quale tale giudice è stato eletto.
+4. Il giudice eletto a titolo di un’Alta Parte contraente parte alla procedura è membro di diritto della sezione e della sezione allargata. In caso di assenza di detto
+giudice o se è impossibilitato a sedere, siede in qualità di giudice una persona scelta
+dal presidente della Corte tra quelle figuranti su una lista previamente presentata da
+tale Parte.
+
+6
+
+7
 
 8
 
-Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
-1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
-l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
-Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
-1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
-l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
+8
+
+Originario art. 25. Nuovo testo giusta l’art. 4 del Prot. n. 14 del 13 mag. 2004, approvato
+dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241;
+FF 2005 1913).
+Originario art. 26. Aggiornato dall’art. 5 del Prot. n. 14 del 13 mag. 2004, approvato
+dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241;
+FF 2005 1913).
+Originario art. 27. Nuovo testo giusta l’art. 6 del Prot. n. 14 del 13 mag. 2004, approvato
+dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241;
+FF 2005 1913).
 
 0.101
 
 Convenzione
 
-2. Il giudice eletto a titolo di uno Stato parte alla procedura è membro di diritto della
-sezione e della sezione allargata; in caso di assenza di detto giudice o se è impossibilitato a sedere, tale Stato parte designa una persona che siede in qualità di giudice.
-3. Fanno parte della sezione allargata anche il presidente della Corte, i vice-presidenti, i presidenti delle sezioni ed altri giudici designati conformemente al regolamento della Corte. Quando viene rimessa alla sezione allargata una questione in
-virtù dell’articolo 43, nessun giudice della sezione che ha emesso il giudizio può
-sedere, ad eccezione del presidente della sezione e del giudice che abbia partecipato
-al giudizio a titolo dello Stato parte interessato.
-Art. 286
+5. Fanno parte della sezione allargata anche il presidente della Corte, i vicepresidenti, i presidenti delle sezioni ed altri giudici designati conformemente al
+regolamento della Corte. Quando una causa è deferita alla sezione allargata in virtù
+dell’articolo 43, non può sedere nessun giudice della sezione che ha emesso il giudizio, ad eccezione del presidente della sezione e del giudice che abbia partecipato al
+giudizio a titolo dell’Alta Parte interessata.
+Art. 279
 
-Dichiarazione di irricevibilità da parte dei comitati
+Competenza dei giudici unici
 
-Un comitato può, con voto unanime, dichiarare irricevibile o cancellare dal ruolo un
-ricorso individuale presentato in virtù dell’articolo 34 nei casi in cui tale decisione
-può essere presa senza ulteriore esame. La decisione è definitiva.
+1. Un giudice unico può dichiarare irricevibile o cancellare dal ruolo un ricorso
+individuale presentato in virtù dell’articolo 34 nei casi in cui tale decisione può
+essere presa senza ulteriore esame.
+2. La decisione è definitiva.
+3. Se non dichiara irricevibile o non cancella dal ruolo un ricorso, il giudice unico lo
+trasmette a un comitato o a una sezione per ulteriore esame.
+Art. 2810
+
+Competenza dei comitati
+
+1. Un comitato investito di un ricorso individuale presentato in virtù dell’articolo 34
+può, con voto unanime:
+a)
+
+dichiararlo irricevibile o cancellarlo dal ruolo nei casi in cui tale decisione
+può essere presa senza ulteriore esame; o
+
+b)
+
+dichiararlo ricevibile e pronunciare nel contempo una sentenza sul merito, se
+la questione relativa all’interpretazione o all’applicazione della Convenzione
+o dei suoi Protocolli all’origine della causa è oggetto di una giurisprudenza
+consolidata della Corte.
+
+2. Le decisioni e le sentenze di cui al paragrafo 1 sono definitive.
+3. Se il giudice eletto a titolo dell’Alta Parte contraente parte alla procedura non è
+membro del comitato, quest’ultimo può, in qualsiasi momento della procedura,
+invitarlo a sedere al posto di uno dei suoi membri, tenendo conto di tutti i fattori
+pertinenti, compresa l’eventualità che tale Parte abbia contestato l’applicazione della
+procedura di cui al paragrafo 1.b.
 Art. 29
 
 Decisioni delle sezioni sulla ricevibilità e il merito
 
-1. Se non viene presa alcuna decisione in virtù dell’articolo 28, una sezione si pronuncia sulla ricevibilità ed il merito dei ricorsi individuali presentati in virtù
-dell’articolo 34.
-2. Una sezione si pronuncia sulla ricevibilità ed il merito dei ricorsi interstatali presentati in virtù dell’articolo 33.
-3. Salvo decisione contraria della Corte per casi eccezionali, la decisione sulla
-ricevibilità viene adottata separatamente.
+1. Se non viene presa alcuna decisione in virtù degli articoli 27 e 28 e non viene
+emessa alcuna sentenza in virtù dell’articolo 28, una sezione si pronuncia sulla
+ricevibilità e sul merito dei ricorsi individuali presentati in virtù dell’articolo 34. La
+decisione sulla ricevibilità può essere adottata separatamente.11
+9
+10
+11
+
+Introdotto dall’art. 7 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005,
+in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Nuovo testo giusta l’art. 8 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Nuovo testo giusta l’art. 9 cpv. 1 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+
+9
+
+0.101
+
+Diritti dell’uomo e libertà fondamentali
+
+2. Una sezione si pronuncia sulla ricevibilità ed il merito dei ricorsi interstatali presentati in virtù dell’articolo 33. Salvo decisione contraria della Corte per casi eccezionali, la decisione sulla ricevibilità viene adottata separatamente.12
+3. … 13
 Art. 30
 
 Trasferimento di competenza alla sezione allargata
@@ -506,34 +548,21 @@ Art. 31
 Poteri della sezione allargata
 
 La sezione allargata:
-
-6
-
 a)
 
 si pronuncia sui ricorsi presentati in virtù dell’articolo 33 o dell’articolo 34
 allorquando la causa le è stata deferita da una sezione in virtù dell’articolo
-30 o quando la causa le è stata rimessa in virtù dell’articolo 43; e
+30 o quando la causa le è stata rimessa in virtù dell’articolo 43;
 
-b)
-
-esamina le richieste di parere presentate in virtù dell’articolo 47.
-
-Vedi anche la modifica provvisoria giusta il Prot. n. 14 del 13 mag. 2004, in vigore dal
-1° giu. 2009 (RS 0.101.094). Una lista delle parti contraenti che hanno accettato
-l'applicazione provvisoria é visibile al sito Internet http://conventions.coe.int .
-
-9
-
-0.101
+b)14 si pronuncia sulle questioni per le quali il Comitato dei Ministri ha adito la
+Corte in virtù dell’articolo 46, paragrafo 4; e
+c)15 esamina le richieste di parere presentate in virtù dell’articolo 47.
 Art. 32
-
-Diritti dell'uomo e libertà fondamentali
 
 Competenza della Corte
 
 1. La competenza della Corte si estende a tutte le questioni riguardanti l’interpretazione e l’applicazione della Convenzione e dei suoi Protocolli che le verranno
-sottoposte nei termini previsti dagli articoli 33, 34 e 47.
+sottoposte nei termini previsti dagli articoli 33, 34, 46 e 47.16
 2. In caso di contestazione sulla competenza della Corte, la decisione sul punto
 spetta alla Corte.
 Art. 33
@@ -542,6 +571,30 @@ Cause interstatali
 
 Ciascuna Alta Parte contraente può adire la Corte in ordine ad ogni presunta violazione delle disposizioni della Convenzione e dei suoi Protocolli da parte di un’altra
 Alta Parte contraente.
+12
+13
+
+14
+15
+16
+
+10
+
+Per. introdotto dall’art. 9 cpv. 2 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Abrogato dall’art. 9 cpv. 3 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, con effetto dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241;
+FF 2005 1913).
+Introdotta dall’art. 10 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005,
+in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Originaria lett. b).
+Aggiornato dall’art. 11 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic.
+2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+
+0.101
+
+Convenzione
+
 Art. 34
 
 Ricorsi individuali
@@ -569,8 +622,17 @@ b)
 Corte o è già stato sottoposto ad un’altra istanza internazionale di inchiesta o
 di composizione e non contiene fatti nuovi.
 
-3. La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù dell’articolo 34 qualora lo ritenga incompatibile con le disposizioni della Convenzione o dei
-suoi Protocolli, o manifestamente infondato o abusivo.
+3. La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù
+dell’articolo 34 qualora:
+a)
+
+lo ritenga incompatibile con le disposizioni della Convenzione o dei suoi
+Protocolli, o manifestamente infondato o abusivo; o
+
+b)17 il ricorrente non abbia subito alcun pregiudizio significativo, a meno che il
+rispetto dei diritti dell’uomo garantiti dalla Convenzione e dai suoi Protocolli
+non esiga l’esame del merito del ricorso e purché ciò non comporti la reiezione di un ricorso che non sia stato debitamente esaminato da un tribunale
+nazionale.
 4. La Corte respinge tutti i ricorsi irricevibili ai sensi del presente articolo. Può procedere in tal senso in ogni fase della procedura.
 Art. 36
 
@@ -579,16 +641,24 @@ Intervento di terzi
 1. Per tutte le cause rimesse ad una sezione o alla sezione allargata, un’Alta Parte
 contraente il cui cittadino sia un ricorrente ha il diritto di presentare osservazioni
 scritte e di prendere parte alle udienze.
-
-10
-
-0.101
-
-Convenzione
-
 2. Nell’interesse di una buona amministrazione della giustizia, il presidente della
 Corte può invitare un’Alta Parte contraente che non è parte o ogni altra persona interessata che non sia il ricorrente a presentare osservazioni scritte o a prendere parte alle
 udienze.
+
+17
+
+Nuovo testo giusta l’art. 12 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+
+11
+
+0.101
+
+Diritti dell’uomo e libertà fondamentali
+
+3. Per tutte le cause rimesse ad una sezione o alla sezione allargata, il Commissario
+per i Diritti dell’Uomo del Consiglio d’Europa può presentare osservazioni scritte e
+prendere parte alle udienze.18
 Art. 37
 
 Cancellazione dei ricorsi dal ruolo
@@ -611,42 +681,49 @@ La Corte continua tuttavia ad esaminare il ricorso se il rispetto dei diritti de
 garantiti dalla Convenzione e dai suoi Protocolli lo richiede.
 2. La Corte può decidere di reiscrivere un ricorso nel ruolo allorquando ritenga che
 le circostanze lo giustifichino.
-Art. 38
+Art. 3819
 
-Esame del caso e procedura di composizione amichevole
+Esame della causa
 
-1. Se la Corte dichiara un ricorso ricevibile, essa:
-a)
+La Corte esamina la causa con i rappresentanti delle parti e, nel caso in cui sia necessario, procede a un’indagine, per la cui conduzione efficace le Alte Parti contraenti interessate forniranno tutte le agevolazioni necessarie.
+Art. 3920
 
-effettua l’esame del caso con i rappresentanti delle parti e, nel caso in cui sia
-necessario, procede ad un’indagine, per la cui conduzione efficace gli Stati
-interessati forniranno tutte le agevolazioni necessarie;
+Composizione amichevole
 
-b)
+1. In qualsiasi momento della procedura, la Corte può mettersi a disposizione delle
+parti interessate al fine di giungere ad una composizione amichevole della causa che
+si ispiri al rispetto dei diritti dell’uomo riconosciuti dalla Convenzione e dai suoi
+Protocolli.
+2. La procedura ai sensi del paragrafo 1 è riservata.
+3. In caso di composizione amichevole, la Corte cancella la causa dal ruolo mediante una decisione che si limita a una breve esposizione dei fatti e della soluzione
+adottata.
+4. Tale decisione è trasmessa al Comitato dei Ministri, che controlla l’esecuzione
+dei termini della composizione amichevole previsti dalla decisione.
 
-si mette a disposizione delle parti interessate al fine di giungere ad una composizione amichevole della questione che si ispiri al rispetto dei diritti
-dell’uomo riconosciuti dalla Convenzione e dai suoi Protocolli.
+18
+19
+20
 
-2. La procedura ai sensi del paragrafo 1 lettera b è riservata.
-Art. 39
+12
 
-Conclusione di una composizione amichevole
+Introdotto dall’art. 13 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Nuovo testo giusta l’art. 14 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Nuovo testo giusta l’art. 15 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
 
-In caso di composizione amichevole, la Corte cancella la causa dal ruolo mediante
-una decisione che si limita ad una breve esposizione dei fatti e della soluzione adottata.
+0.101
+
+Convenzione
+
 Art. 40
 
 Udienze pubbliche ed accesso ai documenti
 
 1. Le udienze sono pubbliche, a meno che la Corte non decida diversamente in circostanze eccezionali.
 2. I documenti depositati in archivio sono accessibili al pubblico a meno che il presidente della Corte non decida diversamente.
-
-11
-
-0.101
 Art. 41
-
-Diritti dell'uomo e libertà fondamentali
 
 Equa soddisfazione
 
@@ -688,11 +765,16 @@ causa alla sezione allargata; o
 
 c)
 
-quando il collegio della sezione allargata respinge la richiesta di rinvio
-formulata in applicazione dell’articolo 43.
+quando il collegio della sezione allargata respinge la richiesta di rinvio formulata in applicazione dell’articolo 43.
 
 3. La sentenza definitiva viene pubblicata.
+
+13
+
+0.101
 Art. 45
+
+Diritti dell’uomo e libertà fondamentali
 
 Motivazione delle sentenze e delle decisioni
 
@@ -700,14 +782,7 @@ Motivazione delle sentenze e delle decisioni
 sono motivate.
 2. Se una sentenza non esprime, nella sua totalità o in parte, l’opinione unanime dei
 giudici, ogni giudice ha il diritto di allegare la sua opinione separata.
-
-12
-
-0.101
-
-Convenzione
-
-Art. 46
+Art. 4621
 
 Forza vincolante ed esecuzione delle sentenze
 
@@ -715,6 +790,19 @@ Forza vincolante ed esecuzione delle sentenze
 Corte per le controversie di cui sono parti.
 2. La sentenza definitiva della Corte viene trasmessa al Comitato dei Ministri che ne
 controlla l’esecuzione.
+3. Se il Comitato dei Ministri ritiene che il controllo dell’esecuzione di una sentenza
+definitiva sia ostacolato da una difficoltà d’interpretazione di tale sentenza, può adire
+la Corte affinché essa si pronunci su tale questione d’interpretazione. La decisione di
+adire la Corte è presa a maggioranza dei due terzi dei rappresentanti aventi diritto a
+sedere nel Comitato.
+4. Se il Comitato dei Ministri ritiene che un’Alta Parte contraente rifiuti di conformarsi a una sentenza definitiva in una controversia di cui è parte, può, dopo aver
+ammonito detta Parte, deferire alla Corte, con decisione presa a maggioranza dei due
+terzi dei rappresentanti aventi diritto di sedere nel Comitato, la questione del rispetto
+da parte di tale Stato membro dell’obbligo di cui al paragrafo 1.
+5. Se la Corte accerta una violazione del paragrafo 1, rinvia la causa al Comitato dei
+Ministri affinché esamini le misure da adottare. Se la Corte accerta che non vi è stata
+una violazione del paragrafo 1, rinvia la causa al Comitato dei Ministri, il quale
+dichiara concluso il suo esame.
 Art. 47
 
 Pareri
@@ -733,6 +821,17 @@ Competenza consultiva della Corte
 
 La Corte decide se la richiesta di parere presentata dal Comitato dei Ministri è di sua
 competenza, secondo quanto stabilito dall’articolo 47.
+21
+
+14
+
+Nuovo testo giusta l’art. 16 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il
+16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+
+0.101
+
+Convenzione
+
 Art. 49
 
 Motivazione dei pareri
@@ -749,20 +848,10 @@ Art. 51
 
 Privilegi e immunità dei giudici
 
-I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa7 e dagli accordi
+I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa22 e dagli accordi
 conclusi in virtù di detto articolo.
 
-7
-
-RS 0.192.030
-
-13
-
-0.101
-
-Diritti dell'uomo e libertà fondamentali
-
-Titolo III: Disposizioni diverse
+Titolo III:23 Disposizioni diverse
 Art. 52
 
 Richieste del Segretario generale
@@ -782,14 +871,31 @@ Art. 54
 
 Poteri del Comitato dei Ministri
 
-Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.8
+Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.24
 Art. 55
 
 Rinuncia ad altri mezzi di risoluzione delle controversie
 
 Le Alte Parti Contraenti rinunziano reciprocamente, salvo compromesso speciale, a
 prevalersi dei trattati, convenzioni o dichiarazioni fra di loro esistenti, in vista di
-sottomettere, per via di ricorso, una controversia nata dall’interpretazione o dall’applicazione della presente Convenzione ad una procedura di regolamento diversa da
+sottomettere, per via di ricorso, una controversia nata dall’interpretazione o dall’ap-
+
+22
+23
+24
+
+RS 0.192.030
+Originario Tit. V. Aggiornato dall’art. 1 del Prot. n. 11 dell’11 mag. 1994, approvato
+dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
+RS 0.192.030
+
+15
+
+0.101
+
+Diritti dell’uomo e libertà fondamentali
+
+plicazione della presente Convenzione ad una procedura di regolamento diversa da
 quelle previste da detta Convenzione.
 Art. 56
 
@@ -808,16 +914,6 @@ tenendo conto delle necessità locali.
 articolo può, in ogni momento, dichiarare relativamente a uno o a più territori previsti in tale dichiarazione che accetta la competenza della Corte a conoscere dei ricorsi
 di persone fisiche, di organizzazioni non governative, o di gruppi di privati come
 previsto dall’articolo 34 della Convenzione.
-8
-
-14
-
-RS 0.192.030
-
-0.101
-
-Convenzione
-
 Art. 57
 
 Riserve
@@ -843,6 +939,13 @@ stato compiuto da essa anteriormente alla data in cui la denuncia produce il suo
 effetto.
 3. Con la medesima riserva cessa d’esser Parte della presente Convenzione ogni
 Parte Contraente che cessi d’essere membro del Consiglio d’Europa.
+
+16
+
+0.101
+
+Convenzione
+
 4. La Convenzione può essere denunciata in conformità alle disposizioni dei precedenti paragrafi relativamente a ogni territorio nel quale sia stata dichiarata applicabile in base all’articolo 56.
 Art. 59
 
@@ -851,47 +954,53 @@ Firma e ratifica
 1. La presente Convenzione è aperta alla firma dei Membri del Consiglio d’Europa.
 Essa sarà ratificata. Le ratifiche saranno depositate presso il Segretario Generale del
 Consiglio d’Europa.
-2. La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di
-ratifica.
-3. Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in
-vigore dal momento del deposito dello strumento di ratifica.
-4. Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del
+2. L’Unione europea può aderire alla presente Convenzione.25
+3. La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di
+ratifica.26
+4. Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in
+vigore dal momento del deposito dello strumento di ratifica.27
+5. Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del
 Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti
 Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di
-ratifica che si sia avuto successivamente.
-
-15
-
-0.101
-
-Diritti dell'uomo e libertà fondamentali
-
+ratifica che si sia avuto successivamente.28
 Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facendo
 egualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale ne comunicherà copie certificate conformi a
 tutti i firmatari.
+
 (Seguono le firme)
 
-16
+25
+26
+27
+28
+
+Introdotto dall’art. 17 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005,
+in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+Originario n. 2.
+Originario n. 3.
+Originario n. 4.
+
+17
 
 0.101
 
-Convenzione
+Diritti dell’uomo e libertà fondamentali
 
-Campo d’applicazione il 14 giugno 20069
+Campo d’applicazione il 14 giugno 200629
 Stati partecipanti
 
 Ratifica
 
 Albania
 2 ottobre
-22 gennaio
 Andorra*
+22 gennaio
 Armenia*
 26 aprile
 Austria*
 3 settembre
-15 aprile
 Azerbaigian*
+15 aprile
 Belgio
 14 giugno
 Bosnia e Erzegovina
@@ -904,12 +1013,12 @@ Croazia*
 5 novembre
 Danimarca
 13 aprile
-16 aprile
 Estonia*
+16 aprile
 Finlandia*
 10 maggio
-3 maggio
 Francia*
+3 maggio
 Georgia
 20 maggio
 Germania
@@ -957,11 +1066,13 @@ Anguillaa b d
 Bermudaa b d
 23 ottobre
 Georgia del Sud e Isole Sandwich
-23 ottobre
 del Suda b e
+23 ottobre
 Gibilterraa b e
 23 ottobre
-9
+29
+
+18
 
 Entrata in vigore
 
@@ -1091,13 +1202,11 @@ Entrata in vigore
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
-17
-
 0.101
 
-Stati partecipanti
+Convenzione
 
-Diritti dell'uomo e libertà fondamentali
+Stati partecipanti
 
 Ratifica
 
@@ -1107,14 +1216,14 @@ Isola di Mana c
 23 ottobre
 Isole Caimanea f
 23 ottobre
-23 ottobre
 Isole Falklanda b e
+23 ottobre
 Isole Turche e Caicosa d
 23 ottobre
 Isole Vergini britannichea
 23 ottobre
-23 ottobre
 Jerseya c
+23 ottobre
 Montserrata b d
 23 ottobre
 Sant’Elena e dipendenze (Ascension e Tristan da Cunha)a b d 23 ottobre
@@ -1128,8 +1237,8 @@ San Marino*
 22 marzo
 Serbia*
 3 marzo
-18 marzo
 Slovacchia*
+18 marzo
 Slovenia
 28 giugno
 Spagna*
@@ -1230,10 +1339,16 @@ b Dichiarazione conforme all’art. 34.
 c Dichiarazione d’accettazione permanente della competenza della Corte conforme agli art. 34
 e 56.
 d Rinnovazione della dichiarazione d’accettazione della competenza della Corte conforme agli
-art. 34 et 56 par. 4 per cinque anni dal 14 gen. 2006
+art. 34 e 56 par. 4 per cinque anni dal 14 gen. 2006
 e Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
 art. 34 e 56, dal 14 gen. 2006.
 f Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
 art. 34 e 56, dal 23 feb. 2006.
 
-18
+19
+
+0.101
+
+20
+
+Diritti dell’uomo e libertà fondamentali
