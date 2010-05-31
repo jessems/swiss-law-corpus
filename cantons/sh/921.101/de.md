@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "921.101"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/74138/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/74140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14675"
 format: "pdf"
 ---
@@ -67,6 +67,15 @@ e) ein Gestaltungskonzept für das Rodungs- und Ersatzflächengebiet.
 
 Vorteilsausgleich
 
+Abgrenzung von
+Wald und
+Bauzonen
+
+Nachführung
+von Waldgrenzen
+
+2
+
 § 3
 1
 Der Wert der Nutzung abzüglich Aufwand der Nutzung entspricht
@@ -84,28 +93,19 @@ Aufwand für das Erstellen der Planungsgrundlagen, Gesuchsunterlagen und Bericht
 c) Aufwand für den Rodungsersatz = Kosten für die Beschaffung
 der Rodungsersatzfläche, sofern der Ersatz nicht an Ort und
 Stelle erfolgt, plus Aufwand für Vorbereitung der Rodungsersatzfläche, Ankauf von Pflanzmaterial und Aufwand für Pflanzung und Pflege während den ersten zehn Jahren.
-
 § 4
-Abgrenzung von Waldfeststellungen zur Abgrenzung von Wald und Bauzonen erfolWald und
-gen in der Regel bei der Gesamtrevision einer Ortsplanung. Der
-Bauzonen
+Waldfeststellungen zur Abgrenzung von Wald und Bauzonen erfolgen in der Regel bei der Gesamtrevision einer Ortsplanung. Der
 Gemeinderat veranlasst nach den Weisungen des Kantonsforstamtes die Aufnahme der Waldgrenze und den Eintrag in den Zonenplan.
-
-Nachführung
-von Waldgrenzen
-
-2
-
 § 5
 Die Gemeinden veranlassen in der amtlichen Vermessung die
 Nachführung der durch Waldfeststellungen oder Rodungsbewilligungen rechtskräftig festgelegten Waldgrenzen.
 Schaffhauser Rechtsbuch 1997
 
-921.101
-
 Kantonale Waldverordnung
 
 III.
+
+921.101
 
 Betreten und Befahren des Waldes
 
@@ -113,8 +113,8 @@ Betreten und Befahren des Waldes
 1
 Gesuche um die Durchführung von bewilligungspflichtigen Veran- Gesuche für
 staltungen im Wald gemäss Art. 16 KWaG sind drei Monate vor bewilligungspflichtige
-dem Veranstaltungsdatum in dreifacher Ausführung beim zuständi- Veranstaltunge
-gen Gemeinderat einzureichen. Sie haben folgende Angaben und n
+dem Veranstaltungsdatum in dreifacher Ausführung beim zuständi- Veranstaltungen
+gen Gemeinderat einzureichen. Sie haben folgende Angaben und
 Unterlagen zu enthalten:
 a) Datum und Art der Veranstaltung;
 b) voraussichtliche Anzahl Teilnehmerinnen und Teilnehmer;
@@ -143,7 +143,10 @@ Kleinantennenanlagen und dergleichen.
 Im Privatwald ist die Errichtung von Forsthütten nur zulässig, wenn Forsthütten im
 das zu bewirtschaftende Areal eine Mindestfläche von 5 ha auf- Privatwald
 weist.
-
+§ 10
+1
+Pro Jagdrevier darf nur eine Jagdhütte und nur für die Dauer des Jagdhütten
+Pachtverhältnisses bewilligt werden.
 Schaffhauser Rechtsbuch 1997
 
 1/2009
@@ -152,24 +155,19 @@ Schaffhauser Rechtsbuch 1997
 
 921.101
 
-Jagdhütten
-
-Bienenhäuschen
-
-Umweltgefährdende
-Stoffe
-
 Kantonale Waldverordnung
-§ 10
-1
-Pro Jagdrevier darf nur eine Jagdhütte und nur für die Dauer des
-Pachtverhältnisses bewilligt werden.
 2
 Nach Beendigung des Pachtverhältnisses ist die Hütte der nachfolgenden Jagdgesellschaft zu übergeben oder innert Jahresfrist zu
 entfernen. 2)
 3
 Diese Verpflichtung ist auf Anmeldung des Kantonsforstamtes im
 Grundbuch anzumerken.
+
+Bienenhäuschen
+
+Umweltgefährdende
+Stoffe
+
 § 11
 Bienenhäuschen dürfen nur für die Dauer von zehn Jahren bewilligt werden.
 2
@@ -206,26 +204,24 @@ d) eine angemessene Vertretung von Gebieten mit vorrangiger
 Naturschutz- und Lebensraumfunktion;
 e) eine boden- und waldschonende Nutzung des Holzes.
 § 14
-1
 Die Bewirtschaftung des Waldes hat nach den Grundsätzen des
 naturnahen Waldbaues und unter Berücksichtigung der Waldfunktionen zu erfolgen.
 2
 In Gebieten mit Vorrang Nutzfunktion sind bei der Waldverjüngung
-standortgerechte Waldbestände zu schaffen. In Gebieten mit Vor-
-
-Schaffhauser Rechtsbuch 1997
-
-921.101
-
-Kantonale Waldverordnung
-rang Schutz- sowie Naturschutz- und Lebensraumfunktion sind
+standortgerechte Waldbestände zu schaffen. In Gebieten mit Vorrang Schutz- sowie Naturschutz- und Lebensraumfunktion sind
 standortsgemässe Waldbestände zu schaffen; die Waldverjüngung
 soll natürlich erfolgen.
 3
 Das Kantonsforstamt erlässt Richtlinien.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+Kantonale Waldverordnung
+
+921.101
 
 § 15
-1
 Das Kantonsforstamt erstellt die erforderlichen Grundlagen für Kantonaler
 und
 den kantonalen Waldplan und das kantonale Waldinventar. Die Waldplan
@@ -240,6 +236,8 @@ Waldplan und das kantonale Waldinventar.
 Der kantonale Waldplan ist alle fünf Jahre zu überprüfen und
 nachzuführen. Das kantonale Waldinventar ist in einem Turnus von
 20 Jahren zu erheben.
+1
+
 § 16
 Der Waldfunktionsplan dient der nachhaltigen Sicherstellung der Waldfunktionsöffentlichen Interessen am Wald. Er gibt Auskunft über die Wald- plan
 funktionen und deren Gewichtung, definiert die langfristigen Ziele
@@ -265,6 +263,12 @@ enthält zudem:
 a) die Ergebnisse der abgelaufenen Planungsperiode;
 b) eine waldbauliche Planung;
 c) einen Arbeits- und Finanzplan.
+2
+Das Kantonsforstamt legt in einer Richtlinie fest, welche Angaben
+und Unterlagen für die Umsetzung und Kontrolle des Betriebsplanes einzureichen sind.
+3
+Die Betriebspläne sind mindestens alle 20 Jahre zu überarbeiten.
+Bei Erlass oder Änderung der Waldfunktionspläne sind die Betriebspläne innert dreier Jahre zu überprüfen und nötigenfalls anzupassen.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -275,14 +279,6 @@ Schaffhauser Rechtsbuch 1997
 
 921.101
 
-Kantonale Waldverordnung
-Das Kantonsforstamt legt in einer Richtlinie fest, welche Angaben
-und Unterlagen für die Umsetzung und Kontrolle des Betriebsplanes einzureichen sind.
-3
-Die Betriebspläne sind mindestens alle 20 Jahre zu überarbeiten.
-Bei Erlass oder Änderung der Waldfunktionspläne sind die Betriebspläne innert dreier Jahre zu überprüfen und nötigenfalls anzupassen.
-2
-
 Waldreservate
 
 Bewilligung für
@@ -290,6 +286,7 @@ Holznutzungen
 
 Waldteilung
 
+Kantonale Waldverordnung
 § 18
 1
 Waldreservate sind für mindestens 50 Jahre auszuscheiden.
@@ -322,12 +319,6 @@ Finanzierung
 § 21
 1
 Abgeltungen gemäss Art. 38 Abs. 1 KWaG betragen:
-
-Schaffhauser Rechtsbuch 1997
-
-921.101
-
-Kantonale Waldverordnung
 a) … 5)
 b) 30 % der Kosten der vom Kanton anerkannten Kurse im Rahmen der Aus- und Fortbildung des Forstpersonals.
 2
@@ -336,10 +327,15 @@ KWaG betragen: 6)
 a) 70 % - 80 % der anrechenbaren Kosten für die Jungwaldpflege;
 b) 80 % - 100 % der anrechenbaren Kosten für Massnahmen, die
 zur Erhaltung des Waldes als naturnaher Lebensraum erforderlich sind.
-c) 100 % der anrechenbaren Kosten für Massnahmen, die kantonal angeordnet werden.
 
+Schaffhauser Rechtsbuch 1997
+
+Kantonale Waldverordnung
+
+921.101
+
+c) 100 % der anrechenbaren Kosten für Massnahmen, die kantonal angeordnet werden.
 § 22
-1
 Finanzhilfen gemäss Art. 39 KWaG werden nur im Rahmen der Finanzhilfen
 bewilligten Kredite gewährt. Sie betragen:
 a) … 5)
@@ -349,59 +345,23 @@ c) 20 % der Kosten der vom Kanton anerkannten Weiterbildungskurse für Waldeigen
 Finanzhilfen gemäss Art. 39 KwaG in Verbindung mit Art. 39 b
 KWaG betragen 60 % der anrechenbaren Kosten. 6)
 3
-Beiträge an den Bau von Energienutzungsanlagen richten sich
-nach der mit Holz erzeugten Energiemenge. Beiträge werden nur
-ausgerichtet, wenn die Grenzwerte für Staub < 50 mg/m3 eingehalten werden. Der maximale Ansatz beträgt für Neuanlagen mit
-Grenzwert für Staub < 20 mg/m3 Fr. 140.-- pro MWh und für Neuanlagen mit Grenzwert für Staub 20 - 50 mg/m3 Fr. 100.-- pro MWh.
-Der maximale Ansatz gilt bis zu einer Nutzenergie von 500 MWh.
-Bei einer Nutzenergie von 500 - 1'000 MWh beträgt der Beitrag 50
-% des maximalen Ansatzes und über 1'000 MWh beträgt der Beitrag 25 % des maximalen Ansatzes. An dazugehörende Fernwärmenetze wird zusätzlich ein Beitrag von Fr. 30.-- pro MWh entrichtet. 7)
+… 10)
+1
+
 § 23
+1
 Die Beiträge gemäss § 21 Abs. 2 an den öffentlichen Wald wer- Bemessung der
 den abgestuft nach der wirtschaftlichen Leistungsfähigkeit des Beiträge
 Empfängers. Sie wird aufgrund der Waldfläche, der Einnahmen aus
 dem Holzverkauf und der Erträge aus waldfremden Nutzungen ermittelt.
 2
 Die Beiträge gemäss § 21 Abs. 2 Bst. a an den Privatwald betragen 80 % der anrechenbaren Kosten. Die Mindestfläche für Beiträge beträgt 20 Aren. 6)
-1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2009
-
-7
-
-921.101
-
-Verfahren für
-Beiträge an
-Holzenergienutzungsanlagen
-
-Kantonale Waldverordnung
-§ 24
-1
-Gesuche um Beiträge für den Bau von Holzenergienutzungsanlagen sind mit den erforderlichen Projektunterlagen vor Baubeginn an
-das Baudepartement zu richten.
-2
-Nach der Prüfung des Projektes beantragt das Baudepartement
-dem Regierungsrat die Zusicherung des Kantonsbeitrages unter
-dem Vorbehalt der Kreditbewilligung durch den Kantonsrat 3) .
-3
-Nach Abschluss der Arbeiten hat die Bauherrschaft dem Baudepartement die Schlussabrechnung mit dem Nachweis der Erfüllung
-der technischen Vorgaben einzureichen.
-4
-Ein Beitrag ist verwirkt, wenn er nicht innert Jahresfrist nach Inbetriebnahme der Anlage beansprucht wird sowie wenn die Anlage
-nicht den Beitragsbedingungen entspricht.
+§ 24 10)
 
 VII. Organisation und Vollzug
-Forstkreise
-
-Kantonsforstbetrieb
-
-8
-
 § 25
 1
+Forstkreise
 Das Kantonsgebiet wird in drei Forstkreise eingeteilt.
 2
 Der 1. Forstkreis umfasst: 9)
@@ -410,28 +370,40 @@ Buchberg, Gächlingen, Guntmadingen, Hallau, Löhningen, Neuhausen am Rheinfall,
 3
 Der 2. Forstkreis umfasst :
 Die Forstreviere der Stadt Schaffhausen und die Kantonswaldreviere. 2)
-9)
 4
-Der 3. Forstkreis umfasst:
+Der 3. Forstkreis umfasst: 9)
 Die Forstreviere der Gemeinden Buch, Büttenhardt, Dörflingen,
 Hemishofen, Lohn, Ramsen, Stein am Rhein, Stetten und Thayngen.
-5
-Der Kantonsforstmeister bzw. die Kantonsforstmeisterin betreut
-den 2. Forstkreis.
-§ 26
-Der Kantonsforstbetrieb umfasst den Wald im Eigentum des Kantons. Der Kantonsforstbetrieb ist dem Kantonsforstmeister bzw. der
-Kantonsforstmeisterin unterstellt.
 
 Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+7
 
 921.101
 
 Kantonale Waldverordnung
+5
+Der Kantonsforstmeister bzw. die Kantonsforstmeisterin betreut
+den 2. Forstkreis.
+
+Kantonsforstbetrieb
+
+§ 26
+Der Kantonsforstbetrieb umfasst den Wald im Eigentum des Kanntons. Der Kantonsforstbetrieb ist dem Kantonsforstmeister bzw. der
+Kantonsforstmeisterin unterstellt.
 
 VIII. Schlussbestimmungen
+Aufhebung bisherigen Rechts
+
+Anpassung an
+das neue Recht
+
+8
+
 § 27
-Aufhebung bisDie nachstehenden Erlasse werden aufgehoben:
-herigen Rechts
+Die nachstehenden Erlasse werden aufgehoben:
 a) die Verordnung über die Forstorganisation vom 27. August
 1991;
 b) der Beschluss des Regierungsrates vom 24. Dezember 1947
@@ -450,49 +422,55 @@ g) die Verordnung des Regierungsrates vom 21. Juni 1946 über
 die Forstreservefonds;
 h) die Verordnung des Regierungsrats vom 2. Januar 1926 betreffend der Überwachung der Holznutzungen in den Privatwaldungen;
 i) die Verordnung des Regierungsrates vom 22. Dezember 1964
-über die Sortierung, Messung und Berechnung der Holznutzung in den öffentlichen Waldungen des Kantons Schaffhausen;
+über die Sortierung, Messung und Berechnung der Holznutzung
+in den öffentlichen Waldungen des Kantons Schaffhausen;
 j) die Normalwaldordnung vom 30. September 1908.
 § 28
-Die Gemeinden sorgen innert drei Jahren nach Inkrafttreten dieser Anpassung an
-Verordnung für die Signalisation der Fahrverbote auf Waldstrassen. das neue Recht
-§ 29
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie
-und Kommunikation genehmigt am 12. Februar 1998.
-
-1
-2
+Die Gemeinden sorgen innert drei Jahren nach Inkrafttreten dieser
+Verordnung für die Signalisation der Fahrverbote auf Waldstrassen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2009
-
-9
+Kantonale Waldverordnung
 
 921.101
 
-Kantonale Waldverordnung
+§ 29
+Inkrafttreten
+Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+2
+Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie
+und Kommunikation genehmigt am 12. Februar 1998.
+1
 
 Fussnoten:
 1) Amtsblatt 1997, S. 1611.
 2) Fassung gemäss RRB vom 16. November 2004, in Kraft getreten am
 1. Februar 2005 (Amtsblatt 2004, S. 1689).
-3) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 4) Eingefügt durch RRB vom 27. November 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1807).
 5) Aufgehoben durch RRB vom 27. November 2007, in Kraft getreten
 am 1. Januar 2008 (Amtsblatt 2007, S. 1807).
 6) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1807).
-7) Fassung gemäss RRB vom 18. März 2008, in Kraft getreten am 1.
-April 2008 (Amtsblatt 2008, S. 397, S. 456).
 8) Fassung gemäss RRB vom 22. April 2008, in Kraft getreten am 1.
 Mai 2008 (Amtsblatt 2008, S. 539).
 9) Fassung gemäss RRB vom 2. Dezember 2008, in Kraft getreten am
 1. Januar 2009 (Amtsblatt 2008, S. 1783).
+10) Aufgehoben durch RRB vom 11. Mai 2010, in Kraft getreten am 1.
+Juni 2010 (Amtsblatt 2010, S. 735).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+9
+
+921.101
 
 10
+
+Kantonale Waldverordnung
 
 Schaffhauser Rechtsbuch 1997
