@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170304/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/170305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 Chapitre I(9) Dispositions générales
 Art. 1 (9) Délégation de compétences
 Conformément à l’article 2 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, et sur délégation du Conseil d’Etat, le
-département de la sécurité, de la police et de l’environnement(11) (ci-après : département) est compétent pour :
+département de la sécurité, de la police et de l’environnement(12) (ci-après : département) est compétent pour :
 a) nommer les notaires ou refuser leur nomination (art. 38, 39, 42 et 44 de la loi); (10)
 b) désigner un notaire en tant que gardien des minutes (art. 4 et 29 de la loi).
 
@@ -49,7 +49,7 @@ Dans le cas prévu à l’article 29 de la loi, il est dressé en 2 exemplaires 
 
 Chapitre II Stage
 Art. 5 Certificat
-Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département (11) et qui justifie de l’accomplissement de
+Peut demander un certificat officiel de stage le candidat qui s’est fait inscrire au début de son stage sur un registre tenu par le département (12) et qui justifie de l’accomplissement de
 ses obligations par des attestations qui lui sont délivrées tant par le ou les notaires dans les études desquels le stage s’est accompli que par le directeur du registre foncier, le préposé
 au registre du commerce et le président du Tribunal tutélaire. (3)
 Art. 6 Conditions
@@ -70,10 +70,11 @@ Art. 7 Admission
 1 Ne peut être admis à subir l’examen prévu à l’article 41 de la loi que le candidat au bénéfice d’un certificat de stage, délivré par le département.
 2 Exception faite de l'épreuve sur le droit notarial, une session ne peut être organisée que si 2 candidats au moins le demandent. (7)
 3 Un émolument de 800 F doit être versé au département, préalablement à l’examen. (4)
-Art. 8 Commission d’examens
-Le Conseil d’Etat nomme les membres de la commission d’examens dont le tiers au moins sont des notaires.
+Art. 8 (11) Commission d’examens
+La commission d'examens se réunit à huis clos.
 Art. 9 (7) Nature de l’examen
-1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats.
+1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats. L'examen se déroule
+à huis clos.(11)
 2 L'épreuve de droit notarial est éliminatoire.
 Art. 10 Epreuve de droit notarial (7)
 1 L'épreuve porte sur le droit notarial, la déontologie notariale et la gestion d'une étude. (7)
@@ -90,8 +91,8 @@ Art. 11(4) Epreuves orales
 a) droit de la famille, droit des successions et droit international privé suisse;
 b) droit immobilier et droit des obligations;
 c) droit de l'entreprise et droit fiscal;
-d) droit genevois dans les matières concernant le notariat. (7)
 
+d) droit genevois dans les matières concernant le notariat. (7)
 Art. 12(4) Epreuves écrites
 1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles.
 2 Elles portent sur les branches suivantes :
@@ -205,9 +206,11 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+10.03.2010
 18.05.2010
 
 01.08.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -228,4 +231,5 @@ a. :12/3, 13/4 (d. : 13/5-8 >> 13/4-7)
 (d. : 1 >> 1A) 1;
 n.t. : 14
 10. n.t. : 1/a
-11. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
+11. n.t. : 8, 9/1
+12. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
