@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171836/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/171837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -28,11 +28,11 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Service compétent
-1 Le département des affaires régionales, de l'économie et de la santé (7), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions de la loi.
+1 Le département des affaires régionales, de l'économie et de la santé (8), soit pour lui le service du commerce (ci-après : service), est chargé de l'application des dispositions de la loi.
 Il exerce la surveillance des activités autorisées.
 2 Le service prend les mesures nécessaires pour assurer le respect des buts fixés par la loi, notamment afin de préserver l'intérêt du public à disposer de services de transport de
 personnes sûrs, performants, bien organisés et favorisant l'image de Genève.
-3 Le service coordonne ses activités avec celles du département de l’intérieur et de la mobilité (7), chargé de l'application de la législation fédérale sur les transports de voyageurs,
+3 Le service coordonne ses activités avec celles du département de l’intérieur et de la mobilité (8), chargé de l'application de la législation fédérale sur les transports de voyageurs,
 notamment l'ordonnance fédérale sur les concessions pour le transport des voyageurs. Les départements concernés veillent à ce que les transporteurs puissent, en s'adressant à un
 seul service de l'administration, requérir les autorisations nécessaires à la même activité.
 Art. 2 (4) Champ d’application
@@ -171,10 +171,10 @@ Art. 13 Accès aux zones ou aux rues dans lesquelles la circulation est restrein
 1 L’accès aux zones ou aux rues dans lesquelles la circulation est restreinte est réservé aux taxis de service public.
 2 L’autorisation d’accès, tant durant la journée que durant la nuit, leur est donnée selon le statut de chaque zone ou rue et est signalée de cas en cas.
 3 La signalisation d’un accès autorisé aux taxis n’autorise pas l’accès aux taxis de service privé.
-4 Le service chargé de l'application de la loi et le département de l’intérieur et de la mobilité (7) accordent aux exploitants de limousines, après concertation avec les milieux
+4 Le service chargé de l'application de la loi et le département de l’intérieur et de la mobilité (8) accordent aux exploitants de limousines, après concertation avec les milieux
 professionnels intéressés, l'accès aux zones ou rues dans lesquelles la circulation est restreinte et dont l'usage apparaît nécessaire à un bon exercice de leur service. (4)
 Art. 14 Emplacements pour déposer et prendre en charge des clients
-1 Après consultation des milieux professionnels intéressés, le service aménage, en concertation avec le département de l’intérieur et de la mobilité (7), l'accès et un emplacement afin
+1 Après consultation des milieux professionnels intéressés, le service aménage, en concertation avec le département de l’intérieur et de la mobilité (8), l'accès et un emplacement afin
 de permettre aux limousines de déposer et de prendre en charge des clients en des lieux particulièrement fréquentés, notamment à proximité de la gare de Cornavin ainsi que de
 Palexpo ou à proximité des rues marchandes du centre ville.(4)
 2 Les chauffeurs doivent transporter des passagers ou pouvoir justifier en tout temps d’une commande préalable pour accéder à l’emplacement.
@@ -200,7 +200,7 @@ incommodantes. Si le client n’exprime pas de lui-même et spontanément un cho
 les cas prévus à l’article 47, alinéa 4.
 5 Si un taxi en tête de station n’est pas équipé pour transporter des enfants en respect de la législation fédérale, il veille autant que possible à ce que les clients qui se sont adressés à
 lui puissent disposer d’un taxi muni de l’équipement nécessaire.
-6 Le département de l’intérieur et de la mobilité (7), après concertation avec le service et après consultation des milieux professionnels intéressés, détermine les lieux, le nombre et la
+6 Le département de l’intérieur et de la mobilité (8), après concertation avec le service et après consultation des milieux professionnels intéressés, détermine les lieux, le nombre et la
 grandeur des stations réservées sur la voie publique aux taxis de service public. Il est tenu compte du nombre maximal de permis de service public fixé par le service.(4)
 Art. 17 Commande au vol et maraudage
 1 Les chauffeurs de taxis de service public qui circulent à une vitesse adaptée à l’allure normale du trafic et qui se font héler par un client peuvent prendre celui-ci en charge.
@@ -323,7 +323,7 @@ dispensé de cette formalité mais doit pouvoir justifier de sa commande.
 laquelle appartient le chauffeur. En cas d'infraction, les articles 44 à 47 de la loi sont applicables.
 [Art. 26, 27] (2)
 Art. 28 Emplacement pour les taxis de service privé et limousines (2)
-1 Le département de l’intérieur et de la mobilité (7), en concertation avec le service et après consultation des milieux professionnels, peut mettre à disposition des taxis de service privé
+1 Le département de l’intérieur et de la mobilité (8), en concertation avec le service et après consultation des milieux professionnels, peut mettre à disposition des taxis de service privé
 et des limousines des places de stationnement qui leur sont réservées dans le site de l'aéroport. (4)
 2 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu’aucune confusion ne puisse être faite.
 3 L’accès aux places de stationnement peut être soumis à un moyen électronique de contrôle et au paiement d’un émolument.
@@ -738,14 +738,12 @@ c) deux membres par association ou organisation professionnelle représentative 
 10.
 2 La commission des examens comporte deux membres par association ou organisation reconnue.
 3 Les représentants des associations ou organisations professionnelles sont élus par chacune d’elles. Les représentants choisis par les milieux professionnels sont nommés par le
-Conseil d’Etat pour une durée de 4 ans. En procédant aux nominations, le Conseil d’Etat s’assure de la présence de personnalités compétentes, susceptibles de contribuer
-effectivement au bon fonctionnement des commissions. S’il refuse la nomination d’un membre proposé par une association ou organisation, celle-ci est invitée à présenter un autre
-représentant, sous peine de perdre son siège.
+Conseil d’Etat. S’il refuse la nomination d’un membre proposé par une association ou organisation, celle-ci est invitée à présenter un autre représentant, sous peine de perdre son
+siège. (7)
 4 Le même représentant d’une association ou organisation professionnelle peut être membre de plusieurs commissions.
 5 Les représentants d’une association ou organisation professionnelle sont révoqués lorsque l’association ou l’organisation à laquelle ils appartiennent est radiée du registre.
-6 Sauf remplacement ou en cas d’effectifs insuffisant, la nomination de représentants d’une association ou organisation nouvellement reconnue n’a lieu qu’au moment du
-renouvellement des nominations, tous les 4 ans.
-7 Le Conseil d’Etat fixe les conditions de rémunération des membres. (4)
+6 (7)
+7 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (7)
 Art. 74(4) Commission de discipline
 1 La commission de discipline au sens de l'article 48 de la loi siège à 4 membres, par rotation éventuelle entre ses membres. Elle est présidée par un représentant du service qui invite
 un membre de la police et un membre de l’office cantonal des automobiles et de la navigation (5) à participer aux séances.
@@ -783,9 +781,9 @@ b) transfert des actions ou parts sociales d’une personne morale :
 4° délivrance des autorisations de transfert après leur adoption par le service; (4)
 c) gestion du fonds constitué aux fins d’améliorer les conditions sociales de la profession de chauffeur de taxi :
 1° détermination du nombre de permis de service public,
-
 2° détermination de la valeur de la taxe de délivrance et du montant compensatoire des permis de service public,
 3° tenue des listes d’attente pour la délivrance et l’annulation des permis de service public,
+
 4° réception des taxes de délivrance et paiement des montants compensatoires d’annulation des permis de service public,
 5° gestion des montants à disposition du fonds,
 d) aéroport international de Genève :
@@ -934,8 +932,8 @@ peuvent demander à être inscrites sur la liste d’attente prévue à l’arti
 par la date de début d’activité dans la profession de chauffeur de taxi, sans interruption supérieure à trois mois.
 3 Dès la deuxième année qui suit l’entrée en vigueur de la loi, les nouvelles inscriptions sur la liste d’attente pour la délivrance de permis de service public sont faites uniquement selon
 l’article 20, alinéa 4.
-
 4 Les personnes inscrites sur la liste d'attente pour l'annulation des permis de stationnement, établie en application de la loi sur les services de taxis, du 26 mars 1999, conservent leur
+
 rang à l'entrée en vigueur de la loi. Le service met à jour la liste en questionnant les personnes inscrites quant à leur intention de faire annuler leur permis de service public. Les
 nouvelles inscriptions sont faites en vertu de l'article 22, alinéa 5, de la loi.(4)
 5 La renonciation au bénéfice du rang lors de la mise à jour des listes d’attente à l’entrée en vigueur de la loi n’est pas comptabilisée au sens de l’article 20, alinéas 9 et 10.
@@ -1022,5 +1020,7 @@ a. : 34
 11.11.2008 11.11.2008
 6. n.t. : 45/4
 07.10.2009 31.10.2009
-7. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 13/4, 14/1, 16/6, 28/1)
+7. n.t. : 73/3, 73/7; a. : 73/6
+10.03.2010 01.06.2010
+8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 13/4, 14/1, 16/6, 28/1)
 18.05.2010 18.05.2010
