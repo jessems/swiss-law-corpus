@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "543.111"
 title: "Ausführungsbestimmungen über den Zivilschutz"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/68523/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/68525/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13368"
 format: "pdf"
 ---
@@ -30,15 +30,15 @@ a. für die Genehmigung der Zuteilungsquoten nach Art. 6 Abs. 3 dieser
 Ausführungsbestimmungen;
 b. für die Koordinierung der Ausbildung mit den Kantonen der
 Zentralschweiz, unter Vorbehalt der Genehmigung interkantonaler
-Ausbildungsvereinbarungen durch den Regierungsrat (Art. 4 Abs. 2
-Bst. c ZSG);
+Ausbildungsvereinbarungen durch den Regierungsrat (Art. 4 Abs. 2 Bst. c
+ZSG);
 c. für den Entscheid über Gesuche um Vornahme von Instandstellungsarbeiten und vorbeugenden Massnahmen nach Art. 10 dieser Ausführungsbestimmungen;
 d. für den Entscheid über Begehren für Einsätze zu Gunsten der
 Gemeinschaft nach Art. 11 dieser Ausführungsbestimmungen;
 e. für den Entscheid über Gesuche um Leistung des Zivilschutzdienstes in
 der Zivilschutzverwaltung nach Art. 12 dieser Ausführungsbestimmungen;
-f. für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an
-Dritte nach Art. 21 dieser Ausführungsbestimmungen.
+f. für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an Dritte
+nach Art. 21 dieser Ausführungsbestimmungen.
 Art. 2
 
 Abteilung Militär und Bevölkerungsschutz
@@ -56,7 +56,7 @@ Einsätze zu Gunsten der Gemeinschaft (Art. 11 dieser Ausführungsbestimmungen);
 f. erlässt Verwarnungen nach Art. 68 Abs. 2 des Bundesgesetzes über den
 Bevölkerungsschutz und den Zivilschutz4.
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 Art. 3
 
@@ -72,7 +72,8 @@ Justizdepartement durch das Zivilschutzgesetz übertragenen Aufgaben
 2
 
 Die Dienststelle Zivilschutz:
-a. stellt ferner die Einsatzbereitschaft der kantonalen Zivilschutzorganisation (ZSO) für die Bewältigung von grossen Schadenereignissen,
+a. stellt ferner die Einsatzbereitschaft der kantonalen Zivilschutzorganisation
+(ZSO) für die Bewältigung von grossen Schadenereignissen,
 Katastrophen und Notlagen nach den Vorgaben des Bundes und des
 Kantons sicher;
 b. stellt die Einsatzbereitschaft und den Unterhalt der Schutzanlagen und
@@ -83,8 +84,8 @@ des Bundes und in Koordination mit der Arbeitsgemeinschaft
 Innerschweiz durch;
 d. besorgt die Kontrollführung für Anlagen und Material sowie für das
 Aufgebots- und Dispensationswesen;
-e. erstellt die Zuteilungsquoten unter Vorbehalt der Genehmigung durch
-das Sicherheits- und Justizdepartement;
+e. erstellt die Zuteilungsquoten unter Vorbehalt der Genehmigung durch das
+Sicherheits- und Justizdepartement;
 f. besorgt die Schutzraumbausteuerung und erteilt die erforderlichen
 Bewilligungen nach der Bevölkerungs- und Zivilschutzgesetzgebung für
 Zivilschutzräumlichkeiten im Baubewilligungsverfahren;
@@ -107,13 +108,15 @@ b. Ausbildungsstab,
 c. Task Force,
 d. Stabseinheit,
 e. Pioniereinheit,
-f. Einheit Engelberg,
-g. Personalreserve.
-2
+f. Kulturgüterschutz-Einsatzformation,5
+g. Einheit Engelberg,
+h. Personalreserve.
 
+2
 Die Funktionen und Grade werden nach der Verordnung über die
-Funktionen, die Grade und den Sold im Zivilschutz5 durch die Dienststelle
+Funktionen, die Grade und den Sold im Zivilschutz6 durch die Dienststelle
 Zivilschutz festgelegt.
+
 Art. 5
 
 Personelle Besetzung
@@ -123,7 +126,7 @@ a. stellt den notwendigen Personalbestand der ZSO sicher;
 b. teilt die Schutzdienstpflichtigen ein;
 c. ernennt die Kader bis und mit Stufe Oberleutnant (Zugführer).
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 Art. 6
 1
@@ -231,7 +234,7 @@ gesamte ZSO
 
 über 20 Tage
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 543.111
 
@@ -275,7 +278,7 @@ Art. 11
 Einsatz zu Gunsten der Gemeinschaft
 
 Begehren um Einsätze zu Gunsten der Gemeinschaft nach der Verordnung
-über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft6 sind an die
+über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft7 sind an die
 Abteilung Militär und Bevölkerungsschutz zu richten. Diese stellt eine
 Musterdisposition zur Verfügung und stellt dem Sicherheits- und
 Justizdepartement Antrag.
@@ -312,12 +315,12 @@ Nutzniesserin (Arbeitgeber/Arbeitgeberin usw.) mit zu unterzeichnen.
 2
 
 Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die
-aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und
-ihr das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem
-Umschlag zuzustellen. Die Unterlagen müssen spätestens am
-Einrückungstag im Besitz der aufbietenden Stelle sein.
+aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und ihr
+das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem Umschlag
+zuzustellen. Die Unterlagen müssen spätestens am Einrückungstag im
+Besitz der aufbietenden Stelle sein.
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 Art. 15
 
@@ -343,19 +346,15 @@ Schutzdienstleistung.
 
 III. Schutzmassnahmen
 A. Allgemeines
-Art. 18
+Art. 188
 
-Kulturgüterschutz
-
-Die Dienststelle Zivilschutz erstellt in Zusammenarbeit mit der kantonalen
-Denkmalpflege und dem Eigentümer bzw. der Eigentümerin die Liste
-schützenswerter Objekte und die entsprechenden Inventare.
 Art. 19
 
 Baulicher Zivilschutz
 a. Begriffe
 
 1
+
 Der bauliche Zivilschutz umfasst die Erstellung, die Erneuerung, den
 Unterhalt und die Nutzung von:
 a. Schutzanlagen (Kommandoposten, Bereitstellungsanlagen, geschütztes
@@ -382,22 +381,26 @@ Art. 21
 Erstellung
 
 1
-Der Regierungsrat bestimmt nach Absprache mit den Einwohnergemeinden den Standort von Schutzanlagen (Art. 4 Abs. 2 Bst. b ZSG).
+
+Der Regierungsrat bestimmt nach Absprache mit den Einwohnergemeinden
+den Standort von Schutzanlagen (Art. 4 Abs. 2 Bst. b ZSG).
 2
+
 Die Dienststelle Zivilschutz bestimmt das Verfahren. Sie holt die
 Baubewilligung ein und kontrolliert den Bauablauf. Das Sicherheits- und
-
-Ausführungsbestimmungen über den Zivilschutz
-
-543.111
-
 Justizdepartement als ausführendes Organ des Bundes kann den Bau von
 Schutzanlagen an Dritte vergeben.
+
+AB über den Zivilschutz
+
 Art. 22
+
+543.111
 
 Erneuerung, Unterhalt, Kontrolle
 
 1
+
 Die Dienststelle Zivilschutz sorgt im Auftrag des Bundes für die Erneuerung
 der Schutzanlagen und kontrolliert diese. Sie bestimmt das Verfahren.
 2
@@ -409,26 +412,26 @@ Art. 23
 Nutzung durch Dritte und Partnerorganisationen
 
 1
+
 Begehren um zivilschutzfremde Nutzung von Schutzanlagen sind an die
 Dienststelle Zivilschutz zu richten.
 2
+
 Die Dienststelle Zivilschutz bewilligt die Begehren, wenn keine Gründe
 entgegenstehen und die Dritten für die Kosten aufkommen (Art. 13 Abs. 2
 ZSG). Die Einzelheiten werden in einer Vereinbarung geregelt.
 3
-
 Die Belegung durch Partnerorganisationen wird durch die Abteilung Militär
 und Bevölkerungsschutz geregelt.
+
 Art. 24
 
 Finanzierung
 
 1
-
 Die Dienststelle Zivilschutz beantragt den jährlichen Pauschalbeitrag des
 Bundes an die Unterhaltskosten der Schutzanlagen.
 2
-
 Nicht gedeckte Unterhaltskosten sind, sofern keine besondere Regelung in
 einer Nutzungsvereinbarung vorliegt, durch den Kanton zu finanzieren. Er
 kann dafür Ersatzbeiträge verwenden.
@@ -445,18 +448,18 @@ Erstellung öffentlicher und privater Schutzräume
 
 Der Bedarf öffentlicher und privater Schutzräume richtet sich nach der
 Bundesgesetzgebung.
-
 2
+
 Die Dienststelle Zivilschutz kann in Absprache mit der Bauherrschaft
 anordnen, dass Schutzräume für einzelne Gebäude zu gemeinsamen
 Schutzräumen zusammengelegt werden.
 3
-
 Die Einwohnergemeinden beantragen den Standort öffentlicher
 Schutzräume. Der Regierungsrat legt den Standort fest (Art. 4 Abs. 2 Bst. b
 ZSG). Die Dienststelle Zivilschutz regelt in Absprache mit den Gemeinden
 das Baubewilligungsverfahren und kontrolliert den Bauablauf.
 4
+
 Für private schutzraumpflichtige Neu- und Anbauten sowie für solche
 Bauvorhaben, bei denen freiwillig Schutzräume erstellt werden, sind vor
 Baubeginn Pläne und Mehrkostenberechnung der kantonalen Dienststelle
@@ -465,12 +468,11 @@ erwähnten Unterlagen eine Kostenzusammenstellung des Bauvorhabens
 getrennt nach Arbeitsgattungen vorzulegen, auch wenn unter normalen
 Bedingungen kein Schutzraum erstellt werden kann.
 5
-
 Die Gemeinden dürfen die Baubewilligung für Bauvorhaben gemäss
 Absatz 3 erst erteilen, wenn Pläne und Mehrkostenvoranschlag genehmigt
 sind.
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 Art. 26
 
@@ -545,7 +547,7 @@ Die von den Hauseigentümern und Hauseigentümerinnen erhobenen
 Sicherheitsleistungen werden von der Dienststelle Zivilschutz eingezogen,
 verwaltet und zur Verwendung freigegeben.
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
 543.111
 
@@ -555,14 +557,14 @@ Art. 33
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (übergangsrechtliche Sofortmassnahmen) vom
-2. Dezember 20037 werden aufgehoben.
+2. Dezember 20039 werden aufgehoben.
 Art. 34
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
 
-Anhang8
+Anhang10
 Ersatzbeiträge nach Art. 31 Abs. 1
 Anzahl
 Preis pro
@@ -596,10 +598,9 @@ platz
 25
 
 1
+
 2
 3
-
-4
 
 910.–
 910.–
@@ -742,23 +743,30 @@ in Fr.
 18 130.–
 
 ABl 2004, 1531; geändert durch Nachtrag vom 14. Oktober 2008, in Kraft seit
-1. November 2008 (ABl 2008, 1688)
+1. November 2008 (ABl 2008, 1688), die Ausführungsbestimmungen über den
+Kulturgüterschutz vom 10. Mai 2010, in Kraft seit 1. Juni 2010 (ABl 2010, 979)
 GDB 543.1
 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
 Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
 im ganzen Erlass vorgenommen
-SR 520.1
 
-Ausführungsbestimmungen über den Zivilschutz
+AB über den Zivilschutz
 
+4
 5
 6
 7
 8
-
-SR 520.112
-SR 520.14
-ABl 2003, 1451
-Fassung gemäss Nachtrag vom 14. Oktober 2008
+9
+10
 
 543.111
+
+SR 520.1
+Eingefügt durch AB über den Kulturgüterschutz (Art. 14 Abs. 1), Absatzbezeichnungen
+Bst. g und h angepasst
+SR 520.112
+SR 520.14
+Aufgehoben durch AB über den Kulturgüterschutz (Art. 14 Abs. 1)
+ABl 2003, 1451
+Fassung gemäss Nachtrag vom 14. Oktober 2008
