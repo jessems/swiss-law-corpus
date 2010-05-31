@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.060"
 title: "Verordnung über die Jagdpatentgebühren"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/51259/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/51261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9720"
 format: "pdf"
 ---
@@ -23,25 +23,25 @@ Wohnsitz im
 a) Für Schweizer Bürger und für niedergelassene Ausländer ohne Wohn- Kanton
 sitz im Kanton, welche jedoch früher während mindestens zehn Jahren ihren Wohnsitz im Kanton Graubünden hatten:
 Hochjagd
-Fr. 1 314.–
+Fr. 1 327.–
 Niederjagd
-Fr. 505.–
+Fr. 510.–
 b) Für andere Schweizer Bürger und für niedergelassene Ausländer ohne
 Wohnsitz im Kanton:
 Hochjagd
-Fr. 2 527.–
+Fr. 2 552.–
 Niederjagd
-Fr. 1 011.–
+Fr. 1 021.–
 c) Für Ausländer mit Aufenthalt im Kanton:
 Hochjagd
-Fr. 5 438.–
+Fr. 5 492.–
 Niederjagd
-Fr. 2 177.–
+Fr. 2 199.–
 d) Für andere Ausländer:
 Hochjagd
-Fr. 13 140.–
+Fr. 13 271.–
 Niederjagd
-Fr. 6 799.–
+Fr. 6 867.–
 Art. 2
 Für die Ausübung der Pass- und Fallenjagd hat der Jäger eine Patentge- Patentgebühr für
 Ausübung der
@@ -59,9 +59,9 @@ Jagdausübung verhindert ist.
 Über entsprechende Gesuche befindet das Amt für Jagd und Fischerei.
 
 1) BR 740.000
-2) Fassung gemäss RB vom 29. April 2008; am 1. Juni 2008 in Kraft getreten.
+2) Fassung gemäss RB vom 4. Mai 2010; am 1. Juni 2010 in Kraft getreten.
 
-1.07.2008
+1.07.2010
 
 1
 
@@ -86,4 +86,4 @@ Die Gebühr für die Kontrolle einer Jagdwaffe beträgt 20 Franken.
 Art. 5
 Diese Verordnung tritt am 1. Juni 2007 in Kraft.
 
-1.07.2008
+1.07.2010
