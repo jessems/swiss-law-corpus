@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100101-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er janvier 2010)
+du 21 mai 2008 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -855,7 +855,7 @@ international public.
 
 5
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 11
@@ -930,12 +930,12 @@ l’émolument de base dû pour une telle utilisation, que les géodonnées de b
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 RS 172.041.1
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 Ordonnance sur la géoinformation
@@ -1020,11 +1020,11 @@ utilise les données comme matériel d’enseignement: 0,5;
 e.
 
 utilise les données pour les transmettre à des abonnés: 0,3.
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 13
@@ -1105,11 +1105,11 @@ nombre d’utilisations d’un géoservice.
 
 14
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 Ordonnance sur la géoinformation
@@ -1201,11 +1201,11 @@ Confédération, à l’exception des frais de préparation et de distribution:
 17
 18
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 15
@@ -1369,7 +1369,7 @@ de référence planimétriques de CH1903/MN03 à CH1903+/MN95:
 
 RS 510.622.4
 Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
-droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RS 510.622.4).
+droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
 
 17
 
@@ -1408,7 +1408,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2008.
 
 18
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 510.620
@@ -1567,9 +1567,10 @@ d’accès
 
 Catalogue des géodonnées de base relevant du droit fédéral
 
-Mise à jour selon le ch. II de l'O du 6 mai 2009 (RO 2009 1835) et le ch. 2 de l'annexe à
-l'O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière,
-en vigueur depuis le 1er oct. 2009 (RS 510.622.4).
+Mise à jour selon le ch. II de l’O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l’annexe à
+l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
+(RO 2009 4723) et le ch. I de l’O du 14 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1649).
 
 19
 
@@ -2845,12 +2846,7 @@ RS 734.0
 art. 16, al. 5
 RS 700.1
 art. 14 ss.
-RS 741.51
-art. 128
-RS 742.101
-art. 18n
-RS 742.101
-art. 18q
+RS 741.57
 
 Identificateur
 
@@ -2991,6 +2987,9 @@ X
 
 95
 
+RS 742.101
+art. 18n
+
 OFT
 
 X
@@ -3000,6 +2999,9 @@ A
 X
 
 96
+
+RS 742.101
+art. 18q
 
 OFT
 
@@ -3030,7 +3032,7 @@ gares
 Téléphériques
 
 RS 742.121
-art. 5
+art. 524
 RS 743.011
 art. 10
 RS 747.201
@@ -3118,9 +3120,8 @@ Cadastre des antennes des
 réseaux publics de
 téléphonie mobile et des
 stations de radio
-Cadastre des risques
-(données collectées par
-l’office)
+
+24
 
 Cadastre RDPPF
 
@@ -3209,16 +3210,6 @@ A
 
 111
 
-RS 814.01 art. 10
-RS 814.012
-art. 17
-
-OFEV
-
-C
-
-112
-
 OFAC
 
 X
@@ -3229,16 +3220,27 @@ X
 
 108
 
+[RO 1999 689. RO 2009 5981 art. 26 let. c]. Voir actuellement l’art. 4 de l’O du 4 nov.
+2009 sur les concessions et le financement de l’infrastructure ferroviaire (RS 742.120).
+
 27
 
 510.620
 
 Organisation et administration
 
+OFEV
+
+C
+
+112
+
 Cantons
 [OFEV]
 
 C
+
+113
 
 Cantons
 [OFEV]
@@ -3258,6 +3260,8 @@ X
 
 115
 
+Cadastre des risques
+(relevés des cantons)
 Installations d’élimination
 des déchets
 Inventaire des décharges
@@ -3285,15 +3289,24 @@ Résultats du réseau de
 référence pour
 l’observation des atteintes
 portées aux sols (NABO)
-Résultats de la surveillance
-par les cantons des
-atteintes portées aux sols
-(FABO)
 
 28
 
+RS 814.01 art. 44
+RS 814.318.142.1
+art. 39
+RS 814.01 art. 44
+RS 814.318.142.1
+art. 27
+RS 814.01 art. 44
+RS 814.01 art. 44
+RS 814.12 art. 3
+
 Identificateur
 
+RS 814.01 art. 10
+RS 814.012
+art. 17
 RS 814.01 art. 10
 RS 814.012
 art. 16
@@ -3324,7 +3337,8 @@ RS 814.01 art. 44
 Service de téléchargement
 
 Cadastre des risques
-(relevés des cantons)
+(données collectées par
+l’office)
 
 Niveau d’autorisation
 d’accès
@@ -3345,8 +3359,6 @@ Géodonnées
 de référence
 
 Désignation
-
-113
 
 Cantons
 [OFEV]
@@ -3396,6 +3408,8 @@ OFEV
 
 A
 
+120
+
 OFEV
 
 A
@@ -3419,52 +3433,20 @@ A
 
 123
 
-RS 814.01 art. 44
-RS 814.12 art. 3
-
 OFEV
 
 A
 
 124
 
-RS 814.01 art. 44
-RS 814.12.
-art. 4.
+510.620
+
+Ordonnance sur la géoinformation
 
 Cantons
 [OFEV]
 
 A
-
-125
-
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 39
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 27
-RS 814.01 art. 44
-
-120
-
-510.620
-
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-Service de téléchargement
-
-Identificateur
-
-Cadastres de bruit des
-installations ferroviaires
 
 RS 814.01 art. 44
 RS 814.41
@@ -3565,8 +3547,6 @@ Conditions hydrologiques
 Approvisionnement en eau
 potable (relevés d’intérêt
 national)
-Approvisionnement en eau
-potable (autres relevés)
 
 RS 814.20 art. 58
 RS 814.20 art. 57
@@ -3576,7 +3556,32 @@ RS 814.20 art. 58
 RS 721.100
 art. 14
 RS 814.20 art. 57
-RS 814.20 art. 58
+
+Identificateur
+
+RS 814.01 art. 44
+RS 814.12.
+art. 4.
+
+Service de téléchargement
+
+Résultats de la surveillance
+par les cantons des
+atteintes portées aux sols
+(FABO)
+Cadastres de bruit des
+installations ferroviaires
+
+Niveau d’autorisation
+d’accès
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
 Cadastre RDPPF
 
@@ -3587,10 +3592,7 @@ de référence
 
 Désignation
 
-Niveau d’autorisation
-d’accès
-
-Ordonnance sur la géoinformation
+125
 
 Cantons
 [OFEV]
@@ -3637,11 +3639,6 @@ OFEV
 
 A
 
-Cantons
-[OFEV]
-
-B
-
 A
 
 134
@@ -3654,38 +3651,19 @@ X
 X
 
 137
-138
 
 29
 
 510.620
 
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-Service de téléchargement
-
-Identificateur
-
-Inventaire des nappes
-souterraines et des installations servant à l’approvisionnement en eau
-Inventaire des prélèvements d’eau existants
-
 RS 814.20 art. 58
 
 Cantons
 [OFEV]
+Cantons
+[OFEV]
 
-A
-
-X
-
-139
+RS 814.20 art. 58
 
 RS 814.20 art. 82
 RS 814.201
@@ -3742,6 +3720,11 @@ RS 910.12 art. 13
 indications géographiques
 (IGP)
 
+30
+
+B
+A
+
 Cantons
 [OFEV]
 
@@ -3767,28 +3750,49 @@ Cantons
 
 A
 
-30
-
 Cantons
 [OFEV]
-
-Cadastre RDPPF
-
-Base légale
-
-Géodonnées
-de référence
-
-Désignation
-
-Niveau d’autorisation
-d’accès
-
-Organisation et administration
 
 X
 
 A
+
+Identificateur
+
+Approvisionnement en eau
+potable (autres relevés)
+Inventaire des nappes
+souterraines et des installations servant à l’approvisionnement en eau
+Inventaire des prélèvements d’eau existants
+
+Service de téléchargement
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
+
+Niveau d’autorisation
+d’accès
+
+Base légale
+
+Cadastre RDPPF
+
+Désignation
+
+Géodonnées
+de référence
+
+Organisation et administration
+
+138
+X
+
+139
 
 140
 
@@ -4223,150 +4227,16 @@ Annexe 2
 
 Modifications du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
+…25
 
-1. Ordonnance du 7 mars 2003 sur l’organisation du Département
-fédéral de la défense, de la protection de la population et des sports24
-Art. 13, let. c
-…
-
-2. Ordonnance du 16 janvier 1991 sur la protection de la nature et
-du paysage25
-Art. 27b
-…
-
-3. Ordonnance du 26 novembre 1986 sur les chemins pour piétons et
-les chemins de randonnée pédestre26
-Art. 10, al. 3
-…
-
-4. Ordonnance du 2 novembre 1994 sur l’aménagement des
-cours d’eau27
-Art. 20a
-…
-Art. 27, al. 3
-…
-24
 25
-26
-27
 
-RS 172.214.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 451.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 704.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 721.100.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2008 2809.
 
 33
 
 510.620
 
-Organisation et administration
-
-5. Ordonnance du 27 février 1991 sur la protection contre
-les accidents majeurs28
-Art. 23, al. 3
-…
-
-6. Ordonnance du 1er juillet 1998 sur les atteintes portées aux sols29
-Art. 13, al. 3
-…
-
-7. Ordonnance du 28 octobre 1998 sur la protection des eaux30
-Art. 49a
-…
-
-8. Ordonnance du 16 décembre 1985 sur la protection de l’air31
-Art. 39a
-…
-
-9. Ordonnance du 15 décembre 1986 sur la protection
-contre le bruit32
-Art. 45, titre
-…
-Art. 46
-…
-
-28
-29
-30
-31
-32
-
 34
 
-RS 814.012. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 814.12. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 814.201. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 814.318.142.1. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-RS 814.41. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Ordonnance sur la géoinformation
-
-510.620
-
-10. Ordonnance du 10 décembre 1990 sur le traitement des déchets33
-Art. 46, titre
-…
-Art. 46a
-…
-
-11. Ordonnance du 26 août 1998 sur l’assainissement des sites pollués34
-Art. 25a
-…
-
-12. Ordonnance du 23 décembre 1999 sur la protection contre
-le rayonnement non ionisant35
-Art. 19a
-…
-
-13. Ordonnance du 30 novembre 1992 sur les forêts36
-Art. 15, al. 4
-…
-Art. 16, al. 3
-…
-Titre précédant l’art. 32
-…
-
-33
-34
-35
-36
-
-RS 814.600. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 814.680. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 814.710. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 921.01. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-35
-
-510.620
-
 Organisation et administration
-
-Titre précédant l’art. 37a
-...
-Art. 37a
-…
-Art. 66a
-…
-
-14. Ordonnance du 29 février 1988 sur la chasse37
-Art. 18, al. 3
-…
-
-15. Ordonnance du 24 novembre 1993 relative à la loi fédérale
-sur la pêche38
-Art. 17a, al. 6
-…
-
-37
-38
-
-36
-
-RS 922.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 923.01. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
