@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100501-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2010)
+vom 4. April 2007 (Stand am 1. Juni 2010)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -735,8 +735,9 @@ EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
 28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25. Nov. 2009
 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
-vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497) und vom
-28. April 2010, in Kraft seit 1. Mai 2010 (AS 2010 2053).
+vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
+28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211) und der V des EFD
+vom 26. Mai 2010, in Kraft seit 1. Juni 2010 (AS 2010 2307).
 SR 632.10 Anhang
 
 631.012
@@ -792,10 +793,11 @@ als Verarbeitungseier
 für die Nahrungsmittelindustrie
 Verarbeitungseier für
 die Nahrungsmittelindustrie, zur Gewinnung
-von Flüssigeigelb und
+von Flüssigeigelb für
+die industrielle Herstellung von Produkten der
+Tarifnummer 2103.9000
+zur industriellen
 Herstellung von
-Produkten der Tarifnummer 2103.9000
-zur Herstellung von
 Produkten der
 Tarifnummer 2103.9000
 
@@ -898,56 +900,6 @@ Konfitüre
 zur Herstellung von
 Spirituosen
 
-0601.
-0804.
-0805.
-0809.
-0809
-
-0811.
-
-0811.
-
-1001.
-
-12
-
-91 10
-99 19
-
-10 10
-20 20
-10 00
-20 10
-20 11
-40 12
-40 13
-40 92
-40 93
-10 00
-20 90
-90 10
-90 29
-
-90 90
-
-10 38
-
-Tulpenzwiebeln, ruhend
-Feigen, getrocknet
-Bitterorangen, nicht gewickelt, in loser
-Schüttung
-Kirschen
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-—.10
-
-––.10
-2.—
-3.—
 —.10
 
 Pflaumen (einschliesslich Zwetschgen)
@@ -994,6 +946,56 @@ Würzmitteln, Eiweisshydrolysaten, Suppen,
 Saucen oder Vitaminpräparaten
 
 3.—
+
+0601.
+0804.
+0805.
+0809.
+0809
+
+0811.
+
+0811.
+
+1001.
+
+12
+
+91 10
+99 19
+
+10 10
+20 20
+10 00
+20 10
+20 11
+40 12
+40 13
+40 92
+40 93
+10 00
+20 90
+90 10
+90 29
+
+90 90
+
+10 38
+
+Tulpenzwiebeln, ruhend
+Feigen, getrocknet
+Bitterorangen, nicht gewickelt, in loser
+Schüttung
+Kirschen
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+––.10
+2.—
+3.—
+—.10
 
 631.012
 
@@ -1050,7 +1052,7 @@ Futtermittelenzymen
 
 10 60
 
-90 32
+90 38
 90 38
 90 38
 
@@ -1173,20 +1175,41 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 
+––.60
+
+zur Herstellung von
+Teigwaren
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur Alkoholgewinnung
+oder zu technischen
+Zwecken
+
+9.50
+
 1008.
 1008.
 1008.
-1008.
-1008.
-1102.
-1102.
-1102.
 
 10 29
 10 29
 20 29
 30 20
+
+1008.
+
 90 28
+
+1008.
+1102.
+1102.
+1102.
+
 90 59
 20 10
 90 51
@@ -1240,18 +1263,6 @@ Buchweizen
 – – – von Roggen, Mengkorn oder
 Triticale
 
-zur Herstellung von
-Teigwaren
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Alkoholgewinnung
-oder zu technischen
-Zwecken
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1262,17 +1273,15 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-––.60
 2.50
 frei
 4.––
-7.50
+10.50
 7.––
 20.—
 20.—
 20.—
 
-9.50
 4.50
 40.—
 4.50
@@ -1294,6 +1303,8 @@ Verwendung
 19 29
 
 – – – von Hafer
+
+10.—
 
 19 29
 
@@ -1336,6 +1347,18 @@ Zwecken
 – Agglomerate in Form von Pellets
 – – von Weizen
 
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+40.—
+
 20 29
 20 99
 
@@ -1346,6 +1369,8 @@ Triticale
 20 99
 
 – – von anderem Getreide
+
+1104.
 
 12 90
 
@@ -1370,52 +1395,36 @@ Flocken oder gemahlen
 
 – – – Flocken von anderem Getreide
 
-1104.
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
 10.—
-10.—
 4.50
 4.50
 10.—
-10.—
-
-zu technischen
-Zwecken
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
-40.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-10.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-
 10.—
 
 40.—
 10.—
 10.—
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+10.—
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+
+10.—
 10.—
 10.—
 
@@ -1437,8 +1446,6 @@ Tarifnummer
 29 18
 29 22
 29 22
-.
-
 29 32
 29 32
 29 99
@@ -1518,7 +1525,7 @@ Fr. je 100 kg
 brutto
 
 10.—
-12.60
+13.20
 —.60
 
 10.—
@@ -1529,7 +1536,7 @@ brutto
 40.—
 1.—
 10.—
-13.20
+15.60
 10.—
 10.—
 10.—
@@ -1712,20 +1719,18 @@ Verwendung
 Sojabohnen
 
 zur Ölgewinnung und
-Herstellung von
-Produkten der
+industriellen Herstellung von Produkten der
 Tarifnummer 2103.9000
 zur Ölgewinnung und
-Herstellung von Produkten der Tarifnummer
-2103.9000
+industriellen Herstellung von Produkten der
+Tarifnummer 2103.9000
 
 —.10
 
 Sonnenblumensamen
 
 zur Ölgewinnung und
-Herstellung von
-Produkten der
+industriellen Herstellung von Produkten der
 Tarifnummer 2103.9000
 
 —.10
@@ -1749,9 +1754,7 @@ Speisefetten
 
 3.—
 
-1205
-
-.
+1205.
 
 1206.
 
@@ -1813,7 +1816,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-––.10
+—.10
 
 3.—
 
@@ -2008,7 +2011,8 @@ kleinere Behältnisse oder in bestimmte
 Formen für den Einzelverkauf genügt
 nicht.
 Pflanzliche Fette und Öle
-zur Herstellung von
+zur industriellen
+Herstellung von
 Produkten der
 Tarifnummer 2103.9000
 Erdnussöl und seine Fraktionen, auch
@@ -2019,20 +2023,13 @@ modifiziert
 
 146.15
 
-90 98
-
 Erdnussöl und seine Fraktionen,
 auch raffiniert, aber nicht chemisch
 modifiziert
 
 140.20
 
-90 18
-
-Fraktionen von Erdnussöl, auch
-raffiniert, nicht chemisch modifiziert,
-mit einem Schmelzpunkt, der über
-demjenigen des Erdnussöls liegt
+90 19
 
 1507
 /
@@ -2047,15 +2044,21 @@ demjenigen des Erdnussöls liegt
 
 20
 
-90 19
-
 10 90
 90 18
 90 19
 90 98
 90 99
+90 98
+
+90 18
 
 90 19
+
+Fraktionen von Erdnussöl, auch
+raffiniert, nicht chemisch modifiziert,
+mit einem Schmelzpunkt, der über
+demjenigen des Erdnussöls liegt
 
 Fraktionen von Erdnussöl, auch
 raffiniert, nicht chemisch modifiziert,
@@ -2097,6 +2100,7 @@ Fr. je 100 kg
 brutto
 
 1.—
+
 1.—
 
 139.75
@@ -2153,42 +2157,6 @@ Speiseölen und -fetten
 
 146.15
 
-zu technischen
-Zwecken
-
-1.—
-
-Andere ausschliesslich aus Oliven
-gewonnene Öle und ihre Fraktionen,
-auch raffiniert, aber nicht chemisch
-modifiziert, und Mischungen dieser
-Öle oder Fraktionen mit Ölen oder
-Fraktionen der Nr. 1509
-Palmöl und seine Fraktionen, auch
-raffiniert, aber nicht chemisch
-modifiziert
-
-zu technischen
-Zwecken
-
-1.—
-
-zu technischen
-Zwecken
-
-1.—
-
-Palmöl, rohes
-
-zur Herstellung von
-Produkten der Tarifnummer 2104.1000
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-
-––.10
-
 1508.
 
 1509.
@@ -2222,14 +2190,49 @@ und -fetten
 10 90
 90 18
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zu technischen
+Zwecken
+
+1.—
+
+Andere ausschliesslich aus Oliven
+gewonnene Öle und ihre Fraktionen,
+auch raffiniert, aber nicht chemisch
+modifiziert, und Mischungen dieser
+Öle oder Fraktionen mit Ölen oder
+Fraktionen der Nr. 1509
+Palmöl und seine Fraktionen, auch
+raffiniert, aber nicht chemisch
+modifiziert
+
+zu technischen
+Zwecken
+
+1.—
+
+zu technischen
+Zwecken
+
+1.—
+
+Palmöl, rohes
+
+zur Herstellung von
+Produkten der Tarifnummer 2104.1000
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+
+––.10
+
 Fraktionen von Palmöl, auch raffiniert,
 nicht chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
 des Palmöls liegt
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 139.75
 
@@ -2270,6 +2273,7 @@ des Palmöls liegt
 
 Verwendung
 
+(Die Nachraffination
 umfasst eine oder
 mehrere der folgenden
 Stufen der Raffination:
@@ -2322,7 +2326,6 @@ der Tarifnummer
 2104.1000
 (Die Nachraffination
 umfasst eine oder
-mehrere der folgende
 
 Zollansatz
 Fr. je 100 kg
@@ -2401,6 +2404,7 @@ des Sonnenblumen- oder Safloröls liegt
 
 Verwendung
 
+mehrere der folgende
 Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
@@ -2442,7 +2446,6 @@ anschliessenden Herstellung von Speiseölen
 und -fetten
 (Die Nachraffination
 umfasst eine oder
-mehrere der folgenden
 
 Zollansatz
 Fr. je 100 kg
@@ -2533,6 +2536,7 @@ modifiziert
 
 Verwendung
 
+mehrere der folgenden
 Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
@@ -3215,9 +3219,6 @@ Weiterverarbeitung
 zur Herstellung von
 Produkten der
 Tarifnummer 2007
-
-––.10
-
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 zur Weiterverarbeitung
 zu Extrakten, Pulver
@@ -3225,17 +3226,57 @@ und Flocken für die
 Lebensmittelindustrie
 zur Weiterverarbeitung
 
-1.—
+––.10
+
+10.—
+
+Sojaproteinkonzentrat
+
+zur industriellen
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zu Futterzwecken
+
+Sojaproteinkonzentrat
+
+zu Futterzwecken
+
+––.10
+
+Eiweisshydrolysate und Hefeautolysate
+
+zur Weiterverarbeitung
+(Herstellung von
+Suppenwürzen usw.)
+zur Herstellung
+von Kaugummi
+
+20.—
+
+zur Weiterverarbeitung,
+andere als Herstellung
+von alkoholhaltigen
+Getränken
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung eingehend, für Pflichtlager
+zur Denaturierung durch
+alcosuisse, Profitcenter
+der Eidg.
+Alkoholverwaltung
+
+4.—
 
 2009.
 2009.
-
 2102.
 
 2102.
 
 2103.
 2103.
+
 2106.
 2106.
 2106.
@@ -3253,13 +3294,13 @@ zur Weiterverarbeitung
 
 80 81
 80 89
-
 10 99
 
 10 99
 
 10 00
 90 00
+
 10 11
 10 19
 90 30
@@ -3281,40 +3322,6 @@ Trockenstoffgehalt bis 20 %
 Sojasauce
 Gewürzsaucen
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-––.10
-
-1.—
-
-10.—
-10.—
-
-Sojaproteinkonzentrat
-
-zur Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zu Futterzwecken
-
-Sojaproteinkonzentrat
-
-zu Futterzwecken
-
-––.10
-
-Eiweisshydrolysate und Hefeautolysate
-
-zur Weiterverarbeitung
-(Herstellung von
-Suppenwürzen usw.)
-zur Herstellung
-von Kaugummi
-
-20.—
-
 Nahrungsmittelzubereitungen
 
 Verarbeitungsweine, weisse oder rote
@@ -3331,23 +3338,21 @@ Ethylalkohol, nicht denaturiert, mit
 einem Alkoholgehalt von 80 % Vol
 oder mehr
 
-zur Weiterverarbeitung,
-andere als Herstellung
-von alkoholhaltigen
-Getränken
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung eingehend, für Pflichtlager
-zur Denaturierung durch
-alcosuisse, Profitcenter
-der Eidg.
-Alkoholverwaltung
+Zollansatz
+Fr. je 100 kg
+brutto
+
+––.10
+
+1.—
+
+1.—
+
+10.—
 
 ––.10
 
 ––.10
-
-4.—
 
 18.—
 
@@ -3361,100 +3366,90 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 2208.
 
 Ethylalkohol, nicht denaturiert, mit
 einem Alkoholgehalt von weniger
 als 80 % Vol
 
+Verwendung
+
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
+2302.
+Weizenkleie
 zu diätetischen
+30 10
 Zwecken für die
 menschliche Ernährung
+2302.
+Weizenmalzkleie, aromatisiert
 zur Verwendung als
+30 10
 Brotbackhilfsmittel
 zur Verwendung als
+2309.
+Tierfutterzubereitungen ohne
 technischem Hilfsstoff
+90 81 Futterwert
 für Tierfutter für Tiere
+90 82 Bemerkung:
 der Rindvieh-, Schaf-,
+90 89
+In der Einfuhrzollanmeldung ist der
 Ziegen-, Schweine- und
-Pferdegattung
-sowie für Kaninchen
+Produktename gemäss Bewilligung der Pferdegattung
+Forschungsanstalt Agroscope Liebesowie für Kaninchen
+feld-Posieux ALP anzugeben.
 und Hausgeflügel
+2903.
+Chloroform (Trichlormethan),
 zur Verwendung als
+13 00 technisches
 Lösungsmittel, zur
 Raffination und
 Synthese
+3823.
+Stearinsäure
 zur Herstellung von
+11 90
 Textilhilfsmitteln und
 zum Beschichten von
 Durchschreibepapier
-zur Weiterverarbeitung
-
-2302.
-2302.
-2309.
-
-2903.
-
-3823.
-
 3824.
-
-90 10
-
-30 10
-30 10
-90 81
-90 82
-90 89
-
-13 00
-
-11 90
-
-Weizenkleie
-Weizenmalzkleie, aromatisiert
-Tierfutterzubereitungen ohne
-Futterwert
-Bemerkung:
-In der Einfuhrzollanmeldung ist der
-Produktename gemäss Bewilligung der
-Forschungsanstalt Agroscope Liebefeld-Posieux ALP anzugeben.
-Chloroform (Trichlormethan),
-technisches
-Stearinsäure
-
-Zubereitungen auf der Basis von Kaolin
-(Slurry)
+Zubereitungen auf der Basis von Kaolin zur Weiterverarbeitung
+90 98 (Slurry)
 3906.
-Acrylnitril-Methacrylat-Pfropfcopoly90 90 mer auf Butadien/Acrylnitril-Elastomer
+Acrylnitril-Methacrylat-Pfropfcopolyzur Herstellung von
+90 90 mer auf Butadien/Acrylnitril-Elastomer Verpackungsfolien
+zur Herstellung von
 3920.
 Fasermasse aus Polyethylenfibrillen,
+Faserzement
 10 00 in Form von rechteckigen, mit Wasser
 getränkten Platten
 3920.
 Andere Platten, Blätter und Folien aus
-10 00/ kompakten Kunststoffen, andere als aus
+zur Herstellung von
+10 00/ kompakten Kunststoffen, andere als aus fotografischen Filmen,
 73 00 Vulkanfiber, weder verstärkt,
-79 90/ geschichtet noch auf ähnliche Weise
+auch lediglich Auftra79 90/ geschichtet noch auf ähnliche Weise
+gen einer Haftschicht
 99 00 mit anderen Stoffen vereinigt, ohne
-Unterlage
-
+für die lichtempfindliUnterlage
+che Emulsion; Herstellung von antistatisierten
+oder beschichteten
+Folien zum Bedrucken
+oder Beschriften
 4104.
-4105.
-
-90 98
-
-11 00
-19 00
-
 Nasse an- oder vorgegerbte Leder, mit
-mehr als 50 Gewichtsprozent Wasser
+zum Gerben
+11 00 mehr als 50 Gewichtsprozent Wasser
+19 00
+4105.
+10 00
+90 10
 
 Zollansatz
 Fr. je 100 kg
@@ -3471,30 +3466,11 @@ frei
 1.—
 
 —.03
-
-zur Herstellung von
-Verpackungsfolien
-zur Herstellung von
-Faserzement
-
 ––.10
-
-zur Herstellung von
-fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten
-Folien zum Bedrucken
-oder Beschriften
-zum Gerben
-
+3.80
 10.—
 
-3.80
-
 —.30
-
-10 00
 
 31
 
@@ -3549,6 +3525,21 @@ Windeln und dgl.
 
 —.10
 
+zur Herstellung von
+Karton zu Verpackungszwecken oder Displays
+
+––.10
+
+zur Herstellung von
+Karton zu Verpackungszwecken oder Displays
+zur Herstellung von
+Karton zu Verpackungszwecken oder
+Displays
+zur Herstellung von
+Karton zu Verpackungszwecken oder Displays
+
+––.10
+
 21 00
 31 00
 40 00
@@ -3593,20 +3584,6 @@ Mullen von 393 kPa
 
 —.10
 
-zur Herstellung von
-Karton zu Verpackungszwecken oder Displays
-
-––.10
-
-zur Herstellung von
-Karton zu Verpackungszwecken oder Displays
-zur Herstellung von
-Karton zu Verpackungszwecken oder
-Displays
-zur Herstellung von
-Karton zu Verpackungszwecken oder Displays
-
-––.10
 ––.10
 
 ––.10
@@ -3822,6 +3799,13 @@ Weben
 
 ––.50
 
+zum Zwirnen oder
+Weben
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
 11 00/
 19 00
 11 00
@@ -3862,15 +3846,10 @@ oder weiss mattiert, ungezwirnt, nicht
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
 
-zum Zwirnen oder
-Weben
-zum Umspinnen oder
-Umzwirnen
-
 10.—
 
 55.—
-40.—
+
 10.—
 
 631.012
@@ -4187,6 +4166,28 @@ zur Wiedergewinnung
 von Edelmetallen
 zum Shreddern
 
+8.––
+
+zur Herstellung
+von Drahtstiften
+zum Bau des
+elektrischen Teiles
+von Maschinen und
+Apparaten
+
+––.10
+
+zum Pressen, Walzen
+oder Ziehen
+zum Ziehen und
+zur industriellen
+Weiterverarbeitung
+zum Einbau in Motortransportkarren für die
+Landwirtschaft der
+Tarifnummer 8704
+
+10.—
+
 7108.
 7110.
 7110.
@@ -4245,28 +4246,7 @@ brutto
 8.––
 8.––
 8.––
-8.––
 frei
-
-zur Herstellung
-von Drahtstiften
-zum Bau des
-elektrischen Teiles
-von Maschinen und
-Apparaten
-
-––.10
-
-zum Pressen, Walzen
-oder Ziehen
-zum Ziehen und
-zur industriellen
-Weiterverarbeitung
-zum Einbau in Motortransportkarren für die
-Landwirtschaft der
-Tarifnummer 8704
-
-10.—
 
 —.20
 
