@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordinanza del 31 agosto 1983 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Ordinanza sull'assicurazione contro la disoccupazione, OADI)"
 short: "OADI"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100501-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la disoccupazione e l’indennità per insolvenza
 837.02
 
 (Ordinanza sull’assicurazione contro la disoccupazione, OADI1)
-del 31 agosto 1983 (Stato 1° maggio 2010)
+del 31 agosto 1983 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -5083,14 +5083,23 @@ Cantone di Vaud
 
 120
 
-1° dicembre 2009–
-31 maggio 2010
+1° giugno 2010–
+30 novembre 2010
+
+Cantone Ticino
+
+30 anni e oltre
+
+120
+
+1° giugno 2010–
+30 novembre 2010
 
 357
 
 Introdotto dal n. I dell’O del 6 nov. 1996 (RU 1996 3071). Aggiornato dai n. I delle O
-dell'11 nov. 2009 (RU 2009 5859), del 17 feb. 2010 (RU 2010 669), del 5 mar. 2010
-(RU 2010 1055) e del 31 mar. 2010, in vigore dal 1° mag. 2010 (RU 2010 1509).
+del 17 feb. 2010 (RU 2010 669), del 5 mar. 2010 (RU 2010 1055), del 31 mar. 2010
+(RU 2010 1509) e del 12 mag. 2010, in vigore dal 1° giu. 2010 (RU 2010 2081).
 
 75
 
