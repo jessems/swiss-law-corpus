@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 10.02"
 title: "Règlement relatif à l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux victimes d’infractions"
 lang: "fr"
-version: "1998-11-12"
-source: "https://www.lexfind.ch/tolv/175063/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31381"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 11 août 1993
 (Entrée en vigueur : 1 er septembre 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur l’aide aux victimes d’infractions, du 4 octobre 1991;
 vu l’ordonnance fédérale sur l’aide aux victimes d’infractions, du 18 novembre 1992,
 arrête :
@@ -28,8 +28,8 @@ Art. 1 Constitution, composition, désignation
 1 Il est créé une instance d’indemnisation chargée d’appliquer les articles 11 à 17 de la loi fédérale sur l’aide aux victimes d’infractions, du 4 octobre 1991.
 2 L’instance d’indemnisation est composée de trois membres dont une femme au moins. Elle est présidée par un magistrat ou un ancien magistrat de carrière, assisté d’un représentant
 du milieu des assurances et d’un représentant des milieux sociaux.
-3 Les membres et leurs suppléants sont désignés par le Conseil d’Etat pour une durée de 4 ans.
-4 Les dispositions de la loi concernant les membres des commissions officielles sont applicables pour le surplus.
+3 Les membres et leurs suppléants sont désignés par le Conseil d’Etat. (2)
+4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (2)
 Art. 2 Procédure
 1 La procédure est régie par les articles 89A à 89H de la loi sur la procédure administrative, du 12 décembre 1985, appliqués par analogie.
 2 Le greffe de l’instance d’indemnisation est tenu par l’Hospice général.
@@ -62,8 +62,11 @@ Entrée en vigueur
 01.09.1993
 
 04.11.1998
+10.03.2010
 
 12.11.1998
+01.06.2010
 
 Modifications :
 1. n. : (d. : 3-4 >> 4-5) 3
+2. n.t. : 1/3, 1/4
