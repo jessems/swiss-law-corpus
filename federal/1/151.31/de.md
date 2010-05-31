@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Verordnung vom 19. November 2003 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsverordnung, BehiV)"
 short: "BehiV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20040101-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Menschen mit Behinderungen
 151.31
 
 (Behindertengleichstellungsverordnung, BehiV)
-vom 19. November 2003 (Stand am 22. Dezember 2003)
+vom 19. November 2003 (Stand am 1. Juni 2010)
 
 Der Schweizerische Bundesrat,
 in Ausführung des Behindertengleichstellungsgesetzes vom 13. Dezember 20021
@@ -57,11 +57,10 @@ f.
 
 der Ausrichtung von Finanzhilfen.
 
-2 Die
+2 Die Massnahmen im öffentlichen Verkehr sind in der Verordnung vom 12. No-
 
-Massnahmen im öffentlichen Verkehr sind in der Verordnung vom
-12. November 20032 über die behindertengerechte Gestaltung des öffentlichen
-Verkehrs geregelt.
+vember 20032 über die behindertengerechte Gestaltung des öffentlichen Verkehrs
+geregelt.
 
 AS 2003 4501
 1
@@ -94,16 +93,14 @@ c.
 öffentlich zugängliche Bauten und Anlagen (Art. 3 Bst. a BehiG): Bauten
 und Anlagen:
 1. die einem beliebigen Personenkreis offen stehen,
-2. die nur einem bestimmten Personenkreis offen stehen, der in einem
-besonderen Rechtsverhältnis zu Gemeinwesen oder zu Dienstleistungsanbieterinnen und –anbietern steht, welche in der Baute oder Anlage
-tätig sind. Ausgenommen sind Bauten und Anlagen, die zur Kampfund Führungsinfrastruktur der Armee gehören, oder
+2. die nur einem bestimmten Personenkreis offen stehen, der in einem besonderen Rechtsverhältnis zu Gemeinwesen oder zu Dienstleistungsanbieterinnen und –anbietern steht, welche in der Baute oder Anlage tätig sind. Ausgenommen sind Bauten und Anlagen, die zur Kampf- und
+Führungsinfrastruktur der Armee gehören, oder
 3. in denen Dienstleistungsanbieterinnen und –anbieter persönliche
 Dienstleistungen erbringen;
 
 d.
 
-Diskriminieren (Art. 6 und 8 Abs. 3 BehiG): Behinderte besonders krass
-unterschiedlich und benachteiligend behandeln mit dem Ziel oder der Folge,
+Diskriminieren (Art. 6 und 8 Abs. 3 BehiG): Behinderte besonders krass unterschiedlich und benachteiligend behandeln mit dem Ziel oder der Folge,
 sie herabzuwürdigen oder auszugrenzen;
 
 e.
@@ -113,9 +110,7 @@ Schweizerische Post, die Schweizerischen Bundesbahnen, das Bundesgericht und der
 
 f.
 
-Internet (Art. 14 Abs. 2 BehiG): Durch unterschiedliche Anwendungen
-genutztes Computernetzwerk, welches mit einem Webbrowser oder einer
-anderen benutzerseitigen Zugangstechnologie genutzt wird.
+Internet (Art. 14 Abs. 2 BehiG): Durch unterschiedliche Anwendungen genutztes Computernetzwerk, welches mit einem Webbrowser oder einer anderen benutzerseitigen Zugangstechnologie genutzt wird.
 
 2. Abschnitt:
 Eidgenössisches Büro für die Gleichstellung der Menschen
@@ -131,7 +126,6 @@ Aufgaben
 mit der Gleichstellung der Menschen mit Behinderungen zuständig, soweit sie nicht
 von anderen besonderen Fachstellen der Bundesverwaltung wahrgenommen werden
 müssen.
-
 2 Es fördert die Gleichstellung von behinderten mit nicht behinderten Menschen im
 
 öffentlichen Raum und setzt sich für die Beseitigung der rechtlichen oder tatsächlichen Benachteiligungen ein.
@@ -235,7 +229,6 @@ Grundrechte
 
 dem Behindertengleichstellungsbüro einzureichen. Den Gesuchen sind alle Dokumente, die zur Überprüfung der Voraussetzungen gemäss Absatz 1 Buchstaben a–c
 notwendig sind, beizulegen.
-
 3 Ändern
 
 beschwerde- und klageberechtigte Organisationen ihren statutarischen
@@ -293,7 +286,6 @@ Massgebliche Kosten
 
 Artikel 12 Absatz 1 BehiG muss auf der Grundlage des Versicherungswertes des
 Gebäudes vor der Erneuerung berechnet werden.
-
 2 Als Erneuerungskosten im Sinne von Artikel 12 Absatz 1 BehiG gelten die voraus-
 
 sichtlichen Baukosten ohne besondere Massnahmen für Behinderte.
@@ -308,14 +300,10 @@ Behindertengleichstellungsverordnung
 (Art. 15 Abs. 2 BehiG)
 
 Art. 8
-1 Die Norm SN 521 500/1988 «Behindertengerechtes Bauen»3 ist massgeblich für:
+1 Die Norm SIA 500 «Hindernisfreie Bauten» ist massgeblich für:3
 
-a.
-
-die Verwaltungseinheiten, die nach Artikel 6 der Verordnung vom
-14. Dezember 19984 über das Immobilienmanagement und die Logistik des
-Bundes für das Immobilienmanagement zuständig sind;
-
+a.4 die Verwaltungseinheiten, die nach Artikel 8 der Verordnung vom 5. Dezember 20085 über das Immobilienmanagement und die Logistik des Bundes
+für das Immobilienmanagement zuständig sind;
 b.
 
 die Verwaltungseinheiten, die Wohnbauten erstellen oder mitfinanzieren;
@@ -323,15 +311,13 @@ die Verwaltungseinheiten, die Wohnbauten erstellen oder mitfinanzieren;
 c.
 
 die Verwaltungseinheiten, die Finanzhilfen oder Abgeltungen nach dem
-Subventionsgesetz vom 5. Oktober 19905 ausrichten.
+Subventionsgesetz vom 5. Oktober 19906 ausrichten.
 
 2 Diese Verwaltungseinheiten erarbeiten für ihren jeweiligen Zuständigkeitsbereich
 
 ein Konzept zur Umsetzung der Anliegen der Behinderten bezüglich der Bauten und
 Anlagen im Rahmen der verfügbaren Mittel.
-3 Die Bestimmungen der Verordnung vom 12. November 20036 über die behinder-
-
-tengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
+3 Die Bestimmungen der Verordnung vom 12. November 20037 über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
 
 5. Abschnitt: Dienstleistungen des Bundes
 Art. 9
@@ -340,28 +326,31 @@ Dienstleistungen mit Publikumsverkehr
 
 1 Die Verwaltungseinheiten der zentralen und dezentralen Bundesverwaltung, die
 
-Organisationen und die Unternehmen nach Artikel 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19977 (RVOG) sowie die Organisationen
+Organisationen und die Unternehmen nach Artikel 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978 (RVOG) sowie die Organisationen
 und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind, ergreifen
 die notwendigen baulichen und technischen Massnahmen, um ihre Dienstleistungen
 für Menschen mit Behinderungen zugänglich zu machen.
-2 Sie rüsten insbesondere ihre Automaten so aus, dass Behinderte sie benutzen
+2 Sie
+
+rüsten insbesondere ihre Automaten so aus, dass Behinderte sie benutzen
 können.
+
 3 Sie stellen sicher, dass behinderte Personen, die auf Grund ihrer Behinderung
 
 technische Hilfsmittel nicht selbstständig bedienen können, die notwendige Hilfestellung erhalten.
-4 Die Bestimmungen der Verordnung vom 12. November 20038 über die behinder-
-
-tengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
-
+4 Die Bestimmungen der Verordnung vom 12. November 20039 über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
 3
 4
 5
 6
 7
 8
+9
 
-Zu beziehen bei Procap, Schweizerischer Invalidenverband SIV, Postfach, 4601 Olten;
-E-Mail: bauen@procap.ch
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1737).
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1737).
 SR 172.010.21
 SR 616.1
 SR 151.34
@@ -391,13 +380,12 @@ subsidiär, entsprechend den nationalen Informatikstandards eingerichtet sein.
 Richtlinien:
 a.
 
-für die Verwaltungseinheiten nach Artikel 2 Absatz 1 RVOG9: der in Artikel 11 der Bundesinformatikverordnung vom 26. September 200310 vorgesehene Informatikrat und die Bundeskanzlei;
+für die Verwaltungseinheiten nach Artikel 2 Absatz 1 RVOG10: der in Artikel 11 der Bundesinformatikverordnung vom 26. September 200311 vorgesehene Informatikrat und die Bundeskanzlei;
 
 b.
 
 die verantwortlichen Organe der Verwaltungseinheiten, Organisationen und
-Unternehmungen nach Artikel 2 Absätze 3 und 4 RVOG sowie der Organisationen und Unternehmen, die gestützt auf eine Konzession des Bundes
-tätig sind: für ihre jeweiligen Tätigkeitsgebiete.
+Unternehmungen nach Artikel 2 Absätze 3 und 4 RVOG sowie der Organisationen und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind: für ihre jeweiligen Tätigkeitsgebiete.
 
 3 Die Richtlinien werden in Zusammenarbeit mit Behindertenorganisationen und
 
@@ -409,7 +397,7 @@ Besondere Massnahmen für Sprach-, Hör- oder Sehbehinderte
 (Art. 14 Abs. 1 BehiG)
 
 Die Verwaltungseinheiten, Organisationen und Unternehmungen nach Artikel 2
-RVOG11 treffen auf Verlangen einer sprach-, hör- oder sehbehinderten Person die
+RVOG12 treffen auf Verlangen einer sprach-, hör- oder sehbehinderten Person die
 nötigen Vorkehren, damit diese die zuständigen Vertreterinnen und Vertreter der
 Behörden aufsuchen und mit ihnen kommunizieren kann. Diese Vorkehren sind
 innert einer Frist zu treffen, die der Dringlichkeit und den Umständen Rechnung
@@ -426,9 +414,9 @@ Anpassung des beruflichen Umfelds
 
 entsprechend den Bedürfnissen seiner behinderten Angestellten zu gestalten, insbesondere durch Anpassung der folgenden Bereiche:
 
-9
 10
 11
+12
 
 6
 
@@ -504,8 +492,8 @@ den nicht sprach-, hör- oder sehbehinderten Kindern und Jugendlichen das
 Erlernen der Gebärdensprache oder der Brailleschrift anbieten.
 
 2 Er kann Finanzhilfen an nicht gewinnorientierte Organisationen und Einrichtungen
-von nationaler Bedeutung ausrichten, die:
 
+von nationaler Bedeutung ausrichten, die:
 a.
 
 sprach-, hör- oder sehbehinderten Personen Hilfestellungen anbieten, welche
@@ -615,12 +603,13 @@ Einreichung der Gesuche
 1 Gesuche um Finanzhilfen nach dieser Verordnung sind beim Behindertengleich-
 
 stellungsbüro einzureichen.
-
-2 Das Behindertengleichstellungsbüro legt den jährlichen Eingabetermin fest. Zu
-
-spät eingereichte Gesuche werden erst für das folgende Beitragsjahr bearbeitet.
+2 Das Behindertengleichstellungsbüro legt die jährlichen Eingabetermine fest.13
+13
 
 8
+
+Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1737).
 
 Behindertengleichstellungsverordnung
 
@@ -663,11 +652,9 @@ Prüfung der Gesuche
 1 Das Behindertengleichstellungsbüro prüft die Gesuche um Finanzhilfen. Es kann
 
 Fachleute beiziehen.
-
 2 Es trägt dabei den besonderen Bedürfnissen von Frauen mit Behinderungen Rech-
 
 nung.
-
 3 Es kann verlangen, dass Projekte überarbeitet oder mit anderen Projekten koordi-
 
 niert werden.
@@ -679,7 +666,6 @@ Festsetzung der Beiträge
 
 oder nach Aufwand festgesetzt. Bei Finanzhilfen, die sich nach Aufwand bemessen,
 wird im Voraus ein Höchstbeitrag festgesetzt.
-
 2 Die Finanzhilfen können als einmalige oder als periodische Beiträge ausgerichtet
 
 werden.
@@ -730,7 +716,7 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 Behindertengleichstellungsverordnung
 
 151.31
-Anhang 1
+Anhang 114
 (Art. 5)
 
 Verzeichnis der nach BehiG beschwerde- und klageberechtigten
@@ -748,12 +734,14 @@ Behindertenorganisationen
 11.
 12.
 
+14
+
 Behinderten-Selbsthilfe Schweiz (AGILE)
-Federazione ticinese per l’integrazione degli andicappati (FTIA)
+Federazione ticinese integrazione andicap (FTIA)
 pro audito schweiz
 PRO INFIRMIS
 Procap
-Schweizerische Arbeitsgemeinschaft zur Eingliederung Behinderter (SAEB)
+Integration Handicap – Schweizerische Arbeitsgemeinschaft zur Eingliederung Behinderter
 Schweizer Paraplegiker-Vereinigung (SPV)
 Schweizerischer Blinden- und Sehbehindertenverband (SBV)
 Schweizerischer Blindenbund Selbsthilfe blinder und sehbehinderter
@@ -761,6 +749,9 @@ Menschen (SBb)
 Schweizerischer Zentralverein für das Blindenwesen (SZB)
 Schweizerischer Verband für Gehörlosen- und HörgeschädigtenOrganisationen (Sonos)
 Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
+
+Fassung gemäss Ziff. II der V vom 28. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1737).
 
 11
 
@@ -773,31 +764,10 @@ Anhang 2
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…15
 
-1. Verordnung vom 14. Dezember 199812 über
-das Immobilienmanagement und die Logistik des Bundes
-Art. 3a Abs. 1
-...
-
-2. Organisationsverordnung vom 28. Juni 200013 für das
-Eidgenössische Departement des Innern
-Art. 3 Sachüberschrift
-...
-Art. 3a
-...
-
-3. Urheberrechtsverordnung vom 26. April 199314
-Titel vor Art. 17a
-...
-Art. 17a
-...
-
-12
-13
-14
+15
 
 12
 
-SR 172.010.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.212.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 231.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2003 4501 konsultiert werden.
