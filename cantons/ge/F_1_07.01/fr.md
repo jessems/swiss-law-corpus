@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179600/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -120,10 +120,9 @@ le département.
 
 Chapitre VI Commission consultative de sécurité municipale
 Art. 14 Composition
-1 Le Conseil d'Etat nomme, pour une période de 4 ans, une commission consultative de sécurité municipale (ci-après : la commission) composée de 10 membres proposés à raison de
-4 par le département, 4 par l'Association des communes genevoises et 2 par la Ville de Genève.
+1 La commission consultative de sécurité municipale (ci-après : la commission) est composée de 10 membres proposés à raison de 4 par le département, 4 par l'Association des
+communes genevoises et 2 par la Ville de Genève.(1)
 2 L'un des représentants proposés par l'Association des communes genevoises est un agent de la police municipale.
-3 La nomination de la commission intervient au début de l'année qui suit celle du renouvellement du Grand Conseil et du Conseil d'Etat.
 Art. 15 Organisation
 1 La commission organise son fonctionnement.
 2 Les séances de la commission ne sont pas publiques.
@@ -155,10 +154,17 @@ F 1 07.01
 
 Règlement sur les agents de la police municipale
 
-Modification : néant
-
 Date d'adoption
-28.10.2009
 
 Entrée en vigueur
+
+28.10.2009
+
 01.01.2010
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 14/1; a. : 14/3
