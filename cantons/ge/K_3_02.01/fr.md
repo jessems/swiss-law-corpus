@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178725/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/178726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, de préparateur en pharmacie, d’opticien, d’assistant-pharmacien et de droguiste;
 b) au médecin cantonal pour les autres professions de la santé.
-2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département des affaires régionales, de l’économie et de la santé (5) (ci-après : département) délivre l’autorisation de
+2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département des affaires régionales, de l’économie et de la santé (6) (ci-après : département) délivre l’autorisation de
 pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
 Art. 3 Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
@@ -261,19 +261,23 @@ Art. 29 Droits
 administratives.(4)
 
 Chapitre IIA(4) Assistants-médecins
-Art. 29A(4) Titre
-L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent par la commission désignée par la
-direction générale de la santé.
+Art. 29A(5) Titre
+1 L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent.
 
+2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine. Elle émet des préavis non contraignants à
+l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
+3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 29B(4) Droits
 1 La profession d'assistant-médecin ne peut être exercée qu’à titre dépendant, sous la responsabilité d'un médecin inscrit au sens de l’article 18, alinéa 1, et dans des établissements
 de formation reconnus.
 2 Dans les limites de leurs compétences, les assistants-médecins sont soumis à toutes les obligations que la loi et le présent règlement imposent aux médecins.
 
 Chapitre III Assistants en médecine dentaire
-Art. 30 Titre
-L'exercice de la profession d'assistant en médecine dentaire est réservé aux personnes en possession du master de médecine dentaire ou d'un titre jugé équivalent par la commission
-désignée par la direction générale de la santé.
+Art. 30(5) Titre
+1 L'exercice de la profession d'assistant en médecine dentaire est réservé aux personnes en possession du master de médecine dentaire ou d'un titre jugé équivalent.
+2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine dentaire. Elle émet des préavis non
+contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
+3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 31 Droits
 1 La profession d'assistant en médecine dentaire ne peut être exercée qu'à titre dépendant dans le cabinet et sous la responsabilité d'un dentiste inscrit. (4)
 2 Les assistants en médecine dentaire n’ont pas le droit de prescrire des médicaments.
@@ -313,9 +317,12 @@ Art. 37 Droits
 administratives.
 
 Chapitre VII Assistants-pharmaciens
-Art. 38 Titre
-L'exercice de la profession d'assistant-pharmacien est réservé aux personnes qui satisfont aux exigences du droit fédéral en cette matière ou en possession du master de pharmacien
-ou d'un titre jugé équivalent par la commission désignée par la direction générale de la santé.
+Art. 38(5) Titre
+1 L'exercice de la profession d'assistant-pharmacien est réservé aux personnes qui satisfont aux exigences du droit fédéral en cette matière ou en possession du master de pharmacien
+ou d'un titre jugé équivalent.
+2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents. Elle émet des préavis non contraignants à l'intention du département
+dans le cadre de l'octroi d'autorisation de pratiquer.
+3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 39 Droits
 1 La profession d'assistant-pharmacien ne peut être exercée qu'à titre dépendant.
 2 Les assistants-pharmaciens ont le droit d'assister les pharmaciens dans toutes leurs activités sous l'entière responsabilité de ces derniers.
@@ -325,9 +332,11 @@ soumis à toutes les obligations imposées aux pharmaciens.(4)
 une pharmacie.(4)
 
 Chapitre VIII Assistants-vétérinaires (4)
-Art. 40(4) Titre
-L'exercice de la profession d'assistant-vétérinaire est réservé aux personnes en possession du master en médecine vétérinaire ou d'un titre jugé équivalent par la commission désignée
-par la direction générale de la santé.
+Art. 40(5) Titre
+1 L'exercice de la profession d'assistant-vétérinaire est réservé aux personnes en possession du master en médecine vétérinaire ou d'un titre jugé équivalent.
+2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine vétérinaire. Elle émet des préavis non
+contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
+3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 41(4) Droits
 1 La profession d'assistant-vétérinaire ne peut être exercée qu’à titre dépendant et sous la responsabilité d'un vétérinaire inscrit.
 2 Dans les limites de leurs compétences, les assistants-vétérinaires peuvent remplacer le vétérinaire; à ce titre, ils sont soumis à toutes les obligations que la loi et le présent règlement
@@ -414,6 +423,7 @@ Art. 58 Droits
 a) d’examiner, d’évaluer et de traiter des patients atteints dans leurs capacités de communication, souffrant de troubles du langage oral et/ou écrit ainsi que des troubles de la
 sphère ORL;
 b) de prévenir ou atténuer les conséquences handicapantes de ces troubles, tant sur le plan personnel et social que scolaire et professionnel.
+
 2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
 Art. 59(4) Lieu de pratique
 Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
@@ -424,7 +434,6 @@ L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
 b) pour les opticiens du groupe b, aux titulaires du certificat fédéral de capacité d'opticien ou d'un titre étranger reconnu par l'autorité fédérale.
 Art. 61 Droits
-
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les opticiens du groupe a ont le droit :
 a) de procéder aux examens subjectifs et objectifs de la vue, ainsi que d'effectuer les tests visuels pour les permis de conduire et de navigation;
 b) de procéder à l'adaptation et à la remise des lentilles de contact;
@@ -493,11 +502,13 @@ Chapitre XX Psychologues
 Art. 71 Titre
 1 L’exercice de la profession de psychologue est réservé aux titulaires des diplômes de psychologue délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale
 compétente et qui ont suivi une formation postgraduée reconnue en psychologie clinique, en neuropsychologie ou en psychothérapie.
-2 La direction générale de la santé, en collaboration avec les associations professionnelles, définit les titres et formations jugés équivalents, ainsi que les formations postgraduées
-exigées pour les spécialisations visées à l’alinéa 1.
+2 Une commission, désignée par la direction générale de la santé, définit les titres et formations jugés équivalents, ainsi que les formations postgraduées exigées pour les
+spécialisations visées à l'alinéa 1. Cette commission émet des préavis non contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.(5)
+3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (5)
 Art. 72 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
 a) de mener des actions de prévention;
+
 b) de procéder à des évaluations à l’aide de tests psychologiques;
 c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
 2 Les psychologues inscrits n’ont pas le droit :
@@ -511,7 +522,6 @@ b) qu’ils soient inscrits à un cursus de formation spécialisée dans le doma
 2 Sont autorisés à exercer à titre indépendant la psychothérapie les psychologues remplissant les conditions énoncées à l'alinéa 1 et ayant accompli les heures de théorie, de travail
 personnel ou d’expérience sur soi, de supervision et de pratique, telles que définies dans les directives de la direction générale de la santé.
 Art. 74 Psychologues spécialisés en psychologie clinique
-
 1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
 titre dépendant la psychologie clinique sous la responsabilité d’un psychologue spécialisé en psychologie clinique inscrit, pour autant :
 a) qu’ils aient effectué un stage d'un an à mi-temps au minimum dans une institution reconnue fournissant des prestations dans le domaine de l'évaluation, de la prévention et des
@@ -587,6 +597,7 @@ L’exercice de la profession de technicien en radiologie médicale est réserv�
 reconnus par l’autorité fédérale compétente.
 Art. 83 Droits
 1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
+
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
@@ -599,7 +610,6 @@ Art. 84 Titre
 L’exercice de la profession de thérapeute en psychomotricité est réservé aux titulaires des diplômes de thérapeute en psychomotricité délivrés par une école suisse ou étrangère,
 reconnus par la Conférence des directeurs de l'instruction publique.
 Art. 85 Droits
-
 1 Les thérapeutes en psychomotricité ont le droit :
 a) de mener des actions de sensibilisation, de prévention primaire et secondaire par le dépistage des troubles psychomoteurs;
 b) d’établir un bilan et d’analyser le comportement de la personne en proposant une série d’activités permettant l’observation de ses aptitudes et de ses difficultés;
@@ -652,11 +662,13 @@ n.t. : 1/a
 n.t. : 1/a, 1/b, 3/1a, 5/1, titre II, 18, chap. II du titre II, 20, 21/1, 22, 26/1, 29/2, 31/1, 31/3, 35, 39/3, chap. VIII du titre III, 40, 41, 45, 49/1, 50, 52/1, 52/2 phr. 1, 52/2d, 52/2g,
 52/2h, 52/2j, 52/2k, 52/2l, 53, 56, 59, 63, 64, 66/1, 66/4, 70/1, 73/1, 74/1, 75/1, 80/1, 83/1;
 a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
-5. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+5. n. : 71/3; n.t. : 29A, 30, 38, 40, 71/2
+6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
 29.09.2008 01.01.2009
 25.03.2009 02.04.2009
 
+10.03.2010 01.06.2010
 18.05.2010 18.05.2010
