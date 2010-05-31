@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171488/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/171489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ arrête :
 Titre I Dispositions générales
 Chapitre I Généralités
 Art. 1 (28) Autorités compétentes
-1 Le département des affaires régionales, de l'économie et de la santé (30) (ci‑après : département) est chargé de l'application du présent règlement.
+1 Le département des affaires régionales, de l'économie et de la santé (31) (ci‑après : département) est chargé de l'application du présent règlement.
 2 Le service du commerce (ci-après : service) reçoit et instruit les requêtes et délivre les autorisations prévues par la loi. Il prononce les mesures et les sanctions administratives
 prévues par la loi.(29)
 3 (29)
@@ -144,15 +144,15 @@ chiffres 1° et 2°, du présent règlement).(28)
 2 Les personnes visées à l’alinéa 1 n’ont pas droit au certificat de capacité.
 
 Section 3 Commission d’examen
-Art. 14(22) Composition
-Le Conseil d’Etat nomme, tous les 4 ans, sur proposition du département et des associations professionnelles intéressées, une commission d’examen composée de 10 à 30 membres.
+Art. 14(30) Composition
+Le Conseil d’Etat nomme, sur proposition du département et des associations professionnelles intéressées, une commission d’examen composée de 10 à 20 membres.
 Art. 15 Organisation
 1 La commission d'examen est présidée par un membre désigné par le département. (28)
 2 Elle se subdivise en sous-commissions composées d’au moins 2 membres, pour apprécier chaque épreuve. (22)
 3 La commission se réunit en séance plénière, à huis clos, pour statuer sur les résultats d’ensemble. Elle siège valablement lorsque la majorité des membres sont présents.
 4 Le département met un secrétaire à la disposition de la commission.
-Art. 16(28) Indemnités
-Les membres de la commission reçoivent une indemnité dont le montant est fixé par le Conseil d'Etat.
+Art. 16(30) Rémunération
+Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 17 Communication des résultats
 Le président de la commission d’examens délivre aux candidats un procès-verbal signé mentionnant la note obtenue pour chaque épreuve.
 Art. 18(29) Registre
@@ -649,8 +649,10 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 01.12.2006
 01.12.2007
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -690,4 +692,5 @@ a. : 20/1b-c, 20/1e (d.: 20/1d >> 20/1b),
 28. n.t. : 1, 4/1, 6/1 phr. 1, 6/1a, 7, 9, 10, 13/1b, 13/1c, 15/1, 16, 18, 25, 27/3, 27/4, 32/3, 33/2, 35/2, 37B/2, 37C/2, 38/1, 44, 52/2, 54/2, 56
 29. n.t. : 1/2, 6/1, 7, 8/1, 9, 10, 13/1a, 13/1b, 18, 25, 27/3, 27/4, 32/3, 33/2, 35/2, 37B/2, 37C/2, 38/1, 44, 52/2, 54/2, 57/1 phr. 1, 57/3;
 a. : 1/3
-30. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+30. n.t. : 14, 16
+31. n.t. : rectification selon 7C/1, B 2 05 (1/1)
