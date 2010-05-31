@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2009-12-07"
-source: "https://www.lexfind.ch/tolv/169765/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/169766/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 7 décembre 2009
 (Entrée en vigueur : 7 décembre 2009 à 20 heures)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 118 et 119 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993;
 vu l’article 7C de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956,
@@ -36,8 +36,7 @@ g) affaires régionales, économie et santé.
 Art. 2 Chancellerie d’Etat (CHA)
 1 La chancellerie d’Etat comprend :
 a) le secrétariat général, qui comprend :
-1° les ressources humaines et traducteurs-jurés, dont dépend :
-– la commission d’examen des traducteurs-jurés,
+1° les ressources humaines et traducteurs-jurés,(1)
 2° les finances, administration et logistique, qui comprend :
 – le centre de documentation et publication,
 3° l’organisation et systèmes d’information, qui comprend :
@@ -83,7 +82,7 @@ f) l'office des poursuites;
 g) l'office des faillites.
 2 Les organismes suivants sont rattachés administrativement au département, soit pour lui au secrétariat général :
 a) l'inspection cantonale des finances;
-b) la commission externe d'évaluation des politiques publiques;
+b) (1)
 c) le service de surveillance des fondations et des institutions de prévoyance.
 3 Les organismes suivants sont placés sous la surveillance du département :
 a) soit pour lui du service de surveillance des fondations et des institutions de prévoyance :
@@ -97,7 +96,7 @@ c) les magistrats et le personnel de la Cour des comptes sur délégation de la 
 Art. 4 Instruction publique, culture et sport (DIP)
 1 Le département de l'instruction publique, de la culture et du sport comprend :
 a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à l'Institut de hautes études internationales et du développement (IHEID) et à la HES-SO Genève, qui
-dépend directement du conseiller d'Etat en charge du département;
+dépend directement du conseiller d'Etat chargé du département;
 b) le secrétariat général, qui comprend :
 1° le contrôle interne,
 2° les finances,
@@ -156,8 +155,6 @@ a) soit pour lui du secrétariat général :
 b) soit pour lui de l'office de la jeunesse :
 1° la Fondation genevoise pour l'animation socioculturelle,
 2° la Fondation officielle de la jeunesse.
-3 Est rattachée administrativement au département :
-– la commission cantonale du sport-toto.
 Art. 5 Sécurité, police et environnement (DSPE)
 1 Le département de la sécurité, de la police et de l’environnement comprend :
 a) le secrétariat général, qui comprend :
@@ -206,30 +203,19 @@ j) les Archives d'Etat;
 k) le service des affaires militaires.
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) les Services industriels de Genève (SIG);
-b) la commission d'examen des agents de sécurité privés;
-c) la commission d'examen professionnel d'armurier;
+b) (1)
+c) (1)
 d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
-i) la commission cantonale de tir.
-3 Le département assure le secrétariat des commissions suivantes :
-a) la commission de surveillance des notaires;
-b) la commission d'examen des notaires;
-
-c) la commission d'examen des avocats;
-d) la commission de surveillance des huissiers judiciaires;
-e) la commission d'examen des huissiers judiciaires;
-f) la commission de taxation des huissiers judiciaires;
-g) la commission de surveillance des agents d'affaires;
-h) la commission d'examen des agents d'affaires;
-i) la commission de taxation des agents d'affaires;
-j) la commission de taxation des agents intermédiaires;
-k) la commission de surveillance des agents en fonds de commerce.
+i) (1)
+3 (1)
 4 Le département assure le secrétariat des organismes suivants :
 a) la commission d'évaluation de la dangerosité;
-b) la commission de contrôle de l'informatique de l'Etat.
+b) (1)
+
 Art. 6 Constructions et technologies de l’information (DCTI)
 1 Le département des constructions et des technologies de l'information comprend :
 a) le secrétariat général, qui comprend :
@@ -276,8 +262,7 @@ h) le centre des technologies de l'information, qui comprend :
 4° la direction des infrastructures;
 i) le registre foncier;
 j) la direction générale du projet Praille – Acacias – Vernets (PAV).
-2 Est rattachée administrativement au département :
-– la chambre des architectes et des ingénieurs.
+2 (1)
 3 Sont placées sous la surveillance du département :
 a) les fondations immobilières;
 b) la Fondation des immeubles pour les organisations internationales (FIPOI).
@@ -321,7 +306,6 @@ a) les Transports publics genevois (TPG);
 b) la Fondation des parkings (FP);
 c) l'office de promotion des produits agricoles de Genève (OPAGE).
 Art. 8 Solidarité et emploi (DSE)
-
 1 Le département de la solidarité et de l'emploi comprend :
 a) le secrétariat général, qui comprend :
 1° le contrôle interne,
@@ -336,6 +320,7 @@ b) la direction générale de l'action sociale, qui comprend :
 3° le service cantonal d'avances et de recouvrement des pensions alimentaires,
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
+
 1° le service de l'office régional de placement,
 2° le service des mesures pour l'emploi,
 3° le service des mesures cantonales,
@@ -399,7 +384,7 @@ b) soit pour lui de la direction générale des centres d'action sociale et de s
 3 Les organismes suivants sont rattachés administrativement au département,
 soit pour lui à la direction générale de la santé :
 a) la commission de surveillance des professions de la santé et des droits des patients;
-b) la commission chargée de statuer sur les demandes de levée du secret professionnel.
+b) (1)
 Art. 10 Rectifications de dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans les lois et règlements qui les citent.
 Art. 11 Clause abrogatoire
@@ -415,10 +400,18 @@ B 4 05.10
 
 R sur l’organisation de l’administration cantonale
 
-Modification : néant
-
 Date d'adoption
-07.12.2009
 
 Entrée en vigueur
+
 07.12.2009
+
+07.12.2009
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 2/1a 1°;
+a. : 3/2b, 4/3, 5/2b, 5/2c, 5/2i, 5/3, 5/4b, 6/2, 9/3b
