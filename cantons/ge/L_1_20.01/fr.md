@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173845/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/173847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 (8) Portée du règlement
 Le présent règlement a pour objet l’application des dispositions fédérales en matière de déchets et des dispositions de la loi sur la gestion des déchets du 20 mai 1999 (ci-après : la
 loi).
 Art. 2 Autorité compétente
-1 Le département chargé de l’environnement (22) (ci-après : département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
+1 Le département chargé de l’environnement (23) (ci-après : département) est l’autorité compétente chargée de l’application de la loi et du présent règlement. (6)
 2 Il peut, si nécessaire, émettre des directives, notamment sur la définition de certains types de déchets ou sur la gestion de déchets particuliers. Il peut également prescrire
 l’application de certaines normes professionnelles.
 3 Il peut confier certaines tâches d'exécution à des tiers, notamment à des organisations professionnelles reconnues. (18)
@@ -42,7 +42,7 @@ Art. 4 Information et formation
 particulier sur la diminution à la source et la valorisation des déchets. Le département peut déléguer, sous sa surveillance, tout ou partie de cette tâche à un organisme de droit public ou
 privé.
 2 Le département tient une liste des installations d’élimination des déchets dûment autorisées, des types de déchets éliminés et, si possible, leurs heures d’ouverture.
-3 Le département et le département de l’instruction publique, de la culture et du sport (22) collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
+3 Le département et le département de l’instruction publique, de la culture et du sport (23) collaborent en vue de sensibiliser les jeunes, à différents niveaux de la vie scolaire.
 Art. 5 Information communale
 1 Les communes sont tenues d’informer la population sur les emplacements et les horaires des collectes sélectives et sur les modes d’élimination des déchets ménagers en vigueur
 sur leur territoire.
@@ -59,20 +59,12 @@ au département leurs données sous une forme définie durant le premier trimest
 Titre II Planification et application
 Chapitre I Commission de gestion globale des déchets
 Art. 7 Nomination et durée du mandat
-1 La commission de gestion globale des déchets est composée de 17 membres, désignés par le Conseil d’Etat pour une durée de 4 ans, renouvelable sur proposition de chacun des
-milieux concernés.
-2 Leur mandat débute au mois de juin.
-3 En cas de démission et de vacance d’un membre, il est procédé à son remplacement conformément à la procédure prévue à l’alinéa 1.
+La commission de gestion globale des déchets est composée de 17 membres, désignés par le Conseil d’Etat sur proposition de chacun des milieux concernés. (22)
 Art. 8 Fonctionnement
 1 La commission de gestion globale des déchets se réunit au minimum trois fois par an sur convocation de son président.
 2 Elle est présidée par le chef du département et désigne son vice-président.
 3 Le secrétariat de la commission est assuré par le département.
-4 La commission établit un rapport sur ses activités à la fin de son mandat.
-Art. 9 Indemnité
-Les membres de la commission de gestion globale des déchets reçoivent des jetons de présence fixés par le Conseil d’Etat.
-Art. 10 Secret de fonction
-Les membres de la commission ainsi que toutes personnes appelées à participer aux travaux de celle-ci sont tenus au secret de fonction, conformément à l’article 3 de la loi concernant
-les membres des commissions officielles, du 24 septembre 1965.
+[Art. 9, 10](22)
 
 Chapitre II Planification
 Art. 11 Concept cantonal de gestion des déchets
@@ -89,7 +81,6 @@ impacts sur l’environnement.
 2 Le plan peut contenir des plans sectoriels concernant un ou des types de déchets, qui peuvent être établis et adoptés séparément en tenant compte du caractère d’urgence ou
 d’importance. Ces plans sectoriels sont alors coordonnés avec le plan cantonal de gestion des déchets.
 Art. 14 Mise à jour et consultation
-
 1 Le plan cantonal de gestion des déchets est réexaminé et mis à jour au minimum tous les quatre ans ou lorsque :
 a) les données de base se sont sensiblement modifiées;
 b) des besoins nouveaux apparaissent;
@@ -98,6 +89,7 @@ c) les dispositions légales sont modifiées.
 et propose un projet de plan à la commission de gestion globale des déchets, laquelle le soumet au Conseil d’Etat pour adoption.
 
 Titre III Elimination des déchets
+
 Chapitre I Généralités
 Art. 15 Définitions
 1 Conformément à l’article 3 de la loi, les déchets sont répartis dans les cinq catégories suivantes :
@@ -170,13 +162,13 @@ Art. 21 Points de récupération
 Art. 22 Compost individuel
 1 Les particuliers peuvent valoriser leurs déchets organiques sous forme de compost individuel.
 2 Le compost individuel doit être organisé de telle façon qu’il ne soit pas à l’origine d’immissions excessives pour le voisinage. (3)
-
 3 Les andains supérieurs à 2 m 3 doivent être placés à plus de 50 mètres des habitations. (3)
 4 Les andains ne peuvent être placés aux abords des rivières ou dans le cordon boisé bordant les rivières. (3)
 5 Tout déversement dans les rivières de gazon, de branchages et d’autres produits provenant de l’entretien des jardins est interdit. (3)
 6 Le département encourage le compost individuel en élaborant un guide pratique et en prodiguant des conseils. (3)
 [Art. 23, 23A] (17)
 Art. 24 Filières d’élimination
+
 1 Les communes sont tenues de livrer les déchets organiques aux installations désignées par le plan cantonal de gestion des déchets pour valorisation.
 2 Elles sont tenues d’acheminer les déchets incinérables à l’usine des Cheneviers.
 3 Les autres déchets sont acheminés aux installations et preneurs dûment autorisés par le département. (17)
@@ -247,7 +239,6 @@ Dans la mesure du possible, le maître de l’ouvrage, son mandataire et les ent
 l’environnement, présentant une aptitude maximale au recyclage.
 
 Chapitre VI Déchets spéciaux et autres déchets soumis à contrôle(17)
-
 Art. 35 Caractéristiques
 1 Sont considérés comme déchets spéciaux les déchets qui, pour être éliminés de manière respectueuse de l'environnement, requièrent, en raison de leur composition ou de leurs
 propriétés physico-chimiques ou biologiques, un ensemble de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du DETEC
@@ -256,6 +247,7 @@ concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 ou de leurs propriétés physico-chimiques ou biologiques, un nombre restreint de mesures techniques et organisationnelles particulières. Ils sont désignés dans l'ordonnance fédérale du
 DETEC concernant les listes pour les mouvements de déchets, du 18 octobre 2005.(17)
 3 Quiconque détient des déchets est tenu de vérifier s'il s'agit de déchets spéciaux ou d'autres déchets soumis à contrôle. (17)
+
 4 Le département peut demander aux détenteurs de déchets spéciaux et autres déchets soumis à contrôle la récupération sélective de ceux-ci en vue de valorisation. (17)
 5 Les explosifs civils ou militaires, tels que cartouches et autres munitions, doivent être remis à la police pour élimination. (6)
 Art. 36 Autorisation
@@ -332,7 +324,6 @@ pour les installations concernées par une zone d’apport et les transferts d�
 Art. 45 Consultation
 1 Pendant le délai de 30 jours à compter de la publication dans la Feuille d’avis officielle, le public peut consulter les demandes d’autorisation et les documents au département et lui
 adresser, par écrit, ses observations.
-
 2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des tiers.
 3 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
 Art. 46(17) Projets pilotes
@@ -419,7 +410,6 @@ e) intervention d'un secrétaire
 
 Art. 56(17) Autorisations d'exploiter une installation d'élimination des déchets
 1 Le montant des émoluments relatifs aux autorisations d'exploiter une installation d'élimination des déchets est le suivant :
-
 a) pour l'enregistrement d'une demande préalable
 
 200 F
@@ -429,11 +419,9 @@ b) pour l'enregistrement d'une demande définitive
 300 F
 
 c) pour la délivrance de l'autorisation d'exploiter, selon la complexité du dossier
-
-de 1 000 à 12 000 F
-
 d) pour le renouvellement de l'autorisation d'exploiter, selon la complexité du dossier
 
+de 1 000 à 12 000 F
 de 500 à 12 000 F
 
 2 Un émolument complémentaire de 200 à 500 F peut être perçu lorsque l'instruction d'une demande entraîne des frais particuliers, tels que visites supplémentaires.
@@ -480,18 +468,18 @@ Catégorie
 
 Prix
 F/tonne
-(TVA et
-Gratuit
-redevances jusqu'à :
+(TVA et redevances
 incluses)
-kg
+
+Gratuit
+jusqu'à : kg
 
 a) Usine des Cheneviers
 Déchets urbains communaux
 1
 
-Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
-directement dans les fosses de stockage »
+Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant
+d'être déversés directement dans les fosses de stockage »
 
 261
 
@@ -499,8 +487,8 @@ directement dans les fosses de stockage »
 
 2
 
-Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
-particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou
+l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 311
 
@@ -508,28 +496,29 @@ particularités nécessite un broyage préalable avant leur déversement dans le
 
 3
 
-Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
-grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
+Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires :
+« déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
+stockage »
 
 261
 
 0
 
-4
-
-Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets
-dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses
-de stockage »
+Déchets de voirie encombrants, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres
+funéraires : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
+préalable avant leur déversement dans les fosses de stockage »
 
 311
 
 0
 
+4
+
 Déchets agricoles
 5
 
-Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
-directement dans les fosses de stockage »
+Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur
+permettant d'être déversés directement dans les fosses de stockage »
 
 261
 
@@ -537,8 +526,8 @@ directement dans les fosses de stockage »
 
 6
 
-Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
-particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
+Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm,
+ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 406
 
@@ -560,41 +549,43 @@ particularités nécessite un broyage préalable avant leur déversement dans le
 
 0
 
-428
-
-0
-
 Déchets urbains industriels
 10
 
-Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
-fosses de stockage »
+Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
+directement dans les fosses de stockage »
 
 10A
 
-Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sousproduits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international
-(restes d'aliments étrangers) « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
-fosses de stockage »
+Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant
+l'élimination des sous-produits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de
+transports opérant au niveau international (restes d'aliments étrangers) « déchets dont la plus grande dimension est inférieure à
+60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
 11
 
-Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage
-préalable avant leur déversement dans les fosses de stockage »
+Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
+nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 12
 
-Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit
-introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés dans les fosses de stockage ou
-dans les barges »
+Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être
+incinérés, soit introduits directement dans les fours : « déchets qui, du fait de leur caractère spécial ne peuvent pas être déchargés
+dans les fosses de stockage ou dans les barges »
 Autres déchets industriels
 
 13
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
+428
+
+0
+
 15
 
-Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
+Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction
+préalable de volume
 
 406
 
@@ -602,31 +593,32 @@ Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, c
 
 16
 
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes,
-etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des
-douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des
-Cheneviers et dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
+(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits
+à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des traitements
+particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et dont la qualité est jugée suffisante pour être
+déversés directement dans les fosses de stockage
 
 261
 
 0
 
+17
+
+Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux
+(émulsions, crèmes, etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits
+à éliminer sous contrôle de police, des douanes ou des assurances à l'exception des déchets nécessitant des traitements
+particuliers, livrés dans des conditionnements nécessitant des opérations préalables de stockage, de tri et de reconditionnement et
+dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés dans les fosses de stockage
+
 406
 
 0
 
-17
-
-Rebuts de fabrication et produits non utilisés tels que les denrées alimentaires préemballées; les produits cosmétiques aqueux (émulsions, crèmes,
-etc.) et les solutions huileuses à l'exception des cosmétiques contenant des solutions alcoolées; les produits à éliminer sous contrôle de police, des
-douanes ou des assurances à l'exception des déchets nécessitant des traitements particuliers, livrés dans des conditionnements nécessitant des
-opérations préalables de stockage, de tri et de reconditionnement et dont la qualité est jugée suffisante par l'usine des Cheneviers pour être déversés
-dans les fosses de stockage
-
 18
 
-Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des
-centres de traitement des déchets organiques
+Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception
+des boues) et des centres de traitement des déchets organiques
 
 261
 
@@ -634,8 +626,8 @@ centres de traitement des déchets organiques
 
 19
 
-Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
-traitements grossiers à l'entrée d'installations)
+Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des
+déchets issus des traitements grossiers à l'entrée d'installations)
 
 186
 
@@ -649,60 +641,63 @@ traitements grossiers à l'entrée d'installations)
 
 0
 
-Boues d'épuration
-20
-
-Boues déshydratées des stations d'épuration
-Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le département ou au bénéfice
-d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de l'usine des Cheneviers
-
-30
-
-Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage, granulation), dont la qualité est
-jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
-
-40
-
-Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
-papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
-fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
-
 186
 
 0
-
-Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de
-cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
-préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
 341
 
 0
 
-Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de cartons et papiers
-souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de
-stockage »
+Déchets de chantier, soit les déchets combustibles et non recyclables, tels que les déchets de matière plastique, de bois et de
+cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être
+déversés directement dans les fosses de stockage »
 
 261
 
 0
 
-Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de bois et de cartons et
-papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage préalable
-avant leur déversement dans les fosses de stockage »
+Déchets de chantier encombrants, soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
+bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des
+particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
 406
 
 0
 
+Boues d'épuration
+20
+
+Boues déshydratées des stations d'épuration
+Déchets issus de centres de tri de déchets mélangés au bénéfice d'une autorisation d'exploiter délivrée par le
+département ou au bénéfice d'une autorisation d'exploiter délivrée par le canton de Vaud et soumis à la zone d'apport de
+l'usine des Cheneviers
+
+30
+
+Déchets de bois usagé mélangés issus du traitement mécanique des déchets (par exemple tri, broyage, compactage,
+granulation), dont la qualité est jugée suffisante par l'usine des Cheneviers, à l'exception des déchets de bois à problème
+
+40
+
+Déchets industriels banals (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière plastique, de
+bois et de cartons et papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant
+d'être déversés directement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
+
 41
 
+Déchets industriels banals encombrants (DIB), soit les déchets combustibles et non recyclables tels que les déchets de matière
+plastique, de bois et de cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou
+l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage et dont la qualité est
+jugée suffisante par l'usine des Cheneviers »
 Déchets de chantier
+
 42
 
 43
 
-Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels plantes ou organismes
+Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou terres ou substrats contenant de tels
+plantes ou organismes
 50
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
@@ -809,18 +804,21 @@ Feuilles mortes
 
 100
 
+200
+
+Taxe de prise en charge des déchets organiques des professionnels, par transport
+
 21,50
 
 0
 
-200
-
-0
-
-200 Taxe de prise en charge des déchets organiques des professionnels, par transport
 nc
 
 Taxe additive pour livraison non conforme
+
+200
+
+0
 
 Taxes de traitement
 1 Les gratuités mentionnées en regard des codes sont limitées à une seule livraison par jour et par client.
@@ -911,9 +909,11 @@ vigueur
 01.01.2009
 
 03.06.2009
+10.03.2010
 18.05.2010
 
 11.06.2009
+01.06.2010
 18.05.2010
 
 Modifications et commentaires :
@@ -961,4 +961,5 @@ a. : 48, taxes de traitement/3-6
 (d. : taxes de traitement/7-8 >>
 taxes de traitement/3-4)
 21. n.t. : 15B/3
-22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/3)
+22. n.t. : 7/1; a. : 7/2, 7/3, 8/4, 9, 10
+23. n.t. : rectification selon 7C/1, B 2 05 (2/1, 4/3)
