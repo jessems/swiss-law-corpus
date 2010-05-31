@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "747.201"
 title: "Ordonnance sur la navigation"
 lang: "fr"
-version: "1986-08-15"
-source: "https://www.lexfind.ch/tolv/45169/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/45171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8418"
 format: "pdf"
 ---
@@ -13,164 +13,154 @@ format: "pdf"
 
 Ordonnance
 sur la navigation
-du 8 juillet 1986
+du 16 mars 2010
 
 Le Gouvernement de la République et Canton du Jura,
-vu les articles 3, 58 et 59 de la loi fédérale du 3 octobre 1975 sur la
-navigation intérieure1),
-vu l'article 61, alinéa 2, de la loi du 9 novembre 19782) sur l'introduction
-du Code civil suisse,
-vu l'article 62, alinéa 2, chiffre 5, du Code de procédure pénale de la
-République et Canton du Jura du 9 novembre 19783),
+vu les articles 3, 58 et 59 de la loi fédérale du 3 octobre 1975 sur la navigation
+intérieure1),
+vu l'ordonnance fédérale du 8 novembre 1978 sur la navigation intérieure2),
+vu l'article 61, alinéa 2, de la loi d'introduction du Code civil suisse du
+9 novembre 19783),
+vu l'article 15 de la loi du 28 octobre 2009 sur la pêche 4),
 arrête :
 
 SECTION 1 : Dispositions générales
 Champ
 d'application
 
-Article premier 1 La présente ordonnance règle la navigation sur les
-cours d'eau cantonaux.
-2
+Article premier 1 La présente ordonnance règle la navigation sur les cours
+d'eau situés sur le territoire cantonal.
+2 Le droit fédéral concernant la navigation intérieure est réservé.
+3 Dans la section du Doubs comprise entre Biaufond et Clairbief, la navigation
+
+est régie par la législation française.
+Cours d'eau
+ouverts à la
+navigation
+
+Art. 2 1 La navigation est autorisée sur les cours d'eau suivants :
+a) Le Doubs;
+b) La Birse, la Sorne, l'Allaine, la Scheulte et la Gabiare.
+2 L'article 4, alinéa 2, est réservé.
 
 Autorité
 compétente
 
-Le droit fédéral concernant la navigation intérieure est réservé.
+Art. 3 1 L'Office de l'environnement est désigné comme service cantonal de
+la navigation et, à défaut de dispositions contraires, comme autorité
+compétente au sens de la législation fédérale.
 
-Art. 2 1 L'Office des eaux et de la protection de la nature est désigné
-comme service cantonal de la navigation et, à défaut de dispositions
-contraires, comme autorité compétente au sens de la législation fédérale.
-2
+1
 
-Il assume en particulier les tâches suivantes :
+747.201
+
+2 Il assume en particulier les tâches suivantes :
 
 a) surveillance générale de la navigation;
 b) signalisation des cours d'eau;
 c) octroi d'autorisations et de dérogations en vertu de la présente
 ordonnance.
-Bateaux
+Véhicules
+autorisés
 
-Art. 3 1 Seuls les bateaux à rames et les bateaux de plaisance suivants
-sont autorisés à la navigation :
-a) les canoës et kayaks (à l'exclusion d'autres corps flottants tels les
-matelas pneumatiques, les radeaux et les planches à voile); ces
-bateaux porteront, à un endroit bien visible, le nom et l'adresse du
-propriétaire ou du détenteur4);
-b) les bacs et les barques immatriculés et utilisés pour le transport de
-personnes;
-
-1
-
-747.201
-c) les bateaux immatriculés chargés d'assurer les secours, la police des
-eaux, la police de la navigation, la surveillance de la pêche, le
-contrôle et l'entretien des ouvrages hydrauliques.
+Art. 4 1 Seuls les véhicules suivants, tels que définis par la législation
+fédérale, sont autorisés à la navigation :
+a) les bateaux à pagaie suivants : canoës et kayaks;
+b) les bateaux non motorisés, à l'exception des pédalos et autres engins
+similaires, uniquement lorsqu'ils servent à transporter des personnes d'une
+rive à l'autre aux endroits autorisés par l'Office de l'environnement (bacs);
+c) les bateaux chargés d'assurer les secours, la police des eaux, la police de
+la navigation, la surveillance de la pêche, le contrôle et l'entretien des
+ouvrages hydrauliques.
 2
 
-L'utilisation de matelas pneumatiques et autres accessoires de natation
-est autorisée aux endroits réservés à la baignade.
-SECTION 2 : Navigation sur le Doubs
-De Clairbief à La
-Motte
-
-Art. 4 1 La section du Doubs comprise entre Clairbief et La Motte
-(frontière nationale) est ouverte à la navigation entre le 16 octobre et le
-dernier jour de février.
-2
-
-Entre le 1er mars et le 15 octobre, cette section est ouverte à la
-navigation de 10 heures à 18 heures.
-Doubs français
-
-Art. 5 Dans la section du Doubs comprise entre Biaufond et Clairbief, la
-pratique du canoë-kayak est régie par la législation française.
-
-Indicateurs de
-niveau
-
-Art. 6 1 Des poteaux indicateurs de niveau sont placés à proximité
-immédiate des principaux accès à la rivière. La mise à l'eau des bateaux
-n'est autorisée que lorsque le niveau d'eau est supérieur à la plage
-d'interdiction indiquée sur ces poteaux.
-2
-
-L'Office des eaux et de la protection de la nature détermine la plage
-d'interdiction après avoir consulté les parties intéressées. Toute
-modification demandée par l'une ou l'autre des parties fera l'objet de la
-même procédure.
-Dérogations
-
-Art. 7 1 Des dérogations aux dispositions prévues à l'article 4, alinéa 2,
-peuvent être accordées aux sportifs de pointe jurassiens pour raison
-d'entraînement.
-2
-
-L'Office des eaux et de la protection de la nature peut autoriser la
-pratique du canoë-kayak, les jours ouvrables, entre 18 et 20 heures.
+L'utilisation d'engins de plage (matelas pneumatiques, bouées, etc.) est
+autorisée sur tous les cours d'eau aux endroits réservés à la baignade. Ils ne
+doivent toutefois pas être utilisés pour la navigation.
 3
 
-Les bénéficiaires d'une dérogation muniront leur embarcation d'un
-signe distinctif délivré par l'Office des eaux et de la protection de la
-nature.
-SECTION 3 : Surveillance
-Surveillance et
-police
+L'Office de l'environnement peut autoriser l'utilisation temporaire d'autres
+véhicules sur tous les cours d'eau, notamment pour des études scientifiques.
+SECTION 2 : Navigation
+Navigation sur le
+Doubs
 
-Art. 8
-En leur qualité d'agent de police judiciaire, les gardes
-assermentés exercent la surveillance et la police de la navigation.
+Art. 5 Les limitations suivantes s'appliquent sur le Doubs pour les bateaux à
+pagaie :
+a) entre le 1er mars et le 1er octobre, la navigation n'est autorisée que de
+10 heures à 18 heures;
+b) la navigation n'est autorisée que lorsque le débit mesuré à la station
+fédérale hydrologique d'Ocourt est supérieur à 6m3/s. La mesure est
+effectuée à 17 heures et est valable pour les 24 heures qui suivent. Le
+résultat de la mesure peut être obtenu au numéro de téléphone indiqué
+sur le site internet de l'Office de l'environnement.
+
+Navigation sur
+les autres cours
+d'eau
+
+Art. 6 Sur les cours d'eau désignés à l'article 2, alinéa 1, lettre b, la
+navigation est autorisée uniquement en période de hautes eaux, pour autant
+qu'il n'en résulte pas d'atteinte au milieu naturel.
 
 2
 
 747.201
+
+Autres limitations
+
+Art. 7 D'autres limitations, temporaires ou locales, ordonnées en vertu de la
+législation sur la pêche demeurent réservées.
+
+Dérogations
+
+Art. 8 Des dérogations aux dispositions prévues à l'article 5 peuvent être
+accordées aux sportifs de pointe jurassiens pour raison d'entraînement.
 
 Manifestations
 nautiques
 
-Art. 9 1 Les courses et fêtes nautiques ou toute autre manifestation
-pouvant conduire à des concentrations de bateaux sont soumises à
-l'autorisation de l'Office des eaux et de la protection de la nature.
-2
+Art. 9 1 Les courses et fêtes nautiques ou toute autre manifestation pouvant
+conduire à des concentrations de bateaux sont soumises à autorisation.
+2 L'autorisation est accordée uniquement :
 
-L'autorisation est accordée uniquement :
-
-a) s'il n'y a pas lieu de craindre des atteintes importantes à la qualité de
-l'eau, à l'exercice de la pêche ou à l'environnement;
+a) s'il n'y a pas lieu de craindre des atteintes importantes à la qualité de l'eau,
+à l'exercice de la pêche ou à l'environnement;
 b) si l'assurance responsabilité civile prescrite a été conclue.
-SECTION 4 : Dispositions pénales et finales
+SECTION 3 : Dispositions pénales et finales
 Dispositions
 pénales
 
-Art. 10
-Les infractions aux dispositions de la présente ordonnance
-seront réprimées conformément aux articles 40 et suivants de la loi
-fédérale sur la navigation intérieure1).
+Art. 10 Les infractions aux dispositions de la présente ordonnance sont
+punies de l'amende, à moins qu'elles ne tombent sous le coup d'autres
+dispositions pénales fédérales.
 
 Clause
 abrogatoire
 
-Art. 11 L'ordonnance du 11 juin 1985 sur la navigation est abrogée.
+Art. 11 L'ordonnance du 8 juillet 1986 sur la navigation est abrogée.
 
 Entrée en
 vigueur
 
-Art. 12 La présente ordonnance entre en vigueur le 15 août 1986.
-Delémont, le 8 juillet 1986
+Art. 12 La présente ordonnance entre en vigueur le 1er juin 2010.
+Delémont, le 16 mars 2010
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
-
-1)
-2)
-3)
-4)
-
-RS 747.201
-RSJU 211.1
-RSJU 321.1
-Art. 16 de l'ordonnance fédérale du 8 novembre 1978 sur la navigation dans les
-eaux suisses (RS 747.201.1)
+Le président : Charles Juillard
+Le chancelier : Sigismond Jacquod
 
 3
+
+747.201
+
+1)
+
+RS 747.201
+RS 747.201.1
+3) RSJU 211.1
+4) RSJU 923.11
+2)
+
+4
