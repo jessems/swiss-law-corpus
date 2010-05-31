@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30.03"
 title: "Règlement concernant la commission consultative sur les violences domestiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178997/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/178998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31757"
 format: "pdf"
 ---
@@ -24,23 +24,22 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 6 de la loi sur les violences domestiques, du 16 septembre 2005,
 arrête :
 Art. 1 Commission consultative sur les violences domestiques
-1 La commission consultative sur les violences domestiques (ci-après : la commission) est constituée de 15 à 30 membres représentatifs en raison de leurs fonctions, de leurs
-compétences, de leurs activités ou de leur engagement en matière de violences domestiques.
-2 Ses membres sont nommés par le Conseil d'Etat pour une législature.
+1 La commission consultative sur les violences domestiques (ci-après : la commission) est constituée de 15 à 20 membres représentatifs en raison de leurs fonctions, de leurs
+compétences, de leurs activités ou de leur engagement en matière de violences domestiques.(1)
+2 Ses membres sont nommés par le Conseil d'Etat. (1)
 3 Pour chacun des membres titulaires, il est procédé simultanément à la désignation d'un suppléant.
 Art. 2 Composition
 1 La commission se compose :
 a) de représentants de l'administration cantonale;
 b) de représentants d'organismes publics;
 c) de représentants du pouvoir judiciaire;
-d) de représentants d'institutions privées;
-e) de personnalités et d'experts.
+d) de représentants d'institutions privées.
 2 En cas d'indisponibilité, le membre titulaire est remplacé par le membre suppléant.
 3 Les membres du bureau du délégué aux violences domestiques assistent aux travaux de la commission.
 4 Sur proposition des membres de la commission ou du bureau du délégué aux violences domestiques, des personnalités et des experts extérieurs peuvent être invités à participer aux
 travaux de la commission.
 Art. 3 Présidence et secrétariat
-1 La commission est présidée par le chef du département de la sécurité, de la police et de l’environnement (1) ou son représentant.
+1 La commission est présidée par le chef du département de la sécurité, de la police et de l’environnement (2) ou son représentant.
 2 Le secrétariat de la commission est assuré par le bureau du délégué aux violences domestiques.
 Art. 4 Compétences
 La commission a notamment pour tâches :
@@ -62,10 +61,7 @@ Art. 7 Sous-commission
 3 Le responsable est notamment chargé de faire un retour sur les travaux menés en sous-commission lors de chaque commission et collabore à la rédaction du rapport d'activité
 annuel.
 4 Les membres du bureau du délégué aux violences domestiques peuvent participer aux sous-commissions.
-Art. 8 Indemnité
-Les membres de la commission reçoivent des indemnités sous forme de jetons de présence, dont le montant est fixé par le Conseil d'Etat.
-Art. 9 Secret de fonction
-Les membres de la commission sont tenus au secret de fonction, conformément à l'article 3 de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+[Art. 8, 9] (1)
 Art. 10 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -85,9 +81,12 @@ Entrée en vigueur
 
 07.06.2007
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
 
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+Modifications :
+1. n.t. : 1/1, 1/2; a. : 2/1e, 8, 9
+2. n.t. : rectification selon 7C/1, B 2 05 (3/1)
