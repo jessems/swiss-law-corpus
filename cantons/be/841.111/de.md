@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.111"
 title: "Verordnung über die Ausgleichskasse des Kantons Bern und ihre Zweigstellen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/103735/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/103743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19968"
 format: "pdf"
 ---
@@ -25,9 +25,14 @@ I. Ausgleichskasse des Kantons Bern
 Art. 1
 Aufgaben
 1 Die AKB erfüllt Sozialversicherungsaufgaben nach eidgenössischem und kantonalem Recht.
-2 Sie kann eine verwaltungsunabhängige Stelle mit der Kontrolle der ihr angeschlossenen
+2 Sie führt die Geschäfte der Familienausgleichskasse des Vereins für Sozialversicherungsfragen von
 
-Arbeitgeberinnen und Arbeitgeber beauftragen.
+öffentlichen Institutionen (FAK ÖKB). Die entsprechenden Verwaltungskosten trägt die FAK ÖKB.
+[Fassung vom 24. 3. 2010]
+3 Sie kann eine verwaltungsunabhängige Stelle mit der Kontrolle der ihr sowie der
+
+Familienausgleichskasse des Kantons Bern und der FAK ÖKB angeschlossenen Arbeitgeberinnen und
+Arbeitgeber beauftragen. [Eingefügt am 24. 3. 2010]
 Art. 2
 Organisation
 1. Aufsichtsrat
@@ -72,29 +77,43 @@ Art. 4
 1 Eine von der Verwaltung unabhängige Revisionsstelle prüft die Buchführung, die Jahresrechnung und
 
 die Geschäftsführung der AKB.
+
 2 Der Aufsichtsrat erstattet dem Regierungsrat bei besonderen Vorkommnissen Bericht.
 
-Art. 5
-
+Art. 5 [Fassung vom 24. 3. 2010]
 Zusammenarbeit zwischen der AKB und anderen Stellen
 1. ASVS
-1 Die AKB und das Amt für Sozialversicherung und Stiftungsaufsicht (ASVS) arbeiten kostenlos
-
-zusammen und unterstützen sich gegenseitig beim Erarbeiten von Unterlagen.
-2 Für die Erfüllung der Aufgaben in der Kinderzulagenordnung räumt die AKB dem ASVS im Sinne eines
-
-Abrufverfahrens den elektronischen Zugriff auf ihr Zentralregister ein.
-Art. 6
+Die AKB und das Amt für Sozialversicherung und Stiftungsaufsicht (ASVS) arbeiten kostenlos zusammen
+und unterstützen sich gegenseitig beim Erarbeiten von Unterlagen.
+Art. 6 [Fassung vom 24. 3. 2010]
 2. kantonale Steuerverwaltung
-1 Die kantonale Steuerverwaltung räumt der AKB zur Festsetzung der persönlichen AHV-, IV- und EO-
+1 Die kantonale Steuerverwaltung räumt der AKB einen elektronischen Zugriff im Sinne eines
 
-Beiträge, der Ergänzungsleis- tungen zur AHV/IV und der einkommensabhängigen Familienzulagen für
-Kleinbauern und landwirtschaftliche Arbeitnehmerinnen und Arbeitnehmer im Sinne eines Abrufverfahrens
-den elektronischen Zugriff auf die notwendigen Steuerdaten gegen Entschädigung ein.
-2 Der Zugriff auf Steuerdaten darf nur erfolgen, soweit die betroffene steuerpflichtige Person die kantonale
+Abrufverfahrens auf die Register-, Veranlagungs- und Leitdaten ein, die sie zur Festsetzung folgender
+Beiträge oder Leistungen benötigt:
+a
 
-Steuerverwaltung vom Steuergeheimnis schriftlich entbunden hat. Die kantonale Steuerverwaltung kann
-entsprechende Kontrollen durchführen.
+persönliche Beiträge für die AHV, die IV und die EO von Selbstständigerwerbenden,
+Nichterwerbstätigen und Arbeitnehmerinnen und Arbeitnehmern ohne beitragspflichtigen
+Arbeitgeber,
+
+b
+
+Ergänzungsleistungen zur AHV und IV und
+
+c
+
+Familienzulagen für Nichterwerbstätige.
+
+2 Der Zugriff auf die Register-, Veranlagungs- und Leitdaten zur Festsetzung der Leistungen nach Absatz
+
+1 Buchstabe b und c darf nur erfolgen, soweit die betroffene steuerpflichtige Person die kantonale
+Steuerverwaltung vom Steuergeheimnis schriftlich entbunden hat.
+3 Die kantonale Steuerverwaltung kann Kontrollen bezüglich der Einhaltung von Absatz 2 durchführen. Sie
+
+protokolliert zu diesem Zweck die Datenzugriffe im Sinne von Artikel 6 der Datenschutzverordnung vom
+22. Oktober 2008 (DSV) [BSG 152.040.1]. Zugriff auf die Protokolldaten haben die Kontrollorgane der
+kantonalen Steuerverwaltung.
 Art. 7
 ... [Aufgehoben am 14. 10. 2009]
 II. Zweigstellen
@@ -110,20 +129,23 @@ bringen.
 Art. 9
 Aufgaben
 1. Grundsatz
-1 Die Zweigstellen wirken beim Vollzug der Sozialversicherungsaufgaben der AKB mit. Sie führen
+1 Die Zweigstellen wirken beim Vollzug der Sozialversicherungsaufgaben der AKB und bei der Führung
 
-insbesondere die in Artikel 116 Absatz 1 der Verordnung des Bundesrats vom 31. Oktober 1997 über die
-Alters- und Hinterlassenenversicherung (AHVV) [SR 831.101] vorgesehenen Aufgaben durch.
+der Geschäfte der FAK ÖKB mit. Sie führen insbesondere die in Artikel 116 Absatz 1 der Verordnung des
+Bundesrates vom 31. Oktober 1997 über die Alters- und Hinterlassenenversicherung (AHVV) [SR 831.101]
+vorgesehenen Aufgaben durch. [Fassung vom 24. 3. 2010]
 2 Den Zweigstellen obliegen auch die in Artikel 10 aufgezählten weiteren Aufgaben.
 3 Die AKB kann einzelnen Zweigstellen durch öffentlich-rechtlichen Vertrag zusätzlich Aufgaben der AKB,
 
 insbesondere die Kompetenz zum Erlass von Verfügungen übertragen.
 Art. 10
 2. weitere Aufgaben
-1 Die Zweigstellen nehmen Anmeldungen und Gesuche für Leistungen aus den von der AKB betreuten
+1 Die Zweigstellen nehmen Anmeldungen und Gesuche für Leistungen aus den von der AKB
 
-Sozialversicherungswerken entgegen, leiten die überprüften Unterlagen an die AKB weiter und melden ihr
-laufend alle erheblichen Veränderungen.
+durchgeführten Sozialversicherungen und für Leistungen der FAK ÖKB entgegen. Sie leiten die
+
+überprüften Unterlagen und das Ergebnis ihrer Abklärungen an die AKB weiter und melden ihr laufend alle
+erheblichen Veränderungen. [Fassung vom 24. 3. 2010]
 2 Sie wirken mit bei der
 
 a
@@ -142,7 +164,8 @@ Eröffnung und Nachführung von individuellen Konten;
 
 d
 
-Überprüfung von Leistungsansprüchen und -abrechnungen;
+Überprüfung und Abklärung von Leistungsansprüchen und -abrechnungen, [Fassung vom 24. 3.
+2010]
 
 e
 
@@ -159,8 +182,37 @@ Massnahmen auf Kosten des Trägers vornehmen.
 Art. 12
 Verhältnis zwischen den Zweigstellen und den Einwohnergemeinden
 Die Einwohnergemeinden stellen den Zweigstellen unaufgefordert, laufend und kostenlos die für die
-Überprüfung der Versicherungs- und Beitragspflicht sowie die für das Feststellen der Leis- tungsansprüche
+Überprüfung der Versicherungs- und Beitragspflicht sowie die für das Feststellen der Leistungsansprüche
 geeigneten und notwendigen Angaben zur Verfügung.
+Art. 12a [Eingefügt am 24. 3. 2010]
+Zusammenarbeit mit der kantonalen Steuerverwaltung
+1 Die kantonale Steuerverwaltung räumt den Zweigstellen, die nachweisen, dass der Datenbezug bei der
+
+Gemeinde zu Verzögerungen führt, auf Antrag einen elektronischen Zugriff im Sinne eines
+Abrufverfahrens auf die Register-, Veranlagungs- und Leitdaten ein, die sie zur Festsetzung folgender
+Beiträge oder Leistungen benötigen:
+a
+
+persönliche Beiträge für die AHV, die IV und die EO von Selbstständigerwerbenden,
+Nichterwerbstätigen und Arbeitnehmerinnen und Ar-beitnehmern ohne beitragspflichtigen
+Arbeitgeber,
+
+b
+
+Ergänzungsleistungen zur AHV und IV und
+
+c
+
+Familienzulagen für Nichterwerbstätige.
+
+2 Der Zugriff auf die Register-, Veranlagungs- und Leitdaten zur Festsetzung der Leistungen nach Absatz
+
+1 Buchstabe b und c darf nur erfolgen, soweit die betroffene steuerpflichtige Person die kantonale
+Steuerverwaltung vom Steuergeheimnis schriftlich entbunden hat.
+3 Die kantonale Steuerverwaltung kann Kontrollen bezüglich der Einhaltung von Absatz 2 durchführen. Sie
+
+protokolliert zu diesem Zweck die Datenzugriffe im Sinne von Artikel 6 DSV [BSG 152.040.1]. Zugriff auf
+die Protokolldaten haben die Kontrollorgane der kantonalen Steuerverwaltung.
 Art. 13
 Kontrolle der Zweigstellen
 1 Die AKB prüft die Geschäfte der Zweigstellen.
@@ -169,6 +221,7 @@ Kontrolle der Zweigstellen
 Art. 14
 Personal
 1 Der Träger sorgt im Einvernehmen mit der AKB für die Einarbeitung des Personals einer Zweigstelle.
+
 2 Die AKB kann den Besuch von Ausbildungsveranstaltungen als obligatorisch erklären. Die allgemeinen
 
 Kosten für die Durchführung dieser Veranstaltungen gehen zu Lasten der AKB. Der Träger einer
@@ -179,35 +232,26 @@ Der Kanton führt unter der Bezeichnung «Zweigstelle Staatspersonal» eine Zwei
 der Kantonsverwaltung. Die Bestimmungen über die Zweigstellen der Gemeinden sind sinngemäss
 anwendbar.
 III. Verwaltungskosten
-Art. 16
+Art. 16 [Fassung vom 24. 3. 2010]
 Verwaltungskostenbeiträge
-1 Der Verwaltungskostenbeitrag für Selbstständigerwerbende und nichterwerbstätige Personen darf drei
+1 Die Verwaltungskostenbeiträge dürfen fünf Prozent der AHV/IV/EO-Beitragssumme, die
 
-Prozent der geschuldeten persönlichen AHV/IV/EO-Beiträge nicht übersteigen.
-2 Der Verwaltungskostenbeitrag für Arbeitgeberinnen und Arbeitgeber darf zweieinhalb Prozent der auf
-
-der Lohnsumme geschuldeten AHV/IV/EO-Beiträge nicht übersteigen.
-3 Keine Verwaltungskostenbeiträge werden erhoben auf Beiträgen, die
+Arbeitgeberinnen und Arbeitgeber, Selbstständigerwerbende und Nichterwerbstätige zu entrichten haben,
+nicht übersteigen.
+2 Keine Verwaltungskostenbeiträge werden erhoben auf AHV/IV/EO-Beiträgen, die
 
 a
 
-der beitragspflichtigen Person nach den Vorschriften der AHV-Gesetzgebung erlassen werden
-und von der Wohnsitzgemeinde zu bezahlen sind;
+von Arbeitnehmerinnen und Arbeitnehmern bezahlt werden, deren Arbeitgeberinnen und
+Arbeitgeber nicht der AHV-Beitragspflicht unterstehen,
 
 b
 
-von Arbeitnehmerinnen und Arbeitnehmern bezahlt werden, deren Arbeitgeberinnen und
-Arbeitgeber nicht der AHV-Beitragspflicht unterstehen;
-
-c
-
-von Lehranstalten bei ihren Schülerinnen, Schülern und Studierenden oder von Anstalten des
-Straf- und Massnahmenvollzugs und von Jugendheimen bei ihren Insassinnen oder Insassen als
-Mindestbeitrag direkt erhoben werden.
+von Lehranstalten bei ihren Schülerinnen, Schülern und Studierenden, von Anstalten des Strafund Massnahmenvollzugs und von Jugendheimen bei ihren Eingewiesenen direkt erhoben
+werden.
 
 Art. 17
 Verwaltungskostenzuschüsse
-
 1. Art
 1 Die AKB entschädigt die Träger der Zweigstellen durch finanzielle Abgeltung.
 2 Sie kann geeignete Zweigstellen zusätzlich mit besonderen Einrichtungen zur Verbesserung der
@@ -218,9 +262,11 @@ Art. 18
 1 Die Träger der Zweigstellen erhalten von der AKB für die Verrichtung ihrer allgemeinen Aufgaben
 
 jährlich insgesamt 15 Prozent der von der AKB vereinnahmten Verwaltungskostenbeiträge.
-2 Sie erhalten zusätzlich für die Durchführung der kantonalen Kinderzulagenordnung jährlich insgesamt
+2 Sie erhalten zusätzlich für die Mitwirkung bei der Durchführung der bundesrechtlichen und kantonalen
 
-ein halbes Prozent bis ein ganzes Prozent der von der AKB vereinnahmten Arbeitgeberbeiträge.
+Familienzulagenordnung jährlich insgesamt ein halbes Prozent bis ein ganzes Prozent der Beiträge, die
+von der AKB für die Familienausgleichskasse des Kantons Bern und die FAK ÖKB zur Finanzierung der
+Familienzulagen vereinnahmt worden sind. [Fassung vom 24. 3. 2010]
 Art. 19
 3. Verteilung
 1 Der auf den Träger einer Zweigstelle entfallende Anteil berücksichtigt
@@ -277,7 +323,6 @@ Zweigstellen nach aussen und gegenüber der AKB als eine einzige Zweigstelle auf
 Zusammenschlussbeiträge der AKB vollumfänglich zurückzuerstatten.
 Art. 23
 Aufhebung bisherigen Rechts
-
 Die Verordnung vom 9. Dezember 1983 über die Ausgleichskasse des Kantons Bern und ihre
 Zweigstellen wird aufgehoben.
 Art. 24
@@ -295,3 +340,5 @@ BAG 98–80, in Kraft am 1. 1. 1999
 BAG 00–108, in Kraft am 1. 1. 2001
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+24.3.2010 V
+BAG 10–32, in Kraft am 1. 6. 2010
