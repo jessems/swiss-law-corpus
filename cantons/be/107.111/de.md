@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129708/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/129723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -101,10 +101,12 @@ c
 
 die Präsidentin oder der Präsident des Grossen Rates in den übrigen Fällen.
 
-Art. 7
+Art. 7 [Fassung vom 16. 12. 2009]
 c Regierungsrat und Direktionen
 Gesuche um Einsicht in Akten zu Geschäften des Regierungsrates, einer Direktion oder der Staatskanzlei
-werden vom Direktionssekretariat oder Amt behandelt, welches das Geschäft vorbereitet hat.
+werden vom Direktionssekretariat oder Amt behandelt welches das Geschäft vorbereitet hat. Artikel 13
+Absatz 2 der Verordnung vom 16. Dezember 2009 über die Klassifizierung, die Veröffentlichung und die
+Archivierung von Beschlüssen des Regierungsrates und Vorträgen bleibt vorbehalten.
 Art. 8
 d Staatsarchiv
 1 Gesuche um Einsicht in Akten, welche sich im Staatsarchiv befinden, behandelt
@@ -147,7 +149,6 @@ zuständige Behörde weiter.
 
 hinreichend genau, so verlangt die Behörde von der gesuchstellenden Person ergänzende und
 präzisierende Angaben. Reicht die gesuchstellende Person diese Angaben nicht innert der gesetzten Frist
-
 ein, gilt das Gesuch als zurückgezogen.
 3 Die Behörde informiert die gesuchstellende Person, wenn diese mit erheblichen Kostenfolgen rechnen
 
@@ -211,7 +212,6 @@ Aktenkopie gewähren, wenn der Verwaltungsaufwand kleiner ist.
 3 Die Behörde sorgt für die Sicherheit der Daten während der Einsichtnahme.
 
 2. Information von Amtes wegen durch kantonale Behörden
-
 2.1 Grundsätze
 Art. 17
 Allgemeines Interesse
@@ -263,10 +263,10 @@ in Fachzeitschriften veröffentlicht werden.
 2a. Information in ausserordentlichen Lagen [Titel eingefügt am 16. 12. 1998]
 Art. 23a [Eingefügt am 16. 12. 1998]
 Grundsätze
+
 1 Die aktive Information nach den Grundsätzen des Informationsgesetzes ist von Beginn weg Teil der
 
 Führung bei Katastrophen und in Notlagen. [Fassung vom 27. 10. 2004]
-
 2 Die Führungsorgane aller Stufen stellen sicher, dass die Bevölkerung zeitgerecht, regelmässig und offen
 
 informiert wird.
@@ -340,8 +340,8 @@ einfacher Form insbesondere die Zuständigkeiten und Abläufe.
 
 Verfügung.
 3. Akkreditierung von Medienschaffenden
-Art. 24
 
+Art. 24
 Zuständigkeit
 Zuständig für die Akkreditierung und für den Entzug der Akkreditierung ist das Amt für Kommunikation
 [Fassung vom 2. 7. 2008] .
@@ -416,9 +416,9 @@ Buchstabe a sind zudem die journalistischen Berufsorganisationen anzuhören.
 umgehend zurückzugeben.
 Art. 29
 Nicht akkreditierte Medienschaffende
+
 Nicht akkreditierte Medienschaffende erhalten die gewünschten Dokumente auf Anfrage.
 4. Gemeindeversammlungen
-
 Art. 30
 1 Wer Bild- und Tonaufnahmen oder -übertragungen von Gemeindeversammlungen machen will, hat dies
 
@@ -468,14 +468,14 @@ Art. 35
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Verordnung vom 10. Dezember 1980 über das Stimmregister [BSG 141.113]:
+
 2. Gemeindeverordnung vom 30. November 1977 (GV) [Aufgehoben durch Gemeindeverordnung
 vom 16.12.1998; BSG 170.111]:
 3. Verordnung vom 3. Juli 1991 über den Finanzhaushalt der Gemeinden (VFHG) [Aufgehoben
 durch Gemeindeverordnung vom 16.12.1998; BSG 170.111]:
-
 4. Verordnung vom 2. April 1946 über die kirchlichen Stimmregister und das Verfahren bei
-kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 31. 5. 2006 über die
-Pfarrwahlen, BSG 410.131]:
+kirchlichen Wahlen und Abstimmungen [Aufgehoben, jetzt V vom 19. 10. 2011 über das
+Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarrer- und Hilfspfarrstellen, BSG 414.311]:
 5. Verordnung vom 24. Juni 1992 über das Staatsarchiv des Kantons Bern [Aufgehoben durch
 V vom 4. 11. 2009 über die Archivierung, BSG 108.111]:
 6. See- und Flussuferverordnung vom 29. Juni 1983 [BSG 704.111]:
@@ -513,3 +513,7 @@ Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 BAG 08–122, in Kraft am 1. 1. 2009
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+16.12.2009 V
+über die Klassifizierung, die Veröffentlichung und die Archivierung von Beschlüssen des Regierungsrates
+
+und Vorträgen, BAG 10–7 (Art. 16), in Kraft am 1. 6. 2010

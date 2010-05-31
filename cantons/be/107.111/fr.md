@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "107.111"
 title: "Verordnung über die Information der Bevölkerung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129708/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/129723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23074"
 format: "pdf"
 ---
@@ -97,10 +97,12 @@ c
 
 au président ou à la présidente du Grand Conseil dans les autres cas.
 
-Art. 7
+Art. 7 [Teneur du 16. 12. 2009]
 c Conseil-exécutif et Directions
-Le secrétariat général ou l'office qui a préparé l'affaire statue sur les requêtes de consultation de dossiers
-concernant des affaires du Conseil-exécutif, des Directions ou de la Chancellerie d'Etat.
+Le secrétariat général ou l’office qui a préparé l’affaire statue sur les requêtes de consultation de dossiers
+concernant des affaires du Conseil-exécutif, des Directions ou de la Chancellerie d’Etat. L’article 13, alinéa
+2 de l’ordonnance du 16 décembre 2009 sur la classification, la publication et l’archivage des arrêtés du
+Conseil-exécutif et des rapports y relatifs est réservé.
 Art. 8
 d Archives de l'Etat
 1 Les requêtes concernant la consultation de dossiers versés aux Archives de l'Etat sont traitées,
@@ -145,7 +147,6 @@ l'autorité compétente.
 
 consulter et les données qui l'intéressent, l'autorité lui enjoint de fournir des précisions ou des indications
 complémentaires. Si la personne requérante ne s'exécute pas dans le délai imparti, sa requête est
-
 considérée comme retirée.
 3 Si la requête est susceptible d'entraîner des frais considérables (art. 30, 2e al. LIn [RSB 107.1] ), l'autorité
 
@@ -209,7 +210,6 @@ le travail administratif en est ainsi réduit.
 3 L'autorité veille à la sécurité des données durant la consultation.
 
 2. Information d'office par les autorités cantonales
-
 2.1 Principes
 Art. 17
 Intérêt général
@@ -263,6 +263,7 @@ Publication de décisions de justice administrative
 2a. Information dans les situations extraordinaires [Titre introduit le 16. 12. 1998]
 Art. 23a [Introduit le 16. 12. 1998]
 Principes
+
 1 L'information active selon les principes de la loi sur l'information [RSB 107.1] est dès le début partie
 
 intégrante de la conduite en cas de catastrophe ou en situation d'urgence. [Teneur du 24. 10. 2004]
@@ -338,8 +339,8 @@ l'information. Ils règlent notamment la répartition des compétences et les pr
 2 L'Office de la communication [Teneur du 2. 7. 2008] tient à disposition un concept d'information à titre de
 
 modèle.
-3. Accréditation des professionnels des médias
 
+3. Accréditation des professionnels des médias
 Art. 24
 Compétence
 L'Office de la communication [Teneur du 2. 7. 2008] est compétent pour accorder et pour retirer
@@ -413,8 +414,8 @@ les organisations de professionnels des médias.
 
 carte de légitimation.
 Art. 29
-Professionnels des médias non accrédités
 
+Professionnels des médias non accrédités
 Les professionnels des médias qui ne sont pas accrédités reçoivent sur demande les documents qu'ils
 désirent.
 4. Assemblées communales
@@ -475,8 +476,8 @@ communes; RSB 170.111]:
 3. Ordonnance du 3 juillet 1991 sur la gestion financière des communes (OGFCo) [Abrogée
 par O du 16. 12. 1998 sur les communes; RSB 170.111]:
 4. Ordonnance du 2 avril 1946 sur les registres des votants ainsi que les élections et
-votations en matière ecclésiastique [Abrogée, actuellement O du 31. 5. 2006 sur l'élection des
-ecclésiastiques; RSB 410.131]:
+votations en matière ecclésiastique [Abrogée, actuellement O du 19. 10. 2011 sur les rapports de
+travail des titulaires de poste d'ecclésiastique ou d'ecclésiastique auxiliaire (OREA); RSB 414.311]:
 5. Ordonnance du 24 juin 1992 sur les Archives de l'Etat de Berne [Abrogée par O du 4. 11. 2009
 sur l'archivage (OArch); RSB 108.111]:
 6. Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières [RSB 704.111]:
@@ -513,9 +514,12 @@ CHA); en vigueur dès le 1. 8. 2008
 22.10.2008 O
 ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 
 administratives; en vigueur dès le 1. 1. 2009
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+16.12.2009 O
+ROB 10–7 (art. 16); O sur la classification, la publication et l'archivage des arrêtés du Conseil-exécutif et
+des rapports y relatifs (O sur la classification, OCACE); en vigueur dès le 1. 6. 2010
