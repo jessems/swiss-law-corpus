@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d’application de la loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2008-02-15"
-source: "https://www.lexfind.ch/tolv/176665/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/176666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -95,8 +95,8 @@ Art. 13A(2) Principes de gouvernance
 a) la même personne ne peut pas à la fois assumer la présidence de l'organe suprême et être membre de la direction de l'établissement;
 b) le président ou la présidente et la direction, respectivement leurs représentants, ne doivent pas avoir de liens de parenté ou d'étroites relations commerciales.
 2 Les membres composant l'organe suprême ne doivent pas exercer d'activité générant des conflits d'intérêts dans l'exercice de leur mandat. En particulier, ils ne doivent être ni
-
 directement ni indirectement fournisseurs de l'établissement ou chargés de travaux pour son compte.
+
 Art. 14 Autorisation d’exploitation et émolument
 1 L’autorisation d’exploitation est délivrée par le département au titulaire de l’autorisation. La décision du département est écrite est motivée. Elle est rendue dans les 45 jours qui
 suivent le dépôt de la demande complète.
@@ -178,8 +178,8 @@ département des constructions et des technologies de l'information, en particul
 5 Sur la base du rapport conjoint des deux départements, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement.
 Art. 27(2)
 Art. 28(2) Versement
-
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention d'investissement, celle-ci est versée au titulaire de l'autorisation à l'achèvement des travaux, sur présentation des
+
 devis, factures et, le cas échéant, des comptes.
 2 Pour les subventions destinées à la construction, la rénovation, l'agrandissement ou l'aménagement, les pièces suivantes sont présentées à cet effet :
 a) déclarations formelles et sans réserve des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
@@ -197,15 +197,10 @@ Le département délègue à la direction générale de l'action sociale les com
 Art. 30(2) Organisation
 1 La commission prévue par les articles 48 et suivants de la loi désigne en son sein son vice-président, appelé à suppléer le président en son absence.
 2 Convoquée par le président, elle se réunit à fréquence régulière et aussi souvent que l'exige l'accomplissement des tâches qui lui sont confiées par la loi.
-3 Chaque séance de la commission fait l'objet d'un procès-verbal signé par le président ou, en son absence, par le vice-président. Les procès-verbaux sont conservés au secrétariat de
-la commission.
 Art. 31(2) Quorum et décisions
 Les décisions sont prises à la majorité des membres présents. En cas d'égalité des votes, une voix prépondérante est accordée au président de la commission ou, en son absence, au
 vice-président.
-Art. 32(2) Rapport annuel
-La commission adresse chaque année un rapport d'activité au département de la solidarité et de l'emploi.
-Art. 33(2) Indemnités
-Les membres de la commission reçoivent des jetons de présence dont le montant est fixé par le Conseil d'Etat.
+[Art. 32, 33] (3)
 
 Section 2(2) Procédure
 Art. 34(2) Demandes d'admission en établissement ou d'accompagnement à domicile
@@ -253,9 +248,14 @@ Entrée en vigueur
 28.02.2006
 15.02.2008
 
+10.03.2010
+
+01.06.2010
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 26, 27, 28)
 2. n. : 13A, ( d. : chap. VII >> chap. VIII) chap. VII, section 1 du chap. VII,
 (d. : 29-30 >> 38-39) 29-30, 31, 32, 33, section 2 du chap. VII, 34, 35, 36, 37, 40;
 n.t. : cons., 1, chap. III, 13/2, 18, chap. IV, 19, 20, 21, 22, 23, 24/2, 25, 26, 28;
 a. : 11, 27
+3. a. : 30/3, 32, 33
