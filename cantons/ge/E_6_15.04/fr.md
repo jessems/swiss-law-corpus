@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l’exercice de la profession d’huissier judiciaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175379/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175380/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Art. 1 (1) Nombre
 Les huissiers judiciaires sont au nombre de 9.
 Art. 1A (9) Délégation de compétences
 Conformément à l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, et sur délégation du Conseil d'Etat, le
-département de la sécurité, de la police et de l’environnement(10) (ci-après : département) est compétent pour :
+département de la sécurité, de la police et de l’environnement(11) (ci-après : département) est compétent pour :
 a) nommer, parmi les candidats qui ont réussi l'examen, celui ou ceux qui lui paraissent les plus aptes à assumer la fonction d'huissier (art. 144 de la loi);
 b) refuser des nominations (art. 144 de la loi);
 c) prononcer la suspension pour un an au plus ou la destitution d'un huissier judiciaire, sur préavis de la commission de surveillance (art. 149D, al. 2, de la loi);
@@ -71,10 +71,11 @@ Art. 9A (5) Recours
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 10 Commission d’examen
-1 Une commission d’examen est nommée tous les 4 ans par le Conseil d’Etat. Elle se compose de 7 à 9 membres, dont 2 huissiers judiciaires, et de 2 suppléants.
-2 La commission est présidée par le conseiller d’Etat chargé du département (10) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
+1 Une commission d'examens composée de 7 à 9 membres, dont 2 huissiers judiciaires, et de 2 suppléants est nommée par le Conseil d'Etat. (10)
+2 La commission est présidée par le conseiller d’Etat chargé du département (11) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
 3 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l’examen.(5)
+4 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (10)
 Art. 11(8) Emolument
 Un émolument de 250 F doit être versé au département préalablement à tout examen.
 Art. 11A(8) Délivrance du brevet d'huissier judiciaire
@@ -89,8 +90,8 @@ acception de personne, sous réserve des prohibitions pour cause de parenté pr�
 2 Ils ont cependant le droit d’exiger le paiement préalable de leurs émoluments et déboursés, conformément au tarif.
 Art. 13 Secret de fonction
 1 Les huissiers sont tenus d’observer le secret dans tous les actes de leur ministère, notamment lorsqu’il s’agit de mesures provisionnelles.
-2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont chargés d’instrumenter, des mesures requises contre elle avant leur
 
+2 Il leur est interdit de donner connaissance, directement ou indirectement, à la partie contre laquelle ils sont chargés d’instrumenter, des mesures requises contre elle avant leur
 exécution.
 Art. 14 Légitimation
 Toutes les fois qu’ils exécutent les actes de leur ministère, les huissiers doivent, sur demande, exhiber leur carte de légitimation avant de commencer leur mission.
@@ -159,9 +160,11 @@ Entrée en vigueur
 01.01.2009
 
 18.08.2009
+10.03.2010
 18.05.2010
 
 01.08.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -176,4 +179,5 @@ Modifications :
 n.t. : 2, 3/1, 3/3, 11, 16/1, 19/2 phr. 1;
 a. : 4
 9. n.t. : 1A
-10. n.t. : rectification selon 7C/1, B 2 05 (1A, 10/2)
+10. n. : 10/4; n.t. : 10/1
+11. n.t. : rectification selon 7C/1, B 2 05 (1A, 10/2)
