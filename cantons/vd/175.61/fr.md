@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "175.61"
 title: "LOI sur les fusions de communes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117211/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/117225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21331"
 format: "pdf"
 ---
 
-Adopté le 07.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.01.2009 (en vigueur)
+Adopté le 07.12.2004, entrée en vigueur le 01.02.2005 - Etat au 01.06.2010 (en vigueur)
 
 LOI
 sur les fusions de communes
@@ -42,14 +42,21 @@ Une fusion de communes est la réunion de deux ou de plusieurs communes en une s
 La procédure de fusion est gratuite; aucune taxe et aucun émolument ne sont prélevés par l'Etat.
 
 Art. 2
-Rôle du département et des préfets
+Rôle du département et des préfets 2
 1
 Le département en charge des relations avec les communes (ci-après : le département) et les préfets appuient les
 communes en matière de fusion. Ils peuvent notamment collaborer avec elles à la préparation d'une fusion et leur adresser
 des recommandations.
 2
 
-Le département coordonne l'activité des autres départements lors de fusions de communes.
+Le département:
+a.
+b.
+c.
+
+coordonne l'activité des autres départements lors de fusions de communes ;
+conduit les procédures de préavis et d'approbation auprès des autorités fédérales et cantonales compétentes ;
+informeles autres départements des fusions de communes allant entrer en vigueur.
 
 Chapitre II
 
@@ -87,24 +94,29 @@ d. les règlements et tarifs qui s'appliqueront à la nouvelle commune, sous ré
 e. la date à laquelle la fusion entrera en vigueur.
 
 Art. 6
-Vérification de la légalité du projet de convention de fusion
+Vérification de la légalité du projet de convention 2
 1
 Le projet de convention de fusion est soumis au département qui en vérifie la légalité.
-Art. 7
-Compétence des autorités délibérantes
-1
-La convention de fusion est adoptée simultanément par le conseil général ou communal de chacune des communes
-concernées.
+2
+
+Le département soumet le projet de convention à la Commission de nomenclature, aux Archives cantonales et à l'Office
+fédéral de topographie, et recueille leurs déterminations. Le préavis de la Commission de nomenclature n'a pas de portée
+contraignante.
 
 175.61
 
 L. fusions de communes
 
+Art. 7
+Compétence des autorités délibérantes 2
+1
+La convention de fusion est adoptée simultanément par le conseil général ou communal de chacune des communes
+concernées. En dérogation à l'article 35 LC A, les municipalités des communes concernées peuvent modifier, d'un commun
+accord, le texte de la convention de fusion jusqu'au moment où les organes délibérants se prononcent sur son adoption.
 2
 
-Lorsque la proposition de fusion résulte d'une votation populaire, les conseils généraux ou communaux des communes
-concernées formulent uniquement une recommandation de vote sur la convention de fusion à l'attention des corps
-électoraux.
+…
+
 Art. 8
 Votations populaires sur la convention de fusion
 1
@@ -151,7 +163,7 @@ D'autres exceptions à l'article 5, alinéa 2, lettre d peuvent être prévues p
 dans la convention de fusion avec la mention de leur durée. Celle-ci ne peut aller au-delà de deux ans dès le jour de l'entrée
 en vigueur de la fusion.
 Art. 13
-Elections
+Elections 2
 1
 Entre la ratification de la convention de fusion par le Grand Conseil et l'entrée en vigueur de la fusion, les autorités de la
 nouvelle commune doivent être élues. Si la fusion entre en vigueur en cours de législature, elles sont élues pour la fin de
@@ -163,7 +175,13 @@ autorités de la nouvelle commune seront constituées sans élection pour la fin
 convention de fusion doit indiquer le nombre des membres du conseil communal et de la municipalité, ainsi que les
 modalités de leur désignation. A défaut, le conseil communal et la municipalité sont constitués en réunissant les autorités de
 chacune des communes qui fusionnent. Dans tous les cas, la convention de fusion désigne nommément le syndic.
-Représentativité 1
+3
+
+Si la fusion entre en vigueur dans les six mois après la fin de la législature, en dérogation à l'alinéa 1, 2ème phrase du
+présent article, la convention de fusion peut prévoir que le mandat des autorités des communes concernées est prolongé
+sans élection jusqu'à l'entrée en vigueur de la fusion. Les autorités de la nouvelle commune doivent être élues comme le
+prévoit l'alinéa 1, 1ère phrase ci-dessus.
+Représentativité 1, 2
 a) Elections
 1
 En dérogation à l'article 13, alinéa 1er de la présente loi, la convention de fusion peut prévoir que, pour la première
@@ -173,9 +191,20 @@ Art. 14
 
 2
 
-Dans ce cas, les sièges du conseil communal ou de la municipalité de la nouvelle commune sont répartis entre les
-arrondissements, proportionnellement à l'effectif de leur population selon le dernier recensement annuel cantonal. Il peut
-être dérogé aux limites que la loi sur les communes A fixe au nombre des membres du conseil communal. Chaque
+Dans ces cas, les sièges du conseil communal de la nouvelle commune sont répartis entre les arrondissements,
+proportionnellement à l'effectif de leur population selon le dernier recensement annuel cantonal.
+2bis
+
+La convention peut fixer le nombre de sièges de la municipalité par arrondissement électoral. Par défaut, les sièges sont
+répartis conformément à l'alinéa 2 ci-dessus.
+
+L. fusions de communes
+
+175.61
+
+2ter
+
+Il peut être dérogé aux limites que la loi sur les communes fixe au nombre des membres du conseil communal. Chaque
 arrondissement a droit au moins à un siège au conseil communal.
 3
 
@@ -189,40 +218,36 @@ s'applique encore une fois lors des élections générales pour la législature 
 
 La nouvelle commune forme un seul et unique arrondissement électoral pour l'élection du syndic.
 
-L. fusions de communes
-
-175.61
-
 b) Vacances
 Art. 15 1
 1
 Au cours des législatures où les anciennes communes constituent plusieurs arrondissements électoraux au sens de
 l'article 14, alinéa 1er de la présente loi, les sièges devenus vacants au conseil communal ou à la municipalité doivent être
-repourvus séparément dans le ou les arrondissements concernés, conformément à la loi sur les communes A et à la loi sur
+repourvus séparément dans le ou les arrondissements concernés, conformément à la loi sur les communes Aet à la loi sur
 l'exercice des droits politiques B.
 2
 
 En cas d'absence de candidat officiel dans un arrondissement électoral, la nouvelle commune forme alors l'arrondissement
 électoral pour l'élection complémentaire.
 Art. 16
-Budget
+Budget 2
 1
 Jusqu'à l'entrée en vigueur de la fusion, chaque commune adopte son budget conformément aux dispositions légales et
 réglementaires. Dès l'entrée en vigueur de la fusion, la nouvelle commune a son propre budget adopté par ses autorités une
 fois celles-ci entrées en fonction.
 2
 
-En cas d'entrée en vigueur de la fusion en cours d'année civile, les budgets des anciennes communes peuvent être repris
-par la nouvelle commune jusqu'à la fin de l'année civile en cours.
+En cas d'entrée en vigueur de la fusion en cours d'année civile, les budgets des anciennes communes sont repris par la
+nouvelle commune jusqu'à la fin de l'année civile en cours.
 Art. 17
-Comptes
+Comptes 2
 1
 Jusqu'à l'entrée en vigueur de la fusion, chaque commune tient ses comptes conformément aux dispositions légales et
 réglementaires. Dès l'entrée en vigueur de la fusion, la nouvelle commune tient ses propres comptes.
 2
 
-En cas d'entrée en vigueur de la fusion en cours d'année civile, le bouclement des comptes des anciennes communes peut
-être effectué par la nouvelle commune, avec les comptes de cette dernière, à la fin de l'année civile en cours.
+En cas d'entrée en vigueur de la fusion en cours d'année civile, le bouclement des comptes des anciennes communes est
+effectué par la nouvelle commune, avec les comptes de cette dernière, à la fin de l'année civile en cours.
 Art. 18
 Péréquation
 1
@@ -259,14 +284,18 @@ Fusion proposée par l'Etat
 Lorsque la préservation de l'intérêt général d'une région ou d'une ou de plusieurs communes le justifie, le Conseil d'Etat
 peut obliger une ou plusieurs communes à soumettre simultanément le principe d'une fusion à leur corps électoral.
 2
+3
 
 Les préavis du département, des préfets concernés et des municipalités des communes visées sont requis au préalable.
-
-3
 
 Lorsque le ou les corps électoraux se sont prononcés en faveur du principe de la fusion, les dispositions de la présente loi
 s'appliquent, ainsi que celles de la loi sur l'exercice des droits politiques Atraitant du droit d'initiative en matière
 communale.
+
+175.61
+
+L. fusions de communes
+
 Art. 23
 Modification du territoire communal
 1
@@ -277,10 +306,7 @@ pas à ce dernier cas.
 
 Les articles 104c à 104i et 106 de la loi du 28 février 1956 sur les communes Asont réservés.
 
-175.61
 Chapitre IV
-
-L. fusions de communes
 
 Incitation financière aux fusions de communes
 
@@ -369,6 +395,10 @@ incitatives prévues aux articles 24 à 28.
 
 Les communes intéressées doivent en faire la demande au Conseil d'Etat conformément à l'article 27.
 
+L. fusions de communes
+
+175.61
+
 Art. 30
 1
 
@@ -379,11 +409,6 @@ vigueur des nouvelles dispositions relatives au droit d'initiative en matière c
 
 Le délai de deux mois de l'article 111, alinéa 2 de la loi du 16 mai 1989 sur l'exercice des droits politiques est porté à six
 mois.
-
-L. fusions de communes
-
-175.61
-
 Art. 31
 1
 
@@ -402,7 +427,7 @@ Tableau des modifications ( LFusCom )
 175.61
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.06.2010
 
 Loi sur les fusions de communes (LFusCom)
 du 07.12.2004
@@ -444,6 +469,8 @@ Art.
 24
 28
 
+175.61-02
+
 Alinéa(s)
 1-3
 1
@@ -458,6 +485,60 @@ Modification
 Abrogation
 Modification
 
+modif. diff. le 16.03.2010 (RA/FAO 30.03.2010)
+
+L'entrée en vigueur de l'article 13, alinéa 3 sera fixée ultérieurement (FAO 28.05.2010).
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+2
+Modification
+2
+t
+Modification
+6
+2
+Introduction
+6
+1
+Modification
+7
+2
+Abrogation
+7
+3
+01.10.2010
+Introduction
+13
+2
+Modification
+14
+2bis,2ter
+Introduction
+14
+2
+Modification
+16
+2
+Modification
+17
+
+historique
+historique
+historique
+historique
+
+ev le 01.06.2010
+
+(RA/FAO 25/28.05.2010)
+
+historique
+historique
+historique
+historique
+historique
+historique
 historique
 historique
 historique
@@ -473,13 +554,13 @@ du 07.12.2004
 Préambule
 Comm. A :
 
-Art. 14
+Art. 7
 
 lien vers article
 
 Comm. A :
 
-Art. 15
+Art. 14
 
 Art. 22
 
@@ -520,6 +601,14 @@ lien vers article
 Comm. A :
 
 Art. 23
+
+Loi du 07.12.2004 sur les fusions de communes ( RSV 175.61)
+
+lien vers article
+
+Comm. A :
+
+Art. 15
 
 Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
 
