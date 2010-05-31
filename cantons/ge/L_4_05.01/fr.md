@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172241/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/172242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -29,11 +29,11 @@ Section 1 Autorité compétente
 Art. 1 (11) Département des constructions et des technologies de l’information (17)
 Le département des constructions et des technologies de l’information (17) (ci‑après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976 (ci-après : la loi), sous réserve des attributions conférées : (12)
-a) au département chargé de l’environnement (21);
+a) au département chargé de l’environnement (22);
 b) aux personnes chargées de tâches spéciales,
 par le présent règlement.
-Art. 2 Département chargé de l’environnement (21)
-Le département chargé de l’environnement (21) est chargé de l’application : (12)
+Art. 2 Département chargé de l’environnement (22)
+Le département chargé de l’environnement (22) est chargé de l’application : (12)
 a) des dispositions édictées par le Conseil d’Etat, en exécution de l’article 36 de la loi, concernant :
 1° les arbres, boqueteaux ou haies vives (al. 2, lettre a);
 2° la modification ou la suppression d’étangs, de marais, ruisseaux et anciens lits de cours d’eau (al. 2, lettre b, 2 e partie);
@@ -64,10 +64,10 @@ faire représenter par un autre membre ou membre suppléant de la commission.(11
 4 La commission choisit en son sein un vice-président qui supplée le président en l’absence de ce dernier.
 Art. 4 Fonctionnement
 1 La commission est convoquée en séance plénière par le département; elle doit se réunir, en outre, lorsque 3 membres en font la demande par écrit. (11)
-2 L’ordre du jour est envoyé aux membres 10 jours avant la séance. (11)
+2 (21)
 3 Les sous-commissions se réunissent chaque fois que le nombre ou l’importance des dossiers le justifie.
 4 Les fonctionnaires désignés par les départements chargés de l’application de la loi assistent aux séances avec voix consultative.
-5 La commission et les sous-commissions tiennent un procès-verbal de leurs séances.
+5 (21)
 6 Le secrétariat de la commission est assuré par le département.
 Art. 5 Mission
 En général
@@ -95,10 +95,10 @@ p) intéresser par divers moyens l’opinion publique à la protection des monum
 3 Il appartient au département de saisir la commission ou les sous-commissions concernées des projets pour lesquels un préavis ou des propositions sont requis en application de
 l’alinéa 2.(6)
 [Art. 6, 7] (11)
-Art. 8 Rapport annuel
-La commission établit chaque année, à l’intention du Conseil d’Etat, un rapport sur son activité durant l’exercice écoulé.
+Art. 8 (21)
 
 Section 3 Tâches spéciales
+
 Art. 9 Archéologue cantonal
 1 Le Conseil d’Etat désigne la personne qui exerce la fonction et porte le titre d’archéologue cantonal. Il est membre de droit de la commission. Le service d’archéologie relève de sa
 responsabilité.(8)
@@ -179,8 +179,8 @@ a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l�
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l’ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l’invitant à communiquer ses observations éventuelles dans le
-
 délai de 30 jours à compter de la réception de l’avis.
+
 3 Le dossier est ensuite transmis, pour préavis, à la commune du lieu de situation, à moins qu’elle n’ait qualité de requérante au sens de l’article 10, alinéa 2, de la loi.
 4 Lorsque l’instruction de la proposition est terminée, la commission communique son préavis au département qui soumet le dossier au Conseil d’Etat. Dans les cas prévus à l’article
 10, alinéa 2, de la loi, la commune ou l’association requérante est préalablement invitée à prendre connaissance du dossier et à formuler, dans les 30 jours, ses observations
@@ -219,7 +219,7 @@ naturelles.
 
 Section 5 Plan de site
 Art. 31 Département
-1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département chargé de l’environnement (21) est compétent à teneur de l’article
+1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département chargé de l’environnement (22) est compétent à teneur de l’article
 2, lettre b.(12)
 2 Lorsque le périmètre englobe à la fois des terrains compris dans la cinquième zone agricole ou la zone des bois et forêts et dans une autre zone, le département dirige la procédure.
 3 Dans tous les cas, les 2 départements se consultent réciproquement.
@@ -292,11 +292,12 @@ b) 3 membres représentant chacune des entités énoncées à l'article 42E de l
 occasionnelle.
 Mandat
 
-4 Les membres sont soumis aux dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+4 Les membres sont soumis aux dispositions de la loi sur les commissions officielles, du 18 septembre 2009. (21)
 Fonctionnement
 
 5 La commission se réunit aussi souvent que nécessaire. Le département assure le secrétariat et tient la comptabilité du crédit de subvention. Les frais de fonctionnement sont
-supportés par la subvention cantonale. La rémunération des membres de la commission est fixée par le département sur la base des normes générales définies par le Conseil d'Etat.
+supportés par la subvention cantonale.(21)
+6 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (21)
 Art. 39C(15) Demande de subvention
 1 Ne peuvent faire l'objet d'une subvention que les travaux au bénéfice d'une autorisation de construire.
 2 Les demandes de subvention sont établies en fonction de la valeur patrimoniale du bâtiment et doivent être accompagnées de toutes pièces utiles et complémentaires à celles déjà
@@ -379,7 +380,7 @@ Entrée en vigueur
 08.11.2006
 25.07.2007
 11.11.2008
-18.05.2010
+10.03.2010
 
 01.07.2001
 01.09.2001
@@ -389,6 +390,10 @@ Entrée en vigueur
 16.11.2006
 31.07.2007
 11.11.2008
+01.06.2010
+
+18.05.2010
+
 18.05.2010
 
 Modifications :
@@ -416,4 +421,7 @@ a. : 5/2f, 5/2i phr. 2, 20/2
 18. n.t. : 11
 19. n. : 11A
 20. n.t. : rectification selon 7C/1, B 2 05 (11/1)
-21. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
+21. n. : 39B/6;
+n.t. : 39B/4, 39B/5;
+a. : 4/2, 4/5, 8
+22. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
