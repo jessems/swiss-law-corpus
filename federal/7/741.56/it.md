@@ -4,8 +4,8 @@ sr: "741.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/472"
 title: "Ordinanza del 3 settembre 2003 concernente il registro automatizzato dei veicoli e dei detentori (Ordinanza sul registro MOFIS)"
 lang: "it"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20081205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20081205-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/472/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-472-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dei veicoli e dei detentori
 741.56
 
 (Ordinanza sul registro MOFIS)
-del 3 settembre 2003 (Stato 5 dicembre 2008)
+del 3 settembre 2003 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visti gli articoli 104a capoversi 6 e 7 e 106 capoverso 1 della legge del
@@ -267,33 +267,17 @@ b)
 
 la riscossione della tassa conformemente alla LTTP15.
 
-Art. 7
+Art. 716
 
 Immissione di dati del MOFIS in altri registri automatizzati
 
-Le polizie della Svizzera e del Principato del Liechtenstein, come pure i servizi
+1 Le polizie della Svizzera e del Principato del Liechtenstein, come pure i servizi
+
 doganali incaricati di compiti di polizia stradale, possono immettere dati del MOFIS
 in altri sistemi di dati propri, se ne garantiscono la protezione e la sicurezza e li
 utilizzano esclusivamente per l’allestimento di rapporti nell’ambito di una ricerca o
 di un perseguimento penale.
-Art. 7bis16
-
-Scambio di dati con gli assicuratori
-
-1 L’assicuratore comunica alle autorità d’immatricolazione per il tramite di MOFIS:
-
-a.
-
-i dati di cui all’allegato 1 dell’ordinanza del 20 novembre 195917 sull’assicurazione dei veicoli;
-
-b.
-
-la sospensione o la cessazione dell’assicurazione.
-
-2 Le
-
-autorità d’immatricolazione comunicano all’assicuratore, per il tramite di
-MOFIS, la messa in circolazione o la messa fuori circolazione del veicolo assicurato.
+2 I dati del MOFIS possono:
 
 12
 13
@@ -304,16 +288,50 @@ MOFIS, la messa in circolazione o la messa fuori circolazione del veicolo assicu
 
 4
 
+a.
+
+essere inseriti nel sottoregistro per la rilevazione degli incidenti stradali
+secondo l’articolo 1 lettera a dell’ordinanza del 14 aprile 201017 sul registro
+degli incidenti stradali (ORIStr) per:
+1. verificare e completare i dati relativi ai veicoli,
+2. individuare il numero di matricola dei veicoli;
+
+b.
+
+essere collegati, in forma anonimizzata, con i dati del sottoregistro per la
+valutazione degli incidenti stradali secondo l’articolo 1 lettera b ORIStr al
+fine delle valutazioni di cui all’articolo 17 ORIStr.
+
 RS 741.51
 RS 741.51
 RS 641.51
 RS 641.81
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 109).
-RS 741.31
+Nuovo testo giusta il n. I dell'O del 14 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1657).
+RS 741.57
 
 741.56
 
 Registro MOFIS
+
+Art. 7bis18
+
+Scambio di dati con gli assicuratori
+
+1 L’assicuratore comunica alle autorità d’immatricolazione per il tramite di MOFIS:
+
+a.
+
+i dati di cui all’allegato 1 dell’ordinanza del 20 novembre 195919 sull’assicurazione dei veicoli;
+
+b.
+
+la sospensione o la cessazione dell’assicurazione.
+
+2 Le
+
+autorità d’immatricolazione comunicano all’assicuratore, per il tramite di
+MOFIS, la messa in circolazione o la messa fuori circolazione del veicolo assicurato.
 
 3 L’assicuratore può riprendere i dati di MOFIS nel proprio sistema di dati se ne
 
@@ -337,8 +355,8 @@ ha immesso i dati nel sistema oppure, d’intesa con tale servizio, esegue esso 
 necessari adeguamenti.
 4 In caso di registrazioni incomplete o errate, che riguardano la tenuta dei controlli
 
-sullo sdoganamento e sull’imposizione conformemente alla LIAut18 o la riscossione
-della tassa conformemente alla LTTP19, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
+sullo sdoganamento e sull’imposizione conformemente alla LIAut20 o la riscossione
+della tassa conformemente alla LTTP21, l’AFD predispone la rettifica, il completamento o la cancellazione per il tramite del servizio che ha immesso i dati nel sistema
 oppure, d’intesa con tale servizio, esegue esso stesso i necessari adeguamenti.
 Art. 9
 
@@ -355,6 +373,23 @@ Diritto d’informazione e di rettifica
 
 no il veicolo all’autorità competente per il rilascio e la revoca della licenza di
 circolazione nel luogo di stanza del veicolo.
+
+18
+19
+20
+21
+
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 109).
+RS 741.31
+RS 641.51
+RS 641.81
+
+5
+
+741.56
+
+Circolazione stradale
+
 2 Per una persona incapace di discernimento, il diritto d’informazione spetta anche al
 
 suo rappresentante legale, ma esclusivamente in nome e nell’interesse di detta
@@ -367,19 +402,6 @@ d’informazioni.
 4 I detentori possono esigere che i dati inesatti che li riguardano o che riguardano il
 veicolo siano rettificati, completati o eliminati dal MOFIS. Essi devono inoltrare tale
 richiesta per scritto all’autorità competente.
-
-18
-19
-
-RS 641.51
-RS 641.81
-
-5
-
-741.56
-
-Circolazione stradale
-
 5 Le
 
 richieste d’informazioni e di rettifica di privati domiciliati all’estero sono
@@ -398,8 +420,8 @@ Sicurezza dei dati e registrazione degli utenti
 
 1 Al fine di garantire la sicurezza dei dati, le autorità aventi diritto d’accesso devono
 
-osservare l’ordinanza del 14 giugno 199320 sulla protezione dei dati (OLPD) e il
-capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200021
+osservare l’ordinanza del 14 giugno 199322 sulla protezione dei dati (OLPD) e il
+capitolo sulla sicurezza informatica nell’ordinanza del 23 febbraio 200023
 sull’informatica nell’Amministrazione federale.
 2 Nell’ambito del trattamento dei dati, il sistema registra automaticamente gli utenti
 
@@ -418,19 +440,9 @@ Responsabilità e sorveglianza
 1 La responsabilità dell’esattezza e dell’aggiornamento dei dati registrati spetta al
 
 servizio che immette i dati nel sistema.
-2 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile della
 
-manutenzione tecnica e dell’osservanza dei requisiti di sicurezza, nonché della
-gestione delle autorizzazioni d’accesso degli utenti.
-Art. 15
-
-Comunicazione di dati ad autorità estere
-
-I dati possono essere comunicati ad autorità estere, a condizione che ciò sia previsto
-da un trattato internazionale e lo Stato estero accordi la reciprocità.
-
-20
-21
+22
+23
 
 6
 
@@ -442,19 +454,29 @@ nell’Amministrazione federale (RS 172.010.58).
 
 Registro MOFIS
 
+2 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile della
+
+manutenzione tecnica e dell’osservanza dei requisiti di sicurezza, nonché della
+gestione delle autorizzazioni d’accesso degli utenti.
+Art. 15
+
+Comunicazione di dati ad autorità estere
+
+I dati possono essere comunicati ad autorità estere, a condizione che ciò sia previsto
+da un trattato internazionale e lo Stato estero accordi la reciprocità.
 Art. 16
 
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione di dati registrati nel MOFIS a fini statistici o di ricerca è retta
-dalle disposizioni della LPD e dall’OLPD22, nonché dalla legge del 9 ottobre 199223
-sulla statistica federale e dall’ordinanza del 30 giugno 199324 sull’esecuzione di
+dalle disposizioni della LPD e dall’OLPD24, nonché dalla legge del 9 ottobre 199225
+sulla statistica federale e dall’ordinanza del 30 giugno 199326 sull’esecuzione di
 rilevazioni statistiche federali.
 Art. 17
 
 Comunicazione di dati a privati
 
-Fatto salvo l’articolo 126 capoversi 1 e 2 OAC25, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
+Fatto salvo l’articolo 126 capoversi 1 e 2 OAC27, i dati registrati nel MOFIS possono essere comunicati a persone diverse dal detentore solo se:
 a.
 
 è fatto valere un interesse sufficiente nell’ambito di un procedimento; e
@@ -482,20 +504,32 @@ saranno collegati online al MOFIS.
 MOFIS, riprendono nel frattempo i dati necessari all’adempimento dei loro compiti
 dal rapporto di perizia presentato dal detentore. Esse notificano almeno settimanalmente all’Ufficio federale:
 
-22
-23
 24
 25
 26
+27
+28
 
 a.
 
 le prime immatricolazioni mediante il rapporto di perizia secondo l’articolo
-75 capoverso 1 OAC26 e una copia dell’attestato d’assicurazione;
+75 capoverso 1 OAC28 e una copia dell’attestato d’assicurazione;
 
 b.
 
 ogni cambiamento di detentore mediante una copia dell’attestato d’assicurazione scaduto e di quello nuovo;
+
+RS 235.11
+RS 431.01
+RS 431.012.1
+RS 741.51
+RS 741.51
+
+7
+
+741.56
+
+Circolazione stradale
 
 c.
 
@@ -509,21 +543,10 @@ ogni sospensione temporanea del veicolo dalla circolazione mediante una
 copia del vecchio attestato d’assicurazione o ogni rimessa in circolazione del
 veicolo mediante una copia del nuovo attestato d’assicurazione;
 
-RS 235.11
-RS 431.01
-RS 431.012.1
-RS 741.51
-RS 741.51
-
-7
-
-741.56
 e.
 
-Circolazione stradale
-
 ogni modifica tecnica del veicolo, che il detentore deve notificare all’autorità
-secondo l’articolo 34 capoverso 2 OETV27, mediante il rapporto di perizia
+secondo l’articolo 34 capoverso 2 OETV29, mediante il rapporto di perizia
 secondo l’articolo 75 capoverso 3 OAC.
 
 3 Nel caso di rimorchi, le prime ammissioni alla circolazione e le modifiche tecniche
@@ -538,8 +561,8 @@ te una procedura elettronica di notifica stabilita dall’Ufficio federale.
 
 e la revoca delle licenze di circolazione, i cui sistemi non sono ancora collegati
 online al MOFIS, comunicano nel frattempo all’AFD giornalmente i dati necessari
-per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut28
-e la riscossione della tassa secondo la LTTP29.
+per la tenuta dei controlli sullo sdoganamento e sull’imposizione secondo la LIAut30
+e la riscossione della tassa secondo la LTTP31.
 6
 
 La Direzione dell’informatica del DDPS è responsabile sino al 31 dicembre 2004
@@ -550,9 +573,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2003.
 
-27
-28
 29
+30
+31
 
 8
 
