@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.04"
 title: "Règlement du conseil du développement durable"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173137/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/173138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31209"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu la loi sur l'action publique en vue d'un développement durable (Agenda 21), 
 arrête :
 Art. 1 Compétences et rattachement
 1 Le conseil du développement durable, institué par la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, est rattaché au département des
-affaires régionales, de l'économie et de la santé(5) (ci-après : département) qui agit en concertation avec le département chargé de l’environnement (5).(4)
+affaires régionales, de l'économie et de la santé(6) (ci-après : département) qui agit en concertation avec le département chargé de l’environnement (6).(4)
 2 Il est une instance consultative, qui exerce des compétences en matière de développement durable et de protection de l’environnement. (1)
 3 En matière de développement durable, le conseil du développement durable (4) est chargé de favoriser la concertation, la motivation et la participation de la société civile dans la
 perspective d’un développement durable. Il exerce notamment les compétences suivantes :
@@ -46,8 +46,8 @@ le bruit, les déchets et les sites contaminés, les substances et organismes da
 Art. 2 Composition
 1 Le conseil du développement durable est composé de 12 à 15 membres désignés par le Conseil d'Etat en raison de leur représentativité, leur compétence et leur engagement en
 matière de développement durable et d'environnement.(4)
-2 Il est présidé de manière alternée par le conseiller d'Etat chargé du département des affaires régionales, de l'économie et de la santé (5) et par le conseiller d'Etat chargé de
-l’environnement(5) et est composé comme suit :
+2 Il est présidé de manière alternée par le conseiller d'Etat chargé du département des affaires régionales, de l'économie et de la santé (6) et par le conseiller d'Etat chargé de
+l’environnement(6) et est composé comme suit :
 Domaine de l'environnement
 
 a) un représentant en matière d'eau;
@@ -69,16 +69,13 @@ l) un représentant des milieux syndicaux;
 m) un représentant des milieux des locataires. (4)
 3 Les représentants des milieux syndicaux et patronaux peuvent avoir un suppléant. (2)
 4 Le chef du service cantonal du développement durable représente l’administration et assiste, sans droit de vote, aux travaux du conseil du développement durable. (4)
-Art. 3 Nomination et durée du mandat
-1 Les membres du conseil du développement durable (4) sont nommés par le Conseil d’Etat pour une durée de 4 ans, renouvelable, sur proposition de chacun des milieux concernés.
-2 Leur mandat débute au mois de juin.
-3 En cas de démission et de vacances, il est procédé à leur remplacement, conformément à la procédure prévue à l’alinéa 1.
+Art. 3 (5)
 Art. 4 Vice-présidence et bureau (1)
 1 Le conseil du développement durable (4) désigne un vice-président, choisi parmi ses membres.
 2 Il constitue un bureau chargé d’organiser l’activité du conseil, composé du président, du vice-président et des présidents des commissions permanentes. (2)
 Art. 5 Fonctionnement
 1 Le conseil du développement durable (4) se réunit aussi souvent que nécessaire, mais au moins 5 fois par an, sur convocation de son président.
-2 Il établit un rapport sur ses activités à la fin de son mandat.
+2 (5)
 3 Le service cantonal du développement durable assure le secrétariat du conseil du développement durable. (4)
 Art. 6 (2) Commissions permanentes, commissions ad hoc et experts
 1 Le conseil du développement durable (4) désigne en son sein trois commissions :
@@ -99,15 +96,11 @@ c) faire toutes propositions à l'attention du conseil du développement durable
 a) se tenir informée de la mise en oeuvre du concept cantonal de la protection de l'environnement;
 b) préparer à l'attention du conseil du développement durable (4) les prises de position de celui-ci lors de consultations concernant la législation environnementale;
 c) faire toutes propositions à l'attention du conseil du développement durable (4) en vue de promouvoir la mise en oeuvre du concept cantonal de la protection de l'environnement.
-
 3 La commission du prix et du concours du développement durable constitue le jury chargé d'attribuer le prix annuel du développement durable et d'organiser le concours annuel
 mentionnés à l'article 8 de la loi sur l'action publique en vue d'un développement durable (Agenda 21), du 23 mars 2001. Les modalités d'attribution du prix et du concours du
 développement durable ainsi que le montant sont fixés par un arrêté du Conseil d'Etat.
-Art. 8 (4) Indemnité
-Les membres du conseil du développement durable reçoivent des jetons de présence selon les modalités fixées par le Conseil d'Etat.
-Art. 9 (2) Secret de fonction
-Les membres du conseil du développement durable (4), ainsi que toutes personnes pouvant être appelées à participer aux travaux de celui-ci, sont tenus au secret de fonction,
-conformément à l’article 3 de la loi concernant les membres des commissions officielles, du 24 septembre 1965.
+
+[Art. 8, 9] (5)
 Art. 10(4) Dispositions transitoires
 Modifications du 21 août 2007
 
@@ -144,8 +137,10 @@ Entrée en vigueur
 28.02.2006
 01.10.2007
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -158,4 +153,5 @@ n.t. : 2/2n-o, 4/2, 6
 3. n.t. : rectification selon 7C/1, B 2 05 (1)
 4. n. : 2°cons., 10;
 n.t. : intitulé du règlement, 1/1, 1/3, 1/4, 2/1, 2/2, 2/4, 3/1, 4/1, 5/1, 5/3, 6/1, 6/2, 6/3, 6/4, 7/1b, 7/1c, 7/2b, 7/2c, 8, 9
-5. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2)
+5. a. : 3, 5/2, 8, 9
+6. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/2)
