@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/111255/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/111265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -734,7 +734,7 @@ lorsqu'une loi qualifie la dépense de nouvelle.
 
 3 Les autorisations de dépenses du Conseil-exécutif doivent être transmises pour information à la
 
-Commission de pilotage [Teneur du 9. 2. 2004] du Grand Conseil lorsqu'il s'agit de dépenses liées qui
+Commission des finances [Teneur du 19. 1. 2009] du Grand Conseil lorsqu'il s'agit de dépenses liées qui
 relèveraient de la compétence du Grand Conseil si elles étaient nouvelles.
 4 Les autorisations de dépenses du Conseil-exécutif doivent en outre être publiées dans la Feuille
 
@@ -818,7 +818,7 @@ compétent sans entraîner de conséquences particulièrement préjudiciables.
 5 Si, suite au crédit complémentaire découlant d'engagements impossibles à différer (al. 4), le montant de
 
 la dépense globale dépasse la limite des compétences du Grand Conseil en matière d'autorisation de
-dépenses, le Conseil-exécutif en informe sans délai la Commission de pilotage [Teneur du 9. 2. 2004] .
+dépenses, le Conseil-exécutif en informe sans délai la Commission des finances [Teneur du 19. 1. 2009] .
 3.4 Crédit budgétaire et crédit supplémentaire
 Art. 55
 
@@ -1814,3 +1814,6 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 ROB 07–36 ; en vigueur dès le 1. 4. 2007
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
+
+19.1.2009 L
+ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010

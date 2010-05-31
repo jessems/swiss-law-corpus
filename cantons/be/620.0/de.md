@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/111255/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/111265/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -734,10 +734,10 @@ b
 
 ein Gesetz die Ausgabe als neu qualifiziert.
 
-3 Ausgabenbewilligungen des Regierungsrates sind der Steuerungskommission [Fassung vom 9. 2. 2004]
+3 Ausgabenbewilligungen des Regierungsrates sind der Finanzkommission [Fassung vom 19. 1. 2009] des
 
-des Grossen Rates zur Kenntnis zu bringen, wenn die bewilligten gebundenen Ausgaben, wären sie neu,
-in die Zuständigkeit des Grossen Rates fallen würden.
+Grossen Rates zur Kenntnis zu bringen, wenn die bewilligten gebundenen Ausgaben, wären sie neu, in die
+Zuständigkeit des Grossen Rates fallen würden.
 4 Ausgabenbewilligungen des Regierungsrates sind überdies im Amtsblatt zu veröffentlichen, wenn die
 
 bewilligten gebundenen Ausgaben, wären sie neu, der fakultativen Volksabstimmung unterstehen würden.
@@ -815,7 +815,7 @@ zuständige Stelle eingegangen werden.
 5 Übersteigt infolge des Zusatzkredits die Gesamtausgabe neu die abschliessende Ausgabenbefugnis
 
 des Grossen Rates, so orientiert der Regierungsrat bei unaufschiebbaren Verpflichtungen (Abs. 4)
-unverzüglich die Steuerungskommission [Fassung vom 9. 2. 2004] .
+unverzüglich die Finanzkommission [Fassung vom 19. 1. 2009] .
 3.4 Voranschlagskredit und Nachkreditwesen
 Art. 55
 Voranschlagskredit
@@ -1797,3 +1797,5 @@ BAG 07–36, in Kraft am 1. 4. 2007
 2010
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+19.1.2009 G
+über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
