@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176600/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/176601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -34,15 +34,15 @@ Un règlement du Conseil d’Etat fixe les émoluments que les agents d’affair
 sont tenus de fournir à leurs clients la note détaillée et signée des émoluments et déboursés dont ils réclament le paiement, avec indication des articles du tarif.
 Art. 3 (3)
 1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal de première instance, qui la préside, du
-préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier est nommé tous les 4 (8) ans par le Conseil d’Etat; il lui est nommé un suppléant.
+préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
 des poursuites, (4) et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité, de la police et de l’environnement (16).
+4 Les fonctions sont gratuites. Un procès-verbal d’audience est soumis régulièrement au département de la sécurité, de la police et de l’environnement (17).
 
 Chapitre II Exercice de la profession d’agent d’affaires Conditions d’admission
 Art. 4 (13) Délégation de compétences
-Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (16) (ci-après : département) est compétent
+Conformément à l'article 8 de la loi, et sur délégation du Conseil d'Etat, le département de la sécurité, de la police et de l’environnement (17) (ci-après : département) est compétent
 pour :
 a) autoriser la représentation professionnelle en application de l'article 27, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (art. 1, lettre d, de la
 loi);
@@ -97,9 +97,9 @@ Art. 10B(11)
 En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
 arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11 Commission d’examen (13)
-1 Une commission d’examen est nommée tous les 4 (8) ans par le Conseil d’Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de l’ordre
-judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d’affaires au moins.(2) Les préposés aux offices des poursuites et
-des faillites en font partie de droit.(4)
+1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants, pris parmi les magistrats du pouvoir judiciaire, les professeurs ou
+chargés de cours à la faculté de droit, les avocats inscrits au tableau et de 2 agents d'affaires au moins. Les préposés aux offices des poursuites et des faillites en font partie de
+droit.(16)
 2 La commission est présidée par le conseiller d'Etat chargé du département ou par un des membres de la commission désigné par lui. Elle siège selon les besoins. (13)
 Art. 12(13) Convocation
 1 Le département convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins 8 jours d'avance du jour de l'examen.
@@ -127,12 +127,9 @@ Les agents d’affaires sont soumis, sans préjudice des règles du droit commun
 a) le procureur général;
 b) le président de la Cour de justice;
 c) le président du Tribunal de première instance;
-d) deux membres nommés par les agents d’affaires;
-e) deux membres nommés par le Conseil d’Etat.
-Art. 19
-Les membres désignés sous lettres d et e de l’article précédent sont réélus tous les quatre (8) ans; il leur est nommé à chacun un suppléant.
-Art. 20
-Les cas de récusation des membres de la commission de surveillance sont les mêmes que ceux prévus dans la loi sur l’organisation judiciaire pour la récusation des juges.
+d) 2 membres titulaires et 2 membres suppléants désignés par les agents d'affaires; (16)
+e) 2 membres titulaires et 2 membres suppléants désignés par le Conseil d'Etat. (16)
+[Art. 19, 20] (16)
 Art. 21
 La commission siège au moins au nombre de cinq. En cas d’empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
 Cour de justice et du Tribunal de première instance par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
@@ -190,10 +187,12 @@ Entrée en vigueur
 
 03.06.2009
 18.08.2009
+10.03.2010
 18.05.2010
 
 01.07.2009
 01.08.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -213,4 +212,5 @@ Modifications :
 n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 14. n.t. : 7/2
 15. n. : 4/c, 4/d; n.t. : 23/2
-16. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
+16. n.t. : 3/1 phr. 2, 11/1, 18/d, 18/e; a. : 19, 20
+17. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
