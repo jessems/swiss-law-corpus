@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial à la journée"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178566/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/178567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ a) les conditions d’autorisation et de surveillance des structures de la petit
 réglant le placement d’enfants à des fins d’entretien et en vue d’adoption, du 19 octobre 1977 (ci-après : l’ordonnance fédérale);
 b) la mission de la commission cantonale et de l’observatoire de la petite enfance. (3)
 Art. 2 Autorité d'application et d'exécution
-1 Le département de l'instruction publique, de la culture et du sport (5) (ci‑après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de
+1 Le département de l'instruction publique, de la culture et du sport (6) (ci‑après : département), soit pour lui la direction générale de l’office de la jeunesse, agit en tant qu’autorité de
 surveillance au sens de l’ordonnance fédérale et est chargé de l’exécution de la loi cantonale et du présent règlement.
 2 Par ailleurs, le service de santé de la jeunesse est compétent s'agissant de l'hygiène et de la santé des mineurs dans le secteur de la petite enfance, conformément à l’article 8 de la
 loi sur l’office de la jeunesse, du 28 juin 1958.
@@ -163,27 +163,26 @@ Art. 23 Compétences et mission
 3 Elle publie annuellement un rapport sur le développement du secteur de la petite enfance dans le canton.
 Art. 24 Fonctionnement
 1 La commission est rattachée administrativement à la direction générale de l’office de la jeunesse qui en assure la présidence et le secrétariat.
-2 La commission tient un procès-verbal de ses séances.
+2 (5)
 3 Le budget de fonctionnement de la commission est inscrit au budget de la direction générale de l’office de la jeunesse.
 4 La commission peut créer des groupes de travail ayant une mission limitée dans le temps et peut faire appel à des spécialistes extérieurs.
 5 La commission se réunit au moins trois fois l’an.
 Art. 25 Composition
-1 La commission cantonale de la petite enfance est composée de 22 membres, soit :
-a) de 3 représentants de l’Etat, à savoir :
+1 La commission cantonale de la petite enfance est composée de 20 membres, soit : (5)
+a) de 2 représentants de l’Etat, à savoir :
 1° la directrice ou le directeur général de l’office de la jeunesse ou son représentant,
-2° la directrice ou le directeur du service de protection des mineurs (1) ou son représentant,
-3° la directrice ou le directeur du service pour la promotion de l’égalité entre homme et femme ou son représentant;
+2° la directrice ou le directeur du service pour la promotion de l’égalité entre homme et femme ou son représentant; (5)
 b) de 3 représentants des communes, à savoir :
 1° 2 représentants de l’association des communes genevoises,
 2° 1 représentant de la Ville de Genève;
-c) de 4 représentants des services spécialisés du département de l’instruction publique, de la culture et du sport (5), à savoir :
+c) de 4 représentants des services spécialisés du département de l’instruction publique, de la culture et du sport (6), à savoir :
 1° 1 représentant du service d’évaluation des lieux de placement (2),
 2° 1 représentant de la division petite enfance du service de santé de la jeunesse,
 3° 1 représentant du service de la recherche en éducation,
 4° 1 représentant de l’école d’éducatrices et éducateurs du jeune enfant;
 d) de 6 représentants des associations ou employeurs privés actifs dans le secteur de la petite enfance, à savoir :
-
 1° 1 représentant de Pro Juventute-Genève,
+
 2° 2 représentants des associations d’accueil familial à la journée,
 3° 1 représentant de l'association des crèches d’entreprises,
 4° 1 représentant de la fédération genevoise des institutions de la petite enfance,
@@ -192,8 +191,8 @@ e) de 4 représentants des associations professionnelles ou syndicales, à savoi
 1° 1 représentant de l’association genevoise des éducatrices et éducateurs du jeune enfant,
 2° 1 représentant de l’association genevoise des directrices et directeurs de crèches,
 3° 2 représentants des syndicats du personnel;
-f) et de 2 représentants d’associations de parents usagers.
-2 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent, pour une durée de 4 ans, renouvelable.
+f) 1 représentant d’associations de parents usagers. (5)
+2 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent. (5)
 
 Chapitre VII Observatoire cantonal de la petite enfance
 Art. 26 Analyse des besoins et planification
@@ -263,9 +262,13 @@ Entrée en vigueur
 01.01.2009
 
 16.12.2009
-18.05.2010
+10.03.2010
 
 24.12.2009
+01.06.2010
+
+18.05.2010
+
 18.05.2010
 
 Modifications :
@@ -274,4 +277,6 @@ Modifications :
 3. n. : 30/3;
 a. : 1/b (d. : 1/c >> 1/b), chap. V, 18, 19, 20, 21, 22, 27/1d
 4. n. : 30/4
-5. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1c)
+5. n.t. : 25/1 phr. 1, 25/1a, 25/1f, 25/2;
+a. : 24/2
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1c)
