@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171178/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/171179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité supérieure
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (54) (ci‑après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (56) (ci‑après : département).
 Art. 2 Attributions du secrétaire général du département
 Le secrétaire général du département, placé sous les ordres directs du conseiller d’Etat, est chargé :
 a) de toutes les affaires relatives à l’administration, l’organisation, l’économat et la comptabilité du département, ainsi que des services qui relèvent de ce dernier;
@@ -54,8 +54,8 @@ Art. 6 (39) Services de police
 a) le chef de la police;
 b) le chef de la police adjoint, officier de police, remplaçant du chef de la police, nommé avec l'accord de ce dernier;
 c) le chef d'état-major, officier de police;
-d) 10 officiers de police au maximum, dont 8 choisis dans les rangs de la gendarmerie et de la police judiciaire. A titre exceptionnel, notamment en cas d'absence prolongée du
-titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
+d) 12 officiers de police au maximum, dont 9 choisis dans les rangs de la gendarmerie et de la police judiciaire. (53) A titre exceptionnel, notamment en cas d'absence prolongée
+du titulaire, le Conseil d'Etat peut désigner pour une durée déterminée des officiers de police intérimaires, sans pouvoir dépasser toutefois le nombre de 2;
 e) au maximum 10 officiers spécialisés;
 f) la police judiciaire, dont l'effectif est au maximum de 350 personnes, toutes en civil, à savoir :
 1° 1 chef de la police judiciaire,
@@ -86,16 +86,19 @@ Art. 8 (39) Postes de gendarmerie
 1 Le Conseil d'Etat fixe le nombre des postes de gendarmerie et le secteur de chacun d'eux.
 2 Il désigne les localités où ils sont établis et les communes s'y rattachant, en veillant à ce qu'ils soient en nombre suffisant en regard des besoins de la population et dotés d'effectifs
 tenant compte du nombre d'habitants dans le secteur qui leur est attribué.
-3 Au moins un poste de gendarmerie sur chaque rive est ouvert au public 24 heures sur 24.
+Art. 8A (53) Postes de police intégrés
+1 La police exploite au moins un poste de police intégré sur chaque rive, réunissant du personnel de gendarmerie et de police judiciaire.
+2 Les postes de police intégrés sont placés sous l’autorité d’un officier de police ayant rang de commissaire.
+3 Ils sont ouverts au public 24 heures sur 24.
 Art. 9 (28) Armement
 Les fonctionnaires de police sont armés aux frais de l’Etat.
 
 Chapitre III Attributions du chef et des officiers de police
+
 Art. 10(28) Chef de la police
 Le chef de la police dirige le corps selon les instructions du département et conformément aux dispositions de la présente loi. Ses tâches sont celles que l’article 3 énumère.
 Art. 11(28) Compétence territoriale
 Le chef et les officiers de police exercent leurs diverses attributions sur tout le territoire du canton.
-
 Art. 12(28) Affectation des officiers
 En règle générale, chaque officier de police a une tâche déterminée. Chacun d’eux peut toutefois être appelé par le chef de la police à accomplir n’importe quel service de police.
 Art. 13(28) Police judiciaire
@@ -104,8 +107,8 @@ aux dispositions du code de procédure pénale. Comme tels, ils peuvent égaleme
 2 Le chef de la police et les officiers de police sont compétents pour accomplir les formalités de levée de corps et, le cas échéant, ordonner qu’il soit procédé à une autopsie légale en
 cas de mort violente ou indéterminée.
 Art. 14(28) Mandat d’amener
-1 Le chef de la police, le chef de la police adjoint, le chef de la police judiciaire et 4 à 6 officiers de police au maximum, désignés par le Conseil d'Etat en tant que commissaires, ont
-qualité pour décerner les mandats d'amener. (39)
+1 Le chef de la police, le chef de la police adjoint, le chef de la police judiciaire et 6 à 8 officiers de police au maximum, désignés par le Conseil d'Etat en tant que commissaires, ont
+qualité pour décerner les mandats d’amener.(53)
 2 Les autres officiers de police désignés par le Conseil d’Etat n’ont qualité pour décerner des mandats d’amener qu’en cas de flagrant délit.
 Art. 15(28) Uniforme et tenue civile
 A l’exception de l’officier de police préposé au service de la gendarmerie, le chef et les officiers de police remplissent leurs fonctions en civil.
@@ -147,7 +150,7 @@ Chapitre IVA(51) Mesures d’éloignement
 Art. 22A(51) Motifs
 La police peut éloigner une personne d’un lieu ou d’un périmètre déterminé, si :
 a) elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics;
-b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (53)
+b) elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers; (54)
 c) elle se livre à la mendicité;
 d) elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
 Art. 22B(51) Décision
@@ -169,10 +172,10 @@ Art. 23(28) Registre des violons
 Toute personne placée aux violons est inscrite dans un registre sur lequel figurent les dates et heures d’entrée et de sortie, le motif de la rétention et un inventaire des objets
 personnels.
 Art. 24(28) Equipement des cellules
+
 1 Chaque cellule est équipée d’un dispositif d’appel, d’un matelas et de couvertures.
 2 Les violons comprennent des installations sanitaires adéquates.
 Art. 25(28) Interrogatoires et transferts
-
 1 Les interrogatoires ont lieu, en règle générale, dans des salles d’audition aménagées à cet effet.
 2 Tout incident lors de l’interrogatoire d’une personne retenue ou durant son transfert doit être consigné dans le rapport de police.
 Art. 25A(31) Rétention à l’aéroport
@@ -189,7 +192,10 @@ et à son mandataire.(48)
 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
 
 Chapitre VI(28) Statut des fonctionnaires de police
-Art. 26(28) Nomination
+Art. 26(55) Principe
+Les fonctionnaires de police sont soumis à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du
+4 décembre 1997, et à ses dispositions d'application, sous réserve des dispositions particulières de la présente loi.
+Art. 26A(55) Nomination
 1 Les fonctionnaires de police sont nommés par le Conseil d’Etat pour un an et à titre d’épreuve, après avoir subi un examen médical jugé satisfaisant. La période d’épreuve peut être
 prolongée pour une année au maximum.
 2 Le Conseil d'Etat peut déléguer au chef du département la compétence de procéder d'entente avec l'office du personnel de l'Etat à la nomination des fonctionnaires de police et de
@@ -197,7 +203,7 @@ fixer leur rétribution en application de l'article 44 de la présente loi.(44)
 3 Lorsque la période d’épreuve est terminée et si le fonctionnaire est confirmé dans ses fonctions, sa nomination est faite pour une durée indéterminée. (44)
 4 Les conditions auxquelles les candidats doivent satisfaire pour pouvoir faire partie du corps de police sont fixées par le département. Il en est de même des conditions nécessaires
 pour entrer dans un apprentissage de policier. (44)
-Art. 26A(39) Formation
+Art. 26B(55) Formation
 1 Des écoles de formation sont organisées pour les candidats à la fonction de gendarme, d'inspecteur de la police judiciaire et d'agent de la police de la sécurité internationale. A ses
 débuts, le candidat prend l'engagement écrit de servir dans la police durant 3 ans au moins dès sa nomination. S'il démissionne ou si, par sa faute, les rapports de service prennent fin
 d'une autre manière avant l'expiration de ce délai, il est tenu de rembourser, sauf circonstances particulières, une partie des frais que sa formation a occasionnés à l'Etat, proportionnée
@@ -206,11 +212,11 @@ d'une autre manière avant l'expiration de ce délai, il est tenu de rembourser,
 3 Des formations spécialisées sont dispensées en fonction des besoins du service.
 4 Les formations sont adaptées à l’accomplissement des diverses missions de la police et tiennent compte de leur évolution et du contexte social genevois. Le département veille tout
 particulièrement à ce que les formations intègrent une sensibilisation aux droits humains lors de l’exercice de la fonction et à la diversité culturelle de la population.
-Art. 26B(44) Protection de la personnalité
+Art. 26C(55) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des fonctionnaires de police et des stagiaires, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
-Art. 26C(44) Domicile
+Art. 26D(55) Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel de la police l’obligation de résidence dans le canton de Genève si l'intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
@@ -245,6 +251,7 @@ de police et de la prison (CP), les fonctionnaires qui ne sont plus capables de 
 demande, à rester en activité s’ils sont toujours aptes à remplir leurs fonctions. Toutefois, cette autorisation ne peut en aucun cas être prolongée au-delà du jour où l’intéressé a opéré 30
 versements.
 Art. 29(28) Serment
+
 Les fonctionnaires de police prêtent serment avant d’entrer en fonctions.
 Art. 30(28) Horaire de service
 1 Il peut être fait appel en tout temps aux fonctionnaires de police pour les besoins du service. Ils sont tenus de se soumettre aux horaires de service. (39)
@@ -253,13 +260,11 @@ Activité hors service
 2 Ils ne peuvent, sans l’autorisation du Conseil d’Etat, exercer une activité étrangère à leur service.
 Mutations
 3 Le commandant de la gendarmerie, le chef de la police judiciaire et le chef de la police de la sécurité internationale décident de l'affectation de leurs collaborateurs selon leurs
-
 aptitudes et les besoins. La durée de l'affectation à un poste de travail dépend des exigences du service.(39)
 Art. 30A(36) Heures supplémentaires
 1 Les fonctionnaires de police interviennent, au besoin, en conformité des instructions reçues, même s’ils ne sont pas de service.
-2 Les heures supplémentaires effectuées dans le cadre du service courant ainsi que celles effectuées à l’occasion de services exceptionnels sont compensées par des congés.
-3 A titre exceptionnel et à la demande du fonctionnaire de police, les heures supplémentaires effectuées à l'occasion de services exceptionnels peuvent être rétribuées en espèces sur
-décision du chef du département. (39)
+2 Le Conseil d'Etat détermine par règlement le barème de majoration et le mode de rémunération des heures supplémentaires effectuées par les fonctionnaires de police. (55)
+3 Les heures supplémentaires sont compensées prioritairement par des congés. (55)
 Art. 31(28) Horaire à temps partiel
 1 Les gendarmes et les inspecteurs ayant exercé leurs fonctions respectivement pendant une période de 2 ans et de 3 ans au minimum peuvent être autorisés à exercer une activité à
 temps partiel.
@@ -280,7 +285,7 @@ département.
 pour celui de tiers, les professions respectivement d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignements au sens
 de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.(43)
 Art. 34(28) Congés annuels et jours de repos
-1 Chaque fonctionnaire de police a droit à 60 jours de repos par année. La durée des congés annuels est fixée par le Conseil d’Etat.
+1 Les fonctionnaires de police qui n'ont pas atteint l'âge de 60 ans et n'ont pas le statut de cadre supérieur de l'administration cantonale ont droit à 29 jours de vacances par année. (55)
 2 En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
 Art. 35(28) Démission
 Tout fonctionnaire de police a le droit de résigner sa fonction moyennant un avertissement donné par écrit au moins 3 mois d’avance et pour la fin d’un mois.
@@ -289,8 +294,8 @@ Art. 35A(44) Résiliation des rapports de service
 exigences du poste, lorsque leur continuation n'est pas compatible avec le bon fonctionnement du corps de police.
 2 Le Conseil d'Etat peut déléguer cette compétence au chef du département agissant d'entente avec l'office du personnel de l'Etat.
 3 Le délai de résiliation des rapports de service est de 3 mois pour la fin d'un mois.
-4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux, du 4 décembre 1997,
-s'appliquent par analogie.
+4 Les articles 12, alinéa 3, 18, 19 et 21, alinéa 3, de la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du
+4 décembre 1997, s'appliquent par analogie.
 5 L'article 42 de la présente loi demeure réservé.
 Art. 36(39) Peines disciplinaires
 1 Les peines disciplinaires qui peuvent être infligées aux fonctionnaires mentionnés à l'article 6, alinéa 1, lettres a à j, sont, suivant la gravité du cas :
@@ -328,12 +333,12 @@ Mission
 3 Le commissariat à la déontologie est chargé d'examiner les dénonciations, rapports et constats en matière d'usage de la force par la police et le personnel pénitentiaire; il donne, s'il le
 juge utile, son avis au chef du département. Il en va de même en cas d'allégations de mauvais traitements.
 4 Il peut procéder à des investigations. Le secret de fonction ne lui est pas opposable.
+
 5 Le rapport de gestion du Conseil d'Etat comprend un compte rendu du commissariat à la déontologie portant sur son activité et les recommandations qu'il a pu formuler.
 Art. 39(28) Suspension provisoire
 1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement
 le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité.
 2 Cette décision est notifiée par lettre motivée.
-
 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine.
 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des
@@ -368,55 +373,44 @@ Chapitre VIA(39) Statut et traitement des agents de la police de la sécurité i
 Art. 43A(39) Missions et organisation
 Le Conseil d'Etat fixe par règlement les missions et l'organisation de la police de la sécurité internationale, ainsi que les conditions d'engagement et de promotion de ses agents.
 Art. 43B(39) Statut
-1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale et des
-établissements publics médicaux, du 4 décembre 1997.
-2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, alinéa 2, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
-Art. 43C(39) Traitements et autres prestations
-1 Sous réserve des alinéas 2 et 3, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du
-personnel de l'Etat et des établissements hospitaliers, du 21 décembre 1973.
-2 Les articles 49 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
-3 Les agents de la police de la sécurité internationale reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un agent, à
-l’exclusion du 13e salaire.(49)
+1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis aux dispositions de la loi générale sur le personnel de l'administration cantonale, du
+pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.
+2 Les articles 27, alinéas 7 et 8, 29, 30, 30A, 33, 34, 36 à 41 et 43 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
+
+(55)
+
+Art. 43C(55) Traitements et autres prestations
+1 Sous réserve de l'alinéa 2, les agents de la police de la sécurité internationale sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du
+personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
+2 Les articles 47 à 53 de la présente loi s'appliquent par analogie aux agents de la police de la sécurité internationale.
 Art. 43D(39) Affiliation à la Caisse de pension
 1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration
 du canton de Genève (CIA).
 2 En cas de sanctions disciplinaires, les dispositions du statut de cette Caisse sont applicables.
 
 Chapitre VII(28) Traitements et autres prestations
-Art. 44(39) Traitements
-1 Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations allouées aux membres du personnel de l'Etat et des établissements hospitaliers,
-du 21 décembre 1973, sous réserve de conditions particulières fixées par le Conseil d'Etat.
-2 En raison de leur expérience et de leur ancienneté, les sous-brigadiers atteignant leur 18 e année de service ont un traitement équivalent à celui des brigadiers.
-3 En raison de leur expérience et de leur ancienneté, les inspecteurs principaux atteignant leur 18 e année de service ont un traitement équivalent à celui des chefs de groupe.
-4 En raison de leur expérience et de leur ancienneté, les caporaux de la police de la sécurité internationale atteignant leur 18 e année de service ont un traitement équivalent à celui des
-sergents.
-Art. 45(39) Indemnités
-Le Conseil d'Etat détermine par règlement le montant des indemnités prévues aux articles 48 et 49 auxquelles ont droit les fonctionnaires de police, ainsi que le barème de majoration
-des heures supplémentaires effectuées par ces derniers.
+Art. 44(55) Traitements
+Les fonctionnaires de police sont soumis à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des
+établissements hospitaliers, du 21 décembre 1973, et à ses dispositions d'application, sous réserve des dispositions particulières de la présente loi.
+Art. 45(55) Indemnités
+Le Conseil d'Etat détermine par règlement le montant des indemnités auxquelles ont droit les fonctionnaires de police conformément à la présente loi.
 Art. 46(39)
-Art. 47(49) Indemnité pour inconvénients de service
-Les fonctionnaires de police reçoivent une indemnité pour inconvénients de service dont le montant représente le 15% du traitement initial d'un gendarme, à l’exclusion du 13 e salaire.
-Art. 48(28) Indemnité d’habillement
-1 Tout fonctionnaire appartenant au corps de police et effectuant son service exclusivement en tenue civile reçoit une indemnité mensuelle d’habillement dont le montant est fixé par le
-Conseil d’Etat. Cette indemnité n’est plus versée lorsqu’un fonctionnaire est dispensé du service par ordonnance médicale pendant plus de 6 mois.
-2 Les recrues de gendarmerie sont équipées aux frais de l’Etat. Dès la troisième année de service, l’entretien et le renouvellement des uniformes sont entièrement à la charge du
-personnel, lequel reçoit alors une indemnité mensuelle d’habillement dont le montant est fixé par le Conseil d’Etat. Le compte individuel tenu par le bureau de la gendarmerie est crédité
-tous les mois de l’indemnité d’habillement. Le coût de l’habillement est avancé par l’Etat, chaque compte individuel étant débité jusqu’à due concurrence. Les comptes sont arrêtés tous
-les trimestres. Cette indemnité n’est plus versée lorsqu’un fonctionnaire est dispensé du service par ordonnance médicale pendant plus de 6 mois.
-Art. 49(28) Autres prestations
-1 Les fonctionnaires de police reçoivent une indemnité pour service de nuit dont le montant est fixé par le Conseil d’Etat.
-2 Les fonctionnaires de police chargés de tâches nécessitant des connaissances spéciales ou assurant des responsabilités spéciales selon une liste arrêtée par le Conseil d’Etat sur
-proposition du département, avec l’approbation de l’office du personnel de l’Etat, reçoivent en plus du traitement auquel ils ont droit, selon leur grade, une indemnité pour
-connaissances et responsabilités spéciales. Cette indemnité est fixée annuellement par le Conseil d’Etat, compte tenu des connaissances des intéressés et de leurs responsabilités.
-3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité journalière pour leurs débours. Cette indemnité, dont le montant est fixé par le
-Conseil d’Etat au début de l’année civile, est due pour chaque jour de service effectif.(29)
-
+Art. 47(55) Indemnité pour risques inhérents à la fonction
+Les fonctionnaires de police reçoivent une indemnité pour les risques inhérents à leur fonction.
+Art. 48(55) Equipement
+L'Etat fournit aux membres du corps de police l'équipement nécessaire à l'accomplissement de leurs missions.
+Art. 49(55) Autres prestations
+1 Les fonctionnaires de police reçoivent une indemnité pour service de nuit.
+2 Les fonctionnaires de police assurant des responsabilités spéciales, selon une liste arrêtée par le Conseil d'Etat, sur proposition du département avec l'approbation de l'office du
+personnel de l'Etat, reçoivent une indemnité.
+3 Les fonctionnaires de police reçoivent, en tant que la nature de leur travail le justifie, une indemnité forfaitaire pour leurs débours.
 Art. 50(28) Interdiction des casuels
 Les casuels ne sont pas admis.
 Art. 51(28) Visite médicale
 1 Les candidats à une fonction dans la police sont astreints à une visite médicale auprès du médecin-conseil de l’Etat.
 2 Les règles à suivre pour la visite médicale sont fixées par un règlement du Conseil d’Etat.
 Art. 52(28) Assurance-maladie
+
 1 Les fonctionnaires de police sont obligatoirement assurés pour les soins médicaux et pharmaceutiques auprès d’une caisse-maladie agréée.
 2 L’Etat paie les cotisations des fonctionnaires visés à l’alinéa 1 proportionnellement à leur taux d’activité. Il peut conclure à cet effet un contrat auprès d’une caisse-maladie agréée
 dans les limites prévues à l’article 62 de la loi sur l’assurance-maladie obligatoire, le subventionnement des caisses-maladie et l’octroi de subsides en faveur de certains assurés des
@@ -441,9 +435,11 @@ Art. 55(28) Clause abrogatoire
 La présente loi abroge toutes dispositions contraires, notamment la loi sur l’organisation de la police, du 4 mai 1927, collationnée suivant loi du 12 avril 1947 et arrêté du 30 mai 1947.
 Art. 56(28) Entrée en vigueur
 1 La présente loi entre en vigueur le 1 er janvier 1958.
+Art. 57(55) Disposition transitoire
+Modification du 18 mars 2010
 
-Chapitre IX(45)
-[Art. 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68] (45)
+Le Conseil d'Etat proposera, d'ici au 30 septembre 2010, un projet de loi instaurant un pont-retraite pour les collaborateurs particulièrement touchés par l'élévation de l'âge de la
+retraite.
 
 RSG
 
@@ -585,8 +581,11 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 50. n. : (d. : 4/6a 6°-9° >> 4/6a 7°-10°) 4/6a 6°
 51. n. : chap. IVA, 22A, 22B, 22C
 52. n.t. : 4
-53. n.t. : 22A/b (ATF 1C_226/2009)
-54. n.t. : rectification selon 7C/1, B 2 05 (1)
+53. n. : 8A; n.t. : 6/1d phr. 1, 14/1; a. : 8/3
+54. n.t. : 22A/b (ATF 1C_226/2009)
+55. n. : (d. : 26-26C >> 26A-26D) 26, 57;
+n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49
+56. n.t. : rectification selon 7C/1, B 2 05 (1)
 
 Modifications et commentaires :
 
@@ -671,8 +670,9 @@ Modifications et commentaires :
 22.01.2009
 19.02.2009
 20.02.2009
+18.09.2009
 16.12.2009
-18.05.2010
+18.03.2010
 
 01.07.2008
 24.06.2008
@@ -682,5 +682,10 @@ Modifications et commentaires :
 31.10.2009
 28.04.2009
 01.01.2010
+01.06.2010
 16.12.2009
+01.06.2010
+
+18.05.2010
+
 18.05.2010
