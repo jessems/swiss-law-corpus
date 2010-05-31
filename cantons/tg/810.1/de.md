@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/88203/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/88206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Gesundheitsfürsorge
 
 2004.
 
-2/2008
+2/2010
 
 1
 
@@ -115,7 +115,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2
 
-2/2008
+2/2010
 
 Gesundheitsgesetz
 
@@ -166,7 +166,7 @@ Mitwirkung
 
 2008.
 
-2/2008
+2/2010
 
 3
 
@@ -225,7 +225,7 @@ die selbständige und unselbständige Berufsausübung einer Bewilligung.
 
 4
 
-2/2008
+2/2010
 
 Gesundheitsgesetz
 
@@ -275,7 +275,7 @@ Berufsausübung
 
 2008.
 
-2/2008
+2/2010
 
 5
 
@@ -331,7 +331,7 @@ nach Bundesrecht.
 
 6
 
-2/2008
+2/2010
 
 Gesundheitsgesetz
 
@@ -384,7 +384,7 @@ Notfalldienst
 
 2008.
 
-2/2008
+2/2010
 
 7
 
@@ -441,7 +441,7 @@ zu Täuschungen Anlass geben, in Verkehr zu bringen.
 
 8
 
-2/2008
+2/2010
 
 810.1
 
@@ -483,7 +483,7 @@ in Kraft gesetzt auf den 1. Januar 2000.
 
 2) SR 832.10
 
-2/2008
+2/2010
 
 9
 
@@ -511,14 +511,11 @@ sichergestellt ist;
 § 33
 Für den Entzug der Bewilligung gilt § 17 sinngemäss.
 
-3. Patientenrechte in Einrichtungen des Kantons 2)
+3. Patientenrechte 2)
 Information,
 Zustimmung
 
-Vermutete
-Zustimmung
-
-§ 33a 2)
+§ 33a 3)
 1
 Der Patient ist in geeigneter und verständlicher Weise über die Diagnose,
 die geplanten Untersuchungen und Behandlungen mit Vor- und Nachteilen, die damit verbundenen Risiken und Folgen sowie über mögliche
@@ -526,33 +523,32 @@ Alternativen zu informieren. Der Patient ist über den Therapie- und Betreuungsp
 2
 Medizinische und pflegerische Massnahmen bedürfen der Zustimmung
 des Patienten.
-§ 33b 2)
+
+1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+
+in Kraft gesetzt auf den 1. Januar 2000.
+
+2) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+3) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+
+10
+
+2/2010
+
+Gesundheitsgesetz
+
+§ 33b 1)
 1
 Kann sich in Notfällen die betroffene Person zu medizinischen und
 pflegerischen Massnahmen nicht äussern, wird Zustimmung zu diesen
 vermutet, wenn sie dringlich und unerlässlich sind, um eine unmittelbare
 und schwere Gefährdung des Lebens oder der Gesundheit abzuwenden.
 Die Information ist so bald als möglich nachzuholen.
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
-
-in Kraft gesetzt auf den 1. Januar 2000.
-
-2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-
-10
-
-2/2008
-
-Gesundheitsgesetz
-
-810.1
-
+2
 Der urteilsunfähige Patient ist nach pflichtgemässem Ermessen zu
 behandeln, sofern eine Vertretung nicht vorliegt oder unzulässig ist. Die
 objektiven Umstände und der mutmassliche Wille des Patienten sind zu
 berücksichtigen.
-2
-
 § 33c 1)
 Eine medizinische Behandlung gegen den Willen des Patienten ist nur
 zulässig, sofern er gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches 2) über die Fürsorgerische Freiheitsentziehung oder des
@@ -571,27 +567,28 @@ Diese überprüft den Einweisungsentscheid.
 Andere wesentliche Beschränkungen der persönlichen Freiheit, insbesondere des Briefverkehrs, der Urlaubsgewährung oder von Aussenkontakten
 dürfen gegen den Willen des Patienten nur angeordnet werden, wenn sie
 durch das therapeutische Ziel gerechtfertigt und notwendig sind.
-§ 33e 1)
-Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
-nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
-Patienten oder Dritter abzuwenden.
+
+810.1
+
+Vermutete
+Zustimmung
 
 Zwangsbehandlung
 
 Andere Freiheitsbeschränkungen
 
-Physischer
-Zwang
-
 1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
 2) SR 210
 3) SR 311.0
 
-2/2008
+2/2010
 
 11
 
 810.1
+
+Physischer
+Zwang
 
 Zuständigkeit
 
@@ -600,15 +597,17 @@ Psychiatrie
 
 Aufgaben
 
-Palliative Care
-
 Gesundheitsgesetz
 
-§ 33f 1)
+§ 33e 1)
+Physischer Zwang ist nur zulässig zur Durchführung einer Behandlung
+nach § 33c oder wenn dessen Anwendung unerlässlich ist, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit des
+Patienten oder Dritter abzuwenden.
+§ 33f 2)
 Der Regierungsrat erlässt die Ausführungsbestimmungen über die Rechte
 und Pflichten der Patienten in Einrichtungen des Kantons und insbesondere des Verbunds der kantonalen Krankenanstalten. Er kann Vorschriften
 über Patientenrechte auch für andere öffentliche, öffentlich subventionierte oder private Einrichtungen des Gesundheitswesens anwendbar erklären.
-§ 33g 2)
+§ 33g 1)
 1
 Der Regierungsrat wählt eine Fachkommission Psychiatrie. Er regelt deren Organisation und das Verfahren.
 2
@@ -616,7 +615,7 @@ Die Fachkommission ist administrativ dem Departement unterstellt. Sie
 ist fachlich unabhängig und nicht weisungsgebunden.
 3
 Der Regierungsrat legt fest, in welchen Fällen der Beizug der Fachkommission obligatorisch ist.
-§ 33h 2)
+§ 33h 1)
 1
 Die Fachkommission begutachtet ärztliche Berichte im Rahmen der
 Einweisung, der jährlichen Überprüfung und der Entlassung von zwangsweise eingewiesenen Patienten.
@@ -627,47 +626,94 @@ Anordnungen und Massnahmen, die gegen den Willen der Patienten getroffen werden.
 Sie erstattet den nach den einschlägigen Bestimmungen in diesen Verfahren zuständigen Behörden Bericht und stellt Antrag.
 4
 Sie kann im Auftrag des Departementes auch in weiteren Fällen zur Begutachtung von ärztlichen Berichten und Massnahmen beigezogen werden.
-§ 33i 3)
+
+1) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
+2) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+
+in Kraft gesetzt auf den 1. Januar 2000.
+
+12
+
+2/2010
+
+Gesundheitsgesetz
+
+§ 33i 1)
 Unheilbar kranke und sterbende Menschen sollen mittels medizinischer
 und pflegerischer Palliativmassnahmen angemessen behandelt und betreut
 werden. Ihnen soll eine würdevolle Sterbebegleitung zukommen und ein
 würdevolles Abschiednehmen ermöglicht werden.
+§ 33k 2)
+Eine Patientenverfügung ist zu beachten. Sie ist unbeachtlich, wenn sie
+gegen geltendes Recht verstösst oder Anhaltspunkte dafür bestehen, dass
+der Patient in der Zwischenzeit seinen Willen geändert hat.
+§ 33l 2)
+Bei tödlich erkrankten, nicht urteilsfähigen Patienten ohne Patientenverfügung können die Ärzte die Behandlung einschränken oder einstellen,
+wenn
+1. das Grundleiden mit aussichtsloser Prognose einen irreversiblen
+Verlauf genommen hat und
+2. ein Hinausschieben des Todes für den Patienten eine nicht zumutbare
+Verlängerung des Leidens bedeutet und
+3. der Verzicht auf eine Weiterführung der Behandlung dem mutmasslichen Willen des Patienten entspricht.
+2
+Die Bezugspersonen oder die gesetzlichen Vertreter sind von den behandelnden Ärzten für ihren Entscheid mit einzubeziehen. Bei unmündigen oder entmündigten Patienten darf die Behandlung nicht gegen
+den Willen der gesetzlichen Vertretung eingeschränkt oder eingestellt
+werden.
+1
 
-1) Fassung gemäss G über den Verbund der kantonalen Krankenanstalten (811.31),
+810.1
 
-in Kraft gesetzt auf den 1. Januar 2000.
+Palliative Care
 
-2) Eingefügt durch G vom 26. Juni 1996, in Kraft gesetzt auf den 1. Januar 1997.
-3) Fassung gemäss G vom 11. Mai 2005, in Kraft gesetzt auf den 1. Januar 2006.
+Patientenverfügung
 
-12
+Verzicht auf
+lebensverlängernde
+Massnahmen
 
-2/2008
+V. Obduktionen und Transplantationen 2)
+§ 34 2)
+1
+Eine Obduktion darf vorgenommen werden, wenn die verstorbene Person dazu eingewilligt hat.
+
+Obduktion
+
+1) Fassung gemäss G vom 11. Mai 2005, in Kraft gesetzt auf den 1. Januar 2006.
+2) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+
+2/2010
+
+13
 
 810.1
 
 Gesundheitsgesetz
 
-V. Eingriffe an Verstorbenen
-§ 34
-Eine Obduktion darf vorgenommen werden, sofern der Verstorbene oder
-an seiner Stelle die nächsten Angehörigen nichts anderes verfügt haben.
-§ 35
-1
-Um Kranke oder Verunfallte zu retten oder zu behandeln, dürfen einem
-Verstorbenen Gewebestücke oder Organe entnommen werden, sofern dieser oder an seiner Stelle die nächsten Angehörigen nichts anderes verfügt
-haben.
+Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit
+Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person
+unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich.
+3
+Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden oder durch das zuständige Departement beim
+Verdacht auf eine Krankheit, die eine Gefahr für die öffentliche Gesundheit darstellt.
 2
-Ärzte, die den Patienten betreut oder dessen Tod festgestellt haben, dürfen bei der Entnahme oder Übertragung eines Organs nicht mitwirken.
-1)3 Unabhängige Instanz für die Zustimmung zur Entnahme von Geweben
+
+Transplantationen
+
+§ 35 1)
+1
+Die Entnahme von Organen, Geweben oder Zellen zu Transplantationszwecken richtet sich nach dem Transplantationsgesetz 2).
+2
+Unabhängige Instanz für die Zustimmung zur Entnahme von Geweben
 oder Zellen urteilsunfähiger oder unmündiger Personen ist die kantonale
-Ethikkommission. Gegen ihre ablehnenden Entscheide kann beim zuständigen Departement Rekurs erhoben werden.
-
-Obduktion
-
-Organentnahme
+Ethikkommission. Gegen ihren ablehnenden Entscheid kann beim zuständigen Departement Rekurs geführt werden.
 
 VI. Bestattung
+Zuständigkeit
+
+Ort
+
+Art
+
 § 36
 Die Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens.
 § 37
@@ -680,124 +726,61 @@ die Bestattung auch in einer anderen Gemeinde erfolgen.
 Hatte der Verstorbene keinen festen Wohnsitz oder kommt niemand für
 die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in
 jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
+§ 38
+Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder nicht die nächsten Angehörigen Erdbestattung verlangen.
+1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+2) SR 810.21
 
-Zuständigkeit
+14
 
-Ort
-
-1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
-
-2008.
-
-2/2008
-
-13
+2/2010
 
 810.1
 
 Gesundheitsgesetz
 
-Art
-
-§ 38
-Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder nicht die nächsten Angehörigen Erdbestattung verlangen.
-
-Kosten
-
-1
-
 § 39
+1
 In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
 2
 Wird der Verstorbene auswärts bestattet, hat die Wohnsitzgemeinde jene
 Kosten zu übernehmen, die bei Bestattung auf einem Friedhof der Gemeinde entstanden wären.
 
-VII. Staatsbeiträge
-Bau- und
-Betriebsbeiträge
+Kosten
 
+VII. Staatsbeiträge
 § 40 1)
-2)1 Der Kanton kann Beiträge leisten an den Bau und die Ausstattung von
-Pflegeheimen, soweit für diese ein öffentliches Bedürfnis besteht.
-Beiträge erhält nur, wer gemeinnützige Zwecke verfolgt.
-2)2 Die Beiträge an die anrechenbaren Kosten für Bau, Umbau oder Ausbau sowie für Mobiliar und medizinische Geräte betragen bis zu 50 %.
-2)3 Der Beitragsempfänger hat den Nachweis zu erbringen, dass die Finanzierung für den Bau und den Betrieb sichergestellt ist. Der Regierungsrat
-regelt die Voraussetzungen für die Beiträge; er legt die anrechenbaren
-Kosten fest.
-4
-Die Beiträge können zurückgefordert werden, soweit sie aufgrund
-unrichtiger Angaben bezogen wurden oder die Bezugsvoraussetzungen
-weggefallen sind.
-5
 Der Regierungsrat kann mit Trägern inner- oder ausserkantonaler
 stationärer Einrichtungen, namentlich mit Krankenanstalten oder medizinischen Instituten, Verträge abschliessen über Beiträge an medizinische
 Leistungen, die in den kantonalen Anstalten nicht oder nicht voll erbracht
 werden können. Der Grosse Rat beschliesst über die Beiträge im Voranschlag.
-
-1) Fassung gemäss G vom 18. November 1992, in Kraft gesetzt auf den 1. März
-
-1993.
-
-2) Fassung gemäss G vom 29. September 1997, in Kraft gesetzt auf den 1. Januar
-
-1998.
-
-14
-
-2/2008
-
-Gesundheitsgesetz
-
 § 41
 Der Kanton kann weitere Tätigkeiten von Gemeinden oder Privaten im
 Gesundheitswesen durch Beiträge unterstützen.
 
-810.1
+Bau- und
+Betriebsbeiträge
 
 Andere Beiträge
 
 VIII. Straf- und Schlussbestimmungen
-§ 42 1)
+§ 42 2)
 Wer vorsätzlich oder fahrlässig gegen Vorschriften dieses Gesetzes oder
 gegen Vollzugsbestimmungen verstösst, wird mit Busse bestraft.
 § 43
 Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement zuzustellen.
-§ 44
-Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
-2
-Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
-1
-
-§ 45
-2)1 ...
-3)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
-dieses Gesetzes kann die betroffene oder eine ihr nahestehende Person
-innert 20 Tagen seit der Anordnung der Massnahme beim Departement
-Rekurs erheben.
 
 Strafbares
 Verhalten
 
 Mitteilungspflicht
 
-Einziehung
-
-Rechtsmittel
-
-1) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
+1) Fassung gemäss G vom 21. Oktober 2009, in Kraft gesetzt auf den 1. Juni 2010.
+2) Fassung gemäss G vom 21. November 2007, in Kraft gesetzt auf den 1. April
 
 2008.
 
-2) Fassung gemäss G über die Bewältigung von ausserordentlichen Lagen vom
-
-27. September 2004, in Kraft gesetzt auf den 1. September 2005.
-
-3) Aufgehoben durch G betreffend die Änderung des G über die Verwaltungs-
-
-rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
-1996, in Kraft gesetzt auf den 1. Januar 1997.
-
-2/2008
+2/2010
 
 15
 
@@ -805,15 +788,39 @@ rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
 
 Gesundheitsgesetz
 
-§§ 46 – 47 1)
+Einziehung
+
+1
+
+Rechtsmittel
+
+§ 44
+Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie durch das Departement entschädigungslos eingezogen werden.
+2
+Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
+§ 45
+1)1 ...
+2)2 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d oder 33e
+dieses Gesetzes kann die betroffene oder eine ihr nahestehende Person
+innert 20 Tagen seit der Anordnung der Massnahme beim Departement
+Rekurs erheben.
+§§ 46 – 47 3)
 
 Inkrafttreten
 
 § 48
 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
-1) Aufhebung und Änderung bisherigen Rechtes, ABl. 1985, Seite 1090.
+1) Fassung gemäss G über die Bewältigung von ausserordentlichen Lagen vom
+
+27. September 2004, in Kraft gesetzt auf den 1. September 2005.
+
+2) Aufgehoben durch G betreffend die Änderung des G über die Verwaltungs-
+
+rechtspflege vom 18. August 1993, wieder eingefügt durch G vom 26. Juni
+1996, in Kraft gesetzt auf den 1. Januar 1997.
+3) Aufhebung und Änderung bisherigen Rechtes, ABl. 1985, Seite 1090.
 
 16
 
-2/2008
+2/2010
