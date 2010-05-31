@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,13 +21,13 @@ Conclue à Rome le 4 novembre 1950
 Approuvée par l’Assemblée fédérale le 3 octobre 19742
 Instrument de ratification déposé par la Suisse le 28 novembre 1974
 Entrée en vigueur pour la Suisse le 28 novembre 1974
-Amendée par le Protocole n° 11 du 11 mai 19943
 
-(Etat le 1er juin 2009)
+(Etat le 1er juin 2010)
 
 Les Gouvernements signataires,
 membres du Conseil de l’Europe,
-considérant la Déclaration Universelle des Droits de l’homme, proclamée par l’Assemblée Générale des Nations Unies le 10 décembre 1948,
+considérant la Déclaration Universelle des Droits de l’homme, proclamée par
+l’Assemblée Générale des Nations Unies le 10 décembre 1948,
 considérant que cette Déclaration tend à assurer la reconnaissance et l’application
 universelles et effectives des droits qui y sont énoncés,
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -55,8 +55,6 @@ Le texte original anglais de la Convention peut être obtenu auprès de l’OFCL
 Vente des publications fédérales, 3003 Berne (RO 1975 614).
 2
 Art. 1 al. 1 let. a de l’AF du 3 oct. 1974 (RO 1974 2148)
-3
-Voir RS 0.101.09 art. 1, 2 ch. 1 à 3.
 
 1
 
@@ -92,7 +90,8 @@ Art. 3
 
 Interdiction de la torture
 
-Nul ne peut être soumis à la torture ni à des peines ou traitements inhumains ou dégradants.
+Nul ne peut être soumis à la torture ni à des peines ou traitements inhumains ou
+dégradants.
 Art. 4
 
 Interdiction de l’esclavage et du travail forcé
@@ -215,18 +214,22 @@ s’il n’a pas les moyens de rémunérer un défenseur, pouvoir être assisté
 d)
 
 interroger ou faire interroger les témoins à charge et obtenir la convocation et
-l’interrogation des témoins à décharge dans les mêmes conditions que les témoins à charge;
+l’interrogation des témoins à décharge dans les mêmes conditions que les
+témoins à charge;
 
 e)
 
-se faire assister gratuitement d’un interprète, s’il ne comprend pas ou ne parle pas la langue employée à l’audience.
+se faire assister gratuitement d’un interprète, s’il ne comprend pas ou ne
+parle pas la langue employée à l’audience.
 
 Art. 7
 
 Pas de peine sans loi
 
 1. Nul ne peut être condamné pour une action ou une omission qui, au moment où
-elle a été commise, ne constituait pas une infraction d’après le droit national ou international. De même il n’est infligé aucune peine plus forte que celle qui était applicable au moment où l’infraction a été commise.
+elle a été commise, ne constituait pas une infraction d’après le droit national ou
+international. De même il n’est infligé aucune peine plus forte que celle qui était
+applicable au moment où l’infraction a été commise.
 2. Le présent article ne portera pas atteinte au jugement et à la punition d’une personne coupable d’une action ou d’une omission qui, au moment où elle a été commise, était criminelle d’après les principes généraux de droit reconnus par les nations
 civilisées.
 Art. 8
@@ -236,7 +239,8 @@ Droit au respect de la vie privée et familiale
 1. Toute personne a droit au respect de sa vie privée et familiale, de son domicile et
 de sa correspondance.
 2. Il ne peut y avoir ingérence d’une autorité publique dans l’exercice de ce droit
-que pour autant que cette ingérence est prévue par la loi et qu’elle constitue une mesure qui, dans une société démocratique, est nécessaire à la sécurité nationale, à la
+que pour autant que cette ingérence est prévue par la loi et qu’elle constitue une
+mesure qui, dans une société démocratique, est nécessaire à la sécurité nationale, à la
 sûreté publique, au bien-être économique du pays, à la défense de l’ordre et à la prévention des infractions pénales, à la protection de la santé ou de la morale, ou à la
 protection des droits et libertés d’autrui.
 Art. 9
@@ -311,7 +315,8 @@ Interdiction de discrimination
 
 La jouissance des droits et libertés reconnus dans la présente Convention doit être
 assurée, sans distinction aucune, fondée notamment sur le sexe, la race, la couleur,
-la langue, la religion, les opinions politiques ou toutes autres opinions, l’origine nationale ou sociale, l’appartenance à une minorité nationale, la fortune, la naissance
+la langue, la religion, les opinions politiques ou toutes autres opinions, l’origine
+nationale ou sociale, l’appartenance à une minorité nationale, la fortune, la naissance
 ou toute autre situation.
 Art. 15
 
@@ -354,7 +359,7 @@ prévues.
 
 Convention
 
-Titre II
+Titre II3
 
 Cour européenne des Droits de l’Homme
 
@@ -383,48 +388,48 @@ Election des juges
 
 1. Les juges sont élus par l’Assemblée parlementaire au titre de chaque Haute Partie
 contractante, à la majorité des voix exprimées, sur une liste de trois candidats présentés par la Haute Partie contractante.
-2. La même procédure est suivie pour compléter la Cour en cas d’adhésion de nouvelles Hautes Parties contractantes et pourvoir les sièges devenus vacants.
-Art. 23
+2. …4
+Art. 235
 
-Durée du mandat
+Durée du mandat et révocation
 
-1. Les juges sont élus pour une durée de six ans. Ils sont rééligibles. Toutefois, les
-mandats d’une moitié des juges désignés lors de la première élection prendront fin au
-bout de trois ans.
-2. Les juges dont le mandat prendra fin au terme de la période initiale de trois ans
-sont désignés par tirage au sort effectué par le Secrétaire Général du Conseil de l’Europe, immédiatement après leur élection.
-3. Afin d’assurer, dans la mesure du possible, le renouvellement des mandats d’une
-moitié des juges tous les trois ans, l’Assemblée parlementaire peut, avant de procéder à toute élection ultérieure, décider qu’un ou plusieurs mandats des juges à élire
-auront une durée autre que celle de six ans, sans qu’elle puisse toutefois excéder neuf
-ans ou être inférieure à trois ans.
+1. Les juges sont élus pour une durée de neuf ans. Ils ne sont pas rééligibles.
+2. Le mandat des juges s’achève dès qu’ils atteignent l’âge de 70 ans.
+3. Les juges restent en fonction jusqu’à leur remplacement. Ils continuent toutefois
+de connaître des affaires dont ils sont déjà saisis.
+
+3
+4
+5
+
+Nouvelle teneur selon l’art. 1 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le
+12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
+Abrogé par l’art. 1 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc.
+2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+Nouvelle teneur selon l’art. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+
 7
 
 0.101
 
 Droits de l'homme et libertés fondamentales
 
-4. Dans le cas où il y a lieu de conférer plusieurs mandats et où l’Assemblée parlementaire fait application du paragraphe précédent, la répartition des mandats s’opère
-suivant un tirage au sort effectué par le Secrétaire Général du Conseil de l’Europe
-immédiatement après l’élection.
-5. Le juge élu en remplacement d’un juge dont le mandat n’est pas expiré achève le
-mandat de son prédécesseur.
-6. Le mandat des juges s’achève dès qu’ils atteignent l’âge de 70 ans.
-7. Les juges restent en fonctions jusqu’à leur remplacement. Ils continuent toutefois
-de connaître des affaires dont ils sont déjà saisis.
-Art. 24
+4. Un juge ne peut être relevé de ses fonctions que si les autres juges décident, à la
+majorité des deux tiers, que ce juge a cessé de répondre aux conditions requises.
+Art. 246
 
-Révocation
+Greffe et rapporteurs
 
-Un juge ne peut être relevé de ses fonctions que si les autres juges décident, à la
-majorité des deux tiers, qu’il a cessé de répondre aux conditions requises.
-Art. 254
+1. La Cour dispose d’un greffe dont les tâches et l’organisation sont fixées par le
+règlement de la Cour.
+2. Lorsqu’elle siège en formation de juge unique, la Cour est assistée de rapporteurs
+qui exercent leurs fonctions sous l’autorité du président de la Cour. Ils font partie du
+greffe de la Cour.
+Art. 257
 
-Greffe et référendaires
-
-La Cour dispose d’un greffe dont les tâches et l’organisation sont fixées par le règlement de la Cour. Elle est assistée de référendaires.
-Art. 26
-
-Assemblée plénière de la Cour
+Assemblée plénière8
 
 La Cour réunie en Assemblée plénière
 a)
@@ -442,63 +447,129 @@ c)
 
 d)
 
-adopte le règlement de la Cour, et
+adopte le règlement de la Cour;
 
 e)
 
-élit le greffier et un ou plusieurs greffiers adjoints.
+élit le greffier et un ou plusieurs greffiers adjoints;
 
-Art. 275
+f)9
 
-Comités, Chambres et Grande chambre
+fait toute demande au titre de l’art. 26, par. 2.
 
-1. Pour l’examen des affaires portées devant elle, la Cour siège en comités de trois
-juges, en Chambres de sept juges et en une Grande Chambre de dix-sept juges. Les
-Chambres de la Cour constituent les comités pour une période déterminée.
+Art. 2610
 
-4
+Formations de juge unique, comités, Chambres et Grande Chambre
 
-5
+1. Pour l’examen des affaires portées devant elle, la Cour siège en formations de
+juge unique, en comités de trois juges, en Chambres de sept juges et en une Grande
+Chambre de dix-sept juges. Les Chambres de la Cour constituent les comités pour
+une période déterminée.
+2. A la demande de l’Assemblée plénière de la Cour, le Comité des Ministres peut,
+par une décision unanime et pour une période déterminée, réduire à cinq le nombre
+de juges des Chambres.
+6
+
+7
 
 8
 
-Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
-provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
-ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
-figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
-Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
-provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
-ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
-figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
+9
+
+10
+
+8
+
+Anciennement art. 25. Nouvelle teneur selon l’art. 4 du prot. no 14 du 13 mai 2004,
+approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010
+(RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+Anciennement art. 26. Mise à jour selon l’art. 5 du prot. no 14 du 13 mai 2004, approuvé
+par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065,
+2010 1241; FF 2005 1989)
+Nouvelle teneur selon l’art. 5 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16
+déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Introduite par l’art. 5 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le
+16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Anciennement art. 27. Nouvelle teneur selon l’art. 6 du prot. no 14 du 13 mai 2004,
+approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010
+(RO 2009 3067 3065, 2010 1241; FF 2005 1989).
 
 0.101
 
 Convention
 
-2. Le juge élu au titre d’un Etat Partie au litige est membre de droit de la Chambre et
-de la Grande Chambre; en cas d’absence de ce juge, ou lorsqu’il n’est pas en mesure
-de siéger, cet Etat partie désigne une personne qui siège en qualité de juge.
-3. Font aussi partie de la Grande Chambre, le président de la Cour, les vice-présidents, les présidents des Chambres et d’autres juges désignés conformément au règlement de la Cour. Quand l’affaire est déférée à la Grande Chambre en vertu de
-l’article 43, aucun juge de la Chambre qui a rendu l’arrêt ne peut y siéger, à
-l’exception du président de la Chambre et du juge ayant siégé au titre de l’Etat partie
-intéressé.
-Art. 286
+3. Un juge siégeant en tant que juge unique n’examine aucune requête introduite
+contre la Haute Partie contractante au titre de laquelle ce juge a été élu.
+4. Le juge élu au titre d’une Haute Partie contractante partie au litige est membre de
+droit de la Chambre et de la Grande Chambre. En cas d’absence de ce juge, ou
+lorsqu’il n’est pas en mesure de siéger, une personne choisie par le président de la
+Cour sur une liste soumise au préalable par cette Partie siège en qualité de juge.
+5. Font aussi partie de la Grande Chambre, le président de la Cour, les vice-présidents, les présidents des Chambres et d’autres juges désignés conformément au
+règlement de la Cour. Quand l’affaire est déférée à la Grande Chambre en vertu de
+l’art. 43, aucun juge de la Chambre qui a rendu l’arrêt ne peut y siéger, à l’exception
+du président de la Chambre et du juge ayant siégé au titre de la Haute Partie contractante intéressée.
+Art. 2711
 
-Déclarations d’irrecevabilité par les comités
+Compétence des juges uniques
 
-Un comité peut, par vote unanime, déclarer irrecevable ou rayer du rôle une requête
-individuelle introduite en vertu de l’art. 34 lorsqu’une telle décision peut être prise
-sans examen complémentaire. La décision est définitive.
+1. Un juge unique peut déclarer une requête introduite en vertu de l’art. 34 irrecevable ou la rayer du rôle lorsqu’une telle décision peut être prise sans examen complémentaire.
+2. La décision est définitive.
+3. Si le juge unique ne déclare pas une requête irrecevable ou ne la raye pas du rôle,
+ce juge la transmet à un comité ou à une Chambre pour examen complémentaire.
+Art. 2812
+
+Compétences des comités
+
+1. Un comité saisi d’une requête individuelle introduite en vertu de l’art. 34 peut,
+par vote unanime:
+a)
+
+la déclarer irrecevable ou la rayer du rôle lorsqu’une telle décision peut être
+prise sans examen complémentaire; ou
+
+b)
+
+la déclarer recevable et rendre conjointement un arrêt sur le fond lorsque la
+question relative à l’interprétation ou à l’application de la Convention ou de
+ses Protocoles qui est à l’origine de l’affaire fait l’objet d’une jurisprudence
+bien établie de la Cour.
+
+2. Les décisions et arrêts prévus au par. 1 sont définitifs.
+3. Si le juge élu au titre de la Haute Partie contractante partie au litige n’est pas
+membre du comité, ce dernier peut, à tout moment de la procédure, l’inviter à siéger
+en son sein en lieu et place de l’un de ses membres, en prenant en compte tous facteurs pertinents, y compris la question de savoir si cette Partie a contesté
+l’application de la procédure du par. 1.b.
+11
+
+12
+
+Introduit par l’art. 7 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc.
+2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Nouvelle teneur selon l’art. 8 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+
+9
+
+0.101
+
+Droits de l'homme et libertés fondamentales
+
 Art. 29
 
 Décisions des Chambres sur la recevabilité et le fond
 
-1. Si aucune décision n’a été prise en vertu de l’art. 28, une Chambre se prononce
-sur la recevabilité et le fond des requêtes individuelles introduites en vertu de
-l’art. 34.
-2. Une Chambre se prononce sur la recevabilité et le fond des requêtes étatiques introduites en vertu de l’art. 33.
-3. Sauf décision contraire de la Cour dans des cas exceptionnels, la décision sur la
-recevabilité est prise séparément.
+1. Le libellé du par. 1 est modifié comme suit: «Si aucune décision n’a été prise en
+vertu des art. 27 ou 28, ni aucun arrêt rendu en vertu de l’art. 28, une Chambre se
+prononce sur la recevabilité et le fond des requêtes individuelles introduites en vertu
+de l’art. 34. La décision sur la recevabilité peut être prise de façon séparée. 13
+2. Une Chambre se prononce sur la recevabilité et le fond des requêtes étatiques
+introduites en vertu de l’art. 33. Sauf décision contraire de la Cour dans des cas
+exceptionnels, la décision sur la recevabilité est prise séparément. 14
+3. … 15
 Art. 30
 
 Dessaisissement en faveur de la Grande Chambre
@@ -512,36 +583,51 @@ Art. 31
 Attributions de la Grande Chambre
 
 La Grande Chambre
-
-6
-
 a)
 
 se prononce sur les requêtes introduites en vertu de l’art. 33 ou de l’art. 34
 lorsque l’affaire lui a été déférée par la Chambre en vertu de l’art. 30 ou
-lorsque l’affaire lui a été déférée en vertu de l’art. 43; et
+lorsque l’affaire lui a été déférée en vertu de l’art. 43;
 
-b)
+b)16 se prononce sur les questions dont la Cour est saisie par le Comité des
+Ministres en vertu de l’art. 46, par. 4; et
+c)17 examine les demandes d’avis consultatifs introduites en vertu de l’article 47.
 
-examine les demandes d’avis consultatifs introduites en vertu de l’article 47.
+13
 
-Voir toutefois la modification selon le Prot. no 14 du 13 mai 2004, appliquée
-provisoirement dès le 1er juin 2009 (RS 0.101.094). Une liste des Parties contractantes
-ayant accepté l’application provisoire des dispositions pertinentes du présent Protocole
-figure sur le site internet du Conseil de l’Europe: http://conventions.coe.int
+14
 
-9
+15
+16
+
+17
+
+10
+
+Nouvelle teneur selon l’art. 9 ch. 1 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3065 3067, 2010 1241;
+FF 2005 1989).
+Phrase introduite par l’art. 9 ch. 2 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Abrogé par l’art. 9 ch. 3 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc.
+2005, et avec effet au 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+Introduite par par l’art. 10 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Anciennement let. b.
 
 0.101
-Art. 32
 
-Droits de l'homme et libertés fondamentales
+Convention
+
+Art. 32
 
 Compétence de la Cour
 
 1. La compétence de la Cour s’étend à toutes les questions concernant
 l’interprétation et l’application de la Convention et de ses protocoles qui lui seront
-soumises dans les conditions prévues par les art. 33, 34 et 47.
+soumises dans les conditions prévues par les art. 33, 34, 46 et 47. 18
 2. En cas de contestation sur le point de savoir si la Cour est compétente, la Cour
 décide.
 Art. 33
@@ -577,8 +663,31 @@ la Cour ou déjà soumise à une autre instance internationale d’enquête ou d
 règlement, et si elle ne contient pas de faits nouveaux.
 
 3. La Cour déclare irrecevable toute requête individuelle introduite en application de
-l’article 34, lorsqu’elle estime la requête incompatible avec les dispositions de la
-Convention ou de ses protocoles, manifestement mal fondée ou abusive.
+l’art. 34 lorsqu’elle estime:
+a)
+
+18
+
+que la requête est incompatible avec les dispositions de la Convention ou de
+ses Protocoles, manifestement mal fondée ou abusive; ou
+
+Mise à jour selon l’art. 11 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+
+11
+
+0.101
+
+Droits de l'homme et libertés fondamentales
+
+b)
+
+que le requérant n’a subi aucun préjudice important, sauf si le respect des
+droits de l’homme garantis par la Convention et ses Protocoles exige un
+examen de la requête au fond et à condition de ne rejeter pour ce motif
+aucune affaire qui n’a pas été dûment examinée par un tribunal interne. 19
+
 4. La Cour rejette toute requête qu’elle considère comme irrecevable par application
 du présent article. Elle peut procéder ainsi à tout stade de la procédure.
 Art. 36
@@ -587,17 +696,13 @@ Tierce intervention
 
 1. Dans toute affaire devant une Chambre ou la Grande Chambre, une Haute Partie
 contractante dont un ressortissant est requérant a le droit de présenter des observations écrites et de prendre part aux audiences.
-
-10
-
-0.101
-
-Convention
-
 2. Dans l’intérêt d’une bonne administration de la justice, le président de la Cour
 peut inviter toute Haute Partie contractante qui n’est pas partie à l’instance ou toute
 personne intéressée autre que le requérant à présenter des observations écrites ou à
 prendre part aux audiences.
+3. Dans toute affaire devant une Chambre ou la Grande Chambre, le Commissaire
+aux Droits de l’Homme du Conseil de l’Europe peut présenter des observations
+écrites et prendre part aux audiences. 20
 Art. 37
 
 Radiation
@@ -621,27 +726,41 @@ Toutefois, la Cour poursuit l’examen de la requête si le respect des droits d
 l’homme garantis par la Convention et ses protocoles l’exige.
 2. La Cour peut décider la réinscription au rôle d’une requête lorsqu’elle estime que
 les circonstances le justifient.
-Art. 38
 
-Examen contradictoire de l’affaire et procédure de règlement amiable
+19
 
-1. Si la Cour déclare une requête recevable, elle
-a)
+20
 
-poursuit l’examen contradictoire de l’affaire avec les représentants des parties et, s’il y a lieu, procède à une enquête pour la conduite efficace de
-laquelle les Etats intéressés fourniront toutes facilités nécessaires;
+12
 
-b)
+Nouvelle teneur selon l’art. 12 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Introduit par l’art. 13 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
 
-se met à la disposition des intéressés en vue de parvenir à un règlement amiable de l’affaire s’inspirant du respect des droits de l’homme tels que les reconnaissent la Convention et ses protocoles.
+0.101
 
-2. La procédure décrite au paragraphe 1.b est confidentielle.
-Art. 39
+Convention
 
-Conclusion d’un règlement amiable
+Art. 3821
 
-En cas de règlement amiable, la Cour raye l’affaire du rôle par une décision qui se
+Examen contradictoire de l’affaire
+
+La Cour examine l’affaire de façon contradictoire avec les représentants des parties
+et, s’il y a lieu, procède à une enquête pour la conduite efficace de laquelle les Hautes Parties contractantes intéressées fourniront toutes facilités nécessaires.»
+Art. 3922
+
+Règlements amiables
+
+1. A tout moment de la procédure, la Cour peut se mettre à la disposition des intéressés en vue de parvenir à un règlement amiable de l’affaire s’inspirant du respect
+des droits de l’homme tels que les reconnaissent la Convention et ses Protocoles.
+2. La procédure décrite au par. 1 est confidentielle.
+3. En cas de règlement amiable, la Cour raye l’affaire du rôle par une décision qui se
 limite à un bref exposé des faits et de la solution adoptée.
+4. Cette décision est transmise au Comité des Ministres qui surveille l’exécution des
+termes du règlement amiable tels qu’ils figurent dans la décision.»
 Art. 40
 
 Audience publique et accès aux documents
@@ -649,13 +768,7 @@ Audience publique et accès aux documents
 1. L’audience est publique à moins que la Cour n’en décide autrement en raison de
 circonstances exceptionnelles.
 2. Les documents déposés au greffe sont accessibles au public à moins que le président de la Cour n’en décide autrement.
-
-11
-
-0.101
 Art. 41
-
-Droits de l'homme et libertés fondamentales
 
 Satisfaction équitable
 
@@ -676,6 +789,23 @@ Renvoi devant la Grande Chambre
 1. Dans un délai de trois mois à compter de la date de l’arrêt d’une Chambre, toute
 partie à l’affaire peut, dans des cas exceptionnels, demander le renvoi de l’affaire
 devant la Grande Chambre.
+21
+
+22
+
+Nouvelle teneur selon l’art. 14 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Nouvelle teneur selon l’art. 15 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+
+13
+
+0.101
+
+Droits de l'homme et libertés fondamentales
+
 2. Un collège de cinq juges de la Grande Chambre accepte la demande si l’affaire
 soulève une question grave relative à l’interprétation ou à l’application de la Convention ou de ses protocoles, ou encore une question grave de caractère général.
 3. Si le collège accepte la demande, la Grande Chambre se prononce sur l’affaire par
@@ -708,14 +838,7 @@ Motivation des arrêts et décisions
 1. Les arrêts, ainsi que les décisions déclarant des requêtes recevables ou irrecevables, sont motivés.
 2. Si l’arrêt n’exprime pas en tout ou en partie l’opinion unanime des juges, tout
 juge a le droit d’y joindre l’exposé de son opinion séparée.
-
-12
-
-0.101
-
-Convention
-
-Art. 46
+Art. 4623
 
 Force obligatoire et exécution des arrêts
 
@@ -723,6 +846,33 @@ Force obligatoire et exécution des arrêts
 de la Cour dans les litiges auxquels elles sont parties.
 2. L’arrêt définitif de la Cour est transmis au Comité des Ministres qui en surveille
 l’exécution.
+3. Lorsque le Comité des Ministres estime que la surveillance de l’exécution d’un
+arrêt définitif est entravée par une difficulté d’interprétation de cet arrêt, il peut saisir
+la Cour afin qu’elle se prononce sur cette question d’interprétation. La décision de
+saisir la Cour est prise par un vote à la majorité des deux tiers des représentants ayant
+le droit de siéger au Comité.
+
+23
+
+14
+
+Nouvelle teneur selon l’art. 16 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+
+0.101
+
+Convention
+
+4. Lorsque le Comité des Ministres estime qu’une Haute Partie contractante refuse
+de se conformer à un arrêt définitif dans un litige auquel elle est partie, il peut, après
+avoir mis en demeure cette Partie et par décision prise par un vote à la majorité des
+deux tiers des représentants ayant le droit de siéger au Comité, saisir la Cour de la
+question du respect par cette Partie de son obligation au regard du par. 1.
+5. Si la Cour constate une violation du par. 1, elle renvoie l’affaire au Comité des
+Ministres afin qu’il examine les mesures à prendre. Si la Cour constate qu’il n’y a
+pas eu violation du par. 1, elle renvoie l’affaire au Comité des Ministres, qui décide
+de clore son examen.»
 Art. 47
 
 Avis consultatifs
@@ -757,20 +907,20 @@ Art. 51
 
 Privilèges et immunités des juges
 
-Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe7 et dans les accords conclus au
-titre de cet article.
+Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe24 et dans les accords conclus
+au titre de cet article.
 
-7
+24
 
 RS 0.192.030
 
-13
+15
 
 0.101
 
 Droits de l'homme et libertés fondamentales
 
-Titre III
+Titre III25
 
 Dispositions diverses
 
@@ -791,7 +941,7 @@ Art. 54
 Pouvoirs du Comité des Ministres
 
 Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés
-au Comité des Ministres par le Statut du Conseil de l’Europe8.
+au Comité des Ministres par le Statut du Conseil de l’Europe26.
 Art. 55
 
 Renonciation à d’autres modes de règlement des différends
@@ -812,20 +962,26 @@ les territoires ou à l’un quelconque des territoires dont il assure les relat
 2. La Convention s’appliquera au territoire ou aux territoires désignés dans la notification à partir du trentième jour qui suivra la date à laquelle le Secrétaire Général du
 Conseil de l’Europe aura reçu cette notification.
 3. Dans lesdits territoires les dispositions de la présente Convention seront appliquées en tenant compte des nécessités locales.
-4. Tout Etat qui a fait une déclaration conformément au premier paragraphe de cet
-article, peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des
-territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour
-connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention.
-8
 
-14
+25
 
+26
+
+16
+
+Anciennement tit. V. Mise à jour selon l’art. 2 du prot. no 11 du 11 mai 1994, approuvé
+par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992;
+FF 1995 I 987).
 RS 0.192.030
 
 0.101
 
 Convention
 
+4. Tout Etat qui a fait une déclaration conformément au premier paragraphe de cet
+article, peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des
+territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour
+connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention.
 Art. 57
 
 Réserves
@@ -856,30 +1012,50 @@ Signature et ratification
 
 1. La présente Convention est ouverte à la signature des membres du Conseil de
 l’Europe. Elle sera ratifiée. Les ratifications seront déposées près le Secrétaire Général du Conseil de l’Europe.
-2. La présente Convention entrera en vigueur après le dépôt de dix instruments de
+2. L’Union européenne peut adhérer à la présente Convention. 27
+3.28 La présente Convention entrera en vigueur après le dépôt de dix instruments de
 ratification.
-3. Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
-4. Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du
-Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
+27
 
-15
+28
+
+Introduit par l’art. 17 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd.
+le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241;
+FF 2005 1989).
+Anciennement par. 2.
+
+17
 
 0.101
 
 Droits de l'homme et libertés fondamentales
 
+4.29 Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en
+vigueur dès le dépôt de l’instrument de ratification.
+5.30 Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du
+Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
 Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
 l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies
 certifiées conformes à tous les signataires.
 (Suivent les signatures)
 
-Champ d’application le 14 juin 20069
+29
+30
+
+18
+
+Anciennement par. 3.
+Anciennement par. 4.
+
+0.101
+
+Convention
+
+Champ d’application le 14 juin 200631
 Etats parties
 
 Ratification
-
-Entrée en vigueur
 
 Albanie
 Allemagne
@@ -914,62 +1090,96 @@ Monaco*
 Norvège
 Pays-Bas
 Antilles néerlandaises a
+Pologne
+Portugal*
+Roumanie
+Royaume-Uni*
+Akrotiri et Dhekelia* a b
+Anguillaa c d
 
 2 octobre
-1996
-5 décembre 1952
+5 décembre
 22 janvier
-1996
 26 avril
-2002
-3 septembre 1958
+3 septembre
 15 avril
-2002
 14 juin
-1955
 12 juillet
-2002
-7 septembre 1992
+7 septembre
 6 octobre
-1962
-5 novembre 1997
+5 novembre
 13 avril
-1953
 4 octobre
-1979
 16 avril
-1996
 10 mai
-1990
 3 mai
-1974
 20 mai
-1999
-28 novembre 1974
-5 novembre 1992
+28 novembre
+5 novembre
 25 février
-1953
 29 juin
-1953
 26 octobre
-1955
 27 juin
-1997
-8 septembre 1982
+8 septembre
 20 juin
-1995
-3 septembre 1953
+3 septembre
 10 avril
-1997
 23 janvier
-1967
-12 septembre 1997
-30 novembre 2005
+12 septembre
+30 novembre
 15 janvier
-1952
 31 août
+1er décembre
+19 janvier
+9 novembre
+20 juin
+8 mars
+1er avril
+23 octobre
+
+31
+
+Entrée en vigueur
+
+1996
+1952
+1996
+2002
+1958
+2002
+1955
+2002
+1992
+1962
+1997
+1953
+1979
+1996
+1990
+1974
+1999
+1974
+1992
+1953
+1953
+1955
+1997
+1982
+1995
+1953
+1997
+1967
+1997
+2005
+1952
 1954
-1er décembre 1955
+1955
+1993
+1978
+1994
+1951
+2004
+1953
 
 2 octobre
 3 septembre
@@ -1004,10 +1214,12 @@ Antilles néerlandaises a
 3 septembre
 31 août
 31 décembre
-
-9
-
-16
+19 janvier
+9 novembre
+20 juin
+3 septembre
+1er mai
+23 novembre
 
 1996
 1953
@@ -1042,49 +1254,45 @@ Antilles néerlandaises a
 1953
 1954
 1955
+1993
+1978
+1994
+1953
+2004
+1953
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
-0.101
+19
 
-Convention
+0.101
 
 Etats parties
 
+Droits de l'homme et libertés fondamentales
+
 Ratification
 
-Pologne
-19 janvier
-Portugal*
-9 novembre
-Roumanie
-20 juin
-Royaume-Uni*
-8 mars
-Akrotiri et Dhekelia* a b
-1er avril
-Anguillaa c d
-23 octobre
-23 octobre
 Bermudesa c d
+23 octobre
 Géorgie du Sud et Iles Sandwich
 du Suda c e
 23 octobre
-23 octobre
 Gibraltara c e
+23 octobre
 Guerneseya c e
 23 octobre
 Ile de Mana b
 23 octobre
-23 octobre
 Iles Caymana e
+23 octobre
 Iles Falklanda c
 23 octobre
 Iles Turques et Caïquesa d
 23 octobre
-23 octobre
 Iles Vierges britanniquesa
+23 octobre
 Jerseya b
 23 octobre
 Montserrata c d
@@ -1123,30 +1331,14 @@ d
 e
 f
 
+20
+
 Entrée en vigueur
 
-1993
-1978
-1994
-1951
-2004
-1953
 1953
 
-19 janvier
-9 novembre
-20 juin
-3 septembre
-1er mai
-23 novembre
 23 novembre
 
-1993
-1978
-1994
-1953
-2004
-1953
 1953
 
 1953
@@ -1232,11 +1424,3 @@ Déclaration permanente d’acceptation de la compétence de la Cour selon art. 
 à partir du 14 janv. 2006.
 Déclaration permanente d’acceptation de la compétence de la Cour selon art. 34 et 56
 à partir du 23 fév. 2006.
-
-17
-
-0.101
-
-18
-
-Droits de l'homme et libertés fondamentales

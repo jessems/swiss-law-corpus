@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2009-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20090601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20090601-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,11 +21,11 @@ Abgeschlossen in Rom am 4. November 1950
 Von der Bundesversammlung genehmigt am 3. Oktober 19742
 Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 In Kraft getreten für die Schweiz am 28. November 1974
-Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 1. Juni 2009)
+(Stand am 1. Juni 2010)
 
-Die Unterzeichnerregierungen, Mitglieder des Europarats in Anbetracht der Allgemeinen Erklärung der Menschenrechte, die am 10. Dezember
+Die Unterzeichnerregierungen, Mitglieder des Europarats –
+in Anbetracht der Allgemeinen Erklärung der Menschenrechte, die am 10. Dezember
 1948 von der Generalversammlung der Vereinten Nationen verkündet worden ist;
 in der Erwägung, dass diese Erklärung bezweckt, die universelle und wirksame
 Anerkennung und Einhaltung der in ihr aufgeführten Rechte zu gewährleisten;
@@ -45,12 +45,10 @@ AS 1974 2151; BBl 1974 I 1035
 Bereinigte Übersetzung der EMRK unter Berücksichtigung des Prot. Nr. 11
 (zwischen Deutschland, Liechtenstein, Österreich und der Schweiz abgestimmte Fassung).
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
-Ausgabe dieser Sammlung. Der englische Originaltext kann bei der Eidgenössischen
-Drucksachen- und Materialzentrale, 3000 Bern, bezogen werden (AS 1975 614).
+Ausgabe dieser Sammlung. Der englische Originaltext kann beim Bundesamt für Bauten
+und Logistik, BBL, 3000 Bern, bezogen werden (AS 1975 614).
 2
 Art. 1 Abs. 1 Bst. a des BB vom 3. Okt. 1974 (AS 1974 2148).
-3
-Siehe SR 0.101.09 Art. 1, 2 Ziff. 1-3
 
 1
 
@@ -90,7 +88,8 @@ Art. 3
 
 Verbot der Folter
 
-Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden.
+Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder
+Behandlung unterworfen werden.
 Art. 4
 
 Verbot der Sklaverei und der Zwangsarbeit
@@ -133,7 +132,8 @@ den folgenden Fällen und nur auf die gesetzlich vorgeschriebene Weise entzogen
 werden:
 a)
 
-rechtmässiger Freiheitsentzug nach Verurteilung durch ein zuständiges Gericht;
+rechtmässiger Freiheitsentzug nach Verurteilung durch ein zuständiges
+Gericht;
 
 b)
 
@@ -160,7 +160,7 @@ f)
 
 rechtmässige Festnahme oder rechtmässiger Freiheitsentzug zur Verhinderung der unerlaubten Einreise sowie bei Personen, gegen die ein Ausweisungs- oder Auslieferungsverfahren im Gange ist.
 
-(2) Jeder festgenommenen Person muss in möglichst kurzer Frist4 in einer ihr verständlichen Sprache mitgeteilt werden, welches die Gründe für ihre Festnahme sind
+(2) Jeder festgenommenen Person muss in möglichst kurzer Frist3 in einer ihr verständlichen Sprache mitgeteilt werden, welches die Gründe für ihre Festnahme sind
 und welche Beschuldigungen gegen sie erhoben werden.
 (3) Jede Person, die nach Absatz 1 Buchstabe c von Festnahme oder Freiheitsentzug
 betroffen ist, muss unverzüglich einem Richter oder einer anderen gesetzlich zur
@@ -173,7 +173,7 @@ Freiheitsentzugs entscheidet und ihre Entlassung anordnet, wenn der Freiheitsent
 nicht rechtmässig ist.
 (5) Jede Person, die unter Verletzung dieses Artikels von Festnahme oder Freiheitsentzug betroffen ist, hat Anspruch auf Schadensersatz.
 
-4
+3
 
 Redaktionelle Änd. auf Grund der Übersetzungskonferenz der deutschsprachigen Länder
 (Deutschland, Liechtenstein, Österreich und Schweiz).
@@ -361,8 +361,10 @@ Begrenzung der Rechtseinschränkungen
 Die nach dieser Konvention zulässigen Einschränkungen der genannten Rechte und
 Freiheiten dürfen nur zu den vorgesehenen Zwecken erfolgen.
 
-Abschnitt II: Europäischer Gerichtshof für Menschenrechte
+Abschnitt II:4
 Art. 19
+
+Europäischer Gerichtshof für Menschenrechte
 
 Errichtung des Gerichtshofs
 
@@ -385,140 +387,212 @@ Rechtsgelehrte von anerkanntem Ruf sein.
 (3) Während ihrer Amtszeit dürfen die Richter keine Tätigkeit ausüben, die mit ihrer
 Unabhängigkeit, ihrer Unparteilichkeit oder mit den Erfordernissen der Vollzeitbeschäftigung in diesem Amt unvereinbar ist; alle Fragen, die sich aus der Anwendung dieses Absatzes ergeben, werden vom Gerichtshof entschieden.
 
+4
+
+Fassung gemäss Art. 1 des Prot. Nr. 11 vom 11. Mai 1994 von der BVers genehmigt
+am 12. Juni 1995 und in Kraft gesetzt seit dem 1. Nov. 1998 (AS 1998 2993 2992;
+BBl 1995 I 999).
+
 7
 
 0.101
-Art. 22
 
 Menschenrechte und Grundfreiheiten
 
+Art. 22
+
 Wahl der Richter
 
-(1) Die Richter werden von der Parlamentarischen Versammlung für jede Hohe Vertragspartei mit der Mehrheit der abgegebenen Stimmen aus einer Liste von drei Kandidaten gewählt, die von der Hohen Vertragspartei vorgeschlagen werden.
-(2) Dasselbe Verfahren wird angewendet, um den Gerichtshof im Fall des Beitritts
-neuer Hoher Vertragsparteien zu ergänzen und um freigewordene Sitze zu besetzen.
-Art. 23
+(1) Die Richter werden von der Parlamentarischen Versammlung für jede Hohe
+Vertragspartei mit der Mehrheit der abgegebenen Stimmen aus einer Liste von drei
+Kandidaten gewählt, die von der Hohen Vertragspartei vorgeschlagen werden.
+(2) …5
+Art. 236
 
-Amtszeit
+Amtszeit und Entlassung
 
-(1) Die Richter werden für sechs Jahre gewählt. Ihre Wiederwahl ist zulässig. Jedoch endet die Amtszeit der Hälfte der bei der ersten Wahl gewählten Richter nach
-drei Jahren.
-(2) Die Richter, deren Amtszeit nach drei Jahren endet, werden unmittelbar nach
-ihrer Wahl vom Generalsekretär des Europarats durch das Los bestimmt.
-(3) Um soweit wie möglich sicherzustellen, dass die Hälfte der Richter alle drei
-Jahre neu gewählt wird, kann die Parlamentarische Versammlung vor jeder späteren
-Wahl beschliessen, dass die Amtszeit eines oder mehrerer der zu wählenden Richter
-nicht sechs Jahre betragen soll, wobei diese Amtszeit weder länger als neun noch
-kürzer als drei Jahre sein darf.
-(4) Sind mehrere Ämter zu besetzen und wendet die Parlamentarische Versammlung
-Absatz 3 an, so wird die Zuteilung der Amtszeiten vom Generalsekretär des Europarats unmittelbar nach der Wahl durch das Los bestimmt.
-(5) Ein Richter, der anstelle eines Richters gewählt wird, dessen Amtszeit noch nicht
-abgelaufen ist, übt sein Amt für die restliche Amtszeit seines Vorgängers aus.
-(6) Die Amtszeit der Richter endet mit Vollendung des 70. Lebensjahrs.
-(7) Die Richter bleiben bis zum Amtsantritt ihrer Nachfolger im Amt. Sie bleiben
+(1) Die Richter werden für neun Jahre gewählt. Ihre Wiederwahl ist nicht zulässig.
+(2) Die Amtszeit der Richter endet mit Vollendung des 70. Lebensjahrs.
+(3) Die Richter bleiben bis zum Amtsantritt ihrer Nachfolger im Amt. Sie bleiben
 jedoch in den Rechtssachen tätig, mit denen sie bereits befasst sind.
-Art. 24
+(4) Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr
+erfüllt.
+Art. 247
 
-Entlassung
+Kanzlei und Berichterstatter
 
-Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr erfüllt.
-Art. 255
+(1) Der Gerichtshof hat eine Kanzlei, deren Aufgaben und Organisation in der
+Verfahrensordnung des Gerichtshofs festgelegt werden.
+(2) Wenn der Gerichtshof in Einzelrichterbesetzung tagt, wird er von Berichterstattern unterstützt, die ihre Aufgaben unter der Aufsicht des Präsidenten des Gerichtshofs ausüben. Sie gehören der Kanzlei des Gerichtshofs an.
+Art. 258
 
-Kanzlei und wissenschaftliche Mitarbeiter
-
-Der Gerichtshof hat eine Kanzlei, deren Aufgaben und Organisation in der Verfahrensordnung des Gerichtshofs festgelegt werden. Der Gerichtshof wird durch wissenschaftliche Mitarbeiter unterstützt.
-
-5
-
-8
-
-Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
-1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
-finden.
-
-0.101
-
-Konvention
-
-Art. 26
-
-Plenum des Gerichtshofs
+Plenum
 
 Das Plenum des Gerichtshofs
-a)
 
-wählt seinen Präsidenten und einen oder zwei Vizepräsidenten für drei Jahre;
-ihre Wiederwahl ist zulässig,
-
-b)
-
-bildet Kammern für einen bestimmten Zeitraum,
-
-c)
-
-wählt die Präsidenten der Kammern des Gerichtshofs; ihre Wiederwahl ist
-zulässig,
-
-d)
-
-beschliesst die Verfahrensordnung des Gerichtshofs und
-
-e)
-
-wählt den Kanzler und einen oder mehrere stellvertretende Kanzler.
-
-Art. 276
-
-Ausschüsse, Kammern und Grosse Kammer
-
-(1) Zur Prüfung der Rechtssachen, die bei ihm anhängig gemacht werden, tagt der
-Gerichtshof in Ausschüssen mit drei Richtern, in Kammern mit sieben Richtern und
-in einer Grossen Kammer mit siebzehn Richtern. Die Kammern des Gerichtshofs
-bilden die Ausschüsse für einen bestimmten Zeitraum.
-(2) Der Kammer und der Grossen Kammer gehört von Amts wegen der für den als
-Partei beteiligten Staat gewählte Richter oder, wenn ein solcher nicht vorhanden ist
-oder er an den Sitzungen nicht teilnehmen kann, eine von diesem Staat benannte
-Person an, die in der Eigenschaft eines Richters an den Sitzungen teilnimmt.
-(3) Der Grossen Kammer gehören ferner der Präsident des Gerichtshofs, die Vizepräsidenten, die Präsidenten der Kammern und andere nach der Verfahrensordnung
-des Gerichtshofs ausgewählte Richter an. Wird eine Rechtssache nach Artikel 43 an
-die Grosse Kammer verwiesen, so dürfen Richter der Kammer, die das Urteil gefällt
-hat, der Grossen Kammer nicht angehören; das gilt nicht für den Präsidenten der
-Kammer und den Richter, welcher in der Kammer für den als Partei beteiligten Staat
-mitgewirkt hat.
-Art. 287
-
-Unzulässigkeitserklärungen der Ausschüsse
-
-Ein Ausschuss kann durch einstimmigen Beschluss eine nach Artikel 34 erhobene
-Individualbeschwerde für unzulässig erklären oder im Register streichen, wenn eine
-solche Entscheidung ohne weitere Prüfung getroffen werden kann. Die Entscheidung
-ist endgültig.
+5
 
 6
 
 7
 
-Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
-1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
-finden.
-Siehe die provisorische Änderung gemäss Prot. Nr. 14 vom 13. Mai 2004, in Kraft seit
-1. Juni 2009 (SR 0.101.094). Eine Liste der Vetragsstaaten, welche die provisorische Anwendung dieser Bestimmung angenommen haben, ist auf http://conventions.coe.int zu
-finden.
+8
+
+8
+
+a)
+
+wählt seinen Präsidenten und einen oder zwei Vizepräsidenten für drei Jahre;
+ihre Wiederwahl ist zulässig;
+
+b)
+
+bildet Kammern für einen bestimmten Zeitraum;
+
+c)
+
+wählt die Präsidenten der Kammern des Gerichtshofs; ihre Wiederwahl ist
+zulässig;
+
+d)
+
+beschliesst die Verfahrensordnung des Gerichtshofs;
+
+Aufgehoben durch Art. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Fassung gemäss Art. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Ursprünglich: Art. 25. Fassung gemäss Art. 4 des Prot. Nr. 14 vom 13. Mai 2004, von der
+BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065,
+2010 1241; BBl 2005 2119).
+Ursprünglich: Art. 26. Bereinigt gemäss Art. 5 des Prot. Nr. 14 vom 13. Mai 2004, von
+der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067
+3065, 2010 1241; BBl 2005 2119).
+
+0.101
+
+Konvention
+
+e)
+
+wählt den Kanzler und einen oder mehrere stellvertretende Kanzler;
+
+f)
+
+stellt Anträge nach Artikel 26 Absatz 2.
+
+Art. 269
+
+Einzelrichterbesetzung, Ausschüsse, Kammern und Grosse Kammer
+
+(1) Zur Prüfung der Rechtssachen, die bei ihm anhängig gemacht werden, tagt der
+Gerichtshof in Einzelrichterbesetzung, in Ausschüssen mit drei Richtern, in Kammern mit sieben Richtern und in einer Grossen Kammer mit 17 Richtern. Die Kammern des Gerichtshofs bilden die Ausschüsse für einen bestimmten Zeitraum.
+(2) Auf Antrag des Plenums des Gerichtshofs kann die Anzahl Richter je Kammer
+für einen bestimmten Zeitraum durch einstimmigen Beschluss des Ministerkomitees
+auf fünf herabgesetzt werden.
+(3) Ein Richter, der als Einzelrichter tagt, prüft keine Beschwerde gegen die Hohe
+Vertragspartei, für die er gewählt worden ist.
+(4) Der Kammer und der Grossen Kammer gehört von Amts wegen der für eine als
+Partei beteiligte Hohe Vertragspartei gewählte Richter an. Wenn ein solcher nicht
+vorhanden ist oder er an den Sitzungen nicht teilnehmen kann, nimmt eine Person in
+der Eigenschaft eines Richters an den Sitzungen teil, die der Präsident des Gerichtshofs aus einer Liste auswählt, welche ihm die betreffende Vertragspartei vorab
+unterbreitet hat.
+(5) Der Grossen Kammer gehören ferner der Präsident des Gerichtshofs, die Vizepräsidenten, die Präsidenten der Kammern und andere nach der Verfahrensordnung
+des Gerichtshofs ausgewählte Richter an. Wird eine Rechtssache nach Artikel 43 an
+die Grosse Kammer verwiesen, so dürfen Richter der Kammer, die das Urteil gefällt
+hat, der Grossen Kammer nicht angehören; das gilt nicht für den Präsidenten der
+Kammer und den Richter, welcher in der Kammer für die als Partei beteiligte Hohe
+Vertragspartei mitgewirkt hat.
+Art. 2710
+
+Befugnisse des Einzelrichters
+
+(1) Ein Einzelrichter kann eine nach Artikel 34 erhobene Beschwerde für unzulässig
+erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere
+Prüfung getroffen werden kann.
+(2) Die Entscheidung ist endgültig.
+(3) Erklärt der Einzelrichter eine Beschwerde nicht für unzulässig und streicht er sie
+auch nicht im Register des Gerichtshofs, so übermittelt er sie zur weiteren Prüfung
+an einen Ausschuss oder eine Kammer.
+
+9
+
+10
+
+Ursprünglich: Art. 27. Fassung gemäss Art. 6 des Prot. Nr. 14 vom 13. Mai 2004, von der
+BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065,
+2010 1241; BBl 2005 2119).
+Eingefügt durch Art. 7 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
 
 9
 
 0.101
-Art. 29
 
 Menschenrechte und Grundfreiheiten
+
+Art. 2811
+
+Befugnisse der Ausschüsse
+
+(1) Ein Ausschuss, der mit einer nach Artikel 34 erhobenen Beschwerde befasst
+wird, kann diese durch einstimmigen Beschluss:
+a)
+
+für unzulässig erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere Prüfung getroffen werden kann; oder
+
+b)
+
+für zulässig erklären und zugleich ein Urteil über die Begründetheit fällen,
+sofern die der Rechtssache zugrunde liegende Frage der Auslegung oder
+Anwendung dieser Konvention oder der Protokolle dazu Gegenstand einer
+gefestigten Rechtsprechung des Gerichtshofs ist.
+
+(2) Die Entscheidungen und Urteile nach Absatz 1 sind endgültig.
+(3) Ist der für die als Partei beteiligte Hohe Vertragspartei gewählte Richter nicht
+Mitglied des Ausschusses, so kann er von Letzterem jederzeit während des Verfahrens eingeladen werden, den Sitz eines Mitglieds im Ausschuss einzunehmen; der
+Ausschuss hat dabei alle erheblichen Umstände einschliesslich der Frage, ob diese
+Vertragspartei der Anwendung des Verfahrens nach Absatz 1 Buchstabe b entgegengetreten ist, zu berücksichtigen.
+Art. 29
 
 Entscheidungen der Kammern über die Zulässigkeit und
 Begründetheit
 
-(1) Ergeht keine Entscheidung nach Artikel 28, so entscheidet eine Kammer über
-die Zulässigkeit und Begründetheit der nach Artikel 34 erhobenen Individualbeschwerden.
-(2) Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden.
-(3) Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern nicht der Gerichtshof in Ausnahmefällen anders entscheidet.
+(1) Ergeht weder eine Entscheidung nach Artikel 27 oder 28 noch ein Urteil nach
+Artikel 28, so entscheidet eine Kammer über die Zulässigkeit und Begründetheit der
+nach Artikel 34 erhobenen Beschwerden. Die Entscheidung über die Zulässigkeit
+kann gesondert ergehen.12
+(2) Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden. Die Entscheidung über die Zulässigkeit
+ergeht gesondert, sofern der Gerichtshof in Ausnahmefällen nicht anders entscheidet.13
+(3) …14
+
+11
+
+12
+
+13
+
+14
+
+10
+
+Fassung gemäss Art. 8 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Fassung gemäss Art. 9 Ziff. 1 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Satz eingefügt durch Art. 9 Ziff. 2 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Aufgehoben durch Art. 9 Ziff. 3 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und mit Wirkung seit 1. Juni 2010 (AS 2009 3067 3065,
+2010 1241; BBl 2005 2119).
+
+0.101
+
+Konvention
+
 Art. 30
 
 Abgabe der Rechtssache an die Grosse Kammer
@@ -531,25 +605,24 @@ Art. 31
 
 Befugnisse der Grossen Kammer
 
-Die Grosse Kammer
+Die Grosse Kammer:
 a)
 
 entscheidet über nach Artikel 33 oder Artikel 34 erhobene Beschwerden,
 wenn eine Kammer die Rechtssache nach Artikel 30 an sie abgegeben hat
-oder wenn die Sache nach Artikel 43 an sie verwiesen worden ist, und
+oder wenn die Sache nach Artikel 43 an sie verwiesen worden ist;
 
-b)
-
-behandelt Anträge nach Artikel 47 auf Erstattung von Gutachten.
-
+b)15 entscheidet über Fragen, mit denen der Gerichtshof durch das Ministerkomitee nach Artikel 46 Absatz 4 befasst wird; und
+c)16 behandelt Anträge nach Artikel 47 auf Erstattung von Gutachten.
 Art. 32
 
 Zuständigkeit des Gerichtshofs
 
 (1) Die Zuständigkeit des Gerichtshofs umfasst alle die Auslegung und Anwendung
 dieser Konvention und der Protokolle dazu betreffenden Angelegenheiten, mit denen
-er nach den Artikeln 33, 34 und 47 befasst wird.
-(2) Besteht Streit über die Zuständigkeit des Gerichtshofs, so entscheidet der Gerichtshof.
+er nach den Artikeln 33, 34, 46 und 47 befasst wird.17
+(2) Besteht Streit über die Zuständigkeit des Gerichtshofs, so entscheidet der
+Gerichtshof.
 Art. 33
 
 Staatenbeschwerden
@@ -564,15 +637,27 @@ Individualbeschwerden
 Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisation
 oder Personengruppe, die behauptet, durch eine der Hohen Vertragsparteien in einem
 der in dieser Konvention oder den Protokollen dazu anerkannten Rechte verletzt zu
-10
-
-0.101
-
-Konvention
-
 sein, mit einer Beschwerde befasst werden. Die Hohen Vertragsparteien verpflichten
 sich, die wirksame Ausübung dieses Rechts nicht zu behindern.
+15
+
+16
+17
+
+Eingefügt durch Art. 10 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Ursprünglich: Bst. b.
+Bereinigt gemäss Art. 11 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+
+11
+
+0.101
 Art. 35
+
+Menschenrechte und Grundfreiheiten
 
 Zulässigkeitsvoraussetzungen
 
@@ -587,11 +672,25 @@ anonym ist oder
 
 b)
 
-im Wesentlichen mit einer schon vorher vom Gerichtshof geprüften Beschwerde übereinstimmt oder schon einer anderen internationalen Untersuchungs- oder Vergleichsinstanz unterbreitet worden ist und keine neuen Tatsachen enthält.
+im Wesentlichen mit einer schon vorher vom Gerichtshof geprüften
+Beschwerde übereinstimmt oder schon einer anderen internationalen Untersuchungs- oder Vergleichsinstanz unterbreitet worden ist und keine neuen
+Tatsachen enthält.
 
 (3) Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für
-unzulässig, wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen
-dazu, für offensichtlich unbegründet oder für einen Missbrauch des Beschwerderechts hält.
+unzulässig:
+a)
+
+wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen
+dazu, für offensichtlich unbegründet oder für missbräuchlich hält; oder
+
+b)
+
+wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in
+dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine
+Prüfung der Begründetheit der Beschwerde, und vorausgesetzt, es wird aus
+diesem Grund nicht eine Rechtssache zurückgewiesen, die noch von keinem
+innerstaatlichen Gericht gebührend geprüft worden ist.18
+
 (4) Der Gerichtshof weist eine Beschwerde zurück, die er nach diesem Artikel für
 unzulässig hält. Er kann dies in jedem Stadium des Verfahrens tun.
 Art. 36
@@ -605,6 +704,25 @@ berechtigt, schriftliche Stellungnahmen abzugeben und an den mündlichen Verhand
 Vertragspartei, die in dem Verfahren nicht Partei ist, oder jeder betroffenen Person,
 die nicht Beschwerdeführer ist, Gelegenheit geben, schriftlich Stellung zu nehmen
 oder an den mündlichen Verhandlungen teilzunehmen.
+(3) In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen
+kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.19
+18
+
+19
+
+12
+
+Fassung gemäss Art. 12 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Eingefügt durch Art. 13 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+
+0.101
+
+Konvention
+
 Art. 37
 
 Streichung von Beschwerden
@@ -622,41 +740,50 @@ die Streitigkeit einer Lösung zugeführt worden ist oder
 c)
 
 eine weitere Prüfung der Beschwerde aus anderen vom Gerichtshof festgestellten Gründen nicht gerechtfertigt ist.
-11
-
-0.101
-
-Menschenrechte und Grundfreiheiten
 
 Der Gerichtshof setzt jedoch die Prüfung der Beschwerde fort, wenn die Achtung der
 Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt
 sind, dies erfordert.
 (2) Der Gerichtshof kann die Wiedereintragung einer Beschwerde in sein Register
 anordnen, wenn er dies den Umständen nach für gerechtfertigt hält.
-Art. 38
+Art. 3820
 
-Prüfung der Rechtssache und gütliche Einigung
+Prüfung der Rechtssache
 
-(1) Erklärt der Gerichtshof die Beschwerde für zulässig, so
-a)
-
-setzt er mit den Vertretern der Parteien die Prüfung der Rechtssache fort und
-nimmt, falls erforderlich, Ermittlungen vor; die betreffenden Staaten haben
-alle zur wirksamen Durchführung der Ermittlungen erforderlichen Erleichterungen zu gewähren;
-
-b)
-
-hält er sich zur Verfügung der Parteien mit dem Ziel, eine gütliche Einigung
-auf der Grundlage der Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, zu erreichen.
-
-(2) Das Verfahren nach Absatz 1 Buchstabe b ist vertraulich.
-Art. 39
+Der Gerichtshof prüft die Rechtssache mit den Vertretern der Parteien und nimmt,
+falls erforderlich, Ermittlungen vor; die betreffenden Hohen Vertragsparteien haben
+alle zur wirksamen Durchführung der Ermittlungen erforderlichen Erleichterungen
+zu gewähren.
+Art. 3921
 
 Gütliche Einigung
 
-Im Fall einer gütlichen Einigung streicht der Gerichtshof durch eine Entscheidung,
-die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung beschränkt, die Rechtssache in seinem Register.
+(1) Der Gerichtshof kann sich jederzeit während des Verfahrens zur Verfügung der
+Parteien halten mit dem Ziel, eine gütliche Einigung auf der Grundlage der Achtung
+der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, zu erreichen.
+(2) Das Verfahren nach Absatz 1 ist vertraulich.
+(3) Im Fall einer gütlichen Einigung streicht der Gerichtshof durch eine Entscheidung, die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung
+beschränkt, die Rechtssache in seinem Register.
+(4) Diese Entscheidung ist dem Ministerkomitee zuzuleiten; dieses überwacht die
+Durchführung der gütlichen Einigung, wie sie in der Entscheidung festgehalten wird.
+
+20
+
+21
+
+Fassung gemäss Art. 14 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Fassung gemäss Art. 15 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+
+13
+
+0.101
 Art. 40
+
+Menschenrechte und Grundfreiheiten
 
 Öffentliche Verhandlung und Akteneinsicht
 
@@ -677,13 +804,6 @@ Art. 42
 Urteile der Kammern
 
 Urteile der Kammern werden nach Massgabe des Artikels 44 Absatz 2 endgültig.
-
-12
-
-0.101
-
-Konvention
-
 Art. 43
 
 Verweisung an die Grosse Kammer
@@ -719,6 +839,13 @@ wenn der Ausschuss der Grossen Kammer den Antrag auf Verweisung nach
 Artikel 43 abgelehnt hat.
 
 (3) Das endgültige Urteil wird veröffentlicht.
+
+14
+
+0.101
+
+Konvention
+
 Art. 45
 
 Begründung der Urteile und Entscheidungen
@@ -728,29 +855,52 @@ unzulässig erklärt werden, werden begründet.
 (2) Bringt ein Urteil ganz oder teilweise nicht die übereinstimmende Meinung der
 Richter zum Ausdruck, so ist jeder Richter berechtigt, seine abweichende Meinung
 darzulegen.
-Art. 46
+Art. 4622
 
 Verbindlichkeit und Vollzug der Urteile
 
 (1) Die Hohen Vertragsparteien verpflichten sich, in allen Rechtssachen, in denen
 sie Partei sind, das endgültige Urteil des Gerichtshofs zu befolgen.
-(2) Das endgültige Urteil des Gerichtshofs ist dem Ministerkomitee zuzuleiten; dieses überwacht seinen Vollzug.
+(2) Das endgültige Urteil des Gerichtshofs ist dem Ministerkomitee zuzuleiten;
+dieses überwacht seinen Vollzug.
+(3) Wird die Überwachung des Vollzugs eines endgültigen Urteils nach Auffassung
+des Ministerkomitees durch eine Frage betreffend die Auslegung dieses Urteils
+behindert, so kann das Ministerkomitee den Gerichtshof anrufen, damit er über diese
+Auslegungsfrage entscheidet. Der Beschluss des Ministerkomitees, den Gerichtshof
+anzurufen, bedarf der Zweidrittelmehrheit der Stimmen der zur Teilnahme an den
+Sitzungen des Komitees berechtigten Mitglieder.
+(4) Weigert sich eine Hohe Vertragspartei nach Auffassung des Ministerkomitees, in
+einer Rechtssache, in der sie Partei ist, ein endgültiges Urteil des Gerichtshofs zu
+befolgen, so kann das Ministerkomitee, nachdem es die betreffende Partei gemahnt
+hat, durch einen mit Zweidrittelmehrheit der Stimmen der zur Teilnahme an den
+Sitzungen des Komitees berechtigten Mitglieder gefassten Beschluss den Gerichtshof mit der Frage befassen, ob diese Partei ihrer Verpflichtung nach Absatz 1 nachgekommen ist.
+(5) Stellt der Gerichtshof eine Verletzung des Absatzes 1 fest, so weist er die
+Rechtssache zur Prüfung der zu treffenden Massnahmen an das Ministerkomitee
+zurück. Stellt der Gerichtshof fest, dass keine Verletzung des Absatzes 1 vorliegt, so
+weist er die Rechtssache an das Ministerkomitee zurück; dieses beschliesst die
+Einstellung seiner Prüfung.
 Art. 47
 
 Gutachten
 
 (1) Der Gerichtshof kann auf Antrag des Ministerkomitees Gutachten über Rechtsfragen erstatten, welche die Auslegung dieser Konvention und der Protokolle dazu
 betreffen.
+(2) Diese Gutachten dürfen keine Fragen zum Gegenstand haben, die sich auf den
+Inhalt oder das Ausmass der in Abschnitt I dieser Konvention und in den Protokollen
+dazu anerkannten Rechte und Freiheiten beziehen, noch andere Fragen, über die der
 
-13
+22
+
+Fassung gemäss Art. 16 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+
+15
 
 0.101
 
 Menschenrechte und Grundfreiheiten
 
-(2) Diese Gutachten dürfen keine Fragen zum Gegenstand haben, die sich auf den
-Inhalt oder das Ausmass der in Abschnitt I dieser Konvention und in den Protokollen
-dazu anerkannten Rechte und Freiheiten beziehen, noch andere Fragen, über die der
 Gerichtshof oder das Ministerkomitee auf Grund eines nach dieser Konvention eingeleiteten Verfahrens zu entscheiden haben könnte.
 (3) Der Beschluss des Ministerkomitees, ein Gutachten beim Gerichtshof zu beantragen, bedarf der Mehrheit der Stimmen der zur Teilnahme an den Sitzungen des
 Komitees berechtigten Mitglieder.
@@ -777,10 +927,10 @@ Art. 51
 
 Privilegien und Immunitäten der Richter
 
-Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats8 und den aufgrund jenes Artikels
+Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats23 und den aufgrund jenes Artikels
 geschlossenen Übereinkünften vorgesehen sind.
 
-Abschnitt III: Verschiedene Bestimmungen
+Abschnitt III:24 Verschiedene Bestimmungen
 Art. 52
 
 Anfragen des Generalsekretärs
@@ -793,11 +943,17 @@ Art. 53
 Wahrung anerkannter Menschenrechte
 
 Diese Konvention ist nicht so auszulegen, als beschränke oder beeinträchtige sie
-Menschenrechte und Grundfreiheiten, die in den Gesetzen einer Hohen Vertrags8
+Menschenrechte und Grundfreiheiten, die in den Gesetzen einer Hohen Vertrags-
 
-14
+23
+24
+
+16
 
 SR 0.192.030
+Ursprünglich: Abschn. V. Bereinigt gemäss Art. 2 des Prot. Nr. 14 vom 13. Mai 2004,
+von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067
+3065, 2010 1241; BBl 2005 2119).
 
 0.101
 
@@ -810,7 +966,7 @@ Art. 54
 Befugnisse des Ministerkomitees
 
 Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des
-Europarats9 übertragenen Befugnisse.
+Europarats25 übertragenen Befugnisse.
 Art. 55
 
 Ausschluss anderer Verfahren zur Streitbeilegung
@@ -841,11 +997,11 @@ Konvention anbringen, soweit ein zu dieser Zeit in seinem Hoheitsgebiet geltende
 Gesetz mit der betreffenden Bestimmung nicht übereinstimmt. Vorbehalte allgemeiner Art sind nach diesem Artikel nicht zulässig.
 (2) Jeder nach diesem Artikel angebrachte Vorbehalt muss mit einer kurzen Darstellung des betreffenden Gesetzes verbunden sein.
 
-9
+25
 
 SR 0.192.030
 
-15
+17
 
 0.101
 Art. 58
@@ -873,24 +1029,38 @@ Unterzeichnung und Ratifikation
 
 (1) Diese Konvention liegt für die Mitglieder des Europarats zur Unterzeichnung
 auf. Sie bedarf der Ratifikation. Die Ratifikationsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-(2) Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in
-Kraft.
-(3) Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der
-Hinterlegung seiner Ratifikationsurkunde in Kraft.
-(4) Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats
+(2) Die Europäische Union kann dieser Konvention beitreten.26
+(3) Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in
+Kraft.27
+(4) Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der
+Hinterlegung seiner Ratifikationsurkunde in Kraft.28
+(5) Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats
 das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie
-ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.
+ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.29
 Geschehen zu Rom am 4. November 1950 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnern beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-16
+26
+
+27
+28
+29
+
+18
+
+Eingefügt durch Art. 17 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt
+am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241;
+BBl 2005 2119).
+Ursprünglich: Abs. 2.
+Ursprünglich: Abs. 3.
+Ursprünglich: Abs. 4.
 
 0.101
 
 Konvention
 
-Geltungsbereich am 14. Juni 200610
+Geltungsbereich am 14. Juni 200630
 Vertragsstaaten
 
 Ratifikation
@@ -934,8 +1104,6 @@ Schweden
 Schweiz
 Serbien*
 Slowakei*
-Slowenien
-Spanien*
 
 2. Oktober
 22. Januar
@@ -976,10 +1144,8 @@ Spanien*
 28. November
 3. März
 18. März
-28. Juni
-4. Oktober
 
-10
+30
 
 Inkrafttreten
 
@@ -1022,8 +1188,6 @@ Inkrafttreten
 1974
 2004
 1992
-1994
-1979
 
 2. Oktober
 22. Januar
@@ -1064,8 +1228,6 @@ Inkrafttreten
 28. November
 3. März
 1. Januar
-28. Juni
-4. Oktober
 
 1996
 1996
@@ -1106,13 +1268,11 @@ Inkrafttreten
 1974
 2004
 1993
-1994
-1979
 
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
-17
+19
 
 0.101
 
@@ -1122,6 +1282,8 @@ Vertragsstaaten
 
 Ratifikation
 
+Slowenien
+Spanien*
 Tschechische Republik*
 Türkei
 Ukraine*
@@ -1145,6 +1307,8 @@ Sandwichinselna b e
 Turks- und Caicosinselna d
 Zypern
 
+28. Juni
+4. Oktober
 18. März
 18. Mai
 11. September
@@ -1162,6 +1326,8 @@ Zypern
 23. Oktober
 23. Oktober
 
+1994
+1979
 1992
 1954
 1997
@@ -1179,6 +1345,8 @@ Zypern
 1953
 1953
 
+28. Juni
+4. Oktober
 1. Januar
 18. Mai
 11. September
@@ -1196,6 +1364,8 @@ Zypern
 23. November
 23. November
 
+1994
+1979
 1993
 1954
 1997
@@ -1246,7 +1416,7 @@ d
 e
 f
 
-18
+20
 
 Inkrafttreten
 
