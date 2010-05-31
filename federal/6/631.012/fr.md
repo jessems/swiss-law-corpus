@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100501-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er mai 2010)
+du 4 avril 2007 (Etat le 1er juin 2010)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -777,7 +777,8 @@ du 25 mars 2009 (RO 2009 1507), du 29 avril 2009 (RO 2009 1837), du 27 mai 2009
 28 août 2009 (RO 2009 4551), du 30 sept. 2009 (RO 2009 5175), du 29 oct. 2009
 (RO 2009 5691), du 25 nov. 2009 (RO 2009 6509), du 23 déc. 2009 (RO 2010 67),
 du 29 janv. 2010 (RO 2010 531), du 23 fév. 2010 (RO 2010 881), du 30 mars 2010,
-(RO 2010 1497) et du 28 avril 2010, en vigueur depuis le 1er mai 2010 (RO 2010 2053).
+(RO 2010 1497), du 28 avril 2010 (RO 2010 2053), du 26 mai 2010 (RO 2010 2211) et
+du DFF du 26 mai 2010, en vigueur depuis le 1er juin 2010 (RO 2010 2307).
 RS 632.10 annexe
 
 11
@@ -790,17 +791,6 @@ No du tarif
 
 0208.
 
-0301.
-
-0404.
-
-0405.
-0407.
-0407.
-0407.
-
-12
-
 Régime général
 
 Désignation de la marchandise
@@ -810,17 +800,36 @@ Viandes et abats comestibles des
 27 99
 36 99
 
-10 00
+Viandes et abats comestibles de lapins
+10 00 ou de lièvres ou de gibier, congelés
 90 10
 
-91 00
+0301.
 
+Truitelles arc-en-ciel (Oncorhynchus
+91 00 mykiss) d’un poids unitaire n’excédant
+pas 100 g et d’une longueur
+n’excédant pas 20 cm
+0404.
+Lactosérum en poudre, déminéralisé
 10 00
+
+0405.
+0407.
+0407.
+0407.
+
+12
 
 10 19
 00 10
 00 10
 00 10
+
+Beurre de chèvre
+Oeufs à couver
+Oeufs d’oiseaux, en coquilles, frais
+Oeufs d’oiseaux, en coquilles, frais
 
 Emploi
 
@@ -832,12 +841,10 @@ animaux de rente: les
 animaux des espèces
 chevaline, bovine,
 porcine, ovine et
-
 caprine, ainsi que les
 lapins et les volailles
 domestiques)
-Viandes et abats comestibles de lapins pour la fabrication de
-ou de lièvres ou de gibier, congelés
+pour la fabrication de
 fourrages pour animaux
 autres que de rente
 (Sont considérés comme
@@ -849,36 +856,29 @@ caprine, ainsi que les
 lapins et les volailles
 domestiques)
 pour l’élevage piscicole
-Truitelles arc-en-ciel (Oncorhynchus
-mykiss) d’un poids unitaire n’excédant de poissons de consompas 100 g et d’une longueur
-mation
-n’excédant pas 20 cm
-Lactosérum en poudre, déminéralisé
+de poissons de consommation
 pour la fabrication de
 denrées alimentaires ou
 comme aliment de
 complément pour les
 jeunes animaux
-Beurre de chèvre
 pour la fabrication
 de produits
 pharmaceutiques
-Oeufs à couver
 pour la production de
 poussins
 d’engraissement
-Oeufs d’oiseaux, en coquilles, frais
 œufs de transformation
 destinés à l’industrie
 alimentaire
-Oeufs d’oiseaux, en coquilles, frais
 œufs de transformation
 destinés à l’industrie
 alimentaire, pour la
 production de jaunes
 d’œufs liquides entrant
-dans la fabrication de
-produits du numéro de
+dans la fabrication
+industrielle de produits
+du numéro du
 tarif 2103.9000
 
 Taux du droit
@@ -912,8 +912,9 @@ Emploi
 
 Jaunes d’œufs liquides
 
-pour la fabrication de
-produits du numéro de
+pour la fabrication
+industrielle de produits
+du numéro du
 tarif 2103.9000
 pour la fabrication de
 fourrages pour animaux
@@ -943,6 +944,7 @@ de spiritueux
 0805.
 
 19 10
+
 91 10
 99 19
 
@@ -989,13 +991,13 @@ Froment (blé) dur
 L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
 civil, au moins 64 % de produits de la
-mouture sont extraits du blé dur et
 
 Taux du droit
 Fr. par 100 kg
 brut
 
 1.—
+
 —.10
 
 ––.10
@@ -1037,6 +1039,7 @@ Désignation de la marchandise
 
 1001.
 
+mouture sont extraits du blé dur et
 utilisés conformément à l’engagement
 d’emploi.
 Froment (blé) dur
@@ -1073,7 +1076,7 @@ utilisés conformément à l’engagement
 d’emploi.
 1001.
 Froment (blé) tendre
-90 32
+90 38
 1001.
 Froment (blé) tendre
 90 38
@@ -1288,7 +1291,7 @@ exempt
 
 4.—
 
-7.50
+10.50
 
 7.—
 
@@ -1482,7 +1485,7 @@ Fr. par 100 kg
 brut
 
 10.—
-12.60
+13.20
 
 —.60
 
@@ -1524,7 +1527,7 @@ dégraissage partiel
 1.00
 
 10.—
-13.20
+15.60
 
 10.—
 10.—
@@ -1639,8 +1642,9 @@ pour usages techniques
 pour usages techniques
 pour usages techniques
 pour l’extraction d’huile
-et la fabrication de
-produits du numéro de
+et la fabrication
+industrielle de produits
+du numéro du
 tarif 2103.9000
 
 10.—
@@ -1672,43 +1676,18 @@ No du tarif
 
 Désignation de la marchandise
 
-Emploi
-
 1205.
 
 Graines de colza
 
-pour l’extraction d’huile
-et la fabrication de
-produits du no de tarif
-2103.9000
-
-––.10
-
-Graines de tournesol
-
-pour l’extraction d’huile
-et la fabrication de
-produits du numéro de
-tarif 2103.9000
-
-—.10
-
-pour la litière dans les
-écuries ou pour la
-fabrication de litière
-pour la filature ou la
-fabrication de papier,
-d’explosifs, de
-collodion de coton, de
-celluloïd, d’acétate de
-cellulose ou de viscose
-pour la fabrication de
-graisses alimentaires
-
-3.—
-
 1206.
+
+1213.
+1404.
+
+1501.
+1501.
+1501.
 
 10 53
 10 54
@@ -1718,25 +1697,40 @@ graisses alimentaires
 00 24
 00 53
 00 54
-
-1213.
-
-Pailles et balles de céréales, autres que
-00 99 pour usages techniques et autres que
-pailles non travaillées
-1404.
-Linters de coton, blanchis et dégraissés
+00 99
 20 90
-
-1501.
-1501.
-1501.
 
 00 18
 00 19
 00 19
 
+Emploi
+
+pour l’extraction d’huile
+et la fabrication
+industrielle de produits
+du numéro du tarif
+2103.9000
+pour l’extraction d’huile
+Graines de tournesol
+et la fabrication
+industrielle de produits
+du numéro du tarif
+2103.9000
+Pailles et balles de céréales, autres que pour la litière dans les
+pour usages techniques et autres que
+écuries ou pour la
+pailles non travaillées
+fabrication de litière
+Linters de coton, blanchis et dégraissés pour la filature ou la
+fabrication de papier,
+d’explosifs, de
+collodion de coton, de
+celluloïd, d’acétate de
+cellulose ou de viscose
 Saindoux, fondus ou pressés
+pour la fabrication de
+graisses alimentaires
 Saindoux
 
 Graisses de porc (y compris le sain00 18 doux) et graisses de volailles
@@ -1775,6 +1769,11 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+—.10
+
+—.10
+
+3.—
 3.—
 
 20.—
@@ -1965,22 +1964,16 @@ d’arachide
 
 Fractions de l’huile d’arachide, non
 90 18 chimiquement modifiées, ayant un
-point
-de fusion situé au-dessus de celui de
-l’huile d’arachide, raffinées
+point de fusion situé au-dessus de
+celui de l’huile d’arachide, raffinées
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-pour la fabrication de
-produits du numéro de
-tarif 2103.9000
+pour la fabrication
+industrielle de produits
+du numéro du tarif
+2103.9000
 pour usages techniques
-
-1.—
 
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
@@ -2007,9 +2000,15 @@ pour la fabrication
 de graisses et d’huiles
 alimentaire
 
-140.20
+Taux du droit
+Fr. par 100 kg
+brut
 
 1.—
+
+1.—
+
+140.20
 
 139.75
 
@@ -2032,10 +2031,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1508.
 Fractions de l’huile d’arachide, non
 90 19 chimiquement modifiées, ayant un
@@ -2046,10 +2045,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1509.
 Huile d’olive et ses fractions, même
 10 91 raffinées, mais non chimiquement
@@ -2143,10 +2142,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1511.
 Fractions de l’huile de palme, non
 90 19 chimiquement modifiées, ayant un
@@ -2157,10 +2156,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1511.
 Fractions de l’huile de palme
 90 18
@@ -2247,8 +2246,9 @@ Huiles de tournesol, de carthame ou de
 29 91
 29 99
 1512.
-Huiles de tournesol, de carthame ou de
-19 98 coton et leurs fractions, même raffi29 91 nées, mais non chimiquement modifiées
+Huiles de tournesol, de carthame ou
+19 98 de
+29 91 coton et leurs fractions, même raffinées, mais non chimiquement modifiées
 
 1512.
 
@@ -2638,22 +2638,25 @@ préparées
 
 Graisses et huiles animales ou végéta10 91 les et leurs fractions, autres que les
 20 93 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
-interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non
+interestérifiées, réestérifiées ou
+élaïdinisées, même raffinées, mais non
 autrement préparées
 
 1516.
 
 Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
-interestérifiées, réestérifiées ou élaïdinisées, même raffinées, mais non
+interestérifiées, réestérifiées ou
+élaïdinisées, même raffinées, mais non
 autrement préparées
 
 1516.
 
 Graisses et huiles animales ou végéta10 91 les et leurs fractions, autres que les
 20 93 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
-interestérifiées, réestérifiées ou élaïdinisées, mais non autrement préparées,
-raffinées
+interestérifiées, réestérifiées ou
+élaïdinisées, mais non autrement
+préparées, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -2676,41 +2679,41 @@ suivantes du raffinage:
 désacidification, décoloration, désodorisation.)
 pour usages techniques
 
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation.)
+pour raffinage subséquent et puis fabrication
+de graisses et huiles
+alimentaires
+(Par raffinage subséquent, on entend une ou
+plusieurs des étapes
+suivantes du raffinage:
+désacidification, décoloration, désodorisation.)
+pour la fabrication
+de graisses et d’huiles
+alimentaires
+
+pour la fabrication
+de graisses et d’huiles
+alimentaires
+
 Taux du droit
 Fr. par 100 kg
 brut
 
 1.––
 
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification, décoloration, désodorisation.)
-pour raffinage subséquent et puis fabrication
-de graisses et huiles
-alimentaires
-(Par raffinage subséquent, on entend une ou
-plusieurs des étapes
-suivantes du raffinage:
-désacidification, décoloration, désodorisation.)
-pour la fabrication
-de graisses et d’huiles
-alimentaires
-
 139.75
-
-pour la fabrication
-de graisses et d’huiles
-alimentaires
-
-146.15
 
 140.90
 
 144.90
+
+146.15
 
 631.012
 
@@ -2720,8 +2723,9 @@ No du tarif
 
 Désignation de la marchandise
 
-interestérifiées, réestérifiées ou élaïdinisées, mais non autrement préparées,
-raffinées
+interestérifiées, réestérifiées ou
+élaïdinisées, mais non autrement
+préparées, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -2981,6 +2985,7 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
+
 2009.
 
 Jus de fruits tropicaux, non addition80 81 nés de sucre ou d’autres édulcorants
@@ -2991,6 +2996,7 @@ Jus autres que de fruits tropicaux,
 2102.
 Suspensions de levures «Metiozim»
 10 99
+
 2102.
 
 2103.
@@ -3001,12 +3007,33 @@ Levures fermentées en cave, d’une
 n’excédant pas 20 %
 
 10 00
+90 00
 
 Sauce de soja
+Sauces
 
-Taux du droit
-Fr. par 100 kg
-brut
+210
+6. 10 11
+210
+6. 10 19
+2106.
+90 30
+
+Concentrat de protéines de soja
+
+2106.
+
+Préparations alimentaires
+
+90 74
+90 75
+90 76
+
+Concentrat de protéines de soja
+Hydrolysats de protéines et autolysats
+de levure
+
+Emploi
 
 pour la fabrication
 de chips
@@ -3034,17 +3061,10 @@ pour la mise en œuvre
 
 15.—
 
-––.10
-––.10
-1.—
-
-1.—
-
-10.—
-
-pour la fabrication de
-produits du numéro de
-tarif 2103.9000
+pour la fabrication
+industrielle de produits
+du numéro du tarif
+2103.9000
 pour l’alimentation
 des animaux
 pour l’alimentation
@@ -3055,8 +3075,6 @@ condiments pour
 potages, etc.)
 pour la fabrication de
 gommes à mâcher
-
-10.—
 
 pour la mise en œuvre,
 autre que pour la
@@ -3069,50 +3087,33 @@ acheminement direct
 profits de la Régie fédévol ou plus
 rale des alcools, pour
 réserves obligatoires
-
-4.—
-
-90 00
-
-Sauces
-
-Emploi
-
-2106
-.
-10 11
-2106
-.
-10 19
-2106.
-90 30
-
-Concentrat de protéines de soja
-
-2106.
-
-Préparations alimentaires
-
 2204.
 
-90 74
-90 75
-90 76
 29 41
 29 42
 
-Concentrat de protéines de soja
-
-Hydrolysats de protéines et autolysats
-de levure
-
 Vins industriels, blancs et rouges
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+––.10
+––.10
+1.—
+
+1.—
+
+10.—
+10.—
 
 ––.10
 ––.10
 20.—
 
 ––.10
+
+4.—
 
 18.—
 
@@ -3591,10 +3592,6 @@ vente au détail
 Monofilaments (élastomères) en
 11 00 polyuréthane, écrus, blanchis ou matés
 en blanc
-5404.
-Monofilaments synthétiques, d’une
-11 00/ longueur maximale de 1,5 m, même en
-19 00 bottes ou mélangés à d’autres fibres
 
 10.—
 
@@ -3615,12 +3612,6 @@ pour le guipage
 
 10.—
 
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-
-30.—
-
 55.—
 40.—
 
@@ -3628,19 +3619,23 @@ pinceaux, balais et
 
 631.012
 
-Régime général
-
 No du tarif
-
-Désignation de la marchandise
 
 5404.
 
-Lames de polypropylène fibrillées
-
+5404.
 5407.
 
+Régime général
+
+Désignation de la marchandise
+
+Monofilaments synthétiques, d’une
+11 00/ longueur maximale de 1,5 m, même en
+19 00 bottes ou mélangés à d’autres fibres
 90 00
+
+Lames de polypropylène fibrillées
 
 Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en blanc
 42 00 ou teints
@@ -3692,14 +3687,14 @@ d’un poids par m2
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
 11 20
-12 10
-12 20
-13 10
 
 36
 
 Emploi
 
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
 plumeaux
 pour la fabrication de
 cordes, cordelettes,
@@ -3709,6 +3704,8 @@ broderie industrielle
 Taux du droit
 Fr. par 100 kg
 brut
+
+30.—
 
 ––.50
 100.—
@@ -3747,6 +3744,9 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+12 10
+12 20
+13 10
 13 20
 19 10
 19 20
@@ -3898,7 +3898,8 @@ pour la fonte et la récupération des métaux
 90 20
 précieux
 7204.
-Véhicules automobiles, usagés, en fer pour découpage au
+Véhicules automobiles, usagés, en fer
+pour découpage au
 49 00 ou en acier
 shredder
 7217.

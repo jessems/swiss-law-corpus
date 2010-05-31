@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100501-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° maggio 2010)
+del 4 aprile 2007 (Stato 1° giugno 2010)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -750,7 +750,6 @@ quelli delle specie
 equina, bovina, suina,
 ovina e caprina nonché i
 conigli e il pollame
-domestico)
 
 —.10
 
@@ -773,19 +772,21 @@ della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 200
 2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945), 28
 ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009 5691),
 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010 531),
-23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497) e del 28 apr. 2010, in vigore
-dal 1° mag. 2010 (RU 2010 2053).
+23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), del 28 apr. 2010 (RU 2010
+2053), del 26 mag. 2010 (RU 2010 2211) e dell'O del DFF del 26 mag. 2010, in vigore
+dal 1° giu. 2010 (RU 2010 2307).
 RS 632.10 all.
 
 11
 
 631.012
 
+Ordinamento generale
+
+domestico)
 Voce di tariffa
 
 0208.
-
-Ordinamento generale
 
 Designazione della merce
 
@@ -809,6 +810,7 @@ Siero di latte in polvere, demineralizzato
 0407.
 
 0408.
+
 0511.
 
 12
@@ -819,6 +821,7 @@ Siero di latte in polvere, demineralizzato
 00 10
 
 19 10
+
 91 10
 99 19
 
@@ -828,6 +831,7 @@ Uova di volatili, in guscio, fresche
 Uova di volatili, in guscio, fresche
 
 Tuorli liquidi
+
 Merci di questa voce
 
 Impiego
@@ -869,11 +873,13 @@ come uova di trasformazione destinate
 all’industria alimentare,
 per l’ottenimento di
 tuorli liquidi destinati
-alla fabbricazione di
-prodotti della voce di
+alla fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
-per la fabbricazione di
-prodotti della voce di
+per la fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
 per la fabbricazione di
 foraggio per animali
@@ -885,7 +891,6 @@ quelli delle specie
 equina, bovina, suina,
 ovina e
 caprina nonché i conigli
-e il pollame domestico)
 
 50.—
 
@@ -897,6 +902,7 @@ e il pollame domestico)
 1.—
 
 1.—
+
 —.10
 
 631.012
@@ -969,11 +975,7 @@ all’impegno circa l’uso.
 
 Impiego
 
-Dazio dii
-favore
-Fr. / 100 kg
-peso lordo
-
+e il pollame domestico)
 per la produzione di
 fiori da recidere
 mediante forzatura
@@ -984,6 +986,14 @@ confettura
 per la fabbricazione di
 liquori
 
+Dazio dii
+favore
+Fr. / 100 kg
+peso lordo
+
+––.10
+2.—
+3.—
 ––.10
 
 per la fabbricazione
@@ -1012,10 +1022,6 @@ per la fabbricazione di
 boulgour
 
 11.—
-
-2.—
-3.—
-––.10
 
 3.—
 
@@ -1052,7 +1058,7 @@ duro e utilizzato conformemente
 all’impegno circa l’uso.
 1001.
 Frumento (grano) tenero
-90 32
+90 38
 1001.
 Frumento (grano) tenero
 90 38
@@ -1256,7 +1262,6 @@ o di triticale
 19 19 – – – di segala, di frumento segalato
 o di triticale
 19 29 – – – di avena
-19 29 – – – di avena
 
 per l’alimentazione
 umana, senza residui
@@ -1265,7 +1270,6 @@ per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per usi tecnici
 
 Dazio dii
 favore
@@ -1274,7 +1278,7 @@ peso lordo
 
 4.––
 
-7.50
+10.50
 
 7.––
 
@@ -1290,7 +1294,6 @@ peso lordo
 40.—
 40.—
 10.—
-10.—
 
 15
 
@@ -1302,6 +1305,7 @@ Ordinamento generale
 
 Designazione della merce
 
+19 29 – – – di avena
 19 39 – – – di riso
 19 39 – – – di riso
 19 99 – – – di altri cereali
@@ -1344,18 +1348,18 @@ favore
 Fr. / 100 kg
 peso lordo
 
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
 per usi tecnici
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
 per usi tecnici
-
-4.50
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
 
 10.—
+4.50
 
 per usi tecnici
 per usi tecnici
@@ -1371,6 +1375,7 @@ per usi tecnici
 10.—
 
 4.50
+10.—
 10.—
 
 10.—
@@ -1407,7 +1412,7 @@ umana
 10.—
 
 10.—
-12.60
+13.20
 
 —.60
 
@@ -1507,7 +1512,7 @@ per il foraggiamento
 4.50
 
 10.—
-13.20
+15.60
 
 10.—
 10.—
@@ -1567,12 +1572,11 @@ Amidi
 
 1206.
 
-1213.
-
 18
 
 00 23
 00 24
+
 10 53
 10 54
 90 53
@@ -1591,9 +1595,6 @@ Fave di soia
 Semi di colza
 
 Semi di girasole
-
-Paglia e lolla di cereali, non per usi
-00 99 tecnici e non lavorata come paglia
 
 Impiego
 
@@ -1638,12 +1639,19 @@ per usi tecnici
 per usi tecnici
 per usi tecnici
 per l’estrazione di oli
-e la fabbricazione di
-prodotti della voce di
+e la fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
-per l’estrazione di oli e
-la fabbricazione di
-prodotti della voce di
+per l’estrazione di oli
+e la fabbricazione
+industriale di prodotti
+della voce di
+tariffa 2103.9000
+per l’estrazione di oli
+e la fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
 
 10.—
@@ -1662,20 +1670,9 @@ esente
 1.—
 —.10
 
-––.10
-
-per l’estrazione di oli
-e la fabbricazione di
-prodotti della voce di
-tariffa 2103.9000
-
 —.10
 
-per lettiera nelle stalle
-o per la fabbricazione
-di lettiera
-
-3.—
+—.10
 
 631.012
 
@@ -1683,16 +1680,21 @@ Ordinanza sulle agevolazioni doganali
 
 Voce di tariffa
 
-1404.
-
-1501.
-1501.
-1501.
-
 Designazione della merce
+
+1213.
+
+Paglia e lolla di cereali, non per usi
+00 99 tecnici e non lavorata come paglia
+
+1404.
 
 Linters di cotone, imbianchiti
 20 90 e sgrassati (idrofili)
+
+1501.
+1501.
+1501.
 
 00 18
 00 19
@@ -1740,6 +1742,9 @@ Olio di soia e sue frazioni, anche
 
 Impiego
 
+per lettiera nelle stalle
+o per la fabbricazione
+di lettiera
 per la filatura,
 fabbricazione di carta,
 preparazione di materie
@@ -1754,6 +1759,7 @@ favore
 Fr. / 100 kg
 peso lordo
 
+3.—
 3.—
 
 20.—
@@ -1850,8 +1856,8 @@ dopo la rifusione – in recipienti più
 piccoli o in determinate forme per la
 vendita al minuto, non basta.
 Frazioni dell’olio di soia, non modificate per la fabbricazione
-chimicamente, aventi un punto di
 di grassi o di oli
+chimicamente, aventi un punto di
 fusione più elevato di quello dell’olio di commestibili
 soia, raffinati
 
@@ -1943,8 +1949,9 @@ quello dell’olio di arachide
 
 Impiego
 
-per la fabbricazione di
-prodotti della voce di
+per la fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
 per usi tecnici
 
@@ -1982,6 +1989,7 @@ Fr. / 100 kg
 peso lordo
 
 1.—
+
 1.—
 
 140.20
@@ -3046,8 +3054,9 @@ fiocchi per l’industria
 delle derrate alimentari
 per l’ulteriore
 lavorazione
-per la fabbricazione di
-prodotti della voce di
+per la fabbricazione
+industriale di prodotti
+della voce di
 tariffa 2103.9000
 per l’alimentazione
 di animali
@@ -3065,6 +3074,7 @@ gomme da masticare
 
 2103.
 2103.
+
 2106.
 2106.
 2106.
@@ -3079,11 +3089,13 @@ sino al 20 %
 
 10 00
 90 00
+
 10 11
 10 19
 
 Salsa di soia
 Salse
+
 Concentrato di proteine di soia
 Concentrato di proteine di soia
 
@@ -3160,6 +3172,7 @@ peso lordo
 
 10.—
 10.—
+
 ––.10
 ––.10
 20.—
