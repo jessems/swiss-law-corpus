@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179451/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179452/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ a) de l'accord entre la Confédération suisse, d’une part, et la Communauté 
 ou
 b) de l'accord amendant la convention du 4 janvier 1960 instituant l’Association européenne de libre-échange, du 21 juin 2001.
 Art. 2 Départements compétents
-1 Le département de la sécurité, de la police et de l’environnement (2) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
+1 Le département de la sécurité, de la police et de l’environnement (3) et le département de la solidarité et de l'emploi sont chargés conjointement de l'application du présent règlement.
 2 Ils peuvent déléguer tout ou partie de leurs attributions aux offices qui leur sont subordonnés, soit en particulier l'office cantonal de la population et l'office cantonal de l'inspection et
 des relations du travail.
 
@@ -54,8 +54,7 @@ c) 4 représentants des employeurs et 4 représentants des travailleurs.
 un représentant du secteur de l'enseignement.(1)
 Art. 5 Organisation de la commission
 1 La commission est présidée par le directeur du service de la main-d'œuvre étrangère de l'office cantonal de l'inspection et des relations du travail, ou son suppléant.
-2 L'office cantonal de l'inspection et des relations du travail assure le secrétariat de la commission. Il tient, en particulier, un procès-verbal des séances, dont un exemplaire est remis au
-Conseil d'Etat.
+2 L'office cantonal de l'inspection et des relations du travail assure le secrétariat de la commission. (2)
 3 Les membres de la commission reçoivent une indemnité dont le montant est fixé par le Conseil d'Etat.
 Art. 6 Décision préalable en matière de marché du travail
 1 Toute demande d'autorisation doit parvenir à l'office cantonal de la population au moyen du formulaire officiel.
@@ -94,8 +93,8 @@ mars 2004.
 
 Chapitre V Emoluments
 Art. 11 Office cantonal de la population
-
 L'office cantonal de la population perçoit un émolument conformément à l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre 2007.
+
 Art. 12 Office cantonal de l'inspection et des relations du travail
 1 Un émolument est perçu auprès des employeurs et indépendants pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail en vertu de l'article 83
 de l'ordonnance.
@@ -198,11 +197,14 @@ Entrée en vigueur
 17.03.2009
 
 26.08.2009
+10.03.2010
 18.05.2010
 
 03.09.2009
+01.06.2010
 18.05.2010
 
 Modifications :
 1. n.t. : 4/3
-2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+2. n.t. : 5/2
+3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
