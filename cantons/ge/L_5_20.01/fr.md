@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20.01"
 title: "Règlement d’application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/172551/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/172552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31153"
 format: "pdf"
 ---
@@ -95,14 +95,11 @@ Présidence et secrétariat
 3 La commission est présidée par le représentant de l’Etat. Elle dispose d’un secrétariat permanent mis à disposition par le département.
 Frais
 
-4 Les frais d’administration et de fonctionnement de la commission, ainsi que la rétribution des fonctions de ses membres, sont supportés par le budget du département. La
-rémunération des membres de la commission est fixée par le département sur la base des normes générales définies par le Conseil d’Etat.(1)
+4 Les frais d’administration et de fonctionnement de la commission, ainsi que la rétribution des fonctions de ses membres, sont supportés par le budget du département. Les membres
+de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (5)
 Fonctionnement
 
 5 La commission se réunit aussi souvent que nécessaire mais au minimum une fois par mois.
-Secret de fonction
-
-6 Les membres titulaires et suppléants sont soumis au secret de fonction.
 
 Section 2 Procédure
 Art. 9 Demande de subvention
@@ -202,9 +199,11 @@ Entrée en vigueur
 
 28.02.2006
 21.02.2007
+10.03.2010
 
 28.02.2006
 01.03.2007
+01.06.2010
 
 Modifications :
 1. n. : 10/4 phr. 2; n.t. : 8/4
@@ -213,3 +212,4 @@ n.t. : 3, 5, 12/1, 13/2, 15;
 a. : 4/4
 3. n.t. : rectification selon 7C/1, B 2 05 (5)
 4. n.t. : 18
+5. n.t. : 8/4; a. : 8/6
