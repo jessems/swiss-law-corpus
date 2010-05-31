@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.15"
 title: "LOI sur les subventions"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6ec3bf0f-bf03-4dac-9f5b-fee30635ab3d/html"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b48b869e-39d7-443d-b681-1646531ba6c7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18761"
 format: "portal-html"
 ---
@@ -321,7 +321,7 @@ décrète
 
 <sup>2</sup> Les dispositions légales régissant les subventions seront adaptées à la présente loi dans les 5 ans qui suivent son entrée en vigueur.
 
-<sup>3</sup> A l'expiration d'un délai de trois ans après l'entrée en vigueur de la présente loi, les subventions qui ne reposent pas sur une base légale conforme à la présente loi ne pourront plus être octroyées.
+<sup>3</sup> A l'expiration d'un délai de cinq ans après l'entrée en vigueur de la présente loi, les subventions qui ne reposent pas sur une base légale conforme à la présente loi ne pourront plus être octroyées.
 
 ###### Art. 37
 
