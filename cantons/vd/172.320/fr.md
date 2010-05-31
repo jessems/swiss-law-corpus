@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.320"
 title: "DÉCRET relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9ac4276a-4bdf-4760-a306-958e5ee8afd7/html"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.320?id=2137cfa7-303a-4cb8-ac18-66139b0ea506"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24215"
 format: "portal-html"
 ---
@@ -51,11 +51,11 @@ décrète
 
 <sup>1</sup> Une commission de recours (ci-après : la commission) chargée de traiter les contestations individuelles liées au niveau du poste est instituée.
 
-<sup>2</sup> Sont membres de la Commission :
+<sup>2</sup> Sont membres de la commission :
 
-- trois représentants du personnel désignés par les 3 syndicats et associations faîtières du personnel reconnus au sens de l'article 13 LPers[^3]
-- un nombre identique de représentants de l'employeur
-- un président externe à l'administration cantonale désigné par les autres membres. En cas de désaccord sur le choix du président, l'Organe de conciliation et d'arbitrage désigne le président.
+- trois représentants du personnel désignés par les trois syndicats et associations faîtières du personnel reconnus au sens de l'article 13 LPers[^3] ;
+- un nombre identique de représentants de l'employeur ;
+- un ou deux présidents externes à l'administration cantonale désignés par les autres membres. En cas de double présidence, l'un d'entre eux fonctionne comme premier président dont les prérogatives sont déterminées par les membres de la commission. En cas de désaccord sur le choix du ou des présidents, l'Organe de conciliation et d'arbitrage le ou les désigne.
 
 <sup>2bis</sup> La commission siège à trois magistrats, soit le président, un représentant du personnel et un représentant de l'employeur. Le président choisit parmi les membres le représentant du personnel et de l'employeur, si possible en fonction de la nature de l'affaire.
 
@@ -105,8 +105,8 @@ décrète
 
 [^1]: Loi scolaire du 12.06.1984 (BLV 400.01)
 [^2]: Historique: Modif. 1 du 09.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010; Introduction Al. 2bis; entrée en vigueur au 01.01.2010) / Modif. 2 du 13.04.2010 (Modification Al. 2; entrée en vigueur au 01.06.2010)
-[^3]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
+[^3]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
 [^5]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^6]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-[^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^6]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^7]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5 )
