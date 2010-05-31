@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.52"
 title: "Règlement instituant une commission consultative en matière de planification hospitalière"
 lang: "fr"
-version: "2010-02-11"
-source: "https://www.lexfind.ch/tolv/179697/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31850"
 format: "pdf"
 ---
@@ -49,12 +49,8 @@ Suppléants
 Nomination
 
 3 Les représentants et leurs suppléants sont nommés par le département sur proposition des organismes et associations intéressés cités à l'alinéa 1.
-Durée du mandat
-
-4 La durée du mandat est de 4 ans. Il commence au 1 er juin de l'année suivant celle du renouvellement du Grand Conseil et du Conseil d'Etat.
-Vacance
-
-5 En cas de démission ou de vacance, il est procédé à une désignation complémentaire, conformément à l'alinéa 3.
+4 (1)
+5 (1)
 Autres participants
 
 6 La présidence peut inviter en tout temps des collaborateurs du département, ainsi que des experts externes aux séances de la commission et des sous-commissions.
@@ -68,15 +64,10 @@ Art. 5 Sous-commissions
 Art. 6 Fonctionnement
 1 La commission et les sous-commissions se réunissent aussi souvent que cela est nécessaire, mais au moins une fois par année.
 2 La présidence décide de la tenue des séances de la commission et des sous-commissions, convoque les membres et fixe l'ordre du jour.
-3 Il est dressé procès-verbal de chaque séance.
-Art. 7 Budget et indemnité
+Art. 7 Budget et rémunération (1)
 1 Le budget de fonctionnement de la commission et des sous-commissions émarge au budget du département.
-2 Les membres reçoivent des jetons de présence dont le montant est fixé par le Conseil d'Etat.
-Art. 8 Secret de fonction
-1 Les membres de la commission et des sous-commissions sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l'exercice de leur mandat.
-2 La violation de l'obligation énoncée à l'alinéa 1 est sanctionnée par l'article 320 du code pénal.
-3 Les alinéas 1 et 2 s'appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les
-personnes auditionnées.
+2 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
+Art. 8 (1)
 Art. 9 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -88,10 +79,17 @@ J 3 05.52
 
 R instituant une commission consultative en matière de planification hospitalière
 
-Modification : néant
-
 Date d'adoption
-03.02.2010
 
 Entrée en vigueur
+
+03.02.2010
+
 11.02.2010
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n.t. : 7 (note), 7/2; a. : 4/4, 4/5, 6/3, 8
