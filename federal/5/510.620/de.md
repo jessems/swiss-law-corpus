@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100101-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Januar 2010)
+vom 21. Mai 2008 (Stand am 1. Juni 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -1327,7 +1327,7 @@ geltenden Gebührenregelungen.
 22
 
 SR 510.622.4
-Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
+Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
 Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6189).
 
@@ -1486,7 +1486,8 @@ X
 9
 
 Bereinigt gemäss Ziff. II der V vom 6. Mai 2009 (AS 2009 1835) und Anhang Ziff. 2 der
-V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (SR 510.622.4).
+V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (AS 2009 4723) und Ziff. I der V vom 14. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1649).
 
 19
 
@@ -2843,8 +2844,7 @@ SR 734.0 Art. 16
 Abs. 5
 SR 700.1
 Art. 14 ff.
-SR 741.51
-Art. 128
+SR 741.57
 SR 742.101
 Art. 18n
 SR 742.101
@@ -2867,6 +2867,8 @@ B
 
 X
 
+91
+
 Werksbetreiber
 [BFE]
 Werksbetreiber
@@ -2884,26 +2886,21 @@ BFE
 
 A
 
-ASTRA
-
-B
-
 X
-
-91
 
 94
 
-95
-
+ASTRA
 BAV
 
 X
 
+B
 A
 
 X
 
+95
 96
 
 BAV
@@ -2933,16 +2930,8 @@ Eisenbahnlinien und
 Bahnhöfe
 Seilbahnen
 
-SR 742.121 Art. 5
-
-BAV
-
-A
-
-X
-
-98
-
+SR 742.121
+Art. 524
 SR 743.011,
 Art. 10
 SR 747.201
@@ -2959,6 +2948,14 @@ SR 748
 Art. 37n–p
 SR 748
 Art. 37q–s
+
+BAV
+
+A
+
+X
+
+98
 
 BAV
 
@@ -3042,8 +3039,8 @@ Rundfunkstationen
 Risikokataster
 (Datensammlung des
 Bundesamtes)
-Risikokataster
-(Erhebungen der Kantone)
+
+24
 
 ÖREB Kataster
 
@@ -3119,9 +3116,6 @@ A
 SR 814.01 Art. 10
 SR 814.012
 Art. 17
-SR 814.01 Art. 10
-SR 814.012
-Art. 16
 
 BAFU
 
@@ -3129,53 +3123,19 @@ C
 
 112
 
-Kantone
-[BAFU]
-
-C
-
-113
+[AS 1999 689. AS 2009 5981 Art. 26 Bst. c]. Siehe heute: Art. 4 der V vom 4. Nov. 2009
+über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur (SR 742.120).
 
 27
 
 510.620
 
-Zuständige
-Stelle
-(SR 510.62
-Art. 8 Abs. 1)
-[Fachstelle des
-Bundes]
+Organisation und Verwaltung
 
-Download-Dienst
+Kantone
+[BAFU]
 
-Identifikator
-
-Abfallanlagen
-
-SR 814.01 Art. 31
-SR 814.600
-Art. 17, 18
-SR 814.01 Art. 31
-SR 814.600
-Art. 23
-SR 814.01
-Art. 32c
-SR 814.680
-Art 5
-SR 814.01
-Art. 32c
-SR 814.680
-Art. 5
-SR 814.01
-Art. 32c
-SR 814.680
-Art. 5
-SR 814.01
-Art. 32c
-SR 814.680
-Art. 5
-SR 814.01 Art. 44
+C
 
 Kantone
 [BAFU]
@@ -3251,6 +3211,8 @@ BAV
 
 A
 
+Abfallanlagen
+
 Deponieverzeichnis
 
 Kataster der belasteten
@@ -3287,6 +3249,49 @@ Art. 37, 45
 
 28
 
+Identifikator
+
+SR 814.01 Art. 10
+SR 814.012
+Art. 16
+SR 814.01 Art. 31
+SR 814.600
+Art. 17, 18
+SR 814.01 Art. 31
+SR 814.600
+Art. 23
+SR 814.01
+Art. 32c
+SR 814.680
+Art 5
+SR 814.01
+Art. 32c
+SR 814.680
+Art. 5
+SR 814.01
+Art. 32c
+SR 814.680
+Art. 5
+SR 814.01
+Art. 32c
+SR 814.680
+Art. 5
+SR 814.01 Art. 44
+
+Download-Dienst
+
+Risikokataster
+(Erhebungen der Kantone)
+
+Zugangsberechtigungsstufe
+
+Zuständige
+Stelle
+(SR 510.62
+Art. 8 Abs. 1)
+[Fachstelle des
+Bundes]
+
 ÖREB Kataster
 
 Rechtsgrundlage
@@ -3295,9 +3300,7 @@ Georeferenzdaten
 
 Bezeichnung
 
-Zugangsberechtigungsstufe
-
-Organisation und Verwaltung
+113
 
 Kantone
 [BAFU]
@@ -3818,7 +3821,7 @@ Kantone
 
 X
 
-Download-Dienst
+Identifikator
 
 Gebietsüberwachung
 Schadorganismen
@@ -3843,7 +3846,7 @@ Georeferenzdaten
 
 Bezeichnung
 
-Identifikator
+Download-Dienst
 
 510.620
 
@@ -4078,143 +4081,16 @@ Anhang 2
 (Art. 52)
 
 Änderungen bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
+…25
 
-1. Organisationsverordnung vom 7. März 200324 für das Eidgenössische
-Departement für Verteidigung, Bevölkerungsschutz und Sport
-Art. 13 Bst. c
-…
-
-2. Verordnung vom 16. Januar 199125 über den Natur- und
-Heimatschutz
-Art. 27b
-…
-
-3. Verordnung vom 26. November 198626 über Fuss- und Wanderwege
-Art. 10 Abs. 3
-…
-
-4. Wasserbauverordnung vom 2. November 199427
-Art. 20a
-…
-Art. 27 Abs. 3
-…
-
-24
 25
-26
-27
 
-SR 172.214.1
-SR 451.1
-SR 704.1
-SR 721.100.1
+Die Änderungen können unter AS 2008 2809 konsultiert werden.
 
 33
 
 510.620
 
-Organisation und Verwaltung
-
-5. Störfallverordnung vom 27. Februar 199128
-Art. 23 Abs. 3
-…
-
-6. Verordnung vom 1. Juli 199829 über die Belastungen des Bodens
-Art. 13 Abs. 3
-…
-
-7. Gewässerschutzverordnung vom 28. Oktober 199830
-Art. 49a
-…
-
-8. Luftreinhalte-Verordnung vom 16. Dezember 198531
-Art. 39a
-…
-
-9. Lärmschutz-Verordnung vom 15. Dezember 198632
-Art. 45 Sachüberschrift
-…
-Art. 46
-…
-
-28
-29
-30
-31
-32
-
 34
 
-SR 814.012
-SR 814.12
-SR 814.201
-SR 814.318.142.1
-SR 814.41
-
-Geoinformationsverordnung
-
-510.620
-
-10. Technische Verordnung vom 10. Dezember 199033 über Abfälle
-Art. 46 Sachüberschrift
-…
-Art. 46a
-…
-
-11. Altlasten-Verordnung vom 26. August 199834
-Art. 25a
-…
-
-12. Verordnung vom 23. Dezember 199935 über den
-Schutz vor nichtionisierender Strahlung
-Art. 19a
-…
-
-13. Waldverordnung vom 30. November 199236
-Art. 15 Abs. 4
-…
-Art. 16 Abs. 3
-...
-Gliederungstitel vor Art. 32
-…
-
-33
-34
-35
-36
-
-SR 814.600
-SR 814.680
-SR 814.710
-SR 921.01
-
-35
-
-510.620
-
 Organisation und Verwaltung
-
-Gliederungstitel vor Art. 37a
-…
-Art. 37a
-…
-Art. 66a
-…
-
-14. Jagdverordnung vom 29. Februar 198837
-Art. 18 Abs. 3
-…
-
-15. Verordnung vom 24. November 199338 zum Bundesgesetz
-über die Fischerei
-Art. 17a Abs. 6
-…
-
-37
-38
-
-36
-
-SR 922.01
-SR 923.01
