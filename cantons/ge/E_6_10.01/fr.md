@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10.01"
 title: "Règlement d’application de la loi sur la profession d’avocat"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/172072/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/172073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31104"
 format: "pdf"
 ---
@@ -134,10 +134,11 @@ intermédiaires portant sur ces matières.
 Chapitre III Examens
 Section 1 Commission d'examens
 Art. 17(1) Composition
-1 La commission d'examens prévue à l'article 32 de la loi se compose de 22 membres nommés tous les 4 ans par le Conseil d'Etat sur proposition du procureur général, du doyen de la
-faculté de droit, de l'Ordre des avocats et de l'Association des juristes progressistes. Le président de la commission d'examens est désigné par le Conseil d'Etat.(4)
+1 La commission d'examens prévue à l'article 32 de la loi se compose de 20 membres titulaires et de 10 membres suppléants nommés tous les 4 ans par le Conseil d'Etat sur
+proposition du procureur général, du doyen de la faculté de droit, de l'Ordre des avocats et de l'Association des juristes progressistes. Le président de la commission d'examens est
+désigné par le Conseil d'Etat.(7)
 2 La moitié au moins des membres de la commission d'examens sont choisis parmi les avocats inscrits au registre cantonal genevois.
-3 Les membres de la commission d'examens doivent satisfaire aux conditions des articles 12, alinéa 1, respectivement 14. Ils reçoivent une indemnité.
+3 Les membres de la commission d'examens doivent satisfaire aux conditions des articles 12, alinéa 1, respectivement 14. (7)
 4 Le secrétariat de la commission d'examens est assuré par le département chargé de la justice.
 Art. 18(1) Organisation
 1 La commission d’examens est présidée par son président ou un membre désigné par lui. Elle siège valablement lorsque neuf membres au moins sont présents.
@@ -270,6 +271,10 @@ Entrée en vigueur
 01.01.2009
 01.08.2009
 
+10.03.2010
+
+01.06.2010
+
 Modifications :
 1. n. : 13A, 39;
 n.t. : 12/2, 12/4, 13, 16-18, 19 (note), 19/1, 20/2b-c, 21, 22/1 phr. 1, 22/2, 23-26, section 2 du chap. III, 27-31
@@ -279,3 +284,4 @@ n.t. : 12/2, 12/4, 13, 16-18, 19 (note), 19/1, 20/2b-c, 21, 22/1 phr. 1, 22/2, 2
 5. n.t. : 4, 8, 10A
 6. n.t. : 4/2, 8/2, 10A/2;
 a. : 4/3 (d. : 4/4 >> 4/3), 8/3 ( d. : 8/4 >> 8/3), 10A/3 ( d. : 10A/4-5 >> 10A/3-4)
+7. n.t. : 17/1, 17/3
