@@ -1,97 +1,90 @@
 ---
 jurisdiction: "ZH"
 number: "413.521"
-title: "Reglement über die Zulassung zu höheren Fachschulen im Gesundheitswesen"
+title: "Reglement über die Eignungsabklärung für die Zulassung zu den höheren Fachschulen für Gesundheit"
 lang: "de"
-version: "2005-08-01"
-source: "https://zh.odat.ch/cc/413.521-050.html"
+version: "2010-06-01"
+source: "https://zh.odat.ch/cc/413.521-070.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21780"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Zulassung zu höheren Fachschulen im Gesundheitswesen
+Reglement über die Eignungsabklärung für die Zulassung zu den höheren Fachschulen für Gesundheit
 
-(vom 4. August 2005)[^1]
+(vom 30. Juni 2010)[^1]
 
 Die Bildungsdirektion verfügt:
 
 ###### § 1 Geltungsbereich
 
-Dieses Reglement gilt für die staatlichen und staatsbeitragsberechtigten höheren Fachschulen im Gesundheitswesen.
+Dieses Reglement gilt für die kantonalen und die staatsbeitragsberechtigten höheren Fachschulen für Gesundheit im Kanton Zürich.
 
-###### § 2 Zulassungsbedingungen
+###### § 2 Zulassung zur Eignungsabklärung
 
-Zu einer höheren Fachschule im Gesundheitswesen werden Kandidatinnen und Kandidaten zugelassen, die über ein eidgenössisches Fähigkeitszeugnis einer mindestens dreijährigen Lehre oder gleichwertigen Ausbildung, eine Matura oder einen Diplommittelschul-Abschluss verfügen, den Nachweis ihrer physischen und psychischen Gesundheit erbringen und die Eignungsabklärung erfolgreich absolviert haben.
+<sup>1</sup> Zur Eignungsabklärung werden Kandidatinnen und Kandidaten zugelassen, die über ein eidgenössisches Fähigkeitszeugnis einer mindestens dreijährigen beruflichen Grundbildung oder über eine Matura oder einen Diplom- bzw. Fachmittelschulabschluss verfügen.
+
+<sup>2</sup> In besonderen Fällen, in denen Kandidatinnen und Kandidaten die Kriterien gemäss Abs. 1 zwar nicht erfüllen, jedoch eine gleichwertige Vorbildung nachweisen, können diese mit Genehmigung des Mittelschul- und Berufsbildungsamtes zur Eignungsabklärung zugelassen werden.
 
 ###### § 3 Eignungsabklärung
 
-Die Zentrale Zulassungsstelle führt die Eignungsabklärung durch. Diese setzt sich zusammen aus:
+Die für den jeweiligen Bildungsgang verantwortliche Schule führt die Eignungsabklärung durch. Diese besteht aus
 
-- a) Eignungstest,
-- b) Zulassungspraktikum,
-- c) Beurteilung der schriftlichen Unterlagen (Portfolio),
-- d) Standortgespräch. In besonderen Fällen kann die Zulassungsstelle zu Gunsten der Kandidatin oder des Kandidaten vom Zulassungsverfahren abweichen.
+- a. einem Eignungstest,
+- b. einem Eignungspraktikum,
+- c. einer Beurteilung der schriftlichen Unterlagen (Portfolio),
+- d. einem Eignungsgespräch.
 
 ###### § 4 Eignungstest
 
-Mit einem schriftlichen Test wird die intellektuelle Eignung der Kandidatin oder des Kandidaten abgeklärt.
+<sup>1</sup> Mit einem schriftlichen Test wird die intellektuelle Eignung der Kandidatin oder des Kandidaten abgeklärt.
 
-Kandidatinnen und Kandidaten, die über einen vom Mittelschul- und Berufsbildungsamt anerkannten Berufs- oder Schulabschluss verfügen, kann der Eignungstest erlassen werden.
+<sup>2</sup> Kandidatinnen und Kandidaten, die den Nachweis der intellektuellen Eignung durch ihre Bildungsabschlüsse erbringen, kann der Eignungstest mit Genehmigung des Mittelschul- und Berufsbildungsamtes erlassen werden.
 
-###### § 5 Zulassungspraktikum
+###### § 5 Eignungspraktikum
 
-Nach bestandenem Eignungstest absolviert die Kandidatin oder der Kandidat ein mindestens zweitägiges Praktikum unter Betreuung einer Fachperson.
+<sup>1</sup> Nach bestandenem Eignungstest absolviert die Kandidatin oder der Kandidat ein mindestens zweitägiges Praktikum unter Betreuung einer Fachperson.
 
-Die Fachperson beurteilt die Praxiseignung der Kandidatin oder des Kandidaten (Fremdeinschätzung). Die Kandidatin oder der Kandidat erstellt eine Einschätzung des Praxiseinsatzes (Selbsteinschätzung).
+<sup>2</sup> Die Fachperson beurteilt die berufliche Praxis der Kandidatin oder des Kandidaten (Fremdbeurteilung). Die Kandidatin oder der Kandidat erstellt eine Einschätzung des Praxiseinsatzes (Selbstbeurteilung).
 
-Die Zulassungsstelle kann Fremd- und Selbsteinschätzungen anerkennen, die auf einer vorgängigen einschlägigen Berufserfahrung beruhen und die Kandidatin oder den Kandidaten vom Praktikum dispensieren.
+<sup>3</sup> Kandidatinnen und Kandidaten, die den Nachweis der praktischen Eignung durch ihre Berufserfahrung erbringen, kann das Eignungspraktikum erlassen werden.
 
 ###### § 6 Portfolio
 
-Hat die Kandidatin oder der Kandidat den Eignungstest und das Praktikum erfolgreich absolviert, reicht sie oder er ein Portfolio ein, das folgende Dokumente enthält:
+<sup>1</sup> Hat die Kandidatin oder der Kandidat den Eignungstest und das Praktikum erfolgreich absolviert, reicht sie oder er ein Portfolio ein, das folgende Dokumente enthält:
 
-- a) Anmeldung zur Ausbildung,
-- b) Lebenslauf,
-- c) Abschlusszeugnis der Vorbildung,
-- d) Bestätigung des bestandenen Eignungstests,
-- e) Fremd- und Selbsteinschätzung des Praxiseinsatzes,
-- f) Ärztliches Zeugnis. Das ärztliche Zeugnis wird dem Portfolio ungeöffnet beigelegt. Es wird im Anschluss an das Zulassungsverfahren durch die Vertrauensärztin oder den Vertrauensarzt der Schule geprüft.
+- a. Anmeldung zur Ausbildung,
+- b. Lebenslauf,
+- c. Abschlusszeugnis der Vorbildung,
+- d. Bestätigung des bestandenen Eignungstests,
+- e. Fremd- und Selbstbeurteilung des Praxiseinsatzes,
+- f. ärztliches Zeugnis.
 
-###### § 7 Standortgespräch
+<sup>2</sup> Das ärztliche Zeugnis wird dem Portfolio ungeöffnet beigelegt. Es wird im Anschluss an das Zulassungsverfahren durch die Vertrauensärztin oder den Vertrauensarzt der Schule geprüft.
 
-Bei einem Standortgespräch wird die soziale Eignung der Kandidierenden geprüft. Das Gespräch wird von zwei durch die Zulassungsstelle bestimmten Fachpersonen geführt.
+###### § 7 Eignungsgespräch
 
-Zwischen bestandenem Eignungstest und Standortgespräch dürfen nicht mehr als acht Monate liegen.
+<sup>1</sup> Mit dem Eignungsgespräch wird die soziale Eignung der Kandidierenden geprüft. Das Gespräch dauert 30 Minuten und wird von zwei durch die Schule bestimmten Fachpersonen geführt.
+
+<sup>2</sup> Zwischen bestandenem Eignungstest und Eignungsgespräch dürfen nicht mehr als acht Monate liegen.
 
 ###### § 8 Wiederholung
 
-Der Eignungstest, das Zulassungspraktikum und das Standortgespräch können bei ungenügender Beurteilung je einmal wiederholt werden.
+Der Eignungstest, das Eignungspraktikum und das Eignungsgespräch können bei ungenügender Beurteilung je einmal wiederholt werden.
 
-###### § 9 Zuteilung
+###### § 9 Entscheid
 
-Die Zulassungsstelle teilt die Studierenden anhand des Ausbildungsganges bzw. Ausbildungsschwerpunkts einer Schule zu.
+<sup>1</sup> Die Schulen entscheiden vorbehältlich der Prüfung des ärztlichen Zeugnisses, ob die Zulassungsvoraussetzungen zum Studium erfüllt sind.
 
-Bei Ausbildungsgängen, die an mehreren Schulen angeboten werden, erfolgt die Zuteilung unter Berücksichtigung der Auslastung der Schulen auf Grund des Wohnorts der Studierenden. Die Präferenzen der Studierenden werden soweit möglich berücksichtigt.
+<sup>2</sup> Ein positiver Entscheid ist für die in § 1 erwähnten Schulen während dreier Jahre gültig.
 
-###### § 10 Entscheid
+###### § 10 Rekurs
 
-Die Zulassungsstelle entscheidet über die Zulassung zum Studium vorbehältlich der Prüfung des ärztlichen Zeugnisses.
+Entscheide gemäss § 9 können nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] bei der Bildungsdirektion angefochten werden.
 
-Ein positiver Entscheid ist drei Jahre gültig.
+###### § 11 Inkrafttreten
 
-###### § 11 Rekurs
+Dieses Reglement tritt rückwirkend auf den 1. Juni 2010 in Kraft.
 
-Entscheide über die Zulassung können nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] mit Rekurs an die Bildungsdirektion angefochten werden.
-
-###### § 12 Inkrafttreten
-
-Dieses Zulassungsreglement tritt auf den 1. August 2005 in Kraft.
-
-Auf den gleichen Zeitpunkt werden aufgehoben:
-
-- das Zulassungsreglement für die Ausbildung zur dipl. Pflegefachfrau und zum dipl. Pflegefachmann vom 20. Dezember 2004,
-- das Zulassungsreglement für die Ausbildung zur dipl. Biomedizinischen Analytikerin und zum dipl. Biomedizinischen Analytiker vom 20. Dezember 2004.
-
-[^1]: OS 60, 291.
-[^2]: 175.2.
+[^1]: OS 65, 486; Begründung siehe ABl 2010, 1580.
+[^2]: LS 175.2.
