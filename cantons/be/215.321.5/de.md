@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120999/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/121037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -1019,6 +1019,51 @@ X
 
 ---
 
+1.12 Grundbuch belege
+
+X --- --- --- --- --- --- X --- ---
+
+---
+
+X
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+1.13 Grundbuch meldung X X --- --- --- X --- --- --- ---
+
+---
+
+X
+
+---
+
+---
+
+---
+
+---
+
+X
+
+X
+
+2. Adressen
+2.1 Zuständiges
+Grundbuchamt,
+Nachführungsgeometer,
+Experten der amtlichen
+Bewertung*
+
 X X X
 
 X X X X X X X
@@ -1369,6 +1414,20 @@ X
 
 ---
 
+3. Daten der amtlichen
+Bewertung
+3.1 Amtlicher Wert,
+Ertragswert (pro
+Grundstück)*
+
+4. Zentrale
+Personenverwaltung
+(ZPV)
+
+4.2.1 Natürliche Person*
+
+4.2.2 Juristische Person*
+
 4.2.2.3 Gründungsdatum, X X X
 Liquidationsdatum*
 
@@ -1390,29 +1449,8 @@ X
 
 ---
 
-2. Adressen
-2.1 Zuständiges
-Kreisgrundbuchamt,
-Nachführungsgeometer,
-Experten der amtlichen
-Bewertung*
-3. Daten der amtlichen
-Bewertung
-3.1 Amtlicher Wert,
-Ertragswert (pro
-Grundstück)*
-
-4. Zentrale
-Personenverwaltung
-(ZPV)
-
-4.2.1 Natürliche Person*
-
-4.2.2 Juristische Person*
-
 5. Daten der amtlichen
 Vermessung
-
 5.1 Beschreibung der
 Liegenschaften und der
 selbständigen und
@@ -1780,6 +1818,12 @@ X
 
 X
 
+5.1.9 Gebäude
+
+5.1.10 Anmerkungen aus
+amtlicher Vermessung
+5.1.10.1 Lagefixpunkte*
+
 5.1.10.3 Rutschgebiete*
 
 X X X
@@ -1825,15 +1869,6 @@ X
 
 X
 
-5.1.9 Gebäude
-
-5.1.10 Anmerkungen aus
-amtlicher Vermessung
-5.1.10.1 Lagefixpunkte*
-
-5.1.11 Zusatzdaten bei
-selbständigen und
-dauernden Rechten
 5.1.11.1 Art des Rechts
 X X X
 (Baurecht, Quellenrecht,
@@ -2159,6 +2194,10 @@ X
 
 ---
 
+5.1.11 Zusatzdaten bei
+selbständigen und
+dauernden Rechten
+
 5.3 Administrative
 Informationen zu
 Gemeinden
@@ -2288,6 +2327,33 @@ X
 
 ---
 
+6.9 Erweitertes
+Suchregister (nur für
+Grundstücke, derjenigen
+Körperschaften, für
+welche die Behörde
+zuständig ist)
+
+--- --- X
+
+--- --- --- --- --- --- ---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
 X X X
 
 X X X X X --- ---
@@ -2376,7 +2442,9 @@ Profile
 
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 
-Organisationseinheiten
+Person, Behörde, Organ [Fassung
+vom 24. 3. 2010]
+
 1. Volkswirtschaftsdirektion (VOL)
 1.1 Amt für Landwirtschaft und Natur
 (LANAT)*
@@ -2410,10 +2478,12 @@ X
 2. Justiz-, Gemeinde- und
 Kirchendirektion (JGK)
 2.1 Rechtsamt (RA JGK)
+
+X
+
 2.2 Amt für Gemeinden und
 Raumordnung (AGR)
 
-X
 X
 
 2.3 Betreibungs- und Konkursämter
@@ -2451,10 +2521,19 @@ X
 4.1 Steuerverwaltung (SV)
 4.1.1 Abteilung
 Grundstückgewinnsteuer (GG)
-4.1.2 Übrige
 
 X
+
+4.1.2 Abteilung Amtliche Bewertung
+(AB) [Fassung vom 24. 3. 2010]
+
 X
+
+4.1.3 Übrige [Entspricht der bisherigen
+
+X
+
+Ziffer 4.1.2]
 
 4.2 Amt für Informatik und
 Organisation (KAIO)
@@ -2508,10 +2587,11 @@ X
 6.3.1 Unterabteilung Tank- und
 Schadendienst der Abteilung Betriebe
 und Abfall
-6.3.2 Übrige Unterabteilungen und
-Abteilungen
 
 X
+
+6.3.2 Übrige Unterabteilungen und
+Abteilungen
 
 X
 
@@ -2594,12 +2674,11 @@ und Nachführungsgeometer
 13. Im Notariatsregister des
 Kantons Bern eingetragene
 Notarinnen und Notare
-
-X
-X
-
 14. Versorgungs- und
 Entsorgungswerke*
+
+X
+X
 
 X
 
@@ -2691,3 +2770,5 @@ zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und In
 BAG 09–108 (Art. 35), in Kraft am 1. 1. 2010
 14.10.2009 V
 BAG 09–118, in Kraft am 1. 1. 2010
+24.3.2010 V
+BAG 10–31, in Kraft am 1. 6. 2010

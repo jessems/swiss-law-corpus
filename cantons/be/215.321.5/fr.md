@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120999/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/121037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -1719,20 +1719,6 @@ X
 
 X
 
-2. Adresses
-2.1 Bureau
-d'arrondissement
-du registre foncier
-compétent,
-géomètre
-conservateur,
-expert de
-l'Evaluation
-officielle*
-3. Données de
-l'Evaluation
-officielle
-
 3.4 Valeur officielle, X
 valeur de
 rendement (par
@@ -1771,6 +1757,19 @@ X
 –
 
 X
+
+2. Adresses
+2.1 Bureau du
+registre foncier
+compétent,
+géomètre
+conservateur,
+expert de
+l'Evaluation
+officielle*
+3. Données de
+l'Evaluation
+officielle
 
 3.5 Propriétaire,
 usufruitier,
@@ -2244,15 +2243,6 @@ X
 
 –
 
-5. Données de la
-Mensuration
-officielle
-5.1 Etat descriptif
-des biens-fonds
-ainsi que des droits
-distincts et
-permanents
-
 5.1.1 Identificateur X
 de l'immeuble
 (numéro OFS de la
@@ -2295,6 +2285,15 @@ X
 X
 
 X
+
+5. Données de la
+Mensuration
+officielle
+5.1 Etat descriptif
+des biens-fonds
+ainsi que des droits
+distincts et
+permanents
 
 5.1.2 Type
 X
@@ -2812,46 +2811,46 @@ X
 
 X
 
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
 5.1.10 Mentions de
 la mensuration
 officielle
 5.1.10.1. Points
 fixes
 planimétriques*
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 X
 
@@ -3175,26 +3174,6 @@ X
 
 –
 
-5.1.11. Données
-complémentaires
-dans le cas de
-droits distincts et
-permanents
-
-5.3 Informations
-administratives
-concernant les
-communes
-5.3.1 Adresse,
-numéros de
-téléphone et de
-télécopie, adresse
-électronique du
-bureau
-d'arrondissement
-du registre foncier
-compétent*
-
 5.3.2 Adresse,
 X
 numéros de
@@ -3240,6 +3219,26 @@ X
 X
 
 –
+
+5.1.11. Données
+complémentaires
+dans le cas de
+droits distincts et
+permanents
+
+5.3 Informations
+administratives
+concernant les
+communes
+5.3.1 Adresse,
+numéros de
+téléphone et de
+télécopie, adresse
+électronique du
+bureau
+d'arrondissement
+du registre foncier
+compétent*
 
 5.4 Données
 géographiques
@@ -3701,6 +3700,8 @@ X
 
 X
 
+X
+
 –
 
 X
@@ -3708,12 +3709,6 @@ X
 –
 
 –
-
-–
-
-X
-
-X
 
 –
 
@@ -3723,12 +3718,13 @@ X
 
 –
 
-–
-
-6. Critères de
-recherche
+X
 
 X
+
+–
+
+–
 
 6.8 Registre des
 droits d'alpage
@@ -3812,57 +3808,8 @@ X
 
 –
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-–
-
-–
-
-–
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-–
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
+6. Critères de
+recherche
 
 7. Paramètres de
 recherche
@@ -3871,8 +3818,61 @@ historiques
 
 X
 
+X
+
+X
+
+X
+
+X
+
+X
+
 7.2 Restrictions en
 fonction du lieu
+
+X
+
+X
+
+–
+
+L
+
+L
+
+L
+
+–
+
+–
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+–
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
 8. Profils
 d'autorisation
 8.1 Profil d'un
@@ -3985,6 +3985,8 @@ Profils
 
 13
 
+14
+
 Unités d'organisation
 1. Direction de
 l'économie publique
@@ -4010,17 +4012,31 @@ X
 1.1.3 Inspection de la
 protection de la nature
 (IPN)
+
+X
+
 1.2 Office des forêts
 (OFOR)
+
+X
+
 1.3 Office de
 l'économie bernoise
 (beco)
+1.3.1 Promotion
+économique du canton
+de Berne (PEB)
+1.3.2 Protection contre
+les immissions
+2. Direction de la
+justice, des affaires
+communales et des
+affaires
+ecclésiastiques (JCE)
 
 X
 
 X
-
-14
 
 15
 
@@ -4030,22 +4046,6 @@ X
 
 18
 
-1.3.1 Promotion
-économique du canton
-de Berne (PEB)
-
-X
-
-1.3.2 Protection contre
-les immissions
-
-X
-
-2. Direction de la
-justice, des affaires
-communales et des
-affaires
-ecclésiastiques (JCE)
 2.1 Office juridique (OJ
 JCE)
 
@@ -4103,11 +4103,21 @@ impôts (ICI)
 4.1.1 Section de
 l'impôt sur les gains
 immobiliers (GI)
-4.1.2 Autres
 
 X
 
+4.1.2 Section de
 X
+l'Evaluation officielle
+(EO) [Teneur du 24. 3.
+2010]
+
+4.1.3 Autres [Teneur
+
+X
+
+du 24. 3. 2010, ancien
+ch. 4.1.2]
 
 4.2 Office
 d'informatique et
@@ -4197,23 +4207,21 @@ X
 
 6.5 Office des ponts et
 chaussées (OPC)*
-6.6 Office des
-immeubles et des
-constructions (OIC)
 
 X
 
+6.6 Office des
+immeubles et des
+constructions (OIC)
 6.6.1 Section
 Management de
 l'entretien
 6.6.2 Autres sections
-
-X
-
-X
-
 7. Administrateur
 
+X
+
+X
 X
 
 8. Caisse de
@@ -4292,22 +4300,21 @@ conservatrices
 au registre des
 notaires du canton
 de Berne
-
-X
-
-X
-
 14. Centrales
 d'approvisionnement
 et centres
 d'élimination des
 déchets (énergie,
 eau)*
+15. Autorités
+judiciaires
 
 X
 
-15. Autorités
-judiciaires
+X
+
+X
+
 15.1 Cour suprême
 
 X
@@ -4400,6 +4407,7 @@ ROB 07–75; en vigueur dès le 1. 9. 2007 [Approuvée par le Département féd�
 Disposition transitoire
 L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la
 présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
+
 l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
 accordé à la commune avant l'entrée en vigueur de la présente modification.
 29.10.2008 O
@@ -4411,3 +4419,6 @@ et à l'AI (Oi LPC); en vigueur dès le 1. 1. 2010
 14.10.2009 O
 ROB 09–118; en vigueur dès le 1. 1. 2010
 [Approuvée par le Département fédéral de justice et police le 21 décembre 2009; ROB 10–14]
+
+24.3.2010 O
+ROB 10–31; en vigueur dès le 1. 6. 2010
