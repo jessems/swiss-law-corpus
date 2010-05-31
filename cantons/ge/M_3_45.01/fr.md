@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169722/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/169723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 17 décembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003 (ci-après : la loi),
 arrête :
 
@@ -30,19 +30,19 @@ Art. 1 Autorité compétente
 présent règlement.
 2 Ils collaborent en particulier avec la direction générale de l'agriculture, la police cantonale et les agents de sécurité municipaux.
 Art. 2 Commission consultative en matière de gestion des chiens
-1 La commission consultative en matière de gestion des chiens, prévue à l'article 22 de la loi (ci-après : la commission), est composée de 12 membres, nommés par le Conseil d'Etat
-avant le 30 juin de l'année suivant le début de la législature, et comprend :
+1 La commission consultative en matière de gestion des chiens, prévue à l'article 22 de la loi (ci-après : la commission), est composée de 12 membres, nommés par le Conseil d'Etat,
+et comprend :(3)
 a) le vétérinaire cantonal qui la préside;
-b) un représentant de la direction générale de la nature et du paysage;
-c) un représentant de la brigade des chiens de la police;
-d) un représentant de l'Association des communes genevoises;
-e) un représentant de la Ville de Genève;
-f) un représentant des milieux agricoles;
-g) un représentant de la société genevoise des vétérinaires;
-h) un représentant des milieux de protection des animaux;
-i) un représentant des éleveurs;
-j) deux représentants des éducateurs canins, dont la formation est reconnue par le service;
-k) un représentant des milieux de défense des propriétaires de chiens.
+b) 1 représentant de la direction générale de la nature et du paysage;
+c) 1 représentant de la brigade des chiens de la police;
+d) 1 représentant de l'Association des communes genevoises;
+e) 1 représentant de la Ville de Genève;
+f) 1 représentant des milieux agricoles;
+g) 1 représentant de la société genevoise des vétérinaires;
+h) 1 représentant des milieux de protection des animaux;
+i) 1 représentant des éleveurs;
+j) 2 représentants des éducateurs canins, dont la formation est reconnue par le service;
+k) 1 représentant des milieux de défense des propriétaires de chiens.
 2 La commission désigne en son sein un vice-président.
 3 Elle peut en tout temps faire appel à des experts, en fonction des besoins.
 4 Elle se réunit aussi souvent que nécessaire, mais au minimum 2 fois par an, sur convocation de son président.
@@ -262,7 +262,7 @@ efficace aux salissures provoquées par les déjections canines, notamment, en d
 Chapitre VIII Dispositions administratives et émoluments
 Art. 30 Emoluments
 1 Le service perçoit pour toute autorisation, décision et intervention faite en application de la loi et du présent règlement un émolument qui est fixé au tarif temps-horaire prévu par le
-règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé(3) et ses services, du 22 août 2006.
+règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé(4) et ses services, du 22 août 2006.
 2 Les autorisations ne sont délivrées que contre paiement des émoluments administratifs.
 Art. 31 Accès aux banques de données
 1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de sécurité municipaux, la police et les collaborateurs du service
@@ -294,13 +294,16 @@ Entrée en vigueur
 
 15.09.2008
 11.11.2008
+10.03.2010
 18.05.2010
 
 01.10.2008
 11.11.2008
+01.06.2010
 18.05.2010
 
 Modifications :
 1. n. : 27/2m, 27/2n, 27/2o
 2. n.t. : rectification selon 7C/1, B 2 05 (23/2a)
-3. n.t. : rectification selon 7C/1, B 2 05 (30/1)
+3. n.t. : 2/1 phr. 1
+4. n.t. : rectification selon 7C/1, B 2 05 (30/1)
