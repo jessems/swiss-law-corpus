@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/176924/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/176925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
@@ -35,24 +35,25 @@ Art. 3 Composition
 1 La commission se compose de la manière suivante :
 a) 1 président n’appartenant pas aux cadres de l’administration cantonale genevoise;
 b) 4 représentants de l’administration cantonale (2), soit :
-– 1 représentant du département de l’instruction publique, de la culture et du sport (3),
-– 1 représentant du département de la sécurité, de la police et de l’environnement (3),
+– 1 représentant du département de l’instruction publique, de la culture et du sport (4),
+– 1 représentant du département de la sécurité, de la police et de l’environnement (4),
 – 1 représentant du département des constructions et des technologies de l'information (2),
 – 1 représentant du département de la solidarité et de l’emploi (2);
 c) 3 représentants de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
 e) 3 experts actifs dans les domaines de l’éducation, de la santé, de l’économie ou de la sociologie familiale.
 2 Le président et 2 membres élus par la commission constituent le bureau. Un membre au moins du bureau est choisi parmi les représentants de l’Etat.
-3 La commission est nommée pour une période de 4 ans par le Conseil d’Etat.
+3 La commission est nommée par le Conseil d’Etat. (3)
 4 La commission est rattachée administrativement à la direction générale de l’action sociale.
+5 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (3)
 Art. 4 Fonctionnement
 1 La commission se réunit en séance plénière aussi souvent que cela est nécessaire, mais au moins 3 fois par an.
 2 La commission s’organise librement. Elle peut créer des groupes de travail ayant une mission limitée dans le temps. En outre, elle peut également s’adjoindre des experts avec voix
 consultative.
 3 Le secrétariat de la commission est assuré par la direction générale de l’action sociale.
 4 Les services de l’Etat, des établissements et fondations de droit public sont tenus de prêter leur concours à la commission dans l’accomplissement de ses tâches.
-Art. 5 Rapports
-La commission présente un rapport annuel et, en cas de besoin, des rapports particuliers au Conseil d’Etat, spontanément ou sur mandat.
+Art. 5 (3) Rapports
+En cas de besoin, la commission présente des rapports particuliers au Conseil d’Etat, spontanément ou sur mandat.
 Art. 6 Budget
 Le budget de fonctionnement de la commission est inscrit au budget du département de la solidarité et de l’emploi (2).
 Art. 7 Entrée en vigueur
@@ -78,13 +79,16 @@ Entrée en vigueur
 
 01.03.2006
 30.05.2006
+10.03.2010
 18.05.2010
 
 09.03.2006
 30.05.2006
+01.06.2010
 18.05.2010
 
 Modifications :
 1. n.t. : 3/1b, 6
 2. n.t. : rectification selon 7C/1, B 2 05 (3, 6)
-3. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
+3. n. : 3/5; n.t. : 3/3, 5
+4. n.t. : rectification selon 7C/1, B 2 05 (3/1b)
