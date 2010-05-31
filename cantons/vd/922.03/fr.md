@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/119713/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/119720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "pdf"
 ---
 
-Adopté le 28.02.1989, entrée en vigueur le 19.05.1989 - Etat au 01.01.2009 (en vigueur)
+Adopté le 28.02.1989, entrée en vigueur le 19.05.1989 - Etat au 01.06.2010 (en vigueur)
 
 LOI
 sur la faune
@@ -669,13 +669,21 @@ L. faune
 Le Conseil d'Etat détermine les mesures pouvant faire l'objet d'une subvention et les conditions d'octroi A.
 
 Art. 61
-Indemnisation des dégâts: principe
+Indemnisation des dégâts : principe 6
 1
-Seuls peuvent être indemnisés par le fonds:
-1. les dégâts causés aux cultures, aux récoltes ou à la forêt par le gibier, le castor ou la marmotte;
-2. les dégâts causés aux animaux de rente par le lynx, la loutre, l'aigle ou le faucon pèlerin;
-3. les dégâts causés aux pâturages par des hardes de cerfs, chamois, bouquetins, troupes de chevreuils ou par le
-sanglier.
+Seuls peuvent être indemnisés par le fonds :
+1.
+2.
+3.
+4.
+
+les dégâts causés aux cultures, aux récoltes ou à la forêt par le gibier, le castor ou la marmotte ;
+les dégâts causés aux animaux de rente par le loup, le lynx, la loutre, l'aigle ou le faucon pèlerin ;
+les dégâts causés aux pâturages par des hardes de cerfs, chamois, bouquetins, troupes de chevreuils ou par le
+sanglier ;
+les frais occasionnés aux éleveurs liés à la prévention des dégâts du loup et du lynx, pour autant qu'ils ne soient
+pas indemnisés par la Confédération.
+
 2
 
 Ne sont pas indemnisés notamment:
@@ -747,15 +755,15 @@ a) mission générale
 Les agents de la police de la faune sont tenus de dénoncer à l'autorité compétente toutes les infractions à la législation sur
 la faune et sur la chasse qui parviennent à leur connaissance. Ils prennent toutes les mesures utiles pour établir les faits,
 identifier les délinquants et prévenir de nouvelles infractions.
-b) légitimation
-Art. 69
-1
-Ils doivent pouvoir justifier leur qualité s'ils en sont requis.
 
 Chasse et protection des animaux
 
 922.03
 
+b) légitimation
+Art. 69
+1
+Ils doivent pouvoir justifier leur qualité s'ils en sont requis.
 c) droit d'identification et de contrôle
 Art. 70
 1
@@ -766,7 +774,7 @@ le cadre de leur mission.
 Ils peuvent contrôler les armes et munitions, intercepter et visiter les véhicules, sacs et autres récipients pouvant servir à
 transporter des armes et munitions, ainsi que des animaux capturés ou abattus.
 d) séquestre
-Art. 71
+Art. 71 5
 1
 En cas de flagrant délit ou s'il y a péril en la demeure, tout agent de la police de la faune peut séquestrer provisoirement
 les objets provenant d'une infraction ou ayant servi à la commettre, ainsi que ceux qui peuvent être utiles à la découverte de
@@ -849,20 +857,20 @@ Les dispositions pénales de la loi fédérale sur la chasse Ademeurent réserv�
 La poursuite a lieu conformément à la loi sur les contraventions B.
 
 Art. 78
-Interdiction de chasser
+Interdiction de chasser 5
 1
 A titre de peine accessoire, le préfet ou le juge peut interdire la chasse, pour une durée d'un an au moins et de cinq ans au
 plus, à l'auteur d'une infraction grave ou d'infractions répétées à la présente loi.
-Art. 79
-Confiscation
-1
-La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application
-de l'article 58 du Code pénal suisse A.
 
 922.03
 
 L. faune
 
+Art. 79
+Confiscation
+1
+La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application
+de l'article 58 du Code pénal suisse A.
 Art. 80
 Confiscation du gibier
 1
@@ -917,7 +925,7 @@ Tableau des modifications ( LFaune )
 922.03
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.06.2010
 
 Loi sur la faune (LFaune)
 du 28.02.1989
@@ -1002,9 +1010,9 @@ Alinéa(s)
 
 922.03-03
 
-(RA/FAO 24.11.2006)
-
 modif. en
+
+(RA/FAO 24.11.2006)
 
 historique
 
@@ -1057,9 +1065,9 @@ Alinéa(s)
 
 922.03-04
 
-(RA/FAO 20.05.2008)
-
 modif. en
+
+(RA/FAO 20.05.2008)
 
 historique
 historique
@@ -1082,36 +1090,76 @@ Art.
 55
 57
 
-922.03-05
-
 Alinéa(s)
 
 En vigueur le
-
-Etat
-Modification
-Modification
-Modification
 
 1
 
-historique
-historique
-historique
+922.03-05
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
 
 (RA/FAO 16.06.2009)
 
-modif. en
-bloc le 19.05.2009
+historique
+historique
+historique
 
+ev le 01.01.2011
+
+(RA/FAO 27.04.2010)
+
+bloc le 19.05.2009
 Actes liés
 Art.
+71
+78
 
 Alinéa(s)
 
 En vigueur le
 
 Etat
+Abrogation
+Modification
+
+historique
+historique
+
+922.03-06
+
+modif. en
+
+(RA/FAO 30.03.2010)
+
+ev le 01.06.2010
+
+(RA/FAO 25/28.05.2010)
+
+bloc le 16.03.2010
+Actes liés
+Art.
+61
+61
+
+Alinéa(s)
+1 ch.2
+1 ch.4
+
+En vigueur le
+
+Etat
+Modification
+Introduction
+
+historique
+historique
 
 Tableau des commentaires (LFaune)
 
