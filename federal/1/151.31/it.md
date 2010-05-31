@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Ordinanza del 19 novembre 2003 sull'eliminazione di svantaggi nei confronti dei disabili (Ordinanza sui disabili, ODis)"
 short: "ODis"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20040101-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei disabili
 151.31
 
 (Ordinanza sui disabili, ODis)
-del 19 novembre 2003 (Stato 22 dicembre 2003)
+del 19 novembre 2003 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 in esecuzione della legge del 13 dicembre 20021 sui disabili (LDis),
@@ -40,7 +40,9 @@ l’esercizio dei diritti soggettivi e il principio della proporzionalità;
 
 c.
 
-i requisiti per garantire che l’edificazione o il rinnovo delle costruzioni o degli impianti di proprietà della Confederazione o da essa sussidiati siano conformi alle esigenze dei disabili;
+i requisiti per garantire che l’edificazione o il rinnovo delle costruzioni o
+degli impianti di proprietà della Confederazione o da essa sussidiati siano
+conformi alle esigenze dei disabili;
 
 d.
 
@@ -94,7 +96,8 @@ sono escluse le costruzioni e gli impianti che fanno parte delle infrastrutture 
 
 d.
 
-discriminazione (art. 6 e 8 cpv. 3 LDis): differenza di trattamento particolarmente marcata e grave con l’intenzione o la conseguenza di umiliare o emarginare un disabile;
+discriminazione (art. 6 e 8 cpv. 3 LDis): differenza di trattamento particolarmente marcata e grave con l’intenzione o la conseguenza di umiliare o
+emarginare un disabile;
 
 e.
 
@@ -146,11 +149,11 @@ f.
 prepara la legislazione federale nonché i rapporti e altri atti governativi
 federali in materia d’uguaglianza dei disabili;
 
-Eliminazione di svantaggi nei confronti dei disabili - O
-
-g.
+Eliminazione di svantaggi nei confronti dei disabili.O
 
 151.31
+
+g.
 
 si pronuncia su altri progetti legislativi e provvedimenti della Confederazione che concernono in modo particolare l’uguaglianza dei disabili;
 
@@ -160,7 +163,8 @@ esamina la legittimazione attiva delle organizzazioni di aiuto ai disabili;
 
 i.
 
-coordina le attività degli altri servizi specializzati dell’Amministrazione federale;
+coordina le attività degli altri servizi specializzati dell’Amministrazione
+federale;
 
 j.
 
@@ -206,15 +210,16 @@ d.
 
 figurano nell’allegato 1 della presente ordinanza.
 
-2 L’organizzazione che intende disporre della legittimazione attiva presenta una do-
+2 L’organizzazione
 
-manda di riconoscimento all’Ufficio per le pari opportunità dei disabili. La domanda
-contiene i documenti necessari per verificare le condizioni di cui al capoverso 1 lettere a–c.
+che intende disporre della legittimazione attiva presenta una
+domanda di riconoscimento all’Ufficio per le pari opportunità dei disabili. La
+domanda contiene i documenti necessari per verificare le condizioni di cui al capoverso 1 lettere a–c.
+
 3 L’organizzazione cui è riconosciuta la legittimazione attiva comunica senza indu-
 
 gio ogni cambiamento del suo scopo statutario, della sua forma giuridica o della sua
 designazione all’Ufficio per le pari opportunità dei disabili.
-
 4 L’Ufficio per le pari opportunità dei disabili controlla periodicamente che le orga-
 
 nizzazioni menzionate nell’allegato 1 continuino ad adempire le condizioni di legittimazione attiva. Se una di tali organizzazioni non adempie più le condizioni, il DFI
@@ -269,14 +274,15 @@ Spese determinanti
 
 1 L’onere massimo corrispondente al 5 per cento del valore assicurativo, di cui
 
-all’articolo 12 capoverso 1 LDis, è calcolato in base al valore assicurativo della costruzione prima del rinnovo.
+all’articolo 12 capoverso 1 LDis, è calcolato in base al valore assicurativo della
+costruzione prima del rinnovo.
 2 Sono considerate spese di rinnovo ai sensi dell’articolo 12 capoverso 1 LDis le
 
 spese preventivate senza tener conto di particolari provvedimenti per i disabili.
 
 4
 
-Eliminazione di svantaggi nei confronti dei disabili - O
+Eliminazione di svantaggi nei confronti dei disabili.O
 
 151.31
 
@@ -285,13 +291,10 @@ Prescrizioni applicabili alle costruzioni della Confederazione
 (art. 15 cpv. 2 LDis)
 
 Art. 8
-1 La norma SN 521 500/1988 «La costruzione adatta agli handicappati»3 è determi-
+1 La norma SIA 500 «Costruire senza barriere» è determinante per:3
 
-nante per:
-a.
-
-le unità amministrative che secondo l’articolo 6 dell’ordinanza del 14 dicembre 19984 sulla gestione immobiliare e la logistica della Confederazione sono competenti per la gestione immobiliare;
-
+a.4 le unità amministrative che secondo l’articolo 8 dell’ordinanza del 5 dicembre 20085 sulla gestione immobiliare e la logistica della Confederazione
+sono responsabili della gestione immobiliare;
 b.
 
 le unità amministrative che costruiscono o sussidiano immobili d’abitazione;
@@ -299,13 +302,13 @@ le unità amministrative che costruiscono o sussidiano immobili d’abitazione;
 c.
 
 le unità amministrative che versano aiuti finanziari o indennità secondo la
-legge del 5 ottobre 19905 sui sussidi.
+legge del 5 ottobre 19906 sui sussidi.
 
 2 Le unità amministrative di cui al capoverso 1 elaborano, ciascuna per il proprio
 
 ambito di competenza, un programma atto a rendere le costruzioni e gli impianti
 conformi alle esigenze dei disabili, nei limiti dei mezzi finanziari disponibili.
-3 Sono fatte salve le disposizioni dell’OTDis6.
+3 Sono fatte salve le disposizioni dell’OTDis7.
 
 Sezione 5: Prestazioni della Confederazione
 Art. 9
@@ -315,17 +318,16 @@ Servizio diretto al pubblico
 1 Quando forniscono un servizio diretto al pubblico, le unità amministrative centrali
 
 e decentralizzate dell’Amministrazione federale e le organizzazioni e imprese ai
-sensi dell’articolo 2 della legge federale del 21 marzo 19977 sull’organizzazione del
+sensi dell’articolo 2 della legge federale del 21 marzo 19978 sull’organizzazione del
 Governo e dell’Amministrazione (LOGA) così come le organizzazioni e imprese
 titolari di una concessione federale prendono i provvedimenti edili e tecnici necessari per rendere le loro prestazioni accessibili ai disabili.
 2 In particolare, muniscono i loro apparecchi automatici di dispositivi adeguati affin-
 
 ché i disabili li possano utilizzare.
-
 3 Forniscono la necessaria assistenza ai disabili che, per la natura della loro disabi-
 
 lità, non possono utilizzare autonomamente i dispositivi tecnici ausiliari.
-4 Sono fatte salve le disposizioni dell’OTDis8.
+4 Sono fatte salve le disposizioni dell’OTDis9.
 
 3
 4
@@ -333,9 +335,12 @@ lità, non possono utilizzare autonomamente i dispositivi tecnici ausiliari.
 6
 7
 8
+9
 
-Può essere ordinata presso Procap Associazione svizzera degli invalidi ASIV, casella
-postale, 4601 Olten; e-mail: bauen@procap.ch.
+Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
+Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
 RS 172.010.21
 RS 616.1
 RS 151.34
@@ -352,22 +357,23 @@ Art. 10
 
 Prestazioni su Internet
 
-1 L’informazione, le possibilità di contatto e le operazioni proposte su Internet de-
+1 L’informazione,
 
-vono essere accessibili alle persone audiolese, ipovedenti, affette da disturbi del linguaggio o da disturbi motori. A tale scopo, le offerte devono essere conformi alle
+le possibilità di contatto e le operazioni proposte su Internet
+devono essere accessibili alle persone audiolese, ipovedenti, affette da disturbi del
+linguaggio o da disturbi motori. A tale scopo, le offerte devono essere conformi alle
 norme informatiche internazionali, segnatamente alle direttive che disciplinano
 l’accessibilità dei siti Internet, pubblicate dal Consorzio World Wide Web (W3C), e,
 sussidiariamente, alle norme informatiche nazionali.
 
-2 Le seguenti unità amministrative e organi emanano le direttive necessarie allo sco-
+2 Le seguenti unità amministrative e organi emanano le direttive necessarie allo
 
-po:
-
+scopo:
 a.
 
 il Consiglio informatico della Confederazione ai sensi dell’articolo 11
-dell’ordinanza del 26 settembre 20039 sull’informatica nell’Amministrazione federale e la Cancelleria federale, per le unità amministrative di cui
-all’articolo 2 capoverso 1 LOGA10;
+dell’ordinanza del 26 settembre 200310 sull’informatica nell’Amministrazione federale e la Cancelleria federale, per le unità amministrative di cui
+all’articolo 2 capoverso 1 LOGA11;
 
 b.
 
@@ -386,10 +392,12 @@ Provvedimenti speciali a favore delle persone affette da disturbi
 del linguaggio, audiolese o ipovedenti
 (art. 14 cpv. 1 LDis)
 
-Le unità amministrative, organizzazioni e imprese ai sensi dell’articolo 2 LOGA11
+Le unità amministrative, organizzazioni e imprese ai sensi dell’articolo 2 LOGA12
 prendono, su richiesta di una persona affetta da disturbi del linguaggio, audiolesa o
 ipovedente, le necessarie disposizioni affinché tale persona possa incontrare il
-rappresentante competente dell’autorità e comunicare con lui. Tali disposizioni vanno prese entro un termine che tenga conto dell’urgenza e delle circostanze del caso.
+rappresentante competente dell’autorità e comunicare con lui. Tali disposizioni
+vanno prese entro un termine che tenga conto dell’urgenza e delle circostanze del
+caso.
 
 Sezione 6: Provvedimenti nel settore del personale federale
 (art. 13 LDis)
@@ -402,20 +410,22 @@ Adeguamento dell’ambiente professionale
 
 datore di lavoro prende i necessari provvedimenti per adeguare l’ambiente
 professionale alle esigenze dei suoi impiegati disabili, segnatamente per quanto concerne:
-a.
 
-9
 10
 11
+12
 
 6
 
-la sistemazione dei locali di lavoro;
 RS 172.010.58
 RS 172.010
 RS 172.010
 
-Eliminazione di svantaggi nei confronti dei disabili - O
+Eliminazione di svantaggi nei confronti dei disabili.O
+
+a.
+
+la sistemazione dei locali di lavoro;
 
 b.
 
@@ -470,10 +480,12 @@ audiolese o ipovedenti
 scolarizzazione di base:
 a.
 
+prendono i necessari provvedimenti, a livello personale e organizzativo,
+affinché i fanciulli e gli adolescenti affetti da disturbi del linguaggio, audiolesi o ipovedenti possano seguire l’insegnamento dispensato nelle classi
+regolari;
+
 b.
 
-prendono i necessari provvedimenti, a livello personale e organizzativo,
-affinché i fanciulli e gli adolescenti affetti da disturbi del linguaggio, audiolesi o ipovedenti possano seguire l’insegnamento dispensato nelle classi regolari;
 offrono ai fanciulli e agli adolescenti non affetti da disturbi del linguaggio,
 non audiolesi o non ipovedenti un insegnamento del linguaggio dei segni o
 della scrittura braille.
@@ -481,16 +493,19 @@ della scrittura braille.
 2 La Confederazione può accordare aiuti finanziari alle organizzazioni e agli istituti a
 
 scopo non lucrativo d’importanza nazionale che:
+
+7
+
+151.31
+
+Diritti fondamentali
+
 a.
 
 prestano l’assistenza necessaria alle persone affette da disturbi del linguaggio, audiolese o ipovedenti affinché possano comunicare fra loro e con le
 altre persone;
-7
 
-151.31
 b.
-
-Diritti fondamentali
 
 partecipano alla formazione di assistenti specializzati nella comunicazione
 con le persone affette da disturbi del linguaggio, audiolese o ipovedenti.
@@ -545,8 +560,8 @@ Progetti pilota d’integrazione professionale
 (art. 17 LDis)
 
 1 La Confederazione può in particolare concedere aiuti finanziari a progetti pilota di
-durata limitata che:
 
+durata limitata che:
 a.
 
 permettono d’integrare i disabili nei processi di lavoro;
@@ -566,6 +581,8 @@ permettono di sperimentare forme di collaborazione fra disabili e non disabili.
 
 2 L’aiuto finanziario è concesso unicamente se il progetto pilota:
 
+8
+
 a.
 
 ha un impatto che perdura oltre il periodo di versamento dell’aiuto;
@@ -578,30 +595,26 @@ c.
 
 presenta un carattere sperimentale.
 
+Eliminazione di svantaggi nei confronti dei disabili.O
+
 Art. 19
+
+151.31
 
 Contributo autonomo
 
 Gli aiuti finanziari ai sensi della presente ordinanza sono versati soltanto se i Cantoni, le collettività od organizzazioni responsabili forniscono ai progetti in questione
 un contributo proprio ragionevolmente esigibile.
-8
-
-Eliminazione di svantaggi nei confronti dei disabili - O
-
 Art. 20
-
-151.31
 
 Presentazione della domanda
 
 1 La domanda di aiuto finanziario ai sensi della presente ordinanza va indirizzata
 
 all’Ufficio per le pari opportunità dei disabili.
+2 L’Ufficio per le pari opportunità dei disabili stabilisce per ogni anno i termini di
 
-2 L’Ufficio per le pari opportunità dei disabili stabilisce per ogni anno il termine di
-
-presentazione. Le domande che pervengono dopo tale termine sono trattate nell’anno
-seguente.
+presentazione.13
 3 Alla domanda si allega:
 
 a.
@@ -655,7 +668,17 @@ con un importo forfetario o proporzionale alle spese. Se è proporzionale alle s
 se ne fissa in anticipo l’importo massimo.
 2 L’aiuto finanziario è corrisposto sotto forma di versamento unico o periodico.
 
+13
+
+Nuovo testo giusta il n. I dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
+
+9
+
+151.31
 Art. 23
+
+Diritti fondamentali
 
 Decisione
 
@@ -666,18 +689,10 @@ Art. 24
 Sorveglianza e resoconto
 
 1 L’Ufficio per le pari opportunità dei disabili sorveglia l’esecuzione del progetto.
-
-9
-
-151.31
-
-Diritti fondamentali
-
 2 Il richiedente informa regolarmente l’Ufficio per le pari opportunità dei disabili
 
 sullo svolgimento del progetto e consegna un rapporto finale, al più tardi tre mesi
 dopo la conclusione dei lavori.
-
 3 L’Ufficio per le pari opportunità dei disabili emana istruzioni sulla stesura del rap-
 
 porto.
@@ -704,10 +719,11 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 10
 
-Eliminazione di svantaggi nei confronti dei disabili - O
-
 151.31
-Allegato 1
+
+Eliminazione di svantaggi nei confronti dei disabili.O
+
+Allegato 114
 (art. 5)
 
 Organizzazioni cui è riconosciuta la legittimazione attiva
@@ -724,20 +740,25 @@ Organizzazioni cui è riconosciuta la legittimazione attiva
 11.
 12.
 
+14
+
 Aiuto Reciproco Svizzero Andicap (AGILE)
-Federazione ticinese per l’integrazione degli andicappati (FTIA)
+Federazione ticinese integrazione andicap (FTIA)
 pro audito schweiz
 PRO INFIRMIS
 Procap
-Federazione svizzera per l’integrazione degli handicappati (FSIH)
+Integration Handicap – Federazione svizzera per l’integrazione degli handicappati
 Associazione svizzera dei paraplegici (SPA)
 Federazione svizzera dei ciechi e deboli di vista (FSC)
 Unione svizzera dei ciechi Aiuto reciproco di ciechi e ipovedenti (USC)
-Unione centrale svizzera per il bene dei ciechi (UCBC)
+Unione centrale svizzera per il bene dei ciechi (UBCB)
 Associazione Svizzera per organizzazioni a favore delle persone audiolese
 (Sonos)
 Fondation en faveur d’un environnement architectural adapté aux
 handicapés
+
+Nuovo testo giusta il n. II dell’O del 28 apr. 2010, in vigore dal 1° giu. 2010
+(RU 2010 1737).
 
 11
 
@@ -750,31 +771,10 @@ Allegato 2
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
+…15
 
-1. Ordinanza del 14 dicembre 199812 sulla gestione immobiliare
-e la logistica della Confederazione
-Art. 3a cpv. 1
-...
-
-2. Ordinanza del 28 giugno 200013 sull’organizzazione del
-Dipartimento federale dell’interno
-Art. 3 rubrica
-...
-Art. 3a
-...
-
-3. Ordinanza del 26 aprile 199314 sul diritto d’autore
-
-Capitolo 2a: ...
-Art. 17a
-...
-
-12
-13
-14
+15
 
 12
 
-RS 172.010.21. La modificazione qui appresso è stata inserita nell'O menzionata.
-RS 172.212.1. Le modificazioni qui appresso sono state inserite nell'O menzionata.
-RS 231.11. Le modificazioni qui appresso sono state inserite nell'O menzionata.
+La modifica può essere consultata alla RU 2003 4501.
