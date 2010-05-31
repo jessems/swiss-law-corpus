@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d’application de la loi sur la promotion de l’agriculture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178242/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/178243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la loi),
 arrête :
 
@@ -63,8 +63,8 @@ e) tout autre expert, en fonction des besoins.
 7 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
 8 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par la direction générale.
 Art. 3 Commission d'attribution du fonds de compensation agricole
-1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat pour une
-période de 4 ans, avant le 30 juin de l'année suivant le début de la législature et comprend :
+1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat, et
+comprend :(6)
 a) 1 représentant de la direction générale (3), qui la préside;
 b) 1 représentant de la grande culture;
 c) 1 représentant de l'élevage;
@@ -100,7 +100,7 @@ Art. 5A (5) Projets novateurs
 4 Les modalités de traitement des dossiers et d'octroi des subventions sont réglées par voie de directive.
 Art. 6 Sensibilisation et éducation à l'agriculture et à l'alimentation
 
-1 La direction générale (3) collabore avec le département de l'instruction publique, de la culture et du sport (7), en vue de la prise en compte des rôles et fonctions de l'agriculture dans
+1 La direction générale (3) collabore avec le département de l'instruction publique, de la culture et du sport (8), en vue de la prise en compte des rôles et fonctions de l'agriculture dans
 les programmes d'étude des disciplines scolaires concernées, de la promotion d'une alimentation saine et équilibrée et du développement du goût.
 2 Elle encourage les activités éducatives touchant à l'agriculture, en particulier celles liées à la découverte des tâches agricoles, aux méthodes de production et de distribution des
 produits agricoles et au métier d'agriculteur, notamment par le biais de visites d'exploitations agricoles.
@@ -222,14 +222,14 @@ Section 3 Désendettement
 Art. 21 Limite d'intervention
 1 Des prêts peuvent être accordés pour convertir des dettes portant intérêt, si ces dernières s'élèvent à 70% au moins de la valeur de rendement.
 2 A la suite de l'octroi des prêts, les dettes portant intérêt ne peuvent pas être abaissées en dessous d'un montant représentant le 50% de la valeur de rendement.
-3 L'article 22A demeure entièrement réservé. (6)
+3 L'article 22A demeure entièrement réservé. (7)
 Art. 22 Subvention assortie au désendettement
 1 Une subvention annuelle peut être assortie aux prêts, afin de couvrir tout ou partie de la différence entre la charge financière avant l'octroi de l'aide et celle en résultant, à la condition
 que cette dernière soit supérieure.
 2 Le montant de cette subvention peut être revu si un changement est intervenu depuis son octroi, en particulier en raison d'une modification des taux hypothécaires.
 3 Le montant du remboursement annuel des prêts est déduit de la subvention.
 4 En sus, une subvention peut également couvrir tout ou partie des frais de constitution de garantie. (5)
-Art. 22A(6) Désendettement lié à des dommages naturels exceptionnels
+Art. 22A(7) Désendettement lié à des dommages naturels exceptionnels
 1 Si un exploitant ne peut raisonnablement faire face à ses engagements financiers résultant de dommages causés par des événements naturels exceptionnels, un prêt et/ou une
 allocation à des tiers peuvent lui être accordés de manière à éviter un accroissement de son endettement.
 2 Est considéré comme exceptionnel l'événement naturel caractérisé par des données divergentes d'en principe au moins 30% par rapport aux normales saisonnières des 3 années
@@ -417,7 +417,7 @@ b) pour les prêts :
 
 4° au-delà de 500 000 F
 
-500 F (6)
+500 F (7)
 
 2 Lorsque le traitement d'une demande de contributions ou de prêts nécessite des démarches administratives complémentaires, du fait notamment d'indications incomplètes ou
 inexactes, de retard dans le dépôt de la requête ou de modifications par rapport au projet initial déposé, la direction générale (3) peut percevoir un émolument de 50 F à 500 F au
@@ -431,7 +431,7 @@ d) le règlement concernant la station phytosanitaire cantonale, du 3 décembre 
 e) le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 3 juillet 1996. (5)
 Art. 48 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2005.
-Art. 49(6) Dispositions transitoires
+Art. 49(7) Dispositions transitoires
 Modification du 24 mars 2010
 
 Les demandes de soutiens financiers fondées sur les articles 21, alinéa 3, et 22A, relatives à la situation de sécheresse 2009, doivent être déposées auprès de la direction générale au
@@ -464,7 +464,9 @@ Modifications :
 07.10.2009 15.10.2009
 n.t. : 3/4, 4/1, 4/3, 11/1, 19, 26/1, 26/3, 27, 34, section 2 du chap. VI, 46/1;
 a. : 9/2, 23/2, 46/2 (d. : 46/3 >> 46/2)
-6. n. : 21/3, 22A, 49; n.t. : 46/1
+6. n.t. : 3/1 phr. 1
+10.03.2010 01.06.2010
+7. n. : 21/3, 22A, 49; n.t. : 46/1
 24.03.2010 01.04.2010
-7. n.t. : rectification selon 7C/1, B 2 05 (6/1)
+8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
 18.05.2010 18.05.2010
