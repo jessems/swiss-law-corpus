@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15"
-title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des établissements hospitaliers"
+title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175939/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31466"
 format: "pdf"
 ---
 
 Loi concernant le traitement et les diverses
 prestations alloués aux membres du personnel
-de l’Etat et des établissements hospitaliers(2)
+de l'Etat, du pouvoir judiciaire et des
+établissements hospitaliers(31)
 (LTrait)
 
 B 5 15
@@ -24,12 +25,14 @@ Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Titre I(2) Champ d’application
-Art. 1 (24) Champ d’application
-1 La présente loi concerne la rémunération des membres du personnel de l'Etat de Genève, y compris le personnel des établissements publics médicaux et les fonctions qui relèvent
-de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008. (31)
-2 Les fonctionnaires de police sont soumis à la présente loi, dans les limites de l'article 44 de la loi sur la police, du 26 octobre 1957.
-3 Les fonctionnaires de la prison sont soumis à la présente loi, sous réserve des dispositions particulières de la loi sur l'organisation et le personnel de la prison, du 21 juin 1984. (31)
-4 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis. (31)
+Art. 1 (35) Champ d’application
+1 La présente loi concerne la rémunération des membres du personnel de l’Etat de Genève, y compris :
+a) le personnel du pouvoir judiciaire;
+b) le personnel des établissements publics médicaux;
+c) les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008;
+d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
+2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
 
 Titre II(2) Traitement
 Chapitre I Détermination
@@ -758,8 +761,9 @@ soumis à l’approbation du Conseil d’Etat.
 Art. 5 (7) Acte d’engagement ou de nomination
 L’autorité ou l’organe de nomination fixe la rémunération des membres du personnel dans un acte d’engagement ou de nomination, en application de l’échelle des traitements, du
 tableau de classement des fonctions et des principes posés à l’article 11.
-Art. 6 (2) Autorité ou organe d’engagement ou de nomination
-L’autorité d’engagement et de nomination est le Conseil d’Etat et, pour les établissements hospitaliers, la commission administrative de l’établissement.
+Art. 6 (31) Autorité ou organe d’engagement ou de nomination
+L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement, pour le pouvoir judiciaire, la commission de gestion du pouvoir judiciaire et, pour les établissements
+hospitaliers, la commission administrative de l'établissement.
 Art. 7 (2) Temps partiel
 1 Les membres du personnel qui ne doivent qu’une partie de leur temps à leur fonction ou qui sont autorisés à exercer d’autres activités pendant la durée de l’horaire officiel de travail
 ne reçoivent qu’une fraction du traitement annuel auquel ils auraient droit s’ils étaient soumis à l’horaire complet.
@@ -784,9 +788,9 @@ Art. 11(7) Traitement initial
 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la
 personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle
 antérieure à l’engagement. (19)
+
 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification
 professionnelle sont réservées.
-
 Art. 12(2) Augmentations annuelles
 1 Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est
 rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.(7)
@@ -873,9 +877,9 @@ Chapitre III Autres prestations
 Art. 20(2) Gratification pour années de service
 1 Les membres du personnel reçoivent, après 25 ans de service, une gratification de 2 000 F. Une nouvelle gratification de 2 000 F leur est versée après 30 ans de service. (13)
 2 Les années de service sont comptées conformément aux dispositions de l’article 17.
+
 3 Au 1 er janvier 1990, tous les membres du personnel qui ont plus de 25 ans de service reçoivent une gratification de 2 000 F. (13)
 Art. 21(30) Allocation à la naissance
-
 Les membres du personnel reçoivent une allocation de 500 F lors de la naissance ou de l’adoption de chacun de leurs enfants, sans préjudice des prestations prévues par la loi sur les
 allocations familiales, du 1er mars 1996.
 Art. 22(26) Prestations aux survivants
@@ -897,7 +901,7 @@ Titre IV(2) Corps enseignant primaire et secondaire
 Chapitre I Dispositions générales
 Art. 25(2) Généralités
 1 Les traitements du corps enseignant sont établis suivant le nombre de leçons hebdomadaires, groupées par poste. Les postes sont fixés par le département de l’instruction publique,
-de la culture et du sport(32).
+de la culture et du sport(34).
 2 Les traitements des postes à temps partiel sont proportionnels à ceux des postes à temps complet. (21)
 3 Le traitement initial fixé par le règlement tient compte de l'expérience professionnelle antérieure à l'engagement lorsque celle-ci est jugée utile à l'enseignement, ainsi que des années
 consacrées à l'éducation des enfants, par l'octroi de la contre-valeur d'une ou de plusieurs augmentations annuelles. Il tient également compte de l'absence des titres requis par la
@@ -947,10 +951,10 @@ Art. 43(2) Règlements d’application
 Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 Art. 44(2) Clause abrogatoire
 1 La loi accordant diverses prestations aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 7 juin 1968, est abrogée.
+
 2 La loi accordant des allocations provisionnelles aux magistrats, au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 26 mai 1973, est abrogée.
 3 La loi accordant une allocation de vie chère aux magistrats et au personnel de l’Etat, ainsi qu’au personnel des établissements hospitaliers, du 30 janvier 1970, est abrogée.
 4 Les articles 44 à 50, 56 et 57 de la loi sur l’université, du 26 mai 1975, sont abrogés.
-
 5 La loi sur les augmentations annuelles dues aux membres du personnel de l'Etat ainsi que sur la progression de la prime de fidélité, du 26 juin 2004, est abrogée. (29)
 Art. 45(18) Entrée en vigueur
 La présente loi entre en vigueur le 1 er janvier 1974.
@@ -966,12 +970,16 @@ RSG
 
 Intitulé
 
-Date d'adoption Entrée en vigueur
-
 B 5 15
 
-L concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et
-des établissements hospitaliers
+L concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
+pouvoir judiciaire et des établissements hospitaliers
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 21.12.1973
 
@@ -1051,12 +1059,18 @@ des établissements hospitaliers
 01.01.2009
 
 25.06.2009
+26.06.2009
 17.12.2009
+18.03.2010
 18.05.2010
+27.05.2010
 
 25.08.2009
+01.06.2010
 16.02.2010
+01.06.2010
 18.05.2010
+01.06.2010
 
 Modifications :
 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32;
@@ -1101,5 +1115,8 @@ a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 
 n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1;
 a. : 17/4, 19
 30. n.t. : 21
-31. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
-32. n.t. : rectification selon 7C/1, B 2 05 (25/1)
+31. n.t. : intitulé de la loi, 1/1, 6
+32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1
+33. n.t. : 1
+34. n.t. : rectification selon 7C/1, B 2 05 (25/1)
+35. n.t. : rectification selon 216A/3a, B 1 01 (1)
