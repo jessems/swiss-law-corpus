@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2010-05-06"
-source: "https://www.lexfind.ch/tolv/175003/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/175004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -328,8 +328,31 @@ Art. 44 Frais
 1 Les frais d'intervention des autorités et les frais de remise en état sont à la charge du perturbateur par comportement et, subsidiairement, à la charge du perturbateur par situation.
 2 Le département détermine, par voie de décision, la clé de répartition entre les différents perturbateurs.
 
-Chapitre VIII Dispositions finales et transitoires
-Art. 45 Clause abrogatoire
+Chapitre VIII(3) Commission consultative pour la gestion du Rhône et de l’Arve
+Art. 45(3) Compétences
+Il est institué une commission consultative pour la gestion du Rhône et de l’Arve, dont les compétences sont les suivantes :
+a) suivre la planification et la mise en œuvre des mesures de gestion des barrages;
+b) émettre à l’attention des exploitants et des autorités des recommandations et des propositions en rapport avec la gestion des barrages et leurs impacts;
+c) prendre position sur les plans de gestion proposés par les exploitants.
+Art. 46(3) Composition
+La commission est constituée de :
+a) 4 représentants des collectivités publiques riveraines;
+b) 4 représentants des utilisateurs économiques du Rhône et de l’Arve;
+c) 4 représentants des milieux de la pêche et de protection de la nature.
+d) 1 à 2 représentants des exploitants bénéficiaires des concessions des barrages;
+e) le chef du service de l’écologie de l’eau;
+f) le responsable du service de la faune et de la pêche de la direction générale de la nature et du paysage.
+Art. 47(3) Organisation et fonctionnement
+1 La commission se réunit aussi souvent que nécessaire, mais au minimum une fois par an. Elle est présidée par un représentant de l’administration cantonale.
+2 La direction générale de l’eau assure le secrétariat de la commission.
+Art. 48(3) Rôle des exploitants des barrages
+Les exploitants des barrages sont tenus de fournir à la commission toutes les informations nécessaires à la compréhension des problématiques. Ils tiennent en particulier à jour un
+tableau de bord avec des indicateurs couvrant tous les domaines du développement durable.
+Art. 49(3) Rémunération
+Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
+
+Chapitre IX(3) Dispositions finales et transitoires
+Art. 50(3) Clause abrogatoire
 Sont abrogés :
 a) le règlement d'exécution de la loi sur les eaux, du 22 février 1989;
 b) le règlement concernant les hydrocarbures et liquides assimilés, du 7 octobre 1966;
@@ -337,7 +360,7 @@ c) le règlement fixant les émoluments perçus pour les contrôles d'assainisse
 d) le règlement d'application de la loi fédérale sur la protection des eaux, du 24 janvier 1973;
 e) le règlement instituant une commission cantonale de la protection des eaux, du 24 janvier 1973;
 f) le règlement sur les eaux résiduaires d'origine agricole, du 7 décembre 1973.
-Art. 46 Entrée en vigueur
+Art. 51(3) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -348,20 +371,24 @@ L 2 05.01
 
 R d’exécution de la loi sur les eaux
 
-Date d'adoption
-
-Entrée en vigueur
-
 15.03.2006
+
+Date d'adoption
 
 23.03.2006
 
+Entrée en vigueur
+
+1. n.t. : 7/6
+2. n.t. : 27/4
+3. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 45 >> 50) 45, ( d. : 46 >> 51) 46, 47, 48, 49
+
 21.08.2007
 28.04.2010
+10.03.2010
 
 01.10.2007
 06.05.2010
+01.06.2010
 
 Modifications :
-1. n.t. : 7/6
-2. n.t. : 27/4
