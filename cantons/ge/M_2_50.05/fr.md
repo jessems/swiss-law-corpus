@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2009-05-28"
-source: "https://www.lexfind.ch/tolv/179466/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/179467/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -35,13 +35,14 @@ Art. 3 Autorités compétentes
 présent règlement, sous réserve des compétences du département chargé du service de la consommation et des affaires vétérinaires.
 2 Les autorités cantonales compétentes peuvent, le cas échéant, collaborer avec le contrôle suisse du commerce des vins (CSCV) et d'autres organismes.
 Art. 4 Interprofession
-1 Au début de chaque législature, la communauté interprofessionnelle des vins de Genève (ci-après : l'Interprofession) communique au département le nom de ses représentants, au
-sens de l'article 6, alinéa 2, de la loi.
+1 La communauté interprofessionnelle des vins de Genève (ci-après : l'Interprofession) communique au département le nom de ses représentants, au sens de l'article 6, alinéa 2, de la
+loi.(1)
 2 L'Interprofession est consultée pour donner des avis et peut formuler des propositions sur toutes les questions relatives à la viti-viniculture, ainsi que sur tous les projets de
 modification de la législation et de la réglementation en la matière.
 3 Lorsqu'elle est saisie de tâches spécifiques par le département, un représentant de la direction générale assiste à ses travaux et tient un procès-verbal de ses séances. En fonction
 des objets traités, il peut être fait appel à des représentants des milieux de la consommation, de la restauration ou du service de la consommation et des affaires vétérinaires, lesquels
 sont habilités également à assister aux séances.
+4 Les membres de l’Interprofession sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 5 Commission consultative d'experts du cadastre viticole
 1 La commission consultative d'experts du cadastre viticole (ci-après : la commission du cadastre) est composée de :
 a) 5 viticulteurs répartis par région, soit 2 dont l'exploitation se situe sur la rive droite, 1 dans la région Arve-Lac et 2 dans la région Arve-Rhône;
@@ -53,6 +54,7 @@ a) les requêtes relatives aux nouvelles plantations et celles visant à modifie
 b) les dossiers portant sur l'introduction d'une parcelle dans la zone viticole protégée;
 c) les plans de délimitation des périmètres AOC Premier cru et ceux donnant droit à une mention régionale.
 4 La direction générale tient un procès-verbal de ses séances.
+5 Les membres de la commission du cadastre sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 6 Commission de dégustation des AOC
 1 La commission de dégustation des AOC (ci-après : la commission AOC) est composée de 9 membres et 9 suppléants, répartis de la manière suivante :
 a) 4 représentants de la production, dont l'un assume la présidence de la commission;
@@ -63,6 +65,7 @@ e) 1 personne choisie en fonction de ses connaissances en la matière.
 2 La commission AOC est compétente pour procéder à l'analyse et à la dégustation des vins destinés à être commercialisés avec la mention AOC. Elle procède également à la
 dégustation prévue dans le cadre du blocage-financement.
 3 Les membres de la commission AOC doivent disposer des connaissances nécessaires en la matière; la direction générale peut à cet effet organiser des cours de perfectionnement.
+4 Les membres de la commission AOC sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 7 Commission de dégustation chargée de procéder à la contre-expertise
 1 La commission de dégustation chargée de procéder à la contre-expertise (ci‑après : la commission de contre-expertise) est composée :
 a) d'un représentant de la direction générale qui la préside;
@@ -71,6 +74,7 @@ c) d'un représentant de l'Ecole d'ingénieurs de Changins ou de la Station féd
 d) d'un représentant des négociants en vins;
 e) d'un représentant de la production.
 2 Elle est chargée de déguster les vins lors de toute contestation relative à l'octroi de la mention AOC, en vertu de l'article 45, ou du blocage-financement, s'agissant de la dégustation.
+3 Les membres de la commission de contre-expertise sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 Art. 8 Définitions
 On entend par :
 a) exploitant : un producteur de raisins, propriétaire ou fermier, qui cède sa récolte à un encaveur;
@@ -92,13 +96,13 @@ Art. 10 Registre des vignes
 1 Le registre des vignes complète le plan et décrit les particularités des surfaces plantées en vigne ou en cours de reconstitution. Il est mis à jour annuellement.
 2 A cette fin, chaque exploitant doit fournir à la direction générale, sur une formule ad hoc, les données suivantes :
 a) son nom et celui du propriétaire foncier;
+
 b) les indications cadastrales (numéro de la parcelle, surface totale en ares, commune, lieu-dit);
 c) la surface plantée en vigne ou en reconstitution, en distinguant les parcelles destinées à une production vinicole ou non vinicole;
 d) l'année de plantation ou d'arrachage;
 e) l'appellation;
 f) le cépage;
 g) à des fins statistiques et techniques, le porte-greffe, le clone du cépage ainsi que celui du porte-greffe, le système de culture, le mode d'entretien du sol et d'autres informations
-
 diverses telles que les remaniements ou drainages effectués peuvent être demandés.
 3 Ces données doivent être communiquées au plus tard le 31 mars de chaque année. Passé ce délai, les déclarations ne sont plus prises en considération.
 4 La direction générale peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis.
@@ -173,12 +177,12 @@ Chapitre I Dispositions générales
 Art. 25 Classement des vins
 1 Les vins sont classés de la manière suivante :
 a) vins d'appellation d'origine contrôlée (AOC);
+
 b) vins de pays;
 c) vins de table.
 2 Les vins AOC se répartissent en deux catégories :
 a) les AOC Premier cru;
 b) l'AOC Genève.
-
 3 La vendange doit être logée et vinifiée dans des cuves séparées, selon sa classe, respectivement son appellation. Chaque cuve doit porter, de façon lisible, l'origine ou la provenance
 du vin contenu.
 Art. 26 Nom de commune ou de hameau
@@ -265,11 +269,11 @@ Art. 34 Méthodes de culture autorisées
 1 La densité de plantation doit s'élever à 4 000 pieds/hectare au minimum ou le système de conduite doit permettre d'obtenir un rapport feuille/fruit correspondant au minimum à 1 m 2
 de surface folière exposée (SFE) par kilo de raisin produit.
 2 La vigne doit être plantée et cultivée uniformément sur l'ensemble de la surface.
+
 Art. 35 Méthodes de vinification autorisées
 Seules les pratiques et traitements œnologiques figurant à l'annexe 1 de l'ordonnance du DFI sur les boissons alcooliques, du 23 novembre 2005, selon état au 1 er janvier 2009, sont
 admises pour les vins AOC, à l'exception de l'utilisation de morceaux de bois de chêne.
 Art. 36 Plafond limite de classement de la vendange
-
 1 Le plafond limite de classement est fixé annuellement par le Conseil d'Etat, au 30 juin, en fonction de la récolte et du marché, sur proposition de l'Interprofession.
 2 En faisant usage du plafond limite de classement, les rendements à l'unité de surface ne peuvent cependant excéder ceux fixés par l'ordonnance sur le vin.
 
@@ -345,11 +349,11 @@ périmètre et d'une proposition d'appellation.
 5 Toute modification des périmètres est soumise à la même procédure.
 Art. 53 Critères de délimitation
 1 Le périmètre nécessaire pour l'obtention d'une AOC Premier cru doit avoir en principe une surface totale minimale de 1 hectare, si possible d'un seul tenant.
+
 2 Seules peuvent être prises en considération les parcelles orientées du nord-est au nord-ouest en passant par le sud, à l'exclusion de celles qui sont orientées au nord.
 3 Le sol doit être favorable à la culture de la vigne.
 4 La délimitation du périmètre doit tenir compte de la configuration du terrain, des limites parcellaires ainsi que, si elles existent, des limites naturelles, telles que routes, ruisseaux,
 haies, bois ou ravins.
-
 5 Pour une désignation « côte », le vignoble doit présenter une pente moyenne minimale de 10%.
 6 Pour une désignation « coteau », le vignoble doit être situé sur le versant d'une colline reconnue comme telle par sa configuration géographique.
 Art. 54 Teneurs naturelles en sucre
@@ -498,16 +502,18 @@ autres cépages blancs et rouges
 
 2° vins mousseux
 a)
-b)
 
 cépages blancs
-cépages rouges
 
 112 hl/hectare°
+
+b)
+
+cépages rouges
+
 96 hl/hectare°
 
 Titre IV Contrôle de la vendange
-
 Chapitre I Dispositions générales
 Art. 62 Normes de référence
 1 La vendange s'exprime :
@@ -594,7 +600,6 @@ Chapitre V Opérations suivant la vendange
 Art. 75 Obligations de l'encaveur
 1 Pour chaque exploitant, l'encaveur doit :
 a) vérifier le respect des mesures relatives à la limitation de rendement à l'unité de surface et classer la vendange conformément aux exigences fixées pour chaque classe et
-
 appellation;
 b) établir une déclaration d'encavage sur le formulaire officiel.
 2 La déclaration d'encavage doit comprendre les éléments suivants :
@@ -677,12 +682,12 @@ Titre VI Economie viti-vinicole
 Chapitre I Gestion de la production
 Art. 86 Paiement à la qualité
 Le paiement de la vendange doit être effectué de manière à favoriser sa qualité.
+
 Art. 87 Stocks de vins
 1 Les encaveurs établissent annuellement, au 31 décembre, un inventaire des stocks de vins genevois.
 2 Tous les encaveurs domiciliés sur le territoire du canton ou en dehors de ce dernier sont soumis à cette déclaration obligatoire, dès qu'ils disposent de vins issus de vendanges
 genevoises.
 3 L'état des stocks doit être communiqué à la direction générale sur une formule ad hoc au plus tard le dernier jour du mois qui suit la date de référence de l'inventaire.
-
 4 Les données individuelles recueillies sont confidentielles et ne peuvent en aucun cas être transmises à des tiers.
 5 Une récapitulation globale, sans références personnelles, est remise aux organisations professionnelles intéressées et aux encaveurs soumis à la déclaration; elle peut être librement
 diffusée.
@@ -769,6 +774,7 @@ analyses de reconstitution, par interprétation
 
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
+
 a) si la valeur de l'expertise est inférieure ou égale
 à 1 000 F
 
@@ -779,14 +785,12 @@ b)
 270 F
 
 c)
+d)
 
 si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
 si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F
 
 400 F
-
-d)
-
 670 F
 
 si la valeur de l'expertise est supérieure à 10 000 F
@@ -894,10 +898,17 @@ M 2 50.05
 
 R sur la vigne et les vins de Genève
 
-Modification : néant
-
 Date d'adoption
-20.05.2009
 
 Entrée en vigueur
+
+20.05.2009
+
 28.05.2009
+
+10.03.2010
+
+01.06.2010
+
+Modifications :
+1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
