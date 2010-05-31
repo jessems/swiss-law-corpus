@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordinanza del 18 ottobre 2000 concernente il registro automatizzato delle misure amministrative (Ordinanza sul registro ADMAS)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20080101-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ amministrative
 741.55
 
 (Ordinanza sul registro ADMAS)
-del 18 ottobre 2000 (Stato 1° gennaio 2008)
+del 18 ottobre 2000 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104b della legge federale del 19 dicembre 19581
@@ -373,12 +373,14 @@ c.
 
 l’autorità competente ne notifica il decesso.
 
-Art. 12
+Art. 1229
 
 Trasferimento di dati da ADMAS in altri registri automatizzati
 
-Le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio e la
-revoca di licenze possono trasferire dati da ADMAS nelle proprie banche dati, purché ne garantiscano la protezione e la sicurezza e li utilizzino esclusivamente per:
+1 Le autorità cantonali e del Principato del Liechtenstein competenti per il rilascio e
+
+la revoca di licenze possono trasferire dati da ADMAS nelle proprie banche dati,
+purché ne garantiscano la protezione e la sicurezza e li utilizzino esclusivamente per:
 a.
 
 l’ammissione di persone alla circolazione stradale;
@@ -387,6 +389,12 @@ b.
 
 il rilascio di informazioni alle autorità preposte al perseguimento penale e
 alle autorità giudiziarie penali in merito ai precedenti di un conducente.
+
+2 I dati di ADMAS possono essere collegati, in forma anonimizzata, con i dati del
+
+sottoregistro per la valutazione degli incidenti stradali secondo l’articolo 1 lettera b
+dell’ordinanza del 14 aprile 201030 sul registro degli incidenti stradali (ORIS) al fine
+delle valutazioni di cui all’articolo 17 ORIS.
 
 Sezione 4: Diritto all’informazione
 Art. 13
@@ -410,23 +418,27 @@ vengano corretti, completati o rimossi dal registro. Esse devono presentare la r
 
 richieste di informazione e di correzione presentate da privati domiciliati
 all’estero sono inoltrate dall’Ufficio federale all’autorità che ha deciso per ultima.
-Art. 14
-
-Diritti e procedura
-
-La persona interessata può far valere il proprio diritto all’informazione e alla correzione dei dati nei confronti delle autorità cantonali competenti in virtù della legislazione cantonale applicabile.
 
 28
+29
+30
 
 6
 
 Abrogata dal n. I dell’O del 29 nov. 2006, con effetto dal 1° feb. 2007 (RU 2007 107).
+Nuovo testo giusta il n. I dell’O del 14 apr. 2010, in vigore dal 1° giu. 2010 (RU 2010 1655).
+RS 741.57
 
 O sul registro ADMAS
 
-Art. 15
+Art. 14
 
 741.55
+
+Diritti e procedura
+
+La persona interessata può far valere il proprio diritto all’informazione e alla correzione dei dati nei confronti delle autorità cantonali competenti in virtù della legislazione cantonale applicabile.
+Art. 15
 
 Comunicazione di dati ad autorità di polizia
 
@@ -464,10 +476,24 @@ protetti contro la perdita, il trattamento, la consultazione o la sottrazione da
 persone non autorizzate. Esse disciplinano in particolare l’accesso alle sedi in cui
 sono trattati i dati e controllano che i locali di lavoro non siano accessibili a persone
 non autorizzate.
-2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199329
+2 Per garantire la sicurezza dei dati si applicano l’ordinanza del 14 giugno 199331
 
 relativa alla legge federale sulla protezione dei dati e gli articoli 14 e 15
-dell’ordinanza del 23 febbraio 200030 sull’informatica nell’Amministrazione federale.
+dell’ordinanza del 23 febbraio 200032 sull’informatica nell’Amministrazione federale.
+
+31
+32
+
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003
+(RS 172.010.58).
+
+7
+
+741.55
+
+Circolazione stradale
+
 3 L’Ufficio federale dell’informatica e della telecomunicazione è responsabile per la
 
 manutenzione tecnica e per l’osservanza dei requisiti di sicurezza nonché per la
@@ -478,17 +504,6 @@ Aggiornamento automatico
 
 Nell’ambito del trattamento dei dati, sono automaticamente aggiornati i nomi degli
 utenti e la data delle operazioni da essi effettuate.
-29
-30
-
-RS 235.11
-[RU 2000 1227. RU 2003 3687 all. I 1]. Vedi ora l’O del 26 set. 2003 (RS 172.010.58).
-
-7
-
-741.55
-
-Circolazione stradale
 
 Sezione 6: Statistica
 Art. 20
@@ -502,29 +517,26 @@ Art. 21
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel registro ADMAS a fini statistici o di ricerca
-si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199331 sulla protezione dei dati e della legge federale del 9 ottobre 199232 sulla statistica federale.
+si basa sulle disposizioni della LPD, dell’ ordinanza del 14 giugno 199333 sulla protezione dei dati e della legge federale del 9 ottobre 199234 sulla statistica federale.
 
 Sezione 7: Disposizioni finali
 Art. 22
 
 Modifica del diritto vigente
 
-L’ordinanza del 27 ottobre 197633 sull’ammissione alla circolazione di persone e
-veicoli è modificata come segue:
-Art. 118 e 129
-Abrogati
+...35
 Art. 23
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-31
-32
 33
+34
+35
 
 8
 
 RS 235.11
 RS 431.01
-RS 741.51
+La modifica può essere consultata alla RU 2000 2800.

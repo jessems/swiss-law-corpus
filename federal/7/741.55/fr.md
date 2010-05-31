@@ -4,8 +4,8 @@ sr: "741.55"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/474"
 title: "Ordonnance du 18 octobre 2000 sur le registre automatisé des mesures administratives (Ordonnance sur le registre ADMAS)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20080101-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/474/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-474-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,13 +13,13 @@ format: "pdf"
 Ordonnance
 sur le registre automatisé des mesures administratives
 (Ordonnance sur le registre ADMAS)
-du 18 octobre 2000 (Etat le 1er janvier 2008)
+du 18 octobre 2000 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
-vu l’art. 104b de la loi fédérale du 19 décembre 1958
-sur la circulation routière (LCR)1,
-vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992
-sur la protection des données (LPD)2,
+vu l’art. 104b de la loi fédérale du 19 décembre 1958 sur la circulation routière
+(LCR)1,
+vu les art. 7, al. 2, 16, al. 2, et 36, al. 1, de la loi fédérale du 19 juin 1992 sur la
+protection des données (LPD)2,
 arrête:
 
 Section 1
@@ -56,6 +56,16 @@ c.
 
 l’établissement de la statistique des mesures administratives.
 
+Art. 3
+
+Définitions
+
+Dans la présente ordonnance, les termes énumérés ci-après signifient:
+a.
+
+enregistrer: saisir des données à l’écran (en ligne) ou les transmettre et les
+introduire automatiquement dans le registre (transfert de fichier);
+
 RO 2000 2800
 1
 RS 741.01
@@ -68,26 +78,12 @@ RS 235.1
 
 Circulation routière
 
-Art. 3
-
-Définitions
-
-Dans la présente ordonnance, les termes énumérés ci-après signifient:
-a.
-
-enregistrer:
-
-saisir des données à l’écran (en ligne) ou les transmettre et
-les introduire automatiquement dans le registre (transfert de
-fichier);
-
 b.
 
 éliminer:
 
 masquer toutes les données concernant une personne après
-l’écoulement de la durée d’enregistrement jusqu’à leur
-destruction lors de la mise à jour semestrielle d’ADMAS;
+l’écoulement de la durée d’enregistrement jusqu’à leur destruction lors de la mise à jour semestrielle d’ADMAS;
 
 c.
 
@@ -138,6 +134,13 @@ routière;
 
 c.3 l’Office de la circulation routière et de la navigation de l’armée, pour la
 délivrance et le retrait des permis de conduire militaires.
+2 Les autorités visées à l’al. 1 qui ne sont pas reliées directement (en ligne) à
+
+ADMAS peuvent obtenir, de la part des autorités de retrait compétentes, les renseignements figurant dans le registre qui sont nécessaires à l’accomplissement de leurs
+tâches légales.
+3 Les autorités ayant accès à ADMAS désignent les personnes habilitées à consulter
+
+les données.
 
 3
 
@@ -148,16 +151,9 @@ Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1
 
 O sur le registre ADMAS
 
-741.55
-
-2 Les autorités visées à l’al. 1 qui ne sont pas reliées directement (en ligne) à
-
-ADMAS peuvent obtenir, de la part des autorités de retrait compétentes, les renseignements figurant dans le registre qui sont nécessaires à l’accomplissement de leurs
-tâches légales.
-3 Les autorités ayant accès à ADMAS désignent les personnes habilitées à consulter
-
-les données.
 Art. 6
+
+741.55
 
 Octroi de l’autorisation d’accès
 
@@ -179,16 +175,18 @@ a.
 refus et retrait:
 1.4 du permis d’élève conducteur et du permis de conduire (art. 14, al. 2 et
 2bis, et 16 LCR),
-2.5 des autorisations délivrées aux moniteurs de conduite (art. 26 et 27 de
+5
+2. des autorisations délivrées aux moniteurs de conduite (art. 26 et 27 de
 l’O du 28 sept. 2007 sur les moniteurs de conduite6),
-7
-3. des autorisations de former des apprentis conducteurs de camions
+3.7 des autorisations de former des apprentis conducteurs de camions
 (art. 20 de l’O du 27 oct. 1976 réglant l’admission à la circulation routière; OAC);
 
 b.8 retrait du permis d’élève conducteur et du permis de conduire à titre préventif (art. 30 OAC);
 c.9 retrait du permis de conduire à l’essai avec prolongation de la période probatoire (art. 15a, al. 3, LCR);
 d.10 annulation du permis de conduire à l’essai (art. 15a, al. 4, LCR);
 e.11 interdiction de circuler (art. 19, al. 2 à 4, et 21 LCR, et art. 36 OAC);
+f.12 interdiction de faire usage d’un permis de conduire étranger (art. 45 OAC);
+g.13 avertissement (art. 16, al. 2, LCR);
 4
 5
 6
@@ -196,6 +194,9 @@ e.11 interdiction de circuler (art. 19, al. 2 à 4, et 21 LCR, et art. 36 OAC);
 8
 9
 10
+11
+12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5043).
@@ -210,6 +211,12 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1e
 (RO 2004 5073).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
 (RO 2004 5073).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
+(RO 2004 5073).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
+(RO 2004 5073).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
+(RO 2004 5073).
 
 3
 
@@ -217,8 +224,6 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1e
 
 Circulation routière
 
-f.12 interdiction de faire usage d’un permis de conduire étranger (art. 45 OAC);
-g.13 avertissement (art. 16, al. 2, LCR);
 h.14 prescription d’un examen médical ou psychologique (art. 7, al. 1, 9, al. 1,
 11a, 11b, al. 1, let. a et b, et 27, al. 1, OAC) dans le cadre d’une procédure
 administrative;
@@ -239,12 +244,8 @@ b.
 
 numéro de référence cantonal;
 
-c. et d. ...20
-e.
+c. et d.20 …
 
-11
-12
-13
 14
 15
 16
@@ -253,19 +254,25 @@ e.
 19
 20
 21
+22
 
 4
 
+e.
+
 données relatives au permis de conduire:
-1. ...21
+1.21 …
 2. genre de permis et catégorie(s);
 
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
-(RO 2004 5073).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
-(RO 2004 5073).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
-(RO 2004 5073).
+f.
+
+données relatives aux mesures:
+1. genre de mesure(s),
+2. durée (en mois) ainsi que début et fin de la (des) mesure(s),
+3. jusqu’à trois motifs de mesure,
+4. indication précisant si l’infraction a entraîné un accident de la circulation,
+5.22 …
+6. indication du genre de véhicule avec lequel l’infraction a été commise,
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
 (RO 2004 5073).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er déc. 2005
@@ -280,24 +287,15 @@ Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1e
 (RO 2007 107).
 Abrogées par le ch. I de l’O du 29 nov. 2006, avec effet au 1er fév. 2007 (RO 2007 107).
 Abrogé par le ch. I de l’O du 29 nov. 2006, avec effet au 1er fév. 2007 (RO 2007 107).
+Abrogé par le ch. I de l’O du 29 nov. 2006, avec effet au 1er fév. 2007 (RO 2007 107).
 
 O sur le registre ADMAS
 
-f.
-
 741.55
 
-données relatives aux mesures:
-1. genre de mesure(s),
-2. durée (en mois) ainsi que début et fin de la (des) mesure(s),
-3. jusqu’à trois motifs de mesure,
-4. indication précisant si l’infraction a entraîné un accident de la circulation,
-5. ...22
-6. indication du genre de véhicule avec lequel l’infraction a été commise,
 7. date de l’infraction,
 8. autorité de décision et date de la décision,
 9.23 indication précisant si l’infraction a été qualifiée de grave, de moyennement grave ou de légère;
-
 g.24 données personnelles des personnes domiciliées à l’étranger et données relatives aux mesures qui ont été prises à leur encontre;
 h.25 données personnelles des personnes qui ne disposent pas encore de permis et
 données relatives aux mesures qui ont été prises à leur encontre.
@@ -324,28 +322,6 @@ Elimination des mesures
 
 de conduite, les interdictions d’en faire usage et les interdictions de circuler sont
 éliminés d’ADMAS dix ans après leur échéance ou leur révocation; les autres mesures le sont cinq ans après être entrées en force.
-22
-23
-24
-25
-26
-
-Abrogé par le ch. I de l’O du 29 nov. 2006, avec effet au 1er fév. 2007 (RO 2007 107).
-Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2871).
-Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO
-2007 5043).
-Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008 (RO
-2007 5043).
-Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
-(RO 2007 107).
-
-5
-
-741.55
-
-Circulation routière
-
 2 L’annulation du permis de conduire à l’essai est éliminée dix ans après une nou-
 
 velle délivrance d’un permis de conduire.
@@ -358,23 +334,41 @@ Art. 11
 Elimination de toutes les données ADMAS concernant une personne
 
 Toutes les données concernant une personne sont éliminées d’ADMAS:
+
+23
+24
+25
+26
+
+Introduit par le ch. I de l’O du 28 avril 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 2871).
+Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5043).
+Introduite par le ch. I de l’O du 28 sept. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5043).
+Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
+(RO 2007 107).
+
+5
+
+741.55
 a.
+
+Circulation routière
 
 lorsque toutes les données relatives aux mesures la concernant ont été éliminées;
 
-b.
-
-...27
-
+b.27 …
 c.
 
 lorsque l’autorité compétente annonce le décès de la personne.
 
-Art. 12
+Art. 1228
 
 Reprise de données d’ADMAS dans d’autres registres automatisés
 
-Les autorités des cantons et de la Principauté de Liechtenstein compétentes en
+1 Les autorités des cantons et de la Principauté de Liechtenstein compétentes en
+
 matière de délivrance et de retrait de permis de conduire peuvent reprendre des
 données d’ADMAS dans leurs propres systèmes de données dans la mesure où elles
 en garantissent la protection et la sécurité et les utilisent exclusivement en vue de:
@@ -384,8 +378,14 @@ l’admission de personnes à la circulation routière;
 
 b.
 
-fournir aux autorités chargées des poursuites pénales et aux autorités judiciaires pénales des renseignements sur la réputation d’une personne en sa
+de la communication aux autorités de poursuite pénale et aux autorités judiciaires pénales de renseignements sur la réputation d’une personne en sa
 qualité d’automobiliste.
+
+2 Les données issues du registre ADMAS peuvent, sous une forme anonymisée, être
+
+recoupées avec celles du registre d’analyse des accidents de la route, conformément
+à l’art. 1, let. b, de l’ordonnance du 14 avril 2010 sur le registre des accidents de la
+route (ORAR)29, dans le but de procéder à des analyses selon l’art. 17 ORAR.
 
 Section 4
 
@@ -408,20 +408,25 @@ les renseignements dans les 30 jours à compter de la réception de la demande.
 
 rectifiées, complétées ou éliminées du registre. La requête doit être présentée par
 écrit à l’autorité compétente.
+4 Les demandes de renseignements et de rectification émanant de particuliers domi-
+
+ciliés à l’étranger sont transmises par l’Office fédéral à l’autorité ayant pris la dernière décision.
 27
+28
+29
 
 6
 
 Abrogée par le ch. I de l’O du 29 nov. 2006, avec effet au 1er fév. 2007 (RO 2007 107).
+Nouvelle teneur selon le ch. I de l'O du 14 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1655).
+RS 741.57
 
 O sur le registre ADMAS
 
-741.55
-
-4 Les demandes de renseignements et de rectification émanant de particuliers domi-
-
-ciliés à l’étranger sont transmises par l’Office fédéral à l’autorité ayant pris la dernière décision.
 Art. 14
+
+741.55
 
 Prétentions et procédure
 
@@ -469,6 +474,18 @@ Mesures organisationnelles et techniques
 traitement, consultation ou soustraction non autorisés, les autorités habilitées prennent les mesures organisationnelles et techniques requises, conformément aux dispositions en matière de protection des données. Elles réglementent notamment l’accès
 aux terminaux de données et assurent une protection efficace des locaux de travail
 contre les personnes non autorisées.
+2 L’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des don-
+
+nées30, de même que les art. 14 et 15 de l’ordonnance du 23 février 2000 sur
+l’informatique dans l’administration fédérale31, sont applicables en matière de
+garantie de sécurité des données.
+
+30
+31
+
+RS 235.11
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58)
 
 7
 
@@ -476,11 +493,6 @@ contre les personnes non autorisées.
 
 Circulation routière
 
-2 L’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des don-
-
-nées28, de même que les art. 14 et 15 de l’ordonnance du 23 février 2000 sur
-l’informatique dans l’administration fédérale29, sont applicables en matière de
-garantie de sécurité des données.
 3 L’Office fédéral de l’informatique et de la télécommunication est responsable de
 
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
@@ -509,8 +521,8 @@ Communication de données à des fins statistiques ou de recherche
 
 La communication de données figurant dans ADMAS à des fins statistiques ou de
 recherche est régie par les dispositions de la LPD et de l’ordonnance du 14 juin 1993
-relative à la loi fédérale sur la protection des données30 ainsi que par la loi du
-9 octobre 1992 sur la statistique fédérale31.
+relative à la loi fédérale sur la protection des données32 ainsi que par la loi du
+9 octobre 1992 sur la statistique fédérale33.
 
 Section 7
 
@@ -520,40 +532,19 @@ Art. 22
 
 Modification du droit en vigueur
 
-L’ordonnance du 27 octobre 1976 réglant l’admission des personnes et des véhicules
-à la circulation routière32 est modifiée comme suit:
-Art. 118 et 129
-Abrogés
-
-28
-29
-30
-31
-32
-
-8
-
-RS 235.11
-[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
-(RS 172.010.58)
-RS 235.11
-RS 431.01
-RS 741.51
-
-O sur le registre ADMAS
-
+…34
 Art. 23
-
-741.55
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-9
+32
+33
+34
 
-741.55
+8
 
-10
-
-Circulation routière
+RS 235.11
+RS 431.01
+La mod. peut être consultée au RO 2000 2800.
