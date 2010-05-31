@@ -1,0 +1,474 @@
+---
+jurisdiction: "OW"
+number: "454.111"
+title: "Ausführungsbestimmungen über den Kulturgüterschutz"
+lang: "de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/69967/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/13795"
+format: "pdf"
+---
+
+454.111
+Ausführungsbestimmungen
+über den Kulturgüterschutz
+vom 10. Mai 2010 (Stand 1. Juni 2010)
+Der Regierungsrat des Kantons Obwalden,
+in Ausführung des Bundesgesetzes über den Schutz der Kulturgüter bei
+bewaffneten Konflikten vom 6. Oktober 19661), der Verordnung über den
+Schutz der Kulturgüter bei bewaffneten Konflikten (Kulturgüterschutzverordnung, KGSV) vom 17. Oktober 19842), des Bundesgesetzes über den
+Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und
+Zivilschutzgesetz, BZG) vom 4. Oktober 20023) und der Verordnung über
+den Zivilschutz (Zivilschutzverordnung, ZSV) vom 5. Dezember 20034),
+gestützt auf Artikel 75 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai
+19685), Artikel 132 des Gesetzes betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches vom 30. April 19116), Artikel 23 der
+Denkmalschutzverordnung vom 30. März 19907), Artikel 3 Absatz 1 des
+Bevölkerungsschutzgesetzes
+vom
+22. Oktober
+20048)
+sowie
+Artikel 1 Buchstabe a und Artikel 4 Absatz 1 und Absatz 2 Buchstabe d
+des Zivilschutzgesetzes vom 22. Oktober 20049),
+beschliesst:
+1. Zweck und Anwendungsbereich
+Art. 1
+
+Zweck des Kulturgüterschutzes
+
+1
+
+Der Kulturgüterschutz bezweckt den Schutz und die Sicherung von
+Kulturgütern
+im
+Kanton
+einerseits
+vor
+und
+bei
+grossen
+Schadensereignissen und Katastrophen sowie anderseits bei bewaffneten
+Konflikten.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+SR 520.3
+SR 520.31
+SR 520.1
+SR 520.11
+GDB 101.0
+GDB 210.1
+GDB 451.21
+GDB 540.1
+GDB 543.1
+
+OGS 2010, 28
+
+454.111
+Art. 2
+
+Anwendungsbereich
+
+1
+
+Zu schützende und soweit möglich zu sichernde Kulturgüter sind
+namentlich:
+a.
+ortsfeste Kulturobjekte, die nach der Denkmalschutzverordnung
+geschützt sind, sowie die schutzwürdigen Bestandteile dieser;
+b.
+bedeutende bewegliche Kulturgüter des Kantons, der Gemeinden,
+der Korporationen, der öffentlich-rechtlich anerkannten Kirchen
+sowie ausnahmsweise von privaten Organisationen und Personen.
+2. Zuständige Behörden
+Art. 3
+
+Regierungsrat
+
+1
+
+Der Regierungsrat:
+a.
+genehmigt das Verzeichnis der zu schützenden und der zu
+sichernden
+Kulturgüter
+(Kantonales
+und
+nationales
+Kulturgüterinventar);
+b.
+erlässt nach Art. 21 Abs. 3 der Denkmalschutzverordnung die
+Schutzpläne der Kulturobjekte von regionaler und nationaler
+Bedeutung, auch unter Berücksichtigung der Anliegen des
+Kulturgüterschutzes;
+c.
+beschliesst die Errichtung und den Betrieb von Depots und von
+Kulturgüter-Schutzräumen zur Auslagerung und Aufbewahrung
+bedeutender beweglicher Kulturgüter, insbesondere von solchen der
+Kantonsbibliothek, des Staatsarchivs, des Historischen Museums
+und der kantonalen Kunstsammlung;
+d.
+beschliesst den Beizug von zivilen Organisationen und Fachkräften
+zugunsten von Aufgaben des Kulturgüterschutzes gemäss Art. 7 der
+Ausführungsbestimmungen über den Bevölkerungsschutz 10);
+e.
+koordiniert mit anderen Kantonen und dem Bund die Massnahmen
+des Kulturgüterschutzes sowie die Ausbildung des Fachpersonals;
+f.
+entscheidet über die Kostentragung für Massnahmen des Schutzes
+und der Sicherung von Kulturgütern zwischen dem Kanton, den
+Gemeinden, den Korporationen, den öffentlich-rechtlich anerkannten
+Kirchen sowie privaten Organisationen und Personen;
+g.
+kann mit öffentlichen Körperschaften sowie privaten Organisationen
+und Personen Vereinbarungen über den Schutz und die Sicherung
+bedeutender Kulturgüter abschliessen;
+10
+
+2
+
+GDB 540.111
+
+454.111
+h.
+
+kann im Hinblick auf den Schutz und die Sicherung von Kulturgütern
+der Kategorien A oder B nach Art. 132 des Gesetzes betreffend die
+Einführung des Schweizerischen Zivilgesetzbuches 11) Verfügungen
+zur Erhaltung von Kulturgütern anordnen und Dienstbarkeiten
+zugunsten des Kulturgüterschutzes errichten.
+
+Art. 4
+
+Bildungs- und Kulturdepartement
+
+1
+
+Das Bildungs- und Kulturdepartement:
+a.
+genehmigt
+in
+Absprache
+mit
+dem
+Sicherheitsund
+Justizdepartement die Konzepte sowie die Einsatzpläne zum Schutz
+und zur Sicherung von Kulturobjekten der Kategorien A und B;
+b.
+genehmigt
+in
+Absprache
+mit
+dem
+Bauund
+Raumentwicklungsdepartement die Pläne für die Auslagerung und
+Aufbewahrung bedeutender beweglicher Kulturgüter;
+c.
+bezeichnet eine oder einen Beauftragten des Kantons für den
+Kulturgüterschutz, welche oder welcher die Fachstelle für
+Kulturgüterschutz leitet;
+d.
+spezifiziert die Aufgaben und Befugnisse der Fachstelle für
+Kulturgüterschutz nach Art. 7 dieser Ausführungsbestimmungen.
+Art. 5
+
+Sicherheits- und Justizdepartement
+
+1
+
+Das Sicherheits- und Justizdepartement:
+a.
+stellt die Umsetzung der Vorgaben des Bundes über den
+Bevölkerungsschutz sowie die Vorbereitung kantonaler vorsorglicher
+Massnahmen sicher;
+b.
+koordiniert zusammen mit dem Bildungs- und Kulturdepartement die
+Vorbereitung und den Einsatz der Partnerorganisationen des
+Bevölkerungsschutzes und der Zivilschutzorganisationen für den
+Schutz und die Sicherung der Kulturgüter;
+c.
+entscheidet auf Antrag des Bildungs- und Kulturdepartements über
+die für den Kulturgüterschutz notwendigen Requisitionen nach Art. 8
+der Ausführungsbestimmungen über den Bevölkerungsschutz 12);
+d.
+sorgt in Zusammenarbeit mit der Fachstelle für Kulturgüterschutz für
+die Ausrüstung der Kulturgüterschutz-Einsatzformation und für die
+Beschaffung und Bewirtschaftung des Einsatzmaterials.
+
+11
+12
+
+GDB 210.1
+GDB 540.111
+3
+
+454.111
+Art. 6
+
+Bau- und Raumentwicklungsdepartement
+
+1
+
+Das Bau- und Raumentwicklungsdepartement stellt die für die
+Auslagerung und Aufbewahrung bedeutender beweglicher Kulturgüter
+notwendigen Depots zur Verfügung.
+Art. 7
+
+Fachstelle für Kulturgüterschutz
+
+1
+
+Die Fachstelle für Kulturgüterschutz ist das ausführende und beratende
+Organ im Bereich des Kulturgüterschutzes.
+2
+
+Sie hat insbesondere folgende Aufgaben:
+a.
+sie erstellt in Zusammenarbeit mit der Fachstelle für Kultur- und
+Denkmalpflege sowie den Eigentümerinnen und Eigentümern oder
+den Besitzerinnen und Besitzern von Kulturgütern das kantonale
+Kulturgüterinventar und bringt dieses in das nationale KGS-Inventar
+ein;
+b.
+sie bringt die Schutzzeichen des Kulturgüterschutzes nach den
+Vorgaben des Bundes an;
+c.
+sie erstellt, in Absprache mit der Eigentümer- oder Besitzerschaft
+und in Zusammenarbeit mit der Dienststelle für Zivilschutz, der
+Abteilung
+Militärund
+Bevölkerungsschutz,
+den
+Gemeindefeuerwehren und weiteren Partnerorganisationen sowie
+Fachleuten, für die Kulturobjekte der Kategorien A und B Konzepte
+zur Bewältigung von Schädigungen aus bewaffneten Konflikten
+sowie aus grossen Schadensereignissen und Katastrophen;
+d.
+sie entwickelt in Zusammenarbeit mit den vorgenannten Stellen,
+Organisationen und Fachleuten Sicherstellungsdokumentationen
+und Einsatzpläne zum Schutz und zur Sicherung der betroffenen
+Kulturgüter und überprüft diese periodisch;
+e.
+sie plant die Auslagerung von bedeutenden beweglichen
+Kulturgütern oder deren Schutz an Ort und Stelle und sie überwacht
+die Errichtung und den Betrieb von Depots und KulturgüterSchutzräumen;
+f.
+sie leitet im Rahmen der kantonalen Zivilschutzorganisation nach
+Art. 6 ff. der Ausführungsbestimmungen über den Zivilschutz die
+kantonale Kulturgüterschutz-Einsatzformation;
+g.
+sie wirkt an der fachgerechten Ausbildung der KulturgüterschutzEinsatzformation mit; sie erstellt für diese Ausbildungsunterlagen
+und sie sorgt in Zusammenarbeit mit der Fachstelle für Zivilschutz
+für deren Ausrüstung;
+
+4
+
+454.111
+h.
+
+i.
+k.
+
+sie plant, erstellt und aktualisiert die Ernstfall- bzw.
+Notfalldokumentationen in Sachen Schutz und Sicherung von
+Kulturgütern der Kategorien A und B nach Art. 10 der
+Ausführungsbestimmungen über den kantonalen Führungsstab 13);
+sie kann die Erstellung, die Erneuerung und den Unterhalt von
+baulichen oder technischen Schutzmassnahmen beratend begleiten;
+sie kann in Fachfragen die für Kulturgüter Verantwortlichen des
+Kantons, der Gemeinden und der anderen öffentlichen
+Körperschaften sowie die privaten Eigentümerinnen und Eigentümer
+oder Besitzerinnen und Besitzer von bedeutenden Kulturgütern
+beraten.
+
+3. Einsatz, Pflichten Dritter und Kostentragung
+Art. 8
+
+Kulturgüterschutz-Einsatzformation
+
+1
+
+Die
+Kulturgüterschutz-Einsatzformation
+Zivilschutzpflichtigen sowie externen Fachleuten.
+
+besteht
+
+aus
+
+2
+
+Soweit externe Fachleute, die nicht in einem öffentlich-rechtlichen
+Dienstverhältnis stehen, beigezogen werden, wird deren Entschädigung
+vom Regierungsrat gemäss Art. 12 des Behördengesetzes14) festgesetzt.
+Art. 9
+
+Pflichten Dritter
+
+1
+
+Bei grossen Schadensfällen und Katastrophen können betroffene
+Personen und private Organisationen gegen Entschädigung nach Art. 8
+des Bevölkerungsschutzgesetzes 15) zur Zusammenarbeit verpflichtet
+werden.
+Art. 10
+
+Requisition
+
+1
+
+Soweit in einem Einsatz eine Requisition notwendig ist, richtet sich das
+Requisitionsverfahren nach der Verordnung über die Requisition 16) sowie
+nach
+Art. 8
+der
+Ausführungsbestimmungen
+über
+den
+Bevölkerungsschutz17).
+
+13
+14
+15
+16
+17
+
+GDB 540.112
+GDB 130.4
+GDB 540.1
+SR 519.7
+GDB 540.111
+5
+
+454.111
+Art. 11
+
+Kostentragung
+
+1
+
+Die Kostentragung für Hilfeleistungen der KulturgüterschutzEinsatzformation richtet sich nach Art. 9 der Ausführungsbestimmungen
+über den Bevölkerungsschutz18).
+4. Zusammenarbeit und Information
+Art. 12
+
+Zusammenarbeit der Fachstelle mit anderen Stellen
+
+1
+
+Die Fachstelle für Kulturgüterschutz:
+a.
+ist der Fachdienst für Kulturgüterschutz im kantonalen Führungsstab
+(KFS); die oder der Beauftragte für Kulturgüterschutz nimmt im
+kantonalen Führungsstab Einsitz;
+b.
+kann der kantonalen Kulturpflegekommission 19) wichtige Fragen des
+Kulturgüterschutzes zur Begutachtung vorlegen;
+c.
+arbeitet mit der Fachstelle für Kultur- und Denkmalpflege
+zusammen;
+d.
+arbeitet mit den kantonalen und kommunalen Wehrdiensten und
+weiteren Organisationen des Bevölkerungs- und Zivilschutzes
+zusammen;
+e.
+arbeitet mit den Behörden und Fachstellen des Kulturgüterschutzes
+anderer Kantone und des Bundes sowie mit interessierten privaten
+Organisationen zusammen.
+Art. 13
+
+Information der Bevölkerung
+
+1
+
+Die zuständigen kantonalen und kommunalen Behörden unterrichten die
+Bevölkerung über die Ziele und Massnahmen des Kulturgüterschutzes
+und fördern das allgemeine Verständnis für die Bedeutung und den Wert
+der Kulturgüter.
+5. Schlussbestimmungen
+Art. 14
+1
+
+18
+19
+
+20
+
+6
+
+Änderung bisherigen Rechts
+
+...20)
+GDB 540.111
+Art. 24 Denkmalschutzverordnung (GDB 451.21), Art. 6 Bst. a Kulturverordnung
+(GDB 451.11)
+Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen
+
+454.111
+Art. 15
+1
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten am 1. Juni 2010 in Kraft.
+
+nachgeführt und können unter OGS 2010, 28 konsultiert werden
+7
+
+454.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+10.05.2010
+
+01.06.2010
+
+Erlass
+
+Erstfassung
+
+OGS 2010, 28
+
+8
+
+454.111
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+10.05.2010
+
+01.06.2010
+
+Erstfassung
+
+OGS 2010, 28
+
+9
