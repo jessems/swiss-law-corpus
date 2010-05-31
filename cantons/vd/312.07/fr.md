@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.07"
 title: "LOI sur l'exécution de la détention avant jugement"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/100f703d-2b9c-4e60-84b9-8b14be381182/html"
+version: "2010-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9e8c09eb-fda2-4426-b933-7a87e97662af/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24138"
 format: "portal-html"
 ---
@@ -71,15 +71,59 @@ décrète
 
 <sup>4</sup> Il veille à ce que les prescriptions relatives à l'exécution de la détention avant jugement soient observées.
 
-###### Art. 7 Etablissements de détention avant jugement[^7]
+<sup>5</sup> Il peut décider de confier à des entités publiques ou privées des tâches en lien avec l'assistance sociale dans les établissements de détention avant jugement.
+
+###### Art. 6a Convention[^7]
+
+<sup>1</sup> Les tâches déléguées font l'objet d'une convention entre l'Etat de Vaud et l'entité délégataire. La convention fixe les objectifs et prévoit les moyens d'en contrôler la réalisation.
+
+<sup>2</sup> Le chef du département auquel est rattaché le Service pénitentiaire est compétent pour conclure la convention.
+
+<sup>3</sup> L'entité délégataire remet chaque année au service en charge des affaires pénitentiaires un rapport décrivant précisément les tâches accomplies.
+
+<sup>4</sup> Le Service pénitentiaire s'assure que la convention est respectée et contrôle que les objectifs ont été remplis par l'entité délégataire. L'entité délégataire est tenue de fournir toutes les informations utiles à cet effet.
+
+###### Art. 6b Subventionnement[^8]
+
+<sup>1</sup> L'Etat peut octroyer une subvention à l'entité délégataire.
+
+<sup>2</sup> La subvention correspond à la différence entre les charges reconnues indispensables par l'Etat que l'entité délégataire supporte pour accomplir les tâches qui lui sont déléguées en vertu de la présente loi et les ressources propres dont cette entité dispose.
+
+###### Art. 6c Forme et compétence[^9]
+
+<sup>1</sup> La subvention est octroyée par convention ou, à défaut d'accord, par décision.
+
+<sup>2</sup> Le chef du département auquel est rattaché le Service pénitentiaire est compétent pour conclure la convention et à défaut, rendre la décision visée à l'alinéa 1er.
+
+###### Art. 6d Conditions et durée[^10]
+
+<sup>1</sup> A l'appui de sa demande de subvention, l'entité délégataire présente un budget analytique.
+
+<sup>2</sup> La convention ou la décision octroyant la subvention désigne les activités pour lesquelles elle sera employée et les conditions et charges auxquelles elle est soumise.
+
+<sup>3</sup> La subvention est accordée pour une période d'un an. Elle peut être renouvelée.
+
+###### Art. 6e Contrôle[^11]
+
+<sup>1</sup> L'entité délégataire remet chaque année au service en charge des affaires pénitentiaires un rapport décrivant précisément l'usage qu'elle a fait de la subvention ainsi que la comptabilité analytique de l'année écoulée.
+
+<sup>2</sup> Le Service pénitentiaire s'assure que la subvention a été utilisée de manière conforme à l'affectation convenue ou décidée et que les conditions et les charges prévues ont été respectées.
+
+<sup>3</sup> L'entité délégataire est tenue de fournir toutes informations utiles à cet effet.
+
+###### Art. 6f Révocation[^12]
+
+<sup>1</sup> En cas de violation par l'entité délégataire des conditions et charges posées par la convention ou la décision d'octroi, le chef du département auquel est rattaché le Service pénitentiaire peut révoquer la subvention et ordonner le remboursement de tout ou partie des montants déjà perçus.
+
+###### Art. 7 Etablissements de détention avant jugement[^13]
 
 <sup>1</sup> Les établissements pénitentiaires assurent la garde, l'hébergement et le traitement des détenus qui leur sont confiés. L'indépendance des instances responsables du traitement médical des détenus est garantie.
 
 <sup>2</sup> Dans le cadre de leur mission, ils veillent au respect de la dignité des détenus.
 
-<sup>3</sup> Un règlement[^8] précise le statut des détenus et le régime de détention qui leur est applicable.
+<sup>3</sup> Un règlement[^14] précise le statut des détenus et le régime de détention qui leur est applicable.
 
-###### Art. 8 Autres locaux de détention[^9]
+###### Art. 8 Autres locaux de détention[^15]
 
 <sup>1</sup> Les cellules des postes de gendarmerie ou de police peuvent accueillir provisoirement des détenus.
 
@@ -89,17 +133,19 @@ décrète
 
 <sup>4</sup> Dans le cadre de leur mission, ils veillent au respect de la dignité des détenus.
 
-###### Art. 9 Comité des visiteurs[^10]
+###### Art. 9 Comité des visiteurs[^16]
 
 <sup>1</sup> Le Comité des visiteurs, composé de députés nommés par le Grand Conseil et d'experts désignés par le Conseil d'Etat, inspecte tous les établissements dans lesquels sont placés les détenus dépendant des autorités vaudoises.
 
+<sup>1bis</sup> Le Comité des visiteurs a accès au dossier personnel des personnes détenues qui font appel à ses services. La personne détenue en est informée au préalable et peut s'opposer à cet accès, si elle rend vraisemblable un intérêt digne de protection. La procédure prévue à l'article 28 ainsi qu'au chapitre VII de la loi sur la protection des données personnelles du 21 novembre 2008 est applicable.
+
 <sup>2</sup> Il présente au Grand Conseil, une fois par année, un rapport qui est transmis au Conseil d'Etat.
 
-<sup>3</sup> Un règlement[^8] précise son organisation et son fonctionnement.
+<sup>3</sup> Un règlement[^14] précise son organisation et son fonctionnement.
 
 ## Chapitre II Des conditions de détention
 
-###### Art. 10 Admission[^11]
+###### Art. 10 Admission[^17]
 
 <sup>1</sup> A leur entrée dans l'établissement, les détenus sont fouillés par une personne de leur sexe. Cette fouille a lieu hors de toute autre présence, à moins que la sécurité ne l'exige.
 
@@ -111,7 +157,7 @@ décrète
 
 <sup>5</sup> Sont portés à la connaissance des détenus, dans une langue qu'ils comprennent, les règlements relatifs à leur statut, au régime de détention qui leur est applicable, ainsi qu'à la discipline.
 
-###### Art. 11 Répartition des détenus[^12]
+###### Art. 11 Répartition des détenus[^18]
 
 <sup>1</sup> En principe, les détenus sont séparés des condamnés pouvant être incarcérés dans le même établissement.
 
@@ -119,21 +165,21 @@ décrète
 
 <sup>3</sup> L'autorité dont les détenus dépendent peut prescrire des mesures particulières d'isolement pour les besoins de la procédure en cours.
 
-###### Art. 12 Conseils juridiques[^13]
+###### Art. 12 Conseils juridiques[^19]
 
 <sup>1</sup> Les détenus sont informés sans délai de leur droit de solliciter l'assistance d'un avocat.
 
 <sup>2</sup> L'établissement pénitentiaire fournit aux détenus les facilités nécessaires pour préparer leur défense et rencontrer leur avocat.
 
-###### Art. 13 Relations entre le personnel pénitentiaire et les détenus[^14]
+###### Art. 13 Relations entre le personnel pénitentiaire et les détenus[^20]
 
 <sup>1</sup> Il est interdit au personnel pénitentiaire de s'entretenir avec les détenus d'une procédure pénale en cours, quelle qu'elle soit.
 
 <sup>2</sup> Sauf autorisation expresse de l'autorité dont les détenus dépendent, le personnel pénitentiaire ne peut laisser parvenir aucun objet ou message auxdits détenus, ni se charger pour eux d'aucune démarche.
 
-<sup>3</sup> Le règlement sur le statut des détenus et le régime de détention[^8] qui leur est applicable peut prévoir des dispositions dérogeant à l'alinéa précédent.
+<sup>3</sup> Le règlement sur le statut des détenus et le régime de détention[^14] qui leur est applicable peut prévoir des dispositions dérogeant à l'alinéa précédent.
 
-###### Art. 14 Relations avec le monde extérieur[^15]
+###### Art. 14 Relations avec le monde extérieur[^21]
 
 <sup>1</sup> A moins que l'autorité dont ils dépendent n'ait prescrit des mesures particulières plus restrictives, les détenus ont accès aux livres, aux journaux et à d'autres moyens d'information. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
 
@@ -143,7 +189,7 @@ décrète
 
 <sup>4</sup> Les alinéas 2 et 3 du présent article ne sont pas applicables aux avocats des détenus.
 
-###### Art. 15 Activités[^16]
+###### Art. 15 Activités[^22]
 
 <sup>1</sup> En principe, les détenus disposent chaque jour d'un nombre d'heures suffisant pour exercer des activités hors cellule.
 
@@ -151,11 +197,11 @@ décrète
 
 <sup>3</sup> Dans tous les cas, ils bénéficient quotidiennement d'une heure de promenade en plein air.
 
-###### Art. 16 Travail[^17]
+###### Art. 16 Travail[^23]
 
 <sup>1</sup> Dans la mesure du possible, les détenus se voient offrir la possibilité de travailler, sans toutefois y être obligés. Les restrictions infligées à titre de sanction disciplinaire sont réservées.
 
-###### Art. 17 Assistance[^18]
+###### Art. 17 Assistance[^24]
 
 <sup>1</sup> Les détenus ont droit à des soins médicaux ainsi qu'à une assistance sociale et spirituelle.
 
@@ -163,11 +209,11 @@ décrète
 
 ## Chapitre III Des sanctions disciplinaires
 
-###### Art. 18 Compétence[^19]
+###### Art. 18 Compétence[^25]
 
 <sup>1</sup> Les établissements de détention avant jugement peuvent prononcer des sanctions disciplinaires à l'encontre des détenus qui contreviennent de manière fautive aux dispositions légales et réglementaires relatives à la discipline.
 
-<sup>2</sup> Un règlement[^8] précise les actes ou omissions qui sont passibles d'une sanction disciplinaire, le type de sanctions qui peuvent être infligées ainsi que la procédure y relative.
+<sup>2</sup> Un règlement[^14] précise les actes ou omissions qui sont passibles d'une sanction disciplinaire, le type de sanctions qui peuvent être infligées ainsi que la procédure y relative.
 
 ###### Art. 19 Recours auprès du Service pénitentiaire
 
@@ -177,7 +223,7 @@ décrète
 
 <sup>3</sup> Le dépôt du recours ne suspend pas l'exécution de la décision attaquée, sauf décision contraire prise, d'office ou sur requête, par le Service pénitentiaire.
 
-###### Art. 20 Recours auprès du Juge d'application des peines[^20]
+###### Art. 20 Recours auprès du Juge d'application des peines[^26]
 
 <sup>1</sup> Pour autant qu'elles concernent une sanction disciplinaire d'une durée supérieure à vingt jours, les décisions rendues sur recours par le Service pénitentiaire peuvent faire l'objet d'un recours auprès du juge d'application des peines.
 
@@ -189,7 +235,7 @@ décrète
 
 ## Chapitre IV Du transfert dans un autre établissement
 
-###### Art. 21 Transfert dans un établissement hospitalier[^21]
+###### Art. 21 Transfert dans un établissement hospitalier[^27]
 
 <sup>1</sup> Si l'état de santé physique ou mental des détenus justifie leur transfert dans un établissement hospitalier, le médecin attitré de l'établissement de détention avant jugement en informe l'autorité dont lesdits détenus dépendent par un rapport motivé.
 
@@ -197,7 +243,7 @@ décrète
 
 <sup>3</sup> En cas d'urgence, le médecin ordonne le transfert immédiatement et fait rapport à l'autorité concernée, qui valide ce transfert.
 
-###### Art. 22 Accès au régime des condamnés[^22]
+###### Art. 22 Accès au régime des condamnés[^28]
 
 <sup>1</sup> Les détenus qui, conformément à l'article 75, alinéa 2 du Code pénal , sont transférés dans un établissement d'exécution de peine, sont soumis à tous égards au régime de détention applicable aux condamnés.
 
@@ -216,26 +262,32 @@ décrète
 [^3]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 3; entrée en vigueur au 01.01.2011)
 [^4]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
 [^5]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 5; entrée en vigueur au 01.01.2011)
-[^6]: Historique: Modif. 4 du 16.03.2010 (Introduction Al. 5; entrée en vigueur au 01.06.2010; Introduction Art. 6a; entrée en vigueur au 01.06.2010; Introduction Art. 6b; entrée en vigueur au 01.06.2010; Introduction Art. 6c; entrée en vigueur au 01.06.2010; Introduction Art. 6d; entrée en vigueur au 01.06.2010; Introduction Art. 6e; entrée en vigueur au 01.06.2010; Introduction Art. 6f; entrée en vigueur au 01.06.2010; Introduction Art. 9, Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 5; entrée en vigueur au 01.01.2019; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^7]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^8]: Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
-[^9]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 8; entrée en vigueur au 01.01.2011)
-[^10]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6, Al. 5; entrée en vigueur au 01.06.2010; Introduction Art. 6a; entrée en vigueur au 01.06.2010; Introduction Art. 6b; entrée en vigueur au 01.06.2010; Introduction Art. 6c; entrée en vigueur au 01.06.2010; Introduction Art. 6d; entrée en vigueur au 01.06.2010; Introduction Art. 6e; entrée en vigueur au 01.06.2010; Introduction Art. 6f; entrée en vigueur au 01.06.2010; Introduction Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 5 du 07.02.2012 (Modification Al. 1bis; entrée en vigueur au 01.07.2012; Abrogation Al. 1,2,3; entrée en vigueur au 01.07.2012) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 1bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^11]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 1-5; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^12]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^13]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 1; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^14]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 3 du 02.02.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^15]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 2,4; entrée en vigueur au 01.01.2011; Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1,3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^16]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^17]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^18]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^19]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^20]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011) / Modif. 6 du 03.03.2015 (Introduction Art. 17a; entrée en vigueur au 01.09.2015; Modification Art. 20; entrée en vigueur au 01.09.2015) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^21]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^22]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
-[^23]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
-[^24]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^25]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^26]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^27]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
-[^28]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Historique: Modif. 4 du 16.03.2010 (Introduction Al. 5; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 5; entrée en vigueur au 01.01.2019; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^7]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6a; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Abrogation Al. 3-4; entrée en vigueur au 01.01.2019; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^8]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6b; entrée en vigueur au 01.06.2010)
+[^9]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6c; entrée en vigueur au 01.06.2010)
+[^10]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6d; entrée en vigueur au 01.06.2010)
+[^11]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6e; entrée en vigueur au 01.06.2010) / Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^12]: Historique: Modif. 4 du 16.03.2010 (Introduction Art. 6f; entrée en vigueur au 01.06.2010)
+[^13]: Historique: Modif. 7 du 28.11.2017 (Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^14]: Règlement du 16 janvier 2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
+[^15]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 8; entrée en vigueur au 01.01.2011)
+[^16]: Historique: Modif. 4 du 16.03.2010 (Introduction Al. 1bis; entrée en vigueur au 01.06.2010) / Modif. 5 du 07.02.2012 (Modification Al. 1bis; entrée en vigueur au 01.07.2012; Abrogation Al. 1,2,3; entrée en vigueur au 01.07.2012) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 1bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^17]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification Al. 1-5; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^18]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^19]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 1; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^20]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 3 du 02.02.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification tArt; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^21]: Historique: Modif. 2 du 19.05.2009 (Abrogation Al. 2,4; entrée en vigueur au 01.01.2011; Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1,3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^22]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^23]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^24]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^25]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^26]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 4; entrée en vigueur au 01.01.2011) / Modif. 6 du 03.03.2015 (Introduction Art. 17a; entrée en vigueur au 01.09.2015; Modification Art. 20; entrée en vigueur au 01.09.2015) / Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Abrogation Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^27]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-2; entrée en vigueur au 01.01.2019; Introduction Art. 22, Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^28]: Historique: Modif. 7 du 28.11.2017 (Introduction Art. 7, Al. 2bis; entrée en vigueur au 01.01.2019; Introduction Art. 12, Al. 3; entrée en vigueur au 01.01.2019; Introduction Art. 12a; entrée en vigueur au 01.01.2019; Introduction Art. 12b; entrée en vigueur au 01.01.2019; Introduction Art. 17, Al. 3; entrée en vigueur au 01.01.2019; Modification Al. 1-3; entrée en vigueur au 01.01.2019; Introduction Al. 4; entrée en vigueur au 01.01.2019; Introduction Art. 22a; entrée en vigueur au 01.01.2019)
+[^29]: Loi du 04.07.2006 sur l’exécution des condamnations pénales (BLV 340.01)
+[^30]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^31]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^32]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^33]: Règlement du 16.01.2008 sur le statut des détenus avant jugement et des condamnés placés dans un établissement de détention avant jugement et les régimes de détention applicables ( BLV 340.02.5)
+[^34]: Voir l'organigramme de l'Etat de Vaud
