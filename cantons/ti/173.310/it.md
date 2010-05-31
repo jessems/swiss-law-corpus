@@ -3,11 +3,13 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/115205/it"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/115208/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
+
+2.5.4.1.2: R concernente le funzioni e le classificazioni dei dipendenti dello Stato - 27 maggio 2008
 
 2.5.4.1.2
 Regolamento
@@ -15,25 +17,25 @@ concernente le funzioni e le classificazioni dei dipendenti dello Stato
 (del 27 maggio 2008)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamata la Legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre
-1954, ed in particolare l’art. 1a,
+richiamata la Legge sugli stipendi degli impiegati dello Stato e dei docenti del 5 novembre 1954, ed in
+particolare l’art. 1a,
 d e c r e t a :
 [1]
 Art. 1
 Ai dipendenti dello Stato sono attribuite le seguenti funzioni e classi di stipendio:
 **** Classificazione secondo i titoli di studio ed il curricolo professionale
 *** Classificazione da determinare sentita la Commissione paritetica
-**
-Classificazione secondo l’iter scolastico
+** Classificazione secondo l’iter scolastico
 Le funzioni dirigenti sono indicate in corsivo e seguite dalla sigla (FD)
-Le funzioni di Segretario(a) aggiunto(a), Funzionario(a) amministrativo(a), Impiegato(a)
-amministrativo(a) e Aiuto amministrativo(a) vengono iscritte globalmente presso la
-Cancelleria dello Stato e le Segreterie generali dei Dipartimenti. Esse sono ripartite nelle
-Divisioni, Sezioni, Istituti e Aziende secondo il Piano dei posti autorizzati (PPA).
+Le funzioni di Segretario(a) aggiunto(a), Funzionario(a) amministrativo(a), Impiegato(a) amministrativo(a) e
+Aiuto amministrativo(a) vengono iscritte globalmente presso la Cancelleria dello Stato e le Segreterie
+generali dei Dipartimenti. Esse sono ripartite nelle Divisioni, Sezioni, Istituti e Aziende secondo il Piano dei
+posti autorizzati (PPA).
 Classificazioni
 Classe speciale
 28-30
 28 (30)
+
 23-25
 21-25 (27)
 21-23
@@ -57,6 +59,7 @@ Classe speciale
 28 (30)
 28-31 (34)
 28 (30)
+
 25-26
 21-25 (27)
 23-26
@@ -69,9 +72,9 @@ Dipartimenti / Funzioni
 CANCELLERIA DELLO STATO
 – Cancelliere(a) dello Stato (FD)
 – Assistente alla comunicazione
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
 – Segretario(a)-assistente
 – Funzionario(a) di direzione
 – Capo autista dello Stato
@@ -94,17 +97,15 @@ SERVIZI DEL GRAN CONSIGLIO
 – Consulente giuridico
 – Coordinatore(trice) dei segretari di commissione e dei
 redattori
-– Segretario(a) di commissione e redattore(trice) (con
-titolo accademico)
-o Segretario(a) di commissione e redattore(trice)
-– Collaboratore(trice) scientifico(a) (con titolo
+– Segretario(a) di commissione e redattore(trice) (con titolo
 accademico)
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web o esperienza che ne
-attesti l’equivalenza)
+o Segretario(a) di commissione e redattore(trice)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web o esperienza che ne attesti l’equivalenza)
 – Funzionario(a) di direzione
 – Consulente informatico di III
 – Segretario(a)
@@ -122,18 +123,16 @@ Ufficio della legislazione e delle pari opportunità
 
 30-31(34)
 28-31 (34)
+27-28
+25-26
+23-26
 
 – Perito organizzatore(trice) di I
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Documentarista (bibliotecario(a) diplomato(a))
 – Caposervizio
 – Consulente informatico di III
 SERVIZIO DEI RICORSI DEL CONSIGLIO DI STATO
-
-27-28
-25-26
-23-26
 
 Classe speciale
 32 (35)
@@ -153,8 +152,8 @@ Classe speciale
 
 Classe speciale
 
-– Delegato per i rapporti con la Confederazione ed i
-Cantoni (FD)
+– Delegato per i rapporti con la Confederazione ed i Cantoni
+(FD)
 – Segretario(a)-assistente
 RESPONSABILE PER LA PROTEZIONE DEI DATI
 
@@ -167,18 +166,18 @@ Classe speciale
 (DI)
 
 – Responsabile per la protezione dei dati (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 INCARICATO CANTONALE DELLA PROTEZIONE DEI DATI
 – Incaricato cantonale della protezione dei dati (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 DIPARTIMENTO DELLE ISTITUZIONI
+
 DIREZIONE E SEGRETERIA GENERALE
 
 Stipendio fisso
 28-31(34)
 28 (30)
+
 25-26
 21-25 (27)
 21-22
@@ -210,14 +209,13 @@ Classe speciale
 21-22
 
 – Collaboratore(trice) personale
-– Delegato cantonale all’integrazione degli stranieri e
-alla lotta al razzismo
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web o esperienza che ne
-attesti l’equivalenza)
+– Delegato cantonale all’integrazione degli stranieri e alla lotta
+al razzismo
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web o esperienza che ne attesti l’equivalenza)
 – Funzionario(a) di direzione
 – Segretario(a) aggiunto(a)
 o Funzionario(a) amministrativo(a)
@@ -237,8 +235,7 @@ Ufficio centrale dello stato civile
 – Aggiunto(a) e sostituto(a) del(la) Caposezione
 – Capoufficio (con titolo accademico) (FD)
 o Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Giurista o economista
 – Ispettore(trice) (con titolo accademico)
 o Ispettore(trice)
@@ -252,6 +249,9 @@ o Ispettore(trice)
 – Ispettore(trice)
 – Segretario(a)
 – Segretario(a) aggiunto(a) (contabile)
+SEZIONE DEI PERMESSI E DELL’IMMIGRAZIONE
+Ufficio degli stranieri - Uffici regionali
+Ufficio giuridico
 
 35 (38)
 32 (35)
@@ -286,6 +286,7 @@ o Ispettore(trice)
 Classe speciale
 35 (38)
 32 (35)
+32 (35)
 30 (32)
 ***
 28-31 (34)
@@ -314,10 +315,11 @@ Classe speciale
 23
 
 33 (36)
+29-30 (31)
+28-31 (34)
+28 (30)
+26-28
 
-SEZIONE DEI PERMESSI E DELL’IMMIGRAZIONE
-Ufficio degli stranieri - Uffici regionali
-Ufficio giuridico
 Ufficio dei permessi
 – Caposezione (FD)
 – Capoufficio (con titolo accademico) (FD)
@@ -329,8 +331,8 @@ Ufficio dei permessi
 – Segretario(a)
 – Ispettore(trice)
 – Capo casellario
-– Funzionario(a) addetto(a) all’archiviazione (con
-attestato federale di capacità)
+– Funzionario(a) addetto(a) all’archiviazione (con attestato
+federale di capacità)
 o Impiegato(a) addetto(a) all’archiviazione
 SEZIONE DELLA CIRCOLAZIONE
 Ufficio giuridico
@@ -341,8 +343,7 @@ Ufficio tecnico
 – Capoufficio (con titolo accademico) (FD)
 – Aggiunto e sostituto caposezione (FD)
 – Giurista sostituto(a) capoufficio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Caposervizio
 – Collaboratore(trice) tecnico(a)-amministrativo(a)
@@ -357,10 +358,10 @@ DIVISIONE DELLA GIUSTIZIA
 – Direttore(trice) (FD)
 – Capo staff (FD)
 – Capoufficio (con titolo accademico) (FD)
+– Capoprogetto
 o Capoufficio (FD)
 – Ispettore del registro fondiario e di commercio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Ispettore(trice) dei fiduciari
 – Addetto alle fondazioni ed agli istituti di previdenza
 – Addetto(a) alle leggi elettorali
@@ -371,15 +372,13 @@ accademico)
 – Messaggero(a)
 UFFICI DEI REGISTRI
 Uffici dei registri di Mendrisio, Lugano, Locarno,
-Vallemaggia, Bellinzona, Riviera, Blenio e
-Leventina
+Vallemaggia, Bellinzona, Riviera, Blenio e Leventina
 Ufficio del registro fondiario federale
 Ufficio del registro di commercio
 – Ufficiale (FD)
 – Capoufficio con titolo accademico (FD)
 o Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Aggiunto(a) ufficiale
 – Sostituto(a) capoufficio
 – Perito(a) (arch. o ing. STS)
@@ -397,97 +396,14 @@ Lugano - Ufficio dei fallimenti
 Locarno, Vallemaggia
 Bellinzona, Riviera, Blenio e Leventina
 – Ufficiale (FD)
-
-29-30 (31)
-28-31 (34)
-28 (30)
-
 – Supplente ufficiale
 – Collaboratore(trice) scientifico (con titolo accademico)
 – Capo Cancelleria
+– Caposervizio
 
-26-28
 25-28 (29)
 23-24
 23-24
-
-– Caposervizio
-– Collaboratore(trice) tecnico-amministrativo
-– Segretario(a)
-– Cursore(a)
-SEZIONE DELL’ESECUZIONE DELLE PENE E DELLE
-MISURE
-Strutture carcerarie
-Ufficio delle pene alternative
-Ufficio dell’assistenza riabilitativa
-– Caposezione (FD)
-– Direttore(trice) strutture carcerarie (FD)
-– Aggiunto e sostituto al Direttore
-– Capoufficio (con titolo accademico) (FD)
-o Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Capo Cancelleria
-– Responsabile della formazione
-– Caposervizio
-– Capo agenti
-– Operatore(trice) sociale con diploma
-o Operatore(trice) con certificato d’esame
-– Capo sorvegliante
-– Segretario(a) esecuzione pene
-– Capo arte
-– Agente di custodia con specializzazione
-– Capogruppo
-– Esattore (con maturità)
-o Esattore (senza maturità)
-– Segretario(a)
-– Segretario(a)
-– Intendente
-– Agente di custodia
-– Cuoco(a) (con responsabilità di conduzione di gruppo)
-o Cuoco(a)
-– Operaio(a)
-– Agente di custodia in formazione
-TRIBUNALE DI APPELLO
-– Cancelliere(a) (FD)
-– Coordinatore(trice) organizzativo(a)
-– Vice-cancelliere(a) redattore(trice)
-– Ispettore(trice) (giurista)
-– Relationship Manager di II (AGITI / JURIS)
-– Segretario(a) delle Camere
-– Caposervizio
-– Segretario(a)
-MINISTERO PUBBLICO
-– Capo équipe finanziaria
-– Cancelliere (con titolo accademico) (FD)
-o Cancelliere (senza titolo accademico) (FD)
-– Capoufficio (con tit. accademico-pratica) (FD)
-o Capoufficio (diploma SSQEA o maturità commercialepratica) (FD)
-– Medico legale
-– Segretario(a) giudiziario(a) (con titolo accademico)
-o Segretario(a) giudiziario(a)
-– Perito contabile
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Relationship Manager di II (AGITI / JURIS)
-– Segretario(a) giudiziario(a) aggiunto(a)
-– Caposervizio
-– Segretario(a)
-– Segretario(a)
-UFFICIO DEI GIUDICI DELL’ISTRUZIONE E DELL’ARRESTO
-– Giurista
-– Caposervizio
-– Segretario(a)
-MAGISTRATURA DEI MINORENNI
-– Segretario(a) giudiziario(a) (con titolo accademico)
-o Segretario(a) giudiziario(a)
-– Assistente sociale con diploma
-o Educatore(trice) con diploma
-o Assistente sociale con certificato d’esame
-o Educatore(trice) con certificato d’esame
-– Segretario(a)
-UFFICIO DEL GIUDICE DELL’APPLICAZIONE DELLA PENA
-PRETURA PENALE
 
 35 (38)
 35 (38)
@@ -554,6 +470,91 @@ Contr. Spec.
 32 (35)
 22-24
 
+– Collaboratore(trice) tecnico-amministrativo
+– Segretario(a)
+– Cursore(a)
+SEZIONE DELL’ESECUZIONE DELLE PENE E DELLE
+MISURE
+Strutture carcerarie
+Ufficio delle pene alternative
+Ufficio dell’assistenza riabilitativa
+– Caposezione (FD)
+– Direttore(trice) strutture carcerarie (FD)
+– Aggiunto e sostituto al Direttore
+– Capoufficio (con titolo accademico) (FD)
+o Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Capo Cancelleria
+– Responsabile della formazione
+– Caposervizio
+– Capo agenti
+– Operatore(trice) sociale con diploma
+o Operatore(trice) con certificato d’esame
+– Capo sorvegliante
+– Segretario(a) esecuzione pene
+– Capo arte
+– Agente di custodia con specializzazione
+– Capogruppo
+– Esattore (con maturità)
+o Esattore (senza maturità)
+– Segretario(a)
+– Segretario(a)
+– Intendente
+– Agente di custodia
+– Cuoco(a) (con responsabilità di conduzione di gruppo)
+o Cuoco(a)
+– Operaio(a)
+– Agente di custodia in formazione
+TRIBUNALE DI APPELLO
+– Cancelliere(a) (FD)
+– Coordinatore(trice) organizzativo(a)
+– Vice-cancelliere(a) redattore(trice)
+– Ispettore(trice) (giurista)
+– Relationship Manager di II (AGITI / JURIS)
+– Segretario(a) delle Camere
+– Caposervizio
+– Segretario(a)
+MINISTERO PUBBLICO
+– Capo équipe finanziaria
+– Cancelliere (con titolo accademico) (FD)
+o Cancelliere (senza titolo accademico) (FD)
+– Capoufficio (con tit. accademico-pratica) (FD)
+o Capoufficio (diploma SSQEA o maturità commerciale-pratica)
+(FD)
+– Medico legale
+– Segretario(a) giudiziario(a) (con titolo accademico)
+o Segretario(a) giudiziario(a)
+– Perito contabile
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Relationship Manager di II (AGITI / JURIS)
+– Segretario(a) giudiziario(a) aggiunto(a)
+– Caposervizio
+– Segretario(a)
+– Segretario(a)
+UFFICIO DEI GIUDICI DELL’ISTRUZIONE E DELL’ARRESTO
+– Giurista
+– Caposervizio
+– Segretario(a)
+MAGISTRATURA DEI MINORENNI
+– Segretario(a) giudiziario(a) (con titolo accademico)
+o Segretario(a) giudiziario(a)
+– Assistente sociale con diploma
+o Educatore(trice) con diploma
+o Assistente sociale con certificato d’esame
+o Educatore(trice) con certificato d’esame
+– Segretario(a)
+UFFICIO DEL GIUDICE DELL’APPLICAZIONE DELLA PENA
+PRETURA PENALE
+– Cancelliere(a) (FD)
+– Vice-cancelliere(a) redattore(trice)
+– Segretario(a)
+PRETURE
+
+Mendrisio-Nord
+Mendrisio-Sud
+Lugano
+Locarno-Città
+
 32 (35)
 30 (32)
 25-26
@@ -609,15 +610,12 @@ Classe speciale
 25-28 (29)
 25-26
 24
+23-25
+23
+21
+17-19
+(DSS)
 
-– Cancelliere(a) (FD)
-– Vice-cancelliere(a) redattore(trice)
-– Segretario(a)
-PRETURE
-Mendrisio-Nord
-Mendrisio-Sud
-Lugano
-Locarno-Città
 Locarno-Campagna
 Bellinzona
 Vallemaggia
@@ -640,14 +638,13 @@ Servizi generali
 – Ufficiale - Capoarea (FD)
 – Ufficiale (FD)
 – Commissario(a) capo specialista in scienze forensi
-– Responsabile delle risorse umane (con formazione
-medio superiore - maturità o altro) (FD)
+– Responsabile delle risorse umane (con formazione medio
+superiore - maturità o altro) (FD)
 – Responsabile del servizio informatica
 – Commissario(a) capo
 – Aiutante
 – Commissario(a)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Specialista in scienze forensi
 – Responsabile telecomunicazioni
 – Sergente maggiore
@@ -676,30 +673,29 @@ accademico)
 – Cuoco(a)
 SEZIONE DEL MILITARE E DELLA PROTEZIONE DELLA
 POPOLAZIONE
-Ufficio degli affari militari e del comando di
-circondario
+Ufficio degli affari militari e del comando di circondario
 – Caposezione (FD)
 – Aggiunto(a) e sostituto(a) caposezione (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Caposervizio
 – Istruttore(trice) PCi
 – Responsabile amministrativo
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
 – Collaboratore(trice) tecnico(a)-amministrativo(a)
 – Caposervizio
 – Capogruppo
+– Segretario(a)-ispettore(trice)
+– Segretario(a)
+– Sostituto(a) capo operaio(a)
+– Custode e capo materiale
+DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ
+DIREZIONE E SEGRETERIA GENERALE
 
-23-25
-23
-21
-17-19
-(DSS)
 Stipendio fisso
 28-31 (34)
 28 (30)
+
 25-26
 21-25 (27)
 21-22
@@ -757,22 +753,22 @@ Contr. Spec.
 17-19
 Contr. Spec.
 Contr. Spec.
+28-31 (34)
+23-25
+21-23
+(OSC)
 
-– Segretario(a)-ispettore(trice)
-– Segretario(a)
-– Sostituto(a) capo operaio(a)
-– Custode e capo materiale
-DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ
-DIREZIONE E SEGRETERIA GENERALE
+35 (38)
+32 (35)
+32 (35)
+
 – Collaboratore(trice) personale
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web o esperienza che ne
-attesti l’equivalenza)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web o esperienza che ne attesti l’equivalenza)
 – Funzionario(a) di direzione
 – Segretario(a) aggiunto(a)
 o Funzionario(a) amministrativo(a)
@@ -794,8 +790,7 @@ Ufficio dell’assicurazione malattia
 accademico)
 o Consulente per l’integrazione professionale
 – Giurista
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Caposervizio
 – Contabile capo
 – Consulente informatico di II
@@ -818,16 +813,14 @@ o Assistente sociale con certificato d’esame
 DIVISIONE DELLA SALUTE PUBBLICA
 – Direttore(trice) (FD)
 – Capostaff
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Segretario(a)
 UFFICIO DEL MEDICO CANTONALE
 – Medico cantonale (FD)
 – Medico cantonale aggiunto(a)
 – Medico caposervizio
 – Infermiere(a) cantonale
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Assistente medicina scolastica
 – Caposervizio
 – Segretario(a)
@@ -840,17 +833,26 @@ UFFICIO DEL FARMACISTA CANTONALE
 UFFICIO DEL VETERINARIO CANTONALE
 – Veterinario(a) cantonale (FD)
 – Veterinario(a) cantonale aggiunto(a)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Segretario(a)-ispettore(trice)
+– Segretario(a)-contabile
+ORGANIZZAZIONE SOCIOPSICHIATRICA CANTONALE
+Ufficio delle finanze, del personale e del controlling
+Ufficio dell’economato, della logistica e della sicurezza
+– Direttore(trice) (FD)
+– Aggiunto(a) e Vice direttore(trice) (FD)
+– Capoufficio (con titolo accademico) (FD)
 
-28-31 (34)
-23-25
-21-23
-(OSC)
-
-35 (38)
-32 (35)
-32 (35)
 30 (32)
 32 (34)
+
+o Capoufficio (FD)
+– Direttore(trice) del Centro abitativo, ricreativo e di lavoro
+(CARL) (FD)
+– Direttore(trice) delle cure (FD)
+– Medico psichiatra direttore(trice) di settore (FD)
+– Medico psichiatra direttore(trice) medico della CPC (FD)
+
 32 (34)
 Contr. Spec.
 Contr. Spec.
@@ -911,39 +913,32 @@ Contr. Spec.
 26
 25
 23-25
+23-25
+23
+22-24
+21-23
+17
+(ICM)
+Contr. Spec.
+Contr. Spec.
+Contr. Spec.
+32 (35)
+28-31 (34)
+25
+23
+21-23
 
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Segretario(a)-ispettore(trice)
-– Segretario(a)-contabile
-ORGANIZZAZIONE SOCIOPSICHIATRICA CANTONALE
-Ufficio delle finanze, del personale e del
-controlling
-Ufficio dell’economato, della logistica e della
-sicurezza
-– Direttore(trice) (FD)
-– Aggiunto(a) e Vice direttore(trice) (FD)
-– Capoufficio (con titolo accademico) (FD)
-o Capoufficio (FD)
-– Direttore(trice) del Centro abitativo, ricreativo e di
-lavoro (CARL) (FD)
-– Direttore(trice) delle cure (FD)
-– Medico psichiatra direttore(trice) di settore (FD)
-– Medico psichiatra direttore(trice) medico della CPC
-(FD)
 – Medico psichiatra aggiunto
 – Medico capoclinica in psichiatria
 – Medico psichiatra caposervizio
 – Medico assistente
-– Psicologo(a) o pedagogista e psicoterapeuta capo
-équipe
+– Psicologo(a) o pedagogista e psicoterapeuta capo équipe
 – Psicomotricista con titolo accademico
 – Psico-educatore(trice) con titolo accademico
 – Docente (con titolo accademico)
 – Psicomotricista con titolo intermedio
 – Docente con titolo intermedio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Psicologo(a) o pedagogista e psicoterapeuta
 – Caposervizio documentazione e ricerca
 – Capo infermiere(a) di settore
@@ -975,8 +970,8 @@ inerente la funzione da svolgere
 – Assistente geriatrico(a)
 – Aiuto infermiere(a) (con certificato complementare)
 o Aiuto infermiere(a)
-– Educatore(trice) senza formazione inerente la
-funzione da svolgere
+– Educatore(trice) senza formazione inerente la funzione da
+svolgere
 – Cuoco(a)
 – Operaio(a) qualificato(a)
 – Operaio(a) con pratica profess. con compiti particolari
@@ -987,27 +982,26 @@ funzione da svolgere
 LABORATORIO CANTONALE
 – Chimico(a) cantonale direttore(trice) (FD)
 – Chimico(a) aggiunto(a) direttore(trice)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Ispettore(trice) capo
 – Laboratorista capo
 – Ispettore(trice) derrate alimentari
+– Ispettore(trice) dei prodotti chimici
+– Segretario(a)
+– Controllore delle derrate alimentari e/o delle acque
+– Laboratorista in chimica o biologia
+– Custode
+ISTITUTO CANTONALE DI MICROBIOLOGIA
+– Direttore(trice) (FD)
+– Medico specialista in epidemiologia e infeziologia
+– Medico assistente
+– Capoarea (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Laboratorista capo
+– Segretario (a)
+– Laboratorista medico(a)
 
-23-25
-23
-22-24
-21-23
-17
-(ICM)
-Contr. Spec.
-Contr. Spec.
-Contr. Spec.
-32 (35)
-28-31 (34)
-25
-23
-21-23
 15
 (ICP)
 Contr. Spec.
@@ -1064,37 +1058,35 @@ Classe speciale
 20
 20
 17-19
+17
+15
 
-– Ispettore(trice) dei prodotti chimici
-– Segretario(a)
-– Controllore delle derrate alimentari e/o delle acque
-– Laboratorista in chimica o biologia
-– Custode
-ISTITUTO CANTONALE DI MICROBIOLOGIA
-– Direttore(trice) (FD)
-– Medico specialista in epidemiologia e infeziologia
-– Medico assistente
-– Capoarea (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Laboratorista capo
-– Segretario (a)
-– Laboratorista medico(a)
+32 (35)
+30 (32)
+26-28
+25
+24-26 (28)
+32 (35)
+30 (32)
+28-31 (34)
+28-31 (34)
+28-31 (34)
+28-29
+26-28
+25
+
 – Personale ai servizi generali
 ISTITUTO CANTONALE DI PATOLOGIA
 – Medico primario di patologia e Direttore(trice) (FD)
-– Medico primario di patologia e Direttore(trice)
-aggiunto(a)
+– Medico primario di patologia e Direttore(trice) aggiunto(a)
 – Medico primario di citopatologia
 – Medico aiuto primario
 – Medico assistente
 – Responsabile del Registro cantonale dei tumori
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Laboratorista capo (citologia)
 – Laboratorista capo (istologia)
-– Assistente tecnico(a) di sala settoria con diploma
-riconosciuto
+– Assistente tecnico(a) di sala settoria con diploma riconosciuto
 – Addetto(a) alla gestione dei dati
 – Laboratorista in citologia (tecnico(a) specialista)
 – Laboratorista medico(a)
@@ -1108,8 +1100,7 @@ Ufficio di promozione e di valutazione sanitaria
 – Capoufficio (con titolo accademico) (FD)
 – Capoprogetto
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Bibliotecario(a) diplomato(a)
 – Caposervizio
 – Collaboratore(trice) tecnico(a)-amministrativo(a)
@@ -1119,8 +1110,7 @@ accademico)
 DIVISIONE DELL’AZIONE SOCIALE E DELLE FAMIGLIE
 – Direttore(trice) (FD)
 – Capo staff
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Segretario(a)
 SEZIONE DEL SOSTEGNO A ENTI E ATTIVITÀ SOCIALI
 Ufficio degli anziani
@@ -1132,8 +1122,7 @@ Centro professionale e sociale
 – Capoufficio (FD)
 – Responsabile dell’accertamento professionale
 – Aggiunto(a) (con titolo accademico)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Direttore(trice) aggiunto(a) amministrativo(a)
 – Caposervizio
 – Consulente per l’accertamento professionale
@@ -1146,10 +1135,6 @@ o Operatore(trice) sociale con certificato d’esame
 – Governante
 – Vegliatore
 – Cuoco(a)
-
-17
-15
-
 – Custode
 – Personale ai servizi alberghieri
 UFFICIO DEL SOSTEGNO A ENTI E ATTIVITÀ PER LE
@@ -1159,34 +1144,18 @@ FAMIGLIE E I GIOVANI
 – Operatore(trice) sociale con diploma
 o Operatore(trice) sociale con certificato d’esame
 – Controllore(a) di gestione
-
-32 (35)
-30 (32)
-26-28
-25
-24-26 (28)
-
 UFFICIO DELLE FAMIGLIE E DEI MINORENNI
 – Capoufficio (con titolo accademico) (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Delegato(a) per i problemi delle vittime e per la
-prevenzione dei maltrattamenti
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Delegato(a) per i problemi delle vittime e per la prevenzione
+dei maltrattamenti
 – Capo équipe (con titolo accademico)
 o Capo équipe
 – Assistente sociale con diploma
 o Assistente sociale con certificato d’esame
-UFFICIO DEL TUTORE UFFICIALE
 
-32 (35)
-30 (32)
-28-31 (34)
-28-31 (34)
-28-31 (34)
-28-29
-26-28
-25
+UFFICIO DEL TUTORE UFFICIALE
 
 32 (35)
 27-29 (30)
@@ -1205,6 +1174,7 @@ UFFICIO DEL TUTORE UFFICIALE
 (DECS)
 Stipendio fisso
 28 (30)
+
 25-26
 21-25 (27)
 21-22
@@ -1234,67 +1204,6 @@ Stipendio fisso
 17-19
 17
 15
-
-– Tutore(trice) ufficiale-capoufficio (con titolo
-accademico) (FD)
-– Tutore(trice)
-– Assistente sociale con diploma
-o Assistente sociale con certificato d’esame
-– Segretario(a)
-– Contabile
-UFFICIO DEL SOSTEGNO SOCIALE E DELL’INSERIMENTO
-Servizio prestazioni
-Servizio ricuperi e contabilità
-Servizio dell’abitazione
-– Capoufficio (FD)
-– Collaboratore(trice) scientifico (con titolo accademico)
-– Ispettore(trice) sociale
-– Caposervizio
-– Operatore(trice) socio-amministrativo
-– Contabile revisore(a)
-– Segretario(a)
-DIPARTIMENTO DELL’EDUCAZIONE, DELLA
-CULTURA E DELLO SPORT
-– Collaboratore(trice) personale
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web o esperienza che ne
-attesti l’equivalenza)
-– Funzionario(a) di direzione
-– Segretario(a) aggiunto(a)
-o Funzionario(a) amministrativo(a)
-– Impiegato(a) amministrativo(a)
-SEZIONE AMMINISTRATIVA
-Ufficio delle borse di studio e dei sussidi
-Ufficio della refezione e dei trasporti scolastici
-Case dello studente
-Ufficio gioventù e sport
-Amministrazione fondi Lotteria intercantonale e
-Sport-Toto
-Parco botanico Isole di Brissago
-– Caposezione (FD)
-– Capoufficio (FD)
-– Amministratore(trice) fondi
-– Consulente per l’alimentazione
-– Giurista
-– Responsabile (Case dello studente)
-– Assistente con formazione magistrale (Case dello
-studente)
-– Caposervizio
-– Consulente in organizzazioni sportive
-– Segretario(a)-contabile
-– Assistente in organizzazioni sportive
-– Capo-cuoco(a)
-– Capo operaio(a) giardiniere(a)
-– Autista monitore(trice)
-– Operaio(a) qualificato(a) (giardiniere(a))
-– Operaio(a) qualificato(a)
-– Cuoco(a)
-– Cuoco(a) senza attestato
-– Aiuto cuoco(a)
-
 15
 14
 (DS)
@@ -1317,6 +1226,85 @@ Classe speciale
 28-31 (32)
 28-30 (31)
 28-29
+
+– Tutore(trice) ufficiale-capoufficio (con titolo accademico) (FD)
+– Tutore(trice)
+– Assistente sociale con diploma
+o Assistente sociale con certificato d’esame
+– Segretario(a)
+– Contabile
+UFFICIO DEL SOSTEGNO SOCIALE E DELL’INSERIMENTO
+Servizio prestazioni
+Servizio ricuperi e contabilità
+Servizio dell’abitazione
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico (con titolo accademico)
+– Ispettore(trice) sociale
+– Caposervizio
+– Operatore(trice) socio-amministrativo
+– Contabile revisore(a)
+– Segretario(a)
+DIPARTIMENTO DELL’EDUCAZIONE, DELLA CULTURA E
+DELLO SPORT
+– Collaboratore(trice) personale
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web o esperienza che ne attesti l’equivalenza)
+– Funzionario(a) di direzione
+– Segretario(a) aggiunto(a)
+o Funzionario(a) amministrativo(a)
+– Impiegato(a) amministrativo(a)
+SEZIONE AMMINISTRATIVA
+Ufficio delle borse di studio e dei sussidi
+Ufficio della refezione e dei trasporti scolastici
+Case dello studente
+Ufficio gioventù e sport
+Amministrazione fondi Lotteria intercantonale e Sport-Toto
+Parco botanico Isole di Brissago
+– Caposezione (FD)
+– Capoufficio (FD)
+– Amministratore(trice) fondi
+– Consulente per l’alimentazione
+– Giurista
+– Responsabile (Case dello studente)
+– Assistente con formazione magistrale (Case dello studente)
+– Caposervizio
+– Consulente in organizzazioni sportive
+– Segretario(a)-contabile
+– Assistente in organizzazioni sportive
+– Capo-cuoco(a)
+– Capo operaio(a) giardiniere(a)
+– Autista monitore(trice)
+– Operaio(a) qualificato(a) (giardiniere(a))
+– Operaio(a) qualificato(a)
+– Cuoco(a)
+– Cuoco(a) senza attestato
+– Aiuto cuoco(a)
+– Addetto(a) alla mescita
+– Aiuto cucina
+DIVISIONE DELLA SCUOLA
+Ufficio studi e ricerche
+Ufficio dell’orientamento scolastico e professionale
+Ufficio dell’educazione fisica scolastica
+Centro didattico cantonale
+– Direttore(trice) (FD)
+– Direttore(trice) di Ufficio (FD)
+– Caposervizio (ginnastica correttiva) (FD)
+– Aggiunto(a)
+– Docente di ginnastica correttiva (con titolo accademico)
+– Segretario(a) (docente con titolo accademico)
+o Segretario(a) (docente con titolo intermedio)
+o Segretario(a) (docente SM senza titolo specifico)
+– Consulente (con titolo accademico)
+– Economista
+– Ricercatore(trice) (con titolo accademico)
+– Orientatore(trice) agli studi superiori
+– Capo sede regionale UOSP
+– Orientatore(trice) scolastico(a) e professionale
+– Bibliotecario(a) responsabile di sede
+
 27-29
 27-28
 25-27
@@ -1359,39 +1347,39 @@ Classe speciale
 28-30
 17
 (UIMS)
+
 35-36 (37)
 35-36
 34-35
 33-34
 32-33
 31-32
+30-31
+29-31
+23
+17
+(UES)
 
-– Addetto(a) alla mescita
-– Aiuto cucina
-DIVISIONE DELLA SCUOLA
-Ufficio studi e ricerche
-Ufficio dell’orientamento scolastico e
-professionale
-Ufficio dell’educazione fisica scolastica
-Centro didattico cantonale
-– Direttore(trice) (FD)
-– Direttore(trice) di Ufficio (FD)
-– Caposervizio (ginnastica correttiva) (FD)
-– Aggiunto(a)
-– Docente di ginnastica correttiva (con titolo
-accademico)
-– Segretario(a) (docente con titolo accademico)
-o Segretario(a) (docente con titolo intermedio)
-o Segretario(a) (docente SM senza titolo specifico)
-– Consulente (con titolo accademico)
-– Economista
-– Ricercatore(trice) (con titolo accademico)
-– Orientatore(trice) agli studi superiori
-– Capo sede regionale UOSP
-– Orientatore(trice) scolastico(a) e professionale
-– Bibliotecario(a) responsabile di sede
-– Docente di ginnastica correttiva con diploma
-cantonale
+35-36 (37)
+33-34
+32-33
+30-31
+30-31
+30-31
+30-31
+29-30
+29-30
+29-30
+29-30
+26-28
+25-27
+(DFP)
+(UAFC)
+(UISQ)
+(CpA)
+(CF)
+
+– Docente di ginnastica correttiva con diploma cantonale
 – Bibliotecario(a) o documentarista diplomato(a)
 – Assistente di biblioteca o documentarista
 – Caposervizio
@@ -1406,8 +1394,7 @@ Ispettorati delle scuole comunali
 – Capogruppo SP con titolo accademico
 – Assistente con titolo accademico
 – Assistente con titolo intermedio
-– Docente di sostegno pedagogico con titolo
-accademico
+– Docente di sostegno pedagogico con titolo accademico
 – Logopedista con titolo accademico
 – Psicomotricista con titolo accademico
 – Assistente senza titolo specifico
@@ -1432,11 +1419,9 @@ Scuole medie
 accademico)
 – Vicedirettore(trice) SME senza titolo specifico
 – Docente SME con titolo intermedio
-– Docente di sostegno pedagogico SME con titolo
-intermedio
+– Docente di sostegno pedagogico SME con titolo intermedio
 – Docente SME senza titolo specifico
-– Docente di sostegno pedagogico SME senza titolo
-specifico
+– Docente di sostegno pedagogico SME senza titolo specifico
 – Bidello(a)
 UFFICIO DELL’INSEGNAMENTO MEDIO SUPERIORE
 Licei
@@ -1447,30 +1432,33 @@ Scuola cantonale di commercio
 – Docente SMS
 – Aggiunto(a)
 – Docente di musica strumentale con titolo accademico
+– Docente di musica strumentale con titolo intermedio
+– Docente di musica strumentale senza titolo specifico
+– Segretario(a)
+– Bidello(a)
+UFFICIO DELL’EDUCAZIONE SPECIALE
+Ispettorati delle scuole speciali
+Servizio ortopedagogico itinerante
+– Direttore(trice) (capoufficio) (FD)
+– Ispettore(trice) (FD)
+– Caposervizio (con titolo accademico) (FD)
+– Docente Scuole speciali con titolo accademico
+– Ortopedagogista con titolo accademico
+– Logopedista con titolo accademico
+– Psicomotricista con titolo accademico
+– Docente Scuole speciali con titolo intermedio
+– Ortopedagogista con titolo intermedio
+– Logopedista con titolo intermedio
+– Psicomotricista con titolo intermedio
+– Ergoterapista con diploma
+– Docente Scuole speciali senza titolo specifico
+DIVISIONE DELLA FORMAZIONE PROFESSIONALE
+Direzione
+Ufficio amministrativo, delle finanze e del controllo
+Ufficio dell’innovazione e dello sviluppo della qualità
+Corsi per adulti
+Centri di formazione
 
-30-31
-29-31
-23
-17
-(UES)
-35-36 (37)
-33-34
-32-33
-30-31
-30-31
-30-31
-30-31
-29-30
-29-30
-29-30
-29-30
-26-28
-25-27
-(DFP)
-(UAFC)
-(UISQ)
-(CpA)
-(CF)
 (PT, FE e SI)
 Classe speciale
 35-36 (37)
@@ -1484,6 +1472,24 @@ Classe speciale
 29-30 (31)
 28-30 (31)
 28-29 (30)
+
+Pretirocinio, formazione empirica e sostegno individuale
+– Direttore(trice) (FD)
+– Aggiunto(a) al(la) direttore(trice) e sostituto(a) (FD)
+– Direttore(trice) CpA (FD)
+– Capoufficio dell’innovazione e dello sviluppo della qualità (FD)
+– Delegato(a) (capoufficio) al perfezionamento professionale
+(FD)
+– Direttore CF (FD)
+– Direttore PT, FE e SI (FD)
+– Esperto(a)
+– Capoufficio amministrativo, delle finanze e del controllo (FD)
+– Ispettore(trice)
+– Analista di sistemi
+– Aggiunto(a) e sostituto(a) capoufficio amministrativo, delle
+finanze e del controllo
+– Ispettore(trice) del tirocinio (docente)
+
 Sec. funzione di
 nomina
 Come doc. SPAI
@@ -1517,54 +1523,31 @@ Come doc. SPAI
 31-32
 32-33
 31-32
+30-32
+31-32
+30-31
+29-31
+30-32
+30-31
+33-34
+31-33
+31-32
+29-30
+31-32
+30-31
+29-31
+30-31
+29-30
+28-30
+Come doc. SPAI
+Sec. formazione
+(UFCS)
+(SSSE)
+(SSIG)
+(SSAT)
+(SMC)
+(SMP)
 
-– Docente di musica strumentale con titolo intermedio
-– Docente di musica strumentale senza titolo specifico
-– Segretario(a)
-– Bidello(a)
-UFFICIO DELL’EDUCAZIONE SPECIALE
-Ispettorati delle scuole speciali
-Servizio ortopedagogico itinerante
-– Direttore(trice) (capoufficio) (FD)
-– Ispettore(trice) (FD)
-– Caposervizio (con titolo accademico) (FD)
-– Docente Scuole speciali con titolo accademico
-– Ortopedagogista con titolo accademico
-– Logopedista con titolo accademico
-– Psicomotricista con titolo accademico
-– Docente Scuole speciali con titolo intermedio
-– Ortopedagogista con titolo intermedio
-– Logopedista con titolo intermedio
-– Psicomotricista con titolo intermedio
-– Ergoterapista con diploma
-– Docente Scuole speciali senza titolo specifico
-DIVISIONE DELLA FORMAZIONE PROFESSIONALE
-Direzione
-Ufficio amministrativo, delle finanze e del
-controllo
-Ufficio dell’innovazione e dello sviluppo della
-qualità
-Corsi per adulti
-Centri di formazione
-Pretirocinio, formazione empirica e sostegno
-individuale
-– Direttore(trice) (FD)
-– Aggiunto(a) al(la) direttore(trice) e sostituto(a) (FD)
-– Direttore(trice) CpA (FD)
-– Capoufficio dell’innovazione e dello sviluppo della
-qualità (FD)
-– Delegato(a) (capoufficio) al perfezionamento
-professionale (FD)
-– Direttore CF (FD)
-– Direttore PT, FE e SI (FD)
-– Esperto(a)
-– Capoufficio amministrativo, delle finanze e del
-controllo (FD)
-– Ispettore(trice)
-– Analista di sistemi
-– Aggiunto(a) e sostituto(a) capoufficio amministrativo,
-delle finanze e del controllo
-– Ispettore(trice) del tirocinio (docente)
 – Ispettore(trice) del tirocinio (non docente)
 – Bibliotecario(a) o documentarista diplomato(a)
 – Assistente con formazione magistrale
@@ -1599,9 +1582,6 @@ o Capo laboratorio SAM con titolo intermedio
 accademico
 o Vicedirettore(trice) SAA, SAM, LA, SMP, SA con titolo
 intermedio
-
-30-32
-
 o Vicedirettore(trice) SAA, SAM, LA, SMP, SA senza titolo
 specifico
 – Vicedirettore(trice) SPAI, SA con titolo accademico
@@ -1610,34 +1590,27 @@ o Vicedirettore(trice) SPAI, SA senza titolo specifico
 – Capoufficio tecnico SAM con titolo accademico
 o Capoufficio tecnico SAM con titolo intermedio
 – Docente SSSAA, SSST con titolo accademico
-o Docente SSSAA, SSST con titolo intermedio (bachelor
-SUP o U o equivalente)
+o Docente SSSAA, SSST con titolo intermedio (bachelor SUP o
+U o equivalente)
 o Docente SSSAA, SSST con diploma SSS, maestria o
 attestato professionale
+o Docente SSSAA, SSST con attestato di capacità
+– Docente SAM, SAA, SMP, LA con titolo accademico
+o Docente SAM, SAA, SMP, LA con titolo intermedio
+o Docente SAM, SAA, SMP, LA senza titolo specifico
+– Docente SPAI, SA con titolo accademico
+o Docente SPAI, SA con titolo intermedio
+o Docente SPAI, SA senza titolo specifico
+– Docente della formazione empirica
+– Modello(a) CSIA
+UFFICIO DELLA FORMAZIONE COMMERCIALE E DEI
+SERVIZI
+Scuola superiore di economia
+Scuola specializzata superiore di informatica di gestione
+Scuola specializzata superiore alberghiera e del turismo
+Scuole medie di commercio
+Scuole medie professionali
 
-31-32
-30-31
-29-31
-30-32
-30-31
-33-34
-31-33
-31-32
-29-30
-31-32
-30-31
-29-31
-30-31
-29-30
-28-30
-Come doc. SPAI
-Sec. formazione
-(UFCS)
-(SSSE)
-(SSIG)
-(SSAT)
-(SMC)
-(SMP)
 (SPC)
 34 (36)
 35-36
@@ -1682,94 +1655,9 @@ Come doc. SSAT
 29-31
 (DCSU)
 (ASP)
-
-o Docente SSSAA, SSST con attestato di capacità
-– Docente SAM, SAA, SMP, LA con titolo accademico
-o Docente SAM, SAA, SMP, LA con titolo intermedio
-o Docente SAM, SAA, SMP, LA senza titolo specifico
-– Docente SPAI, SA con titolo accademico
-o Docente SPAI, SA con titolo intermedio
-o Docente SPAI, SA senza titolo specifico
-– Docente della formazione empirica
-– Modello(a) CSIA
-UFFICIO DELLA FORMAZIONE COMMERCIALE E DEI
-SERVIZI
-Scuola superiore di economia
-Scuola specializzata superiore di informatica di
-gestione
-Scuola specializzata superiore alberghiera e del
-turismo
-Scuole medie di commercio
-Scuole medie professionali
-Scuole professionali commerciali
-– Capoufficio (FD)
-– Direttore(trice) SSSE, SSAT (FD)
-– Direttore(trice) SMC, SMP E SPC (FD)
-– Vicedirettore(trice) SSAT, SSSE
-– Vicedirettore(trice) CPC
-– Vicedirettore(trice) SPC con titolo accademico
-o Vicedirettore(trice) SPC con titolo intermedio
-o Vicedirettore(trice) SPC senza titolo specifico
-– Docente SSSE, SSAT con titolo accademico
-o Docente SSSE, SSAT con titolo intermedio (bachelor
-SUP o U o equivalente)
-o Docente SSSE, SSAT con diploma SSS, maestria o
-attestato professionale
-o Docente SSSE, SSAT con attestato di capacità
-– Docente SMC con titolo accademico
-o Docente SMC con titolo intermedio o senza titolo
-specifico
-– Docente SMP
-– Docente SPC
-– Docente Scuola segretariato d’albergo
-UFFICIO DELLA FORMAZIONE SANITARIA E SOCIALE
-Scuola superiore per le formazioni sanitarie
-Scuola superiore in cure infermieristiche
-Scuole superiori medico-tecniche
-Scuola specializzata per le professioni sanitarie e
-sociali
-Scuole medico-tecniche
-Scuola degli operatori sociali
-– Capoufficio (FD)
-– Direttore(trice) di SSFS, SSCI, SSMT (FD)
-– Direttore(trice) di SSPSS, SMT, SOS (FD)
-– Vicedirettore(trice) di SSFS, SSCI, SSMT
-– Vicedirettore(trice) di Scuola sociosanitaria
-– Vicedirettore(trice) SSPSS con titolo accademico
-o Vicedirettore(trice) SSPSS con titolo intermedio
-o Vicedirettore(trice) SSPSS senza titolo specifico
-– Docente libero professionista
-– Docente SSFS, SSCI, SSMT con titolo accademico
-o Docente SSFS, SSCI, SSMT con titolo intermedio
-(bachelor SUP o U o equivalente)
-o Docente SSFS, SSCI, SSMT con diploma SSS o
-maestria o attestato professionale
-o Docente SSFS, SSCI, SSMT con attestato di capacità
-– Docente con titolo accademico
-o Docente con titolo intermedio
-o Docente senza titolo specifico
-– Docente SSPSS senza titolo specifico
-DIVISIONE DELLA CULTURA E DEGLI STUDI
-UNIVERSITARI
-Alta scuola pedagogica
-
 Classe speciale
 36-37 (38)
 35-36 (37)
-
-– Direttore(trice) (FD)
-– Direttore(trice) dell’Alta scuola pedagogica (ASP) (FD)
-– Responsabili di settore dell’Alta scuola pedagogica
-(ASP)
-– Docenti Alta scuola pedagogica (ASP)
-– Segretario(a) (con titolo intermedio)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Bibliotecario(a) del sistema
-– Consulente informatico di II
-– Bibliotecario(a) diplomato(a)
-– Consulente informatico di III
-
 34-35
 29-30
 28-31 (34)
@@ -1797,8 +1685,104 @@ accademico)
 28-31 (34)
 27-28
 25-27
+
+Scuole professionali commerciali
+– Capoufficio (FD)
+– Direttore(trice) SSSE, SSAT (FD)
+– Direttore(trice) SMC, SMP E SPC (FD)
+– Vicedirettore(trice) SSAT, SSSE
+– Vicedirettore(trice) CPC
+– Vicedirettore(trice) SPC con titolo accademico
+o Vicedirettore(trice) SPC con titolo intermedio
+o Vicedirettore(trice) SPC senza titolo specifico
+– Docente SSSE, SSAT con titolo accademico
+o Docente SSSE, SSAT con titolo intermedio (bachelor SUP o
+U o equivalente)
+o Docente SSSE, SSAT con diploma SSS, maestria o attestato
+professionale
+o Docente SSSE, SSAT con attestato di capacità
+– Docente SMC con titolo accademico
+o Docente SMC con titolo intermedio o senza titolo specifico
+– Docente SMP
+– Docente SPC
+– Docente Scuola segretariato d’albergo
+UFFICIO DELLA FORMAZIONE SANITARIA E SOCIALE
+Scuola superiore per le formazioni sanitarie
+Scuola superiore in cure infermieristiche
+Scuole superiori medico-tecniche
+Scuola specializzata per le professioni sanitarie e sociali
+Scuole medico-tecniche
+Scuola degli operatori sociali
+– Capoufficio (FD)
+– Direttore(trice) di SSFS, SSCI, SSMT (FD)
+– Direttore(trice) di SSPSS, SMT, SOS (FD)
+– Vicedirettore(trice) di SSFS, SSCI, SSMT
+– Vicedirettore(trice) di Scuola sociosanitaria
+– Vicedirettore(trice) SSPSS con titolo accademico
+o Vicedirettore(trice) SSPSS con titolo intermedio
+o Vicedirettore(trice) SSPSS senza titolo specifico
+– Docente libero professionista
+– Docente SSFS, SSCI, SSMT con titolo accademico
+o Docente SSFS, SSCI, SSMT con titolo intermedio (bachelor
+SUP o U o equivalente)
+o Docente SSFS, SSCI, SSMT con diploma SSS o maestria o
+attestato professionale
+o Docente SSFS, SSCI, SSMT con attestato di capacità
+– Docente con titolo accademico
+o Docente con titolo intermedio
+o Docente senza titolo specifico
+– Docente SSPSS senza titolo specifico
+DIVISIONE DELLA CULTURA E DEGLI STUDI UNIVERSITARI
+Alta scuola pedagogica
+– Direttore(trice) (FD)
+– Direttore(trice) dell’Alta scuola pedagogica (ASP) (FD)
+– Responsabili di settore dell’Alta scuola pedagogica (ASP)
+– Docenti Alta scuola pedagogica (ASP)
+– Segretario(a) (con titolo intermedio)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Bibliotecario(a) del sistema
+– Consulente informatico di II
+– Bibliotecario(a) diplomato(a)
+– Consulente informatico di III
+– Segretario(a)
+– Addetto(a) tecnico(a) agli audiovisivi
+– Custode e capo(a) del materiale
+– Bidello(a)
+– Assistente all’informazione e alla documentazione (AID)
+MUSEO CANTONALE D’ARTE
+Pinacoteca Züst
+– Direttore(trice)-conservatore(trice) (FD)
+– Conservatore(trice) (con titolo accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Capo custode
+– Decoratore(trice)
+– Segretario(a)
+– Tecnico(a) di museo
+– Custode-cassiere(a)
+– Sorvegliante
+CENTRO DI DIALETTOLOGIA E DI ETNOGRAFIA
+– Direttore(trice) (FD)
+– Redattore(trice) (con titolo accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Documentarista (bibliotecario(a) diplomato(a))
+o Documentarista (assistente di biblioteca)
+
 24
 21-24
+
+– Segretario(a)
+– Restauratore(trice)
+ARCHIVIO DI STATO
+– Direttore(trice) Archivio di Stato (FD)
+– Archivista (con titolo accademico)
+– Redattore(trice) (con titolo accademico)
+– Bibliotecario(a) diplomato(a)
+– Segretario(a)
+– Operaio(a) qualificato(a)
+– Operaio(a) con pratica professionale con compiti particolari
+BIBLIOTECHE CANTONALI
+Lugano
+
 36-37 (38)
 28-31 (34)
 28-31 (34)
@@ -1827,75 +1811,6 @@ Stipendio fisso
 
 Classe speciale
 35 (38)
-
-– Segretario(a)
-– Addetto(a) tecnico(a) agli audiovisivi
-– Custode e capo(a) del materiale
-– Bidello(a)
-– Assistente all’informazione e alla documentazione
-(AID)
-MUSEO CANTONALE D’ARTE
-Pinacoteca Züst
-– Direttore(trice)-conservatore(trice) (FD)
-– Conservatore(trice) (con titolo accademico)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Capo custode
-– Decoratore(trice)
-– Segretario(a)
-– Tecnico(a) di museo
-– Custode-cassiere(a)
-– Sorvegliante
-CENTRO DI DIALETTOLOGIA E DI ETNOGRAFIA
-– Direttore(trice) (FD)
-– Redattore(trice) (con titolo accademico)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Documentarista (bibliotecario(a) diplomato(a))
-o Documentarista (assistente di biblioteca)
-– Segretario(a)
-– Restauratore(trice)
-ARCHIVIO DI STATO
-– Direttore(trice) Archivio di Stato (FD)
-– Archivista (con titolo accademico)
-– Redattore(trice) (con titolo accademico)
-– Bibliotecario(a) diplomato(a)
-– Segretario(a)
-– Operaio(a) qualificato(a)
-– Operaio(a) con pratica professionale con compiti
-particolari
-BIBLIOTECHE CANTONALI
-Lugano
-Locarno
-Bellinzona
-Mendrisio
-– Direttore(trice) Biblioteca cantonale (FD)
-– Archivista (con titolo accademico)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Bibliotecario(a) diplomato(a)
-– Assistente di biblioteca
-– Restauratore(trice) di libri antichi
-o Operaio(a) qualificato(a) (legatore(trice))
-– Custode
-– Assistente all’informazione e alla documentazione
-(AID)
-DIPARTIMENTO DEL TERRITORIO
-DIREZIONE E SEGRETERIA GENERALE
-– Collaboratore(trice) personale
-– Funzionario(a) di direzione
-– Segretario(a) aggiunto(a)
-o Funzionario(a) amministrativo(a)
-– Impiegato(a) amministrativo(a)
-SERVIZI GENERALI
-Ufficio giuridico
-Ufficio della gestione finanziaria e del controlling
-Ufficio dei lavori sussidiati e degli appalti
-Ufficio delle domande di costruzione
-Ufficio dell’Aeroporto cantonale, Locarno
-– Capo (FD)
-– Delegato cantonale per l’aviazione civile (FD)
-
 35 (38)
 33 (36)
 32 (35)
@@ -1927,6 +1842,74 @@ Ufficio dell’Aeroporto cantonale, Locarno
 28-30 (31)
 26-30 (31)
 26
+
+Locarno
+Bellinzona
+Mendrisio
+– Direttore(trice) Biblioteca cantonale (FD)
+– Archivista (con titolo accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Bibliotecario(a) diplomato(a)
+– Assistente di biblioteca
+– Restauratore(trice) di libri antichi
+o Operaio(a) qualificato(a) (legatore(trice))
+– Custode
+– Assistente all’informazione e alla documentazione (AID)
+DIPARTIMENTO DEL TERRITORIO
+
+DIREZIONE E SEGRETERIA GENERALE
+– Collaboratore(trice) personale
+– Funzionario(a) di direzione
+– Segretario(a) aggiunto(a)
+o Funzionario(a) amministrativo(a)
+– Impiegato(a) amministrativo(a)
+SERVIZI GENERALI
+Ufficio giuridico
+Ufficio della gestione finanziaria e del controlling
+Ufficio dei lavori sussidiati e degli appalti
+Ufficio delle domande di costruzione
+Ufficio dell’Aeroporto cantonale, Locarno
+– Capo (FD)
+– Delegato cantonale per l’aviazione civile (FD)
+– Capo staff
+– Capoufficio (FD)
+– Capoufficio (FD)
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Delegato(a) cantonale alla polizia del fuoco (con titolo
+accademico)
+o Delegato(a) cantonale alla polizia del fuoco
+– Addetto(a) all’educazione ambientale
+– Funzionario(a) tecnico(a) caposervizio
+– Capo campo
+– Ispettore(trice) caposervizio
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web, o esperienza che ne attesti l’equivalenza)
+– Ispettore(trice) contabile
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Ingegnere(a) o Architetto(a) STS
+– Contabile revisore
+– Segretario(a) controllore di volo
+– Tecnico(a) controllore
+– Segretario(a)
+– Segretario(a)
+SEZIONE AMMINISTRATIVA IMMOBILIARE
+Ufficio del demanio
+Ufficio del contenzioso SN
+Ufficio delle acquisizioni
+Ufficio del catasto demaniale
+– Capo (FD)
+– Capoufficio (con titolo accademico) (FD)
+o Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Funzionario(a) tecnico(a)
+– Funzionario(a) acquisitore(trice)
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
+
 25-28 (29)
 25-26
 24-25
@@ -1953,89 +1936,6 @@ Classe speciale
 21-23
 18-19
 (SPAAS)
-
-– Capo staff
-– Capoufficio (FD)
-– Capoufficio (FD)
-– Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Delegato(a) cantonale alla polizia del fuoco (con titolo
-accademico)
-o Delegato(a) cantonale alla polizia del fuoco
-– Addetto(a) all’educazione ambientale
-– Funzionario(a) tecnico(a) caposervizio
-– Capo campo
-– Ispettore(trice) caposervizio
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web, o esperienza che ne
-attesti l’equivalenza)
-– Ispettore(trice) contabile
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Ingegnere(a) o Architetto(a) STS
-– Contabile revisore
-– Segretario(a) controllore di volo
-– Tecnico(a) controllore
-– Segretario(a)
-– Segretario(a)
-SEZIONE AMMINISTRATIVA IMMOBILIARE
-Ufficio del demanio
-Ufficio del contenzioso SN
-Ufficio delle acquisizioni
-Ufficio del catasto demaniale
-– Capo (FD)
-– Capoufficio (con titolo accademico) (FD)
-o Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Funzionario(a) tecnico(a)
-– Funzionario(a) acquisitore(trice)
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Capo demanio
-– Segretario(a) del demanio
-– Segretario(a) del catasto
-– Tecnico(a) disegnatore(trice)
-– Capo cancelleria centralizzata
-– Tecnico(a) assistente diplomato(a) e geometra
-assistente
-– Disegnatore(trice)
-– Messaggero(a) autista
-– Operaio(a) qualificato(a)
-– Operaio(a) con pratica professionale con compiti
-particolari
-– Operaio(a) con pratica professionale
-DIVISIONE DELL’AMBIENTE
-– Direttore(trice) (FD)
-– Capoufficio segreteria (con titolo accademico) (FD)
-o Capoufficio segreteria (FD)
-– Giurista aggiunto(a)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Segretario(a)
-MUSEO CANTONALE DI STORIA NATURALE
-– Direttore(trice) (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Cartellonista
-– Segretario(a)-contabile
-– Tecnico(a) di museo
-– Custode-cassiere
-SEZIONE PER LA PROTEZIONE DELL’ARIA, DELL’ACQUA
-E DEL SUOLO
-Ufficio della protezione dell’aria
-Ufficio della protezione e della depurazione delle
-acque
-Ufficio delle industrie, della sicurezza e della
-protezione del suolo
-Ufficio della prevenzione dei rumori
-Ufficio della gestione dei rifiuti
 
 35 (38)
 32 (35)
@@ -2073,43 +1973,52 @@ Ufficio della gestione dei rifiuti
 17-19
 17
 32 (35)
-28-31 (34)
-28-30 (31)
-28-30 (31)
-25-28 (29)
-25-26
-25
-24
-20-23
-Classe speciale
-35(38)
-28-31 (34)
-23-24
 
-35 (38)
-32 (35)
-28-31 (34)
-28-30 (31)
-26
-25-28 (29)
-23-25
-23
-18-22
-
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Capo demanio
+– Segretario(a) del demanio
+– Segretario(a) del catasto
+– Tecnico(a) disegnatore(trice)
+– Capo cancelleria centralizzata
+– Tecnico(a) assistente diplomato(a) e geometra assistente
+– Disegnatore(trice)
+– Messaggero(a) autista
+– Operaio(a) qualificato(a)
+– Operaio(a) con pratica professionale con compiti particolari
+– Operaio(a) con pratica professionale
+DIVISIONE DELL’AMBIENTE
+– Direttore(trice) (FD)
+– Capoufficio segreteria (con titolo accademico) (FD)
+o Capoufficio segreteria (FD)
+– Giurista aggiunto(a)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Segretario(a)
+MUSEO CANTONALE DI STORIA NATURALE
+– Direttore(trice) (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Cartellonista
+– Segretario(a)-contabile
+– Tecnico(a) di museo
+– Custode-cassiere
+SEZIONE PER LA PROTEZIONE DELL’ARIA, DELL’ACQUA E
+DEL SUOLO
+Ufficio della protezione dell’aria
+Ufficio della protezione e della depurazione delle acque
+Ufficio delle industrie, della sicurezza e della protezione del
+suolo
+Ufficio della prevenzione dei rumori
+Ufficio della gestione dei rifiuti
 Ufficio del risparmio energetico
 Laboratorio
 Ufficio dei servizi tecnico-amministrativi
 – Caposezione (FD)
 – Capoufficio e sostituto(a) caposezione (FD)
-– Ingegnere(a) chimico(a) o chimico(a) capo laboratorio
-(FD)
+– Ingegnere(a) chimico(a) o chimico(a) capo laboratorio (FD)
 – Capoufficio (con titolo accademico) (FD)
 o Capoufficio (FD)
-– Ingegnere(a) (con titolo accademico) sostituto(a)
-capoufficio
+– Ingegnere(a) (con titolo accademico) sostituto(a) capoufficio
 – Ingegnere(a) chimico(a) (con titolo accademico)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Ingegnere(a) STS chimico(a)
 – Architetto(a) o ingegnere(a) STS
@@ -2127,16 +2036,14 @@ accademico)
 – Disegnatore(trice)
 – Operaio(a) qualificato(a)
 SEZIONE FORESTALE
-Ufficio dei pericoli naturali, degli incendi e dei
-progetti
+Ufficio dei pericoli naturali, degli incendi e dei progetti
 Ufficio delle misure promozionali e del vivaio
 Ufficio della pianificazione e della conservazione
 Ufficio della selvicoltura e del demanio
 Ufficio di circondario forestale
 – Caposezione (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Forestale di I con diploma federale
@@ -2146,37 +2053,30 @@ accademico)
 – Operaio(a)
 UFFICIO DELLA CACCIA E DELLA PESCA
 – Capoufficio (con titolo accademico) (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Funzionario(a) tecnico(a)
-– Capo(a) guardie
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Caposervizio
-– Guardacaccia e pesca capo-circondario
-– Guardacaccia e pesca con diplomi federali
-– Guardacaccia e pesca
-DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA
-MOBILITÀ
-– Direttore(trice) (FD)
-– Capo staff (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Segretario(a)
-SEZIONE DELLA MOBILITÀ
-Ufficio della pianificazione e tecnica del traffico
-Ufficio delle infrastrutture dei trasporti
-Ufficio dei trasporti pubblici
-– Caposezione (FD)
-– Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Funzionario(a) tecnico(a)
-– Tecnico(a) disegnatore(trice) di I
-– Collaboratore(trice) tecnico amministrativo(a)
-– Tecnico(a) assistente o Tecnico(a) disegnatore(trice)
-– Segretario(a)
-– Disegnatore(trice)
-SEZIONE DELLO SVILUPPO TERRITORIALE
+
+28-31 (34)
+28-30 (31)
+28-30 (31)
+25-28 (29)
+25-26
+25
+24
+20-23
+
+Classe speciale
+35(38)
+28-31 (34)
+23-24
+
+35 (38)
+32 (35)
+28-31 (34)
+28-30 (31)
+26
+25-28 (29)
+23-25
+23
+18-22
 
 35 (38)
 32 (35)
@@ -2219,6 +2119,88 @@ Classe speciale
 
 35 (38)
 32 (35)
+
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Funzionario(a) tecnico(a)
+– Capo(a) guardie
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Caposervizio
+– Guardacaccia e pesca capo-circondario
+– Guardacaccia e pesca con diplomi federali
+– Guardacaccia e pesca
+DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA
+MOBILITÀ
+– Direttore(trice) (FD)
+– Capo staff (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Segretario(a)
+SEZIONE DELLA MOBILITÀ
+Ufficio della pianificazione e tecnica del traffico
+Ufficio delle infrastrutture dei trasporti
+Ufficio dei trasporti pubblici
+– Caposezione (FD)
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Funzionario(a) tecnico(a)
+– Tecnico(a) disegnatore(trice) di I
+– Collaboratore(trice) tecnico amministrativo(a)
+– Tecnico(a) assistente o Tecnico(a) disegnatore(trice)
+– Segretario(a)
+– Disegnatore(trice)
+SEZIONE DELLO SVILUPPO TERRITORIALE
+Ufficio del piano direttore
+Ufficio della pianificazione locale
+Ufficio della natura e del paesaggio
+Ufficio dei beni culturali
+– Caposezione (FD)
+– Capoufficio (FD)
+– Conservatore(trice) (dei monumenti) caposervizio
+– Aggiunto(a) al Caposezione (con titolo accademico) (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+sostituto(a) capoufficio
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Ricercatore(trice) caposervizio
+– Archeologo(a) caposervizio
+– Funzionario(a) tecnico(a)
+– Tecnico(a) disegnatore(trice) di I
+– Collaboratore(trice) tecnico amministrativo(a)
+– Tecnico(a) disegnatore(trice)
+– Segretario(a)
+– Fotografo(a)
+DIVISIONE DELLE COSTRUZIONI
+Ufficio dei corsi d’acqua
+Ufficio degli automezzi e delle macchine dello Stato
+– Direttore(trice) (FD)
+– Capo staff (FD)
+– Capoprogetto PTL (FD)
+– Capoufficio (con titolo accademico) (FD)
+– Aggiunto(a) e sostituto(a) Capoprogetto PTL
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Funzionario(a) tecnico(a)
+– Capo assistente
+– Tecnico(a) assistente e tecnico(a) disegnatore(trice) di I
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Caposervizio
+– Tecnico(a) assistente e disegnatore(trice)
+– Capo meccanici
+– Segretario(a)
+– Capo operaio(a)
+– Sostituto(a) capo operaio(a)
+– Operaio(a) specialista di II o I
+– Disegnatore(trice)
+– Operaio(a) qualificato(a)
+– Operaio(a) con pratica professionale con compiti particolari
+AREA DEL SUPPORTO E DEL COORDINAMENTO
+Ufficio dei servizi centrali e della geomatica
+Ufficio delle commesse pubbliche e della programmazione
+Ufficio della gestione dei manufatti
+Ufficio del tracciato
+Ufficio della segnaletica stradale e degli impianti
+pubblicitari
+– Capoarea (FD)
+– Capoufficio (con titolo accademico) (FD)
+
 30 (32)
 28-31 (34)
 28-30 (31)
@@ -2234,92 +2216,10 @@ Classe speciale
 18-22
 17-19
 (AOsop)
+
 35 (38)
 32 (35)
 30 (32)
-
-Ufficio del piano direttore
-Ufficio della pianificazione locale
-Ufficio della natura e del paesaggio
-Ufficio dei beni culturali
-– Caposezione (FD)
-– Capoufficio (FD)
-– Conservatore(trice) (dei monumenti) caposervizio
-– Aggiunto(a) al Caposezione (con titolo accademico)
-(FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico) sostituto(a) capoufficio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Ricercatore(trice) caposervizio
-– Archeologo(a) caposervizio
-– Funzionario(a) tecnico(a)
-– Tecnico(a) disegnatore(trice) di I
-– Collaboratore(trice) tecnico amministrativo(a)
-– Tecnico(a) disegnatore(trice)
-– Segretario(a)
-– Fotografo(a)
-DIVISIONE DELLE COSTRUZIONI
-Ufficio dei corsi d’acqua
-Ufficio degli automezzi e delle macchine dello
-Stato
-– Direttore(trice) (FD)
-– Capo staff (FD)
-– Capoprogetto PTL (FD)
-– Capoufficio (con titolo accademico) (FD)
-– Aggiunto(a) e sostituto(a) Capoprogetto PTL
-– Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Funzionario(a) tecnico(a)
-– Capo assistente
-– Tecnico(a) assistente e tecnico(a) disegnatore(trice) di
-I
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Caposervizio
-– Tecnico(a) assistente e disegnatore(trice)
-– Capo meccanici
-– Segretario(a)
-– Capo operaio(a)
-– Sostituto(a) capo operaio(a)
-– Operaio(a) specialista di II o I
-– Disegnatore(trice)
-– Operaio(a) qualificato(a)
-– Operaio(a) con pratica professionale con compiti
-particolari
-AREA DEL SUPPORTO E DEL COORDINAMENTO
-Ufficio dei servizi centrali e della geomatica
-Ufficio delle commesse pubbliche e della
-programmazione
-Ufficio della gestione dei manufatti
-Ufficio del tracciato
-Ufficio della segnaletica stradale e degli impianti
-pubblicitari
-– Capoarea (FD)
-– Capoufficio (con titolo accademico) (FD)
-– Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
-– Funzionario(a) tecnico(a)
-– Capo assistente
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
-– Collaboratore(trice) tecnico(a) amministrativo(a)
-– Caposervizio
-– Assistente tecnico(a) diplomato(a)
-– Tecnico(a) assistente e disegnatore(trice)
-– Capo operaio(a)
-– Assistente
-– Operaio(a) specialista di II o I
-– Disegnatore(trice)
-– Operaio(a) qualificato(a)
-AREA OPERATIVA DEL SOPRACENERI
-Ufficio della progettazione del Sopraceneri
-Ufficio della direzione lavori del Sopraceneri
-– Capoarea (FD)
-– Capoufficio (con titolo accademico) (FD)
-– Capoufficio (FD)
-
 28-31 (34)
 28-30 (31)
 27
@@ -2330,6 +2230,7 @@ Ufficio della direzione lavori del Sopraceneri
 21-23
 18-22
 (AOsot)
+
 35 (38)
 32 (35)
 30 (32)
@@ -2373,20 +2274,31 @@ Ufficio della direzione lavori del Sopraceneri
 17-19
 17
 16
-(DFE)
-Stipendio fisso
-28 (30)
-25-26
-21-25 (27)
-21-22
-13-19
 
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Capo assistente
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
+– Collaboratore(trice) tecnico(a) amministrativo(a)
+– Caposervizio
+– Assistente tecnico(a) diplomato(a)
+– Tecnico(a) assistente e disegnatore(trice)
+– Capo operaio(a)
+– Assistente
+– Operaio(a) specialista di II o I
+– Disegnatore(trice)
+– Operaio(a) qualificato(a)
+AREA OPERATIVA DEL SOPRACENERI
+Ufficio della progettazione del Sopraceneri
+Ufficio della direzione lavori del Sopraceneri
+– Capoarea (FD)
+– Capoufficio (con titolo accademico) (FD)
+– Capoufficio (FD)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
+– Funzionario(a) tecnico(a)
+– Capo assistente
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Assistente tecnico(a) diplomato(a)
 – Tecnico(a) assistente e disegnatore(trice)
@@ -2398,12 +2310,10 @@ Ufficio della direzione lavori del Sottoceneri
 – Capoarea (FD)
 – Capoufficio (con titolo accademico) (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Capo assistente
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Assistente tecnico(a) diplomato(a)
 – Tecnico(a) assistente e disegnatore(trice)
@@ -2412,25 +2322,20 @@ I
 – Disegnatore(trice)
 AREA DELL’ESERCIZIO E DELLA MANUTEZIONE
 Ufficio del coordinamento dei CMsc
-Ufficio del coordinamento dell’Unità territoriale
-(UT)
-Ufficio della gestione tecnico-amministrativa
-dell’UT
+Ufficio del coordinamento dell’Unità territoriale (UT)
+Ufficio della gestione tecnico-amministrativa dell’UT
 Ufficio dei servizi elettromeccanici dell’UT
-Ufficio dei servizi di manutenzione stradale
-dell’UT
+Ufficio dei servizi di manutenzione stradale dell’UT
 – Capoarea (FD)
 – Capoufficio coordinamento dei CMsc (FD)
 – Capoufficio coordinamento dell’UT (FD)
 – Capoufficio (con titolo accademico) (FD)
 o Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Capo centro di manutenzione strade cantonali (FD)
 – Funzionario(a) tecnico(a)
 – Capo assistente
-– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di
-I
+– Tecnico(a) disegnatore(trice) o tecnico(a) assistente di I
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Caposervizio
 – Assistente tecnico(a) diplomato(a)
@@ -2447,22 +2352,17 @@ o Conducente praticante di veicoli pesanti
 – Operaio(a) specialista di II o I
 – Disegnatore(trice)
 – Operaio(a) qualificato(a)
-– Operaio(a) con pratica professionale con compiti
-particolari
+– Operaio(a) con pratica professionale con compiti particolari
 – Operaio(a) con pratica professionale
-DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
-DIREZIONE E SEGRETERIA GENERALE
-– Collaboratore(trice) personale
-– Responsabile web (con diploma universitario o di
-scuola universitaria professionale o di SSIG, diploma
-federale o esperienza che ne attesti l’equivalenza)
-o Responsabile web (con maturità o certificati di
-formazione specifici per il web o esperienza che ne
-attesti l’equivalenza)
-– Funzionario(a) di direzione
-– Segretario(a) aggiunto(a)
-o Funzionario(a) amministrativo(a)
 
+(DFE)
+Stipendio fisso
+28 (30)
+
+25-26
+21-25 (27)
+21-22
+13-19
 12-19
 
 Classe speciale
@@ -2488,6 +2388,7 @@ Classe speciale
 27-28
 23-24
 23
+
 33 (36)
 28-31 (34)
 32 (35)
@@ -2517,14 +2418,18 @@ Classe speciale
 30-31 (34)
 30-31 (34)
 30-31 (34)
-30-31 (34)
-30-31 (34)
-30-31 (34)
-27-29
-27-29
-27-29
-27-29
 
+DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
+DIREZIONE E SEGRETERIA GENERALE
+– Collaboratore(trice) personale
+– Responsabile web (con diploma universitario o di scuola
+universitaria professionale o di SSIG, diploma federale o
+esperienza che ne attesti l’equivalenza)
+o Responsabile web (con maturità o certificati di formazione
+specifici per il web o esperienza che ne attesti l’equivalenza)
+– Funzionario(a) di direzione
+– Segretario(a) aggiunto(a)
+o Funzionario(a) amministrativo(a)
 – Impiegato(a) amministrativo(a)
 AMMINISTRAZIONE DELLA CASSA PENSIONI
 Ufficio tecnico
@@ -2543,23 +2448,20 @@ Ufficio della difesa contro gli incendi
 – Direttore(trice) (FD)
 – Capo staff
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Segretario(a)
 – Aiuto amministrativo(a)
 UFFICIO DI STATISTICA
 – Capoufficio (FD)
 – Aggiunto(a) e sostituto(a) capoufficio
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Bibliotecario(a) diplomato(a)
 – Segretario(a)
 – Segretario(a)
 UFFICIO DEL CONTROLLING E DELLE ANALISI
 FINANZIARIE
 – Capoufficio (con titolo accademico) (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 UFFICIO DELL’ENERGIA
 – Capoufficio (con titolo accademico) (FD)
 – Collaboratore(trice) tecnico(a) amministrativo(a)
@@ -2573,8 +2475,7 @@ Ufficio della contabilità analitica
 o Capoufficio (FD)
 – Aggiunto(a) e sostituto(a) caposezione
 – Economista
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Consulente SAP di I
 – Consulente SAP di II
 – Ispettore(trice) finanziario(a)
@@ -2585,10 +2486,8 @@ CENTRO DEI SISTEMI INFORMATIVI
 Gestione amministrativa
 Area dei servizi di consulenza
 Area di sviluppo e dell’integrazione applicativa
-Area della produzione e dell’erogazione dei
-servizi centrali
-Area dell’informatica decentralizzata e del
-servizio utente
+Area della produzione e dell’erogazione dei servizi centrali
+Area dell’informatica decentralizzata e del servizio utente
 – Direttore(trice) (FD)
 – Capoarea (FD)
 – Capo gestione amministrativa (FD)
@@ -2599,14 +2498,14 @@ servizio utente
 – Perito organizzatore(trice) di I
 – Consulente informatico di I
 – Informatico aziendale
-– Progettista di I
-– Relationship Manager di I
-– Pianificatore(trice) di architetture di I
-– Perito organizzatore(trice) di II
-– Consulente informatico di II
-– Analista-programmatore(trice)
-– Sistemista di II
 
+30-31 (34)
+30-31 (34)
+30-31 (34)
+27-29
+27-29
+27-29
+27-29
 27-29
 27-29
 27-29
@@ -2672,14 +2571,14 @@ Contr. Spec.
 25-26
 25-26
 23-26
-23-25
-23-25
-23
-22
-20-21
-18-22
-17-19
 
+– Progettista di I
+– Relationship Manager di I
+– Pianificatore(trice) di architetture di I
+– Perito organizzatore(trice) di II
+– Consulente informatico di II
+– Analista-programmatore(trice)
+– Sistemista di II
 – Progettista di II
 – Relationship Manager di II
 – Pianificatore(trice) di architetture di II
@@ -2719,8 +2618,7 @@ Centro di formazione e sviluppo
 – Capoufficio (FD)
 – Medico del personale
 – Assistente del personale
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Consulente SAP di I
 – Responsabile della sicurezza e della salute sul lavoro
 – Consulente SAP di II
@@ -2741,8 +2639,7 @@ Area di manutenzione
 – Caposezione (FD)
 – Capo Area (FD)
 – Capo Progetto
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Consulente SAP di II
 – Caposervizio
@@ -2755,14 +2652,14 @@ accademico)
 – Caposervizio
 – Approvvigionatore
 – Disegnatore(trice) di I
-– Tecnico(a) disegnatore(trice)
-– Utente qualificato SAP
-– Segretario(a)
-– Capo operaio(a)
-– Operaio(a) specialista
-– Disegnatore(trice) di II
-– Operaio(a)
 
+23-25
+23-25
+23
+22
+20-21
+18-22
+17-19
 (DdC)
 
 Classe speciale
@@ -2818,14 +2715,14 @@ Classe speciale
 23
 
 35 (38)
-32 (35)
-30 (32)
-29-31
-28-29
-28-31 (34)
-28-31 (34)
-27-30 (31)
 
+– Tecnico(a) disegnatore(trice)
+– Utente qualificato SAP
+– Segretario(a)
+– Capo operaio(a)
+– Operaio(a) specialista
+– Disegnatore(trice) di II
+– Operaio(a)
 DIVISIONE DELLE CONTRIBUZIONI
 Cancelleria
 Ufficio delle imposte alla fonte
@@ -2884,8 +2781,7 @@ Ufficio dell’ispettorato del lavoro
 – Caposezione (FD)
 – Capoufficio (FD)
 – Capoufficio (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Consulente economico (con titolo accademico)
 – Ispettore(trice) cantonale del lavoro
 – Caposervizio
@@ -2899,15 +2795,14 @@ Ufficio di collocamento
 Ufficio giuridico
 Ufficio delle misure attive
 – Caposezione (FD)
-– Capoufficio (con titolo accademico) (FD)
-– Capoufficio (FD)
-– Capo sede regionale
-– Aggiunto(a) e sostituto(a) capo sede (Lugano e
-Locarno)
-– Collaboratore(trice) (con titolo accademico)
-– Giurista
-– Coordinatore(trice)
 
+32 (35)
+30 (32)
+29-31
+28-29
+28-31 (34)
+28-31 (34)
+27-30 (31)
 25-28 (29)
 27-28
 27-28
@@ -2919,6 +2814,13 @@ Locarno)
 24
 23
 
+– Capoufficio (con titolo accademico) (FD)
+– Capoufficio (FD)
+– Capo sede regionale
+– Aggiunto(a) e sostituto(a) capo sede (Lugano e Locarno)
+– Collaboratore(trice) (con titolo accademico)
+– Giurista
+– Coordinatore(trice)
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Caposervizio
 – Consulente del personale URC capo gruppo
@@ -2931,15 +2833,6 @@ o Consulente del personale URC (senza brevetto)
 – Segretario(a)
 SEZIONE DELL’AGRICOLTURA
 Ufficio dei miglioramenti strutturali
-Ufficio dei pagamenti diretti
-Ufficio della consulenza agricola
-Ufficio pianificazione agricola
-– Ingegnere(a) caposezione (FD)
-– Ingegnere(a) agronomo(a) capoufficio (FD)
-– Capoufficio (con titolo accademico) (FD)
-o Capoufficio (FD)
-– Economista
-– Economista per i crediti agricoli di investimento
 
 35 (38)
 32 (35)
@@ -2992,13 +2885,16 @@ o Capoufficio (FD)
 25-28 (29)
 25-28 (29)
 25-28 (29)
-24-26
-25-27
-24-27
-23-26
-23-25
-23-25
 
+Ufficio dei pagamenti diretti
+Ufficio della consulenza agricola
+Ufficio pianificazione agricola
+– Ingegnere(a) caposezione (FD)
+– Ingegnere(a) agronomo(a) capoufficio (FD)
+– Capoufficio (con titolo accademico) (FD)
+o Capoufficio (FD)
+– Economista
+– Economista per i crediti agricoli di investimento
 – Ingegnere(a) agronomo(a) aggiunto(a)
 – Ingegnere(a) agronomo(a)
 – Funzionario(a) tecnico(a)
@@ -3009,8 +2905,8 @@ o Ingegnere(a) agricolo STS
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Ispettore(trice)
 – Tecnico(a) agricolo(a) funzionario(a) di II o I
-– Tecnico(a) agricolo(a) con diploma tecnico ST o
-maestria federale
+– Tecnico(a) agricolo(a) con diploma tecnico ST o maestria
+federale
 – Tecnico(a) disegnatore(trice)
 – Segretario(a) contabile
 – Segretario(a)
@@ -3022,16 +2918,15 @@ o Operaio(a) agricolo(a) qualificato(a)
 – Tecnico(a) agricolo(a) aziendale aggiunto(a)
 – Disegnatore(trice)
 – Addetto(a) ai lavori cartografici
-– Operaio(a) agricolo(a) con pratica professionale e
-compiti particolari
+– Operaio(a) agricolo(a) con pratica professionale e compiti
+particolari
 – Operaio(a) agricolo(a) con pratica professionale
 – Operaio(a) agricolo(a)
 SEZIONE DELLE BONIFICHE E DEL CATASTO
 Cancelleria
-Ufficio della misurazione ufficiale e della
-geoinformazione
-Ufficio per l’approvvigionamento idrico e la
-sistemazione fondiaria
+Ufficio della misurazione ufficiale e della geoinformazione
+Ufficio per l’approvvigionamento idrico e la sistemazione
+fondiaria
 Ufficio stima
 – Ingegnere(a) caposezione (FD)
 – Ingegnere(a) capoufficio (FD)
@@ -3040,30 +2935,29 @@ Ufficio stima
 – Ingegnere(a) aggiunto(a)
 – Membro (con titolo accademico)
 o Membro (Ufficio stima)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Funzionario(a) tecnico(a)
 – Capoufficio cancelleria (FD)
 – Estimatore(trice) con funzione di capo gruppo
 – Tecnico(a) disegnatore(trice) di I
-– Estimatore(trice) ing. o arch. STS responsabile di
-circondario
+– Estimatore(trice) ing. o arch. STS responsabile di circondario
 – Ingegnere(a) STS
 – Ingegnere(a) o architetto(a) STS
 – Geometra tecnico(a) STS
 – Collaboratore(trice) tecnico(a) amministrativo(a)
-– Estimatore(trice) (ingegnere(a) o architetto(a)
-STS)
-o Estimatore(trice)
-– Tecnico(a) catastale con certificati federali
-– Estimatore(trice) responsabile di circondario
-– Tecnico(a) verificatore(trice)
-– Tecnico(a) disegnatore(trice)
-– Segretario(a)-ispettore(trice)
+– Estimatore(trice)
+(ingegnere(a) o architetto(a) STS)
 
+24-26
+25-27
+24-27
+23-26
+23-25
+23-25
 23
 18-22
 17-19
+
 32 (35)
 28-31 (34)
 28 (30)
@@ -3087,14 +2981,19 @@ Classe speciale
 13-19
 12-19
 
+o Estimatore(trice)
+– Tecnico(a) catastale con certificati federali
+– Estimatore(trice) responsabile di circondario
+– Tecnico(a) verificatore(trice)
+– Tecnico(a) disegnatore(trice)
+– Segretario(a)-ispettore(trice)
 – Segretario(a)
 – Disegnatore(trice)
 – Canneggiatore(trice)
 AZIENDA AGRARIA CANTONALE
 Demanio agricolo
 – Direttore(trice) (FD)
-– Collaboratore(trice) scientifico(a) (con titolo
-accademico)
+– Collaboratore(trice) scientifico(a) (con titolo accademico)
 – Capo azienda (FD)
 – Collaboratore(trice) tecnico(a) amministrativo(a)
 – Economo(a)
@@ -3108,7 +3007,7 @@ CANTONE TICINO
 – Capo(a) settore revisione procedurale-finan​ziaria e
 aggiunto(a) di direzione
 – Capo(a) settore revisione informatica
-– Giurista (coordinatore settore giuridicoammini​strativo)
+– Giurista (coordinatore settore giuridico-ammini​strativo)
 – Perito(a) revisore di I
 – Perito(a) revisore di II
 – Perito(a) revisore di III
@@ -3119,17 +3018,18 @@ o Funzionario(a) amministrativo(a)
 – Impiegato(a) amministrativo(a)
 
 Art. 2
-Il Regolamento concernente le funzioni e le classiﬁcazioni dei dipendenti dello
-Stato del 21 febbraio 2006 è abrogato.
+Il Regolamento concernente le funzioni e le classiﬁcazioni dei dipendenti dello Stato del 21
+febbraio 2006 è abrogato.
 Art. 3
 
-Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
+Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
 [2]
-esecutivi ed entra in vigore immediatamente.
+entra in vigore immediatamente.
+
 Pubblicato nel BU 2008, 244, 567.
 
 [1]
 [2]
 
-Art. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 359.
+Art. modificato dal R 26.5.2010; in vigore dal 1.6.2010 - BU 2010, 193; precedente modifica: BU 2009, 359.
 Entrata in vigore: 3 giugno 2008 - BU 2008, 244.
