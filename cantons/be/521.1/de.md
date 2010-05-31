@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/112035/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/112046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -473,7 +473,8 @@ Feuerwehrgesetz vom 20. Januar 1994 (FFG [BSG 871.11]).
 2.4.3 Spitalversorgung, Rettungswesen
 Art. 29
 Die Spitalversorgung und das Rettungswesen erfüllen ihre Aufgaben bei Katastrophen und in Notlagen
-gemäss dem Spitalversorgungsgesetz vom 5. Juni 2005 (SpVG [BSG 812.11]).
+gemäss dem Spitalversorgungsgesetz vom 5. Juni 2005 (SpVG) [Aufgehoben durch Spitalversorgungsgesetz
+vom 13. 6. 2013, BSG 812.11].
 2.4.4 Koordinierter Sanitätsdienst (KSD)
 Art. 30
 Aufgaben

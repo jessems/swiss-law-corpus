@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/112035/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/112046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -481,11 +481,12 @@ conformément à la loi du 20 janvier 1994 sur la protection contre le feu et su
 2.4.3 Soins hospitaliers et sauvetage
 Art. 29
 Les soins hospitaliers et préhospitaliers en cas de catastrophe et en situation d'urgence sont régis par la
-loi du 5 juin 2005 sur les soins hospitaliers (LSH) [RSB 812.11].
+loi du 5 juin 2005 sur les soins hospitaliers (LSH) [Abrogée par L du 13. 6. 2013 sur les soins hospitaliers
+(LSH); RSB 812.11].
 2.4.4 Service sanitaire coordonné (SSC)
 Art. 30
-Mission
 
+Mission
 1 Le Service sanitaire coordonné seconde les organes de la santé publique, par l'intervention coordonnée
 
 des moyens fournis par la protection de la population, par des organisations privées et par l'armée, afin
