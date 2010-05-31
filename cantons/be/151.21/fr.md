@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128735/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/128757/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -19,9 +19,7 @@ sur proposition de la Commission de la réforme parlementaire,
 arrête: [Préambule selon teneur du 17. 6. 1996]
 I. Dispositions générales
 Article premier
-But
-La présente loi définit le statut et l'organisation du Grand Conseil, et réglemente ses rapports avec le
-Conseil-exécutif, l'administration cantonale et les autorités judiciaires supérieures.
+... [Abrogé le 19. 1. 2009]
 1. Constitution
 Art. 2
 Séance constitutive
@@ -83,6 +81,7 @@ les agents et agentes du Contrôle des finances.
 2 ... [Abrogé le 28. 3. 2006]
 
 2. Les députés
+
 Art. 4 [Teneur du 9. 2. 2004]
 Droits de procédure [Teneur du 9. 2. 2004]
 1 Tout député peut
@@ -143,7 +142,6 @@ Art. 8
 4. Finances [Titre selon teneur du 1. 11. 1993]
 Art. 9 [Teneur du 1. 11. 1993]
 Ressources financières
-
 1 Des ressources financières sont mises à la disposition du Grand Conseil dans le budget pour ses
 
 besoins propres.
@@ -206,18 +204,29 @@ aux frais de secrétariat ainsi que les dispositions complémentaires dans son r
 Art. 13
 1 Le Grand Conseil se réunit périodiquement en session. [Teneur du 1. 11. 1993]
 2 Il arrête le plan des sessions après avoir entendu le Conseil-exécutif. [Teneur du 1. 11. 1993]
-3 Une session supplémentaire est convoquée si le Grand Conseil en décide ainsi ou que le président ou la
+3 Si les sessions ordinaires ne suffisent pas pour traiter l’ensemble des affaires, le Grand Conseil peut,
 
-présidente du Grand Conseil (ci-après le président ou la présidente), 40 députés [Teneur du 9. 2. 2004] au
-moins ou le Conseil-exécutif en fassent la demande entre deux sessions.
+après avoir entendu le Conseil-exécutif, décider de convoquer une session supplémentaire. [Teneur du 19.
+1. 2009]
+4 Si des événements ou des développements particuliers le requièrent, le président ou la présidente du
+
+Grand Conseil, un quart des députés et députées ou le Conseil-exécutif peuvent demander la convocation
+d’une session extraordinaire. [Introduit le 19. 1. 2009]
 Art. 13a [Introduit le 17. 6. 1996]
 Ajournement et clôture
 Le Grand Conseil ajourne ses délibérations et clôt ses séances à son gré.
 6. Publicité
-Art. 14 [Teneur du 9. 2. 2004]
+Art. 14 [Teneur du 19. 1. 2009]
 
 Publicité
-Les séances du Grand Conseil sont publiques.
+1 Les séances du Grand Conseil sont publiques.
+2 Le Journal du Grand Conseil rend compte des délibérations et contient les documents faisant l'objet des
+
+délibérations.
+3 Les séances et les documents faisant l'objet des délibérations des organes du Grand Conseil (art. 16, al.
+
+1) ne sont en principe pas accessibles au public. Les séances des organes qui en vertu de dispositions
+spéciales rendent des décisions définitives sont publiques.
 Art. 15
 Médias
 1 Les organes du Grand Conseil aident les médias à rendre compte des débats parlementaires.
@@ -237,6 +246,18 @@ la loi.
 2 Le règlement du Grand Conseil peut prévoir que l'adoption des arrêtés portant sur des questions de
 
 procédure requiert un nombre de voix différent.
+8. Inscription au programme de la session [Introduit le 19. 1. 2009]
+Art. 15c [Introduit le 19. 1. 2009]
+1 Après l’examen préliminaire en commission, une affaire est transmise à la Conférence des présidents en
+
+vue de son inscription au programme de la session.
+2 Le Conseil-exécutif a la possibilité de retirer une affaire jusqu’à la décision de la Conférence des
+
+présidents concernant le programme de la session.
+3 Une fois adopté par la Conférence des présidents, le programme de la session ne peut plus être modifié
+
+que par le Grand Conseil lui-même ou le président ou la présidente du Grand Conseil, sur proposition
+commune du Conseil-exécutif et de la commission consultative.
 II. Organisation
 1. Organes du Grand Conseil
 Art. 16
@@ -266,6 +287,7 @@ les commissions.
 
 des organes du Grand Conseil, celui-ci les définit dans son règlement [RSB 151.211.1] .
 Art. 16a [Introduit le 17. 6. 1996]
+
 Présidence
 1 Le Grand Conseil élit le président ou la présidente, le premier vice-président ou la première vice-
 
@@ -309,9 +331,10 @@ Bureau
 
 président ou de la présidente de la Députation. [Teneur du 9. 2. 2004]
 2 Les scrutateurs et les scrutatrices sont élus par le Grand Conseil pour un an. Ils sont rééligibles.
-3 La clé de répartition des sièges de commission (art. 20, al. 3) est applicable par analogie à la
+3 La clé de répartition des sièges de commission (art. 17, al. 5) [Teneur du 19. 1. 2009] est applicable par
 
-composition du Bureau. Le siège de la Députation n'entre pas dans ce calcul. [Teneur du 9. 2. 2004]
+analogie à la composition du Bureau. Le siège de la Députation n'entre pas dans ce calcul. [Teneur du 9. 2.
+2004]
 4 Les principales attributions du Bureau sont les suivantes:
 
 a
@@ -393,84 +416,85 @@ population francophone du district de Bienne ne réunissent pas la majorité des
 Députation, celle-ci peut demander qu'une autre réglementation soit soumise au vote.
 2. Commissions
 2.1 Dispositions générales
+Art. 17 [Teneur du 19. 1. 2009]
+Commissions permanentes et commissions spéciales [Teneur du 19. 1. 2009]
+1 Des commissions permanentes prévues par la loi ou des commissions spéciales sont instituées pour
 
-Art. 17
-Activité et procédure
-1 Les commissions assument les tâches qui leur sont déléguées, examinent les affaires qui leur sont
+préparer les délibérations du Grand Conseil.
+2 Une commission peut être élargie si la législation le prévoit ou qu’il s’agisse d’examiner une affaire de
 
-confiées, procèdent aux éclaircissements nécessaires, présentent un rapport au Grand Conseil et
-formulent une proposition.
-2 Si, durant l'examen, les commissions découvrent des éléments nouveaux ou bien parviennent à des
+portée politique considérable.
+3 Les commissions permanentes sont chargées durant quatre ans (législature) de préparer les affaires qui
 
-propositions nouvelles, elles doivent demander au Conseil-exécutif de donner son opinion avant de clore
+reviennent régulièrement ou fréquemment et d’accomplir des tâches permanentes dans leur domaine de
+compétence.
+4 Les commissions spéciales sont chargées de préparer des affaires isolées concernant en règle générale
+
+le domaine législatif.
+5 La composition des commissions et des commissions élargies ainsi que l’attribution de la présidence
+
+sont déterminées par la force numérique respective des groupes parlementaires. Le règlement du Grand
+Conseil précise les détails.
+Art. 18 [Teneur du 19. 1. 2009]
+Désignation [Teneur du 19. 1. 2009]
+1 Le Grand Conseil désigne les membres ainsi que les présidents ou présidentes des commissions
+
+permanentes.
+2 Lors de la première désignation des commissions permanentes, la Députation a droit à un siège au
+
+moins dans chacune des commissions si le nombre de candidats et candidates issus des groupes
+parlementaires ayants droit est suffisant.
+3 Le Bureau désigne les présidences (président ou présidente, vice-président ou vice-présidente) des
+
+commissions spéciales.
+Art. 19 [Teneur du 19. 1. 2009]
+Tâches [Teneur du 19. 1. 2009]
+1 Les commissions remplissent les tâches qui leur sont attribuées par la législation, prennent les mesures
+
+d’information nécessaires et appropriées, rendent compte au Grand Conseil et lui présentent des
+propositions.
+2 Si, durant l’examen, les commissions découvrent des éléments nouveaux ou parviennent à des
+
+propositions nouvelles, elles doivent demander au Conseil-exécutif de donner son avis avant de clore
 leurs travaux.
-3 Les commissions peuvent instituer des sections. Celles-ci rendent compte aux commissions et formulent
+2.2 ... [Abrogé le 19. 1. 2009]
+Art. 20 [Teneur du 19. 1. 2009]
+Droits [Teneur du 19. 1. 2009]
 
-des propositions. Les commissions définissent les tâches et les compétences des sections dans chaque
-cas particulier ou de manière générale, dans leurs règlements respectifs. Plusieurs commissions peuvent
-instituer des sections communes. [Teneur du 9. 2. 2004]
-4 ... [Abrogé le 9. 2. 2004]
+1 Les commissions peuvent présenter au Grand Conseil des mandats, des interventions parlementaires,
 
-Art. 18
-Publicité des délibérations
-1 Les séances des commissions ne sont pas publiques.
-2 Le président ou la présidente de la commission ou des membres de la commission mandatés par celle-
+des initiatives parlementaires, des propositions sur les affaires traitées ou sur le déroulement des débats,
+des déclarations de planification, des rapports et d’autres objets de délibération.
+2 Elles disposent des droits à l’information et des pouvoirs d’investigation définis dans la présente loi.
+3 Elles peuvent constituer en leur sein des sections. Ces dernières rendent compte à la commission et
 
-ci informent le public par écrit ou par oral des résultats des délibérations de la commission quand ils
-présentent un intérêt général. [Teneur du 9. 2. 2004]
-3 Les membres des commissions sont autorisés à s'exprimer, dans leur groupe et devant le Grand
+émettent des propositions. Plusieurs commissions peuvent instituer des sections communes.
+4 Les commissions spéciales peuvent charger les Directions et la Chancellerie d’Etat des travaux de
 
-Conseil, sur les délibérations de la commission, à condition qu'ils respectent le secret de fonction.
-4 Les autres personnes participant aux séances des commissions ne peuvent pas s'exprimer sur les
+secrétariat, de la rédaction des procès- verbaux et de la documentation, solliciter leur conseil et leur
+soutien spécialisé.
+Art. 20a [Introduit le 19. 1. 2009]
+Procédure
+Les règles de procédure régissant les délibérations du Grand Conseil, le vote et la récusation s’appliquent
+dans les commissions, à moins que la présente loi ou le règlement n’en disposent autrement.
+Art. 20b [Introduit le 19. 1. 2009]
+Information sur les délibérations
+1 Le président ou la présidente de la commission ou des membres délégués de la commission informent
 
-délibérations sans autorisation expresse. L'information du Conseil-exécutif par ses membres est réservée.
-Art. 19 [Teneur du 1. 11. 1993]
-Inscription au programme de la session
-1 Après avoir été préavisée par la commission, l'affaire est inscrite au programme de la session par la
+le public oralement ou par écrit sur les résultats des délibérations de la commission s’ils présentent un
+intérêt général.
+2 Les membres de la commission peuvent, à condition de respecter le secret de fonction, s’exprimer dans
 
-Conférence des présidents.
-2 Le Conseil-exécutif peut retirer une affaire aussi longtemps que la Conférence des présidents n'a pas
+les groupes parlementaires et au Grand Conseil sur les délibérations de la commission.
+3 Les autres personnes présentes aux séances des commissions ne peuvent s’exprimer au sujet des
 
-arrêté le programme de la session.
-3 Une fois approuvé par la Conférence des présidents, le programme de la session ne peut être modifié
-
-que par le Grand Conseil ou, sur proposition commune du Conseil-exécutif et de la commission
-consultative, par le président ou la présidente du Grand Conseil.
-2.2 Election et composition des commissions
-Art. 20
-1 Le Grand Conseil élit les membres et les présidents ou présidentes des commissions permanentes, soit
-
-[Teneur du 9. 2. 2004]
-
-a
-
-de la Commission de pilotage,
-
-b
-
-de la Commission de haute surveillance,
-
-c
-
-de la Commission de justice.
-
-2 Le Grand Conseil ou l'organe qu'il aura désigné dans son règlement peut désigner des commissions
-
-spéciales ou élargir des commissions permanentes pour préaviser certaines affaires.
-3 Il faut veiller à la représentation proportionnelle des groupes au sein des commissions. Le système
-
-proportionnel en usage au Conseil national est applicable. Pour l'attribution des sièges, on additionne le
-nombre des membres des petits groupes qui, sinon, n'auraient pas droit à un siège.
-4 Pour l’attribution des sièges de la Commission de pilotage et de la Commission de haute surveillance, le
-
-nombre de leurs membres est additionné. [Teneur du 9. 2. 2004]
+délibérations de la commission sans en avoir reçu l’autorisation expresse. L’information du Conseilexécutif par ses membres est réservée.
 2.3 Commissions permanentes [Teneur du 9. 2. 2004]
 Art. 21 [Teneur du 9. 2. 2004]
+1. Commission des finances [Teneur du 19. 1. 2009]
+1 La Commission des finances [Teneur du 19. 1. 2009] se compose de 17 membres. Elle s’occupe du
 
-1. Commission de pilotage [Teneur du 9. 2. 2004]
-1 La Commission de pilotage se compose de 17 membres. Elle s’occupe du pilotage des finances et des
-
-prestations et de la haute surveillance sur les finances.
+pilotage des finances et des prestations et de la haute surveillance sur les finances.
 2 Elle préavise en particulier
 
 a
@@ -479,11 +503,11 @@ le programme gouvernemental de législature,
 
 b
 
-le plan intégré «mission-financement»,
+le budget, [Teneur du 19. 1. 2009]
 
 c
 
-le budget,
+le plan intégré «mission-financement», [Teneur du 19. 1. 2009]
 
 d
 
@@ -503,7 +527,9 @@ le cadre d’un nouvel endettement,
 
 h
 
-le rapport de gestion,
+le rapport de gestion et d’autres rapports du Conseil-exécutif qui revêtent de l’importance pour le
+pilotage des finances et des prestations et la haute surveillance sur les finances cantonales,
+[Teneur du 19. 1. 2009]
 
 i
 
@@ -533,61 +559,76 @@ la concordance des finances et des prestations.
 
 au sujet des textes législatifs qui ont des incidences significatives sur le pilotage des finances et des
 prestations.
-Art. 22 [Teneur du 9. 2. 2004]
+5 Elle coordonne avec la Commission de justice, sous l’aspect du calendrier et de la matière, le traitement,
+
+le compte rendu et les propositions concernant le budget, le plan intégré «mission-financement», les
+crédits supplémentaires, le rapport de gestion et les autres affaires financières des autorités judiciaires et
+du Ministère public. [Introduit le 19. 1. 2009]
+Art. 22 [Teneur du 19. 1. 2009]
 Commission de haute surveillance [Teneur du 9. 2. 2004]
 1 La Commission de haute surveillance se compose de 17 membres.
-2 Elle remplit en particulier les tâches suivantes:
+2 Dans l’exercice de la haute surveillance, elle remplit en particulier les tâches suivantes:
 
 a
 
 elle exerce la haute surveillance sur le Conseil-exécutif, l’administration et d’autres organismes
-investis de tâches publiques;
+chargés de tâches publiques;
 
 b
 
-elle examine les rapports présentés par le Conseil-exécutif concernant les différents aspects de
-la planification ou de la haute surveillance;
+elle examine les rapports présentés par le Conseil-exécutif qui revêtent de l’importance pour
+l’exercice de la haute surveillance au sens de la lettre a;
 
 c
 
-elle exerce la haute surveillance sur le contrôle de l’accomplissement des tâches et de la mise en
-œuvre des mesures prises par le canton;
+elle examine les recherches systématiques et les études concernant les tâches et les mesures
+menées sur mandat du Conseil-exécutif, de l’administration ou d’autres organismes chargés de
+tâches publiques;
 
 d
 
-elle contrôle l’accomplissement des tâches et la mise en œuvre des mesures prises par le
-canton;
+elle mène ses propres recherches systématiques et études sur les tâches et les mesures
+relevant du domaine de compétence du canton;
 
 e
 
-elle exerce la surveillance de la mise en œuvre des ordonnances exploratoires édictées par le
-Conseil-exécutif au sens de l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseilexécutif et de l’administration (loi d’organisation, LOCA) [RSB 152.01];
+elle exerce la surveillance de la mise en oeuvre des ordonnances exploratoires édictées par le
+Conseil-exécutif en vertu de l’article 44 de la loi du 20 juin 1995 sur l’organisation du Conseilexécutif et de l’administration (loi d’organisation, LOCA) [RSB 152.01];
 
 f
 
-elle examine les pétitions et requêtes de son ressort;
+elle préavise les pétitions et requêtes de son ressort.
 
-g
+3 Dans le domaine des relations extérieures, elle remplit en particulier les tâches suivantes:
 
-elle coordonne les activités du Grand Conseil dans le domaine des relations extérieures;
+a
 
-h
+elle coordonne les activités du Grand Conseil;
 
-elle examine les rapports sur les affaires relevant des relations extérieures;
+b
 
-i
+elle examine les traités internationaux et intercantonaux (art. 74, al. 2 de la Constitution
+cantonale, ConstC) [RSB 101.1], les objets concernant la participation du canton au processus de
+décision de la Confédération, les rapports et autres affaires ressortissant au Grand Conseil qui
+concernent les relations extérieures;
 
-elle examine les objets qui concernent les droits de participation des cantons aux processus de
-décision de la Confédération.
+c
 
-3 Elle peut donner son avis à la commission consultative et présenter une proposition au Grand Conseil
+elle mène un dialogue avec le Conseil-exécutif sur les dossiers, questions de principe, objectifs,
+mesures et décisions concernant les relations extérieures qui sont importants pour le canton;
+
+d
+
+elle examine les traités (art. 88, al. 4 ConstC) et les affaires ressortissant exclusivement au
+Conseil-exécutif qui entrent dans l’exercice de la haute surveillance au sens de l’alinéa 2, lettre a.
+
+4 Elle peut donner son avis à la commission consultative et présenter une proposition au Grand Conseil
 
 au sujet des affaires du Grand Conseil qui ont des incidences significatives sur la haute surveillance ou sur
-les relations extérieures.
+les relations extérieures. [Anciens alinéas 3 et 4]
+5 En ce qui concerne les consultations fédérales, le Grand Conseil peut prendre ses décisions sans le
 
-4 En ce qui concerne les consultations fédérales, le Grand Conseil peut prendre ses décisions sans le
-
-préavis de la commission s’il y a urgence.
+préavis de la commission s’il y a urgence. [Anciens alinéas 3 et 4]
 Art. 23
 Commission de justice [Teneur du 9. 2. 2004]
 1 La Commission de justice se compose de 15 membres. Elle contrôle, dans le cadre de la haute
@@ -600,6 +641,7 @@ ainsi que du procureur général ou de la procureure générale. Elle préavise 
 2 Elle préavise les recours en grâce, les demandes de naturalisation et les demandes de poursuites
 
 pénales adressées au Grand Conseil et formule une proposition à l'intention de ce dernier.
+
 3 Elle préavise les pétitions et les requêtes, dans la mesure où elles ne relèvent pas du domaine d'autres
 
 commissions et adresse une proposition au Grand Conseil.
@@ -628,40 +670,43 @@ Coordination entre les commissions permanentes [Teneur du 9. 2. 2004]
 délimitation de leurs compétences respectives par décisions prises à la majorité de leurs membres.
 4 Si elles ne parviennent pas à un accord, le Grand Conseil adopte une réglementation.
 
-Art. 24 [Teneur du 9. 2. 2004]
-Procédure en cas de défauts [Teneur du 9. 2. 2004]
-1 Si une commission constate de graves défauts ou qu’elle adresse des recommandations à l’autorité
+Art. 24 [Teneur du 19. 1. 2009]
+Procédure de la surveillance [Teneur du 19. 1. 2009]
+1 L’autorité concernée se voit offrir la possibilité de s’exprimer avant que la commission ne rende compte
 
-responsable, elle donne au Conseil-exécutif ou à l’autorité de justice concernée la possibilité de prendre
-position avant de clore ses délibérations.
-2 L’autorité responsable informe la commission de la manière dont le défaut a été corrigé ou les
+des défauts qu’elle a constatés ou ne formule des recommandations.
+2 L’autorité concernée informe la commission de la manière dont le défaut a été corrigé ou les
 
 recommandations suivies.
 2.4 Commission d'enquête parlementaire
-Art. 25
+Art. 25 [Teneur du 19. 1. 2009]
 Institution
-1 Si des événements d'une grande portée survenus dans l'administration cantonale exigent que le Grand
+1 Dans l’exercice de la surveillance au sens de l’article 78 de la Constitution cantonale, le Grand Conseil
 
-Conseil clarifie de façon particulière la situation, une commission d'enquête peut être instituée pour établir
-les faits, pour réunir d'autres moyens d'appréciation et pour porter une appréciation politique.
-2 La commission d'enquête est instituée, après que le Conseil-exécutif a été entendu, par un arrêté du
+peut instituer une commission d’enquête si des événements d’une grande portée demandent à être
+clarifiés, pour établir les faits, pour réunir d’autres moyens d’appréciation et pour porter une appréciation
+politique.
+2 La commission d’enquête est instituée, après que le Conseil-exécutif a été entendu, par un arrêté du
 
-Grand Conseil qui définit le mandat et désigne les membres, la présidence et le secrétariat.
-3 L'institution de la commission d'enquête n'empêche pas le déroulement des autres procédures prévues
+Grand Conseil. L’arrêté du Grand Conseil détermine la taille, la composition, le mandat, le secrétariat et
+les moyens financiers de la commission d’enquête. Le Grand Conseil élit ensuite les membres et le
+président ou la présidente de la commission sur proposition des groupes parlementaires.
+3 L’institution de la commission d’enquête empêche que des investigations concernant les événements en
 
-par la loi, les procédures disciplinaires notamment.
-
+cause soient menées par d’autres commissions du Grand Conseil. Elle n’empêche pas le déroulement de
+procédures prévues par la loi.
 Art. 26
 Procédure
 1 La commission d'enquête détermine les mesures touchant à la procédure et au personnel, nécessitées
 
 par ses recherches.
-2 Les dispositions de la loi sur la justice administrative [Abrogée par L du 23. 5. 1989 sur la procédure et la
+2 Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
 
-juridiction administratives; RSB 155.21] sont applicables par analogie à la constatation des faits et à la
-production des moyens de preuve. L'article 292 du Code pénal suisse [RS 311.0] est également
+155.21] sont applicables par analogie à la constatation des faits et à l’obtention de preuves. L’application
 
-applicable.
+par analogie du Code suisse de procédure pénale du 5 octobre 2007 (Code de procédure pénale, CPP)
+[RS 312.0] à l’administration des preuves dans des cas déterminés est réservée. L'article 292 du Code
+pénal suisse du 21 décembre 1937 (CP) [RS 311.0] est également applicable. [Teneur du 19. 1. 2009]
 3 Si l'enquête concerne uniquement ou principalement une personne déterminée, celle-ci peut seulement
 
 être entendue comme personne appelée à fournir des renseignements.
@@ -688,28 +733,39 @@ sujet et d'indiquer des contre-preuves.
 
 auxquelles des reproches ont été adressés devront avoir la possibilité de s'exprimer devant la commission
 d'enquête.
-Art. 29
+Art. 29 [Teneur du 19. 1. 2009]
 Droits du Conseil-exécutif
-1 La commission d'enquête peut, par décision formelle, accorder au Conseil-exécutif les mêmes droits
+1 Le Conseil-exécutif a le droit d’être présent à l’audition de personnes au sens de l’article 38, lettres a à d
 
-que ceux des personnes concernées au sens de l'article 28, 1er alinéa. Le Conseil-exécutif peut se faire
-représenter.
-2 Le Conseil-exécutif a le droit de s'exprimer sur les conclusions de l'enquête devant la commission et
+et de poser à cette occasion des questions complémentaires. Il a également le droit de consulter les
+documents, avis d’expert et rapports remis à la commission d’enquête ainsi que les procès-verbaux
+d’audition.
+2 La commission d’enquête peut restreindre le droit du Conseil-exécutif ou le lui refuser si l’intérêt de
 
-dans un rapport adressé au Grand Conseil.
-3 L'article 27 s'applique par analogie à la communication de renseignements par des conseillers ou
+l’enquête en cours ou la protection des personnes concernées le requièrent. Dans ce cas, elle
+communique les éléments essentiels au Conseil-exécutif oralement ou par écrit.
+3 Le Conseil-exécutif peut s’exprimer sur les conclusions de l’enquête devant la commission et dans un
 
-conseillères d'Etat à la commission.
+rapport adressé au Grand Conseil. Si l’enquête concerne des événements ressortissant à d’autres
+organismes chargés de tâches publiques (art. 95 ConstC), il peut préalablement inviter les organismes
+concernés à prendre position.
+4 Le Conseil-exécutif charge l’un de ses membres de le représenter devant la commission d’enquête.
+
+Celui-ci peut à son tour charger un agent de liaison d’exercer les droits conférés au Conseil-exécutif en
+vertu de l’alinéa 1.
+5 L'article 27 s'applique par analogie à la communication de renseignements par des conseillers ou
+
+conseillères d'Etat à la commission. [Ancien alinéa 3]
 Art. 30
 Dissolution
 La suspension de l'enquête et la dissolution de la commission d'enquête sont ordonnées par un arrêté du
 Grand Conseil.
 3. Délégations des relations extérieures [Introduit le 9. 2. 2004]
-Art. 30a [Introduit le 9. 2. 2004]
+Art. 30a [Teneur du 19. 1. 2009]
 Mission
-Les délégations des relations extérieures représentent le Grand Conseil dans les institutions
-parlementaires intercantonales
+1 Les délégations des relations extérieures représentent le Grand Conseil dans les institutions
 
+parlementaires intercantonales
 a
 
 qui sont chargées de prendre position sur les négociations devant aboutir à des traités
@@ -719,14 +775,31 @@ b
 
 qui ont été instituées par de tels traités.
 
-Art. 30b [Introduit le 9. 2. 2004]
-Composition
-Le Bureau nomme les membres des délégations des relations extérieures et fixe le nombre de membres
-pour chaque délégation.
-Art. 30c [Introduit le 9. 2. 2004]
+2 Elles remplissent les tâches confiées à l’institution par un traité. Elles suivent les développements et les
+
+discussions des institutions intercantonales et défendent les intérêts de l’organisme responsable et ceux
+du canton.
+Art. 30b [ [Teneur du 19. 1. 2009]]
+Désignation et composition [Teneur du 19. 1. 2009]
+1 Le Bureau désigne les personnes qui dirigent les délégations des relations extérieures ainsi que leurs
+
+membres.
+2 La Commission de haute surveillance est représentée par un de ses membres au moins dans chaque
+
+délégation.
+Art. 30c [Teneur du 19. 1. 2009]
 Rapports avec la Commission de haute surveillance
-Les délégations des relations extérieures rendent compte régulièrement de leurs activités à la
-Commission de haute surveillance. Elles peuvent lui présenter des propositions.
+1 Les délégations des relations extérieures informent la Commission de haute surveillance sur les
+
+discussions et les décisions qui présentent un intérêt particulier pour le canton.
+2 Elles se tiennent à la disposition de la Commission de haute surveillance lors de la discussion des
+
+affaires des institutions interparlementaires pour lui fournir des renseignements.
+3 Elles peuvent adresser des propositions à la Commission de haute surveillance.
+
+Art. 30d [Introduit le 19. 1. 2009]
+Secrétariat
+Le secrétariat des délégations aux relations extérieures est tenu par le Secrétariat du parlement.
 III. Droit à l'information et secret de fonction
 1. Principe
 Art. 31 [Teneur du 17. 6. 1996]
@@ -822,29 +895,34 @@ loi.
 3 Avant de procéder à des auditions ou de consulter des documents, elle entend le Conseil-exécutif s’il en
 
 fait la demande.
-Art. 36 [Teneur du 9. 2. 2004]
+Art. 36 [Teneur du 19. 1. 2009]
 Commission de haute surveillance [Teneur du 9. 2. 2004]
 1 Dans l’exercice de ses activités, la Commission de haute surveillance peut exercer les droits prévus à
 
 l’article 35 et, en outre,
 a
 
-entendre le Conseil-exécutif sur les projets de traités intercantonaux ou internationaux et sur
-d’autres affaires en rapport avec les relations extérieures;
+exiger de recevoir du Conseil-exécutif les informations et documents nécessaires et utiles à la
+conduite du dialogue;
 
 b
 
-consulter les documents en question.
+consulter les documents auxquels se réfère le Conseil-exécutif dans ses rapports, à moins que
+les dispositions et arrêtés de rang supérieur ne l’excluent expressément;
 
-.
-2 Le Conseil-exécutif consulte la Commission de haute surveillance notamment sur les projets importants
+c
 
-conçus dans le domaine des traités intercantonaux ou internationaux. Il informe la commission sur l’état de
-la réalisation de ces projets et sur la progression des négociations.
+demander au Conseil-exécutif des renseignements, des documents et des rapports relevant des
+relations extérieures.
+
+2 Le Conseil-exécutif consulte la Commission de haute surveillance sur les questions de principe et les
+
+décisions importantes relevant des relations extérieures.
 Art. 37 [Teneur du 9. 2. 2004]
 Commission de justice
 Dans l’exercice de ses activités, la Commission de justice peut exercer les droits prévus à l’article 35 et,
 en outre,
+
 a
 
 convoquer à ses séances les présidents ou présidentes des autorités de justice suprêmes ainsi
@@ -934,7 +1012,6 @@ IV. Services du parlement
 1. Chancelier
 Art. 43
 Le chancelier assiste la présidence du Grand Conseil et celle du Conseil-exécutif dans la coordination des
-
 activités et il veille à la préparation administrative et au bon déroulement des sessions.
 2. Secrétariat du parlement
 Art. 44
@@ -952,11 +1029,13 @@ Tâches, compétences [Teneur du 9. 2. 2004]
 
 a
 
-le secrétariat des commissions,
+le secrétariat des commissions permanentes, [Teneur du 19. 1. 2009]
 
 b
 
-les conseils au sujet de questions juridiques,
+les conseils aux membres du Grand Conseil, aux commissions spéciales et aux autres organes
+parlementaires dans les questions concernant les domaines spécialisés, la procédure et le droit,
+[Teneur du 19. 1. 2009]
 
 c
 
@@ -982,7 +1061,9 @@ Art. 47 à 49
 ... [Abrogés le 1. 12. 1999]
 3. Chancellerie d'Etat
 Art. 50 [Teneur du 1. 11. 1993]
-La Chancellerie d'Etat assume notamment les tâches suivantes pour le compte du Grand Conseil:
+La Chancellerie d'Etat remplit en particulier les tâches suivantes pour le Grand Conseil: [Teneur du 19. 1.
+2009]
+
 a
 
 elle règle les affaires de chancellerie;
@@ -1006,7 +1087,12 @@ elle assure le service d'interprétation;
 f
 
 elle assure le service des procès-verbaux des débats du Grand Conseil et procède à la
-publication du Journal.
+publication du Journal;
+
+g
+
+elle met à disposition sous forme électronique les dossiers, documents et données qui servent de
+base aux délibérations. [Introduite le 19. 1. 2009]
 
 4. Commission de rédaction
 Art. 51
@@ -1015,7 +1101,6 @@ Art. 51
 et à la systématique. Si une commission parlementaire en fait la demande, elle examine également les
 projets de décret. Elle apporte des modifications rédactionnelles, assure la concordance des textes
 allemand et français et formule une proposition.
-
 2 Elle peut proposer des modifications matérielles à la commission consultative; celles-ci doivent être
 
 signalées comme telles et motivées.
@@ -1071,7 +1156,6 @@ mesure prise ou un rapport rédigé et de soumettre une proposition au Grand Con
 3. Interpellation [Titre selon teneur du 17. 6. 1996]
 Art. 54
 L'interpellation demande au Conseil-exécutif de donner des renseignements écrits sur toute affaire
-
 relative à l'administration cantonale ou de répondre à des questions d'actualité concernant le canton de
 Berne.
 4. Heure des questions [Titre selon teneur du 17. 6. 1996]
@@ -1093,19 +1177,22 @@ de proposition concernant une affaire en suspens au Grand Conseil.
 3 L'initiative parlementaire est transmise à une commission consultative si elle est soutenue par la
 
 majorité des votants.
-6. Pétitions et requêtes adressées au Grand Conseil [Teneur du 9. 2. 2004]
-Art. 57 [Teneur du 9. 2. 2004]
-Pétitions
-1. Dépôt
-1 Le Secrétariat du parlement enregistre les pétitions à leur entrée.
-2 Les pétitions qui ne ressortissent pas au Grand Conseil sont transmises à l’autorité compétente.
+6. Pétitions et autres requêtes adressées au Grand Conseil [Teneur du 19. 1. 2009]
+Art. 57 [Teneur du 19. 1. 2009]
+Enregistrement [Teneur du 19. 1. 2009]
+1 Le Secrétariat du parlement enregistre les pétitions et les autres requêtes à leur entrée.
+2 Les dénonciations à l’autorité de surveillance sont traitées selon la procédure applicable aux pétitions.
+3 Les pétitions et autres requêtes qui ne ressortissent pas au Grand Conseil sont transmises à l’autorité
 
+compétente. Le Grand Conseil en est informé.
+4 Les autres requêtes sont transmises à la commission compétente à raison de la matière ou au président
+
+ou à la présidente du Grand Conseil, qui y répond directement.
 Art. 57a [Introduit le 9. 2. 2004]
-2. Examen
-1 Les pétitions adressées au Grand Conseil sont transmises à la Commission de justice. La Commission
+Examen [Teneur du 19. 1. 2009]
+1 Les pétitions adressées au Grand Conseil sont examinées par la commission compétente à raison de la
 
-de pilotage et la Commission de haute surveillance examinent les pétitions qui concernent leurs domaines
-d’activité respectifs.
+matière. [Teneur du 19. 1. 2009]
 2 Les pétitions qui concernent une affaire inscrite au programme de la session sont portées à la
 
 connaissance du Grand Conseil avant la discussion de cette affaire. L’examen de la pétition peut avoir lieu
@@ -1113,8 +1200,12 @@ ultérieurement.
 3 La commission compétente peut demander au Conseil-exécutif, aux autorités de justice suprêmes ou à
 
 d’autres commissions de donner leur avis.
+4 Quand le but d’une pétition ne peut être atteint par le Grand Conseil avec une intervention ou une
+
+initiative parlementaire ou qu’il apparaît clairement absurde ou irréalisable, la commission compétente peut
+y répondre directement. Le Grand Conseil est informé de ces cas. [Introduit le 19. 1. 2009]
 Art. 57b [Introduit le 9. 2. 2004]
-3. Proposition
+Traitement [Teneur du 19. 1. 2009]
 1 Si la commission compétente est favorable à la demande exprimée dans la pétition, elle peut déposer
 
 une intervention parlementaire ou une initiative parlementaire.
@@ -1122,13 +1213,13 @@ une intervention parlementaire ou une initiative parlementaire.
 
 pétition sans y donner d’autre suite.
 Art. 57c [Introduit le 9. 2. 2004]
-4. Information
+Information [Teneur du 19. 1. 2009]
 A l’issue de la discussion, dans le délai d’un an à compter du dépôt de sa pétition, l’auteur est brièvement
 informé de la suite qui lui a été donnée.
-Art. 57d [Introduit le 9. 2. 2004]
-Requêtes
-Les requêtes sont traitées par la commission compétente à raison de la matière qui y répond directement.
-
+Art. 57d [Teneur du 19. 1. 2009]
+Autres requêtes [Teneur du 19. 1. 2009]
+La commission compétente à raison de la matière ou le président ou la présidente du Grand Conseil
+répondent directement aux autres requêtes.
 VI. Rapports entre le Conseil-exécutif et le Grand Conseil
 1. Rapports [Teneur du 9. 2. 2004]
 Art. 58 [Teneur du 26. 3. 2002]
@@ -1142,12 +1233,12 @@ Chaque année, le Conseil-exécutif soumet au Grand Conseil, conjointement avec 
 intégré «mission-financement », élaboré conformément aux prescriptions de la loi du 26 mars 2002 sur le
 pilotage des finances et des prestations (LFP) [RSB 620.0].
 Art. 60
-Rapports spéciaux [Teneur du 9. 2. 2004]
-1 Sont réputés rapports spéciaux
+Autres rapports [Teneur du 19. 1. 2009]
+1 Sont réputés autres rapports [Teneur du 19. 1. 2009]
 
 a
 
-les rapports d'activité dans un secteur particulier,
+les rapports de compte rendu, [Teneur du 19. 1. 2009]
 
 b
 
@@ -1157,40 +1248,40 @@ c
 
 les rapports relatifs à un secteur particulier.
 
-2 Le Conseil-exécutif porte les rapports de ce type à la connaissance du Grand Conseil.
-3 Les rapports spéciaux sont approuvés par le Grand Conseil si cela est prévu par une loi. L'approbation
+2 Le Conseil-exécutif soumet les rapports au Grand Conseil, qui en prend connaissance, sauf quand la loi
 
-peut aussi être partielle ou être refusée.
-Art. 61
-Prises de position relatives aux rapports [Teneur du 9. 2. 2004]
-1 Le Grand Conseil prend connaissance d’un rapport en exprimant son approbation ou son rejet, en
+prévoit qu’il les approuve. [Teneur du 19. 1. 2009]
+3 ... [Abrogé le 19. 1. 2009]
 
-présentant une déclaration de planification ou en s’abstenant de toute appréciation. [Teneur du 9. 2. 2004]
-2 Il statue sur les déclarations de planification proposées par le Conseil-exécutif, les membres du Grand
+Art. 61 [Teneur du 19. 1. 2009]
+Traitement des rapports [Teneur du 19. 1. 2009]
+1 Le Grand Conseil peut renvoyer un rapport au Conseil-exécutif. Dans ce cas, il précise la nature du
 
-Conseil, les commissions ou les groupes parlementaires. Il peut les modifier. [Teneur du 9. 2. 2004]
-3 Si le Grand Conseil renvoie le rapport au Conseil-exécutif, la nature du remaniement doit être précisée.
+remaniement qu’il juge nécessaire.
+2 Il prend connaissance d’un rapport en présentant une déclaration de planification ou en s’abstenant d’en
 
+présenter une. Il peut modifier les déclarations de planification.
+
+3 Si la loi prévoit une telle modalité, le Grand Conseil peut voter l’approbation entière ou partielle d’un
+
+rapport, ou son rejet.
 2. Rapport de gestion [Teneur du 26. 3. 2002]
 Art. 62 [Teneur du 26. 3. 2002]
 1 Le Conseil-exécutif présente chaque année au Grand Conseil un rapport de gestion, élaboré selon les
 
 prescriptions de la loi sur le pilotage des finances et des prestations.
 2 ... [Abrogé le 26. 3. 2002]
-3 Le rapport de gestion contient également le rapport annuel des autorités judiciaires suprêmes,
+3 ... [Abrogé le 19. 1. 2009]
+4 Les rapports sont en règle générale soumis aux commissions compétentes en temps utile, et au Grand
 
-conformément à la législation spéciale.
-4 Le rapport de gestion est soumis aux commissions compétentes au plus tard trois mois et au Grand
-
-Conseil au plus tard dix jours avant le début de la session.
-5 Le Grand Conseil traite le rapport de gestion en septembre au plus tard.
-6 Il approuve le rapport de gestion sous forme d’arrêté du Grand Conseil.
+Conseil au plus tard dix jours avant le début de la session. [Teneur du 19. 1. 2009]
+5 Le Grand Conseil traite en règle générale le rapport de gestion en juin. [Teneur du 19. 1. 2009]
+6 ... [Abrogé le 19. 1. 2009]
 
 3. ... [Abrogé le 26. 3. 2002]
 Art. 63
 ... [Abrogé le 26. 3. 2002]
 4. Budget
-
 Art. 64 [Teneur du 26. 3. 2002]
 1 Le Conseil-exécutif soumet chaque année un budget au Grand Conseil.
 2 L’aspect financier du budget est traité comme une proposition d’arrêté. Les éléments relatifs aux effets
@@ -1200,7 +1291,8 @@ comme un rapport (art. 61).
 3 Le budget est soumis à la commission compétente deux mois et demi et au Grand Conseil un mois
 
 avant le début de la session.
-Le Grand Conseil traite le budget en novembre au plus tard.
+4 Le Grand Conseil traite le budget en novembre au plus tard.
+
 5. Actes législatifs [Titre selon teneur du 17. 6. 1996]
 Art. 65 [Teneur du 26. 3. 2002]
 Rapport [Teneur du 17. 6. 1996]
@@ -1240,6 +1332,10 @@ communale et du respect des critères et des principes régissant la répartitio
 3 Le rapport renseigne en outre, d’une manière adaptée au contenu de la réglementation, sur l’impact
 
 escompté de l’acte législatif, du traité international ou intercantonal ou de l’arrêté de principe.
+4 Les alinéas 1 à 3 s’appliquent par analogie aux rapports présentés par le Conseil-exécutif et les
+
+commissions concernant une initiative, un contre-projet et un projet populaire. [Introduit le 19. 1. 2009]
+
 Art. 65a [Teneur du 26. 3. 2002]
 Evaluation [Teneur du 26. 3. 2002]
 Le Grand Conseil peut prévoir une évaluation rétrospective directement dans l’acte législatif ou dans
@@ -1255,8 +1351,16 @@ seconde lecture d'un projet de loi.
 3 La seconde lecture sera maintenue si 50 députés [Teneur du 9. 2. 2004] au moins en font la demande
 
 avant le vote final.
+Art. 65c [Teneur du 19. 1. 2009]
+Vote d’ensemble à l’issue de la première lecture [Teneur du 19. 1. 2009]
+1 A l’issue des débats en première lecture, le projet législatif qui doit être soumis à une seconde lecture
+
+fait l'objet d'un vote d’ensemble.
+2 Il est retourné à la commission pour préavis en vue de la seconde lecture indépendamment du résultat
+
+du vote d'ensemble.
 5a. Arrêtés de dépenses [Introduit le 26. 3. 2002]
-Art. 65c [Introduit le 26. 3. 2002]
+Art. 65d [Introduit le 19. 1. 2009; ancien article 65c]
 1 Le Conseil-exécutif soumet un rapport au Grand Conseil pour chaque arrêté de dépenses.
 2 Le rapport présente l’objet de la dépense et renseigne en particulier sur
 
@@ -1324,6 +1428,91 @@ Chancellerie d'Etat. Dans les cas particuliers, le Conseil-exécutif choisit un 
 
 peut exceptionnellement être donnée à ces agents [Teneur du 9. 2. 2004] ou experts au sujet d'affaires qui
 présupposent des connaissances spécifiques.
+VIa. Elections [Introduit le 19. 1. 2009]
+Art. 68a [Introduit le 19. 1. 2009]
+Principes
+1 Lorsque le Grand Conseil procède à une élection, les députés et députées votent à bulletin secret.
+2 Sont élues les personnes qui réunissent sur leur nom plus de la moitié des bulletins valables (majorité
+
+absolue).
+3 Les bulletins blancs et les bulletins nuls ne sont pas pris en compte dans le calcul de la majorité
+
+absolue.
+4 Si le nombre des candidats et candidates qui obtiennent la majorité absolue est supérieur au nombre
+
+des sièges à pourvoir, les candidats et candidates surnuméraires qui ont obtenu le moins de suffrages
+sont éliminés.
+Art. 68b [Introduit le 19. 1. 2009]
+Bulletins nuls et suffrages non comptabilisés
+1 Est réputé nul tout bulletin sur lequel ont été portés des remarques injurieuses ou des signes trahissant
+
+le secret du vote.
+2 Ne sont pas comptabilisés les suffrages exprimés en faveur d’une personne non éligible, déjà élue,
+
+éliminée du scrutin ou non identifiable avec certitude.
+3 Quand le nom d’un candidat ou d’une candidate figure plus d’une fois sur un bulletin de vote, les
+
+répétitions sont biffées.
+4 Si le bulletin contient plus de noms qu’il n’y a de sièges à pourvoir, les noms surnuméraires sont biffés à
+
+partir de la fin de la liste.
+5 Est réputé nul tout scrutin qui se solde par un nombre de bulletins rentrés supérieur au nombre des
+
+bulletins distribués; dans ce cas, un nouveau scrutin est organisé.
+Art. 68c [Introduit le 19. 1. 2009]
+Renouvellement intégral
+1 Les élections ont lieu séparément pour les différentes autorités et fonctions au début de la nouvelle
+
+période de fonction.
+2 Le renouvellement se fait soit par la réélection des membres sortants, soit, en cas de siège vacant ou de
+
+non-réélection d’un membre, par une élection complémentaire.
+Art. 68d [Introduit le 19. 1. 2009]
+Réélection
+1 Une liste des membres sortants, par ordre d’ancienneté, tient lieu de bulletin de vote.
+
+2 Les députés et députées peuvent biffer les noms de certains candidats et candidates. Les noms ajoutés
+
+ne sont pas pris en compte. Les bulletins sur lesquels tous les noms ont été biffés restent valables et
+entrent dans le calcul de la majorité absolue.
+3 Il n’y a qu’un tour de scrutin. Les candidats et candidates qui n’obtiennent pas la majorité absolue
+
+peuvent se présenter à l’élection complémentaire.
+Art. 68e [Introduit le 19. 1. 2009]
+Election complémentaire
+1 Une élection complémentaire est organisée quand un siège est devenu vacant ou qu’un membre sortant
+
+n’a pas été réélu.
+2 Si, à la veille du scrutin, le Bureau n’a pas enregistré plus de candidatures qu’il n’y a de sièges à
+
+pourvoir et si tous les membres sortants ont été réélus, une liste des noms des candidats et candidates
+présentés par ordre alphabétique tient lieu de bulletin de vote; dans le cas contraire, le bulletin comporte
+autant de lignes vides qu’il y a de sièges à pourvoir.
+3 Est automatiquement éliminée toute personne
+
+a
+
+qui, à partir du deuxième tour de scrutin, obtient moins de dix voix;
+
+b
+
+qui, à partir du troisième tour de scrutin, et pour autant que le nombre des candidats excède le
+nombre des sièges encore à pourvoir, obtient le moins de voix, sauf si ces voix se répartissent de
+façon égale sur plusieurs candidats.
+
+4 Si des candidats et candidates sont élus alors que de par la loi, ils ne sont pas simultanément éligibles,
+
+la personne qui a recueilli le plus grand nombre de suffrages est élue. Un accord différent des personnes
+concernées est réservé.
+Art. 68f [Introduit le 19. 1. 2009]
+Election des autorités judiciaires et du Ministère public
+Les élections des autorités judiciaires et du Ministère public auxquelles procède le Grand Conseil sont
+organisées conformément aux articles 21 ss et 48 de la loi du 11 juin 2009 sur l’organisation des autorités
+judiciaires et du Ministère public (LOJM) [RSB 161.1].
+Art. 68g [Introduit le 19. 1. 2009]
+Contestation pour vice de forme
+Les vices de forme doivent être signalés immédiatement après l’annonce des résultats. Le Grand Conseil
+statue sur les élections contestées.
 VII. Dispositions finales
 Art. 69
 ... [Abrogé le 17. 6. 1996]
@@ -1333,7 +1522,6 @@ Le Grand Conseil édicte un règlement qui définit son fonctionnement et qui pr
 présente loi.
 Art. 71
 Modification de textes législatifs
-
 Les textes législatifs ci-après sont modifiés comme suit:
 1. Loi du 7 février 1954 sur les rapports de service des membres des autorités et du personnel de
 l'administration de l'Etat de Berne (Loi sur les fonctionnaires) [RSB 153.01]:
@@ -1341,6 +1529,7 @@ l'administration de l'Etat de Berne (Loi sur les fonctionnaires) [RSB 153.01]:
 3. Loi du 10 novembre 1987 sur les finances de l'Etat de Berne (Loi sur les finances) [Abrogée par L
 du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0]:
 Art. 72
+
 Entrée en vigueur
 1 La présente loi entre en vigueur le 1er juin 1990.
 2 Le premier compte d'Etat à être révisé conformément aux dispositions de la présente loi sera celui de
@@ -1384,13 +1573,9 @@ défendent leurs dossiers.
 ACE no 1999 du 23 juin 2004:
 D'entente avec le Bureau du Grand Conseil, la révision partielle du 9 février 2004 de la loi sur le Grand
 Conseil (LGC) entrera en vigueur comme suit:
-
-a
-
-au 1er septembre 2004:
+a au 1er septembre 2004:
 tous les articles de l'acte législatif soumis à la modification, à l'exception des articles mentionnés
 ci-après aux lettres b et c,
-
 b
 
 au 1er janvier 2005:
@@ -1415,3 +1600,5 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+19.1.2009 L
+ROB 09–86; en vigueur dès le 1. 6. 2010
