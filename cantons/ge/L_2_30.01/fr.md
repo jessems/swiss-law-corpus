@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178027/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/178028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Sauf disposition contraire du présent règlement, le département chargé de l’environnement (17) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
+1 Sauf disposition contraire du présent règlement, le département chargé de l’environnement (18) (ci-après : département) est l’autorité compétente chargée de l’application de la loi.
 2 Conformément à l’article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service de l’énergie (13) (ci-après : service) peut exercer les attributions du
 département pour celui-ci.
 Art. 2 Collaboration
@@ -108,7 +108,7 @@ b) trois représentants des milieux économiques;
 c) trois représentants des milieux écologiques;
 d) deux représentants des milieux immobiliers;(12)
 e) deux représentants des organisations de défense des locataires. (12)
-2 La loi concernant les membres des commissions officielles, du 24 septembre 1965, est applicable.
+2 La loi sur les commissions officielles, du 18 septembre 2009, est applicable. (17)
 Art. 13B(10) Autorisations de construire
 1 Constituent des bâtiments neufs et des rénovations d’une certaine importance, pour lesquels un concept énergétique est obligatoire en vue d’obtenir une autorisation de construire au
 sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, les constructions suivantes :
@@ -515,6 +515,7 @@ Entrée en vigueur
 08.12.2008
 18.02.2009
 03.06.2009
+10.03.2010
 18.05.2010
 
 28.02.2006
@@ -523,6 +524,7 @@ Entrée en vigueur
 16.12.2008
 01.01.2009
 11.06.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -546,4 +548,5 @@ a. : 8
 14. n. : section 5 du chap. IV, 26A
 15. a. : chap. V, 27, 28, 28A, 28B
 16. n.t. : 21/5
-17. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+17. n.t. : 13A/2
+18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
