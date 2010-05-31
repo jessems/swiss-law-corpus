@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Verordnung des BLW vom 23. September 1999 über die Qualitätseinstufung von geschlachteten Tieren der Schweinegattung"
 lang: "de"
-version: "2009-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20090518/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20090518-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über die Einschätzung von Tieren der Schweinegattung
 sowie die Verwendung von technischen Geräten
 zur Qualitätseinstufung
-vom 23. September 1999 (Stand am 18. Mai 2009)
+vom 23. September 1999 (Stand am 1. Juni 2010)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 6 der Schlachtviehverordnung vom 7. Dezember 19981,
@@ -52,9 +52,9 @@ richtet sich nach Anhang 3.2
 hang 1 oder 2 richtet sich nach Anhang 4.3
 
 AS 1999 3143
-[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495. AS 2003
-5473 Art. 29]. Siehe heute: die Schlachtviehverordnung vom 26. Nov. 2003 (SR
-916.341).
+[AS 1999 111, 2000 401, 2001 314 2091 Anhang Ziff. 18 2880, 2002 3495.
+AS 2003 5473 Art. 29]. Siehe heute: die Schlachtviehverordnung vom 26. Nov. 2003
+(SR 916.341).
 2
 Fassung gemäss Ziff. I der V des BLW vom 23. Jan. 2002 (AS 2002 555).
 3
@@ -140,7 +140,8 @@ warmen Schlachthälfte, 7 cm seitlich der Mittellinie des Schlachtkörpers zwisc
 x2 = Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1
 gemessen.
 
-Bereinigt durch Ziff. I der V des BLW vom 21. Jan. 2003 (AS 2003 338).
+Bereinigt durch Ziff. I der V des BLW vom 21. Jan. 2003 (AS 2003 338) und vom
+1. Juni 2010, in Kraft seit 1. Juni 2010 (AS 2010 2795).
 
 3
 
@@ -152,9 +153,6 @@ Landwirtschaft
 Die Formel gilt für Schlachtkörper von 50 bis 120 kg.
 
 Zwei-Punkte-Messverfahren
-
-4
-
 1.
 
 Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
@@ -165,17 +163,19 @@ Die Einstufung von Schweineschlachtkörpern erfolgt mit den Geräten
 
 Der Magerfleischanteil des Schlachtkörpers wird anhand folgender Formel
 berechnet:
-ŷ = 49,123 – 0,55983 x1 + 0,22096 x2
-dabei sind
+ŷ = 49.7 – 0,56 x1 + 0,22 x2
+dabei sind:
 ŷ = der geschätzte Magerfleischanteil (%) des Schlachtkörpers,
 x1 = Rückenspeckdicke (einschliesslich Schwarte) in mm, gemessen an der
 hängenden, warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers an der dünnsten Stelle über dem Musculus glutaeus medius
-x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden, warmen
-Schlachthälfte auf der Spaltfläche des Schlachtkörpers als kürzeste
-Verbindung des vorderen (cranialen) Endes des Musculus glutaeus
-medius zur oberen (dorsalen) Kante des Wirbelkanals.
+x2 = Stärke des Lendenmuskels in mm, gemessen an der hängenden,
+warmen Schlachthälfte auf der Spaltfläche des Schlachtkörpers als
+kürzeste Verbindung des vorderen (cranialen) Endes des Musculus
+glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
 
 3.
+
+4
 
 Die Formel gilt für Schlachtkörper von 70 bis 130 kg.
 
@@ -307,8 +307,9 @@ x2 = die Muskeldicke in mm, gleichzeitig und an der gleichen Stelle wie x1.
 
 6
 
-Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555). Bereinigt gemäss Ziff. I der V des BLW vom 18. Mai 2009, in Kraft seit 18. Mai 2009 (AS 2009
-2601).
+Eingefügt durch Ziff. II der V des BLW vom 23. Jan. 2002 (AS 2002 555). Bereinigt
+gemäss Ziff. I der V des BLW vom 18. Mai 2009, in Kraft seit 18. Mai 2009
+(AS 2009 2601).
 
 Einschätzung von Tieren der Schweinegattung sowie
 die Verwendung von technischen Geräten zur Qualitätseinstufung

@@ -4,8 +4,8 @@ sr: "916.341.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/481"
 title: "Ordinanza dell'UFAG del 23 settembre 1999 concernente la classificazione della qualità di animali macellati della specie suina"
 lang: "it"
-version: "2009-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20090518/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20090518-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/481/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-481-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’UFAG
 concernente la valutazione di animali da macello
 della specie suina e l’impiego di apparecchi tecnici
 di classificazione della qualità
-del 23 settembre 1999 (Stato 18 maggio 2009)
+del 23 settembre 1999 (Stato 1° giugno 2010)
 
 L’Ufficio federale dell’agricoltura,
 visto l’articolo 6 dell’ordinanza del 7 dicembre 19981 sul bestiame da macello,
@@ -79,10 +79,10 @@ La presente ordinanza entra in vigore il 1o gennaio 2000.
 
 Agricoltura
 
-916.341.21
-
 Valutazione di animali da macello della specie suina
 e impiego di apparecchi tecnici di classificazione della qualità
+
+916.341.21
 
 Allegato 15
 (art. 1 cpv. 3)
@@ -138,7 +138,8 @@ x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm
 lateralmente alla linea media della carcassa calda, appesa, al livello fra
 la penultima e la terzultima costola e
 
-Aggiornato giusta il n. I dell’O dell’UFAG del 21 gen. 2003 (RU 2003 338).
+Aggiornato dal n. I delle O dell’UFAG del 21 gen. 2003 (RU 2003 338) e del 1° giu.
+2010, in vigore dal 1° giu. 2010 (RU 2010 2795).
 
 3
 
@@ -152,10 +153,7 @@ di x1.
 
 La formula è valida per le carcasse di peso tra 50 e 120 kg.
 
-«Zwei-Punkte-Messverfahren»
-
-4
-
+Procedura per la misurazione di due punti sulla carcassa
 1.
 
 La classificazione delle carcasse di suino è effettuata mediante l’impiego
@@ -166,17 +164,19 @@ macellate annualmente meno di 1000 unità di macellazione suine.
 2.
 
 Il tenore di carne magra della carcassa è calcolato secondo la seguente formula:
-ŷ = 49,123 – 0,55983 x1 + 0,22096 x2
+ŷ = 49,7 – 0,56 x1 + 0,22 x2
 laddove:
 ŷ = tenore stimato di carne magra (%) della carcassa,
 x1 = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato sulla
-fenditura nella parte più stretta che ricopre il Musculus glutaeus medius
-della carcassa calda, appesa e
+fenditura nella parte più stretta che ricopre il Musculus glutaeus
+medius della carcassa calda, appesa e
 x2 = spessore, in mm, del muscolo lombare, misurato sulla fenditura corrispondente alla distanza più piccola tra la parte anteriore (craniale) del
 Musculus glutaeus medius e il bordo superiore (dorsale) del canale
 vertebrale della carcassa calda, appesa.
 
 3.
+
+4
 
 La formula è valida per le carcasse di peso da 70 a 130 kg.
 
