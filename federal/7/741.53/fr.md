@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordonnance du 23 août 2000 sur le registre des autorisations de conduire"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20090901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20090901-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le registre des autorisations de conduire1
 
 741.53
 
-du 23 août 2000 (Etat le 1er septembre 2009)
+du 23 août 2000 (Etat le 1er juin 2010)
 
 Le Conseil fédéral suisse,
 vu l’art. 104c de la loi fédérale du 19 décembre 1958 sur la circulation routière2,
@@ -313,7 +313,47 @@ s’appliquent en outre à la sécurité et à la protection des données.
 l’ordonnance du 15 juin 2007 réglant l’admission des chauffeurs30 peuvent copier
 des données de FABER, ajuster des données ou se référer à des données de FABER,
 pour autant que cela soit nécessaire à l’exécution de leurs tâches légales.31
+4 Les données issues de FABER peuvent:
+
+27
+28
+29
+30
+31
+32
+33
+
+a.
+
+être reprises dans le registre de saisie des accidents de la route, conformément à l’art. 1, let. a, de l’ordonnance du 14 avril 2010 sur le registre des
+accidents de la route (ORAR)32, aux fins suivantes:
+1. vérification et complètement des données personnelles,
+2. recherche du numéro personnel d’identification (PIN FABER);
+
+b.
+
+être recoupées, sous une forme anonymisée, avec les données du registre
+d’analyse des accidents de la route, conformément à l’art. 1, let. b, de
+l’ORAR, dans le but de procéder à des analyses selon l’art. 17 ORAR.33
+
+Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Nouvelle teneur selon le
+ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
+RS 822.223
+RS 741.521
+Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009
+(RO 2008 5575).
+RS 741.57
+Introduit par le ch. I de l’O du 14 avril 2010, en vigueur depuis le 1er juin 2010
+(RO 2010 1653).
+
+5
+
+741.53
 Art. 6
+
+Circulation routière
 
 Droit de la personne concernée à obtenir des renseignements
 et des rectifications
@@ -328,42 +368,20 @@ identité et présenter une demande écrite.
 2 L’autorité fournit de manière exhaustive, gratuitement et en règle générale par écrit
 
 les renseignements dans les 30 jours à compter de la réception de la demande.
-
-27
-28
-29
-30
-31
-
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 sept. 2003 (RO 2003 3375). Nouvelle teneur selon le
-ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1685).
-RS 822.223
-RS 741.521
-Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009
-(RO 2008 5575).
-
-5
-
-741.53
-
-Circulation routière
-
 3 Les personnes visées à l’al. 1 peuvent exiger que les données erronées les concer-
 
-nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.32
+nant soient rectifiées, complétées ou éliminées de FABER. La requête doit être présentée par écrit à l’autorité compétente.34
 4 L’office fédéral transmet à l’autorité qui a procédé à la dernière mutation dans
 
-FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.33
-Art. 734
+FABER les questions et les demandes de rectification de données émanant de particuliers domiciliés à l’étranger.35
+Art. 736
 
 Changement de domicile
 
 Lorsqu’une personne transfère son domicile dans un autre canton, le nouveau canton
 de domicile rectifie l’adresse dans FABER. L’ancien canton de domicile reçoit un
 avis de mutation.
-Art. 835
+Art. 837
 
 Elimination de données; archivage
 
@@ -371,23 +389,11 @@ Elimination de données; archivage
 
 annonce le décès d’une personne, les données y relatives sont éliminées de FABER
 par l’autorité cantonale compétente en matière de délivrance des permis d’élève
-conducteur, de conduire et de moniteur de conduite.36
+conducteur, de conduire et de moniteur de conduite.38
 2 L’office fédéral veille à ce que les données éliminées demeurent disponibles hors
 
 ligne pendant cinq ans.
-Art. 9
 
-Sécurité des données et journalisation
-
-1 Afin de garantir la sécurité des données, les autorités ayant accès à FABER sont
-
-tenus d’observer les dispositions de l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données37 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale38.
-2 Dans le cadre du traitement des données, le système journalise lui-même les utilisateurs qui sont à l’origine de l’état actuel des données et quand l’opération a été
-effectuée.
-
-32
-33
 34
 35
 36
@@ -406,15 +412,23 @@ Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 
 (RO 2002 3316).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1685).
-RS 235.11
-[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
-(RS 172.010.58).
 
 Registre des autorisations de conduire
 
-Art. 10
+Art. 9
 
 741.53
+
+Sécurité des données et journalisation
+
+1 Afin de garantir la sécurité des données, les autorités ayant accès à FABER sont
+
+tenus d’observer les dispositions de l’ordonnance du 14 juin 1993 relative à la loi
+fédérale sur la protection des données39 et de la section consacrée à la sécurité informatique de l’ordonnance du 23 février 2000 sur l’informatique et la télécommunication dans l’administration fédérale40.
+2 Dans le cadre du traitement des données, le système journalise lui-même les utilisateurs qui sont à l’origine de l’état actuel des données et quand l’opération a été
+effectuée.
+
+Art. 10
 
 Contrôle interne de la protection des données
 
@@ -431,21 +445,44 @@ par le service de l’administration qui introduit les données dans le système
 
 l’entretien technique, du respect des exigences en matière de sécurité ainsi que de la
 gestion des autorisations d’accès.
-Art. 11a39
+Art. 11a41
 
 Statistiques des autorisations de conduire
 
 L’office fédéral publie chaque année des statistiques concernant les autorisations de
 conduire.
-Art. 11b40
+Art. 11b42
 
 Communication de données à des fins de statistiques
 ou de recherche
 
 La communication, à des fins de statistiques ou de recherche, de données enregistrées dans FABER est soumise aux dispositions de la LPD, de l’ordonnance du
-14 juin 1993 relative à la loi fédérale sur la protection des données41 et de la loi
-fédérale du 9 octobre 1992 sur la statistique fédérale42.
-Art. 11c43
+14 juin 1993 relative à la loi fédérale sur la protection des données43 et de la loi
+fédérale du 9 octobre 1992 sur la statistique fédérale44.
+
+39
+40
+41
+42
+43
+44
+
+RS 235.11
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l’O du 26 sept. 2003
+(RS 172.010.58).
+Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+(RO 2002 3316).
+RS 235.11
+RS 431.01
+
+7
+
+741.53
+Art. 11c45
+
+Circulation routière
 
 Communication de données à des autorités étrangères
 
@@ -457,25 +494,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2000.
 
-39
-40
-41
-42
-43
-
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
-(RO 2002 3316).
-RS 235.11
-RS 431.01
-Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
-(RO 2004 5071).
-
-7
-
-741.53
+45
 
 8
 
-Circulation routière
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er fév. 2005
+(RO 2004 5071).

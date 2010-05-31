@@ -4,8 +4,8 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Verordnung vom 23. August 2000 über das Fahrberechtigungsregister"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20090901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20090901-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 741.53
 
-vom 23. August 2000 (Stand am 1. September 2009)
+vom 23. August 2000 (Stand am 1. Juni 2010)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 104c des Strassenverkehrsgesetzes vom 19. Dezember 19582
@@ -317,6 +317,20 @@ feurzulassungsverordnung vom 15. Juni 200730 zuständigen Behörden dürfen Date
 aus dem FABER übernehmen, Daten abgleichen oder sich auf Daten aus dem
 FABER beziehen, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig
 ist.31
+4 Daten aus dem FABER dürfen:
+
+a.
+
+ins Teilregister zur Erfassung der Strassenverkehrsunfälle nach Artikel 1
+Buchstabe a der Verordnung vom 14. April 201032 über das Strassenverkehrsunfall-Register (SURV) übernommen werden zwecks:
+1. Verifizierung und Komplettierung der Personendaten,
+2. Ermittlung der persönlichen Identifikationsnummer (FABER-PIN);
+
+b.
+
+in anonymisierter Form mit Daten des Teilregisters zur Auswertung der
+Strassenverkehrsunfälle nach Artikel 1 Buchstabe b SURV verknüpft werden für Auswertungen nach Artikel 17 SURV.33
+
 Art. 6
 
 Auskunfts- und Berichtigungsrecht der betroffenen Person
@@ -329,16 +343,6 @@ dem gesetzlichen Vertreter oder der gesetzlichen Vertreterin zu, aber ausschlies
 im Namen und im Interesse der betroffenen Person. Die Auskunft verlangende
 Person beziehungsweise deren gesetzlicher Vertreter oder gesetzliche Vertreterin hat
 sich auszuweisen und ein schriftliches Gesuch einzureichen.
-2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunfts-
-
-begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
-3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
-
-berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
-schriftlich bei der zuständigen Behörde einreichen.32
-4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
-
-land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.33
 
 28
 29
@@ -353,30 +357,40 @@ SR 822.223
 SR 741.521
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009
 (AS 2008 5575).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
+SR 741.57
+Eingefügt durch Ziff. I der V vom 14. April 2010, in Kraft seit 1. Juni 2010
+(AS 2010 1653).
 
 5
 
 741.53
-Art. 734
 
 Strassenverkehr
+
+2 Die Behörde gibt den Inhalt der Daten innert 30 Tagen seit Erhalt des Auskunfts-
+
+begehrens vollständig, unentgeltlich und in der Regel schriftlich bekannt.
+3 Personen nach Absatz 1 können verlangen, dass unrichtige Daten, die sie betreffen,
+
+berichtigt, ergänzt oder aus dem FABER entfernt werden. Sie müssen das Begehren
+schriftlich bei der zuständigen Behörde einreichen.34
+4 Anfragen und Berichtigungsbegehren von Privatpersonen mit Wohnsitz im Aus-
+
+land werden vom Bundesamt an die Behörde weitergeleitet, welche die letzte Mutation im FABER vorgenommen hat.35
+Art. 736
 
 Wohnsitzänderung
 
 Nach der Verlegung des Wohnsitzes in einen andern Kanton erfolgt die Adressänderung im FABER durch den neuen Wohnsitzkanton. Der bisherige Wohnsitzkanton
 erhält eine Mutationsmeldung.
-Art. 835
+Art. 837
 
 Entfernen von Daten; Archivierung
 
 1 Verzichtet eine Person freiwillig auf einen Ausweis oder wird das Ableben einer
 
 Person von der zuständigen Behörde gemeldet, so werden die entsprechenden Daten
-von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörde aus dem FABER entfernt.36
+von der für die Erteilung von Lernfahr-, Führer- und Fahrlehrerausweisen zuständigen kantonalen Behörde aus dem FABER entfernt.38
 2 Das Bundesamt sorgt dafür, dass die entfernten Daten noch während fünf Jahren
 
 offline verfügbar sind.
@@ -386,13 +400,42 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit haben die zugriffsberechtigten Behör-
 
-den die Verordnung vom 14. Juni 199337 zum Bundesgesetz über den Datenschutz
+den die Verordnung vom 14. Juni 199339 zum Bundesgesetz über den Datenschutz
 und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung
-vom 23. Februar 200038 zu beachten.
+vom 23. Februar 200040 zu beachten.
 2 Im Rahmen der Datenbearbeitung wird vom System selber protokolliert, welcher
 
 Benutzer oder welche Benutzerin wann den aktuellen Datenstand herbeigeführt hat.
+
+34
+35
+36
+37
+38
+39
+40
+
+6
+
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1685).
+Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
+(AS 2002 3316).
+Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
+(AS 2006 1685).
+SR 235.11
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Heute: die V vom 26. Sept. 2003
+(SR 172.010.58).
+
+Fahrberechtigungsregister
+
 Art. 10
+
+741.53
 
 Interne Datenschutzkontrolle
 
@@ -408,41 +451,18 @@ der Amtsstelle, welche die Daten in das System eingibt.
 2 Das Bundesamt für Informatik und Telekommunikation ist für den technischen
 
 Unterhalt und die Einhaltung der Sicherheitsanforderungen sowie für die Verwaltung der Zugriffsberechtigungen verantwortlich.
-
-34
-35
-36
-37
-38
-
-6
-
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1685).
-Fassung gemäss Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
-(AS 2002 3316).
-Fassung gemäss Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006
-(AS 2006 1685).
-SR 235.11
-[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Heute: die V vom 26. Sept. 2003
-(SR 172.010.58).
-
-Fahrberechtigungsregister
-
-Art. 11a39
-
-741.53
+Art. 11a41
 
 Statistik über die Fahrberechtigungen
 
 Das Bundesamt veröffentlicht jährlich eine Statistik über die Fahrberechtigungen.
-Art. 11b40
+Art. 11b42
 
 Bekanntgabe von Daten zu Statistik- oder Forschungszwecken
 
 Die Bekanntgabe von im FABER erfassten Daten zu Statistik- oder Forschungszwecken richtet sich nach den Bestimmungen des DSG und der Verordnung vom
-14. Juni 199341 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199242.
-Art. 11c43
+14. Juni 199343 zum Bundesgesetz über den Datenschutz sowie nach dem Bundesstatistikgesetz vom 9. Oktober 199244.
+Art. 11c45
 
 Bekanntgabe von Daten an ausländische Behörden
 
@@ -454,11 +474,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-39
-40
 41
 42
 43
+44
+45
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2002, in Kraft seit 1. April 2003
 (AS 2002 3316).
