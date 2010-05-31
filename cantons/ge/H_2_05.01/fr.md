@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170403/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/170404/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -28,15 +28,15 @@ Chapitre I Dispositions générales
 Art. 1 Champ d'application
 Le présent règlement a pour but de déterminer les conditions applicables à la navigation, à l'amarrage, au stationnement des bateaux, ainsi qu’à l’usage des ports, des quais et des
 installations portuaires.
-Art. 2 Compétences du département de la sécurité, de la police et de l’environnement (4)
-Le département de la sécurité, de la police et de l’environnement (4) est compétent pour :
+Art. 2 Compétences du département de la sécurité, de la police et de l’environnement (5)
+Le département de la sécurité, de la police et de l’environnement (5) est compétent pour :
 a) assurer la police et la sécurité de la navigation;
 b) délivrer les permis de conduire et de navigation;
 c) prendre toutes les décisions liées aux conducteurs de bateaux et aux bateaux qui ne sont pas attribuées à une autre autorité;
 d) autoriser les manifestations nautiques;
 e) prendre les mesures qui s'imposent, d'entente avec les autorités compétentes, lorsqu'une voie d'eau touche le territoire d'autres cantons.
-Art. 3 Compétences du département de l’intérieur et de la mobilité (4)
-1 Le département de l’intérieur et de la mobilité (4) (ci-après : département) est compétent pour :
+Art. 3 Compétences du département de l’intérieur et de la mobilité (5)
+1 Le département de l’intérieur et de la mobilité (5) (ci-après : département) est compétent pour :
 a) émettre des préavis en matière de construction, d'exploitation et de surveillance d'installations portuaires;
 b) prendre toutes mesures relatives à la protection des eaux;
 c) désigner les membres de la commission des ports;
@@ -59,8 +59,8 @@ l'éclairage, le balisage, la circulation, le trafic, les protections contre les
 2 Elle peut, notamment, présenter toutes suggestions relatives aux améliorations souhaitables à l'entretien des ports, en tenant compte des avis de la population et des groupements
 intéressés.
 Art. 6 Composition
-1 Cette commission, nommée pour une période de 4 ans, au début de chaque législature, est composée d'un représentant de chacune des fédérations, associations ou organisations
-intéressées à l'aménagement des rives du lac dont la liste est dressée par le département.
+1 Cette commission est composée d'un représentant de chacune des fédérations, associations ou organisations intéressées à l'aménagement des rives du lac dont la liste est dressée
+par le département. (4)
 2 Les membres titulaires et suppléants sont nommés par le département sur proposition des organisations concernées.
 3 Le chef du département ou des représentants désignés par lui, assiste, avec voix consultative, aux séances de la commission.
 Art. 7 Bureau et secrétariat
@@ -228,19 +228,19 @@ conformément aux directives.
 Art. 30 Emplacements à laisser libres
 Les épuisoirs, les abords des grues, ainsi que les accès aux installations portuaires, doivent rester libres en tout temps.
 Art. 31 Manifestations nautiques
-Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité, de la police et de l’environnement (4) 30 jours au moins avant la date de la
+Les requêtes pour les manifestations nautiques doivent être présentées au département de la sécurité, de la police et de l’environnement (5) 30 jours au moins avant la date de la
 manifestation.
 
 Chapitre VII Signalisation
 Art. 32 Signalisation de la voie navigable
-1 Le département de la sécurité, de la police et de l’environnement (4) fixe le lieu et le genre de signaux à installer ou à enlever.
+1 Le département de la sécurité, de la police et de l’environnement (5) fixe le lieu et le genre de signaux à installer ou à enlever.
 2 Le département assure la mise en place et l'entretien de la signalisation.
 Art. 33 Signalisation des bateaux de pêche
 La signalisation des bateaux de pêche prévue par l'ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978, doit être enlevée lorsque l'activité relative à la
 signalisation n'est plus exercée.
 Art. 34 Pose de bouées
 1 La pose de bouées, en particulier pour des régates ou pour délimiter l’emplacement de travaux, est soumise à l’autorisation du département de la sécurité, de la police et de
-l’environnement(4).
+l’environnement(5).
 2 Les bouées doivent être conformes aux prescriptions fédérales.
 
 Chapitre VIII Mesures et sanctions
@@ -293,9 +293,11 @@ Entrée en vigueur
 01.01.2009
 
 21.01.2009
+10.03.2010
 18.05.2010
 
 29.01.2009
+01.06.2010
 18.05.2010
 
 Modifications :
@@ -305,4 +307,5 @@ Modifications :
 (d. : 22/2 >> 22/3) 22/2, 38A;
 n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 3. n.t. : 11/4
-4. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
+4. n.t. : 6/1
+5. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
