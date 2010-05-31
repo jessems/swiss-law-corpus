@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 21.01"
 title: "Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 lang: "fr"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/177299/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/199853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31589"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ K 1 21.01
 
 Tableau historique
 du 13 juin 2001
-(Entrée en vigueur : 1 er juillet 2001)
+(Entrée en vigueur : 1er juillet 2001)
 
 Le CONSEIL D’ETAT de la République et canton de Genève
 arrête :
@@ -81,7 +81,7 @@ Art. 7 Commission consultative
 a) veille au bon fonctionnement de la centrale 144 et des transports sanitaires urgents;
 b) supervise l’application de la loi et du règlement;
 c) propose toute mesure utile afin d’améliorer l’efficacité et l’efficience de l’aide sanitaire urgente.
-2 La commission, nommée pour une durée de 4 ans, se compose de 10 personnes, soit :
+2 La commission se compose de 10 personnes, soit : (1)
 a) d’un membre de la direction générale de la santé, qui la préside;
 b) du professeur ou du représentant de la Faculté de médecine chargé de la médecine d’urgence;
 c) du responsable de la centrale 144;
@@ -96,11 +96,11 @@ j) d’un représentant du personnel élu au scrutin majoritaire par les ambulan
 4 Le secrétariat de la commission est assuré par la direction générale de la santé.
 
 Chapitre III Centrale téléphonique
+
 Art. 8 Direction et personnel
 1 Placée sous l’autorité du médecin cantonal, la centrale 144 est dirigée par un médecin spécialiste des urgences, qui en assume les responsabilités médicales, administratives,
 financières et de formation continue.
 2 Le personnel de la centrale est constitué de permanenciers spécialisés dans le domaine de la régulation sanitaire d’urgence. Dans la mesure du possible, ceux-ci seront au bénéfice
-
 d’une formation d’ambulanciers professionnels.
 3 Le personnel de la centrale est en nombre suffisant pour assurer, tous les jours de l’année, un service 24 heures sur 24.
 Art. 9 Régulation
@@ -127,7 +127,7 @@ d) à diriger les intervenants vers le lieu d’intervention;
 e) à assumer son rôle en situation de catastrophe.
 Art. 11 Validation de l’urgence
 1 La centrale remet aux intervenants d’un transport sanitaire urgent régulé par elle un bon attestant du caractère urgent de l’intervention sanitaire effectuée.
-2 Celui-ci est joint à toute facture d’intervention sanitaire urgente pour sa prise en compte par les organismes d’assurance accident ou maladie.
+2 Celui-ci est joint à toute facture d’intervention sanitaire urgente pour sa prise en compte par les organismes d’assurance-accidents ou maladie.
 
 Chapitre IV Brigade sanitaire cantonale
 Art. 12 Composition
@@ -159,10 +159,17 @@ K 1 21.01
 R d'application de la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires
 urgents
 
-Modification : néant
-
 Date d'adoption
-13.06.2001
 
 Entrée en vigueur
+
+13.06.2001
+
 01.07.2001
+
+10.03.2010
+
+01.06.2010
+
+Modification :
+1. n.t. : 7/2 phr. 1
