@@ -4,15 +4,15 @@ sr: "741.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/364"
 title: "Ordinanza del 23 agosto 2000 concernente il registro delle autorizzazioni a condurre"
 lang: "it"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20090901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20090901-it-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/364/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-364-20100601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 741.53
 Ordinanza
 concernente il registro delle autorizzazioni a condurre1
-del 23 agosto 2000 (Stato 1° settembre 2009)
+del 23 agosto 2000 (Stato 1° giugno 2010)
 
 Il Consiglio federale svizzero,
 visto l’articolo 104c della legge federale del 19 dicembre 19582
@@ -317,6 +317,22 @@ della ORECO29.
 
 capoverso 3 dell’ordinanza del 15 giugno 200730 sull’ammissione degli autisti possono copiare dati da FABER, confrontarli oppure farvi riferimento purché ciò sia
 necessario per l’adempimento dei loro compiti legali.31
+4 I dati di FABER possono:
+
+a.
+
+essere inseriti nel sottoregistro per la rilevazione degli incidenti stradali
+secondo l’articolo 1 lettera a dell’ordinanza del 14 aprile 201032 sul registro
+degli incidenti stradali (ORIS) per:
+1. verificare e completare i dati personali,
+2. individuare il NIP;
+
+b.
+
+essere collegati, in forma anonimizzata, con i dati del sottoregistro per la
+valutazione degli incidenti stradali secondo l’articolo 1 lettera b ORIS al fine
+delle valutazioni di cui all’articolo 17 ORIS.33
+
 Art. 6
 
 Diritto all’informazione e alla correzione dei dati
@@ -333,14 +349,6 @@ legale deve provare la sua identità e presentare la richiesta per scritto.
 2 L’autorità informa sui dati in modo completo, gratuitamente e per iscritto entro
 
 30 giorni dalla ricezione della richiesta di informazioni.
-3 Le persone di cui al capoverso 1 possono chiedere che i dati inesatti che le riguar-
-
-dano vengano corretti, completati o rimossi da FABER. Esse devono presentare la
-richiesta per iscritto all’autorità competente.32
-4 Le domande e le richieste di correzione inoltrate da privati domiciliati all’estero
-
-sono trasmesse dall’Ufficio federale all’autorità che ha inserito l’ultima modifica in
-FABER.33
 
 28
 29
@@ -353,25 +361,32 @@ Introdotto dal n. I dell’O del 3 set. 2003 (RU 2003 3375). Nuovo testo giusta 
 del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1685).
 RS 822.223
 RS 741.521
-Introdotto dall’O del 22 ott. 2008, in vigore ddal 1° set. 2009 (RU 2008 5575).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3316).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3316).
+Introdotto dall’O del 22 ott. 2008, in vigore dal 1° set. 2009 (RU 2008 5575).
+RS 741.57
+Introdotto dall’O del 14 apr. 2010, in vigore dal 1° giu. 2010 (RU 2010 1653).
 
 5
 
 741.53
-Art. 734
 
 Circolazione stradale
+
+3 Le persone di cui al capoverso 1 possono chiedere che i dati inesatti che le riguar-
+
+dano vengano corretti, completati o rimossi da FABER. Esse devono presentare la
+richiesta per iscritto all’autorità competente.34
+4 Le domande e le richieste di correzione inoltrate da privati domiciliati all’estero
+
+sono trasmesse dall’Ufficio federale all’autorità che ha inserito l’ultima modifica in
+FABER.35
+Art. 736
 
 Cambiamento di domicilio
 
 Dopo il trasferimento del proprio domicilio in un altro Cantone, il nuovo Cantone di
 domicilio procede alla modifica dell’indirizzo in FABER. Il Cantone di domicilio
 precedente riceve una notifica del cambiamento.
-Art. 835
+Art. 837
 
 Rimozione di dati; archiviazione
 
@@ -380,25 +395,54 @@ Rimozione di dati; archiviazione
 Se una persona rinuncia volontariamente a una licenza o se l’autorità competente
 notifica il decesso di una persona, l’autorità cantonale competente per il rilascio delle
 licenze per allievo conducente, delle licenze di condurre e delle licenze per maestro
-conducente rimuove i pertinenti dati da FABER.36
+conducente rimuove i pertinenti dati da FABER.38
 
 2
+
 L’Ufficio federale provvede affinché i dati rimossi siano disponibili offline per altri
 cinque anni.
-
 Art. 9
 
 Sicurezza dei dati e aggiornamento
 
 1 Per garantire la sicurezza dei dati, le autorità con accesso al FABER osservano le
 
-disposizioni dell’ordinanza del 14 giugno 199337 sulla protezione dei dati e quelle
+disposizioni dell’ordinanza del 14 giugno 199339 sulla protezione dei dati e quelle
 della sezione riguardante la sicurezza informatica dell’ordinanza del 23 febbraio
-200038 concernente l’informatica e la telecomunicazione nell’Amministrazione federale.
+200040 concernente l’informatica e la telecomunicazione nell’Amministrazione federale.
 2 Nell’ambito del trattamento dei dati, il sistema stesso aggiorna i nomi degli utenti e
 
 la data delle operazioni da essi effettuate.
+
+34
+35
+36
+37
+38
+39
+40
+
+6
+
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1685).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3316).
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
+(RU 2006 1685).
+RS 235.11
+[RU 2000 1227. RU 2003 3687 all. II 1]. Ora l’O. del 26 set. 2003 concernente
+l’informatica e la telecomunicazione nell’Amministrazione federale (RS 172.010.58).
+
+Registro delle autorizzazioni a condurre
+
 Art. 10
+
+741.53
 
 Controllo interno dei dati
 
@@ -415,42 +459,19 @@ che inserisce i dati nel sistema.
 
 manutenzione tecnica, dell’osservanza dei requisiti sulla sicurezza nonché della
 gestione delle autorizzazioni di accesso ai dati.
-
-34
-35
-36
-37
-38
-
-6
-
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1685).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3316).
-Nuovo testo giusta il n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006
-(RU 2006 1685).
-RS 235.11
-[RU 2000 1227. RU 2003 3687 all. II 1]. Ora l’O. del 26 set. 2003 concernente
-l’informatica e la telecomunicazione nell’Amministrazione federale (RS 172.010.58).
-
-Registro delle autorizzazioni a condurre
-
-Art. 11a39
-
-741.53
+Art. 11a41
 
 Statistica delle autorizzazioni a condurre
 
 L’Ufficio federale pubblica annualmente una statistica delle autorizzazioni a condurre.
-Art. 11b40
+Art. 11b42
 
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti in FABER a fini statistici o di ricerca si basa sulle
-disposizioni della LPD, dell’ordinanza del 14 giugno 199341 sulla protezione dei dati
-e della legge federale del 9 ottobre 199242 sulla statistica federale.
-Art. 11c43
+disposizioni della LPD, dell’ordinanza del 14 giugno 199343 sulla protezione dei dati
+e della legge federale del 9 ottobre 199244 sulla statistica federale.
+Art. 11c45
 
 Comunicazione di dati ad autorità estere
 
@@ -462,11 +483,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
-39
-40
 41
 42
 43
+44
+45
 
 Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
 Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3316).
