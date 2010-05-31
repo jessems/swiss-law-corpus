@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/745"
 title: "Verordnung der Übernahmekommission vom 21. August 2008 über öffentliche Kaufangebote (Übernahmeverordnung, UEV)"
 short: "UEV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20090101-de-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20100601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung der Übernahmekommission
 954.195.1
 
 (Übernahmeverordnung, UEV)
-vom 21. August 2008 (Stand am 1. Januar 2009)
-Von der Eidgenössischen Bankenkommission genehmigt am 24. September 2008
+vom 21. August 2008 (Stand am 1. Juni 2010)
+Von der Eidgenössischen Bankenkommission1 genehmigt am 24. September 2008
 
 Die Kommission für öffentliche Kaufangebote (Übernahmekommission),
 gestützt auf die Artikel 23, 28, 29 Absatz 3, 30 Absatz 2, 31 Absätze 3 und
-5, 32 Absatz 2 und 33a des Börsengesetzes vom 24. März 19951
+5, 32 Absatz 2 und 33a des Börsengesetzes vom 24. März 19952
 (BEHG),
 verordnet:
 
@@ -46,7 +46,7 @@ Beteiligungspapiere: Aktien, Partizipationsscheine und Genussscheine;
 b.
 
 Finanzinstrumente: Finanzinstrumente im Sinne von Artikel 15 der Börsenverordnung der Eidgenössischen Finanzmarktaufsicht vom 25. Oktober
-20082 (BEHV-FINMA).
+20083 (BEHV-FINMA).
 
 Art. 3
 
@@ -59,8 +59,10 @@ Aufgabe
 
 AS 2008 5277
 1
-SR 954.1
+Heute: Eidgenössische Finanzmarktaufsicht.
 2
+SR 954.1
+3
 SR 954.193
 
 1
@@ -77,13 +79,12 @@ Ausnahmen
 
 men von einzelnen Bestimmungen dieser Verordnung gewähren, sofern diese durch
 überwiegende Interessen gerechtfertigt sind.
-2 Sie kann namentlich den Anbieter3 von der Beachtung einzelner Bestimmungen
+2 Sie kann namentlich den Anbieter4 von der Beachtung einzelner Bestimmungen
 
 über öffentliche Kaufangebote befreien, wenn sich sein Angebot auf eigene Beteiligungspapiere bezieht und:
 a.
 
-Gleichbehandlung, Transparenz, Lauterkeit sowie Treu und Glauben
-gewährleistet sind; und
+Gleichbehandlung, Transparenz, Lauterkeit sowie Treu und Glauben gewährleistet sind; und
 
 b.
 
@@ -137,7 +138,7 @@ bekannt gemacht werden, indem sie in mindestens je einer deutsch- und französis
 muss der Übernahmekommission sowie mindestens zwei der bedeutenden
 elektronischen Medien, welche Börseninformationen verbreiten (Informationsdienstleister), zugestellt werden.
 
-3
+4
 
 2
 
@@ -234,21 +235,17 @@ Gleichbehandlungsgrundsatz auch für diese.
 
 verschiedenen Beteiligungspapiere und Finanzinstrumente angebotenen Preisen
 gewahrt bleibt.
-4 Das
+4 Das Angebot muss sich auch auf Beteiligungspapiere erstrecken, welche aus Fi-
 
-Angebot muss sich auch auf Beteiligungspapiere erstrecken, welche aus
-Finanzinstrumenten bis zum Ende der Nachfrist (Art. 14 Abs. 5) stammen, nicht
-hingegen notwendigerweise auf die Finanzinstrumente selbst.
-
+nanzinstrumenten bis zum Ende der Nachfrist (Art. 14 Abs. 5) stammen, nicht hingegen notwendigerweise auf die Finanzinstrumente selbst.
 5 Umfasst das Angebot Beteiligungspapiere, deren Erwerb keine Pflicht zur Unter-
 
 breitung eines Angebotes auslösen würde, so kann der Anbieter den Preis des Angebotes frei bestimmen. Er muss dabei darauf achten, dass ein angemessenes Verhältnis zwischen den für die verschiedenen Beteiligungspapiere und Finanzinstrumente
 angebotenen Preisen gewahrt bleibt. Falls der Anbieter nicht alle Annahmeerklärungen erfüllen kann, muss er diese anteilsmässig berücksichtigen.
-6 Umfasst das Angebot Beteiligungspapiere, deren Erwerb die Pflicht zur Unterbrei-
+6 Umfasst das Angebot Beteiligungspapiere, deren Erwerb die Pflicht zur Unter-
 
-tung eines Angebotes auslösen würde, so muss sich das Angebot auf alle kotierten
-Beteiligungspapiere der Zielgesellschaft erstrecken. Der Preis des Angebotes muss
-den Bestimmungen über Pflichtangebote entsprechen.
+breitung eines Angebotes auslösen würde, so muss sich das Angebot auf alle kotierten Beteiligungspapiere der Zielgesellschaft erstrecken. Der Preis des Angebotes
+muss den Bestimmungen über Pflichtangebote entsprechen.
 Art. 10
 
 Best Price Rule
@@ -269,8 +266,8 @@ Handeln in gemeinsamer Absprache oder als organisierte Gruppe
 1 Für Personen, die im Hinblick auf ein Angebot in gemeinsamer Absprache oder als
 
 organisierte Gruppe mit dem Anbieter handeln, gilt Artikel 10 Absätze 1 und 2
-BEHV-FINMA4 sinngemäss.
-4
+BEHV-FINMA5 sinngemäss.
+5
 
 4
 
@@ -289,9 +286,9 @@ Art. 12
 Pflichten der Personen, die mit dem Anbieter zusammenwirken
 (Art. 24 Abs. 3 und 28 Bst. f BEHG)
 
-1 Personen, die mit dem Anbieter nach Artikel 11 zusammenwirken, müssen folgen-
+1 Personen, die mit dem Anbieter nach Artikel 11 zusammenwirken, müssen fol-
 
-de Regeln einhalten:
+gende Regeln einhalten:
 a.
 
 die Regeln über die Transparenz (Art. 23);
@@ -324,7 +321,7 @@ Bedingungen des Angebotes
 
 1 Hat der Anbieter ein begründetes Interesse, so kann das Angebot an Bedingungen
 
-geknüpft werden. Für Pflichtangebote gilt Artikel 36 BEHV-FINMA5.
+geknüpft werden. Für Pflichtangebote gilt Artikel 36 BEHV-FINMA6.
 2 Das
 
 Angebot darf grundsätzlich nur an Bedingungen geknüpft werden, deren
@@ -342,7 +339,7 @@ zur Folge.
 
 Zwischenergebnisses (Art. 44 Abs. 2) feststellen, dass:
 
-5
+6
 
 a.
 
@@ -554,15 +551,14 @@ die Beteiligung des Anbieters an der Zielgesellschaft hinsichtlich Kapitalund St
 
 g.
 
-die Zahl der Beteiligungspapiere der Zielgesellschaft und die sich darauf
-beziehenden Finanzinstrumente, die der Anbieter in den zwölf Monaten vor
+die Zahl der Beteiligungspapiere der Zielgesellschaft und die sich darauf beziehenden Finanzinstrumente, die der Anbieter in den zwölf Monaten vor
 dem Angebot gekauft und verkauft hat, unter Angabe des höchsten Preises
 der Käufe.
 
 2 Bei Angaben nach Absatz 1 Buchstaben f und g sind die Finanzinstrumente geson-
 
-dert aufzuführen sowie die Angaben gemäss Artikel 21 Absätze 2 und 3 BEHVFINMA6 offenzulegen.
-6
+dert aufzuführen sowie die Angaben gemäss Artikel 21 Absätze 2 und 3 BEHVFINMA7 offenzulegen.
+7
 
 8
 
@@ -684,14 +680,14 @@ erfolgreichen Angebotes auf die Vermögens-, Finanz- und Ertragslage der Gesells
 6 Bei einem Tauschangebot gegen Effekten, die nicht an einer Börse kotiert sind
 
 oder deren Markt illiquid ist, hat der Angebotsprospekt eine Bewertung der zum
-Tausch angebotenen Effekten zu enthalten (Art. 44 BEHV-FINMA7).
+Tausch angebotenen Effekten zu enthalten (Art. 44 BEHV-FINMA8).
 7 An einer Börse im Ausland kotierte Effekten, die zum Umtausch angeboten wer-
 
 den, gelten nur dann im Sinne dieses Artikels als «an einer Börse kotiert», wenn die
 Voraussetzungen der Kotierung an der ausländischen Börse mit denen an einer
 schweizerischen Börse gleichwertig sind.
 
-7
+8
 
 10
 
@@ -734,7 +730,7 @@ Prüfstelle
 
 1 Effektenhändler sowie Prüfgesellschaften, die zur Prüfung von Effektenhändlern
 
-zugelassen sind (Art. 26 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20078), sind
+zugelassen sind (Art. 26 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20079), sind
 zur Prüfung von Angeboten zugelassen.
 2 Die Prüfstelle muss vom Anbieter, der Zielgesellschaft und den mit diesen in
 
@@ -769,7 +765,7 @@ die Verfügbarkeit allfällig zum Tausch angebotener Effekten.
 
 Angebotsprospekt veröffentlichen.
 
-8
+9
 
 SR 956.1
 
@@ -837,8 +833,7 @@ Grundsätze
 
 1 Der Bericht des Verwaltungsrates der Zielgesellschaft (Bericht) enthält alle Infor-
 
-mationen, die notwendig sind, damit die Empfängerinnen und Empfänger des Angebotes ihre Entscheidung in Kenntnis der Sachlage treffen können. Er erläutert insbesondere die Auswirkungen des Angebotes auf die Zielgesellschaft und ihre
-Aktionärinnen und Aktionäre. Er ist bei wesentlichen Entwicklungen zu ergänzen.
+mationen, die notwendig sind, damit die Empfängerinnen und Empfänger des Angebotes ihre Entscheidung in Kenntnis der Sachlage treffen können. Er erläutert insbesondere die Auswirkungen des Angebotes auf die Zielgesellschaft und ihre Aktionärinnen und Aktionäre. Er ist bei wesentlichen Entwicklungen zu ergänzen.
 
 12
 
@@ -887,9 +882,9 @@ Art. 32
 Interessenkonflikte
 (Art. 29 Abs. 1 und 3 BEHG)
 
-1 Der Bericht hat auf allfällige Interessenkonflikte von Mitgliedern des Verwaltungs-
+1 Der Bericht hat auf allfällige Interessenkonflikte von Mitgliedern des Verwal-
 
-rates oder der obersten Geschäftsleitung hinzuweisen.
+tungsrates oder der obersten Geschäftsleitung hinzuweisen.
 2 Er muss insbesondere darauf hinweisen, ob die einzelnen Mitglieder des Verwal-
 
 tungsrates:
@@ -1008,8 +1003,7 @@ eines Beschlusses der Generalversammlung:
 a.
 
 Vermögenswerte verkauft oder erwirbt, deren Wert oder Preis mehr als
-10 Prozent der Bilanzsumme entspricht oder die mehr als 10 Prozent zur
-Ertragskraft beitragen (jeweils auf der Basis des letzten, gegebenenfalls konsolidierten Jahres- oder Zwischenabschlusses);
+10 Prozent der Bilanzsumme entspricht oder die mehr als 10 Prozent zur Ertragskraft beitragen (jeweils auf der Basis des letzten, gegebenenfalls konsolidierten Jahres- oder Zwischenabschlusses);
 
 b.
 
@@ -1023,9 +1017,9 @@ Ausscheidens aus der Gesellschaft vorsehen;
 
 d.
 
-Aktien aufgrund des genehmigten Kapitals ohne Bezugsrecht der Aktionärinnen und Aktionäre ausgibt, sofern der Beschluss der Generalversammlung, der das genehmigte Kapital schafft, nicht ausdrücklich die Ausgabe
-von Aktien im Fall eines Angebotes vorsieht. Dasselbe gilt für die Ausgabe
-von Obligationen mit Wandel- oder Optionsrechten aufgrund eines bedingten Kapitals ohne Vorwegzeichnungsrecht der Aktionärinnen und Aktionäre;
+Aktien aufgrund des genehmigten Kapitals ohne Bezugsrecht der Aktionärinnen und Aktionäre ausgibt, sofern der Beschluss der Generalversammlung, der das genehmigte Kapital schafft, nicht ausdrücklich die Ausgabe von Aktien im Fall eines Angebotes vorsieht. Dasselbe gilt für die
+Ausgabe von Obligationen mit Wandel- oder Optionsrechten aufgrund eines
+bedingten Kapitals ohne Vorwegzeichnungsrecht der Aktionärinnen und Aktionäre;
 
 e.
 
@@ -1092,7 +1086,7 @@ Meldepflicht der bedeutenden Aktionärinnen und Aktionäre
 Die Übernahmekommission kann anordnen, dass der Meldepflicht nach diesem
 Kapitel auch unterliegt:
 
-9
+10
 
 16
 
@@ -1103,9 +1097,8 @@ Stimmrechte, ob ausübbar oder nicht, der Zielgesellschaft oder der Gesellschaft
 
 b.
 
-wer in gemeinsamer Absprache mit Dritten nach Artikel 10 BEHV-FINMA9
-handelt und so über eine Beteiligung von mindestens 3 Prozent gemäss
-Buchstabe a verfügt.
+wer in gemeinsamer Absprache mit Dritten nach Artikel 10 BEHVFINMA10 handelt und so über eine Beteiligung von mindestens 3 Prozent
+gemäss Buchstabe a verfügt.
 
 SR 954.193
 
@@ -1118,18 +1111,17 @@ Art. 40
 Anwendung der BEHV-FINMA
 (Art. 31 BEHG)
 
-Die Artikel 9–18 BEHV-FINMA10 sind auf die Meldepflicht dieses Kapitels sinngemäss anwendbar.
+Die Artikel 9–18 BEHV-FINMA11 sind auf die Meldepflicht dieses Kapitels sinngemäss anwendbar.
 Art. 41
 
 Inhalt der Meldung
 (Art. 31 Abs. 5 BEHG)
 
-Die Meldung ist täglich zu erstatten und enthält für jede Transaktion folgende
-Angaben:
+Die Meldung ist täglich zu erstatten und enthält für jede Transaktion folgende Angaben:
 a.
 
 Gegenstand der Transaktion (Beteiligungspapiere oder Finanzinstrumente
-mit Angaben gemäss Art. 21 Abs. 2 und 3 BEHV-FINMA11);
+mit Angaben gemäss Art. 21 Abs. 2 und 3 BEHV-FINMA12);
 
 b.
 
@@ -1168,8 +1160,8 @@ Veröffentlichung
 Die Übernahmekommission veröffentlicht die gemeldeten Transaktionen auf ihrer
 Webseite.
 
-10
 11
+12
 
 SR 954.193
 SR 954.193
@@ -1204,8 +1196,7 @@ die Anzahl der im Rahmen des Angebotes dem Anbieter angedienten Beteiligungspapi
 b.
 
 die gesamte Beteiligung des Anbieters an der Zielgesellschaft im Zeitpunkt
-des Ablaufes des Angebotes (Stimmrechte, ob ausübbar oder nicht, und
-Kapital) in Prozenten aller Beteiligungspapiere der Zielgesellschaft (Beteiligungsquote).
+des Ablaufes des Angebotes (Stimmrechte, ob ausübbar oder nicht, und Kapital) in Prozenten aller Beteiligungspapiere der Zielgesellschaft (Beteiligungsquote).
 
 4 Diese Angaben müssen für jede Kategorie von Beteiligungspapieren und jedes
 
@@ -1225,10 +1216,9 @@ Nachfrist
 1 Ist das Angebot zustande gekommen, so muss die Anzeige auf das Recht zur
 
 nachträglichen Annahme innert zehn Börsentagen hinweisen (Art. 14 Abs. 5).
-2 Diese
+2 Diese Nachfrist von zehn Börsentagen beginnt mit der Veröffentlichung der An-
 
-Nachfrist von zehn Börsentagen beginnt mit der Veröffentlichung der
-Anzeige des definitiven Zwischenergebnisses zu laufen.
+zeige des definitiven Zwischenergebnisses zu laufen.
 
 18
 
@@ -1422,8 +1412,7 @@ Sekretariat
 1 Die Übernahmekommission verfügt über ein ständiges Sekretariat.
 2 Das Sekretariat bereitet die Geschäfte der Übernahmekommission vor, stellt ihr
 
-Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und
-Behörden direkt.
+Antrag und vollzieht ihre Entscheide. Es verkehrt mit Beteiligten, Dritten und Behörden direkt.
 3 Die
 
 Übernahmekommission kann das Sekretariat mit der Prüfung zusätzlicher
@@ -1516,8 +1505,7 @@ der Zielgesellschaft, ob ausübbar oder nicht, hält.
 
 4 Die Parteistellung bleibt auch für allfällige weitere, im Zusammenhang mit dem
 
-jeweiligen Angebot ergehende Verfügungen bestehen, sofern die Beteiligung
-gemäss Artikel 56 Absatz 3 weiterhin besteht.
+jeweiligen Angebot ergehende Verfügungen bestehen, sofern die Beteiligung gemäss Artikel 56 Absatz 3 weiterhin besteht.
 Art. 58
 
 Einsprache einer qualifizierten Aktionärin oder eines qualifizierten
@@ -1585,7 +1573,7 @@ Börsen und Effektenhandel
 
 Verfahren betreffend die Angebotspflicht
 
-(Art. 28 Bst. g und 32 Abs. 2 BEHG; Art. 39 BEHV-FINMA12)
+(Art. 28 Bst. g und 32 Abs. 2 BEHG; Art. 39 BEHV-FINMA13)
 
 1 Wird der Übernahmekommission ein Gesuch um Gewährung einer Ausnahme von
 
@@ -1642,12 +1630,11 @@ e.
 den Hinweis, innert welcher Frist und zu welchen Bedingungen eine qualifizierte Aktionärin oder ein qualifizierter Aktionär Einsprache gegen die Verfügung der Übernahmekommission erheben kann.
 
 6 Die vollständige sowie eine allfällige verkürzte Stellungnahme müssen zudem
-mindestens zwei Informationsdienstleistern zugestellt werden. Die Zustellung
-erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Handelsschluss der
+mindestens zwei Informationsdienstleistern zugestellt werden. Die Zustellung erfolgt mindestens 90 Minuten vor Handelsbeginn oder nach Handelsschluss der
 Börse, an welcher die Beteiligungspapiere der Zielgesellschaft kotiert sind. Die
 Übernahmekommission gibt die vollständige und allenfalls die verkürzte Stellungnahme auf ihrer Webseite wieder.
 
-12
+13
 
 24
 
@@ -1688,7 +1675,7 @@ prüft, zu einer Verhandlung einberufen. Über die Verhandlung wird ein Protokol
 geführt. Es wird den Parteien zugestellt.
 5 Für die Besonderheiten im Schriftverkehr gelten Artikel 33b Absatz 5 BEHG und
 
-Artikel 7 BEHV-FINMA13.
+Artikel 7 BEHV-FINMA14.
 6 Die gesetzlichen Bestimmungen über den Stillstand der Fristen sind nicht anwend-
 
 bar.
@@ -1712,7 +1699,7 @@ Veröffentlichungen
 
 lichen.
 
-13
+14
 
 SR 954.193
 
@@ -1737,7 +1724,7 @@ Art. 67
 Fristen
 (Art. 23 Abs. 1 und 28 Bst. g BEHG)
 
-1 Für die Berechnung von Fristen gilt Artikel 8 BEHV-FINMA14.
+1 Für die Berechnung von Fristen gilt Artikel 8 BEHV-FINMA15.
 2 Eine Handlung erfolgt rechtzeitig, wenn sie vor 24.00 Uhr Schweizer Zeit des
 
 letzten Tages der Frist vorgenommen wurde.
@@ -1760,50 +1747,57 @@ Anbieter eine Gebühr für die Prüfung des Angebotes.
 
 a.
 
-0,5 Promille bis zu 200 Millionen Franken;
+0,5 Promille bis zu 250 Millionen Franken;
 
 b.
 
-0,2 Promille zwischen 200 und 500 Millionen Franken;
+0,2 Promille zwischen 250 und 625 Millionen Franken;
 
 c.
 
-0,1 Promille des Betrages über 500 Millionen Franken.
+0,1 Promille des Betrages über 625 Millionen Franken.16
 
-3 Die Gebühr beträgt mindestens 20 000 Franken und höchstens 200 000 Franken. In
+3 Die Gebühr beträgt mindestens 25 000 Franken und höchstens 250 000 Franken. In
 
-einfachen Fällen kann die Gebühr bis zu 50 Prozent vermindert werden. In Ausnahmefällen kann der Ausschuss eine Gebühr festlegen, die weniger als 20 000 Franken
-beträgt.
+besonderen Fällen kann die Gebühr je nach Umfang und Schwierigkeit der Transaktion um bis zu 50 Prozent vermindert oder erhöht werden.17
 4 Werden Effekten zum Tausch angeboten, die an einer Börse kotiert sind, so wird
 
 der Gesamtbetrag des Angebotes aufgrund des volumengewichteten Durchschnittskurses der börslichen Abschlüsse der letzten 60 Börsentage vor der Unterbreitung
 des Angebotes beziehungsweise der Voranmeldung an die Übernahmekommission
 ermittelt. Für nicht liquide oder nicht kotierte Effekten wird die Gebühr aufgrund der
 Bewertung durch die Prüfstelle ermittelt.
-5 In besonderen Fällen, namentlich wenn die Zielgesellschaft oder eine qualifizierte
 
-Aktionärin oder ein qualifizierter Aktionär der Übernahmekommission besondere
-Arbeit verursacht, kann die Übernahmekommission auch die Zielgesellschaft oder
-14
+15
+16
+17
 
 26
 
 SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
+FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
+FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
 
 Übernahmeverordnung
 
 954.195.1
 
+5 In besonderen Fällen, namentlich wenn die Zielgesellschaft oder eine qualifizierte
+
+Aktionärin oder ein qualifizierter Aktionär der Übernahmekommission besondere
+Arbeit verursacht, kann die Übernahmekommission auch die Zielgesellschaft oder
 die qualifizierte Aktionärin oder den qualifizierten Aktionär zur Entrichtung einer
 Gebühr verpflichten. Diese beträgt mindestens 20 000 Franken, höchstens aber die
 Gebühr, die der Anbieter zu bezahlen hat.
-6 Eine Gebühr wird auch erhoben für die Prüfung von Auskunftsersuchen und für
+6 Die Übernahmekommission erhebt auch eine Gebühr, wenn sie in anderen Fällen
 
-die Prüfung von Gesuchen betreffend Angebotspflicht (Art. 32 Abs. 2 BEHG;
-Art. 39 BEHV-FINMA15). Diese Gebühr beträgt, je nach Komplexität des Falles
-und Arbeitsaufwand, bis zu 50 000 Franken. Falls die Gesuchstellerin oder der
-Gesuchsteller ein Angebot unterbreitet, nachdem ein Ausschuss entschieden hat, so
-wird diese Gebühr von der in den Absätzen 1–4 vorgesehenen Gebühr abgezogen.
+entscheidet, insbesondere über das Bestehen einer Angebotspflicht. Für die Prüfung
+von Auskunftsersuchen kann ebenfalls eine Gebühr erhoben werden. Die Gebühr
+beträgt je nach Umfang und Schwierigkeit des Falles bis zu 50 000 Franken. Falls
+die Gesuchstellerin oder der Gesuchsteller ein Angebot unterbreitet, nachdem ein
+Ausschuss entschieden hat, so kann die Übernahmekommission diese Gebühr von
+der in den Absätzen 1–4 vorgesehenen Gebühr in Abzug bringen.18
 7 Die Übernahmekommission kann von jeder Partei einen Vorschuss in der Höhe der
 
 voraussichtlichen Gebühr verlangen.
@@ -1821,7 +1815,7 @@ Art. 71
 Aufhebung bisherigen Rechts
 (Art. 23 Abs. 1 und 28 Bst. g BEHG)
 
-Die Verordnung der Übernahmekommission vom 21. Juli 199716 über öffentliche
+Die Verordnung der Übernahmekommission vom 21. Juli 199719 über öffentliche
 Kaufangebote wird aufgehoben.
 Art. 72
 
@@ -1830,10 +1824,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-15
-16
+18
+19
 
-SR 954.193
+Fassung gemäss Ziff. I der V der Übernahmekommission vom 26. Febr. 2010, von der
+FINMA genehmigt am 22. April 2010 und in Kraft seit 1. Juni 2010 (AS 2010 2105).
 [AS 1997 2061, 1998 1541]
 
 27
