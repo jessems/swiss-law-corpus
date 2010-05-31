@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171572/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/171573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -696,8 +696,13 @@ de la sécurité, de la police et de l’environnement (150). Si le Conseil d'Et
 budget.
 2 La commission de gestion coordonne de manière rationnelle et efficace l'usage des moyens administratifs et financiers accordés au pouvoir judiciaire.
 3 Elle organise le contrôle de gestion et l'audit internes.
-Art. 75C(111)
-La commission de gestion peut déléguer partie de ses tâches à un bureau de 3 membres, choisis en son sein, assistés du secrétaire général.
+Art. 75C(148)
+1 La commission de gestion détermine les qualifications du personnel du pouvoir judiciaire et le choisit dans le cadre de son budget de fonctionnement approuvé par le Grand Conseil.
+2 Le personnel du pouvoir judiciaire est rattaché hiérarchiquement à la commission de gestion.
+3 Elle peut, d’entente avec le Conseil d’Etat, déléguer tout ou partie de la gestion administrative du personnel à l’office du personnel de l’Etat.
+4 Il lui est appliqué le statut de la fonction publique selon la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics
+médicaux, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements
+hospitaliers, du 21 décembre 1973.
 Art. 75D(148)
 La commission de gestion assume en outre toutes les tâches qui lui sont dévolues par la loi ou qui ne relèvent pas de la compétence du conseil supérieur de la magistrature ou de la
 conférence des présidents de juridiction.
@@ -707,12 +712,12 @@ Art. 75E (148)
 3 Il est chargé :
 a) de diriger le personnel du pouvoir judiciaire;
 b) de la préparation des projets de budget de fonctionnement, de comptes et de rapport de gestion du pouvoir judicaire;
+
 c) d'assurer l'exécution des décisions de la commission de gestion;
 d) d'assurer le secrétariat et l'exécution des décisions de la conférence des présidents de juridiction;
 e) de toute autre tâche déléguée par la commission de gestion et la conférence des présidents de juridiction.
 4 Il assiste, avec voix consultative, aux séances de la commission de gestion et de la conférence des présidents de juridiction.
 Art. 75F(148)
-
 1 La conférence des présidents de juridiction est composée du procureur général, et des présidents de la Cour de cassation, de la Cour de justice, du Tribunal administratif, du Tribunal
 cantonal des assurances sociales, du Tribunal de première instance, du collège des juges d'instruction, du Tribunal tutélaire et de la Justice de paix, du Tribunal de la jeunesse et de la
 commission de surveillance des offices des poursuites et des faillites.
@@ -787,13 +792,13 @@ d) s’il est tuteur, subrogé-tuteur, curateur, conseiller judiciaire, conseill
 e) s’il est administrateur de quelque établissement, société ou direction partie dans la cause.
 Art. 91
 Tout juge est récusable :
+
 a) s’il a donné conseil, plaidé ou écrit sur le différend;
 b) s’il a sollicité, recommandé ou fourni aux frais du procès;
 c) s’il en a précédemment connu comme juge dans une autre juridiction, comme arbitre ou comme expert; (52)
 d) s’il a déposé comme témoin;
 e) s’il a manifesté son avis avant le temps d’émettre son opinion pour le jugement;
 f) si, depuis l’instance, il a accepté un repas chez l’une des parties ou à leurs frais;
-
 g) s’il a reçu de l’une des parties des présents ou des promesses de présents ou de services;
 h) s’il a fait relativement à la cause quelque promesse ou quelque menace à l’une des parties;
 i) s’il a, de toute autre manière, témoigné haine ou faveur pour l’une des parties.
@@ -868,12 +873,12 @@ c) le nombre de celles qui ont été jugées par défaut, contradictoirement en 
 d) le nombre des affaires restant à juger.
 2 Ce rapport indique de plus, séparément, selon les attributions de chaque tribunal, le nombre des divorces, des séparations de corps, des séparations de biens, des dissolutions
 judiciaires de partenariats enregistrés, des faillites et des réhabilitations qui ont eu lieu dans l’année.(141)
+
 3 Le tableau des opérations de chaque tribunal est rendu public par la voie de l’impression.
 Art. 110 (97)
 Le rapport des juges de paix contient notamment l’indication :
 a) du nombre et de la nature des actes de juridiction volontaire;
 b) du nombre des conciliations opérées par eux.
-
 Art. 111 (148)
 
 Titre IV Greffiers
@@ -945,11 +950,11 @@ d) avoir subi avec succès un examen portant sur les connaissances théoriques e
 e) n’être l’objet d’aucun acte de défaut de biens ni être en état de faillite;
 f) n’avoir fait l’objet d’aucune condamnation pour une infraction intentionnelle portant atteinte à la probité et à l’honneur.
 Art. 145A(25) Incompatibilités
+
 1 Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
 2 Les huissiers ne peuvent exercer une autre profession inconciliable avec les devoirs ou la dignité de leur charge.
 Art. 146 (25) Serment
 Avant d’entrer en fonction, les huissiers prêtent devant le Conseil d’Etat le serment suivant :
-
 « Je jure ou je promets solennellement :
 d’être fidèle à la République et canton de Genève;
 d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés;
@@ -1024,12 +1029,12 @@ du 16 mars 1912.
 
 Titre IX(128) Médiateurs
 Chapitre I(128) Médiateurs pénaux
+
 Art. 156 (113) Médiateur pénal
 1 Dans les cas prévus par la loi, un médiateur pénal (ci-après : médiateur) peut être chargé de rechercher une solution librement négociée entre des personnes en litige pour des faits
 susceptibles de constituer une infraction pénale.(134)
 2 Les médiateurs sont agréés par le Conseil d’Etat.
 3 Pour être médiateur il faut :
-
 a) être âgé de trente ans au moins;
 b) être au bénéfice d’un diplôme universitaire ou d’une formation jugée adéquate;
 c) disposer d’une bonne expérience professionnelle;
@@ -1109,12 +1114,12 @@ Art. 161G(128) Commission de préavis
 1 Le Conseil d'Etat instaure une commission composée de sept membres : un représentant du département chargé de la justice, deux magistrats ou anciens magistrats du pouvoir
 judiciaire désignés par la commission de gestion du pouvoir judiciaire et quatre autres membres médiateurs désignés par le Conseil d'Etat.
 2 La commission est nommée pour une période de quatre ans.
+
 3 La commission est compétente pour donner un préavis au Conseil d'Etat sur :
 a) l'inscription, la mise à jour et la radiation des médiateurs et des institutions de médiation aux tableaux des médiateurs;
 b) la conformité des règles de déontologie des institutions à celles énoncées aux articles 158 à 160 et 161C à 161E;
 c) une éventuelle sanction disciplinaire.
 4 Lors d'une demande d'inscription, la commission examine si le médiateur ou l'institution remplit les conditions énumérées aux articles 156 et 161A.
-
 5 Si nécessaire, elle entend le médiateur ou un membre du comité de l'institution de médiation.
 6 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres
 des autorités administratives.
@@ -1132,7 +1137,7 @@ Art. 161I(128) Radiation
 Outre les radiations disciplinaires prévues par l'article 161H, alinéa 2, lettres d ou e, sont également radiés du tableau les médiateurs et les institutions de médiation qui ne remplissent
 plus les condition requises par les articles 156, 158 à 160, 161A et 161C à 161E.
 Art. 161J(128) Prescription
-La prescription de la poursuite disciplinaire et celle de la sanction est de cinq ans.
+La prescription de la poursuite disciplinaire et celle de la sanction est de 5 ans.
 Art. 161K(128) Règlement d'exécution
 Le Conseil d'Etat édicte les dispositions réglementaires nécessaires à l'exécution du présent titre.
 
@@ -1793,6 +1798,7 @@ a. : 2/1, 2/2, 2/3
 11.02.2010
 18.05.2010
 
+01.06.2010
 17.04.2010
 18.05.2010
 
@@ -1802,6 +1808,7 @@ a. : 56B/4, 149D/4
 147. n. : 65A
 148. n. : 75E, 75F, 75G;
 n.t. : 56B/3, titre III de la 2 e partie, 75A, 75B, 75D, 99/4, 108/2;
-a. : 111
+a. : 111;
+n.t. : 75C
 149. n. :162/8, 162/9, 162/10, 162/11, 162/12, 162/13, 162/14, 162/15, 162/16, 162/17, 162/18
 150. n.t. : rectification selon 7C/1, B 2 05 (35A/1d, 37G/6, 75B/1, 148/3)
