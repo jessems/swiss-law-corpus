@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177263/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/177264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -1086,8 +1086,8 @@ c) l’adjoint à la direction du service de la taxe professionnelle communale d
 d) un membre représentant le département des finances (166);
 e) un membre délégué par l’Association des communes genevoises;
 f) 3 représentants des milieux économiques.
-Art. 13A(119)
-Les membres de la commission reçoivent pour les séances auxquelles ils ont assisté une indemnité dont le montant est fixé par le Conseil d’Etat.
+Art. 13A(222)
+Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 
 3e partie(220)
 Chapitre I(217)
@@ -1139,7 +1139,7 @@ la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département de la sécurité, de la police et de l’environnement (222), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et
+Le département de la sécurité, de la police et de l’environnement (223), soit pour lui l’office cantonal des automobiles et de la navigation (214), est compétent pour calculer, notifier et
 percevoir l’impôt sur les véhicules à moteur et sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n’est pas connue, le coefficient de conversion suivant est applicable :
@@ -1149,16 +1149,16 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 de la loi) : 0,055 k
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d’une personne gravement infirme sont exonérés de l’impôt sur les véhicules à moteur lorsque leur
 détenteur est régulièrement assisté par une institution d’aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département de la sécurité, de la police et de
-l’environnement(222).
+l’environnement(223).
 2 Le détenteur, titulaire d’une carte de forain délivrée dans le canton, bénéficie de 50% d’exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422,
 al. 1, de la loi), s’ils sont utilisés exclusivement pour l’activité foraine.
 3 Dans le but d’inciter à l’acquisition de véhicules de faible consommation ou peu polluants, le Conseil d’Etat détermine chaque année, par voie d’arrêté, les modèles mis au bénéfice
 d’une exonération s’appliquant depuis la date de première mise en circulation du véhicule jusqu’à la fin de l’année en cours ainsi que les deux années suivantes. Le département de la
-sécurité, de la police et de l’environnement(222) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
+sécurité, de la police et de l’environnement(223) est chargé d’établir un récapitulatif annuel des actions engagées et de l’intégrer au rapport annuel de gestion de l’Etat de Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d’Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d’Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d’Etat, la demande d’exonération doit être formulée par l’importateur, en fournissant les données nécessaires.
-7 Sous l’égide du département de la sécurité, de la police et de l’environnement (222), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
+7 Sous l’égide du département de la sécurité, de la police et de l’environnement (223), il est institué un groupe de travail chargé d’étudier la préparation de l’arrêté annuel du Conseil
 d’Etat. Il est composé comme suit :
 a) 1 représentant de l’office cantonal des automobiles et de la navigation (214);
 b) 1 représentant du service de l’énergie (214);
@@ -1185,7 +1185,7 @@ Lorsqu’un véhicule peut être taxé selon plusieurs barèmes différents, le 
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(218) Délégation de compétence
-Le département de la sécurité, de la police et de l’environnement (222), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et
+Le département de la sécurité, de la police et de l’environnement (223), soit pour lui l'office cantonal des automobiles et de la navigation, est compétent pour calculer, notifier et
 percevoir l’impôt sur les bateaux.
 Art. 41(218)
 Art. 42(90) Calcul de l’impôt
@@ -2080,12 +2080,15 @@ a. : 37/2 (d. : 37/3 >> 37/2), 41, 44, 45A
 221. n.t. : 12A/1 (n° : 1a, 1c, 3, 5, 8, 9, 10, 11a, 11b, 12a, 15a, 16, 20, 22, 29, 31, 32, 34, 37, 38, 39, 40, 42, 43, 44, 47, 50, 51, 52, 53, 59, 61, 62, 63a, 64, 65, 66,
 68a, 69, 70, 71, 76, 78, 79, 80, 81, 85, 110);
 a. : 12A/1 (n° : 11c, 13, 18, 58, 67, 73, 77)
-222. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
+222. n.t. : 13A
+223. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7, 40)
 
 13.01.2010
 
 01.01.2010
 
+10.03.2010
 18.05.2010
 
+01.06.2010
 18.05.2010
