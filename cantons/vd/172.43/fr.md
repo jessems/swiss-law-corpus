@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.43"
 title: "LOI sur la Caisse de pensions de l'Etat de Vaud"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/95006/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/95011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18805"
 format: "pdf"
 ---
 
-Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.01.2009 (en vigueur)
+Adopté le 18.06.1984, entrée en vigueur le 01.01.1985 - Etat au 01.06.2010 (en vigueur)
 
 LOI
 sur la Caisse de pensions de l'Etat de Vaud
@@ -625,6 +625,12 @@ considération lors de la dernière, le cas échéant l'avant-dernière, indexat
 
 Ces allocations sont versées en même temps que la pension de base.
 
+Art. 34a 10
+1
+
+Lorsque le Conseil d'administration de la Caisse décide de ne pas indexer les rentes (art. 34 LCP), il peut décider de verser
+une allocation unique. Il en fixe la clé de répartition. Il prend sa décision sur la base du montant disponible dans la
+provision pour indexation et en tenant compte du degré de couverture de la Caisse.
 Art. 35
 Versement des prestations périodiques 4, 6
 1
@@ -651,25 +657,25 @@ cumulés avec des prestations de même nature provenant
 Art. 36
 
 –
+–
 
 de l'Etat (ou d'un autre employeur, art. 6 et 9) ou d'une assurance-maladie ou accidents au paiement des
 primes de laquelle l'Etat (ou un autre employeur, art. 6 et 9) participe,
-– de l'assurance-accidents fédérale A, de l'assurance militaire Bou d'une autre assurance-maladie ou accidents
+de l'assurance-accidents fédérale A, de l'assurance militaire Bou d'une autre assurance-maladie ou accidents
 obligatoire en vertu de la législation fédérale C,
+
+172.43
+
+L. Caisse de pensions
+
 – de l'assurance-invalidité Det de l'assurance-vieillesse et survivants Efédérales,
 ils excèdent,
 a. en cas de décès ou d'invalidité définitive de l'assuré, le salaire maximum actuel de la classe finale de la fonction
 dans laquelle il était colloqué lors de la cessation de ses fonctions, y compris les allocations familiales ;
 b. en cas d'invalidité temporaire de l'assuré, le salaire brut dont il est privé, y compris les allocations familiales,
 mais diminué des cotisations aux assurances sociales fédérales et à la Caisse de pensions.
-
-172.43
 2
-
-L. Caisse de pensions
-
 En cas d'invalidité partielle, les maxima indiqués à l'alinéa 1, lettres a et b, sont réduits proportionnellement.
-
 3
 
 Si le nombre d'années d'assurance a été réduit en application de l'article 82h, les prestations de la Caisse prises en compte
@@ -750,6 +756,11 @@ Art. 43
 Age minimum 3, 4, 7
 1
 Sous réserve de l'article 43a, les assurés peuvent prendre leur retraite à l'âge de 60 ans révolus au plus tôt.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 2
 
 Cette limite est fixée à 58 ans révolus au plus tôt pour les instituteurs et institutrices, ainsi que pour les fonctionnaires de
@@ -760,11 +771,6 @@ Sur préavis du Conseil d'administration, le Conseil d'Etat peut déclarer la r�
 catégories d'assurés, notamment au personnel soignant des établissements hospitaliers et au personnel gardien des
 établissements de détention et d'internement. Le Conseil d'administration applique à chaque assuré l'âge de retraite lié à sa
 fonction.
-
-Salaires, retraites, assurances du personnel de l'État
-
-172.43
-
 4
 
 Le Conseil d'Etat peut fixer l'âge minimum de retraite à 57 ans pour les fonctionnaires de police dont l'activité ne permet
@@ -850,6 +856,10 @@ Toutefois, lorsqu'il n'a droit qu'à une pension anticipée (art. 45), il peut d
 de sortie selon l'article 70, à la condition que celle-ci soit transférée à l'institution de prévoyance d'un nouvel employeur
 (art. 71, al. 2, lettre a).
 
+172.43
+
+L. Caisse de pensions
+
 SECTION III
 
 LE CAPITAL DE VIEILLESSE
@@ -860,10 +870,6 @@ a) Principe et calcul
 L'assuré peut demander que le quart de son avoir vieillesse correspondant au minimum LPP Alui soit versé sous la forme
 d'une prestation en capital.
 Art. 48
-
-172.43
-
-L. Caisse de pensions
 
 b) Demande 3, 6
 Art. 49
@@ -957,6 +963,11 @@ b) Montant de la prestation dans les deux plans 3, 4, 7
 Art. 55
 1
 La pension court dès la cessation définitive des fonctions. Sous réserve de l'article 59, elle est viagère.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 2
 
 Dans le plan de base, elle est fixée sur la base du salaire assuré, au taux déterminé selon l'article 31a correspondant au
@@ -966,10 +977,7 @@ années potentielles sont comptées au degré moyen d'assurance au moment de la 
 
 Dans le plan complémentaire, la pension est fixée conformément aux principes de l'article 53a.
 
-Salaires, retraites, assurances du personnel de l'État
 4
-
-172.43
 
 En cas d'invalidité partielle, la pension est calculée,
 – proportionnellement au taux d'invalidité par rapport à une activité à temps complet, lorsque l'assuré ne pourrait
@@ -1064,6 +1072,11 @@ Art. 61
 Dans le plan de base, la prestation du conjoint d'un assuré est calculée sur la base du salaire assuré au moment du décès, à
 60% du taux de la prestation de retraite qu'aurait eue cet assuré à l'âge terme (art. 44); les années potentielles sont comptées
 au degré moyen d'assurance de l'assuré au moment du décès (art. 33, al. 3 et 4).
+
+172.43
+
+L. Caisse de pensions
+
 2
 
 Dans le plan complémentaire, la pension du conjoint d'un assuré s'élève à 60% de la rente d'invalidité qu'aurait pu toucher
@@ -1071,10 +1084,6 @@ cet assuré conformément à l'article 55, alinéa 3.
 3
 
 La pension du conjoint d'un pensionné est égale à 60 % de la pension qu'avait ce pensionné à son décès.
-
-172.43
-
-L. Caisse de pensions
 
 c) Réduction de la pension
 Art. 62
@@ -1163,18 +1172,17 @@ toucher cet assuré conformément à l'article 55, alinéa 3.
 
 La pension de l'enfant d'un pensionné est égale à 20 % de la pension de ce pensionné.
 
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 69
 Définition de l'enfant
 1
 Donne droit à une pension au sens de l'article 66,
-
-Salaires, retraites, assurances du personnel de l'État
-
 a.
 b.
 c.
-
-172.43
 
 l'enfant uni par un lien de filiation à l'assuré ou au pensionné (art. 252 CCS) A;
 l'enfant auquel l'assuré ou le pensionné a fourni des soins et pourvu à son éducation en vue de l'adoption
@@ -1259,13 +1267,13 @@ Divorce 3
 1
 En cas de divorce, le juge peut décider qu'une partie de la prestation de sortie acquise par un conjoint pendant la durée du
 mariage sera transférée à l'institution de prévoyance de l'autre conjoint.
-2
-
-L'article 82h est applicable par analogie.
 
 172.43
+2
 
 L. Caisse de pensions
+
+L'article 82h est applicable par analogie.
 
 3
 
@@ -1360,12 +1368,15 @@ décision.
 
 S'il est probable que les retenues prévues à l'article 81 excéderont 50 % de la pension de retraite, le Conseil
 d'administration refuse, en principe, la demande.
+
+Salaires, retraites, assurances du personnel de l'État
+
+172.43
+
 Art. 79a
 Durée de l'avance 7
 1
 L'avance AVS est servie mensuellement dès la retraite effective.
-
-Salaires, retraites, assurances du personnel de l'État
 2
 
 Sous réserve des alinéas 3 et 4, l'assuré fixe librement la date de fin de versement de l'avance.
@@ -1381,8 +1392,6 @@ La durée du droit à l'avance AVS ne peut être inférieure à six mois.
 5
 
 Dans tous les cas, l'avance est supprimée dès le décès du retraité.
-
-172.43
 
 Art. 80
 Montant de l'avance 3, 4, 7
@@ -1465,16 +1474,17 @@ ans;
 ou, si le montant est plus élevé
 b. à la moitié de la prestation de sortie acquise au moment du versement
 anticipé.
+
+172.43
+
+L. Caisse de pensions
+
 Art. 82g
 Frais administratifs 3
 1
 Les demandes fermes de versement anticipé ou de mise en gage ne sont exécutées que si l'assuré s'est acquitté des frais
 administratifs.
-
-172.43
 2
-
-L. Caisse de pensions
 
 Le Conseil d'administration fixe le montant forfaitaire de ces frais.
 
@@ -2534,7 +2544,7 @@ Tableau des modifications ( LCP )
 172.43
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.06.2010
 
 Loi sur la Caisse de pensions de l'Etat de Vaud (LCP)
 du 18.06.1984
@@ -3852,7 +3862,7 @@ Art. 1
 
 lien vers article
 
-Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud (Recueil annuel 1951, p. 260).
 
 Art. 2
 
@@ -4098,19 +4108,19 @@ Art. 137
 
 lien vers article
 
-Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud (Recueil annuel 1951, p. 260).
 
 Art. 138
 
 lien vers article
 
-Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud (Recueil annuel 1951, p. 260).
 
 Art. 142
 
 lien vers article
 
-Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A : Loi du 12.12.1951 sur la Caisse de pensions de l'Etat de Vaud (Recueil annuel 1951, p. 260).
 
 Art. 145
 
