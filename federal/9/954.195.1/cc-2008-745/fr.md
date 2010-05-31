@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/745"
 title: "Ordonnance de la Commission des OPA du 21 août 2008 sur les offres publiques d'acquisition (Ordonnance sur les OPA, OOPA)"
 short: "OOPA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20090101-fr-pdf-a.pdf"
+version: "2010-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/745/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-745-20100601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ sur les offres publiques d’acquisition
 954.195.1
 
 (Ordonnance sur les OPA, OOPA)
-du 21 août 2008 (Etat le 1er janvier 2009)
-Approuvée par la Commission fédérale des banques le 24 septembre 2008
+du 21 août 2008 (Etat le 1er juin 2010)
+Approuvée par la Commission fédérale des banques1 le 24 septembre 2008
 
 La Commission des offres publiques d’acquisition (Commission),
 vu les art. 23, 28, 29, al. 3, 30, al. 2, 31, al. 3 et 5, 32, al. 2, et 33a de la loi
-du 24 mars 1995 sur les bourses (LBVM)1,
+du 24 mars 1995 sur les bourses (LBVM)2,
 arrête:
 
 Chapitre 1
@@ -48,7 +48,7 @@ b.
 
 instruments financiers: les instruments financiers au sens de l’art. 15 de
 l’ordonnance de l’Autorité fédérale de surveillance des marchés financiers
-du 25 octobre 2008 (OBVM-FINMA)2.
+du 25 octobre 2008 (OBVM-FINMA)3.
 
 Art. 3
 
@@ -62,8 +62,10 @@ d’acquisition (OPA).
 
 RO 2008 5277
 1
-RS 954.1
+Actuellement: l’Autorité fédérale de surveillance des marchés financiers.
 2
+RS 954.1
+3
 RS 954.193
 
 1
@@ -260,7 +262,7 @@ Art. 11
 Action de concert et groupes organisés
 (art. 24, al. 3, et 28, let. f, LBVM)
 
-1 L’art. 10, al. 1 et 2, de l’OBVM-FINMA3 s’applique par analogie à quiconque,
+1 L’art. 10, al. 1 et 2, de l’OBVM-FINMA4 s’applique par analogie à quiconque,
 
 dans le cadre d’une offre, agit de concert ou forme un groupe organisé avec
 l’offrant.
@@ -276,7 +278,7 @@ Obligations des personnes qui coopèrent avec l’offrant
 
 règles suivantes:
 
-3
+4
 
 4
 
@@ -316,7 +318,7 @@ Conditions de l’offre
 
 1 L’offre peut être soumise à des conditions en présence d’un intérêt justifié de
 
-l’offrant. Les offres obligatoires sont régies par l’art. 36 OBVM-FINMA4.
+l’offrant. Les offres obligatoires sont régies par l’art. 36 OBVM-FINMA5.
 2 En principe, l’offre ne peut être soumise qu’à des conditions sur l’accomplissement
 
 desquelles l’offrant ne peut pas exercer d’influence déterminante.
@@ -361,7 +363,7 @@ prospectus. Il peut être prolongé ou réduit par la commission.
 
 ce délai peut être réduit à 10 jours de bourse si:
 
-4
+5
 
 a.
 
@@ -538,19 +540,16 @@ rapidement et sans frais;
 
 f.
 
-la participation de l’offrant en droits de vote et en capital dans la société
-visée, que les droits de vote soient ou non exerçables;
+la participation de l’offrant en droits de vote et en capital dans la société visée, que les droits de vote soient ou non exerçables;
 
 g.
 
-le nombre de titres de participation de la société visée et d’instruments
-financiers s’y rapportant achetés et vendus par l’offrant durant les douze
-mois précédant l’offre, en précisant le prix le plus élevé des achats.
+le nombre de titres de participation de la société visée et d’instruments financiers s’y rapportant achetés et vendus par l’offrant durant les douze mois
+précédant l’offre, en précisant le prix le plus élevé des achats.
 
 2 Pour les indications prévues à l’al. 1, let. f et g, les instruments financiers ainsi que
 
-les indications selon l’art. 21, al. 2 et 3, OBVM-FINMA5 sont mentionnés de
-manière séparée.
+les indications selon l’art. 21, al. 2 et 3, OBVM-FINMA6 sont mentionnés de manière séparée.
 Art. 20
 
 Informations sur le financement de l’offre
@@ -589,7 +588,7 @@ prix des différentes catégories de titres de participation et d’instruments 
 ou le rapport d’échange entre celles-ci.
 2 L’organe de contrôle atteste le caractère raisonnable de ces rapports.
 
-5
+6
 
 8
 
@@ -669,8 +668,8 @@ l’offre sur la situation financière, les résultats et les perspectives de la
 les valeurs mobilières sont offertes en échange.
 6 Si les valeurs mobilières offertes en échange ne sont pas cotées à une bourse ou si
 
-elles ne sont pas liquides, le prospectus contient une évaluation des valeurs mobilières offertes en échange (art. 44 OBVM-FINMA6).
-6
+elles ne sont pas liquides, le prospectus contient une évaluation des valeurs mobilières offertes en échange (art. 44 OBVM-FINMA7).
+7
 
 RS 954.193
 
@@ -720,7 +719,7 @@ Organe de contrôle
 
 1 Les négociants et les sociétés d’audit autorisés à contrôler les négociants (art. 26 de
 
-la loi du 22 juin 2007 sur la surveillance des marchés financiers7) peuvent contrôler
+la loi du 22 juin 2007 sur la surveillance des marchés financiers8) peuvent contrôler
 les offres.
 2 L’organe de contrôle doit être indépendant de l’offrant, de la société visée et des
 
@@ -753,7 +752,7 @@ le cas échéant, la disponibilité des valeurs mobilières offertes en échange
 2 L’organe de contrôle établit un bref rapport. L’offrant doit publier ce rapport dans
 
 le prospectus.
-7
+8
 
 10
 
@@ -807,8 +806,7 @@ demande pour accomplir ses tâches.
 2 Si l’organe de contrôle a des raisons de penser que des violations de la LBVM, des
 
 ordonnances ou des décisions de la commission relatives à l’offre sont intervenues
-après la publication d’une offre, il le signale sans délai à la commission et lui
-adresse un rapport spécial.
+après la publication d’une offre, il le signale sans délai à la commission et lui adresse un rapport spécial.
 3 La commission peut charger l’organe de contrôle de procéder à des vérifications
 
 spéciales et de lui adresser un rapport.
@@ -864,7 +862,8 @@ Informations particulières
 droits de vote, si ces intentions sont connues du conseil d’administration.
 2 Le rapport indique, le cas échéant, quelles mesures de défense la société visée
 
-envisage de prendre ou a déjà prises et quelles décisions ont été prises par l’assemblée générale en application de l’art. 29, al. 2, LBVM.
+envisage de prendre ou a déjà prises et quelles décisions ont été prises par
+l’assemblée générale en application de l’art. 29, al. 2, LBVM.
 3 Avec l’accord de la commission, certaines informations peuvent être omises si
 
 l’organe de révision légal de la société visée atteste que des intérêts sociaux manifestement prépondérants justifient cette omission et qu’il décrit ces intérêts.
@@ -1065,8 +1064,7 @@ Obligation de déclarer des parties
 parties à la procédure déclare à la commission et à l’instance de publicité des participations compétente:
 a.
 
-toutes les transactions qu’elle effectue sur les titres de participation de la
-société visée et sur les instruments financiers qui s’y rapportent;
+toutes les transactions qu’elle effectue sur les titres de participation de la société visée et sur les instruments financiers qui s’y rapportent;
 
 b.
 
@@ -1092,18 +1090,18 @@ b.
 
 toute personne qui atteint ou dépasse le pourcentage de 3 % mentionné à la
 let. a en conséquence du fait qu’elle agit de concert avec des tiers au sens de
-l’art. 10 de l’OBVM-FINMA8.
+l’art. 10 de l’OBVM-FINMA9.
 
 Art. 40
 
 Application de l’OBVM-FINMA
 (art. 31 LBVM)
 
-Les art. 9 à 18 de l’OBVM-FINMA9 s’appliquent par analogie à l’obligation de
+Les art. 9 à 18 de l’OBVM-FINMA10 s’appliquent par analogie à l’obligation de
 déclarer prévue par le présent chapitre.
 
-8
 9
+10
 
 RS 954.193
 RS 954.193
@@ -1123,7 +1121,7 @@ indications suivantes:
 a.
 
 son objet (titre de participation ou instrument financier, décrit conformément
-à l’art. 21, al. 2 et 3, OBVM-FINMA10);
+à l’art. 21, al. 2 et 3, OBVM-FINMA11);
 
 b.
 
@@ -1179,7 +1177,7 @@ publicité des participations de la bourse, à la commission et à au moins deux
 définitive du résultat intermédiaire est publiée dans les mêmes journaux que ceux où
 l’offre a été publiée. La commission reproduit cette annonce sur son site internet.
 
-10
+11
 
 16
 
@@ -1457,8 +1455,7 @@ forme une opposition conformément à l’art. 58.
 
 a.
 
-dans les procédures relatives à l’examen de l’offre (art. 59 et 60), dès la
-publication de l’annonce préalable ou, à défaut, du prospectus;
+dans les procédures relatives à l’examen de l’offre (art. 59 et 60), dès la publication de l’annonce préalable ou, à défaut, du prospectus;
 
 b.
 
@@ -1480,14 +1477,12 @@ par la commission pendant le délai de cinq jours de bourse:
 a.
 
 après la publication du prospectus de l’offre ou, si l’offre fait l’objet d’une
-première décision de la commission publiée avant le prospectus, après la
-publication de cette décision; ou
+première décision de la commission publiée avant le prospectus, après la publication de cette décision; ou
 
 b.
 
 après la publication de la prise de position du conseil d’administration de la
-société visée dans une procédure relative à l’obligation de présenter une
-offre (art. 61).
+société visée dans une procédure relative à l’obligation de présenter une offre (art. 61).
 
 2 La preuve de la participation détenue par le requérant doit être jointe à la requête.
 3 La commission peut en tout temps exiger le renouvellement de la preuve que
@@ -1507,8 +1502,7 @@ Opposition d’un actionnaire qualifié
 
 a.
 
-contre la première décision relative à une offre pour autant qu’elle soit
-publiée avant ou simultanément avec le prospectus: dans les cinq jours de
+contre la première décision relative à une offre pour autant qu’elle soit publiée avant ou simultanément avec le prospectus: dans les cinq jours de
 bourse suivant cette publication;
 
 b.
@@ -1563,7 +1557,7 @@ Art. 61
 
 Procédure relative à l’obligation de présenter une offre
 
-(art. 28 let. g, et 32, al. 2, LBVM; art. 39 OBVM-FINMA11)
+(art. 28 let. g, et 32, al. 2, LBVM; art. 39 OBVM-FINMA12)
 
 1 Lorsqu’une requête relative à l’obligation de présenter une offre ou à l’octroi de
 
@@ -1594,7 +1588,7 @@ moins un journal de chaque langue de manière à atteindre une diffusion nationa
 publiée dans au moins un journal en allemand et un journal en français pour autant
 qu’elle contienne les indications suivantes:
 
-11
+12
 
 22
 
@@ -1659,7 +1653,7 @@ de la procédure.
 
 parties et l’organe de contrôle de l’offre à une séance. Un procès-verbal de la séance
 est établi. Il est envoyé aux participants.
-5 L’art. 33b, al. 5, LBVM et l’art. 7 OBVM-FINMA12 sont applicables aux échanges
+5 L’art. 33b, al. 5, LBVM et l’art. 7 OBVM-FINMA13 sont applicables aux échanges
 d’écritures.
 6 Les dispositions légales concernant les féries ne s’appliquent pas.
 7 Les délibérations de la commission et de ses délégations ne sont ouvertes ni au
@@ -1680,7 +1674,7 @@ Publications
 2 Au besoin, elle peut publier des circulaires, des communications et des prises de
 
 position.
-12
+13
 
 RS 954.193
 
@@ -1705,7 +1699,7 @@ Art. 67
 Délais
 (art. 23, al. 1, et 28, let. g, LBVM)
 
-1 L’art. 8 OBVM-FINMA13 s’applique à la computation des délais.
+1 L’art. 8 OBVM-FINMA14 s’applique à la computation des délais.
 2 Un délai est respecté si l’acte exigé est effectué le dernier jour du délai avant
 
 24 heures, heure suisse.
@@ -1714,8 +1708,9 @@ Art. 68
 Recours contre les décisions
 (art. 33c, LBVM)
 
-Les décisions de la commission peuvent faire d’objet d’un recours auprès de l’Autorité fédérale de surveillance des marchés financiers (FINMA) en application de
-l’art. 33c LBVM.
+Les décisions de la commission peuvent faire d’objet d’un recours auprès de
+l’Autorité fédérale de surveillance des marchés financiers (FINMA) en application
+de l’art. 33c LBVM.
 Art. 69
 
 Emoluments
@@ -1728,46 +1723,50 @@ lors de la soumission de l’offre à la commission.
 
 a.
 
-0,50 ‰ jusqu’à 200 millions de francs;
+0,5 ‰ jusqu’à 250 millions de francs;
 
 b.
 
-0,20 ‰ pour la tranche allant de 200 à 500 millions de francs;
+0,2 ‰ pour la tranche allant de 250 à 625 millions de francs;
 
 c.
 
-0,10 ‰ pour la tranche dépassant 500 millions de francs.
+0,1 ‰ pour la tranche dépassant 625 millions de francs.15
 
-3 L’émolument s’élève au minimum à 20 000 francs et au maximum à 200 000
+3 L’émolument s’élève au minimum à 25 000 francs et au maximum à 250 000
 
-francs. Dans les cas simples, il peut être réduit de 50 % au plus. Dans des cas exceptionnels, la délégation peut fixer un émolument inférieur à 20 000 francs.
+francs. Dans des cas particuliers, l’émolument peut être augmenté ou réduit de 50 %,
+selon l’étendue et la difficulté de la transaction. 16
 4 En cas d’offre d’échange, le calcul du montant de l’offre est basé sur le cours
 
 moyen des valeurs mobilières cotées offertes en échange, calculé en fonction de la
 pondération des volumes, des transactions en bourse des 60 jours de bourse précédant la soumission de l’offre, respectivement de l’annonce préalable à la commission. Lorsque l’échange porte sur des valeurs mobilières illiquides ou qui ne sont pas
 cotées, l’émolument est fixé sur la base de l’évaluation effectuée par l’organe de
 contrôle.
-5 Dans des cas particuliers, notamment lorsque la société visée ou un actionnaire
-
-qualifié cause un travail supplémentaire à la commission, celle-ci peut mettre un
-émolument supplémentaire à la charge de la société visée ou de l’actionnaire quali13
+14
+15
+16
 
 24
 
 RS 954.193
+Nouvelle teneur selon le ch. I de l'O de la Commission des OPA du 26 fév. 2010, approuvée par la FINMA le 22 avril 2010 et en vigueur depuis le 1er juin 2010 (RO 2010 2105).
+Nouvelle teneur selon le ch. I de l'O de la Commission des OPA du 26 fév. 2010, approuvée par la FINMA le 22 avril 2010 et en vigueur depuis le 1er juin 2010 (RO 2010 2105).
 
 Ordonnance sur les OPA
 
 954.195.1
 
-fié. Cet émolument s’élève au moins à 20 000 francs, mais ne peut dépasser le
-montant payé par l’offrant.
-6 Un émolument est prélevé aussi pour l’examen de demandes de renseignements et
+5 Dans des cas particuliers, notamment lorsque la société visée ou un actionnaire
 
-pour l’examen de requêtes relatives à l’obligation de présenter une offre (art. 32,
-al. 2, LBVM; art. 39 OBVM-FINMA14). Cet émolument peut aller jusqu’à 50 000
-francs, selon la complexité du cas et le travail nécessaire. Il est déduit de l’émolument prévu aux al. 1 à 4 si le requérant présente une offre après qu’une délégation
-a statué.
+qualifié cause un travail supplémentaire à la commission, celle-ci peut mettre un
+émolument supplémentaire à la charge de la société visée ou de l’actionnaire qualifié. Cet émolument s’élève au moins à 20 000 francs, mais ne peut dépasser le
+montant payé par l’offrant.
+6 La commission prélève également un émolument lorsqu’elle décide dans d’autres
+
+cas, notamment sur l’existence de l’obligation de présenter une offre. Elle peut aussi
+prélever un émolument pour l’examen de demandes de renseignements. L’émolument peut aller jusqu’à 50 000 francs, selon l’étendue et la difficulté du cas. La
+commission peut le déduire de l’émolument prévu aux al. 1 à 4 si le requérant présente une offre après qu’une délégation a statué. 17
 7 La commission peut exiger de toute partie une avance de l’émolument qui pourrait
 
 être mis à sa charge au terme de la procédure.
@@ -1785,7 +1784,7 @@ Abrogation du droit en vigueur
 (art. 23, al. 1, et 28, let. g, LBVM)
 
 L’ordonnance de la Commission des OPA du 21 juillet 1997 sur les offres publiques
-d’acquisition15 est abrogée.
+d’acquisition18 est abrogée.
 Art. 72
 
 Entrée en vigueur
@@ -1793,10 +1792,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-14
-15
+17
+18
 
-RS 954.193
+Nouvelle teneur selon le ch. I de l'O de la Commission des OPA du 26 fév. 2010, approuvée par la FINMA le 22 avril 2010 et en vigueur depuis le 1er juin 2010 (RO 2010 2105).
 [RO 1997 2061, 1998 1541]
 
 25
