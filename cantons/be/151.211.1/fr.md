@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/128673/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/128678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -20,11 +20,11 @@ sur proposition de la Commission de la réforme parlementaire,
 édicte le règlement suivant:
 I. Dispositions générales
 1. Constitution
-Article premier
+Art. 1
 Séance constitutive
 1 Après le renouvellement général ordinaire, le Conseil-exécutif convoque le Grand Conseil à la séance
 
-constitutive. Celle-ci a lieu le premier lundi du mois de juin.
+constitutive. Celle-ci a lieu au début du mois de juin. [Teneur du 19. 1. 2009]
 2 Après le renouvellement général extraordinaire, le Conseil-exécutif convoque le Grand Conseil à la
 
 séance constitutive. Celle-ci a lieu six semaines au plus tard après l'élection.
@@ -200,17 +200,25 @@ Jetons de présence
 organes du Grand Conseil, des sections, des délégations des relations extérieures et de leur groupe. Le
 jeton de présence s’élève à 170 francs pour une séance simple, à 270 francs pour une séance double et à
 370 francs pour une séance triple. [Teneur du 13. 6. 2005]
-2 Les députés chargés par le Grand Conseil d'assister à une manifestation sont indemnisés selon les
+2 Si la durée ordinaire d’une séance est dépassée de trente minutes, les jetons de présence passent au
 
-mêmes principes.
-3 Les députés qui ne sont membres d'aucun groupe touchent un forfait annuel de 3400 francs pour les
+tarif d’une séance double, quand c’est une séance simple, ou à celui d’une séance triple, quand c’est
+d’une séance double qu’il s’agit. [Teneur du 19. 1. 2009]
+3 Les séances des organes et des groupes parlementaires durant les sessions sont indemnisées si elles
 
-travaux préparatoires qu'ils ou elles accomplissent. [Teneur du 13. 6. 2005]
+durent plus de trente minutes et qu'elles ont lieu en dehors des heures de séances du Grand Conseil.
+[Teneur du 19. 1. 2009]
+4 Les députés chargés par le Grand Conseil d'assister à une manifestation sont indemnisés selon les
+
+mêmes principes. [Anciens alinéas 2 et 3]
+5 Les députés qui ne sont membres d'aucun groupe touchent un forfait annuel de 3400 francs pour les
+
+travaux préparatoires qu'ils ou elles accomplissent. [Anciens alinéas 2 et 3]
 Art. 13
 Indemnité de déplacement et de logement
-1 L'indemnité de déplacement versée aux députés s'élève à 60 centimes par kilomètre. Ce montant
+1 L'indemnité de déplacement versée aux députés s'élève à 70 [Teneur du 19. 1. 2009] centimes par
 
-couvre les frais de déplacement et de logement.
+kilomètre. Ce montant couvre les frais de déplacement et de logement.
 2 Les membres de la présidence qui, répondant à une invitation, représentent le Grand Conseil lors d'une
 
 manifestation touchent également l'indemnité de déplacement.
@@ -240,10 +248,10 @@ aux présidents et présidentes des commissions permanentes, à raison de 5000 f
 
 e
 
-aux membres de la Commission de pilotage 5000 francs, de la Commission de haute
-surveillance 4500 francs, de la Commission de justice 3000 francs, aux présidents et présidentes
-des groupes 3000 francs ainsi qu’aux membres du Bureau 1500 francs par année; [Teneur du 13.
-6. 2005]
+aux membres de la Commission des finances [Teneur du 19. 1. 2009] à raison de 5000 francs, de
+la Commission de haute surveillance à raison de 4500 francs, de la Commission de justice à
+raison de 3000 francs, aux présidents et présidentes des groupes à raison de 3000 francs ainsi
+qu’aux membres du Bureau à raison de 1500 francs par année; [Teneur du 13. 6. 2005]
 
 f
 
@@ -266,14 +274,14 @@ indemnités particulières peuvent être fixées d'entente avec le président ou
 3 Les indemnités sont virées une fois par trimestre au minimum.
 
 6. Sessions et séances
+
 Art. 16
 Sessions
 1 ... [Abrogé le 15. 3. 1994]
 2 Après le renouvellement général, aucune session n'a lieu avant la constitution du Grand Conseil.
+3 Si une session supplémentaire ou une session extraordinaire est convoquée, la Conférence des
 
-3 Si une session extraordinaire est convoquée, la Conférence des présidents en fixe la date et la durée
-
-probable.
+présidents en fixe la date et la durée probable. [Teneur du 19. 1. 2009]
 Art. 17 [Teneur du 15. 3. 1994]
 Plan des sessions, nombre de sessions [Teneur du 31. 8. 1998]
 1 Le plan des sessions fixe la date et la durée de chaque session.
@@ -282,36 +290,41 @@ Plan des sessions, nombre de sessions [Teneur du 31. 8. 1998]
 Art. 18
 Lieu des séances, convocation
 1 Le Grand Conseil siège généralement à Berne.
-2 La convocation est envoyée aux députés 10 jours au moins avant le début de la session. Elle est
+2 La convocation est envoyée aux députés dix jours au moins avant le début de la session. Elle est
 
-accompagnée d'une liste exhaustive des affaires dont on sait, à cette date, qu'elles seront soumises au
-Grand Conseil (programme de la session) et de tous les documents faisant l'objet des délibérations.
-Art. 19
+accompagnée d’une liste exhaustive des affaires dont on sait, à cette date, qu’elles seront soumises au
+Grand Conseil (programme de la session) et de tous les documents faisant l’objet des délibérations.
+[Teneur du 19. 1. 2009]
+
+Art. 19 [Teneur du 19. 1. 2009]
 Début et durée des séances
-1 Les sessions du Grand Conseil durent généralement deux semaines, du lundi au jeudi. [Teneur du 20.
+1 Les sessions du Grand Conseil durent au plus deux semaines, du lundi au jeudi dans la première
 
-11. 2000]
-2 Les séances de groupe destinées à la préparation des affaires de la session durent en règle générale
+semaine, du lundi au mercredi dans la seconde semaine.
+2 L’horaire des séances est le suivant:
 
-trois jours. Le lundi matin des deux semaines et le mardi après-midi de la première semaine de session
-sont réservés à ces séances. [Teneur du 20. 11. 2000]
-3 L'horaire des séances est en général le suivant: [Teneur du 15. 3. 1994]
+–
 
-a
+le matin de 9 heures à 11 heures 45,
 
-le matin de 9 à 11 heures 45,
+–
 
-b
+l’après-midi de 13 heures 30 à 16 heures 30,
 
-l'après-midi de 13 heures 30 à 16 heures 30,
-
-c
+–
 
 le jeudi après-midi de 13 heures 30 à 16 heures.
 
-4 La Conférence des présidents fixe l'horaire des séances. Selon le volume des affaires à traiter, les
+3 Le mercredi soir de la première semaine et le mardi soir de la seconde semaine de session sont
 
-séances de l'après-midi peuvent être prolongées ou des séances peuvent être tenues pendant la soirée.
+réservés aux séances du soir, qui durent de 17 heures à 19 heures.
+4 Au moment de la préparation du programme de la session, la Conférence des présidents fixe l’horaire
+
+des séances et décide s’il y a lieu de tenir des séances du soir.
+5 Les séances de groupe destinées à la préparation des affaires de la session durent en règle générale
+
+trois jours. Le lundi matin des deux semaines et le mardi après-midi de la première semaine de session
+sont réservés à ces séances.
 Art. 20
 Fin des séances
 Le Grand Conseil décide quand il ajourne ou clôt les séances.
@@ -346,7 +359,6 @@ Discipline
 1 Le président ou la présidente veille au respect de la discipline et rappelle si nécessaire le public à
 
 l'ordre. Il ou elle fait expulser ceux qui s'obstinent à perturber les délibérations.
-
 2 En cas de perturbation persistante et de manifestations bruyantes, le président ou la présidente
 
 suspend la séance et fait évacuer la tribune du public.
@@ -359,10 +371,10 @@ Conseil, à la tribune et au bureau de la presse.
 
 Art. 24
 Conditions de travail des représentants des médias
-1 Les représentants accrédités des médias reçoivent les documents faisant l'objet des délibérations,
+1 Les représentants accrédités des médias reçoivent les documents faisant l’objet des délibérations,
 
-exception faite de ceux concernant les demandes de naturalisation et les recours en grâce. En cas de
-doute, le président ou la présidente tranche.
+exception faite de ceux concernant les recours en grâce. En cas de doute, le président ou la présidente
+tranche. [Teneur du 19. 1. 2009]
 2 S'il est prévu de filmer les séances ou de les retransmettre à la télévision, les représentants compétents
 
 des médias prennent préalablement contact avec la Chancellerie d'Etat et avec le président ou la
@@ -455,15 +467,18 @@ du président ou de la présidente de la Députation. [Introduite le 9. 2. 2004]
 2 Le Grand Conseil peut désigner des scrutateurs et scrutatrices suppléants ou extraordinaires.
 3 ... [Abrogé le 9. 2. 2004]
 
-Art. 28
+Art. 28 [Teneur du 19. 1. 2009]
 Durée de fonction; organisation
-1 Le Bureau est élu pour un an, lors de la séance constitutive, puis lors de la dernière séance du mois de
+1 La période de fonction du Bureau commence le 1er juin et prend fin le 31 mai de l’année suivante.
+2 La Conférence des présidents fixe la date de la désignation du Bureau. La désignation a lieu la première
 
-mai. Il entre en fonction le 1er juin.
-2 Il se réunit aussi souvent que les affaires l'exigent, sur convocation d'un des membres de la présidence.
+fois lors de la session constitutive.
+3 Le Bureau se réunit aussi souvent que les affaires l'exigent, sur convocation d'un des membres de la
 
-Les séances sont présidées par ce dernier.
-3 En cas d'égalité des suffrages, le président ou la présidente de séance a voix prépondérante.
+présidence. Les séances sont présidées par ce dernier.
+4 En cas d'égalité des suffrages, le président ou la présidente de séance a voix prépondérante. [Ancien
+
+alinéa 3]
 
 Art. 29
 Compétence
@@ -541,15 +556,13 @@ de la députation. [Teneur du 15. 3. 1994]
 d'autres députés.
 3 ... [Abrogé le 9. 2. 2004]
 
-Art. 31
+Art. 31 [Teneur du 19. 1. 2009]
 Organisation
-1 La Conférence des présidents est présidée par un des membres de la présidence. [Teneur du 15. 3.
+1 La Conférence des présidents est présidée par le président ou la présidente du Grand Conseil.
+2 En cas d’égalité des suffrages, le président ou la présidente du Grand Conseil a voix prépondérante.
+3 Le président ou la présidente informe le Grand Conseil des décisions et des propositions de la
 
-1994]
-2 En cas d'égalité des suffrages, le président ou la présidente de séance a voix prépondérante.
-3 La présidence informe le Grand Conseil des décisions et des propositions de la Conférence des
-
-présidents.
+Conférence des présidents.
 Art. 32
 Compétence
 La Conférence des présidents a la compétence
@@ -612,6 +625,7 @@ Art. 33 [Teneur du 9. 2. 2004]
 Composition
 Les députés du Jura bernois et les députés francophones du cercle électoral Bienne-Seeland forment la
 Députation.
+
 Art. 34 [Teneur du 2. 9. 1996]
 Droits de participation
 1 Pour que la députation puisse faire usage du droit de participation qui lui est conféré par l'article 16d,
@@ -629,6 +643,17 @@ députation.
 
 5. Commissions
 5.1 Dispositions générales
+Art. 34a [Introduit le 19. 1. 2009]
+Election et composition
+1 La représentation des groupes parlementaires au sein des commissions et des commissions élargies
+
+ainsi que l’attribution de la présidence des commissions sont déterminées par la force numérique des
+groupes au sein du Grand Conseil. Les règles suivies lors de l’élection du Grand Conseil s’appliquent par
+analogie à la répartition des sièges. Les groupes parlementaires trop petits pour l’attribution d’un mandat
+direct au sein de la commission sont additionnés.
+2 En vue de l’attribution des sièges de la Commission de pilotage [Maintenant Commission des finances] et
+
+de la Commission de haute surveillance, les membres des deux commissions sont additionnés.
 Art. 35
 Membres
 1 Un député ou une députée ne peut faire partie que d'une commission permanente.
@@ -661,6 +686,7 @@ commissions.
 2 En cas de litige, la commission tranche.
 
 Art. 38
+
 Votes
 1 Les dispositions sur la procédure de vote au Grand Conseil sont applicables par analogie. Le quorum
 
@@ -676,26 +702,25 @@ propositions et des propositions minoritaires. Les commissions peuvent en charge
 minorité peut désigner un ou une porte-parole qui sera chargée de présenter sa proposition quand la
 proposition a été présentée en commission et que lors du vote, elle a recueilli au moins un tiers des voix.
 Elle en informe immédiatement la commission. [Teneur du 9. 2. 2004]
-2 Les commissions peuvent compléter le rapport oral par un rapport écrit. Elles peuvent se contenter de
+2 Les rapports sont présentés dans la forme écrite quand la loi ou la commission le prévoient. [Teneur du
 
-présenter un rapport écrit sur les affaires non controversées qui ne soulèvent pas de difficultés.
+19. 1. 2009]
 3 Les commissions permanentes présentent au Grand Conseil au moins une fois par année un rapport sur
 
 leurs activités. [Teneur du 9. 2. 2004]
-4 Les rapports écrits doivent être remis aux députés 10 jours au moins avant le début de la session.
+4 Le déroulement et les conclusions des investigations spéciales de grande portée menées dans le cadre
 
-[Ancien alinéa 3]
-
+de la haute surveillance font l’objet de rapports que les commissions permanentes adressent par écrit au
+Grand Conseil. [Teneur du 19. 1. 2009]
 Art. 40
 Travaux administratifs
-1 Les commissions peuvent faire appel au personnel du Secrétariat du parlement, de la Chancellerie
+1 ... [Abrogé le 19. 1. 2009]
+2 Les secrétariats transmettent les rapports et propositions de leur commission immédiatement après leur
 
-d'Etat et des Directions pour les travaux de secrétariat, la tenue du procès-verbal, la traduction et
-l'interprétation simultanée.
-2 Après les séances, les commissions transmettent immédiatement leurs propositions à la Chancellerie
+adoption à la Chancellerie d’Etat, qui prend la suite du traitement. [Teneur du 19. 1. 2009]
+3 Les rapports et les propositions sont mis à la disposition des députés et députées dix jours au moins
 
-d'Etat pour qu'elles soient reproduites. Les propositions sont remises aux députés 10 jours au moins avant
-le début de la session.
+avant le début de la session. [Introduit le 19. 1. 2009]
 Art. 41
 Information
 1 Les présidents de commissions ou les membres de commissions mandatés par celles-ci informent le
@@ -728,6 +753,7 @@ des décisions. [Teneur du 2. 9. 1996]
 5 La commission approuve le procès-verbal tacitement ou expressément. [Ancien alinéa 4]
 
 Art. 43
+
 Utilisation des procès-verbaux et des documents
 1 Les procès-verbaux des commissions sont remis aux membres de la commission, à la Direction
 
@@ -746,15 +772,21 @@ tous les députés, à moins que le respect du secret de fonction ne s'y oppose.
 5 Les commissions de surveillance peuvent prévoir entre elles l'échange de procès-verbaux et d'autres
 
 documents. Les membres en sont tenus au secret de fonction. [Introduit le 2. 9. 1996 ]
+Art. 43a [Introduit le 19. 1. 2009]
+Extranet
+1 Les procès-verbaux des séances des commissions et d’autres documents des commissions sont mis à
+
+disposition dans un système informatique protégé, dans la mesure où c’est techniquement possible.
+2 Les droits d’accès sont régis par l’article 43.
+
 5.2 Commissions permanentes et commissions spéciales
 Art. 44 [Teneur du 2. 9. 1996]
 Commissions permanentes
-
 Après chaque renouvellement général, le Grand Conseil élit les commissions permanentes suivantes pour
 toute la durée de la législature, sous réserve de l’article 35, alinéa 2: [Teneur du 9. 2. 2004]
 a
 
-Commission de pilotage 17 membres, [Teneur du 9. 2. 2004]
+Commission des finances [Teneur du 19. 1. 2009] 17 membres, [Teneur du 9. 2. 2004]
 
 b
 
@@ -787,19 +819,16 @@ commission.
 dossier à son représentant ou sa représentante.
 3 Le représentant ou la représentante a le droit de vote au sein de la commission.
 
-Art. 47
-Cas particuliers
-1 La Conférence des présidents peut élargir des commissions permanentes pour examiner des affaires
+Art. 47 [Teneur du 19. 1. 2009]
+Cas particulier [Teneur du 19. 1. 2009]
 
-ayant une portée politique considérable.
-2 En cas d'urgence, le président ou la présidente du Grand Conseil peut confier le préavis d'une affaire au
-
+En cas d’urgence, le président ou la présidente du Grand Conseil peut confier le préavis d'une affaire au
 Bureau ou à une commission existante.
 Art. 48
 Représentation des groupes
 1 La Conférence des présidents fixe la clé de répartition des sièges de commission entre les groupes (art.
 
-20, 3e al. LGC [RSB 151.21]).
+17, al. 5 LGC [RSB 151.21]) [Teneur du 19. 1. 2009] .
 2 Si, durant la législature, un groupe disparaît ou voit le nombre de ses membres se modifier, on en tient
 
 compte lors de la répartition des sièges des nouvelles commissions spéciales et lors des élections
@@ -809,24 +838,13 @@ Groupes n’ayant pas droit à une représentation
 Les groupes qui ne sont pas représentés dans une commission spéciale peuvent participer aux débats
 d’entrée en matière, aux débats de principe et aux auditions de ladite commission. La participation du
 groupe est limitée à une personne, qui n’a pas le droit de proposition ni le droit de vote.
-5.3 Commission d'enquête parlementaire
+5.3 ... [Abrogé le 19. 1. 2009]
 Art. 49
-1 Le Grand Conseil peut instituer une commission d'enquête parlementaire (art. 25 LGC [RSB 151.21] ).
-2 Il fixe le nombre de ses membres et élit, sur proposition des groupes, les membres et la présidence.
-3 Le Grand Conseil définit le mandat de la commission et désigne le secrétariat.
-
-4 Dès l'institution de la commission d'enquête, les autres commissions parlementaires cessent de
-
-s'occuper des faits et responsabilités que la commission d'enquête est chargée d'établir.
+... [Abrogé le 19. 1. 2009]
 6. Délégations des relations extérieures [Introduit le 9. 2. 2004]
-Art. 50 [Teneur du 9. 2. 2004]
-Travaux administratifs et procès-verbaux
-1 Les délégations des relations extérieures peuvent faire appel au personnel du Secrétariat du parlement,
-
-de la Chancellerie d’Etat et des Directions pour les travaux de secrétariat, la tenue du procès-verbal, la
-traduction et l’interprétation simultanée.
-2 Les articles 42 et 43 s’appliquent par analogie à la tenue et à l’utilisation des procès-verbaux et des
-
+Art. 50 [Teneur du 19. 1. 2009]
+Tenue des procès-verbaux [Teneur du 19. 1. 2009]
+Les articles 42 et 43 s’appliquent par analogie à la tenue et à l’utilisation des procès-verbaux et des
 documents des délégations.
 Art. 51 [Teneur du 9. 2. 2004]
 Démission, délibérations, récusation, votes, représentation
@@ -851,9 +869,9 @@ chancellerie du Grand Conseil.
 Art. 56 [Teneur du 9. 2. 2004]
 Secrétariat du parlement
 1 Le Secrétariat du parlement tient le secrétariat des commissions permanentes.
-2 Sur demande, il prête conseil aux députés et députées et aux organes parlementaires concernant les
+2 Il conseille les députés et députées, les commissions spéciales et d’autres organes parlementaires dans
 
-affaires et les procédures.
+les questions concernant les domaines spécialisés, la procédure et le droit. [Teneur du 19. 1. 2009]
 3 Il veille à l’information et à la documentation des députés et députées.
 4 Il planifie et prépare les projets, les projets législatifs et les affaires qui émanent du parlement, dans la
 
@@ -870,7 +888,9 @@ simultanée des délibérations du Grand Conseil.
 4 Elle assure la tenue du procès-verbal des débats parlementaires ainsi que la rédaction du Journal du
 
 Grand Conseil.
+5 Elle met les dossiers, documents et données publics ou protégés à la disposition du Grand Conseil sous
 
+forme électronique. [Introduit le 19. 1. 2009]
 Art. 58
 Commission de rédaction
 1. Composition [Teneur du 9. 2. 2004]
@@ -934,6 +954,7 @@ de rédaction avant le vote final.
 
 les membres du Grand Conseil. [Introduit le 9. 2. 2004]
 IV. Objets des débats
+
 1. Mandat [Teneur du 9. 2. 2004]
 Art. 60 [Teneur du 9. 2. 2004]
 Dépôt, attribution
@@ -941,25 +962,32 @@ Dépôt, attribution
 
 conception et le contenu du budget, du plan intégré «mission-financement» et du rapport de gestion. Les
 mandats sont pourvus d’une proposition et d’un développement.
-2 Les mandats sont soumis au Conseil-exécutif pour avis et transmis à la Commission de pilotage, qui en
+2 Les mandats sont soumis au Conseil-exécutif pour avis et transmis à la Commission des finances
 
-assure l’examen.
+[Teneur du 19. 1. 2009] , qui en assure l’examen.
+
 Art. 60a [Introduit le 9. 2. 2004]
 Avis du Conseil-exécutif
 1 Le Conseil-exécutif prend position par écrit sur les mandats.
-2 La prise de position est transmise à la Commission de pilotage dans les trois mois qui suivent le dépôt
+2 La prise de position sur les mandats émanant des membres du Grand Conseil et des groupes
 
-du mandat.
+parlementaires est transmise à la Commission des finances dans les trois mois qui suivent le dépôt du
+mandat. [Teneur du 19. 1. 2009]
+3 Les mandats émanant des commissions sont transmis au Grand Conseil avec la prise de position du
+
+Conseil-exécutif dans les six mois qui suivent leur dépôt. [Introduit le 19. 1. 2009]
 Art. 60b [Introduit le 9. 2. 2004]
+Examen préalable par la Commission des finances [Teneur du 19. 1. 2009]
+1 La Commission des finances [Teneur du 19. 1. 2009] examine le mandat en ayant connaissance de l’avis
 
-Examen préalable par la Commission de pilotage
-1 La Commission de pilotage examine le mandat en ayant connaissance de l’avis du Conseil-exécutif.
+du Conseil-exécutif.
 2 Si le député ou la députée qui a déposé le mandat n’est pas membre de la commission, il ou elle est
 
 entendue.
-3 La Commission de pilotage transmet au Grand Conseil, dans les six mois qui suivent le dépôt du
+3 La Commission des finances [Teneur du 19. 1. 2009] transmet au Grand Conseil, dans les six mois qui
 
-mandat, son rapport et ses propositions en même temps que la prise de position du Conseil-exécutif.
+suivent le dépôt du mandat, son rapport et ses propositions en même temps que la prise de position du
+Conseil-exécutif.
 2. Motion, postulat et interpellation [Teneur du 9. 2. 2004]
 Art. 61
 Dépôt, renvoi
@@ -997,6 +1025,7 @@ Bureau. [Introduit le 9. 2. 2004]
 Art. 62
 Interventions relatives à des affaires internes du Grand Conseil
 Si l'intervention porte sur une affaire interne du Grand Conseil, le Bureau la transmet à l'organe du Grand
+
 Conseil considéré comme compétent pour qu'il y réponde. Les articles 61 et 63 à 69 sont applicables par
 analogie.
 Art. 63
@@ -1024,10 +1053,13 @@ Traitement
 
 six mois qui suivent leur dépôt. Si ce délai ne peut pas être respecté, la Conférence des présidents peut
 fixer un nouveau délai, après avoir entendu l'auteur de l'intervention.
-
 2 Tant que le traitement au Grand Conseil n'en est pas achevé, l'intervention peut être retirée par son
 
 auteur. Le retrait peut être brièvement motivé.
+3 Une intervention est classée sans décision du Grand Conseil si son auteur a quitté le Grand Conseil et
+
+qu’aucun autre député n’ait repris l’intervention à son compte pendant la première semaine de la session
+suivante. [Introduit le 19. 1. 2009]
 Art. 65
 Motion et postulat
 1. Forme des débats [Teneur du 9. 2. 2004]
@@ -1058,6 +1090,7 @@ qu'ils l'exécutent.
 
 prolonger ce délai de deux ans au plus.
 Art. 68
+
 Rapport, classement
 1 Le Conseil-exécutif présente chaque année un rapport sur l'état d'avancement du traitement et de
 
@@ -1076,21 +1109,20 @@ ou elle peut développer sa déclaration pendant deux minutes au maximum.
 
 3. Heure des questions
 Art. 70
-1 Les questions sont déposées par écrit le premier jour de la session. Elles sont rédigées succinctement
+1 Les questions sont déposées par écrit, sans développement, au plus tard le premier jour de la session.
 
-et ne comportent pas de développement. Elles peuvent présenter brièvement les faits. [Teneur du 9. 2.
-2004]
+Elles ne peuvent comporter chacune que deux éléments de question et une présentation des faits. Les
+questions et la présentation des faits sont rédigées de manière succincte et précise. [Teneur du 19. 1.
+2009]
 2 Le Bureau assure l’examen de recevabilité des questions déposées et il a la possibilité de renvoyer une
 
 question. [Teneur du 9. 2. 2004]
 3 Le Grand Conseil tranche en cas de recours contre le renvoi de la question. [Teneur du 9. 2. 2004]
 4 Les questions sont distribuées par écrit aux députés avant le début de la séance. Elles ne sont pas
 
-développées à la tribune. [Anciens alinéas 2 à 4]
-5 La conseillère ou le conseiller d'Etat compétent y répond brièvement. L'auteur de la question peut poser
-
-une question supplémentaire ayant trait au même objet. [Anciens alinéas 2 à 4]
-6 Aucune discussion n'a lieu. [Anciens alinéas 2 à 4]
+développées à la tribune. [Ancien alinéa 2 ]
+5 Le conseiller ou la conseillère d’Etat compétente répond brièvement. [Teneur du 19. 1. 2009]
+6 Aucune discussion n'a lieu. [Ancien alinéa 4]
 
 4. Initiative parlementaire
 Art. 71
@@ -1146,18 +1178,16 @@ projet éventuel selon la procédure appliquée aux projets du Conseil-exécutif
 2 Lors des débats, le Conseil-exécutif prend position au sujet de l'initiative parlementaire et des
 
 propositions de la commission.
-5. Déclaration de planification [Teneur du 9. 2. 2004]
-Art. 75
-1 La Conférence des présidents décide si le rapport présenté par le Conseil-exécutif doit être préavisé par
+5. Contre-projet opposé à une initiative [Teneur du 19. 1. 2009]
+Art. 75 [Teneur du 19. 1. 2009]
+1 Le Conseil-exécutif, la commission ou le Grand Conseil lui-même ont la possibilité d’opposer un contre-
 
-une commission.
-2 Le Grand Conseil peut exprimer son opinion sur le rapport dans une déclaration de planification [Teneur
+projet à une initiative ou à un projet que le Grand Conseil a élaboré sur la base d’une initiative conçue en
+termes généraux.
+2 La proposition est expliquée dans un rapport qui répond aux critères d’un projet présenté par le Conseil-
 
-du 9. 2. 2004]. Dans l'appréciation générale, il exprime son attitude fondamentale et son évaluation
-
-politique.
+exécutif.
 6. Initiative cantonale [Indroduit le 2. 9. 1996]
-
 Art. 75a [Introduit le 2. 9. 1996]
 1 Le Grand Conseil exerce le droit de participation au sens de l'article 160, alinéa 1 [Teneur du 9. 2. 2004]
 
@@ -1189,6 +1219,7 @@ apporter des rectifications.
 en informe le Grand Conseil. Pendant qu'il ou elle s'exprime, un des autres membres de la présidence
 dirige les débats.
 Art. 78
+
 Octroi de la parole
 1 Les rapporteurs présentent tout d'abord le rapport et les propositions de la commission. Ils expriment
 
@@ -1222,7 +1253,6 @@ sa présidente, prolonger ou réduire le temps de parole. [Teneur du 9. 2. 2004]
 2. 2004], ni aux membres du Conseil-exécutif. Ils doivent néanmoins faire preuve de concision.
 
 Art. 79a [Introduit le 9. 2. 2004]
-
 Mode de traitement des affaires
 1 Le Grand Conseil arrête sans discussion le mode de traitement des affaires sur proposition soit de la
 
@@ -1257,6 +1287,7 @@ reprises à la discipline parlementaire.
 
 discussion.
 Art. 81
+
 Déclaration personnelle
 Si une députée ou un député est attaqué personnellement, il ou elle a le droit de répliquer brièvement.
 Art. 82
@@ -1287,7 +1318,6 @@ le projet présenté en première lecture doivent être déposées avant la fin 
 
 que les propositions subsidiaires entrent en concurrence au même titre que les propositions au sens du
 1er alinéa. [Introduit le 15. 3. 1994]
-
 Art. 84 [Teneur du 2. 9. 1996]
 Droit d'évocation [Teneur du 2. 9. 1996]
 1 A la majorité des voix, le Grand Conseil peut décider d'exercer son droit d'évocation sur une affaire qui a
@@ -1316,6 +1346,7 @@ Discussion par article
 Art. 87
 Discussion des initiatives accompagnées d'un contre-projet
 1 ... [Abrogé le 2. 9. 1996]
+
 2 Si le Conseil-exécutif, la commission consultative ou des députés opposent un contre-projet à l'initiative,
 
 le contre-projet est discuté en premier.
@@ -1383,6 +1414,7 @@ Ordre des votes
 
 propositions principales. Lorsque les amendements contiennent des valeurs numériques, on oppose
 d'abord les valeurs les plus proches. La proposition de la commission est mise aux voix en dernier,
+
 conformément à ces règles.
 2 Lorsqu'il y a plus de deux propositions principales, on met d'abord successivement aux voix à titre
 
@@ -1401,24 +1433,20 @@ Art. 94 [Teneur du 15. 3. 1994]
 Mode de scrutin
 1. Généralités [Teneur du 9. 2. 2004]
 1 Le Grand Conseil vote en général au moyen du système électronique ou par assis et levé.
-2 Le vote a lieu par écrit et à scrutin secret pour les demandes de naturalisation et les recours en grâce.
+2 Concernant les recours en grâce, le vote a lieu par écrit et à scrutin secret. [Teneur du 19. 1. 2009]
 3 ... [Abrogé le 9. 2. 2004]
 4 Les députés peuvent voter (oui ou non) ou s'abstenir.
 5 Les propositions non combattues ne sont pas mises aux voix.
 
-Art. 94a [Introduit le 15. 3. 1994]
+Art. 94a [Teneur du 19. 1. 2009]
 2. Vote électronique [Teneur du 9. 2. 2004]
-1 Pour chaque vote, le vote exprimé par chaque député ou députée, le total des suffrages exprimés (oui,
+1 Pour chaque vote, le vote exprimé par les députés et députées (oui, non, abstention) et les résultats du
 
-non) et les abstentions sont affichés sur un tableau.
+vote sont affichés sur un tableau, imprimés sur une liste nominative et enregistrés.
+2 Les résultats des votes sont publiés dans leur intégralité.
+3 Quand les votes exprimés par la Députation sont comptés séparément (art. 34), les alinéas 1 et 2
 
-2 Lors du vote final sur une affaire qui est soumise au vote populaire facultatif ou au vote populaire
-
-obligatoire, ou quand 30 députés et députées en font préalablement la demande, le résultat du vote est
-publié sous la forme d’une liste nominative. [Teneur du 9. 2. 2004]
-3 ... [Abrogé le 9. 2. 2004]
-4 ... [Abrogé le 9. 2. 2004]
-
+s’appliquent par analogie.
 Art. 95
 3. Vote par assis et levé [Teneur du 9. 2. 2004]
 1 Le Grand Conseil peut décider de voter par assis et levé. [Teneur du 15. 3. 1994]
@@ -1441,6 +1469,7 @@ Art. 97
 Art. 98
 Egalité des voix
 1 Le président ou la présidente ne vote pas. [Teneur du 15. 3. 1994]
+
 2 En cas d'égalité des suffrages, le président ou la présidente a voix prépondérante. Il ou elle peut motiver
 
 son vote.
@@ -1465,44 +1494,8 @@ et déterminent les résultats. Le Bureau statue sur la validité des bulletins,
 5 Si le nombre de bulletins rentrés est supérieur au nombre de bulletins distribués, le scrutin est nul. Il doit
 
 être recommencé. [Alinéas 3 à 5 correspondent aux anciens alinéas 2 à 4]
-Art. 100
-Détermination des résultats
-1 On applique au premier tour la majorité absolue des votants, puis la majorité relative.
-2 La majorité est déterminée suivant le nombre total des bulletins valables rentrés. Les bulletins blancs
-
-n'entrent pas en ligne de compte.
-3 Au second tour restent en lice les candidats ou candidates ayant obtenu le plus de voix, leur nombre
-
-étant égal au double au plus de celui des postes à pourvoir. Si pour le dernier poste, il y a égalité de
-suffrages entre plusieurs candidats ou candidates, tous restent en lice.
-4 En cas d'égalité des voix au second tour, le résultat est déterminé de la manière suivante: [Alinéa 4 selon
-
-teneur du 15. 3. 1994]
-
-a
-
-il est procédé par tirage au sort quand il s'agit de départager entre deux candidats ou candidates;
-
-b
-
-quand outre les candidats ou candidates à égalité de suffrages, d'autres personnes ont obtenu
-des voix, il est procédé à un scrutin de ballottage qui oppose les personnes à égalité.
-
-Art. 101
-Cas particuliers
-1 Si le nombre des candidats ou candidates ayant obtenu la majorité absolue dépasse celui des postes à
-
-pourvoir, ceux qui ont réuni le moins de suffrages sont éliminés.
-2 Si des candidats ou candidates sont élus, qui, de par la loi, ne sont pas éligibles simultanément, le
-
-nombre de suffrages le plus élevé est déterminant, sous réserve d'un accord autre entre les personnes
-concernées.
-Art. 102
-Proclamation des résultats
-1 Le président ou la présidente notifie le résultat de l'élection au Grand Conseil.
-2 Les vices de forme doivent être invoqués dès la proclamation des résultats. Le Grand Conseil statue sur
-
-les élections contestées.
+Art. 100 à 102
+... [Abrogés le 19. 1. 2009]
 VIII. Procès-verbal
 Art. 103
 Procès-verbal des décisions
@@ -1520,7 +1513,8 @@ et des élections;
 
 c
 
-les initiatives et les interventions parlementaires déposées ainsi que les questions posées.
+les mandats, initiatives parlementaires, interventions et projets d’arrêtés du Grand Conseil
+déposés ainsi que les questions posées. [Teneur du 19. 1. 2009]
 
 2 Les documents ayant fait l'objet des délibérations et tous les actes législatifs sont joints au procès-verbal
 
@@ -1555,39 +1549,11 @@ verbal.
 2 Les débats sont publiés intégralement, sous réserve de modifications rédactionnelles, dans le Journal
 
 du Grand Conseil.
-3 Les débats à huis clos et ceux concernant les recours en grâce et les demandes de naturalisation ne
+3 Les débats concernant les recours en grâce ne sont pas publiés. [Teneur du 19. 1. 2009]
+4 ... [Abrogé le 19. 1. 2009]
+5 Les documents servant de base aux délibérations sont publiés dans la mesure où la loi ne l’exclut pas.
 
-sont pas publiés.
-4 Un compte rendu sommaire des débats est publié en français, comme supplément à la Feuille officielle
-
-du Jura bernois. Ce compte rendu contient l'ordre du jour, le nom des orateurs et oratrices, un résumé de
-leurs interventions, les propositions et le résultat des votes et élections.
-5 Sont en outre publiés
-
-a
-
-le budget,
-
-b
-
-l'état de fortune,
-
-c
-
-le compte d'Etat,
-
-d
-
-les projets de loi adoptés en première lecture,
-
-e
-
-les rapports du Conseil-exécutif et des organes du Grand Conseil,
-
-f
-
-le registre des indications fournies par les députés au sujet de leurs intérêts.
-
+Le Bureau décide la forme de la publication. [Teneur du 19. 1. 2009]
 Art. 106
 Rectification du Journal
 1 Après la parution du Journal, les orateurs et oratrices peuvent déposer des demandes de rectification
@@ -1617,7 +1583,6 @@ BL 1989/195; en vigueur dès le 1. 6. 1990
 Modifications
 15.3.1994 R
 ROB 94–33; en vigueur dès le 1. 6. 1994
-
 La présente modification entre en vigueur le 1er juin 1994, à l'exception des modifications des articles 94,
 94a, 95, 96, 97, et 98 qui entreront en vigueur à une date que fixera le Grand Conseil sur proposition du
 Bureau.
@@ -1628,6 +1593,7 @@ arrête:
 dans sa teneur du 15 mars 1994, entrent en vigueur le 4 septembre 1995.
 2. Les articles 94, 95, 96, 97 et 98 du règlement du Grand Conseil du canton de Berne (RGC), dans
 sa teneur du 9 mai 1989, sont abrogés le 4 septembre 1995.
+
 2.9.1996 R
 ROB 96–121; en vigueur dès le 1. 1. 1997
 31.8.1998 R
@@ -1664,3 +1630,5 @@ ROB 05–138; en vigueur dès le 1. 6. 2006
 10.4.2008 D
 ROB 08–46; D sur l’adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
 en vigueur dès le 1. 1. 2009
+19.1.2009 R
+ROB 09–87; en vigueur dès le 1. 6. 2010
