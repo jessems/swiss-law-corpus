@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d’exécution de la loi sur le service de l’emploi et la location de services"
 lang: "fr"
-version: "2009-03-17"
-source: "https://www.lexfind.ch/tolv/177362/fr"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/177363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -147,7 +147,7 @@ procédure de prise de décision. Il pose également les principes applicables a
 par le département. Elles peuvent également adopter leur propre règlement de fonctionnement sur des questions particulières, dans les limites de l'alinéa premier. Ce règlement est
 soumis à l'approbation du conseil.
 3 Toutes les commissions et sous-commissions sont présidées par un représentant du département.
-4 Les membres et les suppléants du conseil, des commissions et sous-commissions sont nommés pour 4 ans par le Conseil d’Etat.
+4 Les membres et les suppléants du conseil, des commissions et sous-commissions sont nommés par le Conseil d’Etat. (18)
 Art. 23(17) Main-d’œuvre étrangère
 Les compétences et la composition de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, chargée de donner des préavis en matière
 de main-d'œuvre étrangère, sont précisées dans le règlement d'application de la loi fédérale sur les étrangers, du 9 mars 2009.
@@ -178,8 +178,7 @@ c) 1 expert permanent de l'office pour l'orientation, la formation professionnel
 
 Art. 25(5) Secrétariat
 Le secrétariat du conseil, des commissions et sous-commissions, est assuré par le département.
-Art. 26 Indemnité
-Il est alloué aux membres, aux suppléants et aux experts une indemnité dont le montant est fixé par le Conseil d’Etat.
+Art. 26(18)
 Art. 27 Rapports d’activité des bureaux de placement et des entreprises de location de services
 Les rapports d’activité prévus aux articles 7, alinéa 2, et 18, alinéa 2, de la loi fédérale sur le service de l’emploi et la location de services, du 6 octobre 1989, doivent être adressés à
 l’office jusqu’à la fin du mois de janvier de l’année suivante.
@@ -298,6 +297,7 @@ Entrée en vigueur
 21.02.2007
 01.12.2008
 09.03.2009
+10.03.2010
 
 14.02.2002
 01.06.2002
@@ -310,6 +310,7 @@ Entrée en vigueur
 01.03.2007
 09.12.2008
 17.03.2009
+01.06.2010
 
 Modifications et commentaire :
 a. l’annulation de l’art. 8 de la loi J 2 05,
@@ -334,3 +335,4 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 15. a. : 23A
 16. n.t. : 24
 17. n.t. : 23, 33, 35/3
+18. n.t. : 22/4; a. : 26
