@@ -3,14 +3,13 @@ jurisdiction: "SH"
 number: "721.103"
 title: "Verordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/73911/de"
+version: "2010-06-01"
+source: "https://www.lexfind.ch/tolv/73912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14625"
 format: "pdf"
 ---
 
 721.103
-
 Verordnung zum Wasserwirtschaftsgesetz 3)
 vom 22. Dezember 1998
 
@@ -42,20 +41,21 @@ Bund im Bereich der Wasserwirtschaftsgesetzgebung auszuarbeiten. 5)
 § 2 3)
 Die in dieser Verordnung festgesetzten Gebührentarife werden Teuerungsandurch das kantonale Tiefbauamt der Teuerung angepasst, wenn passung
 diese gegenüber der letzten Festsetzung wenigstens 5% beträgt.
+Massgebend ist der Index der Konsumentenpreise am 1. Januar
+des Vorjahres.
 
 Amtsblatt 1998, S. 1869.
 Schaffhauser Rechtsbuch 1997
+
+1/2008
 
 1
 
 721.103
 
-Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
-Massgebend ist der Index der Konsumentenpreise am 1. Januar
-des Vorjahres.
-
 Unterlagen
 
+Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 § 3
 Wer um eine Konzession oder Bewilligung nachsucht oder über eine solche verfügt, hat die für die Festsetzung der Gebühren erforderlichen Unterlagen zur Verfügung zu stellen und die notwendigen
 Messeinrichtungen, insbesondere Einrichtungen zur Messung der
@@ -74,10 +74,6 @@ Bagatellgebühren
 
 Revision
 
-2
-
-Nutzungsgebühren
-
 § 4
 Die Nutzungsgebühren sind vom Tag der möglichen Betriebsaufnahme, spätestens vom letzten Tage der in der Bewilligung oder
 Konzession festgesetzten Bauvollendungsfrist an zu bezahlen.
@@ -93,20 +89,25 @@ Nutzungsgebühren können von Amtes wegen oder auf Verlangen
 des Gebührenpflichtigen angepasst werden, wenn die für die Festsetzung der Gebührenhöhe massgebenden Grundlagen wesentlich
 geändert haben.
 
-Schaffhauser Rechtsbuch 1997
-1/2008
-
-Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
-
 3.
 
-721.103
+Verleihungsgebühr
+
+2
+
+Nutzungsgebühren
 
 Verleihungsgebühren
 
 § 8
-Die Verleihungsgebühr ist anlässlich der Erteilung der Konzession Verleihungszu entrichten. Bei Konzessionserneuerungen wird die Verleihungs- gebühr
-gebühr, ausser bei Wasserkraftanlagen, auf zwei Drittel ermässigt.
+Die Verleihungsgebühr ist anlässlich der Erteilung der Konzession
+zu entrichten. Bei Konzessionserneuerungen wird die Verleihungsgebühr, ausser bei Wasserkraftanlagen, auf zwei Drittel ermässigt.
+Schaffhauser Rechtsbuch 1997
+
+Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
+
+721.103
+
 Bei einem Umbau oder einer Erweiterung von Anlagen während der
 Konzessionsdauer wird sie nur für die Nutzungssteigerung erhoben.
 
@@ -136,28 +137,29 @@ Grundwassernutzung
 Die Verleihungsgebühr beträgt Fr. 2.70 4) pro l/min der maximalen Verleihung
 Förderleistung der Entnahmevorrichtung.
 § 12
-Die Nutzungsgebühr beträgt jährlich Fr. 1.60 4) pro l/min der maxi- Nutzung
-malen Förderleistung (Leistungspreis) und Fr. 10.75 4) pro 1'000 m³
-
+1
+Die Nutzungsgebühr beträgt jährlich Fr. 1.60 4) pro l/min der ma- Nutzung
+ximalen Förderleistung (Leistungspreis) und Fr. 10.75 4) pro 1'000
+m³ Wasserbezug (Arbeitspreis). Für Kühlwassernutzungen beträgt
+der Arbeitspreis Fr. 15.-- 4) pro 1'000 m³ der ins Gewässer eingeleiteten Menge. Für Wärmeentnahmen ist kein Arbeitspreis zu entrichten.
+2
+Zur Bestimmung der Entnahmemenge sind geeignete Einrichtungen zur Messung der bezogenen Wassermenge bei den Entnahmevorrichtungen zu installieren. 7)
 Schaffhauser Rechtsbuch 1997
+
+1/2011
 
 3
 
 721.103
 
-Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
-Wasserbezug (Arbeitspreis). Für Kühlwassernutzungen beträgt der
-Arbeitspreis Fr. 15.-- 4) pro 1'000 m³ der ins Gewässer eingeleiteten
-Menge. Für Wärmeentnahmen ist kein Arbeitspreis zu entrichten.
-
 Öffentliche
 Versorgung
 
-Grundwasserab
-senkungen
+Grundwasserabsenkungen
 
 Sondierungen
 
+Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 § 13 2)
 1
 Beim Bezug von Grundwasser für die öffentliche Trink- und
@@ -190,6 +192,8 @@ Für Sondierungen inkl. Pumpversuche werden nur die Bearbeitungsgebühren verrec
 
 Verleihung
 
+Nutzung
+
 4
 
 Nutzung des Oberflächenwassers
@@ -198,32 +202,39 @@ Nutzung des Oberflächenwassers
 Für die Nutzung von Wasser aus Oberflächengewässern wird eine
 Verleihungsgebühr von Fr. 2.15 4) pro l/min maximaler Leistung der
 Entnahmevorrichtung erhoben.
+§ 17
+Die jährliche Nutzungsgebühr für die Entnahme von Wasser aus
+Oberflächengewässern besteht aus einem Leistungspreis von Fr.
+1
+
 Schaffhauser Rechtsbuch 1997
-1/2008
 
 Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 
 721.103
 
-§ 17
-Die jährliche Nutzungsgebühr für die Entnahme von Wasser aus Nutzung
-Oberflächengewässern besteht aus einem Leistungspreis von Fr.
 1.10 4) pro l/min und einem Arbeitspreis von Fr. 8.60 4) pro 1'000 m³
 Wasserbezug.
+2
+Zur Bestimmung der Entnahmemenge sind geeignete Einrichtungen zur Messung der bezogenen Wassermenge bei den Entnahmevorrichtungen zu installieren. 7)
+3
+Sofern die Wasserentnahme nur während einer beschränkten Zeit
+im Jahr erfolgt, kann der Leistungspreis vom zuständigen Departement reduziert werden. 7)
 § 18
+1
 Bei mobilen Anlagen mit einer installierten Leistung von weniger Kleinanlagen
 als 300 l/min kann wahlweise auch ein Leistungspreis von Fr.
 2.15 4) pro l/min und kein Arbeitspreis verrechnet werden.
 2
 Handpumpen sind weder bewilligungs- noch gebührenpflichtig.
-1
 
 IV. Inanspruchnahme von öffentlichen
 Oberflächengewässern
 § 19
 Für die Gebührenberechnung ist diejenige Fläche einer Gewässer- Beanspruchte
 parzelle massgebend, welche faktisch oder aufgrund von Abgren- Fläche
-zungseinrichtungen wie Pfähle, Ketten, schwimmende Balken, Ufermauern und Auffüllungen dem Gemeingebrauch weitgehend
+zungseinrichtungen wie Pfähle, Ketten, schwimmende Balken,
+Ufermauern und Auffüllungen dem Gemeingebrauch weitgehend
 entzogen wird. Die beanspruchte Fläche wird in der Regel in der
 Konzession planlich festgelegt.
 § 20
@@ -239,30 +250,30 @@ Fr. 160.-- 4) pro Jahr.
 Mauerfüsse und deren Sicherung sind von der Gebührenpflicht
 ausgenommen.
 § 21
-Für private Bootsliegeplätze in den Gemeinden Dörflingen, Neu- Bootsliegeplätz
-hausen am Rheinfall, Hemishofen und Ramsen werden folgende e
+Für private Bootsliegeplätze in den Gemeinden Dörflingen, Neu- Bootsliegehausen am Rheinfall, Hemishofen und Ramsen werden folgende plätze
 jährliche Nutzungsgebühren erhoben:
- Dörflingen, äussere Reihe
-Fr. 700.- Dörflingen, innere Reihe
-Fr. 600.-4)
- Neuhausen am Rheinfall, Einzelreihe/äussere Reihe Fr. 645.--
 
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 5
 
 721.103
 
 Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
-
-
+
+
+
+
+
 
-4)
-
+Dörflingen, äussere Reihe
+Fr. 700.-Dörflingen, innere Reihe
+Fr. 600.-4)
+Neuhausen am Rheinfall, Einzelreihe/äussere Reihe Fr. 645.-4)
 Neuhausen am Rheinfall, innere Reihe
 Fr. 540.-Hemishofen und Ramsen
 Fr. 500.-2
@@ -310,7 +321,6 @@ sind von der Nutzungsgebühr befreit.
 Bei vorübergehender Inanspruchnahme von Gewässergebiet zu
 Sonderzwecken gewerblicher Art wie Errichtung und Betrieb von
 Verkaufsständen, Schaustellungen, Baustelleninstallationen und
-dergleichen ist eine Nutzungsgebühr von Fr. 1.60 4) je Quadratmeter und Monat zu entrichten.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -318,16 +328,17 @@ Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 
 721.103
 
+dergleichen ist eine Nutzungsgebühr von Fr. 1.60 4) je Quadratmeter und Monat zu entrichten.
 § 25
-Für die Ausbeutung von Kies, Sand und Steinen aus öffentlichen MaterialentGewässern wird je nach lokalen Verhältnissen eine Nutzungsge- nahmen
+Für die Ausbeutung von Kies, Sand und Steinen aus öffentlichen MaterialGewässern wird je nach lokalen Verhältnissen eine Nutzungsge- entnahmen
 bühr von Fr. 1.-- bis Fr. 20.-- pro m³ erhoben.
 
 V. Kantonsbeiträge 6)
 § 26 6)
 1
-Der Kanton leistet Kostenbeiträge an Massnahmen zur ökologi- Kantonsbeiträg
-zur
-schen Aufwertung von Gewässern, wenn es sich um Massnahmen eökologischen
+Der Kanton leistet Kostenbeiträge an Massnahmen zur ökologi- Kantonszur
+schen Aufwertung von Gewässern, wenn es sich um Massnahmen beiträge
+ökologischen
 gemäss Artikel 7 des Bundesgesetzes über den Wasserbau vom Aufwertung 6)von
 Gewässern
 21. Juni 1991 (WBG) handelt.
@@ -345,9 +356,9 @@ Die Höhe der Kantonsbeiträge für ökologische Aufwertungen wird
 nach ihrem Anteil zur Elimination ökomorphologischer Defizite, ihrem Anteil an der Aufhebung von Gewässerhindernissen sowie ihrem Vernetzungsanteil festgelegt.
 § 26a 5)
 1
-Der Kanton leistet Kostenbeiträge an Massnahmen des Hochwas- Kantonsbeiträg
-für
-serschutzes, wenn es sich um Massnahmen gemäss Art. 6 WBG eHochwasserhandelt.
+Der Kanton leistet Kostenbeiträge an Massnahmen des Hochwas- Kantonsfür
+serschutzes, wenn es sich um Massnahmen gemäss Art. 6 WBG beiträge
+Hochwasserhandelt.
 schutz und
 Schutzbauten
 2
@@ -356,33 +367,32 @@ a) den Zielsetzungen und Prioritäten der Programmvereinbarung
 zwischen Bund und Kanton für den betreffenden Realisierungszeitraum und den Voraussetzungen von Art. 9 WBG, oder
 b) die Massnahmen betreffen besonders aufwendige Projekte im
 Sinne von Art. 8 Abs. 2 WBG.
-3
-Die Kantonsbeiträge für Hochwasserschutz und Schutzbauten
-bemessen sich nach der Gefahr für Menschen und Sachwerte,
-nach dem voraussichtlichen Schutzgrad und nach ihrem Anteil an
-der Zielerfüllung der Programmvereinbarung.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 7
 
 721.103
 
+Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
+Die Kantonsbeiträge für Hochwasserschutz und Schutzbauten
+bemessen sich nach der Gefahr für Menschen und Sachwerte,
+nach dem voraussichtlichen Schutzgrad und nach ihrem Anteil an
+der Zielerfüllung der Programmvereinbarung.
+
+3
+
 Gesuche für
-Kantonsbeiträg
-e
+Kantonsbeiträge
 
 Auszahlung der
-Kantonsbeiträg
-e
+Kantonsbeiträge
 
 Folgen bei
-ungerechtfertigtem
-Bezug
+ungerechtfertigtem Bezug
 
-Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 § 26b 5)
 1
 Gesuche um Beiträge für Massnahmen gemäss § 26 und § 26a
@@ -419,15 +429,14 @@ VI. Übergangs- und Schlussbestimmungen
 1
 Innerhalb dreier Jahre nach Inkrafttreten dieser Verordnung sind
 bei bestehenden Nutzungen, welche einen Arbeitspreis vorsehen,
-Einrichtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahres wird für die Bestimmung der
-jährlichen Nutzungsgebühren ein dauernder Betrieb mit einem Drittel, bei landwirtschaftlicher Bewässerung einem Fünftel der Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen. Fehlen
-
-Schaffhauser Rechtsbuch 1997
+Einrichtungen zur Messung des bezogenen Wassers bei den EntSchaffhauser Rechtsbuch 1997
 
 Gebühren- und Beitragsverordnung zum Wasserwirtschaftsgesetz
 
 721.103
 
+nahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahres wird für die Bestimmung der
+jährlichen Nutzungsgebühren ein dauernder Betrieb mit einem Drittel, bei landwirtschaftlicher Bewässerung einem Fünftel der Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen. Fehlen
 bei bestehenden Nutzungen nach vier Jahren seit Inkrafttreten dieser Verordnung die Messergebnisse eines vollen Kalenderjahres,
 wird für die Bestimmung der jährlichen Nutzungsgebühren ein Dauerbetrieb mit der Höchstleistungsfähigkeit der Entnahmevorrichtung
 angenommen. Die gleiche Regelung gilt, wenn nach Ablauf eines
@@ -461,10 +470,12 @@ Februar 2001 (Amtsblatt 2001, S. 81).
 1. Januar 2008 (Amtsblatt 2007, S. 1809).
 6) Fassung gemäss RRB vom 27. November 2007, in Kraft getreten am
 1. Januar 2008 (Amtsblatt 2007, S. 1809).
+7) Eingefügt durch RRB vom 10. August 2010, in Kraft getreten am 1.
+Juni 2010 (Amtsblatt 2010, S. 1163).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 9
 
