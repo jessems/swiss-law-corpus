@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.01"
 title: "Règlement d’exécution de la loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/178482/fr"
+version: "2010-06-02"
+source: "https://www.lexfind.ch/tolv/178483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31708"
 format: "pdf"
 ---
@@ -101,9 +101,8 @@ leur participation leur est indiqué.
 du secret statistique.
 3 Des personnes de confiance peuvent être appelées à répondre aux questions à la place d’une personne sélectionnée se trouvant dans l’incapacité de répondre. Les noms et adresses
 de ces personnes-là sont éliminés des documents d’enquête.
-4 L’interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou autres institutions analogues) et qui ne peuvent répondre elles-
+4 L’interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou autres institutions analogues) et qui ne peuvent répondre ellesmêmes se fera selon une procédure choisie en accord avec la direction.
 
-mêmes se fera selon une procédure choisie en accord avec la direction.
 5 Dans la règle, pour les ménages collectifs, les questionnaires ne portent pas les noms et prénoms des personnes interrogées.
 
 Chapitre III Organisation de la statistique cantonale
@@ -181,40 +180,36 @@ données statistiques produites, leur intégration à la statistique publique ca
 2 Les dispositions prévues à l’article 13, alinéas 3 et 4, s’appliquent par analogie.
 
 Chapitre IV Conseil de la statistique cantonale
-Art. 15 Institution
-1 Il est institué un conseil de la statistique cantonale (ci-après : conseil de la statistique), à caractère consultatif, comprenant au maximum 30 membres. Le conseil de la statistique est
-chargé de traiter des questions de principe et de politique générale concernant la statistique publique cantonale et d’assurer une concertation permanente entre ses divers
-partenaires. (1)
-2 Rattaché au département des finances (2) dont dépend l’office, le conseil réunit des représentants des principaux partenaires de la statistique publique cantonale, à savoir notamment
-les départements intéressés, les communes, l’université et la recherche, les milieux économiques, les partenaires sociaux et les consommateurs.
+Art. 15(4) Institution
+1 Il est institué un conseil de la statistique cantonale (ci-après : conseil de la statistique), à caractère consultatif, comprenant au maximum 20 membres. Le conseil de la statistique est
+chargé de traiter des questions de principe et de politique générale concernant la statistique publique cantonale et d’assurer une concertation permanente entre ses divers partenaires.
+2 Le conseil est rattaché au département des finances. Il réunit des représentants des principaux partenaires de la statistique publique cantonale.
 Art. 16 Mission
 1 Le conseil de la statistique a notamment pour mission de :
 a) participer à la formulation des besoins généraux à satisfaire en matière d’information statistique cantonale;
 b) donner des avis sur l’état de la statistique cantonale et contribuer à la réflexion prospective dans le domaine de l’information statistique;
 c) proposer des lignes directrices et aider à fixer les principales orientations pour la préparation du programme pluriannuel de développement de la statistique cantonale;
 d) émettre des recommandations pour la réalisation de projets et d’activités statistiques;
-
 e) donner des avis concernant des projets de relevés statistiques qui pourraient porter sur des faits relevant de la sphère intime;
 f) proposer des recommandations relatives à la diffusion de résultats statistiques;
 g) faire toute autre proposition en vue du développement et de l’amélioration de la statistique cantonale.
+
 Art. 17 Composition
 1 Le conseil de la statistique comprend :
-a) 2 représentants de l’office, dont son directeur;
-b) 7 représentants des départements intéressés de l’Etat de Genève;
-c) 1 représentant de la Ville de Genève;
-d) 1 représentant de l’Association des communes genevoises;
-e) 2 représentants de l’université de Genève;
-f) 1 représentant du service pour la promotion de l’égalité entre homme et femme (3);
-g) 3 représentants de l’Union des associations patronales genevoises;
-h) 3 représentants de la Communauté genevoise d’action syndicale;
-i) 1 représentant de la Fédération romande des consommateurs, section de Genève;
-j) 1 représentant de la Chambre genevoise immobilière;
-k) 1 représentant du Rassemblement pour une politique sociale du logement;
-l) 2 représentants de la Chambre de commerce et d’industrie de Genève;
-m) 1 représentant du service cantonal de recherche et d’information statistique (SCRIS) du canton de Vaud;
-n) 1 représentant de la direction régionale Rhône-Alpes de l’INSEE. (1)
+a) 1 représentant de l'office, en la personne de son directeur; (5)
+b) 1 représentant de la Ville de Genève;
+c) 1 représentant de l’Association des communes genevoises;
+d) 2 représentants de l’Université de Genève;
+e) 1 représentant du service pour la promotion de l’égalité entre homme et femme;
+f) 2 représentants de l'Union des associations patronales genevoises; (5)
+g) 2 représentants de la Communauté genevoise d'action syndicale; (5)
+h) 1 représentant de la Fédération romande des consommateurs, section de Genève;
+i) 1 représentant de la Chambre genevoise immobilière;
+j) 1 représentant du Rassemblement pour une politique sociale du logement;
+k) 1 représentant de la Chambre de commerce, d'industrie et des services de Genève; (5)
+l) 1 représentant du service cantonal de recherche et d’information statistiques (SCRIS) du canton de Vaud;
+m) 1 représentant de la direction régionale Rhône-Alpes de l’INSEE. (4)
 2 Les membres sont nommés par le Conseil d’Etat sur proposition des départements et des organismes désignés à l’alinéa 1.
-3 La durée du mandat des membres est de 4 ans; dans la règle, leur mandat est renouvelable deux fois.
 Art. 18 Organisation
 1 Le conseil de la statistique est présidé par le directeur de l’office.
 2 L’office assure le secrétariat du conseil de la statistique.
@@ -275,12 +270,18 @@ Entrée en vigueur
 19.12.2001
 28.02.2006
 11.11.2008
+10.03.2010
+26.05.2010
 
 01.03.2002
 28.02.2006
 11.11.2008
+01.06.2010
+02.06.2010
 
 Modifications :
 1. n.t. : 15/1, 17/1
 2. n.t. : rectification selon 7C/1, B 2 05 (2, 15)
 3. n.t. : rectification selon 7C/1, B 2 05 (17/1f)
+4. n.t. : 15, 17/1; a. : 17/3
+5. n.t. : 17/1a, 17/1f, 17/1g, 17/1k
