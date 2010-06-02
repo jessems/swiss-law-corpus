@@ -4,8 +4,8 @@ sr: "0.910.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/334_326_441"
 title: "Satzung der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO) vom 16. Oktober 1945 (mit Anhang)"
 lang: "de"
-version: "1991-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/19911118/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-19911118-de-pdf-a.pdf"
+version: "2010-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/20100603/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-20100603-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 19462
 Schweizerische Annahmeurkunde hinterlegt am 19. Februar 1947
 In Kraft getreten für die Schweiz am 19. Februar 1947
 
-(Stand am 10. Mai 2005)
+(Stand am 3. Juni 2010)
 
 Präambel
 Die Staaten, welche diese Satzung in dem Entschluss annehmen, das allgemeine
@@ -113,8 +113,7 @@ Stimmen als weiteres Mitglied der Organisation jeden Staat aufnehmen, der einen
 Aufnahmeantrag gestellt und urkundlich erklärt hat, dass er die Verpflichtungen aus
 der Satzung, wie sie im Zeitpunkt der Aufnahme in Kraft ist, annimmt.
 3.3 Die Konferenz kann unter der Voraussetzung, dass die Mehrheit der Mitgliedstaaten der Organisation anwesend ist, mit Zweidrittelmehrheit der abgegebenen
-Stimmen als weiteres Mitglied jede Organisation der regionalen Wirtschaftsintegration aufnehmen, die die Kriterien von Absatz 4 erfüllt, einen Aufnahmeantrag
-gestellt und urkundlich erklärt hat, dass sie die Verpflichtungen aus der Satzung, wie
+Stimmen als weiteres Mitglied jede Organisation der regionalen Wirtschaftsintegration aufnehmen, die die Kriterien von Absatz 4 erfüllt, einen Aufnahmeantrag gestellt und urkundlich erklärt hat, dass sie die Verpflichtungen aus der Satzung, wie
 sie im Zeitpunkt der Annahme in Kraft ist, annimmt. Jede Bezugnahme dieser Satzung auf die Mitgliedstaaten gilt unter Vorbehalt der Bestimmungen von Absatz 8
 sowie anders lautender Bestimmungen ebenfalls für alle Mitgliedorganisationen.
 
@@ -155,11 +154,9 @@ geschaffenen Organe gewählt oder ernannt werden. Eine Mitgliedorganisation ist
 nicht befugt, in Organen mit beschränkter Mitgliederzahl mitzuwirken, die in den
 von der Konferenz verabschiedeten Reglementen aufgeführt sind.
 10.11 Sofern diese Satzung oder die von der Konferenz verabschiedeten Reglemente
-nichts anderes vorsehen, verfügt eine Mitgliedorganisation in Fragen ihrer
-Zuständigkeit ungeachtet von Artikel III Absatz 4 bei jeder Sitzung der
-Organisation, an der sie teilnehmen darf, über gleich viele Stimmen wie ihre
-Mitgliedstaaten, die an dieser Sitzung stimmberechtigt sind. Wenn eine
-
+nichts anderes vorsehen, verfügt eine Mitgliedorganisation in Fragen ihrer Zuständigkeit ungeachtet von Artikel III Absatz 4 bei jeder Sitzung der Organisation,
+an der sie teilnehmen darf, über gleich viele Stimmen wie ihre Mitgliedstaaten, die
+an dieser Sitzung stimmberechtigt sind. Wenn eine Mitgliedorganisation ihr Stimmrecht ausübt, üben ihre Mitgliedstaaten ihr Stimmrecht nicht aus und umgekehrt.
 4
 5
 
@@ -188,8 +185,6 @@ Eingefügt durch Ziff. 1 der am 18. Nov. 1991 angenommenen Änd. (AS 2005 2087).
 
 Landwirtschaft
 
-Mitgliedorganisation ihr Stimmrecht ausübt, üben ihre Mitgliedstaaten ihr
-Stimmrecht nicht aus und umgekehrt.
 11.12 Die Konferenz kann nach Massgabe des Absatzes 2 hinsichtlich der erforderlichen Beschlussfähigkeit und Mehrheit einzelne Hoheitsgebiete oder Gruppen von
 Hoheitsgebieten, die für die Wahrnehmung ihrer internationalen Beziehungen nicht
 selbst verantwortlich sind, als assoziierte Mitglieder der Organisation aufnehmen,
@@ -221,7 +216,9 @@ vertreten.
 Zahlung seiner Beiträge gegenüber der Organisation im Rückstand ist, hat in der
 Konferenz kein Stimmrecht, wenn der rückständige Betrag die Höhe der für die
 vorhergegangenen zwei Kalenderjahre geschuldeten Beiträge erreicht oder übersteigt. Die Konferenz kann jedoch diesem Mitgliedstaat die Ausübung des Stimmrechts gestatten, wenn sie der Überzeugung ist, dass der Zahlungsverzug auf Umständen beruht, die sich der Kontrolle des Mitgliedstaats entziehen.
-
+5. Die Konferenz kann jede internationale Organisation, deren Aufgaben mit denjenigen der Organisation verwandt sind, einladen, sich an ihren Sitzungen unter den
+von der Konferenz festgesetzten Bedingungen vertreten zu lassen. Vertreter dieser
+Organisationen haben kein Stimmrecht.
 12
 13
 14
@@ -236,9 +233,6 @@ Ernährungs- und Landwirtschaftsorganisation
 
 0.910.5
 
-5. Die Konferenz kann jede internationale Organisation, deren Aufgaben mit denjenigen der Organisation verwandt sind, einladen, sich an ihren Sitzungen unter den
-von der Konferenz festgesetzten Bedingungen vertreten zu lassen. Vertreter dieser
-Organisationen haben kein Stimmrecht.
 6. Die Konferenz tritt alle zwei Jahre zu einer ordentlichen Tagung zusammen. Sie
 kann zu einer ausserordentlichen Tagung zusammentreten,
 a)
@@ -281,6 +275,10 @@ Stellvertreter, Mitarbeiter und Berater beigeben. Der Rat kann die Bedingungen f
 die Teilnahme der Stellvertreter, Mitarbeiter und Berater an seinen Verhandlungen
 festlegen; mit der Teilnahme ist jedoch kein Stimmrecht verbunden, es sei denn,
 dass ein Stellvertreter, Mitarbeiter oder Berater den Vertreter vertritt. Ein Vertreter
+darf nur ein Ratsmitglied vertreten. Die Dauer und die sonstigen Bedingungen des
+Mandats der Ratsmitglieder richten sich nach den von der Konferenz festgelegten
+Regeln.
+2. Die Konferenz ernennt ferner einen unabhängigen Vorsitzenden des Rats.
 15
 
 Neue Fassung von der Konferenz der Ernährungs- und Landwirtschaftsorganisation der
@@ -293,10 +291,6 @@ Vereinten Nationen angenommen und in Kraft seit dem 1. Dezember 1977
 
 Landwirtschaft
 
-darf nur ein Ratsmitglied vertreten. Die Dauer und die sonstigen Bedingungen des
-Mandats der Ratsmitglieder richten sich nach den von der Konferenz festgelegten
-Regeln.
-2. Die Konferenz ernennt ferner einen unabhängigen Vorsitzenden des Rats.
 3. Der Rat besitzt die ihm von der Konferenz übertragenen Befugnisse; die Konferenz darf jedoch die in Artikel II Absätze 2 und 3, Artikel IV, Artikel VII Absatz 1,
 Artikel XII, Artikel XIII Absatz 4, Artikel XIV Absätze 1 und 6 und Artikel XX
 genannten Befugnisse nicht übertragen.
@@ -325,7 +319,9 @@ Organisation und der anderen beteiligten Organisationen angehören können, dere
 Hoheitsgebiet ganz oder teilweise in der betreffenden Region liegt.
 2. Die Konferenz, der Rat oder der von der Konferenz oder dem Rat hierzu ermächtigte Generaldirektor kann Ausschüsse und Arbeitsgruppen zur Prüfung und Berichterstattung in allen mit den Zielen der Organisation zusammenhängenden Fragen
 einsetzen; diese Ausschüsse und Arbeitsgruppen bestehen entweder aus gewählten
-16
+Mitgliedstaaten und assoziierten Mitgliedern oder aus Persönlichkeiten, die in persönlicher Eigenschaft auf Grund ihrer besonderen fachlichen Befähigung ernannt
+werden. Die Konferenz, der Rat oder der von der Konferenz oder dem Rat hierzu
+ermächtigte Generaldirektor kann ferner gemeinsam mit anderen zwischenstaatli16
 
 6
 
@@ -337,9 +333,7 @@ Ernährungs- und Landwirtschaftsorganisation
 
 0.910.5
 
-Mitgliedstaaten und assoziierten Mitgliedern oder aus Persönlichkeiten, die in persönlicher Eigenschaft auf Grund ihrer besonderen fachlichen Befähigung ernannt
-werden. Die Konferenz, der Rat oder der von der Konferenz oder dem Rat hierzu
-ermächtigte Generaldirektor kann ferner gemeinsam mit anderen zwischenstaatlichen Organisationen gemischte Ausschüsse und Arbeitsgruppen einsetzen, die
+chen Organisationen gemischte Ausschüsse und Arbeitsgruppen einsetzen, die
 entweder aus ausgewählten Mitgliedstaaten und assoziierten Mitgliedern der Organisation und der anderen beteiligten Organisationen oder aus in persönlicher Eigenschaft ernannten Persönlichkeiten bestehen. Die ausgewählten Mitgliedstaaten und
 assoziierten Mitglieder werden, soweit die Organisation betroffen ist, entweder von
 der Konferenz oder dem Rat oder, wenn die Konferenz oder der Rat dies beschliesst,
@@ -365,7 +359,9 @@ assoziierten Mitgliedern einberufen. Die Konferenz, der Rat oder der Generaldire
 Art und Weise der Teilnahme von ihnen festgesetzt wird.
 6. Ist der Generaldirektor davon überzeugt, dass unverzügliches Handeln erforderlich ist, so kann er die Ausschüsse und Arbeitsgruppen einsetzen und die
 Konferenzen, Arbeitsgruppen und Konsultationsgruppen einberufen, die in den
-Absätzen 2 und 5 vorgesehen sind. Er notifiziert diese Massnahmen den Mitglied17
+Absätzen 2 und 5 vorgesehen sind. Er notifiziert diese Massnahmen den Mitgliedstaaten und assoziierten Mitgliedern und erstattet auf der nächsten Tagung des Rates
+darüber Bericht.
+7. Assoziierte Mitglieder, die Mitglieder der Kommissionen, Ausschüsse oder Arbeitsgruppen oder Teilnehmer der Konferenzen, Arbeitsgruppen oder Konsultations17
 
 Neue Fassung von der Konferenz der Ernährungs- und Landwirtschaftsorganisation der
 Vereinten Nationen angenommen und in Kraft seit dem 27. November 1975
@@ -377,12 +373,10 @@ Vereinten Nationen angenommen und in Kraft seit dem 27. November 1975
 
 Landwirtschaft
 
-staaten und assoziierten Mitgliedern und erstattet auf der nächsten Tagung des Rates
-darüber Bericht.
-7. Assoziierte Mitglieder, die Mitglieder der Kommissionen, Ausschüsse oder
-Arbeitsgruppen oder Teilnehmer der Konferenzen, Arbeitsgruppen oder Konsultationsgruppen sind, auf die in den Absätzen 1, 2 und 5 Bezug genommen wird,
-haben das Recht, sich an den Beratungen dieser Kommissionen, Ausschüsse, Konferenzen, Arbeitsgruppen und Konsultationsgruppen zu beteiligen, sie können jedoch
-keine Funktion ausüben und haben kein Stimmrecht.
+gruppen sind, auf die in den Absätzen 1, 2 und 5 Bezug genommen wird, haben das
+Recht, sich an den Beratungen dieser Kommissionen, Ausschüsse, Konferenzen,
+Arbeitsgruppen und Konsultationsgruppen zu beteiligen, sie können jedoch keine
+Funktion ausüben und haben kein Stimmrecht.
 Art. VII
 
 Der Generaldirektor
@@ -410,6 +404,9 @@ Das Personal
 Konferenz angenommenen Verfahrensregel ernannt.
 2. Das Personal der Organisation ist dem Generaldirektor verantwortlich. Die Verantwortung dieser Bediensteten ist ausschliesslich internationaler Art; bei der Wahrnehmung ihrer Aufgaben dürfen sie von einer Stelle ausserhalb der Organisation
 Weisungen weder erbitten noch entgegennehmen. Die Mitgliedstaaten und die
+assoziierten Mitglieder verpflichten sich, den internationalen Charakter der Verantwortung der Bediensteten in vollem Umfang zu achten und nicht zu versuchen, ihre
+Staatsangehörigen bei der Wahrnehmung ihrer Aufgaben zu beeinflussen.
+
 18
 
 19
@@ -427,8 +424,6 @@ Ernährungs- und Landwirtschaftsorganisation
 
 0.910.5
 
-assoziierten Mitglieder verpflichten sich, den internationalen Charakter der Verantwortung der Bediensteten in vollem Umfang zu achten und nicht zu versuchen, ihre
-Staatsangehörigen bei der Wahrnehmung ihrer Aufgaben zu beeinflussen.
 3. Bei der Ernennung der Bediensteten hat der Generaldirektor zu berücksichtigen,
 dass es wichtig ist, die Auswahl des Personals auf möglichst breiter geographischer
 Grundlage vorzunehmen; hierbei ist jedoch die Gewährleistung eines Höchstmasses
@@ -465,6 +460,7 @@ sind, sowie die Form, in der sie zu unterbreiten sind.
 einem durch die Konferenz, den Rat oder den Generaldirektor bestimmten Zeitpunkt
 und in der von ihnen bezeichneten Form andere Auskünfte, Berichte oder Dokumente über Fragen, die in den Kompetenzbereich der Organisation fallen, zu unterbreiten, inbegriffen Berichte über Massnahmen, die getroffen wurden, um Resolutionen
 oder Empfehlungen der Konferenz zu verwirklichen.
+
 9
 
 0.910.5
@@ -535,31 +531,25 @@ sind der Konferenz oder dem Rat von dem Generaldirektor namens einer
 von Mitgliedstaaten beschickten Fachtagung oder -konferenz vorzulegen, die
 bei der Ausarbeitung des Übereinkommens- oder Abkommensentwurfs mitgewirkt und vorgeschlagen hat, ihn den beteiligten Mitgliedstaaten zur Annahme zu unterbreiten;
 
-b) 21 haben Bestimmungen darüber zu enthalten, welche Mitgliedstaaten der
-Organisation, welche Nichtmitgliedstaaten, die Mitglieder der Vereinten
-Nationen, irgendeiner der Spezialorganisationen oder der Internationalen
-Atomenergie-Agentur sind, und welche Organisationen der regionalen Wirtschaftsintegration, einschliesslich der Mitgliedorganisationen, denen ihre
-Mitgliedstaaten Befugnisse übertragen haben für Fragen, die unter die Übereinkommen, Abkommen, Zusatz-Übereinkommen oder –Abkommen fallen,
-einschliesslich der Befugnis, Verträge über solche Fragen abzuschliessen,
-Vertragspartei werden können und wie viele Mitgliedstaaten das betreffende
+b) 21 haben Bestimmungen darüber zu enthalten, welche Mitgliedstaaten der Organisation, welche Nichtmitgliedstaaten, die Mitglieder der Vereinten Nationen, irgendeiner der Spezialorganisationen oder der Internationalen Atomenergie-Agentur sind, und welche Organisationen der regionalen
+Wirtschaftsintegration, einschliesslich der Mitgliedorganisationen, denen ihre Mitgliedstaaten Befugnisse übertragen haben für Fragen, die unter die
 Übereinkommen, Abkommen, Zusatz-Übereinkommen oder -Abkommen
-annehmen müssen, damit es in Kraft tritt; dadurch soll sichergestellt werden,
-dass eine solche Übereinkunft tatsächlich zur Verwirklichung der darin angestrebten Ziele beiträgt. Werden durch ein Übereinkommen, Abkommen,
-Zusatz-Übereinkommen oder –Abkommen Kommissionen oder Ausschüsse
-eingesetzt, so ist für die Beteiligung von Nichtmitgliedstaaten der Organisation, die Mitglieder der Vereinten Nationen, irgendeiner der Spezialorganisationen oder der Internationalen Atomenergie-Agentur sind, sowie von
-Organisationen der regionalen Wirtschaftsintegration, mit Ausnahme der
-Mitgliedorganisationen, ausserdem die vorherige Zustimmung von mindestens zwei Dritteln der Mitglieder dieser Kommissionen oder Ausschüsse
-erforderlich;
-c) 22 Sieht ein Übereinkommen, Abkommen, Zusatz-Übereinkommen oder –
-Abkommen vor, dass eine Mitgliedorganisation oder eine Organisation der
-regionalen Wirtschaftsintegration, die keine Mitgliedorganisation ist, Vertragspartei werden kann, so muss es die Stimmrechte dieser Organisationen
-und die übrigen Einzelheiten ihrer Teilnahme festlegen. Ein solches Übereinkommen, Abkommen, Zusatz-Übereinkommen oder –Abkommen muss
-festhalten, dass die Organisation in allen Organen, die aufgrund des Übereinkommens, Abkommens, Zusatz-Übereinkommens oder –Abkommens
-errichtet werden, nur über eine Stimme verfügt, dass sie aber in Bezug auf
-die Mitwirkung in diesen Organen über dieselben Rechte verfügt wie die
-Mitgliedstaaten, die Vertragsparteien dieses Übereinkommens, Abkommens,
-Zusatz-Übereinkommens oder –Abkommens sind, wenn die Mitgliedstaaten
-der betreffenden Organisation nicht Vertragsparteien dieses Übereinkommens, Abkommens, Zusatz-Übereinkommens oder –Abkommens sind und
+fallen, einschliesslich der Befugnis, Verträge über solche Fragen abzuschliessen, Vertragspartei werden können und wie viele Mitgliedstaaten das
+betreffende Übereinkommen, Abkommen, Zusatz-Übereinkommen oder Abkommen annehmen müssen, damit es in Kraft tritt; dadurch soll sichergestellt werden, dass eine solche Übereinkunft tatsächlich zur Verwirklichung
+der darin angestrebten Ziele beiträgt. Werden durch ein Übereinkommen,
+Abkommen, Zusatz-Übereinkommen oder -Abkommen Kommissionen oder
+Ausschüsse eingesetzt, so ist für die Beteiligung von Nichtmitgliedstaaten
+der Organisation, die Mitglieder der Vereinten Nationen, irgendeiner der
+Spezialorganisationen oder der Internationalen Atomenergie-Agentur sind,
+sowie von Organisationen der regionalen Wirtschaftsintegration, mit Ausnahme der Mitgliedorganisationen, ausserdem die vorherige Zustimmung
+von mindestens zwei Dritteln der Mitglieder dieser Kommissionen oder
+Ausschüsse erforderlich;
+c) 22 Sieht ein Übereinkommen, Abkommen, Zusatz-Übereinkommen oder -Abkommen vor, dass eine Mitgliedorganisation oder eine Organisation der regionalen Wirtschaftsintegration, die keine Mitgliedorganisation ist, Vertragspartei werden kann, so muss es die Stimmrechte dieser Organisationen
+und die übrigen Einzelheiten ihrer Teilnahme festlegen. Ein solches Übereinkommen, Abkommen, Zusatz-Übereinkommen oder -Abkommen muss
+festhalten, dass die Organisation in allen Organen, die aufgrund des Übereinkommens, Abkommens, Zusatz-Übereinkommens oder -Abkommens errichtet werden, nur über eine Stimme verfügt, dass sie aber in Bezug auf die
+Mitwirkung in diesen Organen über dieselben Rechte verfügt wie die Mitgliedstaaten, die Vertragsparteien dieses Übereinkommens, Abkommens,
+Zusatz-Übereinkommens oder -Abkommens sind, wenn die Mitgliedstaaten
+der betreffenden Organisation nicht Vertragsparteien dieses Übereinkommens, Abkommens, Zusatz-Übereinkommens oder -Abkommens sind und
 die übrigen Parteien nur ein einziges Stimmrecht ausüben;
 
 21
@@ -593,9 +583,9 @@ Abschriften
 dieser
 Übereinkommen,
 Abkommen,
-ZusatzÜbereinkommen oder –Abkommen und übermittelt eine Abschrift jedem Mitgliedstaat der Organisation sowie allen Nichtmitgliedstaaten und Organisationen der
+ZusatzÜbereinkommen oder -Abkommen und übermittelt eine Abschrift jedem Mitgliedstaat der Organisation sowie allen Nichtmitgliedstaaten und Organisationen der
 regionalen Wirtschaftsintegration, die Vertragsparteien eines Übereinkommens,
-Abkommens, Zusatz-Übereinkommens oder –Abkommens werden.24
+Abkommens, Zusatz-Übereinkommens oder -Abkommens werden.24
 Art. XV
 
 Abkommen zwischen der Organisation und Mitgliedstaaten
@@ -807,17 +797,18 @@ Vereinigte Staaten von Amerika
 
 Ernährungs- und Landwirtschaftsorganisation
 
-Geltungsbereich am 11 März 2005
+Geltungsbereich am 3. Juni 201027
 Vertragsstaaten
 
-Annahme
+Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -830,6 +821,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien
 Belize
 Benin
@@ -846,24 +838,18 @@ Chinaa
 Costa Rica
 Côte d’Ivoire
 Dänemark
+Färöera
 Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador
-Eritrea
-Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
-Fidschi
-Finnland
 
 1. Dezember 1949
 16. Oktober
 1945
 12. November 1973
 19. November 1963
+17. November 2007
 14. November 1977
 7. November 1983
 7. November 1981
@@ -879,6 +865,7 @@ Finnland
 8. November 1971
 12. November 1973
 6. November 1967
+19. November 2005
 16. Oktober
 1945
 7. November 1983
@@ -900,25 +887,13 @@ Finnland
 7. April
 1948
 9. November 1961
-16. Oktober
-1945
-27. November 1950
-12. November 1979
-16. Oktober
-1945
-14. November 1977
-16. Oktober
-1945
-19. August
-1947
-8. November 1993
-11. November 1991
 
 1. Dezember 1949
 16. Oktober
 1945
 12. November 1973
 19. November 1963
+17. November 2007
 14. November 1977
 7. November 1983
 7. November 1981
@@ -934,6 +909,7 @@ Finnland
 8. November 1971
 12. November 1973
 6. November 1967
+19. November 2005
 16. Oktober
 1945
 7. November 1983
@@ -955,29 +931,26 @@ Finnland
 7. April
 1948
 9. November 1961
-16. Oktober
-1945
+
+17. November 2007
 27. November 1950
 12. November 1979
 16. Oktober
 1945
 14. November 1977
+
+17. November 2007
+27. November 1950
+12. November 1979
 16. Oktober
 1945
-19. August
-1947
-8. November 1993
-11. November 1991
+14. November 1977
 
-26. November 1991
-8. November 1971
-27. August
-1947
+27
 
-26. November 1991
-8. November 1971
-27. August
-1947
+AS 2005 2090 und 2010 3263. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
 17
 
 0.910.5
@@ -986,10 +959,17 @@ Landwirtschaft
 
 Vertragsstaaten
 
-Annahme
+Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Ecuador
+El Salvador
+Eritrea
+Estland
+Europäische Union
+Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -1027,16 +1007,17 @@ Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Laos
-Lesotho
-Lettland
-Libanon
 
+16. Oktober
+1945
+19. August
+1947
+8. November 1993
+11. November 1991
+26. November 1991
+8. November 1971
+27. August
+1947
 16. Oktober
 1945
 9. November 1961
@@ -1091,18 +1072,17 @@ Libanon
 14. November 1977
 9. November 1961
 9. November 1961
-14. November 1977
-25. November 1949
-8. November 1993
-19. Oktober
-1945
-9. November 1961
-21. November 1951
-7. November 1966
-11. November 1991
-27. Oktober
-1945
 
+16. Oktober
+1945
+19. August
+1947
+8. November 1993
+11. November 1991
+26. November 1991
+8. November 1971
+27. August
+1947
 16. Oktober
 1945
 9. November 1961
@@ -1157,17 +1137,6 @@ Libanon
 14. November 1977
 9. November 1961
 9. November 1961
-14. November 1977
-25. November 1949
-8. November 1993
-19. Oktober
-1945
-9. November 1961
-21. November 1951
-7. November 1966
-11. November 1991
-27. Oktober
-1945
 
 18
 
@@ -1177,10 +1146,19 @@ Ernährungs- und Landwirtschaftsorganisation
 
 Vertragsstaaten
 
-Annahme
+Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
 Liberia
 Libyen
 Litauen
@@ -1201,6 +1179,7 @@ Mikronesien
 Moldau
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1216,18 +1195,18 @@ Niue
 Norwegen
 Oman
 Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polena
-Portugal
-Ruanda
-Rumänien
 
+14. November 1977
+25. November 1949
+8. November 1993
+19. Oktober
+1945
+9. November 1961
+21. November 1951
+7. November 1966
+11. November 1991
+27. Oktober
+1945
 16. Oktober
 1945
 24. November 1953
@@ -1254,6 +1233,7 @@ Rumänien
 1995
 2. November 2001
 12. November 1973
+17. November 2007
 14. November 1977
 11. September 1947
 14. November 1977
@@ -1275,22 +1255,18 @@ Rumänien
 8. November 1971
 27. August
 1947
-7. September 1947
-12. November 1999
-16. Oktober
-1945
-8. November 1975
-30. Oktober
-1945
-17. Juni
-1952
-16. Oktober
-1945
-9. November 1957
-11. September 1946
-19. November 1963
-9. November 1961
 
+14. November 1977
+25. November 1949
+8. November 1993
+19. Oktober
+1945
+9. November 1961
+21. November 1951
+7. November 1966
+11. November 1991
+27. Oktober
+1945
 16. Oktober
 1945
 24. November 1953
@@ -1318,6 +1294,7 @@ Rumänien
 1995
 2. November 2001
 12. November 1973
+17. November 2007
 14. November 1977
 11. September 1947
 14. November 1977
@@ -1339,22 +1316,7 @@ Rumänien
 8. November 1971
 27. August
 1947
-7. September 1947
-12. Januar
-1999
-16. Oktober
-1945
-8. November 1975
-30. Oktober
-1945
-17. Juni
-1952
-16. Oktober
-1945
-9. November 1957
-11. September 1946
-19. November 1963
-9. November 1961
+
 19
 
 0.910.5
@@ -1363,10 +1325,22 @@ Landwirtschaft
 
 Vertragsstaaten
 
-Annahme
+Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polena
+Portugal
+Ruanda
+Rumänien
+Russland
 Salomoninseln
 Sambia
 Samoa
@@ -1376,7 +1350,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1400,20 +1374,24 @@ Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Turkmenistan
-Tuvalu
-Uganda
-Ukraine
-Ungarna
-Uruguay
-Usbekistan
-Vanuatu
-Venezuela
 
+7. September 1947
+12. November 1999
+16. Oktober
+1945
+8. November 1975
+30. Oktober
+1945
+17. Juni
+1952
+16. Oktober
+1945
+9. November 1957
+11. September 1946
+19. November 1963
+9. November 1961
+11. April
+2006
 11. November 1985
 22. November 1965
 12. November 1979
@@ -1456,23 +1434,25 @@ Venezuela
 1960
 7. November 1981
 19. November 1963
-9. November 1961
-8. November 1993
-25. November 1955
-6. April
-1948
-20. Oktober
-1995
-29. November 2003
-19. November 1963
-29. November 2003
-6. November 1967
-30. November 1945
-2. November 2001
-7. November 1983
+
+7. September 1947
+12. Januar
+1999
 16. Oktober
 1945
-
+8. November 1975
+30. Oktober
+1945
+17. Juni
+1952
+16. Oktober
+1945
+9. November 1957
+11. September 1946
+19. November 1963
+9. November 1961
+11. April
+2006
 11. November 1985
 22. November 1965
 12. November 1979
@@ -1515,22 +1495,6 @@ Venezuela
 1960
 7. November 1981
 19. November 1963
-9. November 1961
-8. November 1993
-25. November 1955
-6. April
-1948
-20. Oktober
-1995
-29. November 2003
-19. November 1963
-29. November 2003
-6. November 1967
-30. November 1945
-2. November 2001
-7. November 1983
-16. Oktober
-1945
 
 20
 
@@ -1540,17 +1504,46 @@ Ernährungs- und Landwirtschaftsorganisation
 
 Vertragsstaaten
 
-Annahme
+Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Ungarnb
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreichb
+Vereinigtes Königreichc
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+9. November 1961
+8. November 1993
+25. November 1955
+6. April
+1948
+20. Oktober
+1995
+29. November 2003
+19. November 1963
+29. November 2003
+6. November 1967
+30. November 1945
+2. November 2001
+7. November 1983
+16. Oktober
+1945
 12. November 1973
 16. Oktober
 1945
@@ -1560,6 +1553,22 @@ Zypern
 9. November 1961
 14. September 1960
 
+9. November 1961
+8. November 1993
+25. November 1955
+6. April
+1948
+20. Oktober
+1995
+29. November 2003
+19. November 1963
+29. November 2003
+6. November 1967
+30. November 1945
+2. November 2001
+7. November 1983
+16. Oktober
+1945
 12. November 1973
 16. Oktober
 1945
@@ -1570,9 +1579,11 @@ Zypern
 14. September 1960
 
 a
-
 b
 
+c
+
+Assoziiertes Mitglied
 China und Polen, als ursprüngliche Mitglieder der FAO, sowie Ungarn, das der
 Organisation 1946 beigetreten war, sind der Organisation, nachdem sie sich von ihr
 zurückgezogen hatten, wieder beigetreten.

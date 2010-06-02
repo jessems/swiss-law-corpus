@@ -4,8 +4,8 @@ sr: "0.910.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/334_326_441"
 title: "Acte constitutif de l'Organisation des Nations Unies pour l'Alimentation et l'Agriculture (FAO) du 16 octobre 1945 (avec annexe)"
 lang: "fr"
-version: "1991-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/19911118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-19911118-fr-pdf-a.pdf"
+version: "2010-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/334_326_441/20100603/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-334_326_441-20100603-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 19 décembre 19461
 Instrument d’acceptation déposé par la Suisse le 19 février 1947
 Entré en vigueur pour la Suisse le 19 février 1947
 
-(Etat le 10 mai 2005)
+(Etat le 3
+
+juin 2010)
 
 Préambule
 Les Etats qui adhérent au présent Acte, résolus à développer le bien-être général par
@@ -114,23 +116,21 @@ d’admettre à la qualité de membre de l’Organisation toute organisation d�
 déposé une demande d’admission accompagnée d’un instrument officiel par lequel
 elle accepte les obligations de l’Acte constitutif en vigueur au moment de l’admission. Sous réserve des dispositions du par. 8 du présent article, toute référence faite
 dans le présent Acte constitutif aux Etats Membres s’applique également à toute Organisation Membre, sauf dispositions contraires.
-4.4 Pour pouvoir demander son admission à l’Organisation en qualité de membre au
-titre du par. 3 du présent article, une organisation d’intégration économique régionale doit être composée d’Etats souverains dont une majorité sont membres de
 
 2
 3
-4
 
 2
 
 Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
-Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 
 Organisation pour l’Alimentation et l’Agriculture
 
 0.910.5
 
+4.4 Pour pouvoir demander son admission à l’Organisation en qualité de membre au
+titre du par. 3 du présent article, une organisation d’intégration économique régionale doit être composée d’Etats souverains dont une majorité sont membres de
 l’Organisation et doit posséder des compétences transférées5 par ses Etats Membres
 pour un éventail de questions qui sont du ressort de l’Organisation, y compris le
 pouvoir de prendre des décisions sur ces questions qui engagent ses Etats Membres.
@@ -155,9 +155,7 @@ règlements adoptés par la Conférence.
 les règles adoptées par la Conférence et nonobstant le par. 4 de l’art. III, une Organisation Membre peut disposer, pour les questions relevant de sa compétence, dans
 toute réunion de l’Organisation à laquelle elle est habilitée à participer, d’un nombre
 de voix égal au nombre de ses Etats Membres habilités à voter à cette réunion.
-Lorsqu’une Organisation Membre exerce son droit de vote, ses Etats Membres
-n’exercent pas le leur et inversement.
-
+4
 5
 
 6
@@ -167,9 +165,11 @@ n’exercent pas le leur et inversement.
 10
 11
 
-Le terme «transfert de compétence» pour une question donnée comprend le transfert du
-pouvoir des Etats Membres de conclure des traités et signifie que, pour cette question, le
-pouvoir est totalement transféré et que les Etats Membres ne conservent aucun pouvoir résiduel.
+Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
+Le terme «transfert de compétence» pour une question donnée comprend le transfert
+du pouvoir des Etats Membres de conclure des traités et signifie que, pour cette question,
+le pouvoir est totalement transféré et que les Etats Membres ne conservent aucun pouvoir
+résiduel.
 Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
@@ -183,6 +183,8 @@ Introduit par le ch. 1 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 
 Agriculture
 
+Lorsqu’une Organisation Membre exerce son droit de vote, ses Etats Membres
+n’exercent pas le leur et inversement.
 11.12 La Conférence peut, sous réserve des conditions de majorité et de quorum
 énoncées au paragraphe précédent, admettre à la qualité de Membre associé à
 l’Organisation tout territoire ou groupe de territoires n’ayant pas la responsabilité de
@@ -217,9 +219,6 @@ où un suppléant, un adjoint ou un conseiller remplace le délégué.
 le paiement de sa contribution à l’Organisation ne peut participer aux scrutins de la
 Conférence si le montant de ses arriérés est égal ou supérieur à la contribution due
 par lui pour les deux années civiles précédentes. La Conférence peut néanmoins autoriser ce Membre à voter si elle constate que le défaut de paiement est dû à des circonstances indépendantes de sa volonté.
-5. La Conférence peut inviter les organisations internationales dont les activités
-s’exercent dans des domaines connexes à ceux de l’Organisation à se faire représenter à ses sessions dans les conditions fixées par la Conférence. Les représentants
-de ces organisations n’ont pas le droit de vote.
 
 12
 13
@@ -235,6 +234,9 @@ Organisation pour l’Alimentation et l’Agriculture
 
 0.910.5
 
+5. La Conférence peut inviter les organisations internationales dont les activités
+s’exercent dans des domaines connexes à ceux de l’Organisation à se faire représenter à ses sessions dans les conditions fixées par la Conférence. Les représentants
+de ces organisations n’ont pas le droit de vote.
 6. La Conférence se réunit tous les deux ans en session ordinaire. Toutefois, elle
 peut se réunir en session extraordinaire:
 a)
@@ -273,9 +275,6 @@ chacun que d’une voix. Chaque Membre du Conseil peut en outre faire accompagne
 son représentant de suppléants, d’adjoints et de conseillers. Le Conseil fixe les
 conditions dans lesquelles les suppléants, adjoints et conseillers participent aux débats; toutefois cette participation ne comporte pas le droit de vote, sauf dans le cas
 où un suppléant, un adjoint ou un conseiller remplace le représentant. Aucun représentant ne peut représenter plus d’un Membre du Conseil. Les règles relatives à la
-durée et aux autres conditions d’exercice du mandat des Membres du Conseil sont
-fixées par la Conférence.
-2. La Conférence nomme, en outre, un Président du Conseil, indépendant.
 15
 16
 
@@ -289,6 +288,9 @@ l’Alimentation et l’Agriculture, en vigueur depuis le 1er déc. 1977 (RO 198
 
 Agriculture
 
+durée et aux autres conditions d’exercice du mandat des Membres du Conseil sont
+fixées par la Conférence.
+2. La Conférence nomme, en outre, un Président du Conseil, indépendant.
 3. Le Conseil détient les pouvoirs que lui délègue la Conférence; toutefois cette délégation ne s’étend pas aux pouvoirs énoncés aux par. 2 et 3 de l’art. II, à l’art. IV,
 au par. 1 de l’art. VII, à l’art. XII, au par. 4 de l’art. XIII, aux par. 1 et 6 de l’art.
 XIV et à l’art. XX du présent Acte.
@@ -324,10 +326,6 @@ composent soit d’Etats Membres et de Membres associés choisis, soit d’indiv
 désignés à titre personnel en raison de leur compétence technique particulière. La
 Conférence, le Conseil ou, dans le cadre d’une autorisation de la Conférence ou du
 Conseil, le Directeur général, peuvent également établir, conjointement avec
-d’autres organisations intergouvernementales, des comités et des groupes de travail
-mixtes composés soit d’Etats Membres et de Membres associés de l’Organisation et
-des autres organisations intéressées, soit d’individus désignés à titre personnel. Les
-Etats Membres et Membres associés choisis sont désignés, en ce qui concerne
 17
 
 6
@@ -339,6 +337,10 @@ Organisation pour l’Alimentation et l’Agriculture
 
 0.910.5
 
+d’autres organisations intergouvernementales, des comités et des groupes de travail
+mixtes composés soit d’Etats Membres et de Membres associés de l’Organisation et
+des autres organisations intéressées, soit d’individus désignés à titre personnel. Les
+Etats Membres et Membres associés choisis sont désignés, en ce qui concerne
 l’Organisation, soit par la Conférence ou le Conseil, soit par le Directeur général si
 la Conférence ou le Conseil en décide ainsi. Les individus nommés à titre personnel
 sont désignés, en ce qui concerne l’Organisation, soit par la Conférence, le Conseil,
@@ -370,10 +372,6 @@ peut établir les comités et groupes de travail et convoquer les conférences, 
 de travail et consultations prévus aux par. 2 et 5 ci-dessus. Il porte ces mesures à la
 connaissance des Etats Membres et des Membres associés et fait rapport à ce sujet à
 la session suivante du Conseil.
-7. Les Membres associés qui font partie des commissions, comités ou groupes de
-travail ou qui participent aux conférences, groupes de travail ou consultations dont il
-est question aux par. 1, 2 et 5 ci-dessus, ont le droit de prendre part aux délibérations
-des commissions, comités, conférences, groupes de travail et consultations en question, mais ils ne peuvent y exercer de fonctions et n’ont pas le droit de vote.
 
 18
 
@@ -383,9 +381,14 @@ l’Alimentation et l’Agriculture, en vigueur depuis le 27 nov. 1975 (RO 1976 
 7
 
 0.910.5
-Art. VII
 
 Agriculture
+
+7. Les Membres associés qui font partie des commissions, comités ou groupes de
+travail ou qui participent aux conférences, groupes de travail ou consultations dont il
+est question aux par. 1, 2 et 5 ci-dessus, ont le droit de prendre part aux délibérations
+des commissions, comités, conférences, groupes de travail et consultations en question, mais ils ne peuvent y exercer de fonctions et n’ont pas le droit de vote.
+Art. VII
 
 Directeur général
 
@@ -416,11 +419,6 @@ l’Organisation. Les Etats Membres et les Membres associés s’engagent à res
 pleinement le caractère international des fonctions incombant au personnel et à
 n’exercer aucune influence à l’égard d’un quelconque de leurs nationaux, dans
 l’exercice desdites fonctions.
-3. Dans le choix des membres du personnel, le Directeur général doit, compte tenu
-de l’importance primordiale de s’assurer les services de personnes présentant les
-plus hautes qualités de travail et de compétence technique, ne pas perdre de vue
-l’intérêt d’un recrutement établi selon une répartition géographique aussi large que
-possible.
 
 19
 20
@@ -438,6 +436,11 @@ Organisation pour l’Alimentation et l’Agriculture
 
 0.910.5
 
+3. Dans le choix des membres du personnel, le Directeur général doit, compte tenu
+de l’importance primordiale de s’assurer les services de personnes présentant les
+plus hautes qualités de travail et de compétence technique, ne pas perdre de vue
+l’intérêt d’un recrutement établi selon une répartition géographique aussi large que
+possible.
 4. Chacun des Etats Membres et des Membres associés s’engage, dans toute la mesure où sa procédure constitutionnelle le lui permet, à octroyer au Directeur général
 et au personnel de direction les privilèges et immunités diplomatiques, et aux autres
 membres du personnel, toutes facilités et immunités d’usage pour le personnel non
@@ -472,6 +475,13 @@ fournis.
 et sous telle forme qu’indiquera la Conférence, le Conseil ou le Directeur général,
 d’autres renseignements, rapports ou documents portant sur les questions qui relèvent de la compétence de l’Organisation, y compris des rapports sur les mesures
 prises pour donner suite aux résolutions ou recommandations de la Conférence.
+
+9
+
+0.910.5
+
+Agriculture
+
 Art. XII
 
 Relations avec les Nations Unies
@@ -480,16 +490,6 @@ Relations avec les Nations Unies
 Unies22.
 2. Les accords déterminant les rapports entre l’Organisation et les Nations Unies
 sont soumis à l’approbation de la Conférence.
-22
-
-RS 0.120
-
-9
-
-0.910.5
-
-Agriculture
-
 Art. XIII
 
 Coopération avec les organisations et les personnes privées
@@ -517,6 +517,11 @@ l’agriculture.
 2. Le Conseil, suivant une procédure à adopter par la Conférence, peut, à condition
 que les deux tiers de ses Membres y soient favorables, approuver et soumettre à
 l’examen des Etats Membres:
+
+22
+
+10
+
 a)
 
 des accords relatifs à l’alimentation et à l’agriculture qui intéressent spécialement les Etats Membres de zones géographiques déterminées par ces
@@ -526,7 +531,13 @@ b)
 
 des conventions ou accords complémentaires destinés à assurer l’application
 de tout accord ou convention entrés en vigueur en vertu des dispositions des
-par. 1 ou 2a.
+par. 1 ou 2 a.
+
+RS 0.120
+
+Organisation pour l’Alimentation et l’Agriculture
+
+0.910.5
 
 3. Les conventions et accords et les conventions et accords complémentaires:
 a)
@@ -537,16 +548,6 @@ Etats Membres qui a aidé à établir le projet de convention ou d’accord et
 proposé qu’il soit soumis aux Etats Membres intéressés en vue de leur adhésion;
 
 b)23 précisent quels Etats Membres de l’Organisation et Etats non membres faisant partie de l’Organisation des Nations Unies, de l’une quelconque des institutions spécialisées ou de l’Agence internationale de l’énergie atomique, et
-23
-
-10
-
-Nouvelle teneur selon le ch. 3 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
-
-Organisation pour l’Alimentation et l’Agriculture
-
-0.910.5
-
 quelles organisations d’intégration économique régionale, y compris les Organisations Membres, auxquelles leurs Etats Membres ont transféré des
 compétences sur les questions entrant dans le cadre des conventions, accords, conventions ou accords complémentaires, y compris le pouvoir de
 conclure des traités relatifs à de telles questions, peuvent y adhérer et combien d’Etats Membres doivent adhéré pour la convention, l’accord, la
@@ -569,20 +570,12 @@ ou accord complémentaires, mais jouit de droits égaux à ceux des Etats
 Membres parties auxdits convention, accord, convention ou accord complémentaires en ce qui concerne la participation à ces organes;
 d)25 ne doivent pas entraîner pour les Etats Membres qui n’y sont pas parties
 d’obligations financières autres que leur contribution au budget de l’Organisation, telle qu’elle est prévue au par. 2 de l’art. XVIII du présent Acte.
-4. Toute convention, tout accord, toute convention ou tout accord complémentaires
-approuvés par la Conférence ou le Conseil en vue de leur soumission aux Etats
-Membres entrent en vigueur, pour chaque partie contractante, de la manière prescrite
-par la convention, l’accord, la convention ou l’accord complémentaires.
-5. En ce qui concerne les Membres associés, les conventions, accords, conventions
-et accords complémentaires sont soumis à l’autorité qui est responsable de la
-conduite des relations internationales du Membre associé intéressé.
-6. La Conférence adopte les règles à suivre pour assurer toute consultation utile
-avec les gouvernements et toute préparation technique appropriée avant l’examen,
-par la Conférence ou par le Conseil, des propositions de conventions, d’accords, de
-conventions et d’accords complémentaires.
+
+23
 24
 25
 
+Nouvelle teneur selon le ch. 3 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 Introduit par le ch. 4 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
 Anciennement let. c.
 
@@ -592,6 +585,16 @@ Anciennement let. c.
 
 Agriculture
 
+4. Toute convention, tout accord, toute convention ou tout accord complémentaires
+approuvés par la Conférence ou le Conseil en vue de leur soumission aux Etats
+Membres entrent en vigueur, pour chaque partie contractante, de la manière prescrite
+par la convention, l’accord, la convention ou l’accord complémentaires.
+5. En ce qui concerne les Membres associés, les conventions, accords, conventions
+et accords complémentaires sont soumis à l’autorité qui est responsable de la conduite des relations internationales du Membre associé intéressé.
+6. La Conférence adopte les règles à suivre pour assurer toute consultation utile
+avec les gouvernements et toute préparation technique appropriée avant l’examen,
+par la Conférence ou par le Conseil, des propositions de conventions, d’accords, de
+conventions et d’accords complémentaires.
 7. Deux exemplaires, rédigés dans la langue ou les langues faisant foi, de toute
 convention, de tout accord, ou de toute convention ou tout accord complémentaires
 approuvés par la Conférence ou par le Conseil, sont authentifiés par apposition des
@@ -614,7 +617,19 @@ de semblables accords sous réserve des dispositions du par. 3 ci-après.
 approbation préalable par la Conférence, décidée à la majorité des deux tiers des
 suffrages exprimés. La Conférence peut, dans un cas ou des cas particuliers, déléguer au Conseil le pouvoir d’approuver ces accords à la majorité des deux tiers au
 moins de ses membres.
+
+26
+
+12
+
+Nouvelle teneur de la phrase selon le ch. 6 de l’amendement adopté le 18 nov. 1991
+(RO 2005 2087).
+
+Organisation pour l’Alimentation et l’Agriculture
+
 Art. XVI
+
+0.910.5
 
 Statut juridique
 
@@ -627,21 +642,7 @@ exemptions fiscales.
 3. La Conférence prend les dispositions nécessaires pour soumettre à une juridiction
 administrative les conflits relatifs aux conditions de nomination et d’emploi des
 membres du personnel.
-
-26
-27
-
-12
-
-Nouvelle teneur de la phrase selon le ch. 6 de l’amendement adopté le 18 nov. 1991
-(RO 2005 2087).
-Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
-
-Organisation pour l’Alimentation et l’Agriculture
-
 Art. XVII
-
-0.910.5
 
 Interprétation de l’Acte constitutif et règlement des questions
 juridiques
@@ -668,6 +669,16 @@ Membres associés.
 4. L’exercice financier de l’Organisation est constitué par les deux années civiles
 qui suivent la date normale de la session ordinaire de la Conférence, à moins que
 celle-ci n’en décide autrement.
+27
+
+Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
+
+13
+
+0.910.5
+
+Agriculture
+
 5. Les décisions relatives au montant du budget sont prises à la majorité des deux
 tiers des suffrages exprimés.
 6.28 Une Organisation Membre n’est pas tenue de contribuer au budget selon les termes du par. 2 du présent article, mais verse à l’Organisation une somme à déterminer par la Conférence afin de couvrir les dépenses administratives et autres découlant de son statut de membre de l’Organisation. Une Organisation Membre ne prend
@@ -679,16 +690,6 @@ Retrait des Etats Membres et des Membres associés
 Après un délai de quatre ans à compter du jour de son adhésion au présent Acte, tout
 Etat Membre peut, à tout moment, notifier son retrait de l’Organisation. La notification du retrait d’un Membre associé est donnée par l’Etat Membre ou par l’autorité
 qui a la responsabilité de la conduite de ses relations internationales. Ce retrait devient effectif un an après le jour où il a été notifié au Directeur général. Tout Etat
-28
-
-Introduit par le ch. 7 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
-
-13
-
-0.910.5
-
-Agriculture
-
 Membre qui a notifié son retrait ou tout Membre associé dont le retrait a été notifié
 demeure redevable de sa contribution pour la totalité de l’année civile au cours de
 laquelle ce retrait devient effectif.
@@ -717,7 +718,18 @@ de toute proposition d’amendement.
 l’ordre du jour d’une session de la Conférence à moins que notification n’en ait été
 donnée par le Directeur général aux Etats Membres et aux Membres associés
 120 jours au plus tard avant l’ouverture de la session.
+
+28
+
+14
+
+Introduit par le ch. 7 de l’amendement adopté le 18 nov. 1991 (RO 2005 2087).
+
+Organisation pour l’Alimentation et l’Agriculture
+
 Art. XXI
+
+0.910.5
 
 Entrée en vigueur de l’Acte constitutif
 
@@ -729,18 +741,6 @@ la réception aux gouvernements des Etats énumérés à l’annexe I. L’accep
 dispositions nécessaires pour faire signer le présent Acte en un seul exemplaire par
 les représentants diplomatiques, dûment autorisés à cet effet, des Etats qui ont signifié leur acceptation et, dès que le texte aura été signé au nom d’au moins 20 des
 Etats énumérés à l’annexe I, le présent Acte entrera immédiatement en vigueur.30
-29
-30
-
-14
-
-Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
-Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
-
-Organisation pour l’Alimentation et l’Agriculture
-
-0.910.5
-
 4. Les acceptations notifiées après l’entrée en vigueur du présent Acte prennent effet dès que la Commission intérimaire, ou l’Organisation, les a reçues.31
 Art. XXII32
 
@@ -749,9 +749,13 @@ Textes authentiques de l’Acte constitutif
 Les textes anglais, arabe, chinois, espagnol et français de l’Acte constitutif font
 également foi.
 
+29
+30
 31
 32
 
+Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
+Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087 2203).
 Nouvelle teneur selon l’amendement adopté le 27 nov. 1979 (RO 2005 2087).
 Nouvelle teneur adoptée par la Conférence de l’Organisation des Nations Unies pour
 l’Alimentation et l’Agriculture, en vigueur depuis le 1er déc. 1977 (1981 1707).
@@ -819,18 +823,17 @@ Yougoslavie
 
 Organisation pour l’Alimentation et l’Agriculture
 
-Champ d’application le 11 mars 2005
+Champ d’application le 3 juin 201033
 Etats parties
 
 Acceptation
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -843,6 +846,7 @@ Bahamas
 Bahreïn
 Bangladesh
 Barbade
+Bélarus
 Belgique
 Belize
 Bénin
@@ -862,20 +866,15 @@ Chili
 Chine a
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
-Costa Rica
 
 1er décembre
 9 novembre
 12 novembre
 19 novembre
 27 novembre
+17 novembre
 14 novembre
 7 novembre
 23 novembre
@@ -888,6 +887,7 @@ Costa Rica
 8 novembre
 12 novembre
 6 novembre
+19 novembre
 16 octobre
 7 novembre
 9 novembre
@@ -907,12 +907,19 @@ Costa Rica
 1er avril
 14 septembre
 17 octobre
+14 novembre
+9 novembre
+
+33
+
+Entrée en vigueur
 
 1949
 1993
 1973
 1963
 1950
+2007
 1977
 1983
 1948
@@ -925,6 +932,7 @@ Costa Rica
 1971
 1973
 1967
+2005
 1945
 1983
 1961
@@ -944,12 +952,15 @@ Costa Rica
 1973
 1960
 1945
+1977
+1961
 
 1er décembre
 9 novembre
 12 novembre
 19 novembre
 27 novembre
+17 novembre
 14 novembre
 7 novembre
 23 novembre
@@ -962,6 +973,7 @@ Costa Rica
 8 novembre
 12 novembre
 6 novembre
+19 novembre
 16 octobre
 7 novembre
 9 novembre
@@ -981,12 +993,15 @@ Costa Rica
 1er avril
 14 septembre
 17 octobre
+14 novembre
+9 novembre
 
 1949
 1993
 1973
 1963
 1950
+2007
 1977
 1983
 1948
@@ -999,6 +1014,7 @@ Costa Rica
 1971
 1973
 1967
+2005
 1945
 1983
 1961
@@ -1018,38 +1034,13 @@ Costa Rica
 1973
 1960
 1945
-
-26 novembre
-14 novembre
-9 novembre
-9 novembre
-14 novembre
-25 novembre
-7 avril
-
-1991
 1977
 1961
-1961
-1977
-1949
-1948
 
-26 novembre
-14 novembre
-9 novembre
-9 novembre
-14 novembre
-25 novembre
-7 avril
+RO 2005 2092 et 2010 3263.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
-1991
-1977
-1961
-1961
-1977
-1949
-1948
 17
 
 0.910.5
@@ -1060,10 +1051,15 @@ Etats parties
 
 Acceptation
 
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
 Danemark
+Iles Féroéb
 Djibouti
 Dominique
 Egypte
@@ -1101,16 +1097,16 @@ Iraq
 Irlande
 Islande
 Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kenya
 
+9 novembre
+14 novembre
+25 novembre
+7 avril
 9 novembre
 8 novembre
 19 octobre
 16 octobre
+17 novembre
 14 novembre
 12 novembre
 16 octobre
@@ -1148,20 +1144,20 @@ Kenya
 3 septembre
 16 octobre
 23 novembre
-12 septembre
-13 mars
-21 novembre
-23 janvier
-27 janvier
 
 18
 
 Entrée en vigueur
 
 1961
+1977
+1949
+1948
+1961
 1993
 1945
 1945
+2007
 1977
 1979
 1945
@@ -1199,16 +1195,16 @@ Entrée en vigueur
 1946
 1945
 1949
-1946
-1963
-1951
-1951
-1964
 
+9 novembre
+14 novembre
+25 novembre
+7 avril
 9 novembre
 8 novembre
 19 octobre
 16 octobre
+17 novembre
 14 novembre
 12 novembre
 16 octobre
@@ -1246,16 +1242,16 @@ Entrée en vigueur
 3 septembre
 16 octobre
 23 novembre
-12 septembre
-13 mars
-21 novembre
-23 janvier
-27 janvier
 
+1961
+1977
+1949
+1948
 1961
 1993
 1945
 1945
+2007
 1977
 1979
 1945
@@ -1293,11 +1289,6 @@ Entrée en vigueur
 1946
 1945
 1949
-1946
-1963
-1951
-1951
-1964
 
 0.910.5
 
@@ -1307,6 +1298,11 @@ Etats parties
 
 Acceptation
 
+Italie
+Jamaïque
+Japon
+Jordanie
+Kenya
 Kirghizistan
 Kiribati
 Koweït
@@ -1333,6 +1329,7 @@ Micronésie
 Moldova
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1347,13 +1344,12 @@ Nouvelle-Zélande
 Iles Cook
 Oman
 Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+12 septembre
+13 mars
+21 novembre
+23 janvier
+27 janvier
 8 novembre
 15 novembre
 9 novembre
@@ -1380,6 +1376,7 @@ Paraguay
 20 octobre
 2 novembre
 12 novembre
+17 novembre
 14 novembre
 11 septembre
 14 novembre
@@ -1394,15 +1391,14 @@ Paraguay
 11 novembre
 8 novembre
 19 novembre
-2 novembre
-7 septembre
-12 novembre
-16 octobre
-8 novembre
-30 octobre
 
 Entrée en vigueur
 
+1946
+1963
+1951
+1951
+1964
 1993
 1999
 1961
@@ -1429,6 +1425,7 @@ Entrée en vigueur
 1995
 2001
 1973
+2007
 1977
 1947
 1977
@@ -1443,13 +1440,12 @@ Entrée en vigueur
 1985
 1971
 1963
-2001
-1947
-1999
-1945
-1975
-1945
 
+12 septembre
+13 mars
+21 novembre
+23 janvier
+27 janvier
 8 novembre
 15 novembre
 9 novembre
@@ -1476,6 +1472,7 @@ Entrée en vigueur
 20 octobre
 2 novembre
 12 novembre
+17 novembre
 14 novembre
 11 septembre
 14 novembre
@@ -1490,13 +1487,12 @@ Entrée en vigueur
 11 novembre
 8 novembre
 19 novembre
-2 novembre
-7 septembre
-12 janvier
-16 octobre
-8 novembre
-30 octobre
 
+1946
+1963
+1951
+1951
+1964
 1993
 1999
 1961
@@ -1523,6 +1519,7 @@ Entrée en vigueur
 1995
 2001
 1973
+2007
 1977
 1947
 1977
@@ -1537,12 +1534,6 @@ Entrée en vigueur
 1985
 1971
 1963
-2001
-1947
-1999
-1945
-1975
-1945
 19
 
 0.910.5
@@ -1553,6 +1544,12 @@ Etats parties
 
 Acceptation
 
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Papouasie-Nouvelle-Guinée
+Paraguay
 Pays-Bas
 Pérou
 Philippines
@@ -1563,7 +1560,8 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni b
+Royaume-Uni c
+Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
@@ -1572,7 +1570,7 @@ Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -1592,14 +1590,13 @@ Thaïlande
 Timor-Leste
 Togo
 Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
-Tuvalu
-Ukraine
-Uruguay
 
+2 novembre
+7 septembre
+12 novembre
+16 octobre
+8 novembre
+30 octobre
 16 octobre
 17 juin
 16 octobre
@@ -1611,6 +1608,7 @@ Uruguay
 8 novembre
 9 novembre
 16 octobre
+11 avril
 19 novembre
 26 novembre
 7 novembre
@@ -1639,18 +1637,17 @@ Uruguay
 29 novembre
 23 mai
 7 novembre
-19 novembre
-25 novembre
-20 octobre
-6 avril
-29 novembre
-29 novembre
-30 novembre
 
 20
 
 Entrée en vigueur
 
+2001
+1947
+1999
+1945
+1975
+1945
 1945
 1952
 1945
@@ -1662,6 +1659,7 @@ Entrée en vigueur
 1993
 1961
 1945
+2006
 1963
 1979
 1983
@@ -1690,14 +1688,13 @@ Entrée en vigueur
 2003
 1960
 1981
-1963
-1955
-1995
-1948
-2003
-2003
-1945
 
+2 novembre
+7 septembre
+12 janvier
+16 octobre
+8 novembre
+30 octobre
 16 octobre
 17 juin
 16 octobre
@@ -1709,6 +1706,7 @@ Entrée en vigueur
 8 novembre
 9 novembre
 16 octobre
+11 avril
 19 novembre
 26 novembre
 7 novembre
@@ -1737,14 +1735,13 @@ Entrée en vigueur
 29 novembre
 23 mai
 7 novembre
-19 novembre
-25 novembre
-20 octobre
-6 avril
-29 novembre
-29 novembre
-30 novembre
 
+2001
+1947
+1999
+1945
+1975
+1945
 1945
 1952
 1945
@@ -1756,6 +1753,7 @@ Entrée en vigueur
 1993
 1961
 1945
+2006
 1963
 1979
 1983
@@ -1784,13 +1782,6 @@ Entrée en vigueur
 2003
 1960
 1981
-1963
-1955
-1995
-1948
-2003
-2003
-1945
 
 0.910.5
 
@@ -1800,6 +1791,14 @@ Etats parties
 
 Acceptation
 
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
+Tuvalu
+Ukraine
+Union européenne
+Uruguay
 Vanuatu
 Venezuela
 Vietnam
@@ -1807,6 +1806,14 @@ Yémen
 Zambie
 Zimbabwe
 
+19 novembre
+25 novembre
+20 octobre
+6 avril
+29 novembre
+29 novembre
+26 novembre
+30 novembre
 7 novembre
 16 octobre
 11 novembre
@@ -1817,9 +1824,18 @@ Zimbabwe
 a
 
 b
+c
 
 Entrée en vigueur
 
+1963
+1955
+1995
+1948
+2003
+2003
+1991
+1945
 1983
 1945
 1950
@@ -1827,6 +1843,14 @@ Entrée en vigueur
 1965
 1981
 
+19 novembre
+25 novembre
+20 octobre
+6 avril
+29 novembre
+29 novembre
+26 novembre
+30 novembre
 7 novembre
 16 octobre
 11 novembre
@@ -1834,6 +1858,14 @@ Entrée en vigueur
 22 novembre
 7 novembre
 
+1963
+1955
+1995
+1948
+2003
+2003
+1991
+1945
 1983
 1945
 1950
@@ -1844,8 +1876,10 @@ Entrée en vigueur
 La Chine, la Pologne, qui étaient membres originaires de la FAO, ainsi que la Hongrie qui
 y avait adhéré en 1946, après s’être retirées de l’Organisation, sont redevenues membres
 par la suite.
-L’acceptation de l’Acte vaut aussi pour toutes les colonies et possessions d’outre-mer de
-Sa Majesté, ainsi que pour tous les territoires sous la protection de Sa Majesté ou sur lesquels Sa Majesté exerce un mandat au nom de la Société des Nations.
+Membre associé.
+L’acceptation de l’Acte vaut aussi pour toutes les colonies et possessions d’outre-mer
+de Sa Majesté, ainsi que pour tous les territoires sous la protection de Sa Majesté ou sur
+lesquels Sa Majesté exerce un mandat au nom de la Société des Nations.
 
 21
 
