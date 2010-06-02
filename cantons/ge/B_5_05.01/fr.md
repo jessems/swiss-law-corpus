@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2009-04-09"
-source: "https://www.lexfind.ch/tolv/169601/fr"
+version: "2010-06-03"
+source: "https://www.lexfind.ch/tolv/169602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -171,9 +171,9 @@ c) de veiller à la réalisation des tâches incombant à leur service;
 d) d’assurer l’exécution ou la transmission des décisions qui leur sont notifiées;
 e) d’informer leurs subordonnés du fonctionnement de l’administration et du service;
 f) de veiller à la protection de la personnalité des membres du personnel. (2)
-Art. 23A(14) Utilisation des ressources informatiques
-1 Le personnel de la fonction publique qui dispose de l'accès à un poste de travail informatique, à Internet ou à un compte de messagerie électronique doit utiliser ces ressources
-informatiques à des fins professionnelles.
+Art. 23A Utilisation du téléphone et des ressources informatiques (18)
+1 Le personnel de la fonction publique qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de
+communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.(18)
 2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques, qu'elle ne
 compromet ni n'entrave l'activité professionnelle ou celle du service, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à la bienséance ou à la
 décence.
@@ -181,9 +181,9 @@ décence.
 
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
-un accès au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département, son secrétaire général ou toute autorité judiciaire. Ces
-mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.
-6 Le collège des secrétaires généraux précise par voie de directive l'utilisation par les membres du personnel des ressources informatiques et les mesures de contrôle y relatives.
+un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(18)
+6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (18)
 Art. 24 Absences
 1 Un membre du personnel empêché de se présenter à son lieu de travail à l’heure prescrite doit en informer le plus tôt possible son supérieur direct et justifier son absence.
 2 Tout accident doit être signalé dans le plus bref délai au service des assurances de l'Etat. (15)
@@ -256,7 +256,8 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5 jours (9)
+5
+jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -264,11 +265,13 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10 jours (17)
+10
+jours (17)
 
-d) décès du conjoint ou partenaire enregistré
+d) dècès du conjoint ou partenaire enregistré
 
-5 jours (9)
+5
+jours (9)
 
 e) décès d’un ascendant ou d’un descendant au 1 er degré
 
@@ -278,9 +281,9 @@ f) décès d’un ascendant ou descendant au 2 e degré
 
 3 jours
 
-g) décès d'un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
+g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2 jours (9)
+2
 
 h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
@@ -306,9 +309,10 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
-obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6
-ans)
+jours (9)
+
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
+d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -317,7 +321,7 @@ mensuelle.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du
 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(6)
-b) au-delà du 6 e mois, à 20 semaines; (4)
+b) au-delà du 6 e mois, à 20 semaines. (4)
 3 Le jour de l’accouchement est compté dans la période de congé maternité.
 4 Si pour des raisons médicales attestées par le médecin-conseil de l’Etat, l’absence doit durer plus de 20 semaines, les dispositions relatives à la maladie sont applicables dès le 1 er
 jour d’absence.
@@ -371,10 +375,10 @@ cette période.
 
 Chapitre III Assurances
 Art. 42(7)
+
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
-
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
@@ -449,10 +453,10 @@ Art. 52 Choix
 2 Les candidats sont informés de la décision. (15)
 
 Chapitre IV Traitement
+
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
-
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
@@ -532,7 +536,6 @@ Art. 65(7)
 Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
-
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
 professionnelle du 15 juin 2007.(12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
@@ -604,12 +607,12 @@ Art. 81(7)
 
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
+
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
 
 Titre XI Dispositions particulières aux agents spécialisés
-
 Chapitre I Conditions
 Art. 83 Conditions
 Peut être engagée comme agent spécialisé toute personne, définie à l’article 8 de la loi, capable d’exercer ses droits civils.
@@ -677,7 +680,8 @@ Art. 93(15) Chancellerie d'Etat et autres autorités
 2 Le bureau du Grand Conseil exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
 3 La commission de gestion du pouvoir judiciaire exerce les compétences d'un conseiller d'Etat au sens du présent règlement.
 Art. 94 Clause abrogatoire
-Le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987, est abrogé.
+1 Le règlement d’application de la loi générale relative au personnel de l’administration cantonale, du 7 décembre 1987, est abrogé.
+2 Le règlement relatif à l'utilisation des appareils téléphoniques de l'administration cantonale, du 18 juillet 1934, est abrogé. (18)
 Art. 95 Entrée en vigueur
 Le présent règlement entre vigueur le 1 er juillet 1999.
 
@@ -740,9 +744,11 @@ vigueur
 
 18.12.2008
 01.04.2009
+26.05.2010
 
 01.01.2009
 09.04.2009
+03.06.2010
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -772,3 +778,5 @@ n.t. : 9/1, 11/1, 15/2, 15/4, 15/5, 16/2, 16/3, 24/2, 24/4, 29/1, 29/3, 36, 37/1
 a. : 49, 61
 16. n.t. : 34A/2, 37/3
 17. n. : 34B; n.t. : 33/1c
+18. n. : 94/2;
+n.t. : 23A (note), 23A/1, 23A/5, 23A/6
