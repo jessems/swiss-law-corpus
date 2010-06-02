@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172501/fr"
+version: "2010-06-03"
+source: "https://www.lexfind.ch/tolv/172502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ c) les assistantes et assistants HES;(13)
 d) les assistantes et assistants de recherche HES.(13)
 4 Le titre de professeure ou professeur HES honoraire peut être attribué dans les conditions définies à l’article 91A. (17)
 Art. 1A (12) Autorité compétente
-1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (18) (ci-après : département) est l'autorité compétente pour la catégorie
+1 La conseillère ou le conseiller d'Etat chargé du département de l’instruction publique, de la culture et du sport (19) (ci-après : département) est l'autorité compétente pour la catégorie
 des fonctionnaires sous sa responsabilité.
 2 Le directeur ou la directrice d'école est l'autorité compétente pour les autres catégories de personnel sous sa responsabilité. L'engagement et l'augmentation du taux d'activité
 peuvent être soumis à l'accord du secrétaire général ou de la secrétaire générale par la conseillère ou le conseiller d'Etat chargé du département.
@@ -220,6 +220,19 @@ professionnels ou des associations professionnelles concernés, cela dans le res
 Art. 19 Exécution du travail
 1 Les membres du corps enseignant assument personnellement et avec conscience professionnelle leur cahier des charges.
 2 Ils respectent les horaires de travail et s’abstiennent de toute occupation étrangère au service.
+Art. 19A(20) Utilisation du téléphone et des ressources informatiques
+1 Le membre du corps enseignant qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de
+communication électronique mis à disposition par l'Etat doit utiliser ces ressources à des fins professionnelles.
+2 Leur utilisation à titre privé n'est tolérée que si elle est minime en temps et en fréquence, qu'elle n'entraîne qu'une utilisation négligeable des ressources informatiques mises à
+disposition, qu'elle ne compromet ni n'entrave l'activité professionnelle ou celle de la structure, qu'elle ne relève pas d'une activité lucrative privée, et qu'elle n'est ni illicite, ni contraire à
+la bienséance ou à la décence.
+3 Les articles 14 et suivants relatifs aux activités accessoires et extérieures sont réservés.
+4 Toute propagande politique ou religieuse est interdite.
+5 Des contrôles statistiques et non individualisés de l'utilisation de ces ressources par les membres du corps enseignant peuvent être effectués.
+6 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
+un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.
+7 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives.
 Art. 20 Mise à jour des connaissances et compétences
 Les membres du corps enseignant sont responsables de leurs activités de formation. En conséquence, ils y participent activement et régulièrement dans le cadre du perfectionnement
 professionnel et/ou artistique individuel, afin d’assurer la mise à jour de leurs connaissances et compétences.
@@ -261,6 +274,7 @@ Art. 29 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier;
 b) le Vendredi saint;
+
 c) les lundis de Pâques et de Pentecôte;
 d) l’Ascension;
 e) le 1 er août;(1)
@@ -335,11 +349,11 @@ k)
 
 déménagement
 
+2 jours
+
 l)
 
 un congé sans retenue de traitement est accordé pour assister aux séances convoquées par les autorités scolaire, politique ou judiciaire concernant un tiers.
-
-2 jours
 
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
@@ -390,6 +404,7 @@ Chapitre VII Traitement
 Art. 35 Principe
 1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat et des
 établissements hospitaliers, du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions du présent chapitre.
+
 2 Le membre du corps enseignant a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou de toute autre cause
 dans les limites des dispositions relatives aux congés, aux vacances, aux absences pour maladie, accident, maternité ouservice obligatoire.
 Art. 36 Traitement initial – principes
@@ -403,7 +418,6 @@ b) dans les autres cas : à une augmentation annuelle de la classe d'engagement 
 l'accord préalable de la direction générale de la Haute Ecole de Genève;(2)
 c) pour les années consacrées exclusivement à l’éducation des enfants : à une augmentation annuelle de la classe d’engagement pour 2 années, les années impaires étant
 arrondies à l’unité supérieure; 5 annuités au plus peuvent être accordées.
-
 Limites
 
 3 Les fractions d’années ou d’augmentations annuelles n’entrent pas en ligne de compte. (14)
@@ -549,6 +563,7 @@ Art. 43 Augmentations annuelles
 1 Les membres du corps enseignant sont mis au bénéfice des augmentations annuelles dès leur engagement. Le traitement minimal correspond à la classe de traitement position 0 de
 l’échelle des traitements, le traitement maximal à la classe de traitement position 22.(14)
 2 Lorsque le traitement initial se situe en dessous de la classe de traitement, le traitement des membres du corps enseignant est coulissé dans sa classe de traitement à l’obtention du
+
 titre requis pour la fonction.
 Art. 44 Réintégration
 1 Les membres du corps enseignant qui réintègrent l’enseignement après une interruption d’une année au plus se voient octroyer la contre-valeur du nombre d’augmentations annuelles
@@ -560,7 +575,6 @@ Art. 45 Compensation
 L’Etat ne peut compenser le traitement avec une créance contre le membre du corps enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant
 d’un dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 46 Absence pour cause de maladie ou d’accident
-
 1 Pendant la première année de service, le traitement est :
 a) réduit de moitié, en cas d’absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
@@ -637,6 +651,7 @@ concerné, l'incapacité de remplir les devoirs de service doit être constatée
 médecin de la caisse de prévoyance et le ou les médecins traitants de l'intéressée ou de l'intéressé.(12)
 4 Les statuts de la caisse de prévoyance sont réservés.
 Art. 52(9) Résiliation des rapports de service pour motif fondé
+
 1 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps professoral HES nommé. La décision est
 motivée.(12)
 2 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps enseignant non nommé, dans les cas graves,
@@ -649,7 +664,6 @@ c) la disparition durable d'un motif d'engagement.
 5 Les statuts de la caisse de prévoyance sont réservés.
 Art. 52A(9) Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 129A, alinéa 2, de la loi sur l'instruction
-
 publique, du 6 novembre 1940, est proposé pour autant qu’un poste soit disponible au sein de l’administration et que l’intéressé au bénéfice d'une nomination dispose des capacités
 nécessaires pour l’occuper.
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
@@ -718,6 +732,7 @@ l'instruction publique, du 6 novembre 1940, sont envisagées, une représentante
 d'infraction aux devoirs une mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique, du 6 novembre 1940, sont envisagées
 à titre exceptionnel.
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
+
 5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
 personnel enseignant dans le délai imparti.
 Art. 64 Résiliation en temps inopportun
@@ -729,7 +744,6 @@ règlement, avec effet immédiat, demeurent réservés.(9)
 Art. 65 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour fait syndical.
 Art. 66 Certificat
-
 1 A la fin des rapports de service, le membre reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son travail et son comportement. A
 la demande expresse du membre du corps enseignant, le certificat ne porte que sur la nature et la durée du travail.
 2 Il peut recourir contre les décisions relatives à un certificat de travail le concernant conformément à l’article 67, alinéas 1 à 4, du présent règlement.
@@ -811,7 +825,6 @@ début de l'année académique suivante.(5)
 Art. 76 Nomination – nature de l’engagement
 La nomination est un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui.
 Art. 77(1) Conditions de nomination
-
 Pour être nommé professeure ou professeur HES, chargée ou chargé de cours HES ou chargée ou chargé d'enseignement HES, l’intéressée ou l'intéressé doit remplir les conditions
 suivantes :
 a) être au bénéfice de la formation didactique certifiée ou attestée, conformément aux dispositions fédérales et intercantonales;
@@ -829,7 +842,7 @@ sous-représenté.(1)
 exigés et/ou, pour les artistes, jouit d’une notoriété artistique suprarégionale, voire internationale.
 3 Au centre de Lullier, la commission de préavis est constituée par la commission consultative instaurée selon l’article 3 du règlement du centre de Lullier, du 14 octobre 1998. Elle
 s’adjoint une représentante ou un représentant du corps enseignant HES du centre.
-4 Les dispositions de la loi concernant les membres des commissions officielles, du 24 septembre 1965, s’appliquent.
+4 (18)
 5 Pour les candidates et candidats des écoles genevoises de la HES-SO, la direction d’école requiert en outre le préavis du conseil des écoles genevoises de la HES-SO prévu à
 l’article 12 de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998.(2)
 Art. 79(12) Lettre de nomination
@@ -887,6 +900,7 @@ Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 3 La ou le professeur HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
+
 Art. 85A(1) Responsable de filière
 1 Sur mandat, la professeure ou le professeur HES assure en outre l'une des charges suivantes décrites dans un cahier des charges :
 a) responsable de filière ou d'unité d'enseignement et de recherche;
@@ -899,7 +913,6 @@ membres du corps professoral concerné.
 matière de rémunération de prestations complémentaires à la fonction de base. Cette majoration forfaitaire tient compte de la classe de traitement de professeur HES et de l'ampleur de
 la tâche dévolue.
 Art. 86 Inscription publique avant engagement
-
 1 Lorsqu'une fonction permanente de professeur HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui doit permettre aux candidates
 et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la fonction. (13)
 2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
@@ -962,12 +975,13 @@ Art. 91A(17) Professeure ou professeur HES honoraire
 1 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut proposer à la professeure ou au professeur HES qui prend sa retraite ou
 quitte ses fonctions à la HES-SO Genève, le titre de professeure ou professeur HES honoraire, si elle ou il a apporté une contribution exceptionnelle au rayonnement de la HES-SO
 Genève.
-2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (18) la désignation au titre de professeure ou professeur HES
+2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (19) la désignation au titre de professeure ou professeur HES
 honoraire.
 3 La directrice ou le directeur d’école peut autoriser les professeures et professeurs HES honoraires à dispenser des enseignements pour autant qu’ils ne puissent pas être accomplis
 par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
 honoraires à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre la direction de l’école, le corps professoral de l’unité de recherche concernée
+
 et la professeure ou le professeur HES honoraire.
 5 Les professeures et professeurs HES honoraires ne peuvent recevoir de traitement sous aucune forme.
 
@@ -978,7 +992,6 @@ Art. 92 Qualifications professionnelles et personnelles
 professionnelle ou artistique spécialisée de plusieurs années.(1)
 2 En outre, le membre du corps intermédiaire doit apporter la preuve de sa bonne réputation.
 3 Il exerce sa charge sous la responsabilité d’une ou d’un professeur HES.
-
 Art. 93(1) Etat de santé
 Les exigences relatives à l’état de santé sont en principe les mêmes que celles qui s’appliquent aux membres du corps professoral selon l'article 70 du présent règlement.
 Art. 94 Engagement
@@ -1048,6 +1061,7 @@ Art. 100 Responsabilités
 3 Il participe à des activités d’enseignement dans son domaine de spécialisation, en particulier pour les cours et études postgrades.
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
+
 postgrades.(1)
 2 Son engagement est lié à un projet, financé ou non par un tiers, de recherche appliquée, de recherche fondamentale ou d’expérimentation.
 3 La durée de son engagement, ainsi que le taux d’activité, sont déterminés par la nature et l’étendue du projet. En principe, elle ne dépasse pas trois ans. Dans des cas exceptionnels,
@@ -1058,7 +1072,6 @@ Titre IIIA(8) Dispositions particulières relatives aux vacataires et aux rempla
 Chapitre I(8) Définition, engagement
 Art. 101A(8) Vacataires
 1 Les enseignants vacataires des écoles HES dispensent un enseignement de brève durée au cours de l’année académique ou un enseignement spécialisé à temps très partiel.
-
 2 Les enseignants vacataires des écoles HES sont engagés par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute école de Genève, conformément
 aux conditions-cadres intercantonales.
 Art. 101B(8) Remplaçante ou remplaçant
@@ -1126,6 +1139,7 @@ qui veillent, de manière concertée, à une représentation équitable des éco
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre V Dispositions finales et transitoires
+
 Art. 106 (2) Dispositions transitoires
 1 Dans les écoles genevoises de la HES-SO et à l'école supérieure des beaux-arts, la phase transitoire de mise en application s'étend du 1 er octobre 2001 au 30 septembre 2006.
 2 Dans les écoles genevoises de la HES-S2, la phase transitoire de mise en application s'étend du 1 er janvier 2005 au 31 décembre 2009.
@@ -1138,7 +1152,6 @@ b) la fonction est décrite et précisée dans un cahier des charges actualisé 
 c) la formation pédagogique ou didactique manquante est initiée ou poursuivie dans les meilleurs délais afin de permettre la promotion à l'une des fonctions du corps professoral
 HES ou le transfert dans une autre fonction de l'Etat, comme annoncé par l'intéressé dès le début de la phase transitoire;
 d) la durée du travail demeure celle spécifiée par le statut antérieur du personnel des fondations;
-
 e) la durée des vacances demeure celle spécifiée par le statut antérieur du personnel des fondations;
 f) pour le surplus, le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002, s'applique
 par analogie. (11)
@@ -1216,7 +1229,9 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 15. n. : 31A; n.t. : 30/1c
 16. n.t. : 58/3, 67
 17. n. : 1/4, chap. V du titre II, 91A
-18. n.t. : rectification selon 7C/1, B 2 05 (1A/1, 91A/2)
+18. a. : 78/4
+19. n.t. : rectification selon 7C/1, B 2 05 (1A/1, 91A/2)
+20. n. : 19A
 
 22.10.2003 30.10.2003
 
@@ -1238,10 +1253,14 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 01.04.2009
 29.04.2009
 21.09.2009
+10.03.2010
 18.05.2010
+26.05.2010
 
 01.01.2009
 09.04.2009
 07.05.2009
 29.09.2009
+01.06.2010
 18.05.2010
+03.06.2010
